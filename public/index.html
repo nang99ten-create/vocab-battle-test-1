@@ -748,12 +748,28 @@ S.on('res',async r=>{
   const who=r.atk<0?'Hoà thời gian hoặc không ai đúng 😅':r.atk===me?'Bạn nhanh hơn '+fm(df)+' → gây '+r.dmg+' sát thương 💥'+(r.ult?' LIÊN KÍCH!':''):'Đối thủ nhanh hơn '+fm(df)+' → bạn mất '+r.dmg+' máu 😵'+(r.ult?' LIÊN KÍCH!':'');
   $('#msg').textContent='Từ: "'+r.w+'" — gõ '+(sp?'✔':'✘')+', nghĩa '+(mn?'✔':'✘')+' · Điểm thời gian: bạn '+fm(r.tl[me])+' – đối thủ '+fm(r.tl[1-me])+'. '+who+(r.evo[me]?' ✨ BẠN ĐÃ TIẾN HOÁ (sát thương x'+RL().evoMult+')!':r.evo[1-me]?' ⚠ Đối thủ đã tiến hoá!':'');
   [0,1].forEach(i=>{if(!r.evo[i])setStk(i,r.sk[i],r.lv[i],r.cs[i])});
-  for(const i of [0,1])if(r.evo[i])await evolve(i,r.lv[i]);
+  const rs=RS={r,done:0};
+  if(document.hidden)return settleRound(); // tab đang ẩn: không diễn muộn, nhảy thẳng tới kết quả
+  try{
+  for(const i of [0,1])if(r.evo[i]){await evolve(i,r.lv[i]);if(rs.done)return}
   if(r.fatal)await runFinisher(r);
   else if(r.atk>=0)await hit(r.atk,1-r.atk,r);
   else{[0,1].forEach(i=>setHp(i,r.hp[i],room.cfg.hp));SFX.bad();
     for(const i of [0,1]){const p=pos($('#c'+i));pop('😵 Trượt!',p.x,p.y-90,44,'#9fd0ff');$('#c'+i).animate([{transform:'translateX(0)'},{transform:'translateX(-14px)'},{transform:'translateX(14px)'},{transform:'translateX(0)'}],{duration:500})}}
+  }catch(e){if(!rs.done)console.error(e)}finally{rs.done=1}
 });
+// ===== ĐỒNG BỘ KHI ĐỔI TAB =====
+// Trình duyệt dừng hoạt ảnh khi tab bị ẩn, còn máy chủ vẫn chạy tiếp. Nếu bạn rời tab lúc chiêu đang diễn
+// (hoặc chiêu tới khi tab đang ẩn) thì khi quay lại sẽ bỏ phần còn lại và hiện ngay kết quả, khớp với đối thủ.
+let RS=null,hidAt=0;
+function settleRound(){const s=RS;if(!s||s.done)return;s.done=1;const r=s.r;
+  reset();SL=1; // dừng mọi hoạt ảnh của lượt này
+  [0,1].forEach(i=>{if(r.lv[i]!==lvs[i])setChar(i,chs[i],r.lv[i]);setStk(i,r.sk[i],r.lv[i],r.cs[i]);setHp(i,r.hp[i],room.cfg.hp)});
+  if(r.fatal&&!document.hidden){const w=r.win>=0?r.win:r.atk>=0?r.atk:(r.hp[0]<=0?1:0);collapse(1-w).catch(()=>{})}}
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden){hidAt=performance.now();return}
+  if(RS&&!RS.done&&performance.now()-hidAt>700)settleRound()});
+S.on('q',()=>{if(RS)RS.done=1});
 S.on('end',async r=>{
   clearInterval(tmr);
   if(r.left)abortFin();else{const g=gen;await Promise.race([finP,W(25000)]);if(g!==gen)return}
@@ -991,9 +1007,9 @@ async function sChidori(a,t,r,c,d){
 // =====================================================================
 // Server không gửi r.win -> lấy người tấn công (atk) làm người thắng; lỗi bất kỳ cũng không làm đứng hình
 async function runFinisher(r){
-  const w=r.win>=0?r.win:r.atk>=0?r.atk:(r.hp[0]<=0?1:0),l=1-w;
+  const g=gen,w=r.win>=0?r.win:r.atk>=0?r.atk:(r.hp[0]<=0?1:0),l=1-w;
   try{await finisher(w,l,r)}
-  catch(e){console.error('Lỗi hoạt ảnh kết liễu:',e);SL=1;
+  catch(e){if(g!==gen)return;console.error('Lỗi hoạt ảnh kết liễu:',e);SL=1;
     try{document.body.classList.remove('ult');setHp(0,r.hp[0],room.cfg.hp);setHp(1,r.hp[1],room.cfg.hp);
       if(!koOn)showKO();await W(600);await collapse(l)}catch(x){console.error(x)}}
   finally{SL=1;finDone()}}
