@@ -1096,7 +1096,9 @@ const SM='cubic-bezier(.45,0,.2,1)';
 function glide(a,b){if(!a||!a.isConnected)return;const dx=b.offsetLeft+b.offsetWidth/2-a.offsetLeft-a.offsetWidth/2;
   b.animate([{translate:-dx+'px 0'},{translate:'0 0'}],{duration:200,easing:'ease-out',composite:'add'})}
 // khung mới hiện xong mới gỡ khung cũ -> không bao giờ thấy 2 nhân vật chồng nhau
-const swapOut=(old,nw)=>nw.decode().catch(()=>{}).then(()=>old.remove());
+// (khung cũ mờ đi rất nhanh ~70ms dưới khung mới để chuyển tư thế không bị giật)
+const swapOut=(old,nw)=>nw.decode().catch(()=>{}).then(()=>{if(!old.isConnected)return;try{old.style.zIndex=(+getComputedStyle(nw).zIndex||1)-1;
+  old.animate([{opacity:+getComputedStyle(old).opacity||1},{opacity:0}],{duration:70,easing:'ease-out',fill:'forwards'}).finished.then(()=>old.remove(),()=>old.remove())}catch(e){old.remove()}});
 // diễn viên: một khối neo ở chân; đổi tư thế bằng hoà mờ, di chuyển liên tục
 function actor(x,y,d){const b=document.createElement('div');b.style.cssText=`position:absolute;left:0;top:0;z-index:8;pointer-events:none;translate:${x}px ${y}px`;$('#fx').appendChild(b);let cur=null;
   return{show(f,k){const i=new Image();i.src=f.s;i.style.cssText=`position:absolute;max-width:none;width:${f.w*k}px;height:${f.h*k}px;left:${-(d>0?f.ax:f.w-f.ax)*k}px;top:${-f.h*k}px;scale:${d} 1`;
@@ -2212,6 +2214,9 @@ function sxScene(a,t,r,sheet){
     const h70=ch&&!e.trail&&e.hist.find(h=>now-h.t<=70),fast=h70&&Math.hypot(h70.x-e.x,h70.y-py)>H*.16;
     if(e.trail||fast){for(const [ago,al] of [[130,.12],[85,.2],[42,.3]]){const h=e.hist.find(h=>now-h.t<=ago);if(h&&Math.hypot(h.x-e.x,h.y-py)>H*.07)put(h.x,h.y,h.f,al*e.a,h.im,h.sc)}
       const o=e.hist[0];if(o&&Math.abs(o.x-e.x)>H*.35){const m=Math.sign(e.x-o.x);ctx.save();ctx.strokeStyle='#ffffff';ctx.lineCap='round';for(let i=0;i<4;i++){const yy=py-H*(.15+.22*i),x0=e.x-m*H*.3-m*rnd(0,H*.15);ctx.globalAlpha=.5*e.a;ctx.lineWidth=i%2?1.2:2.2;ctx.beginPath();ctx.moveTo(x0,yy);ctx.lineTo(x0-m*rnd(.3,.75)*H,yy);ctx.stroke()}ctx.restore()}}
+    // hoà khung: khi đổi tư thế, khung cũ mờ dần ~90ms dưới khung mới -> chuyển động liền mạch hơn
+    if(ch&&pv&&pv.f!==f&&now-pv.t<80)e.xf={...pv,t:now};
+    if(e.xf){const u=(now-e.xf.t)/90;if(u>=1||!ch)e.xf=null;else put(e.xf.x,e.xf.y,e.xf.f,.5*(1-u)*e.a,e.xf.im,e.xf.sc)}
     put(e.x,py,f,e.a)}
   function tick(){if(!alive)return;if(g!==gen)return close(true);
     const p=performance.now(),dt=Math.min(document.hidden?1000:50,p-last);last=p;now+=dt;
