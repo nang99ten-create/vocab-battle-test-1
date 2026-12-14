@@ -36,12 +36,12 @@ function lxActor(o){
   $('#fx').appendChild(sh);$('#fx').appendChild(b);
   let px=x,py=y,lift=0,tw=null,lw=null,cur=null,alive=true,swapT=-1e9,tilt=0,seq=0,shown=0;const born=performance.now();
   const filt=two?'drop-shadow(0 0 8px rgba(255,240,170,.9)) brightness(1.06)':'';
-  const step=now=>{
-    if(!alive)return;
+  const step=()=>{
+    if(!alive)return;const now=performance.now();
     if(tw){const p=Math.min(1,(now-tw.t0)/tw.ms);px=tw.x0+(tw.x1-tw.x0)*tw.f(p);py=tw.y0+(tw.y1-tw.y0)*tw.f(p);if(p>=1)tw=null}
     if(lw){const p=Math.min(1,(now-lw.t0)/lw.ms);lift=lw.a+(lw.b-lw.a)*lw.f(p);if(p>=1)lw=null}
     const air=Math.min(1,lift/(kid*70)),bob=Math.sin((now-born)/290)*kid*6*air,
-      br=Math.sin((now-born)/210)*.008,q=Math.max(0,1-(now-swapT)/170);
+      br=Math.sin((now-born)/210)*.008,q=Math.min(1,Math.max(0,1-(now-swapT)/170));
     b.style.translate=`${px}px ${py-lift-bob}px`;
     b.style.transform=`scale(${1+q*q*.035-br*.5},${1-q*q*.028+br})`;
     b.style.rotate=`${tilt*d}deg`;
