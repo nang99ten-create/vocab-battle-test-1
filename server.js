@@ -55,16 +55,16 @@ function resolve(r){if(r.state!=='play'||r.busy)return;r.busy=true;clearTimeout(
   r.t=setTimeout(()=>{r.busy=false;
     if(r.p.some(x=>x.hp<=0)||r.idx+1>=r.Q.length)finish(r);else next(r)},(fatal?(ult?18000:15000):ult?12500:5800)+evo.filter(Boolean).length*3600)}
 function finish(r){r.state='end';const [a,b]=[r.p[0].hp,r.p[1].hp];
-  io.to(r.code).emit('end',{w:a===b?-1:a>b?0:1,hp:[a,b]});bc(r)}
-function join(s,r,name){s.join(r.code);s.rc=r.code;r.p.push({id:s.id,name:String(name||'Chiến binh').slice(0,14),hp:r.cfg.hp,ch:r.p.length%MAX_CHARS,lv:1,sk:0,cs:0});bc(r)}
+  const w=a===b?-1:a>b?0:1;io.to(r.code).emit('end',{w,wid:w<0?null:r.p[w].id,hp:[a,b]});bc(r)}
+function join(s,r,name,tok){s.join(r.code);s.rc=r.code;r.p.push({id:s.id,tok:String(tok||'').slice(0,40),name:String(name||'Chiến binh').slice(0,14),hp:r.cfg.hp,ch:r.p.length%MAX_CHARS,lv:1,sk:0,cs:0});bc(r)}
 io.on('connection',s=>{
-  s.on('create',({name})=>{VOC=load();const files=Object.keys(VOC);
+  s.on('create',({name,tok}={})=>{VOC=load();const files=Object.keys(VOC);
     if(!files.length)return s.emit('err','Chưa có file từ vựng nào trong thư mục data/');
     const code=Math.random().toString(36).slice(2,7);
-    R[code]={code,p:[],state:'lobby',idx:-1,cfg:{n:20,secs:20,hp:100,dmg:1,map:'duel',dir:'vi',file:files[0]}};join(s,R[code],name)});
-  s.on('join',({code,name})=>{const r=R[String(code).toLowerCase()];
+    R[code]={code,p:[],state:'lobby',idx:-1,cfg:{n:20,secs:20,hp:100,dmg:1,map:'duel',dir:'vi',file:files[0]}};join(s,R[code],name,tok)});
+  s.on('join',({code,name,tok}={})=>{const r=R[String(code).toLowerCase()];
     if(!r)return s.emit('err','Phòng không tồn tại hoặc đã đóng.');
-    if(r.p.length>=2||r.state!=='lobby')return s.emit('err','Phòng đã đủ người hoặc đang thi đấu.');join(s,r,name)});
+    if(r.p.length>=2||r.state!=='lobby')return s.emit('err','Phòng đã đủ người hoặc đang thi đấu.');join(s,r,name,tok)});
   s.on('cfg',c=>{const r=R[s.rc];if(!r||r.state!=='lobby'||r.p[0].id!==s.id)return;
     const f=VOC[c.file]?c.file:r.cfg.file;
     r.cfg={n:clamp(c.n,3,200,20),secs:clamp(c.secs,5,90,20),hp:clamp(c.hp,20,1000,100),dmg:clamp(c.dmg,1,50,1),map:['duel','sakura'].includes(c.map)?c.map:'duel',dir:['vi','en','mix'].includes(c.dir)?c.dir:'vi',file:f};
@@ -80,11 +80,24 @@ io.on('connection',s=>{
     r.ans[pi]={at:Date.now(),t:String(t||'').slice(0,40),k:Number.isInteger(k)&&k>=0&&k<4?k:-1};s.to(r.code).emit('got');if(r.ans[0]!==null&&r.ans[1]!==null)resolve(r)});
   s.on('again',()=>{const r=R[s.rc];if(!r||r.state!=='end'||r.p[0].id!==s.id)return;
     r.state='lobby';r.p.forEach(x=>{x.hp=r.cfg.hp;x.lv=1;x.sk=0;x.cs=0});bc(r)});
-  s.on('disconnect',()=>{const r=R[s.rc];if(!r)return;const i=r.p.findIndex(x=>x.id===s.id);if(i<0)return;r.p.splice(i,1);
-    clearTimeout(r.t);
-    if(!r.p.length){delete R[r.code];return}
-    if(r.state==='play'){r.state='end';io.to(r.code).emit('end',{w:0,left:true,hp:[r.p[0].hp,0]})}
-    else r.state='lobby';
-    r.p[0].hp=r.cfg.hp;r.p[0].lv=1;r.p[0].sk=0;r.p[0].cs=0;bc(r)});
+  // rời trận: đang đấu thì chờ 20 giây cho người đó quay lại (mất mạng, tải lại trang, khoá màn hình)
+  s.on('disconnect',()=>{const r=R[s.rc];if(!r)return;const p=r.p.find(x=>x.id===s.id);if(!p)return;
+    if(r.state==='play'&&p.tok&&r.p.length===2&&!r.p.some(x=>x.off)){p.off=true;p.offT=setTimeout(()=>drop(r,p),20000);s.to(r.code).emit('peerOff',1);return}
+    drop(r,p)});
+  // quay lại trận đang dở (cùng mã bí mật của trình duyệt)
+  s.on('rejoin',({code,tok}={})=>{const r=R[String(code||'').toLowerCase()];
+    const p=r&&tok&&r.p.find(x=>x.tok===String(tok)&&x.off);
+    if(!p)return s.emit('rejoinFail');
+    clearTimeout(p.offT);p.off=false;p.id=s.id;s.rc=r.code;s.join(r.code);s.to(r.code).emit('peerOff',0);bc(r);
+    const i=r.p.indexOf(p);
+    if(r.state==='play'&&!r.busy&&r.ans&&r.ans[i]===null){const q=r.Q[r.idx],left=Math.max(1,r.cfg.secs-(Date.now()-r.t0)/1000);
+      s.emit('q',{i:r.idx,n:r.Q.length,w:q.w,secs:left,tot:r.cfg.secs})}});
 });
+function drop(r,p){if(R[r.code]!==r)return;const i=r.p.indexOf(p);if(i<0)return;clearTimeout(p.offT);r.p.splice(i,1);
+  clearTimeout(r.t);
+  if(!r.p.length){delete R[r.code];return}
+  // wid = mã của người thắng (người còn lại) -> máy nào cũng tự biết mình thắng hay thua, không nhầm
+  if(r.state==='play'){r.state='end';io.to(r.code).emit('end',{w:0,wid:r.p[0].id,left:true,hp:[r.p[0].hp,0]})}
+  else r.state='lobby';
+  r.p[0].hp=r.cfg.hp;r.p[0].lv=1;r.p[0].sk=0;r.p[0].cs=0;bc(r)}
 srv.listen(process.env.PORT||3000,()=>console.log('Chạy tại http://localhost:'+(process.env.PORT||3000)));
