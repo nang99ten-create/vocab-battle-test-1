@@ -33,9 +33,9 @@ function mdActor(x,y,K,d,two){
   $('#fx').appendChild(sh);$('#fx').appendChild(b);
   let cur=null,alive=true,swapT=-1e9,seq=0,shown=0;const born=performance.now();
   const filt=two?'drop-shadow(0 0 9px rgba(170,110,255,.85)) brightness(1.05)':'';
-  const step=now=>{if(!alive)return;
+  const step=()=>{if(!alive)return;const now=performance.now();
     // chỉ thở rất nhẹ – cô gái gần như bất động
-    const br=Math.sin((now-born)/260)*.006,q=Math.max(0,1-(now-swapT)/180);
+    const br=Math.sin((now-born)/260)*.006,q=Math.min(1,Math.max(0,1-(now-swapT)/180));
     b.style.transform=`scale(${1+q*q*.018-br*.5},${1-q*q*.014+br})`;requestAnimationFrame(step)};
   requestAnimationFrame(step);
   return{el:b,get name(){return cur&&cur.dataset.pose},
