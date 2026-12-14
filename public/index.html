@@ -1,5 +1,6 @@
 <!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Đấu trí từ vựng - Quyết đấu</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Bangers&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#0e1230;--or:#ff9d00;--gy:340px;--k:.56}
@@ -133,6 +134,34 @@ body.ult::before{top:0}body.ult::after{bottom:0}body.ult::before,body.ult::after
 #stage.home .hpw{display:none}#stage.home #c0{left:17%}#stage.home #c1{right:17%}
 #stage.home .in img{width:calc(var(--w)*var(--k)*1.15px)}
 @media(max-width:600px){#stage.home #c0{left:5%}#stage.home #c1{right:5%}}
+
+/* ===== GIAO DIỆN MỚI (chỉ đổi phần trang trí, không đổi cách chơi) ===== */
+body{background:radial-gradient(1200px 600px at 50% -10%,#3a2a7a 0,transparent 60%),radial-gradient(900px 500px at 100% 100%,#5a1d4a 0,transparent 60%),linear-gradient(160deg,#120b33 0%,#1d1446 45%,#140f2a 100%);background-attachment:fixed}
+.card{background:linear-gradient(180deg,rgba(28,32,80,.88),rgba(12,14,40,.92));border:1px solid rgba(255,190,90,.55);border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.04) inset,0 0 30px rgba(255,157,0,.18);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:16px 20px}
+#home,#lobby,#tpick,#end{margin-top:12px}
+h1{background:linear-gradient(180deg,#fff3b0,#ffb52e 55%,#ff7a1a);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(3px 3px 0 #7a2200)}
+.sub{opacity:.85;line-height:1.35}
+input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:10px;transition:border-color .15s,box-shadow .15s}
+.btn{border-radius:12px;border:2px solid #fff6;transition:transform .12s,filter .12s,box-shadow .12s}
+.btn:hover:not(:disabled){filter:brightness(1.08);transform:translateY(-1px)}
+.btn:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 #a34a00}
+.btn.alt{background:linear-gradient(#3a44a8,#252c7a);border-color:#8d97ff66}
+.pk,.tk{position:relative;border-radius:12px;background:linear-gradient(180deg,#151a4a,#0b0f2c);border:2px solid #3d4aa8;transition:transform .15s,border-color .15s,box-shadow .15s}
+.pk:hover,.tk:hover{transform:translateY(-3px);border-color:#ffb347;box-shadow:0 8px 18px #0007,0 0 14px #ff9d0088}
+.pk.sel{background:linear-gradient(180deg,#3a2a6a,#1d1645)}
+#picks,#tpicks{gap:10px}
+.bi{position:absolute;top:4px;right:4px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font:700 12px/1 system-ui,sans-serif;font-style:italic;color:#1b1000;background:#ffcf5a;box-shadow:0 1px 4px #0008;cursor:help;z-index:2}
+.bio{display:flex;gap:12px;align-items:flex-start;margin:10px 0 2px;padding:10px 12px;border-radius:12px;background:rgba(255,190,90,.08);border:1px dashed rgba(255,190,90,.45);min-height:58px;font-size:14px;line-height:1.4}
+.bio img{width:56px;height:56px;object-fit:contain;flex:none;filter:drop-shadow(0 2px 3px #000a)}
+.bio b{display:block;font-size:16px;color:#ffcf5a}.bio i{display:block;opacity:.75;font-size:12.5px;font-style:normal;margin-top:3px}
+.bio.empty{opacity:.7;font-style:italic;align-items:center}
+.info{margin-top:12px;border-radius:12px;background:rgba(0,0,0,.22);border:1px solid #ffffff1f;overflow:hidden}
+.info summary{cursor:pointer;list-style:none;padding:10px 14px;font:22px Bangers,sans-serif;letter-spacing:1px;color:#ffcf5a;display:flex;justify-content:space-between;align-items:center}
+.info summary::-webkit-details-marker{display:none}
+.info summary::after{content:"▾";font-family:system-ui;transition:transform .2s}.info[open] summary::after{transform:rotate(180deg)}
+.info .ct{padding:0 16px 12px;line-height:1.5;font-size:15px}.info .ct p{margin:6px 0}
+.tabs{display:flex;gap:10px;flex-wrap:wrap}.tabs .info{flex:1;min-width:240px}
+@media(max-width:600px){#aud{top:auto;bottom:10px;right:10px}.card{padding:12px 14px}h1{font-size:32px}.btn{font-size:21px;padding:4px 16px}}
 </style></head><body>
 <div id="bg"></div>
 <div id="aud"><button id="mute">🔊</button><input id="vol" type="range" min="0" max="100" value="70"></div>
@@ -147,10 +176,21 @@ body.ult::before{top:0}body.ult::after{bottom:0}body.ult::before,body.ult::after
 
  <div id="home" class="card"><h1>⚔️ ĐẤU TRÍ TỪ VỰNG</h1><div class="sub">Nghe – Gõ lại – Chọn nghĩa – Tung chưởng!</div>
   <label>Tên chiến binh</label><input id="nm" maxlength="14" placeholder="Nhập tên">
-  <button class="btn" id="join">Vào phòng</button><button class="btn alt" id="create">Tạo phòng mới</button><button class="btn alt" id="tbtn">🥋 Phòng tập</button></div>
+  <button class="btn" id="join">Vào phòng</button><button class="btn alt" id="create">Tạo phòng mới</button><button class="btn alt" id="tbtn">🥋 Phòng tập</button>
+  <div class="tabs">
+   <!-- ===== SỬA NỘI DUNG 2 MỤC NÀY Ở ĐÂY: mỗi đoạn văn bỏ vào một cặp <p>...</p> ===== -->
+   <details class="info"><summary>📜 Chuyện gì đã xảy ra?</summary><div class="ct">
+    <p>Cốt truyện đang được viết… Hãy quay lại sau nhé!</p>
+    <p>(Chỗ này để kể vì sao các chiến binh lại gặp nhau và đấu bằng từ vựng.)</p>
+   </div></details>
+   <details class="info"><summary>👥 Về chúng tôi</summary><div class="ct">
+    <p>Đấu Trí Từ Vựng là trò chơi luyện tiếng Anh: nghe, gõ lại, chọn nghĩa và tung chưởng hạ đối thủ.</p>
+    <p>(Chỗ này để giới thiệu nhóm làm game và cách liên hệ.)</p>
+   </div></details>
+  </div></div>
 
  <div id="lobby" class="card hidden"><h1>PHÒNG CHỜ</h1>
-  <label>Link mời bạn bè (bấm để copy)</label><input id="lnk" readonly><label>Chọn nhân vật của bạn</label><div class="sub" style="font-size:13px">⏱ Cả hai cùng trả lời: ai đúng và nhanh hơn sẽ gây sát thương = số giây chênh lệch (sai = 0 giây). ⚡ Đúng liên tiếp 3 câu → LIÊN KÍCH (x3, rồi chuỗi reset). 🔥 Đúng liên tiếp 5 câu → tiến hoá dạng 2, sát thương x1.25 (làm tròn lên).</div><div id="picks"></div>
+  <label>Link mời bạn bè (bấm để copy)</label><input id="lnk" readonly><label>Chọn nhân vật của bạn</label><div class="sub" style="font-size:13px">⏱ Cả hai cùng trả lời: ai đúng và nhanh hơn sẽ gây sát thương = số giây chênh lệch (sai = 0 giây). ⚡ Đúng liên tiếp 3 câu → LIÊN KÍCH (x3, rồi chuỗi reset). 🔥 Đúng liên tiếp 5 câu → tiến hoá dạng 2, sát thương x1.25 (làm tròn lên).</div><div id="picks"></div><div class="bio empty" id="pbio">Di chuột vào một nhân vật (hoặc bấm nút ⓘ) để xem tiểu sử.</div>
   <div class="row">
    <div><label>Số lượt</label><input class="cf" id="fn" type="number" min="3" max="200"></div>
    <div><label>Giây mỗi lượt</label><input class="cf" id="fs" type="number" min="5" max="90"></div>
@@ -171,7 +211,7 @@ body.ult::before{top:0}body.ult::after{bottom:0}body.ult::before,body.ult::after
   <div class="pbar"><i id="pb"></i></div>
   <div class="foot"><span id="msg"></span><span id="tm"></span></div></div>
 
- <div id="tpick" class="card hidden"><h1>🥋 PHÒNG TẬP</h1><div class="sub">Chọn nhân vật rồi vào luyện tập – thử mọi chiêu trên hình nộm.</div><div id="tpicks"></div><label>Bản đồ</label><select id="tmap" style="max-width:260px;margin-right:10px"><option value="duel">Quyết Đấu</option><option value="sakura">Đêm Trăng Anh Đào</option></select><button class="btn alt" id="tback">← Quay lại</button></div>
+ <div id="tpick" class="card hidden"><h1>🥋 PHÒNG TẬP</h1><div class="sub">Chọn nhân vật rồi vào luyện tập – thử mọi chiêu trên hình nộm.</div><div id="tpicks"></div><div class="bio empty" id="tbio">Di chuột vào một nhân vật (hoặc bấm nút ⓘ) để xem tiểu sử.</div><label>Bản đồ</label><select id="tmap" style="max-width:260px;margin-right:10px"><option value="duel">Quyết Đấu</option><option value="sakura">Đêm Trăng Anh Đào</option></select><button class="btn alt" id="tback">← Quay lại</button></div>
 
   <div id="train" class="card hidden"><div class="meta"><span>🥋 Phòng tập</span><span class="tag" id="tform"></span></div>
    <div class="sub" style="margin:2px 0 0;font-size:13px">Bấm một chiêu để xem hoạt ảnh trên hình nộm.</div>
@@ -2684,5 +2724,35 @@ NHAN_VAT_MOI.forEach(n=>{
   $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${SPR[F[0].img]}" alt="" draggable="false" style="--w:${F[0].w}"><span>›</span><img class="p2" loading="lazy" src="${SPR[F[1].img]}" alt="" draggable="false" style="--w:${F[1].w}"></div><b>${n.ten}</b><small>${F[0].t} → ${F[1].t}</small></div>`);
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
 });
+</script>
+<script>
+/* ===== TIỂU SỬ NHÂN VẬT: sửa chữ trong ngoặc '...' bên dưới. Tên bên trái phải đúng tên nhân vật trong game. ===== */
+const TIEU_SU={
+ 'Naruto':'Ninja làng Lá ồn ào nhưng không bao giờ bỏ cuộc. (Thêm tiểu sử ở đây.)',
+ 'Sasuke':'Ninja lạnh lùng, đòn đánh nhanh và chính xác. (Thêm tiểu sử ở đây.)',
+ 'Hùng':'Chiến binh đến từ HUST. (Thêm tiểu sử ở đây.)',
+ 'Luffy':'Thuyền trưởng cao su, càng đánh càng hăng. (Thêm tiểu sử ở đây.)',
+ 'Bác Sĩ Duy':'Vị bác sĩ bí ẩn có thể bẻ cong thời gian. (Thêm tiểu sử ở đây.)',
+ 'Eren':'Chiến binh mang sức mạnh Titan. (Thêm tiểu sử ở đây.)'
+};
+(()=>{
+ const tieuSu=n=>TIEU_SU[n]||Object.entries(TIEU_SU).find(([k])=>n&&(n.startsWith(k)||k.startsWith(n)))?.[1]||'Tiểu sử đang được cập nhật.';
+ const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ function show(card){
+  const box=card.closest('.card')?.querySelector('.bio');if(!box)return;
+  const c=CHS[+card.dataset.i];if(!c)return;
+  const img=card.querySelector('img'),forms=(c.F||[]).map(f=>f.t).filter(Boolean).join(' → ');
+  box.classList.remove('empty');
+  box.innerHTML=(img?`<img src="${img.src}" alt="">`:'')+`<div><b>${esc(c.n)}</b>${esc(tieuSu(c.n))}${forms?`<i>Dạng: ${esc(forms)}</i>`:''}</div>`;
+ }
+ function addInfo(root){root.querySelectorAll('.pk,.tk').forEach(k=>{if(!k.querySelector('.bi'))k.insertAdjacentHTML('beforeend','<span class="bi" title="Xem tiểu sử">i</span>')})}
+ ['#picks','#tpicks'].forEach(sel=>{const el=document.querySelector(sel);if(!el)return;
+  addInfo(el);new MutationObserver(()=>addInfo(el)).observe(el,{childList:true});
+  el.addEventListener('mouseover',e=>{const k=e.target.closest('.pk,.tk');if(k)show(k)});
+  el.addEventListener('click',e=>{const k=e.target.closest('.pk');if(k)show(k)});
+ });
+ // nút ⓘ: chỉ xem tiểu sử, không chọn nhân vật (dùng được trên điện thoại)
+ document.addEventListener('click',e=>{const b=e.target.closest('.bi');if(!b)return;e.stopPropagation();e.preventDefault();show(b.closest('.pk,.tk'))},true);
+})();
 </script>
 </body></html>
