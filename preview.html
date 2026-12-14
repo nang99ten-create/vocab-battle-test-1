@@ -1,4 +1,6 @@
-<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Đấu trí từ vựng - Quyết đấu</title>
+<!DOCTYPE html><html lang="vi"><head><script>(()=>{const d=document.createElement('div');d.id='dbg';d.style.cssText='position:fixed;left:0;bottom:0;z-index:99999;background:#000c;color:#0f0;font:12px monospace;padding:4px;max-width:60vw;white-space:pre-wrap';addEventListener('DOMContentLoaded',()=>document.body.appendChild(d));
+const o=AudioBufferSourceNode.prototype.start;AudioBufferSourceNode.prototype.start=function(...a){try{const k=Object.keys(window.__VOB||{}).find(k=>__VOB[k]===this.buffer);d.textContent=(d.textContent+'\n'+(performance.now()/1000).toFixed(1)+'s '+(k||('clip '+this.buffer.duration.toFixed(2)))).split('\n').slice(-8).join('\n')}catch(e){}return o.apply(this,a)};
+const od=BaseAudioContext.prototype.decodeAudioData;window.__VOB={};})()</script><meta charset="utf-8"><title>Đấu trí từ vựng - Quyết đấu</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Bangers&display=swap" rel="stylesheet">
@@ -2800,7 +2802,7 @@ const VO_MAP={
 const VO=(()=>{
  const buf={},ld={},live=new Set(),ch={},WAIT=1500; // ch[kênh]=thời điểm giọng đang phát kết thúc
  let timers=[];
- const load=k=>ld[k]||(ld[k]=(async()=>{const a=ac(),b=await (await fetch(VO_URL[k])).arrayBuffer();return buf[k]=await a.decodeAudioData(b)})().catch(e=>{delete ld[k];console.warn('voice',k,e);return null}));
+ const load=k=>ld[k]||(ld[k]=(async()=>{const a=ac(),b=await (await fetch(VO_URL[k])).arrayBuffer();return (window.__VOB||{})[k]=buf[k]=await a.decodeAudioData(b)})().catch(e=>{delete ld[k];console.warn('voice',k,e);return null}));
  const preload=()=>{Object.keys(VO_URL).reduce((p,k)=>p.then(()=>load(k)),Promise.resolve())};
  const now=()=>performance.now();
  const busy=c=>(ch[c]||0)>now();
