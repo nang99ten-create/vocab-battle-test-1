@@ -3,7 +3,7 @@ const {Server}=require('socket.io');
 const compression=require('compression'); // nén gzip/brotli để tải nhanh hơn
 // SỐ NHÂN VẬT: phải bằng số nhân vật trong mảng CHS của public/index.html.
 // Thêm 1 nhân vật mới -> tăng số này thêm 1.
-const MAX_CHARS=7;
+const MAX_CHARS=8;
 const app=express(),srv=http.createServer(app),io=new Server(srv);
 app.use(compression());
 app.use(express.static(path.join(__dirname,'public')));
