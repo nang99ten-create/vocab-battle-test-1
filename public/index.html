@@ -594,7 +594,7 @@ async function finisher(a,t,r){
   setHp(a,r.hp[a],room.cfg.hp);setHp(t,r.hp[t],room.cfg.hp);
   SFX.finisher();
   if(r.atk===a){SL=1.7;const c=F(a),d=a?-1:1; // đòn cuối quay chậm
-    if(c.sx&&SXM[c.sx].fin)await sxPlay(a,t,r,'fin');else if(c.dz)await dzPlay(a,t,r,'fin');else if(c.lf)await lfPlay(a,t,r,'fin');else if(chs[a]===0)await naruFin(a,t,r);else if(c.hg)await hgPlay(a,t,r,c,1);else if(c.ev)await evFin(a,t,r,c,d);else if(c.sp==='s')await sasAma(a,t,r);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)}
+    if(c.lux)await luxPlay(a,t,r,'fin');else if(c.sx&&SXM[c.sx].fin)await sxPlay(a,t,r,'fin');else if(c.dz)await dzPlay(a,t,r,'fin');else if(c.lf)await lfPlay(a,t,r,'fin');else if(chs[a]===0)await naruFin(a,t,r);else if(c.hg)await hgPlay(a,t,r,c,1);else if(c.ev)await evFin(a,t,r,c,d);else if(c.sp==='s')await sasAma(a,t,r);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)}
     SL=1;await W(900)}
   else showKO();
   if(g!==gen)return;
@@ -602,7 +602,7 @@ async function finisher(a,t,r){
   await collapse(t);await W(900)}
 async function hit(a,t,r){
   SL=1;const c=F(a),d=a?-1:1;
-  if(c.sx&&SXM[c.sx][r.ult?'combo':'hit'])await sxPlay(a,t,r,r.ult?'combo':'hit');else if(c.dz)await dzPlay(a,t,r,r.ult?'combo':'hit');else if(c.lf)await lfPlay(a,t,r,r.ult?'combo':'hit');else if(c.hg)await hgPlay(a,t,r,c,0);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)} // mỗi câu hỏi một kiểu đánh khác nhau
+  if(c.lux)await luxPlay(a,t,r,r.ult?'combo':'hit');else if(c.sx&&SXM[c.sx][r.ult?'combo':'hit'])await sxPlay(a,t,r,r.ult?'combo':'hit');else if(c.dz)await dzPlay(a,t,r,r.ult?'combo':'hit');else if(c.lf)await lfPlay(a,t,r,r.ult?'combo':'hit');else if(c.hg)await hgPlay(a,t,r,c,0);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)} // mỗi câu hỏi một kiểu đánh khác nhau
   await W(1100)}
 // ===== DẠNG TIẾN HOÁ: LIÊN KÍCH + KẾT LIỄU (Naruto Cửu Vĩ / Sasuke Susanoo) =====
 // Khung hình cắt từ bảng sprite (XFD, WebP) -> Blob URL, giải mã trước để không khựng
@@ -2750,6 +2750,7 @@ NHAN_VAT_MOI.forEach(n=>{
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
 });
 </script>
+<script src="/lux.js"></script>
 <script>
 /* ===== TIỂU SỬ NHÂN VẬT: sửa chữ trong ngoặc '...' bên dưới. Tên bên trái phải đúng tên nhân vật trong game. ===== */
 const TIEU_SU={
@@ -2758,7 +2759,8 @@ const TIEU_SU={
  'Hùng HUST':'Chiến binh đến từ HUST. (Thêm tiểu sử ở đây.)',
  'Luffy':'Thuyền trưởng cao su, càng đánh càng hăng. (Thêm tiểu sử ở đây.)',
  'Bác Sĩ Duy':'Vị bác sĩ bí ẩn có thể bẻ cong thời gian. (Thêm tiểu sử ở đây.)',
- 'Eren':'Chiến binh mang sức mạnh Titan. (Thêm tiểu sử ở đây.)'
+ 'Eren':'Chiến binh mang sức mạnh Titan. (Thêm tiểu sử ở đây.)',
+ 'Lux Slight':'Pháp sư ánh sáng đứng từ xa, vung trượng bắn tia sáng và triệu hồi tinh cầu. (Thêm tiểu sử ở đây.)'
 };
 (()=>{
  const tieuSu=n=>TIEU_SU[n]||Object.entries(TIEU_SU).find(([k])=>n&&(n.startsWith(k)||k.startsWith(n)))?.[1]||'Tiểu sử đang được cập nhật.';
