@@ -1416,12 +1416,12 @@ const withCard=async(a,ch)=>{const g=gen;shout(a,'Kết Liễu: '+CARDS[ch].titl
 // =====================================================================
 // ---------- hiệu ứng lướt: vệt mờ kéo dài theo hướng chạy ----------
 const SMC=new Map(),SPAN=.6;
-function smearUrl(img,flip,m){const key=img.src+'|'+flip+m;let u=SMC.get(key);if(u)return u;if(!img.complete||!img.naturalWidth)return null;
+function smearUrl(img,flip,m){const key=img.src+'|'+flip+m;let u=SMC.get(key);if(u!==undefined)return u||null;if(!img.complete||!img.naturalWidth)return null;
   const h=Math.min(150,img.naturalHeight),w=img.naturalWidth*h/img.naturalHeight,c=document.createElement('canvas');c.width=Math.ceil(w*(1+SPAN));c.height=h;const x=c.getContext('2d');
   for(let j=0;j<=12;j++){const q=j/12,ox=SPAN*w*(m>0?q:1-q);x.globalAlpha=.03+.12*q*q;x.save();x.translate(ox+(flip<0?w:0),0);x.scale(flip<0?-1:1,1);x.drawImage(img,0,0,w,h);x.restore()}
   x.globalAlpha=1;for(let i=0;i<7;i++){const y=h*(.18+.11*i+.05*((i*7)%3)),tail=m>0?0:c.width,head=m>0?c.width*.72:c.width*.28,l=x.createLinearGradient(tail,0,head,0);
     l.addColorStop(0,'rgba(255,255,255,0)');l.addColorStop(1,'rgba(255,255,255,.8)');x.fillStyle=l;x.fillRect(Math.min(tail,head),y,Math.abs(head-tail),i%2?1.5:2.5)}
-  u=c.toDataURL();SMC.set(key,u);return u}
+  try{u=c.toDataURL()}catch(e){u=''}SMC.set(key,u);return u||null}
 function smearTrack(get,ms,d,alive){
   const fx=$('#fx'),t0=performance.now();let el=null,px=null,last=t0,op=0;
   const step=now=>{const dt=Math.max(8,now-last);last=now;const run=now-t0<ms&&(!alive||alive()),img=run&&get();let v=0;
