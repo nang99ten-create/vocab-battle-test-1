@@ -2797,6 +2797,9 @@ const VO_MAP={
  Sasuke:{pick:'sasuke_pick',evo:'sasuke_evo',fin1:'sasuke_fin1',fin2:'sasuke_fin2'},
  Eren:{pick:'eren_pick',evo:'eren_evo'},
  Luffy:{pick:'luffy_pick',evo:'luffy_evo',after_evo:'luffy_laugh',hit2:'luffy_hit2',combo1:'luffy_combo1',combo2:'luffy_combo2',fin1:'luffy_fin1',fin2:'luffy_fin2'}};
+// Giọng nào cần khớp đúng khoảnh khắc trong chiêu: đợi dòng chữ tên chiêu hiện ra rồi mới nói
+// (nếu chữ không hiện trong thời gian chờ thì vẫn nói, không bao giờ bỏ mất giọng).
+const VO_CUE={luffy_combo1:[/GATLING/i,4000],luffy_fin1:[/BAZOOKA/i,7000],sasuke_fin1:[/AMATERASU/i,4000]};
 const VO=(()=>{
  const buf={},ld={},live=new Set(),ch={},WAIT=1500; // ch[kênh]=thời điểm giọng đang phát kết thúc
  let timers=[];
@@ -2819,14 +2822,21 @@ const VO=(()=>{
   drop(){timers.forEach(clearTimeout);timers=[];for(const c in ch)if(ch[c]>now()){/* giọng đang phát vẫn nói hết */}},
   stop(){timers.forEach(clearTimeout);timers=[];live.forEach(s=>{try{s.stop()}catch(e){}});live.clear();for(const c in ch)ch[c]=0}}})();
 const voCh=i=>(CHS[chs[i]]||{n:'?'}).n+'#'+i; // mỗi người chơi một kênh giọng
+let voCues=[];
+function voSay(i,k,o){if(!k)return;const q=VO_CUE[k];if(!q)return VO.play(voCh(i),k,o);
+ const c={i,k,o,re:q[0],ch:voCh(i)};c.t=setTimeout(()=>voFire(c),q[1]);voCues.push(c)}
+function voFire(c){if(!voCues.includes(c))return;clearTimeout(c.t);voCues=voCues.filter(x=>x!==c);VO.play(c.ch,c.k,c.o)}
+function voText(t,a){voCues.filter(c=>c.re.test(t)&&(a===undefined||a===c.i)).forEach(voFire)}
 // tải trước sau lần chạm đầu tiên (trình duyệt chỉ cho phát âm thanh sau khi người chơi bấm)
 ['pointerdown','keydown'].forEach(ev=>addEventListener(ev,()=>{try{VO.preload()}catch(e){}},{once:true,capture:true}));
 $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
-{const h=hit,f=finisher,e=evolve,rv=rasVoice,sp=speak,rs=reset;
+{const h=hit,f=finisher,e=evolve,rv=rasVoice,sp=speak,rs=reset,bt=bigText,sh=shout;
+ bigText=(t,...x)=>{try{voText(String(t))}catch(e){}return bt(t,...x)};
+ shout=(a,t,...x)=>{try{voText(String(t),a)}catch(e){}return sh(a,t,...x)};
  hit=async(a,t,r)=>{const g=gen;await choAnh(chs[a]);if(g!==gen)return;
-  VO.play(voCh(a),VO.key(a,(r&&r.ult?'combo':'hit')+lvs[a]));return h(a,t,r)};
+  voSay(a,VO.key(a,(r&&r.ult?'combo':'hit')+lvs[a]));return h(a,t,r)};
  finisher=async(a,t,r)=>{const g=gen;await choAnh(chs[a]);if(g!==gen)return;
-  if(r&&r.atk===a)VO.play(voCh(a),VO.key(a,'fin'+lvs[a]),{max:2500});return f(a,t,r)};
+  if(r&&r.atk===a)voSay(a,VO.key(a,'fin'+lvs[a]),{max:2500});return f(a,t,r)};
  evolve=async(i,lv)=>{await choAnh(chs[i]);const c=voCh(i);
   VO.play(c,VO.key(i,'evo'),{max:2500}).then(end=>{const k=VO.key(i,'after_evo'),r=RS&&!RS.done?RS.r:null;
    // tiếng cười Gear 5 dài: chỉ nối vào khi lượt này Luffy không ra đòn (để không đè lên giọng chiêu)
@@ -2834,7 +2844,7 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
   return e(i,lv)};
  rasVoice=()=>{if(VO.name('Naruto'))return;return rv()};      // đã có giọng Naruto mới thì không hô "Rasengan" chồng lên
  speak=w=>{if(VO.any()&&!(cur&&w===cur.w))return;return sp(w)}; // không đọc tên chiêu đè lên giọng nhân vật
- reset=(...x)=>{VO.drop();return rs(...x)}}
+ reset=(...x)=>{VO.drop();voCues.forEach(c=>clearTimeout(c.t));voCues=[];return rs(...x)}}
 // bấm chọn nhân vật ở phòng chờ và phòng tập
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500})});
