@@ -155,19 +155,24 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
 .bio img{width:56px;height:56px;object-fit:contain;flex:none;filter:drop-shadow(0 2px 3px #000a)}
 .bio b{display:block;font-size:16px;color:#ffcf5a}.bio i{display:block;opacity:.75;font-size:12.5px;font-style:normal;margin-top:3px}
 .bio.empty{opacity:.7;font-style:italic;align-items:center}
-.info{margin-top:12px;border-radius:12px;background:rgba(0,0,0,.22);border:1px solid #ffffff1f;overflow:hidden}
-.info summary{cursor:pointer;list-style:none;padding:10px 14px;font:22px Bangers,sans-serif;letter-spacing:1px;color:#ffcf5a;display:flex;justify-content:space-between;align-items:center}
-.info summary::-webkit-details-marker{display:none}
-.info summary::after{content:"▾";font-family:system-ui;transition:transform .2s}.info[open] summary::after{transform:rotate(180deg)}
-.info .ct{padding:0 16px 12px;line-height:1.5;font-size:15px}.info .ct p{margin:6px 0}
-.tabs{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}.tabs .info{flex:1;min-width:240px}
 @media(max-width:600px){#aud{top:auto;bottom:10px;right:10px}body{padding-bottom:64px}.card{padding:12px 14px}h1{font-size:32px}.btn{font-size:21px;padding:4px 16px}}
+.homenav{display:none;position:absolute;top:10px;left:50%;transform:translateX(-50%);z-index:30;gap:10px;flex-wrap:wrap;justify-content:center;width:max-content;max-width:94%}
+#stage.home .homenav{display:flex}
+.homenav button{cursor:pointer;font:20px Bangers,sans-serif;letter-spacing:1px;color:#ffe9a8;background:linear-gradient(#2a1f55e6,#140f33e6);border:2px solid #ffcf5a;border-radius:999px;padding:6px 16px;box-shadow:0 3px 0 #0008,0 0 14px #ffcf5a55;transition:transform .15s,box-shadow .15s}
+.homenav button:hover{transform:translateY(-2px);box-shadow:0 5px 0 #0008,0 0 22px #ffcf5a99}
+.infod{max-width:min(560px,92vw);width:100%;border:2px solid #ffcf5a;border-radius:16px;background:linear-gradient(#24194d,#120c2b);color:#f3ecff;padding:18px 20px 16px;box-shadow:0 10px 40px #000c}
+.infod::backdrop{background:#0009;backdrop-filter:blur(2px)}
+.infod h2{margin:0 30px 8px 0;font:28px Bangers,sans-serif;letter-spacing:1px;color:#ffcf5a}
+.infod .ct{line-height:1.55;font-size:16px;max-height:60vh;overflow:auto}.infod .ct p{margin:6px 0}
+.infod .x{position:absolute;top:10px;right:12px;background:none;border:0;color:#ffcf5a;font-size:22px;cursor:pointer}
+@media(max-width:600px){.homenav{top:6px;gap:6px}.homenav button{font-size:15px;padding:4px 10px}}
 </style></head><body>
 <div id="bg"></div>
 <div id="aud"><button id="mute">🔊</button><input id="vol" type="range" min="0" max="100" value="70"></div>
 <div id="lines"></div><div id="flash"></div><div id="vig"></div><div id="ko">K.O.!</div><div id="big"></div>
 <div class="wrap">
  <div id="stage">
+  <div class="homenav"><button data-d="dStory">📜 Chuyện gì đã xảy ra?</button><button data-d="dAbout">👥 Về chúng tôi</button></div>
   <div class="hpw"><span class="nm" id="n0">…</span><div class="hp"><i id="h0"></i></div><span id="t0"></span><div class="sk" id="s0"></div></div>
   <div class="hpw r"><span class="nm" id="n1">…</span><div class="hp"><i id="h1"></i></div><span id="t1"></span><div class="sk" id="s1"></div></div>
   <div id="shout"></div>
@@ -177,17 +182,16 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
  <div id="home" class="card"><h1>⚔️ ĐẤU TRÍ TỪ VỰNG</h1><div class="sub">Nghe – Gõ lại – Chọn nghĩa – Tung chưởng!</div>
   <label>Tên chiến binh</label><input id="nm" maxlength="14" placeholder="Nhập tên">
   <button class="btn" id="join">Vào phòng</button><button class="btn alt" id="create">Tạo phòng mới</button><button class="btn alt" id="tbtn">🥋 Phòng tập</button>
-  <div class="tabs">
-   <!-- ===== SỬA NỘI DUNG 2 MỤC NÀY Ở ĐÂY: mỗi đoạn văn bỏ vào một cặp <p>...</p> ===== -->
-   <details class="info"><summary>📜 Chuyện gì đã xảy ra?</summary><div class="ct">
+  </div>
+  <!-- ===== SỬA NỘI DUNG 2 MỤC NÀY Ở ĐÂY: mỗi đoạn văn bỏ vào một cặp <p>...</p> ===== -->
+  <dialog class="infod" id="dStory"><button class="x" aria-label="Đóng">✕</button><h2>📜 Chuyện gì đã xảy ra?</h2><div class="ct">
     <p>Cốt truyện đang được viết… Hãy quay lại sau nhé!</p>
     <p>(Chỗ này để kể vì sao các chiến binh lại gặp nhau và đấu bằng từ vựng.)</p>
-   </div></details>
-   <details class="info"><summary>👥 Về chúng tôi</summary><div class="ct">
+   </div></dialog>
+  <dialog class="infod" id="dAbout"><button class="x" aria-label="Đóng">✕</button><h2>👥 Về chúng tôi</h2><div class="ct">
     <p>Đấu Trí Từ Vựng là trò chơi luyện tiếng Anh: nghe, gõ lại, chọn nghĩa và tung chưởng hạ đối thủ.</p>
     <p>(Chỗ này để giới thiệu nhóm làm game và cách liên hệ.)</p>
-   </div></details>
-  </div></div>
+   </div></dialog>
 
  <div id="lobby" class="card hidden"><h1>PHÒNG CHỜ</h1>
   <label>Link mời bạn bè (bấm để copy)</label><input id="lnk" readonly><label>Chọn nhân vật của bạn</label><div class="sub" style="font-size:13px">⏱ Cả hai cùng trả lời: ai đúng và nhanh hơn sẽ gây sát thương = số giây chênh lệch (sai = 0 giây). ⚡ Đúng liên tiếp 3 câu → LIÊN KÍCH (x3, rồi chuỗi reset). 🔥 Đúng liên tiếp 5 câu → tiến hoá dạng 2, sát thương x1.25 (làm tròn lên).</div><div id="picks"></div><div class="bio empty" id="pbio">Di chuột vào một nhân vật (hoặc bấm nút ⓘ) để xem tiểu sử.</div>
@@ -2770,5 +2774,11 @@ const TIEU_SU={
  // nút ⓘ: chỉ xem tiểu sử, không chọn nhân vật (dùng được trên điện thoại)
  document.addEventListener('click',e=>{const b=e.target.closest('.bi');if(!b)return;e.stopPropagation();e.preventDefault();show(b.closest('.pk,.tk'))},true);
 })();
+</script>
+<script>
+// ===== 2 mục "Chuyện gì đã xảy ra?" và "Về chúng tôi": nút ngay trên khung cảnh, bấm mở bảng =====
+document.querySelectorAll('.homenav button').forEach(b=>b.onclick=()=>{const d=$('#'+b.dataset.d);if(d.showModal)d.showModal();else d.setAttribute('open','')});
+document.querySelectorAll('.infod').forEach(d=>{d.querySelector('.x').onclick=()=>d.close?d.close():d.removeAttribute('open');
+  d.addEventListener('click',e=>{if(e.target===d)d.close()})});
 </script>
 </body></html>
