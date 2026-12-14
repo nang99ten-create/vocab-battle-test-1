@@ -215,7 +215,7 @@ const mdCombo=(a,t,r)=>mdRun(a,t,r,async S=>{
 
 // ================= KẾT LIỄU: Vạn Thú Dạ Yến =================
 const mdFin=(a,t,r)=>mdRun(a,t,r,async S=>{
-  const {me,P,d,K,cat,clip,smoke,tap,gT,pt,HT,fm,c,glow,add,SW,SH,X,footY}=S;
+  const {me,P,d,K,cat,clip,smoke,tap,gT,pt,HT,fm,c,glow,add,SW,SH,X,footY,T}=S;
   document.body.classList.add('ult');
   // màn hình tối dần, chỉ còn đôi mắt tím của mèo đen
   const dark=add(document.createElement('div'));
