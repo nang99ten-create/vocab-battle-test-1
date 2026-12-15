@@ -26,7 +26,8 @@ for(let i=1;i<=6;i++){
   YX['pl'+i]={src:YU('pl'+i),w:254,h:336,ax:133.5,ay:326};            // cột băng bên trái / phải: chân giữa thân
   YX['pr'+i]={src:YU('pr'+i),w:250,h:328,ax:136.5,ay:322};
 }
-for(let i=1;i<=4;i++)YX['cb'+i]={src:YU('cb'+i),w:440,h:381,ax:249.5,ay:374};   // khối băng đã ép lại
+for(let i=1;i<=4;i++)YX['cb'+i]={src:YU('cb'+i),w:440,h:381,ax:249.5,ay:347};   // khối băng đã ép lại
+YX.cb4={src:YU('cb4'),w:380,h:381,ax:210,ay:317};                              // khung cuối: ảnh khác cỡ, chân khối nằm cao hơn -> neo đúng chân, nếu không khối sẽ lơ lửng
 Object.assign(YX,{
   ml:{src:YU('ml'),w:159,h:232,ax:88.5,ay:227},mr:{src:YU('mr'),w:166,h:232,ax:73.5,ay:226},
   sp:{src:YU('sp'),w:1025,h:363,ax:1024,ay:173},                       // giáo băng: ax,ay = mũi giáo
@@ -409,7 +410,7 @@ async function ytFin(a,t,r){
     me.show('c5',60);await K.P(150);
     me.show('c6',60);await K.P(190);
     // chạm nhau: loé sáng, khối băng vỡ ra mảnh nhỏ bắn tung toé, kẻ địch khuất hẳn
-    const BX=E.x,blk=[1,2,3,4].map(i=>K.spr('cb'+i,{x:BX,y:gT,s:1,sx:Wb/YB.cb[0],sy:Hb/YB.cb[1],flip:1,z:12}));
+    const BX=E.x,blk=[1,2,3,4].map(i=>K.spr('cb'+i,{x:BX,y:gT,s:1,sx:Wb/YB.cb[0]*(i==4?1.02:1),sy:Hb/YB.cb[1]*(i==4?1.07:1),flip:1,z:12}));
     ML.remove();MR.remove();
     T.classList.add('down');T.animate([{opacity:0},{opacity:0}],{duration:1,fill:'forwards'});K.unchill();
     blk[0].style.opacity=1;K.sfx('boom');K.flashB(300,.6);shakeStage();K.hitFx(part[0],0,'#9fe3ff');
