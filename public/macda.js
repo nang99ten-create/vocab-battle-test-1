@@ -10,7 +10,7 @@
  *  - Nhân vật này KHÔNG có dạng tiến hoá: hai "dạng" dùng chung một hình.
  *  Ảnh nằm ở /sprites/macda/{char,fx}/*.webp ; đổi MDV khi thay ảnh để trình duyệt tải lại.
  * ===================================================================== */
-const MDV='1';
+const MDV='2';
 const MDI={idle:'/sprites/macda/idle.webp?v='+MDV,w:221,h:342,ax:(125-24)/221,card:'/sprites/macda/the.webp?v=61026e2c'};
 const MDSK=window.ShadowSkills;
 
@@ -52,7 +52,7 @@ function mdCanvases(){
 const MDCUE={
   hit:[[.35,'whoosh'],[1.35,'whoosh'],[2.4,'cast'],[2.8,'rumble']],
   combo:[[.7,'charge'],[1.9,'whoosh'],[3.2,'fly'],[4.5,'whoosh'],[5.6,'charge'],[6.0,'boom']],
-  fin:[[.2,'charge'],[3.0,'cast'],[4.6,'rumble'],[5.2,'fly'],[6.9,'charge'],[7.8,'boom']]};
+  fin:[[.2,'charge'],[1.55,'whoosh'],[2.1,'cast'],[3.9,'rumble'],[5.0,'cast'],[5.02,'shake'],[5.7,'fly'],[6.55,'fly'],[7.05,'charge'],[7.9,'fly'],[7.92,'shake'],[8.2,'boom'],[9.3,'rumble']]};
 
 // ---------- chạy một đòn ----------
 async function mdPlay(a,t,r,kind){
@@ -62,7 +62,7 @@ async function mdPlay(a,t,r,kind){
     s=IH/(MDI.h*MDSK.CHAR_SCALE),dist=Math.max(200,(pt.x-X)*d),
     st=$('#stage'),fr=$('#fx').getBoundingClientRect(),sr=st.getBoundingClientRect();
   const ov=mdCanvases();
-  const L={x:X,y:footY,s,dir:d,dist,vx:sr.left-fr.left+sr.width/2,vy:sr.top-fr.top+sr.height/2};
+  const L={x:X,y:footY,s,dir:d,dist,vx:sr.left-fr.left+sr.width/2,vy:sr.top-fr.top+sr.height/2,vl:sr.left-fr.left,vt:sr.top-fr.top,vw:sr.width,vh:sr.height};
   const sk=({hit:MDSK.NORMAL,combo:MDSK.COMBO,fin:MDSK.FINISHER})[kind];
   // chia sát thương cho từng nhịp theo tỉ lệ của engine
   const hs=sk.hits,tot=hs.reduce((q,h)=>q+(h.dmg>=9999?0:h.dmg),0);let left=r.dmg;
@@ -86,9 +86,9 @@ async function mdPlay(a,t,r,kind){
     const fl=Math.min(1,e.flash||0),tn=e.tint||0;
     T.style.filter=(fl>.02||tn>.02)?`brightness(${1+fl*1.2+tn*-.25}) saturate(${1-fl*.5}) drop-shadow(0 0 ${6+fl*14}px rgba(160,90,255,${Math.min(1,fl+tn*.8)}))`:'';
     // âm thanh / chữ theo mốc thời gian
-    while(cues.length&&tt>=cues[0][0]){const q=cues.shift();SFX[q[1]]&&SFX[q[1]]()}
+    while(cues.length&&tt>=cues[0][0]){const q=cues.shift();if(q[1]==='shake')shakeStage();else SFX[q[1]]&&SFX[q[1]]()}
     while(shouts.length&&tt>=shouts[0][0]){shout(a,shouts.shift()[1],1)}
-    if(kind==='fin'&&!bigDone&&tt>=1.6){bigDone=true;bigText('✦ VẠN THÚ DẠ YẾN ✦','#d9c2ff',1900)}
+    if(kind==='fin'&&!bigDone&&tt>=3.6){bigDone=true;bigText('✦ VẠN THÚ DẠ YẾN ✦','#d9c2ff',1900)}
   };
   try{
     await ov.api.play(sk,L,{

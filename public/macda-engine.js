@@ -12,6 +12,7 @@
   let EX0 = 900;           // enemy home x
   const CS = 1.2;            // character scale
   const FXS = CS / 2;        // fx assets are 2x -> same visual scale as the character
+  const AN = 1.3;            // summoned animals of the combo are 30% bigger than the original art
   const MAN = window.BATTLE_MANIFEST;
   let OV = null;                     // overlay (in-game) mode state; null = standalone preview
   const FULL = c => c.fillRect(-6000, -6000, 14000, 14000);   // covers the whole screen at any transform
@@ -95,7 +96,7 @@
   // fx: anchor (ax,ay) = fraction of the sprite's content box that is placed at (x,y)
   function drawFx(c, name, x, y, o = {}) {
     const im = IM['fx/' + name], m = MAN.fx[name]; if (!im || !m) return;
-    const cw = m.w - 2 * m.pad, ch = m.h - 2 * m.pad, s = FXS * (o.s || 1);
+    const cw = m.w - 2 * m.pad, ch = m.h - 2 * m.pad, s = FXS * (o.s || 1) * (m.k || 1);
     const ax = o.ax == null ? .5 : o.ax, ay = o.ay == null ? 1 : o.ay;
     c.save(); c.translate(x, y); if (o.rot) c.rotate(o.rot);
     c.scale((o.flip ? -1 : 1) * s, s * (o.sy || 1)); c.globalAlpha = o.a == null ? 1 : o.a;
@@ -366,43 +367,52 @@
       // ---- step 1 : ground turns to shadow (UNDER enemy) ----
       const g = [[1.0, 'c_ground_g1', 1.6], [1.18, 'c_ground_g2', 1.6], [1.34, 'c_ground_g3', 1.7], [1.52, 'c_ground_g4', 1.7], [1.8, 'c_ground_g5', 1.7]];
       { const [n] = pickFrame(t, g.map(a => [a[0], a[1]])); if (t >= 1.0 && t < 2.9) { const sc = g.find(a => a[1] === n)[2]; drawFx(c, n, EX0, EY + 10, { s: sc, a: seg(t, 1.0, 1.08) * (1 - seg(t, 2.5, 2.9)), glow: 'rgba(130,60,230,.7)', gb: 30 }); } }
+      // night-spike burst (step 5): its back half sits behind the enemy
+      const gx5 = groundX(5.8), cy5 = EY - 150 + e.y * .55;
+      const spU = seg(t, 5.94, 6.14), spLife = seg(t, 6.5, 7.1);
+      const spR = Math.max(270, Math.min(400, OV ? OV.right - gx5 + 170 : 520));          // radius, kept (mostly) inside the stage
+      const spS = spU > 0 ? (.1 + (spR * 2 / (818 * FXS) - .1) * eOut(spU)) * (1 + .1 * seg(t, 6.14, 7.1)) : 0;
+      if (spU > 0 && spLife < 1) drawFx(c, 'g_spikes', gx5, cy5, { s: spS * .9, ax: .5, ay: .5, rot: .3 - .2 * seg(t, 5.94, 7.1), a: (1 - spLife) * .9, glow: 'rgba(150,70,255,.9)', gb: 40 });
       drawEnemyLayerBeforeFx(R, e, EX0, EY);
 
       // ---- wolves (step 2) – drawn at the enemy's feet ----
       const wk = [[1.96, 'c_wolf_w0'], [2.1, 'c_wolf_w1'], [2.25, 'c_wolf_w2'], [2.4, 'c_wolf_w3'], [2.56, 'c_wolf_w4'], [2.78, 'c_wolf_w5']];
-      if (t >= 1.96 && t < 3.0) { const [n] = pickFrame(t, wk); drawFx(c, n, EX0, EY + 8, { s: 1.5, ay: .96, a: seg(t, 1.96, 2.04) * (1 - seg(t, 2.8, 3.0)), glow: 'rgba(160,80,255,.75)', gb: 34 }); }
+      if (t >= 1.96 && t < 3.0) { const [n] = pickFrame(t, wk); drawFx(c, n, EX0, EY + 8, { s: 1.5 * AN, ay: .96, a: seg(t, 1.96, 2.04) * (1 - seg(t, 2.8, 3.0)), glow: 'rgba(160,80,255,.75)', gb: 34 }); }
       burst(c, t, 2.27, EX0, EY - 120, { n: 26, life: .8, speed: 520, color: 'rgba(200,140,255,1)', type: 'shard', size: 9, seed: 7 });
       slash(c, EX0 - 20, EY - 150, -1.2, 230, seg(t, 2.42, 2.7), { claws: 2, w: 30 });
 
       // ---- raven (step 3) – hits the airborne enemy ----
       const rk = [[3.04, 'c_raven_r0'], [3.2, 'c_raven_r1'], [3.36, 'c_raven_r2'], [3.5, 'c_raven_r3'], [3.7, 'c_raven_r4'], [3.88, 'c_raven_r5']];
-      if (t >= 3.04 && t < 4.2) { const [n] = pickFrame(t, rk); drawFx(c, n, EX0 + 10, EY - 290 + 30 * (1 - seg(t, 3.04, 3.3)), { s: 1.6, ax: .5, ay: .5, a: seg(t, 3.04, 3.14) * (1 - seg(t, 3.98, 4.2)), glow: 'rgba(160,80,255,.7)', gb: 32 }); }
+      if (t >= 3.04 && t < 4.2) { const [n] = pickFrame(t, rk); drawFx(c, n, EX0 + 10, EY - 290 + 30 * (1 - seg(t, 3.04, 3.3)), { s: 1.6 * AN, ax: .5, ay: .5, a: seg(t, 3.04, 3.14) * (1 - seg(t, 3.98, 4.2)), glow: 'rgba(160,80,255,.7)', gb: 32 }); }
       burst(c, t, 3.52, EX0 + 60, EY - 250, { n: 28, life: .9, speed: 480, ang: 0, spread: 2.4, color: 'rgba(200,140,255,1)', type: 'shard', size: 9, seed: 8 });
       slash(c, EX0 + 30, EY - 250, .2, 250, seg(t, 3.5, 3.78), { claws: 3, w: 34, gap: 24 });
 
       // ---- panther (step 4) ----
       const gx4 = groundX(4.6);
-      if (t >= 4.28 && t < 4.44) drawFx(c, 'c_panther_p0', gx4 - 30, EY + 8, { s: 1.35, a: seg(t, 4.28, 4.34), ax: .5, ay: 1, glow: 'rgba(150,70,255,.7)' });
-      if (t >= 4.44 && t < 4.6) drawFx(c, 'c_panther_p1', gx4 - 70, EY - 190, { s: 1.5, ax: .5, ay: .5, glow: 'rgba(190,120,255,1)', gb: 40 });
-      if (t >= 4.6 && t < 4.74) { const u = seg(t, 4.6, 4.74); drawFx(c, 'c_panther_p2', lerp(gx4 - 250, gx4 - 130, u), lerp(EY - 330, EY - 250, u), { s: 1.55, ax: .8, ay: .5, glow: 'rgba(170,90,255,.9)', gb: 40 }); }
-      if (t >= 4.74 && t < 4.88) { const u = seg(t, 4.74, 4.88); drawFx(c, 'c_panther_p3', lerp(gx4 - 130, gx4 + 10, eIn(u)), lerp(EY - 250, EY - 130, eIn(u)), { s: 1.65, ax: .8, ay: .5, glow: 'rgba(170,90,255,.9)', gb: 46 }); }
-      if (t >= 4.88 && t < 5.12) drawFx(c, 'c_panther_p4', gx4 + 40, EY + 12, { s: 1.65, ax: .86, ay: .98, glow: 'rgba(200,140,255,1)', gb: 50 });
-      if (t >= 5.12 && t < 5.5) drawFx(c, 'c_panther_p5', gx4 + 30, EY + 8, { s: 1.6, ax: .86, ay: .98, a: 1 - seg(t, 5.2, 5.5), glow: 'rgba(150,70,255,.6)' });
+      if (t >= 4.28 && t < 4.44) drawFx(c, 'c_panther_p0', gx4 - 30, EY + 8, { s: 1.35 * AN, a: seg(t, 4.28, 4.34), ax: .5, ay: 1, glow: 'rgba(150,70,255,.7)' });
+      if (t >= 4.44 && t < 4.6) drawFx(c, 'c_panther_p1', gx4 - 70, EY - 190, { s: 1.5 * AN, ax: .5, ay: .5, glow: 'rgba(190,120,255,1)', gb: 40 });
+      if (t >= 4.6 && t < 4.74) { const u = seg(t, 4.6, 4.74); drawFx(c, 'c_panther_p2', lerp(gx4 - 250, gx4 - 130, u), lerp(EY - 330, EY - 250, u), { s: 1.55 * AN, ax: .8, ay: .5, glow: 'rgba(170,90,255,.9)', gb: 40 }); }
+      if (t >= 4.74 && t < 4.88) { const u = seg(t, 4.74, 4.88); drawFx(c, 'c_panther_p3', lerp(gx4 - 130, gx4 + 10, eIn(u)), lerp(EY - 250, EY - 130, eIn(u)), { s: 1.65 * AN, ax: .8, ay: .5, glow: 'rgba(170,90,255,.9)', gb: 46 }); }
+      if (t >= 4.88 && t < 5.12) drawFx(c, 'c_panther_p4', gx4 + 40, EY + 12, { s: 1.65 * AN, ax: .86, ay: .98, glow: 'rgba(200,140,255,1)', gb: 50 });
+      if (t >= 5.12 && t < 5.5) drawFx(c, 'c_panther_p5', gx4 + 30, EY + 8, { s: 1.6 * AN, ax: .86, ay: .98, a: 1 - seg(t, 5.2, 5.5), glow: 'rgba(150,70,255,.6)' });
       slash(c, gx4 + 10, EY - 90, -1.15, 200, seg(t, 4.9, 5.15), { claws: 3, w: 32, gap: 26 });
       burst(c, t, 4.9, gx4 + 20, EY - 10, { n: 22, life: .7, speed: 420, ang: -Math.PI / 2, spread: 2.6, color: 'rgba(200,140,255,1)', type: 'shard', size: 9, seed: 9 });
       ring(c, gx4, EY, 210, seg(t, 4.9, 5.35));
 
-      // ---- spikes (step 5) ----
-      const gx5 = groundX(5.8);
-      const kk = [[5.55, 'c_spike_k0'], [5.8, 'c_spike_k1'], [5.96, 'c_spike_k2'], [6.12, 'c_spike_k3'], [6.36, 'c_spike_k4'], [6.55, 'c_spike_k5']];
-      if (t >= 5.55 && t < 7.0) {
-        const [n] = pickFrame(t, kk);
-        const bottom = (n === 'c_spike_k0' || n === 'c_spike_k1');
-        drawFx(c, n, gx5, bottom ? EY - 100 : EY + 10, { s: bottom ? 1.55 : 1.3, ax: .5, ay: bottom ? .5 : 1, a: (bottom ? 1 : .82) * seg(t, 5.55, 5.7) * (1 - seg(t, 6.7, 7.0)), glow: 'rgba(170,90,255,.9)', gb: 46 });
-        if (bottom) drawFx(c, n, gx5, EY - 100, { s: 1.55, ax: .5, ay: .5, a: .5 * seg(t, 5.55, 5.7), add: true });
+      // ---- step 5 : the burst of night spikes (front half; the back half was drawn behind the enemy) ----
+      if (spU > 0 && spLife < 1) {
+        const sa = 1 - spLife;
+        drawFx(c, 'g_spikes', gx5, cy5, { s: spS, ax: .5, ay: .5, rot: -.12 + .22 * seg(t, 5.94, 7.1), a: sa, glow: 'rgba(200,140,255,.95)', gb: 54 });
+        drawFx(c, 'g_spikes', gx5, cy5, { s: spS * .62, ax: .5, ay: .5, rot: .5 - .4 * seg(t, 5.94, 7.1), a: .55 * sa, add: true });
+        glow(c, gx5, cy5, spR * .9 * (1 - seg(t, 6.1, 6.6)), WHITEP, .85 * (1 - seg(t, 6.1, 6.6)) * spU);
       }
-      burst(c, t, 6.12, gx5, EY - 160, { n: 34, life: 1, speed: 560, color: 'rgba(200,140,255,1)', type: 'shard', size: 10, seed: 11 });
-      ring(c, gx5, EY, 280, seg(t, 6.12, 6.7), '190,120,255', 12);
+      // charge-up: the darkness collapses into one point on the enemy before it detonates
+      if (t >= 5.5 && t < 5.96) { const u = seg(t, 5.5, 5.96); glow(c, gx5, cy5, 30 + 170 * (1 - u) * (1 - u), VIOLET, .8 * u + .1); glow(c, gx5, cy5, 18 + 26 * u, WHITEP, u); smokeBlob(c, gx5, cy5, 70 * (1 - u * .5), .6 * u); }
+      burst(c, t, 6.12, gx5, cy5, { n: 44, life: 1.1, speed: 700, color: 'rgba(200,140,255,1)', type: 'shard', size: 12, seed: 11 });
+      burst(c, t, 6.12, gx5, EY - 20, { n: 16, life: 1.0, speed: 220, ang: -Math.PI / 2, spread: 3, size: 34, type: 'smoke', grav: -30, seed: 12 });
+      ring(c, gx5, EY, 360, seg(t, 6.12, 6.8), '190,120,255', 14);
+      ring(c, gx5, EY, 240, seg(t, 6.16, 6.7), '230,190,255', 8);
+      rays(c, gx5, cy5, seg(t, 6.12, 6.5), 20, 760);
 
       // ---- caster ----
       const pk = [[0, 'c7_5'], [.2, 'c7_0'], [.5, 'c7_1'], [.8, 'c7_2'], [1.0, 'c7_3'], [1.55, 'c7_4'], [1.68, 'c4_0'], [1.82, 'c4_1'], [1.96, 'c4_2'], [2.12, 'c4_3'], [2.7, 'c4_4'], [2.95, 'c4_5'],
@@ -425,118 +435,214 @@
   function drawEnemyLayerBeforeFx(R, e, x, y) { drawEnemy(R.c, x, y, e); }
 
   /* =======================================================================
-   *  SKILL 3 — FINISHER
+   *  SKILL 3 — FINISHER  "Dạ Long"
+   *   0.0  she raises her hand
+   *   1.5  she sweeps her arm → the screen blacks out and a river of night mist runs across it
+   *   3.2  the light returns, the mist is gone
+   *   3.95 a shadow vortex opens, the WHOLE dragon rises out of it and roars (5.0)
+   *   5.7  shot 1 · 6.55 shot 2 · 7.9 fully-charged shot → blast + explosion on the enemy
+   *   8.8  the dragon dissolves and sinks back into the night
    * ===================================================================== */
+  const DRG = { w: 803, h: 765, base: [.55, .94], muzzle: [.695, .309], orb: [.664, .288], eye: [.608, .2435] };
+  const DOFF = [];                                   // offscreen canvases (one per crossfade layer)
+  const sm01 = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+  // one dragon frame, with a travelling wave down the body and an optional "sink into the mist" mask
+  function dragonFrame(c, slot, name, bx, by, S, o = {}) {
+    const im = IM['fx/' + name]; if (!im || !(o.a == null || o.a > .004)) return;
+    const w0 = im.width, h0 = im.height;
+    let cv = DOFF[slot]; if (!cv) cv = DOFF[slot] = document.createElement('canvas');
+    if (cv.width !== w0 || cv.height !== h0) { cv.width = w0; cv.height = h0; }
+    const g = cv.getContext('2d'); g.globalCompositeOperation = 'source-over'; g.clearRect(0, 0, w0, h0);
+    const amp = o.wave == null ? 9 : o.wave, STEP = 3;
+    for (let sy = 0; sy < h0; sy += STEP) {
+      const k = sm01((sy / h0 - .3) / .38);          // head stays steady, body & tail sway
+      const dx = (Math.sin(TNOW * 2.7 - sy * .02) * amp + Math.sin(TNOW * 1.4 + sy * .007) * amp * .45) * k;
+      g.drawImage(im, 0, sy, w0, STEP, Math.round(dx), sy, w0, STEP);
+    }
+    if (o.sink > 0) {                                  // eaten from the feet up
+      const y0 = h0 * (1.04 - o.sink * 1.05), gr = g.createLinearGradient(0, y0, 0, y0 + h0 * .3);
+      gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,1)');
+      g.globalCompositeOperation = 'destination-out'; g.fillStyle = gr; g.fillRect(0, Math.max(0, y0), w0, h0);
+    }
+    c.save(); c.translate(bx, by); if (o.rot) c.rotate(o.rot); c.scale(S * (o.sx || 1), S * (o.sy || 1));
+    c.globalAlpha = o.a == null ? 1 : o.a;
+    if (o.glow) { c.shadowColor = o.glow; c.shadowBlur = (o.gb || 30) * (OV ? OV.blur : c.canvas.width / W); }
+    c.drawImage(cv, -w0 * DRG.base[0], -h0 * DRG.base[1]); c.restore();
+  }
+  // crossfade list [[t0, name, fade], ...] -> [[name, alpha], ...]
+  function xfade(t, keys) {
+    let i = -1; keys.forEach((k, j) => { if (t >= k[0]) i = j; });
+    if (i < 0) return [];
+    const u = keys[i][2] > 0 ? sm01(seg(t, keys[i][0], keys[i][0] + keys[i][2])) : 1;
+    return i === 0 ? [[keys[i][1], u]] : (u < 1 ? [[keys[i - 1][1], 1], [keys[i][1], u]] : [[keys[i][1], 1]]);
+  }
+  // night mist: a wide soft sheet, stretched between two x positions, bottom on the ground
+  function mistSheet(c, name, x0, x1, yb, hh, a) {
+    const im = IM['fx/' + name]; if (!im || a <= .003 || x1 - x0 < 10) return;
+    c.save(); c.globalAlpha = Math.min(1, a); c.drawImage(im, x0, yb - hh, x1 - x0, hh); c.restore();
+  }
+  // glowing ribbon following the hand
+  function handTrail(c, t, t0, t1, at, w = 22) {
+    if (t < t0 || t > t1 + .35) return;
+    const N = 12, pts = [];
+    for (let i = 0; i <= N; i++) pts.push(at(Math.min(t, t1) - (N - i) * .028));
+    c.save(); c.globalCompositeOperation = 'lighter'; c.lineCap = 'round'; c.lineJoin = 'round';
+    for (let i = 1; i <= N; i++) {
+      const k = i / N, fade = 1 - seg(t, t1, t1 + .35);
+      c.strokeStyle = `rgba(${150 + 90 * k|0},${90 + 100 * k|0},255,${k * k * .9 * fade})`; c.lineWidth = w * k;
+      c.beginPath(); c.moveTo(pts[i - 1][0], pts[i - 1][1]); c.lineTo(pts[i][0], pts[i][1]); c.stroke();
+    }
+    c.restore();
+  }
+  // sparks sucked into a point (charging)
+  function converge(c, t, t0, t1, x, y, n, R0, col = EMBER) {
+    if (t < t0 || t > t1) return;
+    const u = seg(t, t0, t1);
+    for (let i = 0; i < n; i++) {
+      const ph = (hash(i + 5) + u * (1.4 + hash(i + 9))) % 1, ang = hash(i + 1) * 6.283 + u * 5 * (hash(i + 3) - .3), r = R0 * (1 - ph);
+      glow(c, x + Math.cos(ang) * r, y + Math.sin(ang) * r * .8, 5 + 9 * ph, col, (1 - ph * .3) * Math.min(1, u * 4) * Math.min(1, (1 - u) * 6 + .3));
+    }
+  }
+
   const FINISHER = {
-    name: 'Đòn kết liễu', dur: 12.4, killsAt: 8.0,
+    name: 'Đòn kết liễu', dur: 11.0, killsAt: 8.2,
     hits: [
-      { t: 6.55, dmg: 380, stop: .10, shake: 20, flash: 'rgba(190,120,255,.5)' },
-      { t: 7.82, dmg: 9999, stop: .22, shake: 34, flash: 'rgba(240,210,255,.55)', big: true },
+      { t: 5.95, dmg: 200, stop: .06, shake: 10, flash: 'rgba(190,120,255,.30)' },
+      { t: 6.8, dmg: 200, stop: .08, shake: 14, flash: 'rgba(190,120,255,.36)' },
+      { t: 8.2, dmg: 9999, stop: .24, shake: 30, flash: 'rgba(240,215,255,.6)', big: true },
     ],
-    dark(t) { return kf(t, [[0, 1], [.5, .985], [1.5, .93], [3.0, .82], [4.2, .74], [6.3, .72], [7.6, .55], [7.84, 0], [9.0, .1], [10.5, 0]], t => t); },
+    // screen goes black while the mist runs through, then the light returns and the mist is gone
+    dark(t) { return kf(t, [[0, 0], [1.4, .06], [2.05, .9], [3.1, .92], [3.8, .2], [4.2, 0], [4.9, .22], [7.6, .36], [8.1, .55], [8.2, .66], [8.7, .36], [9.6, .26], [10.6, 0]], x => x); },
     draw(R) {
       const { c, t } = R, e = R.enemy, EY = GY;
-      const steps = [{ t0: 3.0, t1: 3.35, dx: 16 }, { t0: 4.55, t1: 4.85, dx: 22 }, { t0: 9.9, t1: 10.6, dx: -38 }];
+      const steps = [{ t0: 1.4, t1: 1.85, dx: 22 }, { t0: 9.6, t1: 10.4, dx: -22 }];
       const st = stepX(t, steps), px = HOME + st.x, py = GY - st.hop;
-      // enemy: stunned by the wave, swallowed by the dragon
-      e.x = 40 * kick(t, 6.55, .8); e.y = -arc(t, 6.55, .7, 30); e.rot = -.12 * pulse(t, 6.55, .8);
-      e.sq = 1.2 * decay(t, 6.55, .3); e.flash = Math.max(1 * decay(t, 6.55, .25), 1 * decay(t, 7.82, .3));
-      e.fcol = '#d9b0ff'; e.tint = seg(t, 4.0, 6.0) * .4;
-      const sw = seg(t, 7.8, 8.0); e.a = 1 - sw; e.s = 1 - sw * .45; e.y += -sw * 20;
-      const ex = EX0 + e.x;
-      const D = FINISHER.dark(t) * (OV ? seg(t, 0, .6) : 1);   // in-game: fade into the dark instead of cutting
+      const H1 = 5.95, H2 = 6.8, H3 = 8.2;
+      // ---- enemy: rocked by each shot, thrown back by the last one, then settles for the collapse ----
+      e.x = 30 * kick(t, H1, .5) + 40 * kick(t, H2, .5) + 100 * eOut(seg(t, H3, H3 + .45)) * (1 - eIO(seg(t, H3 + .9, H3 + 2.3)));
+      e.y = -arc(t, H3, 1.0, 70) - 12 * pulse(t, H2, .3);
+      e.rot = -.12 * pulse(t, H1, .45) - .16 * pulse(t, H2, .45) - .42 * pulse(t, H3 - .02, 1.5);
+      e.sq = .7 * decay(t, H1, .2) + .8 * decay(t, H2, .2) + 1.3 * decay(t, H3, .35);
+      e.flash = Math.max(.9 * decay(t, H1, .2), 1 * decay(t, H2, .22), 1 * decay(t, H3, .5));
+      e.fcol = '#d9b0ff'; e.tint = seg(t, 4.4, 5.5) * .3 * (1 - seg(t, 8.8, 10.2)); e.gx = 0;
+      const ex = EX0 + e.x, ecy = EY - 165 + e.y;                 // enemy centre
+      const D = FINISHER.dark(t) * (OV ? seg(t, 0, .4) : 1);
 
-      /* scene (bg + ground fx + enemy), then darkness layered over it */
+      // ---- dragon placement (fits the stage, muzzle aimed at the enemy) ----
+      const TS = 3.95;                                            // moment the dragon is summoned
+      const topLim = OV ? OV.top : -120;
+      const DS = Math.max(.72, Math.min(1.55, (GY + 4 - topLim - 16) / (DRG.h * FXS * DRG.base[1])));
+      const S = FXS * DS, dh = DRG.h * S, dw = DRG.w * S;
+      const gap = Math.max(95, 130 * DS);
+      const bx0 = EX0 - gap - (DRG.muzzle[0] - DRG.base[0]) * dw, by0 = GY + 14;
+      const rise = 1 - eOut(seg(t, TS, TS + 1.1));
+      const rec = 22 * DS * (kick(t, 5.7, .5) + kick(t, 6.55, .5) + 1.7 * kick(t, 7.9, .8));       // recoil when firing
+      const sinkT = seg(t, 9.2, 10.4);
+      const dBob = Math.sin(t * 2.3) * 8 * DS;
+      const dx = bx0 - rec, dy = by0 + dBob + rise * 70 * DS + eIn(sinkT) * 120 * DS;
+      const dsc = (.93 + .07 * (1 - rise)) * (1 + .035 * pulse(t, 5.0, .6));
+      const dcx = dx + (.5 - DRG.base[0]) * dw * dsc, dcy = dy - (DRG.base[1] - .5) * dh * dsc;       // canvas centre
+      const mz = [dx + (DRG.muzzle[0] - DRG.base[0]) * dw * dsc, dy - (DRG.base[1] - DRG.muzzle[1]) * dh * dsc];
+      const orb = [dx + (DRG.orb[0] - DRG.base[0]) * dw * dsc, dy - (DRG.base[1] - DRG.orb[1]) * dh * dsc];
+      const sinkAmt = Math.max(1 - eOut(seg(t, TS, TS + 1.2)), eIn(sinkT) * 1.12);
+      const dragonA = seg(t, TS, TS + .3) * (1 - seg(t, 9.8, 10.4));
+
       drawBG(c, t);
-      // ground cracks / dark flames that spread across the whole battlefield
-      const gf = [[EX0 - 40, 4.55, 1.9, 'f_ground_e1'], [HOME + 330, 4.75, 1.7, 'f_ground_e1'], [HOME + 520, 4.95, 1.9, 'f_ground_e2'], [EX0 + 160, 5.1, 2.0, 'f_ground_e2'], [HOME + 150, 5.25, 1.6, 'f_ground_e1']];
-      gf.forEach(([x, t0, s, n], i) => {
-        if (t < t0 || t > t0 + 2.6) return; const u = seg(t, t0, t0 + .35), life = seg(t, t0 + 1.6, t0 + 2.6);
-        const frames = [[0, 'f_ground_e0'], [.18, n], [.9, 'f_ground_e3'], [1.3, 'f_ground_e4']]; const [nn] = pickFrame(t - t0, frames);
-        drawFx(c, nn, x, EY + 12, { s, a: u * (1 - life), glow: 'rgba(130,60,230,.7)' });
-      });
-      drawEnemy(c, EX0, EY, e);
-      // darkness covers the battlefield
-      if (D > 0) { c.save(); c.fillStyle = `rgba(2,0,8,${D})`; FULL(c); c.restore(); }
-
-      const GS = 1.3;
-      // horde frames (dozens of summons): main block + stray silhouettes
-      const hk = [[5.2, 'f_horde_h0'], [5.45, 'f_horde_h1'], [5.7, 'f_horde_h2'], [5.95, 'f_horde_h3'], [6.2, 'f_horde_h4'], [6.45, 'f_horde_h5']];
-      const runX = (t0, t1, x0, x1, tt) => lerp(x0, x1, eIn(seg(tt, t0, t1)));
-      if (t >= 5.2 && t < 6.9) {
-        const [hn] = pickFrame(t, hk);
-        // trailing silhouettes first (far → near), each its own timing
-        const extra = [['c_wolf_w0', 5.35, .6, 1.5, .96, 40], ['c_panther_p3', 5.5, .5, 1.3, .8, 0], ['c_wolf_w0', 5.62, .55, 1.25, .96, -60], ['c_raven_r1', 5.45, .5, 1.5, .3, -230], ['c_raven_r2', 5.7, .45, 1.1, .3, -170], ['c_raven_r4', 5.85, .4, 1.35, .3, -280], ['c_panther_p2', 5.75, .5, 1.1, .8, 30], ['c_wolf_w0', 5.9, .45, .95, .96, -20]];
-        extra.forEach(([n, t0, dur, s, ay, dy], i) => {
-          if (t < t0 || t > t0 + dur + .35) return; const u = seg(t, t0, t0 + dur);
-          drawFx(c, n, runX(t0, t0 + dur, EX0 - 560, EX0 - 20, t), (ay < .5 ? EY + dy : EY + 8 + dy * 0), { s, ax: .8, ay: ay < .5 ? .5 : ay, a: seg(t, t0, t0 + .08) * (1 - seg(t, t0 + dur, t0 + dur + .35)), glow: 'rgba(150,70,255,.8)', gb: 30, rot: ay < .5 ? .15 : 0 });
-        });
-        const hx = runX(5.2, 6.45, EX0 - 470, EX0 - 40, t);
-        drawFx(c, hn, hx, EY + 14, { s: GS, ax: .6, ay: .98, a: seg(t, 5.2, 5.3) * (1 - seg(t, 6.6, 6.9)), glow: 'rgba(160,80,255,.9)', gb: 44 });
+      // ---- shadow vortex the dragon is summoned from (behind the enemy for depth) ----
+      const vIn = seg(t, TS - .1, TS + .3), vEyes = sm01(seg(t, TS + .15, TS + .5));
+      const vA = vIn * (1 - seg(t, TS + .6, TS + 1.3)) + seg(t, 9.2, 9.6) * (1 - seg(t, 10.3, 10.9));
+      const vS = (dw * .0027) * (.35 + .65 * eOut(seg(t, TS - .1, TS + .6))) * (t > 8.5 ? (1 - .6 * seg(t, 10.0, 10.9)) : 1);
+      if (vA > .004) {
+        const vr = t * 1.6, ey = t < 8.5 ? vEyes : 1;
+        drawFx(c, 'g_vortex', dcx, dcy + 30 * DS, { s: vS, ax: .5, ay: .5, rot: vr, a: vA * (1 - .7 * ey), glow: 'rgba(120,50,220,.8)', gb: 30 });
+        drawFx(c, 'g_vortex_dr', dcx, dcy + 30 * DS, { s: vS * 1.02, ax: .5, ay: .5, rot: vr * .35, a: vA * ey });
       }
-      // wave of darkness rolling over the enemy
-      if (t >= 6.1 && t < 7.0) drawFx(c, 'f_ground_e5', EX0 - 20 + 80 * seg(t, 6.1, 6.9), EY + 18, { s: 2.2, ax: .55, ay: .98, a: seg(t, 6.1, 6.3) * (1 - seg(t, 6.6, 7.0)), glow: 'rgba(150,70,255,.9)', gb: 40 });
-      burst(c, t, 6.55, EX0, EY - 120, { n: 34, life: 1, speed: 640, color: 'rgba(200,140,255,1)', type: 'shard', size: 10, seed: 21 });
-      ring(c, EX0, EY, 360, seg(t, 6.55, 7.2), '190,120,255', 12);
+      drawEnemyLayerBeforeFx(R, e, EX0, EY);
+      // darkness covers the battlefield; the caster, the dragon and every effect drawn below stay lit
+      if (D > 0) { c.save(); c.fillStyle = `rgba(4,0,12,${D})`; FULL(c); c.restore(); }
 
-      /* ---- act 4 : colossal black dragon swallows the enemy ---- */
-      const DS = 1.7, dgx = EX0 - 6, dgy = EY - 140;
-      const dk = [[7.0, 'f_dragon_d1', .88, .42], [7.3, 'f_dragon_d2', .9, .36], [7.62, 'f_dragon_d3', .8, .4], [7.98, 'f_dragon_d4', .82, .2], [8.55, 'f_dragon_d5', .5, .9]];
-      if (t >= 6.9 && t < 9.4) {
-        const [dn, di] = pickFrame(t, dk.map(a => [a[0], a[1]])); const d = dk[Math.max(0, di)];
-        const rise = seg(t, 7.0, 7.3);
-        let a = seg(t, 6.95, 7.1) * (1 - seg(t, 8.8, 9.4));
-        drawFx(c, dn, dgx, dgy + (1 - eOut(rise)) * 160 * (dn === 'f_dragon_d1' ? 1 : 0), { s: DS, ax: d[2], ay: d[3], a, glow: 'rgba(150,70,255,.95)', gb: 56 });
+      // ---- dragon (whole body) ----
+      if (t > TS && t < 9.9) burst(c, t, TS + .1, dcx, dcy + dh * .25, { n: 14, life: 5.8, speed: 70, ang: -Math.PI / 2, spread: 3.4, size: 34, type: 'smoke', grav: -14, seed: 31 });   // smoke seeping off it (behind)
+      const dr = [[TS, 'g_dr_cloud', .4], [TS + .5, 'g_dr_emerge', .4], [TS + .9, 'g_dr_idle', .35], [5.0, 'g_dr_roar', .12], [5.4, 'g_dr_charge', .2], [5.7, 'g_dr_fire', .05],
+        [5.98, 'g_dr_idle', .15], [6.3, 'g_dr_charge', .2], [6.55, 'g_dr_fire', .05], [6.82, 'g_dr_idle', .14], [7.05, 'g_dr_charge', .35], [7.9, 'g_dr_fire', .05],
+        [8.55, 'g_dr_idle', .2], [8.8, 'g_dr_dissolve', .45], [9.3, 'g_dr_cloud', .5]];
+      if (dragonA > .004) {
+        glow(c, dcx, dcy, dw * .62, VIOLET, .28 * dragonA * (1 - sinkT));          // faint halo so the black body separates from the stage
+        xfade(t, dr).forEach(([n, al], i) => dragonFrame(c, i, n, dx, dy, S * dsc, { a: al * dragonA, sink: sinkAmt, rot: .012 * Math.sin(t * 1.7) }));
+        const eyeP = .75 + .25 * Math.sin(t * 6), ex2 = dx + (DRG.eye[0] - DRG.base[0]) * dw * dsc, ey2 = dy - (DRG.base[1] - DRG.eye[1]) * dh * dsc;
+        const eA = dragonA * seg(t, TS + .6, TS + 1.0) * (1 - sinkT);
+        glow(c, ex2, ey2, 38 * DS * eyeP, PURPLE, eA * .7); glow(c, ex2, ey2, 12 * DS, WHITEP, eA * .8);
       }
-      // black smoke seeping off the dragon, purple embers
-      burst(c, t, 7.0, EX0 - 100, EY - 40, { n: 18, life: 2.2, speed: 140, ang: -Math.PI / 2, spread: 3.2, size: 40, type: 'smoke', grav: -20, seed: 31 });
-      burst(c, t, 7.82, EX0, EY - 150, { n: 50, life: 1.4, speed: 760, color: 'rgba(210,160,255,1)', type: 'shard', size: 12, seed: 33 });
+      if (t > 4.8 && t < 9.5) for (let i = 0; i < 18; i++) { const r = hash(i + 3), tt = (t * (.25 + r * .35) + r * 9) % 1; glow(c, dcx - dw * .35 + hash(i + 8) * dw * .7, dy - tt * dh * 1.05, 5 + r * 7, EMBER, (1 - tt) * .8 * seg(t, 4.8, 5.5) * (1 - seg(t, 8.8, 9.5))); }
 
-      /* ---- act 1 : only the cat's purple eyes (0-1.6) ---- */
-      const sh = charAnchor(px, py, 110, 50);
-      const eyeP = .75 + .25 * Math.sin(t * 5);
-      const catA = seg(t, .25, .9) * (1 - seg(t, 3.0, 3.6));
-      if (catA > 0) {
-        const im = IM['fx/f_cathead'], m = MAN.fx.f_cathead;
-        glow(c, sh[0] - 8, sh[1] + 6, 70 * eyeP, VIOLET, catA * .45);
-        c.save(); c.globalAlpha = catA; c.translate(sh[0] - 6, sh[1] + 6); const s = .34; c.scale(s, s); c.drawImage(im, -m.w / 2, -m.h / 2); c.restore();
-        [-1, 1].forEach(k => glow(c, sh[0] - 6 + k * 16, sh[1] + 8, 15 * eyeP, WHITEP, catA));
-        [-1, 1].forEach(k => glow(c, sh[0] - 6 + k * 16, sh[1] + 8, 42 * eyeP, PURPLE, catA * .9));
-      }
-
-      /* ---- caster poses ---- */
-      const pk = [[0, 'f6_5'], [1.35, 'f6_4'], [1.6, 'f6_3'], [1.85, 'f1_0'], [2.2, 'f1_1'], [2.6, 'f6_2'], [2.8, 'f6_1'], [3.0, 'f6_0'], [3.4, 'f7_5'], [3.6, 'f7_4'], [3.8, 'f7_3'], [4.0, 'f7_2'], [4.2, 'f7_1'], [4.4, 'f7_0'],
-        [4.6, 'f8_0'], [4.75, 'f8_1'], [4.9, 'f8_2'], [5.3, 'f8_3'], [6.0, 'f9_0'], [6.4, 'f9_1'], [6.8, 'f9_2'], [7.3, 'f9_3'], [8.2, 'f9_4'], [8.6, 'f9_5'], [9.2, 'f11_4'], [9.7, 'f11_5']];
+      // ---- caster ----
+      const pk = [[0, 'f6_5'], [.8, 'f7_5'], [.9, 'f7_4'], [1.0, 'f7_3'], [1.1, 'f7_2'], [1.2, 'f7_1'], [1.3, 'f7_0'], [1.52, 'f8_0'], [1.62, 'f8_1'], [1.72, 'f8_2'], [1.84, 'f8_3'], [1.98, 'f8_4'], [2.2, 'f8_5'],
+        [4.4, 'f9_0'], [4.6, 'f9_1'], [4.85, 'f9_2'], [5.2, 'f9_3'], [8.9, 'f9_4'], [9.2, 'f9_5'], [9.6, 'f11_4'], [10.0, 'f11_5']];
       const [pose] = pickFrame(t, pk);
-      // purple aura behind the caster (power surge)
-      const auraK = [[3.2, 'f_aura_a2'], [3.45, 'f_aura_a3'], [3.7, 'f_aura_a4'], [3.95, 'f_aura_a5']];
-      const auraA = seg(t, 3.2, 3.9) * (1 - seg(t, 8.0, 9.0));
-      if (auraA > 0) {
-        const [an] = t < 3.95 ? pickFrame(t, auraK) : [(Math.floor(t * 8) % 2 ? 'f_aura_a4' : 'f_aura_a5')];
-        drawFx(c, an, px + 8, py - 12, { s: 1.55 + .05 * Math.sin(t * 6), ax: .5, ay: .98, a: auraA * .95, add: true });
-        drawFx(c, an, px + 8, py - 12, { s: 1.55, ax: .5, ay: .98, a: auraA * .55 });
-      }
-      c.save(); c.globalAlpha = (.5 * (1 - D * .8)); c.fillStyle = '#000'; c.beginPath(); c.ellipse(px - 5, GY + 2, 120, 18, 0, 0, 7); c.fill(); c.restore();
-      const reveal0 = kf(t, [[0, .05], [1.2, .1], [1.8, .42], [3.0, .75], [3.8, 1]], x => x), reveal = OV ? lerp(1, reveal0, seg(t, 0, .6)) : reveal0;
-      const wind = 2 + 11 * seg(t, 3.2, 4.2) * (1 - seg(t, 8.0, 9.0));
-      drawChar(c, pose, px, py, { a: reveal, rot: -.03 * seg(t, 2.6, 3.4) * (1 - seg(t, 8.5, 9.2)), wind, windBias: -4 * seg(t, 3.2, 4.2) * (1 - seg(t, 8.0, 9.0)) });
+      const poseAt = tt => pickFrame(tt, pk)[0];
+      c.save(); c.globalAlpha = .5 * (1 - D * .6); c.fillStyle = '#000'; c.beginPath(); c.ellipse(px - 5, GY + 2, 120, 18, 0, 0, 7); c.fill(); c.restore();
+      const wind = 2 + 8 * seg(t, 1.2, 2.2) * (1 - seg(t, 3.4, 4.2)) + 4 * seg(t, 4.6, 5.2) * (1 - seg(t, 8.8, 9.6));
+      drawChar(c, pose, px, py, { rot: .01 * seg(t, 1.2, 1.8), wind, windBias: -3 * seg(t, 1.2, 2.2) * (1 - seg(t, 3.4, 4.2)) });
       footDust(c, t, steps, px);
-      // glowing purple eyes after the blindfold is gone
-      const eyeA = seg(t, 2.7, 3.2) * (1 - seg(t, 8.8, 9.2));
-      if (eyeA > 0) { const ep = charAnchor(px, py, 163, 43); glow(c, ep[0], ep[1], 9, WHITEP, eyeA * .9); glow(c, ep[0], ep[1], 24, PURPLE, eyeA * .55); }
-      // rising embers around her
-      if (t > 3.2 && t < 8.2) for (let i = 0; i < 26; i++) { const r = hash(i + 3), tt = (t * (.35 + r * .5) + r * 9) % 1; glow(c, px - 120 + hash(i + 8) * 250, GY - tt * 560, 6 + r * 8, EMBER, (1 - tt) * .9 * seg(t, 3.2, 4) * (1 - seg(t, 7.8, 8.4))); }
+      // the blackout also swallows her (she stays faintly visible)
+      const Dc = D * .7 * (t < 4.4 ? 1 : 0); if (Dc > 0) { c.save(); c.fillStyle = `rgba(4,0,12,${Dc})`; FULL(c); c.restore(); }
+      const hp = handPos(pose, px, py);
+      // charge in the hand, then the sweep: a luminous ribbon + dark smoke pouring from the fingers
+      if (t >= .8 && t < 1.9) glow(c, hp[0], hp[1], (40 + 60 * seg(t, .8, 1.5)) * (1 + .1 * Math.sin(t * 20)), PURPLE, .85 * seg(t, .8, 1.1) * (1 - seg(t, 1.6, 1.9)));
+      if (t >= 1.5 && t < 1.56) glow(c, hp[0], hp[1], 160, WHITEP, 1 - seg(t, 1.5, 1.56));
+      handTrail(c, t, 1.52, 2.2, tt => handPos(poseAt(tt), HOME + stepX(tt, steps).x, GY - stepX(tt, steps).hop), 26);
+      if (t >= 1.7 && t < 2.5) burst(c, t, 1.7, hp[0], hp[1], { n: 16, life: .9, speed: 380, ang: .1, spread: 1.1, size: 7, col: PURPLE, grav: 60, seed: 42 });
+      // ---- the night mist: a river of fog runs across the blacked-out screen, then clears ----
+      {
+        const xl = (OV ? OV.left : 0) - 200, xr = (OV ? OV.right : W) + 200, Wm = (xr - xl) * 1.1;
+        const top = OV ? OV.top : 0, rows = [[0, 'g_mist1', 1.0, 0], [1, 'g_mist2', .85, .12], [2, 'g_mist3', 1.15, .24], [3, 'g_mist1', .95, .08], [4, 'g_mist2', 1.1, .3], [5, 'g_mist3', .9, .18]];
+        const env = sm01(seg(t, 1.75, 2.4)) * (1 - sm01(seg(t, 3.2, 3.95)));
+        if (env > .003) rows.forEach(([k, name, sp, ph]) => {
+          const u = seg(t, 1.7 + ph, 3.9 + ph * .5), x0 = lerp(xl - Wm * 1.05, xr - Wm * .05, Math.pow(u, .85) * sp / 1.15 + (1 - sp / 1.15) * u);
+          const hh = (GY - top) / 3.2 * (1.1 + .15 * (k % 3)), yb = GY + 40 - k * (GY - top) / 5.4;
+          mistSheet(c, name, x0, x0 + Wm, yb, hh, env * (.95 - k * .04));
+        });
+        glow(c, lerp(xl, xr, seg(t, 1.8, 3.6)), GY - 120, 380, VIOLET, .35 * env);
+      }
+      ring(c, HOME + 150, GY, 360, seg(t, 1.9, 2.8), '150,90,255', 8);
+      // caster's palm keeps glowing while the dragon works
+      if (t >= 4.6 && t < 8.9) glow(c, hp[0], hp[1], 46 + 14 * Math.sin(t * 9), PURPLE, .55 * seg(t, 4.6, 5.0) * (1 - seg(t, 8.4, 8.9)));
 
-      /* ---- act 3 : reach out → battlefield trembles → horde → wave ---- */
-      const hand = handPos(pose, px, py);
-      if (t >= 4.6 && t < 7.2) glow(c, hand[0], hand[1], 90 + 30 * Math.sin(t * 9), PURPLE, .8 * seg(t, 4.6, 5.0) * (1 - seg(t, 6.8, 7.2)));
+      /* ---- shots: charge in the mouth → muzzle flash → comet → explosion ---- */
+      const shot = (tc, tf, th, big) => {                       // charge start, fire, hit
+        const L = big ? 470 : 260, sc = L / (880 * FXS);
+        if (t >= tc && t < tf) { const u = seg(t, tc, tf); glow(c, orb[0], orb[1], (24 + (big ? 150 : 52) * u * u) * DS, PURPLE, .9 * u + .1); glow(c, orb[0], orb[1], (12 + (big ? 70 : 24) * u) * DS, WHITEP, u); converge(c, t, tc, tf, orb[0], orb[1], big ? 26 : 12, (big ? 260 : 130) * DS); }
+        if (t >= tf && t < tf + .2) { const u = seg(t, tf, tf + .2); glow(c, mz[0], mz[1], (110 + (big ? 170 : 40)) * DS * (1 - u * .4), WHITEP, 1 - u); glow(c, mz[0], mz[1], 230 * DS * (big ? 1.5 : 1) * (1 - u * .3), PURPLE, .8 * (1 - u)); }
+        const ang = Math.atan2(ecy - mz[1], ex - mz[0]), fly = seg(t, tf + .05, th), dir = [Math.cos(ang), Math.sin(ang)];
+        if (t >= tf + .05 && t < th + .02) {
+          const hx = lerp(mz[0] + dir[0] * L * .35, ex - dir[0] * 20, Math.pow(fly, 1.3)), hy = lerp(mz[1] + dir[1] * L * .35, ecy - dir[1] * 20, Math.pow(fly, 1.3));
+          for (let k = 3; k >= 1; k--) { const f2 = Math.max(0, fly - k * .12); drawFx(c, 'g_comet', lerp(mz[0] + dir[0] * L * .35, ex, Math.pow(f2, 1.3)), lerp(mz[1] + dir[1] * L * .35, ecy, Math.pow(f2, 1.3)), { s: sc, ax: .93, ay: .5, rot: ang, a: .22 * (1 - k / 4), add: true }); }
+          drawFx(c, 'g_comet', hx, hy, { s: sc, ax: .93, ay: .5, rot: ang, glow: 'rgba(190,120,255,.95)', gb: 38 });
+          drawFx(c, 'g_comet', hx, hy, { s: sc, ax: .93, ay: .5, rot: ang, add: true, a: .55 });
+        }
+        if (t >= th && t < th + 1.1) {
+          const u = seg(t, th, th + .22), life = seg(t, th + (big ? .55 : .25), th + (big ? 1.1 : .6));
+          const D2 = (big ? 880 : 470), bs = (.18 + .82 * eOut(u)) * D2 / (763 * FXS) * (1 + .18 * seg(t, th + .22, th + 1.1));
+          if (life < 1) {
+            drawFx(c, 'g_boom', ex, ecy, { s: bs, ax: .5, ay: .5, rot: .12 * u, a: 1 - life, glow: 'rgba(200,140,255,1)', gb: 50 });
+            drawFx(c, 'g_boom', ex, ecy, { s: bs * .72, ax: .5, ay: .5, rot: -.2 * u, add: true, a: (1 - life) * .6 });
+          }
+          glow(c, ex, ecy, D2 * .55 * (1 - seg(t, th, th + .4)), WHITEP, 1 - seg(t, th, th + .4));
+          rays(c, ex, ecy, seg(t, th, th + (big ? .8 : .4)), big ? 24 : 14, big ? 1100 : 560);
+        }
+        burst(c, t, th, ex, ecy, { n: big ? 70 : 28, life: big ? 1.5 : .9, speed: big ? 900 : 560, color: 'rgba(210,160,255,1)', type: 'shard', size: big ? 13 : 9, seed: big ? 51 : th * 3 | 0 });
+        burst(c, t, th, ex, EY - 30, { n: big ? 18 : 8, life: big ? 1.6 : 1, speed: 260, ang: -Math.PI / 2, spread: 3.2, size: big ? 46 : 30, type: 'smoke', grav: -30, seed: big ? 52 : 53 });
+        ring(c, ex, EY, big ? 520 : 300, seg(t, th, th + (big ? .8 : .5)), '200,140,255', big ? 16 : 10);
+        if (big) ring(c, ex, EY, 340, seg(t, th + .08, th + .7), '255,230,255', 9);
+      };
+      shot(5.4, 5.7, H1, false);
+      shot(6.3, 6.55, H2, false);
+      shot(7.05, 7.9, H3, true);
+      if (t > 7.05 && t < 8.2) glow(c, ex, EY - 10, 150 + 60 * seg(t, 7.05, 7.9), VIOLET, .5 * seg(t, 7.05, 7.6));   // ground trembles under the enemy
 
-      /* ---- act 5 : the flash, then silence ---- */
-      const fl = seg(t, 7.82, 8.2);
-      if (t >= 7.82 && t < 8.5) rays(c, EX0, EY - 150, seg(t, 7.82, 8.5), 22, 1000);
-      if (t >= 7.8 && t < 9.1) { c.save(); c.fillStyle = `rgba(215,170,255,${.9 * Math.pow(1 - seg(t, 7.84, 8.7), 2.6)})`; FULL(c); c.restore(); }
-      // after the flash everything is quiet: soft vignette only
-      if (t > 9.0) { const v = seg(t, 9.0, 10.0) * (1 - seg(t, 11.2, 12.4)); if (v > 0) { c.save(); const VX = OV ? OV.vx : W / 2, VY = OV ? OV.vy : H / 2, g = c.createRadialGradient(VX, VY, 200, VX, VY, 800); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(3,0,10,${.75 * v})`); c.fillStyle = g; FULL(c); c.restore(); } }
+      /* ---- the dragon dissolves into the night; the light returns ---- */
+      if (t > 9.2 && t < 10.5) burst(c, t, 9.2, dcx, dcy + dh * .15, { n: 30, life: 1.4, speed: 200, ang: -Math.PI / 2, spread: 3.6, size: 20, col: PURPLE, grav: -50, seed: 61 });
+      if (t >= 9.2) { const v = seg(t, 9.4, 10.1) * (1 - seg(t, 10.4, 11.0)); if (v > 0) { c.save(); const VX = OV ? OV.vx : W / 2, VY = OV ? OV.vy : H / 2, g = c.createRadialGradient(VX, VY, 260, VX, VY, 900); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(3,0,10,${.5 * v})`); c.fillStyle = g; FULL(c); c.restore(); } }
       return { ex };
     }
   };
@@ -620,7 +726,10 @@
         const total = sk.dur + fr.reduce((a, f) => a + f.d, 0);
         const sav = { EX0, GY };
         EX0 = HOME + L.dist / L.s;
-        OV = { blur: L.s * dpr, vx: HOME + L.dir * (L.vx - L.x) / L.s, vy: GY + (L.vy - L.y) / L.s, toFront() { cur = cf; } };
+        const xa = HOME + L.dir * ((L.vl || 0) - L.x) / L.s, xb = HOME + L.dir * ((L.vl || 0) + (L.vw || 0) - L.x) / L.s;
+        OV = { blur: L.s * dpr, vx: HOME + L.dir * (L.vx - L.x) / L.s, vy: GY + (L.vy - L.y) / L.s, toFront() { cur = cf; },
+          left: L.vw ? Math.min(xa, xb) : -200, right: L.vw ? Math.max(xa, xb) : W + 200,
+          top: L.vh ? GY + ((L.vt || 0) - L.y) / L.s : -120, bot: L.vh ? GY + ((L.vt || 0) + L.vh - L.y) / L.s : H };
         const fired = new Set(); let stopped = false, t0 = performance.now(), last = t0, real = 0;
         const base = g => g.setTransform(dpr * L.dir * L.s, 0, 0, dpr * L.s, dpr * (L.x - L.dir * L.s * HOME), dpr * (L.y - L.s * GY));
         return new Promise(res => {
