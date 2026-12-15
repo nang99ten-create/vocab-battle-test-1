@@ -26,10 +26,12 @@ for(let i=1;i<=6;i++){
   YX['pl'+i]={src:YU('pl'+i),w:254,h:336,ax:133.5,ay:326};            // cột băng bên trái / phải: chân giữa thân
   YX['pr'+i]={src:YU('pr'+i),w:250,h:328,ax:136.5,ay:322};
 }
-for(let i=1;i<=4;i++)YX['cb'+i]={src:YU('cb'+i),w:440,h:381,ax:249.5,ay:347};   // khối băng đã ép lại
-YX.cb4={src:YU('cb4'),w:380,h:381,ax:214,ay:318};
-const PK=.89,BK=1.08;                                                            // cột băng nhìn thấy cao hơn số đo -> thu lại; khối ép lại phóng lên để hai bên cao bằng nhau
-const CB4K=[1.07,1.2];                                                           // phóng ảnh cb4 cho khối băng cao đúng bằng hai cột lúc mới mọc                              // khung cuối: ảnh khác cỡ, chân khối nằm cao hơn -> neo đúng chân, nếu không khối sẽ lơ lửng
+const PAY={pl:[310,309,317,305,305,307],pr:[303,298,312,295,303,307]};
+for(let i=1;i<=6;i++){YX['pl'+i].ay=PAY.pl[i-1];YX['pr'+i].ay=PAY.pr[i-1]}
+for(let i=1;i<=4;i++)YX['cb'+i]={src:YU('cb'+i),w:440,h:381,ax:249.5,ay:331};   // khối băng đã ép lại
+YX.cb4={src:YU('cb4'),w:380,h:381,ax:214,ay:316};
+const PKR=.868,PKM=.813,BK=1.155;                                                            // cột băng nhìn thấy cao hơn số đo -> thu lại; khối ép lại phóng lên để hai bên cao bằng nhau
+const CB4K=[1.07,1.0];                                                           // phóng ảnh cb4 cho khối băng cao đúng bằng hai cột lúc mới mọc                              // khung cuối: ảnh khác cỡ, chân khối nằm cao hơn -> neo đúng chân, nếu không khối sẽ lơ lửng
 Object.assign(YX,{
   ml:{src:YU('ml'),w:159,h:232,ax:88.5,ay:227},mr:{src:YU('mr'),w:166,h:232,ax:73.5,ay:226},
   sp:{src:YU('sp'),w:1025,h:363,ax:1024,ay:173},                       // giáo băng: ax,ay = mũi giáo
@@ -380,7 +382,7 @@ async function ytFin(a,t,r){
     // ===== 2) HAI CỘT BĂNG HÌNH CHỮ NHẬT MỌC HAI BÊN KẺ ĐỊCH =====
     const off=Math.min(Wp/2+HT*.42,Math.min(E.x,SW-E.x)-Wp/2-6),LX=E.x-off,RX=E.x+off;
     const pill=(side,x)=>{const k=side==='l'?'pl':'pr',[bw,bh]=YB[k];
-      return [1,2,3,4,5,6].map(i=>K.spr(k+i,{x,y:gT,s:1,sx:Wp/bw,sy:Hb/bh,flip:1,z:12}))};
+      return [1,2,3,4,5,6].map(i=>K.spr(k+i,{x,y:gT,s:1,sx:Wp/bw,sy:Hb/bh*PKR,flip:1,z:12}))};
     const PL=pill('l',LX),PR=pill('r',RX);
     T.style.zIndex=1;
     const rise=async()=>{
@@ -402,7 +404,7 @@ async function ytFin(a,t,r){
     // ===== 3) BÓP CHẶT TAY – HAI CỘT ÉP LẠI NHƯ ĐÓNG HAI CÁNH CỬA =====
     for(const n of ['c1','c2']){me.show(n,60);await K.P(62)}
     K.sfx('whoosh');
-    const mv=(col,k,x0,x1)=>{const [bw,bh]=YB[k],e=K.spr(k,{x:x0,y:gT,s:1,sx:Wp/bw,sy:Hb/bh*PK,flip:1,z:12,op:1});
+    const mv=(col,k,x0,x1)=>{const [bw,bh]=YB[k],e=K.spr(k,{x:x0,y:gT,s:1,sx:Wp/bw,sy:Hb/bh*PKM,flip:1,z:12,op:1});
       col.forEach(x=>x.remove());
       e.animate([{translate:'0 0'},{translate:`${x1-x0}px 0`}],{duration:560,easing:'cubic-bezier(.55,0,.95,.5)',fill:'forwards'});return e};
     const ML=mv(PL,'ml',LX,E.x-Wp/2),MR=mv(PR,'mr',RX,E.x+Wp/2);
