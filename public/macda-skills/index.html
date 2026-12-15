@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nữ Triệu Hồi Bóng Tối – Bộ chiêu thức</title>
+<meta name="claude:search" content="Interactive animation preview of a dark summoner heroine's battle skills: a 3-hit normal attack, a 5-step combo and a finisher, drawn on a night battlefield with a stand-in enemy. Pick a skill, replay it, slow it down or scrub frame by frame. Dark purple 2D anime game VFX, similar to a gacha RPG skill showcase.">
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;background:#07040f;color:#e9dcff;font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center}
+  header{width:min(1280px,100%);padding:14px 18px 8px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+  h1{font-size:17px;margin:0;font-weight:650;letter-spacing:.2px}
+  header span{color:#a794cf;font-size:13px}
+  .stage{width:min(1280px,100%);position:relative;background:#000;border-top:1px solid #2a1c4d;border-bottom:1px solid #2a1c4d}
+  canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+  #load{position:absolute;inset:0;display:grid;place-items:center;background:#07040f;transition:opacity .4s}
+  #load div{width:260px;text-align:center;color:#a794cf}
+  #bar{height:4px;background:#241743;border-radius:2px;margin-top:10px;overflow:hidden}#bar i{display:block;height:100%;width:0;background:#a35cff}
+  .ctl{width:min(1280px,100%);padding:12px 18px 22px;display:grid;gap:12px}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  button{font:inherit;color:#efe5ff;background:#1b1233;border:1px solid #3a2a68;border-radius:8px;padding:9px 16px;cursor:pointer;transition:background .15s,border-color .15s}
+  button:hover{background:#2a1c4d;border-color:#6d4fc4}
+  button.on{background:#4b2a96;border-color:#a35cff;color:#fff}
+  button:focus-visible,input:focus-visible{outline:2px solid #c9a4ff;outline-offset:2px}
+  label{display:flex;gap:6px;align-items:center;color:#c8b7ee}
+  input[type=range]{accent-color:#a35cff}
+  #scrub{flex:1;min-width:200px}
+  .note{color:#9684c2;font-size:12.5px;max-width:1000px}
+  .mono{font-variant-numeric:tabular-nums;color:#a794cf;min-width:86px}
+  @media (prefers-reduced-motion:reduce){#load{transition:none}}
+</style></head>
+<body>
+<header><h1>Nữ Triệu Hồi Bóng Tối · bộ chiêu thức</h1><span>Đánh thường (3 đòn) · Liên kích (5 bước) · Kết liễu</span></header>
+<div class="stage"><canvas id="cv" aria-label="Xem thử hoạt ảnh chiêu thức"></canvas><div id="load"><div>Đang nạp hình ảnh…<div id="bar"><i></i></div></div></div></div>
+<div class="ctl">
+  <div class="row" role="group" aria-label="Chọn chiêu">
+    <button data-sk="NORMAL" class="on">Đánh thường</button><button data-sk="COMBO">Liên kích</button><button data-sk="FINISHER">Kết liễu</button>
+    <span style="flex:1"></span>
+    <button id="play">▶ Phát lại</button>
+  </div>
+  <div class="row">
+    <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Tua thời gian"><span class="mono" id="time">0.00 / 0.00s</span>
+    <label>Tốc độ <select id="speed" style="background:#1b1233;color:#efe5ff;border:1px solid #3a2a68;border-radius:6px;padding:5px"><option value="1">1×</option><option value=".5">0.5×</option><option value=".25">0.25×</option></select></label>
+    <label><input type="checkbox" id="loop"> Lặp</label>
+  </div>
+  <p class="note">Địch trong bản xem thử là hình mẫu vẽ bằng code (để thấy hiệu ứng nằm đúng dưới chân kẻ địch) — thay bằng sprite địch thật ở hàm <code>drawEnemy</code>. Mọi chiêu là hàm của thời gian nên kéo thanh tua để xem từng khung.</p>
+</div>
+<script src="assets/manifest.js"></script>
+<script src="engine.js"></script>
+<script>
+(async function(){
+  const S=window.ShadowSkills, cv=document.getElementById('cv');
+  const bar=document.querySelector('#bar i');
+  await S.loadAll('assets/',p=>bar.style.width=(p*100)+'%');
+  const $=id=>document.getElementById(id);
+  const player=S.createPlayer(cv,{onFrame:(r,tot)=>{ $('scrub').value=Math.round(r/tot*1000); $('time').textContent=r.toFixed(2)+' / '+tot.toFixed(2)+'s'; },
+    onEnd:()=>{ $('play').textContent='▶ Phát lại'; }});
+  window.__player=player;
+  const q=new URLSearchParams(location.search);
+  const pick=n=>{ player.set(S[n]); document.querySelectorAll('[data-sk]').forEach(b=>b.classList.toggle('on',b.dataset.sk===n)); };
+  document.querySelectorAll('[data-sk]').forEach(b=>b.onclick=()=>{ pick(b.dataset.sk); player.restart(); $('play').textContent='⏸ Tạm dừng'; });
+  $('play').onclick=()=>{ if(player.playing){player.pause();$('play').textContent='▶ Tiếp tục';} else { if(player.real>=player.total()-.01)player.real=0; player.play();$('play').textContent='⏸ Tạm dừng'; } };
+  $('scrub').oninput=e=>{ player.pause(); $('play').textContent='▶ Tiếp tục'; player.seek(e.target.value/1000*player.total()); };
+  $('speed').onchange=e=>player.speed=+e.target.value;
+  $('loop').onchange=e=>player.loop=e.target.checked;
+  $('load').style.opacity=0; setTimeout(()=>$('load').remove(),450);
+  const sk=(q.get('skill')||'NORMAL').toUpperCase(); pick(sk);
+  if(q.has('t')){ player.seek(+q.get('t')); } else { player.play(); $('play').textContent='⏸ Tạm dừng'; }
+})();
+</script>
+</body></html>
