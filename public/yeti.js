@@ -43,7 +43,7 @@ const yr=(a,b)=>a+Math.random()*(b-a);
 
 // ---------- đăng ký nhân vật ----------
 (()=>{
-  const so=CHS.length,TW=318;
+  const so=CHS.length,TW=290;
   SPR.yt1=SPR.yt2=YT.idle;NHO.yt1=NHO.yt2=YT.nho;
   HOMEAX.yt1=HOMEAX.yt2=YT.ax/YT.w;CARDBB.yt1=CARDBB.yt2=[0,1];
   const sk=['Băng Sơn Đột Thích!'],ult='LIÊN KÍCH BĂNG GIÁ!';
