@@ -27,7 +27,9 @@ for(let i=1;i<=6;i++){
   YX['pr'+i]={src:YU('pr'+i),w:250,h:328,ax:136.5,ay:322};
 }
 for(let i=1;i<=4;i++)YX['cb'+i]={src:YU('cb'+i),w:440,h:381,ax:249.5,ay:347};   // khối băng đã ép lại
-YX.cb4={src:YU('cb4'),w:380,h:381,ax:210,ay:317};                              // khung cuối: ảnh khác cỡ, chân khối nằm cao hơn -> neo đúng chân, nếu không khối sẽ lơ lửng
+YX.cb4={src:YU('cb4'),w:380,h:381,ax:214,ay:318};
+const PK=.89,BK=1.08;                                                            // cột băng nhìn thấy cao hơn số đo -> thu lại; khối ép lại phóng lên để hai bên cao bằng nhau
+const CB4K=[1.07,1.2];                                                           // phóng ảnh cb4 cho khối băng cao đúng bằng hai cột lúc mới mọc                              // khung cuối: ảnh khác cỡ, chân khối nằm cao hơn -> neo đúng chân, nếu không khối sẽ lơ lửng
 Object.assign(YX,{
   ml:{src:YU('ml'),w:159,h:232,ax:88.5,ay:227},mr:{src:YU('mr'),w:166,h:232,ax:73.5,ay:226},
   sp:{src:YU('sp'),w:1025,h:363,ax:1024,ay:173},                       // giáo băng: ax,ay = mũi giáo
@@ -400,7 +402,7 @@ async function ytFin(a,t,r){
     // ===== 3) BÓP CHẶT TAY – HAI CỘT ÉP LẠI NHƯ ĐÓNG HAI CÁNH CỬA =====
     for(const n of ['c1','c2']){me.show(n,60);await K.P(62)}
     K.sfx('whoosh');
-    const mv=(col,k,x0,x1)=>{const [bw,bh]=YB[k],e=K.spr(k,{x:x0,y:gT,s:1,sx:Wp/bw,sy:Hb/bh,flip:1,z:12,op:1});
+    const mv=(col,k,x0,x1)=>{const [bw,bh]=YB[k],e=K.spr(k,{x:x0,y:gT,s:1,sx:Wp/bw,sy:Hb/bh*PK,flip:1,z:12,op:1});
       col.forEach(x=>x.remove());
       e.animate([{translate:'0 0'},{translate:`${x1-x0}px 0`}],{duration:560,easing:'cubic-bezier(.55,0,.95,.5)',fill:'forwards'});return e};
     const ML=mv(PL,'ml',LX,E.x-Wp/2),MR=mv(PR,'mr',RX,E.x+Wp/2);
@@ -410,7 +412,7 @@ async function ytFin(a,t,r){
     me.show('c5',60);await K.P(150);
     me.show('c6',60);await K.P(190);
     // chạm nhau: loé sáng, khối băng vỡ ra mảnh nhỏ bắn tung toé, kẻ địch khuất hẳn
-    const BX=E.x,blk=[1,2,3,4].map(i=>K.spr('cb'+i,{x:BX,y:gT,s:1,sx:Wb/YB.cb[0]*(i==4?1.02:1),sy:Hb/YB.cb[1]*(i==4?1.07:1),flip:1,z:12}));
+    const BX=E.x,blk=[1,2,3,4].map(i=>K.spr('cb'+i,{x:BX,y:gT,s:1,sx:Wb/YB.cb[0]*(i==4?CB4K[0]:1),sy:Hb/YB.cb[1]*(i==4?CB4K[1]:1)*BK,flip:1,z:12}));
     ML.remove();MR.remove();
     T.classList.add('down');T.animate([{opacity:0},{opacity:0}],{duration:1,fill:'forwards'});K.unchill();
     blk[0].style.opacity=1;K.sfx('boom');K.flashB(300,.6);shakeStage();K.hitFx(part[0],0,'#9fe3ff');
@@ -538,8 +540,8 @@ function ytCracks(K,p,BX,gT,Wb,Hb){
 
 // khối băng vỡ thành mảnh rồi đổ sập (mỗi mảnh là một bản sao của ảnh khối băng bị cắt theo đa giác)
 function ytShatter(K,hit,BX,gT,Wb,Hb,base){
-  const f=YX.cb4,sx=Wb/YB.cb[0],sy=Hb/YB.cb[1],W_=f.w*sx,H_=f.h*sy,left=BX-f.ax*sx,top=gT-f.ay*sy,
-    bx0=123,bx1=376,by0=65,by1=374,cols=7,rows=6,d=K.d,G=2300*K.SH/421;
+  const f=YX.cb4,sx=Wb/YB.cb[0]*CB4K[0],sy=Hb/YB.cb[1]*CB4K[1]*BK,W_=f.w*sx,H_=f.h*sy,left=BX-f.ax*sx,top=gT-f.ay*sy,
+    bx0=98,bx1=331,by0=74,by1=331,cols=7,rows=6,d=K.d,G=2300*K.SH/421;
   const V=[];for(let j=0;j<=rows;j++){V.push([]);for(let i=0;i<=cols;i++){const jx=(i>0&&i<cols)?yr(-.32,.32):0,jy=(j>0&&j<rows)?yr(-.32,.32):0;
     V[j].push([bx0+(i+jx)*(bx1-bx0)/cols,by0+(j+jy)*(by1-by0)/rows])}}
   const ground=gT;
