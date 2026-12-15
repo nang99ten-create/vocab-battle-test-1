@@ -10,7 +10,7 @@
  *    (sát thương / K.O.) chứ không có hoạt ảnh. Muốn làm tiếp thì viết vào ttFin.
  *  Ảnh nằm ở /sprites/thienthan/*.webp ; đổi TTV khi thay ảnh để trình duyệt tải lại.
  * ===================================================================== */
-const TTV='d41d8cd9';
+const TTV='7465d7d7';
 const TTU=n=>`/sprites/thienthan/${n}.webp?v=${TTV}`;
 const TT=(()=>{
   const u=n=>`/sprites/thienthan/${n}.webp?v=${TTV}`;
