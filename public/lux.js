@@ -38,6 +38,7 @@ function lxActor(o){
   const filt=two?'drop-shadow(0 0 8px rgba(255,240,170,.9)) brightness(1.06)':'';
   const step=()=>{
     if(!alive)return;const now=performance.now();
+    if(now<HSV.until){const dtf=now-(step.l||now);step.l=now;if(tw)tw.t0+=dtf;if(lw)lw.t0+=dtf;requestAnimationFrame(step);return}step.l=now;
     if(tw){const p=Math.min(1,(now-tw.t0)/tw.ms);px=tw.x0+(tw.x1-tw.x0)*tw.f(p);py=tw.y0+(tw.y1-tw.y0)*tw.f(p);if(p>=1)tw=null}
     if(lw){const p=Math.min(1,(now-lw.t0)/lw.ms);lift=lw.a+(lw.b-lw.a)*lw.f(p);if(p>=1)lw=null}
     const air=Math.min(1,lift/(kid*70)),bob=Math.sin((now-born)/290)*kid*6*air,
@@ -70,7 +71,8 @@ function lxActor(o){
       g.animate([{opacity:op},{opacity:0}],{duration:ms,easing:'ease-out'}).finished.then(()=>g.remove(),()=>g.remove())},
     end(ms=240){alive=false;for(const e of [b,sh])e.animate([{opacity:+getComputedStyle(e).opacity||1},{opacity:0}],{duration:ms,fill:'forwards'}).finished.then(()=>e.remove(),()=>e.remove())},
     kill(){alive=false;b.remove();sh.remove()}};
-  return A}
+  return MID.wrapShow(A,n=>{const f=LXF[n];return f&&{s:f.src,w:f.w,h:f.h,ax:f.ax,gy:f.gy,k:f.k}},
+    (n,d)=>{LXF[n]={src:d.s,w:d.w,h:d.h,ax:d.ax,gy:d.gy,k:d.k}})}
 
 // ---------- khung cảnh ----------
 async function lxRun(a,t,r,fn){

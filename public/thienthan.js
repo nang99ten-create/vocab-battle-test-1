@@ -121,6 +121,7 @@ function ttActor(o){
   let px=x,py=y,lift=0,tw=null,lw=null,cur=null,alive=true,swapT=-1e9,tilt=0,seq=0,shown=0;const born=performance.now();
   const step=()=>{
     if(!alive)return;const now=performance.now();
+    if(now<HSV.until){const dtf=now-(step.l||now);step.l=now;if(tw)tw.t0+=dtf;if(lw)lw.t0+=dtf;requestAnimationFrame(step);return}step.l=now;
     if(tw){const p=Math.min(1,(now-tw.t0)/tw.ms);px=tw.x0+(tw.x1-tw.x0)*tw.f(p);py=tw.y0+(tw.y1-tw.y0)*tw.f(p);if(p>=1)tw=null}
     if(lw){const p=Math.min(1,(now-lw.t0)/lw.ms);lift=lw.a+(lw.b-lw.a)*lw.f(p);if(p>=1)lw=null}
     const air=Math.min(1,lift/(kid*40)),bob=Math.sin((now-born)/230)*kid*3*air,
@@ -154,7 +155,8 @@ function ttActor(o){
       g.animate([{opacity:op},{opacity:0}],{duration:ms,easing:'ease-out'}).finished.then(()=>g.remove(),()=>g.remove())},
     end(ms=220){alive=false;for(const e of [b,sh])e.animate([{opacity:+getComputedStyle(e).opacity||1},{opacity:0}],{duration:ms,fill:'forwards'}).finished.then(()=>e.remove(),()=>e.remove())},
     kill(){alive=false;b.remove();sh.remove()}};
-  return A}
+  return MID.wrapShow(A,n=>{const f=TTPM[n],u=TT.pose[n];return f&&u&&{s:u,w:f.w,h:f.h,ax:f.ax,gy:f.gy,k:f.k}},
+    (n,d)=>{TT.pose[n]=d.s;TTPM[n]={w:d.w,h:d.h,ax:d.ax,gy:d.gy,k:d.k}})}
 
 // ---------- lông vũ bung ra tại chỗ kẻ địch rồi tàn dần ----------
 // (cx,cy) = tâm kẻ địch, hh = chiều cao kẻ địch. Trả về lời hứa khi mọi thứ đã tan hết (~1.5 giây)

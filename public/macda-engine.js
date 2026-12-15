@@ -36,7 +36,24 @@
     for (let i = 1; i < keys.length; i++) if (t <= keys[i][0]) return lerp(keys[i - 1][1], keys[i][1], ease(seg(t, keys[i - 1][0], keys[i][0])));
     return keys[keys.length - 1][1];
   }
-  const pickFrame = (t, keys) => { let n = keys[0][1], i0 = 0; keys.forEach((k, i) => { if (t >= k[0]) { n = k[1]; i0 = i; } }); return [n, i0]; };
+  /* KHUNG GIỮA (RIFE, tools/build_macda_mids.py): khi đổi giữa hai tư thế nhân vật đã giữ ≥ 90ms, chiếu vài khung giữa (28ms/khung) trước khung mới. */
+  const MM = window.MACDAMID || null, MSTEP = .028;
+  if (MM) for (const k in MM) MM[k].forEach(m => { MAN.char.frames[m.n] = { hand: m.hand }; });
+  const pickFrame = (t, keys) => {
+    let n = keys[0][1], i0 = 0; keys.forEach((k, i) => { if (t >= k[0]) { n = k[1]; i0 = i; } });
+    if (i0 > 0) {
+      const a = keys[i0 - 1][1], hold = keys[i0][0] - keys[i0 - 1][0];
+      if (hold >= .09 && a !== n && MAN.char.frames[a] && MAN.char.frames[n]) {
+        if (window.__MACDALOG) window.__MACDALOG[a + '>' + n] = 1;
+        if (MM) {
+          const m = MM[a + '>' + n] || (MM[n + '>' + a] && MM[n + '>' + a].slice().reverse());
+          const j = Math.floor((t - keys[i0][0]) / MSTEP);
+          if (m && j >= 0 && j < m.length) { if (window.__MIDHIT && j === 0) window.__MIDHIT.n++; return [m[j].n, i0]; }
+        }
+      }
+    }
+    return [n, i0];
+  };
 
   /* ---------- asset loading ---------- */
   function loadAll(base, onProg, ext = 'png', qs = '') {

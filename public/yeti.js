@@ -69,6 +69,7 @@ function ytActor(o){
   let px=x,py=y,lift=0,tw=null,lw=null,cur=null,alive=true,swapT=-1e9,tilt=0,seq=0,shown=0;
   const step=()=>{
     if(!alive)return;const now=performance.now();
+    if(now<HSV.until){const dtf=now-(step.l||now);step.l=now;if(tw)tw.t0+=dtf;if(lw)lw.t0+=dtf;requestAnimationFrame(step);return}step.l=now;
     if(tw){const p=Math.min(1,(now-tw.t0)/tw.ms);px=tw.x0+(tw.x1-tw.x0)*tw.f(p);py=tw.y0+(tw.y1-tw.y0)*tw.f(p);if(p>=1)tw=null}
     if(lw){const p=Math.min(1,(now-lw.t0)/lw.ms);lift=lw.a+(lw.b-lw.a)*lw.f(p);if(p>=1)lw=null}
     const q=Math.min(1,Math.max(0,1-(now-swapT)/150));
@@ -102,7 +103,8 @@ function ytActor(o){
       g.animate([{opacity:op},{opacity:0}],{duration:ms,easing:'ease-out'}).finished.then(()=>g.remove(),()=>g.remove())},
     end(ms=220){alive=false;for(const e of [b,sh])e.animate([{opacity:+getComputedStyle(e).opacity||1},{opacity:0}],{duration:ms,fill:'forwards'}).finished.then(()=>e.remove(),()=>e.remove())},
     kill(){alive=false;b.remove();sh.remove()}};
-  return A}
+  return MID.wrapShow(A,n=>{const f=YP[n];return f&&{s:f.src,w:f.w,h:f.h,ax:f.ax,gy:f.gy,k:f.k}},
+    (n,d)=>{YP[n]={src:d.s,w:d.w,h:d.h,ax:d.ax,gy:d.gy,k:d.k}})}
 
 // ---------- bộ dụng cụ dùng chung cho cả ba đòn ----------
 function ytK(a,t,r){
