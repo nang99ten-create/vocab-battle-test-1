@@ -531,7 +531,7 @@
       // ---- dragon placement (fits the stage, muzzle aimed at the enemy) ----
       const TS = 3.95;                                            // moment the dragon is summoned
       const topLim = OV ? OV.top : -120;
-      const DS = Math.max(.72, Math.min(1.55, (GY + 4 - topLim - 16) / (DRG.h * FXS * DRG.base[1])));
+      const DS = 1.3 * Math.max(.72, Math.min(1.55, (GY + 4 - topLim - 16) / (DRG.h * FXS * DRG.base[1])));   // rồng to hơn 30%
       const S = FXS * DS, dh = DRG.h * S, dw = DRG.w * S;
       const gap = Math.max(95, 130 * DS);
       const bx0 = EX0 - gap - (DRG.muzzle[0] - DRG.base[0]) * dw, by0 = GY + 14;

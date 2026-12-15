@@ -387,7 +387,7 @@ S.on('peerOff',v=>{const m=$('#msg');if(m)m.textContent=v?'⚠️ Đối thủ m
 S.on('err',m=>alert(m));
 function show(id){['home','lobby','game','end','tpick','train'].forEach(x=>$('#'+x).classList.toggle('hidden',x!==id))}
 function setHp(i,v,m){const e=$('#h'+i);e.style.width=Math.max(0,v/m*100)+'%';e.classList.toggle('low',v/m<.3);$('#t'+i).textContent=v+' / '+m}
-function reset(){try{stopClips()}catch(e){}abortFin();document.querySelectorAll('.in').forEach(e=>{e.style.visibility='';e.style.opacity='';if(e._vn){e._vn.cancel();e._vn=null}});document.querySelectorAll('#fx img').forEach(e=>e.remove());['#c0','#c1','#cam'].forEach(s=>$(s).getAnimations({subtree:true}).forEach(a=>{if(!(window.CSSAnimation&&a instanceof CSSAnimation))a.cancel()}));document.querySelectorAll('.dz-clock').forEach(e=>e.remove());['#c0','#c1'].forEach(s=>{const e=$(s);e.classList.remove('down');e.style.opacity='';const n=e.querySelector('.in');if(n){n.style.filter='';n.style.opacity='';n.style.visibility=''}});document.body.classList.remove('slow','ult');['#c0','#c1'].forEach(x=>$(x).classList.remove('cast','charge'));$('#c1').classList.remove('charge')}
+function reset(){try{stopClips()}catch(e){}abortFin();document.querySelectorAll('.in').forEach(e=>{e.style.visibility='';e.style.opacity='';if(e._vn){e._vn.cancel();e._vn=null}});document.querySelectorAll('#fx img').forEach(e=>e.remove());['#c0','#c1','#cam'].forEach(s=>$(s).getAnimations({subtree:true}).forEach(a=>{if(!(window.CSSAnimation&&a instanceof CSSAnimation))a.cancel()}));document.querySelectorAll('.dz-clock,.yt-floor').forEach(e=>e.remove());['#c0','#c1'].forEach(s=>{const e=$(s);e.classList.remove('down');e.style.opacity='';const n=e.querySelector('.in');if(n){n.style.filter='';n.style.opacity='';n.style.visibility=''}});document.body.classList.remove('slow','ult');['#c0','#c1'].forEach(x=>$(x).classList.remove('cast','charge'));$('#c1').classList.remove('charge')}
 S.on('room',r=>{
   leaveHome();
   if(!room||room.code!==r.code)history.replaceState(0,'','?room='+r.code);
@@ -594,7 +594,7 @@ async function finisher(a,t,r){
   setHp(a,r.hp[a],room.cfg.hp);setHp(t,r.hp[t],room.cfg.hp);
   SFX.finisher();
   if(r.atk===a){SL=1.7;const c=F(a),d=a?-1:1; // đòn cuối quay chậm
-    if(c.md)await mdPlay(a,t,r,'fin');else if(c.lux)await luxPlay(a,t,r,'fin');else if(c.sx&&SXM[c.sx].fin)await sxPlay(a,t,r,'fin');else if(c.dz)await dzPlay(a,t,r,'fin');else if(c.lf)await lfPlay(a,t,r,'fin');else if(chs[a]===0)await naruFin(a,t,r);else if(c.hg)await hgPlay(a,t,r,c,1);else if(c.ev)await evFin(a,t,r,c,d);else if(c.sp==='s')await sasAma(a,t,r);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)}
+    if(c.yt)await ytPlay(a,t,r,'fin');else if(c.tt)await ttPlay(a,t,r,'fin');else if(c.md)await mdPlay(a,t,r,'fin');else if(c.lux)await luxPlay(a,t,r,'fin');else if(c.sx&&SXM[c.sx].fin)await sxPlay(a,t,r,'fin');else if(c.dz)await dzPlay(a,t,r,'fin');else if(c.lf)await lfPlay(a,t,r,'fin');else if(chs[a]===0)await naruFin(a,t,r);else if(c.hg)await hgPlay(a,t,r,c,1);else if(c.ev)await evFin(a,t,r,c,d);else if(c.sp==='s')await sasAma(a,t,r);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)}
     SL=1;await W(900)}
   else showKO();
   if(g!==gen)return;
@@ -602,7 +602,7 @@ async function finisher(a,t,r){
   await collapse(t);await W(900)}
 async function hit(a,t,r){
   SL=1;const c=F(a),d=a?-1:1;
-  if(c.md)await mdPlay(a,t,r,r.ult?'combo':'hit');else if(c.lux)await luxPlay(a,t,r,r.ult?'combo':'hit');else if(c.sx&&SXM[c.sx][r.ult?'combo':'hit'])await sxPlay(a,t,r,r.ult?'combo':'hit');else if(c.dz)await dzPlay(a,t,r,r.ult?'combo':'hit');else if(c.lf)await lfPlay(a,t,r,r.ult?'combo':'hit');else if(c.hg)await hgPlay(a,t,r,c,0);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)} // mỗi câu hỏi một kiểu đánh khác nhau
+  if(c.yt)await ytPlay(a,t,r,r.ult?'combo':'hit');else if(c.tt)await ttPlay(a,t,r,r.ult?'combo':'hit');else if(c.md)await mdPlay(a,t,r,r.ult?'combo':'hit');else if(c.lux)await luxPlay(a,t,r,r.ult?'combo':'hit');else if(c.sx&&SXM[c.sx][r.ult?'combo':'hit'])await sxPlay(a,t,r,r.ult?'combo':'hit');else if(c.dz)await dzPlay(a,t,r,r.ult?'combo':'hit');else if(c.lf)await lfPlay(a,t,r,r.ult?'combo':'hit');else if(c.hg)await hgPlay(a,t,r,c,0);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)} // mỗi câu hỏi một kiểu đánh khác nhau
   await W(1100)}
 // ===== DẠNG TIẾN HOÁ: LIÊN KÍCH + KẾT LIỄU (Naruto Cửu Vĩ / Sasuke Susanoo) =====
 // Khung hình cắt từ bảng sprite (XFD, WebP) -> Blob URL, giải mã trước để không khựng
@@ -2754,6 +2754,8 @@ NHAN_VAT_MOI.forEach(n=>{
 <script src="/macda-manifest.js"></script>
 <script src="/macda-engine.js"></script>
 <script src="/macda.js"></script>
+<script src="/thienthan.js"></script>
+<script src="/yeti.js"></script>
 <script>
 /* ===== TIỂU SỬ NHÂN VẬT: sửa chữ trong ngoặc '...' bên dưới. Tên bên trái phải đúng tên nhân vật trong game. ===== */
 const TIEU_SU={
@@ -2764,7 +2766,9 @@ const TIEU_SU={
  'Bác Sĩ Duy':'Vị bác sĩ bí ẩn có thể bẻ cong thời gian. (Thêm tiểu sử ở đây.)',
  'Eren':'Chiến binh mang sức mạnh Titan. (Thêm tiểu sử ở đây.)',
  'Lux Slight':'Pháp sư ánh sáng đứng từ xa, vung trượng bắn tia sáng và triệu hồi tinh cầu. (Thêm tiểu sử ở đây.)',
- 'Mặc Dạ':'Thiếu nữ bịt mắt, luôn có chú mèo đen trên vai. Cô gần như không cử động, chỉ khẽ ra hiệu bằng tay để bầy thú bóng tối săn đuổi đối thủ. (Thêm tiểu sử ở đây.)'
+ 'Mặc Dạ':'Thiếu nữ bịt mắt, luôn có chú mèo đen trên vai. Cô gần như không cử động, chỉ khẽ ra hiệu bằng tay để bầy thú bóng tối săn đuổi đối thủ. (Thêm tiểu sử ở đây.)',
+ 'Selina':'Selina là thiên thần đôi cánh trắng mang ánh sáng và lông vũ, lướt đi như gió rồi chém xuyên kẻ địch. (Thêm tiểu sử ở đây.)',
+ 'Yeti Hydrosmind':'Chàng trai khoác áo choàng gấu bắc cực, điều khiển băng giá: gai băng đâm xuyên từ dưới đất, giáo băng nở thành bông tuyết, và cuối cùng là cả sân đấu hoá băng dưới búa băng khổng lồ. (Thêm tiểu sử ở đây.)'
 };
 (()=>{
  const tieuSu=n=>TIEU_SU[n]||Object.entries(TIEU_SU).find(([k])=>n&&(n.startsWith(k)||k.startsWith(n)))?.[1]||'Tiểu sử đang được cập nhật.';
