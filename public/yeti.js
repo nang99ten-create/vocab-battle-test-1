@@ -430,7 +430,7 @@ async function ytFin(a,t,r){
     const faceR=.915*Lh;                                                      // từ chỗ nắm tới mặt đập của búa
     const impactAng=186,pivImp={x:BX-d*(Wb/2)-d*faceR*.985,y:gT-Hb*.86};
     const gr8={x:300,y:225};                                                  // chỗ bàn tay ở tư thế j8
-    const meImp={x:pivImp.x-d*(gr8.x-175)*jk,lift:(footY-pivImp.y)-(357-gr8.y)*jk};
+    const meImp={x:pivImp.x-d*(gr8.x-175)*jk+d*SW*.1,lift:(footY-pivImp.y)-(357-gr8.y)*jk};
     const maxLift=footY-337*jk-8;                                              // đầu không vượt khỏi sân khi giơ tay lên
     meImp.lift=Math.min(meImp.lift,maxLift+IH*.2);
     const apex={x:X+(meImp.x-X)*.5,lift:Math.min(Math.max(IH*.5,meImp.lift*.98),maxLift)};
@@ -485,7 +485,7 @@ async function ytFin(a,t,r){
     ytCracks(K,hit,BX,gT,Wb,Hb);
     me.rise(meImp.lift+IH*.06,120,'ease-out');
     K.sfx('hit');
-    await K.P(120);
+    await K.P(220);
     hOn=false;                                                                 // búa tan thành băng vụn
     for(const e of hamF)e.animate([{opacity:+getComputedStyle(e).opacity||0},{opacity:0}],{duration:260,fill:'forwards',easing:'ease-in'});
     K.shards(sm.x+d*Lh*.5,sm.y,18,1.4,1,1.2);
