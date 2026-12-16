@@ -45,3 +45,42 @@ python3 tools/build_selina_fx.py --src-dir <thư mục chứa 4 mp4>      # ghi 
 - Game (public/thienthan.js): `ttSeq` vẽ lên canvas, hoà tuyến tính hai khung liền kề; `ttClock` là đồng hồ chung của một đoạn
   (dừng khi trúng đòn) và gắn sát thương / âm thanh / rung màn hình đúng vào khung đang chiếu. Âm thanh trong video KHÔNG dùng.
 - Bố cục kết liễu tính trước cú phóng máy quay 1.3 lần của đòn cuối để vụ nổ và cánh không tràn khỏi sân.
+
+## Nyxaria: idle động từ video + tư thế + vết chém (đòn thường)
+Nyxaria dùng bộ phát DOM kiểu Selina (`nxActor` trong public/nyxaria.js, nhân bản từ `ttActor`) – không có engine mới.
+```bash
+python3 tools/build_nyxaria.py --video <aura.mp4> --poses <bảng 6 pose> --fx <bảng 6 hiệu ứng> [--only idle,poses,fx] [--qa qa/]
+#  -> sprites/nyxaria/{idle,nho,p1..p6}.webp, sprites/nyxaria/fx/x1..x6.webp, public/nxdata.js (số đo, sinh ra)
+# khung giữa (chỉ cặp đạt điểm + qua mắt người), rồi kiểm lại:
+python3 tools/build_loose_mids.py --pairs pairs_nyx.json --only /sprites/nyxaria/ --qa-dir qa/
+python3 tools/audit_mids.py --fix
+```
+- `idle.webp` là webp ĐỘNG (33 khung, 30 fps, ~1 MB) cắt từ video aura: video là bản ghi màn hình (nền caro xám, thanh điều khiển,
+  watermark) nên script tự tách nền theo độ bão hoà + độ sáng, xoá thanh tiến trình, mờ mép phải (roi bị video cắt ngang) và chọn
+  đúng một chu kỳ chuyển động tự nhiên (khung 27 ~ 93, ~1.1 s) rồi trộn đầu/cuối cho vòng lặp liền mạch.
+- Bảng pose có 6 khung (không phải 24): p3 chờ, p2 lấy đà, p4 tích lực + thu hồi, p1 roi duỗi (va chạm), p5 buông tay.
+  Khung "cánh tay giơ cao sau đầu" và các khung vung giữa chừng không có trong bảng nên được dựng bằng nghiêng người quanh bàn chân,
+  khung nhòe (smear) và vệt sáng; muốn đẹp hơn nên vẽ thêm 2–3 pose.
+- Khung giữa RIFE: chỉ giữ p2>p4 và p4>p5 (điểm ≥ 0.96, sạch). p4>p1, p2>p1, p3>p1, p1>p5 bị loại bằng mắt vì có vệt tối quanh roi.
+- Đòn thường: anticipation ~410 ms, vung ~110 ms, giữ đỉnh ~140 ms (hit-stop 38 ms qua `impact`), dư chấn + thu hồi ~600 ms.
+  Liên kích và Kết liễu chưa thiết kế: tạm dùng đòn chung của game.
+
+### Nyxaria – Liên Kích "Liên Kích Bóng Đêm" (36 khung)
+- Engine: `public/nyxaria-combo.js` (`nxCombo`, gọi từ `nxPlay(...,'combo')`), dùng lại `nxActor` của `nyxaria.js`. Không có engine mới: một "giàn" JS (rig) điều khiển `translate/rotate/scale` của `#cN` kẻ địch mỗi khung hình (tôn trọng `HSV.until` = hit-stop); xích gai quấn, dây roi nối tay–người, vòng gai, mảnh vỡ vẽ canvas cùng ma trận nên dính vào kẻ địch khi nhấc/xoay.
+- Build ảnh: `python3 tools/build_nyxaria.py --combo <thư mục chứa 3,4,6,7.webp 9,10.png 12,13.webp> --only combo` → `sprites/nyxaria/c*.webp` (24 tư thế), `fx/k*.webp` (23 hiệu ứng), `public/nxdata.js`.
+- Giả định: bảng 5 (khung 13-18) là ảnh nhỏ, kiểu áo choàng cũ → KHÔNG dùng; dựng khung 13-18 từ tư thế bảng 4/6 + hiệu ứng bảng 10. Bảng 8 trùng bảng 7. Khung 31-35 dùng lại tư thế bảng 7 (tay mở/nắm) + lồng gai bảng 13. Ảnh 11.png (khung 36) nhỏ/mờ → dùng tư thế c25 + vệt mảnh vỡ k36. Dấu ✦ Gemini được vá.
+- Lồng gai/tinh thể (k28-k35) tách alpha "đặc" (không cộng sáng) để thanh gai không thành sương.
+- RIFE: chỉ giữ 7 cặp sạch (c1>c2, c2>c3, c28>c29, c29>c30, c30>c27, c27>c29, c28>c30). Các cặp có roi/hiệu ứng dính trong ảnh (c3>c4, c4>c5, c5>c6, c6>c7, c7>c8, c8>c9, c9>c10…) bị vệt đen/bóng ma → đã bỏ.
+- Nhịp: 8 nhịp sát thương (6/7/9/9/10/12/13% rồi phần còn lại + KO), hit-stop 38 ms/nhịp, nhịp cuối 70–110 ms (qua `impact`). Tổng ~7 s.
+
+### Nyxaria – Kết liễu "Bóng Đêm Nuốt Chửng" (~11 s)
+- Engine: `public/nyxaria-fin.js` (`nxFin`, gọi từ `nxPlay(...,'fin')`; `finisher()` trong index.html có nhánh `c.nx` đứng đầu chuỗi). Dùng lại `nxActor`
+  và dây xích `nxChainDraw` (tách ra dùng chung từ nyxaria-combo.js). Kẻ địch do một "giàn" JS điều khiển `translate/rotate/scale` riêng của `#cN`.
+- Build ảnh: `python3 tools/build_nyxaria_fin.py --src <thư mục ảnh 14..36>` → `sprites/nyxaria/{f1-f6,t1-t6,w1-w8}.webp`, `fx/{z1-z5,b1,b3,b6,e1-e6,v28..v35}.webp`,
+  gộp số đo vào `public/nxdata.js` (kể cả `kx` = chỗ kẻ địch quỳ). Ảnh 36 là bảng ngai KHÔNG có tù nhân (thay cho ảnh 20); ảnh 21, 23, 24, 32 không dùng (trùng / ô trống).
+- Chuẩn hoá tỉ lệ: mọi tư thế có ngai quy về cùng cỡ ngai (bảng 36 = 1, bảng 19 × 0.98, bảng 22/27 × 1.43), neo theo vương miện ngai + chân đứng trước ngai
+  → hoà chồng giữa các bảng không trượt. Tư thế có ngai tách nền bằng `matte_solid` (đá tối ĐẶC, không trong suốt); tư thế đứng dùng `matte_glow`.
+- Hiệu ứng: gai/xích xám = đặc, quầng/sét tím = cộng sáng (`fx_hybrid`) → không có tấm tím đặc hay viền đen.
+- Cầu gai: hai lớp (sau = dưới kẻ địch, trước = khoét lỗ bằng CSS mask) nên kẻ địch NẰM Ở TÂM cầu, bị trói + nhấc bổng.
+- Nhịp sát thương: 5 nhịp (7/9/12/14% rồi phần còn lại + KO), nhịp cuối hit-stop dài qua `impact(...,1)`.
+- Không dịch chuyển tức thời: kéo kẻ địch có ảnh tàn + bụi; đổi tư thế dùng hoà chồng dài / smear; khung giữa RIFE cho các cặp sạch.
