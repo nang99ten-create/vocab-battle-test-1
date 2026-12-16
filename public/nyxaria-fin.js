@@ -13,7 +13,7 @@
  * ===================================================================== */
 async function nxFin(a,t,r){
   const K=nxKit(a,t),{T,d,IH,HT,kid,footY,X,pt,gT,SW,SH,me,R,tween,P,sfx,later,A}=K,c=F(a);
-  const KX=X+d*NXD.kx*kid+d*HT*.12,kneelDX=KX-pt.x;
+  const KX=X+d*NXD.kx*kid+d*HT*.12,kneelDX=(KX-pt.x)*.38; // kéo kẻ địch tới vừa đủ gần (không che Nyxaria)
   const share=[.07,.09,.12,.14],part=[];let left=r.dmg;
   for(const v of share){const x=Math.max(0,Math.min(left,Math.round(r.dmg*v)));part.push(x);left-=x}part.push(Math.max(0,left));
   let finalDone=false;
