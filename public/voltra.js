@@ -16,6 +16,8 @@ const VLU=n=>`/sprites/voltra/${n}.webp?v=${VLV}`;
 // Chiều cao đồng đều giữa các khung: tư thế chờ trong trận (idle.webp) lấy từ chính bảng tư thế (l1: thế sẵn sàng, cùng tỉ lệ với mọi khung đòn),
 // nên chuyển idle <-> đòn không bị co/giật chiều cao. VLS = px trên đơn vị ảnh (cùng một tỉ lệ cho idle và mọi tư thế).
 const VLS=1.07;
+// Vệt điện sau lưng khi lướt: TẮT (đặt true để bật lại)
+const VL_TRAILS=false;
 const VLP={idle:{src:VLU('idle'),...VLD.idle,k:1}};
 for(const n in VLD.pose)VLP[n]={src:VLU(n),...VLD.pose[n],k:1};
 const VL={w:VLD.idle.w,h:VLD.idle.h,ax:VLD.idle.ax,gy:VLD.idle.gy,nho:VLU('nho')};
@@ -135,6 +137,7 @@ function vlCtx(a,t){
   // Vệt KHÔNG bị co/kéo giãn: giữ đúng cỡ gốc và CẮT DẦN từ đầu xa nhân vật (mờ dần mép cắt) cho vừa trận đánh.
   // o.ang = góc nghiêng (độ, >0 = mũi hướng lên) cho cú đâm chéo.
   C.trail=(sprite,trail,sdir,maxgr=.5,o={})=>{
+    if(!VL_TRAILS)return {stop(){}};
     const P0=VLP[sprite],f=VLF[trail],u=f.len/f.w,s=u*kid,dd=me.dir,x0=me.x,y0=me.y,SWd=$('#fx').clientWidth;
     const e=C.fx(trail,0,0,{h:f.h*s,ax:f.cx,ay:f.cy,flip:dd,z:7,glow:0});
     e.style.opacity=.95;e.style.mixBlendMode='normal';
@@ -274,6 +277,8 @@ async function vlCombo(a,t,r){
   let finalDone=false;
   const hitN=(i,big)=>{const fin=i===8;if(fin)finalDone=true;impact(t,r,c.c2,'-'+part[i],fin?1:0);if(big)shakeStage()};
   const reach=(VLP.m7.ax)*kid,behind=pt.x+d*(HT*.16+reach*.5),backX=behind;
+  // cú đâm xuyên đầu tiên đi TẬN SAU LƯNG kẻ địch (xa hơn chỗ đứng đâm liên hoàn), vẫn nằm trong sân
+  const SWc=$('#fx').clientWidth,deepX=Math.max(IH*.35,Math.min(SWc-IH*.35,pt.x+d*(HT*.85+reach*.4)));
   const dashMs=x=>Math.max(190,Math.min(330,Math.abs(x)*.62));
   let tr=null;
   try{
@@ -286,14 +291,15 @@ async function vlCombo(a,t,r){
     await me.show('r3',1);me.smear(80,1.3,.65,3);
     tr=C.trail('r3','vr3',d,.5);
     {let hit=false;C.tick(()=>{if(!hit&&d*(me.x-pt.x)>=0){hit=true;hitN(0,1);C.ring(pt.x,pt.y,HT*1.5,{ms:44});C.flash(pt.x,pt.y,260,.6)}return !hit});
-     const ms=dashMs(behind-X);me.move(behind,footY,ms,'cubic-bezier(.35,.1,.2,1)');await P(ms+20)}
+     const ms=dashMs(deepX-X);me.move(deepX,footY,ms,'cubic-bezier(.35,.1,.2,1)');await P(ms+20)}
     tr.stop(520);
     me.lean(3,70);await me.show('m4',70,1);await P(150);
     // ===== B. QUAY ĐẦU =====
     sfx('whoosh');me.lean(0,100);
     await me.show('n0',80,1);await P(210);
-    me.face(-1);                                              // quay mặt lại phía kẻ địch
-    me.lean(-3,90);await me.show('m3',90,1);await P(150);
+    me.face(-1);                                              // quay mặt lại phía kẻ địch (đâm liên hoàn từ PHẢI sang TRÁI)
+    me.move(backX,footY,170,'cubic-bezier(.3,.6,.3,1)');      // bước lại sát kẻ địch để đâm liên hoàn
+    me.lean(-3,90);await me.show('m3',90,1);await P(170);
     // ===== C. ĐÂM LIÊN HOÀN (m1..m12, 6 nhịp) =====
     const seq=[['m1',1],['m2',-1],['m4',2],['m5',3],['m6',-1],['m7',4],['m8',-1],['m9',5],['m10',-1],['m11',6],['m12',-1]];
     // [tư thế, nhịp sát thương (>=1) hoặc -1 nếu không có nhịp]  – mỗi nhịp là một cú đâm
@@ -310,7 +316,7 @@ async function vlCombo(a,t,r){
     await me.show('r3',1);me.smear(80,1.3,.65,3);
     tr=C.trail('r3','vr3',-d,.5);
     {let hit=false;C.tick(()=>{if(!hit&&d*(me.x-pt.x)<=0){hit=true;hitN(7,1);C.ring(pt.x,pt.y,HT*1.4,{ms:44});C.flash(pt.x,pt.y,240,.55)}return !hit});
-     const ms=dashMs(behind-X);me.move(X,footY,ms,'cubic-bezier(.35,.1,.2,1)');await P(ms+20)}
+     const ms=dashMs(backX-X);me.move(X,footY,ms,'cubic-bezier(.35,.1,.2,1)');await P(ms+20)}
     tr.stop(480);
     me.face(1);me.lean(0,80);
     await me.show('l1',90,1);await P(150);

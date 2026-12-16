@@ -17,7 +17,8 @@ async function nxFin(a,t,r){
   const share=[.07,.09,.12,.14],part=[];let left=r.dmg;
   for(const v of share){const x=Math.max(0,Math.min(left,Math.round(r.dmg*v)));part.push(x);left-=x}part.push(Math.max(0,left));
   let finalDone=false;
-  const hitN=(i,big)=>{const fin=i===4;if(fin)finalDone=true;impact(t,r,c.c2,'-'+part[i],fin?1:0);if(big)shakeStage()};
+  let thorn=null;
+  const hitN=(i,big)=>{const fin=i===4;if(fin)finalDone=true;if(thorn)thorn.hit();impact(t,r,c.c2,'-'+part[i],fin?1:0);if(big)shakeStage()};
   const LIFT=Math.max(HT*.34,Math.min(HT*.58,gT-HT-30));
   const ex=K.ex,ey=K.ey,an=K.an;
   // bàn tay Nyxaria khi NGỒI trên ngai (pose w2: lòng bàn tay mở sang phía kẻ địch)
@@ -101,7 +102,7 @@ async function nxFin(a,t,r){
     sfx('whoosh');
     await P(240);
     sfx('slash');hitN(1,0);
-    binds.push(...K.wrap('sp1',{k:1.18,cy:.55}));
+    thorn=K.thorn({ms:560,vines:4,turns:1.5,thorns:24});binds.push(...thorn.els);binds.push(...K.wrap('sp1',{k:1.22,op:.5}));
     {const e=K.fx('cw2',ex(),ey(),{h:HT*1.25,ax:NXF.cw2.w/2,ay:NXF.cw2.h/2,flip:1,z:12,glow:0});K.pulse(e,420,1,.8,1.1)}
     tween('x',-d*HT*.04,90,'ease-out');tween('rot',d*5,90);
     await P(130);
@@ -131,7 +132,7 @@ async function nxFin(a,t,r){
     await P(330);
     // ===== 6. CẦU GAI: cầu nạp sét bao kẻ địch đang lơ lửng (kẻ địch ở TÂM cầu: lớp sau dưới người, lớp trước khoét mờ ở giữa),
     //        rồi hạ kẻ địch vào TÂM cầu gai trên ma pháp trận (vòng phép dưới đất, gai trồi quanh), co lại và nổ (ảnh sq / sr độ phân giải cao)
-    const baseY=gT+HT*.02,DIA=Math.min(HT*1.34,(baseY-10)/1.22),G0=K.ballGeom('sr1',DIA),cyb=baseY-G0.dy,CAGE_Y=pt.y-cyb,cxE=ex();
+    const baseY=gT+HT*.02,DIA=Math.min(HT*1.34,(baseY-10)/1.22),G0=K.ballGeom('sr1',DIA),cyb=baseY-G0.dy,CAGE_Y=pt.y+K.off.y-cyb,cxE=ex();
     let orb=null;
     const swapTo=(n,ms,cy,dia)=>{const nc=K.orb(n,cxE,cy,dia||DIA);nc.set(1,ms,0);const old=orb;if(old)old.set(0,ms).then(()=>old.remove());orb=nc;return nc};
     me.glow(.5,200);
@@ -158,20 +159,17 @@ async function nxFin(a,t,r){
     orb.anim([{transform:'scale(1)'},{transform:'scale(.6)'}],{duration:340,easing:'cubic-bezier(.5,0,.9,.4)'});
     tween('spinW',9,340,'ease-in');
     await me.show('w4',60,1);await P(340);
-    // ===== 7. NỔ
+    // ===== 7. NỔ ĐẦU LÂU: kẻ địch ở tâm cầu, cầu vỡ, đầu lâu gai tím (ảnh vẽ tay xs) bùng ra rồi mới rơi xuống
     sfx('boom');
-    {const nb=K.orb('sr5',cxE,cyb,DIA*1.25,{hole:0});
-     nb.anim([{opacity:0,transform:'scale(.5)'},{opacity:1,transform:'scale(1)',offset:.3},{opacity:.8,transform:'scale(1.12)',offset:.6},{opacity:0,transform:'scale(1.28)'}],{duration:640}).then(()=>nb.remove());
-     orb.set(0,120).then(()=>orb.remove())}
-    hitN(4,1);K.flash(480,'rgba(230,180,255,.6)',.55);
-    K.unbind(binds,200);binds=[];
+    orb.set(0,160).then(()=>orb.remove());
+    K.boom('xs',cxE,cyb,DIA*1.75,{ms:1100,skull:1});
+    hitN(4,1);K.flash(520,'rgba(230,180,255,.6)',.55);
     tween('spinW',0,120);tween('spinK',0,160);tween('hover',0,100);
+    await me.show('w5',100,1);me.glow(0,400);
+    await P(520);
+    K.unbind(binds,260);binds=[];
     K.ghost(true);later(360,()=>K.ghost(false));
     tween('y',0,300,'cubic-bezier(.5,0,.9,.6)');tween('rot',0,200);tween('sy',1,200);tween('x',0,360,'cubic-bezier(.3,.1,.2,1)');
-    await me.show('w5',100,1);me.glow(0,400);
-    // khói + nứt đất tại chỗ kẻ địch rơi xuống (ảnh sr6)
-    {const g6=K.ballGeom('sr6',DIA*1.5),sm=K.fx('sr6',cxE,baseY,{h:g6.f.h*g6.u,ax:g6.f.bx,ay:g6.f.gy,flip:1,z:8,glow:0});
-     an(sm,[{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'scale(1)',offset:.25},{opacity:.7,offset:.6},{opacity:0,transform:'scale(1.1)'}],{duration:1100}).then(()=>sm.remove())}
     await P(650);
     K.dim(0,500);
     hid(A,0);

@@ -92,6 +92,11 @@ python3 tools/audit_mids.py --fix
 - Kết liễu: Nyxaria NGỒI trên ngai suốt từ lúc hạ xuống ngai (t3–t6) đến hết; kéo dây leo bằng tư thế ngồi w2/w3; cầu gai: `sq2→sq4→sq6` quanh kẻ địch rồi hạ vào TÂM cầu trên ma pháp trận `sr1→sr4` (`K.ballGeom` tính tâm cầu = tâm kẻ địch), co lại, nổ `sr5`, khói `sr6` neo ở mặt đất. Liên kích dùng cùng bộ.
 - Asset cũ (k7–k36, z1–z5…) còn trong `nxdata.js` nhưng đã không còn được gọi.
 
+### Nyxaria – dây gai quấn, vụ nổ mới, căn tâm kẻ địch
+- `K.thorn` (nyxaria-kit.js): dây gai VẼ CANVAS quấn thân kẻ địch – 4 sợi xoắn ốc mọc dần từ chân lên đầu rồi siết lại, gai nhọn cong, hai lớp (sau/trước) để sợi vòng qua lưng và ngực, hào quang tím, giật khi trúng đòn (`thorn.hit()`). Con của `#cN` nên theo mọi chuyển động nhấc/xoay. Dùng ở liên kích (nhịp trói) và kết liễu (kéo dây leo).
+- Căn tâm: `K.BODY`/`K.off` = hộp bao phần KHÔNG trong suốt của ảnh kẻ địch (ảnh có khoảng trống nên tâm ảnh lệch tâm thân, nhất là hình nộm có cột). `K.ex()/K.ey()`, `K.wrap`, `K.thorn` và đích hạ kẻ địch vào cầu (`CAGE_Y=pt.y+K.off.y-cyb`) đều theo tâm THÂN -> kẻ địch nằm đúng tâm cầu gai.
+- Vụ nổ mới `K.boom` từ ảnh tác giả (đã có alpha, `tools/build_nyxaria_fx3.py --src <thư mục chứa 72/73.webp>` -> `fx/xp.webp`, `fx/xs.webp`, vá dấu ✦): `xp` (gai tím) cho LIÊN KÍCH, `xs` (đầu lâu gai) cho KẾT LIỄU; có quầng sáng, 2 vòng xung kích, tia lửa, đầu lâu rung như gầm. Đã bỏ vụ nổ cũ (sr5 + khói sr6); kẻ địch chỉ rơi xuống sau khi vụ nổ bùng ra.
+
 ### Voltra (nhân vật thứ 12) – Đòn thường 2 dạng + Liên Kích "Thiên Lôi Liên Hoàn"
 - Engine: `public/voltra.js` (`vlPlay`, gọi từ `hit()` qua `c.vl`; `vlHit1`/`vlHit2` đánh thường luân phiên, `vlCombo` khi `r.ult`). Dùng bản sao của `nxActor` (`vlActor`, thêm `face()` để quay mặt) và ngữ cảnh `vlCtx` (fx, ring, trail, beam, ball, wpOn/wpOff). Kết liễu: `public/voltra-fin.js` (`vlFin`, xem mục bên dưới).
 - Build ảnh: `python3 tools/build_voltra.py --src <thư mục ảnh 37..52> [--only idle,poses,dash,fx]` → `sprites/voltra/*.webp` (+`fx/`), `public/vldata.js` (file sinh ra, KHÔNG sửa tay). `server.js` `MAX_CHARS = 12`.
@@ -102,7 +107,7 @@ python3 tools/audit_mids.py --fix
 - Giả định: tỉ lệ pose 0.9 / dash 1.1 đơn vị-trên-pixel; điểm tay/cầu (`PTS`) đọc tay từ ảnh; chưa dựng khung giữa RIFE cho Voltra.
 - Nhịp: đánh thường 1 ≈ 1.1 s, đánh thường 2 ≈ 2.3 s, liên kích ≈ 5.7 s với 9 nhịp sát thương (8/5.5/6/6.5/7/8/9.5/8% rồi phần còn lại + KO), hit-stop qua `impact` (nhịp cuối dài).
 - Vệt lướt (vr1/vr2/vr3, vd1/vd2): người và vệt cắt từ CÙNG một ảnh, nối bằng dốc alpha bù nhau (xa..xb). Điểm nối của vệt phải đặt đúng toạ độ gốc xb (người bên phải) / xa (người bên trái) – trước đây r1–r3 lệch một đoạn dốc nên vệt bị tách khỏi lưng; nay `build_dash` luôn dùng cách đặt đúng (`tdx` mới).
-- Kết liễu: cú đâm 2 và 3 Voltra bay lên dần theo kẻ địch bị hất (cú 1 sát đất → cú 2 cao hơn → lượn giữa không trung, không hạ xuống đất → cú 3 cao nhất, bị kẹp trong sân).
+- Kết liễu (bản mới): KHÔNG còn vệt sét sau lưng (cờ `VL_TRAILS=false` trong voltra.js; đặt true để bật lại). Cú 1 lao xuyên kẻ địch ra khỏi màn hình; cú 2, 3 xuất hiện từ mép màn hình đâm thẳng sang mép bên kia, bay cao dần theo kẻ địch bị hất; cú 4 xuất hiện từ mép dưới màn hình rồi bay thẳng lên.
 
 ### Voltra – Kết liễu "Thiên Lôi Giáng Thế" (~8 s)
 - Engine: `public/voltra-fin.js` (`vlFin`, gọi từ `vlPlay(...,'fin')`; `finisher()` có nhánh `c.vl`). Mở rộng `vlCtx` bằng `vlFinExt` (dim, fxs, col, burst, wave, bolt, vtrail, spear) và giàn `vlRig` (nhấc / xoay kẻ địch, tôn trọng hit-stop).

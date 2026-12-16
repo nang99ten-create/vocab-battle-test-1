@@ -55,6 +55,7 @@ function vlFinExt(C){
   C.bolt=(n,x,gy,wd)=>{const f=VLF[n],k=wd/f.w,e=C.fxs(n,x,gy,k,k,{z:12});e.style.opacity=1;return e};
   // vệt dọc (u1/p1): cắt dần từ đầu xa nhân vật
   C.vtrail=(sprite,trail,maxfr=.8)=>{
+    if(!VL_TRAILS)return {stop(){}};
     const P0=VLP[sprite],f=VLF[trail],u=f.len/f.h,s=u*kid,y0=me.y;
     const e=C.fx(trail,0,0,{h:f.h*s,ax:f.cx,ay:f.cy,flip:1,z:7,glow:0});e.style.opacity=.95;e.style.mixBlendMode='normal';
     const down=f.side==='d',nat=(down?f.h-f.cy:f.cy)*s,cap=Math.min(nat,SH*maxfr);
@@ -112,38 +113,35 @@ async function vlFin(a,t,r){
     await me.show('f5',70,1);await P(260);
     await me.show('f6',80,1);await P(240);
     // ===== 2. BỐN CÚ ĐÂM =====
-    const thrust=async(w,xe,ye,hitIdx,liftK,wind=150)=>{
-      const xs=me.x,ys=me.y,dist=Math.hypot(xe-xs,ye-ys),ang=Math.atan2(ys-ye,Math.abs(xe-xs))*180/Math.PI,ms=Math.max(180,Math.min(300,dist*.5));
-      me.face(w*d);me.lean(-4,70);await me.show('f6',60,1);await P(wind);
-      sfx('whoosh');me.lean(-ang,30);
+    // Cú 1: Voltra phóng từ chỗ đứng, xuyên kẻ địch rồi ra khỏi màn hình bên phải.
+    // Cú 2, 3: xuất hiện từ mép màn hình (bên vừa thoát ra) đâm THẲNG sang mép bên kia, bay cao dần theo kẻ địch bị hất lên.
+    // Cú 4: xuất hiện từ mép dưới màn hình, đâm thẳng lên.
+    const mg=VLP.d1.w*kid*.9;                                      // lề ngoài màn hình để nhân vật ra/vào hẳn
+    const yMin=IH*1.08+26,fy=h=>Math.max(yMin,footY-h);
+    const pass=async(w,yf,hitIdx,liftK,wind=0)=>{
+      const xs=w>0?-mg:SW+mg,xe=w>0?SW+mg:-mg;
+      me.face(w*d);
+      if(wind){me.lean(-4,70);await me.show('f6',60,1);await P(wind)}
+      else{me.move(xs,yf,1);await P(40);burstAt(w>0?6:SW-6,yf-HT*.4,HT*1.0,40)}   // xuất hiện từ mép màn hình
+      sfx('whoosh');me.lean(0,30);
       await me.show('d1',1);me.smear(70,1.3,.6,3);
-      const tr=C.trail('d1','vd1',w,.5,{ang});
       let hit=false;
       C.tick(()=>{if(hit)return false;if((me.x+w*reachD-pt.x)*w>=0){hit=true;sfx('slash');hitN(hitIdx,1);burstAt(pt.x,pt.y-HT*.05,HT*1.2,44);
         rig.tween('y',L[liftK],280,'cubic-bezier(.2,.8,.3,1)');rig.tween('rot',(w>0?1:-1)*6,280)}return true});
-      me.move(xe,ye,ms,'cubic-bezier(.35,.1,.2,1)');await P(ms+20);
-      tr.stop(420);me.lean(0,100);me.glow(1.1,100)};
-    const farX=pt.x+d*Math.max(HT*.6,reachD*.5);                 // phía sau kẻ địch (tính từ Voltra)
-    const nearX=pt.x-d*(HT*.7+reachD*.8);                        // phía trước kẻ địch
-    await thrust(d,farX,footY,1,0);                               // 1) trái -> phải (ngang)
-    // Voltra BAY LÊN DẦN theo kẻ địch bị hất: cú 2 cao hơn cú 1, giữa hai cú vẫn lơ lửng trên không (không hạ xuống đất), cú 3 cao hơn nữa
-    const yMin=IH*1.08+26,fy=h=>Math.max(yMin,footY-h);
-    await thrust(-d,nearX,fy(HT*.55+L[1]),2,1,130);              // 2) phải -> trái, chéo từ dưới lên (bay lên theo kẻ địch)
-    sfx('whoosh');me.lean(0,60);await me.show('j4',1);me.smear(60,1.2,.5,2.5);
-    me.move(nearX,fy(HT*.3+L[1]*.8),190,'cubic-bezier(.5,0,.9,.5)');await P(210);   // lượn xuống thấp vừa phải, vẫn ở trên không
-    await thrust(d,farX,fy(HT*.85+L[2]),3,2,110);                // 3) trái -> phải, chéo từ dưới lên (cao hơn nữa)
-    // lao xuống dưới kẻ địch
-    sfx('whoosh');await me.show('j4',1);me.smear(60,1.2,.5,2.5);me.face(d);
-    me.move(pt.x,footY,190,'cubic-bezier(.5,0,.9,.5)');await P(200);
-    // 4) đâm thẳng từ dưới lên (u1 + vệt dọc), hất kẻ địch lên lần cuối, vọt lên trên kẻ địch
+      const ms=wind?Math.max(300,Math.min(420,Math.abs(xe-me.x)*.42)):340;
+      me.move(xe,yf,ms,'cubic-bezier(.3,.05,.35,1)');await P(ms+20);
+      me.glow(1.1,100)};
+    await pass(d,footY,1,0,150);                                   // 1) trái -> phải, lao ra khỏi màn hình
+    await pass(-d,fy(L[0]+HT*.04),2,1);                            // 2) từ mép phải đâm thẳng sang mép trái (cao hơn một chút)
+    await pass(d,fy(L[1]+HT*.08),3,2);                             // 3) từ mép trái đâm thẳng sang mép phải (cao hơn nữa)
+    // 4) xuất hiện từ mép dưới màn hình, đâm thẳng từ dưới lên, hất kẻ địch lên lần cuối, vọt lên trên kẻ địch
     const apexY=Math.max(gT-HT-L[3]-20,IH*1.08+26,VLP.u1.gy*kid+8);
-    me.lean(0,60);await me.show('u1',70,1);await P(110);
-    sfx('charge');
-    const tipH=(VLP.u1.gy)*kid,vt=C.vtrail('u1','vu1',.8);
+    const tipH=(VLP.u1.gy)*kid,yBot=SH+tipH+24;
+    me.face(d);me.lean(0,1);await me.show('u1',1);me.move(pt.x,yBot,1);await P(60);
+    burstAt(pt.x,SH-6,HT*1.1,40);sfx('charge');await P(80);
     {let hit=false;C.tick(()=>{if(hit)return false;if(me.y-tipH*.9<=gT-R.y-HT*.15){hit=true;sfx('slash');hitN(4,1);burstAt(pt.x,pt.y,HT*1.3,44);
         rig.tween('y',L[3],320,'cubic-bezier(.2,.8,.3,1)');rig.tween('rot',0,200)}return true});
-     me.move(pt.x,apexY,300,'cubic-bezier(.3,.1,.2,1)');await P(320)}
-    vt.stop(420);
+     me.move(pt.x,apexY,380,'cubic-bezier(.3,.1,.2,1)');await P(400)}
     // ===== 3. GHÉP HAI VŨ KHÍ + XOAY GIÁO =====
     me.face(d);me.glow(1.2,200);
     await me.show('j1',70,1);me.move(pt.x,apexY-14,900,'ease-in-out');await P(120);
