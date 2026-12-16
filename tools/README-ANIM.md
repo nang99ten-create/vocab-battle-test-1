@@ -83,3 +83,13 @@ python3 tools/audit_mids.py --fix
 - Cầu gai: hai lớp (sau = dưới kẻ địch, trước = khoét lỗ bằng CSS mask) nên kẻ địch NẰM Ở TÂM cầu, bị trói + nhấc bổng.
 - Nhịp sát thương: 5 nhịp (7/9/12/14% rồi phần còn lại + KO), nhịp cuối hit-stop dài qua `impact(...,1)`.
 - Không dịch chuyển tức thời: kéo kẻ địch có ảnh tàn tím (`K.ghost`); đổi tư thế dùng hoà chồng dài / smear; khung giữa RIFE cho các cặp sạch.
+
+### Voltra (nhân vật thứ 12) – Đòn thường 2 dạng + Liên Kích "Thiên Lôi Liên Hoàn"
+- Engine: `public/voltra.js` (`vlPlay`, gọi từ `hit()` qua `c.vl`; `vlHit1`/`vlHit2` đánh thường luân phiên, `vlCombo` khi `r.ult`). Dùng bản sao của `nxActor` (`vlActor`, thêm `face()` để quay mặt) và ngữ cảnh `vlCtx` (fx, ring, trail, beam, ball, wpOn/wpOff). Kết liễu CHƯA thiết kế → dùng đòn kết liễu chung của game.
+- Build ảnh: `python3 tools/build_voltra.py --src <thư mục ảnh 37..52> [--only idle,poses,dash,fx]` → `sprites/voltra/*.webp` (+`fx/`), `public/vldata.js` (file sinh ra, KHÔNG sửa tay). `server.js` `MAX_CHARS = 12`.
+- Ảnh (đánh số theo tác giả 1..16): 1 idle (ảnh tĩnh + CSS thở/nhấp nháy điện, chưa có video); 2 lướt tới + vệt (`vr1`); 3 chém hất lên (`s1,s2`); 4 lùi (`r2`,`vr2`);
+  5 hạ vũ khí (`l1..l6`); 6 hai vũ khí cắm đất (lớp `wp`); 7/8 tụ lực + chưởng (`g1..g5`, tia `bm`); 9 đâm xuyên (`m3`,`r3`,`vr3`); 10 quay người (`n0`);
+  11/12 đâm liên hoàn (`m1..m12`); 13 tụ cầu (`q1..q6`); 14 ném (`t1..t6`); 15 cầu điện (`o1..o6`); 16 vòng/luồng điện nổ (`r1..r6`).
+- Xử lý nền: ảnh nền đen → alpha dốc (xoá khoảng tối, chỉ giữ nét điện rõ), hiệu ứng dùng màu bão hoà; mép chạm viền ô được mờ dần (`edge_fade`); dấu ✦ Gemini được vá; neo theo bàn chân.
+- Giả định: tỉ lệ pose 0.9 / dash 1.1 đơn vị-trên-pixel; điểm tay/cầu (`PTS`) đọc tay từ ảnh; chưa dựng khung giữa RIFE cho Voltra.
+- Nhịp: đánh thường 1 ≈ 1.1 s, đánh thường 2 ≈ 2.3 s, liên kích ≈ 5.7 s với 9 nhịp sát thương (8/5.5/6/6.5/7/8/9.5/8% rồi phần còn lại + KO), hit-stop qua `impact` (nhịp cuối dài).
