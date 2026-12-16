@@ -26,11 +26,15 @@ STAR = (1130, 570, 1190, 630)             # hộp bao dấu ✦ (x0,y0,x1,y1)
 # segs = [(khung đầu, khung cuối, bước)]  (khung tính từ 1)
 # ax,ay = điểm neo trong khung video (px video): tr = giữa hai bàn chân, fb/cb = tâm vòng phép, fs = tâm cánh-kiếm cuối
 # ref = số đo tham chiếu để game đặt tỉ lệ: tr: cao người (chân -> đỉnh hào quang), fb/cb: bán kính ngang vòng phép, fs: sải cánh
+# oval = mặt nạ hình bầu dục bo tròn (siêu elip) thay cho fade 4 mép: (cx, cy, rx, ry_trên, ry_dưới, p, d0).
+#   Hiệu ứng mờ dần theo đường cong quanh tâm, về 0 trước khi chạm mép video -> không còn vạch cắt thẳng
+#   (lông vũ / tia sáng / sương chạm mép video trước đây bị cắt thành đường ngang/dọc).
 SEQ = {
-  'tr': dict(src='efab04b0', black=8, scale=.55, q=56, aq=58, fade=(70, 70, 40, 44), ax=612, ay=628, ref=556,
-             segs=[(25, 31, 3), (34, 64, 3), (67, 103, 3), (105, 134, 2), (136, 159, 3), (162, 216, 4)]),
-  'fb': dict(src='49eaab3a', black=12, scale=.5, q=56, aq=58, fade=(96, 96, 70, 22), ax=648, ay=588, ref=532,
-             segs=[(5, 25, 3), (27, 45, 2), (49, 69, 4), (70, 79, 1), (81, 95, 2)]),
+  # hoá hình: lấy dày (gần như từng khung video) cho mượt, kéo tới hết video (giọng nói kéo dài tới 10 s)
+  'tr': dict(src='gemini', black=8, scale=.5, q=52, aq=55, oval=(640, 470, 640, 470, 250, 4, .7), ax=612, ay=628, ref=556,
+             segs=[(25, 64, 2), (65, 104, 2), (105, 160, 1), (162, 240, 2)]),
+  'fb': dict(src='vu_no', black=12, scale=.5, q=54, aq=56, oval=(648, 500, 640, 500, 220, 2, .42), ax=648, ay=588, ref=532,
+             segs=[(5, 25, 2), (26, 69, 2), (70, 96, 1)]),
   'cb': dict(src='472c0209', black=22, scale=.5, q=56, aq=58, fade=(96, 96, 70, 22), ax=650, ay=585, ref=500,
              segs=[(6, 22, 4), (24, 56, 2), (59, 95, 3)]),
   'fs': dict(src='75f71f4a', black=14, scale=.42, q=58, aq=58, fade=(80, 80, 50, 50), ax=715, ay=395, ref=600,
@@ -50,6 +54,15 @@ def edge_mask(w, h, fade):
     mx = sm(x / l) * sm((w - 1 - x) / r)
     my = sm(y / t) * sm((h - 1 - y) / b)
     return my[:, None] * mx[None, :]
+
+
+def oval_mask(w, h, o):
+    cx, cy, rx, rt, rb, p, d0 = o
+    x = np.abs(np.arange(w, dtype=np.float32) - cx) / rx
+    yy = np.arange(h, dtype=np.float32) - cy
+    y = np.where(yy < 0, -yy / rt, yy / rb)
+    d = (x[None, :] ** p + y[:, None] ** p) ** (1.0 / p)
+    return (1 - sm((d - d0) / (1 - d0))).astype(np.float32)
 
 
 def decode(video, dst):
@@ -125,18 +138,18 @@ def main():
     tmp = tempfile.mkdtemp(prefix='ttfx_')
     try:
         # mẫu dấu ✦ lấy từ video hoá hình (góc đó là nền đen sạch); 4 video cùng một dấu
-        v0 = [v for v in glob.glob(os.path.join(A.src_dir, '*.mp4')) if SEQ['tr']['src'] in os.path.basename(v)]
+        v0 = [v for v in glob.glob(os.path.join(A.src_dir, '*.mp4')) if SEQ['tr']['src'] in os.path.basename(v).lower()]
         if not v0:
             sys.exit('thiếu video hoá hình (tr) để lấy mẫu dấu ✦')
         T = star_template(decode(v0[0], os.path.join(tmp, 'tr_wm')))
         for key in only:
             P = SEQ[key]
-            vids = [v for v in glob.glob(os.path.join(A.src_dir, '*.mp4')) if P['src'] in os.path.basename(v)]
+            vids = [v for v in glob.glob(os.path.join(A.src_dir, '*.mp4')) if P['src'] in os.path.basename(v).lower()]
             if not vids:
                 sys.exit(f'không thấy video cho {key} ({P["src"]}) trong {A.src_dir}')
             frames = decode(vids[0], os.path.join(tmp, key))
             size = (int(VW * P['scale'] + .5), int(VH * P['scale'] + .5))
-            mask = edge_mask(VW, VH, P['fade'])
+            mask = oval_mask(VW, VH, P['oval']) if 'oval' in P else edge_mask(VW, VH, P['fade'])
             ids = pick(P['segs'])
             od = os.path.join(OUT, key)
             if os.path.isdir(od):

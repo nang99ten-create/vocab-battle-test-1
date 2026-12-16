@@ -10,10 +10,11 @@
  *  - Kết liễu (ttFin): lướt ra giữa sân -> HOÁ HÌNH (video: vòng phép vàng, lông vũ xoáy, cánh giương rộng, hào quang bùng sáng) ->
  *    quả cầu sáng bay tới chân kẻ địch -> VỤ NỔ KẾT LIỄU (video: vòng phép nở, kiếm giáng xuống cắm quanh, cổng sáng mở, chớp nổ toả tia).
  *  - Bốn đoạn từ video là chuỗi khung RGBA ở /sprites/thienthan/fx/<tr|fb|fs|cb>/, sinh bởi tools/build_selina_fx.py
- *    (kèm public/ttseq.js). Giọng nhân vật giữ nguyên: dòng hô + chữ lớn như cũ, KHÔNG dùng âm thanh của video.
+ *    (kèm public/ttseq.js). Mép khung mờ dần theo hình bầu dục nên không còn vạch cắt thẳng; không có lớp nền tối.
+ *  - Kết liễu có lông vũ rơi phủ màn hình (tw1..tw7 + lông nhỏ rơi) và giọng hoá hình selina_tf.mp3 (cắt từ video hoá hình).
  *  Ảnh nằm ở /sprites/thienthan/*.webp ; đổi TTV khi thay ảnh để trình duyệt tải lại.
  * ===================================================================== */
-const TTV='f3a91c07';
+const TTV='b7d40e21';
 const TTU=n=>`/sprites/thienthan/${n}.webp?v=${TTV}`;
 const TT=(()=>{
   const u=n=>`/sprites/thienthan/${n}.webp?v=${TTV}`;
@@ -71,6 +72,10 @@ const TTX={
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
 })();
 
+
+// tw*: lông vũ rơi phủ màn hình lúc mở đầu kết liễu (thưa -> dày)
+const TWF=[1,2,3,4,5,6,7].map(i=>TTU('tw'+i));
+NHOM.thienthan.push(...TWF);
 
 // ---------- tải trước các chuỗi khung từ video (hoá hình, vụ nổ kết liễu, lông vũ hoá cánh-kiếm, vụ nổ liên kích) ----------
 NHOM.thienthan.push(...Object.keys(TTSEQ).flatMap(k=>Array.from({length:TTSEQ[k].n},(_,i)=>TTU(`fx/${k}/${String(i).padStart(2,'0')}`))));
@@ -500,19 +505,34 @@ async function ttFin(a,t,r){
   const KC=.78,sTR=IH*KC/TTSEQ.tr.ref,GROW=1.06,halfW=.78*IH*KC*GROW;   // cô nhỏ lại một chút để đứng lùi xa vụ nổ mà cánh vẫn nằm gọn trong sân                                  // sải cánh ≈ 1.56 lần cao người
   const uT=Math.max(uOf(X),halfW+OX+(6+SHIFT-OX)/Z);                                       // chỗ hoá hình: lùi sát mép sân nhất có thể (cánh vừa chạm mép sau khi phóng), cách xa vụ nổ
   const XT=xOf(uT);
-  const Rmax=OX+(SW-6+SHIFT-OX)/Z-uE,sFB=Math.max(HT*.5/TTSEQ.fb.ref,Math.min(HT*3/TTSEQ.fb.ref,Rmax/500)),R=TTSEQ.fb.ref*sFB;   // vụ nổ to hết cỡ mà nửa bề rộng (≈500px video, phần ngoài đã mờ dần) vẫn nằm trong sân sau khi phóng
+  // vụ nổ: mép khung video nay mờ dần theo hình bầu dục (không còn vạch cắt) nên cho nổ TO HƠN ~1.6 lần cỡ cũ; phần ngoài cùng có thể ra khỏi mép màn hình
+  const Rmax=OX+(SW-6+SHIFT-OX)/Z-uE,sFB0=Math.max(HT*.5/TTSEQ.fb.ref,Math.min(HT*3/TTSEQ.fb.ref,Rmax/500)),
+    sFB=Math.min(HT*3.6/TTSEQ.fb.ref,Math.max(sFB0*1.6,HT*1.5/TTSEQ.fb.ref)),R=TTSEQ.fb.ref*sFB;
   const cx=E.x,cy=gT-HT*.02;
+  // lông vũ nhỏ rơi từ trên xuống khắp màn hình
+  const rain=(n,ms0=1300,delay=0)=>{for(let i=0;i<n;i++){
+    const e=add(document.createElement('i')),sz=(.035+Math.random()*.045)*SH,x0=Math.random()*SW,sway=(Math.random()-.5)*SW*.12,rot=(Math.random()-.5)*600,ms=ms0+Math.random()*1100;
+    e.style.cssText=`position:absolute;left:${x0}px;top:${-sz*2}px;width:${sz*.36}px;height:${sz}px;z-index:14;pointer-events:none;opacity:0;border-radius:50% 50% 50% 50%/85% 85% 15% 15%;background:linear-gradient(170deg,#fff 10%,#fff4c8 55%,#ffd96a);box-shadow:0 0 8px 2px rgba(255,226,140,.8)`;
+    e.animate([{opacity:0,transform:'translate(0,0) rotate(0deg)'},{opacity:1,transform:`translate(${sway*.3}px,${SH*.2}px) rotate(${rot*.3}deg)`,offset:.15},
+      {opacity:.9,transform:`translate(${sway*.7}px,${SH*.7}px) rotate(${rot*.7}deg)`,offset:.7},{opacity:0,transform:`translate(${sway}px,${SH*1.05}px) rotate(${rot}deg)`}],
+      {duration:ms,delay:delay+Math.random()*900,easing:'linear',fill:'backwards'}).finished.then(()=>e.remove(),()=>e.remove())}};
   const savedZ=T.style.zIndex;
   try{
     shout(a,c.ult.replace('LIÊN KÍCH ÁNH SÁNG!','THIÊN QUANG GIÁNG THẾ!'),1);
     document.body.classList.add('ult');
     await me.show('idle',1);hid(A,1);
     const TR=ttSeq('tr',XT,footY,sTR,{flip:d,add}),FB=ttSeq('fb',cx,cy,sFB,{flip:1,op:1,add,z:12});
-    const dim=addF(document.createElement('i'));
-    dim.style.cssText='position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(circle at 50% 62%,rgba(10,6,26,.55),rgba(4,2,14,.86));opacity:0';
+    // (không còn lớp nền tối như phông video: hiệu ứng đặt thẳng lên sân)
 
-    // ===== 1) LƯỚT RA GIỮA SÂN, ÁNH SÁNG HỘI TỤ =====
-    an(dim,[{opacity:0},{opacity:1}],{duration:900,easing:'ease-in-out'});
+    // ===== 1) LÔNG VŨ RƠI PHỦ MÀN HÌNH + LƯỚT RA GIỮA SÂN =====
+    const fl=add(document.createElement('div'));fl.style.cssText='position:absolute;inset:0;z-index:14;pointer-events:none;overflow:hidden;opacity:.7';
+    const fi=TWF.map(src=>{const e=new Image();e.src=src;e.draggable=false;e.style.cssText='position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;will-change:opacity,transform';fl.appendChild(e);return e});
+    fl.animate([{transform:`translateY(${-SH*.07}px)`},{transform:`translateY(${SH*.02}px)`,offset:.6},{transform:`translateY(${SH*.1}px)`}],{duration:3200,easing:'linear',fill:'forwards'});
+    (async()=>{try{for(let i=0;i<fi.length;i++){const e=fi[i];
+      e.animate([{opacity:0,transform:`translateY(${-SH*.04}px) scale(1.02)`},{opacity:1,transform:'translateY(0) scale(1)'}],{duration:260,fill:'forwards',easing:'ease-out'});
+      if(i>0)fi[i-1].animate([{opacity:1},{opacity:0}],{duration:380,fill:'forwards',easing:'ease-in'});
+      await P(i<3?210:190)}}catch(e){}})();
+    rain(18,1500);
     bigText('✦ THIÊN QUANG GIÁNG THẾ ✦','#fff0b0',2300);
     sfx('cast');
     if(Math.abs(XT-X)>6){sfx('whoosh');streak(X,XT,480);me.move(XT,footY,480,'cubic-bezier(.35,0,.2,1)');trail(460,36,.28,'#fff3b0')}
@@ -523,12 +543,19 @@ async function ttFin(a,t,r){
     const FB0=4100,C=ttClock(g);
     TR.draw(TTSEQ.tr.t[0]);
     // bản đồ [ms game, ms video]: đứng yên -> vòng phép/hạt sáng (chậm) -> lông vũ xoáy -> cánh giương (đúng nhịp video) -> giữ dáng cuối chậm hơn một chút
-    C.seq(TR,0,[[0,1000],[300,1250],[1500,2700],[2650,4400],[3650,5400],[3900,5600],[7600,8875]]);
+    // từ lúc cô cất giọng (video 6.15 s) chuỗi chạy đúng tốc độ thật để khớp giọng nói, tới hết video (9.96 s)
+    const VOT=4520;
+    C.seq(TR,0,[[0,1000],[300,1250],[1500,2700],[2650,4400],[3650,5400],[3900,5600],[VOT,6150],[VOT+3808,9958]]);
     // vụ nổ: vòng phép nở (hơi nhanh) -> kiếm rơi (đúng nhịp) -> tụ sáng ở cổng (nén lại) -> chớp nổ + tia (chậm lại để thấy)
     C.seq(FB,FB0,[[0,167],[700,1000],[900,1250],[1650,2000],[2150,2800],[2250,2950],[2650,3333],[3300,3917]]);
     an(TR.el,[{opacity:0},{opacity:1}],{duration:260});me.fade(0,260);
     glow(XT,footY-IH*.4,IH*.5,520,{peak:.6,s0:.4});
     const chest={x:XT+d*IH*.04,y:footY-IH*.55};
+    // -- lông vũ phủ màn hình tan dần khi vòng phép sáng lên; lông vũ nhỏ vẫn rơi suốt đòn
+    C.at(700,()=>an(fl,[{opacity:.7},{opacity:0}],{duration:900,easing:'ease-in',fill:'forwards'}).then(()=>fl.remove()));
+    C.at(1900,()=>rain(10,1400));C.at(3500,()=>rain(12,1200));C.at(FB0+2200,()=>rain(14,1100));C.at(VOT+2000,()=>rain(10,1400));
+    // -- giọng hoá hình (cắt từ video hoá hình), phát đúng lúc cánh giương hết cỡ
+    C.at(VOT,()=>{try{VO.play(voCh(a),'selina_tf',{max:1200})}catch(e){}});
     // -- hoá hình
     C.at(80,()=>sfx('charge'));
     C.at(1000,()=>{ring2(XT,footY-IH*.04,'#fff3b0');glow(XT,footY-IH*.1,IH*.5,600,{peak:.55,s0:.4})});          // vòng phép sáng lên
@@ -555,12 +582,11 @@ async function ttFin(a,t,r){
       glow(cx,cy-HT*.5,HT*1.7,720,{peak:1,z:14});ring2(cx,cy,'#ffffff');puff(cx,gT-4,6,60);ttBits(cx,cy-HT*.5,HT*1.2,34,0)});
     C.at(FB0+2700,()=>liftTo(0,520,'cubic-bezier(.5,0,.9,.6)'));
     C.at(FB0+3000,()=>{an(FB.el,[{opacity:1},{opacity:0}],{duration:360,easing:'ease-in'}).then(()=>FB.el.remove())});
-    await C.run(7600);
+    await C.run(VOT+3808+150);
 
     // ===== 5) ÁNH SÁNG LẮNG, VỀ DẠNG THƯỜNG, LƯỚT VỀ CHỖ CŨ =====
     an(TR.el,[{opacity:1},{opacity:0}],{duration:450,easing:'ease-in'}).then(()=>TR.el.remove());
     me.fade(1,450);me.ghost(.35,420,'#fff3b0');
-    an(dim,[{opacity:1},{opacity:0}],{duration:900,easing:'ease-in-out'});
     await P(300);
     if(Math.abs(XT-X)>6){sfx('whoosh');streak(XT,X,480);me.move(X,footY,480,'cubic-bezier(.3,.1,.2,1)');trail(440,38,.24,'#fff3b0');await P(520)}
     await me.show('idle',160);await P(80);hid(A,0);
