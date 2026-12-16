@@ -16,8 +16,6 @@ const VLU=n=>`/sprites/voltra/${n}.webp?v=${VLV}`;
 // Chiều cao đồng đều giữa các khung: tư thế chờ trong trận (idle.webp) lấy từ chính bảng tư thế (l1: thế sẵn sàng, cùng tỉ lệ với mọi khung đòn),
 // nên chuyển idle <-> đòn không bị co/giật chiều cao. VLS = px trên đơn vị ảnh (cùng một tỉ lệ cho idle và mọi tư thế).
 const VLS=1.07;
-// Vệt điện sau lưng khi lướt: TẮT (đặt true để bật lại)
-const VL_TRAILS=false;
 const VLP={idle:{src:VLU('idle'),...VLD.idle,k:1}};
 for(const n in VLD.pose)VLP[n]={src:VLU(n),...VLD.pose[n],k:1};
 const VL={w:VLD.idle.w,h:VLD.idle.h,ax:VLD.idle.ax,gy:VLD.idle.gy,nho:VLU('nho')};
@@ -133,26 +131,51 @@ function vlCtx(a,t){
       done.push(C.an(e,[{opacity:0,transform:'scale(.78)'},{opacity:op,transform:'scale(1)',offset:.35},{opacity:0,transform:'scale(1.12)'}],{duration:ms*2.1,delay:i*ms*.9}).then(()=>e.remove()))});
     if(o.spark!==0){const e=C.fx('o2',x,y,{h:hh*.55,z:12,glow:0});done.push(C.an(e,[{opacity:0,transform:'scale(.4)'},{opacity:1,transform:'scale(1)',offset:.3},{opacity:0,transform:'scale(1.35)'}],{duration:260}).then(()=>e.remove()))}
     return Promise.all(done)};
-  // vệt điện khi lướt: sprite = 'r1'|'r2'|'r3'|'d1'|'d2'; trail = 'vr1'..; sdir = hướng chạy (±1); maxgr = độ dài tối đa (tỉ lệ bề rộng sân)
-  // Vệt KHÔNG bị co/kéo giãn: giữ đúng cỡ gốc và CẮT DẦN từ đầu xa nhân vật (mờ dần mép cắt) cho vừa trận đánh.
-  // o.ang = góc nghiêng (độ, >0 = mũi hướng lên) cho cú đâm chéo.
-  C.trail=(sprite,trail,sdir,maxgr=.5,o={})=>{
-    if(!VL_TRAILS)return {stop(){}};
-    const P0=VLP[sprite],f=VLF[trail],u=f.len/f.w,s=u*kid,dd=me.dir,x0=me.x,y0=me.y,SWd=$('#fx').clientWidth;
-    const e=C.fx(trail,0,0,{h:f.h*s,ax:f.cx,ay:f.cy,flip:dd,z:7,glow:0});
-    e.style.opacity=.95;e.style.mixBlendMode='normal';
-    const left=f.side==='l',nat=(left?f.cx:f.w-f.cx)*s,cap=Math.min(nat,SWd*maxgr);
-    let die=null;
-    // vệt luôn dính vào LƯNG nhân vật và đi theo nhân vật; khi dừng đòn vẫn để nguyên ở đó, chỉ nhạt dần rất chậm (không cắt / không co lại)
-    const upd=()=>{
-      let k=1;if(die){const q=Math.min(1,(performance.now()-die.t0)/die.ms);if(q>=1){e.remove();return false}k=1-q*q*q}
-      const ax_=me.x+dd*(P0.tdx*kid*(o.near??.4)+(left?1:-1)*IH*.16),Lv=Math.max(4,Math.min(cap,90+Math.hypot(me.x-x0,me.y-y0)*1.35)),fd=Math.min(200,Lv*.6),jx=f.cx*s;
-      e.style.left=(ax_-jx)+'px';e.style.top=(me.y-f.cy*s)+'px';e.style.transformOrigin=`${jx}px ${f.cy*s}px`;
-      e.style.scale=`${dd} 1`;e.style.rotate=o.ang?`${(-(+o.ang)*dd).toFixed(1)}deg`:'';e.style.opacity=(.95*k).toFixed(3);
-      const m=left?`linear-gradient(to right,transparent ${jx-Lv}px,#000 ${jx-Lv+fd}px)`:`linear-gradient(to right,#000 ${jx+Lv-fd}px,transparent ${jx+Lv}px)`;
-      e.style.maskImage=m;e.style.webkitMaskImage=m;return true};
-    C.tick(upd);
-    return {stop(ms=360){if(!die)die={t0:performance.now(),ms:Math.min(Math.max(ms*2.5,700),1300)}}}};
+  // ---- CHÙM TIA SÉT theo sau Voltra mỗi khi lướt: vẽ canvas, đầu chùm LUÔN dính vào lưng (đi theo nhân vật), hướng chùm = ngược hướng di chuyển thật.
+  //  Nhiều tia nhấp nháy răng cưa + tia rẽ nhánh + quầng sáng; dài ra theo quãng đã lướt, khi dừng đòn thì nhạt dần rất chậm (không cắt, không co).
+  //  o: dir = hướng chùm lúc đầu (vector thế giới, ngược hướng lướt), cap = độ dài tối đa (tỉ lệ bề rộng sân), n = số tia
+  C.streak=(o={})=>{
+    const SWd=$('#fx').clientWidth,SHd=$('#fx').clientHeight,dpr=Math.min(1.5,window.devicePixelRatio||1),cv=document.createElement('canvas');
+    cv.width=Math.round(SWd*dpr);cv.height=Math.round(SHd*dpr);
+    cv.style.cssText=`position:absolute;left:0;top:0;width:${SWd}px;height:${SHd}px;pointer-events:none;z-index:7;filter:drop-shadow(0 0 7px rgba(255,190,40,.95)) drop-shadow(0 0 2px rgba(255,250,200,.9))`;
+    C.add(cv);const cx=cv.getContext('2d'),NB=o.n||7,cap=Math.min(SWd*(o.cap||.5),IH*5.2);
+    let dx=o.dir?o.dir[0]:-me.dir,dy=o.dir?o.dir[1]:0,px=me.x,py=me.y,x0=me.x,y0=me.y,die=null,Lc=IH*.9,lastB=-1,seeds=[];
+    const nz=(i,b)=>{const v=Math.sin(i*127.1+b*311.7)*43758.5453;return v-Math.floor(v)},bodyY=()=>me.y-IH*.5;
+    C.tick(()=>{
+      const now=performance.now();
+      if(!cv.isConnected)return false;
+      let k=1;if(die){const q=Math.min(1,(now-die.t0)/die.ms);if(q>=1){cv.remove();return false}k=1-q*q*q}
+      const vx=me.x-px,vy=me.y-py,sp=Math.hypot(vx,vy);px=me.x;py=me.y;
+      if(sp>IH*.012){const ux=-vx/sp,uy=-vy/sp;dx=dx*.6+ux*.4;dy=dy*.6+uy*.4;const m=Math.hypot(dx,dy)||1;dx/=m;dy/=m}
+      const tgt=Math.min(cap,IH*.9+Math.hypot(me.x-x0,me.y-y0)*1.25);Lc+=(tgt-Lc)*.25;
+      const hx=me.x+dx*IH*.1,hy=bodyY()+dy*IH*.1,L=Lc,nx=-dy,ny=dx,b=Math.floor(now/55);
+      if(b!==lastB){lastB=b;seeds=Array.from({length:NB},(_,i)=>nz(i,b))}
+      cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,SWd,SHd);cx.globalCompositeOperation='lighter';
+      // quầng sáng dài sau lưng
+      {const g=cx.createLinearGradient(hx,hy,hx+dx*L,hy+dy*L);g.addColorStop(0,`rgba(255,200,60,${.34*k})`);g.addColorStop(1,'rgba(255,200,60,0)');
+       cx.strokeStyle=g;cx.lineCap='round';cx.lineWidth=IH*.34;cx.beginPath();cx.moveTo(hx,hy);cx.lineTo(hx+dx*L,hy+dy*L);cx.stroke()}
+      cx.globalCompositeOperation='source-over';cx.lineCap='round';cx.lineJoin='round';
+      for(let i=0;i<NB;i++){
+        const off=((i/(NB-1))-.5)*IH*.30,spread=((i/(NB-1))-.5)*.42,len=L*(.55+.45*nz(i,3.7)),segs=Math.max(10,Math.round(len/17)),
+          sx=hx+nx*off,sy=hy+ny*off,ca=Math.cos(spread),sa=Math.sin(spread),bx=dx*ca-dy*sa,by=dx*sa+dy*ca,amp=IH*(.085+.07*nz(i,9));
+        const pts=[];
+        for(let j=0;j<=segs;j++){const t=j/segs,tt=t*len,env=Math.sin(Math.PI*Math.min(1,t*1.15))**.7*(.35+.65*t),jr=(nz(i*31+j,b+i*7)-.5)*2*amp*env;
+          pts.push([sx+bx*tt+(-by)*jr,sy+by*tt+bx*jr])}
+        for(const [pass,wm,col] of [[0,2.2,[255,190,40,.85]],[1,.85,[255,250,214,1]]]){
+          for(let j=0;j<segs;j++){const t=j/segs,a=Math.pow(1-t,.75)*k,w=(IH*.036)*(1-t*.7)*(i%3===0?1.25:1);
+            cx.beginPath();cx.moveTo(pts[j][0],pts[j][1]);cx.lineTo(pts[j+1][0],pts[j+1][1]);
+            cx.strokeStyle=`rgba(${col[0]},${col[1]},${col[2]},${(a*col[3]).toFixed(3)})`;cx.lineWidth=w*wm;cx.stroke()}}
+        // tia rẽ nhánh nhỏ
+        if(seeds[i]>.45){const j=1+Math.floor(nz(i,b*1.3)*(segs-2)),p=pts[j],ang=(nz(i+3,b)-.5)*1.5,fl=IH*(.14+.16*nz(i+5,b)),
+          fx2=p[0]+(bx*Math.cos(ang)-by*Math.sin(ang))*fl+nx*(seeds[i]>.7?1:-1)*fl*.5,fy2=p[1]+(bx*Math.sin(ang)+by*Math.cos(ang))*fl+ny*(seeds[i]>.7?1:-1)*fl*.5,t=j/segs,a=Math.pow(1-t,.75)*k;
+          cx.beginPath();cx.moveTo(p[0],p[1]);cx.lineTo((p[0]+fx2)/2+(nz(i,b+2)-.5)*fl*.35,(p[1]+fy2)/2+(nz(i,b+4)-.5)*fl*.35);cx.lineTo(fx2,fy2);
+          cx.strokeStyle=`rgba(255,236,150,${(a*.85).toFixed(3)})`;cx.lineWidth=IH*.016;cx.stroke()}
+      }
+      return true});
+    return {stop(ms=360){if(!die)die={t0:performance.now(),ms:Math.min(Math.max(ms*2.2,600),1100)}}}};
+  // tương thích tên cũ: C.trail(sprite,trail,sdir,maxgr,o) -> chùm tia sét ngược hướng lướt (sdir = hướng lướt ±1; o.ang = góc nghiêng, độ)
+  C.trail=(sprite,trail,sdir,maxgr=.5,o={})=>{const ang=(+o.ang||0)*Math.PI/180;
+    return C.streak({dir:[-sdir*Math.cos(ang),sdir*Math.sin(ang)],cap:maxgr})};
   // luồng chưởng từ (px,py) tới (qx): phóng nhanh rồi tan
   C.beam=(px,py,qx,ms=300)=>{
     const f=VLF.bm,u=f.len/f.w,s=u*kid,dd=me.dir,L=Math.abs(qx-px)*1.04,e=C.fx('bm',px,py,{h:f.h*s,ax:0,ay:f.cy,flip:dd,z:12,glow:0});
@@ -333,14 +356,16 @@ async function vlCombo(a,t,r){
     // ===== G. BẮN CẦU (t1..t4 đẩy ra, t5,t6 dư chấn) =====
     me.lean(4,60);me.glow(.4,200);
     await me.show('t1',70,1);await P(110);
-    sfx('slash');await me.show('t2',60,1);await P(80);
+    // quả cầu điện là lớp RIÊNG (không còn dính liền vào tư thế): rời tay ngay từ lúc đẩy (t2) rồi bay tới kẻ địch
+    sfx('slash');
+    let fly=null;
+    {const f=VLP.t2,bx=me.x+d*(f.gx-f.ax)*kid,by=footY+(f.gz-f.gy)*kid,dia=HT*.62,tx=pt.x-d*HT*.12,ty=pt.y-HT*.02;
+     await me.show('t2',60,1);fly=C.ball(bx,by,tx,ty,470,dia)}
+    await P(80);
     await me.show('t3',60,1);me.smear(60,1.15,.5,2.2);await P(70);
-    {const f=VLP.t4;await me.show('t4',50,1);
-     const bx=me.x+d*(f.gx-f.ax)*kid,by=footY+(f.gz-f.gy)*kid;
-     const dia=HT*.62,tx=pt.x-d*HT*.12,ty=pt.y-HT*.02;
-     const fly=C.ball(bx,by,tx,ty,330,dia);
-     await P(70);await me.show('t5',60,1);await P(90);await me.show('t6',70,1);
-     await fly}
+    await me.show('t4',50,1);
+    await P(70);await me.show('t5',60,1);await P(90);await me.show('t6',70,1);
+    await fly
     // ===== quả cầu đập vào kẻ địch: vòng điện nổ (nhịp cuối + KO) =====
     sfx('boom');hitN(8,1);
     C.ring(pt.x,pt.y,HT*2.0,{ms:62});C.flash(pt.x,pt.y,420,.7);

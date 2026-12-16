@@ -120,10 +120,13 @@ def edge_fade(a, px=44):
     return out
 
 
-def pose_from(c, name, scale, meta, kind='pose', fy=None, a=None, erase=None, fade=False, anchor=None):
+def pose_from(c, name, scale, meta, kind='pose', fy=None, a=None, erase=None, fade=False, anchor=None, cut=None):
     """c = ảnh RGB của ô; trả về RGBA đã cắt, ghi meta(w,h,ax,gy) theo đơn vị."""
     if a is None: a = matte_v(c)
     if erase is not None: a = a * (1 - erase)
+    if cut is not None:       # xoá phần quả cầu / chùm sáng vẽ liền vào tư thế (đã có lớp riêng bay ra): cut(rgb, x0, y0) -> mặt nạ 0..1 theo toạ độ ô
+        rgb0 = glow_color(c, a); _, x0p, y0p = trim(np.dstack([rgb0, (a * 255).astype(np.uint8)]))
+        a = a * (1 - cut(rgb0, x0p, y0p))
     if fade: a = edge_fade(a)
     fx_, fy_ = anchor if anchor else feet(a)
     rgba = np.dstack([glow_color(c, a), (a * 255).astype(np.uint8)])
@@ -188,6 +191,34 @@ def build_ready_idle(meta):
     print('idle = l1', meta['idle'])
 
 
+# quả cầu điện / chùm sáng vẽ liền vào tư thế ném (t2..t6) bị cắt cụt ở mép ô và trùng với quả cầu bay ra (C.ball):
+# xoá đi, chỉ giữ người + tia điện nhỏ.  (tâm cầu cx,cy, bán kính r, mép ngón tay tip: toạ độ ảnh đã cắt)  /  band = (x bắt đầu cắt dần, y tối đa)
+THROW_CUT = {'t2': (283, 84, 66, 252, None), 't3': (333, 91, 66, 282, None), 't4': (265, 100, 60, 232, None),
+             't5': (None, 0, 0, 0, (306, 'h78')), 't6': (None, 0, 0, 0, (246, 'h80'))}
+
+
+def throw_cut(spec):
+    cx, cy, r, tip, band = spec
+
+    def f(rgb, x0, y0):
+        h, w = rgb.shape[:2]
+        Y, X = np.mgrid[0:h, 0:w]
+        X = X - x0; Y = Y - y0                         # sang toạ độ ảnh đã cắt
+        R, G, B = [rgb[..., i].astype(np.float32) for i in range(3)]
+        m = np.zeros((h, w), np.float32)
+        if cx is not None:
+            disk = ((X - cx) ** 2 + (Y - cy) ** 2) < (1.22 * r) ** 2
+            glow = (G > 206) | (B > 170) | ((R > 250) & (G > 190))
+            wide = (np.abs(Y - cy) < 1.6 * r) & (X > tip) & (X < cx + 2.2 * r)
+            m = ((disk & ((X > tip) | glow)) | wide).astype(np.float32)
+        if band is not None:
+            xc, ym = band
+            hh = {'h78': .78, 'h80': .80}[ym] * 356
+            m = np.maximum(m, np.clip((X - xc) / 22.0, 0, 1) * (Y < hh))
+        return cv2.GaussianBlur(m, (0, 0), 1.5)
+    return f
+
+
 def build_poses(src, meta):
     ims = {}
     erase_planted = {'l5', 'l6'}
@@ -201,7 +232,7 @@ def build_poses(src, meta):
             sz = ndi.sum(a > .35, lab, range(1, k + 1)); big = 1 + int(np.argmax(sz))
             er = ((lab != big) & (lab > 0)).astype(np.float32)
             er = cv2.dilate(er, np.ones((9, 9), np.uint8))
-        pose_from(c, name, PS, meta['pose'], a=a, erase=er, fade=name[0] in 'mqt')
+        pose_from(c, name, PS, meta['pose'], a=a, erase=er, fade=name[0] in 'mqt', cut=throw_cut(THROW_CUT[name]) if name in THROW_CUT else None)
         print('pose', name, meta['pose'][name])
 
 

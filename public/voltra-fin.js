@@ -54,19 +54,7 @@ function vlFinExt(C){
   // sét giáng từ trời (a1..a6): đáy ở (x,gy), rộng wd; phần trên bị cắt bởi mép sân
   C.bolt=(n,x,gy,wd)=>{const f=VLF[n],k=wd/f.w,e=C.fxs(n,x,gy,k,k,{z:12});e.style.opacity=1;return e};
   // vệt dọc (u1/p1): cắt dần từ đầu xa nhân vật
-  C.vtrail=(sprite,trail,maxfr=.8)=>{
-    if(!VL_TRAILS)return {stop(){}};
-    const P0=VLP[sprite],f=VLF[trail],u=f.len/f.h,s=u*kid,y0=me.y;
-    const e=C.fx(trail,0,0,{h:f.h*s,ax:f.cx,ay:f.cy,flip:1,z:7,glow:0});e.style.opacity=.95;e.style.mixBlendMode='normal';
-    const down=f.side==='d',nat=(down?f.h-f.cy:f.cy)*s,cap=Math.min(nat,SH*maxfr);
-    let die=null;
-    C.tick(()=>{
-      let k=1;if(die){const q=Math.min(1,(performance.now()-die.t0)/die.ms);if(q>=1){e.remove();return false}k=1-q*q*q}
-      const jy=me.y+P0.tdy*kid,Lv=Math.max(4,Math.min(cap,70+Math.abs(me.y-y0)*1.35)),fd=Math.min(200,Lv*.6),jc=f.cy*s;
-      e.style.left=(me.x-f.cx*s)+'px';e.style.top=(jy-jc)+'px';e.style.opacity=(.95*k).toFixed(3);
-      const m=down?`linear-gradient(to bottom,#000 ${jc+Lv-fd}px,transparent ${jc+Lv}px)`:`linear-gradient(to bottom,transparent ${jc-Lv}px,#000 ${jc-Lv+fd}px)`;
-      e.style.maskImage=m;e.style.webkitMaskImage=m;return true});
-    return {stop(ms=300){if(!die)die={t0:performance.now(),ms:Math.min(Math.max(ms*2.5,700),1300)}}}};
+  C.vtrail=(sprite,trail,maxfr=.8)=>C.streak({dir:[0,sprite==='u1'?1:-1],cap:maxfr,n:6});   // chùm tia sét dọc theo sau Voltra (u1: bay lên -> chùm ở dưới; p1: đâm xuống -> chùm ở trên)
   // cây giáo cắm lại (ảnh 62): mũi dưới ở (x,y); điện quấn quanh quả cầu (ảnh 64, e1..e6 lặp)
   C.spear=(x,y)=>{
     const f=VLF.sw,s=f.u*kid,sp=new Image();sp.src=f.src;sp.draggable=false;
@@ -125,12 +113,13 @@ async function vlFin(a,t,r){
       else{me.move(xs,yf,1);await P(40);burstAt(w>0?6:SW-6,yf-HT*.4,HT*1.0,40)}   // xuất hiện từ mép màn hình
       sfx('whoosh');me.lean(0,30);
       await me.show('d1',1);me.smear(70,1.3,.6,3);
+      const tr=C.trail('d1','vd1',w,.5);               // chùm tia sét theo sau lưng
       let hit=false;
       C.tick(()=>{if(hit)return false;if((me.x+w*reachD-pt.x)*w>=0){hit=true;sfx('slash');hitN(hitIdx,1);burstAt(pt.x,pt.y-HT*.05,HT*1.2,44);
         rig.tween('y',L[liftK],280,'cubic-bezier(.2,.8,.3,1)');rig.tween('rot',(w>0?1:-1)*6,280)}return true});
       const ms=wind?Math.max(300,Math.min(420,Math.abs(xe-me.x)*.42)):340;
       me.move(xe,yf,ms,'cubic-bezier(.3,.05,.35,1)');await P(ms+20);
-      me.glow(1.1,100)};
+      tr.stop(420);me.glow(1.1,100)};
     await pass(d,footY,1,0,150);                                   // 1) trái -> phải, lao ra khỏi màn hình
     await pass(-d,fy(L[0]+HT*.04),2,1);                            // 2) từ mép phải đâm thẳng sang mép trái (cao hơn một chút)
     await pass(d,fy(L[1]+HT*.08),3,2);                             // 3) từ mép trái đâm thẳng sang mép phải (cao hơn nữa)
@@ -139,9 +128,11 @@ async function vlFin(a,t,r){
     const tipH=(VLP.u1.gy)*kid,yBot=SH+tipH+24;
     me.face(d);me.lean(0,1);await me.show('u1',1);me.move(pt.x,yBot,1);await P(60);
     burstAt(pt.x,SH-6,HT*1.1,40);sfx('charge');await P(80);
+    const vt=C.vtrail('u1','vu1',.8);
     {let hit=false;C.tick(()=>{if(hit)return false;if(me.y-tipH*.9<=gT-R.y-HT*.15){hit=true;sfx('slash');hitN(4,1);burstAt(pt.x,pt.y,HT*1.3,44);
         rig.tween('y',L[3],320,'cubic-bezier(.2,.8,.3,1)');rig.tween('rot',0,200)}return true});
      me.move(pt.x,apexY,380,'cubic-bezier(.3,.1,.2,1)');await P(400)}
+    vt.stop(420);
     // ===== 3. GHÉP HAI VŨ KHÍ + XOAY GIÁO =====
     me.face(d);me.glow(1.2,200);
     await me.show('j1',70,1);me.move(pt.x,apexY-14,900,'ease-in-out');await P(120);

@@ -107,7 +107,9 @@ python3 tools/audit_mids.py --fix
 - Giả định: tỉ lệ pose 0.9 / dash 1.1 đơn vị-trên-pixel; điểm tay/cầu (`PTS`) đọc tay từ ảnh; chưa dựng khung giữa RIFE cho Voltra.
 - Nhịp: đánh thường 1 ≈ 1.1 s, đánh thường 2 ≈ 2.3 s, liên kích ≈ 5.7 s với 9 nhịp sát thương (8/5.5/6/6.5/7/8/9.5/8% rồi phần còn lại + KO), hit-stop qua `impact` (nhịp cuối dài).
 - Vệt lướt (vr1/vr2/vr3, vd1/vd2): người và vệt cắt từ CÙNG một ảnh, nối bằng dốc alpha bù nhau (xa..xb). Điểm nối của vệt phải đặt đúng toạ độ gốc xb (người bên phải) / xa (người bên trái) – trước đây r1–r3 lệch một đoạn dốc nên vệt bị tách khỏi lưng; nay `build_dash` luôn dùng cách đặt đúng (`tdx` mới).
-- Kết liễu (bản mới): KHÔNG còn vệt sét sau lưng (cờ `VL_TRAILS=false` trong voltra.js; đặt true để bật lại). Cú 1 lao xuyên kẻ địch ra khỏi màn hình; cú 2, 3 xuất hiện từ mép màn hình đâm thẳng sang mép bên kia, bay cao dần theo kẻ địch bị hất; cú 4 xuất hiện từ mép dưới màn hình rồi bay thẳng lên.
+- Chùm tia sét theo sau (bản mới, thay vệt ảnh cũ `vr*/vd*`): `C.streak` (voltra.js) vẽ canvas 6–7 tia răng cưa nhấp nháy + tia rẽ nhánh + quầng sáng, đầu chùm luôn dính lưng nhân vật, hướng chùm = ngược hướng di chuyển thật, dài ra theo quãng lướt rồi nhạt dần rất chậm khi dừng. `C.trail` / `C.vtrail` gọi lại nó (đòn thường, liên kích, kết liễu).
+- Kết liễu: cú 1 lao xuyên kẻ địch ra khỏi màn hình; cú 2, 3 xuất hiện từ mép màn hình đâm thẳng sang mép bên kia, bay cao dần theo kẻ địch bị hất; cú 4 xuất hiện từ mép dưới màn hình rồi bay thẳng lên.
+- Liên kích: quả cầu điện/chùm sáng vẽ liền trong tư thế ném (t2..t6) đã bị XOÁ khỏi ảnh (`THROW_CUT` trong build_voltra.py; bị cắt cụt ở mép ô và trùng với quả cầu bay ra); quả cầu giờ là lớp riêng `C.ball` rời tay ngay từ lúc đẩy (t2). Quả cầu tụ ở tay khi gồng (q1..q6) giữ nguyên.
 
 ### Voltra – Kết liễu "Thiên Lôi Giáng Thế" (~8 s)
 - Engine: `public/voltra-fin.js` (`vlFin`, gọi từ `vlPlay(...,'fin')`; `finisher()` có nhánh `c.vl`). Mở rộng `vlCtx` bằng `vlFinExt` (dim, fxs, col, burst, wave, bolt, vtrail, spear) và giàn `vlRig` (nhấc / xoay kẻ địch, tôn trọng hit-stop).
