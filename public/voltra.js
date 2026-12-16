@@ -13,6 +13,9 @@
  * ===================================================================== */
 const VLV=VLD.v;
 const VLU=n=>`/sprites/voltra/${n}.webp?v=${VLV}`;
+// Chiều cao đồng đều giữa các khung: tư thế chờ trong trận (idle.webp) lấy từ chính bảng tư thế (l1: thế sẵn sàng, cùng tỉ lệ với mọi khung đòn),
+// nên chuyển idle <-> đòn không bị co/giật chiều cao. VLS = px trên đơn vị ảnh (cùng một tỉ lệ cho idle và mọi tư thế).
+const VLS=1.07;
 const VLP={idle:{src:VLU('idle'),...VLD.idle,k:1}};
 for(const n in VLD.pose)VLP[n]={src:VLU(n),...VLD.pose[n],k:1};
 const VL={w:VLD.idle.w,h:VLD.idle.h,ax:VLD.idle.ax,gy:VLD.idle.gy,nho:VLU('nho')};
@@ -23,7 +26,7 @@ let VLN=0;                                   // đếm lượt đòn thường (
 
 // ---------- đăng ký nhân vật ----------
 (()=>{
-  const so=CHS.length,TW=Math.round(VL.w*348/VL.h);
+  const so=CHS.length,TW=Math.round(VL.w*VLS);
   SPR.vl1=SPR.vl2=VLP.idle.src;NHO.vl1=NHO.vl2=VL.nho;
   HOMEAX.vl1=HOMEAX.vl2=VL.ax/VL.w;CARDBB.vl1=CARDBB.vl2=[0,1];
   const sk=['Lướt Sét!','Chưởng Sét!'],ult='THIÊN LÔI LIÊN HOÀN!';
@@ -34,7 +37,7 @@ let VLN=0;                                   // đếm lượt đòn thường (
   NHOM.voltra=[...Object.values(VLP).map(f=>f.src),...Object.values(VLF).map(f=>f.src),VL.nho];
   CARDS[so]={src:VLP.g5.src,c1:'#fff3a8',c2:'#ffc928',zap:'#fffbe0',title:'Thiên Lôi Giáng Thế!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
-  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.vl1}" alt="" draggable="false" style="--w:${c.F[0].w*.62}"></div><b>${c.n}</b><small>Không có dạng tiến hóa</small></div>`);
+  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.vl1}" alt="" draggable="false" style="--w:${Math.round(216*VLD.nho.w/VLD.nho.h)}"></div><b>${c.n}</b><small>Không có dạng tiến hóa</small></div>`);
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
 })();
 // lúc đứng: thở nhẹ + quầng điện nhấp nháy (ảnh tĩnh nên thêm chuyển động bằng CSS)
@@ -128,19 +131,25 @@ function vlCtx(a,t){
       done.push(C.an(e,[{opacity:0,transform:'scale(.78)'},{opacity:op,transform:'scale(1)',offset:.35},{opacity:0,transform:'scale(1.12)'}],{duration:ms*2.1,delay:i*ms*.9}).then(()=>e.remove()))});
     if(o.spark!==0){const e=C.fx('o2',x,y,{h:hh*.55,z:12,glow:0});done.push(C.an(e,[{opacity:0,transform:'scale(.4)'},{opacity:1,transform:'scale(1)',offset:.3},{opacity:0,transform:'scale(1.35)'}],{duration:260}).then(()=>e.remove()))}
     return Promise.all(done)};
-  // vệt điện khi lướt: sprite = 'r1'|'r2'|'r3'; trail = 'vr1'..; sdir = hướng chạy (±1); maxgr = độ dài tối đa (tỉ lệ so với ảnh); onPass(x,fn) = gọi khi đi qua x
-  C.trail=(sprite,trail,sdir,maxgr=.6)=>{
-    const P0=VLP[sprite],f=VLF[trail],u=f.len/f.w,s=u*kid,dd=me.dir,x0=me.x;
+  // vệt điện khi lướt: sprite = 'r1'|'r2'|'r3'|'d1'|'d2'; trail = 'vr1'..; sdir = hướng chạy (±1); maxgr = độ dài tối đa (tỉ lệ bề rộng sân)
+  // Vệt KHÔNG bị co/kéo giãn: giữ đúng cỡ gốc và CẮT DẦN từ đầu xa nhân vật (mờ dần mép cắt) cho vừa trận đánh.
+  // o.ang = góc nghiêng (độ, >0 = mũi hướng lên) cho cú đâm chéo.
+  C.trail=(sprite,trail,sdir,maxgr=.5,o={})=>{
+    const P0=VLP[sprite],f=VLF[trail],u=f.len/f.w,s=u*kid,dd=me.dir,x0=me.x,y0=me.y,SWd=$('#fx').clientWidth;
     const e=C.fx(trail,0,0,{h:f.h*s,ax:f.cx,ay:f.cy,flip:dd,z:7,glow:0});
     e.style.opacity=.95;e.style.mixBlendMode='normal';
-    let alive=true;
-    const upd=()=>{if(!alive)return false;
-      const ax_=me.x+dd*P0.tdx*kid,gr=Math.min(maxgr,.12+Math.abs(me.x-x0)/(f.len*kid)*1.4);
-      e.style.left=(ax_-f.cx*s)+'px';e.style.top=(footY_()-f.cy*s)+'px';e.style.transformOrigin=`${f.cx*s}px ${f.cy*s}px`;
-      e.style.scale=`${dd*gr} 1`;e.style.opacity=.95;return true};
-    const footY_=()=>me.y;
+    const left=f.side==='l',nat=(left?f.cx:f.w-f.cx)*s,cap=Math.min(nat,SWd*maxgr);
+    let die=null;
+    // vệt luôn dính vào lưng nhân vật khi đang lao; khi dừng, đầu vệt giữ nguyên chỗ lưng và vệt co nhanh về đó (không bị kéo giãn / bỏ lại)
+    const upd=()=>{
+      let k=1;if(die){const q=Math.min(1,(performance.now()-die.t0)/die.ms);k=1-q*(2-q);if(q>=1){e.remove();return false}}
+      const px=die?die.x:me.x,py=die?die.y:me.y,ax_=px+dd*P0.tdx*kid,Lv=Math.max(4,Math.min(cap,90+Math.hypot(px-x0,py-y0)*1.35)*k),fd=Math.min(200,Lv*.6),jx=f.cx*s;
+      e.style.left=(ax_-jx)+'px';e.style.top=(py-f.cy*s)+'px';e.style.transformOrigin=`${jx}px ${f.cy*s}px`;
+      e.style.scale=`${dd} 1`;e.style.rotate=o.ang?`${(-(+o.ang)*dd).toFixed(1)}deg`:'';e.style.opacity=(.95*Math.min(1,k*2.2)).toFixed(3);
+      const m=left?`linear-gradient(to right,transparent ${jx-Lv}px,#000 ${jx-Lv+fd}px)`:`linear-gradient(to right,#000 ${jx+Lv-fd}px,transparent ${jx+Lv}px)`;
+      e.style.maskImage=m;e.style.webkitMaskImage=m;return true};
     C.tick(upd);
-    return {stop(ms=360){alive=false;C.an(e,[{opacity:.95},{opacity:0}],{duration:ms,easing:'ease-in'}).then(()=>e.remove())}}};
+    return {stop(ms=360){if(!die)die={t0:performance.now(),ms:Math.min(ms,240),x:me.x,y:me.y}}}};
   // luồng chưởng từ (px,py) tới (qx): phóng nhanh rồi tan
   C.beam=(px,py,qx,ms=300)=>{
     const f=VLF.bm,u=f.len/f.w,s=u*kid,dd=me.dir,L=Math.abs(qx-px)*1.04,e=C.fx('bm',px,py,{h:f.h*s,ax:0,ay:f.cy,flip:dd,z:12,glow:0});
@@ -346,4 +355,4 @@ async function vlCombo(a,t,r){
   }
   finally{hid(A,0);me.end(240);C.done()}
 }
-function vlPlay(a,t,r,kind){return kind==='combo'?vlCombo(a,t,r):(VLN++%2?vlHit2(a,t,r):vlHit1(a,t,r))}
+function vlPlay(a,t,r,kind){return kind==='fin'&&typeof vlFin==='function'?vlFin(a,t,r):kind==='combo'?vlCombo(a,t,r):(VLN++%2?vlHit2(a,t,r):vlHit1(a,t,r))}

@@ -85,7 +85,7 @@ python3 tools/audit_mids.py --fix
 - Không dịch chuyển tức thời: kéo kẻ địch có ảnh tàn tím (`K.ghost`); đổi tư thế dùng hoà chồng dài / smear; khung giữa RIFE cho các cặp sạch.
 
 ### Voltra (nhân vật thứ 12) – Đòn thường 2 dạng + Liên Kích "Thiên Lôi Liên Hoàn"
-- Engine: `public/voltra.js` (`vlPlay`, gọi từ `hit()` qua `c.vl`; `vlHit1`/`vlHit2` đánh thường luân phiên, `vlCombo` khi `r.ult`). Dùng bản sao của `nxActor` (`vlActor`, thêm `face()` để quay mặt) và ngữ cảnh `vlCtx` (fx, ring, trail, beam, ball, wpOn/wpOff). Kết liễu CHƯA thiết kế → dùng đòn kết liễu chung của game.
+- Engine: `public/voltra.js` (`vlPlay`, gọi từ `hit()` qua `c.vl`; `vlHit1`/`vlHit2` đánh thường luân phiên, `vlCombo` khi `r.ult`). Dùng bản sao của `nxActor` (`vlActor`, thêm `face()` để quay mặt) và ngữ cảnh `vlCtx` (fx, ring, trail, beam, ball, wpOn/wpOff). Kết liễu: `public/voltra-fin.js` (`vlFin`, xem mục bên dưới).
 - Build ảnh: `python3 tools/build_voltra.py --src <thư mục ảnh 37..52> [--only idle,poses,dash,fx]` → `sprites/voltra/*.webp` (+`fx/`), `public/vldata.js` (file sinh ra, KHÔNG sửa tay). `server.js` `MAX_CHARS = 12`.
 - Ảnh (đánh số theo tác giả 1..16): 1 idle (ảnh tĩnh + CSS thở/nhấp nháy điện, chưa có video); 2 lướt tới + vệt (`vr1`); 3 chém hất lên (`s1,s2`); 4 lùi (`r2`,`vr2`);
   5 hạ vũ khí (`l1..l6`); 6 hai vũ khí cắm đất (lớp `wp`); 7/8 tụ lực + chưởng (`g1..g5`, tia `bm`); 9 đâm xuyên (`m3`,`r3`,`vr3`); 10 quay người (`n0`);
@@ -93,3 +93,13 @@ python3 tools/audit_mids.py --fix
 - Xử lý nền: ảnh nền đen → alpha dốc (xoá khoảng tối, chỉ giữ nét điện rõ), hiệu ứng dùng màu bão hoà; mép chạm viền ô được mờ dần (`edge_fade`); dấu ✦ Gemini được vá; neo theo bàn chân.
 - Giả định: tỉ lệ pose 0.9 / dash 1.1 đơn vị-trên-pixel; điểm tay/cầu (`PTS`) đọc tay từ ảnh; chưa dựng khung giữa RIFE cho Voltra.
 - Nhịp: đánh thường 1 ≈ 1.1 s, đánh thường 2 ≈ 2.3 s, liên kích ≈ 5.7 s với 9 nhịp sát thương (8/5.5/6/6.5/7/8/9.5/8% rồi phần còn lại + KO), hit-stop qua `impact` (nhịp cuối dài).
+
+### Voltra – Kết liễu "Thiên Lôi Giáng Thế" (~8 s)
+- Engine: `public/voltra-fin.js` (`vlFin`, gọi từ `vlPlay(...,'fin')`; `finisher()` có nhánh `c.vl`). Mở rộng `vlCtx` bằng `vlFinExt` (dim, fxs, col, burst, wave, bolt, vtrail, spear) và giàn `vlRig` (nhấc / xoay kẻ địch, tôn trọng hit-stop).
+- Build ảnh: `python3 tools/build_voltra.py --src <thư mục ảnh 53..67> --only fin` (ảnh tác giả 1..15 = tệp 53..67). Chạy từng phần an toàn: `load_meta()` gộp `public/vldata.js` đang có.
+- Nhịp: (1) giải phóng sức mạnh f1–f6, ở khung 4 bùng nổ + sóng điện toả hết map (gây sát thương) → (2) bốn cú đâm: trái→phải (ngang), phải→trái và trái→phải (chéo từ dưới lên), rồi đâm thẳng từ dưới lên (`u1`); mỗi cú hất kẻ địch lên một chút →
+  (3) ghép hai vũ khí j1–j6, xoay giáo k1–k6, đâm thẳng xuống `p1` kéo kẻ địch xuống + sóng điện khổng lồ → (4) giáo cắm lại toả điện (lặp e1–e6), Voltra lướt về tay không `d2` → (5) phẩy tay c1–c5, sét khổng lồ giáng xuống a1–a6, KO; Voltra giữ nguyên tư thế cuối c6.
+- Vệt điện dài (ảnh 57/58/61/63 rộng tới 1873 px) KHÔNG co tỉ lệ mà cắt dần từ đầu xa nhân vật (mask-image + mờ dần) cho vừa sân; vệt luôn dính vào lưng nhân vật khi lao, khi dừng đầu vệt giữ ở chỗ lưng và co nhanh về đó.
+- Sát thương chia 9 nhịp (10/9/9/10/12/10/4/4% rồi phần còn lại + KO); nhịp cuối hit-stop dài qua `impact(...,1)`.
+- Chiều cao nhất quán: idle trong trận = pose `l1` (tư thế sẵn sàng), mọi pose dùng cùng hệ số `VLS=1.07`; ảnh đứng thẳng cao gốc (`nho.webp`) chỉ dùng làm ảnh chọn nhân vật.
+- Giả định: vòng điện ảnh 56 ≈ ảnh 52 nên tái dùng `r1..r6`; khung f3/f4 (bùng sáng) tách bằng `matte_bright` (mờ dần dạng elip, không có tấm vuông sáng).
