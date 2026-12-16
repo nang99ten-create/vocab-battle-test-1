@@ -226,6 +226,9 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
   <button class="btn" id="again">CHƠI LẠI</button></div>
 </div>
 <script src="/socket.io/socket.io.js"></script>
+<script src="/mid.js"></script>
+<script src="/middata.js"></script>
+<script src="/sxmid.js"></script>
 <script>// ===================== KHO ẢNH (tải theo nhân vật) =====================
 const NHOM={"chung":["/sprites/chung/trong.webp?v=cda661fa","/sprites/chung/ko.webp?v=21afe74a"],"hung":["/sprites/hung/hg_cmd.webp?v=b832d705","/sprites/hung/hg_raise_.webp?v=eae5d339","/sprites/hung/hg_press.webp?v=83ac71a8","/sprites/hung/hg_end.webp?v=7edf9c97","/sprites/hung/hg_drone.webp?v=226c6635","/sprites/hung/hg_jet.webp?v=c6522a25","/sprites/hung/hg_bomb.webp?v=db4c61c1","/sprites/hung/hg_boom.webp?v=1a256548","/sprites/hung/hg_mush.webp?v=e2eca6e4","/sprites/hung/gunner.webp?v=a1c40155","/sprites/hung/hust1.webp?v=3cc506e3","/sprites/hung/the_bang.jpg?v=d5395499","/sprites/hung/bang_ga.webp?v=a38d3561","/sprites/hung/bang_gc.webp?v=3bc53807","/sprites/hung/bang_gf.webp?v=30509571","/sprites/hung/bang_hw.webp?v=4d80d9c3"],"sasuke":["/sprites/sasuke/p_face.webp?v=d7aaeaa4","/sprites/sasuke/p_eye.webp?v=fea7f23d","/sprites/sasuke/s_vortex.webp?v=b505dfa8","/sprites/sasuke/s_hands.webp?v=12dcadf1","/sprites/sasuke/s_hole.webp?v=0a0a997f","/sprites/sasuke/s_dust.webp?v=b43f4c83","/sprites/sasuke/sasuke1.webp?v=e9507bd6","/sprites/sasuke/lv3_1.webp?v=982c019f","/sprites/sasuke/zs_idle.webp?v=0d54d991","/sprites/sasuke/zs_crouch.webp?v=4574768a","/sprites/sasuke/zs_slash1.webp?v=0bddbd96","/sprites/sasuke/zs_air.webp?v=98bba5be","/sprites/sasuke/zs_spin.webp?v=ebc71ce4","/sprites/sasuke/zs_chidori1.webp?v=4905f8ec","/sprites/sasuke/zs_chidori2.webp?v=646facb5","/sprites/sasuke/zs_thrust.webp?v=1a0e674e","/sprites/sasuke/zs_stance.webp?v=0c3e4aa9","/sprites/sasuke/zs_ready.webp?v=48b2b09c","/sprites/sasuke/zs_kick.webp?v=6ba02177","/sprites/sasuke/zs_fireball.webp?v=2e8ffe28","/sprites/sasuke/zs_vortex.webp?v=045d86c4","/sprites/sasuke/zs_punch.webp?v=723f3611","/sprites/sasuke/the.webp?v=fb4e3cae","/sprites/sasuke/bang_s2h.webp?v=39d68004","/sprites/sasuke/bang_s2c.webp?v=46896cc1"],"naruto":["/sprites/naruto/naruto1.webp?v=c4a3e088","/sprites/naruto/lv3_0.webp?v=f2802001","/sprites/naruto/the_cuu_vi.jpg?v=f7a635ea","/sprites/naruto/bang_n1h.webp?v=4e5b508f","/sprites/naruto/bang_n1c.webp?v=35482b8e","/sprites/naruto/bang_n1f.webp?v=187594bf","/sprites/naruto/bang_n2h.webp?v=a73d40eb","/sprites/naruto/bang_n2c.webp?v=a2bc321c","/sprites/naruto/bang_n2f.webp?v=18a8a36b"],"eren":["/sprites/eren/the.webp?v=edf6c7c0","/sprites/eren/eren1.webp?v=09a289ce","/sprites/eren/eren2.webp?v=af553f57","/sprites/eren/bang_e1h.webp?v=f65d0091","/sprites/eren/bang_e1c.webp?v=c64f8c46","/sprites/eren/bang_e1f.webp?v=e5a3aa31","/sprites/eren/bang_e2h.webp?v=db80e86e","/sprites/eren/bang_e2c.webp?v=e59e7413","/sprites/eren/bang_e2f.webp?v=94db7fdd"],"luffy":["/sprites/luffy/p0.webp?v=097ada35","/sprites/luffy/p1.webp?v=696abf74","/sprites/luffy/p2.webp?v=5c046381","/sprites/luffy/p3.webp?v=861516f2","/sprites/luffy/q0.webp?v=7be88426","/sprites/luffy/q1.webp?v=35806a2e","/sprites/luffy/q2.webp?v=dfaf6316","/sprites/luffy/a0.webp?v=570e3f82","/sprites/luffy/a1.webp?v=47b7d355","/sprites/luffy/a2.webp?v=b5ce4172","/sprites/luffy/a3.webp?v=e03fca42","/sprites/luffy/a4.webp?v=442f69f0","/sprites/luffy/a5.webp?v=f9f05668","/sprites/luffy/a6.webp?v=51fac658","/sprites/luffy/a7.webp?v=5d593a34","/sprites/luffy/b0.webp?v=02816625","/sprites/luffy/b1.webp?v=095dcfbf","/sprites/luffy/b2.webp?v=ae9bf2a2","/sprites/luffy/b3.webp?v=69a58daa","/sprites/luffy/b4.webp?v=3a251fec","/sprites/luffy/b5.webp?v=c3c7116f","/sprites/luffy/b6.webp?v=9e054e85","/sprites/luffy/c0.webp?v=29ba7146","/sprites/luffy/c1.webp?v=35b2a5ad","/sprites/luffy/c2.webp?v=0139500a","/sprites/luffy/c3.webp?v=7333a8ed","/sprites/luffy/c4.webp?v=8e2706d6","/sprites/luffy/c5.webp?v=d4218a01","/sprites/luffy/c6.webp?v=5e7d21af","/sprites/luffy/c7.webp?v=6c96466c","/sprites/luffy/d0.webp?v=cb999c3c","/sprites/luffy/d1.webp?v=fc576299","/sprites/luffy/d2.webp?v=5c94285d","/sprites/luffy/d3.webp?v=7e173023","/sprites/luffy/d4.webp?v=420ace24","/sprites/luffy/d5.webp?v=38552e1e","/sprites/luffy/d6.webp?v=c3f384eb","/sprites/luffy/g0.webp?v=445c102f","/sprites/luffy/g1.webp?v=4f9d5b4f","/sprites/luffy/g2.webp?v=6197c260","/sprites/luffy/g3.webp?v=1843f957","/sprites/luffy/g4.webp?v=ff738827","/sprites/luffy/g5.webp?v=b5a01fee","/sprites/luffy/g6.webp?v=8e8d0c29","/sprites/luffy/g7.webp?v=0a04e8d6","/sprites/luffy/g8.webp?v=01c6bff0","/sprites/luffy/g9.webp?v=8a36a13e","/sprites/luffy/g10.webp?v=a78fd0c3","/sprites/luffy/g11.webp?v=c667cb71","/sprites/luffy/k0.webp?v=53ca3e40","/sprites/luffy/k1.webp?v=bb56d158","/sprites/luffy/k2.webp?v=4da66092","/sprites/luffy/k3.webp?v=b0bf07fe","/sprites/luffy/k4.webp?v=18b1d3b5","/sprites/luffy/k5.webp?v=d8704375","/sprites/luffy/k6.webp?v=3a9d009c","/sprites/luffy/k7.webp?v=9774a7eb","/sprites/luffy/luffy1.webp?v=f57d777c","/sprites/luffy/luffy2.webp?v=870b143f","/sprites/luffy/the.webp?v=b9f52183"],"duy":["/sprites/duy/a1_1.webp?v=11237e5c","/sprites/duy/a1_2.webp?v=608d78de","/sprites/duy/a1_3.webp?v=97f23366","/sprites/duy/a1_4.webp?v=391ef0da","/sprites/duy/a2_1.webp?v=d2ba1433","/sprites/duy/a2_2.webp?v=8f48a25a","/sprites/duy/a2_3.webp?v=ea9d7a9e","/sprites/duy/a2_4.webp?v=dff69bef","/sprites/duy/c1.webp?v=42c57ecb","/sprites/duy/c2.webp?v=e200b8b0","/sprites/duy/c3.webp?v=2735b44a","/sprites/duy/c4.webp?v=0f230aa8","/sprites/duy/c5.webp?v=73461667","/sprites/duy/c6.webp?v=116d8bda","/sprites/duy/c7.webp?v=55a27c0a","/sprites/duy/c8.webp?v=8f56a829","/sprites/duy/c9.webp?v=a65392f0","/sprites/duy/c10.webp?v=262a19fc","/sprites/duy/c11.webp?v=3e60349c","/sprites/duy/c12.webp?v=4c431489","/sprites/duy/c13.webp?v=4cd00738","/sprites/duy/c14.webp?v=5e1e378e","/sprites/duy/c15.webp?v=3094bcec","/sprites/duy/c16.webp?v=842b0f25","/sprites/duy/c4_proj.webp?v=cefe2862","/sprites/duy/c15_fx.webp?v=b3213b45","/sprites/duy/k1.webp?v=c159fed4","/sprites/duy/k2.webp?v=e3cf5b13","/sprites/duy/k3.webp?v=0aa71a26","/sprites/duy/k4.webp?v=4d2d3758","/sprites/duy/k5.webp?v=1686e160","/sprites/duy/k6.webp?v=4e8e1127","/sprites/duy/k7.webp?v=05e0a4d7","/sprites/duy/k8.webp?v=1aa15ddd","/sprites/duy/k9.webp?v=69c4e98b","/sprites/duy/k10.webp?v=1fc0d505","/sprites/duy/k11.webp?v=71b6932c","/sprites/duy/k12.webp?v=e96b7c61","/sprites/duy/k5_z.webp?v=631b8278","/sprites/duy/k6_z.webp?v=ecc05c8c","/sprites/duy/k7_z.webp?v=86d9c5b7","/sprites/duy/k8_z.webp?v=ed573c56","/sprites/duy/k9_z.webp?v=65dad951","/sprites/duy/idle1.webp?v=6d471468","/sprites/duy/idle2.webp?v=fdf50867","/sprites/duy/the.webp?v=07533936","/sprites/duy/d2_point.webp?v=8ef79411","/sprites/duy/d2_lunge.webp?v=b1cf77f3","/sprites/duy/d2_claw.webp?v=88d65f36","/sprites/duy/d2_orb.webp?v=70c9b106","/sprites/duy/d2_back.webp?v=35493dc4","/sprites/duy/d2_back2.webp?v=068ef79f","/sprites/duy/d2_slash.webp?v=5ca61d55","/sprites/duy/d2_hands.webp?v=c61feb43"]};
 const NHOM_NV=["naruto","sasuke","hung","luffy","duy","eren"];            // nhân vật số 0,1,2... trong CHS dùng thư mục nào
@@ -234,7 +237,7 @@ const KHO=new Map(),SAU_NAP={};
 // mỗi ảnh chỉ tải + giải mã MỘT lần, giữ trong KHO để ra chiêu không bị khựng
 function anhKho(u){let o=KHO.get(u);if(!o){const im=new Image();im.src=u;o={im};o.p=im.decode().catch(()=>{if(!im.naturalWidth)KHO.delete(u)});KHO.set(u,o)}return o}
 function anhURL(x){return /^(\/|data:|blob:)/.test(x)?x:'data:image/webp;base64,'+x}
-function napNhom(ten){return Promise.all([SAU_NAP[ten]&&SAU_NAP[ten](),...(NHOM[ten]||[]).map(u=>anhKho(u).p)])}
+function napNhom(ten){try{MID.prefetch(ten)}catch(e){}return Promise.all([SAU_NAP[ten]&&SAU_NAP[ten](),...(NHOM[ten]||[]).map(u=>anhKho(u).p)])}
 const ganAnhThe=k=>Object.defineProperty(k,'im',{configurable:true,get:()=>anhKho(k.src).im});
 const HG={"f": ["/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa"], "idle": "/sprites/chung/trong.webp?v=cda661fa", "idle2": "/sprites/chung/trong.webp?v=cda661fa", "m": 1.4377682403433476, "ax": 198.0, "gy": 249, "w1": 207, "w2": 404, "cmd": "/sprites/hung/hg_cmd.webp?v=b832d705", "raise_": "/sprites/hung/hg_raise_.webp?v=eae5d339", "press": "/sprites/hung/hg_press.webp?v=83ac71a8", "end": "/sprites/hung/hg_end.webp?v=7edf9c97", "drone": "/sprites/hung/hg_drone.webp?v=226c6635", "jet": "/sprites/hung/hg_jet.webp?v=c6522a25", "bomb": "/sprites/hung/hg_bomb.webp?v=db4c61c1", "boom": "/sprites/hung/hg_boom.webp?v=1a256548", "mush": "/sprites/hung/hg_mush.webp?v=e2eca6e4"};
 // ===== Hùng: đánh thường (GIF), liên kích UAV + máy bay, kết liễu bom nguyên tử =====
@@ -449,11 +452,17 @@ function ring(x,y,col){const r=document.createElement('i');r.className='ring';r.
 function bolt(x,y,c){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('width',60);s.setAttribute('height',y+40);s.style.cssText=`position:absolute;left:${x-30}px;top:-40px;z-index:8;overflow:visible`;let p='30,0',yy=0;while(yy<y+40){yy+=30;p+=` ${30+Math.random()*34-17},${yy}`}
   s.innerHTML=`<polyline points="${p}" fill="none" stroke="${c.c1}" stroke-width="7" stroke-linejoin="round" style="filter:drop-shadow(0 0 8px ${c.c2})"/>`;$('#fx').appendChild(s);s.animate([{opacity:1},{opacity:.2},{opacity:1},{opacity:0}],{duration:400}).finished.then(()=>s.remove());flash()}
 function ghost(A,c,d){return;const r=A.getBoundingClientRect(),f=$('#fx').getBoundingClientRect(),g=document.createElement('div');g.style.cssText=`position:absolute;left:${r.left-f.left}px;top:${r.top-f.top}px;width:${r.width}px;height:${r.height}px;opacity:.55;pointer-events:none;display:flex;align-items:flex-end;justify-content:center`+(d<0?';transform:scaleX(-1)':'');g.innerHTML=spr(c);g.firstChild.style.filter='brightness(1.7)';$('#fx').appendChild(g);g.animate([{opacity:.55},{opacity:0}],{duration:380}).finished.then(()=>g.remove())}
+// HIT-STOP: lúc trúng đòn, hoạt ảnh của mục tiêu dừng ms mili-giây; diễn viên (actor) cũng dừng các tween di chuyển.
+// (Engine SX và Mặc Dạ có đồng hồ riêng: SX dùng hitstop() trong sxScene, Mặc Dạ đã có sẵn `stop` trong từng đòn.)
+const HSV={until:0};
+function hitStop(ms,...els){const an=els.flatMap(e=>e?e.getAnimations():[]);an.forEach(a=>{try{a.pause()}catch(e){}});HSV.until=Math.max(HSV.until,performance.now()+ms);
+  setTimeout(()=>an.forEach(a=>{try{a.play()}catch(e){}}),ms)}
 function impact(t,r,col,txt,fin){
   const T=$('#c'+t),pt=pos(T),kd=t?1:-1;
   if(fin&&r.fatal){document.body.classList.add('slow');$('#cam').animate([{transform:'scale(1)'},{transform:`scale(1.3) translateX(${-kd*50}px)`}],{duration:900,fill:'forwards'});showKO()}else SFX.hit();
   flash();burst(pt.x,pt.y,col);shakeStage();pop('BỐP!',pt.x,pt.y-60,54,'#ff3b3b');pop(txt,pt.x+30,pt.y-10,40,'#ffe36b');
   const p=fin?1:.22;T.animate([{transform:'translate(0,0) rotate(0)'},{transform:`translate(${90*kd*p}px,${-50*p}px) rotate(${30*kd*p}deg)`,offset:.35},{transform:'translate(0,0) rotate(0)'}],{duration:(fin?900:300)*SL,easing:'ease-in-out'});
+  hitStop(fin?(r.fatal?110:70):38,T);
   if(fin)setHp(t,r.hp[t],room.cfg.hp)}
 async function sOrb(a,t,r,c,d){
   const A=$('#c'+a),pa=pos(A),pt=pos($('#c'+t));
@@ -1191,7 +1200,7 @@ async function zRun(a,t,fn){
  const P=async m=>{await W(m);if(g!==gen)throw EVAB};
  const act=(x,y=gy)=>{const o=actor(x,y,d),s=document.createElement('i');s.style.cssText=`position:absolute;left:${-H*.3}px;top:-6px;width:${H*.6}px;height:13px;border-radius:50%;background:radial-gradient(#000a,transparent 70%);z-index:-1`;o.el.appendChild(s);made.push(o);return o};
  const tint=()=>{}; // bỏ lớp phủ màu
- const jab=(snd,col,up=0)=>{SFX[snd]();burst(pt.x,pt.y-up,col);puff(pt.x,gy-4,3,34);shakeStage();T.animate([{translate:'0 0'},{translate:`${22*d}px ${-up*.4}px`,offset:.3},{translate:'0 0'}],{duration:260,easing:'ease-out'})};
+ const jab=(snd,col,up=0)=>{SFX[snd]();burst(pt.x,pt.y-up,col);puff(pt.x,gy-4,3,34);shakeStage();T.animate([{translate:'0 0'},{translate:`${22*d}px ${-up*.4}px`,offset:.3},{translate:'0 0'}],{duration:260,easing:'ease-out'});hitStop(32,T)};
  try{hid(A,1);await fn({A,T,pa,pt,gy,d,H,SH,SW,P,act,tint,jab})}
  catch(e){if(e!==EVAB)throw e}
  finally{hid(A,0);T.style.zIndex='';made.forEach(o=>o.end());document.body.classList.remove('ult')}}
@@ -1331,8 +1340,8 @@ function easeFn(s){const m=/cubic-bezier\(([^)]+)\)/.exec(s||'');if(m)return bez
 // diễn viên: vị trí cập nhật mỗi khung hình, luôn đi tiếp từ chỗ đang đứng -> không bao giờ dịch chuyển tức thời
 actor=function(x,y,d,onFirst){
   const b=document.createElement('div');b.style.cssText=`position:absolute;left:0;top:0;z-index:8;pointer-events:none;translate:${x}px ${y}px`;$('#fx').appendChild(b);
-  let cur=null,px=x,py=y,tw=null,swapT=-1e9,seq=0,shown=0;const born=performance.now();
-  const step=now=>{if(!b.isConnected)return;let v=0;
+  let cur=null,px=x,py=y,tw=null,swapT=-1e9,seq=0,shown=0,lastF=null,lastFT=0,hl=0,pend=[];const born=performance.now();
+  const step=now=>{if(!b.isConnected)return;const dtf=hl?now-hl:16.7;hl=now;if(now<HSV.until){if(tw)tw.t0+=dtf;requestAnimationFrame(step);return}let v=0;
     if(tw){const p=Math.max(0,Math.min(1,(now-tw.t0)/tw.ms)),e=tw.f(p),nx=tw.x0+(tw.x1-tw.x0)*e,ny=tw.y0+(tw.y1-tw.y0)*e;
       v=Math.hypot(nx-px,ny-py);px=nx;py=ny;if(p>=1)tw=null}
     // nhịp thở khi đứng yên, nén nhẹ khi đổi tư thế, vươn theo tốc độ
@@ -1341,8 +1350,13 @@ actor=function(x,y,d,onFirst){
     requestAnimationFrame(step)};
   requestAnimationFrame(step);
   smearTrack(()=>cur,1e9,d,()=>b.isConnected);
-  return{el:b,
-    show(f,k){const i=new Image(),n=++seq;i.src=f.s;
+  const o={el:b,
+    show(f,k){pend.forEach(clearTimeout);pend=[];const prev=lastF,tn=performance.now(),gp=tn-lastFT;lastF=f;lastFT=tn;
+      if(prev&&prev.s!==f.s){MID.log(prev,f);const m=MID.find(prev,f,gp);
+        if(m){let p0;m.forEach((mf,j)=>{if(j)pend.push(setTimeout(()=>o.show1(mf,k),j*MID.STEP));else p0=o.show1(mf,k)});
+          pend.push(setTimeout(()=>o.show1(f,k),m.length*MID.STEP));return p0}}
+      return o.show1(f,k)},
+    show1(f,k){const i=new Image(),n=++seq;i.src=f.s;
       i.style.cssText=`position:absolute;max-width:none;width:${f.w*k}px;height:${f.h*k}px;left:${-(d>0?f.ax:f.w-f.ax)*k}px;top:${-(f.gy??f.h)*k}px;scale:${d} 1;visibility:hidden`;
       b.appendChild(i);
       const ok=()=>{if(!b.isConnected)return;if(n<shown){i.remove();return}shown=n;i.style.visibility='';
@@ -1356,7 +1370,8 @@ actor=function(x,y,d,onFirst){
         if(onFirst){onFirst();onFirst=null}};
       i.decode().then(ok,ok)},
     move(nx,ny,ms,ease){tw={x0:px,y0:py,x1:nx,y1:ny,t0:performance.now(),ms:Math.max(110,ms),f:easeFn(ease)}},
-    end(){b.animate([{opacity:1},{opacity:0}],{duration:240,fill:'forwards'}).finished.then(()=>b.remove(),()=>b.remove())}}};
+    end(){pend.forEach(clearTimeout);b.animate([{opacity:1},{opacity:0}],{duration:240,fill:'forwards'}).finished.then(()=>b.remove(),()=>b.remove())}};
+  return o};
 
 zRun=async function(a,t,fn){
   const g=gen,A=$('#c'+a),T=$('#c'+t),pt=pos($('#c'+t)),pa={x:homeX(A,a),y:pos(A).y},gy=gnd(A),d=a?-1:1,SH=$('#stage').clientHeight,SW=$('#stage').clientWidth,H=SH*.36,made=[];
@@ -1364,7 +1379,7 @@ zRun=async function(a,t,fn){
   const P=async m=>{await W(m);if(g!==gen)throw EVAB};
   const act=(x,y=gy)=>{const o=actor(x,y,d,main?null:()=>hid(A,1)),s=document.createElement('i');s.style.cssText=`position:absolute;left:${-H*.3}px;top:-6px;width:${H*.6}px;height:13px;border-radius:50%;background:radial-gradient(#000a,transparent 70%);z-index:-1`;o.el.appendChild(s);made.push(o);main=main||o;return o};
   const tint=()=>{};
-  const jab=(snd,col,up=0)=>{SFX[snd]();burst(pt.x,pt.y-up,col);puff(pt.x,gy-4,3,34);shakeStage();T.animate([{translate:'0 0'},{translate:`${22*d}px ${-up*.4}px`,offset:.3},{translate:'0 0'}],{duration:260,easing:'ease-out'})};
+  const jab=(snd,col,up=0)=>{SFX[snd]();burst(pt.x,pt.y-up,col);puff(pt.x,gy-4,3,34);shakeStage();T.animate([{translate:'0 0'},{translate:`${22*d}px ${-up*.4}px`,offset:.3},{translate:'0 0'}],{duration:260,easing:'ease-out'});hitStop(32,T)};
   try{await fn({A,T,pa,pt,gy,d,H,SH,SW,P,act,tint,jab})}
   catch(e){if(e!==EVAB)throw e}
   finally{hid(A,0);T.style.zIndex='';if(main)main.el.remove();made.forEach(o=>{if(o!==main&&o.el.isConnected)o.end()});document.body.classList.remove('ult')}};
@@ -1900,10 +1915,15 @@ function d2Actor(a,back){
   root.style.cssText='position:absolute;left:0;top:0;z-index:8;pointer-events:none';body.style.cssText='position:absolute;left:0;top:0;transform-origin:0 0';
   sh.style.cssText=`position:absolute;z-index:6;pointer-events:none;left:${-H*.34}px;top:${home.y-7}px;width:${H*.68}px;height:14px;border-radius:50%;background:radial-gradient(#000a,transparent 70%)`;
   root.appendChild(body);fx.appendChild(sh);fx.appendChild(root);
-  let x=home.x,y=home.y+bob,face=d,tw=null,ftw=null,cur=null,pose='idle',lean=0,tilt=0,popT=-1e9,seq=0,lastG=0,halo=0,hx=x,hy=y,last=performance.now(),dead=false;
+  let lastN=null,lastNT=0,mpend=[],x=home.x,y=home.y+bob,face=d,tw=null,ftw=null,cur=null,pose='idle',lean=0,tilt=0,popT=-1e9,seq=0,lastG=0,halo=0,hx=x,hy=y,last=performance.now(),dead=false;
   const me={home,H,d,root,
     get x(){return x},get y(){return y},get face(){return face},
-    show(name,fade=80){const p=D2[name],k=name==='idle'?ks:H/p.u,i=new Image(),n=++seq;i.src=p.s;i.draggable=false;
+    show(name,fade=80){mpend.forEach(clearTimeout);mpend=[];const pv=lastN,tn=performance.now(),gp=tn-lastNT;lastN=name;lastNT=tn;
+      if(pv&&pv!==name&&D2[pv]&&D2[name]){MID.log(D2[pv],D2[name]);const m=MID.find(D2[pv],D2[name],gp);
+        if(m){let p0;m.forEach((mf,j)=>{if(j)mpend.push(setTimeout(()=>me.shw(mf,name,24),j*MID.STEP));else p0=me.shw(mf,name,24)});
+          mpend.push(setTimeout(()=>me.shw(D2[name],name,fade),m.length*MID.STEP));return p0}}
+      return me.shw(D2[name],name,fade)},
+    shw(p,name,fade){const k=name==='idle'?ks:H/p.u,i=new Image(),n=++seq;i.src=p.s;i.draggable=false;
       i.style.cssText=`position:absolute;max-width:none;width:${p.w*k}px;height:${p.h*k}px;left:${-p.ax*k}px;top:${-p.gy*k}px;opacity:0`;body.appendChild(i);
       const ok=()=>{if(dead||n!==seq){i.remove();return}const old=cur;cur=i;pose=name;i.style.opacity=1;
         if(old){i.animate([{opacity:0},{opacity:1}],{duration:fade});popT=performance.now();setTimeout(()=>old.remove(),fade)}};
@@ -1913,10 +1933,10 @@ function d2Actor(a,back){
     tilt(v){tilt=v},
     // vị trí một điểm trên người (tỉ lệ theo chiều cao): fwd = về phía trước mặt, up = lên trên
     at(fwd,up){return[x+(face<0?-1:1)*fwd*H,y-up*H]},
-    destroy(){dead=true;root.remove();sh.remove()}};
+    destroy(){dead=true;mpend.forEach(clearTimeout);root.remove();sh.remove()}};
   // vầng đồng hồ bay theo sau lưng
   back.add(1e9,(c,p,age)=>{if(halo>.02){c.globalAlpha=halo*.92;d2Dial(c,hx,hy,H*.4,age/900,0)}});
-  const step=now=>{if(dead||!root.isConnected)return;const dt=d2Clamp(now-last,8,40);last=now;const px=x,py=y;
+  const step=now=>{if(dead||!root.isConnected)return;const dt=d2Clamp(now-last,8,40);last=now;if(now<HSV.until){if(tw)tw.t0+=dt;if(ftw)ftw.t0+=dt;requestAnimationFrame(step);return}const px=x,py=y;
     if(tw){const p=d2Clamp((now-tw.t0)/tw.ms,0,1),e=tw.ease(p);x=tw.x0+(tw.x1-tw.x0)*e;y=tw.y0+(tw.y1-tw.y0)*e-Math.sin(p*Math.PI)*tw.arc;if(p>=1)tw=null}
     if(ftw){const p=d2Clamp((now-ftw.t0)/ftw.ms,0,1);face=ftw.a+(ftw.b-ftw.a)*d2IO(p);if(p>=1)ftw=null}
     const vx=(x-px)*16.7/dt,vy=(y-py)*16.7/dt,sp=Math.hypot(vx,vy);
@@ -2146,28 +2166,53 @@ const SXI={"gunner":{"src":"/sprites/hung/gunner.webp?v=a1c40155","w":544,"h":64
 // =====================================================================
 const SXIMG={};
 function sxImg(n){let o=SXIMG[n];if(o)return o;
-  const k=anhKho(SXP[n].src);o=SXIMG[n]={im:k.im,p:k.p};return o}
+  const k=anhKho(SXP[n].src),M=(window.SXMID||{})[n],km=M&&anhKho(M.src);
+  o=SXIMG[n]={im:k.im,mid:null,p:km?Promise.all([k.p,km.p]).then(()=>{if(km.im.naturalWidth)o.mid=km.im}):k.p};return o}
+// KHUNG GIỮA (sinh bằng RIFE, xem tools/): SXMID[bảng]={src,f:{"a>b":[[x,y,w,h,ax,ay,H],...]}}.
+// Khi đổi từ khung a sang b mà có khung giữa thì chiếu chúng (mỗi khung SXMIDMS ms) trước khi hiện b.
+// Gọi ngược (b>a) thì chiếu khung giữa theo thứ tự đảo.
+const SXMIDMS=28;
+// CĂN CHÂN: x chân (trung bình 20–80% điểm ảnh đặc ở 6% dưới cùng) của từng khung, đọc một lần từ bảng ảnh.
+// Khi đổi tư thế tại chỗ (không lướt, không nhảy) thì dịch hình sao cho chân đứng yên thay vì trượt theo điểm neo.
+const SXFOOT={};
+function sxFootTable(sh){let t=SXFOOT[sh];if(t)return t;const io=sxImg(sh);if(!io.im.complete||!io.im.naturalWidth)return null;
+  t=SXFOOT[sh]={};try{const c=document.createElement('canvas');c.width=io.im.naturalWidth;c.height=io.im.naturalHeight;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(io.im,0,0);
+    for(const k in SXP[sh].f){const [x,y,w,h]=SXP[sh].f[k],bh=Math.max(4,Math.round(h*.06)),d=g.getImageData(x,y+h-bh,w,bh).data,xs=[];
+      for(let j=0;j<bh;j++)for(let i=0;i<w;i++)if(d[(j*w+i)*4+3]>200)xs.push(i);
+      if(xs.length>=12){xs.sort((a,b)=>a-b);const a=Math.floor(xs.length*.2),b=Math.ceil(xs.length*.8);let s=0;for(let i=a;i<b;i++)s+=xs[i];t[k]=s/(b-a)}}}catch(e){}
+  return t}
+function sxMidFor(sh,a,b){const M=(window.SXMID||{})[sh];if(!M||!sxImg(sh).mid)return null;
+  const f=M.f[a+'>'+b];if(f)return f;const r=M.f[b+'>'+a];return r?r.slice().reverse():null}
 const SXE={lin:p=>p,io:p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2,out:p=>1-Math.pow(1-p,3),in:p=>p*p*p,in2:p=>p*p,back:p=>{const c=1.6;return 1+(c+1)*Math.pow(p-1,3)+c*Math.pow(p-1,2)}};
 const rnd=(a,b)=>a+Math.random()*(b-a);
 
 function sxScene(a,t,r,sheet){
   const g=gen,st=$('#stage'),fxl=$('#fx'),SW=st.clientWidth,SH=st.clientHeight,A=$('#c'+a),T=$('#c'+t),d=a?-1:1;
   const K=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--k'))||SW*.0006,H=337*K;
-  const q=Math.max(1,Math.min(3,(devicePixelRatio||1)*1.2));
+  const q=Math.max(1,Math.min(3,(devicePixelRatio||1)*1.2,Math.sqrt(2.6e6/(SW*SH))));
   const cv=document.createElement('canvas');cv.className='sxc';cv.width=Math.round(SW*q);cv.height=Math.round(SH*q);
   cv.style.cssText='position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:8';fxl.appendChild(cv);
   const ctx=cv.getContext('2d');
   const box=e=>{const im=e.querySelector('.in img');return{cx:e.offsetLeft+e.offsetWidth/2,gy:e.offsetTop+e.offsetHeight,w:im.offsetWidth,h:im.offsetHeight}};
   const ba=box(A),bt=box(T),key=F(a).img,hax=HOMEAX[key];
   const hx=ba.cx+(hax?d*(hax-.5)*ba.w:0),gy=ba.gy,tx=bt.cx,tgy=bt.gy,ty=tgy-H*.52;
-  const ents=[],fxs=[],waits=[];let now=0,last=performance.now(),alive=true,raf=0;
+  const ents=[],fxs=[],waits=[];let now=0,last=performance.now(),alive=true,raf=0,frz=0;
+  // HIT-STOP: dừng đồng hồ engine + hoạt ảnh của đối thủ vài chục ms để cú đánh có "độ nặng"
+  const hitstop=ms=>{if(!alive||frz>0&&ms<=frz)return;frz=Math.max(frz,ms);const an=T.getAnimations();an.forEach(x=>{try{x.pause()}catch(e){}});
+    setTimeout(()=>an.forEach(x=>{try{x.play()}catch(e){}}),ms)};
   const promise=fn=>{const p=new Promise(fn);p.catch(()=>{});return p};
   const wait=ms=>promise((res,rej)=>{if(!alive||g!==gen)return rej(EVAB);waits.push({t:now+ms,res,rej})});
   const X=x=>Math.max(H*.25,Math.min(SW-H*.25,x));
   // ---- thực thể (nhân vật, đạn, titan...) ----
   function ent(sh,k,o={}){
-    const e={sh,k,x:hx,y:gy,lift:0,s:1,a:1,rot:0,vr:0,d,z:5,shadow:false,trail:false,center:false,bottom:false,popT:-999,tw:{},hist:[],dead:false,...o};
-    e.set=k2=>{const s=String(k2).split(':');if(s.length>1){e.sh=s[0];e.k=s[1]}else e.k=s[0];e.popT=now;return e};
+    const e={sh,k,x:hx,y:gy,lift:0,s:1,a:1,rot:0,vr:0,d,z:5,shadow:false,trail:false,center:false,bottom:false,popT:-999,popT0:-999,fo:0,tw:{},hist:[],dead:false,...o};
+    e.set=k2=>{const s=String(k2).split(':'),ps=e.sh,pk=e.k;if(s.length>1){e.sh=s[0];e.k=s[1]}else e.k=s[0];e.popT=now;
+      if(ps===e.sh&&pk!==e.k){if(window.__SXLOG)window.__SXLOG[ps+':'+pk+'>'+e.k]=1;
+        const m=!e.center&&!e.bottom&&now-e.popT0>=MID.MINGAP&&sxMidFor(ps,pk,e.k);if(m&&window.__MIDHIT)window.__MIDHIT.n++;e.mid=m?{fr:m,t0:now,im:sxImg(ps).mid}:null;
+        // căn chân: chỉ khi đứng tại chỗ trên mặt đất
+        if(!e.center&&!e.bottom&&e.lift<H*.06&&!e.tw.x&&Math.abs(e.x-(e.lx===undefined?e.x:e.lx))<.6){const ft=sxFootTable(ps),fa=SXP[ps].f[pk],fb=SXP[ps].f[e.k];
+          if(ft&&fa&&fb&&ft[pk]!==undefined&&ft[e.k]!==undefined){const prev=e.x+e.d*(H/fa[6]*e.s)*(ft[pk]-fa[4])+(e.fo||0),nw=e.x+e.d*(H/fb[6]*e.s)*(ft[e.k]-fb[4]);
+            e.fo=Math.max(-H*.1,Math.min(H*.1,prev-nw));if(window.__FOOTLOG)window.__FOOTLOG.push(+e.fo.toFixed(1))}}}else e.mid=null;e.popT0=now;return e};
     e.to=(props,ms,ease='io')=>{for(const n in props)e.tw[n]={f:e[n],v:props[n],t0:now,ms:Math.max(1,ms),ease:SXE[ease]||SXE.io};return wait(ms)};
     e.hop=(h,ms)=>{e.tw.lift={f:e.lift,v:e.lift,t0:now,ms,arc:h,ease:SXE.lin};return wait(ms)};
     e.p=async(keys,ms)=>{for(const k2 of String(keys).trim().split(/\s+/)){e.set(k2);await wait(ms)}};
@@ -2198,29 +2243,33 @@ function sxScene(a,t,r,sheet){
   const bullet=(x0,y0,x1,y1,ms,col='#aee9ff',len=H*.22,w=H*.04)=>{const an=Math.atan2(y1-y0,x1-x0);fx(ms,p=>{const x=x0+(x1-x0)*p,y=y0+(y1-y0)*p;ctx.translate(x,y);ctx.rotate(an);const gr=ctx.createLinearGradient(-len*1.8,0,0,0);gr.addColorStop(0,'rgba(255,255,255,0)');gr.addColorStop(1,col);ctx.fillStyle=gr;ctx.fillRect(-len*1.8,-w*.3,len*1.8,w*.6);
     ctx.fillStyle='#ffffff';ctx.strokeStyle=col;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(w,0);ctx.lineTo(-len*.45,-w*.55);ctx.lineTo(-len*.3,0);ctx.lineTo(-len*.45,w*.55);ctx.closePath();ctx.fill();ctx.stroke()},9);return wait(ms)};
   // ---- vòng lặp ----
-  function drawEnt(e){const f=SXP[e.sh].f[e.k];if(!f)return;const im=sxImg(e.sh).im,sc=H/f[6]*e.s;
-    const age=now-e.popT,pk=age<90&&!e.center&&!e.bottom?1-age/90:0,py=e.y-e.lift;
+  function drawEnt(e){let f=SXP[e.sh].f[e.k];if(!f)return;let im=sxImg(e.sh).im;const sc=H/f[6]*e.s;
+    if(e.mid){const u=Math.floor((now-e.mid.t0)/SXMIDMS);if(u<e.mid.fr.length){f=e.mid.fr[u];im=e.mid.im}else e.mid=null}
+    const X=e.x+(e.fo||0),age=now-e.popT,pk=age<90&&!e.center&&!e.bottom?1-age/90:0,py=e.y-e.lift;
     const put=(x,y,fr,al,im2=im,sc2=sc)=>{ctx.save();ctx.globalAlpha=al;ctx.translate(x,y);if(e.rot)ctx.rotate(e.rot*e.d*Math.PI/180);ctx.scale(e.d*sc2*(1+.03*pk),sc2*(1-.025*pk));
       ctx.drawImage(im2,fr[0],fr[1],fr[2],fr[3],-(e.center||e.bottom?fr[2]/2:fr[4]),-(e.center?fr[3]/2:e.bottom?fr[3]:fr[5]),fr[2],fr[3]);ctx.restore()};
     if(e.shadow){const u=Math.max(.35,1-e.lift/(H*2.2));ctx.save();ctx.globalAlpha=.34*u*e.a;ctx.fillStyle='#0a0f1c';ctx.beginPath();ctx.ellipse(e.x,e.y+2,H*.27*u*e.s,H*.045*u*e.s,0,0,7);ctx.fill();ctx.restore()}
     // bóng lướt: chỉ khi đang di chuyển nhanh
     // nhân vật "nhảy" xa giữa 2 khung hình (đổi tư thế hoặc dịch chỗ đột ngột): để lại dải bóng mờ nối chỗ cũ -> chỗ mới
     const ch=!e.center&&!e.bottom&&e.a>.3,pv=e.hist[e.hist.length-1];
-    if(ch&&pv&&now-pv.t<80){const vc=h=>[h.x+e.d*h.sc*(h.f[2]/2-h.f[4]),h.y+h.sc*(h.f[3]/2-h.f[5])],[x0,y0]=vc(pv),[x1,y1]=vc({x:e.x,y:py,f,sc});
+    if(ch&&pv&&now-pv.t<80){const vc=h=>[h.x+e.d*h.sc*(h.f[2]/2-h.f[4]),h.y+h.sc*(h.f[3]/2-h.f[5])],[x0,y0]=vc(pv),[x1,y1]=vc({x:X,y:py,f,sc});
       if(Math.hypot(x1-x0,y1-y0)>H*.24){const o={...pv},al=e.a;
-        fx(220,p=>{const fa=1-p;put(o.x,o.y,o.f,.42*fa*al,o.im,o.sc);for(let i=1;i<4;i++){const u=i/4;put(o.x+(e.x-o.x)*u,o.y+(py-o.y)*u,u<.5?o.f:f,(.12+.06*i)*fa*al,u<.5?o.im:im,u<.5?o.sc:sc)}},e.z-.5)}}
-    e.hist.push({t:now,x:e.x,y:py,f,im,sc});while(e.hist.length&&now-e.hist[0].t>170)e.hist.shift();
+        fx(220,p=>{const fa=1-p;put(o.x,o.y,o.f,.42*fa*al,o.im,o.sc);for(let i=1;i<4;i++){const u=i/4;put(o.x+(X-o.x)*u,o.y+(py-o.y)*u,u<.5?o.f:f,(.12+.06*i)*fa*al,u<.5?o.im:im,u<.5?o.sc:sc)}},e.z-.5)}}
+    e.hist.push({t:now,x:X,y:py,f,im,sc});while(e.hist.length&&now-e.hist[0].t>170)e.hist.shift();
     // tự bật vệt mờ khi nhân vật lướt nhanh (kể cả chiêu không ghi me.trail)
-    const h70=ch&&!e.trail&&e.hist.find(h=>now-h.t<=70),fast=h70&&Math.hypot(h70.x-e.x,h70.y-py)>H*.16;
-    if(e.trail||fast){for(const [ago,al] of [[130,.12],[85,.2],[42,.3]]){const h=e.hist.find(h=>now-h.t<=ago);if(h&&Math.hypot(h.x-e.x,h.y-py)>H*.07)put(h.x,h.y,h.f,al*e.a,h.im,h.sc)}
-      const o=e.hist[0];if(o&&Math.abs(o.x-e.x)>H*.35){const m=Math.sign(e.x-o.x);ctx.save();ctx.strokeStyle='#ffffff';ctx.lineCap='round';for(let i=0;i<4;i++){const yy=py-H*(.15+.22*i),x0=e.x-m*H*.3-m*rnd(0,H*.15);ctx.globalAlpha=.5*e.a;ctx.lineWidth=i%2?1.2:2.2;ctx.beginPath();ctx.moveTo(x0,yy);ctx.lineTo(x0-m*rnd(.3,.75)*H,yy);ctx.stroke()}ctx.restore()}}
+    const h70=ch&&!e.trail&&e.hist.find(h=>now-h.t<=70),fast=h70&&Math.hypot(h70.x-X,h70.y-py)>H*.16;
+    if(e.trail||fast){for(const [ago,al] of [[130,.12],[85,.2],[42,.3]]){const h=e.hist.find(h=>now-h.t<=ago);if(h&&Math.hypot(h.x-X,h.y-py)>H*.07)put(h.x,h.y,h.f,al*e.a,h.im,h.sc)}
+      const o=e.hist[0];if(o&&Math.abs(o.x-X)>H*.35){const m=Math.sign(X-o.x);ctx.save();ctx.strokeStyle='#ffffff';ctx.lineCap='round';for(let i=0;i<4;i++){const yy=py-H*(.15+.22*i),x0=X-m*H*.3-m*rnd(0,H*.15);ctx.globalAlpha=.5*e.a;ctx.lineWidth=i%2?1.2:2.2;ctx.beginPath();ctx.moveTo(x0,yy);ctx.lineTo(x0-m*rnd(.3,.75)*H,yy);ctx.stroke()}ctx.restore()}}
+    // KHUNG NHÒE: lướt nhanh -> phủ vài bản sao rất mờ dọc đường đi trong ~34ms, nối các bóng rời thành một vệt liền
+    {const hs=ch&&e.hist.find(h=>now-h.t<=34);if(hs){const dx=X-hs.x,dy=py-hs.y,dist=Math.hypot(dx,dy);
+      if(dist>H*.05){const n=Math.min(6,Math.ceil(dist/(H*.04))),k=Math.min(1,dist/(H*.2));for(let i=1;i<=n;i++){const u=i/(n+1);put(X-dx*u,py-dy*u,hs.f,.22*(1-u)*e.a*k,hs.im,hs.sc)}}}}
     // hoà khung: khi đổi tư thế, khung cũ mờ dần ~90ms dưới khung mới -> chuyển động liền mạch hơn
-    if(ch&&pv&&pv.f!==f&&now-pv.t<80)e.xf={...pv,t:now};
+    if(ch&&pv&&pv.f!==f&&now-pv.t<80&&!e.mid)e.xf={...pv,t:now};
     if(e.xf){const u=(now-e.xf.t)/90;if(u>=1||!ch)e.xf=null;else put(e.xf.x,e.xf.y,e.xf.f,.5*(1-u)*e.a,e.xf.im,e.xf.sc)}
-    put(e.x,py,f,e.a)}
+    put(X,py,f,e.a)}
   function tick(){if(!alive)return;if(g!==gen)return close(true);
-    const p=performance.now(),dt=Math.min(document.hidden?1000:50,p-last);last=p;now+=dt;
-    for(const e of ents){for(const n in e.tw){const w=e.tw[n],u=Math.min(1,(now-w.t0)/w.ms);e[n]=w.f+(w.v-w.f)*w.ease(u)+(w.arc?Math.sin(u*Math.PI)*w.arc:0);if(u>=1){e[n]=w.v;delete e.tw[n]}}if(e.vr)e.rot+=e.vr*dt/1000}
+    const p=performance.now();let dt=Math.min(document.hidden?1000:66,p-last);last=p;if(frz>0){frz-=dt;dt=0}now+=dt;
+    for(const e of ents){for(const n in e.tw){const w=e.tw[n],u=Math.min(1,(now-w.t0)/w.ms);e[n]=w.f+(w.v-w.f)*w.ease(u)+(w.arc?Math.sin(u*Math.PI)*w.arc:0);if(u>=1){e[n]=w.v;delete e.tw[n]}}if(e.vr)e.rot+=e.vr*dt/1000;if(e.fo){const mv=Math.abs(e.x-(e.lx===undefined?e.x:e.lx));if(mv>.35||e.tw.x)e.fo*=Math.pow(.15,dt/120);if(Math.abs(e.fo)<.25)e.fo=0}e.lx=e.x}
     for(let i=ents.length-1;i>=0;i--)if(ents[i].dead)ents.splice(i,1);
     ctx.setTransform(q,0,0,q,0,0);ctx.clearRect(0,0,SW,SH);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
     const list=[...ents.map(e=>({z:e.z,e}))];
@@ -2239,13 +2288,13 @@ function sxScene(a,t,r,sheet){
   const kd=-d*-1; // hướng bị đẩy lùi
   const blow=(snd='punch',col='#ffd23f',o={})=>{SFX[snd]&&SFX[snd]();const x=tx-d*H*(o.dx??.08)+rnd(-.06,.06)*H,y=ty-(o.up||0)*H+rnd(-.1,.1)*H;
     star(x,y,col,H*(o.big?.55:.34));spark(x,y,col,o.big?20:11,H*(o.big?1:.6));ring(x,y,H*.08,H*(o.big?.75:.42),col);
-    T.animate([{translate:'0 0'},{translate:`${(o.big?30:15)*kd*H/200}px ${o.lift?-o.lift*H:0}px`,offset:.3},{translate:'0 0'}],{duration:o.lift?420:230,easing:'ease-out'});if(o.big)shakeStage()};
+    T.animate([{translate:'0 0'},{translate:`${(o.big?30:15)*kd*H/200}px ${o.lift?-o.lift*H:0}px`,offset:.3},{translate:'0 0'}],{duration:o.lift?420:230,easing:'ease-out'});hitstop(o.big?64:34);if(o.big)shakeStage()};
   let parts=null,pi=0;
   const split=n=>{parts=evSplit(r.dmg,n);pi=0};
   const hurt=(col,last)=>{if(last){impact(t,r,col,'-'+(parts?parts[parts.length-1]:r.dmg),1)}else{impact(t,r,col,'-'+(parts?parts[Math.min(pi,parts.length-2)]:0),0);pi++}};
   const me=ent(sheet,'1',{shadow:true,z:6});
   hid(A,1);
-  return{g,a,t,r,d,H,SW,SH,A,T,hx,gy,tx,ty,tgy,me,ent,wait,fx,ring,glow,spark,star,dust,slash,bolt,shards,line,boom,bullet,blow,split,hurt,close,X,
+  return{g,a,t,r,d,H,SW,SH,A,T,hx,gy,tx,ty,tgy,me,ent,wait,hitstop,fx,ring,glow,spark,star,dust,slash,bolt,shards,line,boom,bullet,blow,split,hurt,close,X,
     near:m=>X(tx-d*m*H),ctx,
     // vị trí lệch theo hướng đánh: m lần chiều cao người
     at:(x,m)=>x+d*m*H,
@@ -2752,6 +2801,7 @@ NHAN_VAT_MOI.forEach(n=>{
 </script>
 <script src="/lux.js"></script>
 <script src="/macda-manifest.js"></script>
+<script src="/macda-mid.js"></script>
 <script src="/macda-engine.js"></script>
 <script src="/macda.js"></script>
 <script src="/thienthan.js"></script>
