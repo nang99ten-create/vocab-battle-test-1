@@ -143,7 +143,7 @@ function vlCtx(a,t){
     // vệt luôn dính vào LƯNG nhân vật và đi theo nhân vật; khi dừng đòn vẫn để nguyên ở đó, chỉ nhạt dần rất chậm (không cắt / không co lại)
     const upd=()=>{
       let k=1;if(die){const q=Math.min(1,(performance.now()-die.t0)/die.ms);if(q>=1){e.remove();return false}k=1-q*q*q}
-      const ax_=me.x+dd*P0.tdx*kid,Lv=Math.max(4,Math.min(cap,90+Math.hypot(me.x-x0,me.y-y0)*1.35)),fd=Math.min(200,Lv*.6),jx=f.cx*s;
+      const ax_=me.x+dd*(P0.tdx*kid*(o.near??.4)+(left?1:-1)*IH*.16),Lv=Math.max(4,Math.min(cap,90+Math.hypot(me.x-x0,me.y-y0)*1.35)),fd=Math.min(200,Lv*.6),jx=f.cx*s;
       e.style.left=(ax_-jx)+'px';e.style.top=(me.y-f.cy*s)+'px';e.style.transformOrigin=`${jx}px ${f.cy*s}px`;
       e.style.scale=`${dd} 1`;e.style.rotate=o.ang?`${(-(+o.ang)*dd).toFixed(1)}deg`:'';e.style.opacity=(.95*k).toFixed(3);
       const m=left?`linear-gradient(to right,transparent ${jx-Lv}px,#000 ${jx-Lv+fd}px)`:`linear-gradient(to right,#000 ${jx+Lv-fd}px,transparent ${jx+Lv}px)`;
