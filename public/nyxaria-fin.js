@@ -13,26 +13,17 @@
  * ===================================================================== */
 async function nxFin(a,t,r){
   const K=nxKit(a,t),{T,d,IH,HT,kid,footY,X,pt,gT,SW,SH,me,R,tween,P,sfx,later,A}=K,c=F(a);
-  const KX=X+d*NXD.kx*kid+d*HT*.12,kneelDX=KX-pt.x;
+  const KX=X+d*NXD.kx*kid+d*HT*.12,kneelDX=(KX-pt.x)*.38; // kéo kẻ địch tới vừa đủ gần (không che Nyxaria)
   const share=[.07,.09,.12,.14],part=[];let left=r.dmg;
   for(const v of share){const x=Math.max(0,Math.min(left,Math.round(r.dmg*v)));part.push(x);left-=x}part.push(Math.max(0,left));
   let finalDone=false;
   const hitN=(i,big)=>{const fin=i===4;if(fin)finalDone=true;impact(t,r,c.c2,'-'+part[i],fin?1:0);if(big)shakeStage()};
   const LIFT=Math.max(HT*.34,Math.min(HT*.58,gT-HT-30));
   const ex=K.ex,ey=K.ey,an=K.an;
-  R.band=0;R.bl=0;
-  const hand=()=>({x:me.x+d*IH*.3,y:footY-IH*.47});
-  // dải gai: ảnh z4 (vòng tím ở trái, mũi phải) kéo từ tay tới kẻ địch, cập nhật theo từng khung hình
-  const bf=NXF.z4,band=K.add(new Image());band.src=bf.src;band.draggable=false;
-  band.style.cssText='position:absolute;max-width:none;pointer-events:none;z-index:11;opacity:0;mix-blend-mode:screen;filter:drop-shadow(0 0 7px rgba(168,85,247,.8))';
-  const RINGX=70,TIPX=bf.x1-4,BCY=bf.h*.5;
-  K.frame((now,tx,ty)=>{
-    if(R.band<=0||R.bl<=0){band.style.opacity=0;return}
-    const h0=hand(),ex_=pt.x+tx-d*HT*.04,ey_=pt.y+ty-HT*.02,dx=ex_-h0.x,dy=ey_-h0.y,L=Math.max(14,Math.hypot(dx,dy)*R.bl),
-      su=L/(TIPX-RINGX),sv=IH/185*.24,ang=Math.atan2(dy,dx);
-    band.style.opacity=R.band;band.style.width=bf.w*su+'px';band.style.height=bf.h*sv+'px';
-    band.style.left=(h0.x-RINGX*su)+'px';band.style.top=(h0.y-BCY*sv)+'px';
-    band.style.transformOrigin=`${RINGX*su}px ${BCY*sv}px`;band.style.transform=`rotate(${ang}rad)`});
+  // bàn tay Nyxaria khi NGỒI trên ngai (pose w2: lòng bàn tay mở sang phía kẻ địch)
+  const hand=()=>({x:me.x+d*(364-NXD.pose.w2.ax)*kid,y:footY-(NXD.pose.w2.gy-296)*kid});
+  // dải dây leo gai (ảnh vn của tác giả, vòng phép ở tay -> mũi dây tới kẻ địch): giữ nguyên tỉ lệ ảnh, quá dài thì cắt đầu xa
+  const vine=K.vine('vn',{hand,tgt:()=>({x:ex()-d*HT*.04,y:ey()-HT*.02})});
   // =========================================================== MỞ MÀN: dây gai đan chéo + đầu lâu
   const intro=async()=>{
     const ov=K.add(document.createElement('div'));
@@ -65,23 +56,8 @@ async function nxFin(a,t,r){
     await P(2520);
     ov.animate([{opacity:1},{opacity:0}],{duration:380,fill:'forwards'});
     await P(380);ov.remove()};
-  // vết nứt z1 -> z2 -> z3 lan từ chân tới kẻ địch
-  const cracks=(delay=0)=>{
-    const D=Math.abs(pt.x-X)+HT*.15,els=[],u=D/NXF.z3.w;
-    for(const [n,dl,ms] of [['z1',0,150],['z2',110,230],['z3',280,400]]){
-      const f=NXF[n],e=K.fx(n,X,footY+IH*.012,{h:f.h*u,ax:0,ay:f.cy,flip:d,z:7});els.push(e);
-      an(e,[{opacity:1,clipPath:'inset(0 100% 0 0)',transform:'scaleY(.45)'},{opacity:1,clipPath:'inset(0 0 0 0)',transform:'scaleY(1)'}],{duration:ms,delay:delay+dl,easing:'cubic-bezier(.2,.7,.3,1)',fill:'both'});
-      if(n!=='z3')an(e,[{opacity:1},{opacity:0}],{duration:160,delay:delay+dl+ms,fill:'forwards'})}
-    return els};
-  // cầu / lồng gai HAI LỚP (kẻ địch ở tâm, thấy sau song gai) từ ảnh b* / e*
-  const ballU=HT*1.3/(NXF.b1.x1-NXF.b1.x0);
-  const ball=n=>{const f=NXF[n],isE=n[0]==='e',bcx=(f.x0+f.x1)/2,bcy=isE?f.y0+(f.y1-f.y0)*.43:(f.y0+f.y1)/2,
-      u=ballU*(isE?(NXF.b1.x1-NXF.b1.x0)/(f.x1-f.x0)*.8:1);
-    const mkE=z=>K.fx(n,ex(),ey(),{h:f.h*u,ax:bcx,ay:bcy,flip:1,z,glow:3});
-    const back=mkE(9),front=mkE(11),rx=HT*.32,ry=HT*.58;
-    front.style.webkitMaskImage=front.style.maskImage=`radial-gradient(ellipse ${rx}px ${ry}px at ${bcx*u}px ${bcy*u}px,rgba(0,0,0,.12) 58%,#000 100%)`;
-    return {els:[back,front]}};
-  const lay=(L,kf,o)=>Promise.all(L.els.map(e=>an(e,kf,o)));
+  // vết nứt có gai ck1 -> ck2 -> ck3 lan từ chân Nyxaria tới kẻ địch (cụm gai lớn ở chân, nứt cắt cho vừa khoảng cách)
+  const cracks=(delay=0)=>K.cracks(X+d*IH*.04,footY+IH*.012,d,Math.abs(pt.x-X)+HT*.12,{delay});
   let binds=[];
   try{
     shout(a,'Bóng Đêm Nuốt Chửng!',1);
@@ -109,36 +85,37 @@ async function nxFin(a,t,r){
     sfx('charge');
     await me.show('f6',130,1);await P(210);
     await me.show('t1',200,1);me.glow(0,300);await P(160);
-    // ===== 3. DẢI GAI BẮN TỚI, XÍCH QUẤN, KÉO LẠI
-    sfx('cast');
-    await me.show('t2',100,1);
-    me.lean(3,120);R.band=1;tween('bl',1,260,'cubic-bezier(.2,.8,.3,1)');
+    // ===== 3. QUAY LƯNG, NGỒI XUỐNG NGAI (từ đây tới hết đòn Nyxaria NGỒI trên ngai vương)
+    me.glow(0,200);
+    await me.show('t3',140,1);me.lean(-1,300);await P(300);
+    await me.show('t4',140,1);await P(320);
     sfx('whoosh');
-    await P(230);
+    await me.show('t5',160,1);await P(200);
+    sfx('charge');
+    await me.show('t6',70,1);K.flash(220,'rgba(190,120,255,.4)',.3);await P(240);
+    await me.show('t5',110,1);await P(120);
+    // ===== 4. NGỒI TRÊN NGAI: DÂY LEO GAI BẮN TỚI, XÍCH QUẤN, KÉO LẠI QUỲ TRƯỚC NGAI
+    sfx('cast');
+    await me.show('w2',100,1);me.glow(.5,200);
+    vine.shoot(300);
+    sfx('whoosh');
+    await P(240);
     sfx('slash');hitN(1,0);
-    binds.push(K.bind('k7',{cx:.5,cy:.8,h:.5}),K.bind('k10',{cx:.5,cy:.62,h:.62,delay:110}),K.bind('k9',{cx:.5,cy:.5,h:.86,delay:220}),K.bind('k8',{cx:.5,cy:.3,h:.5,delay:330,flip:1}));
+    binds.push(...K.wrap('sp1',{k:1.18,cy:.55}));
+    {const e=K.fx('cw2',ex(),ey(),{h:HT*1.25,ax:NXF.cw2.w/2,ay:NXF.cw2.h/2,flip:1,z:12,glow:0});K.pulse(e,420,1,.8,1.1)}
     tween('x',-d*HT*.04,90,'ease-out');tween('rot',d*5,90);
     await P(130);
-    me.lean(-6,260,'cubic-bezier(.3,.1,.3,1)');sfx('fly');
+    await me.show('w3',70,1);me.smear(70,1.1,.5,2);sfx('fly');
     K.ghost(true);
     tween('x',kneelDX,560,'cubic-bezier(.45,.05,.25,1)');tween('rot',-d*10,300);tween('y',HT*.03,200);
     await P(520);
     K.ghost(false);
-    // tới nơi: quỳ sụp xuống
+    // tới nơi: quỳ sụp xuống trước ngai
     sfx('thud');shakeStage();
     tween('y',0,130,'ease-in');tween('sy',.74,170,'cubic-bezier(.2,.9,.3,1.2)');tween('rot',-d*7,200);
-    tween('band',0,260);
-    me.lean(0,220);
-    await P(260);
-    // ===== 4. QUAY LƯNG, NGỒI XUỐNG NGAI
-    me.glow(0,200);
-    await me.show('t3',140,1);me.lean(-1,300);await P(330);
-    await me.show('t4',140,1);await P(360);
-    sfx('whoosh');
-    await me.show('t5',160,1);await P(240);
-    sfx('charge');
-    await me.show('t6',70,1);K.flash(220,'rgba(190,120,255,.4)',.3);await P(260);
-    await me.show('t5',110,1);await P(150);
+    vine.fade(300);
+    await me.show('w2',90,1);me.glow(0,300);
+    await P(300);
     // ===== 5. NHẤC BỔNG
     sfx('cast');
     await me.show('w1',90,1);await P(240);
@@ -152,48 +129,53 @@ async function nxFin(a,t,r){
     await P(240);
     await me.show('w4',60,1);hitN(2,1);K.flash(260);
     await P(330);
-    // ===== 6. LỒNG GAI: cầu gai bao kẻ địch (kẻ địch ở TÂM), vòng phép + gai trồi, co lại
+    // ===== 6. CẦU GAI: cầu nạp sét bao kẻ địch đang lơ lửng (kẻ địch ở TÂM cầu: lớp sau dưới người, lớp trước khoét mờ ở giữa),
+    //        rồi hạ kẻ địch vào TÂM cầu gai trên ma pháp trận (vòng phép dưới đất, gai trồi quanh), co lại và nổ (ảnh sq / sr độ phân giải cao)
+    const baseY=gT+HT*.02,DIA=Math.min(HT*1.34,(baseY-10)/1.22),G0=K.ballGeom('sr1',DIA),cyb=baseY-G0.dy,CAGE_Y=pt.y-cyb,cxE=ex();
+    let orb=null;
+    const swapTo=(n,ms,cy,dia)=>{const nc=K.orb(n,cxE,cy,dia||DIA);nc.set(1,ms,0);const old=orb;if(old)old.set(0,ms).then(()=>old.remove());orb=nc;return nc};
     me.glow(.5,200);
     await me.show('w5',90,1);
     sfx('charge');
-    const B1=ball('b1');await lay(B1,[{opacity:0,transform:'scale(.35)'},{opacity:1,transform:'scale(1)'}],{duration:340,easing:'cubic-bezier(.2,.8,.3,1)'});
+    orb=K.orb('sq2',cxE,ey(),DIA);orb.anim([{opacity:0,transform:'scale(.35)'},{opacity:1,transform:'scale(1)'}],{duration:340,easing:'cubic-bezier(.2,.8,.3,1)'});await P(340);
     await me.show('w7',70,1);
-    const B3=ball('b3');lay(B3,[{opacity:0},{opacity:1}],{duration:220});await lay(B1,[{opacity:1},{opacity:0}],{duration:220});
+    swapTo('sq4',220,ey());await P(220);
     hitN(3,1);K.flash(240,'rgba(190,120,255,.4)',.35);me.glow(1,160);
     await me.show('w8',60,1);me.smear(70,1.15,.5,2.2);
-    const B6=ball('b6');lay(B6,[{opacity:0},{opacity:1}],{duration:200});lay(B3,[{opacity:1},{opacity:0}],{duration:200});
+    swapTo('sq6',200,ey());
     sfx('whoosh');await P(230);
     sfx('cast');
-    const E1=ball('e1');lay(E1,[{opacity:0},{opacity:1}],{duration:180});await lay(B6,[{opacity:1},{opacity:0}],{duration:180});
+    tween('y',CAGE_Y,360,'cubic-bezier(.3,.1,.2,1)');
+    swapTo('sr1',180,cyb);await P(180);
     await me.show('w6',70,1);await P(60);
-    const E2=ball('e2');lay(E2,[{opacity:0},{opacity:1}],{duration:150});lay(E1,[{opacity:1},{opacity:0}],{duration:150});sfx('fly');shakeStage();await P(150);
-    const E3=ball('e3');lay(E3,[{opacity:0},{opacity:1}],{duration:150});lay(E2,[{opacity:1},{opacity:0}],{duration:150});await P(150);
-    const E4=ball('e4');lay(E4,[{opacity:0},{opacity:1}],{duration:170});lay(E3,[{opacity:1},{opacity:0}],{duration:170});K.flash(200);
+    swapTo('sr2',150,cyb);sfx('fly');shakeStage();await P(150);
+    swapTo('sr3',150,cyb);await P(150);
+    swapTo('sr4',170,cyb);K.flash(200);
     await me.show('w8',60,1);me.smear(60,1.12,.5,2);
     me.glow(1.4,200);sfx('charge');await P(260);
-    // co lại ("chụm" gai vào kẻ địch) rồi nổ
+    // co lại ("chụm" gai vào kẻ địch ở tâm) rồi nổ
     sfx('whoosh');
-    lay(E4,[{transform:'scale(1) rotate(0deg)'},{transform:'scale(.52) rotate('+(d*14)+'deg)'}],{duration:340,easing:'cubic-bezier(.5,0,.9,.4)'});
+    orb.anim([{transform:'scale(1)'},{transform:'scale(.6)'}],{duration:340,easing:'cubic-bezier(.5,0,.9,.4)'});
     tween('spinW',9,340,'ease-in');
     await me.show('w4',60,1);await P(340);
     // ===== 7. NỔ
     sfx('boom');
-    {const f=NXF.e5,u=HT*2.6/(f.x1-f.x0),e=K.fx('e5',ex(),ey(),{h:f.h*u,ax:(f.x0+f.x1)/2,ay:f.y0+(f.y1-f.y0)*.48,flip:1,z:12,blend:'screen'});
-     an(e,[{opacity:0,transform:'scale(.4)'},{opacity:1,transform:'scale(1)',offset:.3},{opacity:.8,transform:'scale(1.15)',offset:.6},{opacity:0,transform:'scale(1.3)'}],{duration:620}).then(()=>e.remove())}
-    lay(E4,[{opacity:1},{opacity:0}],{duration:120});
+    {const nb=K.orb('sr5',cxE,cyb,DIA*1.25,{hole:0});
+     nb.anim([{opacity:0,transform:'scale(.5)'},{opacity:1,transform:'scale(1)',offset:.3},{opacity:.8,transform:'scale(1.12)',offset:.6},{opacity:0,transform:'scale(1.28)'}],{duration:640}).then(()=>nb.remove());
+     orb.set(0,120).then(()=>orb.remove())}
     hitN(4,1);K.flash(480,'rgba(230,180,255,.6)',.55);
     K.unbind(binds,200);binds=[];
     tween('spinW',0,120);tween('spinK',0,160);tween('hover',0,100);
     K.ghost(true);later(360,()=>K.ghost(false));
     tween('y',0,300,'cubic-bezier(.5,0,.9,.6)');tween('rot',0,200);tween('sy',1,200);tween('x',0,360,'cubic-bezier(.3,.1,.2,1)');
     await me.show('w5',100,1);me.glow(0,400);
-    // khói tại chỗ kẻ địch rơi xuống
-    {const f=NXF.e6,u=HT*2.2/(f.x1-f.x0),e=K.fx('e6',KX,gT+HT*.03,{h:f.h*u,ax:(f.x0+f.x1)/2,ay:f.y1,flip:1,z:8,glow:0});
-     an(e,[{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'scale(1)',offset:.25},{opacity:.7,offset:.6},{opacity:0,transform:'scale(1.1)'}],{duration:1100}).then(()=>e.remove())}
+    // khói + nứt đất tại chỗ kẻ địch rơi xuống (ảnh sr6)
+    {const g6=K.ballGeom('sr6',DIA*1.5),sm=K.fx('sr6',cxE,baseY,{h:g6.f.h*g6.u,ax:g6.f.bx,ay:g6.f.gy,flip:1,z:8,glow:0});
+     an(sm,[{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'scale(1)',offset:.25},{opacity:.7,offset:.6},{opacity:0,transform:'scale(1.1)'}],{duration:1100}).then(()=>sm.remove())}
     await P(650);
     K.dim(0,500);
     hid(A,0);
-    for(const k of crk)an(k,[{opacity:+getComputedStyle(k).opacity||0},{opacity:0}],{duration:400});
+    crk.fade(400);
     await P(200);
   }catch(e){
     if(e!==EVAB){console.error('Lỗi kết liễu Nyxaria:',e);if(!finalDone&&K.live())impact(t,r,c.c2,'-'+r.dmg,1)}
