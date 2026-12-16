@@ -60,12 +60,12 @@ function vlFinExt(C){
     const down=f.side==='d',nat=(down?f.h-f.cy:f.cy)*s,cap=Math.min(nat,SH*maxfr);
     let die=null;
     C.tick(()=>{
-      let k=1;if(die){const q=Math.min(1,(performance.now()-die.t0)/die.ms);k=1-q*(2-q);if(q>=1){e.remove();return false}}
-      const px=die?die.x:me.x,py=die?die.y:me.y,jy=py+P0.tdy*kid,Lv=Math.max(4,Math.min(cap,70+Math.abs(py-y0)*1.35)*k),fd=Math.min(200,Lv*.6),jc=f.cy*s;
-      e.style.left=(px-f.cx*s)+'px';e.style.top=(jy-jc)+'px';e.style.opacity=(.95*Math.min(1,k*2.2)).toFixed(3);
+      let k=1;if(die){const q=Math.min(1,(performance.now()-die.t0)/die.ms);if(q>=1){e.remove();return false}k=1-q*q*q}
+      const jy=me.y+P0.tdy*kid,Lv=Math.max(4,Math.min(cap,70+Math.abs(me.y-y0)*1.35)),fd=Math.min(200,Lv*.6),jc=f.cy*s;
+      e.style.left=(me.x-f.cx*s)+'px';e.style.top=(jy-jc)+'px';e.style.opacity=(.95*k).toFixed(3);
       const m=down?`linear-gradient(to bottom,#000 ${jc+Lv-fd}px,transparent ${jc+Lv}px)`:`linear-gradient(to bottom,transparent ${jc-Lv}px,#000 ${jc-Lv+fd}px)`;
       e.style.maskImage=m;e.style.webkitMaskImage=m;return true});
-    return {stop(ms=300){if(!die)die={t0:performance.now(),ms:Math.min(ms,260),x:me.x,y:me.y}}}};
+    return {stop(ms=300){if(!die)die={t0:performance.now(),ms:Math.min(Math.max(ms*2.5,700),1300)}}}};
   // cây giáo cắm lại (ảnh 62): mũi dưới ở (x,y); điện quấn quanh quả cầu (ảnh 64, e1..e6 lặp)
   C.spear=(x,y)=>{
     const f=VLF.sw,s=f.u*kid,sp=new Image();sp.src=f.src;sp.draggable=false;
@@ -122,7 +122,7 @@ async function vlFin(a,t,r){
       C.tick(()=>{if(hit)return false;if((me.x+w*reachD-pt.x)*w>=0){hit=true;sfx('slash');hitN(hitIdx,1);burstAt(pt.x,pt.y-HT*.05,HT*1.2,44);
         rig.tween('y',L[liftK],280,'cubic-bezier(.2,.8,.3,1)');rig.tween('rot',(w>0?1:-1)*6,280)}return true});
       me.move(xe,ye,ms,'cubic-bezier(.35,.1,.2,1)');await P(ms+20);
-      tr.stop(260);await P(90);me.lean(0,100);me.glow(1.1,100)};
+      tr.stop(420);me.lean(0,100);me.glow(1.1,100)};
     const farX=pt.x+d*Math.max(HT*.6,reachD*.5);                 // phía sau kẻ địch (tính từ Voltra)
     const nearX=pt.x-d*(HT*.7+reachD*.8);                        // phía trước kẻ địch
     await thrust(d,farX,footY,1,0);                               // 1) trái -> phải (ngang)
@@ -142,7 +142,7 @@ async function vlFin(a,t,r){
     {let hit=false;C.tick(()=>{if(hit)return false;if(me.y-tipH*.9<=gT-R.y-HT*.15){hit=true;sfx('slash');hitN(4,1);burstAt(pt.x,pt.y,HT*1.3,44);
         rig.tween('y',L[3],320,'cubic-bezier(.2,.8,.3,1)');rig.tween('rot',0,200)}return true});
      me.move(pt.x,apexY,300,'cubic-bezier(.3,.1,.2,1)');await P(320)}
-    vt.stop(260);
+    vt.stop(420);
     // ===== 3. GHÉP HAI VŨ KHÍ + XOAY GIÁO =====
     me.face(d);me.glow(1.2,200);
     await me.show('j1',70,1);me.move(pt.x,apexY-14,900,'ease-in-out');await P(120);

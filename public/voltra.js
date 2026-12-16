@@ -140,16 +140,16 @@ function vlCtx(a,t){
     e.style.opacity=.95;e.style.mixBlendMode='normal';
     const left=f.side==='l',nat=(left?f.cx:f.w-f.cx)*s,cap=Math.min(nat,SWd*maxgr);
     let die=null;
-    // vệt luôn dính vào lưng nhân vật khi đang lao; khi dừng, đầu vệt giữ nguyên chỗ lưng và vệt co nhanh về đó (không bị kéo giãn / bỏ lại)
+    // vệt luôn dính vào LƯNG nhân vật và đi theo nhân vật; khi dừng đòn vẫn để nguyên ở đó, chỉ nhạt dần rất chậm (không cắt / không co lại)
     const upd=()=>{
-      let k=1;if(die){const q=Math.min(1,(performance.now()-die.t0)/die.ms);k=1-q*(2-q);if(q>=1){e.remove();return false}}
-      const px=die?die.x:me.x,py=die?die.y:me.y,ax_=px+dd*P0.tdx*kid,Lv=Math.max(4,Math.min(cap,90+Math.hypot(px-x0,py-y0)*1.35)*k),fd=Math.min(200,Lv*.6),jx=f.cx*s;
-      e.style.left=(ax_-jx)+'px';e.style.top=(py-f.cy*s)+'px';e.style.transformOrigin=`${jx}px ${f.cy*s}px`;
-      e.style.scale=`${dd} 1`;e.style.rotate=o.ang?`${(-(+o.ang)*dd).toFixed(1)}deg`:'';e.style.opacity=(.95*Math.min(1,k*2.2)).toFixed(3);
+      let k=1;if(die){const q=Math.min(1,(performance.now()-die.t0)/die.ms);if(q>=1){e.remove();return false}k=1-q*q*q}
+      const ax_=me.x+dd*P0.tdx*kid,Lv=Math.max(4,Math.min(cap,90+Math.hypot(me.x-x0,me.y-y0)*1.35)),fd=Math.min(200,Lv*.6),jx=f.cx*s;
+      e.style.left=(ax_-jx)+'px';e.style.top=(me.y-f.cy*s)+'px';e.style.transformOrigin=`${jx}px ${f.cy*s}px`;
+      e.style.scale=`${dd} 1`;e.style.rotate=o.ang?`${(-(+o.ang)*dd).toFixed(1)}deg`:'';e.style.opacity=(.95*k).toFixed(3);
       const m=left?`linear-gradient(to right,transparent ${jx-Lv}px,#000 ${jx-Lv+fd}px)`:`linear-gradient(to right,#000 ${jx+Lv-fd}px,transparent ${jx+Lv}px)`;
       e.style.maskImage=m;e.style.webkitMaskImage=m;return true};
     C.tick(upd);
-    return {stop(ms=360){if(!die)die={t0:performance.now(),ms:Math.min(ms,240),x:me.x,y:me.y}}}};
+    return {stop(ms=360){if(!die)die={t0:performance.now(),ms:Math.min(Math.max(ms*2.5,700),1300)}}}};
   // luồng chưởng từ (px,py) tới (qx): phóng nhanh rồi tan
   C.beam=(px,py,qx,ms=300)=>{
     const f=VLF.bm,u=f.len/f.w,s=u*kid,dd=me.dir,L=Math.abs(qx-px)*1.04,e=C.fx('bm',px,py,{h:f.h*s,ax:0,ay:f.cy,flip:dd,z:12,glow:0});
