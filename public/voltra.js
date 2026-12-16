@@ -131,48 +131,66 @@ function vlCtx(a,t){
       done.push(C.an(e,[{opacity:0,transform:'scale(.78)'},{opacity:op,transform:'scale(1)',offset:.35},{opacity:0,transform:'scale(1.12)'}],{duration:ms*2.1,delay:i*ms*.9}).then(()=>e.remove()))});
     if(o.spark!==0){const e=C.fx('o2',x,y,{h:hh*.55,z:12,glow:0});done.push(C.an(e,[{opacity:0,transform:'scale(.4)'},{opacity:1,transform:'scale(1)',offset:.3},{opacity:0,transform:'scale(1.35)'}],{duration:260}).then(()=>e.remove()))}
     return Promise.all(done)};
-  // ---- CHÙM TIA SÉT theo sau Voltra mỗi khi lướt: vẽ canvas, đầu chùm LUÔN dính vào lưng (đi theo nhân vật), hướng chùm = ngược hướng di chuyển thật.
-  //  Nhiều tia nhấp nháy răng cưa + tia rẽ nhánh + quầng sáng; dài ra theo quãng đã lướt, khi dừng đòn thì nhạt dần rất chậm (không cắt, không co).
+  // ---- CHÙM TIA SÉT + AURA theo sau Voltra mỗi khi lướt: vẽ canvas, đầu chùm LUÔN dính lưng (đi theo nhân vật), hướng chùm = ngược hướng di chuyển thật.
+  //  Gồm: quầng aura lớn bao thân + đuôi sáng, 9 tia sét răng cưa nhấp nháy (lõi trắng, viền vàng) + tia rẽ nhánh, hồ quang bò quanh thân, tia lửa văng ra sau.
+  //  Dài ra theo quãng đã lướt; NHÂN VẬT DỪNG LÀ CHÙM THU NGAY về lưng và tắt (~0.25 s) – không để sót lại sau khi di chuyển xong.
   //  o: dir = hướng chùm lúc đầu (vector thế giới, ngược hướng lướt), cap = độ dài tối đa (tỉ lệ bề rộng sân), n = số tia
   C.streak=(o={})=>{
     const SWd=$('#fx').clientWidth,SHd=$('#fx').clientHeight,dpr=Math.min(1.5,window.devicePixelRatio||1),cv=document.createElement('canvas');
     cv.width=Math.round(SWd*dpr);cv.height=Math.round(SHd*dpr);
-    cv.style.cssText=`position:absolute;left:0;top:0;width:${SWd}px;height:${SHd}px;pointer-events:none;z-index:7;filter:drop-shadow(0 0 7px rgba(255,190,40,.95)) drop-shadow(0 0 2px rgba(255,250,200,.9))`;
-    C.add(cv);const cx=cv.getContext('2d'),NB=o.n||7,cap=Math.min(SWd*(o.cap||.5),IH*5.2);
-    let dx=o.dir?o.dir[0]:-me.dir,dy=o.dir?o.dir[1]:0,px=me.x,py=me.y,x0=me.x,y0=me.y,die=null,Lc=IH*.9,lastB=-1,seeds=[];
+    cv.style.cssText=`position:absolute;left:0;top:0;width:${SWd}px;height:${SHd}px;pointer-events:none;z-index:7;filter:drop-shadow(0 0 9px rgba(255,176,30,.95)) drop-shadow(0 0 3px rgba(255,252,220,.95))`;
+    C.add(cv);const cx=cv.getContext('2d'),NB=o.n||9,cap=Math.min(SWd*(o.cap||.55),IH*5.6);
+    let dx=o.dir?o.dir[0]:-me.dir,dy=o.dir?o.dir[1]:0,px=me.x,py=me.y,x0=me.x,y0=me.y,die=null,Lc=IH*.9,lastB=-1,seeds=[],lastMove=performance.now(),prevT=performance.now(),parts=[];
     const nz=(i,b)=>{const v=Math.sin(i*127.1+b*311.7)*43758.5453;return v-Math.floor(v)},bodyY=()=>me.y-IH*.5;
     C.tick(()=>{
-      const now=performance.now();
+      const now=performance.now(),dt=Math.max(1,Math.min(50,now-prevT));prevT=now;
       if(!cv.isConnected)return false;
-      let k=1;if(die){const q=Math.min(1,(now-die.t0)/die.ms);if(q>=1){cv.remove();return false}k=1-q*q*q}
-      const vx=me.x-px,vy=me.y-py,sp=Math.hypot(vx,vy);px=me.x;py=me.y;
-      if(sp>IH*.012){const ux=-vx/sp,uy=-vy/sp;dx=dx*.6+ux*.4;dy=dy*.6+uy*.4;const m=Math.hypot(dx,dy)||1;dx/=m;dy/=m}
-      const tgt=Math.min(cap,IH*.9+Math.hypot(me.x-x0,me.y-y0)*1.25);Lc+=(tgt-Lc)*.25;
-      const hx=me.x+dx*IH*.1,hy=bodyY()+dy*IH*.1,L=Lc,nx=-dy,ny=dx,b=Math.floor(now/55);
+      const vx=me.x-px,vy=me.y-py,sp=Math.hypot(vx,vy)/dt*1000;px=me.x;py=me.y;
+      if(now<HSV.until||sp>IH*1.0)lastMove=now;                       // đang lướt (hoặc đang khựng đòn) -> còn sống
+      if(!die&&now-lastMove>80)die={t0:now,ms:260};                    // đã dừng -> thu chùm và tắt ngay
+      let k=1,sh=1;if(die){const q=Math.min(1,(now-die.t0)/die.ms);if(q>=1){cv.remove();return false}k=1-q*q;sh=1-q*q*q*.92}
+      if(sp>IH*1.0){const ux=-vx/Math.hypot(vx,vy),uy=-vy/Math.hypot(vx,vy);dx=dx*.6+ux*.4;dy=dy*.6+uy*.4;const m=Math.hypot(dx,dy)||1;dx/=m;dy/=m}
+      const tgt=Math.min(cap,IH*.95+Math.hypot(me.x-x0,me.y-y0)*1.3);Lc+=(tgt-Lc)*.3;
+      const hx=me.x+dx*IH*.08,hy=bodyY()+dy*IH*.08,L=Lc*sh,nx=-dy,ny=dx,b=Math.floor(now/50),bcx=me.x,bcy=bodyY();
       if(b!==lastB){lastB=b;seeds=Array.from({length:NB},(_,i)=>nz(i,b))}
-      cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,SWd,SHd);cx.globalCompositeOperation='lighter';
-      // quầng sáng dài sau lưng
-      {const g=cx.createLinearGradient(hx,hy,hx+dx*L,hy+dy*L);g.addColorStop(0,`rgba(255,200,60,${.34*k})`);g.addColorStop(1,'rgba(255,200,60,0)');
-       cx.strokeStyle=g;cx.lineCap='round';cx.lineWidth=IH*.34;cx.beginPath();cx.moveTo(hx,hy);cx.lineTo(hx+dx*L,hy+dy*L);cx.stroke()}
-      cx.globalCompositeOperation='source-over';cx.lineCap='round';cx.lineJoin='round';
+      cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,SWd,SHd);cx.lineCap='round';cx.lineJoin='round';
+      // ---- AURA: quầng lớn bao thân + đuôi sáng dài
+      cx.globalCompositeOperation='lighter';
+      {const R=IH*.78,g=cx.createRadialGradient(bcx,bcy,IH*.08,bcx,bcy,R);g.addColorStop(0,`rgba(255,230,120,${.55*k})`);g.addColorStop(.45,`rgba(255,170,30,${.28*k})`);g.addColorStop(1,'rgba(255,150,20,0)');
+       cx.fillStyle=g;cx.beginPath();cx.arc(bcx,bcy,R,0,7);cx.fill();
+       const g2=cx.createLinearGradient(hx,hy,hx+dx*L,hy+dy*L);g2.addColorStop(0,`rgba(255,196,50,${.42*k})`);g2.addColorStop(.6,`rgba(255,170,30,${.16*k})`);g2.addColorStop(1,'rgba(255,170,30,0)');
+       cx.strokeStyle=g2;cx.lineWidth=IH*.62;cx.beginPath();cx.moveTo(hx,hy);cx.lineTo(hx+dx*L,hy+dy*L);cx.stroke();
+       cx.lineWidth=IH*.26;cx.strokeStyle=g2;cx.stroke()}
+      cx.globalCompositeOperation='source-over';
+      // ---- TIA SÉT chính
       for(let i=0;i<NB;i++){
-        const off=((i/(NB-1))-.5)*IH*.30,spread=((i/(NB-1))-.5)*.42,len=L*(.55+.45*nz(i,3.7)),segs=Math.max(10,Math.round(len/17)),
-          sx=hx+nx*off,sy=hy+ny*off,ca=Math.cos(spread),sa=Math.sin(spread),bx=dx*ca-dy*sa,by=dx*sa+dy*ca,amp=IH*(.085+.07*nz(i,9));
+        const f=i/(NB-1),off=(f-.5)*IH*.42,spread=(f-.5)*.5,len=L*(.5+.5*nz(i,3.7)),segs=Math.max(10,Math.round(len/16)),
+          sx=hx+nx*off,sy=hy+ny*off,ca=Math.cos(spread),sa=Math.sin(spread),bx=dx*ca-dy*sa,by=dx*sa+dy*ca,amp=IH*(.09+.08*nz(i,9));
         const pts=[];
         for(let j=0;j<=segs;j++){const t=j/segs,tt=t*len,env=Math.sin(Math.PI*Math.min(1,t*1.15))**.7*(.35+.65*t),jr=(nz(i*31+j,b+i*7)-.5)*2*amp*env;
           pts.push([sx+bx*tt+(-by)*jr,sy+by*tt+bx*jr])}
-        for(const [pass,wm,col] of [[0,2.2,[255,190,40,.85]],[1,.85,[255,250,214,1]]]){
-          for(let j=0;j<segs;j++){const t=j/segs,a=Math.pow(1-t,.75)*k,w=(IH*.036)*(1-t*.7)*(i%3===0?1.25:1);
+        const big=(i%3===0)?1.35:1;
+        for(const [wm,col] of [[3.0,[255,170,20,.55]],[1.7,[255,205,60,.95]],[.7,[255,255,235,1]]]){
+          for(let j=0;j<segs;j++){const t=j/segs,a=Math.pow(1-t,.7)*k,w=(IH*.04)*(1-t*.68)*big;
             cx.beginPath();cx.moveTo(pts[j][0],pts[j][1]);cx.lineTo(pts[j+1][0],pts[j+1][1]);
             cx.strokeStyle=`rgba(${col[0]},${col[1]},${col[2]},${(a*col[3]).toFixed(3)})`;cx.lineWidth=w*wm;cx.stroke()}}
-        // tia rẽ nhánh nhỏ
-        if(seeds[i]>.45){const j=1+Math.floor(nz(i,b*1.3)*(segs-2)),p=pts[j],ang=(nz(i+3,b)-.5)*1.5,fl=IH*(.14+.16*nz(i+5,b)),
-          fx2=p[0]+(bx*Math.cos(ang)-by*Math.sin(ang))*fl+nx*(seeds[i]>.7?1:-1)*fl*.5,fy2=p[1]+(bx*Math.sin(ang)+by*Math.cos(ang))*fl+ny*(seeds[i]>.7?1:-1)*fl*.5,t=j/segs,a=Math.pow(1-t,.75)*k;
-          cx.beginPath();cx.moveTo(p[0],p[1]);cx.lineTo((p[0]+fx2)/2+(nz(i,b+2)-.5)*fl*.35,(p[1]+fy2)/2+(nz(i,b+4)-.5)*fl*.35);cx.lineTo(fx2,fy2);
-          cx.strokeStyle=`rgba(255,236,150,${(a*.85).toFixed(3)})`;cx.lineWidth=IH*.016;cx.stroke()}
+        if(seeds[i]>.4){const j=1+Math.floor(nz(i,b*1.3)*(segs-2)),p=pts[j],ang=(nz(i+3,b)-.5)*1.6,fl=IH*(.16+.2*nz(i+5,b)),sg=seeds[i]>.7?1:-1,
+          fx2=p[0]+(bx*Math.cos(ang)-by*Math.sin(ang))*fl+nx*sg*fl*.55,fy2=p[1]+(bx*Math.sin(ang)+by*Math.cos(ang))*fl+ny*sg*fl*.55,t=j/segs,a=Math.pow(1-t,.7)*k;
+          cx.beginPath();cx.moveTo(p[0],p[1]);cx.lineTo((p[0]+fx2)/2+(nz(i,b+2)-.5)*fl*.4,(p[1]+fy2)/2+(nz(i,b+4)-.5)*fl*.4);cx.lineTo(fx2,fy2);
+          cx.strokeStyle=`rgba(255,226,120,${(a*.9).toFixed(3)})`;cx.lineWidth=IH*.022;cx.stroke();cx.strokeStyle=`rgba(255,255,240,${(a*.9).toFixed(3)})`;cx.lineWidth=IH*.008;cx.stroke()}
       }
+      // ---- HỒ QUANG bò quanh thân (aura điện)
+      for(let i=0;i<6;i++){const a0=nz(i,b+11)*Math.PI*2,rx=IH*.24,ry=IH*.5,x1=bcx+Math.cos(a0)*rx,y1=bcy+Math.sin(a0)*ry,a1=a0+(nz(i,b+13)-.5)*1.4,x2=bcx+Math.cos(a1)*rx*1.25,y2=bcy+Math.sin(a1)*ry*1.2,
+          xm=(x1+x2)/2+(nz(i,b+17)-.5)*IH*.2,ym=(y1+y2)/2+(nz(i,b+19)-.5)*IH*.2;
+        cx.beginPath();cx.moveTo(x1,y1);cx.lineTo(xm,ym);cx.lineTo(x2,y2);
+        cx.strokeStyle=`rgba(255,200,50,${(.8*k).toFixed(3)})`;cx.lineWidth=IH*.026;cx.stroke();cx.strokeStyle=`rgba(255,255,235,${(.95*k).toFixed(3)})`;cx.lineWidth=IH*.009;cx.stroke()}
+      // ---- TIA LỬA văng ra sau
+      if(!die&&sp>IH*1.0){for(let q=0;q<3;q++)parts.push({x:hx+nx*(Math.random()-.5)*IH*.4,y:hy+ny*(Math.random()-.5)*IH*.4,vx:dx*IH*(1.2+Math.random()*2.2)+nx*IH*(Math.random()-.5)*1.4,vy:dy*IH*(1.2+Math.random()*2.2)+ny*IH*(Math.random()-.5)*1.4,life:0,max:260+Math.random()*260})}
+      for(let q=parts.length-1;q>=0;q--){const p=parts[q];p.life+=dt;if(p.life>p.max){parts.splice(q,1);continue}
+        p.x+=p.vx*dt/1000;p.y+=p.vy*dt/1000;const a=(1-p.life/p.max)*k,l=IH*.05;
+        cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(p.x-p.vx*.035,p.y-p.vy*.035);cx.strokeStyle=`rgba(255,235,150,${a.toFixed(3)})`;cx.lineWidth=IH*.012;cx.stroke()}
       return true});
-    return {stop(ms=360){if(!die)die={t0:performance.now(),ms:Math.min(Math.max(ms*2.2,600),1100)}}}};
+    return {stop(ms=260){if(!die)die={t0:performance.now(),ms:Math.min(ms,320)}}}};
   // tương thích tên cũ: C.trail(sprite,trail,sdir,maxgr,o) -> chùm tia sét ngược hướng lướt (sdir = hướng lướt ±1; o.ang = góc nghiêng, độ)
   C.trail=(sprite,trail,sdir,maxgr=.5,o={})=>{const ang=(+o.ang||0)*Math.PI/180;
     return C.streak({dir:[-sdir*Math.cos(ang),sdir*Math.sin(ang)],cap:maxgr})};
