@@ -84,6 +84,14 @@ python3 tools/audit_mids.py --fix
 - Nhịp sát thương: 5 nhịp (7/9/12/14% rồi phần còn lại + KO), nhịp cuối hit-stop dài qua `impact(...,1)`.
 - Không dịch chuyển tức thời: kéo kẻ địch có ảnh tàn tím (`K.ghost`); đổi tư thế dùng hoà chồng dài / smear; khung giữa RIFE cho các cặp sạch.
 
+### Nyxaria – Làm nét lại dây leo / vết nứt / cầu gai (bộ ảnh vẽ tay mới)
+- Nguyên nhân "mờ nhòe": KHÔNG phải ảnh nguồn thấp – hiệu ứng cũ bị vẽ quá nhỏ, quá nhạt (dải z4 bị kéo méo thành vệt tím mảnh, nứt đất mỏng, gai tối trên nền dim, crop k7–k18 phóng to). Thử Real-ESRGAN: bệt màu, ít hơn Lanczos → không dùng.
+- Build: `python3 tools/build_nyxaria_fx2.py --src <thư mục chứa a2..a10>` (9 ảnh tác giả gửi: nứt đất, cổng + dây leo, cuộn xích, cầu gai xích, cầu sét, vòng phép/cột gai/nổ/khói) → `sprites/nyxaria/fx/{ck1-3,vp,vq,vn,vk,cw1,cw2,sp1-4,sq1-6,sr1-6}.webp` + gộp `nxdata.js` (file sinh, KHÔNG sửa tay; nếu build lỗi giữa chừng file bị cắt → `git checkout -- public/nxdata.js` rồi chạy lại).
+- Tách nền `hyb()`: thân gai/dây leo ĐẶC (ngưỡng bão hoà .46), chỉ quầng/sét bão hoà mới cộng sáng → không bị mờ ma.
+- Kit mới trong `nyxaria-kit.js`: `K.vine` (cổng ở tay → dây leo tới mục tiêu, tỉ lệ đều, cắt từ đầu xa), `K.cracks` (3 khung nứt mọc ra từ chân), `K.orb` (cầu hai lớp, kẻ địch ở tâm), `K.ballGeom`, `K.wrap` (cuộn xích quanh kẻ địch).
+- Kết liễu: Nyxaria NGỒI trên ngai suốt từ lúc hạ xuống ngai (t3–t6) đến hết; kéo dây leo bằng tư thế ngồi w2/w3; cầu gai: `sq2→sq4→sq6` quanh kẻ địch rồi hạ vào TÂM cầu trên ma pháp trận `sr1→sr4` (`K.ballGeom` tính tâm cầu = tâm kẻ địch), co lại, nổ `sr5`, khói `sr6` neo ở mặt đất. Liên kích dùng cùng bộ.
+- Asset cũ (k7–k36, z1–z5…) còn trong `nxdata.js` nhưng đã không còn được gọi.
+
 ### Voltra (nhân vật thứ 12) – Đòn thường 2 dạng + Liên Kích "Thiên Lôi Liên Hoàn"
 - Engine: `public/voltra.js` (`vlPlay`, gọi từ `hit()` qua `c.vl`; `vlHit1`/`vlHit2` đánh thường luân phiên, `vlCombo` khi `r.ult`). Dùng bản sao của `nxActor` (`vlActor`, thêm `face()` để quay mặt) và ngữ cảnh `vlCtx` (fx, ring, trail, beam, ball, wpOn/wpOff). Kết liễu: `public/voltra-fin.js` (`vlFin`, xem mục bên dưới).
 - Build ảnh: `python3 tools/build_voltra.py --src <thư mục ảnh 37..52> [--only idle,poses,dash,fx]` → `sprites/voltra/*.webp` (+`fx/`), `public/vldata.js` (file sinh ra, KHÔNG sửa tay). `server.js` `MAX_CHARS = 12`.
