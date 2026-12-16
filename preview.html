@@ -10,6 +10,7 @@ addEventListener('error',e=>err(e.message+' @'+e.lineno+':'+e.colno+' '+(e.error
 const ce=console.error;console.error=(...a)=>{err(a.map(String).join(' '));ce(...a)};
 window.__t0=0;setInterval(()=>{let d=document.getElementById('vt9');if(!d&&document.body){d=document.createElement('div');d.id='vt9';d.style.cssText='position:fixed;right:0;bottom:0;z-index:99999;background:#000a;color:#0f0;font:11px monospace;pointer-events:none';document.body.appendChild(d)}if(d)d.textContent='t='+Math.round(performance.now()-__t0)+' s='+__s},50);
 })();
+(()=>{const a0=window.atob;window.atob=function(s){try{return a0(s)}catch(e){(window.__badatob=window.__badatob||[]).push(String(s).slice(0,120)+' len'+String(s).length);console.error('BADATOB '+String(s).slice(0,160)+' len'+String(s).length);throw e}}})();
 </script><meta charset="utf-8"><title>Đấu trí từ vựng - Quyết đấu</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
