@@ -18,21 +18,21 @@ const RCS=1.07;
 const RCP={};
 for(const n in RCD.pose)RCP[n]={src:RCU(n),...RCD.pose[n],k:1};
 RCP.idle={...RCP.a1};
-const RC={w:RCP.idle.w,h:RCP.idle.h,ax:RCP.idle.ax,gy:RCP.idle.gy,nho:RCU('nho')};
+const RCH={w:RCP.idle.w,h:RCP.idle.h,ax:RCP.idle.ax,gy:RCP.idle.gy,nho:RCU('nho')};
 const RCF={};
 for(const n in RCD.fx)RCF[n]={src:RCU('fx/'+n),...RCD.fx[n]};
 
 // ---------- đăng ký nhân vật ----------
 (()=>{
-  const so=CHS.length,TW=Math.round(RC.w*RCS);
-  SPR.rc1=SPR.rc2=RCP.idle.src;NHO.rc1=NHO.rc2=RC.nho;
-  HOMEAX.rc1=HOMEAX.rc2=RC.ax/RC.w;CARDBB.rc1=CARDBB.rc2=[0,1];
+  const so=CHS.length,TW=Math.round(RCH.w*RCS);
+  SPR.rc1=SPR.rc2=RCP.idle.src;NHO.rc1=NHO.rc2=RCH.nho;
+  HOMEAX.rc1=HOMEAX.rc2=RCH.ax/RCH.w;CARDBB.rc1=CARDBB.rc2=[0,1];
   const sk=['Đá Vụn!','Địa Chấn!'],ult='ĐỊA CHẤN LIÊN HOÀN!';
   CHS.push({n:'Richter',F:[
     {img:'rc1',rc:1,w:TW,t:'Richter',u:'orb',c1:'#ffe0a8',c2:'#c8842e',sk,ult},
     {img:'rc2',rc:2,w:TW,t:'Richter',u:'orb',c1:'#fff0cc',c2:'#d99a45',sk,ult}]});
   NHOM_NV[so]='richter';
-  NHOM.richter=[...new Set([...Object.values(RCP).map(f=>f.src),...Object.values(RCF).map(f=>f.src),RC.nho])];
+  NHOM.richter=[...new Set([...Object.values(RCP).map(f=>f.src),...Object.values(RCF).map(f=>f.src),RCH.nho])];
   CARDS[so]={src:RCP.b5.src,c1:'#ffe0a8',c2:'#c8842e',zap:'#fff3dc',title:'Địa Chấn Liên Hoàn!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
   $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.rc1}" alt="" draggable="false" style="--w:${Math.round(216*RCD.nho.w/RCD.nho.h)}"></div><b>${c.n}</b><small>Không có dạng tiến hóa</small></div>`);
@@ -87,7 +87,7 @@ function rcActor(o){
 
 // ---------- bối cảnh một đòn ----------
 function rcCtx(a,t){
-  const g=gen,A=$('#c'+a),T=$('#c'+t),d=a?-1:1,IH=ih(A),HT=ih(T),kid=IH/RC.h,footY=gnd(A)-(RC.h-RC.gy)*kid,X=homeX(A,a),pt=pos(T),gT=gnd(T),made=[];
+  const g=gen,A=$('#c'+a),T=$('#c'+t),d=a?-1:1,IH=ih(A),HT=ih(T),kid=IH/RCH.h,footY=gnd(A)-(RCH.h-RCH.gy)*kid,X=homeX(A,a),pt=pos(T),gT=gnd(T),made=[];
   const C={g,A,T,d,IH,HT,kid,footY,X,pt,gT,made};
   C.P=async ms=>{await W(ms);if(g!==gen)throw EVAB};
   C.live=()=>g===gen;
