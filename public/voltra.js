@@ -23,7 +23,7 @@ let VLN=0;                                   // đếm lượt đòn thường (
 
 // ---------- đăng ký nhân vật ----------
 (()=>{
-  const so=CHS.length,TW=Math.round(VL.w*367/VL.h);
+  const so=CHS.length,TW=Math.round(VL.w*348/VL.h);
   SPR.vl1=SPR.vl2=VLP.idle.src;NHO.vl1=NHO.vl2=VL.nho;
   HOMEAX.vl1=HOMEAX.vl2=VL.ax/VL.w;CARDBB.vl1=CARDBB.vl2=[0,1];
   const sk=['Lướt Sét!','Chưởng Sét!'],ult='THIÊN LÔI LIÊN HOÀN!';
