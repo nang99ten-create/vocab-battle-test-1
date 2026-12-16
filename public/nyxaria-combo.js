@@ -9,7 +9,7 @@
  *   E  Hai nhánh      khung 15-18  c12 c21 c19 c22 + k15 k16 k17 k18  chữ X (nhịp 3), xoắn ốc, hai đòn đối xứng (nhịp 4)
  *   F  Kẹp & quăng    khung 19-24  c19..c24 + vn sp3 cw1 cw2       móc kẹp (nhịp 5), giật quăng, vòng gai xoáy co lại, nổ (nhịp 6)
  *   G  Ma pháp & lồng khung 25-30  c25..c30 + sr1..sr4             kẻ địch lơ lửng, ma pháp trận, gai trồi -> CẦU GAI, kẻ địch nằm ở TÂM
- *   H  Siết & nổ      khung 31-36  c27 c29 c28 c30 c27 c25 + sq2..sq6 sr5 sr6  cầu nạp sét sáng dần -> nổ (nhịp 7) -> cầu vỡ, gai trồi, khói (nhịp cuối, KO) -> thu roi
+ *   H  Siết & nổ      khung 31-36  c27 c29 c28 c30 c27 c25 + sq2..sq6 xp  cầu nạp sét sáng dần -> nổ (nhịp 7) -> cầu vỡ, vụ nổ gai tím xp (nhịp cuối, KO) -> thu roi
  *  Sân được hạ sáng để ánh tím nổi; mỗi nhịp chỉ một ảnh hiệu ứng lớn, rõ nét. Chân chỉ bước 1 lần (foot-lock).
  *  Sát thương chia 8 nhịp (nhịp cuối nhận phần còn lại + KO). Hit-stop qua impact(): 38 ms/nhịp, nhịp cuối 70-110 ms.
  * ===================================================================== */
@@ -19,7 +19,8 @@ async function nxCombo(a,t,r){
   const share=[.06,.07,.09,.09,.10,.12,.13],part=[];let left=r.dmg;
   for(const v of share){const x=Math.max(0,Math.min(left,Math.round(r.dmg*v)));part.push(x);left-=x}part.push(Math.max(0,left));
   let finalDone=false;
-  const hitN=(i,big)=>{const fin=i===7;if(fin)finalDone=true;impact(t,r,c.c2,'-'+part[i],fin?1:0);if(big)shakeStage()};
+  let thorn=null;
+  const hitN=(i,big)=>{const fin=i===7;if(fin)finalDone=true;if(thorn)thorn.hit();impact(t,r,c.c2,'-'+part[i],fin?1:0);if(big)shakeStage()};
   const LIFT=Math.max(HT*.3,Math.min(HT*.95,gT-HT-40)),HOVER=Math.min(HT*.22,LIFT*.5);
   const W_=(n,x,y,w,o={})=>K.fx(n,x,y,{h:w*NXF[n].h/NXF[n].w,blend:'screen',anchor:'c',...o});    // đặt theo bề rộng
   const H_=(n,x,y,h,o={})=>K.fx(n,x,y,{h,blend:'screen',anchor:'c',...o});                         // đặt theo chiều cao
@@ -56,7 +57,7 @@ async function nxCombo(a,t,r){
     await me.show('c6',80,1);
     burst(1.25,0,pt.x,gT-HT*.45,420);
     // dây leo quấn kẻ địch: cuộn gai + xích hai lớp (ảnh sp1, gắn vào kẻ địch -> theo mọi chuyển động nhấc / xoay) + nứt đất có gai dưới chân
-    binds.push(...K.wrap('sp1',{k:1.2,cy:.55}));
+    thorn=K.thorn({ms:640,vines:4,turns:1.3,thorns:22});binds.push(...thorn.els);binds.push(...K.wrap('sp1',{k:1.25,op:.5}));
     K.cracks(pt.x,gT+HT*.012,-d,Math.abs(pt.x-X)*.55,{h:HT*.46,delay:40});
     sfx('charge');await P(230);
     me.lean(2,120);
@@ -125,7 +126,7 @@ async function nxCombo(a,t,r){
 
     // ========== G. TREO, MA PHÁP TRẬN, CẦU GAI (khung 25-30) ==========
     // cầu gai xích ở tâm (kẻ địch nằm Ở TÂM cầu: lớp sau dưới người, lớp trước khoét mờ ở giữa); vòng ma pháp dưới đất, gai trồi lên quanh cầu (ảnh sr1-sr4)
-    const baseY=gT+HT*.02,cx0=pt.x,DIA=Math.min(HT*1.34,(baseY-10)/1.22),G0=K.ballGeom('sr1',DIA),cyb=baseY-G0.dy,CAGE_Y=pt.y-cyb;
+    const baseY=gT+HT*.02,cx0=pt.x+K.off.x,DIA=Math.min(HT*1.34,(baseY-10)/1.22),G0=K.ballGeom('sr1',DIA),cyb=baseY-G0.dy,CAGE_Y=pt.y+K.off.y-cyb;
     tween('spinW',0,260);tween('spinK',0,300);tween('rot',0,260);tween('x',0,260);tween('y',CAGE_Y,560,'cubic-bezier(.3,.1,.2,1)');R.hover=1;
     me.lean(0,260);me.glow(.4,260);
     await me.show('c25',80,1);await P(220);
@@ -143,7 +144,7 @@ async function nxCombo(a,t,r){
     await me.show('c30',80,1);await P(210);
 
     // ========== H. SIẾT & NỔ (khung 31-36) ==========
-    // trận / gai tan dần, cầu nạp sét sáng dần (sq2 -> sq6), nhịp 7 ở sq5, nhịp cuối nổ (sr5) + khói / nứt đất (sr6)
+    // trận / gai tan dần, cầu nạp sét sáng dần (sq2 -> sq6), nhịp 7 ở sq5, nhịp cuối nổ gai tím (xp)
     swap('sq2',240);me.lean(-3,200);
     await me.show('c27',80,1);await P(180);
     swap('sq3',240);me.lean(-4,200);
@@ -155,17 +156,14 @@ async function nxCombo(a,t,r){
     tween('rot',d*4,100);
     await me.show('c30',60,1);tween('rot',0,200);await P(170);
     swap('sq6',110);await P(110);
-    // nhịp cuối: cầu nổ tung (sr5: gai trồi + sét toả), khói và nứt đất (sr6)
+    // nhịp cuối: cầu vỡ, VỤ NỔ GAI TÍM (ảnh vẽ tay xp) ngay tại tâm cầu, nơi kẻ địch đang đứng
     me.lean(-5,100);sfx('boom');
-    {const nb=K.orb('sr5',cx0,cyb,DIA*1.25,{hole:0});
-     nb.anim([{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'scale(1)',offset:.28},{opacity:.85,transform:'scale(1.12)',offset:.6},{opacity:0,transform:'scale(1.28)'}],{duration:760,easing:'ease-out'}).then(()=>nb.remove());
-     orb.set(0,120).then(()=>orb.remove());
-     const g6=K.ballGeom('sr6',DIA*1.5),sm=K.fx('sr6',cx0,baseY,{h:g6.f.h*g6.u,ax:g6.f.bx,ay:g6.f.gy,flip:1,z:8,glow:0});
-     K.an(sm,[{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'scale(1)',offset:.3},{opacity:.7,offset:.6},{opacity:0,transform:'scale(1.12)'}],{duration:1100,delay:120}).then(()=>sm.remove())}
+    orb.set(0,160).then(()=>orb.remove());
+    K.boom('xp',cx0,cyb,DIA*1.55,{ms:820});shakeStage();
     hitN(7,1);K.flash(420,'rgba(225,175,255,.7)');
+    await me.show('c27',70,1);await P(430);                   // vụ nổ bùng ra trước, rồi dây gai tan và kẻ địch rơi xuống
     K.unbind(binds,260);binds=[];
-    tween('y',0,480,'cubic-bezier(.5,0,.9,.6)');R.hover=0;
-    await me.show('c27',70,1);await P(300);
+    tween('y',0,480,'cubic-bezier(.5,0,.9,.6)');R.hover=0;await P(260);
     // 36: dây leo thu ngược về tay
     lash(160,120);
     me.glow(1.3,200);sfx('charge');
