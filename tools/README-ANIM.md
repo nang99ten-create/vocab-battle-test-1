@@ -128,3 +128,35 @@ python3 tools/audit_mids.py --fix
   Hiệu ứng KHÔNG có nhân vật: e1 `s1..s6` gai đá trồi lên (neo mặt đất), e2 `g1..g6` tảng đá tụ rồi bay (neo tâm khối đá, g5/g6 bám theo g4 bằng template match), e3 `x1..x6` nổ đá, e4 `k1..k6` cột đá phun trào (neo mặt đất).
 - Tổng: 36 khung nhân vật + 24 khung hiệu ứng. Nhịp 8 cú (sau đoạn mở đầu gồng sức): gai đá ×2 → ném tảng đá + nổ → 4 chưởng mỗi cú bắn đá nhỏ → cột đá hất lên + KO. Sát thương 7/8/16/6/6/6/10% rồi phần còn lại.
 - Xử lý nền: matte nền đen, chỉ lấp lỗ nhỏ/sáng (khe tối giữa tay và mũ giữ trong suốt); vá dấu ✦ Gemini bằng mặt nạ xám (không ăn vào quần tối) và inpaint cho hiệu ứng. Mọi pose neo theo bàn chân sau, cùng hệ số `RCS=1.07`; idle = `a1` + CSS thở.
+
+## Ảnh Gemini vẽ thêm (mỗi khung một ảnh) – Nyxaria & Voltra
+Nguyên tắc: **vẽ riêng thân người và riêng hiệu ứng**. Thân người: roi/giáo trơn, không sét, không phát sáng → chuyển khung không kéo theo hiệu ứng, khung giữa RIFE sạch hơn.
+Hiệu ứng: ảnh nền đen riêng, game chồng lên bằng `mix-blend-mode:screen`.
+
+**Luật khung ảnh (bắt buộc):**
+- Mỗi khung **một ảnh riêng** (không vẽ bảng lưới 3×2: Gemini luôn vẽ kín ô → hình chạm mép/bị cắt, và mỗi khung chỉ ~300 px). Ảnh đơn cho nhân vật cao ~600 px.
+- Viền trống quanh hình ≥ 2–3 %, **không được chạm mép ảnh** (chạm mép = mất nét → vẽ lại). Câu prompt hiệu quả nhất:
+  *"shoes on a ground line at 80% of the image height, 20% empty white band below; at least 15% empty space on every side"*.
+- Hiệu ứng dài / toàn sân: cũng mỗi khung một ảnh.
+- Mọi khung của một chuỗi: *"same character, same size and same position as image 1"*.
+
+Ảnh gốc: `gemini_raw/<nhân vật>/<chuỗi>_<1..6>.png` (nền trắng: thân người; nền đen: hiệu ứng).
+```bash
+# thân người (một tỉ lệ chung cho cả chuỗi: --height = chiều cao khung tham chiếu theo đơn vị game; --punit dùng lại tỉ lệ chuỗi khác;
+# --fit ép chiều cao riêng từng khung khi Gemini vẽ to/nhỏ lệch)
+python3 tools/build_gemini_sheet.py --frames gemini_raw/nyxaria/whip_1.png,...,whip_6.png --kind pose --names g1,...,g6 \
+    --out sprites/nyxaria --height 431 --ref 0 --data public/nxdata.js --var NXD --section pose --qa /tmp/qa.png
+# hiệu ứng (bảng cũ 3x2 nền đen): --anchor cell giữ vị trí như Gemini vẽ
+python3 tools/build_gemini_sheet.py --sheet gemini_raw/voltra/fx_slash.png --kind fx --anchor cell --names sl1,...,sl6 \
+    --out sprites/voltra/fx --unit .9 --data public/vldata.js --var VLD --section fx
+```
+- Tách nền trắng: chỉ xoá nền **trắng tinh, trung tính** nối với mép + khe kín trắng tinh; vải trắng của nhân vật (áo Voltra) hơi ngả màu nên được giữ.
+- Xoá dấu ✦ Gemini (khối xám trung tính nhỏ ở góc dưới phải). Mỗi ảnh có mã phiên bản riêng `v` trong file dữ liệu (`NXU/VLU(n,v)`).
+
+**Đã dùng trong game:**
+- Nyxaria đòn thường: `g1..g6` (thủ thế → lấy đà → vung qua đầu + cầu sét `o1..o3` tụ ở tay `NXH.g3` → quất thẳng → dư chấn chữ S → thu roi), nổ `o4..o6` tại kẻ địch (kèm vết chém cũ). Hàm `nxOrb`.
+- Nyxaria liên kích đoạn A–C: `c1 c2 c3 y1 | y2 y3 y4 | y5 y6 c10` (giơ roi → quật → roi sát đất khi dây leo quấn → kéo căng → giật lên → giơ cao).
+- Voltra đòn thường 1: `l1 v1 v2(lướt) v3(phanh) v4(chém hất + vệt sl1..sl6) v5 r2(lướt lùi) v6 idle`. Hàm `vlSeq`.
+- Voltra liên kích đoạn C: `w1..w6` (thủ thế, đâm phải, thu, đâm trái, gồng, hai giáo cùng đâm) – 6 nhịp sát thương giữ nguyên, mỗi cú trúng có `th1..th6`.
+- Khung giữa RIFE: chỉ nhận cặp đạt điểm (bóng ma/vỡ hình bị loại). Cặp đạt: g1>g2, g2>g3, c3>y1, y6>c10, l1>v1, v5>r2, r2>v6, v6>idle, m3>w1.
+- Còn lại (nên vẽ thêm): vệt chém `sl` và tia đâm `th` đang cắt từ bảng 3×2 cũ (th1 đã làm mờ mép bị cắt) → nên vẽ lại mỗi khung một ảnh; cầu sét `o1..o6` cũng từ bảng 3×2 (không chạm mép).

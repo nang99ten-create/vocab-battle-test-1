@@ -13,14 +13,14 @@
  *  Ảnh nằm ở /sprites/nyxaria/ ; số đo ảnh ở public/nxdata.js (sinh bởi tools/build_nyxaria.py, đừng sửa tay).
  * ===================================================================== */
 const NXV=NXD.v;
-const NXU=n=>`/sprites/nyxaria/${n}.webp?v=${NXV}`;
+const NXU=(n,v)=>`/sprites/nyxaria/${n}.webp?v=${v||NXV}`;   // ảnh vẽ thêm (Gemini) có mã phiên bản riêng: v
 // bảng tư thế: w,h = cỡ ảnh (đơn vị idle); ax = giữa hai bàn chân; gy = mũi giày chạm đất; k = tỉ lệ so với idle
 const NXP={idle:{src:NXU('idle'),...NXD.idle,k:1}};
-for(const n in NXD.pose)NXP[n]={src:NXU(n),...NXD.pose[n],k:1};
+for(const n in NXD.pose)NXP[n]={src:NXU(n,NXD.pose[n].v),...NXD.pose[n],k:1};
 const NX={w:NXD.idle.w,h:NXD.idle.h,ax:NXD.idle.ax,gy:NXD.idle.gy,nho:NXU('nho')};
 // hiệu ứng chém tại kẻ địch: cx,cy = tâm vùng sáng trong ảnh
 const NXF={};
-for(const n in NXD.fx)NXF[n]={src:NXU('fx/'+n),...NXD.fx[n]};
+for(const n in NXD.fx)NXF[n]={src:NXU('fx/'+n,NXD.fx[n].v),...NXD.fx[n]};
 const NXMS=NXD.idle.ms;
 
 // ---------- đăng ký nhân vật ----------
@@ -123,6 +123,28 @@ function nxSlash(cx,cy,hh,d,sc=1){
       {duration:ms,delay:Math.max(0,dl+45),easing:'ease-out',fill:'backwards'}).finished.then(()=>e.remove(),()=>e.remove()))}
   return Promise.all(done)}
 
+
+// ---------- cầu sét tím (ảnh Gemini o1..o6, nền đen đã tách) ----------
+// toạ độ bàn tay cầm roi so với điểm chân (đơn vị ảnh): [dx theo hướng mặt, dy]
+const NXH={g3:[61,-399]};
+// at: {x,y} hoặc hàm trả về {x,y} (bám theo tay); names: các khung chiếu nối tiếp; ms: thời lượng từng khung; hh: cỡ khung lớn nhất (px)
+// hoà chồng hai khung liền kề (không nhảy); fade=1: khung cuối mờ dần rồi tự xoá. Trả về {stop()}.
+function nxOrb(at,names,ms,hh,d,fade){
+  const big=Math.max(...names.map(n=>NXF[n].h)),u=hh/big,els=[],t0=performance.now(),tot=ms.reduce((s,v)=>s+v,0);let alive=true;
+  for(const n of names){const f=NXF[n],e=new Image();e.src=f.src;e.draggable=false;
+    e.style.cssText=`position:absolute;max-width:none;pointer-events:none;z-index:11;width:${f.w*u}px;height:${f.h*u}px;opacity:0;mix-blend-mode:screen;scale:${d} 1;transform-origin:${f.cx*u}px ${f.cy*u}px;filter:drop-shadow(0 0 10px rgba(168,85,247,.85))`;
+    $('#fx').appendChild(e);els.push([e,f])}
+  const step=()=>{if(!alive)return;const now=performance.now();if(now<HSV.until){requestAnimationFrame(step);return}
+    const p=fade?now-t0:Math.min(now-t0,tot-1),q=typeof at==='function'?at():at;let acc=0;
+    els.forEach(([e,f],i)=>{const s=acc,L=ms[i];acc+=L;
+      let o=0;if(p>=s-L*.35&&p<s+L)o=p<s?1-(s-p)/(L*.35):1;
+      if(i<els.length-1&&p>s+L*.65)o*=Math.max(0,1-(p-s-L*.65)/(L*.35));
+      if(fade&&i===els.length-1&&p>s)o*=Math.max(0,1-(p-s)/L);
+      e.style.opacity=o.toFixed(3);e.style.left=(q.x-f.cx*u)+'px';e.style.top=(q.y-f.cy*u)+'px'});
+    if(fade&&p>tot){stop();return}requestAnimationFrame(step)};
+  const stop=()=>{if(!alive)return;alive=false;els.forEach(([e])=>e.animate([{opacity:+e.style.opacity||0},{opacity:0}],{duration:120}).finished.then(()=>e.remove(),()=>e.remove()))};
+  requestAnimationFrame(step);return{stop}}
+
 // ---------- đòn thường: chờ -> lấy đà -> tích lực -> vung -> trúng (vết chém ở kẻ địch) -> dư chấn -> thu hồi ----------
 async function nxHit(a,t,r){
   const g=gen,A=$('#c'+a),Tg=$('#c'+t),d=a?-1:1,c=F(a),
@@ -130,7 +152,7 @@ async function nxHit(a,t,r){
   const P=async ms=>{await W(ms);if(g!==gen)throw EVAB};
   const add=el=>{$('#fx').appendChild(el);made.push(el);return el};
   // tầm roi: p1 vươn qua bàn chân ~255 đơn vị; đứng cách kẻ địch sao cho đầu roi chạm người địch (đủ gần thì không bước)
-  const reach=(NXP.p1.w-NXP.p1.ax)*kid,gapX=HT*.2+reach*.62,
+  const reach=(NXP.g4.w-NXP.g4.ax)*kid,gapX=HT*.2+reach*.62,
     want=pt.x-d*gapX,stopX=(want-X)*d>0?want:X;
   const me=nxActor({x:X,y:footY,kid,d,ground:footY});
   const ring2=(x,y,col)=>{try{ring(x,y,col)}catch(e){}};
@@ -139,52 +161,52 @@ async function nxHit(a,t,r){
     const f=NXF.x2,u=IH*sc/f.h,e=add(new Image());e.src=f.src;e.draggable=false;
     e.style.cssText=`position:absolute;max-width:none;pointer-events:none;z-index:9;width:${f.w*u}px;height:${f.h*u}px;left:${x-f.cx*u}px;top:${y-f.cy*u}px;opacity:0;transform-origin:${f.cx*u}px ${f.cy*u}px;scale:${d} 1;filter:drop-shadow(0 0 10px rgba(168,85,247,.9)) brightness(1.2)`;
     e.animate([{opacity:0,transform:'scale(.7)'},{opacity:op,transform:'scale(1)',offset:.4},{opacity:0,transform:'scale(1.12)'}],{duration:ms,easing:'ease-out',fill:'forwards'}).finished.then(()=>e.remove(),()=>e.remove())};
-  let fe=null;
+  let fe=null,orb=null;
   try{
     shout(a,c.sk[0],1);
     await me.show('idle',1);hid(A,1);
-    // 1) CHỜ – đứng nghiêng, tay trái đưa ra giữ thăng bằng, roi buông chéo (giữ 100 ms)
-    await me.show('p3',80);await P(100);
-    // 2) LẤY ĐÀ – vai phải xoay nhẹ ra sau, khuỷu gập, đầu roi nhấc lên; hông đứng yên (giữ ≥110 ms để chèn khung giữa RIFE p2→p4)
-    me.lean(-3.5,150);me.move(X-d*IH*.012,footY,150);
-    await me.show('p2',70);await P(115);
-    // 3) TÍCH LỰC – cánh tay kéo cao ra sau, người ngả về sau + khuỵu chân trước, gai roi sáng tím dần (chậm nhất, ~200 ms)
+    // (bản mới, ảnh Gemini vẽ riêng thân người g1..g6 + cầu sét o1..o6 tách rời; khung giữa RIFE chèn giữa các tư thế)
+    // 1) CHỜ – thế sẵn sàng, roi buông thấp bên người
+    await me.show('g1',80);await P(110);
+    // 2) LẤY ĐÀ – ngả người ra sau, tay cầm roi kéo lên sau vai, roi cuộn sau lưng
+    me.lean(-3.5,160);me.move(X-d*IH*.012,footY,160);
+    await me.show('g2',80);await P(140);
+    // 3) TÍCH LỰC – tay vung qua đầu, roi vắt dài phía sau; cầu sét tím tụ ở bàn tay (o1 -> o2 -> o3)
     SFX.cast&&SFX.cast();
-    me.lean(-8,190,'cubic-bezier(.2,.6,.3,1)');me.squash(.03);me.move(X-d*IH*.03,footY,200);me.glow(1,200);
-    ring2(X+d*IH*.2,footY-IH*.42,'#c58bff');
-    await me.show('p4',70);await P(205);
-    // 4) BẮT ĐẦU VUNG – xoay hông mạnh về trước, vai/tay kéo theo, tóc bay ngược; người lao lên (bước vào tầm roi) + nhòe
+    me.lean(-6,200,'cubic-bezier(.2,.6,.3,1)');me.squash(.03);me.move(X-d*IH*.03,footY,210);me.glow(1,220);
+    await me.show('g3',80);
+    const hand=()=>({x:me.x+d*NXH.g3[0]*kid,y:footY+NXH.g3[1]*kid});
+    orb=nxOrb(hand,['o1','o2','o3'],[70,80,90],IH*.3,d);
+    await P(215);
+    // 4) VUNG + VA CHẠM – xoay hông lao lên, tay quất thẳng ra trước, roi duỗi ngang; khung nhòe + bóng tàn
     SFX.whoosh&&SFX.whoosh();
-    me.glow(.6,60);me.squash(0);
-    me.lean(6.5,70,'cubic-bezier(.5,0,.9,.3)');me.move(stopX,footY,150,'cubic-bezier(.5,0,.85,.45)');
+    me.glow(.6,60);me.squash(0);orb&&orb.stop();
+    me.lean(5,70,'cubic-bezier(.5,0,.9,.3)');me.move(stopX,footY,150,'cubic-bezier(.5,0,.85,.45)');
     me.ghost(.35,240);
-    await me.show('p3',1);me.smear(90,1.28,.65,3);await P(55);
-    // 5) TĂNG TỐC – tay quét xuống trước mặt, roi duỗi dần; vệt sáng tím dọc đường roi
-    swish(me.x+d*reach*.55,footY-IH*.42,160,.85);
-    await me.show('p1',1);me.smear(75,1.35,.7,3.4);me.ghost(.3,200);await P(45);
-    // 6) VA CHẠM – roi duỗi gần hết, quất từ trên-trái xuống dưới-phải; HIT-STOP 38 ms (impact), vụ nổ tím + sét tại kẻ địch
+    swish(me.x+d*reach*.45,footY-IH*.5,170,.85);
+    await me.show('g4',1);me.smear(80,1.32,.65,3.2);await P(95);
+    // HIT-STOP 38 ms (impact), vết chém + sét tại kẻ địch, rồi cầu sét nổ tung (o4 -> o5 -> o6)
     me.lean(4,40);
     SFX.slash&&SFX.slash();
     impact(t,r,c.c2,'-'+r.dmg,0);
     fe=nxSlash(pt.x,pt.y-HT*.04,HT*1.05,d);
+    nxOrb({x:pt.x,y:pt.y-HT*.05},['o4','o5','o6'],[90,150,260],HT*1.15,d,1);
     ring2(pt.x,pt.y,'#c58bff');
     await P(105);
-    // 7) DƯ CHẤN – tay đã vung qua, roi cong ngược theo quán tính (rung nhẹ), người nghiêng tới trước; bóng tàn kéo theo
-    me.ghost(.4,260);me.lean(7.5,90,'cubic-bezier(.2,.8,.3,1)');
+    // 5) DƯ CHẤN – roi bật ngược thành đường chữ S trước mặt, người vẫn nghiêng tới trước
+    me.ghost(.4,260);me.lean(6,110,'cubic-bezier(.2,.8,.3,1)');
     me.move(me.x+d*IH*.035,footY,120,'cubic-bezier(.2,.8,.3,1)');
-    me.cur&&me.cur.animate([{translate:'0 0'},{translate:`${-d*kid*5}px ${kid*1}px`},{translate:`${d*kid*3}px 0`},{translate:`${-d*kid*2}px 0`},{translate:'0 0'}],{duration:150,easing:'ease-out'});
-    await P(135);
-    // 8) THU HỒI – roi cuộn lại bên người (p4), kéo cổ tay về hông, buông tay (p5), ngẩng cằm; lùi về chỗ cũ, trở lại idle
-    me.lean(-2,120);me.glow(0,260);
-    await me.show('p4',70);await P(105);
+    await me.show('g5',80);await P(150);
+    // 6) THU HỒI – roi rơi xuống đất, đứng thẳng lại, lùi về chỗ cũ, trở lại idle
+    me.lean(0,260);me.glow(0,260);
     SFX.whoosh&&SFX.whoosh();
-    me.lean(0,260);me.move(X,footY,300,'cubic-bezier(.25,.1,.15,1)');
-    await me.show('p5',80);await P(160);
+    me.move(X,footY,320,'cubic-bezier(.25,.1,.15,1)');
+    await me.show('g6',90);await P(200);
     await me.show('idle',160);
     await P(150);
     hid(A,0);
     await Promise.race([fe,P(500)]);
   }catch(e){if(e!==EVAB)throw e}
-  finally{hid(A,0);me.end(240);made.forEach(e=>e.isConnected&&e.remove())}
+  finally{orb&&orb.stop();hid(A,0);me.end(240);made.forEach(e=>e.isConnected&&e.remove())}
 }
 function nxPlay(a,t,r,kind){return kind==='fin'&&typeof nxFin==='function'?nxFin(a,t,r):kind==='combo'&&typeof nxCombo==='function'?nxCombo(a,t,r):nxHit(a,t,r)}
