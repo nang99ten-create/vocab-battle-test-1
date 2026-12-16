@@ -9,7 +9,7 @@
  *   E  Hai nhánh      khung 15-18  c12 c21 c19 c22 + k15 k16 k17 k18  chữ X (nhịp 3), xoắn ốc, hai đòn đối xứng (nhịp 4)
  *   F  Kẹp & quăng    khung 19-24  c19..c24 + vn sp3 cw1 cw2       móc kẹp (nhịp 5), giật quăng, vòng gai xoáy co lại, nổ (nhịp 6)
  *   G  Ma pháp & lồng khung 25-30  c25..c30 + sr1..sr4             kẻ địch lơ lửng, ma pháp trận, gai trồi -> CẦU GAI, kẻ địch nằm ở TÂM
- *   H  Siết & nổ      khung 31-36  c27 c29 c28 c30 c27 c25 + sq2..sq6 xp  cầu nạp sét sáng dần -> nổ (nhịp 7) -> cầu vỡ, vụ nổ gai tím xp (nhịp cuối, KO) -> thu roi
+ *   H  Siết & nổ      khung 31-36  c27 c29 c28 c30 c27 c25 + sq2..sq6 xp  cầu nạp sét sáng dần -> nổ (nhịp 7) -> cầu vỡ, vụ nổ gai tím xp (nhịp cuối, KO) -> về thế đứng
  *  Sân được hạ sáng để ánh tím nổi; mỗi nhịp chỉ một ảnh hiệu ứng lớn, rõ nét. Chân chỉ bước 1 lần (foot-lock).
  *  Sát thương chia 8 nhịp (nhịp cuối nhận phần còn lại + KO). Hit-stop qua impact(): 38 ms/nhịp, nhịp cuối 70-110 ms.
  * ===================================================================== */
@@ -164,10 +164,7 @@ async function nxCombo(a,t,r){
     await me.show('c27',70,1);await P(430);                   // vụ nổ bùng ra trước, rồi dây gai tan và kẻ địch rơi xuống
     K.unbind(binds,260);binds=[];
     tween('y',0,480,'cubic-bezier(.5,0,.9,.6)');R.hover=0;await P(260);
-    // 36: dây leo thu ngược về tay
-    lash(160,120);
-    me.glow(1.3,200);sfx('charge');
-    await me.show('c25',80,1);await P(380);
+    // (đã bỏ khung 36: dây leo thu ngược về tay) -> vào thu hồi luôn
     // thu hồi
     me.glow(0,300);me.lean(0,260);me.squash(0);sfx('whoosh');
     K.dim(0,420);me.move(X,footY,330,'cubic-bezier(.25,.1,.15,1)');
