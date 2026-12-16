@@ -502,7 +502,7 @@ async function ttFin(a,t,r){
 
   // ----- bố cục: mọi thứ phải nằm gọn trong khung SAU KHI đòn cuối phóng máy quay 1.3 lần (impact: scale(1.3) translateX(∓50)) -----
   const Z=1.3,SHIFT=65,OX=SW/2,uOf=x=>d>0?x:SW-x,xOf=u=>d>0?u:SW-u,uE=uOf(E.x);       // u = khoảng cách tính từ phía người đánh
-  const KC=.78,sTR=IH*KC/TTSEQ.tr.ref,GROW=1.06,halfW=.78*IH*KC*GROW;   // cô nhỏ lại một chút để đứng lùi xa vụ nổ mà cánh vẫn nằm gọn trong sân                                  // sải cánh ≈ 1.56 lần cao người
+  const KC=1,sTR=IH*KC/TTSEQ.tr.ref,GROW=1.06,halfW=.78*IH*KC*GROW;   // KC=1: người lúc hoá hình cao bằng lúc đứng yên (đầu tới chân ≈ 0.81 khung idle), không bé đi                                  // sải cánh ≈ 1.56 lần cao người
   const uT=Math.max(uOf(X),halfW+OX+(6+SHIFT-OX)/Z);                                       // chỗ hoá hình: lùi sát mép sân nhất có thể (cánh vừa chạm mép sau khi phóng), cách xa vụ nổ
   const XT=xOf(uT);
   // vụ nổ: mép khung video nay mờ dần theo hình bầu dục (không còn vạch cắt) nên cho nổ TO HƠN ~1.6 lần cỡ cũ; phần ngoài cùng có thể ra khỏi mép màn hình
