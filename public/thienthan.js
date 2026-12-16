@@ -321,9 +321,10 @@ async function ttCombo(a,t,r){
     e.style.cssText='position:absolute;inset:0;z-index:13;pointer-events:none;background:radial-gradient(circle at 50% 55%,#fff,#fff6cf 60%,rgba(255,235,160,.6));opacity:0';
     return an(e,[{opacity:0},{opacity:op,offset:.18},{opacity:0}],{duration:ms,easing:'ease-out'}).then(()=>e.remove())};
   // kẻ địch bị hất lên / rơi xuống êm (dùng thuộc tính translate riêng, không đụng animation của impact)
-  let liftH=0,liftAn=null;
-  const liftTo=(h,ms,ease='cubic-bezier(.2,.7,.3,1)')=>{const from=liftH;liftH=h;const prev=liftAn;
-    liftAn=T.animate([{translate:`0 ${-from}px`},{translate:`0 ${-h}px`}],{duration:ms,easing:ease,fill:'forwards'});
+  let liftH=0,liftX=0,liftAn=null;
+  // nhấc kẻ địch lên h px; x = dời ngang (kéo kẻ địch vào đúng tâm vụ nổ)
+  const liftTo=(h,ms,ease='cubic-bezier(.2,.7,.3,1)',x=liftX)=>{const from=liftH,fx0=liftX;liftH=h;liftX=x;const prev=liftAn;
+    liftAn=T.animate([{translate:`${fx0}px ${-from}px`},{translate:`${x}px ${-h}px`}],{duration:ms,easing:ease,fill:'forwards'});
     if(prev)liftAn.ready.then(()=>prev.cancel()).catch(()=>{})};
   const me=ttActor({x:X,y:footY,kid,d,ground:footY});
   const streak=(x0,x1,ms)=>{const L=Math.abs(x1-x0),e=add(document.createElement('i'));
@@ -430,13 +431,18 @@ async function ttCombo(a,t,r){
     await P(260);
 
     // 9) VỤ NỔ LIÊN KÍCH (video "vụ nổ mạnh mẽ lông"): vòng phép mờ dưới chân kẻ địch -> mũi sáng đâm lên -> các cột hội tụ, giáo nở như vương miện -> lốc lông vũ
-    // vòng phép vừa khít sân (không chạm mép); chậm ở lúc vòng hiện, đúng nhịp video khi mũi sáng/vương miện bùng ra
-    const G={x:E.x,y:gT-HT*.03},sCB=Math.min(HT*2/TTSEQ.cb.ref,(SW-8-E.x)/610,(E.x-8)/610);   // nửa bề rộng khung video (640px) phải nằm trong sân: hiệu ứng không bị cắt mép
+    // vụ nổ TO HẾT CỠ mà vẫn trọn trong khung: trải từ sát Selina tới mép sân phía kẻ địch (tính cả lúc K.O. máy quay phóng 1.3 lần, lệch 65px),
+    // kẻ địch được kéo vào đúng tâm. CBW = nửa bề rộng phần hình thấy được (px video). Chậm ở lúc vòng hiện, đúng nhịp video khi mũi sáng/vương miện bùng ra
+    const CBW=610,Zc=r.fatal?1.3:1,Sc=r.fatal?65:0,OXc=SW/2,
+      far=OXc+((d>0?SW-6:6)+d*Sc-OXc)/Zc,near=X+d*IH*.12,
+      sCB=Math.max(HT*.5/TTSEQ.cb.ref,Math.min(HT*3/TTSEQ.cb.ref,Math.abs(far-near)/2/CBW));
+    const G={x:far-d*CBW*sCB,y:gT-HT*.03},pullC=G.x-E.x;
     const CB=ttSeq('cb',G.x,G.y,sCB,{op:1,add});
     const C2=ttClock(g);C2.seq(CB,0,[[0,208],[700,875],[1000,1300],[1500,1800],[1900,2300],[2900,3600]]);
     glow(me.x+d*IH*.2,footY-IH*.55,IH*.16,520,{peak:.8});
     await CB.ready();
-    C2.at(0,()=>{sfx('charge');ring(G.x,G.y,'#fff3b0')});
+    C2.at(0,()=>{sfx('charge');ring(G.x,G.y,'#fff3b0');T.style.zIndex='14';   // kẻ địch nằm TRÊN lớp vụ nổ: đứng giữa vòng phép mà không bị ánh sáng che mất
+      liftTo(HT*.03,520,'cubic-bezier(.3,.7,.3,1)',pullC);if(Math.abs(pullC)>8)streak(E.x,G.x,480)});   // ánh sáng kéo kẻ địch vào giữa vòng phép
     C2.at(450,()=>liftTo(HT*.05,400,'ease-out'));
     C2.at(700,()=>{sfx('fly');ring(G.x,G.y,'#fff3b0')});                                  // mũi sáng đâm lên
     C2.at(1000,()=>{liftTo(HT*.14,300,'ease-out');glow(G.x,G.y-HT*.2,HT*.7,500,{peak:.8})});
@@ -445,6 +451,7 @@ async function ttCombo(a,t,r){
     C2.at(2150,()=>liftTo(0,460,'cubic-bezier(.5,0,.9,.6)'));
     C2.at(2650,()=>{an(CB.el,[{opacity:1},{opacity:0}],{duration:420,easing:'ease-in'}).then(()=>CB.el.remove())});
     await C2.run(3050);
+    if(liftX)liftTo(0,520,'cubic-bezier(.3,.1,.2,1)',0);                                   // kẻ địch trượt về chỗ cũ
     await me.show('idle',160);await P(60);hid(A,0);
   }catch(e){
     if(e!==EVAB){console.error('Lỗi liên kích Thiên Thần:',e);if(!finalDone&&g===gen)impact(t,r,c.c2,'-'+r.dmg,1)}
@@ -488,9 +495,10 @@ async function ttFin(a,t,r){
     e.style.cssText='position:absolute;inset:0;z-index:15;pointer-events:none;background:radial-gradient(circle at 50% 55%,#fff,#fff6cf 60%,rgba(255,235,160,.6));opacity:0';
     return an(e,[{opacity:0},{opacity:op,offset:.18},{opacity:0}],{duration:ms,easing:'ease-out'}).then(()=>e.remove())};
   const ring2=(x,y,col)=>{try{ring(x,y,col)}catch(e){}};
-  let liftH=0,liftAn=null;
-  const liftTo=(h,ms,ease='cubic-bezier(.2,.7,.3,1)')=>{const from=liftH;liftH=h;const prev=liftAn;
-    liftAn=T.animate([{translate:`0 ${-from}px`},{translate:`0 ${-h}px`}],{duration:ms,easing:ease,fill:'forwards'});
+  let liftH=0,liftX=0,liftAn=null;
+  // nhấc kẻ địch lên h px; x = dời ngang (kéo kẻ địch vào đúng tâm vụ nổ)
+  const liftTo=(h,ms,ease='cubic-bezier(.2,.7,.3,1)',x=liftX)=>{const from=liftH,fx0=liftX;liftH=h;liftX=x;const prev=liftAn;
+    liftAn=T.animate([{translate:`${fx0}px ${-from}px`},{translate:`${x}px ${-h}px`}],{duration:ms,easing:ease,fill:'forwards'});
     if(prev)liftAn.ready.then(()=>prev.cancel()).catch(()=>{})};
   const me=ttActor({x:X,y:footY,kid,d,ground:footY});
   const trail=(ms,every=34,op=.3,col)=>{const iv=setInterval(()=>me.ghost(op,300,col),every);setTimeout(()=>clearInterval(iv),ms)};
@@ -500,15 +508,22 @@ async function ttFin(a,t,r){
       `background:linear-gradient(${x1>x0?90:270}deg,rgba(255,244,190,0),rgba(255,244,190,.55) 60%,rgba(255,255,255,.95))`;
     an(e,[{opacity:0,scale:'.05 1'},{opacity:.95,scale:'1 1',offset:.55},{opacity:0,scale:'1 .4'}],{duration:ms}).then(()=>e.remove())};
 
-  // ----- bố cục: mọi thứ phải nằm gọn trong khung SAU KHI đòn cuối phóng máy quay 1.3 lần (impact: scale(1.3) translateX(∓50)) -----
-  const Z=1.3,SHIFT=65,OX=SW/2,uOf=x=>d>0?x:SW-x,xOf=u=>d>0?u:SW-u,uE=uOf(E.x);       // u = khoảng cách tính từ phía người đánh
-  const KC=.78,sTR=IH*KC/TTSEQ.tr.ref,GROW=1.06,halfW=.78*IH*KC*GROW;   // cô nhỏ lại một chút để đứng lùi xa vụ nổ mà cánh vẫn nằm gọn trong sân                                  // sải cánh ≈ 1.56 lần cao người
+  // ----- bố cục: mọi thứ phải nằm gọn trong khung SAU KHI đòn cuối phóng máy quay; đòn này chỉ phóng nhẹ 1.15 lần, giữ giữa (camKO) để vụ nổ to vẫn trọn khung -----
+  const Z=1.15,SHIFT=0,OX=SW/2,uOf=x=>d>0?x:SW-x,xOf=u=>d>0?u:SW-u,uE=uOf(E.x);       // u = khoảng cách tính từ phía người đánh
+  const KC=1,sTR=IH*KC/TTSEQ.tr.ref,GROW=1.06,halfW=.78*IH*KC*GROW;   // KC=1: người lúc hoá hình cao bằng lúc đứng yên (đầu tới chân ≈ 0.81 khung idle), không bé đi                                  // sải cánh ≈ 1.56 lần cao người
   const uT=Math.max(uOf(X),halfW+OX+(6+SHIFT-OX)/Z);                                       // chỗ hoá hình: lùi sát mép sân nhất có thể (cánh vừa chạm mép sau khi phóng), cách xa vụ nổ
   const XT=xOf(uT);
-  // vụ nổ: mép khung video nay mờ dần theo hình bầu dục (không còn vạch cắt) nên cho nổ TO HƠN ~1.6 lần cỡ cũ; phần ngoài cùng có thể ra khỏi mép màn hình
-  const Rmax=OX+(SW-6+SHIFT-OX)/Z-uE,sFB0=Math.max(HT*.5/TTSEQ.fb.ref,Math.min(HT*3/TTSEQ.fb.ref,Rmax/500)),
-    sFB=Math.min(HT*3.6/TTSEQ.fb.ref,Math.max(sFB0*1.6,HT*1.5/TTSEQ.fb.ref)),R=TTSEQ.fb.ref*sFB;
-  const cx=E.x,cy=gT-HT*.02;
+  // vụ nổ: to hết cỡ mà vẫn nằm TRỌN trong khung (từ sát cánh Selina tới mép sân phía kẻ địch, không bị mép cắt);
+  // kẻ địch được kéo vào đúng tâm vòng phép. FBW = nửa bề rộng phần hình thấy được / bán kính vòng phép
+  const FBW=1.02,uN=uT+IH*.12,uF=OX+(SW-6+SHIFT-OX)/Z,
+    R=Math.max(HT*.9,Math.min(HT*3.6,(uF-uN)/2/FBW)),sFB=R/TTSEQ.fb.ref,uB=uF-R*FBW;
+  const cx=xOf(uB),cy=gT-HT*.02,pullX=cx-E.x;
+  // chớp nổ ở cao ≈ .41R trên tâm vòng phép: nhấc kẻ địch để giữa người nằm đúng tâm quả cầu nổ
+  const hTop=Math.max(HT*.1,Math.min(HT*.5,R*.41-HT*.5)),lk=hTop/(HT*.36);
+  // máy quay lúc K.O.: thay cú phóng 1.3 lần (lệch về phía kẻ địch, cắt mất vụ nổ) bằng phóng nhẹ, giữ giữa
+  const camKO=()=>{if(!r.fatal)return;const cm=$('#cam');
+    cm.getAnimations().filter(x=>{try{return JSON.stringify(x.effect.getKeyframes()).includes('scale(1.3)')}catch(e){return 0}}).forEach(x=>x.cancel());
+    cm.animate([{transform:'scale(1)'},{transform:`scale(${Z}) translateX(${-d*SHIFT/Z}px)`}],{duration:900,fill:'forwards'})};
   // lông vũ nhỏ rơi từ trên xuống khắp màn hình
   const rain=(n,ms0=1300,delay=0)=>{for(let i=0;i<n;i++){
     const e=add(document.createElement('i')),sz=(.035+Math.random()*.045)*SH,x0=Math.random()*SW,sway=(Math.random()-.5)*SW*.12,rot=(Math.random()-.5)*600,ms=ms0+Math.random()*1100;
@@ -571,14 +586,15 @@ async function ttFin(a,t,r){
         {duration:330,easing:'cubic-bezier(.5,0,.8,.5)'}).then(()=>o.remove());
       streak(chest.x,cx,330)});
     // -- vụ nổ kết liễu
-    C.at(FB0,()=>{sfx('charge');ring2(cx,cy,'#fff3b0');glow(cx,cy,R*.3,500,{peak:.7,s0:.3,z:13})});
-    C.at(FB0+300,()=>liftTo(HT*.03,500,'ease-out'));
-    C.at(FB0+880,()=>{sfx('hit');hitN(0,1);liftTo(HT*.13,260);zap(cx-R*.45,cy-HT*.1,3,HT*.4,'#fff3b0',3);puff(cx-R*.45,gT-4,3,40)});   // hai thanh kiếm đầu chạm đất
+    C.at(FB0,()=>{sfx('charge');T.style.zIndex='14';ring2(cx,cy,'#fff3b0');   // kẻ địch nằm TRÊN lớp vụ nổ: ở giữa vòng phép mà không bị ánh sáng che mất
+      glow(cx,cy,R*.3,500,{peak:.7,s0:.3,z:13})});
+    C.at(FB0+60,()=>{liftTo(HT*.03,560,'cubic-bezier(.3,.7,.3,1)',pullX);if(Math.abs(pullX)>8)streak(E.x,cx,520)});   // ánh sáng kéo kẻ địch vào giữa vòng phép
+    C.at(FB0+880,()=>{sfx('hit');hitN(0,1);liftTo(HT*.13*lk,260);zap(cx-R*.45,cy-HT*.1,3,HT*.4,'#fff3b0',3);puff(cx-R*.45,gT-4,3,40)});   // hai thanh kiếm đầu chạm đất
     C.at(FB0+1090,()=>{sfx('hit');shakeStage();zap(cx+R*.45,cy-HT*.1,3,HT*.4,'#fff3b0',3);puff(cx+R*.45,gT-4,3,40)});
-    C.at(FB0+1650,()=>{sfx('boom');flashW(300,.35);hitN(1,1);liftTo(HT*.17,300,'ease-out');glow(cx,cy-HT*.5,HT*1.05,620,{peak:.8,z:13})});   // kiếm cắm đủ, cổng sáng mở
-    C.at(FB0+2020,()=>{sfx('charge');hitN(2,1);liftTo(HT*.24,300,'ease-out');burst(cx,cy-HT*.3,'#fff3b0')});                            // tụ sáng
+    C.at(FB0+1650,()=>{sfx('boom');flashW(300,.35);hitN(1,1);liftTo(HT*.17*lk,300,'ease-out');glow(cx,cy-HT*.5,HT*1.05,620,{peak:.8,z:13})});   // kiếm cắm đủ, cổng sáng mở
+    C.at(FB0+2020,()=>{sfx('charge');hitN(2,1);liftTo(HT*.24*lk,300,'ease-out');burst(cx,cy-HT*.3,'#fff3b0')});                            // tụ sáng
     C.at(FB0+2200,()=>{                                                                                                              // CHỚP NỔ
-      sfx('boom');hitN(3,1);liftTo(HT*.36,160,'ease-out');flashW(640,.9);
+      sfx('boom');hitN(3,1);camKO();liftTo(hTop,160,'ease-out');flashW(640,.9);
       glow(cx,cy-HT*.5,HT*1.7,720,{peak:1,z:14});ring2(cx,cy,'#ffffff');puff(cx,gT-4,6,60);ttBits(cx,cy-HT*.5,HT*1.2,34,0)});
     C.at(FB0+2700,()=>liftTo(0,520,'cubic-bezier(.5,0,.9,.6)'));
     C.at(FB0+3000,()=>{an(FB.el,[{opacity:1},{opacity:0}],{duration:360,easing:'ease-in'}).then(()=>FB.el.remove())});
@@ -587,6 +603,7 @@ async function ttFin(a,t,r){
     // ===== 5) ÁNH SÁNG LẮNG, VỀ DẠNG THƯỜNG, LƯỚT VỀ CHỖ CŨ =====
     an(TR.el,[{opacity:1},{opacity:0}],{duration:450,easing:'ease-in'}).then(()=>TR.el.remove());
     me.fade(1,450);me.ghost(.35,420,'#fff3b0');
+    if(liftX)liftTo(0,620,'cubic-bezier(.3,.1,.2,1)',0);                                  // kẻ địch trượt về chỗ cũ
     await P(300);
     if(Math.abs(XT-X)>6){sfx('whoosh');streak(XT,X,480);me.move(X,footY,480,'cubic-bezier(.3,.1,.2,1)');trail(440,38,.24,'#fff3b0');await P(520)}
     await me.show('idle',160);await P(80);hid(A,0);
