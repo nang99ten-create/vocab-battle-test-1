@@ -66,7 +66,7 @@ python3 tools/audit_mids.py --fix
   Liên kích và Kết liễu chưa thiết kế: tạm dùng đòn chung của game.
 
 ### Nyxaria – Liên Kích "Liên Kích Bóng Đêm" (36 khung)
-- Engine: `public/nyxaria-combo.js` (`nxCombo`, gọi từ `nxPlay(...,'combo')`), dùng lại `nxActor` của `nyxaria.js`. Không có engine mới: một "giàn" JS (rig) điều khiển `translate/rotate/scale` của `#cN` kẻ địch mỗi khung hình (tôn trọng `HSV.until` = hit-stop); xích gai quấn, dây roi nối tay–người, vòng gai, mảnh vỡ vẽ canvas cùng ma trận nên dính vào kẻ địch khi nhấc/xoay.
+- Engine: `public/nyxaria-combo.js` (`nxCombo`, gọi từ `nxPlay(...,'combo')`) viết trên bộ dụng cụ dùng chung `public/nyxaria-kit.js` (`nxKit`): giàn JS điều khiển `translate/rotate/scale` riêng của `#cN` kẻ địch (tôn trọng `HSV.until` = hit-stop), hạ sáng sân (`K.dim`), đặt ảnh hiệu ứng (`K.fx`), TRÓI = ảnh xích của tác giả gắn làm con của `#cN` (`K.bind`, tự theo nhấc/xoay), LỒNG hai lớp (`K.cage`: lớp sau dưới kẻ địch, lớp trước khoét mờ ở giữa → kẻ địch ở TÂM lồng). Thiết kế lại 100% từ ảnh của tác giả (k7–k36): KHÔNG vẽ canvas/xích tự chế; mỗi nhịp chỉ một ảnh hiệu ứng lớn, sắc nét.
 - Build ảnh: `python3 tools/build_nyxaria.py --combo <thư mục chứa 3,4,6,7.webp 9,10.png 12,13.webp> --only combo` → `sprites/nyxaria/c*.webp` (24 tư thế), `fx/k*.webp` (23 hiệu ứng), `public/nxdata.js`.
 - Giả định: bảng 5 (khung 13-18) là ảnh nhỏ, kiểu áo choàng cũ → KHÔNG dùng; dựng khung 13-18 từ tư thế bảng 4/6 + hiệu ứng bảng 10. Bảng 8 trùng bảng 7. Khung 31-35 dùng lại tư thế bảng 7 (tay mở/nắm) + lồng gai bảng 13. Ảnh 11.png (khung 36) nhỏ/mờ → dùng tư thế c25 + vệt mảnh vỡ k36. Dấu ✦ Gemini được vá.
 - Lồng gai/tinh thể (k28-k35) tách alpha "đặc" (không cộng sáng) để thanh gai không thành sương.
@@ -74,8 +74,7 @@ python3 tools/audit_mids.py --fix
 - Nhịp: 8 nhịp sát thương (6/7/9/9/10/12/13% rồi phần còn lại + KO), hit-stop 38 ms/nhịp, nhịp cuối 70–110 ms (qua `impact`). Tổng ~7 s.
 
 ### Nyxaria – Kết liễu "Bóng Đêm Nuốt Chửng" (~11 s)
-- Engine: `public/nyxaria-fin.js` (`nxFin`, gọi từ `nxPlay(...,'fin')`; `finisher()` trong index.html có nhánh `c.nx` đứng đầu chuỗi). Dùng lại `nxActor`
-  và dây xích `nxChainDraw` (tách ra dùng chung từ nyxaria-combo.js). Kẻ địch do một "giàn" JS điều khiển `translate/rotate/scale` riêng của `#cN`.
+- Engine: `public/nyxaria-fin.js` (`nxFin`, gọi từ `nxPlay(...,'fin')`; `finisher()` trong index.html có nhánh `c.nx` đứng đầu chuỗi). Dùng `nxActor` và `nxKit` (nyxaria-kit.js, như liên kích): kẻ địch do giàn JS điều khiển `translate/rotate/scale` riêng của `#cN`; xích quấn = ảnh k7–k10 của tác giả gắn vào kẻ địch (không vẽ canvas).
 - Build ảnh: `python3 tools/build_nyxaria_fin.py --src <thư mục ảnh 14..36>` → `sprites/nyxaria/{f1-f6,t1-t6,w1-w8}.webp`, `fx/{z1-z5,b1,b3,b6,e1-e6,v28..v35}.webp`,
   gộp số đo vào `public/nxdata.js` (kể cả `kx` = chỗ kẻ địch quỳ). Ảnh 36 là bảng ngai KHÔNG có tù nhân (thay cho ảnh 20); ảnh 21, 23, 24, 32 không dùng (trùng / ô trống).
 - Chuẩn hoá tỉ lệ: mọi tư thế có ngai quy về cùng cỡ ngai (bảng 36 = 1, bảng 19 × 0.98, bảng 22/27 × 1.43), neo theo vương miện ngai + chân đứng trước ngai
@@ -83,4 +82,4 @@ python3 tools/audit_mids.py --fix
 - Hiệu ứng: gai/xích xám = đặc, quầng/sét tím = cộng sáng (`fx_hybrid`) → không có tấm tím đặc hay viền đen.
 - Cầu gai: hai lớp (sau = dưới kẻ địch, trước = khoét lỗ bằng CSS mask) nên kẻ địch NẰM Ở TÂM cầu, bị trói + nhấc bổng.
 - Nhịp sát thương: 5 nhịp (7/9/12/14% rồi phần còn lại + KO), nhịp cuối hit-stop dài qua `impact(...,1)`.
-- Không dịch chuyển tức thời: kéo kẻ địch có ảnh tàn + bụi; đổi tư thế dùng hoà chồng dài / smear; khung giữa RIFE cho các cặp sạch.
+- Không dịch chuyển tức thời: kéo kẻ địch có ảnh tàn tím (`K.ghost`); đổi tư thế dùng hoà chồng dài / smear; khung giữa RIFE cho các cặp sạch.
