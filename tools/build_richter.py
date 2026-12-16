@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Dựng ảnh nhân vật Richter (hệ Thổ) -> sprites/richter/*.webp + public/rcdata.js.
-Dùng:  python3 tools/build_richter.py --src <thư mục chứa p1..p4.png (tư thế) và e1..e4.png (hiệu ứng)> [--card <ảnh đứng>]
+Dùng:  python3 tools/build_richter.py --src <thư mục chứa p1..p6.png (tư thế) và e1..e4.png (hiệu ứng)> [--card <ảnh đứng>]
 
 Nguồn: mỗi ảnh là bảng 6 khung (3 cột x 2 hàng, nền đen) do Gemini vẽ:
   p1 đập tay xuống đất (a1..a6)   p2 nâng đá + ném (b1..b6)   p3 bắn đá liên hoàn (c1..c6)   p4 dậm chân + đấm đất (d1..d6)
+  p5 mở đầu gồng sức (h1..h6)   p6 kết thúc phủi bụi, chỉnh mũ (f1..f6)
   e1 gai đá trồi (s1..s6)         e2 tảng đá tụ lại (g1..g6)  e3 đá vỡ nổ (x1..x6)           e4 cột đá phun trào (k1..k6)
 Nguyên tắc:
   * Tư thế: nền đen -> alpha (thân đặc, mép dốc mềm), vá dấu ✦, cắt sát.
@@ -227,7 +228,8 @@ def write_meta(meta):
 
 
 POSES = [('p1', ['a1', 'a2', 'a3', 'a4', 'a5', 'a6']), ('p2', ['b1', 'b2', 'b3', 'b4', 'b5', 'b6']),
-         ('p3', ['c1', 'c2', 'c3', 'c4', 'c5', 'c6']), ('p4', ['d1', 'd2', 'd3', 'd4', 'd5', 'd6'])]
+         ('p3', ['c1', 'c2', 'c3', 'c4', 'c5', 'c6']), ('p4', ['d1', 'd2', 'd3', 'd4', 'd5', 'd6']),
+         ('p5', ['h1', 'h2', 'h3', 'h4', 'h5', 'h6']), ('p6', ['f1', 'f2', 'f3', 'f4', 'f5', 'f6'])]
 TRACK = {'g5': 'g4', 'g6': 'g4'}
 FX = [('e1', ['s1', 's2', 's3', 's4', 's5', 's6'], 'ground'), ('e2', ['g1', 'g2', 'g3', 'g4', 'g5', 'g6'], 'center'),
       ('e3', ['x1', 'x2', 'x3', 'x4', 'x5', 'x6'], 'cell'), ('e4', ['k1', 'k2', 'k3', 'k4', 'k5', 'k6'], 'ground')]
