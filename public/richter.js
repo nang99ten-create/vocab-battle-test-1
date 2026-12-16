@@ -9,6 +9,7 @@
  *   A a1..a6  đập tay xuống đất -> vệt nứt chạy tới kẻ địch -> GAI ĐÁ đâm lên dưới chân (2 nhịp)
  *   B b1..b6  nâng hai tay -> TẢNG ĐÁ tụ trên đầu -> ngả người lấy đà -> NÉM -> đá bay -> NỔ (1 nhịp)
  *   C c1..c6  đứng tấn, đẩy chưởng trái phải liên tục -> mỗi chưởng bắn một viên đá -> nổ nhỏ (4 nhịp)
+ *   MỞ ĐẦU h1..h6 kéo mũ, siết nắm đấm, đấm vào lòng bàn tay, úp tay xuống đất
  *   D d1..d6  co gối, giậm chân, giơ hai nắm đấm, ĐẤM ĐẤT -> CỘT ĐÁ khổng lồ trồi lên dưới kẻ địch (nhịp cuối + KO) -> về thế thủ
  *  Richter đứng tại chỗ suốt đòn; chân neo theo (ax,gy) của từng tư thế -> không trượt, không dịch chuyển tức thời.
  * ===================================================================== */
@@ -145,9 +146,15 @@ async function rcCombo(a,t,r){
   try{
     shout(a,c.ult,1);try{bigText('✦ ĐỊA CHẤN LIÊN HOÀN ✦','#ffcf86',1400)}catch(e){}
     await me.show('idle',1);hid(A,1);
+    // ===== MỞ ĐẦU: kéo mũ, siết nắm đấm, đấm vào lòng bàn tay, úp tay xuống đất gọi sức mạnh Thổ =====
+    await me.show('h1',110,1);await P(260);
+    sfx('charge');me.glow(.35,260);await me.show('h2',90,1);await P(200);
+    sfx('punch');me.squash(.04);await me.show('h3',70,1);me.shake(3);await P(160);me.shake(0);await P(80);
+    sfx('rumble');me.glow(.6,300);await me.show('h4',90,1);C.crack(me.x-IH*.35,me.x+IH*.35,footY+2,220,4);await P(220);
+    await me.show('h5',90,1);me.lean(-2,160);await P(120);
+    await me.show('h6',90,1);await P(110);
     // ===== A. ĐẬP TAY XUỐNG ĐẤT -> GAI ĐÁ =====
-    sfx('charge');me.glow(.6,300);
-    await me.show('a2',110,1);me.lean(-3,180);await P(240);
+    await me.show('a2',80,1);me.lean(-3,180);await P(240);
     sfx('whoosh');me.lean(4,90);await me.show('a3',70,1);await P(80);
     me.lean(0,60);me.squash(.06);await me.show('a4',50,1);sfx('thud');shakeStage();
     C.crack(me.x+d*IH*.42,pt.x,footY+2,240,7);await P(170);
@@ -200,6 +207,13 @@ async function rcCombo(a,t,r){
     await me.show('d5',100,1);await P(520);
     me.glow(0,400);
     await me.show('d6',130,1);await P(260);
+    // ===== KẾT: đứng dậy, phủi bụi, chỉnh mũ, khoanh tay ngầu rồi về dáng sẵn sàng =====
+    await me.show('f1',110,1);await P(150);
+    await me.show('f2',110,1);sfx('sand');await P(260);
+    await me.show('f3',110,1);await P(260);
+    await me.show('f4',120,1);await P(520);
+    await me.show('f5',110,1);await P(160);
+    await me.show('f6',120,1);await P(120);
     await me.show('idle',150);await P(150);
     await Promise.all([spikes,boom,pillar,form]);
     hid(A,0);

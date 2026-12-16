@@ -124,7 +124,7 @@ python3 tools/audit_mids.py --fix
 ### Richter (nguyên tố Thổ) – Liên kích "Địa Chấn Liên Hoàn" (~6 s)
 - Chỉ có liên kích riêng (`public/richter.js`, `rcCombo`, gọi từ `hit()` khi `c.rc && r.ult`). Đánh thường và kết liễu dùng chiêu chung của game.
 - Build ảnh: `python3 tools/build_richter.py --src <thư mục p1..p4, e1..e4> [--only poses|fx|card]`. Sinh `sprites/richter/*.webp`, `sprites/richter/fx/*.webp`, `nho.webp` và `public/rcdata.js`.
-- Ảnh gốc (Gemini, mỗi ảnh 6 khung 3x2, 1248x832): p1 `a1..a6` đập tay xuống đất, p2 `b1..b6` nhấc và ném tảng đá, p3 `c1..c6` chưởng liên hoàn, p4 `d1..d6` dậm đất triệu hồi cột đá.
+- Ảnh gốc (Gemini, mỗi ảnh 6 khung 3x2, 1248x832): p5 `h1..h6` mở đầu (kéo mũ, đấm vào lòng bàn tay, úp tay xuống đất), p6 `f1..f6` kết thúc (phủi bụi, chỉnh mũ, khoanh tay, về dáng sẵn sàng); p1 `a1..a6` đập tay xuống đất, p2 `b1..b6` nhấc và ném tảng đá, p3 `c1..c6` chưởng liên hoàn, p4 `d1..d6` dậm đất triệu hồi cột đá.
   Hiệu ứng KHÔNG có nhân vật: e1 `s1..s6` gai đá trồi lên (neo mặt đất), e2 `g1..g6` tảng đá tụ rồi bay (neo tâm khối đá, g5/g6 bám theo g4 bằng template match), e3 `x1..x6` nổ đá, e4 `k1..k6` cột đá phun trào (neo mặt đất).
-- Nhịp 8 cú: gai đá ×2 → ném tảng đá + nổ → 4 chưởng mỗi cú bắn đá nhỏ → cột đá hất lên + KO. Sát thương 7/8/16/6/6/6/10% rồi phần còn lại.
+- Tổng: 36 khung nhân vật + 24 khung hiệu ứng. Nhịp 8 cú (sau đoạn mở đầu gồng sức): gai đá ×2 → ném tảng đá + nổ → 4 chưởng mỗi cú bắn đá nhỏ → cột đá hất lên + KO. Sát thương 7/8/16/6/6/6/10% rồi phần còn lại.
 - Xử lý nền: matte nền đen, chỉ lấp lỗ nhỏ/sáng (khe tối giữa tay và mũ giữ trong suốt); vá dấu ✦ Gemini bằng mặt nạ xám (không ăn vào quần tối) và inpaint cho hiệu ứng. Mọi pose neo theo bàn chân sau, cùng hệ số `RCS=1.07`; idle = `a1` + CSS thở.
