@@ -517,9 +517,9 @@ async function ttFin(a,t,r){
   // kẻ địch được kéo vào đúng tâm vòng phép. FBW = nửa bề rộng phần hình thấy được / bán kính vòng phép
   const FBW=1.02,uN=uT+IH*.12,uF=OX+(SW-6+SHIFT-OX)/Z,
     R=Math.max(HT*.9,Math.min(HT*3.6,(uF-uN)/2/FBW)),sFB=R/TTSEQ.fb.ref,uB=uF-R*FBW;
-  const cx=xOf(uB),cy=gT-HT*.02,pullX=cx-E.x;
-  // chớp nổ ở cao ≈ .41R trên tâm vòng phép: nhấc kẻ địch để giữa người nằm đúng tâm quả cầu nổ
-  const hTop=Math.max(HT*.1,Math.min(HT*.5,R*.41-HT*.5)),lk=hTop/(HT*.36);
+  const cx=xOf(uB),cy=gT+HT*.12,pullX=cx-E.x;   // hạ vòng phép xuống: tâm vòng nằm ngay dưới chân kẻ địch
+  // chỉ nhấc kẻ địch rất ít để chân vẫn chạm vòng phép (người vẫn nằm trong quầng sáng)
+  const hTop=HT*.12,lk=hTop/(HT*.36);
   // máy quay lúc K.O.: thay cú phóng 1.3 lần (lệch về phía kẻ địch, cắt mất vụ nổ) bằng phóng nhẹ, giữ giữa
   const camKO=()=>{if(!r.fatal)return;const cm=$('#cam');
     cm.getAnimations().filter(x=>{try{return JSON.stringify(x.effect.getKeyframes()).includes('scale(1.3)')}catch(e){return 0}}).forEach(x=>x.cancel());
