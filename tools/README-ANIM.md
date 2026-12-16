@@ -33,3 +33,15 @@ python3 tools/build_macda_mids.py --pairs macda_pairs.json  --qa-dir qa/
 ## Hit-stop & hiệu năng (engine SX)
 - Trúng đòn: engine dừng đồng hồ 34 ms (đòn thường) / 64 ms (đòn mạnh) và tạm dừng hoạt ảnh rung của đối thủ.
 - Canvas giới hạn ≤ 2.6 megapixel; chặn `dt` 66 ms thay vì 50 ms để máy yếu không bị giãn thời gian quá.
+
+## Selina: hoá hình / vụ nổ từ video (chuỗi khung RGBA)
+Bốn đoạn của Selina không dùng ảnh rời mà là chuỗi khung cắt từ 4 video tham chiếu (nền đen):
+`tr` hoá hình (kết liễu), `fb` vụ nổ kết liễu, `fs` lông vũ hoá cánh-kiếm (liên kích), `cb` vụ nổ liên kích.
+```bash
+python3 tools/build_selina_fx.py --src-dir <thư mục chứa 4 mp4>      # ghi sprites/thienthan/fx/<chuỗi>/NN.webp + public/ttseq.js
+```
+- Script xoá dấu ✦ của video, mờ 4 mép khung (hiệu ứng không bị cắt vạch), trừ mức đen nền rồi đổi nền đen thành alpha.
+  Bảng `SEQ` trong script quyết định khung nào được giữ (bước nhảy riêng từng đoạn). `public/ttseq.js` là file sinh ra.
+- Game (public/thienthan.js): `ttSeq` vẽ lên canvas, hoà tuyến tính hai khung liền kề; `ttClock` là đồng hồ chung của một đoạn
+  (dừng khi trúng đòn) và gắn sát thương / âm thanh / rung màn hình đúng vào khung đang chiếu. Âm thanh trong video KHÔNG dùng.
+- Bố cục kết liễu tính trước cú phóng máy quay 1.3 lần của đòn cuối để vụ nổ và cánh không tràn khỏi sân.
