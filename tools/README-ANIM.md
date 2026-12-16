@@ -45,3 +45,22 @@ python3 tools/build_selina_fx.py --src-dir <thư mục chứa 4 mp4>      # ghi 
 - Game (public/thienthan.js): `ttSeq` vẽ lên canvas, hoà tuyến tính hai khung liền kề; `ttClock` là đồng hồ chung của một đoạn
   (dừng khi trúng đòn) và gắn sát thương / âm thanh / rung màn hình đúng vào khung đang chiếu. Âm thanh trong video KHÔNG dùng.
 - Bố cục kết liễu tính trước cú phóng máy quay 1.3 lần của đòn cuối để vụ nổ và cánh không tràn khỏi sân.
+
+## Nyxaria: idle động từ video + tư thế + vết chém (đòn thường)
+Nyxaria dùng bộ phát DOM kiểu Selina (`nxActor` trong public/nyxaria.js, nhân bản từ `ttActor`) – không có engine mới.
+```bash
+python3 tools/build_nyxaria.py --video <aura.mp4> --poses <bảng 6 pose> --fx <bảng 6 hiệu ứng> [--only idle,poses,fx] [--qa qa/]
+#  -> sprites/nyxaria/{idle,nho,p1..p6}.webp, sprites/nyxaria/fx/x1..x6.webp, public/nxdata.js (số đo, sinh ra)
+# khung giữa (chỉ cặp đạt điểm + qua mắt người), rồi kiểm lại:
+python3 tools/build_loose_mids.py --pairs pairs_nyx.json --only /sprites/nyxaria/ --qa-dir qa/
+python3 tools/audit_mids.py --fix
+```
+- `idle.webp` là webp ĐỘNG (33 khung, 30 fps, ~1 MB) cắt từ video aura: video là bản ghi màn hình (nền caro xám, thanh điều khiển,
+  watermark) nên script tự tách nền theo độ bão hoà + độ sáng, xoá thanh tiến trình, mờ mép phải (roi bị video cắt ngang) và chọn
+  đúng một chu kỳ chuyển động tự nhiên (khung 27 ~ 93, ~1.1 s) rồi trộn đầu/cuối cho vòng lặp liền mạch.
+- Bảng pose có 6 khung (không phải 24): p3 chờ, p2 lấy đà, p4 tích lực + thu hồi, p1 roi duỗi (va chạm), p5 buông tay.
+  Khung "cánh tay giơ cao sau đầu" và các khung vung giữa chừng không có trong bảng nên được dựng bằng nghiêng người quanh bàn chân,
+  khung nhòe (smear) và vệt sáng; muốn đẹp hơn nên vẽ thêm 2–3 pose.
+- Khung giữa RIFE: chỉ giữ p2>p4 và p4>p5 (điểm ≥ 0.96, sạch). p4>p1, p2>p1, p3>p1, p1>p5 bị loại bằng mắt vì có vệt tối quanh roi.
+- Đòn thường: anticipation ~410 ms, vung ~110 ms, giữ đỉnh ~140 ms (hit-stop 38 ms qua `impact`), dư chấn + thu hồi ~600 ms.
+  Liên kích và Kết liễu chưa thiết kế: tạm dùng đòn chung của game.
