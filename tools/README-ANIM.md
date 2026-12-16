@@ -101,6 +101,8 @@ python3 tools/audit_mids.py --fix
 - Xử lý nền: ảnh nền đen → alpha dốc (xoá khoảng tối, chỉ giữ nét điện rõ), hiệu ứng dùng màu bão hoà; mép chạm viền ô được mờ dần (`edge_fade`); dấu ✦ Gemini được vá; neo theo bàn chân.
 - Giả định: tỉ lệ pose 0.9 / dash 1.1 đơn vị-trên-pixel; điểm tay/cầu (`PTS`) đọc tay từ ảnh; chưa dựng khung giữa RIFE cho Voltra.
 - Nhịp: đánh thường 1 ≈ 1.1 s, đánh thường 2 ≈ 2.3 s, liên kích ≈ 5.7 s với 9 nhịp sát thương (8/5.5/6/6.5/7/8/9.5/8% rồi phần còn lại + KO), hit-stop qua `impact` (nhịp cuối dài).
+- Vệt lướt (vr1/vr2/vr3, vd1/vd2): người và vệt cắt từ CÙNG một ảnh, nối bằng dốc alpha bù nhau (xa..xb). Điểm nối của vệt phải đặt đúng toạ độ gốc xb (người bên phải) / xa (người bên trái) – trước đây r1–r3 lệch một đoạn dốc nên vệt bị tách khỏi lưng; nay `build_dash` luôn dùng cách đặt đúng (`tdx` mới).
+- Kết liễu: cú đâm 2 và 3 Voltra bay lên dần theo kẻ địch bị hất (cú 1 sát đất → cú 2 cao hơn → lượn giữa không trung, không hạ xuống đất → cú 3 cao nhất, bị kẹp trong sân).
 
 ### Voltra – Kết liễu "Thiên Lôi Giáng Thế" (~8 s)
 - Engine: `public/voltra-fin.js` (`vlFin`, gọi từ `vlPlay(...,'fin')`; `finisher()` có nhánh `c.vl`). Mở rộng `vlCtx` bằng `vlFinExt` (dim, fxs, col, burst, wave, bolt, vtrail, spear) và giàn `vlRig` (nhấc / xoay kẻ địch, tôn trọng hit-stop).

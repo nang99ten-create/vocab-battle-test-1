@@ -287,7 +287,7 @@ def build_dash(src, meta, specs=None):
         # vị trí điểm nối so với (fx_) trong toạ độ ảnh gốc: người chạy cắt từ runx0, chân ở runx0 + x0 + fx_
         foot_abs = runx0 + x0 + fx_
         dx = (join_run - foot_abs) * sc
-        if len(rest) > 1 and rest[1]:       # bản sửa: điểm nối đúng theo toạ độ gốc (xb phía người phải, xa phía người trái), chân = fx_ trong ô cắt
+        if True:       # bản sửa (luôn dùng: vệt phải dính đúng điểm nối của người, không hở): điểm nối đúng theo toạ độ gốc (xb phía người phải, xa phía người trái), chân = fx_ trong ô cắt
             dx = ((xb if right else xa) - (runx0 + fx_)) * sc
         meta['pose'][nm]['tdx'] = round(dx, 1)            # + = về phía trước (phải khi người quay phải)
         meta['fx'][f'v{nm}'] = dict(w=round(w * FXS, 1), h=round(h * FXS, 1), cx=round(join_x * FXS, 1), cy=round(ground * FXS, 1),

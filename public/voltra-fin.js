@@ -126,11 +126,12 @@ async function vlFin(a,t,r){
     const farX=pt.x+d*Math.max(HT*.6,reachD*.5);                 // phía sau kẻ địch (tính từ Voltra)
     const nearX=pt.x-d*(HT*.7+reachD*.8);                        // phía trước kẻ địch
     await thrust(d,farX,footY,1,0);                               // 1) trái -> phải (ngang)
-    await thrust(-d,nearX,footY-HT*.66,2,1,130);                  // 2) phải -> trái, chéo từ dưới lên
-    // rơi xuống thấp bên phải trước khi đâm lần 3
+    // Voltra BAY LÊN DẦN theo kẻ địch bị hất: cú 2 cao hơn cú 1, giữa hai cú vẫn lơ lửng trên không (không hạ xuống đất), cú 3 cao hơn nữa
+    const yMin=IH*1.08+26,fy=h=>Math.max(yMin,footY-h);
+    await thrust(-d,nearX,fy(HT*.55+L[1]),2,1,130);              // 2) phải -> trái, chéo từ dưới lên (bay lên theo kẻ địch)
     sfx('whoosh');me.lean(0,60);await me.show('j4',1);me.smear(60,1.2,.5,2.5);
-    me.move(nearX,footY,170,'cubic-bezier(.5,0,.9,.5)');await P(190);
-    await thrust(d,farX,footY-HT*.7,3,2,110);                     // 3) trái -> phải, chéo từ dưới lên
+    me.move(nearX,fy(HT*.3+L[1]*.8),190,'cubic-bezier(.5,0,.9,.5)');await P(210);   // lượn xuống thấp vừa phải, vẫn ở trên không
+    await thrust(d,farX,fy(HT*.85+L[2]),3,2,110);                // 3) trái -> phải, chéo từ dưới lên (cao hơn nữa)
     // lao xuống dưới kẻ địch
     sfx('whoosh');await me.show('j4',1);me.smear(60,1.2,.5,2.5);me.face(d);
     me.move(pt.x,footY,190,'cubic-bezier(.5,0,.9,.5)');await P(200);
