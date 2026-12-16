@@ -290,6 +290,31 @@ def matte_glow(rgb, T=20, hole=500, op=7):
     return np.clip(np.where(filled & (d >= 3), 1.0, ramp), 0, 1).astype(np.float32)
 
 
+def _lapv(rgb, a):
+    g = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY).astype(np.float32)
+    m = a > .9
+    return float(cv2.Laplacian(g, cv2.CV_32F)[m].var()) if m.any() else 1e9
+
+
+def crisp(up, target=2200, sig=1.4, cap=2.2):
+    """làm nét ảnh RGBA đã phóng: các khung nguồn bị mềm (độ nét var-Laplacian < target) được unsharp kênh sáng (YCrCb),
+    chặn quầng (kẹp theo min/max lân cận) và tăng dần cho tới khi đạt target. Khung đã nét thì giữ nguyên."""
+    rgb, a = np.ascontiguousarray(up[..., :3]), up[..., 3].astype(np.float32) / 255
+    if _lapv(rgb, a) >= target: return up
+    ycc = cv2.cvtColor(rgb, cv2.COLOR_RGB2YCrCb).astype(np.float32)
+    Y = ycc[..., 0]
+    lo, hi = cv2.erode(Y, np.ones((5, 5), np.uint8)), cv2.dilate(Y, np.ones((5, 5), np.uint8))
+    bl = cv2.GaussianBlur(Y, (0, 0), sig)
+    amt, out = .4, rgb
+    while amt <= cap:
+        o = ycc.copy(); o[..., 0] = np.clip(np.clip(Y + amt * (Y - bl), lo - 6, hi + 6), 0, 255)
+        out = cv2.cvtColor(o.astype(np.uint8), cv2.COLOR_YCrCb2RGB)
+        if _lapv(out, a) >= target: break
+        amt += .2
+    res = up.copy(); res[..., :3] = out
+    return res
+
+
 def build_combo_poses(src):
     os.makedirs(OUT, exist_ok=True)
     meta, pairs_src = {}, {}
@@ -317,7 +342,8 @@ def build_combo_poses(src):
             up = unprem(np.clip(up, 0, 255))
             rgb = cv2.GaussianBlur(up[..., :3], (0, 0), 1.0)
             up[..., :3] = np.clip(up[..., :3].astype(np.float32) * 1.3 - rgb.astype(np.float32) * .3, 0, 255).astype(np.uint8)
-            Image.fromarray(up, 'RGBA').save(os.path.join(OUT, f'c{k}.webp'), quality=84, alpha_quality=92, method=6)
+            up = crisp(up)
+            Image.fromarray(up, 'RGBA').save(os.path.join(OUT, f'c{k}.webp'), quality=88, alpha_quality=92, method=6)
             m = dict(w=w, h=h, ax=round((fxl - bx0) * PS, 1), gy=round((gyl - by0) * PS, 1))
             if k in CB_GRIP:
                 gx, gy_ = CB_GRIP[k]
@@ -417,7 +443,8 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--video'); ap.add_argument('--poses'); ap.add_argument('--fx')
     ap.add_argument('--combo', help='thư mục chứa các bảng ảnh Liên Kích (3,4,6,7 .webp và 9,10 .png, 12,13 .webp)')
-    ap.add_argument('--only', default='idle,poses,fx,combo'); ap.add_argument('--qa', default='')
+    ap.add_argument('--only', default='idle,poses,fx,combo')
+    ap.add_argument('--sharpen', help='làm nét lại (crisp) các ảnh webp có sẵn trong thư mục này (ví dụ khung giữa RIFE)'); ap.add_argument('--qa', default='')
     a = ap.parse_args()
     only = a.only.split(',')
     meta = {}
@@ -427,4 +454,9 @@ if __name__ == '__main__':
     if 'combo' in only and a.combo:
         meta.setdefault('pose', {}).update(build_combo_poses(a.combo))
         meta.setdefault('fx', {}).update(build_combo_fx(a.combo))
-    write_data(meta)
+    if a.sharpen:
+        for f in sorted(glob.glob(os.path.join(a.sharpen, '*.webp'))):
+            im = np.array(Image.open(f).convert('RGBA')); o = crisp(im, 2000)
+            if o is not im and not np.array_equal(o, im):
+                Image.fromarray(o, 'RGBA').save(f, quality=88, alpha_quality=92, method=6); print('nét lại', os.path.basename(f))
+    if meta: write_data(meta)
