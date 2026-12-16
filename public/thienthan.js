@@ -21,8 +21,9 @@ const TT=(()=>{
   return {
     w:590,h:595,        // mọi khung (idle + tư thế) cùng một khổ ảnh, cùng điểm đặt chân
     ax:446,gy:561,      // điểm đặt chân (px trong ảnh): ax = giữa hai bàn chân, gy = mũi giày chạm đất
-    idle:u('idle'),nho:u('nho'),
-    pose:{idle:u('idle'),p1:u('p1'),p2:u('p2'),p3:u('p3'),p4:u('p4'),p5:u('p5'),p6:u('p6')},
+    // idle.webp: 46 khung, thu về 75% cỡ (442x446) cho nhẹ giải mã; vẫn hiển thị cùng kích thước (giữ tỉ lệ)
+    idle:u('idle')+'i75',nho:u('nho'),
+    pose:{idle:u('idle')+'i75',p1:u('p1'),p2:u('p2'),p3:u('p3'),p4:u('p4'),p5:u('p5'),p6:u('p6')},
     // lông vũ ở chỗ kẻ địch: f1 xoáy lớn -> f2 xoáy thưa -> f3 lông bay tản
     fx:{f1:{src:u('f1'),w:503,h:511},f2:{src:u('f2'),w:364,h:394},f3:{src:u('f3'),w:444,h:425}}};
 })();
@@ -78,7 +79,8 @@ const TWF=[1,2,3,4,5,6,7].map(i=>TTU('tw'+i));
 NHOM.thienthan.push(...TWF);
 
 // ---------- tải trước các chuỗi khung từ video (hoá hình, vụ nổ kết liễu, lông vũ hoá cánh-kiếm, vụ nổ liên kích) ----------
-NHOM.thienthan.push(...Object.keys(TTSEQ).flatMap(k=>Array.from({length:TTSEQ[k].n},(_,i)=>TTU(`fx/${k}/${String(i).padStart(2,'0')}`))));
+// chỉ tải về (chưa giải mã) để không giữ hàng trăm MB ảnh đã giải mã trong bộ nhớ; ttSeq giải mã dần lúc chiếu
+{const prev=SAU_NAP.thienthan;SAU_NAP.thienthan=()=>Promise.all([prev&&prev(),TTBM?ttPrefetch():Promise.all(Object.keys(TTSEQ).flatMap(k=>Array.from({length:TTSEQ[k].n},(_,i)=>anhKho(ttSqUrl(k,i)).p)))])}
 
 // ---------- diễn viên: một nhân vật, đổi tư thế bằng hoà chồng, bay lướt trên mặt đất ----------
 function ttActor(o){
@@ -88,7 +90,7 @@ function ttActor(o){
   const sh=document.createElement('i');
   sh.style.cssText=`position:absolute;left:${-kid*150}px;top:${-kid*20}px;z-index:6;pointer-events:none;width:${kid*300}px;height:${kid*40}px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.4),transparent 70%);transform-origin:50% 50%;opacity:0`;
   $('#fx').appendChild(sh);$('#fx').appendChild(b);
-  let px=x,py=y,lift=0,tw=null,lw=null,cur=null,alive=true,swapT=-1e9,tilt=0,seq=0,shown=0;const born=performance.now();
+  let px=x,py=y,lift=0,tw=null,lw=null,cur=null,alive=true,swapT=-1e9,tilt=0,seq=0,shown=0,lastV="";const born=performance.now();
   const step=()=>{
     if(!alive)return;const now=performance.now();
     if(now<HSV.until){const dtf=now-(step.l||now);step.l=now;if(tw)tw.t0+=dtf;if(lw)lw.t0+=dtf;requestAnimationFrame(step);return}step.l=now;
@@ -96,11 +98,12 @@ function ttActor(o){
     if(lw){const p=Math.min(1,(now-lw.t0)/lw.ms);lift=lw.a+(lw.b-lw.a)*lw.f(p);if(p>=1)lw=null}
     const air=Math.min(1,lift/(kid*40)),bob=Math.sin((now-born)/230)*kid*3*air,
       q=Math.min(1,Math.max(0,1-(now-swapT)/160));
-    b.style.translate=`${px}px ${py-lift-bob}px`;
-    b.style.transform=`scale(${1+q*q*.025},${1-q*q*.02})`;
-    b.style.rotate=`${tilt*d}deg`;
-    const hh=Math.min(1,lift/(kid*120));
-    sh.style.translate=`${px}px ${ground}px`;sh.style.scale=`${1-.35*hh}`;sh.style.opacity=`${.9-.4*hh}`;
+    // chỉ ghi style khi giá trị thật sự đổi (đứng yên thì trình duyệt không phải tính lại bố cục mỗi khung)
+    const hh=Math.min(1,lift/(kid*120)),
+      v=`${px.toFixed(1)}px ${(py-lift-bob).toFixed(1)}px|scale(${(1+q*q*.025).toFixed(4)},${(1-q*q*.02).toFixed(4)})|${tilt*d}deg|${px.toFixed(1)}px ${ground}px|${(1-.35*hh).toFixed(3)}|${(.9-.4*hh).toFixed(3)}`;
+    if(v!==lastV){lastV=v;const z=v.split('|');
+      b.style.translate=z[0];b.style.transform=z[1];b.style.rotate=z[2];
+      sh.style.translate=z[3];sh.style.scale=z[4];sh.style.opacity=z[5]}
     requestAnimationFrame(step)};
   requestAnimationFrame(step);
   const A={
@@ -138,27 +141,53 @@ function ttActor(o){
 // ttClock = đồng hồ chung của một đoạn: dừng khi trúng đòn (HSV), bản đồ [[ms game, ms video],...] cho từng chuỗi,
 // và các sự kiện (sát thương, âm thanh, rung màn hình) gắn đúng vào khung đang chiếu.
 const ttSqUrl=(k,i)=>TTU(`fx/${k}/${String(i).padStart(2,'0')}`);
+// Khung được giải mã thành ImageBitmap ở luồng nền (không chặn luồng chính), chỉ giữ một "cửa sổ" vài khung quanh khung
+// đang chiếu rồi giải phóng ngay -> không khựng vì giải mã, không ngốn hàng trăm MB bộ nhớ.
+const TTBM=typeof createImageBitmap==='function'&&typeof fetch==='function';
+const TTBLOB=new Map();   // url -> Promise<Blob> (tải trước bằng ttPrefetch, chưa giải mã)
+const ttBlob=u=>{let p=TTBLOB.get(u);if(!p){p=fetch(u).then(r=>{if(!r.ok)throw r.status;return r.blob()});p.catch(()=>TTBLOB.delete(u));TTBLOB.set(u,p)}return p};
+const ttPrefetch=()=>Promise.all(Object.keys(TTSEQ).flatMap(k=>Array.from({length:TTSEQ[k].n},(_,i)=>ttBlob(ttSqUrl(k,i)).catch(()=>0))));
 function ttSeq(k,x,y,s,o={}){
-  const Q=TTSEQ[k],im=Array.from({length:Q.n},(_,i)=>{const e=new Image();e.decoding='async';e.src=ttSqUrl(k,i);return e}),
-    cv=document.createElement('canvas');cv.width=Q.w;cv.height=Q.h;
+  const Q=TTSEQ[k],n=Q.n,cv=document.createElement('canvas');cv.width=Q.w;cv.height=Q.h;
   cv.style.cssText=`position:absolute;max-width:none;pointer-events:none;z-index:${o.z||11};left:${x-Q.ax*s}px;top:${y-Q.ay*s}px;width:${Q.vw*s}px;height:${Q.vh*s}px;`+
     `transform-origin:${Q.ax*s}px ${Q.ay*s}px;scale:${o.flip||1} 1;opacity:${o.op??0}`;
   if(o.add)o.add(cv);
-  const cx=cv.getContext('2d'),ok=e=>e.complete&&e.naturalWidth>0;let key='';
-  const S={el:cv,Q,
-    // tải xong cả chuỗi (đã nằm trong bộ nhớ đệm nhờ NHOM); tối đa 3 giây, quá thì vẫn chạy (khung chưa tải bị bỏ qua)
-    ready:()=>Promise.race([Promise.all(im.map(e=>ok(e)?0:new Promise(r=>{e.onload=e.onerror=r}))),new Promise(r=>setTimeout(r,3000))]),
+  const cx=cv.getContext('2d');let key='',drawn=0,freed=0;
+  const AHEAD=8;
+  let get,want,ready,free=()=>{};
+  if(TTBM){
+    const bm=new Array(n).fill(null),pend=new Array(n).fill(null);
+    want=i=>{if(i<0||i>=n||bm[i]||pend[i]||freed)return pend[i]||Promise.resolve();
+      return pend[i]=ttBlob(ttSqUrl(k,i)).then(b=>createImageBitmap(b)).then(b=>{pend[i]=null;if(freed)b.close();else bm[i]=b},()=>{pend[i]=null})};
+    get=i=>bm[i];
+    // bỏ các khung đã chiếu qua (giữ lại 1 khung trước để còn hoà)
+    const drop=lo=>{for(let m=0;m<lo;m++)if(bm[m]){bm[m].close();bm[m]=null}};
+    ready=()=>Promise.race([Promise.all(Array.from({length:Math.min(n,AHEAD)},(_,i)=>want(i))),new Promise(r=>setTimeout(r,3000))]);
+    free=()=>{freed=1;for(let m=0;m<n;m++)if(bm[m]){bm[m].close();bm[m]=null}};
+    get.drop=drop;
+  }else{
+    const im=Array.from({length:n},(_,i)=>{const e=new Image();e.decoding='async';e.src=ttSqUrl(k,i);return e}),ok=e=>e.complete&&e.naturalWidth>0;
+    want=i=>{const e=im[i];if(e&&ok(e)&&e.decode)e.decode().catch(()=>{})};
+    get=i=>ok(im[i])?im[i]:null;
+    ready=()=>Promise.race([Promise.all(im.map(e=>ok(e)?0:new Promise(r=>{e.onload=e.onerror=r}))),new Promise(r=>setTimeout(r,3000))]);
+  }
+  // tự giải phóng khi canvas đã bị gỡ khỏi sân
+  const watch=setInterval(()=>{if(drawn&&!cv.isConnected){clearInterval(watch);free()}},1000);
+  const S={el:cv,Q,ready,free,
     // vẽ tại thời điểm video tv (ms)
     draw(tv){
-      const t=Q.t,n=Q.n;let i=0;
+      const t=Q.t;let i=0;
       if(tv>=t[n-1])i=n-1;else if(tv>t[0]){let lo=0,hi=n-1;while(hi-lo>1){const m=(lo+hi)>>1;t[m]<=tv?lo=m:hi=m}i=lo}
-      const j=Math.min(n-1,i+1),f=j===i?0:Math.min(1,Math.max(0,(tv-t[i])/(t[j]-t[i]))),kk=i+':'+Math.round(f*24);
-      if(kk===key)return;key=kk;
-      for(let m=j;m<=Math.min(n-1,j+3);m++)if(ok(im[m])&&im[m].decode)im[m].decode().catch(()=>{});   // giải mã trước vài khung tới
+      const j=Math.min(n-1,i+1),f=j===i?0:Math.min(1,Math.max(0,(tv-t[i])/(t[j]-t[i])));
+      for(let m=i;m<=Math.min(n-1,i+AHEAD);m++)want(m);   // giải mã trước vài khung tới (luồng nền)
+      if(get.drop)get.drop(i-1);
+      const A=get(i),B=f>0?get(j):null;
+      if(!A&&drawn)return;                                // khung chưa sẵn sàng: giữ hình cũ thay vì nháy trống
+      const kk=i+':'+(B?Math.round(f*24):0)+(A?'':'x');
+      if(kk===key)return;key=kk;drawn=1;
       cx.globalCompositeOperation='source-over';cx.globalAlpha=1;cx.clearRect(0,0,Q.w,Q.h);cx.globalCompositeOperation='lighter';
-      const A=ok(im[i]),B=f>0&&ok(im[j]);
-      if(A){cx.globalAlpha=B?1-f:1;cx.drawImage(im[i],0,0)}
-      if(B){cx.globalAlpha=f;cx.drawImage(im[j],0,0)}}};
+      if(A){cx.globalAlpha=B?1-f:1;cx.drawImage(A,0,0)}
+      if(B){cx.globalAlpha=f;cx.drawImage(B,0,0)}}};
   return S}
 // sao chép ảnh đang hiện trên canvas (để làm vệt mờ bám theo lưỡi chém)
 function ttCopy(cv){const c=document.createElement('canvas');c.width=cv.width;c.height=cv.height;c.style.cssText=cv.style.cssText;c.getContext('2d').drawImage(cv,0,0);return c}
@@ -517,9 +546,9 @@ async function ttFin(a,t,r){
   // kẻ địch được kéo vào đúng tâm vòng phép. FBW = nửa bề rộng phần hình thấy được / bán kính vòng phép
   const FBW=1.02,uN=uT+IH*.12,uF=OX+(SW-6+SHIFT-OX)/Z,
     R=Math.max(HT*.9,Math.min(HT*3.6,(uF-uN)/2/FBW)),sFB=R/TTSEQ.fb.ref,uB=uF-R*FBW;
-  const cx=xOf(uB),cy=gT-HT*.02,pullX=cx-E.x;
-  // chớp nổ ở cao ≈ .41R trên tâm vòng phép: nhấc kẻ địch để giữa người nằm đúng tâm quả cầu nổ
-  const hTop=Math.max(HT*.1,Math.min(HT*.5,R*.41-HT*.5)),lk=hTop/(HT*.36);
+  const cx=xOf(uB),cy=gT+HT*.12,pullX=cx-E.x;   // hạ vòng phép xuống: tâm vòng nằm ngay dưới chân kẻ địch
+  // chỉ nhấc kẻ địch rất ít để chân vẫn chạm vòng phép (người vẫn nằm trong quầng sáng)
+  const hTop=HT*.12,lk=hTop/(HT*.36);
   // máy quay lúc K.O.: thay cú phóng 1.3 lần (lệch về phía kẻ địch, cắt mất vụ nổ) bằng phóng nhẹ, giữ giữa
   const camKO=()=>{if(!r.fatal)return;const cm=$('#cam');
     cm.getAnimations().filter(x=>{try{return JSON.stringify(x.effect.getKeyframes()).includes('scale(1.3)')}catch(e){return 0}}).forEach(x=>x.cancel());
