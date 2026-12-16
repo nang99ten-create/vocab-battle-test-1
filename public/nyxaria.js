@@ -68,7 +68,7 @@ function nxActor(o){
     requestAnimationFrame(step)};
   requestAnimationFrame(step);
   const A={
-    get x(){return px},get y(){return py},get cur(){return cur},
+    get x(){return px},get y(){return py},get cur(){return cur},get tilt(){return tilt},
     async show(name,ms=90,long){
       ms=long?ms:Math.min(ms,90);const f=NXP[name],k=kid*f.k,i=new Image(),n=++seq;i.src=f.src;i.draggable=false;
       // căn chân: điểm (ax,gy) của MỌI tư thế trùng đúng điểm đặt của diễn viên -> không trượt / giật khi đổi khung
@@ -187,4 +187,4 @@ async function nxHit(a,t,r){
   }catch(e){if(e!==EVAB)throw e}
   finally{hid(A,0);me.end(240);made.forEach(e=>e.isConnected&&e.remove())}
 }
-function nxPlay(a,t,r,kind){return nxHit(a,t,r)}
+function nxPlay(a,t,r,kind){return kind==='combo'&&typeof nxCombo==='function'?nxCombo(a,t,r):nxHit(a,t,r)}

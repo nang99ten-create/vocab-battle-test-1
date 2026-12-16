@@ -64,3 +64,11 @@ python3 tools/audit_mids.py --fix
 - Khung giữa RIFE: chỉ giữ p2>p4 và p4>p5 (điểm ≥ 0.96, sạch). p4>p1, p2>p1, p3>p1, p1>p5 bị loại bằng mắt vì có vệt tối quanh roi.
 - Đòn thường: anticipation ~410 ms, vung ~110 ms, giữ đỉnh ~140 ms (hit-stop 38 ms qua `impact`), dư chấn + thu hồi ~600 ms.
   Liên kích và Kết liễu chưa thiết kế: tạm dùng đòn chung của game.
+
+### Nyxaria – Liên Kích "Liên Kích Bóng Đêm" (36 khung)
+- Engine: `public/nyxaria-combo.js` (`nxCombo`, gọi từ `nxPlay(...,'combo')`), dùng lại `nxActor` của `nyxaria.js`. Không có engine mới: một "giàn" JS (rig) điều khiển `translate/rotate/scale` của `#cN` kẻ địch mỗi khung hình (tôn trọng `HSV.until` = hit-stop); xích gai quấn, dây roi nối tay–người, vòng gai, mảnh vỡ vẽ canvas cùng ma trận nên dính vào kẻ địch khi nhấc/xoay.
+- Build ảnh: `python3 tools/build_nyxaria.py --combo <thư mục chứa 3,4,6,7.webp 9,10.png 12,13.webp> --only combo` → `sprites/nyxaria/c*.webp` (24 tư thế), `fx/k*.webp` (23 hiệu ứng), `public/nxdata.js`.
+- Giả định: bảng 5 (khung 13-18) là ảnh nhỏ, kiểu áo choàng cũ → KHÔNG dùng; dựng khung 13-18 từ tư thế bảng 4/6 + hiệu ứng bảng 10. Bảng 8 trùng bảng 7. Khung 31-35 dùng lại tư thế bảng 7 (tay mở/nắm) + lồng gai bảng 13. Ảnh 11.png (khung 36) nhỏ/mờ → dùng tư thế c25 + vệt mảnh vỡ k36. Dấu ✦ Gemini được vá.
+- Lồng gai/tinh thể (k28-k35) tách alpha "đặc" (không cộng sáng) để thanh gai không thành sương.
+- RIFE: chỉ giữ 7 cặp sạch (c1>c2, c2>c3, c28>c29, c29>c30, c30>c27, c27>c29, c28>c30). Các cặp có roi/hiệu ứng dính trong ảnh (c3>c4, c4>c5, c5>c6, c6>c7, c7>c8, c8>c9, c9>c10…) bị vệt đen/bóng ma → đã bỏ.
+- Nhịp: 8 nhịp sát thương (6/7/9/9/10/12/13% rồi phần còn lại + KO), hit-stop 38 ms/nhịp, nhịp cuối 70–110 ms (qua `impact`). Tổng ~7 s.

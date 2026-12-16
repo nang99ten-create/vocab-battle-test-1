@@ -254,6 +254,144 @@ def build_fx(sheet):
     return meta
 
 
+
+# ------------------------------------------------------------------ LIÊN KÍCH: tư thế (nền đen) + hiệu ứng
+# Bảng ảnh "kiểu mới" (váy đen, tóc ngắn hơn một chút): 3 = khung 1-6, 4 = 7-12, 6 = 19-24, 7 = 25-30. Bảng 5 (khung 13-18) là ảnh nhỏ, nét thấp và
+# kiểu cũ (áo choàng tím) nên KHÔNG dùng: khung 13-18 dựng lại từ tư thế bảng 4/6 + hiệu ứng bảng 10.
+# Mỗi ô = hộp bao quanh vùng sáng (đã nở 7px), trong toạ độ bảng gốc 1248 px.
+CB_SHEETS = {
+    '3.webp': (1, [(23, 319, 46, 397), (413, 748, 49, 396), (829, 1167, 55, 396), (0, 390, 471, 811), (442, 826, 477, 811), (842, 1248, 475, 811)]),
+    '4.webp': (7, [(15, 394, 52, 397), (422, 822, 63, 397), (864, 1230, 30, 397), (17, 407, 458, 811), (428, 778, 481, 811), (842, 1245, 477, 811)]),
+    '6.webp': (19, [(25, 409, 46, 397), (425, 830, 50, 396), (874, 1223, 55, 396), (6, 414, 459, 811), (442, 826, 434, 811), (842, 1222, 476, 811)]),
+    '7.webp': (25, [(23, 426, 46, 396), (437, 757, 49, 395), (853, 1176, 55, 396), (19, 343, 472, 810), (425, 751, 478, 810), (836, 1149, 476, 811)]),
+}
+CB_STAR = (1098, 681, 1158, 741)
+# điểm nắm roi (tay cầm) trong hộp ô, đơn vị ảnh gốc: dùng để kéo dây roi từ tay tới kẻ địch ở giai đoạn treo (khung 25-30)
+CB_GRIP = {25: (257, 147), 26: (125, 172), 27: (125, 172), 28: (120, 172), 29: (120, 172), 30: (131, 145)}
+
+
+def matte_glow(rgb, T=20, hole=500, op=7):
+    """nền đen: lõi đặc (tóc/giày đen không thủng), quầng sáng/sét chỉ mờ theo độ sáng."""
+    mx = rgb.max(2).astype(np.float32)
+    core = ndi.binary_closing(mx > T, iterations=2)
+    core = ndi.binary_opening(core, structure=cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (op, op)).astype(bool))
+    lab, n = ndi.label(core)
+    if n:
+        sz = ndi.sum(core, lab, range(1, n + 1)); core = np.isin(lab, [i + 1 for i, s in enumerate(sz) if s > 800])
+    filled = ndi.binary_fill_holes(core)
+    holes = filled & ~core
+    lab, n = ndi.label(holes)
+    if n:
+        sz = ndi.sum(holes, lab, range(1, n + 1))
+        filled &= ~np.isin(lab, [i + 1 for i, s in enumerate(sz) if s > hole])
+    filled = ndi.binary_dilation(filled, iterations=1)
+    d = ndi.distance_transform_edt(filled)
+    ramp = np.clip((mx - 5) / 26.0, 0, 1)
+    return np.clip(np.where(filled & (d >= 3), 1.0, ramp), 0, 1).astype(np.float32)
+
+
+def build_combo_poses(src):
+    os.makedirs(OUT, exist_ok=True)
+    meta, pairs_src = {}, {}
+    for fn, (f0, cells) in CB_SHEETS.items():
+        im = np.pad(np.array(Image.open(os.path.join(src, fn)).convert('RGB')), ((12, 12), (12, 12), (0, 0)))
+        im = remove_gemini_star(im, (CB_STAR[0] + 12, CB_STAR[1] + 12, CB_STAR[2] + 12, CB_STAR[3] + 12))
+        floors = [int(np.median([c[3] for c in cells[:3]])) - 6, int(np.median([c[3] for c in cells[3:]])) - 6]
+        for i, (x0, x1, y0, y1) in enumerate(cells):
+            k = f0 + i
+            fl = floors[i // 3]
+            c = im[y0 - 6 + 12:y1 + 6 + 12, x0 - 6 + 12:x1 + 6 + 12]
+            a = matte_glow(c)
+            # chân: giữa hai mũi giày ở hàng nền (fl); chạm đất = fl
+            gyl = fl - (y0 - 6) + 1
+            band = (a[max(0, gyl - 40):gyl] > 0.5)
+            thick = ndi.binary_opening(band.sum(0) >= 9, iterations=2)
+            lab, n = ndi.label(thick)
+            spans = sorted([(np.where(lab == j)[0].min(), np.where(lab == j)[0].max()) for j in range(1, n + 1)], key=lambda s: s[1] - s[0], reverse=True)[:2]
+            fxl = (min(s[0] for s in spans) + max(s[1] for s in spans)) / 2.0
+            ys, xs = np.where(a > 0.02)
+            bx0, bx1, by0, by1 = max(0, xs.min() - 2), xs.max() + 3, max(0, ys.min() - 2), ys.max() + 3
+            rgba = np.dstack([c, (a * 255).astype(np.uint8)])[by0:by1, bx0:bx1]
+            w, h = int(round(rgba.shape[1] * PS)), int(round(rgba.shape[0] * PS))
+            up = cv2.resize(prem(rgba), (w, h), interpolation=cv2.INTER_LANCZOS4)
+            up = unprem(np.clip(up, 0, 255))
+            rgb = cv2.GaussianBlur(up[..., :3], (0, 0), 1.0)
+            up[..., :3] = np.clip(up[..., :3].astype(np.float32) * 1.3 - rgb.astype(np.float32) * .3, 0, 255).astype(np.uint8)
+            Image.fromarray(up, 'RGBA').save(os.path.join(OUT, f'c{k}.webp'), quality=84, alpha_quality=92, method=6)
+            m = dict(w=w, h=h, ax=round((fxl - bx0) * PS, 1), gy=round((gyl - by0) * PS, 1))
+            if k in CB_GRIP:
+                gx, gy_ = CB_GRIP[k]
+                m['gx'] = round((gx + 6 - bx0) * PS, 1); m['gz'] = round((gy_ + 6 - by0) * PS, 1)
+            meta[f'c{k}'] = m
+            print('pose', k, m, os.path.getsize(os.path.join(OUT, f'c{k}.webp')) // 1024, 'KB')
+    return meta
+
+
+def cb_fx_cells(im):
+    mx = im.max(2)
+    m = cv2.dilate((mx > 14).astype(np.uint8), np.ones((15, 15), np.uint8))
+    m[CB_STAR[1]:CB_STAR[3], CB_STAR[0]:CB_STAR[2]] = 0  # dấu ✦ không tính là hiệu ứng
+    lab, n = ndi.label(m)
+    cells = {}
+    for i, o in enumerate(ndi.find_objects(lab)):
+        if (lab[o] == i + 1).sum() < 1200: continue
+        cx, cy = (o[1].start + o[1].stop) // 2, (o[0].start + o[0].stop) // 2
+        key = (min(2, cx // 416), min(1, cy // 416))
+        b = cells.setdefault(key, [1e9, -1, 1e9, -1])
+        b[0], b[1], b[2], b[3] = min(b[0], o[1].start + 7), max(b[1], o[1].stop - 7), min(b[2], o[0].start + 7), max(b[3], o[0].stop - 7)
+    return cells
+
+
+# tên -> (bảng, cột, hàng)
+CB_FX = {'k7': ('9.png', 0, 0), 'k8': ('9.png', 1, 0), 'k9': ('9.png', 2, 0), 'k10': ('9.png', 0, 1), 'k11': ('9.png', 1, 1), 'k12': ('9.png', 2, 1),
+         'k13': ('10.png', 0, 0), 'k14': ('10.png', 1, 0), 'k15': ('10.png', 2, 0), 'k16': ('10.png', 0, 1), 'k17': ('10.png', 1, 1), 'k18': ('10.png', 2, 1),
+         'k26': ('12.webp', 1, 0), 'k27': ('12.webp', 2, 0), 'k28': ('12.webp', 0, 1), 'k29': ('12.webp', 1, 1), 'k30': ('12.webp', 2, 1),
+         'k31': ('13.webp', 0, 0), 'k32': ('13.webp', 1, 0), 'k33': ('13.webp', 2, 0), 'k34': ('13.webp', 0, 1), 'k35': ('13.webp', 1, 1), 'k36': ('13.webp', 2, 1)}
+
+
+CB_SOLID = {'k28', 'k29', 'k30', 'k31', 'k32', 'k33', 'k34', 'k35'}
+
+
+def build_combo_fx(src):
+    os.makedirs(os.path.join(OUT, 'fx'), exist_ok=True)
+    meta = {}
+    cache = {}
+    for name, (fn, col, row) in CB_FX.items():
+        if fn not in cache:
+            im = np.array(Image.open(os.path.join(src, fn)).convert('RGB'))
+            x0, y0, x1, y1 = CB_STAR
+            # dấu ✦: vá ảnh (vùng xám nhạt) – bảng 12/13 có ✦ nằm trong khung lồng/vệt
+            reg = im[y0:y1, x0:x1].astype(np.float32)
+            s, L = reg.max(2) - reg.min(2), reg.mean(2)
+            msk = cv2.dilate((((s < 22) & (L > 40)) | (reg[..., 1] > 70)).astype(np.uint8), np.ones((9, 9), np.uint8))   # ✦ lẫn vào nền tím: kênh G cao bất thường
+            im[y0:y1, x0:x1] = cv2.inpaint(im[y0:y1, x0:x1], msk, 5, cv2.INPAINT_TELEA)
+            cache[fn] = (im.astype(np.float32), cb_fx_cells(im))
+        im, cells = cache[fn]
+        bx0, bx1, by0, by1 = [int(v) for v in cells[(col, row)]]
+        c = im[by0:by1, bx0:bx1]
+        black = 7.0
+        c = np.maximum(c - black, 0) * (255.0 / (255.0 - black))
+        al = c.max(2)
+        if name in CB_SOLID:
+            # lồng gai tối màu: alpha theo độ sáng nhưng dốc (thanh gai đặc, không thành sương mờ), giữ nguyên màu gốc
+            c0 = im[by0:by1, bx0:bx1]
+            al = np.clip((c0.max(2) - 8) * 255.0 / 34.0, 0, 255)
+            rgb = c0
+        else:
+            rgb = np.where(al[..., None] > 0.5, c * 255.0 / np.maximum(al[..., None], 1e-3), 0)
+        ys, xs = np.where(al > 6)
+        px0, px1, py0, py1 = max(0, xs.min() - 4), min(c.shape[1], xs.max() + 5), max(0, ys.min() - 4), min(c.shape[0], ys.max() + 5)
+        rgba = np.dstack([np.clip(rgb, 0, 255), al])[py0:py1, px0:px1].astype(np.uint8)
+        h, w = rgba.shape[:2]
+        e = np.minimum(np.minimum(np.arange(w)[None, :], w - 1 - np.arange(w)[None, :]), np.minimum(np.arange(h)[:, None], h - 1 - np.arange(h)[:, None]))
+        rgba[..., 3] = (rgba[..., 3] * np.clip(e / 5.0, 0, 1)).astype(np.uint8)
+        Image.fromarray(rgba, 'RGBA').save(os.path.join(OUT, 'fx', f'{name}.webp'), quality=82, alpha_quality=90, method=6)
+        yy, xx = np.mgrid[0:h, 0:w]; wgt = rgba[..., 3].astype(np.float32) ** 2
+        meta[name] = dict(w=w, h=h, cx=round(float((xx * wgt).sum() / wgt.sum()), 1), cy=round(float((yy * wgt).sum() / wgt.sum()), 1))
+        print('fx', name, meta[name], os.path.getsize(os.path.join(OUT, 'fx', f'{name}.webp')) // 1024, 'KB')
+    return meta
+
+
 def write_data(meta):
     path = os.path.join(ROOT, 'public', 'nxdata.js')
     old = {}
@@ -262,7 +400,9 @@ def write_data(meta):
             old = json.loads(open(path, encoding='utf8').read().split('window.NXD=', 1)[1].rstrip().rstrip(';'))
         except Exception:
             old = {}
-    old.update(meta)
+    for k, v in meta.items():
+        if isinstance(v, dict) and isinstance(old.get(k), dict) and k in ('pose', 'fx'): old[k].update(v)
+        else: old[k] = v
     # mã phiên bản theo nội dung ảnh (trình duyệt tải lại khi ảnh đổi)
     h = hashlib.md5()
     for f in sorted(glob.glob(os.path.join(OUT, '**', '*.webp'), recursive=True)):
@@ -276,11 +416,15 @@ def write_data(meta):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--video'); ap.add_argument('--poses'); ap.add_argument('--fx')
-    ap.add_argument('--only', default='idle,poses,fx'); ap.add_argument('--qa', default='')
+    ap.add_argument('--combo', help='thư mục chứa các bảng ảnh Liên Kích (3,4,6,7 .webp và 9,10 .png, 12,13 .webp)')
+    ap.add_argument('--only', default='idle,poses,fx,combo'); ap.add_argument('--qa', default='')
     a = ap.parse_args()
     only = a.only.split(',')
     meta = {}
     if 'idle' in only and a.video: meta['idle'] = build_idle(a.video, a.qa or None)
     if 'poses' in only and a.poses: meta['pose'] = build_poses(a.poses, a.qa or None)
     if 'fx' in only and a.fx: meta['fx'] = build_fx(a.fx)
+    if 'combo' in only and a.combo:
+        meta.setdefault('pose', {}).update(build_combo_poses(a.combo))
+        meta.setdefault('fx', {}).update(build_combo_fx(a.combo))
     write_data(meta)
