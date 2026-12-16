@@ -611,7 +611,7 @@ async function finisher(a,t,r){
   await collapse(t);await W(900)}
 async function hit(a,t,r){
   SL=1;const c=F(a),d=a?-1:1;
-  if(c.yt)await ytPlay(a,t,r,r.ult?'combo':'hit');else if(c.nx)await nxPlay(a,t,r,r.ult?'combo':'hit');else if(c.tt)await ttPlay(a,t,r,r.ult?'combo':'hit');else if(c.md)await mdPlay(a,t,r,r.ult?'combo':'hit');else if(c.lux)await luxPlay(a,t,r,r.ult?'combo':'hit');else if(c.sx&&SXM[c.sx][r.ult?'combo':'hit'])await sxPlay(a,t,r,r.ult?'combo':'hit');else if(c.dz)await dzPlay(a,t,r,r.ult?'combo':'hit');else if(c.lf)await lfPlay(a,t,r,r.ult?'combo':'hit');else if(c.hg)await hgPlay(a,t,r,c,0);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)} // mỗi câu hỏi một kiểu đánh khác nhau
+  if(c.yt)await ytPlay(a,t,r,r.ult?'combo':'hit');else if(c.nx)await nxPlay(a,t,r,r.ult?'combo':'hit');else if(c.vl)await vlPlay(a,t,r,r.ult?'combo':'hit');else if(c.tt)await ttPlay(a,t,r,r.ult?'combo':'hit');else if(c.md)await mdPlay(a,t,r,r.ult?'combo':'hit');else if(c.lux)await luxPlay(a,t,r,r.ult?'combo':'hit');else if(c.sx&&SXM[c.sx][r.ult?'combo':'hit'])await sxPlay(a,t,r,r.ult?'combo':'hit');else if(c.dz)await dzPlay(a,t,r,r.ult?'combo':'hit');else if(c.lf)await lfPlay(a,t,r,r.ult?'combo':'hit');else if(c.hg)await hgPlay(a,t,r,c,0);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)} // mỗi câu hỏi một kiểu đánh khác nhau
   await W(1100)}
 // ===== DẠNG TIẾN HOÁ: LIÊN KÍCH + KẾT LIỄU (Naruto Cửu Vĩ / Sasuke Susanoo) =====
 // Khung hình cắt từ bảng sprite (XFD, WebP) -> Blob URL, giải mã trước để không khựng
@@ -2808,7 +2808,7 @@ NHAN_VAT_MOI.forEach(n=>{
 <script src="/thienthan.js"></script>
 <script src="/yeti.js"></script>
 <script src="/nxdata.js"></script>
-<script src="/nyxaria.js"></script><script src="/nyxaria-combo.js"></script><script src="/nyxaria-fin.js"></script>
+<script src="/nyxaria.js"></script><script src="/nyxaria-kit.js"></script><script src="/nyxaria-combo.js"></script><script src="/nyxaria-fin.js"></script><script src="/vldata.js"></script><script src="/voltra.js"></script>
 <script>
 /* ===== TIỂU SỬ NHÂN VẬT: sửa chữ trong ngoặc '...' bên dưới. Tên bên trái phải đúng tên nhân vật trong game. ===== */
 const TIEU_SU={
@@ -2821,6 +2821,7 @@ const TIEU_SU={
  'Lux Slight':'Pháp sư ánh sáng đứng từ xa, vung trượng bắn tia sáng và triệu hồi tinh cầu. (Thêm tiểu sử ở đây.)',
  'Mặc Dạ':'Thiếu nữ bịt mắt, luôn có chú mèo đen trên vai. Cô gần như không cử động, chỉ khẽ ra hiệu bằng tay để bầy thú bóng tối săn đuổi đối thủ. (Thêm tiểu sử ở đây.)',
  'Selina':'Selina là thiên thần đôi cánh trắng mang ánh sáng và lông vũ, lướt đi như gió rồi chém xuyên kẻ địch. (Thêm tiểu sử ở đây.)',
+ 'Voltra':'Chàng trai tóc vàng cầm song giáo thiên lôi, lướt nhanh như tia sét: khi thì xẹt qua chém ngược từ dưới lên, khi thì cắm vũ khí xuống đất tụ lực bắn chưởng sét. (Thêm tiểu sử ở đây.)',
  'Nyxaria':'Ác quỷ tím với đôi sừng cong và chiếc đuôi gai, vung roi xích gai quất xé không gian: mỗi nhát roi để lại vết chém tím cùng tia sét bóng đêm. (Thêm tiểu sử ở đây.)',
  'Yeti Hydrosmind':'Chàng trai khoác áo choàng gấu bắc cực, điều khiển băng giá: gai băng đâm xuyên từ dưới đất, giáo băng nở thành bông tuyết, và cuối cùng là cả sân đấu hoá băng dưới búa băng khổng lồ. (Thêm tiểu sử ở đây.)'
 };

@@ -25,7 +25,7 @@ const NXMS=NXD.idle.ms;
 
 // ---------- đăng ký nhân vật ----------
 (()=>{
-  const so=CHS.length,TW=470;
+  const so=CHS.length,TW=452;
   SPR.nx1=SPR.nx2=NXP.idle.src;NHO.nx1=NHO.nx2=NX.nho;
   HOMEAX.nx1=HOMEAX.nx2=NX.ax/NX.w;CARDBB.nx1=CARDBB.nx2=[0,1];
   const sk=['Roi Gai Huyền Dạ!'],ult='LIÊN KÍCH BÓNG ĐÊM!';

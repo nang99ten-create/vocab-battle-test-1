@@ -66,7 +66,7 @@ python3 tools/audit_mids.py --fix
   Liên kích và Kết liễu chưa thiết kế: tạm dùng đòn chung của game.
 
 ### Nyxaria – Liên Kích "Liên Kích Bóng Đêm" (36 khung)
-- Engine: `public/nyxaria-combo.js` (`nxCombo`, gọi từ `nxPlay(...,'combo')`), dùng lại `nxActor` của `nyxaria.js`. Không có engine mới: một "giàn" JS (rig) điều khiển `translate/rotate/scale` của `#cN` kẻ địch mỗi khung hình (tôn trọng `HSV.until` = hit-stop); xích gai quấn, dây roi nối tay–người, vòng gai, mảnh vỡ vẽ canvas cùng ma trận nên dính vào kẻ địch khi nhấc/xoay.
+- Engine: `public/nyxaria-combo.js` (`nxCombo`, gọi từ `nxPlay(...,'combo')`) viết trên bộ dụng cụ dùng chung `public/nyxaria-kit.js` (`nxKit`): giàn JS điều khiển `translate/rotate/scale` riêng của `#cN` kẻ địch (tôn trọng `HSV.until` = hit-stop), hạ sáng sân (`K.dim`), đặt ảnh hiệu ứng (`K.fx`), TRÓI = ảnh xích của tác giả gắn làm con của `#cN` (`K.bind`, tự theo nhấc/xoay), LỒNG hai lớp (`K.cage`: lớp sau dưới kẻ địch, lớp trước khoét mờ ở giữa → kẻ địch ở TÂM lồng). Thiết kế lại 100% từ ảnh của tác giả (k7–k36): KHÔNG vẽ canvas/xích tự chế; mỗi nhịp chỉ một ảnh hiệu ứng lớn, sắc nét.
 - Build ảnh: `python3 tools/build_nyxaria.py --combo <thư mục chứa 3,4,6,7.webp 9,10.png 12,13.webp> --only combo` → `sprites/nyxaria/c*.webp` (24 tư thế), `fx/k*.webp` (23 hiệu ứng), `public/nxdata.js`.
 - Giả định: bảng 5 (khung 13-18) là ảnh nhỏ, kiểu áo choàng cũ → KHÔNG dùng; dựng khung 13-18 từ tư thế bảng 4/6 + hiệu ứng bảng 10. Bảng 8 trùng bảng 7. Khung 31-35 dùng lại tư thế bảng 7 (tay mở/nắm) + lồng gai bảng 13. Ảnh 11.png (khung 36) nhỏ/mờ → dùng tư thế c25 + vệt mảnh vỡ k36. Dấu ✦ Gemini được vá.
 - Lồng gai/tinh thể (k28-k35) tách alpha "đặc" (không cộng sáng) để thanh gai không thành sương.
@@ -74,8 +74,7 @@ python3 tools/audit_mids.py --fix
 - Nhịp: 8 nhịp sát thương (6/7/9/9/10/12/13% rồi phần còn lại + KO), hit-stop 38 ms/nhịp, nhịp cuối 70–110 ms (qua `impact`). Tổng ~7 s.
 
 ### Nyxaria – Kết liễu "Bóng Đêm Nuốt Chửng" (~11 s)
-- Engine: `public/nyxaria-fin.js` (`nxFin`, gọi từ `nxPlay(...,'fin')`; `finisher()` trong index.html có nhánh `c.nx` đứng đầu chuỗi). Dùng lại `nxActor`
-  và dây xích `nxChainDraw` (tách ra dùng chung từ nyxaria-combo.js). Kẻ địch do một "giàn" JS điều khiển `translate/rotate/scale` riêng của `#cN`.
+- Engine: `public/nyxaria-fin.js` (`nxFin`, gọi từ `nxPlay(...,'fin')`; `finisher()` trong index.html có nhánh `c.nx` đứng đầu chuỗi). Dùng `nxActor` và `nxKit` (nyxaria-kit.js, như liên kích): kẻ địch do giàn JS điều khiển `translate/rotate/scale` riêng của `#cN`; xích quấn = ảnh k7–k10 của tác giả gắn vào kẻ địch (không vẽ canvas).
 - Build ảnh: `python3 tools/build_nyxaria_fin.py --src <thư mục ảnh 14..36>` → `sprites/nyxaria/{f1-f6,t1-t6,w1-w8}.webp`, `fx/{z1-z5,b1,b3,b6,e1-e6,v28..v35}.webp`,
   gộp số đo vào `public/nxdata.js` (kể cả `kx` = chỗ kẻ địch quỳ). Ảnh 36 là bảng ngai KHÔNG có tù nhân (thay cho ảnh 20); ảnh 21, 23, 24, 32 không dùng (trùng / ô trống).
 - Chuẩn hoá tỉ lệ: mọi tư thế có ngai quy về cùng cỡ ngai (bảng 36 = 1, bảng 19 × 0.98, bảng 22/27 × 1.43), neo theo vương miện ngai + chân đứng trước ngai
@@ -83,4 +82,14 @@ python3 tools/audit_mids.py --fix
 - Hiệu ứng: gai/xích xám = đặc, quầng/sét tím = cộng sáng (`fx_hybrid`) → không có tấm tím đặc hay viền đen.
 - Cầu gai: hai lớp (sau = dưới kẻ địch, trước = khoét lỗ bằng CSS mask) nên kẻ địch NẰM Ở TÂM cầu, bị trói + nhấc bổng.
 - Nhịp sát thương: 5 nhịp (7/9/12/14% rồi phần còn lại + KO), nhịp cuối hit-stop dài qua `impact(...,1)`.
-- Không dịch chuyển tức thời: kéo kẻ địch có ảnh tàn + bụi; đổi tư thế dùng hoà chồng dài / smear; khung giữa RIFE cho các cặp sạch.
+- Không dịch chuyển tức thời: kéo kẻ địch có ảnh tàn tím (`K.ghost`); đổi tư thế dùng hoà chồng dài / smear; khung giữa RIFE cho các cặp sạch.
+
+### Voltra (nhân vật thứ 12) – Đòn thường 2 dạng + Liên Kích "Thiên Lôi Liên Hoàn"
+- Engine: `public/voltra.js` (`vlPlay`, gọi từ `hit()` qua `c.vl`; `vlHit1`/`vlHit2` đánh thường luân phiên, `vlCombo` khi `r.ult`). Dùng bản sao của `nxActor` (`vlActor`, thêm `face()` để quay mặt) và ngữ cảnh `vlCtx` (fx, ring, trail, beam, ball, wpOn/wpOff). Kết liễu CHƯA thiết kế → dùng đòn kết liễu chung của game.
+- Build ảnh: `python3 tools/build_voltra.py --src <thư mục ảnh 37..52> [--only idle,poses,dash,fx]` → `sprites/voltra/*.webp` (+`fx/`), `public/vldata.js` (file sinh ra, KHÔNG sửa tay). `server.js` `MAX_CHARS = 12`.
+- Ảnh (đánh số theo tác giả 1..16): 1 idle (ảnh tĩnh + CSS thở/nhấp nháy điện, chưa có video); 2 lướt tới + vệt (`vr1`); 3 chém hất lên (`s1,s2`); 4 lùi (`r2`,`vr2`);
+  5 hạ vũ khí (`l1..l6`); 6 hai vũ khí cắm đất (lớp `wp`); 7/8 tụ lực + chưởng (`g1..g5`, tia `bm`); 9 đâm xuyên (`m3`,`r3`,`vr3`); 10 quay người (`n0`);
+  11/12 đâm liên hoàn (`m1..m12`); 13 tụ cầu (`q1..q6`); 14 ném (`t1..t6`); 15 cầu điện (`o1..o6`); 16 vòng/luồng điện nổ (`r1..r6`).
+- Xử lý nền: ảnh nền đen → alpha dốc (xoá khoảng tối, chỉ giữ nét điện rõ), hiệu ứng dùng màu bão hoà; mép chạm viền ô được mờ dần (`edge_fade`); dấu ✦ Gemini được vá; neo theo bàn chân.
+- Giả định: tỉ lệ pose 0.9 / dash 1.1 đơn vị-trên-pixel; điểm tay/cầu (`PTS`) đọc tay từ ảnh; chưa dựng khung giữa RIFE cho Voltra.
+- Nhịp: đánh thường 1 ≈ 1.1 s, đánh thường 2 ≈ 2.3 s, liên kích ≈ 5.7 s với 9 nhịp sát thương (8/5.5/6/6.5/7/8/9.5/8% rồi phần còn lại + KO), hit-stop qua `impact` (nhịp cuối dài).
