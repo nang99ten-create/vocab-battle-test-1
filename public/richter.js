@@ -142,7 +142,7 @@ async function rcCombo(a,t,r){
   let finalDone=false;
   const hitN=(i,big)=>{const fin=i===7;if(fin)finalDone=true;impact(t,r,c.c2,'-'+part[i],fin?1:0);if(big)shakeStage()};
   const fl=d;                                         // ảnh hiệu ứng vẽ hướng sang phải -> lật khi Richter ở bên phải
-  const uS=HT*1.25/RCF.s4.h, uX=HT*1.55/RCF.x3.h, uK=HT*1.9/Math.max(...['k1','k2','k3','k4','k5','k6'].filter(n=>RCF[n]).map(n=>RCF[n].h));
+  const uS=HT*1.7/RCF.s4.h, uX=HT*2.6/RCF.x3.h, uK=HT*2.7/Math.max(...['k1','k2','k3','k4','k5','k6'].filter(n=>RCF[n]).map(n=>RCF[n].h));
   try{
     shout(a,c.ult,1);try{bigText('✦ ĐỊA CHẤN LIÊN HOÀN ✦','#ffcf86',1400)}catch(e){}
     await me.show('idle',1);hid(A,1);
@@ -176,7 +176,7 @@ async function rcCombo(a,t,r){
     const fly=C.fly(['g5','g6'],hx-d*IH*.06,hy,pt.x-d*HT*.1,pt.y-HT*.05,430,uG,{flip:fl,arc:HT*.18});
     await P(110);await me.show('b6',90,1);await P(60);
     await fly;
-    sfx('boom');hitN(2,1);C.flash(pt.x,pt.y,340,.65);
+    sfx('boom');hitN(2,1);C.flash(pt.x,pt.y,420,.8);
     let boom=C.seq(['x1','x2','x3','x4','x5','x6'],pt.x,pt.y,uX,70,{flip:fl,z:12});
     await P(260);me.lean(0,150);
     await me.show('b1',110,1);await P(120);
@@ -185,7 +185,7 @@ async function rcCombo(a,t,r){
     const shot=(n,k,sz)=>{const f=RCP[n],sx=X+d*(f.w*.92-f.ax)*kid,sy=footY-f.gy*kid*.66,u=HT*sz/RCF.g4.h;
       sfx('punch');
       C.fly(['g4'],sx,sy,pt.x-d*HT*.08,pt.y-HT*.08,200,u,{flip:fl,spin:d*540,ease:'cubic-bezier(.3,0,.8,.6)'}).then(()=>{
-        if(!C.live())return;hitN(k,0);C.seq(['x1','x2','x3','x4','x5'],pt.x,pt.y-HT*.08,uX*sz*2.1,45,{flip:fl,z:12})})};
+        if(!C.live())return;hitN(k,0);C.seq(['x1','x2','x3','x4','x5'],pt.x,pt.y-HT*.08,uX*sz*2.4,45,{flip:fl,z:12})})};
     const seq=[['c2',3,.2],['c3',0],['c4',4,.2],['c3',0],['c2',5,.2],['c6',0],['c5',6,.32]];
     for(const [n,k,sz] of seq){
       me.lean(k?3:0,50);await me.show(n,k?45:60,1);if(k)shot(n,k,sz);
@@ -202,7 +202,7 @@ async function rcCombo(a,t,r){
     C.crack(me.x+d*IH*.45,pt.x,footY+2,200,10);C.flash(me.x+d*IH*.4,footY,260,.4);
     await P(150);
     const ks=['k1','k2','k3','k4','k5','k6'].filter(n=>RCF[n]),kHit=Math.min(3,ks.length-1);
-    const pillar=ks.length?C.seq(ks,pt.x,gT,uK,95,{flip:fl,z:9,hold:2,at:{[kHit]:()=>{sfx('boom');hitN(7,1);C.flash(pt.x,pt.y,420,.7)}}})
+    const pillar=ks.length?C.seq(ks,pt.x,gT,uK,95,{flip:fl,z:9,hold:2,at:{[kHit]:()=>{sfx('boom');hitN(7,1);C.flash(pt.x,pt.y,520,.85);shakeStage()}}})
       :(hitN(7,1),Promise.resolve());
     await me.show('d5',100,1);await P(520);
     me.glow(0,400);
