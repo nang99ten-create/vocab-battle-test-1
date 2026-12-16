@@ -72,3 +72,15 @@ python3 tools/audit_mids.py --fix
 - Lồng gai/tinh thể (k28-k35) tách alpha "đặc" (không cộng sáng) để thanh gai không thành sương.
 - RIFE: chỉ giữ 7 cặp sạch (c1>c2, c2>c3, c28>c29, c29>c30, c30>c27, c27>c29, c28>c30). Các cặp có roi/hiệu ứng dính trong ảnh (c3>c4, c4>c5, c5>c6, c6>c7, c7>c8, c8>c9, c9>c10…) bị vệt đen/bóng ma → đã bỏ.
 - Nhịp: 8 nhịp sát thương (6/7/9/9/10/12/13% rồi phần còn lại + KO), hit-stop 38 ms/nhịp, nhịp cuối 70–110 ms (qua `impact`). Tổng ~7 s.
+
+### Nyxaria – Kết liễu "Bóng Đêm Nuốt Chửng" (~11 s)
+- Engine: `public/nyxaria-fin.js` (`nxFin`, gọi từ `nxPlay(...,'fin')`; `finisher()` trong index.html có nhánh `c.nx` đứng đầu chuỗi). Dùng lại `nxActor`
+  và dây xích `nxChainDraw` (tách ra dùng chung từ nyxaria-combo.js). Kẻ địch do một "giàn" JS điều khiển `translate/rotate/scale` riêng của `#cN`.
+- Build ảnh: `python3 tools/build_nyxaria_fin.py --src <thư mục ảnh 14..36>` → `sprites/nyxaria/{f1-f6,t1-t6,w1-w8}.webp`, `fx/{z1-z5,b1,b3,b6,e1-e6,v28..v35}.webp`,
+  gộp số đo vào `public/nxdata.js` (kể cả `kx` = chỗ kẻ địch quỳ). Ảnh 36 là bảng ngai KHÔNG có tù nhân (thay cho ảnh 20); ảnh 21, 23, 24, 32 không dùng (trùng / ô trống).
+- Chuẩn hoá tỉ lệ: mọi tư thế có ngai quy về cùng cỡ ngai (bảng 36 = 1, bảng 19 × 0.98, bảng 22/27 × 1.43), neo theo vương miện ngai + chân đứng trước ngai
+  → hoà chồng giữa các bảng không trượt. Tư thế có ngai tách nền bằng `matte_solid` (đá tối ĐẶC, không trong suốt); tư thế đứng dùng `matte_glow`.
+- Hiệu ứng: gai/xích xám = đặc, quầng/sét tím = cộng sáng (`fx_hybrid`) → không có tấm tím đặc hay viền đen.
+- Cầu gai: hai lớp (sau = dưới kẻ địch, trước = khoét lỗ bằng CSS mask) nên kẻ địch NẰM Ở TÂM cầu, bị trói + nhấc bổng.
+- Nhịp sát thương: 5 nhịp (7/9/12/14% rồi phần còn lại + KO), nhịp cuối hit-stop dài qua `impact(...,1)`.
+- Không dịch chuyển tức thời: kéo kẻ địch có ảnh tàn + bụi; đổi tư thế dùng hoà chồng dài / smear; khung giữa RIFE cho các cặp sạch.

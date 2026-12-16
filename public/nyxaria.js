@@ -187,4 +187,4 @@ async function nxHit(a,t,r){
   }catch(e){if(e!==EVAB)throw e}
   finally{hid(A,0);me.end(240);made.forEach(e=>e.isConnected&&e.remove())}
 }
-function nxPlay(a,t,r,kind){return kind==='combo'&&typeof nxCombo==='function'?nxCombo(a,t,r):nxHit(a,t,r)}
+function nxPlay(a,t,r,kind){return kind==='fin'&&typeof nxFin==='function'?nxFin(a,t,r):kind==='combo'&&typeof nxCombo==='function'?nxCombo(a,t,r):nxHit(a,t,r)}

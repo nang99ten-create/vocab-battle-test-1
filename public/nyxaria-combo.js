@@ -14,6 +14,25 @@
  *  Chân Nyxaria chỉ bước 1 lần ở khung 1 (foot-lock): mọi tư thế dùng chung điểm chân.
  *  Sát thương chia 8 nhịp (nhịp cuối nhận phần còn lại + KO). Hit-stop 38 ms/nhịp thường, nhịp cuối 70-110 ms (impact()).
  * ===================================================================== */
+// dây xích gai: vẽ canvas theo từng đoạn (dùng chung cho Liên Kích và Kết Liễu)
+function nxChainDraw(ctx,pts,front,o){
+    const sel=p=>front?p.z>=0:p.z<0,a0=o.a*(front?1:.55),pathOf=()=>{ctx.beginPath();let on=false;
+      for(let i=0;i<pts.length;i++){const p=pts[i];if(sel(p)){if(!on){ctx.moveTo(p.x,p.y);on=true}else ctx.lineTo(p.x,p.y)}else on=false}};
+    ctx.lineCap='round';ctx.lineJoin='round';
+    // 1) quầng sáng tím (cộng sáng)
+    ctx.globalCompositeOperation='lighter';pathOf();ctx.setLineDash([]);ctx.lineWidth=o.w*3;ctx.strokeStyle=`rgba(150,70,235,${.28*a0})`;ctx.stroke();
+    // 2) thân xích: các mắt xích tối viền sáng (đặc) – nét đứt tạo mắt xích
+    ctx.globalCompositeOperation='source-over';
+    pathOf();ctx.setLineDash([o.w*1.9,o.w*.75]);ctx.lineWidth=o.w*1.7;ctx.strokeStyle=`rgba(${front?'28,14,52':'20,10,38'},${.95*a0})`;ctx.stroke();
+    pathOf();ctx.setLineDash([o.w*1.9,o.w*.75]);ctx.lineWidth=o.w*.95;ctx.strokeStyle=`rgba(${front?'176,120,255':'110,70,180'},${a0})`;ctx.stroke();
+    ctx.globalCompositeOperation='lighter';pathOf();ctx.setLineDash([o.w*.55,o.w*2.1]);ctx.lineWidth=o.w*.5;ctx.strokeStyle=`rgba(245,230,255,${.8*a0})`;ctx.stroke();
+    ctx.setLineDash([]);ctx.globalCompositeOperation='source-over';
+    // 3) gai nhọn chĩa ra ngoài
+    ctx.strokeStyle=`rgba(${front?'222,196,255':'150,110,215'},${.95*a0})`;ctx.lineWidth=Math.max(1.1,o.w*.5);ctx.beginPath();
+    for(let i=2;i<pts.length-2;i+=o.every||4){const p=pts[i];if(!sel(p))continue;const q=pts[i-2],s=pts[i+2];let tx=s.x-q.x,ty=s.y-q.y;const L=Math.hypot(tx,ty)||1,sg=i%8<4?1:-1;
+      ctx.moveTo(p.x,p.y);ctx.lineTo(p.x-ty/L*sg*o.w*2.4,p.y+tx/L*sg*o.w*2.4)}
+    ctx.stroke();ctx.globalCompositeOperation='lighter'}
+
 async function nxCombo(a,t,r){
   const g=gen,A=$('#c'+a),T=$('#c'+t),d=a?-1:1,c=F(a),
     IH=ih(A),HT=ih(T),kid=IH/NX.h,footY=gnd(A)-(NX.h-NX.gy)*kid,X=homeX(A,a),pt=pos(T),gT=gnd(T),
@@ -49,23 +68,7 @@ async function nxCombo(a,t,r){
   const cx=cv.getContext('2d'),cb=cvB.getContext('2d');
   let rafOn=true,lastT=performance.now(),holdL=0;
   // một khung dây xích gai: pts = [{x,y,z}] ; chỉ vẽ các đoạn có độ sâu cùng dấu với `front`
-  const chainDraw=(ctx,pts,front,o)=>{
-    const sel=p=>front?p.z>=0:p.z<0,a0=o.a*(front?1:.55),pathOf=()=>{ctx.beginPath();let on=false;
-      for(let i=0;i<pts.length;i++){const p=pts[i];if(sel(p)){if(!on){ctx.moveTo(p.x,p.y);on=true}else ctx.lineTo(p.x,p.y)}else on=false}};
-    ctx.lineCap='round';ctx.lineJoin='round';
-    // 1) quầng sáng tím (cộng sáng)
-    ctx.globalCompositeOperation='lighter';pathOf();ctx.setLineDash([]);ctx.lineWidth=o.w*3;ctx.strokeStyle=`rgba(150,70,235,${.28*a0})`;ctx.stroke();
-    // 2) thân xích: các mắt xích tối viền sáng (đặc) – nét đứt tạo mắt xích
-    ctx.globalCompositeOperation='source-over';
-    pathOf();ctx.setLineDash([o.w*1.9,o.w*.75]);ctx.lineWidth=o.w*1.7;ctx.strokeStyle=`rgba(${front?'28,14,52':'20,10,38'},${.95*a0})`;ctx.stroke();
-    pathOf();ctx.setLineDash([o.w*1.9,o.w*.75]);ctx.lineWidth=o.w*.95;ctx.strokeStyle=`rgba(${front?'176,120,255':'110,70,180'},${a0})`;ctx.stroke();
-    ctx.globalCompositeOperation='lighter';pathOf();ctx.setLineDash([o.w*.55,o.w*2.1]);ctx.lineWidth=o.w*.5;ctx.strokeStyle=`rgba(245,230,255,${.8*a0})`;ctx.stroke();
-    ctx.setLineDash([]);ctx.globalCompositeOperation='source-over';
-    // 3) gai nhọn chĩa ra ngoài
-    ctx.strokeStyle=`rgba(${front?'222,196,255':'150,110,215'},${.95*a0})`;ctx.lineWidth=Math.max(1.1,o.w*.5);ctx.beginPath();
-    for(let i=2;i<pts.length-2;i+=o.every||4){const p=pts[i];if(!sel(p))continue;const q=pts[i-2],s=pts[i+2];let tx=s.x-q.x,ty=s.y-q.y;const L=Math.hypot(tx,ty)||1,sg=i%8<4?1:-1;
-      ctx.moveTo(p.x,p.y);ctx.lineTo(p.x-ty/L*sg*o.w*2.4,p.y+tx/L*sg*o.w*2.4)}
-    ctx.stroke();ctx.globalCompositeOperation='lighter'};
+  const chainDraw=nxChainDraw;
   const frame=now=>{
     if(!rafOn||!cv.isConnected)return;
     const dt=Math.min(40,now-lastT);lastT=now;
