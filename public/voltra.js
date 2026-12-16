@@ -16,6 +16,8 @@ const VLU=n=>`/sprites/voltra/${n}.webp?v=${VLV}`;
 // Chiều cao đồng đều giữa các khung: tư thế chờ trong trận (idle.webp) lấy từ chính bảng tư thế (l1: thế sẵn sàng, cùng tỉ lệ với mọi khung đòn),
 // nên chuyển idle <-> đòn không bị co/giật chiều cao. VLS = px trên đơn vị ảnh (cùng một tỉ lệ cho idle và mọi tư thế).
 const VLS=1.07;
+// Vệt điện sau lưng khi lướt: TẮT (đặt true để bật lại)
+const VL_TRAILS=false;
 const VLP={idle:{src:VLU('idle'),...VLD.idle,k:1}};
 for(const n in VLD.pose)VLP[n]={src:VLU(n),...VLD.pose[n],k:1};
 const VL={w:VLD.idle.w,h:VLD.idle.h,ax:VLD.idle.ax,gy:VLD.idle.gy,nho:VLU('nho')};
@@ -135,6 +137,7 @@ function vlCtx(a,t){
   // Vệt KHÔNG bị co/kéo giãn: giữ đúng cỡ gốc và CẮT DẦN từ đầu xa nhân vật (mờ dần mép cắt) cho vừa trận đánh.
   // o.ang = góc nghiêng (độ, >0 = mũi hướng lên) cho cú đâm chéo.
   C.trail=(sprite,trail,sdir,maxgr=.5,o={})=>{
+    if(!VL_TRAILS)return {stop(){}};
     const P0=VLP[sprite],f=VLF[trail],u=f.len/f.w,s=u*kid,dd=me.dir,x0=me.x,y0=me.y,SWd=$('#fx').clientWidth;
     const e=C.fx(trail,0,0,{h:f.h*s,ax:f.cx,ay:f.cy,flip:dd,z:7,glow:0});
     e.style.opacity=.95;e.style.mixBlendMode='normal';
