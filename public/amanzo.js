@@ -1,19 +1,8 @@
-/* =====================================================================
- *  AMANZO – Pháp sư hệ Mộc cầm đũa gỗ (nhân vật số 15). Không có dạng tiến hoá.
- *  Ảnh ở /sprites/amanzo/ ; số đo ở public/amdata.js (sinh bởi tools/build_amanzo.py, đừng sửa tay).
- *  Tư thế: h1_01..h1_09 (đánh thường 1), h2_01..h2_09 (đánh thường 2), c01..c24 (liên kích), f01..f18 (kết liễu), idle.
- *  Hiệu ứng vẽ riêng, KHÔNG có nhân vật (nên hiện thẳng lên người kẻ địch):
- *    nhỏ (3 khung/ảnh): sl1-3 lá chém bay, sl4-6 chém chữ X/nổ lá/vòng tan, rt1-6 rễ gai trồi lên/vỡ, ch1-3 tụ lực,
- *                       cs11-13 dây leo trói, cs21-23 hạt nảy mầm -> sen nở, cv1-3 cột dây leo, hit1-3 trúng đòn
- *    lớn (1 khung/ảnh): cb1 lốc lá-hoa, cb2 tường rễ, cb3 nổ lục quang, fb1 pháp trận đất, fb2 nắm đấm cổ thụ,
- *                       fb3 cây thế giới, fb4 sóng rừng
- *  Đổi tư thế = thay ảnh NGAY (không hoà 2 ảnh) -> không bao giờ hiện 2 thân cùng lúc; chân neo theo (ax,gy) -> không trượt.
- *
- *  ĐÒN THƯỜNG 1 "DIỆP NHẬN TRẢM": vung đũa, lưỡi lá hình trăng khuyết bay tới -> chém chữ X, nổ lá.
- *  ĐÒN THƯỜNG 2 "GAI RỄ BÙNG PHÁT": quỳ chạm đất, rễ gai trồi lên dưới chân địch hất địch lên rồi vỡ vụn.
- *  LIÊN KÍCH "RỪNG THIÊNG TRÓI BUỘC" (32 tư thế, 26 khung hiệu ứng) – amanzo.js
- *  KẾT LIỄU "CỔ THỤ THỨC TỈNH" (32 tư thế, 26 khung hiệu ứng) – amanzo-fin.js
- * ===================================================================== */
+/* AMANZO — pháp sư hệ Mộc. 8 tư thế cho mỗi đòn thường, 32 tư thế
+ * cho liên kích và kết liễu; hình người và VFX tách riêng. Mỗi tư thế
+ * được neo chân, ảnh thay nguyên tử sau decode; VFX chuyển động theo RAF.
+ * Kết liễu THỰC NHÂN HOA – VẠN CĂN THÔN THIÊN nằm trong amanzo-fin.js.
+ */
 const AMV=AMD.v;
 const AMU=(n,v)=>`/sprites/amanzo/${n}.webp?v=${v||AMV}`;
 const AMP={};
@@ -27,13 +16,13 @@ for(const n in AMD.fx)AMF[n]={src:AMU('fx/'+n,AMD.fx[n].v),...AMD.fx[n]};
   const so=CHS.length,TW=AMH.w;
   SPR.am1=SPR.am2=AMP.idle.src;NHO.am1=NHO.am2=AMH.nho;
   HOMEAX.am1=HOMEAX.am2=AMH.ax/AMH.w;CARDBB.am1=CARDBB.am2=[0,1];
-  const sk=['Diệp Nhận Trảm!','Gai Rễ Bùng Phát!'],ult='RỪNG THIÊNG TRÓI BUỘC!';
+  const sk=['Lá Phong Nhận!','Gai Rễ Trồi!'],ult='RỪNG THIÊNG TRÓI BUỘC!';
   CHS.push({n:'Amanzo',F:[
     {img:'am1',am:1,w:TW,t:'Amanzo',u:'orb',c1:'#c8ffb0',c2:'#3fbf5a',sk,ult},
     {img:'am2',am:2,w:TW,t:'Amanzo',u:'orb',c1:'#e2ffc8',c2:'#57d46c',sk,ult}]});
   NHOM_NV[so]='amanzo';
   NHOM.amanzo=[...new Set([...Object.values(AMP).map(f=>f.src),...Object.values(AMF).map(f=>f.src),AMH.nho])];
-  CARDS[so]={src:AMP.f18.src,c1:'#c8ffb0',c2:'#3fbf5a',zap:'#eaffd8',title:'Cổ Thụ Thức Tỉnh!',r:.75};ganAnhThe(CARDS[so]);
+  CARDS[so]={src:AMP.f18.src,c1:'#c8ffb0',c2:'#3fbf5a',zap:'#eaffd8',title:'Thực Nhân Hoa – Vạn Căn Thôn Thiên!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
   $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${AMH.nho}" alt="" draggable="false" style="--w:${Math.round(216*AMD.nho.w/AMD.nho.h)}"></div><b>${c.n}</b><small>Không có dạng tiến hóa</small></div>`);
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
@@ -48,7 +37,7 @@ for(const n in AMD.fx)AMF[n]={src:AMU('fx/'+n,AMD.fx[n].v),...AMD.fx[n]};
 function amActor(o){
   const {x,y,kid,d,ground}=o,AURA='drop-shadow(0 2px 2px rgba(16,30,20,.42))';
   const b=document.createElement('div');
-  b.style.cssText=`position:absolute;left:0;top:0;z-index:8;pointer-events:none;transform-origin:0 0;filter:${AURA}`;
+  b.dataset.amActor='1';b.style.cssText=`position:absolute;left:0;top:0;z-index:8;pointer-events:none;transform-origin:0 0;filter:${AURA};translate:${x}px ${y}px`;
   const sh=document.createElement('i');
   sh.style.cssText=`position:absolute;left:${-kid*150}px;top:${-kid*20}px;z-index:6;pointer-events:none;width:${kid*300}px;height:${kid*40}px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.4),transparent 70%);opacity:0`;
   $('#fx').appendChild(sh);$('#fx').appendChild(b);
@@ -69,12 +58,11 @@ function amActor(o){
     // ms chỉ để tương thích – ảnh mới thay ảnh cũ ngay khi đã giải mã xong (không có lúc 2 thân chồng lên nhau)
     async show(name){
       const f=AMP[name],k=kid*f.k,i=new Image(),n=++seq;i.src=f.src;i.draggable=false;
-      i.style.cssText=`position:absolute;max-width:none;width:${f.w*k}px;height:${f.h*k}px;left:${-(d>0?f.ax:f.w-f.ax)*k}px;top:${-f.gy*k}px;scale:${d} 1;transform-origin:${(d>0?f.ax:f.w-f.ax)*k}px ${f.gy*k}px`;
-      try{await i.decode()}catch(e){}
+      i.style.cssText=`position:absolute;max-width:none;width:${f.w*k}px;height:${f.h*k}px;left:${-(d>0?f.ax:f.w-f.ax)*k}px;top:${-f.gy*k}px;scale:${d} 1;transform-origin:50% ${f.gy*k}px`;
+      await i.decode();
       if(!alive||n<shown)return;
       shown=n;air=Math.max(0,(f.gy-f.h))*f.k;
-      for(const e of [...b.children])if(!e.dataset.fx){e.getAnimations().forEach(x=>x.cancel());e.remove()}
-      b.appendChild(i);cur=i;swapT=performance.now();i.dataset.pose=name;
+      b.replaceChildren(i);cur=i;swapT=performance.now();i.dataset.pose=name;
       return i},
     lean(v,ms=0,ease){if(ms<=0){tl=null;tilt=v;return}tl={a:tilt,b:v,t0:performance.now(),ms,f:easeFn(ease||'cubic-bezier(.3,.1,.3,1)')}},
     move(x1,y1,ms=200,ease){if(ms<=0){px=x1;py=y1;mv=null;return}mv={x0:px,y0:py,x1,y1,t0:performance.now(),ms,f:easeFn(ease||'cubic-bezier(.3,.1,.3,1)')}},
@@ -92,10 +80,10 @@ function amActor(o){
 function amRig(C){
   const {T,HT}=C,R={x:0,y:0,rot:0,jit:0,sink:0,sc:1},tw=[];let on=true,last=performance.now();
   const imgB=T.querySelector('img').getBoundingClientRect().bottom,extra=Math.max(0,T.getBoundingClientRect().bottom-imgB);
-  const tween=(k,to,ms,e='cubic-bezier(.2,.7,.3,1)')=>{const i=tw.findIndex(q=>q.k===k);if(i>=0)tw.splice(i,1);
+  const tween=(k,to,ms,e='cubic-bezier(.2,.7,.3,1)')=>{const i=tw.findIndex(q=>q.k===k);if(i>=0)tw.splice(i,1)[0].res();
     return new Promise(res=>tw.push({k,a:R[k],b:to,t0:performance.now(),ms:Math.max(1,ms),f:easeFn(e),res}))};
   const loop=now=>{
-    if(!on||!T.isConnected)return;
+    if(!on||!T.isConnected||!C.live())return;
     const dt=Math.min(40,now-last);last=now;
     if(now<HSV.until){for(const q of tw)q.t0+=dt;requestAnimationFrame(loop);return}
     for(let i=tw.length-1;i>=0;i--){const q=tw[i],p=Math.min(1,(now-q.t0)/q.ms);R[q.k]=q.a+(q.b-q.a)*q.f(p);if(p>=1){tw.splice(i,1);q.res()}}
@@ -150,7 +138,7 @@ function amCtx(a,t){
       const now=performance.now();if(now<HSV.until){hold+=16;requestAnimationFrame(step);return}
       const p=Math.min(1,(now-t0-hold)/ms),q=p*p*(.5+.5*p),x=x0+(x1-x0)*q,y=y0+(y1-y0)*q-Math.sin(p*Math.PI)*(o.arc||0);
       e.style.translate=`${x.toFixed(1)}px ${y.toFixed(1)}px`;e.style.rotate=`${((o.r0||0)+((o.r1||0)-(o.r0||0))*p).toFixed(1)}deg`;
-      e.style.scale=((o.s0??.7)+((o.s1??1)-(o.s0??.7))*p).toFixed(3);e.style.opacity=Math.min(1,p*6);
+      const z=(o.s0??.7)+((o.s1??1)-(o.s0??.7))*p;e.style.scale=`${fl*z} ${z}`;e.style.opacity=Math.min(1,p*6);
       if(p<1)requestAnimationFrame(step);else{if(o.keep)res(e);else{e.remove();res()}}};
     e.decode().catch(()=>{}).then(()=>requestAnimationFrame(step))});
   C.flash=(x,y,ms=240,pk=.5,col='190,255,170')=>{const e=C.add(document.createElement('i'));
@@ -179,159 +167,168 @@ function amGlue(R){const glue=[];let on=true;
   requestAnimationFrame(loop);
   return {stick:e=>{glue.push({e,x0:R.x,y0:R.y});return e},stop(){on=false}}}
 
-// =====================================================================
-//  ĐÒN THƯỜNG
-// =====================================================================
-let AMN=0;
-async function amHit1(a,t,r){   // DIỆP NHẬN TRẢM
-  const C=amCtx(a,t),{A,d,IH,HT,pt,me,P,sfx}=C,c=F(a),fl=d;
-  let done=false;
-  try{
-    shout(a,c.sk[0],1);await me.show('idle');hid(A,1);
-    await me.show('h1_01');await P(110);
-    await me.show('h1_02');me.glow(.3,200);await P(100);
-    sfx('charge');await me.show('h1_03');                                                    // giơ đũa lên vai
-    const h=C.hand(.2,.86);C.seq(['ch1','ch2','ch3'],h.x,h.y,IH*.32/AMF.ch2.w,70,{z:12});await P(220);
-    me.lean(-2,80);await me.show('h1_04');await P(70);                                        // vung chéo xuống
-    sfx('whoosh');me.lean(3,60);await me.show('h1_05');
-    const s=C.hand(.5,.5),tx=pt.x-d*HT*.05,ty=pt.y;
-    const fly=C.fly('sl2',s.x,s.y,tx,ty,HT*1.05/AMF.sl2.w,280,{flip:fl,s0:.55,s1:1.05,r0:-10*d,r1:8*d,arc:IH*.06});
-    C.pop('sl1',s.x,s.y,IH*.6/AMF.sl1.w,{ms:300,s0:.6,s1:1,flip:fl,in:.2,out:.5});
-    await P(90);await me.show('h1_06');
-    await fly;
-    if(C.live()){sfx('boom');done=true;impact(t,r,c.c2,'-'+r.dmg,0);C.flash(pt.x,pt.y,260,.5);
-      C.pop('sl4',pt.x,pt.y,HT*1.25/AMF.sl4.w,{ms:420,s0:.5,s1:1.1,r1:12,in:.15,out:.5,z:13});
-      C.seq(['sl3','sl5','sl6'],pt.x,pt.y,HT*1.25/AMF.sl5.w,95,{z:12,fade:320})}
-    me.lean(0,140);await P(150);
-    await me.show('h1_07');me.glow(0,240);await P(140);
-    await me.show('h1_08');await P(140);
-    await me.show('idle');await P(100);
-  }catch(e){if(e!==EVAB){console.error('Lỗi đòn thường Amanzo:',e);if(!done&&C.live())impact(t,r,c.c2,'-'+r.dmg,0)}}
-  finally{hid(A,0);me.end(220);C.done()}
-}
-async function amHit2(a,t,r){   // GAI RỄ BÙNG PHÁT
-  const C=amCtx(a,t),{A,d,IH,HT,pt,gT,me,P,sfx}=C,c=F(a);
-  let done=false,rig=null;
-  try{
-    shout(a,c.sk[1],1);await me.show('idle');hid(A,1);
-    rig=amRig(C);
-    await me.show('h2_01');await P(110);                                                       // chỉ đũa về phía địch
-    sfx('charge');await me.show('h2_02');me.glow(.4,200);                                       // giơ đũa lên trời
-    const h=C.hand(.05,1.02);C.seq(['ch1','ch2','ch3'],h.x,h.y,IH*.36/AMF.ch2.w,70,{z:12});await P(230);
-    me.squash(.05);await me.show('h2_03');sfx('stomp');shakeStage();await P(90);                // đập đũa xuống đất
-    await me.show('h2_04');await P(90);
-    await me.show('h2_05');sfx('rumble');                                                      // quỳ, bàn tay áp đất
-    const uR=HT*1.25/AMF.rt3.w;
-    C.pop('rt1',pt.x,gT+HT*.02,uR*AMF.rt3.w/AMF.rt1.w*.9,{ms:420,s0:.6,s1:1,in:.3,out:.6,z:9});
-    await P(160);
-    await me.show('h2_06');                                                                    // vươn người, kéo rễ lên
-    done=true;
-    C.seq(['rt2','rt3','rt4','rt5','rt6'],pt.x,gT+HT*.03,uR,90,{z:9,fade:360,hold:1.6,
-      at:[()=>{sfx('boom');impact(t,r,c.c2,'-'+r.dmg,0);C.flash(pt.x,gT-HT*.4,260,.5);rig.tween('y',HT*.45,240,'cubic-bezier(.1,.7,.3,1)');rig.tween('rot',-8*(t?-1:1),240)},
-          null,()=>{C.pop('hit2',pt.x,pt.y-HT*.25,HT*1.1/AMF.hit2.w,{ms:380,s0:.4,s1:1.1,z:13})}]});
-    await P(110);
-    await me.show('h2_07');await P(260);                                                       // giơ bàn tay: rễ vỡ vụn
-    rig.tween('y',0,330,'cubic-bezier(.55,0,1,.6)');rig.tween('rot',0,330);
-    await P(330);shakeStage();C.pop('hit3',pt.x,gT-HT*.15,HT*1.1/AMF.hit3.w,{ms:520,s0:.6,s1:1.2,pk:.8,z:10});
-    me.glow(0,240);await me.show('h2_08');await P(160);
-    await me.show('idle');await P(100);
-  }catch(e){if(e!==EVAB){console.error('Lỗi đòn thường Amanzo:',e);if(!done&&C.live())impact(t,r,c.c2,'-'+r.dmg,0)}}
-  finally{if(rig)rig.stop();hid(A,0);me.end(220);C.done()}
-}
+// ---- Stage choreography. Every item is a different original image, not a
+// scaled duplicate. Size/position interpolate continuously between keyframes.
+// Effects are independent of body sprites; opacity is eased only at birth/death.
+const amEase=q=>q*q*(3-2*q);
+const amFrame=(n,ms,from=1,to=from,at)=>({n,ms,from,to,at});
+async function amFlow(C,frames,o={}){
+  if(!frames.length||frames.some(f=>!AMF[f.n]))throw new Error('Amanzo VFX sequence incomplete: '+frames.map(f=>f.n));
+  const imgs=frames.map(({n})=>{const i=new Image();i.src=AMF[n].src;i.draggable=false;i.dataset.amfx=n;
+    i.style.cssText='position:absolute;max-width:none;pointer-events:none;transform-origin:0 0;';return i;});
+  await Promise.all(imgs.map(i=>i.decode()));
+  if(!C.live())return;
+  const el=C.add(document.createElement('div'));el.dataset.amFlow='1';
+  el.style.cssText=`position:absolute;left:0;top:0;z-index:${o.z??11};pointer-events:none;transform-origin:0 0;`;
+  const d=o.flip??1,total=frames.reduce((a,f)=>a+f.ms,0),ref=AMF[frames[o.ref??frames.length-1].n];
+  const maxW=o.maxW??C.SW*.94,maxH=o.maxH??C.SH*.94;
+  let ix=-1,start=0,elapsed=0,last=performance.now(),done=false;
+  return new Promise((resolve,reject)=>{
+    function end(err){if(done)return;done=true;el.remove();if(err)reject(err);else resolve()}
+    function tick(now){
+      if(!C.live()||!el.isConnected)return end();
+      try{
+        const dt=Math.min(50,Math.max(0,now-last));last=now;
+        if(now>=HSV.until)elapsed+=dt;
+        const t=Math.min(total-.01,elapsed);
+        let k=0,begin=0;
+        while(k<frames.length-1&&t>=begin+frames[k].ms){begin+=frames[k].ms;k++}
+        const f=frames[k],m=AMF[f.n],p=amEase(Math.max(0,Math.min(1,(t-begin)/f.ms))),global=t/total;
+        const scale=f.from+(f.to-f.from)*p;
+        // All frames keep natural aspect ratio; size calibration follows chosen
+        // reference dimension, not the cropped bounds of the individual image.
+        let unit=(o.height?o.height/m.h:o.width?o.width/m.w:1)*scale;
+        if(o.fit)unit=Math.min(unit,maxW/m.w,maxH/m.h);
+        const rawX=o.rooted?(m.gx??m.w/2):(o.anchor?m.w*o.anchor[0]:o.ground?m.w/2:m.cx);
+        const rawY=o.rooted?(m.gy??m.h*.94):(o.anchor?m.h*o.anchor[1]:o.ground?m.h*.94:m.cy);
+        if(o.rooted&&o.fit){const xy=o.pos(global,k,p),left=d>0?rawX:m.w-rawX,right=m.w-left;
+          unit=Math.min(unit,(xy.x-5)/Math.max(1,left),(C.SW-xy.x-5)/Math.max(1,right),(xy.y-5)/Math.max(1,rawY),(C.SH-xy.y-5)/Math.max(1,m.h-rawY));}
 
-// =====================================================================
-//  LIÊN KÍCH – RỪNG THIÊNG TRÓI BUỘC (32 tư thế)
-//   1 tụ lực c01-c03 | 2 dây leo trói c04 | 3 lốc lá-hoa c05-c06 | 4 cột dây leo nhấc địch c07-c12
-//   5 nhảy chém lá trên không c13-c18 | 6 dập xuống + tường rễ c19 | 7 rễ gai h2_04-h2_07
-//   8 sen nở c20-c21 f16 f17 | 9 NỔ LỤC QUANG c22 c23 h1_04 h1_05 | về thế h1_07 h1_08 c24
-// =====================================================================
-async function amCombo(a,t,r){
-  const C=amCtx(a,t),{A,d,IH,HT,pt,gT,me,P,sfx,SW,SH}=C,c=F(a),fl=d;
-  const part=amShares(r.dmg,[.05,.06,.06,.05,.05,.05,.08,.08,.08]);
-  let finalDone=false,hi=0;
-  const hit=(big)=>{if(hi>=part.length)hi=part.length-2;const fin=hi===part.length-1;if(fin)finalDone=true;impact(t,r,c.c2,'-'+part[hi++],fin?1:0);if(big)shakeStage()};
-  const rig=amRig(C),R=rig.R,G=amGlue(R),ex=()=>pt.x+R.x,ey=()=>pt.y-R.y;
-  const at=(n,u,o)=>G.stick(C.pop(n,ex(),ey(),u,o));
-  const uW=(n,w)=>w/AMF[n].w,uH=(n,h)=>h/AMF[n].h;
-  const big=Math.min(SW*.62,SH*1.05);                              // cỡ hiệu ứng lớn (gần kín sân)
-  try{
-    shout(a,c.ult,1);try{bigText('❀ RỪNG THIÊNG TRÓI BUỘC ❀','#c8ffb0',1500)}catch(e){}
-    await me.show('idle');hid(A,1);
-    // 1. tụ lực
-    await me.show('c01');me.glow(.3,260);await P(150);
-    sfx('charge');await me.show('c02');C.dim(.55,500);await P(120);
-    await me.show('c03');const h=C.hand(.55,.66);
-    await C.seq(['ch1','ch2','ch3'],h.x,h.y,IH*.42/AMF.ch2.w,90,{z:12,fade:160});
-    // 2. dây leo trói địch
-    sfx('whoosh');me.lean(3,80);await me.show('c04');me.glow(.6,240);
-    C.seq(['cs11','cs12','cs13'],ex(),ey(),uW('cs12',HT*1.35),110,{z:12,hold:3.2,fade:420,stick:G.stick,
-      at:[null,()=>{sfx('stomp');hit(0);R.jit=4}]});
-    await P(360);R.jit=0;me.lean(0,120);
-    // 3. lốc lá – hoa quanh địch (hiệu ứng lớn)
-    await me.show('c05');await P(130);
-    sfx('charge');await me.show('c06');C.leaves(16,1600);
-    at('cb1',uW('cb1',big*.95),{ms:1500,s0:.3,s1:1.08,r0:-40,r1:30,in:.18,out:.72,pk:.95,z:11});
-    await P(380);sfx('boom');hit(0);C.flash(ex(),ey(),260,.45);await P(480);
-    // 4. đập đất -> cột dây leo trồi lên nhấc địch
-    await me.show('c07');me.glow(.8,200);await P(120);
-    me.squash(.06);await me.show('c08');sfx('stomp');shakeStage();await P(90);
-    await me.show('c09');sfx('rumble');
-    C.seq(['cv1','cv2','cv3'],pt.x,gT+HT*.03,uH('cv3',HT*2.35),120,{z:9,hold:4.2,fade:420,sc:[.72,.9,1],
-      at:[null,()=>{rig.tween('y',HT*.75,520,'cubic-bezier(.2,.8,.3,1)');rig.tween('rot',-6*(t?-1:1),520)},()=>{hit(1)}]});
-    await P(300);
-    await me.show('c10');await P(140);
-    await me.show('c11');await P(140);
-    me.lean(-2,80);await me.show('c12');R.jit=3;await P(200);R.jit=0;me.lean(0,100);
-    // 5. nhảy lên, chém lá trên không (3 lưỡi lá)
-    me.squash(.05);await me.show('c13');await P(100);
-    await me.show('c14');await P(90);
-    await me.show('c15');sfx('whoosh');await P(90);
-    const slash=async(pose,rr)=>{await me.show(pose);sfx('whoosh');const s=C.hand(.5,.75);
-      await C.fly('sl2',s.x,s.y,ex(),ey(),uW('sl2',HT*1.05),200,{flip:fl,s0:.6,s1:1.05,r0:rr*d,r1:rr*d});
-      if(!C.live())return;sfx('boom');hit(0);C.flash(ex(),ey(),180,.35);
-      at('hit'+(1+(rr>0)),uW('hit2',HT*1.05),{ms:340,s0:.4,s1:1.1,z:13});at('sl4',uW('sl4',HT*1.15),{ms:320,s0:.5,s1:1.1,r1:rr,z:13})};
-    await slash('c16',-25);await slash('c17',20);await slash('c18',-5);
-    // 6. đáp đất: địch bị dập xuống, tường rễ bùng lên
-    rig.tween('rot',0,240);await rig.tween('y',0,240,'cubic-bezier(.55,0,1,.55)');
-    me.squash(.08);await me.show('c19');sfx('stomp');shakeStage();hit(1);C.flash(ex(),gT,260,.5);
-    C.pop('cb2',pt.x,gT+HT*.04,uW('cb2',big*1.05),{ms:1300,s0:.35,s1:1.05,sy:1,in:.15,out:.7,z:9,css:'transform-origin:50% 95%'});
-    R.jit=6;await P(260);R.jit=0;
-    // 7. rễ gai
-    await me.show('h2_04');await P(110);
-    await me.show('h2_05');sfx('rumble');await P(100);
-    await me.show('h2_06');
-    C.seq(['rt1','rt2','rt3','rt4','rt5','rt6'],pt.x,gT+HT*.03,uH('rt3',HT*1.55),85,{z:10,fade:300,hold:1.4,
-      at:[null,null,()=>{sfx('boom');hit(0);rig.tween('y',HT*.35,200);R.jit=5},null,()=>{R.jit=0;rig.tween('y',0,260,'cubic-bezier(.55,0,1,.6)')}]});
-    await P(200);await me.show('h2_07');await P(320);
-    // 8. sen nở trên người địch
-    await me.show('c20');me.glow(1,300);await P(140);
-    await me.show('c21');sfx('charge');
-    C.seq(['cs21','cs22','cs23'],ex(),ey()-HT*.05,uW('cs23',HT*1.3),140,{z:12,hold:2.4,fade:360,stick:G.stick,at:[null,null,()=>{hit(0);C.flash(ex(),ey(),300,.5,'255,240,200')}]});
-    await P(200);
-    await me.show('f16');await P(150);
-    await me.show('f17');await P(170);
-    // 9. NỔ LỤC QUANG (hiệu ứng lớn nhất)
-    C.dim(.9,380);await me.show('c22');sfx('charge');me.shake(1.2);await P(260);me.shake(0);
-    me.lean(3,70);await me.show('c23');await P(80);
-    sfx('boom');C.flash(ex(),ey(),620,.95,'200,255,190');shakeStage();
-    at('cb3',uW('cb3',big*1.15),{ms:1100,s0:.25,s1:1.2,in:.18,out:.55,z:13});
-    at('hit2',uW('hit2',HT*2),{ms:700,s0:.3,s1:1.4,in:.2,out:.5,z:13});
-    C.leaves(26,1500);hit(1);
-    await me.show('h1_04');await P(120);
-    await me.show('h1_05');await P(260);
-    me.lean(0,160);C.dim(0,700);me.glow(0,400);
-    await me.show('h1_07');await P(160);
-    await me.show('h1_08');await P(150);
-    await me.show('c24');await P(170);
-    await me.show('idle');await P(120);
-    hid(A,0);
-  }catch(e){
-    if(e!==EVAB){console.error('Lỗi liên kích Amanzo:',e);if(!finalDone&&C.live())impact(t,r,c.c2,'-'+r.dmg,1)}
+        const w=m.w*unit,h=m.h*unit,cx=rawX*unit,cy=rawY*unit;
+        const xy=o.pos?o.pos(global,k,p):{x:o.x,y:o.y};let x=xy.x,y=xy.y;
+        const ax=d>0?cx:w-cx;
+        if(o.fit){x=Math.min(C.SW-5-(w-ax),Math.max(ax+5,x));y=Math.min(C.SH-5-(h-cy),Math.max(cy+5,y))}
+        if(k!==ix){ix=k;start=begin;el.replaceChildren(imgs[k]);if(f.at)f.at({x,y,w,h,ax,cy,d,unit,k});}
+        const i=imgs[k];
+        i.style.width=w.toFixed(2)+'px';i.style.height=h.toFixed(2)+'px';i.style.left=(-ax).toFixed(2)+'px';i.style.top=(-cy).toFixed(2)+'px';
+        i.style.scale=`${d} 1`;i.style.transformOrigin=`50% ${cy}px`;
+        el.style.translate=`${x.toFixed(2)}px ${y.toFixed(2)}px`;
+        const a=Math.min(1,t/(o.fadeIn??90),(total-t)/(o.fadeOut??140));el.style.opacity=String(amEase(Math.max(0,a)));
+        if(elapsed>=total)return end();requestAnimationFrame(tick);
+      }catch(e){end(e)}
+    }
+    requestAnimationFrame(tick);
+  });
+}
+async function amPoses(C,keys){
+  for(const key of keys){
+    const [n,ms=100,opts={}]=typeof key==='string'?[key]:key;
+    if(!AMP[n])throw Error('Missing Amanzo pose '+n);
+    if(opts.move!==undefined)C.me.move(C.X+opts.move*C.d*C.IH,C.footY,ms);
+    if(opts.lean!==undefined)C.me.lean(opts.lean,ms);
+    if(opts.squash)C.me.squash(opts.squash);
+    await C.me.show(n);if(opts.at)opts.at();await C.P(ms);
   }
-  finally{G.stop();rig.stop();hid(A,0);me.end(220);C.done()}
 }
-
+const amGround=(C,rig)=>()=>({x:C.pt.x+rig.R.x,y:C.gT});
+const amTarget=(C,rig)=>()=>{const q=pos(C.T);return{x:q.x,y:q.y}};
+async function amBegin(C,title){
+  shout(C.A.id==='c0'?0:1,title,1);
+  await C.me.show('idle');hid(C.A,1);
+}
+async function amFinish(C){
+  if(C.live()){C.me.move(C.X,C.footY,180);C.me.lean(0,140);C.me.glow(0,180);await C.me.show('idle');await C.P(185)}
+}
+function amDamage(C,t,r,weights){
+  const parts=amShares(r.dmg,weights);let idx=0;
+  return {hit(big=false){if(idx>=parts.length||!C.live())return;const fin=idx===parts.length-1;C.sfx(big?'boom':'hit');impact(t,r,F(C.A.id==='c0'?0:1).c2,'-'+parts[idx++],fin?1:0);if(big)shakeStage()},finish(){if(idx<parts.length&&C.live()){const rest=parts.slice(idx).reduce((v,x)=>v+x,0);idx=parts.length;impact(t,r,F(C.A.id==='c0'?0:1).c2,'-'+rest,1)}},get done(){return idx>=parts.length}};
+}
+function amClean(C,rig){if(rig)rig.stop();C.me.kill();C.done()}
+// Normal 1: eight unique poses. Six distinct FX frames with forward travel and
+// impact only when the leaf reaches the opponent. No X/leaf after-image body.
+let AMN=0;
+async function amHit1(a,t,r){
+  const C=amCtx(a,t),{me,d,IH,HT,pt,P}=C,dam=amDamage(C,t,r,[]);
+  try{
+    await amBegin(C,'LÁ PHONG NHẬN!');
+    await amPoses(C,[['h1_01',100],['h1_02',85],['h1_03',165,{lean:-3}],['h1_04',70,{lean:2,move:.045}]]);
+    C.sfx('whoosh');await me.show('h1_05');
+    const h=C.hand(.48,.59),tx=pt.x-d*HT*.04,ty=pt.y;
+    const travel=amFlow(C,[amFrame('leaf1',95,.42,.68),amFrame('leaf2',110,.68,.88),amFrame('leaf3',120,.88,1.02)],{
+      width:HT*.94,ref:1,flip:d,fadeIn:65,fadeOut:35,
+      pos:p=>({x:h.x+(tx-h.x)*amEase(p),y:h.y+(ty-h.y)*p-Math.sin(p*Math.PI)*IH*.07})
+    });
+    await amPoses(C,[['h1_06',200,{lean:0,move:.035}]]);await travel;dam.hit();
+    const dissipate=amFlow(C,[amFrame('sl5',100,.68,1),amFrame('sl3',125,.95,1.09),amFrame('sl6',170,1,1.15)],{width:HT*1.05,ref:1,x:tx,y:ty,flip:d,fadeIn:35,fadeOut:140});
+    await amPoses(C,[['h1_07',135],['h1_08',170,{move:0}]]);await dissipate;await amFinish(C);
+  }catch(e){if(e!==EVAB){console.error('Amanzo Lá Phong Nhận',e);dam.finish()}}finally{amClean(C)}
+}
+async function amHit2(a,t,r){
+  const C=amCtx(a,t),{me,HT,pt,gT,P}=C,rig=amRig(C),dam=amDamage(C,t,r,[]);
+  try{
+    await amBegin(C,'GAI RỄ TRỒI!');
+    await amPoses(C,[['h2_01',100],['h2_02',135],['h2_03',110,{lean:3}],['h2_04',125,{squash:.025}],['h2_05',130]]);
+    C.sfx('rumble');
+    const roots=amFlow(C,[amFrame('root1',140,.2,.48),amFrame('root2',130,.48,.8),amFrame('root3',150,.8,1,()=>{dam.hit();rig.tween('y',HT*.32,260)}),amFrame('root4',150,1,1),amFrame('root5',140,1,.76,()=>rig.tween('y',0,300,'cubic-bezier(.5,0,1,.8)')),amFrame('root6',200,.76,.35)],{width:HT*1.5,ref:2,ground:true,x:pt.x,y:gT,fadeIn:100,fadeOut:190,z:9});
+    await amPoses(C,[['h2_06',170,{lean:0}],['h2_07',260],['h2_08',240]]);await roots;await amFinish(C);
+  }catch(e){if(e!==EVAB){console.error('Amanzo Gai Rễ Trồi',e);dam.finish()}}finally{amClean(C,rig)}
+}
 function amPlay(a,t,r,kind){
-  if(kind==='fin')return typeof amFin==='function'?amFin(a,t,r):amCombo(a,t,r);
+  if(kind==='fin')return amFin(a,t,r);
   if(kind==='combo')return amCombo(a,t,r);
-  return (AMN++%2?amHit2:amHit1)(a,t,r)}
+  return (AMN++%2?amHit2:amHit1)(a,t,r);
+}
+// Dedicated combo frames; no borrowing from the normal or finisher.
+const AMCOMBO_POSES=[
+  'c01','c20','c21','c02','co1','co2','c03','c04',
+  'c05','c06','cp1','cp2','cp3','c10',
+  'c11','c12','c15','c07',
+  'c22','ct1','c23','ct2','ct3','c08','c09','c19',
+  'c14','c13','cr1','cr2','cr3','c24'
+];
+async function amCombo(a,t,r){
+  const C=amCtx(a,t),{me,d,IH,HT,SW,SH,pt,gT,P}=C,rig=amRig(C),R=rig.R,dam=amDamage(C,t,r,[.09,.14,.18,.23,.12]);
+  const at=amTarget(C,rig),ground=amGround(C,rig),width=Math.min(SW*.87,SH*1.32);
+  const Fm=amFrame;
+  const small=(seq,opts={})=>amFlow(C,seq,{width:HT*1.18,pos:at,z:11,...opts});
+  const huge=(seq,opts={})=>amFlow(C,seq,{width,pos:at,fit:true,maxH:SH*.9,fadeIn:130,fadeOut:230,z:11,...opts});
+  try{
+    await amBegin(C,'RỪNG THIÊNG TRÓI BUỘC!');
+    C.dim(.46,650);me.glow(.25,600);C.sfx('charge');
+    await amPoses(C,[['c01',112],['c20',115],['c21',112],['c02',105]]);
+    const magic=small([Fm('ch1',140,.34,.65),Fm('ch2',190,.65,1),Fm('ch3',220,1,1.05)],{width:IH*.5,pos:()=>C.hand(.42,.65),fadeIn:100,fadeOut:170});
+    await amPoses(C,[['co1',135],['co2',115,{lean:2}],['c03',95],['c04',130,{lean:0}]]);await magic;
+
+    // Vines reach from below, coil tightly, then grip and lift the target.
+    await amPoses(C,[['c05',120],['c06',140]]);
+    const bind=small([Fm('cs11',190,.45,.84),Fm('cs12',220,.84,1,()=>dam.hit()),Fm('cs13',340,1,1.04)],{width:HT*1.45,fadeIn:150,fadeOut:230});
+    const lift=Math.max(0,Math.min(HT*.52,pt.y-HT*.64-16));
+    const roots=small([Fm('vine1',170,.24,.54),Fm('vine2',200,.54,.92,()=>rig.tween('y',lift,520)),Fm('vine3',420,.92,1,()=>dam.hit())],{width:HT*1.52,pos:ground,ground:true,z:9,fadeIn:100,fadeOut:220});
+    await amPoses(C,[['cp1',135],['cp2',150,{lean:-2}],['cp3',160,{lean:-3}],['c10',200,{lean:0}]]);await Promise.all([bind,roots]);
+
+    // Storm curls around the lifted target, builds, then scatters into leaves.
+    me.glow(.56,300);
+    const storm=huge([Fm('stormStart',270,.1,.63),Fm('cb1',520,.63,1,()=>dam.hit(true)),Fm('stormEnd',380,1,1.08)],{width:width*.92,fadeIn:230,fadeOut:330});
+    await amPoses(C,[['c11',175],['c12',160],['c15',165],['c07',225]]);await storm;
+    await rig.tween('y',0,300,'cubic-bezier(.55,0,1,.75)');
+
+    // Raise wand, point, lift foot. The wall's first root emerges only when
+    // the stomp begins; its real drawn strike and collapse follow.
+    await amPoses(C,[['c22',120],['ct1',125],['c23',105],['ct2',130],['ct3',165]]);
+    C.sfx('stomp');const wall=huge([Fm('wallStart',235,.28,.62),Fm('wallPeak',390,.62,1,()=>dam.hit(true)),Fm('wallEnd',320,1,1.04)],{
+      width:width,pos:p=>({x:pt.x-d*HT*.35*(1-p),y:gT}),ground:true,flip:d,z:10,fadeIn:140,fadeOut:220
+    });
+    await amPoses(C,[['c08',140,{squash:.035,lean:2}],['c09',180],['c19',210,{lean:0}]]);await wall;
+
+    // Lotus blossoms under the opponent, followed by leaf-light strikes.
+    const lotus=small([Fm('cs21',165,.38,.65),Fm('cs22',200,.65,.94),Fm('cs23',260,.94,1,()=>dam.hit())],{pos:ground,ground:true,width:HT*1.3,z:10});
+    await amPoses(C,[['c14',150],['c13',160,{lean:2}]]);await lotus;
+    const light=small([Fm('hit1',100,.4,.7),Fm('hit2',135,.7,1),Fm('hit3',170,1,1.05)],{width:HT*.9,fadeIn:60,fadeOut:125});
+    await light;
+    C.dim(.7,300);me.glow(.7,220);
+    const explosion=huge([Fm('comboBurstStart',240,.14,.6),Fm('cb3',320,.6,1,()=>{dam.hit(true);C.flash(at().x,at().y,160,.24)}),Fm('comboBurstEnd',430,1,1.13)],{width:width*1.04,fadeIn:200,fadeOut:300,z:13});
+    await amPoses(C,[['cr1',145,{lean:0}],['cr2',170],['cr3',210],['c24',190]]);await explosion;
+    C.dim(0,350);await amFinish(C);
+  }catch(e){if(e!==EVAB){console.error('Amanzo Rừng Thiêng Trói Buộc',e);dam.finish()}}
+  finally{amClean(C,rig)}
+}
