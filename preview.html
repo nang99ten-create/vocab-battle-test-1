@@ -7,6 +7,7 @@ const an=Element.prototype.animate;Element.prototype.animate=function(kf,o){if(t
 const err=m=>{let d=document.getElementById('err9');if(!d){d=document.createElement('pre');d.id='err9';d.style.cssText='position:fixed;left:0;top:0;z-index:99999;background:#600;color:#fff;font:11px monospace;max-width:900px;white-space:pre-wrap;pointer-events:none';(document.body||document.documentElement).appendChild(d)}d.textContent+='ERR '+m+'\n'};
 addEventListener('error',e=>err(e.message+' @'+e.lineno));addEventListener('unhandledrejection',e=>err(e.reason&&(e.reason.stack||e.reason.message)||e.reason));
 const ce=console.error;console.error=(...a)=>{err(a.map(String).join(' '));ce(...a)};
+if(q.get('dot'))setInterval(()=>{for(const id of ['c0','c1']){const im=document.querySelector('#'+id+' img');if(!im)continue;let d=document.getElementById('dot'+id);if(!d){d=document.createElement('div');d.id='dot'+id;d.style.cssText='position:fixed;z-index:99998;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#f0f;border:2px solid #000;pointer-events:none';document.body.appendChild(d)}const r=im.getBoundingClientRect();d.style.left=(r.left+r.width/2)+'px';d.style.top=(r.top+r.height/2)+'px'}},30);
 })();</script><meta charset="utf-8"><title>Đấu trí từ vựng - Quyết đấu</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
