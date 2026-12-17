@@ -83,6 +83,26 @@ def matte_black(rgb):
     return np.dstack([np.clip(col, 0, 255), a * 255]).astype(np.uint8)
 
 
+def matte_solid(rgb):
+    """Nền đen -> alpha cho VẬT THỂ ĐẶC (thiên thạch, rồng đá): thân vật thể đặc 100% (đá tối không bị trong suốt),
+    chỉ phần lửa/khói mảnh ở rìa mới trong suốt theo độ sáng như matte_black."""
+    mx = rgb.max(2).astype(np.float32)
+    ag = np.clip((mx - 14) / 190, 0, 1) ** .85                       # alpha kiểu ánh sáng
+    m = (mx > 24).astype(np.uint8)
+    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((7, 7), np.uint8))
+    m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))   # bỏ hạt lửa/khói mảnh: chỉ giữ khối đặc
+    n, lab, st, _ = cv2.connectedComponentsWithStats(m, 8)
+    keep = np.zeros(m.shape, np.uint8)
+    for i in range(1, n):
+        if st[i, 4] >= 1500: keep[lab == i] = 1
+    keep = cv2.erode(keep, np.ones((3, 3), np.uint8))
+    asd = cv2.GaussianBlur(keep.astype(np.float32), (5, 5), 1.2)
+    a = np.maximum(ag, asd)
+    af = a[..., None]
+    col = np.where(af > .02, rgb.astype(np.float32) / np.maximum(af, .02), 0)
+    return np.dstack([np.clip(col, 0, 255), a * 255]).astype(np.uint8)
+
+
 def figures(rgba, ncell=6, cols=3, rows=2):
     ncell = cols * rows
     """Gom vùng liền khối, gán vào ô theo khối lượng lớn nhất -> list 6 mặt nạ."""
@@ -152,6 +172,7 @@ def main():
     ap.add_argument('--anchor', choices=['mass', 'cell'], default='mass', help='fx: tâm = trọng tâm độ sáng (mass) hoặc tâm ô lưới (cell, giữ vị trí như Gemini vẽ)')
     ap.add_argument('--data'); ap.add_argument('--var'); ap.add_argument('--section')
     ap.add_argument('--qa', default='')
+    ap.add_argument('--matte', choices=['glow', 'solid'], default='glow', help='fx: glow = trong suốt theo độ sáng; solid = vật thể đặc (đá, rồng)')
     a = ap.parse_args()
     global FOOT; FOOT = a.foot
     names = a.names.split(',')
@@ -159,7 +180,7 @@ def main():
     def prep(rgb):
         if a.kind == 'pose':
             return matte_white(kill_sparkle(rgb, (255, 255, 255)))
-        return matte_black(kill_sparkle(rgb, (0, 0, 0)))
+        return (matte_solid if a.matte == 'solid' else matte_black)(kill_sparkle(rgb, (0, 0, 0)))
     if a.frames:      # ảnh đơn: mỗi ảnh một khung, giữ vùng liền khối lớn (bỏ hạt bụi lẻ)
         srcs = a.frames.split(',')
         frames = [prep(np.array(Image.open(s).convert('RGB'))) for s in srcs]

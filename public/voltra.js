@@ -78,6 +78,8 @@ function vlActor(o){
       b.appendChild(i);try{await i.decode()}catch(e){}
       if(!alive||n<shown){i.remove();return}
       shown=n;const old=cur;cur=i;swapT=performance.now();i.dataset.pose=name;
+      // dọn ảnh sót lại (khung giữa / tư thế đang hoà dở) – chỉ giữ ảnh ngay trước để hoà => không bao giờ hiện 2 thân cùng lúc
+      for(const e of [...b.children])if(e!==i&&e!==old&&!e.dataset.fx){e.getAnimations().forEach(x=>x.cancel());e.remove()}
       if(!old||ms<=1){i.style.opacity=1;if(old)old.remove();return i}
       i.style.zIndex=2;old.style.zIndex=1;
       i.animate([{opacity:0},{opacity:1}],{duration:ms,easing:'ease-out',fill:'forwards'}).finished.then(()=>{i.style.opacity=1;old.remove()},()=>old.remove());
@@ -85,7 +87,7 @@ function vlActor(o){
     move(nx,ny,ms,ease){tw={x0:px,y0:py,x1:nx,y1:ny,t0:performance.now(),ms:Math.max(1,ms),f:easeFn(ease||'cubic-bezier(.45,0,.2,1)')}},
     lean(v,ms=0,ease){if(ms<=0){tl=null;tilt=v;return}tl={a:tilt,b:v,t0:performance.now(),ms,f:easeFn(ease||'cubic-bezier(.3,.1,.3,1)')}},
     squash(v){squash=v},
-    smear(ms=90,stretch=1.22,op=.6,blur=2.6){if(!cur||!b.isConnected)return;const c=cur.cloneNode(false);
+    smear(ms=90,stretch=1.22,op=.6,blur=2.6){if(!cur||!b.isConnected)return;const c=cur.cloneNode(false);c.dataset.fx=1;
       c.style.opacity=op;c.style.zIndex=3;c.style.filter=`blur(${blur}px) brightness(1.35) saturate(1.5)`;b.appendChild(c);
       c.animate([{transform:'scaleX(1) translateX(0)',opacity:op},{transform:`scaleX(${stretch}) translateX(${kid*10*fd}px)`,opacity:0}],{duration:ms,easing:'ease-out'}).finished.then(()=>c.remove(),()=>c.remove())},
     glow(lv,ms=200){const cs=b.style.filter||AURA;
@@ -94,7 +96,10 @@ function vlActor(o){
       g.style.cssText=`position:absolute;left:0;top:0;z-index:7;pointer-events:none;translate:${b.style.translate};rotate:${b.style.rotate};transform-origin:0 0;opacity:${op}`;
       const c=cur.cloneNode(false);c.style.opacity=1;c.style.filter=`brightness(1.4) saturate(1.3) drop-shadow(0 0 10px ${col})`;g.appendChild(c);$('#fx').appendChild(g);
       g.animate([{opacity:op},{opacity:0}],{duration:ms,easing:'ease-out'}).finished.then(()=>g.remove(),()=>g.remove())},
-    end(ms=220){alive=false;for(const e of [b,sh])e.animate([{opacity:+getComputedStyle(e).opacity||1},{opacity:0}],{duration:ms,fill:'forwards'}).finished.then(()=>e.remove(),()=>e.remove())},
+    end(ms=220){alive=false;for(const x of [...b.children])if(x!==cur){x.getAnimations().forEach(y=>y.cancel());x.remove()}
+      if(cur){cur.getAnimations().forEach(y=>y.cancel());cur.style.opacity=1}
+      if(cur&&cur.dataset.pose==='idle'){b.remove();sh.remove();return}   // đã về dáng đứng = trùng ảnh gốc -> đổi ngay, không để 2 hình chồng nhau
+      for(const e of [b,sh])e.animate([{opacity:+getComputedStyle(e).opacity||1},{opacity:0}],{duration:ms,fill:'forwards'}).finished.then(()=>e.remove(),()=>e.remove())},
     kill(){alive=false;b.remove();sh.remove()}};
   return MID.wrapShow(A,n=>{const f=VLP[n];return f&&{s:f.src,w:f.w,h:f.h,ax:f.ax,gy:f.gy,k:f.k}},
     (n,dd)=>{VLP[n]={src:dd.s,w:dd.w,h:dd.h,ax:dd.ax,gy:dd.gy,k:dd.k??1}})}
