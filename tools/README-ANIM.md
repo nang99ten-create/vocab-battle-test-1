@@ -171,3 +171,7 @@ python3 tools/build_gemini_sheet.py --sheet gemini_raw/voltra/fx_slash.png --kin
   - Cú KO đặt ở rồng gầm `e21` trong lúc Richter quay lưng (`z27..z31`): sau KO camera zoom về phía kẻ địch.
 - Gemini: tài khoản hết lượt thì đổi sang tài khoản Google khác đã đăng nhập (giao diện tiếng Việt: nút "Gửi", "Lựa chọn khác" -> "Sao chép").
   Tải lên GitHub: chờ 3–4 giây sau khi dán ảnh cuối rồi mới Commit (commit quá sớm -> trang lỗi, mất cả lượt).
+- Hiệu ứng là **vật thể đặc** (thiên thạch, rồng đá, khối đá) thì cắt với `--matte solid`: thân vật đặc 100%, chỉ lửa/khói mảnh ở rìa trong suốt.
+  Mặc định `--matte glow` (alpha theo độ sáng) làm đá xám tối thành nửa trong suốt, nhạt nhoà. Richter: `e07..e12`, `e19..e23` dùng `solid`.
+- Diễn viên (vlActor, rcActor): mỗi lần đổi tư thế xoá ngay ảnh sót (khung giữa RIFE / tư thế đang hoà dở), chỉ giữ ảnh ngay trước để hoà;
+  kết thúc ở dáng `idle` thì đổi sang ảnh gốc ngay (không mờ dần chồng lên ảnh gốc) => không bao giờ hiện 2 thân cùng lúc.

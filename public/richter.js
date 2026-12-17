@@ -73,6 +73,8 @@ function rcActor(o){
       b.appendChild(i);try{await i.decode()}catch(e){}
       if(!alive||n<shown){i.remove();return}
       shown=n;const old=cur;cur=i;swapT=performance.now();i.dataset.pose=name;
+      // dọn ảnh sót lại (khung giữa / tư thế đang hoà dở) – chỉ giữ ảnh ngay trước để hoà => không bao giờ hiện 2 thân cùng lúc
+      for(const e of [...b.children])if(e!==i&&e!==old&&!e.dataset.fx){e.getAnimations().forEach(x=>x.cancel());e.remove()}
       if(!old||ms<=1){i.style.opacity=1;if(old)old.remove();return i}
       i.style.zIndex=2;old.style.zIndex=1;
       i.animate([{opacity:0},{opacity:1}],{duration:ms,easing:'ease-out',fill:'forwards'}).finished.then(()=>{i.style.opacity=1;old.remove()},()=>old.remove());
@@ -84,7 +86,10 @@ function rcActor(o){
     shake(v){jit=v},
     glow(lv,ms=200){const cs=b.style.filter||AURA;
       b.animate([{filter:cs},{filter:lv?`drop-shadow(0 0 ${6+lv*14}px rgba(255,170,70,${Math.min(1,.5+lv*.4)})) drop-shadow(0 2px 2px rgba(16,26,40,.42)) brightness(${1+lv*.08})`:AURA}],{duration:ms,fill:'forwards',easing:'ease-out'})},
-    end(ms=220){alive=false;for(const e of [b,sh])e.animate([{opacity:+getComputedStyle(e).opacity||1},{opacity:0}],{duration:ms,fill:'forwards'}).finished.then(()=>e.remove(),()=>e.remove())},
+    end(ms=220){alive=false;for(const x of [...b.children])if(x!==cur){x.getAnimations().forEach(y=>y.cancel());x.remove()}
+      if(cur){cur.getAnimations().forEach(y=>y.cancel());cur.style.opacity=1}
+      if(cur&&cur.dataset.pose==='idle'){b.remove();sh.remove();return}   // đã về dáng đứng = trùng ảnh gốc -> đổi ngay, không để 2 hình chồng nhau
+      for(const e of [b,sh])e.animate([{opacity:+getComputedStyle(e).opacity||1},{opacity:0}],{duration:ms,fill:'forwards'}).finished.then(()=>e.remove(),()=>e.remove())},
     kill(){alive=false;b.remove();sh.remove()}};
   return MID.wrapShow(A,n=>{const f=RCP[n];return f&&{s:f.src,w:f.w,h:f.h,ax:f.ax,gy:f.gy,k:f.k}},
     (n,dd)=>{RCP[n]={src:dd.s,w:dd.w,h:dd.h,ax:dd.ax,gy:dd.gy,k:dd.k??1}})}
@@ -104,12 +109,12 @@ function rcCtx(a,t){
     e.style.cssText=`position:absolute;max-width:none;pointer-events:none;z-index:${o.z||11};width:${f.w*u}px;height:${f.h*u}px;left:${x-ax*u}px;top:${y-f.cy*u}px;scale:${fl} 1;transform-origin:${ax*u}px ${f.cy*u}px;`+(o.css||'');
     return C.add(e)};
   // chạy chuỗi ảnh hiệu ứng tại chỗ: mỗi khung hoà vào khung sau (không giật). ms = thời gian mỗi khung
-  //  o.at = {i: hàm gọi khi tới khung i}; trả về promise khi khung cuối mờ hết
+  //  o.at = {i: hàm gọi khi tới khung i}; o.xf = tỉ lệ thời gian hoà khung trước (mặc định .6); trả về promise khi khung cuối mờ hết
   C.seq=(names,x,y,u,ms,o={})=>new Promise(res=>{
     const imgs=names.map(n=>{const e=C.img(n,x,y,u,o);e.style.opacity=0;return e});
     let i=0;const run=()=>{if(!C.live()){res();return}
       const e=imgs[i];if(o.at&&o.at[i])try{o.at[i]()}catch(er){console.error(er)}
-      e.style.opacity=1;if(i>0){const p=imgs[i-1];C.an(p,[{opacity:1},{opacity:0}],{duration:ms*.6}).then(()=>p.remove())}
+      e.style.opacity=1;if(i>0){const p=imgs[i-1];C.an(p,[{opacity:1},{opacity:0}],{duration:ms*(o.xf??.6)}).then(()=>p.remove())}
       i++;if(i<imgs.length)setTimeout(run,ms*(HSV.until>performance.now()?1.4:1));
       else{setTimeout(()=>C.an(e,[{opacity:1},{opacity:0}],{duration:o.fade||260}).then(()=>{e.remove();res()}),ms*(o.hold||1))}};
     Promise.all(imgs.map(e=>e.decode().catch(()=>{}))).then(run)});

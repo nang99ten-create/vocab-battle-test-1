@@ -44,7 +44,7 @@ async function rcFin(a,t,r){
     // ================= B. THIÊN THẠCH =================
     const hx=X+d*IH*.06,hy=footY-IH*1.32;                                     // tâm khối đá: ngay trên đầu
     sfx('rumble');await me.show('z09',110,1);
-    run.push(C.seq(E('e07','e08','e09'),hx,hy,u2,170,{flip:fl,z:12,hold:1.4,fade:220}));
+    run.push(C.seq(E('e07','e08','e09'),hx,hy,u2,170,{flip:fl,z:12,hold:1.4,fade:220,xf:.35}));
     await P(330);
     me.shake(1.5);await me.show('z10',110,1);await P(260);                    // khuỵu gối vì sức nặng
     const met=C.img('e10',hx,hy-IH*.08,uM,{flip:fl,z:12});met.style.opacity=0;   // thiên thạch hoàn chỉnh
@@ -85,7 +85,7 @@ async function rcFin(a,t,r){
     me.shake(1.5);await me.show('z26',100,1);await P(220);me.shake(0);       // siết nắm đấm
     // RỒNG ĐÁ trồi lên dưới chân kẻ địch trong lúc Richter thản nhiên quay lưng bước đi;
     // rồng gầm (nhịp cuối + KO) đúng lúc anh chạm vành mũ – camera KO zoom vào kẻ địch nên dáng cuối vẫn kịp hiện
-    run.push(C.seq(E('e19','e20','e21','e22','e23','e24'),pt.x,yDragon,u4,430,{flip:fl,z:12,hold:1.3,fade:520,at:{
+    run.push(C.seq(E('e19','e20','e21','e22','e23','e24'),pt.x,yDragon,u4,430,{flip:fl,z:12,hold:1.3,fade:520,xf:.25,at:{
       0:()=>{sfx('stomp');shakeStage();C.flash(pt.x,gT,260,.45)},
       1:()=>{sfx('boom');shakeStage()},
       2:()=>{sfx('boom');hitN(1,1);C.flash(pt.x,pt.y,620,.95)},             // RỒNG GẦM – KO
