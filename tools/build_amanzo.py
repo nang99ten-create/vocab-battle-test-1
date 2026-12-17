@@ -23,6 +23,7 @@ PX = 0.6                 # tỉ lệ lưu ảnh tư thế (dáng đứng ~410 px
 FACE = 57.0              # bề ngang mặt chuẩn (px ảnh gốc) ứng với PX
 PREFIX = {'a1': 'h1_', 'a2': 'h2_', 'c': 'c', 'f': 'f'}
 AIR = {'c16': 70, 'c17': 95, 'c18': 55}     # nhảy lên không (px ảnh lưu)
+BAND = 45                # neo chân: lấy cả hai chiếc giày (45 px phía trên đế thấp nhất)
 IDLE = 'h1_09'
 FXN = {'a1': 'sl', 'a2': 'rt'}             # tên ngắn: sl = lá chém, rt = rễ gai
 SOLID = {'rt', 'cv', 'cb2', 'fb2', 'fb3', 'fb4'}        # thân rễ/cây/nắm đấm gỗ: đặc, không trong suốt
@@ -65,9 +66,10 @@ def poses(meta, qa):
             cut = a[y0:y1, x0:x1].copy(); cut[..., 3] = np.where(mk[y0:y1, x0:x1], cut[..., 3], 0)
             h, w = cut.shape[:2]
             d = cv2.resize(cut, (round(w * s), round(h * s)), interpolation=cv2.INTER_AREA)
+            d = kill_fringe(d)
             al = d[..., 3] > 128
             yy, xx = np.where(al); gy = int(yy.max())
-            band = cv2.morphologyEx(al.astype(np.uint8), cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))[max(0, gy - 10):gy + 1]
+            band = cv2.morphologyEx(al.astype(np.uint8), cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))[max(0, gy - BAND):gy + 1]
             cols = np.where(band.any(0))[0]
             ax = (cols.min() + cols.max() + 1) / 2 if len(cols) else d.shape[1] / 2
             v = save(d, f'{OUT}/{name}.webp')
@@ -85,7 +87,9 @@ def matte_wood(rgb, thr=60):
     """Nền đen -> alpha cho rễ/cây/nắm đấm gỗ: thân gỗ đặc 100%, quầng sáng tối quanh nó vẫn trong suốt theo độ sáng."""
     f = rgb.astype(np.float32); mx = f.max(2)
     ag = np.clip((mx - 14) / 190, 0, 1) ** .85
-    m = (mx > thr).astype(np.uint8)
+    r, g, b = f[..., 0], f[..., 1], f[..., 2]
+    brown = (r >= g) & (r - b >= 6) & (mx > 16)      # bóng tối nâu dưới thân gỗ vẫn là gỗ (không bị khoét lỗ)
+    m = ((mx > thr) | brown).astype(np.uint8)
     m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
     m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8))
     n, lab, st, _ = cv2.connectedComponentsWithStats((1 - m).astype(np.uint8), 4)
@@ -95,9 +99,23 @@ def matte_wood(rgb, thr=60):
     for i in range(1, n):
         if st[i, 4] >= 1500: keep[lab == i] = 1
     keep = cv2.erode(keep, np.ones((3, 3), np.uint8))
-    a = np.maximum(ag, cv2.GaussianBlur(keep.astype(np.float32), (5, 5), 1.2))[..., None]
+    a = np.maximum(ag, cv2.GaussianBlur(keep.astype(np.float32), (9, 9), 2.5))[..., None]
     col = np.where(a > .02, f / np.maximum(a, .02), 0)
     return np.dstack([np.clip(col, 0, 255), a[..., 0] * 255]).astype(np.uint8)
+
+
+def kill_fringe(d, depth=7):
+    """Xoá viền trắng/xám nhạt bám quanh thân (nét viền do nền trắng để lại)."""
+    for _ in range(2):
+        al = (d[..., 3] > 20).astype(np.uint8)
+        dist = cv2.distanceTransform(al, cv2.DIST_L2, 3)
+        c = d[..., :3].astype(np.int16)
+        pale = (c.min(2) > 175) & (c.max(2) - c.min(2) < 45)
+        kill = pale & (dist > 0) & (dist <= depth)
+        d[..., 3] = np.where(kill, 0, d[..., 3])
+    a = d[..., 3].astype(np.float32); sm = cv2.GaussianBlur(a, (3, 3), .7)
+    d[..., 3] = np.minimum(a, sm).astype(np.uint8)          # mép mượt, không răng cưa
+    return d
 
 
 def fade(shape, k):
