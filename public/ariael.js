@@ -191,7 +191,15 @@ async function arCombo(a,t,r){
   const part=arShares(r.dmg,[.05,.04,.06,.06,.06,.06,.08]);     // xích | nhấc | 4 chùm sáng | lật trang | PHÁN QUYẾT (phần còn lại)
   let finalDone=false;
   const hitN=(i,big)=>{const fin=i===7;if(fin)finalDone=true;impact(t,r,c.c2,'-'+part[i],fin?1:0);if(big)shakeStage()};
-  const rig=arRig(C),R=rig.R,ex=()=>pt.x,ey=()=>pt.y-R.y;
+  const rig=arRig(C),R=rig.R,ex=()=>pt.x+R.x,ey=()=>pt.y-R.y;
+  // hiệu ứng quanh địch "dính" theo địch: địch bị nhấc/rơi thì vòng phép, xích, vụ nổ đi theo, luôn ở tâm
+  const glue=[];let glueOn=true;
+  const stick=e=>{glue.push({e,x0:R.x,y0:R.y});return e};
+  const glueLoop=()=>{if(!glueOn)return;for(let i=glue.length-1;i>=0;i--){const g=glue[i];if(!g.e.isConnected){glue.splice(i,1);continue}
+      g.e.style.translate=`${(R.x-g.x0).toFixed(1)}px ${(g.y0-R.y).toFixed(1)}px`}
+    requestAnimationFrame(glueLoop)};
+  requestAnimationFrame(glueLoop);
+  const at=(n,u,o)=>stick(C.pop(n,ex(),ey(),u,o));
   const fl=d,Wf=n=>ARF[n].w,Hf=n=>ARF[n].h;
   const uW=(n,wd)=>wd/Wf(n),uH=(n,h)=>h/Hf(n);
   try{
@@ -201,34 +209,34 @@ async function arCombo(a,t,r){
     await me.show('z01',110,1);me.glow(.3,260);await P(260);
     sfx('charge');await me.show('z02',100,1);await P(200);
     await me.show('z03',90,1);C.pop('i1',C.book('z03').x,C.book('z03').y,uW('i1',IH*.5),{ms:700,s0:.4,s1:1.1,r1:60});await P(170);
-    await me.show('z04',80,1);C.pop('q2',ex(),ey(),uW('q2',HT*1.7),{ms:2300,s0:.3,s1:1.05,r0:-30,r1:60,in:.18,out:.8,z:7,pk:.9});await P(110);
+    await me.show('z04',80,1);at('q2',uW('q2',HT*1.7),{ms:2300,s0:.3,s1:1.05,r0:-30,r1:60,in:.18,out:.8,z:7,pk:.9});await P(110);
     sfx('whoosh');await me.show('z05',80,1);
     const pg=[[-1.55,-.35,-14,.9],[1.5,-.5,16,1],[-.55,-.95,-6,.8],[.6,.2,10,.9]];
     pg.forEach(([ox,oy,rot,s],i)=>C.pop('g1',pt.x+ox*HT,pt.y+oy*HT,uH('g1',HT*1.45*s),{ms:1500,delay:i*110,s0:.35,s1:1,r0:rot-30,r1:rot,in:.3,out:.72,pk:.92,z:11}));
     await P(110);
     await me.show('z06',80,1);C.pop('p1',X+d*IH*.35,footY-IH*.55,uW('p1',IH*.9),{ms:900,s0:.5,s1:1.2,r1:90,flip:fl});await P(110);
     sfx('charge');await me.show('z07',80,1);me.glow(.6,300);
-    C.pop('q1',ex(),ey(),uW('q1',HT*2.3),{ms:1700,s0:.4,s1:1,r0:40,r1:-50,in:.2,out:.78,pk:.9,z:11});
-    C.pop('p2',ex(),ey(),uW('p2',HT*1.5),{ms:1500,s0:.3,s1:1.1,r1:40,in:.25,out:.7,pk:.85,z:7,delay:120});
+    at('q1',uW('q1',HT*2.3),{ms:1700,s0:.4,s1:1,r0:40,r1:-50,in:.2,out:.78,pk:.9,z:11});
+    at('p2',uW('p2',HT*1.5),{ms:1500,s0:.3,s1:1.1,r1:40,in:.25,out:.7,pk:.85,z:7,delay:120});
     await P(520);
     // ===== 2. XÍCH ÁNH SÁNG: quấn tay chân thân địch, nhấc bổng lên không =====
     sfx('whoosh');await me.show('z08',90,1);
-    const chainSphere=C.pop('p3',ex(),ey(),uW('p3',HT*1.45),{ms:3300,s0:.25,s1:1,in:.12,out:.88,pk:.95,z:12});
-    C.pop('c3',ex(),ey(),uW('c3',HT*2.4),{ms:3000,s0:.5,s1:1,r0:-15,r1:10,in:.18,out:.85,pk:.7,z:6});
+    const chainSphere=at('p3',uW('p3',HT*1.45),{ms:3300,s0:.25,s1:1,in:.12,out:.88,pk:.95,z:12});
+    at('c3',uW('c3',HT*2.4),{ms:3000,s0:.5,s1:1,r0:-15,r1:10,in:.18,out:.85,pk:.7,z:6});
     await P(110);
-    await me.show('z09',80,1);C.pop('c5',ex(),ey(),uW('c5',HT*2.7),{ms:700,s0:1.9,s1:.95,r1:20,in:.45,out:.75,pk:1});await P(120);
+    await me.show('z09',80,1);at('c5',uW('c5',HT*2.7),{ms:700,s0:1.9,s1:.95,r1:20,in:.45,out:.75,pk:1});await P(120);
     sfx('stomp');hitN(0,0);C.flash(ex(),ey(),220,.45);
-    await me.show('z10',80,1);C.pop('c4',ex(),ey(),uW('c4',HT*2.3),{ms:760,s0:2.0,s1:.9,r0:25,r1:-20,in:.45,out:.8,pk:1});me.glow(.7,300);await P(130);
+    await me.show('z10',80,1);at('c4',uW('c4',HT*2.3),{ms:760,s0:2.0,s1:.9,r0:25,r1:-20,in:.45,out:.8,pk:1});me.glow(.7,300);await P(130);
     await me.show('z11',90,1);sfx('charge');rig.tween('y',HT*.62,760);rig.tween('rot',-5,760);hitN(1,0);await P(200);
     await me.show('z12',90,1);await P(560);
     // ===== 3. ẤN GIÁNG: nhiều ấn phép quanh địch bắn chùm thánh quang từ nhiều hướng =====
     me.glow(.9,300);sfx('charge');await me.show('z13',90,1);
     const sealPos=[[-1,-.45],[1,-.5],[-.95,.45],[1,.4]];
-    sealPos.forEach(([ox,oy],i)=>C.pop('i1',ex()+ox*HT*.9,ey()+oy*HT*.9,uW('i1',HT*.8),{ms:1500,delay:i*60,s0:.2,s1:1,r0:0,r1:i%2?120:-120,in:.2,out:.75,pk:.95,z:11}));
-    C.pop('g2',ex(),ey(),uW('g2',HT*1.7),{ms:1500,s0:.3,s1:1,r1:80,in:.2,out:.8,pk:.9,z:7});
+    sealPos.forEach(([ox,oy],i)=>stick(C.pop('i1',ex()+ox*HT*.9,ey()+oy*HT*.9,uW('i1',HT*.8),{ms:1500,delay:i*60,s0:.2,s1:1,r0:0,r1:i%2?120:-120,in:.2,out:.75,pk:.95,z:11})));
+    at('g2',uW('g2',HT*1.7),{ms:1500,s0:.3,s1:1,r1:80,in:.2,out:.8,pk:.9,z:7});
     await P(220);
-    const beam=async(ang,i)=>{sfx('boom');hitN(2+i,0);C.pop('b1',ex(),ey(),uW('b1',HT*3.6),{ms:420,s0:.4,s1:1,in:.3,out:.6,z:12}).style.rotate=ang+'deg';
-      C.pop('b3',ex(),ey(),uW('b3',HT*3.8),{ms:460,s0:.5,s1:1.05,in:.3,out:.6,z:13,sy:1.5}).style.rotate=ang+'deg';
+    const beam=async(ang,i)=>{sfx('boom');hitN(2+i,0);at('b1',uW('b1',HT*3.6),{ms:420,s0:.4,s1:1,in:.3,out:.6,z:12}).style.rotate=ang+'deg';
+      at('b3',uW('b3',HT*3.8),{ms:460,s0:.5,s1:1.05,in:.3,out:.6,z:13,sy:1.5}).style.rotate=ang+'deg';
       C.flash(ex(),ey(),200,.4)};
     await me.show('z14',60,1);me.lean(3,60);beam(0,0);await P(190);
     await me.show('z15',70,1);beam(58,1);await P(190);
@@ -236,8 +244,8 @@ async function arCombo(a,t,r){
     await me.show('z17',70,1);beam(90,3);await P(230);
     me.lean(0,100);
     await me.show('z18',80,1);sfx('boom');hitN(6,1);C.flash(ex(),ey(),460,.85);
-    C.pop('b2',ex(),ey(),uW('b2',HT*3.2),{ms:760,s0:.5,s1:1.25,in:.25,out:.55,z:13});
-    C.pop('q3',ex(),ey(),uW('q3',HT*2.6),{ms:720,s0:.3,s1:1.5,in:.2,out:.5,z:12});
+    at('b2',uW('b2',HT*3.2),{ms:760,s0:.5,s1:1.25,in:.25,out:.55,z:13});
+    at('q3',uW('q3',HT*2.6),{ms:720,s0:.3,s1:1.5,in:.2,out:.5,z:12});
     await P(380);
     // ===== 4. PHÁN QUYẾT: Thánh Điển khổng lồ trên trời -> cột thánh quang -> nổ mặt trời =====
     C.dim(1,500);me.glow(1,400);
@@ -260,13 +268,16 @@ async function arCombo(a,t,r){
     // cột thánh quang giáng xuống (cùng 1 ảnh nhấp nháy)
     const pil=[0,1,2,3,4,5].map(i=>C.img('pl1',ex(),baseY,uP*(1+(i%2)*.025),{z:9,css:'opacity:0'}));
     pil.forEach((e,i)=>e.animate([{opacity:0,transform:'scaleY(.05) scaleX(.6)'},{opacity:1,transform:'scaleY(1) scaleX(1)',offset:.3},{opacity:i%2?.92:1,offset:.8},{opacity:0,transform:'scaleX(1.25)'}],{duration:1100,delay:i*90,fill:'both',easing:'ease-out'}).finished.then(()=>e.remove(),()=>e.remove()));
-    me.shake(1.6);await P(300);
-    me.shake(0);await me.show('z30',70,1);
+    // cột sáng đánh trúng -> địch bị dập thẳng xuống đất (không còn lơ lửng)
+    me.shake(1.6);await P(90);
+    rig.tween('rot',0,240);await rig.tween('y',0,240,'cubic-bezier(.6,0,1,.55)');
+    shakeStage();C.flash(ex(),gT,260,.6);rig.R.jit=6;
+    C.wave('q3',ex(),gT,SW*.8,600);
+    me.shake(0);await me.show('z30',70,1);rig.R.jit=0;
     C.flash(ex(),ey(),700,.95,'255,250,220');shakeStage();
-    C.pop('i2',ex(),ey(),uW('i2',HT*3.9),{ms:1000,s0:.25,s1:1.15,in:.2,out:.5,z:13});
+    at('i2',uW('i2',HT*3.9),{ms:1000,s0:.25,s1:1.15,in:.2,out:.5,z:13});
     C.wave('q3',ex(),gT,SW*1.2,1000);
     hitN(7,1);
-    rig.tween('y',0,420,'cubic-bezier(.55,0,1,.6)');rig.tween('rot',0,420);
     await P(430);shakeStage();C.flash(ex(),gT,300,.4);rig.R.jit=5;await P(160);rig.R.jit=0;
     await P(520);
     C.dim(0,700);me.glow(0,400);
@@ -277,7 +288,7 @@ async function arCombo(a,t,r){
   }catch(e){
     if(e!==EVAB){console.error('Lỗi liên kích Ariael:',e);if(!finalDone&&C.live())impact(t,r,c.c2,'-'+r.dmg,1)}
   }
-  finally{rig.stop();hid(A,0);me.end(240);C.done()}
+  finally{glueOn=false;rig.stop();hid(A,0);me.end(240);C.done()}
 }
 
 // =====================================================================
