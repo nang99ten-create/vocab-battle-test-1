@@ -47,7 +47,7 @@ async function rcFin(a,t,r){
     run.push(C.seq(E('e07','e08','e09'),hx,hy,u2,170,{flip:fl,z:12,hold:1.4,fade:220,xf:.35}));
     await P(330);
     me.shake(1.5);await me.show('z10',110,1);await P(260);                    // khuỵu gối vì sức nặng
-    const met=C.img('e10',hx,hy-IH*.08,uM,{flip:fl,z:12});met.style.opacity=0;   // thiên thạch hoàn chỉnh
+    const met=C.img('e10',hx,hy-IH*.08,uM,{flip:-fl,z:12});met.style.opacity=0;   // thiên thạch hoàn chỉnh – ảnh gốc chúc xuống bên trái -> lật để chúc về phía đối thủ
     C.an(met,[{opacity:0,transform:'scale(.8)'},{opacity:1,transform:'scale(1)'}],{duration:260});
     sfx('charge');await me.show('z11',100,1);await P(260);me.shake(0);
     me.lean(-5,220);await me.show('z12',110,1);await P(200);                  // ngả người lấy đà
@@ -85,7 +85,7 @@ async function rcFin(a,t,r){
     me.shake(1.5);await me.show('z26',100,1);await P(220);me.shake(0);       // siết nắm đấm
     // RỒNG ĐÁ trồi lên dưới chân kẻ địch trong lúc Richter thản nhiên quay lưng bước đi;
     // rồng gầm (nhịp cuối + KO) đúng lúc anh chạm vành mũ – camera KO zoom vào kẻ địch nên dáng cuối vẫn kịp hiện
-    run.push(C.seq(E('e19','e20','e21','e22','e23','e24'),pt.x,yDragon,u4,430,{flip:fl,z:12,hold:1.3,fade:520,xf:.25,at:{
+    run.push(C.seq(E('e19','e20','e21','e22','e23','e24'),pt.x,yDragon,u4,430,{flip:fl,z:12,hold:1.3,fade:520,xf:.25,big:{e23:1.4},at:{
       0:()=>{sfx('stomp');shakeStage();C.flash(pt.x,gT,260,.45)},
       1:()=>{sfx('boom');shakeStage()},
       2:()=>{sfx('boom');hitN(1,1);C.flash(pt.x,pt.y,620,.95)},             // RỒNG GẦM – KO
@@ -99,6 +99,7 @@ async function rcFin(a,t,r){
     await me.show('z31',120,1);sfx('sand');await P(480);
     await me.show('z32',140,1);await P(900);
     await Promise.all(run);
+    await me.show('idle',150);await P(120);   // về tư thế đứng trước khi trả lại ảnh gốc: không bị giật hình
   }catch(e){
     if(e!==EVAB){console.error('Lỗi kết liễu Richter:',e);if(!finalDone&&C.live()){finalDone=true;impact(t,r,c.c2,'-'+part[1],1)}}
   }

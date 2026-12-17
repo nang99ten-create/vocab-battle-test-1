@@ -80,16 +80,15 @@ function vlActor(o){
       shown=n;const old=cur;cur=i;swapT=performance.now();i.dataset.pose=name;
       // dọn ảnh sót lại (khung giữa / tư thế đang hoà dở) – chỉ giữ ảnh ngay trước để hoà => không bao giờ hiện 2 thân cùng lúc
       for(const e of [...b.children])if(e!==i&&e!==old&&!e.dataset.fx){e.getAnimations().forEach(x=>x.cancel());e.remove()}
-      if(!old||ms<=1){i.style.opacity=1;if(old)old.remove();return i}
-      i.style.zIndex=2;old.style.zIndex=1;
-      i.animate([{opacity:0},{opacity:1}],{duration:ms,easing:'ease-out',fill:'forwards'}).finished.then(()=>{i.style.opacity=1;old.remove()},()=>old.remove());
+      // đổi khung NGAY (không hoà mờ 2 tư thế): hoà mờ làm 2 thân chồng lên nhau trong ~0.1 s
+      i.style.opacity=1;if(old){old.getAnimations().forEach(x=>x.cancel());old.remove()}
       return i},
     move(nx,ny,ms,ease){tw={x0:px,y0:py,x1:nx,y1:ny,t0:performance.now(),ms:Math.max(1,ms),f:easeFn(ease||'cubic-bezier(.45,0,.2,1)')}},
     lean(v,ms=0,ease){if(ms<=0){tl=null;tilt=v;return}tl={a:tilt,b:v,t0:performance.now(),ms,f:easeFn(ease||'cubic-bezier(.3,.1,.3,1)')}},
     squash(v){squash=v},
-    smear(ms=90,stretch=1.22,op=.6,blur=2.6){if(!cur||!b.isConnected)return;const c=cur.cloneNode(false);c.dataset.fx=1;
-      c.style.opacity=op;c.style.zIndex=3;c.style.filter=`blur(${blur}px) brightness(1.35) saturate(1.5)`;b.appendChild(c);
-      c.animate([{transform:'scaleX(1) translateX(0)',opacity:op},{transform:`scaleX(${stretch}) translateX(${kid*10*fd}px)`,opacity:0}],{duration:ms,easing:'ease-out'}).finished.then(()=>c.remove(),()=>c.remove())},
+    // vệt tốc độ: KHÔNG nhân bản ảnh nữa (bản sao lệch ra trông như có 2 Voltra) – chỉ loé sáng + nhoè nhẹ ngay trên chính khung đang hiện
+    smear(ms=90,stretch=1.22,op=.6,blur=2.6){if(!cur||!b.isConnected)return;const e=cur;
+      e.animate([{filter:`blur(${(blur*.45).toFixed(2)}px) brightness(${(1+op*.6).toFixed(2)}) saturate(1.4)`},{filter:'none'}],{duration:ms+40,easing:'ease-out'})},
     glow(lv,ms=200){const cs=b.style.filter||AURA;
       b.animate([{filter:cs},{filter:lv?`drop-shadow(0 0 ${6+lv*16}px rgba(255,214,64,${Math.min(1,.55+lv*.45)})) drop-shadow(0 0 ${3+lv*5}px rgba(255,250,210,${lv*.7})) brightness(${1+lv*.12})`:AURA}],{duration:ms,fill:'forwards',easing:'ease-out'})},
     ghost(op=.4,ms=300,col='#ffd84a'){if(!cur||!b.isConnected)return;const g=document.createElement('div');
@@ -98,8 +97,8 @@ function vlActor(o){
       g.animate([{opacity:op},{opacity:0}],{duration:ms,easing:'ease-out'}).finished.then(()=>g.remove(),()=>g.remove())},
     end(ms=220){alive=false;for(const x of [...b.children])if(x!==cur){x.getAnimations().forEach(y=>y.cancel());x.remove()}
       if(cur){cur.getAnimations().forEach(y=>y.cancel());cur.style.opacity=1}
-      if(cur&&cur.dataset.pose==='idle'){b.remove();sh.remove();return}   // đã về dáng đứng = trùng ảnh gốc -> đổi ngay, không để 2 hình chồng nhau
-      for(const e of [b,sh])e.animate([{opacity:+getComputedStyle(e).opacity||1},{opacity:0}],{duration:ms,fill:'forwards'}).finished.then(()=>e.remove(),()=>e.remove())},
+      // luôn đổi về ảnh gốc NGAY trong cùng khung hình với hid(A,0): không bao giờ mờ dần chồng lên ảnh gốc (=> 2 thân)
+      b.remove();sh.remove()},
     kill(){alive=false;b.remove();sh.remove()}};
   return MID.wrapShow(A,n=>{const f=VLP[n];return f&&{s:f.src,w:f.w,h:f.h,ax:f.ax,gy:f.gy,k:f.k}},
     (n,dd)=>{VLP[n]={src:dd.s,w:dd.w,h:dd.h,ax:dd.ax,gy:dd.gy,k:dd.k??1}})}
