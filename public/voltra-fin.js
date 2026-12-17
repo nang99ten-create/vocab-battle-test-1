@@ -73,12 +73,12 @@ async function vlFin(a,t,r){
   const fr=$('#fx').getBoundingClientRect();C.SW=fr.width;C.SH=fr.height;
   vlFinExt(C);
   const SW=C.SW,SH=C.SH,rig=vlRig(C),R=rig.R;
-  // chia sát thương: sóng(10) | 4 cú đâm (9/9/10/12) | đâm xuống(10) | phóng điện từ giáo (4/4) | sét trời (phần còn lại + KO)
-  const part=vlShares(r.dmg,[.10,.09,.09,.10,.12,.10,.04,.04]);
+  // chia sát thương: sóng(10) | 5 cú đâm ngang (7 x5) | đâm từ dưới lên (10) | đâm xuống(10) | phóng điện từ giáo (4/4) | sét trời (phần còn lại + KO)
+  const part=vlShares(r.dmg,[.10,.07,.07,.07,.07,.07,.10,.10,.04,.04]);
   let finalDone=false;
-  const hitN=(i,big)=>{const fin=i===8;if(fin)finalDone=true;impact(t,r,c.c2,'-'+part[i],fin?1:0);if(big)shakeStage()};
+  const hitN=(i,big)=>{const fin=i===10;if(fin)finalDone=true;impact(t,r,c.c2,'-'+part[i],fin?1:0);if(big)shakeStage()};
   // độ cao kẻ địch bị hất lên (đủ chỗ cho Voltra phía trên, nhưng không quá nhiều)
-  const LMAX=Math.max(30,Math.min(HT*.55,gT-HT-IH*.75)),L=[.3,.52,.74,1].map(v=>LMAX*v);
+  const LMAX=Math.max(30,Math.min(HT*.55,gT-HT-IH*.75)),L=[.2,.36,.52,.68,.84,1].map(v=>LMAX*v);
   const reachD=(VLP.d1.w-VLP.d1.ax)*kid*.78;
   let finished=false;
   const burstAt=(x,y,hh,ms=46)=>{C.ring(x,y,hh,{ms});C.flash(x,y,240,.55)};
@@ -100,10 +100,10 @@ async function vlFin(a,t,r){
     await P(420);
     await me.show('f5',70,1);await P(260);
     await me.show('f6',80,1);await P(240);
-    // ===== 2. BỐN CÚ ĐÂM =====
+    // ===== 2. SÁU CÚ ĐÂM =====
     // Cú 1: Voltra phóng từ chỗ đứng, xuyên kẻ địch rồi ra khỏi màn hình bên phải.
-    // Cú 2, 3: xuất hiện từ mép màn hình (bên vừa thoát ra) đâm THẲNG sang mép bên kia, bay cao dần theo kẻ địch bị hất lên.
-    // Cú 4: xuất hiện từ mép dưới màn hình, đâm thẳng lên.
+    // Cú 2–5: xuất hiện từ mép màn hình (bên vừa thoát ra) đâm THẲNG sang mép bên kia, xen kẽ phải->trái / trái->phải, bay cao dần theo kẻ địch bị hất lên.
+    // Cú 6: xuất hiện từ mép dưới màn hình, đâm thẳng lên.
     const mg=VLP.d1.w*kid*.9;                                      // lề ngoài màn hình để nhân vật ra/vào hẳn
     const yMin=IH*1.08+26,fy=h=>Math.max(yMin,footY-h);
     const pass=async(w,yf,hitIdx,liftK,wind=0)=>{
@@ -123,14 +123,16 @@ async function vlFin(a,t,r){
     await pass(d,footY,1,0,150);                                   // 1) trái -> phải, lao ra khỏi màn hình
     await pass(-d,fy(L[0]+HT*.04),2,1);                            // 2) từ mép phải đâm thẳng sang mép trái (cao hơn một chút)
     await pass(d,fy(L[1]+HT*.08),3,2);                             // 3) từ mép trái đâm thẳng sang mép phải (cao hơn nữa)
-    // 4) xuất hiện từ mép dưới màn hình, đâm thẳng từ dưới lên, hất kẻ địch lên lần cuối, vọt lên trên kẻ địch
-    const apexY=Math.max(gT-HT-L[3]-20,IH*1.08+26,VLP.u1.gy*kid+8);
+    await pass(-d,fy(L[2]+HT*.1),4,3);                             // 4) từ mép phải đâm sang mép trái
+    await pass(d,fy(L[3]+HT*.12),5,4);                             // 5) từ mép trái đâm sang mép phải
+    // 6) xuất hiện từ mép dưới màn hình, đâm thẳng từ dưới lên, hất kẻ địch lên lần cuối, vọt lên trên kẻ địch
+    const apexY=Math.max(gT-HT-L[5]-20,IH*1.08+26,VLP.u1.gy*kid+8);
     const tipH=(VLP.u1.gy)*kid,yBot=SH+tipH+24;
     me.face(d);me.lean(0,1);await me.show('u1',1);me.move(pt.x,yBot,1);await P(60);
     burstAt(pt.x,SH-6,HT*1.1,40);sfx('charge');await P(80);
     const vt=C.vtrail('u1','vu1',.8);
-    {let hit=false;C.tick(()=>{if(hit)return false;if(me.y-tipH*.9<=gT-R.y-HT*.15){hit=true;sfx('slash');hitN(4,1);burstAt(pt.x,pt.y,HT*1.3,44);
-        rig.tween('y',L[3],320,'cubic-bezier(.2,.8,.3,1)');rig.tween('rot',0,200)}return true});
+    {let hit=false;C.tick(()=>{if(hit)return false;if(me.y-tipH*.9<=gT-R.y-HT*.15){hit=true;sfx('slash');hitN(6,1);burstAt(pt.x,pt.y,HT*1.3,44);
+        rig.tween('y',L[5],320,'cubic-bezier(.2,.8,.3,1)');rig.tween('rot',0,200)}return true});
      me.move(pt.x,apexY,380,'cubic-bezier(.3,.1,.2,1)');await P(400)}
     vt.stop(420);
     // ===== 3. GHÉP HAI VŨ KHÍ + XOAY GIÁO =====
@@ -151,7 +153,7 @@ async function vlFin(a,t,r){
      sfx('whoosh');
      rig.tween('y',0,250,'cubic-bezier(.5,0,.9,.4)');rig.tween('rot',0,200);
      me.move(pt.x,tipEnd,250,'cubic-bezier(.5,0,.9,.4)');await P(255);
-     sfx('boom');hitN(5,1);shakeStage();
+     sfx('boom');hitN(7,1);shakeStage();
      C.burst(pt.x,gT,700,SW*1.15);C.wave(pt.x,gT-HT*.25,66,{wd:SW*2.2,ht:HT*2.0});C.flash(pt.x,gT-HT*.4,520,.8);
      vp.stop(520)}
     await P(200);
@@ -164,12 +166,12 @@ async function vlFin(a,t,r){
     const tr=C.trail('d2','vd2',-d,.5);
     const back=Math.max(240,Math.min(380,Math.abs(me.x-X)*.62));
     me.move(X,footY,back,'cubic-bezier(.3,.6,.3,1)');
-    C.later(180,()=>{hitN(6,0);C.flash(sp.x,sp.y,200,.5)});
+    C.later(180,()=>{hitN(8,0);C.flash(sp.x,sp.y,200,.5)});
     await P(back+10);tr.stop(320);
     // ===== 5. PHẨY TAY -> SÉT KHỔNG LỒ GIÁNG XUỐNG =====
     me.face(1);me.lean(0,80);
     await me.show('c1',80,1);await P(200);
-    C.later(120,()=>{hitN(7,0);C.flash(sp.x,sp.y,200,.5)});
+    C.later(120,()=>{hitN(9,0);C.flash(sp.x,sp.y,200,.5)});
     sfx('charge');await me.show('c2',70,1);me.glow(1.3,200);await P(190);
     await me.show('c3',60,1);sfx('whoosh');await P(110);
     await me.show('c4',1);me.smear(60,1.2,.55,2.5);
@@ -179,7 +181,7 @@ async function vlFin(a,t,r){
     await me.show('c5',1);shakeStage();sfx('boom');R.jit=0;sp.off(200);
     b1.remove();
     const b2=C.bolt('a2',bx,gT+6,bw);
-    hitN(8,1);C.flash(bx,gT-HT*.5,640,.95,'255,248,200');C.wave(bx,gT-HT*.2,70,{wd:SW*1.6,ht:HT*1.5});
+    hitN(10,1);C.flash(bx,gT-HT*.5,640,.95,'255,248,200');C.wave(bx,gT-HT*.2,70,{wd:SW*1.6,ht:HT*1.5});
     await P(120);
     const seq=[['a3',100],['a4',100],['a5',130],['a6',240]];
     let prev=b2;
