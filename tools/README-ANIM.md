@@ -175,3 +175,20 @@ python3 tools/build_gemini_sheet.py --sheet gemini_raw/voltra/fx_slash.png --kin
   Mặc định `--matte glow` (alpha theo độ sáng) làm đá xám tối thành nửa trong suốt, nhạt nhoà. Richter: `e07..e12`, `e19..e23` dùng `solid`.
 - Diễn viên (vlActor, rcActor): mỗi lần đổi tư thế xoá ngay ảnh sót (khung giữa RIFE / tư thế đang hoà dở), chỉ giữ ảnh ngay trước để hoà;
   kết thúc ở dáng `idle` thì đổi sang ảnh gốc ngay (không mờ dần chồng lên ảnh gốc) => không bao giờ hiện 2 thân cùng lúc.
+
+## Ariael: tư thế + hiệu ứng cắt từ ảnh đã tách nền (đòn thường + Liên kích/Kết liễu)
+Ariael (nhân vật số 14, `public/ariael.js`, số đo `public/ardata.js`) dùng bộ phát DOM kiểu Richter (`arActor`/`arCtx`), kẻ địch được nhấc/hút/văng bằng `arRig`.
+```bash
+python3 tools/build_ariael.py --src <thư mục chứa <hash>-image.png>      # tư thế z01..z32 + idle + nho, hiệu ứng, ảnh Gemini vẽ thêm
+python3 tools/build_ariael.py --only fx,extra                              # chỉ làm lại hiệu ứng
+#  -> sprites/ariael/{z01..z32,idle,nho}.webp, sprites/ariael/fx/*.webp, public/ardata.js (sinh ra)
+```
+- Ảnh gốc là tấm 2688x1512 **RGBA đã xoá nền** (3 tư thế hoặc 3 hiệu ứng/tấm). Script xoá dấu ✦, tách ô theo cột có điểm ảnh, bỏ mảnh vụn, cắt sát viền,
+  đo neo: `ax` = giữa hai bàn chân (dải 60 px sát đáy), `gy` = đế giày; thu nhỏ tư thế 0.34. Ảnh thô ~6 MB/tấm nên không đưa vào git.
+- `sp_sheet.png` (ký tự hội tụ / **ngọn giáo ánh sáng** / nổ thánh quang) và `ch_sheet.png` (vòng xích / sao xích / chùm tia ngang) vẽ thêm trên Gemini,
+  nền đen 1344x756, nằm ở `gemini_raw/ariael/`; script đổi nền đen thành alpha theo độ sáng (`black_to_alpha`). Chúng thay các ảnh gốc bị cắt vuông (xích `13f2344b`);
+  tia ngang `b1` và quầng sách `tome` bị cắt mép nên được làm mờ mép (`FADE`).
+- Ba ảnh cột sáng `0e1ddff0/5f66bfc7/da6c4e46` giống hệt nhau nên chỉ dùng một (`pl1`, game cho nhấp nháy bằng CSS). Tên tệp luôn chữ thường (Windows không phân biệt hoa/thường).
+- Liên kích **và** kết liễu dùng chung một màn "Thánh Điển Phán Quyết" (`arCombo`): Phong ấn -> Xích (nhấc địch) -> Ấn giáng (4 chùm + lật trang) -> Phán quyết (cột sáng, nổ mặt trời, địch rơi).
+  Đòn thường: `arHit1` Thánh Điển Khai Hỏa (giáo ánh sáng), `arHit2` Không Gian Trục Xuất (cổng không gian hút địch rồi hất lên); xen kẽ mỗi lượt.
+- Kiểm tra: `TA.hit / TA.combo` trong phòng tập (`trEnter(13)`), và đếm số thân hiện cùng lúc (không bao giờ > 1).
