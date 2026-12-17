@@ -84,6 +84,7 @@ def matte_black(rgb):
 
 
 def figures(rgba, ncell=6, cols=3, rows=2):
+    ncell = cols * rows
     """Gom vùng liền khối, gán vào ô theo khối lượng lớn nhất -> list 6 mặt nạ."""
     H, W = rgba.shape[:2]
     al = rgba[..., 3] > 24
@@ -98,6 +99,9 @@ def figures(rgba, ncell=6, cols=3, rows=2):
     return masks
 
 
+FOOT = 'mid'
+
+
 def feet(alpha):
     """(ax, gy): giữa hai bàn chân + đế giày, bỏ phần mảnh (roi, đuôi, giáo) bằng phép mở hình thái."""
     m = (alpha > 128).astype(np.uint8)
@@ -107,6 +111,13 @@ def feet(alpha):
     gy = ys[-1] + 1
     band = thick[max(0, gy - 14):gy]
     xs = np.where(band.any(0))[0]
+    if FOOT == 'back':        # chân sau (bên trái) – cách neo của Richter
+        col = band.any(0).astype(np.uint8)
+        n, lab = cv2.connectedComponents(col[None, :])
+        segs = [np.where(lab[0] == i)[0] for i in range(1, n)]
+        segs = [s for s in segs if len(s) >= 8] or segs
+        s = min(segs, key=lambda s: s[0])
+        return (s[0] + s[-1] + 1) / 2, float(gy)
     return (xs.min() + xs.max() + 1) / 2, float(gy)
 
 
@@ -127,6 +138,8 @@ def merge(data_path, var, section, entries):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--sheet', help='bảng 3x2 (6 khung)')
+    ap.add_argument('--foot', choices=['mid', 'back'], default='mid', help='điểm neo chân: giữa hai chân / chân sau')
+    ap.add_argument('--grid', default='3x2', help='bảng: cột x hàng (vd 3x1 = 3 động tác một hàng)')
     ap.add_argument('--frames', help='hoặc: danh sách ảnh đơn, mỗi ảnh một khung, cách nhau bằng dấu phẩy')
     ap.add_argument('--fit', default='', help='pose: danh sách chiều cao (đơn vị game) riêng từng khung, rỗng = dùng tỉ lệ chung')
     ap.add_argument('--kind', choices=['pose', 'fx'], required=True)
@@ -140,7 +153,9 @@ def main():
     ap.add_argument('--data'); ap.add_argument('--var'); ap.add_argument('--section')
     ap.add_argument('--qa', default='')
     a = ap.parse_args()
+    global FOOT; FOOT = a.foot
     names = a.names.split(',')
+    names = [n for n in names]
     def prep(rgb):
         if a.kind == 'pose':
             return matte_white(kill_sparkle(rgb, (255, 255, 255)))
@@ -158,9 +173,12 @@ def main():
                 if st[i, 4] >= max(60, big * .002): keep |= lab == i
             masks.append(keep & al)
     else:
-        rgba = prep(np.array(Image.open(a.sheet).convert('RGB')))
-        frames = [rgba] * 6
-        masks = figures(rgba)
+        frames, masks = [], []
+        for sh in a.sheet.split(','):      # có thể nhiều bảng nối tiếp
+            gc, gr = map(int, a.grid.split('x'))
+            rgba = prep(np.array(Image.open(sh).convert('RGB')))
+            ms = figures(rgba, cols=gc, rows=gr)
+            frames += [rgba] * len(ms); masks += ms
     fits = [float(x) if x else None for x in a.fit.split(',')] if a.fit else [None] * len(names)
     os.makedirs(os.path.join(ROOT, a.out), exist_ok=True)
     entries, qa = {}, []
@@ -192,7 +210,10 @@ def main():
             cy, cx = (np.indices(wgt.shape) * wgt).reshape(2, -1).sum(1) / max(wgt.sum(), 1)
             if a.anchor == 'cell':
                 Hs, Ws = rgba.shape[:2]
-                cx, cy = (i % 3 + .5) * Ws / 3 - x0, (i // 3 + .5) * Hs / 2 - y0
+                if a.frames: cx, cy = Ws / 2 - x0, Hs / 2 - y0          # ảnh đơn: tâm ảnh
+                else:
+                    gc, gr = map(int, a.grid.split('x')); j = i % (gc * gr)
+                    cx, cy = (j % gc + .5) * Ws / gc - x0, (j // gc + .5) * Hs / gr - y0
             e = dict(w=round(w * unit, 1), h=round(h * unit, 1), cx=round(cx * unit, 1), cy=round(cy * unit, 1))
         if a.kind == 'pose': unit = u0
         e['v'] = save_webp(cut, os.path.join(ROOT, a.out, nm + '.webp'))
