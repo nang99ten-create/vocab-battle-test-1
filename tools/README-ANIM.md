@@ -160,3 +160,14 @@ python3 tools/build_gemini_sheet.py --sheet gemini_raw/voltra/fx_slash.png --kin
 - Voltra liên kích đoạn C: `w1..w6` (thủ thế, đâm phải, thu, đâm trái, gồng, hai giáo cùng đâm) – 6 nhịp sát thương giữ nguyên, mỗi cú trúng có `th1..th6`.
 - Khung giữa RIFE: chỉ nhận cặp đạt điểm (bóng ma/vỡ hình bị loại). Cặp đạt: g1>g2, g2>g3, c3>y1, y6>c10, l1>v1, v5>r2, r2>v6, v6>idle, m3>w1.
 - Còn lại (nên vẽ thêm): vệt chém `sl` và tia đâm `th` đang cắt từ bảng 3×2 cũ (th1 đã làm mờ mép bị cắt) → nên vẽ lại mỗi khung một ảnh; cầu sét `o1..o6` cũng từ bảng 3×2 (không chạm mép).
+
+**Richter (Gemini, tháng 12/2026):**
+- Đòn thường: `n1..n6` (Thạch Quyền: đấm bắn viên đá), `m1..m6` (Địa Thứ: giậm chân, gai đá). Hàm `rcHit1/rcHit2`, luân phiên.
+- Kết liễu "Thiên Thạch Địa Long" (`public/richter-fin.js`, hàm `rcFin`): 32 tư thế `z01..z32` (bỏ `z15` vì trùng `z14`) + 24 hiệu ứng `e01..e24`.
+  - Ảnh gốc: `gemini_raw/richter/fin_01..16, fin_25` (mỗi khung 1 ảnh), `fin3_*.png` (3 động tác/ảnh, cắt bằng `--grid 3x1`);
+    hiệu ứng `gemini_raw/richter/fx/`: `fx3_*` (3 khung/ảnh), `fx2_*` (2 khung/ảnh), `fx_NN` (hiệu ứng lớn: 1 khung/ảnh).
+  - Bảng 3 động tác: Gemini vẽ mỗi ảnh một cỡ khác nhau -> ép chiều cao dáng đứng bằng `--fit` (z27..z32 = 380..384).
+  - Tỉ lệ hiệu ứng trong code tính theo chiều cao **Richter** (IH), không theo kẻ địch (hình nộm luyện tập rất nhỏ).
+  - Cú KO đặt ở rồng gầm `e21` trong lúc Richter quay lưng (`z27..z31`): sau KO camera zoom về phía kẻ địch.
+- Gemini: tài khoản hết lượt thì đổi sang tài khoản Google khác đã đăng nhập (giao diện tiếng Việt: nút "Gửi", "Lựa chọn khác" -> "Sao chép").
+  Tải lên GitHub: chờ 3–4 giây sau khi dán ảnh cuối rồi mới Commit (commit quá sớm -> trang lỗi, mất cả lượt).
