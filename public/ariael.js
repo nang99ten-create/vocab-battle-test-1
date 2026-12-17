@@ -7,7 +7,7 @@
  *                                       -> nghiêng sách, giáo bắn thẳng -> nổ thánh quang nhỏ.
  *  ĐÒN THƯỜNG 2 "KHÔNG GIAN TRỤC XUẤT": lật trang, chạm biểu tượng vòng tròn -> pháp trận dưới chân địch phình thành CỔNG KHÔNG GIAN
  *                                       (hố xoáy tối pha ánh xanh-vàng) hút địch xuống -> cổng co lại, NỔ, hất địch văng lên.
- *  LIÊN KÍCH / KẾT LIỄU "THÁNH ĐIỂN PHÁN QUYẾT" (32 tư thế + hiệu ứng), 4 giai đoạn:
+ *  LIÊN KÍCH "THÁNH ĐIỂN PHÁN QUYẾT" (32 tư thế + hiệu ứng), 4 giai đoạn:
  *    1 PHONG ẤN  z01..z07  lật trang, trang ánh sáng khổng lồ quanh chiến trường, ký tự bay ra kết thành pháp trận quanh địch
  *    2 XÍCH      z08..z12  ký tự hoá xích ánh sáng từ nhiều hướng quấn tay chân thân địch, nhấc bổng địch lên không
  *    3 ẤN GIÁNG  z13..z18  nhiều ấn phép quanh địch bắn chùm thánh quang từ nhiều hướng, lật mạnh trang sách -> tất cả loé cùng lúc
@@ -184,7 +184,7 @@ function arCtx(a,t){
 function arShares(total,sh){const part=[];let left=total;for(const v of sh){const x=Math.max(0,Math.min(left,Math.round(total*v)));part.push(x);left-=x}part.push(Math.max(0,left));return part}
 
 // =====================================================================
-//  LIÊN KÍCH / KẾT LIỄU – THÁNH ĐIỂN PHÁN QUYẾT
+//  LIÊN KÍCH – THÁNH ĐIỂN PHÁN QUYẾT
 // =====================================================================
 async function arCombo(a,t,r){
   const C=arCtx(a,t),{A,T,d,IH,HT,kid,footY,X,pt,gT,me,P,sfx,made,SW,SH}=C,c=F(a);
@@ -351,5 +351,6 @@ async function arHit2(a,t,r){   // KHÔNG GIAN TRỤC XUẤT
   finally{if(rig)rig.stop();hid(A,0);me.end(240);C.done()}
 }
 function arPlay(a,t,r,kind){
-  if(kind==='fin'||kind==='combo')return arCombo(a,t,r);
+  if(kind==='fin')return typeof arFin==='function'?arFin(a,t,r):arCombo(a,t,r);
+  if(kind==='combo')return arCombo(a,t,r);
   return (ARN++%2?arHit2:arHit1)(a,t,r)}
