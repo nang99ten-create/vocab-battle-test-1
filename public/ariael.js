@@ -162,18 +162,20 @@ function arCtx(a,t){
   // sóng xung kích dẹt trên mặt đất: ảnh vòng nổ phóng to dần thành elip phủ hết sân
   C.wave=(n,x,y,wd,ms=700,o={})=>{const f=ARF[n],u=wd/f.w/2.4,e=C.img(n,x,y,u,{z:o.z||10,css:'opacity:0;'});
     return C.an(e,[{opacity:0,transform:'scale(.25,.1)'},{opacity:o.pk||.95,transform:'scale(1.1,.4)',offset:.25},{opacity:.6,transform:'scale(2,.7)',offset:.65},{opacity:0,transform:'scale(2.4,.82)'}],{duration:ms,easing:'ease-out'}).then(()=>e.remove())};
-  // ngọn giáo ánh sáng (vẽ bằng CSS nếu chưa có ảnh riêng) bay từ (x0,y0) tới (x1,y1)
+  // ngọn giáo ánh sáng bay từ (x0,y0) tới (x1,y1): ảnh sp2 (Gemini) neo ở MŨI giáo, xoay theo hướng bay; chưa có ảnh thì vẽ bằng CSS
   C.spear=(x0,y0,x1,y1,ms,o={})=>new Promise(res=>{
-    const L=HT*(o.len||.95),Wd=HT*(o.th||.1),ang=Math.atan2(y1-y0,x1-x0)*180/Math.PI,w=C.add(document.createElement('div'));
-    w.style.cssText=`position:absolute;left:0;top:0;z-index:12;pointer-events:none;width:${L}px;height:${Wd}px;margin:${-Wd/2}px 0 0 ${-L}px;opacity:0;transform-origin:100% 50%;`+
+    const ang=Math.atan2(y1-y0,x1-x0)*180/Math.PI,phi=ang-(d<0?180:0);
+    let w;
+    if(ARF.sp2){const u=HT*(o.len||1.1)/ARF.sp2.w;w=C.img('sp2',0,0,u,{flip:d,z:12,css:'opacity:0;'})}
+    else{const L=HT*(o.len||.95),Wd=HT*(o.th||.1);w=C.add(document.createElement('div'));
+      w.style.cssText=`position:absolute;left:0;top:0;z-index:12;pointer-events:none;width:${L}px;height:${Wd}px;margin:${-Wd/2}px 0 0 ${-L}px;opacity:0;transform-origin:100% 50%;`+
       `filter:drop-shadow(0 0 ${Wd*.45}px rgba(255,226,130,.95)) drop-shadow(0 0 ${Wd*1.2}px rgba(255,200,80,.6));`+
-      `background:linear-gradient(90deg,rgba(255,214,110,0),rgba(255,226,140,.65) 45%,#fffbe2 78%,#fff);`+
-      `clip-path:polygon(0 42%,62% 36%,86% 18%,100% 50%,86% 82%,62% 64%,0 58%)`;
+      `background:linear-gradient(90deg,rgba(255,214,110,0),rgba(255,226,140,.65) 45%,#fffbe2 78%,#fff);clip-path:polygon(0 42%,62% 36%,86% 18%,100% 50%,86% 82%,62% 64%,0 58%)`}
     const t0=performance.now();let hold=0;
     const step=()=>{if(!C.live()){w.remove();res();return}
       const now=performance.now();if(now<HSV.until){hold+=16;requestAnimationFrame(step);return}
       const p=Math.min(1,(now-t0-hold)/ms),q=p*p*(.6+.4*p),x=x0+(x1-x0)*q,y=y0+(y1-y0)*q;
-      w.style.translate=`${x.toFixed(1)}px ${y.toFixed(1)}px`;w.style.rotate=`${ang}deg`;w.style.opacity=Math.min(1,p*8);
+      w.style.translate=`${x.toFixed(1)}px ${y.toFixed(1)}px`;w.style.rotate=`${phi}deg`;w.style.opacity=Math.min(1,p*8);
       if(p<1)requestAnimationFrame(step);else{w.remove();res()}};
     requestAnimationFrame(step)});
   C.done=()=>{made.forEach(e=>e.isConnected&&e.remove());hid(A,0)};
@@ -214,9 +216,9 @@ async function arCombo(a,t,r){
     const chainSphere=C.pop('p3',ex(),ey(),uW('p3',HT*1.45),{ms:3300,s0:.25,s1:1,in:.12,out:.88,pk:.95,z:12});
     C.pop('c3',ex(),ey(),uW('c3',HT*2.4),{ms:3000,s0:.5,s1:1,r0:-15,r1:10,in:.18,out:.85,pk:.7,z:6});
     await P(110);
-    await me.show('z09',80,1);C.pop('c1',ex(),ey(),uW('c1',HT*2.5),{ms:620,s0:1.8,s1:.9,r1:18,in:.5,out:.8,pk:.95});await P(120);
+    await me.show('z09',80,1);C.pop('c5',ex(),ey(),uW('c5',HT*2.7),{ms:700,s0:1.9,s1:.95,r1:20,in:.45,out:.75,pk:1});await P(120);
     sfx('stomp');hitN(0,0);C.flash(ex(),ey(),220,.45);
-    await me.show('z10',80,1);C.pop('c2',ex(),ey(),uW('c2',HT*2.4),{ms:620,s0:1.9,s1:.85,r0:12,r1:-14,in:.5,out:.8,pk:.95});me.glow(.7,300);await P(130);
+    await me.show('z10',80,1);C.pop('c4',ex(),ey(),uW('c4',HT*2.3),{ms:760,s0:2.0,s1:.9,r0:25,r1:-20,in:.45,out:.8,pk:1});me.glow(.7,300);await P(130);
     await me.show('z11',90,1);sfx('charge');rig.tween('y',HT*.62,760);rig.tween('rot',-5,760);hitN(1,0);await P(200);
     await me.show('z12',90,1);await P(560);
     // ===== 3. ẤN GIÁNG: nhiều ấn phép quanh địch bắn chùm thánh quang từ nhiều hướng =====
@@ -226,6 +228,7 @@ async function arCombo(a,t,r){
     C.pop('g2',ex(),ey(),uW('g2',HT*1.7),{ms:1500,s0:.3,s1:1,r1:80,in:.2,out:.8,pk:.9,z:7});
     await P(220);
     const beam=async(ang,i)=>{sfx('boom');hitN(2+i,0);C.pop('b1',ex(),ey(),uW('b1',HT*3.6),{ms:420,s0:.4,s1:1,in:.3,out:.6,z:12}).style.rotate=ang+'deg';
+      C.pop('b3',ex(),ey(),uW('b3',HT*3.8),{ms:460,s0:.5,s1:1.05,in:.3,out:.6,z:13,sy:1.5}).style.rotate=ang+'deg';
       C.flash(ex(),ey(),200,.4)};
     await me.show('z14',60,1);me.lean(3,60);beam(0,0);await P(190);
     await me.show('z15',70,1);beam(58,1);await P(190);
@@ -291,7 +294,7 @@ async function arHit1(a,t,r){   // THÁNH ĐIỂN KHAI HỎA
     await me.show('z04',80,1);me.glow(.5,200);                                        // chạm một dòng cổ ngữ
     let b=C.book('z04');
     C.pop('i1',b.x+d*IH*.1,b.y,IH*.5/ARF.i1.w,{ms:900,s0:.3,s1:1.05,r1:90,in:.3,out:.75,flip:fl});          // pháp trận nhỏ trước sách
-    C.pop('p1',b.x+d*IH*.1,b.y,IH*.62/ARF.p1.w,{ms:900,s0:.5,s1:.8,r0:-40,r1:80,in:.3,out:.7,flip:fl,z:12});     // ký tự xoay quanh
+    C.pop('sp1',b.x+d*IH*.14,b.y,IH*.62/ARF.sp1.w,{ms:900,s0:.5,s1:.9,r0:-30,r1:40,in:.3,out:.75,flip:fl,z:12});     // ký tự xoay quanh, chụm thành giáo
     await P(330);
     await me.show('z27',70,1);me.lean(-2,80);                                         // nghiêng sách về phía địch
     b=C.book('z27');
@@ -301,8 +304,8 @@ async function arHit1(a,t,r){   // THÁNH ĐIỂN KHAI HỎA
     await P(110);me.lean(0,120);await me.show('z29',80,1);
     await sp;
     if(C.live()){sfx('boom');done=true;impact(t,r,c.c2,'-'+r.dmg,0);C.flash(pt.x,pt.y,260,.55);
-      C.pop('i3',pt.x,pt.y,HT*1.25/ARF.i3.h,{ms:520,s0:.4,s1:1.1,in:.25,out:.5,z:12});
-      C.pop('q3',pt.x,pt.y,HT*1.4/ARF.q3.w,{ms:520,s0:.3,s1:1.1,in:.25,out:.5,z:12})}
+      C.pop('sp3',pt.x,pt.y,HT*1.45/ARF.sp3.w,{ms:560,s0:.4,s1:1.15,in:.2,out:.5,z:13});
+      C.pop('q3',pt.x,pt.y,HT*1.3/ARF.q3.w,{ms:520,s0:.3,s1:1.1,in:.25,out:.5,z:12})}
     await P(220);
     me.glow(0,200);await me.show('z31',110,1);await P(160);
     await me.show('idle',130);await P(120);
