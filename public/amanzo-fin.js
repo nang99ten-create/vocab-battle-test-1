@@ -1,110 +1,74 @@
-/* =====================================================================
- *  AMANZO – KẾT LIỄU "CỔ THỤ THỨC TỈNH" (32 tư thế, 26 khung hiệu ứng; hiệu ứng lớn 1 khung/ảnh, nhỏ 3 khung/ảnh)
- *   1 ĐÁNH THỨC   c01 f01-f03     cắm đũa xuống đất, mắt loé xanh -> pháp trận rừng cổ dưới chân địch (fb1)
- *   2 TRÓI        c20 c21         dây leo quấn địch (cs11-13)
- *   3 RỄ CỔ       f04-f06         hai cột dây leo trồi lên hai bên địch (cv1-3)
- *   4 CÂY THẾ GIỚI c22 f07-f09    cây thế giới khổng lồ mọc lên, nhấc địch lên tán cây (fb3)
- *   5 NẮM ĐẤM CỔ THỤ c10-c12 f10-f12 h1_07  kéo căng như giương cung -> nắm đấm gỗ khổng lồ đấm thẳng vào địch (fb2)
- *   6 DẬP ĐẤT     f13 f14 c08 c09 giáng đũa -> địch rơi xuống, rễ gai bùng nổ (rt1-6)
- *   7 SÓNG RỪNG   h2_06 h2_07 f16-f18 c23  sóng rừng quét ngang màn hình (fb4) -> NỔ LỤC QUANG (cb3) + sen nở (cs21-23)
- *   8 THU THẾ     f15 c24         vác đũa lên vai
- * ===================================================================== */
-const AMFIN=['c01','f01','f02','f03','c20','c21','f04','f05','f06','c22','f07','f08','f09','c10','c11','c12',
-  'f10','f11','f12','h1_07','f13','f14','c08','c09','h2_06','h2_07','f16','f17','f18','c23','f15','c24'];
+/* AMANZO – THỰC NHÂN HOA: VẠN CĂN THÔN THIÊN
+ * All body frames and root/plant artwork are independent. Only the plant's
+ * separate image track contains teeth or magical effects; no ground slab.
+ * The victim is lifted to the mouth via real coordinate tween, held behind
+ * closing jaws, and released with an animated return to the actual map.
+ */
+const AMFIN=[
+ 'f01','fa1','fa2','fa3','f04','f02','f03','fs1',
+ 'fs2','f16','f17','fs3','f05','f18','f07',
+ 'f08','f09','f06','f10','fc1','fc2','fc3',
+ 'f11','f12','f13','f14','f15','ft1','ft2','ft3','fr1','fr2'
+];
 async function amFin(a,t,r){
-  if(!AMFIN.every(n=>AMP[n]))return amCombo(a,t,r);
-  const C=amCtx(a,t),{A,d,IH,HT,pt,gT,X,footY,me,P,sfx,SW,SH}=C,c=F(a),fl=d;
-  const parts=amShares(r.dmg,[.06,.07,.1,.12,.1,.12]);
-  let hi=0,finalDone=false;
-  const hit=(final=false,big=0)=>{if(final)finalDone=true;impact(t,r,c.c2,'-'+(final?parts[parts.length-1]:parts[Math.min(hi++,parts.length-2)]),final?1:0);if(big)shakeStage()};
-  const rig=amRig(C),R=rig.R,G=amGlue(R),ex=()=>pt.x+R.x,ey=()=>pt.y-R.y;
-  const uW=(n,w)=>w/AMF[n].w,uH=(n,h)=>h/AMF[n].h;
-  const big=Math.min(SW*.62,SH*1.05);
+  const C=amCtx(a,t),{me,d,IH,HT,SW,SH,pt,gT,X,P}=C,rig=amRig(C),R=rig.R,dam=amDamage(C,t,r,[.08,.12,.14,.30,.10]);
+  const Fm=amFrame,at=amTarget(C,rig),ground=amGround(C,rig),tall=Math.min(SH*.9,gT-8);
+  const small=(seq,opts={})=>amFlow(C,seq,{pos:at,width:HT*1.35,z:11,fadeIn:110,fadeOut:180,...opts});
+  const large=(seq,opts={})=>amFlow(C,seq,{width:SW*.93,pos:at,fit:true,maxW:SW*.96,maxH:SH*.94,fadeIn:180,fadeOut:260,z:12,...opts});
+  const targetIn=C.T.querySelector('.in');const oldOpacity=targetIn.style.opacity;
+  const showTarget=()=>{targetIn.style.opacity=oldOpacity||''};
+  // Root base stays on the game's ground line. The head grows toward the
+  // fighter's facing direction. Keep entire sprite inside the arena.
+  const baseX=SW*(.5-d*.08);
+  const base=()=>({x:baseX,y:gT});
+  const pull=(geom,ms=330)=>{
+    // Open head's upper/right mouth is the point of capture. Mirrored when
+    // Amanzo starts on the right boundary.
+    const mx=geom.x-geom.ax+geom.w*(d>0?.76:.24),my=geom.y-geom.cy+geom.h*.38;
+    rig.tween('x',mx-pt.x,ms,'cubic-bezier(.2,.7,.3,1)');
+    rig.tween('y',Math.max(0,pt.y-my),ms,'cubic-bezier(.2,.7,.3,1)');
+  };
   try{
-    shout(a,'CỔ THỤ THỨC TỈNH!',1);try{bigText('❀ CỔ THỤ THỨC TỈNH ❀','#d8ffb8',1600)}catch(e){}
-    await me.show('idle');hid(A,1);
-    // 1. ĐÁNH THỨC: cắm đũa, quỳ, mắt loé -> pháp trận rừng cổ dưới chân địch
-    await me.show('c01');await P(140);
-    sfx('charge');await me.show('f01');C.dim(.6,600);await P(150);
-    me.squash(.05);await me.show('f02');sfx('stomp');await P(140);
-    await me.show('f03');me.glow(.9,300);
-    const hh=C.hand(.1,.5);C.seq(['ch1','ch2','ch3'],hh.x,hh.y,IH*.5/AMF.ch2.w,100,{z:12,fade:200});
-    C.pop('fb1',pt.x,gT+HT*.06,uW('fb1',big*1.15),{ms:5200,s0:.15,s1:1.04,in:.12,out:.86,pk:.95,z:7,css:'transform-origin:50% 92%'});
-    sfx('rumble');await P(420);
-    // 2. TRÓI: dây leo quấn địch
-    await me.show('c20');await P(150);
-    await me.show('c21');sfx('whoosh');
-    C.seq(['cs11','cs12','cs13'],ex(),ey(),uW('cs12',HT*1.4),120,{z:12,hold:3,fade:400,stick:G.stick,at:[null,()=>{hit();R.jit=4}]});
-    await P(380);R.jit=0;
-    // 3. RỄ CỔ: hai cột dây leo trồi lên hai bên địch
-    await me.show('f04');await P(130);
-    await me.show('f05');sfx('rumble');C.leaves(14,1500);
-    for(const s of [-1,1])C.seq(['cv1','cv2','cv3'],pt.x+s*HT*.55,gT+HT*.03,uH('cv3',HT*2.1),120,{z:s<0?9:12,hold:3.4,fade:420,sc:[.72,.9,1]});
-    await P(250);
-    await me.show('f06');me.shake(1);await P(220);me.shake(0);hit(false,1);
-    // 4. CÂY THẾ GIỚI: mọc lên dưới địch, nhấc địch lên tán cây
-    C.dim(.9,500);await me.show('c22');sfx('charge');await P(150);
-    await me.show('f07');me.glow(1,300);
-    const treeH=Math.min(SH*.98,HT*3.4),uT=uH('fb3',treeH);
-    const tree=C.img('fb3',pt.x,gT+HT*.04,uT,{z:6,css:'opacity:0;transform-origin:50% 96%'});
-    C.an(tree,[{opacity:0,transform:'scale(.2,.05)'},{opacity:1,transform:'scale(.75,.6)',offset:.35},{opacity:1,transform:'scale(1,1)'}],{duration:1100,easing:'cubic-bezier(.2,.8,.3,1)'});
-    sfx('rumble');shakeStage();await P(180);
-    const lift=Math.max(0,Math.min(treeH*.62-(gT-pt.y),pt.y-HT*.6-8));
-    rig.tween('y',lift,900,'cubic-bezier(.25,.8,.3,1)');rig.tween('rot',-8*(t?-1:1),900);
-    await me.show('f08');await P(260);
-    await me.show('f09');me.shake(1.4);C.flash(ex(),ey(),380,.6,'230,255,170');hit(false,1);
-    G.stick(C.pop('hit2',ex(),ey(),uW('hit2',HT*1.4),{ms:520,s0:.4,s1:1.2,z:13}));
-    await P(320);me.shake(0);
-    // 5. NẮM ĐẤM CỔ THỤ
-    await me.show('c10');await P(120);
-    await me.show('c11');await P(120);
-    me.lean(-3,100);await me.show('c12');rig.tween('rot',4*(t?-1:1),300);await P(170);
-    await me.show('f10');sfx('charge');await P(230);                                              // giương như kéo cung
-    me.lean(4,60);me.squash(.05);await me.show('f11');sfx('whoosh');
-    C.an(tree,[{opacity:1},{opacity:0}],{duration:900}).then(()=>tree.remove());
-    const fw=Math.min(SW*.55,HT*2.6),uF=uW('fb2',fw),kn=AMF.fb2.w*uF*.34;   // đốt ngón tay cách tâm ~ 34% bề ngang
-    const fs=C.hand(.6,.62);
-    await C.fly('fb2',fs.x-d*fw*.2,fs.y,ex()-d*kn,ey(),uF,260,{flip:fl,s0:.45,s1:1,z:13});
-    if(C.live()){sfx('boom');hit(false,1);C.flash(ex(),ey(),420,.8,'220,255,180');
-      G.stick(C.pop('cb3',ex(),ey(),uW('cb3',HT*1.6),{ms:600,s0:.3,s1:1.1,in:.2,out:.5,z:13}));
-      G.stick(C.pop('fb2',ex()-d*kn,ey(),uF,{ms:480,s0:1,s1:1.08,in:.02,out:.35,flip:fl,z:12}));
-      rig.tween('x',d*HT*.35,420,'cubic-bezier(.1,.8,.3,1)');rig.tween('rot',14*(t?-1:1),420)}
-    await me.show('f12');await P(220);
-    me.lean(0,160);await me.show('h1_07');await P(150);
-    // 6. DẬP ĐẤT: địch rơi xuống, rễ gai bùng nổ
-    await me.show('f13');sfx('charge');await P(180);
-    me.squash(.08);await me.show('f14');
-    rig.tween('rot',0,260);await rig.tween('y',0,260,'cubic-bezier(.55,0,1,.55)');
-    sfx('stomp');shakeStage();C.flash(ex(),gT,260,.5);
-    await me.show('c08');
-    C.seq(['rt1','rt2','rt3','rt4','rt5','rt6'],ex(),gT+HT*.03,uH('rt3',HT*1.75),85,{z:10,fade:320,hold:1.5,
-      at:[null,null,()=>{sfx('boom');hit(false,1);rig.tween('y',HT*.3,180);R.jit=6},null,()=>{R.jit=0;rig.tween('y',0,240,'cubic-bezier(.55,0,1,.6)')}]});
-    await P(150);await me.show('c09');await P(320);
-    // 7. SÓNG RỪNG -> NỔ LỤC QUANG
-    await me.show('h2_06');await P(130);
-    await me.show('h2_07');me.glow(1,300);await P(150);
-    C.dim(1,500);await me.show('f16');sfx('charge');await P(170);
-    await me.show('f17');await P(170);
-    await me.show('f18');me.shake(1.2);sfx('rumble');C.leaves(30,1800);
-    const ww=Math.min(SW*.7,SH*1.3),uWv=uW('fb4',ww);
-    const wave=C.fly('fb4',X-d*ww*.15,gT+HT*.05,ex()+d*ww*.05,gT+HT*.05,uWv,700,{flip:fl,s0:.55,s1:1.08,z:12,keep:1});
-    await P(520);hit(false,1);C.flash(ex(),gT-HT*.4,300,.5);R.jit=7;rig.tween('rot',-10*(t?-1:1),300);
-    const wv=await wave;if(wv)C.an(wv,[{opacity:1},{opacity:0}],{duration:700}).then(()=>wv.remove());
-    me.shake(0);me.lean(4,70);await me.show('c23');R.jit=0;rig.tween('rot',0,200);await P(120);
-    sfx('boom');C.flash(ex(),ey(),800,1,'220,255,200');shakeStage();
-    G.stick(C.pop('cb3',ex(),ey(),uW('cb3',big*1.25),{ms:1300,s0:.2,s1:1.25,in:.15,out:.55,z:13}));
-    G.stick(C.pop('hit2',ex(),ey(),uW('hit2',HT*2.2),{ms:800,s0:.3,s1:1.5,in:.2,out:.5,z:13}));
-    hit(true);
-    await P(500);
-    C.seq(['cs21','cs22','cs23'],ex(),ey(),uW('cs23',HT*1.2),160,{z:12,hold:2.4,fade:500,stick:G.stick});
-    C.seq(['hit3'],ex(),gT-HT*.2,uW('hit3',HT*1.4),200,{z:10,fade:700});
-    await P(380);
-    // 8. thu thế: địch trượt về chỗ (không teleport), Amanzo vác đũa
-    me.lean(0,200);C.dim(0,800);me.glow(0,500);
-    rig.tween('x',0,650,'cubic-bezier(.4,0,.3,1)');rig.tween('rot',0,650);
-    await me.show('f15');await P(560);
-    await me.show('c24');await P(220);
-    await me.show('idle');await P(140);
-  }catch(e){if(e!==EVAB){console.error('Lỗi kết liễu Amanzo:',e);if(!finalDone&&C.live())hit(true)}}
-  finally{G.stop();rig.stop();hid(A,0);me.end(160);C.done()}
+    await amBegin(C,'THỰC NHÂN HOA – VẠN CĂN THÔN THIÊN!');
+    C.dim(.64,650);me.glow(.3,470);C.sfx('charge');
+    await amPoses(C,[['f01',125],['fa1',155],['fa2',145],['fa3',155]]);
+    const fireflies=small([Fm('firefly1',190,.28,.6),Fm('firefly2',270,.6,.95),Fm('firefly3',310,.95,1.06)],{width:IH*.7,pos:()=>C.hand(.04,.6),z:10,fadeIn:150,fadeOut:230});
+    await amPoses(C,[['f04',135],['f02',150],['f03',145],['fs1',165,{squash:.025,at:()=>C.sfx('stomp')}]]);await fireflies;
+    // A luminous seed and vine spell, no painted terrain.
+    const circle=large([Fm('fb1',380,.13,.68),Fm('seed',450,.68,.96),Fm('ch3',220,.26,.38)],{width:SW*.62,ground:true,pos:base,z:7,fadeIn:220,fadeOut:200});
+    const bind=small([Fm('cs11',200,.28,.68),Fm('cs12',240,.68,.94,()=>dam.hit()),Fm('cs13',440,.94,1)],{width:HT*1.38});
+    await amPoses(C,[['fs2',145],['f16',130],['f17',145],['fs3',150,{at:()=>C.sfx('rumble')}]]);await Promise.all([circle,bind]);
+    const lift=Math.max(0,Math.min(HT*.32,pt.y-HT*.6-20));
+    const vines=small([Fm('vine1',190,.2,.55),Fm('vine2',220,.55,.88,()=>rig.tween('y',lift,370)),Fm('vine3',400,.88,1,()=>dam.hit())],{width:HT*1.25,ground:true,pos:ground,z:9});
+    const plant=large([
+      Fm('plantBud',330,.12,.31),
+      Fm('plantStem',420,.31,.55),
+      Fm('plantMatureBud',290,.55,.68),
+      Fm('plantHalf',360,.68,.82),
+      Fm('plantOpen',420,.82,1,()=>dam.hit()),
+      Fm('plantLunge',410,1,1.03,geom=>{pull(geom,340);C.sfx('whoosh')}),
+      Fm('plantClose',300,1.03,1.04,geom=>{pull(geom,210);dam.hit(true);
+        targetIn.animate([{opacity:1},{opacity:0}],{duration:170,fill:'forwards'}).finished.then(()=>{if(C.live())targetIn.style.opacity='0'},()=>{})}),
+      Fm('plantOverload',750,1.04,1.06,()=>{dam.hit();C.sfx('charge')}),
+      Fm('plantDissolve',1000,1.06,1.18,()=>{
+        C.sfx('boom');dam.hit(true);targetIn.getAnimations().forEach(a=>a.cancel());showTarget();
+        targetIn.animate([{opacity:0},{opacity:1}],{duration:160,fill:'none'});
+        rig.tween('x',Math.min(HT*.22,Math.abs(R.x))*d,260);
+        rig.tween('y',Math.min(HT*.35,R.y),200).then(()=>rig.tween('y',0,320,'cubic-bezier(.55,0,1,.75)'));
+        C.flash(at().x,at().y,330,.47,'200,255,170');
+        void large([Fm('comboBurstStart',130,.24,.62),Fm('cb3',170,.62,1.02),Fm('comboBurstEnd',420,1.02,1.15)],{width:SW*.94,pos:at,z:13,fadeIn:100,fadeOut:280})})
+    ],{width:undefined,height:tall,pos:base,maxW:SW*.96,rooted:true,ground:true,flip:d,z:12,fadeIn:220,fadeOut:460});
+    me.glow(.8,360);
+    await amPoses(C,[['f05',185],['f18',175],['f07',195],['f08',155],['f09',160]]);
+    await vines;
+    await amPoses(C,[['f06',155],['f10',165],['fc1',180],['fc2',195,{lean:3}],['fc3',220,{lean:0,squash:.025}]]);
+    // The plant keeps its own continuous lifecycle while Amanzo controls it.
+    await amPoses(C,[['f11',170],['f12',155],['f13',165],['f14',190],['f15',205]]);
+    await amPoses(C,[['ft1',200],['ft2',215,{move:-.045}],['ft3',220,{move:-.10}],['fr1',210,{move:-.055}],['fr2',230,{move:0}]]);
+    await plant;
+    const fragments=small([Fm('debris1',130,.55,.85),Fm('debris2',170,.85,1.04),Fm('debris3',250,1.04,1.15)],{width:HT*1.65,z:13,fadeIn:65,fadeOut:210});
+    await rig.tween('x',0,220);await rig.tween('y',0,200);await fragments;dam.finish();
+    C.dim(0,400);await amFinish(C);
+  }catch(e){if(e!==EVAB){console.error('Amanzo Thực Nhân Hoa',e);dam.finish()}}
+  finally{targetIn.getAnimations().forEach(a=>a.cancel());showTarget();amClean(C,rig)}
 }
