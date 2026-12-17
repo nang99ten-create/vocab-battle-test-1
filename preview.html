@@ -7458,7 +7458,10 @@ async function arCombo(a,t,r){
     await P(380);
     // ===== 4. PHÁN QUYẾT: Thánh Điển khổng lồ trên trời -> cột thánh quang -> nổ mặt trời =====
     C.dim(1,500);me.glow(1,400);
-    await me.show('z19',100,1);await P(190);
+    // địch rơi xuống đất TRƯỚC khi Thánh Điển hiện ra và bắn cột sáng
+    rig.tween('rot',0,300);await rig.tween('y',0,300,'cubic-bezier(.55,0,1,.55)');
+    sfx('stomp');shakeStage();C.flash(ex(),gT,220,.45);C.wave('q3',ex(),gT,SW*.6,520);rig.R.jit=5;
+    await me.show('z19',100,1);rig.R.jit=0;await P(190);
     await me.show('z20',100,1);sfx('charge');await P(190);
     const pH=HT*2.7,uP=uH('pl1',pH),baseY=gT+HT*.02,topY=baseY-pH*.93;
     await me.show('z21',100,1);
@@ -7477,12 +7480,9 @@ async function arCombo(a,t,r){
     // cột thánh quang giáng xuống (cùng 1 ảnh nhấp nháy)
     const pil=[0,1,2,3,4,5].map(i=>C.img('pl1',ex(),baseY,uP*(1+(i%2)*.025),{z:9,css:'opacity:0'}));
     pil.forEach((e,i)=>e.animate([{opacity:0,transform:'scaleY(.05) scaleX(.6)'},{opacity:1,transform:'scaleY(1) scaleX(1)',offset:.3},{opacity:i%2?.92:1,offset:.8},{opacity:0,transform:'scaleX(1.25)'}],{duration:1100,delay:i*90,fill:'both',easing:'ease-out'}).finished.then(()=>e.remove(),()=>e.remove()));
-    // cột sáng đánh trúng -> địch bị dập thẳng xuống đất (không còn lơ lửng)
-    me.shake(1.6);await P(90);
-    rig.tween('rot',0,240);await rig.tween('y',0,240,'cubic-bezier(.6,0,1,.55)');
-    shakeStage();C.flash(ex(),gT,260,.6);rig.R.jit=6;
-    C.wave('q3',ex(),gT,SW*.8,600);
-    me.shake(0);await me.show('z30',70,1);rig.R.jit=0;
+    // cột sáng giáng thẳng vào địch đang nằm trên mặt đất
+    me.shake(1.6);await P(300);
+    me.shake(0);await me.show('z30',70,1);
     C.flash(ex(),ey(),700,.95,'255,250,220');shakeStage();
     at('i2',uW('i2',HT*3.9),{ms:1000,s0:.25,s1:1.15,in:.2,out:.5,z:13});
     C.wave('q3',ex(),gT,SW*1.2,1000);
