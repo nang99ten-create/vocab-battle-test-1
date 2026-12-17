@@ -114,7 +114,7 @@ python3 tools/audit_mids.py --fix
 ### Voltra – Kết liễu "Thiên Lôi Giáng Thế" (~8 s)
 - Engine: `public/voltra-fin.js` (`vlFin`, gọi từ `vlPlay(...,'fin')`; `finisher()` có nhánh `c.vl`). Mở rộng `vlCtx` bằng `vlFinExt` (dim, fxs, col, burst, wave, bolt, vtrail, spear) và giàn `vlRig` (nhấc / xoay kẻ địch, tôn trọng hit-stop).
 - Build ảnh: `python3 tools/build_voltra.py --src <thư mục ảnh 53..67> --only fin` (ảnh tác giả 1..15 = tệp 53..67). Chạy từng phần an toàn: `load_meta()` gộp `public/vldata.js` đang có.
-- Nhịp: (1) giải phóng sức mạnh f1–f6, ở khung 4 bùng nổ + sóng điện toả hết map (gây sát thương) → (2) bốn cú đâm: trái→phải (ngang), phải→trái và trái→phải (chéo từ dưới lên), rồi đâm thẳng từ dưới lên (`u1`); mỗi cú hất kẻ địch lên một chút →
+- Nhịp: (1) giải phóng sức mạnh f1–f6, ở khung 4 bùng nổ + sóng điện toả hết map (gây sát thương) → (2) sáu cú đâm: cú 1 trái→phải (ngang, lao ra khỏi màn hình), cú 2–5 xen kẽ phải→trái / trái→phải từ mép màn hình, cao dần theo kẻ địch, rồi cú 6 đâm thẳng từ dưới lên (`u1`); mỗi cú hất kẻ địch lên một chút →
   (3) ghép hai vũ khí j1–j6, xoay giáo k1–k6, đâm thẳng xuống `p1` kéo kẻ địch xuống + sóng điện khổng lồ → (4) giáo cắm lại toả điện (lặp e1–e6), Voltra lướt về tay không `d2` → (5) phẩy tay c1–c5, sét khổng lồ giáng xuống a1–a6, KO; Voltra giữ nguyên tư thế cuối c6.
 - Vệt điện dài (ảnh 57/58/61/63 rộng tới 1873 px) KHÔNG co tỉ lệ mà cắt dần từ đầu xa nhân vật (mask-image + mờ dần) cho vừa sân; vệt luôn dính vào lưng nhân vật khi lao, khi dừng đầu vệt giữ ở chỗ lưng và co nhanh về đó.
 - Sát thương chia 9 nhịp (10/9/9/10/12/10/4/4% rồi phần còn lại + KO); nhịp cuối hit-stop dài qua `impact(...,1)`.
