@@ -1,7 +1,7 @@
 /* =====================================================================
  *  RICHTER – chàng cao bồi áo poncho, sức mạnh nguyên tố THỔ (số 13). Không có dạng tiến hoá.
  *  Ảnh ở /sprites/richter/ ; số đo ở public/rcdata.js (sinh bởi tools/build_richter.py, đừng sửa tay).
- *  Chỉ có LIÊN KÍCH riêng; đòn thường và kết liễu dùng bộ đòn chung của game.
+ *  Đòn riêng: 2 ĐÒN THƯỜNG (n1..n6, m1..m6), LIÊN KÍCH, KẾT LIỄU (z01..z32 + hiệu ứng e1..e24, ở richter-fin.js).
  *  Hiệu ứng chiêu là ảnh RIÊNG (không có nhân vật) nên hiện ngay trên người kẻ địch:
  *   s1..s6 gai đá trồi lên   g1..g6 tảng đá tụ lại rồi bay   x1..x6 vụ nổ đá   k1..k6 cột đá trồi lên
  *
@@ -14,14 +14,14 @@
  *  Richter đứng tại chỗ suốt đòn; chân neo theo (ax,gy) của từng tư thế -> không trượt, không dịch chuyển tức thời.
  * ===================================================================== */
 const RCV=RCD.v;
-const RCU=n=>`/sprites/richter/${n}.webp?v=${RCV}`;
+const RCU=(n,v)=>`/sprites/richter/${n}.webp?v=${v||RCV}`;   // ảnh vẽ thêm (Gemini) có mã phiên bản riêng: v
 const RCS=1.07;
 const RCP={};
-for(const n in RCD.pose)RCP[n]={src:RCU(n),...RCD.pose[n],k:1};
+for(const n in RCD.pose)RCP[n]={src:RCU(n,RCD.pose[n].v),...RCD.pose[n],k:1};
 RCP.idle={...RCP.a1};
 const RCH={w:RCP.idle.w,h:RCP.idle.h,ax:RCP.idle.ax,gy:RCP.idle.gy,nho:RCU('nho')};
 const RCF={};
-for(const n in RCD.fx)RCF[n]={src:RCU('fx/'+n),...RCD.fx[n]};
+for(const n in RCD.fx)RCF[n]={src:RCU('fx/'+n,RCD.fx[n].v),...RCD.fx[n]};
 
 // ---------- đăng ký nhân vật ----------
 (()=>{
@@ -53,11 +53,12 @@ function rcActor(o){
   const sh=document.createElement('i');
   sh.style.cssText=`position:absolute;left:${-kid*150}px;top:${-kid*20}px;z-index:6;pointer-events:none;width:${kid*300}px;height:${kid*40}px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.4),transparent 70%);opacity:0`;
   $('#fx').appendChild(sh);$('#fx').appendChild(b);
-  let px=x,py=y,tl=null,cur=null,alive=true,swapT=-1e9,tilt=0,seq=0,shown=0,lastV='',squash=0,jit=0;
+  let px=x,py=y,mv=null,tl=null,cur=null,alive=true,swapT=-1e9,tilt=0,seq=0,shown=0,lastV='',squash=0,jit=0;
   const step=()=>{
     if(!alive)return;const now=performance.now();
-    if(now<HSV.until){const dtf=now-(step.l||now);step.l=now;if(tl)tl.t0+=dtf;requestAnimationFrame(step);return}step.l=now;
+    if(now<HSV.until){const dtf=now-(step.l||now);step.l=now;if(tl)tl.t0+=dtf;if(mv)mv.t0+=dtf;requestAnimationFrame(step);return}step.l=now;
     if(tl){const p=Math.min(1,(now-tl.t0)/tl.ms);tilt=tl.a+(tl.b-tl.a)*tl.f(p);if(p>=1)tl=null}
+    if(mv){const p=Math.min(1,(now-mv.t0)/mv.ms),q=mv.f(p);px=mv.x0+(mv.x1-mv.x0)*q;py=mv.y0+(mv.y1-mv.y0)*q;if(p>=1)mv=null}
     const q=Math.min(1,Math.max(0,1-(now-swapT)/160)),sq=squash*q*q,jx=jit?(Math.random()-.5)*jit:0;
     const v=`${(px+jx).toFixed(1)}px ${py.toFixed(1)}px|scale(${(1+sq*.5).toFixed(4)},${(1-sq).toFixed(4)})|${(tilt*d).toFixed(2)}deg|${px.toFixed(1)}px ${ground}px`;
     if(v!==lastV){lastV=v;const z=v.split('|');
@@ -77,6 +78,8 @@ function rcActor(o){
       i.animate([{opacity:0},{opacity:1}],{duration:ms,easing:'ease-out',fill:'forwards'}).finished.then(()=>{i.style.opacity=1;old.remove()},()=>old.remove());
       return i},
     lean(v,ms=0,ease){if(ms<=0){tl=null;tilt=v;return}tl={a:tilt,b:v,t0:performance.now(),ms,f:easeFn(ease||'cubic-bezier(.3,.1,.3,1)')}},
+    // di chuyển mượt tới (x1,y1) – dùng cho cú bật nhảy của đòn kết liễu
+    move(x1,y1,ms=200,ease){if(ms<=0){px=x1;py=y1;mv=null;return}mv={x0:px,y0:py,x1,y1,t0:performance.now(),ms,f:easeFn(ease||'cubic-bezier(.3,.1,.3,1)')}},
     squash(v){squash=v},
     shake(v){jit=v},
     glow(lv,ms=200){const cs=b.style.filter||AURA;
@@ -222,4 +225,58 @@ async function rcCombo(a,t,r){
   }
   finally{hid(A,0);me.end(240);C.done()}
 }
-function rcPlay(a,t,r,kind){return rcCombo(a,t,r)}
+
+// =====================================================================
+//  ĐÒN THƯỜNG (ảnh Gemini vẽ riêng, mỗi đòn 6 tư thế, hiệu ứng đá dùng lại s/g/x có sẵn)
+//   1. THẠCH QUYỀN  n1..n6: thủ thế -> bước tới kéo nắm đấm về hông -> xoay hông -> ĐẤM THẲNG (bắn viên đá) -> giữ đà -> về thủ thế
+//   2. ĐỊA THỨ      m1..m6: thủ thế -> co gối cao -> GIẬM -> úp tay xuống đất (vệt nứt chạy tới) -> hất tay: GAI ĐÁ trồi lên -> chạm vành mũ
+// =====================================================================
+let RCN=0;
+async function rcHit1(a,t,r){
+  const C=rcCtx(a,t),{A,d,IH,HT,kid,footY,X,pt,me,P,sfx}=C,c=F(a),fl=d,uX=HT*1.9/RCF.x3.h;
+  let done=false;
+  try{
+    shout(a,c.sk[0],1);await me.show('idle',1);hid(A,1);
+    await me.show('n1',100,1);await P(110);
+    sfx('whoosh');me.lean(-3,150);await me.show('n2',90,1);await P(170);           // bước tới, kéo nắm đấm về hông
+    me.lean(2,70);await me.show('n3',60,1);await P(70);                            // xoay hông
+    sfx('punch');me.lean(4,40);me.squash(.04);await me.show('n4',1);me.shake(1.5);   // ĐẤM
+    const f=RCP.n4,sx=X+d*(f.w*.95-f.ax)*kid,sy=footY-f.gy*kid*.7,u=HT*.3/RCF.g4.h;
+    C.flash(sx,sy,160,.35);
+    const rock=C.fly(['g4'],sx,sy,pt.x-d*HT*.1,pt.y-HT*.05,210,u,{flip:fl,spin:d*620,ease:'cubic-bezier(.3,0,.8,.6)'});
+    await P(90);me.shake(0);
+    await me.show('n5',90,1);me.lean(2,120);
+    await rock;
+    if(C.live()){sfx('boom');done=true;impact(t,r,c.c2,'-'+r.dmg,0);C.flash(pt.x,pt.y,260,.55);
+      C.seq(['x1','x2','x3','x4','x5','x6'],pt.x,pt.y-HT*.05,uX,55,{flip:fl,z:12})}
+    await P(160);
+    me.lean(0,160);await me.show('n6',110,1);await P(180);
+    await me.show('idle',130);await P(140);
+  }catch(e){if(e!==EVAB){console.error('Lỗi đòn thường Richter:',e);if(!done&&C.live())impact(t,r,c.c2,'-'+r.dmg,0)}}
+  finally{hid(A,0);me.end(240);C.done()}
+}
+async function rcHit2(a,t,r){
+  const C=rcCtx(a,t),{A,d,IH,HT,kid,footY,X,pt,gT,me,P,sfx}=C,c=F(a),fl=d,uS=HT*1.45/RCF.s4.h;
+  let done=false;
+  try{
+    shout(a,c.sk[1],1);await me.show('idle',1);hid(A,1);
+    await me.show('m1',100,1);await P(100);
+    sfx('charge');me.lean(-2,180);await me.show('m2',100,1);await P(230);             // co gối cao
+    me.lean(0,50);me.squash(.07);await me.show('m3',1);sfx('stomp');shakeStage();      // GIẬM
+    C.crack(me.x-IH*.3,me.x+IH*.3,footY+2,200,4);await P(170);
+    sfx('rumble');me.glow(.5,200);await me.show('m4',80,1);                            // úp tay xuống đất
+    C.crack(me.x+d*IH*.3,pt.x,footY+2,240,7);await P(200);
+    sfx('whoosh');await me.show('m5',80,1);                                           // hất tay: gai đá trồi lên
+    const spikes=C.seq(['s1','s2','s3','s4','s5','s6'],pt.x,gT,uS,80,{flip:fl,z:9,at:{3:()=>{sfx('stomp');done=true;impact(t,r,c.c2,'-'+r.dmg,0);C.flash(pt.x,pt.y,220,.45)}}});
+    await P(380);
+    me.glow(0,220);await me.show('m6',110,1);await P(300);                            // chạm vành mũ
+    await me.show('idle',130);await P(120);
+    await spikes;
+  }catch(e){if(e!==EVAB){console.error('Lỗi đòn thường Richter:',e);if(!done&&C.live())impact(t,r,c.c2,'-'+r.dmg,0)}}
+  finally{hid(A,0);me.end(240);C.done()}
+}
+function rcPlay(a,t,r,kind){
+  if(kind==='fin'&&typeof rcFin==='function')return rcFin(a,t,r);
+  if(kind==='combo')return rcCombo(a,t,r);
+  return (RCN++%2?rcHit2:rcHit1)(a,t,r)}
+

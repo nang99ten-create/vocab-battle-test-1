@@ -12,15 +12,15 @@
  *  Chân Voltra neo theo điểm (ax,gy) của từng tư thế -> không trượt khi đổi khung; hit-stop qua impact(); smear khi chuyển động nhanh.
  * ===================================================================== */
 const VLV=VLD.v;
-const VLU=n=>`/sprites/voltra/${n}.webp?v=${VLV}`;
+const VLU=(n,v)=>`/sprites/voltra/${n}.webp?v=${v||VLV}`;   // ảnh vẽ thêm (Gemini) có mã phiên bản riêng: v
 // Chiều cao đồng đều giữa các khung: tư thế chờ trong trận (idle.webp) lấy từ chính bảng tư thế (l1: thế sẵn sàng, cùng tỉ lệ với mọi khung đòn),
 // nên chuyển idle <-> đòn không bị co/giật chiều cao. VLS = px trên đơn vị ảnh (cùng một tỉ lệ cho idle và mọi tư thế).
 const VLS=1.07;
 const VLP={idle:{src:VLU('idle'),...VLD.idle,k:1}};
-for(const n in VLD.pose)VLP[n]={src:VLU(n),...VLD.pose[n],k:1};
+for(const n in VLD.pose)VLP[n]={src:VLU(n,VLD.pose[n].v),...VLD.pose[n],k:1};
 const VL={w:VLD.idle.w,h:VLD.idle.h,ax:VLD.idle.ax,gy:VLD.idle.gy,nho:VLU('nho')};
 const VLF={};
-for(const n in VLD.fx)VLF[n]={src:VLU('fx/'+n),...VLD.fx[n]};
+for(const n in VLD.fx)VLF[n]={src:VLU('fx/'+n,VLD.fx[n].v),...VLD.fx[n]};
 VLF.wp={src:VLU('wp'),...VLD.wp};
 let VLN=0;                                   // đếm lượt đòn thường (xen kẽ hai dạng)
 
@@ -223,40 +223,68 @@ function vlCtx(a,t){
 // ---------- chia sát thương ----------
 function vlShares(total,sh){const part=[];let left=total;for(const v of sh){const x=Math.max(0,Math.min(left,Math.round(total*v)));part.push(x);left-=x}part.push(Math.max(0,left));return part}
 
+
+// ---------- chuỗi khung hiệu ứng (ảnh Gemini, nền đen đã tách) ----------
+// at: {x,y} hoặc hàm -> {x,y}; names/ms: các khung và thời lượng; hh: cỡ khung lớn nhất (px); d: hướng (lật ngang)
+// hoà chồng hai khung liền kề (không nhảy), dừng theo hit-stop, khung cuối mờ dần rồi tự xoá. Trả về {stop()}.
+function vlSeq(at,names,ms,hh,d){
+  const big=Math.max(...names.map(n=>VLF[n].h)),u=hh/big,els=[],tot=ms.reduce((s,v)=>s+v,0);let alive=true,t0=performance.now(),lt=t0;
+  for(const n of names){const f=VLF[n],e=new Image();e.src=f.src;e.draggable=false;
+    e.style.cssText=`position:absolute;max-width:none;pointer-events:none;z-index:12;width:${f.w*u}px;height:${f.h*u}px;opacity:0;mix-blend-mode:screen;scale:${d} 1;transform-origin:${f.cx*u}px ${f.cy*u}px;filter:drop-shadow(0 0 9px rgba(255,205,40,.8))`;
+    $('#fx').appendChild(e);els.push([e,f])}
+  const step=()=>{if(!alive)return;const now=performance.now();if(now<HSV.until){t0+=now-lt;lt=now;requestAnimationFrame(step);return}lt=now;
+    const p=now-t0,q=typeof at==='function'?at():at;let acc=0;
+    els.forEach(([e,f],i)=>{const s=acc,L=ms[i];acc+=L;
+      let o=0;if(p>=s-L*.3&&p<s+L)o=p<s?1-(s-p)/(L*.3):1;
+      if(i<els.length-1&&p>s+L*.7)o*=Math.max(0,1-(p-s-L*.7)/(L*.3));
+      if(i===els.length-1&&p>s)o*=Math.max(0,1-(p-s)/L);
+      e.style.opacity=o.toFixed(3);e.style.left=(q.x-f.cx*u)+'px';e.style.top=(q.y-f.cy*u)+'px'});
+    if(p>tot){stop();return}requestAnimationFrame(step)};
+  const stop=()=>{if(!alive)return;alive=false;els.forEach(([e])=>e.remove())};
+  requestAnimationFrame(step);return{stop}}
+
 // ---------- ĐÒN THƯỜNG dạng 1: LƯỚT SÉT ----------
 async function vlHit1(a,t,r){
   const C=vlCtx(a,t),{A,d,IH,HT,kid,footY,X,pt,me,P,sfx}=C,c=F(a);
-  const reach=(VLP.s2.w-VLP.s2.ax)*kid,gap=HT*.16+reach*.52,want=pt.x-d*gap,stopX=(want-X)*d>0?want:X;
+  const reach=(VLP.v4.w-VLP.v4.ax)*kid,gap=HT*.16+reach*.52,want=pt.x-d*gap,stopX=(want-X)*d>0?want:X;
   let tr=null;
   try{
     shout(a,c.sk[0],1);
     await me.show('idle',1);hid(A,1);
-    // 1) CHUẨN BỊ – hạ thấp, ngả người ra sau (chậm)
+    // (bản mới: thân người v1..v6 do Gemini vẽ riêng, vệt chém sl1..sl6 là lớp hiệu ứng tách rời; khung giữa RIFE giữa các tư thế)
+    // 1) CHUẨN BỊ – hạ thấp, ngả người ra sau (chậm), rồi khuỵu sâu, hai giáo kéo ra sau sẵn sàng bật
     sfx('charge');me.lean(-4,170);me.squash(.03);me.glow(.8,170);
-    await me.show('l1',90,1);await P(190);
-    // 2) LƯỚT TỚI TRƯỚC mặt kẻ địch, để lại vệt điện
+    await me.show('l1',90,1);await P(150);
+    me.lean(2,90);
+    await me.show('v1',80,1);await P(110);
+    // 2) LƯỚT TỚI – người đổ về trước, hai giáo kéo sau lưng, vệt điện phía sau
     sfx('whoosh');me.lean(0,60);me.squash(0);
-    await me.show('r1',1);me.smear(80,1.25,.6,3);
-    tr=C.trail('r1','vr1',d,.55);
+    await me.show('v2',60,1);me.smear(80,1.25,.6,3);
+    tr=C.trail('v2','vr1',d,.55);
     me.move(stopX,footY,Math.max(150,Math.min(260,Math.abs(stopX-X)*.55)),'cubic-bezier(.25,.7,.25,1)');
     await P(Math.max(160,Math.min(270,Math.abs(stopX-X)*.57)));
     tr.stop(420);
-    // 3) LẤY ĐÀ – hạ mũi giáo thấp
+    // 3) PHANH – chân trước cắm xuống, khuỵu sâu, mũi giáo hạ sát đất phía sau
     me.lean(-3,70);
-    await me.show('s1',70,1);await P(95);
-    // 4) CHÉM TỪ DƯỚI LÊN – hit-stop, vòng điện tại kẻ địch
+    await me.show('v3',60,1);await P(100);
+    // 4) CHÉM TỪ DƯỚI LÊN – xoay người, giáo quét từ thấp lên ngang ngực; vệt chém vàng (sl1..sl6) tại kẻ địch, hit-stop
     sfx('slash');me.lean(3,50);
-    await me.show('s2',1);me.smear(70,1.2,.55,2.6);
+    await me.show('v4',1);me.smear(70,1.2,.55,2.6);
+    vlSeq({x:pt.x,y:pt.y-HT*.1},['sl1','sl2','sl3','sl4','sl5','sl6'],[30,40,60,110,120,170],HT*1.35,d);
+    await P(45);
     impact(t,r,c.c2,'-'+r.dmg,0);
     C.ring(pt.x,pt.y-HT*.05,HT*1.25,{ms:48});
-    await P(165);
-    // 5) LÙI VỀ – chạy ngược lại, vệt điện phía sau
+    // 5) VUNG HẾT ĐÀ – tay giơ cao, giáo chỉ lên trời, nhón chân
+    me.lean(1,90);
+    await me.show('v5',70,1);await P(170);
+    // 6) LÙI VỀ – chạy ngược lại, vệt điện phía sau, nhảy lùi nhẹ rồi đáp xuống
     sfx('whoosh');me.lean(0,80);me.glow(0,200);
-    await me.show('r2',1);
+    await me.show('r2',60);
     tr=C.trail('r2','vr2',-d,.5);
     me.move(X,footY,Math.max(170,Math.min(300,Math.abs(me.x-X)*.62)),'cubic-bezier(.3,.6,.3,1)');
     await P(Math.max(180,Math.min(310,Math.abs(me.x-X)*.64)));
     tr.stop(300);
+    await me.show('v6',80,1);await P(130);
     await me.show('idle',150);await P(150);
     hid(A,0);
   }catch(e){if(e!==EVAB)throw e}
@@ -342,15 +370,17 @@ async function vlCombo(a,t,r){
     me.move(backX,footY,170,'cubic-bezier(.3,.6,.3,1)');      // bước lại sát kẻ địch để đâm liên hoàn
     me.lean(-3,90);await me.show('m3',90,1);await P(170);
     // ===== C. ĐÂM LIÊN HOÀN (m1..m12, 6 nhịp) =====
-    const seq=[['m1',1],['m2',-1],['m4',2],['m5',3],['m6',-1],['m7',4],['m8',-1],['m9',5],['m10',-1],['m11',6],['m12',-1]];
+    // (bản mới: thân người w1..w6 do Gemini vẽ riêng – thủ thế, đâm tay phải, thu về, đâm tay trái, gồng xoắn, hai giáo cùng đâm;
+    //  tia đâm + vòng điện th1..th6 là lớp hiệu ứng riêng tại kẻ địch)
+    const seq=[['w1',-1],['w2',1],['w3',-1],['w4',2],['w3',-1],['w2',3],['w3',-1],['w4',4],['w5',-1],['w6',5],['w5',-1],['w6',6]];
     // [tư thế, nhịp sát thương (>=1) hoặc -1 nếu không có nhịp]  – mỗi nhịp là một cú đâm
     for(let i=0;i<seq.length;i++){
-      const [n,k]=seq[i];
-      me.lean(i%2?5:3,45);
-      await me.show(n,1);me.smear(55,1.18,.5,2.4);
-      if(k>0){sfx('slash');hitN(k,k>=5);
-        const e=C.fx('o2',pt.x,pt.y-HT*.05,{h:HT*.62,z:12,glow:0});C.an(e,[{opacity:0,transform:'scale(.5)'},{opacity:1,transform:'scale(1)',offset:.3},{opacity:0,transform:'scale(1.3)'}],{duration:230}).then(()=>e.remove())}
-      await P(i<2?105:i>8?95:80)}
+      const [n,k]=seq[i],hitF=k>0;
+      me.lean(hitF?4:1,45);
+      await me.show(n,hitF?1:45,1);if(hitF)me.smear(55,1.18,.5,2.4);
+      if(hitF){sfx('slash');hitN(k,k>=5);
+        vlSeq({x:pt.x,y:pt.y-HT*(k%2?.12:.02)},['th1','th2','th3','th4','th5','th6'],[20,30,45,70,80,110],HT*(k>=5?1:.72),me.dir)}
+      await P(hitF?(k>=5?120:85):(n==='w5'?110:60))}
     await P(40);
     // ===== D. LƯỚT NGƯỢC VỀ (ảnh 9 lật hướng), xuyên qua kẻ địch lần nữa =====
     sfx('whoosh');me.lean(0,60);

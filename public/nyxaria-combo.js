@@ -2,14 +2,15 @@
  *  NYXARIA – ĐÒN LIÊN KÍCH "LIÊN KÍCH BÓNG ĐÊM"  (36 khung theo kịch bản, gom thành 8 giai đoạn)
  *  Thiết kế lại chỉ từ ảnh do tác giả vẽ; KHÔNG vẽ canvas / xích tự chế. Dựa trên nxKit (nyxaria-kit.js).
  *  Dây leo gai (vn), cuộn gai quanh kẻ địch (sp1/sp3), vết nứt có gai (ck1-3), cầu gai + ma pháp trận + gai trồi + nổ (sr1-6) và cầu nạp sét (sq1-6) là ảnh độ phân giải cao (build_nyxaria_fx2.py).
- *   A  Rình mồi       khung 1-4    c1 c2 c3 c4         lùi thấp, gai roi sáng tím, vòng phép ở tay, kéo roi ra sau (chậm)
- *   B  Quất & trói    khung 5-7    c5 c6 c7 + k11 k12 k7 k8 k9 k10   roi lướt sát đất, đầu roi xoè, XÍCH GAI (ảnh) quấn kẻ địch từ chân lên vai
- *   C  Giật & nhấc    khung 8-10   c8 c9 c10 + k26     kẻ địch bị giật bật khỏi đất, nâng lên cao, xoay ngang trên không
+ *   A  Rình mồi       khung 1-4    c1 c2 c3 y1         lùi thấp, gai roi sáng tím, vòng phép ở tay, kéo roi ra sau (chậm)
+ *   B  Quất & trói    khung 5-7    y2 y3 y4 + k11 k12 k7 k8 k9 k10   roi lướt sát đất, đầu roi xoè, XÍCH GAI (ảnh) quấn kẻ địch từ chân lên vai
+ *   C  Giật & nhấc    khung 8-10   y5 y6 c10 + k26     kẻ địch bị giật bật khỏi đất, nâng lên cao, xoay ngang trên không
  *   D  Quật           khung 11-14  c11 c12 c10 c9 + k11 k12 k13 k14   quất ngang (nhịp 1) -> trở tay -> hất lên (nhịp 2)
  *   E  Hai nhánh      khung 15-18  c12 c21 c19 c22 + k15 k16 k17 k18  chữ X (nhịp 3), xoắn ốc, hai đòn đối xứng (nhịp 4)
  *   F  Kẹp & quăng    khung 19-24  c19..c24 + vn sp3 cw1 cw2       móc kẹp (nhịp 5), giật quăng, vòng gai xoáy co lại, nổ (nhịp 6)
  *   G  Ma pháp & lồng khung 25-30  c25..c30 + sr1..sr4             kẻ địch lơ lửng, ma pháp trận, gai trồi -> CẦU GAI, kẻ địch nằm ở TÂM
  *   H  Siết & nổ      khung 31-36  c27 c29 c28 c30 c27 c25 + sq2..sq6 xp  cầu nạp sét sáng dần -> nổ (nhịp 7) -> cầu vỡ, vụ nổ gai tím xp (nhịp cuối, KO) -> về thế đứng
+ *  y1..y6: bảng tư thế vẽ thêm bằng Gemini (thân người + roi trơn, không hiệu ứng dính kèm) – tools/build_gemini_sheet.py
  *  Sân được hạ sáng để ánh tím nổi; mỗi nhịp chỉ một ảnh hiệu ứng lớn, rõ nét. Chân chỉ bước 1 lần (foot-lock).
  *  Sát thương chia 8 nhịp (nhịp cuối nhận phần còn lại + KO). Hit-stop qua impact(): 38 ms/nhịp, nhịp cuối 70-110 ms.
  * ===================================================================== */
@@ -47,30 +48,30 @@ async function nxCombo(a,t,r){
     me.glow(1,240);me.lean(-6,220);
     await me.show('c3',90,1);await P(250);
     me.lean(-9,240,'cubic-bezier(.2,.6,.3,1)');me.squash(.04);
-    await me.show('c4',90,1);await P(280);
+    await me.show('y1',90,1);await P(280);                    // (ảnh mới) tay giơ cao quá đầu, roi cuộn sau lưng
 
     // ========== B. QUẤT & TRÓI (khung 5-7) ==========
     sfx('whoosh');me.squash(0);me.lean(7,70,'cubic-bezier(.5,0,.9,.3)');
     vine.shoot(230);
-    await me.show('c5',1,1);me.smear(80,1.3,.65,3);await P(90);
+    await me.show('y2',1,1);me.smear(80,1.3,.65,3);await P(90);   // (ảnh mới) quật mạnh xuống, người đổ về trước
     sfx('slash');me.lean(4,60);
-    await me.show('c6',80,1);
+    await me.show('y3',80,1);                                  // (ảnh mới) khuỵu thấp, roi duỗi dài sát mặt đất
     burst(1.25,0,pt.x,gT-HT*.45,420);
     // dây leo quấn kẻ địch: cuộn gai + xích hai lớp (ảnh sp1, gắn vào kẻ địch -> theo mọi chuyển động nhấc / xoay) + nứt đất có gai dưới chân
     thorn=K.thorn({ms:640,vines:4,turns:1.3,thorns:22});binds.push(...thorn.els);binds.push(...K.wrap('sp1',{k:1.25,op:.5}));
     K.cracks(pt.x,gT+HT*.012,-d,Math.abs(pt.x-X)*.55,{h:HT*.46,delay:40});
     sfx('charge');await P(230);
     me.lean(2,120);
-    await me.show('c7',80,1);await P(230);
+    await me.show('y4',80,1);await P(230);                    // (ảnh mới) hai tay nắm cán roi, ngả ra sau kéo căng
 
     // ========== C. GIẬT & NHẤC (khung 8-10) ==========
     me.lean(9,90,'cubic-bezier(.4,0,.8,.3)');sfx('whoosh');
     tween('y',LIFT*.14,110,'ease-out');tween('x',-d*HT*.12,110,'ease-out');tween('rot',-d*8,110);
     vine.fade(260);
-    await me.show('c8',60,1);me.smear(80,1.3,.65,3);await P(110);
+    await me.show('y5',60,1);me.smear(80,1.3,.65,3);await P(110); // (ảnh mới) giật lên, hai tay lên ngang ngực
     me.lean(-6,260,'cubic-bezier(.2,.7,.3,1)');sfx('fly');
     tween('y',LIFT*.62,430);tween('x',-d*HT*.04,430);tween('rot',-d*4,430);
-    await me.show('c9',80,1);await P(300);
+    await me.show('y6',80,1);await P(300);                    // (ảnh mới) đứng thẳng, hai tay giơ roi cao quá đầu
     tween('y',LIFT*.82,380,'ease-in-out');tween('rot',0,300);R.spinW=0;tween('spinW',9,380,'ease-in');tween('spinK',1,300);
     await me.show('c10',80,1);await P(360);
 
