@@ -3,8 +3,8 @@
  *  Ảnh Gemini: 32 tư thế z01..z32 (z15 trùng z14 nên bỏ) + 24 khung hiệu ứng e01..e24 (ảnh riêng, nền đen -> trong suốt)
  *   A  Gọi đất     z01..z08  kéo mũ, ngẩng lên, dang tay, siết nắm đấm, quỳ đấm hai tay xuống đất
  *                            -> e01..e06 đất nứt dung nham quanh chân, đá vụn bay lên
- *   B  Thiên thạch z09..z16  giơ hai tay -> đá xoáy tụ trên đầu e07..e09 -> THIÊN THẠCH e10 -> ngả người lấy đà
- *                            -> NÉM: thiên thạch bay (e11, e12) -> NỔ e13..e18 ở kẻ địch (nhịp 1, ~40% sát thương)
+ *   B  Thiên thạch z09..z16  giơ hai tay -> đá xoáy tụ trên đầu e07, e08 -> khối cầu e09 quay chậm, lớn dần -> ngả người lấy đà
+ *                            -> NÉM: sao chổi e11 bay theo đường cong, luôn xoay theo hướng bay -> NỔ e13..e18 ở kẻ địch (nhịp 1, ~40% sát thương)
  *   C  Lao xuống   z17..z22  ngồi lấy đà, bật nhảy lên cao, lao xuống -> tiếp đất kiểu siêu anh hùng (rung sân, vệt nứt chạy tới kẻ địch)
  *   D  Địa long    z23..z26  hất tay gọi từ lòng đất, chỉ trời, chỉ kẻ địch, siết nắm đấm
  *      + KẾT       z27..z32  RỒNG ĐÁ e19..e24 trồi lên dưới chân kẻ địch trong lúc Richter quay lưng bước đi;
@@ -18,12 +18,19 @@ async function rcFin(a,t,r){
   const hitN=(i,big)=>{const fin=i===1;if(fin)finalDone=true;impact(t,r,c.c2,'-'+part[i],fin?1:0);if(big)shakeStage()};
   const has=n=>!!RCF[n],E=(...ns)=>ns.filter(has);
   // tỉ lệ ảnh hiệu ứng (px màn hình / đơn vị ảnh) theo chiều cao nhân vật
-  const u1=IH*1.25/RCF.e05.w, u2=IH*.78/RCF.e09.w, uM=IH*1.05/RCF.e10.w,
-        u3=IH*2.3/RCF.e15.w,  u4=IH*1.9/RCF.e21.h;
+  const u1=IH*1.25/RCF.e05.w, u2=IH*.78/RCF.e09.w,
+        u3=IH*2.3/RCF.e15.w;
   // các ảnh dùng neo "tâm ô" như Gemini vẽ => mọi khung của một chuỗi chung một điểm neo; đáy hiệu ứng đặt sát mặt đất
   const yFeet=footY+IH*.08-(RCF.e05.h-RCF.e05.cy)*u1;
   const yBoom=gT+IH*.05-(RCF.e15.h-RCF.e15.cy)*u3;
-  const yDragon=gT+IH*.08-(RCF.e21.h-RCF.e21.cy)*u4;
+  // RỒNG ĐÁ: cỡ vừa khung sân – mọi khung (kể cả rồng vươn cao nhất e23) phải thấy trọn đầu và thân,
+  // không chui lên sau thanh máu (TOP px) và không tràn ra hai mép sân
+  const fxR=$('#fx').getBoundingClientRect(),TOP=78,gD=gT+IH*.08,DR=E('e19','e20','e21','e22','e23','e24');
+  let u4=IH*1.55/RCF.e21.h;
+  for(const n of DR){const f=RCF[n];
+    u4=Math.min(u4,(gD-TOP)/((RCF.e21.h-RCF.e21.cy)+f.cy),                        // đỉnh khung không vượt TOP
+      2*Math.min(pt.x,fxR.width-pt.x)/(f.w*.62))}                                // thân rồng (giữa ảnh) nằm trọn trong sân
+  const yDragon=gD-(RCF.e21.h-RCF.e21.cy)*u4;
   const run=[];                                             // các chuỗi hiệu ứng đang chạy -> chờ hết trước khi dọn
   try{
     shout(a,'Thiên Thạch Địa Long!',1);try{bigText('✦ THIÊN THẠCH ĐỊA LONG ✦','#ffcf86',1600)}catch(e){}
@@ -44,20 +51,43 @@ async function rcFin(a,t,r){
     // ================= B. THIÊN THẠCH =================
     const hx=X+d*IH*.06,hy=footY-IH*1.32;                                     // tâm khối đá: ngay trên đầu
     sfx('rumble');await me.show('z09',110,1);
-    run.push(C.seq(E('e07','e08','e09'),hx,hy,u2,170,{flip:fl,z:12,hold:1.4,fade:220,xf:.35}));
-    await P(330);
+    // đá xoáy tụ lại (e07, e08) rồi thành KHỐI CẦU e09: khối cầu này được giữ nguyên làm thiên thạch
+    // (tròn, không có hướng) -> không đổi sang ảnh sao chổi nghiêng lệch góc lúc vừa gọi ra
+    run.push(C.seq(E('e07','e08'),hx,hy,u2,170,{flip:fl,z:12,hold:.6,fade:200,xf:.35}));
+    await P(250);
+    const met=C.img('e09',hx,hy,u2,{z:12,css:'opacity:0'});met.decode().catch(()=>{});
+    C.an(met,[{opacity:0,transform:'scale(.92)'},{opacity:1,transform:'scale(1)'}],{duration:220});
+    // khối đá quay chậm + phập phồng ánh lửa suốt lúc giữ trên đầu
+    const spin=met.animate([{rotate:'0deg'},{rotate:(fl*360)+'deg'}],{duration:2600,iterations:Infinity});
+    await P(120);
     me.shake(1.5);await me.show('z10',110,1);await P(260);                    // khuỵu gối vì sức nặng
-    const met=C.img('e10',hx,hy-IH*.08,uM,{flip:-fl,z:12});met.style.opacity=0;   // thiên thạch hoàn chỉnh – ảnh gốc chúc xuống bên trái -> lật để chúc về phía đối thủ
-    C.an(met,[{opacity:0,transform:'scale(.8)'},{opacity:1,transform:'scale(1)'}],{duration:260});
+    // lớn dần lên trên đầu (giữ tâm), sáng rực
+    let mY=hy,mS=1;const grow=(s,y,ms)=>{C.an(met,[{transform:`translateY(${mY-hy}px) scale(${mS})`},{transform:`translateY(${y-hy}px) scale(${s})`}],{duration:ms,easing:'cubic-bezier(.3,.7,.4,1)'});mS=s;mY=y};
+    grow(1.22,hy-IH*.08,420);met.style.filter='drop-shadow(0 0 14px rgba(255,140,40,.85))';
     sfx('charge');await me.show('z11',100,1);await P(260);me.shake(0);
-    me.lean(-5,220);await me.show('z12',110,1);await P(200);                  // ngả người lấy đà
-    me.lean(-8,180);await me.show('z13',100,1);await P(200);
-    sfx('whoosh');me.lean(4,90);await me.show('z14',60,1);await P(70);                    // vung tay qua đầu
+    me.lean(-5,220);await me.show('z12',110,1);grow(1.22,hy-IH*.12,220);await P(200);   // ngả người lấy đà: khối đá theo tay lùi lên
+    me.lean(-8,180);await me.show('z13',100,1);grow(1.25,hy-IH*.14,200);await P(200);
+    sfx('whoosh');me.lean(4,90);await me.show('z14',60,1);await P(70);        // vung tay qua đầu
     me.lean(6,70);me.squash(.05);await me.show('z16',60,1);                   // NÉM
-    C.an(met,[{opacity:1},{opacity:0}],{duration:90}).then(()=>met.remove());
-    // ảnh bay vẽ đuôi lửa phía sau -> tâm ảnh lệch sau quả cầu; bù để quả cầu (không phải tâm ảnh) chạm kẻ địch
-    const uF=uM*.9,lead=d*RCF.e11.w*uF*.24;
-    await C.fly(E('e11','e12'),hx,hy-IH*.08,pt.x-lead,pt.y-HT*.1,520,uF,{flip:fl,arc:HT*.25,ease:'cubic-bezier(.4,0,.9,.6)'});
+    // bay: ảnh sao chổi e11 (đầu cầu bên phải, đuôi lửa bên trái) luôn xoay theo hướng bay -> đuôi lửa
+    // luôn kéo sau quả cầu, không đổi góc đột ngột; quả cầu to bằng khối đá vừa giữ, xuất hiện đúng chỗ đó
+    const D=RCF.e09.w*u2*.96*mS, F11=RCF.e11, uF=D/(F11.h*.97);
+    const bx=F11.w*.76*uF, by=F11.h*.5*uF;                                   // tâm quả cầu trong ảnh sao chổi
+    const cm=C.img('e11',0,0,uF,{z:12,css:'opacity:0;left:0;top:0;transform-origin:'+bx+'px '+by+'px'});
+    await cm.decode().catch(()=>{});
+    const x0=hx,y0=mY,x1=pt.x,y1=pt.y-HT*.1,cxp=(x0+x1)/2,cyp=Math.min(y0,y1)-HT*.55;   // đường cong bậc hai
+    const flyMs=560;let hold=0;const t0=performance.now();
+    C.an(met,[{opacity:1},{opacity:0}],{duration:110}).then(()=>{spin.cancel();met.remove()});
+    await new Promise(res=>{let first=true;const step=()=>{if(!C.live()){cm.remove();res();return}
+      const now=performance.now();if(now<HSV.until){hold+=16;requestAnimationFrame(step);return}
+      const p=Math.min(1,(now-t0-hold)/flyMs),q=p*p*(1.6-.6*p),m=1-q;
+      const x=m*m*x0+2*m*q*cxp+q*q*x1,y=m*m*y0+2*m*q*cyp+q*q*y1;
+      const vx=2*m*(cxp-x0)+2*q*(x1-cxp),vy=2*m*(cyp-y0)+2*q*(y1-cyp),ang=Math.atan2(vy,vx)*180/Math.PI;
+      const sc=1+.12*q;
+      cm.style.translate=`${(x-bx).toFixed(1)}px ${(y-by).toFixed(1)}px`;
+      cm.style.transform=`rotate(${ang.toFixed(1)}deg) scale(${sc.toFixed(3)},${(vx<0?-sc:sc).toFixed(3)})`;
+      if(first){first=false;C.an(cm,[{opacity:0},{opacity:1}],{duration:110})}
+      if(p<1)requestAnimationFrame(step);else{cm.remove();res()}};requestAnimationFrame(step)});
     if(C.live()){
       sfx('boom');hitN(0,1);C.flash(pt.x,pt.y,480,.9);
       run.push(C.seq(E('e13','e14','e15','e16','e17','e18'),pt.x,yBoom,u3,105,{flip:fl,z:12,fade:380,at:{2:()=>shakeStage()}}))}
@@ -85,7 +115,7 @@ async function rcFin(a,t,r){
     me.shake(1.5);await me.show('z26',100,1);await P(220);me.shake(0);       // siết nắm đấm
     // RỒNG ĐÁ trồi lên dưới chân kẻ địch trong lúc Richter thản nhiên quay lưng bước đi;
     // rồng gầm (nhịp cuối + KO) đúng lúc anh chạm vành mũ – camera KO zoom vào kẻ địch nên dáng cuối vẫn kịp hiện
-    run.push(C.seq(E('e19','e20','e21','e22','e23','e24'),pt.x,yDragon,u4,430,{flip:fl,z:12,hold:1.3,fade:520,xf:.25,big:{e23:1.4},at:{
+    run.push(C.seq(DR,pt.x,yDragon,u4,430,{flip:fl,z:12,hold:1.3,fade:520,xf:.25,at:{
       0:()=>{sfx('stomp');shakeStage();C.flash(pt.x,gT,260,.45)},
       1:()=>{sfx('boom');shakeStage()},
       2:()=>{sfx('boom');hitN(1,1);C.flash(pt.x,pt.y,620,.95)},             // RỒNG GẦM – KO
