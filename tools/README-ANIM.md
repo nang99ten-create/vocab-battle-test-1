@@ -192,3 +192,8 @@ python3 tools/build_ariael.py --only fx,extra                              # ch�
 - Liên kích **và** kết liễu dùng chung một màn "Thánh Điển Phán Quyết" (`arCombo`): Phong ấn -> Xích (nhấc địch) -> Ấn giáng (4 chùm + lật trang) -> Phán quyết (cột sáng, nổ mặt trời, địch rơi).
   Đòn thường: `arHit1` Thánh Điển Khai Hỏa (giáo ánh sáng), `arHit2` Không Gian Trục Xuất (cổng không gian hút địch rồi hất lên); xen kẽ mỗi lượt.
 - Kiểm tra: `TA.hit / TA.combo` trong phòng tập (`trEnter(13)`), và đếm số thân hiện cùng lúc (không bao giờ > 1).
+
+### Ariael – Kết liễu riêng "Thiên Giới Sắc Lệnh – Vương Miện Tinh Tú"
+- 32 key pose mới + 28 FX riêng, không dùng lại liên kích. 15 FX nhỏ (5 ảnh ba khung); 13 FX lớn (mỗi ảnh một khung). Ảnh nguồn có lề, tách nền và từ chối khung bị cắt/lỗi giải phẫu: `python tools/build_ariael_fin.py`.
+- Ba đoạn đổi dáng lớn 18→19→20→21 có bốn khung nối Gemini đã kiểm ảnh. Chạy `python tools/build_ariael_mids.py` để thêm vào MIDDATA. Đã thử RIFE nhưng bỏ kết quả biến dạng/nhoè; không dùng chồng hai thân nhân vật. Mỗi ảnh chỉ hiện sau khi giải mã; neo chân và di chuyển bằng tween, khung giữa 40 ms.
+- Kiểm thử: `node --test tools/tests/ariael-fin.test.cjs`. Kiểm thử phòng tập thực (Playwright + Chromium có sẵn): chạy server và `CHROMIUM_PATH=/path/to/chromium node tools/tests/ariael-browser-test.cjs`. Xác nhận đủ 32 pose, 28 FX, có khung nối, tối đa một pose hiện tại mỗi thời điểm và dọn sạch hiệu ứng khi xong.
