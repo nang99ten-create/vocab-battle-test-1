@@ -7654,7 +7654,8 @@ async function arFin(a,t,r){
     let tx,ty;
     if(i<7){tx=clamp(X+d*IH*.28,ux*k+6,SW-(f.w-ux)*k-6);ty=clamp(footY-IH*.60,uy*k+6,SH-(f.h-uy)*k-6)}
     else{tx=dest.x;ty=dest.y;
-      k=Math.min(k,(tx+ox-6)/Math.max(1,ux),(SW-tx+ox-6)/Math.max(1,f.w-ux),(ty+oy-6)/Math.max(1,uy),(SH-ty+oy-6)/Math.max(1,f.h-uy))}
+      k=Math.min(k,(tx+ox-6)/Math.max(1,ux),(SW-tx+ox-6)/Math.max(1,f.w-ux),(ty+oy-6)/Math.max(1,uy),(SH-ty+oy-6)/Math.max(1,f.h-uy));
+      if(big)k*=1.5}   // swords and explosion ×1.5 on request; the stage clips the overflow
     const img=C.img(n,tx+(f.cx-ux)*k,ty+(f.cy-uy)*k,k,{z:i<7?10:i<16?11:12,css:'opacity:0;'});
     try{await img.decode()}catch(e){img.remove();throw e}
     if(!C.live()){img.remove();throw EVAB}
@@ -8034,7 +8035,12 @@ async function amCombo(a,t,r){
   const C=amCtx(a,t),{me,d,IH,HT,SW,SH,pt,gT,P}=C,dam=amDamage(C,t,r,[.12,.17,.22,.19],{clean:true});
   const f=amFrame;
   const bx=pt.x;   // địch đứng đúng tâm rễ, sen và vụ nổ
-  const ground=()=>({x:bx,y:gT}),targetGround=()=>({x:pt.x,y:gT});
+  // Root wall / lotus pictures: anchor on the bottom of the thick root mass
+  // (measured), not on the thin dangling tips, and sink it a little so the
+  // roots grow out of the floor instead of starting at the enemy's body.
+  for(const [n,gy] of [['wallStart',380],['wallPeak',521],['rootLotusBudNew',631],['rootLotusBloomNew',630]])
+    if(AMF[n])AMF[n].gy=gy;
+  const ground=()=>({x:bx,y:gT+HT*.05}),targetGround=()=>({x:pt.x,y:gT});
   const width=Math.max(HT*1.6,Math.min(SW*.80,HT*5.1,2*(Math.min(bx,SW-bx)-8)));
   const oldBurstWidth=Math.min(SW*.87,SH*1.32)*1.04;
   try{
@@ -8278,4 +8284,7 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-</body></html>
+<script>(()=>{const q=new URLSearchParams(location.hash.slice(1)),want=(q.get('snap')||'').split(',').filter(Boolean),seen={};
+if(!want.length)return;addEventListener('load',()=>{const el=document.getElementById('fx');
+new MutationObserver(()=>{for(const i of el.querySelectorAll('[data-amfx]')){const n=i.dataset.amfx;if(want.includes(n)&&!seen[n]){seen[n]=1;
+setTimeout(()=>{HSV.until=performance.now()+(+q.get('hold')||6000);document.title='SNAP '+n},+q.get('dl')||120)}}}).observe(el,{childList:true,subtree:true})})})();</script></body></html>
