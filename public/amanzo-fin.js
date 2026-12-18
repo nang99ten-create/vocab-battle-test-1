@@ -1,74 +1,65 @@
-/* AMANZO – THỰC NHÂN HOA: VẠN CĂN THÔN THIÊN
- * All body frames and root/plant artwork are independent. Only the plant's
- * separate image track contains teeth or magical effects; no ground slab.
- * The victim is lifted to the mouth via real coordinate tween, held behind
- * closing jaws, and released with an animated return to the actual map.
+/* AMANZO — THỰC NHÂN HOA: VẠN CĂN THÔN THIÊN.
+ * Root restraints hold the opponent at the actual floor; the plant bends,
+ * bites, swallows, and dissolves. All aura is attached to botanical art.
  */
 const AMFIN=[
  'f01','fa1','fa2','fa3','f04','f02','f03','fs1',
- 'fs2','f16','f17','fs3','f05','f18','f07',
+ 'fs2','f17','fs3','f05','f18','f07',
  'f08','f09','f06','f10','fc1','fc2','fc3',
- 'f11','f12','f13','f14','f15','ft1','ft2','ft3','fr1','fr2'
+ 'f11','f12','f13','f15','ft1','ft2','ft3','fr1','fr2'
 ];
 async function amFin(a,t,r){
-  const C=amCtx(a,t),{me,d,IH,HT,SW,SH,pt,gT,X,P}=C,rig=amRig(C),R=rig.R,dam=amDamage(C,t,r,[.08,.12,.14,.30,.10]);
-  const Fm=amFrame,at=amTarget(C,rig),ground=amGround(C,rig),tall=Math.min(SH*.9,gT-8);
-  const small=(seq,opts={})=>amFlow(C,seq,{pos:at,width:HT*1.35,z:11,fadeIn:110,fadeOut:180,...opts});
-  const large=(seq,opts={})=>amFlow(C,seq,{width:SW*.93,pos:at,fit:true,maxW:SW*.96,maxH:SH*.94,fadeIn:180,fadeOut:260,z:12,...opts});
-  const targetIn=C.T.querySelector('.in');const oldOpacity=targetIn.style.opacity;
-  const showTarget=()=>{targetIn.style.opacity=oldOpacity||''};
-  // Root base stays on the game's ground line. The head grows toward the
-  // fighter's facing direction. Keep entire sprite inside the arena.
-  const baseX=SW*(.5-d*.08);
-  const base=()=>({x:baseX,y:gT});
-  const pull=(geom,ms=330)=>{
-    // Open head's upper/right mouth is the point of capture. Mirrored when
-    // Amanzo starts on the right boundary.
-    const mx=geom.x-geom.ax+geom.w*(d>0?.76:.24),my=geom.y-geom.cy+geom.h*.38;
-    rig.tween('x',mx-pt.x,ms,'cubic-bezier(.2,.7,.3,1)');
-    rig.tween('y',Math.max(0,pt.y-my),ms,'cubic-bezier(.2,.7,.3,1)');
-  };
+  const C=amCtx(a,t),{me,d,HT,SW,gT,pt}=C,dam=amDamage(C,t,r,[.12,.65],{clean:true,number:false});
+  const f=amFrame,targetIn=C.T.querySelector('.in'),oldOpacity=targetIn.style.opacity;
+  let swallowAnim=null;
+  function reveal(){
+    if(swallowAnim){swallowAnim.cancel();swallowAnim=null}
+    targetIn.style.opacity=oldOpacity||'';
+  }
+  // Calculate a fixed root anchor from the final mouth position, mirrored
+  // for either side. A single world-unit scale for the new matching poses
+  // keeps the base and leaf sizes stable through the bite and dissolution.
+  const m=AMF.plantBendNew,mouthDX=550;
+  const edge=d>0?pt.x:SW-pt.x,far=d>0?SW-pt.x:pt.x;
+  const u=Math.max(.05,Math.min(HT*2.45/m.h,(gT-12)/m.gy,
+    (edge-10)/(mouthDX+m.gx),(far-10)/Math.max(1,m.w-m.gx-mouthDX)));
+  const bx=pt.x-d*mouthDX*u;
+  const base=()=>({x:bx,y:gT}),targetBase=()=>({x:pt.x,y:gT});
+  const oldH=m.h*u;
+  const plantUnit=(meta,fr,s)=>fr.n.endsWith('New')?u*s:oldH/meta.h*s;
   try{
     await amBegin(C,'THỰC NHÂN HOA – VẠN CĂN THÔN THIÊN!');
-    C.dim(.64,650);me.glow(.3,470);C.sfx('charge');
-    await amPoses(C,[['f01',125],['fa1',155],['fa2',145],['fa3',155]]);
-    const fireflies=small([Fm('firefly1',190,.28,.6),Fm('firefly2',270,.6,.95),Fm('firefly3',310,.95,1.06)],{width:IH*.7,pos:()=>C.hand(.04,.6),z:10,fadeIn:150,fadeOut:230});
-    await amPoses(C,[['f04',135],['f02',150],['f03',145],['fs1',165,{squash:.025,at:()=>C.sfx('stomp')}]]);await fireflies;
-    // A luminous seed and vine spell, no painted terrain.
-    const circle=large([Fm('fb1',380,.13,.68),Fm('seed',450,.68,.96),Fm('ch3',220,.26,.38)],{width:SW*.62,ground:true,pos:base,z:7,fadeIn:220,fadeOut:200});
-    const bind=small([Fm('cs11',200,.28,.68),Fm('cs12',240,.68,.94,()=>dam.hit()),Fm('cs13',440,.94,1)],{width:HT*1.38});
-    await amPoses(C,[['fs2',145],['f16',130],['f17',145],['fs3',150,{at:()=>C.sfx('rumble')}]]);await Promise.all([circle,bind]);
-    const lift=Math.max(0,Math.min(HT*.32,pt.y-HT*.6-20));
-    const vines=small([Fm('vine1',190,.2,.55),Fm('vine2',220,.55,.88,()=>rig.tween('y',lift,370)),Fm('vine3',400,.88,1,()=>dam.hit())],{width:HT*1.25,ground:true,pos:ground,z:9});
-    const plant=large([
-      Fm('plantBud',330,.12,.31),
-      Fm('plantStem',420,.31,.55),
-      Fm('plantMatureBud',290,.55,.68),
-      Fm('plantHalf',360,.68,.82),
-      Fm('plantOpen',420,.82,1,()=>dam.hit()),
-      Fm('plantLunge',410,1,1.03,geom=>{pull(geom,340);C.sfx('whoosh')}),
-      Fm('plantClose',300,1.03,1.04,geom=>{pull(geom,210);dam.hit(true);
-        targetIn.animate([{opacity:1},{opacity:0}],{duration:170,fill:'forwards'}).finished.then(()=>{if(C.live())targetIn.style.opacity='0'},()=>{})}),
-      Fm('plantOverload',750,1.04,1.06,()=>{dam.hit();C.sfx('charge')}),
-      Fm('plantDissolve',1000,1.06,1.18,()=>{
-        C.sfx('boom');dam.hit(true);targetIn.getAnimations().forEach(a=>a.cancel());showTarget();
-        targetIn.animate([{opacity:0},{opacity:1}],{duration:160,fill:'none'});
-        rig.tween('x',Math.min(HT*.22,Math.abs(R.x))*d,260);
-        rig.tween('y',Math.min(HT*.35,R.y),200).then(()=>rig.tween('y',0,320,'cubic-bezier(.55,0,1,.75)'));
-        C.flash(at().x,at().y,330,.47,'200,255,170');
-        void large([Fm('comboBurstStart',130,.24,.62),Fm('cb3',170,.62,1.02),Fm('comboBurstEnd',420,1.02,1.15)],{width:SW*.94,pos:at,z:13,fadeIn:100,fadeOut:280})})
-    ],{width:undefined,height:tall,pos:base,maxW:SW*.96,rooted:true,ground:true,flip:d,z:12,fadeIn:220,fadeOut:460});
-    me.glow(.8,360);
-    await amPoses(C,[['f05',185],['f18',175],['f07',195],['f08',155],['f09',160]]);
-    await vines;
-    await amPoses(C,[['f06',155],['f10',165],['fc1',180],['fc2',195,{lean:3}],['fc3',220,{lean:0,squash:.025}]]);
-    // The plant keeps its own continuous lifecycle while Amanzo controls it.
-    await amPoses(C,[['f11',170],['f12',155],['f13',165],['f14',190],['f15',205]]);
-    await amPoses(C,[['ft1',200],['ft2',215,{move:-.045}],['ft3',220,{move:-.10}],['fr1',210,{move:-.055}],['fr2',230,{move:0}]]);
-    await plant;
-    const fragments=small([Fm('debris1',130,.55,.85),Fm('debris2',170,.85,1.04),Fm('debris3',250,1.04,1.15)],{width:HT*1.65,z:13,fadeIn:65,fadeOut:210});
-    await rig.tween('x',0,220);await rig.tween('y',0,200);await fragments;dam.finish();
-    C.dim(0,400);await amFinish(C);
+    C.sfx('charge');
+    await amPoses(C,AMFIN.slice(0,8).map(n=>[n,130]));
+    C.sfx('rumble');
+    // The root coil stays visible around the stationary target for the entire
+    // plant growth. It fades only as the jaws close, not before the bite.
+    const roots=amFlow(C,[f('bindRoot1',180,.72,1),f('bindRoot2',230,1,1),
+      f('bindRoot3',1540,1,1,()=>dam.hit())],{
+      unit:(meta,fr,s)=>HT*1.08/AMF.bindRoot3.h*s,
+      pos:targetBase,rooted:true,z:11,blend:60,fadeIn:120,fadeOut:170
+    });
+    const frames=[
+      f('plantBud',240,.10,.28),f('plantStem',285,.28,.48),
+      f('plantMatureBud',270,.48,.69),f('plantHalf',320,.69,.83),
+      f('plantOpen',300,.83,.96),f('plantLunge',220,.96,1),
+      f('plantBendNew',315,1,1,()=>C.sfx('whoosh')),
+      f('plantBiteNew',270,1,1,()=>{
+        dam.hit(true);
+        // The actual image of the victim fades behind the closing jaws.
+        // No teleport or pull toward the mouth; roots held it in place.
+        swallowAnim=targetIn.animate([{opacity:1},{opacity:0}],{duration:125,fill:'forwards'});
+      }),
+      f('plantSwallowNew',475,1,1),
+      f('plantDissolveNew',360,1,1)
+    ];
+    if(AMF.plantDissolveMidNew)frames.push(f('plantDissolveMidNew',350,1,1));
+    frames.push(f('plantEndNew',420,1,.82,()=>dam.hit()));
+    const plant=amFlow(C,frames,{unit:plantUnit,pos:base,rooted:true,flip:d,z:12,blend:65,fadeIn:110,fadeOut:350});
+    await amPoses(C,AMFIN.slice(8,18).map(n=>[n,135]));
+    await amPoses(C,AMFIN.slice(18,27).map(n=>[n,150]));
+    await amPoses(C,AMFIN.slice(27).map(n=>[n,178]));
+    await Promise.all([roots,plant]);dam.finish();reveal();await amFinish(C);
   }catch(e){if(e!==EVAB){console.error('Amanzo Thực Nhân Hoa',e);dam.finish()}}
-  finally{targetIn.getAnimations().forEach(a=>a.cancel());showTarget();amClean(C,rig)}
+  finally{reveal();amClean(C)}
 }
