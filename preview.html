@@ -8274,4 +8274,7 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-</body></html>
+<script>(()=>{const q=new URLSearchParams(location.hash.slice(1)),want=(q.get('snap')||'').split(',').filter(Boolean),seen={};
+if(!want.length)return;addEventListener('load',()=>{const el=document.getElementById('fx');
+new MutationObserver(()=>{for(const i of el.querySelectorAll('[data-amfx]')){const n=i.dataset.amfx;if(want.includes(n)&&!seen[n]){seen[n]=1;
+setTimeout(()=>{HSV.until=performance.now()+(+q.get('hold')||6000);document.title='SNAP '+n},+q.get('dl')||120)}}}).observe(el,{childList:true,subtree:true})})})();</script></body></html>
