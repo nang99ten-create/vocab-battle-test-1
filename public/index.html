@@ -169,12 +169,14 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
 /* ===== Bảng chọn nhân vật: lưới đều, 5 nhân vật mỗi hàng ===== */
 #picks,#tpicks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:8px 0}
 #picks .pk,#tpicks .tk{display:flex;flex-direction:column;align-items:center;min-width:0;padding:22px 6px 8px;overflow:hidden}
-#picks .pi,#tpicks .pi{width:100%;height:96px;gap:0;margin-bottom:6px;align-items:flex-end;overflow:hidden;border-radius:8px;background:radial-gradient(ellipse 70% 45% at 50% 100%,#ffb34722,transparent 70%)}
+#picks .pi,#tpicks .pi{width:100%;height:104px;gap:0;margin-bottom:6px;align-items:flex-end;overflow:hidden;border-radius:8px;background:radial-gradient(ellipse 70% 45% at 50% 100%,#ffb34722,transparent 70%)}
 #picks .pi img,#tpicks .pi img{width:44%;height:100%;max-width:none;object-fit:contain;object-position:50% 100%}
 #picks .pi span,#tpicks .pi span{flex:none;width:8%;text-align:center;font-size:16px}
 #picks .pk b,#tpicks .tk b{display:block;width:100%;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #picks .pk small,#tpicks .tk small{width:100%;font-size:10.5px;line-height:1.25;min-height:2.5em;margin-top:2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 #picks .bi,#tpicks .bi{top:5px;right:5px}
+/* ảnh có nhiều khoảng trống quanh nhân vật: phóng to cho cân với các ô khác */
+#picks [data-n="Nyxaria"] .pi img,#tpicks [data-n="Nyxaria"] .pi img{transform:scale(1.6);transform-origin:50% 92%}
 @media(max-width:640px){#picks,#tpicks{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}}
 @media(max-width:480px){#picks,#tpicks{grid-template-columns:repeat(3,minmax(0,1fr))}#picks .pi,#tpicks .pi{height:80px}}
 </style></head><body>
@@ -2849,7 +2851,7 @@ const TIEU_SU={
   box.classList.remove('empty');
   box.innerHTML=(img?`<img src="${img.src}" alt="">`:'')+`<div><b>${esc(c.n)}</b>${esc(tieuSu(c.n))}${forms?`<i>Dạng: ${esc(forms)}</i>`:''}</div>`;
  }
- function addInfo(root){root.querySelectorAll('.pk,.tk').forEach(k=>{if(!k.querySelector('.bi'))k.insertAdjacentHTML('beforeend','<span class="bi" title="Xem tiểu sử">i</span>')})}
+ function addInfo(root){root.querySelectorAll('.pk,.tk').forEach(k=>{const c=CHS[+k.dataset.i];if(c&&!k.dataset.n)k.dataset.n=c.n;if(!k.querySelector('.bi'))k.insertAdjacentHTML('beforeend','<span class="bi" title="Xem tiểu sử">i</span>')})}
  ['#picks','#tpicks'].forEach(sel=>{const el=document.querySelector(sel);if(!el)return;
   addInfo(el);new MutationObserver(()=>addInfo(el)).observe(el,{childList:true});
   el.addEventListener('mouseover',e=>{const k=e.target.closest('.pk,.tk');if(k)show(k)});
