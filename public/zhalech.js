@@ -91,6 +91,9 @@ function zhCtx(a,t){
 }
 // One FX track; anchor coordinates remain exact while scale is adjusted to fit.
 // Flight effects do not need stage fitting; their path is explicit.
+// ZHX enlarges every effect (after fitting) while the anchor stays on the
+// target's centre; the stage clips whatever reaches past its border.
+const ZHX=2;
 const zhF=(n,ms,s0,s1=s0,at=null)=>({n,ms,s0,s1,at});
 async function zhFX(C,frames,o={}){
  const images=frames.map(f=>{const m=ZHF[f.n];if(!m)throw Error('Missing FX '+f.n);const im=new Image();im.src=m.src;im.dataset.zhfx=f.n;im.draggable=false;
@@ -113,6 +116,7 @@ async function zhFX(C,frames,o={}){
      k=Math.min(k,Math.max(.001,(xy.x-3)/Math.max(1,rawx)),Math.max(.001,(C.sw-xy.x-3)/Math.max(1,m.w-rawx)),
                     Math.max(.001,(xy.y-3)/Math.max(1,rawy)),Math.max(.001,(C.sh-xy.y-3)/Math.max(1,m.h-rawy)));
     }
+    k*=o.boost??ZHX;
     if(n!==index){index=n;host.replaceChildren(images[n]);if(f.at)f.at()}
     if(o.tick)o.tick(p,n,q);
     const el=images[n];el.style.width=m.w*k+'px';el.style.height=m.h*k+'px';el.style.left=-rawx*k+'px';el.style.top=-rawy*k+'px';
@@ -154,7 +158,7 @@ async function zhHit2(C,r){
  let slash=null;
  const spin=zhFX(C,[f('fan',1120,.50,.50)],{
   tick:p=>{if(p>=.36&&!slash)slash=zhSlash(C,r,true)},
-  fit:false,fadeIn:0,fadeOut:0,rotate:p=>C.d*p*1080,
+  fit:false,boost:1,fadeIn:0,fadeOut:0,rotate:p=>C.d*p*1080,
   path:p=>{
    const t=C.center(),w=C.H*.31,
      edge=C.d>0?Math.min(C.sw-w,t.x+C.H*.65):Math.max(w,t.x-C.H*.65),
