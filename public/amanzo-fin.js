@@ -11,7 +11,17 @@ const AMFIN=[
 async function amFin(a,t,r){
   const C=amCtx(a,t),{me,d,HT,SW,gT,pt}=C,dam=amDamage(C,t,r,[.12,.65],{clean:true,number:false});
   const f=amFrame,targetIn=C.T.querySelector('.in'),oldOpacity=targetIn.style.opacity;
-  let swallowAnim=null;
+  let swallowAnim=null,boom=Promise.resolve();
+  // tâm miệng cây trên ảnh plantSwallowNew (so với gốc rễ gx,gy), đơn vị px ảnh gốc
+  const MOUTH={dx:490,dy:-238};
+  function mouthBoom(o){
+    const mx=bx+d*MOUTH.dx*u,my=gT+MOUTH.dy*u,W=Math.min(SW*.62,C.SH*.95,HT*2.9);
+    C.sfx('boom');C.flash(mx,my,420,.75);try{shakeStage()}catch(e){}
+    me.glow(.9,200);
+    return amFlow(C,[f('comboBurstStart',200,.25,.7),f('cb3',330,.7,1.05,()=>{dam.hit(true);C.sfx('boom');C.flash(mx,my,300,.55)}),
+      f('comboBurstEnd',420,1.05,1.2)],{width:W,x:mx,y:my,fit:true,z:13,blend:50,fadeIn:70,fadeOut:260})
+      .catch(e=>{if(e!==EVAB)console.error(e)});
+  }
   function reveal(){
     if(swallowAnim){swallowAnim.cancel();swallowAnim=null}
     targetIn.style.opacity=oldOpacity||'';
@@ -50,16 +60,19 @@ async function amFin(a,t,r){
         // No teleport or pull toward the mouth; roots held it in place.
         swallowAnim=targetIn.animate([{opacity:1},{opacity:0}],{duration:125,fill:'forwards'});
       }),
-      f('plantSwallowNew',475,1,1),
+      // Nuốt xong: địch đã biến mất trong miệng cây -> nổ lớn NGAY TRONG MIỆNG, cây giữ nguyên
+      // cho tới khi vụ nổ tàn rồi mới tan biến.
+      f('plantSwallowNew',260,1,1,o=>{boom=mouthBoom(o)}),
+      f('plantSwallowNew',820,1,1.02),
       f('plantDissolveNew',360,1,1)
     ];
     if(AMF.plantDissolveMidNew)frames.push(f('plantDissolveMidNew',350,1,1));
-    frames.push(f('plantEndNew',420,1,.82,()=>dam.hit()));
+    frames.push(f('plantEndNew',420,1,.82));
     const plant=amFlow(C,frames,{unit:plantUnit,pos:base,rooted:true,flip:d,z:12,blend:65,fadeIn:110,fadeOut:350});
     await amPoses(C,AMFIN.slice(8,18).map(n=>[n,135]));
     await amPoses(C,AMFIN.slice(18,27).map(n=>[n,150]));
     await amPoses(C,AMFIN.slice(27).map(n=>[n,178]));
-    await Promise.all([roots,plant]);dam.finish();reveal();await amFinish(C);
+    await Promise.all([roots,plant,boom]);dam.finish();reveal();await amFinish(C);
   }catch(e){if(e!==EVAB){console.error('Amanzo Thực Nhân Hoa',e);dam.finish()}}
   finally{reveal();amClean(C)}
 }
