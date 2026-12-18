@@ -7643,14 +7643,18 @@ async function arFin(a,t,r){
   const dest={x:pt.x,y:pt.y};
   const pull=(x,y,ms,e)=>{dest.x=x;dest.y=y;rig.tween('x',x-pt.x,ms,e);return rig.tween('y',pt.y-y,ms,e)};
   async function picture(i){
-    const n=AFIN_FX[i-1],f=ARF[n],stageWide=i>=16,large=i>=22;
-    const w=stageWide?Math.min(SW*.88,IH*(large?4.3:3.2)):Math.min(SW*.62,IH*(i<7?1.10:2.35));
-    let k=Math.min(w/f.w,SH*(stageWide?.83:.63)/f.h);
+    // swords (15–21) and the final explosion (22–28) are drawn much larger;
+    // they may spill a little past the stage edge (the stage clips it) so the
+    // burst stays big and still centred on the enemy.
+    const n=AFIN_FX[i-1],f=ARF[n],swords=i>=15&&i<22,large=i>=22,big=swords||large;
+    const w=large?Math.min(SW*1.2,IH*5.6):swords?Math.min(SW*1.05,IH*4.3):Math.min(SW*.62,IH*(i<7?1.10:2.35));
+    let k=Math.min(w/f.w,SH*(large?1.12:swords?.98:.63)/f.h);
+    const ox=big?SW*.12:0,oy=big?SH*.16:0;   // how far a big picture may spill off-stage
     const [fx,fy]=CORE[i]||[f.cx/f.w,f.cy/f.h],ux=fx*f.w,uy=fy*f.h;
     let tx,ty;
     if(i<7){tx=clamp(X+d*IH*.28,ux*k+6,SW-(f.w-ux)*k-6);ty=clamp(footY-IH*.60,uy*k+6,SH-(f.h-uy)*k-6)}
     else{tx=dest.x;ty=dest.y;
-      k=Math.min(k,(tx-6)/Math.max(1,ux),(SW-tx-6)/Math.max(1,f.w-ux),(ty-6)/Math.max(1,uy),(SH-ty-6)/Math.max(1,f.h-uy))}
+      k=Math.min(k,(tx+ox-6)/Math.max(1,ux),(SW-tx+ox-6)/Math.max(1,f.w-ux),(ty+oy-6)/Math.max(1,uy),(SH-ty+oy-6)/Math.max(1,f.h-uy))}
     const img=C.img(n,tx+(f.cx-ux)*k,ty+(f.cy-uy)*k,k,{z:i<7?10:i<16?11:12,css:'opacity:0;'});
     try{await img.decode()}catch(e){img.remove();throw e}
     if(!C.live()){img.remove();throw EVAB}
@@ -8274,7 +8278,4 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-<script>(()=>{const q=new URLSearchParams(location.hash.slice(1)),want=(q.get('snap')||'').split(',').filter(Boolean),seen={};
-if(!want.length)return;addEventListener('load',()=>{const el=document.getElementById('fx');
-new MutationObserver(()=>{for(const i of el.querySelectorAll('[data-amfx]')){const n=i.dataset.amfx;if(want.includes(n)&&!seen[n]){seen[n]=1;
-setTimeout(()=>{HSV.until=performance.now()+(+q.get('hold')||6000);document.title='SNAP '+n},+q.get('dl')||120)}}}).observe(el,{childList:true,subtree:true})})})();</script></body></html>
+</body></html>
