@@ -188,35 +188,100 @@ const zhNums=(prefix,lo,hi,ms,sizes,on={})=>Array.from({length:hi-lo+1},(_,j)=>{
  const n=j+lo,ss=Array.isArray(sizes)?sizes[j]:sizes,nn=Array.isArray(sizes)?sizes[Math.min(j+1,sizes.length-1)]:sizes;
  return zhF(prefix+String(n).padStart(2,'0'),Array.isArray(ms)?ms[j]:ms,ss,nn,on[n]||null);
 });
+// ===== MA VŨ BÁCH NHẬN — 48 khung thân (k01-k48) + 36 khung hiệu ứng (x05-x45) =====
+// Thân và hiệu ứng đổi khung CÙNG nhịp (mỗi bước = một khung trong mô tả chiêu).
+// Hiệu ứng neo vào tâm thân đối thủ (đọc lại mỗi frame, nên bám theo khi đối thủ
+// bị hất tung / kéo xuống); x38-39 bay theo đường sao chổi; x40-45 neo ở mặt đất.
+// Sát thương 6 nhịp: 8% · 12% · 15% · 15% · 20% · 30%.
+const ZHCS=[ // [khung, ms, tiến (phần khoảng cách), bay (×H), hiệu ứng, cỡ hiệu ứng (×H trên cạnh ô gốc), nhịp]
+ [1,150,0,0],[2,120,0,0],[3,115,.08,0],[4,105,.18,0],
+ [5,85,.62,0,5,2],[6,80,1,0,6,2],[7,150,1,0,7,2,0],[8,110,1,0,8,2],[9,120,1,0,9,2],[10,140,1,0,10,2],
+ [11,150,1,0],[12,95,1,0,12,2.2],[13,95,1,.08,13,2.2],[14,160,1,.3,14,2.2,1],[15,120,1,.45,15,2.2],[16,120,1,.52,16,2.2],[17,125,1,.55,17,2.2],
+ [18,140,1,.55],[19,170,1,.55],[20,110,.9,.55,20,2],[21,85,1.05,.58,21,2],[22,160,1.1,.58,22,2,2],[23,110,1.1,.6,23,2],[24,115,1.05,.62,24,2],[25,125,1,.62,25,2],
+ [26,130,1,.65],[27,120,1,.66,27,2.2],[28,110,1,.68,28,2.2],[29,170,1,.75,29,2.2,3],[30,120,1,.85,30,2.2],[31,125,1,.9,31,2.2],[32,190,1,.9,32,2.2],[33,140,1,.9],
+ [34,100,1,.9,34,2.2],[35,200,1,.9,35,2.3,4],[36,130,1,.9,36,2.3],[37,130,1,.92,37,2.2],
+ [38,130,.95,.95,38,1.6],[39,110,1.05,.45,39,1.7],[40,210,1.12,0,40,0,5],[41,240,1.12,0,41,0],[42,220,1.12,0,42,0],
+ [43,170,1,0,43,1.8],[44,160,1,0,44,1.8],[45,170,1,0,45,1.8],
+ [46,170,.75,0],[47,190,.35,0],[48,220,0,0]
+];
+const ZHCSHARE=[.08,.12,.15,.15,.20,.30];
 async function zhCombo(C,r){
- const f=zhF,body=(lo,hi,ms,moves)=>zhBody(C,'c',lo,hi,ms,moves),effects=(lo,hi,ms,sizes,on)=>zhNums('cfx',lo,hi,ms,sizes,on);
+ const {T,d,H,t}=C,key=(p,n)=>p+String(n).padStart(2,'0');
+ const c0=C.center(),gap=Math.max(0,Math.abs(c0.x-C.x)-H*.62);
+ const fxImg={};
+ await Promise.all([...ZHCS.map(s=>{const i=new Image();i.src=ZHP[key('k',s[0])].src;return i.decode().catch(()=>{})}),
+  ...ZHCS.filter(s=>s[4]).map(s=>{const n=key('x',s[4]),i=new Image();i.src=ZHF[n].src;i.draggable=false;i.dataset.zhfx=n;
+   i.style.cssText='position:absolute;max-width:none;pointer-events:none';fxImg[n]=i;return i.decode().catch(()=>{})})]);
+ if(!C.live())return;
  await C.begin('MA VŨ BÁCH NHẬN!');C.dim(.42);C.sfx('charge');
- await body(1,4,[135,135,175,125]);
- const from=()=>({x:C.px+C.d*C.H*.32,y:C.y-C.H*.63});
- C.sfx('whoosh');
- await Promise.all([body(5,7,[105,100,125],{5:.02,6:.05,7:.06}),zhTravel(C,effects(1,3,[95,100,135],[.28,.47,.72]),from())]);
- const cutA=zhFX(C,effects(7,9,[85,105,125],[.72,1,.98],{8:()=>C.impact(r)}),{fit:true,flip:C.d,fadeIn:20,fadeOut:80});
- await body(8,10,[100,105,110],{8:.04,9:.06,10:.04});await cutA;
- C.sfx('whoosh');
- await Promise.all([body(11,13,[110,105,125],{11:.07,12:.04}),zhTravel(C,effects(4,6,[95,110,135],[.53,.68,.9]),from())]);
- // Continuous circular slicing: orbit -> gale -> mature tempest -> compression.
- const storm=zhFX(C,[
-  ...effects(10,15,[115,120,135,145,155,170],[.72,.9,1.01,1.07,1.16,1.22],{12:()=>C.impact(r),15:()=>C.impact(r)}),
-  f('vortex1',190,1.12,1.24),f('vortex2',210,1.24,1.44,()=>C.impact(r)),
-  f('vortex3',225,1.44,1.54),f('abyss',255,1.54,1.65,()=>C.impact(r))
- ],{fit:true,rotate:p=>C.d*p*90,fadeIn:35,fadeOut:30});
- await body(14,24,[130,135,145,150,140,145,150,175,190,215,250],{15:.06,16:.02,18:.035});await storm;
- const compress=zhFX(C,[...effects(16,18,[140,165,175],[1.13,.96,.72]),f('collapse',180,1.18,.70),f('burstStart',120,.65,.60)],{fit:true,fadeIn:15,fadeOut:15});
- await body(25,27,[180,205,220],{26:.065,27:.045});await compress;
- // All of the peak and fallout assets have their authored epicentre at
- // the target's torso, even when the target is not in its starting position.
- const burst=zhFX(C,[
-  ...effects(19,20,[110,155],[.67,1.1]),f('burst',165,1.16,1.32),
-  f('finBurst',260,1.30,1.59,()=>C.impact(r,true,true)),
-  ...effects(21,21,180,1.55),f('burstEnd',190,1.55,1.61),
-  ...effects(22,23,[180,230],[1.54,1.60])
- ],{fit:true,fadeIn:20,fadeOut:200});
- await body(28,32,[190,200,225,260,280],{28:.02});await burst;C.dim(0,260);
+ // --- sát thương từng nhịp ---
+ const max=room.cfg.hp,pre=Math.min(max,parseInt(($('#t'+t)?.textContent)||'',10)||r.hp[t]+r.dmg),part=[];let left=r.dmg;
+ for(const v of ZHCSHARE.slice(0,-1)){const x=Math.min(left,Math.round(r.dmg*v));part.push(x);left-=x}part.push(left);
+ let lost=0;
+ const hit=i=>{
+  if(!C.live())return;const fin=i===part.length-1,q=C.center();lost+=part[i];
+  C.sfx(i>=3?'boom':'hit');if(i>=4)flash();if(i>=3)shakeStage();
+  pop('-'+part[i],q.x,q.y-20,30+i*3,'#e9c5ff');
+  if(fin){C.hitDone=true;setHp(t,r.hp[t],max);if(r.fatal)showKO()}else setHp(t,Math.max(r.hp[t],pre-lost),max);
+  hitStop(fin?90:45,T);
+ };
+ // --- đối thủ: giật lùi, hất tung, giữ trên không, kéo xuống, ngã ---
+ const tState={x:0,y:0,rot:0},oldOrigin=T.style.transformOrigin;
+ const tMove=(x,y,rot,ms,easing='ease-out')=>{
+  const from={...tState};Object.assign(tState,{x,y,rot});
+  T.animate([{translate:`${d*from.x*H}px ${-from.y*H}px`,rotate:`${d*from.rot}deg`},{translate:`${d*x*H}px ${-y*H}px`,rotate:`${d*rot}deg`}],{duration:ms,easing,fill:'forwards'});
+ };
+ const onHit=[
+  ()=>{tMove(.14,0,-6,110);setTimeout(()=>C.live()&&tMove(.06,0,0,260,'ease-in-out'),120)},
+  ()=>tMove(.1,.5,-10,300),
+  ()=>{tMove(.15,.56,-14,110);setTimeout(()=>C.live()&&tMove(.1,.6,-8,300,'ease-in-out'),120)},
+  ()=>tMove(.12,.9,-12,320),
+  ()=>tMove(.12,.92,-4,140),
+  ()=>{T.style.transformOrigin='50% 100%';tMove(.22,0,72,240,'cubic-bezier(.5,0,.9,.6)')}
+ ];
+ // --- lớp hiệu ứng: một ảnh, cập nhật vị trí mỗi frame ---
+ const host=C.add(document.createElement('div'),12);host.dataset.zhTrack='1';
+ let cur=null;
+ const ground=()=>({x:C.center().x,y:C.y});
+ const place=()=>{
+  if(!cur||!host.isConnected)return;
+  const m=ZHF[cur.n],el=fxImg[cur.n],p=cur.at(),k=cur.k(m),rawx=d<0?m.w-m.cx:m.cx;
+  el.style.width=m.w*k+'px';el.style.height=m.h*k+'px';el.style.left=-rawx*k+'px';el.style.top=-m.cy*k+'px';
+  el.style.scale=d+' 1';el.style.transformOrigin=rawx*k+'px '+m.cy*k+'px';host.style.translate=p.x+'px '+p.y+'px';
+ };
+ const loop=()=>{if(!C.live()||!host.isConnected)return;place();requestAnimationFrame(loop)};requestAnimationFrame(loop);
+ const blastK=()=>Math.max(C.sw*.5/1550,H*1.5/960);
+ const setFx=(n,size,ms)=>{
+  if(!n){if(cur){const last=host.firstChild;cur=null;last?.animate([{opacity:1},{opacity:0}],{duration:110,fill:'forwards'}).finished.then(()=>{if(!cur)host.replaceChildren()}).catch(()=>{})}return}
+  const name=key('x',n),t0=performance.now();let at=()=>C.center(),k=m=>H*size/m.u;
+  if(n===38||n===39){const span=ZHCS.find(s=>s[0]===38)[1]+ZHCS.find(s=>s[0]===39)[1],s0=n===38?t0:t0-ZHCS.find(s=>s[0]===38)[1];
+   at=()=>{const q=zhClamp((performance.now()-s0)/span,0,1),e=q*q,c=C.center();return{x:c.x-d*H*(.75-.7*e),y:c.y-H*(.8-.75*e)}}}
+  if(n>=40&&n<=42){at=ground;k=blastK}
+  if(n>=43)at=ground;
+  const el=fxImg[name];el.style.opacity='';el.getAnimations().forEach(a=>a.cancel());
+  cur={n:name,at,k};place();host.replaceChildren(el);
+ };
+ // --- chạy 48 khung ---
+ try{
+  for(const [n,ms,g,lift,fx,size,h] of ZHCS){
+   if(n===5||n===21||n===34||n===38)C.sfx('whoosh');
+   if(n===18||n===26)C.sfx('charge');
+   if(n===38)C.dim(.62,260);
+   const from=C.body.style.translate;await C.show(key('k',n));
+   C.px=C.x+d*gap*g;
+   const to=`${C.px}px ${C.y-lift*H}px`;C.body.style.translate=to;
+   if(n>=46)C.body.animate([{translate:from},{translate:to}],{duration:ms,easing:'ease-in-out'}); // lùi về chỗ cũ
+   setFx(fx||null,size,ms);
+   if(n===39)tMove(.12,0,0,150,'ease-in');
+   if(n===46)tMove(0,0,0,520,'ease-in-out');
+   if(h!==undefined){hit(h);onHit[h]()}
+   await C.P(ms);
+  }
+  setFx(null);C.dim(0,260);await C.P(120);
+ }finally{
+  T.getAnimations().filter(a=>a.effect?.getKeyframes?.().some(f=>'translate' in f)).forEach(a=>a.cancel());
+  T.style.transformOrigin=oldOrigin;
+ }
 }
 async function zhFin(C,r){
  const f=zhF,body=(lo,hi,ms,moves)=>zhBody(C,'f',lo,hi,ms,moves),effects=(lo,hi,ms,sizes,on)=>zhNums('ffx',lo,hi,ms,sizes,on);
