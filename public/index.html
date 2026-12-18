@@ -166,19 +166,16 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
 .infod .ct{line-height:1.55;font-size:16px;max-height:60vh;overflow:auto}.infod .ct p{margin:6px 0}
 .infod .x{position:absolute;top:10px;right:12px;background:none;border:0;color:#ffcf5a;font-size:22px;cursor:pointer}
 @media(max-width:600px){.homenav{top:6px;gap:6px}.homenav button{font-size:15px;padding:4px 10px}}
-/* ===== Bảng chọn nhân vật: lưới đều, 5 nhân vật mỗi hàng ===== */
-#picks,#tpicks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:8px 0}
-#picks .pk,#tpicks .tk{display:flex;flex-direction:column;align-items:center;min-width:0;padding:22px 6px 8px;overflow:hidden}
-#picks .pi,#tpicks .pi{width:100%;height:104px;gap:0;margin-bottom:6px;align-items:flex-end;overflow:hidden;border-radius:8px;background:radial-gradient(ellipse 70% 45% at 50% 100%,#ffb34722,transparent 70%)}
-#picks .pi img,#tpicks .pi img{width:44%;height:100%;max-width:none;object-fit:contain;object-position:50% 100%}
-#picks .pi span,#tpicks .pi span{flex:none;width:8%;text-align:center;font-size:16px}
-#picks .pk b,#tpicks .tk b{display:block;width:100%;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#picks .pk small,#tpicks .tk small{width:100%;font-size:10.5px;line-height:1.25;min-height:2.5em;margin-top:2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-#picks .bi,#tpicks .bi{top:5px;right:5px}
-/* ảnh có nhiều khoảng trống quanh nhân vật: phóng to cho cân với các ô khác */
-#picks [data-n="Nyxaria"] .pi img,#tpicks [data-n="Nyxaria"] .pi img{transform:scale(1.6);transform-origin:50% 92%}
-@media(max-width:640px){#picks,#tpicks{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}}
-@media(max-width:480px){#picks,#tpicks{grid-template-columns:repeat(3,minmax(0,1fr))}#picks .pi,#tpicks .pi{height:80px}}
+/* ===== Bảng chọn nhân vật: lưới đều 5 ô mỗi hàng, ô nhỏ gọn, mỗi ô 1 ảnh cắt sát người nên cao bằng nhau ===== */
+#picks,#tpicks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:8px auto;max-width:560px}
+#picks .pk,#tpicks .tk{display:flex;flex-direction:column;align-items:center;min-width:0;padding:6px 4px 5px;overflow:hidden;border-radius:10px}
+#picks .pi,#tpicks .pi{width:100%;height:86px;gap:0;margin-bottom:3px;align-items:flex-end;justify-content:center;overflow:hidden;border-radius:7px;background:radial-gradient(ellipse 70% 45% at 50% 100%,#ffb34722,transparent 70%)}
+#picks .pi img,#tpicks .pi img{width:auto;height:100%;max-width:none;flex:none}
+#picks .pk b,#tpicks .tk b{display:block;width:100%;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#picks .pk small,#tpicks .tk small{width:100%;font-size:9.5px;line-height:1.2;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#picks .bi,#tpicks .bi{top:3px;right:3px;width:16px;height:16px;font-size:10px}
+@media(max-width:640px){#picks,#tpicks{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}}
+@media(max-width:480px){#picks,#tpicks{grid-template-columns:repeat(3,minmax(0,1fr))}#picks .pi,#tpicks .pi{height:76px}}
 </style></head><body>
 <div id="bg"></div>
 <div id="aud"><button id="mute">🔊</button><input id="vol" type="range" min="0" max="100" value="70"></div>
@@ -255,12 +252,12 @@ const ganAnhThe=k=>Object.defineProperty(k,'im',{configurable:true,get:()=>anhKh
 const HG={"f": ["/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa", "/sprites/chung/trong.webp?v=cda661fa"], "idle": "/sprites/chung/trong.webp?v=cda661fa", "idle2": "/sprites/chung/trong.webp?v=cda661fa", "m": 1.4377682403433476, "ax": 198.0, "gy": 249, "w1": 207, "w2": 404, "cmd": "/sprites/hung/hg_cmd.webp?v=b832d705", "raise_": "/sprites/hung/hg_raise_.webp?v=eae5d339", "press": "/sprites/hung/hg_press.webp?v=83ac71a8", "end": "/sprites/hung/hg_end.webp?v=7edf9c97", "drone": "/sprites/hung/hg_drone.webp?v=226c6635", "jet": "/sprites/hung/hg_jet.webp?v=c6522a25", "bomb": "/sprites/hung/hg_bomb.webp?v=db4c61c1", "boom": "/sprites/hung/hg_boom.webp?v=1a256548", "mush": "/sprites/hung/hg_mush.webp?v=e2eca6e4"};
 // ===== Hùng: đánh thường (GIF), liên kích UAV + máy bay, kết liễu bom nguyên tử =====
 async function hgPlay(a,t,r,c,fin){
-  if(lvs[a]>1)return eren(a,t,r,c,fin); // dạng tiến hoá Eren-Hust
+  if(c.hg>1)return eren(a,t,r,c,fin); // dạng tiến hoá Eren-Hust (không còn dùng)
   await Promise.race([HGready,W(4000)]);
   const g=gen,A=$('#c'+a),T=$('#c'+t),d=a?-1:1,fx=$('#fx'),SW=$('#stage').clientWidth,SH=$('#stage').clientHeight;
-  const k=+getComputedStyle(document.documentElement).getPropertyValue('--k')*(lvs[a]>1?1.1:1);
+  const k=+getComputedStyle(document.documentElement).getPropertyValue('--k')*(c.hg>1?1.1:1);
   const ax=A.offsetLeft+A.offsetWidth/2,tx=T.offsetLeft+T.offsetWidth/2,gy=gnd(A),made=[];
-  const mk=(src,w,z)=>{const i=document.createElement('img');i.src=src;i.style.cssText=`position:absolute;left:0;top:0;width:${w}px;max-width:none;z-index:${z||5};transform-origin:50% 100%;pointer-events:none;filter:${lvs[a]>1?'drop-shadow(0 0 8px #ffd23f)':'none'}`;i.style.opacity=0;i._w=w;i._r=DIMR[src];fx.appendChild(i);made.push(i);return i};
+  const mk=(src,w,z)=>{const i=document.createElement('img');i.src=src;i.style.cssText=`position:absolute;left:0;top:0;width:${w}px;max-width:none;z-index:${z||5};transform-origin:50% 100%;pointer-events:none;filter:${c.hg>1?'drop-shadow(0 0 8px #ffd23f)':'none'}`;i.style.opacity=0;i._w=w;i._r=DIMR[src];fx.appendChild(i);made.push(i);return i};
   // đặt ảnh theo điểm chân (x,y)
   const at=(i,x,y,o={})=>{const w=i._w||i.offsetWidth,h=w*(i._r||i.naturalHeight/i.naturalWidth||1);i.style.opacity=o.op??1;i.style.transform=`translate3d(${x-w/2}px,${y-h}px,0) rotate(${o.rot||0}deg) scale(${(o.flip?-1:1)*(o.s||1)},${o.s||1})`};
   const tw=(ms,fn)=>new Promise(res=>{const t0=performance.now(),D=ms*SL;const step=n=>{if(g!==gen)return res();const p=Math.max(0,Math.min(1,(n-t0)/D));fn(p);p<1?requestAnimationFrame(step):res()};requestAnimationFrame(step)});
@@ -557,7 +554,7 @@ async function sprUlt(a,t,r,c,d){
 async function evolve(i,lv){
   const A=$('#c'+i),c=CHS[chs[i]],to=c.F[lv-1],R=RL();
   document.body.classList.add('ult');A.classList.add('charge');SFX.evo();
-  const HGE=!!to.titan;bigText(to.ice?'❄ XẠ THỦ NGUYÊN TỐ! ❄':HGE?'⚡ THỨC TỈNH THỦY TỔ! ⚡':to.lf?'☀ GEAR 5! ☀':to.dz?'⏳ THẦN THỜI GIAN! ⏳':'✨ TIẾN HOÁ! ✨','#ffe36b',1700);if(HGE)SFX.thunder();
+  const HGE=!!to.titan;bigText(to.ice?'❄ XẠ THỦ NGUYÊN TỐ! ❄':HGE?'⚡ THỨC TỈNH THỦY TỔ! ⚡':to.lf?'☀ GEAR 5! ☀':to.dz===2?'⏳ THẦN THỜI GIAN! ⏳':'✨ TIẾN HOÁ! ✨','#ffe36b',1700);if(HGE)SFX.thunder();
   const p0=pos(A),im=A.querySelector('img');
   const sil='brightness(1.7) saturate(1.2)';
   ring(p0.x,p0.y,to.c1);
@@ -616,14 +613,20 @@ async function finisher(a,t,r){
   setHp(a,r.hp[a],room.cfg.hp);if(!(r.atk===a&&F(a).zh))setHp(t,r.hp[t],room.cfg.hp);
   SFX.finisher();
   if(r.atk===a){SL=1.7;const c=F(a),d=a?-1:1; // đòn cuối quay chậm
-    if(c.vl)await vlPlay(a,t,r,'fin');else if(c.nx)await nxPlay(a,t,r,'fin');else if(c.yt)await ytPlay(a,t,r,'fin');else if(c.tt)await ttPlay(a,t,r,'fin');else if(c.md)await mdPlay(a,t,r,'fin');else if(c.lux)await luxPlay(a,t,r,'fin');else if(c.sx&&SXM[c.sx].fin)await sxPlay(a,t,r,'fin');else if(c.dz)await dzPlay(a,t,r,'fin');else if(c.lf)await lfPlay(a,t,r,'fin');else if(c.rc)await rcPlay(a,t,r,'fin');else if(c.ar)await arPlay(a,t,r,'fin');else if(c.am)await amPlay(a,t,r,'fin');else if(c.zh)await zhPlay(a,t,r,'fin');else if(chs[a]===0)await naruFin(a,t,r);else if(c.hg)await hgPlay(a,t,r,c,1);else if(c.ev)await evFin(a,t,r,c,d);else if(c.sp==='s')await sasAma(a,t,r);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)}
+    if(chieuXoa(a,'fin'))await chieuTrong(a,t,r);else if(c.vl)await vlPlay(a,t,r,'fin');else if(c.nx)await nxPlay(a,t,r,'fin');else if(c.yt)await ytPlay(a,t,r,'fin');else if(c.tt)await ttPlay(a,t,r,'fin');else if(c.md)await mdPlay(a,t,r,'fin');else if(c.lux)await luxPlay(a,t,r,'fin');else if(c.sx&&SXM[c.sx].fin)await sxPlay(a,t,r,'fin');else if(c.dz)await dzPlay(a,t,r,'fin');else if(c.lf)await lfPlay(a,t,r,'fin');else if(c.rc)await rcPlay(a,t,r,'fin');else if(c.ar)await arPlay(a,t,r,'fin');else if(c.am)await amPlay(a,t,r,'fin');else if(c.zh)await zhPlay(a,t,r,'fin');else if(chs[a]===0)await naruFin(a,t,r);else if(c.hg)await hgPlay(a,t,r,c,1);else if(c.ev)await evFin(a,t,r,c,d);else if(c.sp==='s')await sasAma(a,t,r);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)}
     SL=1;await W(900)}
   else showKO();
   if(g!==gen)return;
   koAside();await W(500);if(g!==gen)return;
   await collapse(t);await W(900)}
+// Naruto và Sasuke: chiêu đã tạm xoá, chờ thiết kế lại -> chỉ trúng đòn và trừ máu, không diễn chiêu.
+// (Giữ lại đòn kết liễu của Sasuke.) Muốn bật lại chiêu cũ: xoá tên khỏi CHIEU_TAM_XOA.
+const CHIEU_TAM_XOA={Naruto:{hit:1,combo:1,fin:1},Sasuke:{hit:1,combo:1}};
+const chieuXoa=(a,kind)=>{const x=CHIEU_TAM_XOA[(CHS[chs[a]]||{}).n];return !!(x&&x[kind])};
+async function chieuTrong(a,t,r){impact(t,r,F(a).c2||'#ffe36b','-'+r.dmg,1);await W(r.fatal?900:500)}
 async function hit(a,t,r){
   SL=1;const c=F(a),d=a?-1:1;
+  if(chieuXoa(a,r.ult?'combo':'hit')){await chieuTrong(a,t,r);await W(1100);return}
   if(c.yt)await ytPlay(a,t,r,r.ult?'combo':'hit');else if(c.nx)await nxPlay(a,t,r,r.ult?'combo':'hit');else if(c.vl)await vlPlay(a,t,r,r.ult?'combo':'hit');else if(c.tt)await ttPlay(a,t,r,r.ult?'combo':'hit');else if(c.md)await mdPlay(a,t,r,r.ult?'combo':'hit');else if(c.lux)await luxPlay(a,t,r,r.ult?'combo':'hit');else if(c.sx&&SXM[c.sx][r.ult?'combo':'hit'])await sxPlay(a,t,r,r.ult?'combo':'hit');else if(c.dz)await dzPlay(a,t,r,r.ult?'combo':'hit');else if(c.lf)await lfPlay(a,t,r,r.ult?'combo':'hit');else if(c.rc)await rcPlay(a,t,r,r.ult?'combo':'hit');else if(c.ar)await arPlay(a,t,r,r.ult?'combo':'hit');else if(c.am)await amPlay(a,t,r,r.ult?'combo':'hit');else if(c.zh)await zhPlay(a,t,r,r.ult?'combo':'hit');else if(c.hg)await hgPlay(a,t,r,c,0);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)} // mỗi câu hỏi một kiểu đánh khác nhau
   await W(1100)}
 // ===== DẠNG TIẾN HOÁ: LIÊN KÍCH + KẾT LIỄU (Naruto Cửu Vĩ / Sasuke Susanoo) =====
@@ -1067,7 +1070,7 @@ const DUMMY='data:image/svg+xml;utf8,'+encodeURIComponent(`<svg xmlns="http://ww
 const TR={on:0,ch:0,busy:0,tok:0};
 const trLive=t=>t===TR.tok&&TR.on;
 const trR=o=>({c:0,w:'',sp:[1,0],mn:[1,0],ok:[1,0],tl:[0,0],atk:0,win:-1,ult:false,fatal:false,dmg:10,hp:[100,90],evo:[0,0],lv:[lvs[0],1],sk:[0,0],cs:[0,0],...o});
-const trCard=(c,i)=>`<div class="tk" data-i="${i}"><div class="pi"><img class="p1" loading="lazy" src="${NHO[c.F[0].img]||SPR[c.F[0].img]}" alt="" draggable="false" style="--w:${c.F[0].w}"><span>›</span><img class="p2" loading="lazy" src="${NHO[c.F[1].img]||SPR[c.F[1].img]}" alt="" draggable="false" style="--w:${c.F[1].w}"></div><b>${c.n}</b><small>${c.F[0].t} → ${c.F[1].t}</small></div>`;
+const trCard=(c,i)=>chonCard(c,i,'tk');const trCardCu=(c,i)=>`<div class="tk" data-i="${i}"><div class="pi"><img class="p1" loading="lazy" src="${NHO[c.F[0].img]||SPR[c.F[0].img]}" alt="" draggable="false" style="--w:${c.F[0].w}"><span>›</span><img class="p2" loading="lazy" src="${NHO[c.F[1].img]||SPR[c.F[1].img]}" alt="" draggable="false" style="--w:${c.F[1].w}"></div><b>${c.n}</b><small>${c.F[0].t} → ${c.F[1].t}</small></div>`;
 function trClean(){reset();$('#fx').innerHTML='';SL=1}
 function trBack(){const c=$('#c1');c.classList.remove('down');c.style.transformOrigin='';
   c.animate([{opacity:0,transform:'translateY(-40px) scale(.9)'},{opacity:1,transform:'none'}],{duration:450,easing:'ease-out'});setHp(1,100,100)}
@@ -1666,7 +1669,8 @@ const DF={};
   SPR.duy1=ub(DZD.i.idle1[0]);SPR.duy2=ub(DZD.i.idle2[0]);
   CHS.push({n:'Bác Sĩ Duy',F:[
     {img:'duy1',dz:1,w:Math.round(340*DZD.i.idle1[1]/DZD.i.idle1[2]),t:'Bác Sĩ Duy',u:'orb',c1:'#b6ff8a',c2:'#2fd05a',sk:['Đâm Kim Tiêm!','Chém Dao Mổ!'],ult:'ĐỘC DƯỢC LIÊN HOÀN!'},
-    {img:'duy2',dz:2,w:Math.round(360*DZD.i.idle2[1]/DZD.i.idle2[2]),t:'Duy – Thần Thời Gian',u:'orb',c1:'#aef3ff',c2:'#2fb4ff',sk:['Khe Nứt Thời Gian!','Dịch Chuyển Sau Lưng!','Bão Chém Vô Hình!','Vỡ Vụn Thời Gian!'],ult:'CHU TRÌNH VÔ TẬN!'}]});
+    // Không còn dạng tiến hoá (Thần Thời Gian đã bỏ): dạng 2 giữ nguyên hình và chiêu của dạng 1
+    ]});{const c=CHS[CHS.length-1];c.F[1]={...c.F[0]}}
   CARDBB.duy1=[0,1];CARDBB.duy2=[0,1];
   CARDS.push({src:DZD.card,c1:'#7fe8ff',c2:'#ffcf5a',zap:'#c9f7ff',title:'Xóa Bỏ Dòng Thời Gian!',r:.75});ganAnhThe(CARDS[CARDS.length-1]);
 })();
@@ -2166,7 +2170,7 @@ async function dzFin2(a,t,r){
   })}finally{if(clock)clock.remove();document.querySelectorAll('.dz-clock').forEach(e=>e.remove());document.body.classList.remove('ult')}}
 
 // ---------- điều phối ----------
-function dzPlay(a,t,r,kind){const c=F(a),two=lvs[a]>1,fn={hit:two?dzHit2:dzHit1,combo:two?dzCombo2:dzCombo1,fin:two?dzFin2:dzFin1}[kind];return fn(a,t,r,c)}
+function dzPlay(a,t,r,kind){const c=F(a),two=c.dz===2,fn={hit:two?dzHit2:dzHit1,combo:two?dzCombo2:dzCombo1,fin:two?dzFin2:dzFin1}[kind];return fn(a,t,r,c)}
 
 </script>
 
@@ -2727,7 +2731,8 @@ const fitH=f=>{if(TALL[f.img])f.w=Math.round(TALL[f.img]*ASPECT[f.img]);return f
 CHS[0].F[0].sx='nar1';CHS[0].F[1].sx='nar2';CHS[1].F[1].sx='sas2';
 CHS[2]={n:'Hùng HUST',F:[
  {img:'hung1',hg:1,sx:'hust',w:240,t:'Hùng HUST',c1:'#ffe9a8',c2:'#ff3b2a',sk:['Lôi Quyền HUST!','Phi Cước Kỹ Sư!'],ult:'KHÔNG KÍCH!'},
- {img:'gunner',sx:'gun',ice:1,w:300,t:'Xạ Thủ Nguyên Tố',c1:'#dff6ff',c2:'#39b8ff',sk:['Băng Đạn Liên Xạ!'],ult:'BĂNG BÃO LIÊN THANH!'}]};
+ // Không còn dạng tiến hoá (Xạ Thủ Nguyên Tố đã bỏ): dạng 2 giữ nguyên hình và chiêu của dạng 1
+ ]};CHS[2].F[1]={...CHS[2].F[0]};
 CHS[5]={n:'Eren',F:[
  {img:'eren1',sx:'eren1',titan:1,w:205,t:'Eren',c1:'#f2f6ff',c2:'#9fb8e8',sk:['Song Kiếm Trảm!'],ult:'TỰ DO CHI DỰC!'},
  {img:'eren2',sx:'eren2',titan:1,w:188,t:'Eren Thủy Tổ',c1:'#fff3b0',c2:'#ffb300',sk:['Thiết Quyền Titan!'],ult:'TITAN TIẾN CÔNG!'}]};
@@ -2823,6 +2828,16 @@ NHAN_VAT_MOI.forEach(n=>{
 <script src="/nxdata.js"></script>
 <script src="/nyxaria.js"></script><script src="/nyxaria-kit.js"></script><script src="/nyxaria-combo.js"></script><script src="/nyxaria-fin.js"></script><script src="/vldata.js"></script><script src="/voltra.js"></script><script src="/voltra-fin.js"></script><script src="/rcdata.js"></script><script src="/richter.js"></script><script src="/richter-fin.js"></script><script src="/ardata.js"></script><script src="/ariael.js"></script><script src="/ariael-fin.js"></script><script src="/amdata.js"></script><script src="/amanzo.js"></script><script src="/amanzo-fin.js"></script><script src="/zhdata.js"></script><script src="/zhalech.js"></script>
 <script>
+// ===== BẢNG CHỌN NHÂN VẬT (phòng chờ + phòng tập) =====
+// Mỗi ô 1 ảnh dạng 1, đã cắt sát người và cùng chiều cao (sprites/chon/), nên mọi nhân vật trong bảng cao bằng nhau.
+// Thêm nhân vật mới: chạy lại công cụ tạo ảnh bảng chọn hoặc để trống -> dùng ảnh nhỏ sẵn có (NHO) của nhân vật.
+const CHON={"Naruto": "/sprites/chon/c0.webp?v=9f2606f9", "Sasuke": "/sprites/chon/c1.webp?v=b539e0ce", "Hùng HUST": "/sprites/chon/c2.webp?v=74ffd7c2", "Luffy": "/sprites/chon/c3.webp?v=4f32d39b", "Bác Sĩ Duy": "/sprites/chon/c4.webp?v=fec5dee3", "Eren": "/sprites/chon/c5.webp?v=fefc862f", "Lux Slight": "/sprites/chon/c6.webp?v=666267c7", "Mặc Dạ": "/sprites/chon/c7.webp?v=e6961b8b", "Selina": "/sprites/chon/c8.webp?v=945a991a", "Yeti Hydrosmind": "/sprites/chon/c9.webp?v=a4e25d11", "Nyxaria": "/sprites/chon/c10.webp?v=c11ec511", "Voltra": "/sprites/chon/c11.webp?v=a3559824", "Richter": "/sprites/chon/c12.webp?v=1c271184", "Ariael": "/sprites/chon/c13.webp?v=3063abbe", "Amanzo": "/sprites/chon/c14.webp?v=42178ba4", "Zhalech": "/sprites/chon/c15.webp?v=f417812e"};
+function chonCard(c,i,cls){const f0=c.F[0],f1=c.F[1]||f0,tien=f1.t&&f1.t!==f0.t;
+  return `<div class="${cls}" data-i="${i}"><div class="pi"><img class="p1" loading="lazy" decoding="async" src="${CHON[c.n]||NHO[f0.img]||SPR[f0.img]}" alt="${c.n}" draggable="false"></div><b>${c.n}</b><small>${tien?'Tiến hoá: '+f1.t:'Không tiến hoá'}</small></div>`}
+(()=>{const el=$('#picks');el.innerHTML=CHS.map((c,i)=>chonCard(c,i,'pk')).join('');
+  el.querySelectorAll('.pk').forEach(e=>e.onclick=()=>S.emit('pick',{ch:+e.dataset.i}))})();
+</script>
+<script>
 /* ===== TIỂU SỬ NHÂN VẬT: sửa chữ trong ngoặc '...' bên dưới. Tên bên trái phải đúng tên nhân vật trong game. ===== */
 const TIEU_SU={
  'Zhalech':'Nữ ác ma sử dụng chiến phiến hắc ám, điều khiển lưỡi gió tím, ném quạt hồi toàn và kết liễu bằng Hắc Kính Phá Giới, phá vỡ không gian thành những mảnh gương hắc ám.',
@@ -2847,7 +2862,7 @@ const TIEU_SU={
  function show(card){
   const box=card.closest('.card')?.querySelector('.bio');if(!box)return;
   const c=CHS[+card.dataset.i];if(!c)return;
-  const img=card.querySelector('img'),forms=(c.F||[]).map(f=>f.t).filter(Boolean).join(' → ');
+  const img=card.querySelector('img'),forms=[...new Set((c.F||[]).map(f=>f.t).filter(Boolean))].join(' → ');
   box.classList.remove('empty');
   box.innerHTML=(img?`<img src="${img.src}" alt="">`:'')+`<div><b>${esc(c.n)}</b>${esc(tieuSu(c.n))}${forms?`<i>Dạng: ${esc(forms)}</i>`:''}</div>`;
  }
@@ -2875,10 +2890,10 @@ document.querySelectorAll('.infod').forEach(d=>{d.querySelector('.x').onclick=()
 // Một mục có thể là danh sách giọng, ví dụ ['luffy_hit2','luffy_fin2']: phát lần lượt, giọng sau đợi giọng trước nói xong. laugh = tiếng cười sau khi Luffy lên Gear 5.
 const VO_URL={"naruto_pick":"/sprites/audio/vo/naruto_pick.mp3?v=cb8e5444","naruto_evo":"/sprites/audio/vo/naruto_evo.mp3?v=e8720117","naruto_fin1":"/sprites/audio/vo/naruto_fin1.mp3?v=8ea71443","naruto_fin2":"/sprites/audio/vo/naruto_fin2.mp3?v=95789576","sasuke_pick":"/sprites/audio/vo/sasuke_pick.mp3?v=87e4fe4c","sasuke_evo":"/sprites/audio/vo/sasuke_evo.mp3?v=fded5ca3","sasuke_fin1":"/sprites/audio/vo/sasuke_fin1.mp3?v=0b37b87d","sasuke_fin2":"/sprites/audio/vo/sasuke_fin2.mp3?v=d8707998","eren_pick":"/sprites/audio/vo/eren_pick.mp3?v=845a651c","eren_evo":"/sprites/audio/vo/eren_evo.mp3?v=ba6d0aca","luffy_pick":"/sprites/audio/vo/luffy_pick.mp3?v=7c6601f8","luffy_evo":"/sprites/audio/vo/luffy_evo.mp3?v=8055e8af","luffy_laugh":"/sprites/audio/vo/luffy_laugh.mp3?v=1c2286e1","luffy_hit2":"/sprites/audio/vo/luffy_hit2.mp3?v=b8b6f1b9","luffy_combo1":"/sprites/audio/vo/luffy_combo1.mp3?v=de114ddc","luffy_combo2":"/sprites/audio/vo/luffy_combo2.mp3?v=dde9f43b","luffy_fin1":"/sprites/audio/vo/luffy_fin1.mp3?v=746d2afe","luffy_fin2":"/sprites/audio/vo/luffy_fin2.mp3?v=e17dd0d7","hung_pick":"/sprites/audio/vo/hung_pick.mp3?v=b2b95f10","hung_combo1":"/sprites/audio/vo/hung_combo1.mp3?v=ffd4dc82","hung_combo2":"/sprites/audio/vo/hung_combo2.mp3?v=91261156","hung_fin1":"/sprites/audio/vo/hung_fin1.mp3?v=02dd5342","hung_fin2":"/sprites/audio/vo/hung_fin2.mp3?v=44d27378","selina_tf":"/sprites/audio/vo/selina_tf.mp3?v=b482be83"};
 const VO_MAP={
- Naruto:{pick:'naruto_pick',evo:'naruto_evo',fin1:'naruto_fin1',fin2:'naruto_fin2'},
+ Naruto:{pick:'naruto_pick',evo:'naruto_evo'}, // kết liễu Naruto đã tạm xoá nên bỏ giọng kết liễu
  Sasuke:{pick:'sasuke_pick',evo:'sasuke_evo',fin1:'sasuke_fin1',fin2:'sasuke_fin2'},
  Eren:{pick:'eren_pick',evo:'eren_evo'},
- 'Hùng HUST':{pick:'hung_pick',combo1:'hung_combo1',combo2:'hung_combo2',fin1:'hung_fin1',fin2:'hung_fin2'},
+ 'Hùng HUST':{pick:'hung_pick',combo1:'hung_combo1',combo2:'hung_combo1',fin1:'hung_fin1',fin2:'hung_fin1'}, // không còn dạng tiến hoá: dạng 2 nói như dạng 1
  Luffy:{pick:'luffy_pick',evo:'luffy_evo',after_evo:'luffy_laugh',hit2:'luffy_hit2',combo1:'luffy_combo1',combo2:'luffy_combo2',fin1:'luffy_fin1',fin2:['luffy_hit2','luffy_fin2']},
  // Selina: giọng lúc hoá hình (cắt từ video hoá hình) – thienthan.js tự phát đúng lúc cánh giương trong đòn kết liễu
  Selina:{tf:'selina_tf'}};

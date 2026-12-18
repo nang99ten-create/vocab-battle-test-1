@@ -6,12 +6,20 @@ const compression=require('compression'); // nén gzip/brotli để tải nhanh 
 const MAX_CHARS=16;
 const app=express(),srv=http.createServer(app),io=new Server(srv);
 app.use(compression());
-app.use(express.static(path.join(__dirname,'public')));
+// Tối ưu tải trang: gắn ?v=<mã nội dung> vào mọi file .js trong index.html. Trình duyệt giữ các file đó 1 năm,
+// lần sau mở game không phải hỏi lại máy chủ từng file; khi sửa file thì mã đổi nên vẫn tải bản mới.
+const PUB=path.join(__dirname,'public'),crypto=require('crypto');
+const ver=f=>{try{return crypto.createHash('md5').update(fs.readFileSync(path.join(PUB,f))).digest('hex').slice(0,8)}catch(e){return null}};
+let PAGE=null;
+function page(){if(PAGE)return PAGE;const p=[path.join(PUB,'index.html'),path.join(__dirname,'index.html')].find(fs.existsSync);if(!p)return null;
+  return PAGE=fs.readFileSync(p,'utf8').replace(/src="\/([\w.-]+\.js)"/g,(m,f)=>{const v=ver(f);return v?`src="/${f}?v=${v}"`:m})}
+const sendPage=(q,r)=>{const h=page();if(!h)return r.status(404).send('Thiếu file index.html');r.set('Cache-Control','no-cache');r.type('html').send(h)};
+app.get(['/','/index.html'],sendPage);
+app.use(express.static(PUB,{setHeaders:res=>res.setHeader('Cache-Control',res.req.query.v?'public, max-age=31536000, immutable':'no-cache')}));
 app.use('/finishers',express.static(path.join(__dirname,'finishers')));
 // Ảnh: đường dẫn có ?v=... (mã theo nội dung ảnh) thì trình duyệt giữ 1 năm; không có ?v thì giữ 1 ngày
 app.use('/sprites',express.static(path.join(__dirname,'sprites'),{
   setHeaders:res=>res.setHeader('Cache-Control',res.req.query.v?'public, max-age=31536000, immutable':'public, max-age=86400')}));
-app.get('/',(q,r)=>{const p=[path.join(__dirname,'public','index.html'),path.join(__dirname,'index.html')].find(fs.existsSync);p?r.sendFile(p):r.status(404).send('Thiếu file index.html')});
 const DIR=path.join(__dirname,'data');
 fs.mkdirSync(DIR,{recursive:true});
 if(!fs.readdirSync(DIR).some(f=>/\.(txt|csv|tsv)$/i.test(f)))fs.writeFileSync(path.join(DIR,'tu-vung-mau.txt'),['chậm rãi = slowly','may mắn = fortunately','ở nước ngoài = abroad','ngay lập tức = immediately','thường xuyên = frequently','gần đây = recently','hoàn toàn = completely','cuối cùng = eventually','cẩn thận = carefully','chính xác = exactly','đặc biệt = especially','hiếm khi = rarely'].join('\n'));
