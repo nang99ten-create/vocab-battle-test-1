@@ -46,7 +46,8 @@ async function arFin(a,t,r){
     let tx,ty;
     if(i<7){tx=clamp(X+d*IH*.28,ux*k+6,SW-(f.w-ux)*k-6);ty=clamp(footY-IH*.60,uy*k+6,SH-(f.h-uy)*k-6)}
     else{tx=dest.x;ty=dest.y;
-      k=Math.min(k,(tx+ox-6)/Math.max(1,ux),(SW-tx+ox-6)/Math.max(1,f.w-ux),(ty+oy-6)/Math.max(1,uy),(SH-ty+oy-6)/Math.max(1,f.h-uy))}
+      k=Math.min(k,(tx+ox-6)/Math.max(1,ux),(SW-tx+ox-6)/Math.max(1,f.w-ux),(ty+oy-6)/Math.max(1,uy),(SH-ty+oy-6)/Math.max(1,f.h-uy));
+      if(big)k*=1.5}   // swords and explosion ×1.5 on request; the stage clips the overflow
     const img=C.img(n,tx+(f.cx-ux)*k,ty+(f.cy-uy)*k,k,{z:i<7?10:i<16?11:12,css:'opacity:0;'});
     try{await img.decode()}catch(e){img.remove();throw e}
     if(!C.live()){img.remove();throw EVAB}
