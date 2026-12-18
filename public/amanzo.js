@@ -291,7 +291,7 @@ async function amHit1(a,t,r){
 // The tree stays while its drawn vine lashes the opponent. No ground slab.
 async function amHit2(a,t,r){
   const C=amCtx(a,t),{me,d,IH,HT,pt,gT,P}=C,dam=amDamage(C,t,r,[],{clean:true});
-  const bx=pt.x-d*HT*.57,base=()=>({x:bx,y:gT});let whip=Promise.resolve();
+  const bx=Math.max(HT*.5,Math.min(C.SW-HT*.5,pt.x-d*HT*.85)),base=()=>({x:bx,y:gT});let whip=Promise.resolve();
   try{
     await amBegin(C,'HẠT MẦM MỘC KÍCH!');
     await amPoses(C,[['h2_01',100],['h2_08',135],['h2_03',110,{lean:3}]]);
@@ -310,10 +310,10 @@ async function amHit2(a,t,r){
         whip=amFlow(C,[f('vineWhip1',115,.52,.68),f('vineWhip2',120,.68,.91),
           f('vineWhip3',175,.91,1,()=>dam.hit()),f('vineWhip2',125,1,.72),
           f('vineWhip1',100,.72,.42)],{
-          width:HT*1.12,pos:base,rooted:true,flip:d,z:12,blend:45,fadeIn:55,fadeOut:105
+          width:HT*1.5,pos:base,rooted:true,flip:d,z:12,blend:45,fadeIn:55,fadeOut:105
         }).catch(e=>{if(e!==EVAB)console.error(e)});
       })
-    ],{height:HT*1.36,pos:base,rooted:true,flip:d,z:10,blend:48,fadeIn:40,fadeOut:205});
+    ],{height:HT*2.1,pos:base,rooted:true,fit:true,flip:d,z:10,blend:48,fadeIn:40,fadeOut:205});
     await amPoses(C,[['h2_07',350,{lean:0}],['h2_06',300],['h2_08',255,{move:0}]]);
     await growth;await whip;dam.finish();await amFinish(C);
   }catch(e){if(e!==EVAB){console.error('Amanzo Hạt Mầm Mộc Kích',e);dam.finish()}}
@@ -335,7 +335,7 @@ const AMCOMBO_POSES=[
 async function amCombo(a,t,r){
   const C=amCtx(a,t),{me,d,IH,HT,SW,SH,pt,gT,P}=C,dam=amDamage(C,t,r,[.12,.17,.22,.19],{clean:true});
   const f=amFrame;
-  const bx=Math.max(SW*.21,Math.min(SW*.79,pt.x-d*HT*.60));
+  const bx=pt.x;   // địch đứng đúng tâm rễ, sen và vụ nổ
   const ground=()=>({x:bx,y:gT}),targetGround=()=>({x:pt.x,y:gT});
   const width=Math.max(HT*1.6,Math.min(SW*.80,HT*5.1,2*(Math.min(bx,SW-bx)-8)));
   const oldBurstWidth=Math.min(SW*.87,SH*1.32)*1.04;
@@ -365,7 +365,7 @@ async function amCombo(a,t,r){
     await bind;
     // The burst originates at the opened lotus. Both dimensions and fit
     // bounds are 70% of their former size (a 30% linear reduction).
-    const flowerY=gT-HT*.73;
+    const flowerY=pos(C.T).y;   // tâm vụ nổ = tâm người địch
     const burst=amFlow(C,[f('comboBurstStart',220,.14,.6),
       f('cb3',300,.6,1,()=>dam.hit(true)),f('comboBurstEnd',380,1,1.13)],{
       width:oldBurstWidth*.70,maxW:SW*.94*.70,maxH:SH*.90*.70,
