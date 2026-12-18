@@ -336,7 +336,12 @@ async function amCombo(a,t,r){
   const C=amCtx(a,t),{me,d,IH,HT,SW,SH,pt,gT,P}=C,dam=amDamage(C,t,r,[.12,.17,.22,.19],{clean:true});
   const f=amFrame;
   const bx=pt.x;   // địch đứng đúng tâm rễ, sen và vụ nổ
-  const ground=()=>({x:bx,y:gT}),targetGround=()=>({x:pt.x,y:gT});
+  // Root wall / lotus pictures: anchor on the bottom of the thick root mass
+  // (measured), not on the thin dangling tips, and sink it a little so the
+  // roots grow out of the floor instead of starting at the enemy's body.
+  for(const [n,gy] of [['wallStart',380],['wallPeak',521],['rootLotusBudNew',631],['rootLotusBloomNew',630]])
+    if(AMF[n])AMF[n].gy=gy;
+  const ground=()=>({x:bx,y:gT+HT*.05}),targetGround=()=>({x:pt.x,y:gT});
   const width=Math.max(HT*1.6,Math.min(SW*.80,HT*5.1,2*(Math.min(bx,SW-bx)-8)));
   const oldBurstWidth=Math.min(SW*.87,SH*1.32)*1.04;
   try{
