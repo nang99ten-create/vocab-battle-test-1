@@ -8,7 +8,8 @@ Mỗi cặp khung liền nhau (NN -> NN+1) của lớp thân và lớp hiệu �
 t = 0.5. Các khung trong một chiêu dùng chung toạ độ ô nên không cần căn lại:
 lớp thân neo ở mốc đứng (208, 351), lớp hiệu ứng neo ở tâm ô (256, 256).
 Khung giữa chỉ được giữ khi điểm chấm của mid_lib đạt ngưỡng (thân 0.8, hiệu ứng
-0.5). Cặp bị loại: thân giữ nguyên khung trước, hiệu ứng hoà mờ hai khung.
+0.5 và không được mờ/trong hơn hai khung bên cạnh). Cặp bị loại thì game giữ
+nguyên khung trước, không hoà mờ, để hiệu ứng luôn đậm như ảnh gốc.
 Ra: sprites/hurri-kaine/{pose,fx}/<chiêu>NNm.webp và khóa poseMid/fxMid trong
 public/hurri-data.js.
 """
@@ -38,7 +39,18 @@ def sprite(layer, key, i, entry, anchor):
 
 
 def save(rgba, path):
-    Image.fromarray(rgba).save(path, 'WEBP', quality=90, method=6, alpha_quality=95)
+    Image.fromarray(rgba).save(path, 'WEBP', lossless=True, quality=100, method=6, exact=True)
+
+
+def keeps_glow(A, B, mid):
+    """Effect in-betweens must not wash out: RIFE tends to soften a glowing core
+    into a see-through haze. Keep one only if it holds as much light (alpha sum)
+    and as much solid core (alpha > 0.9) as its two neighbours."""
+    def stats(s):
+        al = s.rgba[..., 3] / 255.0
+        return al.sum(), (al > .9).sum()
+    (a0, a1), (b0, b1), (m0, m1) = stats(A), stats(B), stats(mid)
+    return m0 >= .93 * (a0 + b0) / 2 and m1 >= .85 * max(1, (a1 + b1) / 2)
     return hashlib.sha1(open(path, 'rb').read()).hexdigest()[:10]
 
 
@@ -68,7 +80,7 @@ def main():
                     mids.append(None)
                     continue
                 mid, sc, metrics = make_mids(A, B)[0]
-                ok = mid is not None and sc >= MIN_SCORE[layer]
+                ok = mid is not None and sc >= MIN_SCORE[layer] and (layer == 'pose' or keeps_glow(A, B, mid))
                 print(f'{key} {layer} {i + 1:02d}>{i + 2:02d} score={sc:.2f} {metrics} {"" if ok else "LOẠI"}')
                 if args.qa_dir and mid is not None:
                     hh = max(A.h, B.h, mid.h)

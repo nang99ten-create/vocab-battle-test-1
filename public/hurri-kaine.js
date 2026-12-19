@@ -187,8 +187,8 @@ async function hkPlay(a, t, result, kind) {
   };
 
   const actor = hkLayer(8);
+  actor.style.filter = 'drop-shadow(0 2px 2px rgba(16,26,40,.42))';   // same look as the idle sprite (.in img)
   const effect = hkLayer(9);
-  const blend = hkLayer(10);   // next effect frame, faded in where no in-between passed QA
   try {
     const images = [...clip.pose, ...clip.fx, ...clip.poseMid, ...clip.fxMid].filter(Boolean).map(frame => anhKho(frame.src));
     await Promise.all([original.decode(), ...images.map(item => item.p)]);
@@ -208,11 +208,11 @@ async function hkPlay(a, t, result, kind) {
     const room_ = direction > 0 ? bounds.width - target.x : target.x;
     const maxPush = Math.max(0, room_ - target.h * .28) / s;
 
-    effect.style.visibility = blend.style.visibility = 'hidden';
+    effect.style.visibility = 'hidden';
     shout(a, HK_NAMES[move], 1);
     SFX.cast();
     hkPlace(actor, clip.pose[0], base.x, base.y, k, direction);
-    field.append(actor, effect, blend);
+    field.append(actor, effect);
     hid(attacker, 1);
     hidden = true;
     enemy.style.transformOrigin = '50% 100%';
@@ -240,10 +240,8 @@ async function hkPlay(a, t, result, kind) {
           const travel = hkEase(hkClamp((frame - from) / (to - from), 0, 1));
           if (travel > 0 && !whooshed) { whooshed = true; SFX.whoosh?.(); }
           const fxAt = [hkLerp(hand.x, chest.x, travel), hkLerp(hand.y, chest.y, travel), hkLerp(k, s, travel)];
-          const fxMid = late && clip.fxMid[i];
-          hkPlace(effect, fxMid || clip.fx[i], fxAt[0], fxAt[1], fxAt[2], direction);
-          hkPlace(blend, late && !fxMid && clip.fx[i] ? clip.fx[i + 1] : null, fxAt[0], fxAt[1], fxAt[2], direction);
-          blend.style.opacity = '.5';
+          // Effects are always drawn at full opacity, exactly as painted (no cross-fade).
+          hkPlace(effect, (late && clip.fxMid[i]) || clip.fx[i], fxAt[0], fxAt[1], fxAt[2], direction);
 
           const [push, lift, tilt] = hkReaction(spec.enemy, frame);
           enemy.style.translate = (direction * Math.min(push, maxPush) * s).toFixed(2) + 'px ' + (-lift * s).toFixed(2) + 'px';
@@ -279,7 +277,7 @@ async function hkPlay(a, t, result, kind) {
         { duration: 280, easing: 'ease-out' }).finished.catch(() => {}).then(() => { enemy.style.transformOrigin = before.origin; });
       else enemy.style.transformOrigin = before.origin;
     }
-    [actor, effect, blend].forEach(img => img.remove());
+    [actor, effect].forEach(img => img.remove());
     if (damaged && result.fatal && live()) showKO();
   }
 }

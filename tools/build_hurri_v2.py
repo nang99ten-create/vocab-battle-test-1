@@ -7,7 +7,8 @@ Nguồn: gemini_raw/hurri-kaine/v2/ (bảng động tác 3x2 ô 512x384, bảng 
 Ra:    sprites/hurri-kaine/pose/<chiêu>NN.webp, sprites/hurri-kaine/fx/<chiêu>NN.webp,
        sprites/hurri-kaine/loop/{idle,portrait}.webp và public/hurri-data.js.
 
-Mỗi khung chỉ được cắt sát phần có hình; độ lệch (ox, oy) của phần cắt so với
+Mỗi khung chỉ được cắt sát phần có hình (mọi điểm có alpha > 0, lưu WebP không
+nén mất dữ liệu, nên quầng sáng mờ của hiệu ứng không bị mất); độ lệch (ox, oy) của phần cắt so với
 góc trên trái ô gốc được giữ lại, nên trong game ô động tác và ô hiệu ứng vẫn
 đứng đúng chỗ như trong mô tả: mốc đứng (208, 351) của ô động tác, góc trên trái
 ô hiệu ứng tại (122, -64) của ô động tác. Không phóng to/thu nhỏ ảnh: mọi khung
@@ -44,7 +45,8 @@ def sheet_cells(stem, total, per, cols, rows):
 
 
 def save(im, path):
-    im.save(path, 'WEBP', quality=90, method=6, alpha_quality=95)
+    # Lossless: the glow and soft edges of the artwork stay exactly as drawn.
+    im.save(path, 'WEBP', lossless=True, quality=100, method=6, exact=True)
     return hashlib.sha1(open(path, 'rb').read()).hexdigest()[:10]
 
 
@@ -74,9 +76,9 @@ def main():
         poses = sheet_cells(stem, total, 6, 3, 2)
         effects = sheet_cells(stem + '-FX', total, 3, 3, 1)
         data['moves'][key] = {
-            'pose': [crop_entry(c, os.path.join(OUT, 'pose', f'{key}{i + 1:02d}.webp'), 8)
+            'pose': [crop_entry(c, os.path.join(OUT, 'pose', f'{key}{i + 1:02d}.webp'), 0)
                      for i, c in enumerate(poses)],
-            'fx': [crop_entry(c, os.path.join(OUT, 'fx', f'{key}{i + 1:02d}.webp'), 3)
+            'fx': [crop_entry(c, os.path.join(OUT, 'fx', f'{key}{i + 1:02d}.webp'), 0)
                    for i, c in enumerate(effects)],
         }
 
