@@ -1,9 +1,11 @@
 const express=require('express'),http=require('http'),fs=require('fs'),path=require('path');
 const {Server}=require('socket.io');
 const compression=require('compression'); // nén gzip/brotli để tải nhanh hơn
-// SỐ NHÂN VẬT: phải bằng số nhân vật trong mảng CHS của public/index.html.
-// Thêm 1 nhân vật mới -> tăng số này thêm 1.
-const MAX_CHARS=20;
+// GIỚI HẠN TRÊN của chỉ số nhân vật (mảng CHS của public/index.html, kể cả nhân vật
+// do các tệp public/*.js thêm vào). Chỉ dùng để chặn số chọn vô lý, nên để dư chỗ:
+// thêm nhân vật mới không cần sửa số này (trước đây mỗi PR nhân vật đều sửa nó và
+// đè lên nhau). Chỉ tăng khi tổng số nhân vật vượt quá.
+const MAX_CHARS=40;
 const app=express(),srv=http.createServer(app),io=new Server(srv);
 app.use(compression());
 // Tối ưu tải trang: gắn ?v=<mã nội dung> vào mọi file .js trong index.html. Trình duyệt giữ các file đó 1 năm,
