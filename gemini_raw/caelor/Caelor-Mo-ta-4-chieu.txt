@@ -1,0 +1,232 @@
+﻿III. MÔ TẢ CHI TIẾT CHIÊU THỨC — NỤ HÔN XUYÊN GIÓ
+CAELOR  /  ĐÁNH THƯỜNG 1  /  12 KHUNG
+
+Caelor luồn mũi tên qua hai vòng sáng trên đầu cung. Khi mũi tên chạm ngực đối phương, hai vòng sáng khép thành dấu hôn hình tim. Một sợi chỉ vàng xuyên qua dấu tim rồi tan theo nhịp cánh.
+
+Nhịp 24 khung/giây, hướng sang phải. Tọa độ tính bằng px từ góc trên trái ô Caelor, sang phải và xuống là chiều dương. Neo hông lúc chờ (194, 210), góc trên trái ô hiệu ứng (156, −76). Caelor lơ lửng, giữ nguyên gốc ô khi cánh đập. Chỉ tính sát thương lúc vào khung 08.
+
+KÉO DÂY
+01 — Caelor giữ cung chếch xuống, một đốm vàng bật ở tay cầm. Đối thủ còn tự do.
+02 — Nàng nâng cánh tay cầm cung, đặt tên lên dây. Hai nét hồng hiện ở mũi tên, chưa chạm đích.
+03 — Nàng lùi hông, kéo tay sau về ngực. Hai nửa vòng xoay quanh đầu tên. Đối thủ vẫn có thể né.
+04 — Cánh nâng cao, khuỷu sau lùi thêm. Dải sáng cuộn sát thân tên. Mục tiêu chưa trúng.
+05 — Nàng ngả vai, căng dây hết tầm. Vòng sáng dựng đứng trước viên ngọc trên cung. Đối thủ chưa bị tác động.
+
+DẤU HÔN
+06 — Caelor buông dây, vai trước bật tới. Tên rời cung, kéo theo hai vệt vàng mảnh. Đối thủ vẫn có thể né.
+07 — Nàng duỗi thẳng tay cầm cung, cánh ép ra sau. Mũi tim bay ngang sát tầm ngực đối thủ.
+08 — Cổ tay khựng lại khi mũi tên xuyên (510, 181). Hai vòng khép thành tim hồng, chỉ vàng lóe ngang. GÂY SÁT THƯƠNG một lần. Đối thủ giật vai ra sau. Nếu trúng, giữ toàn cảnh thêm 1 nhịp.
+09 — Nàng hạ khuỷu. Dấu hôn nổi lên trên đường chỉ, các tia bung vòng quanh. Đối thủ trượt lùi.
+
+TAN HƯƠNG
+10 — Caelor gập tay trước. Dấu tim nhỏ lại, đường xuyên thu về phía phải. Đối thủ dồn trọng lượng xuống chân sau.
+11 — Hai cánh bắt đầu nâng. Vòng ngoài chỉ còn các cung mảnh. Đối thủ lấy lại thăng bằng.
+12 — Caelor trả cung về thế chờ. Xóa hết tia dư cuối khung. Đối thủ hết choáng.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — BÁN NGUYỆT HỒNG
+CAELOR  /  ĐÁNH THƯỜNG 2  /  12 KHUNG
+
+Caelor dùng thân cung như một lưỡi liềm. Năm cánh hoa bám ở đầu cung lần lượt tách ra, dẫn một vầng trăng hồng lướt thấp rồi cắt ngược lên.
+
+Nhịp 24 khung/giây, hướng sang phải. Tọa độ tính bằng px từ góc trên trái ô Caelor, sang phải và xuống là chiều dương. Neo hông lúc chờ (194, 210). Riêng chiêu này đặt góc trên trái ô hiệu ứng tại (100, −76) để lấy trọn đầu cung khi vung ngược. Tâm cung tròn (351, 201). Chỉ tính sát thương lúc vào khung 08.
+
+CHẠM TRĂNG
+01 — Caelor nghiêng cung, tia hồng chạy từ tay cầm tới móc dưới. Đối thủ chưa bị tác động.
+02 — Nàng lùi vai, kéo đầu dưới của cung ngang đai. Sao vàng đọng ở móc cung, chưa chạm đối thủ.
+03 — Hông lùi sâu nhất, hai cánh vươn cao. Vệt hồng căng dọc thân cung. Đối thủ còn tự do.
+04 — Caelor đổi hướng cổ tay. Năm cánh sáng tách khỏi cung ở đáy quỹ đạo, phía trước chân nàng. Đối thủ chưa trúng.
+
+CẮT NGƯỢC
+05 — Nàng lao xuống trước, hạ vai. Những cánh hoa mở thành răng lược, kéo theo bốn vệt cong sát đất. Đối thủ có thể né.
+06 — Nàng dựng thẳng cung, quạt cánh ra sau. Chớp ở móc cung tắt dần, vầng trăng đã tách khỏi tay. Chưa tính trúng.
+07 — Nàng vung cung qua ngang vai. Lưỡi trăng vút lên từ phía dưới, các cánh hoa khép dần trước hông đối thủ.
+08 — Caelor bật lên, đầu cung ngửa cao. Lưỡi trăng cắt qua (510, 181), phát chớp vàng từ dưới lên. GÂY SÁT THƯƠNG một lần. Đối thủ ngửa người, gót rời đất. Khi trúng, giữ toàn cảnh thêm 1 nhịp.
+
+VƯỢT ĐỈNH
+09 — Caelor thu vai. Mép trăng vượt quá điểm chạm, sao vàng tách tia. Đối thủ nảy lên một đoạn ngắn.
+10 — Nàng xoay cung về phương ngang. Đường cong vượt trên vai đối thủ, các cánh sáng rời nhau. Đối thủ bắt đầu rơi.
+11 — Hai cánh nâng lại, tay cầm cung hạ xuống. Vành trăng mỏng dần ở đỉnh, đối thủ chạm đất.
+12 — Nàng trở lại tư thế chờ. Xóa nét cong và bụi sao cuối khung. Đối thủ đứng vững.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — HỒNG HOA TỨ TIỄN
+CAELOR  /  LIÊN KÍCH  /  48 KHUNG
+
+Bốn lần buông dây tạo bốn dấu tim quanh một nụ hồng. Phát đầu gieo nụ, phát sau đánh thức dây leo, phát thứ ba tách ba nhánh giữa không trung. Phát cuối ép cả đóa hoa xuống rồi làm bung hai tầng cánh.
+
+Nhịp 24 khung/giây, hướng sang phải. Tọa độ tính bằng px từ góc trên trái ô Caelor, sang phải và xuống là chiều dương. Neo hông lúc chờ (194, 210), góc trên trái ô hiệu ứng (156, −76). Giữ nguyên gốc hai ô suốt pha bay. Tâm nụ theo trục x = 510. Mỗi nhịp giữ dừng cả hai lớp và mục tiêu, chỉ ghi nhận đòn khi vào khung.
+
+GIEO NỤ
+01 — Caelor hé cánh, viên ngọc trên cung lóe vàng. Đối thủ chưa bị tác động.
+02 — Nàng đặt tên lên dây. Một vòng nhỏ hiện ở mũi tên đang chếch xuống. Đối thủ còn tự do.
+03 — Nàng nâng khuỷu trước, kéo tên về. Vòng sáng co theo mũi tên, đối thủ vẫn có thể né.
+04 — Nàng lùi hông. Hai vệt khí hồng ôm thân tên, chưa chạm đối thủ.
+05 — Nàng nâng cánh lên cao hơn, đưa cung gần ngang vai. Ánh sáng siết dần quanh mũi tim. Đối thủ chưa trúng.
+06 — Tay sau kéo sát ngực. Hai nửa vòng dựng thẳng, chớp vàng tụ lại. Đối thủ còn tự do.
+07 — Nàng bật vai tới và buông dây. Tên đầu tiên rời cung, hai sợi vàng xoắn theo. Đối thủ còn có thể tránh.
+08 — Cánh ép về sau để giữ đà. Đầu tim băng qua khoảng trống trước đối thủ.
+09 — Cổ tay giữ thẳng, hông trôi tới. Vệt tên thu hẹp ngay trước ngực mục tiêu.
+10 — Caelor hạ đầu cung. Mũi tên mở nụ tim tại (510, 181), một tim nhỏ quay theo vành vàng. GÂY SÁT THƯƠNG lần 1. Đối thủ giật vai và khựng lại. Giữ thêm 1 nhịp.
+11 — Nàng bắt đầu kéo cung xuống. Chớp ngoài nụ dãn ra, dấu tim vẫn bám đối thủ đang gập người.
+
+DÂY LEO NÂNG GÓT
+12 — Caelor chùng hông, lắp tên thứ hai. Vòng mới hiện ở đầu tên thấp, vầng quanh nụ nhạt dần. Đối thủ còn mang dấu.
+13 — Cánh dựng lên, tay sau về gần ngực. Dấu tim thứ nhất đi qua dưới nụ. Đối thủ bắt đầu đứng thẳng.
+14 — Nàng nghiêng người ra sau. Tên ngắm xuống chân, đường vàng quanh nụ còn một đoạn mảnh. Đối thủ vừa trụ lại.
+15 — Nàng kéo hết dây. Ánh vàng chạy dọc tên thứ hai. Nụ vẫn cố định trên đối thủ.
+16 — Nàng nhả tên chếch xuống. Hai mầm sáng xuất hiện tại (440, 333) và (580, 333), dưới hai bên chân đối thủ.
+17 — Caelor đập cánh để lấy độ cao. Tên lượn thấp, hai mầm uốn vào trong. Đối thủ bị ghì ở cổ chân.
+18 — Nàng nâng thân, tay cung theo đà. Dây leo vươn qua gối, kéo điểm sáng xuống gần đùi. Đối thủ khuỵu xuống.
+19 — Nàng rời khỏi tầm đứng. Tên chạm (510, 247), hai dây bắt chéo và dấu tim thứ hai bật sáng. GÂY SÁT THƯƠNG lần 2. Đối thủ bị hất lên. Giữ thêm 1 nhịp.
+20 — Caelor lướt lên theo. Chớp dọc đi cùng nụ, hai dây kéo căng. Đối thủ bật khỏi mặt đất.
+21 — Nàng đặt tên thứ ba lên dây. Ngọn dây nâng nụ tới y = 177, thân đối thủ theo lên.
+22 — Nàng nâng đầu cung. Hai dấu tim quay quanh nụ, gốc dây vẫn neo sát đất. Đối thủ còn đang bay.
+23 — Vai ngả ra sau để hãm đà. Dây leo dài ra rồi bắt đầu trong dần. Đối thủ gần chạm đỉnh.
+24 — Caelor giữ độ cao và kéo căng tên. Nụ lên y = 132, hai dây chỉ còn nét mảnh. Đối thủ lơ lửng.
+
+TÊN BA NHÁNH
+25 — Nàng buông dây trên không. Một tên hồng đi giữa hai mũi vàng xòe lên và xuống. Đối thủ vẫn bị treo.
+26 — Cánh quạt ra sau. Ba mũi đi theo ba quỹ đạo riêng, dây leo dưới chân đối thủ tan hết.
+27 — Caelor duỗi tay trước hết tầm. Tên trên vòng xuống, tên dưới vòng lên, khóa hai phía của mục tiêu.
+28 — Nàng ghìm cung tại chỗ. Ba mũi giao tại (510, 122), nụ mở thành hoa nhỏ và tim thứ ba nhập vòng. GÂY SÁT THƯƠNG lần 3, chỉ tính một lần cho cả ba mũi. Đối thủ khựng trên không. Giữ thêm 1 nhịp.
+29 — Nàng xoay cổ tay xuống. Năm cánh hồng tách khỏi tâm hoa. Đối thủ bắt đầu rơi.
+30 — Caelor đặt tên cuối, cánh hơi nâng. Năm cánh hoa xoay quanh mục tiêu đang hạ thấp.
+31 — Nàng hạ đầu cung theo đích. Ánh chớp nhỏ rút vào nụ, vòng cánh hoa nới rộng. Đối thủ tiếp tục rơi.
+32 — Nàng lùi hông giữa không trung. Ba dấu tim bám vòng, tâm hoa xuống y = 140 theo thân đối thủ.
+33 — Nàng kéo tay sau về vai. Những cánh ngoài quay ra xa hơn, để hở đường bắn chéo xuống. Đối thủ vẫn ở trong vòng.
+
+HOA KÉP
+34 — Caelor ngả lưng, căng dây hết cỡ. Mũi tên cuối sáng vàng trên đường chéo tới nụ. Đối thủ tiếp tục hạ.
+35 — Nàng đẩy vai và buông dây. Tên cuối bay xuống phải, năm cánh hoa bao quanh đối thủ tại y = 176.
+36 — Nàng nghiêng theo đường tên. Quỹ đạo cong nhẹ về giữa vòng cánh. Đối thủ bị dồn xuống.
+37 — Cánh ép gần ngang lưng. Đầu tên vào giữa các cánh hoa đang mở, đối thủ sát điểm hãm.
+38 — Nàng duỗi vai tới trước. Tên đóng dấu thứ tư ở (510, 223), chớp vàng siết nụ. GÂY SÁT THƯƠNG lần 4. Đối thủ gập người, dừng rơi tại tâm hoa.
+39 — Caelor bắt đầu hạ độ cao. Bốn tim cuốn vào nụ, cánh hồng ngoài và cánh vàng trong cùng hé. Đối thủ bị giữ giữa hai tầng.
+40 — Nàng xoay đầu cung xuống. Hoa bung tròn tại (510, 223), chớp trắng cắt ngang nhụy tim. GÂY SÁT THƯƠNG lần 5. Đối thủ bị đẩy bật khỏi tâm. Giữ thêm 2 nhịp.
+41 — Caelor hạ tới tầm đứng. Hai tầng cánh nở rộng thêm quanh tâm cố định. Đối thủ rơi lệch về phải.
+42 — Nàng gập khuỷu để hãm. Nhụy tim lộ ra khi chớp tắt. Đối thủ chạm đất.
+43 — Cánh nâng sau lưng, bàn tay rời dây. Vành ngoài quay tiếp, đối thủ trượt ngắn.
+44 — Nàng đưa cung gần thân. Cánh hoa giảm độ sáng, đối thủ dừng trượt.
+45 — Nàng dựng vai. Hoa thu vào trong, vài sao nhỏ tản qua mép ngoài. Đối thủ chống tay.
+46 — Nàng trả tay sau về ngực. Nhụy và những cánh cuối co nhỏ. Đối thủ co chân đứng lên.
+47 — Caelor cân bằng trên không. Chỉ còn vòng sáng rất mảnh quanh tâm cũ. Đối thủ lấy lại thăng bằng.
+48 — Nàng trở về thế thủ. Ô hiệu ứng trống, xóa toàn bộ dấu tim. Đối thủ hết bị giữ.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — SE NHẦM DUYÊN
+CAELOR  /  KẾT LIỄU  /  96 KHUNG
+
+Caelor định bắn một mũi tên tình yêu lên trời. Đúng lúc nàng buông dây, một ma nữ bay ngang và trúng tên. Mũi thứ hai ghim vào kẻ địch, se hai dấu tim thành một sợi duyên. Ma nữ mê hoặc đối thủ bằng lời nguyền Dục Vọng, kéo hắn vào lồng gai tím. Caelor bắn thêm hai phát để gắn cánh vào dấu tim của hắn. Phát cuối trông như lại bắn nhầm, nhưng lần này nàng cố ý mượn dấu tim của ma nữ làm điểm bẻ đường tên.
+
+Nhịp 24 khung/giây, hướng sang phải. Tọa độ tính bằng px từ góc trên trái ô Caelor, sang phải và xuống là chiều dương. Hông Caelor lúc chờ ở (194, 210). Góc trên trái ô MaNu ở (142, −82), ô hiệu ứng ở (156, −76). Cả ba lớp dùng cùng số khung và giữ nguyên gốc khi bay. Ma nữ ở sau Caelor, hiệu ứng ở trước cả hai. Hai dấu tim bám ngực từng nhân vật. Mỗi nhịp giữ dừng toàn cảnh, chỉ ghi nhận va chạm một lần khi vào khung.
+
+MŨI TÊN LẠC
+01 — Caelor giữ cung thấp. Bóng ma nữ mờ hiện ở tầng cao bên phải, vài sao tím trôi sau tóc. Kẻ địch ở dưới chưa bị tác động.
+02 — Nàng nhấc tay cầm cung. Ma nữ lướt sang trái, sao tím theo đuôi tóc. Đối thủ còn tự do.
+03 — Caelor lắp tên hồng. Một tia vàng bật ở mũi tên. Ma nữ vẫn bay cao bên phải, đối thủ chưa trúng.
+04 — Nàng chùng hông, dựng cung gần thẳng đứng. Vòng hồng hiện quanh mũi. Ma nữ hiện rõ hơn, chưa cắt đường bắn.
+05 — Nàng ngả vai ra sau, xoay cung lên trời. Dải sáng bám thân tên, ma nữ tiếp tục trôi ngang phía trên kẻ địch.
+06 — Caelor nâng cằm theo mũi tên. Ma nữ đã hiện rõ, tóc kéo bụi sao về sau. Kẻ địch vẫn có thể di chuyển.
+07 — Nàng hạ hông để lấy lực, kéo tay về sát ngực. Mũi tên chếch lên 42 độ. Ma nữ còn ở xa bên phải đường ngắm.
+08 — Cánh nàng bắt đầu hạ xuống. Hai cung sáng siết đầu tên, ma nữ lướt qua vùng trời phía trước. Đối thủ chưa bị ảnh hưởng.
+09 — Caelor kéo dây hết tầm, nhắm lên 50 độ. Vòng sáng dựng ở mũi tên. Ma nữ còn cách đường tên một khoảng rõ rệt.
+10 — Nàng buông dây. Tên hồng vọt chéo lên phải, ma nữ bất ngờ tăng tốc bay sang trái. Kẻ địch bên dưới chưa trúng.
+11 — Caelor giữ cổ tay cao. Đuôi tên kéo hai nét vàng qua không trung. Ma nữ tiến sát đường bay, đối thủ vẫn ở dưới.
+12 — Caelor ngẩng nhìn theo. Ma nữ lướt cắt ngay trước mũi tên, vệt sao tím hòa vào đuôi tên hồng. Chưa ghi nhận va chạm.
+13 — Tay Caelor khựng giữa không trung. Tên chạm ngực ma nữ tại (365, 18), bật hai tim lồng nhau. Ma nữ giật vai. Giữ thêm 2 nhịp để thấy cú bắn nhầm. Không gây sát thương cho ai.
+14 — Caelor bắt đầu kéo cung về. Ma nữ hất tay ra sau, hai tim nhỏ bắn sang hai bên đầu. Đối thủ chưa bị liên kết.
+15 — Caelor rụt vai. Ma nữ ngửa lưng hết đà, dấu hồng lớn thu về ngực. Đối thủ bên dưới còn tự do.
+16 — Caelor hạ đầu cung, cánh nâng lại. Ma nữ giữ tay giữa chừng, hai tim con nổi cao hơn. Đối thủ chưa trúng.
+17 — Nàng xoay cung về phía kẻ địch. Ma nữ lấy lại thăng bằng, ánh lóe ban đầu nhạt đi, dấu tim vẫn đập trên ngực.
+
+MŨI TÊN CHỌN ĐÍCH
+18 — Caelor lắp tên thứ hai. Hai nét hồng mới xuất hiện ở đầu cung. Ma nữ cúi nhìn xuống, kẻ địch còn có thể tránh.
+19 — Nàng hạ khuỷu, chỉnh hướng ngắm ngang. Ma nữ trôi xuống thấp, hai tim nhỏ tiếp tục tan. Kẻ địch chưa trúng.
+20 — Caelor kéo tay sát vai. Vòng sáng tụ quanh mũi tên mới. Ma nữ đưa tay về trước và nhìn theo hướng ngắm.
+21 — Nàng nén cánh ở điểm kéo dây cuối. Đầu tên thẳng với ngực đối thủ, dấu tim trên ma nữ đập sáng.
+22 — Caelor bật vai buông dây. Tên thứ hai rời cung phía dưới ma nữ, lướt ngang về bên phải. Đối thủ còn có thể né.
+23 — Nàng giữ cung vững. Đầu tên đi qua dưới tà áo ma nữ, vệt tim nhỏ quanh đầu cô gần tắt. Đối thủ chưa trúng.
+24 — Nàng quạt cánh ra sau. Mũi tên đi qua khoảng giữa hai nhân vật, ma nữ nghiêng người dõi theo. Đối thủ còn tự do.
+25 — Caelor duỗi cánh tay trước. Tên sắp chạm ngực kẻ địch, dấu tim thứ nhất vẫn hồng trên ma nữ.
+26 — Caelor ghìm tay. Tên ghim dấu tim thứ hai tại (510, 181). GÂY SÁT THƯƠNG lần 1. Đối thủ khựng người. Hai sợi tơ bật khỏi ngực ma nữ. Giữ thêm 1 nhịp.
+27 — Nàng hạ cung. Ma nữ vươn tay, tơ hồng bện lại trên đoạn đầu. Kẻ địch lùi vai nhưng dấu tim vẫn bám ngực.
+28 — Caelor thu khuỷu. Ma nữ nghiêng sát hơn, hai sợi tơ đã vươn nửa đường. Đối thủ cố giằng khỏi dấu ấn.
+29 — Caelor mở cánh để hãm. Sợi tơ chỉ còn cách dấu tim đối thủ một đoạn ngắn, các hạt vàng chạy theo từng nút bện.
+30 — Caelor nhìn lên. Ma nữ đưa tay chỉ xuống, một sợi chuyển tím và một tim nhỏ rời ngực cô. Đối thủ bắt đầu bị níu.
+31 — Nàng giữ cung thấp. Hai sợi chạm đủ hai dấu tim, khóa thành dây xoắn hồng tím. Ma nữ và kẻ địch bị ghép đôi. Giữ thêm 1 nhịp, không gây thêm sát thương.
+
+LỜI NGUYỀN DỤC VỌNG
+32 — Caelor hơi lùi. Ma nữ nâng cổ tay, đưa một nhịp tim tím chạy dọc dây. Đầu đối thủ bị kéo xoay về phía cô.
+33 — Caelor khép tay về thân. Ma nữ chậm rãi ngửa bàn tay, một viền tim lớn hiện quanh dấu ấn đối thủ. Hắn ngừng tự di chuyển.
+34 — Nàng hạ đầu cung. Ma nữ chĩa tay xuống, nhịp tím qua giữa sợi duyên. Đối thủ ngửa mặt nhìn theo.
+35 — Caelor nhường khoảng trống phía trước. Dấu thứ hai đổi sang tím. Ma nữ kéo nhẹ dây, đối thủ nhấc chân về phía cô.
+36 — Nàng ngả vai ra sau. Ma nữ xoay cổ tay, viền tim nở ra rồi co lại. Đối thủ bước trái ngoài ý muốn.
+37 — Caelor nâng cánh. Ma nữ ngửa lưng lấy đà, nhịp tím chỉ còn cách ngực mục tiêu một đoạn ngắn. Đối thủ nghiêng người tới trước.
+38 — Caelor giữ mình ở phía sau. Ma nữ khép tay, sợi duyên ngắn lại. Đối thủ bị kéo cao lên và sang trái.
+39 — Caelor bắt đầu dựng cung. Ma nữ giật tay, nhịp Dục Vọng nhập vào dấu thứ hai tại (481, 160). Tim tím co thắt. GÂY SÁT THƯƠNG lần 2. Đối thủ mất thăng bằng, đứng sững. Giữ thêm 1 nhịp.
+
+LỒNG GAI TÍM
+40 — Caelor đưa cung về trước. Ma nữ hạ tay, hai mầm gai nhô tại (426, 333) và (594, 333). Đối thủ bị giữ giữa hai gốc.
+41 — Caelor hạ cánh. Ma nữ chúi người xuống, hai thân gai cong ra ngoài rồi mọc ngược lên. Đối thủ chưa thoát được dấu mê hoặc.
+42 — Nàng giữ tay ngang ngực. Ma nữ vươn xa nhất, những mấu gai đầu tiên xoay vào trong. Đối thủ bị chặn đường lùi.
+43 — Caelor tiến nhẹ. Ma nữ nhấc cổ tay, lồng ngoài mọc tới hông. Hình tim lớn bắt đầu nhạt, đối thủ hạ dần về bên phải.
+44 — Caelor duỗi khuỷu. Ma nữ mở hai tay, một cặp gai trong trồi tại (459, 342) và (561, 342). Chân đối thủ bị kẹp.
+45 — Nàng giữ căng cánh. Ma nữ giơ tay lên lấy đà, hai nhánh ngoài gần khép trên vai. Đối thủ bị ghì lại.
+46 — Caelor chĩa cung ngang. Ma nữ quất tay xuống. Gai ngoài bắt chéo, hoa tím bật tại (510, 183). GÂY SÁT THƯƠNG lần 3. Đối thủ co người. Giữ thêm 1 nhịp.
+47 — Caelor thả cổ tay. Ma nữ đẩy sâu tay về trước, hai nhánh trong siết lên dưới hoa. Đối thủ trĩu xuống trong lồng.
+48 — Nàng hạ cung để chuẩn bị bật lên. Ma nữ ép bàn tay xuống, ba ngọn gai mới chồi lên dưới chân đối thủ.
+49 — Caelor hạ trọng tâm. Ma nữ vươn tới hết tầm, ba ngọn giữa vặn thành bó. Đối thủ bị ép xuống y = 195.
+50 — Caelor bắt đầu nâng cánh. Ma nữ kéo khuỷu về, gai giữa lớn tới thắt lưng. Đối thủ bị đẩy ngược lên.
+51 — Caelor co hai chân. Ma nữ ngả người, ba mũi xuyên qua khe của hai cặp gai ngoài. Đối thủ mất điểm tựa.
+52 — Caelor chùng xuống thấp nhất. Ma nữ giơ tay cao, ba ngọn gai chụm lại dưới dấu tim. Đối thủ vừa bị nâng khỏi mặt đất.
+53 — Caelor bật cánh. Ma nữ giật mạnh tay lên, bó gai phóng thẳng qua (510, 154). GÂY SÁT THƯƠNG lần 4. Đối thủ bật khỏi lồng. Giữ thêm 2 nhịp.
+
+CAELOR TIẾP ĐÒN · ĐÔI CÁNH ĐẢO CHIỀU
+54 — Caelor lắp tên mới và bay lên. Ma nữ giữ sợi duyên, hai cung tím ôm thân mục tiêu. Gai giữa bắt đầu trong dần, đối thủ vẫn bay lên.
+55 — Nàng nâng cung theo đích. Ma nữ lùi lại, vòng tím mở ở đỉnh lồng. Ba cọc giữa phai trước. Đối thủ tiếp tục lên cao.
+56 — Caelor quạt cánh, kéo dây. Ma nữ treo đối thủ tại y = 127. Lồng gai phía dưới chỉ còn những đường mờ.
+57 — Nàng xoay đầu cung về ngang vai. Ma nữ trôi ngang về phải. Gai giữa biến mất, hai cung tím giữ mục tiêu trên không.
+58 — Caelor ngả lưng căng dây. Mũi vàng lóe lên, các nét gai ngoài tan hết sau khung. Đối thủ vẫn bị dây duyên níu.
+59 — Nàng bắn phát tiếp theo. Tên vàng uốn nhẹ lên phía trên, ma nữ giữ chặt đường tơ. Đối thủ chưa rơi.
+60 — Caelor tiến theo đường bay. Đuôi tên lướt trước tà áo ma nữ, hai cung tím bắt đầu khép. Đối thủ bị giữ tại tâm.
+61 — Nàng duỗi tay cầm cung. Mũi vàng vào khe giữa hai cung, ma nữ nâng tay. Đối thủ gần dừng hẳn.
+62 — Caelor ghìm vai. Tên chạm (510, 126), một cánh trắng bật bên trái dấu tim. GÂY SÁT THƯƠNG lần 5. Đối thủ giật sang phải rồi bị dây kéo lại. Giữ thêm 1 nhịp.
+63 — Caelor lắp tên kế tiếp khi vẫn ở trên cao. Ma nữ giữ dấu nối. Cánh trắng rung dưới chớp vàng, đối thủ bắt đầu rơi chậm.
+64 — Nàng thu hai khuỷu. Ma nữ ngả nhẹ ra sau, hai cung tím quay quanh cánh vừa mọc. Đối thủ trôi xuống.
+65 — Caelor kéo dây sâu hơn. Dấu ấn một cánh xoay về phía nàng, vệt chớp trước mờ dần. Đối thủ còn bị giữ.
+66 — Nàng ngắm chéo xuống, dây căng hết tầm. Ma nữ ổn định trên cao, tim tím theo ngực đối thủ tại y = 136.
+67 — Caelor nhả dây. Một mũi vàng tách thành ba đường bay hình quạt. Ma nữ giữ điểm nối, đối thủ bị bao từ ba phía.
+68 — Nàng theo đà tiến tới. Hai mũi ngoài vẽ hai cung đối xứng, mũi giữa lao thẳng. Đối thủ còn mắc trên cùng trục.
+69 — Caelor ghìm cánh. Ba mũi ngoặt vào khoảng bên phải dấu tim, ma nữ cúi nhìn. Đối thủ hạ tới gần điểm chạm.
+70 — Caelor khóa cổ tay. Ba mũi cùng chạm (510, 144), cánh trắng thứ hai bật bên phải. GÂY SÁT THƯƠNG lần 6, tính chung cả ba mũi. Đối thủ ngửa ra sau. Giữ thêm 1 nhịp.
+71 — Nàng thu tay khỏi đường bắn. Ma nữ hạ cánh tay. Hai cánh trắng ôm tim tím, đỡ đối thủ đang rơi.
+72 — Caelor lắp mũi cuối nhưng xoay cung lên phía ma nữ. Dấu tim có cánh vẫn bám đối thủ. Hắn bị giữ chậm trên không.
+
+MƯỢN DẤU ĐỔI HƯỚNG
+73 — Caelor lùi hông để căng dây. Ba nét vàng bắt đầu quay quanh dấu tim của ma nữ. Hai cánh ở đầu kia vẫn giữ đối thủ.
+74 — Nàng nâng đầu tên cao hơn. Ma nữ đưa tay ra trước, vòng vàng siết quanh dấu thứ nhất. Đối thủ trôi xuống trong vòng tím.
+75 — Caelor ngả vai hết cỡ, nhắm chếch lên 12 độ. Cánh trắng mở hai bên dấu thứ hai, ngực đối thủ hạ tới gần y = 163.
+76 — Nàng bắn lên lần nữa. Mũi vàng hướng về tim ma nữ, cặp cánh trên đối thủ lóe lần cuối trước khi tan.
+77 — Caelor tiến theo đà. Ma nữ giữ yên dấu tim đang quay trong vòng vàng. Chỉ còn dây duyên và tim tím trên ngực đối thủ.
+78 — Nàng căng tay giữ hướng bắn. Mũi tên tới sát vòng vàng, ma nữ nghiêng người nhường đường. Đối thủ vẫn bị nối với cô.
+79 — Caelor ngừng tiến một nhịp. Đầu tên chạm dấu ma nữ tại (443, 67). Vòng tim vàng bẻ hướng tên xuống theo dây duyên. Giữ thêm 2 nhịp, không gây sát thương cho ma nữ hoặc đối thủ.
+80 — Caelor xoay cổ tay xuống. Ma nữ bật vai về sau. Mũi tên mọc hai cánh nhỏ rồi trượt qua một phần tư đường dây. Đối thủ bị kéo thẳng người.
+81 — Nàng hạ đầu cung theo đường tên. Ma nữ buông hai tay, tên đi nửa đường. Hai sợi tím và vàng ép sát, đối thủ không còn lối thoát.
+82 — Caelor lao tới, cánh ép ngược. Ma nữ tách khỏi đường dẫn, tên đi ba phần tư quãng đường. Dấu trên ngực đối thủ co về một điểm.
+
+ĐOẠN DUYÊN
+83 — Caelor đẩy mạnh cung xuống trước. Tên có cánh xuyên dấu cuối tại (510, 181). Dây đứt, tim hồng mở đôi cánh trắng giữa tám cánh hoa hồng và tím. GÂY SÁT THƯƠNG kết liễu lần 7. Đối thủ khựng ở giao điểm. Giữ thêm 3 nhịp.
+84 — Nàng tiếp tục hạ vai. Ma nữ bắt đầu mờ đi. Chớp vàng còn đứng dọc qua tim, đối thủ bị đánh bật sang phải.
+85 — Caelor thu khuỷu. Ma nữ trôi lên cao, các cánh hoa nở hết quanh tâm nổ cố định. Đối thủ rời tâm, bắt đầu rơi.
+86 — Nàng đưa cung về gần thân. Chớp dọc tắt, viền tim vàng lớn hiện quanh đôi cánh. Ma nữ nhạt dần, đối thủ tiếp tục rơi.
+87 — Caelor hạ độ cao. Các cánh hoa tách thành hai hàng rơi khỏi tim, ma nữ gần trong suốt. Đối thủ chạm đất.
+88 — Nàng đỡ đà bằng một nhịp cánh. Tim có cánh thu nhỏ, ma nữ còn một bóng mờ phía trên. Đối thủ trượt theo quán tính.
+89 — Caelor về tầm chờ. Phần tim đặc và cánh trắng biến mất, chỉ còn viền vàng và cánh hoa rơi. Đối thủ tiếp tục trượt.
+90 — Nàng nâng nhẹ vai. Bóng ma nữ tan ở cuối khung, các hạt sáng rời xa viền tim. Đối thủ dừng trượt.
+91 — Caelor thả lỏng tay kéo dây. Ô MaNu trống, xóa bóng ma nữ. Vòng tim còn lại tỏa sao nhỏ, đối thủ nằm tại điểm rơi.
+92 — Nàng lùi nhẹ, nâng cánh. Ô MaNu trống. Vài cánh hoa cuối rơi xuống, đối thủ vẫn nằm yên.
+93 — Nàng chỉnh góc cung. Ô MaNu trống. Viền vàng mỏng đi cùng bụi tím, đối thủ còn sống bắt đầu cử động.
+94 — Caelor trở lại trục đứng. Ô MaNu trống. Xóa hết viền tim khi kết thúc khung, đối thủ đã được giải liên kết.
+95 — Nàng ổn định cánh. Hai ô MaNu và hiệu ứng đều trống. Nếu còn máu, đối thủ chống tay đứng dậy.
+96 — Caelor về thế chờ nhìn sang phải. Hai ô MaNu và hiệu ứng trống. Đối thủ chuyển sang trạng thái hồi phục hoặc bị hạ theo lượng máu còn lại.
