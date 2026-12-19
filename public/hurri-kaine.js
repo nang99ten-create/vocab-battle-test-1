@@ -57,13 +57,14 @@ const HK_IDLE = (([ox, oy, w, h, v]) => ({
 }))(HK_DATA.idle);
 const HK_PORTRAIT = HK_ROOT + 'loop/portrait.webp?v=' + HK_DATA.portrait[2];
 
-function hkFrames(layer, move, anchor) {
-  return HK_DATA.moves[move][layer].map((entry, index) => {
+// mid = true reads the RIFE in-betweens (frame NN -> NN+1, file NNm), see tools/build_hurri_mids.py.
+function hkFrames(layer, move, anchor, mid) {
+  return (HK_DATA.moves[move][layer + (mid ? 'Mid' : '')] || []).map((entry, index) => {
     if (!entry) return null;
     const [ox, oy, w, h, v] = entry;
     return {
       w, h, ax: anchor[0] - ox, ay: anchor[1] - oy,
-      src: HK_ROOT + layer + '/' + move + String(index + 1).padStart(2, '0') + '.webp?v=' + v
+      src: HK_ROOT + layer + '/' + move + String(index + 1).padStart(2, '0') + (mid ? 'm' : '') + '.webp?v=' + v
     };
   });
 }
@@ -72,7 +73,9 @@ function hkFrames(layer, move, anchor) {
 const HK_FX_ANCHOR = [HK_IMPACT[0] - HK_DATA.fxCell[0], HK_IMPACT[1] - HK_DATA.fxCell[1]];
 const HK_MOVES = Object.fromEntries(Object.keys(HK_NAMES).map(move => [move, {
   pose: hkFrames('pose', move, HK_DATA.foot),
-  fx: hkFrames('fx', move, HK_FX_ANCHOR)
+  fx: hkFrames('fx', move, HK_FX_ANCHOR),
+  poseMid: hkFrames('pose', move, HK_DATA.foot, true),
+  fxMid: hkFrames('fx', move, HK_FX_ANCHOR, true)
 }]));
 
 (() => {
@@ -185,8 +188,9 @@ async function hkPlay(a, t, result, kind) {
 
   const actor = hkLayer(8);
   const effect = hkLayer(9);
+  const blend = hkLayer(10);   // next effect frame, faded in where no in-between passed QA
   try {
-    const images = [...clip.pose, ...clip.fx].filter(Boolean).map(frame => anhKho(frame.src));
+    const images = [...clip.pose, ...clip.fx, ...clip.poseMid, ...clip.fxMid].filter(Boolean).map(frame => anhKho(frame.src));
     await Promise.all([original.decode(), ...images.map(item => item.p)]);
     if (!live() || holder.firstElementChild !== original) return;
     if (images.some(item => !item.im.naturalWidth)) throw new Error('Hurri Kaine sprite could not be decoded.');
@@ -204,11 +208,11 @@ async function hkPlay(a, t, result, kind) {
     const room_ = direction > 0 ? bounds.width - target.x : target.x;
     const maxPush = Math.max(0, room_ - target.h * .28) / s;
 
-    effect.style.visibility = 'hidden';
+    effect.style.visibility = blend.style.visibility = 'hidden';
     shout(a, HK_NAMES[move], 1);
     SFX.cast();
     hkPlace(actor, clip.pose[0], base.x, base.y, k, direction);
-    field.append(actor, effect);
+    field.append(actor, effect, blend);
     hid(attacker, 1);
     hidden = true;
     enemy.style.transformOrigin = '50% 100%';
@@ -228,13 +232,18 @@ async function hkPlay(a, t, result, kind) {
           // Within a hit frame the hold comes first, then the frame plays on.
           const frame = i + 1 + hkClamp((time - slot.start - slot.hold) / HK_FRAME, 0, 1);
 
-          hkPlace(actor, clip.pose[i], base.x, base.y, k, direction);
+          // Second half of a frame shows the 48 fps in-between when there is one.
+          const late = time - slot.start - slot.hold >= HK_FRAME / 2 && i < schedule.length - 1;
+          hkPlace(actor, (late && clip.poseMid[i]) || clip.pose[i], base.x, base.y, k, direction);
 
           const [from, to] = spec.travel;
           const travel = hkEase(hkClamp((frame - from) / (to - from), 0, 1));
           if (travel > 0 && !whooshed) { whooshed = true; SFX.whoosh?.(); }
-          hkPlace(effect, clip.fx[i], hkLerp(hand.x, chest.x, travel), hkLerp(hand.y, chest.y, travel),
-            hkLerp(k, s, travel), direction);
+          const fxAt = [hkLerp(hand.x, chest.x, travel), hkLerp(hand.y, chest.y, travel), hkLerp(k, s, travel)];
+          const fxMid = late && clip.fxMid[i];
+          hkPlace(effect, fxMid || clip.fx[i], fxAt[0], fxAt[1], fxAt[2], direction);
+          hkPlace(blend, late && !fxMid && clip.fx[i] ? clip.fx[i + 1] : null, fxAt[0], fxAt[1], fxAt[2], direction);
+          blend.style.opacity = '.5';
 
           const [push, lift, tilt] = hkReaction(spec.enemy, frame);
           enemy.style.translate = (direction * Math.min(push, maxPush) * s).toFixed(2) + 'px ' + (-lift * s).toFixed(2) + 'px';
@@ -270,7 +279,7 @@ async function hkPlay(a, t, result, kind) {
         { duration: 280, easing: 'ease-out' }).finished.catch(() => {}).then(() => { enemy.style.transformOrigin = before.origin; });
       else enemy.style.transformOrigin = before.origin;
     }
-    [actor, effect].forEach(img => img.remove());
+    [actor, effect, blend].forEach(img => img.remove());
     if (damaged && result.fatal && live()) showKO();
   }
 }
