@@ -1,0 +1,7235 @@
+{
+  "character": "NYXARIA",
+  "slot": "Rapper 01",
+  "fps": 9,
+  "frame_base": 1,
+  "tick_base": 0,
+  "units": "px, góc trên trái, x sang phải, y xuống dưới. H là chiều cao đứng từ sừng tới gót. offset tính bằng nhịp kể từ lúc vào khung.",
+  "sprite_canvas_px": [
+    1400,
+    720
+  ],
+  "idle": "dang_dung.png",
+  "moves": {
+    "danh_thuong_1": {
+      "name": "Nguyệt Hồn Tiên",
+      "count": 18,
+      "total_ticks": 18,
+      "duration_s": 2.0,
+      "hit_frames": [
+        10
+      ],
+      "code_ranges": [],
+      "frames": [
+        {
+          "frame": 1,
+          "file": "danh_thuong_1/nhan_vat/001.png",
+          "tick": 0,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 400,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            332,
+            189
+          ]
+        },
+        {
+          "frame": 2,
+          "file": "danh_thuong_1/nhan_vat/002.png",
+          "tick": 1,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 400,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -184,
+            190
+          ]
+        },
+        {
+          "frame": 3,
+          "file": "danh_thuong_1/nhan_vat/003.png",
+          "tick": 2,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 400,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -752,
+            190
+          ]
+        },
+        {
+          "frame": 4,
+          "file": "danh_thuong_1/nhan_vat/004.png",
+          "tick": 3,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            685,
+            650
+          ],
+          "height_unit_px": 400,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            503,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            374,
+            -294
+          ]
+        },
+        {
+          "frame": 5,
+          "file": "danh_thuong_1/nhan_vat/005.png",
+          "tick": 4,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            696,
+            650
+          ],
+          "height_unit_px": 400,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            503,
+            512,
+            1010,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -133,
+            -291
+          ]
+        },
+        {
+          "frame": 6,
+          "file": "danh_thuong_1/nhan_vat/006.png",
+          "tick": 5,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            680,
+            650
+          ],
+          "height_unit_px": 400,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            1010,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -669,
+            -293
+          ]
+        },
+        {
+          "frame": 7,
+          "file": "danh_thuong_1/nhan_vat/007.png",
+          "tick": 6,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 382,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/007-009.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            130,
+            197
+          ]
+        },
+        {
+          "frame": 8,
+          "file": "danh_thuong_1/nhan_vat/008.png",
+          "tick": 7,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 382,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/007-009.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            172,
+            -341
+          ]
+        },
+        {
+          "frame": 9,
+          "file": "danh_thuong_1/nhan_vat/009.png",
+          "tick": 8,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 382,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/007-009.png",
+          "sheet_crop_xyxy": [
+            0,
+            1024,
+            1024,
+            1536
+          ],
+          "sheet_to_png_xy": [
+            284,
+            -831
+          ]
+        },
+        {
+          "frame": 10,
+          "file": "danh_thuong_1/nhan_vat/010.png",
+          "tick": 9,
+          "ticks": 1,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 380,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/010-012.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            270,
+            159
+          ]
+        },
+        {
+          "frame": 11,
+          "file": "danh_thuong_1/nhan_vat/011.png",
+          "tick": 10,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 380,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/010-012.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            294,
+            -326
+          ]
+        },
+        {
+          "frame": 12,
+          "file": "danh_thuong_1/nhan_vat/012.png",
+          "tick": 11,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 380,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/010-012.png",
+          "sheet_crop_xyxy": [
+            0,
+            1024,
+            1024,
+            1536
+          ],
+          "sheet_to_png_xy": [
+            226,
+            -848
+          ]
+        },
+        {
+          "frame": 13,
+          "file": "danh_thuong_1/nhan_vat/013.png",
+          "tick": 12,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 425,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            328,
+            183
+          ]
+        },
+        {
+          "frame": 14,
+          "file": "danh_thuong_1/nhan_vat/014.png",
+          "tick": 13,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 425,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -190,
+            184
+          ]
+        },
+        {
+          "frame": 15,
+          "file": "danh_thuong_1/nhan_vat/015.png",
+          "tick": 14,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 425,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -700,
+            183
+          ]
+        },
+        {
+          "frame": 16,
+          "file": "danh_thuong_1/nhan_vat/016.png",
+          "tick": 15,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 425,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            328,
+            -329
+          ]
+        },
+        {
+          "frame": 17,
+          "file": "danh_thuong_1/nhan_vat/017.png",
+          "tick": 16,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 425,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -168,
+            -329
+          ]
+        },
+        {
+          "frame": 18,
+          "file": "danh_thuong_1/nhan_vat/018.png",
+          "tick": 17,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 425,
+          "sheet": "anh_goc/danh_thuong_1/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -698,
+            -329
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "effect": "tu_bong",
+          "anchor": "tay_roi",
+          "size": "small",
+          "frames": [
+            {
+              "file": "danh_thuong_1/hieu_ung/tu_bong_001.png",
+              "frame": 1,
+              "tick": 0,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_1/hieu_ung/charge.png",
+              "cell": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/tu_bong_002.png",
+              "frame": 2,
+              "tick": 1,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_1/hieu_ung/charge.png",
+              "cell": 2
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/tu_bong_003.png",
+              "frame": 3,
+              "tick": 2,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_1/hieu_ung/charge.png",
+              "cell": 3
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/tu_bong_004.png",
+              "frame": 4,
+              "tick": 3,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_1/hieu_ung/charge2.png",
+              "cell": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/tu_bong_005.png",
+              "frame": 5,
+              "tick": 4,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_1/hieu_ung/charge2.png",
+              "cell": 2
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/tu_bong_006.png",
+              "frame": 6,
+              "tick": 5,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_1/hieu_ung/charge2.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "nguyet",
+          "anchor": "roi_den_dich",
+          "size": "large",
+          "frames": [
+            {
+              "file": "danh_thuong_1/hieu_ung/nguyet_001.png",
+              "frame": 7,
+              "tick": 6,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/nguyet_002.png",
+              "frame": 8,
+              "tick": 7,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/nguyet_003.png",
+              "frame": 9,
+              "tick": 8,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/nguyet_004.png",
+              "frame": 10,
+              "tick": 9,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/nguyet_005.png",
+              "frame": 11,
+              "tick": 10,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/nguyet_006.png",
+              "frame": 12,
+              "tick": 11,
+              "offset": 0,
+              "ticks": 1
+            }
+          ],
+          "width_H": [
+            1,
+            1.47,
+            1.9,
+            2.2,
+            2.28,
+            2.36
+          ]
+        },
+        {
+          "effect": "cham",
+          "anchor": "nguc_dich",
+          "size": "small",
+          "frames": [
+            {
+              "file": "danh_thuong_1/hieu_ung/cham_001.png",
+              "frame": 9,
+              "tick": 8,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_1/hieu_ung/hit.png",
+              "cell": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/cham_002.png",
+              "frame": 10,
+              "tick": 9,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_1/hieu_ung/hit.png",
+              "cell": 2
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/cham_003.png",
+              "frame": 11,
+              "tick": 10,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_1/hieu_ung/hit.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "manh",
+          "anchor": "nguc_dich",
+          "size": "small",
+          "frames": [
+            {
+              "file": "danh_thuong_1/hieu_ung/manh_001.png",
+              "frame": 13,
+              "tick": 12,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_1/hieu_ung/chip.png",
+              "cell": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/manh_002.png",
+              "frame": 14,
+              "tick": 13,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_1/hieu_ung/chip.png",
+              "cell": 2
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/manh_003.png",
+              "frame": 15,
+              "tick": 14,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_1/hieu_ung/chip.png",
+              "cell": 3
+            }
+          ]
+        }
+      ]
+    },
+    "danh_thuong_2": {
+      "name": "Gót Gai",
+      "count": 24,
+      "total_ticks": 24,
+      "duration_s": 2.6667,
+      "hit_frames": [
+        12,
+        16,
+        18
+      ],
+      "code_ranges": [],
+      "frames": [
+        {
+          "frame": 1,
+          "file": "danh_thuong_2/nhan_vat/001.png",
+          "tick": 0,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 459,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            315,
+            172
+          ]
+        },
+        {
+          "frame": 2,
+          "file": "danh_thuong_2/nhan_vat/002.png",
+          "tick": 1,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 459,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -199,
+            172
+          ]
+        },
+        {
+          "frame": 3,
+          "file": "danh_thuong_2/nhan_vat/003.png",
+          "tick": 2,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 459,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -700,
+            172
+          ]
+        },
+        {
+          "frame": 4,
+          "file": "danh_thuong_2/nhan_vat/004.png",
+          "tick": 3,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 459,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            366,
+            -346
+          ]
+        },
+        {
+          "frame": 5,
+          "file": "danh_thuong_2/nhan_vat/005.png",
+          "tick": 4,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 459,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -152,
+            -346
+          ]
+        },
+        {
+          "frame": 6,
+          "file": "danh_thuong_2/nhan_vat/006.png",
+          "tick": 5,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 459,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -670,
+            -350
+          ]
+        },
+        {
+          "frame": 7,
+          "file": "danh_thuong_2/nhan_vat/007.png",
+          "tick": 6,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 445,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            324,
+            182
+          ]
+        },
+        {
+          "frame": 8,
+          "file": "danh_thuong_2/nhan_vat/008.png",
+          "tick": 7,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 445,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -165,
+            185
+          ]
+        },
+        {
+          "frame": 9,
+          "file": "danh_thuong_2/nhan_vat/009.png",
+          "tick": 8,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 445,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -682,
+            186
+          ]
+        },
+        {
+          "frame": 10,
+          "file": "danh_thuong_2/nhan_vat/010.png",
+          "tick": 9,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 445,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            329,
+            -337
+          ]
+        },
+        {
+          "frame": 11,
+          "file": "danh_thuong_2/nhan_vat/011.png",
+          "tick": 10,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 445,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -216,
+            -337
+          ]
+        },
+        {
+          "frame": 12,
+          "file": "danh_thuong_2/nhan_vat/012.png",
+          "tick": 11,
+          "ticks": 1,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 445,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -730,
+            -338
+          ]
+        },
+        {
+          "frame": 13,
+          "file": "danh_thuong_2/nhan_vat/013.png",
+          "tick": 12,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 461,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            378,
+            192
+          ]
+        },
+        {
+          "frame": 14,
+          "file": "danh_thuong_2/nhan_vat/014.png",
+          "tick": 13,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 461,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -148,
+            190
+          ]
+        },
+        {
+          "frame": 15,
+          "file": "danh_thuong_2/nhan_vat/015.png",
+          "tick": 14,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 461,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -660,
+            191
+          ]
+        },
+        {
+          "frame": 16,
+          "file": "danh_thuong_2/nhan_vat/016.png",
+          "tick": 15,
+          "ticks": 1,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 461,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            304,
+            -346
+          ]
+        },
+        {
+          "frame": 17,
+          "file": "danh_thuong_2/nhan_vat/017.png",
+          "tick": 16,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 461,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -186,
+            -346
+          ]
+        },
+        {
+          "frame": 18,
+          "file": "danh_thuong_2/nhan_vat/018.png",
+          "tick": 17,
+          "ticks": 1,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 461,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -640,
+            -346
+          ]
+        },
+        {
+          "frame": 19,
+          "file": "danh_thuong_2/nhan_vat/019.png",
+          "tick": 18,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 430,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            338,
+            201
+          ]
+        },
+        {
+          "frame": 20,
+          "file": "danh_thuong_2/nhan_vat/020.png",
+          "tick": 19,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 430,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -187,
+            203
+          ]
+        },
+        {
+          "frame": 21,
+          "file": "danh_thuong_2/nhan_vat/021.png",
+          "tick": 20,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 430,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -662,
+            202
+          ]
+        },
+        {
+          "frame": 22,
+          "file": "danh_thuong_2/nhan_vat/022.png",
+          "tick": 21,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 430,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            326,
+            -316
+          ]
+        },
+        {
+          "frame": 23,
+          "file": "danh_thuong_2/nhan_vat/023.png",
+          "tick": 22,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 430,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -196,
+            -315
+          ]
+        },
+        {
+          "frame": 24,
+          "file": "danh_thuong_2/nhan_vat/024.png",
+          "tick": 23,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 430,
+          "sheet": "anh_goc/danh_thuong_2/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -700,
+            -317
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "effect": "got",
+          "anchor": "got_giay",
+          "size": "small",
+          "frames": [
+            {
+              "file": "danh_thuong_2/hieu_ung/got_001.png",
+              "frame": 9,
+              "tick": 8,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_2/hieu_ung/sole.png",
+              "cell": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/got_002.png",
+              "frame": 10,
+              "tick": 9,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_2/hieu_ung/sole.png",
+              "cell": 2
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/got_003.png",
+              "frame": 11,
+              "tick": 10,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_2/hieu_ung/sole.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "nut",
+          "anchor": "got_den_dich",
+          "size": "large",
+          "frames": [
+            {
+              "file": "danh_thuong_2/hieu_ung/nut_001.png",
+              "frame": 11,
+              "tick": 10,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/nut_002.png",
+              "frame": 12,
+              "tick": 11,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/nut_003.png",
+              "frame": 13,
+              "tick": 12,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/nut_004.png",
+              "frame": 14,
+              "tick": 13,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/nut_005.png",
+              "frame": 15,
+              "tick": 14,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/nut_006.png",
+              "frame": 16,
+              "tick": 15,
+              "offset": 0,
+              "ticks": 1
+            }
+          ],
+          "width_H": [
+            0.45,
+            0.88,
+            1.32,
+            1.76,
+            2,
+            2.18
+          ]
+        },
+        {
+          "effect": "gai",
+          "anchor": "chan_dich",
+          "size": "large",
+          "frames": [
+            {
+              "file": "danh_thuong_2/hieu_ung/gai_001.png",
+              "frame": 14,
+              "tick": 13,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/gai_002.png",
+              "frame": 15,
+              "tick": 14,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/gai_003.png",
+              "frame": 16,
+              "tick": 15,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/gai_004.png",
+              "frame": 17,
+              "tick": 16,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/gai_005.png",
+              "frame": 18,
+              "tick": 17,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/gai_006.png",
+              "frame": 19,
+              "tick": 18,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/gai_007.png",
+              "frame": 20,
+              "tick": 19,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/gai_008.png",
+              "frame": 21,
+              "tick": 20,
+              "offset": 0,
+              "ticks": 1
+            }
+          ],
+          "height_H": [
+            0.18,
+            0.37,
+            0.65,
+            0.91,
+            1.1,
+            1.32,
+            1.27,
+            1.15
+          ]
+        },
+        {
+          "effect": "hoa",
+          "anchor": "nguc_dich",
+          "size": "small",
+          "frames": [
+            {
+              "file": "danh_thuong_2/hieu_ung/hoa_001.png",
+              "frame": 20,
+              "tick": 19,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_2/hieu_ung/bloom.png",
+              "cell": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/hoa_002.png",
+              "frame": 21,
+              "tick": 20,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_2/hieu_ung/bloom.png",
+              "cell": 2
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/hoa_003.png",
+              "frame": 22,
+              "tick": 21,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_2/hieu_ung/bloom.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "canh",
+          "anchor": "nguc_dich",
+          "size": "small",
+          "frames": [
+            {
+              "file": "danh_thuong_2/hieu_ung/canh_001.png",
+              "frame": 22,
+              "tick": 21,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_2/hieu_ung/petal.png",
+              "cell": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/canh_002.png",
+              "frame": 23,
+              "tick": 22,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_2/hieu_ung/petal.png",
+              "cell": 2
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/canh_003.png",
+              "frame": 24,
+              "tick": 23,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_2/hieu_ung/petal.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "dom",
+          "anchor": "chan_dich",
+          "size": "small",
+          "frames": [
+            {
+              "file": "danh_thuong_2/hieu_ung/dom_001.png",
+              "frame": 22,
+              "tick": 21,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_2/hieu_ung/mote.png",
+              "cell": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/dom_002.png",
+              "frame": 23,
+              "tick": 22,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_2/hieu_ung/mote.png",
+              "cell": 2
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/dom_003.png",
+              "frame": 24,
+              "tick": 23,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/danh_thuong_2/hieu_ung/mote.png",
+              "cell": 3
+            }
+          ]
+        }
+      ]
+    },
+    "lien_kich": {
+      "name": "Ngục Vườn Gai Đen",
+      "count": 66,
+      "total_ticks": 73,
+      "duration_s": 8.1111,
+      "hit_frames": [
+        12,
+        24,
+        27,
+        30,
+        33,
+        38,
+        48,
+        51,
+        54,
+        57,
+        59,
+        66
+      ],
+      "code_ranges": [
+        [
+          11,
+          24
+        ],
+        [
+          39,
+          48
+        ],
+        [
+          61,
+          66
+        ]
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "file": "lien_kich/nhan_vat/001.png",
+          "tick": 0,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 462,
+          "sheet": "anh_goc/lien_kich/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            316,
+            168
+          ],
+          "dash_progress": 0
+        },
+        {
+          "frame": 2,
+          "file": "lien_kich/nhan_vat/002.png",
+          "tick": 1,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 462,
+          "sheet": "anh_goc/lien_kich/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -194,
+            177
+          ],
+          "dash_progress": 0
+        },
+        {
+          "frame": 3,
+          "file": "lien_kich/nhan_vat/003.png",
+          "tick": 2,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 462,
+          "sheet": "anh_goc/lien_kich/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -710,
+            179
+          ],
+          "dash_progress": 0.01
+        },
+        {
+          "frame": 4,
+          "file": "lien_kich/nhan_vat/004.png",
+          "tick": 3,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 462,
+          "sheet": "anh_goc/lien_kich/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            320,
+            -301
+          ],
+          "dash_progress": 0.04
+        },
+        {
+          "frame": 5,
+          "file": "lien_kich/nhan_vat/005.png",
+          "tick": 4,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 462,
+          "sheet": "anh_goc/lien_kich/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1020,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            22,
+            -297
+          ],
+          "dash_progress": 0.12
+        },
+        {
+          "frame": 6,
+          "file": "lien_kich/nhan_vat/006.png",
+          "tick": 5,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 462,
+          "sheet": "anh_goc/lien_kich/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            1020,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -442,
+            -243
+          ],
+          "dash_progress": 0.27
+        },
+        {
+          "frame": 7,
+          "file": "lien_kich/nhan_vat/007.png",
+          "tick": 6,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 390,
+          "sheet": "anh_goc/lien_kich/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            382,
+            202
+          ],
+          "dash_progress": 0.49
+        },
+        {
+          "frame": 8,
+          "file": "lien_kich/nhan_vat/008.png",
+          "tick": 7,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 390,
+          "sheet": "anh_goc/lien_kich/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -80,
+            206
+          ],
+          "dash_progress": 0.72
+        },
+        {
+          "frame": 9,
+          "file": "lien_kich/nhan_vat/009.png",
+          "tick": 8,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 390,
+          "sheet": "anh_goc/lien_kich/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -586,
+            206
+          ],
+          "dash_progress": 0.9
+        },
+        {
+          "frame": 10,
+          "file": "lien_kich/nhan_vat/010.png",
+          "tick": 9,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 390,
+          "sheet": "anh_goc/lien_kich/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            394,
+            -300
+          ],
+          "dash_progress": 1.0
+        },
+        {
+          "frame": 11,
+          "file": "lien_kich/nhan_vat/011.png",
+          "tick": 10,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 390,
+          "sheet": "anh_goc/lien_kich/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -158,
+            -301
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              622,
+              389
+            ],
+            "grip_palm": [
+              598,
+              409
+            ],
+            "free_palm": [
+              752,
+              515
+            ]
+          }
+        },
+        {
+          "frame": 12,
+          "file": "lien_kich/nhan_vat/012.png",
+          "tick": 11,
+          "ticks": 1,
+          "hit": true,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 390,
+          "sheet": "anh_goc/lien_kich/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -644,
+            -302
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              872,
+              442
+            ],
+            "grip_palm": [
+              846,
+              444
+            ],
+            "free_palm": [
+              576,
+              492
+            ]
+          }
+        },
+        {
+          "frame": 13,
+          "file": "lien_kich/nhan_vat/013.png",
+          "tick": 12,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 414,
+          "sheet": "anh_goc/lien_kich/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            328,
+            184
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              822,
+              338
+            ],
+            "grip_palm": [
+              786,
+              342
+            ],
+            "free_palm": [
+              696,
+              412
+            ]
+          }
+        },
+        {
+          "frame": 14,
+          "file": "lien_kich/nhan_vat/014.png",
+          "tick": 13,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 414,
+          "sheet": "anh_goc/lien_kich/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -186,
+            185
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              802,
+              399
+            ],
+            "grip_palm": [
+              764,
+              383
+            ],
+            "free_palm": [
+              652,
+              427
+            ]
+          }
+        },
+        {
+          "frame": 15,
+          "file": "lien_kich/nhan_vat/015.png",
+          "tick": 14,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 414,
+          "sheet": "anh_goc/lien_kich/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -699,
+            185
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              789,
+              435
+            ],
+            "grip_palm": [
+              755,
+              417
+            ],
+            "free_palm": [
+              653,
+              433
+            ]
+          }
+        },
+        {
+          "frame": 16,
+          "file": "lien_kich/nhan_vat/016.png",
+          "tick": 15,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 414,
+          "sheet": "anh_goc/lien_kich/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            332,
+            -326
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              774,
+              440
+            ],
+            "grip_palm": [
+              738,
+              424
+            ],
+            "free_palm": [
+              644,
+              432
+            ]
+          }
+        },
+        {
+          "frame": 17,
+          "file": "lien_kich/nhan_vat/017.png",
+          "tick": 16,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 414,
+          "sheet": "anh_goc/lien_kich/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -182,
+            -326
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              716,
+              430
+            ],
+            "grip_palm": [
+              682,
+              420
+            ],
+            "free_palm": [
+              596,
+              422
+            ]
+          }
+        },
+        {
+          "frame": 18,
+          "file": "lien_kich/nhan_vat/018.png",
+          "tick": 17,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 414,
+          "sheet": "anh_goc/lien_kich/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -706,
+            -326
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              676,
+              426
+            ],
+            "grip_palm": [
+              648,
+              436
+            ],
+            "free_palm": [
+              564,
+              444
+            ]
+          }
+        },
+        {
+          "frame": 19,
+          "file": "lien_kich/nhan_vat/019.png",
+          "tick": 18,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 435,
+          "sheet": "anh_goc/lien_kich/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            484
+          ],
+          "sheet_to_png_xy": [
+            323,
+            196
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              729,
+              512
+            ],
+            "grip_palm": [
+              693,
+              502
+            ],
+            "free_palm": [
+              539,
+              482
+            ]
+          }
+        },
+        {
+          "frame": 20,
+          "file": "lien_kich/nhan_vat/020.png",
+          "tick": 19,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 435,
+          "sheet": "anh_goc/lien_kich/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            484
+          ],
+          "sheet_to_png_xy": [
+            -188,
+            196
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              750,
+              376
+            ],
+            "grip_palm": [
+              714,
+              382
+            ],
+            "free_palm": [
+              534,
+              446
+            ]
+          }
+        },
+        {
+          "frame": 21,
+          "file": "lien_kich/nhan_vat/021.png",
+          "tick": 20,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 435,
+          "sheet": "anh_goc/lien_kich/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            484
+          ],
+          "sheet_to_png_xy": [
+            -698,
+            196
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              738,
+              310
+            ],
+            "grip_palm": [
+              702,
+              328
+            ],
+            "free_palm": [
+              540,
+              432
+            ]
+          }
+        },
+        {
+          "frame": 22,
+          "file": "lien_kich/nhan_vat/022.png",
+          "tick": 21,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 435,
+          "sheet": "anh_goc/lien_kich/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            0,
+            484,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            302,
+            -339
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              648,
+              231
+            ],
+            "grip_palm": [
+              624,
+              249
+            ],
+            "free_palm": [
+              530,
+              429
+            ]
+          }
+        },
+        {
+          "frame": 23,
+          "file": "lien_kich/nhan_vat/023.png",
+          "tick": 22,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 435,
+          "sheet": "anh_goc/lien_kich/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            512,
+            484,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -194,
+            -339
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              686,
+              197
+            ],
+            "grip_palm": [
+              660,
+              223
+            ],
+            "free_palm": [
+              540,
+              429
+            ]
+          }
+        },
+        {
+          "frame": 24,
+          "file": "lien_kich/nhan_vat/024.png",
+          "tick": 23,
+          "ticks": 1,
+          "hit": true,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 435,
+          "sheet": "anh_goc/lien_kich/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            1024,
+            484,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -706,
+            -339
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              610,
+              151
+            ],
+            "grip_palm": [
+              608,
+              189
+            ],
+            "free_palm": [
+              538,
+              431
+            ]
+          }
+        },
+        {
+          "frame": 25,
+          "file": "lien_kich/nhan_vat/025.png",
+          "tick": 24,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 455,
+          "sheet": "anh_goc/lien_kich/nhan_vat/025-027.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            1024,
+            515
+          ],
+          "sheet_to_png_xy": [
+            103,
+            135
+          ]
+        },
+        {
+          "frame": 26,
+          "file": "lien_kich/nhan_vat/026.png",
+          "tick": 25,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 455,
+          "sheet": "anh_goc/lien_kich/nhan_vat/025-027.png",
+          "sheet_crop_xyxy": [
+            0,
+            515,
+            1024,
+            1054
+          ],
+          "sheet_to_png_xy": [
+            100,
+            -403
+          ]
+        },
+        {
+          "frame": 27,
+          "file": "lien_kich/nhan_vat/027.png",
+          "tick": 26,
+          "ticks": 1,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 455,
+          "sheet": "anh_goc/lien_kich/nhan_vat/025-027.png",
+          "sheet_crop_xyxy": [
+            0,
+            1054,
+            1024,
+            1536
+          ],
+          "sheet_to_png_xy": [
+            282,
+            -862
+          ]
+        },
+        {
+          "frame": 28,
+          "file": "lien_kich/nhan_vat/028.png",
+          "tick": 27,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 437,
+          "sheet": "anh_goc/lien_kich/nhan_vat/028-030.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            98,
+            240
+          ]
+        },
+        {
+          "frame": 29,
+          "file": "lien_kich/nhan_vat/029.png",
+          "tick": 28,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 437,
+          "sheet": "anh_goc/lien_kich/nhan_vat/028-030.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            1024,
+            921
+          ],
+          "sheet_to_png_xy": [
+            376,
+            -246
+          ]
+        },
+        {
+          "frame": 30,
+          "file": "lien_kich/nhan_vat/030.png",
+          "tick": 29,
+          "ticks": 1,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 437,
+          "sheet": "anh_goc/lien_kich/nhan_vat/028-030.png",
+          "sheet_crop_xyxy": [
+            0,
+            921,
+            1024,
+            1536
+          ],
+          "sheet_to_png_xy": [
+            216,
+            -839
+          ]
+        },
+        {
+          "frame": 31,
+          "file": "lien_kich/nhan_vat/031.png",
+          "tick": 30,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 457,
+          "sheet": "anh_goc/lien_kich/nhan_vat/031-033.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            46,
+            173
+          ]
+        },
+        {
+          "frame": 32,
+          "file": "lien_kich/nhan_vat/032.png",
+          "tick": 31,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            760,
+            650
+          ],
+          "height_unit_px": 457,
+          "sheet": "anh_goc/lien_kich/nhan_vat/031-033.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            110,
+            -349
+          ]
+        },
+        {
+          "frame": 33,
+          "file": "lien_kich/nhan_vat/033.png",
+          "tick": 32,
+          "ticks": 1,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 457,
+          "sheet": "anh_goc/lien_kich/nhan_vat/031-033.png",
+          "sheet_crop_xyxy": [
+            0,
+            1024,
+            1024,
+            1536
+          ],
+          "sheet_to_png_xy": [
+            133,
+            -859
+          ]
+        },
+        {
+          "frame": 34,
+          "file": "lien_kich/nhan_vat/034.png",
+          "tick": 33,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            493,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/lien_kich/nhan_vat/034-036.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            1024,
+            478
+          ],
+          "sheet_to_png_xy": [
+            118,
+            263
+          ],
+          "jump_y_H": 0
+        },
+        {
+          "frame": 35,
+          "file": "lien_kich/nhan_vat/035.png",
+          "tick": 34,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/lien_kich/nhan_vat/034-036.png",
+          "sheet_crop_xyxy": [
+            0,
+            478,
+            1024,
+            972
+          ],
+          "sheet_to_png_xy": [
+            198,
+            -275
+          ],
+          "jump_y_H": -0.18
+        },
+        {
+          "frame": 36,
+          "file": "lien_kich/nhan_vat/036.png",
+          "tick": 35,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            875,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/lien_kich/nhan_vat/034-036.png",
+          "sheet_crop_xyxy": [
+            0,
+            972,
+            1024,
+            1536
+          ],
+          "sheet_to_png_xy": [
+            390,
+            -833
+          ],
+          "jump_y_H": -0.47
+        },
+        {
+          "frame": 37,
+          "file": "lien_kich/nhan_vat/037.png",
+          "tick": 36,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            744,
+            650
+          ],
+          "height_unit_px": 545,
+          "sheet": "anh_goc/lien_kich/nhan_vat/037-038.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            1254,
+            627
+          ],
+          "sheet_to_png_xy": [
+            104,
+            123
+          ],
+          "jump_y_H": -0.53
+        },
+        {
+          "frame": 38,
+          "file": "lien_kich/nhan_vat/038.png",
+          "tick": 37,
+          "ticks": 1,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            387,
+            650
+          ],
+          "height_unit_px": 545,
+          "sheet": "anh_goc/lien_kich/nhan_vat/037-038.png",
+          "sheet_crop_xyxy": [
+            0,
+            627,
+            1254,
+            1254
+          ],
+          "sheet_to_png_xy": [
+            -121,
+            -560
+          ],
+          "jump_y_H": -0.23
+        },
+        {
+          "frame": 39,
+          "file": "lien_kich/nhan_vat/039.png",
+          "tick": 38,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 456,
+          "sheet": "anh_goc/lien_kich/nhan_vat/039-044.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            360,
+            203
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              718,
+              579
+            ],
+            "grip_palm": [
+              680,
+              563
+            ],
+            "free_palm": [
+              650,
+              593
+            ]
+          },
+          "jump_y_H": 0
+        },
+        {
+          "frame": 40,
+          "file": "lien_kich/nhan_vat/040.png",
+          "tick": 39,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 456,
+          "sheet": "anh_goc/lien_kich/nhan_vat/039-044.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -160,
+            208
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              756,
+              634
+            ],
+            "grip_palm": [
+              716,
+              616
+            ],
+            "free_palm": [
+              666,
+              616
+            ]
+          },
+          "jump_y_H": 0
+        },
+        {
+          "frame": 41,
+          "file": "lien_kich/nhan_vat/041.png",
+          "tick": 40,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 456,
+          "sheet": "anh_goc/lien_kich/nhan_vat/039-044.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -670,
+            204
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              752,
+              636
+            ],
+            "grip_palm": [
+              716,
+              630
+            ],
+            "free_palm": [
+              670,
+              634
+            ]
+          }
+        },
+        {
+          "frame": 42,
+          "file": "lien_kich/nhan_vat/042.png",
+          "tick": 41,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 456,
+          "sheet": "anh_goc/lien_kich/nhan_vat/039-044.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            352,
+            -315
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              750,
+              563
+            ],
+            "grip_palm": [
+              734,
+              565
+            ],
+            "free_palm": [
+              674,
+              563
+            ]
+          }
+        },
+        {
+          "frame": 43,
+          "file": "lien_kich/nhan_vat/043.png",
+          "tick": 42,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 456,
+          "sheet": "anh_goc/lien_kich/nhan_vat/039-044.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -150,
+            -317
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              744,
+              459
+            ],
+            "grip_palm": [
+              722,
+              465
+            ],
+            "free_palm": [
+              648,
+              469
+            ]
+          }
+        },
+        {
+          "frame": 44,
+          "file": "lien_kich/nhan_vat/044.png",
+          "tick": 43,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 456,
+          "sheet": "anh_goc/lien_kich/nhan_vat/039-044.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -711,
+            -323
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              725,
+              371
+            ],
+            "grip_palm": [
+              701,
+              381
+            ],
+            "free_palm": [
+              591,
+              379
+            ]
+          }
+        },
+        {
+          "frame": 45,
+          "file": "lien_kich/nhan_vat/045.png",
+          "tick": 44,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/lien_kich/nhan_vat/045-050.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            296,
+            192
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              680,
+              362
+            ],
+            "grip_palm": [
+              652,
+              374
+            ],
+            "free_palm": [
+              570,
+              380
+            ]
+          }
+        },
+        {
+          "frame": 46,
+          "file": "lien_kich/nhan_vat/046.png",
+          "tick": 45,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/lien_kich/nhan_vat/045-050.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -216,
+            192
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              672,
+              304
+            ],
+            "grip_palm": [
+              664,
+              318
+            ],
+            "free_palm": [
+              550,
+              328
+            ]
+          }
+        },
+        {
+          "frame": 47,
+          "file": "lien_kich/nhan_vat/047.png",
+          "tick": 46,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/lien_kich/nhan_vat/045-050.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -729,
+            192
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              629,
+              276
+            ],
+            "grip_palm": [
+              649,
+              290
+            ],
+            "free_palm": [
+              537,
+              280
+            ]
+          }
+        },
+        {
+          "frame": 48,
+          "file": "lien_kich/nhan_vat/048.png",
+          "tick": 47,
+          "ticks": 1,
+          "hit": true,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/lien_kich/nhan_vat/045-050.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            296,
+            -320
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              622,
+              200
+            ],
+            "grip_palm": [
+              640,
+              220
+            ],
+            "free_palm": [
+              502,
+              220
+            ]
+          }
+        },
+        {
+          "frame": 49,
+          "file": "lien_kich/nhan_vat/049.png",
+          "tick": 48,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/lien_kich/nhan_vat/045-050.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -216,
+            -320
+          ]
+        },
+        {
+          "frame": 50,
+          "file": "lien_kich/nhan_vat/050.png",
+          "tick": 49,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/lien_kich/nhan_vat/045-050.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -728,
+            -319
+          ]
+        },
+        {
+          "frame": 51,
+          "file": "lien_kich/nhan_vat/051.png",
+          "tick": 50,
+          "ticks": 1,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 440,
+          "sheet": "anh_goc/lien_kich/nhan_vat/051-056.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            308,
+            193
+          ]
+        },
+        {
+          "frame": 52,
+          "file": "lien_kich/nhan_vat/052.png",
+          "tick": 51,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 440,
+          "sheet": "anh_goc/lien_kich/nhan_vat/051-056.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -210,
+            193
+          ]
+        },
+        {
+          "frame": 53,
+          "file": "lien_kich/nhan_vat/053.png",
+          "tick": 52,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 440,
+          "sheet": "anh_goc/lien_kich/nhan_vat/051-056.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -724,
+            193
+          ]
+        },
+        {
+          "frame": 54,
+          "file": "lien_kich/nhan_vat/054.png",
+          "tick": 53,
+          "ticks": 1,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 440,
+          "sheet": "anh_goc/lien_kich/nhan_vat/051-056.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            300,
+            -320
+          ]
+        },
+        {
+          "frame": 55,
+          "file": "lien_kich/nhan_vat/055.png",
+          "tick": 54,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 440,
+          "sheet": "anh_goc/lien_kich/nhan_vat/051-056.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -220,
+            -319
+          ]
+        },
+        {
+          "frame": 56,
+          "file": "lien_kich/nhan_vat/056.png",
+          "tick": 55,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 440,
+          "sheet": "anh_goc/lien_kich/nhan_vat/051-056.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -716,
+            -322
+          ]
+        },
+        {
+          "frame": 57,
+          "file": "lien_kich/nhan_vat/057.png",
+          "tick": 56,
+          "ticks": 1,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            654,
+            650
+          ],
+          "height_unit_px": 535,
+          "sheet": "anh_goc/lien_kich/nhan_vat/057-058.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            1254,
+            627
+          ],
+          "sheet_to_png_xy": [
+            -70,
+            113
+          ]
+        },
+        {
+          "frame": 58,
+          "file": "lien_kich/nhan_vat/058.png",
+          "tick": 57,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 535,
+          "sheet": "anh_goc/lien_kich/nhan_vat/057-058.png",
+          "sheet_crop_xyxy": [
+            0,
+            627,
+            1254,
+            1254
+          ],
+          "sheet_to_png_xy": [
+            -82,
+            -594
+          ]
+        },
+        {
+          "frame": 59,
+          "file": "lien_kich/nhan_vat/059.png",
+          "tick": 58,
+          "ticks": 1,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            533,
+            650
+          ],
+          "height_unit_px": 515,
+          "sheet": "anh_goc/lien_kich/nhan_vat/059-060.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            1254,
+            627
+          ],
+          "sheet_to_png_xy": [
+            133,
+            96
+          ]
+        },
+        {
+          "frame": 60,
+          "file": "lien_kich/nhan_vat/060.png",
+          "tick": 59,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 515,
+          "sheet": "anh_goc/lien_kich/nhan_vat/059-060.png",
+          "sheet_crop_xyxy": [
+            0,
+            627,
+            1254,
+            1254
+          ],
+          "sheet_to_png_xy": [
+            80,
+            -560
+          ]
+        },
+        {
+          "frame": 61,
+          "file": "lien_kich/nhan_vat/061.png",
+          "tick": 60,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 454,
+          "sheet": "anh_goc/lien_kich/nhan_vat/061-066.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            296,
+            174
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              532,
+              428
+            ],
+            "grip_palm": [
+              508,
+              414
+            ],
+            "free_palm": [
+              696,
+              394
+            ]
+          }
+        },
+        {
+          "frame": 62,
+          "file": "lien_kich/nhan_vat/062.png",
+          "tick": 61,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 454,
+          "sheet": "anh_goc/lien_kich/nhan_vat/061-066.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -212,
+            175
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              560,
+              431
+            ],
+            "grip_palm": [
+              532,
+              417
+            ],
+            "free_palm": [
+              674,
+              405
+            ]
+          }
+        },
+        {
+          "frame": 63,
+          "file": "lien_kich/nhan_vat/063.png",
+          "tick": 62,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 454,
+          "sheet": "anh_goc/lien_kich/nhan_vat/061-066.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -723,
+            179
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              561,
+              435
+            ],
+            "grip_palm": [
+              533,
+              421
+            ],
+            "free_palm": [
+              653,
+              421
+            ]
+          }
+        },
+        {
+          "frame": 64,
+          "file": "lien_kich/nhan_vat/064.png",
+          "tick": 63,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 454,
+          "sheet": "anh_goc/lien_kich/nhan_vat/061-066.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            289,
+            -333
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              563,
+              433
+            ],
+            "grip_palm": [
+              531,
+              421
+            ],
+            "free_palm": [
+              673,
+              219
+            ]
+          }
+        },
+        {
+          "frame": 65,
+          "file": "lien_kich/nhan_vat/065.png",
+          "tick": 64,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 454,
+          "sheet": "anh_goc/lien_kich/nhan_vat/061-066.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -212,
+            -333
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              562,
+              433
+            ],
+            "grip_palm": [
+              530,
+              421
+            ],
+            "free_palm": [
+              662,
+              221
+            ]
+          }
+        },
+        {
+          "frame": 66,
+          "file": "lien_kich/nhan_vat/066.png",
+          "tick": 65,
+          "ticks": 8,
+          "hit": true,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 454,
+          "sheet": "anh_goc/lien_kich/nhan_vat/061-066.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -723,
+            -333
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              569,
+              433
+            ],
+            "grip_palm": [
+              531,
+              421
+            ],
+            "free_palm": [
+              655,
+              209
+            ]
+          }
+        }
+      ],
+      "effects": [
+        {
+          "effect": "khoi",
+          "anchor": "chan_nyx",
+          "size": "small",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/khoi_001.png",
+              "frame": 3,
+              "tick": 2,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark1.png",
+              "cell": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/khoi_002.png",
+              "frame": 4,
+              "tick": 3,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark1.png",
+              "cell": 2
+            },
+            {
+              "file": "lien_kich/hieu_ung/khoi_003.png",
+              "frame": 5,
+              "tick": 4,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark1.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "luot",
+          "anchor": "duong_luot",
+          "size": "large",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/luot_001.png",
+              "frame": 6,
+              "tick": 5,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/luot_002.png",
+              "frame": 7,
+              "tick": 6,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/luot_003.png",
+              "frame": 8,
+              "tick": 7,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/luot_004.png",
+              "frame": 9,
+              "tick": 8,
+              "offset": 0,
+              "ticks": 1
+            }
+          ]
+        },
+        {
+          "effect": "mat",
+          "anchor": "mat_nyx",
+          "size": "small",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/mat_001.png",
+              "frame": 22,
+              "tick": 21,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark2.png",
+              "cell": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/mat_002.png",
+              "frame": 23,
+              "tick": 22,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark2.png",
+              "cell": 2
+            },
+            {
+              "file": "lien_kich/hieu_ung/mat_003.png",
+              "frame": 24,
+              "tick": 23,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark2.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "ngang",
+          "anchor": "nguc_dich",
+          "size": "large",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/ngang_001.png",
+              "frame": 26,
+              "tick": 25,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/ngang_002.png",
+              "frame": 27,
+              "tick": 26,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/ngang_003.png",
+              "frame": 28,
+              "tick": 27,
+              "offset": 0,
+              "ticks": 1
+            }
+          ]
+        },
+        {
+          "effect": "cheo",
+          "anchor": "nguc_dich",
+          "size": "large",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/cheo_001.png",
+              "frame": 29,
+              "tick": 28,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/cheo_002.png",
+              "frame": 30,
+              "tick": 29,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/cheo_003.png",
+              "frame": 31,
+              "tick": 30,
+              "offset": 0,
+              "ticks": 1
+            }
+          ]
+        },
+        {
+          "effect": "duoi",
+          "anchor": "eo_dich",
+          "size": "large",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/duoi_001.png",
+              "frame": 32,
+              "tick": 31,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/duoi_002.png",
+              "frame": 33,
+              "tick": 32,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/duoi_003.png",
+              "frame": 34,
+              "tick": 33,
+              "offset": 0,
+              "ticks": 1
+            }
+          ]
+        },
+        {
+          "effect": "bo",
+          "anchor": "chan_dich",
+          "size": "large",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/bo_001.png",
+              "frame": 37,
+              "tick": 36,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/bo_002.png",
+              "frame": 38,
+              "tick": 37,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/bo_003.png",
+              "frame": 39,
+              "tick": 38,
+              "offset": 0,
+              "ticks": 1
+            }
+          ]
+        },
+        {
+          "effect": "dap",
+          "anchor": "chan_nyx",
+          "size": "small",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/dap_001.png",
+              "frame": 39,
+              "tick": 38,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark3.png",
+              "cell": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/dap_002.png",
+              "frame": 40,
+              "tick": 39,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark3.png",
+              "cell": 2
+            },
+            {
+              "file": "lien_kich/hieu_ung/dap_003.png",
+              "frame": 41,
+              "tick": 40,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark3.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "lua",
+          "anchor": "chan_dich",
+          "size": "small",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/lua_001.png",
+              "frame": 45,
+              "tick": 44,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark4.png",
+              "cell": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/lua_002.png",
+              "frame": 46,
+              "tick": 45,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark4.png",
+              "cell": 2
+            },
+            {
+              "file": "lien_kich/hieu_ung/lua_003.png",
+              "frame": 47,
+              "tick": 46,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark4.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "bong_1",
+          "anchor": "trai_phai",
+          "size": "small",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/bong_1_001.png",
+              "frame": 49,
+              "tick": 48,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/ghost1.png",
+              "cell": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/bong_1_002.png",
+              "frame": 50,
+              "tick": 49,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/ghost1.png",
+              "cell": 2
+            },
+            {
+              "file": "lien_kich/hieu_ung/bong_1_003.png",
+              "frame": 51,
+              "tick": 50,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/ghost1.png",
+              "cell": 3
+            },
+            {
+              "file": "lien_kich/hieu_ung/bong_1_004.png",
+              "frame": 52,
+              "tick": 51,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/ghost4.png",
+              "cell": 1
+            }
+          ],
+          "path_H": [
+            [
+              -1.15,
+              0
+            ],
+            [
+              -0.53,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0.88,
+              0
+            ]
+          ]
+        },
+        {
+          "effect": "bong_2",
+          "anchor": "tren_phai_xuong_trai",
+          "size": "small",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/bong_2_001.png",
+              "frame": 52,
+              "tick": 51,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/ghost2.png",
+              "cell": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/bong_2_002.png",
+              "frame": 53,
+              "tick": 52,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/ghost2.png",
+              "cell": 2
+            },
+            {
+              "file": "lien_kich/hieu_ung/bong_2_003.png",
+              "frame": 54,
+              "tick": 53,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/ghost2.png",
+              "cell": 3
+            },
+            {
+              "file": "lien_kich/hieu_ung/bong_2_004.png",
+              "frame": 55,
+              "tick": 54,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/ghost4.png",
+              "cell": 2
+            }
+          ],
+          "path_H": [
+            [
+              0.92,
+              -0.82
+            ],
+            [
+              0.48,
+              -0.45
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -0.68,
+              0.56
+            ]
+          ]
+        },
+        {
+          "effect": "bong_3",
+          "anchor": "duoi_trai_len_phai",
+          "size": "small",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/bong_3_001.png",
+              "frame": 55,
+              "tick": 54,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/ghost3.png",
+              "cell": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/bong_3_002.png",
+              "frame": 56,
+              "tick": 55,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/ghost3.png",
+              "cell": 2
+            },
+            {
+              "file": "lien_kich/hieu_ung/bong_3_003.png",
+              "frame": 57,
+              "tick": 56,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/ghost3.png",
+              "cell": 3
+            },
+            {
+              "file": "lien_kich/hieu_ung/bong_3_004.png",
+              "frame": 58,
+              "tick": 57,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/ghost4.png",
+              "cell": 3
+            }
+          ],
+          "path_H": [
+            [
+              -0.87,
+              0.65
+            ],
+            [
+              -0.4,
+              0.33
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0.92,
+              -0.71
+            ]
+          ]
+        },
+        {
+          "effect": "quat_cuoi",
+          "anchor": "nguc_dich",
+          "size": "large",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/quat_cuoi_001.png",
+              "frame": 58,
+              "tick": 57,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/quat_cuoi_002.png",
+              "frame": 59,
+              "tick": 58,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/quat_cuoi_003.png",
+              "frame": 60,
+              "tick": 59,
+              "offset": 0,
+              "ticks": 1
+            }
+          ]
+        },
+        {
+          "effect": "tia",
+          "anchor": "nguc_dich",
+          "size": "small",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/tia_001.png",
+              "frame": 58,
+              "tick": 57,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark5.png",
+              "cell": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/tia_002.png",
+              "frame": 59,
+              "tick": 58,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark5.png",
+              "cell": 2
+            },
+            {
+              "file": "lien_kich/hieu_ung/tia_003.png",
+              "frame": 60,
+              "tick": 59,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/lien_kich/hieu_ung/spark5.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "bao_hoa",
+          "anchor": "tam_long",
+          "size": "large",
+          "frames": [
+            {
+              "file": "lien_kich/hieu_ung/bao_hoa_001.png",
+              "frame": 66,
+              "tick": 65,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/bao_hoa_002.png",
+              "frame": 66,
+              "tick": 66,
+              "offset": 1,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/bao_hoa_003.png",
+              "frame": 66,
+              "tick": 67,
+              "offset": 2,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/bao_hoa_004.png",
+              "frame": 66,
+              "tick": 68,
+              "offset": 3,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/bao_hoa_005.png",
+              "frame": 66,
+              "tick": 69,
+              "offset": 4,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/bao_hoa_006.png",
+              "frame": 66,
+              "tick": 70,
+              "offset": 5,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/bao_hoa_007.png",
+              "frame": 66,
+              "tick": 71,
+              "offset": 6,
+              "ticks": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/bao_hoa_008.png",
+              "frame": 66,
+              "tick": 72,
+              "offset": 7,
+              "ticks": 1
+            }
+          ],
+          "width_H": [
+            1.2,
+            1.5,
+            1.87,
+            2.27,
+            2.52,
+            2.73,
+            2.88,
+            3.05
+          ]
+        }
+      ]
+    },
+    "ket_lieu": {
+      "name": "Ngai Vương Vĩnh Dạ",
+      "count": 72,
+      "total_ticks": 103,
+      "duration_s": 11.4444,
+      "hit_frames": [
+        30,
+        36,
+        47,
+        54,
+        60,
+        69
+      ],
+      "code_ranges": [
+        [
+          25,
+          36
+        ],
+        [
+          45,
+          48
+        ]
+      ],
+      "frames": [
+        {
+          "frame": 1,
+          "file": "ket_lieu/nhan_vat/001.png",
+          "tick": 0,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            310,
+            172
+          ]
+        },
+        {
+          "frame": 2,
+          "file": "ket_lieu/nhan_vat/002.png",
+          "tick": 1,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -202,
+            172
+          ]
+        },
+        {
+          "frame": 3,
+          "file": "ket_lieu/nhan_vat/003.png",
+          "tick": 2,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -714,
+            172
+          ]
+        },
+        {
+          "frame": 4,
+          "file": "ket_lieu/nhan_vat/004.png",
+          "tick": 3,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            310,
+            -340
+          ]
+        },
+        {
+          "frame": 5,
+          "file": "ket_lieu/nhan_vat/005.png",
+          "tick": 4,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -202,
+            -340
+          ]
+        },
+        {
+          "frame": 6,
+          "file": "ket_lieu/nhan_vat/006.png",
+          "tick": 5,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 436,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/001-006.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -714,
+            -340
+          ]
+        },
+        {
+          "frame": 7,
+          "file": "ket_lieu/nhan_vat/007.png",
+          "tick": 6,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 415,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            511
+          ],
+          "sheet_to_png_xy": [
+            313,
+            183
+          ]
+        },
+        {
+          "frame": 8,
+          "file": "ket_lieu/nhan_vat/008.png",
+          "tick": 7,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 415,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            511
+          ],
+          "sheet_to_png_xy": [
+            -189,
+            184
+          ]
+        },
+        {
+          "frame": 9,
+          "file": "ket_lieu/nhan_vat/009.png",
+          "tick": 8,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 415,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            511
+          ],
+          "sheet_to_png_xy": [
+            -692,
+            185
+          ]
+        },
+        {
+          "frame": 10,
+          "file": "ket_lieu/nhan_vat/010.png",
+          "tick": 9,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 415,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            0,
+            511,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            314,
+            -334
+          ]
+        },
+        {
+          "frame": 11,
+          "file": "ket_lieu/nhan_vat/011.png",
+          "tick": 10,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 415,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            512,
+            511,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -184,
+            -334
+          ]
+        },
+        {
+          "frame": 12,
+          "file": "ket_lieu/nhan_vat/012.png",
+          "tick": 11,
+          "ticks": 4,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 415,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/007-012.png",
+          "sheet_crop_xyxy": [
+            1024,
+            511,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -692,
+            -333
+          ]
+        },
+        {
+          "frame": 13,
+          "file": "ket_lieu/nhan_vat/013.png",
+          "tick": 15,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 435,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            306,
+            184
+          ]
+        },
+        {
+          "frame": 14,
+          "file": "ket_lieu/nhan_vat/014.png",
+          "tick": 16,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 435,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -206,
+            184
+          ]
+        },
+        {
+          "frame": 15,
+          "file": "ket_lieu/nhan_vat/015.png",
+          "tick": 17,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 435,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -718,
+            184
+          ]
+        },
+        {
+          "frame": 16,
+          "file": "ket_lieu/nhan_vat/016.png",
+          "tick": 18,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 435,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            306,
+            -328
+          ]
+        },
+        {
+          "frame": 17,
+          "file": "ket_lieu/nhan_vat/017.png",
+          "tick": 19,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 435,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -206,
+            -328
+          ]
+        },
+        {
+          "frame": 18,
+          "file": "ket_lieu/nhan_vat/018.png",
+          "tick": 20,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 435,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/013-018.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -718,
+            -328
+          ]
+        },
+        {
+          "frame": 19,
+          "file": "ket_lieu/nhan_vat/019.png",
+          "tick": 21,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 441,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            288,
+            178
+          ]
+        },
+        {
+          "frame": 20,
+          "file": "ket_lieu/nhan_vat/020.png",
+          "tick": 22,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 441,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -228,
+            181
+          ]
+        },
+        {
+          "frame": 21,
+          "file": "ket_lieu/nhan_vat/021.png",
+          "tick": 23,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 441,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -720,
+            181
+          ]
+        },
+        {
+          "frame": 22,
+          "file": "ket_lieu/nhan_vat/022.png",
+          "tick": 24,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 441,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            302,
+            -335
+          ]
+        },
+        {
+          "frame": 23,
+          "file": "ket_lieu/nhan_vat/023.png",
+          "tick": 25,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 441,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -214,
+            -335
+          ]
+        },
+        {
+          "frame": 24,
+          "file": "ket_lieu/nhan_vat/024.png",
+          "tick": 26,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 441,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/019-024.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -726,
+            -335
+          ]
+        },
+        {
+          "frame": 25,
+          "file": "ket_lieu/nhan_vat/025.png",
+          "tick": 27,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 437,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/025-030.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            328,
+            186
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              718,
+              370
+            ],
+            "grip_palm": [
+              688,
+              386
+            ],
+            "free_palm": [
+              540,
+              424
+            ]
+          }
+        },
+        {
+          "frame": 26,
+          "file": "ket_lieu/nhan_vat/026.png",
+          "tick": 28,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 437,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/025-030.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -188,
+            187
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              542,
+              259
+            ],
+            "grip_palm": [
+              506,
+              281
+            ],
+            "free_palm": [
+              694,
+              399
+            ]
+          }
+        },
+        {
+          "frame": 27,
+          "file": "ket_lieu/nhan_vat/027.png",
+          "tick": 29,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 437,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/025-030.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -694,
+            186
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              552,
+              254
+            ],
+            "grip_palm": [
+              516,
+              282
+            ],
+            "free_palm": [
+              724,
+              380
+            ]
+          }
+        },
+        {
+          "frame": 28,
+          "file": "ket_lieu/nhan_vat/028.png",
+          "tick": 30,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 437,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/025-030.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            344,
+            -326
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              764,
+              306
+            ],
+            "grip_palm": [
+              728,
+              324
+            ],
+            "free_palm": [
+              690,
+              416
+            ]
+          }
+        },
+        {
+          "frame": 29,
+          "file": "ket_lieu/nhan_vat/029.png",
+          "tick": 31,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 437,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/025-030.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -176,
+            -328
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              754,
+              282
+            ],
+            "grip_palm": [
+              720,
+              302
+            ],
+            "free_palm": [
+              510,
+              404
+            ]
+          }
+        },
+        {
+          "frame": 30,
+          "file": "ket_lieu/nhan_vat/030.png",
+          "tick": 32,
+          "ticks": 1,
+          "hit": true,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 437,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/025-030.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -665,
+            -328
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              837,
+              302
+            ],
+            "grip_palm": [
+              785,
+              308
+            ],
+            "free_palm": [
+              551,
+              404
+            ]
+          }
+        },
+        {
+          "frame": 31,
+          "file": "ket_lieu/nhan_vat/031.png",
+          "tick": 33,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 449,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/031-036.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            298,
+            177
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              740,
+              315
+            ],
+            "grip_palm": [
+              708,
+              329
+            ],
+            "free_palm": [
+              540,
+              411
+            ]
+          }
+        },
+        {
+          "frame": 32,
+          "file": "ket_lieu/nhan_vat/032.png",
+          "tick": 34,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 449,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/031-036.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -214,
+            179
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              718,
+              327
+            ],
+            "grip_palm": [
+              688,
+              337
+            ],
+            "free_palm": [
+              538,
+              411
+            ]
+          }
+        },
+        {
+          "frame": 33,
+          "file": "ket_lieu/nhan_vat/033.png",
+          "tick": 35,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 449,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/031-036.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -722,
+            181
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              680,
+              349
+            ],
+            "grip_palm": [
+              660,
+              359
+            ],
+            "free_palm": [
+              518,
+              425
+            ]
+          }
+        },
+        {
+          "frame": 34,
+          "file": "ket_lieu/nhan_vat/034.png",
+          "tick": 36,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 449,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/031-036.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            302,
+            -344
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              662,
+              346
+            ],
+            "grip_palm": [
+              640,
+              360
+            ],
+            "free_palm": [
+              532,
+              422
+            ]
+          }
+        },
+        {
+          "frame": 35,
+          "file": "ket_lieu/nhan_vat/035.png",
+          "tick": 37,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 449,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/031-036.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -203,
+            -342
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              589,
+              356
+            ],
+            "grip_palm": [
+              569,
+              374
+            ],
+            "free_palm": [
+              617,
+              392
+            ]
+          }
+        },
+        {
+          "frame": 36,
+          "file": "ket_lieu/nhan_vat/036.png",
+          "tick": 38,
+          "ticks": 1,
+          "hit": true,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 449,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/031-036.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -721,
+            -344
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              575,
+              356
+            ],
+            "grip_palm": [
+              553,
+              370
+            ],
+            "free_palm": [
+              667,
+              400
+            ]
+          }
+        },
+        {
+          "frame": 37,
+          "file": "ket_lieu/nhan_vat/037.png",
+          "tick": 39,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 446,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/037-042.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            318,
+            181
+          ]
+        },
+        {
+          "frame": 38,
+          "file": "ket_lieu/nhan_vat/038.png",
+          "tick": 40,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 446,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/037-042.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -216,
+            185
+          ]
+        },
+        {
+          "frame": 39,
+          "file": "ket_lieu/nhan_vat/039.png",
+          "tick": 41,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 446,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/037-042.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -717,
+            181
+          ]
+        },
+        {
+          "frame": 40,
+          "file": "ket_lieu/nhan_vat/040.png",
+          "tick": 42,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 446,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/037-042.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            375,
+            -332
+          ]
+        },
+        {
+          "frame": 41,
+          "file": "ket_lieu/nhan_vat/041.png",
+          "tick": 43,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 446,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/037-042.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -144,
+            -332
+          ]
+        },
+        {
+          "frame": 42,
+          "file": "ket_lieu/nhan_vat/042.png",
+          "tick": 44,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 446,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/037-042.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -706,
+            -333
+          ],
+          "hip_px": [
+            582,
+            506
+          ],
+          "place_in_throne": {
+            "scale": 1.55,
+            "top_left_px": [
+              -357,
+              476
+            ]
+          }
+        },
+        {
+          "frame": 43,
+          "file": "ket_lieu/nhan_vat/043.png",
+          "tick": 45,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 465,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/043-048.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            320,
+            170
+          ],
+          "hip_px": [
+            580,
+            474
+          ],
+          "place_in_throne": {
+            "scale": 1.55,
+            "top_left_px": [
+              -354,
+              525
+            ]
+          }
+        },
+        {
+          "frame": 44,
+          "file": "ket_lieu/nhan_vat/044.png",
+          "tick": 46,
+          "ticks": 5,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 465,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/043-048.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -185,
+            170
+          ],
+          "hip_px": [
+            580,
+            474
+          ],
+          "place_in_throne": {
+            "scale": 1.55,
+            "top_left_px": [
+              -354,
+              525
+            ]
+          }
+        },
+        {
+          "frame": 45,
+          "file": "ket_lieu/nhan_vat/045.png",
+          "tick": 51,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 465,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/043-048.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -692,
+            170
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              778,
+              338
+            ],
+            "grip_palm": [
+              738,
+              336
+            ],
+            "free_palm": [
+              576,
+              298
+            ]
+          },
+          "hip_px": [
+            580,
+            474
+          ],
+          "place_in_throne": {
+            "scale": 1.55,
+            "top_left_px": [
+              -354,
+              525
+            ]
+          }
+        },
+        {
+          "frame": 46,
+          "file": "ket_lieu/nhan_vat/046.png",
+          "tick": 52,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 465,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/043-048.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            320,
+            -342
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              776,
+              330
+            ],
+            "grip_palm": [
+              732,
+              328
+            ],
+            "free_palm": [
+              576,
+              304
+            ]
+          },
+          "hip_px": [
+            580,
+            474
+          ],
+          "place_in_throne": {
+            "scale": 1.55,
+            "top_left_px": [
+              -354,
+              525
+            ]
+          }
+        },
+        {
+          "frame": 47,
+          "file": "ket_lieu/nhan_vat/047.png",
+          "tick": 53,
+          "ticks": 1,
+          "hit": true,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 465,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/043-048.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -186,
+            -342
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              778,
+              350
+            ],
+            "grip_palm": [
+              734,
+              338
+            ],
+            "free_palm": [
+              576,
+              302
+            ]
+          },
+          "hip_px": [
+            580,
+            474
+          ],
+          "place_in_throne": {
+            "scale": 1.55,
+            "top_left_px": [
+              -354,
+              525
+            ]
+          }
+        },
+        {
+          "frame": 48,
+          "file": "ket_lieu/nhan_vat/048.png",
+          "tick": 54,
+          "ticks": 1,
+          "hit": false,
+          "code": true,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 465,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/043-048.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -693,
+            -342
+          ],
+          "anchors_px": {
+            "whip_tip": [
+              775,
+              340
+            ],
+            "grip_palm": [
+              737,
+              342
+            ],
+            "free_palm": [
+              575,
+              302
+            ]
+          },
+          "hip_px": [
+            580,
+            474
+          ],
+          "place_in_throne": {
+            "scale": 1.55,
+            "top_left_px": [
+              -354,
+              525
+            ]
+          }
+        },
+        {
+          "frame": 49,
+          "file": "ket_lieu/nhan_vat/049.png",
+          "tick": 55,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 475,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/049-054.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            344,
+            175
+          ],
+          "hip_px": [
+            608,
+            460
+          ],
+          "place_in_throne": {
+            "scale": 1.54,
+            "top_left_px": [
+              -391,
+              552
+            ]
+          }
+        },
+        {
+          "frame": 50,
+          "file": "ket_lieu/nhan_vat/050.png",
+          "tick": 56,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 475,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/049-054.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -168,
+            175
+          ],
+          "hip_px": [
+            608,
+            460
+          ],
+          "place_in_throne": {
+            "scale": 1.54,
+            "top_left_px": [
+              -391,
+              552
+            ]
+          }
+        },
+        {
+          "frame": 51,
+          "file": "ket_lieu/nhan_vat/051.png",
+          "tick": 57,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 475,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/049-054.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -680,
+            175
+          ],
+          "hip_px": [
+            608,
+            460
+          ],
+          "place_in_throne": {
+            "scale": 1.54,
+            "top_left_px": [
+              -391,
+              552
+            ]
+          }
+        },
+        {
+          "frame": 52,
+          "file": "ket_lieu/nhan_vat/052.png",
+          "tick": 58,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 475,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/049-054.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            344,
+            -337
+          ],
+          "hip_px": [
+            608,
+            460
+          ],
+          "place_in_throne": {
+            "scale": 1.54,
+            "top_left_px": [
+              -391,
+              552
+            ]
+          }
+        },
+        {
+          "frame": 53,
+          "file": "ket_lieu/nhan_vat/053.png",
+          "tick": 59,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 475,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/049-054.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -168,
+            -337
+          ],
+          "hip_px": [
+            608,
+            460
+          ],
+          "place_in_throne": {
+            "scale": 1.54,
+            "top_left_px": [
+              -391,
+              552
+            ]
+          }
+        },
+        {
+          "frame": 54,
+          "file": "ket_lieu/nhan_vat/054.png",
+          "tick": 60,
+          "ticks": 1,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 475,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/049-054.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -680,
+            -337
+          ],
+          "hip_px": [
+            608,
+            460
+          ],
+          "place_in_throne": {
+            "scale": 1.54,
+            "top_left_px": [
+              -391,
+              552
+            ]
+          }
+        },
+        {
+          "frame": 55,
+          "file": "ket_lieu/nhan_vat/055.png",
+          "tick": 61,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 455,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/055-060.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            342,
+            170
+          ],
+          "hip_px": [
+            596,
+            482
+          ],
+          "place_in_throne": {
+            "scale": 1.59,
+            "top_left_px": [
+              -403,
+              494
+            ]
+          }
+        },
+        {
+          "frame": 56,
+          "file": "ket_lieu/nhan_vat/056.png",
+          "tick": 62,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 455,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/055-060.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -170,
+            170
+          ],
+          "hip_px": [
+            596,
+            482
+          ],
+          "place_in_throne": {
+            "scale": 1.59,
+            "top_left_px": [
+              -403,
+              494
+            ]
+          }
+        },
+        {
+          "frame": 57,
+          "file": "ket_lieu/nhan_vat/057.png",
+          "tick": 63,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 455,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/055-060.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -682,
+            170
+          ],
+          "hip_px": [
+            596,
+            482
+          ],
+          "place_in_throne": {
+            "scale": 1.59,
+            "top_left_px": [
+              -403,
+              494
+            ]
+          }
+        },
+        {
+          "frame": 58,
+          "file": "ket_lieu/nhan_vat/058.png",
+          "tick": 64,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 455,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/055-060.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            342,
+            -342
+          ],
+          "hip_px": [
+            596,
+            482
+          ],
+          "place_in_throne": {
+            "scale": 1.59,
+            "top_left_px": [
+              -403,
+              494
+            ]
+          }
+        },
+        {
+          "frame": 59,
+          "file": "ket_lieu/nhan_vat/059.png",
+          "tick": 65,
+          "ticks": 3,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 455,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/055-060.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -170,
+            -342
+          ],
+          "hip_px": [
+            596,
+            482
+          ],
+          "place_in_throne": {
+            "scale": 1.59,
+            "top_left_px": [
+              -403,
+              494
+            ]
+          }
+        },
+        {
+          "frame": 60,
+          "file": "ket_lieu/nhan_vat/060.png",
+          "tick": 68,
+          "ticks": 2,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 455,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/055-060.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -682,
+            -342
+          ],
+          "hip_px": [
+            596,
+            482
+          ],
+          "place_in_throne": {
+            "scale": 1.59,
+            "top_left_px": [
+              -403,
+              494
+            ]
+          }
+        },
+        {
+          "frame": 61,
+          "file": "ket_lieu/nhan_vat/061.png",
+          "tick": 70,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 420,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/061-066.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            350,
+            200
+          ],
+          "hip_px": [
+            610,
+            548
+          ],
+          "place_in_throne": {
+            "scale": 1.85,
+            "top_left_px": [
+              -584,
+              246
+            ]
+          }
+        },
+        {
+          "frame": 62,
+          "file": "ket_lieu/nhan_vat/062.png",
+          "tick": 71,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 420,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/061-066.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -166,
+            205
+          ],
+          "hip_px": [
+            592,
+            548
+          ],
+          "place_in_throne": {
+            "scale": 1.85,
+            "top_left_px": [
+              -550,
+              246
+            ]
+          }
+        },
+        {
+          "frame": 63,
+          "file": "ket_lieu/nhan_vat/063.png",
+          "tick": 72,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 420,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/061-066.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -640,
+            205
+          ]
+        },
+        {
+          "frame": 64,
+          "file": "ket_lieu/nhan_vat/064.png",
+          "tick": 73,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 420,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/061-066.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            360,
+            -327
+          ]
+        },
+        {
+          "frame": 65,
+          "file": "ket_lieu/nhan_vat/065.png",
+          "tick": 74,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 420,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/061-066.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -168,
+            -320
+          ]
+        },
+        {
+          "frame": 66,
+          "file": "ket_lieu/nhan_vat/066.png",
+          "tick": 75,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 420,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/061-066.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -728,
+            -322
+          ]
+        },
+        {
+          "frame": 67,
+          "file": "ket_lieu/nhan_vat/067.png",
+          "tick": 76,
+          "ticks": 2,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 449,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/067-072.png",
+          "sheet_crop_xyxy": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sheet_to_png_xy": [
+            324,
+            177
+          ]
+        },
+        {
+          "frame": 68,
+          "file": "ket_lieu/nhan_vat/068.png",
+          "tick": 78,
+          "ticks": 5,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 449,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/067-072.png",
+          "sheet_crop_xyxy": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -191,
+            177
+          ]
+        },
+        {
+          "frame": 69,
+          "file": "ket_lieu/nhan_vat/069.png",
+          "tick": 83,
+          "ticks": 6,
+          "hit": true,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 449,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/067-072.png",
+          "sheet_crop_xyxy": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sheet_to_png_xy": [
+            -702,
+            177
+          ]
+        },
+        {
+          "frame": 70,
+          "file": "ket_lieu/nhan_vat/070.png",
+          "tick": 89,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 449,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/067-072.png",
+          "sheet_crop_xyxy": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            340,
+            -327
+          ]
+        },
+        {
+          "frame": 71,
+          "file": "ket_lieu/nhan_vat/071.png",
+          "tick": 90,
+          "ticks": 1,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 449,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/067-072.png",
+          "sheet_crop_xyxy": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -204,
+            -327
+          ],
+          "hip_px": [
+            563,
+            489
+          ],
+          "place_in_throne": {
+            "scale": 1.62,
+            "top_left_px": [
+              -367,
+              468
+            ]
+          }
+        },
+        {
+          "frame": 72,
+          "file": "ket_lieu/nhan_vat/072.png",
+          "tick": 91,
+          "ticks": 12,
+          "hit": false,
+          "code": false,
+          "pivot_px": [
+            600,
+            650
+          ],
+          "height_unit_px": 449,
+          "sheet": "anh_goc/ket_lieu/nhan_vat/067-072.png",
+          "sheet_crop_xyxy": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sheet_to_png_xy": [
+            -684,
+            -326
+          ],
+          "hip_px": [
+            598,
+            479
+          ],
+          "place_in_throne": {
+            "scale": 1.62,
+            "top_left_px": [
+              -424,
+              484
+            ]
+          }
+        }
+      ],
+      "effects": [
+        {
+          "effect": "aura",
+          "anchor": "chan_nyx",
+          "size": "small",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/aura_001.png",
+              "frame": 1,
+              "tick": 0,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny1.png",
+              "cell": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/aura_002.png",
+              "frame": 2,
+              "tick": 1,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny1.png",
+              "cell": 2
+            },
+            {
+              "file": "ket_lieu/hieu_ung/aura_003.png",
+              "frame": 3,
+              "tick": 2,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny1.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "nhat_thuc",
+          "anchor": "tren_cao",
+          "size": "large",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/nhat_thuc_001.png",
+              "frame": 5,
+              "tick": 4,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/nhat_thuc_002.png",
+              "frame": 6,
+              "tick": 5,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/nhat_thuc_003.png",
+              "frame": 7,
+              "tick": 6,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/nhat_thuc_004.png",
+              "frame": 8,
+              "tick": 7,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/nhat_thuc_005.png",
+              "frame": 9,
+              "tick": 8,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/nhat_thuc_006.png",
+              "frame": 10,
+              "tick": 9,
+              "offset": 0,
+              "ticks": 74
+            }
+          ],
+          "width_H": [
+            0.86,
+            1.04,
+            1.23,
+            1.37,
+            1.54,
+            2.02
+          ]
+        },
+        {
+          "effect": "bong_lan",
+          "anchor": "chan_nyx",
+          "size": "large",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/bong_lan_001.png",
+              "frame": 8,
+              "tick": 7,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/bong_lan_002.png",
+              "frame": 9,
+              "tick": 8,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/bong_lan_003.png",
+              "frame": 10,
+              "tick": 9,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/bong_lan_004.png",
+              "frame": 11,
+              "tick": 10,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/bong_lan_005.png",
+              "frame": 12,
+              "tick": 11,
+              "offset": 0,
+              "ticks": 89
+            }
+          ],
+          "width_H": [
+            0.42,
+            0.95,
+            1.65,
+            2.7,
+            4.8
+          ]
+        },
+        {
+          "effect": "ngai_troi",
+          "anchor": "chan_ngai",
+          "size": "large",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/ngai_troi_001.png",
+              "frame": 13,
+              "tick": 15,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/ngai_troi_002.png",
+              "frame": 14,
+              "tick": 16,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/ngai_troi_003.png",
+              "frame": 15,
+              "tick": 17,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/ngai_troi_004.png",
+              "frame": 16,
+              "tick": 18,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/ngai_troi_005.png",
+              "frame": 17,
+              "tick": 19,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/ngai_troi_006.png",
+              "frame": 18,
+              "tick": 20,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/ngai_troi_007.png",
+              "frame": 19,
+              "tick": 21,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/ngai_troi_008.png",
+              "frame": 20,
+              "tick": 22,
+              "offset": 0,
+              "ticks": 1
+            }
+          ],
+          "height_H": [
+            0.19,
+            0.37,
+            0.8,
+            1.08,
+            1.38,
+            1.61,
+            1.86,
+            2
+          ]
+        },
+        {
+          "effect": "dom_tim",
+          "anchor": "tay_vin",
+          "size": "small",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/dom_tim_001.png",
+              "frame": 21,
+              "tick": 23,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny2.png",
+              "cell": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/dom_tim_002.png",
+              "frame": 22,
+              "tick": 24,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny2.png",
+              "cell": 2
+            },
+            {
+              "file": "ket_lieu/hieu_ung/dom_tim_003.png",
+              "frame": 23,
+              "tick": 25,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny2.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "khoi",
+          "anchor": "chan_ngai",
+          "size": "small",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/khoi_001.png",
+              "frame": 29,
+              "tick": 31,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny3.png",
+              "cell": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/khoi_002.png",
+              "frame": 30,
+              "tick": 32,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny3.png",
+              "cell": 2
+            },
+            {
+              "file": "ket_lieu/hieu_ung/khoi_003.png",
+              "frame": 31,
+              "tick": 33,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny3.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "song",
+          "anchor": "nguc_dich",
+          "size": "large",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/song_001.png",
+              "frame": 47,
+              "tick": 53,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/song_002.png",
+              "frame": 48,
+              "tick": 54,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/song_003.png",
+              "frame": 49,
+              "tick": 55,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/song_004.png",
+              "frame": 50,
+              "tick": 56,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/song_005.png",
+              "frame": 51,
+              "tick": 57,
+              "offset": 0,
+              "ticks": 1
+            }
+          ],
+          "width_H": [
+            0.52,
+            0.91,
+            1.4,
+            1.92,
+            2.29
+          ]
+        },
+        {
+          "effect": "dao",
+          "anchor": "nguc_dich",
+          "size": "large",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/dao_001.png",
+              "frame": 50,
+              "tick": 56,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/dao_002.png",
+              "frame": 51,
+              "tick": 57,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/dao_003.png",
+              "frame": 52,
+              "tick": 58,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/dao_004.png",
+              "frame": 53,
+              "tick": 59,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/dao_005.png",
+              "frame": 54,
+              "tick": 60,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/dao_006.png",
+              "frame": 55,
+              "tick": 61,
+              "offset": 0,
+              "ticks": 1
+            }
+          ],
+          "width_H": [
+            2.55,
+            2.36,
+            2.16,
+            1.84,
+            1.8,
+            1.87
+          ]
+        },
+        {
+          "effect": "lat_tay",
+          "anchor": "tay_lenh",
+          "size": "small",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/lat_tay_001.png",
+              "frame": 51,
+              "tick": 57,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny4.png",
+              "cell": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/lat_tay_002.png",
+              "frame": 52,
+              "tick": 58,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny4.png",
+              "cell": 2
+            },
+            {
+              "file": "ket_lieu/hieu_ung/lat_tay_003.png",
+              "frame": 53,
+              "tick": 59,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny4.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "bung_tay",
+          "anchor": "tay_lenh",
+          "size": "small",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/bung_tay_001.png",
+              "frame": 57,
+              "tick": 63,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny5.png",
+              "cell": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/bung_tay_002.png",
+              "frame": 58,
+              "tick": 64,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny5.png",
+              "cell": 2
+            },
+            {
+              "file": "ket_lieu/hieu_ung/bung_tay_003.png",
+              "frame": 59,
+              "tick": 65,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny5.png",
+              "cell": 3
+            }
+          ]
+        },
+        {
+          "effect": "mua_gai",
+          "anchor": "tren_dich",
+          "size": "large",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/mua_gai_001.png",
+              "frame": 56,
+              "tick": 62,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/mua_gai_002.png",
+              "frame": 57,
+              "tick": 63,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/mua_gai_003.png",
+              "frame": 58,
+              "tick": 64,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/mua_gai_004.png",
+              "frame": 59,
+              "tick": 65,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/mua_gai_005.png",
+              "frame": 59,
+              "tick": 66,
+              "offset": 1,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/mua_gai_006.png",
+              "frame": 59,
+              "tick": 67,
+              "offset": 2,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/mua_gai_007.png",
+              "frame": 60,
+              "tick": 68,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/mua_gai_008.png",
+              "frame": 60,
+              "tick": 69,
+              "offset": 1,
+              "ticks": 1
+            }
+          ],
+          "width_H": [
+            1.55,
+            1.72,
+            1.94,
+            2.17,
+            2.24,
+            2.24,
+            2,
+            2.1
+          ]
+        },
+        {
+          "effect": "hong_khep",
+          "anchor": "chan_dich",
+          "size": "large",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/hong_khep_001.png",
+              "frame": 64,
+              "tick": 73,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hong_khep_002.png",
+              "frame": 65,
+              "tick": 74,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hong_khep_003.png",
+              "frame": 66,
+              "tick": 75,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hong_khep_004.png",
+              "frame": 67,
+              "tick": 76,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hong_khep_005.png",
+              "frame": 67,
+              "tick": 77,
+              "offset": 1,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hong_khep_006.png",
+              "frame": 68,
+              "tick": 78,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hong_khep_007.png",
+              "frame": 68,
+              "tick": 79,
+              "offset": 1,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hong_khep_008.png",
+              "frame": 68,
+              "tick": 80,
+              "offset": 2,
+              "ticks": 3
+            }
+          ],
+          "height_H": [
+            0.078,
+            0.46,
+            0.68,
+            1.05,
+            1.19,
+            1.26,
+            1.35,
+            1.37
+          ]
+        },
+        {
+          "effect": "vo_tan",
+          "anchor": "nguc_dich",
+          "size": "large",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/vo_tan_001.png",
+              "frame": 69,
+              "tick": 83,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/vo_tan_002.png",
+              "frame": 69,
+              "tick": 84,
+              "offset": 1,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/vo_tan_003.png",
+              "frame": 69,
+              "tick": 85,
+              "offset": 2,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/vo_tan_004.png",
+              "frame": 69,
+              "tick": 86,
+              "offset": 3,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/vo_tan_005.png",
+              "frame": 69,
+              "tick": 87,
+              "offset": 4,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/vo_tan_006.png",
+              "frame": 69,
+              "tick": 88,
+              "offset": 5,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/vo_tan_007.png",
+              "frame": 70,
+              "tick": 89,
+              "offset": 0,
+              "ticks": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/vo_tan_008.png",
+              "frame": 71,
+              "tick": 90,
+              "offset": 0,
+              "ticks": 1
+            }
+          ],
+          "width_H": [
+            1.46,
+            1.64,
+            2.03,
+            2.55,
+            2.85,
+            3.1,
+            3.28,
+            3.38
+          ]
+        },
+        {
+          "effect": "canh_roi",
+          "anchor": "chan_ngai",
+          "size": "small",
+          "frames": [
+            {
+              "file": "ket_lieu/hieu_ung/canh_roi_001.png",
+              "frame": 72,
+              "tick": 91,
+              "offset": 0,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny6.png",
+              "cell": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/canh_roi_002.png",
+              "frame": 72,
+              "tick": 92,
+              "offset": 1,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny6.png",
+              "cell": 2
+            },
+            {
+              "file": "ket_lieu/hieu_ung/canh_roi_003.png",
+              "frame": 72,
+              "tick": 93,
+              "offset": 2,
+              "ticks": 1,
+              "sheet": "anh_goc/ket_lieu/hieu_ung/tiny6.png",
+              "cell": 3
+            }
+          ]
+        }
+      ],
+      "portraits": [
+        {
+          "file": "ket_lieu/can_mat/A.png",
+          "frame": 12,
+          "offset": 1,
+          "ticks": 3
+        },
+        {
+          "file": "ket_lieu/can_mat/B.png",
+          "frame": 44,
+          "offset": 1,
+          "ticks": 4
+        },
+        {
+          "file": "ket_lieu/can_mat/C.png",
+          "frame": 68,
+          "offset": 2,
+          "ticks": 3
+        }
+      ],
+      "events": [
+        {
+          "frame": 21,
+          "offset": 0,
+          "event": "throne_layers_on"
+        },
+        {
+          "frame": 47,
+          "offset": 0,
+          "event": "tap"
+        },
+        {
+          "frame": 59,
+          "offset": 1,
+          "event": "rain_stop"
+        },
+        {
+          "frame": 60,
+          "offset": 0,
+          "event": "rain_strike"
+        },
+        {
+          "frame": 68,
+          "offset": 3,
+          "event": "silence"
+        },
+        {
+          "frame": 69,
+          "offset": 0,
+          "event": "eclipse_off_and_shatter"
+        },
+        {
+          "frame": 72,
+          "offset": 1,
+          "event": "sink_begin"
+        },
+        {
+          "frame": 72,
+          "offset": 8,
+          "event": "sink_end"
+        },
+        {
+          "frame": 72,
+          "offset": 9,
+          "event": "opponent_kneel"
+        },
+        {
+          "frame": 72,
+          "offset": 11,
+          "event": "K.O."
+        }
+      ],
+      "throne": {
+        "back": "ket_lieu/ngai/sau.png",
+        "front": "ket_lieu/ngai/truoc.png",
+        "display_rect_px": [
+          0,
+          0,
+          1200,
+          1620
+        ],
+        "floor_px": [
+          600,
+          1558
+        ],
+        "seat_px": [
+          545,
+          1260
+        ],
+        "pads_px": [
+          [
+            336,
+            1066
+          ],
+          [
+            864,
+            1066
+          ]
+        ],
+        "height_unit_px": 744,
+        "layer_order": [
+          "back",
+          "nyxaria",
+          "front"
+        ],
+        "sink_fraction": [
+          0,
+          0.03,
+          0.1,
+          0.21,
+          0.37,
+          0.59,
+          0.8,
+          0.94,
+          1
+        ]
+      }
+    }
+  },
+  "idle_size_px": [
+    1507,
+    1182
+  ],
+  "totals": {
+    "poses": 180,
+    "effects": 170,
+    "code_frames": 46,
+    "portraits": 3,
+    "throne_layers": 2,
+    "idle": 1
+  }
+}
