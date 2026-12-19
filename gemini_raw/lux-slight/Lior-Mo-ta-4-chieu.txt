@@ -1,0 +1,220 @@
+﻿III. MÔ TẢ CHI TIẾT CHIÊU THỨC — XUYÊN TINH
+LIOR  /  ĐÁNH THƯỜNG 1  /  12 KHUNG
+
+Lior giấu một mũi sáng trong ngôi sao trên đầu trượng. Khi cánh tay duỗi hết tầm, mũi sáng vượt khỏi trượng đúng một gang tay. Kẻ vừa lùi khỏi tầm đâm vẫn có thể trúng mũi sáng.
+
+Hướng phải, 24 khung/giây. Tọa độ px từ góc trên trái ô động tác, sang phải và xuống là chiều dương. Mốc giữa hai chân (196, 354), góc trên trái ô hiệu ứng (116, −80). Nếu trúng, giữ đồng thời hai lớp và đối thủ thêm một nhịp tại khung 07. Chỉ tính sát thương ở lần chạm đầu.
+
+GIẤU MŨI SÁNG
+01 — Lior dựng trượng trước vai. Một quầng nhỏ sáng lên giữa ngôi sao, đối thủ còn tự do.
+02 — Cậu rút khuỷu, chùng gối. Hai cung sáng ôm lấy đầu trượng, chưa chạm đối thủ.
+03 — Cậu lùi hông, tay trống khép trước ngực. Ngôi sao đi ngược về phía tóc, để lại vệt vàng ngắn. Đối thủ còn có thể lùi.
+04 — Cậu xoay cổ tay, nghiêng trượng về trước. Mũi sáng mảnh nhô khỏi ngôi sao, nhắm ngực đối thủ.
+
+ĐÂM QUA TẦM TRƯỢNG
+05 — Lior đạp chân sau, đẩy vai lên. Mũi sáng vươn tới (418, 130), khăn bung về trái. Đối thủ chưa trúng.
+06 — Cậu duỗi cánh tay gần ngang vai. Mũi sáng qua (454, 164), chỉ còn cách ngực đối thủ một đoạn ngắn.
+07 — Cậu ghìm trượng nằm ngang. Mũi sáng vượt khỏi ngôi sao, lóe tại (485, 174). GÂY SÁT THƯƠNG. Ngực đối thủ bật về sau. Giữ thêm 1 nhịp.
+08 — Cậu rút khuỷu. Mũi sáng đi qua lưng địch, vòng va chạm vẫn neo tại vết đâm. Đối thủ lùi nửa bước.
+
+TẮT ĐUÔI SAO
+09 — Cậu lùi hông, hất đầu trượng lên. Đuôi sáng thoát sang phải, đối thủ hạ vai.
+10 — Cậu trả trọng tâm về giữa hai chân. Mũi sáng biến mất, các vệt nhỏ tản quanh ngực đối thủ đang trụ lại.
+11 — Cậu dựng trượng, mở tay trống. Vành sáng mảnh dần, đối thủ lấy lại thăng bằng.
+12 — Lior trở về thế chờ. Xóa hạt cuối ở điểm chạm vào cuối khung, đối thủ được di chuyển.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — NẮNG NGƯỢC
+LIOR  /  ĐÁNH THƯỜNG 2  /  12 KHUNG
+
+Lior vờ quét trượng vào chân, thực ra đang đặt một tấm gương nằm ngửa. Cậu hất trượng lên, biến ánh sáng phản chiếu dưới gót đối thủ thành một mũi pha lê phóng thẳng đứng. Đòn này mở đường cho một pha đánh trên không.
+
+Hướng phải, 24 khung/giây. Tọa độ px từ góc trên trái ô động tác, phải và xuống là chiều dương. Mốc chân (196, 354), góc trên trái ô hiệu ứng (116, −80). Tâm gương cố định tại (485, 331). Đích có thể né ngang trước khi mũi pha lê chạm người. Giữ hình đồng thời tất cả các lớp khi trúng.
+
+ĐẶT GƯƠNG
+01 — Lior nâng trượng. Quầng vàng nổi trên ngôi sao, đối thủ vẫn đứng tự do.
+02 — Cậu thu vai, đưa tay trống sát ngực. Ánh sáng dồn vào tâm trượng, chưa tác động tới địch.
+03 — Cậu cúi đầu nhìn chân địch, khép tay. Một nét xanh ngắn theo đầu trượng nghiêng xuống.
+04 — Cậu hạ gối, xoay cán trượng qua hông. Tia đầu tiên chạy chếch về đất trước chân đối thủ.
+05 — Cậu quét sát tầm ống chân. Viền gương nhỏ hiện dưới gót đối thủ, chưa gây hất tung.
+06 — Cậu đẩy trượng xuống thấp nhất. Tia chạm gương, đầu pha lê trồi lên tại y = 302. Đối thủ còn kịp bước khỏi vùng phản chiếu.
+
+ĐẢO CHIỀU
+07 — Lior bật thẳng gối, hất trượng ngược lên. Pha lê vượt y = 249, hai dải sáng vồng lên hai bên chân đối thủ.
+08 — Cậu ngửa vai, nâng trượng quá đầu. Mũi pha lê chạm (485, 182) giữa chớp vàng và lam. GÂY SÁT THƯƠNG. Đối thủ bị hất khỏi mặt đất. Giữ thêm 1 nhịp.
+09 — Cậu ghìm cổ tay trên cao. Mũi pha lê vượt lên y = 111, ngực đối thủ theo đà lên y = 158.
+10 — Cậu hạ khuỷu. Mũi pha lê bay qua y = 73, hai dải phản quang thu hẹp. Đối thủ còn bay lên, ngực ở y = 141.
+11 — Cậu dựng thẳng lưng. Gương co thành vệt ngang, mảnh sáng mờ dần trên đầu địch. Đối thủ đạt đỉnh ở y = 134.
+12 — Lior trở về thế chờ. Tia và gương tắt cuối khung. Ngực đối thủ bắt đầu rơi tại y = 137, giữ đà rơi nếu nối chiêu.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — HÀNH LANG VẠN KÍNH
+LIOR  /  LIÊN KÍCH  /  48 KHUNG
+
+Lior chỉ bắn một tia. Bốn gương lần lượt đón lấy nó, đổi màu và hướng sau mỗi lần xuyên qua đối thủ. Đến lượt phản chiếu cuối, cậu khép bàn tay, ép cả bốn ảnh phản chiếu vào một lăng kính rồi kéo nó rơi cùng đối thủ.
+
+Hướng phải, 24 khung/giây. Tọa độ px từ góc trên trái ô động tác, phải và xuống là chiều dương. Mốc chân (196, 354), góc trên trái ô hiệu ứng (116, −80). Giữ nguyên gốc khi Lior bay. Bốn gương cố định trong không gian. Các tọa độ đối thủ theo tâm ngực, giữ x = 485 trong chuỗi trúng đòn. Mỗi lần giữ hình dừng cả hai lớp và mục tiêu, chỉ tính sát thương một lần.
+
+GƯƠNG DƯỚI CHÂN
+01 — Lior nâng trượng ngang tầm mắt. Một quầng nhỏ ôm đầu trượng, đối thủ còn tự do.
+02 — Cậu lùi hông, kéo tay trống lên. Ngôi sao sáng dần, chưa có tia bay tới đích.
+03 — Cậu hạ gối. Gương đầu tiên lộ ra ở (383, 276), giữa hai người và thấp hơn đầu gối đối thủ.
+04 — Cậu ngả vai, tập trung ánh sáng trên trượng. Gương thứ nhất mở rộng, mặt gương hướng chếch lên đối thủ.
+05 — Cậu xoay trượng xuống. Sợi sáng đầu lao về gương thấp, chưa chạm đối thủ.
+06 — Cậu đưa cả hai tay ra trước. Gương thứ hai hiện phía trên bên phải ở (551, 86). Đối thủ vẫn có thể né.
+07 — Cậu rướn người. Ánh trượng chạm gương thấp, lõi gương lóe vàng. Đối thủ đứng trong đường phản chiếu.
+08 — Cậu quét trượng qua hông. Tia bật chéo lên từ gương thứ nhất, hướng tới bụng địch.
+09 — Cậu kéo căng tay cầm trượng. Điểm sáng vượt hai phần ba đoạn đường, đối thủ còn một nhịp tránh.
+10 — Lior hãm trượng ngang vai. Tia vàng xuyên từ dưới trái vào (485, 185). GÂY SÁT THƯƠNG. Thân địch ngửa lên, gót rời đất. Giữ thêm 1 nhịp.
+
+ĐẢO HƯỚNG TRÊN CAO
+11 — Cậu thu khuỷu. Tia thoát khỏi ngực địch, đi lên gương phải. Gương thứ ba xuất hiện ở (373, 63). Đối thủ bị nâng lên.
+12 — Cậu kéo tay trống qua ngực. Một quầng mới hiện trên bàn tay, tia tiến sát gương phải, đối thủ tiếp tục bay.
+13 — Cậu rút trượng về gần mặt. Gương thứ hai bắt trọn tia vàng, đuôi sáng còn nối với điểm đâm cũ. Đối thủ lơ lửng.
+14 — Cậu ngả vai, khép ngón. Gương phải trả về một tia xanh chếch xuống trái, đối thủ vừa tới tầm tia.
+15 — Cậu xòe tay trống về trước. Tia xanh gần chạm ngực địch, vệt vàng phía sau tắt dần.
+16 — Cậu nhấc chân, đẩy tay trống tới. Tia xanh cắt ngang (485, 146). GÂY SÁT THƯƠNG. Vai địch vặn sang trái giữa không trung. Giữ thêm 1 nhịp.
+17 — Cậu bay theo, nâng cổ tay. Tia từ ngực địch bẻ lên gương trái. Gương cuối lộ ở (551, 214), phía dưới bên phải đối thủ.
+18 — Cậu vươn hai tay. Vệt xanh áp sát mặt gương trái, địch tiếp tục được nâng về phía đỉnh quỹ đạo.
+19 — Cậu rút tay trống lại. Gương thứ ba sáng rực khi nhận tia, địch treo thấp hơn mép gương.
+20 — Cậu ngửa vai, khép ngón trước mặt. Gương trái trả tia vàng chéo xuống phải, đối thủ ngửa cổ.
+21 — Cậu đẩy trượng ra. Mũi tia vàng lướt sát vai địch, gương cuối chờ ở phía dưới.
+22 — Cậu đẩy đầu trượng lên cao. Tia xuyên qua (485, 104). GÂY SÁT THƯƠNG. Đối thủ chạm đỉnh quỹ đạo, lưng cong về phải. Giữ thêm 1 nhịp.
+
+TẤM GƯƠNG CUỐI
+23 — Lior giữ tay cầm trượng trên cao, tay kia vung về sau. Tia thoát xuống phải, đối thủ bắt đầu rơi.
+24 — Cậu nghiêng người về trước. Tia vàng còn cách gương cuối một đoạn, địch rơi vào giữa bốn gương.
+25 — Cậu chuyển vai ra sau. Tia chạm gương thứ tư, lóe ngay dưới phía phải đối thủ.
+26 — Cậu kéo khuỷu, nắm tay trống. Một tia xanh bật ngược lên trái, đuổi theo ngực địch đang hạ.
+27 — Cậu mở ngón, giữ trượng chếch lên. Tia xanh gần chạm địch từ dưới, ba vệt cũ đã nhạt.
+28 — Cậu ngả người, chìa tay thẳng về đích. Ánh xanh đánh ngược vào (485, 126). GÂY SÁT THƯƠNG. Địch khựng giữa đà rơi rồi nảy lên. Giữ thêm 1 nhịp.
+
+GẤP BỐN MẶT GƯƠNG
+29 — Cậu co tay trống về ngực. Bốn gương cùng xoay, mỗi gương kéo ra một sợi sáng. Đối thủ bị vây ở giữa.
+30 — Cậu nắm tay. Bốn sợi tiến vào tâm, một mảnh pha lê dày dần trước ngực địch.
+31 — Cậu khép chặt bàn tay, kéo trượng về trước. Viền gương bắt đầu rạn, ánh sáng trên tay trống tắt dần. Địch bị giữ ở trên cao.
+32 — Cậu đưa đầu trượng ngang trán. Bốn sợi gặp nhau tại (485, 113), lăng kính khép quanh địch. Hai dải từ trượng nối vào tinh thể.
+33 — Cậu xoay vai xuống. Gương tan thành mảnh, lăng kính kéo ngực địch tới y = 134.
+34 — Cậu gập lưng, đưa hai tay theo hướng rơi. Bốn mặt gương nhạt lần cuối, đối thủ bị nén xuống y = 169.
+35 — Cậu duỗi chân chuẩn bị chạm đất. Các mặt gương biến mất, mảnh vụn tắt dần. Lăng kính lao qua y = 227, kéo địch theo.
+36 — Lior đáp đất, quật đầu trượng sát chân. Lăng kính đập tại (485, 304), nổ thành ba vòng vàng lam. GÂY SÁT THƯƠNG. Địch ngã xuống, bật nhẹ khỏi điểm nện. Giữ thêm 2 nhịp.
+
+MƯA KÍNH
+37 — Cậu ghìm thấp vai. Lõi pha lê co lại, mảnh nhỏ văng khỏi vòng sáng. Đối thủ ở cuối nhịp nảy.
+38 — Cậu rút khuỷu. Hai dải dẫn tan theo lõi, đối thủ rơi xuống lần cuối.
+39 — Cậu nâng trượng. Xóa lăng kính, vòng sáng tách thành ba tầng sát đất, địch nằm tại chỗ.
+40 — Cậu lùi hông. Mảnh vàng và xanh xoay quanh điểm nện, địch còn choáng.
+41 — Cậu dựng thân. Các vòng trượt ra ngoài, những tia dài nhạt dần trên người địch.
+42 — Cậu thu tay trống. Mảnh kính tản cao hơn, đối thủ bắt đầu nhấc vai.
+43 — Cậu thẳng gối. Tia va chạm mờ lần cuối, ba vòng vẫn xoay dưới đối thủ đang chống tay.
+44 — Cậu ngả nhẹ về sau. Chỉ còn vài mảnh kính và viền sáng, đối thủ thu chân.
+45 — Cậu thả lỏng tay trống. Vành sáng gần như trong suốt, địch thoát trạng thái bị giữ.
+46 — Cậu trả trượng về bên vai. Vụn kính cuối tan hết vào cuối khung, địch có thể đứng dậy.
+47 — Cậu hạ khuỷu. Ô hiệu ứng trống, đối thủ tự do hồi phục.
+48 — Lior về thế chờ hướng phải. Ô hiệu ứng trống, kết thúc liên kích.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — GIỜ THỨ MƯỜI BA
+LIOR  /  KẾT LIỄU  /  84 KHUNG
+
+Lior đóng ngôi sao trên trượng vào ngực đối thủ. Một mặt đồng hồ kính màu bung ra sau lưng người trúng ấn, thắp sáng lần lượt mười hai ngôi sao trên vành. Khi hai kim trùng nhau, cả mặt đồng hồ ngừng chạy. Chính ngôi sao trong ngực đối thủ rời khỏi vị trí của nó, bay ngược lên gõ tiếng chuông thứ mười ba. Hai kim hóa thành một thanh kiếm có cánh. Sau khi kính vỡ, Lior chỉ thu về một đốm nắng.
+
+Hướng phải, 24 khung/giây. Tọa độ px từ góc trên trái ô động tác, phải và xuống là chiều dương. Mốc chân (196, 354), giữ nguyên gốc khi bay. Khung 14 xác nhận trúng ấn. Nếu hụt, bỏ qua đoạn triệu hồi và chuyển về thế chờ. Nếu trúng, neo ngực đối thủ tại (485, 163) đến khi kiếm hạ. Mỗi lần giữ hình dừng cả hai nhân vật cùng tất cả các lớp, không lặp sát thương.
+
+Lớp Sau từ 17 đến 76 chứa mặt kính, kim, cánh, chuông và mảnh vỡ, đặt sau cả hai nhân vật. Lớp FX thường phía trước nhân vật có góc trên trái (116, −80). Lớp Truoc từ 58 đến 73 chứa thanh kiếm và ánh va chạm, đặt trên cùng. Mỗi ảnh rộng 1920 × 960 hiển thị ở 960 × 480 trong hệ tọa độ này với góc trên trái (−132, −90). Ẩn lớp rộng khi ra ngoài khoảng khung tương ứng.
+
+MƯỢN MỘT NGÔI SAO
+01 — Lior dựng trượng. Một chấm vàng nhấp nháy trên đầu trượng, đối thủ còn tự do.
+02 — Cậu chuyển trọng tâm sang chân sau. Ánh sáng trải ra các cạnh ngôi sao, chưa chạm đích.
+03 — Cậu đưa tay trống lên. Vòng lam vàng lớn dần, đối thủ chưa bị giữ.
+04 — Cậu khép bàn tay trước ngực. Một ngôi sao bốn cánh tách đường viền trên đầu trượng, hướng sang địch.
+05 — Cậu thu vai. Ngôi sao xoay trong quầng sáng, còn cách xa đối thủ.
+06 — Cậu nghiêng trượng về phía mình. Cánh sao nở rộng, địch còn có thể rời tầm đâm.
+07 — Cậu hạ gối hết đà. Ngôi sao đạt kích thước lớn nhất cạnh gương mặt, chưa phóng đi.
+08 — Cậu xoay hông tới. Một đuôi sáng uốn theo đầu trượng, điểm ngắm nằm ngang ngực đối thủ.
+09 — Cậu mở bàn tay trước. Ngôi sao theo trượng quét lên, ánh đuôi kéo dài về trái. Địch còn tự do.
+10 — Cậu bước dồn lên chân trước. Đầu trượng vượt ngang mắt, vệt sáng bắt đầu cong xuống về phía đối thủ.
+11 — Cậu hạ cẳng tay. Một tia thẳng hình thành ở mũi trượng, bắt hướng vào tâm ngực địch.
+12 — Cậu duỗi khuỷu. Tia vàng rời trượng, đường cong phía sau gấp lại. Đối thủ còn khoảng trống để né.
+13 — Cậu dồn sức vào vai trước. Mũi tia gần chạm ngực, ngôi sao trên trượng thu nhỏ. Địch chưa bị giữ.
+14 — Lior ghìm cánh tay ngang vai. Ấn sao đóng tại (485, 163). GÂY SÁT THƯƠNG. Đối thủ giật về sau rồi bị giữ ở tâm ấn. Giữ thêm 2 nhịp.
+15 — Cậu bắt đầu thu khuỷu. Sao trên trượng tắt dần, sao trước ngực địch còn xoay, kéo vai địch thẳng lại.
+16 — Cậu nhấc trượng. Một sợi vàng nối trượng và ấn, viền tròn quanh ngực địch mở rộng.
+
+DỰNG MẶT ĐỒNG HỒ
+17 — Lior lùi hông. Bật lớp Sau, một đĩa kính nhỏ hiện phía sau ngực địch, trùng tâm ấn.
+18 — Cậu co khuỷu, khăn rủ xuống. Mặt kính lớn dần, các cánh hoa màu hổ phách xòe sau lưng địch.
+19 — Cậu kéo trượng gần thẳng. Hai kim xuất hiện trên nền kính sẫm, chân đối thủ bắt đầu nhấc khỏi đất.
+20 — Cậu khép bàn tay trống. Quầng mới xuất hiện trong tay, sợi nối tới địch mảnh đi. Địch treo tại tâm đồng hồ.
+21 — Cậu nâng tay hướng vào trượng. Sợi dẫn cuối tới địch tắt, hai đường sáng nối bàn tay và ngôi sao. Địch vẫn bị giữ.
+22 — Cậu mở ngón. Ngôi sao thứ nhất sáng ở đỉnh vành, kim dài chạy theo chiều kim đồng hồ. Địch chưa thể rơi.
+23 — Cậu vươn tay ra trước. Tấm kính nở qua hai vai địch, các cánh thủy tinh xoay sau lưng.
+24 — Cậu nhấc gót. Ngôi sao thứ hai sáng chếch trên bên phải. Vòng ngoài mở rộng quanh địch.
+25 — Cậu rời đất. Hai mầm cánh trắng hiện hai bên đồng hồ. Ấn sao trước ngực địch bắt đầu mờ.
+26 — Cậu nâng trượng và bàn tay trống. Ngôi sao thứ ba sáng, cánh tách thành nhiều lớp lông. Địch bị treo thẳng.
+27 — Cậu ngẩng cằm. Quả chuông nhỏ lộ ra phía trên tâm kính, ấn trước ngực địch tan vào vòng tròn.
+28 — Cậu kéo tay cao hơn. Ngôi sao thứ tư sáng ở mép phải, hai đường dọc hạ xuống hai bên đối thủ.
+29 — Cậu co gối trên không. Chuông lớn dần và nghiêng trái, hai cánh duỗi thêm. Địch nằm giữa hai đường dọc.
+30 — Cậu ghìm vai. Ngôi sao thứ năm sáng, vòng trước ngực địch bắt đầu co nhanh.
+31 — Cậu nâng tay trống gần đỉnh đầu. Chuông nghiêng hết sang trái, hai vạch ép sát vai địch.
+32 — Lior giữ tay trên cao. Ngôi sao thứ sáu sáng, chuông ngân, sóng ngang tỏa ra trong khi ấn lam siết tại (485, 163). GÂY SÁT THƯƠNG. Địch co người. Giữ thêm 1 nhịp.
+
+MƯỜI HAI VẠCH SÁNG
+33 — Cậu hạ nhẹ khuỷu. Chuông đảo sang phải, sóng ngang vượt mép kính, địch giãn vai sau cú siết.
+34 — Cậu xoay cổ tay vào trong. Ngôi sao thứ bảy sáng ở đáy vành, chớp lam rút khỏi ngực địch.
+35 — Cậu gập cánh tay trống, nắm lại. Chuông lắc hết sang phải, hai cánh xòe sau lưng đối thủ.
+36 — Cậu hạ trượng, lùi vai. Ngôi sao thứ tám sáng, vòng siết nới ra, địch vẫn treo giữa mặt kính.
+37 — Cậu hạ độ cao. Sóng chuông lan qua ngọn cánh, kim dài đuổi theo kim ngắn phía trên đầu địch.
+38 — Cậu cúi nhìn tay nắm. Ngôi sao thứ chín sáng, tia va chạm đầu tắt, địch chững lại.
+39 — Cậu xoay vai về sau. Sóng chuông mờ lần cuối, hai đường dọc lại dịch ra ngoài vai địch.
+40 — Cậu mở tay, bắt đầu bay lên. Ngôi sao thứ mười sáng bên trái, chuông nghiêng ngược và nâng lên trên đỉnh kính. Địch vẫn bị giữ.
+41 — Cậu đưa cổ tay qua trán. Kim dài quét xuống nửa dưới, cánh vàng nâng lên sau địch.
+42 — Cậu nâng trượng thêm. Ngôi sao thứ mười một sáng, vòng trước ngực địch nở rộng trước lần co thứ hai.
+43 — Cậu duỗi các ngón. Chuông chuyển hướng, hai vệt sáng dọc tiến vào gần thân địch.
+44 — Cậu vươn cao bàn tay trống. Sao thứ mười hai sáng trên cùng bên trái, khép đủ vòng. Ngực địch vẫn ở tâm.
+45 — Cậu giữ trượng chếch lên. Chuông nghiêng về phải, vòng sáng ép sát vai khiến địch cong lưng.
+46 — Lior hất bàn tay lên. Sóng chuông thứ hai tỏa ngang, chớp vàng xuyên dọc (485, 163). GÂY SÁT THƯƠNG. Đối thủ bật ngửa nhưng vẫn mắc giữa hai kim. Giữ thêm 1 nhịp.
+
+GIÂY BỊ ĐÁNH CẮP
+47 — Cậu chạm đỉnh động tác giơ tay. Cánh mở rộng, chuông lắc ngược. Đối thủ rũ xuống trong vòng ấn.
+48 — Cậu hạ cổ tay. Dư âm chuông lan qua cánh, kim dài chạy lên phía đỉnh mặt kính. Địch không rời tâm.
+49 — Cậu thu vai về giữa. Tia dọc mỏng dần, kim ngắn tiến sát vị trí mười hai giờ phía trên đầu địch.
+50 — Cậu hạ độ cao. Vệt chớp co nhỏ, các đường sáng hai bên đối thủ gần tắt.
+51 — Cậu rút khuỷu, ngả người. Hai đường dọc mờ lần cuối, vòng tròn còn giữ ngực địch.
+52 — Cậu kéo tay về ngực mình. Một ngôi sao mới hiện từ tâm kính ngay sau ấn trên ngực đối thủ. Chớp cũ tắt.
+53 — Cậu khép bàn tay. Sao thứ mười ba bắt đầu trượt lên giữa hai kim, địch khựng lại giữa không trung.
+54 — Cậu ngả về sau. Vệt sóng chuông cũ biến mất, ngôi sao đi qua phần trên mặt kính. Địch bị giữ yên.
+55 — Cậu thu nắm tay sát cằm. Hai kim chồng thẳng ở mười hai giờ. Ngôi sao tới y = 98, hai vạch xanh hiện hai bên địch.
+56 — Cậu giữ thân trên không, vai hơi nâng. Hai kim đứng yên, riêng ngôi sao tiếp tục bay lên. Đối thủ bất động.
+57 — Cậu ghìm tay trong một nhịp ngắn. Sao tiến sát quả lắc, hai cánh khép nhẹ, địch vẫn treo trên trục kiếm.
+58 — Cậu siết ngón lần cuối. Sao chạm chuông tại (485, 51), làn sóng thứ ba bật ra. Bật lớp Truoc, mũi kiếm hiện từ chỗ hai kim trùng nhau. Đối thủ chưa trúng kiếm.
+
+TIẾNG CHUÔNG THỨ MƯỜI BA
+59 — Lior bắt đầu đổ người về trước. Hai kim bật khỏi nhau và mờ dần, cánh nhỏ nở ở chuôi kiếm. Hai vạch áp vào sườn địch.
+60 — Cậu mở tay trống, hạ khuỷu. Chuông thu nhỏ rồi biến mất, kiếm dài ra trên trục x = 485. Địch bị ép thẳng dưới mũi kiếm.
+61 — Cậu đẩy vai theo trượng. Cánh kiếm vươn ngang, một tia vàng dẫn từ đầu trượng tới lưỡi. Địch vẫn bị ghim trước kính.
+62 — Cậu duỗi tay về đích. Hai kim tắt hẳn, mũi kiếm xuống y = 96. Đối thủ cúi đầu giữa hai vệt xanh.
+63 — Cậu lao xuống, hai tay cùng hướng về phải. Mũi kiếm qua y = 150, vòng trên tay trống tắt. Vai địch bắt đầu sụp.
+64 — Cậu duỗi chân đón đất. Mũi kiếm qua y = 222, vòng giữ và hai vạch dọc tắt dần. Địch bị ép xuống theo kiếm, chưa tính thêm sát thương.
+65 — Lior chạm đất, quật trượng xuống. Mũi kiếm đóng tại (485, 302), mặt kính vỡ thành mười hai mảnh lớn, tia vàng và lam bật thành quạt. GÂY SÁT THƯƠNG kết liễu. Địch đổ gập xuống đất. Giữ thêm 3 nhịp.
+66 — Cậu ghìm trượng thấp. Kiếm lún thêm, cánh nhỏ tan, sóng chuông biến mất. Địch nằm tại điểm rơi.
+67 — Cậu chùng sâu theo đà. Các mảnh xòe rộng, hai cánh lớn sau đồng hồ thu vào, đối thủ còn nằm yên.
+68 — Cậu kéo khuỷu về. Mũi kiếm dừng ở y = 316, chớp giữa thu hẹp. Đối thủ đã bại, không nhận thêm đòn.
+69 — Cậu ngẩng đầu. Ánh dọc chớp lần cuối, các tia tách khỏi điểm nện, lưỡi kiếm bắt đầu ngắn lại trên chỗ địch ngã.
+
+ĐỐM NẮNG TRỞ VỀ
+70 — Lior nâng trượng. Mặt kính mờ lần cuối, một ngôi sao nhỏ xuất hiện tại (485, 296). Địch nằm dưới các vòng sáng.
+71 — Cậu lùi hông. Xóa mặt kính, hai cánh lớn sắp tan. Ngôi sao tách khỏi vùng kiếm cắm, đối thủ bất động.
+72 — Cậu thu vai. Chỉ còn viền đồng hồ và mảnh kính ở lớp sau. Ngôi sao bay chếch lên trái, rời chỗ đối thủ.
+73 — Cậu dựng trượng. Sợi vàng nối đầu trượng với sao, lưỡi kiếm cuối tan. Đối thủ nằm ngoài đường bay về.
+74 — Xóa lớp Truoc. Cậu nghiêng trượng về mình, kéo ngôi sao theo một cung cao. Các gợn sáng dưới chân địch gần tắt.
+75 — Cậu ngả nhẹ lưng. Vòng sát đất tắt cuối khung, ngôi sao đi qua nửa đường. Đối thủ đã bại.
+76 — Cậu ngẩng mặt đón sao. Vành đồng hồ và mười hai mảnh kính mờ lần cuối. Đối thủ nằm tại chỗ.
+77 — Xóa lớp Sau. Cậu nâng tay trống. Ngôi sao vượt lên gần ngang đầu trượng, không còn ánh sáng quanh đối thủ.
+78 — Cậu xoay cổ tay trống ra ngoài. Cung sáng co lại, ngôi sao áp sát trượng từ bên phải. Địch bất động.
+79 — Cậu chìa tay đỡ. Ngôi sao lướt qua đỉnh cung, sợi dẫn ngắn dần. Địch đã ra khỏi ảnh hưởng của phép.
+80 — Cậu giữ trượng thẳng hơn. Sao nhập đúng lõi trượng, quầng sáng ôm lấy đầu kim vàng. Đối thủ nằm yên.
+81 — Cậu hạ cẳng tay trống. Ngôi sao co nhỏ trong lõi, các hạt sáng quay chậm quanh trượng. Địch không còn bị giữ.
+82 — Cậu trả vai về giữa. Quầng ngoài tắt hẳn cuối khung, chỉ giữ ngôi sao vốn gắn với trượng. Đối thủ vẫn ở tư thế bại trận.
+83 — Lior thả lỏng bàn tay. Mọi lớp hiệu ứng trống, hai đuôi khăn rơi theo quán tính. Đối thủ bất động.
+84 — Cậu đứng thẳng hướng phải, trượng về vị trí chờ. Mọi lớp hiệu ứng trống, kết thúc hoạt ảnh bại trận của đối thủ.
