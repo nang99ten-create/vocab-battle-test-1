@@ -1,0 +1,30 @@
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — ĐINH HỎA TÂM
+
+ĐÁNH THƯỜNG 01  •  12 khung  •  Nhịp đề xuất 24 khung/giây
+
+Cho chiến binh đảo đầu rìu, dùng mũi nhọn cuối cán đóng một chiếc đinh dung nham vào giữa thế thủ đối phương. Vỏ đinh đông cứng ngay lúc chạm, rồi vỡ tung khi chiến binh xoáy cổ tay rút cán. Đây là đòn đẩy lùi ở tầm gần. Mũi đinh luôn đi theo cán tới lúc chạm.
+
+Gây sát thương duy nhất ở 08. Giữ hình thêm 35 ms nếu trúng. Ở 01–05 gắn tâm ô hiệu ứng lên mũi cán, hiển thị cả ô rộng 0,78H. Ở 06–07 canh lần lượt các điểm (186, 256) và (295, 256) trên hiệu ứng vào mũi cán đang tiến, nới rộng ô lên 1,15H. Từ 08 đặt (256, 256) tại điểm chạm trước ngực. Mũi cán ở khung 08 nằm gần (413, 181) trong ô nhân vật. Giữ vết vỡ tại điểm chạm cũ khi mục tiêu lùi.
+
+Dựng hai lớp PNG cùng số khung, hướng mặc định sang phải. Đọc từ trái sang phải, hết hàng trên mới xuống hàng dưới. Ảnh động tác gồm 3 × 2 ô, mỗi ô 512 × 384 px, mốc chân (224, 353). Dải hiệu ứng gồm 3 ô ngang 512 × 512 px. Tọa độ trong hướng dẫn tính từ góc trên trái từng ô. Khi quay mặt sang trái, lật cả hai lớp và phản chiếu điểm neo. H là chiều cao nhân vật đứng thẳng trong game. Mỗi lần trúng chỉ tính một lần khi vào khung chỉ định. Khi giữ hình, dừng cả nhân vật và hiệu ứng. Các phản ứng bên dưới áp dụng khi đánh trúng. Khi hụt, tiếp tục phát động tác và để dung nham nguội đi ở điểm đã nhắm.
+
+Đảo cán · 01–04
+
+Khung 01 — Đứng nghiêng, rìu dựng cạnh vai trước. Một hạt đỏ xuất hiện ở chóp nhọn sát chân cán.
+Khung 02 — Nắm cán bằng cả hai tay và nghiêng đầu rìu về trước. Hạt đỏ dẹt lại, lộ hai cạnh đen.
+Khung 03 — Hạ khuỷu, kéo chéo cán ngang bụng. Một lõi nham thạch hình thoi nhú khỏi chóp, mép lõi cam sáng.
+Khung 04 — Bẻ cổ tay xoay đầu rìu ra sau lưng, đưa mũi cán về bên phải. Vỏ đinh kết thành bốn mặt, dung nham lách dọc khe giữa.
+
+Đóng đinh · 05–08
+
+Khung 05 — Bước tới, mở gối và giữ cán nằm ngang. Đinh nhọn dài hết cỡ, hai dòng đỏ ôm lấy phần chân đinh.
+Khung 06 — Dồn vai ra trước, bàn tay gần lưỡi rìu đẩy cán trượt qua tay dẫn. Một vệt nóng ngắn kéo từ gốc đinh theo trục đâm.
+Khung 07 — Chân trước chạm sàn, khuỷu tay duỗi mạnh. Vệt nóng kéo thẳng về ngực đối phương, đầu đinh lóe lên ở sát tầm chạm.
+Khung 08 — Lao hết tầm, tay sau ghì cán, tay trước xoáy mũi đinh. Đinh chạm ngực rồi bung viền vàng trắng. Gây sát thương một lần, làm hai vai đối thủ giật ra sau.
+
+Bẻ chốt · 09–12
+
+Khung 09 — Rút cán về hông và xoay ngược cổ tay. Vỏ đinh nứt, mảnh đen tách khỏi lõi, đối thủ lùi khoảng một phần tư H.
+Khung 10 — Trở lại thế hai tay giữ rìu chéo trước ngực. Vệt xuyên tắt, mảnh đá nóng tỏa tròn. Đối thủ bắt đầu ghìm chân.
+Khung 11 — Nâng lưỡi rìu, thu chân sau về thế trụ. Lõi trắng nguội dần sang cam, đối thủ dừng trượt.
+Khung 12 — Dựng rìu về cạnh vai. Xóa than đỏ cuối cùng, trả quyền điều khiển. Mảnh vỡ không gây thêm sát thương.
