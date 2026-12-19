@@ -21,7 +21,9 @@ for(const n in AMD.fx)AMF[n]={src:AMU('fx/'+n,AMD.fx[n].v),...AMD.fx[n]};
     {img:'am1',am:1,w:TW,t:'Amanzo',u:'orb',c1:'#c8ffb0',c2:'#3fbf5a',sk,ult},
     {img:'am2',am:2,w:TW,t:'Amanzo',u:'orb',c1:'#e2ffc8',c2:'#57d46c',sk,ult}]});
   NHOM_NV[so]='amanzo';
-  NHOM.amanzo=[...new Set([...Object.entries(AMP).filter(([n])=>MID.AFR||!/\dm$/.test(n)).map(([,f])=>f.src),...Object.values(AMF).map(f=>f.src),AMH.nho])];
+  // vào trận chỉ chờ ảnh đứng / thẻ; ảnh chiêu tải ngầm sau đó (amanzo chờ giải mã ảnh của chiêu trước khi phát)
+  NHOM.amanzo=[AMP.idle.src,AMH.nho,AMP.l35.src];
+  SAU_NAP.amanzo=()=>{setTimeout(()=>[...new Set([...Object.entries(AMP).filter(([n])=>MID.AFR||!/\dm$/.test(n)).map(([,f])=>f.src),...Object.values(AMF).map(f=>f.src)])].forEach(s=>anhKho(s)),0)};
   CARDS[so]={src:AMP.l35.src,c1:'#c8ffb0',c2:'#3fbf5a',zap:'#eaffd8',title:'Thực Nhân Hoa – Vạn Căn Thôn Thiên!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
   $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${AMH.nho}" alt="" draggable="false" style="--w:${Math.round(216*AMD.nho.w/AMD.nho.h)}"></div><b>${c.n}</b><small>Không có dạng tiến hóa</small></div>`);

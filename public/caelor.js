@@ -15,9 +15,9 @@ const CE_CFG={
   freezeChain:55, chainGap:4, // đòn dồn (đòn sau tới trong ≤ 4 khung): khựng ngắn cho khỏi giật cục
   // hiệu ứng nổ / va chạm: chạy chậm lại (fxRate = tốc độ so với bảng), không dừng khi khựng,
   // hết ảnh thì giữ ảnh cuối, mờ dần và nở nhẹ trong fxTail ms
-  fxRate:.6, fxTail:280, fxGrow:.08,
+  fxRate:.5, fxTail:700, fxGrow:.1,
   // mọi hiệu ứng: hiện dần fxIn ms (từ fxInFrom độ đậm, cỡ fxInScale), tắt dần fxOut ms thay vì bật / tắt phụt
-  fxIn:70, fxInFrom:.35, fxInScale:.9, fxOut:160, softSkip:['to_do','nhip_tim','khe_tim'],
+  fxIn:70, fxInFrom:.35, fxInScale:.9, fxOut:520, softSkip:['to_do','nhip_tim','khe_tim'],
   slowFx:['tim_no','canh_hoa','du_am','tia_cham','bao_long_vu','long_roi','gai_den','tim_vo'],
   vib:3,                     // biên độ rung của đối thủ trong lúc khựng (px)
   height:330,                // chiều cao người đứng (đơn vị game, như bản cũ)
@@ -65,7 +65,7 @@ async function ceRun(a,t,r,key){
   const beat2=M.fx.nhip_tim?M.fx.nhip_tim.frames.map(f=>mk(f.f,f.v)):[];   // nhịp tim ở đầu thứ hai của sợi tơ
   const cut=(M.cutins||[]).map(c=>mk(c.f,c.v));
   const all=[...Object.values(act).flat(),...Object.values(fxI).flat(),...beat2,...cut];
-  await Promise.race([Promise.all(all.map(i=>i.decode().catch(()=>{}))),new Promise(res=>setTimeout(res,2500))]);
+  await Promise.race([Promise.all(all.map(i=>i.decode().catch(()=>{}))),new Promise(res=>setTimeout(res,8000))]);   // ảnh liên kích / kết liễu tải ngầm: chờ tối đa 8 s
   if(!live())return;
   shout(a,CE_NAMES[key],1);
   // ---------- lớp ----------
@@ -225,7 +225,7 @@ async function ceRun(a,t,r,key){
       if(q<1){const e=nxtEase(q);return{i,op:CE_CFG.fxInFrom+(1-CE_CFG.fxInFrom)*e,sc:CE_CFG.fxInScale+(1-CE_CFG.fxInScale)*e}}return{i,op:1,sc:1}}
     if(sf.on){sf.on=0;sf.off=rt}
     if(SLOW.has(n))return{i:0};
-    const q=(rt-sf.off)/CE_CFG.fxOut;if(q<1)return{i:sf.last,op:1-q,sc:1+.05*q};return{i:0}};
+    const q=(rt-sf.off)/CE_CFG.fxOut;if(q<1)return{i:sf.last,op:1-q*q,sc:1+.06*nxtEase(q)};return{i:0}};
   const softening=()=>Object.entries(soft).some(([n,sf])=>!sf.on&&!SLOW.has(n)&&rt-sf.off<CE_CFG.fxOut);
   const fadeOf=f=>{const df=M.demon_fade;if(!df)return 1;if(f<df[0][0])return 1;return mot(df.map(x=>[x[0],x[1],0]),f)[0]};
   const loop=()=>new Promise(res=>{

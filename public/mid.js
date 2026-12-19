@@ -12,7 +12,7 @@
   const key = u => String(u || '').split('?')[0];
   const DATA = () => window.MIDDATA || {};
   // AFR (chèn khung giữa RIFE) đang TẮT: khung giữa làm chuyển động lờ đờ như quay chậm.
-  // Đặt  AFR = true  để bật lại (cần nạp lại các file *mid*.js trong index.html).
+  // Ảnh và dữ liệu khung giữa đã xoá khỏi repo (còn trong lịch sử git); bật lại cần sinh lại bằng tools/ rồi đặt AFR = true.
   const AFR = false;
   const STEP = 28;                     // ms cho mỗi khung giữa
   const loaded = new Map();            // url -> {im, ok}

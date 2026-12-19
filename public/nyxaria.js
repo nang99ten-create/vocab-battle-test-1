@@ -14,10 +14,11 @@
     {img:'nx1',nx:1,w:TW,t:'Nyxaria',u:'orb',c1:'#e2b8ff',c2:'#a855f7',sk,ult},
     {img:'nx2',nx:2,w:TW,t:'Nyxaria',u:'orb',c1:'#f1d4ff',c2:'#b86bff',sk,ult}]});
   NHOM_NV[so]='nyxaria';
-  const L=[SPR.nx1,NHO.nx1];
-  for(const k in NX3.moves){const m=NX3.moves[k];m.poses.forEach(p=>L.push(U(p.f,p.v)));m.fx.forEach(e=>e.frames.forEach(f=>L.push(U(f.f,f.v))));
-    (m.portraits||[]).forEach(p=>L.push(U(p.f,p.v)));if(m.throne)L.push(U(m.throne.back.f,m.throne.back.v),U(m.throne.front.f,m.throne.front.v))}
-  NHOM.nyxaria=L;
+  const src=k=>{const m=NX3.moves[k],L=[];m.poses.forEach(p=>L.push(U(p.f,p.v)));m.fx.forEach(e=>e.frames.forEach(f=>L.push(U(f.f,f.v))));
+    (m.portraits||[]).forEach(p=>L.push(U(p.f,p.v)));if(m.throne)L.push(U(m.throne.back.f,m.throne.back.v),U(m.throne.front.f,m.throne.front.v));return L};
+  // đòn thường tải trước khi vào trận; liên kích và kết liễu tải ngầm sau đó (engine chờ ảnh tối đa 2.5 s trước khi phát)
+  NHOM.nyxaria=[SPR.nx1,NHO.nx1,...src('hit1'),...src('hit2')];
+  SAU_NAP.nyxaria=()=>{setTimeout(()=>[...src('combo'),...src('fin')].forEach(s=>anhKho(s)),0)};
   CARDS[so]={src:SPR.nx1,c1:'#e2b8ff',c2:'#a855f7',zap:'#f1d4ff',title:'Ngai Vương Vĩnh Dạ!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
   $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.nx1}" alt="" draggable="false" style="--w:${c.F[0].w*.62}"></div><b>${c.n}</b><small>Không có dạng tiến hóa</small></div>`);
