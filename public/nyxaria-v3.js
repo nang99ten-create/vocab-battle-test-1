@@ -9,7 +9,8 @@
 const NX3U=(f,v)=>`/sprites/nyxaria/v3/${f}.webp?v=${v||NX3.v}`;
 const NX3_CFG={
   tick:1000/9,
-  freeze:80,                // khựng khi trúng / khi siết (0.06–0.1 s)
+  freeze:150, freezeLast:240, freezeCinch:110,   // khựng (hit stop): đòn thường / đòn cuối / nhịp siết (ms)
+  vib:3,                    // biên độ rung của đối thủ trong lúc khựng (px)
   shake:5,                  // biên độ rung màn hình (px) mỗi nhịp siết
   dimBase:.14, dimPeak:.34, // tối cảnh khi giữ / khi siết
   rim:'drop-shadow(0 0 3px rgba(190,110,255,.95)) drop-shadow(0 0 9px rgba(150,60,240,.6))',
@@ -135,7 +136,7 @@ async function nx3Run(a,t,r,key){
     try{(big?SFX.boom:SFX.hit)?.()}catch(_){}
     pop('-'+part[i],q.x,q.y-20,fin?44:30,'#e9c5ff');
     if(fin){setHp(t,r.hp[t],max);if(r.fatal&&key!=='fin'){showKO();koShown=true}}else setHp(t,Math.max(r.hp[t],pre-lost),max);
-    freeze(fin?110:NX3_CFG.freeze);
+    freeze(fin?NX3_CFG.freezeLast:NX3_CFG.freeze);
     knock(big?1.4:1)};
   // ---------- chuyển động của địch (engine điều khiển, theo đồng hồ riêng) ----------
   const tw=[];let sway=0,struggle=0,base={x:0,y:0,rot:0,sx:1,sy:1};
@@ -150,7 +151,8 @@ async function nx3Run(a,t,r,key){
     const tt=et/1000;
     s.rot+=sway*Math.sin(tt*2.2)*3;s.x+=sway*Math.sin(tt*2.2)*U*.012;
     tg.s.x=s.x;tg.s.y=s.y;tg.s.rot=s.rot;tg.s.sx=s.sx;tg.s.sy=s.sy;
-    tg.s.jx=struggle?Math.sin(tt*53)*tg.H*.006*struggle:0;tg.s.jy=0;
+    const nowp=performance.now(),vb=nowp<freezeUntil?NX3_CFG.vib*Math.sin(nowp*.12):0;   // rung tại chỗ trong lúc khựng
+    tg.s.jx=(struggle?Math.sin(tt*53)*tg.H*.006*struggle:0)+vb;tg.s.jy=0;
     tg.apply()};
 
   // ---------- kịch bản từng chiêu ----------
@@ -158,7 +160,7 @@ async function nx3Run(a,t,r,key){
   const at=(tk,f)=>cues.push({tk,f,done:false});
   const cinch=(ropes,tk,o={})=>at(tk,()=>{const tt=et/1000;ropes.forEach(R=>R.cinchAt.push(tt));
     tgTo({sx:1-NXT_CFG.cinch.squash},70);setTimeout(()=>{},0);at(tk+1,()=>tgTo({sx:1},120));
-    const c=tg.waist();sys.ring(c.x,c.y,tg.torsoW*1.4);shake(o.k||1);dimPulse();freeze();struggle=1.2;at(tk+3,()=>struggle=.35);
+    const c=tg.waist();sys.ring(c.x,c.y,tg.torsoW*1.4);shake(o.k||1);dimPulse();freeze(NX3_CFG.freezeCinch);struggle=1.2;at(tk+3,()=>struggle=.35);
     tg.img.style.filter=NX3_CFG.rim});
   const ropeW=R=>{R.w0f=()=>nxtRW(tg);return R};
   let tm=null;      // vị trí Nyxaria theo nhịp (dash, nhảy, về ngai)
