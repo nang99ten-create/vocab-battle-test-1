@@ -20,10 +20,10 @@ const LH_NAMES = {
 const LH_SPEED = { dt1: 1.05, dt2: 1.05, lk: 1, kl: 1 };        // 1 = nhịp 15 khung/giây của gói ảnh
 /* Khựng lúc trúng đòn: beat -> ms thật. Cả chiêu đứng hình đúng khung chạm đích, đối thủ rung nhẹ rồi mới văng. */
 const LH_STOP = {
-  dt1: { 10: 130 },
-  dt2: { 10: 60, 14: 150 },
-  lk: { 6: 90, 9: 130, 13: 120, 20: 80, 22: 80, 24: 120, 29: 220 },
-  kl: { 28: 170, 33: 200, 38: 240, 46: 120 }
+  dt1: { 10: 210 },
+  dt2: { 10: 100, 14: 240 },
+  lk: { 6: 150, 9: 210, 13: 190, 20: 130, 22: 130, 24: 190, 29: 350 },
+  kl: { 28: 270, 33: 320, 38: 380, 46: 190 }
 };
 const LH_DAMAGE = { dt1: 10, dt2: 14, lk: 29, kl: 38 };         // tư thế trừ máu
 
