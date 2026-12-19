@@ -8,7 +8,8 @@ Nguồn: gemini_raw/levi-hydrosmind/<chiêu>/01-Dong-tac (bảng động tác 3x
 Ra:    sprites/levi-hydrosmind/pose/<chiêu>NN.webp, fx/<chiêu>NN.webp,
        loop/{idle,portrait}.webp và public/levi-data.js.
 
-Mỗi khung chỉ được cắt sát phần có hình; độ lệch (ox, oy) so với góc trên trái
+Mỗi khung chỉ được cắt bỏ phần hoàn toàn trong suốt (alpha = 0), nên không mất
+hào quang mờ hay hạt nước nào ở rìa; độ lệch (ox, oy) so với góc trên trái
 ô gốc và cỡ ô gốc (cw, ch) được giữ lại, nên trong game các điểm neo trong mô tả
 (tính từ góc trên trái từng ô) vẫn dùng được nguyên. Không đổi tỉ lệ ảnh.
 """
@@ -22,7 +23,6 @@ OUT = os.path.join(ROOT, 'sprites', 'levi-hydrosmind')
 DATA = os.path.join(ROOT, 'public', 'levi-data.js')
 PAD = 4
 FOOT = (224, 353)
-BIG_SCALE = 0.6
 MOVES = {  # khóa trong game: (thư mục chiêu, số khung)
     'dt1': ('01-Thuong-Nhat-Diem-Xuyen-Tam', 12),
     'dt2': ('02-Thuong-Chiet-Lang', 12),
@@ -49,7 +49,8 @@ def frames_of(folder, rows):
 
 
 def save(im, path):
-    im.save(path, 'WEBP', quality=90, method=6, alpha_quality=95)
+    # Kênh alpha nén không mất (alpha_quality=100) để hào quang mờ và hạt nước giữ đúng độ trong.
+    im.save(path, 'WEBP', quality=92, method=6, alpha_quality=100)
     return hashlib.sha1(open(path, 'rb').read()).hexdigest()[:10]
 
 
@@ -66,12 +67,7 @@ def crop_entry(cell, path, threshold, with_cell=False):
     if not box:
         return None
     x0, y0, x1, y1 = map(int, box)
-    part = cell.crop(box)
-    if cell.width > 1000:
-        # Ảnh rộng 1920x960 của Kết Liễu: lưu 60% cỡ gốc cho nhẹ; game vẽ theo
-        # cỡ gốc (w, h trong dữ liệu) nên vị trí và tỉ lệ không đổi.
-        part = part.resize((round(part.width * BIG_SCALE), round(part.height * BIG_SCALE)), Image.LANCZOS)
-    entry = [x0, y0, x1 - x0, y1 - y0, save(part, path)]
+    entry = [x0, y0, x1 - x0, y1 - y0, save(cell.crop(box), path)]
     return entry + [cell.width, cell.height] if with_cell else entry
 
 
@@ -87,9 +83,9 @@ def main():
         effects = frames_of(os.path.join(RAW, folder, '02-Hieu-ung'), 1)
         assert len(poses) == total and len(effects) == total, (key, len(poses), len(effects))
         data['moves'][key] = {
-            'pose': [crop_entry(c, os.path.join(OUT, 'pose', f'{key}{i + 1:02d}.webp'), 8)
+            'pose': [crop_entry(c, os.path.join(OUT, 'pose', f'{key}{i + 1:02d}.webp'), 0)
                      for i, c in enumerate(poses)],
-            'fx': [crop_entry(c, os.path.join(OUT, 'fx', f'{key}{i + 1:02d}.webp'), 3, True)
+            'fx': [crop_entry(c, os.path.join(OUT, 'fx', f'{key}{i + 1:02d}.webp'), 0, True)
                    for i, c in enumerate(effects)],
         }
 

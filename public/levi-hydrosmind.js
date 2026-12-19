@@ -273,7 +273,6 @@ async function lhPlay(a, t, result, kind) {
   // The finisher's sea is drawn behind Levi so his scroll lock stays readable.
   const actor = lhLayer(move === 'kl' ? 10 : 8);
   const effect = lhLayer(9);
-  const blend = lhLayer(9);              // next effect frame fading in over the current one
   try {
     const images = [...clip.pose, ...clip.fx, ...Object.values(clip.mid)].filter(Boolean).map(frame => anhKho(frame.src));
     await Promise.all([original.decode(), ...images.map(item => item.p)]);
@@ -304,11 +303,10 @@ async function lhPlay(a, t, result, kind) {
     };
 
     effect.style.visibility = 'hidden';
-    blend.style.visibility = 'hidden';
     shout(a, LH_NAMES[move], 1);
     SFX.cast();
     lhPlace(actor, clip.pose[0], home.x, home.y, LH_DATA.foot, k, direction);
-    field.append(actor, effect, blend);
+    field.append(actor, effect);
     hid(attacker, 1);
     hidden = true;
     enemy.style.transformOrigin = '50% 100%';
@@ -336,7 +334,8 @@ async function lhPlay(a, t, result, kind) {
           enemy.style.scale = '1 ' + squash.toFixed(3);
           moved = true;
 
-          // Second half of a beat: RIFE in-between for the body, next effect frame fading in.
+          // Second half of a beat: RIFE in-between for the body. Effect frames are shown
+          // as drawn, fully opaque (no cross-fade, which left half-transparent copies).
           const late = lhClamp((frame - i - 1.5) * 2, 0, 1);
           const place = LH_STAGE[move](i + 1, frame, g);
           const body = late > 0 && clip.mid[i + 1] || clip.pose[i];
@@ -344,12 +343,6 @@ async function lhPlay(a, t, result, kind) {
           const cell = clip.fx[i];
           if (cell) lhPlace(effect, cell, place.fx.at.x, place.fx.at.y, place.fx.anchor, place.fx.width / cell.cw, direction);
           else lhPlace(effect, null);
-          const next = clip.fx[i + 1];
-          if (late > 0 && next && (!cell || next.cw === cell.cw)) {
-            const ahead = LH_STAGE[move](i + 2, i + 2, g).fx;
-            lhPlace(blend, next, ahead.at.x, ahead.at.y, ahead.anchor, ahead.width / next.cw, direction);
-            blend.style.opacity = (late * .8).toFixed(3);
-          } else lhPlace(blend, null);
           if (!whooshed && i >= 4) { whooshed = true; SFX.whoosh?.(); }
 
           while (nextHit < hitFrames.length && i + 1 >= hitFrames[nextHit]) {
@@ -386,7 +379,7 @@ async function lhPlay(a, t, result, kind) {
         .then(() => { enemy.style.transformOrigin = before.origin; });
       else enemy.style.transformOrigin = before.origin;
     }
-    [actor, effect, blend].forEach(img => img.remove());
+    [actor, effect].forEach(img => img.remove());
     if (damaged && result.fatal && live()) showKO();
   }
 }
