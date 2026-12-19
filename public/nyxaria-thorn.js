@@ -30,7 +30,7 @@ const NXT_CFG={
   // bulge = độ phình của song; thick/minW = bề dày song; rings = độ cao các vòng ngang; spire = độ cao vương miện
   // lồng (vuốt gai): song mọc từ đất, phình ra rồi quặp qua đỉnh, mũi chúc xuống đầu địch (cross > 1: mũi vượt qua tâm)
   // vines = dây gai xoắn ốc quanh lồng; spikes = gai đất trồi quanh chân; stake = gai đâm vào trong khi rung / siết
-  cage:{bars:9, stagger:.016, r:.46, rTorso:1.6, ry:.3, height:1.42, dome:.44, bulge:.1, thick:1.95, minW:.042, twist:.1,
+  cage:{bars:9, stagger:.016, r:.33, rTorso:1.15, ry:.3, height:1.24, dome:.42, bulge:.08, thick:1.6, minW:.034, twist:.1,
         cross:1.18, vines:2, spikes:16, cracks:11, stake:.6},
   particles:{max:70, low:28},
   drop:.36             // độ đậm bóng dây trên người địch
@@ -370,9 +370,9 @@ class NxtCage{
       return Object.assign(new NxtRope({seed:101+i*13}),{th,idx:i,big,delay:(1-Math.sin(th))*.5*C.stagger*C.bars,lean:(rn()-.5)*.16,
         hk:big?.94+rn()*.06:.78+rn()*.1,cr:C.cross*(big?1:.9)+(rn()-.5)*.1})});
     this.vines=Array.from({length:C.vines},(_,i)=>Object.assign(new NxtRope({seed:500+i*31}),{idx:i,th0:Math.PI/2+i/C.vines*Math.PI*2,dir:i%2?-1:1,turns:1.05+rn()*.3,v1:.6+rn()*.14}));
-    this.spikes=Array.from({length:C.spikes},(_,i)=>({th:(i+rn()*.7)/C.spikes*Math.PI*2,r:1.05+rn()*.5,h:.08+rn()*.17,w:.07+rn()*.05,lean:.25+rn()*.45,dl:rn()*.25}));
+    this.spikes=Array.from({length:C.spikes},(_,i)=>({th:(i+rn()*.7)/C.spikes*Math.PI*2,r:1.02+rn()*.28,h:.07+rn()*.13,w:.07+rn()*.05,lean:.25+rn()*.45,dl:rn()*.25}));
     this.cracks=Array.from({length:C.cracks},(_,i)=>{const th=(i+rn()*.8)/C.cracks*Math.PI*2,pts=[];let r=.2,a=th;
-      while(r<1.75){pts.push([r,a]);r+=.13+rn()*.12;a+=(rn()-.5)*.28}return{pts,w:.6+rn()*.6}});
+      while(r<1.45){pts.push([r,a]);r+=.13+rn()*.12;a+=(rn()-.5)*.28}return{pts,w:.6+rn()*.6}});
     this.stakes=[];this.bars.forEach(b=>{if(Math.abs(Math.cos(b.th))<.3)return;[.3+rn()*.08,.52+rn()*.1].forEach((v,k)=>this.stakes.push({b,v,k,len:.75+rn()*.4,ph:rn()*6}))});
     this.all=[...this.bars,...this.vines]}
   shake(t,dirX,dirY){this.rattle.push({t,dx:dirX,dy:dirY})}
