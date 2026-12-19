@@ -34,7 +34,9 @@ const CE_CFG={
   // liên kích: phóng to mũi tên / hiệu ứng (nhân thêm vào boom) và đặt tâm vụ nổ giữa người đối thủ
   combo:{scale:{lua_ghim:1.45,troi:1.35,quat_canh:1.3,bao_long_vu:1.3,tien_thien:1.5,hao_quang:1.3,mua_ten:1.25,
           tia_cham:1.15,tu_cung:1.3,dai_cung:1.3,thien_nga:1.35,long_roi:1.4},
-         center:['bao_long_vu','tia_cham','troi','long_roi'], bodyMid:.5}
+         center:['bao_long_vu','tia_cham','troi','long_roi'], bodyMid:.5,
+         // thiên nga: ảnh 1–4 bay vào giữa người địch; ảnh 5 (vòng xoáy) và 6 (cánh mở) đặt tâm vòng tròn giữa người địch
+         swanRing:{from:5, anchor:{5:[.47,.5],6:[.5,.47]}}}
 };
 const CE_NAMES={hit1:'Tâm Tiễn!',hit2:'Song Dực Họa Tâm!',combo:'THIÊN NGA VŨ KHÚC!',fin:'Khế Ước Tim Đen!'};
 
@@ -168,7 +170,9 @@ async function ceRun(a,t,r,key){
       case 'bow_to_target':case 'low_flight':case 'bow_to_rose':{
         const L=launchPt(e,f);let T=C();
         if(n==='lua_ghim'){const k=Math.floor((i-1)/3);T=k===0?tg.pt(.24,.35):k===1?Wt():C()}
-        if(e.socket==='low_flight'){const p=Ft();T={x:p.x+d*H*.35,y:p.y-H*.28}}
+        if(e.socket==='low_flight'){const SR=CE_CFG.combo.swanRing,mid=tg.pt(CE_CFG.combo.bodyMid);
+          if(i>=SR.from){const a=SR.anchor[i]||[.5,.5];put(im,fr,s,mid,a[0],a[1]);return}
+          T=mid}
         if(e.width_fraction_of_distance){ // song dực: kéo từ tay cung tới ngực địch
           const dist=Math.hypot(T.x-L.x,T.y-L.y),s2=e.width_fraction_of_distance[i-1]*dist/fr.bw;put(im,fr,s2,L,0,.5,angTo(L,T));return}
         const q=ff?ff[Math.min(i-1,ff.length-1)]:1,tip={x:L.x+(T.x-L.x)*q,y:L.y+(T.y-L.y)*q};
