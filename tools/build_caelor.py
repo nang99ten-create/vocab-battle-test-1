@@ -11,10 +11,11 @@ Ra:    sprites/caelor/{pose,fx,manu}/<chiêu>NN.webp (khung gốc, 24 khung/giâ
 
 Ba lớp của một chiêu (Ma Nữ, Caelor, hiệu ứng) giữ đúng hình học trong mô tả: ô
 Caelor là gốc, ô Ma Nữ ở (142, -82), ô hiệu ứng ở (156, -76) (riêng Bán Nguyệt
-Hồng ở (100, -76)). Vì gốc ô đứng yên suốt chiêu, khung giữa được nội suy trên cả
-ô (không cần căn neo) rồi chấm điểm bằng mid_lib.score; cặp nào điểm < 0.5 thì bỏ
-(game giữ khung trước như bản 24 khung/giây). Mỗi ảnh chỉ cắt sát phần có hình và
-giữ lại độ lệch (ox, oy) so với góc trên trái ô gốc. Không đổi tỉ lệ ảnh.
+Hồng ở (100, -76)). Lớp hiệu ứng giữ nguyên ảnh gốc, không nội suy. Vì gốc ô đứng yên suốt chiêu, khung giữa được nội suy trên cả
+ô (không cần căn neo) rồi chấm điểm bằng mid_lib.score; cặp nào điểm < 0.5 hoặc nhạt/đậm hơn hai
+khung kề quá 8% thì bỏ (game giữ khung trước như bản 24 khung/giây). Mỗi ảnh chỉ cắt sát phần có hình và
+giữ lại độ lệch (ox, oy) so với góc trên trái ô gốc; ảnh lưu webp lossless nên
+màu và độ trong suốt giữ y như bảng gốc. Không đổi tỉ lệ ảnh.
 """
 import argparse, hashlib, json, os, shutil, subprocess, sys, tempfile
 import numpy as np
@@ -39,8 +40,11 @@ MOVES = {  # khóa trong game: (tên tệp nguồn, số khung, góc ô hiệu �
 MANU_CELL = (142, -82)
 HIP = (194, 210)       # neo hông lúc chờ trong ô Caelor
 GROUND = 346           # mũi chân thấp nhất của dáng chờ
-THRESH = {'pose': 8, 'fx': 3, 'manu': 6}
+THRESH = 0            # cắt theo mọi điểm ảnh có alpha > 0: không bỏ chút ánh sáng mờ nào
 MIN_SCORE = 0.5
+MASS_BAND = (0.92, 1.08)
+# Lớp hiệu ứng chỉ dùng ảnh gốc: khung nội suy làm ánh sáng mềm/nhạt đi. Thân Caelor và Ma Nữ có khung giữa.
+MID_LAYERS = ('pose', 'manu')  # khung giữa phải giữ độ đặc/độ sáng như hai khung kề, nếu không bỏ
 
 
 def sheet_cells(who, stem, total, per, cols, rows, sub):
@@ -57,7 +61,8 @@ def sheet_cells(who, stem, total, per, cols, rows, sub):
 
 
 def save(rgba, path):
-    Image.fromarray(rgba).save(path, 'WEBP', quality=90, method=6, alpha_quality=95)
+    # Lossless: giữ nguyên từng điểm màu và độ trong suốt của ảnh gốc (hiệu ứng phát sáng không bị nén mờ).
+    Image.fromarray(rgba).save(path, 'WEBP', lossless=True, quality=100, method=4)
     return hashlib.sha1(open(path, 'rb').read()).hexdigest()[:10]
 
 
@@ -99,7 +104,7 @@ def rife_sequence(cells):
             name = f'{2 * i + 2:08d}.png'
             col = cv2.imread(os.path.join(outs['c'], name)).astype(np.float32)
             alp = cv2.imread(os.path.join(outs['a'], name)).astype(np.float32).mean(axis=2) / 255
-            alp = np.clip((alp - 0.02) / 0.96, 0, 1)
+            alp = np.clip((alp - 1 / 255) / (254 / 255), 0, 1)   # chỉ bỏ nhiễu 1/255 của nền
             rgb = (col / np.maximum(alp[..., None], 1 / 255))[..., ::-1]
             rgb = _fill_edges(np.clip(rgb, 0, 255), alp)
             rgb[alp < 0.01] = 0
@@ -109,12 +114,22 @@ def rife_sequence(cells):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+def mass_ratio(mid, a, b):
+    """(tổng alpha, tổng độ sáng x alpha) của khung giữa so với trung bình hai khung kề."""
+    def m(x):
+        x = x.astype(np.float32)
+        al = x[..., 3] / 255
+        return al.sum(), (x[..., :3].mean(axis=2) * al).sum()
+    (ma, ga), (mb, gb), (mm, gm) = m(a), m(b), m(mid)
+    return mm / max((ma + mb) / 2, 1e-6), gm / max((ga + gb) / 2, 1e-6)
+
+
 def build_layer(key, layer, cells, use_mids, qa):
     folder = os.path.join(OUT, layer)
-    th = THRESH[layer]
+    th = THRESH
     frames = [crop_entry(c, os.path.join(folder, f'{key}{i + 1:02d}.webp'), th) for i, c in enumerate(cells)]
     mids = [None] * (len(cells) - 1)
-    if use_mids:
+    if use_mids and layer in MID_LAYERS:
         raw = rife_sequence(cells)
         for i, mid in enumerate(raw):
             a, b = cells[i], cells[i + 1]
@@ -123,6 +138,9 @@ def build_layer(key, layer, cells, use_mids, qa):
             if np.abs(a.astype(np.int16) - b.astype(np.int16)).max() <= 2:
                 continue                      # hai khung như nhau
             s, m = score(mid, a, b)
+            mass, glow = mass_ratio(mid, a, b)
+            if not (MASS_BAND[0] <= mass <= MASS_BAND[1] and MASS_BAND[0] <= glow <= MASS_BAND[1]):
+                s = 0.0               # khung giữa nhạt/đậm hơn hai khung kề: hiệu ứng sẽ nhấp nháy
             if qa:
                 strip = np.concatenate([a, mid, b], axis=1)
                 bg = np.full(strip.shape[:2] + (3,), 60, np.uint8)
@@ -176,8 +194,8 @@ def main():
 
     # Dáng đứng yên = khung 01 (thế chờ) của Nụ Hôn Xuyên Gió, cùng ngoại hình với khung ra đòn.
     guard = sheet_cells('Caelor', MOVES['dt1'][0], 12, 6, 3, 2, '01-Dong-tac')[0]
-    data['idle'] = crop_entry(guard, os.path.join(OUT, 'loop', 'idle.webp'), 8)
-    x0, y0, x1, _ = bbox(guard, 8)
+    data['idle'] = crop_entry(guard, os.path.join(OUT, 'loop', 'idle.webp'), THRESH)
+    x0, y0, x1, _ = bbox(guard, THRESH)
     head = guard[y0:min(384, GROUND + PAD), x0:x1]
     data['portrait'] = [int(head.shape[1]), int(head.shape[0]), save(head, os.path.join(OUT, 'loop', 'portrait.webp'))]
     with open(DATA, 'w', encoding='utf8') as f:
