@@ -1,0 +1,77 @@
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — THIÊN HẢI ĐẢO HUYỀN
+
+KẾT LIỄU   •   48 khung   •   Gợi ý 20 khung/giây
+
+Quyển trục chứa bức họa một mặt biển. Khi pháp sư cúi chào và mở tranh, nước từ dưới chân đối phương chảy ngược lên trời. Chàng lật mặt giấy, biến đáy biển thành trần nước và nhấc đối thủ vào giữa hai tầng sóng. Lúc trang giấy cuộn lại, biển treo trên cao bị hút vào một điểm. Chàng lao xuống, đóng đầu trục như đóng ấn. Biển giáng thẳng vào điểm đó rồi rút sạch, chỉ để lại một giọt rơi đúng nơi đã bắt đầu.
+
+Đặt điểm đáp trên mặt sàn dưới chân mục tiêu khi mở chiêu. Giữ điểm này cố định trong thế giới. Ở 01–09 dùng ô nhỏ rộng 1,58H, neo (256, 382) tại điểm đáp. Ở 10–42 dùng một PNG 1920 × 960 px mỗi khung, rộng khoảng 5,6H, neo (960, 742) tại cùng điểm đáp. Từ 36 đến 42 chuyển mốc dọc sang 762 để khớp chân cột nước. Ở 43–48 trở lại ô nhỏ rộng 1,45H, neo (256, 382). Giữ tỉ lệ gốc. Tách nhân vật ra phía trước lớp nước để đọc được động tác khóa trục.
+
+Cho pháp sư bay từ 20, đạt độ cao 0,75H ở 27–29. Từ 30, lao chéo về phía điểm đáp, kết thúc với đầu trục chạm sàn tại đó. Ở khung 36, đầu trục nằm xấp xỉ (335, 344) trong ô nhân vật. Căn theo đầu trục thay cho giữa thân khi tiếp đất. Sau đó chuyển mượt về mốc chân đứng. Hai lần gây sát thương ở 20 và 36. Giữ hình thêm 45 ms ở 20, ngưng 65 ms trước khi đổ nước ở 31, giữ thêm 95 ms khi đóng ấn ở 36. Chỉ lần cuối là đòn kết liễu.
+
+Dựng hai lớp PNG cùng số khung, hướng mặc định sang phải. Đọc từ trái sang phải, hết hàng trên mới xuống hàng dưới. Ảnh động tác gồm 3 × 2 ô, mỗi ô 512 × 384 px, mốc chân (224, 353). Dải hiệu ứng gồm 3 ô ngang 512 × 512 px. Tọa độ trong hướng dẫn tính từ góc trên trái từng ô. Khi quay mặt sang trái, lật cả hai lớp và phản chiếu điểm neo. H là chiều cao nhân vật đứng thẳng trong game. Mỗi lần trúng chỉ tính một lần khi vào khung chỉ định. Khi giữ hình, dừng cả nhân vật và hiệu ứng. Các phản ứng bên dưới áp dụng khi đánh trúng. Khi hụt, tiếp tục phát động tác và để nước tan ở điểm đã nhắm.
+
+Khai quyển · 01–09
+
+Khung 01 — Pháp sư nâng trục nằm ngang bằng hai tay. Một gợn tròn bằng miệng chén mở dưới chân mục tiêu, nước đọng ở chính giữa.
+Khung 02 — Hạ mắt nhìn lõi trục. Gợn tròn có thêm viền vàng, một giọt nhỏ tách khỏi mặt nước.
+Khung 03 — Cúi đầu, giữ trục sát ngực. Giọt nước đi lên thay vì rơi, kéo theo vài sợi mảnh.
+Khung 04 — Gập lưng sâu như hành lễ, tay áo trôi ra sau. Các hạt nước quanh chân cũng bắt đầu bay ngược lên.
+Khung 05 — Gập một gối và đưa trục xuống trước bụng. Vòng ấn lan tới hai bên bàn chân, giọt chính nổi ngang gối đối thủ.
+Khung 06 — Quỳ hẳn, hạ trục ngang đùi. Đường sáng chéo quấn quanh giọt nước, nền nước phía dưới sáng dần.
+Khung 07 — Kéo hai đầu ra vừa đủ để thấy phần giấy võng. Giọt nước tròn rõ, các hạt nhỏ rải dọc hai bên bắp chân.
+Khung 08 — Hai tay mở rộng khi còn quỳ. Mặt nước trải ra như trang giấy, giọt chính lên gần bụng. Đối thủ còn có thể thoát khỏi vòng.
+Khung 09 — Nâng người, trang mở ngang eo. Một quầng sáng khóa quanh giọt nước. Chốt vị trí vòng dưới chân để chuẩn bị chuyển sang ảnh rộng.
+
+Dựng biển trên trời · 10–20
+
+Khung 10 — Nâng trang lên ngực. Chuyển sang lớp rộng, hai dòng nước tách khỏi vành dưới, một bên trái và một bên phải. Giữ giọt chính giữa hai dòng.
+Khung 11 — Kéo hai đầu giấy về phía trước mặt. Hai dòng nước uốn ra ngoài, đỡ lấy một lớp nước mỏng phía trên.
+Khung 12 — Đưa trang qua trán, mắt nhìn lên. Hai vòi nước nối thành một dải sóng ở giữa, những giọt nhỏ bám vào mặt dưới.
+Khung 13 — Giữ trang cao trên đầu và mở vai. Dải nước dày thêm, xuất hiện một vành ấn dẹt dưới lớp sóng lơ lửng.
+Khung 14 — Ngả thân ra sau, bắt đầu nghiêng trang. Hai mép sóng vươn rộng theo hai đầu giấy, vòng nước dưới chân vẫn đứng yên.
+Khung 15 — Đổi chân trụ, xoay vai sang bên. Lớp nước phía trên được kéo lên qua đầu đối thủ, bề mặt gợn thành nhiều nếp.
+Khung 16 — Xoay lưng ba phần tư, giữ giấy cao và căng. Hai cột nước bên hông cong vào, chừa một vùng rỗng cho mục tiêu ở giữa.
+Khung 17 — Quay lưng trọn một nhịp và hạ trang về tầm vai. Mặt biển lật úp, viền bọt hướng xuống. Quả cầu ở tâm phồng to.
+Khung 18 — Tiếp tục xoay, hai tay kéo trang đi ngang. Mặt biển vươn qua cả hai cột bên, các vòng trên quả cầu bắt chéo nhau.
+Khung 19 — Xoay mặt sang phải, hai tay mở rộng. Sóng trên cao đạt gần hết bề ngang. Dòng hút bắt đầu nâng gót đối thủ trong vòng.
+Khung 20 — Hai chân pháp sư rời sàn khi trang giấy hạ thành một cung trước bụng. Lõi cầu lóe trắng và hút đối thủ lên. Gây sát thương lần 1, nhấc chân đối thủ khoảng 0,6H.
+
+Mưa đứng yên · 21–28
+
+Khung 21 — Giữ tư thế lơ lửng, ngửa mặt và mở ngực. Quầng hút tan thành bọt. Đối thủ chậm lại khi thân lọt giữa những đường sáng quanh quả cầu.
+Khung 22 — Nâng cao đầu giấy phía trước, kéo thấp tay giữ lõi. Vài sợi nước ngắn rủ xuống từ biển treo, cột bên bắt đầu rút lên.
+Khung 23 — Dựng trang gần thẳng đứng, tay áo trễ xuống. Những sợi nước mọc dài, đầu sợi sáng như giọt mưa. Cầu giữ đối thủ lơ lửng.
+Khung 24 — Đưa đầu trục dưới sát hông, co nhẹ đầu gối. Nước rút khỏi hai bên, chỉ còn phần trên nối với biển. Đối thủ trôi xuống một ít theo quả cầu.
+Khung 25 — Giữ trục dọc trước người, bàn chân còn lơ lửng. Các giọt mưa kéo thành một hàng hướng vào tâm, hai vòm nước gần biến mất.
+Khung 26 — Kéo hai mép giấy về gần nhau, nâng gối. Những đường sáng quấn chặt hơn quanh quả cầu. Mưa dừng giữa không trung, chưa gây thêm sát thương.
+Khung 27 — Co người ôm quyển trục, tóc dạt lên phía sau. Quả cầu co nhanh, mép biển hai bên bắt đầu võng xuống.
+Khung 28 — Khép người thật gọn như nén lò xo. Lõi nước thu nhỏ trước ngực đối thủ, đầu các sợi mưa đồng loạt hướng về nó.
+
+Đổ biển vào một điểm · 29–36
+
+Khung 29 — Bất ngờ ưỡn người và quăng trục lên sau đầu, để dải giấy mở lại. Hai luồng nước xiên tách khỏi biển, quả cầu thu về phía trên.
+Khung 30 — Dang hai tay, thân lướt sang phải. Hai mép biển bị kéo vào trong, các vệt mưa ngắn lại. Đối thủ bị nhấc thêm một nhịp.
+Khung 31 — Giữ lõi trục cao, tay trống chỉ chéo xuống. Đầu mưa dừng gần như đứng yên quanh một điểm sáng. Ngưng thêm 65 ms để người chơi nhìn rõ mặt biển sắp đổ.
+Khung 32 — Chúi đầu lao xuống, tóc và giấy quặt ra sau. Nước dồn qua chính giữa biển, tạo đầu cột sáng. Kéo đối thủ xuống cùng cột.
+Khung 33 — Duỗi thân theo đường chéo, đưa trục đi trước. Hai luồng bên ôm lấy cột nước, quả cầu bị nuốt vào giữa. Đối thủ mất thế lơ lửng.
+Khung 34 — Thu giấy vào lõi, cánh tay cầm trục vươn hết tầm. Hai mép biển gặp nhau thành chữ V, đầu cột nước hạ xuống gần vòng dưới. Chân đối thủ sát mặt sàn.
+Khung 35 — Chùng đầu gối đón đất, dựng đầu trục hướng xuống. Đầu dòng nước vừa chạm vòng ấn, thân đối thủ khuỵu theo. Chưa tính đòn kết liễu.
+Khung 36 — Quỳ một gối và đóng đầu trục vào điểm đáp. Cột nước nện xuống, một đường sáng xé ngang và hai vạt nước phun mạnh sang hai bên. Gây sát thương lần 2, ép đối thủ ngã tại tâm. Giữ khoảnh khắc va chạm thêm 95 ms.
+
+Biển rút · 37–42
+
+Khung 37 — Giữ trục cắm thẳng, ngẩng đầu vừa đủ. Mặt biển trên cao tan hết, lõi dọc còn sáng. Hai vạt nước vượt ra xa, đối thủ nằm tại điểm vừa trúng.
+Khung 38 — Cúi người theo lực phản hồi, giữ nguyên tay trên trục. Ánh dọc rút xuống, sóng bắn hai phía bắt đầu cuộn vào trong.
+Khung 39 — Hạ trán gần đầu trục. Giọt đầu tiên tụ lại trên vòng ấn, các tia nước bên ngoài ngắn đi. Không tính va chạm với bọt nước.
+Khung 40 — Ngẩng đầu, đặt bàn chân trước vững hơn. Hai vạt sóng hạ thấp, giữa chúng xuất hiện một viên nước tròn.
+Khung 41 — Nhấc trục khỏi sàn, gối sau còn chạm đất. Từng đợt bọt rút về tâm, viên nước treo cao hơn và nhận lại quầng sáng.
+Khung 42 — Đẩy thân đứng lên, mở nhẹ đầu giấy. Sóng lớn tan gần hết, chỉ giữ giọt chính và vòng đáy. Khóa vị trí dư âm dù đối thủ đã biến mất.
+
+Giọt nước cuối · 43–48
+
+Khung 43 — Tay trước kéo dải giấy ngắn ra ngang eo. Trở lại ô nhỏ. Giọt nước ở đỉnh cung, viền vàng quanh nó rõ lên lần cuối.
+Khung 44 — Mở hai tay, cho trang giấy võng mềm. Giọt nước bắt đầu rơi, những tia còn lại trên vòng ấn biến thành chuỗi hạt.
+Khung 45 — Thu tay đón mép giấy. Giọt rơi qua ngang bụng, vòng đáy thu vào và giảm sáng.
+Khung 46 — Cuộn dải giấy quanh lõi bằng cả hai tay. Giọt nước rơi về ngang gối, quầng chéo xung quanh mờ dần.
+Khung 47 — Dựng trục kín trước ngực. Viên nước nhỏ lại chỉ bằng hạt châu, cách mặt nước một khoảng ngắn.
+Khung 48 — Thả tay trống và về thế đứng thanh thản. Giọt cuối chạm vòng nhỏ ngay nơi mở chiêu. Xóa hiệu ứng khi ra khỏi khung, kết thúc động tác.
