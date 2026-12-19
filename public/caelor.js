@@ -10,7 +10,7 @@ const CEU=(f,v)=>`/sprites/caelor/v2/${f}.webp?v=${v||CE2.v}`;
 const CE_CFG={
   frame:1000/15,             // gói vẽ cho 12 khung/giây; phát 15 khung/giây (nhanh 1.25×) cho khỏi lờ đờ
   // hiệu ứng nổ / va chạm: phóng to so với kích thước gốc (bội số)
-  boom:{tim_no:1.6,du_am:1.5,tia_cham:1.6,bao_long_vu:1.3,tim_vo:1.4,khoi_tim:1.3,gai_den:1.2},
+  boom:{ten_den:1.5,hong_den:1.45,tim_no:1.6,du_am:1.5,tia_cham:1.6,bao_long_vu:1.3,tim_vo:1.4,khoi_tim:1.3,gai_den:1.2},
   freeze:150, freezeLast:240, // khựng (hit stop) khi trúng: đòn lẻ / đòn cuối (ms)
   freezeChain:55, chainGap:4, // đòn dồn (đòn sau tới trong ≤ 4 khung): khựng ngắn cho khỏi giật cục
   // hiệu ứng nổ / va chạm: chạy chậm lại (fxRate = tốc độ so với bảng), không dừng khi khựng,
@@ -24,7 +24,11 @@ const CE_CFG={
   demonGap:1.42,             // ác ma đứng cách đối thủ 1.42 H (theo bố cục sân 16:9 của gói)
   riftY:1.5,                 // khe tim: cao 1.5 H trên mặt sàn, trên điểm đặt ác ma
   chest:.62, waist:.5,       // ngực / eo ác ma tính theo H từ chân
-  color:'#ffc4dc'
+  color:'#ffc4dc',
+  // kết liễu: mũi tên đen triệu hồi bay từ cung lên khe nứt (khung 15 -> 18), giữ ảnh chạm khe 18–20, ảnh vỡ 21–24
+  summon:{from:15,hit:18,burst:21,end:24,scale:1.5},
+  // kết liễu: Caelor nghiêng cả người quanh điểm buông dây cho cung chĩa vào đóa hồng
+  aim:{in:[98,103], out:[112,116], max:40}
 };
 const CE_NAMES={hit1:'Tâm Tiễn!',hit2:'Song Dực Họa Tâm!',combo:'THIÊN NGA VŨ KHÚC!',fin:'Khế Ước Tim Đen!'};
 
@@ -90,7 +94,9 @@ async function ceRun(a,t,r,key){
   const demBase=(()=>{const tx=tg.feet().x;let b=tx-d*(CE_CFG.demonGap*H+tg.torsoW*.5);if((b-X)*d<H*.9)b=X+d*H*.9;return b})();
   const demFoot=()=>{const[dx,dy]=mot(M.actors.ac_ma?.motion,fcont());return{x:demBase+d*dx*H,y:FY-dy*H}};
   // điểm trên khung chiêu 768×640 của Caelor -> màn hình
-  const caePt=(px,py,foot=caeFoot())=>({x:foot.x+d*(px-F0)*S,y:foot.y+(py-F1)*S});
+  let aimA=0,aimP=null;   // góc nghiêng (độ, theo màn hình) và tâm xoay của Caelor khi nhắm mũi tên cuối
+  const rot=(p,c,a)=>{if(!a)return p;const r=a*Math.PI/180,cs=Math.cos(r),sn=Math.sin(r),x=p.x-c.x,y=p.y-c.y;return{x:c.x+x*cs-y*sn,y:c.y+x*sn+y*cs}};
+  const caePt=(px,py,foot=caeFoot())=>rot({x:foot.x+d*(px-F0)*S,y:foot.y+(py-F1)*S},aimP,aimA);
   const demChest=()=>{const f=demFoot();return{x:f.x,y:f.y-CE_CFG.chest*H}};
   const rift=()=>({x:demBase,y:FY-CE_CFG.riftY*H});
 
@@ -100,7 +106,10 @@ async function ceRun(a,t,r,key){
     if(!idx)return;const p=poses[idx-1],im=imgs[idx-1],w=p.w*S,h=p.h*S;
     const L=d>0?foot.x+(p.x-F0)*S:foot.x-(p.x+p.w-F0)*S,T=foot.y+(p.y-F1)*S;
     im.style.display='block';im.style.width=w+'px';im.style.height=h+'px';im.style.left=L+'px';im.style.top=T+'px';
-    im.style.transform=d>0?'':`translateX(${w}px) scaleX(-1)`;im.style.opacity=op};
+    if(imgs===act.caelor&&aimA){const ox=aimP.x-L,oy=aimP.y-T;im.style.transformOrigin=`${ox}px ${oy}px`;im.style.rotate=aimA.toFixed(2)+'deg';
+      im.style.transform=d>0?'':`matrix(-1,0,0,1,${w-2*ox},0)`}
+    else{im.style.transformOrigin='0 0';im.style.rotate='';im.style.transform=d>0?'':`translateX(${w}px) scaleX(-1)`}
+    im.style.opacity=op};
 
   // ---------- hiệu ứng ----------
   const launches={};   // điểm buông dây giữ cố định trên màn hình (không bị kéo lùi theo bước giật)
@@ -131,7 +140,7 @@ async function ceRun(a,t,r,key){
     const C=()=>tg.chest(),Wt=()=>tg.waist(),Ft=()=>tg.feet();
     switch(e.socket){
       case 'arrow_tip':case 'bow':case 'forehead':case 'right_palm':{
-        const q=ap?ap[Math.min(i-1,ap.length-1)]:[F0+90,F1-300];put(im,fr,s,caePt(q[0],q[1]),.5,.5);return}
+        const q=ap?ap[Math.min(i-1,ap.length-1)]:[F0+90,F1-300];put(im,fr,s,caePt(q[0],q[1]),.5,.5,e.socket==='bow'?aimA:0);return}   // cung xoay theo góc nhắm
       case 'shoulders':{const f0=caeFoot();put(im,fr,s,{x:f0.x+d*H*.02,y:f0.y-H*.74},.5,.5);return}
       case 'target_chest':put(im,fr,s,C(),.5,.5);return;
       case 'target_waist':put(im,fr,s,Wt(),.5,.5);return;
@@ -143,7 +152,11 @@ async function ceRun(a,t,r,key){
       case 'wings_to_target_feet':{const c0=caeFoot(),p=Ft(),q=((i-1)%3)/2,u=.45+.25*q;
         put(im,fr,s,{x:c0.x+(p.x-c0.x)*u,y:(c0.y-H*.6)+(p.y-H*.2-(c0.y-H*.6))*u},.5,.5);return}
       case 'demon_to_rift':{const a0=demChest(),b0=rift(),q=(i-1)/2;put(im,fr,s,{x:a0.x+(b0.x-a0.x)*q,y:a0.y+(b0.y-a0.y)*q},.5,.5);return}
-      case 'bow_to_rift':{const so=e.sockets[i-1],p=so==='bow'?launchPt(e,f):so==='rift'?rift():demChest();put(im,fr,s,p,.5,.5);return}
+      case 'bow_to_rift':{const so=e.sockets[i-1],SM=CE_CFG.summon;
+        if(so==='bow'){ // mũi tên bay thật từ cung lên khe nứt, đầu tên theo hướng bay
+          const L=launchPt(e,f),R=rift(),q=nxtEase(nxtClamp((fcont()-SM.from)/(SM.hit-SM.from))),p={x:L.x+(R.x-L.x)*q,y:L.y+(R.y-L.y)*q};
+          put(im,fr,s,p,.5,.3,Math.atan2(R.x-L.x,-(R.y-L.y))*180/Math.PI);return}
+        put(im,fr,s,so==='rift'?rift():demChest(),.5,.5);return}
       case 'bow_to_target':case 'low_flight':case 'bow_to_rose':{
         const L=launchPt(e,f);let T=C();
         if(n==='lua_ghim'){const k=Math.floor((i-1)/3);T=k===0?tg.pt(.24,.35):k===1?Wt():C()}
@@ -238,9 +251,14 @@ async function ceRun(a,t,r,key){
       const row=M.play[f-1];
       if(f!==shownF){shownF=f;fx.dataset.ce2=key+':'+f;cutin(row[3])}
       tgUpdate();cutTick();
+      if(key==='fin'){ // góc nhắm của Caelor cho mũi tên cuối
+        const AI=CE_CFG.aim,fc=fcont(),k=fc<AI.in[0]||fc>AI.out[1]?0:fc<AI.in[1]?nxtSmooth((fc-AI.in[0])/(AI.in[1]-AI.in[0])):fc<AI.out[0]?1:1-nxtSmooth((fc-AI.out[0])/(AI.out[1]-AI.out[0]));
+        if(k>0&&M.fx.tien_cuoi){aimA=0;aimP=launchPt(M.fx.tien_cuoi,M.fx.tien_cuoi.launch_points[0][0]);const T=tg.chest();
+          aimA=Math.max(-AI.max,Math.min(AI.max,angTo(aimP,T)))*k}else aimA=0}
       placeActor(act.caelor,M.actors.caelor.poses,row[0],caeFoot());
       if(act.ac_ma)placeActor(act.ac_ma,M.actors.ac_ma.poses,row[1],demFoot(),fadeOf(fcont()));
-      for(const n in M.fx){let i=row[2][n],B=null;if(SLOW.has(n)){B=burst(n,i,f);i=B?B.i:0}
+      for(const n in M.fx){let i=row[2][n],B=null;
+        if(n==='ten_den'){const SM=CE_CFG.summon;i=f>=SM.from&&f<SM.hit?1:f>=SM.hit&&f<SM.burst?2:f>=SM.burst&&f<=SM.end?3:0}if(SLOW.has(n)){B=burst(n,i,f);i=B?B.i:0}
         const S=soften(n,i);i=S.i;
         fxI[n].forEach((im,k)=>{if(k!==i-1&&im.style.display!=='none')im.style.display='none'});
         if(n==='nhip_tim')beat2.forEach((im,k)=>{if(k!==i-1&&im.style.display!=='none')im.style.display='none'});
