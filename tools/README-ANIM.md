@@ -222,7 +222,7 @@ python3 tools/build_amanzo_v4.py         # gemini_raw/amanzo/{normal,combo}-v4 -
 - Bốn chiêu: Thủy Tiên Trảm, Ấn Thủy Pháo (đòn thường, luân phiên), Tam Quyển Triều Dâng (liên kích), Vạn Hải Quy Quyển (kết liễu). 120 tư thế + 114 hiệu ứng + ảnh cận mắt.
 - Dựng ảnh: `python3 tools/build_levi.py --src <thư mục ảnh gốc> --frames gemini_raw/levi-hydrosmind-v2/frames.json` (ảnh thô ~220 MB, đặt tên theo mã `DT1-N1.png`, `KL-H08.png`…, không đưa vào git).
   `tools/levi_cut.py` tách khung theo vùng liền nhau (không cắt ngang giọt nước), bỏ sương mờ và mảng trắng nền cũ.
-- **Không dùng khung nội suy**, không quay chậm thêm ở kết liễu. Tốc độ từng chiêu: `LH_SPEED` trong `public/levi-hydrosmind.js`.
+- **Không dùng khung nội suy**, không quay chậm thêm ở kết liễu. Tốc độ từng chiêu: `LH_SPEED`, khựng lúc trúng đòn: `LH_STOP` (ms), đều ở `public/levi-hydrosmind.js`.
 - Cỡ và chỗ đặt từng hiệu ứng: bảng `LH_FX` (`lhFull` = phủ cả sân). Phản ứng đối thủ: `LH_ENEMY`. Âm thanh và rung: `LH_CUES`.
 - Kiểm tra: `node server.js &` rồi `CHROMIUM_PATH=... node tools/tests/levi-browser-test.cjs`.
 - `gemini_raw/levi-hydrosmind/` là ảnh gốc của bộ chiêu cũ, không còn dùng.

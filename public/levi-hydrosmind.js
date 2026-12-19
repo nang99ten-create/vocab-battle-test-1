@@ -17,7 +17,14 @@ const LH_NAMES = {
   lk: 'Tam Quyển Triều Dâng!',
   kl: 'Vạn Hải Quy Quyển!'
 };
-const LH_SPEED = { dt1: 1.25, dt2: 1.25, lk: 1.2, kl: 1.08 };   // nhanh hơn nhịp 15 khung/giây của gói ảnh
+const LH_SPEED = { dt1: 1.05, dt2: 1.05, lk: 1, kl: 1 };        // 1 = nhịp 15 khung/giây của gói ảnh
+/* Khựng lúc trúng đòn: beat -> ms thật. Cả chiêu đứng hình đúng khung chạm đích, đối thủ rung nhẹ rồi mới văng. */
+const LH_STOP = {
+  dt1: { 10: 130 },
+  dt2: { 10: 60, 14: 150 },
+  lk: { 6: 90, 9: 130, 13: 120, 20: 80, 22: 80, 24: 120, 29: 220 },
+  kl: { 28: 170, 33: 200, 38: 240, 46: 120 }
+};
 const LH_DAMAGE = { dt1: 10, dt2: 14, lk: 29, kl: 38 };         // tư thế trừ máu
 
 /* Phản ứng của đối thủ: beat -> [đẩy, nâng, nghiêng°, ép], đẩy và nâng theo chiều cao Levi. */
@@ -459,7 +466,8 @@ async function lhPlay(a, t, result, kind) {
     hid(attacker, 1);
     hidden = true;
     enemy.style.transformOrigin = '50% 100%';
-    let elapsed = 0, last = performance.now(), beatDone = 0, hushed = false;
+    let elapsed = 0, last = performance.now(), beatDone = 0, hushed = false, jolt = 0;
+    const stops = Object.entries(LH_STOP[move]).map(([beat, hold]) => ({ at: beats[beat], hold, left: hold }));
 
     const draw = time => {
       let i = ticks.length - 1;
@@ -479,7 +487,7 @@ async function lhPlay(a, t, result, kind) {
 
       const [push, up, tilt, squash] = lhKeyed(LH_ENEMY[move], beat + inBeat);
       const shift = Math.min(push * H, maxPush);
-      enemy.style.translate = (direction * shift).toFixed(1) + 'px ' + (-up * H).toFixed(1) + 'px';
+      enemy.style.translate = (direction * shift + jolt).toFixed(1) + 'px ' + (-up * H).toFixed(1) + 'px';
       enemy.style.rotate = (direction * tilt).toFixed(1) + 'deg';
       enemy.style.scale = '1 ' + squash.toFixed(3);
       moved = true;
@@ -524,8 +532,18 @@ async function lhPlay(a, t, result, kind) {
       const render = now => {
         try {
           if (!live() || !actor.isConnected) return resolve();
-          elapsed += Math.min(50, Math.max(0, now - last)) * rate;
+          const step = Math.min(50, Math.max(0, now - last));
           last = now;
+          const stop = stops[0];
+          if (stop && elapsed === stop.at) {
+            // Đang khựng: thời gian của chiêu đứng yên, biên độ rung của đối thủ tắt dần.
+            stop.left -= step;
+            jolt = Math.sin((stop.hold - stop.left) * .19) * .03 * H * Math.max(0, stop.left / stop.hold);
+            if (stop.left <= 0) { stops.shift(); jolt = 0; elapsed += 1; }
+          } else {
+            elapsed += step * rate;
+            if (stop && elapsed >= stop.at) elapsed = stop.at;   // dừng đúng khung chạm đích, không trượt qua
+          }
           if (elapsed >= ms) return resolve();
           draw(elapsed);
           requestAnimationFrame(render);
