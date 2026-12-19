@@ -1,317 +1,231 @@
-/* Caelor — nữ thần cung tình yêu (gói Caelor.zip, xem tools/build_caelor.py).
- * Mỗi chiêu là một cảnh ba lớp đúng như mô tả: Ma Nữ (sau), Caelor, hiệu ứng (trước).
- * Gốc ô Caelor đứng yên suốt chiêu; ô Ma Nữ ở (142, -82), ô hiệu ứng ở fxCell của chiêu.
- * Trong cảnh, đối thủ đứng ở x = 510 và ngực ở y = 181, nên trước khi bắn Caelor bay
- * tới chỗ mà cảnh khớp với đối thủ thật (cùng tỉ lệ với dáng đứng yên), cuối chiêu bay về.
- * Một khung kéo 1/24 s; nửa sau mỗi khung hiện khung giữa RIFE (nếu đạt điểm) => 48 khung/giây.
- * "Giữ thêm N nhịp" dừng cả ba lớp và mục tiêu.
- */
-const CE_ROOT = '/sprites/caelor/';
-const CE_UNIT = 1.5;                       // đơn vị game cho mỗi px ảnh (giống Hurri Kaine)
-const CE_FRAME = 1000 / 24;
-const CE_COLOR = '#ffc4dc';
-const CE_TARGET = [510, 181];              // tâm đối thủ / điểm chạm trong ô Caelor
-const CE_GLIDE = 230;                      // ms bay tới / bay về
-const CE_NAMES = {
-  dt1: 'Nụ Hôn Xuyên Gió!',
-  dt2: 'Bán Nguyệt Hồng!',
-  lk: 'Hồng Hoa Tứ Tiễn!',
-  kl: 'Se Nhầm Duyên!'
+/* =====================================================================
+ *  CAELOR – cung thủ tình yêu (gói caelor.zip, bản v2: 4 chiêu, 12 khung/giây)
+ *    Tâm Tiễn · Song Dực Họa Tâm (đòn thường) · Thiên Nga Vũ Khúc (liên kích) · Khế Ước Tim Đen (kết liễu)
+ *  Dữ liệu: public/cae2data.js (sinh bởi tools/build_caelor_v2.py, đừng sửa tay). Ảnh: /sprites/caelor/v2/.
+ *  Engine phát đúng bảng `playback` của gói: mỗi khung chung chọn tư thế Caelor, tư thế ác ma, ảnh từng hiệu ứng, cận mặt.
+ *  Chỉ nội suy điểm đặt giữa các mốc `motion`, không pha trộn hai ảnh. Mọi thứ chạy theo một đồng hồ riêng (dừng khi khựng).
+ *  Dùng chung NxtTarget / nxtLocal (public/nyxaria-thorn.js) để đo và điều khiển đối thủ.
+ * ===================================================================== */
+const CEU=(f,v)=>`/sprites/caelor/v2/${f}.webp?v=${v||CE2.v}`;
+const CE_CFG={
+  frame:1000/12,
+  freeze:150, freezeLast:240, // khựng (hit stop) khi trúng: đòn thường / đòn cuối (ms)
+  vib:3,                     // biên độ rung của đối thủ trong lúc khựng (px)
+  height:330,                // chiều cao người đứng (đơn vị game, như bản cũ)
+  demonGap:1.42,             // ác ma đứng cách đối thủ 1.42 H (theo bố cục sân 16:9 của gói)
+  riftY:1.5,                 // khe tim: cao 1.5 H trên mặt sàn, trên điểm đặt ác ma
+  chest:.62, waist:.5,       // ngực / eo ác ma tính theo H từ chân
+  color:'#ffc4dc'
 };
+const CE_NAMES={hit1:'Tâm Tiễn!',hit2:'Song Dực Họa Tâm!',combo:'THIÊN NGA VŨ KHÚC!',fin:'Khế Ước Tim Đen!'};
 
-/* hits: khung gây đòn -> số nhịp giữ thêm (đòn cuối trừ máu). shots: khung buông dây.
- * holds: khung giữ thêm nhưng không gây sát thương.
- * enemy: khung -> [lùi, nhấc, nghiêng°] theo px ảnh (nhấc tính từ ngực đứng y = 181). */
-const CE_SPEC = {
-  dt1: {
-    hits: { 8: 1 }, shots: [6],
-    enemy: { 7: [0, 0, 0], 8: [8, 0, 7], 9: [20, 0, 5], 10: [26, 0, 2], 11: [28, 0, 0], 12: [28, 0, 0] }
-  },
-  dt2: {
-    hits: { 8: 1 }, shots: [5],
-    enemy: { 7: [0, 0, 0], 8: [6, 10, 9], 9: [12, 34, 10], 10: [16, 26, 6], 11: [18, 0, 2], 12: [18, 0, 0] }
-  },
-  lk: {
-    hits: { 10: 1, 19: 1, 28: 1, 38: 0, 40: 2 }, shots: [7, 16, 25, 35],
-    enemy: {
-      9: [0, 0, 0], 10: [6, 0, 7], 11: [8, 0, -8], 12: [8, 0, -4], 13: [8, 0, 0], 16: [8, 0, 0], 17: [8, 0, -2],
-      18: [8, -4, -4], 19: [8, 4, 4], 20: [8, 22, 2], 21: [8, 36, 0], 22: [8, 46, 0], 24: [8, 56, 0],
-      26: [8, 58, 0], 28: [8, 59, -5], 29: [8, 57, -2], 30: [8, 52, 0], 32: [8, 41, 0], 34: [8, 22, 0],
-      35: [8, 6, 0], 37: [8, 0, 6], 38: [10, 0, -12], 39: [10, 0, -12], 40: [14, 6, 10], 41: [30, 8, 9],
-      42: [40, 0, 4], 43: [46, 0, 2], 44: [48, 0, 0], 45: [48, 0, -3], 47: [48, 0, 0], 48: [48, 0, 0]
-    }
-  },
-  kl: {
-    hits: { 26: 1, 39: 1, 46: 1, 53: 2, 62: 1, 70: 1, 83: 3 }, holds: { 13: 2, 31: 1, 79: 2 },
-    shots: [10, 22, 59, 67, 76],
-    enemy: {
-      25: [0, 0, 0], 26: [4, 0, 6], 27: [6, 0, 3], 28: [6, 0, -3], 30: [4, 0, -4], 32: [2, 0, -6],
-      34: [0, 0, -4], 35: [-6, 0, -4], 36: [-10, 0, -5], 37: [-12, 0, -8], 38: [-16, 14, -6],
-      39: [-29, 21, -4], 40: [-24, 14, 0], 43: [-6, 4, 0], 44: [0, 0, 0], 45: [0, 0, 2], 46: [0, 0, 9],
-      47: [0, 0, 12], 49: [0, 0, 14], 50: [0, 6, 8], 52: [0, 14, 4], 53: [0, 27, 0], 54: [0, 40, 0],
-      55: [0, 48, 0], 56: [0, 54, 0], 61: [0, 54, 0], 62: [6, 55, -6], 63: [2, 55, -2], 64: [0, 50, 0],
-      66: [0, 45, 0], 69: [0, 39, 0], 70: [0, 37, 10], 71: [0, 34, 6], 72: [0, 32, 4], 75: [0, 18, 0],
-      78: [0, 12, 0], 80: [0, 10, 0], 82: [0, 4, 0], 83: [0, 0, 0], 84: [20, 4, 8], 85: [40, 16, 14],
-      86: [60, 14, 22], 87: [80, 0, 45], 88: [92, 0, 62], 89: [100, 0, 72], 90: [104, 0, 75],
-      92: [104, 0, 75], 93: [104, 0, 68], 95: [104, 0, 30], 96: [104, 0, 0]
-    }
-  }
-};
-
-const CE_IDLE = (([ox, oy, w, h, v]) => ({
-  w, h, ax: CE_DATA.hip[0] - ox, ay: CE_DATA.hip[1] - oy, src: CE_ROOT + 'loop/idle.webp?v=' + v
-}))(CE_DATA.idle);
-const CE_PORTRAIT = CE_ROOT + 'loop/portrait.webp?v=' + CE_DATA.portrait[2];
-
-// Một khung: hình chữ nhật trong hệ tọa độ ô Caelor (đã cộng góc ô của lớp).
-function ceFrames(move, layer, cell) {
-  const data = CE_DATA.moves[move];
-  const make = suffix => (entry, index) => {
-    if (!entry) return null;
-    const [ox, oy, w, h, v] = entry;
-    return {
-      x: cell[0] + ox, y: cell[1] + oy, w, h,
-      src: CE_ROOT + layer + '/' + move + String(index + 1).padStart(2, '0') + suffix + '.webp?v=' + v
-    };
-  };
-  return { key: (data[layer] || []).map(make('')), mid: (data[layer + 'Mid'] || []).map(make('m')) };
-}
-
-const CE_MOVES = Object.fromEntries(Object.keys(CE_NAMES).map(move => [move, {
-  pose: ceFrames(move, 'pose', [0, 0]),
-  fx: ceFrames(move, 'fx', CE_DATA.moves[move].fxCell),
-  manu: ceFrames(move, 'manu', CE_DATA.manuCell)
-}]));
-
-(() => {
-  const index = CHS.length;
-  SPR.caelor = CE_IDLE.src;
-  NHO.caelor = CE_PORTRAIT;
-  HOMEAX.caelor = CE_IDLE.ax / CE_IDLE.w;
-  CARDBB.caelor = [0, 1];
-  const form = {
-    img: 'caelor', ce: 1, w: Math.round(CE_IDLE.w * CE_UNIT), t: 'Caelor', u: 'orb',
-    c1: '#fff0f6', c2: '#e8679b', sk: [CE_NAMES.dt1, CE_NAMES.dt2], ult: CE_NAMES.lk
-  };
-  CHS.push({ n: form.t, F: [form, { ...form }] });
-  NHOM_NV[index] = 'caelor';
-  // Đòn thường tải trước khi vào trận; liên kích và kết liễu tải ngầm sau đó.
-  const sources = move => ['pose', 'fx', 'manu'].flatMap(layer => [...CE_MOVES[move][layer].key, ...CE_MOVES[move][layer].mid])
-    .filter(Boolean).map(frame => frame.src);
-  NHOM.caelor = [CE_IDLE.src, CE_PORTRAIT, ...sources('dt1'), ...sources('dt2')];
-  SAU_NAP.caelor = () => { setTimeout(() => [...sources('lk'), ...sources('kl')].forEach(src => anhKho(src)), 0); };
-  CARDS[index] = { src: NHO.caelor, c1: form.c1, c2: form.c2, zap: CE_COLOR, title: CE_NAMES.kl, r: .75 };
+// ---------- đăng ký nhân vật ----------
+(()=>{
+  const index=CHS.length,I=CE2.idle;
+  SPR.caelor=CEU(I.f,I.v);NHO.caelor=CEU(CE2.nho.f,CE2.nho.v);
+  HOMEAX.caelor=I.ax/I.w;CARDBB.caelor=[0,1];
+  const form={img:'caelor',ce:1,w:Math.round(CE_CFG.height*I.w/I.sh),t:'Caelor',u:'orb',
+    c1:'#fff0f6',c2:'#e8679b',sk:[CE_NAMES.hit1,CE_NAMES.hit2],ult:CE_NAMES.combo};
+  CHS.push({n:form.t,F:[form,{...form}]});
+  NHOM_NV[index]='caelor';
+  const src=k=>{const m=CE2.moves[k],L=[];for(const a in m.actors)m.actors[a].poses.forEach(p=>L.push(CEU(p.f,p.v)));
+    for(const n in m.fx)m.fx[n].frames.forEach(f=>L.push(CEU(f.f,f.v)));(m.cutins||[]).forEach(c=>L.push(CEU(c.f,c.v)));return L};
+  // đòn thường tải trước khi vào trận; liên kích và kết liễu tải ngầm sau đó
+  NHOM.caelor=[SPR.caelor,NHO.caelor,...src('hit1'),...src('hit2')];
+  SAU_NAP.caelor=()=>{setTimeout(()=>[...src('combo'),...src('fin')].forEach(s=>anhKho(s)),0)};
+  CARDS[index]={src:SPR.caelor,c1:form.c1,c2:form.c2,zap:CE_CFG.color,title:CE_NAMES.fin,r:.75};
   ganAnhThe(CARDS[index]);
 })();
 
-const ceClamp = (value, min, max) => Math.max(min, Math.min(max, value));
-const ceEase = p => p * p * (3 - 2 * p);
-const ceLerp = (a, b, p) => a + (b - a) * p;
-
-function ceLayer(z) {
-  const img = document.createElement('img');
-  img.alt = '';
-  img.draggable = false;
-  img.style.cssText = 'position:absolute;pointer-events:none;max-width:none;z-index:' + z;
-  return img;
+let ceAlt=0;
+function cePlay(a,t,r,kind){
+  const key=kind==='fin'?'fin':kind==='combo'?'combo':(ceAlt++%2?'hit2':'hit1');
+  return ceRun(a,t,r,key);
 }
 
-// origin: vị trí màn hình của góc trên trái ô Caelor; direction -1 lật cảnh quanh origin.
-function cePlace(img, frame, origin, k, direction) {
-  if (!frame) { img.style.visibility = 'hidden'; return; }
-  img.style.visibility = '';
-  if (img.getAttribute('src') !== frame.src) img.src = frame.src;
-  img.style.width = frame.w * k + 'px';
-  img.style.height = frame.h * k + 'px';
-  img.style.left = (direction > 0 ? origin.x + frame.x * k : origin.x - (frame.x + frame.w) * k) + 'px';
-  img.style.top = origin.y + frame.y * k + 'px';
-  img.style.scale = direction + ' 1';
-}
+async function ceRun(a,t,r,key){
+  const M=CE2.moves[key],g=gen,live=()=>g===gen,A=$('#c'+a),Tc=$('#c'+t),fx=$('#fx'),cam=$('#cam'),d=a?-1:1,FT=CE_CFG.frame;
+  const I=CE2.idle,B=nxtLocal(fx,A.querySelector('img').getBoundingClientRect());
+  const H=B.h*I.sh/I.h,X=B.x+B.w*(a?1-I.ax/I.w:I.ax/I.w),FY=B.y+B.h*I.ay/I.h,S=H/CE2.hu,[F0,F1]=CE2.foot;
+  const SW=fx.clientWidth,SH=fx.clientHeight;
+  const made=[],add=(e,z,parent=fx,before=null)=>{e.style.position='absolute';e.style.pointerEvents='none';if(z!=null)e.style.zIndex=z;before?parent.insertBefore(e,before):parent.appendChild(e);made.push(e);return e};
+  const mk=(f,v)=>{const i=new Image();i.src=CEU(f,v);i.draggable=false;i.style.cssText='position:absolute;max-width:none;display:none;pointer-events:none;transform-origin:0 0';return i};
+  // ---------- ảnh ----------
+  const act={};for(const an in M.actors)act[an]=M.actors[an].poses.map(p=>mk(p.f,p.v));
+  const fxI={};for(const n in M.fx)fxI[n]=M.fx[n].frames.map(f=>mk(f.f,f.v));
+  const beat2=M.fx.nhip_tim?M.fx.nhip_tim.frames.map(f=>mk(f.f,f.v)):[];   // nhịp tim ở đầu thứ hai của sợi tơ
+  const cut=(M.cutins||[]).map(c=>mk(c.f,c.v));
+  const all=[...Object.values(act).flat(),...Object.values(fxI).flat(),...beat2,...cut];
+  await Promise.race([Promise.all(all.map(i=>i.decode().catch(()=>{}))),new Promise(res=>setTimeout(res,2500))]);
+  if(!live())return;
+  shout(a,CE_NAMES[key],1);
+  // ---------- lớp ----------
+  const layer=(z,parent,before)=>{const e=add(document.createElement('div'),z,parent,before);e.style.inset='0';return e};
+  const Lfront=layer(10),Lcae=layer(8),Ldem=layer(7),LbehindDem=layer(6),LbehindTg=layer(null,cam,cam.querySelector('.ch'));
+  act.caelor.forEach(i=>Lcae.appendChild(i));(act.ac_ma||[]).forEach(i=>Ldem.appendChild(i));
+  const LAY={front:Lfront,behind_target:LbehindTg,behind_demon:LbehindDem};
+  for(const n in M.fx)fxI[n].forEach(i=>(LAY[M.fx[n].layer]||Lfront).appendChild(i));
+  beat2.forEach(i=>Lfront.appendChild(i));
+  const tg=new NxtTarget(Tc,fx),U=Math.max(tg.H,H*.85);
+  hid(A,1);
 
-// Khung nguyên i hoặc khung giữa i -> i+1 khi đã qua nửa khung.
-const cePick = (clip, i, half) => (half && clip.mid[i]) || clip.key[i];
+  // ---------- đồng hồ ----------
+  let et=-1,freezeUntil=0,last=performance.now();
+  const freeze=ms=>{freezeUntil=Math.max(freezeUntil,performance.now()+ms)};
+  const fr=()=>Math.min(M.n,Math.floor(et/FT)+1);                         // khung chung hiện tại (từ 1)
+  const mot=(arr,f)=>{if(!arr||!arr.length)return[0,0];if(f<=arr[0][0])return[arr[0][1],arr[0][2]];
+    for(let i=1;i<arr.length;i++)if(f<=arr[i][0]){const a0=arr[i-1],a1=arr[i],q=(f-a0[0])/(a1[0]-a0[0]);return[a0[1]+(a1[1]-a0[1])*q,a0[2]+(a1[2]-a0[2])*q]}
+    const z=arr[arr.length-1];return[z[1],z[2]]};
+  // vị trí chân theo thời gian liên tục (nội suy điểm đặt giữa các mốc)
+  const fcont=()=>Math.max(1,et/FT+1);
+  const caeFoot=()=>{const[dx,dy]=mot(M.actors.caelor.motion,fcont());return{x:X+d*dx*H,y:FY-dy*H}};
+  const demBase=(()=>{const tx=tg.feet().x;let b=tx-d*(CE_CFG.demonGap*H+tg.torsoW*.5);if((b-X)*d<H*.9)b=X+d*H*.9;return b})();
+  const demFoot=()=>{const[dx,dy]=mot(M.actors.ac_ma?.motion,fcont());return{x:demBase+d*dx*H,y:FY-dy*H}};
+  // điểm trên khung chiêu 768×640 của Caelor -> màn hình
+  const caePt=(px,py,foot=caeFoot())=>({x:foot.x+d*(px-F0)*S,y:foot.y+(py-F1)*S});
+  const demChest=()=>{const f=demFoot();return{x:f.x,y:f.y-CE_CFG.chest*H}};
+  const rift=()=>({x:demBase,y:FY-CE_CFG.riftY*H});
 
-function ceSchedule(spec, count) {
-  const holds = { ...(spec.holds || {}), ...spec.hits };
-  let start = 0;
-  return Array.from({ length: count }, (_, i) => {
-    const hold = (holds[i + 1] || 0) * CE_FRAME;
-    const item = { start, hold, end: start + CE_FRAME + hold };
-    start = item.end;
-    return item;
-  });
-}
+  // ---------- đặt thân ----------
+  const placeActor=(imgs,poses,idx,foot,op=1)=>{
+    imgs.forEach((im,i)=>{if(i!==idx-1&&im.style.display!=='none')im.style.display='none'});
+    if(!idx)return;const p=poses[idx-1],im=imgs[idx-1],w=p.w*S,h=p.h*S;
+    const L=d>0?foot.x+(p.x-F0)*S:foot.x-(p.x+p.w-F0)*S,T=foot.y+(p.y-F1)*S;
+    im.style.display='block';im.style.width=w+'px';im.style.height=h+'px';im.style.left=L+'px';im.style.top=T+'px';
+    im.style.transform=d>0?'':`translateX(${w}px) scaleX(-1)`;im.style.opacity=op};
 
-function ceReaction(keys, frame) {
-  const marks = Object.keys(keys).map(Number).sort((a, b) => a - b);
-  if (frame <= marks[0]) return keys[marks[0]];
-  for (let i = 1; i < marks.length; i++) {
-    if (frame <= marks[i]) {
-      const a = keys[marks[i - 1]], b = keys[marks[i]];
-      const p = (frame - marks[i - 1]) / (marks[i] - marks[i - 1]);
-      return a.map((value, j) => ceLerp(value, b[j], p));
-    }
-  }
-  return keys[marks.at(-1)];
-}
-
-function ceTarget(field, enemy) {
-  const img = enemy.querySelector('img') || enemy;
-  const f = field.getBoundingClientRect();
-  const r = img.getBoundingClientRect();
-  let x = r.left - f.left + r.width / 2;
-  if (typeof zhCenter === 'function') {
-    try { x = zhCenter(field, enemy).x; } catch (_) { /* giữ tâm hộp ảnh */ }
-  }
-  return { x, ground: r.bottom - f.top, h: r.height };
-}
-
-async function cePlay(a, t, result, kind) {
-  const generation = gen;
-  const live = () => generation === gen;
-  const move = kind === 'hit' ? (ceNormals[a] ? 'dt2' : 'dt1') : kind === 'combo' ? 'lk' : 'kl';
-  if (kind === 'hit') ceNormals[a] = !ceNormals[a];
-  const clip = CE_MOVES[move];
-  const spec = CE_SPEC[move];
-  const count = clip.pose.key.length;
-  const schedule = ceSchedule(spec, count);
-  const duration = schedule.at(-1).end;
-  const shots = spec.shots || [];
-  const hitFrames = Object.keys(spec.hits).map(Number).sort((x, y) => x - y);
-  const speed = SL;
-  const attacker = $('#c' + a);
-  const enemy = $('#c' + t);
-  const holder = attacker.querySelector('.in');
-  const original = holder.firstElementChild;
-  const field = $('#fx');
-  const direction = a === 0 ? 1 : -1;
-  const before = { translate: enemy.style.translate, rotate: enemy.style.rotate, origin: enemy.style.transformOrigin };
-  let moved = false, hidden = false, damaged = false;
-
-  const damage = () => {
-    if (damaged || !live()) return;
-    damaged = true;
-    setHp(t, result.hp[t], room.cfg.hp);
-    const point = pos(enemy);
-    pop('-' + result.dmg, point.x + 18, point.y - 12, 35, '#ffe36b');
+  // ---------- hiệu ứng ----------
+  const launches={};   // điểm buông dây giữ cố định trên màn hình (không bị kéo lùi theo bước giật)
+  const launchPt=(e,f)=>{const lp=e.launch_points;if(!lp)return caePt(F0+d*0,F1-H/S*.6);let k=0;for(let i=0;i<lp.length;i++)if(f>=lp[i][0])k=i;
+    const id=e.name+k;if(!launches[id]){const[lf,px,py]=lp[k],[dx,dy]=mot(M.actors.caelor.motion,lf);launches[id]=caePt(px,py,{x:X+d*dx*H,y:FY-dy*H})}return launches[id]};
+  // tơ đỏ: hai đầu theo từng giai đoạn
+  const thread=f=>{const e=M.fx.to_do;if(!e)return null;let st=null;for(const s of e.stretch_between)if(f>=s[0])st=s;if(!st)return null;
+    const pt=n=>{if(n==='demon_chest')return demChest();if(n==='target_chest'||n==='rose')return tg.chest();
+      const cp=e.caelor_points;let q=cp[0];for(const c of cp)if(f>=c[0])q=c;return caePt(q[1],q[2])};
+    return[pt(st[1]),pt(st[2])]};
+  const sizeOf=(e,i,fr)=>{ // tỉ lệ ảnh (px gốc -> màn hình) theo vùng có hình
+    const k=i-1;
+    if(e.height_fraction_of_screen)return e.height_fraction_of_screen[k]*SH/fr.bh;
+    if(e.width_in_body_heights)return e.width_in_body_heights[Math.min(k,e.width_in_body_heights.length-1)]*H/fr.bw;
+    return H/fr.bh};
+  // đặt ảnh: điểm (ux,uy) tính theo phần của vùng có hình (0..1) trùng điểm màn hình p; xoay ang (độ, đã tính hướng)
+  const put=(im,fr,s,p,ux,uy,ang=0,sy=s,clipL=0)=>{
+    const w=fr.cw*s,h=fr.ch*sy,ax=(fr.bx-fr.cx+ux*fr.bw)*s,ay=(fr.by-fr.cy+uy*fr.bh)*sy;
+    im.style.display='block';im.style.width=w+'px';im.style.height=h+'px';im.style.left=(p.x-ax)+'px';im.style.top=(p.y-ay)+'px';
+    im.style.transformOrigin=`${ax}px ${ay}px`;
+    const flip=d<0;im.style.transform=`rotate(${ang}deg)`+(flip?` scaleX(-1)`:'');
+    im.style.clipPath=clipL>0?`inset(0 0 0 ${((fr.bx-fr.cx+clipL*fr.bw)/fr.cw*100).toFixed(2)}%)`:'';
   };
-
-  const back = ceLayer(7);
-  const actor = ceLayer(8);
-  const effect = ceLayer(9);
-  try {
-    const all = ['pose', 'fx', 'manu'].flatMap(layer => [...clip[layer].key, ...clip[layer].mid]).filter(Boolean);
-    const images = all.map(frame => anhKho(frame.src));
-    await Promise.all([original.decode(), ...images.map(item => item.p)]);
-    if (!live() || holder.firstElementChild !== original) return;
-    if (images.some(item => !item.im.naturalWidth)) throw new Error('Caelor sprite could not be decoded.');
-    const bounds = field.getBoundingClientRect();
-    const idle = original.getBoundingClientRect();
-    const k = idle.height / CE_IDLE.h;
-    const hip = {
-      x: idle.left - bounds.left + (direction > 0 ? CE_IDLE.ax : CE_IDLE.w - CE_IDLE.ax) * k,
-      y: idle.top - bounds.top + CE_IDLE.ay * k
-    };
-    // Gốc ô lúc đứng chờ và gốc ô khi cảnh khớp với đối thủ.
-    const home = { x: hip.x - direction * CE_DATA.hip[0] * k, y: hip.y - CE_DATA.hip[1] * k };
-    const target = ceTarget(field, enemy);
-    const chestY = target.ground - target.h * .6;
-    const scene = {
-      x: target.x - direction * CE_TARGET[0] * k,
-      // Bay cao lên tới ngực đối thủ nhưng không chìm dưới mặt đất, không cao quá 90 px ảnh.
-      y: ceClamp(chestY - CE_TARGET[1] * k, home.y - 90 * k, home.y)
-    };
-    const glide = Math.hypot(scene.x - home.x, scene.y - home.y) > 6 ? CE_GLIDE : 0;
-    const room_ = direction > 0 ? bounds.width - target.x : target.x;
-    const maxPush = Math.max(0, room_ - target.h * .28) / k;
-
-    shout(a, CE_NAMES[move], 1);
-    SFX.cast();
-    [back, effect].forEach(img => { img.style.visibility = 'hidden'; });
-    cePlace(actor, clip.pose.key[0], home, k, direction);
-    field.append(back, actor, effect);
-    hid(attacker, 1);
-    hidden = true;
-    enemy.style.transformOrigin = '50% 100%';
-
-    const fly = (from, to, frame) => new Promise(resolve => {
-      if (!glide) return resolve();
-      let start = null;
-      const step = now => {
-        if (!live() || !actor.isConnected) return resolve();
-        start ??= now;
-        const p = ceEase(ceClamp((now - start) / (glide * speed), 0, 1));
-        cePlace(actor, frame, { x: ceLerp(from.x, to.x, p), y: ceLerp(from.y, to.y, p) }, k, direction);
-        if (p >= 1) return resolve();
-        requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    });
-
-    await fly(home, scene, clip.pose.key[0]);
-    if (!live()) return;
-    let elapsed = 0, last = performance.now(), nextHit = 0, nextShot = 0;
-
-    await new Promise((resolve, reject) => {
-      const render = now => {
-        try {
-          if (!live() || !actor.isConnected) return resolve();
-          const delta = Math.min(50, Math.max(0, now - last));
-          last = now;
-          elapsed = Math.min(duration * speed, elapsed + delta);
-          const time = elapsed / speed;
-          let i = schedule.findIndex(item => time < item.end);
-          if (i < 0) i = schedule.length - 1;
-          const slot = schedule[i];
-          // Trong khung gây đòn, phần giữ đến trước, sau đó khung chạy tiếp.
-          const progress = ceClamp((time - slot.start - slot.hold) / CE_FRAME, 0, 1);
-          const frame = i + 1 + progress;
-          const half = progress >= .5 && i < count - 1;
-
-          cePlace(back, cePick(clip.manu, i, half), scene, k, direction);
-          cePlace(actor, cePick(clip.pose, i, half), scene, k, direction);
-          cePlace(effect, cePick(clip.fx, i, half), scene, k, direction);
-
-          const [push, lift, tilt] = ceReaction(spec.enemy, frame);
-          enemy.style.translate = (direction * Math.min(push, maxPush) * k).toFixed(2) + 'px ' + (-lift * k).toFixed(2) + 'px';
-          enemy.style.rotate = (direction * tilt).toFixed(2) + 'deg';
-          moved = true;
-
-          while (nextShot < shots.length && i + 1 >= shots[nextShot]) { nextShot++; SFX.whoosh?.(); }
-          while (nextHit < hitFrames.length && i + 1 >= hitFrames[nextHit]) {
-            const beats = spec.hits[hitFrames[nextHit]];
-            nextHit++;
-            const finalHit = nextHit === hitFrames.length;
-            if (finalHit && kind !== 'hit') SFX.boom?.(); else SFX.hit();
-            if (beats) hitStop(beats * CE_FRAME * speed, enemy);
-            if (finalHit) damage();
-          }
-          if (time >= duration) return resolve();
-          requestAnimationFrame(render);
-        } catch (error) {
-          reject(error);
-        }
-      };
-      requestAnimationFrame(render);
-    });
-    [back, effect].forEach(img => { img.style.visibility = 'hidden'; });
-    if (live()) await fly(scene, home, clip.pose.key[count - 1]);
-  } catch (error) {
-    if (!live()) return;
-    console.error('Caelor animation:', error);
-    damage();
-  } finally {
-    if (hidden && live() && holder.firstElementChild === original) hid(attacker, 0);
-    if (moved) {
-      const from = { translate: enemy.style.translate || '0px 0px', rotate: enemy.style.rotate || '0deg' };
-      Object.assign(enemy.style, { translate: before.translate, rotate: before.rotate });
-      if (live()) enemy.animate([from, { translate: before.translate || '0px 0px', rotate: before.rotate || '0deg' }],
-        { duration: 280, easing: 'ease-out' }).finished.catch(() => {}).then(() => { enemy.style.transformOrigin = before.origin; });
-      else enemy.style.transformOrigin = before.origin;
+  const angTo=(p,q)=>{const dx=(q.x-p.x)*d,dy=q.y-p.y;return Math.atan2(dy,Math.max(1,dx))*180/Math.PI*d};
+  const placeFx=(n,i,f)=>{
+    const e=M.fx[n],fr=e.frames[i-1],im=fxI[n][i-1],s=sizeOf(e,i,fr),ap=e.actor_points_px,ff=e.flight_fraction;
+    const C=()=>tg.chest(),Wt=()=>tg.waist(),Ft=()=>tg.feet();
+    switch(e.socket){
+      case 'arrow_tip':case 'bow':case 'forehead':case 'right_palm':{
+        const q=ap?ap[Math.min(i-1,ap.length-1)]:[F0+90,F1-300];put(im,fr,s,caePt(q[0],q[1]),.5,.5);return}
+      case 'shoulders':{const f0=caeFoot();put(im,fr,s,{x:f0.x+d*H*.02,y:f0.y-H*.74},.5,.5);return}
+      case 'target_chest':put(im,fr,s,C(),.5,.5);return;
+      case 'target_waist':put(im,fr,s,Wt(),.5,.5);return;
+      case 'target_feet':{const p=Ft();e.pivot?put(im,fr,s,p,e.pivot[0],e.pivot[1]):put(im,fr,s,{x:p.x,y:p.y-fr.bh*s*.35},.5,.5);return}
+      case 'sky_over_target':{const p=Ft();if(n==='mua_ten')put(im,fr,s,p,.5,1);else put(im,fr,s,{x:p.x,y:p.y-tg.H-H*.55},.5,.5);return}
+      case 'rift':put(im,fr,s,rift(),.5,.5);return;
+      case 'rose':put(im,fr,s,C(),.5,.5);return;
+      case 'whip_tip':{const a0=demChest(),b0=C();put(im,fr,s,{x:a0.x+(b0.x-a0.x)*.62,y:a0.y+(b0.y-a0.y)*.62},.5,.5);return}
+      case 'wings_to_target_feet':{const c0=caeFoot(),p=Ft(),q=((i-1)%3)/2,u=.45+.25*q;
+        put(im,fr,s,{x:c0.x+(p.x-c0.x)*u,y:(c0.y-H*.6)+(p.y-H*.2-(c0.y-H*.6))*u},.5,.5);return}
+      case 'demon_to_rift':{const a0=demChest(),b0=rift(),q=(i-1)/2;put(im,fr,s,{x:a0.x+(b0.x-a0.x)*q,y:a0.y+(b0.y-a0.y)*q},.5,.5);return}
+      case 'bow_to_rift':{const so=e.sockets[i-1],p=so==='bow'?launchPt(e,f):so==='rift'?rift():demChest();put(im,fr,s,p,.5,.5);return}
+      case 'bow_to_target':case 'low_flight':case 'bow_to_rose':{
+        const L=launchPt(e,f);let T=C();
+        if(n==='lua_ghim'){const k=Math.floor((i-1)/3);T=k===0?tg.pt(.24,.35):k===1?Wt():C()}
+        if(e.socket==='low_flight'){const p=Ft();T={x:p.x+d*H*.35,y:p.y-H*.28}}
+        if(e.width_fraction_of_distance){ // song dực: kéo từ tay cung tới ngực địch
+          const dist=Math.hypot(T.x-L.x,T.y-L.y),s2=e.width_fraction_of_distance[i-1]*dist/fr.bw;put(im,fr,s2,L,0,.5,angTo(L,T));return}
+        const q=ff?ff[Math.min(i-1,ff.length-1)]:1,tip={x:L.x+(T.x-L.x)*q,y:L.y+(T.y-L.y)*q};
+        put(im,fr,s,tip,1,.5,e.socket==='low_flight'?0:angTo(L,T));return}
+      case 'bow_to_sky':{const L=launchPt(e,f),q=ff[i-1],tip={x:L.x,y:L.y-(L.y+H*.2)*q};put(im,fr,s,tip,.5,0);return}
+      case 'both_endpoints':{const th=thread(f);if(!th)return;put(im,fr,s,th[0],.5,.5);const im2=beat2[i-1];put(im2,fr,s,th[1],.5,.5);return}
+      case 'demon_to_target':{ // tơ đỏ kéo căng giữa hai điểm neo
+        const th=thread(f);if(!th)return;const [P,Q]=th,dist=Math.hypot(Q.x-P.x,Q.y-P.y),s2=dist/fr.bw,sy=Math.min(s2,H*.42/fr.bh);
+        const ang=Math.atan2(Q.y-P.y,(Q.x-P.x)*d)*180/Math.PI*d;
+        let clip=0;const tr=e.trim_from_arrow_tip;if(tr&&f>=tr[0]){const tc=M.fx.tien_cuoi,k=Math.min(tc.frames.length,f-tr[0]+1);clip=Math.min(1,tc.flight_fraction[k-1])}
+        put(im,fr,s2,P,0,.5,ang,sy,clip);return}
     }
-    [back, actor, effect].forEach(img => img.remove());
-    if (damaged && result.fatal && live()) showKO();
-  }
-}
+    put(im,fr,s,C(),.5,.5)};
 
-const ceNormals = [false, false];
+  // ---------- sát thương ----------
+  const max=room.cfg.hp,pre=Math.min(max,parseInt(($('#t'+t)?.textContent)||'',10)||r.hp[t]+r.dmg);
+  const part=[];{let left=r.dmg;const n=M.hits.length;M.hits.forEach((_,i)=>{const v=i===n-1?left:Math.min(left,Math.round(r.dmg/n));part.push(v);left-=v})}
+  let lost=0,koShown=false;
+  const doHit=(i,big)=>{if(!live())return;const fin=i===part.length-1,q=tg.chest();lost+=part[i];
+    try{(big?SFX.boom:SFX.hit)?.()}catch(_){}
+    pop('-'+part[i],q.x,q.y-20,fin?44:30,CE_CFG.color);
+    if(fin){setHp(t,r.hp[t],max);if(r.fatal&&key!=='fin'){showKO();koShown=true}}else setHp(t,Math.max(r.hp[t],pre-lost),max);
+    freeze(fin?CE_CFG.freezeLast:CE_CFG.freeze);knock(big?1.5:1)};
+  // ---------- đối thủ ----------
+  const tw=[];const base={x:0,y:0,rot:0,sx:1,sy:1};
+  const tgTo=(v,ms,ease=nxtEase)=>{tw.push({from:{...base},to:{...base,...v},t0:et,ms});Object.assign(base,v);tw[tw.length-1].ease=ease};
+  let knockT=-1e9,knockK=1;const knock=k=>{knockT=et;knockK=k};
+  const tgUpdate=()=>{const s={...base};
+    for(let i=tw.length-1;i>=0;i--){const w=tw[i],p=nxtClamp((et-w.t0)/w.ms);if(p>=1){tw.splice(i,1);continue}const f=w.ease(p);for(const k in w.to)s[k]+=(w.from[k]+(w.to[k]-w.from[k])*f-w.to[k])}
+    const kq=(et-knockT)/260;if(kq>=0&&kq<1){const e=Math.sin(kq*Math.PI)*(1-kq);s.x+=d*U*.05*knockK*e;s.rot+=d*4*knockK*e}
+    const nowp=performance.now(),vb=nowp<freezeUntil?CE_CFG.vib*Math.sin(nowp*.12):0;   // rung tại chỗ trong lúc khựng
+    Object.assign(tg.s,{x:s.x,y:s.y,rot:s.rot,sx:s.sx,sy:s.sy,jx:vb,jy:0});tg.apply()};
+  const cues=[],at=(f,fn)=>cues.push({f,fn,done:false});
+  if(key==='combo'){
+    // ba nhịp cánh cuốn địch lên (14–24), giữ trên cao, mưa tên ghim xuống sàn (35–37), thiên nga xuyên (48)
+    at(15,()=>tgTo({y:-U*.14},FT*2));at(19,()=>tgTo({y:-U*.28},FT*2));at(22,()=>tgTo({y:-U*.46,rot:-d*4},FT*3,nxtSmooth));
+    at(25,()=>tgTo({rot:0},FT*4));at(35,()=>tgTo({y:0},FT*2,p=>p*p));at(37,()=>{tgTo({sy:.94},50);at(38,()=>tgTo({sy:1},120))});
+    at(48,()=>tgTo({x:d*U*.14,rot:d*7},FT*2));at(51,()=>tgTo({x:0,rot:0},FT*4,nxtSmooth));
+  }
+  if(key==='fin'){
+    // gai nâng (67–76), đóa hồng bao lấy địch và nâng lên (77–84), giữ tới khi tên xuyên (110), rơi, khuỵu từ 124
+    at(67,()=>tgTo({y:-U*.12},FT*9,nxtSmooth));at(77,()=>tgTo({y:-U*.34},FT*7,nxtSmooth));
+    at(112,()=>tgTo({y:0},FT*4,p=>p*p));
+    at(M.target_collapse||124,()=>tgTo({sy:.84,rot:d*7,y:U*.02},FT*5,nxtSmooth));
+    at(M.ko||130,()=>{if(r.fatal&&!koShown){showKO();koShown=true}});
+  }
+  M.hits.forEach((f,i)=>at(f,()=>doHit(i,i===M.hits.length-1)));
+  // cận mặt toàn sân
+  let cutEl=null;const cutin=i=>{if(cutEl&&cutEl._i===i)return;if(cutEl){cutEl.remove();cutEl=null}if(i==null)return;
+    const w=add(document.createElement('div'),30);w._i=i;w.style.cssText+=';inset:0;background:rgba(14,4,10,.93);display:flex;justify-content:center;align-items:center;overflow:hidden';
+    const im=cut[i-1];im.style.cssText='height:100%;width:auto;max-width:none;display:block;position:static';w.appendChild(im);
+    w._t0=et;w._ms=(M.cutins[i-1].end-M.cutins[i-1].start+1)*FT;w._im=im;cutEl=w;cutTick()};
+  // cận mặt: hiện dần 90 ms và trượt nhẹ, theo đồng hồ của chiêu
+  const cutTick=()=>{if(!cutEl)return;const q=(et-cutEl._t0);cutEl.style.opacity=Math.min(1,q/90).toFixed(3);
+    const p=nxtEase(Math.min(1,q/cutEl._ms));cutEl._im.style.transform=`translateX(${(d*3*(1-p)).toFixed(2)}%) scale(${(1.04-.04*p).toFixed(4)})`};
+
+  // ---------- vòng chạy ----------
+  let shownF=-1;
+  const fadeOf=f=>{const df=M.demon_fade;if(!df)return 1;if(f<df[0][0])return 1;return mot(df.map(x=>[x[0],x[1],0]),f)[0]};
+  const loop=()=>new Promise(res=>{
+    const step=()=>{try{
+      if(!live()){res();return}
+      const now=performance.now(),dt=Math.min(50,now-last);last=now;
+      if(et<0)et=0;else if(now>=freezeUntil)et+=dt;
+      const f=fr();
+      for(const c of cues)if(!c.done&&f>=c.f){c.done=true;try{c.fn()}catch(e){console.error(e)}}
+      const row=M.play[f-1];
+      if(f!==shownF){shownF=f;fx.dataset.ce2=key+':'+f;cutin(row[3])}
+      tgUpdate();cutTick();
+      placeActor(act.caelor,M.actors.caelor.poses,row[0],caeFoot());
+      if(act.ac_ma)placeActor(act.ac_ma,M.actors.ac_ma.poses,row[1],demFoot(),fadeOf(fcont()));
+      for(const n in M.fx){const i=row[2][n];fxI[n].forEach((im,k)=>{if(k!==i-1&&im.style.display!=='none')im.style.display='none'});
+        if(n==='nhip_tim')beat2.forEach((im,k)=>{if(k!==i-1&&im.style.display!=='none')im.style.display='none'});
+        if(i)placeFx(n,i,f)}
+      if(et>=M.n*FT){res();return}
+      requestAnimationFrame(step)}catch(e){console.error(e);res()}};
+    requestAnimationFrame(step)});
+
+  try{
+    await loop();
+    if(live()){
+      // đối thủ trở về đúng chỗ cũ
+      Object.values(fxI).flat().concat(beat2).forEach(i=>i.style.display='none');cutin(null);
+      const t0=performance.now(),from={...tg.s};
+      await new Promise(res=>{const s=()=>{if(!live()){res();return}const p=nxtClamp((performance.now()-t0)/240),k=1-nxtSmooth(p);
+        tg.s.x=from.x*k;tg.s.y=from.y*k;tg.s.rot=from.rot*k;tg.s.sx=1+(from.sx-1)*k;tg.s.sy=1+(from.sy-1)*k;tg.apply();if(p<1)requestAnimationFrame(s);else res()};requestAnimationFrame(s)});
+    }
+  }catch(e){if(e!==EVAB)console.error(e)}
+  finally{delete fx.dataset.ce2;tg.restore();hid(A,0);made.forEach(e=>e.remove())}
+}
