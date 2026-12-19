@@ -2,8 +2,8 @@
  * Mỗi chiêu gồm hai lớp giữ đúng hình học của bảng: ô động tác neo ở mốc chân (224, 353),
  * ô hiệu ứng neo theo từng khung như mô tả (mũi cán, đầu rìu, eo hay chân đối thủ...).
  * Cận chiến: Cinder lướt tới cho điểm chạm của khung trúng đòn rơi đúng vào đối thủ, đánh xong lùi về chỗ.
- * Nội suy khung (AFR): nửa sau mỗi khung hiện khung giữa RIFE (n -> n+1) nếu có, lớp hiệu ứng
- * hòa dần sang khung kế tiếp, còn vị trí lướt / bật nhảy / phản ứng đối thủ chạy liên tục theo thời gian.
+ * Nội suy khung (AFR): nửa sau mỗi khung hiện khung giữa RIFE (n -> n+1) nếu có, vị trí lướt /
+ * bật nhảy / phản ứng đối thủ chạy liên tục theo thời gian. Lớp hiệu ứng giữ nguyên ảnh gốc, đủ độ đậm.
  */
 const CM_ROOT = '/sprites/cinder-magma/';
 const CM_UNIT = 1.3;                         // đơn vị game trên mỗi pixel bảng (dáng đứng ≈ 390 đơn vị)
@@ -226,7 +226,6 @@ async function cmPlay(a, t, result, kind) {
 
   const actor = cmLayer(spec.actorOnTop ? 10 : 8);
   const effect = cmLayer(9);
-  const effectNext = cmLayer(9);
   try {
     const images = [...clip.pose, ...clip.fx, ...clip.mid].filter(Boolean).map(frame => anhKho(frame.src));
     await Promise.all([original.decode(), ...images.map(item => item.p)]);
@@ -263,7 +262,7 @@ async function cmPlay(a, t, result, kind) {
 
     shout(a, CM_NAMES[move], 1);
     SFX.cast();
-    field.append(actor, effect, effectNext);
+    field.append(actor, effect);
     hid(attacker, 1);
     hidden = true;
     enemy.style.transformOrigin = '50% 100%';
@@ -292,7 +291,7 @@ async function cmPlay(a, t, result, kind) {
             const end = locks.end || (locks.end = { ...foot });
             foot = { x: cmLerp(end.x, home.x, p), y: cmLerp(end.y, home.y, p) };
             cmPlace(actor, { ...CM_IDLE, ox: CM_FOOT[0] - CM_IDLE.ax, oy: CM_FOOT[1] - CM_IDLE.ay }, foot.x, foot.y, CM_FOOT[0], CM_FOOT[1], k, d);
-            cmPlace(effect, null); cmPlace(effectNext, null);
+            cmPlace(effect, null);
             if (time >= duration + RETURN) return resolve();
             return requestAnimationFrame(render);
           }
@@ -316,11 +315,8 @@ async function cmPlay(a, t, result, kind) {
           const mid = p >= .5 && n < count ? clip.mid[i] : null;
           cmPlace(actor, mid || clip.pose[i], foot.x, foot.y, CM_FOOT[0], CM_FOOT[1], k, d);
 
-          // Hiệu ứng: hòa dần sang khung kế (cùng loại ô), không hòa khi đang giữ hình.
-          const nextFx = n < count ? clip.fx[i + 1] : null;
-          const blend = nextFx && clip.fx[i] && nextFx.big === clip.fx[i].big ? cmClamp((p - .35) / .65, 0, 1) : 0;
-          placeFx(effect, n, frameNow, 1 - blend * .5);
-          if (blend > 0) placeFx(effectNext, n + 1, frameNow, blend); else cmPlace(effectNext, null);
+          // Hiệu ứng: luôn hiện đủ độ đậm như ảnh gốc, không hòa mờ hai khung (tránh bản sao nửa trong suốt).
+          placeFx(effect, n, frameNow, 1);
 
           const [push, lift, tilt, squash] = ctx.enemyNow();
           enemy.style.translate = (d * push * H).toFixed(2) + 'px ' + (-lift * H).toFixed(2) + 'px';
@@ -357,7 +353,7 @@ async function cmPlay(a, t, result, kind) {
         { duration: 300, easing: 'ease-out' }).finished.catch(() => {}).then(() => { enemy.style.transformOrigin = before.origin; });
       else enemy.style.transformOrigin = before.origin;
     }
-    [actor, effect, effectNext].forEach(img => img.remove());
+    [actor, effect].forEach(img => img.remove());
     if (damaged && result.fatal && live()) showKO();
   }
 }

@@ -7,9 +7,10 @@ Nguồn: gemini_raw/cinder-magma/<chiêu>/{01-Dong-tac,02-Hieu-ung}/*.png
   riêng kết liễu 10–54 là ảnh hiệu ứng rời 1920x960 (mốc 960,766).
 Ra:  sprites/cinder-magma/{pose,fx,mid,loop}/*.webp và public/cinder-data.js.
 
-Mỗi khung chỉ cắt sát phần có hình; độ lệch (ox, oy) so với góc trên trái ô gốc
-được giữ, nên mọi tọa độ trong mô tả chiêu dùng thẳng được trong game. Ảnh hiệu
-ứng lớn 1920x960 lưu ở nửa độ phân giải (w, h vẫn ghi theo pixel ô gốc).
+Mỗi khung chỉ cắt bỏ phần hoàn toàn trong suốt (alpha = 0), nên không mất quầng
+sáng mờ hay tàn lửa ở rìa; độ lệch (ox, oy) so với góc trên trái ô gốc được giữ,
+nên mọi tọa độ trong mô tả chiêu dùng thẳng được trong game. WebP lưu kênh alpha
+không mất dữ liệu, ảnh hiệu ứng lớn 1920x960 giữ nguyên độ phân giải.
 
 --mids: sinh khung giữa bằng RIFE (tools/setup-rife.sh) cho từng cặp khung động
 tác liền nhau (n -> n+1); chỉ giữ khung đạt điểm >= 0.5 (tools/mid_lib.py). Game
@@ -65,7 +66,7 @@ def frames_of(folder, stem, total, cell_h, sub):
 
 
 def save(im, path):
-    im.save(path, 'WEBP', quality=88, method=6, alpha_quality=92)
+    im.save(path, 'WEBP', quality=95, method=6, alpha_quality=100)  # kênh alpha không mất dữ liệu
     return hashlib.sha1(open(path, 'rb').read()).hexdigest()[:10]
 
 
@@ -142,10 +143,10 @@ def main():
         fx = []
         for i, c in enumerate(effects):
             big = c.size == (1920, 960)
-            e = crop_entry(c, os.path.join(OUT, 'fx', f'{key}{i + 1:02d}.webp'), 3, .5 if big else 1.0)
+            e = crop_entry(c, os.path.join(OUT, 'fx', f'{key}{i + 1:02d}.webp'), 0)
             fx.append(e and e + [1 if big else 0])
         move = {
-            'pose': [crop_entry(c, os.path.join(OUT, 'pose', f'{key}{i + 1:02d}.webp'), 8)
+            'pose': [crop_entry(c, os.path.join(OUT, 'pose', f'{key}{i + 1:02d}.webp'), 0)
                      for i, c in enumerate(poses)],
             'fx': fx,
         }
@@ -158,9 +159,9 @@ def main():
 
     # Dáng đứng yên = khung 01 Đinh Hỏa Tâm (rìu dựng cạnh vai), cùng ngoại hình với khung ra đòn.
     guard = frames_of(*MOVES['dt1'], 384, '01-Dong-tac')[0]
-    data['idle'] = crop_entry(guard, os.path.join(OUT, 'loop', 'idle.webp'), 8)
+    data['idle'] = crop_entry(guard, os.path.join(OUT, 'loop', 'idle.webp'), 0)
     a = np.array(guard)
-    x0, y0, x1, _ = bbox(a, 8)
+    x0, y0, x1, _ = bbox(a, 0)
     head = guard.crop((x0, y0, x1, FOOT[1] + PAD))
     data['portrait'] = [head.width, head.height, save(head, os.path.join(OUT, 'loop', 'portrait.webp'))]
     with open(DATA, 'w', encoding='utf8') as f:
