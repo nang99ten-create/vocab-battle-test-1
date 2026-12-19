@@ -17,7 +17,7 @@ const MDSK=window.ShadowSkills;
 // ---------- tải ảnh (một lần, nền) ----------
 let mdLoading=null;
 const mdLoad=()=>mdLoading||(mdLoading=MDSK.loadAll('/sprites/macda/',null,'webp','?v='+MDV));
-setTimeout(()=>mdLoad(),1800);
+// (không tải trước lúc mở trang: SAU_NAP.macda tải khi có người chọn Mặc Dạ, chiêu cũng chờ tải xong)
 
 // ---------- đăng ký nhân vật ----------
 (()=>{

@@ -12,7 +12,9 @@ const ZHI=ZHP.idle, ZHnho=ZHU('nho');
  HOMEAX.zh1=HOMEAX.zh2=ZHI.ax/ZHI.w;CARDBB.zh1=CARDBB.zh2=[0,1];
  const sk=['Điệp Châm!','Nguyệt Liêm!'],ult='MA VŨ BÁCH NHẬN!';
  CHS.push({n:'Zhalech',F:[{img:'zh1',w,zh:1,t:'Zhalech',u:'orb',c1:'#ead3ff',c2:'#853bcb',sk,ult},{img:'zh2',w,zh:2,t:'Zhalech',u:'orb',c1:'#ead3ff',c2:'#853bcb',sk,ult}]});
- NHOM_NV[i]='zhalech';NHOM.zhalech=[...Object.entries(ZHP).filter(([n])=>MID.AFR||!/\dm$/.test(n)).map(([,x])=>x.src),...Object.values(ZHF).map(x=>x.src),ZHnho];
+ NHOM_NV[i]='zhalech';// vào trận chỉ chờ ảnh đứng / thẻ; ảnh chiêu tải ngầm sau đó (zhRun chờ giải mã ảnh của chiêu trước khi phát)
+ NHOM.zhalech=[ZHI.src,ZHnho,ZHP.dc07.src];
+ SAU_NAP.zhalech=()=>{setTimeout(()=>[...Object.entries(ZHP).filter(([n])=>MID.AFR||!/\dm$/.test(n)).map(([,x])=>x.src),...Object.values(ZHF).map(x=>x.src)].forEach(s=>anhKho(s)),0)};
  CARDS[i]={src:ZHP.dc07.src,c1:'#d5afff',c2:'#7420c5',zap:'#ead4ff',title:'Hắc Kính Phá Giới!',r:.75};ganAnhThe(CARDS[i]);
  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${i}"><div class="pi"><img class="p1" loading="lazy" src="${ZHnho}" alt="" draggable="false" style="--w:${Math.round(216*ZHD.nho.w/ZHD.nho.h)}"></div><b>Zhalech</b><small>Không có dạng tiến hóa</small></div>`);
  $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:i});

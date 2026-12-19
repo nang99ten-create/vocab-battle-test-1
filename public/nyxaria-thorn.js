@@ -243,10 +243,10 @@ class NxtSystem{
       c.style.cssText=`position:absolute;left:${fx.offsetLeft}px;top:${fx.offsetTop}px;width:${W}px;height:${H}px;pointer-events:none`+(z==null?'':`;z-index:${z}`);
       if(parent===fx)c.style.left=c.style.top='0px';before?parent.insertBefore(c,before):parent.appendChild(c);return c};
     this.cb=mk(null,cam,cam.querySelector('.ch'));   // sau sprite địch (z tự động, đứng trước .ch trong DOM)
-    this.cb.style.filter=NXT_CFG.canvasGlow;
+    if(!NXT_LOW)this.cb.style.filter=NXT_CFG.canvasGlow;   // máy yếu: bỏ quầng sáng (bộ lọc tốn GPU)
     this.ca=mk(6,fx);                              // aura Nyxaria, bóng cánh gai sau ngai
     this.cf=mk(11,fx);                             // trước sprite địch
-    this.cf.style.filter=NXT_CFG.canvasGlow;
+    if(!NXT_LOW)this.cf.style.filter=NXT_CFG.canvasGlow;
     this.cs=document.createElement('canvas');this.cs.width=this.cf.width;this.cs.height=this.cf.height;
     this.gb=this.cb.getContext('2d');this.ga=this.ca.getContext('2d');this.gf=this.cf.getContext('2d');this.gs=this.cs.getContext('2d');
     this.maxP=NXT_LOW?NXT_CFG.particles.low:NXT_CFG.particles.max;
