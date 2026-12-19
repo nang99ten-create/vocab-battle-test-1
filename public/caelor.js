@@ -28,7 +28,13 @@ const CE_CFG={
   // kết liễu: mũi tên đen triệu hồi bay từ cung lên khe nứt (khung 15 -> 18), giữ ảnh chạm khe 18–20, ảnh vỡ 21–24
   summon:{from:15,hit:18,burst:21,end:24,scale:1.5},
   // kết liễu: Caelor nghiêng cả người quanh điểm buông dây cho cung chĩa vào đóa hồng
-  aim:{in:[98,103], out:[112,116], max:40}
+  aim:{in:[98,103], out:[112,116], max:40},
+  // tơ đỏ: lúc giữ dùng ảnh 2 (căng, lụa nở hai đầu), nhịp tim dùng ảnh 3; không dùng ảnh 4 (chỉ trơn)
+  thread:{hold:2, beat:3, from:48, maxH:.62, breathe:.06},
+  // liên kích: phóng to mũi tên / hiệu ứng (nhân thêm vào boom) và đặt tâm vụ nổ giữa người đối thủ
+  combo:{scale:{lua_ghim:1.45,troi:1.35,quat_canh:1.3,bao_long_vu:1.3,tien_thien:1.5,hao_quang:1.3,mua_ten:1.25,
+          tia_cham:1.15,tu_cung:1.3,dai_cung:1.3,thien_nga:1.35,long_roi:1.4},
+         center:['bao_long_vu','tia_cham','troi','long_roi'], bodyMid:.5}
 };
 const CE_NAMES={hit1:'Tâm Tiễn!',hit2:'Song Dực Họa Tâm!',combo:'THIÊN NGA VŨ KHÚC!',fin:'Khế Ước Tim Đen!'};
 
@@ -120,7 +126,8 @@ async function ceRun(a,t,r,key){
     const pt=n=>{if(n==='demon_chest')return demChest();if(n==='target_chest'||n==='rose')return tg.chest();
       const cp=e.caelor_points;let q=cp[0];for(const c of cp)if(f>=c[0])q=c;return caePt(q[1],q[2])};
     return[pt(st[1]),pt(st[2])]};
-  const sizeOf=(e,i,fr)=>(CE_CFG.boom[e.name]||1)*size0(e,i,fr);
+  const sizeOf=(e,i,fr)=>(CE_CFG.boom[e.name]||1)*(key==='combo'&&CE_CFG.combo.scale[e.name]||1)*size0(e,i,fr);
+  const CENTER=new Set(key==='combo'?CE_CFG.combo.center:[]);
   const size0=(e,i,fr)=>{ // tỉ lệ ảnh (px gốc -> màn hình) theo vùng có hình
     const k=i-1;
     if(e.height_fraction_of_screen)return e.height_fraction_of_screen[k]*SH/fr.bh;
@@ -138,6 +145,7 @@ async function ceRun(a,t,r,key){
   const placeFx=(n,i,f)=>{
     const e=M.fx[n],fr=e.frames[i-1],im=fxI[n][i-1],s=sizeOf(e,i,fr),ap=e.actor_points_px,ff=e.flight_fraction;
     const C=()=>tg.chest(),Wt=()=>tg.waist(),Ft=()=>tg.feet();
+    if(CENTER.has(n)){put(im,fr,s,tg.pt(CE_CFG.combo.bodyMid),.5,.5);return}   // đối thủ nằm giữa vụ nổ
     switch(e.socket){
       case 'arrow_tip':case 'bow':case 'forehead':case 'right_palm':{
         const q=ap?ap[Math.min(i-1,ap.length-1)]:[F0+90,F1-300];put(im,fr,s,caePt(q[0],q[1]),.5,.5,e.socket==='bow'?aimA:0);return}   // cung xoay theo góc nhắm
@@ -168,7 +176,7 @@ async function ceRun(a,t,r,key){
       case 'bow_to_sky':{const L=launchPt(e,f),q=ff[i-1],tip={x:L.x,y:L.y-(L.y+H*.2)*q};put(im,fr,s,tip,.5,0);return}
       case 'both_endpoints':{const th=thread(f);if(!th)return;put(im,fr,s,th[0],.5,.5);const im2=beat2[i-1];put(im2,fr,s,th[1],.5,.5);return}
       case 'demon_to_target':{ // tơ đỏ kéo căng giữa hai điểm neo
-        const th=thread(f);if(!th)return;const [P,Q]=th,dist=Math.hypot(Q.x-P.x,Q.y-P.y),s2=dist/fr.bw,sy=Math.min(s2,H*.42/fr.bh);
+        const th=thread(f);if(!th)return;const [P,Q]=th,dist=Math.hypot(Q.x-P.x,Q.y-P.y),s2=dist/fr.bw,TH=CE_CFG.thread,sy=Math.min(s2,H*TH.maxH/fr.bh)*(1+TH.breathe*Math.sin(rt/170));
         const ang=Math.atan2(Q.y-P.y,(Q.x-P.x)*d)*180/Math.PI*d;
         let clip=0;const tr=e.trim_from_arrow_tip;if(tr&&f>=tr[0]){const tc=M.fx.tien_cuoi,k=Math.min(tc.frames.length,f-tr[0]+1);clip=Math.min(1,tc.flight_fraction[k-1])}
         put(im,fr,s2,P,0,.5,ang,sy,clip);return}
@@ -258,6 +266,7 @@ async function ceRun(a,t,r,key){
       placeActor(act.caelor,M.actors.caelor.poses,row[0],caeFoot());
       if(act.ac_ma)placeActor(act.ac_ma,M.actors.ac_ma.poses,row[1],demFoot(),fadeOf(fcont()));
       for(const n in M.fx){let i=row[2][n],B=null;
+        if(n==='to_do'&&i&&f>=CE_CFG.thread.from){const b=row[2].nhip_tim;i=b===1||b===2?CE_CFG.thread.beat:CE_CFG.thread.hold}
         if(n==='ten_den'){const SM=CE_CFG.summon;i=f>=SM.from&&f<SM.hit?1:f>=SM.hit&&f<SM.burst?2:f>=SM.burst&&f<=SM.end?3:0}if(SLOW.has(n)){B=burst(n,i,f);i=B?B.i:0}
         const S=soften(n,i);i=S.i;
         fxI[n].forEach((im,k)=>{if(k!==i-1&&im.style.display!=='none')im.style.display='none'});
