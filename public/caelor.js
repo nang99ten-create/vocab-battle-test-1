@@ -11,7 +11,12 @@ const CE_CFG={
   frame:1000/15,             // gói vẽ cho 12 khung/giây; phát 15 khung/giây (nhanh 1.25×) cho khỏi lờ đờ
   // hiệu ứng nổ / va chạm: phóng to so với kích thước gốc (bội số)
   boom:{tim_no:1.6,du_am:1.5,tia_cham:1.6,bao_long_vu:1.3,tim_vo:1.4,khoi_tim:1.3,gai_den:1.2},
-  freeze:150, freezeLast:240, // khựng (hit stop) khi trúng: đòn thường / đòn cuối (ms)
+  freeze:150, freezeLast:240, // khựng (hit stop) khi trúng: đòn lẻ / đòn cuối (ms)
+  freezeChain:55, chainGap:4, // đòn dồn (đòn sau tới trong ≤ 4 khung): khựng ngắn cho khỏi giật cục
+  // hiệu ứng nổ / va chạm: chạy chậm lại (fxRate = tốc độ so với bảng), không dừng khi khựng,
+  // hết ảnh thì giữ ảnh cuối, mờ dần và nở nhẹ trong fxTail ms
+  fxRate:.6, fxTail:280, fxGrow:.08,
+  slowFx:['tim_no','canh_hoa','du_am','tia_cham','bao_long_vu','long_roi','gai_den','tim_vo'],
   vib:3,                     // biên độ rung của đối thủ trong lúc khựng (px)
   height:330,                // chiều cao người đứng (đơn vị game, như bản cũ)
   demonGap:1.42,             // ác ma đứng cách đối thủ 1.42 H (theo bố cục sân 16:9 của gói)
@@ -163,7 +168,8 @@ async function ceRun(a,t,r,key){
     try{(big?SFX.boom:SFX.hit)?.()}catch(_){}
     pop('-'+part[i],q.x,q.y-20,fin?44:30,CE_CFG.color);
     if(fin){setHp(t,r.hp[t],max);if(r.fatal&&key!=='fin'){showKO();koShown=true}}else setHp(t,Math.max(r.hp[t],pre-lost),max);
-    freeze(fin?CE_CFG.freezeLast:CE_CFG.freeze);knock(big?1.5:1)};
+    const gap=(M.hits[i+1]??1e9)-M.hits[i];
+    freeze(fin?CE_CFG.freezeLast:gap<=CE_CFG.chainGap?CE_CFG.freezeChain:CE_CFG.freeze);knock(big?1.5:1)};
   // ---------- đối thủ ----------
   const tw=[];const base={x:0,y:0,rot:0,sx:1,sy:1};
   const tgTo=(v,ms,ease=nxtEase)=>{tw.push({from:{...base},to:{...base,...v},t0:et,ms});Object.assign(base,v);tw[tw.length-1].ease=ease};
@@ -198,13 +204,25 @@ async function ceRun(a,t,r,key){
     const p=nxtEase(Math.min(1,q/cutEl._ms));cutEl._im.style.transform=`translateX(${(d*3*(1-p)).toFixed(2)}%) scale(${(1.04-.04*p).toFixed(4)})`};
 
   // ---------- vòng chạy ----------
-  let shownF=-1;
+  let shownF=-1,rt=0;   // rt: đồng hồ không dừng khi khựng (cho hiệu ứng nổ)
+  // hiệu ứng nổ: mỗi lượt hiện trong bảng (từ f0 tới fe) được phát chậm theo rt, rồi mờ dần
+  const SLOW=new Set(CE_CFG.slowFx),bs={};
+  const burst=(n,i,f)=>{
+    let b=bs[n];
+    if(i&&(!b||f>b.fe)){let fe=f;while(fe<M.n&&M.play[fe][2][n])fe++;b=bs[n]={f0:f,fe,r0:rt,done:false}}
+    if(!b||b.done)return null;
+    const fv=b.f0+(rt-b.r0)/FT*CE_CFG.fxRate;
+    if(fv<b.fe+1)return{i:M.play[Math.floor(fv)-1][2][n],op:1,gr:1};
+    const q=(rt-b.r0-(b.fe-b.f0+1)/CE_CFG.fxRate*FT)/CE_CFG.fxTail;
+    if(q>=1){b.done=true;return null}
+    return{i:M.play[b.fe-1][2][n],op:1-q*q,gr:1+CE_CFG.fxGrow*nxtEase(q)}};
+  const bursting=()=>Object.values(bs).some(b=>!b.done);
   const fadeOf=f=>{const df=M.demon_fade;if(!df)return 1;if(f<df[0][0])return 1;return mot(df.map(x=>[x[0],x[1],0]),f)[0]};
   const loop=()=>new Promise(res=>{
     const step=()=>{try{
       if(!live()){res();return}
       const now=performance.now(),dt=Math.min(50,now-last);last=now;
-      if(et<0)et=0;else if(now>=freezeUntil)et+=dt;
+      if(et<0)et=0;else{rt+=dt;if(now>=freezeUntil)et+=dt}
       const f=fr();
       for(const c of cues)if(!c.done&&f>=c.f){c.done=true;try{c.fn()}catch(e){console.error(e)}}
       const row=M.play[f-1];
@@ -212,10 +230,11 @@ async function ceRun(a,t,r,key){
       tgUpdate();cutTick();
       placeActor(act.caelor,M.actors.caelor.poses,row[0],caeFoot());
       if(act.ac_ma)placeActor(act.ac_ma,M.actors.ac_ma.poses,row[1],demFoot(),fadeOf(fcont()));
-      for(const n in M.fx){const i=row[2][n];fxI[n].forEach((im,k)=>{if(k!==i-1&&im.style.display!=='none')im.style.display='none'});
+      for(const n in M.fx){let i=row[2][n],B=null;if(SLOW.has(n)){B=burst(n,i,f);i=B?B.i:0}
+        fxI[n].forEach((im,k)=>{if(k!==i-1&&im.style.display!=='none')im.style.display='none'});
         if(n==='nhip_tim')beat2.forEach((im,k)=>{if(k!==i-1&&im.style.display!=='none')im.style.display='none'});
-        if(i)placeFx(n,i,f)}
-      if(et>=M.n*FT){res();return}
+        if(i){placeFx(n,i,f);const im=fxI[n][i-1];im.style.opacity=B&&B.op<1?B.op.toFixed(3):'';im.style.scale=B&&B.gr>1?B.gr.toFixed(4):''}}
+      if(et>=M.n*FT&&!bursting()){res();return}
       requestAnimationFrame(step)}catch(e){console.error(e);res()}};
     requestAnimationFrame(step)});
 
