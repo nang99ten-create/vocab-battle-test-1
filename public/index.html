@@ -21,7 +21,6 @@ body{margin:0;min-height:100vh;font-family:'Baloo 2',system-ui,sans-serif;color:
 .in img,.pi img{display:block;max-width:none;height:auto;user-select:none;-webkit-user-drag:none}
 .in img{width:calc(var(--w)*var(--k)*1px)}
 #c0 .in{animation:b0 1.6s ease-in-out infinite}#c1 .in{animation:b1 1.6s ease-in-out infinite .4s}
-#c0 .in:has(>.hk-idle-wind),#c1 .in:has(>.hk-idle-wind){animation:none}
 @keyframes b0{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 @keyframes b1{0%,100%{transform:scaleX(-1) translateY(0)}50%{transform:scaleX(-1) translateY(-7px)}}
 .ch.charge::before{content:"";position:absolute;inset:-30px;border-radius:50%;background:radial-gradient(circle,var(--a) 0,transparent 65%);animation:pu .25s infinite alternate}
@@ -350,7 +349,7 @@ SPR.lv3_1="/sprites/sasuke/lv3_1.webp?v=982c019f";
 let chs=[0,1],lvs=[1,1];
 const F=i=>CHS[chs[i]].F[lvs[i]-1];
 const spr=f=>`<img src="${SPR[f.img]}" alt="" draggable="false" style="--w:${f.w}">`;
-function setChar(i,ch,lv){chs[i]=ch;lvs[i]=lv||1;const f=F(i),holder=$('#c'+i+' .in');holder.innerHTML=spr(f);if(f.hk)hkMountIdle(holder);$('#c'+i).style.setProperty('--a',f.c2+'cc')}
+function setChar(i,ch,lv){chs[i]=ch;lvs[i]=lv||1;const f=F(i),holder=$('#c'+i+' .in');holder.innerHTML=spr(f);$('#c'+i).style.setProperty('--a',f.c2+'cc')}
 setChar(0,0);setChar(1,1);
 const RL=()=>(room&&room.rules)||{evoAt:5,evoMult:1.25,comboAt:3},CS=[0,0];
 function setStk(i,sk,lv,cs){if(cs!==undefined)CS[i]=cs;const e=$('#s'+i);if(!e)return;const R=RL(),c=CS[i];e.classList.toggle('ev',lv>=2);

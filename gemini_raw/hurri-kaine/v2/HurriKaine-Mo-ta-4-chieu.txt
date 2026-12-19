@@ -1,0 +1,186 @@
+﻿III. MÔ TẢ CHI TIẾT CHIÊU THỨC — PHONG CHÂM
+HURRI KAINE  /  ĐÁNH THƯỜNG 1  /  12 KHUNG
+
+Hurri nén gió qua khoen chuôi của một phi đao. Khi đao rời tay, hai luồng khí xoắn vào nhau như đường ren, giúp mũi đao xuyên thẳng qua tầm ngực.
+
+Hướng đánh sang phải. Mỗi khung dài 1/24 giây, trừ nhịp giữ khi trúng. Mốc đứng (208, 351) trong ô động tác. Tọa độ tính bằng px từ góc trên trái ô này, chiều dương hướng phải và xuống. Góc trên trái ô hiệu ứng nằm tại (122, −64). Điểm chạm (444, 190). Chỉ khung 07 gây sát thương.
+
+NÉN GIÓ
+01 — Hurri mở tay trước ngang vai. Một đốm gió lóe giữa các ngón. Đối thủ còn tự do.
+02 — Anh lùi hông, kéo khuỷu về sườn. Một mũi đao nhỏ hiện giữa xoáy, chưa chạm đích.
+03 — Anh hạ thấp người, tay sau kéo ngang bụng. Khoen đao sáng lên gần vai trước. Đối thủ vẫn có thể né.
+04 — Anh chuyển lực từ chân sau sang vai. Mũi đao nghiêng dần về ngang, các hạt gió bám quanh cổ tay. Mục tiêu chưa bị tác động.
+
+XUYÊN TUYẾN
+05 — Anh chuyển sang thế tấn, đẩy bàn tay ra trước. Phi đao lớn đủ hình, hai dòng gió xoắn qua khoen. Đối thủ chưa trúng.
+06 — Cánh tay gần duỗi hết. Phi đao tách khỏi tay, xuyên qua vòng khí mỏng ngay trước ngực đối thủ.
+07 — Vai đưa tới hết tầm. Mũi đao xuyên điểm (444, 190), lóe thành một đường chỉ trắng nằm ngang. GÂY SÁT THƯƠNG một lần. Ngực đối thủ bật ra sau. Giữ cả hai lớp thêm 1 nhịp khi trúng.
+08 — Cổ tay hạ nhẹ. Phi đao thoát qua phía phải, hai cánh gió bung ở điểm xuyên. Đối thủ tiếp tục ngửa người theo quán tính.
+
+THÁO XOẮN
+09 — Hurri thu khuỷu, mở bàn tay. Quầng khí dãn thành hai cung đứng. Đối thủ trượt lùi một đoạn ngắn.
+10 — Anh trả trọng tâm về giữa. Đầu đao nhỏ lại, vệt xoắn đứt dần. Đối thủ đặt lại chân sau.
+11 — Hai tay khép vào thế thủ. Vệt cuối ở bên phải chỉ còn một vòng mảnh. Đối thủ lấy lại thăng bằng.
+12 — Hurri ổn định hai vai. Xóa vệt dư ngay khi rời khung. Đối thủ hết phản ứng trúng đòn.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — LIỀM NGƯỢC
+HURRI KAINE  /  ĐÁNH THƯỜNG 2  /  12 KHUNG
+
+Hurri thả đao thấp như thể nhắm vào cổ chân. Một cú giật cổ tay đổi hướng gió dưới lưỡi, bẻ đường bay thành cú móc từ dưới lên ngực.
+
+Hướng đánh sang phải. Mỗi khung dài 1/24 giây. Mốc đứng (208, 351). Tọa độ tính bằng px từ góc trên trái ô động tác, phải và xuống là chiều dương. Góc trên trái ô hiệu ứng nằm tại (122, −64). Cung móc xoay quanh (348, 215), chạm tại (444, 190). Chỉ khung 08 gây sát thương.
+
+GIẤU LƯỠI
+01 — Hurri mở tay gần người xem ngang ngực. Một chấm sáng nằm trong lòng bàn tay. Đối thủ chưa bị ảnh hưởng.
+02 — Anh hạ tay ngang đai, tay kia vẫn che mặt. Mầm đao nghiêng xuống. Đối thủ còn tự do.
+03 — Anh ngồi sâu về chân sau. Khoen đao tụ sáng sát hông, một vệt mảnh bắt đầu cuộn theo. Đối thủ chưa trúng.
+04 — Vai xoay về trước, bàn tay quét ngang đùi. Gió kéo thành lưỡi cong dưới đai, chưa chạm đối thủ.
+
+BẺ QUỸ ĐẠO
+05 — Hurri cúi thấp nhất, đẩy tay qua đầu gối. Đao tuột xuống theo vệt cong về phía chân trước. Đối thủ có thể né.
+06 — Anh duỗi gối và giật bàn tay lên. Đao lướt qua đáy cung sát mặt đất, các lớp gió tách thành ba đường. Chưa tính trúng.
+07 — Khuỷu tay vươn lên trước mặt. Đầu đao ngoặt lên bên phải, lướt qua tầm hông đối thủ mà chưa phát lực.
+08 — Anh ngửa cổ tay cao quá trán. Ba lưỡi gió cuộn vào ngực tại (444, 190). GÂY SÁT THƯƠNG một lần, hất vai và nhấc gót đối thủ. Khi trúng, giữ thêm 1 nhịp.
+
+VÒNG QUA ĐỈNH
+09 — Cánh tay đi hết đà lên cao. Đao vòng qua đỉnh cung, xoáy nhỏ còn bám điểm chạm. Hai chân đối thủ vừa rời mặt đất.
+10 — Hurri gập khuỷu, hạ tay qua trán. Vệt liềm tách khỏi tâm rồi mỏng đi. Đối thủ bắt đầu rơi.
+11 — Anh hạ vai về thế thủ. Mảnh gió còn lại uốn ngược sang trái. Đối thủ chạm đất, khuỵu nhẹ.
+12 — Hai tay mở về vị trí chờ. Xóa cung mờ khi hết khung. Đối thủ đứng vững trở lại.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — LỤC NHẬN DỆT KHÔNG
+HURRI KAINE  /  LIÊN KÍCH  /  48 KHUNG
+
+Ba cặp phi đao lần lượt cắt chéo, hất lên rồi ghim ngang. Từng cặp để lại một sợi gió xuyên qua khoen chuôi. Hurri dùng cả hai tay đan sáu đầu dây thành hai tam giác ngược chiều, siết lưới rồi lật cả sáu mũi xuống đất.
+
+Hướng đánh sang phải. Mỗi khung dài 1/24 giây. Mốc đứng (208, 351). Tọa độ tính bằng px từ góc trên trái ô động tác, phải và xuống là chiều dương. Góc trên trái ô hiệu ứng nằm tại (122, −64). Giữ nguyên vị trí hai ô suốt cú nhảy. Tâm lưới theo thân mục tiêu trên trục x = 444. Các nhịp giữ khi trúng dừng cả hai lớp và đối thủ, chỉ tính sát thương lúc vào khung.
+
+CẶP THỨ NHẤT · CẮT CHÉO
+01 — Hurri vào thế thủ. Hai đốm gió hiện trên hai bàn tay đang mở. Đối thủ chưa bị tác động.
+02 — Anh kéo tay trước về vai, tay sau về bụng. Hai xoáy thu gần trục thân. Đối thủ còn tự do.
+03 — Anh dồn lực lên chân sau. Hai mũi đao hiện ở hai độ cao khác nhau. Mục tiêu chưa trúng.
+04 — Vai bắt đầu xoay tới, hai bàn tay tiến ra khỏi thân. Đao trên chếch xuống, đao dưới chếch lên. Đối thủ vẫn có thể né.
+05 — Hurri hạ thấp hông, dẫn hai tay về cùng một phía. Đôi đao sáng rõ trước ngực, chưa chạm đích.
+06 — Anh bật vai, đảo độ cao hai cổ tay. Hai vệt cắt từ trên và dưới bắt đầu hội tụ trước đối thủ.
+07 — Cánh tay nối tiếp nhau vươn tới. Hai đường gió khép gần nhau, chừa một khe nhỏ trước ngực đối thủ.
+08 — Anh mở các ngón tay, phóng chéo đôi đao. Dấu X bật trắng tại (444, 190). GÂY SÁT THƯƠNG lần 1. Đối thủ giật vai, khựng tại chỗ. Giữ thêm 1 nhịp.
+
+CẶP THỨ HAI · LUỒN DƯỚI
+09 — Hurri thả tay gần xuống. Đôi đầu tiên lướt ra hai bên dấu X, một sợi gió mới rủ xuống. Đối thủ gập người.
+10 — Anh gập hông theo đà rơi của tay. Vệt X phai, đôi đao tiếp theo tách sang hai phía thấp. Đối thủ dồn trọng lượng lên mũi chân.
+11 — Bàn tay tiến xuống ngang gối. Sợi gió võng tới dưới eo mục tiêu. Đôi đao hạ sát hai bên chân đang chùng.
+12 — Hurri nén cả hai gối. Hai mũi đao ngóc lên từ đáy cung. Đối thủ còn khom người giữa hai lưỡi.
+13 — Anh bắt đầu đứng dậy, kéo tay lên trước bụng. Hai mũi đao trượt vào trong và hướng lên sườn đối thủ.
+14 — Cổ tay giật mạnh qua tầm vai. Ba vòng khí quấn từ hông lên ngực đối thủ, ép thân thẳng lại.
+15 — Hurri vung tay lên cao. Hai mũi cùng móc vào (444, 190), xoáy lục bung lên. GÂY SÁT THƯƠNG lần 2. Đối thủ bắt đầu bị hất khỏi đất. Giữ thêm 1 nhịp.
+16 — Vai tiếp tục nâng, gót bắt đầu rời nền. Cặp đao đi xuyên lên, tâm vòng nâng đến y = 168. Đối thủ bật lên theo.
+17 — Anh bật người, một tay vươn quá đầu. Sợi dẫn dưới tay tan, vòng nâng tiếp tục đẩy thân đối thủ lên.
+18 — Anh co chân trước, duỗi chân sau. Hai đốm gió mới hiện ở tay khi xoáy dưới đối thủ nhạt dần. Ngực mục tiêu lên y = 137.
+
+CẶP THỨ BA · KHÓA TRÊN KHÔNG
+19 — Hurri gập khuỷu trên không. Đao thứ năm và sáu hiện ở hai đầu vệt cong. Đối thủ gần chạm đỉnh quỹ đạo.
+20 — Anh xoay vai trước về đích. Hai đao bay từ hai phía bàn tay vào cùng đường ngang. Vòng nâng tan sau lưng đối thủ.
+21 — Anh lao ngang, chân trước gập. Hai đường gió thu hẹp ở y = 126. Đối thủ lơ lửng ngay trước mũi đao.
+22 — Tay trước duỗi thẳng, tay kia ghì sát vai. Đôi đao xuyên ngang (444, 124), mở một khe sáng xanh lam. GÂY SÁT THƯƠNG lần 3. Đối thủ bị chặn đà rơi. Giữ thêm 1 nhịp.
+23 — Hurri hãm vai. Đôi đao vừa xuyên quay ra ngoài, sáu điểm neo bắt đầu hiện quanh thân. Đối thủ bị giữ ở tâm.
+24 — Anh rút tay trước, mở tay sau. Các khoen nối lại thành hai tam giác đan nhau. Đối thủ xoay nhẹ theo lưới.
+
+SIẾT NÚT
+25 — Hai khuỷu thu về. Từ hai tay xuất hiện hai dây dẫn tới hai đỉnh đối diện. Vai đối thủ bị kéo về giữa.
+26 — Hurri ngả thân lấy đà, giơ tay sát mặt. Vòng sáu đao quay, bán kính còn 98 px. Đối thủ chùng xuống y = 128.
+27 — Anh đưa vai tới, tách hai bàn tay. Dây chéo căng dần, kéo hai cánh tay đối thủ sát sườn.
+28 — Anh đẩy hai tay ở hai cao độ. Lưới thu còn 67 px, sáu mũi quay vào tâm. Đối thủ bị nhấc nhẹ.
+29 — Hai cánh tay vươn hết tầm. Lưới khép tại (444, 121), sáu tia bắn ra theo các cạnh. GÂY SÁT THƯƠNG lần 4. Đối thủ co người lại. Giữ thêm 1 nhịp.
+30 — Hurri bắt đầu nhấc cả hai tay. Lưới mở lại quanh dư ảnh của nút thắt. Đối thủ bị kéo lên theo, vẫn mắc trong lưới.
+31 — Anh nâng hai khuỷu qua vai. Sáu lưỡi quay mũi xuống, vòng đao nới rộng. Thân đối thủ bị treo cao hơn.
+32 — Hai tay gần thẳng đứng. Dây gió căng từ đầu ngón tới hai đỉnh, khe giữa hai tam giác rộng ra. Đối thủ tới gần đỉnh.
+33 — Hurri vươn tay cao nhất. Lưới mở đủ 98 px quanh (444, 105). Mục tiêu dừng ở đỉnh trước khi rơi.
+
+DẬP SÁU MŨI
+34 — Anh gập vai về trước. Sáu vệt mới đổ từ đỉnh lưới thành hình nan quạt. Đối thủ đổi hướng tại y = 110.
+35 — Hai tay bổ qua ngang mặt. Sáu đường dọc ép xuống, hai dây dẫn còn căng. Thân đối thủ rơi tới y = 155.
+36 — Hurri siết nắm tay, lao xuống. Lưới thu sát mục tiêu, các vệt gió kéo dài bên trên. Đối thủ rơi tới y = 232.
+37 — Hai chân trụ lại, hai nắm tay đập chéo xuống. Sáu mũi dồn ở (444, 318), sóng gió bung ngang sát đất. GÂY SÁT THƯƠNG lần 5. Đối thủ đập lưng xuống. Giữ thêm 2 nhịp.
+38 — Hurri tiếp tục hạ hông để hãm lực. Các nan còn cắm tại điểm rơi, vòng khí dãn ra. Đối thủ nảy nhẹ.
+39 — Anh chùng tới vị trí thấp nhất. Sáu nan mờ đi trên ba vòng gió. Đối thủ nằm lại ở điểm rơi.
+40 — Hai nắm tay bắt đầu mở. Các nan dọc biến mất, chỉ còn sóng ngang và vụn sáng. Đối thủ trượt ngắn trên mặt đất.
+
+THẢ DÂY
+41 — Hurri nâng ngực, kéo khuỷu về. Cung dưới dãn rộng, vụn gió bốc lên. Đối thủ hết trượt.
+42 — Anh nhấc hai bàn tay qua tầm gối. Dấu xoáy ở tâm rơi gần tắt. Đối thủ bắt đầu chống tay.
+43 — Vai trở về trên hông. Vòng khí dẹt dần, mảnh sáng rời tâm. Đối thủ co chân.
+44 — Anh mở các ngón tay trước ngực. Chỉ còn ba đường mảnh sát đất. Đối thủ tì một gối.
+45 — Anh kéo hai tay vào thế thủ. Vòng ngoài mờ hẳn, đối thủ bắt đầu đứng lên.
+46 — Hurri chỉnh vai, khăn rơi chậm phía sau. Ô hiệu ứng trống, xóa toàn bộ dư ảnh. Đối thủ tiếp tục đứng dậy.
+47 — Anh lấy lại thăng bằng trên hai chân. Ô hiệu ứng trống. Đối thủ lấy lại tư thế.
+48 — Hai tay mở về thế sẵn sàng. Ô hiệu ứng trống. Kết thúc trạng thái bị khống chế.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — TĨNH NHÃN CUỒNG PHONG
+HURRI KAINE  /  KẾT LIỄU  /  48 KHUNG
+
+Hurri dùng sáu phi đao dựng một cơn bão quay quanh đối thủ. Khi bão đạt tốc độ cao nhất, anh rút hết gió về sáu khoen đao. Trong khoảnh khắc tĩnh lặng, một con mắt bằng gió mở ra trước ngực mục tiêu. Hurri siết tay, khép mắt bão và giải phóng toàn bộ áp lực qua sáu đường cắt cùng lúc.
+
+Hướng đánh sang phải. Mỗi khung dài 1/24 giây. Mốc đứng (208, 351). Tọa độ tính bằng px từ góc trên trái ô động tác, phải và xuống là chiều dương. Góc trên trái ô hiệu ứng nằm tại (122, −64). Hai ô đứng yên khi Hurri bay lên. Trục bão x = 444. Các nhịp giữ đồng thời dừng động tác, hiệu ứng và phản ứng đối thủ. Mỗi lần trúng chỉ tính sát thương lúc vào khung.
+
+GỌI SÁU LƯỠI
+01 — Hurri siết hai tay ở thế thủ. Một hạt gió sáng giữa hai nắm tay. Đối thủ còn tự do.
+02 — Hai khuỷu khép lại, đầu hơi cúi. Hạt gió cuộn thành ba nhánh nhỏ. Đối thủ chưa bị ảnh hưởng.
+03 — Anh kéo hai tay về gần ngực. Cặp mũi đao đầu tiên ló ra ở vành xoáy. Đối thủ vẫn có thể di chuyển.
+04 — Hông hạ thấp, vai giữ chắc. Cặp đao đầu quay theo đường bầu dục, các hạt sáng tụ quanh khoen. Mục tiêu chưa trúng.
+05 — Anh mở dần ngón tay, giữ hai lòng bàn tay cách nhau. Cặp thứ hai bắt đầu thành hình cạnh cặp đầu. Đối thủ còn tự do.
+06 — Anh đẩy hai tay ra trước ngực. Bốn mũi quay quanh một lõi gió nhỏ, chưa rời tầm tay. Đối thủ chưa bị tác động.
+07 — Hurri chùng gối sâu nhất rồi mở rộng bàn tay. Cặp cuối nhô lên ở hai vị trí còn trống. Đối thủ vẫn có thể né.
+08 — Anh nâng hông, dẫn vòng đao chếch lên. Sáu lưỡi dần cân nhau quanh vành khí. Mục tiêu chưa trúng.
+09 — Anh đứng cao hơn, khuỷu bớt gập. Cả sáu đao đủ hình, mỗi khoen giữ một đoạn của vòng xoáy. Đối thủ còn tự do.
+10 — Hai cẳng tay cùng nâng. Vành đao mở rộng tới bán kính 64 px trước mặt. Đối thủ chưa bị cuốn vào.
+11 — Hurri ngẩng đầu, đưa hai tay qua tầm vai. Lõi xoáy nâng theo, đuôi gió chạy dọc sáu cạnh. Đối thủ vẫn có thể rời tầm đánh.
+12 — Anh duỗi gối, đẩy vành đao cao hơn. Sáu mũi nghiêng theo chiều quay, chưa phóng đi. Mục tiêu chưa trúng.
+
+NÉM VÀNH BÃO
+13 — Hurri ngả người ra sau, hai tay nâng tới đỉnh. Vành gió mở hết 82 px phía trên trán. Đối thủ chưa bị ảnh hưởng.
+14 — Anh kéo cùi chỏ về, nén vành đao xuống thấp hơn. Mũi đao đổi dần từ hướng tiếp tuyến sang hướng chụm. Đối thủ còn tự do.
+15 — Anh ngả hết đà. Vành co còn 51 px, lõi xoáy sáng giữa hai tay. Mục tiêu chưa trúng.
+16 — Vai bật về trước. Vành đao rời tay, hai luồng khí kéo dài từ vị trí ném. Đối thủ còn có thể né sang bên.
+17 — Hurri chuyển lực qua chân trước. Vành bay chéo xuống phải, mở rộng trở lại. Đối thủ đang ở trước đường bay.
+18 — Hai cánh tay duỗi ra ngang ngực. Lõi gió tiến sát mục tiêu, đuôi khí kéo thành hai dải cong. Chưa tính sát thương.
+19 — Anh dừng bàn tay ở tầm ngực. Đuôi khí tách khỏi vòng, sáu đao bao quanh (444, 190). Đối thủ nằm giữa vành nhưng chưa bị khóa.
+20 — Hurri ấn hai tay tới. Vành đao co còn 52 px, lóe sáng tại (444, 190). GÂY SÁT THƯƠNG lần 1. Đối thủ giật người và bị kéo về trục bão. Giữ thêm 1 nhịp.
+
+DỰNG TƯỜNG GIÓ
+21 — Anh bắt đầu tách tay theo chiều đứng. Các vòng khí cuộn từ chân lên, hai cung dài dựng bên sườn. Gót đối thủ bị nhấc khỏi mặt đất.
+22 — Tay trước đưa cao, tay sau hạ xuống. Sáu lưỡi quét ra ngoài, gió kín dần quanh hai bên. Đối thủ xoay theo trục bão.
+23 — Hurri đứng thẳng hơn. Vòng đao vượt khỏi vai mục tiêu, lõi bão nâng ngực đối thủ tới y = 173.
+24 — Anh kéo tay thấp về hông, tay trước vươn qua vai. Một sợi gió nối tay với tâm bão, đối thủ tiếp tục bị nâng.
+25 — Hurri bắt đầu rời đất. Các lớp gió quay chồng nhau, chừa một khoảng rỗng ở giữa. Đối thủ lơ lửng trong khoảng rỗng.
+26 — Anh duỗi tay trước lên cao hơn, chân sau rời nền. Sáu lưỡi vẽ những cung xiên quanh thành bão. Đối thủ bị giữ sát trục.
+27 — Anh mở rộng vai, đầu hướng lên. Vòng đao nở hết 133 px, các dải khí căng về hai bên. Đối thủ gần dừng ở đỉnh.
+28 — Tay trước giật mạnh lên cao. Vành gió đột ngột siết còn 89 px, chớp dọc xuyên (444, 149). GÂY SÁT THƯƠNG lần 2. Đối thủ bật ngửa trên không. Giữ thêm 1 nhịp.
+
+MẮT BÃO MỞ
+29 — Hurri bay cao thêm, giữ tay trên đầu. Vòng đao bật ra khỏi điểm siết, ánh chớp rút ngắn. Đối thủ chậm lại.
+30 — Anh đạt đỉnh lơ lửng. Hai nét cong tách nhau thành hình con mắt trong tâm bão. Đối thủ bắt đầu hạ rất nhẹ.
+31 — Anh hạ tay trước, kéo tay còn lại về ngực. Các dải gió bên ngoài mỏng nhanh, con mắt sáng rõ. Đối thủ ngừng xoay.
+32 — Hurri thu hai tay về trước người. Sáu sợi khí nối khoen đao với viền mắt, những vòng xoáy cuối tan dần. Ngực đối thủ dừng tại (444, 156).
+33 — Anh giữ hai bàn tay mở. Thành bão biến mất, để lại sáu lưỡi trên vòng tròn và con mắt ở giữa. Đối thủ treo bất động.
+34 — Anh khép nhẹ khuỷu, hạ cằm. Sáu mũi đao đồng loạt chĩa vào mắt, bán kính 126 px. Đối thủ đứng hình giữa khoảng lặng. Giữ thêm 2 nhịp, không gây sát thương.
+35 — Hurri hạ xuống một chút, hai tay giữ gần nguyên tư thế. Vành đao chỉ nhích nhẹ, đồng tử còn sáng. Đối thủ vẫn mắc ở tâm.
+
+KHÉP MẮT · SÁU ĐƯỜNG CẮT
+36 — Anh kéo một tay về vai, tay kia dẫn tới trước. Sáu cánh gió uốn vào trong, vành co còn 104 px. Đối thủ bị ép sát tâm.
+37 — Anh hạ nhanh trọng tâm, cánh tay trước sắp duỗi thẳng. Vành co còn 59 px, sáu cung quấn quanh con mắt. Đối thủ co người theo lực hút.
+38 — Hurri chạm đất, siết hai nắm tay và duỗi mạnh tay trước. Mắt khép tại (444, 161), sáu phi đao chụm lại rồi nổ thành sao sáu cánh. GÂY SÁT THƯƠNG kết liễu một lần. Đối thủ khựng giữa giao điểm. Giữ thêm 3 nhịp khi trúng.
+39 — Anh chùng chân hãm lực, khăn vẫn vút cao. Sáu cánh chém mở rộng quanh tâm nổ cố định. Đối thủ bị đánh văng sang phải.
+40 — Nắm tay trước hạ dần. Sáu mũi đao trượt ra vành ngoài, tia trắng ở tâm thu ngắn. Đối thủ rời khỏi tâm nổ, bắt đầu rơi.
+41 — Hurri hạ hông hết đà. Hình sao vỡ thành các lưỡi cong quay ra ngoài. Đối thủ tiếp tục rơi về bên phải.
+42 — Anh bắt đầu thu tay. Lõi trắng biến mất, sáu đoạn cung lộ khoảng rỗng. Đối thủ chạm đất bên ngoài vành.
+
+GIÓ TAN
+43 — Anh nâng vai, nới hai nắm tay. Các đầu đao tan vào vành gió, vụn sáng bắn xa. Đối thủ trượt trên mặt đất.
+44 — Hurri mở bàn tay và rút khuỷu. Vành khí vỡ thành nhiều đoạn mảnh. Đối thủ trượt chậm lại.
+45 — Anh thẳng lưng, hai tay trở lại trước ngực. Những đoạn cung cuối tản về ngoại vi. Đối thủ dừng trượt.
+46 — Anh điều chỉnh chân trụ, đuôi khăn hạ xuống. Chỉ còn nét tròn mờ ở tâm cũ. Đối thủ nằm tại điểm rơi.
+47 — Hurri ổn định vai. Ô hiệu ứng trống, xóa hết vệt gió. Đối thủ còn sống bắt đầu chống tay, nếu bị hạ thì giữ tư thế gục.
+48 — Hurri trở lại thế thủ nhìn sang phải. Ô hiệu ứng trống. Kết thúc khóa mục tiêu, chuyển đối thủ sang trạng thái đứng dậy hoặc bị hạ theo lượng máu còn lại.

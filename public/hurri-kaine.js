@@ -1,111 +1,117 @@
-/* Hurri Kaine — the body, underfoot current, and attack effects are separate. */
+/* Hurri Kaine — wind-dart fighter (gói Hurri-Kaine.zip, xem tools/build_hurri_v2.py).
+ * Every move is two layers that keep the geometry of the move sheet: the body
+ * cell stays on Hurri's own spot (foot mark (208, 351)), the effect cell sits at
+ * (122, -64) of the body cell while it is still in his hands, then glides so
+ * the sheet's impact point (444, 190) lands on the opponent's chest.
+ * One frame lasts 1/24 s; "giữ thêm N nhịp" freezes both layers and the target.
+ */
 const HK_ROOT = '/sprites/hurri-kaine/';
-const HK_WIDTH = 224;
-const HK_LIFT = .115;
-const HK_WIND = { width: 290, height: 64, gap: 12 };
+const HK_UNIT = 1.5;                       // game units per sheet pixel (idle ≈ 375 units tall)
+const HK_FRAME = 1000 / 24;
 const HK_COLOR = '#b7f6ff';
+const HK_IMPACT = [444, 190];              // impact point in body-cell pixels
+const HK_GROUND = 351;
+const HK_TARGET_H = 256;                   // a standing target's height in sheet pixels
 const HK_NAMES = {
-  palm: 'Chưởng Nén Khí!',
-  heel: 'Quét Gót Xẻ Gió!',
-  combo: 'Khóa Tầng Gió!',
-  fin: 'Mắt Bão Nghịch Áp!'
+  dt1: 'Phong Châm!',
+  dt2: 'Liềm Ngược!',
+  lk: 'Lục Nhận Dệt Không!',
+  kl: 'Tĩnh Nhãn Cuồng Phong!'
 };
 
-function hkFrames(layer, move) {
-  return HK_DATA[layer][move].map(([w, h, ax, ay, version], index) => ({
-    w, h, ax, ay,
-    src: HK_ROOT + layer + '/' + move + String(index + 1).padStart(2, '0') + '.webp?v=' + version
-  }));
+/* hits: frame -> extra hold beats. holds: freeze without damage.
+ * travel: [last frame in hand, frame that reaches the target].
+ * enemy: frame -> [push back, lift, tilt°] in sheet pixels (lift from chest y = 190). */
+const HK_SPEC = {
+  dt1: {
+    hits: { 7: 1 }, travel: [4, 7],
+    enemy: { 6: [0, 0, 0], 7: [8, 0, 4], 8: [16, 0, 7], 9: [26, 0, 4], 10: [30, 0, 1], 11: [30, 0, 0], 12: [30, 0, 0] }
+  },
+  dt2: {
+    hits: { 8: 1 }, travel: [5, 8],
+    enemy: { 7: [0, 0, 0], 8: [6, 8, 6], 9: [12, 24, 8], 10: [16, 16, 4], 11: [18, 0, 2], 12: [18, 0, 0] }
+  },
+  lk: {
+    hits: { 8: 1, 15: 1, 22: 1, 29: 1, 37: 2 }, travel: [4, 8],
+    enemy: {
+      7: [0, 0, 0], 8: [6, 0, 4], 9: [8, 0, -6], 13: [8, 0, -6], 14: [8, 6, 0], 15: [10, 12, 3],
+      16: [10, 22, 4], 18: [10, 53, 3], 19: [10, 60, 2], 21: [10, 64, 0], 22: [12, 66, 5], 25: [12, 64, 2],
+      26: [12, 62, 0], 28: [12, 66, 0], 29: [12, 69, -6], 30: [12, 74, -4], 33: [12, 85, 0],
+      34: [12, 80, 0], 35: [12, 35, 4], 36: [12, 8, 10], 37: [14, 0, 24], 39: [16, 0, 22],
+      40: [24, 0, 20], 41: [28, 0, 18], 42: [28, 0, 14], 44: [28, 0, 8], 46: [28, 0, 2], 48: [28, 0, 0]
+    }
+  },
+  kl: {
+    hits: { 20: 1, 28: 1, 38: 3 }, holds: { 34: 2 }, travel: [16, 20],
+    enemy: {
+      19: [0, 0, 0], 20: [-4, 0, 4], 21: [-4, 8, 2], 23: [-2, 17, 0], 25: [0, 30, 0], 27: [0, 38, 0],
+      28: [0, 41, -8], 29: [0, 40, -6], 31: [0, 36, -2], 32: [0, 34, 0], 35: [0, 34, 0],
+      36: [0, 32, 0], 37: [0, 30, 0], 38: [0, 29, 4], 39: [30, 40, 14], 40: [62, 30, 20],
+      41: [88, 12, 24], 42: [104, 0, 22], 43: [116, 0, 18], 44: [122, 0, 14], 45: [126, 0, 12], 48: [126, 0, 10]
+    }
+  }
+};
+
+const HK_IDLE = (([ox, oy, w, h, v]) => ({
+  w, h, ax: HK_DATA.foot[0] - ox, ay: HK_DATA.foot[1] - oy, src: HK_ROOT + 'loop/idle.webp?v=' + v
+}))(HK_DATA.idle);
+const HK_PORTRAIT = HK_ROOT + 'loop/portrait.webp?v=' + HK_DATA.portrait[2];
+
+// mid = true reads the RIFE in-betweens (frame NN -> NN+1, file NNm), see tools/build_hurri_mids.py.
+function hkFrames(layer, move, anchor, mid) {
+  return (HK_DATA.moves[move][layer + (mid ? 'Mid' : '')] || []).map((entry, index) => {
+    if (!entry) return null;
+    const [ox, oy, w, h, v] = entry;
+    return {
+      w, h, ax: anchor[0] - ox, ay: anchor[1] - oy,
+      src: HK_ROOT + layer + '/' + move + String(index + 1).padStart(2, '0') + (mid ? 'm' : '') + '.webp?v=' + v
+    };
+  });
 }
 
-const HK_LOOP = Object.fromEntries(Object.entries(HK_DATA.loop).map(([name, [w, h, version]]) => [
-  name, { w, h, src: HK_ROOT + 'loop/' + name + '.webp?v=' + version }
-]));
-const HK_MOVES = Object.fromEntries(Object.keys(HK_NAMES).map(name => [
-  name, { pose: hkFrames('pose', name), fx: hkFrames('fx', name) }
-]));
+// Effect cells are anchored on the impact point expressed in effect-cell pixels.
+const HK_FX_ANCHOR = [HK_IMPACT[0] - HK_DATA.fxCell[0], HK_IMPACT[1] - HK_DATA.fxCell[1]];
+const HK_MOVES = Object.fromEntries(Object.keys(HK_NAMES).map(move => [move, {
+  pose: hkFrames('pose', move, HK_DATA.foot),
+  fx: hkFrames('fx', move, HK_FX_ANCHOR),
+  poseMid: hkFrames('pose', move, HK_DATA.foot, true),
+  fxMid: hkFrames('fx', move, HK_FX_ANCHOR, true)
+}]));
 
 (() => {
   const index = CHS.length;
-  SPR.hurri = HK_LOOP.idle.src;
-  NHO.hurri = HK_LOOP.portrait.src;
-  HOMEAX.hurri = HK_DATA.idleAnchor[0] / HK_LOOP.idle.w;
+  SPR.hurri = HK_IDLE.src;
+  NHO.hurri = HK_PORTRAIT;
+  HOMEAX.hurri = HK_IDLE.ax / HK_IDLE.w;
   CARDBB.hurri = [0, 1];
   const form = {
-    img: 'hurri', hk: 1, w: HK_WIDTH, t: 'Hurri Kaine', u: 'orb',
-    c1: '#e7fbff', c2: '#5bd5e4', sk: [HK_NAMES.palm, HK_NAMES.heel], ult: HK_NAMES.combo
+    img: 'hurri', hk: 1, w: Math.round(HK_IDLE.w * HK_UNIT), t: 'Hurri Kaine', u: 'orb',
+    c1: '#e7fbff', c2: '#5bd5e4', sk: [HK_NAMES.dt1, HK_NAMES.dt2], ult: HK_NAMES.lk
   };
   CHS.push({ n: form.t, F: [form, { ...form }] });
   NHOM_NV[index] = 'hurri-kaine';
-  NHOM['hurri-kaine'] = Object.values(HK_LOOP).map(frame => frame.src);
+  NHOM['hurri-kaine'] = [HK_IDLE.src, HK_PORTRAIT];
   CARDS[index] = {
-    src: NHO.hurri, c1: form.c1, c2: form.c2, zap: HK_COLOR, title: HK_NAMES.fin, r: .75
+    src: NHO.hurri, c1: form.c1, c2: form.c2, zap: HK_COLOR, title: HK_NAMES.kl, r: .75
   };
   ganAnhThe(CARDS[index]);
-
 })();
-
-function hkMountIdle(holder) {
-  const body = holder.firstElementChild;
-  const wind = document.createElement('img');
-  const scale = HK_WIDTH / HK_LOOP.idle.w;
-  const [axis, feet] = HK_DATA.idleAnchor;
-  body.style.translate = '0 -' + (HK_LIFT * 100) + '%';
-  wind.src = HK_LOOP.wind.src;
-  wind.className = 'hk-idle-wind';
-  wind.alt = '';
-  wind.draggable = false;
-  wind.style.cssText = [
-    'position:absolute', 'pointer-events:none', 'filter:none', 'opacity:.88',
-    'width:calc(' + (HK_WIND.width * scale) + 'px * var(--k))',
-    'height:calc(' + (HK_WIND.height * scale) + 'px * var(--k))',
-    'left:calc(50% + ' + ((axis - HK_LOOP.idle.w / 2) * scale) + 'px * var(--k))',
-    'bottom:calc(' + ((HK_LOOP.idle.h * (1 + HK_LIFT) - feet - HK_WIND.height - HK_WIND.gap) * scale) + 'px * var(--k))',
-    'transform:translateX(-50%)'
-  ].join(';');
-  holder.append(wind);
-}
-
-const HK_TIMING = {
-  palm: { bodyMs: 94, fxStart: 120, fxMs: 88, hit: [402] },
-  heel: { bodyMs: 94, fxStart: 120, fxMs: 88, hit: [423] },
-  combo: { bodyMs: 82, fxStart: 0, fxMs: 82, hit: [710, 1230, 1710, 2050] },
-  fin: { bodyMs: 78, fxStart: 65, fxMs: 66, fxRelease: 24 * 78, hit: [24 * 78] }
-};
-
-// Path coordinates are offsets in character heights, eased between beats.
-const HK_PATHS = {
-  palm: [[0, 0, 0], [.25, -.06, -.02], [.56, .19, -.04], [1, 0, 0]],
-  heel: [[0, 0, 0], [.28, .03, -.12], [.55, .35, -.10], [1, 0, 0]],
-  combo: [[0, 0, 0], [.2, .08, -.03], [.36, .27, -.12], [.52, .16, -.2],
-    [.68, .1, -.10], [.79, .21, -.08], [1, 0, 0]],
-  fin: [[0, 0, 0], [.28, -.05, -.21], [.59, .03, -.30], [.76, .09, -.26], [1, 0, 0]]
-};
 
 const hkClamp = (value, min, max) => Math.max(min, Math.min(max, value));
 const hkEase = p => p * p * (3 - 2 * p);
 const hkLerp = (a, b, p) => a + (b - a) * p;
-const hkUnit = n => hkClamp(n, 0, 1);
 
-function hkPath(path, progress) {
-  const next = path.findIndex(point => progress <= point[0]);
-  if (next <= 0) return next === 0 ? path[0].slice(1) : path.at(-1).slice(1);
-  const [start, ax, ay] = path[next - 1];
-  const [target, bx, by] = path[next];
-  const p = hkEase((progress - start) / (target - start));
-  return [hkLerp(ax, bx, p), hkLerp(ay, by, p)];
-}
-
-function hkLayer(className, z) {
+function hkLayer(z) {
   const img = document.createElement('img');
   img.alt = '';
-  img.className = className;
   img.draggable = false;
   img.style.cssText = 'position:absolute;pointer-events:none;max-width:none;z-index:' + z;
   return img;
 }
 
 function hkPlace(img, frame, x, y, k, direction) {
+  if (!frame) { img.style.visibility = 'hidden'; return; }
+  img.style.visibility = '';
   if (img.getAttribute('src') !== frame.src) img.src = frame.src;
   img.style.width = frame.w * k + 'px';
   img.style.height = frame.h * k + 'px';
@@ -114,54 +120,63 @@ function hkPlace(img, frame, x, y, k, direction) {
   img.style.scale = direction + ' 1';
 }
 
-function hkEffectPosition(move, time, timing, stage, base, target, height, direction) {
-  const progress = hkUnit(time / timing.duration);
-  const handX = base.x + direction * height * (move === 'heel' ? .39 : .28);
-  const handY = base.y - height * (move === 'heel' ? .13 : .56);
-  const arenaX = stage.w * .5;
-  const arenaY = stage.h * .48;
-  if (move === 'palm' || move === 'heel') {
-    const travel = hkEase(hkUnit((time - timing.fxStart) / (timing.hit[0] - timing.fxStart)));
-    return {
-      x: hkLerp(handX, target.x, travel),
-      y: hkLerp(handY, target.y, travel) - (move === 'heel' ? Math.sin(Math.PI * travel) * height * .14 : 0),
-      width: height * hkLerp(.28, .83, travel)
-    };
-  }
-  const launch = hkEase(hkUnit(progress / .29));
-  const spreadAt = move === 'fin' ? timing.fxRelease / timing.duration : .70;
-  const wide = hkEase(hkUnit((progress - spreadAt + .11) / .20));
-  const tail = hkEase(hkUnit((progress - .86) / .14));
-  const weave = move === 'combo' ? Math.sin(progress * Math.PI * 6) * height * .09 * (1 - wide) * launch : 0;
-  return {
-    x: hkLerp(hkLerp(handX, target.x, launch), arenaX, wide),
-    y: hkLerp(hkLerp(handY, target.y + weave, launch), arenaY, wide),
-    width: hkLerp(height * hkLerp(.45, 1.6, launch), stage.w * (move === 'fin' ? .96 : .86), wide) * (1 - .22 * tail)
-  };
+// Builds the frame schedule: each frame lasts one beat plus its hold beats.
+function hkSchedule(spec, count) {
+  const holds = { ...(spec.holds || {}), ...spec.hits };
+  let start = 0;
+  return Array.from({ length: count }, (_, i) => {
+    const hold = (holds[i + 1] || 0) * HK_FRAME;
+    const item = { start, hold, end: start + HK_FRAME + hold };
+    start = item.end;
+    return item;
+  });
 }
 
-const hkNormals = [false, false];
+// Interpolates the keyed reaction [push, lift, tilt] at a fractional frame number.
+function hkReaction(keys, frame) {
+  const marks = Object.keys(keys).map(Number).sort((a, b) => a - b);
+  if (frame <= marks[0]) return keys[marks[0]];
+  for (let i = 1; i < marks.length; i++) {
+    if (frame <= marks[i]) {
+      const a = keys[marks[i - 1]], b = keys[marks[i]];
+      const p = (frame - marks[i - 1]) / (marks[i] - marks[i - 1]);
+      return a.map((value, j) => hkLerp(value, b[j], p));
+    }
+  }
+  return keys[marks.at(-1)];
+}
+
+// Opponent's visible body in #fx coordinates: centre x and ground line.
+function hkTarget(field, enemy) {
+  const img = enemy.querySelector('img') || enemy;
+  const f = field.getBoundingClientRect();
+  const r = img.getBoundingClientRect();
+  let x = r.left - f.left + r.width / 2;
+  if (typeof zhCenter === 'function') {
+    try { x = zhCenter(field, enemy).x; } catch (_) { /* keep the box centre */ }
+  }
+  return { x, ground: r.bottom - f.top, h: r.height };
+}
 
 async function hkPlay(a, t, result, kind) {
   const generation = gen;
-  const move = kind === 'hit' ? (hkNormals[a] ? 'heel' : 'palm') : kind;
+  const live = () => generation === gen;
+  const move = kind === 'hit' ? (hkNormals[a] ? 'dt2' : 'dt1') : kind === 'combo' ? 'lk' : 'kl';
   if (kind === 'hit') hkNormals[a] = !hkNormals[a];
   const clip = HK_MOVES[move];
-  const timing = { ...HK_TIMING[move] };
+  const spec = HK_SPEC[move];
+  const schedule = hkSchedule(spec, clip.pose.length);
+  const duration = schedule.at(-1).end;
+  const hitFrames = Object.keys(spec.hits).map(Number).sort((x, y) => x - y);
   const speed = SL;
-  const fin = move === 'fin';
-  timing.duration = Math.max(clip.pose.length * timing.bodyMs, fin
-    ? timing.fxRelease + (clip.fx.length - 17) * timing.fxMs
-    : timing.fxStart + clip.fx.length * timing.fxMs);
-  const live = () => generation === gen;
   const attacker = $('#c' + a);
   const enemy = $('#c' + t);
   const holder = attacker.querySelector('.in');
   const original = holder.firstElementChild;
   const field = $('#fx');
   const direction = a === 0 ? 1 : -1;
-  const previousEnemyTranslate = enemy.style.translate;
-  let ownTranslate = null, hidden = false, damaged = false;
+  const before = { translate: enemy.style.translate, rotate: enemy.style.rotate, origin: enemy.style.transformOrigin };
+  let moved = false, hidden = false, damaged = false;
 
   const damage = () => {
     if (damaged || !live()) return;
@@ -171,36 +186,37 @@ async function hkPlay(a, t, result, kind) {
     pop('-' + result.dmg, point.x + 18, point.y - 12, 35, '#ffe36b');
   };
 
-  const actor = hkLayer('hk-attack-body', 8);
-  const groundWind = hkLayer('hk-attack-wind xf', 7);
-  const effectZ = kind === 'hit' ? 11 : 5;
-  const effects = [hkLayer('hk-attack-fx xf', effectZ), hkLayer('hk-attack-fx xf', effectZ + 1)];
+  const actor = hkLayer(8);
+  actor.style.filter = 'drop-shadow(0 2px 2px rgba(16,26,40,.42))';   // same look as the idle sprite (.in img)
+  const effect = hkLayer(9);
   try {
-    const images = [...clip.pose, ...clip.fx, HK_LOOP.wind].map(frame => anhKho(frame.src));
+    const images = [...clip.pose, ...clip.fx, ...clip.poseMid, ...clip.fxMid].filter(Boolean).map(frame => anhKho(frame.src));
     await Promise.all([original.decode(), ...images.map(item => item.p)]);
     if (!live() || holder.firstElementChild !== original) return;
     if (images.some(item => !item.im.naturalWidth)) throw new Error('Hurri Kaine sprite could not be decoded.');
     const bounds = field.getBoundingClientRect();
     const idle = original.getBoundingClientRect();
-    const k = idle.height / HK_LOOP.idle.h;
-    const height = 500 * k;
-    const stage = { w: bounds.width, h: bounds.height };
+    const k = idle.height / HK_IDLE.h;
     const base = {
-      x: idle.left - bounds.left + (direction > 0 ? HK_DATA.idleAnchor[0] : HK_LOOP.idle.w - HK_DATA.idleAnchor[0]) * k,
-      y: idle.top - bounds.top + HK_DATA.idleAnchor[1] * k
+      x: idle.left - bounds.left + (direction > 0 ? HK_IDLE.ax : HK_IDLE.w - HK_IDLE.ax) * k,
+      y: idle.top - bounds.top + HK_IDLE.ay * k
     };
-    const target = pos(enemy);
-    const windFrame = { src: HK_LOOP.wind.src, w: HK_WIND.width, h: HK_WIND.height, ax: HK_WIND.width / 2, ay: 0 };
-    groundWind.style.opacity = '.88';
-    effects.forEach(img => { img.style.opacity = '0'; });
+    const target = hkTarget(field, enemy);
+    const s = hkClamp(target.h / HK_TARGET_H, k * .8, k * 1.6);
+    const hand = { x: base.x + direction * (HK_IMPACT[0] - HK_DATA.foot[0]) * k, y: base.y + (HK_IMPACT[1] - HK_GROUND) * k };
+    const chest = { x: target.x, y: target.ground - (HK_GROUND - HK_IMPACT[1]) * s };
+    const room_ = direction > 0 ? bounds.width - target.x : target.x;
+    const maxPush = Math.max(0, room_ - target.h * .28) / s;
+
+    effect.style.visibility = 'hidden';
     shout(a, HK_NAMES[move], 1);
     SFX.cast();
     hkPlace(actor, clip.pose[0], base.x, base.y, k, direction);
-    hkPlace(groundWind, windFrame, base.x, base.y + HK_WIND.gap * k, k, 1);
-    field.append(groundWind, actor, ...effects);
+    field.append(actor, effect);
     hid(attacker, 1);
     hidden = true;
-    let elapsed = 0, last = performance.now(), nextHit = 0;
+    enemy.style.transformOrigin = '50% 100%';
+    let elapsed = 0, last = performance.now(), nextHit = 0, whooshed = false;
 
     await new Promise((resolve, reject) => {
       const render = now => {
@@ -208,55 +224,39 @@ async function hkPlay(a, t, result, kind) {
           if (!live() || !actor.isConnected) return resolve();
           const delta = Math.min(50, Math.max(0, now - last));
           last = now;
-          if (now >= HSV.until) elapsed = Math.min(timing.duration, elapsed + delta / speed);
-          const time = elapsed;
-          const p = time / timing.duration;
-          const frame = clip.pose[Math.min(clip.pose.length - 1, Math.floor(time / timing.bodyMs))];
-          const [dx, dy] = hkPath(HK_PATHS[move], p);
-          const x = hkClamp(base.x + direction * dx * height, height * .33, stage.w - height * .33);
-          const y = base.y + (dy - .014 * Math.sin(p * Math.PI * 2)) * height;
-          hkPlace(actor, frame, x, y, k, direction);
-          hkPlace(groundWind, windFrame, x, y + HK_WIND.gap * k, k, 1);
+          elapsed = Math.min(duration * speed, elapsed + delta);
+          const time = elapsed / speed;
+          let i = schedule.findIndex(item => time < item.end);
+          if (i < 0) i = schedule.length - 1;
+          const slot = schedule[i];
+          // Within a hit frame the hold comes first, then the frame plays on.
+          const frame = i + 1 + hkClamp((time - slot.start - slot.hold) / HK_FRAME, 0, 1);
 
-          const fxTime = fin && time >= timing.fxRelease
-            ? 17 + (time - timing.fxRelease) / timing.fxMs
-            : (time - timing.fxStart) / (fin ? (timing.fxRelease - timing.fxStart) / 17 : timing.fxMs);
-          if (fxTime >= 0) {
-            const current = Math.min(clip.fx.length - 1, Math.floor(fxTime));
-            const previous = Math.max(0, current - 1);
-            const mix = current === previous ? 1 : hkEase(hkUnit((fxTime - current) / .34));
-            const opacity = hkUnit(fxTime / .48) * hkUnit((timing.duration - time) / 160);
-            const point = hkEffectPosition(move, time, timing, stage, base, target, height, direction);
-            [previous, current].forEach((index, layer) => {
-              const picture = clip.fx[index];
-              const left = direction > 0 ? picture.ax : picture.w - picture.ax;
-              const x = hkClamp(point.x, 4, stage.w - 4);
-              const y = hkClamp(point.y, 4, stage.h - 4);
-              const u = Math.min(point.width / picture.w, (x - 2) / left,
-                (stage.w - x - 2) / (picture.w - left), (y - 2) / picture.ay,
-                (stage.h - y - 2) / (picture.h - picture.ay));
-              hkPlace(effects[layer], picture, x, y, u, direction);
-              effects[layer].style.opacity = String(opacity * (layer ? mix : 1 - mix));
-            });
-          }
+          // Second half of a frame shows the 48 fps in-between when there is one.
+          const late = time - slot.start - slot.hold >= HK_FRAME / 2 && i < schedule.length - 1;
+          hkPlace(actor, (late && clip.poseMid[i]) || clip.pose[i], base.x, base.y, k, direction);
 
-          if (kind !== 'hit') {
-            const arc = Math.sin(Math.PI * p) ** 2;
-            const drift = move === 'combo' ? Math.sin(p * Math.PI * 6) * arc * height * .11
-              : (stage.w * .5 - target.x) * arc * .48;
-            ownTranslate = drift.toFixed(2) + 'px ' + (-arc * height * (fin ? .24 : .10)).toFixed(2) + 'px';
-            enemy.style.translate = ownTranslate;
-          }
+          const [from, to] = spec.travel;
+          const travel = hkEase(hkClamp((frame - from) / (to - from), 0, 1));
+          if (travel > 0 && !whooshed) { whooshed = true; SFX.whoosh?.(); }
+          const fxAt = [hkLerp(hand.x, chest.x, travel), hkLerp(hand.y, chest.y, travel), hkLerp(k, s, travel)];
+          // Effects are always drawn at full opacity, exactly as painted (no cross-fade).
+          hkPlace(effect, (late && clip.fxMid[i]) || clip.fx[i], fxAt[0], fxAt[1], fxAt[2], direction);
 
-          while (nextHit < timing.hit.length && time >= timing.hit[nextHit]) {
+          const [push, lift, tilt] = hkReaction(spec.enemy, frame);
+          enemy.style.translate = (direction * Math.min(push, maxPush) * s).toFixed(2) + 'px ' + (-lift * s).toFixed(2) + 'px';
+          enemy.style.rotate = (direction * tilt).toFixed(2) + 'deg';
+          moved = true;
+
+          while (nextHit < hitFrames.length && i + 1 >= hitFrames[nextHit]) {
+            const beats = spec.hits[hitFrames[nextHit]];
             nextHit++;
-            const finalHit = nextHit === timing.hit.length;
-            if (kind === 'hit' || !finalHit) SFX.hit();
-            else SFX.boom();
-            hitStop(finalHit && fin ? 75 : 28, enemy);
+            const finalHit = nextHit === hitFrames.length;
+            if (finalHit && kind !== 'hit') SFX.boom?.(); else SFX.hit();
+            hitStop(beats * HK_FRAME * speed, enemy);
             if (finalHit) damage();
           }
-          if (time === timing.duration) return resolve();
+          if (time >= duration) return resolve();
           requestAnimationFrame(render);
         } catch (error) {
           reject(error);
@@ -270,8 +270,16 @@ async function hkPlay(a, t, result, kind) {
     damage();
   } finally {
     if (hidden && live() && holder.firstElementChild === original) hid(attacker, 0);
-    if (ownTranslate !== null && enemy.style.translate === ownTranslate) enemy.style.translate = previousEnemyTranslate;
-    [actor, groundWind, ...effects].forEach(img => img.remove());
+    if (moved) {
+      const from = { translate: enemy.style.translate || '0px 0px', rotate: enemy.style.rotate || '0deg' };
+      Object.assign(enemy.style, { translate: before.translate, rotate: before.rotate });
+      if (live()) enemy.animate([from, { translate: before.translate || '0px 0px', rotate: before.rotate || '0deg' }],
+        { duration: 280, easing: 'ease-out' }).finished.catch(() => {}).then(() => { enemy.style.transformOrigin = before.origin; });
+      else enemy.style.transformOrigin = before.origin;
+    }
+    [actor, effect].forEach(img => img.remove());
     if (damaged && result.fatal && live()) showKO();
   }
 }
+
+const hkNormals = [false, false];
