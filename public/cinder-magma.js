@@ -106,7 +106,7 @@ function cmFrames(layer, move) {
   });
 }
 const CM_MOVES = Object.fromEntries(Object.keys(CM_NAMES).map(move => [move, {
-  pose: cmFrames('pose', move), fx: cmFrames('fx', move), mid: cmFrames('mid', move)
+  pose: cmFrames('pose', move), fx: cmFrames('fx', move), mid: MID.AFR ? cmFrames('mid', move) : []
 }]));
 
 (() => {

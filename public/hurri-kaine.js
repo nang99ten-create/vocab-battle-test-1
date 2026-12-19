@@ -74,8 +74,8 @@ const HK_FX_ANCHOR = [HK_IMPACT[0] - HK_DATA.fxCell[0], HK_IMPACT[1] - HK_DATA.f
 const HK_MOVES = Object.fromEntries(Object.keys(HK_NAMES).map(move => [move, {
   pose: hkFrames('pose', move, HK_DATA.foot),
   fx: hkFrames('fx', move, HK_FX_ANCHOR),
-  poseMid: hkFrames('pose', move, HK_DATA.foot, true),
-  fxMid: hkFrames('fx', move, HK_FX_ANCHOR, true)
+  poseMid: MID.AFR ? hkFrames('pose', move, HK_DATA.foot, true) : [],
+  fxMid: MID.AFR ? hkFrames('fx', move, HK_FX_ANCHOR, true) : []
 }]));
 
 (() => {

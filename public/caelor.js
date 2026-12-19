@@ -8,7 +8,9 @@
  * ===================================================================== */
 const CEU=(f,v)=>`/sprites/caelor/v2/${f}.webp?v=${v||CE2.v}`;
 const CE_CFG={
-  frame:1000/12,
+  frame:1000/15,             // gói vẽ cho 12 khung/giây; phát 15 khung/giây (nhanh 1.25×) cho khỏi lờ đờ
+  // hiệu ứng nổ / va chạm: phóng to so với kích thước gốc (bội số)
+  boom:{tim_no:1.6,du_am:1.5,tia_cham:1.6,bao_long_vu:1.3,tim_vo:1.4,khoi_tim:1.3,gai_den:1.2},
   freeze:150, freezeLast:240, // khựng (hit stop) khi trúng: đòn thường / đòn cuối (ms)
   vib:3,                     // biên độ rung của đối thủ trong lúc khựng (px)
   height:330,                // chiều cao người đứng (đơn vị game, như bản cũ)
@@ -74,8 +76,7 @@ async function ceRun(a,t,r,key){
   const freeze=ms=>{freezeUntil=Math.max(freezeUntil,performance.now()+ms)};
   const fr=()=>Math.min(M.n,Math.floor(et/FT)+1);                         // khung chung hiện tại (từ 1)
   const mot=(arr,f)=>{if(!arr||!arr.length)return[0,0];if(f<=arr[0][0])return[arr[0][1],arr[0][2]];
-    for(let i=1;i<arr.length;i++)if(f<=arr[i][0]){const a0=arr[i-1],a1=arr[i],q=(f-a0[0])/(a1[0]-a0[0]);return[a0[1]+(a1[1]-a0[1])*q,a0[2]+(a1[2]-a0[2])*q]}
-    const z=arr[arr.length-1];return[z[1],z[2]]};
+    const T=arr.map(m=>m[0]);return[nxtCurve(T,arr.map(m=>m[1]),f),nxtCurve(T,arr.map(m=>m[2]),f)]};   // đường cong mượt qua các mốc
   // vị trí chân theo thời gian liên tục (nội suy điểm đặt giữa các mốc)
   const fcont=()=>Math.max(1,et/FT+1);
   const caeFoot=()=>{const[dx,dy]=mot(M.actors.caelor.motion,fcont());return{x:X+d*dx*H,y:FY-dy*H}};
@@ -103,7 +104,8 @@ async function ceRun(a,t,r,key){
     const pt=n=>{if(n==='demon_chest')return demChest();if(n==='target_chest'||n==='rose')return tg.chest();
       const cp=e.caelor_points;let q=cp[0];for(const c of cp)if(f>=c[0])q=c;return caePt(q[1],q[2])};
     return[pt(st[1]),pt(st[2])]};
-  const sizeOf=(e,i,fr)=>{ // tỉ lệ ảnh (px gốc -> màn hình) theo vùng có hình
+  const sizeOf=(e,i,fr)=>(CE_CFG.boom[e.name]||1)*size0(e,i,fr);
+  const size0=(e,i,fr)=>{ // tỉ lệ ảnh (px gốc -> màn hình) theo vùng có hình
     const k=i-1;
     if(e.height_fraction_of_screen)return e.height_fraction_of_screen[k]*SH/fr.bh;
     if(e.width_in_body_heights)return e.width_in_body_heights[Math.min(k,e.width_in_body_heights.length-1)]*H/fr.bw;
