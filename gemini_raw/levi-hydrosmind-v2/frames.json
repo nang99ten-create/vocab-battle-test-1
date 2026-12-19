@@ -1,0 +1,8001 @@
+{
+  "fps": 15,
+  "stage": {
+    "width": 1600,
+    "height": 900,
+    "origin": "top-left",
+    "axisY": "down",
+    "ground": 765,
+    "actorPivot": [
+      320,
+      548
+    ],
+    "actorCanvas": [
+      640,
+      576
+    ]
+  },
+  "idle": "dung_cho.png",
+  "moves": {
+    "DT1": {
+      "name": "Thủy Tiên Trảm",
+      "idea": "Quyển trục bung thành roi nước. Cú quất ngang kết thúc bằng một lưỡi sóng hình trăng khuyết.",
+      "highlight": "Lưỡi sóng mở hết cỡ ngay lúc chạm đích rồi vỡ thành bọt.",
+      "sound": "Tiếng giấy bật ở khung 4, tiếng gió rít ngắn ở khung 8 và tiếng nước quất sắc ở khung 10.",
+      "folder": "danh_thuong_1",
+      "poseCount": 18,
+      "effectCount": 18,
+      "durationMs": 1533,
+      "hits": [
+        {
+          "pose": 10,
+          "startMs": 667
+        }
+      ],
+      "groups": [
+        {
+          "from": 1,
+          "to": 3,
+          "startMs": 0,
+          "endMs": 200,
+          "placement": "Tụ nước trên quyển trục cạnh hông.",
+          "codes": [
+            "DT1-H01"
+          ]
+        },
+        {
+          "from": 4,
+          "to": 6,
+          "startMs": 200,
+          "endMs": 467,
+          "placement": "Giấy mở ngược ra sau tay cầm trục.",
+          "codes": [
+            "DT1-H02"
+          ]
+        },
+        {
+          "from": 7,
+          "to": 12,
+          "startMs": 467,
+          "endMs": 1067,
+          "placement": "Roi bung từ tay phải, căng ngang rồi chùng xuống.",
+          "codes": [
+            "DT1-H03",
+            "DT1-H04",
+            "DT1-H05",
+            "DT1-H06",
+            "DT1-H07",
+            "DT1-H08"
+          ]
+        },
+        {
+          "from": 10,
+          "to": 12,
+          "startMs": 667,
+          "endMs": 1067,
+          "placement": "Bọt nổ tại ngực đối thủ.",
+          "codes": [
+            "DT1-H09"
+          ]
+        },
+        {
+          "from": 13,
+          "to": 17,
+          "startMs": 1067,
+          "endMs": 1400,
+          "placement": "Dải giấy ngắn dần về tay khi pháp sư thu đòn.",
+          "codes": [
+            "DT1-H10"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "beat": 1,
+          "pose": 1,
+          "hit": false,
+          "startMs": 0,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/001.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/tu_nuoc_001.png",
+              "x": 177,
+              "y": 499,
+              "w": 111,
+              "h": 98,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "pose": 2,
+          "hit": false,
+          "startMs": 67,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/002.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/tu_nuoc_002.png",
+              "x": 142,
+              "y": 482,
+              "w": 137,
+              "h": 131,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 3,
+          "pose": 3,
+          "hit": false,
+          "startMs": 133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/003.png",
+              "x": 28,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/tu_nuoc_003.png",
+              "x": 93,
+              "y": 470,
+              "w": 163,
+              "h": 155,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 4,
+          "pose": 4,
+          "hit": false,
+          "startMs": 200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/004.png",
+              "x": 18,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/mo_giay_001.png",
+              "x": 3,
+              "y": 506,
+              "w": 150,
+              "h": 79,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 5,
+          "pose": 5,
+          "hit": false,
+          "startMs": 267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/005.png",
+              "x": 13,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/mo_giay_002.png",
+              "x": 3,
+              "y": 485,
+              "w": 150,
+              "h": 120,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 5,
+          "pose": 5,
+          "hit": false,
+          "startMs": 333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/005.png",
+              "x": 13,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/mo_giay_002.png",
+              "x": 3,
+              "y": 485,
+              "w": 150,
+              "h": 120,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 6,
+          "pose": 6,
+          "hit": false,
+          "startMs": 400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/006.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/mo_giay_003.png",
+              "x": 3,
+              "y": 493,
+              "w": 150,
+              "h": 104,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 7,
+          "pose": 7,
+          "hit": false,
+          "startMs": 467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_1/hieu_ung/roi_nuoc_001.png",
+              "x": 248,
+              "y": 311,
+              "w": 350,
+              "h": 233,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/nhan_vat/007.png",
+              "x": 48,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 8,
+          "pose": 8,
+          "hit": false,
+          "startMs": 533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/008.png",
+              "x": 63,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/roi_nuoc_002.png",
+              "x": 357,
+              "y": 253,
+              "w": 530,
+              "h": 353,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 9,
+          "pose": 9,
+          "hit": false,
+          "startMs": 600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/009.png",
+              "x": 92,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/roi_nuoc_003.png",
+              "x": 503,
+              "y": 283,
+              "w": 655,
+              "h": 437,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 10,
+          "pose": 10,
+          "hit": true,
+          "startMs": 667,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/010.png",
+              "x": 106,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/roi_nuoc_004.png",
+              "x": 545,
+              "y": 252,
+              "w": 740,
+              "h": 493,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/va_cham_001.png",
+              "x": 1090,
+              "y": 417,
+              "w": 180,
+              "h": 183,
+              "z": 3,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 10,
+          "pose": 10,
+          "hit": false,
+          "startMs": 733,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/010.png",
+              "x": 106,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/roi_nuoc_004.png",
+              "x": 545,
+              "y": 252,
+              "w": 740,
+              "h": 493,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/va_cham_001.png",
+              "x": 1090,
+              "y": 417,
+              "w": 180,
+              "h": 183,
+              "z": 3,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 10,
+          "pose": 10,
+          "hit": false,
+          "startMs": 800,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/010.png",
+              "x": 106,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/roi_nuoc_004.png",
+              "x": 545,
+              "y": 252,
+              "w": 740,
+              "h": 493,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/va_cham_001.png",
+              "x": 1090,
+              "y": 417,
+              "w": 180,
+              "h": 183,
+              "z": 3,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 11,
+          "pose": 11,
+          "hit": false,
+          "startMs": 867,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/011.png",
+              "x": 110,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/roi_nuoc_005.png",
+              "x": 550,
+              "y": 259,
+              "w": 735,
+              "h": 490,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/va_cham_002.png",
+              "x": 945,
+              "y": 351,
+              "w": 470,
+              "h": 315,
+              "z": 3,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 11,
+          "pose": 11,
+          "hit": false,
+          "startMs": 933,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/011.png",
+              "x": 110,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/roi_nuoc_005.png",
+              "x": 550,
+              "y": 259,
+              "w": 735,
+              "h": 490,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/va_cham_002.png",
+              "x": 945,
+              "y": 351,
+              "w": 470,
+              "h": 315,
+              "z": 3,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 12,
+          "pose": 12,
+          "hit": false,
+          "startMs": 1000,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/012.png",
+              "x": 103,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/roi_nuoc_006.png",
+              "x": 531,
+              "y": 372,
+              "w": 580,
+              "h": 387,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/va_cham_003.png",
+              "x": 920,
+              "y": 271,
+              "w": 520,
+              "h": 475,
+              "z": 3,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 13,
+          "pose": 13,
+          "hit": false,
+          "startMs": 1067,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/013.png",
+              "x": 91,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/thu_giay_001.png",
+              "x": 523,
+              "y": 494,
+              "w": 415,
+              "h": 182,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 14,
+          "pose": 14,
+          "hit": false,
+          "startMs": 1133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/014.png",
+              "x": 75,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/thu_giay_001.png",
+              "x": 482,
+              "y": 516,
+              "w": 313,
+              "h": 138,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 15,
+          "pose": 15,
+          "hit": false,
+          "startMs": 1200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/015.png",
+              "x": 56,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/thu_giay_002.png",
+              "x": 396,
+              "y": 505,
+              "w": 250,
+              "h": 160,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 16,
+          "pose": 16,
+          "hit": false,
+          "startMs": 1267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/016.png",
+              "x": 46,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/thu_giay_002.png",
+              "x": 333,
+              "y": 534,
+              "w": 160,
+              "h": 103,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 17,
+          "pose": 17,
+          "hit": false,
+          "startMs": 1333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/017.png",
+              "x": 40,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_1/hieu_ung/thu_giay_003.png",
+              "x": 273,
+              "y": 548,
+              "w": 98,
+              "h": 74,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 18,
+          "pose": 18,
+          "hit": false,
+          "startMs": 1400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/018.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 18,
+          "pose": 18,
+          "hit": false,
+          "startMs": 1467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_1/nhan_vat/018.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "DT2": {
+      "name": "Ấn Thủy Pháo",
+      "idea": "Hai ngón tay vạch ấn lên giấy. Cú đập lòng bàn tay giải phóng cá chép nước, đuôi dài như lụa.",
+      "highlight": "Cá chép cuộn thân thành mũi khoan trước khi húc trúng. Sát thương đến sau cú đập ấn bốn khung.",
+      "sound": "Nét bút rung nhẹ ở khung 4–6, tiếng vỗ giấy gọn ở khung 10, tiếng sóng nổ trầm ở khung 14.",
+      "folder": "danh_thuong_2",
+      "poseCount": 18,
+      "effectCount": 18,
+      "durationMs": 1867,
+      "hits": [
+        {
+          "pose": 14,
+          "startMs": 1067
+        }
+      ],
+      "groups": [
+        {
+          "from": 4,
+          "to": 6,
+          "startMs": 200,
+          "endMs": 467,
+          "placement": "Ấn hiện trên đoạn giấy trước ngực.",
+          "codes": [
+            "DT2-H01"
+          ]
+        },
+        {
+          "from": 7,
+          "to": 9,
+          "startMs": 467,
+          "endMs": 733,
+          "placement": "Nước đội mặt ấn ra phía trước.",
+          "codes": [
+            "DT2-H02"
+          ]
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "startMs": 733,
+          "endMs": 1400,
+          "placement": "Cá bứt khỏi trục, bay ngang tới đối thủ và vỡ ra.",
+          "codes": [
+            "DT2-H03",
+            "DT2-H04",
+            "DT2-H05",
+            "DT2-H06",
+            "DT2-H07",
+            "DT2-H08"
+          ]
+        },
+        {
+          "from": 14,
+          "to": 16,
+          "startMs": 1067,
+          "endMs": 1467,
+          "placement": "Vòng nước nổ ở điểm cá húc trúng.",
+          "codes": [
+            "DT2-H09"
+          ]
+        },
+        {
+          "from": 19,
+          "to": 21,
+          "startMs": 1667,
+          "endMs": 1867,
+          "placement": "Vệt đuôi tan trên đường bay sau khi nhân vật về thế thủ.",
+          "codes": [
+            "DT2-H10"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "beat": 1,
+          "pose": 1,
+          "hit": false,
+          "startMs": 0,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/001.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "pose": 2,
+          "hit": false,
+          "startMs": 67,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/002.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 3,
+          "pose": 3,
+          "hit": false,
+          "startMs": 133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/003.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 4,
+          "pose": 4,
+          "hit": false,
+          "startMs": 200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/004.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ve_an_001.png",
+              "x": 386,
+              "y": 417,
+              "w": 81,
+              "h": 173,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 5,
+          "pose": 5,
+          "hit": false,
+          "startMs": 267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/005.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ve_an_002.png",
+              "x": 363,
+              "y": 438,
+              "w": 128,
+              "h": 131,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 6,
+          "pose": 6,
+          "hit": false,
+          "startMs": 333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/006.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ve_an_003.png",
+              "x": 363,
+              "y": 440,
+              "w": 128,
+              "h": 126,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 6,
+          "pose": 6,
+          "hit": false,
+          "startMs": 400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/006.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ve_an_003.png",
+              "x": 363,
+              "y": 440,
+              "w": 128,
+              "h": 126,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 7,
+          "pose": 7,
+          "hit": false,
+          "startMs": 467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/007.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/nen_nuoc_001.png",
+              "x": 391,
+              "y": 406,
+              "w": 170,
+              "h": 207,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 8,
+          "pose": 8,
+          "hit": false,
+          "startMs": 533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/008.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/nen_nuoc_002.png",
+              "x": 399,
+              "y": 415,
+              "w": 210,
+              "h": 190,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 9,
+          "pose": 9,
+          "hit": false,
+          "startMs": 600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/009.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/nen_nuoc_003.png",
+              "x": 407,
+              "y": 390,
+              "w": 247,
+              "h": 240,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 9,
+          "pose": 9,
+          "hit": false,
+          "startMs": 667,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/009.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/nen_nuoc_003.png",
+              "x": 407,
+              "y": 390,
+              "w": 247,
+              "h": 240,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 10,
+          "pose": 10,
+          "hit": false,
+          "startMs": 733,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/010.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ca_chep_001.png",
+              "x": 458,
+              "y": 382,
+              "w": 360,
+              "h": 240,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 10,
+          "pose": 10,
+          "hit": false,
+          "startMs": 800,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/010.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ca_chep_001.png",
+              "x": 458,
+              "y": 382,
+              "w": 360,
+              "h": 240,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 11,
+          "pose": 11,
+          "hit": false,
+          "startMs": 867,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/011.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ca_chep_002.png",
+              "x": 491,
+              "y": 330,
+              "w": 515,
+              "h": 343,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 12,
+          "pose": 12,
+          "hit": false,
+          "startMs": 933,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/012.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ca_chep_003.png",
+              "x": 532,
+              "y": 290,
+              "w": 636,
+              "h": 424,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 13,
+          "pose": 13,
+          "hit": false,
+          "startMs": 1000,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/013.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ca_chep_004.png",
+              "x": 579,
+              "y": 264,
+              "w": 715,
+              "h": 477,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 14,
+          "pose": 14,
+          "hit": true,
+          "startMs": 1067,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/014.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ca_chep_005.png",
+              "x": 628,
+              "y": 267,
+              "w": 705,
+              "h": 470,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/no_nuoc_001.png",
+              "x": 963,
+              "y": 340,
+              "w": 495,
+              "h": 320,
+              "z": 3,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 14,
+          "pose": 14,
+          "hit": false,
+          "startMs": 1133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/014.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ca_chep_005.png",
+              "x": 628,
+              "y": 267,
+              "w": 705,
+              "h": 470,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/no_nuoc_001.png",
+              "x": 963,
+              "y": 340,
+              "w": 495,
+              "h": 320,
+              "z": 3,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 14,
+          "pose": 14,
+          "hit": false,
+          "startMs": 1200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/014.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ca_chep_005.png",
+              "x": 628,
+              "y": 267,
+              "w": 705,
+              "h": 470,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/no_nuoc_001.png",
+              "x": 963,
+              "y": 340,
+              "w": 495,
+              "h": 320,
+              "z": 3,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 15,
+          "pose": 15,
+          "hit": false,
+          "startMs": 1267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/015.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ca_chep_006.png",
+              "x": 674,
+              "y": 278,
+              "w": 672,
+              "h": 448,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/no_nuoc_002.png",
+              "x": 963,
+              "y": 294,
+              "w": 495,
+              "h": 412,
+              "z": 3,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 15,
+          "pose": 15,
+          "hit": false,
+          "startMs": 1333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/015.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/ca_chep_006.png",
+              "x": 674,
+              "y": 278,
+              "w": 672,
+              "h": 448,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/no_nuoc_002.png",
+              "x": 963,
+              "y": 294,
+              "w": 495,
+              "h": 412,
+              "z": 3,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 16,
+          "pose": 16,
+          "hit": false,
+          "startMs": 1400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/016.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/no_nuoc_003.png",
+              "x": 963,
+              "y": 276,
+              "w": 495,
+              "h": 449,
+              "z": 3,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 17,
+          "pose": 17,
+          "hit": false,
+          "startMs": 1467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/017.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 18,
+          "pose": 18,
+          "hit": false,
+          "startMs": 1533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/018.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 18,
+          "pose": 18,
+          "hit": false,
+          "startMs": 1600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/018.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 19,
+          "pose": 18,
+          "hit": false,
+          "startMs": 1667,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/018.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/du_am_001.png",
+              "x": 755,
+              "y": 392,
+              "w": 312,
+              "h": 276,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 20,
+          "pose": 18,
+          "hit": false,
+          "startMs": 1733,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/018.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/du_am_002.png",
+              "x": 783,
+              "y": 464,
+              "w": 256,
+              "h": 276,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 21,
+          "pose": 18,
+          "hit": false,
+          "startMs": 1800,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "danh_thuong_2/nhan_vat/018.png",
+              "x": 38,
+              "y": 283,
+              "w": 563,
+              "h": 507,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "danh_thuong_2/hieu_ung/du_am_003.png",
+              "x": 833,
+              "y": 536,
+              "w": 157,
+              "h": 276,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        }
+      ]
+    },
+    "LK": {
+      "name": "Tam Quyển Triều Dâng",
+      "idea": "Hai đường roi giao nhau mở màn cho bảy lần trúng đòn. Sen nước hất mục tiêu lên, ba mũi thương giữ mục tiêu trên không, rồi một nắm đấm nước giáng xuống.",
+      "highlight": "Ba dải giấy siết quanh cổ tay khổng lồ. Cú nện tách mặt nước thành hai con sóng chạy ngược chiều.",
+      "sound": "Hai tiếng xé gió trái hướng, âm trầm lúc cắm trục, ba tiếng rít ngắn theo ba mũi thương và tiếng thác đổ ở khung 29.",
+      "folder": "lien_kich",
+      "poseCount": 36,
+      "effectCount": 33,
+      "durationMs": 3667,
+      "hits": [
+        {
+          "pose": 6,
+          "startMs": 400
+        },
+        {
+          "pose": 9,
+          "startMs": 667
+        },
+        {
+          "pose": 13,
+          "startMs": 1067
+        },
+        {
+          "pose": 20,
+          "startMs": 1800
+        },
+        {
+          "pose": 22,
+          "startMs": 2000
+        },
+        {
+          "pose": 24,
+          "startMs": 2200
+        },
+        {
+          "pose": 29,
+          "startMs": 2800
+        }
+      ],
+      "groups": [
+        {
+          "from": 2,
+          "to": 4,
+          "startMs": 67,
+          "endMs": 267,
+          "placement": "Vệt lướt sát gót chân.",
+          "codes": [
+            "LK-H01"
+          ]
+        },
+        {
+          "from": 5,
+          "to": 6,
+          "startMs": 267,
+          "endMs": 533,
+          "placement": "Roi đầu chém từ thấp lên cao trước mặt.",
+          "codes": [
+            "LK-H02",
+            "LK-H03"
+          ]
+        },
+        {
+          "from": 8,
+          "to": 9,
+          "startMs": 600,
+          "endMs": 800,
+          "placement": "Roi thứ hai bổ xuống giao thành chữ X ở mục tiêu.",
+          "codes": [
+            "LK-H04",
+            "LK-H05"
+          ]
+        },
+        {
+          "from": 11,
+          "to": 13,
+          "startMs": 867,
+          "endMs": 1267,
+          "placement": "Ấn tròn mở ngay dưới chân đối thủ.",
+          "codes": [
+            "LK-H06"
+          ]
+        },
+        {
+          "from": 13,
+          "to": 17,
+          "startMs": 1067,
+          "endMs": 1600,
+          "placement": "Cột nước nở sen từ tâm ấn, hất đối thủ lên.",
+          "codes": [
+            "LK-H07",
+            "LK-H08",
+            "LK-H09",
+            "LK-H10",
+            "LK-H11"
+          ]
+        },
+        {
+          "from": 18,
+          "to": 24,
+          "startMs": 1600,
+          "endMs": 2333,
+          "placement": "Ba quyển trục xoay lặp quanh pháp sư đang bay.",
+          "codes": [
+            "LK-H12"
+          ]
+        },
+        {
+          "from": 19,
+          "to": 24,
+          "startMs": 1733,
+          "endMs": 2333,
+          "placement": "Bắn ba loạt chéo xuống, trúng ở 20, 22, 24.",
+          "codes": [
+            "LK-H13"
+          ]
+        },
+        {
+          "from": 25,
+          "to": 30,
+          "startMs": 2333,
+          "endMs": 3133,
+          "placement": "Nước tụ trên cao thành nắm đấm rồi đập xuống mục tiêu.",
+          "codes": [
+            "LK-H14",
+            "LK-H15",
+            "LK-H16",
+            "LK-H17",
+            "LK-H18",
+            "LK-H19"
+          ]
+        },
+        {
+          "from": 30,
+          "to": 32,
+          "startMs": 3000,
+          "endMs": 3267,
+          "placement": "Sóng chấn chạy ra hai bên dưới chân đối thủ.",
+          "codes": [
+            "LK-H20",
+            "LK-H21",
+            "LK-H22"
+          ]
+        },
+        {
+          "from": 31,
+          "to": 36,
+          "startMs": 3133,
+          "endMs": 3667,
+          "placement": "Mưa thưa dần trên sàn khi pháp sư đáp xuống.",
+          "codes": [
+            "LK-H23"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "beat": 1,
+          "pose": 1,
+          "hit": false,
+          "startMs": 0,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/001.png",
+              "x": 6,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "pose": 2,
+          "hit": false,
+          "startMs": 67,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/luot_001.png",
+              "x": 10,
+              "y": 653,
+              "w": 510,
+              "h": 161,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/002.png",
+              "x": 26,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 3,
+          "pose": 3,
+          "hit": false,
+          "startMs": 133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/luot_002.png",
+              "x": 70,
+              "y": 643,
+              "w": 389,
+              "h": 180,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/003.png",
+              "x": 91,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 4,
+          "pose": 4,
+          "hit": false,
+          "startMs": 200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/luot_003.png",
+              "x": 88,
+              "y": 643,
+              "w": 355,
+              "h": 180,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/004.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 5,
+          "pose": 5,
+          "hit": false,
+          "startMs": 267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/005.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/roi_cheo_001.png",
+              "x": 464,
+              "y": 298,
+              "w": 584,
+              "h": 389,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 5,
+          "pose": 5,
+          "hit": false,
+          "startMs": 333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/005.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/roi_cheo_001.png",
+              "x": 464,
+              "y": 298,
+              "w": 584,
+              "h": 389,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 6,
+          "pose": 6,
+          "hit": true,
+          "startMs": 400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/006.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/roi_cheo_002.png",
+              "x": 487,
+              "y": 193,
+              "w": 899,
+              "h": 599,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 6,
+          "pose": 6,
+          "hit": false,
+          "startMs": 467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/006.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/roi_cheo_002.png",
+              "x": 487,
+              "y": 193,
+              "w": 899,
+              "h": 599,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 7,
+          "pose": 7,
+          "hit": false,
+          "startMs": 533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/007.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 8,
+          "pose": 8,
+          "hit": false,
+          "startMs": 600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/008.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/roi_cheo_003.png",
+              "x": 487,
+              "y": 193,
+              "w": 899,
+              "h": 599,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 9,
+          "pose": 9,
+          "hit": true,
+          "startMs": 667,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/009.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/roi_cheo_004.png",
+              "x": 487,
+              "y": 193,
+              "w": 899,
+              "h": 599,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 9,
+          "pose": 9,
+          "hit": false,
+          "startMs": 733,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/009.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/roi_cheo_004.png",
+              "x": 487,
+              "y": 193,
+              "w": 899,
+              "h": 599,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 10,
+          "pose": 10,
+          "hit": false,
+          "startMs": 800,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/010.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 11,
+          "pose": 11,
+          "hit": false,
+          "startMs": 867,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tran_an_001.png",
+              "x": 895,
+              "y": 656,
+              "w": 471,
+              "h": 160,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/011.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 11,
+          "pose": 11,
+          "hit": false,
+          "startMs": 933,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tran_an_001.png",
+              "x": 895,
+              "y": 656,
+              "w": 471,
+              "h": 160,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/011.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 12,
+          "pose": 12,
+          "hit": false,
+          "startMs": 1000,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tran_an_002.png",
+              "x": 987,
+              "y": 656,
+              "w": 287,
+              "h": 160,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/012.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 13,
+          "pose": 13,
+          "hit": true,
+          "startMs": 1067,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tran_an_003.png",
+              "x": 1009,
+              "y": 656,
+              "w": 241,
+              "h": 160,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/013.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/cot_sen_001.png",
+              "x": 1041,
+              "y": 517,
+              "w": 179,
+              "h": 268,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 13,
+          "pose": 13,
+          "hit": false,
+          "startMs": 1133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tran_an_003.png",
+              "x": 1009,
+              "y": 656,
+              "w": 241,
+              "h": 160,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/013.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/cot_sen_001.png",
+              "x": 1041,
+              "y": 517,
+              "w": 179,
+              "h": 268,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 13,
+          "pose": 13,
+          "hit": false,
+          "startMs": 1200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tran_an_003.png",
+              "x": 1009,
+              "y": 656,
+              "w": 241,
+              "h": 160,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/013.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/cot_sen_001.png",
+              "x": 1041,
+              "y": 517,
+              "w": 179,
+              "h": 268,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 14,
+          "pose": 14,
+          "hit": false,
+          "startMs": 1267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/014.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/cot_sen_002.png",
+              "x": 967,
+              "y": 296,
+              "w": 326,
+              "h": 489,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 15,
+          "pose": 15,
+          "hit": false,
+          "startMs": 1333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/015.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/cot_sen_003.png",
+              "x": 896,
+              "y": 83,
+              "w": 468,
+              "h": 702,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 15,
+          "pose": 15,
+          "hit": false,
+          "startMs": 1400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/015.png",
+              "x": 176,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/cot_sen_003.png",
+              "x": 896,
+              "y": 83,
+              "w": 468,
+              "h": 702,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 16,
+          "pose": 16,
+          "hit": false,
+          "startMs": 1467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/016.png",
+              "x": 126,
+              "y": 285,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/cot_sen_004.png",
+              "x": 900,
+              "y": 94,
+              "w": 461,
+              "h": 691,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 17,
+          "pose": 17,
+          "hit": false,
+          "startMs": 1533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/017.png",
+              "x": 126,
+              "y": 177,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/cot_sen_005.png",
+              "x": 945,
+              "y": 229,
+              "w": 371,
+              "h": 556,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 18,
+          "pose": 18,
+          "hit": false,
+          "startMs": 1600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tam_quyen_001.png",
+              "x": 131,
+              "y": 84,
+              "w": 498,
+              "h": 491,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/018.png",
+              "x": 126,
+              "y": 89,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 18,
+          "pose": 18,
+          "hit": false,
+          "startMs": 1667,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tam_quyen_001.png",
+              "x": 131,
+              "y": 84,
+              "w": 498,
+              "h": 491,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/018.png",
+              "x": 126,
+              "y": 89,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 19,
+          "pose": 19,
+          "hit": false,
+          "startMs": 1733,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tam_quyen_002.png",
+              "x": 131,
+              "y": 76,
+              "w": 498,
+              "h": 464,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/019.png",
+              "x": 126,
+              "y": 67,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuong_nuoc_001.png",
+              "x": 499,
+              "y": 178,
+              "w": 325,
+              "h": 255,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 20,
+          "pose": 20,
+          "hit": true,
+          "startMs": 1800,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tam_quyen_003.png",
+              "x": 131,
+              "y": 54,
+              "w": 498,
+              "h": 484,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/020.png",
+              "x": 126,
+              "y": 55,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuong_nuoc_002.png",
+              "x": 552,
+              "y": 163,
+              "w": 576,
+              "h": 429,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 20,
+          "pose": 20,
+          "hit": false,
+          "startMs": 1867,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tam_quyen_003.png",
+              "x": 131,
+              "y": 54,
+              "w": 498,
+              "h": 484,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/020.png",
+              "x": 126,
+              "y": 55,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuong_nuoc_003.png",
+              "x": 934,
+              "y": 353,
+              "w": 342,
+              "h": 237,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 21,
+          "pose": 21,
+          "hit": false,
+          "startMs": 1933,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tam_quyen_001.png",
+              "x": 131,
+              "y": 39,
+              "w": 498,
+              "h": 491,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/021.png",
+              "x": 126,
+              "y": 44,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuong_nuoc_001.png",
+              "x": 499,
+              "y": 178,
+              "w": 325,
+              "h": 255,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 22,
+          "pose": 22,
+          "hit": true,
+          "startMs": 2000,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tam_quyen_002.png",
+              "x": 131,
+              "y": 53,
+              "w": 498,
+              "h": 464,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/022.png",
+              "x": 126,
+              "y": 44,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuong_nuoc_002.png",
+              "x": 552,
+              "y": 163,
+              "w": 576,
+              "h": 429,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 22,
+          "pose": 22,
+          "hit": false,
+          "startMs": 2067,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tam_quyen_002.png",
+              "x": 131,
+              "y": 53,
+              "w": 498,
+              "h": 464,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/022.png",
+              "x": 126,
+              "y": 44,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuong_nuoc_003.png",
+              "x": 934,
+              "y": 353,
+              "w": 342,
+              "h": 237,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 23,
+          "pose": 23,
+          "hit": false,
+          "startMs": 2133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tam_quyen_003.png",
+              "x": 131,
+              "y": 45,
+              "w": 498,
+              "h": 484,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/023.png",
+              "x": 126,
+              "y": 46,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuong_nuoc_001.png",
+              "x": 499,
+              "y": 178,
+              "w": 325,
+              "h": 255,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 24,
+          "pose": 24,
+          "hit": true,
+          "startMs": 2200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tam_quyen_001.png",
+              "x": 131,
+              "y": 46,
+              "w": 498,
+              "h": 491,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/024.png",
+              "x": 126,
+              "y": 51,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuong_nuoc_002.png",
+              "x": 552,
+              "y": 163,
+              "w": 576,
+              "h": 429,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 24,
+          "pose": 24,
+          "hit": false,
+          "startMs": 2267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/tam_quyen_001.png",
+              "x": 131,
+              "y": 46,
+              "w": 498,
+              "h": 491,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/024.png",
+              "x": 126,
+              "y": 51,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuong_nuoc_003.png",
+              "x": 934,
+              "y": 353,
+              "w": 342,
+              "h": 237,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 25,
+          "pose": 25,
+          "hit": false,
+          "startMs": 2333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/025.png",
+              "x": 126,
+              "y": 57,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuy_quyen_001.png",
+              "x": 558,
+              "y": 38,
+              "w": 626,
+              "h": 417,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 26,
+          "pose": 26,
+          "hit": false,
+          "startMs": 2400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/026.png",
+              "x": 126,
+              "y": 63,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuy_quyen_002.png",
+              "x": 564,
+              "y": 31,
+              "w": 736,
+              "h": 491,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 26,
+          "pose": 26,
+          "hit": false,
+          "startMs": 2467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/026.png",
+              "x": 126,
+              "y": 63,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuy_quyen_002.png",
+              "x": 564,
+              "y": 31,
+              "w": 736,
+              "h": 491,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 27,
+          "pose": 27,
+          "hit": false,
+          "startMs": 2533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/027.png",
+              "x": 126,
+              "y": 77,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuy_quyen_003.png",
+              "x": 590,
+              "y": 53,
+              "w": 805,
+              "h": 537,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 27,
+          "pose": 27,
+          "hit": false,
+          "startMs": 2600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/027.png",
+              "x": 126,
+              "y": 77,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuy_quyen_003.png",
+              "x": 590,
+              "y": 53,
+              "w": 805,
+              "h": 537,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 27,
+          "pose": 27,
+          "hit": false,
+          "startMs": 2667,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/027.png",
+              "x": 126,
+              "y": 77,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuy_quyen_003.png",
+              "x": 590,
+              "y": 53,
+              "w": 805,
+              "h": 537,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 28,
+          "pose": 28,
+          "hit": false,
+          "startMs": 2733,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/028.png",
+              "x": 126,
+              "y": 88,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuy_quyen_004.png",
+              "x": 580,
+              "y": 95,
+              "w": 900,
+              "h": 600,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 29,
+          "pose": 29,
+          "hit": true,
+          "startMs": 2800,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/029.png",
+              "x": 126,
+              "y": 98,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuy_quyen_005.png",
+              "x": 653,
+              "y": 226,
+              "w": 875,
+              "h": 583,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 29,
+          "pose": 29,
+          "hit": false,
+          "startMs": 2867,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/029.png",
+              "x": 126,
+              "y": 98,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuy_quyen_005.png",
+              "x": 653,
+              "y": 226,
+              "w": 875,
+              "h": 583,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 29,
+          "pose": 29,
+          "hit": false,
+          "startMs": 2933,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/029.png",
+              "x": 126,
+              "y": 98,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuy_quyen_005.png",
+              "x": 653,
+              "y": 226,
+              "w": 875,
+              "h": 583,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 30,
+          "pose": 30,
+          "hit": false,
+          "startMs": 3000,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/song_chan_001.png",
+              "x": 700,
+              "y": 454,
+              "w": 548,
+              "h": 365,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/030.png",
+              "x": 126,
+              "y": 128,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuy_quyen_006.png",
+              "x": 665,
+              "y": 228,
+              "w": 870,
+              "h": 580,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 30,
+          "pose": 30,
+          "hit": false,
+          "startMs": 3067,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/song_chan_001.png",
+              "x": 700,
+              "y": 454,
+              "w": 548,
+              "h": 365,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/030.png",
+              "x": 126,
+              "y": 128,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/thuy_quyen_006.png",
+              "x": 665,
+              "y": 228,
+              "w": 870,
+              "h": 580,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 31,
+          "pose": 31,
+          "hit": false,
+          "startMs": 3133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/song_chan_002.png",
+              "x": 700,
+              "y": 454,
+              "w": 548,
+              "h": 365,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/031.png",
+              "x": 126,
+              "y": 211,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/mua_001.png",
+              "x": 530,
+              "y": 99,
+              "w": 634,
+              "h": 724,
+              "z": 3,
+              "opacity": 0.87
+            }
+          ]
+        },
+        {
+          "beat": 32,
+          "pose": 32,
+          "hit": false,
+          "startMs": 3200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/hieu_ung/song_chan_003.png",
+              "x": 700,
+              "y": 454,
+              "w": 548,
+              "h": 365,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/nhan_vat/032.png",
+              "x": 106,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/mua_001.png",
+              "x": 530,
+              "y": 99,
+              "w": 634,
+              "h": 724,
+              "z": 3,
+              "opacity": 0.87
+            }
+          ]
+        },
+        {
+          "beat": 33,
+          "pose": 33,
+          "hit": false,
+          "startMs": 3267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/033.png",
+              "x": 106,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/mua_002.png",
+              "x": 501,
+              "y": 99,
+              "w": 692,
+              "h": 724,
+              "z": 3,
+              "opacity": 0.87
+            }
+          ]
+        },
+        {
+          "beat": 33,
+          "pose": 33,
+          "hit": false,
+          "startMs": 3333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/033.png",
+              "x": 106,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/mua_002.png",
+              "x": 501,
+              "y": 99,
+              "w": 692,
+              "h": 724,
+              "z": 3,
+              "opacity": 0.87
+            }
+          ]
+        },
+        {
+          "beat": 34,
+          "pose": 34,
+          "hit": false,
+          "startMs": 3400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/034.png",
+              "x": 106,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/mua_002.png",
+              "x": 501,
+              "y": 99,
+              "w": 692,
+              "h": 724,
+              "z": 3,
+              "opacity": 0.87
+            }
+          ]
+        },
+        {
+          "beat": 35,
+          "pose": 35,
+          "hit": false,
+          "startMs": 3467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/035.png",
+              "x": 106,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/mua_003.png",
+              "x": 451,
+              "y": 99,
+              "w": 792,
+              "h": 724,
+              "z": 3,
+              "opacity": 0.87
+            }
+          ]
+        },
+        {
+          "beat": 36,
+          "pose": 36,
+          "hit": false,
+          "startMs": 3533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/036.png",
+              "x": 106,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/mua_003.png",
+              "x": 451,
+              "y": 99,
+              "w": 792,
+              "h": 724,
+              "z": 3,
+              "opacity": 0.87
+            }
+          ]
+        },
+        {
+          "beat": 36,
+          "pose": 36,
+          "hit": false,
+          "startMs": 3600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "lien_kich/nhan_vat/036.png",
+              "x": 106,
+              "y": 329,
+              "w": 509,
+              "h": 458,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "lien_kich/hieu_ung/mua_003.png",
+              "x": 451,
+              "y": 99,
+              "w": 792,
+              "h": 724,
+              "z": 3,
+              "opacity": 0.87
+            }
+          ]
+        }
+      ]
+    },
+    "KL": {
+      "name": "Vạn Hải Quy Quyển",
+      "idea": "Pháp sư tung quyển trục, mở cổng giữa triều dâng rồi gọi Hải Long. Sau ba lần trúng đòn, anh quay lưng, hút cả biển vào giấy và khép ấn.",
+      "highlight": "Khi quả cầu vỡ, những giọt nước dừng lại rồi đồng loạt đổi hướng. Đối thủ đứng sững, khuỵu xuống và hiện K.O. sau vệt nước cuối.",
+      "sound": "Trống trầm từ khi cổng mở, tiếng gầm ở khung 20, tiếng thác đổ ở khung 33. Ngắt âm 300 ms trước khung 46 rồi bật tiếng khép trục và lời hô “Phong!”.",
+      "folder": "ket_lieu",
+      "poseCount": 48,
+      "effectCount": 45,
+      "durationMs": 6800,
+      "hits": [
+        {
+          "pose": 28,
+          "startMs": 3333
+        },
+        {
+          "pose": 33,
+          "startMs": 4067
+        },
+        {
+          "pose": 38,
+          "startMs": 4800
+        }
+      ],
+      "groups": [
+        {
+          "from": 4,
+          "to": 6,
+          "startMs": 267,
+          "endMs": 533,
+          "placement": "Quyển trục rời tay, bay lên trên đầu.",
+          "codes": [
+            "KL-H01"
+          ]
+        },
+        {
+          "from": 7,
+          "to": 9,
+          "startMs": 533,
+          "endMs": 800,
+          "placement": "Giấy mở rộng sau lưng, bao phủ khoảng trời.",
+          "codes": [
+            "KL-H02",
+            "KL-H03",
+            "KL-H04"
+          ]
+        },
+        {
+          "from": 8,
+          "to": 10,
+          "startMs": 600,
+          "endMs": 933,
+          "placement": "Nét bút vàng vạch ngang trước mặt.",
+          "codes": [
+            "KL-H05"
+          ]
+        },
+        {
+          "from": 12,
+          "to": 12,
+          "startMs": 1000,
+          "endMs": 1467,
+          "placement": "Cận mắt ở cạnh trái màn hình.",
+          "codes": [
+            "KL-N9"
+          ]
+        },
+        {
+          "from": 13,
+          "to": 41,
+          "startMs": 1467,
+          "endMs": 5467,
+          "placement": "Triều dâng từ dưới chân, giữ lớp nước cuối sau khung 15.",
+          "codes": [
+            "KL-H06",
+            "KL-H07",
+            "KL-H08"
+          ]
+        },
+        {
+          "from": 16,
+          "to": 18,
+          "startMs": 1733,
+          "endMs": 2133,
+          "placement": "Cổng xoáy mở trên cao.",
+          "codes": [
+            "KL-H09",
+            "KL-H10",
+            "KL-H11"
+          ]
+        },
+        {
+          "from": 19,
+          "to": 26,
+          "startMs": 2133,
+          "endMs": 3267,
+          "placement": "Hải Long trườn khỏi cổng rồi lượn vòng trên sân.",
+          "codes": [
+            "KL-H12",
+            "KL-H13",
+            "KL-H14",
+            "KL-H15",
+            "KL-H16",
+            "KL-H17",
+            "KL-H18",
+            "KL-H19"
+          ]
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "startMs": 3267,
+          "endMs": 3867,
+          "placement": "Hàm rồng ngoạm mục tiêu bên phải rồi kéo vút lên. Giữ đỉnh ở khung 30.",
+          "codes": [
+            "KL-H20",
+            "KL-H21",
+            "KL-H22"
+          ]
+        },
+        {
+          "from": 31,
+          "to": 33,
+          "startMs": 3867,
+          "endMs": 4267,
+          "placement": "Rồng đảo đầu, bổ thẳng xuống chỗ đối thủ.",
+          "codes": [
+            "KL-H23",
+            "KL-H24",
+            "KL-H25"
+          ]
+        },
+        {
+          "from": 34,
+          "to": 38,
+          "startMs": 4267,
+          "endMs": 5067,
+          "placement": "Cầu nước khép quanh đối thủ, siết và nổ ở nửa tốc độ.",
+          "codes": [
+            "KL-H26",
+            "KL-H27",
+            "KL-H28",
+            "KL-H29",
+            "KL-H30"
+          ]
+        },
+        {
+          "from": 42,
+          "to": 46,
+          "startMs": 5467,
+          "endMs": 6267,
+          "placement": "Nước và giấy bên phải cuốn ngược về trục.",
+          "codes": [
+            "KL-H31",
+            "KL-H32",
+            "KL-H33",
+            "KL-H34",
+            "KL-H35"
+          ]
+        },
+        {
+          "from": 46,
+          "to": 48,
+          "startMs": 6067,
+          "endMs": 6600,
+          "placement": "Dấu rồng hiện trên quyển trục vừa khép.",
+          "codes": [
+            "KL-H36"
+          ]
+        },
+        {
+          "from": 49,
+          "to": 51,
+          "startMs": 6600,
+          "endMs": 6800,
+          "placement": "Giọt cuối rơi xuống chân đối thủ trước K.O.",
+          "codes": [
+            "KL-H37"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "beat": 1,
+          "pose": 1,
+          "hit": false,
+          "startMs": 0,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/001.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "pose": 2,
+          "hit": false,
+          "startMs": 67,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/002.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 3,
+          "pose": 3,
+          "hit": false,
+          "startMs": 133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/003.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 3,
+          "pose": 3,
+          "hit": false,
+          "startMs": 200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/003.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 4,
+          "pose": 4,
+          "hit": false,
+          "startMs": 267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/004.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/tung_truc_001.png",
+              "x": 333,
+              "y": 270,
+              "w": 126,
+              "h": 70,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 5,
+          "pose": 5,
+          "hit": false,
+          "startMs": 333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/005.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/tung_truc_002.png",
+              "x": 360,
+              "y": 176,
+              "w": 269,
+              "h": 128,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 6,
+          "pose": 6,
+          "hit": false,
+          "startMs": 400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/006.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/tung_truc_003.png",
+              "x": 386,
+              "y": 68,
+              "w": 412,
+              "h": 214,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 6,
+          "pose": 6,
+          "hit": false,
+          "startMs": 467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/006.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/tung_truc_003.png",
+              "x": 386,
+              "y": 68,
+              "w": 412,
+              "h": 214,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 7,
+          "pose": 7,
+          "hit": false,
+          "startMs": 533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_001.png",
+              "x": 379,
+              "y": 58,
+              "w": 855,
+              "h": 570,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/007.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 8,
+          "pose": 8,
+          "hit": false,
+          "startMs": 600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_002.png",
+              "x": 308,
+              "y": 11,
+              "w": 996,
+              "h": 664,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/008.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/net_but_001.png",
+              "x": 378,
+              "y": 424,
+              "w": 206,
+              "h": 119,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 9,
+          "pose": 9,
+          "hit": false,
+          "startMs": 667,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_003.png",
+              "x": 308,
+              "y": 11,
+              "w": 996,
+              "h": 664,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/009.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/net_but_002.png",
+              "x": 469,
+              "y": 394,
+              "w": 250,
+              "h": 180,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 9,
+          "pose": 9,
+          "hit": false,
+          "startMs": 733,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_003.png",
+              "x": 308,
+              "y": 11,
+              "w": 996,
+              "h": 664,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/009.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/net_but_002.png",
+              "x": 469,
+              "y": 394,
+              "w": 250,
+              "h": 180,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 10,
+          "pose": 10,
+          "hit": false,
+          "startMs": 800,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_003.png",
+              "x": 308,
+              "y": 11,
+              "w": 996,
+              "h": 664,
+              "z": 0,
+              "opacity": 0.57
+            },
+            {
+              "file": "ket_lieu/nhan_vat/010.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/net_but_003.png",
+              "x": 424,
+              "y": 394,
+              "w": 566,
+              "h": 180,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 10,
+          "pose": 10,
+          "hit": false,
+          "startMs": 867,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_003.png",
+              "x": 308,
+              "y": 11,
+              "w": 996,
+              "h": 664,
+              "z": 0,
+              "opacity": 0.57
+            },
+            {
+              "file": "ket_lieu/nhan_vat/010.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/net_but_003.png",
+              "x": 424,
+              "y": 394,
+              "w": 566,
+              "h": 180,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 11,
+          "pose": 11,
+          "hit": false,
+          "startMs": 933,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_003.png",
+              "x": 308,
+              "y": 11,
+              "w": 996,
+              "h": 664,
+              "z": 0,
+              "opacity": 0.57
+            },
+            {
+              "file": "ket_lieu/nhan_vat/011.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 12,
+          "pose": 12,
+          "hit": false,
+          "startMs": 1000,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_003.png",
+              "x": 308,
+              "y": 11,
+              "w": 996,
+              "h": 664,
+              "z": 0,
+              "opacity": 0.57
+            },
+            {
+              "file": "ket_lieu/nhan_vat/012.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/can_mat.png",
+              "x": 1263,
+              "y": 8,
+              "w": 295,
+              "h": 885,
+              "z": 5,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 12,
+          "pose": 12,
+          "hit": false,
+          "startMs": 1067,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_003.png",
+              "x": 308,
+              "y": 11,
+              "w": 996,
+              "h": 664,
+              "z": 0,
+              "opacity": 0.57
+            },
+            {
+              "file": "ket_lieu/nhan_vat/012.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/can_mat.png",
+              "x": 1263,
+              "y": 8,
+              "w": 295,
+              "h": 885,
+              "z": 5,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 12,
+          "pose": 12,
+          "hit": false,
+          "startMs": 1133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_003.png",
+              "x": 308,
+              "y": 11,
+              "w": 996,
+              "h": 664,
+              "z": 0,
+              "opacity": 0.57
+            },
+            {
+              "file": "ket_lieu/nhan_vat/012.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/can_mat.png",
+              "x": 1263,
+              "y": 8,
+              "w": 295,
+              "h": 885,
+              "z": 5,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 12,
+          "pose": 12,
+          "hit": false,
+          "startMs": 1200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_003.png",
+              "x": 308,
+              "y": 11,
+              "w": 996,
+              "h": 664,
+              "z": 0,
+              "opacity": 0.57
+            },
+            {
+              "file": "ket_lieu/nhan_vat/012.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/can_mat.png",
+              "x": 1263,
+              "y": 8,
+              "w": 295,
+              "h": 885,
+              "z": 5,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 12,
+          "pose": 12,
+          "hit": false,
+          "startMs": 1267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_003.png",
+              "x": 308,
+              "y": 11,
+              "w": 996,
+              "h": 664,
+              "z": 0,
+              "opacity": 0.57
+            },
+            {
+              "file": "ket_lieu/nhan_vat/012.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/can_mat.png",
+              "x": 1263,
+              "y": 8,
+              "w": 295,
+              "h": 885,
+              "z": 5,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 12,
+          "pose": 12,
+          "hit": false,
+          "startMs": 1333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_003.png",
+              "x": 308,
+              "y": 11,
+              "w": 996,
+              "h": 664,
+              "z": 0,
+              "opacity": 0.57
+            },
+            {
+              "file": "ket_lieu/nhan_vat/012.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/can_mat.png",
+              "x": 1263,
+              "y": 8,
+              "w": 295,
+              "h": 885,
+              "z": 5,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 12,
+          "pose": 12,
+          "hit": false,
+          "startMs": 1400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/phu_troi_003.png",
+              "x": 308,
+              "y": 11,
+              "w": 996,
+              "h": 664,
+              "z": 0,
+              "opacity": 0.57
+            },
+            {
+              "file": "ket_lieu/nhan_vat/012.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/can_mat.png",
+              "x": 1263,
+              "y": 8,
+              "w": 295,
+              "h": 885,
+              "z": 5,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 13,
+          "pose": 13,
+          "hit": false,
+          "startMs": 1467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_001.png",
+              "x": 735,
+              "y": 660,
+              "w": 236,
+              "h": 157,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/013.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 14,
+          "pose": 14,
+          "hit": false,
+          "startMs": 1533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_002.png",
+              "x": 661,
+              "y": 561,
+              "w": 384,
+              "h": 256,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/014.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 15,
+          "pose": 15,
+          "hit": false,
+          "startMs": 1600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/015.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 15,
+          "pose": 15,
+          "hit": false,
+          "startMs": 1667,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/015.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 16,
+          "pose": 16,
+          "hit": false,
+          "startMs": 1733,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cong_001.png",
+              "x": 434,
+              "y": 25,
+              "w": 922,
+              "h": 615,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/016.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 17,
+          "pose": 17,
+          "hit": false,
+          "startMs": 1800,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cong_002.png",
+              "x": 434,
+              "y": 25,
+              "w": 922,
+              "h": 615,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/017.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 17,
+          "pose": 17,
+          "hit": false,
+          "startMs": 1867,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cong_002.png",
+              "x": 434,
+              "y": 25,
+              "w": 922,
+              "h": 615,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/017.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 18,
+          "pose": 18,
+          "hit": false,
+          "startMs": 1933,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cong_003.png",
+              "x": 434,
+              "y": 25,
+              "w": 922,
+              "h": 615,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/018.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 18,
+          "pose": 18,
+          "hit": false,
+          "startMs": 2000,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cong_003.png",
+              "x": 434,
+              "y": 25,
+              "w": 922,
+              "h": 615,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/018.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 18,
+          "pose": 18,
+          "hit": false,
+          "startMs": 2067,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cong_003.png",
+              "x": 434,
+              "y": 25,
+              "w": 922,
+              "h": 615,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/nhan_vat/018.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 19,
+          "pose": 19,
+          "hit": false,
+          "startMs": 2133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/019.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_001.png",
+              "x": 316,
+              "y": 83,
+              "w": 750,
+              "h": 500,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 19,
+          "pose": 19,
+          "hit": false,
+          "startMs": 2200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/019.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_001.png",
+              "x": 316,
+              "y": 83,
+              "w": 750,
+              "h": 500,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 20,
+          "pose": 20,
+          "hit": false,
+          "startMs": 2267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/020.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_002.png",
+              "x": 306,
+              "y": 56,
+              "w": 899,
+              "h": 599,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 20,
+          "pose": 20,
+          "hit": false,
+          "startMs": 2333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/020.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_002.png",
+              "x": 306,
+              "y": 56,
+              "w": 899,
+              "h": 599,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 21,
+          "pose": 21,
+          "hit": false,
+          "startMs": 2400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/021.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_003.png",
+              "x": 310,
+              "y": 42,
+              "w": 1040,
+              "h": 693,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 21,
+          "pose": 21,
+          "hit": false,
+          "startMs": 2467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/021.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_003.png",
+              "x": 310,
+              "y": 42,
+              "w": 1040,
+              "h": 693,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 22,
+          "pose": 22,
+          "hit": false,
+          "startMs": 2533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/022.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_004.png",
+              "x": 367,
+              "y": 49,
+              "w": 1050,
+              "h": 700,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 22,
+          "pose": 22,
+          "hit": false,
+          "startMs": 2600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/022.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_004.png",
+              "x": 367,
+              "y": 49,
+              "w": 1050,
+              "h": 700,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 22,
+          "pose": 22,
+          "hit": false,
+          "startMs": 2667,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/022.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_004.png",
+              "x": 367,
+              "y": 49,
+              "w": 1050,
+              "h": 700,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 23,
+          "pose": 23,
+          "hit": false,
+          "startMs": 2733,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/023.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_005.png",
+              "x": 410,
+              "y": 12,
+              "w": 1050,
+              "h": 700,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 23,
+          "pose": 23,
+          "hit": false,
+          "startMs": 2800,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/023.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_005.png",
+              "x": 410,
+              "y": 12,
+              "w": 1050,
+              "h": 700,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 24,
+          "pose": 24,
+          "hit": false,
+          "startMs": 2867,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/024.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_006.png",
+              "x": 350,
+              "y": 17,
+              "w": 1160,
+              "h": 773,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 24,
+          "pose": 24,
+          "hit": false,
+          "startMs": 2933,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/024.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_006.png",
+              "x": 350,
+              "y": 17,
+              "w": 1160,
+              "h": 773,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 25,
+          "pose": 25,
+          "hit": false,
+          "startMs": 3000,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/025.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_007.png",
+              "x": 359,
+              "y": 24,
+              "w": 1150,
+              "h": 767,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 25,
+          "pose": 25,
+          "hit": false,
+          "startMs": 3067,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/025.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_007.png",
+              "x": 359,
+              "y": 24,
+              "w": 1150,
+              "h": 767,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 26,
+          "pose": 26,
+          "hit": false,
+          "startMs": 3133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/026.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_008.png",
+              "x": 357,
+              "y": 39,
+              "w": 1125,
+              "h": 750,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 26,
+          "pose": 26,
+          "hit": false,
+          "startMs": 3200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/026.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_008.png",
+              "x": 357,
+              "y": 39,
+              "w": 1125,
+              "h": 750,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 27,
+          "pose": 27,
+          "hit": false,
+          "startMs": 3267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/027.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_009.png",
+              "x": 299,
+              "y": 61,
+              "w": 1187,
+              "h": 791,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 28,
+          "pose": 28,
+          "hit": true,
+          "startMs": 3333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/028.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_010.png",
+              "x": 390,
+              "y": 83,
+              "w": 1110,
+              "h": 740,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 28,
+          "pose": 28,
+          "hit": false,
+          "startMs": 3400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/028.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_010.png",
+              "x": 390,
+              "y": 83,
+              "w": 1110,
+              "h": 740,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 28,
+          "pose": 28,
+          "hit": false,
+          "startMs": 3467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/028.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_010.png",
+              "x": 390,
+              "y": 83,
+              "w": 1110,
+              "h": 740,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 29,
+          "pose": 29,
+          "hit": false,
+          "startMs": 3533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/029.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_011.png",
+              "x": 861,
+              "y": 15,
+              "w": 517,
+              "h": 776,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 29,
+          "pose": 29,
+          "hit": false,
+          "startMs": 3600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/029.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_011.png",
+              "x": 861,
+              "y": 15,
+              "w": 517,
+              "h": 776,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 30,
+          "pose": 30,
+          "hit": false,
+          "startMs": 3667,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/030.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_011.png",
+              "x": 875,
+              "y": 15,
+              "w": 490,
+              "h": 735,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 30,
+          "pose": 30,
+          "hit": false,
+          "startMs": 3733,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/030.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_011.png",
+              "x": 875,
+              "y": 15,
+              "w": 490,
+              "h": 735,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 30,
+          "pose": 30,
+          "hit": false,
+          "startMs": 3800,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/030.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_011.png",
+              "x": 875,
+              "y": 15,
+              "w": 490,
+              "h": 735,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 31,
+          "pose": 31,
+          "hit": false,
+          "startMs": 3867,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/031.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_012.png",
+              "x": 885,
+              "y": 12,
+              "w": 469,
+              "h": 704,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 31,
+          "pose": 31,
+          "hit": false,
+          "startMs": 3933,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/031.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_012.png",
+              "x": 885,
+              "y": 12,
+              "w": 469,
+              "h": 704,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 32,
+          "pose": 32,
+          "hit": false,
+          "startMs": 4000,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/032.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_013.png",
+              "x": 859,
+              "y": 33,
+              "w": 523,
+              "h": 784,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 33,
+          "pose": 33,
+          "hit": true,
+          "startMs": 4067,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/033.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_014.png",
+              "x": 864,
+              "y": 89,
+              "w": 511,
+              "h": 767,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 33,
+          "pose": 33,
+          "hit": false,
+          "startMs": 4133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/033.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_014.png",
+              "x": 864,
+              "y": 89,
+              "w": 511,
+              "h": 767,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 33,
+          "pose": 33,
+          "hit": false,
+          "startMs": 4200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/033.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hai_long_014.png",
+              "x": 864,
+              "y": 89,
+              "w": 511,
+              "h": 767,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 34,
+          "pose": 34,
+          "hit": false,
+          "startMs": 4267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/034.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cau_nuoc_001.png",
+              "x": 657,
+              "y": 150,
+              "w": 914,
+              "h": 609,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 34,
+          "pose": 34,
+          "hit": false,
+          "startMs": 4333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/034.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cau_nuoc_001.png",
+              "x": 657,
+              "y": 150,
+              "w": 914,
+              "h": 609,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 35,
+          "pose": 35,
+          "hit": false,
+          "startMs": 4400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/035.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cau_nuoc_002.png",
+              "x": 713,
+              "y": 188,
+              "w": 802,
+              "h": 535,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 35,
+          "pose": 35,
+          "hit": false,
+          "startMs": 4467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/035.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cau_nuoc_002.png",
+              "x": 713,
+              "y": 188,
+              "w": 802,
+              "h": 535,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 36,
+          "pose": 36,
+          "hit": false,
+          "startMs": 4533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/036.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cau_nuoc_003.png",
+              "x": 661,
+              "y": 153,
+              "w": 907,
+              "h": 605,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 36,
+          "pose": 36,
+          "hit": false,
+          "startMs": 4600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/036.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cau_nuoc_003.png",
+              "x": 661,
+              "y": 153,
+              "w": 907,
+              "h": 605,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 37,
+          "pose": 37,
+          "hit": false,
+          "startMs": 4667,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/037.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cau_nuoc_004.png",
+              "x": 778,
+              "y": 231,
+              "w": 672,
+              "h": 448,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 37,
+          "pose": 37,
+          "hit": false,
+          "startMs": 4733,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/037.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cau_nuoc_004.png",
+              "x": 778,
+              "y": 231,
+              "w": 672,
+              "h": 448,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 38,
+          "pose": 38,
+          "hit": true,
+          "startMs": 4800,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/038.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cau_nuoc_005.png",
+              "x": 435,
+              "y": 68,
+              "w": 1160,
+              "h": 773,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 38,
+          "pose": 38,
+          "hit": false,
+          "startMs": 4867,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/038.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cau_nuoc_005.png",
+              "x": 435,
+              "y": 68,
+              "w": 1160,
+              "h": 773,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 38,
+          "pose": 38,
+          "hit": false,
+          "startMs": 4933,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/038.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cau_nuoc_005.png",
+              "x": 435,
+              "y": 68,
+              "w": 1160,
+              "h": 773,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 38,
+          "pose": 38,
+          "hit": false,
+          "startMs": 5000,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/038.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/cau_nuoc_005.png",
+              "x": 435,
+              "y": 68,
+              "w": 1160,
+              "h": 773,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 39,
+          "pose": 39,
+          "hit": false,
+          "startMs": 5067,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/039.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 39,
+          "pose": 39,
+          "hit": false,
+          "startMs": 5133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/039.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 40,
+          "pose": 40,
+          "hit": false,
+          "startMs": 5200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/040.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 40,
+          "pose": 40,
+          "hit": false,
+          "startMs": 5267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/040.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 41,
+          "pose": 41,
+          "hit": false,
+          "startMs": 5333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/041.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 41,
+          "pose": 41,
+          "hit": false,
+          "startMs": 5400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/hieu_ung/trieu_dang_003.png",
+              "x": 550,
+              "y": 413,
+              "w": 606,
+              "h": 404,
+              "z": 0,
+              "opacity": 0.65
+            },
+            {
+              "file": "ket_lieu/nhan_vat/041.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 42,
+          "pose": 42,
+          "hit": false,
+          "startMs": 5467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/042.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hut_nguoc_001.png",
+              "x": 415,
+              "y": 170,
+              "w": 1034,
+              "h": 689,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 42,
+          "pose": 42,
+          "hit": false,
+          "startMs": 5533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/042.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hut_nguoc_001.png",
+              "x": 415,
+              "y": 170,
+              "w": 1034,
+              "h": 689,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 43,
+          "pose": 43,
+          "hit": false,
+          "startMs": 5600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/043.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hut_nguoc_002.png",
+              "x": 390,
+              "y": 170,
+              "w": 1034,
+              "h": 689,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 43,
+          "pose": 43,
+          "hit": false,
+          "startMs": 5667,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/043.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hut_nguoc_002.png",
+              "x": 390,
+              "y": 170,
+              "w": 1034,
+              "h": 689,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 44,
+          "pose": 44,
+          "hit": false,
+          "startMs": 5733,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/044.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hut_nguoc_003.png",
+              "x": 364,
+              "y": 170,
+              "w": 1034,
+              "h": 689,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 44,
+          "pose": 44,
+          "hit": false,
+          "startMs": 5800,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/044.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hut_nguoc_003.png",
+              "x": 364,
+              "y": 170,
+              "w": 1034,
+              "h": 689,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 45,
+          "pose": 45,
+          "hit": false,
+          "startMs": 5867,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/045.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hut_nguoc_004.png",
+              "x": 342,
+              "y": 274,
+              "w": 721,
+              "h": 481,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 45,
+          "pose": 45,
+          "hit": false,
+          "startMs": 5933,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/045.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hut_nguoc_004.png",
+              "x": 342,
+              "y": 274,
+              "w": 721,
+              "h": 481,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 45,
+          "pose": 45,
+          "hit": false,
+          "startMs": 6000,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/045.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hut_nguoc_004.png",
+              "x": 342,
+              "y": 274,
+              "w": 721,
+              "h": 481,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 46,
+          "pose": 46,
+          "hit": false,
+          "startMs": 6067,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/046.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hut_nguoc_005.png",
+              "x": 342,
+              "y": 395,
+              "w": 356,
+              "h": 237,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/phong_an_001.png",
+              "x": 277,
+              "y": 414,
+              "w": 211,
+              "h": 202,
+              "z": 4,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 46,
+          "pose": 46,
+          "hit": false,
+          "startMs": 6133,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/046.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hut_nguoc_005.png",
+              "x": 342,
+              "y": 395,
+              "w": 356,
+              "h": 237,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/phong_an_001.png",
+              "x": 277,
+              "y": 414,
+              "w": 211,
+              "h": 202,
+              "z": 4,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 46,
+          "pose": 46,
+          "hit": false,
+          "startMs": 6200,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/046.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/hut_nguoc_005.png",
+              "x": 342,
+              "y": 395,
+              "w": 356,
+              "h": 237,
+              "z": 2,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/phong_an_001.png",
+              "x": 277,
+              "y": 414,
+              "w": 211,
+              "h": 202,
+              "z": 4,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 47,
+          "pose": 47,
+          "hit": false,
+          "startMs": 6267,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/047.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/phong_an_002.png",
+              "x": 277,
+              "y": 415,
+              "w": 211,
+              "h": 199,
+              "z": 4,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 47,
+          "pose": 47,
+          "hit": false,
+          "startMs": 6333,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/047.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/phong_an_002.png",
+              "x": 277,
+              "y": 415,
+              "w": 211,
+              "h": 199,
+              "z": 4,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 48,
+          "pose": 48,
+          "hit": false,
+          "startMs": 6400,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/048.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/phong_an_003.png",
+              "x": 278,
+              "y": 396,
+              "w": 207,
+              "h": 239,
+              "z": 4,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 48,
+          "pose": 48,
+          "hit": false,
+          "startMs": 6467,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/048.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/phong_an_003.png",
+              "x": 278,
+              "y": 396,
+              "w": 207,
+              "h": 239,
+              "z": 4,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 48,
+          "pose": 48,
+          "hit": false,
+          "startMs": 6533,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/048.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/phong_an_003.png",
+              "x": 278,
+              "y": 396,
+              "w": 207,
+              "h": 239,
+              "z": 4,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 49,
+          "pose": 48,
+          "hit": false,
+          "startMs": 6600,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/048.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/giot_cuoi_001.png",
+              "x": 990,
+              "y": 391,
+              "w": 320,
+              "h": 384,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 50,
+          "pose": 48,
+          "hit": false,
+          "startMs": 6667,
+          "durationMs": 66,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/048.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/giot_cuoi_002.png",
+              "x": 945,
+              "y": 479,
+              "w": 410,
+              "h": 363,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "beat": 51,
+          "pose": 48,
+          "hit": false,
+          "startMs": 6733,
+          "durationMs": 67,
+          "layers": [
+            {
+              "file": "ket_lieu/nhan_vat/048.png",
+              "x": 51,
+              "y": 332,
+              "w": 506,
+              "h": 455,
+              "z": 1,
+              "opacity": 1
+            },
+            {
+              "file": "ket_lieu/hieu_ung/giot_cuoi_003.png",
+              "x": 945,
+              "y": 661,
+              "w": 410,
+              "h": 156,
+              "z": 2,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "silenceMs": [
+        5767,
+        6067
+      ]
+    }
+  },
+  "assets": {
+    "danh_thuong_1/hieu_ung/va_cham_001.png": {
+      "w": 489,
+      "h": 498,
+      "source": "anh_goc/DT1-H09.png"
+    },
+    "danh_thuong_1/hieu_ung/va_cham_002.png": {
+      "w": 881,
+      "h": 591,
+      "source": "anh_goc/DT1-H09.png"
+    },
+    "danh_thuong_1/hieu_ung/va_cham_003.png": {
+      "w": 615,
+      "h": 562,
+      "source": "anh_goc/DT1-H09.png"
+    },
+    "danh_thuong_1/hieu_ung/thu_giay_001.png": {
+      "w": 951,
+      "h": 418,
+      "source": "anh_goc/DT1-H10.png"
+    },
+    "danh_thuong_1/hieu_ung/thu_giay_002.png": {
+      "w": 505,
+      "h": 324,
+      "source": "anh_goc/DT1-H10.png"
+    },
+    "danh_thuong_1/hieu_ung/thu_giay_003.png": {
+      "w": 245,
+      "h": 185,
+      "source": "anh_goc/DT1-H10.png"
+    },
+    "danh_thuong_2/hieu_ung/ve_an_001.png": {
+      "w": 299,
+      "h": 636,
+      "source": "anh_goc/DT2-H01.png"
+    },
+    "danh_thuong_2/hieu_ung/ve_an_002.png": {
+      "w": 648,
+      "h": 663,
+      "source": "anh_goc/DT2-H01.png"
+    },
+    "danh_thuong_2/hieu_ung/ve_an_003.png": {
+      "w": 692,
+      "h": 680,
+      "source": "anh_goc/DT2-H01.png"
+    },
+    "danh_thuong_2/hieu_ung/nen_nuoc_001.png": {
+      "w": 530,
+      "h": 646,
+      "source": "anh_goc/DT2-H02.png"
+    },
+    "danh_thuong_2/hieu_ung/nen_nuoc_002.png": {
+      "w": 703,
+      "h": 636,
+      "source": "anh_goc/DT2-H02.png"
+    },
+    "danh_thuong_2/hieu_ung/nen_nuoc_003.png": {
+      "w": 687,
+      "h": 667,
+      "source": "anh_goc/DT2-H02.png"
+    },
+    "danh_thuong_2/hieu_ung/no_nuoc_001.png": {
+      "w": 517,
+      "h": 334,
+      "source": "anh_goc/DT2-H09.png"
+    },
+    "danh_thuong_2/hieu_ung/no_nuoc_002.png": {
+      "w": 800,
+      "h": 666,
+      "source": "anh_goc/DT2-H09.png"
+    },
+    "danh_thuong_2/hieu_ung/no_nuoc_003.png": {
+      "w": 578,
+      "h": 524,
+      "source": "anh_goc/DT2-H09.png"
+    },
+    "danh_thuong_2/hieu_ung/du_am_001.png": {
+      "w": 713,
+      "h": 631,
+      "source": "anh_goc/DT2-H10.png"
+    },
+    "danh_thuong_2/hieu_ung/du_am_002.png": {
+      "w": 523,
+      "h": 563,
+      "source": "anh_goc/DT2-H10.png"
+    },
+    "danh_thuong_2/hieu_ung/du_am_003.png": {
+      "w": 210,
+      "h": 370,
+      "source": "anh_goc/DT2-H10.png"
+    },
+    "lien_kich/hieu_ung/luot_001.png": {
+      "w": 540,
+      "h": 170,
+      "source": "anh_goc/LK-H01.png"
+    },
+    "lien_kich/hieu_ung/luot_002.png": {
+      "w": 794,
+      "h": 367,
+      "source": "anh_goc/LK-H01.png"
+    },
+    "lien_kich/hieu_ung/luot_003.png": {
+      "w": 674,
+      "h": 342,
+      "source": "anh_goc/LK-H01.png"
+    },
+    "lien_kich/hieu_ung/tran_an_001.png": {
+      "w": 518,
+      "h": 176,
+      "source": "anh_goc/LK-H06.png"
+    },
+    "lien_kich/hieu_ung/tran_an_002.png": {
+      "w": 703,
+      "h": 392,
+      "source": "anh_goc/LK-H06.png"
+    },
+    "lien_kich/hieu_ung/tran_an_003.png": {
+      "w": 648,
+      "h": 430,
+      "source": "anh_goc/LK-H06.png"
+    },
+    "lien_kich/hieu_ung/tam_quyen_001.png": {
+      "w": 570,
+      "h": 562,
+      "source": "anh_goc/LK-H12.png"
+    },
+    "lien_kich/hieu_ung/tam_quyen_002.png": {
+      "w": 584,
+      "h": 544,
+      "source": "anh_goc/LK-H12.png"
+    },
+    "lien_kich/hieu_ung/tam_quyen_003.png": {
+      "w": 745,
+      "h": 724,
+      "source": "anh_goc/LK-H12.png"
+    },
+    "lien_kich/hieu_ung/thuong_nuoc_001.png": {
+      "w": 447,
+      "h": 351,
+      "source": "anh_goc/LK-H13.png"
+    },
+    "lien_kich/hieu_ung/thuong_nuoc_002.png": {
+      "w": 876,
+      "h": 653,
+      "source": "anh_goc/LK-H13.png"
+    },
+    "lien_kich/hieu_ung/thuong_nuoc_003.png": {
+      "w": 710,
+      "h": 493,
+      "source": "anh_goc/LK-H13.png"
+    },
+    "lien_kich/hieu_ung/mua_001.png": {
+      "w": 604,
+      "h": 690,
+      "source": "anh_goc/LK-H23.png"
+    },
+    "lien_kich/hieu_ung/mua_002.png": {
+      "w": 609,
+      "h": 637,
+      "source": "anh_goc/LK-H23.png"
+    },
+    "lien_kich/hieu_ung/mua_003.png": {
+      "w": 524,
+      "h": 479,
+      "source": "anh_goc/LK-H23.png"
+    },
+    "ket_lieu/hieu_ung/tung_truc_001.png": {
+      "w": 571,
+      "h": 317,
+      "source": "anh_goc/KL-H01.png"
+    },
+    "ket_lieu/hieu_ung/tung_truc_002.png": {
+      "w": 782,
+      "h": 371,
+      "source": "anh_goc/KL-H01.png"
+    },
+    "ket_lieu/hieu_ung/tung_truc_003.png": {
+      "w": 1027,
+      "h": 534,
+      "source": "anh_goc/KL-H01.png"
+    },
+    "ket_lieu/hieu_ung/net_but_001.png": {
+      "w": 338,
+      "h": 196,
+      "source": "anh_goc/KL-H05.png"
+    },
+    "ket_lieu/hieu_ung/net_but_002.png": {
+      "w": 541,
+      "h": 390,
+      "source": "anh_goc/KL-H05.png"
+    },
+    "ket_lieu/hieu_ung/net_but_003.png": {
+      "w": 1104,
+      "h": 351,
+      "source": "anh_goc/KL-H05.png"
+    },
+    "ket_lieu/hieu_ung/phong_an_001.png": {
+      "w": 638,
+      "h": 610,
+      "source": "anh_goc/KL-H36.png"
+    },
+    "ket_lieu/hieu_ung/phong_an_002.png": {
+      "w": 639,
+      "h": 604,
+      "source": "anh_goc/KL-H36.png"
+    },
+    "ket_lieu/hieu_ung/phong_an_003.png": {
+      "w": 607,
+      "h": 700,
+      "source": "anh_goc/KL-H36.png"
+    },
+    "ket_lieu/hieu_ung/giot_cuoi_001.png": {
+      "w": 568,
+      "h": 681,
+      "source": "anh_goc/KL-H37.png"
+    },
+    "ket_lieu/hieu_ung/giot_cuoi_002.png": {
+      "w": 560,
+      "h": 496,
+      "source": "anh_goc/KL-H37.png"
+    },
+    "ket_lieu/hieu_ung/giot_cuoi_003.png": {
+      "w": 565,
+      "h": 215,
+      "source": "anh_goc/KL-H37.png"
+    },
+    "danh_thuong_1/hieu_ung/tu_nuoc_001.png": {
+      "w": 408,
+      "h": 362,
+      "source": "anh_goc/DT1-H01.png"
+    },
+    "danh_thuong_1/hieu_ung/tu_nuoc_002.png": {
+      "w": 484,
+      "h": 463,
+      "source": "anh_goc/DT1-H01.png"
+    },
+    "danh_thuong_1/hieu_ung/tu_nuoc_003.png": {
+      "w": 485,
+      "h": 462,
+      "source": "anh_goc/DT1-H01.png"
+    },
+    "danh_thuong_1/hieu_ung/mo_giay_001.png": {
+      "w": 395,
+      "h": 208,
+      "source": "anh_goc/DT1-H02.png"
+    },
+    "danh_thuong_1/hieu_ung/mo_giay_002.png": {
+      "w": 489,
+      "h": 392,
+      "source": "anh_goc/DT1-H02.png"
+    },
+    "danh_thuong_1/hieu_ung/mo_giay_003.png": {
+      "w": 717,
+      "h": 499,
+      "source": "anh_goc/DT1-H02.png"
+    },
+    "danh_thuong_1/hieu_ung/roi_nuoc_001.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/DT1-H03.png"
+    },
+    "danh_thuong_1/hieu_ung/roi_nuoc_002.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/DT1-H04.png"
+    },
+    "danh_thuong_1/hieu_ung/roi_nuoc_003.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/DT1-H05.png"
+    },
+    "danh_thuong_1/hieu_ung/roi_nuoc_004.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/DT1-H06.png"
+    },
+    "danh_thuong_1/hieu_ung/roi_nuoc_005.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/DT1-H07.png"
+    },
+    "danh_thuong_1/hieu_ung/roi_nuoc_006.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/DT1-H08.png"
+    },
+    "danh_thuong_2/hieu_ung/ca_chep_001.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/DT2-H03.png"
+    },
+    "danh_thuong_2/hieu_ung/ca_chep_002.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/DT2-H04.png"
+    },
+    "danh_thuong_2/hieu_ung/ca_chep_003.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/DT2-H05.png"
+    },
+    "danh_thuong_2/hieu_ung/ca_chep_004.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/DT2-H06.png"
+    },
+    "danh_thuong_2/hieu_ung/ca_chep_005.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/DT2-H07.png"
+    },
+    "danh_thuong_2/hieu_ung/ca_chep_006.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/DT2-H08.png"
+    },
+    "lien_kich/hieu_ung/roi_cheo_001.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/LK-H02.png"
+    },
+    "lien_kich/hieu_ung/roi_cheo_002.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/LK-H03.png"
+    },
+    "lien_kich/hieu_ung/roi_cheo_003.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/LK-H04.png"
+    },
+    "lien_kich/hieu_ung/roi_cheo_004.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/LK-H05.png"
+    },
+    "lien_kich/hieu_ung/cot_sen_001.png": {
+      "w": 1024,
+      "h": 1536,
+      "source": "anh_goc/LK-H07.png"
+    },
+    "lien_kich/hieu_ung/cot_sen_002.png": {
+      "w": 1024,
+      "h": 1536,
+      "source": "anh_goc/LK-H08.png"
+    },
+    "lien_kich/hieu_ung/cot_sen_003.png": {
+      "w": 1024,
+      "h": 1536,
+      "source": "anh_goc/LK-H09.png"
+    },
+    "lien_kich/hieu_ung/cot_sen_004.png": {
+      "w": 1024,
+      "h": 1536,
+      "source": "anh_goc/LK-H10.png"
+    },
+    "lien_kich/hieu_ung/cot_sen_005.png": {
+      "w": 1024,
+      "h": 1536,
+      "source": "anh_goc/LK-H11.png"
+    },
+    "lien_kich/hieu_ung/thuy_quyen_001.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/LK-H14.png"
+    },
+    "lien_kich/hieu_ung/thuy_quyen_002.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/LK-H15.png"
+    },
+    "lien_kich/hieu_ung/thuy_quyen_003.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/LK-H16.png"
+    },
+    "lien_kich/hieu_ung/thuy_quyen_004.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/LK-H17.png"
+    },
+    "lien_kich/hieu_ung/thuy_quyen_005.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/LK-H18.png"
+    },
+    "lien_kich/hieu_ung/thuy_quyen_006.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/LK-H19.png"
+    },
+    "lien_kich/hieu_ung/song_chan_001.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/LK-H20.png"
+    },
+    "lien_kich/hieu_ung/song_chan_002.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/LK-H21.png"
+    },
+    "lien_kich/hieu_ung/song_chan_003.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/LK-H22.png"
+    },
+    "ket_lieu/hieu_ung/phu_troi_001.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H02.png"
+    },
+    "ket_lieu/hieu_ung/phu_troi_002.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H03.png"
+    },
+    "ket_lieu/hieu_ung/phu_troi_003.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H04.png"
+    },
+    "ket_lieu/hieu_ung/trieu_dang_001.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H06.png"
+    },
+    "ket_lieu/hieu_ung/trieu_dang_002.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H07.png"
+    },
+    "ket_lieu/hieu_ung/trieu_dang_003.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H08.png"
+    },
+    "ket_lieu/hieu_ung/cong_001.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H09.png"
+    },
+    "ket_lieu/hieu_ung/cong_002.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H10.png"
+    },
+    "ket_lieu/hieu_ung/cong_003.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H11.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_001.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H12.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_002.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H13.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_003.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H14.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_004.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H15.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_005.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H16.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_006.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H17.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_007.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H18.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_008.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H19.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_009.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H20.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_010.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H21.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_011.png": {
+      "w": 1024,
+      "h": 1536,
+      "source": "anh_goc/KL-H22.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_012.png": {
+      "w": 1024,
+      "h": 1536,
+      "source": "anh_goc/KL-H23.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_013.png": {
+      "w": 1024,
+      "h": 1536,
+      "source": "anh_goc/KL-H24.png"
+    },
+    "ket_lieu/hieu_ung/hai_long_014.png": {
+      "w": 1024,
+      "h": 1536,
+      "source": "anh_goc/KL-H25.png"
+    },
+    "ket_lieu/hieu_ung/cau_nuoc_001.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H26.png"
+    },
+    "ket_lieu/hieu_ung/cau_nuoc_002.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H27.png"
+    },
+    "ket_lieu/hieu_ung/cau_nuoc_003.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H28.png"
+    },
+    "ket_lieu/hieu_ung/cau_nuoc_004.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H29.png"
+    },
+    "ket_lieu/hieu_ung/cau_nuoc_005.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H30.png"
+    },
+    "ket_lieu/hieu_ung/hut_nguoc_001.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H31.png"
+    },
+    "ket_lieu/hieu_ung/hut_nguoc_002.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H32.png"
+    },
+    "ket_lieu/hieu_ung/hut_nguoc_003.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H33.png"
+    },
+    "ket_lieu/hieu_ung/hut_nguoc_004.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H34.png"
+    },
+    "ket_lieu/hieu_ung/hut_nguoc_005.png": {
+      "w": 1536,
+      "h": 1024,
+      "source": "anh_goc/KL-H35.png"
+    },
+    "danh_thuong_1/nhan_vat/001.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N1.png"
+    },
+    "danh_thuong_1/nhan_vat/002.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N1.png"
+    },
+    "danh_thuong_1/nhan_vat/003.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N1.png"
+    },
+    "danh_thuong_1/nhan_vat/004.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N1.png"
+    },
+    "danh_thuong_1/nhan_vat/005.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N1.png"
+    },
+    "danh_thuong_1/nhan_vat/006.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N1.png"
+    },
+    "danh_thuong_1/nhan_vat/007.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N2.png"
+    },
+    "danh_thuong_1/nhan_vat/008.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N2.png"
+    },
+    "danh_thuong_1/nhan_vat/009.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N2.png"
+    },
+    "danh_thuong_1/nhan_vat/010.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N2.png"
+    },
+    "danh_thuong_1/nhan_vat/011.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N2.png"
+    },
+    "danh_thuong_1/nhan_vat/012.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N2.png"
+    },
+    "danh_thuong_1/nhan_vat/013.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N3.png"
+    },
+    "danh_thuong_1/nhan_vat/014.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N3.png"
+    },
+    "danh_thuong_1/nhan_vat/015.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N3.png"
+    },
+    "danh_thuong_1/nhan_vat/016.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N3.png"
+    },
+    "danh_thuong_1/nhan_vat/017.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N3.png"
+    },
+    "danh_thuong_1/nhan_vat/018.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT1-N3.png"
+    },
+    "danh_thuong_2/nhan_vat/001.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N1.png"
+    },
+    "danh_thuong_2/nhan_vat/002.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N1.png"
+    },
+    "danh_thuong_2/nhan_vat/003.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N1.png"
+    },
+    "danh_thuong_2/nhan_vat/004.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N1.png"
+    },
+    "danh_thuong_2/nhan_vat/005.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N1.png"
+    },
+    "danh_thuong_2/nhan_vat/006.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N1.png"
+    },
+    "danh_thuong_2/nhan_vat/007.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N2.png"
+    },
+    "danh_thuong_2/nhan_vat/008.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N2.png"
+    },
+    "danh_thuong_2/nhan_vat/009.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N2.png"
+    },
+    "danh_thuong_2/nhan_vat/010.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N2.png"
+    },
+    "danh_thuong_2/nhan_vat/011.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N2.png"
+    },
+    "danh_thuong_2/nhan_vat/012.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N2.png"
+    },
+    "danh_thuong_2/nhan_vat/013.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N3.png"
+    },
+    "danh_thuong_2/nhan_vat/014.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N3.png"
+    },
+    "danh_thuong_2/nhan_vat/015.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N3.png"
+    },
+    "danh_thuong_2/nhan_vat/016.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N3.png"
+    },
+    "danh_thuong_2/nhan_vat/017.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N3.png"
+    },
+    "danh_thuong_2/nhan_vat/018.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/DT2-N3.png"
+    },
+    "lien_kich/nhan_vat/001.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N1.png"
+    },
+    "lien_kich/nhan_vat/002.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N1.png"
+    },
+    "lien_kich/nhan_vat/003.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N1.png"
+    },
+    "lien_kich/nhan_vat/004.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N1.png"
+    },
+    "lien_kich/nhan_vat/005.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N1.png"
+    },
+    "lien_kich/nhan_vat/006.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N1.png"
+    },
+    "lien_kich/nhan_vat/007.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N2.png"
+    },
+    "lien_kich/nhan_vat/008.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N2.png"
+    },
+    "lien_kich/nhan_vat/009.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N2.png"
+    },
+    "lien_kich/nhan_vat/010.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N2.png"
+    },
+    "lien_kich/nhan_vat/011.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N2.png"
+    },
+    "lien_kich/nhan_vat/012.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N2.png"
+    },
+    "lien_kich/nhan_vat/013.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N3.png"
+    },
+    "lien_kich/nhan_vat/014.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N3.png"
+    },
+    "lien_kich/nhan_vat/015.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N3.png"
+    },
+    "lien_kich/nhan_vat/016.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N3.png"
+    },
+    "lien_kich/nhan_vat/017.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N3.png"
+    },
+    "lien_kich/nhan_vat/018.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N3.png"
+    },
+    "lien_kich/nhan_vat/019.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N4.png"
+    },
+    "lien_kich/nhan_vat/020.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N4.png"
+    },
+    "lien_kich/nhan_vat/021.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N4.png"
+    },
+    "lien_kich/nhan_vat/022.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N4.png"
+    },
+    "lien_kich/nhan_vat/023.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N4.png"
+    },
+    "lien_kich/nhan_vat/024.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N4.png"
+    },
+    "lien_kich/nhan_vat/025.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N5.png"
+    },
+    "lien_kich/nhan_vat/026.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N5.png"
+    },
+    "lien_kich/nhan_vat/027.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N5.png"
+    },
+    "lien_kich/nhan_vat/028.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N5.png"
+    },
+    "lien_kich/nhan_vat/029.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N5.png"
+    },
+    "lien_kich/nhan_vat/030.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N5.png"
+    },
+    "lien_kich/nhan_vat/031.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N6.png"
+    },
+    "lien_kich/nhan_vat/032.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N6.png"
+    },
+    "lien_kich/nhan_vat/033.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N6.png"
+    },
+    "lien_kich/nhan_vat/034.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N6.png"
+    },
+    "lien_kich/nhan_vat/035.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N6.png"
+    },
+    "lien_kich/nhan_vat/036.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/LK-N6.png"
+    },
+    "ket_lieu/nhan_vat/001.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N1.png"
+    },
+    "ket_lieu/nhan_vat/002.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N1.png"
+    },
+    "ket_lieu/nhan_vat/003.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N1.png"
+    },
+    "ket_lieu/nhan_vat/004.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N1.png"
+    },
+    "ket_lieu/nhan_vat/005.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N1.png"
+    },
+    "ket_lieu/nhan_vat/006.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N1.png"
+    },
+    "ket_lieu/nhan_vat/007.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N2.png"
+    },
+    "ket_lieu/nhan_vat/008.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N2.png"
+    },
+    "ket_lieu/nhan_vat/009.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N2.png"
+    },
+    "ket_lieu/nhan_vat/010.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N2.png"
+    },
+    "ket_lieu/nhan_vat/011.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N2.png"
+    },
+    "ket_lieu/nhan_vat/012.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N2.png"
+    },
+    "ket_lieu/nhan_vat/013.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N3.png"
+    },
+    "ket_lieu/nhan_vat/014.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N3.png"
+    },
+    "ket_lieu/nhan_vat/015.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N3.png"
+    },
+    "ket_lieu/nhan_vat/016.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N3.png"
+    },
+    "ket_lieu/nhan_vat/017.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N3.png"
+    },
+    "ket_lieu/nhan_vat/018.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N3.png"
+    },
+    "ket_lieu/nhan_vat/019.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N4.png"
+    },
+    "ket_lieu/nhan_vat/020.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N4.png"
+    },
+    "ket_lieu/nhan_vat/021.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N4.png"
+    },
+    "ket_lieu/nhan_vat/022.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N4.png"
+    },
+    "ket_lieu/nhan_vat/023.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N4.png"
+    },
+    "ket_lieu/nhan_vat/024.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N4.png"
+    },
+    "ket_lieu/nhan_vat/025.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N5.png"
+    },
+    "ket_lieu/nhan_vat/026.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N5.png"
+    },
+    "ket_lieu/nhan_vat/027.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N5.png"
+    },
+    "ket_lieu/nhan_vat/028.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N5.png"
+    },
+    "ket_lieu/nhan_vat/029.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N5.png"
+    },
+    "ket_lieu/nhan_vat/030.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N5.png"
+    },
+    "ket_lieu/nhan_vat/031.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N6.png"
+    },
+    "ket_lieu/nhan_vat/032.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N6.png"
+    },
+    "ket_lieu/nhan_vat/033.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N6.png"
+    },
+    "ket_lieu/nhan_vat/034.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N6.png"
+    },
+    "ket_lieu/nhan_vat/035.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N6.png"
+    },
+    "ket_lieu/nhan_vat/036.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N6.png"
+    },
+    "ket_lieu/nhan_vat/037.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N7.png"
+    },
+    "ket_lieu/nhan_vat/038.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N7.png"
+    },
+    "ket_lieu/nhan_vat/039.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N7.png"
+    },
+    "ket_lieu/nhan_vat/040.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N7.png"
+    },
+    "ket_lieu/nhan_vat/041.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N7.png"
+    },
+    "ket_lieu/nhan_vat/042.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N7.png"
+    },
+    "ket_lieu/nhan_vat/043.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N8.png"
+    },
+    "ket_lieu/nhan_vat/044.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N8.png"
+    },
+    "ket_lieu/nhan_vat/045.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N8.png"
+    },
+    "ket_lieu/nhan_vat/046.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N8.png"
+    },
+    "ket_lieu/nhan_vat/047.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N8.png"
+    },
+    "ket_lieu/nhan_vat/048.png": {
+      "w": 640,
+      "h": 576,
+      "source": "anh_goc/KL-N8.png"
+    },
+    "ket_lieu/can_mat.png": {
+      "w": 724,
+      "h": 2172,
+      "source": "anh_goc/KL-N9.png"
+    }
+  }
+}
