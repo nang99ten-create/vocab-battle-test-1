@@ -1,0 +1,232 @@
+﻿III. MÔ TẢ CHI TIẾT CHIÊU THỨC — TRÂM LỆ ĐEN
+VEXOR  /  ĐÁNH THƯỜNG 1  /  12 KHUNG
+
+Vexor kéo một giọt độc thành cây trâm dài bằng cẳng tay. Trâm xuyên qua người, để lại một giọt nhỏ bám đúng vết đâm. Khi nàng khép các đầu ngón tay, giọt độc phát tác.
+
+Hướng phải, 24 khung/giây. Mốc chân giữa hai gót (207, 357). Tọa độ tính bằng px từ góc trên trái ô Vexor, phải và xuống là chiều dương. Góc trên trái ô hiệu ứng (114, −76). Chỉ mục tiêu trúng trâm ở khung 08 mới nhận nhịp độc ở khung 11. Mỗi lần giữ hình dừng cả hai lớp và đối thủ, không lặp sát thương.
+
+MÀI GIỌT ĐỘC
+01 — Vexor xòe bàn tay trước ở tầm mắt. Một giọt đen lơ lửng trên móng tay. Đối thủ còn tự do.
+02 — Nàng thu khuỷu, chụm hai ngón. Hai vành mực mỏng xoay quanh giọt độc, chưa chạm đích.
+03 — Nàng ngả vai, giữ tay ngang cằm. Mũi trâm đầu tiên nhô khỏi giọt. Đối thủ vẫn có thể né.
+04 — Hông lùi sâu, bàn tay xoay ra ngoài. Trâm dài thêm, các hạt đen tụ vào chuôi. Đối thủ chưa trúng.
+05 — Vexor dồn lực lên chân sau, kéo căng cổ tay. Hai vòng mực ôm sát trâm đã thành hình. Đối thủ còn tự do.
+
+XUYÊN VÀ LƯU ĐỘC
+06 — Nàng búng ngón, đẩy vai tới và mở tay kia ra sau. Trâm phóng sang phải, hai dải độc ôm lấy thân trâm. Đối thủ chưa trúng.
+07 — Nàng duỗi tay trước hết tầm. Hai dải nhập lại sau đầu trâm đang lướt tới ngực đối thủ.
+08 — Vexor ghìm vai. Trâm xuyên (467, 182), để lại một vết cắt mảnh màu rượu vang giữa chùm độc đen. GÂY SÁT THƯƠNG trực tiếp. Đối thủ giật ngực ra sau. Giữ thêm 1 nhịp khi trúng.
+09 — Nàng bắt đầu khép ngón. Trâm thoát sang phải, giọt độc nằm lại tại vết đâm. Đối thủ lùi nhẹ.
+10 — Nàng co khuỷu, tay sau trở về trước thân. Đuôi trâm tan, một giọt nhỏ trồi khỏi tâm vết cắt. Đối thủ vừa trụ lại.
+11 — Nàng mở tay sau cú siết. Giọt đen phồng lên trong vòng bạc đỏ. ĐỘC PHÁT TÁC một lần trên mục tiêu đã trúng. Đối thủ khựng vai lần nữa.
+12 — Vexor về thế chờ. Vòng vỡ, giọt độc co nhỏ. Xóa dấu và hiệu ứng cuối khung. Đối thủ hết phản ứng.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — HÀM ĐẦM LẦY
+VEXOR  /  ĐÁNH THƯỜNG 2  /  18 KHUNG
+
+Vexor ném lọ độc xuống trước chân đối thủ. Vũng mực mọc hai hàm răng hướng vào nhau. Nàng nhấc hai tay cho hàm mở, bấm ngón để khép bẫy. Đối thủ có thể rời vùng cắn trước khi hàm đóng.
+
+Hướng phải, 24 khung/giây. Mốc chân (207, 357). Tọa độ tính bằng px từ góc trên trái ô Vexor, phải và xuống là chiều dương. Góc trên trái ô hiệu ứng (114, −76). Tâm vũng độc cố định tại (467, 336). Chỉ đối thủ bị cắn ở khung 13 mới nhận nhịp độc ở khung 16.
+
+RÚT LỌ
+01 — Vexor mở tay ngang ngực. Một lọ thủy tinh đen xuất hiện sát lòng bàn tay. Đối thủ chưa bị ảnh hưởng.
+02 — Nàng hạ tay về chùm lọ bên đai. Lọ nghiêng, độc lắc bên trong. Đối thủ còn tự do.
+03 — Nàng chùng chân, nắm cổ lọ sát hông. Vài giọt rời miệng lọ. Đối thủ có thể tiến hoặc lùi.
+04 — Nàng xoay vai, vung lọ từ dưới lên. Thân lọ xoay ngược chiều kim đồng hồ, chưa rời tay.
+05 — Khuỷu tay vượt qua trước ngực. Lọ lên gần mặt, chuẩn bị rời ngón. Đối thủ chưa trúng.
+
+VỠ DƯỚI CHÂN
+06 — Vexor mở bàn tay, ném lọ tới (342, 142). Một đường mực cong ghi lại đà ném. Đối thủ có thể né.
+07 — Nàng đổ người theo lọ. Lọ xoay tới (412, 205), vệt cong dốc xuống trước chân đối thủ.
+08 — Hai tay hướng xuống. Lọ vỡ ngay trên (467, 336), độc bắn thành vũng nhỏ. Chớp vỡ chỉ báo vị trí bẫy, đối thủ chưa mất máu.
+09 — Nàng bắt đầu nhấc hai tay. Vũng đen lan ngang, hai mép dựng răng nhỏ hai bên chân mục tiêu. Đối thủ còn có thể bước ra.
+10 — Vexor nâng cổ tay trước. Hai hàm mọc tới gối, một tia đỏ ở giữa đánh dấu trục cắn. Đối thủ vẫn còn đường thoát.
+11 — Nàng duỗi gối, nâng tay kia theo. Hai hàm mở rộng nhất, răng quay vào trong. Đối thủ có thể rời mép vũng.
+12 — Hai tay vượt quá vai. Hai hàm cao tới bụng, đầu răng bắt đầu quặp lại. Đây là nhịp né cuối.
+
+KHÉP HÀM
+13 — Nàng co các ngón tay lại. Hai hàm cắn chéo tại (467, 227), lóe hai vạch dọc. GÂY SÁT THƯƠNG trực tiếp cho đối thủ trong bẫy. Đối thủ gập bụng. Giữ cả cảnh thêm 1 nhịp khi trúng.
+14 — Vexor kéo khuỷu xuống. Hai hàm nhả lỏng, vũng độc dội ra hai bên. Đối thủ loạng choạng.
+15 — Nàng thu tay sát thân. Răng chìm dần, giọt đen hiện ở vị trí bị cắn. Đối thủ bắt đầu đứng thẳng.
+16 — Nàng xoay lòng bàn tay ra ngoài. Hai hàm chìm hết, giọt độc lóe viền bạc đỏ. ĐỘC PHÁT TÁC một lần. Đối thủ co bụng theo nhịp.
+17 — Nàng trả trọng tâm về giữa. Giọt co lại, vũng độc mỏng thành vệt loang. Đối thủ rời trạng thái bị cắn.
+18 — Vexor nâng tay về thế chờ. Xóa vũng và dấu độc cuối khung. Mặt đất trở lại bình thường.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — KHẾ ƯỚC SONG XÀ
+VEXOR  /  LIÊN KÍCH  /  54 KHUNG
+
+Vexor mở hai lọ cùng lúc. Một con rắn độc trườn thấp để cắn sườn, con còn lại vòng qua đầu rồi bổ ngược từ phía sau. Khi Vexor đổi chỗ hai bàn tay, chúng bện thân thành dây xoắn, thắt nút quanh một đóa hồng đen rồi kéo đối thủ đập xuống đất.
+
+Hướng phải, 24 khung/giây. Mốc chân (207, 357). Tọa độ tính bằng px từ góc trên trái ô Vexor, phải và xuống là chiều dương. Góc trên trái ô hiệu ứng (114, −76). Giữ nguyên cả hai gốc khi Vexor bay. Tâm khóa theo trục x = 467. Chỉ tính một lần khi vào mỗi khung trúng, dù có hai đầu rắn. Nhịp giữ dừng cả cảnh. Dấu độc ở khung 38 cần cú cắn kép ở khung 30 trúng đích.
+
+HAI LỌ · HAI HƯỚNG
+01 — Vexor mở tay cao thấp khác nhau. Mỗi tay có một giọt mực nhỏ, đối thủ còn tự do.
+02 — Nàng hạ tay gần người xem về đai, tay kia khép gần vai. Hai giọt xoay trong hai vòng mảnh. Đối thủ chưa trúng.
+03 — Nàng chụm các đầu ngón, chùng gối. Giọt dưới dạt về hông, giọt trên ngang ngực. Đối thủ chưa bị giữ.
+04 — Nàng nắm hai cổ lọ. Hai bình đen hiện rõ giữa các vành độc, đối thủ vẫn có thể né.
+05 — Nàng kéo hai khuỷu ra xa nhau. Lọ trên xoay nghiêng, lọ dưới lật ngược chiều. Hai quỹ đạo tách dần.
+06 — Vexor nâng một tay, tay còn lại kéo về sau. Độc xoáy sát miệng lọ. Đối thủ còn tự do.
+07 — Nàng ngả lưng, nâng lọ trước quá trán. Lọ sau hạ ngang hông. Hai giọt kéo dài theo hướng vung, chưa tới địch.
+08 — Vexor chuyển lực sang chân trước. Từ lọ thấp trào ra đầu rắn thứ nhất, thân mực võng xuống. Đối thủ thấy đòn ở tầm dưới.
+09 — Nàng quật tay trước ra ngoài. Rắn thứ hai thoát từ lọ cao, vươn lên trên. Rắn dưới lách qua trước gối, đối thủ đứng giữa hai hướng.
+
+CÚ CẮN THỨ NHẤT
+10 — Hai vai Vexor lao tới, hai lọ tan vào thân rắn. Rắn dưới vòng tới (339, 250), rắn trên vượt cao qua tầm mắt. Đối thủ vẫn có thể né.
+11 — Nàng duỗi tay trước và hạ tay kia. Rắn thấp ngóc đầu, rắn cao cong cổ phía trên. Đối thủ chưa trúng.
+12 — Nàng chùng sâu hơn. Đầu rắn thấp tới gần sườn trái mục tiêu, nanh mở rộng. Rắn cao tiếp tục vòng ra sau.
+13 — Nàng thúc tay thấp về trước. Nanh rắn đầu chạm (467, 215), hai đường đỏ xé ngang vệt mực. GÂY SÁT THƯƠNG lần 1. Đối thủ gập sườn. Giữ thêm 1 nhịp.
+14 — Vexor bắt đầu thu cổ tay. Rắn đầu lùi ra, rắn thứ hai đã vượt trục mục tiêu. Đối thủ nghiêng sang phải.
+15 — Nàng khép ngón giữ hai đầu dây. Rắn thấp rút về bên trái, rắn cao cuộn đuôi phía sau. Đối thủ còn khom người.
+16 — Nàng dựng thân. Chớp đầu tiên phai, đầu rắn trên xoay nanh về trái. Đối thủ chưa kịp quay lại.
+17 — Nàng nhấc bàn tay trước sát mặt. Rắn thứ hai tới (569, 102), rắn đầu nâng cổ. Đối thủ bị kẹp giữa hai phía.
+
+CÚ CẮN SAU LƯNG
+18 — Vexor chuyển trọng tâm, ép tay sau về sườn. Rắn trên uốn cổ lao xuống, mục tiêu bị buộc ngửa vai để tránh.
+19 — Nàng bật khỏi đất và vươn tay trước. Rắn thứ hai áp sát vai phải, rắn thứ nhất ngẩng lên chờ. Đối thủ bắt đầu bị nâng.
+20 — Nàng hất tay lên. Rắn sau cắn ngược vào (467, 173). GÂY SÁT THƯƠNG lần 2. Hai vạch chéo lóe trên vai, đối thủ bật khỏi mặt đất. Giữ thêm 1 nhịp.
+21 — Vexor lướt theo, tay kia vung ra sau. Hai đầu rắn cùng nâng lên, vệt cắn theo thân đối thủ đang bay.
+22 — Nàng co chân trước. Đuôi rắn đổi hướng, bắt đầu vắt chéo dưới người đối thủ tại y = 149.
+23 — Nàng uốn hai khuỷu. Thân rắn dưới kéo lên, thân rắn trên luồn xuống. Đối thủ bị nhấc cao hơn.
+24 — Vexor đưa hai bàn tay về cùng phía. Hai thân đen quấn thành vòng xoắn, khoảng trống giữa các vòng thu lại. Đối thủ bị giữ trên không.
+25 — Nàng kéo tay ngang mặt. Hai đầu rắn ở hai bên, đuôi đan thành ba tầng. Đối thủ gần đạt đỉnh quỹ đạo.
+26 — Nàng giữ người ở độ cao lớn nhất. Rắn căng thân quanh trục, ngực mục tiêu tới y = 112.
+27 — Vexor chụm ngón, lùi vai. Hai đầu rắn lách ra ngoài để lấy đà. Đối thủ bị treo giữa hai miệng.
+28 — Nàng ngả lưng. Đầu rắn tách xa nhất, nanh xoay vào nhau. Đối thủ khựng ở đỉnh.
+29 — Nàng dồn vai tới. Hai đầu cùng lao vào, đuôi rắn giữ chân đối thủ, khe hở cuối cùng khép lại.
+30 — Vexor vươn chéo hai tay. Hai cặp nanh cắn cùng lúc tại (467, 110). GÂY SÁT THƯƠNG lần 3 và đặt dấu độc. Đối thủ co người. Giữ thêm 2 nhịp.
+
+THẮT NÚT HOA HỒNG
+31 — Nàng thả lỏng cổ tay. Hai thân rắn quặp vào nhau thành hai vòng số tám. Một nụ đen nổi giữa ngực đối thủ.
+32 — Nàng nhấc tay trước lên. Đuôi xoắn cũ bắt đầu mờ đi, các vòng mới lồng qua nhau. Đối thủ bị xoay nhẹ.
+33 — Vexor nới khuỷu. Nụ hồng đen hiện rõ ở tâm, hai đầu rắn bám mép vòng. Mục tiêu bị hạ xuống y = 116.
+34 — Nàng kéo một tay về ngực. Hai vòng quay trái chiều quanh đóa hồng. Đối thủ không thể duỗi tay.
+35 — Nàng thu tay còn lại. Hai vòng dựng thành nút dọc, đầu rắn nằm ở hai đầu nút. Đối thủ chùng xuống.
+36 — Vexor chụm các ngón. Hai sợi độc kéo từ tay tới đóa hồng tại y = 133. Nút thắt cuốn đối thủ vào giữa.
+37 — Nàng ngả ra sau, căng cả hai sợi. Một giọt độc hiện trước nhụy. Đối thủ bị ghì chặt.
+38 — Vexor siết tay. Giọt đen lóe vòng bạc đỏ ở tâm nút. ĐỘC PHÁT TÁC một lần trên mục tiêu mang dấu cắn kép. Đối thủ giật người trong nút.
+39 — Nàng nâng hai tay, giọt độc xẹp xuống. Hai đầu rắn rút vào vòng, đối thủ bị giữ tại y = 135.
+40 — Nàng giữ nút nhỏ nhất giữa hai dây căng. Chỉ còn hoa hồng và hai vòng đen. Đối thủ ngừng rơi trong giây lát.
+
+KÉO XUỐNG ĐÁY
+41 — Vexor gập vai. Năm dải độc đổ từ trên xuống nút, kéo mục tiêu tới y = 156.
+42 — Nàng lao xuống cùng hai sợi dây. Nút đi qua tầm ngực thông thường, các dải mực kéo dài. Đối thủ mất độ cao nhanh.
+43 — Nàng ép hai tay về phía đất. Tâm nút tới y = 256, đối thủ bị kéo lưng xuống trước.
+44 — Vexor tiếp đất, khép tay trước gối. Nút đập vào (467, 307), độc văng ngang thành vũng tại (467, 343). GÂY SÁT THƯƠNG lần 4. Đối thủ đập lưng xuống. Giữ thêm 2 nhịp.
+45 — Nàng hạ hông sâu hơn. Năm vệt rút ngắn, hai vòng số tám tan. Đối thủ nảy nhẹ.
+46 — Nàng ghìm hai khuỷu. Tơ dẫn biến mất, giọt độc bắn ra khỏi vũng. Đối thủ nằm lại tại điểm rơi.
+47 — Vexor mở ngón tay. Các dải dọc tan hết, vũng mực lan ngang. Đối thủ trượt ngắn.
+48 — Nàng nhấc ngực, thu bàn tay. Vệt chớp mờ, những giọt cuối rơi quanh mép. Đối thủ dừng trượt.
+49 — Nàng kéo khuỷu sát sườn. Vũng dẹt ra, đối thủ chống tay.
+50 — Nàng ngẩng đầu. Viền vũng loang mỏng, các giọt ngoài rơi thưa. Đối thủ nhấc vai.
+51 — Nàng đưa tay trước lên. Chỉ còn một lớp mực mờ trên mặt đất. Đối thủ co đầu gối.
+52 — Vexor trả hông về giữa. Vũng biến mất cuối khung, đối thủ bắt đầu đứng dậy.
+53 — Hai tay về gần thế thủ. Ô hiệu ứng trống, xóa mọi vệt cũ. Đối thủ trụ chân.
+54 — Vexor nhìn sang phải trong thế chờ. Ô hiệu ứng trống. Đối thủ hết bị giữ.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — GIỜ TỬ ĐIỆP
+VEXOR  /  KẾT LIỄU  /  84 KHUNG
+
+Vexor gửi cho đối thủ một đóa hồng đen. Mười hai đóa nhỏ tách khỏi nụ, hóa thành mặt đồng hồ bao quanh hắn. Trong đồng hồ cát ở giữa, từng giọt độc đi ngược từ bầu dưới lên bầu trên, mỗi lần phát tác lại kéo đối thủ cao thêm. Khi đồng hồ vỡ, Tử Điệp thoát ra, cắt chéo hai lần rồi đứng im giữa mười hai giọt đen. Vexor thu cả khoảnh khắc ấy vào một giọt, búng vỡ nó thành mười hai cây trâm. Đóa hồng đầu tiên bay trở lại tay nàng.
+
+Hướng phải, 24 khung/giây. Mốc chân (207, 357). Tọa độ tính bằng px từ góc trên trái ô Vexor, phải và xuống là chiều dương. Góc trên trái ô hiệu ứng (114, −76). Giữ nguyên gốc cả hai ô, kể cả khi Vexor bay. Trục đồng hồ đi qua x = 467. Khi hoa chạm trúng ở khung 15, mục tiêu mang dấu đồng hồ. Dấu này cho phép ba nhịp độc ở 24, 30 và 36, sau đó vỡ. Chỉ tính một lần khi vào khung trúng. Những nhịp giữ dừng cả hai lớp và đối thủ.
+
+THIỆP MỜI MÀU ĐEN
+01 — Vexor mở hai bàn tay. Một giọt nhỏ nối với nụ hồng trên tay trước bằng sợi mực mảnh. Đối thủ đứng ngoài tầm hoa.
+02 — Nàng hạ tay sau về hông. Sợi mực cong xuống, đẩy thêm độc vào nụ. Đối thủ còn tự do.
+03 — Nàng nghiêng đầu. Cánh hoa đầu tiên xòe khỏi đầu ngón, bụi đen xoay theo nụ. Đối thủ chưa bị ảnh hưởng.
+04 — Vexor khép hai ngón quanh sợi độc. Nụ lớn lên ngang tầm mắt. Đối thủ vẫn có thể né.
+05 — Nàng nâng tay sau lên. Dòng mực cong ngược về phía nụ, các cánh hoa xoay dần ra ngoài. Đối thủ chưa trúng.
+06 — Nàng nâng khuỷu trước, ngẩng mặt. Đóa hồng lên cao hơn trán, sợi độc ngắn dần. Đối thủ còn tự do.
+07 — Vexor ngả lưng, đưa hoa lên cao. Hạt mực quây thành vành quanh cánh. Đối thủ chưa bị khóa.
+08 — Nàng xoay cổ tay. Giọt dưới rút hết vào hoa, sợi dẫn tắt ở cuối khung. Đối thủ có thể lùi.
+09 — Nàng mở bàn tay, giữ bông hồng đã nở ở điểm cao nhất. Những giọt đen cuối tách khỏi cuống. Đối thủ chưa trúng.
+10 — Vexor bật vai. Hoa rời tay theo đường vòng lên trên, kéo hai dải đen và đỏ rượu. Đối thủ còn tự do.
+11 — Nàng vươn cánh tay trước, tay kia lùi ra sau. Hoa đi qua đỉnh quỹ đạo, các hạt mực quay theo. Đối thủ vẫn có thể tránh.
+12 — Nàng dồn hông tới. Bông hoa bắt đầu rơi chéo sang phải, hai vệt phía sau căng dài. Đối thủ chưa bị tác động.
+13 — Nàng giữ vai thẳng hướng đích. Hoa xoay mặt về phía người xem, lao xuống tầm vai đối thủ.
+14 — Vexor nghiêng người, xòe ngón. Hạt đen đi trước cánh hoa, báo điểm chạm ngay trên ngực. Đây là nhịp né cuối của dấu đồng hồ.
+15 — Nàng ấn bàn tay tới. Đóa hồng chạm (467, 182), bắn tóe mực đen và đặt dấu đồng hồ. GÂY SÁT THƯƠNG lần 1. Đối thủ giật lùi rồi bị kéo về trục. Giữ thêm 2 nhịp khi trúng.
+
+MƯỜI HAI BÔNG HỒNG
+16 — Vexor bắt đầu rút khuỷu. Mười hai đóa hồng nhỏ tách quanh nụ chính. Đối thủ bị ghìm giữa vành hoa.
+17 — Nàng khép ngón, hạ cổ tay. Vành hoa nở rộng và xoay ngược chiều kim đồng hồ. Đối thủ quay nhẹ cùng dấu.
+18 — Nàng đưa hai bàn tay về trước bụng. Các đoạn cung nối mười hai hoa, nụ gốc co dần. Đối thủ dừng lùi.
+19 — Vexor cúi mặt. Một đồng hồ cát nhỏ nhô lên từ nhụy, bầu dưới đã có độc đen. Đối thủ vẫn ở tâm vòng.
+20 — Nàng hạ khuỷu xuống. Khung bạc vươn dọc theo thân đối thủ, các vạch chia giờ dần lộ rõ.
+21 — Nàng ép hai tay thấp hơn. Bông hồng giữa thu gần hết, đồng hồ lớn tới khoảng 120 px. Đối thủ chùng gối.
+22 — Vexor cúi vai. Mặt đồng hồ tròn mở đủ bán kính 122 px. Khung cát cao 156 px, che dọc thân mục tiêu.
+23 — Nàng mở lòng bàn tay xuống dưới. Hai cung mực quay sát vành trong, giọt báo độc nổi ở eo đồng hồ. Đối thủ bị nén tại chỗ.
+
+ĐỘC CHẢY NGƯỢC
+24 — Vexor chùng tới điểm thấp nhất. Giọt đen ở (467, 182) lóe viền bạc đỏ. ĐỘC PHÁT TÁC lần 1. Đối thủ co bụng, hai giọt bên ngoài bắt đầu bay lên.
+25 — Nàng xoay cổ tay ngửa lên. Độc rời bầu dưới qua cổ hẹp, vạch giờ lùi một nấc nhỏ. Gót đối thủ nhấc khỏi đất.
+26 — Nàng nâng vai chậm. Một lớp đen mỏng hình thành sát đỉnh bầu trên. Hai giọt ngoài cùng nâng lên, kéo mục tiêu theo.
+27 — Vexor mở rộng hai tay. Độc đã chuyển khoảng một phần tư, những đóa hồng trượt lùi trên vành. Đối thủ bị nhấc cao hơn.
+28 — Nàng nâng tay trước, tay sau đưa ngang. Hai dòng ngoài ngang bầu dưới, hạt nhỏ tiếp tục đi lên giữa khung. Đối thủ lơ lửng.
+29 — Nàng bắt đầu rời đất. Giọt báo thứ hai tụ ở cổ đồng hồ. Đối thủ gồng vai trước nhịp tiếp.
+30 — Vexor ngả người và tách hai tay. Lượng độc trong hai bầu cân nhau, giọt lớn chớp tại (467, 161). ĐỘC PHÁT TÁC lần 2. Đối thủ giật vai trên không.
+31 — Nàng nâng ngực. Giọt báo co lại, bầu trên sẫm hơn bầu dưới. Đối thủ tiếp tục đi lên cùng tâm đồng hồ.
+32 — Nàng xoay mặt lên. Hai giọt ngoài vượt qua cổ đồng hồ, khung bạc và vòng hoa giữ cùng trục. Đối thủ gần tới đỉnh.
+33 — Vexor mở hai tay hết chiều ngang, một bàn tay chỉ lên cao. Ba phần tư độc đã dồn lên trên. Đối thủ không còn điểm tựa.
+34 — Nàng giữ mình trên không. Hai cung trong quét qua mép khung, chỉ còn ít độc dưới đáy. Đối thủ chậm dần.
+35 — Nàng hơi co ngón. Giọt báo cuối lớn dần giữa hai bầu. Hai giọt ngoài ngang vai đối thủ, thân hắn gần dừng hẳn.
+36 — Vexor bắt đầu siết tay. Giọt cuối đi qua eo tại (467, 140), bầu dưới rỗng. ĐỘC PHÁT TÁC lần 3. Đối thủ khựng ở đỉnh. Giữ thêm 1 nhịp.
+
+KÉN THỦY TINH
+37 — Vexor giật khuỷu vào trong. Hai vệt dọc chẻ đồng hồ, mười hai hoa tách khỏi khung. GÂY SÁT THƯƠNG lần 2 tại (467, 140). Dấu đồng hồ vỡ. Đối thủ ngửa lưng. Giữ thêm 2 nhịp.
+38 — Nàng thu ngón thành móc. Các mảnh đen bạc bắn tròn ra ngoài, thân Tử Điệp còn gấp kín ở tâm. Đối thủ chưa rơi.
+39 — Nàng giữ hai tay gần ngực. Hai cung ôm lấy kén hẹp, chớp ở cổ đồng hồ mờ đi. Đối thủ treo ở giữa.
+40 — Vexor xoay tay trước ra ngoài. Đầu cánh tách khỏi kén, vỏ đồng hồ tiếp tục tản ra. Đối thủ mắc trong khe cánh.
+41 — Nàng mở dần tay sau. Hai cánh trên dựng thành chữ V, đuôi cánh dưới lộ ra. Ngực đối thủ ở y = 141.
+42 — Nàng ngả nhẹ về sau. Tử Điệp dang rộng, đôi hoa văn đầu lâu hiện trên cánh đen. Hai cung ép sát hai bên mục tiêu.
+43 — Nàng mở khuỷu rộng hơn. Đuôi cánh kéo dài xuống dưới, mảnh kính ngoài cùng gần tan. Đối thủ bị ép thẳng người.
+44 — Vexor dang hai tay hết tầm. Bốn cánh đen xòe đủ, giữ đối thủ ở trục thân bướm. Vỏ kén vỡ thành những đốm cuối.
+
+HAI NHÁT CẮT
+45 — Nàng chuyển vai, kéo một tay ngang thân. Mép cánh vẽ đường chéo từ dưới trái lên trên phải trước ngực đối thủ.
+46 — Nàng lướt sang phải. Hai cánh trên nghiêng vào nhau, đường chéo dày và đen hơn. Đối thủ bị dồn về tâm.
+47 — Vexor quất tay ngang. Cánh khép theo đường chéo tại (467, 136), một nét đỏ chạy giữa lưỡi đen. GÂY SÁT THƯƠNG lần 3. Đối thủ lệch vai sang phải. Giữ thêm 1 nhịp.
+48 — Nàng đưa cánh tay qua điểm cắt. Hai mép cánh bật ngược, độc văng theo đường chéo vừa chém. Đối thủ bật sang bên rồi bị kéo lại.
+49 — Nàng xoay hông, bắt đầu thu tay. Cánh mở giữa hai dải cong, đối thủ rơi xuống vài px.
+50 — Nàng chụm ngón để hãm đà. Vết cắt đầu mỏng dần, cánh bướm xoay sang góc ngược. Đối thủ vẫn bị giữ.
+51 — Vexor lùi vai. Tử Điệp mở gần hết lần hai, dư ảnh nhát trước tách khỏi thân. Đối thủ trở lại trục.
+52 — Nàng đổi tay dẫn. Một lưỡi mới hình thành từ trên trái xuống dưới phải, cắt qua hướng đòn cũ. Đối thủ nghiêng người tránh.
+53 — Nàng kéo tay sau ra xa. Cánh trên khép lần hai, tia đỏ dồn về thân bướm. Đối thủ bị ghì ở tâm.
+54 — Vexor đẩy mạnh tay trước. Nhát chéo thứ hai xuyên (467, 141). GÂY SÁT THƯƠNG lần 4. Đối thủ gập vai sang trái. Giữ thêm 1 nhịp.
+
+GIÂY ĐỨNG YÊN
+55 — Nàng tiếp tục vươn tay. Mười hai giọt đen thay vị trí mười hai đóa hoa trên mặt đồng hồ mới. Đối thủ bắt đầu hạ chậm.
+56 — Nàng mở rộng tay còn lại. Cánh bướm bật ra, mỗi giọt đen kéo theo một vạch bạc. Đối thủ hạ cùng vành.
+57 — Nàng giữ khuỷu ngang sườn. Vết cắt thứ hai tản ra hai phía, vành giọt độc lớn dần. Đối thủ chưa được thả.
+58 — Nàng nâng tay ra hiệu dừng. Vành giọt độc gần đủ kích thước, cánh bướm trở lại đối xứng. Đối thủ chậm hẳn.
+59 — Vexor co ngón. Mười hai giọt xếp đủ vòng bán kính 129 px. Đối thủ bị treo giữa hai cánh rộng.
+60 — Nàng giữ tay ở tầm mắt. Tử Điệp gần như ngừng vỗ, tia đỏ nhỏ sáng giữa ngực. Đối thủ dừng tại (467, 157).
+61 — Nàng chỉ khép ngón thêm một chút. Cánh bướm và mười hai giọt đứng yên quanh điểm sáng. Giữ toàn cảnh thêm 3 nhịp để tạo khoảng lặng, không gây sát thương.
+62 — Nàng xoay cổ tay. Vành bắt đầu co và quay thuận, hai cánh gập vào. Đối thủ bị kéo về giữa.
+63 — Vexor ngả người, hạ độ cao. Một giọt lớn nổi trước thân bướm, vòng ngoài co nhanh hơn. Đối thủ bị kéo xuống theo.
+64 — Nàng dồn hai bàn tay về cùng hướng. Cánh dưới cuộn vào giọt, các vạch giờ áp sát đầu cánh. Đối thủ mất thêm độ cao.
+65 — Nàng duỗi hai khuỷu. Các giọt nhỏ nhập vào giọt lớn, Tử Điệp chỉ còn một bóng dọc. Đối thủ co người.
+66 — Vexor tiến vai tới trước. Gần như toàn bộ cánh và mặt số đã nằm trong một giọt mực. Ba vòng mỏng ôm lấy giọt, đối thủ bị khóa.
+67 — Nàng bật hai tay. Giọt độc căng lớn nhất, sợi đỏ nối từ tay trước tới tâm. Đối thủ sắp trở về độ cao ban đầu.
+68 — Nàng ép cổ tay về phía trước. Giọt đen co đột ngột tại (467, 182), một tia đỏ dựng dọc. Đối thủ khựng ngay trước vụ nổ.
+69 — Vexor sắp chạm đất, vung tay sau về sau lưng. Giọt co thành hạt đen, ba vòng ép sát tâm. Đối thủ vẫn ở điểm nổ.
+
+MƯỜI HAI TRÂM TANG
+70 — Nàng giẫm chân trụ, xòe mạnh bàn tay trước. Hạt độc vỡ thành mười hai trâm tỏa cùng lúc quanh hồng đen tại (467, 182). GÂY SÁT THƯƠNG kết liễu lần 5, chỉ tính một lần cho cả vòng trâm. Đối thủ khựng ở giao điểm. Giữ thêm 3 nhịp.
+71 — Nàng giữ cánh tay theo đường nổ. Mười hai mũi vươn dài, tia bạc đỏ xuyên dọc và ngang tâm. Đối thủ bị đánh văng sang phải.
+72 — Vexor chùng gối hãm lực. Vòng trâm mở tới gần cực đại, tâm nổ đứng yên. Đối thủ rời vòng theo quán tính.
+73 — Nàng hạ vai. Bảy bướm nhỏ tách khỏi hoa, các trâm bắt đầu xoay quanh tâm cũ. Đối thủ rơi dần.
+74 — Nàng co khuỷu. Chớp chữ thập biến mất, hoa hồng đen lộ rõ giữa những mũi trâm. Đối thủ chạm đất.
+75 — Nàng đứng cao hơn. Các bướm bay ra ngoài thành vòng, trâm ngắn dần. Đối thủ trượt khỏi tâm nổ.
+76 — Vexor ngửa bàn tay đón hoa. Vành trâm phai, một đóa hồng đen tách khỏi tâm. Đối thủ dừng trượt.
+77 — Nàng kéo tay về vai. Trâm đã tan hết, bướm nhỏ vẫn tản ra. Hoa bay ngược về trái theo cung cao. Đối thủ nằm ở điểm rơi.
+78 — Nàng đưa lòng bàn tay lên. Hoa đi gần nửa đường về, mấy cánh bướm ngoài rìa nhạt dần. Đối thủ hết bị giữ.
+79 — Vexor chụm hai ngón. Hoa lướt qua đỉnh cung trở về. Vòng ngoài và đàn bướm chỉ còn bóng mờ. Đối thủ còn sống có thể bắt đầu hồi phục.
+80 — Nàng nâng cằm. Đàn bướm và vòng tròn tắt cuối khung. Hoa hạ xuống gần tay trước, đối thủ không nhận thêm sát thương.
+81 — Vexor ngả vai nhẹ, đón hoa ở tầm mắt. Đóa hồng co nhỏ, kéo theo vài giọt cuối. Đối thủ còn sống bắt đầu chống tay.
+82 — Nàng khép ngón quanh đóa hoa. Hạt đen thu về đầu móng, đối thủ không còn dấu độc.
+83 — Nàng mở tay trở lại. Nụ chỉ còn một đốm nhỏ trước lòng bàn tay. Xóa đốm khi hết khung.
+84 — Vexor trở lại thế chờ nhìn sang phải. Ô hiệu ứng trống. Đối thủ chuyển sang hồi phục hoặc bị hạ theo lượng máu còn lại.

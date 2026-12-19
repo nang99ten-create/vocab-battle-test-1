@@ -1,0 +1,30 @@
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — ĐIỆP CHÂM
+
+Zhalech • Đánh thường tầm trung • 12 khung • Gợi ý 24 khung/giây
+
+Dùng chiếc quạt khép như một cây trâm. Khi đầu trâm chạm ngực, Zhalech bật quạt. Bóng con bướm trên mũi trâm vỡ thành năm cánh bướm sống, để lộ khoảng trống ngay trước mặt cô cho đòn kế tiếp.
+
+Chỉ khung 07 gây sát thương. Dừng cả hai lớp thêm 35 ms nếu trúng. Từ 01 đến 06, gắn tâm con bướm lên chóp quạt. Trong ô hiệu ứng, tâm bướm lần lượt nằm tại x = 131, 147, 163, 179, 195, 211 và y = 256. Từ 07, đặt tâm ô tại điểm chạm ở ngực rồi giữ nguyên vị trí đó trong thế giới. Nếu hụt, cho bướm bung ở giới hạn tầm đâm và bỏ phản ứng trúng đòn.
+
+Dựng hai lớp cùng số khung, hướng mặc định sang phải. Đọc từng PNG từ trái qua phải rồi xuống hàng. Mỗi ảnh động tác có 3 × 2 ô, mỗi ô 512 × 384 px, mốc chân (224, 346). Mỗi dải hiệu ứng có 3 × 1 ô, mỗi ô 512 × 512 px, mốc giữa (256, 256). Tọa độ tính từ góc trên trái của ô. Khi đổi hướng, lật đồng thời hai lớp và các điểm neo quanh trục nhân vật. Chỉ xét trúng một lần khi vào khung ghi sát thương, kể cả khi giữ hình.
+
+Mượn bóng cánh bướm · 01–04
+
+Khung 01 — Zhalech đứng nghiêng, quạt khép dựng trước ngực. Chấm tím rất nhỏ hiện trên chóp quạt. Đối thủ còn tự do.
+Khung 02 — Cô lật cổ tay, đưa quạt nằm ngang. Hai sợi tím tách ra hai bên trục quạt, để lộ một đôi cánh nhỏ.
+Khung 03 — Tay trống chỉ ngang ngực đối thủ, khuỷu cầm quạt lùi về sau. Hai sợi sáng xoắn lại, kéo bóng bướm về đúng trục đâm.
+Khung 04 — Cô chùng chân trước, giữ quạt ngang vai, tóc hất ra sau. Cánh bướm khép dọc theo mũi nhọn tối màu.
+
+Xuyên tâm · 05–08
+
+Khung 05 — Chân trước bước tới, khuỷu tay mở. Thân trâm tím dày lên, bướm bám ở đoạn trước, chưa làm đối thủ giật lùi.
+Khung 06 — Cô đổ người, vươn vai, tay còn lại văng ra sau để giữ thăng bằng. Đầu trâm lóe trắng và sắp chạm ngực.
+Khung 07 — Cánh tay duỗi thẳng hết tầm. Tia tím trắng xuyên ngang ngực, năm bóng bướm chụm vào tâm. Gây sát thương một lần, làm vai đối thủ giật ra sau và chân trượt một đoạn ngắn.
+Khung 08 — Cổ tay búng quạt xòe thẳng đứng ở cuối tầm đâm. Năm con bướm bật ra từ chỗ vừa chạm, trâm xuyên tiếp qua tâm rồi mỏng đi. Đối thủ còn trong nhịp giật lùi.
+
+Thu quạt · 09–12
+
+Khung 09 — Zhalech kéo quạt mở về phía cằm, thu vai. Đuôi trâm trôi khỏi điểm chạm, đàn bướm tách thành năm hướng. Đối thủ bắt đầu trụ lại.
+Khung 10 — Cô nâng thân và che nửa dưới khuôn mặt bằng nan quạt. Trâm tắt, chỉ còn các đường tơ nối cánh bướm với tâm cũ. Đối thủ hết choáng nhẹ.
+Khung 11 — Các nan quạt khép dần, khuỷu tay hạ xuống. Bướm bay xa hơn, thu nhỏ và rơi bụi tím. Có thể chuyển sang thế lấy đà của Nguyệt Liêm.
+Khung 12 — Cô dựng lại quạt trước ngực, tóc và vạt váy hạ theo. Đốm tím cuối cùng tan. Xóa lớp hiệu ứng khi rời khung.

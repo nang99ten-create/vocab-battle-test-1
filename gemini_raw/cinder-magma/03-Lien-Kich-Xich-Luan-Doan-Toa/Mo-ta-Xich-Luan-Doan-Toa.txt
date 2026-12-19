@@ -1,0 +1,77 @@
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — XÍCH LUÂN ĐOẠN TỎA
+
+LIÊN KÍCH  •  48 khung  •  Nhịp đề xuất 22 khung/giây
+
+Rèn một chiếc khóa ngay trong lúc đánh. Nhát rìu đầu rót kim loại nóng thành xích quấn ngang eo. Chiến binh chống rìu để tung cú đá, dùng lực căng của xích kéo đối phương trở lại rồi hất lên. Trên không, từng mắt xích nguội đi và mọc răng đá ở mặt ngoài. Cú giẫm khóa vành răng vào vị trí. Nhát chém cuối cắt chốt, giải phóng toàn bộ lực xoắn.
+
+Bảy lần gây sát thương ở 10, 18, 23, 28, 35, 41 và 44. Giữ thêm 25 ms tại 18 và 23, 40 ms tại 35 và 60 ms tại 44 khi trúng. Các răng đá quay quanh thân chỉ báo lực tích trong khóa. Không tính sát thương liên tục.
+
+Đặt tâm hiệu ứng (256, 256) trên đầu rìu lúc chạy, rộng 0,85H. Từ 07 tới 10, đưa tâm sang eo mục tiêu và mở rộng ô lên 1,52H. Từ 10 tới 43 cho tâm đi theo thân người bị khóa. Khi đối thủ khuỵu ở 35, hạ tâm xuống cùng họ. Từ 44 cố định tâm vụ vỡ. Đưa mốc chân chiến binh đi theo cung bật từ 26 tới 35, cao nhất 0,52H ở 30–31. Canh chân trụ khi chạy, đừng dịch nhân vật thêm ở lúc đã ghim rìu. Nếu đòn mở đầu trượt, không cưỡng ép đối thủ đi theo dây.
+
+Dựng hai lớp PNG cùng số khung, hướng mặc định sang phải. Đọc từ trái sang phải, hết hàng trên mới xuống hàng dưới. Ảnh động tác gồm 3 × 2 ô, mỗi ô 512 × 384 px, mốc chân (224, 353). Dải hiệu ứng gồm 3 ô ngang 512 × 512 px. Tọa độ trong hướng dẫn tính từ góc trên trái từng ô. Khi quay mặt sang trái, lật cả hai lớp và phản chiếu điểm neo. H là chiều cao nhân vật đứng thẳng trong game. Mỗi lần trúng chỉ tính một lần khi vào khung chỉ định. Khi giữ hình, dừng cả nhân vật và hiệu ứng. Các phản ứng bên dưới áp dụng khi đánh trúng. Khi hụt, tiếp tục phát động tác và để dung nham nguội đi ở điểm đã nhắm.
+
+Rót xích · 01–12
+
+Khung 01 — Chiến binh đứng trụ, rìu dựng trước vai. Hai mảnh quặng nóng lơ lửng trên hai cạnh lưỡi.
+Khung 02 — Đặt tay thứ hai lên cán, nghiêng rìu ra trước. Quặng kéo thành hai vệt đỏ ở hai phía đối diện.
+Khung 03 — Khụy gối và hạ cổ tay. Nham thạch trườn dọc hai cạnh rìu, một đầu vệt bắt đầu cong vào.
+Khung 04 — Đạp chân sau lao tới, đầu rìu hạ ngang hông. Hai vệt nóng quay quanh tâm, kéo đuôi theo đà chạy.
+Khung 05 — Bước dài, giữ cán áp bên sườn. Hai nửa vòng đỏ dày thêm và có hạt đen nổi lên ở viền.
+Khung 06 — Đổi chân, kéo rìu thấp ra sau hông, áo choàng văng ngược. Hai dải cong gần nối nhau thành vòng.
+Khung 07 — Đặt chân trước, xoay vai kéo rìu ra trái. Vòng nóng đi về vùng ngang eo đối thủ, một vệt chéo xuất hiện ở góc trên trái.
+Khung 08 — Kéo cán lên qua vai, mở rộng chân trụ. Vòng nham thạch xoáy chặt hơn, vệt chéo hạ xuống theo lưỡi.
+Khung 09 — Đưa đầu rìu hết ra sau đỉnh đầu. Dải nóng đầu tiên sắp chạm tâm, vài mắt xích xuất hiện ở nửa dưới.
+Khung 10 — Bổ chéo xuống trước ngực đối phương. Kim loại lóe trắng ở eo. Gây sát thương lần 1, ép đối thủ gập người và làm chậm đà lùi.
+Khung 11 — Lưỡi rìu tiếp tục xuống gối, hông hạ theo. Vệt chém trôi ra dưới phải, nham thạch bắt đầu phân thành từng mắt xích.
+Khung 12 — Chống một gối, đầu rìu chạm sàn bên phải. Các mắt xích còn đỏ khép quanh eo, một đoạn dây thừa nối về phía chiến binh.
+
+Lấy rìu làm trụ · 13–20
+
+Khung 13 — Dựng cán thẳng, giữ lưỡi cắm thấp. Khoen xích hoàn tất, dây nối bên trái bắt đầu căng.
+Khung 14 — Chống cả hai tay lên cán và nhấc gối khỏi sàn. Khoen nghiêng theo lực kéo, đối thủ bị giữ lại trong tầm đá.
+Khung 15 — Đẩy người lên, chuyển lực vào chân sau. Dây nhấc lên, những mảnh kim loại cuối cùng của nhát bổ nguội dần.
+Khung 16 — Co gối trước ngang bụng. Một điểm nham thạch tụ ở phía trái và thấp hơn vòng khóa, trùng hướng đạp.
+Khung 17 — Bật cẳng chân ra, lưng ngả sau, hai tay ghì cán. Vệt nóng lao chéo lên tới sát tâm xích.
+Khung 18 — Duỗi hết chân, đế giày đạp xuyên khoảng trống trước cán. Dung nham nổ ngang bụng. Gây sát thương lần 2, đẩy thân đối thủ ra xa tới khi dây căng.
+Khung 19 — Gập gối rút chân. Ánh sáng loang theo mắt xích, lực căng chặn đà văng và kéo đối thủ về gần.
+Khung 20 — Đặt chân xuống, hạ vai và kéo cán nghiêng. Vòng xích nghiêng theo rìu, một vệt sáng thứ hai bắt đầu từ dưới.
+
+Bẩy tung · 21–24
+
+Khung 21 — Bẩy đầu rìu lên từ sát chân. Luồng đỏ bật từ đáy khoen, đối thủ kiễng gót.
+Khung 22 — Kéo cán chéo qua trước ngực, chân trụ duỗi. Vệt dung nham lướt lên qua gối đối thủ và chạm sát vòng xích.
+Khung 23 — Hất cả hai tay qua đầu. Lưỡi nóng xuyên từ dưới lên giữa khoen. Gây sát thương lần 3, hất đối thủ rời mặt sàn.
+Khung 24 — Đứng trên mũi chân giữ rìu cao. Vòng xích trượt theo thân mục tiêu đang lên, đuôi chém dần đứt đoạn.
+
+Tôi răng đá trên không · 25–36
+
+Khung 25 — Thu nhanh cán về trước thân để lấy đà nhảy. Các mấu đen đầu tiên nhô khỏi vòng khóa. Chân đối thủ đã cao khoảng 0,45H.
+Khung 26 — Đạp chân bật lên, một gối co, rìu giơ chéo. Tám mấu ép dẹt thành răng, sợi xích căng ngang vành.
+Khung 27 — Kéo lưỡi qua vai, xoay ngực giữa không trung. Đường chém ngắn từ trái chạy vào vành trên, đối thủ tới đỉnh cú hất.
+Khung 28 — Phóng rìu về phải bằng hai tay. Đường nóng xuyên chéo qua vành. Gây sát thương lần 4, bẻ vai đối thủ xuống và làm bánh răng xoay nhanh.
+Khung 29 — Hạ mũi rìu qua chân trước. Vệt chém rời tâm, các răng đá mang theo mảnh vụn quay xuống dưới.
+Khung 30 — Co hai gối, kéo cán về bụng. Vòng xích nghiêng ngược chiều, giữ đối thủ lơ lửng thêm một nhịp.
+Khung 31 — Xoay lưng, áo choàng trải ra sau, cán nằm ngang vai. Các răng xoay qua đỉnh, lõi từ cú trước nguội dần.
+Khung 32 — Đưa rìu lên quá đầu, chân trước co lại. Một vệt nóng dọc xuất hiện ở đầu trên vành, báo hướng bổ tiếp theo.
+Khung 33 — Giữ rìu cao, mở thân hướng sang phải. Đường nóng dài tới mép xích, kéo vành nghiêng theo chiều rơi.
+Khung 34 — Duỗi người lao xuống, hai tay bắt đầu kéo lưỡi qua trán. Nham thạch dồn về trục đứng, đối thủ bị kéo lại dưới lưỡi.
+Khung 35 — Bổ thẳng xuống và đặt chân trụ. Ánh trắng rạch từ vai qua tâm khóa. Gây sát thương lần 5, đóng đối thủ về sát mặt sàn.
+Khung 36 — Chùng một gối, lưỡi xuống sát chân trước. Dòng nóng xuyên khỏi đáy vòng, đối thủ khuỵu gối trong vành răng.
+
+Khóa rồi chặt · 37–44
+
+Khung 37 — Nhấc đầu rìu khỏi mặt sàn, hạ cán ngang đùi. Bánh răng vẫn quay quanh xích, tâm đỏ hạ theo thân đối thủ.
+Khung 38 — Đẩy người đứng dần. Một vòng dung nham dẹt xuất hiện dưới khoen chính, ngay phía chân trụ.
+Khung 39 — Nâng rìu ngang bụng và dịch trọng lượng ra sau. Vòng dưới lan rộng, hai vành sắp thẳng trục.
+Khung 40 — Nhấc gối trước thật cao, kéo rìu sát ngực. Răng đá quay qua vị trí khóa, vòng dưới gần chạm mắt xích.
+Khung 41 — Giẫm mạnh xuống. Lửa bật ngược từ dưới khóa, ghim bánh răng tại chỗ. Gây sát thương lần 6, khiến đối thủ cúi thấp hơn.
+Khung 42 — Xoay hông và kéo rìu ra phía sau. Vành răng ngừng nở, một vạch nóng ngang chuẩn bị cắt chốt.
+Khung 43 — Quay lưng nửa vòng, áo choàng quét theo. Vành co nhanh về tâm, dây nối đứt khỏi mép trái. Giữ đối thủ trong tầm chém.
+Khung 44 — Vung ngang hết tầm, hạ trọng tâm về chân trước. Lưỡi rìu chặt đúng chốt nóng ở giữa. Gây sát thương lần 7, phá toàn bộ vòng khóa và đánh văng mục tiêu sang phải.
+
+Tháo lực · 45–48
+
+Khung 45 — Hạ lưỡi theo quán tính, thân còn nghiêng. Từng đoạn xích bung khỏi tâm và kéo theo răng đá, đối thủ rời vùng nổ.
+Khung 46 — Thu hai khuỷu, dựng cán chéo. Những khoen rời tiếp tục bay, lõi còn đỏ nhưng không giữ mục tiêu.
+Khung 47 — Đứng vững, nhấc rìu lên cạnh vai. Mảnh đá tắt dần, đối thủ chạm đất theo quỹ đạo đẩy lùi.
+Khung 48 — Trở về tư thế canh giữ với rìu thẳng đứng. Xóa các mắt xích còn lại và trả quyền điều khiển.

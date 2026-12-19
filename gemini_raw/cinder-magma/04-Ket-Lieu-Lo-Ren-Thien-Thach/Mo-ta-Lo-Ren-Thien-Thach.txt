@@ -1,0 +1,97 @@
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — LÒ RÈN THIÊN THẠCH
+
+KẾT LIỄU  •  60 khung  •  Nhịp đề xuất 20 khung/giây
+
+Biến trận địa thành một lò rèn theo nhịp tay của chiến binh. Nhát rìu đầu mở mạch dung nham. Đá núi lửa nguội từ ngoài vào trong, dựng thành khuôn ôm lấy đối thủ. Hai má ép treo bên hông khuôn chuyển động theo bàn tay trống. Cú đấm đầu tiên ép ra một lõi hình thoi giống viên đá trên giáp ngực. Chiến binh thu rìu, bật lên rồi bổ chính xác đường nứt xuyên qua lõi. Khối đá tách thành hai nửa trước khi dung nham thoát ra.
+
+Ba lần gây sát thương ở 10, 24 và 46. Giữ thêm 40 ms ở 10, 60 ms ở 24, ngưng 70 ms trên đỉnh nhảy ở 39 rồi giữ thêm 100 ms khi rìu bổ tách khuôn ở 46. Các nhịp 47–60 là hậu chấn và thu thế. Chỉ ghi nhận kết liễu ở lần thứ ba.
+
+Chọn tâm khuôn tại chân đối thủ lúc bắt đầu. Từ 01–09, đặt mốc (256, 368) của ô nhỏ tại tâm khuôn, chiều rộng 1,66H. Từ 10–54, mỗi khung hiệu ứng là một PNG riêng 1920 × 960 px. Đặt mốc (960, 766) tại tâm khuôn và hiển thị rộng khoảng 4,4H để phần khuôn giữa cao khoảng 1,28H. Từ 55–60 quay về ô nhỏ và mốc ban đầu. Ưu tiên vẽ theo thứ tự sàn, đối thủ, khuôn, chiến binh. Khi trúng, giữ chân đối thủ trong khuôn tới lúc vỡ. Nếu hụt, để khuôn đóng vào khoảng trống.
+
+Từ 10 tới 24 giữ chiến binh ở mép trái khuôn. Động tác gọi rìu về tay sau đã nằm trong 22–25, không vẽ thêm rìu. Từ 34, nâng mốc chân chiến binh theo cung nhảy, đỉnh cao khoảng 1,05H tại 38–39. Hạ mạnh ở 42–45. Căn lưỡi rìu vào đường giữa khuôn khi tiếp đất, gần điểm (353, 323) trong ô nhân vật 46. Giữ phần thân lệch sang trái để thấy hai mảnh khuôn tách ra.
+
+Dựng hai lớp PNG cùng số khung, hướng mặc định sang phải. Đọc từ trái sang phải, hết hàng trên mới xuống hàng dưới. Ảnh động tác gồm 3 × 2 ô, mỗi ô 512 × 384 px, mốc chân (224, 353). Dải hiệu ứng gồm 3 ô ngang 512 × 512 px. Tọa độ trong hướng dẫn tính từ góc trên trái từng ô. Khi quay mặt sang trái, lật cả hai lớp và phản chiếu điểm neo. H là chiều cao nhân vật đứng thẳng trong game. Mỗi lần trúng chỉ tính một lần khi vào khung chỉ định. Khi giữ hình, dừng cả nhân vật và hiệu ứng. Các phản ứng bên dưới áp dụng khi đánh trúng. Khi hụt, tiếp tục phát động tác và để dung nham nguội đi ở điểm đã nhắm.
+
+Mở mạch · 01–10
+
+Khung 01 — Chiến binh đứng yên, buông đầu rìu gần sàn. Một chấm đỏ xuất hiện dưới chân mục tiêu.
+Khung 02 — Dùng cổ tay nâng đầu rìu ngang hông. Vệt đỏ lan ra hai bên, vài hạt than bật lên từ tâm.
+Khung 03 — Dựng rìu thẳng cạnh mặt, tay kia nắm cán. Những nét nứt đầu tiên tạo thành hình sao dẹt.
+Khung 04 — Đưa rìu chéo về trước, kiểm tra khoảng cách. Một viền lửa mỏng chạy quanh đầu các nhánh nứt.
+Khung 05 — Nâng chân trước, hai tay giữ cán chéo. Miệng nứt dài ra, đá đen nổi giữa những đường nóng.
+Khung 06 — Bước rộng, ép chân trụ xuống. Vòng đỏ khép dưới chân đối thủ, không kéo họ về tâm nếu đã né.
+Khung 07 — Kéo rìu qua vai, hai cánh tay gập lại. Nham thạch chạy từ mép vòng ngược về điểm giữa.
+Khung 08 — Ngửa thân, đưa rìu lên hết tầm sau đầu. Lõi sáng dày hơn, vụn than bắn lên quanh vòng.
+Khung 09 — Hạ vai, xoay cán từ sau gáy qua đỉnh đầu. Các khe nứt đồng loạt sáng vàng ngay trước nhịp bổ.
+Khung 10 — Đập lưỡi rìu sát chân trước. Mở lớp rộng, chớp nóng xé chéo qua tâm và hai hàng lửa bật lên. Gây sát thương lần 1, làm đối thủ mất trụ và giữ họ ở tâm khuôn.
+
+Đúc khuôn đá · 11–20
+
+Khung 11 — Hạ một gối, giữ cán dựng lên. Ánh chớp hạ thấp, mảnh đá bắn về hai phía, đối thủ chùng gối.
+Khung 12 — Cúi đầu tì vai lên cán. Hai mạch nóng trườn ra từ vành dưới, gờ đá đầu tiên nổi ngang mắt cá.
+Khung 13 — Chống tay trên đầu cán, lưng còn thấp. Hai dòng dung nham bẻ lên, để lộ mặt khuôn mỏng quanh cẳng chân.
+Khung 14 — Ngẩng đầu và nhấc đầu gối sau. Đá đen kết thành hai cạnh bên, ánh sáng của vết bổ rút xuống dưới.
+Khung 15 — Đứng dậy từng bước, giữ rìu cắm thẳng. Mặt khuôn lên tới gối, hai khối kim loại nhỏ có lõi cam tách khỏi dòng chảy.
+Khung 16 — Thẳng lưng và nới tay khỏi cán. Hai khối bên sườn nở thành má ép, phần tối ở giữa lên tới đùi.
+Khung 17 — Rời tay khỏi rìu, mở lòng bàn tay ngang bụng. Cán rìu tự đứng tại chỗ. Khuôn dâng ngang eo, hai má ép đối xứng qua người bị giữ.
+Khung 18 — Nâng bàn tay tới ngực. Mặt khuôn sẫm lại từ dưới lên, hai dòng nóng vẫn tiếp nham thạch vào hai bên.
+Khung 19 — Nâng bàn tay lên ngang mắt, xòe ngón. Một đai đá khóa phần dưới, mép trên của khuôn vươn ngang vai.
+Khung 20 — Đưa bàn tay lên cao nhất, ngước nhìn. Hai má ép mở hết bề ngang, đai thứ hai khép lại. Phần đỉnh bắt đầu phủ lên đầu đối thủ.
+
+Cú đấm đóng khuôn · 21–24
+
+Khung 21 — Siết bàn tay thành nắm đấm trên cao. Đai thứ ba xuất hiện, ba đường đai cùng ghì mặt khuôn. Hai má ép còn cách nhau một khoảng.
+Khung 22 — Rút nắm đấm sát ngực. Cây rìu bật khỏi điểm cắm và bắt đầu trượt về phía tay sau. Hai má ép đồng thời lao vào.
+Khung 23 — Phóng nắm đấm về trước. Rìu lướt ngang trước hai chân, má ép chỉ còn một khe nhỏ với vỏ đá. Đối thủ bị che trong lớp khuôn vừa đóng.
+Khung 24 — Duỗi thẳng cánh tay, tay sau đón cán. Hai má ép dập cùng lúc vào khuôn, hai chớp trắng nối thành vạch ngang. Gây sát thương lần 2 duy nhất, ép mục tiêu chặt trong vỏ đá.
+
+Rèn điểm yếu · 25–33
+
+Khung 25 — Thu nắm đấm nửa chừng, tay sau nắm rìu cạnh bắp chân. Quầng sáng hai bên rút lại, một đường cam tách từ đỉnh khuôn.
+Khung 26 — Đưa nắm đấm về giáp ngực. Đường nứt phân thành hai nhánh ngắn, đá vụn rơi khỏi mặt ép.
+Khung 27 — Cúi người, đặt cả hai tay lên cán. Hai vết rạn bò qua đai thứ nhất, tâm khuôn dần đỏ.
+Khung 28 — Nhấc lưỡi khỏi chân, xoay cán ngang bụng. Ánh va đập biến mất gần hết, một mảng đá phẳng lộ ra giữa hai đai.
+Khung 29 — Vặn hông và kéo đầu rìu thấp sang trái. Một lõi hình thoi nhỏ sáng lên trong mặt đá, cùng hình với viên đá trên ngực.
+Khung 30 — Quay lưng, choàng áo quét ngang. Lõi hình thoi tách thêm viền đỏ, hai nhánh nứt mở xuôi theo cạnh lõi.
+Khung 31 — Quay lại hướng phải, kéo rìu lên vai. Ánh vàng chạy qua đai giữa và dội vào viên lõi.
+Khung 32 — Hạ người thật thấp, giữ rìu ở sau hông. Lõi lớn hơn, tâm chuyển từ đỏ sang cam. Vết nứt vượt qua nửa dưới khuôn.
+Khung 33 — Dồn lực vào chân trước, đưa vai về hướng điểm yếu. Hình thoi sáng xuyên qua cả ba đai, đối thủ vẫn bị khóa bên trong.
+
+Lấy độ cao · 34–39
+
+Khung 34 — Bật khỏi mặt sàn, co gối trước và kéo cán ngang qua vai. Hai má ép bắt đầu nhả, lõi tiếp tục nở.
+Khung 35 — Kéo rìu qua đỉnh đầu khi thân bay cao. Hai dòng nham thạch ở ngoài khuôn đổi chiều, kéo vệt nóng từ dưới lên.
+Khung 36 — Co cả hai chân, giữ hai bàn tay gần nhau. Đỉnh và đáy lõi sáng trắng, các mảnh đá chạy theo hai dòng xiên.
+Khung 37 — Mở thân giữa không trung, kéo đầu rìu qua sau vai. Hai má ép nhỏ lại, nham thạch dâng qua đai giữa.
+Khung 38 — Cuộn người, nâng gối lên gần ngực. Hai đường nóng lên tới vai khuôn, những vết nứt nhỏ mở ngang về hai phía.
+Khung 39 — Đạt đỉnh nhảy, khóa hai khuỷu phía trên đầu. Ngưng thêm 70 ms. Hai mép dòng nóng gần gặp nhau trên đỉnh, lõi nằm đúng dưới quỹ đạo rìu.
+
+Bổ tách lõi · 40–46
+
+Khung 40 — Mở chân, chuyển trọng tâm về trước. Một vạch nham thạch thẳng đứng xuất hiện trên đỉnh khuôn giữa hai dòng đi lên.
+Khung 41 — Duỗi thân, bắt đầu rơi với rìu còn ở trên cao. Tia dọc xuyên qua phần trên cùng của vỏ, các đai nứt về hai bên.
+Khung 42 — Kéo vai lao chéo xuống. Hai má ép gần rút hết, tia dọc đi tới cạnh trên viên lõi.
+Khung 43 — Quật cán qua trán, chân trước duỗi ra đón đất. Lõi bị cắt tới giữa, vỏ đen lóe sáng dọc đường chém.
+Khung 44 — Lao thấp, cánh tay đưa lưỡi tới sát mặt sàn. Đường vàng xuyên qua cạnh dưới lõi, má ép đã biến mất.
+Khung 45 — Đặt chân trước, ghìm lưỡi xuống và dồn trọng lượng cơ thể theo cán. Vết nứt chạm đáy khuôn, hai nửa còn nối nhau bằng một đường đỏ duy nhất.
+Khung 46 — Sụp một gối và dồn lực cuối vào đầu rìu. Một vệt trắng bổ dọc từ đỉnh tới đáy, khối đá tách thành hai nửa. Gây sát thương lần 3 và xử lý kết liễu. Giữ cả hai lớp thêm 100 ms cho thấy rõ khoảnh khắc tách đôi.
+
+Phá khuôn · 47–54
+
+Khung 47 — Hạ vai sâu thêm, hai tay ghì cán rìu. Hai mảnh vỏ trượt xa nhau, dung nham trào lên từ khe giữa. Giải phóng mục tiêu khỏi khóa, cho ngã hoặc văng theo trạng thái trận đấu.
+Khung 48 — Cúi đầu, lưng trĩu theo quán tính. Hai khối đá vỡ thành nhiều mảng, các cung dung nham văng cao, phần giữa chuyển từ trắng sang vàng.
+Khung 49 — Tì người lên cán đã dựng thẳng. Vụ phun đạt bề ngang lớn nhất, một vành xung kích lan sát sàn. Không ghi nhận lần trúng mới.
+Khung 50 — Nâng đầu và thả lỏng vai. Các khối vỏ lớn biến mất, chỉ còn đá vụn đỏ rực rơi ở rìa hai cung.
+Khung 51 — Chống chân đứng lên nửa chừng, vẫn giữ đầu rìu thấp. Cột lửa ở tâm giảm chiều cao, vệt xiên bắt đầu vỡ thành giọt.
+Khung 52 — Thẳng lưng hơn, trượt tay xuống dọc cán. Vành ngoài mờ đi, vụn đá hóa thành than và rơi xuống vùng nứt.
+Khung 53 — Kéo cán nghiêng, chuẩn bị nhấc rìu. Các tia nóng đứt thành đoạn, khoảng trống giữa vùng phun lộ ra.
+Khung 54 — Nhấc lưỡi nhích khỏi tâm, xoay ra phía trước. Dòng nham thạch co về chân khuôn, lớp hiệu ứng rộng kết thúc ở vành lửa thấp.
+
+Vác rìu rời lò · 55–60
+
+Khung 55 — Đưa rìu ngang hông, mở rộng thế đứng. Chuyển sang ô nhỏ, khóa vành lửa cuối ở vị trí khuôn ban đầu.
+Khung 56 — Vác rìu lên vai, thân đứng thẳng. Vệt nứt rút về tâm, lửa hạ thấp còn một cụm.
+Khung 57 — Giữ rìu trên vai thêm một nhịp, nhìn sang phải. Than nóng giảm sáng, những đầu mạch ngoài cùng tắt trước.
+Khung 58 — Xoay cán đưa lưỡi về phía trước. Vòng dung nham thu về gần bằng chiều rộng một bàn chân.
+Khung 59 — Dựng rìu cạnh thân, hạ bàn tay còn lại. Vòng đỏ chỉ còn vài mảnh than và đốm vàng.
+Khung 60 — Về thế thủ, áo choàng hạ sau vai. Xóa hạt sáng cuối cùng và kết thúc chiêu, không để lại mảng nền trên bản đồ.

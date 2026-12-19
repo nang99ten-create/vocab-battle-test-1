@@ -1,0 +1,270 @@
+﻿III. MÔ TẢ CHI TIẾT CHIÊU THỨC — ĐINH HỒN
+VOLHAAD  /  ĐÁNH THƯỜNG 1  /  12 KHUNG
+
+Volhaad bắn một mũi đinh có ngạnh vào ngực đối thủ. Hắn chỉ cần giật cổ tay để kéo kẻ bỏ chạy trở lại tầm đánh. Khoảnh khắc đáng sợ nhất là khi sợi xích căng lên mà hắn đã đứng thẳng, ung dung chờ con mồi trượt tới.
+
+Hướng phải, 24 khung/giây. Tính bằng px từ góc trên trái ô động tác, sang phải và xuống là chiều dương. Mốc giữa hai chân (197, 354). Đặt góc trên trái ô hiệu ứng tại (106, −80). Khi trúng, dừng cả hai lớp và mục tiêu trong nhịp giữ hình. Chỉ tính đòn ở lần chạm đầu. Nếu hụt, xích thu về một mình.
+
+RÈN ĐINH TRONG LÒNG TAY
+01 — Volhaad ngửa tay trước. Một đốm lam xoáy trên đầu ngón, đối thủ còn tự do.
+02 — Hắn khép bàn tay, thu khuỷu sát sườn. Đầu đinh lộ ra giữa vòng sáng, còn xa đối thủ.
+03 — Hắn lùi hông, chùng hai gối. Ngạnh đinh mở về hai phía, mũi nhắm vào ngực đối thủ.
+04 — Vai hắn ngả ra sau, tay còn lại nắm chặt. Đinh dài hết lòng bàn tay, đối thủ còn có thể né.
+
+ĐÓNG ĐINH
+05 — Volhaad đạp chân sau, lao vai tới. Đinh rời tay qua (404, 145), kéo chuỗi mắt xích theo sau. Đối thủ chưa trúng.
+06 — Hắn duỗi khuỷu, áo choàng văng ngược. Mũi đinh hạ đến (430, 166), sát vạt áo đối thủ.
+07 — Hắn ghìm cánh tay ngang ngực. Đinh cắm vào (458, 177), lóe một ngôi sao dài theo hướng đâm. GÂY SÁT THƯƠNG. Ngực đối thủ bật ngửa. Giữ thêm 1 nhịp.
+08 — Volhaad siết tay, rút vai trước. Vòng ngạnh xoay tại vết đâm, xích căng hết cỡ. Đối thủ khựng lại giữa đà ngửa.
+
+ĐÒI MỒI
+09 — Hắn giật khuỷu về sườn. Đinh kéo tâm ngực đối thủ tới (415, 170), gót chân trượt sang trái.
+10 — Hắn ngả người, tay kia đón trước ngực. Vòng ngạnh khép tại (392, 163). Đối thủ chúi về phía hắn, dừng ở cự ly gần.
+11 — Hắn nới vai. Đinh tuột ra, xích chùng thành sóng và rút về gần bàn tay. Đối thủ tìm lại thăng bằng.
+12 — Volhaad mở tay về thế chờ. Mẩu xích cuối tan trên ngón, vết sáng tại ngực đối thủ tắt. Xóa lớp hiệu ứng cuối khung, giữ vị trí vừa kéo tới.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — LỆNH QUỲ
+VOLHAAD  /  ĐÁNH THƯỜNG 2  /  18 KHUNG
+
+Volhaad kéo một bàn tay giáp khổng lồ ra khỏi ấn tròn trên cao. Khi hắn hạ tay, bàn tay ma ấn vai kẻ địch xuống. Vòng sáng dưới chân chỉ xuất hiện khi mệnh lệnh đã chạm người.
+
+Hướng phải, 24 khung/giây. Tọa độ px từ góc trên trái ô động tác, phải và xuống là chiều dương. Mốc chân (197, 354), góc trên trái ô hiệu ứng (106, −80). Chốt trục x = 458 khi ấn mở, cho phép né ngang trước khi chạm. Nếu trúng, dừng cả hai lớp và đối thủ ở nhịp giữ hình, không tính lại sát thương.
+
+RA LỆNH
+01 — Volhaad xòe tay ngang mặt. Một vòng lam nổi trên ngón tay, đối thủ vẫn di chuyển được.
+02 — Hắn chùng chân, đưa tay kia lên. Vòng sáng cuộn vào nắm tay trước, chưa tác động tới đích.
+03 — Hắn lùi vai, ngước mắt. Một sợi sáng cong từ tay tới ấn nhỏ tại (458, 38) trên đầu đối thủ.
+04 — Hắn nâng khuỷu, ấn tách thành hai vành quay ngược nhau. Đối thủ còn khoảng trống để lách ngang.
+05 — Volhaad dựng cánh tay. Đầu móng đầu tiên thò khỏi ấn ở y = 47, ngay trên đường đứng của đối thủ.
+06 — Hắn thẳng gối, ngửa cổ. Miệng ấn mở rộng, các ngón giáp tách dần trên cao. Đối thủ chưa bị giữ.
+07 — Hắn nâng tay quá trán, hạ tay kia để lấy thăng bằng. Cổ tay ma hiện rõ, móng chĩa xuống đầu đối thủ.
+08 — Hắn xoay vai ra sau. Bàn tay ma lớn dần ở y = 70, hai dải sáng nối nó với vành ấn. Đối thủ còn tự do.
+09 — Hắn ngửa người hết đà. Bàn tay treo ở y = 82, năm ngón ôm khoảng trống trên vai mục tiêu.
+
+ÉP QUỲ
+10 — Hắn quật tay về trước. Sợi điều khiển đứt, vuốt giáp rơi qua y = 123. Đây là lúc cuối để thoát khỏi trục ấn.
+11 — Volhaad gập vai, chém tay xuống. Chớp dọc xuyên qua (458, 192), vòng đầu tiên hiện sát chân. GÂY SÁT THƯƠNG. Hai vai đối thủ sụp xuống. Giữ thêm 2 nhịp.
+12 — Hắn khuỵu sâu nhất. Vuốt giáp phủ lưng, đẩy ngực đối thủ tới (458, 268). Hai đầu gối chạm đất, hai gợn sáng tách ra.
+13 — Hắn bắt đầu nâng vai. Bàn tay ma vẫn đè ở y = 274, các tia tản khỏi lưng đối thủ đang quỳ.
+14 — Hắn thu khuỷu. Ngón giáp co lại, dây sáng mỏng dần, đối thủ chống tay trước người.
+15 — Hắn duỗi chân trước. Bàn tay ma thu nhỏ ở y = 289, miệng ấn khép theo. Đối thủ hết bị ghì.
+
+THU ẤN
+16 — Volhaad thẳng lưng. Xóa bàn tay và ấn trên cao, chỉ còn tia mảnh và gợn lam ở y = 330 và 340. Đối thủ ngẩng đầu.
+17 — Hắn trả vai về giữa. Hai gợn tỏa rộng, tia cuối rời vai đối thủ đang nhấc một gối.
+18 — Hắn mở lại thế chờ. Vành sáng sát chân tan hết vào cuối khung. Đối thủ lấy lại quyền di chuyển.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — BA KHÓA NGỤC HỒN
+VOLHAAD  /  LIÊN KÍCH  /  60 KHUNG
+
+Volhaad khóa lần lượt thân dưới, lồng ngực và cổ đối thủ. Ba ổ khóa treo con mồi lên không. Hắn vặn một chìa duy nhất để mở cả ba, thả những linh hồn bên trong. Ba hồn hợp thành đầu rồng, ngoạm lấy kẻ vừa được thả và quật xuống.
+
+Hướng phải, 24 khung/giây. Tọa độ px từ góc trên trái ô động tác, phải và xuống là chiều dương. Mốc chân (197, 354), giữ nguyên gốc ô kể cả lúc bay. Góc trên trái ô hiệu ứng (106, −80). Tâm bắt mục tiêu nằm trên x = 458. Các mốc y dưới đây bám theo điểm bị kéo trên thân, không căn lại theo từng ổ khóa. Khi trúng, dừng đồng thời nhân vật, mục tiêu và hiệu ứng trong nhịp giữ hình. Mỗi lần chạm chỉ tính một lần.
+
+KHÓA THỨ NHẤT • CHẶN ĐƯỜNG LÙI
+01 — Volhaad hạ bàn tay gần máy quay. Một đốm xanh hiện ngang đai giáp, đối thủ còn tự do.
+02 — Hắn rút hông, vòng sáng theo cổ tay trượt thấp xuống. Đối thủ chưa bị khóa.
+03 — Hắn gập gối, nắm tay xa máy quay. Các hạt sáng tụ vào lòng tay thấp, nhắm dưới thắt lưng đối thủ.
+04 — Hắn ngồi sâu vào chân sau. Vòng xoáy mở ở sát đùi, đối thủ vẫn có thể lùi.
+05 — Hắn siết bàn tay thấp, xoay vai tới. Vòng sáng căng tròn trước khi phóng, chưa chạm đích.
+06 — Hắn đẩy tay thấp ra trước. Một móc xích lao theo cung võng xuống, đối thủ còn tránh được.
+07 — Hắn duỗi thêm khuỷu, vạt áo cuộn về sau. Móc lướt qua điểm thấp nhất, hướng lên bụng đối thủ.
+08 — Hắn dồn người lên gối trước. Ngạnh ngóc lên, sợi xích nối từ găng tới sát hông đối thủ.
+09 — Volhaad ghìm mạnh vai. Khóa thứ nhất bật sáng ở (458, 223). GÂY SÁT THƯƠNG. Đối thủ gập bụng, chân sau bị giữ. Giữ thêm 1 nhịp.
+
+KHÓA THỨ HAI • KÉO THẲNG NGƯỜI
+10 — Hắn siết tay vừa phóng, rút tay kia lên. Ổ khóa trượt xuống dưới tâm chạm, ánh mới hình thành ở tay kia. Đối thủ bị giật lên.
+11 — Hắn nâng cẳng tay gần, xích căng chéo. Một vệt cong kéo qua ổ khóa dưới, đối thủ kiễng chân.
+12 — Hắn thẳng dần lưng. Tâm kéo lên y = 187, hạt sáng thứ hai dồn trên tay cao. Đối thủ bị kéo thẳng bụng.
+13 — Hắn xoay ngực, tay gần thu về. Dây thứ nhất nhạt đi, ổ khóa treo lại dưới thân địch.
+14 — Hắn hất cổ tay cao. Móc thứ hai vọt theo cung lồi lên trên, dây cũ sắp tan. Đối thủ chưa chạm đất.
+15 — Hắn ngả vai lấy đà, tay vừa rút vung ra sau. Dây thứ nhất biến mất, móc mới vòng qua phía trên ngực đối thủ.
+16 — Hắn đẩy vai tới, kéo thẳng đoạn xích mới. Đầu móc bổ từ trên xuống, đối thủ bị treo ngang tầm đâm.
+17 — Hắn duỗi tay cao. Một chớp kép khép tại (458, 167), khóa thứ hai sập vào ngực. GÂY SÁT THƯƠNG. Lưng địch bật cong. Giữ thêm 1 nhịp.
+
+KHÓA THỨ BA • NHẤC KHỎI MẶT ĐẤT
+18 — Volhaad xoay tay gần trở lại. Điểm sáng thứ ba nhen giữa hai tay, khóa ngực dịch sang trái. Đối thủ chao theo.
+19 — Hắn khép tay xa, ghìm tay gần trước sườn. Dây thứ hai kéo chếch lên, vai địch xoay theo vòng khóa.
+20 — Hắn nhấc cả hai khuỷu. Hai ổ khóa vẽ hai cung riêng quanh đối thủ đang lơ lửng.
+21 — Hắn chùng xuống để đổi lực. Điểm sáng giữa hai tay nén lại, tâm giữ hạ nhẹ tới y = 172.
+22 — Hắn ép hai nắm tay về trước. Móc cuối phóng từ khoảng giữa, lướt cao hơn móc đầu. Địch bị kéo ngược lên.
+23 — Hắn rướn ngực, hai cánh tay tiến sát nhau. Dây thứ hai tắt, móc cuối hướng tới cổ đối thủ.
+24 — Hắn nâng cằm. Xích cuối duỗi gần thẳng, hai ổ cũ vòng sang hai bên. Đối thủ ngửa cổ.
+25 — Hắn mở cả hai tay chếch lên. Chớp sáu cánh khóa ở (458, 136), ba đoạn xích nối thành tam giác. GÂY SÁT THƯƠNG. Toàn thân địch nảy lên. Giữ thêm 1 nhịp.
+
+CHÌA KHÓA DUY NHẤT
+26 — Hắn giương cánh tay theo đà móc. Ba cạnh tăng sáng, tam giác bắt đầu quay, kéo địch cao thêm.
+27 — Hắn co chân rời đất, siết tay trên. Dây cuối giữ tam giác từ phía trái, chân đối thủ buông thõng.
+28 — Hắn bay lên, xoay hai khuỷu ra ngoài. Các khóa mở rộng quỹ đạo, đưa mục tiêu sát đỉnh đường bay.
+29 — Hắn giữ nắm tay trên cao. Chìa bạc hiện tại găng, ba khóa cách tâm 57 px. Đối thủ treo ở (458, 113).
+30 — Hắn thu cánh tay gần ngang thân. Dây kéo cuối mờ đi, mũi chìa bắt đầu trượt về tam giác. Địch bị giữ giữa ba cạnh.
+31 — Hắn ngả vai, siết tay gần. Dây kéo biến mất, chìa xoay dần về ngang. Đối thủ bị bó hai vai.
+32 — Hắn co khuỷu lấy đà giữa không trung. Mũi chìa đi nửa đường, ba ổ khóa tiếp tục ép vào sườn địch.
+33 — Hắn lùi ngực hết tầm. Chìa nghiêng xuống, tam giác co nhỏ quanh ngực đối thủ.
+34 — Hắn xoay hông về phía trước, nắm chặt cả hai tay. Mũi chìa chạm mép tam giác, địch bị ghì cứng.
+35 — Volhaad đấm thẳng và vặn cổ tay. Chìa xuyên tâm (458, 112), ba ổ khóa bật mở cùng lúc. GÂY SÁT THƯƠNG. Địch giật mạnh giữa không trung. Giữ thêm 2 nhịp.
+
+THẢ HỒN
+36 — Hắn rướn vai theo chìa. Ba linh hồn tách khỏi ánh chớp, khóa và chìa nhạt đi. Đối thủ vừa thoát xích.
+37 — Hắn xòe tay, vạt áo bốc cao. Những đoạn xích cuối tan trong xoáy hồn, địch bắt đầu rơi.
+38 — Hắn mở rộng hai cánh tay. Xóa chìa và ổ khóa, ba hồn chạy thành vòng quanh đối thủ.
+39 — Hắn nâng tay chỉ hướng. Vòng hồn rộng nhất, ba đuôi sáng quét quanh người địch đang rơi chậm.
+40 — Hắn thả tay gần ra sau. Các linh hồn đổi vị trí trên vòng, chặn hai bên đường rơi của đối thủ.
+41 — Hắn xoay cổ tay cao, thân bớt nghiêng. Vệt khóa vỡ cuối biến mất, xoáy hồn ép sát địch.
+42 — Hắn kéo vai về sau. Ba vệt cong thu bán kính, đối thủ hạ tới y = 128.
+43 — Hắn cong người lấy đà. Hai dải lam từ giáp ngực gặp nhau tại (339, 85), phác ra mõm rồng bên trái địch.
+44 — Hắn siết găng, thu tay qua ngực. Đầu rồng rõ dần, ba hồn co thành cụm sát mục tiêu.
+45 — Hắn hạ khuỷu. Ba bóng hồn nhập vào luồng sáng trước mõm rồng, địch rơi vào tầm ngoạm.
+
+LONG HÀM ĐOẠT MỆNH
+46 — Volhaad chúi vai, đẩy hai bàn tay ra. Rồng hiện trọn ở (402, 98), há miệng phía trên đối thủ tại y = 156.
+47 — Hắn lao nửa thân trên tới. Hai dải sáng căng từ ngực tới hàm rồng đang cụp xuống vai địch.
+48 — Hắn duỗi cả hai tay. Hàm rồng khép tại (458, 170), hai vệt nanh cắt nhau. GÂY SÁT THƯƠNG. Đối thủ bị cắn giữ ngang thân. Giữ thêm 1 nhịp.
+49 — Hắn hạ cổ tay, chân bắt đầu duỗi. Rồng ngoặt đầu xuống, kéo địch tới y = 181.
+50 — Hắn siết tay gần, gập lưng. Mõm rồng chĩa gần thẳng đứng, ép thân địch xuống y = 212.
+51 — Hắn nắm cả hai tay, hạ chân đón lực. Rồng chúi sâu qua y = 252, đối thủ lao xuống trước hắn.
+52 — Hắn chạm đất, gập người và giáng hai tay. Đầu rồng nện xuống (458, 305), ba vành sáng bung sát đất. GÂY SÁT THƯƠNG. Đối thủ bật khỏi hàm rồi ngã sấp. Giữ thêm 2 nhịp.
+
+THU LONG HỒN
+53 — Hắn giữ thấp hai vai. Đầu rồng thu nhỏ, những mảnh sáng bắn lên từ điểm rơi. Đối thủ nảy nhẹ.
+54 — Hắn thu khuỷu. Hàm rồng mờ dần, hai dải nối lỏng ra, đối thủ rơi nằm sát đất.
+55 — Hắn nâng ngực. Xóa đầu rồng và dải nối, các vòng còn xoay tại y = 316, 324 và 332. Đối thủ nằm yên.
+56 — Hắn lùi hông, mở bàn tay gần. Các tia va chạm rút ngắn phía trên đối thủ vừa ngẩng đầu.
+57 — Hắn dựng lại vai. Ba vành tách mỏng, đối thủ bắt đầu chống tay.
+58 — Hắn thả lỏng ngón. Hạt sáng cuối tắt ngay trên chỗ ngã, đối thủ thu chân. Xóa hiệu ứng cuối khung.
+59 — Hắn trả tay về ngang ngực. Ô hiệu ứng trống, đối thủ có thể chuyển sang động tác đứng dậy.
+60 — Hắn trở lại thế chờ hướng phải. Ô hiệu ứng trống, kết thúc giữ mục tiêu.
+
+
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — LỄ ĐĂNG QUANG CỦA KẺ CHẾT
+VOLHAAD  /  KẾT LIỄU  /  108 KHUNG
+
+Volhaad ban cho đối thủ thứ mà bao kẻ từng chết để giành lấy. Ba oan hồn rời lồng ngực hắn, kết thành vương miện. Chiếc ngai hiện ra đón vị vua mới. Đến khi nghe tiếng khóa sập, kẻ đội vương miện mới hiểu vì sao trên ngai chưa từng có ai ngồi lâu. Sau nhát kiếm của đao phủ, Volhaad kéo chiếc đèn đựng hồn về ngực. Ba khuôn mặt sau song giáp lại mở mắt.
+
+Hướng phải, 24 khung/giây. Tọa độ px từ góc trên trái ô động tác, phải và xuống là chiều dương. Mốc chân (197, 354), giữ nguyên gốc khi Volhaad bay. Đối thủ đứng trước ngai, ngực ban đầu (458, 177), điểm đội miện cao hơn 92 px. Chỉ trói nếu miện trúng ở khung 24. Trong nhịp giữ hình, dừng đồng thời hai nhân vật và mọi lớp hiệu ứng, tính mỗi lần trúng đúng một lần.
+
+Lớp Sau từ 25 đến 90 chứa ngai, cổng và đao phủ, nằm sau cả hai nhân vật. Lớp FX thường phủ lên nhân vật, góc trên trái (106, −80). Lớp Truoc từ 61 đến 87 chứa bàn tay cầm kiếm, lưỡi kiếm và mảnh xích, nằm trên cùng. Mỗi ảnh rộng 1920 × 960 hiển thị ở 960 × 480 trong hệ tọa độ này, góc trên trái (−132, −90). Ngoài khoảng khung đã nêu, lớp tương ứng để trống.
+
+BA GHẾ TRỐNG TRONG LỒNG NGỰC
+01 — Volhaad mở tay như mời đối thủ tiến lại. Một đốm nhỏ hiện giữa các thanh giáp ngực, đối thủ còn tự do.
+02 — Hắn rút tay gần vào trong, hạ cằm. Đốm xanh rộng dần, chưa có gì chạm đối thủ.
+03 — Hắn hạ vai. Ánh sáng quét qua ba gương mặt bị giam, đối thủ vẫn đứng ngoài tầm phép.
+04 — Hắn cúi nhìn lồng ngực, bàn tay áp gần giáp. Một vòng lam ôm lấy các song sắt, chưa khóa đích.
+05 — Hắn nắm tay phía trước. Hồn thứ nhất lách qua khe trái, để lại một sợi sáng. Đối thủ còn tự do.
+06 — Hắn siết cả hai tay, hạ trọng tâm. Hồn thứ nhất trườn lên qua vai, chưa hướng sang đối thủ.
+07 — Hắn cúi sâu hết tầm. Hồn thứ hai ngoi khỏi khe giữa, hồn đầu ngẩng mặt. Đối thủ chưa bị kéo.
+08 — Hắn bắt đầu đứng lên. Hai vệt hồn tách đôi, khe trái tối dần, đối thủ còn di chuyển được.
+09 — Hắn xòe tay, ngẩng lên. Hồn cuối cùng rời khe phải, đuôi cả ba vẫn nối với ngực. Đối thủ chưa trúng.
+10 — Hắn nâng tay trước, vung tay kia ra sau. Ba hồn uốn theo cánh tay, hướng lên trên tầm mắt đối thủ.
+11 — Hắn ngả vai, đứng cao hơn. Bóng thứ nhất bay qua cổ tay, song trái đã tối. Đối thủ chưa bị giữ.
+12 — Hắn đón ba hồn bằng lòng tay mở. Chóp miện đầu tiên bật ra ở (311, 44), còn cách xa đích.
+13 — Hắn dang tay sau, ngửa mặt. Vành miện kết giữa ba đuôi hồn, khe giữa tối hẳn. Đối thủ còn tự do.
+14 — Hắn xoay nhẹ cổ tay cao. Gai miện vươn dài, vòng ngực rút lại, đối thủ vẫn có thể né.
+15 — Hắn ghìm vai về sau. Cả ba khe ngực đã tối, ba bóng co vào miện ngay trên găng. Đối thủ chưa trúng.
+16 — Hắn lấy đà bằng một nhịp ngả lưng. Miện hoàn chỉnh ở (313, 35), ba sợi nối ngực tắt. Đối thủ ở bên phải.
+
+TRAO VƯƠNG MIỆN
+17 — Volhaad xoay vai tới. Miện rời bàn tay, hai dải lam và tím níu đáy miện. Đối thủ còn tránh được.
+18 — Hắn đẩy tay ngang mặt. Miện bay chếch lên bên phải, hai dải kéo dài trên đường tới mục tiêu.
+19 — Hắn rướn thân, tay sau hất về trái. Miện đứng thẳng giữa không trung, bóng sáng tiến sát đầu đối thủ.
+20 — Hắn duỗi khuỷu. Miện lên đỉnh cung tại (425, 10), lóe sáng trước khi hạ xuống. Đối thủ chưa bị trói.
+21 — Hắn ghìm vai, cổ tay hướng tới đích. Miện trượt sang phải, đáy miện quay xuống tóc đối thủ.
+22 — Hắn hạ dần bàn tay. Miện tới (458, 26), từ đây chỉ rơi thẳng trên trục mục tiêu.
+23 — Hắn nắm tay lại. Hai dải dẫn kéo căng lần cuối, miện dừng sát đỉnh đầu. Đối thủ còn một nhịp né.
+24 — Hắn ấn nắm tay về trước. Miện chụp xuống (458, 85), một tia dọc lóe giữa các gai. GÂY SÁT THƯƠNG. Đầu địch cúi gập, hai dây xích thò ra từ vành miện. Giữ thêm 2 nhịp.
+
+NÂNG NGAI VÀ KHÓA NGỰC
+25 — Hắn kéo tay xuống. Bật lớp Sau, chân ngai hiện ở (458, 338). Miện ghì đầu, thân địch bắt đầu hạ xuống.
+26 — Hắn mở bàn tay, gập hai gối. Ngai nhô cao, hai dây xích rơi dọc thái dương, lưng địch ngả ra sau.
+27 — Hắn thu tay về hông. Một ấn mỏng mở dưới chân ngai, xích trượt qua vai địch. Từ đây miện bám theo đầu.
+28 — Hắn hạ cằm, kéo khuỷu sát sườn. Lưng ngai vươn sau đối thủ, hai dây quặp lấy hai bên hông.
+29 — Hắn chùng thấp nhất. Xích kéo căng từ miện tới hai cạnh ghế, ngực đối thủ hạ đến (458, 212), gối gập lại.
+30 — Hắn xoay hai tay lên. Hai đoạn xích mới trườn khỏi tay vịn, ghế bắt đầu nâng địch lên.
+31 — Hắn thẳng gối. Lưng ngai cao 169 px, hai đầu xích mới bò chéo qua bụng đối thủ.
+32 — Hắn ngả ngực ra sau, nâng bàn tay trước. Vòng dưới ngai mở rộng, hai dây vượt đường giữa thân địch.
+33 — Hắn siết găng. Xích vắt chéo lên hai vai, lưng đối thủ áp hẳn vào đệm tím.
+34 — Hắn nhấc nắm tay ngang đầu. Ổ khóa hiện giữa chữ X, hai tay vịn lóe nhẹ. Đối thủ bị ép ngồi thẳng.
+35 — Hắn giật nắm tay lên. Ngai đạt chiều cao 251 px, khóa sập trước ngực (458, 184), hai tay vịn bừng sáng. GÂY SÁT THƯƠNG. Vai địch giật về lưng ghế. Giữ thêm 1 nhịp.
+36 — Hắn giữ nắm tay trên cao, tay kia vung về sau. Dây từ miện và vòng chân ngai lóe lần cuối, còn chữ X ghì địch trên ghế.
+
+KẺ ĐỨNG SAU NGAI
+37 — Hắn mở găng. Xóa dây bên miện và ấn chân ngai. Cổng tròn mở sau ghế tại (471, 157), hồn thứ nhất thoát qua lỗ khóa. Địch còn bị trói.
+38 — Hắn kéo vai trái về sau. Hai bóng ma ngoài cổng trườn vào, bốn dây xích tỏa chéo. Ngực địch vẫn cố định.
+39 — Hắn hạ tay, nghiêng lưng. Hồn đầu vòng sang phải, vành cổng nở ra sau đầu địch.
+40 — Hắn thu cẳng tay lại gần ngực. Hồn thứ hai chui khỏi ổ khóa, lượn ngược sang trái. Địch giật nhẹ theo sợi nối.
+41 — Hắn nắm tay trước, chùng gối. Bốn sợi ngoài cổng vươn dài, tia khóa sập tắt. Địch vẫn ngồi bất động.
+42 — Hắn siết nốt tay kia. Hai đuôi hồn vẽ hai cung đối nhau trên miện, vòng cổng phủ trọn lưng ghế. Địch chưa được thả.
+43 — Hắn cúi cằm, ghìm khuỷu sát thân. Hồn thứ ba thoát ra. Một đầu lâu đội giáp nổi sau miện, đối thủ bị kẹp giữa ghế và xích.
+44 — Hắn bắt đầu mở vai. Một ấn tròn mới xoay trên ngực đối thủ, giáp vai đao phủ hiện sau ngai.
+45 — Hắn mở tay. Hai hốc mắt đao phủ rạch sáng sang hai bên, sợi hồn đầu tiến gần đỉnh cổng. Địch bị ghì tại y = 184.
+46 — Hắn nhấc chân, vạt áo bốc lên. Đao phủ vươn cổ qua đỉnh ghế, hai tay tách khỏi thân. Đối thủ vẫn mang miện.
+47 — Hắn bay cao thêm, kéo hai cánh tay ra xa. Vòng ngực đối thủ xoay nhanh, bóng ma ngoài cổng lượn lên ngang vai đao phủ.
+48 — Hắn ngửa mặt. Bốn dây cổng đã căng hết tầm, ba đuôi hồn đan qua lồng ngực khổng lồ. Địch mắc ở tâm ấn.
+49 — Hắn mở rộng tay sau. Hồn đầu chạm phần trên cổng và mờ đi, bả vai đao phủ trồi cao. Địch bị khóa sát ghế.
+50 — Hắn kéo bàn tay trước lên. Hồn đầu tan ở phía trên bên trái, hai hồn còn lại vẫn kéo sợi từ ngực địch.
+51 — Hắn tiếp tục bay, co đầu gối. Cổng mở rộng tới bán kính 210 px, xương sườn đao phủ sáng dần sau đối thủ.
+52 — Hắn giang hết hai tay. Đao phủ hiện rõ cả giáp vai lẫn cánh tay, hồn giữa sắp thoát khỏi sợi nối. Địch bị ghìm dưới miện.
+53 — Hắn thu nhẹ tay sau. Hồn giữa tắt gần đỉnh cổng, hai bóng ngoài rìa áp vào vai đao phủ. Đối thủ vẫn bị giữ thẳng.
+54 — Hắn hạ tay cao, kéo tay kia về trước. Hồn cuối bay lên bên phải, vòng khóa siết sát hai vai địch.
+55 — Hắn khép cả hai găng. Đao phủ dựng thẳng đầu, vệt hồn cuối mỏng dần. Ngực đối thủ ép vào ổ khóa.
+56 — Volhaad siết hai tay vào giữa. Hồn cuối nhập vào đao phủ, hai luồng sáng bóp ngang (458, 184). GÂY SÁT THƯƠNG. Địch bật ngực rồi rũ đầu. Giữ thêm 1 nhịp.
+
+TUYÊN ÁN
+57 — Volhaad giữ hai nắm tay gần nhau. Bóng ma ngoài rìa biến mất, mắt đao phủ lóe lần cuối, đối thủ vẫn rũ trên ghế.
+58 — Hắn nghiêng người, nới tay gần. Đao phủ co tay cầm kiếm về phía vai, ánh siết lùi khỏi ngực đối thủ.
+59 — Hắn mở nốt bàn tay trước. Vòng ấn nhỏ trên khóa nhạt dần, bàn tay đao phủ đưa về chính giữa, địch chưa thể cựa mình.
+60 — Hắn ngửa lòng tay trước. Vòng điều khiển mới nhen trên găng, ấn ngực đối thủ tắt dần, chữ X vẫn nguyên.
+61 — Hắn lùi vai. Bật lớp Truoc, một đoạn chuôi kết trong tay đao phủ tại (525, 118). Địch bị giữ dưới đường kiếm.
+62 — Hắn nâng khuỷu. Lưỡi kiếm mọc dài sang phải, tia siết ngực cuối tan đi. Đối thủ chỉ còn bị xích giữ.
+63 — Hắn dang tay sau. Đường sáng chạy dọc sống kiếm, đầu kiếm chếch xuống bên phải, cách xa người ngồi trên ngai.
+64 — Hắn ngả lưng. Đao phủ đưa nắm tay cao hơn, lưỡi kiếm gần đủ chiều dài. Địch bị khóa tại y = 184.
+65 — Hắn nắm tay điều khiển. Kiếm dài 246 px, chìa sang phải từ (552, 88), các hạt sáng bay quanh mũi. Đối thủ chưa trúng kiếm.
+66 — Hắn nâng nắm tay qua vai. Kiếm nhấc lên, hai đường sáng dựng tại x = 371 và 545, kẹp hai bên ngai và đối thủ.
+67 — Hắn kéo tay sau ra xa, ngửa cằm. Đao phủ xoay kiếm gần ngang, hai đường báo chém tiến vào phía vai địch.
+68 — Hắn giữ lưng cong. Chuôi qua (521, 21), mũi kiếm cao hơn chuôi một chút, hai vạch khép dần quanh đầu địch.
+69 — Hắn hạ nhẹ thân đang bay. Cánh tay đao phủ giơ quá đầu, ánh xanh chạy tới tận mũi kiếm. Địch vẫn bị trói.
+70 — Hắn ngửa người hết đà. Kiếm dừng ở góc 6 độ chếch lên, ngôi sao nhỏ hiện trên ổ khóa. Địch bị giữ giữa hai vạch.
+71 — Hắn giữ cao nắm tay, vạt áo hạ chậm. Chuôi lùi về trục ngai, hai đường báo chém tiếp tục áp sát ngực đối thủ.
+72 — Hắn ghìm cổ tay lại. Chuôi dừng tại (481, 0), hai vạch cách tâm 30 px mỗi bên. Địch bất động. Kết thúc ba khung chờ 70–72, không cộng thêm thời gian dừng.
+
+MỘT NHÁT QUA VƯƠNG MIỆN
+73 — Hắn bắt đầu quật tay. Đao phủ xoay kiếm theo chiều kim đồng hồ, vệt cong đầu mở phía phải. Đối thủ chưa trúng.
+74 — Hắn đẩy vai về trước. Lưỡi kiếm nghiêng xuống 31 độ, bốn vệt xanh tím xòe theo sống kiếm. Địch ở trong khe sáng.
+75 — Hắn rướn ngực và duỗi chân. Kiếm bổ xuống 54 độ, chuôi gần thẳng trên miện. Ngực địch còn ở (458, 184).
+76 — Hắn lao chéo xuống, kéo dài tay trước. Kiếm tới 77 độ, hai vạch chỉ còn cách tâm 9 px. Địch cúi rạp theo áp lực.
+77 — Hắn hạ chân đón đất và siết găng. Lưỡi dựng dọc x = 458, vệt mảnh xuyên qua miện và ổ khóa. Địch bị nén xuống, chưa tính cú chém.
+78 — Volhaad chạm đất, giáng nắm tay xuống. Kiếm đi hết đường, chớp trắng nổ ở (458, 303). Xích đứt, ngai sụp. GÂY SÁT THƯƠNG kết liễu. Ngực địch tụt tới y = 233, thân đổ gập dưới miện. Giữ thêm 3 nhịp.
+79 — Hắn ghìm cúi người. Các đoạn xích văng thành quạt, ba vòng lam mở dưới ngai. Đối thủ trượt khỏi tựa ghế, không nhận thêm đòn.
+80 — Hắn chùng gối theo quán tính. Kiếm còn cắm dọc, chớp giữa hẹp lại, đao phủ bắt đầu nhòa đi. Địch rũ xuống.
+81 — Hắn kéo khuỷu lại. Các mảnh xích tách xa tâm, ổ khóa chỉ còn vệt mờ. Lưng đối thủ mất điểm tựa.
+82 — Hắn mở găng. Đèn hồn nhỏ hiện tại (458, 244), hai sợi sáng kéo từ dưới lên. Khóa tắt, đối thủ nằm gục giữa phần ngai đang chìm.
+83 — Hắn nâng vai. Xóa chữ X, miện nhạt lần cuối, đèn bắt đầu bay lên. Tâm thân địch hạ đến y = 248.
+84 — Hắn lùi về thế đứng. Xóa miện và đường chém thẳng, mảnh kiếm tản ra hai bên đèn. Đối thủ nằm yên.
+85 — Hắn hạ tay gần, ngửa tay trước. Kiếm co ngắn từ mũi, đèn vượt lên trên tay vịn. Thân địch chìm theo mặt ghế.
+86 — Hắn duỗi lưng. Những vòng dưới ngai mỏng dần, đao phủ và kiếm gần tan, đèn sáng rõ trên đầu đối thủ đã bại.
+87 — Hắn xoay cổ tay đón đèn. Lưỡi kiếm và các vòng tắt ở cuối khung, đèn đạt y = 139. Địch hết bị xích giữ.
+
+THU HỒN VỀ GIÁP
+88 — Xóa lớp Truoc. Volhaad giơ tay, một sợi xích nhỏ nối găng với đèn. Bóng đao phủ tan sau lưng đối thủ.
+89 — Hắn ngả vai. Đèn lên đỉnh tại (458, 131), phần chân ngai cuối chìm xuống. Đối thủ đổ hẳn khỏi ghế.
+90 — Hắn móc ngón kéo về. Cổng co lại, bốn xích ngoài tan, đèn bắt đầu rời trục ngai. Ngực địch ở y = 268.
+91 — Xóa lớp Sau. Hắn nâng khuỷu, đèn trôi sang trái theo xích, hai sợi nối chỗ ngã nhạt lần cuối. Địch nằm lại.
+92 — Hắn nhích vai tới. Hai sợi dưới đèn biến mất, xích kéo đèn theo cung cao. Đối thủ không còn liên kết với đèn.
+93 — Hắn duỗi tay ngang tầm vai. Đèn lướt qua phía trên găng, quầng xanh xoáy ngược vào trong. Đối thủ tiếp tục đổ xuống.
+94 — Hắn hạ cằm, đưa tay gần về giữa. Đèn lao qua nửa quãng đường, chuỗi xích ngắn lại. Địch nằm ngoài đường thu hồn.
+95 — Hắn siết tay gần trước giáp. Đèn thu nhỏ trên đường về, quai đèn lắc theo lực giật. Đối thủ lắng xuống sát đất.
+96 — Hắn nắm cả hai tay. Linh hồn thứ nhất trào khỏi đèn, hướng về khe trái trên giáp. Địch không còn cử động chủ động.
+97 — Hắn rút tay trước về ngực. Hồn thứ hai tách ra, khe trái ánh lên. Đối thủ ở cuối đà ngã.
+98 — Hắn hạ đầu, giữ hai găng quanh lồng ngực. Hồn thứ ba lộ diện, đèn sắp chạm giáp. Đối thủ nằm ở (458, 289) tính theo thân.
+99 — Hắn giật vai về sau. Đèn chạm giữa ngực, xích thu hết, vòng lam bùng dưới ba bóng hồn. Đối thủ nằm yên.
+100 — Hắn ngửa mặt, hai nắm tay còn khép. Quầng quanh đèn tắt, mặt thứ nhất sáng đủ sau song trái. Địch đã bại.
+101 — Hắn mở găng. Hồn đầu biến mất vào giáp, hồn giữa lấp đầy khe thứ hai. Đối thủ vẫn nằm tại chỗ.
+102 — Hắn vung tay trước lên, tay sau mở rộng. Vòng ngực đạt cực đại, khe giữa sáng hẳn, bóng cuối sắp nhập giáp. Địch bất động.
+103 — Hắn giữ cao lòng tay. Đèn co thành một chấm rồi tắt cùng bóng cuối, khe phải sáng dần. Đối thủ không còn bị tác động.
+104 — Hắn hạ vai. Ba gương mặt đều sáng sau song giáp, vòng ngoài thu nhỏ. Địch nằm ngoài quầng sáng.
+105 — Hắn thả lỏng khuỷu. Các hạt lam cuối xoay sát giáp, ánh trên vương miện của hắn trở lại bình thường. Địch đã bại.
+106 — Hắn trả tay về tầm mắt. Vệt sáng cuối rút vào giữa ngực. Xóa hiệu ứng thường cuối khung, giữ nguyên trạng thái bại trận của địch.
+107 — Hắn trả trọng tâm về giữa hai chân. Mọi lớp hiệu ứng đều trống, chỉ còn ánh hồn gắn trên bộ giáp. Đối thủ nằm yên.
+108 — Volhaad mở tay mời kẻ tiếp theo, mặt hướng phải. Mọi lớp hiệu ứng đều trống. Đối thủ kết thúc ở tư thế bại trận.

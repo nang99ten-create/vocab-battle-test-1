@@ -21,7 +21,6 @@ body{margin:0;min-height:100vh;font-family:'Baloo 2',system-ui,sans-serif;color:
 .in img,.pi img{display:block;max-width:none;height:auto;user-select:none;-webkit-user-drag:none}
 .in img{width:calc(var(--w)*var(--k)*1px)}
 #c0 .in{animation:b0 1.6s ease-in-out infinite}#c1 .in{animation:b1 1.6s ease-in-out infinite .4s}
-#c0 .in:has(>.hk-idle-wind),#c1 .in:has(>.hk-idle-wind){animation:none}
 @keyframes b0{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 @keyframes b1{0%,100%{transform:scaleX(-1) translateY(0)}50%{transform:scaleX(-1) translateY(-7px)}}
 .ch.charge::before{content:"";position:absolute;inset:-30px;border-radius:50%;background:radial-gradient(circle,var(--a) 0,transparent 65%);animation:pu .25s infinite alternate}
@@ -350,7 +349,7 @@ SPR.lv3_1="/sprites/sasuke/lv3_1.webp?v=982c019f";
 let chs=[0,1],lvs=[1,1];
 const F=i=>CHS[chs[i]].F[lvs[i]-1];
 const spr=f=>`<img src="${SPR[f.img]}" alt="" draggable="false" style="--w:${f.w}">`;
-function setChar(i,ch,lv){chs[i]=ch;lvs[i]=lv||1;const f=F(i),holder=$('#c'+i+' .in');holder.innerHTML=spr(f);if(f.hk)hkMountIdle(holder);$('#c'+i).style.setProperty('--a',f.c2+'cc')}
+function setChar(i,ch,lv){chs[i]=ch;lvs[i]=lv||1;const f=F(i),holder=$('#c'+i+' .in');holder.innerHTML=spr(f);$('#c'+i).style.setProperty('--a',f.c2+'cc')}
 setChar(0,0);setChar(1,1);
 const RL=()=>(room&&room.rules)||{evoAt:5,evoMult:1.25,comboAt:3},CS=[0,0];
 function setStk(i,sk,lv,cs){if(cs!==undefined)CS[i]=cs;const e=$('#s'+i);if(!e)return;const R=RL(),c=CS[i];e.classList.toggle('ev',lv>=2);
@@ -611,10 +610,10 @@ async function collapse(t){
 async function finisher(a,t,r){
   const g=gen;
   document.activeElement.blur();$('#stage').scrollIntoView({block:'center'});
-  setHp(a,r.hp[a],room.cfg.hp);if(!(r.atk===a&&(F(a).zh||F(a).hk||F(a).sw)))setHp(t,r.hp[t],room.cfg.hp);
+  setHp(a,r.hp[a],room.cfg.hp);if(!(r.atk===a&&(F(a).zh||F(a).hk||F(a).lh||F(a).ce||F(a).cm||F(a).vx||F(a).vh||F(a).lux||F(a).sw)))setHp(t,r.hp[t],room.cfg.hp);
   SFX.finisher();
   if(r.atk===a){SL=1.7;const c=F(a),d=a?-1:1; // đòn cuối quay chậm
-    if(chieuXoa(a,'fin'))await chieuTrong(a,t,r);else if(c.hk)await hkPlay(a,t,r,'fin');else if(c.sw)await swPlay(a,t,r,'fin');else if(c.vl)await vlPlay(a,t,r,'fin');else if(c.nx)await nxPlay(a,t,r,'fin');else if(c.yt)await ytPlay(a,t,r,'fin');else if(c.tt)await ttPlay(a,t,r,'fin');else if(c.md)await mdPlay(a,t,r,'fin');else if(c.lux)await luxPlay(a,t,r,'fin');else if(c.sx&&SXM[c.sx].fin)await sxPlay(a,t,r,'fin');else if(c.dz)await dzPlay(a,t,r,'fin');else if(c.lf)await lfPlay(a,t,r,'fin');else if(c.rc)await rcPlay(a,t,r,'fin');else if(c.ar)await arPlay(a,t,r,'fin');else if(c.am)await amPlay(a,t,r,'fin');else if(c.zh)await zhPlay(a,t,r,'fin');else if(chs[a]===0)await naruFin(a,t,r);else if(c.hg)await hgPlay(a,t,r,c,1);else if(c.ev)await evFin(a,t,r,c,d);else if(c.sp==='s')await sasAma(a,t,r);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)}
+    if(chieuXoa(a,'fin'))await chieuTrong(a,t,r);else if(c.cm)await cmPlay(a,t,r,'fin');else if(c.hk)await hkPlay(a,t,r,'fin');else if(c.sw)await swPlay(a,t,r,'fin');else if(c.lh)await lhPlay(a,t,r,'fin');else if(c.ce)await cePlay(a,t,r,'fin');else if(c.vx)await vxPlay(a,t,r,'fin');else if(c.vh)await vhPlay(a,t,r,'fin');else if(c.vl)await vlPlay(a,t,r,'fin');else if(c.nx)await nxPlay(a,t,r,'fin');else if(c.yt)await ytPlay(a,t,r,'fin');else if(c.tt)await ttPlay(a,t,r,'fin');else if(c.md)await mdPlay(a,t,r,'fin');else if(c.lux)await luxPlay(a,t,r,'fin');else if(c.sx&&SXM[c.sx].fin)await sxPlay(a,t,r,'fin');else if(c.dz)await dzPlay(a,t,r,'fin');else if(c.lf)await lfPlay(a,t,r,'fin');else if(c.rc)await rcPlay(a,t,r,'fin');else if(c.ar)await arPlay(a,t,r,'fin');else if(c.am)await amPlay(a,t,r,'fin');else if(c.zh)await zhPlay(a,t,r,'fin');else if(chs[a]===0)await naruFin(a,t,r);else if(c.hg)await hgPlay(a,t,r,c,1);else if(c.ev)await evFin(a,t,r,c,d);else if(c.sp==='s')await sasAma(a,t,r);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)}
     SL=1;await W(900)}
   else showKO();
   if(g!==gen)return;
@@ -628,7 +627,7 @@ async function chieuTrong(a,t,r){impact(t,r,F(a).c2||'#ffe36b','-'+r.dmg,1);awai
 async function hit(a,t,r){
   SL=1;const c=F(a),d=a?-1:1;
   if(chieuXoa(a,r.ult?'combo':'hit')){await chieuTrong(a,t,r);await W(1100);return}
-  if(c.hk)await hkPlay(a,t,r,r.ult?'combo':'hit');else if(c.sw)await swPlay(a,t,r,r.ult?'combo':'hit');else if(c.yt)await ytPlay(a,t,r,r.ult?'combo':'hit');else if(c.nx)await nxPlay(a,t,r,r.ult?'combo':'hit');else if(c.vl)await vlPlay(a,t,r,r.ult?'combo':'hit');else if(c.tt)await ttPlay(a,t,r,r.ult?'combo':'hit');else if(c.md)await mdPlay(a,t,r,r.ult?'combo':'hit');else if(c.lux)await luxPlay(a,t,r,r.ult?'combo':'hit');else if(c.sx&&SXM[c.sx][r.ult?'combo':'hit'])await sxPlay(a,t,r,r.ult?'combo':'hit');else if(c.dz)await dzPlay(a,t,r,r.ult?'combo':'hit');else if(c.lf)await lfPlay(a,t,r,r.ult?'combo':'hit');else if(c.rc)await rcPlay(a,t,r,r.ult?'combo':'hit');else if(c.ar)await arPlay(a,t,r,r.ult?'combo':'hit');else if(c.am)await amPlay(a,t,r,r.ult?'combo':'hit');else if(c.zh)await zhPlay(a,t,r,r.ult?'combo':'hit');else if(c.hg)await hgPlay(a,t,r,c,0);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)} // mỗi câu hỏi một kiểu đánh khác nhau
+  if(c.ce)await cePlay(a,t,r,r.ult?'combo':'hit');else if(c.cm)await cmPlay(a,t,r,r.ult?'combo':'hit');else if(c.hk)await hkPlay(a,t,r,r.ult?'combo':'hit');else if(c.sw)await swPlay(a,t,r,r.ult?'combo':'hit');else if(c.lh)await lhPlay(a,t,r,r.ult?'combo':'hit');else if(c.vx)await vxPlay(a,t,r,r.ult?'combo':'hit');else if(c.vh)await vhPlay(a,t,r,r.ult?'combo':'hit');else if(c.yt)await ytPlay(a,t,r,r.ult?'combo':'hit');else if(c.nx)await nxPlay(a,t,r,r.ult?'combo':'hit');else if(c.vl)await vlPlay(a,t,r,r.ult?'combo':'hit');else if(c.tt)await ttPlay(a,t,r,r.ult?'combo':'hit');else if(c.md)await mdPlay(a,t,r,r.ult?'combo':'hit');else if(c.lux)await luxPlay(a,t,r,r.ult?'combo':'hit');else if(c.sx&&SXM[c.sx][r.ult?'combo':'hit'])await sxPlay(a,t,r,r.ult?'combo':'hit');else if(c.dz)await dzPlay(a,t,r,r.ult?'combo':'hit');else if(c.lf)await lfPlay(a,t,r,r.ult?'combo':'hit');else if(c.rc)await rcPlay(a,t,r,r.ult?'combo':'hit');else if(c.ar)await arPlay(a,t,r,r.ult?'combo':'hit');else if(c.am)await amPlay(a,t,r,r.ult?'combo':'hit');else if(c.zh)await zhPlay(a,t,r,r.ult?'combo':'hit');else if(c.hg)await hgPlay(a,t,r,c,0);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)} // mỗi câu hỏi một kiểu đánh khác nhau
   await W(1100)}
 // ===== DẠNG TIẾN HOÁ: LIÊN KÍCH + KẾT LIỄU (Naruto Cửu Vĩ / Sasuke Susanoo) =====
 // Khung hình cắt từ bảng sprite (XFD, WebP) -> Blob URL, giải mã trước để không khựng
@@ -2818,7 +2817,7 @@ NHAN_VAT_MOI.forEach(n=>{
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
 });
 </script>
-<script src="/lux.js"></script>
+<script src="/lux-data.js"></script><script src="/lux-mid.js"></script><script src="/lux.js"></script>
 <script src="/macda-manifest.js"></script>
 <script src="/macda-mid.js"></script>
 <script src="/macda-engine.js"></script>
@@ -2827,13 +2826,14 @@ NHAN_VAT_MOI.forEach(n=>{
 <script src="/thienthan.js"></script>
 <script src="/yeti.js"></script>
 <script src="/nxdata.js"></script>
-<script src="/nyxaria.js"></script><script src="/nyxaria-kit.js"></script><script src="/nyxaria-combo.js"></script><script src="/nyxaria-fin.js"></script><script src="/vldata.js"></script><script src="/voltra.js"></script><script src="/voltra-fin.js"></script><script src="/rcdata.js"></script><script src="/richter.js"></script><script src="/richter-fin.js"></script><script src="/ardata.js"></script><script src="/ariael.js"></script><script src="/ariael-fin.js"></script><script src="/amdata.js"></script><script src="/amanzo.js"></script><script src="/amanzo-fin.js"></script><script src="/zhdata.js"></script><script src="/zhalech.js"></script><script src="/hurri-data.js"></script><script src="/hurri-kaine.js"></script>
+<script src="/nyxaria.js"></script><script src="/nyxaria-kit.js"></script><script src="/nyxaria-combo.js"></script><script src="/nyxaria-fin.js"></script><script src="/vldata.js"></script><script src="/voltra.js"></script><script src="/voltra-fin.js"></script><script src="/rcdata.js"></script><script src="/richter.js"></script><script src="/richter-fin.js"></script><script src="/ardata.js"></script><script src="/ariael.js"></script><script src="/ariael-fin.js"></script><script src="/amdata.js"></script><script src="/amanzo.js"></script><script src="/amanzo-fin.js"></script><script src="/zhdata.js"></script><script src="/zhalech.js"></script><script src="/hurri-data.js"></script><script src="/hurri-kaine.js"></script><script src="/levi-data.js"></script><script src="/levi-mid.js"></script><script src="/levi-hydrosmind.js"></script><script src="/caelor-data.js"></script><script src="/caelor.js"></script><script src="/cinder-data.js"></script><script src="/cinder-magma.js"></script><script src="/vexor-data.js"></script><script src="/vexor-mid.js"></script><script src="/vexor.js"></script>
+<script src="/volhaad-data.js"></script><script src="/volhaad-mid.js"></script><script src="/volhaad.js"></script>
 <script src="/steelwie-data.js"></script><script src="/steelwie-mid.js"></script><script src="/steelwie.js"></script>
 <script>
 // ===== BẢNG CHỌN NHÂN VẬT (phòng chờ + phòng tập) =====
 // Mỗi ô 1 ảnh dạng 1, đã cắt sát người và cùng chiều cao (sprites/chon/), nên mọi nhân vật trong bảng cao bằng nhau.
 // Thêm nhân vật mới: chạy lại công cụ tạo ảnh bảng chọn hoặc để trống -> dùng ảnh nhỏ sẵn có (NHO) của nhân vật.
-const CHON={"Naruto": "/sprites/chon/c0.webp?v=9f2606f9", "Sasuke": "/sprites/chon/c1.webp?v=b539e0ce", "Hùng HUST": "/sprites/chon/c2.webp?v=74ffd7c2", "Luffy": "/sprites/chon/c3.webp?v=4f32d39b", "Bác Sĩ Duy": "/sprites/chon/c4.webp?v=fec5dee3", "Eren": "/sprites/chon/c5.webp?v=fefc862f", "Lux Slight": "/sprites/chon/c6.webp?v=666267c7", "Mặc Dạ": "/sprites/chon/c7.webp?v=e6961b8b", "Selina": "/sprites/chon/c8.webp?v=945a991a", "Yeti Hydrosmind": "/sprites/chon/c9.webp?v=a4e25d11", "Nyxaria": "/sprites/chon/c10.webp?v=c11ec511", "Voltra": "/sprites/chon/c11.webp?v=a3559824", "Richter": "/sprites/chon/c12.webp?v=1c271184", "Ariael": "/sprites/chon/c13.webp?v=3063abbe", "Amanzo": "/sprites/chon/c14.webp?v=42178ba4", "Zhalech": "/sprites/chon/c15.webp?v=f417812e"};
+const CHON={"Naruto": "/sprites/chon/c0.webp?v=9f2606f9", "Sasuke": "/sprites/chon/c1.webp?v=b539e0ce", "Hùng HUST": "/sprites/chon/c2.webp?v=74ffd7c2", "Luffy": "/sprites/chon/c3.webp?v=4f32d39b", "Bác Sĩ Duy": "/sprites/chon/c4.webp?v=fec5dee3", "Eren": "/sprites/chon/c5.webp?v=fefc862f", "Lux Slight": "/sprites/chon/c6.webp?v=b9b958db", "Mặc Dạ": "/sprites/chon/c7.webp?v=e6961b8b", "Selina": "/sprites/chon/c8.webp?v=945a991a", "Yeti Hydrosmind": "/sprites/chon/c9.webp?v=a4e25d11", "Nyxaria": "/sprites/chon/c10.webp?v=c11ec511", "Voltra": "/sprites/chon/c11.webp?v=a3559824", "Richter": "/sprites/chon/c12.webp?v=1c271184", "Ariael": "/sprites/chon/c13.webp?v=3063abbe", "Amanzo": "/sprites/chon/c14.webp?v=42178ba4", "Zhalech": "/sprites/chon/c15.webp?v=f417812e"};
 function chonCard(c,i,cls){const f0=c.F[0],f1=c.F[1]||f0,tien=f1.t&&f1.t!==f0.t;
   return `<div class="${cls}" data-i="${i}"><div class="pi"><img class="p1" loading="lazy" decoding="async" src="${CHON[c.n]||NHO[f0.img]||SPR[f0.img]}" alt="${c.n}" draggable="false"></div><b>${c.n}</b><small>${tien?'Tiến hoá: '+f1.t:'Không tiến hoá'}</small></div>`}
 (()=>{const el=$('#picks');el.innerHTML=CHS.map((c,i)=>chonCard(c,i,'pk')).join('');
@@ -2849,13 +2849,14 @@ const TIEU_SU={
  'Luffy':'Thuyền trưởng cao su, càng đánh càng hăng. (Thêm tiểu sử ở đây.)',
  'Bác Sĩ Duy':'Vị bác sĩ bí ẩn có thể bẻ cong thời gian. (Thêm tiểu sử ở đây.)',
  'Eren':'Chiến binh mang sức mạnh Titan. (Thêm tiểu sử ở đây.)',
- 'Lux Slight':'Pháp sư ánh sáng đứng từ xa, vung trượng bắn tia sáng và triệu hồi tinh cầu. (Thêm tiểu sử ở đây.)',
+ 'Lux Slight':'Pháp sư ánh sáng tóc bạc, khăn vàng, cầm trượng ngôi sao: giấu mũi sáng trong trượng để đâm vượt tầm, đặt gương dưới chân địch để hất tung, dẫn một tia sáng qua bốn tấm gương trong Hành Lang Vạn Kính. Kết liễu Giờ Thứ Mười Ba dựng mặt đồng hồ kính màu sau lưng đối thủ, gõ tiếng chuông thứ mười ba và hạ thanh kiếm có cánh.',
  'Mặc Dạ':'Thiếu nữ bịt mắt, luôn có chú mèo đen trên vai. Cô gần như không cử động, chỉ khẽ ra hiệu bằng tay để bầy thú bóng tối săn đuổi đối thủ. (Thêm tiểu sử ở đây.)',
  'Selina':'Selina là thiên thần đôi cánh trắng mang ánh sáng và lông vũ, lướt đi như gió rồi chém xuyên kẻ địch. (Thêm tiểu sử ở đây.)',
  'Ariael':'Đại thiên sứ sáu cánh cầm Thánh Điển: triệu hồi giáo ánh sáng, mở cổng không gian, phong ấn và xiềng xích trong liên kích Thánh Điển Phán Quyết. Kết liễu Thiên Giới Sắc Lệnh – Vương Miện Tinh Tú triệu hồi vương miện kiếm khổng lồ và giáng thánh quang nổ tung thành đôi cánh tinh tú.',
  'Richter':'Chàng cao bồi khoác áo poncho, điều khiển sức mạnh nguyên tố Thổ: đập tay cho gai đá trồi lên, tụ tảng đá khổng lồ ném đi, bắn đạn đá liên hoàn rồi đấm đất gọi cột đá phun trào. Đòn kết liễu THIÊN THẠCH ĐỊA LONG: tụ đá thành thiên thạch ném tới, bật nhảy tiếp đất như siêu anh hùng, rồi gọi rồng đá từ lòng đất trong lúc thản nhiên quay lưng bước đi.',
  'Voltra':'Chàng trai tóc vàng cầm song giáo thiên lôi, lướt nhanh như tia sét: khi thì xẹt qua chém ngược từ dưới lên, khi thì cắm vũ khí xuống đất tụ lực bắn chưởng sét. (Thêm tiểu sử ở đây.)',
  'Nyxaria':'Ác quỷ tím với đôi sừng cong và chiếc đuôi gai, vung roi xích gai quất xé không gian: mỗi nhát roi để lại vết chém tím cùng tia sét bóng đêm. (Thêm tiểu sử ở đây.)',
+ 'Cinder Magma':'Chiến binh giáp dung nham vác chiến phủ hai lưỡi: đóng đinh nham thạch vào thế thủ đối phương, móc chân bằng mỏ rìu nóng chảy, rèn xích khóa ngay giữa trận và kết liễu bằng Lò Rèn Thiên Thạch, đúc khuôn đá quanh kẻ địch rồi bổ đôi lõi dung nham.',
  'Yeti Hydrosmind':'Chàng trai khoác áo choàng gấu bắc cực, điều khiển băng giá: gai băng đâm xuyên từ dưới đất, giáo băng nở thành bông tuyết, và cuối cùng là cả sân đấu hoá băng dưới búa băng khổng lồ. (Thêm tiểu sử ở đây.)'
 };
 (()=>{

@@ -1,0 +1,30 @@
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — MÓC DUNG NHAM
+
+ĐÁNH THƯỜNG 02  •  12 khung  •  Nhịp đề xuất 20 khung/giây
+
+Kéo rìu thật thấp để nham thạch dồn vào mỏ cong phía trong lưỡi. Khi cạnh rìu quét qua chân đối thủ, vệt nóng cuộn lại thành một khoen đá. Chiến binh giật cán, kéo chân trụ của đối thủ về phía mình rồi đánh vỡ khoen để nối đòn.
+
+Chỉ khung 07 gây sát thương, giữ thêm 35 ms khi móc trúng. Dùng ô hiệu ứng rộng 1,22H. Canh (261, 291) ở điểm móc, cao hơn sàn 0,16H và cách mốc chân chiến binh khoảng 0,67H. Giữ vị trí đó tới 07. Khi trúng, cho khoen bám cổ chân và kéo về phía người đánh tối đa 0,24H trong 08–09. Khóa dư âm tại nơi khoen đứt. Khi hụt, giữ cung nham thạch tại cuối tầm quét, bỏ thao tác kéo.
+
+Dựng hai lớp PNG cùng số khung, hướng mặc định sang phải. Đọc từ trái sang phải, hết hàng trên mới xuống hàng dưới. Ảnh động tác gồm 3 × 2 ô, mỗi ô 512 × 384 px, mốc chân (224, 353). Dải hiệu ứng gồm 3 ô ngang 512 × 512 px. Tọa độ trong hướng dẫn tính từ góc trên trái từng ô. Khi quay mặt sang trái, lật cả hai lớp và phản chiếu điểm neo. H là chiều cao nhân vật đứng thẳng trong game. Mỗi lần trúng chỉ tính một lần khi vào khung chỉ định. Khi giữ hình, dừng cả nhân vật và hiệu ứng. Các phản ứng bên dưới áp dụng khi đánh trúng. Khi hụt, tiếp tục phát động tác và để dung nham nguội đi ở điểm đã nhắm.
+
+Lấy đà thấp · 01–05
+
+Khung 01 — Giữ rìu chéo trước hông, mở chân trụ. Một lưỡi sáng nhỏ như móc câu hiện ở đầu trái đường quét.
+Khung 02 — Hạ cán ngang thắt lưng, chủ động nhường vai trước. Nham thạch dày hơn ở phía trong lưỡi cong.
+Khung 03 — Chùng gối và để rìu sà thấp bên phải. Một vệt đỏ sẫm cong xuống, tia nóng chạy dọc mép ngoài.
+Khung 04 — Xoay vai, quăng lưỡi về sau chân trụ. Dải nóng uốn ngược, bề mặt bắt đầu xuất hiện các mảng đá đen.
+Khung 05 — Hạ người sâu, kéo căng cánh tay sau. Cạnh nóng mở thành nửa vòng cung, đầu móc hướng về phía chân đối thủ.
+
+Mắc chân, kéo gần · 06–09
+
+Khung 06 — Trượt chân trước ra xa, quét rìu sát sàn. Dung nham lướt qua trước mắt cá rồi bắt đầu khép vòng ở phía sau.
+Khung 07 — Duỗi hết cán, đặt mỏ rìu vòng qua chân trước. Khoen nham thạch khép kín, tia sáng bật lên. Gây sát thương một lần, khóa thoáng qua chân trụ vừa bị móc.
+Khung 08 — Giật mạnh hai tay về hông, kéo rìu ngược về giữa hai chân. Khoen đá siết nhỏ, đối thủ mất trụ và trượt về phía chiến binh.
+Khung 09 — Xốc rìu lên ngang đùi. Cung nóng cuộn vọt lên, khoen rạn vỡ và nhả chân. Thân đối phương chúi về trước ở khoảng cách gần.
+
+Nhả móc · 10–12
+
+Khung 10 — Dựng người, đưa rìu chéo lên. Các mảnh khoen văng khỏi vệt cong, đối thủ chống lại đà chúi.
+Khung 11 — Thu chân về, giữ rìu bằng hai tay. Đoạn sáng còn lại lùi lên cao và mờ đi. Đối thủ lấy lại thăng bằng.
+Khung 12 — Trở về thế thủ. Xóa vệt đỏ và than vụn. Nếu nối liên kích, chuyển sang thế nắm rìu bằng hai tay từ vị trí hiện tại.
