@@ -241,7 +241,6 @@ async function vxPlay(a, t, result, kind) {
 
   const actor = vxLayer(8);
   const effect = vxLayer(9);
-  const blend = vxLayer(9);              // next effect frame fading in over the current one
   try {
     const images = [...clip.pose, ...clip.fx, ...Object.values(clip.mid)].filter(Boolean).map(frame => anhKho(frame.src));
     await Promise.all([original.decode(), ...images.map(item => item.p)]);
@@ -268,11 +267,10 @@ async function vxPlay(a, t, result, kind) {
     };
 
     effect.style.visibility = 'hidden';
-    blend.style.visibility = 'hidden';
     shout(a, VX_NAMES[move], 1);
     SFX.cast();
     vxPlace(actor, clip.pose[0], home.x, home.y, VX_FOOT, k, direction);
-    field.append(actor, effect, blend);
+    field.append(actor, effect);
     hid(attacker, 1);
     hidden = true;
     enemy.style.transformOrigin = '50% 100%';
@@ -303,19 +301,14 @@ async function vxPlay(a, t, result, kind) {
           enemy.style.scale = '1 ' + squash.toFixed(3);
           moved = true;
 
-          // Second half of a beat: RIFE in-between for the body, next effect frame fading in.
+          // Second half of a beat: RIFE in-between for the body. Effects are always the
+          // drawn frame at full opacity (no cross-fade, which left see-through doubles).
           const late = vxClamp((frame - i - 1.5) * 2, 0, 1);
           const foot = vxFoot(spec, frame, g);
           const body = late > 0 && clip.mid[i + 1] || clip.pose[i];
           vxPlace(actor, body, foot.x, foot.y, VX_FOOT, k, direction);
           const corner = fxCorner(foot, vxKeyed(spec.lock, frame));
           vxPlace(effect, clip.fx[i], corner.x, corner.y, [0, 0], k, direction);
-          const next = clip.fx[i + 1];
-          if (late > 0 && next) {
-            const ahead = fxCorner(vxFoot(spec, i + 2, g), vxKeyed(spec.lock, i + 2));
-            vxPlace(blend, next, ahead.x, ahead.y, [0, 0], k, direction);
-            blend.style.opacity = (late * .8).toFixed(3);
-          } else vxPlace(blend, null);
           if (!whooshed && i >= 5) { whooshed = true; SFX.whoosh?.(); }
 
           while (nextHit < hitFrames.length && i + 1 >= hitFrames[nextHit]) {
@@ -352,7 +345,7 @@ async function vxPlay(a, t, result, kind) {
         .then(() => { enemy.style.transformOrigin = before.origin; });
       else enemy.style.transformOrigin = before.origin;
     }
-    [actor, effect, blend].forEach(img => img.remove());
+    [actor, effect].forEach(img => img.remove());
     if (damaged && result.fatal && live()) showKO();
   }
 }

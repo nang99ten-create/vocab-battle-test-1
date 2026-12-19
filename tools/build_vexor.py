@@ -55,8 +55,12 @@ def effects(key):
     return frames_of(os.path.join(RAW, '02-Hieu-ung'), MOVES[key][0] + '-FX', 1)
 
 
-def save(im, path):
-    im.save(path, 'WEBP', quality=90, method=6, alpha_quality=95)
+def save(im, path, lossless=False):
+    # Hiệu ứng lưu không nén mất dữ liệu: giữ nguyên từng viền mờ, quầng sáng và độ trong.
+    if lossless:
+        im.save(path, 'WEBP', lossless=True, quality=100, method=6, exact=True)
+    else:
+        im.save(path, 'WEBP', quality=90, method=6, alpha_quality=95)
     return hashlib.sha1(open(path, 'rb').read()).hexdigest()[:10]
 
 
@@ -68,12 +72,12 @@ def bbox(cell, threshold):
             min(cell.width, xs.max() + 1 + PAD), min(cell.height, ys.max() + 1 + PAD))
 
 
-def crop_entry(cell, path, threshold):
+def crop_entry(cell, path, threshold, lossless=False):
     box = bbox(cell, threshold)
     if not box:
         return None
     x0, y0, x1, y1 = map(int, box)
-    return [x0, y0, x1 - x0, y1 - y0, save(cell.crop(box), path)]
+    return [x0, y0, x1 - x0, y1 - y0, save(cell.crop(box), path, lossless)]
 
 
 def main():
@@ -89,7 +93,8 @@ def main():
         data['moves'][key] = {
             'pose': [crop_entry(c, os.path.join(OUT, 'pose', f'{key}{i + 1:02d}.webp'), 8)
                      for i, c in enumerate(body)],
-            'fx': [crop_entry(c, os.path.join(OUT, 'fx', f'{key}{i + 1:02d}.webp'), 3)
+            # Ngưỡng 0: mọi điểm ảnh hiệu ứng có chút độ đục đều nằm trong khung cắt.
+            'fx': [crop_entry(c, os.path.join(OUT, 'fx', f'{key}{i + 1:02d}.webp'), 0, True)
                    for i, c in enumerate(fx)],
         }
 
