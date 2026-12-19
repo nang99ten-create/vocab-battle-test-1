@@ -11,7 +11,11 @@ const NX3_CFG={
   tick:1000/12,             // gói vẽ cho 9 nhịp/giây; phát 12 nhịp/giây (nhanh 1.33×) cho khỏi lờ đờ
   // hiệu ứng nổ / va chạm: phóng to so với kích thước gốc (bội số)
   boom:{cham:1.6,manh:1.4,nut:1.45,dap:1.6,tia:1.6,bong_1:1.45,bong_2:1.45,bong_3:1.45,bao_hoa:1.35,song:1.4,vo_tan:1.4,bung_tay:1.3},
-  freeze:150, freezeLast:240, freezeCinch:110,   // khựng (hit stop): đòn thường / đòn cuối / nhịp siết (ms)
+  freeze:150, freezeLast:240, freezeCinch:80,   // khựng (hit stop): đòn lẻ / đòn cuối / nhịp siết (ms)
+  freezeChain:55, chainGap:3,  // đòn dồn (đòn sau tới trong ≤ 3 nhịp): khựng ngắn cho khỏi giật cục
+  // hiệu ứng nổ / va chạm: chạy chậm lại (fxRate = tốc độ so với bảng), không dừng khi khựng,
+  // hết ảnh thì giữ ảnh cuối, mờ dần và nở nhẹ trong fxTail ms
+  fxRate:.6, fxTail:280, fxGrow:.08,
   vib:3,                    // biên độ rung của đối thủ trong lúc khựng (px)
   shake:5,                  // biên độ rung màn hình (px) mỗi nhịp siết
   dimBase:.14, dimPeak:.34, // tối cảnh khi giữ / khi siết
@@ -125,11 +129,26 @@ async function nx3Run(a,t,r,key){
     if(e.at==='chan_ngai'||e.id==='ngai_troi')im.style.top=(T+sinkK*H*2)+'px';
   };
   const holdFx={};   // hiệu ứng giữ ảnh cuối (nhật thực tới khi hoa vỡ)
+  // hiệu ứng nổ (có trong NX3_CFG.boom): phát chậm theo rt (không dừng khi khựng), hết ảnh thì mờ dần
+  let rt=0;const bs={};
+  const burst=(e,i,tk)=>{
+    const F=e.frames,f0=F[0].t,end=F[F.length-1].t+F[F.length-1].k,R=NX3_CFG.fxRate;
+    if(tk>=f0&&!bs[i])bs[i]={r0:rt,done:false};
+    const b=bs[i];if(!b||b.done)return{on:-1};
+    const tv=f0+(rt-b.r0)/TK*R;
+    if(tv<end){let on=-1;F.forEach((f,fi)=>{if(tv>=f.t&&tv<f.t+f.k)on=fi});return{on,op:1,gr:1}}
+    const q=(rt-b.r0-(end-f0)*TK/R)/NX3_CFG.fxTail;
+    if(q>=1){b.done=true;return{on:-1}}
+    return{on:F.length-1,op:1-q*q,gr:1+NX3_CFG.fxGrow*nxtEase(q)}};
+  const bursting=()=>Object.values(bs).some(b=>!b.done);
   const fxTick=tk=>{
-    M.fx.forEach((e,i)=>{let on=-1;e.frames.forEach((f,fi)=>{if(tk>=f.t&&tk<f.t+f.k)on=fi});
-      if(on<0&&holdFx[e.id]&&tk>=e.frames[e.frames.length-1].t)on=e.frames.length-1;
+    M.fx.forEach((e,i)=>{let on=-1,B=null;
+      if(tk>=0&&NX3_CFG.boom[e.id]){B=burst(e,i,tk);on=B.on}
+      else if(tk>=0){e.frames.forEach((f,fi)=>{if(tk>=f.t&&tk<f.t+f.k)on=fi});
+        if(on<0&&holdFx[e.id]&&tk>=e.frames[e.frames.length-1].t)on=e.frames.length-1}
       fxImg[i].forEach((im,fi)=>{im.style.display=fi===on?'block':'none'});
-      if(on>=0)placeFx(i,on,e.frames[on])})};
+      if(on>=0){placeFx(i,on,e.frames[on]);const im=fxImg[i][on];im.style.opacity=B&&B.op<1?B.op.toFixed(3):'';
+        if(B&&B.gr>1)im.style.scale=(d>0?B.gr:-B.gr).toFixed(4)+' '+B.gr.toFixed(4)}})};
 
   // ---------- trúng đòn: sát thương chia theo các khung trúng ----------
   const max=room.cfg.hp,pre=Math.min(max,parseInt(($('#t'+t)?.textContent)||'',10)||r.hp[t]+r.dmg),hitTicks=M.hits.map(PT);
@@ -139,7 +158,8 @@ async function nx3Run(a,t,r,key){
     try{(big?SFX.boom:SFX.hit)?.()}catch(_){}
     pop('-'+part[i],q.x,q.y-20,fin?44:30,'#e9c5ff');
     if(fin){setHp(t,r.hp[t],max);if(r.fatal&&key!=='fin'){showKO();koShown=true}}else setHp(t,Math.max(r.hp[t],pre-lost),max);
-    freeze(fin?NX3_CFG.freezeLast:NX3_CFG.freeze);
+    const gap=(hitTicks[i+1]??1e9)-hitTicks[i];
+    freeze(fin?NX3_CFG.freezeLast:gap<=NX3_CFG.chainGap?NX3_CFG.freezeChain:NX3_CFG.freeze);
     knock(big?1.4:1)};
   // ---------- chuyển động của địch (engine điều khiển, theo đồng hồ riêng) ----------
   const tw=[];let sway=0,struggle=0,base={x:0,y:0,rot:0,sx:1,sy:1};
@@ -292,7 +312,7 @@ async function nx3Run(a,t,r,key){
     const frameStep=()=>{
       if(!live()){res();return}
       const now=performance.now(),dt=Math.min(50,now-last);last=now;
-      if(et<0)et=0;else if(now>=freezeUntil)et+=dt;
+      if(et<0)et=0;else{rt+=dt;if(now>=freezeUntil)et+=dt}
       const tk=Math.min(ticksTotal-1,Math.floor(et/TK));
       for(const c of cues)if(!c.done&&et>=c.tk*TK){c.done=true;try{c.f()}catch(e){console.error(e)}}
       if(tk!==tickNow){tickNow=tk;fx.dataset.nx3=key+':'+tk;const p=M.poses.find(q=>tk>=q.t&&tk<q.t+q.k)||M.poses[M.poses.length-1];curPose=p;if(p.anc)lastAnc=p}
@@ -301,7 +321,7 @@ async function nx3Run(a,t,r,key){
       dimTo=sys.ropes.some(R=>!R.dead&&R.tip(et/1000)>=1&&et/1000<R.dissolveAt)||sys.cages.some(c=>!c.dead)?NX3_CFG.dimBase:0;
       dimV+=(dimTo-dimV)*.08;dimEl.style.opacity=dimV.toFixed(3);
       sys.frame(et/1000,now>=freezeUntil?dt/1000:0,tg);
-      if(et>=ticksTotal*TK&&sys.ropes.every(R=>R.dead||R.dissolveAt===Infinity)){res();return}
+      if(et>=ticksTotal*TK&&!bursting()&&sys.ropes.every(R=>R.dead||R.dissolveAt===Infinity)){res();return}
       requestAnimationFrame(step)};
     requestAnimationFrame(step)});
 
