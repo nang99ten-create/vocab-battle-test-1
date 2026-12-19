@@ -12,7 +12,7 @@ const ZHI=ZHP.idle, ZHnho=ZHU('nho');
  HOMEAX.zh1=HOMEAX.zh2=ZHI.ax/ZHI.w;CARDBB.zh1=CARDBB.zh2=[0,1];
  const sk=['Điệp Châm!','Nguyệt Liêm!'],ult='MA VŨ BÁCH NHẬN!';
  CHS.push({n:'Zhalech',F:[{img:'zh1',w,zh:1,t:'Zhalech',u:'orb',c1:'#ead3ff',c2:'#853bcb',sk,ult},{img:'zh2',w,zh:2,t:'Zhalech',u:'orb',c1:'#ead3ff',c2:'#853bcb',sk,ult}]});
- NHOM_NV[i]='zhalech';NHOM.zhalech=[...Object.values(ZHP).map(x=>x.src),...Object.values(ZHF).map(x=>x.src),ZHnho];
+ NHOM_NV[i]='zhalech';NHOM.zhalech=[...Object.entries(ZHP).filter(([n])=>MID.AFR||!/\dm$/.test(n)).map(([,x])=>x.src),...Object.values(ZHF).map(x=>x.src),ZHnho];
  CARDS[i]={src:ZHP.dc07.src,c1:'#d5afff',c2:'#7420c5',zap:'#ead4ff',title:'Hắc Kính Phá Giới!',r:.75};ganAnhThe(CARDS[i]);
  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${i}"><div class="pi"><img class="p1" loading="lazy" src="${ZHnho}" alt="" draggable="false" style="--w:${Math.round(216*ZHD.nho.w/ZHD.nho.h)}"></div><b>Zhalech</b><small>Không có dạng tiến hóa</small></div>`);
  $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:i});
@@ -92,7 +92,7 @@ async function zhRun(C,r,S){
  const {T,d,H,t}=C,key=(p,n)=>p+String(n).padStart(2,'0'),F=S.frames;
  const c0=C.center(),gap=Math.max(0,S.gap?S.gap(C,c0):Math.abs(c0.x-C.x)-H*.62),fxImg={};
  await Promise.all([...F.map(s=>{const i=new Image();i.src=ZHP[key(S.pose,s[0])].src;return i.decode().catch(()=>{})}),
-  ...F.filter(s=>ZHP[key(S.pose,s[0])+'m']).map(s=>{const i=new Image();i.src=ZHP[key(S.pose,s[0])+'m'].src;return i.decode().catch(()=>{})}),
+  ...F.filter(s=>MID.AFR&&ZHP[key(S.pose,s[0])+'m']).map(s=>{const i=new Image();i.src=ZHP[key(S.pose,s[0])+'m'].src;return i.decode().catch(()=>{})}),
   ...F.filter(s=>s[4]).map(s=>{const n=key(S.fx,s[4]),i=new Image();i.src=ZHF[n].src;i.draggable=false;i.dataset.zhfx=n;
    i.style.cssText='position:absolute;max-width:none;pointer-events:none';fxImg[n]=i;return i.decode().catch(()=>{})})]);
  if(!C.live())return;
@@ -143,7 +143,7 @@ async function zhRun(C,r,S){
    if(h!==undefined){hit(h);S.hits[h]?.(ctx)}
    // khung giữa RIFE (nếu có): nửa sau thời lượng hiện ảnh nội suy n -> n+1, cùng chỗ đứng
    const mid=key(S.pose,n)+'m';
-   if(ZHP[mid]&&ms>=40){await C.P(Math.round(ms/2));const at=C.body.style.translate;await C.show(mid);C.body.style.translate=at;await C.P(ms-Math.round(ms/2))}
+   if(MID.AFR&&ZHP[mid]&&ms>=40){await C.P(Math.round(ms/2));const at=C.body.style.translate;await C.show(mid);C.body.style.translate=at;await C.P(ms-Math.round(ms/2))}
    else await C.P(ms);
   }
   setFx(null);C.dim(0,260);await C.P(120);

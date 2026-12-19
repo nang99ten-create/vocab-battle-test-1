@@ -11,6 +11,9 @@
   const uof = f => f && (f.s || f.src);
   const key = u => String(u || '').split('?')[0];
   const DATA = () => window.MIDDATA || {};
+  // AFR (chèn khung giữa RIFE) đang TẮT: khung giữa làm chuyển động lờ đờ như quay chậm.
+  // Đặt  AFR = true  để bật lại (cần nạp lại các file *mid*.js trong index.html).
+  const AFR = false;
   const STEP = 28;                     // ms cho mỗi khung giữa
   const loaded = new Map();            // url -> {im, ok}
   function load(u) {
@@ -21,11 +24,13 @@
   }
   const ready = list => list.every(f => load(f.s).ok);
   function prefetch(folder) {          // tải trước (nền) mọi khung giữa của một thư mục nhân vật
+    if (!AFR) return;
     const d = DATA(); const pre = '/sprites/' + folder + '/';
     for (const k in d) if (k.startsWith(pre) || k.indexOf('>' + pre) > 0) d[k].forEach(f => load(f.s));
   }
   const MINGAP = 80;                    // khung trước giữ < 80ms: chuỗi vốn đã nhanh, không chèn thêm
   function find(a, b, gap) {
+    if (!AFR) return null;
     if (!uof(a) || !uof(b)) return null;
     if (gap !== undefined && gap < MINGAP) return null;
     const ka = key(uof(a)), kb = key(uof(b)); if (ka === kb) return null;
@@ -45,6 +50,7 @@
   // Bọc actor.show(name,ms,...) (Lux / Yeti / Selina): khi đổi tư thế mà có khung giữa thì chiếu chúng trước.
   //   descOf(name) -> {s|src,w,h,ax,gy,k} | null ;  reg(tênGiả, desc) đăng ký khung giữa như một "tư thế" mới trong bảng của nhân vật.
   function wrapShow(A, descOf, reg) {
+    if (!AFR) return A;
     const orig = A.show; let last = null, lastT = 0, pend = [];
     A.show = function (name, ms, ...rest) {
       pend.forEach(clearTimeout); pend = [];
@@ -72,5 +78,5 @@
     return A;
   }
   if (/[?&]midlog=1/.test(location.search)) window.__MIDLOG = window.__MIDLOG || {};
-  window.MID = { STEP, MINGAP, key, find, log, prefetch, load, ready, wrapShow, data: DATA };
+  window.MID = { AFR, STEP, MINGAP, key, find, log, prefetch, load, ready, wrapShow, data: DATA };
 })();

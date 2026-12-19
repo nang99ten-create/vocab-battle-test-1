@@ -1,5 +1,5 @@
 /* =====================================================================
- *  NYXARIA v3 – bộ phát chiêu theo nhịp (9 nhịp/giây) cho 4 chiêu mới:
+ *  NYXARIA v3 – bộ phát chiêu theo nhịp (12 nhịp/giây) cho 4 chiêu mới:
  *    Nguyệt Hồn Tiên · Gót Gai · Ngục Vườn Gai Đen (liên kích) · Ngai Vương Vĩnh Dạ (kết liễu)
  *  Dữ liệu: public/nx3data.js (sinh bởi tools/build_nyxaria_v3.py). Ảnh: /sprites/nyxaria/v3/.
  *  Ảnh PNG chỉ dùng cho thân Nyxaria, vệt quất, vụ nổ, ngai, nhật thực, đóa hồng.
@@ -8,7 +8,9 @@
  * ===================================================================== */
 const NX3U=(f,v)=>`/sprites/nyxaria/v3/${f}.webp?v=${v||NX3.v}`;
 const NX3_CFG={
-  tick:1000/9,
+  tick:1000/12,             // gói vẽ cho 9 nhịp/giây; phát 12 nhịp/giây (nhanh 1.33×) cho khỏi lờ đờ
+  // hiệu ứng nổ / va chạm: phóng to so với kích thước gốc (bội số)
+  boom:{cham:1.6,manh:1.4,nut:1.45,dap:1.6,tia:1.6,bong_1:1.45,bong_2:1.45,bong_3:1.45,bao_hoa:1.35,song:1.4,vo_tan:1.4,bung_tay:1.3},
   freeze:150, freezeLast:240, freezeCinch:110,   // khựng (hit stop): đòn thường / đòn cuối / nhịp siết (ms)
   vib:3,                    // biên độ rung của đối thủ trong lúc khựng (px)
   shake:5,                  // biên độ rung màn hình (px) mỗi nhịp siết
@@ -113,6 +115,7 @@ async function nx3Run(a,t,r,key){
     if(e.wH){w=e.wH[Math.min(fi,e.wH.length-1)]*H;h=w*fr.h/fr.w}
     else if(e.hH){h=e.hH[Math.min(fi,e.hH.length-1)]*H;w=h*fr.w/fr.h}
     else{w=fr.ow/(e.size==='large'?NX3_CFG.largeFx:NX3_CFG.smallFx)*H;h=w*fr.h/fr.w}
+    const bk=NX3_CFG.boom[e.id]||1;w*=bk;h*=bk;
     let ax=fr.ax,ay=fr.ay;const p=anchorPt(e.id,e,fi,fr);
     if(e.id==='nguyet'){ax=.02}                  // vệt trăng: đuôi ở tay cầm roi, mở về phía địch
     if(e.id==='luot'){ax=.9;ay=.85}               // vệt bóng sau gót khi trượt
@@ -177,7 +180,7 @@ async function nx3Run(a,t,r,key){
     aura.to=.7;
     const c0=tg.feet(),gap=Math.max(0,Math.abs(c0.x-X)-NX3_CFG.gapDash*H-tg.torsoW*.5);
     const dash=M.poses.filter(p=>p.dash!==undefined),jump=M.poses.filter(p=>p.jump!==undefined);
-    const lerpK=(arr,f,tk)=>{if(!arr.length)return 0;if(tk<=arr[0].t)return arr[0][f];for(let i=1;i<arr.length;i++)if(tk<=arr[i].t){const a0=arr[i-1],a1=arr[i],q=(tk-a0.t)/(a1.t-a0.t);return a0[f]+(a1[f]-a0[f])*q}return arr[arr.length-1][f]};
+    const lerpK=(arr,f,tk)=>arr.length?nxtCurve(arr.map(m=>m.t),arr.map(m=>m[f]),tk):0;   // đường cong mượt qua các mốc
     tm=tk=>({x:X+d*gap*lerpK(dash,'dash',tk),y:FY+lerpK(jump,'jump',tk)*H});
     // 11–24: roi nối ở whip_tip, đón ở 12, siết tới 18, nâng theo tay tới 24
     const wrap=ropeW(nxtWrap(tg,{lead:false,bands:[{v0:.58,v1:.49,turns:1.1,rk:1.0,w:1},{v0:.43,v1:.26,turns:1.6,rk:1.1,w:1.1}],seed:11,dur:.3,born:PT(12)*TK/1000}));

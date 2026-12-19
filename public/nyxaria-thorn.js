@@ -28,6 +28,15 @@ const NXT_LOW=(navigator.hardwareConcurrency||8)<=4||(navigator.deviceMemory||8)
 const nxtClamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const nxtEase=p=>1-Math.pow(1-nxtClamp(p),3);
 const nxtSmooth=p=>{p=nxtClamp(p);return p*p*(3-2*p)};
+// Đường cong đơn điệu (Hermite bậc ba, kiểu Fritsch–Carlson) qua các mốc (T[i], V[i]):
+// đi qua đúng từng mốc, đổi hướng không gãy góc, không vọt quá mốc. Dùng cho đường di chuyển giữa các mốc.
+function nxtCurve(T,V,t){
+  const n=T.length;if(!n)return 0;if(t<=T[0])return V[0];if(t>=T[n-1])return V[n-1];
+  let i=1;while(t>T[i])i++;
+  const sl=j=>(V[j+1]-V[j])/Math.max(1e-6,T[j+1]-T[j]);
+  const tan=j=>{if(j===0)return sl(0);if(j===n-1)return sl(n-2);const a=sl(j-1),b=sl(j);return a*b<=0?0:2/(1/a+1/b)};
+  const h=T[i]-T[i-1],q=(t-T[i-1])/h,q2=q*q,q3=q2*q;
+  return(2*q3-3*q2+1)*V[i-1]+(q3-2*q2+q)*h*tan(i-1)+(-2*q3+3*q2)*V[i]+(q3-q2)*h*tan(i)}
 function nxtRand(seed){let s=seed>>>0||1;return()=>((s=Math.imul(s^s>>>15,2246822507)^Math.imul(s^s>>>13,3266489909),s^=s>>>16)>>>0)/4294967296}
 
 // ---------- hồ sơ thân địch: tâm và bán kính theo từng độ cao, đo một lần ----------

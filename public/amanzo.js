@@ -21,7 +21,7 @@ for(const n in AMD.fx)AMF[n]={src:AMU('fx/'+n,AMD.fx[n].v),...AMD.fx[n]};
     {img:'am1',am:1,w:TW,t:'Amanzo',u:'orb',c1:'#c8ffb0',c2:'#3fbf5a',sk,ult},
     {img:'am2',am:2,w:TW,t:'Amanzo',u:'orb',c1:'#e2ffc8',c2:'#57d46c',sk,ult}]});
   NHOM_NV[so]='amanzo';
-  NHOM.amanzo=[...new Set([...Object.values(AMP).map(f=>f.src),...Object.values(AMF).map(f=>f.src),AMH.nho])];
+  NHOM.amanzo=[...new Set([...Object.entries(AMP).filter(([n])=>MID.AFR||!/\dm$/.test(n)).map(([,f])=>f.src),...Object.values(AMF).map(f=>f.src),AMH.nho])];
   CARDS[so]={src:AMP.l35.src,c1:'#c8ffb0',c2:'#3fbf5a',zap:'#eaffd8',title:'Thực Nhân Hoa – Vạn Căn Thôn Thiên!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
   $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${AMH.nho}" alt="" draggable="false" style="--w:${Math.round(216*AMD.nho.w/AMD.nho.h)}"></div><b>${c.n}</b><small>Không có dạng tiến hóa</small></div>`);
@@ -277,7 +277,7 @@ async function amRun(C,t,r,S){
   const {me,d,T,HT}=C,F=S.frames,fxImg={};
   await Promise.all(F.flatMap(([n])=>{
     const pi=new Image();pi.src=AMP[amKey(S.pose,n)].src;
-    const mm=AMP[amKey(S.pose,n)+'m'];if(mm){const q=new Image();q.src=mm.src;q.decode().catch(()=>{})}
+    const mm=MID.AFR&&AMP[amKey(S.pose,n)+'m'];if(mm){const q=new Image();q.src=mm.src;q.decode().catch(()=>{})}
     const fn=amKey(S.fx,n),fi=new Image();fi.src=AMF[fn].src;fi.draggable=false;fi.dataset.amfx=fn;
     fi.style.cssText='position:absolute;max-width:none;pointer-events:none;';fxImg[fn]=fi;
     return [pi.decode().catch(()=>{}),fi.decode().catch(()=>{})]}));
@@ -320,7 +320,7 @@ async function amRun(C,t,r,S){
       let hold=0;if(o.hit!==undefined){hold=hit(o.hit)||0;S.hits?.[o.hit]?.(x)}
       // khung giữa RIFE (nếu có): nửa sau thời lượng hiện ảnh nội suy n -> n+1
       const mid=amKey(S.pose,n)+'m';
-      if(AMP[mid]&&ms>=40){await C.P(Math.round(ms/2)+hold);await me.show(mid);if(!C.live())throw EVAB;await C.P(ms-Math.round(ms/2))}
+      if(MID.AFR&&AMP[mid]&&ms>=40){await C.P(Math.round(ms/2)+hold);await me.show(mid);if(!C.live())throw EVAB;await C.P(ms-Math.round(ms/2))}
       else await C.P(ms+hold);
     }
     const last=host.firstChild;cur=null;
