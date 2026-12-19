@@ -4,7 +4,7 @@ import sys,hashlib,json,os
 from PIL import Image
 root=sys.argv[1]
 src={'Naruto':'sprites/naruto/nho_naruto1.webp','Sasuke':'sprites/sasuke/nho_sasuke1.webp','Hùng HUST':'sprites/hung/nho_hung1.webp',
-'Luffy':'sprites/luffy/nho_luffy1.webp','Bác Sĩ Duy':'sprites/duy/nho_duy1.webp','Eren':'sprites/eren/nho_eren1.webp','Lux Slight':'sprites/lux/nho_lux1.webp',
+'Luffy':'sprites/luffy/nho_luffy1.webp','Bác Sĩ Duy':'sprites/duy/nho_duy1.webp','Eren':'sprites/eren/nho_eren1.webp','Lux Slight':'sprites/lux-slight/loop/portrait.webp',
 'Mặc Dạ':'sprites/macda/idle.webp','Selina':'sprites/thienthan/nho.webp','Yeti Hydrosmind':'sprites/yeti/nho.webp','Nyxaria':'sprites/nyxaria/nho.webp',
 'Voltra':'sprites/voltra/nho.webp','Richter':'sprites/richter/nho.webp','Ariael':'sprites/ariael/nho.webp','Amanzo':'sprites/amanzo/nho.webp','Zhalech':'public/sprites/zhalech/nho.webp'}
 out=os.path.join(root,'sprites/chon');os.makedirs(out,exist_ok=True);man={}

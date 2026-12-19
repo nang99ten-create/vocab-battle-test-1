@@ -611,7 +611,7 @@ async function collapse(t){
 async function finisher(a,t,r){
   const g=gen;
   document.activeElement.blur();$('#stage').scrollIntoView({block:'center'});
-  setHp(a,r.hp[a],room.cfg.hp);if(!(r.atk===a&&(F(a).zh||F(a).hk)))setHp(t,r.hp[t],room.cfg.hp);
+  setHp(a,r.hp[a],room.cfg.hp);if(!(r.atk===a&&(F(a).zh||F(a).hk||F(a).lux)))setHp(t,r.hp[t],room.cfg.hp);
   SFX.finisher();
   if(r.atk===a){SL=1.7;const c=F(a),d=a?-1:1; // đòn cuối quay chậm
     if(chieuXoa(a,'fin'))await chieuTrong(a,t,r);else if(c.hk)await hkPlay(a,t,r,'fin');else if(c.vl)await vlPlay(a,t,r,'fin');else if(c.nx)await nxPlay(a,t,r,'fin');else if(c.yt)await ytPlay(a,t,r,'fin');else if(c.tt)await ttPlay(a,t,r,'fin');else if(c.md)await mdPlay(a,t,r,'fin');else if(c.lux)await luxPlay(a,t,r,'fin');else if(c.sx&&SXM[c.sx].fin)await sxPlay(a,t,r,'fin');else if(c.dz)await dzPlay(a,t,r,'fin');else if(c.lf)await lfPlay(a,t,r,'fin');else if(c.rc)await rcPlay(a,t,r,'fin');else if(c.ar)await arPlay(a,t,r,'fin');else if(c.am)await amPlay(a,t,r,'fin');else if(c.zh)await zhPlay(a,t,r,'fin');else if(chs[a]===0)await naruFin(a,t,r);else if(c.hg)await hgPlay(a,t,r,c,1);else if(c.ev)await evFin(a,t,r,c,d);else if(c.sp==='s')await sasAma(a,t,r);else if(r.ult)await sUlt(a,t,r,c,d);else{const L=variants(c);await L[cur.i%L.length](a,t,r,c,d)}
@@ -2818,7 +2818,7 @@ NHAN_VAT_MOI.forEach(n=>{
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
 });
 </script>
-<script src="/lux.js"></script>
+<script src="/lux-data.js"></script><script src="/lux-mid.js"></script><script src="/lux.js"></script>
 <script src="/macda-manifest.js"></script>
 <script src="/macda-mid.js"></script>
 <script src="/macda-engine.js"></script>
@@ -2832,7 +2832,7 @@ NHAN_VAT_MOI.forEach(n=>{
 // ===== BẢNG CHỌN NHÂN VẬT (phòng chờ + phòng tập) =====
 // Mỗi ô 1 ảnh dạng 1, đã cắt sát người và cùng chiều cao (sprites/chon/), nên mọi nhân vật trong bảng cao bằng nhau.
 // Thêm nhân vật mới: chạy lại công cụ tạo ảnh bảng chọn hoặc để trống -> dùng ảnh nhỏ sẵn có (NHO) của nhân vật.
-const CHON={"Naruto": "/sprites/chon/c0.webp?v=9f2606f9", "Sasuke": "/sprites/chon/c1.webp?v=b539e0ce", "Hùng HUST": "/sprites/chon/c2.webp?v=74ffd7c2", "Luffy": "/sprites/chon/c3.webp?v=4f32d39b", "Bác Sĩ Duy": "/sprites/chon/c4.webp?v=fec5dee3", "Eren": "/sprites/chon/c5.webp?v=fefc862f", "Lux Slight": "/sprites/chon/c6.webp?v=666267c7", "Mặc Dạ": "/sprites/chon/c7.webp?v=e6961b8b", "Selina": "/sprites/chon/c8.webp?v=945a991a", "Yeti Hydrosmind": "/sprites/chon/c9.webp?v=a4e25d11", "Nyxaria": "/sprites/chon/c10.webp?v=c11ec511", "Voltra": "/sprites/chon/c11.webp?v=a3559824", "Richter": "/sprites/chon/c12.webp?v=1c271184", "Ariael": "/sprites/chon/c13.webp?v=3063abbe", "Amanzo": "/sprites/chon/c14.webp?v=42178ba4", "Zhalech": "/sprites/chon/c15.webp?v=f417812e"};
+const CHON={"Naruto": "/sprites/chon/c0.webp?v=9f2606f9", "Sasuke": "/sprites/chon/c1.webp?v=b539e0ce", "Hùng HUST": "/sprites/chon/c2.webp?v=74ffd7c2", "Luffy": "/sprites/chon/c3.webp?v=4f32d39b", "Bác Sĩ Duy": "/sprites/chon/c4.webp?v=fec5dee3", "Eren": "/sprites/chon/c5.webp?v=fefc862f", "Lux Slight": "/sprites/chon/c6.webp?v=b9b958db", "Mặc Dạ": "/sprites/chon/c7.webp?v=e6961b8b", "Selina": "/sprites/chon/c8.webp?v=945a991a", "Yeti Hydrosmind": "/sprites/chon/c9.webp?v=a4e25d11", "Nyxaria": "/sprites/chon/c10.webp?v=c11ec511", "Voltra": "/sprites/chon/c11.webp?v=a3559824", "Richter": "/sprites/chon/c12.webp?v=1c271184", "Ariael": "/sprites/chon/c13.webp?v=3063abbe", "Amanzo": "/sprites/chon/c14.webp?v=42178ba4", "Zhalech": "/sprites/chon/c15.webp?v=f417812e"};
 function chonCard(c,i,cls){const f0=c.F[0],f1=c.F[1]||f0,tien=f1.t&&f1.t!==f0.t;
   return `<div class="${cls}" data-i="${i}"><div class="pi"><img class="p1" loading="lazy" decoding="async" src="${CHON[c.n]||NHO[f0.img]||SPR[f0.img]}" alt="${c.n}" draggable="false"></div><b>${c.n}</b><small>${tien?'Tiến hoá: '+f1.t:'Không tiến hoá'}</small></div>`}
 (()=>{const el=$('#picks');el.innerHTML=CHS.map((c,i)=>chonCard(c,i,'pk')).join('');
@@ -2848,7 +2848,7 @@ const TIEU_SU={
  'Luffy':'Thuyền trưởng cao su, càng đánh càng hăng. (Thêm tiểu sử ở đây.)',
  'Bác Sĩ Duy':'Vị bác sĩ bí ẩn có thể bẻ cong thời gian. (Thêm tiểu sử ở đây.)',
  'Eren':'Chiến binh mang sức mạnh Titan. (Thêm tiểu sử ở đây.)',
- 'Lux Slight':'Pháp sư ánh sáng đứng từ xa, vung trượng bắn tia sáng và triệu hồi tinh cầu. (Thêm tiểu sử ở đây.)',
+ 'Lux Slight':'Pháp sư ánh sáng tóc bạc, khăn vàng, cầm trượng ngôi sao: giấu mũi sáng trong trượng để đâm vượt tầm, đặt gương dưới chân địch để hất tung, dẫn một tia sáng qua bốn tấm gương trong Hành Lang Vạn Kính. Kết liễu Giờ Thứ Mười Ba dựng mặt đồng hồ kính màu sau lưng đối thủ, gõ tiếng chuông thứ mười ba và hạ thanh kiếm có cánh.',
  'Mặc Dạ':'Thiếu nữ bịt mắt, luôn có chú mèo đen trên vai. Cô gần như không cử động, chỉ khẽ ra hiệu bằng tay để bầy thú bóng tối săn đuổi đối thủ. (Thêm tiểu sử ở đây.)',
  'Selina':'Selina là thiên thần đôi cánh trắng mang ánh sáng và lông vũ, lướt đi như gió rồi chém xuyên kẻ địch. (Thêm tiểu sử ở đây.)',
  'Ariael':'Đại thiên sứ sáu cánh cầm Thánh Điển: triệu hồi giáo ánh sáng, mở cổng không gian, phong ấn và xiềng xích trong liên kích Thánh Điển Phán Quyết. Kết liễu Thiên Giới Sắc Lệnh – Vương Miện Tinh Tú triệu hồi vương miện kiếm khổng lồ và giáng thánh quang nổ tung thành đôi cánh tinh tú.',
