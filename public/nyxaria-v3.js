@@ -11,8 +11,8 @@ const NX3_CFG={
   tick:1000/12,             // gói vẽ cho 9 nhịp/giây; phát 12 nhịp/giây (nhanh 1.33×) cho khỏi lờ đờ
   // hiệu ứng nổ / va chạm: phóng to so với kích thước gốc (bội số)
   boom:{cham:1.6,manh:1.4,nut:1.45,dap:1.6,tia:1.6,bong_1:1.45,bong_2:1.45,bong_3:1.45,bao_hoa:1.35,song:1.4,vo_tan:1.4,bung_tay:1.3},
-  freeze:150, freezeLast:240, freezeCinch:80,   // khựng (hit stop): đòn lẻ / đòn cuối / nhịp siết (ms)
-  freezeChain:55, chainGap:3,  // đòn dồn (đòn sau tới trong ≤ 3 nhịp): khựng ngắn cho khỏi giật cục
+  freeze:185, freezeLast:300, freezeCinch:100,  // khựng (hit stop): đòn lẻ / đòn cuối / nhịp siết (ms)
+  freezeChain:72, chainGap:3,  // đòn dồn (đòn sau tới trong ≤ 3 nhịp): khựng ngắn cho khỏi giật cục
   // hiệu ứng nổ / va chạm: chạy chậm lại (fxRate = tốc độ so với bảng), không dừng khi khựng,
   // hết ảnh thì giữ ảnh cuối, mờ dần và nở nhẹ trong fxTail ms
   fxRate:.5, fxTail:700, fxGrow:.1,
@@ -25,6 +25,9 @@ const NX3_CFG={
   smallFx:700, largeFx:790, // ảnh hiệu ứng không ghi kích thước: cạnh ảnh gốc / số này = bội số H
   backFx:['nhat_thuc','bong_lan','ngai_troi'],
   gapDash:.8,               // liên kích: trượt tới cách đối thủ 0.8 H
+  // liên kích: cú lướt mở đầu bật mạnh ngay khi vệt bóng hiện (nhịp: tiến độ), vệt bóng chạy suốt quãng trượt
+  dash:{2:0,3:.08,4:.24,5:.46,6:.68,7:.85,8:.95,9:1},
+  retime:{combo:{luot:[[3,1],[4,2],[6,1],[7,2]],khoi:[[1,1],[2,1],[3,1]]}},
   reach:{hit1:2.05,hit2:1.75} // đòn thường: khoảng cách tối đa (×H) từ chân Nyxaria tới tâm địch
 };
 let nx3Alt=0;
@@ -35,6 +38,7 @@ function nxPlay(a,t,r,kind){
 
 async function nx3Run(a,t,r,key){
   const M=NX3.moves[key],g=gen,live=()=>g===gen,A=$('#c'+a),Tc=$('#c'+t),fx=$('#fx'),cam=$('#cam'),d=a?-1:1,TK=NX3_CFG.tick;
+  const RT=NX3_CFG.retime[key];if(RT)M.fx.forEach(e=>{const r=RT[e.id];if(r)e.frames.forEach((f,i)=>{if(r[i]){f.t=r[i][0];f.k=r[i][1]}})});
   const ID=NX3.idle,aimg=A.querySelector('img'),B=nxtLocal(fx,aimg.getBoundingClientRect());
   const H=B.h*ID.sh/ID.h,X=B.x+B.w*(a?1-ID.ax/ID.w:ID.ax/ID.w),FY=B.y+B.h*ID.gy/ID.h;
   const made=[],add=(e,z,parent=fx,before=null)=>{e.style.position='absolute';e.style.pointerEvents='none';if(z!=null)e.style.zIndex=z;before?parent.insertBefore(e,before):parent.appendChild(e);made.push(e);return e};
@@ -206,7 +210,7 @@ async function nx3Run(a,t,r,key){
   if(key==='combo'){
     aura.to=.7;
     const c0=tg.feet(),gap=Math.max(0,Math.abs(c0.x-X)-NX3_CFG.gapDash*H-tg.torsoW*.5);
-    const dash=M.poses.filter(p=>p.dash!==undefined),jump=M.poses.filter(p=>p.jump!==undefined);
+    const dash=Object.entries(NX3_CFG.dash).map(([t,v])=>({t:+t,dash:v})),jump=M.poses.filter(p=>p.jump!==undefined);
     const lerpK=(arr,f,tk)=>arr.length?nxtCurve(arr.map(m=>m.t),arr.map(m=>m[f]),tk):0;   // đường cong mượt qua các mốc
     tm=tk=>({x:X+d*gap*lerpK(dash,'dash',tk),y:FY+lerpK(jump,'jump',tk)*H});
     // 11–24: roi nối ở whip_tip, đón ở 12, siết tới 18, nâng theo tay tới 24

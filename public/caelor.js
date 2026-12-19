@@ -11,8 +11,8 @@ const CE_CFG={
   frame:1000/15,             // gói vẽ cho 12 khung/giây; phát 15 khung/giây (nhanh 1.25×) cho khỏi lờ đờ
   // hiệu ứng nổ / va chạm: phóng to so với kích thước gốc (bội số)
   boom:{ten_den:1.5,hong_den:1.45,tim_no:1.6,du_am:1.5,tia_cham:1.6,bao_long_vu:1.3,tim_vo:1.4,khoi_tim:1.3,gai_den:1.2},
-  freeze:150, freezeLast:240, // khựng (hit stop) khi trúng: đòn lẻ / đòn cuối (ms)
-  freezeChain:55, chainGap:4, // đòn dồn (đòn sau tới trong ≤ 4 khung): khựng ngắn cho khỏi giật cục
+  freeze:185, freezeLast:300, // khựng (hit stop) khi trúng: đòn lẻ / đòn cuối (ms)
+  freezeChain:72, chainGap:4, // đòn dồn (đòn sau tới trong ≤ 4 khung): khựng ngắn cho khỏi giật cục
   // hiệu ứng nổ / va chạm: chạy chậm lại (fxRate = tốc độ so với bảng), không dừng khi khựng,
   // hết ảnh thì giữ ảnh cuối, mờ dần và nở nhẹ trong fxTail ms
   fxRate:.5, fxTail:700, fxGrow:.1,
