@@ -1,0 +1,30 @@
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — DIỆP NHẬN HỒI PHONG
+
+Amanzo • Đánh thường tầm xa • 12 khung • Gợi ý 20 khung/giây
+
+Cho một chiếc lá mọc lớn dần trên đầu đũa, bung khỏi gân lá như lưỡi dao khi Amanzo bước tới. Lá lướt thấp rồi hất lên xuyên qua ngực đối phương. Từ đám lá vỡ, một mảnh vàng vòng ngược về đúng đầu đũa đang chờ sẵn.
+
+Chỉ khung 08 gây sát thương. Giữ thêm 35 ms nếu trúng. Dùng tọa độ gần đúng của đầu đũa trong năm ô đầu là (294, 72), (295, 65), (217, 35), (205, 17), (245, 30). Khi phóng, nội suy vị trí của chiếc lá theo đường cong từ đũa đến ngực mục tiêu. Trên đường về, canh theo mảnh vàng thay vì tâm ô. Nếu đối thủ né, giữ quỹ đạo đã phóng và cho lá đổi chiều tại giới hạn tầm đánh.
+
+Dựng hai lớp cùng số khung, hướng mặc định sang phải. Đọc từng PNG từ trái qua phải rồi xuống hàng. Mỗi ảnh động tác có 3 × 2 ô, mỗi ô 512 × 384 px, mốc chân (224, 346). Mỗi dải hiệu ứng có 3 × 1 ô, mỗi ô 512 × 512 px, mốc giữa (256, 256). Tọa độ tính từ góc trên trái của ô. Khi đổi hướng, lật đồng thời hai lớp và các điểm neo quanh trục nhân vật. Chỉ xét trúng một lần khi vào khung ghi sát thương, kể cả khi giữ hình.
+
+Rút lá khỏi đũa · 01–05
+
+Khung 01 — Amanzo đứng thủ, đũa nghiêng lên trước mặt. Một vòng sáng xanh rất mảnh hiện quanh chấm vàng ở đầu đũa.
+Khung 02 — Cậu chùng gối, tay trống mở ngang bụng. Chấm vàng tách vỏ, mầm xanh lớn dần bên trong vòng nghiêng.
+Khung 03 — Đũa kéo về sau đầu, tay còn lại vươn về phía đối thủ. Mầm duỗi thành lá nhọn, gân giữa sáng lên.
+Khung 04 — Cậu mở vai, đưa đũa lên cao phía sau, mắt dõi theo hướng tay trống. Vòng sáng dựng dốc, mép lá có viền vàng rõ hơn.
+Khung 05 — Chân trước sải dài, áo choàng bung về trái. Cậu quét đũa qua đỉnh đầu, chiếc lá căng hết chiều dài trong vòng phép.
+
+Lưỡi lá rời tay · 06–08
+
+Khung 06 — Chân trước chịu lực, cổ tay quất đũa qua trán. Vòng phép vỡ thành đuôi sáng. Lá rời đũa, đi được khoảng một phần ba quãng đường và hơi chúc xuống.
+Khung 07 — Cậu lao tới, duỗi tay ngang vai. Lá ép sát phía dưới ngực mục tiêu, mũi lá bắt đầu cong lên. Đối thủ vẫn có thể tránh.
+Khung 08 — Đầu đũa vung chéo xuống theo đà. Đặt tâm ô trên ngực đối thủ. Lá cắt xuyên từ trái sang phải, quạt sáng xanh vàng bung ra. Gây sát thương một lần, đẩy vai đối thủ lùi nhẹ.
+
+Hồi phong · 09–12
+
+Khung 09 — Amanzo hạ đũa gần gối, mở bàn tay trống để ghìm đà. Nhát cắt đi qua, một mảnh lá vàng tách lên từ mép phải vùng sáng. Đối thủ ngả ra sau.
+Khung 10 — Cậu kéo trọng lượng về chân sau và đưa đũa về ngang hông. Mảnh vàng lượn ngược qua đỉnh đường cong, về nửa quãng đường. Đối thủ đứng lại.
+Khung 11 — Cậu nâng đầu đũa đón lá. Đuôi sáng thu ngắn, mảnh vàng hạ về bên trái cung bay, cách đũa một khoảng nhỏ. Đối thủ đã hết phản ứng.
+Khung 12 — Đũa dựng về thế thủ. Đặt đốm cuối ở đầu đũa, dùng mốc xấp xỉ (107, 241) trong ô hiệu ứng. Xóa lớp lá sau khung này. Toàn bộ đường bay về chỉ là dư âm.

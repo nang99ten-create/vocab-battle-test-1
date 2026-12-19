@@ -10,10 +10,10 @@ const ZHI=ZHP.idle, ZHnho=ZHU('nho');
  const i=CHS.length,w=ZHI.w*400/ZHI.h;
  SPR.zh1=SPR.zh2=ZHI.src;NHO.zh1=NHO.zh2=ZHnho;
  HOMEAX.zh1=HOMEAX.zh2=ZHI.ax/ZHI.w;CARDBB.zh1=CARDBB.zh2=[0,1];
- const sk=['Lưỡi Quạt Tử Phong!','Hắc Phiến Hồi Toàn!'],ult='MA VŨ BÁCH NHẬN!';
+ const sk=['Điệp Châm!','Nguyệt Liêm!'],ult='MA VŨ BÁCH NHẬN!';
  CHS.push({n:'Zhalech',F:[{img:'zh1',w,zh:1,t:'Zhalech',u:'orb',c1:'#ead3ff',c2:'#853bcb',sk,ult},{img:'zh2',w,zh:2,t:'Zhalech',u:'orb',c1:'#ead3ff',c2:'#853bcb',sk,ult}]});
  NHOM_NV[i]='zhalech';NHOM.zhalech=[...Object.values(ZHP).map(x=>x.src),...Object.values(ZHF).map(x=>x.src),ZHnho];
- CARDS[i]={src:ZHP.p03.src,c1:'#d5afff',c2:'#7420c5',zap:'#ead4ff',title:'Hắc Kính Phá Giới!',r:.75};ganAnhThe(CARDS[i]);
+ CARDS[i]={src:ZHP.dc07.src,c1:'#d5afff',c2:'#7420c5',zap:'#ead4ff',title:'Hắc Kính Phá Giới!',r:.75};ganAnhThe(CARDS[i]);
  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${i}"><div class="pi"><img class="p1" loading="lazy" src="${ZHnho}" alt="" draggable="false" style="--w:${Math.round(216*ZHD.nho.w/ZHD.nho.h)}"></div><b>Zhalech</b><small>Không có dạng tiến hóa</small></div>`);
  $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:i});
 })();
@@ -71,11 +71,6 @@ function zhCtx(a,t){
   C.px=C.x+d*H*move;C.body.style.translate=C.px+'px '+y+'px';
  };
  C.poses=async(frames)=>{for(const [n,ms,m] of frames){await C.show(n,m);await C.P(ms)}};
- C.hand=(n='p08')=>{
-   // Hand points for throw/release and catch are stored relative to grounded sprite.
-   const p=ZHP[n],h=p.hand||[p.ax+p.h*.33,p.gy-p.h*.62];
-   return{x:C.x+d*(h[0]-p.ax)*k,y:C.y+(h[1]-p.gy)*k}
- };
  C.begin=async(title)=>{shout(a,title,1);await C.show('idle');hid(A,1)};
  C.end=async()=>{await C.show('idle');await C.P(130)};
  C.impact=(r,last=false,big=false)=>{
@@ -89,104 +84,15 @@ function zhCtx(a,t){
  C.clean=()=>{C.made.forEach(e=>e.remove());if(C.live())hid(A,0);else if(A.querySelector('.in').style.opacity==='0')hid(A,0)};
  return C;
 }
-// One FX track; anchor coordinates remain exact while scale is adjusted to fit.
-// Flight effects do not need stage fitting; their path is explicit.
-// ZHX enlarges every effect (after fitting) while the anchor stays on the
-// target's centre; the stage clips whatever reaches past its border.
-const ZHX=2;
-const zhF=(n,ms,s0,s1=s0,at=null)=>({n,ms,s0,s1,at});
-async function zhFX(C,frames,o={}){
- const images=frames.map(f=>{const m=ZHF[f.n];if(!m)throw Error('Missing FX '+f.n);const im=new Image();im.src=m.src;im.dataset.zhfx=f.n;im.draggable=false;
- im.style.cssText='position:absolute;max-width:none;pointer-events:none;filter:none;transform-origin:0 0;';return im});
- await Promise.all(images.map(im=>im.decode()));if(!C.live())return;
- const host=C.add(document.createElement('div'),o.z??12);host.dataset.zhTrack='1';let last=performance.now(),elapsed=0,index=-1;
- const length=frames.reduce((a,f)=>a+f.ms,0),flip=o.flip??1;
- return new Promise((resolve,reject)=>{
-  function finish(e){host.remove();e?reject(e):resolve()}
-  function run(now){
-   if(!C.live()||!host.isConnected){finish();return}
-   try{
-    const dt=Math.min(48,Math.max(0,now-last));last=now;if(now>=HSV.until)elapsed+=dt;
-    const p=zhClamp(elapsed/length,0,1),time=Math.min(length-.001,elapsed);
-    let n=0,begin=0;while(n<frames.length-1&&time>=begin+frames[n].ms){begin+=frames[n].ms;n++}
-    const f=frames[n],m=ZHF[f.n],q=zhEase(zhClamp((time-begin)/f.ms,0,1)),s=f.s0+(f.s1-f.s0)*q,
-      xy=o.path?o.path(p,n,q):C.center(),rawx=flip<0?m.w-m.cx:m.cx,rawy=m.cy;
-    let k=C.H*s/(o.norm==='width'?m.w:m.h);
-    if(o.fit!==false){
-     k=Math.min(k,Math.max(.001,(xy.x-3)/Math.max(1,rawx)),Math.max(.001,(C.sw-xy.x-3)/Math.max(1,m.w-rawx)),
-                    Math.max(.001,(xy.y-3)/Math.max(1,rawy)),Math.max(.001,(C.sh-xy.y-3)/Math.max(1,m.h-rawy)));
-    }
-    k*=o.boost??ZHX;
-    if(n!==index){index=n;host.replaceChildren(images[n]);if(f.at)f.at()}
-    if(o.tick)o.tick(p,n,q);
-    const el=images[n];el.style.width=m.w*k+'px';el.style.height=m.h*k+'px';el.style.left=-rawx*k+'px';el.style.top=-rawy*k+'px';
-    el.style.scale=flip+' 1';el.style.transformOrigin=rawx*k+'px '+rawy*k+'px';
-    host.style.translate=xy.x+'px '+xy.y+'px';host.style.rotate=(o.rotate?o.rotate(p,n,q):0)+'deg';
-    const fadeIn=o.fadeIn??60,fadeOut=o.fadeOut??110;
-    host.style.opacity=String(Math.min(1,fadeIn?elapsed/fadeIn:1,fadeOut?(length-elapsed)/fadeOut:1));
-    if(elapsed>=length){finish();return}requestAnimationFrame(run);
-   }catch(e){finish(e)}
-  }requestAnimationFrame(run);
- });
-}
-const zhSlash=(C,r,final=false,variant=0)=>{
- const f=zhF;
- return zhFX(C,[f('cut1',100,.65,.95),f('cut2',155,.95,1.12,()=>C.impact(r,final,false)),f('cut3',150,1.12,1.18)],{
-   flip:variant?-C.d:C.d,fit:true,fadeIn:40,fadeOut:105,rotate:()=>variant?-18:12
- });
-};
-const zhTravel=(C,frames,from,ms=240)=>zhFX(C,frames,{
- fit:false,flip:C.d,fadeIn:30,fadeOut:45,path:p=>{const t=C.center(),q=p*p*(3-2*p);return{x:from.x+(t.x-from.x)*q,y:from.y+(t.y-from.y)*q-Math.sin(p*Math.PI)*C.H*.07}}
-});
-async function zhHit1(C,r){
- const f=zhF;
- await C.begin('LƯỠI QUẠT TỬ PHONG!');
- await C.poses([['p02',125],['p03',175],['p04',85,.035]]);
- C.sfx('whoosh');
- const fly=zhTravel(C,[f('wind1',70,.42,.58),f('wind2',85,.58,.79),f('wind3',100,.79,.96)],{x:C.px+C.d*C.H*.34,y:C.y-C.H*.6});
- await C.poses([['p05',110,.05],['p06',130,.015]]);await fly;
- await Promise.all([zhSlash(C,r,true),C.poses([['p06',180],['idle',125]])]);
-}
-async function zhHit2(C,r){
- const f=zhF;
- await C.begin('HẮC PHIẾN HỒI TOÀN!');
- await C.poses([['p02',100],['p07',260]]);
- // Decode projectile before releasing. Then use only empty-handed poses until
- // the single projectile has been removed from the DOM at the catching point.
- await C.show('p08');C.sfx('whoosh');
- const release=C.hand('p08'),catchPoint=C.hand('p09');
- let slash=null;
- const spin=zhFX(C,[f('fan',1120,.50,.50)],{
-  tick:p=>{if(p>=.36&&!slash)slash=zhSlash(C,r,true)},
-  fit:false,boost:1,fadeIn:0,fadeOut:0,rotate:p=>C.d*p*1080,
-  path:p=>{
-   const t=C.center(),w=C.H*.31,
-     edge=C.d>0?Math.min(C.sw-w,t.x+C.H*.65):Math.max(w,t.x-C.H*.65),
-     far={x:edge,y:t.y-C.H*.29};
-   // outbound passes through torso centre, beyond-target arc reverses,
-   // return begins above the torso and arcs back into the open palm.
-   const pt=(a,b,q,arc=0)=>({x:a.x+(b.x-a.x)*q,y:a.y+(b.y-a.y)*q-Math.sin(q*Math.PI)*arc});
-   if(p<.36)return pt(release,t,p/.36,C.H*.05);
-   if(p<.58)return pt(t,far,(p-.36)/.22,-C.H*.05);
-   return pt(far,catchPoint,(p-.58)/.42,C.H*.45);
-  }
- });
- await C.P(355);
- if(!C.live())return;
- // Waiting art remains empty-handed; only slash energy is layered over target.
- await C.show('p09');
- await spin; // remove flying weapon strictly before reintroducing held one
- if(!C.live())return;C.sfx('whoosh');
- await C.poses([['p06',180],['idle',130]]);if(slash)await slash;
-}
 // ===== Bộ chạy chiêu theo khung: thân + hiệu ứng đổi khung CÙNG nhịp =====
 // Mỗi dòng: [khung, ms, tiến (phần khoảng cách tới đối thủ), bay (×H), hiệu ứng, cỡ (×H trên cạnh ô gốc), nhịp]
 // Hiệu ứng neo vào tâm thân đối thủ, đọc lại mỗi frame (bám theo khi đối thủ bị
 // hất tung / kéo xuống); spec.place() đổi điểm neo hay tỉ lệ cho khung đặc biệt.
 async function zhRun(C,r,S){
  const {T,d,H,t}=C,key=(p,n)=>p+String(n).padStart(2,'0'),F=S.frames;
- const c0=C.center(),gap=Math.max(0,Math.abs(c0.x-C.x)-H*.62),fxImg={};
+ const c0=C.center(),gap=Math.max(0,S.gap?S.gap(C,c0):Math.abs(c0.x-C.x)-H*.62),fxImg={};
  await Promise.all([...F.map(s=>{const i=new Image();i.src=ZHP[key(S.pose,s[0])].src;return i.decode().catch(()=>{})}),
+  ...F.filter(s=>ZHP[key(S.pose,s[0])+'m']).map(s=>{const i=new Image();i.src=ZHP[key(S.pose,s[0])+'m'].src;return i.decode().catch(()=>{})}),
   ...F.filter(s=>s[4]).map(s=>{const n=key(S.fx,s[4]),i=new Image();i.src=ZHF[n].src;i.draggable=false;i.dataset.zhfx=n;
    i.style.cssText='position:absolute;max-width:none;pointer-events:none';fxImg[n]=i;return i.decode().catch(()=>{})})]);
  if(!C.live())return;
@@ -197,10 +103,10 @@ async function zhRun(C,r,S){
  const ctx={C,H,d,gap,lock:null,t0:0};
  const hit=i=>{
   if(!C.live())return;const fin=i===part.length-1,q=ctx.lock||C.center();lost+=part[i];
-  C.sfx(i>=3?'boom':'hit');if(i>=4)flash();if(i>=3||fin)shakeStage();
-  pop('-'+part[i],q.x,q.y-20,fin?44:30+i*3,'#e9c5ff');
+  C.sfx(i>=3?'boom':'hit');if(i>=4)flash();if(i>=3||(fin&&!S.light))shakeStage();
+  pop('-'+part[i],q.x,q.y-20,S.light?35:fin?44:30+i*3,'#e9c5ff');
   if(fin){C.hitDone=true;setHp(t,r.hp[t],max);if(r.fatal)showKO()}else setHp(t,Math.max(r.hp[t],pre-lost),max);
-  hitStop(fin?110:45,T);
+  hitStop(S.stop?.[i]??(fin?110:45),T);
  };
  // --- đối thủ: dịch, xoay, co, mờ (tất cả qua thuộc tính riêng, không đụng transform) ---
  const st={x:0,y:0,rot:0,s:1,o:1},oldOrigin=T.style.transformOrigin,mine=[];
@@ -235,7 +141,10 @@ async function zhRun(C,r,S){
    setFx(fx||null,size);
    S.frame?.(n,ctx);
    if(h!==undefined){hit(h);S.hits[h]?.(ctx)}
-   await C.P(ms);
+   // khung giữa RIFE (nếu có): nửa sau thời lượng hiện ảnh nội suy n -> n+1, cùng chỗ đứng
+   const mid=key(S.pose,n)+'m';
+   if(ZHP[mid]&&ms>=40){await C.P(Math.round(ms/2));const at=C.body.style.translate;await C.show(mid);C.body.style.translate=at;await C.P(ms-Math.round(ms/2))}
+   else await C.P(ms);
   }
   setFx(null);C.dim(0,260);await C.P(120);
  }finally{
@@ -320,11 +229,51 @@ const ZHFIN=(()=>{
   ]};
 })();
 const zhFin=(C,r)=>zhRun(C,r,ZHFIN);
+// ===== Đánh thường: ĐIỆP CHÂM (24 fps) và NGUYỆT LIÊM (20 fps), mỗi đòn 12 khung thân + 12 khung hiệu ứng =====
+// Hiệu ứng vẽ đúng tỉ lệ của thân (khóa sc = tỉ lệ cắt ô) – cùng một thế giới với người.
+const zhNative=(x)=>m=>m.sc*x.C.k;
+// Chóp quạt (khung thân hiện tại) trong toạ độ #fx; bám theo thân khi Zhalech lướt.
+function zhTip(C,n){
+ const p=ZHP[n],[tx,ty]=p.tip,b=(getComputedStyle(C.body).translate||C.body.style.translate).split(' ').map(parseFloat);
+ return{x:b[0]+C.d*(tx-p.ax)*C.k,y:(b[1]||0)+(ty-p.gy)*C.k};
+}
+// Điệp Châm: 01–06 tâm bướm gắn chóp quạt; từ 07 tâm ô khóa tại điểm chạm trên ngực (giữ nguyên trong thế giới).
+// Lướt tới sao cho chóp quạt khung 07 vừa chạm tâm thân đối thủ. Sát thương duy nhất ở 07, giữ 35 ms.
+const ZHDC={title:'ĐIỆP CHÂM!',pose:'dc',fx:'dcx',share:[1],stop:[35],light:true,glide:new Set([2,3,4,5,11,12]),
+ gap:(C,c0)=>{const p=ZHP.dc07;return Math.abs(c0.x-C.x)-(p.tip[0]-p.ax)*C.k},
+ frames:[[1,70,0,0,1,0],[2,55,.12,0,2,0],[3,55,.4,0,3,0],[4,60,.75,0,4,0],[5,42,1,0,5,0],[6,42,1,0,6,0],
+  [7,60,1,0,7,0,0],[8,50,1,0,8,0],[9,50,1,0,9,0],[10,50,1,0,10,0],[11,110,.55,0,11,0],[12,150,0,0,12,0]],
+ place(n,x){
+  const k=zhNative(x);
+  if(n<=6)return{at:()=>zhTip(x.C,'dc'+String(n).padStart(2,'0')),k};
+  return{at:()=>x.lock||(x.lock=x.C.center()),k};
+ },
+ frame(n,x){if(n===1)x.C.sfx('charge');if(n===5)x.C.sfx('whoosh')},
+ hits:[x=>{x.move({x:.1,rot:7},80);setTimeout(()=>x.C.live()&&x.move({x:0,rot:0},380,'ease-in-out'),170)}]};
+const zhDiepCham=(C,r)=>zhRun(C,r,ZHDC);
+// Nguyệt Liêm: vòng trăng ở tầm quét cố định (240 px ô trước mốc chân), cao hơn sàn 58 px ô; nếu đối thủ
+// trong tầm thì canh dưới chân họ. Zhalech trượt tới để đối thủ nằm ở ~95% tầm quét (thân vẽ sẵn cú trượt dài). Sát thương ở 08, giữ 45 ms.
+const ZHNL_REACH=240,ZHNL_Y=58;
+const ZHNL={title:'NGUYỆT LIÊM!',pose:'nl',fx:'nlx',share:[1],stop:[45],light:true,glide:new Set([2,3,4,5,7,11,12]),
+ gap:(C,c0)=>Math.abs(c0.x-C.x)-ZHNL_REACH*ZHF.nlx01.sc*C.k*.95,
+ frames:[[1,60,0,0,1,0],[2,50,.25,0,2,0],[3,50,.55,0,3,0],[4,50,.8,0,4,0],[5,55,.95,0,5,0],[6,50,1,0,6,0],
+  [7,50,1,0,7,0],[8,70,1,0,8,0,0],[9,50,1,0,9,0],[10,60,1,0,10,0],[11,110,.5,0,11,0],[12,150,0,0,12,0]],
+ place(n,x){
+  return{k:zhNative(x),at:()=>{
+   if(x.lock)return x.lock;
+   const {C}=x,s=ZHF.nlx01.sc*C.k,reach=ZHNL_REACH*s,feet=C.x+C.d*x.gap,t=C.center().x;
+   const far=feet+C.d*reach,inRange=C.d*(t-feet)<=reach*1.02;
+   return x.lock={x:inRange?t:far,y:C.y-ZHNL_Y*s};
+  }};
+ },
+ frame(n,x){if(n===2||n===6)x.C.sfx('whoosh')},
+ hits:[x=>{x.origin('50% 100%');x.move({x:.05,y:-.02,rot:-9},90);setTimeout(()=>x.C.live()&&x.move({x:0,y:0,rot:0},420,'ease-in-out'),200)}]};
+const zhNguyetLiem=(C,r)=>zhRun(C,r,ZHNL);
 let ZHN=0;
 async function zhPlay(a,t,r,kind){
  const C=zhCtx(a,t);
  try{
-  const run=kind==='fin'?zhFin:kind==='combo'?zhCombo:ZHN++%2?zhHit2:zhHit1;
+  const run=kind==='fin'?zhFin:kind==='combo'?zhCombo:ZHN++%2?zhNguyetLiem:zhDiepCham;
   await run(C,r);if(C.live()&&!C.hitDone)C.impact(r,true);
   if(C.live())await C.end();
  }catch(e){if(e!==EVAB&&C.live()){console.error('Zhalech animation:',e);C.impact(r,true)}}

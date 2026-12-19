@@ -31,8 +31,10 @@ def bbox(a, th=8):
     ys, xs = np.where(a[..., 3] > th)
     return int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1
 
-def save(im, path):
-    im.save(path, 'WEBP', quality=90, method=6, alpha_quality=95)
+def save(im, path, fx=False):
+    # hiệu ứng: lưu KHÔNG nén mất dữ liệu -> giữ nguyên quầng sáng / hạt mờ của ảnh gốc
+    if fx: im.save(path, 'WEBP', lossless=True, quality=100, method=4)
+    else: im.save(path, 'WEBP', quality=90, method=6, alpha_quality=95)
     return hashlib.sha1(open(path, 'rb').read()).hexdigest()[:9]
 
 src = open(DATA, encoding='utf8').read()
@@ -72,10 +74,10 @@ for f in sorted(glob.glob(os.path.join(RAW, 'Hac-Nhat-FX-*.webp'))):
     assert len(cs) == len(frames), f
     for c, n in zip(cs, frames):
         a = np.array(c)
-        x0, y0, x1, y1 = bbox(a, 4)
+        x0, y0, x1, y1 = bbox(a, 0)   # giữ mọi điểm sáng mờ (không cắt hạt bụi / quầng)
         x0, y0, x1, y1 = max(0, x0 - PAD), max(0, y0 - PAD), min(a.shape[1], x1 + PAD), min(a.shape[0], y1 + PAD)
         name = f'ffx{n:02d}'
-        v = save(c.crop((x0, y0, x1, y1)), os.path.join(OUT, 'fx', name + '.webp'))
+        v = save(c.crop((x0, y0, x1, y1)), os.path.join(OUT, 'fx', name + '.webp'), fx=True)
         fx[name] = {'cx': round(c.width / 2 - x0, 2), 'cy': round(c.height / 2 - y0, 2),
                     'w': x1 - x0, 'h': y1 - y0, 'u': c.height, 'v': v}
 assert len(fx) == 48

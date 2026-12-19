@@ -19,7 +19,7 @@ async function amFin(a,t,r){
     C.sfx('boom');C.flash(mx,my,420,.75);try{shakeStage()}catch(e){}
     me.glow(.9,200);
     return amFlow(C,[f('comboBurstStart',200,.25,.7),f('cb3',330,.7,1.05,()=>{dam.hit(true);C.sfx('boom');C.flash(mx,my,300,.55)}),
-      f('comboBurstEnd',420,1.05,1.2)],{width:W,x:mx,y:my,fit:true,z:13,blend:50,fadeIn:70,fadeOut:260})
+      f('comboBurstEnd',420,1.05,1.2)],{width:W,x:mx,y:my,fit:true,z:13,fadeIn:70,fadeOut:260})
       .catch(e=>{if(e!==EVAB)console.error(e)});
   }
   function reveal(){
@@ -47,7 +47,7 @@ async function amFin(a,t,r){
     const roots=amFlow(C,[f('bindRoot1',180,.72,1),f('bindRoot2',230,1,1),
       f('bindRoot3',1540,1,1,()=>dam.hit())],{
       unit:(meta,fr,s)=>HT*1.08/AMF.bindRoot3.h*s,
-      pos:targetBase,rooted:true,z:11,blend:60,fadeIn:120,fadeOut:170
+      pos:targetBase,rooted:true,z:11,fadeIn:120,fadeOut:170
     });
     const frames=[
       f('plantBud',240,.10,.28),f('plantStem',285,.28,.48),
@@ -68,7 +68,7 @@ async function amFin(a,t,r){
     ];
     if(AMF.plantDissolveMidNew)frames.push(f('plantDissolveMidNew',350,1,1));
     frames.push(f('plantEndNew',420,1,.82));
-    const plant=amFlow(C,frames,{unit:plantUnit,pos:base,rooted:true,flip:d,z:12,blend:65,fadeIn:110,fadeOut:350});
+    const plant=amFlow(C,frames,{unit:plantUnit,pos:base,rooted:true,flip:d,z:12,fadeIn:110,fadeOut:350});
     await amPoses(C,AMFIN.slice(8,18).map(n=>[n,135]));
     await amPoses(C,AMFIN.slice(18,27).map(n=>[n,150]));
     await amPoses(C,AMFIN.slice(27).map(n=>[n,178]));

@@ -1,0 +1,80 @@
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — LỘC VƯƠNG KHAI HOA
+
+Amanzo • Liên kích hệ Mộc • 48 khung • Gợi ý 20 khung/giây
+
+Điều khiển cả chiêu bằng một hạt giống. Amanzo gieo hạt vào chân đối thủ, kéo dây leo lên như lò xo rồi nhảy theo để bắn hai loạt lá xuyên chéo. Cậu xoay đũa bện dây thành hai nhánh gạc, mở hoa ở giữa và gọi linh hươu lao qua đó. Lúc cậu chấm đũa xuống, đôi gạc ép đối thủ rơi và vỡ thành một đóa hoa vàng.
+
+Sáu lần gây sát thương ở 10, 17, 20, 23, 29 và 41. Nếu trúng, giữ thêm 25 ms ở 17 và 29, thêm 65 ms ở 41. Cả hai lớp cùng dừng. Hai loạt ba lá mỗi loạt chỉ tính một lần trúng. Dư âm sau 41 không đánh thêm. Nếu hạt giống trượt, triển khai phép tại điểm hạt rơi và chỉ áp phản ứng cho mục tiêu thực sự chạm vùng đánh.
+
+Lấy H bằng chiều cao đối thủ lúc đứng. Trong 11–16, đặt tâm hiệu ứng cao hơn chân 0,55H và hiển thị ô cao khoảng 1,45H. Từ 17–33 cho tâm phép bám giữa thân đang bay. Nâng mốc chân Amanzo dần từ 17, đạt khoảng 0,4H trên mặt sàn ở 20, hạ lại đến 24. Nhịp 25 là bước xoay trên chân trụ. Giai đoạn 34–42 dùng từng PNG riêng 1920 × 960 px, tâm chạm (960, 480), chiều rộng gợi ý 70% màn đấu. Giữ nguyên tỉ lệ hai chiều, đặt tâm ở vị trí sẽ húc trúng và hạ dần theo mục tiêu. Từ 43 khóa tâm dư âm tại điểm đáp, cao hơn sàn khoảng 0,15H.
+
+Dựng hai lớp cùng số khung, hướng mặc định sang phải. Đọc từng PNG từ trái qua phải rồi xuống hàng. Mỗi ảnh động tác có 3 × 2 ô, mỗi ô 512 × 384 px, mốc chân (224, 346). Mỗi dải hiệu ứng có 3 × 1 ô, mỗi ô 512 × 512 px, mốc giữa (256, 256). Tọa độ tính từ góc trên trái của ô. Khi đổi hướng, lật đồng thời hai lớp và các điểm neo quanh trục nhân vật. Chỉ xét trúng một lần khi vào khung ghi sát thương, kể cả khi giữ hình.
+
+Gieo hạt · 01–10
+
+Khung 01 — Amanzo đứng thẳng, đũa nghiêng về phía trước. Nụ xanh nhỏ như giọt sương hiện gần đầu đũa.
+Khung 02 — Cậu đưa bàn tay trống lên dưới đũa. Hạt rơi lơ lửng trên lòng bàn tay, một nét sáng quấn quanh vỏ.
+Khung 03 — Cậu nhìn xuống và đưa đầu đũa ngang lòng bàn tay. Hai vòng vàng xoay lệch trục ôm lấy hạt.
+Khung 04 — Cậu khép tay về ngực, co gối. Những lớp vỏ xanh mở hé và hắt sáng lên hai vòng phép.
+Khung 05 — Chân trước bước rộng, tay đũa kéo xuống sau hông. Chuyển hạt theo đầu đũa, hai vòng sáng đạt đường kính lớn nhất.
+Khung 06 — Cậu xoay vai từ thấp lên, áo choàng tung về sau. Hạt nghiêng về trước, hai vòng co lại chuẩn bị phóng.
+Khung 07 — Cổ tay hất ngang, cánh tay vươn ra. Hạt thoát khỏi vòng, để lại một vệt vàng xanh ở phần đầu quỹ đạo.
+Khung 08 — Cậu nâng đũa chéo lên. Hạt đi qua đỉnh đường cung giữa hai bên, đuôi sáng kéo dài, đối thủ còn có thể né.
+Khung 09 — Cậu hạ cổ tay, chĩa đũa xuống. Hạt lướt qua đỉnh cung và sà vào phía trước đầu gối đối thủ.
+Khung 10 — Cậu gập người, đũa chỉ xuống cạnh gối. Cho đầu hạt trong ô ở khoảng (428, 280) chạm cẳng chân. Gây sát thương lần 1, chân trụ đối thủ khựng lại. Hạt rơi sát chân.
+
+Bện dây, hất tung · 11–18
+
+Khung 11 — Cậu hạ vai, mở tay trống về phía sàn. Hai nhánh mầm bò ra hai bên hạt ngay dưới chân, một vòng vàng mảnh đánh dấu ngang eo.
+Khung 12 — Cậu quỳ, đầu ngón tay chạm sàn và tay đũa kéo về sau. Hai ngọn dây ngoặt vào mắt cá chân, hạt nhích lên, đối thủ bị giữ thấp.
+Khung 13 — Vẫn giữ gối sát sàn, cậu ngẩng đầu và dựng đũa sau vai. Dây dựng thành hai cung quanh cẳng chân. Đối thủ chưa rời mặt đất.
+Khung 14 — Cậu chống chân đứng dậy, ngửa tay trống. Dây bắt chéo ở thắt lưng, hạt hòa vào điểm giao, đối thủ bị kéo thẳng người.
+Khung 15 — Cậu đẩy đũa ngang về trước từ vị trí cạnh gối. Vệt sáng xanh chạy từ dưới lên giữa hai dây, hoa nhỏ nở dọc các đốt.
+Khung 16 — Cậu hất đầu đũa chếch cao, vai mở theo. Hai ngọn dây khép phía trên, trục sáng dồn vào giữa thân. Nhón gót đối thủ để lấy đà bật.
+Khung 17 — Cậu nhón chân, duỗi tay lên hết tầm. Tia sáng dọc bùng ở giữa dây leo. Gây sát thương lần 2 và hất chân đối thủ rời sàn.
+Khung 18 — Cậu bật lên, co đầu gối và giữ đũa cao. Kéo cả vòng dây theo thân đối thủ đang lên, ánh dọc mảnh lại. Đưa chân đối thủ lên khoảng 0,4H.
+
+Hai đường lá cắt chéo · 19–24
+
+Khung 19 — Amanzo co tay bên đầu khi ở trên không. Dây tách thành vòng hoa, ba mũi lá vào từ góc trên trái. Đối thủ lên đến đỉnh khoảng 0,55H tính từ chân.
+Khung 20 — Cậu đâm đũa thẳng về trước. Ba lá xẹt chéo xuống qua tâm vòng, lóe vàng. Gây sát thương lần 3, làm vai đối thủ chúi xuống và giữ họ lơ lửng.
+Khung 21 — Cậu đánh cổ tay xuống, chân sau duỗi theo đà. Loạt lá thứ nhất thoát về dưới phải, tâm sáng vỡ nhỏ. Đối thủ hạ một đoạn ngắn.
+Khung 22 — Cậu thu khuỷu tay về sườn, gối co lại. Vòng hoa đổi chiều nghiêng, ba lá mới tiến từ góc dưới trái về ngang hông đối thủ.
+Khung 23 — Cậu phóng tay lần nữa, thân bắt đầu hạ. Ba lưỡi lá cắt ngược lên, tạo đường chéo thứ hai. Gây sát thương lần 4, nâng đối thủ trở lại độ cao vừa mất.
+Khung 24 — Mũi giày cậu chạm sàn, đầu đũa chúc xuống. Ba lá thoát qua góc trên phải, vòng hoa giãn ra. Đối thủ vẫn ở trên không.
+
+Ba vòng khóa · 25–30
+
+Khung 25 — Cậu đổi chân trụ, nhấc chân sau và xoay vai. Vòng hoa tách thành ba dây sáng ngắn ở ngang vai, bụng và gối đối thủ.
+Khung 26 — Cậu hạ sát sàn, một tay chống xuống, tay kia quét đũa thấp. Ba đoạn dây uốn cong cùng chiều, bắt đầu cuốn quanh thân đang rơi.
+Khung 27 — Cậu đẩy hông đứng lên, tiếp tục quét từ thấp. Cả ba vòng vượt quá nửa chu vi, chặn đà rơi và giữ chân đối thủ cách sàn khoảng 0,35H.
+Khung 28 — Cậu quay lưng, áo choàng mở rộng, đũa đưa sang phải. Các đầu dây gần nối nhau, ba vòng xoắn lệch góc kéo mục tiêu về cùng một trục.
+Khung 29 — Cậu nhìn qua vai và đẩy đũa chéo lên. Ba vòng khép, tâm lóe sáng. Gây sát thương lần 5, siết thân đối thủ và giật họ lên một nhịp ngắn.
+Khung 30 — Cậu trở về hướng phải, tay trống đỡ dưới đũa. Ba vòng nhả dần và tách thành nhánh, mục tiêu còn lơ lửng ở tâm phép.
+
+Khai hoa gọi Lộc Vương · 31–36
+
+Khung 31 — Cậu thu hai tay về trước ngực. Hai nhánh dây vươn thành dáng gạc, hoa nhỏ nở ở điểm giữa, giữ đối thủ trong khoảng trống hai nhánh.
+Khung 32 — Đũa dựng trước mặt, bàn chân mở rộng. Từng chạc gạc trổ hoa trắng vàng, bông ở tâm nở thêm một lớp cánh.
+Khung 33 — Cậu nhìn lên, nâng cả hai tay. Đóa hoa phủ giữa thân mục tiêu, một vành vàng bao bên ngoài. Giữ đối thủ ở cùng độ cao.
+Khung 34 — Cậu giơ đũa cao sang phải. Chuyển sang ảnh rộng, căn vầng sáng nối với bông hoa vừa mở. Đầu linh hươu hiện từ bên trái tâm, hai luồng xanh vẽ đường lao tới.
+Khung 35 — Cậu dang hai tay thành chữ V, ngực hướng lên. Linh hươu dựng thân trước, các nhánh gạc vươn ra từ quầng sáng. Đối thủ vẫn bị giữ tại điểm ngắm.
+Khung 36 — Cậu kéo đũa qua đầu, bàn tay trống vươn về mục tiêu. Gạc vàng và hoa trên gạc sáng rõ, linh hươu thu chân lấy đà.
+
+Cú húc xuyên hoa · 37–42
+
+Khung 37 — Cậu hướng bàn tay trống ra trước, tay đũa vẫn cao. Linh hươu bật tới, hai chân trước vươn ra, lá bị hút dọc đường lao.
+Khung 38 — Cậu sải bước, đưa đũa từ sau đầu qua vai. Linh hươu duỗi dài thân giữa hai dải xanh, khoảng cách tới đối thủ thu ngắn.
+Khung 39 — Cậu đổ người và chỉ đũa thẳng vào tâm phép. Linh hươu lướt ngang, một chấm vàng đánh dấu điểm chạm phía trước gạc. Bắt đầu hạ mục tiêu.
+Khung 40 — Cậu chùng sâu, hạ mũi đũa. Linh hươu cúi đầu, gạc chúi xuống. Cho chân đối thủ gần chạm sàn, chấm vàng lớn lên nhưng chưa gây sát thương.
+Khung 41 — Đũa quét qua ngang gối. Đôi gạc húc đúng giữa thân, bung chớp xanh trắng. Gây sát thương lần 6, giữ hình rồi ép đối thủ rơi mạnh xuống ngay dưới tâm chạm.
+Khung 42 — Cậu quỳ và chấm đầu đũa xuống sàn. Linh hươu tan thành chùm hoa trắng vàng quanh điểm đáp. Đối thủ chạm sàn và đổ người, không tính thêm lần trúng.
+
+Mưa cánh hoa · 43–48
+
+Khung 43 — Amanzo còn cúi thấp, tay trống chống sàn. Đổi sang ô nhỏ với bông hoa ở đúng điểm đáp. Vòng sáng nằm ngang tỏa cánh hoa trên đối thủ đang ngã.
+Khung 44 — Cậu ngẩng đầu trong tư thế quỳ. Vòng vàng thu nhẹ, hoa và lá ở rìa bắt đầu rơi. Giữ dư âm cố định dù đối thủ trượt đi.
+Khung 45 — Cậu đẩy gối đứng lên, tay đũa còn thấp. Hoa chính nhỏ lại, những cánh ở dưới vòng rơi nhanh hơn. Đối thủ có thể bắt đầu chống tay dậy.
+Khung 46 — Cậu đưa đũa qua ngang eo. Vầng sáng thu vào giữa, chỉ còn lá thưa và hoa nhỏ rơi qua điểm đáp. Kết thúc nhịp ngã theo luật của game.
+Khung 47 — Cậu nâng đũa chéo trước ngực, áo choàng lắng xuống. Cánh cuối rời vòng, ánh vàng giảm còn một đốm mờ.
+Khung 48 — Cậu trở về thế thủ ban đầu. Vòng vàng tan tại chỗ, xóa cả lớp hiệu ứng sau khung này và trả quyền điều khiển.
