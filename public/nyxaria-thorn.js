@@ -8,9 +8,13 @@
  * ===================================================================== */
 const NXT_CFG={
   // màu 4 lớp của dây: quầng tím rộng · viền tím điện · lõi đen mun · đường sáng mảnh ở một mép
-  glow:'168,85,247', edge:'#b45cff', edgeBack:'#4b2273', core:'#0a0410', coreBack:'#06030b',
-  hi:'rgba(238,214,255,.9)', hiBack:'rgba(150,110,195,.45)',
-  thick:.09,           // độ dày gốc so với bề rộng thân địch (yêu cầu 5–9%)
+  // (phong cách bản Nyxaria cũ: thân tím sáng, viền tối, vệt sáng; gai dài cong, mũi trắng hồng)
+  glow:'168,85,247', outline:'#0b0214', body:'#5520a8', bodyBack:'#2c0d55', inner:'rgba(140,72,222,.85)',
+  edge:'#b45cff', edgeBack:'#4b2273', core:'#0a0410', coreBack:'#06030b',
+  hi:'rgba(232,200,255,.75)', hiBack:'rgba(150,110,195,.45)',
+  thornTip:'#f6e2ff', thornTipBack:'#a478dc', thornLine:'rgba(222,176,255,.9)', thornLineBack:'rgba(120,70,190,.6)',
+  canvasGlow:'drop-shadow(0 0 4px rgba(150,60,240,.75))',
+  thick:.105,          // độ dày gốc so với bề rộng thân địch
   taper:.42,           // ngọn còn bằng bao nhiêu phần gốc
   backThin:.78,        // nửa sau mảnh hơn
   tilt:.26,            // độ nghiêng elip của vòng quấn (chiều sâu)
@@ -19,8 +23,11 @@ const NXT_CFG={
   t:{pool:.15, wrap:.35, cinch:.18, tether:.12, crack:.24, burst:.34, pulse:.8},
   cinch:{loose:1.25, low:.92, squash:.04, shake:3, dim:.32},
   breathe:{amp:.018, period:1.7},
-  spike:{gap:[1.5,3.1], len:[.9,2.1]},      // khoảng cách và độ dài gai, theo bề dày dây
-  cage:{bars:11, stagger:.03, rx:1.55, height:1.12, thick:.06},
+  spike:{gap:[1.4,2.8], len:[1.7,3.8]},      // khoảng cách và độ dài gai, theo bề dày dây
+  // lồng: bán kính = max(r × cao địch, rTorso × bề ngang thân), cao = height × cao địch; dome = phần vòm;
+  // bulge = độ phình của song; thick/minW = bề dày song; rings = độ cao các vòng ngang; spire = độ cao vương miện
+  cage:{bars:10, stagger:.014, r:.5, rTorso:1.7, ry:.28, height:1.45, dome:.36, bulge:.07, thick:1.35, minW:.032, twist:.14,
+        rings:[.1,.44,.66], crown:5, spire:.2},
   particles:{max:70, low:28},
   drop:.36             // độ đậm bóng dây trên người địch
 };
@@ -169,15 +176,15 @@ function nxtDraw(sys,pts,o){
     // bóng dây ép trên người địch (chỉ lớp trước, cắt theo hình sprite ở bước sau)
     if(!back&&shadow&&sys.gs){const s=sys.gs;s.lineCap='round';s.strokeStyle='rgba(0,0,0,1)';
       for(const r of R){const w=wAt(r.s);s.lineWidth=w*2.3;s.beginPath();r.p.forEach((p,j)=>{j?s.lineTo(p.x,p.y+w*.45):s.moveTo(p.x,p.y+w*.45)});s.stroke()}}
-    pass(`rgba(${NXT_CFG.glow},${back?.10:.2})`,back?2.4:3.3);
-    pass(back?NXT_CFG.edgeBack:NXT_CFG.edge,1.32);
-    pass(back?NXT_CFG.coreBack:NXT_CFG.core,.9);
-    pass(back?NXT_CFG.hiBack:NXT_CFG.hi,.15,.3);
+    pass(`rgba(${NXT_CFG.glow},${back?.08:.16})`,back?2.2:2.8);
+    pass(NXT_CFG.outline,1.5);
+    pass(back?NXT_CFG.bodyBack:NXT_CFG.body,1);
+    if(!back){pass(NXT_CFG.inner,.5);pass(NXT_CFG.hi,.14,-.3)}else pass(NXT_CFG.hiBack,.15,-.3);
     g.restore();
   }
   // gai móc câu: cố định theo độ dài, bật ra sau khi đầu dây đi qua
   if(spikes){
-    const paths={b:new Path2D(),f:new Path2D()};let any={b:0,f:0};
+    const paths={b:new Path2D(),f:new Path2D()},tips={b:new Path2D(),f:new Path2D()};let any={b:0,f:0};
     for(const sp of spikes){
       const px=sp.u*w0;if(px>tot)break;const s=px/tot;if(s<from||s>to||s>tip-.01)continue;
       const a=nxtClamp((tip-s)/.07);if(a<=0)continue;
@@ -188,9 +195,14 @@ function nxtDraw(sys,pts,o){
       P.moveTo(bx+n.tx*w*.42,by+n.ty*w*.42);
       P.quadraticCurveTo(bx+n.x*sp.side*len*.62+n.tx*len*.12,by+n.y*sp.side*len*.62+n.ty*len*.12,ex,ey);
       P.quadraticCurveTo(bx+n.x*sp.side*len*.3-n.tx*w*.1,by+n.y*sp.side*len*.3-n.ty*w*.1,bx-n.tx*w*.42,by-n.ty*w*.42);P.closePath();any[lay]=1;
+      // mũi gai sáng (40% cuối)
+      const mx=bx+n.x*sp.side*len*.6-n.tx*len*sp.lean*.6,my=by+n.y*sp.side*len*.6-n.ty*len*sp.lean*.6,Q=tips[lay];
+      Q.moveTo(mx+n.tx*w*.2,my+n.ty*w*.2);Q.lineTo(ex,ey);Q.lineTo(mx-n.tx*w*.16,my-n.ty*w*.16);Q.closePath();
     }
-    for(const lay of ['b','f'])if(any[lay]){const g=lay==='b'?sys.gb:sys.gf;g.save();g.globalAlpha=alpha;
-      g.fillStyle=lay==='b'?NXT_CFG.coreBack:NXT_CFG.core;g.fill(paths[lay]);g.lineWidth=lay==='b'?.8:1.3;g.strokeStyle=lay==='b'?NXT_CFG.edgeBack:NXT_CFG.edge;g.stroke(paths[lay]);g.restore()}
+    for(const lay of ['b','f'])if(any[lay]){const g=lay==='b'?sys.gb:sys.gf,B=lay==='b';g.save();g.globalAlpha=alpha;
+      g.fillStyle=B?NXT_CFG.bodyBack:NXT_CFG.body;g.fill(paths[lay]);
+      g.fillStyle=B?NXT_CFG.thornTipBack:NXT_CFG.thornTip;g.fill(tips[lay]);
+      g.lineWidth=B?.8:1.1;g.strokeStyle=B?NXT_CFG.thornLineBack:NXT_CFG.thornLine;g.stroke(paths[lay]);g.restore()}
   }
   // hai dây nhỏ bện quanh dây chính ở chỗ chịu lực
   if(braid){
@@ -231,8 +243,10 @@ class NxtSystem{
       c.style.cssText=`position:absolute;left:${fx.offsetLeft}px;top:${fx.offsetTop}px;width:${W}px;height:${H}px;pointer-events:none`+(z==null?'':`;z-index:${z}`);
       if(parent===fx)c.style.left=c.style.top='0px';before?parent.insertBefore(c,before):parent.appendChild(c);return c};
     this.cb=mk(null,cam,cam.querySelector('.ch'));   // sau sprite địch (z tự động, đứng trước .ch trong DOM)
+    this.cb.style.filter=NXT_CFG.canvasGlow;
     this.ca=mk(6,fx);                              // aura Nyxaria, bóng cánh gai sau ngai
     this.cf=mk(11,fx);                             // trước sprite địch
+    this.cf.style.filter=NXT_CFG.canvasGlow;
     this.cs=document.createElement('canvas');this.cs.width=this.cf.width;this.cs.height=this.cf.height;
     this.gb=this.cb.getContext('2d');this.ga=this.ca.getContext('2d');this.gf=this.cf.getContext('2d');this.gs=this.cs.getContext('2d');
     this.maxP=NXT_LOW?NXT_CFG.particles.low:NXT_CFG.particles.max;
@@ -341,24 +355,67 @@ function nxtRopeDraw(sys,R,t,w0){
 }
 
 // ---------- lồng gai: 10–12 song mọc từ đất, cong lên khép ở đỉnh ----------
+// ---------- Ngục Vườn Gai Đen: lồng gai dạng vòm quanh đối thủ ----------
+// song gai dày mọc từ đất (phình nhẹ rồi khép thành vòm), 3 vòng gai quấn ngang, rễ bám đất,
+// vương miện gai trên chóp, ánh tím bên trong. Nửa sau vẽ sau đối thủ, nửa trước vẽ trước.
 class NxtCage{
   constructor(tg,o={}){Object.assign(this,{tg,born:0,grow:1,sq:1,dissolveAt:Infinity,rattle:[]},o);const C=NXT_CFG.cage;
-    this.bars=Array.from({length:C.bars},(_,i)=>{const th=Math.PI/2+i/C.bars*Math.PI*2;return new NxtRope({seed:101+i*13,pool:0,dur:1,th,idx:i})})}
+    // song: xen kẽ, song trước mọc trước
+    this.bars=Array.from({length:C.bars},(_,i)=>{const th=Math.PI/2+i/C.bars*Math.PI*2;
+      return Object.assign(new NxtRope({seed:101+i*13}),{th,idx:i,delay:(1-Math.sin(th))*.5*C.stagger*C.bars,lean:(nxtRand(7+i)()-.5)*.12})});
+    this.rings=C.rings.map((v,i)=>Object.assign(new NxtRope({seed:500+i*31}),{v,idx:i,wave:1.6+i*.7}));
+    this.roots=Array.from({length:C.bars},(_,i)=>Object.assign(new NxtRope({seed:700+i*7}),{th:Math.PI/2+(i+.5)/C.bars*Math.PI*2,len:.55+nxtRand(9+i)()*.5}));
+    this.crown=Array.from({length:C.crown},(_,i)=>Object.assign(new NxtRope({seed:900+i*11}),{th:i/C.crown*Math.PI*2+.3}));
+    this.all=[...this.bars,...this.rings,...this.roots,...this.crown]}
   shake(t,dirX,dirY){this.rattle.push({t,dx:dirX,dy:dirY})}
-  geom(){const tg=this.tg,f=tg.feet(),C=NXT_CFG.cage,rx=Math.max(tg.torsoW*C.rx*.5*1.6,tg.H*.3)*this.sq,top=f.y-tg.H*C.height*(.85+.15*this.sq);return{f,rx,ry:rx*.3,top}}
+  geom(){const tg=this.tg,f=tg.feet(),C=NXT_CFG.cage,R=Math.max(tg.H*C.r,tg.torsoW*C.rTorso)*this.sq,Hc=tg.H*C.height*(.9+.1*this.sq);
+    return{f,R,ry:R*C.ry,Hc,top:f.y-Hc}}
+  // bán kính tương đối và độ cao theo tham số v (0 gốc .. 1 chóp)
+  prof(v){const C=NXT_CFG.cage,v0=1-C.dome;if(v<v0)return{r:1+C.bulge*Math.sin(Math.PI*v/v0),h:v};
+    const q=(v-v0)/C.dome;return{r:Math.cos(q*Math.PI/2),h:v0+C.dome*Math.sin(q*Math.PI/2)}}
+  pt(G,th,v,j=0){const P=this.prof(v),c=Math.cos(th),s=Math.sin(th);
+    return{x:G.f.x+G.R*P.r*c+j*P.h,y:G.f.y-G.Hc*P.h+G.ry*P.r*s,z:s<0?-1:1}}
+  jit(t,th,w0){let j=0;const c=Math.cos(th),s=Math.sin(th);
+    for(const r of this.rattle){const q=(t-r.t)/.3;if(q<0||q>1)continue;j+=Math.sin((t-r.t)*60+th*5)*(1-q)*(Math.abs(c*r.dx+s*r.dy*.3)+.3)*w0*2.2}return j}
+  // tan: nứt rồi vỡ từ gốc lên, rơi cánh hoa
+  fade(sys,b,t,pts){let from=0,crack=-1;if(t<=this.dissolveAt)return{from,crack};const q=t-this.dissolveAt+(b.dl||0);crack=nxtEase(q/NXT_CFG.t.crack);
+    if(q>NXT_CFG.t.crack){from=nxtSmooth((q-NXT_CFG.t.crack)/NXT_CFG.t.burst);if(from>=1){b.dead=true;return null}
+      if(Math.random()<.45){const pp=nxtAt(pts,Math.min(.99,from+.03));sys.spawn(Math.random()<.7?'petal':'ember',pp.x,pp.y,{front:pp.z>=0})}}
+    return{from,crack}}
   draw(sys,t){
-    if(t<this.born)return;const G=this.geom(),C=NXT_CFG.cage,w0=nxtRW(this.tg)*C.thick/NXT_CFG.thick*1.15;
-    for(const b of this.bars){
-      const st=this.born+b.idx*C.stagger,p=nxtEase((t-st)/Math.max(.05,this.grow));if(p<=0)continue;
-      const c=Math.cos(b.th),s=Math.sin(b.th);let j=0;
-      for(const r of this.rattle){const q=(t-r.t)/.28;if(q<0||q>1)continue;const wgt=Math.abs(c*r.dx+s*r.dy*.3)+.25;j+=Math.sin((t-r.t)*70+b.idx)*(1-q)*wgt*w0*1.3}
-      const B={x:G.f.x+G.rx*c,y:G.f.y+G.ry*s},A={x:G.f.x+j*.3,y:G.top},c1={x:G.f.x+G.rx*1.12*c+j,y:G.f.y-(G.f.y-G.top)*.45+G.ry*s*.6},c2={x:G.f.x+G.rx*.5*c+j,y:G.top+(G.f.y-G.top)*.08};
-      const pts=[];for(let i=0;i<=30;i++){const q=i/30,u=1-q;pts.push({x:u*u*u*B.x+3*u*u*q*c1.x+3*u*q*q*c2.x+q*q*q*A.x,y:u*u*u*B.y+3*u*u*q*c1.y+3*u*q*q*c2.y+q*q*q*A.y,z:s<0?-1:1})}
-      let from=0,crack=-1;if(t>this.dissolveAt){const q=t-this.dissolveAt;crack=nxtEase(q/NXT_CFG.t.crack);
-        if(q>NXT_CFG.t.crack){from=nxtSmooth((q-NXT_CFG.t.crack)/NXT_CFG.t.burst);if(from>=1){b.dead=true;continue}
-          if(Math.random()<.5){const pp=nxtAt(pts,Math.min(.99,from+.03));sys.spawn('petal',pp.x,pp.y,{front:s>=0})}}}
-      nxtDraw(sys,pts,{from,to:p,tip:p,w0,taper:.5,crack,spikes:b.spikes,shadow:s>=0});
-    }
-    if(this.bars.every(b=>b.dead))this.dead=true;
+    if(t<this.born)return;const G=this.geom(),C=NXT_CFG.cage,tg=this.tg,T=t-this.born,gr=Math.max(.2,this.grow);
+    const w0=Math.max(nxtRW(tg)*C.thick,tg.H*C.minW);
+    const ph=(a,b)=>nxtEase((T/gr-a)/(b-a));   // tiến độ của một pha trong thời gian dựng lồng
+    const alive=t<this.dissolveAt?1:Math.max(0,1-(t-this.dissolveAt)/(NXT_CFG.t.crack+NXT_CFG.t.burst));
+    // ánh tím bên trong lồng (sau đối thủ)
+    const glow=ph(.2,.9)*alive;if(glow>0){const g=sys.gb,cx=G.f.x,cy=G.f.y-G.Hc*.45,rr=Math.max(G.R,G.Hc*.5);
+      g.save();g.globalAlpha=glow*(.55+.1*Math.sin(t*5));const gd=g.createRadialGradient(cx,cy,rr*.1,cx,cy,rr*1.05);
+      gd.addColorStop(0,`rgba(${NXT_CFG.glow},.42)`);gd.addColorStop(.6,`rgba(${NXT_CFG.glow},.16)`);gd.addColorStop(1,`rgba(${NXT_CFG.glow},0)`);
+      g.fillStyle=gd;g.beginPath();g.ellipse(cx,cy,G.R*1.08,G.Hc*.6,0,0,Math.PI*2);g.fill();g.restore()}
+    // rễ bám đất quanh gốc
+    for(const b of this.roots){if(b.dead)continue;const p=ph(0,.35);if(p<=0)continue;const c=Math.cos(b.th),s=Math.sin(b.th),L=G.R*b.len*.55;
+      const pts=[];for(let i=0;i<=12;i++){const q=i/12,rr=G.R*(1+q*b.len*.5);pts.push({x:G.f.x+rr*c+Math.sin(q*5+b.th)*L*.12,y:G.f.y+G.ry*(rr/G.R)*s-Math.sin(q*Math.PI)*L*.18,z:s<0?-1:1})}
+      const F=this.fade(sys,b,t,pts);if(!F)continue;
+      nxtDraw(sys,pts,{from:F.from,to:p,tip:p,w0:w0*.62,taper:.15,crack:F.crack,spikes:b.spikes,shadow:false})}
+    // song gai
+    for(const b of this.bars){if(b.dead)continue;const p=nxtEase((T-b.delay)/(gr*.72));if(p<=0)continue;
+      const j=this.jit(t,b.th,w0),pts=[],tw=C.twist*(b.idx%2?1:-1);for(let i=0;i<=34;i++){const v=i/34,q=this.pt(G,b.th+b.lean*Math.sin(v*Math.PI)+tw*Math.sin(v*Math.PI*1.5)*(1-v*.6),v*.985,j);pts.push(q)}
+      const F=this.fade(sys,b,t,pts);if(!F)continue;
+      nxtDraw(sys,pts,{from:F.from,to:p,tip:p,w0,taper:.55,crack:F.crack,spikes:b.spikes,shadow:Math.sin(b.th)>=0})}
+    // vòng gai ngang: quấn từ phía trước vòng ra sau
+    for(const b of this.rings){if(b.dead)continue;const p=ph(.42+b.idx*.1,.82+b.idx*.06);if(p<=0)continue;
+      const pts=[];for(let i=0;i<=64;i++){const th=Math.PI/2+i/64*Math.PI*2,j=this.jit(t,th,w0)*.6;const q=this.pt(G,th,b.v+Math.sin(th*b.wave)*.012,j);pts.push(q)}
+      const F=this.fade(sys,b,t,pts);if(!F)continue;
+      nxtDraw(sys,pts,{from:F.from,to:p,tip:p,w0:w0*.78,taper:.85,crack:F.crack,spikes:b.spikes,shadow:true})}
+    // vương miện gai trên chóp: móc gai cong ra ngoài rồi rủ xuống
+    const A={x:G.f.x+this.jit(t,0,w0)*.5,y:G.top};
+    for(const b of this.crown){if(b.dead)continue;const p=ph(.78,1);if(p<=0)continue;const c=Math.cos(b.th),s=Math.sin(b.th),L=G.Hc*C.spire;
+      const pts=[];for(let i=0;i<=14;i++){const q=i/14,out=Math.sin(q*Math.PI*.75)*L*.75,up=Math.sin(q*Math.PI)*L*.9-q*q*L*.25;
+        pts.push({x:A.x+out*c,y:A.y-up+out*s*C.ry*.6,z:s<0?-1:1})}
+      const F=this.fade(sys,b,t,pts);if(!F)continue;
+      nxtDraw(sys,pts,{from:F.from,to:p,tip:p,w0:w0*.7,taper:.2,crack:F.crack,spikes:b.spikes,shadow:false})}
+    // tàn tím bay quanh lồng
+    if(t<this.dissolveAt&&T>gr*.5&&Math.random()<(NXT_LOW?.15:.35)){const th=Math.random()*Math.PI*2,q=this.pt(G,th,Math.random()*.9);sys.spawn('ember',q.x,q.y,{front:q.z>=0})}
+    if(this.all.every(b=>b.dead))this.dead=true;
   }
 }

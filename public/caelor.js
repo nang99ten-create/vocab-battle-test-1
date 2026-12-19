@@ -16,6 +16,8 @@ const CE_CFG={
   // hiệu ứng nổ / va chạm: chạy chậm lại (fxRate = tốc độ so với bảng), không dừng khi khựng,
   // hết ảnh thì giữ ảnh cuối, mờ dần và nở nhẹ trong fxTail ms
   fxRate:.6, fxTail:280, fxGrow:.08,
+  // mọi hiệu ứng: hiện dần fxIn ms (từ fxInFrom độ đậm, cỡ fxInScale), tắt dần fxOut ms thay vì bật / tắt phụt
+  fxIn:70, fxInFrom:.35, fxInScale:.9, fxOut:160, softSkip:['to_do','nhip_tim','khe_tim'],
   slowFx:['tim_no','canh_hoa','du_am','tia_cham','bao_long_vu','long_roi','gai_den','tim_vo'],
   vib:3,                     // biên độ rung của đối thủ trong lúc khựng (px)
   height:330,                // chiều cao người đứng (đơn vị game, như bản cũ)
@@ -217,6 +219,14 @@ async function ceRun(a,t,r,key){
     if(q>=1){b.done=true;return null}
     return{i:M.play[b.fe-1][2][n],op:1-q*q,gr:1+CE_CFG.fxGrow*nxtEase(q)}};
   const bursting=()=>Object.values(bs).some(b=>!b.done);
+  const NOSOFT=new Set(CE_CFG.softSkip),soft={};
+  const soften=(n,i)=>{const sf=soft[n]||(soft[n]={on:0,r0:0,last:0,off:-1e9});if(NOSOFT.has(n))return{i,op:1,sc:1};
+    if(i){if(!sf.on){sf.on=1;sf.r0=rt}sf.last=i;const q=(rt-sf.r0)/CE_CFG.fxIn;
+      if(q<1){const e=nxtEase(q);return{i,op:CE_CFG.fxInFrom+(1-CE_CFG.fxInFrom)*e,sc:CE_CFG.fxInScale+(1-CE_CFG.fxInScale)*e}}return{i,op:1,sc:1}}
+    if(sf.on){sf.on=0;sf.off=rt}
+    if(SLOW.has(n))return{i:0};
+    const q=(rt-sf.off)/CE_CFG.fxOut;if(q<1)return{i:sf.last,op:1-q,sc:1+.05*q};return{i:0}};
+  const softening=()=>Object.entries(soft).some(([n,sf])=>!sf.on&&!SLOW.has(n)&&rt-sf.off<CE_CFG.fxOut);
   const fadeOf=f=>{const df=M.demon_fade;if(!df)return 1;if(f<df[0][0])return 1;return mot(df.map(x=>[x[0],x[1],0]),f)[0]};
   const loop=()=>new Promise(res=>{
     const step=()=>{try{
@@ -231,10 +241,12 @@ async function ceRun(a,t,r,key){
       placeActor(act.caelor,M.actors.caelor.poses,row[0],caeFoot());
       if(act.ac_ma)placeActor(act.ac_ma,M.actors.ac_ma.poses,row[1],demFoot(),fadeOf(fcont()));
       for(const n in M.fx){let i=row[2][n],B=null;if(SLOW.has(n)){B=burst(n,i,f);i=B?B.i:0}
+        const S=soften(n,i);i=S.i;
         fxI[n].forEach((im,k)=>{if(k!==i-1&&im.style.display!=='none')im.style.display='none'});
         if(n==='nhip_tim')beat2.forEach((im,k)=>{if(k!==i-1&&im.style.display!=='none')im.style.display='none'});
-        if(i){placeFx(n,i,f);const im=fxI[n][i-1];im.style.opacity=B&&B.op<1?B.op.toFixed(3):'';im.style.scale=B&&B.gr>1?B.gr.toFixed(4):''}}
-      if(et>=M.n*FT&&!bursting()){res();return}
+        if(i){placeFx(n,i,f);const im=fxI[n][i-1],op=(B?B.op:1)*S.op,sc=(B?B.gr:1)*S.sc;
+          im.style.opacity=op<.999?op.toFixed(3):'';im.style.scale=Math.abs(sc-1)>.001?sc.toFixed(4):''}}
+      if(et>=M.n*FT&&!bursting()&&!softening()){res();return}
       requestAnimationFrame(step)}catch(e){console.error(e);res()}};
     requestAnimationFrame(step)});
 
