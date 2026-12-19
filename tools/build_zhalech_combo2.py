@@ -34,8 +34,10 @@ def bbox(a, th=8):
     ys, xs = np.where(a[..., 3] > th)
     return xs.min(), ys.min(), xs.max() + 1, ys.max() + 1
 
-def save(im, path):
-    im.save(path, 'WEBP', quality=90, method=6, alpha_quality=95)
+def save(im, path, fx=False):
+    # hiệu ứng: lưu KHÔNG nén mất dữ liệu -> giữ nguyên quầng sáng / hạt mờ của ảnh gốc
+    if fx: im.save(path, 'WEBP', lossless=True, quality=100, method=4)
+    else: im.save(path, 'WEBP', quality=90, method=6, alpha_quality=95)
     return hashlib.sha1(open(path, 'rb').read()).hexdigest()[:9]
 
 # ---------------- thân ----------------
@@ -86,10 +88,10 @@ for f, frames in fxmap.items():
             a = arr[j]; m = (a[..., 3] > 200) & (a[..., :3].astype(int).max(2) > 150)
             ys, xs = np.where(m); k = np.argmax(xs + ys); anchor[j] = (float(xs[k]), float(ys[k]))
     for j, (c, a, n) in enumerate(zip(cs, arr, frames)):
-        x0, y0, x1, y1 = bbox(a, 4)
+        x0, y0, x1, y1 = bbox(a, 0)   # giữ mọi điểm sáng mờ (không cắt hạt bụi / quầng)
         x0, y0, x1, y1 = max(0, x0 - PAD), max(0, y0 - PAD), min(a.shape[1], x1 + PAD), min(a.shape[0], y1 + PAD)
         name = f'x{n:02d}'
-        v = save(c.crop((x0, y0, x1, y1)), os.path.join(OUT, 'fx', name + '.webp'))
+        v = save(c.crop((x0, y0, x1, y1)), os.path.join(OUT, 'fx', name + '.webp'), fx=True)
         fx[name] = {'cx': round(anchor[j][0] - x0, 2), 'cy': round(anchor[j][1] - y0, 2), 'w': int(x1 - x0), 'h': int(y1 - y0),
                     'u': c.height, 'v': v}
 

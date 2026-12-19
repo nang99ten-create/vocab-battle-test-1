@@ -55,7 +55,7 @@ async function run(kind,attacker,normalSecond=false){
  }
  assert.ok(done,'attack did not resolve');assert.deepEqual(errors,[]);
  const unique=a=>[...new Set(a)];
- const expected=kind==='fin'?[30,3]:kind==='combo'?[74,48]:[19,12]; // thân gồm cả khung giữa RIFE (7 + 26)
+ const expected=kind==='fin'?[30,18]:kind==='combo'?[74,48]:[19,12]; // thân gồm cả khung giữa RIFE (7 + 26)
  const actual=[unique(poses).filter(p=>p!=='idle').length,unique(fx).length];
  assert.deepEqual(actual,expected,'animation count: '+kind);
  if(kind!=='fin')assert.equal(damage.reduce((a,b)=>a+b,0),100,'damage conservation'); // kết liễu không hiện số (number:false)

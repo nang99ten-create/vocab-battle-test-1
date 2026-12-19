@@ -214,3 +214,6 @@ python3 tools/build_amanzo_v4.py         # gemini_raw/amanzo/{normal,combo}-v4 -
 - Khung giữa RIFE (nội suy, gấp đôi số khung thân): `python3 tools/build_amzh_mids.py --qa /tmp/qa` sinh mọi cặp + ảnh kiểm,
   `python3 tools/build_amzh_mids.py` ghi các cặp trong `KEEP` (đã duyệt bằng mắt) thành tư thế `<khung>m`. `amRun`/`zhRun` hiện
   khung giữa ở nửa sau thời lượng mỗi khung. Cặp vung đũa/quạt nhanh hay mất tay hoặc có vệt đen nên bị loại dù điểm cao.
+- Hiệu ứng (Amanzo v4, Zhalech đánh thường/liên kích/kết liễu) được cắt giữ MỌI điểm có alpha > 0 và lưu WebP **không nén mất**:
+  so với ảnh gốc khớp 100% alpha và độ sáng (trước đó khung mờ mất ~0,5–1%). Kết liễu Amanzo không còn hoà mờ khung hiệu ứng
+  kế tiếp đè lên khung hiện tại (`blend`), tránh bản sao nửa trong suốt.
