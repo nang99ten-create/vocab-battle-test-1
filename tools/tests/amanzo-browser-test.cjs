@@ -29,22 +29,22 @@ const {chromium}=require('playwright');
      requestAnimationFrame(sample);
    }requestAnimationFrame(sample);
  });
- for(const [kind,count,effects,shot] of [['hit',8,6,'leaf3'],['hit',8,6,'root3'],['combo',32,24,'wallPeak'],['fin',32,27,'plantOpen']]){
+ for(const [kind,count,effects,shot] of [['hit',12,12,'nx08'],['hit',12,12,'nx11'],['combo',48,48,'lx35'],['fin',30,18,'plantOpen']]){
    await p.evaluate(()=>{window.__sample={poses:[],fx:[],maxVisible:0,blankFrames:0,peakBounds:[],birth:[]}});
    const btn='#train [data-a="'+kind+'"]';
    await p.click(btn);await p.waitForSelector(btn+':disabled',{timeout:15000});
-   await p.waitForSelector('[data-amfx="'+shot+'"]',{timeout:25000});await p.waitForTimeout(140);
+   await p.waitForFunction(n=>__sample.fx.includes(n),shot,{timeout:25000,polling:'raf'});
    await p.screenshot({path:'/tmp/am-'+shot+'.png'});
    if(kind==='fin'){
-     for(const name of ['plantLunge','plantOverload','plantDissolve']){
-       await p.waitForSelector('[data-amfx="'+name+'"]',{timeout:15000});await p.waitForTimeout(180);await p.screenshot({path:'/tmp/am-'+name+'.png'})
+     for(const name of ['plantLunge','plantBiteNew','plantDissolveNew']){
+       await p.waitForFunction(n=>__sample.fx.includes(n),name,{timeout:15000,polling:'raf'});await p.screenshot({path:'/tmp/am-'+name+'.png'})
      }
    }
    await p.waitForSelector(btn+':enabled',{timeout:30000});await p.waitForTimeout(200);
    const s=await p.evaluate(()=>({...__sample,fxRemaining:document.querySelectorAll('#fx [data-am-flow],#fx [data-am-actor]').length,targetOpacity:document.querySelector('#c1 .in').style.opacity}));
    console.log(kind,JSON.stringify(s), 'errors',errors,'failed',failed);
    assert.equal(s.poses.filter(x=>x!=='idle').length,count,'pose count');assert.equal(s.fx.length,effects,'effect count');assert.equal(s.maxVisible,1,'duplicate actor');assert.equal(s.blankFrames,0,'missing actor');assert.equal(s.fxRemaining,0,'effect leaked');assert.equal(s.targetOpacity,'','target still hidden');assert.equal(s.peakBounds.length,0,'plant clips arena');
-   assert.ok(s.poses.length<=45&&s.fx.length<=45);
+   assert.ok(s.poses.length<=50&&s.fx.length<=50);
  }
  assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);
  }finally{await b.close()}

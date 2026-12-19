@@ -33,10 +33,10 @@ async function run(kind,attacker,normalSecond=false){
  stage.rect={left:0,top:0,bottom:600,width:1000,height:600};
  const els={'#c0':c0,'#c1':c1,'#fx':stage,'#cam':cam,'#picks':picks};
  const loc=e=>{const r=e.img.rect,s=(e.style.translate||'0 0').split(' ').map(parseFloat);return {x:r.left+r.width/2+(s[0]||0),y:r.top+r.height/2+(s[1]||0)}};
- const sandbox={AMD:meta,CHS:[],SPR:{},NHO:{},HOMEAX:{},CARDBB:{},NHOM_NV:{},NHOM:{},CARDS:{},ganAnhThe(){},$:s=>els[s],document:{createElement:t=>new El(t),head},Image:Img,performance:{now:()=>now},requestAnimationFrame:f=>raf.push(f),getComputedStyle:e=>({opacity:e.style.opacity??1}),easeFn:()=>p=>p*p*(3-2*p),gen:1,EVAB:Symbol(),HSV:{until:0},W:wait,ih:e=>e.img.rect.height,gnd:e=>e.img.rect.bottom,homeX:(e,i)=>loc(e).x,pos:loc,hid:(e,v)=>e.inner.style.opacity=v?'0':'',SFX:{},F:()=>({c2:'#3f6'}),shout(){},shakeStage(){},impact:(t,r,c,v,fin)=>{damage.push(-Number(v));events.push(fin);sandbox.HSV.until=now+38},console:{error:(...a)=>{errors.push(a.map(String).join(' '))},log:console.log}};
+ const sandbox={AMD:meta,CHS:[],SPR:{},NHO:{},HOMEAX:{},CARDBB:{},NHOM_NV:{},NHOM:{},CARDS:{},ganAnhThe(){},$:s=>els[s],document:{createElement:t=>new El(t),head},Image:Img,performance:{now:()=>now},requestAnimationFrame:f=>raf.push(f),getComputedStyle:e=>({opacity:e.style.opacity??1}),easeFn:()=>p=>p*p*(3-2*p),gen:1,EVAB:Symbol(),HSV:{until:0},W:wait,ih:e=>e.img.rect.height,gnd:e=>e.img.rect.bottom,homeX:(e,i)=>loc(e).x,pos:loc,hid:(e,v)=>e.inner.style.opacity=v?'0':'',SFX:{},F:()=>({c2:'#3f6'}),shout(){},shakeStage(){},impact:(t,r,c,v,fin)=>{damage.push(-Number(v));events.push(fin);sandbox.HSV.until=now+38},setTimeout:(f,ms)=>timers.push({at:now+(ms||0),res:f}),room:{cfg:{hp:100}},pop:(v)=>{damage.push(-Number(v))},setHp:(i,v)=>{if(v===sandbox.result.hp[i])events.push(1)},hitStop:(ms)=>{sandbox.HSV.until=now+ms},showKO(){},flash(){},console:{error:(...a)=>{errors.push(a.map(String).join(' '))},log:console.log}};
  ctx=vm.createContext(sandbox);vm.runInContext(read('public/amanzo.js')+'\n'+read('public/amanzo-fin.js'),ctx);
  if(normalSecond)vm.runInContext('AMN=1',ctx);
- sandbox.result={dmg:100,fatal:false,hp:[100,100]};
+ sandbox.result={dmg:100,fatal:false,hp:[0,0]};
  vm.runInContext(`amPlay(${attacker},${1-attacker},result,${JSON.stringify(kind)})`,ctx).then(()=>done=true,e=>{errors.push(String(e));done=true});
  for(let j=0;j<2400&&!done;j++){
    now+=1000/60;let rr=raf;raf=[];for(const f of rr)f(now);
@@ -55,10 +55,10 @@ async function run(kind,attacker,normalSecond=false){
  }
  assert.ok(done,'attack did not resolve');assert.deepEqual(errors,[]);
  const unique=a=>[...new Set(a)];
- const expected=kind==='fin'?[32,27]:kind==='combo'?[32,24]:[8,6];
+ const expected=kind==='fin'?[30,3]:kind==='combo'?[48,48]:[12,12];
  const actual=[unique(poses).filter(p=>p!=='idle').length,unique(fx).length];
  assert.deepEqual(actual,expected,'animation count: '+kind);
- assert.equal(damage.reduce((a,b)=>a+b,0),100,'damage conservation');
+ if(kind!=='fin')assert.equal(damage.reduce((a,b)=>a+b,0),100,'damage conservation'); // kết liễu không hiện số (number:false)
  assert.equal(events.filter(Boolean).length,1,'final impact count');assert.equal(maxVisible,1,'double actor');
  assert.deepEqual(peakBounds,[],'plant outside arena');assert.equal((attacker?c0:c1).inner.style.opacity||'','');
  assert.equal(stage.children.filter(c=>c.dataset.amActor||c.dataset.amFlow).length,0,'leaked FX');

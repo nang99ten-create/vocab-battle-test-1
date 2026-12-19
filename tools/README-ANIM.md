@@ -197,3 +197,17 @@ python3 tools/build_ariael.py --only fx,extra                              # ch�
 - 32 key pose mới + 28 FX riêng, không dùng lại liên kích. 15 FX nhỏ (5 ảnh ba khung); 13 FX lớn (mỗi ảnh một khung). Ảnh nguồn có lề, tách nền và từ chối khung bị cắt/lỗi giải phẫu: `python tools/build_ariael_fin.py`.
 - Ba đoạn đổi dáng lớn 18→19→20→21 có bốn khung nối Gemini đã kiểm ảnh. Chạy `python tools/build_ariael_mids.py` để thêm vào MIDDATA. Đã thử RIFE nhưng bỏ kết quả biến dạng/nhoè; không dùng chồng hai thân nhân vật. Mỗi ảnh chỉ hiện sau khi giải mã; neo chân và di chuyển bằng tween, khung giữa 40 ms.
 - Kiểm thử: `node --test tools/tests/ariael-fin.test.cjs`. Kiểm thử phòng tập thực (Playwright + Chromium có sẵn): chạy server và `CHROMIUM_PATH=/path/to/chromium node tools/tests/ariael-browser-test.cjs`. Xác nhận đủ 32 pose, 28 FX, có khung nối, tối đa một pose hiện tại mỗi thời điểm và dọn sạch hiệu ứng khi xong.
+
+## Bộ ảnh chuẩn "mô tả chiêu thức" (Amanzo v4, Zhalech đánh thường v2)
+Gói ảnh theo chuẩn: thân 3×2 ô 512×384 với **mốc chân cố định (224, 346)**, hiệu ứng 3×1 ô 512×512 (mốc giữa) hoặc ảnh đơn 1920×960.
+`tools/sheet_cut.py` cắt theo đúng mốc đó (không tự đo tâm thân) nên bước tới / trượt vẽ sẵn trong ô được giữ nguyên;
+mỗi chiêu một tỉ lệ U cho cả thân và hiệu ứng (`sc` trong dữ liệu hiệu ứng) để hiệu ứng đúng cỡ so với người.
+```bash
+python3 tools/build_zhalech_normals.py   # gemini_raw/zhalech/normal-v2 -> dc01..12, nl01..12, fx/dcx*, fx/nlx*, idle, nho
+python3 tools/build_amanzo_v4.py         # gemini_raw/amanzo/{normal,combo}-v4 -> n01..12, l01..48, fx/nx*, fx/lx*, idle, nho
+```
+- **Dáng đứng yên = khung 01** của đòn thường mới (cùng tệp ảnh) → không lệch tông/ngoại hình giữa lúc đứng và lúc ra đòn.
+- Điểm neo hiệu ứng theo mô tả nằm trong bảng ở đầu mỗi script (đầu đũa/chóp quạt `tip` của tư thế, đầu sao chổi, mảnh lá vàng…).
+- Engine: Zhalech dùng `zhRun` (thêm `gap`, `stop`, `light`); Amanzo dùng `amRun` mới trong `public/amanzo.js` (giàn `amRig` điều khiển đối thủ).
+- Kết liễu Amanzo vẫn là bộ ảnh cũ (chưa có ảnh theo kiểu mới). Đánh thường thứ hai "Hạt Mầm Mộc Kích" đã bỏ vì vẽ theo kiểu cũ.
+- Kiểm tra: `node tools/tests/amanzo-engine-test.cjs`, `CHROMIUM_PATH=/opt/pw-browsers/chromium node tools/tests/amanzo-browser-test.cjs` (cần `node server.js`).

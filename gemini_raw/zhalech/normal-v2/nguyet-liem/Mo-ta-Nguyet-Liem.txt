@@ -1,0 +1,30 @@
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — NGUYỆT LIÊM
+
+Zhalech • Đánh thường quét thấp • 12 khung • Gợi ý 20 khung/giây
+
+Cho Zhalech giấu quạt sau hông rồi quay một vòng sát đất. Mép quạt vẽ ra hai cung trăng mỏng vây cổ chân đối thủ. Khi vòng trăng gần khép kín, một nhát cắt chéo bật ra từ phía dưới, làm chân trụ của đối thủ khuỵu xuống.
+
+Chỉ khung 08 gây sát thương. Giữ thêm 45 ms khi trúng. Dùng tầm quét cố định phía trước, cách mốc chân Zhalech khoảng 240 px theo tỉ lệ gốc. Đặt tâm ô hiệu ứng cao hơn mặt sàn khoảng 58 px. Canh vòng trăng dưới chân đối thủ nếu họ nằm trong tầm. Khi hụt, để vòng trăng khép ở điểm quét xa nhất. Không kéo mục tiêu ở xa về phía quạt.
+
+Dựng hai lớp cùng số khung, hướng mặc định sang phải. Đọc từng PNG từ trái qua phải rồi xuống hàng. Mỗi ảnh động tác có 3 × 2 ô, mỗi ô 512 × 384 px, mốc chân (224, 346). Mỗi dải hiệu ứng có 3 × 1 ô, mỗi ô 512 × 512 px, mốc giữa (256, 256). Tọa độ tính từ góc trên trái của ô. Khi đổi hướng, lật đồng thời hai lớp và các điểm neo quanh trục nhân vật. Chỉ xét trúng một lần khi vào khung ghi sát thương, kể cả khi giữ hình.
+
+Giấu lưỡi trăng · 01–04
+
+Khung 01 — Cô dựng quạt trước ngực, mắt nhìn sang phải. Một vệt tím mảnh vừa xuất hiện ở góc trái phía trên của quỹ đạo quanh chân mục tiêu.
+Khung 02 — Cô co gối, mở quạt sau hông và hạ tay còn lại. Vệt sáng uốn thành hai nét song song. Đối thủ vẫn có thể né.
+Khung 03 — Vai nghiêng về trước, cánh tay cầm quạt kéo căng ra sau. Đường cung chạy dọc nửa xa của vòng quét, một vài lưỡi liềm nhỏ bắt đầu hiện.
+Khung 04 — Zhalech xoay hông, để lưng nghiêng về phía người xem. Gấu váy trễ một nhịp sau quạt. Ánh tím chạy qua đỉnh vòng và cong xuống phía phải.
+
+Đảo vòng, cắt chân · 05–08
+
+Khung 05 — Cô quay lưng trọn một nhịp, dang hai tay, tầng váy xòe ngang. Vành ngoài sẫm màu, các lưỡi liềm nhỏ xoay quanh khoảng trống giữa vòng.
+Khung 06 — Trở lại hướng phải, cô chùng sâu và hạ quạt xuống dưới đầu gối. Một mũi cắt rời khỏi mép vòng ở phía dưới bên trái, bắt đầu đi chéo lên.
+Khung 07 — Cô trượt dài, cánh tay quét ngang cẳng chân. Hai cung trăng vòng qua phía gần người xem, mũi cắt tiến đến chân trụ. Chưa áp phản ứng trúng.
+Khung 08 — Ở điểm thấp nhất, mép quạt gần song song mặt sàn. Lưỡi chéo cắt qua giữa vòng, lóe sao trắng tím. Gây sát thương một lần, khiến chân trước đối thủ bật nhẹ ra sau và đầu gối khuỵu xuống.
+
+Thoát thế thấp · 09–12
+
+Khung 09 — Cô nhấc quạt ngang đầu gối, kéo vai về sau. Vệt chéo vươn lên phía phải, vòng trăng mở một khoảng phía sau. Đối thủ cúi theo quán tính.
+Khung 10 — Zhalech thu chân và nâng thân, tay cầm quạt còn thả thấp. Nửa vòng phía xa tắt, nửa gần trượt sang trái. Đối thủ chống chân lấy lại thăng bằng.
+Khung 11 — Cô khép bớt quạt, đưa tay ngang eo. Hai đoạn trăng co thành vệt rời. Đối thủ đứng vững trở lại.
+Khung 12 — Quạt trở về trước ngực, vạt váy rủ xuống. Các đốm tím tản sát sàn rồi tắt. Xóa hiệu ứng và trả quyền điều khiển.
