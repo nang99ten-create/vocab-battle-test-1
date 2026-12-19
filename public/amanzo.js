@@ -30,12 +30,17 @@ const AMZ_TAIL = { dt1: 420, dt2: 380, lk: 520, kl: 650 };        // ms sau khun
 const AMZ_DAMAGE = { dt1: 16, dt2: 20, lk: 69, kl: 66 };            // beat trừ máu
 const AMZ_SPAN = { dt1: [600, 1000], dt2: [480, 860], lk: [480, 860], kl: [480, 790] };
 const AMZ_REACH = { dt1: 80, dt2: 240, lk: 40, kl: 280 };          // xa nhất địch bị đẩy (px cảnh)
+/* Phóng to hiệu ứng: AMZ_FX_BIG cho hiệu ứng quanh pháp sư và hoa trên người địch; AMZ_GROW cho nấm / cây / quái cây
+ * (cùng mọi hiệu ứng dính vào chúng), phóng quanh gốc AMZ_PIVOT để vẫn mọc từ mặt đất và khớp với địch. */
+const AMZ_FX_BIG = 1.4;
+const AMZ_GROW = { dt1: 1.4, dt2: 1.3, lk: 1.15, kl: 1.12 };
+const AMZ_PIVOT = { dt1: [1080, 540], dt2: [1080, 766], lk: [1080, 766], kl: [846, 766] };
 
 const amzSrc = (dir, name, v) => AMZ_ROOT + dir + '/' + name + '.webp?v=' + v;
 const AMZ_IDLE = (([w, h, ax, ay, v]) => ({ w, h, ax, ay, src: AMZ_ROOT + 'loop/idle.webp?v=' + v }))(AMZ.idle);
 const AMZ_PORTRAIT = AMZ_ROOT + 'loop/portrait.webp?v=' + AMZ.portrait[2];
 const AMZ_IMG = Object.fromEntries(Object.entries(AMZ.img).map(([name, [k, x, y, w, h, m, z, v, ab]]) => [name,
-  { x, y, w, h, m, z, ab, src: amzSrc({ m: 'mage', p: 'plant', f: 'fx' }[k], name, v) }]));
+  { k, x, y, w, h, m, z, ab, src: amzSrc({ m: 'mage', p: 'plant', f: 'fx' }[k], name, v) }]));
 const AMZ_PART = Object.fromEntries(Object.entries(AMZ.part).map(([kind, list]) => [kind,
   list.map((v, i) => AMZ_ROOT + 'part/' + kind + String(i + 1).padStart(2, '0') + '.webp?v=' + v)]));
 const AMZ_CUT = Object.fromEntries(Object.entries(AMZ.cut).map(([c, [w, h, v]]) => [c, { w, h, src: AMZ_ROOT + 'cut/' + c + '.webp?v=' + v }]));
@@ -293,6 +298,10 @@ async function amPlay(a, t, result, kind) {
   const artEnd = ms, lastTick = rows.at(-1)[0];
   beats[lastTick + 1] = artEnd;
   const total = artEnd + AMZ_TAIL[move] * rate;
+  const GROW = AMZ_GROW[move], PIVOT = AMZ_PIVOT[move];
+  const G = ([x, y]) => [PIVOT[0] + (x - PIVOT[0]) * GROW, PIVOT[1] + (y - PIVOT[1]) * GROW];   // điểm trên cây đã phóng to
+  const spanRows = new Set(rows.filter(r => r[4].some(n => AMZ_IMG[n].m === 's')).map(r => r[0]));
+  let spanTick = false;
 
   const attacker = $('#c' + a), enemy = $('#c' + t);
   const holder = attacker.querySelector('.in'), original = holder.firstElementChild;
@@ -420,10 +429,17 @@ async function amPlay(a, t, result, kind) {
         const [cx, cy] = move === 'dt1' ? chest() : [shiftG, 0];
         A = 1 + cx / (d.w * s); B = cy / (d.w * s);
       }
-      const w = d.w * s, h = d.h * s;
+      // phóng to: cây và hiệu ứng dính cây quanh gốc, hiệu ứng tự do quanh tâm ảnh, hoa trên ngực quanh điểm bám
+      let k = 1, pv = null;
+      if (d.k === 'p' || (d.m === 'g' && move !== 'dt1')) { k = GROW; pv = PIVOT; }
+      else if (d.m === 'c') { k = AMZ_FX_BIG; pv = [AMZ.impact, 540]; }
+      else if (d.m === 'm' && d.k === 'f' && !spanTick) { k = AMZ_FX_BIG; pv = [d.x + d.w / 2, d.y + d.h / 2]; }
+      const x0 = pv ? pv[0] + (d.x - pv[0]) * k : d.x, y0 = pv ? pv[1] + (d.y - pv[1]) * k : d.y;
+      const w = d.w * k * s, h = d.h * k * s;
       el.style.width = w.toFixed(1) + 'px';
       el.style.height = h.toFixed(1) + 'px';
-      el.style.transform = 'translate(' + (X(d.x) + ox).toFixed(1) + 'px,' + (Y(d.y) + oy).toFixed(1) + 'px)' + (A !== 1 || B ? ' matrix(' + A.toFixed(4) + ',' + B.toFixed(4) + ',0,1,0,0)' : '') + (extra || '');
+      el.style.transform = 'translate(' + (X(x0) + ox).toFixed(1) + 'px,' + (Y(y0) + oy).toFixed(1) + 'px)' + (A !== 1 || B ? ' matrix(' + A.toFixed(4) + ',' + B.toFixed(4) + ',0,1,0,0)' : '') + (extra || '');
+      el._box = [x0, y0, d.w * k, d.h * k];
       return el;
     };
 
@@ -575,20 +591,20 @@ async function amPlay(a, t, result, kind) {
           p.sy -= .07 * amzBump(b, 16, .8);
         }
       } else if (move === 'dt2') {
-        if (tick >= 15 && tick < 20) p.y = Math.min(0, AMZ_CAP[tick] + 12 - 766);   // đứng lún nhẹ vào mũ nấm, đổi đúng theo khung
+        if (tick >= 15 && tick < 20) p.y = Math.min(0, G([0, AMZ_CAP[tick] + 12])[1] - 766);   // đứng lún nhẹ vào mũ nấm, đổi đúng theo khung
         if (tick === 19) { p.sy = .86; p.sx = 1.06; }               // lún theo mũ nấm bị nén
         if (b >= 20) {
           const L = 27, u = amzClamp((b - 20) / (L - 20));
           p.x = AMZ_REACH.dt2 * amzOut(u);
-          p.y = (AMZ_CAP[20] + 12 - 766) * (1 - u) - 880 * u * (1 - u);
+          p.y = (G([0, AMZ_CAP[20] + 12])[1] - 766) * (1 - u) - 880 * u * (1 - u);
           p.r = 26 * Math.sin(Math.PI * u) + 8 * amzBump(b, L, 1.5);
           if (b >= L) { p.sy = 1 - .17 * amzBump(b, L, 1.3); p.sx = 1 + .08 * amzBump(b, L, 1.3); }
         }
       } else if (move === 'lk') {
         const nestPx = Math.min(170, AMZ_NEST * eH), nest = nestPx * amzSmooth(amzClamp((tick - 8) / 6));
-        const feet = t0 => { const [ty] = amzTreeTop(t0); return Math.min(766, ty + nestPx * amzSmooth(amzClamp((t0 - 8) / 6))); };
+        const feet = t0 => { const ty = G([0, amzTreeTop(t0)[0]])[1]; return Math.min(766, ty + nestPx * amzSmooth(amzClamp((t0 - 8) / 6))); };
         if (tick >= 5 && b < 69) {
-          const [ty, tx] = amzTreeTop(tick);
+          const [tx, ty] = G([amzTreeTop(tick)[1], amzTreeTop(tick)[0]]);
           p.y = Math.min(766, ty + nest) - 766;
           p.x = tx - 1080;
           p.r = 2.5 * Math.sin(b * .45) * amzClamp((b - 10) / 4) * (b < 53 ? 1 : 0);
@@ -599,7 +615,7 @@ async function amPlay(a, t, result, kind) {
         if (b >= 69) {
           const y0 = feet(69) - 766, u = amzClamp((b - 69) / 2.6);
           p.y = y0 * (1 - u * u);
-          p.x = amzTreeTop(69)[1] - 1080;
+          p.x = G([amzTreeTop(69)[1], 0])[0] - 1080;
           p.r = -8 * u * (1 - u) * 4;
           if (b >= 71.6) { const k = amzBump(b, 71.6, 1.4); p.sy = 1 - .2 * k - .08 * amzFade(b, 73, 6); p.sx = 1 + .08 * k; }
         }
@@ -613,7 +629,7 @@ async function amPlay(a, t, result, kind) {
           p.x = 22 * k;
           p.r = -6 * k + Math.sin(b * 23) * 1.8 * k;
         }
-        const pts = [[48.4, 1080 + 22, 766 - half], ...AMZ_BITES.map(([bt, x, y]) => [bt, x, y]), [65.6, ...AMZ_MOUTH]];
+        const pts = [[48.4, 1080 + 22, 766 - half], ...AMZ_BITES.map(([bt, x, y]) => [bt, ...G([x, y])]), [65.6, ...G(AMZ_MOUTH)]];
         if (b >= 48.4 && b < 65.6) {
           let i = 0;
           while (i < pts.length - 2 && b >= pts[i + 1][0]) i++;
@@ -625,13 +641,13 @@ async function amPlay(a, t, result, kind) {
           if (i === pts.length - 2) { const q = amzLerp(1, shrink * .8, amzClamp((u - .5) * 2)); p.sx = p.sy = q; }
           p.sink = i === pts.length - 2 ? amzClamp((b - 64.4) / 1.4) : 0;
         }
-        if (b >= 65.6 && b < 86) { const [fx, fy] = feetOf(...AMZ_MOUTH); p.x = fx; p.y = fy; p.o = 0; p.sink = 1; p.sx = p.sy = shrink * .8; }
+        if (b >= 65.6 && b < 86) { const [fx, fy] = feetOf(...G(AMZ_MOUTH)); p.x = fx; p.y = fy; p.o = 0; p.sink = 1; p.sx = p.sy = shrink * .8; }
         if (b >= 86) {
           // phun ra theo vệt mật, rơi xuống, nảy, lăn về rồi gục
           const land = 90;
           if (b < land) {
             const u = amzClamp((b - 86) / (land - 86));
-            const [x, y] = amzPath([[AMZ_MOUTH[0] + 10, AMZ_MOUTH[1] + 20], [1220, 190], [1320, 330], [1350, 560], [1340, 766 - half]], u);
+            const [x, y] = amzPath([[G(AMZ_MOUTH)[0] + 10, G(AMZ_MOUTH)[1] + 20], [1220, 190], [1320, 330], [1350, 560], [1340, 766 - half]], u);
             [p.x, p.y] = feetOf(x, y);
             p.r = 420 * u;
             const q = amzLerp(shrink * .8, 1, amzClamp(u * 2.5));
@@ -656,6 +672,7 @@ async function amPlay(a, t, result, kind) {
     const actor = pools.act;
     const draw = time => {
       const i = rowAt(time), [tick, , mage, plant, fx, cut] = rows[i];
+      spanTick = spanRows.has(tick);
       const b = beatAt(time);
       pose = enemyPose(b);
       applyEnemy(pose);
@@ -674,15 +691,15 @@ async function amPlay(a, t, result, kind) {
         // bầu phồng căng trước khi nhả: cả cây phình nhẹ quanh bầu
         const swell = move === 'kl' ? .035 * amzSmooth(amzClamp((b - 84) / 1)) * (b < 86 ? 1 : 0) : 0;
         if (swell) {
-          const d = AMZ_IMG[plant], ox = (AMZ_BULB.x - d.x) * s, oy = (AMZ_BULB.y - d.y) * s;
+          const [bx0, by0] = el._box, [bx, by] = G([AMZ_BULB.x, AMZ_BULB.y]), ox = (bx - bx0) * s, oy = (by - by0) * s;
           el.style.transform += ' translate(' + ox + 'px,' + oy + 'px) scale(' + (1 + swell) + ',' + (1 + swell * 1.4) + ') translate(' + -ox + 'px,' + -oy + 'px)';
         }
         // Lá và cành phía trước địch (địch nằm lọt trong tán)
         if (move === 'lk' && tick >= 9 && b < 69) {
-          const d = AMZ_IMG[plant], band = place(frontBand, plant, b);
+          const band = place(frontBand, plant, b), [bx0, by0, bw] = band._box;
           const feetY = 766 + pose.y, cx = 1080 + pose.x;
-          const top_ = (feetY - .24 * eH - d.y) * s, left = (cx - eW * .62 - d.x) * s, right = (cx + eW * .62 - d.x) * s;
-          const clip = `inset(${Math.max(0, top_).toFixed(0)}px ${Math.max(0, d.w * s - right).toFixed(0)}px 0 ${Math.max(0, left).toFixed(0)}px round ${(14 * s).toFixed(0)}px)`;
+          const top_ = (feetY - .24 * eH - by0) * s, left = (cx - eW * .62 - bx0) * s, right = (cx + eW * .62 - bx0) * s;
+          const clip = `inset(${Math.max(0, top_).toFixed(0)}px ${Math.max(0, bw * s - right).toFixed(0)}px 0 ${Math.max(0, left).toFixed(0)}px round ${(14 * s).toFixed(0)}px)`;
           const t0 = Math.max(0, top_);
           const mask = `linear-gradient(180deg,transparent ${t0.toFixed(0)}px,#000 ${(t0 + 34 * s).toFixed(0)}px,#000 ${(t0 + 190 * s).toFixed(0)}px,transparent ${(t0 + 250 * s).toFixed(0)}px)`;
           if (band._clip !== clip) { band._clip = clip; band.style.clipPath = clip; }
@@ -739,10 +756,10 @@ async function amPlay(a, t, result, kind) {
         // Vết nứt chạy từ gốc lên ngọn (64 -> 66), khựng ở 66, vỡ ở 69
         const crackK = amzClamp((b - 64) / 2), crackOn = b >= 64 && b < 69.3;
         crackPaths.forEach(c => {
-          const pts = c.pts.map(([x, y]) => (X(x) + shiftG).toFixed(1) + ',' + Y(y).toFixed(1)).join(' ');
+          const pts = c.pts.map(pt => { const [x, y] = G(pt); return (X(x) + shiftG).toFixed(1) + ',' + Y(y).toFixed(1); }).join(' ');
           c.el.setAttribute('points', pts);
           c.el.setAttribute('stroke-width', ((c.depth ? 1.5 : 2.6) * Math.max(.6, s * 2)).toFixed(2));
-          const L = c.len * s, shown = amzClamp(crackK * (1 + c.depth * .5) - c.depth * .35) * L;
+          const L = c.len * s * GROW, shown = amzClamp(crackK * (1 + c.depth * .5) - c.depth * .35) * L;
           c.el.style.strokeDasharray = L.toFixed(1);
           c.el.style.strokeDashoffset = (L - shown).toFixed(1);
           c.el.style.opacity = crackOn ? 1 : 0;
@@ -765,9 +782,9 @@ async function amPlay(a, t, result, kind) {
         if (b >= 73.5 && b < 76.6) bp = amzClamp((b - 73.5) / 3);
         if (b >= 85 && b < 86.05) bp = 1 - amzClamp((b - 85) / 1);
         if (bp >= 0) {
-          const [x, y, ang] = amzPath(AMZ_NECK, bp);
+          const [x, y, ang] = amzPath(AMZ_NECK.map(G), bp);
           const gx = X(x) + shiftG, gy = Y(y);
-          const r = 31 * s;                                   // cổ cây rộng ~50 px cảnh, khối phồng nở hơn một chút
+          const r = 31 * s * GROW;                                   // cổ cây rộng ~50 px cảnh, khối phồng nở hơn một chút
           el.setAttribute('transform', `translate(${gx.toFixed(1)} ${gy.toFixed(1)}) rotate(${(ang * 180 / Math.PI).toFixed(1)})`);
           el.setAttribute('rx', (r * 1.3).toFixed(1));
           el.setAttribute('ry', r.toFixed(1));
@@ -779,12 +796,13 @@ async function amPlay(a, t, result, kind) {
         silWrap.style.opacity = silK.toFixed(3);
         if (silK > 0) {
           const squeeze = [77, 79, 81, 83].reduce((m, at) => Math.max(m, amzBump(b, at, 1.2)), 0);
-          const rx = AMZ_BULB.rx * s * (1 - .08 * squeeze), ry = AMZ_BULB.ry * s * (1 - .1 * squeeze);
-          const cx = X(AMZ_BULB.x) + shiftG, cy = Y(AMZ_BULB.y);
+          const [bx, by] = G([AMZ_BULB.x, AMZ_BULB.y]);
+          const rx = AMZ_BULB.rx * GROW * s * (1 - .08 * squeeze), ry = AMZ_BULB.ry * GROW * s * (1 - .1 * squeeze);
+          const cx = X(bx) + shiftG, cy = Y(by);
           silWrap.style.clipPath = `ellipse(${rx.toFixed(1)}px ${ry.toFixed(1)}px at ${cx.toFixed(1)}px ${cy.toFixed(1)}px)`;
           glass.style.left = (cx - rx) + 'px'; glass.style.top = (cy - ry) + 'px';
           glass.style.width = 2 * rx + 'px'; glass.style.height = 2 * ry + 'px';
-          const fit = Math.min(1.5 * AMZ_BULB.rx * s / Math.max(target.w, target.h), .9) * (b > 84 ? 1 + .12 * amzSmooth(amzClamp(b - 84)) : 1);
+          const fit = Math.min(1.5 * AMZ_BULB.rx * GROW * s / Math.max(target.w, target.h), .9) * (b > 84 ? 1 + .12 * amzSmooth(amzClamp(b - 84)) : 1);
           const w = target.w * fit, h = target.h * fit;
           silImg.style.width = w + 'px'; silImg.style.height = h + 'px';
           const bob = Math.sin(time * .006) * 7 * s - squeeze * 10 * s, wig = Math.sin(time * .021) * (6 + squeeze * 14);
