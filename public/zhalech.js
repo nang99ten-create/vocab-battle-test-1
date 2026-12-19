@@ -92,6 +92,7 @@ async function zhRun(C,r,S){
  const {T,d,H,t}=C,key=(p,n)=>p+String(n).padStart(2,'0'),F=S.frames;
  const c0=C.center(),gap=Math.max(0,S.gap?S.gap(C,c0):Math.abs(c0.x-C.x)-H*.62),fxImg={};
  await Promise.all([...F.map(s=>{const i=new Image();i.src=ZHP[key(S.pose,s[0])].src;return i.decode().catch(()=>{})}),
+  ...F.filter(s=>ZHP[key(S.pose,s[0])+'m']).map(s=>{const i=new Image();i.src=ZHP[key(S.pose,s[0])+'m'].src;return i.decode().catch(()=>{})}),
   ...F.filter(s=>s[4]).map(s=>{const n=key(S.fx,s[4]),i=new Image();i.src=ZHF[n].src;i.draggable=false;i.dataset.zhfx=n;
    i.style.cssText='position:absolute;max-width:none;pointer-events:none';fxImg[n]=i;return i.decode().catch(()=>{})})]);
  if(!C.live())return;
@@ -140,7 +141,10 @@ async function zhRun(C,r,S){
    setFx(fx||null,size);
    S.frame?.(n,ctx);
    if(h!==undefined){hit(h);S.hits[h]?.(ctx)}
-   await C.P(ms);
+   // khung giữa RIFE (nếu có): nửa sau thời lượng hiện ảnh nội suy n -> n+1, cùng chỗ đứng
+   const mid=key(S.pose,n)+'m';
+   if(ZHP[mid]&&ms>=40){await C.P(Math.round(ms/2));const at=C.body.style.translate;await C.show(mid);C.body.style.translate=at;await C.P(ms-Math.round(ms/2))}
+   else await C.P(ms);
   }
   setFx(null);C.dim(0,260);await C.P(120);
  }finally{
@@ -237,7 +241,7 @@ function zhTip(C,n){
 // Lướt tới sao cho chóp quạt khung 07 vừa chạm tâm thân đối thủ. Sát thương duy nhất ở 07, giữ 35 ms.
 const ZHDC={title:'ĐIỆP CHÂM!',pose:'dc',fx:'dcx',share:[1],stop:[35],light:true,glide:new Set([2,3,4,5,11,12]),
  gap:(C,c0)=>{const p=ZHP.dc07;return Math.abs(c0.x-C.x)-(p.tip[0]-p.ax)*C.k},
- frames:[[1,70,0,0,1,0],[2,42,.12,0,2,0],[3,42,.4,0,3,0],[4,50,.75,0,4,0],[5,42,1,0,5,0],[6,42,1,0,6,0],
+ frames:[[1,70,0,0,1,0],[2,55,.12,0,2,0],[3,55,.4,0,3,0],[4,60,.75,0,4,0],[5,42,1,0,5,0],[6,42,1,0,6,0],
   [7,60,1,0,7,0,0],[8,50,1,0,8,0],[9,50,1,0,9,0],[10,50,1,0,10,0],[11,110,.55,0,11,0],[12,150,0,0,12,0]],
  place(n,x){
   const k=zhNative(x);

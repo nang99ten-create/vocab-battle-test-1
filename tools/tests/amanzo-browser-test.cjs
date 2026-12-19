@@ -29,7 +29,7 @@ const {chromium}=require('playwright');
      requestAnimationFrame(sample);
    }requestAnimationFrame(sample);
  });
- for(const [kind,count,effects,shot] of [['hit',12,12,'nx08'],['hit',12,12,'nx11'],['combo',48,48,'lx35'],['fin',30,18,'plantOpen']]){
+ for(const [kind,count,effects,shot] of [['hit',19,12,'nx08'],['hit',19,12,'nx11'],['combo',74,48,'lx35'],['fin',30,18,'plantOpen']]){
    await p.evaluate(()=>{window.__sample={poses:[],fx:[],maxVisible:0,blankFrames:0,peakBounds:[],birth:[]}});
    const btn='#train [data-a="'+kind+'"]';
    await p.click(btn);await p.waitForSelector(btn+':disabled',{timeout:15000});
@@ -44,7 +44,7 @@ const {chromium}=require('playwright');
    const s=await p.evaluate(()=>({...__sample,fxRemaining:document.querySelectorAll('#fx [data-am-flow],#fx [data-am-actor]').length,targetOpacity:document.querySelector('#c1 .in').style.opacity}));
    console.log(kind,JSON.stringify(s), 'errors',errors,'failed',failed);
    assert.equal(s.poses.filter(x=>x!=='idle').length,count,'pose count');assert.equal(s.fx.length,effects,'effect count');assert.equal(s.maxVisible,1,'duplicate actor');assert.equal(s.blankFrames,0,'missing actor');assert.equal(s.fxRemaining,0,'effect leaked');assert.equal(s.targetOpacity,'','target still hidden');assert.equal(s.peakBounds.length,0,'plant clips arena');
-   assert.ok(s.poses.length<=50&&s.fx.length<=50);
+   assert.ok(s.poses.length<=80&&s.fx.length<=50);
  }
  assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);
  }finally{await b.close()}

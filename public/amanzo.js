@@ -277,6 +277,7 @@ async function amRun(C,t,r,S){
   const {me,d,T,HT}=C,F=S.frames,fxImg={};
   await Promise.all(F.flatMap(([n])=>{
     const pi=new Image();pi.src=AMP[amKey(S.pose,n)].src;
+    const mm=AMP[amKey(S.pose,n)+'m'];if(mm){const q=new Image();q.src=mm.src;q.decode().catch(()=>{})}
     const fn=amKey(S.fx,n),fi=new Image();fi.src=AMF[fn].src;fi.draggable=false;fi.dataset.amfx=fn;
     fi.style.cssText='position:absolute;max-width:none;pointer-events:none;';fxImg[fn]=fi;
     return [pi.decode().catch(()=>{}),fi.decode().catch(()=>{})]}));
@@ -317,7 +318,10 @@ async function amRun(C,t,r,S){
       const name=amKey(S.fx,n);cur={n:name,at:x.center,k:x.native,...(S.place?.(n,x)||{})};place();host.replaceChildren(fxImg[name]);
       S.frame?.(n,x);
       let hold=0;if(o.hit!==undefined){hold=hit(o.hit)||0;S.hits?.[o.hit]?.(x)}
-      await C.P(ms+hold);
+      // khung giữa RIFE (nếu có): nửa sau thời lượng hiện ảnh nội suy n -> n+1
+      const mid=amKey(S.pose,n)+'m';
+      if(AMP[mid]&&ms>=40){await C.P(Math.round(ms/2)+hold);await me.show(mid);if(!C.live())throw EVAB;await C.P(ms-Math.round(ms/2))}
+      else await C.P(ms+hold);
     }
     const last=host.firstChild;cur=null;
     if(last)await C.an(last,[{opacity:1},{opacity:0}],{duration:120});

@@ -211,3 +211,6 @@ python3 tools/build_amanzo_v4.py         # gemini_raw/amanzo/{normal,combo}-v4 -
 - Engine: Zhalech dùng `zhRun` (thêm `gap`, `stop`, `light`); Amanzo dùng `amRun` mới trong `public/amanzo.js` (giàn `amRig` điều khiển đối thủ).
 - Kết liễu Amanzo vẫn là bộ ảnh cũ (chưa có ảnh theo kiểu mới). Đánh thường thứ hai "Hạt Mầm Mộc Kích" đã bỏ vì vẽ theo kiểu cũ.
 - Kiểm tra: `node tools/tests/amanzo-engine-test.cjs`, `CHROMIUM_PATH=/opt/pw-browsers/chromium node tools/tests/amanzo-browser-test.cjs` (cần `node server.js`).
+- Khung giữa RIFE (nội suy, gấp đôi số khung thân): `python3 tools/build_amzh_mids.py --qa /tmp/qa` sinh mọi cặp + ảnh kiểm,
+  `python3 tools/build_amzh_mids.py` ghi các cặp trong `KEEP` (đã duyệt bằng mắt) thành tư thế `<khung>m`. `amRun`/`zhRun` hiện
+  khung giữa ở nửa sau thời lượng mỗi khung. Cặp vung đũa/quạt nhanh hay mất tay hoặc có vệt đen nên bị loại dù điểm cao.
