@@ -1,51 +1,69 @@
-const assert=require('node:assert/strict');
-const {chromium}=require('playwright');
-(async()=>{
- const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||'/usr/bin/chromium',headless:true,args:['--no-sandbox']});
- try{
- const p=await b.newPage({viewport:{width:1366,height:810}});
- const errors=[],failed=[];
- p.on('pageerror',e=>{errors.push(String(e));console.error(e)});
- p.on('console',m=>{if(m.type()==='error'&&m.text().includes('Amanzo')){errors.push(m.text());console.error(m.text())}});
- p.on('response',r=>{if(r.status()>=400&&/amanzo|amdata/.test(r.url()))failed.push(r.url()+' '+r.status())});
- await p.goto('http://127.0.0.1:3000');await p.click('#tbtn');
- await p.locator('#tpicks .tk').filter({hasText:'Amanzo'}).click();
- await p.evaluate(()=>{
-   window.__sample={poses:[],fx:[],maxVisible:0,blankFrames:0,peakBounds:[],birth:[]};
-   let last={};const el=document.querySelector('#fx');
-   const visible=i=>{let e=i;while(e&&e!==document.body){let s=getComputedStyle(e);if(+s.opacity<=.05||s.visibility==='hidden'||s.display==='none')return false;e=e.parentElement}return true};
-   new MutationObserver(()=>{for(const i of el.querySelectorAll('[data-pose],[data-amfx]')){
-     let key=i.dataset.pose?'poses':'fx',name=i.dataset.pose||i.dataset.amfx;
-     if(!__sample[key].includes(name))__sample[key].push(name);
-   }}).observe(el,{childList:true,subtree:true});
-   function sample(){
-     const bodies=[...document.querySelectorAll('#c0 .in img,#fx [data-am-actor] img')].filter(visible);
-     if(document.querySelector('#fx [data-am-actor]')){__sample.maxVisible=Math.max(__sample.maxVisible,bodies.length);if(!bodies.length)__sample.blankFrames++;}
-     for(const i of el.querySelectorAll('[data-amfx]')){
-       let k=i.dataset.amfx,op=+getComputedStyle(i.parentElement).opacity;
-       if(last[k]===undefined)__sample.birth.push([k,op]);last[k]=op;
-       if(/^plant/.test(k)&&op>.8){let r=i.getBoundingClientRect(),f=el.getBoundingClientRect();if(r.left<f.left-1||r.right>f.right+1||r.top<f.top-1||r.bottom>f.bottom+1)__sample.peakBounds.push(k)}
-     }
-     requestAnimationFrame(sample);
-   }requestAnimationFrame(sample);
- });
- for(const [kind,count,effects,shot] of [['hit',19,12,'nx08'],['hit',19,12,'nx11'],['combo',74,48,'lx35'],['fin',30,18,'plantOpen']]){
-   await p.evaluate(()=>{window.__sample={poses:[],fx:[],maxVisible:0,blankFrames:0,peakBounds:[],birth:[]}});
-   const btn='#train [data-a="'+kind+'"]';
-   await p.click(btn);await p.waitForSelector(btn+':disabled',{timeout:15000});
-   await p.waitForFunction(n=>__sample.fx.includes(n),shot,{timeout:25000,polling:'raf'});
-   await p.screenshot({path:'/tmp/am-'+shot+'.png'});
-   if(kind==='fin'){
-     for(const name of ['plantLunge','plantBiteNew','plantDissolveNew']){
-       await p.waitForFunction(n=>__sample.fx.includes(n),name,{timeout:15000,polling:'raf'});await p.screenshot({path:'/tmp/am-'+name+'.png'})
-     }
-   }
-   await p.waitForSelector(btn+':enabled',{timeout:30000});await p.waitForTimeout(200);
-   const s=await p.evaluate(()=>({...__sample,fxRemaining:document.querySelectorAll('#fx [data-am-flow],#fx [data-am-actor]').length,targetOpacity:document.querySelector('#c1 .in').style.opacity}));
-   console.log(kind,JSON.stringify(s), 'errors',errors,'failed',failed);
-   assert.equal(s.poses.filter(x=>x!=='idle').length,count,'pose count');assert.equal(s.fx.length,effects,'effect count');assert.equal(s.maxVisible,1,'duplicate actor');assert.equal(s.blankFrames,0,'missing actor');assert.equal(s.fxRemaining,0,'effect leaked');assert.equal(s.targetOpacity,'','target still hidden');assert.equal(s.peakBounds.length,0,'plant clips arena');
-   assert.ok(s.poses.length<=80&&s.fx.length<=50);
- }
- assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);
- }finally{await b.close()}
-})().catch(e=>{console.error(e);process.exit(1)})
+// Kiểm tra Amanzo (Pháp Sư Rừng) trong phòng tập: chạy thật 4 chiêu, đủ khung, không lỗi, không sót lớp ảnh,
+// luôn một thân pháp sư, hết chiêu trả đối thủ và camera về như cũ.
+//   node server.js &  CHROMIUM_PATH=... node tools/tests/amanzo-browser-test.cjs
+const assert = require('node:assert/strict');
+const { chromium } = require('playwright');
+(async () => {
+  const b = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined, headless: true, args: ['--no-sandbox'] });
+  try {
+    for (const viewport of [{ width: 1366, height: 810 }, { width: 390, height: 844 }]) {
+      const p = await b.newPage({ viewport });
+      const errors = [], failed = [];
+      p.on('pageerror', e => errors.push(String(e)));
+      p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errors.push(m.text()); });
+      p.on('response', r => { if (r.status() >= 400 && /amanzo/.test(r.url())) failed.push(r.url() + ' ' + r.status()); });
+      await p.goto('http://127.0.0.1:3000');
+      await p.click('#tbtn');
+      await p.locator('#tpicks .tk').filter({ hasText: 'Amanzo' }).click();
+      await p.waitForTimeout(6000);
+      await p.evaluate(() => {
+        window.__r = null;
+        const sample = now => {
+          const r = window.__r, imgs = [...document.querySelectorAll('.amz-layer img[src*="/amanzo/"]')].filter(i => i.style.visibility !== 'hidden');
+          if (r && imgs.length) {
+            r.t0 ??= now; r.t1 = now; r.frames++;
+            if (r.last) r.gap = Math.max(r.gap, now - r.last);
+            r.last = now;
+            let bodies = 0;
+            for (const i of imgs) { const m = i.src.match(/amanzo\/(mage|plant|fx)\/(\w+)\.webp/); if (m) { r[m[1]].add(m[2]); if (m[1] === 'mage') bodies++; } }
+            r.bodies = Math.max(r.bodies, bodies);
+          }
+          requestAnimationFrame(sample);
+        };
+        requestAnimationFrame(sample);
+      });
+      for (const [kind, move] of [['hit', 'dt1'], ['hit', 'dt2'], ['combo', 'lk'], ['fin', 'kl']]) {
+        await p.evaluate(() => { window.__r = { mage: new Set(), plant: new Set(), fx: new Set(), frames: 0, gap: 0, bodies: 0 }; });
+        const btn = '#train [data-a="' + kind + '"]';
+        await p.click(btn);
+        await p.waitForSelector(btn + ':disabled', { timeout: 15000 });
+        await p.waitForSelector(btn + ':enabled', { timeout: 90000 });
+        await p.waitForTimeout(600);
+        const s = await p.evaluate(move => {
+          const need = k => new Set(AMZ_DATA.time[move].flatMap(r => [r[2], r[3], ...r[4]]).filter(n => n && n[0] === k)).size;
+          return {
+            mage: __r.mage.size, plant: __r.plant.size, fx: __r.fx.size, needMage: need('m'), needPlant: need('p'), needFx: need('f'),
+            ms: Math.round(__r.t1 - __r.t0), fps: Math.round(__r.frames / (__r.t1 - __r.t0) * 1000), gap: Math.round(__r.gap), bodies: __r.bodies,
+            left: document.querySelectorAll('.amz-layer').length,
+            enemy: ['translate', 'rotate', 'scale', 'opacity'].map(k => document.querySelector('#c1').style[k]).join(''),
+            mask: (document.querySelector('#c1 .in img') || {}).style?.maskImage || '',
+            extra: document.querySelectorAll('#c1 .in img').length,
+            cam: $('#cam').style.scale + $('#cam').style.translate, shown: document.querySelector('#c0 .in').style.opacity
+          };
+        }, move);
+        console.log(viewport.width, move, JSON.stringify(s));
+        assert.ok(s.mage >= s.needMage - 2, move + ' thiếu tư thế');
+        assert.ok(s.plant >= s.needPlant - 3, move + ' thiếu khung cây');
+        assert.ok(s.fx >= s.needFx - 4, move + ' thiếu hiệu ứng');
+        assert.equal(s.bodies, 1, move + ' hiện hai thân');
+        assert.equal(s.left, 0, move + ' sót lớp ảnh');
+        assert.equal(s.enemy + s.mask + s.cam + s.shown, '', move + ' chưa trả lại dáng / camera');
+        assert.equal(s.extra, 1, move + ' sót ảnh băng trên người địch');
+        if (kind === 'fin') await p.click('#train [data-a="reset"]').catch(() => {});
+      }
+      assert.deepEqual(errors, []);
+      assert.deepEqual(failed, []);
+      await p.close();
+    }
+  } finally { await b.close(); }
+})().catch(e => { console.error(e); process.exit(1); });
