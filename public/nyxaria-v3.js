@@ -219,7 +219,7 @@ async function nx3Run(a,t,r,key){
     at(PT(37),()=>{sway=0;tgTo({y:-U*.52},TK*.8)});
     at(PT(38),()=>{tgTo({y:0,x:0,rot:0},TK*.9,p=>p*p);at(PT(38)+1,()=>{tgTo({sy:.93},60);at(PT(38)+2,()=>tgTo({sy:1},140))})});
     // 39–48: lồng gai mọc từ chân địch theo tay, khép ở 48
-    const cage=new NxtCage(tg,{born:PT(39)*TK/1000,grow:(PT(48)-PT(39))*TK/1000-.3});
+    const cage=new NxtCage(tg,{born:PT(39)*TK/1000,grow:(PT(48)-PT(39))*TK/1000});
     at(PT(39),()=>{sys.cages.push(cage);const f=tg.feet();sys.pool(()=>({x:f.x,y:f.y,r:tg.torsoW*1.5}),et/1000)});
     at(PT(48),()=>{const c=tg.waist();sys.ring(c.x,tg.feet().y,tg.torsoW*1.8);shake();dimPulse();tg.img.style.filter=NX3_CFG.rim;struggle=.6});
     // bóng xuyên qua lồng ở 51 / 54 / 57: song gần đường bóng rung
