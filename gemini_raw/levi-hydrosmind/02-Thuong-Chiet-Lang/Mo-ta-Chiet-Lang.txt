@@ -1,0 +1,30 @@
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — CHIẾT LÃNG
+
+ĐÁNH THƯỜNG 02   •   12 khung   •   Gợi ý 20 khung/giây
+
+Dùng quyển trục như một dải lụa có cạnh sắc. Đầu giấy lướt sát sàn, kéo nước thành một nếp gấp. Khi hai tay giật ngược, nước bật theo nếp ấy, cắt từ dưới lên và lật cổ tay phòng thủ của đối phương.
+
+Chỉ khung 07 gây sát thương. Giữ thêm 40 ms khi trúng. Đặt ô hiệu ứng rộng khoảng 1,45H. Căn điểm (340, 293) tại hông đối thủ trong tầm gần hoặc tại điểm cách người đánh 0,85H về phía trước và cao 0,43H. Dùng cùng mốc suốt 12 khung để thấy lưỡi sóng đi trọn đường cong. Không di chuyển cả vệt theo tay sau khi nước đã tách giấy.
+
+Dựng hai lớp PNG cùng số khung, hướng mặc định sang phải. Đọc từ trái sang phải, hết hàng trên mới xuống hàng dưới. Ảnh động tác gồm 3 × 2 ô, mỗi ô 512 × 384 px, mốc chân (224, 353). Dải hiệu ứng gồm 3 ô ngang 512 × 512 px. Tọa độ trong hướng dẫn tính từ góc trên trái từng ô. Khi quay mặt sang trái, lật cả hai lớp và phản chiếu điểm neo. H là chiều cao nhân vật đứng thẳng trong game. Mỗi lần trúng chỉ tính một lần khi vào khung chỉ định. Khi giữ hình, dừng cả nhân vật và hiệu ứng. Các phản ứng bên dưới áp dụng khi đánh trúng. Khi hụt, tiếp tục phát động tác và để nước tan ở điểm đã nhắm.
+
+Gấp sóng · 01–05
+
+Khung 01 — Giữ trục sát ngực và thả lỏng tay trước. Một nét nước nhỏ hiện thấp bên trái vùng quét.
+Khung 02 — Hạ trục về phía đùi, chân trước mở ra. Hai vạch xanh sát nhau chạy ngang ở tầm mắt cá.
+Khung 03 — Hạ hông, kéo tay cầm trục về sau. Nước dày dần ở mép dưới, một chớp sáng nhỏ dẫn đường.
+Khung 04 — Nghiêng thân về phía trước, để đầu giấy tuột ra sau lưng. Nét nước cong xuống như một nếp võng, chưa chạm đối thủ.
+Khung 05 — Chùng gối sâu, giữ dải giấy thành vòng sau hông. Mặt nước cuộn lên ở đầu xa, chuẩn bị lật ngược.
+
+Bật nếp · 06–09
+
+Khung 06 — Quét trục qua trước gối, tay kia giữ đầu giấy. Làn nước lướt từ trái sang phải sát chân đối thủ rồi đổi hướng lên.
+Khung 07 — Kéo mạnh hai đầu giấy thành đường chéo từ hông đến vai trước. Nếp nước bật ngang hông đối thủ, lóe sáng tại điểm giao. Gây sát thương một lần, hất chân đối thủ khỏi sàn khoảng 0,12H.
+Khung 08 — Duỗi thẳng hai chân, nâng trục qua đầu. Ba mép sóng tách ra và tiếp tục đi lên theo cạnh giấy. Đối thủ ngửa vai ở đỉnh cú hất.
+Khung 09 — Ngả nhẹ người ra sau, để giấy bay cong qua đỉnh đầu. Lưỡi sóng cuộn vào trong, bọt rơi từ dưới mép cắt. Đối thủ bắt đầu đáp chân.
+
+Thu mép giấy · 10–12
+
+Khung 10 — Hạ hai tay, bắt đầu giấy phía trước. Mặt sóng mất phần chân, chỉ còn một móc nước trên cao. Đối thủ tiếp đất.
+Khung 11 — Dựng thân và thu giấy về lõi trục. Móc nước vỡ thành hai vệt ngắn, đối thủ hết chao đảo.
+Khung 12 — Đưa trục về ngực, tay trống buông tự nhiên. Xóa giọt nước cuối và cho phép vào đòn tiếp theo.

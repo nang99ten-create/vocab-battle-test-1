@@ -1,0 +1,77 @@
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — THIÊN KÍNH HỒI LƯU
+
+LIÊN KÍCH   •   48 khung   •   Gợi ý 22 khung/giây
+
+Mỗi đầu trục điều khiển một mặt gương nước. Dòng nước bắn từ gương thứ nhất, xuyên qua đối thủ và được gương thứ hai hứng lại. Pháp sư xoay cả cặp gương để trả chính dòng nước ấy từ một góc mới. Sáu lần xuyên lưu để lại sáu dấu gương. Pháp sư kéo căng trang giấy rồi đóng sập trục, ép cả sáu dấu cùng vỡ vào giữa.
+
+Gây sát thương ở 10, 16, 23, 28, 32, 36 và 44. Giữ thêm 25 ms khi hất ở 23, 35 ms khi ép xuống ở 36 và 55 ms ở 44. Từ 01–06, đưa tâm ô (256, 256) từ mặt giấy tới vị trí nhắm. Từ 07 trở đi, hiển thị ô rộng 1,6H. Giữ hai gương đối xứng qua tâm. Trước lần trúng đầu tiên, cố định điểm ngắm ngang eo trong tầm đánh. Nếu trúng, cho tâm bám giữa thân đối thủ tới 43. Từ 44 giữ tâm vụ vỡ tại chỗ.
+
+Nâng mốc chân pháp sư từ 25 đến 29 theo một cung nhảy, đạt 0,48H rồi hạ xuống trong 30–34. Lúc đánh hụt, không di chuyển hay khóa đối thủ. Chỉ xét va chạm tại luồng nước xuyên qua khoảng trống giữa các gương.
+
+Dựng hai lớp PNG cùng số khung, hướng mặc định sang phải. Đọc từ trái sang phải, hết hàng trên mới xuống hàng dưới. Ảnh động tác gồm 3 × 2 ô, mỗi ô 512 × 384 px, mốc chân (224, 353). Dải hiệu ứng gồm 3 ô ngang 512 × 512 px. Tọa độ trong hướng dẫn tính từ góc trên trái từng ô. Khi quay mặt sang trái, lật cả hai lớp và phản chiếu điểm neo. H là chiều cao nhân vật đứng thẳng trong game. Mỗi lần trúng chỉ tính một lần khi vào khung chỉ định. Khi giữ hình, dừng cả nhân vật và hiệu ứng. Các phản ứng bên dưới áp dụng khi đánh trúng. Khi hụt, tiếp tục phát động tác và để nước tan ở điểm đã nhắm.
+
+Tách đôi mặt nước · 01–06
+
+Khung 01 — Pháp sư giữ trục đứng trước ngực. Hai giọt nhỏ kéo theo hai nét cong ngược chiều trên bề mặt trục.
+Khung 02 — Ngửa bàn tay trống và xoay nhẹ lõi trục. Hai giọt rời nhau, mỗi giọt nằm ở một đầu nét uốn.
+Khung 03 — Nắm đầu giấy, mở một đoạn ngắn. Dòng nước nối hai giọt thành nét chữ S, ở giữa xuất hiện một vòng mảnh.
+Khung 04 — Kéo trục ngang ngực. Hai giọt chạy quanh nhau, mỗi đầu giấy nâng một giọt lên khỏi mặt trang.
+Khung 05 — Bước chân trước, giữ độ căng của trang. Nét chữ S mở rộng và trôi về phía điểm ngắm ngang eo.
+Khung 06 — Xoay trang sang đường chéo. Hai giọt dừng ở hai phía tâm, lớp nước giữa chúng dẹt lại như tấm kính nhìn nghiêng.
+
+Xuyên ngang, trả chéo · 07–18
+
+Khung 07 — Xoay hông, để lưng nghiêng về phía người xem. Hai giọt mở thành hai mặt gương nhỏ, gương bên trái thấp hơn.
+Khung 08 — Đưa một đầu trục lên trên vai, ghì đầu kia trước bụng. Hai gương xoay về phương ngang, miệng gương phía trái tích nước.
+Khung 09 — Đẩy trang ra trước, chân sau duỗi. Vòi nước từ gương trái vọt tới sát thân mục tiêu. Gương phải mở rộng đón dòng.
+Khung 10 — Dựng trang thẳng đứng bằng hai tay. Dòng nước xuyên ngang eo từ trái sang phải. Gây sát thương lần 1, làm phần thân trên đối thủ giật sang phải.
+Khung 11 — Hạ dần tay trước và gập gối. Tia nước đi hết bề ngang, gương phải hứng đầu tia. Đối thủ chùng chân giữ thăng bằng.
+Khung 12 — Hạ trọng tâm sát đầu gối. Đuôi tia bị hút khỏi tâm về gương nhận, để lại một gợn tròn ở chỗ trúng.
+Khung 13 — Mở hai cánh tay thành thế thấp, kéo mép giấy sang bên. Cặp gương quay nghiêng, phần nước còn lại tách thành giọt li ti.
+Khung 14 — Dùng chân sau đẩy người đứng lên, kéo trang qua eo. Một gương trượt xuống trái, gương kia nhấc lên phải, lấy hông làm tâm quay.
+Khung 15 — Xoay vai qua lưng, căng trang theo vòng xoay. Luồng nước mới tích ở gương dưới trái rồi vọt chéo lên.
+Khung 16 — Quay lưng trọn một nhịp, hai tay dang ngang. Dòng nước cắt từ hông lên vai phải. Gây sát thương lần 2, nhấc vai và làm đối thủ bật gót.
+Khung 17 — Xoay tiếp trên chân trụ, tay áo bung rộng. Gương trên hứng dòng, lõi trắng tan khỏi hông. Đối thủ hơi ngửa ra sau.
+Khung 18 — Kéo đầu trục lên sát vai, dừng đà xoay. Đuôi nước rút vào gương trên, đối thủ vừa đặt gót lại.
+
+Đổi trục, hất tung · 19–24
+
+Khung 19 — Mở ngang trang trước ngực. Hai mặt gương rời đường chéo, quay về phía trên đầu và dưới chân.
+Khung 20 — Đưa trục dứt khoát ra trước. Hai mặt gương gần song song mặt sàn, giọt sáng xuất hiện ở tâm gương dưới.
+Khung 21 — Thu giấy quanh lõi, bàn tay còn lại hướng về đối thủ. Dòng nước cuộn từ dưới lên quanh cổ chân.
+Khung 22 — Hạ gối, ngửa bàn tay như nâng vật nặng. Vòi nước dày lên và chạm sát đáy vùng va chạm, chân trụ mục tiêu chưa rời sàn.
+Khung 23 — Hất bàn tay lên cao, mắt dõi theo. Dòng nước bắn thẳng đứng xuyên giữa hai gương. Gây sát thương lần 3, hất đối thủ lên.
+Khung 24 — Giật mép giấy chéo lên cao. Hai gương cùng lên theo đối thủ, đầu cột nước nhập vào gương trên. Đưa chân đối thủ tới khoảng 0,35H.
+
+Hai đường chéo và cú dìm · 25–36
+
+Khung 25 — Thu trục sát vai và rời mặt sàn. Gương dưới xoay ngang, gương trên lùi về phía đối diện. Đối thủ tiếp tục đi lên theo quán tính.
+Khung 26 — Nâng trục phía trên trán, tay trống chỉ về trước. Hai gương nghiêng thành đường từ trên trái xuống dưới phải. Chân đối thủ đạt khoảng 0,6H.
+Khung 27 — Co gối trên không, quét dải giấy ngang mặt. Nước rời gương trên trái, chĩa vào vai đang nâng của đối thủ.
+Khung 28 — Nghiêng thân và vươn tay xuống phải. Tia xiên xuyên qua ngực. Gây sát thương lần 4, đẩy đối thủ chếch xuống khoảng 0,12H.
+Khung 29 — Kéo trục lùi sau vai, thu bớt cánh tay trước. Gương dưới phải hút lấy nước rồi bắt đầu vượt qua phía dưới mục tiêu.
+Khung 30 — Vặn eo và vươn tay trống, trang giấy uốn trên đầu. Hai gương đổi chỗ trái phải qua phương thẳng đứng, giữ tâm ở thân đối thủ.
+Khung 31 — Dang rộng hai tay, để dải giấy cong như cánh cung. Dòng nước hướng từ trên phải về dưới trái, sắp giao với vết cắt trước.
+Khung 32 — Chém tay xuống, thân bắt đầu lao theo. Dòng nước xuyên ngược đường chéo cũ. Gây sát thương lần 5, bẻ vai đối thủ về trái và hạ chân còn khoảng 0,3H.
+Khung 33 — Cuộn giấy, đầu ngón tay trước hướng xuống chân đối thủ. Hai gương quay đứng, đuôi tia cũ rời tâm.
+Khung 34 — Đặt mũi giày xuống trước, hạ vai. Gương trên tụ nước, gương dưới tiến sát sàn để chặn cú rơi.
+Khung 35 — Hạ một gối, đưa lòng bàn tay xuống thấp. Dòng nước từ gương trên nhắm thẳng đỉnh đầu đối thủ.
+Khung 36 — Ấn lòng bàn tay xuống sàn. Tia nước giáng dọc qua tâm hai gương. Gây sát thương lần 6, dìm đối thủ xuống tư thế khuỵu gối.
+
+Khép sáu mặt gương · 37–44
+
+Khung 37 — Giữ một gối dưới đất, tay cầm trục thu ra sau. Hai gương co vào tâm rồi phân thành sáu vành nhỏ quanh điểm vừa dìm.
+Khung 38 — Ngẩng đầu và nhấc nhẹ vai. Sáu vành tách nhau thành vòng tròn, khoảng trống giữa chúng bắt đầu hiện rõ.
+Khung 39 — Rút tay khỏi sàn, đẩy hông đứng dậy. Sáu mặt gương quay cùng chiều, mỗi mặt giữ lại một nhánh nước.
+Khung 40 — Mở trang phía trước, chân trụ còn thấp. Vòng gương nới từ ngang bụng tới hai bên vai và gối, đối thủ vẫn ở giữa.
+Khung 41 — Kéo hai đầu trang ra xa. Sáu nhánh nước cong về tâm, một giọt đặc hiện ở chỗ giao.
+Khung 42 — Kéo căng hết chiều dài trang ngang ngực. Vành gương đạt bán kính lớn nhất, sáu đầu tia cùng hướng vào giọt giữa.
+Khung 43 — Hai tay giật vào nhau, phần giấy giữa hai đầu trục chùng xuống. Sáu gương lập tức co còn hơn nửa bán kính, ép giọt nước trắng lên.
+Khung 44 — Đẩy trục đã khép thẳng về trước bằng cả hai tay. Sáu gương vỡ cùng lúc thành sáu cánh nước xoắn. Gây sát thương lần 7 duy nhất, đánh bật đối thủ sang phải.
+
+Nước trở về trục · 45–48
+
+Khung 45 — Dồn hết lực vào chân trước, giữ trục thẳng đứng ở cuối tầm. Sáu dòng nước mở ra quanh điểm va chạm cũ. Đối thủ trượt khỏi tâm.
+Khung 46 — Rút hai khuỷu tay, kéo trục về gần người. Những dải nước đứt khỏi lõi, đối thủ chạm đất.
+Khung 47 — Đứng thẳng và đưa trục về trước ngực. Các mảnh gương mờ đi, đối thủ dừng trượt theo luật va chạm của game.
+Khung 48 — Trở về thế thủ. Vành cuối tan thành bụi nước, xóa lớp hiệu ứng và trả quyền điều khiển.

@@ -1,0 +1,30 @@
+III. MÔ TẢ CHI TIẾT CHIÊU THỨC — NHẤT ĐIỂM XUYÊN TÂM
+
+ĐÁNH THƯỜNG 01   •   12 khung   •   Gợi ý 24 khung/giây
+
+Cho pháp sư rút một giọt nước khỏi họa tiết sóng, đặt nó lên hai đầu ngón tay rồi búng thẳng tới. Giọt nước xuyên qua một vòng ấn mảnh, kéo dài thành mũi kim. Khi kim xuyên qua ngực đối thủ, vòng ấn in lên không trung rồi nhạt dần như mực loang.
+
+Chỉ khung 08 gây sát thương. Giữ thêm 30 ms khi trúng. Trước khi bắn, đặt tâm ô hiệu ứng (256, 256) trên giọt nước, hiển thị cả ô rộng 0,75H. Từ 06 mở dần chiều rộng lên 1,4H. Canh theo đầu tia ở hai khung bay để tia đi từ ngón tay đến ngực, rồi neo tâm ô tại điểm chạm từ 08 đến hết. Giữ điểm chạm cố định khi đối thủ bị đẩy lùi.
+
+Dựng hai lớp PNG cùng số khung, hướng mặc định sang phải. Đọc từ trái sang phải, hết hàng trên mới xuống hàng dưới. Ảnh động tác gồm 3 × 2 ô, mỗi ô 512 × 384 px, mốc chân (224, 353). Dải hiệu ứng gồm 3 ô ngang 512 × 512 px. Tọa độ trong hướng dẫn tính từ góc trên trái từng ô. Khi quay mặt sang trái, lật cả hai lớp và phản chiếu điểm neo. H là chiều cao nhân vật đứng thẳng trong game. Mỗi lần trúng chỉ tính một lần khi vào khung chỉ định. Khi giữ hình, dừng cả nhân vật và hiệu ứng. Các phản ứng bên dưới áp dụng khi đánh trúng. Khi hụt, tiếp tục phát động tác và để nước tan ở điểm đã nhắm.
+
+Trích thủy · 01–05
+
+Khung 01 — Pháp sư đứng nghiêng, trục dựng sát ngực. Một chấm xanh nổi lên ở đầu trục, vài hạt nước bắt sáng quanh viền đồng.
+Khung 02 — Nhấc trục lên ngang tai, mở tay trống về phía trước. Giọt nước tròn dần và xuất hiện một quầng mỏng bao quanh.
+Khung 03 — Kéo dải giấy cong trước bụng. Đưa giọt nước dọc hoa văn tới mép giấy trong tay trước, vòng sáng nghiêng theo chiều kéo.
+Khung 04 — Hạ thấp người, đưa hai ngón lên cạnh má. Giọt nước rời giấy và treo trên đầu ngón tay, vệt vàng quay dựng đứng.
+Khung 05 — Bước chân trước, vai hơi chúi. Ép hai ngón sát nhau, giữ giọt nước lớn nhất trên đầu ngón. Đối thủ còn có thể né khỏi trục bắn.
+
+Xuất chỉ · 06–08
+
+Khung 06 — Dồn lực lên chân trước, đưa khuỷu tay ra. Viên nước biến thành tia nhọn có hai sợi nước quấn ngoài. Đặt đầu tia gần (160, 256) ở một phần ba quãng bắn.
+Khung 07 — Duỗi thẳng cánh tay và chỉ ngang ngực. Dải giấy căng theo lực lao. Đặt đầu tia gần (310, 256) ở ba phần tư quãng bắn.
+Khung 08 — Hạ người hết tầm, hai ngón giữ thẳng. Lõi sáng xuyên qua vòng ấn ở ngực, nước bắn thành tia nhỏ. Gây sát thương một lần, vai đối thủ giật ra sau và chân trượt nhẹ.
+
+Vết ấn trên không · 09–12
+
+Khung 09 — Gập khuỷu tay, kéo tay về đón đầu giấy. Mũi kim thoát sang phải, vòng ấn rộng thêm. Đối thủ dừng trượt.
+Khung 10 — Nâng thân, giữ hai mép giấy gần nhau. Đuôi tia mỏng đi và tan ở bên kia vòng. Đối thủ lấy lại thăng bằng.
+Khung 11 — Cuộn phần giấy còn lại trước ngực. Vòng ấn mất lõi trắng, chỉ còn đường viền và vài giọt nước. Kết thúc phản ứng trúng.
+Khung 12 — Trở về thế trụ ban đầu, trục dựng thẳng. Xóa vòng ấn mờ khi chuyển về tư thế chờ.
