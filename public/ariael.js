@@ -29,8 +29,8 @@ const AR_LINGER = { dt1: 3, dt2: 3, lk: 7, kl: 7 };      // vật thể vừa h�
 // chú thích từng bước để người chơi hiểu ý tưởng: dấu câu nào viết ra thì thành sự thật
 const AR_NOTE = {
   kl: { 1: ['I', 'Ariael mở sách: “Ngày xửa ngày xưa…”'], 13: ['II', 'Chiến trường hóa trang sách, kẻ địch thành nhân vật giấy'],
-    26: ['III', 'Tòa tháp hất nhân vật vào trong trang sách'], 33: ['IV', 'Nghiêng trang, nhân vật bị nhốt giữa các dòng chữ'],
-    43: ['V', 'Lật sang trang mới'], 51: ['VI', 'Gom các từ đã học, viết dấu chấm hết'], 58: ['VII', 'Ấn mực đóng lại trang, khép sách'] }
+    26: ['III', 'Tòa tháp hất nhân vật vào trong trang sách'], 31: ['IV', 'Nhân vật bị in hằn lên trang giấy'],
+    43: ['V', 'Lật trang: nhân vật bị cuốn theo trang sách rồi biến mất'], 51: ['VI', 'Gom các từ đã học, viết dấu chấm hết'], 58: ['VII', 'Ấn mực vào giữa hai trang, giam nhân vật vĩnh viễn'] }
 };
 // khựng ở khung trúng (ms thật); quiet = im lặng, đứng yên tuyệt đối (dấu phẩy, giọt mực treo)
 const AR_STOP = {
@@ -42,6 +42,9 @@ const AR_STOP = {
 const AR_FALLBACK = ['light', 'truth', 'hope', 'word', 'dawn'];
 
 const arSrc = (dir, name, v) => AR_ROOT + dir + '/' + name + '.webp?v=' + v;
+// vụ nổ vẽ thêm (ảnh người chơi gửi, cắt thành khung 576 px): xoáy vàng (dấu hỏi hút địch), cầu vàng (dấu phẩy nổ tung), hồng (tia sao kết liễu)
+const AR_BURST = { no_hong: { n: 9, w: 576, h: 576, v: 'c0dff6bf' }, no_xoay: { n: 9, w: 576, h: 576, v: 'a4d0014d' }, no_cau: { n: 9, w: 576, h: 576, v: 'c4dca928' } };
+const arBurstSrc = (k, i) => AR_ROOT + 'no/' + k + '_' + String(i).padStart(2, '0') + '.webp?v=' + AR_BURST[k].v;
 const AR_IDLE = { ...ARD.idle, src: arSrc('loop', 'idle', ARD.idle.v) };
 const AR_NHO = arSrc('loop', 'nho', ARD.nho.v);
 const AR_PART = Object.fromEntries(Object.entries(ARD.parts).map(([n, p]) => {
@@ -190,6 +193,7 @@ function arSay(text) {
 
 /* Tải ngầm ảnh của Ariael khi cô có mặt trong phòng. */
 const arMoveImages = m => [...AR_MV[m].poses.map(p => p.src), ...AR_MV[m].fx.map(e => e.im.src),
+  ...(m === 'lk' ? ['no_xoay', 'no_cau'].flatMap(k => Array.from({ length: AR_BURST[k].n }, (_, i) => arBurstSrc(k, i + 1))) : []),
   ...(m === 'kl' || m === 'lk' ? Object.values(AR_PART).map(p => p.src) : [])];
 const arWarm = (() => {
   let done = false;
@@ -241,7 +245,7 @@ async function arPlay(a, t, result, kind) {
     translate: enemy.style.translate, rotate: enemy.style.rotate, scale: enemy.style.scale, origin: enemy.style.transformOrigin,
     opacity: enemy.style.opacity, clip: enemy.style.clipPath, camF: cam.style.filter
   };
-  const nodes = [], paused = [], wordEls = [];
+  const nodes = [], paused = [], wordEls = [], bursts = [];
   let hidden = false, moved = false, damaged = false, kneel = false, lost = 0;
   const max = room.cfg.hp, pre = Math.min(max, parseInt(($('#t' + t) || {}).textContent || '', 10) || result.hp[t] + result.dmg);
   const hitsN = D.hits.length;
@@ -287,6 +291,7 @@ async function arPlay(a, t, result, kind) {
     const worldPt = p => ({ x: mid + dir * (p[0] - 960) * wS, y: home.y + (p[1] - 930) * wS * .62 });
     // giữa trang phải của quyển sách mở (ảnh lật trang: điểm neo ở giữa đáy gáy sách)
     const pagePt = () => { const f0 = worldPt(ARD.anchors.floor), k = 2.35 * wS * AR_GROW.kl; return { x: f0.x + dir * 118 * k, y: f0.y - 112 * k }; };
+    const spinePt = () => { const f0 = worldPt(ARD.anchors.floor), k = 2.35 * wS * AR_GROW.kl; return { x: f0.x, y: f0.y - 100 * k }; };   // giữa hai trang sách
 
     /* ===== Lớp vẽ ===== */
     const backE = arLayer(cam, null, cam.firstChild);    // sau lưng địch (nửa sau của dấu hỏi, gạch ngang)
@@ -301,7 +306,7 @@ async function arPlay(a, t, result, kind) {
       return { begin() { used = 0; }, take() { let el = list[used]; if (!el) el = list[used] = arImg(host); used++; el.style.visibility = ''; return el; },
         end() { for (let i = used; i < list.length; i++) list[i].style.visibility = 'hidden'; } };
     };
-    pools.back = pool(L.back); pools.front = pool(L.front); pools.backE = pool(backE); pools.frontClip = pool(L.front);
+    pools.back = pool(L.back); pools.front = pool(L.front); pools.backE = pool(backE); pools.frontClip = pool(L.front); pools.top = pool(L.top);
 
     /* ----- đặt ảnh: điểm neo (X, Y) sân, pv = điểm trên ảnh GỐC, S = px sân / px ảnh gốc ----- */
     const place = (el, im, X, Y, pv, S, mirror, rot = 0) => {
@@ -328,6 +333,7 @@ async function arPlay(a, t, result, kind) {
       enemy.style.translate = (dir * x + jitter).toFixed(1) + 'px ' + y.toFixed(1) + 'px';
       enemy.style.rotate = (dir * r).toFixed(2) + 'deg';
       enemy.style.scale = sx.toFixed(3) + ' ' + sy.toFixed(3);
+      if (eo.o !== 1 || enemy.style.opacity) enemy.style.opacity = eo.o >= 1 ? before.opacity : eo.o.toFixed(3);
       moved = true;
     };
 
@@ -368,7 +374,7 @@ async function arPlay(a, t, result, kind) {
       if (Array.isArray(p[0])) p = p[Math.min(e.gi, p.length - 1)];
       return fin ? worldPt(p) : enemyPt(p);
     };
-    const skipFx = new Set(fin ? ['sach_trai', 'dung_thap', 'sap_thap', 'khe_sang'] : []);   // các phần này dựng bằng code
+    const skipFx = new Set(fin ? ['sach_trai', 'dung_thap', 'sap_thap', 'khe_sang', 'sa_nga'] : []);   // sách mở giữ nguyên lúc địch in trên trang   // các phần này dựng bằng code
     const optionalOff = e => e.optional;
     const drawFx = (fi, now, frameNo) => {
       Object.values(pools).forEach(p => p.begin());
@@ -376,12 +382,14 @@ async function arPlay(a, t, result, kind) {
         const g = e.n.replace(/_\d+$/, '');
         if (skipFx.has(g) || optionalOff(e)) continue;
         // sách mở (ảnh cuối của lật trang) giữ tới lúc khép sách để vòng mực ấn được vào trang
-        const until = fin && e.n === 'lat_trang_008' ? 64 : (e.hold_until || e.at);
+        const until = fin && e.n === 'lat_trang_008' ? 64 : fin && e.n === 'the_gioi_giay_008' ? 42 : (e.hold_until || e.at);
         e.lingerOp = null;
         if (frameNo < e.at) continue;
         if (frameNo > until) {
-          if (gLast[g] !== e || frameNo > until + AR_LINGER[move] || fin && /^(the_gioi_giay|sa_nga|lat_trang)/.test(g)) continue;
-          e.lingerOp = 1 - (frameNo - until - (tt % FD) / FD) / (AR_LINGER[move] + 1);
+          // hai tấm ngoặc đứng lâu hơn rồi mới mờ; dấu phẩy, dấu hỏi biến mất bằng vụ nổ (không mờ dần)
+          const keep = g === 'ngoac_don' ? 6 : 0, lg = g === 'dau_phay' || g === 'dau_hoi' ? 0 : AR_LINGER[move] + keep;
+          if (gLast[g] !== e || frameNo > until + lg || fin && /^(the_gioi_giay|sa_nga|lat_trang)/.test(g)) continue;
+          e.lingerOp = Math.min(1, 1 - (frameNo - until - keep - (tt % FD) / FD) / (AR_LINGER[move] + 1));
         }
         const p = anchorPt(e, fi);
         if (!p) continue;
@@ -402,11 +410,17 @@ async function arPlay(a, t, result, kind) {
         if (g === 'dau_phay') S *= 1.9;
         if (g === 'ngoac_don' && e.target_gap) { const gap = e.target_gap[2] * e.size[0] * S; if (gap < E.w * 1.05) S *= Math.min(1.7, E.w * 1.05 / gap); }
         if (!fin) S = Math.min(S, FH * .78 / (e.im.h / e.im.k));      // không cao quá khung cảnh
-        if (g === 'gach_chan') p.y -= E.h * .12;                     // vệt quét chân nằm trên mặt sàn, không tụt xuống dưới
         const mirror = dir < 0 && !noMirror.test(g);
         let X = p.x, Y = p.y;
         const pvM = e.pivot;
-        if (fin && (g === 'cham_het' || g === 'muc_mat_troi')) { const pg = pagePt(), ip = worldPt(ARD.anchors.ink); X += pg.x - ip.x; Y += pg.y - ip.y; }
+        if (g === 'gach_chan') Y = E.ground - E.h * .04 + (pvM[1] - e.size[1] / 2) * S;   // vệt quét: tâm ngang chân địch
+        if (fin && (g === 'cham_het' || g === 'muc_mat_troi')) { const pg = spinePt(), ip = worldPt(ARD.anchors.ink); X += pg.x - ip.x; Y += pg.y - ip.y; }
+        if (g === 'gach_ngang') {
+          // thanh kiếm: lùi ra xa (38-41) trong tay Ariael, rồi đâm thẳng vào địch (41-42.5)
+          const f = tt / FD + 1, len = e.size[0] * S;
+          const back = f < 41 ? 1 : 1 - arSmooth(arClamp((f - 41) / 1.5));
+          X -= dir * len * (.5 * back - .06 * (1 - back) * Math.sin(Math.PI * arClamp((f - 41) / 2)));
+        }
         if (g === 'dau_hoi' || g === 'gach_ngang') {
           // nửa sau nằm sau lưng địch, nửa trước đè lên địch: địch thật sự nằm trong nét
           const eb2 = pools.backE.take();
@@ -432,6 +446,35 @@ async function arPlay(a, t, result, kind) {
         }
       }
       if (stampWord && stampWord.shown !== frameNo) stampWord.el.style.visibility = 'hidden';
+      // liên kích: dấu hỏi xoáy hút địch vào (22.5-25), giữ trong xoáy, hai tấm ngoặc kẹp làm xoáy bùng to gấp 3 (30.5-33),
+      // dịu lại lúc dấu phẩy đứng yên, rồi dấu phẩy nổ tung (36) và địch văng ra
+      if (move === 'lk') {
+        const f = tt / FD + 1;
+        if (f >= 22.5 && f < 36.4) {
+          let k = 1, size = E.h * 1.2, op = 1;
+          if (f < 25) { k = 1 + Math.floor((f - 22.5) / 2.5 * 4); size *= .55 + .45 * arSmooth((f - 22.5) / 2.5); }
+          else if (f < 30.5) k = 3 + Math.floor((f - 25) / .7) % 4;
+          else if (f < 33) k = 5 + Math.min(2, Math.floor((f - 30.5) / .8));
+          else { k = 3 + Math.floor((f - 33) / .9) % 3; op = 1 - arClamp((f - 35.8) / .6); }
+          const c = vortexAt(), el = pools.top.take(), src = arBurstSrc('no_xoay', k);
+          if (el.getAttribute('src') !== src) el.src = src;
+          el.style.width = size.toFixed(1) + 'px'; el.style.height = size.toFixed(1) + 'px';
+          el.style.transform = `translate(${(c.x - size / 2).toFixed(1)}px,${(c.y - size / 2).toFixed(1)}px) rotate(${(-dir * f * 24).toFixed(1)}deg)`;
+          el.style.opacity = op < 1 ? op.toFixed(3) : '';
+          el.style.clipPath = '';
+          el.style.transformOrigin = '50% 50%';
+        }
+      }
+      // vụ nổ vẽ thêm: mỗi khung ảnh giữ ~0,7 khung chiêu; đặt theo tâm
+      for (let i = bursts.length - 1; i >= 0; i--) {
+        const b = bursts[i], meta = AR_BURST[b.k], idx = Math.floor((performance.now() - b.t0) / 45) + 1;   // nổ nhanh: ~0,4 giây
+        if (idx > meta.n) { bursts.splice(i, 1); continue; }
+        if (idx < 1) continue;
+        const el = pools.top.take(), src = arBurstSrc(b.k, idx), h = b.size * meta.h / meta.w;
+        if (el.getAttribute('src') !== src) { el.src = src; el.style.width = b.size + 'px'; el.style.height = h + 'px'; }
+        el.style.transform = `translate(${(b.x - b.size / 2).toFixed(1)}px,${(b.y - h / 2).toFixed(1)}px)`;
+        el.style.clipPath = '';
+      }
       Object.values(pools).forEach(p => p.end());
     };
 
@@ -583,7 +626,15 @@ async function arPlay(a, t, result, kind) {
       }
     }[move];
     let hitNo = 0, foldAt = null, towerAt = null, collapseAt = null, closeAt = null, endAt = null, wordsAt = null, comma = false;
+    // vụ nổ: cỡ không vượt 1,6 lần ảnh gốc để ảnh không bị mờ
+    const burst = (k, x, y, size) => bursts.push({ k, x, y, size: Math.min(size, AR_BURST[k].w * 1.3), t0: performance.now() });
+    // liên kích: tâm xoáy = giữa thân địch (đang bị móc kéo lên)
+    const vortexAt = () => ({ x: E.x, y: E.ground - E.h * .5 + eo.y });
+    const enemyMid = () => { const b = arBox(enemyImg || enemy); return { x: b.x + b.w / 2, y: b.y + b.h * .45 }; };
     const handle = (n, now, K) => {
+      if (move === 'lk' && n === 23) AR_SOUND('drag');                                                                        // dấu hỏi xoáy hút địch
+      if (move === 'lk' && n === 31) { const c = vortexAt(); burst('no_cau', c.x, c.y, E.h * 1.7); }                       // hai tấm ngoặc kẹp: nổ giữa hai tấm (to gấp đôi)
+      if (move === 'lk' && n === 36) { const c = vortexAt(); burst('no_cau', c.x, c.y, E.h * 1.5); AR_SOUND('slam', 1.2); hkShakeV(1.2); kicks.push([now, 'push', 1.2]); }   // dấu phẩy: nổ tròn, địch văng ra
       for (const c of CUE[n] || []) {
         if (c === '__hit') { damage(hitNo); hitNo++; }
         else if (c === '__word') { bodyWord = wordEl(L.top, word); bodyWordAt = now; }
@@ -633,7 +684,20 @@ async function arPlay(a, t, result, kind) {
       if (move === 'dt1' && stops.length && stops[0].f === 10 && tt >= stops[0].at) jx = Math.sin(now * .09) * 3;    // xích rung một nhịp khi sách trúng
       actor.style.transform = `translate(${(root.x + jx).toFixed(1)}px,${root.y.toFixed(1)}px) scale(${(dir * k).toFixed(4)},${k.toFixed(4)}) translate(${(-(fr.root[0] - pose.ox)).toFixed(1)}px,${(-(fr.root[1] - pose.oy)).toFixed(1)}px)`;
       drawFx(fi, now, frameNo);
-      if (move === 'lk') eo.y = hookY(frameNo + (tt % FD) / FD);
+      if (move === 'lk') {
+        const f = frameNo + (tt % FD) / FD;
+        eo.y = hookY(f);
+        // dấu hỏi xoáy hút địch vào (22.5-25), địch nằm trong xoáy, dấu phẩy nổ tròn (36) thì văng ra
+        eo.sx = eo.sy = 1; eo.r = 0; eo.o = 1;
+        if (f >= 22.5 && f < 25) {
+          const q = arSmooth((f - 22.5) / 2.5);
+          eo.sx = eo.sy = 1 - .85 * q; eo.r = 360 * q; eo.o = 1 - q; eo.y -= E.h * .5 * .85 * q;   // thu nhỏ về tâm xoáy
+        } else if (f >= 25 && f < 36) eo.o = 0;
+        else if (f >= 36 && f < 37.5) {
+          const q = arClamp((f - 36) / 1.5), k = .3 + .7 * (1 + 2.2 * Math.pow(q - 1, 3) + 1.2 * Math.pow(q - 1, 2));
+          eo.sx = eo.sy = k; eo.y -= E.h * .5 * (1 - k);
+        }
+      }
       if (bodyWord) {
         // chữ in lên người địch, bám theo địch rồi phai trong khoảng 1 giây
         const d = now - bodyWordAt, b = arBox(enemyImg || enemy), kw = Math.min(Math.max(b.w * 1.3, E.h * .95) / bodyWord.wc.w, E.h * .2 / bodyWord.wc.h);
@@ -740,23 +804,35 @@ async function arPlay(a, t, result, kind) {
           y = arLerp(T0.y, pg.y + P.h / 2 - P.pad, p * p) - Math.sin(Math.PI * p) * E.h * .55;
           r = dir * 420 * p;
           if (!B.flung) { B.flung = 1; AR_SOUND('whoosh'); hkShakeV(.8); }
-        } else if (f >= 30.5 && f < 34) {
-          // trang sách hút vào: xoáy tròn, nhỏ dần tại đúng chỗ đó rồi biến mất
-          const p = arClamp((f - 30.5) / 3.5), q = p * p, sw = (1 - p) * .18 * E.h;
-          if (!B.sucked) { B.sucked = 1; AR_SOUND('drag'); kicks.push([now, 'press', .6]); }
-          // tâm thân người nằm đúng điểm hút (chân thấp hơn nửa chiều cao đang co lại)
-          x = pg.x + Math.cos(p * 10) * sw;
-          y = pg.y + Math.sin(p * 10) * sw * .35 + P.h / 2 - P.pad;     // tâm ảnh nằm đúng điểm hút
-          r = dir * (420 + 540 * q);
-          B.suck = 1 - q * .97;
-          op = p < .85 ? 1 : (1 - p) / .15;
-        } else if (f >= 34) op = 0;                               // nhân vật đã nằm trong trang sách
+        } else if (f >= 30.5 && f < 49) {
+          // rơi vào trang: in hằn lên giấy (dẹt xuống, tông mực) — lật trang thì hình in đi theo trang rồi mất hẳn
+          const p = arClamp((f - 30.5) / 2.5), q = arSmooth(p);
+          if (!B.sucked) { B.sucked = 1; AR_SOUND('stamp'); hkShakeV(.9); kicks.push([now, 'press', .6]); }
+          x = pg.x; y = pg.y + P.h / 2 - P.pad;
+          r = dir * 420 * (1 - q) + dir * -8 * q;             // hết xoay, nằm nghiêng theo trang
+          B.printK = 1 - .38 * q;                             // nhỏ lại vừa trang sách
+          sy = 1 - .42 * q;                                   // dẹt xuống như nằm trên mặt giấy
+          if (f >= 44) {
+            // lật trang: trang phải cong lên, hình in bị cuốn theo về phía gáy sách rồi biến mất ở trang sau
+            const t2 = arClamp((f - 44) / 4.2), sp = spinePt();
+            x = arLerp(pg.x, sp.x, arSmooth(t2));
+            y -= Math.sin(Math.PI * t2) * E.h * .55;
+            B.printSx = 1 - t2;
+            op = t2 < .8 ? 1 : (1 - t2) / .2;
+          } else B.printSx = 1;
+          B.printed = q;
+        } else if (f >= 49) op = 0;                               // đã sang trang sau: nhân vật bị nhốt trong sách
         if (frameNo < 13) op = 0;
-        const ks = Math.min(1.25, (E.h * 1.05) / P.h * 1) * (f >= 30.5 && f < 34 ? (B.suck ?? 1) : 1);
-        P.el.style.transform = `translate(${(x - P.w / 2).toFixed(1)}px,${(y - P.h + P.pad).toFixed(1)}px) rotate(${(r + jerk).toFixed(1)}deg) scale(${ks.toFixed(3)},${(ks * sy).toFixed(3)})`;
-        P.el.style.transformOrigin = f >= 26 && f < 34 ? '50% 50%' : '50% 100%';   // khi bay / bị hút: xoay quanh tâm người
+        const base = Math.min(1.25, (E.h * 1.05) / P.h * 1), printing = f >= 30.5 && f < 49;
+        const ks = base * (printing ? B.printK : 1), sx = printing ? Math.max(.02, B.printSx) : 1;
+        P.el.style.transform = `translate(${(x - P.w / 2).toFixed(1)}px,${(y - P.h + P.pad).toFixed(1)}px) rotate(${(r + (printing ? 0 : jerk)).toFixed(1)}deg) scale(${(ks * sx).toFixed(3)},${(ks * sy).toFixed(3)})`;
+        P.el.style.transformOrigin = f >= 26 && f < 49 ? '50% 50%' : '50% 100%';   // khi bay / in trên trang: quanh tâm người
         P.el.style.opacity = op;
         P.el.style.clipPath = clip;
+        // hình in: tông mực nâu, hòa vào giấy
+        const pr = printing ? B.printed || 0 : 0;
+        P.el.style.filter = pr > 0 ? `sepia(${(.8 * pr).toFixed(2)}) contrast(${(1 + .25 * pr).toFixed(2)}) brightness(${(1 - .12 * pr).toFixed(2)})` : '';
+        P.el.style.mixBlendMode = pr > .5 ? 'multiply' : '';
       }
       // chữ đã học bay từ các trang về đầu bút (51-56)
       if (wordsAt != null && !B.wordsMade) {
@@ -821,14 +897,17 @@ async function arPlay(a, t, result, kind) {
       if (endAt != null && !B.ended) {
         B.ended = true;
         B.box.style.visibility = 'hidden';
-        enemy.style.opacity = before.opacity;
         paused.splice(0).forEach(([l, v]) => { l.style.visibility = v; });
-        eo.y = -.7 * E.h;
-        B.fallAt = now;
-        const P = AR_PART.sach_trang_phai;
-        sheet = arImg(L.front, P.src, P.w, P.h);
-        sheet.style.filter = 'drop-shadow(0 3px 3px #0006)';
-        B.sheetAt = now;
+        if (!result.fatal) {
+          // chưa hạ gục: nhân vật rơi ra khỏi trang sách, một tờ giấy phủ lên vai
+          enemy.style.opacity = before.opacity;
+          eo.y = -.7 * E.h;
+          B.fallAt = now;
+          const P = AR_PART.sach_trang_phai;
+          sheet = arImg(L.front, P.src, P.w, P.h);
+          sheet.style.filter = 'drop-shadow(0 3px 3px #0006)';
+          B.sheetAt = now;
+        }                                                     // hạ gục: nhân vật bị giam vĩnh viễn trong cuốn truyện
         sub('“Hết truyện.”');
         arSay('Hết truyện');
       }
@@ -921,11 +1000,9 @@ async function arPlay(a, t, result, kind) {
           render(now, step);
           if (tt >= artEnd) {
             if (fin && result.fatal) {
-              // địch đứng yên thêm một nhịp, từ từ khuỵu xuống, rồi mới hiện K.O.
-              if (!arPlay._k) arPlay._k = now + 650;
-              const q = arSmooth(arClamp((now - arPlay._k) / 800));
-              eo.sy = 1 - .17 * q; eo.r = 7 * q;
-              if (q >= 1) { arPlay._k = 0; kneel = true; return resolve(); }
+              // nhân vật đã bị giam trong sách: lặng một nhịp sau câu "Hết truyện." rồi mới hiện K.O.
+              if (!arPlay._k) arPlay._k = now + 700;
+              if (now >= arPlay._k) { arPlay._k = 0; kneel = true; return resolve(); }
             } else {
               if (!arPlay._tail) arPlay._tail = now + 380;
               if (now >= arPlay._tail) { arPlay._tail = 0; return resolve(); }
@@ -949,6 +1026,11 @@ async function arPlay(a, t, result, kind) {
     paused.splice(0).forEach(([l, v]) => { l.style.visibility = v; });
     if (hidden && live() && holder.firstElementChild === original) hid(attacker, 0);
     enemy.style.opacity = before.opacity;
+    if (fin && result.fatal && damaged && live()) {
+      // kẻ địch vẫn nằm trong cuốn truyện suốt màn K.O.; hiện lại khi sang ván mới
+      enemy.style.opacity = '0';
+      setTimeout(() => { enemy.style.opacity = before.opacity; }, 2800);
+    }
     enemy.style.clipPath = before.clip;
     if (moved) {
       const from = { translate: enemy.style.translate || '0px 0px', rotate: enemy.style.rotate || '0deg', scale: enemy.style.scale || '1 1' };

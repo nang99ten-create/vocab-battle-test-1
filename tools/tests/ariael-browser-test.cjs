@@ -9,9 +9,10 @@ const FD = 1000 / 24, at = f => Math.round((f - 1) * FD + FD * .6);
 const PLAN = [
   ['hit', 'dt1', 'go', [['sach_trung', at(10)]]],
   ['hit', 'dt2', 'responsibility', [['dau_an', at(16)], ['chu_tren_dich', at(18)]]],
-  ['combo', 'lk', 'go', [['gach_chan', at(12)], ['dau_hoi', at(21)], ['ngoac', at(29)], ['dau_phay', at(34)], ['gach_ngang', at(43)], ['cham_than', at(51)]]],
-  ['fin', 'kl', 'responsibility', [['canh_gap', at(14)], ['canh_giay', at(20)], ['thap', at(25)], ['hat', at(28)], ['hut', at(32)], ['sach_nghieng', at(37)],
-    ['lat_trang', at(46)], ['chu_bay', at(52)], ['dau_cham', at(58)], ['an_muc', at(62)], ['khep_sach', at(64)], ['het_truyen', at(68)]]]
+  ['combo', 'lk', 'go', [['gach_chan', at(12)], ['dau_hoi', at(21)], ['no_hoi', at(25)], ['ngoac', at(29)], ['no_ngoac', at(32)], ['no_phay', at(37)],
+    ['kiem_lui', at(40)], ['kiem_dam', at(43)], ['cham_than', at(51)]]],
+  ['fin', 'kl', 'responsibility', [['canh_giay', at(20)], ['thap', at(25)], ['hat', at(28)], ['in_trang', at(36)], ['lat_trang', at(46)],
+    ['chu_bay', at(52)], ['no_hong', at(60)], ['an_muc', at(62)], ['khep_sach', at(64)], ['het_truyen', at(68)]]]
 ];
 (async () => {
   const b = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined, headless: true, args: ['--no-sandbox'] });
@@ -63,7 +64,7 @@ const PLAN = [
             await p.evaluate(() => { window.arPauseAt = null; });
           }
           await done;
-          await p.waitForTimeout(800);
+          await p.waitForTimeout(kind === 'fin' ? 3200 : 800);
           const s = await p.evaluate(([move, t]) => ({
             pose: __r.pose.size, need: ARD.moves[move].frames.length, bodies: __r.bodies,
             left: document.querySelectorAll('#fx > div, #cam > div[style*="z-index: 5"]').length,
