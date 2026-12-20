@@ -1,82 +1,45 @@
-/* Hurri Kaine — wind-dart fighter (gói Hurri-Kaine.zip, xem tools/build_hurri_v2.py).
- * Every move is two layers that keep the geometry of the move sheet: the body
- * cell stays on Hurri's own spot (foot mark (208, 351)), the effect cell sits at
- * (122, -64) of the body cell while it is still in his hands, then glides so
- * the sheet's impact point (444, 190) lands on the opponent's chest.
- * One frame lasts 1/24 s; "giữ thêm N nhịp" freezes both layers and the target.
+/* Hurri Kaine — Sát Thủ Gió (ảnh dựng bằng tools/build_hurri_wind.py, số đo trong public/hurri-data.js).
+ *
+ * Linh hồn của nhân vật: ĐÁNH TRƯỚC, VẾT CẮT HIỆN SAU.
+ *   dt1 Nhất Tức      lướt xuyên qua địch, vết cắt mở 0,25 giây sau tiếng chốt chuôi dao
+ *   dt2 Đạp Nhận      hất ba dao làm bậc, chạy lên không, nện gót xuống vai
+ *   lk  Lục Phong Bộ  sáu nhát lướt, sáu vết cắt chờ tiếng "cạch" của con dao cuối rồi mở cùng lúc
+ *   kl  Vô Phong      thế giới ngừng thở: mất màu, đứng yên, một nhát chém tách đôi khung cảnh, "Thở đi"
+ *
+ * Ảnh tư thế phát 12 khung/giây theo bảng playback của gói (đã gồm thời gian giữ dáng), không khung nội suy,
+ * không pha hai ảnh. Mọi thứ còn lại (dao bay, vết cắt, dải gió, lá bụi, mất màu, tách cảnh) vẽ bằng code.
+ *
+ * Tọa độ "tiến" (u, y): u tính từ chỗ đứng của Hurri về phía địch, y là y của sân (px game).
+ * Đổi sang sân: x = home.x + dir * u. Ảnh vẽ cho lúc đứng bên trái, đứng bên phải thì lật gương.
+ *
+ * Chỉnh nhanh: HK_SPEED (tốc độ), HK_STOP (khựng lúc vết cắt mở, ms), HK_LEAD (đánh thường: chốt -> mở).
  */
+const HK = HK_DATA;
 const HK_ROOT = '/sprites/hurri-kaine/';
-const HK_UNIT = 1.5;                       // game units per sheet pixel (idle ≈ 375 units tall)
-const HK_FRAME = 1000 / 24;
-const HK_COLOR = '#b7f6ff';
-const HK_IMPACT = [444, 190];              // impact point in body-cell pixels
-const HK_GROUND = 351;
-const HK_TARGET_H = 256;                   // a standing target's height in sheet pixels
-const HK_NAMES = {
-  dt1: 'Phong Châm!',
-  dt2: 'Liềm Ngược!',
-  lk: 'Lục Nhận Dệt Không!',
-  kl: 'Tĩnh Nhãn Cuồng Phong!'
-};
+const HK_UNIT = .78;                         // đơn vị game trên mỗi px tư thế (đứng cao ~375 như bản cũ)
+const HK_NAMES = { dt1: 'Nhất Tức!', dt2: 'Đạp Nhận!', lk: 'Lục Phong Bộ!', kl: 'Vô Phong' };
+const HK_SPEED = { dt1: .8, dt2: .84, lk: .86, kl: 1 };      // 1 = đúng nhịp gói ảnh
+const HK_STOP = { dt1: 170, dt2: 190, lk: 240 };              // khựng khi vết cắt mở / gót nện (ms thật)
+const HK_LEAD = 250;                         // ms thật từ tiếng chốt chuôi tới lúc vết cắt mở (đánh thường)
+const HK_TAIL = { dt1: 450, dt2: 420, lk: 560, kl: 250 };     // ms giữ dáng cuối cho địch hồi lại
+const HK_KNIFE = .26;                        // chiều dài dao theo chiều cao người đứng
+const HK_COLOR = '#c9f4ff';
 
-/* hits: frame -> extra hold beats. holds: freeze without damage.
- * travel: [last frame in hand, frame that reaches the target].
- * enemy: frame -> [push back, lift, tilt°] in sheet pixels (lift from chest y = 190). */
-const HK_SPEC = {
-  dt1: {
-    hits: { 7: 1 }, travel: [4, 7],
-    enemy: { 6: [0, 0, 0], 7: [8, 0, 4], 8: [16, 0, 7], 9: [26, 0, 4], 10: [30, 0, 1], 11: [30, 0, 0], 12: [30, 0, 0] }
-  },
-  dt2: {
-    hits: { 8: 1 }, travel: [5, 8],
-    enemy: { 7: [0, 0, 0], 8: [6, 8, 6], 9: [12, 24, 8], 10: [16, 16, 4], 11: [18, 0, 2], 12: [18, 0, 0] }
-  },
-  lk: {
-    hits: { 8: 1, 15: 1, 22: 1, 29: 1, 37: 2 }, travel: [4, 8],
-    enemy: {
-      7: [0, 0, 0], 8: [6, 0, 4], 9: [8, 0, -6], 13: [8, 0, -6], 14: [8, 6, 0], 15: [10, 12, 3],
-      16: [10, 22, 4], 18: [10, 53, 3], 19: [10, 60, 2], 21: [10, 64, 0], 22: [12, 66, 5], 25: [12, 64, 2],
-      26: [12, 62, 0], 28: [12, 66, 0], 29: [12, 69, -6], 30: [12, 74, -4], 33: [12, 85, 0],
-      34: [12, 80, 0], 35: [12, 35, 4], 36: [12, 8, 10], 37: [14, 0, 24], 39: [16, 0, 22],
-      40: [24, 0, 20], 41: [28, 0, 18], 42: [28, 0, 14], 44: [28, 0, 8], 46: [28, 0, 2], 48: [28, 0, 0]
-    }
-  },
-  kl: {
-    hits: { 20: 1, 28: 1, 38: 3 }, holds: { 34: 2 }, travel: [16, 20],
-    enemy: {
-      19: [0, 0, 0], 20: [-4, 0, 4], 21: [-4, 8, 2], 23: [-2, 17, 0], 25: [0, 30, 0], 27: [0, 38, 0],
-      28: [0, 41, -8], 29: [0, 40, -6], 31: [0, 36, -2], 32: [0, 34, 0], 35: [0, 34, 0],
-      36: [0, 32, 0], 37: [0, 30, 0], 38: [0, 29, 4], 39: [30, 40, 14], 40: [62, 30, 20],
-      41: [88, 12, 24], 42: [104, 0, 22], 43: [116, 0, 18], 44: [122, 0, 14], 45: [126, 0, 12], 48: [126, 0, 10]
-    }
-  }
-};
-
-const HK_IDLE = (([ox, oy, w, h, v]) => ({
-  w, h, ax: HK_DATA.foot[0] - ox, ay: HK_DATA.foot[1] - oy, src: HK_ROOT + 'loop/idle.webp?v=' + v
-}))(HK_DATA.idle);
-const HK_PORTRAIT = HK_ROOT + 'loop/portrait.webp?v=' + HK_DATA.portrait[2];
-
-// mid = true reads the RIFE in-betweens (frame NN -> NN+1, file NNm), see tools/build_hurri_mids.py.
-function hkFrames(layer, move, anchor, mid) {
-  return (HK_DATA.moves[move][layer + (mid ? 'Mid' : '')] || []).map((entry, index) => {
-    if (!entry) return null;
-    const [ox, oy, w, h, v] = entry;
-    return {
-      w, h, ax: anchor[0] - ox, ay: anchor[1] - oy,
-      src: HK_ROOT + layer + '/' + move + String(index + 1).padStart(2, '0') + (mid ? 'm' : '') + '.webp?v=' + v
-    };
-  });
-}
-
-// Effect cells are anchored on the impact point expressed in effect-cell pixels.
-const HK_FX_ANCHOR = [HK_IMPACT[0] - HK_DATA.fxCell[0], HK_IMPACT[1] - HK_DATA.fxCell[1]];
-const HK_MOVES = Object.fromEntries(Object.keys(HK_NAMES).map(move => [move, {
-  pose: hkFrames('pose', move, HK_DATA.foot),
-  fx: hkFrames('fx', move, HK_FX_ANCHOR),
-  poseMid: MID.AFR ? hkFrames('pose', move, HK_DATA.foot, true) : [],
-  fxMid: MID.AFR ? hkFrames('fx', move, HK_FX_ANCHOR, true) : []
-}]));
+const hkSrc = (dir, name, v) => HK_ROOT + dir + '/' + name + '.webp?v=' + v;
+const HK_IDLE = (([w, h, ax, ay, v]) => ({ w, h, ax, ay, src: hkSrc('loop', 'idle', v) }))(HK.idle);
+const HK_PORTRAIT = hkSrc('loop', 'portrait', HK.portrait[2]);
+const HK_KN = HK.knives.map(([ang, w, h, rx, ry, , , v], i) => ({ ang, w, h, rx, ry, src: hkSrc('knife', String(i + 1), v) }));
+const HK_KNIFE_PX = 280;                     // chiều dài dao trong ảnh đã lưu
+const HK_PART = Object.fromEntries(Object.entries(HK.loose).map(([n, [w, h, v1, v2]]) =>
+  [n, { w, h, src: hkSrc('part', n, v1), gray: hkSrc('part', n + '_x', v2) }]));
+const HK_MV = Object.fromEntries(Object.entries(HK.moves).map(([m, d]) => {
+  const pad = (n, k) => String(n).padStart(k, '0');
+  return [m, {
+    poses: d.poses.map(([ox, oy, w, h, v], i) => ({ ox, oy, w, h, src: hkSrc('pose', m + pad(i + 1, 2), v) })),
+    fx: d.fx.map(e => ({ ...e, img: e.files.map(([w, h, v], i) => ({ w, h, src: hkSrc('fx', m + '_' + e.n + (i + 1), v) })) })),
+    cut: (d.cutins || []).map(([a, b, w, h, v], i) => ({ a, b, w, h, src: hkSrc('cut', m + pad(i + 1, 3), v) }))
+  }];
+}));
 
 (() => {
   const index = CHS.length;
@@ -91,195 +54,1271 @@ const HK_MOVES = Object.fromEntries(Object.keys(HK_NAMES).map(move => [move, {
   CHS.push({ n: form.t, F: [form, { ...form }] });
   NHOM_NV[index] = 'hurri-kaine';
   NHOM['hurri-kaine'] = [HK_IDLE.src, HK_PORTRAIT];
-  CARDS[index] = {
-    src: NHO.hurri, c1: form.c1, c2: form.c2, zap: HK_COLOR, title: HK_NAMES.kl, r: .75
-  };
+  CARDS[index] = { src: NHO.hurri, c1: form.c1, c2: form.c2, zap: HK_COLOR, title: HK_NAMES.kl, r: .75 };
   ganAnhThe(CARDS[index]);
+  const css = document.createElement('style');
+  css.textContent = '.ch.hk-away::after{opacity:0}.hk-kn{position:absolute;left:0;top:0;pointer-events:none;max-width:none;transform-origin:0 0;filter:drop-shadow(0 0 3px rgba(140,232,255,.9)) drop-shadow(0 1px 1px rgba(10,20,30,.6));will-change:transform}';
+  document.head.append(css);
 })();
 
-const hkClamp = (value, min, max) => Math.max(min, Math.min(max, value));
-const hkEase = p => p * p * (3 - 2 * p);
-const hkLerp = (a, b, p) => a + (b - a) * p;
-
-function hkLayer(z) {
-  const img = document.createElement('img');
-  img.alt = '';
-  img.draggable = false;
-  img.style.cssText = 'position:absolute;pointer-events:none;max-width:none;z-index:' + z;
-  return img;
-}
-
-function hkPlace(img, frame, x, y, k, direction) {
-  if (!frame) { img.style.visibility = 'hidden'; return; }
-  img.style.visibility = '';
-  if (img.getAttribute('src') !== frame.src) img.src = frame.src;
-  img.style.width = frame.w * k + 'px';
-  img.style.height = frame.h * k + 'px';
-  img.style.left = x - (direction < 0 ? frame.w - frame.ax : frame.ax) * k + 'px';
-  img.style.top = y - frame.ay * k + 'px';
-  img.style.scale = direction + ' 1';
-}
-
-// Builds the frame schedule: each frame lasts one beat plus its hold beats.
-function hkSchedule(spec, count) {
-  const holds = { ...(spec.holds || {}), ...spec.hits };
-  let start = 0;
-  return Array.from({ length: count }, (_, i) => {
-    const hold = (holds[i + 1] || 0) * HK_FRAME;
-    const item = { start, hold, end: start + HK_FRAME + hold };
-    start = item.end;
-    return item;
+const hkIsHurri = ch => (CHS[ch] || {}).n === 'Hurri Kaine';
+const hkMoveImages = move => {
+  const M = HK_MV[move];
+  const list = [...M.poses.map(p => p.src), ...M.fx.flatMap(e => e.img.map(i => i.src)), ...M.cut.map(c => c.src)];
+  if (move === 'kl' || move === 'dt1' || move === 'lk') list.push(...Object.values(HK_PART).flatMap(p => [p.src, p.gray]));
+  return list;
+};
+/* Tải ngầm ảnh của Hurri khi cậu có mặt trong phòng (đòn thường trước, kết liễu sau cùng), mỗi lần 4 ảnh. */
+const hkWarm = (() => {
+  let started = false;
+  return () => {
+    if (started) return;
+    started = true;
+    const list = [...new Set([...HK_KN.map(k => k.src), ...Object.keys(HK_NAMES).flatMap(hkMoveImages)])];
+    const next = () => { const src = list.shift(); if (src) fetch(src).then(r => r.blob()).catch(() => {}).then(next); };
+    for (let i = 0; i < 4; i++) next();
+  };
+})();
+{
+  let timer = 0;
+  S.on('room', r => {
+    clearTimeout(timer);
+    if (r.players.some(p => p && hkIsHurri(p.ch))) timer = setTimeout(hkWarm, r.state === 'lobby' ? 4000 : 0);
   });
+  const enter = trEnter;
+  trEnter = ch => { if (hkIsHurri(ch)) hkWarm(); return enter(ch); };
 }
 
-// Interpolates the keyed reaction [push, lift, tilt] at a fractional frame number.
-function hkReaction(keys, frame) {
-  const marks = Object.keys(keys).map(Number).sort((a, b) => a - b);
-  if (frame <= marks[0]) return keys[marks[0]];
-  for (let i = 1; i < marks.length; i++) {
-    if (frame <= marks[i]) {
-      const a = keys[marks[i - 1]], b = keys[marks[i]];
-      const p = (frame - marks[i - 1]) / (marks[i] - marks[i - 1]);
-      return a.map((value, j) => hkLerp(value, b[j], p));
+const hkClamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const hkLerp = (a, b, p) => a + (b - a) * p;
+const hkSmooth = p => p * p * (3 - 2 * p);
+const hkOut = p => 1 - (1 - p) * (1 - p);
+const hkBump = (x, a, b) => (x <= a || x >= b ? 0 : Math.sin(Math.PI * (x - a) / (b - a)));
+
+// Vị trí trên sân (px của #cam, không tính phóng to máy quay) của một phần tử.
+function hkBox(el) {
+  const field = $('#fx'), f = field.getBoundingClientRect(), r = el.getBoundingClientRect();
+  const k = f.width / (field.offsetWidth || f.width || 1) || 1;
+  return { x: (r.left - f.left) / k, y: (r.top - f.top) / k, w: r.width / k, h: r.height / k };
+}
+
+/* Đặt một dao: (x, y) là vòng chuôi trên sân, ang là hướng mũi dao (0 = sang phải, tăng theo chiều kim đồng hồ). */
+function hkKnifeAt(el, x, y, ang, len, depth = 1) {
+  const a = ((ang % 360) + 360) % 360;
+  const idx = Math.round(a / 45) % 8, kn = HK_KN[idx];
+  let rem = a - idx * 45;
+  if (rem > 180) rem -= 360;
+  if (el._kn !== idx) {
+    el._kn = idx;
+    el.src = kn.src;
+    el.style.width = kn.w + 'px';
+    el.style.height = kn.h + 'px';
+  }
+  const k = len / HK_KNIFE_PX * depth;
+  el.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) rotate(${rem.toFixed(1)}deg) scale(${k.toFixed(4)}) translate(${-kn.rx}px,${-kn.ry}px)`;
+}
+
+/* Quỹ đạo elip quanh người: con phía sau lưng vẽ ở lớp sau, nhịp bay như hơi thở, mỗi con lệch nhau. */
+function hkOrbitPose(j, sec, cx, cy, H) {
+  const th = j * Math.PI / 3 + .55 * sec + .2 * Math.sin(1.15 * sec + j * 1.05);
+  const breath = 1 + .06 * Math.sin(1.15 * sec + j * .7);
+  const x = cx + Math.cos(th) * .62 * H * breath;
+  const y = cy + Math.sin(th) * .15 * H * breath + Math.sin(2.1 * sec + j * .9) * .022 * H;
+  const front = Math.sin(th);
+  return { x, y, a: 90 + 24 * Math.cos(th) + 6 * Math.sin(1.7 * sec + j), front, depth: .9 + .12 * front };
+}
+
+/* ===== Sáu con dao lúc đứng chờ (cả phòng chờ, phòng tập và trận đấu) ===== */
+const hkOrbit = (() => {
+  const st = [0, 1].map(() => ({ els: [], busy: false, blend: null, back: null, front: null }));
+  let raf = 0, last = 0;
+  const hosts = s => {
+    const cam = $('#cam');
+    if (!cam) return false;
+    if (!s.back || !s.back.isConnected) {
+      s.back = document.createElement('div');
+      s.back.style.cssText = 'position:absolute;inset:0;pointer-events:none';
+      cam.prepend(s.back);
     }
-  }
-  return keys[marks.at(-1)];
+    if (!s.front || !s.front.isConnected) {
+      s.front = document.createElement('div');
+      s.front.style.cssText = 'position:absolute;inset:0;pointer-events:none;z-index:4';
+      cam.append(s.front);
+    }
+    while (s.els.length < 6) {
+      const el = document.createElement('img');
+      el.alt = '';
+      el.draggable = false;
+      el.className = 'hk-kn';
+      s.els.push(el);
+    }
+    return true;
+  };
+  const isHurri = i => { try { return !!F(i).hk; } catch (_) { return false; } };
+  // Tâm quỹ đạo và chiều cao người đứng, đọc từ ảnh đứng chờ trên sân.
+  const frame = i => {
+    const ch = $('#c' + i), img = ch && ch.querySelector('.in img');
+    if (!img || !img.offsetHeight || ch.classList.contains('down')) return null;
+    const inn = ch.querySelector('.in');
+    if (inn.style.opacity === '0' || inn.style.visibility === 'hidden') return null;
+    const b = hkBox(img);
+    if (!b.h) return null;
+    const H = b.h / HK_IDLE.h * HK.body;
+    const ax = (i === 0 ? HK_IDLE.ax : HK_IDLE.w - HK_IDLE.ax) / HK_IDLE.w * b.w;
+    return { cx: b.x + ax, cy: b.y + b.h - .5 * H, H, dir: i === 0 ? 1 : -1 };
+  };
+  const place = (i, now) => {
+    const s = st[i];
+    if (s.busy || !isHurri(i)) { s.els.forEach(e => e.remove()); return false; }
+    const g = frame(i);
+    if (!g || !hosts(s)) { s.els.forEach(e => e.remove()); return !!g; }
+    const sec = now / 1000, len = HK_KNIFE * g.H;
+    s.els.forEach((el, j) => {
+      const o = hkOrbitPose(j, sec, g.cx, g.cy, g.H);
+      let x = o.x, y = o.y, ang = o.a, host = o.front > 0 ? s.front : s.back;
+      if (s.blend) {
+        const p = hkClamp((now - s.blend.t0 - j * 45) / s.blend.dur);
+        const q = hkSmooth(p), f = s.blend.from[j];
+        if (p < 1 && f) {
+          // đường cong mượt từ chỗ cũ về chỗ của nó trên quỹ đạo
+          const mx = (f.x + o.x) / 2, my = Math.min(f.y, o.y) - .22 * g.H;
+          x = (1 - q) * (1 - q) * f.x + 2 * (1 - q) * q * mx + q * q * o.x;
+          y = (1 - q) * (1 - q) * f.y + 2 * (1 - q) * q * my + q * q * o.y;
+          ang = hkLerp(f.a, o.a, q);
+          host = s.front;
+          if (f.hidden && p <= 0) { el.remove(); return; }
+        }
+      }
+      if (el.parentNode !== host) host.append(el);
+      hkKnifeAt(el, x, y, ang, len, o.depth);
+    });
+    if (s.blend && now - s.blend.t0 > s.blend.dur + 400) s.blend = null;
+    return true;
+  };
+  const loop = now => {
+    raf = 0;
+    if (document.hidden) return;
+    const any = [0, 1].map(i => place(i, now)).some(Boolean);
+    last = now;
+    if (any) raf = requestAnimationFrame(loop);
+  };
+  const kick = () => { if (!raf && !document.hidden) raf = requestAnimationFrame(loop); };
+  setInterval(kick, 400);
+  document.addEventListener('visibilitychange', kick);
+  return {
+    // Trận đấu lấy dao: trả vị trí hiện tại (px sân) rồi ẩn dao của vòng chờ.
+    take(i) {
+      const s = st[i], g = frame(i), now = performance.now();
+      s.busy = true;
+      s.blend = null;
+      s.els.forEach(e => e.remove());
+      if (!g) return null;
+      return s.els.map((_, j) => hkOrbitPose(j, now / 1000, g.cx, g.cy, g.H));
+    },
+    // Trả dao về vòng chờ, từng con bay đường cong từ chỗ cũ.
+    give(i, from) {
+      const s = st[i];
+      s.busy = false;
+      s.blend = from ? { t0: performance.now(), dur: 520, from } : null;
+      kick();
+    },
+    kick
+  };
+})();
+
+/* ===== Âm thanh (tổng hợp, nhỏ và khô) ===== */
+const HK_SOUND = {
+  breath: () => { noise(.55, .05, 700); },
+  cloth: () => { noise(.16, .1, 2400); },
+  wind: () => { noise(.45, .14, 900); tone(220, 120, .4, 'sine', .03); },
+  sand: () => { noise(.3, .12, 3200); },
+  boot: () => { noise(.1, .14, 650); },
+  step: () => { noise(.07, .05, 520); },
+  tick: () => { tone(2600, 2100, .045, 'square', .05); tone(1300, 950, .07, 'triangle', .07, .01); },
+  clack: () => { tone(1900, 1500, .05, 'square', .08); tone(820, 600, .08, 'triangle', .1, .012); noise(.05, .08, 4000); },
+  rip: d => { noise(.13, .42, 5200, d); noise(.32, .16, 1800, d); tone(1000, 220, .12, 'sawtooth', .04, d); },
+  hiss: () => { noise(.55, .1, 3000); },
+  metal: () => { [0, .09, .18].forEach((t, i) => tone(1900 + i * 420, 1800 + i * 420, .06, 'triangle', .05, t)); },
+  press: k => { tone(380 + k * 160, 820 + k * 220, .12, 'sine', .07); noise(.1, .1, 1500 + k * 600); },
+  slam: () => { noise(.45, .55, 300); tone(110, 38, .45, 'sine', .55); noise(.25, .2, 1800, .03); },
+  whoosh: () => { noise(.35, .2, 1600); tone(500, 160, .3, 'sine', .03); },
+  pop: () => { noise(.08, .18, 1100); tone(240, 90, .1, 'sine', .12); },
+  heart: () => { tone(58, 40, .11, 'sine', .07); tone(52, 36, .1, 'sine', .05, .2); },
+  leaf: () => { noise(.06, .04, 4200); },
+  snap: () => { tone(3400, 3150, .028, 'square', .035); },
+  gust: () => { noise(1.3, .55, 850); noise(.55, .35, 3200); tone(85, 30, 1.1, 'sine', .38); }
+};
+function hkWhisper(text) {
+  try {
+    if (muted) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    const v = speechSynthesis.getVoices().find(x => /^vi/i.test(x.lang));
+    u.lang = 'vi-VN';
+    if (v) u.voice = v;
+    u.rate = .78; u.pitch = .75; u.volume = vol * .55;
+    speechSynthesis.speak(u);
+  } catch (_) { /* không có giọng đọc thì chỉ hiện chữ */ }
 }
 
-// Opponent's visible body in #fx coordinates: centre x and ground line.
 function hkTarget(field, enemy) {
-  const img = enemy.querySelector('img') || enemy;
-  const f = field.getBoundingClientRect();
-  const r = img.getBoundingClientRect();
-  let x = r.left - f.left + r.width / 2;
+  const img = enemy.querySelector('.in img') || enemy.querySelector('img') || enemy;
+  const b = hkBox(img);
+  let x = b.x + b.w / 2;
   if (typeof zhCenter === 'function') {
-    try { x = zhCenter(field, enemy).x; } catch (_) { /* keep the box centre */ }
+    try {
+      const f = field.getBoundingClientRect(), k = f.width / (field.offsetWidth || f.width) || 1;
+      x = zhCenter(field, enemy).x / k;
+    } catch (_) { /* giữ tâm khung ảnh */ }
   }
-  return { x, ground: r.bottom - f.top, h: r.height };
+  return { x, ground: b.y + b.h, h: b.h, w: b.w, img };
 }
+
+function hkLayer(parent, z) {
+  const d = document.createElement('div');
+  d.style.cssText = 'position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none' + (z != null ? ';z-index:' + z : '');
+  parent.append(d);
+  return d;
+}
+
+// Một nhóm ảnh dùng lại (đặt bằng transform).
+function hkPool(host) {
+  const nodes = [];
+  let used = 0;
+  return {
+    begin() { used = 0; },
+    take() {
+      let el = nodes[used];
+      if (!el) {
+        el = document.createElement('img');
+        el.alt = '';
+        el.draggable = false;
+        el.style.cssText = 'position:absolute;left:0;top:0;pointer-events:none;max-width:none;transform-origin:0 0;filter:none';
+        host.append(nodes[used] = el);
+      }
+      used++;
+      el.style.visibility = '';
+      return el;
+    },
+    end() { for (let i = used; i < nodes.length; i++) nodes[i].style.visibility = 'hidden'; }
+  };
+}
+
+const hkNormals = [false, false];
 
 async function hkPlay(a, t, result, kind) {
   const generation = gen;
   const live = () => generation === gen;
   const move = kind === 'hit' ? (hkNormals[a] ? 'dt2' : 'dt1') : kind === 'combo' ? 'lk' : 'kl';
   if (kind === 'hit') hkNormals[a] = !hkNormals[a];
-  const clip = HK_MOVES[move];
-  const spec = HK_SPEC[move];
-  const schedule = hkSchedule(spec, clip.pose.length);
-  const duration = schedule.at(-1).end;
-  const hitFrames = Object.keys(spec.hits).map(Number).sort((x, y) => x - y);
-  const speed = SL;
-  const attacker = $('#c' + a);
-  const enemy = $('#c' + t);
-  const holder = attacker.querySelector('.in');
-  const original = holder.firstElementChild;
-  const field = $('#fx');
-  const direction = a === 0 ? 1 : -1;
-  const before = { translate: enemy.style.translate, rotate: enemy.style.rotate, origin: enemy.style.transformOrigin };
-  let moved = false, hidden = false, damaged = false;
+  if (kind === 'fin') SL = 1;               // nhịp kết liễu đã dựng sẵn, không quay chậm thêm
+  const D = HK.moves[move], M = HK_MV[move], FR = D.frames;
+  const rate = HK_SPEED[move];
+  const fin = move === 'kl';
+  const attacker = $('#c' + a), enemy = $('#c' + t);
+  const holder = attacker.querySelector('.in'), original = holder.firstElementChild;
+  const field = $('#fx'), cam = $('#cam'), stage = $('#stage');
+  const dir = a === 0 ? 1 : -1;
+  const enemyImg = enemy.querySelector('.in img');
+  const before = {
+    translate: enemy.style.translate, rotate: enemy.style.rotate, scale: enemy.style.scale, origin: enemy.style.transformOrigin,
+    imgTransform: enemyImg ? enemyImg.style.transform : '', imgOrigin: enemyImg ? enemyImg.style.transformOrigin : '',
+    camScale: cam.style.scale, camTranslate: cam.style.translate
+  };
+  const nodes = [], paused = [], hiddenLeaves = [];
+  // đứng yên: dừng hoạt ảnh CSS của sân (lá, nhịp thở của địch); không đụng tới hoạt ảnh của chữ, K.O.
+  const freezeWorld = () => {
+    for (const an of stage.getAnimations({ subtree: true })) {
+      if (window.CSSAnimation && an instanceof CSSAnimation && an.playState === 'running') { try { an.pause(); paused.push(an); } catch (_) { /* bỏ qua */ } }
+    }
+  };
+  const hideLeaves = () => stage.querySelectorAll('.leaf').forEach(l => { hiddenLeaves.push([l, l.style.visibility]); l.style.visibility = 'hidden'; });
+  const thawWorld = () => {
+    paused.splice(0).forEach(an => { try { an.play(); } catch (_) { /* bỏ qua */ } });
+    hiddenLeaves.splice(0).forEach(([l, v]) => { l.style.visibility = v; });
+  };
+  let moved = false, hidden = false, damaged = false, taken = null, giveFrom = null, kneel = false;
 
   const damage = () => {
     if (damaged || !live()) return;
     damaged = true;
     setHp(t, result.hp[t], room.cfg.hp);
-    const point = pos(enemy);
-    pop('-' + result.dmg, point.x + 18, point.y - 12, 35, '#ffe36b');
+    const p = pos(enemy);
+    pop('-' + result.dmg, p.x + 18, p.y - 12, kind === 'hit' ? 35 : 48, '#ffe36b');
   };
 
-  const actor = hkLayer(8);
-  actor.style.filter = 'drop-shadow(0 2px 2px rgba(16,26,40,.42))';   // same look as the idle sprite (.in img)
-  const effect = hkLayer(9);
   try {
-    const images = [...clip.pose, ...clip.fx, ...clip.poseMid, ...clip.fxMid].filter(Boolean).map(frame => anhKho(frame.src));
-    await Promise.all([original.decode(), ...images.map(item => item.p)]);
+    /* ----- tải và giải mã trước: chờ đủ ảnh ~1,5 giây đầu, phần còn lại giải mã nối tiếp trong lúc diễn ----- */
+    const T = n => FR[hkClamp(n, 1, FR.length) - 1][2];               // ms (nhịp gói) lúc khung n bắt đầu
+    const fxTimes = e => (move === 'lk' && e.n === 'khi_mo') ? null : e.t;
+    const need = FR.map(([, pose, st, du]) => {
+      const list = [M.poses[pose - 1].src];
+      M.fx.forEach(e => (fxTimes(e) || []).forEach((tt, i) => { if (tt >= st && tt < st + du) list.push(e.img[i].src); }));
+      return list;
+    });
+    const order = [...new Set([...HK_KN.map(k => k.src), ...need.flat(), ...hkMoveImages(move)])];
+    const ready = new Set();
+    let failed = false;
+    const decodeAll = (async () => {
+      let i = 0;
+      const worker = async () => {
+        while (i < order.length && live()) {
+          const src = order[i++], item = anhKho(src);
+          await item.p;
+          if (!item.im.naturalWidth) failed = true;
+          ready.add(src);
+        }
+      };
+      await Promise.all([worker(), worker(), worker(), worker()]);
+    })();
+    const headCount = FR.findIndex(f => f[2] > 1500);
+    const head = new Set([...HK_KN.map(k => k.src), ...need.slice(0, headCount < 0 ? FR.length : headCount).flat()]);
+    await Promise.race([Promise.all([original.decode().catch(() => {}), ...[...head].map(s => anhKho(s).p)]), decodeAll]);
     if (!live() || holder.firstElementChild !== original) return;
-    if (images.some(item => !item.im.naturalWidth)) throw new Error('Hurri Kaine sprite could not be decoded.');
-    const bounds = field.getBoundingClientRect();
-    const idle = original.getBoundingClientRect();
-    const k = idle.height / HK_IDLE.h;
-    const base = {
-      x: idle.left - bounds.left + (direction > 0 ? HK_IDLE.ax : HK_IDLE.w - HK_IDLE.ax) * k,
-      y: idle.top - bounds.top + HK_IDLE.ay * k
+    if (failed) throw new Error('Hurri Kaine sprite could not be decoded.');
+    const frameReady = i => need[i].every(s => ready.has(s));
+
+    /* ===== Hình học ===== */
+    const W = field.offsetWidth, FH = field.offsetHeight;
+    const idleBox = hkBox(original);
+    const s = idleBox.h / HK_IDLE.h;                       // px sân trên mỗi px tư thế
+    const H = HK.body * s;                                 // chiều cao người đứng
+    const home = {
+      x: idleBox.x + (dir > 0 ? HK_IDLE.ax : HK_IDLE.w - HK_IDLE.ax) * s,
+      y: idleBox.y + HK_IDLE.ay * s
     };
     const target = hkTarget(field, enemy);
-    const s = hkClamp(target.h / HK_TARGET_H, k * .8, k * 1.6);
-    const hand = { x: base.x + direction * (HK_IMPACT[0] - HK_DATA.foot[0]) * k, y: base.y + (HK_IMPACT[1] - HK_GROUND) * k };
-    const chest = { x: target.x, y: target.ground - (HK_GROUND - HK_IMPACT[1]) * s };
-    const room_ = direction > 0 ? bounds.width - target.x : target.x;
-    const maxPush = Math.max(0, room_ - target.h * .28) / s;
+    const E = {
+      u: Math.max(.55 * H, dir * (target.x - home.x)), ground: target.ground, h: target.h, w: Math.min(target.w, target.h * .8)
+    };
+    E.top = E.ground - E.h;
+    const dist = E.u;
+    const X = u => home.x + dir * u;
+    const phone = W < 520;
+    const chBox = { x: enemy.offsetLeft, y: enemy.offsetTop };
 
-    effect.style.visibility = 'hidden';
+    /* ----- vị trí nhân vật theo motion (nội suy giữa các mốc) ----- */
+    const fnumAt = tt => {
+      if (tt <= 0) return 1;
+      let i = FR.length - 1;
+      while (i > 0 && FR[i][2] > tt) i--;
+      const [n, , st, du] = FR[i];
+      return n + hkClamp((tt - st) / du);
+    };
+    const idxAt = tt => { let i = FR.length - 1; while (i > 0 && FR[i][2] > tt) i--; return i; };
+    const motion = fn => {
+      const k = D.motion;
+      if (fn <= k[0][0]) return [k[0][1], k[0][2]];
+      for (let i = 1; i < k.length; i++) {
+        if (fn <= k[i][0]) {
+          const p = (fn - k[i - 1][0]) / (k[i][0] - k[i - 1][0]);
+          return [hkLerp(k[i - 1][1], k[i][1], p), hkLerp(k[i - 1][2], k[i][2], p)];
+        }
+      }
+      return [k.at(-1)[1], k.at(-1)[2]];
+    };
+    let corr = null;                                       // dt2: dời gốc để gót khớp vai địch
+    // Màn hình thấp (điện thoại) thì hạ độ bay cho đầu không vượt mép trên; luôn giữ người trong bề ngang sân.
+    const maxAlt = Math.max(...D.motion.map(k => k[2]), .01);
+    const altK = hkClamp((home.y - 1.02 * H - .03 * FH) / (maxAlt * H), .45, 1);
+    const uMax = dir > 0 ? W - .3 * H - home.x : home.x - .3 * H;
+    const heroAt = fn => {
+      const [mx, alt] = motion(fn);
+      const P = { u: Math.min(mx * dist, uMax), y: home.y - alt * altK * H };
+      if (corr) {
+        const w = hkSmooth(hkClamp((fn - 15) / 3.5)) * (1 - hkSmooth(hkClamp((fn - 20) / 2.5)));
+        P.u += corr.u * w; P.y += corr.y * w;
+      }
+      return P;
+    };
+    // điểm trên ảnh tư thế (px khung 704 x 640) của khung thứ i -> tọa độ tiến
+    const ptAt = (px, i, P) => ({ u: P.u + (px[0] - D.pivot[i][0]) * s, y: P.y + (px[1] - D.pivot[i][1]) * s });
+    const handAt = n => ptAt(D.hand[n - 1], n - 1, heroAt(n + .5));
+    if (move === 'dt2') {
+      const heel = ptAt(D.heel[19], 18, heroAt(19));
+      corr = { u: (E.u - .1 * E.w) - heel.u, y: (E.top + .19 * E.h) - heel.y };
+    }
+
+    /* ===== Lớp vẽ ===== */
+    const L = {
+      fxBack: hkLayer(field, 6), shadow: hkLayer(field, 7), trail: null, kBack: hkLayer(field, 7),
+      actor: hkLayer(field, 8), fxFront: hkLayer(field, 9), kFront: hkLayer(field, 9), pFront: hkLayer(field, 10)
+    };
+    Object.values(L).forEach(n => n && nodes.push(n));
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const mkSvg = (host, w, h) => {
+      const el = document.createElementNS(svgNS, 'svg');
+      el.setAttribute('width', w); el.setAttribute('height', h);
+      el.style.cssText = 'position:absolute;left:0;top:0;overflow:visible;pointer-events:none';
+      host.append(el);
+      return el;
+    };
+    const trailSvg = mkSvg(L.shadow, W, FH);
+    const trailFill = document.createElementNS(svgNS, 'path');
+    trailFill.setAttribute('fill', 'rgba(232,246,255,.42)');
+    const trailCore = document.createElementNS(svgNS, 'path');
+    trailCore.setAttribute('fill', 'none');
+    trailCore.setAttribute('stroke', 'rgba(255,255,255,.55)');
+    trailCore.setAttribute('stroke-width', Math.max(1, H * .004).toFixed(2));
+    trailCore.setAttribute('stroke-linecap', 'round');
+    trailSvg.append(trailFill, trailCore);
+    const shade = document.createElement('div');
+    shade.style.cssText = 'position:absolute;left:0;top:0;width:100px;height:22px;border-radius:50%;background:radial-gradient(closest-side,#0007,#0000);transform-origin:0 0';
+    L.shadow.prepend(shade);
+    const actor = document.createElement('img');
+    actor.alt = '';
+    actor.draggable = false;
+    actor.style.cssText = 'position:absolute;left:0;top:0;pointer-events:none;max-width:none;transform-origin:0 0;filter:drop-shadow(0 2px 2px rgba(16,26,40,.42))';
+    L.actor.append(actor);
+    const pools = { back: hkPool(L.fxBack), front: hkPool(L.fxFront) };
+    const knEls = Array.from({ length: 6 }, () => {
+      const el = document.createElement('img');
+      el.alt = '';
+      el.draggable = false;
+      el.className = 'hk-kn';
+      return el;
+    });
+
+    // Lớp vết cắt nằm trong khung của địch: địch dời đi thì vết cắt đi theo.
+    const cutSvg = mkSvg(enemy, enemy.offsetWidth, enemy.offsetHeight);
+    cutSvg.style.zIndex = '3';
+    nodes.push(cutSvg);
+
+    /* ----- đặt một ảnh: neo (u, y) tiến, pv = điểm neo theo phần ảnh, dw = rộng hiển thị ----- */
+    const draw = (el, img, u, y, pv, dw, flip, rot = 0) => {
+      if (el.getAttribute('src') !== img.src) { el.src = img.src; el.style.width = img.w + 'px'; el.style.height = img.h + 'px'; }
+      const k = dw / img.w, m = dir * (flip ? -1 : 1);
+      el.style.transform = `translate(${X(u).toFixed(1)}px,${y.toFixed(1)}px) scale(${(m * k).toFixed(4)},${k.toFixed(4)})` +
+        (rot ? ` rotate(${rot}deg)` : '') + ` translate(${(-pv[0] * img.w).toFixed(1)}px,${(-pv[1] * img.h).toFixed(1)}px)`;
+    };
+
+    /* ===== Địch: dời / rung gió / giật người ===== */
+    const eo = { u: 0, y: 0, r: 0, sy: 1, sway: 0 };
+    const imgH = enemyImg ? enemyImg.offsetHeight : E.h;
+    enemy.style.transformOrigin = '50% 100%';
+    if (enemyImg) enemyImg.style.transformOrigin = '50% 100%';
+    const kicks = [];                                       // giật người sau khi vết cắt mở: [lúc (ms thật), độ mạnh]
+    let swayAt = -1e9, swayAmp = 0, jitter = 0;
+    const applyEnemy = now => {
+      let push = 0, tilt = 0;
+      for (const [at, k] of kicks) {
+        const d = now - at;
+        if (d < 0) continue;
+        const f = Math.exp(-d / 210);
+        push += k * f * (d < 70 ? d / 70 : 1);
+        tilt += k * .09 * f * Math.sin(d / 60);
+      }
+      const x = eo.u + push * H + jitter;
+      enemy.style.translate = (dir * x).toFixed(1) + 'px ' + eo.y.toFixed(1) + 'px';
+      enemy.style.rotate = (dir * (eo.r + tilt)).toFixed(2) + 'deg';
+      enemy.style.scale = eo.sy === 1 ? '' : '1 ' + eo.sy.toFixed(3);
+      if (enemyImg) {
+        // gió lay tóc và áo: phần trên ảnh nghiêng theo luồng gió, chân giữ nguyên
+        const d = now - swayAt, k = d < 0 ? 0 : swayAmp * Math.exp(-d / 320) * Math.sin(d / 55 + .6);
+        enemyImg.style.transform = Math.abs(k) < .05 ? before.imgTransform : `skewX(${(-dir * k).toFixed(2)}deg)`;
+      }
+      moved = true;
+    };
+    const sway = (now, amp) => { swayAt = now; swayAmp = amp; };
+
+    /* ===== Vết cắt đến muộn ===== */
+    const cuts = [];
+    // Ghi đường cắt theo tọa độ trên người địch (tâm p, góc ang độ, dài theo thân địch).
+    const recordCut = (p, ang, lenK = .5) => {
+      const cx = hkClamp(p.u, E.u - .28 * E.w, E.u + .28 * E.w), cy = hkClamp(p.y, E.top + .14 * E.h, E.ground - .1 * E.h);
+      const half = Math.min(lenK * E.h / 2, .58 * E.w), r = ang * Math.PI / 180;
+      const fx0 = X(cx) - chBox.x - dir * eo.u, fy0 = cy - chBox.y - eo.y;
+      const dx = Math.cos(r) * half * dir, dy = Math.sin(r) * half;
+      cuts.push({ a: [fx0 - dx, fy0 - dy], b: [fx0 + dx, fy0 + dy], open: null, els: null, u: cx, y: cy });
+    };
+    const openCut = (c, at) => {
+      c.open = at;
+      const len = Math.hypot(c.b[0] - c.a[0], c.b[1] - c.a[1]);
+      const mk = (w, col, op) => {
+        const l = document.createElementNS(svgNS, 'line');
+        l.setAttribute('x1', c.a[0]); l.setAttribute('y1', c.a[1]); l.setAttribute('x2', c.b[0]); l.setAttribute('y2', c.b[1]);
+        l.setAttribute('stroke', col); l.setAttribute('stroke-width', w); l.setAttribute('stroke-linecap', 'round');
+        l.setAttribute('stroke-dasharray', len.toFixed(1)); l.setAttribute('stroke-dashoffset', len.toFixed(1));
+        l.setAttribute('opacity', op);
+        cutSvg.append(l);
+        return l;
+      };
+      const halo = mk(Math.max(14, H * .07), 'rgba(110,215,255,.22)', 1);
+      const glow = mk(Math.max(7, H * .035), 'rgba(150,232,255,.6)', 1);
+      const core = mk(Math.max(2.6, H * .011), '#ffffff', 1);
+      // khí phụt ra hai bên đường cắt
+      const puffs = [];
+      const nx = -(c.b[1] - c.a[1]) / len, ny = (c.b[0] - c.a[0]) / len;
+      for (let i = 0; i < (phone ? 4 : 7); i++) {
+        const q = (i + .5) / (phone ? 4 : 7), side = i % 2 ? 1 : -1;
+        const px = hkLerp(c.a[0], c.b[0], q), py = hkLerp(c.a[1], c.b[1], q);
+        const p = document.createElementNS(svgNS, 'path');
+        p.setAttribute('fill', 'rgba(240,250,255,.75)');
+        cutSvg.append(p);
+        puffs.push({ el: p, px, py, nx: nx * side, ny: ny * side, k: .7 + ((i * 37) % 10) / 20 });
+      }
+      c.els = { halo, glow, core, puffs, len };
+    };
+    const stepCuts = now => {
+      for (const c of cuts) {
+        if (c.open == null || !c.els) continue;
+        const d = now - c.open, { halo, glow, core, puffs, len } = c.els;
+        const p = hkClamp(d / 60);                                  // chạy hết chiều dài trong 0,06 giây
+        const off = (len * (1 - p)).toFixed(1);
+        halo.setAttribute('stroke-dashoffset', off);
+        glow.setAttribute('stroke-dashoffset', off);
+        core.setAttribute('stroke-dashoffset', off);
+        // sáng rõ một lúc rồi còn lại vết sẹo sáng mảnh tới hết chiêu
+        core.setAttribute('opacity', (d < 700 ? 1 : Math.max(.6, 1 - (d - 700) / 1400)).toFixed(3));
+        glow.setAttribute('opacity', (d < 500 ? 1 : Math.max(.35, 1 - (d - 500) / 900)).toFixed(3));
+        halo.setAttribute('opacity', (d < 300 ? 1 : Math.max(0, 1 - (d - 300) / 700)).toFixed(3));
+        for (const f of puffs) {
+          const q = hkClamp((d - 60) / 320);
+          if (q <= 0 || q >= 1) { f.el.setAttribute('d', ''); continue; }
+          const r = H * .17 * f.k * hkOut(q), w = H * .02 * (1 - q);
+          const ex = f.px + f.nx * r, ey = f.py + f.ny * r, sx = f.px + f.nx * r * .35, sy = f.py + f.ny * r * .35;
+          f.el.setAttribute('d', `M${sx.toFixed(1)} ${sy.toFixed(1)} Q${(sx + ex) / 2 + f.ny * w} ${(sy + ey) / 2 - f.nx * w} ${ex.toFixed(1)} ${ey.toFixed(1)} Q${(sx + ex) / 2 - f.ny * w} ${(sy + ey) / 2 + f.nx * w} ${sx.toFixed(1)} ${sy.toFixed(1)}Z`);
+          f.el.setAttribute('opacity', (1 - q).toFixed(3));
+        }
+      }
+    };
+    // Mở các vết cắt đã ghi: đường sáng chạy 0,06 giây, khí phụt, rồi địch mới giật người.
+    const reveal = (list, now, push, gap = 5) => {
+      list.forEach((c, i) => { openCut(c, now + i * gap); HK_SOUND.rip(i * gap / 1000); });
+      kicks.push([now + 60 + (list.length - 1) * gap, push]);
+      sway(now + 60, 5);
+      damage();
+    };
+
+    /* ===== Dao trong lúc ra chiêu ===== */
+    // seg: { k: 'orbit' | 'fly' | 'hold' | 'hide', t0, t1, to(t) / at, dips, still }
+    const plan = Array.from({ length: 6 }, () => [{ k: 'orbit', t0: -1e9, t1: 1e9 }]);
+    const setPlan = (j, segs) => { plan[j] = segs; };
+    const orbitCenter = tt => { const P = heroAt(fnumAt(tt - 90)); return { u: P.u, y: P.y - .52 * H }; };
+    const orbitAt = (j, tt, now) => {
+      const c = orbitCenter(tt);
+      const o = hkOrbitPose(j, now / 1000, X(c.u), c.y, H);
+      return { u: dir * (o.x - home.x), y: o.y, a: dir > 0 ? o.a : 180 - o.a, front: o.front, depth: o.depth };
+    };
+    const knifeEval = (j, i, tt, now) => {
+      const g = plan[j][i];
+      if (g.k === 'orbit') return orbitAt(j, tt, now);
+      if (g.k === 'hide') return { hide: true, ...(g.at ? g.at(tt) : orbitAt(j, tt, now)) };
+      if (g.k === 'hold') {
+        const p = typeof g.at === 'function' ? g.at(tt) : g.at;
+        let y = p.y, aa = p.a;
+        if (!g.still) {
+          y += Math.sin(now * .011 + j * 2) * .004 * H;            // đứng khựng, rung nhẹ
+          aa += Math.sin(now * .017 + j) * 1.2;
+          for (const dt of g.dips || []) {                       // bị đạp: lún xuống rồi nảy lại
+            const d = (tt - dt) / rate;
+            if (d > 0 && d < 520) y += .05 * H * Math.exp(-d / 120) * Math.cos(d / 70) * (d < 40 ? d / 40 : 1);
+          }
+        }
+        return { u: p.u, y, a: aa, front: 1, depth: 1 };
+      }
+      // fly: đường cong mượt từ chỗ cũ tới đích, mũi dao đi trước, gần tới thì xoay về góc đích
+      const from = g.from ? g.from(g.t0) : (i > 0 ? knifeEval(j, i - 1, g.t0, now) : orbitAt(j, g.t0, now));
+      const to = typeof g.to === 'function' ? g.to(tt) : g.to;
+      const p = hkClamp((tt - g.t0) / (g.t1 - g.t0)), q = g.ease ? g.ease(p) : hkSmooth(p);
+      const mu = (from.u + to.u) / 2 + (g.bend || 0) * H, my = Math.min(from.y, to.y) - (g.lift ?? .3) * H;
+      const u = (1 - q) * (1 - q) * from.u + 2 * (1 - q) * q * mu + q * q * to.u;
+      const y = (1 - q) * (1 - q) * from.y + 2 * (1 - q) * q * my + q * q * to.y;
+      const du = 2 * (1 - q) * (mu - from.u) + 2 * q * (to.u - mu), dy = 2 * (1 - q) * (my - from.y) + 2 * q * (to.y - my);
+      const tan = Math.atan2(dy, du) * 180 / Math.PI;
+      const end = to.a ?? tan;
+      let diff = ((end - tan) % 360 + 540) % 360 - 180;
+      const aa = tan + diff * hkSmooth(hkClamp((q - .6) / .4));
+      return { u, y, a: aa, front: 1, depth: 1, hide: p >= 1 && g.hideAt };
+    };
+    const knifeAt = (j, tt, now) => {
+      const segs = plan[j];
+      let i = segs.length - 1;
+      while (i > 0 && segs[i].t0 > tt) i--;
+      return knifeEval(j, i, tt, now);
+    };
+    const kLen = HK_KNIFE * H;
+    // điểm khóa mũi chân ở các nhịp đạp (tọa độ sân giữ nguyên khi người rời đi)
+    const steps = (D.step_events || []).map(ev => ptAt(ev.point_px, ev.frame - 1, heroAt(ev.frame)));
+    const waist = tt => { const P = heroAt(fnumAt(tt)); return { u: P.u + .02 * H, y: P.y - .47 * H, a: 90 }; };
+
+    if (move === 'dt1') {
+      // một dao bay đường cong vào tay trước khung 1, cầm suốt chiêu
+      setPlan(0, [{ k: 'orbit', t0: -1e9, t1: -170 }, { k: 'fly', t0: -170, t1: 0, to: () => ({ ...handAt(1), a: 100 }), lift: .15, hideAt: 1 },
+        { k: 'hide', t0: 0, t1: 1e9, at: tt => handAt(FR[idxAt(tt)][0]) }]);
+    } else if (move === 'dt2') {
+      // hất ba ngón: ba dao bay ra làm bậc, đứng khựng chờ mũi chân
+      [[2, 5, 0], [3, 7, 1], [4, 10, 2]].forEach(([f0, f1, k], j) => {
+        const st = steps[k], an = k === 2 ? 20 : 0, at = { u: st.u - .5 * kLen * Math.cos(an * Math.PI / 180), y: st.y + .02 * H - .5 * kLen * Math.sin(an * Math.PI / 180), a: an };
+        const used = T(D.air_steps[k]);
+        setPlan(j, [{ k: 'orbit', t0: -1e9, t1: T(f0) }, { k: 'fly', t0: T(f0), t1: T(f1) - 30, to: at, lift: .2 },
+          { k: 'hold', t0: T(f1) - 30, t1: used + 330, at, dips: [used] },
+          { k: 'fly', t0: used + 330, t1: T(22) + j * 60, to: tt => orbitAt(j, tt, performance.now()), lift: .35, ease: hkSmooth },
+          { k: 'orbit', t0: T(22) + j * 60, t1: 1e9 }]);
+      });
+    } else if (move === 'lk') {
+      // hai dao vào tay trước khi chạy, ba dao làm bậc, rồi tất cả bay về kẽ ngón tay theo đường cong
+      const held = tt => handAt(FR[idxAt(tt)][0]);
+      [0, 1].forEach(j => {
+        const up = tt => { const P = heroAt(fnumAt(tt)); return { u: P.u + (j ? .35 : -.35) * H, y: P.y - 1.25 * H, a: j ? 250 : 290 }; };
+        setPlan(j, [{ k: 'orbit', t0: -1e9, t1: T(6) + j * 60 }, { k: 'fly', t0: T(6) + j * 60, t1: T(9), to: () => ({ ...handAt(9), a: 30 }), lift: .1, hideAt: 1 },
+          { k: 'hide', t0: T(9), t1: T(49), at: held },
+          { k: 'fly', t0: T(49), t1: T(52), from: () => handAt(48), to: up, lift: .05, ease: hkOut },
+          { k: 'hold', t0: T(52), t1: T(53) + j * 40, at: up },
+          { k: 'fly', t0: T(53) + j * 40, t1: T(56), to: () => ({ ...handAt(56), a: 70 }), lift: .1, hideAt: 1 },
+          { k: 'hide', t0: T(56), t1: 1e9, at: waist }]);
+      });
+      [[2, 0, 11, 51], [3, 1, 20, 51], [4, 2, 27, 54]].forEach(([j, k, f0, cf]) => {
+        const st = steps[k], used = T(D.air_steps[k]);
+        const an = k === 2 ? 270 : (k === 1 ? 180 : 0), ar = an * Math.PI / 180;
+        const at = { u: st.u - .5 * kLen * Math.cos(ar) + (k === 2 ? -.03 * H : 0), y: st.y + (k === 2 ? 0 : .02 * H) - .5 * kLen * Math.sin(ar), a: an };
+        setPlan(j, [{ k: 'orbit', t0: -1e9, t1: T(f0) }, { k: 'fly', t0: T(f0), t1: used - 40, to: at, lift: .18 },
+          { k: 'hold', t0: used - 40, t1: T(cf - 5) + j * 50, at, dips: [used] },
+          { k: 'fly', t0: T(cf - 5) + j * 50, t1: T(cf), to: () => ({ ...handAt(cf), a: 60 }), lift: .35, hideAt: 1 },
+          { k: 'hide', t0: T(cf), t1: 1e9, at: waist }]);
+      });
+      setPlan(5, [{ k: 'orbit', t0: -1e9, t1: T(49) }, { k: 'fly', t0: T(49), t1: T(54), to: () => ({ ...handAt(54), a: 60 }), lift: .45, hideAt: 1 },
+        { k: 'hide', t0: T(54), t1: 1e9, at: waist }]);
+    } else {
+      // hút gió: sáu dao gom vào lòng tay, rồi được đặt như quân cờ, sau cùng bay về quỹ đạo
+      const ev = D.place_events;
+      ev.forEach((e, j) => {
+        const at = { ...ptAt(e.ring_px, e.frame - 1, heroAt(e.frame + .5)), a: 90 };
+        const back = T(63) + j * 55;
+        setPlan(j, [{ k: 'orbit', t0: -1e9, t1: T(2) + j * 40 }, { k: 'fly', t0: T(2) + j * 40, t1: T(9), to: () => ({ ...handAt(9), a: 90 }), lift: .08, hideAt: 1 },
+          { k: 'hide', t0: T(9), t1: T(e.release_frame), at: tt => handAt(FR[idxAt(tt)][0]) },
+          { k: 'hold', t0: T(e.release_frame), t1: back, at, still: true },
+          { k: 'fly', t0: back, t1: back + 480, to: tt => orbitAt(j, tt, performance.now()), lift: .3 },
+          { k: 'orbit', t0: back + 480, t1: 1e9 }]);
+      });
+    }
+
+    /* ===== Hiệu ứng ảnh: chọn ảnh theo thời gian, đặt theo mô tả của gói ===== */
+    const cutFist = move === 'kl' ? handAt(43) : null;
+    let openAt = null;                                       // lk: lúc sáu vết cắt mở (ms nhịp gói)
+    const place = (e, i, tt, fn, P, idx) => {
+      const hand = ptAt(D.hand[idx], idx, P);
+      const n = e.n, w = e.w[i] * (e.screen ? W : H);
+      const pv = e.pivot || [.5, .5];
+      const enemyBody = { u: E.u + eo.u, y: E.ground - .55 * E.h + eo.y };
+      switch (move + ':' + n) {
+        case 'dt1:luot_di': return { u: P.u - .02 * H, y: home.y - .02 * H, pv: [.96, .72], w };
+        case 'dt1:vong_got': return { u: P.u + .04 * H, y: home.y - .05 * H, pv, w };
+        case 'dt1:luot_ve': return { u: P.u + .02 * H, y: home.y - .02 * H, pv: [.04, .72], w };
+        case 'dt1:xa_khi': { const c = cuts[0] || { u: E.u, y: E.ground - .55 * E.h }; return { u: c.u + eo.u, y: c.y + eo.y, pv, w }; }
+        case 'dt2:buoc_khi': { const st = steps[Math.floor(i / 3)]; return { u: st.u, y: st.y + .01 * H, pv, w }; }
+        case 'dt2:ep_got': return { u: E.u - .1 * E.w + eo.u, y: E.top + .2 * E.h + eo.y, pv: [.5, .92], w };
+        case 'dt2:bui_dap': return i < 3 ? { u: E.u, y: E.ground, pv: [.5, .62], w } : { u: heroAt(22).u, y: home.y, pv: [.5, .62], w };
+        case 'lk:dap_khi': { const st = steps[Math.floor(i / 3)]; return { u: st.u, y: st.y, pv, w }; }
+        case 'lk:bui_dap': return { u: heroAt(41).u, y: home.y, pv: [.5, .62], w };
+        case 'lk:la_dat': return { u: P.u - .32 * H, y: home.y - .04 * H, pv: [.5, .7], w };
+        case 'lk:sat_goi': return { u: hand.u + .12 * H, y: hkLerp(hand.y, E.ground - .28 * E.h, .5), pv: [.97, .55], w };
+        case 'lk:qua_vai': return { u: hand.u, y: hand.y, pv: [.06, .9], w };
+        case 'lk:truot_ngua': return { u: hand.u, y: hand.y, pv: [.96, .22], w };
+        case 'lk:xoay_truc': return { u: E.u, y: E.ground - .5 * E.h, pv, w };
+        case 'lk:dap_vach': return { u: (hand.u + E.u) / 2, y: (hand.y + E.top + .2 * E.h) / 2, pv, w };
+        case 'lk:roi_doc': { const h = e.height_in_body_heights[i] * H, im = M.fx.find(x => x.n === n).img[i]; return { u: P.u, y: home.y, pv: [.5, 1], w: h * im.w / im.h }; }
+        case 'lk:khi_mo': return { u: enemyBody.u, y: enemyBody.y, pv, w };
+        case 'kl:hut_gio': return { u: hand.u, y: hand.y, pv, w };
+        case 'kl:bui_dung': { const h12 = handAt(12); return { u: h12.u, y: h12.y, pv, w }; }
+        case 'kl:la_dung': {
+          const chest = { u: E.u - .2 * E.w, y: E.top + .34 * E.h };
+          if (fn < 17) { const h15 = handAt(15); return { u: h15.u + .05 * H, y: h15.y - .07 * H, pv, w }; }
+          if (fn < 31) return { u: hand.u, y: hand.y - .02 * H, pv, w };
+          const q = hkSmooth(hkClamp((fn - 31) / 2)), h31 = handAt(31);
+          return { u: hkLerp(h31.u, chest.u, q), y: hkLerp(h31.y, chest.y, q), pv, w };
+        }
+        case 'kl:la_tach': return { u: E.u - .2 * E.w + eo.u, y: E.top + .34 * E.h + eo.y, pv, w };
+        case 'kl:tho': { const flip = E.u < P.u; return { u: P.u + (flip ? -1 : 1) * .03 * H, y: P.y - .87 * H, pv: [.02, .5], w, flip }; }
+        case 'kl:nua_la': {
+          const k = e.offset_above_hand, f0 = 64 + i, q = hkClamp(fn - f0);
+          const off = hkLerp(k[i], k[Math.min(i + 1, 2)], i < 2 ? q : 0);
+          return { u: hand.u, y: hand.y - off * H, pv, w };
+        }
+        case 'kl:luoi_thu_bay': return { u: hand.u, y: hand.y, pv: [0, .5], w };
+        case 'kl:net_cat': return { u: dir > 0 ? -home.x : home.x - W, y: cutFist.y, pv: [0, .5], w };
+        case 'kl:tra_gio': return { u: enemyBody.u, y: enemyBody.y, pv, w };
+        case 'kl:doi_gio': return { u: E.u, y: E.ground, pv, w };
+        default: return { u: P.u, y: P.y - .5 * H, pv, w };
+      }
+    };
+    const drawFx = (tt, fn, P, idx) => {
+      pools.back.begin(); pools.front.begin();
+      for (const e of M.fx) {
+        let times = e.t;
+        if (move === 'lk' && e.n === 'khi_mo') {
+          if (openAt == null) continue;
+          times = e.img.map((_, i) => openAt + i * 95);
+        }
+        let i = -1;
+        for (let k = 0; k < times.length; k++) if (tt >= times[k]) i = k;
+        if (i < 0) continue;
+        const end = e.hold_until ? (e.hold_until >= FR.length ? D.dur : T(e.hold_until + 1)) :
+          (move === 'lk' && e.n === 'khi_mo' ? openAt + 8 * 95 : e.end);
+        if (tt >= end) continue;
+        if (move === 'kl' && e.n === 'la_tach' && i === 2 && burstAt != null && tt > burstArt + 380) continue;
+        const pl = place(e, i, tt, fn, P, idx);
+        const pool = e.layer === 'behind' ? pools.back : pools.front;
+        draw(pool.take(), e.img[i], pl.u, pl.y, pl.pv, pl.w, pl.flip);
+      }
+      pools.back.end(); pools.front.end();
+    };
+
+    /* ===== Hạt rời: bụi và lá cuốn theo đường lướt, lá bụi lơ lửng khi thế giới ngừng thở ===== */
+    const parts = [];
+    const spawn = (kind, o, host = L.pFront) => {
+      const p = HK_PART[kind];
+      const el = document.createElement('img');
+      el.alt = '';
+      el.draggable = false;
+      el.src = o.gray ? p.gray : p.src;
+      el.style.cssText = 'position:absolute;left:0;top:0;pointer-events:none;max-width:none;transform-origin:50% 50%;filter:none;will-change:transform' + (o.blur ? ';filter:blur(' + o.blur + 'px)' : '');
+      el.style.width = p.w + 'px';
+      el.style.height = p.h + 'px';
+      host.append(el);
+      const q = { el, p, age: 0, life: 1, vx: 0, vy: 0, g: 0, drag: 1.6, rot: 0, vr: 0, op: 1, ...o };
+      parts.push(q);
+      return q;
+    };
+    let camDrift = { x: 0, k: 1 };
+    const stepParts = (dt, now) => {
+      for (let i = parts.length - 1; i >= 0; i--) {
+        const q = parts[i];
+        if (!q.frozen) {
+          q.age += dt;
+          q.vx *= Math.exp(-q.drag * dt); q.vy = q.vy * Math.exp(-q.drag * dt) + q.g * dt;
+          q.x += q.vx * dt; q.y += q.vy * dt; q.rot += q.vr * dt;
+        }
+        if (q.near) {                                      // nhân vật đi qua thì lá gần người khẽ xoay
+          const d = Math.hypot(q.x - heroField.x, q.y - heroField.y);
+          if (d < .45 * H) q.spin = Math.min(1, (q.spin || 0) + dt * 3);
+          if (q.spin) { q.rot += 40 * q.spin * dt; q.spin = Math.max(0, q.spin - dt * .8); }
+        }
+        if (q.age > q.life) { q.el.remove(); parts.splice(i, 1); continue; }
+        const fade = q.fadeIn ? hkClamp(q.age / q.fadeIn) : 1;
+        const op = q.op * fade * (q.life - q.age < .25 ? (q.life - q.age) / .25 : 1);
+        const k = q.size / q.p.w, px = q.layer ? camDrift.x * q.layer : 0;
+        q.el.style.transform = `translate(${(q.x + px - q.p.w / 2).toFixed(1)}px,${(q.y - q.p.h / 2).toFixed(1)}px) rotate(${q.rot.toFixed(1)}deg) scale(${k.toFixed(4)})`;
+        q.el.style.opacity = op.toFixed(3);
+      }
+    };
+    const kinds = ['bui_001', 'bui_002', 'bui_003', 'la_001', 'la_002', 'la_003'];
+    const rnd = (() => { let z = 7 + a * 31; return () => ((z = (z * 16807) % 2147483647) / 2147483647); })();
+
+    /* ===== Dải gió theo đường lướt (mảnh, thuôn hai đầu) ===== */
+    const trail = [];
+    let heroField = { x: home.x, y: home.y - .5 * H }, lastDust = 0;
+    const stepTrail = (now, P, fast) => {
+      const c = { x: X(P.u), y: P.y - .42 * H, t: now };
+      trail.push(c);
+      while (trail.length && now - trail[0].t > 170) trail.shift();
+      let len = 0;
+      for (let i = 1; i < trail.length; i++) len += Math.hypot(trail[i].x - trail[i - 1].x, trail[i].y - trail[i - 1].y);
+      if (!fast || len < .3 * H || trail.length < 3) { trailFill.setAttribute('d', ''); trailCore.setAttribute('d', ''); return len; }
+      const n = trail.length, wMax = .045 * H, up = [], dn = [];
+      for (let i = 0; i < n; i++) {
+        const p = trail[i], q = trail[Math.min(n - 1, i + 1)], o = trail[Math.max(0, i - 1)];
+        const dx = q.x - o.x, dy = q.y - o.y, l = Math.hypot(dx, dy) || 1;
+        const w = wMax * Math.sin(Math.PI * i / (n - 1)) ** .8;
+        up.push(`${(p.x - dy / l * w).toFixed(1)} ${(p.y + dx / l * w).toFixed(1)}`);
+        dn.push(`${(p.x + dy / l * w).toFixed(1)} ${(p.y - dx / l * w).toFixed(1)}`);
+      }
+      trailFill.setAttribute('d', 'M' + up.join(' L') + ' L' + dn.reverse().join(' L') + 'Z');
+      trailCore.setAttribute('d', 'M' + trail.map(p => p.x.toFixed(1) + ' ' + p.y.toFixed(1)).join(' L'));
+      return len;
+    };
+
+    /* ===== Kết liễu: thế giới ngừng thở ===== */
+    let world = null, burstAt = null, burstArt = null;
+    // Chụp sẵn cảnh (nền + địch) một lần, mất màu một lần, rồi chỉ dời / che bằng mặt nạ.
+    const snapWorld = async () => {
+      const dpr = Math.min(1.5, window.devicePixelRatio || 1);
+      const cw = Math.max(1, Math.round(W * dpr)), chh = Math.max(1, Math.round(FH * dpr));
+      const c = document.createElement('canvas');
+      c.width = cw; c.height = chh;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#5c6066';
+      ctx.fillRect(0, 0, cw, chh);
+      const bg = (getComputedStyle(cam).backgroundImage.match(/url\("?(.*?)"?\)/) || [])[1];
+      if (bg) {
+        const item = anhKho(bg);
+        await item.p;
+        if (item.im.naturalWidth) ctx.drawImage(item.im, 0, 0, cw, chh);
+      }
+      if (enemyImg && enemyImg.naturalWidth) {
+        const b = hkBox(enemyImg);
+        let flip = 1;
+        for (let el = enemyImg; el && el !== enemy.parentNode; el = el.parentElement) {
+          const tr = getComputedStyle(el).transform;
+          if (tr && tr !== 'none') { try { if (new DOMMatrixReadOnly(tr).a < 0) flip = -flip; } catch (_) { /* bỏ qua */ } }
+        }
+        ctx.save();
+        ctx.translate((b.x + b.w / 2) * dpr, 0);
+        ctx.scale(flip, 1);
+        ctx.drawImage(enemyImg, -b.w / 2 * dpr, b.y * dpr, b.w * dpr, b.h * dpr);
+        ctx.restore();
+      }
+      const g = document.createElement('canvas');
+      g.width = cw; g.height = chh;
+      const gx = g.getContext('2d');
+      gx.filter = 'grayscale(1) brightness(.9) contrast(.94)';
+      if (gx.filter && gx.filter !== 'none') gx.drawImage(c, 0, 0);
+      else {
+        const im = ctx.getImageData(0, 0, cw, chh), d = im.data;
+        for (let i = 0; i < d.length; i += 4) {
+          const y = (d[i] * .3 + d[i + 1] * .59 + d[i + 2] * .11) * .9;
+          d[i] = d[i + 1] = d[i + 2] = y;
+        }
+        gx.putImageData(im, 0, 0);
+      }
+      const g2 = document.createElement('canvas');
+      g2.width = cw; g2.height = chh;
+      g2.getContext('2d').drawImage(g, 0, 0);
+      [g, g2].forEach(x => { x.style.cssText = 'position:absolute;left:0;top:0;width:100%;height:100%'; });
+      const box = document.createElement('div');
+      box.style.cssText = 'position:absolute;inset:0;pointer-events:none;z-index:5';
+      const plate = document.createElement('div');
+      plate.style.cssText = 'position:absolute;inset:0;background:#0b0e12;visibility:hidden';
+      const top = document.createElement('div'), bot = document.createElement('div');
+      [top, bot].forEach(x => { x.style.cssText = 'position:absolute;inset:0;will-change:transform'; });
+      bot.style.visibility = 'hidden';
+      top.append(g); bot.append(g2);
+      const seam = document.createElement('div');
+      seam.style.cssText = 'position:absolute;left:0;width:100%;height:2px;background:rgba(235,250,255,.85);box-shadow:0 0 6px rgba(150,232,255,.9);visibility:hidden';
+      box.append(plate, top, bot, seam);
+      box.style.visibility = 'hidden';
+      cam.insertBefore(box, field);
+      nodes.push(box);
+      return { box, plate, top, bot, seam, gray: g, dpr };
+    };
+    const setMask = (el, m) => { el.style.maskImage = el.style.webkitMaskImage = m; };
+
+    // Lưỡi kiếm vô hình: không khí phía sau méo nhẹ theo hình lưỡi, viền có bụi mảnh.
+    let blade = null;
+    const drawBlade = (fist, len, vis) => {
+      if (!world) return;
+      if (!blade) {
+        blade = document.createElement('canvas');
+        blade.width = Math.round(W * world.dpr); blade.height = Math.round(FH * world.dpr);
+        blade.style.cssText = 'position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:7';
+        field.append(blade);
+        nodes.push(blade);
+        blade._dust = Array.from({ length: 26 }, () => [rnd(), rnd() < .5 ? -1 : 1, .4 + rnd()]);
+      }
+      const c = blade.getContext('2d'), k = world.dpr;
+      if (!vis || len < 2) { if (!blade._clear) { c.clearRect(0, 0, blade.width, blade.height); blade._clear = true; } return; }
+      blade._clear = false;
+      c.clearRect(0, 0, blade.width, blade.height);
+      const x0 = X(fist.u), y0 = fist.y, x1 = X(fist.u + len), wid = .045 * H;
+      const edge = q => [hkLerp(x0, x1, q), y0 - Math.sin(Math.PI * q) * .05 * H];
+      c.save();
+      c.scale(k, k);
+      c.beginPath();
+      for (let i = 0; i <= 16; i++) { const q = i / 16, [x, y] = edge(q); c.lineTo(x, y - wid * Math.sin(Math.PI * Math.min(1, q * 1.4)) * (1 - q * .7)); }
+      for (let i = 16; i >= 0; i--) { const q = i / 16, [x, y] = edge(q); c.lineTo(x, y + wid * .55 * Math.sin(Math.PI * Math.min(1, q * 1.4)) * (1 - q * .7)); }
+      c.closePath();
+      c.save();
+      c.clip();
+      const cx = (x0 + x1) / 2, cy = y0;
+      c.translate(cx, cy); c.scale(1.035, 1.06); c.translate(-cx + dir * .01 * H, -cy - .006 * H);
+      c.drawImage(world.gray, 0, 0, W, FH);
+      c.restore();
+      c.strokeStyle = 'rgba(235,242,246,.32)';
+      c.lineWidth = .8;
+      c.stroke();
+      c.fillStyle = 'rgba(230,236,240,.75)';
+      for (const [q, side, r] of blade._dust) {
+        const [x, y] = edge(q);
+        c.beginPath();
+        c.arc(x + (rnd() - .5) * .5, y + side * wid * (.6 + .4 * Math.sin(Math.PI * q)) * (1 - q * .7), r * Math.max(.6, H * .003), 0, 7);
+        c.fill();
+      }
+      c.restore();
+    };
+
+    // Ảnh cận cảnh: khung trượt vào từ mép, giữ màu (chỉ nhân vật giữ màu), không chớp sáng.
+    const cutins = M.cut.map(c => {
+      const box = document.createElement('div');
+      box.style.cssText = 'position:absolute;top:16%;height:62%;overflow:hidden;z-index:6;pointer-events:none;border:2px solid #d6f3ff;box-shadow:0 0 0 1px #0009,0 6px 18px #0008;background:#0b0e12;visibility:hidden';
+      const im = document.createElement('img');
+      im.src = c.src;
+      im.alt = '';
+      im.style.cssText = 'width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block';
+      box.append(im);
+      stage.append(box);
+      nodes.push(box);
+      return { ...c, box };
+    });
+    const stepCutins = (tt, now) => {
+      for (const c of cutins) {
+        const t0 = T(c.a), t1 = c.b >= FR.length ? D.dur : T(c.b + 1);
+        const on = tt >= t0 && tt < t1;
+        if (!on) { c.box.style.visibility = 'hidden'; c.side = null; continue; }
+        if (c.side == null) {
+          const hx = heroField.x / W;
+          c.side = hx < .5 ? 'right' : 'left';
+          const bw = Math.round(stage.clientWidth * (phone ? .3 : .22));
+          c.box.style.width = bw + 'px';
+          c.box.style.left = c.side === 'left' ? '3%' : '';
+          c.box.style.right = c.side === 'right' ? '3%' : '';
+        }
+        const p = Math.min(hkClamp((tt - t0) / 140), hkClamp((t1 - tt) / 140));
+        const off = (1 - hkOut(p)) * 120 * (c.side === 'left' ? -1 : 1);
+        c.box.style.visibility = '';
+        c.box.style.transform = `translateX(${off.toFixed(1)}%)`;
+      }
+    };
+    let sub = null;
+    const whisper = () => {
+      sub = document.createElement('div');
+      sub.textContent = '“Thở đi.”';
+      sub.style.cssText = 'position:absolute;z-index:8;pointer-events:none;font:italic 600 clamp(14px,2.4vw,22px) Georgia,serif;color:#eef8ff;letter-spacing:.5px;text-shadow:0 1px 4px #000c;opacity:0;transition:opacity .25s';
+      stage.append(sub);
+      nodes.push(sub);
+      const P = heroAt(56), b = cam.getBoundingClientRect(), st = stage.getBoundingClientRect(), k = b.width / (cam.offsetWidth || b.width);
+      sub.style.left = ((X(P.u) * k + b.left - st.left) - 30).toFixed(0) + 'px';
+      sub.style.top = (((P.y - 1.12 * H) * k + b.top - st.top)).toFixed(0) + 'px';
+      requestAnimationFrame(() => { if (sub) sub.style.opacity = '1'; });
+      setTimeout(() => { if (sub) sub.style.opacity = '0'; }, 1250);
+      hkWhisper('Thở đi');
+    };
+
+    /* ===== Âm thanh và sự kiện theo khung ===== */
+    const CUE = {
+      dt1: { 1: ['breath', 'cloth'], 6: ['wind'], 8: ['__contact'], 10: ['boot'], 12: ['sand'], 14: ['boot'] },
+      dt2: { 2: ['metal'], 6: ['press0'], 9: ['press1'], 12: ['press2'], 15: ['wind'], 19: ['__heel'], 21: ['cloth'], 23: ['boot'] },
+      lk: {
+        1: ['breath'], 9: ['sand'], 12: ['__contact'], 14: ['pop'], 15: ['whoosh'], 18: ['__contact'], 20: ['cloth'], 23: ['__contact'], 24: ['pop'],
+        25: ['wind'], 28: ['__contact'], 30: ['pop'], 33: ['__contact'], 38: ['whoosh'], 39: ['__contact'], 41: ['boot'], 44: ['step'],
+        51: ['tick'], 53: ['clack'], 54: ['tick'], 55: ['clack'], 56: ['tick'], 57: ['clack', '__open'], 58: ['wind']
+      },
+      kl: {
+        1: ['breath'], 3: ['breath'], 13: ['step'], 15: ['step'], 17: ['step'], 19: ['step'], 20: ['step'], 22: ['tick'], 24: ['tick'], 25: ['tick'],
+        26: ['tick'], 27: ['tick'], 29: ['tick', 'leaf'], 33: ['leaf'], 45: ['snap', '__mark'], 47: ['step'], 49: ['step'], 51: ['step'], 56: ['__whisper'],
+        59: ['__rush'], 62: ['__burst'], 64: ['step'], 66: ['leaf']
+      }
+    }[move];
+
+    /* ----- dòng thời gian: tt là ms theo nhịp gói (đã nhân tốc độ), có khựng ----- */
+    const PRE = move === 'dt1' ? 180 : 0;
+    const artEnd = D.dur;
+    const stops = [];                                        // { at (tt), left (ms thật), hold, quiet }
+    let tt = -PRE, last = performance.now(), cueDone = 0, contact = 0, clickDone = false, openedDt1 = false, heartAt = 0;
+    let kneelAt = null, tailEnd = null;
+    const isFast = fn => {
+      const a1 = motion(fn), a2 = motion(fn + .5);
+      return Math.abs(a2[0] - a1[0]) * dist + Math.abs(a2[1] - a1[1]) * H > .18 * H;
+    };
+    const stopAt = (at, hold, quiet) => stops.push({ at, left: hold, hold, quiet });
+    if (move === 'dt1') stopAt(T(17), HK_STOP.dt1);
+    if (move === 'dt2') stopAt(T(19), HK_STOP.dt2);
+    if (move === 'kl') stopAt(T(62), 80, true);             // gió ập vào, dừng 0,08 giây rồi dội ra
+
+    const handle = (n, now) => {
+      for (const cue of CUE[n] || []) {
+        if (cue === '__contact') {
+          // lướt qua: chỉ ghi đường cắt và để gió lay tóc áo, chưa có phản ứng trúng đòn
+          const i = n - 1, P = heroAt(n + .5), h = ptAt(D.hand[i], i, P);
+          const hp = ptAt(D.hand[Math.max(0, i - 1)], i - 1, heroAt(n - .5)), hn = ptAt(D.hand[Math.min(FR.length - 1, i + 1)], i + 1, heroAt(n + 1.5));
+          let ang = Math.atan2(hn.y - hp.y, Math.abs(hn.u - hp.u) + 1e-3) * 180 / Math.PI;
+          ang = hkClamp(ang, -40, 40) + (contact % 2 ? 9 : -9);
+          recordCut(h, ang, move === 'lk' ? .42 : .5);
+          contact++;
+          sway(now, move === 'lk' ? 3.5 : 4.5);
+          HK_SOUND.whoosh();
+        } else if (cue === '__heel') {
+          damage();
+          HK_SOUND.slam();
+          kicks.push([now, .02]);
+          heelAt = now;
+        } else if (cue === '__open') {
+          openAt = tt + 90 * rate;                         // tiếng "cạch" của con dao cuối, rồi cả sáu đường mở
+        } else if (cue === '__mark') {
+          recordCut({ u: E.u, y: cutFist.y }, 0, .56);       // một nhát chém duy nhất, ngang tầm nắm tay
+          sway(now, 0);
+        } else if (cue === '__whisper') whisper();
+        else if (cue === '__rush') {
+          HK_SOUND.wind();
+        } else if (cue === '__burst') {
+          burstArt = T(62);
+        } else if (cue.startsWith('press')) HK_SOUND.press(+cue.slice(5));
+        else if (HK_SOUND[cue]) HK_SOUND[cue]();
+      }
+    };
+    let heelAt = null;
+
+    // Vẽ một khoảnh khắc
+    const render = (now, dt) => {
+      const T0 = Math.max(0, tt);
+      const idx = idxAt(Math.min(T0, artEnd - 1)), fn = tt < 0 ? 1 : fnumAt(Math.min(T0, artEnd - 1));
+      const P = heroAt(fn);
+      heroField = { x: X(P.u), y: P.y - .5 * H };
+
+      // nhân vật
+      if (tt < 0) {
+        const k = s;
+        if (actor.getAttribute('src') !== HK_IDLE.src) { actor.src = HK_IDLE.src; actor.style.width = HK_IDLE.w + 'px'; actor.style.height = HK_IDLE.h + 'px'; }
+        actor.style.transform = `translate(${X(P.u).toFixed(1)}px,${P.y.toFixed(1)}px) scale(${(dir * k).toFixed(4)},${k.toFixed(4)}) translate(${-HK_IDLE.ax}px,${-HK_IDLE.ay}px)`;
+      } else {
+        const pose = M.poses[FR[idx][1] - 1], pv = D.pivot[idx];
+        if (actor.getAttribute('src') !== pose.src) { actor.src = pose.src; actor.style.width = pose.w + 'px'; actor.style.height = pose.h + 'px'; }
+        actor.style.transform = `translate(${X(P.u).toFixed(1)}px,${P.y.toFixed(1)}px) scale(${(dir * s).toFixed(4)},${s.toFixed(4)}) translate(${(-(pv[0] - pose.ox)).toFixed(1)}px,${(-(pv[1] - pose.oy)).toFixed(1)}px)`;
+      }
+      // bóng dưới chân
+      const alt = Math.max(0, (home.y - P.y) / H), sw = .5 * H * (1 - Math.min(.6, alt * .5));
+      shade.style.transform = `translate(${(X(P.u) - sw / 2).toFixed(1)}px,${(home.y - sw * .11).toFixed(1)}px) scale(${(sw / 100).toFixed(4)},${(sw * .22 / 22).toFixed(4)})`;
+      shade.style.opacity = (1 - Math.min(.8, alt * .7)).toFixed(3);
+
+      // dải gió + bụi lá cuốn theo khi lướt nhanh sát đất
+      const fast = tt >= 0 && tt < artEnd && isFast(fn) && !(move === 'kl');
+      stepTrail(now, P, fast);
+      if (fast && alt < .2 && now - lastDust > (phone ? 70 : 38)) {
+        lastDust = now;
+        const kd = rnd() < .75 ? kinds[(rnd() * 3) | 0] : kinds[3 + ((rnd() * 3) | 0)];
+        const back = trail.length > 1 ? Math.sign(trail.at(-1).x - trail[0].x) : dir;
+        spawn(kd, {
+          x: X(P.u) - back * .1 * H, y: home.y - .03 * H - rnd() * .05 * H, vx: back * (.6 + rnd() * .9) * H, vy: -(.1 + rnd() * .35) * H,
+          g: .9 * H, drag: 2.6, size: (kd.startsWith('la') ? .07 : .035 + rnd() * .03) * H, rot: rnd() * 360, vr: (rnd() - .5) * 600,
+          life: .55 + rnd() * .35, op: kd.startsWith('la') ? .95 : .7
+        }, rnd() < .5 ? L.fxBack : L.pFront);
+      }
+
+      // hiệu ứng ảnh của gói
+      if (tt >= 0) drawFx(tt, fn, P, idx);
+
+      // dao
+      knEls.forEach((el, j) => {
+        const k = knifeAt(j, tt, now);
+        if (k.hide) { el.remove(); return; }
+        const host = k.front > 0 ? L.kFront : L.kBack;
+        if (el.parentNode !== host) host.append(el);
+        hkKnifeAt(el, X(k.u), k.y, dir > 0 ? k.a : 180 - k.a, kLen, k.depth || 1);
+        el._last = { x: X(k.u), y: k.y, a: dir > 0 ? k.a : 180 - k.a };
+      });
+
+      // vết cắt, địch
+      stepCuts(now);
+      applyEnemy(now);
+      stepParts(dt / 1000, now);
+      if (cutins.length) stepCutins(tt, now);
+    };
+
+    /* ===== Bắt đầu ===== */
     shout(a, HK_NAMES[move], 1);
-    SFX.cast();
-    hkPlace(actor, clip.pose[0], base.x, base.y, k, direction);
-    field.append(actor, effect);
+    taken = hkOrbit.take(a);
+    if (taken) {
+      // dao bắt đầu đúng chỗ của vòng chờ (đổi sang tọa độ tiến)
+      const t0 = -PRE;
+      plan.forEach((segs, j) => {
+        if (segs[0].k !== 'orbit' || segs[0].t1 < t0 + 220) return;
+        const tk = taken[j];
+        segs.unshift({ k: 'fly', t0: t0 - 1, t1: t0 + 160, from: () => ({ u: dir * (tk.x - home.x), y: tk.y, a: dir > 0 ? tk.a : 180 - tk.a }), to: tt2 => orbitAt(j, tt2, performance.now()), lift: 0 });
+        segs[1].t0 = t0 + 160;
+      });
+    }
+    attacker.classList.add('hk-away');
+    render(last, 0);
     hid(attacker, 1);
     hidden = true;
-    enemy.style.transformOrigin = '50% 100%';
-    let elapsed = 0, last = performance.now(), nextHit = 0, whooshed = false;
+
+    if (fin) {
+      freezeWorld();                                        // hút gió: mọi thứ dần bất động, chụp cảnh đúng dáng đứng yên
+      world = await snapWorld();
+      if (!live()) return;
+    }
 
     await new Promise((resolve, reject) => {
-      const render = now => {
+      const loop = now => {
         try {
           if (!live() || !actor.isConnected) return resolve();
-          const delta = Math.min(50, Math.max(0, now - last));
+          const step = Math.min(50, Math.max(0, now - last));
           last = now;
-          elapsed = Math.min(duration * speed, elapsed + delta);
-          const time = elapsed / speed;
-          let i = schedule.findIndex(item => time < item.end);
-          if (i < 0) i = schedule.length - 1;
-          const slot = schedule[i];
-          // Within a hit frame the hold comes first, then the frame plays on.
-          const frame = i + 1 + hkClamp((time - slot.start - slot.hold) / HK_FRAME, 0, 1);
-
-          // Second half of a frame shows the 48 fps in-between when there is one.
-          const late = time - slot.start - slot.hold >= HK_FRAME / 2 && i < schedule.length - 1;
-          hkPlace(actor, (late && clip.poseMid[i]) || clip.pose[i], base.x, base.y, k, direction);
-
-          const [from, to] = spec.travel;
-          const travel = hkEase(hkClamp((frame - from) / (to - from), 0, 1));
-          if (travel > 0 && !whooshed) { whooshed = true; SFX.whoosh?.(); }
-          const fxAt = [hkLerp(hand.x, chest.x, travel), hkLerp(hand.y, chest.y, travel), hkLerp(k, s, travel)];
-          // Effects are always drawn at full opacity, exactly as painted (no cross-fade).
-          hkPlace(effect, (late && clip.fxMid[i]) || clip.fx[i], fxAt[0], fxAt[1], fxAt[2], direction);
-
-          const [push, lift, tilt] = hkReaction(spec.enemy, frame);
-          enemy.style.translate = (direction * Math.min(push, maxPush) * s).toFixed(2) + 'px ' + (-lift * s).toFixed(2) + 'px';
-          enemy.style.rotate = (direction * tilt).toFixed(2) + 'deg';
-          moved = true;
-
-          while (nextHit < hitFrames.length && i + 1 >= hitFrames[nextHit]) {
-            const beats = spec.hits[hitFrames[nextHit]];
-            nextHit++;
-            const finalHit = nextHit === hitFrames.length;
-            if (finalHit && kind !== 'hit') SFX.boom?.(); else SFX.hit();
-            hitStop(beats * HK_FRAME * speed, enemy);
-            if (finalHit) damage();
+          hkPlay.tt = tt;
+          const stop = stops[0];
+          if (window.hkPauseAt != null && tt >= window.hkPauseAt) {   // chỉ dùng khi chụp ảnh kiểm tra
+            render(now, 0);
+            requestAnimationFrame(loop);
+            return;
           }
-          if (time >= duration) return resolve();
-          requestAnimationFrame(render);
+          if (stop && tt >= stop.at) {
+            // khựng: thời gian của chiêu đứng yên, địch rung tắt dần (khựng im lặng thì không rung)
+            stop.left -= step;
+            jitter = stop.quiet ? 0 : Math.sin((stop.hold - stop.left) * .2) * .012 * H * Math.max(0, stop.left / stop.hold);
+            if (stop.left <= 0) { stops.shift(); jitter = 0; }
+          } else if (tt < artEnd) {
+            let next = tt + step * rate;
+            if (stop && next >= stop.at) next = stop.at;
+            const want = idxAt(Math.min(Math.max(0, next), artEnd - 1));
+            let ok = true;
+            for (let i = idxAt(Math.max(0, tt)); i <= want; i++) if (!frameReady(i)) { ok = false; break; }
+            if (ok) tt = next;                              // khung kế chưa giải mã xong thì chờ, không nhảy cóc
+          } else tt += step * rate;
+
+          // sự kiện theo khung
+          const curN = tt < 0 ? 0 : FR[idxAt(Math.min(tt, artEnd - 1))][0];
+          while (cueDone < curN && tt < artEnd) { cueDone++; handle(cueDone, now); }
+
+          // đánh thường: tiếng chốt chuôi, 0,25 giây sau vết cắt mới mở
+          if (move === 'dt1') {
+            if (!clickDone && tt >= T(17) - HK_LEAD * rate) { clickDone = true; HK_SOUND.clack(); }
+            if (!openedDt1 && tt >= T(17)) { openedDt1 = true; reveal(cuts.slice(0, 1), now, .06); HK_SOUND.hiss(); }
+          }
+          if (move === 'lk' && openAt != null && !cuts.opened && tt >= openAt) {
+            cuts.opened = true;
+            reveal(cuts, now, .085, 5);                     // sáu đường lệch nhau 5 ms (< 0,03 giây)
+            stopAt(tt + 1, HK_STOP.lk);
+          }
+          if (move === 'dt2' && heelAt != null) {
+            // gót nện: địch bị ép xuống rồi đứng lại
+            const d = now - heelAt;
+            eo.sy = 1 - .1 * Math.exp(-d / 180) * Math.min(1, d / 40);
+            eo.y = .02 * H * Math.exp(-d / 200) * Math.min(1, d / 40);
+          }
+          if (fin) stepWorld(now);
+          render(now, step);
+
+          if (tt >= artEnd) {
+            if (fin && result.fatal) {
+              // địch đứng yên thêm một nhịp, từ từ khuỵu xuống, rồi mới hiện K.O.
+              if (kneelAt == null) kneelAt = now + 420;
+              const q = hkSmooth(hkClamp((now - kneelAt) / 820));
+              eo.sy = 1 - .17 * q; eo.r = 7 * q; eo.u = .02 * H * q;
+              if (q >= 1) { kneel = true; return resolve(); }
+            } else {
+              if (tailEnd == null) tailEnd = now + HK_TAIL[move];
+              if (now >= tailEnd) return resolve();
+            }
+          }
+          requestAnimationFrame(loop);
         } catch (error) {
           reject(error);
         }
       };
-      requestAnimationFrame(render);
+      requestAnimationFrame(loop);
+    });
+
+    /* ----- phần riêng của kết liễu: mất màu, đứng yên, tách cảnh, trả gió ----- */
+    function stepWorld(now) {
+      if (!world) return;
+      const desat0 = T(10), palm = handAt(11);
+      if (tt >= desat0 && !world.started) {
+        world.started = now;
+        hideLeaves();
+        world.box.style.visibility = '';
+        // lá và bụi lơ lửng ở ba lớp xa gần
+        const n = phone ? 12 : 22;
+        for (let i = 0; i < n; i++) {
+          const layer = i % 3, kd = kinds[layer === 2 ? 3 + (i % 3) : (i % 3)];
+          const near = layer === 2;
+          spawn(near ? kinds[3 + ((i / 3) | 0) % 3] : kd, {
+            x: rnd() * W, y: FH * (.12 + rnd() * .72), size: (layer === 0 ? .025 : layer === 1 ? .045 : .085) * H * (.8 + rnd() * .5),
+            rot: rnd() * 360, life: 1e9, frozen: true, gray: true, op: layer === 0 ? .55 : layer === 1 ? .8 : .95, layer: [0, .4, 1][layer],
+            blur: near && !phone ? 1 : 0, fadeIn: .5, near: true
+          }, layer === 2 ? L.pFront : L.fxBack).age = 0;
+        }
+      }
+      if (world.started) {
+        // mất màu lan từ rìa màn hình về lòng bàn tay trong 0,6 giây
+        const p = hkClamp((now - world.started) / 600);
+        const px = X(palm.u), py = palm.y;
+        const R = Math.hypot(Math.max(px, W - px), Math.max(py, FH - py)) + 40;
+        if (!world.colorBack) {
+          if (p < 1) setMask(world.box, `radial-gradient(circle at ${px.toFixed(0)}px ${py.toFixed(0)}px, transparent ${(R * (1 - hkSmooth(p))).toFixed(0)}px, #000 ${(R * (1 - hkSmooth(p)) + 60).toFixed(0)}px)`);
+          else setMask(world.box, '');
+        }
+        // nhịp tim rất nhỏ trong đoạn lặng
+        if (tt > T(12) && tt < T(59) && now - heartAt > 1150) { heartAt = now; HK_SOUND.heart(); }
+        // máy quay trôi rất chậm để thấy chiều sâu
+        const dq = hkSmooth(hkClamp((tt - T(12)) / (T(58) - T(12)))) * (1 - hkSmooth(hkClamp((tt - T(62)) / (T(67) - T(62)))));
+        camDrift = { x: -dir * .018 * W * dq, k: 1 + .045 * dq };
+        cam.style.scale = camDrift.k.toFixed(4);
+        cam.style.translate = camDrift.x.toFixed(1) + 'px 0px';
+      }
+      // lưỡi kiếm vô hình
+      const bladeOn = tt >= T(36) && tt < T(46);
+      if (bladeOn || blade) {
+        const idx = idxAt(Math.min(tt, artEnd - 1)), P = heroAt(fnumAt(tt)), fist = ptAt(D.hand[idx], idx, P);
+        const e = M.fx.find(x => x.n === 'luoi_thu_bay');
+        let i = -1;
+        e.t.forEach((x, k) => { if (tt >= x) i = k; });
+        drawBlade(fist, (i < 0 ? 0 : e.w[i]) * H * .9, bladeOn);
+      }
+      // nhát chém: im lặng 0,5 giây rồi hai nửa khung cảnh trượt lệch nhau
+      const slideAt = T(45) + 500, cy = cutFist.y;
+      if (tt >= slideAt && !world.split) {
+        world.split = now;
+        world.plate.style.visibility = '';
+        world.bot.style.visibility = '';
+        world.top.style.clipPath = `inset(0 0 ${(FH - cy).toFixed(1)}px 0)`;
+        world.bot.style.clipPath = `inset(${cy.toFixed(1)}px 0 0 0)`;
+        world.seam.style.top = (cy - .5).toFixed(1) + 'px';
+        world.seam.style.visibility = '';
+      }
+      if (world.split && !world.closed) {
+        const q = hkOut(hkClamp((now - world.split) / 260)), off = .02 * W * q;
+        world.top.style.transform = `translateX(${(dir * off * .6).toFixed(2)}px)`;
+        world.bot.style.transform = `translateX(${(-dir * off * .4).toFixed(2)}px)`;
+      }
+      // trả gió: dội ra, màu trở lại lan từ đường chém, hai nửa khép lại, âm thanh bung ra
+      if (burstArt != null && tt > burstArt && !stops.some(x => x.at === T(62)) && !world.colorBack) {
+        world.colorBack = now;
+        burstAt = now;
+        HK_SOUND.gust();
+        thawWorld();
+        const c = cuts[0];
+        if (c) reveal([c], now, .1); else damage();
+        for (const q of parts) {
+          if (!q.frozen) continue;
+          q.frozen = false;
+          q.el.src = q.p.src;
+          const dx = q.x - X(E.u), dy = q.y - (E.ground - .5 * E.h), d = Math.hypot(dx, dy) || 1;
+          q.vx = dx / d * (1.4 + rnd()) * H; q.vy = dy / d * (1 + rnd()) * H - .3 * H; q.vr = (rnd() - .5) * 720; q.drag = 1.8;
+          q.life = q.age + .9 + rnd() * .5;
+        }
+      }
+      if (world.colorBack) {
+        const q = hkClamp((now - world.colorBack) / 110);
+        world.top.style.transform = `translateX(${(dir * .02 * W * .6 * (1 - q)).toFixed(2)}px)`;
+        world.bot.style.transform = `translateX(${(-dir * .02 * W * .4 * (1 - q)).toFixed(2)}px)`;
+        if (q >= 1) { world.closed = true; world.seam.style.visibility = 'hidden'; }
+        const r = hkClamp((now - world.colorBack) / 480), d = hkSmooth(r) * (Math.max(cy, FH - cy) + 80);
+        const a0 = Math.max(0, cy - d), a1 = Math.min(FH, cy + d);
+        setMask(world.box, `linear-gradient(to bottom, #000 0px, #000 ${(a0 - 40).toFixed(0)}px, transparent ${a0.toFixed(0)}px, transparent ${a1.toFixed(0)}px, #000 ${(a1 + 40).toFixed(0)}px, #000 100%)`);
+        if (r >= 1) world.box.style.visibility = 'hidden';
+      }
+    }
+
+    // trả dao về vòng chờ từ đúng chỗ đang bay
+    giveFrom = knEls.map((el, j) => {
+      const l = el._last;
+      if (el.isConnected && l) return l;
+      const w = waist(artEnd - 1);
+      return { x: X(w.u), y: w.y, a: 90, hidden: true };
     });
   } catch (error) {
     if (!live()) return;
     console.error('Hurri Kaine animation:', error);
     damage();
   } finally {
+    // trả lại màu, máy quay, vị trí và xóa sạch hiệu ứng, kể cả khi thoát giữa chừng
+    thawWorld();
+    attacker.classList.remove('hk-away');
     if (hidden && live() && holder.firstElementChild === original) hid(attacker, 0);
+    hkOrbit.give(a, live() ? giveFrom : null);
+    cam.style.scale = before.camScale;
+    cam.style.translate = before.camTranslate;
+    if (enemyImg) { enemyImg.style.transform = before.imgTransform; enemyImg.style.transformOrigin = before.imgOrigin; }
     if (moved) {
-      const from = { translate: enemy.style.translate || '0px 0px', rotate: enemy.style.rotate || '0deg' };
-      Object.assign(enemy.style, { translate: before.translate, rotate: before.rotate });
-      if (live()) enemy.animate([from, { translate: before.translate || '0px 0px', rotate: before.rotate || '0deg' }],
-        { duration: 280, easing: 'ease-out' }).finished.catch(() => {}).then(() => { enemy.style.transformOrigin = before.origin; });
+      const from = { translate: enemy.style.translate || '0px 0px', rotate: enemy.style.rotate || '0deg', scale: enemy.style.scale || '1 1' };
+      const to = { translate: before.translate || '0px 0px', rotate: before.rotate || '0deg', scale: before.scale || '1 1' };
+      Object.assign(enemy.style, { translate: before.translate, rotate: before.rotate, scale: before.scale });
+      // thua: giữ thế khuỵu rồi mới trả dáng trong lúc ngã hẳn
+      const fall = result.fatal && damaged;
+      if (live()) enemy.animate([from, to], { duration: fall ? 900 : 300, delay: fall ? 2000 : 0, fill: 'backwards', easing: 'ease-out' }).finished.catch(() => {})
+        .then(() => { if (live() && !fall) enemy.style.transformOrigin = before.origin; });
       else enemy.style.transformOrigin = before.origin;
     }
-    [actor, effect].forEach(img => img.remove());
+    nodes.forEach(n => n && n.remove());
     if (damaged && result.fatal && live()) showKO();
   }
 }
-
-const hkNormals = [false, false];
