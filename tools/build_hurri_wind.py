@@ -19,8 +19,8 @@ DATA = os.path.join(ROOT, 'public', 'hurri-data.js')
 MOVES = {'danh_thuong_1': 'dt1', 'danh_thuong_2': 'dt2', 'lien_kich': 'lk', 'ket_lieu': 'kl'}
 BODY = 480
 FX_DENSITY = .85            # px ảnh hiệu ứng lưu trên mỗi px tư thế
-FX_MAX = 1800
-FX_GROW = 3                 # hiệu ứng gió hiển thị to gấp ba gợi ý của gói (trừ lá và nét cắt màn hình)
+FX_MAX = 2000
+FX_GROW = 4                 # hiệu ứng gió hiển thị to gấp bốn gợi ý của gói (trừ lá và nét cắt màn hình)
 FX_KEEP = {'la_dung', 'la_tach', 'nua_la'}
 KNIFE_LEN = 280             # px chiều dài dao lưu trong ảnh (hiển thị ~0.26 thân người)
 
@@ -163,17 +163,36 @@ def main():
         data['moves'][move] = out
         print(move, len(poses), 'tư thế,', sum(len(e['files']) for e in fx), 'ảnh hiệu ứng')
 
-    # ----- vết cắt gió: 8 khung, giữ nguyên khung ô để mốc đường cắt không đổi, thu về 3/4 -----
-    cut_dir = os.path.join(src, 'vet_cat')
+    # ----- vết chém gió lưỡi liềm (vẽ bằng ChatGPT): <src>/vet_cat2/a1.png + a2.png = bộ A, b1.png + b2.png = bộ B.
+    # Mỗi tờ 1408 x 704, chia 2 x 2 ô 704 x 352 = 4 khung; mỗi bộ 8 khung. Đo ở khung 2: lưỡi liềm chạy từ x 42 tới 662,
+    # hai đầu ở y ~120, giữa cung ở y ~212; mốc neo đường cắt đặt ở y 175 (giữa dây cung và đáy cung).
+    cut_dir = os.path.join(src, 'vet_cat2')
     if os.path.isdir(cut_dir):
+        sets = []
+        for name in ('a', 'b'):
+            frames = []
+            for sheet in (name + '1.png', name + '2.png'):
+                im = Image.open(os.path.join(cut_dir, sheet)).convert('RGBA')
+                cw, chh = im.width // 2, im.height // 2
+                for r in range(2):
+                    for c in range(2):
+                        cell = im.crop((c * cw, r * chh, c * cw + cw, r * chh + chh))
+                        frames.append(save(cell, os.path.join(OUT, 'fx', 'chem_%s%d.webp' % (name, len(frames) + 1)), 86))
+            sets.append(frames)
+        data['slash'] = {'cell': [704, 352], 'line': [42, 662, 175], 'sets': sets, 'names': ['a', 'b']}
+    # ----- vết chém kết liễu mở toang trên thân (ChatGPT): <src>/vet_cat3/k1.png + k2.png, 2 x 2 ô 704 x 352, 8 khung.
+    # Đường chém thẳng ngang: x 45 -> 660, y 176 (đo trên cả 8 khung).
+    kl_dir = os.path.join(src, 'vet_cat3')
+    if os.path.isdir(kl_dir):
         frames = []
-        for sheet in ('sheet1.png', 'sheet2.png'):
-            im = Image.open(os.path.join(cut_dir, sheet)).convert('RGBA')
+        for sheet in ('k1.png', 'k2.png'):
+            im = Image.open(os.path.join(kl_dir, sheet)).convert('RGBA')
+            cw, chh = im.width // 2, im.height // 2
             for r in range(2):
                 for c in range(2):
-                    cell = im.crop((c * 1024, r * 256, c * 1024 + 1024, r * 256 + 256)).resize((768, 192), Image.LANCZOS)
-                    frames.append(save(cell, os.path.join(OUT, 'fx', 'vet_cat%d.webp' % (len(frames) + 1)), 84))
-        data['slash'] = {'cell': [768, 192], 'line': [48, 720, 96], 'v': frames}
+                    cell = im.crop((c * cw, r * chh, c * cw + cw, r * chh + chh))
+                    frames.append(save(cell, os.path.join(OUT, 'fx', 'chem_k%d.webp' % (len(frames) + 1)), 86))
+        data['slash_kl'] = {'cell': [704, 352], 'line': [45, 660, 176], 'v': frames}
 
     with open(DATA, 'w', encoding='utf-8') as f:
         f.write('// Sinh tự động bởi tools/build_hurri_wind.py, đừng sửa tay.\nconst HK_DATA = ')
