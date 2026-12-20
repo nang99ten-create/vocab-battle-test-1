@@ -291,7 +291,7 @@ async function arPlay(a, t, result, kind) {
     const worldPt = p => ({ x: mid + dir * (p[0] - 960) * wS, y: home.y + (p[1] - 930) * wS * .62 });
     // giữa trang phải của quyển sách mở (ảnh lật trang: điểm neo ở giữa đáy gáy sách)
     const pagePt = () => { const f0 = worldPt(ARD.anchors.floor), k = 2.35 * wS * AR_GROW.kl; return { x: f0.x + dir * 118 * k, y: f0.y - 112 * k }; };
-    const spinePt = () => { const f0 = worldPt(ARD.anchors.floor), k = 2.35 * wS * AR_GROW.kl; return { x: f0.x, y: f0.y - 100 * k }; };   // giữa hai trang sách
+    const spinePt = () => { const f0 = worldPt(ARD.anchors.floor), k = 2.35 * wS * AR_GROW.kl; return { x: f0.x, y: f0.y - 134 * k }; };   // giữa hai trang sách (chỗ hai trang chạm nhau)
 
     /* ===== Lớp vẽ ===== */
     const backE = arLayer(cam, null, cam.firstChild);    // sau lưng địch (nửa sau của dấu hỏi, gạch ngang)
@@ -413,7 +413,7 @@ async function arPlay(a, t, result, kind) {
         const mirror = dir < 0 && !noMirror.test(g);
         let X = p.x, Y = p.y;
         const pvM = e.pivot;
-        if (g === 'gach_chan') Y = E.ground - E.h * .04 + (pvM[1] - e.size[1] / 2) * S;   // vệt quét: tâm ngang chân địch
+        if (g === 'gach_chan') Y = E.ground - E.h * .17 + (pvM[1] - e.size[1] / 2) * S;   // vệt quét: tâm ngang chân địch
         if (fin && (g === 'cham_het' || g === 'muc_mat_troi')) { const pg = spinePt(), ip = worldPt(ARD.anchors.ink); X += pg.x - ip.x; Y += pg.y - ip.y; }
         if (g === 'gach_ngang') {
           // thanh kiếm: lùi ra xa (38-41) trong tay Ariael, rồi đâm thẳng vào địch (41-42.5)
@@ -421,7 +421,13 @@ async function arPlay(a, t, result, kind) {
           const back = f < 41 ? 1 : 1 - arSmooth(arClamp((f - 41) / 1.5));
           X -= dir * len * (.5 * back - .06 * (1 - back) * Math.sin(Math.PI * arClamp((f - 41) / 2)));
         }
-        if (g === 'dau_hoi' || g === 'gach_ngang') {
+        if (g === 'gach_ngang' && tt / FD + 1 < 42) {
+          // đang lùi: nằm sau lưng Ariael để không che người
+          const el = pools.back.take();
+          place(el, e.im, X, Y, pvM, S, mirror);
+          el.style.clipPath = '';
+          el.style.opacity = op < 1 ? op.toFixed(3) : '';
+        } else if (g === 'dau_hoi' || g === 'gach_ngang') {
           // nửa sau nằm sau lưng địch, nửa trước đè lên địch: địch thật sự nằm trong nét
           const eb2 = pools.backE.take();
           place(eb2, e.im, X, Y, pvM, S, mirror);
