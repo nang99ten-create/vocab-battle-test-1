@@ -24,13 +24,16 @@ const HK_LEAD = 250;                         // ms thật từ tiếng chốt ch
 const HK_TAIL = { dt1: 450, dt2: 420, lk: 560, kl: 250 };     // ms giữ dáng cuối cho địch hồi lại
 const HK_KNIFE = .26;                        // chiều dài dao theo chiều cao người đứng
 const HK_COLOR = '#c9f4ff';
-const HK_FX_GROW = 3;                        // hiệu ứng gió to gấp ba gợi ý của gói (trừ lá và nét cắt màn hình)
+const HK_FX_GROW = 4;                        // hiệu ứng gió to gấp bốn gợi ý của gói (trừ lá và nét cắt màn hình)
 const HK_FX_KEEP = new Set(['la_dung', 'la_tach', 'nua_la']);
 
 const hkSrc = (dir, name, v) => HK_ROOT + dir + '/' + name + '.webp?v=' + v;
 const HK_IDLE = (([w, h, ax, ay, v]) => ({ w, h, ax, ay, src: hkSrc('loop', 'idle', v) }))(HK.idle);
 const HK_PORTRAIT = hkSrc('loop', 'portrait', HK.portrait[2]);
-const slashSrc = (HK.slash ? HK.slash.v : []).map((v, i) => hkSrc('fx', 'vet_cat' + (i + 1), v));
+// hai bộ vết chém lưỡi liềm (8 khung mỗi bộ), các vết cắt dùng xen kẽ cho đỡ lặp
+const slashSets = HK.slash ? HK.slash.sets.map((set, k) => set.map((v, i) => hkSrc('fx', 'chem_' + HK.slash.names[k] + (i + 1), v))) : [];
+const slashKl = HK.slash_kl ? HK.slash_kl.v.map((v, i) => hkSrc('fx', 'chem_k' + (i + 1), v)) : [];
+const slashSrc = [...slashSets.flat(), ...slashKl];
 const HK_KN = HK.knives.map(([ang, w, h, rx, ry, , , v], i) => ({ ang, w, h, rx, ry, src: hkSrc('knife', String(i + 1), v) }));
 const HK_KNIFE_PX = 280;                     // chiều dài dao trong ảnh đã lưu
 const HK_PART = Object.fromEntries(Object.entries(HK.loose).map(([n, [w, h, v1, v2]]) =>
@@ -341,6 +344,19 @@ function hkPool(host) {
 }
 
 const hkNormals = [false, false];
+/* Vết cắt của từng nhịp lướt qua (khung chạm trong frames.json), đặt theo đúng tên động tác trong mo_ta_chieu.md.
+ * Sáu vết của Lục Phong Bộ đan chéo nhau trên thân: gối, vai, vuốt ngược, eo, vai, bổ dọc. */
+const HK_CUTS = {
+  dt1: { 8: { h: .5, ang: -10, len: .85 } },                      // Nhất Tức: lướt xuyên qua ngang eo
+  lk: {
+    12: { h: .27, ang: 6, len: .7 },                               // Sát Gối: ngang đầu gối, hướng phải
+    18: { h: .76, du: .05, ang: 212, len: .75 },                   // Qua Vai: chếch qua vai, hướng trái
+    23: { h: .42, du: -.08, ang: -60, len: .8 },                   // Trượt Ngửa: từ sát đất vuốt ngược lên
+    28: { h: .52, ang: 3, len: .7 },                               // Xoay Trục: ngang eo, hướng phải
+    33: { h: .7, du: .06, ang: 166, len: .7 },                     // Đạp Vách: ngang vai, hướng trái
+    39: { h: .5, du: -.02, ang: 90, len: .95 }                     // Rơi Dọc: từ đỉnh đầu dọc xuống sàn
+  }
+};
 // Rung sân ngắn và gọn (không chớp sáng), k là độ mạnh.
 function hkShake(k = 1) {
   const a = 9 * k, b = 4 * k;
@@ -562,42 +578,55 @@ async function hkPlay(a, t, result, kind) {
     /* ===== Vết cắt đến muộn ===== */
     const cuts = [];
     // Ghi đường cắt theo tọa độ trên người địch (tâm p, góc ang độ, dài theo thân địch).
-    const recordCut = (p, ang, lenK = .5) => {
-      const cx = hkClamp(p.u, E.u - .28 * E.w, E.u + .28 * E.w), cy = hkClamp(p.y, E.top + .14 * E.h, E.ground - .1 * E.h);
-      const half = Math.min(lenK * E.h / 2, .58 * E.w), r = ang * Math.PI / 180;
+    // Ghi một vết cắt theo thiết kế: h = độ cao trên thân địch (0 chân, 1 đỉnh đầu), du = lệch ngang theo bề rộng thân,
+    // ang = hướng chém (độ, 0 = chém về phía trước, 90 = bổ dọc xuống, 180 = chém ngược về sau), len = dài theo chiều cao địch.
+    const recordCut = ({ h, du = 0, ang, len }) => {
+      const cx = E.u + du * E.w, cy = E.ground - hkClamp(h, .08, .95) * E.h;
+      const half = len * E.h / 2, r = ang * Math.PI / 180;
       const fx0 = X(cx) - chBox.x - dir * eo.u, fy0 = cy - chBox.y - eo.y;
       const dx = Math.cos(r) * half * dir, dy = Math.sin(r) * half;
       cuts.push({ a: [fx0 - dx, fy0 - dy], b: [fx0 + dx, fy0 + dy], open: null, els: null, u: cx, y: cy });
     };
-    // Vết cắt gió (8 khung vẽ tay): khung 1-2 là đường sáng chạy hết chiều dài trong 0,06 giây, 3-7 khí xé ra hai bên,
-    // khung 8 là vết sẹo sáng còn đọng lại tới hết chiêu. Ảnh nằm ngang, game xoay theo hướng chém.
-    const SLASH = HK.slash, SL_T = [0, 30, 60, 120, 200, 290, 390, 500];
+    // Vết chém gió lưỡi liềm (8 khung vẽ tay): khung 1-2 là vệt sáng chạy hết chiều dài trong 0,06 giây, 3 bùng sáng,
+    // 4-7 nổ tung thành mảnh gió rồi tan, khung 8 là vết sẹo sáng đọng lại tới hết chiêu. Ảnh nằm ngang, game xoay theo hướng chém.
+    const SLASH = HK.slash, SL_T = [0, 30, 60, 140, 250, 370, 500, 640], SL_TK = [0, 60, 150, 260, 420, 600, 800, 1000];
     const openCut = (c, at) => {
       c.open = at;
+      c.set = cuts.indexOf(c) % slashSets.length;
+      c.kl = fin && slashKl.length > 0;                        // kết liễu: bộ vết chém mở toang riêng, to và chậm hơn
+      const G = c.kl ? HK.slash_kl : SLASH;
       const len = Math.hypot(c.b[0] - c.a[0], c.b[1] - c.a[1]);
       const el = document.createElement('img');
       el.alt = '';
       el.draggable = false;
-      el.style.cssText = 'position:absolute;left:0;top:0;max-width:none;pointer-events:none;transform-origin:0 0;visibility:hidden;filter:brightness(1.12) saturate(1.35) drop-shadow(0 0 2px rgba(8,40,70,.9)) drop-shadow(0 0 7px rgba(120,220,255,.95))';
-      el.style.width = SLASH.cell[0] + 'px';
-      el.style.height = SLASH.cell[1] + 'px';
+      el.style.cssText = 'position:absolute;left:0;top:0;max-width:none;pointer-events:none;transform-origin:0 0;visibility:hidden;filter:drop-shadow(0 0 6px rgba(120,220,255,.85))';
+      el.style.width = G.cell[0] + 'px';
+      el.style.height = G.cell[1] + 'px';
       cutHost.append(el);
-      // dài hơn thân địch một chút cho rõ, cao gấp 1,7 lần tỉ lệ ảnh để luồng khí xé ra đủ lớn
-      const show = Math.max(len, .8 * H) * 1.3, kx = show / (SLASH.line[1] - SLASH.line[0]), ky = kx * 2;
+      // dài hơn thân địch một chút cho rõ; giữ gần đúng tỉ lệ ảnh để lưỡi liềm không bị méo
+      const show = c.kl ? Math.max(len, 1.4 * H) * 2.1 : Math.max(len, 1.2 * H) * 2.3, kx = show / (G.line[1] - G.line[0]), ky = kx * (c.kl ? 1.5 : 1.35);
       const ang = Math.atan2(c.b[1] - c.a[1], c.b[0] - c.a[0]) * 180 / Math.PI;
-      const mx = (c.a[0] + c.b[0]) / 2, my = (c.a[1] + c.b[1]) / 2, cx = (SLASH.line[0] + SLASH.line[1]) / 2;
-      el.style.transform = `translate(${mx.toFixed(1)}px,${my.toFixed(1)}px) rotate(${ang.toFixed(2)}deg) scale(${kx.toFixed(4)},${ky.toFixed(4)}) translate(${-cx}px,${-SLASH.line[2]}px)`;
+      const mx = (c.a[0] + c.b[0]) / 2, my = (c.a[1] + c.b[1]) / 2, cx = (G.line[0] + G.line[1]) / 2;
+      el.style.transform = `translate(${mx.toFixed(1)}px,${my.toFixed(1)}px) rotate(${ang.toFixed(2)}deg) scale(${kx.toFixed(4)},${ky.toFixed(4)}) translate(${-cx}px,${-G.line[2]}px)`;
       c.el = el;
+      // lóe sáng tại chỗ (chỉ quanh vết chém, không chớp cả màn hình) ngay lúc vết chém bung
+      const glow = document.createElement('div');
+      const gs = show * .9;
+      glow.style.cssText = `position:absolute;left:${(mx - gs / 2).toFixed(1)}px;top:${(my - gs * .3).toFixed(1)}px;width:${gs.toFixed(1)}px;height:${(gs * .6).toFixed(1)}px;border-radius:50%;pointer-events:none;opacity:0;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(140,230,255,.55) 45%,rgba(140,230,255,0))`;
+      cutHost.prepend(glow);
+      glow.animate([{ opacity: 0, transform: 'scale(.3)' }, { opacity: 1, transform: 'scale(1)', offset: .25 }, { opacity: 0, transform: 'scale(1.5)' }],
+        { duration: 320, delay: Math.max(0, at - performance.now() + 60), easing: 'ease-out', fill: 'both' });
     };
     const stepCuts = now => {
       for (const c of cuts) {
         if (c.open == null || !c.el) continue;
         const d = now - c.open;
         if (d < 0) { c.el.style.visibility = 'hidden'; continue; }
+        const TT = c.kl ? SL_TK : SL_T;
         let f = 0;
-        while (f < 7 && d >= SL_T[f + 1]) f++;
-        if (c.f !== f) { c.f = f; c.el.src = slashSrc[f]; c.el.style.visibility = ''; }
-        c.el.style.opacity = f < 7 ? '1' : Math.max(.7, 1 - (d - SL_T[7]) / 2500).toFixed(3);
+        while (f < 7 && d >= TT[f + 1]) f++;
+        if (c.f !== f) { c.f = f; c.el.src = c.kl ? slashKl[f] : slashSets[c.set][f]; c.el.style.visibility = ''; }
+        c.el.style.opacity = f < 7 ? '1' : Math.max(.7, 1 - (d - TT[7]) / 2500).toFixed(3);
       }
     };
     // Mở các vết cắt đã ghi: đường sáng chạy 0,06 giây, khí phụt, rồi địch mới giật người.
@@ -714,12 +743,20 @@ async function hkPlay(a, t, result, kind) {
     } else {
       // hút gió: sáu dao gom vào lòng tay, rồi được đặt như quân cờ, sau cùng bay về quỹ đạo
       const ev = D.place_events;
+      // Sáu dao vây kín địch thành một vòng sáu cạnh, mũi đều chĩa vào tâm thân địch ("thế cờ" đã khóa).
+      // Đặt lần lượt theo đường Hurri đi vòng: phía trước -> trước trên -> sau trên -> phía sau -> sau dưới -> trước dưới.
+      // Dao rời tay đúng chỗ tay vừa đặt (ring_px trong frames.json) rồi trôi nhẹ về ô của nó trong vòng.
+      const C = { u: E.u, y: E.ground - .55 * E.h }, rx = Math.max(.75 * E.w, .42 * H), ry = .5 * E.h;
+      const slotDeg = [180, 240, 300, 0, 60, 120];
       ev.forEach((e, j) => {
-        const at = { ...ptAt(e.ring_px, e.frame - 1, heroAt(e.frame + .5)), a: 90 };
-        const back = T(63) + j * 55;
+        const th = slotDeg[j] * Math.PI / 180;
+        const pu = C.u + Math.cos(th) * rx, py = C.y + Math.sin(th) * ry;
+        const at = { u: pu, y: py, a: slotDeg[j] + 180 };        // vòng chuôi nằm trên vòng, lưỡi chĩa vào trong
+        const rel = T(e.release_frame), back = T(63) + j * 55;
         setPlan(j, [{ k: 'orbit', t0: -1e9, t1: T(2) + j * 40 }, { k: 'fly', t0: T(2) + j * 40, t1: T(9), to: () => ({ ...handAt(9), a: 90 }), lift: .08, hideAt: 1 },
-          { k: 'hide', t0: T(9), t1: T(e.release_frame), at: tt => handAt(FR[idxAt(tt)][0]) },
-          { k: 'hold', t0: T(e.release_frame), t1: back, at, still: true },
+          { k: 'hide', t0: T(9), t1: rel, at: tt => handAt(FR[idxAt(tt)][0]) },
+          { k: 'fly', t0: rel, t1: rel + 260, from: () => ({ ...ptAt(e.ring_px, e.frame - 1, heroAt(e.frame + .5)), a: 90 }), to: at, lift: .06 },
+          { k: 'hold', t0: rel + 260, t1: back, at, still: true },
           { k: 'fly', t0: back, t1: back + 480, to: tt => orbitAt(j, tt, performance.now()), lift: .3 },
           { k: 'orbit', t0: back + 480, t1: 1e9 }]);
       });
@@ -730,7 +767,7 @@ async function hkPlay(a, t, result, kind) {
     let openAt = null;                                       // lk: lúc sáu vết cắt mở (ms nhịp gói)
     const place = (e, i, tt, fn, P, idx) => {
       const hand = ptAt(D.hand[idx], idx, P);
-      const n = e.n, w = e.screen ? e.w[i] * W : Math.min(e.w[i] * H * (HK_FX_KEEP.has(e.n) ? 1 : HK_FX_GROW), 1.35 * W);
+      const n = e.n, w = e.screen ? e.w[i] * W : Math.min(e.w[i] * H * (HK_FX_KEEP.has(e.n) ? 1 : HK_FX_GROW), 1.7 * W);
       const pv = e.pivot || [.5, .5];
       const enemyBody = { u: E.u + eo.u, y: E.ground - .55 * E.h + eo.y };
       switch (move + ':' + n) {
@@ -778,6 +815,8 @@ async function hkPlay(a, t, result, kind) {
       pools.back.begin(); pools.front.begin();
       for (const e of M.fx) {
         let times = e.t;
+        // khí phụt xám của gói (xa_khi, khi_mo) đã thay bằng đoạn nổ gió trong bộ vết chém lưỡi liềm
+        if (e.n === 'xa_khi' || e.n === 'khi_mo') continue;
         if (move === 'lk' && e.n === 'khi_mo') {
           if (openAt == null) continue;
           times = e.img.map((_, i) => openAt + i * 95);
@@ -1050,11 +1089,7 @@ async function hkPlay(a, t, result, kind) {
       for (const cue of CUE[n] || []) {
         if (cue === '__contact') {
           // lướt qua: chỉ ghi đường cắt và để gió lay tóc áo, chưa có phản ứng trúng đòn
-          const i = n - 1, P = heroAt(n + .5), h = ptAt(D.hand[i], i, P);
-          const hp = ptAt(D.hand[Math.max(0, i - 1)], i - 1, heroAt(n - .5)), hn = ptAt(D.hand[Math.min(FR.length - 1, i + 1)], i + 1, heroAt(n + 1.5));
-          let ang = Math.atan2(hn.y - hp.y, Math.abs(hn.u - hp.u) + 1e-3) * 180 / Math.PI;
-          ang = hkClamp(ang, -40, 40) + (contact % 2 ? 9 : -9);
-          recordCut(h, ang, move === 'lk' ? .42 : .5);
+          recordCut(HK_CUTS[move][n]);
           contact++;
           sway(now, move === 'lk' ? 3.5 : 4.5);
           HK_SOUND.whoosh();
@@ -1067,7 +1102,7 @@ async function hkPlay(a, t, result, kind) {
         } else if (cue === '__open') {
           openAt = tt + 90 * rate;                         // tiếng "cạch" của con dao cuối, rồi cả sáu đường mở
         } else if (cue === '__mark') {
-          recordCut({ u: E.u, y: cutFist.y }, 0, .56);       // một nhát chém duy nhất, ngang tầm nắm tay
+          recordCut({ h: (E.ground - cutFist.y) / E.h, ang: 0, len: 1 });   // một nhát chém duy nhất, ngang tầm nắm tay
           sway(now, 0);
         } else if (cue === '__whisper') whisper();
         else if (cue === '__rush') {
@@ -1194,11 +1229,11 @@ async function hkPlay(a, t, result, kind) {
           // đánh thường: tiếng chốt chuôi, 0,25 giây sau vết cắt mới mở
           if (move === 'dt1') {
             if (!clickDone && tt >= T(17) - HK_LEAD * rate) { clickDone = true; HK_SOUND.clack(); }
-            if (!openedDt1 && tt >= T(17)) { openedDt1 = true; reveal(cuts.slice(0, 1), now, .1, 5, .8); HK_SOUND.hiss(); }
+            if (!openedDt1 && tt >= T(17)) { openedDt1 = true; reveal(cuts.slice(0, 1), now, .15, 5, 1.2); HK_SOUND.hiss(); }
           }
           if (move === 'lk' && openAt != null && !cuts.opened && tt >= openAt) {
             cuts.opened = true;
-            reveal(cuts, now, .14, 5, 1.4);                  // sáu đường lệch nhau 5 ms (< 0,03 giây)
+            reveal(cuts, now, .2, 5, 1.8);                  // sáu đường lệch nhau 5 ms (< 0,03 giây)
             stopAt(tt + 1, HK_STOP.lk);
           }
           if (move === 'dt2' && heelAt != null) {
@@ -1299,7 +1334,7 @@ async function hkPlay(a, t, result, kind) {
         HK_SOUND.gust();
         thawWorld();
         const c = cuts[0];
-        if (c) reveal([c], now, .16, 5, 1.6); else damage();
+        if (c) reveal([c], now, .22, 5, 2); else damage();
         for (const q of parts) {
           if (!q.frozen) continue;
           q.frozen = false;

@@ -31,7 +31,7 @@ const SHOTS = process.env.SHOTS;
             r.bodies = Math.max(r.bodies, imgs.length);
             const hp = document.querySelector('#h' + r.t).style.width;
             if (hp !== r.hp0 && r.hpAt == null) r.hpAt = now;
-            const lines = [...document.querySelectorAll('#c' + r.t + ' img[src*="vet_cat"]')].filter(i => i.style.visibility !== 'hidden');
+            const lines = [...document.querySelectorAll('#c' + r.t + ' img[src*="/fx/chem_"]')].filter(i => i.style.visibility !== 'hidden');
             if (lines.length && r.lineAt == null) r.lineAt = now;
             if (r.t0 == null && imgs.length) r.t0 = now;
             if (imgs.length) r.t1 = now;
