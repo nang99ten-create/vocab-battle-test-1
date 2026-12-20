@@ -9,7 +9,7 @@ cho đúng những cặp khung mà game thật sự chuyển qua, rồi game t�
    (diện tích, độ nhoè, bóng ma) và **loại cặp hỏng**. Chỉ cặp đạt điểm ≥ 0.5 mới được dùng.
 3. Game đọc kết quả:
    - `public/sxmid.js` + `sprites/*/mid_*.webp` → engine SX (Naruto, Hùng, Eren, Sasuke Susanoo)
-   - `public/middata.js` + `sprites/*/mid/*.webp` → Luffy, Duy, Lux, Yeti, Selina, bộ phát cũ `actor()`
+   - `public/middata.js` + `sprites/*/mid/*.webp` → Luffy, Duy, Lux, Yeti, bộ phát cũ `actor()`
    - `public/macda-mid.js` + `sprites/macda/char/mid_*.webp` → Mặc Dạ
 4. Không có khung giữa (hoặc ảnh chưa tải xong) thì game chạy y như cũ. Muốn tắt: để `window.MIDDATA={}`, `window.SXMID={}`, `window.MACDAMID=null`.
 
@@ -34,17 +34,14 @@ python3 tools/build_macda_mids.py --pairs macda_pairs.json  --qa-dir qa/
 - Trúng đòn: engine dừng đồng hồ 34 ms (đòn thường) / 64 ms (đòn mạnh) và tạm dừng hoạt ảnh rung của đối thủ.
 - Canvas giới hạn ≤ 2.6 megapixel; chặn `dt` 66 ms thay vì 50 ms để máy yếu không bị giãn thời gian quá.
 
-## Selina: hoá hình / vụ nổ từ video (chuỗi khung RGBA)
-Bốn đoạn của Selina không dùng ảnh rời mà là chuỗi khung cắt từ 4 video tham chiếu (nền đen):
-`tr` hoá hình (kết liễu), `fb` vụ nổ kết liễu, `fs` lông vũ hoá cánh-kiếm (liên kích), `cb` vụ nổ liên kích.
-```bash
-python3 tools/build_selina_fx.py --src-dir <thư mục chứa 4 mp4>      # ghi sprites/thienthan/fx/<chuỗi>/NN.webp + public/ttseq.js
-```
-- Script xoá dấu ✦ của video, mờ 4 mép khung (hiệu ứng không bị cắt vạch), trừ mức đen nền rồi đổi nền đen thành alpha.
-  Bảng `SEQ` trong script quyết định khung nào được giữ (bước nhảy riêng từng đoạn). `public/ttseq.js` là file sinh ra.
-- Game (public/thienthan.js): `ttSeq` vẽ lên canvas, hoà tuyến tính hai khung liền kề; `ttClock` là đồng hồ chung của một đoạn
-  (dừng khi trúng đòn) và gắn sát thương / âm thanh / rung màn hình đúng vào khung đang chiếu. Âm thanh trong video KHÔNG dùng.
-- Bố cục kết liễu tính trước cú phóng máy quay 1.3 lần của đòn cuối để vụ nổ và cánh không tràn khỏi sân.
+## Selina "Sức nặng của lông vũ" (gói selina.zip + selina_bo_sung_20.zip)
+
+- Dựng ảnh: chép ảnh bổ sung vào thư mục gói rồi `python3 tools/build_selina.py --src <thư mục selina>` → `sprites/selina/{loop,pose,fx,part}` và `public/sldata.js`.
+  Gói vẽ 1:1 trên sân mẫu 1920 × 1080: tư thế đặt mốc `ban_chan` ở `chan_tren_san`, hiệu ứng đặt TÂM ẢNH ở `vi_tri`; bộ cán cân dùng `ti_le` + mốc trong `can_can`.
+- Code: `public/selina.js` (cờ `tt`, hàm `ttPlay`). Chỉnh nhanh ở đầu tệp: `SL_SPEED`, `SL_STOP` (khựng, `1` = im lặng), `SL_GROW`.
+- Liên kích: bảy bậc (`steps`) hất địch lên theo điểm va chạm, giữ hình bậc dưới chân tới khung 58; khung 54 nện xuống.
+- Kết liễu: kén cánh, mây tách, cán cân dựng bằng code từ miếng rời (cột, đòn quay theo `goc_do`, xích, mặt sau / vành trước đĩa), địch đứng trên đĩa phải, lông vũ trên đĩa trái, Selina khổng lồ + bình minh (43-56), ảnh cận A/B/C (37/49/63), phụ đề "Đã cân xong".
+- Kiểm tra: `SHOTS=<thư mục> node tools/tests/selina-browser-test.cjs`.
 
 ## Nyxaria: idle động từ video + tư thế + vết chém (đòn thường)
 Nyxaria dùng bộ phát DOM kiểu Selina (`nxActor` trong public/nyxaria.js, nhân bản từ `ttActor`) – không có engine mới.
