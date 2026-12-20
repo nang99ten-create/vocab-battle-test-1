@@ -20,9 +20,9 @@ const SL_UNIT = 400 / SLD.idle.img[3];        // đơn vị game / px ảnh đ�
 const SL_NAMES = { dt1: 'Nhất Vũ!', dt2: 'Dực Nhận!', lk: 'THẤT ÂM THIÊN GIAI!', kl: 'CÁN CÂN KHẢI HUYỀN' };
 const SL_SPEED = { dt1: .62, dt2: .62, lk: .64, kl: .66 };
 // kết liễu chậm hơn ở đoạn biến hình (1-24) và lúc cán cân xuất hiện (25-40) để người chơi kịp ngắm
-const SL_SLOW = { kl: [[1, 24, .26], [25, 40, .28], [41, 56, .36], [57, 72, .4]] };
-const SL_LINGER = { dt1: 3, dt2: 3, lk: 3, kl: 9 };
-const SL_FADE_IN = { dt1: 1, dt2: 1, lk: 1.5, kl: 3 };   // số khung để hiệu ứng hiện dần   // mỗi hiệu ứng giữ thêm vài khung (mờ dần) sau ảnh cuối
+const SL_SLOW = { kl: [[1, 24, .4], [25, 40, .42], [41, 56, .48], [57, 72, .52]] };
+const SL_LINGER = { dt1: 3, dt2: 3, lk: 3, kl: 7 };
+const SL_FADE_IN = { dt1: 1, dt2: 1, lk: 1.5, kl: 2.5 };   // số khung để hiệu ứng hiện dần   // mỗi hiệu ứng giữ thêm vài khung (mờ dần) sau ảnh cuối
 // hố áp lực / cú nện: điểm trên ảnh gốc (giữa mặt đĩa) đặt đúng chân địch, thay cho tâm ảnh
 const SL_GROUND_PV = { ho_ap_luc: 650, ep_dat: 660 };
 const SL_GROW = 1.2;                          // hiệu ứng cỡ vừa (≤ 900 px gốc) to thêm; hiệu ứng toàn cảnh giữ nguyên
@@ -30,7 +30,7 @@ const SL_STOP = {
   dt1: { 13: [270] },
   dt2: { 14: [250] },
   lk: { 11: [150], 15: [150], 20: [150], 24: [150], 29: [160], 33: [170], 38: [220], 54: [340] },
-  kl: { 37: [320], 40: [320, 1], 41: [300], 49: [320], 55: [280, 1], 60: [300], 63: [340], 64: [420] }
+  kl: { 37: [300], 40: [220, 1], 41: [260], 49: [300], 55: [240, 1], 60: [260], 63: [320], 64: [380] }
 };
 const SL_CUT = { 37: 0, 49: 1, 63: 2 };     // ảnh cận A / B / C (khung -> thứ tự)
 // Vài ảnh trong gói vẽ to hơn cỡ dùng trên sân mẫu: hệ số chỉnh theo mắt (đĩa cán cân dùng ti_le của bộ cán cân)
@@ -321,7 +321,7 @@ async function ttPlay(a, t, result, kind) {
         const nearEnemy = !fin && !step && e.pos[0] >= 1150;
         const pos = scene ? scenePt(e.pos) : nearEnemy ? enemyPt(e.pos) : heroPt(e.pos);
         const S0 = scene ? u : nearEnemy ? Math.max(g, gE * .9) : g;
-        const pool = /^(ho_ap_luc|ep_dat|binh_minh|tan_bac)/.test(e.n) || step ? pools.back : /^(phu_long)/.test(e.n) ? pools.top : pools.front;
+        const pool = /^(ho_ap_luc|ep_dat|binh_minh|tan_bac|tach_may)/.test(e.n) || step ? pools.back : /^(phu_long)/.test(e.n) ? pools.top : pools.front;
         if (/^phu_long/.test(e.n)) {
           // chiếc lông lớn phủ lên người địch (theo vị trí và cỡ thật của địch)
           const im = M.fx[e.n], b = slBox(enemyImg || enemy);
@@ -554,9 +554,11 @@ async function ttPlay(a, t, result, kind) {
       actor.style.visibility = giantNow ? 'hidden' : '';
       if (pose) {
         if (actor.getAttribute('src') !== pose.src) { actor.src = pose.src; actor.style.width = pose.w + 'px'; actor.style.height = pose.h + 'px'; }
-        let sp = heroPt(fr.stage);
+        // vị trí trôi mượt giữa hai khung (lúc bay lên mây chân không nhảy bậc)
+        const nx = FR[Math.min(fi + 1, nF - 1)].stage, fr0 = (tt % FD) / FD;
+        let sp = heroPt([slLerp(fr.stage[0], nx[0], fr0), slLerp(fr.stage[1], nx[1], fr0)]);
         if (fin && frameNo <= 12) { const q = slSmooth(slClamp((f - 1) / 11)); sp = { x: slLerp(home.x, sp.x, q), y: sp.y }; }
-        slPlace(actor, pose, sp.x, sp.y, fr.foot, g, dir < 0);
+        slPlace(actor, pose, sp.x, sp.y, fr.foot, g * (fr.n || 1), dir < 0);   // n: chuẩn hóa các tư thế gói vẽ to hơn
       }
       drawFx(fi, frameNo);
       if (move === 'lk') eo.y = -liftAt(f) * gE;

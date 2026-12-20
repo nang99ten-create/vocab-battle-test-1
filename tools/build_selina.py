@@ -46,6 +46,20 @@ def job(args):
     return [bb[0], bb[1], c.width, c.height, round(k, 5), save(c, dst, q), im.width, im.height]
 
 
+REF_BODY = 421          # hào quang -> bàn chân của tư thế thường (Nhất Vũ)
+
+
+def alpha_foot(path):
+    """Mốc bàn chân ước lượng từ ảnh (cho các khung bổ sung chưa có mốc): giữa hàng điểm thấp nhất."""
+    im = Image.open(path).getchannel('A')
+    w, h = im.size
+    px = im.load()
+    bot = max((y for y in range(h - 1, -1, -1) for x in range(0, w, 4) if px[x, y] > 160), default=h - 1)
+    xs = [x for y in range(max(0, bot - 25), bot + 1) for x in range(0, w, 2) if px[x, y] > 160]
+    xs.sort()
+    return [(xs[len(xs) // 2] + 33) if xs else w // 2, bot - 2]
+
+
 def set_chon(name, path):
     """Đổi mã phiên bản ảnh thẻ chọn trong index.html để máy người chơi tải ảnh mới."""
     s = open(INDEX, encoding='utf-8').read()
@@ -121,6 +135,8 @@ def main():
                     fxjobs[name] = pool.submit(job, (os.path.join(src, p), os.path.join(OUT, 'fx', m + '_' + name + '.webp'), FX_MAX, 78))
                 fx.append({'n': name, 'pos': e['vi_tri']})
             mo = f.get('moc_anh') or (frames[-1] if frames else {})      # khung bổ sung chưa có mốc: dùng mốc khung trước
+            if not f.get('moc_anh') and have(f['nhan_vat']['tep']):
+                mo = {**mo, 'ban_chan': alpha_foot(os.path.join(src, f['nhan_vat']['tep']))}
             mo = {'ban_chan': mo.get('ban_chan', mo.get('foot')), 'dau_ngon_tay': mo.get('dau_ngon_tay', mo.get('finger')),
                   'tam_hao_quang': mo.get('tam_hao_quang', mo.get('halo'))}
             fr = {'foot': mo['ban_chan'], 'stage': f['chan_tren_san'], 'finger': mo['dau_ngon_tay'],
@@ -139,6 +155,13 @@ def main():
             pjobs.append(pj)
         for fr, pj in zip(frames, pjobs):
             fr['img'] = pj.result() if pj else None
+        # Gói vẽ một số tư thế (ô 1128 px) to hơn tư thế thường ~1,38 lần: chuẩn hóa theo chiều cao
+        # hào quang -> bàn chân để Selina không đột ngột to ra giữa chiêu.
+        prev = None
+        for fr in frames:
+            body = fr['foot'][1] - fr['halo'][1] if fr['foot'] and fr['halo'] else prev
+            prev = body or prev
+            fr['n'] = round(min(1.2, max(.6, REF_BODY / body)), 4) if body else 1
         mv = {'name': c['ten'], 'hits': c['khung_trung_don'], 'frames': frames,
               'fx': {k: v.result() for k, v in fxjobs.items()}, 'extra': {k: v.result() for k, v in extra.items()}}
         if 'bac_thang' in c:

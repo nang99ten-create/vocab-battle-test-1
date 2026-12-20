@@ -19,18 +19,15 @@
 const AR_ROOT = '/sprites/ariael/';
 const AR_UNIT = .86;                          // đơn vị game trên mỗi px ảnh tư thế (đứng cao ~398 như bản cũ)
 const AR_NAMES = { dt1: 'Thánh Thư Trùy!', dt2: 'Ấn Thư!', lk: 'THÁNH PHÁP CHẤM CÂU!', kl: 'TRANG CUỐI CÙNG' };
-const AR_SPEED = { dt1: .52, dt2: .52, lk: .36, kl: .34 };     // 1 = 24 khung/giây như gói
+const AR_SPEED = { dt1: .52, dt2: .52, lk: .45, kl: .34 };     // 1 = 24 khung/giây như gói
 // kết liễu chậm thêm ở từng đoạn kể chuyện để người chơi kịp hiểu (khung đầu, khung cuối, tốc độ)
 const AR_SLOW = { kl: [[1, 12, .3], [13, 25, .24], [26, 42, .3], [43, 50, .26], [51, 60, .3], [61, 72, .36]] };
-const AR_GROW = { dt1: 1.6, dt2: 1.6, lk: 1.6, kl: 1.22 };      // độ to hiệu ứng so với gợi ý của gói
+const AR_GROW = { dt1: 1.6, dt2: 1.6, lk: 2.05, kl: 1.22 };      // độ to hiệu ứng so với gợi ý của gói
 const AR_GROW_BOOK = 1.4;                     // riêng quyển sách / con dấu: to hơn một chút thôi
-const AR_FADE_IN = { dt1: 1.6, dt2: 1.6, lk: 3, kl: 3 };   // số khung để một vật thể hiện dần (mờ -> rõ, nhỏ -> đúng cỡ)
+const AR_FADE_IN = { dt1: 1.6, dt2: 1.6, lk: 2.2, kl: 3 };   // số khung để một vật thể hiện dần (mờ -> rõ, nhỏ -> đúng cỡ)
 const AR_LINGER = { dt1: 3, dt2: 3, lk: 7, kl: 7 };      // vật thể vừa hết còn giữ thêm vài khung, mờ dần
 // chú thích từng bước để người chơi hiểu ý tưởng: dấu câu nào viết ra thì thành sự thật
 const AR_NOTE = {
-  lk: { 2: ['✒', 'Ariael viết dấu câu — dấu nào viết ra cũng thành sự thật'], 7: ['_', 'Gạch chân: quét ngã dưới chân'], 15: ['?', 'Dấu hỏi: móc eo, kéo lên trời'],
-    24: ['( )', 'Ngoặc đơn: kẹp chặt hai bên'], 33: [',', 'Dấu phẩy: ngắt nhịp, mọi thứ đứng yên'], 38: ['—', 'Gạch ngang: xuyên qua người'],
-    46: ['!', 'Chấm than: nện thẳng xuống đất'] },
   kl: { 1: ['📖', 'Ariael mở sách: “Ngày xửa ngày xưa…”'], 13: ['📜', 'Chiến trường hóa trang sách — kẻ địch thành nhân vật giấy'],
     26: ['✎', 'Xóa chân tháp — nhân vật rơi xuống'], 33: ['↘', 'Nghiêng trang — nhân vật trượt qua từng dòng'],
     43: ['↺', 'Lật trang — nhân vật bị khép vào trang sách'], 51: ['✒', 'Gom các từ đã học, viết dấu chấm hết'], 61: ['▮', 'Khép sách lại'] }
@@ -396,6 +393,7 @@ async function arPlay(a, t, result, kind) {
         // ngoặc đơn: mục tiêu to thì nới hai ngoặc cho khe giữa đủ rộng
         if (g === 'dau_phay') S *= 1.9;
         if (g === 'ngoac_don' && e.target_gap) { const gap = e.target_gap[2] * e.size[0] * S; if (gap < E.w * 1.05) S *= Math.min(1.7, E.w * 1.05 / gap); }
+        if (!fin) S = Math.min(S, FH * .78 / (e.im.h / e.im.k));      // không cao quá khung cảnh
         const mirror = dir < 0 && !noMirror.test(g);
         const X = p.x, Y = p.y, pvM = e.pivot;
         if (g === 'dau_hoi' || g === 'gach_ngang') {

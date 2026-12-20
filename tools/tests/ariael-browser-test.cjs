@@ -16,7 +16,8 @@ const PLAN = [
 (async () => {
   const b = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined, headless: true, args: ['--no-sandbox'] });
   try {
-    for (const viewport of [{ width: 1366, height: 810 }, { width: 390, height: 844 }]) {
+    const VIEWS = [{ width: 1366, height: 810 }, { width: 390, height: 844 }].filter(v => !process.env.DESK || v.width > 1000);
+    for (const viewport of VIEWS) {
       const p = await b.newPage({ viewport });
       const errors = [], failed = [];
       p.on('pageerror', e => errors.push(String(e)));
@@ -44,7 +45,7 @@ const PLAN = [
           await p.evaluate(() => { const i = CHS.findIndex(c => c.n === 'Ariael'); setChar(0, 0); setChar(1, i); chs = [0, i]; });
           await p.waitForTimeout(1500);
         }
-        for (const [kind, move, word, shots] of PLAN) {
+        for (const [kind, move, word, shots] of PLAN.filter(x => !process.env.MOVES || process.env.MOVES.split(',').includes(x[1]))) {
           const t = 1 - side;
           await p.evaluate(([move, word, side]) => {
             window.__r = { pose: new Set(), bodies: 0, t0: null };
