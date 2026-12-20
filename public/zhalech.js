@@ -286,7 +286,7 @@ ZHFIN.freeze=[150,160,160,180,230,420];       // kết liễu: khựng thật �
 // file thu nhỏ hơn hẳn các tiếng khác: nâng âm lượng lúc phát (không sửa file)
 const ZH_GAIN={butterflies:8,needlehit:8,sigilburst:8,bladespin:6.24,vortex:5.69,clawrake:2.21,needlethrust:2.02,ringfade:2.48,smokefade:2.11};
 // 1 file bị hỏng khi gửi (chờ gửi lại): tạm chưa phát. Có file thì xoá tên khỏi đây.
-const ZH_MISSING=new Set(['crescentsweep']);
+const ZH_MISSING=new Set([]);
 const zhSnd=n=>'/sprites/audio/zhalech/zhalech-'+n+'.mp3?v=1';
 let zhSndAt=0;
 const zhSound=n=>{if(ZH_MISSING.has(n))return false;try{if(SND.play(zhSnd(n),{gain:ZH_GAIN[n]||1})){zhSndAt=performance.now();return true}}catch(_){}return false};

@@ -46,7 +46,7 @@ const NX3_VOICE_FIN=42;                       // "Ngồi yên nào... Đêm vĩn
 // file thu nhỏ hơn hẳn các tiếng khác: nâng âm lượng lúc phát (không sửa file)
 const NX3_GAIN={blades:2.82,rosebloom:3.55,shadowgather:2.48,shards:2.09,thornrain:5.13};
 // 3 file bị hỏng khi gửi (chờ gửi lại): tạm chưa phát, nhịp đó dùng tiếng cũ. Có file thì xoá tên khỏi đây.
-const NX3_MISSING=new Set(['slash','sink','drag']);
+const NX3_MISSING=new Set([]);
 const nxSnd=n=>'/sprites/audio/nyxaria/nyxaria-'+n+'.mp3?v=1';
 const nxLoadSounds=()=>{try{const set=new Set(['cutin']);Object.values(NX3_SFX).forEach(o=>{Object.values(o.fx||{}).forEach(n=>set.add(n));[...(o.pose||[]),...(o.ev||[])].forEach(x=>set.add(x[1]))});set.forEach(n=>{if(!NX3_MISSING.has(n))SND.load(nxSnd(n))})}catch(_){}};
 let nxSndAt=0;
