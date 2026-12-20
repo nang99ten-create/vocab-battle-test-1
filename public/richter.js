@@ -1,24 +1,22 @@
 /* =====================================================================
- *  RICHTER – chàng cao bồi áo poncho, sức mạnh nguyên tố THỔ (số 13). Không có dạng tiến hoá.
- *  Ảnh ở /sprites/richter/ ; số đo ở public/rcdata.js (sinh bởi tools/build_richter.py, đừng sửa tay).
- *  Đòn riêng: 2 ĐÒN THƯỜNG (n1..n6, m1..m6), LIÊN KÍCH, KẾT LIỄU (z01..z32 + hiệu ứng e1..e24, ở richter-fin.js).
- *  Hiệu ứng chiêu là ảnh RIÊNG (không có nhân vật) nên hiện ngay trên người kẻ địch:
- *   s1..s6 gai đá trồi lên   g1..g6 tảng đá tụ lại rồi bay   x1..x6 vụ nổ đá   k1..k6 cột đá trồi lên
- *
- *  LIÊN KÍCH "Địa Chấn Liên Hoàn" (8 nhịp):
- *   A a1..a6  đập tay xuống đất -> vệt nứt chạy tới kẻ địch -> GAI ĐÁ đâm lên dưới chân (2 nhịp)
- *   B b1..b6  nâng hai tay -> TẢNG ĐÁ tụ trên đầu -> ngả người lấy đà -> NÉM -> đá bay -> NỔ (1 nhịp)
- *   C c1..c6  đứng tấn, đẩy chưởng trái phải liên tục -> mỗi chưởng bắn một viên đá -> nổ nhỏ (4 nhịp)
- *   MỞ ĐẦU h1..h6 kéo mũ, siết nắm đấm, đấm vào lòng bàn tay, úp tay xuống đất
- *   D d1..d6  co gối, giậm chân, giơ hai nắm đấm, ĐẤM ĐẤT -> CỘT ĐÁ khổng lồ trồi lên dưới kẻ địch (nhịp cuối + KO) -> về thế thủ
- *  Richter đứng tại chỗ suốt đòn; chân neo theo (ax,gy) của từng tư thế -> không trượt, không dịch chuyển tức thời.
+ *  RICHTER – chàng cao bồi áo poncho tua rua, sức mạnh nguyên tố THỔ / CÁT (số 13). Không có dạng tiến hoá.
+ *  Ảnh ở /sprites/richter/ ; số đo ở public/rcdata.js (sinh bởi tools/build_richter2.py, đừng sửa tay).
+ *  Tư thế (bảng Gemini 3x2, nền đen): s1..s6 dậm chân | r1..r6 giơ hai tay | t1..t6 vung tay ném | w1..w6 dang tay | p1..p6 chỉ tay
+ *  Dáng đứng trong trận = s1 (khoanh tay). Ảnh chọn nhân vật = nho.webp (ảnh đứng nền trắng).
+ *  ĐÒN THƯỜNG (luân phiên):
+ *   1. ĐỊA CHẤN   s1..s6  co gối, DẬM CHÂN -> vệt nứt chạy tới -> CỘT ĐÁ k1..k6 trồi lên dưới chân kẻ địch
+ *   2. THẠCH CẦU  r1..r6 giơ tay -> khối đất tròn g1..g4 tụ trên đầu -> t1..t6 vung tay NÉM -> bay g5,g6 -> NỔ x1..x6
+ *  LIÊN KÍCH "SA MẠC BÁCH QUYỀN": giơ tay -> lớp CÁT sd1..sd4 dâng lên che kín nền (sau nhân vật, trên mặt sàn)
+ *   -> dang tay -> 8 CỔNG CÁT gt1..gt3 mở ra -> mỗi cổng một CÁNH TAY CÁT đấm 5 lần (40 cú), mỗi lần rút về tới cổ tay rồi đấm tiếp
+ *  KẾT LIỄU (richter-fin.js): lùi lại, chỉ tay -> kẻ địch bị nhấc lên, đất đá ro* bị hút dính vào người
+ *   + NGƯỜI CÁT KHỔNG LỒ gi1..gi7 trồi lên, đập tay gs1..gs5 -> đá vụn db* văng tung toé, KO -> nhấc tay: kẻ địch thành đống cát (pile)
  * ===================================================================== */
 const RCV=RCD.v;
 const RCU=(n,v)=>`/sprites/richter/${n}.webp?v=${v||RCV}`;   // ảnh vẽ thêm (Gemini) có mã phiên bản riêng: v
 const RCS=1.07;
 const RCP={};
 for(const n in RCD.pose)RCP[n]={src:RCU(n,RCD.pose[n].v),...RCD.pose[n],k:1};
-RCP.idle={...RCP.a1};
+RCP.idle={...RCP.s1};
 const RCH={w:RCP.idle.w,h:RCP.idle.h,ax:RCP.idle.ax,gy:RCP.idle.gy,nho:RCU('nho')};
 const RCF={};
 for(const n in RCD.fx)RCF[n]={src:RCU('fx/'+n,RCD.fx[n].v),...RCD.fx[n]};
@@ -28,13 +26,13 @@ for(const n in RCD.fx)RCF[n]={src:RCU('fx/'+n,RCD.fx[n].v),...RCD.fx[n]};
   const so=CHS.length,TW=Math.round(RCH.w*RCS);
   SPR.rc1=SPR.rc2=RCP.idle.src;NHO.rc1=NHO.rc2=RCH.nho;
   HOMEAX.rc1=HOMEAX.rc2=RCH.ax/RCH.w;CARDBB.rc1=CARDBB.rc2=[0,1];
-  const sk=['Đá Vụn!','Địa Chấn!'],ult='ĐỊA CHẤN LIÊN HOÀN!';
+  const sk=['Địa Chấn!','Thạch Cầu!'],ult='SA MẠC BÁCH QUYỀN!';
   CHS.push({n:'Richter',F:[
     {img:'rc1',rc:1,w:TW,t:'Richter',u:'orb',c1:'#ffe0a8',c2:'#c8842e',sk,ult},
     {img:'rc2',rc:2,w:TW,t:'Richter',u:'orb',c1:'#fff0cc',c2:'#d99a45',sk,ult}]});
   NHOM_NV[so]='richter';
   NHOM.richter=[...new Set([...Object.values(RCP).map(f=>f.src),...Object.values(RCF).map(f=>f.src),RCH.nho])];
-  CARDS[so]={src:RCP.b5.src,c1:'#ffe0a8',c2:'#c8842e',zap:'#fff3dc',title:'Địa Chấn Liên Hoàn!',r:.75};ganAnhThe(CARDS[so]);
+  CARDS[so]={src:RCP.w6.src,c1:'#ffe0a8',c2:'#c8842e',zap:'#fff3dc',title:'Sa Mạc Bách Quyền!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
   $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.rc1}" alt="" draggable="false" style="--w:${Math.round(216*RCD.nho.w/RCD.nho.h)}"></div><b>${c.n}</b><small>Không có dạng tiến hóa</small></div>`);
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
@@ -42,7 +40,7 @@ for(const n in RCD.fx)RCF[n]={src:RCU('fx/'+n,RCD.fx[n].v),...RCD.fx[n]};
 // lúc đứng: thở nhẹ (ảnh tĩnh nên thêm chuyển động bằng CSS)
 {const st=document.createElement('style');
  st.textContent='@keyframes rcIdle{0%,100%{transform:scale(1,1)}50%{transform:scale(1.006,1.013)}}'+
-  '.in img[src*="/sprites/richter/a1"]{transform-origin:50% 100%;animation:rcIdle 2.8s ease-in-out infinite}';
+  '.in img[src*="/sprites/richter/s1."]{transform-origin:50% 100%;animation:rcIdle 2.8s ease-in-out infinite}';
  document.head.appendChild(st)}
 
 // ---------- diễn viên: đổi tư thế mượt (crossfade), neo chân, nghiêng, nén, rung ----------
@@ -143,142 +141,206 @@ function rcCtx(a,t){
   C.done=()=>{made.forEach(e=>e.isConnected&&e.remove());hid(A,0)};
   return C}
 
+
 function rcShares(total,sh){const part=[];let left=total;for(const v of sh){const x=Math.max(0,Math.min(left,Math.round(total*v)));part.push(x);left-=x}part.push(Math.max(0,left));return part}
 
+// ---------- kẻ địch: nhấc / lắc / rung (translate trên chính #cN, trả lại khi xong); followers = vật bám theo kẻ địch ----------
+function rcRig(C){
+  const {T,HT}=C,R={x:0,y:0,rot:0,jit:0,bob:1},tw=[],fol=[];let on=true,last=performance.now();
+  const tween=(k,to,ms,e='cubic-bezier(.2,.7,.3,1)')=>{const i=tw.findIndex(q=>q.k===k);if(i>=0)tw.splice(i,1);
+    tw.push({k,a:R[k],b:to,t0:performance.now(),ms:Math.max(1,ms),f:easeFn(e)})};
+  const loop=now=>{
+    if(!on||!T.isConnected)return;
+    const dt=Math.min(40,now-last);last=now;
+    if(now<HSV.until){for(const q of tw)q.t0+=dt;requestAnimationFrame(loop);return}
+    for(let i=tw.length-1;i>=0;i--){const q=tw[i],p=Math.min(1,(now-q.t0)/q.ms);R[q.k]=q.a+(q.b-q.a)*q.f(p);if(p>=1)tw.splice(i,1)}
+    const jx=R.jit?(Math.random()-.5)*R.jit:0,jy=R.jit?(Math.random()-.5)*R.jit*.5:0,fl=R.y>4?Math.sin(now/320)*HT*.025*R.bob:0;
+    const tx=R.x+jx,ty=-(R.y+fl)+jy;
+    T.style.translate=`${tx.toFixed(1)}px ${ty.toFixed(1)}px`;T.style.rotate=`${R.rot.toFixed(2)}deg`;
+    for(const e of fol){e.style.translate=`${tx.toFixed(1)}px ${ty.toFixed(1)}px`;e.style.rotate=`${R.rot.toFixed(2)}deg`}
+    requestAnimationFrame(loop)};
+  requestAnimationFrame(loop);
+  return {R,tween,follow(e){fol.push(e)},stop(){on=false;T.style.translate='';T.style.rotate=''}};
+}
+
+// ---------- phần mở rộng: lớp nền (sau nhân vật, trên nền sân), lớp cát, cổng cát, cánh tay cát, tween ----------
+const RC_FLOOR=.865;              // mép trên mặt sàn của cả hai map (tỉ lệ chiều cao sân)
+function rcExt(C){
+  const fx=$('#fx');C.SW=fx.clientWidth;C.SH=fx.clientHeight;C.FY=C.SH*RC_FLOOR;
+  const {SW,SH,FY}=C;
+  // phần tử nằm GIỮA nền sân và hai nhân vật (chèn vào #cam trước #c0)
+  C.back=el=>{$('#cam').insertBefore(el,$('#c0'));C.made.push(el);return el};
+  C.div=(css,parent)=>{const e=document.createElement('div');e.style.cssText='position:absolute;pointer-events:none;'+css;
+    if(parent)parent.appendChild(e);else C.add(e);return e};
+  C.pic=(n,css='',parent)=>{const f=RCF[n],e=new Image();e.src=f.src;e.draggable=false;e.style.cssText='position:absolute;max-width:none;pointer-events:none;'+css;
+    if(parent)parent.appendChild(e);else C.add(e);e._f=f;return e};
+  // tween khung hình (dừng theo hit-stop); fn(q) với q đã qua easing; trả promise
+  C.tw=(ms,fn,ease='cubic-bezier(.3,.1,.3,1)')=>new Promise(res=>{const f=easeFn(ease),t0=performance.now();let hold=0,last=t0;
+    const st=now=>{if(!C.live()){res();return}const dt=now-last;last=now;if(now<HSV.until){hold+=dt;requestAnimationFrame(st);return}
+      const p=Math.min(1,(now-t0-hold)/Math.max(1,ms));try{fn(f(p))}catch(e){console.error(e)}if(p<1)requestAnimationFrame(st);else res()};
+    requestAnimationFrame(st)});
+  // LỚP CÁT: 4 ảnh sd1..sd4 kéo giãn hết bề ngang, đáy đặt trên mép sàn, dâng cao dần (v: 0..1); bụi cát phía trên trong suốt
+  C.sand=()=>{
+    const box=C.back(C.div(`left:0;top:0;width:${SW}px;height:${FY}px;overflow:hidden`,document.createDocumentFragment()));
+    const ims=['sd1','sd2','sd3','sd4'].map(n=>C.pic(n,'left:-1%;width:102%;opacity:0',box));
+    const HB=FY-SH*.075;let v=0;
+    const set=x=>{v=x;ims.forEach((e,k)=>{const f=e._f,body=f.h-f.top,ky=Math.max(.0005,x*HB/body),h=f.h*ky;
+      e.style.height=h.toFixed(1)+'px';e.style.top=(FY-h).toFixed(1)+'px';
+      e.style.opacity=k?Math.max(0,Math.min(1,(x-k*.25)/.18)).toFixed(3):(x>.002?1:0)})};
+    set(0);
+    return {box,set,get v(){return v},
+      rise(ms,to=1){const a=v;return C.tw(ms,q=>set(a+(to-a)*q),'cubic-bezier(.35,.05,.35,1)')},
+      sink(ms){const a=v;return C.tw(ms,q=>set(a*(1-q)),'cubic-bezier(.5,0,.7,1)')}}};
+  // CỔNG CÁT tại (x,y), đường kính D: gt1 -> gt2 -> gt3 (cùng một tỉ lệ như ảnh Gemini vẽ)
+  C.gate=(x,y,D,parent)=>{
+    const u=D/RCF.gt3.w,w=C.div(`left:${x}px;top:${y}px;width:0;height:0`,parent);
+    const ims=['gt1','gt2','gt3'].map(n=>{const f=RCF[n];return C.pic(n,`left:${-f.cx*u}px;top:${-f.cy*u}px;width:${f.w*u}px;height:${f.h*u}px;opacity:0;transform-origin:${f.cx*u}px ${f.cy*u}px`,w)});
+    const show=k=>ims.forEach((e,i)=>e.style.opacity=i===k?1:0);
+    return {x,y,D,
+      async open(){show(0);await C.an(ims[0],[{scale:.4},{scale:1.15}],{duration:90});show(1);await C.an(ims[1],[{scale:.85},{scale:1.08}],{duration:90});
+        show(2);await C.an(ims[2],[{scale:.9},{scale:1.06,offset:.5},{scale:1}],{duration:160})},
+      async close(){show(1);await C.an(ims[1],[{scale:1},{scale:.8}],{duration:90});show(0);await C.an(ims[0],[{scale:1},{scale:.2,opacity:0}],{duration:110});show(-1)}}};
+  // CÁNH TAY CÁT từ tâm cổng (gx,gy) nhắm tới (tx,ty). Ảnh tay dài (nối thêm mảnh ghép), phần sau tâm cổng bị che (chui ra từ cổng).
+  //  set(E): E = khoảng nắm đấm đã ra khỏi cổng (px); FL = dài nắm đấm tới cổ tay (rút về tới cổ tay = set(FL))
+  C.arm=(gx,gy,tx,ty,D)=>{
+    const f=RCF.arm,u=D*.34/f.thick,th=Math.atan2(ty-gy,tx-gx),flip=Math.cos(th)<0,H=f.h*u,L=f.w*u;
+    const w=C.div(`left:${gx}px;top:${gy}px;width:0;height:0;z-index:7;rotate:${th}rad`);
+    const clip=C.div(`left:0;top:${-H/2-6}px;width:${L+20}px;height:${H+12}px;overflow:hidden`,w);
+    const im=C.pic('arm',`left:0;top:${H/2+6-f.cy*u}px;width:${L}px;height:${H}px;transform-origin:0 ${f.cy*u}px;scale:1 ${flip?-1:1};filter:drop-shadow(0 4px 3px rgba(60,30,0,.45))`,clip);
+    const FL=(f.w-f.wrist)*u,dist=Math.hypot(tx-gx,ty-gy);
+    const set=E=>{im.style.translate=`${(E-L).toFixed(1)}px 0`};set(0);
+    return {set,FL,dist,L,el:w,th}};
+  return C}
+
+// =====================================================================
+//  LIÊN KÍCH "SA MẠC BÁCH QUYỀN"
+// =====================================================================
 async function rcCombo(a,t,r){
-  const C=rcCtx(a,t),{A,d,IH,HT,kid,footY,X,pt,gT,me,P,sfx,made}=C,c=F(a);
-  // chia sát thương: gai đá 2 nhịp | tảng đá | 4 viên đá | cột đá (phần còn lại, nhịp cuối + KO)
-  const part=rcShares(r.dmg,[.07,.08,.16,.06,.06,.06,.1]);
-  let finalDone=false;
-  const hitN=(i,big)=>{const fin=i===7;if(fin)finalDone=true;impact(t,r,c.c2,'-'+part[i],fin?1:0);if(big)shakeStage()};
-  const fl=d;                                         // ảnh hiệu ứng vẽ hướng sang phải -> lật khi Richter ở bên phải
-  const uS=HT*1.7/RCF.s4.h, uX=HT*2.6/RCF.x3.h, uK=HT*2.7/Math.max(...['k1','k2','k3','k4','k5','k6'].filter(n=>RCF[n]).map(n=>RCF[n].h));
+  const C=rcExt(rcCtx(a,t)),{A,T,d,IH,HT,kid,footY,X,pt,me,P,sfx,SW,FY}=C,c=F(a),rig=rcRig(C);
+  const NG=8,NP=5,NH=NG*NP;                                         // 8 cổng x 5 cú đấm = 40 cú
+  const part=rcShares(r.dmg,Array(NH-1).fill(1/NH));
+  let finalDone=false,nHit=0;
+  const hit=(x,y,th)=>{const i=nHit++;if(i>=NH)return;const fin=i===NH-1;
+    if(fin){finalDone=true;impact(t,r,c.c2,'-'+part[i],1);return}
+    if(i%8===7){impact(t,r,c.c2,'-'+part[i],0);return}
+    try{pop('-'+part[i],x+(Math.random()-.5)*HT*.5,y-HT*.15-Math.random()*HT*.3,26,'#ffe36b');burst(x,y,'#e8b860')}catch(e){}
+    if(i%2===0)sfx('punch');
+    rig.R.x=Math.cos(th)*HT*.05;rig.tween('x',0,160);rig.R.jit=6;setTimeout(()=>{rig.R.jit=0},90)};
   try{
-    shout(a,c.ult,1);try{bigText('✦ ĐỊA CHẤN LIÊN HOÀN ✦','#ffcf86',1400)}catch(e){}
+    shout(a,c.ult,1);try{bigText('✦ SA MẠC BÁCH QUYỀN ✦','#ffcf86',1500)}catch(e){}
     await me.show('idle',1);hid(A,1);
-    // ===== MỞ ĐẦU: kéo mũ, siết nắm đấm, đấm vào lòng bàn tay, úp tay xuống đất gọi sức mạnh Thổ =====
-    await me.show('h1',110,1);await P(260);
-    sfx('charge');me.glow(.35,260);await me.show('h2',90,1);await P(200);
-    sfx('punch');me.squash(.04);await me.show('h3',70,1);me.shake(3);await P(160);me.shake(0);await P(80);
-    sfx('rumble');me.glow(.6,300);await me.show('h4',90,1);C.crack(me.x-IH*.35,me.x+IH*.35,footY+2,220,4);await P(220);
-    await me.show('h5',90,1);me.lean(-2,160);await P(120);
-    await me.show('h6',90,1);await P(110);
-    // ===== A. ĐẬP TAY XUỐNG ĐẤT -> GAI ĐÁ =====
-    await me.show('a2',80,1);me.lean(-3,180);await P(240);
-    sfx('whoosh');me.lean(4,90);await me.show('a3',70,1);await P(80);
-    me.lean(0,60);me.squash(.06);await me.show('a4',50,1);sfx('thud');shakeStage();
-    C.crack(me.x+d*IH*.42,pt.x,footY+2,240,7);await P(170);
-    let spikes=C.seq(['s1','s2','s3','s4','s5','s6'],pt.x,gT,uS,85,{flip:fl,z:9,at:{3:()=>{sfx('stomp');hitN(0,1);C.flash(pt.x,pt.y,220,.45)},4:()=>hitN(1,0)}});
-    await me.show('a5',90,1);await P(320);
-    await me.show('a6',100,1);await P(150);
-    await me.show('a1',100,1);me.glow(0,200);await P(90);
-    // ===== B. TẢNG ĐÁ: tụ trên đầu -> ném -> nổ =====
-    await me.show('b1',100,1);await P(110);
-    sfx('rumble');await me.show('b2',100,1);await P(130);
-    await me.show('b3',110,1);
-    const f3=RCP.b3,hx=X+d*(f3.w*.5-f3.ax)*kid,uG=IH*.5/RCF.g4.h*1.15,hy=footY-f3.gy*kid-RCF.g4.h*uG*.36;
-    const form=C.seq(['g1','g2','g3','g4'],hx,hy,uG,140,{flip:fl,z:12,hold:9,fade:1});
-    await P(560);
-    me.lean(-6,200);await me.show('b4',110,1);await P(240);
-    sfx('whoosh');me.lean(5,90);await me.show('b5',70,1);me.squash(.04);
-    // tảng đá rời tay ngay lúc đẩy: ảnh tụ đá tắt, ảnh bay (có vệt bụi) thế chỗ – cùng tâm, cùng cỡ => không nhảy
-    made.forEach(e=>{if(e.src&&/fx\/g4\./.test(e.src)&&e.style.opacity==='1'&&!e.closest('div[style*="z-index:12"]'))e.remove()});
-    const fly=C.fly(['g5','g6'],hx-d*IH*.06,hy,pt.x-d*HT*.1,pt.y-HT*.05,430,uG,{flip:fl,arc:HT*.18});
-    await P(110);await me.show('b6',90,1);await P(60);
-    await fly;
-    sfx('boom');hitN(2,1);C.flash(pt.x,pt.y,420,.8);
-    let boom=C.seq(['x1','x2','x3','x4','x5','x6'],pt.x,pt.y,uX,70,{flip:fl,z:12});
-    await P(260);me.lean(0,150);
-    await me.show('b1',110,1);await P(120);
-    // ===== C. LIÊN HOÀN ĐẠN ĐÁ: đẩy chưởng trái phải, mỗi chưởng bắn một viên đá =====
-    await me.show('c1',110,1);await P(150);
-    const shot=(n,k,sz)=>{const f=RCP[n],sx=X+d*(f.w*.92-f.ax)*kid,sy=footY-f.gy*kid*.66,u=HT*sz/RCF.g4.h;
-      sfx('punch');
-      C.fly(['g4'],sx,sy,pt.x-d*HT*.08,pt.y-HT*.08,200,u,{flip:fl,spin:d*540,ease:'cubic-bezier(.3,0,.8,.6)'}).then(()=>{
-        if(!C.live())return;hitN(k,0);C.seq(['x1','x2','x3','x4','x5'],pt.x,pt.y-HT*.08,uX*sz*2.4,45,{flip:fl,z:12})})};
-    const seq=[['c2',3,.2],['c3',0],['c4',4,.2],['c3',0],['c2',5,.2],['c6',0],['c5',6,.32]];
-    for(const [n,k,sz] of seq){
-      me.lean(k?3:0,50);await me.show(n,k?45:60,1);if(k)shot(n,k,sz);
-      await P(k?150:95)}
-    await P(240);
-    await me.show('c6',90,1);await P(120);
-    // ===== D. GIẬM CHÂN – ĐẤM ĐẤT -> CỘT ĐÁ KHỔNG LỒ =====
-    me.glow(.9,500);sfx('charge');
-    await me.show('d1',120,1);me.lean(-2,200);await P(260);
-    me.lean(0,60);me.squash(.07);await me.show('d2',50,1);sfx('stomp');shakeStage();
-    C.crack(me.x+d*IH*.3,pt.x,footY+2,220,5);await P(260);
-    await me.show('d3',120,1);me.shake(2.2);await P(360);me.shake(0);
-    sfx('whoosh');me.squash(.08);await me.show('d4',45,1);sfx('boom');shakeStage();
-    C.crack(me.x+d*IH*.45,pt.x,footY+2,200,10);C.flash(me.x+d*IH*.4,footY,260,.4);
-    await P(150);
-    const ks=['k1','k2','k3','k4','k5','k6'].filter(n=>RCF[n]),kHit=Math.min(3,ks.length-1);
-    const pillar=ks.length?C.seq(ks,pt.x,gT,uK,95,{flip:fl,z:9,hold:2,at:{[kHit]:()=>{sfx('boom');hitN(7,1);C.flash(pt.x,pt.y,520,.85);shakeStage()}}})
-      :(hitN(7,1),Promise.resolve());
-    await me.show('d5',100,1);await P(520);
-    me.glow(0,400);
-    await me.show('d6',130,1);await P(260);
-    // ===== KẾT: đứng dậy, phủi bụi, chỉnh mũ, khoanh tay ngầu rồi về dáng sẵn sàng =====
-    await me.show('f1',110,1);await P(150);
-    await me.show('f2',110,1);sfx('sand');await P(260);
-    await me.show('f3',110,1);await P(260);
-    await me.show('f4',120,1);await P(520);
-    await me.show('f5',110,1);await P(160);
-    await me.show('f6',120,1);await P(120);
-    await me.show('idle',150);await P(150);
-    await Promise.all([spikes,boom,pillar,form]);
-    hid(A,0);
+    // ===== 1. GIƠ HAI TAY – CÁT DÂNG LÊN =====
+    await me.show('r1',90,1);await P(120);
+    await me.show('r2',100,1);await P(160);
+    sfx('charge');me.glow(.4,300);await me.show('r3',100,1);await P(170);
+    await me.show('r4',100,1);await P(150);
+    await me.show('r5',100,1);await P(120);
+    await me.show('r6',110,1);me.glow(.8,400);
+    const sand=C.sand();sfx('rumble');
+    const shk=setInterval(()=>{try{shakeStage()}catch(e){}},420);
+    me.shake(1.2);
+    await sand.rise(2100);
+    clearInterval(shk);me.shake(0);await P(160);
+    // ===== 2. DANG RỘNG HAI TAY – 8 CỔNG CÁT MỞ RA =====
+    await me.show('r5',90,1);await P(70);await me.show('r4',90,1);await P(70);
+    await me.show('w4',90,1);await P(90);await me.show('w5',90,1);await P(90);
+    sfx('whoosh');await me.show('w6',100,1);me.glow(1,300);
+    const D=Math.min(SW*.16,FY*.28);
+    // bố cục cổng như ảnh mẫu (x theo bề ngang sân, y theo chiều cao lớp cát); Richter bên phải -> lật ngang
+    const LAY=[[.17,.21],[.53,.21],[.84,.21],[.13,.53],[.37,.53],[.61,.53],[.89,.53],[.48,.8]];
+    const gates=LAY.map(([fx_,fy_])=>C.gate(d>0?fx_*SW:(1-fx_)*SW,fy_*FY,D,sand.box));
+    const order=[7,4,0,3,5,1,6,2];
+    for(const k of order){gates[k].open();sfx('sand');await P(85)}
+    await P(260);
+    // ===== 3. 40 CÚ ĐẤM: mỗi cổng một cánh tay, đấm – rút về tới cổ tay – lấy đà – đấm tiếp =====
+    const runGate=async(g,k)=>{
+      await P(k*120);
+      const tx=pt.x+(Math.random()-.5)*HT*.16,ty=pt.y+(Math.random()-.5)*HT*.22;
+      const arm=C.arm(g.x,g.y,tx,ty,g.D),reach=Math.max(arm.FL,arm.dist-HT*.06);
+      await C.tw(140,q=>arm.set(arm.FL*q),'cubic-bezier(.2,.7,.3,1)');          // nắm đấm thò ra khỏi cổng
+      await P(80+Math.random()*60);
+      for(let i=0;i<NP;i++){
+        await C.tw(70,q=>arm.set(arm.FL*(1-.25*Math.sin(q*Math.PI))),'linear');   // lấy đà: thụt vào một chút
+        await C.tw(95,q=>arm.set(arm.FL+(reach-arm.FL)*q),'cubic-bezier(.55,0,.9,.5)');   // ĐẤM
+        hit(tx,ty,arm.th);
+        await P(45);
+        await C.tw(150,q=>arm.set(reach+(arm.FL-reach)*q),'cubic-bezier(.2,.8,.3,1)');   // rút về tới cổ tay
+        await P(30+Math.random()*50)}
+      await C.tw(160,q=>arm.set(arm.FL*(1-q)),'cubic-bezier(.4,0,.8,.6)');      // thu hẳn vào cổng
+      arm.el.remove()};
+    me.shake(.8);
+    await Promise.all(order.map((k,i)=>runGate(gates[k],i)));
+    me.shake(0);
+    // ===== 4. ĐÓNG CỔNG – CÁT RÚT XUỐNG – KHOANH TAY =====
+    for(const k of order.slice().reverse()){gates[k].close();await P(45)}
+    await P(160);
+    me.glow(0,500);
+    await me.show('w5',100,1);await P(90);await me.show('w4',100,1);await P(90);
+    const sk=sand.sink(900);
+    await me.show('w3',100,1);await P(110);await me.show('w2',100,1);await P(140);
+    await me.show('w1',110,1);await sk;await P(160);
+    await me.show('idle',120);await P(120);
   }catch(e){
     if(e!==EVAB){console.error('Lỗi liên kích Richter:',e);if(!finalDone&&C.live())impact(t,r,c.c2,'-'+r.dmg,1)}
   }
-  finally{hid(A,0);me.end(240);C.done()}
+  finally{rig.stop();hid(A,0);me.end(240);C.done()}
 }
 
 // =====================================================================
-//  ĐÒN THƯỜNG (ảnh Gemini vẽ riêng, mỗi đòn 6 tư thế, hiệu ứng đá dùng lại s/g/x có sẵn)
-//   1. THẠCH QUYỀN  n1..n6: thủ thế -> bước tới kéo nắm đấm về hông -> xoay hông -> ĐẤM THẲNG (bắn viên đá) -> giữ đà -> về thủ thế
-//   2. ĐỊA THỨ      m1..m6: thủ thế -> co gối cao -> GIẬM -> úp tay xuống đất (vệt nứt chạy tới) -> hất tay: GAI ĐÁ trồi lên -> chạm vành mũ
+//  ĐÒN THƯỜNG
+//   1. ĐỊA CHẤN   s1..s6: co gối -> DẬM CHÂN -> vệt nứt chạy tới -> CỘT ĐÁ trồi lên dưới chân kẻ địch (như liên kích cũ)
+//   2. THẠCH CẦU  r1..r6 giơ hai tay -> khối đất tròn tụ trên đầu -> t1..t6 vung tay ném -> nổ
 // =====================================================================
 let RCN=0;
 async function rcHit1(a,t,r){
-  const C=rcCtx(a,t),{A,d,IH,HT,kid,footY,X,pt,me,P,sfx}=C,c=F(a),fl=d,uX=HT*1.9/RCF.x3.h;
+  const C=rcCtx(a,t),{A,d,IH,HT,kid,footY,X,pt,gT,me,P,sfx}=C,c=F(a),fl=d;
+  const ks=['k1','k2','k3','k4','k5','k6'],uK=HT*1.9/Math.max(...ks.map(n=>RCF[n].h));
   let done=false;
   try{
     shout(a,c.sk[0],1);await me.show('idle',1);hid(A,1);
-    await me.show('n1',100,1);await P(110);
-    sfx('whoosh');me.lean(-3,150);await me.show('n2',90,1);await P(170);           // bước tới, kéo nắm đấm về hông
-    me.lean(2,70);await me.show('n3',60,1);await P(70);                            // xoay hông
-    sfx('punch');me.lean(4,40);me.squash(.04);await me.show('n4',1);me.shake(1.5);   // ĐẤM
-    const f=RCP.n4,sx=X+d*(f.w*.95-f.ax)*kid,sy=footY-f.gy*kid*.7,u=HT*.3/RCF.g4.h;
-    C.flash(sx,sy,160,.35);
-    const rock=C.fly(['g4'],sx,sy,pt.x-d*HT*.1,pt.y-HT*.05,210,u,{flip:fl,spin:d*620,ease:'cubic-bezier(.3,0,.8,.6)'});
-    await P(90);me.shake(0);
-    await me.show('n5',90,1);me.lean(2,120);
-    await rock;
-    if(C.live()){sfx('boom');done=true;impact(t,r,c.c2,'-'+r.dmg,0);C.flash(pt.x,pt.y,260,.55);
-      C.seq(['x1','x2','x3','x4','x5','x6'],pt.x,pt.y-HT*.05,uX,55,{flip:fl,z:12})}
-    await P(160);
-    me.lean(0,160);await me.show('n6',110,1);await P(180);
+    await me.show('s2',110,1);me.lean(-2,200);await P(200);                         // nhấc gối
+    sfx('charge');me.glow(.4,240);await me.show('s3',110,1);await P(260);              // gối lên cao, gồng
+    sfx('whoosh');me.lean(1,60);await me.show('s4',60,1);await P(60);                 // đạp xuống
+    me.lean(0,40);me.squash(.07);await me.show('s5',1);sfx('stomp');shakeStage();     // DẬM
+    const fx0=me.x+d*IH*.62;
+    C.crack(fx0-IH*.3,fx0+IH*.3,footY+2,200,5);C.flash(fx0,footY,220,.35);
+    await P(120);
+    C.crack(fx0,pt.x,footY+2,240,8);sfx('rumble');
+    await P(200);
+    const pillar=C.seq(ks,pt.x,gT,uK,85,{flip:fl,z:9,hold:2,at:{3:()=>{sfx('boom');done=true;impact(t,r,c.c2,'-'+r.dmg,0);C.flash(pt.x,pt.y,280,.6)}}});
+    await P(260);me.glow(0,300);
+    await me.show('s6',110,1);await P(360);
     await me.show('idle',130);await P(140);
+    await pillar;
   }catch(e){if(e!==EVAB){console.error('Lỗi đòn thường Richter:',e);if(!done&&C.live())impact(t,r,c.c2,'-'+r.dmg,0)}}
   finally{hid(A,0);me.end(240);C.done()}
 }
 async function rcHit2(a,t,r){
-  const C=rcCtx(a,t),{A,d,IH,HT,kid,footY,X,pt,gT,me,P,sfx}=C,c=F(a),fl=d,uS=HT*1.45/RCF.s4.h;
+  const C=rcCtx(a,t),{A,d,IH,HT,kid,footY,X,pt,me,P,sfx,made}=C,c=F(a),fl=d,uX=HT*2.2/RCF.x3.h;
   let done=false;
   try{
     shout(a,c.sk[1],1);await me.show('idle',1);hid(A,1);
-    await me.show('m1',100,1);await P(100);
-    sfx('charge');me.lean(-2,180);await me.show('m2',100,1);await P(230);             // co gối cao
-    me.lean(0,50);me.squash(.07);await me.show('m3',1);sfx('stomp');shakeStage();      // GIẬM
-    C.crack(me.x-IH*.3,me.x+IH*.3,footY+2,200,4);await P(170);
-    sfx('rumble');me.glow(.5,200);await me.show('m4',80,1);                            // úp tay xuống đất
-    C.crack(me.x+d*IH*.3,pt.x,footY+2,240,7);await P(200);
-    sfx('whoosh');await me.show('m5',80,1);                                           // hất tay: gai đá trồi lên
-    const spikes=C.seq(['s1','s2','s3','s4','s5','s6'],pt.x,gT,uS,80,{flip:fl,z:9,at:{3:()=>{sfx('stomp');done=true;impact(t,r,c.c2,'-'+r.dmg,0);C.flash(pt.x,pt.y,220,.45)}}});
-    await P(380);
-    me.glow(0,220);await me.show('m6',110,1);await P(300);                            // chạm vành mũ
-    await me.show('idle',130);await P(120);
-    await spikes;
+    await me.show('r2',90,1);await P(110);
+    await me.show('r3',90,1);await P(110);
+    sfx('rumble');me.glow(.45,300);await me.show('r4',90,1);await P(100);
+    await me.show('r5',100,1);
+    // khối đất tròn tụ lại giữa hai bàn tay, trên đầu
+    const hx=X+d*IH*.12,uG=IH*.55/RCF.g4.h,hy=footY-IH*1.22;
+    const form=C.seq(['g1','g2','g3','g4'],hx,hy,uG,130,{flip:fl,z:12,hold:9,fade:1});
+    await P(160);await me.show('r6',110,1);await P(380);
+    await me.show('t1',100,1);await P(120);
+    me.lean(-5,160);await me.show('t2',90,1);await P(220);                           // vung ra sau lấy đà
+    sfx('whoosh');me.lean(4,70);await me.show('t3',60,1);me.squash(.04);             // NÉM
+    made.forEach(e=>{if(e.src&&/fx\/g4\./.test(e.src)&&e.style.opacity==='1'&&!e.closest('div[style*="z-index:12"]'))e.remove()});
+    const fly=C.fly(['g5','g6'],hx+d*IH*.1,hy+IH*.05,pt.x-d*HT*.1,pt.y-HT*.05,380,uG,{flip:fl,arc:HT*.15});
+    await P(80);await me.show('t4',80,1);await P(90);await me.show('t5',90,1);me.lean(0,200);
+    await fly;
+    if(C.live()){sfx('boom');done=true;impact(t,r,c.c2,'-'+r.dmg,0);C.flash(pt.x,pt.y,300,.6);
+      C.seq(['x1','x2','x3','x4','x5','x6'],pt.x,pt.y,uX,60,{flip:fl,z:12})}
+    me.glow(0,300);await P(120);
+    await me.show('t6',110,1);await P(260);
+    await me.show('idle',130);await P(140);
+    await form;
   }catch(e){if(e!==EVAB){console.error('Lỗi đòn thường Richter:',e);if(!done&&C.live())impact(t,r,c.c2,'-'+r.dmg,0)}}
   finally{hid(A,0);me.end(240);C.done()}
 }
@@ -286,4 +348,3 @@ function rcPlay(a,t,r,kind){
   if(kind==='fin'&&typeof rcFin==='function')return rcFin(a,t,r);
   if(kind==='combo')return rcCombo(a,t,r);
   return (RCN++%2?rcHit2:rcHit1)(a,t,r)}
-

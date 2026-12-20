@@ -121,13 +121,22 @@ python3 tools/audit_mids.py --fix
 - Chiều cao nhất quán: idle trong trận = pose `l1` (tư thế sẵn sàng), mọi pose dùng cùng hệ số `VLS=1.07`; ảnh đứng thẳng cao gốc (`nho.webp`) chỉ dùng làm ảnh chọn nhân vật.
 - Giả định: vòng điện ảnh 56 ≈ ảnh 52 nên tái dùng `r1..r6`; khung f3/f4 (bùng sáng) tách bằng `matte_bright` (mờ dần dạng elip, không có tấm vuông sáng).
 
-### Richter (nguyên tố Thổ) – Liên kích "Địa Chấn Liên Hoàn" (~6 s)
-- Chỉ có liên kích riêng (`public/richter.js`, `rcCombo`, gọi từ `hit()` khi `c.rc && r.ult`). Đánh thường và kết liễu dùng chiêu chung của game.
-- Build ảnh: `python3 tools/build_richter.py --src <thư mục p1..p4, e1..e4> [--only poses|fx|card]`. Sinh `sprites/richter/*.webp`, `sprites/richter/fx/*.webp`, `nho.webp` và `public/rcdata.js`.
-- Ảnh gốc (Gemini, mỗi ảnh 6 khung 3x2, 1248x832): p5 `h1..h6` mở đầu (kéo mũ, đấm vào lòng bàn tay, úp tay xuống đất), p6 `f1..f6` kết thúc (phủi bụi, chỉnh mũ, khoanh tay, về dáng sẵn sàng); p1 `a1..a6` đập tay xuống đất, p2 `b1..b6` nhấc và ném tảng đá, p3 `c1..c6` chưởng liên hoàn, p4 `d1..d6` dậm đất triệu hồi cột đá.
-  Hiệu ứng KHÔNG có nhân vật: e1 `s1..s6` gai đá trồi lên (neo mặt đất), e2 `g1..g6` tảng đá tụ rồi bay (neo tâm khối đá, g5/g6 bám theo g4 bằng template match), e3 `x1..x6` nổ đá, e4 `k1..k6` cột đá phun trào (neo mặt đất).
-- Tổng: 36 khung nhân vật + 24 khung hiệu ứng. Nhịp 8 cú (sau đoạn mở đầu gồng sức): gai đá ×2 → ném tảng đá + nổ → 4 chưởng mỗi cú bắn đá nhỏ → cột đá hất lên + KO. Sát thương 7/8/16/6/6/6/10% rồi phần còn lại.
-- Xử lý nền: matte nền đen, chỉ lấp lỗ nhỏ/sáng (khe tối giữa tay và mũ giữ trong suốt); vá dấu ✦ Gemini bằng mặt nạ xám (không ăn vào quần tối) và inpaint cho hiệu ứng. Mọi pose neo theo bàn chân sau, cùng hệ số `RCS=1.07`; idle = `a1` + CSS thở.
+### Richter (nguyên tố Thổ – Cát) – bản mới (áo poncho tua rua, khoanh tay)
+- Code: `public/richter.js` (đăng ký, `rcActor`, `rcCtx`, `rcExt`, `rcRig`, đòn thường `rcHit1/rcHit2`, liên kích `rcCombo`), `public/richter-fin.js` (`rcFin`).
+- Build ảnh: `python3 tools/build_richter2.py [--only poses,card,fx|sand|gate|arm|rocks|giant|debris|pile]`, ảnh gốc ở `gemini_raw/richter2/`.
+  Sinh `sprites/richter/*.webp`, `sprites/richter/fx/*.webp`, `nho.webp`, `sprites/chon/c12.webp` và `public/rcdata.js`.
+  Hiệu ứng cũ `s/g/x/k` (gai đá, tảng đá, nổ đá, cột đá) giữ nguyên ảnh và số đo; `tools/build_richter.py` cũ chỉ còn dùng làm thư viện hàm.
+- Tư thế (bảng 3x2 nền đen): `s1..s6` dậm chân, `r1..r6` giơ hai tay, `t1..t6` vung tay ném, `w1..w6` dang tay, `p1..p6` chỉ tay.
+  Mỗi bảng một tỉ lệ (khung 1 khoanh tay cao 384); neo = chiếc giày sau (khối nâu sẫm cao, bụi đất bị loại). Dáng đứng trong trận = `s1`.
+- Đòn thường (luân phiên): ĐỊA CHẤN `s1..s6` dậm chân -> vệt nứt -> cột đá `k*`; THẠCH CẦU `r1..r6` tụ khối đất `g1..g4` trên đầu -> `t1..t6` ném -> `g5,g6` bay -> nổ `x*`.
+- Liên kích SA MẠC BÁCH QUYỀN: lớp cát `sd1..sd4` (kéo giãn hết bề ngang, đáy ở mép sàn `RC_FLOOR=.865`, chèn vào `#cam` trước `#c0`
+  -> sau nhân vật, trước nền) dâng lên; 8 cổng `gt1..gt3` theo bố cục ảnh mẫu (lật ngang khi Richter bên phải);
+  mỗi cổng một cánh tay `arm` đấm 5 lần (40 cú): tay nằm trong khung xoay theo hướng tới kẻ địch, phần sau tâm cổng bị che (chui ra từ cổng),
+  rút về tới cổ tay (`wrist`) rồi đấm tiếp; tay hướng sang trái thì lật dọc (nắm đấm phải). Ảnh tay được nối dài bằng chính chu kỳ mảnh ghép của nó (156 px x 11).
+  Sát thương 40 phần; cứ 8 cú một cú `impact` đầy đủ, còn lại chỉ số nhỏ + bụi (đỡ khựng).
+- Kết liễu CỰ NHÂN SA MẠC: lùi lại, chỉ tay `p1..p6`; kẻ địch nhấc lên (`rcRig`), 26 viên đất đá `ro*` bay vào từ mọi mép màn hình và dính vào
+  một khung bám theo kẻ địch; người khổng lồ `gi1..gi7` (sàn xanh trong ảnh = mép sàn đấu) trồi lên ở lớp sau, đập tay `gs1..gs5`
+  (bản sao chỉ phần cánh tay ở lớp trước để đè lên kẻ địch) -> đá vụn `db*` văng (vật lý đơn giản) -> KO; nhấc tay: đống cát `pile` (giữ tới khi game reset).
 
 ## Ảnh Gemini vẽ thêm (mỗi khung một ảnh) – Nyxaria & Voltra
 Nguyên tắc: **vẽ riêng thân người và riêng hiệu ứng**. Thân người: roi/giáo trơn, không sét, không phát sáng → chuyển khung không kéo theo hiệu ứng, khung giữa RIFE sạch hơn.
@@ -161,14 +170,7 @@ python3 tools/build_gemini_sheet.py --sheet gemini_raw/voltra/fx_slash.png --kin
 - Khung giữa RIFE: chỉ nhận cặp đạt điểm (bóng ma/vỡ hình bị loại). Cặp đạt: g1>g2, g2>g3, c3>y1, y6>c10, l1>v1, v5>r2, r2>v6, v6>idle, m3>w1.
 - Còn lại (nên vẽ thêm): vệt chém `sl` và tia đâm `th` đang cắt từ bảng 3×2 cũ (th1 đã làm mờ mép bị cắt) → nên vẽ lại mỗi khung một ảnh; cầu sét `o1..o6` cũng từ bảng 3×2 (không chạm mép).
 
-**Richter (Gemini, tháng 12/2026):**
-- Đòn thường: `n1..n6` (Thạch Quyền: đấm bắn viên đá), `m1..m6` (Địa Thứ: giậm chân, gai đá). Hàm `rcHit1/rcHit2`, luân phiên.
-- Kết liễu "Thiên Thạch Địa Long" (`public/richter-fin.js`, hàm `rcFin`): 32 tư thế `z01..z32` (bỏ `z15` vì trùng `z14`) + 24 hiệu ứng `e01..e24`.
-  - Ảnh gốc: `gemini_raw/richter/fin_01..16, fin_25` (mỗi khung 1 ảnh), `fin3_*.png` (3 động tác/ảnh, cắt bằng `--grid 3x1`);
-    hiệu ứng `gemini_raw/richter/fx/`: `fx3_*` (3 khung/ảnh), `fx2_*` (2 khung/ảnh), `fx_NN` (hiệu ứng lớn: 1 khung/ảnh).
-  - Bảng 3 động tác: Gemini vẽ mỗi ảnh một cỡ khác nhau -> ép chiều cao dáng đứng bằng `--fit` (z27..z32 = 380..384).
-  - Tỉ lệ hiệu ứng trong code tính theo chiều cao **Richter** (IH), không theo kẻ địch (hình nộm luyện tập rất nhỏ).
-  - Cú KO đặt ở rồng gầm `e21` trong lúc Richter quay lưng (`z27..z31`): sau KO camera zoom về phía kẻ địch.
+**Richter (Gemini, tháng 12/2026):** bản cũ (z01..z32, e01..e24) đã được thay bằng bản mới ở mục Richter phía trên.
 - Gemini: tài khoản hết lượt thì đổi sang tài khoản Google khác đã đăng nhập (giao diện tiếng Việt: nút "Gửi", "Lựa chọn khác" -> "Sao chép").
   Tải lên GitHub: chờ 3–4 giây sau khi dán ảnh cuối rồi mới Commit (commit quá sớm -> trang lỗi, mất cả lượt).
 - Hiệu ứng là **vật thể đặc** (thiên thạch, rồng đá, khối đá) thì cắt với `--matte solid`: thân vật đặc 100%, chỉ lửa/khói mảnh ở rìa trong suốt.
