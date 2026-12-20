@@ -224,3 +224,10 @@ python3 tools/build_zhalech_normals.py   # gemini_raw/zhalech/normal-v2 -> dc01.
 - Kiểm tra: `node server.js &` rồi `CHROMIUM_PATH=... node tools/tests/amanzo-browser-test.cjs` (máy tính và điện thoại dựng đứng).
   Đặt `window.amzPauseAt = <beat>` trong trình duyệt để dừng chiêu ở một nhịp khi chụp ảnh kiểm tra.
 - `gemini_raw/amanzo/` là ảnh gốc của bộ chiêu cũ, không còn dùng.
+
+## Vexor "Rạp rối mực" (gói vexor.zip, mô tả ở gemini_raw/vexor-rap-roi)
+
+- Dựng ảnh: `python3 tools/build_vexor.py --src <thư mục vexor đã giải nén>` → `sprites/vexor/<nhóm>/NN[s|t].webp` và `public/vexor-data.js` (gồm cả lịch ghép mẫu trong frames.json).
+- Code: `public/vexor.js`. Hai canvas kẹp đối thủ thật ở giữa; mọi hình là ảnh PNG của gói. Chỉnh nhanh ở đầu tệp: `VX_PACE` (ms mỗi khung), `VX_STOP` (khựng khi trúng), `VX_GROW` (độ to).
+- Âm thanh thật: đặt `sprites/audio/vexor/vexor-<tên>.mp3` rồi thêm `<tên>: 1` vào `VX_FILES`; danh sách tên và câu lệnh tạo ở `gemini_raw/vexor-rap-roi/am-thanh-vexor.md`.
+- Kiểm tra: `node tools/tests/vexor-browser-test.cjs` (SHOTS=<thư mục> để chụp ảnh).
