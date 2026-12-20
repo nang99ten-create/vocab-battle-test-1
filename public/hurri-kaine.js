@@ -22,14 +22,14 @@ const HK_SPEED = { dt1: .8, dt2: .84, lk: .86, kl: 1 };      // 1 = đúng nhị
 const HK_STOP = { dt1: 170, dt2: 190, lk: 240 };              // khựng khi vết cắt mở / gót nện (ms thật)
 const HK_LEAD = 250;                         // ms thật từ tiếng chốt chuôi tới lúc vết cắt mở (đánh thường)
 const HK_TAIL = { dt1: 450, dt2: 420, lk: 560, kl: 250 };     // ms giữ dáng cuối cho địch hồi lại
-const HK_KNIFE = .14;                        // chiều dài dao theo chiều cao người đứng
+const HK_KNIFE = .26;                        // chiều dài dao theo chiều cao người đứng
 const HK_COLOR = '#c9f4ff';
 
 const hkSrc = (dir, name, v) => HK_ROOT + dir + '/' + name + '.webp?v=' + v;
 const HK_IDLE = (([w, h, ax, ay, v]) => ({ w, h, ax, ay, src: hkSrc('loop', 'idle', v) }))(HK.idle);
 const HK_PORTRAIT = hkSrc('loop', 'portrait', HK.portrait[2]);
 const HK_KN = HK.knives.map(([ang, w, h, rx, ry, , , v], i) => ({ ang, w, h, rx, ry, src: hkSrc('knife', String(i + 1), v) }));
-const HK_KNIFE_PX = 150;                     // chiều dài dao trong ảnh đã lưu
+const HK_KNIFE_PX = 280;                     // chiều dài dao trong ảnh đã lưu
 const HK_PART = Object.fromEntries(Object.entries(HK.loose).map(([n, [w, h, v1, v2]]) =>
   [n, { w, h, src: hkSrc('part', n, v1), gray: hkSrc('part', n + '_x', v2) }]));
 const HK_MV = Object.fromEntries(Object.entries(HK.moves).map(([m, d]) => {
@@ -57,7 +57,7 @@ const HK_MV = Object.fromEntries(Object.entries(HK.moves).map(([m, d]) => {
   CARDS[index] = { src: NHO.hurri, c1: form.c1, c2: form.c2, zap: HK_COLOR, title: HK_NAMES.kl, r: .75 };
   ganAnhThe(CARDS[index]);
   const css = document.createElement('style');
-  css.textContent = '.ch.hk-away::after{opacity:0}.hk-kn{position:absolute;left:0;top:0;pointer-events:none;max-width:none;transform-origin:0 0;filter:none;will-change:transform}';
+  css.textContent = '.ch.hk-away::after{opacity:0}.hk-kn{position:absolute;left:0;top:0;pointer-events:none;max-width:none;transform-origin:0 0;filter:drop-shadow(0 0 3px rgba(140,232,255,.9)) drop-shadow(0 1px 1px rgba(10,20,30,.6));will-change:transform}';
   document.head.append(css);
 })();
 
@@ -122,8 +122,8 @@ function hkKnifeAt(el, x, y, ang, len, depth = 1) {
 function hkOrbitPose(j, sec, cx, cy, H) {
   const th = j * Math.PI / 3 + .55 * sec + .2 * Math.sin(1.15 * sec + j * 1.05);
   const breath = 1 + .06 * Math.sin(1.15 * sec + j * .7);
-  const x = cx + Math.cos(th) * .5 * H * breath;
-  const y = cy + Math.sin(th) * .12 * H * breath + Math.sin(2.1 * sec + j * .9) * .022 * H;
+  const x = cx + Math.cos(th) * .62 * H * breath;
+  const y = cy + Math.sin(th) * .15 * H * breath + Math.sin(2.1 * sec + j * .9) * .022 * H;
   const front = Math.sin(th);
   return { x, y, a: 90 + 24 * Math.cos(th) + 6 * Math.sin(1.7 * sec + j), front, depth: .9 + .12 * front };
 }
@@ -418,9 +418,13 @@ async function hkPlay(a, t, result, kind) {
       return [k.at(-1)[1], k.at(-1)[2]];
     };
     let corr = null;                                       // dt2: dời gốc để gót khớp vai địch
+    // Màn hình thấp (điện thoại) thì hạ độ bay cho đầu không vượt mép trên; luôn giữ người trong bề ngang sân.
+    const maxAlt = Math.max(...D.motion.map(k => k[2]), .01);
+    const altK = hkClamp((home.y - 1.02 * H - .03 * FH) / (maxAlt * H), .45, 1);
+    const uMax = dir > 0 ? W - .3 * H - home.x : home.x - .3 * H;
     const heroAt = fn => {
       const [mx, alt] = motion(fn);
-      const P = { u: mx * dist, y: home.y - alt * H };
+      const P = { u: Math.min(mx * dist, uMax), y: home.y - alt * altK * H };
       if (corr) {
         const w = hkSmooth(hkClamp((fn - 15) / 3.5)) * (1 - hkSmooth(hkClamp((fn - 20) / 2.5)));
         P.u += corr.u * w; P.y += corr.y * w;
@@ -522,7 +526,7 @@ async function hkPlay(a, t, result, kind) {
     // Ghi đường cắt theo tọa độ trên người địch (tâm p, góc ang độ, dài theo thân địch).
     const recordCut = (p, ang, lenK = .5) => {
       const cx = hkClamp(p.u, E.u - .28 * E.w, E.u + .28 * E.w), cy = hkClamp(p.y, E.top + .14 * E.h, E.ground - .1 * E.h);
-      const half = lenK * E.h / 2, r = ang * Math.PI / 180;
+      const half = Math.min(lenK * E.h / 2, .58 * E.w), r = ang * Math.PI / 180;
       const fx0 = X(cx) - chBox.x - dir * eo.u, fy0 = cy - chBox.y - eo.y;
       const dx = Math.cos(r) * half * dir, dy = Math.sin(r) * half;
       cuts.push({ a: [fx0 - dx, fy0 - dy], b: [fx0 + dx, fy0 + dy], open: null, els: null, u: cx, y: cy });
@@ -539,8 +543,9 @@ async function hkPlay(a, t, result, kind) {
         cutSvg.append(l);
         return l;
       };
-      const glow = mk(Math.max(3, H * .016), 'rgba(170,236,255,.5)', 1);
-      const core = mk(Math.max(1.2, H * .0045), '#ffffff', 1);
+      const halo = mk(Math.max(14, H * .07), 'rgba(110,215,255,.22)', 1);
+      const glow = mk(Math.max(7, H * .035), 'rgba(150,232,255,.6)', 1);
+      const core = mk(Math.max(2.6, H * .011), '#ffffff', 1);
       // khí phụt ra hai bên đường cắt
       const puffs = [];
       const nx = -(c.b[1] - c.a[1]) / len, ny = (c.b[0] - c.a[0]) / len;
@@ -552,23 +557,25 @@ async function hkPlay(a, t, result, kind) {
         cutSvg.append(p);
         puffs.push({ el: p, px, py, nx: nx * side, ny: ny * side, k: .7 + ((i * 37) % 10) / 20 });
       }
-      c.els = { glow, core, puffs, len };
+      c.els = { halo, glow, core, puffs, len };
     };
     const stepCuts = now => {
       for (const c of cuts) {
         if (c.open == null || !c.els) continue;
-        const d = now - c.open, { glow, core, puffs, len } = c.els;
+        const d = now - c.open, { halo, glow, core, puffs, len } = c.els;
         const p = hkClamp(d / 60);                                  // chạy hết chiều dài trong 0,06 giây
         const off = (len * (1 - p)).toFixed(1);
+        halo.setAttribute('stroke-dashoffset', off);
         glow.setAttribute('stroke-dashoffset', off);
         core.setAttribute('stroke-dashoffset', off);
-        const fade = d < 260 ? 1 : Math.max(.28, 1 - (d - 260) / 900);
-        core.setAttribute('opacity', fade.toFixed(3));
-        glow.setAttribute('opacity', (d < 160 ? 1 : Math.max(0, 1 - (d - 160) / 500)).toFixed(3));
+        // sáng rõ một lúc rồi còn lại vết sẹo sáng mảnh tới hết chiêu
+        core.setAttribute('opacity', (d < 700 ? 1 : Math.max(.6, 1 - (d - 700) / 1400)).toFixed(3));
+        glow.setAttribute('opacity', (d < 500 ? 1 : Math.max(.35, 1 - (d - 500) / 900)).toFixed(3));
+        halo.setAttribute('opacity', (d < 300 ? 1 : Math.max(0, 1 - (d - 300) / 700)).toFixed(3));
         for (const f of puffs) {
           const q = hkClamp((d - 60) / 320);
           if (q <= 0 || q >= 1) { f.el.setAttribute('d', ''); continue; }
-          const r = H * .11 * f.k * hkOut(q), w = H * .012 * (1 - q);
+          const r = H * .17 * f.k * hkOut(q), w = H * .02 * (1 - q);
           const ex = f.px + f.nx * r, ey = f.py + f.ny * r, sx = f.px + f.nx * r * .35, sy = f.py + f.ny * r * .35;
           f.el.setAttribute('d', `M${sx.toFixed(1)} ${sy.toFixed(1)} Q${(sx + ex) / 2 + f.ny * w} ${(sy + ey) / 2 - f.nx * w} ${ex.toFixed(1)} ${ey.toFixed(1)} Q${(sx + ex) / 2 - f.ny * w} ${(sy + ey) / 2 + f.nx * w} ${sx.toFixed(1)} ${sy.toFixed(1)}Z`);
           f.el.setAttribute('opacity', (1 - q).toFixed(3));
@@ -642,7 +649,7 @@ async function hkPlay(a, t, result, kind) {
     } else if (move === 'dt2') {
       // hất ba ngón: ba dao bay ra làm bậc, đứng khựng chờ mũi chân
       [[2, 5, 0], [3, 7, 1], [4, 10, 2]].forEach(([f0, f1, k], j) => {
-        const st = steps[k], at = { u: st.u, y: st.y + .012 * H, a: k === 2 ? 20 : 0 };
+        const st = steps[k], an = k === 2 ? 20 : 0, at = { u: st.u - .5 * kLen * Math.cos(an * Math.PI / 180), y: st.y + .02 * H - .5 * kLen * Math.sin(an * Math.PI / 180), a: an };
         const used = T(D.air_steps[k]);
         setPlan(j, [{ k: 'orbit', t0: -1e9, t1: T(f0) }, { k: 'fly', t0: T(f0), t1: T(f1) - 30, to: at, lift: .2 },
           { k: 'hold', t0: T(f1) - 30, t1: used + 330, at, dips: [used] },
@@ -663,7 +670,8 @@ async function hkPlay(a, t, result, kind) {
       });
       [[2, 0, 11, 51], [3, 1, 20, 51], [4, 2, 27, 54]].forEach(([j, k, f0, cf]) => {
         const st = steps[k], used = T(D.air_steps[k]);
-        const at = { u: st.u, y: st.y + .012 * H, a: k === 2 ? 270 : (k === 1 ? 180 : 0) };
+        const an = k === 2 ? 270 : (k === 1 ? 180 : 0), ar = an * Math.PI / 180;
+        const at = { u: st.u - .5 * kLen * Math.cos(ar) + (k === 2 ? -.03 * H : 0), y: st.y + (k === 2 ? 0 : .02 * H) - .5 * kLen * Math.sin(ar), a: an };
         setPlan(j, [{ k: 'orbit', t0: -1e9, t1: T(f0) }, { k: 'fly', t0: T(f0), t1: used - 40, to: at, lift: .18 },
           { k: 'hold', t0: used - 40, t1: T(cf - 5) + j * 50, at, dips: [used] },
           { k: 'fly', t0: T(cf - 5) + j * 50, t1: T(cf), to: () => ({ ...handAt(cf), a: 60 }), lift: .35, hideAt: 1 },
@@ -876,7 +884,7 @@ async function hkPlay(a, t, result, kind) {
       bot.style.visibility = 'hidden';
       top.append(g); bot.append(g2);
       const seam = document.createElement('div');
-      seam.style.cssText = 'position:absolute;left:0;width:100%;height:1px;background:rgba(225,245,255,.55);box-shadow:0 0 3px rgba(225,245,255,.6);visibility:hidden';
+      seam.style.cssText = 'position:absolute;left:0;width:100%;height:2px;background:rgba(235,250,255,.85);box-shadow:0 0 6px rgba(150,232,255,.9);visibility:hidden';
       box.append(plate, top, bot, seam);
       box.style.visibility = 'hidden';
       cam.insertBefore(box, field);

@@ -18,7 +18,7 @@ MOVES = {'danh_thuong_1': 'dt1', 'danh_thuong_2': 'dt2', 'lien_kich': 'lk', 'ket
 BODY = 480
 FX_DENSITY = .85            # px ảnh hiệu ứng lưu trên mỗi px tư thế
 FX_MAX = 1600
-KNIFE_LEN = 150             # px chiều dài dao lưu trong ảnh (hiển thị ~0.15 thân người)
+KNIFE_LEN = 280             # px chiều dài dao lưu trong ảnh (hiển thị ~0.26 thân người)
 
 
 def ver(path):
