@@ -26,11 +26,13 @@ const CE_CFG={
   chest:.62, waist:.5,       // ngực / eo ác ma tính theo H từ chân
   color:'#ffc4dc',
   // kết liễu: mũi tên đen triệu hồi bay từ cung lên khe nứt (khung 15 -> 18), giữ ảnh chạm khe 18–20, ảnh vỡ 21–24
-  summon:{from:15,hit:18,burst:21,end:24,scale:1.5},
+  summon:{from:15,hit:18,burst:21,end:24,scale:2.1},
   // kết liễu: Caelor nghiêng cả người quanh điểm buông dây cho cung chĩa vào đóa hồng
   aim:{in:[98,103], out:[112,116], max:40},
   // tơ đỏ: lúc giữ dùng ảnh 2 (căng, lụa nở hai đầu), nhịp tim dùng ảnh 3; không dùng ảnh 4 (chỉ trơn)
   thread:{hold:2, beat:3, from:48, maxH:.62, breathe:.06},
+  // kết liễu: phóng to các mũi tên bắn ra (tách tên, tên đen, tên cuối cùng) và cung sáng
+  fin:{scale:{tach_ten:1.7,ten_den:1.4,tien_cuoi:1.9,cung_sang:1.3}},
   // liên kích: phóng to mũi tên / hiệu ứng (nhân thêm vào boom) và đặt tâm vụ nổ giữa người đối thủ
   combo:{scale:{lua_ghim:1.45,troi:1.35,quat_canh:1.3,bao_long_vu:1.3,tien_thien:1.5,hao_quang:1.3,mua_ten:1.25,
           tia_cham:1.15,tu_cung:1.3,dai_cung:1.3,thien_nga:1.35,long_roi:1.4},
@@ -140,7 +142,7 @@ async function ceRun(a,t,r,key){
     const pt=n=>{if(n==='demon_chest')return demChest();if(n==='target_chest'||n==='rose')return tg.chest();
       const cp=e.caelor_points;let q=cp[0];for(const c of cp)if(f>=c[0])q=c;return caePt(q[1],q[2])};
     return[pt(st[1]),pt(st[2])]};
-  const sizeOf=(e,i,fr)=>(CE_CFG.boom[e.name]||1)*(key==='combo'&&CE_CFG.combo.scale[e.name]||1)*size0(e,i,fr);
+  const sizeOf=(e,i,fr)=>(CE_CFG.boom[e.name]||1)*(key==='combo'&&CE_CFG.combo.scale[e.name]||1)*(key==='fin'&&CE_CFG.fin.scale[e.name]||1)*size0(e,i,fr);
   const CENTER=new Set(key==='combo'?CE_CFG.combo.center:[]);
   const size0=(e,i,fr)=>{ // tỉ lệ ảnh (px gốc -> màn hình) theo vùng có hình
     const k=i-1;

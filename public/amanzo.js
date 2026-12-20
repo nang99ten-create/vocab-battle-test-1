@@ -78,6 +78,7 @@ const amzWarm = (() => {
   return () => {
     if (started) return;
     started = true;
+    amzLoadSounds();
     const list = Object.keys(AMZ_NAMES).flatMap(amzMoveImages);
     const next = () => {
       const src = list.shift();
@@ -131,6 +132,16 @@ const AMZ_BULB = { x: 852, y: 566, rx: 100, ry: 74 };
 const AMZ_ROOT_AT = [846, 766];
 
 /* ===== Âm thanh tự tạo, đi qua một núm riêng để có thể im lặng tuyệt đối ===== */
+// ===== Âm thanh thu sẵn: tên trong kit -> file amanzo-<tên>.mp3 =====
+const AMZ_SAMPLES = ['sparkle', 'seed', 'whip', 'poc', 'sprout', 'bloom', 'chime', 'drop', 'grass', 'boing', 'squash', 'thud', 'rustle', 'creak', 'rumble',
+  'swing', 'thump', 'wind', 'frost', 'crack', 'shatter', 'cut', 'pour', 'roar', 'snap', 'chomp', 'chew', 'gulp', 'bubble', 'squeeze', 'spit', 'splat', 'roll',
+  'branchhit', 'vinetight', 'roarlow'];
+const AMZ_FILE = { whipHit: 'branchhit', chain: 'vinetight', roarLow: 'roarlow' };
+// file thu quá nhỏ so với các tiếng khác: nâng âm lượng lúc phát (không sửa file)
+const AMZ_GAIN = { chime: 2.19, gulp: 2.69, rustle: 4.37, sparkle: 3.76, sprout: 6.61, squash: 5.01, wind: 3.02 };
+const AMZ_VOICE_LEAD = 4200;                // giọng kết liễu dài ~4,05 giây: bắt đầu sớm để nói xong ngay trước cú ngoạm (beat 66)
+const amzSnd = n => '/sprites/audio/amanzo/amanzo-' + n + '.mp3?v=1';
+const amzLoadSounds = () => { try { AMZ_SAMPLES.forEach(n => SND.load(amzSnd(n))); } catch (_) { /* bỏ qua */ } };
 const AMZ_SOUND = (() => {
   let bus = null;
   const out = () => {
@@ -205,7 +216,14 @@ const AMZ_SOUND = (() => {
     hush: () => { const [a, b] = out(); b.gain.cancelScheduledValues(a.currentTime); b.gain.setTargetAtTime(0, a.currentTime, .015); },
     open: () => { const [a, b] = out(); b.gain.cancelScheduledValues(a.currentTime); b.gain.setValueAtTime(1, a.currentTime); }
   };
-  return name => { try { kit[name]?.(); } catch (_) { /* máy không có âm thanh */ } };
+  // Tiếng thu sẵn (sprites/audio/amanzo, ElevenLabs) đi qua cùng bus để "hush"/"open" vẫn tắt mở đúng lúc;
+  // file chưa tải xong hoặc thiếu thì phát tiếng tổng hợp như cũ.
+  const play = name => {
+    const file = AMZ_FILE[name] || name;
+    if (AMZ_SAMPLES.includes(file) && SND.play(amzSnd(file), { bus: out()[1], gain: AMZ_GAIN[file] || 1 })) return;
+    kit[name]?.();
+  };
+  return name => { try { play(name); } catch (_) { /* máy không có âm thanh */ } };
 })();
 
 // beat -> âm thanh và rung màn hình khi beat bắt đầu.
@@ -284,6 +302,7 @@ function amzEdgeLeaves() {
 const amzNormals = [false, false];
 
 async function amPlay(a, t, result, kind) {
+  amzLoadSounds();
   const generation = gen;
   const live = () => generation === gen;
   const move = kind === 'hit' ? (amzNormals[a] ? 'dt2' : 'dt1') : kind === 'combo' ? 'lk' : 'kl';
@@ -562,7 +581,7 @@ async function amPlay(a, t, result, kind) {
     AMZ_SOUND('open');
     hid(attacker, 1);
     hidden = true;
-    let elapsed = 0, last = performance.now(), beatDone = 0, partClock = 0;
+    let elapsed = 0, last = performance.now(), beatDone = 0, partClock = 0, voiced = false;
     const stops = Object.entries(AMZ_STOP[move]).map(([beat, hold]) => ({ beat: +beat, at: beats[beat], hold, left: hold, quiet: !!(AMZ_QUIET[move] || {})[beat] }));
 
     const beatAt = time => {
@@ -816,6 +835,11 @@ async function amPlay(a, t, result, kind) {
       partClock = time;
       stepParts(Math.min(dt, .05), b);
 
+      // ----- giọng kết liễu: "Khu vườn của tôi đói lắm rồi... Ăn ngon miệng nhé!" nói xong ngay trước cú ngoạm -----
+      if (move === 'kl' && !voiced && time < beats[66]) {
+        const left = (beats[66] - time) / rate + stops.filter(st => st.at > time && st.at < beats[66]).reduce((m, st) => m + st.left, 0);
+        if (left <= AMZ_VOICE_LEAD) { voiced = true; try { VO.play('amanzo#' + a, 'amanzo_fin', { max: 0 }); } catch (_) { /* bỏ qua */ } }
+      }
       // ----- âm thanh / sự kiện theo beat -----
       while (beatDone < Math.floor(b)) {
         beatDone++;

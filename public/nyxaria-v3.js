@@ -12,6 +12,7 @@ const NX3_CFG={
   // hiệu ứng nổ / va chạm: phóng to so với kích thước gốc (bội số)
   boom:{cham:1.6,manh:1.4,nut:1.45,dap:1.6,tia:1.6,bong_1:1.45,bong_2:1.45,bong_3:1.45,bao_hoa:1.35,song:1.4,vo_tan:1.4,bung_tay:1.3},
   freeze:185, freezeLast:300, freezeCinch:100,  // khựng (hit stop): đòn lẻ / đòn cuối / nhịp siết (ms)
+  freezeHit:115, freezeHitLast:175,              // riêng hai đòn thường: khựng nhẹ hơn cho khỏi giật cục
   freezeChain:72, chainGap:3,  // đòn dồn (đòn sau tới trong ≤ 3 nhịp): khựng ngắn cho khỏi giật cục
   // hiệu ứng nổ / va chạm: chạy chậm lại (fxRate = tốc độ so với bảng), không dừng khi khựng,
   // hết ảnh thì giữ ảnh cuối, mờ dần và nở nhẹ trong fxTail ms
@@ -31,7 +32,30 @@ const NX3_CFG={
   reach:{hit1:2.05,hit2:1.75} // đòn thường: khoảng cách tối đa (×H) từ chân Nyxaria tới tâm địch
 };
 let nx3Alt=0;
+// ===== Âm thanh thu sẵn (sprites/audio/nyxaria, ElevenLabs) =====
+// fx: id hiệu ứng -> tên file nyxaria-<tên>.mp3 (phát lúc hiệu ứng bắt đầu); pose: [tư thế, tên]; ev: [sự kiện kết liễu, tên]
+const NX3_SFX={
+  hit1:{fx:{tu_bong:'shadowgather',nguyet:'moonlash',cham:'whipimpact',manh:'shards'}},
+  hit2:{fx:{got:'heelstomp',nut:'groundcrack',gai:'thornburst',hoa:'rosebloom'}},
+  combo:{fx:{khoi:'dash',mat:'eyeflash',ngang:'slash',cheo:'slash',duoi:'slash',bo:'slam',bong_1:'orb',bong_2:'orb',bong_3:'orb',quat_cuoi:'finallash',bao_hoa:'petalstorm'},
+    pose:[[11,'whipwrap'],[12,'whipimpact'],[18,'squeeze'],[39,'cagegrow'],[48,'cageclose']]},
+  fin:{fx:{nhat_thuc:'eclipse',bong_lan:'shadowpool',ngai_troi:'thronerise',dom_tim:'eyeflash',song:'wave',dao:'blades',mua_gai:'thornrain',hong_khep:'roseclose',vo_tan:'shatter'},
+    pose:[[25,'thornropes'],[30,'squeeze'],[31,'drag']],ev:[['tap','fingertap'],['tap','squeeze'],['sink_begin','sink']]}
+};
+const NX3_VOICE_FIN=42;                       // "Ngồi yên nào... Đêm vĩnh hằng này, ngươi sẽ không bao giờ tỉnh lại." lúc ngồi vào ngai
+// file thu nhỏ hơn hẳn các tiếng khác: nâng âm lượng lúc phát (không sửa file)
+const NX3_GAIN={blades:2.82,rosebloom:3.55,shadowgather:2.48,shards:2.09,thornrain:5.13};
+// 3 file bị hỏng khi gửi (chờ gửi lại): tạm chưa phát, nhịp đó dùng tiếng cũ. Có file thì xoá tên khỏi đây.
+const NX3_MISSING=new Set(['slash','sink','drag']);
+const nxSnd=n=>'/sprites/audio/nyxaria/nyxaria-'+n+'.mp3?v=1';
+const nxLoadSounds=()=>{try{const set=new Set(['cutin']);Object.values(NX3_SFX).forEach(o=>{Object.values(o.fx||{}).forEach(n=>set.add(n));[...(o.pose||[]),...(o.ev||[])].forEach(x=>set.add(x[1]))});set.forEach(n=>{if(!NX3_MISSING.has(n))SND.load(nxSnd(n))})}catch(_){}};
+let nxSndAt=0;
+const nxSound=n=>{if(NX3_MISSING.has(n))return false;try{if(SND.play(nxSnd(n),{gain:NX3_GAIN[n]||1})){nxSndAt=performance.now();return true}}catch(_){}return false};
+{const isNx=ch=>(CHS[ch]||{}).n==='Nyxaria';
+ S.on('room',r=>{if(r.players.some(p=>p&&isNx(p.ch)))nxLoadSounds()});
+ const enter=trEnter;trEnter=ch=>{if(isNx(ch))nxLoadSounds();return enter(ch)};}
 function nxPlay(a,t,r,kind){
+  nxLoadSounds();
   const key=kind==='fin'?'fin':kind==='combo'?'combo':(nx3Alt++%2?'hit2':'hit1');
   return nx3Run(a,t,r,key);
 }
@@ -166,11 +190,12 @@ async function nx3Run(a,t,r,key){
   const part=[];{let left=r.dmg;const n=hitTicks.length;hitTicks.forEach((_,i)=>{const v=i===n-1?left:Math.min(left,Math.round(r.dmg/n));part.push(v);left-=v})}
   let lost=0,hitN=0,koShown=false;
   const doHit=(i,big)=>{if(!live())return;const fin=i===part.length-1,q=tg.chest();lost+=part[i];
-    try{(big?SFX.boom:SFX.hit)?.()}catch(_){}
+    try{if(performance.now()-nxSndAt>90)(big?SFX.boom:SFX.hit)?.()}catch(_){}   // tiếng cũ chỉ khi nhịp này không có file nào phát
     pop('-'+part[i],q.x,q.y-20,fin?44:30,'#e9c5ff');
     if(fin){setHp(t,r.hp[t],max);if(r.fatal&&key!=='fin'){showKO();koShown=true}}else setHp(t,Math.max(r.hp[t],pre-lost),max);
     const gap=(hitTicks[i+1]??1e9)-hitTicks[i];
-    freeze(fin?NX3_CFG.freezeLast:gap<=NX3_CFG.chainGap?NX3_CFG.freezeChain:NX3_CFG.freeze);
+    const normal=key==='hit1'||key==='hit2';
+    freeze(fin?(normal?NX3_CFG.freezeHitLast:NX3_CFG.freezeLast):gap<=NX3_CFG.chainGap?NX3_CFG.freezeChain:(normal?NX3_CFG.freezeHit:NX3_CFG.freeze));
     knock(big?1.4:1)};
   // ---------- chuyển động của địch (engine điều khiển, theo đồng hồ riêng) ----------
   const tw=[];let sway=0,struggle=0,base={x:0,y:0,rot:0,sx:1,sy:1};
@@ -192,6 +217,13 @@ async function nx3Run(a,t,r,key){
   // ---------- kịch bản từng chiêu ----------
   const cues=[];               // [nhịp, hàm] chạy một lần khi đồng hồ qua nhịp đó
   const at=(tk,f)=>cues.push({tk,f,done:false});
+  // âm thanh thu sẵn: theo lúc hiệu ứng có id đó bắt đầu (đọc từ nx3data.js) và vài mốc tư thế / sự kiện
+  {const S=NX3_SFX[key]||{},fxT=id=>{const e=M.fx.find(x=>x.id===id);return e?e.frames[0].t:null};
+   const evT=n=>{const e=(M.events||[]).find(x=>x.event===n);return e?PT(e.frame)+e.offset:null};
+   Object.entries(S.fx||{}).forEach(([id,n])=>{const tk=fxT(id);if(tk!=null)at(tk,()=>nxSound(n))});
+   (S.pose||[]).forEach(([f,n])=>at(PT(f),()=>nxSound(n)));
+   (S.ev||[]).forEach(([e,n])=>{const tk=evT(e);if(tk!=null)at(tk,()=>nxSound(n))});
+   if(key==='fin')at(PT(NX3_VOICE_FIN),()=>{try{VO.play('nyxaria#'+a,'nyxaria_fin',{max:0})}catch(_){}})}
   const cinch=(ropes,tk,o={})=>at(tk,()=>{const tt=et/1000;ropes.forEach(R=>R.cinchAt.push(tt));
     tgTo({sx:1-NXT_CFG.cinch.squash},70);setTimeout(()=>{},0);at(tk+1,()=>tgTo({sx:1},120));
     const c=tg.waist();sys.ring(c.x,c.y,tg.torsoW*1.4);shake(o.k||1);dimPulse();freeze(NX3_CFG.freezeCinch);struggle=1.2;at(tk+3,()=>struggle=.35);
@@ -287,7 +319,7 @@ async function nx3Run(a,t,r,key){
   // cận cảnh toàn sân: nền tối, ảnh to hết chiều cao
   const portrait=(i,ms)=>{const wrap=add(document.createElement('div'),30);wrap.style.cssText+=';inset:0;background:rgba(5,2,10,.92);display:flex;justify-content:center;align-items:center;overflow:hidden';
     const im=portImg[i];im.style.cssText='height:100%;width:auto;max-width:none;display:block;position:static';wrap.appendChild(im);
-    wrap.animate([{opacity:0},{opacity:1,offset:.12},{opacity:1,offset:.85},{opacity:0}],{duration:ms+120,fill:'forwards'});
+    wrap.animate([{opacity:0},{opacity:1,offset:.12},{opacity:1,offset:.85},{opacity:0}],{duration:ms+120,fill:'forwards'});nxSound('cutin');
     im.animate([{transform:`translateX(${d*4}%) scale(1.04)`},{transform:'translateX(0) scale(1)'}],{duration:ms+120,easing:'ease-out',fill:'forwards'});
     setTimeout(()=>wrap.remove(),ms+150)};
   // trúng đòn theo khung

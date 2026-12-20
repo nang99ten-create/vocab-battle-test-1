@@ -14,7 +14,7 @@ const ZHI=ZHP.idle, ZHnho=ZHU('nho');
  CHS.push({n:'Zhalech',F:[{img:'zh1',w,zh:1,t:'Zhalech',u:'orb',c1:'#ead3ff',c2:'#853bcb',sk,ult},{img:'zh2',w,zh:2,t:'Zhalech',u:'orb',c1:'#ead3ff',c2:'#853bcb',sk,ult}]});
  NHOM_NV[i]='zhalech';// vào trận chỉ chờ ảnh đứng / thẻ; ảnh chiêu tải ngầm sau đó (zhRun chờ giải mã ảnh của chiêu trước khi phát)
  NHOM.zhalech=[ZHI.src,ZHnho,ZHP.dc07.src];
- SAU_NAP.zhalech=()=>{setTimeout(()=>[...Object.entries(ZHP).filter(([n])=>MID.AFR||!/\dm$/.test(n)).map(([,x])=>x.src),...Object.values(ZHF).map(x=>x.src)].forEach(s=>anhKho(s)),0)};
+ SAU_NAP.zhalech=()=>{try{zhLoadSounds()}catch(_){};setTimeout(()=>[...Object.entries(ZHP).filter(([n])=>MID.AFR||!/\dm$/.test(n)).map(([,x])=>x.src),...Object.values(ZHF).map(x=>x.src)].forEach(s=>anhKho(s)),0)};
  CARDS[i]={src:ZHP.dc07.src,c1:'#d5afff',c2:'#7420c5',zap:'#ead4ff',title:'Hắc Kính Phá Giới!',r:.75};ganAnhThe(CARDS[i]);
  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${i}"><div class="pi"><img class="p1" loading="lazy" src="${ZHnho}" alt="" draggable="false" style="--w:${Math.round(216*ZHD.nho.w/ZHD.nho.h)}"></div><b>Zhalech</b><small>Không có dạng tiến hóa</small></div>`);
  $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:i});
@@ -105,10 +105,10 @@ async function zhRun(C,r,S){
  const ctx={C,H,d,gap,lock:null,t0:0};
  const hit=i=>{
   if(!C.live())return;const fin=i===part.length-1,q=ctx.lock||C.center();lost+=part[i];
-  C.sfx(i>=3?'boom':'hit');if(i>=4)flash();if(i>=3||(fin&&!S.light))shakeStage();
+  if(performance.now()-zhSndAt>90)C.sfx(i>=3?'boom':'hit');if(i>=4)flash();   // tiếng cũ chỉ khi nhịp này không có file nào phátif(i>=3||(fin&&!S.light))shakeStage();
   pop('-'+part[i],q.x,q.y-20,S.light?35:fin?44:30+i*3,'#e9c5ff');
   if(fin){C.hitDone=true;setHp(t,r.hp[t],max);if(r.fatal)showKO()}else setHp(t,Math.max(r.hp[t],pre-lost),max);
-  hitStop(S.stop?.[i]??(fin?110:45),T);
+  hitStop(S.freeze?.[i]??S.stop?.[i]??(fin?110:45),T);
  };
  // --- đối thủ: dịch, xoay, co, mờ (tất cả qua thuộc tính riêng, không đụng transform) ---
  const st={x:0,y:0,rot:0,s:1,o:1},oldOrigin=T.style.transformOrigin,mine=[];
@@ -142,7 +142,9 @@ async function zhRun(C,r,S){
    if(S.glide?.has(n))C.body.animate([{translate:from},{translate:to}],{duration:ms,easing:'ease-in-out'});
    setFx(fx||null,size);
    S.frame?.(n,ctx);
-   if(h!==undefined){hit(h);S.hits[h]?.(ctx)}
+   for(const nm of S.sfx?.[n]||[])zhSound(nm);
+   if(S.voice===n){try{VO.play('zhalech#'+C.a,'zhalech_fin',{max:0})}catch(_){}}
+   if(h!==undefined){hit(h);S.hits[h]?.(ctx);if(S.freeze?.[h])await C.P(S.freeze[h])}   // khựng thật: cả chiêu đứng lại một nhịp
    // khung giữa RIFE (nếu có): nửa sau thời lượng hiện ảnh nội suy n -> n+1, cùng chỗ đứng
    const mid=key(S.pose,n)+'m';
    if(MID.AFR&&ZHP[mid]&&ms>=40){await C.P(Math.round(ms/2));const at=C.body.style.translate;await C.show(mid);C.body.style.translate=at;await C.P(ms-Math.round(ms/2))}
@@ -156,14 +158,14 @@ async function zhRun(C,r,S){
 
 // ===== MA VŨ BÁCH NHẬN — liên kích: 48 khung thân (k01-k48) + 36 khung hiệu ứng (x05-x45) =====
 // x38-39 bay theo đường sao chổi; x40-45 neo ở mặt đất. Sát thương 8·12·15·15·20·30%.
-const ZHCOMBO={title:'MA VŨ BÁCH NHẬN!',pose:'k',fx:'x',share:[.08,.12,.15,.15,.20,.30],glide:new Set([46,47,48]),frames:[
+const ZHCOMBO={title:'MA VŨ BÁCH NHẬN!',pose:'k',fx:'x',share:[.08,.12,.15,.15,.20,.30],stop:[30,30,30,30,35,60],glide:new Set([46,47,48]),frames:[
  [1,150,0,0],[2,120,0,0],[3,115,.08,0],[4,105,.18,0],
- [5,85,.62,0,5,2],[6,80,1,0,6,2],[7,150,1,0,7,2,0],[8,110,1,0,8,2],[9,120,1,0,9,2],[10,140,1,0,10,2],
- [11,150,1,0],[12,95,1,0,12,2.2],[13,95,1,.08,13,2.2],[14,160,1,.3,14,2.2,1],[15,120,1,.45,15,2.2],[16,120,1,.52,16,2.2],[17,125,1,.55,17,2.2],
- [18,140,1,.55],[19,170,1,.55],[20,110,.9,.55,20,2],[21,85,1.05,.58,21,2],[22,160,1.1,.58,22,2,2],[23,110,1.1,.6,23,2],[24,115,1.05,.62,24,2],[25,125,1,.62,25,2],
- [26,130,1,.65],[27,120,1,.66,27,2.2],[28,110,1,.68,28,2.2],[29,170,1,.75,29,2.2,3],[30,120,1,.85,30,2.2],[31,125,1,.9,31,2.2],[32,190,1,.9,32,2.2],[33,140,1,.9],
- [34,100,1,.9,34,2.2],[35,200,1,.9,35,2.3,4],[36,130,1,.9,36,2.3],[37,130,1,.92,37,2.2],
- [38,130,.95,.95,38,1.6],[39,110,1.05,.45,39,1.7],[40,210,1.12,0,40,0,5],[41,240,1.12,0,41,0],[42,220,1.12,0,42,0],
+ [5,85,.62,0,5,2],[6,80,1,0,6,2],[7,120,1,0,7,2,0],[8,110,1,0,8,2],[9,120,1,0,9,2],[10,140,1,0,10,2],
+ [11,150,1,0],[12,95,1,0,12,2.2],[13,95,1,.08,13,2.2],[14,125,1,.3,14,2.2,1],[15,120,1,.45,15,2.2],[16,120,1,.52,16,2.2],[17,125,1,.55,17,2.2],
+ [18,140,1,.55],[19,170,1,.55],[20,110,.9,.55,20,2],[21,85,1.05,.58,21,2],[22,125,1.1,.58,22,2,2],[23,110,1.1,.6,23,2],[24,115,1.05,.62,24,2],[25,125,1,.62,25,2],
+ [26,130,1,.65],[27,120,1,.66,27,2.2],[28,110,1,.68,28,2.2],[29,135,1,.75,29,2.2,3],[30,120,1,.85,30,2.2],[31,125,1,.9,31,2.2],[32,190,1,.9,32,2.2],[33,140,1,.9],
+ [34,100,1,.9,34,2.2],[35,160,1,.9,35,2.3,4],[36,130,1,.9,36,2.3],[37,130,1,.92,37,2.2],
+ [38,130,.95,.95,38,1.6],[39,110,1.05,.45,39,1.7],[40,175,1.12,0,40,0,5],[41,240,1.12,0,41,0],[42,220,1.12,0,42,0],
  [43,170,1,0,43,1.8],[44,160,1,0,44,1.8],[45,170,1,0,45,1.8],
  [46,170,.75,0],[47,190,.35,0],[48,220,0,0]],
  place(n,x){
@@ -272,7 +274,25 @@ const ZHNL={title:'NGUYỆT LIÊM!',pose:'nl',fx:'nlx',share:[1],stop:[45],light
  hits:[x=>{x.origin('50% 100%');x.move({x:.05,y:-.02,rot:-9},90);setTimeout(()=>x.C.live()&&x.move({x:0,y:0,rot:0},420,'ease-in-out'),200)}]};
 const zhNguyetLiem=(C,r)=>zhRun(C,r,ZHNL);
 let ZHN=0;
+// ===== Âm thanh thu sẵn (sprites/audio/zhalech, ElevenLabs): khung thân -> tên file zhalech-<tên>.mp3 =====
+ZHDC.sfx={4:['needlethrust'],7:['needlehit'],8:['butterflies'],9:['fanclose']};
+ZHNL.sfx={2:['fanopen'],3:['crescentsweep'],8:['crescenthit']};
+ZHCOMBO.sfx={1:['darkmist'],3:['fanopen'],5:['fansweep'],7:['fanhit'],12:['upslash'],14:['fanhit'],18:['ghostform'],21:['clawrake'],27:['wings'],29:['xslash'],
+ 35:['xslash'],38:['dive'],40:['groundblast'],43:['smokefade'],48:['fanclose']};
+ZHFIN.sfx={1:['darkmist'],3:['fanopen'],5:['sigilburst'],10:['ghostform'],13:['bladespin'],14:['demonform'],24:['xslash'],27:['clawrake'],30:['xslash'],31:['blacksun'],
+ 34:['compress'],36:['supernova'],39:['vortex','smokefade'],43:['ringfade'],46:['fanclose']};
+ZHFIN.voice=31;                               // "Mặt trời đen đã mọc... Tạm biệt nhé, con mồi nhỏ của ta." lúc mặt trời đen hiện ra
+ZHFIN.freeze=[150,160,160,180,230,420];       // kết liễu: khựng thật ở 6 nhát trúng (giống Levi) cho người chơi kịp thấy
+// file thu nhỏ hơn hẳn các tiếng khác: nâng âm lượng lúc phát (không sửa file)
+const ZH_GAIN={butterflies:8,needlehit:8,sigilburst:8,bladespin:6.24,vortex:5.69,clawrake:2.21,needlethrust:2.02,ringfade:2.48,smokefade:2.11};
+// 1 file bị hỏng khi gửi (chờ gửi lại): tạm chưa phát. Có file thì xoá tên khỏi đây.
+const ZH_MISSING=new Set(['crescentsweep']);
+const zhSnd=n=>'/sprites/audio/zhalech/zhalech-'+n+'.mp3?v=1';
+let zhSndAt=0;
+const zhSound=n=>{if(ZH_MISSING.has(n))return false;try{if(SND.play(zhSnd(n),{gain:ZH_GAIN[n]||1})){zhSndAt=performance.now();return true}}catch(_){}return false};
+const zhLoadSounds=()=>{try{const set=new Set();[ZHDC,ZHNL,ZHCOMBO,ZHFIN].forEach(S=>Object.values(S.sfx).flat().forEach(n=>set.add(n)));set.forEach(n=>{if(!ZH_MISSING.has(n))SND.load(zhSnd(n))})}catch(_){}};
 async function zhPlay(a,t,r,kind){
+ zhLoadSounds();
  const C=zhCtx(a,t);
  try{
   const run=kind==='fin'?zhFin:kind==='combo'?zhCombo:ZHN++%2?zhNguyetLiem:zhDiepCham;
