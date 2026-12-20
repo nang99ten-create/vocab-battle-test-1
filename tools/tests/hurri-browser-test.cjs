@@ -31,7 +31,7 @@ const SHOTS = process.env.SHOTS;
             r.bodies = Math.max(r.bodies, imgs.length);
             const hp = document.querySelector('#h' + r.t).style.width;
             if (hp !== r.hp0 && r.hpAt == null) r.hpAt = now;
-            const lines = [...document.querySelectorAll('#c' + r.t + ' svg line')];
+            const lines = [...document.querySelectorAll('#c' + r.t + ' img[src*="vet_cat"]')].filter(i => i.style.visibility !== 'hidden');
             if (lines.length && r.lineAt == null) r.lineAt = now;
             if (r.t0 == null && imgs.length) r.t0 = now;
             if (imgs.length) r.t1 = now;
@@ -70,7 +70,7 @@ const SHOTS = process.env.SHOTS;
         return p.evaluate(([move, t]) => ({
           pose: __r.pose.size, need: HK_DATA.moves[move].poses.length, bodies: __r.bodies,
           hpBeforeLine: __r.hpAt != null && __r.lineAt != null ? Math.round(__r.lineAt - __r.hpAt) : null,
-          left: document.querySelectorAll('#fx > div, #c' + t + ' svg, #cam > div[style*="z-index: 5"]').length,
+          left: document.querySelectorAll('#fx > div, #c' + t + ' .hk-cuts, #cam > div[style*="z-index: 5"]').length,
           enemy: ['translate', 'rotate', 'scale'].map(k => document.querySelector('#c' + t).style[k]).join(''),
           skew: (document.querySelector('#c' + t + ' .in img') || {}).style?.transform || '',
           cam: $('#cam').style.scale + $('#cam').style.translate,
