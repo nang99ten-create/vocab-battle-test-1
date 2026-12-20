@@ -5,6 +5,8 @@
 #   - mỗi tư thế 704 x 640, người đứng cao 480 px, điểm trụ pivot_px theo từng khung
 #   - ảnh đứng chờ dang_dung.png 1200 x 1522, trụ (600, 1446), hiển thị ở 34.68 % để khớp chiều cao
 #   - hiệu ứng: độ rộng gợi ý theo chiều cao người đứng (riêng nét cắt màn hình theo bề rộng màn hình)
+#   - vết cắt gió (vẽ riêng bằng ChatGPT): <src>/vet_cat/sheet1.png + sheet2.png, mỗi tờ 2 cột x 2 hàng ô 1024 x 256,
+#     đọc trái sang phải, trên xuống dưới = 8 khung; đường cắt nằm ngang ở y = 128 của ô, từ x = 64 đến x = 960
 # Mọi ảnh được cắt sát phần nhìn thấy; hiệu ứng lưu ở ~0.85 px cho mỗi px tư thế, tối đa 1600 px.
 # Tọa độ trong hurri-data.js giữ nguyên theo khung tư thế 704 x 640 của gói.
 import argparse, hashlib, json, os, shutil
@@ -17,7 +19,9 @@ DATA = os.path.join(ROOT, 'public', 'hurri-data.js')
 MOVES = {'danh_thuong_1': 'dt1', 'danh_thuong_2': 'dt2', 'lien_kich': 'lk', 'ket_lieu': 'kl'}
 BODY = 480
 FX_DENSITY = .85            # px ảnh hiệu ứng lưu trên mỗi px tư thế
-FX_MAX = 1600
+FX_MAX = 1800
+FX_GROW = 3                 # hiệu ứng gió hiển thị to gấp ba gợi ý của gói (trừ lá và nét cắt màn hình)
+FX_KEEP = {'la_dung', 'la_tach', 'nua_la'}
 KNIFE_LEN = 280             # px chiều dài dao lưu trong ảnh (hiển thị ~0.26 thân người)
 
 
@@ -146,7 +150,7 @@ def main():
             screen = e.get('width_units') == 'screen'
             jobs = []
             for i, f in enumerate(e['files']):
-                w = (1400 if screen else e['width'][i] * BODY * FX_DENSITY)
+                w = (1400 if screen else e['width'][i] * BODY * FX_DENSITY * (1 if e['name'] in FX_KEEP else FX_GROW))
                 jobs.append((os.path.join(src, f), os.path.join(OUT, 'fx', '%s_%s%d.webp' % (move, e['name'], i + 1)), e['visible_rects_px'][i], w))
             files = list(pool.map(job_fx, jobs))
             item = {'n': e['name'], 'layer': e['layer'], 'w': e['width'], 'screen': screen, 'f': e['frames'],
@@ -158,6 +162,18 @@ def main():
         out['fx'] = fx
         data['moves'][move] = out
         print(move, len(poses), 'tư thế,', sum(len(e['files']) for e in fx), 'ảnh hiệu ứng')
+
+    # ----- vết cắt gió: 8 khung, giữ nguyên khung ô để mốc đường cắt không đổi, thu về 3/4 -----
+    cut_dir = os.path.join(src, 'vet_cat')
+    if os.path.isdir(cut_dir):
+        frames = []
+        for sheet in ('sheet1.png', 'sheet2.png'):
+            im = Image.open(os.path.join(cut_dir, sheet)).convert('RGBA')
+            for r in range(2):
+                for c in range(2):
+                    cell = im.crop((c * 1024, r * 256, c * 1024 + 1024, r * 256 + 256)).resize((768, 192), Image.LANCZOS)
+                    frames.append(save(cell, os.path.join(OUT, 'fx', 'vet_cat%d.webp' % (len(frames) + 1)), 84))
+        data['slash'] = {'cell': [768, 192], 'line': [48, 720, 96], 'v': frames}
 
     with open(DATA, 'w', encoding='utf-8') as f:
         f.write('// Sinh tự động bởi tools/build_hurri_wind.py, đừng sửa tay.\nconst HK_DATA = ')
