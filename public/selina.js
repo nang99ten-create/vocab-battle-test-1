@@ -34,7 +34,7 @@ const SL_STOP = {
 };
 const SL_CUT = { 37: 0, 49: 1, 63: 2 };     // ảnh cận A / B / C (khung -> thứ tự)
 // Vài ảnh trong gói vẽ to hơn cỡ dùng trên sân mẫu: hệ số chỉnh theo mắt (đĩa cán cân dùng ti_le của bộ cán cân)
-const SL_FX_K = { long_vu: .6, ba_vong: .34, ken_mo: .48, nhat_luan: .62, cham_tran: .7, sap_can: SLD.scale.dia_sau.ti_le };
+const SL_FX_K = { long_vu: .6, ba_vong: .34, ken_mo: .48, nhat_luan: .62, cham_tran: .7, sao_bang: 1.9, sap_can: SLD.scale.dia_sau.ti_le };   // sao_bang: tia sao từ trời xuống to hơn
 
 const slSrc = (dir, name, v) => SL_ROOT + dir + '/' + name + '.webp?v=' + v;
 const slImg = (a, src) => ({ ox: a[0], oy: a[1], w: a[2], h: a[3], k: a[4], W: a[6], H: a[7], src });
@@ -379,7 +379,7 @@ async function ttPlay(a, t, result, kind) {
       for (let i = fi; i >= 42; i--) if (FR[i].khong_lo) { giant = FR[i].khong_lo; break; }
       if (giant && frameNo <= 56) {
         const im = M.fx[giant.n], el = pools.backE.take();
-        const gp = scenePt([960, 560]);
+        const gp = scenePt([560, 560]);                       // lệch sang phía Selina để cột cân không che mặt
         slPlace(el, im, gp.x, gp.y, [im.W / 2, im.H / 2], u, dir < 0);
         el.style.opacity = slClamp((f - 42.5) / 1.5).toFixed(3);
       }

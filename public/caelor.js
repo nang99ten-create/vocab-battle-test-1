@@ -98,6 +98,7 @@ async function ceRun(a,t,r,key){
   const layer=(z,parent,before)=>{const e=add(document.createElement('div'),z,parent,before);e.style.inset='0';return e};
   const Lfront=layer(10),Lcae=layer(8),Ldem=layer(7),LbehindDem=layer(6),LbehindTg=layer(null,cam,cam.querySelector('.ch'));
   act.caelor.forEach(i=>Lcae.appendChild(i));(act.ac_ma||[]).forEach(i=>Ldem.appendChild(i));
+  if(key==='fin')Lcae.style.zIndex=11; // kết liễu: Caelor luôn ở trên các mũi tên lớn, không bị che mặt
   const LAY={front:Lfront,behind_target:LbehindTg,behind_demon:LbehindDem};
   for(const n in M.fx)fxI[n].forEach(i=>(LAY[M.fx[n].layer]||Lfront).appendChild(i));
   beat2.forEach(i=>Lfront.appendChild(i));
