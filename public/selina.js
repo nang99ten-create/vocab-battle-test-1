@@ -19,6 +19,11 @@ const SL_ROOT = '/sprites/selina/';
 const SL_UNIT = 400 / SLD.idle.img[3];        // đơn vị game / px ảnh đứng chờ (đứng cao ~400)
 const SL_NAMES = { dt1: 'Nhất Vũ!', dt2: 'Dực Nhận!', lk: 'THẤT ÂM THIÊN GIAI!', kl: 'CÁN CÂN KHẢI HUYỀN' };
 const SL_SPEED = { dt1: .62, dt2: .62, lk: .64, kl: .66 };
+// kết liễu chậm hơn ở đoạn biến hình (1-24) và lúc cán cân xuất hiện (25-40) để người chơi kịp ngắm
+const SL_SLOW = { kl: [[1, 24, .36], [25, 40, .42], [41, 56, .52], [57, 72, .56]] };
+const SL_LINGER = { dt1: 3, dt2: 3, lk: 3, kl: 5 };   // mỗi hiệu ứng giữ thêm vài khung (mờ dần) sau ảnh cuối
+// hố áp lực / cú nện: điểm trên ảnh gốc (giữa mặt đĩa) đặt đúng chân địch, thay cho tâm ảnh
+const SL_GROUND_PV = { ho_ap_luc: 650, ep_dat: 660 };
 const SL_GROW = 1.2;                          // hiệu ứng cỡ vừa (≤ 900 px gốc) to thêm; hiệu ứng toàn cảnh giữ nguyên
 const SL_STOP = {
   dt1: { 13: [270] },
@@ -292,7 +297,20 @@ async function ttPlay(a, t, result, kind) {
           if (last) placeFx(last, heroPt(st.chan), fxScale(last, g), pools.back);
         }
       }
-      for (const e of FR[fi].fx) {
+      // hiệu ứng vừa hết: giữ ảnh cuối thêm vài khung, mờ dần
+      const linger = SL_LINGER[move] || 0;
+      for (const [grp, L0] of lastOf) {
+        if (frameNo <= L0.f || frameNo > L0.f + linger || /^bac_|^phu_long/.test(grp)) continue;
+        drawOne(L0.e, slClamp(1 - (frameNo - L0.f) / (linger + 1)));
+      }
+      for (const e of FR[fi].fx) drawOne(e, 1);
+      if (fin) drawScene(fi, frameNo);
+      Object.values(pools).forEach(p => p.end());
+    };
+    const lastOf = new Map();
+    FR.forEach((fr, i) => fr.fx.forEach(e => lastOf.set(e.n.replace(/_\d+$/, ''), { f: i + 1, e })));
+    function drawOne(e, op) {
+      {
         const scene = fin && SCENE.test(e.n), step = /^bac_/.test(e.n) && e.pos[0] < 1200;
         const nearEnemy = !fin && !step && e.pos[0] >= 1150;
         const pos = scene ? scenePt(e.pos) : nearEnemy ? enemyPt(e.pos) : heroPt(e.pos);
@@ -302,13 +320,20 @@ async function ttPlay(a, t, result, kind) {
           // chiếc lông lớn phủ lên người địch (theo vị trí và cỡ thật của địch)
           const im = M.fx[e.n], b = slBox(enemyImg || enemy);
           placeFx(e.n, { x: b.x + b.w / 2, y: b.y + b.h * .62 }, Math.max(b.w * 2.2, b.h * 1.5) / (im.w / im.k), pool);
-          continue;
+          return;
         }
-        placeFx(e.n, pos, fxScale(e.n, S0), pool);
+        const gp = SL_GROUND_PV[e.n.replace(/_\d+$/, '')], Sx = fxScale(e.n, S0);
+        if (gp) {
+          // mặt hố nằm đúng mặt đất dưới chân địch (không tụt xuống dưới sàn)
+          const im = M.fx[e.n], el = pool.take();
+          slPlace(el, im, pos.x, E.ground + 4, [im.W / 2, gp], Sx, dir < 0);
+          if (op < 1) el.style.opacity = op.toFixed(3);
+          return;
+        }
+        const el = placeFx(e.n, pos, Sx, pool);
+        if (el && op < 1) el.style.opacity = op.toFixed(3);
       }
-      if (fin) drawScene(fi, frameNo);
-      Object.values(pools).forEach(p => p.end());
-    };
+    }
 
     /* ===== Kết liễu: cán cân, mây, lông vũ, khổng lồ ===== */
     const SC = SLD.scale;
@@ -554,7 +579,8 @@ async function ttPlay(a, t, result, kind) {
             jitter = stop.quiet ? 0 : Math.sin((stop.hold - stop.left) * .2) * 3 * Math.max(0, stop.left / stop.hold);
             if (stop.left <= 0) { stops.shift(); jitter = 0; }
           } else if (tt < artEnd) {
-            let next = tt + step * rate;
+            const fNow = Math.floor(tt / FD) + 1, slow = (SL_SLOW[move] || []).find(([a1, b1]) => fNow >= a1 && fNow <= b1);
+            let next = tt + step * (slow ? slow[2] : rate);
             if (stop && next >= stop.at) next = stop.at;
             tt = Math.min(next, artEnd);
           }
