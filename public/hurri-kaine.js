@@ -80,6 +80,7 @@ const hkWarm = (() => {
   return () => {
     if (started) return;
     started = true;
+    hkLoadSounds();
     const list = [...new Set([...HK_KN.map(k => k.src), ...Object.keys(HK_NAMES).flatMap(hkMoveImages)])];
     const next = () => { const src = list.shift(); if (src) fetch(src).then(r => r.blob()).catch(() => {}).then(next); };
     for (let i = 0; i < 4; i++) next();
@@ -287,6 +288,33 @@ const HK_SOUND = {
   snap: () => { tone(3400, 3150, .028, 'square', .035); },
   gust: () => { noise(1.3, .55, 850); noise(.55, .35, 3200); tone(85, 30, 1.1, 'sine', .38); }
 };
+/* Âm thanh thật (ElevenLabs, sprites/audio/hurri). Tiếng nào có tệp thì phát tệp, tệp thiếu thì giữ bản tổng hợp ở trên. */
+const HK_SND_V = 1;
+const HK_SND_FILE = {                     // tên tiếng trong HK_SOUND -> tệp
+  breath: 'breath', cloth: 'cloth', wind: 'wind', sand: 'sand', boot: 'boot', step: 'step', tick: 'tick', clack: 'clack',
+  rip: 'windcut', hiss: 'windcut', metal: 'metal', press: 'step', slam: 'heelslam', whoosh: 'dash', pop: 'pop', heart: 'heart',
+  leaf: 'leaf', snap: 'snap', gust: 'burst'
+};
+const HK_SND_EXTRA = ['slice1', 'slice2', 'knifefly', 'sheathe', 'silence', 'whisper', 'ring', 'rush', 'return'];
+const HK_SND_GAIN = { breath: 1.4, step: .8, tick: .9, silence: .8, heart: 1.2, leaf: .9, whisper: 1.1, burst: 1.2 };
+const HK_SND_MISSING = new Set(['clack', 'heelslam', 'pop', 'sand']);   // 4 tệp trong gói bị hỏng: tạm dùng tiếng tổng hợp
+const hkSndUrl = n => '/sprites/audio/hurri/hurri-' + n + '.mp3?v=' + HK_SND_V;
+const hkSnd = (n, o = {}) => {
+  if (HK_SND_MISSING.has(n)) return false;
+  try { return SND.play(hkSndUrl(n), { gain: HK_SND_GAIN[n] || 1, ...o }); } catch (_) { return false; }
+};
+const hkLoadSounds = () => {
+  try { new Set([...Object.values(HK_SND_FILE), ...HK_SND_EXTRA]).forEach(n => { if (!HK_SND_MISSING.has(n)) SND.load(hkSndUrl(n)); }); } catch (_) { /* không có âm thanh */ }
+};
+for (const [k, synth] of Object.entries(HK_SOUND)) {
+  const file = HK_SND_FILE[k];
+  if (!file) continue;
+  HK_SOUND[k] = (...args) => {
+    const o = k === 'rip' ? { delay: args[0] || 0, rate: .95 + Math.random() * .12 } : k === 'press' ? { rate: 1 + (args[0] || 0) * .12 } : {};
+    if (!hkSnd(file, o)) synth(...args);
+  };
+}
+
 function hkWhisper(text) {
   try {
     if (muted) return;
@@ -365,6 +393,7 @@ function hkShake(k = 1) {
 }
 
 async function hkPlay(a, t, result, kind) {
+  hkLoadSounds();
   const generation = gen;
   const live = () => generation === gen;
   const move = kind === 'hit' ? (hkNormals[a] ? 'dt2' : 'dt1') : kind === 'combo' ? 'lk' : 'kl';
@@ -1057,14 +1086,14 @@ async function hkPlay(a, t, result, kind) {
     /* ===== Âm thanh và sự kiện theo khung ===== */
     const CUE = {
       dt1: { 1: ['breath', 'cloth'], 6: ['wind'], 8: ['__contact'], 10: ['boot'], 12: ['sand'], 14: ['boot'] },
-      dt2: { 2: ['metal'], 6: ['press0'], 9: ['press1'], 12: ['press2'], 15: ['wind'], 19: ['__heel'], 21: ['cloth'], 23: ['boot'] },
+      dt2: { 2: ['metal', '~knifefly'], 6: ['press0'], 9: ['press1'], 12: ['press2'], 15: ['wind'], 19: ['__heel'], 21: ['cloth'], 23: ['boot'] },
       lk: {
         1: ['breath'], 9: ['sand'], 12: ['__contact'], 14: ['pop'], 15: ['whoosh'], 18: ['__contact'], 20: ['cloth'], 23: ['__contact'], 24: ['pop'],
         25: ['wind'], 28: ['__contact'], 30: ['pop'], 33: ['__contact'], 38: ['whoosh'], 39: ['__contact'], 41: ['boot'], 44: ['step'],
-        51: ['tick'], 53: ['clack'], 54: ['tick'], 55: ['clack'], 56: ['tick'], 57: ['clack', '__open'], 58: ['wind']
+        51: ['tick'], 53: ['clack'], 54: ['tick'], 55: ['clack'], 56: ['tick'], 57: ['clack', '__open'], 58: ['wind', '~sheathe']
       },
       kl: {
-        1: ['breath'], 3: ['breath'], 13: ['step'], 15: ['step'], 17: ['step'], 19: ['step'], 20: ['step'], 22: ['tick'], 24: ['tick'], 25: ['tick'],
+        1: ['breath'], 3: ['breath'], 12: ['~silence'], 13: ['step'], 15: ['step'], 17: ['step'], 19: ['step'], 20: ['step'], 22: ['tick', '~ring'], 24: ['tick'], 25: ['tick'],
         26: ['tick'], 27: ['tick'], 29: ['tick', 'leaf'], 33: ['leaf'], 45: ['snap', '__mark'], 47: ['step'], 49: ['step'], 51: ['step'], 56: ['__whisper'],
         59: ['__rush'], 62: ['__burst'], 64: ['step'], 66: ['leaf']
       }
@@ -1093,6 +1122,7 @@ async function hkPlay(a, t, result, kind) {
           contact++;
           sway(now, move === 'lk' ? 3.5 : 4.5);
           HK_SOUND.whoosh();
+          hkSnd(contact % 2 ? 'slice1' : 'slice2', { gain: .9 });
         } else if (cue === '__heel') {
           damage();
           HK_SOUND.slam();
@@ -1104,12 +1134,13 @@ async function hkPlay(a, t, result, kind) {
         } else if (cue === '__mark') {
           recordCut({ h: (E.ground - cutFist.y) / E.h, ang: 0, len: 1 });   // một nhát chém duy nhất, ngang tầm nắm tay
           sway(now, 0);
-        } else if (cue === '__whisper') whisper();
+        } else if (cue === '__whisper') { whisper(); hkSnd('whisper'); }
         else if (cue === '__rush') {
-          HK_SOUND.wind();
+          if (!hkSnd('rush')) HK_SOUND.wind();
         } else if (cue === '__burst') {
           burstArt = T(62);
         } else if (cue.startsWith('press')) HK_SOUND.press(+cue.slice(5));
+        else if (cue.startsWith('~')) hkSnd(cue.slice(1));       // tiếng chỉ có ở dạng tệp
         else if (HK_SOUND[cue]) HK_SOUND[cue]();
       }
     };
@@ -1332,6 +1363,7 @@ async function hkPlay(a, t, result, kind) {
         world.colorBack = now;
         burstAt = now;
         HK_SOUND.gust();
+        hkSnd('return', { delay: .7 });
         thawWorld();
         const c = cuts[0];
         if (c) reveal([c], now, .22, 5, 2); else damage();
