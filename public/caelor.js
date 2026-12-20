@@ -58,8 +58,20 @@ const CE_NAMES={hit1:'Tâm Tiễn!',hit2:'Song Dực Họa Tâm!',combo:'THIÊN 
   ganAnhThe(CARDS[index]);
 })();
 
+// ===== ÂM THANH (sprites/audio/caelor): khung hình -> tiếng, khớp khung đầu của từng hiệu ứng =====
+const CE_SFX={
+  hit1:{1:'draw',13:'release',19:'petals'},
+  hit2:{1:'wingfold',8:'wingflap',14:'twinarrow',16:'split'},
+  combo:{3:'pin',13:'lift',14:'wingflap',22:'featherstorm',31:'skyshot',32:'halo',35:'arrowrain',37:'draw',40:'bigbow',44:'swan',50:'petals'},
+  fin:{7:'split',15:'darkarrow',18:'contract',21:'demon',45:'thread',48:'heartbeat',55:'whip',67:'thorns',77:'darkrose',90:'lightbow',104:'finalshot',112:'heartshatter'}
+};
+const CE_VOICE_FIN=113;                       // khung bắt đầu câu "Khế ước đã ký... Trái tim ngươi, giờ thuộc về ta."
+const ceSnd=n=>'/sprites/audio/caelor/caelor-'+n+'.mp3';
+const ceLoadSounds=()=>{try{[...new Set(Object.values(CE_SFX).flatMap(o=>Object.values(o))),'hit'].forEach(n=>SND.load(ceSnd(n)))}catch(_){}};
+const ceSound=n=>{try{return SND.play(ceSnd(n))}catch(_){return false}};
 let ceAlt=0;
 function cePlay(a,t,r,kind){
+  ceLoadSounds();
   const key=kind==='fin'?'fin':kind==='combo'?'combo':(ceAlt++%2?'hit2':'hit1');
   return ceRun(a,t,r,key);
 }
@@ -192,7 +204,7 @@ async function ceRun(a,t,r,key){
   const part=[];{let left=r.dmg;const n=M.hits.length;M.hits.forEach((_,i)=>{const v=i===n-1?left:Math.min(left,Math.round(r.dmg/n));part.push(v);left-=v})}
   let lost=0,koShown=false;
   const doHit=(i,big)=>{if(!live())return;const fin=i===part.length-1,q=tg.chest();lost+=part[i];
-    try{(big?SFX.boom:SFX.hit)?.()}catch(_){}
+    try{if(!ceSound('hit'))SFX.hit?.();if(big)SFX.boom?.()}catch(_){}
     pop('-'+part[i],q.x,q.y-20,fin?44:30,CE_CFG.color);
     if(fin){setHp(t,r.hp[t],max);if(r.fatal&&key!=='fin'){showKO();koShown=true}}else setHp(t,Math.max(r.hp[t],pre-lost),max);
     const gap=(M.hits[i+1]??1e9)-M.hits[i];
@@ -221,6 +233,8 @@ async function ceRun(a,t,r,key){
     at(M.ko||130,()=>{if(r.fatal&&!koShown){showKO();koShown=true}});
   }
   M.hits.forEach((f,i)=>at(f,()=>doHit(i,i===M.hits.length-1)));
+  Object.entries(CE_SFX[key]||{}).forEach(([f,n])=>at(+f,()=>ceSound(n)));
+  if(key==='fin')at(CE_VOICE_FIN,()=>{try{VO.play('caelor#'+a,'caelor_fin',{max:0})}catch(_){}});
   // cận mặt toàn sân
   let cutEl=null;const cutin=i=>{if(cutEl&&cutEl._i===i)return;if(cutEl){cutEl.remove();cutEl=null}if(i==null)return;
     const w=add(document.createElement('div'),30);w._i=i;w.style.cssText+=';inset:0;background:rgba(14,4,10,.93);display:flex;justify-content:center;align-items:center;overflow:hidden';
@@ -293,3 +307,7 @@ async function ceRun(a,t,r,key){
   }catch(e){if(e!==EVAB)console.error(e)}
   finally{delete fx.dataset.ce2;tg.restore();hid(A,0);made.forEach(e=>e.remove())}
 }
+// Tải trước tiếng của Caelor khi cô có mặt trong phòng hoặc vào phòng tập.
+{const isCae=ch=>(CHS[ch]||{}).n==='Caelor';
+ S.on('room',r=>{if(r.players.some(p=>p&&isCae(p.ch)))ceLoadSounds()});
+ const enter=trEnter;trEnter=ch=>{if(isCae(ch))ceLoadSounds();return enter(ch)};}

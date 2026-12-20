@@ -77,6 +77,7 @@ const lhWarm = (() => {
   return () => {
     if (started) return;
     started = true;
+    lhLoadSounds();
     const list = Object.keys(LH_NAMES).flatMap(move => [...LH_POSE[move].map(p => p.src),
       ...new Set(LH_DATA.time[move].ticks.flatMap(tick => tick[5]))].map(x => LH_ART[x] ? LH_ART[x].src : x));
     const next = () => {
@@ -306,8 +307,18 @@ const LH_SOUND = (() => {
     hush: () => { const [a, b] = out(); b.gain.cancelScheduledValues(a.currentTime); b.gain.setTargetAtTime(0, a.currentTime, .012); },
     open: () => { const [a, b] = out(); b.gain.cancelScheduledValues(a.currentTime); b.gain.setValueAtTime(1, a.currentTime); }
   };
-  return name => { try { kit[name]?.(); } catch (_) { /* máy không có âm thanh */ } };
+  // Tiếng thu sẵn (sprites/audio/levi) đi qua cùng bus để vẫn bị tắt đúng lúc "hush"; chưa tải xong thì dùng tiếng tổng hợp.
+  const play = name => {
+    const file = name === 'slashL' || name === 'slashR' ? 'slash' : name;
+    if (LH_SAMPLES.includes(file) && SND.play(LH_SAMPLE(file), { bus: out()[1], pan: name === 'slashL' ? -.6 : name === 'slashR' ? .6 : 0 })) return;
+    kit[name]?.();
+  };
+  return name => { try { play(name); } catch (_) { /* máy không có âm thanh */ } };
 })();
+const LH_SAMPLES = ['brush', 'burst', 'dart', 'drop', 'drum', 'falls', 'geyser', 'lash', 'paper', 'plant', 'roar', 'shut', 'slash', 'squeeze', 'suck', 'water', 'wind'];
+const LH_SAMPLE = name => '/sprites/audio/levi/levi_' + name + '.mp3';
+const LH_VOICE_LEAD = 2245;                 // ms từ đầu file levi_fin.mp3 tới chữ "Phong!"
+const lhLoadSounds = () => { try { LH_SAMPLES.forEach(n => SND.load(LH_SAMPLE(n))); } catch (_) { /* bỏ qua */ } };
 
 // beat -> âm thanh và rung màn hình khi beat bắt đầu.
 const LH_CUES = {
@@ -385,6 +396,7 @@ function lhTarget(field, enemy) {
 const lhNormals = [false, false];
 
 async function lhPlay(a, t, result, kind) {
+  lhLoadSounds();
   const generation = gen;
   const live = () => generation === gen;
   const move = kind === 'hit' ? (lhNormals[a] ? 'dt2' : 'dt1') : kind === 'combo' ? 'lk' : 'kl';
@@ -466,7 +478,7 @@ async function lhPlay(a, t, result, kind) {
     hid(attacker, 1);
     hidden = true;
     enemy.style.transformOrigin = '50% 100%';
-    let elapsed = 0, last = performance.now(), beatDone = 0, hushed = false, jolt = 0;
+    let elapsed = 0, last = performance.now(), beatDone = 0, hushed = false, voiced = false, jolt = 0;
     const stops = Object.entries(LH_STOP[move]).map(([beat, hold]) => ({ at: beats[beat], hold, left: hold }));
 
     const draw = time => {
@@ -519,11 +531,16 @@ async function lhPlay(a, t, result, kind) {
         beatDone++;
         for (const cue of LH_CUES[move][beatDone] || []) {
           if (cue === 'shake') shakeStage();
-          else if (cue === 'seal') { shout(a, 'Phong!', 1); lhSayVi('Phong!'); } else LH_SOUND(cue);
+          else if (cue === 'seal') { shout(a, 'Phong!', 1); if (!voiced) lhSayVi('Phong!'); } else LH_SOUND(cue);
         }
         if (beatDone === LH_DAMAGE[move]) damage();
       }
       if (move === 'kl' && !hushed && time >= beats[46] - 300 * rate) { hushed = true; LH_SOUND('hush'); }
+      // Giọng kết liễu: bắt đầu sớm để chữ "Phong!" rơi đúng beat phong ấn (tính cả các lần khựng còn lại).
+      if (move === 'kl' && !voiced && time < beats[46]) {
+        const left = (beats[46] - time) / rate + stops.filter(st => st.at > time && st.at < beats[46]).reduce((m, st) => m + st.left, 0);
+        if (left <= LH_VOICE_LEAD) { voiced = true; try { VO.play('levi#' + a, 'levi_fin', { max: 0 }); } catch (_) { voiced = false; } }
+      }
     };
 
     draw(0);
