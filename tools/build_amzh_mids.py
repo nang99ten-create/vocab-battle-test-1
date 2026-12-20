@@ -18,7 +18,6 @@ from mid_lib import Sprite, make_mids
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, 'tools', '.rife', 'cache-amzh')
 CHARS = {
-    'am': dict(data='public/amdata.js', var='AMD', dir='sprites/amanzo', moves=[('n', 12), ('l', 48)]),
     'zh': dict(data='public/zhdata.js', var='ZHD', dir='public/sprites/zhalech', moves=[('dc', 12), ('nl', 12)]),
 }
 # Cặp đã duyệt bằng mắt (khóa = khung đầu của cặp). Cặp bị loại: mất tay/đũa/quạt khi vung, vệt đen, chân nhoè
