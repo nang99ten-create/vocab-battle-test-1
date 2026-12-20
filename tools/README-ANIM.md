@@ -198,19 +198,16 @@ python3 tools/build_ariael.py --only fx,extra                              # ch�
 - Ba đoạn đổi dáng lớn 18→19→20→21 có bốn khung nối Gemini đã kiểm ảnh. Chạy `python tools/build_ariael_mids.py` để thêm vào MIDDATA. Đã thử RIFE nhưng bỏ kết quả biến dạng/nhoè; không dùng chồng hai thân nhân vật. Mỗi ảnh chỉ hiện sau khi giải mã; neo chân và di chuyển bằng tween, khung giữa 40 ms.
 - Kiểm thử: `node --test tools/tests/ariael-fin.test.cjs`. Kiểm thử phòng tập thực (Playwright + Chromium có sẵn): chạy server và `CHROMIUM_PATH=/path/to/chromium node tools/tests/ariael-browser-test.cjs`. Xác nhận đủ 32 pose, 28 FX, có khung nối, tối đa một pose hiện tại mỗi thời điểm và dọn sạch hiệu ứng khi xong.
 
-## Bộ ảnh chuẩn "mô tả chiêu thức" (Amanzo v4, Zhalech đánh thường v2)
+## Bộ ảnh chuẩn "mô tả chiêu thức" (Zhalech đánh thường v2; Amanzo v4 cũ đã thay bằng Pháp Sư Rừng, xem cuối tệp)
 Gói ảnh theo chuẩn: thân 3×2 ô 512×384 với **mốc chân cố định (224, 346)**, hiệu ứng 3×1 ô 512×512 (mốc giữa) hoặc ảnh đơn 1920×960.
 `tools/sheet_cut.py` cắt theo đúng mốc đó (không tự đo tâm thân) nên bước tới / trượt vẽ sẵn trong ô được giữ nguyên;
 mỗi chiêu một tỉ lệ U cho cả thân và hiệu ứng (`sc` trong dữ liệu hiệu ứng) để hiệu ứng đúng cỡ so với người.
 ```bash
 python3 tools/build_zhalech_normals.py   # gemini_raw/zhalech/normal-v2 -> dc01..12, nl01..12, fx/dcx*, fx/nlx*, idle, nho
-python3 tools/build_amanzo_v4.py         # gemini_raw/amanzo/{normal,combo}-v4 -> n01..12, l01..48, fx/nx*, fx/lx*, idle, nho
 ```
 - **Dáng đứng yên = khung 01** của đòn thường mới (cùng tệp ảnh) → không lệch tông/ngoại hình giữa lúc đứng và lúc ra đòn.
 - Điểm neo hiệu ứng theo mô tả nằm trong bảng ở đầu mỗi script (đầu đũa/chóp quạt `tip` của tư thế, đầu sao chổi, mảnh lá vàng…).
-- Engine: Zhalech dùng `zhRun` (thêm `gap`, `stop`, `light`); Amanzo dùng `amRun` mới trong `public/amanzo.js` (giàn `amRig` điều khiển đối thủ).
-- Kết liễu Amanzo vẫn là bộ ảnh cũ (chưa có ảnh theo kiểu mới). Đánh thường thứ hai "Hạt Mầm Mộc Kích" đã bỏ vì vẽ theo kiểu cũ.
-- Kiểm tra: `node tools/tests/amanzo-engine-test.cjs`, `CHROMIUM_PATH=/opt/pw-browsers/chromium node tools/tests/amanzo-browser-test.cjs` (cần `node server.js`).
+- Engine: Zhalech dùng `zhRun` (thêm `gap`, `stop`, `light`).
 - Khung giữa RIFE (nội suy, gấp đôi số khung thân): `python3 tools/build_amzh_mids.py --qa /tmp/qa` sinh mọi cặp + ảnh kiểm,
   `python3 tools/build_amzh_mids.py` ghi các cặp trong `KEEP` (đã duyệt bằng mắt) thành tư thế `<khung>m`. `amRun`/`zhRun` hiện
   khung giữa ở nửa sau thời lượng mỗi khung. Cặp vung đũa/quạt nhanh hay mất tay hoặc có vệt đen nên bị loại dù điểm cao.
@@ -226,3 +223,17 @@ python3 tools/build_amanzo_v4.py         # gemini_raw/amanzo/{normal,combo}-v4 -
 - Cỡ và chỗ đặt từng hiệu ứng: bảng `LH_FX` (`lhFull` = phủ cả sân). Phản ứng đối thủ: `LH_ENEMY`. Âm thanh và rung: `LH_CUES`.
 - Kiểm tra: `node server.js &` rồi `CHROMIUM_PATH=... node tools/tests/levi-browser-test.cjs`.
 - `gemini_raw/levi-hydrosmind/` là ảnh gốc của bộ chiêu cũ, không còn dùng.
+
+## Amanzo – Pháp Sư Rừng (12/2026)
+- Bốn chiêu đánh xa: Gieo Hoa, Nấm Bật (đòn thường, luân phiên), Một Đời Cây (liên kích), Vườn Đói (kết liễu). Ảnh gốc: gói `Phap_Su_Rung.zip`
+  (khung cảnh 1536×864, pháp sư neo (308, 766), điểm tác động x = 1080, `timeline.json` mỗi chiêu). Ảnh gốc ~150 MB, không đưa vào git.
+- Dựng ảnh: `python3 tools/build_amanzo_forest.py --src <thư mục Phap_Su_Rung> --portrait <ảnh chân dung.png>` -> `sprites/amanzo/{mage,plant,fx,cut,part,loop}`
+  và `public/amanzo-data.js`. Mỗi khung cắt sát, khung trùng dùng chung tệp. Hiệu ứng bay giữa hai người được chia 3 dải: dải trái theo
+  pháp sư, dải giữa kéo giãn, dải phải ghim vào địch, nên đúng cả khi khoảng cách trong game khác gói ảnh (điện thoại dựng đứng).
+- **Không dùng khung nội suy.** Tốc độ `AMZ_SPEED`, khựng `AMZ_STOP` (ms), giữ khung thêm `AMZ_HOLD`, đều ở đầu `public/amanzo.js`.
+- Địch bị điều khiển thật theo beat trong `enemyPose`: hạt bám ngực (Gieo Hoa), đứng trên mũ nấm rồi bị hất (Nấm Bật), lọt trong tán cây và
+  bị đóng băng (Một Đời Cây, có lớp lá che phía trước), bị tung hứng – ngoạm – nuốt (khối phồng ở cổ, bóng địch trong bầu) – nhả ra (Vườn Đói).
+  Số đo trên ảnh: `AMZ_CAP` (mũ nấm), `AMZ_TREE` (ngọn tán), `AMZ_BITES`, `AMZ_MOUTH`, `AMZ_NECK`, `AMZ_BULB`.
+- Kiểm tra: `node server.js &` rồi `CHROMIUM_PATH=... node tools/tests/amanzo-browser-test.cjs` (máy tính và điện thoại dựng đứng).
+  Đặt `window.amzPauseAt = <beat>` trong trình duyệt để dừng chiêu ở một nhịp khi chụp ảnh kiểm tra.
+- `gemini_raw/amanzo/` là ảnh gốc của bộ chiêu cũ, không còn dùng.
