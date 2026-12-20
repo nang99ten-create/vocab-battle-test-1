@@ -180,27 +180,13 @@ python3 tools/build_gemini_sheet.py --sheet gemini_raw/voltra/fx_slash.png --kin
 - Diễn viên (vlActor, rcActor): mỗi lần đổi tư thế xoá ngay ảnh sót (khung giữa RIFE / tư thế đang hoà dở), chỉ giữ ảnh ngay trước để hoà;
   kết thúc ở dáng `idle` thì đổi sang ảnh gốc ngay (không mờ dần chồng lên ảnh gốc) => không bao giờ hiện 2 thân cùng lúc.
 
-## Ariael: tư thế + hiệu ứng cắt từ ảnh đã tách nền (đòn thường + Liên kích/Kết liễu)
-Ariael (nhân vật số 14, `public/ariael.js`, số đo `public/ardata.js`) dùng bộ phát DOM kiểu Richter (`arActor`/`arCtx`), kẻ địch được nhấc/hút/văng bằng `arRig`.
-```bash
-python3 tools/build_ariael.py --src <thư mục chứa <hash>-image.png>      # tư thế z01..z32 + idle + nho, hiệu ứng, ảnh Gemini vẽ thêm
-python3 tools/build_ariael.py --only fx,extra                              # chỉ làm lại hiệu ứng
-#  -> sprites/ariael/{z01..z32,idle,nho}.webp, sprites/ariael/fx/*.webp, public/ardata.js (sinh ra)
-```
-- Ảnh gốc là tấm 2688x1512 **RGBA đã xoá nền** (3 tư thế hoặc 3 hiệu ứng/tấm). Script xoá dấu ✦, tách ô theo cột có điểm ảnh, bỏ mảnh vụn, cắt sát viền,
-  đo neo: `ax` = giữa hai bàn chân (dải 60 px sát đáy), `gy` = đế giày; thu nhỏ tư thế 0.34. Ảnh thô ~6 MB/tấm nên không đưa vào git.
-- `sp_sheet.png` (ký tự hội tụ / **ngọn giáo ánh sáng** / nổ thánh quang) và `ch_sheet.png` (vòng xích / sao xích / chùm tia ngang) vẽ thêm trên Gemini,
-  nền đen 1344x756, nằm ở `gemini_raw/ariael/`; script đổi nền đen thành alpha theo độ sáng (`black_to_alpha`). Chúng thay các ảnh gốc bị cắt vuông (xích `13f2344b`);
-  tia ngang `b1` và quầng sách `tome` bị cắt mép nên được làm mờ mép (`FADE`).
-- Ba ảnh cột sáng `0e1ddff0/5f66bfc7/da6c4e46` giống hệt nhau nên chỉ dùng một (`pl1`, game cho nhấp nháy bằng CSS). Tên tệp luôn chữ thường (Windows không phân biệt hoa/thường).
-- Liên kích **và** kết liễu dùng chung một màn "Thánh Điển Phán Quyết" (`arCombo`): Phong ấn -> Xích (nhấc địch) -> Ấn giáng (4 chùm + lật trang) -> Phán quyết (cột sáng, nổ mặt trời, địch rơi).
-  Đòn thường: `arHit1` Thánh Điển Khai Hỏa (giáo ánh sáng), `arHit2` Không Gian Trục Xuất (cổng không gian hút địch rồi hất lên); xen kẽ mỗi lượt.
-- Kiểm tra: `TA.hit / TA.combo` trong phòng tập (`trEnter(13)`), và đếm số thân hiện cùng lúc (không bao giờ > 1).
+## Ariael "Người giữ sách" (gói ariael.zip)
 
-### Ariael – Kết liễu riêng "Thiên Giới Sắc Lệnh – Vương Miện Tinh Tú"
-- 32 key pose mới + 28 FX riêng, không dùng lại liên kích. 15 FX nhỏ (5 ảnh ba khung); 13 FX lớn (mỗi ảnh một khung). Ảnh nguồn có lề, tách nền và từ chối khung bị cắt/lỗi giải phẫu: `python tools/build_ariael_fin.py`.
-- Ba đoạn đổi dáng lớn 18→19→20→21 có bốn khung nối Gemini đã kiểm ảnh. Chạy `python tools/build_ariael_mids.py` để thêm vào MIDDATA. Đã thử RIFE nhưng bỏ kết quả biến dạng/nhoè; không dùng chồng hai thân nhân vật. Mỗi ảnh chỉ hiện sau khi giải mã; neo chân và di chuyển bằng tween, khung giữa 40 ms.
-- Kiểm thử: `node --test tools/tests/ariael-fin.test.cjs`. Kiểm thử phòng tập thực (Playwright + Chromium có sẵn): chạy server và `CHROMIUM_PATH=/path/to/chromium node tools/tests/ariael-browser-test.cjs`. Xác nhận đủ 32 pose, 28 FX, có khung nối, tối đa một pose hiện tại mỗi thời điểm và dọn sạch hiệu ứng khi xong.
+- Dựng ảnh: `python3 tools/build_ariael_book.py <thư mục gói đã giải nén>` → `sprites/ariael/{loop,pose,fx,part}` và `public/ardata.js` (khung, điểm neo, hiệu ứng, cú trúng của gói; 24 khung/giây, ô tư thế 576×576, gốc chân 288,544).
+- Code: `public/ariael.js`. Chỉnh nhanh ở đầu tệp: `AR_SPEED` (tốc độ từng chiêu), `AR_STOP` (khựng ở khung trúng, ms; `1` = im lặng), `AR_GROW` (độ to hiệu ứng).
+- Từ vựng: chỉ lấy từ ĐÃ trả lời đúng (sự kiện `res`), xóa khi trận mới bắt đầu; dự phòng light/truth/hope/word/dawn. Chữ vẽ bằng canvas (phông có chân, vàng, viền xanh đen), tự thu nhỏ vào `text_rect`, không bao giờ bị lật.
+- Kết liễu: cảnh thật gập theo mảng, địch hóa giấy (làm một lần), tháp 5 tầng, sách nghiêng, lật trang che dần, chữ đã học bay về đầu bút, giọt mực im lặng 0,5 giây, hai bìa khép + màn tối 0,3 giây, cảnh thật trở lại rồi mới K.O. Mọi mốc của phần dựng bằng code chạy theo đồng hồ chiêu (khựng là đứng hết).
+- Kiểm tra: `SHOTS=<thư mục> node tools/tests/ariael-browser-test.cjs` (4 chiêu, hai phía, máy tính + điện thoại, từ "go" và "responsibility").
 
 ## Bộ ảnh chuẩn "mô tả chiêu thức" (Zhalech đánh thường v2; Amanzo v4 cũ đã thay bằng Pháp Sư Rừng, xem cuối tệp)
 Gói ảnh theo chuẩn: thân 3×2 ô 512×384 với **mốc chân cố định (224, 346)**, hiệu ứng 3×1 ô 512×512 (mốc giữa) hoặc ảnh đơn 1920×960.
