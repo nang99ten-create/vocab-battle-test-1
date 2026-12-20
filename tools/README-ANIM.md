@@ -130,10 +130,12 @@ python3 tools/audit_mids.py --fix
   Mỗi bảng một tỉ lệ (khung 1 khoanh tay cao 384); neo = chiếc giày sau (khối nâu sẫm cao, bụi đất bị loại). Dáng đứng trong trận = `s1`.
 - Đòn thường (luân phiên): ĐỊA CHẤN `s1..s6` dậm chân -> vệt nứt -> cột đá `k*`; THẠCH CẦU `r1..r6` tụ khối đất `g1..g4` trên đầu -> `t1..t6` ném -> `g5,g6` bay -> nổ `x*`.
 - Liên kích SA MẠC BÁCH QUYỀN: lớp cát `sd1..sd4` (kéo giãn hết bề ngang, đáy ở mép sàn `RC_FLOOR=.865`, chèn vào `#cam` trước `#c0`
-  -> sau nhân vật, trước nền) dâng lên; 8 cổng `gt1..gt3` theo bố cục ảnh mẫu (lật ngang khi Richter bên phải);
-  mỗi cổng một cánh tay `arm` đấm 5 lần (40 cú): tay nằm trong khung xoay theo hướng tới kẻ địch, phần sau tâm cổng bị che (chui ra từ cổng),
-  rút về tới cổ tay (`wrist`) rồi đấm tiếp; tay hướng sang trái thì lật dọc (nắm đấm phải). Ảnh tay được nối dài bằng chính chu kỳ mảnh ghép của nó (156 px x 11).
-  Sát thương 40 phần; cứ 8 cú một cú `impact` đầy đủ, còn lại chỉ số nhỏ + bụi (đỡ khựng).
+  -> sau nhân vật, trước nền) dâng lên; 13 cổng `gt1..gt3` (`RC_GATES`, lật ngang khi Richter bên phải, mở từ cổng gần kẻ địch ra xa);
+  mỗi cổng một cánh tay `arm` to (dày = 0.5 đường kính cổng) ĐẤM LIÊN TỤC trong `RC_BARRAGE` = 4 s, không giới hạn số cú (~170 cú):
+  tay nằm trong khung xoay theo hướng tới kẻ địch, phần sau tâm cổng bị che (chui ra từ cổng), rút về tới cổ tay (`wrist`) rồi đấm tiếp;
+  tay hướng sang trái thì lật dọc. Ảnh tay được nối dài bằng chính chu kỳ mảnh ghép của nó (156 px x 11).
+  Mỗi cú một tiếng đấm `sprites/audio/rcpunch.mp3` (cắt từ `gemini_raw/richter2/punch_src.mp3`, clip `rcp` qua `playClip`, đổi cao độ ngẫu nhiên).
+  Sát thương rải theo thời gian (~92% trong 4 s, chỉ hiện số khi tăng), cứ 9 cú một `impact`; phần còn lại ở cú chốt + KO.
 - Kết liễu CỰ NHÂN SA MẠC: lùi lại, chỉ tay `p1..p6`; kẻ địch nhấc lên (`rcRig`), 26 viên đất đá `ro*` bay vào từ mọi mép màn hình và dính vào
   một khung bám theo kẻ địch; người khổng lồ `gi1..gi7` (sàn xanh trong ảnh = mép sàn đấu) trồi lên ở lớp sau, đập tay `gs1..gs5`
   (bản sao chỉ phần cánh tay ở lớp trước để đè lên kẻ địch) -> đá vụn `db*` văng (vật lý đơn giản) -> KO; nhấc tay: đống cát `pile` (giữ tới khi game reset).
