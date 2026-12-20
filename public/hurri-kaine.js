@@ -289,7 +289,7 @@ const HK_SOUND = {
   gust: () => { noise(1.3, .55, 850); noise(.55, .35, 3200); tone(85, 30, 1.1, 'sine', .38); }
 };
 /* Âm thanh thật (ElevenLabs, sprites/audio/hurri). Tiếng nào có tệp thì phát tệp, tệp thiếu thì giữ bản tổng hợp ở trên. */
-const HK_SND_V = 1;
+const HK_SND_V = 2;
 const HK_SND_FILE = {                     // tên tiếng trong HK_SOUND -> tệp
   breath: 'breath', cloth: 'cloth', wind: 'wind', sand: 'sand', boot: 'boot', step: 'step', tick: 'tick', clack: 'clack',
   rip: 'windcut', hiss: 'windcut', metal: 'metal', press: 'step', slam: 'heelslam', whoosh: 'dash', pop: 'pop', heart: 'heart',
@@ -297,7 +297,7 @@ const HK_SND_FILE = {                     // tên tiếng trong HK_SOUND -> tệ
 };
 const HK_SND_EXTRA = ['slice1', 'slice2', 'knifefly', 'sheathe', 'silence', 'whisper', 'ring', 'rush', 'return'];
 const HK_SND_GAIN = { breath: 1.4, step: .8, tick: .9, silence: .8, heart: 1.2, leaf: .9, whisper: 1.1, burst: 1.2 };
-const HK_SND_MISSING = new Set(['clack', 'heelslam', 'pop', 'sand']);   // 4 tệp trong gói bị hỏng: tạm dùng tiếng tổng hợp
+const HK_SND_MISSING = new Set();                      // tệp thiếu (nếu có) thì dùng tiếng tổng hợp
 const hkSndUrl = n => '/sprites/audio/hurri/hurri-' + n + '.mp3?v=' + HK_SND_V;
 const hkSnd = (n, o = {}) => {
   if (HK_SND_MISSING.has(n)) return false;
