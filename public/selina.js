@@ -20,8 +20,9 @@ const SL_UNIT = 400 / SLD.idle.img[3];        // đơn vị game / px ảnh đ�
 const SL_NAMES = { dt1: 'Nhất Vũ!', dt2: 'Dực Nhận!', lk: 'THẤT ÂM THIÊN GIAI!', kl: 'CÁN CÂN KHẢI HUYỀN' };
 const SL_SPEED = { dt1: .62, dt2: .62, lk: .64, kl: .66 };
 // kết liễu chậm hơn ở đoạn biến hình (1-24) và lúc cán cân xuất hiện (25-40) để người chơi kịp ngắm
-const SL_SLOW = { kl: [[1, 24, .36], [25, 40, .42], [41, 56, .52], [57, 72, .56]] };
-const SL_LINGER = { dt1: 3, dt2: 3, lk: 3, kl: 5 };   // mỗi hiệu ứng giữ thêm vài khung (mờ dần) sau ảnh cuối
+const SL_SLOW = { kl: [[1, 24, .26], [25, 40, .28], [41, 56, .36], [57, 72, .4]] };
+const SL_LINGER = { dt1: 3, dt2: 3, lk: 3, kl: 9 };
+const SL_FADE_IN = { dt1: 1, dt2: 1, lk: 1.5, kl: 3 };   // số khung để hiệu ứng hiện dần   // mỗi hiệu ứng giữ thêm vài khung (mờ dần) sau ảnh cuối
 // hố áp lực / cú nện: điểm trên ảnh gốc (giữa mặt đĩa) đặt đúng chân địch, thay cho tâm ảnh
 const SL_GROUND_PV = { ho_ap_luc: 650, ep_dat: 660 };
 const SL_GROW = 1.2;                          // hiệu ứng cỡ vừa (≤ 900 px gốc) to thêm; hiệu ứng toàn cảnh giữ nguyên
@@ -301,13 +302,18 @@ async function ttPlay(a, t, result, kind) {
       const linger = SL_LINGER[move] || 0;
       for (const [grp, L0] of lastOf) {
         if (frameNo <= L0.f || frameNo > L0.f + linger || /^bac_|^phu_long/.test(grp)) continue;
-        drawOne(L0.e, slClamp(1 - (frameNo - L0.f) / (linger + 1)));
+        drawOne(L0.e, slClamp(1 - (frameNo - L0.f - (tt % FD) / FD) / (linger + 1)));
       }
-      for (const e of FR[fi].fx) drawOne(e, 1);
+      for (const e of FR[fi].fx) {
+        // hiện dần: vài khung đầu của mỗi nhóm hiệu ứng mờ -> rõ
+        const age = (tt / FD + 1 - firstOf.get(e.n.replace(/_\d+$/, ''))) / (SL_FADE_IN[move] || 1);
+        drawOne(e, age < 1 ? Math.max(.05, age) : 1);
+      }
       if (fin) drawScene(fi, frameNo);
       Object.values(pools).forEach(p => p.end());
     };
-    const lastOf = new Map();
+    const lastOf = new Map(), firstOf = new Map();
+    FR.forEach((fr, i) => fr.fx.forEach(e => { const k = e.n.replace(/_\d+$/, ''); if (!firstOf.has(k)) firstOf.set(k, i + 1); }));
     FR.forEach((fr, i) => fr.fx.forEach(e => lastOf.set(e.n.replace(/_\d+$/, ''), { f: i + 1, e })));
     function drawOne(e, op) {
       {

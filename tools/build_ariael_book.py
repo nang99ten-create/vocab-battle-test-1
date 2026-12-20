@@ -63,8 +63,10 @@ def main():
     data['nho'] = {'w': nho.width, 'h': nho.height, 'v': save(nho, os.path.join(OUT, 'loop', 'nho.webp'), 86)}
     if os.path.exists(CHON):
         old = Image.open(CHON)
-        card = ref.copy()
-        card.thumbnail(old.size, Image.LANCZOS)
+        card = Image.open(os.path.join(OUT, 'loop', 'idle.webp')).convert('RGBA')        # thẻ chọn ngoài phòng chờ: dáng đứng không nền
+        card = card.crop(card.getchannel('A').getbbox())
+        kc = min(old.width / card.width, old.height * .97 / card.height)
+        card = card.resize((round(card.width * kc), round(card.height * kc)), Image.LANCZOS)
         bg = Image.new('RGBA', old.size, (0, 0, 0, 0))
         bg.paste(card, ((old.width - card.width) // 2, old.height - card.height), card)
         bg.save(CHON, 'WEBP', quality=86, method=5)

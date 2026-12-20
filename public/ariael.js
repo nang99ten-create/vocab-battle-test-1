@@ -19,8 +19,22 @@
 const AR_ROOT = '/sprites/ariael/';
 const AR_UNIT = .86;                          // đơn vị game trên mỗi px ảnh tư thế (đứng cao ~398 như bản cũ)
 const AR_NAMES = { dt1: 'Thánh Thư Trùy!', dt2: 'Ấn Thư!', lk: 'THÁNH PHÁP CHẤM CÂU!', kl: 'TRANG CUỐI CÙNG' };
-const AR_SPEED = { dt1: .6, dt2: .6, lk: .6, kl: .66 };       // 1 = 24 khung/giây như gói
-const AR_GROW = 1.22;                         // hiệu ứng to hơn gợi ý của gói một chút
+const AR_SPEED = { dt1: .52, dt2: .52, lk: .36, kl: .34 };     // 1 = 24 khung/giây như gói
+// kết liễu chậm thêm ở từng đoạn kể chuyện để người chơi kịp hiểu (khung đầu, khung cuối, tốc độ)
+const AR_SLOW = { kl: [[1, 12, .3], [13, 25, .24], [26, 42, .3], [43, 50, .26], [51, 60, .3], [61, 72, .36]] };
+const AR_GROW = { dt1: 1.6, dt2: 1.6, lk: 1.6, kl: 1.22 };      // độ to hiệu ứng so với gợi ý của gói
+const AR_GROW_BOOK = 1.4;                     // riêng quyển sách / con dấu: to hơn một chút thôi
+const AR_FADE_IN = { dt1: 1.6, dt2: 1.6, lk: 3, kl: 3 };   // số khung để một vật thể hiện dần (mờ -> rõ, nhỏ -> đúng cỡ)
+const AR_LINGER = { dt1: 3, dt2: 3, lk: 7, kl: 7 };      // vật thể vừa hết còn giữ thêm vài khung, mờ dần
+// chú thích từng bước để người chơi hiểu ý tưởng: dấu câu nào viết ra thì thành sự thật
+const AR_NOTE = {
+  lk: { 2: ['✒', 'Ariael viết dấu câu — dấu nào viết ra cũng thành sự thật'], 7: ['_', 'Gạch chân: quét ngã dưới chân'], 15: ['?', 'Dấu hỏi: móc eo, kéo lên trời'],
+    24: ['( )', 'Ngoặc đơn: kẹp chặt hai bên'], 33: [',', 'Dấu phẩy: ngắt nhịp, mọi thứ đứng yên'], 38: ['—', 'Gạch ngang: xuyên qua người'],
+    46: ['!', 'Chấm than: nện thẳng xuống đất'] },
+  kl: { 1: ['📖', 'Ariael mở sách: “Ngày xửa ngày xưa…”'], 13: ['📜', 'Chiến trường hóa trang sách — kẻ địch thành nhân vật giấy'],
+    26: ['✎', 'Xóa chân tháp — nhân vật rơi xuống'], 33: ['↘', 'Nghiêng trang — nhân vật trượt qua từng dòng'],
+    43: ['↺', 'Lật trang — nhân vật bị khép vào trang sách'], 51: ['✒', 'Gom các từ đã học, viết dấu chấm hết'], 61: ['▮', 'Khép sách lại'] }
+};
 // khựng ở khung trúng (ms thật); quiet = im lặng, đứng yên tuyệt đối (dấu phẩy, giọt mực treo)
 const AR_STOP = {
   dt1: { 10: [230] },
@@ -341,6 +355,8 @@ async function arPlay(a, t, result, kind) {
     const groups = {};
     M.fx.forEach(e => { const g = e.n.replace(/_\d+$/, ''); (groups[g] = groups[g] || []).push(e); });
     Object.values(groups).forEach(list => list.forEach((e, i) => { e.gi = i; }));
+    const gFirst = {}, gLast = {};
+    M.fx.forEach(e => { const g = e.n.replace(/_\d+$/, ''); gFirst[g] = Math.min(gFirst[g] ?? 1e9, e.at); const l = gLast[g]; if (!l || (e.hold_until || e.at) >= (l.hold_until || l.at)) gLast[g] = e; });
     const noMirror = /^(dau_hoi|dau_phay|cham_than|cham_het|giot_muc|ky_tu)/;
     const anchorPt = (e, fi) => {
       const an = e.anchor;
@@ -361,11 +377,22 @@ async function arPlay(a, t, result, kind) {
         const g = e.n.replace(/_\d+$/, '');
         if (skipFx.has(g) || optionalOff(e)) continue;
         const until = e.hold_until || e.at;
-        if (frameNo < e.at || frameNo > until) continue;
+        e.lingerOp = null;
+        if (frameNo < e.at) continue;
+        if (frameNo > until) {
+          if (gLast[g] !== e || frameNo > until + AR_LINGER[move] || fin && /^(the_gioi_giay|sa_nga|lat_trang)/.test(g)) continue;
+          e.lingerOp = 1 - (frameNo - until - (tt % FD) / FD) / (AR_LINGER[move] + 1);
+        }
         const p = anchorPt(e, fi);
         if (!p) continue;
         const world = fin && (e.anchor === 'floor' || e.anchor === 'ink' || e.anchor === 'period' || e.anchor === 'return');
-        let S = e.display_scale * (world ? wS : (typeof e.anchor === 'string' && ARD.anchors[e.anchor] ? Math.max(gH, gE * .85) : gH)) * AR_GROW;
+        let S = e.display_scale * (world ? wS : (typeof e.anchor === 'string' && ARD.anchors[e.anchor] ? Math.max(gH, gE * .85) : gH)) *
+          (g === 'bia_dong_an' ? AR_GROW_BOOK : AR_GROW[move]);
+        // hiện dần: vài khung đầu của nhóm mờ -> rõ, nhỏ -> đúng cỡ; vừa hết thì mờ dần
+        const age = (tt / FD + 1 - gFirst[g]) / AR_FADE_IN[move];
+        let op = 1;
+        if (age < 1) { const q = Math.max(0, age); op = q; S *= .72 + .28 * (1 - Math.pow(1 - q, 3)); }
+        if (e.lingerOp != null) op = Math.min(op, e.lingerOp);
         // ngoặc đơn: mục tiêu to thì nới hai ngoặc cho khe giữa đủ rộng
         if (g === 'dau_phay') S *= 1.9;
         if (g === 'ngoac_don' && e.target_gap) { const gap = e.target_gap[2] * e.size[0] * S; if (gap < E.w * 1.05) S *= Math.min(1.7, E.w * 1.05 / gap); }
@@ -373,14 +400,18 @@ async function arPlay(a, t, result, kind) {
         const X = p.x, Y = p.y, pvM = e.pivot;
         if (g === 'dau_hoi' || g === 'gach_ngang') {
           // nửa sau nằm sau lưng địch, nửa trước đè lên địch: địch thật sự nằm trong nét
-          place(pools.backE.take(), e.im, X, Y, pvM, S, mirror);
+          const eb2 = pools.backE.take();
+          place(eb2, e.im, X, Y, pvM, S, mirror);
+          eb2.style.opacity = op < 1 ? op.toFixed(3) : '';
           const el = pools.frontClip.take();
           place(el, e.im, X, Y, pvM, S, mirror);
+          el.style.opacity = op < 1 ? op.toFixed(3) : '';
           el.style.clipPath = g === 'gach_ngang' ? (dir > 0 ? 'inset(0 50% 0 0)' : 'inset(0 0 0 50%)') : (dir > 0 ? 'inset(52% 45% 0 0)' : 'inset(52% 0 0 45%)');
         } else {
           const el = (e.layer === 'back' ? pools.back : pools.front).take();
           place(el, e.im, X, Y, pvM, S, mirror);
           el.style.clipPath = '';
+          el.style.opacity = op < 1 ? op.toFixed(3) : '';
         }
         // chữ trên con dấu (dt2): bìa dấu 12-15, rồi dấu in 16-21; bỏ chữ khi dấu bắt đầu vỡ
         if (stampWord && (e.text_rect) && ((g === 'bia_dong_an' && frameNo < 16) || (g === 'dau_in' && frameNo >= 16 && frameNo <= 21))) {
@@ -812,6 +843,28 @@ async function arPlay(a, t, result, kind) {
       setTimeout(() => { if (subEl) subEl.style.opacity = '0'; }, 1400);
     };
 
+    // chú thích bước: ký hiệu to + một dòng giải thích, nằm trong khung cảnh (không che thanh máu, không che câu hỏi)
+    let noteEl = null;
+    const note = (glyph, text) => {
+      if (!noteEl) {
+        noteEl = document.createElement('div');
+        noteEl.style.cssText = 'position:absolute;left:50%;bottom:5%;transform:translateX(-50%);z-index:8;pointer-events:none;display:flex;align-items:center;gap:.5em;' +
+          'padding:.25em .9em;border-radius:999px;background:rgba(20,14,6,.62);border:1px solid #e9c46a;box-shadow:0 2px 10px #0007;white-space:nowrap;' +
+          'font:700 clamp(12px,1.9vw,19px) Georgia,serif;color:#fff3c4;transition:opacity .25s;opacity:0;max-width:94%';
+        stage.append(noteEl);
+        nodes.push(noteEl);
+      }
+      noteEl.innerHTML = '';
+      const gl = document.createElement('b'), tx = document.createElement('span');
+      gl.textContent = glyph;
+      gl.style.cssText = 'font-size:1.55em;color:#ffd76a;text-shadow:0 0 8px #ffb30088;min-width:1em;text-align:center';
+      tx.textContent = text;
+      tx.style.cssText = 'overflow:hidden;text-overflow:ellipsis';
+      noteEl.append(gl, tx);
+      noteEl.style.opacity = '1';
+      noteEl.animate([{ opacity: 0, transform: 'translateX(-50%) translateY(6px)' }, { opacity: 1, transform: 'translateX(-50%) translateY(0)' }], { duration: 260 });
+    };
+
     /* ===== Bắt đầu ===== */
     shout(a, AR_NAMES[move], 1);
     render(last, 0);
@@ -838,12 +891,19 @@ async function arPlay(a, t, result, kind) {
             jitter = stop.quiet || stop.cut ? 0 : Math.sin((stop.hold - stop.left) * .2) * 3 * Math.max(0, stop.left / stop.hold);
             if (stop.left <= 0) { stops.shift(); jitter = 0; }
           } else if (tt < artEnd) {
-            let next = tt + step * rate;
+            const fNow = Math.floor(tt / FD) + 1, slow = (AR_SLOW[move] || []).find(([a1, b1]) => fNow >= a1 && fNow <= b1);
+            let next = tt + step * (slow ? slow[2] : rate);
             if (stop && next >= stop.at) next = stop.at;
             tt = next;
           } else tt += step * rate;
           const cur = Math.min(nF, Math.floor(tt / FD) + 1);
-          while (cueDone < cur) { cueDone++; handle(cueDone, now, tt / rate); }
+          while (cueDone < cur) {
+            cueDone++;
+            handle(cueDone, now, tt / rate);
+            const nt = (AR_NOTE[move] || {})[cueDone];
+            if (nt) note(...nt);
+            if (fin && cueDone === 66 && noteEl) noteEl.style.opacity = '0';
+          }
           render(now, step);
           if (tt >= artEnd) {
             if (fin && result.fatal) {
