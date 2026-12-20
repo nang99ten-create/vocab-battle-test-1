@@ -10,8 +10,8 @@ const PLAN = [
   ['hit', 'dt1', 'go', [['sach_trung', at(10)]]],
   ['hit', 'dt2', 'responsibility', [['dau_an', at(16)], ['chu_tren_dich', at(18)]]],
   ['combo', 'lk', 'go', [['gach_chan', at(12)], ['dau_hoi', at(21)], ['ngoac', at(29)], ['dau_phay', at(34)], ['gach_ngang', at(43)], ['cham_than', at(51)]]],
-  ['fin', 'kl', 'responsibility', [['canh_gap', at(14)], ['canh_giay', at(20)], ['thap', at(25)], ['thap_sup', at(32)], ['sach_nghieng', at(37)],
-    ['lat_trang', at(46)], ['chu_bay', at(52)], ['dau_cham', at(58)], ['khep_sach', at(64)], ['het_truyen', at(68)]]]
+  ['fin', 'kl', 'responsibility', [['canh_gap', at(14)], ['canh_giay', at(20)], ['thap', at(25)], ['hat', at(28)], ['hut', at(32)], ['sach_nghieng', at(37)],
+    ['lat_trang', at(46)], ['chu_bay', at(52)], ['dau_cham', at(58)], ['an_muc', at(62)], ['khep_sach', at(64)], ['het_truyen', at(68)]]]
 ];
 (async () => {
   const b = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined, headless: true, args: ['--no-sandbox'] });

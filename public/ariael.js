@@ -28,9 +28,9 @@ const AR_FADE_IN = { dt1: 1.6, dt2: 1.6, lk: 2.2, kl: 3 };   // số khung để
 const AR_LINGER = { dt1: 3, dt2: 3, lk: 7, kl: 7 };      // vật thể vừa hết còn giữ thêm vài khung, mờ dần
 // chú thích từng bước để người chơi hiểu ý tưởng: dấu câu nào viết ra thì thành sự thật
 const AR_NOTE = {
-  kl: { 1: ['📖', 'Ariael mở sách: “Ngày xửa ngày xưa…”'], 13: ['📜', 'Chiến trường hóa trang sách — kẻ địch thành nhân vật giấy'],
-    26: ['✎', 'Xóa chân tháp — nhân vật rơi xuống'], 33: ['↘', 'Nghiêng trang — nhân vật trượt qua từng dòng'],
-    43: ['↺', 'Lật trang — nhân vật bị khép vào trang sách'], 51: ['✒', 'Gom các từ đã học, viết dấu chấm hết'], 61: ['▮', 'Khép sách lại'] }
+  kl: { 1: ['I', 'Ariael mở sách: “Ngày xửa ngày xưa…”'], 13: ['II', 'Chiến trường hóa trang sách, kẻ địch thành nhân vật giấy'],
+    26: ['III', 'Tòa tháp hất nhân vật vào trong trang sách'], 33: ['IV', 'Nghiêng trang, nhân vật bị nhốt giữa các dòng chữ'],
+    43: ['V', 'Lật sang trang mới'], 51: ['VI', 'Gom các từ đã học, viết dấu chấm hết'], 58: ['VII', 'Ấn mực đóng lại trang, khép sách'] }
 };
 // khựng ở khung trúng (ms thật); quiet = im lặng, đứng yên tuyệt đối (dấu phẩy, giọt mực treo)
 const AR_STOP = {
@@ -285,6 +285,8 @@ async function arPlay(a, t, result, kind) {
     const posePt = (i, p) => { const r = heroRoot(i), k = heroSc(i); return { x: r.x + dir * (p[0] - 288) * k, y: r.y + (p[1] - 544) * k }; };
     const enemyPt = p => ({ x: E.x + dir * (p[0] - 1300) * gH, y: E.ground + (p[1] - 930) * gE });
     const worldPt = p => ({ x: mid + dir * (p[0] - 960) * wS, y: home.y + (p[1] - 930) * wS * .62 });
+    // giữa trang phải của quyển sách mở (ảnh lật trang: điểm neo ở giữa đáy gáy sách)
+    const pagePt = () => { const f0 = worldPt(ARD.anchors.floor), k = 2.35 * wS * AR_GROW.kl; return { x: f0.x + dir * 118 * k, y: f0.y - 112 * k }; };
 
     /* ===== Lớp vẽ ===== */
     const backE = arLayer(cam, null, cam.firstChild);    // sau lưng địch (nửa sau của dấu hỏi, gạch ngang)
@@ -373,7 +375,8 @@ async function arPlay(a, t, result, kind) {
       for (const e of M.fx) {
         const g = e.n.replace(/_\d+$/, '');
         if (skipFx.has(g) || optionalOff(e)) continue;
-        const until = e.hold_until || e.at;
+        // sách mở (ảnh cuối của lật trang) giữ tới lúc khép sách để vòng mực ấn được vào trang
+        const until = fin && e.n === 'lat_trang_008' ? 64 : (e.hold_until || e.at);
         e.lingerOp = null;
         if (frameNo < e.at) continue;
         if (frameNo > until) {
@@ -390,12 +393,20 @@ async function arPlay(a, t, result, kind) {
         let op = 1;
         if (age < 1) { const q = Math.max(0, age); op = q; S *= .72 + .28 * (1 - Math.pow(1 - q, 3)); }
         if (e.lingerOp != null) op = Math.min(op, e.lingerOp);
+        if (g === 'muc_mat_troi' && tt / FD + 1 > 61) {
+          // vòng mực ép xuống, đóng dấu vào trang sách rồi mới khép sách
+          const q = arClamp((tt / FD + 1 - 61) / 2.2);
+          S *= 1 - .8 * q; op = Math.min(op, 1 - q * q);
+        }
         // ngoặc đơn: mục tiêu to thì nới hai ngoặc cho khe giữa đủ rộng
         if (g === 'dau_phay') S *= 1.9;
         if (g === 'ngoac_don' && e.target_gap) { const gap = e.target_gap[2] * e.size[0] * S; if (gap < E.w * 1.05) S *= Math.min(1.7, E.w * 1.05 / gap); }
         if (!fin) S = Math.min(S, FH * .78 / (e.im.h / e.im.k));      // không cao quá khung cảnh
+        if (g === 'gach_chan') p.y -= E.h * .12;                     // vệt quét chân nằm trên mặt sàn, không tụt xuống dưới
         const mirror = dir < 0 && !noMirror.test(g);
-        const X = p.x, Y = p.y, pvM = e.pivot;
+        let X = p.x, Y = p.y;
+        const pvM = e.pivot;
+        if (fin && (g === 'cham_het' || g === 'muc_mat_troi')) { const pg = pagePt(), ip = worldPt(ARD.anchors.ink); X += pg.x - ip.x; Y += pg.y - ip.y; }
         if (g === 'dau_hoi' || g === 'gach_ngang') {
           // nửa sau nằm sau lưng địch, nửa trước đè lên địch: địch thật sự nằm trong nét
           const eb2 = pools.backE.take();
@@ -512,7 +523,7 @@ async function arPlay(a, t, result, kind) {
       const tower = [];
       if (true) {
         const P = [1, 2, 3, 4, 5].map(i => AR_PART['canh_giay_tang_' + i]);
-        const total = P.reduce((m, p) => m + p.fold[0][1] * .9, 0), S = Math.min(FH * .52 / total, wS * 1.1);
+        const total = P.reduce((m, p) => m + p.fold[0][1] * .9, 0), S = Math.min(FH * .5 / total, wS * 1.7);
         const base = worldPt([1290, 865]);
         let y = base.y;
         for (const p of P) {
@@ -568,7 +579,7 @@ async function arPlay(a, t, result, kind) {
       kl: {
         1: ['pages'], 11: ['flat'], 13: ['__fold'], 20: ['__tower'], 26: ['__hit', 'pop'], 28: ['erase'], 31: ['__hit', '__collapse'], 33: ['drag'],
         36: ['__hit', '__tick0'], 38: ['__hit', '__tick1'], 40: ['__hit', '__tick2'], 42: ['__hit', '__tick3'], 43: ['swoosh'], 50: ['flat', '__hit', '__words'],
-        51: ['drag'], 59: ['drop', '__hit'], 61: ['__close'], 65: ['close', '__hit'], 66: ['__end'], 69: ['click']
+        51: ['drag'], 59: ['drop', '__hit'], 62: ['stamp'], 63: ['__close'], 65: ['close', '__hit'], 66: ['__end'], 69: ['click']
       }
     }[move];
     let hitNo = 0, foldAt = null, towerAt = null, collapseAt = null, closeAt = null, endAt = null, wordsAt = null, comma = false;
@@ -702,43 +713,48 @@ async function arPlay(a, t, result, kind) {
           const er = arClamp((frameNo - 28 + (tt % FD) / FD) / 3);
           tw.el.style.clipPath = frameNo >= 28 ? (dir > 0 ? `inset(0 0 0 ${(er * 100).toFixed(1)}%)` : `inset(0 ${(er * 100).toFixed(1)}% 0 0)`) : '';
         }
-        if (up > .05 && collapseAt == null) topY = tw.y - tw.foldY * tw.S * .9 * Math.min(1, up);
+        if (up > .05 && collapseAt == null && i === B.tower.length - 1) {
+          // đứng trên nóc tầng cao nhất (đo theo ảnh thật đang hiển thị)
+          const bb = arBox(tw.el);
+          topY = Math.max(bb.y + bb.h * .42, E.h * 1.1 + FH * .04);   // không để địch ló khỏi mép trên
+        }
       });
       // địch giấy (rối giấy: cử động hơi giật)
       if (B.puppet) {
         const P = B.puppet;
-        B.puppetL.style.zIndex = frameNo >= 43 ? 10 : 7;          // lúc lật trang: địch đứng trên trang, mép trang che dần
+        B.puppetL.style.zIndex = frameNo >= 26 ? 10 : 7;          // bay trên mặt sách khi bị hất
         let x = E.x, y = E.ground, r = 0, sy = 1, op = 1, clip = '';
         const tick = Math.floor(now / 110), jerk = ((tick * 7) % 5 - 2) * 1.2;
-        if (frameNo >= 20 && frameNo < 33) {
+        const f = frameNo + (tt % FD) / FD, pg = pagePt();
+        if (frameNo >= 20 && f < 26) {
+          // đứng trên nóc tháp
           const tb = worldPt([1290, 865]);
           x = tb.x;
-          const ty = topY != null ? topY : tb.y;
-          y = collapseAt != null ? Math.min(tb.y + 30 * wS, ty + 900 * Math.pow((K - collapseAt) / 1000, 2) * wS) : ty;
-          if (frameNo >= 26 && frameNo <= 27 && collapseAt == null) y -= Math.sin(Math.PI * arClamp((frameNo - 26 + (tt % FD) / FD) / 2)) * .18 * E.h;
-        }
-        if (frameNo >= 33 && frameNo <= 42) {
-          // sách nghiêng: trượt theo trọng lực, nảy ở từng dòng kẻ (36, 38, 40, 42)
-          const p = arClamp((frameNo - 33 + (tt % FD) / FD) / 9);
-          const a2 = worldPt([1290, 865]), b2 = worldPt([1080, 900]);
-          x = arLerp(a2.x, b2.x, p); y = arLerp(a2.y, b2.y, p);
-          const ph = ((frameNo - 34) % 2 + (tt % FD) / FD) / 2;
-          y -= Math.abs(Math.sin(Math.PI * ph)) * .05 * E.h;
-          r = -dir * 14 * Math.sin(Math.PI * p);
-        }
-        if (frameNo >= 43) {
-          // về giữa trang phải; trang lật quét từ mép ngoài vào gáy sách, che địch dần theo vị trí mép trang
-          const b2 = worldPt([1080, 900]), pg = worldPt([1215, 880]), f = frameNo + (tt % FD) / FD;
-          const m = arSmooth(arClamp((f - 43) / 1.5));
-          x = arLerp(b2.x, pg.x, m); y = arLerp(b2.y, pg.y, m);
-          const p = arClamp((f - 44) / 4.5);
-          clip = dir > 0 ? `inset(-20% ${(p * 100).toFixed(1)}% -5% -20%)` : `inset(-20% -20% -5% ${(p * 100).toFixed(1)}%)`;
-          if (p >= 1) op = 0;
-        }
+          y = topY != null ? topY : tb.y;
+          B.towerTop = { x, y };
+        } else if (f >= 26 && f < 30.5) {
+          // tòa tháp hất mạnh: nhân vật bay vòng cung, lộn vòng, lao thẳng vào giữa trang sách
+          const T0 = B.towerTop || { x: worldPt([1290, 865]).x, y: E.h * 1.2 };
+          const p = arClamp((f - 26) / 4.5), m = arSmooth(p);
+          x = arLerp(T0.x, pg.x, m);
+          y = arLerp(T0.y, pg.y + P.h / 2 - P.pad, p * p) - Math.sin(Math.PI * p) * E.h * .55;
+          r = dir * 420 * p;
+          if (!B.flung) { B.flung = 1; AR_SOUND('whoosh'); hkShakeV(.8); }
+        } else if (f >= 30.5 && f < 34) {
+          // trang sách hút vào: xoáy tròn, nhỏ dần tại đúng chỗ đó rồi biến mất
+          const p = arClamp((f - 30.5) / 3.5), q = p * p, sw = (1 - p) * .18 * E.h;
+          if (!B.sucked) { B.sucked = 1; AR_SOUND('drag'); kicks.push([now, 'press', .6]); }
+          // tâm thân người nằm đúng điểm hút (chân thấp hơn nửa chiều cao đang co lại)
+          x = pg.x + Math.cos(p * 10) * sw;
+          y = pg.y + Math.sin(p * 10) * sw * .35 + P.h / 2 - P.pad;     // tâm ảnh nằm đúng điểm hút
+          r = dir * (420 + 540 * q);
+          B.suck = 1 - q * .97;
+          op = p < .85 ? 1 : (1 - p) / .15;
+        } else if (f >= 34) op = 0;                               // nhân vật đã nằm trong trang sách
         if (frameNo < 13) op = 0;
-        const ks = Math.min(1.25, (E.h * 1.05) / P.h * 1);
+        const ks = Math.min(1.25, (E.h * 1.05) / P.h * 1) * (f >= 30.5 && f < 34 ? (B.suck ?? 1) : 1);
         P.el.style.transform = `translate(${(x - P.w / 2).toFixed(1)}px,${(y - P.h + P.pad).toFixed(1)}px) rotate(${(r + jerk).toFixed(1)}deg) scale(${ks.toFixed(3)},${(ks * sy).toFixed(3)})`;
-        P.el.style.transformOrigin = '50% 100%';
+        P.el.style.transformOrigin = f >= 26 && f < 34 ? '50% 50%' : '50% 100%';   // khi bay / bị hút: xoay quanh tâm người
         P.el.style.opacity = op;
         P.el.style.clipPath = clip;
       }
@@ -784,7 +800,7 @@ async function arPlay(a, t, result, kind) {
           dark.style.cssText = 'position:absolute;left:0;top:0;width:100%;height:100%;background:#05060a;z-index:4;opacity:0';
           L.top.append(slit, dark);
         }
-        const p = arClamp((K - closeAt) / ((4 * FD) / rate)), q = p * p, hgt = FH * 1.06;
+        const p = arClamp((K - closeAt) / ((2.6 * FD) / rate)), q = p * p, hgt = FH * 1.06;
         [[coverL, -1], [coverR, 1]].forEach(([cv, side]) => {
           const k = hgt / cv.P.h, wv = cv.P.w * k;
           const x = side < 0 ? arLerp(-wv, W / 2 - wv, q) : arLerp(W, W / 2, q);
@@ -834,7 +850,7 @@ async function arPlay(a, t, result, kind) {
     const sub = text => {
       subEl = document.createElement('div');
       subEl.textContent = text;
-      subEl.style.cssText = 'position:absolute;left:50%;top:16%;transform:translateX(-50%);z-index:8;pointer-events:none;font:italic 700 clamp(16px,2.8vw,28px) Georgia,serif;color:#fff3c4;text-shadow:0 1px 4px #000c;opacity:0;transition:opacity .25s';
+      subEl.style.cssText = 'position:absolute;left:50%;top:16%;transform:translateX(-50%);z-index:8;pointer-events:none;font:italic 700 clamp(16px,2.8vw,28px) "Times New Roman","Palatino Linotype",serif;color:#fff3c4;text-shadow:0 1px 4px #000c;opacity:0;transition:opacity .25s';
       stage.append(subEl);
       nodes.push(subEl);
       requestAnimationFrame(() => { if (subEl) subEl.style.opacity = '1'; });
@@ -848,14 +864,14 @@ async function arPlay(a, t, result, kind) {
         noteEl = document.createElement('div');
         noteEl.style.cssText = 'position:absolute;left:50%;bottom:5%;transform:translateX(-50%);z-index:8;pointer-events:none;display:flex;align-items:center;gap:.5em;' +
           'padding:.25em .9em;border-radius:999px;background:rgba(20,14,6,.62);border:1px solid #e9c46a;box-shadow:0 2px 10px #0007;white-space:nowrap;' +
-          'font:700 clamp(12px,1.9vw,19px) Georgia,serif;color:#fff3c4;transition:opacity .25s;opacity:0;max-width:94%';
+          'font:700 clamp(12px,1.9vw,19px) "Times New Roman","Palatino Linotype",serif;color:#fff3c4;transition:opacity .25s;opacity:0;max-width:94%';
         stage.append(noteEl);
         nodes.push(noteEl);
       }
       noteEl.innerHTML = '';
       const gl = document.createElement('b'), tx = document.createElement('span');
       gl.textContent = glyph;
-      gl.style.cssText = 'font-size:1.55em;color:#ffd76a;text-shadow:0 0 8px #ffb30088;min-width:1em;text-align:center';
+      gl.style.cssText = 'font-size:1.2em;font-family:"Times New Roman",serif;color:#ffd76a;text-shadow:0 0 8px #ffb30088;min-width:1em;text-align:center';
       tx.textContent = text;
       tx.style.cssText = 'overflow:hidden;text-overflow:ellipsis';
       noteEl.append(gl, tx);

@@ -245,6 +245,7 @@ async function ttPlay(a, t, result, kind) {
     nodes.push(backE);
     const L = { back: slLayer(field, 6), actor: slLayer(field, 8), front: slLayer(field, 9), top: slLayer(field, 11) };
     Object.values(L).forEach(n => nodes.push(n));
+    if (fin) L.actor.style.zIndex = 10;                     // kết liễu: Selina luôn đứng trước cán cân
     const actor = slMakeImg(L.actor);
     actor.style.filter = 'drop-shadow(0 2px 3px rgba(60,40,10,.35))';
     const pools = { back: slPool(L.back), front: slPool(L.front), backE: slPool(backE), top: slPool(L.top) };

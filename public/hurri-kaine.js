@@ -1080,7 +1080,7 @@ async function hkPlay(a, t, result, kind) {
       sub.style.top = (((P.y - 1.12 * H) * k + b.top - st.top)).toFixed(0) + 'px';
       requestAnimationFrame(() => { if (sub) sub.style.opacity = '1'; });
       setTimeout(() => { if (sub) sub.style.opacity = '0'; }, 1250);
-      hkWhisper('Thở đi');
+      try { VO.play('hurri#' + a, 'hurri_fin', { max: 0 }); } catch (_) { hkWhisper('Thở đi'); }   // giọng thật (sprites/audio/vo/hurri_fin.mp3)
     };
 
     /* ===== Âm thanh và sự kiện theo khung ===== */
