@@ -138,7 +138,7 @@ python3 tools/audit_mids.py --fix
   Sát thương rải theo thời gian (~92% trong 4 s, chỉ hiện số khi tăng), cứ 9 cú một `impact`; phần còn lại ở cú chốt + KO.
 - Kết liễu CỰ NHÂN SA MẠC: lùi lại, chỉ tay `p1..p6`; kẻ địch nhấc lên (`rcRig`), 26 viên đất đá `ro*` bay vào từ mọi mép màn hình và dính vào
   một khung bám theo kẻ địch; người khổng lồ `gi1..gi7` (sàn xanh trong ảnh = mép sàn đấu) trồi lên ở lớp sau, đập tay `gs1..gs5`
-  (bản sao chỉ phần cánh tay ở lớp trước để đè lên kẻ địch) -> đá vụn `db*` văng (vật lý đơn giản) -> KO; nhấc tay: đống cát `pile` (giữ tới khi game reset).
+  (tay giơ lên ở sau kẻ địch; lúc vung xuống `gs4`,`gs5` mới có bản sao phần cánh tay ở lớp trước để đè lên kẻ địch; cao = 0.6 chiều cao sân) -> đá vụn `db*` văng (vật lý đơn giản) -> KO; nhấc tay: đống cát `pile` (giữ tới khi game reset).
 
 ## Ảnh Gemini vẽ thêm (mỗi khung một ảnh) – Nyxaria & Voltra
 Nguyên tắc: **vẽ riêng thân người và riêng hiệu ứng**. Thân người: roi/giáo trơn, không sét, không phát sáng → chuyển khung không kéo theo hiệu ứng, khung giữa RIFE sạch hơn.

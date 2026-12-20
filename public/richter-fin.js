@@ -6,7 +6,7 @@
  *      b) NGƯỜI CÁT KHỔNG LỒ trồi lên (gi1..gi7): thân nằm giữa nền sân và hai nhân vật, hai bàn tay đặt trên mặt sàn.
  *   2. Người khổng lồ giơ tay trái ĐẬP xuống kẻ địch đang bọc trong đá (gs1..gs5) -> đá vụn (db*) văng tung toé -> KO.
  *   3. Người khổng lồ nhấc tay lên: kẻ địch giờ chỉ còn là một ĐỐNG CÁT VỤN (pile) to bằng bàn tay; người khổng lồ chìm xuống.
- *  Cánh tay đập ở khung gs2..gs5 có thêm một bản sao ở lớp trước (chỉ phần cánh tay) để bàn tay đè lên kẻ địch.
+ *  Tay giơ lên (gs2,gs3) nằm sau kẻ địch; khung vung xuống/đập (gs4,gs5) có thêm bản sao phần cánh tay ở lớp trước để bàn tay đè lên kẻ địch.
  * ===================================================================== */
 async function rcFin(a,t,r){
   const C=rcExt(rcCtx(a,t)),{A,T,d,IH,HT,kid,footY,X,pt,me,P,sfx,SW,SH,FY}=C,c=F(a),rig=rcRig(C);
@@ -18,11 +18,11 @@ async function rcFin(a,t,r){
     if(i%3===0)sfx('thud');if(i%6===5){try{shakeStage()}catch(e){}}
     rig.R.jit=5;setTimeout(()=>{rig.R.jit=0},80)};
   // ---- NGƯỜI CÁT KHỔNG LỒ ----
-  const G=RCF.gi7,ug=SH*.47/G.hh,HAND=88;                    // HAND: bàn tay đập cách tâm ảnh 88 đv (đo ở gs5)
+  const G=RCF.gi7,ug=SH*.6/G.hh,HAND=88;                    // HAND: bàn tay đập cách tâm ảnh 88 đv (đo ở gs5)
   const gx=pt.x-d*HAND*ug;
   const gBack=C.back(C.div(`left:${gx}px;top:${FY}px;width:0;height:0;scale:${d} 1`,document.createDocumentFragment()));
   const gFront=C.div(`left:${gx}px;top:${FY}px;width:0;height:0;z-index:13;scale:${d} 1`);
-  const GN=['gi1','gi2','gi3','gi4','gi5','gi6','gi7','gs1','gs2','gs3','gs4','gs5'],SLAM=['gs2','gs3','gs4','gs5'];
+  const GN=['gi1','gi2','gi3','gi4','gi5','gi6','gi7','gs1','gs2','gs3','gs4','gs5'],SLAM=['gs4','gs5'];   // tay giơ lên (gs2,gs3) ở SAU kẻ địch; chỉ lúc vung xuống/đập mới đè lên trước
   const mk=(n,par,front)=>{const f=RCF[n];const cut=front?`clip-path:inset(0 0 0 ${((f.cx+52)/f.w*100).toFixed(1)}%);`:'';
     return C.pic(n,`left:${-f.cx*ug}px;top:${-f.cy*ug}px;width:${f.w*ug}px;height:${f.h*ug}px;opacity:0;${cut}filter:drop-shadow(0 6px 6px rgba(40,20,0,.45))`,par)};
   const gb={},gf={};GN.forEach(n=>gb[n]=mk(n,gBack));SLAM.forEach(n=>gf[n]=mk(n,gFront,1));
