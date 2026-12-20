@@ -137,7 +137,7 @@ python3 tools/audit_mids.py --fix
   Mỗi cú một tiếng đấm `sprites/audio/rcpunch.mp3` (cắt từ `gemini_raw/richter2/punch_src.mp3`, clip `rcp` qua `playClip`, đổi cao độ ngẫu nhiên).
   Sát thương rải theo thời gian (~92% trong 4 s, chỉ hiện số khi tăng), cứ 9 cú một `impact`; phần còn lại ở cú chốt + KO.
 - Kết liễu CỰ NHÂN SA MẠC: lùi lại, chỉ tay `p1..p6`; kẻ địch nhấc lên (`rcRig`), 26 viên đất đá `ro*` bay vào từ mọi mép màn hình và dính vào
-  một khung bám theo kẻ địch; người khổng lồ `gi1..gi7` (sàn xanh trong ảnh = mép sàn đấu) trồi lên ở lớp sau, đập tay `gs1..gs5`
+  một khung bám theo kẻ địch; kẻ địch bay lên rồi lơ lửng 2 giây, sau đó người khổng lồ `gi1..gi7` (sàn xanh trong ảnh = mép sàn đấu) trồi lên ở lớp sau, đập tay `gs1..gs5`
   (tay giơ lên ở sau kẻ địch; lúc vung xuống `gs4`,`gs5` mới có bản sao phần cánh tay ở lớp trước để đè lên kẻ địch; cao = 0.6 chiều cao sân) -> đá vụn `db*` văng (vật lý đơn giản) -> KO; nhấc tay: đống cát `pile` (giữ tới khi game reset).
 
 ## Ảnh Gemini vẽ thêm (mỗi khung một ảnh) – Nyxaria & Voltra

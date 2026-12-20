@@ -91,7 +91,7 @@ async function rcFin(a,t,r){
     const sucks=[];
     const rockRun=(async()=>{for(let i=0;i<NR;i++){sucks.push(suck(i));await P(i<6?120:78)}await Promise.all(sucks)})();
     // b) người cát khổng lồ trồi lên
-    const giantRun=(async()=>{await P(250);sfx('rumble');
+    const giantRun=(async()=>{await P(900+2000);sfx('rumble');   // kẻ địch bay lên (900ms) rồi lơ lửng đủ 2 giây mới trồi lên
       for(const [n,ms] of [['gi1',260],['gi2',300],['gi3',300],['gi4',300],['gi5',320],['gi6',320],['gi7',260]]){gShow(n,120);if(n>'gi3')try{shakeStage()}catch(e){};await P(ms)}})();
     me.shake(1);
     await Promise.all([rockRun,giantRun]);
