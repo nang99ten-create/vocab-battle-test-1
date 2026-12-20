@@ -298,6 +298,7 @@ async function arPlay(a, t, result, kind) {
     nodes.push(backE);
     const L = { back: arLayer(field, 6), actor: arLayer(field, 8), front: arLayer(field, 9), top: arLayer(field, 11) };
     Object.values(L).forEach(n => nodes.push(n));
+    if (fin) L.actor.style.zIndex = 12;          // kết liễu: Ariael luôn đứng trước vết mực và sách, mặt không bị che
     const actor = arImg(L.actor);
     actor.style.filter = 'drop-shadow(0 2px 2px rgba(16,26,40,.42))';
     const pools = {};
