@@ -1,0 +1,51 @@
+/* Chuẩn bị bản chạy trên Cloudflare. Wrangler tự chạy file này trước mỗi lần deploy (xem wrangler.jsonc).
+ * Không cần chạy tay. Tạo ra (không đưa lên GitHub, đã có trong .gitignore):
+ *   dist/                  ảnh, âm thanh, trang game, code trình duyệt (Cloudflare phát thẳng, miễn phí)
+ *   worker/vocab-data.js   các file từ vựng trong data/ gói vào máy chủ
+ * Giống server.js: gắn ?v=<mã nội dung> vào các file .js trong index.html để trình duyệt giữ lâu mà vẫn lấy bản mới khi sửa.
+ * Thay dòng nạp socket.io bằng public/net.js (Cloudflare dùng WebSocket thường).
+ */
+'use strict';
+const fs = require('fs'), path = require('path'), crypto = require('crypto');
+const ROOT = path.join(__dirname, '..'), DIST = path.join(ROOT, 'dist');
+const MAX_FILES = 20000, MAX_SIZE = 25 * 1024 * 1024;   // giới hạn gói miễn phí của Cloudflare
+
+fs.rmSync(DIST, { recursive: true, force: true });
+fs.mkdirSync(DIST, { recursive: true });
+const skip = f => /(^|\/)(\.DS_Store|Thumbs\.db|desktop\.ini)$/i.test(f);
+const copy = (from, to) => { if (fs.existsSync(from)) fs.cpSync(from, to, { recursive: true, filter: f => !skip(f) }); };
+copy(path.join(ROOT, 'sprites'), path.join(DIST, 'sprites'));
+copy(path.join(ROOT, 'finishers'), path.join(DIST, 'finishers'));
+copy(path.join(ROOT, 'public'), DIST);   // public sau cùng: trùng tên thì bản trong public thắng, như server.js
+
+// trang chính
+const PUB = path.join(ROOT, 'public');
+const ver = f => { try { return crypto.createHash('md5').update(fs.readFileSync(path.join(PUB, f))).digest('hex').slice(0, 8); } catch (e) { return null; } };
+let html = fs.readFileSync(path.join(PUB, 'index.html'), 'utf8');
+if (!html.includes('<script src="/socket.io/socket.io.js"></script>')) throw new Error('index.html không còn dòng nạp socket.io, cần sửa build_cf.js');
+html = html.replace('<script src="/socket.io/socket.io.js"></script>', '<script src="/net.js"></script>');
+html = html.replace(/src="\/([\w.-]+\.js)"/g, (m, f) => { const v = ver(f); return v ? `src="/${f}?v=${v}"` : m; });
+fs.writeFileSync(path.join(DIST, 'index.html'), html);
+
+// thời gian trình duyệt giữ file (giống server.js)
+fs.writeFileSync(path.join(DIST, '_headers'), [
+  '/*.js', '  Cache-Control: public, max-age=31536000, immutable',   // index.html luôn gọi kèm ?v=<mã>, sửa file thì mã đổi
+  '/sprites/*', '  Cache-Control: public, max-age=86400',
+  '/index.html', '  Cache-Control: no-cache',
+  '/', '  Cache-Control: no-cache',
+  ''
+].join('\n'));
+
+// từ vựng cho máy chủ
+const DATA = path.join(ROOT, 'data'), vocab = {};
+if (fs.existsSync(DATA)) for (const f of fs.readdirSync(DATA)) if (/\.(txt|csv|tsv)$/i.test(f)) vocab[f] = fs.readFileSync(path.join(DATA, f), 'utf8');
+if (!Object.keys(vocab).length) vocab['tu-vung-mau.txt'] = ['chậm rãi = slowly', 'may mắn = fortunately', 'ở nước ngoài = abroad', 'ngay lập tức = immediately', 'thường xuyên = frequently', 'gần đây = recently'].join('\n');
+fs.writeFileSync(path.join(ROOT, 'worker', 'vocab-data.js'), '// Tạo tự động bởi tools/build_cf.js từ thư mục data/. Không sửa tay.\nexport default ' + JSON.stringify(vocab) + ';\n');
+
+// kiểm tra giới hạn
+let count = 0, big = [];
+const walk = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else { count++; if (fs.statSync(p).size > MAX_SIZE) big.push(path.relative(DIST, p)); } } };
+walk(DIST);
+if (big.length) throw new Error('File quá 25 MB (Cloudflare không nhận): ' + big.join(', '));
+if (count > MAX_FILES) throw new Error(`Có ${count} file, quá mức ${MAX_FILES} của gói miễn phí`);
+console.log(`dist/ xong: ${count} file (giới hạn ${MAX_FILES}), từ vựng: ${Object.keys(vocab).join(', ')}`);

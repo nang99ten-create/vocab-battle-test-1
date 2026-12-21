@@ -3,3 +3,6 @@ node_modules/
 tools/.rife/
 gemini_raw/lux-slight/01-Dong-tac/
 gemini_raw/lux-slight/02-Hieu-ung/
+dist/
+worker/vocab-data.js
+.wrangler/

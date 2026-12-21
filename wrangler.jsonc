@@ -1,0 +1,15 @@
+// Cấu hình Cloudflare Workers (gói miễn phí). Hướng dẫn đưa lên: HUONG-DAN-CLOUDFLARE.md
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vocab-battle",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  // trước mỗi lần deploy (và khi chạy thử wrangler dev): gom ảnh, trang game vào dist/, gói từ vựng
+  "build": { "command": "node tools/build_cf.js" },
+  // ảnh, âm thanh, trang game: Cloudflare phát thẳng, không tính lượt gọi máy chủ
+  "assets": { "directory": "dist", "binding": "ASSETS" },
+  // phòng đấu: một Durable Object (loại SQLite, loại duy nhất có trong gói miễn phí)
+  "durable_objects": { "bindings": [{ "name": "GAME", "class_name": "Game" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Game"] }],
+  "observability": { "enabled": true }
+}
