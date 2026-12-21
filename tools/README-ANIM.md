@@ -262,3 +262,14 @@ Thêm nhân vật: chép richter.json, sửa số đo, chạy lại build_rig.py
 Đợt 2 (13 nhân vật): `tools/rig_auto.py` lắp tự động theo tên tệp (thân, đầu, tay, chân, tóc sau, cánh, áo choàng, tà sau, đuôi, hào quang...)
 và mốc cơ thể chấm trên ảnh đứng (`tools/rig_chars.py`, bảng C; chỉnh riêng trong OVER). Thân lấy cùng tỉ lệ với chân vì nhiều phần thân
 gồm cả váy dài. Vũ khí cầm tay không gắn (con rối buông vũ khí). Chạy rig_chars.py rồi ghi tools/rig/<tên>.json, sau đó build_rig.py.
+
+## Volhaad và Mặc Dạ (bộ chạy chung từ gói frames.json)
+- Dựng: `python3 tools/build_pack.py volhaad <thư mục gói>` và `python3 tools/build_pack.py macda <thư mục gói>`
+  -> `sprites/volhaad/`, `sprites/macda/`, `public/volhaad-data.js`, `public/macda-data.js`.
+- Chạy: `public/pack-player.js` (`pkRegister`, `pkPlay`), cấu hình riêng trong `public/volhaad.js`, `public/macda.js`
+  (nhịp chậm `pace`, đứng hình `holds`, dáng đối thủ `pose`, độ to hiệu ứng `grow`, màn đêm `dim`, câu chữ `lines`).
+- Gói Mặc Dạ có camera phóng/lùi ghép sẵn: build_pack gỡ camera (độ phóng theo cỡ Mặc Dạ, mốc ngang theo đối thủ đứng).
+- Volhaad: linh hồn = ảnh đối thủ nhuộm ma trơi bằng bộ lọc màu; hồn bị đánh trước, thân giật theo sau 40 ms;
+  kết liễu có 4–6 nhân vật khác (3 trên điện thoại) thành hồn ma bị xích vào ngực.
+- Chưa có âm thanh riêng cho hai nhân vật này (cú trúng dùng tiếng chung SFX.hit / SFX.boom).
+- Kiểm tra: /home/claude/work/pk.cjs (CH=Volhaad hoặc "Mặc Dạ", FOES, SIDES, PHONE).
