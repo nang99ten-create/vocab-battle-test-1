@@ -2986,5 +2986,19 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-<script>/* giữ ảnh + âm thanh trong máy để ra chiêu không khựng (xem /sw.js) */if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));</script>
+<script>/* giữ ảnh + âm thanh trong máy để ra chiêu không khựng (xem /sw.js); thêm ?nosw vào địa chỉ để tắt trên máy này */
+if('serviceWorker'in navigator){if(/[?&]nosw\b/.test(location.search))navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister()));
+ else addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}))}
+/* ?perf: bảng đo độ mượt (khung hình chậm, ảnh phải tải mạng) - bấm một chiêu là đo lại từ đầu */
+if(/[?&]perf\b/.test(location.search))(()=>{try{performance.setResourceTimingBufferSize(20000)}catch(e){}
+ const b=document.createElement('div');b.id='perfbox';b.style.cssText='position:fixed;left:4px;top:4px;z-index:99999;background:#000c;color:#0f0;font:12px monospace;padding:4px 6px;white-space:pre;pointer-events:none';
+ addEventListener('load',()=>document.body.appendChild(b));let t0=performance.now(),last=t0,n=0,dai=0,max=0,tong=0;
+ const reset=()=>{t0=last=performance.now();n=dai=max=tong=0};
+ addEventListener('pointerdown',e=>{if(e.target.closest&&e.target.closest('button'))reset()},true);
+ const loop=t=>{const d=t-last;last=t;if(d<1000){n++;tong+=d;if(d>50)dai++;if(d>max)max=d}
+  if(t-(loop.v||0)>500){loop.v=t;const rs=performance.getEntriesByType('resource').filter(x=>x.name.includes('/sprites/')&&x.startTime>=t0);
+  const cham=rs.filter(x=>x.responseEnd-x.startTime>100).length,mang=rs.filter(x=>x.transferSize>0).length;
+  b.textContent='khung '+n+' | cham>50ms '+dai+' | lau nhat '+max.toFixed(0)+'ms | tb '+(n?(tong/n).toFixed(1):0)+'ms\nanh '+rs.length+' | qua mang '+mang+' | tai>100ms '+cham+'\nsw '+(navigator.serviceWorker&&navigator.serviceWorker.controller?'co':'khong')+' | cookie '+(document.cookie.match(/nocdn=\d/)||['cdn'])[0]}
+  requestAnimationFrame(loop)};requestAnimationFrame(loop)})();
+</script>
 </body></html>

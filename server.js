@@ -37,8 +37,11 @@ function checkCdn(){
   .on('error',e=>{cdn.on=false;cdn.checked=new Date().toISOString();cdn.err=e.message})}
 checkCdn();setInterval(checkCdn,60000).unref();
 app.get('/cdn-status',(q,r)=>r.json({dung_github_pages:cdn.on,cdn:CDN,commit:COMMIT,pages_commit:cdn.remote,kiem_tra_luc:cdn.checked,loi:cdn.err}));
-app.use('/sprites',(q,r,next)=>{if(!cdn.on||(q.method!=='GET'&&q.method!=='HEAD'))return next();
-  r.set('Cache-Control','public, max-age=3600');r.redirect(302,CDN+'/sprites'+q.url)});
+// Thử so sánh: mở /thu-nghiem?cdn=0 để máy này lấy ảnh thẳng từ Render như trước (cookie), ?cdn=1 để bật lại
+app.get('/thu-nghiem',(q,r)=>{r.set('Cache-Control','no-store');
+  r.set('Set-Cookie','nocdn='+(q.query.cdn==='0'?'1':'0')+'; Path=/; Max-Age=86400; SameSite=Lax');r.redirect(302,'/?perf')});
+app.use('/sprites',(q,r,next)=>{if(!cdn.on||(q.method!=='GET'&&q.method!=='HEAD')||/(?:^|;\s*)nocdn=1/.test(q.headers.cookie||''))return next();
+  r.set('Cache-Control','public, max-age=3600');r.set('Vary','Cookie');r.redirect(302,CDN+'/sprites'+q.url)});
 app.use(express.static(PUB,{setHeaders:res=>res.setHeader('Cache-Control',res.req.query.v?'public, max-age=31536000, immutable':'no-cache')}));
 app.use('/finishers',express.static(path.join(__dirname,'finishers')));
 // Ảnh: đường dẫn có ?v=... (mã theo nội dung ảnh) thì trình duyệt giữ 1 năm; không có ?v thì giữ 1 ngày
