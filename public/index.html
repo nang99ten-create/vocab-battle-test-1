@@ -2986,4 +2986,5 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
+<script>/* giữ ảnh + âm thanh trong máy để ra chiêu không khựng (xem /sw.js) */if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));</script>
 </body></html>

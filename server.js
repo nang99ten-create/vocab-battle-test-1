@@ -30,7 +30,7 @@ const cdn={on:false,remote:'',checked:null,err:''};
 function checkCdn(){
   if(CDN==='off'||!COMMIT){cdn.on=false;cdn.err=CDN==='off'?'tắt bằng ASSET_CDN=off':'không biết commit đang chạy';return}
   require(CDN.startsWith('http:')?'http':'https').get(CDN+'/cdn-version.txt?t='+Date.now(),{timeout:8000},res=>{let s='';res.setEncoding('utf8');
-    res.on('data',d=>{if(s.length<200)s+=d});res.on('end',()=>{cdn.checked=new Date().toISOString();cdn.remote=s.trim();
+    res.on('data',d=>{if(s.length<200)s+=d});res.on('end',()=>{cdn.checked=new Date().toISOString();cdn.remote=res.statusCode===200?s.trim().slice(0,64):'';
       const was=cdn.on;cdn.on=res.statusCode===200&&cdn.remote===COMMIT;cdn.err=cdn.on?'':'Pages: '+res.statusCode+' '+cdn.remote.slice(0,12);
       if(was!==cdn.on)console.log(cdn.on?'Ảnh lấy từ GitHub Pages':'Ảnh lấy từ Render ('+cdn.err+')')})})
   .on('timeout',function(){this.destroy(new Error('timeout'))})
