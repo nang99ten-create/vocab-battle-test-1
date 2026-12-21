@@ -1,0 +1,23 @@
+{
+  "name": "Richter",
+  "match": "/sprites/richter/",
+  "src": "07-Richter/PNG",
+  "sprite": {"file": "sprites/richter/s1.webp", "root": [63, 192], "ground": 387},
+  "root": "torso",
+  "parts": {
+    "torso":  {"file": "02-Than.png", "pivot": [112, 335], "s": 0.31},
+    "thighA": {"file": "07-Dui-A.png", "parent": "torso", "at": [78, 318], "pivot": [75.5, 40], "s": 0.31, "dark": 0.82, "cut": 282, "limb": "leg"},
+    "shinA":  {"file": "11-Cang-chan-va-ban-chan-A.png", "parent": "thighA", "at": [65, 289], "pivot": [82.5, 50.6], "s": 0.31, "dark": 0.82, "limb": "shin"},
+    "thighB": {"file": "08-Dui-B.png", "parent": "torso", "at": [150, 318], "pivot": [80.5, 40], "s": 0.31, "cut": 284, "limb": "leg"},
+    "shinB":  {"file": "12-Cang-chan-va-ban-chan-B.png", "parent": "thighB", "at": [74.5, 291.5], "pivot": [76, 49.2], "s": 0.31, "limb": "shin"},
+    "armA":   {"file": "05-Bap-tay-A.png", "parent": "torso", "at": [55, 80], "pivot": [81.5, 40], "s": 0.23, "dark": 0.82, "cut": 276, "limb": "arm"},
+    "foreA":  {"file": "09-Cang-tay-va-ban-tay-A.png", "parent": "armA", "at": [61.5, 283], "pivot": [63.5, 47.7], "s": 0.23, "dark": 0.82, "limb": "fore"},
+    "armB":   {"file": "06-Bap-tay-B.png", "parent": "torso", "at": [165, 80], "pivot": [58.5, 40], "s": 0.23, "cut": 276, "limb": "arm"},
+    "foreB":  {"file": "10-Cang-tay-va-ban-tay-B.png", "parent": "armB", "at": [73, 282.7], "pivot": [59, 47.2], "s": 0.23, "limb": "fore"},
+    "head":   {"file": "03-Dau-va-co.png", "parent": "torso", "at": [112, 45], "pivot": [111, 285], "s": 0.26, "limb": "head"},
+    "hat":    {"file": "01-Mu-cao-boi.png", "parent": "head", "at": [120, 120], "pivot": [160, 150], "s": 0.31, "r0": -6},
+    "poncho": {"file": "04-Ao-choang.png", "parent": "torso", "at": [108, 10], "pivot": [150, 50], "s": 0.39}
+  },
+  "order": ["foreA", "armA", "shinA", "thighA", "torso", "shinB", "thighB", "foreB", "armB", "head", "poncho", "hat"],
+  "stand": {"thighA": 5, "thighB": -2, "armA": 4, "armB": -4}
+}

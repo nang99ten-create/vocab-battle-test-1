@@ -250,3 +250,12 @@ Sửa sau (21/12): hiệu ứng đòn thường và liên kích to thêm 25% (CM
 vẽ sau cả hai nhân vật, chỉ các lớp che có lý (CM_FRONT: mép hồ, mép đe, mép hố, vỏ đá, lớp bám trước người, sợi nham) ở trước;
 kết liễu: đối thủ đứng trên đỉnh cột tới lúc bổ trúng, vách nứt đôi rồi mới rơi (kl_ending trong build_cinder.py);
 cảnh lòng đất hiện dần / mờ dần (CM_BGFADE), camera mượt hai đầu, không thu nhỏ nhân vật dưới CM_ZMIN.
+
+## Rối khớp (bộ phần rời) — đợt 1: Richter
+Phần rời của nhân vật (gói Bo-13-nhan-vat) lắp thành con rối 2D: `tools/rig/<tên>.json` ghi ảnh từng phần, tâm xoay, điểm gắn,
+tỉ lệ (mỗi phần được vẽ một tỉ lệ khác nhau, nên co giãn riêng cho khớp ảnh đứng), `cut` bỏ khớp tròn thừa ở đầu dưới bắp tay, đùi,
+`dark` làm tối tay chân phía xa, thứ tự vẽ, dáng đứng. `python3 tools/build_rig.py --src <Bo-13-nhan-vat>` sinh sprites/rig/ và public/rig-data.js.
+`public/rig.js` (RIG): thay ảnh đứng bằng các phần ghép khi cần; khớp có lò xo nên tay chân đung đưa, rũ theo trọng lực.
+Đang dùng ở: liên kích và kết liễu Vexor (rũ như rối, rối nhảy theo dây, dây buộc đúng cổ tay / khuỷu / vai / gối),
+và `collapse()` lúc K.O. (loạng choạng, khuỵu gối, gục đầu, ngã ngửa). Nhân vật chưa có tệp json thì vẫn như cũ.
+Thêm nhân vật: chép richter.json, sửa số đo, chạy lại build_rig.py, so ảnh lắp thử với ảnh đứng.

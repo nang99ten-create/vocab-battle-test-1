@@ -597,6 +597,8 @@ function abortFin(){gen++;hideKO();
   ['#c0','#c1'].forEach(x=>{$(x).classList.remove('down');$(x+' .in').style.animationPlayState=''});finDone()}
 async function collapse(t){
   const T=$('#c'+t);if(T.classList.contains('down'))return;
+  if(typeof RIG==='object'&&RIG.has(T)){T.classList.add('down');T.classList.remove('charge','cast');$('#c'+t+' .in').style.animationPlayState='paused'; // có bộ phần rời: gục ngã bằng rối khớp
+    if(await RIG.die(t))return}
   const g=gen,d=t?1:-1,img=T.querySelector('.in img'),lift=-img.offsetWidth*.36;
   const mid=T.offsetLeft+T.offsetWidth/2,edge=d>0?$('#stage').clientWidth-mid:mid,back=Math.max(0,img.offsetHeight+40-edge)*d; // không để nằm tràn khỏi sàn đấu
   T.classList.add('down');T.classList.remove('charge','cast');$('#c'+t+' .in').style.animationPlayState='paused';
@@ -2833,7 +2835,7 @@ NHAN_VAT_MOI.forEach(n=>{
 <script src="/selina.js"></script>
 <script src="/yeti.js"></script>
 <script src="/nx3data.js"></script>
-<script src="/nyxaria.js"></script><script src="/nyxaria-thorn.js"></script><script src="/nyxaria-v3.js"></script><script src="/vldata.js"></script><script src="/voltra.js"></script><script src="/voltra-fin.js"></script><script src="/rcdata.js"></script><script src="/richter.js"></script><script src="/richter-fin.js"></script><script src="/ardata.js"></script><script src="/ariael.js"></script><script src="/amanzo-data.js"></script><script src="/amanzo.js"></script><script src="/zhdata.js"></script><script src="/zhalech.js"></script><script src="/hurri-data.js"></script><script src="/hurri-kaine.js"></script><script src="/levi-data.js"></script><script src="/levi-hydrosmind.js"></script><script src="/cae2data.js"></script><script src="/caelor.js"></script><script src="/cinder-data.js"></script><script src="/cinder-magma.js"></script><script src="/vexor-data.js"></script><script src="/vexor.js"></script>
+<script src="/nyxaria.js"></script><script src="/nyxaria-thorn.js"></script><script src="/nyxaria-v3.js"></script><script src="/vldata.js"></script><script src="/voltra.js"></script><script src="/voltra-fin.js"></script><script src="/rcdata.js"></script><script src="/richter.js"></script><script src="/richter-fin.js"></script><script src="/ardata.js"></script><script src="/ariael.js"></script><script src="/amanzo-data.js"></script><script src="/amanzo.js"></script><script src="/zhdata.js"></script><script src="/zhalech.js"></script><script src="/hurri-data.js"></script><script src="/hurri-kaine.js"></script><script src="/levi-data.js"></script><script src="/levi-hydrosmind.js"></script><script src="/cae2data.js"></script><script src="/caelor.js"></script><script src="/cinder-data.js"></script><script src="/cinder-magma.js"></script><script src="/rig-data.js"></script><script src="/rig.js"></script><script src="/vexor-data.js"></script><script src="/vexor.js"></script>
 <script src="/volhaad-data.js"></script><script src="/volhaad.js"></script>
 <script src="/steelwie-data.js"></script><script src="/steelwie.js"></script>
 <script>

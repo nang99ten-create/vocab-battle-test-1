@@ -406,13 +406,13 @@ async function vxPlay(a, t, result, kind) {
     /* ----- Đối thủ: mọi kênh tính theo chiều cao thân (h) -----
      * x, y: dời (y > 0 là lên cao), r: độ xoay cùng chiều kim đồng hồ, sx/sy: co dãn, pv: trục xoay (0 = gót, 1 = đỉnh đầu),
      * X, Y, Z: chỗ đứng và tỉ lệ trên sân (dùng khi sang nhà hát), o: độ rõ. */
-    const E = { x: 0, y: 0, r: 0, sx: 1, sy: 1, pv: 0, X: eX, Y: eY, Z: 1, o: 1, L: 0 };
+    const E = { x: 0, y: 0, r: 0, sx: 1, sy: 1, pv: 0, X: eX, Y: eY, Z: 1, o: 1, L: 0, D: 0 };
     const bodyPt = (bx, by) => {                   // điểm trên thân (bx sang phải, by từ gót lên, theo h) -> tọa độ cục bộ
       const h = eH * E.Z, rad = E.r * Math.PI / 180, px = bx * h * E.sx, py = -(by - E.pv) * h * E.sy;
       return { x: E.X + E.x * h + px * Math.cos(rad) - py * Math.sin(rad), y: E.Y - E.pv * h - E.y * h + px * Math.sin(rad) + py * Math.cos(rad) };
     };
     const setEnemy = (s, tl) => {
-      Object.assign(E, VxTime.mix(tl.keys, s, { x: 0, y: 0, r: 0, sx: 1, sy: 1, pv: 0, X: eX, Y: eY, Z: 1, o: 1, L: 0 }));
+      Object.assign(E, VxTime.mix(tl.keys, s, { x: 0, y: 0, r: 0, sx: 1, sy: 1, pv: 0, X: eX, Y: eY, Z: 1, o: 1, L: 0, D: 0 }));
       for (const [at, v] of tl.kicks) {            // cú giật tắt dần
         const d = s - at;
         if (d < 0 || d > 1500) continue;
@@ -439,7 +439,16 @@ async function vxPlay(a, t, result, kind) {
       limp.parts = { head: mk(0, neck + ov), torso: mk(neck - ov, hip + ov), legs: mk(hip - ov, ih), neck: { x: cx, y: neck }, hip: { x: cx, y: hip } };
       enemyImg.style.visibility = 'hidden';
     };
+    let rig = null, rigT = 0;
     const limpPaint = s => {
+      if (typeof RIG === 'object' && RIG.has(enemy)) {     // nhân vật có bộ phần rời: rối khớp thật (tay chân buông, đung đưa, nhảy theo dây)
+        const dt = rigT ? Math.max(0, s - rigT) / 1000 : 0; rigT = s;
+        if (E.L < .004) { if (rig) { rig.detach(); rig = null; } return; }
+        rig = rig || RIG.attach(enemy);
+        if (!rig) return;
+        rig.limp(E.L, dir * E.r, shownFlipped); rig.dance = E.D || 0; rig.step(dt);
+        return;
+      }
       if (!limp.ok) return;
       if (E.L < .004) { if (limp.parts) Object.values(limp.parts).forEach(q => q.style && (q.style.visibility = 'hidden')), enemyImg.style.visibility = before.imgVis; return; }
       if (!limp.parts) limpMake();
@@ -761,6 +770,7 @@ async function vxPlay(a, t, result, kind) {
       tl.key(swap - 1, { X: eX, Y: eY, Z: 1 }).key(swap, stage, 'lin')
         .key(M('bow', 300), { r: 0 }).key(M('bow', 520), { r: -4 }).key(M('hands', 120), { r: 4 }).key(M('tie'), { r: 0, pv: .7, y: 0 })
         .key(M('lift', 30), { y: 0, r: 0 }).key(M('taut', -20), { y: lift * .7, r: 7 }).key(h1, { y: lift * 1.35, r: -3 }, 'out').key(M('dance'), { y: lift, r: 2, pv: 1.25 });
+      tl.key(M('dance'), { D: 0 }).key(M('dance', 220), { D: 1 }).key(M('toss', -120), { D: 1 }).key(M('toss'), { D: 0 });   // rối nhảy theo dây
       tl.key(M('hands', 60), { L: 0 }).key(M('tie', 260), { L: 1 }).key(tl.len - 200, { L: 1 }).key(tl.len - 40, { L: 0 });
       tl.kick(h1, { r: 9, y: .03, len: 320, per: 95 });
       tieAt.forEach((x, i) => tl.kick(x + 60, { r: i % 2 ? 2.4 : -2.4, len: 110, per: 40 }));
@@ -799,6 +809,15 @@ async function vxPlay(a, t, result, kind) {
       const REST = VX_DATA.j.tie[5];
       const cutBy = [[4, 2], [1, 6, 5], [0, 7]];    // nhát 1: đầu gối, nhát 2: khuỷu và một vai, nhát 3: hai cổ tay -> còn đúng một sợi
       const cutTime = {}; cutBy.forEach((l, i) => l.forEach(j => { cutTime[j] = snips[i]; })); cutTime[3] = h3;
+      // có rối khớp: dây buộc đúng cổ tay, khuỷu, vai, gối thật (trái = phía hướng về Vexor = tay chân gần)
+      const RIGJ = ['wristB', 'elbowB', 'kneeB', 'shoulderB', 'kneeA', 'shoulderA', 'elbowA', 'wristA'];
+      const rigJoint = j => {
+        if (!rig || E.L < .05) return null;
+        const v = rig.pt(RIGJ[j]);
+        if (!v) return null;
+        const r = field.getBoundingClientRect(), z = r.width / W || 1;
+        return { x: loc((v.x - r.left) / z), y: (v.y - r.top) / z };
+      };
       const ropes = (s, barX, barY, hk, c = B) => {   // dây và cúc: mỗi sợi đi từ thanh chữ thập tới đúng khớp trên người
         const im = (l) => pic('tie', 6, l), bi = im(0), bt = im(1);
         if (s < tieAt[0] - 10 || !bi || !bt) return;
@@ -806,7 +825,7 @@ async function vxPlay(a, t, result, kind) {
         byX.forEach(j => {
           const i = order.indexOf(j), born = vxClamp((s - tieAt[i]) / 70), gone = s - cutTime[j];
           if (born <= 0) return;
-          const d = bodyPt(JOINT[j][0] * Math.sign(E.sx || 1), JOINT[j][1]), x0 = barX + FR_X[j] * hk, y0 = barY;
+          const d = rigJoint(j) || bodyPt(JOINT[j][0] * Math.sign(E.sx || 1), JOINT[j][1]), x0 = barX + FR_X[j] * hk, y0 = barY;
           const src = REST[j], sway = Math.sin(s / 140 + j) * 1.2;
           let x1 = vxLerp(x0, d.x, born), y1 = vxLerp(y0, d.y, born);
           if (gone > 0) {                          // sợi bị cắt co giật lên
@@ -1046,6 +1065,7 @@ async function vxPlay(a, t, result, kind) {
     attacker.classList.remove('vx-noshade');
     enemy.classList.remove('vx-noshade');
     enemyIn.querySelectorAll('.vx-limp').forEach(v => v.remove());
+    try { const r = typeof RIG === 'object' && RIG.get(enemy); if (r && !r.dead) r.detach(); } catch (_) { /* bỏ qua */ }
     if (enemyImg) enemyImg.style.visibility = before.imgVis;
     if (hidden && live() && holder.firstElementChild === original) hid(attacker, 0);
     holder.style.animationPlayState = bobs[0];
