@@ -22,10 +22,12 @@ const VH_PACK = pkRegister({
   },
   // dáng hình nộm: 1 đứng, 2 nghiêng về phía Volhaad, 3 sấp, 4 treo, 5 ngửa, 6 chìm nửa người
   pose: { 1: { r: 0 }, 2: { r: -12 }, 3: { r: -90 }, 4: { r: 0 }, 5: { r: 90 }, 6: { r: 0, sink: 1 } },
-  soul: true, actorFront: true, phoneSkip: /tan_lua/,
+  soul: true, soulScale: 1.45, actorFront: true, phoneSkip: /tan_lua/,   // linh hồn bị kéo ra to gấp 1,45 lần thân xác
   // hiệu ứng to hơn gói gốc 1,5–2,6 lần (xem cách phóng trong pack-player.js); xích, sợi hồn chỉ dày thêm để hai đầu vẫn nối liền
   growOf: (n, cls) => VH_GROW.find(([re]) => re.test(n))?.slice(1) || (cls === 3 || cls === 5 ? [1.6, 'b'] : [2, 'c']),
   rumble: { kl: [[49, 1500, 4.5]] },
+  // cuối kết liễu: sông âm phủ của khung 81 mờ dần từ khung 82 tới 89 rồi lộ sàn đấu (bỏ các ảnh rút nước gây nhấp nháy)
+  outro: { kl: [82, 89, 81, /song_rut/] },
   lines: { kl: [[76, '“Thêm một linh hồn.”']] },
   start: vhStart, frame: vhFrame, cleanup: () => {}
 });

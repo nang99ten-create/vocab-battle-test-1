@@ -179,6 +179,19 @@ async function pkPlay(P, a, t, result, kind) {
     /* ----- Đồng hồ: nhịp + đứng hình ----- */
     const frameTick = {};
     D.ticks.forEach((k, i) => { if (frameTick[k.f] === undefined) frameTick[k.f] = i; });
+    // cận cảnh (ảnh phủ màn hình tên can_canh): hiện dần / tắt dần trong 2 nhịp thay vì bật tắt đột ngột
+    const cutRun = D.ticks.map(() => new Map());
+    D.ticks.forEach((tk, i) => [...tk.b, ...tk.F].forEach(e => {
+      if (e[10] === 4 && /can_canh/.test(P.data.files[e[0]][0])) cutRun[i].set(e[0], 1);
+    }));
+    const runLen = (i, id, step) => { let n = 0; for (let j = i; j >= 0 && j < N && cutRun[j].has(id); j += step) n++; return n; };
+    const cutAlpha = (id, k) => {
+      const i = Math.min(N - 1, Math.floor(k)), p = k - i;
+      if (!cutRun[i].has(id)) return 1;
+      return pkClamp((runLen(i, id, -1) - 1 + p + .35) / 2) * pkClamp((runLen(i, id, 1) - p) / 2);
+    };
+    // đoạn cuối: cảnh phủ màn hình của nhịp giữ lại mờ dần, lộ sàn đấu từ từ (thay cho các ảnh rút nước nhấp nháy)
+    const outro = (P.outro || {})[move];
     const holds = Object.entries((P.holds || {})[move] || {}).map(([f, ms]) => ({ at: (frameTick[f] ?? f - 1) * T + 1, ms }));
     const stops = holds.sort((x, y) => x.at - y.at);
     const total = N * T + stops.reduce((s, x) => s + x.ms, 0);
@@ -201,7 +214,11 @@ async function pkPlay(P, a, t, result, kind) {
     [B, F].forEach(c => { c.imageSmoothingQuality = 'high'; });
 
     /* ----- Giải mã ảnh quanh lúc cần ----- */
-    const use = P.use[move], AHEAD = 26;
+    const use = new Map([...P.use[move]].map(([i, r]) => [i, [...r]])), AHEAD = 26;
+    if (outro) {                                       // ảnh giữ lại cho đoạn mờ dần cuối chiêu: đừng nhả khỏi bộ nhớ sớm
+      const kt = frameTick[outro[2]], end = frameTick[outro[1]] ?? N;
+      D.ticks[kt].b.forEach(e => { const u = use.get(e[0]); if (u) u[1] = Math.max(u[1], end); });
+    }
     const want = (from, to) => [...use].filter(([, [s, e]]) => s <= to && e >= from).map(([i]) => i);
     const load = i => {
       if (bitmaps.has(i)) return bitmaps.get(i).p;
@@ -291,7 +308,9 @@ async function pkPlay(P, a, t, result, kind) {
         const jx = joltAt(now, 0, 1) * dir;
         const [ox, oy] = poseBox(pl.r, pl.sy);
         const fx = loc(pl.ax - ox + jx) - feetLX, fy = pl.ay - oy - eb.h * shape.bottom;
-        soul.style.transform = `translate(${fx.toFixed(1)}px,${fy.toFixed(1)}px) rotate(${(dir * pl.r).toFixed(1)}deg) scale(1,${pl.sy.toFixed(3)})`;
+        const SZ = P.soulScale || 1;                     // hồn to hơn thân xác cho dễ thấy (phóng quanh chân hồn)
+        soulRef.sz = SZ;
+        soul.style.transform = `translate(${fx.toFixed(1)}px,${fy.toFixed(1)}px) rotate(${(dir * pl.r).toFixed(1)}deg) scale(${SZ},${(SZ * pl.sy).toFixed(3)})`;
         soul.style.opacity = (pkClamp(.62 * al / .53, .25, .75) * soulVis).toFixed(3);
         if (!soul.isConnected) field.append(soul);
       } else if (soul) {
@@ -332,13 +351,14 @@ async function pkPlay(P, a, t, result, kind) {
       const ax = pkLerp(a0[0], a1[0], p);
       return [mapX(ax) - (home.x + ax * G) + (ax - a0[0]) * G, (pkLerp(a0[1], a1[1], p) - a0[1]) * G];
     };
+    let fadeMul = 1;
     const draw = (c, e, k, off) => {
       const rec = bitmaps.get(e[0]);
       if (!rec || !rec.im) return;
       const name = P.data.files[e[0]][0];
       if (skip && skip.test(name)) return;
       const [, sx, sy, sw, sh, X, Y, Wd, Hd, flip, cls] = e;
-      const rot = e[11] || 0, alpha = (e[14] ?? 1) * (P.alphaOf ? P.alphaOf(name) : 1);
+      const rot = e[11] || 0, alpha = (e[14] ?? 1) * (P.alphaOf ? P.alphaOf(name) : 1) * (cls === 4 && /can_canh/.test(name) ? cutAlpha(e[0], k) : 1) * (fadeMul || 1);
       let x, y, w, h, px = 0, py = 0, R = null;
       if (cls === 4) {
         x = sox + X * SS; y = soy + Y * SS; w = Wd * SS; h = Hd * SS;
@@ -350,7 +370,7 @@ async function pkPlay(P, a, t, result, kind) {
       } else if (cls === 3 || cls === 5) {
         R = cls === 5 ? soulRef : ref;
         if (!R) return;
-        const kk = G * kT, jx = cls === 5 ? joltAt(performance.now(), 0, 1) : 0;
+        const kk = G * kT * (cls === 5 ? R.sz || 1 : 1), jx = cls === 5 ? joltAt(performance.now(), 0, 1) : 0;
         x = R.ax + (X - R.cx) * kk + jx; y = R.ay + (Y - R.bot) * kk; w = Wd * kk; h = Hd * kk;
         px = R.ax + ((e[12] || 0) - R.cx) * kk + jx; py = R.ay + ((e[13] || 0) - R.bot) * kk;
       } else {
@@ -367,7 +387,7 @@ async function pkPlay(P, a, t, result, kind) {
         } else {
           let ox, oy;
           if (gm === 'a' && e.length > 12) { ox = px; oy = py; }
-          else if ((gm === 'b' || gm === 'f') && R) { ox = R.ax; oy = gm === 'f' ? R.ay : R.ay - eH * .5 * (R.sy || 1); }
+          else if ((gm === 'b' || gm === 'f') && R) { ox = R.ax; oy = gm === 'f' ? R.ay : R.ay - eH * .5 * (R.sy || 1) * (R.sz || 1); }
           else { ox = x + w / 2; oy = Math.abs(y + h - home.y) < unit * .1 ? y + h : y + h / 2; }
           x = ox + (x - ox) * gr; y = oy + (y - oy) * gr; w *= gr; h *= gr;
           px = ox + (px - ox) * gr; py = oy + (py - oy) * gr;
@@ -427,8 +447,15 @@ async function pkPlay(P, a, t, result, kind) {
       const off = actorOff(k);
       const actorLast = P.actorFront;
       const isAct = e => e[10] === 1;
-      tick.b.forEach(e => { if (!(actorLast && isAct(e))) draw(B, e, k, off); });
-      const fr2 = tick.F.filter(e => !(actorLast && isAct(e)));
+      const skipOut = e => outro && tick.f >= outro[0] && outro[3].test(P.data.files[e[0]][0]);
+      if (outro && tick.f >= outro[0] && tick.f < outro[1]) {
+        const keep = D.ticks[frameTick[outro[2]]], s0 = frameTick[outro[0]], s1 = frameTick[outro[1]] ?? N;
+        fadeMul = 1 - pkEase(pkClamp((k - s0) / Math.max(1, s1 - s0)));
+        keep.b.filter(e => e[10] === 4 && !/can_canh/.test(P.data.files[e[0]][0])).forEach(e => draw(B, e, k, off));
+        fadeMul = 1;
+      }
+      tick.b.forEach(e => { if (!(actorLast && isAct(e)) && !skipOut(e)) draw(B, e, k, off); });
+      const fr2 = tick.F.filter(e => !(actorLast && isAct(e)) && !skipOut(e));
       const lastScreen = fr2.findIndex(e => e[10] === 4);   // nhân vật nằm dưới cảnh phủ màn hình (hàm rồng, cận cảnh)
       const mid = lastScreen < 0 ? fr2.length : lastScreen;
       fr2.slice(0, mid).forEach(e => draw(F, e, k, off));
@@ -445,7 +472,7 @@ async function pkPlay(P, a, t, result, kind) {
       for (const ln of (P.lines || {})[move] || []) if (!ln.done && D.ticks[i].f >= ln[0] && !(ctx.said || (ctx.said = new Set())).has(ln)) { ctx.said.add(ln); shout(a, ln[1], 1); }
       const head = poseBox(E.r, E.sy);
       const R = soulRef || ref;
-      pin.x = loc(soulRef ? soulRef.ax : E.x + head[0]); pin.y = Math.max(40, (soulRef ? soulRef.ay - eH * .9 : E.y - eH * E.sy * (Math.abs(E.r) > 45 ? .45 : 1)) - 14);
+      pin.x = loc(soulRef ? soulRef.ax : E.x + head[0]); pin.y = Math.max(40, (soulRef ? soulRef.ay - eH * .9 * (soulRef.sz || 1) : E.y - eH * E.sy * (Math.abs(E.r) > 45 ? .45 : 1)) - 14);
       if (i !== lastTick) { lastTick = i; tend(i); }
       while (evNext < evs.length && evs[evNext].t <= i) {
         const ev = evs[evNext++];
