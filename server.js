@@ -23,7 +23,10 @@ app.get(['/','/index.html'],sendPage);
 // TRÙNG đúng commit Render đang chạy; nếu chưa trùng (Pages đang cập nhật, hoặc Pages chưa bật/hỏng)
 // thì tự phục vụ ảnh từ Render như cũ, nên game không bao giờ thiếu ảnh. Kiểm tra lại mỗi phút.
 // Xem trạng thái: /cdn-status. Tắt hẳn: đặt biến môi trường ASSET_CDN=off trên Render.
-const CDN=(process.env.ASSET_CDN||'https://nang99ten-create.github.io/vocab-battle-test-1').replace(/\/+$/,'');
+// 21/12/2026: TẠM TẮT. Đo trên trang thật thấy lấy ảnh qua GitHub Pages làm chiêu khựng hơn (GitHub chỉ cho giữ ảnh
+// 10 phút, mỗi ảnh phải chuyển hướng), nên ảnh lại do Render gửi như trước. Muốn bật lại: đặt biến môi trường
+// ASSET_CDN=https://nang99ten-create.github.io/vocab-battle-test-1 trên Render.
+const CDN=(process.env.ASSET_CDN||'off').replace(/\/+$/,'');
 const COMMIT=(()=>{if(process.env.RENDER_GIT_COMMIT)return process.env.RENDER_GIT_COMMIT;
   try{return require('child_process').execSync('git rev-parse HEAD',{cwd:__dirname,stdio:['ignore','pipe','ignore']}).toString().trim()}catch(e){return ''}})();
 const cdn={on:false,remote:'',checked:null,err:''};
@@ -37,9 +40,6 @@ function checkCdn(){
   .on('error',e=>{cdn.on=false;cdn.checked=new Date().toISOString();cdn.err=e.message})}
 checkCdn();setInterval(checkCdn,60000).unref();
 app.get('/cdn-status',(q,r)=>r.json({dung_github_pages:cdn.on,cdn:CDN,commit:COMMIT,pages_commit:cdn.remote,kiem_tra_luc:cdn.checked,loi:cdn.err}));
-// Thử so sánh: mở /thu-nghiem?cdn=0 để máy này lấy ảnh thẳng từ Render như trước (cookie), ?cdn=1 để bật lại
-app.get('/thu-nghiem',(q,r)=>{r.set('Cache-Control','no-store');
-  r.set('Set-Cookie','nocdn='+(q.query.cdn==='0'?'1':'0')+'; Path=/; Max-Age=86400; SameSite=Lax');r.redirect(302,'/?perf')});
 app.use('/sprites',(q,r,next)=>{if(!cdn.on||(q.method!=='GET'&&q.method!=='HEAD')||/(?:^|;\s*)nocdn=1/.test(q.headers.cookie||''))return next();
   r.set('Cache-Control','public, max-age=3600');r.set('Vary','Cookie');r.redirect(302,CDN+'/sprites'+q.url)});
 app.use(express.static(PUB,{setHeaders:res=>res.setHeader('Cache-Control',res.req.query.v?'public, max-age=31536000, immutable':'no-cache')}));
