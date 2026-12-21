@@ -17,6 +17,28 @@ function page(){if(PAGE)return PAGE;const p=[path.join(PUB,'index.html'),path.jo
   return PAGE=fs.readFileSync(p,'utf8').replace(/src="\/([\w.-]+\.js)"/g,(m,f)=>{const v=ver(f);return v?`src="/${f}?v=${v}"`:m})}
 const sendPage=(q,r)=>{const h=page();if(!h)return r.status(404).send('Thiếu file index.html');r.set('Cache-Control','no-cache');r.type('html').send(h)};
 app.get(['/','/index.html'],sendPage);
+// ẢNH + ÂM THANH QUA GITHUB PAGES (để không tốn 5 GB băng thông miễn phí của Render).
+// Mỗi lần đẩy lên main, .github/workflows/anh-len-github-pages.yml đưa thư mục sprites/ lên GitHub Pages
+// và ghi mã commit vào cdn-version.txt. Máy chủ chỉ chuyển người chơi sang GitHub Pages khi bản ở đó
+// TRÙNG đúng commit Render đang chạy; nếu chưa trùng (Pages đang cập nhật, hoặc Pages chưa bật/hỏng)
+// thì tự phục vụ ảnh từ Render như cũ, nên game không bao giờ thiếu ảnh. Kiểm tra lại mỗi phút.
+// Xem trạng thái: /cdn-status. Tắt hẳn: đặt biến môi trường ASSET_CDN=off trên Render.
+const CDN=(process.env.ASSET_CDN||'https://nang99ten-create.github.io/vocab-battle-test-1').replace(/\/+$/,'');
+const COMMIT=(()=>{if(process.env.RENDER_GIT_COMMIT)return process.env.RENDER_GIT_COMMIT;
+  try{return require('child_process').execSync('git rev-parse HEAD',{cwd:__dirname,stdio:['ignore','pipe','ignore']}).toString().trim()}catch(e){return ''}})();
+const cdn={on:false,remote:'',checked:null,err:''};
+function checkCdn(){
+  if(CDN==='off'||!COMMIT){cdn.on=false;cdn.err=CDN==='off'?'tắt bằng ASSET_CDN=off':'không biết commit đang chạy';return}
+  require(CDN.startsWith('http:')?'http':'https').get(CDN+'/cdn-version.txt?t='+Date.now(),{timeout:8000},res=>{let s='';res.setEncoding('utf8');
+    res.on('data',d=>{if(s.length<200)s+=d});res.on('end',()=>{cdn.checked=new Date().toISOString();cdn.remote=s.trim();
+      const was=cdn.on;cdn.on=res.statusCode===200&&cdn.remote===COMMIT;cdn.err=cdn.on?'':'Pages: '+res.statusCode+' '+cdn.remote.slice(0,12);
+      if(was!==cdn.on)console.log(cdn.on?'Ảnh lấy từ GitHub Pages':'Ảnh lấy từ Render ('+cdn.err+')')})})
+  .on('timeout',function(){this.destroy(new Error('timeout'))})
+  .on('error',e=>{cdn.on=false;cdn.checked=new Date().toISOString();cdn.err=e.message})}
+checkCdn();setInterval(checkCdn,60000).unref();
+app.get('/cdn-status',(q,r)=>r.json({dung_github_pages:cdn.on,cdn:CDN,commit:COMMIT,pages_commit:cdn.remote,kiem_tra_luc:cdn.checked,loi:cdn.err}));
+app.use('/sprites',(q,r,next)=>{if(!cdn.on||(q.method!=='GET'&&q.method!=='HEAD'))return next();
+  r.set('Cache-Control','public, max-age=3600');r.redirect(302,CDN+'/sprites'+q.url)});
 app.use(express.static(PUB,{setHeaders:res=>res.setHeader('Cache-Control',res.req.query.v?'public, max-age=31536000, immutable':'no-cache')}));
 app.use('/finishers',express.static(path.join(__dirname,'finishers')));
 // Ảnh: đường dẫn có ?v=... (mã theo nội dung ảnh) thì trình duyệt giữ 1 năm; không có ?v thì giữ 1 ngày

@@ -1,0 +1,45 @@
+# Đưa ảnh và âm thanh (thư mục sprites/) lên GitHub Pages mỗi lần main thay đổi,
+# để người chơi tải ảnh từ GitHub thay vì tốn băng thông của Render. Xem phần đầu server.js.
+name: Anh len GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            sprites
+            public/sprites
+      - name: Gom anh vao _site
+        run: |
+          mkdir -p _site/sprites
+          cp -r sprites/. _site/sprites/
+          # Máy chủ ưu tiên public/sprites trước sprites/, nên chép đè theo đúng thứ tự đó
+          if [ -d public/sprites ]; then cp -r public/sprites/. _site/sprites/; fi
+          touch _site/.nojekyll
+          echo "${GITHUB_SHA}" > _site/cdn-version.txt
+          du -sh _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
