@@ -259,3 +259,6 @@ tỉ lệ (mỗi phần được vẽ một tỉ lệ khác nhau, nên co giãn 
 Đang dùng ở: liên kích và kết liễu Vexor (rũ như rối, rối nhảy theo dây, dây buộc đúng cổ tay / khuỷu / vai / gối),
 và `collapse()` lúc K.O. (loạng choạng, khuỵu gối, gục đầu, ngã ngửa). Nhân vật chưa có tệp json thì vẫn như cũ.
 Thêm nhân vật: chép richter.json, sửa số đo, chạy lại build_rig.py, so ảnh lắp thử với ảnh đứng.
+Đợt 2 (13 nhân vật): `tools/rig_auto.py` lắp tự động theo tên tệp (thân, đầu, tay, chân, tóc sau, cánh, áo choàng, tà sau, đuôi, hào quang...)
+và mốc cơ thể chấm trên ảnh đứng (`tools/rig_chars.py`, bảng C; chỉnh riêng trong OVER). Thân lấy cùng tỉ lệ với chân vì nhiều phần thân
+gồm cả váy dài. Vũ khí cầm tay không gắn (con rối buông vũ khí). Chạy rig_chars.py rồi ghi tools/rig/<tên>.json, sau đó build_rig.py.

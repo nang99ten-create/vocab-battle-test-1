@@ -1,0 +1,204 @@
+{
+ "name": "Zhalech",
+ "match": "/sprites/zhalech/idle",
+ "src": "10-Zhalech/PNG",
+ "sprite": {
+  "file": "public/sprites/zhalech/idle.webp",
+  "root": [
+   169.2,
+   257.6
+  ],
+  "ground": 531.6
+ },
+ "root": "torso",
+ "parts": {
+  "torso": {
+   "file": "02-Than.png",
+   "pivot": [
+    139.5,
+    358.5
+   ],
+   "s": 0.4312
+  },
+  "head": {
+   "file": "03-Dau-va-co.png",
+   "parent": "torso",
+   "at": [
+    126.0,
+    47.11764705882353
+   ],
+   "pivot": [
+    109.5,
+    287.4
+   ],
+   "s": 0.3308,
+   "limb": "head"
+  },
+  "thighA": {
+   "file": "07-Dui-A.png",
+   "parent": "torso",
+   "at": [
+    88.9,
+    354.5
+   ],
+   "pivot": [
+    69.5,
+    26.1
+   ],
+   "s": 0.4312,
+   "cut": 275.0,
+   "limb": "leg",
+   "dark": 0.8
+  },
+  "shinA": {
+   "file": "11-Cang-chan-va-ban-chan-A.png",
+   "parent": "thighA",
+   "at": [
+    83.0,
+    276.7
+   ],
+   "pivot": [
+    67.5,
+    43.8
+   ],
+   "s": 0.4312,
+   "limb": "shin",
+   "dark": 0.8
+  },
+  "thighB": {
+   "file": "08-Dui-B.png",
+   "parent": "torso",
+   "at": [
+    190.1,
+    354.5
+   ],
+   "pivot": [
+    76.5,
+    25.9
+   ],
+   "s": 0.4312,
+   "cut": 271.0,
+   "limb": "leg"
+  },
+  "shinB": {
+   "file": "12-Cang-chan-va-ban-chan-B.png",
+   "parent": "thighB",
+   "at": [
+    63.5,
+    273.2
+   ],
+   "pivot": [
+    63.5,
+    44.8
+   ],
+   "s": 0.4312,
+   "limb": "shin"
+  },
+  "armA": {
+   "file": "05-Bap-tay-A.png",
+   "parent": "torso",
+   "at": [
+    77.7,
+    78.9
+   ],
+   "pivot": [
+    88.5,
+    26.8
+   ],
+   "s": 0.2932,
+   "cut": 266.0,
+   "limb": "arm",
+   "dark": 0.8
+  },
+  "foreA": {
+   "file": "09-Cang-tay-va-ban-tay-A.png",
+   "parent": "armA",
+   "at": [
+    64.0,
+    267.8
+   ],
+   "pivot": [
+    93.0,
+    36.4
+   ],
+   "s": 0.2932,
+   "limb": "fore",
+   "dark": 0.8
+  },
+  "armB": {
+   "file": "06-Bap-tay-B.png",
+   "parent": "torso",
+   "at": [
+    169.3,
+    78.9
+   ],
+   "pivot": [
+    51.5,
+    26.0
+   ],
+   "s": 0.2932,
+   "cut": 267.0,
+   "limb": "arm"
+  },
+  "foreB": {
+   "file": "10-Cang-tay-va-ban-tay-B.png",
+   "parent": "armB",
+   "at": [
+    75.5,
+    269.3
+   ],
+   "pivot": [
+    62.5,
+    36.9
+   ],
+   "s": 0.2932,
+   "limb": "fore"
+  },
+  "hair": {
+   "file": "01-Toc-sau.png",
+   "parent": "head",
+   "at": [
+    124.5,
+    72.02
+   ],
+   "pivot": [
+    152.5,
+    67.88
+   ],
+   "s": 0.3308
+  },
+  "skirt": {
+   "file": "04-Ta-vay-sau.png",
+   "parent": "torso",
+   "at": [
+    139.5,
+    282.2470588235294
+   ],
+   "pivot": [
+    202.0,
+    26.44
+   ],
+   "s": 0.4312
+  }
+ },
+ "order": [
+  "hair",
+  "skirt",
+  "foreA",
+  "armA",
+  "shinA",
+  "thighA",
+  "shinB",
+  "thighB",
+  "torso",
+  "foreB",
+  "armB",
+  "head"
+ ],
+ "stand": {
+  "thighA": 4,
+  "thighB": -3,
+  "armA": 5,
+  "armB": -5
+ }
+}

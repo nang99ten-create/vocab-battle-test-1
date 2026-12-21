@@ -1,0 +1,204 @@
+{
+ "name": "Voltra",
+ "match": "/sprites/voltra/idle",
+ "src": "06-Voltra/PNG",
+ "sprite": {
+  "file": "sprites/voltra/idle.webp",
+  "root": [
+   163.0,
+   169.3
+  ],
+  "ground": 350.9
+ },
+ "root": "torso",
+ "parts": {
+  "torso": {
+   "file": "02-Than.png",
+   "pivot": [
+    117.5,
+    359.4
+   ],
+   "s": 0.2839
+  },
+  "head": {
+   "file": "03-Dau-va-co.png",
+   "parent": "torso",
+   "at": [
+    121.5,
+    44.08266051518647
+   ],
+   "pivot": [
+    114.5,
+    309.4
+   ],
+   "s": 0.2298,
+   "limb": "head"
+  },
+  "thighA": {
+   "file": "07-Dui-A.png",
+   "parent": "torso",
+   "at": [
+    79.7,
+    355.4
+   ],
+   "pivot": [
+    91.5,
+    27.2
+   ],
+   "s": 0.2839,
+   "cut": 290.0,
+   "limb": "leg",
+   "dark": 0.8
+  },
+  "shinA": {
+   "file": "11-Cang-chan-va-ban-chan-A.png",
+   "parent": "thighA",
+   "at": [
+    88.0,
+    291.7
+   ],
+   "pivot": [
+    114.0,
+    52.1
+   ],
+   "s": 0.2839,
+   "limb": "shin",
+   "dark": 0.8
+  },
+  "thighB": {
+   "file": "08-Dui-B.png",
+   "parent": "torso",
+   "at": [
+    155.3,
+    355.4
+   ],
+   "pivot": [
+    74.5,
+    27.2
+   ],
+   "s": 0.2839,
+   "cut": 290.0,
+   "limb": "leg"
+  },
+  "shinB": {
+   "file": "12-Cang-chan-va-ban-chan-B.png",
+   "parent": "thighB",
+   "at": [
+    75.0,
+    291.7
+   ],
+   "pivot": [
+    90.0,
+    51.1
+   ],
+   "s": 0.2839,
+   "limb": "shin"
+  },
+  "armA": {
+   "file": "05-Bap-tay-A.png",
+   "parent": "torso",
+   "at": [
+    52.9,
+    75.4
+   ],
+   "pivot": [
+    118.0,
+    26.8
+   ],
+   "s": 0.1947,
+   "cut": 289.0,
+   "limb": "arm",
+   "dark": 0.8
+  },
+  "foreA": {
+   "file": "09-Cang-tay-va-ban-tay-A.png",
+   "parent": "armA",
+   "at": [
+    42.0,
+    290.6
+   ],
+   "pivot": [
+    74.0,
+    41.3
+   ],
+   "s": 0.1947,
+   "limb": "fore",
+   "dark": 0.8
+  },
+  "armB": {
+   "file": "06-Bap-tay-B.png",
+   "parent": "torso",
+   "at": [
+    177.1,
+    75.4
+   ],
+   "pivot": [
+    53.0,
+    26.8
+   ],
+   "s": 0.1947,
+   "cut": 288.0,
+   "limb": "arm"
+  },
+  "foreB": {
+   "file": "10-Cang-tay-va-ban-tay-B.png",
+   "parent": "armB",
+   "at": [
+    116.5,
+    290.1
+   ],
+   "pivot": [
+    53.0,
+    41.3
+   ],
+   "s": 0.1947,
+   "limb": "fore"
+  },
+  "hood": {
+   "file": "01-Mu-trum.png",
+   "parent": "head",
+   "at": [
+    135.0,
+    180.70000000000002
+   ],
+   "pivot": [
+    128.0,
+    110.80000000000001
+   ],
+   "s": 0.2298
+  },
+  "shorts": {
+   "file": "04-Quan-dui.png",
+   "parent": "torso",
+   "at": [
+    117.5,
+    296.6933487120338
+   ],
+   "pivot": [
+    145.0,
+    23.119999999999997
+   ],
+   "s": 0.2839
+  }
+ },
+ "order": [
+  "hood",
+  "foreA",
+  "armA",
+  "shinA",
+  "thighA",
+  "shinB",
+  "thighB",
+  "torso",
+  "shorts",
+  "foreB",
+  "armB",
+  "head"
+ ],
+ "stand": {
+  "thighA": 4,
+  "thighB": -3,
+  "armA": 5,
+  "armB": -5
+ }
+}
