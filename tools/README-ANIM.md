@@ -237,3 +237,12 @@ Khi đối thủ thành con rối (Búp Bê Thế Mạng từ lúc bị vặn; �
 thành đầu / thân / chân (clone `img.vx-limp`, clip-path) và xoay quanh cổ và hông: đầu gục, vai sụp, chân đung đưa trễ nhịp theo thân,
 rũ theo trọng lực khi lộn ngược. Không vẽ thêm gì; tay vẫn giữ dáng cũ (muốn tay buông thật cần ảnh riêng cho từng nhân vật).
 Hết chiêu mọi clone bị xóa và ảnh gốc hiện lại.
+
+## Cinder Magma (gói cinder_magma, 4 chiêu mới)
+`python3 tools/build_cinder.py --src <thư mục giải nén hai phần>` dựng `sprites/cinder-magma/` và `public/cinder-data.js`.
+Gói ghi sẵn cách ghép từng nhịp (ticks[].draw, khung 864×486, camera đã tính vào). Công cụ đổi các ô về sân mẫu (bỏ camera),
+bỏ hình nộm xám (chỉ giữ khung để đặt đối thủ thật), xếp loại lớp: sân / Cinder / bám Cinder / ôm đối thủ / dán màn hình.
+`cmPlay` đặt lại theo sân game: tỉ lệ theo chiều cao Cinder, camera game theo bản mẫu (không lộ mép sân), lớp ôm người co giãn theo
+chiều cao thật của đối thủ, đối thủ xoay theo dáng hình nộm. Chỉnh nhanh: CM_PACE (tốc độ), CM_STOP (đứng hình), CM_CLOSE (ai lấp
+khoảng cách), CM_POSE (góc xoay theo dáng). Tiếng thu sẵn: sprites/audio/cinder/cinder-<tên>.mp3 + CM_FILES; giọng cinder_pick/cinder_fin.
+Thử: `node tools/tests/cinder-browser-test.cjs` (SHOTS, DESK, PHONE, MOVES, FOES, SIDES như bài thử Vexor).
