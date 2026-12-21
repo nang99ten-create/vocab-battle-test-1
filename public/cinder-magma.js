@@ -39,7 +39,8 @@ const CM_ZMIN = .8;
 // lớp hiệu ứng được phép nằm trước nhân vật (che theo đúng logic: mép hồ, mép đe, mép hố, vỏ đá, lớp bám trước người,
 // sợi nham, giọt nham trên tóc Cinder). Mọi hiệu ứng khác vẽ sau cả hai nhân vật để không che người.
 const CM_FRONT = /mep_ho|hieu_ung_ho_\d|dinh_cot_truoc|_de_truoc|de_nut_truoc|ho_lun_truoc|vo_da_den_truoc|bam_vai_truoc|bam_keo_truoc|lien_kich_hieu_ung_vo_|day_nham|hieu_ung_soi_|ket_lieu_hieu_ung_giot|^long_dat_|can_mat|tro_tuyet/;                           // camera kéo xa hơn mức này thì không thu nhỏ nhân vật thêm (đỡ phập phồng)
-const CM_FILES = {};
+const CM_FILES = {"bat_nhay":"6b9daa76","bua_1":"61536312","bua_2":"5a57299d","bua_3":"de0d7dd6","buoc_giap":"806d6cef","buoc_nang":"ef243ec5","cam_can":"7487a8ab","cham_ho":"5d78dcab","che_doi":"6df40067","chem_don":"acbd6277","chim":"fc4f33c4","dap_dat":"3d18e1e2","dap_got":"012636df","dap_phien":"a5315976","dat_de":"18167065","dut_soi":"3494770c","gai":"54176df7","gam":"a20aaf2b","gap":"20744e90","giam":"98fd5a0d","gio_roi":"0afae7be","giu_vai":"fe98017e","go_can":"2eced361","hat_riu":"516f25f1","hoi_xi":"f442864b","huc_vai":"3e98954a","keo_dinh":"25bce80e","khoa_can":"833263fe","lay_da":"7f268239","luoi_cay":"1c1e6e69","moc":"7781600f","nen":"c592daaa","nen_khit":"43274102","phun_trao":"f3ddd3cd","quet_ngang":"6ea1a740","sap_da":"e431ebfb","thuc_can":"44148b74","tim_1":"6ee4810f","tim_2":"11f0f1f2","tinh_the":"131df2d9","toi_thep":"2fb1edf6","tom_ao":"62a93036","troi_len":"cd2e4344","tua_vai":"c55c2216","vai_cang":"dcfcbe2d","vo_san":"3feeb7c6","xoay":"e6c4358e"};
+const CM_GAIN = {"bua_1":1.24,"bua_3":3.63,"buoc_nang":1.82,"cam_can":5.89,"cham_ho":2.51,"che_doi":1.14,"chem_don":2.34,"dap_phien":1.07,"dat_de":1.17,"dut_soi":1.12,"gai":1.19,"gap":2.16,"giu_vai":1.43,"go_can":1.48,"hat_riu":1.4,"hoi_xi":3.85,"keo_dinh":3.02,"khoa_can":3.72,"luoi_cay":1.72,"moc":1.5,"nen":1.46,"nen_khit":1.1,"sap_da":1.74,"tim_1":8,"tinh_the":1.91,"tom_ao":2.19,"troi_len":1.82,"vai_cang":7.85,"vo_san":1.4,"bua_2":1.1};   // nâng file thu nhỏ (đo độ to lúc gắn), không sửa file mp3
 
 const cmClamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const cmLerp = (a, b, p) => a + (b - a) * p;
@@ -132,7 +133,7 @@ const CM_SOUND = (() => {
     che_doi: () => { clang(.7); rock(1.2); ns(1.2, .4, 2600, .1, .8, 'bandpass', 600); }, go_can: () => { tn(700, 520, .08, 'square', .2); ns(.05, .4, 1800); }
   };
   const play = name => {
-    try { if (CM_FILES[name] && SND.play(cmFile(name), { gain: 1 })) return; kit[name]?.(); } catch (_) { /* máy không có âm thanh */ }
+    try { if (CM_FILES[name] && SND.play(cmFile(name), { gain: CM_GAIN[name] || 1 })) return; kit[name]?.(); } catch (_) { /* máy không có âm thanh */ }
   };
   return { play, warm: () => Object.keys(CM_FILES).forEach(n => { try { SND.load(cmFile(n)); } catch (_) { /* bỏ qua */ } }) };
 })();
