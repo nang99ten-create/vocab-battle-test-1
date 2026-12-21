@@ -15,7 +15,7 @@ async function rcFin(a,t,r){
   let finalDone=false,nHit=0;
   const hitR=(x,y)=>{const i=nHit++;if(i>=NR)return;
     try{pop('-'+part[i],x+(Math.random()-.5)*HT*.3,y-HT*.3-Math.random()*HT*.2,24,'#ffe36b');burst(x,y,'#b98a52')}catch(e){}
-    if(i%3===0)sfx('thud');if(i%6===5){try{shakeStage()}catch(e){}}
+    if(!rcSound('da_hut',{rate:.9+Math.random()*.25,gain:.8})&&i%3===0)sfx('thud');if(i%6===5){try{shakeStage()}catch(e){}}
     rig.R.jit=5;setTimeout(()=>{rig.R.jit=0},80)};
   // ---- NGƯỜI CÁT KHỔNG LỒ ----
   const G=RCF.gi7,ug=SH*.6/G.hh,HAND=88;                    // HAND: bàn tay đập cách tâm ảnh 88 đv (đo ở gs5)
@@ -84,14 +84,14 @@ async function rcFin(a,t,r){
     sfx('charge');await me.show('p3',90,1);await P(90);
     await me.show('p4',80,1);await P(70);
     await me.show('p5',80,1);await P(60);
-    await me.show('p6',90,1);me.glow(.9,300);shakeStage();
+    await me.show('p6',90,1);me.glow(.9,300);shakeStage();rcSound('chi_tay');
     // a) kẻ địch bị nhấc lên + đất đá bị hút vào
     const lift=Math.max(HT*.3,Math.min(HT*.55,pt.y-HT*.6-SH*.14));
     rig.tween('y',lift,900,'cubic-bezier(.3,.1,.3,1)');rig.tween('rot',d*-6,900);
     const sucks=[];
     const rockRun=(async()=>{for(let i=0;i<NR;i++){sucks.push(suck(i));await P(i<6?120:78)}await Promise.all(sucks)})();
     // b) người cát khổng lồ trồi lên
-    const giantRun=(async()=>{await P(900+2000);sfx('rumble');   // kẻ địch bay lên (900ms) rồi lơ lửng đủ 2 giây mới trồi lên
+    const giantRun=(async()=>{await P(900+2000);rcSound('cu_nhan')||sfx('rumble');   // kẻ địch bay lên (900ms) rồi lơ lửng đủ 2 giây mới trồi lên
       for(const [n,ms] of [['gi1',260],['gi2',300],['gi3',300],['gi4',300],['gi5',320],['gi6',320],['gi7',260]]){gShow(n,120);if(n>'gi3')try{shakeStage()}catch(e){};await P(ms)}})();
     me.shake(1);
     await Promise.all([rockRun,giantRun]);
@@ -102,8 +102,9 @@ async function rcFin(a,t,r){
     gShow('gs3',80);rig.R.jit=3;await P(420);
     sfx('whoosh');gShow('gs4',0);
     rig.tween('y',0,110,'cubic-bezier(.6,0,1,.6)');await P(110);
-    gShow('gs5',0);sfx('boom');sfx('stomp');rig.R.jit=0;
+    gShow('gs5',0);if(!rcSound('cu_nhan_dap')){sfx('boom');sfx('stomp')}rig.R.jit=0;
     finalDone=true;impact(t,r,c.c2,'-'+part[NR],1);
+    try{VO.play('richter#'+a,'richter_fin',{max:600})}catch(e){}
     // kẻ địch biến mất (thành đống cát): như các đòn tan biến khác – reset() của game trả lại
     if(r.fatal){T.classList.add('down');T.animate([{opacity:0},{opacity:0}],{duration:1,fill:'forwards'})}else T.style.opacity='0';
     // vỏ đá vỡ tung + đá vụn văng khắp nơi
@@ -117,7 +118,7 @@ async function rcFin(a,t,r){
     await P(1100);
     // ===== 4. NHẤC TAY LÊN: chỉ còn một đống cát =====
     gShow('gs3',160);await P(380);
-    sfx('sand');C.an(pile,[{scale:'1 .92'},{scale:'1 1'}],{duration:260});
+    rcSound('dong_cat')||sfx('sand');C.an(pile,[{scale:'1 .92'},{scale:'1 1'}],{duration:260});
     await P(700);
     gShow('gs2',160);await P(260);gShow('gs1',160);await P(320);
     // người khổng lồ chìm xuống đất

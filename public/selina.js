@@ -73,6 +73,10 @@ function slBox(el) {
 }
 
 /* ===== Âm thanh tổng hợp qua một bus (khoảng lặng tắt tiếng được) ===== */
+/* Âm thanh: file thu sẵn (sprites/audio/selina/), thiếu file thì tiếng tổng hợp; tất cả qua một bus để tắt tiếng đúng lúc. */
+const SL_VER = {"bell":"047d7d6a","breeze":"37699a11","chain":"f1a68153","chime":"5dc987b0","choir0":"8cccac7e","choir1":"28428f0e","choir2":"0fc14dcd","cloth":"9089f74f","clouds":"732938c5","crystal":"7b5447e1","dust":"5ffcef65","fall":"fcd9c644","feather":"6b5d95e1","flap":"5318c8e5","gong":"f759349f","hum":"11d9b7f9","impact":"b66351ef","inhale":"3dd8e13f","lock0":"06efb981","lock1":"a3218b00","lock2":"1d322ff8","note0":"94c49fc1","note1":"14ceb6fe","note2":"62720943","note3":"60adf8ea","note4":"099d7153","note5":"abac1f6c","note6":"d1693a98","pebbles":"d64c92b8","press":"bbaed8c7","ring":"e03cccac","silk":"e213f81b","step":"8de2a7f3","swish":"5ac401c5","thud":"42c709de"};
+const SL_GAIN = {"chain":1.72,"cloth":6.86,"crystal":3.56,"dust":1.83,"fall":2.48,"flap":1.76,"inhale":1.06,"lock2":1.07,"note6":2.0,"pebbles":2.5,"silk":3.75,"step":1.82,"note0":2.0,"note1":2.0,"note2":2.0,"note3":2.0,"note4":2.0,"note5":2.0};   // nâng file thu nhỏ (đo độ to lúc gắn), không sửa file mp3
+const slSnd = n => '/sprites/audio/selina/selina-' + n + '.mp3?v=' + SL_VER[n];
 const SL_SOUND = (() => {
   let bus = null;
   const out = () => { const a = ac(); if (!bus) { bus = a.createGain(); bus.connect(a.destination); } return [a, bus]; };
@@ -120,7 +124,15 @@ const SL_SOUND = (() => {
     hush: () => { const [a, b] = out(); b.gain.cancelScheduledValues(a.currentTime); b.gain.setTargetAtTime(0, a.currentTime, .015); },
     open: () => { const [a, b] = out(); b.gain.cancelScheduledValues(a.currentTime); b.gain.setValueAtTime(1, a.currentTime); }
   };
-  return (name, k) => { try { kit[name]?.(k); } catch (_) { /* máy không có âm thanh */ } };
+  return (name, k) => {
+    try {
+      if (name !== 'hush' && name !== 'open') {
+        const f = /^(lock|note|choir)$/.test(name) ? name + (k || 0) : name;
+        if (SL_VER[f] && SND.play(slSnd(f), { bus: out()[1], gain: SL_GAIN[f] || 1 })) return;
+      }
+      kit[name]?.(k);   // dự phòng: kit.note dùng SCALE đúng tần số nên vẫn đúng nốt
+    } catch (_) { /* máy không có âm thanh */ }
+  };
 })();
 function slSay(text) {
   try {
@@ -140,6 +152,7 @@ const slWarm = (() => {
   return () => {
     if (done) return;
     done = true;
+    Object.keys(SL_VER).forEach(n => { try { SND.load(slSnd(n)); } catch (_) { /* bỏ qua */ } });
     const list = [...new Set(['dt1', 'dt2', 'lk', 'kl'].flatMap(slMoveImages))];
     const next = () => { const s = list.shift(); if (s) fetch(s).then(r => r.blob()).catch(() => {}).then(next); };
     for (let i = 0; i < 4; i++) next();
@@ -510,7 +523,7 @@ async function ttPlay(a, t, result, kind) {
         51: ['__hush'], 54: ['__open', 'press', '__hit'], 55: ['pebbles'], 58: ['dust']
       },
       kl: {
-        1: ['inhale'], 13: ['__voice', 'choir0'], 17: ['choir1'], 21: ['choir2'], 25: ['clouds'], 30: ['chain'], 33: ['feather'], 40: ['__hush'],
+        1: ['inhale'], 13: ['__voice', 'choir0'], 17: ['choir1'], 21: ['choir2'], 25: ['clouds', '__fin1'], 30: ['chain'], 33: ['feather'], 40: ['__hush'],
         41: ['__open', 'gong', '__hit', 'chain'], 43: ['choir1'], 55: ['chime', '__hit'], 57: ['fall'], 60: ['impact', '__hit', 'chain'], 63: ['__say'],
         64: ['crystal', '__hit'], 65: ['dust'], 70: ['cloth']
       }
@@ -522,7 +535,8 @@ async function ttPlay(a, t, result, kind) {
         else if (c === '__hush') SL_SOUND('hush');
         else if (c === '__open') SL_SOUND('open');
         else if (c === '__voice') { try { VO.play(voCh(a), 'selina_tf', { max: 1200 }); } catch (_) { /* không có giọng */ } }
-        else if (c === '__say') { sub('“Đã cân xong.”'); slSay('Đã cân xong'); }
+        else if (c === '__fin1') { try { VO.play(voCh(a), 'selina_fin1', { max: 600 }); } catch (_) { /* không có giọng */ } }
+        else if (c === '__say') { sub('“Đã cân xong.”'); try { VO.play(voCh(a), 'selina_fin2', { max: 600 }); } catch (_) { slSay('Đã cân xong'); } }
         else { const m = c.match(/^(\w+?)(\d)$/); if (m) SL_SOUND(m[1], +m[2]); else SL_SOUND(c); }
       }
       if (move === 'dt1' && n === 13) { kicks.push([now, 'press', 1.2]); shake(1); }

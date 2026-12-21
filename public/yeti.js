@@ -51,6 +51,7 @@ const yr=(a,b)=>a+Math.random()*(b-a);
     {img:'yt1',yt:1,w:TW,t:'Yeti Hydrosmind',u:'orb',c1:'#e8f9ff',c2:'#7fd3ff',sk,ult},
     {img:'yt2',yt:2,w:TW,t:'Yeti Hydrosmind',u:'orb',c1:'#ffffff',c2:'#8fdcff',sk,ult}]});
   NHOM_NV[so]='yeti';
+  SAU_NAP.yeti=()=>Object.keys(YT_VER).forEach(n=>{try{SND.load(ytSnd(n))}catch(e){}});
   NHOM.yeti=[...Object.values(YP).map(f=>f.src),...Object.values(YX).map(f=>f.src),YT.nho].filter((u,i,a)=>a.indexOf(u)===i);
   CARDS[so]={src:YP.s5.src,c1:'#e8f9ff',c2:'#7fd3ff',zap:'#d8f4ff',title:'Tuyệt Đối Không Độ!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
@@ -107,6 +108,11 @@ function ytActor(o){
     (n,d)=>{YP[n]={src:d.s,w:d.w,h:d.h,ax:d.ax,gy:d.gy,k:d.k}})}
 
 // ---------- bộ dụng cụ dùng chung cho cả ba đòn ----------
+// âm thanh thu sẵn (sprites/audio/yeti/); không phát được thì trả false để dùng tiếng tổng hợp cũ
+const YT_VER = {"bong_tuyet":"5dde8a33","bop":"330c9ff0","chi_tay":"74f85f8d","cot_bang":"6baf3851","dam_chan":"5fea1cf2","dap_bua":"a7008489","dong_cua":"4a8c475a","gam_giao":"a602e499","goi_bua":"08664b0a","goi_giao":"9153b2a2","mom_bang":"f4bdab0f","nut_bang":"2aa84098","phong_giao":"6f553c2e","sap_bang":"50cc53ce","song_bang":"de0a8d50","vo_tan":"66df6856","xoay_bua":"1c624a14"};
+const YT_GAIN = {"bong_tuyet":1.77,"bop":8.0,"chi_tay":4.89,"dong_cua":1.58,"gam_giao":2.64,"goi_giao":1.34,"song_bang":1.43};   // nâng file thu nhỏ (đo độ to lúc gắn), không sửa file mp3
+const ytSnd=n=>'/sprites/audio/yeti/yeti-'+n+'.mp3?v='+YT_VER[n];
+function ytSound(n,o){try{return !!YT_VER[n]&&SND.play(ytSnd(n),{gain:(YT_GAIN[n]||1)*((o&&o.gain)||1),rate:(o&&o.rate)||1,delay:(o&&o.delay)||0})}catch(e){return false}}
 function ytK(a,t,r){
   const g=gen,A=$('#c'+a),T=$('#c'+t),d=a?-1:1,c=F(a),IH=ih(A),HT=ih(T),kid=IH/YT.h,
     footY=gnd(A)-(YT.h-YT.gy)*kid,X=homeX(A,a),pt=pos(T),gT=gnd(T),st=$('#stage'),SW=st.clientWidth,SH=st.clientHeight,made=[];
@@ -183,7 +189,7 @@ async function ytHit(a,t,r){
     shout(a,K.c.sk[0],1);
     await me.show('idle',1);hid(K.A,1);
     // 1) vươn tay chỉ về phía trước (y2 -> y6), hơi lạnh toả ra từ bàn tay
-    K.sfx('cast');
+    ytSound('chi_tay')||K.sfx('cast');
     me.move(X+d*IH*.02,footY,260,'cubic-bezier(.3,0,.3,1)');
     await me.show('y2',55);await K.P(60);
     await me.show('y3',55);await K.P(60);
@@ -195,15 +201,15 @@ async function ytHit(a,t,r){
     const sp=ytSpike(K);K.sfx('charge');
     sp.go(0,50);K.snow(sp.S.x,sp.S.y,3,HT*.35,.3);
     await me.show('y6',50);await K.P(70);
-    sp.go(1,60);K.sfx('fly');await K.P(70);
+    sp.go(1,60);SND.has(ytSnd('mom_bang'))||K.sfx('fly');await K.P(70);
     sp.go(2,55);await K.P(60);
-    sp.go(3,50);K.hitFx(r.dmg,0);K.sfx('boom');
+    sp.go(3,50);K.hitFx(r.dmg,0);ytSound('mom_bang')||K.sfx('boom');
     K.shards(sp.tip.x,sp.tip.y,10,1,1);K.snow(E.x,gT-4,6,HT*.4);K.ring2(E.x,E.y,'#bfeaff');
     liftAn=K.T.animate([{translate:'0 0'},{translate:`0 ${-lift}px`,offset:.3},{translate:'0 0'}],{duration:520,easing:'ease-out'});
     await K.P(260);
     // 3) băng nứt rồi vỡ vụn, tay thu về
     me.show('y5',70);
-    sp.go(4,90);K.sfx('hit');
+    sp.go(4,90);ytSound('nut_bang')||K.sfx('hit');
     await K.P(150);
     me.show('y3',80);
     sp.go(5,140);K.shards(sp.tip.x,sp.tip.y,14,1.3,1);K.shards(E.x,gT-HT*.3,10,1.2,.8);K.snow(E.x,gT-6,7,HT*.45);
@@ -226,22 +232,22 @@ async function ytCombo(a,t,r){
     await me.show('idle',1);hid(K.A,1);
 
     // 1) mỏm băng mọc đâm kẻ địch (giống đòn thường) – nhưng KHÔNG tan, giữ lại
-    K.sfx('cast');
+    ytSound('chi_tay')||K.sfx('cast');
     for(const [n,ms] of [['y2',50],['y3',50],['y4',50],['y5',45]]){await me.show(n,ms);await K.P(ms+4)}
     const hand=me.world(330,92,'y6');K.glow(hand.x,hand.y,IH*.16,420,{peak:.8});
     const sp=ytSpike(K);K.sfx('charge');
     sp.go(0,50);K.snow(sp.S.x,sp.S.y,3,HT*.35,.3);
     await me.show('y6',50);await K.P(65);
-    sp.go(1,55);K.sfx('fly');await K.P(65);
+    sp.go(1,55);SND.has(ytSnd('mom_bang'))||K.sfx('fly');await K.P(65);
     sp.go(2,50);await K.P(55);
-    sp.go(3,50);hitN(0);K.sfx('boom');
+    sp.go(3,50);hitN(0);ytSound('mom_bang')||K.sfx('boom');
     K.shards(sp.tip.x,sp.tip.y,10,1,1);K.snow(E.x,gT-4,5,HT*.4);K.ring2(E.x,E.y,'#bfeaff');K.chill(700,.55);
     const spikeAn=sp.fr[3].animate([{filter:'brightness(1)'},{filter:'brightness(1.4)'},{filter:'brightness(1)'}],{duration:900,iterations:Infinity,easing:'ease-in-out'});
     K.extra.push(()=>spikeAn.cancel());
     await K.P(240);
 
     // 2) triệu hồi giáo băng trong tay rồi phóng thẳng vào kẻ địch
-    await me.show('t1',90);K.glow(me.world(40,120,'t1').x,me.world(40,120,'t1').y,IH*.2,520,{peak:.85,s0:.3});K.sfx('charge');
+    await me.show('t1',90);K.glow(me.world(40,120,'t1').x,me.world(40,120,'t1').y,IH*.2,520,{peak:.85,s0:.3});ytSound('goi_giao')||K.sfx('charge');
     await K.P(150);
     await me.show('t2',90);await K.P(120);
     await me.show('t3',90);K.snow(me.world(150,140,'t3').x,me.world(150,140,'t3').y,3,IH*.3);
@@ -251,7 +257,7 @@ async function ytCombo(a,t,r){
     const spear=K.spr('sp',{x:tipEnd.x,y:tipEnd.y,s:sc,z:12,css:`rotate:${ang}deg;`});
     spear.style.translate=`${tip0.x-tipEnd.x}px ${tip0.y-tipEnd.y}px`;
     await me.show('t4',50);                                                   // tay vung ra, ném
-    spear.style.opacity=1;K.sfx('fly');
+    spear.style.opacity=1;ytSound('phong_giao')||K.sfx('fly');
     me.show('t5',60);me.ghost(.4,260);
     const flight=spear.animate([{translate:`${tip0.x-tipEnd.x}px ${tip0.y-tipEnd.y}px`},{translate:'0 0'}],{duration:240,easing:'cubic-bezier(.45,0,.9,.6)',fill:'forwards'}).finished.catch(()=>{});
     // vệt gió sau mũi giáo
@@ -259,14 +265,14 @@ async function ytCombo(a,t,r){
     st.style.cssText=`position:absolute;left:${Math.min(tip0.x,tipEnd.x)}px;top:${Math.min(tip0.y,tipEnd.y)-IH*.05}px;width:${L}px;height:${IH*.1}px;z-index:11;pointer-events:none;border-radius:50%;filter:blur(3px);transform-origin:${d>0?'0':'100%'} 50%;background:linear-gradient(${d>0?90:270}deg,rgba(190,235,255,0),rgba(200,240,255,.6) 60%,#fff)`;
     K.an(st,[{opacity:0,scale:'.1 1'},{opacity:.9,scale:'1 1',offset:.6},{opacity:0,scale:'1 .3'}],{duration:300}).then(()=>st.remove());
     await flight;
-    hitN(1,1);K.sfx('boom');K.shards(tipEnd.x,tipEnd.y,12,1.2,1);K.snow(tipEnd.x,tipEnd.y+HT*.2,4,HT*.3);K.ring2(tipEnd.x,tipEnd.y,'#bfeaff');K.chill(500,.8);
+    hitN(1,1);ytSound('gam_giao')||K.sfx('boom');K.shards(tipEnd.x,tipEnd.y,12,1.2,1);K.snow(tipEnd.x,tipEnd.y+HT*.2,4,HT*.3);K.ring2(tipEnd.x,tipEnd.y,'#bfeaff');K.chill(500,.8);
     const shake=spear.animate([{translate:'0 0'},{translate:`${d*-7}px 2px`},{translate:`${d*4}px -2px`},{translate:`${d*-2}px 1px`},{translate:'0 0'}],{duration:340,easing:'ease-out'});
     await me.show('t6',90);await K.P(200);
 
     // 3) đưa tay ra phía trước rồi bóp chặt lại; đầu giáo loé sáng
     for(const n of ['e1','e2','e3','e4','e5','e6']){me.show(n,55);await K.P(58)}
     const pulse=K.glow(tipEnd.x,tipEnd.y,HT*.55,700,{peak:.55,s0:.5,s2:1.1});
-    K.sfx('charge');await K.P(120);
+    ytSound('bop')||K.sfx('charge');await K.P(120);
     for(const [n,ms] of [['c1',62],['c2',62],['c3',62],['c4',62]]){me.show(n,ms);await K.P(ms+2)}
     K.glow(tipEnd.x,tipEnd.y,HT*.7,420,{peak:1,s0:.3,s2:1.2});                // đầu giáo loé sáng
     spear.animate([{filter:'brightness(1)'},{filter:'brightness(2.2)'},{filter:'brightness(1.3)'}],{duration:260,fill:'forwards'});
@@ -279,14 +285,14 @@ async function ytCombo(a,t,r){
     goS(1,70);hitN(2);K.shards(tipEnd.x,tipEnd.y,8,1,1);await K.P(85);
     goS(2,70);await K.P(85);
     goS(3,80);await K.P(100);
-    goS(4,90);hitN(3,1);K.sfx('boom');K.flashB(380,.6);K.glow(tipEnd.x,tipEnd.y,HT*1.1,600,{peak:1});
+    goS(4,90);hitN(3,1);ytSound('bong_tuyet')||K.sfx('boom');K.flashB(380,.6);K.glow(tipEnd.x,tipEnd.y,HT*1.1,600,{peak:1});
     K.shards(tipEnd.x,tipEnd.y,22,1.8,1.1,1.3);K.snow(tipEnd.x,gT-6,6,HT*.5);
     await me.show('y1',90);
     await K.P(190);
     goS(5,150);K.shards(tipEnd.x,tipEnd.y,12,1.6,1);await K.P(260);
 
     // 5) mỏm băng và giáo băng bắt đầu tan rã
-    sp.go(4,110);K.sfx('hit');K.shards(sp.tip.x,sp.tip.y,10,1,1);
+    sp.go(4,110);ytSound('vo_tan')||K.sfx('hit');K.shards(sp.tip.x,sp.tip.y,10,1,1);
     ytSlice(K,spear,tipEnd,ang);
     await K.P(220);
     sp.go(5,150);K.shards(E.x,gT-HT*.3,14,1.3,.9);K.snow(E.x,gT-6,8,HT*.5);
@@ -356,7 +362,7 @@ async function ytFin(a,t,r){
     tint=K.add(document.createElement('i'));
     tint.style.cssText='position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;background:radial-gradient(ellipse at 50% 70%,rgba(150,210,255,.10),rgba(120,190,255,.30))';
     await me.show('s5',60);                                                   // DẬM!
-    K.sfx('boom');shakeStage();K.flashB(260,.5);
+    if(ytSound('dam_chan'))ytSound('song_bang',{delay:.08});else K.sfx('boom');try{VO.play('yeti#'+a,'yeti_fin1',{max:600})}catch(e){}shakeStage();K.flashB(260,.5);
     const sp=me.world(225,380,'s5');
     K.shards(sp.x,sp.y,26,1.8,1.3,1.2);K.snow(sp.x,sp.y,7,IH*.5);K.ring2(sp.x,sp.y,'#bfeaff');
     // sóng băng lan ra: mặt nạ elip nở dần quanh chỗ dậm + vành sáng + gợn sóng
@@ -377,7 +383,7 @@ async function ytFin(a,t,r){
     await K.P(260);
     await me.show('s6',90);await K.P(220);
     // băng chạm tới kẻ địch: chân bị đóng băng, người lạnh dần
-    K.chill(700,.9);K.shards(E.x,gT-4,10,.9,.8);K.snow(E.x,gT-4,5,HT*.4);K.sfx('hit');
+    K.chill(700,.9);K.shards(E.x,gT-4,10,.9,.8);K.snow(E.x,gT-4,5,HT*.4);SND.has(ytSnd('song_bang'))||K.sfx('hit');
     me.show('y1',100);
     await K.P(280);
 
@@ -390,7 +396,7 @@ async function ytFin(a,t,r){
     const rise=async()=>{
       for(let i=0;i<6;i++){
         for(const col of [PL,PR]){const n=col[i],o=col[i-1];n.animate([{opacity:0},{opacity:1}],{duration:60,fill:'forwards'});if(o)o.animate([{opacity:1},{opacity:0}],{duration:60,fill:'forwards',delay:30})}
-        if(i===0)K.sfx('charge');
+        if(i===0)ytSound('cot_bang')||K.sfx('charge');
         if(i%2===1){K.snow(LX,gT-2,2,Wp*.9,.3);K.snow(RX,gT-2,2,Wp*.9,.3);shakeStage()}
         if(i===3){K.shards(LX,gT-2,8,.8,1);K.shards(RX,gT-2,8,.8,1)}
         await K.P(96)}};
@@ -419,7 +425,7 @@ async function ytFin(a,t,r){
     const BX=E.x,blk=[1,2,3,4].map(i=>K.spr('cb'+i,{x:BX,y:gT,s:1,sx:Wb/YB.cb[0]*(i==4?CB4K[0]:1),sy:Hb/YB.cb[1]*(i==4?CB4K[1]:1)*BK,flip:1,z:12}));
     ML.remove();MR.remove();
     T.classList.add('down');T.animate([{opacity:0},{opacity:0}],{duration:1,fill:'forwards'});K.unchill();
-    blk[0].style.opacity=1;K.sfx('boom');K.flashB(300,.6);shakeStage();K.hitFx(part[0],0,'#9fe3ff');
+    blk[0].style.opacity=1;ytSound('dong_cua')||K.sfx('boom');K.flashB(300,.6);shakeStage();K.hitFx(part[0],0,'#9fe3ff');
     K.glow(BX,gT-Hb*.5,Hb*.6,520,{peak:.95});K.shards(BX,gT-Hb*.5,26,1.9,1.1,1.2);K.snow(BX,gT-6,6,Wb*.7);
     await K.P(90);
     blk[1].animate([{opacity:0},{opacity:1}],{duration:60,fill:'forwards'});blk[0].animate([{opacity:1},{opacity:0}],{duration:80,fill:'forwards'});
@@ -458,7 +464,7 @@ async function ytFin(a,t,r){
     me.show('j5',70);hOn=true;sm=null;requestAnimationFrame(hamPos);
     hang=0;
     // búa hiện ra theo từng khung: mũi -> cán -> đầu búa
-    K.sfx('charge');
+    ytSound('goi_bua')||K.sfx('charge');
     const hf=async()=>{for(let i=0;i<6;i++){const n=hamF[i],o=hamF[i-1];n.animate([{opacity:0},{opacity:1}],{duration:50,fill:'forwards'});if(o)o.animate([{opacity:1},{opacity:0}],{duration:60,fill:'forwards',delay:20});await K.P(62)}};
     const hfp=hf();
     await K.P(150);me.show('j6',70);
@@ -471,7 +477,7 @@ async function ytFin(a,t,r){
     const hc=me.world(170,50,'j7');K.glow(hc.x,hc.y-Hb*.2,Hb*.35,380,{peak:.8});K.shards(hc.x,hc.y,8,1.1,1);
     await K.P(60);
     // ---- QUAY BÚA: ra sau -> thẳng đứng -> ra trước, rơi xuống đập ----
-    K.sfx('fly');
+    ytSound('xoay_bua')||K.sfx('fly');
     me.rise(meImp.lift,340,'cubic-bezier(.45,0,.8,.6)');me.move(meImp.x,footY,340,'cubic-bezier(.3,0,.5,1)');
     setTimeout(()=>{if(g===gen)me.show('j6',50)},0);
     setTimeout(()=>{if(g===gen)me.show('j8',60)},120);
@@ -483,7 +489,7 @@ async function ytFin(a,t,r){
     me.show('j9',50);
 
     // ===== ĐẬP! =====
-    K.sfx('boom');shakeStage();K.flashB(260,.55);
+    ytSound('dap_bua')||K.sfx('boom');shakeStage();K.flashB(260,.55);
     const hit={x:BX-d*Wb/2,y:pivImp.y+faceR*Math.sin(6*Math.PI/180)};
     K.glow(hit.x,hit.y,Hb*.5,520,{peak:1});K.ring2(hit.x,hit.y,'#e8fbff');K.shards(hit.x,hit.y,24,1.7,1.2,1.2);
     blk[3].animate([{translate:'0 0'},{translate:`${d*8}px 2px`},{translate:`${d*-5}px -2px`},{translate:`${d*3}px 1px`},{translate:'0 0'}],{duration:260});
@@ -502,7 +508,7 @@ async function ytFin(a,t,r){
     await K.P(300);
 
     // ===== 5) KHỐI BĂNG VỠ TỪNG MẢNH RỒI ĐỔ SẬP THEO TRỌNG LỰC =====
-    K.sfx('boom');done=true;K.hitFx(Math.max(0,r.dmg-part[0]),1,'#9fe3ff');shakeStage();K.flashB(300,.45);
+    ytSound('sap_bang')||K.sfx('boom');try{VO.play('yeti#'+a,'yeti_fin2',{max:600})}catch(e){}done=true;K.hitFx(Math.max(0,r.dmg-part[0]),1,'#9fe3ff');shakeStage();K.flashB(300,.45);
     ytShatter(K,hit,BX,gT,Wb,Hb,blk[3]);
     // người rơi xuống đất, tiếp đất
     me.show('j9',40);me.tilt(0);

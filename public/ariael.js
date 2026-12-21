@@ -28,7 +28,7 @@ const AR_FADE_IN = { dt1: 1.6, dt2: 1.6, lk: 2.2, kl: 3 };   // số khung để
 const AR_LINGER = { dt1: 3, dt2: 3, lk: 7, kl: 7 };      // vật thể vừa hết còn giữ thêm vài khung, mờ dần
 // chú thích từng bước để người chơi hiểu ý tưởng: dấu câu nào viết ra thì thành sự thật
 const AR_NOTE = {
-  kl: { 1: ['I', 'Ariael mở sách: “Ngày xửa ngày xưa…”'], 13: ['II', 'Chiến trường hóa trang sách, kẻ địch thành nhân vật giấy'],
+  kl: { 1: ['I', 'Ariael mở sách: “Mở sách!”'], 13: ['II', 'Chiến trường hóa trang sách, kẻ địch thành nhân vật giấy'],
     26: ['III', 'Tòa tháp hất nhân vật vào trong trang sách'], 31: ['IV', 'Nhân vật bị in hằn lên trang giấy'],
     43: ['V', 'Lật trang: nhân vật bị cuốn theo trang sách rồi biến mất'], 51: ['VI', 'Gom các từ đã học, viết dấu chấm hết'], 58: ['VII', 'Ấn mực vào giữa hai trang, giam nhân vật vĩnh viễn'] }
 };
@@ -131,7 +131,11 @@ function arBox(el) {
   return { x: (r.left - f.left) / k, y: (r.top - f.top) / k, w: r.width / k, h: r.height / k };
 }
 
-/* ===== Âm thanh tổng hợp qua một bus (để dấu phẩy tắt tiếng được) ===== */
+/* ===== Âm thanh: file thu sẵn (sprites/audio/ariael/), thiếu file thì tiếng tổng hợp; tất cả qua một bus để dấu phẩy tắt tiếng được ===== */
+const AR_VER = {"blow":"b86d0ab0","chain":"d4caec25","clamp":"ec1c9237","click":"1faf57b2","clink":"cb71c223","close":"a8af0e0e","cut":"797db771","drag":"3e1d2e2d","drop":"d6ca8025","erase":"2ea6e268","flat":"ec40c0d6","gong":"d083cc46","latch":"7681e782","page":"a071abf5","pages":"a79ca290","pop":"0d8adde9","rise":"4010b3e8","rustle":"aa55e81c","scrape":"63df8dbe","scratch":"2ee8a06e","shut":"b49ff78b","slam":"a12b7f87","stamp":"41a689fd","swoosh":"4d96679b","tick0":"2654683c","tick1":"5fbcb412","tick2":"03cabb4c","tick3":"c969a43f","whoosh":"605618c6"};
+const AR_GAIN = {"blow":8.0,"click":1.69,"clink":2.21,"drag":2.74,"erase":2.72,"page":2.03,"pages":1.35,"rustle":7.18,"scrape":4.47,"scratch":2.39,"swoosh":8.0,"tick0":1.87,"tick3":1.12};   // nâng file thu nhỏ (đo độ to lúc gắn), không sửa file mp3
+const arSnd = n => '/sprites/audio/ariael/ariael-' + n + '.mp3?v=' + AR_VER[n];
+
 const AR_SOUND = (() => {
   let bus = null;
   const out = () => { const a = ac(); if (!bus) { bus = a.createGain(); bus.connect(a.destination); } return [a, bus]; };
@@ -179,17 +183,16 @@ const AR_SOUND = (() => {
     hush: () => { const [a, b] = out(); b.gain.cancelScheduledValues(a.currentTime); b.gain.setTargetAtTime(0, a.currentTime, .01); },
     open: () => { const [a, b] = out(); b.gain.cancelScheduledValues(a.currentTime); b.gain.setValueAtTime(1, a.currentTime); }
   };
-  return (name, k) => { try { kit[name]?.(k); } catch (_) { /* máy không có âm thanh */ } };
+  return (name, k) => {
+    try {
+      if (name !== 'hush' && name !== 'open') {
+        const f = name === 'tick' ? 'tick' + (k || 0) : name;
+        if (AR_VER[f] && SND.play(arSnd(f), { bus: out()[1], gain: AR_GAIN[f] || 1, rate: name === 'slam' && k ? 1 / k : 1 })) return;
+      }
+      kit[name]?.(k);
+    } catch (_) { /* máy không có âm thanh */ }
+  };
 })();
-function arSay(text) {
-  try {
-    if (muted) return;
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text), v = speechSynthesis.getVoices().find(x => /^vi/i.test(x.lang));
-    u.lang = 'vi-VN'; if (v) u.voice = v; u.rate = .85; u.pitch = 1.05; u.volume = vol * .8;
-    speechSynthesis.speak(u);
-  } catch (_) { /* không có giọng đọc thì chỉ hiện chữ */ }
-}
 
 /* Tải ngầm ảnh của Ariael khi cô có mặt trong phòng. */
 const arMoveImages = m => [...AR_MV[m].poses.map(p => p.src), ...AR_MV[m].fx.map(e => e.im.src),
@@ -200,6 +203,7 @@ const arWarm = (() => {
   return () => {
     if (done) return;
     done = true;
+    Object.keys(AR_VER).forEach(n => { try { SND.load(arSnd(n)); } catch (_) { /* bỏ qua */ } });
     const list = [...new Set(['dt1', 'dt2', 'lk', 'kl'].flatMap(arMoveImages))];
     const next = () => { const s = list.shift(); if (s) fetch(s).then(r => r.blob()).catch(() => {}).then(next); };
     for (let i = 0; i < 4; i++) next();
@@ -639,6 +643,10 @@ async function arPlay(a, t, result, kind) {
     const vortexAt = () => ({ x: E.x, y: E.ground - E.h * .5 + eo.y });
     const enemyMid = () => { const b = arBox(enemyImg || enemy); return { x: b.x + b.w / 2, y: b.y + b.h * .45 }; };
     const handle = (n, now, K) => {
+      if (move === 'kl') {                                   // giọng kể chuyện: mỗi câu ở đầu chương của nó
+        const v = { 1: 'ariael_fin1', 13: 'ariael_fin2', 26: 'ariael_fin3', 43: 'ariael_fin4', 59: 'ariael_fin5', 65: 'ariael_fin6' }[n];
+        if (v) try { VO.play('ariael#' + a, v, { max: 600 }); } catch (_) { /* không có giọng thì thôi */ }
+      }
       if (move === 'lk' && n === 23) AR_SOUND('drag');                                                                        // dấu hỏi xoáy hút địch
       if (move === 'lk' && n === 31) { const c = vortexAt(); burst('no_cau', c.x, c.y, E.h * 1.7); }                       // hai tấm ngoặc kẹp: nổ giữa hai tấm (to gấp đôi)
       if (move === 'lk' && n === 36) { const c = vortexAt(); burst('no_cau', c.x, c.y, E.h * 1.5); AR_SOUND('slam', 1.2); hkShakeV(1.2); kicks.push([now, 'push', 1.2]); }   // dấu phẩy: nổ tròn, địch văng ra
@@ -915,8 +923,7 @@ async function arPlay(a, t, result, kind) {
           sheet.style.filter = 'drop-shadow(0 3px 3px #0006)';
           B.sheetAt = now;
         }                                                     // hạ gục: nhân vật bị giam vĩnh viễn trong cuốn truyện
-        sub('“Hết truyện.”');
-        arSay('Hết truyện');
+        sub('“Hết truyện!”');
       }
       if (B.fallAt) {
         const d = (now - B.fallAt) / 1000;

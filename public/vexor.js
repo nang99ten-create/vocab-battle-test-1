@@ -61,7 +61,8 @@ const VX_EASE = {
 /* ===== ÂM THANH =====
  * Tiếng thu sẵn (ElevenLabs) đặt ở sprites/audio/vexor/vexor-<tên>.mp3: thêm tên tệp vào VX_FILES là game tự dùng;
  * tên nào chưa có thì phát bản tổng hợp dưới đây. Giọng: sprites/audio/vo/vexor_pick.mp3, vexor_fin.mp3 (bảng VO_URL). */
-const VX_FILES = {};
+const VX_FILES = {"applause":"e16582b7","boot":"6ad3ba50","breath":"b4fc4d25","burst":"2bdd185f","card":"4f0cf6b0","clap":"c39b4282","crank":"30daf3c7","curtain":"aba489da","dust":"5a3f2e50","fall":"48b7027a","flick":"3bc36a29","giggle":"2c488612","grow":"122470b7","hinge":"18f37c1b","hug":"edef83cf","lamp":"fb89b963","last":"cd087f24","lift":"2c3c95e9","loom":"576c44f6","melt":"09b69205","needle":"51a677c9","pin":"0b815e41","pour":"ad4e0010","punch":"840a3378","rattle":"0f2f8b95","rise":"f054cf6d","run":"81e2cbf0","shears":"d770927e","sink":"b6e98902","slam":"29565df0","snap":"1ea33000","snip":"8105c681","stitch":"5b7bf1fa","stomp":"e9c0ec4b","strings":"f3a99657","taut":"53a315fe","thudcurtain":"b22d5c9f","tie":"aa931895","toss":"533232b8","twist":"cc7f4737","wood":"71215d84","wring":"fd414b38","yank":"371849f5"};
+const VX_GAIN = {"applause":2.05,"breath":1.27,"crank":2.15,"curtain":3.19,"dust":1.71,"giggle":1.09,"grow":2.11,"hug":2.44,"lamp":1.2,"last":1.15,"lift":5.15,"needle":3.66,"pour":1.18,"rattle":2.4,"rise":1.28,"sink":1.49,"snap":3.78,"stomp":1.25,"strings":5.82,"tie":8.0,"twist":4.45};   // nâng file thu nhỏ (đo độ to lúc gắn), không sửa file mp3
 const vxFile = n => '/sprites/audio/vexor/vexor-' + n + '.mp3?v=' + VX_FILES[n];
 const VX_SOUND = (() => {
   let bus = null, waltzTimer = 0, waltzBus = null;
@@ -158,7 +159,11 @@ const VX_SOUND = (() => {
     }
   };
   const play = (name, k = 0) => {
-    try { if (VX_FILES[name] && SND.play(vxFile(name), { gain: 1 })) return; kit[name]?.(k); } catch (_) { /* máy không có âm thanh */ }
+    try {
+      const rate = /^(snip|pin|rattle|punch)$/.test(name) ? 1 + (k || 0) * .04 : 1;   // gọi nhiều lần: mỗi lần nghe hơi khác
+      if (VX_FILES[name] && SND.play(vxFile(name), { gain: VX_GAIN[name] || 1, rate })) return;
+      kit[name]?.(k);
+    } catch (_) { /* máy không có âm thanh */ }
   };
   return { play, waltz, warm: () => Object.keys(VX_FILES).forEach(n => { try { SND.load(vxFile(n)); } catch (_) { /* bỏ qua */ } }) };
 })();

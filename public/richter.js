@@ -31,6 +31,7 @@ for(const n in RCD.fx)RCF[n]={src:RCU('fx/'+n,RCD.fx[n].v),...RCD.fx[n]};
     {img:'rc1',rc:1,w:TW,t:'Richter',u:'orb',c1:'#ffe0a8',c2:'#c8842e',sk,ult},
     {img:'rc2',rc:2,w:TW,t:'Richter',u:'orb',c1:'#fff0cc',c2:'#d99a45',sk,ult}]});
   NHOM_NV[so]='richter';
+  SAU_NAP.richter=()=>Object.keys(RC_VER).forEach(n=>{try{SND.load(rcSnd(n))}catch(e){}});
   NHOM.richter=[...new Set([...Object.values(RCP).map(f=>f.src),...Object.values(RCF).map(f=>f.src),RCH.nho])];
   CARDS[so]={src:RCP.w6.src,c1:'#ffe0a8',c2:'#c8842e',zap:'#fff3dc',title:'Sa Mạc Bách Quyền!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
@@ -91,6 +92,11 @@ function rcActor(o){
   return MID.wrapShow(A,n=>{const f=RCP[n];return f&&{s:f.src,w:f.w,h:f.h,ax:f.ax,gy:f.gy,k:f.k}},
     (n,dd)=>{RCP[n]={src:dd.s,w:dd.w,h:dd.h,ax:dd.ax,gy:dd.gy,k:dd.k??1}})}
 
+// ---------- âm thanh thu sẵn (sprites/audio/richter/); không phát được thì trả false để dùng tiếng tổng hợp cũ ----------
+const RC_VER = {"bay":"d8c06c04","cat_dang":"944553b3","chi_tay":"77c9d3a2","cot_da":"c4f03f1d","cu_nhan":"ffd76a5a","cu_nhan_dap":"eba9a212","da_hut":"b6609012","dam_cat":"67936dfb","dam_cuoi":"959353e7","dap":"e751da42","dong_cat":"9ce4c4ce","gong":"d7b900af","mo_cong":"2eaa1522","nem":"cc74fa42","no_dat":"aed07520","nut":"6b9b44ec","tu_dat":"00d4ea12"};
+const RC_GAIN = {"cat_dang":8.0,"chi_tay":1.23,"cu_nhan":1.3,"da_hut":1.16,"dong_cat":8.0,"gong":6.43,"nut":1.7,"tu_dat":1.77};   // nâng file thu nhỏ (đo độ to lúc gắn), không sửa file mp3
+const rcSnd=n=>'/sprites/audio/richter/richter-'+n+'.mp3?v='+RC_VER[n];
+function rcSound(n,o){try{return !!RC_VER[n]&&SND.play(rcSnd(n),{gain:(RC_GAIN[n]||1)*((o&&o.gain)||1),rate:(o&&o.rate)||1,delay:(o&&o.delay)||0})}catch(e){return false}}
 // ---------- bối cảnh một đòn ----------
 function rcCtx(a,t){
   const g=gen,A=$('#c'+a),T=$('#c'+t),d=a?-1:1,IH=ih(A),HT=ih(T),kid=IH/RCH.h,footY=gnd(A)-(RCH.h-RCH.gy)*kid,X=homeX(A,a),pt=pos(T),gT=gnd(T),made=[];
@@ -217,18 +223,17 @@ function rcExt(C){
 //   cát dâng lên -> 13 cổng cát mở ra -> mỗi cổng một cánh tay cát to ĐẤM LIÊN TỤC suốt 4 giây (không giới hạn số cú,
 //   mỗi cú rút về tới cổ tay rồi đấm tiếp; mỗi cú một tiếng đấm) -> rút tay, đóng cổng, cát rút
 // =====================================================================
-CLIPS.audio.rcp='/sprites/audio/rcpunch.mp3?v=653eb74e';CLIPS.meta.rcp={};CLIPGAIN.rcp=.55;
 const RC_GATES=[[.08,.18],[.30,.18],[.52,.18],[.74,.18],[.94,.18],      // bố cục cổng (x theo bề ngang sân, y theo chiều cao lớp cát)
   [.18,.46],[.40,.46],[.62,.46],[.87,.46],
   [.06,.74],[.28,.74],[.49,.76],[.96,.74]];
 const RC_BARRAGE=4000;            // thời gian đấm (ms)
 async function rcCombo(a,t,r){
   const C=rcExt(rcCtx(a,t)),{A,T,d,IH,HT,kid,footY,X,pt,me,P,sfx,SW,FY}=C,c=F(a),rig=rcRig(C);
-  let finalDone=false,dealt=0,nHit=0,T0=0,lastPop=0;
+  let finalDone=false,dealt=0,nHit=0,T0=0,lastPop=0,lastPunch=0;
   const BUD=Math.max(0,r.dmg-Math.max(1,Math.round(r.dmg*.08)));   // ~92% rải theo thời gian, phần còn lại ở cú cuối + KO
   const hit=(x,y,th)=>{
     if(finalDone)return;const i=nHit++,now=performance.now();
-    try{playClip('rcp',{rate:.9+Math.random()*.22,gain:.75+Math.random()*.35})}catch(e){}
+    if(now-lastPunch>=45){lastPunch=now;rcSound('dam_cat',{rate:.9+Math.random()*.22,gain:(.75+Math.random()*.35)*.55})||sfx('hit')}   // không quá 1 tiếng mỗi 45 ms
     const want=Math.min(BUD,Math.floor(BUD*Math.min(1,(now-T0)/RC_BARRAGE))),dm=want-dealt;dealt=want;
     if(dm>0&&now-lastPop>70){lastPop=now;
       if(i%9===8)impact(t,r,c.c2,'-'+dm,0);
@@ -241,11 +246,11 @@ async function rcCombo(a,t,r){
     // ===== 1. GIƠ HAI TAY – CÁT DÂNG LÊN =====
     await me.show('r1',90,1);await P(120);
     await me.show('r2',100,1);await P(160);
-    sfx('charge');me.glow(.4,300);await me.show('r3',100,1);await P(170);
+    rcSound('gong')||sfx('charge');me.glow(.4,300);await me.show('r3',100,1);await P(170);
     await me.show('r4',100,1);await P(150);
     await me.show('r5',100,1);await P(120);
     await me.show('r6',110,1);me.glow(.8,400);
-    const sand=C.sand();sfx('rumble');
+    const sand=C.sand();rcSound('cat_dang')||sfx('rumble');
     const shk=setInterval(()=>{try{shakeStage()}catch(e){}},420);
     me.shake(1.2);
     await sand.rise(2000);
@@ -257,7 +262,7 @@ async function rcCombo(a,t,r){
     const D=Math.min(SW*.15,FY*.26);
     const gates=RC_GATES.map(([fx_,fy_])=>C.gate(d>0?fx_*SW:(1-fx_)*SW,fy_*FY,D,sand.box));
     const order=gates.map((g,i)=>i).sort((i,j)=>Math.hypot(gates[i].x-pt.x,gates[i].y-pt.y)-Math.hypot(gates[j].x-pt.x,gates[j].y-pt.y));
-    for(const k of order){gates[k].open();sfx('sand');await P(55)}
+    for(const k of order){gates[k].open();rcSound('mo_cong',{rate:.95+Math.random()*.15})||sfx('sand');await P(55)}
     await P(240);
     // ===== 3. ĐẤM LIÊN TỤC 4 GIÂY: mỗi cổng một cánh tay to – đấm – rút về tới cổ tay – đấm tiếp =====
     const runGate=async(g,k)=>{
@@ -278,7 +283,7 @@ async function rcCombo(a,t,r){
     await Promise.all(order.map((k,i)=>runGate(gates[k],i)));
     me.shake(0);rig.R.jit=0;
     // cú cuối: phần sát thương còn lại + KO (nếu chí mạng)
-    finalDone=true;impact(t,r,c.c2,'-'+(r.dmg-dealt),1);
+    finalDone=true;rcSound('dam_cuoi');impact(t,r,c.c2,'-'+(r.dmg-dealt),1);
     // ===== 4. ĐÓNG CỔNG – CÁT RÚT XUỐNG – KHOANH TAY =====
     for(const k of order.slice().reverse()){gates[k].close();await P(30)}
     await P(160);
@@ -307,15 +312,15 @@ async function rcHit1(a,t,r){
   try{
     shout(a,c.sk[0],1);await me.show('idle',1);hid(A,1);
     await me.show('s2',110,1);me.lean(-2,200);await P(200);                         // nhấc gối
-    sfx('charge');me.glow(.4,240);await me.show('s3',110,1);await P(260);              // gối lên cao, gồng
+    rcSound('gong')||sfx('charge');me.glow(.4,240);await me.show('s3',110,1);await P(260);              // gối lên cao, gồng
     sfx('whoosh');me.lean(1,60);await me.show('s4',60,1);await P(60);                 // đạp xuống
-    me.lean(0,40);me.squash(.07);await me.show('s5',1);sfx('stomp');shakeStage();     // DẬM
+    me.lean(0,40);me.squash(.07);await me.show('s5',1);rcSound('dap')||sfx('stomp');shakeStage();     // DẬM
     const fx0=me.x+d*IH*.62;
     C.crack(fx0-IH*.3,fx0+IH*.3,footY+2,200,5);C.flash(fx0,footY,220,.35);
     await P(120);
-    C.crack(fx0,pt.x,footY+2,240,8);sfx('rumble');
+    C.crack(fx0,pt.x,footY+2,240,8);rcSound('nut')||sfx('rumble');
     await P(200);
-    const pillar=C.seq(ks,pt.x,gT,uK,85,{flip:fl,z:9,hold:2,at:{3:()=>{sfx('boom');done=true;impact(t,r,c.c2,'-'+r.dmg,0);C.flash(pt.x,pt.y,280,.6)}}});
+    const pillar=C.seq(ks,pt.x,gT,uK,85,{flip:fl,z:9,hold:2,at:{3:()=>{rcSound('cot_da')||sfx('boom');done=true;impact(t,r,c.c2,'-'+r.dmg,0);C.flash(pt.x,pt.y,280,.6)}}});
     await P(260);me.glow(0,300);
     await me.show('s6',110,1);await P(360);
     await me.show('idle',130);await P(140);
@@ -330,7 +335,7 @@ async function rcHit2(a,t,r){
     shout(a,c.sk[1],1);await me.show('idle',1);hid(A,1);
     await me.show('r2',90,1);await P(110);
     await me.show('r3',90,1);await P(110);
-    sfx('rumble');me.glow(.45,300);await me.show('r4',90,1);await P(100);
+    rcSound('tu_dat')||sfx('rumble');me.glow(.45,300);await me.show('r4',90,1);await P(100);
     await me.show('r5',100,1);
     // khối đất tròn tụ lại giữa hai bàn tay, trên đầu
     const hx=X+d*IH*.12,uG=IH*.55/RCF.g4.h,hy=footY-IH*1.22;
@@ -338,12 +343,13 @@ async function rcHit2(a,t,r){
     await P(160);await me.show('r6',110,1);await P(380);
     await me.show('t1',100,1);await P(120);
     me.lean(-5,160);await me.show('t2',90,1);await P(220);                           // vung ra sau lấy đà
-    sfx('whoosh');me.lean(4,70);await me.show('t3',60,1);me.squash(.04);             // NÉM
+    rcSound('nem')||sfx('whoosh');me.lean(4,70);await me.show('t3',60,1);me.squash(.04);             // NÉM
     made.forEach(e=>{if(e.src&&/fx\/g4\./.test(e.src)&&e.style.opacity==='1'&&!e.closest('div[style*="z-index:12"]'))e.remove()});
+    rcSound('bay');
     const fly=C.fly(['g5','g6'],hx+d*IH*.1,hy+IH*.05,pt.x-d*HT*.1,pt.y-HT*.05,380,uG,{flip:fl,arc:HT*.15});
     await P(80);await me.show('t4',80,1);await P(90);await me.show('t5',90,1);me.lean(0,200);
     await fly;
-    if(C.live()){sfx('boom');done=true;impact(t,r,c.c2,'-'+r.dmg,0);C.flash(pt.x,pt.y,300,.6);
+    if(C.live()){rcSound('no_dat')||sfx('boom');done=true;impact(t,r,c.c2,'-'+r.dmg,0);C.flash(pt.x,pt.y,300,.6);
       C.seq(['x1','x2','x3','x4','x5','x6'],pt.x,pt.y,uX,60,{flip:fl,z:12})}
     me.glow(0,300);await P(120);
     await me.show('t6',110,1);await P(260);
