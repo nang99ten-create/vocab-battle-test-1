@@ -8,6 +8,7 @@
 // Muốn tắt hẳn: đổi file này thành  self.addEventListener('install',()=>self.skipWaiting());
 //   self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.map(n=>caches.delete(n)))).then(()=>self.registration.unregister())));
 const CACHE = 'sprites-v1';
+const DOI_DON = 5000;
 const DAY = 86400000;
 const st = { hit: 0, miss: 0, err: 0 };
 const dang = new Map(); // ảnh đang tải, để 2 yêu cầu cùng lúc chỉ tải 1 lần
@@ -19,9 +20,10 @@ self.addEventListener('activate', e => e.waitUntil(
 
 const laSprite = u => u.origin === self.location.origin && u.pathname.startsWith('/sprites/');
 
-async function taiVe(req, url) {
-  // Hỏi Render như trang vẫn làm; Render trả ảnh hoặc chuyển sang GitHub Pages (có CORS nên đọc được)
-  const r = await fetch(new Request(url.href, { mode: 'cors', credentials: 'omit', redirect: 'follow' }));
+async function taiVe(req, url, ev) {
+  // Hỏi Render như trang vẫn làm; Render trả ảnh hoặc chuyển sang GitHub Pages (có CORS nên đọc được).
+  // credentials same-origin: dùng lại ảnh trình duyệt đã giữ sẵn từ trước, khỏi tải lại.
+  const r = await fetch(new Request(url.href, { mode: 'cors', credentials: 'same-origin', redirect: 'follow' }));
   if (!r.ok) throw new Error('HTTP ' + r.status);
   const body = await r.blob();
   const h = {
@@ -30,33 +32,49 @@ async function taiVe(req, url) {
     'X-Sw-Time': String(Date.now())
   };
   const res = new Response(body, { status: 200, headers: h });
-  const c = await caches.open(CACHE);
-  await c.put(url.href, res.clone());
-  if (url.search) { // bỏ bản cũ của cùng file (mã ?v khác) cho đỡ chật bộ nhớ
-    const cu = await c.keys(url.origin + url.pathname, { ignoreSearch: true });
-    await Promise.all(cu.filter(k => k.url !== url.href).map(k => c.delete(k)));
-  }
+  // cất vào bộ nhớ ở phía sau, trả ảnh cho trang ngay không chờ ghi đĩa
+  const luu = caches.open(CACHE).then(c => c.put(url.href, res.clone())).then(() => { if (url.search) donSau(url); }).catch(() => {});
+  if (ev) ev.waitUntil(luu);
   return res;
 }
 
-function lay(req, url) {
+// Bỏ bản cũ của cùng file (mã ?v khác) cho đỡ chật bộ nhớ: gom lại, vài giây sau dọn một lượt
+const canDon = new Map();
+let henDon = null;
+function donSau(url) {
+  canDon.set(url.origin + url.pathname, url.href);
+  if (henDon) return;
+  henDon = setTimeout(async () => {
+    henDon = null;
+    const moi = new Map(canDon); canDon.clear();
+    try {
+      const c = await caches.open(CACHE);
+      for (const k of await c.keys()) {
+        const u = new URL(k.url), giu = moi.get(u.origin + u.pathname);
+        if (giu && giu !== k.url) await c.delete(k);
+      }
+    } catch (e) {}
+  }, DOI_DON);
+}
+
+function lay(req, url, ev) {
   let p = dang.get(url.href);
-  if (!p) { p = taiVe(req, url).finally(() => dang.delete(url.href)); dang.set(url.href, p); }
+  if (!p) { p = taiVe(req, url, ev).finally(() => dang.delete(url.href)); dang.set(url.href, p); }
   return p.then(r => r.clone());
 }
 
-async function xuLy(req, url) {
+async function xuLy(req, url, ev) {
   try {
     const c = await caches.open(CACHE);
     const co = await c.match(url.href);
     if (co) {
       st.hit++;
       // file không có ?v (ít gặp): dùng bản đang có, quá 1 ngày thì lặng lẽ tải bản mới cho lần sau
-      if (!url.search && Date.now() - (+co.headers.get('X-Sw-Time') || 0) > DAY) lay(req, url).catch(() => {});
+      if (!url.search && Date.now() - (+co.headers.get('X-Sw-Time') || 0) > DAY) lay(req, url, null).catch(() => {});
       return co;
     }
     st.miss++;
-    return await lay(req, url);
+    return await lay(req, url, ev);
   } catch (e) {
     st.err++;
     return fetch(req); // có trục trặc thì tải kiểu bình thường như chưa có file này
@@ -75,5 +93,5 @@ self.addEventListener('fetch', e => {
     return;
   }
   if (req.mode === 'navigate') return;
-  e.respondWith(xuLy(req, url));
+  e.respondWith(xuLy(req, url, e));
 });
