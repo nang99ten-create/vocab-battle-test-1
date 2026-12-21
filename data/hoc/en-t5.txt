@@ -1,0 +1,425 @@
+# Bài 1: Con người và gia đình
+seeker	ˈsikɚ	người tìm kiếm
+carpenter	ˈkɑrpəntɚ	thợ mộc
+actress	ˈæktrəs	nữ diễn viên
+escort	ɛˈskɔrt	hộ tống
+realtor	ˈriəltɚ	nhân viên bất động sản
+spokesperson	ˈspoʊkspɚsən	người phát ngôn
+celebrity	səˈlɛbrɪti	người nổi tiếng
+businessman	ˈbɪznəˌsmæn	doanh nhân
+firefighter	ˈfaɪrˌfaɪtɚ	lính cứu hỏa
+landlord	ˈlændˌlɔrd	chủ nhà
+salesman	ˈseɪlzmən	nam nhân viên bán hàng
+classmate	ˈklæˌsmeɪt	bạn cùng lớp
+gardener	ˈɡɑrdənɚ	người làm vườn
+spouse	ˈspaʊs	vợ hoặc chồng
+teller	ˈtɛlɚ	giao dịch viên ngân hàng
+# Bài 2: Cơ thể và sức khỏe
+clinic	ˈklɪnɪk	phòng khám
+pharmacist	ˈfɑrməsɪst	dược sĩ
+vitamin	ˈvaɪtəmən	vi ta min
+headache	ˈhɛˌdeɪk	đau đầu
+unspecified	ənˈspɛsəˌfaɪd	không được nêu rõ
+physician	fəˈzɪʃən	bác sĩ (trang trọng)
+removal	rɪˈmuvəl	sự loại bỏ, dọn đi
+massage	məˈsɑʒ	xoa bóp
+diagnose	ˌdaɪəɡˈnoʊs	chẩn đoán
+pill	ˈpɪl	viên thuốc
+relieve	rɪˈliv	làm nhẹ bớt
+yoga	ˈjoʊɡə	môn yoga
+cosmetic	kɑzˈmɛtɪk	mỹ phẩm
+healthcare	ˈhɛlθˌkɛr	chăm sóc sức khỏe
+# Bài 3: Ăn uống
+caterer	ˈkeɪtɚɚ	người cung cấp tiệc
+tomato	təˈmeɪˌtoʊ	cà chua
+pizza	ˈpitsə	bánh pizza
+bake	ˈbeɪk	nướng (lò)
+mineral	ˈmɪnɚəl	khoáng chất
+jam	ˈdʒæm	mứt
+diner	ˈdaɪnɚ	thực khách, quán ăn
+apple	ˈæpəl	quả táo
+culinary	ˈkjulɪˌnɛri	thuộc nấu ăn
+pie	ˈpaɪ	bánh nướng nhân
+candy	ˈkændi	kẹo
+cookie	ˈkʊki	bánh quy
+entrée		món chính
+fry	ˈfraɪ	chiên rán
+pan	ˈpæn	cái chảo
+pasta	ˈpɑstə	mì Ý
+bakery	ˈbeɪkɚi	tiệm bánh mì
+consumption	kənˈsʌmpʃən	sự tiêu thụ
+# Bài 4: Nhà cửa và đồ dùng
+laundry	ˈlɔndri	đồ giặt
+towel	ˈtaʊəl	khăn tắm
+unattended	ənəˈtɛndɪd	không có người trông coi
+tray	ˈtreɪ	cái khay
+soap	ˈsoʊp	xà phòng
+rack	ˈræk	giá để đồ
+basket	ˈbæskət	cái giỏ
+downstairs	ˈdaʊnˈstɛrz	tầng dưới
+upstairs	əpˈstɛrz	tầng trên
+ceiling	ˈsilɪŋ	trần nhà
+kit	ˈkɪt	bộ dụng cụ
+balcony	ˈbælkəni	ban công
+basement	ˈbeɪsmənt	tầng hầm
+vase	ˈveɪs	bình hoa
+deck	ˈdɛk	boong tàu, sàn gỗ
+locker	ˈlɑkɚ	tủ có khóa
+sauna	ˈsɔnə	phòng xông hơi
+booth	ˈbuθ	gian hàng, buồng
+dishwasher	ˈdɪʃˌwɑʃɚ	máy rửa bát
+carton	ˈkɑrtən	thùng giấy, hộp
+compartment	kəmˈpɑrtmənt	ngăn, khoang
+pad	ˈpæd	miếng đệm, tập giấy
+restroom	ˈrɛˌstrum	phòng vệ sinh
+spa	ˈspɑ	suối khoáng, spa
+stapler	ˈsteɪpəlɚ	cái dập ghim
+# Bài 5: Quần áo và ngoại hình
+glove	ˈɡlʌv	găng tay
+badge	ˈbædʒ	huy hiệu, thẻ tên
+mask	ˈmæsk	mặt nạ, khẩu trang
+purse	ˈpɝs	ví nữ
+accessory	ækˈsɛsɚi	phụ kiện
+nail	ˈneɪl	móng, đinh
+sleeve	ˈsliv	tay áo
+colorful	ˈkʌlɚfəl	nhiều màu sắc
+costume	kɑˈstum	trang phục hóa trang
+clip	ˈklɪp	kẹp, đoạn phim ngắn
+polish	ˈpɑlɪʃ	đánh bóng
+elegant	ˈɛləɡənt	thanh lịch
+sock	ˈsɑk	tất ngắn
+scarf	ˈskɑrf	khăn quàng
+# Bài 6: Thời gian
+nap	ˈnæp	giấc ngủ ngắn
+yearly	ˈjɪrli	mỗi năm, thường niên
+hourly	ˈaʊrli	hằng giờ
+quarterly	ˈkwɔrtɚli	hằng quý
+meantime	ˈminˌtaɪm	trong lúc đó
+expiration	ˌɛkspɚˈeɪʃən	sự hết hạn
+lunchtime	ˈlʌntʃˌtaɪm	giờ ăn trưa
+seasonal	ˈsizənəl	theo mùa
+lifetime	ˈlaɪfˌtaɪm	cả đời, suốt đời
+timetable	ˈtaɪmˌteɪbəl	thời gian biểu
+# Bài 7: Đi lại và du lịch
+leisure	ˈlɛʒɚ	thời gian nhàn rỗi
+cargo	ˈkɑrˌɡoʊ	hàng hóa chở đi
+brake	ˈbreɪk	phanh
+excursion	ɪkˈskɝʒən	chuyến du ngoạn
+tunnel	ˈtʌnəl	đường hầm
+motorcycle	ˈmoʊtɚˌsaɪkəl	xe mô tô
+pedestrian	pəˈdɛstriən	người đi bộ
+visa	ˈvizə	thị thực
+aboard	əˈbɔrd	trên tàu, trên máy bay
+concierge	ˌkɑnsiˈɛrʒ	nhân viên hỗ trợ khách
+freight	ˈfreɪt	hàng hóa vận chuyển, cước phí
+mileage	ˈmaɪlədʒ	số dặm đã đi
+recreation	ˌrɛkriˈeɪʃən	giải trí tiêu khiển
+walkway	ˈwɔˌkweɪ	lối đi bộ
+# Bài 8: Trường học và học tập
+scholarship	ˈskɑlɚˌʃɪp	học bổng
+librarian	laɪˈbrɛˌriən	thủ thư
+graduation	ˌɡrædʒuˈeɪʃən	lễ tốt nghiệp
+certification	ˌsɝtəfəˈkeɪʃən	sự chứng nhận
+appraisal	əˈpreɪzəl	sự đánh giá, định giá
+apprentice	əˈprɛntəs	người học việc
+institute	ˈɪnstəˌtut	lập nên
+mentor	ˈmɛnˌtɔr	người cố vấn
+rehearse	riˈhɝs	diễn tập
+campus	ˈkæmpəs	khuôn viên trường
+tuition	tjuˈɪʃən	học phí
+introductory	ˌɪntrəˈdʌktɚi	mang tính giới thiệu, mở đầu
+faculty	ˈfækəlti	khoa, đội ngũ giảng viên
+# Bài 9: Công việc và công ty
+boardroom	ˈbɔrˌdrum	phòng họp ban giám đốc
+coordinator	koʊˈɔrdəˌneɪtɚ	người điều phối
+resignation	ˌrɛzəɡˈneɪʃən	sự từ chức
+businessperson	ˈbɪznəˈspɝsən	doanh nhân
+electrician	ɪlɛkˈtrɪʃən	thợ điện
+managerial	ˌmænɪˈdʒɪriəl	thuộc quản lý
+planner	ˈplænɚ	người lập kế hoạch
+recruiter	rɪˈkrutɚ	nhà tuyển dụng
+stockholder	ˈstɑkˌhoʊldɚ	cổ đông (người giữ cổ phiếu)
+workforce	ˈwɝkˌfɔrs	lực lượng lao động
+recruitment	rəˈkrutmənt	sự tuyển dụng
+referral	rɪˈfɝəl	sự giới thiệu (khách)
+entrepreneur	ˌɑntrəprəˈnɝ	nhà khởi nghiệp
+advisory	ædˈvaɪzɚi	mang tính tư vấn
+foreman	ˈfɔrmən	quản đốc
+founder	ˈfaʊndɚ	người sáng lập
+placement	ˈpleɪsmənt	sự sắp xếp vị trí
+postal	ˈpoʊstəl	thuộc bưu chính
+# Bài 10: Tiền bạc và mua bán (1)
+dividend	ˈdɪvɪˌdɛnd	cổ tức
+furnish	ˈfɝnɪʃ	trang bị nội thất
+pharmacy	ˈfɑrməsi	hiệu thuốc
+promotional	prəˈmoʊʃənəl	thuộc khuyến mãi, quảng bá
+vendor	ˈvɛndɚ	người bán, nhà cung ứng
+withdrawal	wɪðˈdrɔəl	sự rút tiền, rút lui
+costly	ˈkɑstli	tốn kém
+inexpensive	ˌɪnɪkˈspɛnsɪv	không đắt
+purchaser	ˈpɝtʃəsɚ	người mua hàng
+airfare	ˈɛrˌfɛr	giá vé máy bay
+newsstand	ˈnuzˌstænd	quầy báo
+overhead	ˈoʊvɚˈhɛd	chi phí chung, trên đầu
+portfolio	pɔrtˈfoʊliˌoʊ	danh mục đầu tư, hồ sơ năng lực
+unlimited	ənˈlɪmətɪd	không giới hạn
+deduct	dɪˈdʌkt	khấu trừ, trừ đi
+takeover	ˈteɪˌkoʊvɚ	sự tiếp quản
+accumulate	əˈkjumjəˌleɪt	tích lũy
+compensate	ˈkɑmpənˌseɪt	bồi thường
+# Bài 11: Tiền bạc và mua bán (2)
+payroll	ˈpeɪˌroʊl	bảng lương
+premium	ˈprimiəm	phí bảo hiểm, cao cấp
+bankrupt	ˈbæŋkrəpt	phá sản
+postage	ˈpoʊstədʒ	bưu phí
+turnover	ˈtɝˌnoʊvɚ	doanh số, tỷ lệ thay nhân viên
+auction	ˈɑkʃən	cuộc đấu giá
+downturn	ˈdaʊnˌtɝn	sự suy giảm
+generic	dʒəˈnɛrɪk	chung chung
+advertiser	ˈædvɚˌtaɪzɚ	nhà quảng cáo
+checkout	ˈtʃɛˌkaʊt	quầy thanh toán, trả phòng
+payable	ˈpeɪəbəl	phải trả, có thể trả
+allocate	ˈæləˌkeɪt	phân bổ
+economize	ɪˈkɑnəˌmaɪz	tiết kiệm, tiết giảm
+junk	ˈdʒʌŋk	đồ bỏ đi
+vend		bán dạo
+fundraise		gây quỹ
+renter	ˈrɛntɚ	người thuê, người đi thuê
+toll	ˈtoʊl	phí cầu đường
+# Bài 12: Thiên nhiên và thời tiết
+icy	ˈaɪsi	đóng băng, lạnh giá
+earthquake	ˈɝθˌkweɪk	động đất
+surf	ˈsɝf	lướt sóng, lướt mạng
+sunshine	ˈsʌnˌʃaɪn	ánh nắng
+drought	ˈdraʊt	hạn hán
+firework	ˈfaɪrˌwɝk	pháo hoa
+seaside	ˈsiˌsaɪd	bờ biển
+spill	ˈspɪl	làm đổ
+humidity	hjuˈmɪdəti	độ ẩm
+# Bài 13: Cảm xúc
+distract	dɪˈstrækt	làm xao lãng
+patience	ˈpeɪʃəns	sự kiên nhẫn
+dislike	dɪˈslaɪk	không thích
+unexpected	ˌʌnɪkˈspɛktɪd	bất ngờ, không lường trước
+eager	ˈiɡɚ	háo hức
+irritate	ˈɪrɪˌteɪt	gây khó chịu
+asleep	əˈslip	đang ngủ
+disappointment	ˌdɪsəˈpɔɪntmənt	sự thất vọng
+dissatisfy	dɪˈsætəsˌfaɪ	làm không hài lòng
+# Bài 14: Tính cách và con người
+alert	əˈlɝt	tỉnh táo
+enthusiastic	ɪnˌθuziˈæstɪk	nhiệt tình
+optimistic	ˌɑptəˈmɪstɪk	lạc quan
+caution	ˈkɑʃən	sự cẩn trọng
+ambitious	æmˈbɪʃəs	tham vọng
+dedication	ˌdɛdəˈkeɪʃən	sự cống hiến
+punctual	ˈpʌŋktʃuəl	đúng giờ
+courtesy	ˈkɝtəsi	phép lịch sự
+repairperson		thợ sửa chữa
+tidy	ˈtaɪdi	gọn gàng
+# Bài 15: Giao tiếp và ngôn ngữ
+sender	ˈsɛndɚ	người gửi
+apology	əˈpɑləˌdʒi	lời xin lỗi
+consultation	ˌkɑnsəlˈteɪʃən	sự tư vấn
+postcard	ˈpoʊstˌkɑrd	bưu thiếp
+translation	trænzˈleɪʃən	bản dịch
+congratulate	kənˈɡrætʃəˌleɪt	chúc mừng
+mislead	mɪˈslid	làm lạc lối
+proofread	ˈpruˌfrid	đọc sửa lỗi
+verbal	ˈvɝbəl	bằng lời nói
+editorial	ˌɛdəˈtɔriəl	bài xã luận
+nominate	ˈnɑmənət	đề cử
+authorization	ˌɔθɚəˈzeɪʃən	sự ủy quyền, cho phép
+consent	kənˈsɛnt	ưng thuận
+descriptive	dɪˈskrɪptɪv	mang tính mô tả
+documentation	ˌdɑkjəmɛnˈteɪʃən	tài liệu, giấy tờ chứng minh
+familiarize	fəˈmɪljɚˌaɪz	làm cho quen với
+hotline	ˈhɑtˌlaɪn	đường dây nóng
+intonation	ˌɪntəˈneɪʃən	ngữ điệu
+translator	trænˈsleɪtɚ	biên dịch viên
+webpage	ˈwɛbpɪdʒ	trang web (một trang)
+appendix	əˈpɛndɪks	phụ lục
+clarify	ˈklɛrəˌfaɪ	làm rõ
+ma'am	ˈmæm	quý bà (xưng hô)
+reminder	riˈmaɪndɚ	lời nhắc nhở
+rumor	ˈrumɚ	tin đồn
+accent	əkˈsɛnt	giọng, trọng âm
+paraphrase	ˈpɛrəˌfreɪz	diễn đạt lại
+publicity	pəˈblɪsəti	sự quảng bá
+# Bài 16: Nghệ thuật và giải trí
+graphic	ˈɡræfɪk	sinh động chi tiết
+performer	pɚˈfɔrmɚ	người biểu diễn
+reviewer	riˈvjuɚ	người đánh giá, phê bình
+hobby	ˈhɑbi	sở thích
+auditorium	ˌɔdəˈtɔriəm	khán phòng
+statue	ˈstæˌtʃu	bức tượng
+documentary	ˌdɑkjəˈmɛntɚi	phim tài liệu
+jazz	ˈdʒæz	nhạc jazz
+# Bài 17: Khoa học và công nghệ (1)
+desktop	ˈdɛskˌtɑp	máy tính để bàn
+vacuum	ˈvækjum	hút bụi, chân không
+wireless	ˈwaɪrlɪs	không dây
+mechanical	məˈkænɪkəl	thuộc cơ khí
+automatic	ˌɔtəˈmætɪk	tự động
+hardware	ˈhɑrˌdwɛr	phần cứng
+malfunction	mælˈfʌŋkʃən	sự trục trặc
+superior	suˈpɪriɚ	vượt trội
+microscope	ˈmaɪkrəˌskoʊp	kính hiển vi
+statistics	stəˈtɪstɪks	số liệu thống kê
+login	ˈlɔˌɡɪn	sự đăng nhập
+programmer	ˈproʊˌɡræmɚ	lập trình viên
+assembly	əˈsɛmbli	sự lắp ráp
+projection	prəˈdʒɛkʃən	sự dự đoán, phép chiếu
+gasoline	ˈɡæsəˌlin	xăng
+internet	ˈɪntɚˌnɛt	mạng internet
+pharmaceutical	ˌfɑrməˈsutɪkəl	thuộc dược phẩm
+# Bài 18: Khoa học và công nghệ (2)
+tech	ˈtɛk	công nghệ (viết tắt)
+duplicate	ˈdupləkət	nhân bản
+economist	ɪˈkɑnəmɪst	nhà kinh tế học
+spam	ˈspæm	thư rác
+alternatively	ɔlˈtɝnətɪvli	hoặc là, theo cách khác
+chemistry	ˈkɛməstri	hóa học
+invention	ˌɪnˈvɛnʃən	phát minh
+patent	ˈpætənt	bằng sáng chế
+unavailable	ˌʌnəˈveɪləbəl	không có sẵn
+compile	kəmˈpaɪl	biên soạn
+correction	kɚˈɛkʃən	sự sửa chữa, đính chính
+periodical	ˌpɪriˈɑdɪkəl	ấn phẩm định kỳ
+tablet	ˈtæblət	viên thuốc, máy tính bảng
+compatible	kəmˈpætəbəl	tương thích
+graphics	ˈɡræfɪks	đồ họa
+spreadsheet	ˈsprɛdˌʃit	bảng tính
+toner	ˈtoʊnɚ	mực in bột
+# Bài 19: Suy nghĩ và ý kiến
+appreciation	əˌpriʃiˈeɪʃən	sự cảm kích, đánh giá cao
+classify	ˈklæsəˌfaɪ	phân loại
+inexperience	ˌɪnɪkˈspɪriəns	sự thiếu kinh nghiệm
+necessity	nəˈsɛsəti	điều thiết yếu
+unsure	ənˈʃʊr	không chắc
+layout	ˈleɪˌaʊt	bố cục
+plausible	ˈplɔzəbəl	nghe hợp lý
+opt	ˈɑpt	chọn làm
+overlook	ˈoʊvɚˌlʊk	bỏ qua
+preliminary	prɪˈlɪməˌnɛri	sơ bộ
+acceptance	ækˈsɛptəns	sự chấp nhận
+creativity	ˌkrieɪˈtɪvəti	sự sáng tạo, óc sáng tạo
+disagreement	dɪsəˈɡrimənt	sự bất đồng
+# Bài 20: Thay đổi và phát triển
+accustom	əˈkʌstəm	làm quen với
+reinforce	ˌriɪnˈfɔrs	củng cố
+revision	riˈvɪʒən	sự sửa đổi
+merge	ˈmɝdʒ	sáp nhập
+terminate	ˈtɝməˌneɪt	kết liễu hợp đồng
+alternate	ˈɔltɚnət	luân phiên, thay thế
+rearrange	ˌriɚˈeɪndʒ	sắp xếp lại
+remodel	riˈmɑdəl	tu sửa nhà
+disruption	dɪsˈrʌpʃən	sự gián đoạn
+effectiveness	ɪˈfɛktɪvnəs	tính hiệu quả
+facilitate	fəˈsɪləˌteɪt	tạo thuận lợi
+simplify	ˈsɪmpləˌfaɪ	đơn giản hóa
+maximize	ˈmæksəˌmaɪz	tối đa hóa
+ongoing	ˈɑnˌɡoʊɪŋ	đang diễn ra
+advancement	ədˈvænsmənt	sự tiến bộ, thăng tiến
+circulation	ˈsɝkjəˌleɪʃən	sự lưu thông, số phát hành
+customize	ˈkʌstəˌmaɪz	tùy chỉnh theo yêu cầu
+discontinue	dɪskənˈtɪnju	ngừng sản xuất
+insufficient	ˌɪnsəˈfɪʃənt	không đủ
+shorten	ˈʃɔrtən	rút ngắn
+streamline	ˈstrimˌlaɪn	tinh giản, hợp lý hóa
+# Bài 21: Hợp tác và quan hệ
+cooperate	koʊˈɑpɚˌeɪt	hợp tác
+assemble	əˈsɛmbəl	lắp ráp
+prospective	prəˈspɛktɪv	tương lai, tiềm năng
+equip	ɪˈkwɪp	trang bị
+adhere	ədˈhɪr	tuân thủ, bám vào
+comply	kəmˈplaɪ	tuân thủ
+applicable	ˈæpləkəbəl	có thể áp dụng
+amuse	əˈmjuz	làm vui
+certify	ˈsɝtəˌfaɪ	chứng nhận
+# Bài 22: Tính chất và trạng thái
+accessible	ækˈsɛsəbəl	dễ tiếp cận
+durable	ˈdʊrəbəl	bền bỉ
+outdated	ˈaʊtˌdeɪtɪd	lỗi thời
+lengthy	ˈlɛŋθi	dài dòng
+unfamiliar	ˌʌnfəˈmɪljɚ	không quen thuộc
+faulty	ˈfɔlti	bị hỏng, có lỗi
+informal	ˌɪnˈfɔrməl	thân mật, không trang trọng
+irregular	ˌɪˈrɛɡjəlɚ	bất thường, không đều
+absent	ˈæbsənt	vắng mặt
+inappropriate	ˌɪnəˈproʊpriɪt	không phù hợp
+specialty	ˈspɛʃəlti	đặc sản, chuyên môn
+harmful	ˈhɑrmfəl	có hại
+informative	ˌɪnˈfɔrmətɪv	cung cấp nhiều thông tin
+satisfactory	ˌsætəsˈfæktri	đạt yêu cầu, thỏa đáng
+unnecessary	ənˈnɛsəˌsɛri	không cần thiết
+excessive	ɪkˈsɛsɪv	quá mức
+mild	ˈmaɪld	nhẹ, ôn hòa
+exceptional	ɪkˈsɛpʃənəl	ngoại lệ, xuất sắc
+inclusive	ˌɪnˈklusɪv	bao trùm
+noisy	ˈnɔɪzi	ầm ĩ
+portable	ˈpɔrtəbəl	dễ mang theo
+authentic	əˈθɛntɪk	đích thực
+enjoyable	ˌɛnˈdʒɔɪəbəl	thú vị, dễ chịu
+favorable	ˈfeɪvɚəbəl	thuận lợi, có thiện cảm
+handy	ˈhændi	hữu dụng, tiện tay
+hazardous	ˈhæzɚdəs	độc hại nguy hiểm
+influential	ˌɪnfluˈɛnʃəl	có ảnh hưởng
+# Bài 23: Mức độ và cách thức
+temporarily	ˌtɛmpɚˈɛrəli	một cách tạm thời
+afterward	ˈæftɚwɚd	sau đó, về sau này
+strictly	ˈstrɪktli	một cách nghiêm ngặt
+anytime	ˈɛniˌtaɪm	bất cứ lúc nào
+considerably	kənˈsɪdɚəbli	một cách đáng kể, khá nhiều
+steadily	ˈstɛdəli	một cách đều đặn, vững
+safely	ˈseɪfli	một cách an toàn
+locally	ˈloʊkəli	tại địa phương
+separately	ˈsɛpɚətli	một cách riêng rẽ
+accordingly	əˈkɔrdɪŋli	theo đó, phù hợp với
+beforehand	bɪˈfɔrˌhænd	trước, sẵn
+periodically	ˌpiriˈɑdɪkəli	theo định kỳ
+consistently	kənˈsɪstəntli	một cách nhất quán
+smoothly	ˈsmuðli	một cách suôn sẻ
+ideally	aɪˈdili	một cách lý tưởng
+specially	ˈspɛʃəli	đặc biệt (dành riêng)
+conveniently	kənˈvinjəntli	một cách thuận tiện
+repeatedly	rɪˈpitɪdli	lặp đi lặp lại
+silently	ˈsaɪləntli	một cách im lặng
+substantially	səbˈstænʃəli	đáng kể, về căn bản
+urgently	ˈɝdʒəntli	một cách khẩn cấp
+# Bài 24: Từ khác (1)
+calculation	ˌkælkjəˈleɪʃən	sự tính toán
+kilometer	kəˈlɑmətɚ	ki lô mét
+remainder	rɪˈmeɪndɚ	phần còn lại
+gallon	ˈɡælən	ga lông
+parcel	ˈpɑrsəl	gói hàng
+subtract	səbˈtrækt	trừ đi
+ton	ˈtʌn	tấn
+residential	ˌrɛzɪˈdɛnʃəl	thuộc khu dân cư
+adjacent	əˈdʒeɪsənt	liền kề
+vacant	ˈveɪkənt	bỏ trống
+suburb	ˈsʌbɚb	ngoại ô
+lawn	ˈlɔn	bãi cỏ
+zoo	ˈzu	sở thú
+wildlife	ˈwaɪldˌlaɪf	động vật hoang dã
+recreational	ˌrɛkriˈeɪʃənəl	thuộc giải trí
+referee	ˌrɛfɚˈi	trọng tài
+runner	ˈrʌnɚ	người chạy
+# Bài 25: Từ khác (2)
+exemption	ɪɡˈzɛmpʃən	sự miễn trừ
+mandatory	ˈmændəˌtɔri	có tính cưỡng chế
+embassy	ˈɛmbəsi	đại sứ quán
+attorney	əˈtɝni	luật sư
+violation	vaɪəˈleɪʃən	sự vi phạm
+nationwide	ˈneɪʃənˈwaɪd	trên toàn quốc
+parade	pɚˈeɪd	cuộc diễu hành
+renown	rɪˈnaʊn	sự nổi tiếng
+forum	ˈfɔrəm	diễn đàn
+reopen	riˈoʊpən	mở cửa lại
+misplace	mɪˈspleɪs	để quên, để nhầm chỗ
+closure	ˈkloʊʒɚ	sự đóng cửa
+fasten	ˈfæsən	thắt chặt
+plug	ˈplʌɡ	phích cắm
+detach	ˈdɪˌtætʃ	tháo rời
+tow	ˈtoʊ	kéo xe
+jog	ˈdʒɑɡ	chạy bộ

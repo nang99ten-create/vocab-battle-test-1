@@ -21,17 +21,24 @@ copy(path.join(ROOT, 'public'), DIST);   // public sau cùng: trùng tên thì b
 // trang chính
 const PUB = path.join(ROOT, 'public');
 const ver = f => { try { return crypto.createHash('md5').update(fs.readFileSync(path.join(PUB, f))).digest('hex').slice(0, 8); } catch (e) { return null; } };
-let html = fs.readFileSync(path.join(PUB, 'index.html'), 'utf8');
-if (!html.includes('<script src="/socket.io/socket.io.js"></script>')) throw new Error('index.html không còn dòng nạp socket.io, cần sửa build_cf.js');
-html = html.replace('<script src="/socket.io/socket.io.js"></script>', '<script src="/net.js"></script>');
-html = html.replace(/src="\/([\w.-]+\.js)"/g, (m, f) => { const v = ver(f); return v ? `src="/${f}?v=${v}"` : m; });
-fs.writeFileSync(path.join(DIST, 'index.html'), html);
+const IO = '<script src="/socket.io/socket.io.js"></script>';
+for (const ten of ['index.html', 'doi-khang.html']) {
+  let html = fs.readFileSync(path.join(PUB, ten), 'utf8');
+  if (!html.includes(IO)) throw new Error(ten + ' không còn dòng nạp socket.io, cần sửa build_cf.js');
+  html = html.replace(IO, '<script src="/net.js"></script>');
+  html = html.replace(/(src|href)="\/([\w.-]+\.(?:js|css))"/g, (m, a, f) => { const v = ver(f); return v ? `${a}="/${f}?v=${v}"` : m; });
+  fs.writeFileSync(path.join(DIST, ten), html);
+}
 
 // thời gian trình duyệt giữ file (giống server.js)
 fs.writeFileSync(path.join(DIST, '_headers'), [
+  '/font/*', '  Cache-Control: public, max-age=31536000, immutable',
+  '/*.css', '  Cache-Control: public, max-age=31536000, immutable',
   '/*.js', '  Cache-Control: public, max-age=31536000, immutable',   // index.html luôn gọi kèm ?v=<mã>, sửa file thì mã đổi
   '/sprites/*', '  Cache-Control: public, max-age=86400',
   '/index.html', '  Cache-Control: no-cache',
+  '/doi-khang', '  Cache-Control: no-cache',
+  '/doi-khang.html', '  Cache-Control: no-cache',
   '/', '  Cache-Control: no-cache',
   ''
 ].join('\n'));
@@ -40,7 +47,10 @@ fs.writeFileSync(path.join(DIST, '_headers'), [
 const DATA = path.join(ROOT, 'data'), vocab = {};
 if (fs.existsSync(DATA)) for (const f of fs.readdirSync(DATA)) if (/\.(txt|csv|tsv)$/i.test(f)) vocab[f] = fs.readFileSync(path.join(DATA, f), 'utf8');
 if (!Object.keys(vocab).length) vocab['tu-vung-mau.txt'] = ['chậm rãi = slowly', 'may mắn = fortunately', 'ở nước ngoài = abroad', 'ngay lập tức = immediately', 'thường xuyên = frequently', 'gần đây = recently'].join('\n');
-fs.writeFileSync(path.join(ROOT, 'worker', 'vocab-data.js'), '// Tạo tự động bởi tools/build_cf.js từ thư mục data/. Không sửa tay.\nexport default ' + JSON.stringify(vocab) + ';\n');
+// kho từ theo cấp độ và bài học (HSK, JLPT, TOEIC)
+const HOC = path.join(DATA, 'hoc'), hoc = {};
+if (fs.existsSync(HOC)) for (const f of fs.readdirSync(HOC)) if (f.endsWith('.txt')) hoc[f] = fs.readFileSync(path.join(HOC, f), 'utf8');
+fs.writeFileSync(path.join(ROOT, 'worker', 'vocab-data.js'), '// Tạo tự động bởi tools/build_cf.js từ thư mục data/. Không sửa tay.\nexport default ' + JSON.stringify(vocab) + ';\nexport const HOC = ' + JSON.stringify(hoc) + ';\n');
 
 // kiểm tra giới hạn
 let count = 0, big = [];

@@ -5,7 +5,9 @@
  * Trình duyệt nói chuyện qua public/net.js (giả lập socket.io: S.on, S.emit, gọi lại khi máy chủ trả lời).
  */
 import { makeGame } from '../game.js';
-import VOCAB from './vocab-data.js';
+import { makeDau } from '../dau-phong.js';
+import { makeTaiKhoan } from '../tai-khoan.js';
+import VOCAB, { HOC } from './vocab-data.js';
 
 const MAX_CHARS = 40;
 const IDLE_MS = 30 * 60 * 1000;   // không gửi gì 30 phút và không ở giữa trận: đóng kết nối để Durable Object được nghỉ (đỡ tốn hạn mức miễn phí)
@@ -17,6 +19,21 @@ export default {
     return env.ASSETS.fetch(req);
   }
 };
+
+// Tài khoản lưu trong SQLite của Durable Object: còn nguyên khi máy chủ nghỉ hoặc cập nhật bản mới
+function khoSql(sql) {
+  sql.exec('CREATE TABLE IF NOT EXISTS tk (u TEXT PRIMARY KEY, r TEXT NOT NULL)');
+  sql.exec('CREATE TABLE IF NOT EXISTS phien (h TEXT PRIMARY KEY, u TEXT NOT NULL, han INTEGER NOT NULL)');
+  const mot = (q, ...a) => sql.exec(q, ...a).toArray()[0] || null;
+  return {
+    lay: u => { const x = mot('SELECT r FROM tk WHERE u = ?', u); return x && JSON.parse(x.r); },
+    luu: (u, r) => { sql.exec('INSERT OR REPLACE INTO tk (u, r) VALUES (?, ?)', u, JSON.stringify(r)); },
+    phien: h => mot('SELECT u, han FROM phien WHERE h = ?', h),
+    themPhien: (h, u, han) => { sql.exec('DELETE FROM phien WHERE han < ?', Date.now()); sql.exec('INSERT OR REPLACE INTO phien (h, u, han) VALUES (?, ?, ?)', h, u, han); },
+    xoaPhien: h => { sql.exec('DELETE FROM phien WHERE h = ?', h); },
+    xoa: u => { sql.exec('DELETE FROM tk WHERE u = ?', u); sql.exec('DELETE FROM phien WHERE u = ?', u); }
+  };
+}
 
 export class Game {
   constructor(state, env) {
@@ -34,7 +51,9 @@ export class Game {
     });
     this.io = { to: t => toTarget(t) };
     this.pack = pack; this.send = send; this.toTarget = toTarget;
-    this.game = makeGame(this.io, () => VOCAB, MAX_CHARS);
+    this.game = makeGame(this.io, () => VOCAB, MAX_CHARS, HOC);
+    this.dau = makeDau(this.io);
+    this.tk = makeTaiKhoan(khoSql(state.storage.sql));
     this.timer = null;
   }
 
@@ -42,23 +61,23 @@ export class Game {
     if (req.headers.get('Upgrade') !== 'websocket') return new Response('Cần WebSocket', { status: 426 });
     const pair = new WebSocketPair(), client = pair[0], ws = pair[1];
     ws.accept();
-    this.add(ws);
+    this.add(ws, req.headers.get('CF-Connecting-IP') || '');
     return new Response(null, { status: 101, webSocket: client });
   }
 
-  add(ws) {
+  add(ws, ip) {
     const id = 'p' + crypto.randomUUID().replace(/-/g, '').slice(0, 15);
-    const h = {};
+    const h = Object.create(null);
     const s = {
-      id, ws, rooms: new Set(), last: Date.now(),
-      on: (e, f) => { h[e] = f; },
+      id, ws, ip, rooms: new Set(), last: Date.now(),
+      on: (e, f) => { (h[e] = h[e] || []).push(f); },
       emit: (e, d) => this.send(s, this.pack(e, d)),
       join: r => s.rooms.add(r),
       to: r => this.toTarget(r, s)
     };
     s.rooms.add(id);
     this.socks.set(id, s);
-    this.game.onConnection(s);
+    this.game.onConnection(s); this.dau.onConnection(s); this.tk.onConnection(s);
     this.send(s, JSON.stringify({ e: '__id', d: id }));
     ws.addEventListener('message', ev => {
       let m;
@@ -69,12 +88,12 @@ export class Game {
       const f = h[m.e];
       if (!f || m.e === 'disconnect') return;
       const ack = m.a != null ? d => this.send(s, JSON.stringify({ a: m.a, d })) : undefined;
-      try { f(m.d === undefined ? {} : m.d, ack); } catch (err) { console.log('lỗi', m.e, err && err.stack); }
+      for (const x of f) try { x(m.d === undefined ? {} : m.d, ack); } catch (err) { console.log('lỗi', m.e, err && err.stack); }
     });
     const gone = () => {
       if (!this.socks.has(id)) return;
       this.socks.delete(id);
-      try { h.disconnect && h.disconnect(); } catch (err) { console.log('lỗi disconnect', err && err.stack); }
+      for (const f of h.disconnect || []) try { f(); } catch (err) { console.log('lỗi disconnect', err && err.stack); }
     };
     s.gone = gone;
     ws.addEventListener('close', gone);

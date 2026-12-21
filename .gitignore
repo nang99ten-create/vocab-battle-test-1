@@ -6,3 +6,6 @@ gemini_raw/lux-slight/02-Hieu-ung/
 dist/
 worker/vocab-data.js
 .wrangler/
+luu/
+package-lock.json
+__pycache__/

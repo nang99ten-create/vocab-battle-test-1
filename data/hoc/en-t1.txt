@@ -1,0 +1,1051 @@
+# Bài 1: Con người và gia đình
+child	ˈtʃaɪld	đứa trẻ
+man	ˈmæn	đàn ông
+woman	ˈwʊmən	phụ nữ
+family	ˈfæməli	gia đình
+friend	ˈfrɛnd	bạn bè
+young	ˈjʌŋ	trẻ
+person	ˈpɝsən	người
+member	ˈmɛmbɚ	thành viên
+age	ˈeɪdʒ	tuổi
+parent	ˈpɛrənt	phụ huynh
+mother	ˈmʌðɚ	mẹ
+father	ˈfɑðɚ	bố
+girl	ˈɡɝl	cô bé
+death	ˈdɛθ	cái chết
+boy	ˈbɔɪ	cậu bé
+kid	ˈkɪd	đứa trẻ
+wife	ˈwaɪf	vợ
+son	ˈsʌn	con trai
+guy	ˈɡaɪ	anh chàng
+marry	ˈmɛri	kết hôn
+husband	ˈhʌzbənd	chồng
+brother	ˈbrʌðɚ	anh em trai
+baby	ˈbeɪbi	em bé
+adult	əˈdʌlt	người lớn
+male	ˈmeɪl	nam giới
+daughter	ˈdɔtɚ	con gái
+dead	ˈdɛd	đã chết
+female	ˈfiˌmeɪl	nữ giới
+sister	ˈsɪstɚ	chị em gái
+# Bài 2: Cơ thể và sức khỏe
+back	ˈbæk	lưng
+hand	ˈhænd	bàn tay
+face	ˈfeɪs	khuôn mặt
+head	ˈhɛd	đầu
+care	ˈkɛr	chăm sóc, quan tâm
+eye	ˈaɪ	mắt
+body	ˈbɑdi	cơ thể
+human	ˈhjumən	con người
+condition	kənˈdɪʃən	điều kiện
+health	ˈhɛlθ	sức khỏe
+risk	ˈrɪsk	rủi ro
+foot	ˈfʊt	bàn chân
+patient	ˈpeɪʃənt	bệnh nhân
+arm	ˈɑrm	cánh tay
+heart	ˈhɑrt	trái tim
+drug	ˈdrʌɡ	ma túy, dược phẩm
+doctor	ˈdɑktɚ	bác sĩ
+hospital	ˈhɑˌspɪtəl	bệnh viện
+pressure	ˈprɛʃɚ	áp lực
+treatment	ˈtritmənt	sự điều trị
+sleep	ˈslip	ngủ
+suffer	ˈsʌfɚ	chịu khổ
+disease	dɪˈziz	căn bệnh
+damage	ˈdæmədʒ	thiệt hại
+hair	ˈhɛr	tóc
+exercise	ˈɛksɚˌsaɪz	bài tập, thể dục
+smile	ˈsmaɪl	mỉm cười
+# Bài 3: Nhà cửa và đồ dùng
+house	ˈhaʊs	ngôi nhà
+room	ˈrum	phòng
+table	ˈteɪbəl	cái bàn
+door	ˈdɔr	cửa ra vào
+key	ˈki	chìa khóa
+bed	ˈbɛd	cái giường
+wall	ˈwɔl	bức tường
+window	ˈwɪndoʊ	cửa sổ
+floor	ˈflɔr	sàn nhà
+bar	ˈbɑr	quán bar, thanh
+seat	ˈsit	chỗ ngồi
+box	ˈbɑks	cái hộp
+garden	ˈɡɑrdən	khu vườn
+# Bài 4: Quần áo và ngoại hình
+color	ˈkʌlɚ	màu sắc
+black	ˈblæk	màu đen
+white	ˈwaɪt	màu trắng
+wear	ˈwɛr	mặc
+paint	ˈpeɪnt	sơn
+red	ˈrɛd	màu đỏ
+blue	ˈblu	màu xanh dương
+pattern	ˈpætɚn	hoa văn, khuôn mẫu
+dress	ˈdrɛs	váy liền
+green	ˈɡrin	màu xanh lá
+ring	ˈrɪŋ	chiếc nhẫn
+clothes	ˈkloʊðz	quần áo
+# Bài 5: Thời gian (1)
+time	ˈtaɪm	thời gian
+year	ˈjɪr	năm
+first	ˈfɝst	đầu tiên
+after	ˈæftɚ	sau, sau khi
+day	ˈdeɪ	ngày
+last	ˈlæst	cuối cùng
+late	ˈleɪt	muộn
+next	ˈnɛkst	tiếp theo
+week	ˈwik	tuần
+early	ˈɝli	sớm
+month	ˈmʌnθ	tháng
+second	ˈsɛkənd	giây
+today	təˈdeɪ	hôm nay
+hour	ˈaʊɚ	giờ
+night	ˈnaɪt	ban đêm
+present	ˈprɛzənt	hiện tại, quà
+past	ˈpæst	quá khứ
+visit	ˈvɪzɪt	thăm
+minute	ˈmɪnət	phút
+# Bài 6: Thời gian (2)
+ago	əˈɡoʊ	trước đây, cách đây
+period	ˈpɪriəd	giai đoạn
+moment	ˈmoʊmənt	khoảnh khắc
+wait	ˈweɪt	chờ đợi
+morning	ˈmɔrnɪŋ	buổi sáng
+event	ɪˈvɛnt	sự kiện
+date	ˈdeɪt	ngày tháng, cuộc hẹn
+century	ˈsɛntʃɚi	thế kỷ
+recent	ˈrisənt	gần đây
+miss	ˈmɪs	bỏ lỡ
+summer	ˈsʌmɚ	mùa hè
+evening	ˈivnɪŋ	buổi tối
+yesterday	ˈjɛstɚˌdeɪ	hôm qua
+tomorrow	təˈmɑˌroʊ	ngày mai
+holiday	ˈhɑləˌdeɪ	kỳ nghỉ
+season	ˈsizən	mùa
+weekend	ˈwiˌkɛnd	cuối tuần
+afternoon	ˌæftɚˈnun	buổi chiều
+daily	ˈdeɪli	hằng ngày
+# Bài 7: Số lượng và đo lường (1)
+one	ˈwʌn	một
+over	ˈoʊvɚ	trên, qua, hết
+lot	ˈlɑt	nhiều, lô
+number	ˈnʌmbɚ	con số
+increase	ˌɪnˈkris	tăng
+line	ˈlaɪn	đường kẻ, hàng
+least	ˈlist	ít nhất, tối thiểu
+rate	ˈreɪt	tỷ lệ
+record	rəˈkɔrd	ghi lại
+half	ˈhæf	một nửa
+individual	ˌɪndəˈvɪdʒəwəl	cá nhân
+full	ˈfʊl	đầy, no
+above	əˈbʌv	ở trên
+amount	əˈmaʊnt	lượng
+couple	ˈkʌpəl	cặp đôi
+range	ˈreɪndʒ	phạm vi
+measure	ˈmɛʒɚ	biện pháp
+standard	ˈstændɚd	tiêu chuẩn
+# Bài 8: Số lượng và đo lường (2)
+percent	pɚˈsɛnt	phần trăm
+single	ˈsɪŋɡəl	độc thân
+total	ˈtoʊtəl	tổng cộng
+limit	ˈlɪmət	giới hạn
+factor	ˈfæktɚ	nhân tố
+average	ˈævɚɪdʒ	mức trung bình
+size	ˈsaɪz	kích cỡ
+addition	əˈdɪʃən	sự bổ sung
+gain	ˈɡeɪn	thu được
+item	ˈaɪtəm	món đồ
+cent	ˈsɛnt	xu
+mile	ˈmaɪl	dặm
+unit	ˈjunət	đơn vị
+quarter	ˈkwɔrtɚ	một phần tư, quý
+separate	ˈsɛpɚˌeɪt	tách ra
+weight	ˈweɪt	cân nặng
+pound	ˈpaʊnd	bảng Anh
+estimate	ˈɛstəmət	ước tính
+# Bài 9: Đi lại và du lịch
+car	ˈkɑr	ô tô
+train	ˈtreɪn	tàu hỏa
+drive	ˈdraɪv	lái xe
+travel	ˈtrævəl	du lịch
+road	ˈroʊd	con đường
+street	ˈstrit	đường phố
+station	ˈsteɪʃən	nhà ga
+hotel	hoʊˈtɛl	khách sạn
+bus	ˈbʌs	xe buýt
+trip	ˈtrɪp	chuyến đi
+fly	ˈflaɪ	bay
+track	ˈtræk	đường mòn, bài nhạc
+# Bài 10: Nơi chốn và phương hướng (1)
+out	ˈaʊt	ra ngoài
+right	ˈraɪt	đúng, bên phải
+place	ˈpleɪs	nơi, chỗ
+between	bɪˈtwin	ở giữa
+country	ˈkʌntri	đất nước
+home	ˈhoʊm	nhà, tổ ấm
+around	ɚˈaʊnd	xung quanh
+area	ˈɛriə	khu vực
+without	wɪˈθaʊt	không có
+close	ˈkloʊs	đóng
+city	ˈsɪti	thành phố
+side	ˈsaɪd	bên, phía
+within	wɪˈðɪn	trong vòng
+local	ˈloʊkəl	địa phương
+base	ˈbeɪs	nền móng
+center	ˈsɛntɚ	trung tâm
+town	ˈtaʊn	thị trấn
+top	ˈtɑp	đỉnh
+across	əˈkrɔs	băng qua
+# Bài 11: Nơi chốn và phương hướng (2)
+along	əˈlɔŋ	dọc theo
+toward	təˈwɔrd	về phía
+position	pəˈzɪʃən	chức vụ, vị thế
+near	ˈnɪr	gần
+front	ˈfrʌnt	phía trước
+outside	ˈaʊtˈsaɪd	bên ngoài
+behind	bɪˈhaɪnd	phía sau
+site	ˈsaɪt	địa điểm
+field	ˈfild	cánh đồng
+space	ˈspeɪs	không gian, vũ trụ
+park	ˈpɑrk	công viên
+inside	ˌɪnˈsaɪd	bên trong
+section	ˈsɛkʃən	phần, mục
+region	ˈridʒən	vùng miền
+access	ˈækˌsɛs	quyền truy cập
+village	ˈvɪlədʒ	ngôi làng
+middle	ˈmɪdəl	ở giữa
+central	ˈsɛntrəl	trung tâm
+direction	dɚˈɛkʃən	phương hướng
+# Bài 12: Trường học và học tập
+school	ˈskul	trường học
+course	ˈkɔrs	khóa học
+study	ˈstʌdi	học tập
+student	ˈstudənt	học sinh, sinh viên
+learn	ˈlɝn	học
+test	ˈtɛst	bài kiểm tra
+class	ˈklæs	lớp học
+research	riˈsɝtʃ	nghiên cứu
+practice	ˈpræktəs	thực hành
+teacher	ˈtitʃɚ	giáo viên
+education	ˌɛdʒəˈkeɪʃən	giáo dục
+teach	ˈtitʃ	dạy
+knowledge	ˈnɑlədʒ	kiến thức
+college	ˈkɑlɪdʒ	trường cao đẳng
+degree	dɪˈɡri	độ, bằng cấp
+university	ˌjunəˈvɝsəti	đại học
+# Bài 13: Công việc và công ty
+work	ˈwɝk	làm việc
+company	ˈkʌmpəˌni	công ty
+service	ˈsɝvəs	dịch vụ
+job	ˈdʒɑb	công việc
+office	ˈɔfɪs	văn phòng
+staff	ˈstæf	đội ngũ nhân viên
+project	ˈprɑdʒɛkt	dự án
+industry	ˈɪndəstri	ngành công nghiệp
+former	ˈfɔrmɚ	trước đây, cựu
+employee	ɛmˈplɔɪi	nhân viên
+firm	ˈfɝm	hãng
+private	ˈpraɪvət	riêng tư
+manager	ˈmænədʒɚ	người quản lý
+worker	ˈwɝkɚ	công nhân
+management	ˈmænədʒmənt	ban quản lý
+contract	ˈkɑnˌtrækt	hợp đồng
+director	dɚˈɛktɚ	giám đốc, đạo diễn
+department	dɪˈpɑrtmənt	phòng ban
+board	ˈbɔrd	cái bảng
+task	ˈtæsk	phần việc
+associate	əˈsoʊsiət	liên tưởng
+career	kɚˈɪr	sự nghiệp
+officer	ˈɔfəsɚ	sĩ quan, viên chức
+professional	prəˈfɛʃənəl	chuyên nghiệp
+facility	fəˈsɪlɪti	cơ sở vật chất
+agency	ˈeɪdʒənsi	đại lý, cơ quan
+agent	ˈeɪdʒənt	đại lý, người đại diện
+# Bài 14: Tiền bạc và mua bán (1)
+get	ˈɡɛt	nhận được, lấy
+find	ˈfaɪnd	tìm thấy
+money	ˈmʌni	tiền
+provide	prəˈvaɪd	cung cấp
+business	ˈbɪznəs	kinh doanh
+order	ˈɔrdɚ	đặt hàng
+market	ˈmɑrkət	chợ
+pay	ˈpeɪ	trả tiền
+buy	ˈbaɪ	mua
+cost	ˈkɑst	chi phí
+spend	ˈspɛnd	chi tiêu
+price	ˈpraɪs	giá cả
+product	ˈprɑdəkt	sản phẩm
+deal	ˈdil	giao dịch
+value	ˈvælju	giá trị
+share	ˈʃɛr	chia sẻ
+free	ˈfri	rảnh, miễn phí
+receive	rəˈsiv	nhận
+sale	ˈseɪl	đợt giảm giá
+sell	ˈsɛl	bán
+account	əˈkaʊnt	tài khoản
+shop	ˈʃɑp	cửa hàng
+customer	ˈkʌstəmɚ	khách hàng
+economic	ˌɛkəˈnɑmɪk	thuộc về kinh tế
+# Bài 15: Tiền bạc và mua bán (2)
+charge	ˈtʃɑrdʒ	phí tổn
+fund	ˈfʌnd	quỹ
+benefit	ˈbɛnəfɪt	lợi ích
+trade	ˈtreɪd	thương mại
+check	ˈtʃɛk	kiểm tra
+store	ˈstɔr	lưu trữ
+bank	ˈbæŋk	ngân hàng
+financial	fəˈnænʃəl	thuộc tài chính
+stock	ˈstɑk	cổ phiếu, hàng tồn
+economy	ɪˈkɑnəmi	nền kinh tế
+card	ˈkɑrd	tấm thiệp, thẻ
+tax	ˈtæks	thuế
+capital	ˈkæpətəl	thủ đô
+supply	səˈplaɪ	cung ứng
+worth	ˈwɝθ	giá trị đáng
+investment	ˌɪnˈvɛstmənt	khoản đầu tư
+option	ˈɑpʃən	lựa chọn
+bill	ˈbɪl	hóa đơn
+profit	ˈprɑfət	lợi nhuận
+resource	ˈrisɔrs	tài nguyên
+income	ˈɪnˌkʌm	thu nhập
+property	ˈprɑpɚti	bất động sản
+earn	ˈɝn	kiếm được
+credit	ˈkrɛdət	tín dụng
+dollar	ˈdɑlɚ	đô la
+# Bài 16: Thiên nhiên và thời tiết
+world	ˈwɝld	thế giới
+water	ˈwɔtɚ	nước
+land	ˈlænd	đất liền
+air	ˈɛr	không khí
+ground	ˈɡraʊnd	mặt đất
+fire	ˈfaɪɚ	lửa
+nature	ˈneɪtʃɚ	thiên nhiên
+natural	ˈnætʃɚəl	tự nhiên
+star	ˈstɑr	ngôi sao
+cold	ˈkoʊld	lạnh
+hot	ˈhɑt	nóng
+rock	ˈrɑk	tảng đá
+sea	ˈsi	biển
+# Bài 17: Cảm xúc
+like	ˈlaɪk	thích
+feel	ˈfil	cảm thấy
+love	ˈlʌv	yêu
+hope	ˈhoʊp	hy vọng
+enjoy	ˌɛnˈdʒɔɪ	thưởng thức
+happy	ˈhæpi	vui vẻ
+wish	ˈwɪʃ	ước, mong muốn
+laugh	ˈlæf	cười lớn
+surprise	sɚˈpraɪz	làm ngạc nhiên
+worry	ˈwɝi	nỗi lo
+wonder	ˈwʌndɚ	kỳ quan
+sorry	ˈsɑri	xin lỗi, tiếc
+fear	ˈfɪr	sợ hãi
+trouble	ˈtrʌbəl	rắc rối
+mine	ˈmaɪn	của tôi
+dream	ˈdrim	mơ
+# Bài 18: Giao tiếp và ngôn ngữ (1)
+say	ˈseɪ	nói
+tell	ˈtɛl	kể
+call	ˈkɔl	gọi
+show	ˈʃoʊ	cho xem
+write	ˈraɪt	viết
+ask	ˈæsk	hỏi
+talk	ˈtɔk	nói chuyện
+report	riˈpɔrt	báo cáo
+hear	ˈhir	nghe
+question	ˈkwɛstʃən	câu hỏi
+name	ˈneɪm	tên
+information	ˌɪnfɚˈmeɪʃən	thông tin
+word	ˈwɝd	từ
+thank	ˈθæŋk	cảm ơn
+term	ˈtɝm	học kỳ
+speak	ˈspik	nói chuyện
+send	ˈsɛnd	gửi
+suggest	səˈdʒɛst	đề xuất
+answer	ˈænsɚ	câu trả lời
+figure	ˈfɪɡjɚ	con số, hình dáng
+letter	ˈlɛtɚ	chữ cái, lá thư
+language	ˈlæŋɡwədʒ	ngôn ngữ
+# Bài 19: Giao tiếp và ngôn ngữ (2)
+subject	səbˈdʒɛkt	môn học, chủ đề
+note	ˈnoʊt	ghi chú
+describe	dɪˈskraɪb	mô tả
+please	ˈpliz	làm hài lòng
+phone	ˈfoʊn	điện thoại
+explain	ɪkˈspleɪn	giải thích
+sign	ˈsaɪn	biển báo
+list	ˈlɪst	danh sách
+news	ˈnuz	tin tức
+address	ˈæˌdrɛs	địa chỉ
+mention	ˈmɛnʃən	đề cập
+listen	ˈlɪsən	lắng nghe
+lie	ˈlaɪ	nói dối
+discuss	dɪˈskʌs	thảo luận
+response	rɪˈspɑns	câu phản hồi
+voice	ˈvɔɪs	giọng nói
+article	ˈɑrtəkəl	bài báo
+page	ˈpeɪdʒ	trang
+notice	ˈnoʊtəs	chú ý
+determine	dəˈtɝmən	xác định
+comment	ˈkɑmɛnt	bình luận
+direct	dɚˈɛkt	trực tiếp
+mark	ˈmɑrk	đánh dấu
+# Bài 20: Giao tiếp và ngôn ngữ (3)
+discussion	dɪˈskʌʃən	cuộc thảo luận
+statement	ˈsteɪtmənt	tuyên bố
+introduce	ˌɪntrəˈdus	giới thiệu
+interview	ˈɪntɚˌvju	cuộc phỏng vấn
+express	ɪkˈsprɛs	diễn đạt
+indicate	ˈɪndəˌkeɪt	chỉ ra
+file	ˈfaɪl	tập tin
+message	ˈmɛsədʒ	tin nhắn
+refer	rəˈfɝ	tham khảo, đề cập
+reference	ˈrɛfɚəns	tài liệu tham khảo
+argument	ˈɑrɡjəmənt	cuộc tranh cãi
+document	ˈdɑkjəmɛnt	tài liệu
+speech	ˈspitʃ	bài phát biểu
+okay	ˌoʊˈkeɪ	ổn, được
+post	ˈpoʊst	đăng, bưu điện
+newspaper	ˈnuzˌpeɪpɚ	báo
+define	dɪˈfaɪn	định nghĩa (động từ)
+debate	dəˈbeɪt	cuộc tranh luận
+version	ˈvɝʒən	phiên bản
+conversation	ˌkɑnvɚˈseɪʃən	cuộc trò chuyện
+welcome	ˈwɛlkəm	chào đón
+communication	kəˌmjunəˈkeɪʃən	giao tiếp
+# Bài 21: Nghệ thuật và giải trí
+live	ˈlaɪv	sống
+play	ˈpleɪ	chơi
+book	ˈbʊk	quyển sách
+story	ˈstɔri	câu chuyện
+watch	ˈwɑtʃ	xem
+music	ˈmjuzɪk	âm nhạc
+game	ˈɡeɪm	trò chơi
+paper	ˈpeɪpɚ	giấy
+film	ˈfɪlm	phim
+role	ˈroʊl	vai trò
+picture	ˈpɪktʃɚ	bức tranh
+stage	ˈsteɪdʒ	sân khấu
+performance	pɚˈfɔrməns	màn trình diễn
+art	ˈɑrt	nghệ thuật
+image	ˈɪmədʒ	hình ảnh
+series	ˈsɪriz	loạt
+movie	ˈmuvi	bộ phim
+television	ˈtɛləˌvɪʒən	ti vi
+movement	ˈmuvmənt	chuyển động
+sing	ˈsɪŋ	hát
+author	ˈɔθɚ	tác giả
+song	ˈsɔŋ	bài hát
+dance	ˈdæns	nhảy múa
+original	ɚˈɪdʒənəl	ban đầu, nguyên bản
+magazine	ˈmæɡəˌzin	tạp chí
+favorite	ˈfeɪvɚɪt	yêu thích
+# Bài 22: Thể thao và thi đấu
+run	ˈrʌn	chạy
+against	əˈɡɛnst	chống lại
+lose	ˈluz	mất
+win	ˈwɪn	thắng
+team	ˈtim	đội
+round	ˈraʊnd	tròn
+fight	ˈfaɪt	đánh nhau
+sport	ˈspɔrt	thể thao
+attack	əˈtæk	tấn công
+final	ˈfaɪnəl	cuối cùng, chung kết
+player	ˈpleɪɚ	người chơi
+race	ˈreɪs	cuộc đua
+club	ˈklʌb	câu lạc bộ
+loss	ˈlɔs	mất mát
+score	ˈskɔr	điểm số (trận đấu)
+match	ˈmætʃ	trận đấu, que diêm
+competition	ˌkɑmpəˈtɪʃən	cuộc thi
+# Bài 23: Khoa học và công nghệ
+system	ˈsɪstəm	hệ thống
+program	ˈproʊˌɡræm	chương trình
+control	kənˈtroʊl	kiểm soát
+power	ˈpaʊɚ	quyền lực, sức mạnh
+produce	prəˈdus	sản xuất
+computer	kəmˈpjutɚ	máy tính
+design	dɪˈzaɪn	thiết kế
+data	ˈdeɪtə	dữ liệu
+technology	tɛkˈnɑlədʒi	công nghệ
+material	məˈtɪriəl	vật liệu
+source	ˈsɔrs	nguồn
+cell	ˈsɛl	tế bào
+structure	ˈstrʌktʃɚ	cấu trúc
+function	ˈfʌŋkʃən	chức năng
+environment	ɪnˈvaɪrənmənt	môi trường
+production	prəˈdʌkʃən	sự sản xuất
+machine	məˈʃin	máy móc
+method	ˈmɛθəd	phương pháp
+analysis	əˈnæləsəs	sự phân tích
+solution	səˈluʃən	giải pháp
+energy	ˈɛnɚdʒi	năng lượng
+network	ˈnɛˌtwɝk	mạng lưới
+operation	ˌɑpɚˈeɪʃən	ca phẫu thuật, vận hành
+application	ˌæpləˈkeɪʃən	đơn xin, ứng dụng
+search	ˈsɝtʃ	tìm kiếm
+science	ˈsaɪəns	khoa học
+clock	ˈklɑk	đồng hồ treo tường
+screen	ˈskrin	màn hình
+# Bài 24: Pháp luật và chính trị
+state	ˈsteɪt	tiểu bang, trạng thái
+government	ˈɡʌvɚmənt	chính phủ
+force	ˈfɔrs	lực
+political	pəˈlɪtəkəl	chính trị
+policy	ˈpɑləsi	chính sách
+law	ˈlɔ	luật pháp
+war	ˈwɔr	chiến tranh
+national	ˈnæʃənəl	thuộc quốc gia
+security	sɪˈkjʊrəti	an ninh
+vote	ˈvoʊt	phiếu bầu
+leader	ˈlidɚ	người lãnh đạo
+president	ˈprɛzəˌdɛnt	tổng thống
+court	ˈkɔrt	tòa án, sân đấu
+police	pəˈlis	công an
+foreign	ˈfɔrən	thuộc nước ngoài
+official	əˈfɪʃəl	chính thức, quan chức
+campaign	kæmˈpeɪn	chiến dịch
+international	ˌɪntɚˈnæʃənəl	quốc tế
+election	ɪˈlɛkʃən	bầu cử
+military	ˈmɪləˌtɛri	quân đội
+nation	ˈneɪʃən	quốc gia
+candidate	ˈkændədeɪt	ứng viên
+legal	ˈliɡəl	hợp pháp
+# Bài 25: Xã hội và văn hóa
+people	ˈpipəl	mọi người
+set	ˈsɛt	cài đặt
+public	ˈpʌblɪk	công cộng, công chúng
+party	ˈpɑrti	bữa tiệc
+among	əˈmʌŋ	mỗi, trên mỗi
+social	ˈsoʊʃəl	xã hội
+history	ˈhɪstɚi	lịch sử
+community	kəˈmjunəti	cộng đồng
+organization	ˌɔrɡənəˈzeɪʃən	tổ chức
+society	səˈsaɪəti	xã hội
+culture	ˈkʌltʃɚ	văn hóa
+population	ˌpɑpjəˈleɪʃən	dân số
+church	ˈtʃɝtʃ	nhà thờ
+modern	ˈmɑdɚn	hiện đại
+conference	ˈkɑnfɚəns	hội nghị
+variety	vɚˈaɪəti	sự phong phú
+traditional	trəˈdɪʃənəl	truyền thống
+generation	ˌdʒɛnɚˈeɪʃən	thế hệ
+# Bài 26: Suy nghĩ và ý kiến (1)
+have	ˈhæv	có
+do	ˈdu	làm
+would	ˈwʊd	sẽ (điều kiện), muốn
+know	ˈnoʊ	biết
+think	ˈθɪŋk	nghĩ
+see	ˈsi	nhìn thấy, gặp
+use	ˈjus	sử dụng
+want	ˈwɑnt	muốn
+thing	ˈθɪŋ	đồ vật, điều
+should	ˈʃʊd	nên
+mean	ˈmin	có nghĩa là
+part	ˈpɑrt	bộ phận
+point	ˈpɔɪnt	chỉ
+interest	ˈɪntrəst	sự quan tâm
+might	ˈmaɪt	có lẽ, có thể
+case	ˈkeɪs	trường hợp, vụ
+kind	ˈkaɪnd	loại
+fact	ˈfækt	sự thật
+read	ˈrɛd	đọc
+# Bài 27: Suy nghĩ và ý kiến (2)
+issue	ˈɪʃu	vấn đề nổi cộm
+believe	bɪˈliv	tin tưởng
+plan	ˈplæn	lên kế hoạch
+example	ɪɡˈzæmpəl	ví dụ
+understand	ˌʌndɚˈstænd	hiểu
+idea	aɪˈdiə	ý tưởng
+reason	ˈrizən	lý do
+experience	ɪkˈspɪriəns	kinh nghiệm
+sure	ˈʃʊr	chắc chắn, chắc
+view	ˈvju	quang cảnh
+consider	kənˈsɪdɚ	xem xét
+concern	kənˈsɝn	mối lo ngại
+expect	ɪkˈspɛkt	mong đợi
+sort	ˈsɔrt	loại, sắp xếp
+matter	ˈmætɚ	vấn đề
+mind	ˈmaɪnd	tâm trí
+remember	rɪˈmɛmbɚ	nhớ
+real	ˈril	có thật
+decide	ˌdɪˈsaɪd	quyết định
+# Bài 28: Suy nghĩ và ý kiến (3)
+type	ˈtaɪp	kiểu loại
+sense	ˈsɛns	giác quan, ý thức
+rule	ˈrul	quy tắc
+agree	əˈɡri	đồng ý
+choose	ˈtʃuz	chọn
+decision	dɪˈsɪʒən	quyết định (danh từ)
+certain	ˈsɝtən	chắc chắn
+else	ˈɛls	khác, nữa
+particular	pɚˈtɪkjəlɚ	cụ thể, đặc biệt
+difference	ˈdɪfɚəns	sự khác biệt
+action	ˈækʃən	hành động
+true	ˈtru	đúng sự thật
+model	ˈmɑdəl	người mẫu, mô hình
+claim	ˈkleɪm	lời khẳng định
+regard	rɪˈɡɑrd	coi như
+realize	ˈriəˌlaɪz	nhận ra
+chance	ˈtʃæns	cơ hội
+accept	ækˈsɛpt	chấp nhận
+choice	ˈtʃɔɪs	sự lựa chọn
+wrong	ˈrɔŋ	sai
+# Bài 29: Suy nghĩ và ý kiến (4)
+attention	əˈtɛnʃən	sự chú ý
+upon	əˈpɑn	trên, ngay khi
+evidence	ˈɛvədəns	bằng chứng
+exist	ɪɡˈzɪst	tồn tại
+suppose	səˈpoʊz	cho là, giả sử
+compare	kəmˈpɛr	so sánh
+relate	rɪˈleɪt	liên hệ đến
+forget	fɚˈɡɛt	quên
+opinion	əˈpɪnjən	ý kiến
+respect	rɪˈspɛkt	sự tôn trọng
+skill	ˈskɪl	kỹ năng
+attempt	əˈtɛmpt	nỗ lực thử
+review	ˌriˈvju	bài đánh giá
+recognize	ˈrɛkəɡˌnaɪz	nhận biết
+purpose	ˈpɝpəs	mục đích sử dụng
+argue	ˈɑrɡju	tranh luận
+prove	ˈpruv	chứng minh
+aim	ˈeɪm	mục đích
+identify	aɪˈdɛntəˌfaɪ	nhận dạng
+# Bài 30: Suy nghĩ và ý kiến (5)
+promise	ˈprɑməs	hứa
+strategy	ˈstrætədʒi	chiến lược
+goal	ˈɡoʊl	mục tiêu, bàn thắng
+instance	ˈɪnstəns	trường hợp
+assume	əˈsum	giả định
+doubt	ˈdaʊt	nghi ngờ
+theory	ˈθɪri	lý thuyết
+propose	prəˈpoʊz	đề nghị
+guess	ˈɡɛs	đoán
+basis	ˈbeɪsəs	cơ sở
+imagine	ˌɪˈmædʒən	tưởng tượng
+conclusion	kənˈkluʒən	kết luận
+memory	ˈmɛmɚi	trí nhớ, kỷ niệm
+object	ˈɑbdʒɛkt	đồ vật
+discover	dɪˈskʌvɚ	khám phá
+prefer	prəˈfɝ	thích hơn
+possibility	ˌpɑsəˈbɪləˌti	khả năng xảy ra
+nor	ˈnɔr	cũng không
+judge	ˈdʒʌdʒ	thẩm phán
+# Bài 31: Hành động và thao tác (1)
+up	ˈʌp	lên
+take	ˈteɪk	lấy
+give	ˈɡɪv	cho
+down	ˈdaʊn	xuống
+put	ˈpʊt	đặt vào
+off	ˈɔf	tắt, rời khỏi
+let	ˈlɛt	để cho
+keep	ˈkip	giữ lại
+turn	ˈtɝn	rẽ
+open	ˈoʊpən	mở
+hold	ˈhoʊld	giữ
+break	ˈbreɪk	phá vỡ
+cover	ˈkʌvɚ	bao phủ
+carry	ˈkæri	mang theo
+cut	ˈkʌt	cắt
+# Bài 32: Hành động và thao tác (2)
+step	ˈstɛp	bước chân
+draw	ˈdrɔ	vẽ
+kill	ˈkɪl	giết
+pick	ˈpɪk	chọn lựa
+drop	ˈdrɑp	đánh rơi
+press	ˈprɛs	báo chí, nhấn
+catch	ˈkætʃ	bắt lấy
+hit	ˈhɪt	đánh
+strike	ˈstraɪk	cuộc đình công
+release	riˈlis	phóng thích, phát hành
+pull	ˈpʊl	kéo
+touch	ˈtʌtʃ	chạm
+clean	ˈklin	sạch
+throw	ˈθroʊ	ném
+push	ˈpʊʃ	đẩy
+# Bài 33: Di chuyển và vận động
+go	ˈɡoʊ	đi
+come	ˈkʌm	đến
+leave	ˈliv	rời đi
+meet	ˈmit	gặp
+follow	ˈfɑloʊ	theo dõi
+bring	ˈbrɪŋ	mang
+move	ˈmuv	di chuyển
+stand	ˈstænd	đứng
+fall	ˈfɔl	rơi
+return	rɪˈtɝn	trở về
+walk	ˈwɔk	đi bộ
+stay	ˈsteɪ	ở lại
+sit	ˈsɪt	ngồi
+reach	ˈritʃ	đạt tới
+pass	ˈpæs	vượt qua, đỗ
+forward	ˈfɔrwɚd	về phía trước
+die	ˈdaɪ	chết
+rest	ˈrɛst	nghỉ ngơi
+arrive	ɚˈaɪv	đến nơi
+enter	ˈɛntɚ	nhập vào
+ready	ˈrɛdi	sẵn sàng
+cross	ˈkrɔs	băng qua
+# Bài 34: Thay đổi và phát triển (1)
+will	ˈwɪl	sẽ
+can	ˈkæn	có thể
+need	ˈnid	cần
+may	ˈmeɪ	tháng Năm
+change	ˈtʃeɪndʒ	thay đổi
+start	ˈstɑrt	khởi động
+become	bɪˈkʌm	trở thành
+end	ˈɛnd	phần kết
+begin	bɪˈɡɪn	bắt đầu
+build	ˈbɪld	xây dựng
+result	rɪˈzʌlt	kết quả
+happen	ˈhæpən	xảy ra
+process	ˈprɑˌsɛs	quá trình
+continue	kənˈtɪnju	tiếp tục
+effect	ɪˈfɛkt	tác động
+cause	ˈkɑz	nguyên nhân
+grow	ˈɡroʊ	lớn lên
+# Bài 35: Thay đổi và phát triển (2)
+stop	ˈstɑp	dừng lại
+develop	dɪˈvɛləp	phát triển
+development	dɪˈvɛləpmənt	sự phát triển
+future	ˈfjutʃɚ	tương lai
+remain	rɪˈmeɪn	còn lại
+create	kriˈeɪt	tạo ra
+appear	əˈpɪr	xuất hiện
+add	ˈæd	thêm vào
+activity	ækˈtɪvəti	hoạt động
+rise	ˈraɪz	tăng lên
+raise	ˈreɪz	nâng lên
+approach	əˈproʊtʃ	cách tiếp cận
+improve	ˌɪmˈpruv	cải thiện
+focus	ˈfoʊkəs	trọng tâm
+due	ˈdu	đến hạn, do
+effort	ˈɛfɚt	sự cố gắng
+complete	kəmˈplit	hoàn thành
+reduce	rəˈdus	giảm bớt
+# Bài 36: Thay đổi và phát triển (3)
+current	ˈkɝənt	dòng chảy
+prepare	priˈpɛr	chuẩn bị
+finish	ˈfɪnɪʃ	hoàn tất
+affect	əˈfɛkt	ảnh hưởng đến
+pause	ˈpɔz	tạm dừng
+growth	ˈɡroʊθ	tăng trưởng
+influence	ˈɪnfluəns	sức ảnh hưởng
+occur	əˈkɝ	diễn ra
+success	səkˈsɛs	sự thành công
+ability	əˈbɪləˌti	khả năng
+target	ˈtɑrɡət	đích nhắm
+fill	ˈfɪl	đổ đầy
+avoid	əˈvɔɪd	tránh
+reflect	rɪˈflɛkt	phản chiếu
+maintain	meɪnˈteɪn	duy trì
+extend	ɪkˈstɛnd	gia hạn
+replace	ˌriˈpleɪs	thay thế
+# Bài 37: Hợp tác và quan hệ (1)
+make	ˈmeɪk	làm cho
+try	ˈtraɪ	thử
+own	ˈoʊn	sở hữu
+help	ˈhɛlp	giúp đỡ
+must	ˈmʌst	phải
+group	ˈɡrup	nhóm
+offer	ˈɔfɚ	đưa ra
+support	səˈpɔrt	ủng hộ
+allow	əˈlaʊ	cho phép
+further	ˈfɝðɚ	xa hơn, thêm
+join	ˈdʒɔɪn	tham gia
+relationship	riˈleɪʃənˌʃɪp	mối quan hệ
+act	ˈækt	hành động
+opportunity	ˌɑpɚˈtunəti	thời cơ
+accord	əˈkɔrd	hòa hợp, thỏa thuận
+serve	ˈsɝv	phục vụ
+save	ˈseɪv	tiết kiệm
+demand	dɪˈmænd	đòi hỏi
+contact	ˈkɑnˌtækt	liên hệ
+apply	əˈplaɪ	nộp đơn
+manage	ˈmænədʒ	quản lý
+# Bài 38: Hợp tác và quan hệ (2)
+represent	ˌrɛprɪˈzɛnt	đại diện
+establish	ɪˈstæblɪʃ	thiết lập
+fail	ˈfeɪl	thất bại
+depend	dɪˈpɛnd	phụ thuộc
+achieve	əˈtʃiv	đạt được
+challenge	ˈtʃæləndʒ	thử thách
+link	ˈlɪŋk	đường liên kết
+seek	ˈsik	tìm kiếm mục tiêu
+agreement	əˈɡrimənt	thỏa thuận
+treat	ˈtrit	đối xử
+shall	ˈʃæl	sẽ (trang trọng)
+attend	əˈtɛnd	tham dự
+organize	ˈɔrɡəˌnaɪz	tổ chức, sắp xếp
+relation	riˈleɪʃən	mối liên hệ, quan hệ
+advance	ədˈvæns	tiến lên
+protect	prəˈtɛkt	bảo vệ
+encourage	ɛnˈkɝɪdʒ	khuyến khích
+operate	ˈɑpɚˌeɪt	vận hành
+perform	pɚˈfɔrm	thực hiện
+responsibility	riˌspɑnsəˈbɪləti	trách nhiệm
+proposal	prəˈpoʊzəl	đề án
+# Bài 39: Tính chất và trạng thái (1)
+more	ˈmɔr	nhiều hơn
+other	ˈʌðɚ	khác
+good	ˈɡʊd	tốt
+well	ˈwɛl	tốt, khỏe
+look	ˈlʊk	nhìn
+new	ˈnu	mới
+way	ˈweɪ	cách, đường đi
+much	ˈmʌtʃ	nhiều (không đếm được)
+many	ˈmɛni	nhiều (đếm được)
+life	ˈlaɪf	cuộc sống
+long	ˈlɔŋ	dài
+problem	ˈprɑbləm	vấn đề
+same	ˈseɪm	giống nhau
+great	ˈɡreɪt	tuyệt vời
+little	ˈlɪtəl	ít, nhỏ
+another	əˈnʌðɚ	một cái khác
+old	ˈoʊld	cũ, già
+high	ˈhaɪ	cao
+different	ˈdɪfɚənt	khác nhau
+# Bài 40: Tính chất và trạng thái (2)
+include	ˌɪnˈklud	bao gồm
+big	ˈbɪɡ	to lớn
+small	ˈsmɔl	nhỏ
+important	ˌɪmˈpɔrtənt	quan trọng
+under	ˈʌndɚ	ở dưới
+few	ˈfju	ít, một vài
+large	ˈlɑrdʒ	rộng lớn
+lead	ˈlɛd	dẫn dắt, dẫn đầu
+less	ˈlɛs	ít hơn
+form	ˈfɔrm	hình thành
+level	ˈlɛvəl	trình độ
+bad	ˈbæd	xấu, tệ
+able	ˈeɪbəl	có khả năng
+low	ˈloʊ	thấp
+possible	ˈpɑsəbəl	có thể
+hard	ˈhɑrd	cứng, khó khăn
+whole	ˈhoʊl	toàn bộ
+several	ˈsɛvrəl	một vài, nhiều
+light	ˈlaɪt	ánh sáng
+# Bài 41: Tính chất và trạng thái (3)
+bit	ˈbɪt	miếng nhỏ, một chút
+clear	ˈklɪr	rõ ràng
+involve	ˌɪnˈvɑlv	liên quan đến
+sound	ˈsaʊnd	âm thanh
+require	ˌriˈkwaɪɚ	yêu cầu
+general	ˈdʒɛnɚəl	chung, tổng quát
+easy	ˈizi	dễ
+short	ˈʃɔrt	ngắn, thấp
+situation	ˌsɪtʃuˈeɪʃən	tình huống
+major	ˈmeɪdʒɚ	chính, chủ yếu
+special	ˈspɛʃəl	đặc biệt (tính từ)
+main	ˈmeɪn	chính
+available	əˈveɪləbəl	có sẵn
+strong	ˈstrɔŋ	mạnh mẽ
+difficult	ˈdɪfəkəlt	khó
+detail	dɪˈteɪl	chi tiết
+nice	ˈnaɪs	tử tế, đẹp
+quality	ˈkwɑləti	chất lượng
+# Bài 42: Tính chất và trạng thái (4)
+common	ˈkɑmən	phổ biến
+personal	ˈpɝsɪnəl	cá nhân, riêng tư
+similar	ˈsɪməlɚ	tương tự
+fine	ˈfaɪn	ổn
+piece	ˈpis	mảnh, miếng
+poor	ˈpur	nghèo
+feature	ˈfitʃɚ	đặc điểm
+pretty	ˈprɪti	dễ thương, xinh
+contain	kənˈteɪn	chứa đựng
+necessary	ˈnɛsəˌsɛri	cần thiết
+various	ˈvɛriəs	khác nhau, đa dạng
+simple	ˈsɪmpəl	đơn giản
+medium	ˈmidiəm	trung bình
+fit	ˈfɪt	vừa vặn, phù hợp
+significant	səɡˈnɪfɪkənt	đáng kể
+lack	ˈlæk	sự thiếu hụt
+stuff	ˈstʌf	thứ, đồ đạc
+wide	ˈwaɪd	rộng
+advantage	ædˈvæntɪdʒ	lợi thế
+# Bài 43: Tính chất và trạng thái (5)
+popular	ˈpɑpjəlɚ	được ưa chuộng
+specific	spəˈsɪfɪk	cụ thể, rõ ràng
+beautiful	ˈbjutəfəl	xinh đẹp
+serious	ˈsɪriəs	nghiêm túc
+potential	pəˈtɛnʃəl	tiềm năng
+deep	ˈdip	sâu
+normal	ˈnɔrməl	bình thường
+positive	ˈpɑzətɪv	tích cực
+huge	ˈhjudʒ	khổng lồ
+style	ˈstaɪl	phong cách
+successful	səkˈsɛsfəl	thành công
+unclear	ənˈklɪr	không rõ ràng
+balance	ˈbæləns	cân bằng
+basic	ˈbeɪsɪk	cơ bản
+useful	ˈjusfəl	có ích
+previous	ˈpriviəs	trước đó
+dark	ˈdɑrk	tối
+fix	ˈfɪks	sửa
+shape	ˈʃeɪp	hình dạng
+# Bài 44: Mức độ và cách thức (1)
+very	ˈvɛri	rất
+just	ˈdʒʌst	chỉ, vừa mới
+could	ˈkʊd	có thể (quá khứ)
+now	ˈnaʊ	bây giờ
+then	ˈðɛn	sau đó
+only	ˈoʊnli	chỉ, duy nhất
+most	ˈmoʊst	hầu hết, nhất
+even	ˈivɪn	ngay cả
+such	ˈsʌtʃ	như vậy, như thế
+really	ˈrɪli	thực sự
+before	bɪˈfɔr	trước, trước khi
+still	ˈstɪl	vẫn
+never	ˈnɛvɚ	không bao giờ
+seem	ˈsim	dường như
+again	əˈɡɛn	lại
+always	ˈɔlˌweɪz	luôn luôn
+away	əˈweɪ	xa, đi khỏi
+far	ˈfɑr	xa
+once	ˈwʌns	một lần, một khi
+enough	ɪˈnʌf	đủ
+quite	ˈkwaɪt	khá
+often	ˈɔfən	thường xuyên
+# Bài 45: Mức độ và cách thức (2)
+actually	ˈækˌtʃuəli	thà, khá
+rather	ˈræðɚ	thực ra
+together	təˈɡɛðɚ	cùng nhau
+already	ɔlˈrɛdi	đã
+almost	ˈɔlˌmoʊst	gần như
+yet	ˈjɛt	chưa, vẫn
+ever	ˈɛvɚ	từng, bao giờ
+soon	ˈsun	sớm, chẳng bao lâu
+probably	ˈprɑbəˌbli	có lẽ, chắc là
+perhaps	pɚˈhæps	có lẽ, có thể là
+sometimes	səmˈtaɪmz	đôi khi
+especially	əˈspɛʃli	đặc biệt
+maybe	ˈmeɪbi	có thể là
+finally	ˈfaɪnəli	cuối cùng
+likely	ˈlaɪkli	có khả năng xảy ra
+certainly	ˈsɝtənli	chắc chắn
+instead	ˌɪnˈstɛd	thay vào đó
+usually	ˈjuʒəwəli	thường thường
+particularly	ˌpɑrˈtɪkjəlɚli	đặc biệt là
+simply	ˈsɪmpli	đơn giản là
+fast	ˈfæst	nhanh
+# Bài 46: Mức độ và cách thức (3)
+recently	ˈrisəntli	gần đây
+exactly	ɪɡˈzæktli	chính xác
+thus	ˈðʌs	do đó
+indeed	ˌɪnˈdid	thật vậy
+alone	əˈloʊn	một mình
+clearly	ˈklɪrli	rõ ràng
+below	bɪˈloʊ	bên dưới
+nearly	ˈnɪrli	gần như
+quickly	ˈkwɪkli	nhanh chóng
+beyond	bɪˈɑnd	vượt ra ngoài
+except	ɪkˈsɛpt	ngoại trừ
+tend	ˈtɛnd	có xu hướng
+generally	ˈdʒɛnɚəli	nhìn chung
+obviously	ˈɑbviəsli	hiển nhiên
+anyway	ˈɛniˌweɪ	dù sao
+throughout	θruˈaʊt	xuyên suốt
+completely	kəmˈplitli	hoàn toàn
+easily	ˈizəli	một cách dễ dàng
+ahead	əˈhɛd	phía trước, sắp tới
+yeah	ˈjæ	ừ
+immediately	ˌɪˈmiˌdiətli	ngay lập tức
+suddenly	ˈsʌdənli	đột nhiên
+# Bài 47: Từ nối và đại từ (1)
+the	ðə	mạo từ xác định
+be	ˈbi	thì, là, ở
+and	ənd	và
+of	ˈʌv	của
+to	ˈtu	đến, để
+a	ə	một
+in	ɪn	ở trong
+it	ˈɪt	nó
+you	ˈju	bạn, các bạn
+he	ˈhi	anh ấy
+for	ˈfɔr	cho, dành cho
+they	ˈðeɪ	họ
+not	ˈnɑt	không
+that	ˈðæt	rằng, đó
+we	ˈwi	chúng tôi, chúng ta
+on	ˈɑn	ở trên
+with	ˈwɪð	cùng với
+this	ˈðɪs	cái này
+i	ˈaɪ	tôi
+as	ˈæz	như, khi, với tư cách
+# Bài 48: Từ nối và đại từ (2)
+at	ˈæt	tại, ở
+she	ˈʃi	cô ấy
+but	ˈbʌt	nhưng
+from	ˈfrʌm	từ
+by	ˈbaɪ	qua, bởi, trước lúc
+or	ˈɔr	hoặc
+so	ˈsoʊ	vậy nên, rất
+all	ˈɔl	tất cả
+if	ˈɪf	nếu
+about	əˈbaʊt	về, khoảng
+which	ˈwɪtʃ	cái nào, mà
+there	ˈðɛr	ở đó
+who	ˈhu	ai
+when	ˈwɛn	khi
+what	ˈwʌt	cái gì
+some	ˈsʌm	một vài
+no	ˈnoʊ	không
+because	bɪˈkɔz	bởi vì
+than	ˈðæn	hơn (so sánh)
+also	ˈɔlsoʊ	cũng
+# Bài 49: Từ nối và đại từ (3)
+into	ˈɪntu	vào trong
+any	ˈɛni	bất kỳ
+where	ˈwɛr	ở đâu
+how	ˈhaʊ	như thế nào
+here	ˈhir	ở đây
+through	ˈθru	xuyên qua, thông qua
+too	ˈtu	quá
+both	ˈboʊθ	cả hai
+something	ˈsʌmθɪŋ	điều gì đó
+each	ˈitʃ	mỗi
+why	ˈwaɪ	tại sao
+while	ˈwaɪl	trong khi
+every	ˈɛvɚi	mỗi, mọi
+during	ˈdʊrɪŋ	trong suốt
+since	ˈsɪns	kể từ khi
+however	ˌhaʊˈɛvɚ	tuy nhiên
+though	ˈðoʊ	mặc dù
+yes	ˈjɛs	vâng, có
+until	ənˈtɪl	cho đến khi
+whether	ˈwɛðɚ	liệu, có hay không
+# Bài 50: Từ nối và đại từ (4)
+although	ˌɔlˈðoʊ	mặc dù, dù
+anything	ˈɛniˌθɪŋ	bất cứ điều gì
+nothing	ˈnʌθɪŋ	không có gì
+either	ˈiðɚ	một trong hai
+per	ˈpɝ	trong số, giữa
+everything	ˈɛvriˌθɪŋ	mọi thứ
+someone	ˈsʌmˌwʌn	ai đó
+himself	hɪmˈsɛlf	chính anh ấy
+themselves	ðɛmˈsɛlvz	chính họ
+therefore	ˈðɛrˌfɔr	do đó
+itself	ˌɪtˈsɛlf	chính nó
+everyone	ˈɛvriˌwʌn	mọi người
+myself	ˌmaɪˈsɛlf	chính tôi
+whatever	ˌwʌˈtɛvɚ	bất cứ cái gì
+anyone	ˈɛniˌwʌn	bất cứ ai
+despite	dɪˈspaɪt	bất chấp
+yourself	jɚˈsɛlf	chính bạn
+everybody	ˈɛvriˌbɑdi	tất cả mọi người
+somebody	ˈsʌmˌbɑdi	một người nào đó
+herself	hɚˈsɛlf	chính cô ấy
+# Bài 51: Từ khác
+food	ˈfud	thức ăn
+eat	ˈit	ăn
+drink	ˈdrɪŋk	uống
+oil	ˈɔɪl	dầu ăn
+restaurant	ˈrɛstɚˌɑnt	nhà hàng
+bear	ˈbɛr	con gấu
+animal	ˈænəməl	động vật
+plant	ˈplænt	thực vật
+tree	ˈtri	cái cây
+fish	ˈfɪʃ	cá
+dog	ˈdɔɡ	con chó
+character	ˈkɛrɪktɚ	tính cách, nhân vật
+behavior	bɪˈheɪvjɚ	hành vi
+fun	ˈfʌn	niềm vui

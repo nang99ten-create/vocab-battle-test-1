@@ -1,0 +1,209 @@
+/* ĐỐI KHÁNG: luật đánh (không vẽ gì). Dùng chung cho trình duyệt và tools/tests/dau-sim-test.cjs.
+ *
+ * Chạy 60 nhịp mỗi giây. Cùng trạng thái + cùng nút bấm => cùng kết quả trên mọi máy, nên chơi online chỉ cần
+ * gửi nút bấm cho nhau. Vì vậy trong file này KHÔNG dùng Math.random, Date, Math.sin/cos/pow.
+ * Trạng thái S chỉ gồm số và chuỗi để chép nhanh (clone) khi phải tua lại vì nút của đối thủ tới trễ.
+ *
+ * Tọa độ: x tính từ giữa sân (sang phải dương), y là độ cao so với mặt đất. Nhân vật cao khoảng 330.
+ */
+(function (root) {
+  'use strict';
+  const L = 1, R = 2, U = 4, D = 8, A = 16, B = 32, C = 64, X = 128, DASH = 256;
+  const WALL = 860, HP = 1000, EN = 100;
+
+  /* Đòn: s = nhịp bắt đầu trúng, e = nhịp hết trúng, d = cả đòn; rx = tầm với; h = [thấp, cao] vùng trúng;
+   * dm = sát thương; st = choáng; kb = đẩy lùi; up = hất lên; go = [từ, đến, tốc độ] lao tới. */
+  const MOVES = {
+    levi: {
+      a1: { s: 6, e: 9, d: 19, rx: 175, h: [90, 330], dm: 34, st: 17, kb: 5, next: 'a2', go: [2, 7, 5] },
+      a2: { s: 6, e: 9, d: 20, rx: 185, h: [90, 330], dm: 38, st: 18, kb: 5, next: 'a3', go: [2, 8, 6] },
+      a3: { s: 9, e: 13, d: 31, rx: 205, h: [60, 330], dm: 58, st: 26, kb: 11, up: 9, go: [3, 11, 7] },
+      ja: { s: 6, e: 18, d: 26, rx: 170, h: [-60, 260], dm: 46, st: 20, kb: 6 },
+      k: { s: 15, e: 15, d: 36, shot: { v: 15, w: 120, y: 190, hh: 90, dm: 62, st: 24, kb: 9, life: 100 }, cost: 12 },
+      c: { s: 8, e: 22, d: 44, rx: 175, h: [40, 330], cine: 'c', cost: 40, go: [7, 21, 21] },
+      u: { s: 30, e: 36, d: 74, rx: 900, h: [0, 420], cine: 'u', cost: 100, chip: 70 }
+    },
+    vexor: {
+      a1: { s: 6, e: 9, d: 19, rx: 180, h: [90, 330], dm: 32, st: 17, kb: 5, next: 'a2', go: [2, 7, 5] },
+      a2: { s: 7, e: 10, d: 21, rx: 190, h: [90, 330], dm: 38, st: 18, kb: 5, next: 'a3', go: [2, 8, 6] },
+      a3: { s: 10, e: 14, d: 32, rx: 215, h: [60, 330], dm: 60, st: 26, kb: 11, up: 9, go: [3, 12, 7] },
+      ja: { s: 6, e: 18, d: 26, rx: 175, h: [-60, 260], dm: 46, st: 20, kb: 6 },
+      k: { s: 13, e: 13, d: 34, shot: { v: 21, w: 110, y: 205, hh: 60, dm: 54, st: 22, kb: 8, life: 80 }, cost: 12 },
+      c: { s: 9, e: 23, d: 46, rx: 180, h: [40, 330], cine: 'c', cost: 40, go: [8, 22, 20] },
+      u: { s: 30, e: 36, d: 74, rx: 900, h: [0, 420], cine: 'u', cost: 100, chip: 70 }
+    }
+  };
+  /* Đoạn diễn khi liên kích / kết liễu trúng đích: d = độ dài, hit = [[nhịp, sát thương], ...], x = đối thủ ngã cách bao xa */
+  const CINE = {
+    levi: { c: { d: 158, x: 250, hit: [[8, 26], [26, 26], [45, 30], [70, 34], [112, 74]] }, u: { d: 318, x: 330, hit: [[104, 60], [128, 40], [150, 40], [172, 40], [232, 90], [262, 120]] } },
+    vexor: { c: { d: 164, x: 240, hit: [[10, 24], [34, 28], [62, 28], [88, 34], [120, 78]] }, u: { d: 330, x: 300, hit: [[112, 34], [128, 34], [146, 40], [168, 40], [188, 48], [256, 194]] } }
+  };
+  const SPEED = { levi: [5.4, 4.2], vexor: [5.2, 4.4] };
+
+  function fighter(ch, x, d) {
+    return { ch, x, y: 0, vx: 0, vy: 0, d, hp: HP, en: 30, st: 'idle', t: 0, mv: '', hit: 0, inv: 0, stun: 0, pv: 0, bf: 0, bt: 0, air: 0, cn: 0, cd: 0, kd: 0 };
+  }
+  function create(c0, c1) {
+    return { t: 0, n: 0, fz: 0, over: 0, win: -1, cine: null, f: [fighter(c0, -230, 1), fighter(c1, 230, -1)], pr: [] };
+  }
+  function clone(S) {
+    return { t: S.t, n: S.n, fz: S.fz, over: S.over, win: S.win, cine: S.cine && { ...S.cine }, f: [{ ...S.f[0] }, { ...S.f[1] }], pr: S.pr.map(p => ({ ...p })) };
+  }
+  const go = (f, st, mv) => { f.st = st; f.t = 0; f.mv = mv || ''; f.hit = 0; };
+  const free = f => f.st === 'idle' || f.st === 'walk' || f.st === 'block';
+  const abs = v => v < 0 ? -v : v;
+
+  function attack(f, k) {
+    const m = MOVES[f.ch][k];
+    if (m.cost) { if (f.en < m.cost) return false; f.en -= m.cost; }
+    go(f, 'atk', k); f.vx = 0; return true;
+  }
+  function wantMove(f, inp) {                       // nút vừa bấm -> đòn
+    const p = inp & ~f.pv;
+    let k = p & X ? 'u' : p & C ? 'c' : p & B ? 'k' : p & A ? 'a1' : p & DASH ? 'dash' : '';
+    if (k) { f.bf = k; f.bt = 9; } else if (f.bt > 0 && --f.bt === 0) f.bf = 0;
+  }
+  function hurt(S, i, o, m, ev) {                   // f[i] trúng đòn m của f[o]; trả về 1 nếu trúng, 2 nếu đỡ được
+    const f = S.f[i], g = S.f[o];
+    if (f.inv > 0 || f.st === 'down' || f.st === 'dead' || f.st === 'cine') return 0;
+    const dir = f.x >= g.x ? 1 : -1;
+    if (f.st === 'block' && f.d === -dir) {
+      const chip = m.chip || Math.round((m.dm || 30) * .12);
+      f.hp = Math.max(1, f.hp - chip); f.vx = dir * (m.kb || 8) * .8; f.stun = 10; f.t = 0; f.en = Math.min(EN, f.en + 4);
+      S.fz = 3; ev.push({ k: 'guard', i, o, dm: chip }); return 2;
+    }
+    if (m.cine) {
+      S.cine = { o, k: m.cine, t: 0, x: g.x, d: dir }; g.d = dir; f.d = -dir;
+      go(g, 'cine'); go(f, 'cine'); f.vx = f.vy = g.vx = g.vy = 0; g.y = 0; S.pr = [];
+      ev.push({ k: 'cine', i, o, c: m.cine }); return 1;
+    }
+    f.cn = f.st === 'hit' ? f.cn + 1 : 1;
+    const dm = Math.max(6, Math.round(m.dm * (f.cn > 3 ? .7 : 1)));
+    f.hp = Math.max(0, f.hp - dm); f.d = -dir; f.vx = dir * m.kb; f.stun = m.st;
+    go(f, 'hit'); f.kd = 0;
+    if (m.up || f.y > 0 || f.hp <= 0) { f.vy = m.up || 7; f.y = Math.max(f.y, 1); f.kd = 1; }
+    f.en = Math.min(EN, f.en + 5); g.en = Math.min(EN, g.en + 9);
+    S.fz = m.up ? 6 : 4;
+    ev.push({ k: 'hit', i, o, dm, big: m.up ? 1 : 0, n: f.cn, x: f.x, y: f.y }); return 1;
+  }
+
+  function stepCine(S, ev) {
+    const c = S.cine, a = S.f[c.o], v = S.f[1 - c.o], q = CINE[a.ch][c.k];
+    c.t++; a.t++; v.t++;
+    for (const [t, dm] of q.hit) if (c.t === t) { v.hp = Math.max(0, v.hp - dm); ev.push({ k: 'chit', i: 1 - c.o, o: c.o, dm, c: c.k, last: t === q.hit[q.hit.length - 1][0] ? 1 : 0 }); }
+    if (c.t < q.d) return;
+    const x = Math.max(-WALL, Math.min(WALL, c.x + c.d * q.x));
+    v.x = x; v.y = 0; a.x = Math.max(-WALL, Math.min(WALL, c.x)); a.y = 0; a.en = Math.min(EN, a.en + 6);
+    go(a, 'idle'); go(v, v.hp > 0 ? 'down' : 'dead'); v.kd = 0; v.inv = 60; S.cine = null;
+    if (v.hp <= 0 && !S.over) { S.over = 1; S.win = c.o; ev.push({ k: 'ko', o: c.o }); }
+  }
+
+  function stepF(S, i, inp, ev) {
+    const f = S.f[i], g = S.f[1 - i], [run, back] = SPEED[f.ch];
+    f.t++; if (f.inv > 0) f.inv--; if (f.cd > 0) f.cd--;
+    if (S.t % 18 === 0 && f.en < EN && !S.over) f.en++;
+    wantMove(f, inp);
+    if (S.over && f.st !== 'dead' && f.st !== 'hit' && f.st !== 'down' && f.y === 0) { if (f.st !== 'win') go(f, 'win'); f.vx = 0; f.pv = inp; return; }
+    const m = f.st === 'atk' ? MOVES[f.ch][f.mv] : null;
+
+    if (free(f) || f.st === 'jump') {
+      if (f.st !== 'jump' && f.stun <= 0) f.d = g.x >= f.x ? 1 : -1;
+      if (f.st === 'block' && f.stun > 0) { f.stun--; f.vx *= .82; }
+      else if (f.bf === 'dash' && f.cd <= 0) {
+        const dir = inp & L ? -1 : inp & R ? 1 : f.d;
+        if (f.st !== 'jump' || !f.air) { if (f.st === 'jump') { f.air = 1; f.vy = 2; } go(f, 'dash'); f.vx = dir * 17; f.kd = dir === f.d ? 0 : 1; f.cd = 26; f.bf = 0; f.bt = 0; ev.push({ k: 'dash', i }); }
+      } else if (f.bf && f.bf !== 'dash') {
+        const k = f.bf;
+        if (f.st === 'jump') { if (k === 'a1') { go(f, 'atk', 'ja'); f.bf = 0; f.bt = 0; } }
+        else if (attack(f, k)) { f.bf = 0; f.bt = 0; ev.push({ k: 'move', i, m: k }); }
+        else { ev.push({ k: 'noen', i }); f.bf = 0; f.bt = 0; }
+      } else if (f.st !== 'jump') {
+        if (inp & D) { if (f.st !== 'block') go(f, 'block'); f.vx = 0; }
+        else if (inp & U) { go(f, 'jump'); f.vy = 19; f.y = 1; f.air = 0; f.vx = inp & L ? -run : inp & R ? run : 0; ev.push({ k: 'jump', i }); }
+        else if (inp & (L | R) && (inp & (L | R)) !== (L | R)) { const s = inp & R ? 1 : -1; if (f.st !== 'walk') go(f, 'walk'); f.vx = s * (s === f.d ? run : back); }
+        else { if (f.st !== 'idle') go(f, 'idle'); f.vx = 0; }
+      } else if (inp & (L | R)) { const s = inp & R ? 1 : -1; f.vx += s * .35; if (f.vx > run) f.vx = run; if (f.vx < -run) f.vx = -run; }
+    } else if (f.st === 'dash') {
+      f.vx *= .92;
+      if (f.t >= 15) { go(f, f.y > 0 ? 'jump' : 'idle'); f.vx *= .3; }
+      else if (f.t > 6 && f.bf === 'a1' && f.y <= 0) { attack(f, 'a1'); f.bf = 0; f.bt = 0; ev.push({ k: 'move', i, m: 'a1' }); }
+    } else if (m) {
+      if (m.go && f.t >= m.go[0] && f.t <= m.go[1] && !(f.hit && f.mv !== 'c')) f.vx = f.d * m.go[2]; else if (f.y <= 0) f.vx *= .72;
+      if (m.shot && f.t === m.s) { S.pr.push({ id: ++S.n, o: i, ch: f.ch, x: f.x + f.d * 90, y: m.shot.y, v: f.d * m.shot.v, t: 0 }); ev.push({ k: 'shot', i }); }
+      if (m.rx && !f.hit && f.t >= m.s && f.t <= m.e) {
+        const dx = (g.x - f.x) * f.d, y0 = f.y + m.h[0], y1 = f.y + m.h[1];
+        if (dx > -40 && dx < m.rx && g.y + 300 > y0 && g.y < y1) { const r = hurt(S, 1 - i, i, m, ev); if (r) f.hit = r; if (S.cine) return; }
+      }
+      if (m.next && f.t >= m.e + 3 && f.bf === 'a1') { f.bf = 0; f.bt = 0; f.d = g.x >= f.x ? 1 : -1; attack(f, m.next); ev.push({ k: 'move', i, m: m.next }); }
+      else if (f.hit === 1 && f.t >= m.e + 2 && (f.bf === 'c' || f.bf === 'u' || f.bf === 'k') && f.y <= 0 && f.mv !== 'k') { const k = f.bf; if (attack(f, k)) ev.push({ k: 'move', i, m: k }); f.bf = 0; f.bt = 0; }
+      else if (f.t >= m.d && f.y <= 0) { go(f, 'idle'); f.vx = 0; }
+    } else if (f.st === 'hit') {
+      f.vx *= f.y > 0 ? .985 : .86;
+      if (f.y <= 0 && f.t > 2) { if (f.kd) { go(f, f.hp > 0 ? 'down' : 'dead'); f.inv = f.hp > 0 ? 58 : 0; ev.push({ k: 'fall', i }); if (f.hp <= 0 && !S.over) { S.over = 1; S.win = 1 - i; ev.push({ k: 'ko', o: 1 - i }); } } else if (f.t >= f.stun) { go(f, 'idle'); f.cn = 0; } }
+    } else if (f.st === 'down') {
+      f.vx *= .85;
+      if (f.t >= 46) { go(f, 'idle'); f.cn = 0; f.vx = 0; }
+    } else if (f.st === 'dead') f.vx *= .85;
+
+    f.x += f.vx;
+    if (f.y > 0 || f.vy > 0) {
+      f.y += f.vy; f.vy -= f.st === 'dash' ? .3 : 1.02;
+      if (f.y <= 0) { f.y = 0; f.vy = 0; if (f.st === 'jump' || (f.st === 'atk' && f.mv === 'ja')) { go(f, 'idle'); f.vx = 0; ev.push({ k: 'land', i }); } }
+    }
+    if (f.x > WALL) f.x = WALL; if (f.x < -WALL) f.x = -WALL;
+    f.pv = inp;
+  }
+
+  function step(S, in0, in1, ev) {                  // tiến một nhịp; ev nhận các sự kiện để phát tiếng, bắn tia lửa
+    S.t++;
+    if (S.cine) { stepCine(S, ev); S.f[0].pv = in0; S.f[1].pv = in1; return S; }
+    if (S.fz > 0) { S.fz--; wantMove(S.f[0], in0); wantMove(S.f[1], in1); S.f[0].pv = in0; S.f[1].pv = in1; return S; }
+    const first = S.t & 1;                          // đổi lượt xét để không ai được lợi
+    stepF(S, first, first ? in1 : in0, ev); if (S.cine) return S;
+    stepF(S, 1 - first, first ? in0 : in1, ev); if (S.cine) return S;
+    const a = S.f[0], b = S.f[1];
+    if (a.st !== 'down' && b.st !== 'down' && a.st !== 'dead' && b.st !== 'dead' && a.st !== 'dash' && b.st !== 'dash' && abs(a.y - b.y) < 200) {
+      const g = 92 - abs(a.x - b.x);
+      if (g > 0) { const s = a.x <= b.x ? -1 : 1; a.x += s * g / 2; b.x -= s * g / 2; if (a.x < -WALL) { b.x += -WALL - a.x; a.x = -WALL; } if (a.x > WALL) { b.x -= a.x - WALL; a.x = WALL; } if (b.x < -WALL) { a.x += -WALL - b.x; b.x = -WALL; } if (b.x > WALL) { a.x -= b.x - WALL; b.x = WALL; } }
+    }
+    for (const p of S.pr) {
+      p.t++; p.x += p.v;
+      const s = MOVES[p.ch].k.shot, i = 1 - p.o, f = S.f[i];
+      if (p.t > s.life || abs(p.x) > WALL + 200) { p.dead = 1; continue; }
+      if (abs(f.x - p.x) < 40 + s.w / 2 && f.y < p.y + s.hh && f.y + 300 > p.y - s.hh) {
+        const r = hurt(S, i, p.o, s, ev); if (r) { p.dead = 1; ev.push({ k: 'burst', x: p.x, y: p.y, ch: p.ch }); }
+      }
+    }
+    for (const p of S.pr) for (const q of S.pr) if (!p.dead && !q.dead && p.o < q.o && abs(p.x - q.x) < 80) { p.dead = q.dead = 1; ev.push({ k: 'burst', x: p.x, y: p.y, ch: p.ch }); ev.push({ k: 'burst', x: q.x, y: q.y, ch: q.ch }); }
+    if (S.pr.length) S.pr = S.pr.filter(p => !p.dead);
+    return S;
+  }
+  const sum = S => { let h = 7; for (const f of S.f) for (const v of [f.x, f.y, f.hp, f.en, f.t]) h = (Math.imul(h, 31) + Math.round(v * 8)) | 0; return h; };
+
+  /* Máy: trí thông minh trung bình. Có độ trễ phản xạ, thỉnh thoảng bỏ lỡ, thua nhiều thì đánh hăng hơn. */
+  function bot(i, rnd) {
+    let hold = 0, till = 0, react = 0, seen = '';
+    return S => {
+      const f = S.f[i], g = S.f[1 - i], dx = abs(g.x - f.x), to = g.x > f.x ? R : L, away = to === R ? L : R;
+      const hot = f.hp < g.hp - 180 ? .16 : f.hp > g.hp + 250 ? -.14 : 0;
+      const danger = (g.st === 'atk' && dx < 290) || S.pr.some(p => p.o !== i && abs(p.x - f.x) < 260 && (p.v > 0) === (f.x > p.x));
+      const key = danger ? g.st + g.mv + (S.t - g.t) : '';
+      if (danger && key !== seen) { seen = key; if (rnd() < .5 + hot) { react = S.t + 5 + Math.floor(rnd() * 7); } }
+      if (react && S.t >= react) { react = 0; if (rnd() < .22 && dx > 200) { hold = U | to; till = S.t + 4; } else { hold = D; till = S.t + 16 + Math.floor(rnd() * 14); } }
+      if (S.t < till) return hold;
+      const r = rnd(); let a = 0, n = 9 + Math.floor(rnd() * 13);
+      if (g.st === 'down' || g.inv > 25) { a = dx < 200 ? away : r < .5 ? 0 : to; }
+      else if (dx < 185) {
+        if (f.en >= 100 && r < .45 + hot) a = X; else if (f.en >= 40 && r < .24 + hot) a = C;
+        else if (r < .74 + hot) { a = A; n = 5; } else if (r < .86) a = away; else a = D;
+        if (f.st === 'atk' && f.hit === 1 && rnd() < .75) { a = A; n = 4; }
+      } else if (dx < 420) { a = f.en >= 40 && r < .16 + hot ? C : r < .28 ? DASH | to : r < .38 && f.en > 24 ? B : r < .46 ? U | to : r < .56 ? away : to; }
+      else { a = f.en >= 100 && r < .3 ? X : r < .3 && f.en > 24 ? B : r < .48 ? DASH | to : to; }
+      hold = a; till = S.t + (a & (A | B | C | X | DASH) ? 3 : n);
+      const out = a; if (a & (A | B | C | X | DASH)) { const h = hold; hold = h & (L | R); till = S.t + n; }
+      return out;
+    };
+  }
+  const api = { L, R, U, D, A, B, C, X, DASH, WALL, HP, EN, MOVES, CINE, create, clone, step, sum, bot };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.DAU = api;
+})(typeof window !== 'undefined' ? window : globalThis);

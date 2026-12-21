@@ -1,0 +1,211 @@
+# Bài 1: Con người và gia đình
+妻子	qī zǐ	người vợ
+丈夫	zhàng fu	người chồng
+奶奶	nǎi nai	bà nội
+小时候	xiǎo shí hou	lúc nhỏ
+爷爷	yé ye	ông nội
+姓	xìng	họ (tên)
+从小	cóng xiǎo	từ nhỏ
+女孩儿	nǚ hái r	cô bé
+小孩儿	xiǎo hái r	trẻ con
+男孩儿	nán hái r	cậu bé
+# Bài 2: Quần áo và ngoại hình
+跟	gēn	cùng, theo
+条	tiáo	sợi, con (lượng từ dài)
+颜色	yán sè	màu sắc
+红色	hóng sè	màu đỏ
+黑色	hēi sè	màu đen
+绿色	lǜ sè	màu xanh lá
+白色	bái sè	màu trắng
+裤子	kù zi	cái quần
+手表	shǒu biǎo	đồng hồ đeo tay
+书包	shū bāo	cặp sách
+# Bài 3: Đi lại và du lịch
+站	zhàn	đứng, trạm
+路	lù	con đường
+票	piào	vé
+路上	lù shang	trên đường
+机场	jī chǎng	sân bay
+旅游	lǚ yóu	du lịch
+地铁	dì tiě	tàu điện ngầm
+车站	chē zhàn	bến xe, nhà ga
+门票	mén piào	vé vào cửa
+机票	jī piào	vé máy bay
+打车	dǎ chē	bắt taxi
+公交车	gōng jiāo chē	xe buýt
+# Bài 4: Nơi chốn và phương hướng
+一起	yī qǐ	cùng nhau
+位	wèi	vị (lượng từ người)
+远	yuǎn	xa
+里面	lǐ miàn	bên trong, phía trong
+近	jìn	gần
+后面	hòu mian	phía sau, đằng sau
+外面	wài miàn	bên ngoài, ngoài kia
+左	zuǒ	bên trái, trái
+右	yòu	bên phải, phải
+旁边	páng biān	bên cạnh
+右边	yòu bian	bên phải, phía phải
+左边	zuǒ bian	bên trái, phía trái
+# Bài 5: Cảm xúc
+啊	a	a, à (cảm thán)
+希望	xī wàng	hy vọng
+笑	xiào	cười
+快乐	kuài lè	vui vẻ, hạnh phúc
+疼	téng	đau
+不好意思	bù hǎo yì si	ngại, xin lỗi
+爱好	ài hào	sở thích
+没意思	méi yì si	chán, vô vị
+# Bài 6: Suy nghĩ và ý kiến
+这样	zhè yàng	như thế này
+可能	kě néng	có thể, có lẽ
+那么	nà me	vậy thì, như thế
+事情	shì qing	sự việc
+错	cuò	sai
+懂	dǒng	hiểu
+记得	jì de	nhớ
+那样	nà yàng	như thế kia
+意思	yì si	ý nghĩa
+忘	wàng	quên
+考	kǎo	thi, kiểm tra
+# Bài 7: Di chuyển và vận động
+过	guò	qua, đã từng
+出	chū	ra
+走	zǒu	đi, đi bộ
+起来	qǐ lai	đứng dậy, dậy
+别	bié	đừng, khác
+进	jìn	vào, tiến
+回来	huí lai	quay về (đây)
+下来	xià lai	xuống đây
+过来	guò lái	lại đây
+往	wǎng	hướng tới, về phía
+飞	fēi	bay
+下去	xià qù	xuống dưới (đi)
+运动	yùn dòng	vận động, thể thao
+回去	huí qu	quay về (đó)
+进来	jìn lái	vào đây
+游	yóu	bơi, du ngoạn
+出门	chū mén	ra khỏi nhà
+上来	shàng lái	lên đây
+走路	zǒu lù	đi bộ
+出国	chū guó	ra nước ngoài
+跑步	pǎo bù	chạy bộ
+# Bài 8: Tính chất và trạng thái
+但是	dàn shì	nhưng mà
+快	kuài	nhanh
+这么	zhè me	như thế này, đến thế
+长	cháng	dài	常
+高	gāo	cao
+虽然	suī rán	tuy, mặc dù
+出去	chū qù	ra ngoài
+坏	huài	hỏng, xấu
+进去	jìn qù	vào trong
+上去	shàng qù	lên trên (đi)
+舒服	shū fu	dễ chịu, thoải mái
+有意思	yǒu yì si	thú vị
+晴	qíng	trời nắng, quang
+# Bài 9: Mức độ và cách thức
+就	jiù	thì, liền, ngay
+但	dàn	nhưng
+已经	yǐ jīng	đã, rồi
+最	zuì	nhất
+还是	hái shi	hay là, vẫn
+经常	jīng cháng	thường xuyên
+下面	xià miàn	bên dưới
+有时	yǒu shí	có lúc
+快要	kuài yào	sắp, sắp sửa
+# Bài 10: Từ khác (1)
+手	shǒu	bàn tay
+头	tóu	cái đầu
+面	miàn	mặt, mì
+药	yào	thuốc
+身体	shēn tǐ	cơ thể, sức khỏe
+眼睛	yǎn jing	con mắt
+药店	yào diàn	hiệu thuốc
+肉	ròu	thịt
+酒店	jiǔ diàn	khách sạn
+咖啡	kā fēi	cà phê
+绿茶	lǜ chá	trà xanh
+饭馆	fàn guǎn	quán ăn
+奶茶	nǎi chá	trà sữa
+红茶	hóng chá	hồng trà
+门	mén	cửa
+楼	lóu	tầng, tòa nhà
+床	chuáng	cái giường
+笔	bǐ	cây bút
+# Bài 11: Từ khác (2)
+门口	mén kǒu	cửa ra vào
+洗手间	xǐ shǒu jiān	nhà vệ sinh
+时	shí	lúc, giờ
+正	zhèng	đang, chính
+过去	guò qù	đi qua, quá khứ
+生日	shēng rì	sinh nhật
+前面	qián miàn	phía trước, đằng trước
+一会儿	yī huì r	một lát
+过年	guò nián	đón Tết
+次	cì	lần (lượng từ)
+打	dǎ	đánh, chơi, gọi
+间	jiān	gian (phòng), giữa
+万	wàn	vạn, mười nghìn
+个子	gè zi	vóc người, chiều cao
+等	děng	đợi
+准备	zhǔn bèi	chuẩn bị
+考试	kǎo shì	kỳ thi, thi
+高中	gāo zhōng	trường cấp ba
+# Bài 12: Từ khác (3)
+教室	jiào shì	phòng học
+开学	kāi xué	khai giảng
+让	ràng	để, cho phép
+得	de	được, đến mức (trợ từ)	的
+比	bǐ	so với
+网上	wǎng shàng	trên mạng
+商场	shāng chǎng	trung tâm thương mại
+阴	yīn	âm u, râm
+花	huā	hoa, tiêu (tiền)
+跑	pǎo	chạy
+离	lí	cách, rời
+鱼	yú	con cá
+名	míng	tên, danh
+不错	bù cuò	không tệ, đúng
+介绍	jiè shào	giới thiệu
+上面	shàng miàn	bên trên
+词	cí	từ (ngôn ngữ)
+题	tí	câu hỏi, đề
+姓名	xìng míng	họ tên
+# Bài 13: Từ khác (4)
+画	huà	vẽ
+跳舞	tiào wǔ	nhảy múa
+本子	běn zi	quyển vở
+球	qiú	quả bóng
+班	bān	lớp, ca
+足球	zú qiú	bóng đá
+篮球	lán qiú	bóng rổ
+游泳	yóu yǒng	bơi lội
+地	de	một cách (trợ từ trạng ngữ)	的
+周	zhōu	tuần, chu
+鸟	niǎo	con chim
+上网	shàng wǎng	lên mạng
+告诉	gào su	nói cho biết
+外国	wài guó	nước ngoài
+教	jiāo	dạy	交
+着	zhe	đang, trạng thái tiếp diễn
+拿	ná	cầm, lấy
+动	dòng	động, chuyển động
+# Bài 14: Từ khác (5)
+包	bāo	túi, bao, gói
+打开	dǎ kāi	mở ra
+洗	xǐ	rửa, giặt
+踢	tī	đá (bóng)
+开始	kāi shǐ	bắt đầu
+出来	chū lái	ra đây
+完	wán	xong, hết
+累	lèi	mệt
+慢	màn	chậm
+送	sòng	tặng, tiễn
+帮	bāng	giúp
+帮忙	bāng máng	giúp đỡ (việc)
+自己	zì jǐ	tự mình, bản thân
+从	cóng	từ (điểm bắt đầu)
+因为	yīn wèi	bởi vì
+所以	suǒ yǐ	cho nên
+为什么	wèi shén me	tại sao
+每	měi	mỗi

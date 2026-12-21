@@ -1,0 +1,312 @@
+# Bài 1: Con người và gia đình
+家	jiā	nhà, gia đình
+孩子	hái zi	đứa trẻ, con cái
+朋友	péng you	bạn bè
+女	nǚ	nữ
+妈妈	mā ma	mẹ
+先生	xiān sheng	ông, ngài
+儿子	ér zi	con trai
+女儿	nǚ ér	con gái
+爸爸	bà ba	bố
+姐姐	jiě jie	chị gái
+家人	jiā rén	người nhà
+哥哥	gē ge	anh trai
+妹妹	mèi mei	em gái
+女士	nǚ shì	quý bà, cô
+弟弟	dì di	em trai
+女朋友	nǚ péng you	bạn gái
+男朋友	nán péng you	bạn trai
+小朋友	xiǎo péng yǒu	bạn nhỏ, trẻ em
+汉字	hàn zì	chữ Hán
+# Bài 2: Ăn uống
+吧	ba	nhé, đi (trợ từ cuối câu)
+年	nián	năm
+吃	chī	ăn
+喝	hē	uống
+菜	cài	rau, món ăn
+饭	fàn	cơm, bữa ăn
+茶	chá	trà
+好吃	hǎo chī	ngon
+苹果	píng guǒ	quả táo
+牛奶	niú nǎi	sữa bò
+水果	shuǐ guǒ	trái cây
+晚饭	wǎn fàn	bữa tối
+饭店	fàn diàn	khách sạn, nhà hàng
+面包	miàn bāo	bánh mì
+超市	chāo shì	siêu thị
+午饭	wǔ fàn	bữa trưa
+做饭	zuò fàn	nấu cơm
+早饭	zǎo fàn	bữa sáng
+米饭	mǐ fàn	cơm trắng
+饺子	jiǎo zi	sủi cảo
+包子	bāo zi	bánh bao
+面条儿	miàn tiáo r	mì sợi
+# Bài 3: Thời gian
+天	tiān	trời, ngày
+时候	shí hou	lúc, khi
+时间	shí jiān	thời gian
+今天	jīn tiān	hôm nay
+岁	suì	tuổi
+小时	xiǎo shí	tiếng, giờ đồng hồ
+早	zǎo	sớm, chào buổi sáng
+分钟	fēn zhōng	phút (khoảng thời gian)
+明天	míng tiān	ngày mai
+晚上	wǎn shang	buổi tối
+昨天	zuó tiān	hôm qua
+晚	wǎn	muộn, tối
+下午	xià wǔ	buổi chiều
+今年	jīn nián	năm nay
+去年	qù nián	năm ngoái
+早上	zǎo shang	buổi sáng
+星期	xīng qī	tuần, thứ
+上午	shàng wǔ	buổi sáng (trước trưa)
+明年	míng nián	sang năm
+中午	zhōng wǔ	buổi trưa
+白天	bái tiān	ban ngày
+星期天	Xīng qī tiān	chủ nhật
+星期日	Xīng qī rì	chủ nhật (cách nói khác)
+# Bài 4: Số lượng và đo lường
+个	gè	cái, chiếc (lượng từ)
+和	hé	và, với
+一	yī	một
+多	duō	nhiều
+两	liǎng	hai (dùng với lượng từ)
+太	tài	quá, lắm
+三	sān	số ba
+件	jiàn	chiếc, việc (lượng từ)
+四	sì	số bốn
+块	kuài	tệ (tiền), miếng
+多少	duō shǎo	bao nhiêu
+五	wǔ	số năm
+二	èr	số hai
+半	bàn	một nửa
+元	yuán	đồng (tiền tệ)
+六	liù	số sáu
+十	shí	số mười
+七	qī	số bảy
+一半	yī bàn	một nửa (phần)
+千	qiān	nghìn
+九	jiǔ	số chín
+百	bǎi	trăm
+零	líng	số không
+# Bài 5: Nơi chốn và phương hướng
+都	dōu	đều
+后	hòu	sau, phía sau
+前	qián	trước, phía trước
+东西	dōng xi	đồ vật
+正在	zhèng zài	đang
+外	wài	bên ngoài, ngoài
+那里	nà li	ở đó, chỗ kia
+边	biān	bên, cạnh
+这边	zhè biān	bên này
+外边	wài bian	bên ngoài, phía ngoài
+# Bài 6: Trường học và học tập
+学校	xué xiào	trường học
+学	xué	học
+学生	xué sheng	học sinh
+学习	xué xí	học tập
+老师	lǎo shī	thầy cô giáo
+大学	dà xué	trường đại học
+第	dì	thứ (số thứ tự)
+课	kè	bài học, tiết học
+同学	tóng xué	bạn học
+上学	shàng xué	đi học, đến trường
+上课	shàng kè	lên lớp, vào học
+读书	dú shū	đọc sách, học
+小学	xiǎo xué	trường tiểu học
+中学	zhōng xué	trường trung học
+大学生	dà xué shēng	sinh viên đại học
+书店	shū diàn	hiệu sách
+下课	xià kè	tan học, hết tiết
+小学生	xiǎo xué shēng	học sinh tiểu học
+中学生	zhōng xué shēng	học sinh trung học
+# Bài 7: Thiên nhiên và thời tiết
+月	yuè	tháng, mặt trăng
+水	shuǐ	nước
+日	rì	ngày, mặt trời
+热	rè	nóng
+冷	lěng	lạnh
+天气	tiān qì	thời tiết
+雨	yǔ	mưa
+雪	xuě	tuyết
+那边	nà bian	bên kia, đằng kia
+下雨	xià yǔ	trời mưa, mưa rơi
+# Bài 8: Cảm xúc
+爱	ài	yêu, thích
+喜欢	xǐ huan	thích
+听	tīng	nghe
+号	hào	số, ngày (trong tháng)
+忙	máng	bận
+高兴	gāo xìng	vui vẻ, vui mừng
+对不起	duì bu qǐ	xin lỗi
+好听	hǎo tīng	hay (nghe)
+# Bài 9: Giao tiếp và ngôn ngữ
+呢	ne	thế, nhỉ (trợ từ hỏi)
+问题	wèn tí	vấn đề, câu hỏi
+叫	jiào	gọi, tên là
+请	qǐng	mời, xin
+问	wèn	hỏi
+写	xiě	viết
+电话	diàn huà	điện thoại
+们	men	những (chỉ số nhiều)
+谢谢	xiè xie	cảm ơn
+书	shū	sách
+名字	míng zi	tên
+手机	shǒu jī	điện thoại di động
+说话	shuō huà	nói chuyện
+字	zì	chữ
+读	dú	đọc
+打电话	dǎ diàn huà	gọi điện thoại
+再见	zài jiàn	tạm biệt
+听见	tīng jiàn	nghe thấy
+请问	qǐng wèn	xin hỏi
+中文	Zhōng wén	tiếng Trung (chữ viết)
+汉语	Hàn yǔ	tiếng Hán
+不客气	bù kè qi	đừng khách sáo
+# Bài 10: Suy nghĩ và ý kiến
+在	zài	ở, tại
+要	yào	muốn, cần
+会	huì	biết, sẽ
+对	duì	đúng, đối với
+想	xiǎng	nghĩ, muốn, nhớ
+那	nà	kia, đó
+看	kàn	nhìn, xem
+点	diǎn	điểm, giờ (đồng hồ)
+知道	zhī dào	biết
+事	shì	việc
+找	zhǎo	tìm
+觉得	jué de	cảm thấy, cho rằng
+不要	bù yào	đừng
+认识	rèn shi	quen biết
+看见	kàn jiàn	nhìn thấy
+没关系	méi guān xi	không sao
+哪些	nǎ xiē	những cái nào
+# Bài 11: Di chuyển và vận động
+到	dào	đến, tới
+来	lái	đến, lại đây
+去	qù	đi (đến)
+见	jiàn	gặp, thấy
+回	huí	về, trở về
+住	zhù	ở, sống
+休息	xiū xi	nghỉ ngơi
+生病	shēng bìng	bị ốm
+# Bài 12: Tính chất và trạng thái
+的	de	của (trợ từ)
+我	wǒ	tôi
+不	bù	không
+他	tā	anh ấy
+这	zhè	này, đây
+好	hǎo	tốt, khỏe
+上	shàng	trên, lên
+大	dà	to, lớn
+小	xiǎo	nhỏ, bé
+新	xīn	mới
+少	shǎo	ít
+些	xiē	một vài, những
+漂亮	piào liang	đẹp, xinh đẹp
+八	bā	số tám
+好看	hǎo kàn	đẹp, hay (xem)
+便宜	pián yi	rẻ
+一点儿	yī diǎn r	một chút
+# Bài 13: Mức độ và cách thức
+有	yǒu	có
+也	yě	cũng
+很	hěn	rất
+没有	méi yǒu	không có, chưa
+真	zhēn	thật
+现在	xiàn zài	bây giờ
+再	zài	lại, lần nữa
+只	zhǐ	chỉ
+非常	fēi cháng	vô cùng, rất
+有点儿	yǒu diǎn r	hơi, có chút
+# Bài 14: Từ nối và đại từ (1)
+了	le	rồi (trợ từ hoàn thành)
+是	shì	là
+你	nǐ	bạn, anh, chị
+我们	wǒ men	chúng tôi, chúng ta
+她	tā	cô ấy
+给	gěi	cho
+他们	tā men	họ, bọn họ
+什么	shén me	cái gì
+吗	ma	không? (trợ từ hỏi)
+它	tā	nó
+你们	nǐ men	các bạn
+怎么	zěn me	thế nào, tại sao
+这些	zhè xiē	những ... này
+谁	shéi	ai
+一些	yī xiē	một số, một ít
+# Bài 15: Từ nối và đại từ (2)
+大家	dà jiā	mọi người
+这里	zhè lǐ	ở đây
+那些	nà xiē	những ... kia
+您	nín	ngài, ông, bà (lịch sự)
+有些	yǒu xiē	có một số, hơi
+哪	nǎ	nào
+哪里	nǎ lǐ	ở đâu
+它们	tā men	chúng nó
+她们	tā men	các cô ấy
+有的	yǒu de	có cái, có người
+喂	wéi	a lô, này	围
+怎么样	zěn me yàng	thế nào, ra sao
+这儿	zhè r	ở đây (khẩu ngữ)
+哪儿	nǎ r	ở đâu (khẩu ngữ)
+那儿	nà r	ở đó (khẩu ngữ)
+# Bài 16: Từ khác (1)
+睡	shuì	ngủ
+医院	yī yuàn	bệnh viện
+口	kǒu	miệng, nhân khẩu
+病	bìng	bệnh, ốm
+医生	yī shēng	bác sĩ
+看病	kàn bìng	khám bệnh
+几	jǐ	mấy, vài
+睡觉	shuì jiào	ngủ, đi ngủ
+房间	fáng jiān	căn phòng
+起床	qǐ chuáng	thức dậy
+桌子	zhuō zi	cái bàn
+椅子	yǐ zi	cái ghế
+杯子	bēi zi	cái cốc, cái ly
+里	lǐ	bên trong
+穿	chuān	mặc, đi (giày)
+中国	Zhōng guó	Trung Quốc
+衣服	yī fu	quần áo
+车	chē	xe
+店	diàn	cửa hàng, tiệm
+# Bài 17: Từ khác (2)
+飞机	fēi jī	máy bay
+开车	kāi chē	lái xe
+出租车	chū zū chē	xe taxi
+火车	huǒ chē	tàu hỏa
+工作	gōng zuò	công việc, làm việc
+公司	gōng sī	công ty
+上班	shàng bān	đi làm
+还	hái	vẫn, còn
+钱	qián	tiền
+买	mǎi	mua
+卖	mài	bán
+贵	guì	đắt
+商店	shāng diàn	cửa hàng
+本	běn	quyển, cuốn (lượng từ)
+男	nán	nam
+狗	gǒu	con chó
+猫	māo	con mèo
+鸡蛋	jī dàn	trứng gà
+# Bài 18: Từ khác (3)
+好玩儿	hǎo wán r	vui, thú vị (để chơi)
+玩	wán	chơi
+电影	diàn yǐng	phim điện ảnh
+歌	gē	bài hát
+电视	diàn shì	ti vi
+唱	chàng	hát
+电影院	diàn yǐng yuàn	rạp chiếu phim
+电脑	diàn nǎo	máy tính
+国	guó	đất nước
+人	rén	người
+下	xià	dưới, xuống
+开	kāi	mở, lái (xe)
+坐	zuò	ngồi
+能	néng	có thể, năng lực
+可以	kě yǐ	có thể, được
+下班	xià bān	tan làm
+说	shuō	nói
+做	zuò	làm
+分	fēn	phút, chia

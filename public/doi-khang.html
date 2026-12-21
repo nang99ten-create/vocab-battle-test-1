@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Đối kháng - Đấu Trí Từ Vựng</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#140d1f">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="stylesheet" href="/giao-dien.css">
+<style>
+html,body{height:100%;overflow:hidden;touch-action:none;overscroll-behavior:none}
+body{display:flex;flex-direction:column;background:#0e0915;-webkit-user-select:none;user-select:none}
+#khung{position:relative;margin:auto;width:min(100vw,calc(100dvh*16/9));aspect-ratio:16/9;overflow:hidden;background:#0b0711 url(/sprites/dau/bg_01.webp) 50% 100%/cover}
+#san{width:100%;height:100%;display:block}
+body:not(.dau) #san,body:not(.dau) #hud,body:not(.dau) #nut{visibility:hidden}
+#hud{position:absolute;inset:0;pointer-events:none;font-size:clamp(9px,1.5cqw,19px)}#khung{container-type:inline-size}
+.ben{position:absolute;top:2.2%;width:42.5%;display:grid;grid-template-columns:auto 1fr;column-gap:.7em}.ben.p{right:1.6%;direction:rtl}.ben.t{left:1.6%}
+.ben>*{direction:ltr}.mat{grid-row:1/4;width:4.6em;height:4.6em;border-radius:50%;overflow:hidden;border:.16em solid var(--vang);background:#22172f;box-shadow:0 .2em .7em #000a}
+.mat img{width:150%;margin-left:-18%;margin-top:4%}.p .mat img{transform:scaleX(-1)}
+.ten{font:800 1.2em/1.2 var(--tit);color:var(--nga);text-shadow:0 2px 4px #000}.p .ten,.p .cb{text-align:right}
+.mau{position:relative;height:1.35em;background:#1a0f16;border:.14em solid var(--vang);overflow:hidden;clip-path:polygon(0 0,100% 0,calc(100% - .8em) 100%,0 100%)}.p .mau{clip-path:polygon(0 0,100% 0,100% 100%,.8em 100%)}
+.mau i{position:absolute;inset:0;transform-origin:0 0;will-change:transform}.p .mau i,.p .nl i{transform-origin:100% 0}
+.mau .g{background:#f1d9a0}.mau .h{background:linear-gradient(#ff8a62,#d2303d 55%,#8d1730)}
+.nl{position:relative;height:.62em;width:72%;margin-top:.3em;background:#150f20;border:.1em solid #8c7446;overflow:hidden}.p .nl{margin-left:auto}
+.nl i{position:absolute;inset:0;transform-origin:0 0;background:linear-gradient(90deg,#2f8fb0,#66e0ee)}.nl.day i{background:linear-gradient(90deg,#e6a93b,#fff0b8);animation:dayn .7s infinite alternate}@keyframes dayn{to{filter:brightness(1.35)}}
+.nl.thieu{animation:thieu .3s 2}@keyframes thieu{50%{border-color:#ff5b5b;translate:.3em 0}}
+.cb{position:absolute;top:6.2em;font:800 1.7em var(--tit);color:#ffd873;text-shadow:0 2px 0 #3a1420,0 0 12px #000;opacity:0}.t .cb{left:0}.p .cb{right:0}.cb.hien{animation:cb 1.2s}@keyframes cb{0%{opacity:0;scale:1.7}12%,70%{opacity:1;scale:1}to{opacity:0}}
+#hieu{position:absolute;left:0;right:0;top:34%;text-align:center;font:800 5em/1 var(--tit);color:#fff3d4;text-shadow:0 .04em 0 #7b1c2c,0 0 .4em #000;opacity:0;transition:opacity .25s}#hieu.hien{opacity:1;animation:hieu .35s}@keyframes hieu{from{scale:2.1}}
+#mang{position:absolute;bottom:1%;left:50%;translate:-50% 0;font-size:.85em;color:#d9cbe6cc}
+#dung{position:absolute;left:50%;translate:-50% 0;top:2%;pointer-events:auto;width:44px;height:44px;border-radius:50%;border:2px solid var(--vang);background:#1b1226d9;color:var(--nga);font:700 15px var(--chu);cursor:pointer}
+#nut{position:fixed;inset:auto 0 0 0;height:190px;pointer-events:auto;touch-action:none;display:none;z-index:5}
+.nb{position:absolute;display:grid;place-items:center;border-radius:50%;border:2px solid #f0d08a99;background:#21162fb8;color:var(--nga);font:700 13px/1.1 var(--chu);text-align:center}
+.nb.an{background:#e3b75ecc;color:#201404;scale:.95}.nb.co{border-color:#ffe28f;box-shadow:0 0 16px #ffcf5a}.nb:not(.co).can{opacity:.5}
+@media(pointer:coarse){#nut{display:block}body.dau #khung{margin-top:0}}
+@media(pointer:coarse) and (orientation:landscape){#khung{margin:auto!important}#nut{height:62vh}}
+.man{position:fixed;inset:0;overflow:auto;touch-action:pan-y;display:grid;place-items:center;padding:max(14px,env(safe-area-inset-top)) 16px max(18px,env(safe-area-inset-bottom));z-index:9;background:linear-gradient(#120b1cb3,#120b1cf2)}.man[hidden]{display:none}
+.bang{width:min(100%,720px)}
+.nvs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.nv{position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:clamp(170px,38vh,290px);padding:10px 12px;overflow:hidden;border:2px solid #6d5a86;border-radius:4px;background:#1d142b;color:var(--nga);text-align:left;cursor:pointer;font:inherit}
+.nv img{position:absolute;height:132%;left:50%;top:5%;translate:-50% 0;transition:scale .25s}.nv[aria-pressed=true] img{scale:1.05}
+.nv[aria-pressed=true]{border-color:var(--vang);box-shadow:0 0 0 2px #e3b75e55,0 10px 30px #0009}.nv.levi{background:linear-gradient(#17405a,#101a2c)}.nv.vexor{background:linear-gradient(#4b1c4f,#1d0f24)}
+.nv b,.nv span{position:relative;text-shadow:0 1px 6px #000,0 0 3px #000}.nv b{font:800 21px/1.1 var(--tit)}.nv span{font-size:13px}.nv::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#0d0814e8)}.nv b,.nv span{z-index:1}
+#vao{display:flex;gap:8px;margin-top:10px}#vao input{flex:1;text-transform:uppercase}
+.phim{display:flex;flex-wrap:wrap;gap:4px 14px;margin:12px 0 0;font-size:14px;color:#cfc2dc}.phim b{color:var(--vang)}
+#tai{margin-top:12px}#tai div{height:8px;background:var(--vang);transform-origin:0 0;transform:scaleX(0)}#tai span{font-size:14px}
+#loi{min-height:1.4em;color:#ff9d8f;margin:8px 0 0;font-weight:600}
+#ma{font:800 54px/1 var(--tit);color:var(--vang);letter-spacing:.12em;margin:6px 0 12px}
+#ket .bang{text-align:center}#kqa{height:min(38vh,300px)}
+@media(pointer:coarse){.phim{display:none}}@media(max-height:480px){.nv{height:46vh}.man{place-items:start center}.phim{display:none}}
+</style></head><body>
+<div id="khung"><canvas id="san" width="1280" height="720"></canvas>
+ <div id="hud">
+  <div class="ben t"><div class="mat"><img id="m0" alt=""></div><div class="ten" id="t0"></div><div class="mau"><i class="g" id="g0"></i><i class="h" id="h0"></i></div><div class="nl" id="e0"><i></i></div><div class="cb" id="c0"></div></div>
+  <div class="ben p"><div class="mat"><img id="m1" alt=""></div><div class="ten" id="t1"></div><div class="mau"><i class="g" id="g1"></i><i class="h" id="h1"></i></div><div class="nl" id="e1"><i></i></div><div class="cb" id="c1"></div></div>
+  <button id="dung" aria-label="Tạm dừng">II</button><div id="hieu"></div><div id="mang"></div>
+ </div></div>
+<div id="nut" aria-hidden="true">
+ <div class="nb" data-k="1" style="left:14px;bottom:44px;width:66px;height:66px">Trái</div><div class="nb" data-k="2" style="left:124px;bottom:44px;width:66px;height:66px">Phải</div>
+ <div class="nb" data-k="4" style="left:70px;bottom:104px;width:62px;height:62px">Nhảy</div><div class="nb" data-k="8" style="left:72px;bottom:8px;width:58px;height:58px">Đỡ</div>
+ <div class="nb" data-k="16" style="right:14px;bottom:20px;width:84px;height:84px;font-size:16px">Đánh</div><div class="nb" data-k="32" style="right:106px;bottom:10px;width:62px;height:62px">Phóng</div>
+ <div class="nb" data-k="256" style="right:100px;bottom:80px;width:56px;height:56px">Lướt</div><div class="nb can" id="bC" data-k="64" style="right:18px;bottom:112px;width:62px;height:62px">Liên kích</div><div class="nb can" id="bX" data-k="128" style="right:88px;bottom:140px;width:58px;height:58px">Kết liễu</div>
+</div>
+<section class="man" id="sanh"><div class="bang the"><a class="lui" href="/">Về trang chủ</a><h1>Đối kháng</h1><p>Chọn nhân vật, rồi đánh với máy hoặc rủ bạn đấu online.</p>
+ <div class="nvs"><button class="nv levi" data-c="levi"><img src="/sprites/dau/dung-levi.webp" alt=""><b>Levi Hydrosmind</b><span>Phóng cá chép nước, gọi rồng biển</span></button><button class="nv vexor" data-c="vexor"><img src="/sprites/dau/dung-vexor.webp" alt=""><b>Vexor</b><span>Phóng kim, giật dây rối</span></button></div>
+ <div class="hang"><button class="nut chinh" id="may">Đánh với máy</button><button class="nut" id="tao">Tạo phòng online</button></div>
+ <form id="vao"><input id="nhap" maxlength="6" placeholder="Mã phòng của bạn bè" aria-label="Mã phòng" autocomplete="off"><button class="nut">Vào phòng</button></form>
+ <p id="loi" role="alert"></p><div id="tai" hidden><div></div><span></span></div>
+ <div class="phim"><span><b>A D</b> đi</span><span><b>W</b> nhảy</span><span><b>S</b> đỡ</span><span><b>J</b> đánh (bấm 3 lần)</span><span><b>K</b> phóng</span><span><b>L</b> lướt</span><span><b>U</b> liên kích (40 năng lượng)</span><span><b>I</b> kết liễu (đầy năng lượng)</span></div></div></section>
+<section class="man" id="phong" hidden><div class="bang the"><button class="lui ve">Rời phòng</button><h1>Phòng online</h1><p>Mã phòng</p><div id="ma"></div><label for="link">Link mời (bấm để chép)</label><input id="link" readonly><p id="da" aria-live="polite"></p><p id="ai" aria-live="polite"></p>
+ <div class="nvs"><button class="nv levi" data-c="levi"><img src="/sprites/dau/dung-levi.webp" alt=""><b>Levi Hydrosmind</b></button><button class="nv vexor" data-c="vexor"><img src="/sprites/dau/dung-vexor.webp" alt=""><b>Vexor</b></button></div><button class="nut chinh" id="san-sang">Sẵn sàng</button></div></section>
+<section class="man" id="nghi" hidden><div class="bang the"><h1>Tạm dừng</h1><div class="hang"><button class="nut chinh" id="tiep">Đánh tiếp</button><button class="nut" id="tieng"></button><button class="nut ve">Thoát trận</button></div></div></section>
+<section class="man" id="ket" hidden><div class="bang the"><img id="kqa" alt=""><h1 id="kq"></h1><p id="kq2"></p><div class="hang" style="justify-content:center"><button class="nut chinh" id="lai">Đấu lại</button><button class="nut" id="ra">Đổi nhân vật</button></div></div></section>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/dau-data.js"></script>
+<script src="/dau-sim.js"></script>
+<script src="/dau-draw.js"></script>
+<script src="/dau.js"></script>
+</body></html>
