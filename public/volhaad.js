@@ -23,10 +23,24 @@ const VH_PACK = pkRegister({
   // dáng hình nộm: 1 đứng, 2 nghiêng về phía Volhaad, 3 sấp, 4 treo, 5 ngửa, 6 chìm nửa người
   pose: { 1: { r: 0 }, 2: { r: -12 }, 3: { r: -90 }, 4: { r: 0 }, 5: { r: 90 }, 6: { r: 0, sink: 1 } },
   soul: true, actorFront: true, phoneSkip: /tan_lua/,
+  // hiệu ứng to hơn gói gốc 1,5–2,6 lần (xem cách phóng trong pack-player.js); xích, sợi hồn chỉ dày thêm để hai đầu vẫn nối liền
+  growOf: (n, cls) => VH_GROW.find(([re]) => re.test(n))?.slice(1) || (cls === 3 || cls === 5 ? [1.6, 'b'] : [2, 'c']),
   rumble: { kl: [[49, 1500, 4.5]] },
   lines: { kl: [[76, '“Thêm một linh hồn.”']] },
   start: vhStart, frame: vhFrame, cleanup: () => {}
 });
+
+const VH_GROW = [
+  [/hieu_ung_xich_|phong_xich|soi_hon|hut_hon/, 1.8, 'y'],
+  [/xich_rung|thu_xich|moc_bay|vet_keo/, 1.8, 'a'],
+  [/lua_keo_hon|lua_dung|lua_hon|suon_moc/, 1.5, 'b'],
+  [/tay_tum_chan|tay_ghi|nuoc_khep/, 1.5, 'f'],
+  [/suon_vuon|suon_khep/, 1.35, 'a'],
+  [/sang_long_nguc|hon_ap_song|hon_gao|den_sang_lai|hoi_tho|tan_lua/, 2.2, 'a'],
+  [/chem_ngang|hat_len|xoay_tron|bo_doc/, 2, 'b'],
+  [/bat_ve|vun_xich|loe_xich|dau_lau_cuoi|moc_can|cham_nguc|tach_khoi|hop_nhat|dap_|doi_ve/, 2.6, 'b'],
+  [/bui_lua|vo_tinh_the|gon_song|giot_nuoc/, 2.6, 'c']
+];
 
 async function vhPlay(a, t, result, kind) { return pkPlay(VH_PACK, a, t, result, kind); }
 

@@ -92,7 +92,7 @@ def write_assets(key, src, use, cls_of, idle_path, idle_foot, idle_stand, portra
     return files, fid, idle_rec, ph, total
 
 
-def entry(files, fid, f, s, dst, cls, rot=0, piv=None, flip=0):
+def entry(files, fid, f, s, dst, cls, rot=0, piv=None, flip=0, keep_piv=False):
     """s = vùng trên ảnh gốc (x, y, w, h); dst = vùng trên sân (X, Y, W, H)."""
     i = fid[f]
     x0, y0, k = files[i][3], files[i][4], files[i][5]
@@ -109,7 +109,7 @@ def entry(files, fid, f, s, dst, cls, rot=0, piv=None, flip=0):
     W, H = (r - l) * kx, (b - t) * ky
     e = [i, round((l - x0) * k, 2), round((t - y0) * k, 2), round((r - l) * k, 2), round((b - t) * k, 2),
          round(X, 2), round(Y, 2), round(W, 2), round(H, 2), flip, cls]
-    if rot:
+    if rot or keep_piv:
         e += [round(rot, 2), round(piv[0], 2), round(piv[1], 2)]
     return e
 
@@ -175,7 +175,7 @@ def build_volhaad(src, key):
                 if cl == 4:   # màn hình: giữ tọa độ khung mẫu
                     dst = [px - nx * sxs, py - ny * sys_, im_w * sxs, im_h * sys_]
                 e = entry(files, fid, f, [0, 0, im_w, im_h], dst, cl, l.get('xoay_do', 0),
-                          (mx(px), my(py)) if cl != 4 else (px, py))
+                          (mx(px), my(py)) if cl != 4 else (px, py), keep_piv=True)
                 if e is None:
                     continue
                 if l.get('do_duc', 1) < 1:

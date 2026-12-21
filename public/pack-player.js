@@ -279,7 +279,7 @@ async function pkPlay(P, a, t, result, kind) {
         const pl = place(bx, k);
         ref = pl;
         E.x = pl.x; E.y = pl.y; E.r = pl.r; E.sy = pl.sy;
-        const top = H * .04, head = E.y + poseBox(E.r, E.sy)[2];
+        const top = H * (P.liftTop || .04), head = E.y + poseBox(E.r, E.sy)[2];
         if (head < top) { E.y += top - head; ref = { ...pl, ay: pl.ay + top - head }; }   // đối thủ to bị nhấc cao: giữ trong khung, thú ôm người đi theo
       }
       const sb = soulOn ? boxAt(k, 'h') : null;
@@ -338,8 +338,8 @@ async function pkPlay(P, a, t, result, kind) {
       const name = P.data.files[e[0]][0];
       if (skip && skip.test(name)) return;
       const [, sx, sy, sw, sh, X, Y, Wd, Hd, flip, cls] = e;
-      const rot = e[11] || 0, alpha = e[14] ?? 1;
-      let x, y, w, h, px = 0, py = 0;
+      const rot = e[11] || 0, alpha = (e[14] ?? 1) * (P.alphaOf ? P.alphaOf(name) : 1);
+      let x, y, w, h, px = 0, py = 0, R = null;
       if (cls === 4) {
         x = sox + X * SS; y = soy + Y * SS; w = Wd * SS; h = Hd * SS;
         px = sox + (e[12] || 0) * SS; py = soy + (e[13] || 0) * SS;
@@ -348,7 +348,7 @@ async function pkPlay(P, a, t, result, kind) {
         x = x1; w = Math.max(1, x2 - x1); y = my(Y); h = Hd * G;
         px = mapX(e[12] || 0); py = my(e[13] || 0);
       } else if (cls === 3 || cls === 5) {
-        const R = cls === 5 ? soulRef : ref;
+        R = cls === 5 ? soulRef : ref;
         if (!R) return;
         const kk = G * kT, jx = cls === 5 ? joltAt(performance.now(), 0, 1) : 0;
         x = R.ax + (X - R.cx) * kk + jx; y = R.ay + (Y - R.bot) * kk; w = Wd * kk; h = Hd * kk;
@@ -357,10 +357,21 @@ async function pkPlay(P, a, t, result, kind) {
         x = home.x + X * G + off[0]; y = my(Y) + off[1]; w = Wd * G; h = Hd * G;
         px = home.x + (e[12] || 0) * G + off[0]; py = my(e[13] || 0) + off[1];
       }
-      const gr = cls !== 1 && cls !== 4 ? (grow[cls] || 1) : 1;
-      if (gr !== 1) {                                  // hiệu ứng to thêm; chân sát đất thì giữ chân trên đất
-        const cx = x + w / 2, gy = home.y, cy = Math.abs(y + h - gy) < unit * .1 ? y + h : y + h / 2;
-        x = cx + (x - cx) * gr; y = cy + (y - cy) * gr; w *= gr; h *= gr;
+      /* Hiệu ứng to thêm (P.growOf theo tên ảnh): [hệ số, cách phóng]
+       *   c: quanh giữa ảnh (chân sát đất thì giữ chân trên đất)   a: quanh điểm neo của gói (tay, ngực, hồn...)
+       *   b: quanh giữa thân đối thủ / hồn (thú ôm người vẫn ôm đúng)   f: quanh chân đối thủ   y: chỉ dày thêm (xích, sợi hồn: hai đầu giữ nguyên) */
+      const [gr, gm] = cls === 1 || cls === 4 ? [1, 'c'] : P.growOf ? P.growOf(name, cls) : [grow[cls] || 1, 'c'];
+      if (gr !== 1) {
+        if (gm === 'y') {
+          const cy = y + h / 2; y = cy + (y - cy) * gr; h *= gr;
+        } else {
+          let ox, oy;
+          if (gm === 'a' && e.length > 12) { ox = px; oy = py; }
+          else if ((gm === 'b' || gm === 'f') && R) { ox = R.ax; oy = gm === 'f' ? R.ay : R.ay - eH * .5 * (R.sy || 1); }
+          else { ox = x + w / 2; oy = Math.abs(y + h - home.y) < unit * .1 ? y + h : y + h / 2; }
+          x = ox + (x - ox) * gr; y = oy + (y - oy) * gr; w *= gr; h *= gr;
+          px = ox + (px - ox) * gr; py = oy + (py - oy) * gr;
+        }
       }
       c.save();
       if (alpha < 1) c.globalAlpha = alpha;
@@ -418,7 +429,7 @@ async function pkPlay(P, a, t, result, kind) {
       const isAct = e => e[10] === 1;
       tick.b.forEach(e => { if (!(actorLast && isAct(e))) draw(B, e, k, off); });
       const fr2 = tick.F.filter(e => !(actorLast && isAct(e)));
-      const lastScreen = fr2.findIndex(e => e[10] === 4 && /can_canh/.test(P.data.files[e[0]][0]));
+      const lastScreen = fr2.findIndex(e => e[10] === 4);   // nhân vật nằm dưới cảnh phủ màn hình (hàm rồng, cận cảnh)
       const mid = lastScreen < 0 ? fr2.length : lastScreen;
       fr2.slice(0, mid).forEach(e => draw(F, e, k, off));
       if (actorLast) [...tick.b, ...tick.F].filter(isAct).forEach(e => draw(F, e, k, off));
@@ -427,7 +438,7 @@ async function pkPlay(P, a, t, result, kind) {
       if (dimEl) {
         const f = D.ticks[i].f + (k - i) * 0, dm = dimAt(f);
         dimEl.style.opacity = dm.toFixed(3);
-        if (!soulOn) enemy.style.filter = dm > .01 ? `brightness(${(1 - dm * (P.dimFoe ? P.dimFoe(f) : .3)).toFixed(3)})` : '';
+        if (!soulOn) enemy.style.filter = dm > .01 ? `brightness(${(1 - dm * (P.dimFoe ? P.dimFoe(f, move) : .3)).toFixed(3)})` : '';
       }
       ctx.k = k; ctx.i = i; ctx.off = off; ctx.now = now; ctx.ref = ref; ctx.soulRef = soulRef;
       if (P.frame) P.frame(ctx);
