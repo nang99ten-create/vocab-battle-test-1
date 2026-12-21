@@ -2986,9 +2986,8 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-<script>/* giữ ảnh + âm thanh trong máy để ra chiêu không khựng (xem /sw.js); thêm ?nosw vào địa chỉ để tắt trên máy này */
-if('serviceWorker'in navigator){if(/[?&]nosw\b/.test(location.search))navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister()));
- else addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}))}
+<script>/* gỡ bộ giữ ảnh (sw.js) đã cài trên máy người chơi hôm 21/12: ảnh lại do Render gửi như trước */
+if('serviceWorker'in navigator)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
 /* ?perf: bảng đo độ mượt (khung hình chậm, ảnh phải tải mạng) - bấm một chiêu là đo lại từ đầu */
 if(/[?&]perf\b/.test(location.search))(()=>{try{performance.setResourceTimingBufferSize(20000)}catch(e){}
  const b=document.createElement('div');b.id='perfbox';b.style.cssText='position:fixed;left:4px;top:4px;z-index:99999;background:#000c;color:#0f0;font:12px monospace;padding:4px 6px;white-space:pre;pointer-events:none';
