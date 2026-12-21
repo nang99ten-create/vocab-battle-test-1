@@ -26,12 +26,6 @@ const AR_GROW = { dt1: 1.6, dt2: 1.6, lk: 2.05, kl: 1.22 };      // độ to hi�
 const AR_GROW_BOOK = 1.4;                     // riêng quyển sách / con dấu: to hơn một chút thôi
 const AR_FADE_IN = { dt1: 1.6, dt2: 1.6, lk: 2.2, kl: 3 };   // số khung để một vật thể hiện dần (mờ -> rõ, nhỏ -> đúng cỡ)
 const AR_LINGER = { dt1: 3, dt2: 3, lk: 7, kl: 7 };      // vật thể vừa hết còn giữ thêm vài khung, mờ dần
-// chú thích từng bước để người chơi hiểu ý tưởng: dấu câu nào viết ra thì thành sự thật
-const AR_NOTE = {
-  kl: { 1: ['I', 'Ariael mở sách: “Mở sách!”'], 13: ['II', 'Chiến trường hóa trang sách, kẻ địch thành nhân vật giấy'],
-    26: ['III', 'Tòa tháp hất nhân vật vào trong trang sách'], 31: ['IV', 'Nhân vật bị in hằn lên trang giấy'],
-    43: ['V', 'Lật trang: nhân vật bị cuốn theo trang sách rồi biến mất'], 51: ['VI', 'Gom các từ đã học, viết dấu chấm hết'], 58: ['VII', 'Ấn mực vào giữa hai trang, giam nhân vật vĩnh viễn'] }
-};
 // khựng ở khung trúng (ms thật); quiet = im lặng, đứng yên tuyệt đối (dấu phẩy, giọt mực treo)
 const AR_STOP = {
   dt1: { 10: [230] },
@@ -950,28 +944,6 @@ async function arPlay(a, t, result, kind) {
       setTimeout(() => { if (subEl) subEl.style.opacity = '0'; }, 1400);
     };
 
-    // chú thích bước: ký hiệu to + một dòng giải thích, nằm trong khung cảnh (không che thanh máu, không che câu hỏi)
-    let noteEl = null;
-    const note = (glyph, text) => {
-      if (!noteEl) {
-        noteEl = document.createElement('div');
-        noteEl.style.cssText = 'position:absolute;left:50%;bottom:5%;transform:translateX(-50%);z-index:8;pointer-events:none;display:flex;align-items:center;gap:.5em;' +
-          'padding:.25em .9em;border-radius:999px;background:rgba(20,14,6,.62);border:1px solid #e9c46a;box-shadow:0 2px 10px #0007;white-space:nowrap;' +
-          'font:700 clamp(12px,1.9vw,19px) "Times New Roman","Palatino Linotype",serif;color:#fff3c4;transition:opacity .25s;opacity:0;max-width:94%';
-        stage.append(noteEl);
-        nodes.push(noteEl);
-      }
-      noteEl.innerHTML = '';
-      const gl = document.createElement('b'), tx = document.createElement('span');
-      gl.textContent = glyph;
-      gl.style.cssText = 'font-size:1.2em;font-family:"Times New Roman",serif;color:#ffd76a;text-shadow:0 0 8px #ffb30088;min-width:1em;text-align:center';
-      tx.textContent = text;
-      tx.style.cssText = 'overflow:hidden;text-overflow:ellipsis';
-      noteEl.append(gl, tx);
-      noteEl.style.opacity = '1';
-      noteEl.animate([{ opacity: 0, transform: 'translateX(-50%) translateY(6px)' }, { opacity: 1, transform: 'translateX(-50%) translateY(0)' }], { duration: 260 });
-    };
-
     /* ===== Bắt đầu ===== */
     shout(a, AR_NAMES[move], 1);
     render(last, 0);
@@ -1007,9 +979,6 @@ async function arPlay(a, t, result, kind) {
           while (cueDone < cur) {
             cueDone++;
             handle(cueDone, now, tt / rate);
-            const nt = (AR_NOTE[move] || {})[cueDone];
-            if (nt) note(...nt);
-            if (fin && cueDone === 66 && noteEl) noteEl.style.opacity = '0';
           }
           render(now, step);
           if (tt >= artEnd) {

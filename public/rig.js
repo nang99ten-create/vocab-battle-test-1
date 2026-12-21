@@ -1,5 +1,5 @@
 /* Rối khớp: nhân vật có bộ phần rời (sprites/rig/<tên>/, dữ liệu public/rig-data.js, dựng bằng tools/build_rig.py)
- * được thay ảnh đứng bằng các phần ghép lại khi cần đổi dáng: rũ như con rối, quỳ, ngã chết, nằm.
+ * được thay ảnh đứng bằng các phần ghép lại khi cần đổi dáng: rũ như con rối trong chiêu của Vexor.
  * Không vẽ gì: chỉ xoay, dời các ảnh phần rời của chính nhân vật.
  *
  * Góc tính bằng độ, chiều kim đồng hồ là dương, trong khung "cục bộ" nhìn sang phải (như ảnh gốc).
@@ -11,7 +11,6 @@
  *   r.limp(L, rot, flipped)           // L 0..1 mức rũ theo trọng lực; rot = góc xoay thật trên màn hình của el
  *   r.pose({...}, {root, ground})     // tư thế đích (góc từng khớp), root = góc thân, ground = chạm đất
  *   r.step(dt) ; r.detach()
- *   await RIG.die(t)                  // chuỗi gục ngã lúc K.O. (dùng trong collapse của game)
  */
 const RIG = (() => {
   const keyOf = el => {
@@ -31,6 +30,7 @@ const RIG = (() => {
   const Sc = s => [s, 0, 0, s, 0, 0];
   const ap = (M, x, y) => [M[0] * x + M[2] * y + M[4], M[1] * x + M[3] * y + M[5]];
   // giới hạn khớp (cục bộ)
+  const NECK = .13;   // phần cổ ấn vào thân, theo chiều cao ảnh đầu
   const LIM = { arm: [-185, 70], fore: [-150, 5], leg: [-125, 40], shin: [-5, 150], head: [-40, 60] };
 
   function attach(el) {
@@ -113,7 +113,8 @@ const RIG = (() => {
           W[n] = mul(F, mul(Sc(p.s), T(-p.pv[0], -p.pv[1])));
           for (const c of kids[n] || []) {
             const q = D.parts[c];
-            go(c, mul(F, mul(T((q.at[0] - p.pv[0]) * p.s, (q.at[1] - p.pv[1]) * p.s), R(ang[c] + (q.r0 || 0)))));
+            const sink = q.limb === 'head' ? NECK * q.h * q.s : 0;   // ấn cổ sâu vào thân, để đầu gục không lòi cổ dài
+            go(c, mul(F, mul(T((q.at[0] - p.pv[0]) * p.s, (q.at[1] - p.pv[1]) * p.s + sink), R(ang[c] + (q.r0 || 0)))));
           }
         };
         go(D.rootPart, mul(T(r.x, r.y), R(r.a + (D.parts[D.rootPart].r0 || 0))));
@@ -161,42 +162,6 @@ const RIG = (() => {
     return rig;
   }
 
-  /* Gục ngã lúc K.O.: loạng choạng, khuỵu gối, gục đầu, ngã ngửa nằm sõng soài (tay chân đổ theo trọng lực). */
-  async function die(t) {
-    const el = $('#c' + t), rig = attach(el);
-    if (!rig) return false;
-    const g = gen, flipped = t === 1 && !el.classList.contains('dummy');
-    rig.flipped = flipped; rig.rot = 0; rig.dead = true;
-    const plan = [
-      [0, { head: -15 }, { root: -9, ground: 1, limpArms: 1, K: 90, C: 12 }],                                      // trúng đòn: ngửa ra
-      [260, { head: 20 }, { root: 7, ground: 1, limpArms: 1, K: 90, C: 12 }],                                       // loạng choạng tới trước
-      [620, { thighA: -78, shinA: 128, thighB: -62, shinB: 112, head: 38 }, { root: 14, ground: 1, limpArms: 1, K: 70, C: 13 }],   // khuỵu gối
-      [1500, { thighA: -82, shinA: 132, thighB: -66, shinB: 118, head: 55 }, { root: 20, ground: 1, limpArms: 1, K: 40, C: 10 }],  // gục đầu
-      [1950, { thighA: -30, shinA: 60, thighB: -40, shinB: 70, head: -8, armA: 15, foreA: -10, armB: -20, foreB: -25 }, { root: -96, ground: 1, K: 55, C: 9 }],  // ngã ngửa
-      [2700, { thighA: 6, shinA: 4, thighB: -22, shinB: 38, head: -14, armA: 10, foreA: -6, armB: -14, foreB: -18 }, { root: -90, ground: 1, K: 80, C: 14 }]  // nằm yên
-    ];
-    const t0 = performance.now();
-    let i = 0, last = t0, dusted = false;
-    el.style.transition = 'filter 1.2s';
-    await new Promise(res => {
-      const loop = now => {
-        if (g !== gen || !rig.box.isConnected) return res();
-        const e = now - t0;
-        while (i < plan.length && e >= plan[i][0]) { rig.pose(plan[i][1], plan[i][2]); i++; }
-        rig.step((now - last) / 1000); last = now;
-        if (!dusted && e > 2380) {
-          dusted = true;
-          try { const fx = $('#fx').getBoundingClientRect(), r = rig.box.getBoundingClientRect(); SFX.thud(); burst(r.left - fx.left + r.width / 2, r.bottom - fx.top - 10, '#d8c6a0'); } catch (_) { /* bỏ qua */ }
-          el.style.filter = 'brightness(.6)';
-        }
-        if (e > 3400) return res();
-        requestAnimationFrame(loop);
-      };
-      requestAnimationFrame(loop);
-    });
-    return true;
-  }
-
   // ván mới / hồi lại: bỏ dáng rối, trả ảnh đứng
   const mo = new MutationObserver(ms => ms.forEach(m => {
     const el = m.target, r = live.get(el);
@@ -204,5 +169,5 @@ const RIG = (() => {
   }));
   document.querySelectorAll('#c0,#c1').forEach(el => mo.observe(el, { attributes: true, attributeFilter: ['class'] }));
   const get = el => live.get(el) || null;
-  return { has: el => !!keyOf(el), attach, get, die };
+  return { has: el => !!keyOf(el), attach, get };
 })();
