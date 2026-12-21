@@ -17,13 +17,14 @@ const LH_NAMES = {
   lk: 'Tam Quyển Triều Dâng!',
   kl: 'Vạn Hải Quy Quyển!'
 };
-const LH_SPEED = { dt1: 1.05, dt2: 1.05, lk: 1, kl: 1 };        // 1 = nhịp 15 khung/giây của gói ảnh
+const LH_SPEED = { dt1: 1.05, dt2: 1.05, lk: .7, kl: .75 };      // 1 = nhịp 15 khung/giây của gói ảnh; liên kích và kết liễu chậm lại cho người chơi kịp xem
+const LH_SND_RATE = { lk: .9, kl: .9 };   // tiếng thu sẵn phát chậm, trầm hơn một chút để khớp nhịp chiêu đã chậm lại
 /* Khựng lúc trúng đòn: beat -> ms thật. Cả chiêu đứng hình đúng khung chạm đích, đối thủ rung nhẹ rồi mới văng. */
 const LH_STOP = {
   dt1: { 10: 210 },
   dt2: { 10: 100, 14: 240 },
-  lk: { 6: 150, 9: 210, 13: 190, 20: 130, 22: 130, 24: 190, 29: 350 },
-  kl: { 28: 270, 33: 320, 38: 380, 46: 190 }
+  lk: { 6: 180, 9: 250, 13: 230, 20: 160, 22: 160, 24: 230, 29: 420 },
+  kl: { 28: 320, 33: 380, 38: 450, 46: 230 }
 };
 const LH_DAMAGE = { dt1: 10, dt2: 14, lk: 29, kl: 38 };         // tư thế trừ máu
 
@@ -249,6 +250,7 @@ const LH_FX = {
 };
 
 /* Âm thanh tự tạo, đi qua một núm riêng để ngắt hẳn 300 ms trước lúc khép trục. */
+let lhSndRate = 1;
 const LH_SOUND = (() => {
   let bus = null;
   const out = () => {
@@ -310,7 +312,7 @@ const LH_SOUND = (() => {
   // Tiếng thu sẵn (sprites/audio/levi) đi qua cùng bus để vẫn bị tắt đúng lúc "hush"; chưa tải xong thì dùng tiếng tổng hợp.
   const play = name => {
     const file = name === 'slashL' || name === 'slashR' ? 'slash' : name;
-    if (LH_SAMPLES.includes(file) && SND.play(LH_SAMPLE(file), { bus: out()[1], pan: name === 'slashL' ? -.6 : name === 'slashR' ? .6 : 0 })) return;
+    if (LH_SAMPLES.includes(file) && SND.play(LH_SAMPLE(file), { bus: out()[1], rate: lhSndRate, pan: name === 'slashL' ? -.6 : name === 'slashR' ? .6 : 0 })) return;
     kit[name]?.();
   };
   return name => { try { play(name); } catch (_) { /* máy không có âm thanh */ } };
@@ -405,6 +407,7 @@ async function lhPlay(a, t, result, kind) {
   const poses = LH_POSE[move];
   const { ms, ticks } = LH_DATA.time[move];
   const rate = LH_SPEED[move];
+  lhSndRate = LH_SND_RATE[move] || 1;
   const lastBeat = ticks.at(-1)[0];
   const beats = [];                         // mốc bắt đầu của từng beat
   ticks.forEach(tick => { if (beats[tick[0]] === undefined) beats[tick[0]] = tick[2]; });
@@ -575,6 +578,7 @@ async function lhPlay(a, t, result, kind) {
     console.error('Levi Hydrosmind animation:', error);
     damage();
   } finally {
+    lhSndRate = 1;
     LH_SOUND('open');
     if (hidden && live() && holder.firstElementChild === original) hid(attacker, 0);
     if (moved) {
