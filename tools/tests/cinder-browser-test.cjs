@@ -10,7 +10,7 @@ const PLAN = {
   dt1: [['cay_ranh', 5, 40], ['trung', 10, 60], ['da_dinh', 13, 40], ['da_roi', 16, 40]],
   dt2: [['nut', 4, 40], ['phien_bat', 12, 60], ['lo_lung', 14, 40], ['sao_lua', 17, 60], ['sap', 22, 40]],
   lk: [['huc', 5, 60], ['len_de', 12, 60], ['nhat_3', 28, 80], ['tren_dau', 34, 40], ['quat', 38, 60], ['soi', 45, 40], ['soi_cang', 49, 60], ['dung_riu', 52, 60], ['toi_thep', 58, 80], ['hoi_tan', 64, 40]],
-  kl: [['quy', 6, 40], ['mat', 11, 40], ['bo_san', 21, 60], ['san_vo', 24, 40], ['roi_1', 28, 40], ['roi_2', 33, 40], ['ho', 42, 40], ['nho_len', 47, 40], ['van', 53, 40], ['cot_phun', 58, 40], ['cot_cao', 63, 40], ['can_c', 66, 40], ['che', 70, 60], ['vo_da', 74, 40], ['vo_nut', 78, 60]]
+  kl: [['quy', 6, 40], ['mat', 11, 40], ['bo_san', 21, 60], ['san_vo', 24, 40], ['roi_1', 28, 40], ['roi_2', 33, 40], ['ho', 42, 40], ['nho_len', 47, 40], ['van', 53, 40], ['tro_len', 63, 30], ['tro_len_2', 64, 60], ['cot_phun', 58, 40], ['tren_cot', 65, 120], ['nhay_bo', 68, 40], ['bo_trung', 70, 30], ['vach_tach', 70, 260], ['roi_xuong', 71, 120], ['cham_dat', 72, 120], ['vo_da', 74, 40], ['vo_nut', 78, 60]]
 };
 (async () => {
   const b = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined, headless: true, args: ['--no-sandbox'] });

@@ -246,3 +246,7 @@ bỏ hình nộm xám (chỉ giữ khung để đặt đối thủ thật), xế
 chiều cao thật của đối thủ, đối thủ xoay theo dáng hình nộm. Chỉnh nhanh: CM_PACE (tốc độ), CM_STOP (đứng hình), CM_CLOSE (ai lấp
 khoảng cách), CM_POSE (góc xoay theo dáng). Tiếng thu sẵn: sprites/audio/cinder/cinder-<tên>.mp3 + CM_FILES; giọng cinder_pick/cinder_fin.
 Thử: `node tools/tests/cinder-browser-test.cjs` (SHOTS, DESK, PHONE, MOVES, FOES, SIDES như bài thử Vexor).
+Sửa sau (21/12): hiệu ứng đòn thường và liên kích to thêm 25% (CM_GROW, đạo cụ khớp người giữ cỡ: CM_KEEP); hiệu ứng thường
+vẽ sau cả hai nhân vật, chỉ các lớp che có lý (CM_FRONT: mép hồ, mép đe, mép hố, vỏ đá, lớp bám trước người, sợi nham) ở trước;
+kết liễu: đối thủ đứng trên đỉnh cột tới lúc bổ trúng, vách nứt đôi rồi mới rơi (kl_ending trong build_cinder.py);
+cảnh lòng đất hiện dần / mờ dần (CM_BGFADE), camera mượt hai đầu, không thu nhỏ nhân vật dưới CM_ZMIN.

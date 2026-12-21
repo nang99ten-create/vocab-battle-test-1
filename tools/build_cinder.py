@@ -41,6 +41,51 @@ def interp(keys, t, i):
     return keys[-1][i]
 
 
+def kl_ending(ticks, name):
+    """Kết liễu, đoạn cuối: đối thủ đứng trên đỉnh cột trong lúc Cinder bật nhảy, xoay rìu, lao xuống bổ.
+    Cột chỉ nứt đôi sau cú bổ (khung 70), vách tách dần, rồi đối thủ mới rơi giữa hai vách xuống đất.
+    (Bản gốc đổi sang vách chẻ từ khung 66 và cho đối thủ rơi trước cú bổ.)"""
+    col = lambda e: '_than_cot_' in name(e) or '_dinh_cot_' in name(e)
+    che = lambda e: '_hieu_ung_che_' in name(e)
+    wave = lambda e: '_hieu_ung_song_' in name(e)
+    first = {}
+    for t in ticks:
+        for e in t['b']:
+            if che(e):
+                first.setdefault(name(e), e)
+    ches = [first[k] for k in sorted(first)]
+    # 1) khung 61-65: đứng trên đỉnh cột
+    for k in range(86, 92):
+        ticks[k]['d'][0] = 1
+    # 2) khung 66-69: cột còn nguyên (lặp ảnh thân cột, đỉnh sôi), vẫn đứng trên đỉnh
+    for k in range(92, 99):
+        src = ticks[86 + (k - 86) % 6]
+        ticks[k]['b'] = [e for e in src['b'] if col(e)] + [e for e in ticks[k]['b'] if not che(e) and not wave(e)]
+        ticks[k]['F'] = [e for e in src['F'] if col(e)] + [e for e in ticks[k]['F'] if not che(e) and not wave(e)]
+        ticks[k]['d'] = [1] + ticks[91]['d'][1:]
+    # 3) bổ trúng ở nhịp 99: cắt sang toàn cảnh cột, vách tách dần từng ảnh
+    seq = [0, 1, 2, 3, 4, 5, 6, 6, 7]
+    for j, k in enumerate(range(99, 108)):
+        ticks[k]['b'] = [ches[seq[j]] if che(e) else e for e in ticks[k]['b']]
+    ticks[99]['c'] = 1                                # nhịp cắt cảnh: không nội suy đối thủ qua nhịp này
+    # 4) đối thủ rơi giữa hai vách (nhịp 99 -> 104), lớp vỏ nham bám theo người
+    land = ticks[104]['d']
+    gap = ches[2][5] + ches[2][7] / 2                 # giữa khe hai vách
+    top = -470.0                                      # gần mép trên khung hình
+    poses = [1, 2, 3, 3, 2]
+    for j, k in enumerate(range(99, 104)):
+        p = (j / 5) ** 2
+        cx = gap + ((land[3] + land[5]) / 2 - gap) * min(1, j / 4)
+        b = top + (land[6] - top) * p
+        old = ticks[k]['d']
+        dx, dy = cx - (old[3] + old[5]) / 2, b - old[6]
+        ticks[k]['d'] = [poses[j], cx, b, cx, b - 200, cx, b]
+        for lst in (ticks[k]['b'], ticks[k]['F']):
+            for e in lst:
+                if e[10] == 3:
+                    e[5] = round(e[5] + dx, 2); e[6] = round(e[6] + dy, 2)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--src', required=True)
@@ -175,6 +220,8 @@ def main():
                     k = Wd / sw
                     actor = [round((X + (piv[0] - sx) * k - XC) / z + cx * U, 2), round((Y + (piv[1] - sy) * k - Y0) / z, 2)]
             ticks.append({'f': t['frame'], 'b': back, 'F': front, 'd': dm, 'a': actor})
+        if key == 'kl':
+            kl_ending(ticks, lambda e: files[e[0]][0])
         events = []
         for ev in m['events']:
             sounds.add(ev.get('sound'))

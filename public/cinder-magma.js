@@ -30,11 +30,28 @@ const CM_STOP = { dt1: 110, dt2: 100, lk: 80, kl: 110 };
 const CM_CLOSE = { dt1: 1, dt2: .4, lk: 1, kl: 0 };
 // đối thủ xoay bao nhiêu độ theo từng dáng của hình nộm (1 đứng, 2 ngả, 3 nằm, 4 vắt qua vai, 5 gục); sy = co người
 const CM_POSE = { 1: { r: 0, sy: 1 }, 2: { r: 14, sy: 1 }, 3: { r: 90, sy: 1 }, 4: { r: 120, sy: 1 }, 5: { r: -8, sy: .62 } };
+// hiệu ứng to thêm bao nhiêu lần (đòn thường, liên kích); đạo cụ phải khớp người (đe, phiến đá, sợi nham) giữ nguyên cỡ
+const CM_GROW = { dt1: 1.25, dt2: 1.25, lk: 1.25, kl: 1 };
+const CM_KEEP = /hieu_ung_(de|phien|soi|day_nham)_|^da_roi_/;
+// cảnh lòng đất (kết liễu) hiện dần khi rơi xuống và mờ dần khi trồi lên: [nhịp bắt đầu, số nhịp]
+const CM_BGFADE = { kl: { inn: [32, 2.5], out: [88, 5] } };
+const CM_ZMIN = .8;
+// lớp hiệu ứng được phép nằm trước nhân vật (che theo đúng logic: mép hồ, mép đe, mép hố, vỏ đá, lớp bám trước người,
+// sợi nham, giọt nham trên tóc Cinder). Mọi hiệu ứng khác vẽ sau cả hai nhân vật để không che người.
+const CM_FRONT = /mep_ho|hieu_ung_ho_\d|dinh_cot_truoc|_de_truoc|de_nut_truoc|ho_lun_truoc|vo_da_den_truoc|bam_vai_truoc|bam_keo_truoc|lien_kich_hieu_ung_vo_|day_nham|hieu_ung_soi_|ket_lieu_hieu_ung_giot|^long_dat_|can_mat|tro_tuyet/;                           // camera kéo xa hơn mức này thì không thu nhỏ nhân vật thêm (đỡ phập phồng)
 const CM_FILES = {};
 
 const cmClamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const cmLerp = (a, b, p) => a + (b - a) * p;
 const cmEase = p => p * p * (3 - 2 * p);
+const cmKeyS = (keys, t, i) => {                 // như cmKey nhưng mượt hai đầu mỗi đoạn (camera)
+  if (t <= keys[0][0]) return keys[0][i];
+  for (let j = 1; j < keys.length; j++) {
+    const a = keys[j - 1], b = keys[j];
+    if (t <= b[0]) return b[0] > a[0] ? a[i] + (b[i] - a[i]) * cmEase((t - a[0]) / (b[0] - a[0])) : b[i];
+  }
+  return keys[keys.length - 1][i];
+};
 const cmKey = (keys, t, i) => {
   if (t <= keys[0][0]) return keys[0][i];
   for (let j = 1; j < keys.length; j++) {
@@ -240,7 +257,7 @@ async function cmPlay(a, t, result, kind) {
     if (!live() || damaged) return;
     let n;
     if (last) { damaged = true; n = Math.max(0, result.dmg - lost); setHp(t, result.hp[t], max); }
-    else { n = Math.round(result.dmg / hits.length); lost += n; setHp(t, Math.max(result.hp[t], pre - lost), max); }
+    else { n = Math.max(1, Math.round(result.dmg * .55 / Math.max(1, hits.length - 1))); n = Math.min(n, Math.max(0, result.dmg - lost - 1)); lost += n; setHp(t, Math.max(result.hp[t], pre - lost), max); }
     pop('-' + n, pin.x, pin.y, size, '#ffe36b');
   };
 
@@ -331,7 +348,7 @@ async function cmPlay(a, t, result, kind) {
       const i = Math.min(N - 1, Math.floor(k)), p = k - i;
       let A = null, Bn = null;
       for (let j = i; j >= 0 && !A; j--) A = D.ticks[j].d;
-      for (let j = i + 1; j < N && !Bn; j++) Bn = D.ticks[j].d;
+      for (let j = i + 1; j < N && !Bn; j++) { if (D.ticks[j].c) break; Bn = D.ticks[j].d; }
       if (!A) A = firstDummy;
       if (!Bn || p <= 0) return { d: A, p: 0, B: A };
       return { d: A, p, B: Bn };
@@ -365,10 +382,16 @@ async function cmPlay(a, t, result, kind) {
     const base = c => { c.setTransform(dir > 0 ? q : -q, 0, 0, q, dir > 0 ? 0 : W * q, 0); };
     const clear = () => [B, F].forEach(c => { c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, back.width, back.height); base(c); });
     let camNow = { tx: 0, ty: 0, z: 1 };
-    const draw = (c, e, k, zr, ax) => {
+    const grow = CM_GROW[move];
+    const draw = (c, e, k, zr, ax, alpha = 1) => {
       const rec = bitmaps.get(e[0]);
       if (!rec || !rec.im) return;
-      const [, sx, sy, sw, sh, X, Y, Wd, Hd, flip, cls] = e;
+      const [, sx, sy, sw, sh, , , , , flip, cls] = e;
+      let [, , , , , X, Y, Wd, Hd] = e;
+      if (grow > 1 && cls !== 1 && cls !== 4 && !CM_KEEP.test(CM_DATA.files[e[0]][0])) {   // hiệu ứng to thêm, chân hiệu ứng sát đất thì giữ chân trên đất
+        const cx = X + Wd / 2, py = Math.abs(Y + Hd) < D.U * .12 ? Y + Hd : Y + Hd / 2;
+        X = cx + (X - cx) * grow; Y = py + (Y - py) * grow; Wd *= grow; Hd *= grow;
+      }
       let x, y, w, h;
       if (cls === 4) {                               // dán màn hình: không theo camera
         x = loc((loc(X * S) - camNow.tx) / camNow.z); y = (Y * S - camNow.ty) / camNow.z; w = Wd * S / camNow.z; h = Hd * S / camNow.z;
@@ -382,7 +405,8 @@ async function cmPlay(a, t, result, kind) {
         x = ax.x + (gx - ax.x) * zr; y = ax.y + (gy - ax.y) * zr; w = gw * zr; h = gh * zr;
       }
       c.save();
-      if (cls === 4 && PHONE && /tro/.test(CM_DATA.files[e[0]][0])) c.globalAlpha = .55;   // điện thoại: tro nhẹ bớt
+      if (alpha < 1) c.globalAlpha = alpha;
+      if (cls === 4 && PHONE && /tro/.test(CM_DATA.files[e[0]][0])) c.globalAlpha *= .55;   // điện thoại: tro nhẹ bớt
       if (flip) { c.translate(0, y + h / 2); c.scale(1, -1); c.translate(0, -(y + h / 2)); }
       const kx = rec.im.width / CM_DATA.files[e[0]][1], ky = rec.im.height / CM_DATA.files[e[0]][2];
       c.drawImage(rec.im, sx * kx, sy * ky, sw * kx, sh * ky, x, y, w, h);
@@ -395,8 +419,9 @@ async function cmPlay(a, t, result, kind) {
     /* ----- Camera (phóng theo bản mẫu, không bao giờ lộ mép sân) + rung ----- */
     let shakes = [];
     const aim = (k, now) => {
-      const z = cmKey(D.cam, k, 2), cx = cmKey(D.cam, k, 1);
-      const zc = cmClamp(z, 1, 1.28), zr = z / zc;
+      const endP = k > N - outN - 1 ? cmEase(cmClamp((k - (N - outN - 1)) / (outN + 1))) : 0;   // cuối chiêu: camera về dáng thường
+      const z = cmLerp(cmKeyS(D.cam, k, 2), 1, endP), cx = cmKeyS(D.cam, k, 1);
+      const zc = cmClamp(z, 1, 1.28), zr = Math.max(CM_ZMIN, z / zc);
       const ax = { x: mx(cx * D.U), y: gy0 };
       let dx = 0, dy = 0;
       for (const [at, amp] of shakes) {
@@ -426,8 +451,22 @@ async function cmPlay(a, t, result, kind) {
       const { zr, ax } = aim(k, elapsed);
       clear();
       placeEnemy(k, zr, ax);
-      for (const e of tick.b) draw(B, e, k, zr, ax);
-      for (const e of tick.F) draw(F, e, k, zr, ax);
+      const fade = CM_BGFADE[move], isBg = e => /^long_dat_/.test(CM_DATA.files[e[0]][0]);
+      let bgA = 1;
+      if (fade && k >= fade.inn[0] && k < fade.inn[0] + fade.inn[1]) bgA = cmEase((k - fade.inn[0] + .4) / fade.inn[1]);
+      if (fade && k > fade.out[0] && k < fade.out[0] + fade.out[1]) {   // trồi lên: lớp đất cuối cùng mờ dần, lộ sân đấu
+        const a0 = 1 - cmEase((k - fade.out[0]) / fade.out[1]);
+        for (const e of D.ticks[fade.out[0]].b) if (isBg(e)) draw(B, e, k, zr, ax, a0);
+        for (const e of D.ticks[fade.out[0]].F) if (isBg(e)) draw(F, e, k, zr, ax, a0);
+      }
+      // hiệu ứng thường: dồn ra sau người (vẽ sau cảnh nền và đạo cụ, trước Cinder và đối thủ)
+      const plain = e => e[10] !== 1 && e[10] !== 4 && !CM_FRONT.test(CM_DATA.files[e[0]][0]);
+      const ai = tick.b.findIndex(e => e[10] === 1), cut = ai < 0 ? tick.b.length : ai;
+      const under = [...tick.b.filter(plain), ...tick.F.filter(plain)];
+      tick.b.slice(0, cut).filter(e => !plain(e)).forEach(e => draw(B, e, k, zr, ax, isBg(e) ? bgA : 1));
+      under.forEach(e => draw(B, e, k, zr, ax));
+      tick.b.slice(cut).filter(e => !plain(e)).forEach(e => draw(B, e, k, zr, ax, isBg(e) ? bgA : 1));
+      tick.F.filter(e => !plain(e)).forEach(e => draw(F, e, k, zr, ax, isBg(e) ? bgA : 1));
       paintEnemy();
       const head = poseBox(E.r, E.sy);
       pin.x = loc(E.x + head[0] * E.z); pin.y = Math.max(40, E.y - eH * E.sy * E.z * (Math.abs(E.r) > 45 ? .45 : 1) - 14);
