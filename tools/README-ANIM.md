@@ -231,3 +231,9 @@ python3 tools/build_zhalech_normals.py   # gemini_raw/zhalech/normal-v2 -> dc01.
 - Code: `public/vexor.js`. Hai canvas kẹp đối thủ thật ở giữa; mọi hình là ảnh PNG của gói. Chỉnh nhanh ở đầu tệp: `VX_PACE` (ms mỗi khung), `VX_STOP` (khựng khi trúng), `VX_GROW` (độ to).
 - Âm thanh thật: đặt `sprites/audio/vexor/vexor-<tên>.mp3` rồi thêm `<tên>: 1` vào `VX_FILES`; danh sách tên và câu lệnh tạo ở `gemini_raw/vexor-rap-roi/am-thanh-vexor.md`.
 - Kiểm tra: `node tools/tests/vexor-browser-test.cjs` (SHOTS=<thư mục> để chụp ảnh).
+
+### Vexor: rối buông thõng (kênh `L`)
+Khi đối thủ thành con rối (Búp Bê Thế Mạng từ lúc bị vặn; Đêm Diễn Cuối Cùng từ lúc buộc dây), `vxPlay` cắt chính ảnh của họ
+thành đầu / thân / chân (clone `img.vx-limp`, clip-path) và xoay quanh cổ và hông: đầu gục, vai sụp, chân đung đưa trễ nhịp theo thân,
+rũ theo trọng lực khi lộn ngược. Không vẽ thêm gì; tay vẫn giữ dáng cũ (muốn tay buông thật cần ảnh riêng cho từng nhân vật).
+Hết chiêu mọi clone bị xóa và ảnh gốc hiện lại.

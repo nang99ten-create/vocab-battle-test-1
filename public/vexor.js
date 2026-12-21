@@ -311,6 +311,7 @@ async function vxPlay(a, t, result, kind) {
   const field = $('#fx'), cam = $('#cam');
   const KEEP = ['translate', 'rotate', 'scale', 'transformOrigin', 'opacity', 'clipPath', 'visibility'];
   const before = Object.fromEntries(KEEP.map(k => [k, enemy.style[k]]));
+  before.imgVis = (enemy.querySelector('.in img') || { style: {} }).style.visibility || '';
   const camBefore = { transform: cam.style.transform, origin: cam.style.transformOrigin };
   const bobs = [holder.style.animationPlayState, enemyIn.style.animationPlayState];
   const max = room.cfg.hp, pre = Math.min(max, parseInt(($('#t' + t) || {}).textContent || '', 10) || result.hp[t] + result.dmg);
@@ -400,13 +401,13 @@ async function vxPlay(a, t, result, kind) {
     /* ----- Đối thủ: mọi kênh tính theo chiều cao thân (h) -----
      * x, y: dời (y > 0 là lên cao), r: độ xoay cùng chiều kim đồng hồ, sx/sy: co dãn, pv: trục xoay (0 = gót, 1 = đỉnh đầu),
      * X, Y, Z: chỗ đứng và tỉ lệ trên sân (dùng khi sang nhà hát), o: độ rõ. */
-    const E = { x: 0, y: 0, r: 0, sx: 1, sy: 1, pv: 0, X: eX, Y: eY, Z: 1, o: 1 };
+    const E = { x: 0, y: 0, r: 0, sx: 1, sy: 1, pv: 0, X: eX, Y: eY, Z: 1, o: 1, L: 0 };
     const bodyPt = (bx, by) => {                   // điểm trên thân (bx sang phải, by từ gót lên, theo h) -> tọa độ cục bộ
       const h = eH * E.Z, rad = E.r * Math.PI / 180, px = bx * h * E.sx, py = -(by - E.pv) * h * E.sy;
       return { x: E.X + E.x * h + px * Math.cos(rad) - py * Math.sin(rad), y: E.Y - E.pv * h - E.y * h + px * Math.sin(rad) + py * Math.cos(rad) };
     };
     const setEnemy = (s, tl) => {
-      Object.assign(E, VxTime.mix(tl.keys, s, { x: 0, y: 0, r: 0, sx: 1, sy: 1, pv: 0, X: eX, Y: eY, Z: 1, o: 1 }));
+      Object.assign(E, VxTime.mix(tl.keys, s, { x: 0, y: 0, r: 0, sx: 1, sy: 1, pv: 0, X: eX, Y: eY, Z: 1, o: 1, L: 0 }));
       for (const [at, v] of tl.kicks) {            // cú giật tắt dần
         const d = s - at;
         if (d < 0 || d > 1500) continue;
@@ -414,7 +415,50 @@ async function vxPlay(a, t, result, kind) {
         E.x += (v.x || 0) * f; E.y += (v.y || 0) * f; E.r += (v.r || 0) * f;
       }
     };
-    const paintEnemy = () => {
+    /* ----- Rối buông thõng: cắt chính ảnh của đối thủ thành đầu / thân / chân rồi xoay quanh cổ và hông (không vẽ gì thêm).
+     * L (0..1) là mức mềm. Đầu gục, vai sụp, chân đung đưa trễ nhịp so với thân; càng lộn ngược càng rũ theo trọng lực. */
+    const limp = { parts: null, lag: 0, ok: !!enemyImg };
+    const limpMake = () => {
+      const iw = enemyImg.offsetWidth, ih = enemyImg.offsetHeight, cw = enemyIn.clientWidth, ch = enemyIn.clientHeight;
+      if (!iw || !ih) return limp.ok = false;
+      const mirrored = shownFlipped !== (dir < 0), cx = (mirrored ? 1 - shape.cx : shape.cx) * iw;
+      const yAt = f => (shape.top + (shape.bottom - shape.top) * (1 - f)) * ih, neck = yAt(.8), hip = yAt(.48), ov = ih * .012;
+      const cut = (a, b) => `inset(${(a / ih * 100).toFixed(2)}% 0 ${((ih - b) / ih * 100).toFixed(2)}% 0)`;
+      const mk = (a, b) => {
+        const im = enemyImg.cloneNode(false);
+        im.removeAttribute('id'); im.classList.add('vx-limp');
+        Object.assign(im.style, { position: 'absolute', left: ((cw - iw) / 2).toFixed(2) + 'px', top: (ch - ih).toFixed(2) + 'px', width: iw + 'px', height: ih + 'px', maxWidth: 'none', transformOrigin: '0 0', clipPath: cut(a, b), pointerEvents: 'none' });
+        enemyIn.append(im);
+        return im;
+      };
+      limp.parts = { head: mk(0, neck + ov), torso: mk(neck - ov, hip + ov), legs: mk(hip - ov, ih), neck: { x: cx, y: neck }, hip: { x: cx, y: hip } };
+      enemyImg.style.visibility = 'hidden';
+    };
+    const limpPaint = s => {
+      if (!limp.ok) return;
+      if (E.L < .004) { if (limp.parts) Object.values(limp.parts).forEach(q => q.style && (q.style.visibility = 'hidden')), enemyImg.style.visibility = before.imgVis; return; }
+      if (!limp.parts) limpMake();
+      if (!limp.parts) return;
+      const q = limp.parts, flip = shownFlipped ? -1 : 1;
+      Object.values(q).forEach(v => v.style && (v.style.visibility = ''));
+      enemyImg.style.visibility = 'hidden';
+      limp.lag += (E.r - limp.lag) * .22;          // thân quay thì đầu và chân đi sau một nhịp
+      const L = E.L, up = Math.cos(E.r * Math.PI / 180), swing = vxClamp(E.r - limp.lag, -40, 40);
+      const ph = s / 240, sway = Math.sin(ph) * 4 + Math.sin(ph * 1.7 + 1) * 2;
+      const rel = v => v * flip * L;               // góc nhìn thấy trên màn hình (cùng chiều kim đồng hồ) -> góc trong ảnh (ảnh có thể bị lật)
+      const head = rel(-dir * (34 * up + swing * 1.1) + sway * 1.4), torso = rel(-dir * (11 * up + swing * .4) + sway * .7), legs = rel(dir * swing * .7 + sway * .8);
+      const m = (o, a) => `translate(${o.x.toFixed(1)}px,${o.y.toFixed(1)}px) rotate(${a.toFixed(2)}deg) translate(${(-o.x).toFixed(1)}px,${(-o.y).toFixed(1)}px)`;
+      q.legs.style.transform = m(q.hip, legs);
+      q.torso.style.transform = m(q.hip, torso);
+      q.head.style.transform = m(q.hip, torso) + ' ' + m(q.neck, head);
+    };
+    const limpOff = () => {
+      if (!limp.parts) return;
+      Object.values(limp.parts).forEach(v => v.remove && v.remove());
+      limp.parts = null;
+      enemyImg.style.visibility = before.imgVis;
+    };
+    const paintEnemy = s => {
       const feet = bodyPt(0, 0);
       enemy.style.transformOrigin = feetEl.x.toFixed(1) + 'px ' + feetEl.y.toFixed(1) + 'px';
       enemy.style.translate = (loc(feet.x) - loc(eX)).toFixed(2) + 'px ' + (feet.y - eY).toFixed(2) + 'px';
@@ -422,6 +466,7 @@ async function vxPlay(a, t, result, kind) {
       enemy.style.scale = (E.sx * E.Z).toFixed(4) + ' ' + (E.sy * E.Z).toFixed(4);
       enemy.style.opacity = E.o >= 1 ? before.opacity : E.o.toFixed(3);
       enemy.classList.toggle('vx-noshade', E.y > .03 || E.Z !== 1 || Math.abs(E.r) > 30);
+      limpPaint(s);
       moved = true;
     };
 
@@ -549,6 +594,7 @@ async function vxPlay(a, t, result, kind) {
       tl.key(at(9), { x: 0, r: 0, y: 0, pv: 0 }).key(h1, { x: .04, r: 10 }, 'out').key(at(13, .25), { x: far, r: 34, y: .16, pv: .3 }, 'out3')
         .key(at(13, .6), { x: far, r: 30, y: .08 }).key(at(14, .6), { x: -.06, r: -8, y: 0, pv: 0 }, 'in').key(at(15, .1), { x: 0, r: 0 });
       tl.cue(at(13, .65), () => VX_SOUND.play('taut'));
+      tl.key(at(14), { L: 0 }).key(at(16, .5), { L: .55 }).key(at(19, .4), { L: 1 }).key(tl.len - 170, { L: 1 }).key(tl.len, { L: 0 });
       // VẶN
       const h2 = at(17) + LAG;
       hit(h2, VX_STOP.twist, 'wring', 0, 10, .12, 32);
@@ -710,6 +756,7 @@ async function vxPlay(a, t, result, kind) {
       tl.key(swap - 1, { X: eX, Y: eY, Z: 1 }).key(swap, stage, 'lin')
         .key(M('bow', 300), { r: 0 }).key(M('bow', 520), { r: -4 }).key(M('hands', 120), { r: 4 }).key(M('tie'), { r: 0, pv: .7, y: 0 })
         .key(M('lift', 30), { y: 0, r: 0 }).key(M('taut', -20), { y: lift * .7, r: 7 }).key(h1, { y: lift * 1.35, r: -3 }, 'out').key(M('dance'), { y: lift, r: 2, pv: 1.25 });
+      tl.key(M('hands', 60), { L: 0 }).key(M('tie', 260), { L: 1 }).key(tl.len - 200, { L: 1 }).key(tl.len - 40, { L: 0 });
       tl.kick(h1, { r: 9, y: .03, len: 320, per: 95 });
       tieAt.forEach((x, i) => tl.kick(x + 60, { r: i % 2 ? 2.4 : -2.4, len: 110, per: 40 }));
       // khiêu vũ: nghiêng, xoay, ngả theo Vexor; vị trí trên sân trượt nhẹ
@@ -950,7 +997,7 @@ async function vxPlay(a, t, result, kind) {
       const s = tl.scene(elapsed);
       clear();
       paint(s);
-      paintEnemy();
+      paintEnemy(s);
       const cut = draw.clip ? draw.clip(s) : '';
       enemy.style.clipPath = cut ? `inset(-60% -90% ${((enemy.offsetHeight - feetEl.y) + cut * eH).toFixed(1)}px -90%)` : before.clipPath;
       const head = bodyPt(0, Math.abs(((E.r % 360) + 360) % 360 - 180) < 60 ? .2 : .98);
@@ -993,6 +1040,8 @@ async function vxPlay(a, t, result, kind) {
     cam.style.transformOrigin = camBefore.origin;
     attacker.classList.remove('vx-noshade');
     enemy.classList.remove('vx-noshade');
+    enemyIn.querySelectorAll('.vx-limp').forEach(v => v.remove());
+    if (enemyImg) enemyImg.style.visibility = before.imgVis;
     if (hidden && live() && holder.firstElementChild === original) hid(attacker, 0);
     holder.style.animationPlayState = bobs[0];
     const now = { translate: enemy.style.translate || '0px 0px', rotate: enemy.style.rotate || '0deg', scale: enemy.style.scale || '1 1' }, origin = enemy.style.transformOrigin;
