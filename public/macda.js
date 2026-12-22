@@ -10,13 +10,13 @@
  *  - Nhân vật này KHÔNG có dạng tiến hoá: hai "dạng" dùng chung một hình.
  *  Ảnh nằm ở /sprites/macda/{char,fx}/*.webp ; đổi MDV khi thay ảnh để trình duyệt tải lại.
  * ===================================================================== */
-const MDV='2';
+const MDV='4.0';
 const MDI={idle:'/sprites/macda/idle.webp?v='+MDV,w:221,h:342,ax:(125-24)/221,card:'/sprites/macda/the.webp?v=61026e2c'};
 const MDSK=window.ShadowSkills;
 
 // ---------- tải ảnh (một lần, nền) ----------
 let mdLoading=null;
-const mdLoad=()=>mdLoading||(mdLoading=MDSK.loadAll('/sprites/macda/',null,'webp','?v='+MDV));
+const mdLoad=()=>mdLoading||(MD_TIENG.warm(),mdLoading=MDSK.loadAll('/sprites/macda/',null,'webp','?v='+MDV));
 // (không tải trước lúc mở trang: SAU_NAP.macda tải khi có người chọn Mặc Dạ, chiêu cũng chờ tải xong)
 
 // ---------- đăng ký nhân vật ----------
@@ -49,35 +49,44 @@ function mdCanvases(){
 }
 
 // ---------- kịch bản âm thanh / chữ theo thời gian (giây của đoạn phim) ----------
+// [giây của kịch bản, tên tiếng, tiếng thay tạm khi chưa có file]. Tên khớp file sprites/audio/macda/macda-<tên>.mp3
+const MD_FILES={};
+const MD_TIENG=taoTieng('macda','macda',MD_FILES);
+const mdSay=taoGiong('macda','Mặc Dạ',{pick:'Đêm đói rồi.',fin:'Dạ Long, ăn đi.'},.8,.75);
 const MDCUE={
-  hit:[[.35,'whoosh'],[1.35,'whoosh'],[2.4,'cast'],[2.8,'rumble']],
-  combo:[[.7,'charge'],[1.9,'whoosh'],[3.2,'fly'],[4.5,'whoosh'],[5.6,'charge'],[6.0,'boom']],
-  fin:[[.2,'charge'],[1.55,'whoosh'],[2.1,'cast'],[3.9,'rumble'],[5.0,'cast'],[5.02,'shake'],[5.7,'fly'],[6.55,'fly'],[7.05,'charge'],[7.9,'fly'],[7.92,'shake'],[8.2,'boom'],[9.3,'rumble']]};
+  hit:[[.3,'meo_len','whoosh'],[.565,'meo_phong','whoosh'],[.83,'meo_xuyen'],[1.42,'khoi_mo'],[1.58,'meo_vong','whoosh'],[2.03,'meo_cao'],[2.4,'meo_ve'],[2.66,'bung_tay','cast'],[2.92,'dat_nut','rumble'],[3.02,'trao_dat']],
+  hit2:[[.34,'doi_tu','charge'],[.8,'doi_tan','whoosh'],[1.54,'doi_cat'],[1.9,'doi_vong','fly'],[2.71,'doi_lao','whoosh'],[3.02,'doi_hat'],[3.3,'doi_gom','charge'],[4.43,'doi_chua','fly'],[4.88,'doi_bo','boom']],
+  combo:[[.55,'cau_dem','charge'],[1,'dat_den'],[1.96,'soi_gam','whoosh'],[2.27,'soi_can'],[3.04,'qua_keu','fly'],[3.52,'qua_quat'],[4.28,'bao_vo','whoosh'],[4.9,'bao_dap'],[5.5,'nen_dem','charge'],[6.02,'gai_dem','boom']],
+  fin:[[.22,'thao_khan','charge'],[1.55,'phat_tay','whoosh'],[2.05,'man_den','cast'],[2.3,'suong_tran'],[3.9,'rong_troi','rumble'],[4.1,'noi'],[5,'rong_gam','cast'],[5.02,'shake'],[5.7,'rong_tu','fly'],[5.95,'rong_ban_1'],[6.55,'rong_tu_2','fly'],[6.8,'rong_ban_2'],[7.05,'rong_nen','charge'],[7.9,'rong_phun','fly'],[7.92,'shake'],[8.2,'no_dem','boom'],[9.3,'rong_tan','rumble']]};
 
 // ---------- chạy một đòn ----------
+const mdAlt=[0,0];   // đòn thường luân phiên: mèo, dơi, mèo, dơi...
 async function mdPlay(a,t,r,kind){
+  if(kind==='hit'&&mdAlt[a]++%2)kind='hit2';
   const g=gen,A=$('#c'+a),T=$('#c'+t),d=a?-1:1,c=F(a);
-  await mdLoad();if(g!==gen)return;
+  const t0=performance.now();await mdLoad();if(g!==gen)return;
+  if((kind==='hit'||kind==='hit2')&&room&&room.code!=='train')S.emit('lau',Math.round(1500+performance.now()-t0));   // đòn thường của Mặc Dạ dài hơn 6 giây: xin thêm thời gian để không bị cắt ngang
   const IH=ih(A),X=homeX(A,a),footY=gnd(A),pt=pos(T),
     s=IH/(MDI.h*MDSK.CHAR_SCALE),dist=Math.max(200,(pt.x-X)*d),
     st=$('#stage'),fr=$('#fx').getBoundingClientRect(),sr=st.getBoundingClientRect();
   const ov=mdCanvases();
   const L={x:X,y:footY,s,dir:d,dist,vx:sr.left-fr.left+sr.width/2,vy:sr.top-fr.top+sr.height/2,vl:sr.left-fr.left,vt:sr.top-fr.top,vw:sr.width,vh:sr.height};
-  const sk=({hit:MDSK.NORMAL,combo:MDSK.COMBO,fin:MDSK.FINISHER})[kind];
+  const sk=({hit:MDSK.NORMAL,hit2:MDSK.BAT,combo:MDSK.COMBO,fin:MDSK.FINISHER})[kind];
   // chia sát thương cho từng nhịp theo tỉ lệ của engine
   const hs=sk.hits,tot=hs.reduce((q,h)=>q+(h.dmg>=9999?0:h.dmg),0);let left=r.dmg;
   const part=hs.map((h,i)=>{
     if(i===hs.length-1)return left;
     const v=kind==='fin'?Math.floor(r.dmg*.2):Math.floor(r.dmg*h.dmg/tot*.999);
     left-=v;return v});
-  const cues=[...(MDCUE[kind]||[])],shouts=kind==='hit'?[[0,c.sk[0]],[1.4,c.sk[1]],[2.5,c.sk[2]]]:[];
+  const timed=events=>events.map(([t,...v])=>[sk.at(t),...v]);
+  const cues=timed(MDCUE[kind]||[]),shouts=kind==='hit'?timed([[0,c.sk[0]],[1.4,c.sk[1]],[2.5,c.sk[2]]]):kind==='hit2'?timed([[0,'Dạ Dực Tán Ảnh!'],[1.92,'Hồi Dực!'],[3.47,'Toái Nguyệt!']]):[];
   if(kind==='combo'){document.body.classList.add('ult');bigText('✦ '+c.ult.replace('!','')+' ✦','#d9c2ff',1200);shout(a,c.ult,1)}
   if(kind==='fin'){document.body.classList.add('ult');SFX.charge()}
   let bigDone=false,hidden=false;
   const saved={z:T.style.zIndex,o:T.style.transformOrigin};
   T.style.zIndex=9;T.style.transformOrigin='50% 100%';
   const applyEnemy=(e,sc,dir,tt)=>{
-    if(!hidden){hid(A,1);hidden=true}
+    if(e&&!hidden){hid(A,1);hidden=true}
     if(!e){['translate','rotate','scale','opacity','filter'].forEach(k=>T.style[k]='');T.style.transformOrigin=saved.o;return}
     T.style.translate=`${e.x*sc*dir}px ${e.y*sc}px`;
     T.style.rotate=`${e.rot*dir}rad`;
@@ -86,9 +95,9 @@ async function mdPlay(a,t,r,kind){
     const fl=Math.min(1,e.flash||0),tn=e.tint||0;
     T.style.filter=(fl>.02||tn>.02)?`brightness(${1+fl*1.2+tn*-.25}) saturate(${1-fl*.5}) drop-shadow(0 0 ${6+fl*14}px rgba(160,90,255,${Math.min(1,fl+tn*.8)}))`:'';
     // âm thanh / chữ theo mốc thời gian
-    while(cues.length&&tt>=cues[0][0]){const q=cues.shift();if(q[1]==='shake')shakeStage();else SFX[q[1]]&&SFX[q[1]]()}
+    while(cues.length&&tt>=cues[0][0]){const q=cues.shift();if(q[1]==='shake')shakeStage();else if(q[1]==='noi'){mdSay('fin','macda#'+a);shout(a,'“Dạ Long, ăn đi.”',1)}else MD_TIENG.play(q[1],()=>q[2]&&SFX[q[2]]&&SFX[q[2]]())}
     while(shouts.length&&tt>=shouts[0][0]){shout(a,shouts.shift()[1],1)}
-    if(kind==='fin'&&!bigDone&&tt>=3.6){bigDone=true;bigText('✦ VẠN THÚ DẠ YẾN ✦','#d9c2ff',1900)}
+    if(kind==='fin'&&!bigDone&&tt>=sk.at(3.6)){bigDone=true;bigText('✦ VẠN THÚ DẠ YẾN ✦','#d9c2ff',1900)}
   };
   try{
     await ov.api.play(sk,L,{
@@ -96,7 +105,7 @@ async function mdPlay(a,t,r,kind){
       onEnemy:applyEnemy,
       onHit:(i,h)=>{
         const last=i===sk.hits.length-1;
-        impact(t,r,c.c2,'-'+part[i],kind==='hit'?0:(last?1:0));
+        impact(t,r,c.c2,'-'+part[i],(kind==='hit'||kind==='hit2')?0:(last?1:0));
         if(h.big)shakeStage()}
     });
   }catch(e){console.error('Lỗi hoạt ảnh Mặc Dạ:',e)}

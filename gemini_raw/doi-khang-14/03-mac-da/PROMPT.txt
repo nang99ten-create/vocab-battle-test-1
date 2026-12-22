@@ -1,0 +1,144 @@
+MẶC DẠ: DÁN TỪNG KHỐI VÀO CHATGPT, MỖI KHỐI MỘT TIN NHẮN
+Mở một cuộc trò chuyện mới cho riêng nhân vật này. Dòng có dấu === là hướng dẫn cho bạn, không cần dán.
+
+
+=== TỜ 1 (6 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: mac-da-to-1.png ===
+
+Create ONE image: a pose sheet of 6 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a tall pale sorceress with extremely long wavy silver-lavender hair covering part of her face, a black blindfold, long black gown with dark violet lining and torn trailing hem, one leg showing with a thigh strap and black boots, claw-like nails, a small black cat curled on her shoulder.
+Keep in every pose: her hands are always empty, the black cat stays on her shoulder unless the pose says otherwise. Movement of cloth and hair: the huge hair and gown flow like smoke.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Walk 1 of 4: front foot landing, arms relaxed in guard, calm forward pressure.
+  2. Walk 2 of 4: weight fully over the front foot, back foot leaving the ground.
+  3. Walk 3 of 4: the other foot landing in front.
+  4. Walk 4 of 4: passing pose, one knee slightly raised.
+  5. Forward dash: body leaning far forward, low and fast, rear leg pushing off.
+  6. Back-dash: hopping backwards, chest pulled back, front arm guarding, eyes on the enemy.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat chroma green #00FF00, completely flat, no gradient, no floor, no shadow, and no green on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 2 (6 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: mac-da-to-2.png ===
+
+Create ONE image: a pose sheet of 6 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a tall pale sorceress with extremely long wavy silver-lavender hair covering part of her face, a black blindfold, long black gown with dark violet lining and torn trailing hem, one leg showing with a thigh strap and black boots, claw-like nails, a small black cat curled on her shoulder.
+Keep in every pose: her hands are always empty, the black cat stays on her shoulder unless the pose says otherwise. Movement of cloth and hair: the huge hair and gown flow like smoke.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Jump start: just left the ground, body stretched upward, toes pointing down.
+  2. Jump apex: knees tucked, arms balanced, everything floating.
+  3. Falling: legs reaching for the ground, hair and cloth blown upward.
+  4. Landing: both knees deeply bent, cloth settling.
+  5. Blocking stance: sideways, front arm (or weapon) raised as a shield before the face and chest, back leg braced.
+  6. Victory pose that shows the personality, relaxed, looking toward the viewer.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat chroma green #00FF00, completely flat, no gradient, no floor, no shadow, and no green on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 3 (5 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: mac-da-to-3.png ===
+
+Create ONE image: a pose sheet of 5 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a tall pale sorceress with extremely long wavy silver-lavender hair covering part of her face, a black blindfold, long black gown with dark violet lining and torn trailing hem, one leg showing with a thigh strap and black boots, claw-like nails, a small black cat curled on her shoulder.
+Keep in every pose: her hands are always empty, the black cat stays on her shoulder unless the pose says otherwise. Movement of cloth and hair: the huge hair and gown flow like smoke.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Hit in the face: head snapped back, upper body thrown backward, one foot lifting, eyes shut.
+  2. Hit in the stomach: folded forward, hips pushed back, both arms around the belly.
+  3. Dazed: standing unsteadily, knees weak, head and arms hanging.
+  4. Knocked into the air: flying backwards (toward the left), chest up, arms and legs trailing in front.
+  5. Falling on the back: body almost horizontal in the air, head lower than the feet.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat chroma green #00FF00, completely flat, no gradient, no floor, no shadow, and no green on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 4 (3 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: mac-da-to-4.png ===
+
+Create ONE image: a pose sheet of 3 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a tall pale sorceress with extremely long wavy silver-lavender hair covering part of her face, a black blindfold, long black gown with dark violet lining and torn trailing hem, one leg showing with a thigh strap and black boots, claw-like nails, a small black cat curled on her shoulder.
+Keep in every pose: her hands are always empty, the black cat stays on her shoulder unless the pose says otherwise. Movement of cloth and hair: the huge hair and gown flow like smoke.
+Layout: landscape 1536x1024, 3 columns x 1 row, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Lying flat on the back on the ground, head at the left, feet at the right, seen from the side.
+  2. Getting up: one knee and one hand on the ground, looking up at the enemy.
+  3. Defeated: on both knees, head down, exhausted.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat chroma green #00FF00, completely flat, no gradient, no floor, no shadow, and no green on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 5 (6 dáng). Đính kèm: 00-chuan.png và to-5-tham-chieu.jpg. Lưu ảnh nhận được thành: mac-da-to-5.png ===
+
+Create ONE image: a pose sheet of 6 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a tall pale sorceress with extremely long wavy silver-lavender hair covering part of her face, a black blindfold, long black gown with dark violet lining and torn trailing hem, one leg showing with a thigh strap and black boots, claw-like nails, a small black cat curled on her shoulder.
+Keep in every pose: her hands are always empty, the black cat stays on her shoulder unless the pose says otherwise. Movement of cloth and hair: the huge hair and gown flow like smoke.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Half turned away, long sleeve arm drawn across her body, knees slightly bent, hair following.
+  2. Stepping in, arm slashed across at face height with claw fingers open, wide sleeve spread like a wing.
+  3. Dropping her front shoulder forward and low, head turned, the cat crouching ready to spring from the shoulder.
+  4. Front shoulder thrust forward, arm swept down behind her, NO cat on the shoulder.
+  5. Both palms pushing down toward the floor in front, deep knee bend, gown pooling.
+  6. Both hands clenched like closing jaws in front of her chest, body rising, hair blown upward.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat chroma green #00FF00, completely flat, no gradient, no floor, no shadow, and no green on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 6 (4 dáng). Đính kèm: 00-chuan.png và to-6-tham-chieu.jpg. Lưu ảnh nhận được thành: mac-da-to-6.png ===
+
+Create ONE image: a pose sheet of 4 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a tall pale sorceress with extremely long wavy silver-lavender hair covering part of her face, a black blindfold, long black gown with dark violet lining and torn trailing hem, one leg showing with a thigh strap and black boots, claw-like nails, a small black cat curled on her shoulder.
+Keep in every pose: her hands are always empty, the black cat stays on her shoulder unless the pose says otherwise. Movement of cloth and hair: the huge hair and gown flow like smoke.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Kneeling on one knee, one hand flat on the ground, other arm stretched behind.
+  2. Standing up fast, one arm ripped straight upward with clawed fingers, back arched, gown whipping up.
+  3. Leaning so far forward she almost floats flat, both arms swept back, hair and gown melting into long trailing shapes, feet hidden.
+  4. Rising from a low crouch with a diagonal upward claw slash, eyes level hidden by blindfold.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat chroma green #00FF00, completely flat, no gradient, no floor, no shadow, and no green on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 7 (3 dáng). Đính kèm: 00-chuan.png và to-7-tham-chieu.jpg. Lưu ảnh nhận được thành: mac-da-to-7.png ===
+
+Create ONE image: a pose sheet of 3 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a tall pale sorceress with extremely long wavy silver-lavender hair covering part of her face, a black blindfold, long black gown with dark violet lining and torn trailing hem, one leg showing with a thigh strap and black boots, claw-like nails, a small black cat curled on her shoulder.
+Keep in every pose: her hands are always empty, the black cat stays on her shoulder unless the pose says otherwise. Movement of cloth and hair: the huge hair and gown flow like smoke.
+Layout: landscape 1536x1024, 3 columns x 1 row, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Floating in the air, one arm flung diagonally down and forward with the sleeve opened, legs together trailing back.
+  2. Sharp command gesture: one leg forward, arm thrown straight forward with two fingers pointing, other hand holding the gown, hair blasted back.
+  3. One hand gripping the knot of the blindfold at the back of her head, chin lowered, faint smile.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat chroma green #00FF00, completely flat, no gradient, no floor, no shadow, and no green on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== HIỆU ỨNG 1: Vệt đánh thường. Đính kèm: 00-chuan.png và chieu-cu-I.jpg. Lưu thành: mac-da-hieu-ung-1.png ===
+
+Create ONE image of game effects only, matching the painting style and colors of the effects in the attached screenshot. No character, no hands, no weapon.
+Layout: landscape 1536x1024, 3 separate small effects side by side in one row, one per cell, wide empty margin around each. Everything moves or points to the RIGHT.
+  1. Three parallel dark violet claw marks, thin glowing edges.
+  2. A black cat leaping forward with claws out, side view, facing right.
+  3. A snarling wolf head made of black smoke biting upward.
+Background: pure flat chroma green #00FF00, completely flat, no floor, no shadow, no text. Clean edges, bright core, no soft fog that melts into the background.
+
+
+=== HIỆU ỨNG 2: Báo đen chạy sát đất. Đính kèm: 00-chuan.png và chieu-cu-I.jpg. Lưu thành: mac-da-hieu-ung-2.png ===
+
+Create ONE image of game effects only, matching the painting style and colors of the effects in the attached screenshot. No character, no hands, no weapon.
+Layout: landscape 1536x1024, one big effect filling the width, phases clearly separated. Everything moves or points to the RIGHT.
+  A large black panther sprinting to the right, very low to the ground, body made of night smoke with violet rim light, 3 running phases side by side.
+Background: pure flat chroma green #00FF00, completely flat, no floor, no shadow, no text. Clean edges, bright core, no soft fog that melts into the background.

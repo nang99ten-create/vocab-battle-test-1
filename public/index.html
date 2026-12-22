@@ -429,7 +429,8 @@ const FH={n:120,s:105};
 
 for(let i=0;i<9;i++){const l=document.createElement('i');l.className='leaf';l.style.cssText=`left:${55+(i*37)%70}%;top:${(i*23)%55}%;animation-duration:${9+(i*7)%8}s;animation-delay:-${(i*13)%11}s;scale:${.6+(i%3)*.3}`;(i%3?$('#cam'):$('#stage')).appendChild(l)}
 function setScene(){}
-function fit(){document.documentElement.style.setProperty('--k',Math.max(.2,$('#stage').clientWidth*.0006).toFixed(3))}
+function fit(){const w=$('#stage').clientWidth;if(w)document.documentElement.style.setProperty('--k',Math.max(.2,w*.0006).toFixed(3))} // sân đang ẩn thì rộng 0: bỏ qua, kẻo nhân vật bị thu nhỏ
+new ResizeObserver(fit).observe($('#stage')); // sân vừa hiện ra hoặc đổi cỡ là đo lại ngay
 addEventListener('resize',fit);fit();
 
 // ===== âm thanh (tự tạo bằng code) =====
@@ -868,6 +869,7 @@ async function evFinS(a,t,r,c,d){
   })}
 
 S.on('res',async r=>{
+  if($('#stage').getBoundingClientRect().top<-20)scrollTo({top:0,behavior:'smooth'}); // điện thoại nằm ngang: đang cuộn xuống chọn đáp án thì kéo lên lại để xem ra đòn
   clearInterval(tmr);locked=true;stage=3;
   if(r.fatal)finP=new Promise(x=>finDone=x);$('#ow').classList.remove('hidden');
   const bs=document.querySelectorAll('#op .opt');bs[r.c]&&bs[r.c].classList.add('ok');$('#bad').textContent='';
@@ -2920,6 +2922,7 @@ NHAN_VAT_MOI.forEach(n=>{
 });
 </script>
 <script src="/lux-data.js"></script><script src="/lux.js"></script>
+<script src="/tieng.js"></script>
 <script src="/macda-manifest.js"></script>
 <script src="/macda-engine.js"></script>
 <script src="/macda.js"></script>

@@ -1,0 +1,128 @@
+AMANZO: DÁN TỪNG KHỐI VÀO CHATGPT, MỖI KHỐI MỘT TIN NHẮN
+Mở một cuộc trò chuyện mới cho riêng nhân vật này. Dòng có dấu === là hướng dẫn cho bạn, không cần dán.
+
+
+=== TỜ 1 (6 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: amanzo-to-1.png ===
+
+Create ONE image: a pose sheet of 6 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young forest mage with messy dark brown hair, a layered moss-green hooded cloak with leaf embroidery and gold edges, brown leather belts, pouches and boots, holding a thin wooden wand.
+Keep in every pose: wand always in the hand, no glow at its tip. Movement of cloth and hair: the wide cloak opens like leaves.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Walk 1 of 4: front foot landing, arms relaxed in guard, calm forward pressure.
+  2. Walk 2 of 4: weight fully over the front foot, back foot leaving the ground.
+  3. Walk 3 of 4: the other foot landing in front.
+  4. Walk 4 of 4: passing pose, one knee slightly raised.
+  5. Forward dash: body leaning far forward, low and fast, rear leg pushing off.
+  6. Back-dash: hopping backwards, chest pulled back, front arm guarding, eyes on the enemy.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 2 (6 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: amanzo-to-2.png ===
+
+Create ONE image: a pose sheet of 6 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young forest mage with messy dark brown hair, a layered moss-green hooded cloak with leaf embroidery and gold edges, brown leather belts, pouches and boots, holding a thin wooden wand.
+Keep in every pose: wand always in the hand, no glow at its tip. Movement of cloth and hair: the wide cloak opens like leaves.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Jump start: just left the ground, body stretched upward, toes pointing down.
+  2. Jump apex: knees tucked, arms balanced, everything floating.
+  3. Falling: legs reaching for the ground, hair and cloth blown upward.
+  4. Landing: both knees deeply bent, cloth settling.
+  5. Blocking stance: sideways, front arm (or weapon) raised as a shield before the face and chest, back leg braced.
+  6. Hit in the face: head snapped back, upper body thrown backward, one foot lifting, eyes shut.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 3 (4 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: amanzo-to-3.png ===
+
+Create ONE image: a pose sheet of 4 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young forest mage with messy dark brown hair, a layered moss-green hooded cloak with leaf embroidery and gold edges, brown leather belts, pouches and boots, holding a thin wooden wand.
+Keep in every pose: wand always in the hand, no glow at its tip. Movement of cloth and hair: the wide cloak opens like leaves.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Hit in the stomach: folded forward, hips pushed back, both arms around the belly.
+  2. Dazed: standing unsteadily, knees weak, head and arms hanging.
+  3. Knocked into the air: flying backwards (toward the left), chest up, arms and legs trailing in front.
+  4. Falling on the back: body almost horizontal in the air, head lower than the feet.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 4 (3 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: amanzo-to-4.png ===
+
+Create ONE image: a pose sheet of 3 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young forest mage with messy dark brown hair, a layered moss-green hooded cloak with leaf embroidery and gold edges, brown leather belts, pouches and boots, holding a thin wooden wand.
+Keep in every pose: wand always in the hand, no glow at its tip. Movement of cloth and hair: the wide cloak opens like leaves.
+Layout: landscape 1536x1024, 3 columns x 1 row, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Lying flat on the back on the ground, head at the left, feet at the right, seen from the side.
+  2. Getting up: one knee and one hand on the ground, looking up at the enemy.
+  3. Defeated: on both knees, head down, exhausted.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 5 (6 dáng). Đính kèm: 00-chuan.png và to-5-tham-chieu.jpg. Lưu ảnh nhận được thành: amanzo-to-5.png ===
+
+Create ONE image: a pose sheet of 6 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young forest mage with messy dark brown hair, a layered moss-green hooded cloak with leaf embroidery and gold edges, brown leather belts, pouches and boots, holding a thin wooden wand.
+Keep in every pose: wand always in the hand, no glow at its tip. Movement of cloth and hair: the wide cloak opens like leaves.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Wand hand raised beside the ear, other hand holding the cloak edge, light step forward.
+  2. Quick downward wand tap at arm length, wrist snapped, front knee bent.
+  3. Empty sleeve arm pulled far back across the body, wand hand in front for balance.
+  4. Sleeve arm whipped out horizontally with an open palm, cloak spinning, the vine itself NOT drawn.
+  5. Side-foot kick like passing a football, arms out for balance, amused face.
+  6. Springing up from the crouch, wand pulled from the ground straight upward, cloak lifted all around.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 6 (5 dáng). Đính kèm: 00-chuan.png và to-6-tham-chieu.jpg. Lưu ảnh nhận được thành: amanzo-to-6.png ===
+
+Create ONE image: a pose sheet of 5 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young forest mage with messy dark brown hair, a layered moss-green hooded cloak with leaf embroidery and gold edges, brown leather belts, pouches and boots, holding a thin wooden wand.
+Keep in every pose: wand always in the hand, no glow at its tip. Movement of cloth and hair: the wide cloak opens like leaves.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Tight forward roll wrapped in the leaf cloak, only the hair and one boot visible.
+  2. Coming out of the roll with a low sweeping kick, one hand on the ground.
+  3. Hanging from one raised hand as if holding a big leaf stem, both boots kicking down and forward, cloak like a parachute.
+  4. Kneeling, wand planted in the ground, other fist twisting and closing as if wringing a rope, teeth clenched.
+  5. Wide sowing gesture, arm swung in a half circle with fingers opening, head tilted with a sly smile.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== HIỆU ỨNG 1: Vệt đánh thường. Đính kèm: 00-chuan.png và chieu-cu-I.jpg. Lưu thành: amanzo-hieu-ung-1.png ===
+
+Create ONE image of game effects only, matching the painting style and colors of the effects in the attached screenshot. No character, no hands, no weapon.
+Layout: landscape 1536x1024, 3 separate small effects side by side in one row, one per cell, wide empty margin around each. Everything moves or points to the RIGHT.
+  1. A short green vine whip lash with two leaves.
+  2. A small spring-loaded mushroom popping up, cap squashed then stretched.
+  3. A tiny burst of leaves and pollen.
+Background: pure flat magenta #FF00FF, completely flat, no floor, no shadow, no text. Clean edges, bright core, no soft fog that melts into the background.
+
+
+=== HIỆU ỨNG 2: Rễ chạy sát đất. Đính kèm: 00-chuan.png và chieu-cu-I.jpg. Lưu thành: amanzo-hieu-ung-2.png ===
+
+Create ONE image of game effects only, matching the painting style and colors of the effects in the attached screenshot. No character, no hands, no weapon.
+Layout: landscape 1536x1024, one big effect filling the width, phases clearly separated. Everything moves or points to the RIGHT.
+  A line of thick twisting roots breaking through soil and running to the right, 3 phases side by side: small cracks, roots rising, roots coiling shut.
+Background: pure flat magenta #FF00FF, completely flat, no floor, no shadow, no text. Clean edges, bright core, no soft fog that melts into the background.

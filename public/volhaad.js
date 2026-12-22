@@ -5,9 +5,20 @@
  * của gói; viền lửa ma, sợi hồn, vết chém neo vào hồn. Hồn rời thân thì thân tối đi, gục đầu nhẹ.
  * Đánh vào hồn: hồn giật trước, 40 ms sau thân giật theo cùng hướng, nhỏ hơn một nửa.
  * Kết liễu: 4–6 nhân vật khác (3 trên điện thoại) hiện thành hồn ma bị xích vào ngực Volhaad.
- * Chưa có âm thanh riêng (đợi file), cú trúng dùng tiếng chung của game.
+ * Tiếng riêng: sprites/audio/volhaad/volhaad-<tên>.mp3, thêm tên vào VH_FILES. Chưa có file thì cú trúng vẫn dùng tiếng chung.
  */
+const VH_FILES = {};
+const VH_TIENG = taoTieng('volhaad', 'volhaad', VH_FILES);
+const vhSay = taoGiong('volhaad', 'Volhaad', { pick: 'Hồn ngươi, ta giữ.', fin: 'Thêm một linh hồn.' }, .72, .5);
+/* khung kịch bản (1/12 giây một khung) -> tên tiếng */
+const VH_CUE = {
+  dt1: { 3: 'nem_moc', 6: 'moc_dinh', 8: 'giat_hon', 10: 'vo_xich', 11: 'thu_xich' },
+  dt2: { 3: 'tay_ma', 5: 'nhac_hon', 7: 'vung_xich', 9: 'chem_hon', 11: 'hon_ve' },
+  lk: { 2: 'keo_le', 7: 'buoc_toi', 11: 'cham_nguc', 13: 'rut_hon', 16: 'hon_boc', 20: 'lay_da_1', 22: 'chem_1', 28: 'hat_len', 32: 'lay_da_2', 34: 'xoay_chem', 38: 'nhac_xich', 40: 'bo_doc', 46: 'nguc_sang', 51: 'dap_hon', 53: 'nhap_xac' },
+  kl: { 2: 'im_lang', 7: 'tat_den', 8: 'mo_mat', 13: 'san_hoa', 19: 'song_am', 29: 'phong_xich', 31: 'van_hon', 38: 'tay_troi', 41: 'tay_ghi', 44: 'nuoc_khep', 46: 'chim', 52: 'hon_ap', 55: 'suon_mo', 57: 'hon_gao', 61: 'suon_khoa', 64: 'hut_hon', 67: 'suon_khep', 70: 'hoi_tho', 75: 'den_sang', 82: 'song_can' }
+};
 const VH_PACK = pkRegister({
+  sound: (move, f, a) => { if (move === 'kl' && f === 76) vhSay('fin', 'volhaad#' + a); const n = (VH_CUE[move] || {})[f]; if (n) VH_TIENG.play(n); }, warmSound: () => VH_TIENG.warm(),
   key: 'volhaad', flag: 'vh', name: 'Volhaad', data: VH_DATA, root: '/sprites/volhaad/',
   tall: 430, c1: '#c8fff0', c2: '#1f6b57', color: '#7dffd8',
   names: { dt1: 'Móc Hồn!', dt2: 'Lìa Xác!', lk: 'GẶT HỒN!', kl: 'NGỤC VẠN HỒN' },

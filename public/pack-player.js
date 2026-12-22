@@ -64,6 +64,7 @@ function pkRegister(P) {
   P.warm = () => {
     if (warmed) return;
     warmed = true;
+    if (P.warmSound) P.warmSound();
     const list = ['dt1', 'dt2', 'lk', 'kl'].flatMap(m => [...P.use[m].keys()]).filter((v, i, a) => a.indexOf(v) === i).map(P.src);
     const next = () => { const s = list.shift(); if (s) pkBlob(s).catch(() => {}).then(next); };
     for (let i = 0; i < 4; i++) next();
@@ -473,7 +474,7 @@ async function pkPlay(P, a, t, result, kind) {
       const head = poseBox(E.r, E.sy);
       const R = soulRef || ref;
       pin.x = loc(soulRef ? soulRef.ax : E.x + head[0]); pin.y = Math.max(40, (soulRef ? soulRef.ay - eH * .9 * (soulRef.sz || 1) : E.y - eH * E.sy * (Math.abs(E.r) > 45 ? .45 : 1)) - 14);
-      if (i !== lastTick) { lastTick = i; tend(i); }
+      if (i !== lastTick) { if (P.sound) for (let j = Math.max(0, lastTick + 1); j <= i; j++) if (!j || D.ticks[j].f !== D.ticks[j - 1].f) P.sound(move, D.ticks[j].f, a); lastTick = i; tend(i); }
       while (evNext < evs.length && evs[evNext].t <= i) {
         const ev = evs[evNext++];
         try {

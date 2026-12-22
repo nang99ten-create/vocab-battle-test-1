@@ -1,0 +1,123 @@
+YETI HYDROSMIND: DÁN TỪNG KHỐI VÀO CHATGPT, MỖI KHỐI MỘT TIN NHẮN
+Mở một cuộc trò chuyện mới cho riêng nhân vật này. Dòng có dấu === là hướng dẫn cho bạn, không cần dán.
+
+
+=== TỜ 1 (6 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: yeti-to-1.png ===
+
+Create ONE image: a pose sheet of 6 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young man with short white hair wearing a white polar-bear hooded fur cloak (bear head as the hood), big fluffy white bear-paw gloves and boots, dark navy jacket and baggy trousers with light blue crystal patterns; clean anime cel-shading with dark outlines.
+Keep in every pose: bear-paw gloves always on, hood always up. Movement of cloth and hair: the heavy fur cloak lags behind and bounces.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Walk 1 of 4: front foot landing, arms relaxed in guard, calm forward pressure.
+  2. Walk 2 of 4: weight fully over the front foot, back foot leaving the ground.
+  3. Walk 3 of 4: the other foot landing in front.
+  4. Walk 4 of 4: passing pose, one knee slightly raised.
+  5. Forward dash: body leaning far forward, low and fast, rear leg pushing off.
+  6. Back-dash: hopping backwards, chest pulled back, front arm guarding, eyes on the enemy.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 2 (6 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: yeti-to-2.png ===
+
+Create ONE image: a pose sheet of 6 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young man with short white hair wearing a white polar-bear hooded fur cloak (bear head as the hood), big fluffy white bear-paw gloves and boots, dark navy jacket and baggy trousers with light blue crystal patterns; clean anime cel-shading with dark outlines.
+Keep in every pose: bear-paw gloves always on, hood always up. Movement of cloth and hair: the heavy fur cloak lags behind and bounces.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Falling: legs reaching for the ground, hair and cloth blown upward.
+  2. Blocking stance: sideways, front arm (or weapon) raised as a shield before the face and chest, back leg braced.
+  3. Victory pose that shows the personality, relaxed, looking toward the viewer.
+  4. Hit in the face: head snapped back, upper body thrown backward, one foot lifting, eyes shut.
+  5. Hit in the stomach: folded forward, hips pushed back, both arms around the belly.
+  6. Dazed: standing unsteadily, knees weak, head and arms hanging.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 3 (5 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: yeti-to-3.png ===
+
+Create ONE image: a pose sheet of 5 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young man with short white hair wearing a white polar-bear hooded fur cloak (bear head as the hood), big fluffy white bear-paw gloves and boots, dark navy jacket and baggy trousers with light blue crystal patterns; clean anime cel-shading with dark outlines.
+Keep in every pose: bear-paw gloves always on, hood always up. Movement of cloth and hair: the heavy fur cloak lags behind and bounces.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Knocked into the air: flying backwards (toward the left), chest up, arms and legs trailing in front.
+  2. Falling on the back: body almost horizontal in the air, head lower than the feet.
+  3. Lying flat on the back on the ground, head at the left, feet at the right, seen from the side.
+  4. Getting up: one knee and one hand on the ground, looking up at the enemy.
+  5. Defeated: on both knees, head down, exhausted.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 4 (5 dáng). Đính kèm: 00-chuan.png và to-4-tham-chieu.jpg. Lưu ảnh nhận được thành: yeti-to-4.png ===
+
+Create ONE image: a pose sheet of 5 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young man with short white hair wearing a white polar-bear hooded fur cloak (bear head as the hood), big fluffy white bear-paw gloves and boots, dark navy jacket and baggy trousers with light blue crystal patterns; clean anime cel-shading with dark outlines.
+Keep in every pose: bear-paw gloves always on, hood always up. Movement of cloth and hair: the heavy fur cloak lags behind and bounces.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Heavy wind-up, bear paw pulled far back at shoulder height, other paw forward, wide stance.
+  2. Big open-paw slap across at head height, torso fully rotated, cloak swinging around.
+  3. Lowering the front shoulder, chin tucked, both fists at the chest.
+  4. Shoulder tackle at full extension, front knee deeply bent, bear hood pointing forward.
+  5. Both paws hammered down together to knee height in front, back curved, feet wide, cloak flying up.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 5 (5 dáng). Đính kèm: 00-chuan.png và to-5-tham-chieu.jpg. Lưu ảnh nhận được thành: yeti-to-5.png ===
+
+Create ONE image: a pose sheet of 5 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young man with short white hair wearing a white polar-bear hooded fur cloak (bear head as the hood), big fluffy white bear-paw gloves and boots, dark navy jacket and baggy trousers with light blue crystal patterns; clean anime cel-shading with dark outlines.
+Keep in every pose: bear-paw gloves always on, hood always up. Movement of cloth and hair: the heavy fur cloak lags behind and bounces.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Very low crouch, one paw almost scraping the ground behind him.
+  2. Bear uppercut, whole body rising on tiptoe, paw above the head, happy roar.
+  3. Belly-sliding forward like a polar bear on ice, both arms stretched forward, legs up behind, cheerful face.
+  4. Pushing up from the slide with one paw, sliding to a stop on one knee.
+  5. Falling seated body slam, legs forward, arms up, cloak ballooning above.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 6 (6 dáng). Đính kèm: 00-chuan.png và to-6-tham-chieu.jpg. Lưu ảnh nhận được thành: yeti-to-6.png ===
+
+Create ONE image: a pose sheet of 6 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young man with short white hair wearing a white polar-bear hooded fur cloak (bear head as the hood), big fluffy white bear-paw gloves and boots, dark navy jacket and baggy trousers with light blue crystal patterns; clean anime cel-shading with dark outlines.
+Keep in every pose: bear-paw gloves always on, hood always up. Movement of cloth and hair: the heavy fur cloak lags behind and bounces.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Stomping hard on the front foot, both fists clenched low, dust-free, no effects.
+  2. Javelin wind-up with an EMPTY raised paw behind the head, other paw aiming forward, wide stance.
+  3. Follow-through of a javelin throw, throwing arm fully forward and empty, back leg lifted.
+  4. Charging forward with both arms wide open for a hug, mouth open, cloak streaming.
+  5. Tight bear hug pose with arms closed around empty space at chest height, leaning back, one foot lifted (the enemy is added by the game).
+  6. Throwing something heavy upward with both arms, looking up, knees straightening.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== HIỆU ỨNG 1: Vệt đánh thường. Đính kèm: 00-chuan.png và chieu-cu-I.jpg. Lưu thành: yeti-hieu-ung-1.png ===
+
+Create ONE image of game effects only, matching the painting style and colors of the effects in the attached screenshot. No character, no hands, no weapon.
+Layout: landscape 1536x1024, 3 separate small effects side by side in one row, one per cell, wide empty margin around each. Everything moves or points to the RIGHT.
+  1. A broad icy claw swipe with three pale blue lines and snow dust.
+  2. A burst of snow and small ice chips from a heavy hit.
+  3. A flat ice skid trail on the floor.
+Background: pure flat magenta #FF00FF, completely flat, no floor, no shadow, no text. Clean edges, bright core, no soft fog that melts into the background.

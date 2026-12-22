@@ -1,0 +1,145 @@
+RICHTER: DÁN TỪNG KHỐI VÀO CHATGPT, MỖI KHỐI MỘT TIN NHẮN
+Mở một cuộc trò chuyện mới cho riêng nhân vật này. Dòng có dấu === là hướng dẫn cho bạn, không cần dán.
+
+
+=== TỜ 1 (6 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: richter-to-1.png ===
+
+Create ONE image: a pose sheet of 6 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young desert wanderer with messy brown hair under a wide brown leather cowboy hat, a tan fringed poncho with diamond patterns and leather straps, fingerless brown gloves, white trousers and tall laced brown boots; clean anime cel-shading with thin dark outlines.
+Keep in every pose: hands empty, hat always on, calm half-hidden eyes. Movement of cloth and hair: the poncho fringe swings a beat late.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Walk 1 of 4: front foot landing, arms relaxed in guard, calm forward pressure.
+  2. Walk 2 of 4: weight fully over the front foot, back foot leaving the ground.
+  3. Walk 3 of 4: the other foot landing in front.
+  4. Walk 4 of 4: passing pose, one knee slightly raised.
+  5. Forward dash: body leaning far forward, low and fast, rear leg pushing off.
+  6. Back-dash: hopping backwards, chest pulled back, front arm guarding, eyes on the enemy.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 2 (6 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: richter-to-2.png ===
+
+Create ONE image: a pose sheet of 6 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young desert wanderer with messy brown hair under a wide brown leather cowboy hat, a tan fringed poncho with diamond patterns and leather straps, fingerless brown gloves, white trousers and tall laced brown boots; clean anime cel-shading with thin dark outlines.
+Keep in every pose: hands empty, hat always on, calm half-hidden eyes. Movement of cloth and hair: the poncho fringe swings a beat late.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Jump start: just left the ground, body stretched upward, toes pointing down.
+  2. Jump apex: knees tucked, arms balanced, everything floating.
+  3. Falling: legs reaching for the ground, hair and cloth blown upward.
+  4. Landing: both knees deeply bent, cloth settling.
+  5. Blocking stance: sideways, front arm (or weapon) raised as a shield before the face and chest, back leg braced.
+  6. Victory pose that shows the personality, relaxed, looking toward the viewer.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 3 (5 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: richter-to-3.png ===
+
+Create ONE image: a pose sheet of 5 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young desert wanderer with messy brown hair under a wide brown leather cowboy hat, a tan fringed poncho with diamond patterns and leather straps, fingerless brown gloves, white trousers and tall laced brown boots; clean anime cel-shading with thin dark outlines.
+Keep in every pose: hands empty, hat always on, calm half-hidden eyes. Movement of cloth and hair: the poncho fringe swings a beat late.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Hit in the face: head snapped back, upper body thrown backward, one foot lifting, eyes shut.
+  2. Hit in the stomach: folded forward, hips pushed back, both arms around the belly.
+  3. Dazed: standing unsteadily, knees weak, head and arms hanging.
+  4. Knocked into the air: flying backwards (toward the left), chest up, arms and legs trailing in front.
+  5. Falling on the back: body almost horizontal in the air, head lower than the feet.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 4 (3 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: richter-to-4.png ===
+
+Create ONE image: a pose sheet of 3 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young desert wanderer with messy brown hair under a wide brown leather cowboy hat, a tan fringed poncho with diamond patterns and leather straps, fingerless brown gloves, white trousers and tall laced brown boots; clean anime cel-shading with thin dark outlines.
+Keep in every pose: hands empty, hat always on, calm half-hidden eyes. Movement of cloth and hair: the poncho fringe swings a beat late.
+Layout: landscape 1536x1024, 3 columns x 1 row, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Lying flat on the back on the ground, head at the left, feet at the right, seen from the side.
+  2. Getting up: one knee and one hand on the ground, looking up at the enemy.
+  3. Defeated: on both knees, head down, exhausted.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 5 (6 dáng). Đính kèm: 00-chuan.png và to-5-tham-chieu.jpg. Lưu ảnh nhận được thành: richter-to-5.png ===
+
+Create ONE image: a pose sheet of 6 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young desert wanderer with messy brown hair under a wide brown leather cowboy hat, a tan fringed poncho with diamond patterns and leather straps, fingerless brown gloves, white trousers and tall laced brown boots; clean anime cel-shading with thin dark outlines.
+Keep in every pose: hands empty, hat always on, calm half-hidden eyes. Movement of cloth and hair: the poncho fringe swings a beat late.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Arms crossed under the poncho, shoulder turned toward the enemy, one foot sliding forward.
+  2. Sharp elbow strike forward at chest height, poncho folded over the arm, hat brim low.
+  3. Weight on the back leg, front knee lifted, hands still hidden in the poncho.
+  4. Low snapping side kick at shin height with the heavy boot, torso leaning back, one hand holding the hat.
+  5. Deep stance, fist pulled back to the hip, other palm open forward.
+  6. Heavy straight punch with the whole body behind it, front knee bent, poncho blown back.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 6 (5 dáng). Đính kèm: 00-chuan.png và to-6-tham-chieu.jpg. Lưu ảnh nhận được thành: richter-to-6.png ===
+
+Create ONE image: a pose sheet of 5 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young desert wanderer with messy brown hair under a wide brown leather cowboy hat, a tan fringed poncho with diamond patterns and leather straps, fingerless brown gloves, white trousers and tall laced brown boots; clean anime cel-shading with thin dark outlines.
+Keep in every pose: hands empty, hat always on, calm half-hidden eyes. Movement of cloth and hair: the poncho fringe swings a beat late.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Squatting, one palm slapping the ground in front of his boot.
+  2. Standing up while pulling one clenched fist upward beside his face, other hand holding the hat.
+  3. Sliding kick on one hip, boot forward, one hand holding the hat, poncho dragging.
+  4. Diving stomp, one boot pointed down and forward, other knee tucked, poncho lifted by the wind, hand on the hat.
+  5. Hard stomp, front boot flat on the ground, knees bent, arms crossed, no dust, no effects.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 7 (3 dáng). Đính kèm: 00-chuan.png và to-7-tham-chieu.jpg. Lưu ảnh nhận được thành: richter-to-7.png ===
+
+Create ONE image: a pose sheet of 3 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young desert wanderer with messy brown hair under a wide brown leather cowboy hat, a tan fringed poncho with diamond patterns and leather straps, fingerless brown gloves, white trousers and tall laced brown boots; clean anime cel-shading with thin dark outlines.
+Keep in every pose: hands empty, hat always on, calm half-hidden eyes. Movement of cloth and hair: the poncho fringe swings a beat late.
+Layout: landscape 1536x1024, 3 columns x 1 row, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Two-handed overhead throw follow-through, both arms forward and empty, one foot stepping, no motion streaks.
+  2. One knee down, whole forearm pushed toward the ground, other hand gripping his own wrist, looking up from under the hat.
+  3. Still on one knee, raised fist closing tightly in front of his face.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== HIỆU ỨNG 1: Vệt đánh thường. Đính kèm: 00-chuan.png và chieu-cu-I.jpg. Lưu thành: richter-hieu-ung-1.png ===
+
+Create ONE image of game effects only, matching the painting style and colors of the effects in the attached screenshot. No character, no hands, no weapon.
+Layout: landscape 1536x1024, 3 separate small effects side by side in one row, one per cell, wide empty margin around each. Everything moves or points to the RIGHT.
+  1. A short sandy impact burst with small stones.
+  2. A flat kick arc made of sand.
+  3. A knuckle punch wave of cracked stone.
+Background: pure flat magenta #FF00FF, completely flat, no floor, no shadow, no text. Clean edges, bright core, no soft fog that melts into the background.
+
+
+=== HIỆU ỨNG 2: Tay cát tóm chân. Đính kèm: 00-chuan.png và chieu-cu-I.jpg. Lưu thành: richter-hieu-ung-2.png ===
+
+Create ONE image of game effects only, matching the painting style and colors of the effects in the attached screenshot. No character, no hands, no weapon.
+Layout: landscape 1536x1024, one big effect filling the width, phases clearly separated. Everything moves or points to the RIGHT.
+  A big hand made of sand bursting out of the ground with fingers closing, 3 phases side by side: only fingertips, open hand, closed fist.
+Background: pure flat magenta #FF00FF, completely flat, no floor, no shadow, no text. Clean edges, bright core, no soft fog that melts into the background.

@@ -1,0 +1,82 @@
+VEXOR: DÁN TỪNG KHỐI VÀO CHATGPT, MỖI KHỐI MỘT TIN NHẮN
+Mở một cuộc trò chuyện mới cho riêng nhân vật này. Dòng có dấu === là hướng dẫn cho bạn, không cần dán.
+
+
+=== TỜ 1 (5 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: vexor-to-1.png ===
+
+Create ONE image: a pose sheet of 5 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a gothic doll-maker girl with two long dark purple braids, a small black crown with roses, a corset dress of black and deep crimson with torn layered hem, fishnet stockings and heavy laced boots.
+Keep in every pose: her hands are empty unless the pose says needle or scissors. Movement of cloth and hair: braids and torn hem swing opposite to the movement.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Walk 1 of 4: stiff doll-like walk, front heel landing, arms slightly lifted.
+  2. Walk 2 of 4: weight over the front foot, back foot leaving the ground.
+  3. Walk 3 of 4: the other heel landing in front, arms swapped.
+  4. Walk 4 of 4: passing pose, one knee slightly raised, braids swinging.
+  5. Back-dash: twirling backwards on one toe, skirt spinning.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat chroma green #00FF00, completely flat, no gradient, no floor, no shadow, and no green on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 2 (3 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: vexor-to-2.png ===
+
+Create ONE image: a pose sheet of 3 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a gothic doll-maker girl with two long dark purple braids, a small black crown with roses, a corset dress of black and deep crimson with torn layered hem, fishnet stockings and heavy laced boots.
+Keep in every pose: her hands are empty unless the pose says needle or scissors. Movement of cloth and hair: braids and torn hem swing opposite to the movement.
+Layout: landscape 1536x1024, 3 columns x 1 row, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Landing: knees together and bent, both hands pressed on the skirt.
+  2. Defeated: sitting collapsed on the floor like a puppet with cut strings, head tilted, arms limp.
+  3. Blocking pose pushed back: forearms crossed before the face, boots skidding, braids thrown forward.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat chroma green #00FF00, completely flat, no gradient, no floor, no shadow, and no green on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 3 (5 dáng). Đính kèm: 00-chuan.png và to-3-tham-chieu.jpg. Lưu ảnh nhận được thành: vexor-to-3.png ===
+
+Create ONE image: a pose sheet of 5 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a gothic doll-maker girl with two long dark purple braids, a small black crown with roses, a corset dress of black and deep crimson with torn layered hem, fishnet stockings and heavy laced boots.
+Keep in every pose: her hands are empty unless the pose says needle or scissors. Movement of cloth and hair: braids and torn hem swing opposite to the movement.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Drawing a long sewing needle from her sleeve, elbow high, body coiled sideways.
+  2. Fast straight fencing jab with the long needle held between two fingers, front knee bent, other arm out behind.
+  3. Both arms crossed in front, fingers spread as if holding thin threads, weight on the back foot.
+  4. Yanking both fists back to her hips, torso leaning far back, braids flying forward.
+  5. Standing on one leg, other knee pulled up high to the chest, arms spread like a puppet on strings.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat chroma green #00FF00, completely flat, no gradient, no floor, no shadow, and no green on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 4 (5 dáng). Đính kèm: 00-chuan.png và to-4-tham-chieu.jpg. Lưu ảnh nhận được thành: vexor-to-4.png ===
+
+Create ONE image: a pose sheet of 5 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a gothic doll-maker girl with two long dark purple braids, a small black crown with roses, a corset dress of black and deep crimson with torn layered hem, fishnet stockings and heavy laced boots.
+Keep in every pose: her hands are empty unless the pose says needle or scissors. Movement of cloth and hair: braids and torn hem swing opposite to the movement.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Low running lunge, closed giant black scissors held in both hands along her side, point forward.
+  2. Full extension thrust with the closed giant scissors, both arms straight, back leg straight, dress swept back.
+  3. Falling double stomp: both boots together pointing down and slightly forward, skirt flared up, arms up as if hung on strings.
+  4. Pouncing forward with both hands stretched out and fingers hooked downward like a puppeteer grabbing shoulders, delighted grin.
+  5. Stumbling back on her heels after a blocked grab, one braid across the face, hands still clawed.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat chroma green #00FF00, completely flat, no gradient, no floor, no shadow, and no green on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== HIỆU ỨNG 1: Vệt đánh thường. Đính kèm: 00-chuan.png và chieu-cu-I.jpg. Lưu thành: vexor-hieu-ung-1.png ===
+
+Create ONE image of game effects only, matching the painting style and colors of the effects in the attached screenshot. No character, no hands, no weapon.
+Layout: landscape 1536x1024, 3 separate small effects side by side in one row, one per cell, wide empty margin around each. Everything moves or points to the RIGHT.
+  1. A thin silver needle streak with a purple glint, left to right.
+  2. A taut black thread snapping, tiny ink drops.
+  3. A black ink crescent from a heavy kick.
+Background: pure flat chroma green #00FF00, completely flat, no floor, no shadow, no text. Clean edges, bright core, no soft fog that melts into the background.

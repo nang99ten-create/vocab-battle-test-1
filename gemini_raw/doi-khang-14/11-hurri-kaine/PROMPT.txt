@@ -1,0 +1,82 @@
+HURRI KAINE: DÁN TỪNG KHỐI VÀO CHATGPT, MỖI KHỐI MỘT TIN NHẮN
+Mở một cuộc trò chuyện mới cho riêng nhân vật này. Dòng có dấu === là hướng dẫn cho bạn, không cần dán.
+
+
+=== TỜ 1 (6 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: hurri-kaine-to-1.png ===
+
+Create ONE image: a pose sheet of 6 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a lean athletic wind assassin with spiky silver hair, dark teal short-sleeved tunic with leather straps, a long tattered grey-green scarf and sash, fingerless gloves, loose black trousers and tall boots, a short curved dagger with a pale teal crystal blade.
+Keep in every pose: one dagger in the right hand (reverse grip). Movement of cloth and hair: the scarf always streams opposite to the movement.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Walk 1 of 4: front foot landing, arms relaxed in guard, calm forward pressure.
+  2. Walk 2 of 4: weight fully over the front foot, back foot leaving the ground.
+  3. Walk 3 of 4: the other foot landing in front.
+  4. Walk 4 of 4: passing pose, one knee slightly raised.
+  5. Back-dash: hopping backwards, chest pulled back, front arm guarding, eyes on the enemy.
+  6. Falling: legs reaching for the ground, hair and cloth blown upward.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 2 (5 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: hurri-kaine-to-2.png ===
+
+Create ONE image: a pose sheet of 5 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a lean athletic wind assassin with spiky silver hair, dark teal short-sleeved tunic with leather straps, a long tattered grey-green scarf and sash, fingerless gloves, loose black trousers and tall boots, a short curved dagger with a pale teal crystal blade.
+Keep in every pose: one dagger in the right hand (reverse grip). Movement of cloth and hair: the scarf always streams opposite to the movement.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Blocking stance: sideways, front arm (or weapon) raised as a shield before the face and chest, back leg braced.
+  2. Hit in the face: head snapped back, upper body thrown backward, one foot lifting, eyes shut.
+  3. Hit in the stomach: folded forward, hips pushed back, both arms around the belly.
+  4. Dazed: standing unsteadily, knees weak, head and arms hanging.
+  5. Knocked into the air: flying backwards (toward the left), chest up, arms and legs trailing in front.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 3 (3 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: hurri-kaine-to-3.png ===
+
+Create ONE image: a pose sheet of 3 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a lean athletic wind assassin with spiky silver hair, dark teal short-sleeved tunic with leather straps, a long tattered grey-green scarf and sash, fingerless gloves, loose black trousers and tall boots, a short curved dagger with a pale teal crystal blade.
+Keep in every pose: one dagger in the right hand (reverse grip). Movement of cloth and hair: the scarf always streams opposite to the movement.
+Layout: landscape 1536x1024, 3 columns x 1 row, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Falling on the back: body almost horizontal in the air, head lower than the feet.
+  2. Lying flat on the back on the ground, head at the left, feet at the right, seen from the side.
+  3. Defeated: on both knees, head down, exhausted.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 4 (4 dáng). Đính kèm: 00-chuan.png và to-4-tham-chieu.jpg. Lưu ảnh nhận được thành: hurri-kaine-to-4.png ===
+
+Create ONE image: a pose sheet of 4 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a lean athletic wind assassin with spiky silver hair, dark teal short-sleeved tunic with leather straps, a long tattered grey-green scarf and sash, fingerless gloves, loose black trousers and tall boots, a short curved dagger with a pale teal crystal blade.
+Keep in every pose: one dagger in the right hand (reverse grip). Movement of cloth and hair: the scarf always streams opposite to the movement.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Handspring kick at the hit moment: one hand on the floor, both boots driving forward at head height, scarf in an S curve.
+  2. Jumping upward slash, body fully stretched, dagger arm above the head, other arm down, knees slightly bent.
+  3. Explosive sprint start seen from the side, body almost horizontal, the back half breaking into wind streaks.
+  4. Braking hard with a sideways skid, dagger already crossed in front of the chest, scarf overshooting forward.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== HIỆU ỨNG 1: Vệt đánh thường. Đính kèm: 00-chuan.png và chieu-cu-I.jpg. Lưu thành: hurri-kaine-hieu-ung-1.png ===
+
+Create ONE image of game effects only, matching the painting style and colors of the effects in the attached screenshot. No character, no hands, no weapon.
+Layout: landscape 1536x1024, 3 separate small effects side by side in one row, one per cell, wide empty margin around each. Everything moves or points to the RIGHT.
+  1. A very thin pale teal cut line, slightly curved.
+  2. The same cut line opening with white light inside.
+  3. A small swirl of wind with two dry leaves.
+Background: pure flat magenta #FF00FF, completely flat, no floor, no shadow, no text. Clean edges, bright core, no soft fog that melts into the background.

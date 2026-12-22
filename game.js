@@ -73,14 +73,17 @@ function resolve(r){if(r.state!=='play'||r.busy)return;r.busy=true;clearTimeout(
     r.p[o].hp=Math.max(0,r.p[o].hp-dmg)}
   const fatal=r.p.some(x=>x.hp<=0);
   io.to(r.code).emit('res',{c:q.c,w:q.w,r:q.r,m:q.m,lang:q.lang,s:q.s,dang:q.dang,f:q.f,ten:q.ten,vd:q.vd,h:q.h,kq,sp,mn,ok,tl,atk,win:fatal?atk:-1,ult,fatal,dmg,hp:r.p.map(x=>x.hp),evo,lv:r.p.map(x=>x.lv),sk:r.p.map(x=>x.sk),cs:r.p.map(x=>x.cs)});
-  r.t=setTimeout(()=>{r.busy=false;
-    if(r.p.some(x=>x.hp<=0)||r.idx+1>=r.Q.length)finish(r);else next(r)},(fatal?(ult?18000:15000):ult?12500:5800)+evo.filter(Boolean).length*3600)}
+  const cho=(fatal?(ult?18000:15000):ult?12500:5800)+evo.filter(Boolean).length*3600,sau=()=>{r.busy=false;r.sau=null;
+    if(r.p.some(x=>x.hp<=0)||r.idx+1>=r.Q.length)finish(r);else next(r)};
+  r.sau=sau;r.het=Date.now()+cho;r.t=setTimeout(sau,cho)}
 function finish(r){r.state='end';const [a,b]=[r.p[0].hp,r.p[1].hp];
   const w=a===b?-1:a>b?0:1;io.to(r.code).emit('end',{w,wid:w<0?null:r.p[w].id,hp:[a,b]});bc(r)}
 function join(s,r,name,tok){s.join(r.code);s.rc=r.code;r.p.push({id:s.id,tok:String(tok||'').slice(0,40),name:String(name||'Chiến binh').slice(0,14),hp:r.cfg.hp,ch:r.p.length%MAX_CHARS,lv:1,sk:0,cs:0});bc(r)}
 const doiMay=r=>r.p.forEach(x=>{if(x.bot)do x.ch=Math.floor(Math.random()*r.nch);while(r.nch>1&&x.ch===r.p[0].ch)}); // máy đổi nhân vật mỗi trận
 const onConnection=s=>{
   s.on('kho',(d,cb)=>{if(typeof cb==='function')cb(HOC.mucLuc())}); // danh sách cấp độ và bài học
+  // chiêu đang diễn dài hơn thời gian chờ mặc định: máy người chơi xin thêm, mỗi câu một lần, tối đa 2 giây
+  s.on('lau',n=>{const r=R[s.rc];if(!r||!r.busy||!r.sau||r.lau===r.idx)return;r.lau=r.idx;clearTimeout(r.t);r.het+=clamp(n,0,2000,0);r.t=setTimeout(r.sau,Math.max(0,r.het-Date.now()))});
   s.on('kho:bai',(d,cb)=>{if(typeof cb==='function'){const k=String(d&&d.set);cb(HOC.co(k)?HOC.maBai(k):[])}}); // mã các từ của từng bài, để đếm từ đã thuộc
   // Ôn tập một mình: lấy đề, chấm từng câu (đáp án chỉ gửi sau khi trả lời)
   s.on('on:de',(d,cb)=>{if(typeof cb!=='function')return;const k=String(d&&d.set),i=d&&d.de|0,q=HOC.co(k)&&HOC.deOn(k,i);cb(q?{q}:{loi:1})});

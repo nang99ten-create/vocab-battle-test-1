@@ -1,0 +1,63 @@
+LEVI HYDROSMIND: DÁN TỪNG KHỐI VÀO CHATGPT, MỖI KHỐI MỘT TIN NHẮN
+Mở một cuộc trò chuyện mới cho riêng nhân vật này. Dòng có dấu === là hướng dẫn cho bạn, không cần dán.
+
+
+=== TỜ 1 (4 dáng). Đính kèm: 00-chuan.png và dang-tham-chieu.jpg. Lưu ảnh nhận được thành: levi-to-1.png ===
+
+Create ONE image: a pose sheet of 4 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young scholar-warrior with very long loose black hair and a small topknot, layered teal and white robes with silver trim, dark trousers and tall boots, a short bronze-capped scroll in his right hand.
+Keep in every pose: the short scroll always stays in his right hand. Movement of cloth and hair: robe hem and long hair trail behind the movement.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Back-dash: leaning back, hopping backwards on one foot, front arm raised to guard.
+  2. Landing from a jump: both knees deeply bent, one hand touching the ground, robe settling.
+  3. Getting up: one knee and one hand on the ground, other hand pushing on the raised knee, looking up at the enemy.
+  4. Defeated: down on one knee, scroll planted on the ground to hold himself up, head hanging.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 2 (5 dáng). Đính kèm: 00-chuan.png và to-2-tham-chieu.jpg. Lưu ảnh nhận được thành: levi-to-2.png ===
+
+Create ONE image: a pose sheet of 5 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young scholar-warrior with very long loose black hair and a small topknot, layered teal and white robes with silver trim, dark trousers and tall boots, a short bronze-capped scroll in his right hand.
+Keep in every pose: the short scroll always stays in his right hand. Movement of cloth and hair: robe hem and long hair trail behind the movement.
+Layout: landscape 1536x1024, 3 columns x 2 rows, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Deep low crouch turned slightly away, scroll hand scooping down beside his back ankle, other hand on front knee.
+  2. Explosive full-body uppercut stretch: rear leg driving, scroll arm swept straight up overhead in one line with the back foot, chin up.
+  3. Coming down from the uppercut, scroll arm lowering across the chest, both knees bending, sleeves still floating up.
+  4. Long sliding lunge very close to the ground, front leg straight, rear knee almost touching, scroll arm cocked behind him.
+  5. Same low slide, torso twisted, scroll arm swept fully forward at knee height, hair streaming flat behind.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== TỜ 3 (3 dáng). Đính kèm: 00-chuan.png và to-3-tham-chieu.jpg. Lưu ảnh nhận được thành: levi-to-3.png ===
+
+Create ONE image: a pose sheet of 3 separate full-body poses of the SAME character as in the attached images, for a 2D side-view fighting game.
+00-chuan.png is the official look. The other attached image shows poses already used in the game (letters A to F are only labels, do not draw them): copy their drawing style, line weight, shading, colors, face, costume details and body size exactly.
+Character: a young scholar-warrior with very long loose black hair and a small topknot, layered teal and white robes with silver trim, dark trousers and tall boots, a short bronze-capped scroll in his right hand.
+Keep in every pose: the short scroll always stays in his right hand. Movement of cloth and hair: robe hem and long hair trail behind the movement.
+Layout: landscape 1536x1024, 3 columns x 1 row, reading order left to right, top to bottom, one pose per cell, wide empty margin around each pose, nothing touching or crossing into another cell.
+Poses:
+  1. Airborne axe kick: body tilted, front leg stretched diagonally down toward the enemy, both arms thrown back for balance.
+  2. Lunging forward, left palm slammed flat forward at chest height as if stamping a seal on someone, right hand holding the scroll pulled back at the hip.
+  3. Recoiling half a step after a blocked strike, left palm bounced up, heels skidding, eyes still locked forward.
+Rules: the character always faces RIGHT (the enemy is on the right and is NOT drawn). Same body scale in every cell, a standing pose would fill about 65% of the cell height, feet on the same baseline inside each row (airborne poses are drawn higher). Whole body and whole weapon visible, no cropping. Strong clear silhouettes, exaggerated weight and force like a hand-drawn fighting game.
+Background: pure flat magenta #FF00FF, completely flat, no gradient, no floor, no shadow, and no magenta on the character.
+Do not draw any effects, magic, light trails, speed lines, smoke, dust, text, numbers, borders or grid lines.
+
+
+=== HIỆU ỨNG 1: Vệt đánh thường. Đính kèm: 00-chuan.png và chieu-cu-I.jpg. Lưu thành: levi-hieu-ung-1.png ===
+
+Create ONE image of game effects only, matching the painting style and colors of the effects in the attached screenshot. No character, no hands, no weapon.
+Layout: landscape 1536x1024, 3 separate small effects side by side in one row, one per cell, wide empty margin around each. Everything moves or points to the RIGHT.
+  1. A short crescent of water with a thin gold rim, sweeping left to right.
+  2. A rising vertical water crescent, bottom to top.
+  3. A low flat water skid trail hugging the ground.
+Background: pure flat magenta #FF00FF, completely flat, no floor, no shadow, no text. Clean edges, bright core, no soft fog that melts into the background.

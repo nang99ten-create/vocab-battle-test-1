@@ -24,8 +24,8 @@
   function warm() { if (!audio()) return; for (const n of SN.levi) au('l' + n, '/sprites/audio/levi/levi_' + n + '.mp3'); for (const n of SN.vexor) au('v' + n, '/sprites/audio/vexor/vexor-' + n + '.mp3'); for (const c of ['levi', 'vexor']) for (const e of ['pick', 'fin']) au(c + '_' + e, '/sprites/audio/vo/' + c + '_' + e + '.mp3'); }
   function snd(k, v, rate) { const b = buf[k]; if (!b || muted || !AC) return; const s = AC.createBufferSource(), a = AC.createGain(); s.buffer = b; s.playbackRate.value = rate || 1; a.gain.value = v == null ? .6 : v; s.connect(a).connect(AC.destination); s.start(); }
   const MSND = {
-    levi: { a1: [[3, 'lslash', .4]], a2: [[3, 'llash', .4]], a3: [[6, 'lwater', .5]], ja: [[3, 'lslash', .4]], n1: [[2, 'lwind', .4], [17, 'lwater', .6], [22, 'lslash', .7]], n2: [[3, 'lwind', .4], [15, 'lfalls', .4], [26, 'lroar', .6], [27, 'ldart', .6]], c: [[6, 'lwater', .6]], u: [[1, 'lfalls', .6]], cc: [[6, 'lslash', .5], [24, 'llash', .5], [44, 'lslash', .6], [62, 'lgeyser', .8], [110, 'ldrum', .8], [112, 'lburst', .9]], uc: [[8, 'levi_fin', 1], [50, 'lfalls', .5], [86, 'lroar', .9], [128, 'llash', .5], [180, 'lgeyser', .7], [222, 'lroar', .7], [234, 'lburst', 1], [262, 'ldrum', 1]] },
-    vexor: { a1: [[3, 'vneedle', .35]], a2: [[4, 'vflick', .4]], a3: [[7, 'vboot', .5]], ja: [[3, 'vflick', .4]], n1: [[11, 'vneedle', .7], [18, 'vstrings', .5], [26, 'vyank', .8]], n2: [[2, 'vstrings', .4], [10, 'vrun', .6], [26, 'vboot', .8]], c: [[6, 'vrun', .5]], u: [[1, 'vstrings', .6]], cc: [[8, 'vflick', .5], [32, 'vneedle', .7], [58, 'vstrings', .7], [104, 'vsnap', .8], [119, 'vslam', .8], [120, 'vburst', .9]], uc: [[2, 'vcurtain', .8], [20, 'vexor_fin', 1], [48, 'vcurtain', .6], [72, 'vstrings', .7], [111, 'vpunch', .7], [127, 'vpunch', .7], [145, 'vboot', .7], [167, 'vpunch', .7], [187, 'vboot', .8], [236, 'vshears', .9], [256, 'vslam', 1], [258, 'vburst', .9], [294, 'vcurtain', .7]] }
+    levi: { a1: [[3, 'lslash', .4]], a2: [[3, 'llash', .4]], a3: [[6, 'lwater', .5]], l1: [[4, 'llash', .5], [8, 'lgeyser', .35]], da: [[0, 'lwind', .4], [4, 'lslash', .5]], ja: [[3, 'lslash', .4]], n1: [[2, 'lwind', .4], [17, 'lwater', .6], [22, 'lslash', .7]], n2: [[3, 'lwind', .4], [15, 'lfalls', .4], [26, 'lroar', .6], [27, 'ldart', .6]], c: [[6, 'lwater', .6]], u: [[1, 'lfalls', .6]], cc: [[6, 'lslash', .5], [24, 'llash', .5], [44, 'lslash', .6], [62, 'lgeyser', .8], [110, 'ldrum', .8], [112, 'lburst', .9]], uc: [[8, 'levi_fin', 1], [50, 'lfalls', .5], [86, 'lroar', .9], [128, 'llash', .5], [180, 'lgeyser', .7], [222, 'lroar', .7], [234, 'lburst', 1], [262, 'ldrum', 1]] },
+    vexor: { a1: [[3, 'vneedle', .35]], a2: [[4, 'vflick', .4]], a3: [[7, 'vboot', .5]], l1: [[5, 'vshears', .5]], da: [[0, 'vrun', .4], [5, 'vflick', .5]], ja: [[3, 'vflick', .4]], n1: [[11, 'vneedle', .7], [18, 'vstrings', .5], [26, 'vyank', .8]], n2: [[2, 'vstrings', .4], [10, 'vrun', .6], [26, 'vboot', .8]], c: [[6, 'vrun', .5]], u: [[1, 'vstrings', .6]], cc: [[8, 'vflick', .5], [32, 'vneedle', .7], [58, 'vstrings', .7], [104, 'vsnap', .8], [119, 'vslam', .8], [120, 'vburst', .9]], uc: [[2, 'vcurtain', .8], [20, 'vexor_fin', 1], [48, 'vcurtain', .6], [72, 'vstrings', .7], [111, 'vpunch', .7], [127, 'vpunch', .7], [145, 'vboot', .7], [167, 'vpunch', .7], [187, 'vboot', .8], [236, 'vshears', .9], [256, 'vslam', 1], [258, 'vburst', .9], [294, 'vcurtain', .7]] }
   };
 
   /* ---------- trận ---------- */
@@ -50,6 +50,8 @@
         const o = cbo[e.o]; o[0] = performance.now() - o[1] < 1100 ? o[0] + 1 : 1; o[1] = performance.now(); const el = $('#c' + e.o); if (o[0] > 1) { el.textContent = o[0] + ' đòn liên tiếp'; el.classList.remove('hien'); void el.offsetWidth; el.classList.add('hien'); }
         if (navigator.vibrate && e.i === G.me) try { navigator.vibrate(big ? 40 : 14); } catch (_) { }
       } else if (e.k === 'guard') { sparks.push({ ch: S.f[e.o].ch, x: f.x + f.d * 50, y: 200, t: 0, w: .5 }); snd('vsnap', .5); }
+      else if (e.k === 'break') { sparks.push({ ch: S.f[e.o].ch, x: f.x, y: 200, t: 0, w: 1.4 }); nums.push({ x: f.x, y: f.y + 360, t: 0, n: 'Phá đỡ', c: 1, i: -1 }); cam.sh = Math.max(cam.sh, 12); snd('vsnap', .8, .7); snd('vslam', .6); }
+      else if (e.k === 'armor') { sparks.push({ ch: S.f[e.o].ch, x: f.x, y: 200, t: 0, w: .8 }); nums.push({ x: f.x, y: f.y + 340, t: 0, n: e.dm, c: 0, i: -1 }); snd('vsnap', .5, .8); }
       else if (e.k === 'burst') sparks.push({ ch: e.ch, x: e.x, y: e.y, t: 0, w: 1, to: 1 });
       else if (e.k === 'fall') { cam.sh = Math.max(cam.sh, 7); snd('vfall', .5); }
       else if (e.k === 'dash') snd('lwind', .3, 1.2); else if (e.k === 'jump') snd('lwind', .22, 1.4);
@@ -102,9 +104,9 @@
   function draw(dt, now) {
     const S = G.S, c = S.cine, A = S.f, k = cv.width / 1280; let P = [], pos = [[A[0].x, A[0].y], [A[1].x, A[1].y]], C = null;
     if (c) {
-      C = V.CIN[A[c.o].ch][c.k]; const a = V.path(C.ap, c.t), v = V.path(C.vp, c.t);
+      C = V.CIN[A[c.o].ch][c.k]; const a = V.path(C.ap, c.t), v = V.path(C.vp, c.t); if (c.t < 12) { const p = V.ease(c.t / 12); v[0] = lerp(c.vx, v[0], p); v[1] = lerp(c.vy, v[1], p); }   // bắt đầu từ đúng chỗ đối thủ đang đứng hoặc đang bay
       pos[c.o] = [D.WALL < Math.abs(c.x + c.d * a[0]) ? Math.sign(c.x) * D.WALL : c.x + c.d * a[0], a[1]]; pos[1 - c.o] = [V.cl(c.x + c.d * v[0], -D.WALL - 60, D.WALL + 60), v[1]];
-      P[c.o] = V.cinePose(C, 'a', A[c.o].ch, c.t); const q = P[1 - c.o] = V.cinePose(C, 'v', A[1 - c.o].ch, c.t); if (v[1] > 60) q.r = Math.sin(c.t * .13) * 5;   // bị treo thì đung đưa
+      P[c.o] = V.cinePose(C, 'a', A[c.o].ch, c.t); const q = P[1 - c.o] = V.cinePose(C, 'v', A[1 - c.o].ch, c.t); if (c.vy > 20 && c.t < 12 && C.v.length > 1 && c.t < C.v[1][0]) q.n = 'bay'; if (v[1] > 60) q.r = Math.sin(c.t * .13) * 5;   // bị treo thì đung đưa
     } else P = A.map(f => V.poseOf(f, now));
     const mid = (pos[0][0] + pos[1][0]) / 2, gap = Math.abs(pos[0][0] - pos[1][0]), top = Math.max(pos[0][1], pos[1][1]);
     let z = V.cl(1080 / (gap + 420), .86, c ? 1.14 : 1.32); if (top > 180) z = Math.min(z, .98); if (c && c.k === 'u') z = Math.min(z, .92);
@@ -126,13 +128,13 @@
         const fast = f.st === 'dash' || (f.st === 'atk' && Math.abs(f.vx) > 4) || (c && i === c.o);
         const put = (w, X, Y, dd, al) => { g.save(); g.translate(X, -Y); g.scale(dd, 1); V.body(g, f.ch, w, al); g.restore(); };
         if (fast && tr.length && tr[tr.length - 1] && tr[tr.length - 1].ch === f.ch) { if (tr[2]) put(tr[2].W, tr[2].x, tr[2].y, tr[2].d, .13); if (tr[1]) put(tr[1].W, tr[1].x, tr[1].y, tr[1].d, .24); }
-        const bl = f.inv > 0 && !c && f.st !== 'down' && (S.t >> 2 & 1) ? .6 : 1, jit = S.fz > 0 && f.st === 'hit' ? (S.t & 1 ? 4 : -4) : 0;
+        const bl = f.inv > 0 && !c && f.st !== 'down' && f.st !== 'atk' && (S.t >> 2 & 1) ? .6 : 1, jit = S.fz > 0 && f.st === 'hit' ? (S.t & 1 ? 4 : -4) : 0;
         put(p, x + jit, y, c ? (i === c.o ? c.d : -c.d) : f.d, bl); if (!tr.t || now - tr.t > 24) { tr.unshift({ ch: f.ch, W: p, x, y, d: c ? (i === c.o ? c.d : -c.d) : f.d }); tr.length = Math.min(tr.length, 3); tr.t = now; }
       }
       for (const i of [0, 1]) {
         const f = A[i];
         if (c && i === c.o) V.fxList(g, V.FX[f.ch][c.k + 'c'], c.t, c.x, c.d, pos[1 - i][0], pos[1 - i][1], back);
-        else if (f.st === 'atk') V.fxList(g, V.FX[f.ch][f.mv], f.t, f.x, f.d, A[1 - i].x, A[1 - i].y, back, f.hit === 1);
+        else if (f.st === 'atk') { const ja = f.mv === 'ja'; if (ja) { g.save(); g.translate(0, -f.y); } V.fxList(g, V.FX[f.ch][f.mv], f.t, f.x, f.d, A[1 - i].x, A[1 - i].y, back, f.hit === 1); if (ja) g.restore(); }
       }
     }
     for (const p of S.pr) { const s = V.SHOT[p.ch], im = IM[s.im[(p.t >> 2) % s.im.length]]; if (!im) continue; const w = s.w * Math.min(1, .5 + p.t / 12), h = w * im.height / im.width; g.save(); g.translate(p.x, -p.y); g.scale(p.v > 0 ? 1 : -1, 1); g.drawImage(im, -w * .62, -h / 2, w, h); g.restore(); }

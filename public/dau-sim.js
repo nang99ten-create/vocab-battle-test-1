@@ -14,28 +14,35 @@
   /* Nút: A = J (đánh tay chân), B = U (đánh thường của chế độ từ vựng, luân phiên 2 kiểu n1, n2), C = I (liên kích), X = O (kết liễu).
    * Đòn: s = nhịp bắt đầu trúng, e = nhịp hết trúng, d = cả đòn; rx = tầm với; h = [thấp, cao] vùng trúng;
    * dm = sát thương; en = năng lượng nhận khi trúng; cost = năng lượng tốn; st = choáng; kb = đẩy lùi (âm = kéo lại);
-   * up = hất lên; go = [từ, đến, tốc độ] lao tới. */
+   * up = hất lên; go = [từ, đến, tốc độ] lao tới, tự dừng khi áp sát; arm = [từ, đến] có giáp (ăn một đòn vẫn ra chiêu);
+   * inv = số nhịp đầu không bị đánh trúng; brk = đánh vào thế đỡ thì phá đỡ.
+   * Nhánh combo: J J J | J, J, S+J (hất, l1) rồi W nhảy theo J (ja) | lướt + J (da) | sau MỌI cú trúng có thể nối U, I, O:
+   * đối thủ bị ghìm lại (hd) tới khi đòn nối chạm, nên đã trúng thì U I O nối chắc chắn ăn. */
   const U1 = BAR / 2;
   const MOVES = {
     levi: {
       a1: { s: 6, e: 9, d: 19, rx: 190, h: [90, 330], dm: 30, en: 18, st: 17, kb: 5, next: 'a2', go: [2, 7, 5] },
       a2: { s: 7, e: 10, d: 21, rx: 200, h: [60, 330], dm: 34, en: 20, st: 19, kb: 5, next: 'a3', go: [2, 8, 6] },
       a3: { s: 10, e: 14, d: 32, rx: 235, h: [60, 330], dm: 50, en: 34, st: 26, kb: 11, up: 9, go: [3, 11, 7] },
-      ja: { s: 6, e: 18, d: 26, rx: 180, h: [-70, 260], dm: 42, en: 24, st: 20, kb: 6 },
+      l1: { s: 8, e: 12, d: 30, rx: 210, h: [0, 420], dm: 40, en: 24, st: 30, kb: 3, up: 16, go: [3, 9, 6] },
+      da: { s: 5, e: 13, d: 31, rx: 215, h: [20, 330], dm: 44, en: 24, st: 26, kb: 7, go: [0, 11, 13] },
+      ja: { s: 6, e: 18, d: 26, rx: 190, h: [-90, 300], dm: 42, en: 24, st: 20, kb: 6 },
       n1: { s: 22, e: 26, d: 58, rx: 430, h: [50, 330], dm: 95, en: 14, st: 30, kb: 13, cost: U1, go: [14, 22, 5] },
       n2: { s: 27, e: 27, d: 60, shot: { v: 17, w: 200, y: 195, hh: 110, dm: 100, en: 14, st: 32, kb: 14, life: 100 }, cost: U1 },
-      c: { s: 8, e: 22, d: 44, rx: 185, h: [40, 330], cine: 'c', cost: BAR, go: [7, 21, 21] },
-      u: { s: 30, e: 36, d: 74, rx: 900, h: [0, 420], cine: 'u', cost: EN, chip: 90 }
+      c: { s: 6, e: 26, d: 46, rx: 200, h: [0, 520], cine: 'c', cost: BAR, back: BAR / 2, go: [5, 25, 20], arm: [2, 26], brk: 1 },
+      u: { s: 20, e: 40, d: 72, rx: 1150, h: [0, 620], cine: 'u', cost: EN, back: BAR, chip: 90, inv: 22 }
     },
     vexor: {
       a1: { s: 6, e: 9, d: 19, rx: 190, h: [90, 330], dm: 30, en: 18, st: 17, kb: 5, next: 'a2', go: [2, 7, 5] },
       a2: { s: 7, e: 10, d: 21, rx: 210, h: [60, 330], dm: 36, en: 20, st: 19, kb: 5, next: 'a3', go: [2, 8, 6] },
       a3: { s: 10, e: 14, d: 32, rx: 225, h: [60, 330], dm: 54, en: 34, st: 26, kb: 11, up: 9, go: [3, 12, 7] },
-      ja: { s: 6, e: 18, d: 26, rx: 180, h: [-70, 260], dm: 42, en: 24, st: 20, kb: 6 },
+      l1: { s: 9, e: 14, d: 32, rx: 225, h: [0, 440], dm: 42, en: 24, st: 30, kb: 3, up: 16, go: [3, 10, 5] },
+      da: { s: 6, e: 14, d: 32, rx: 230, h: [20, 330], dm: 46, en: 24, st: 26, kb: 7, go: [0, 12, 12] },
+      ja: { s: 6, e: 18, d: 26, rx: 190, h: [-90, 300], dm: 42, en: 24, st: 20, kb: 6 },
       n1: { s: 17, e: 20, d: 58, rx: 620, h: [0, 130], dm: 92, en: 14, st: 40, kb: -13, cost: U1 },
       n2: { s: 27, e: 32, d: 62, rx: 350, h: [40, 330], dm: 104, en: 14, st: 30, kb: 13, up: 8, cost: U1, go: [10, 26, 9] },
-      c: { s: 9, e: 23, d: 46, rx: 190, h: [40, 330], cine: 'c', cost: BAR, go: [8, 22, 20] },
-      u: { s: 30, e: 36, d: 74, rx: 900, h: [0, 420], cine: 'u', cost: EN, chip: 90 }
+      c: { s: 7, e: 27, d: 47, rx: 205, h: [0, 520], cine: 'c', cost: BAR, back: BAR / 2, go: [6, 26, 19], arm: [2, 27], brk: 1 },
+      u: { s: 20, e: 40, d: 72, rx: 1150, h: [0, 620], cine: 'u', cost: EN, back: BAR, chip: 90, inv: 22 }
     }
   };
   /* Đoạn diễn khi liên kích / kết liễu trúng đích: d = độ dài, hit = [[nhịp, sát thương], ...], x = đối thủ ngã cách bao xa */
@@ -46,7 +53,7 @@
   const SPEED = { levi: [5.4, 4.2], vexor: [5.2, 4.4] };
 
   function fighter(ch, x, d) {
-    return { ch, x, y: 0, vx: 0, vy: 0, d, hp: HP, en: 0, un: 0, st: 'idle', t: 0, mv: '', hit: 0, inv: 0, stun: 0, pv: 0, bf: 0, bt: 0, air: 0, cn: 0, cd: 0, kd: 0 };
+    return { ch, x, y: 0, vx: 0, vy: 0, d, hp: HP, en: 0, un: 0, st: 'idle', t: 0, mv: '', hit: 0, inv: 0, stun: 0, pv: 0, bf: 0, bt: 0, air: 0, cn: 0, cd: 0, kd: 0, hd: 0, ar: 0 };
   }
   function create(c0, c1) {
     return { t: 0, n: 0, fz: 0, over: 0, win: -1, cine: null, f: [fighter(c0, -230, 1), fighter(c1, 230, -1)], pr: [] };
@@ -63,29 +70,37 @@
     const m = MOVES[f.ch][k];
     if (m.cost) { if (f.en < m.cost) return false; f.en -= m.cost; }
     if (k === 'n1' || k === 'n2') f.un = 1 - f.un;
-    go(f, 'atk', k); f.vx = 0; return true;
+    go(f, 'atk', k); f.vx = 0; f.ar = m.arm ? 1 : 0; if (m.inv) f.inv = m.inv; return true;
   }
   function wantMove(f, inp) {                       // nút vừa bấm -> đòn
     const p = inp & ~f.pv;
-    let k = p & X ? 'u' : p & C ? 'c' : p & B ? 'n' : p & A ? 'a1' : p & DASH ? 'dash' : '';
-    if (k) { f.bf = k; f.bt = 9; } else if (f.bt > 0 && --f.bt === 0) f.bf = 0;
+    let k = p & X ? 'u' : p & C ? 'c' : p & B ? 'n' : p & A ? (inp & D ? 'l1' : 'a1') : p & DASH ? 'dash' : '';
+    if (k) { f.bf = k; f.bt = k === 'c' || k === 'u' || k === 'n' ? 16 : 10; } else if (f.bt > 0 && --f.bt === 0) f.bf = 0;
   }
   function hurt(S, i, o, m, ev) {                   // f[i] trúng đòn m của f[o]; trả về 1 nếu trúng, 2 nếu đỡ được
     const f = S.f[i], g = S.f[o];
     if (f.inv > 0 || f.st === 'down' || f.st === 'dead' || f.st === 'cine') return 0;
     const dir = f.x >= g.x ? 1 : -1;
     if (f.st === 'block' && f.d === -dir) {
+      if (m.brk) {                                  // I phá đỡ: không ăn trọn chiêu nhưng đối thủ loạng choạng, người đánh rảnh tay trước
+        f.hp = Math.max(1, f.hp - 45); go(f, 'hit'); f.stun = 30; f.kd = 0; f.hd = 0; f.vx = dir * 7; f.cn = 1; g.t = Math.max(g.t, m.d - 12); g.vx = 0;
+        S.fz = 6; ev.push({ k: 'break', i, o, dm: 45 }); return 2;
+      }
       const chip = m.chip || Math.round((m.dm || 30) * .12);
       f.hp = Math.max(1, f.hp - chip); f.vx = dir * (m.kb || 8) * .8; f.stun = 10; f.t = 0;
       S.fz = 3; ev.push({ k: 'guard', i, o, dm: chip }); return 2;
     }
     if (m.cine) {
-      S.cine = { o, k: m.cine, t: 0, x: g.x, d: dir }; g.d = dir; f.d = -dir;
+      S.cine = { o, k: m.cine, t: 0, x: g.x, d: dir, vx: (f.x - g.x) * dir, vy: f.y }; f.hd = g.hd = 0; g.d = dir; f.d = -dir;
       go(g, 'cine'); go(f, 'cine'); f.vx = f.vy = g.vx = g.vy = 0; g.y = 0; S.pr = [];
       ev.push({ k: 'cine', i, o, c: m.cine }); return 1;
     }
-    f.cn = f.st === 'hit' ? f.cn + 1 : 1;
-    const dm = Math.max(6, Math.round(m.dm * (f.cn > 3 ? .7 : 1)));
+    if (f.ar > 0 && f.st === 'atk' && f.t >= MOVES[f.ch][f.mv].arm[0] && f.t <= MOVES[f.ch][f.mv].arm[1]) {   // đang lao I: ăn một đòn, đòn vẫn ra
+      f.ar = 0; const d = Math.round(m.dm * .6); f.hp = Math.max(1, f.hp - d); S.fz = 4; ev.push({ k: 'armor', i, o, dm: d }); return 1;
+    }
+    if (f.st === 'hit' && f.cn >= 9) return 0;      // chuỗi tối đa 9 cú, không khóa đối thủ mãi
+    f.cn = f.st === 'hit' ? f.cn + 1 : 1; f.hd = 0;
+    const dm = Math.max(6, Math.round(m.dm * (f.cn > 6 ? .5 : f.cn > 3 ? .7 : 1)));
     f.hp = Math.max(0, f.hp - dm); f.d = -dir; f.vx = dir * m.kb; f.stun = m.st;
     go(f, 'hit'); f.kd = 0;
     if (m.up || f.y > 0 || f.hp <= 0) { f.vy = m.up || 7; f.y = Math.max(f.y, 1); f.kd = 1; }
@@ -106,6 +121,13 @@
     if (v.hp <= 0 && !S.over) { S.over = 1; S.win = c.o; ev.push({ k: 'ko', o: c.o }); }
   }
 
+  function noi(S, i, k, ev) {                       // đang trúng đòn thì nối đòn k; ghìm đối thủ tới khi đòn k chạm
+    const f = S.f[i], g = S.f[1 - i]; f.bf = 0; f.bt = 0;
+    f.d = g.x >= f.x ? 1 : -1;
+    if (!attack(f, k)) { ev.push({ k: 'noen', i }); return; }
+    const m = MOVES[f.ch][f.mv]; ev.push({ k: 'move', i, m: f.mv, n: 1 });
+    if (g.st === 'hit' && g.cn < 9) g.hd = m.s + 6 + (m.shot ? Math.ceil(abs(g.x - f.x) / m.shot.v) : m.go ? 10 : 0);
+  }
   function stepF(S, i, inp, ev) {
     const f = S.f[i], g = S.f[1 - i], [run, back] = SPEED[f.ch];
     f.t++; if (f.inv > 0) f.inv--; if (f.cd > 0) f.cd--;
@@ -133,17 +155,21 @@
     } else if (f.st === 'dash') {
       f.vx *= .92;
       if (f.t >= 15) { go(f, f.y > 0 ? 'jump' : 'idle'); f.vx *= .3; }
-      else if (f.t > 6 && f.bf === 'a1' && f.y <= 0) { attack(f, 'a1'); f.bf = 0; f.bt = 0; ev.push({ k: 'move', i, m: 'a1' }); }
+      else if (f.t > 4 && f.bf && f.bf !== 'dash' && f.y <= 0) { const k = f.bf === 'a1' && !f.kd ? 'da' : f.bf; f.d = g.x >= f.x ? 1 : -1; if (attack(f, k)) ev.push({ k: 'move', i, m: f.mv }); else ev.push({ k: 'noen', i }); f.bf = 0; f.bt = 0; }
     } else if (m) {
-      if (m.go && f.t >= m.go[0] && f.t <= m.go[1] && !(f.hit && f.mv !== 'c')) f.vx = f.d * m.go[2]; else if (f.y <= 0) f.vx *= .72;
+      if (m.go && f.t >= m.go[0] && f.t <= m.go[1] && !(f.hit && f.mv !== 'c')) f.vx = (g.x - f.x) * f.d < 125 ? 0 : f.d * m.go[2]; else if (f.y <= 0) f.vx *= .72;
       if (m.shot && f.t === m.s) { S.pr.push({ id: ++S.n, o: i, ch: f.ch, mv: f.mv, x: f.x + f.d * 90, y: m.shot.y, v: f.d * m.shot.v, t: 0 }); ev.push({ k: 'shot', i }); }
       if (m.rx && !f.hit && f.t >= m.s && f.t <= m.e) {
         const dx = (g.x - f.x) * f.d, y0 = f.y + m.h[0], y1 = f.y + m.h[1];
         if (dx > -40 && dx < m.rx && g.y + 300 > y0 && g.y < y1) { const r = hurt(S, 1 - i, i, m, ev); if (r) f.hit = r; if (S.cine) return; }
       }
-      if (m.next && f.t >= m.e + 3 && f.bf === 'a1') { f.bf = 0; f.bt = 0; f.d = g.x >= f.x ? 1 : -1; attack(f, m.next); ev.push({ k: 'move', i, m: m.next }); }
-      else if (f.hit === 1 && f.t >= m.e + 2 && (f.bf === 'c' || f.bf === 'u' || (f.bf === 'n' && f.mv[0] !== 'n')) && f.y <= 0) { const k = f.bf; if (attack(f, k)) ev.push({ k: 'move', i, m: f.mv }); else ev.push({ k: 'noen', i }); f.bf = 0; f.bt = 0; }
-      else if (f.t >= m.d && f.y <= 0) { go(f, 'idle'); f.vx = 0; }
+      if (f.hit === 1 && f.t >= m.e + 2 && f.y <= 0 && (f.mv === 'a1' || f.mv === 'a2') && f.bf === 'l1') noi(S, i, 'l1', ev);
+      else if (f.hit === 1 && f.mv === 'l1' && f.t >= m.e + 1 && inp & U && f.y <= 0) { go(f, 'jump'); f.vy = 18; f.y = 1; f.air = 0; f.vx = f.d * run; ev.push({ k: 'jump', i }); }
+      else if (m.next && f.t >= m.e + 3 && f.bf === 'a1') { f.bf = 0; f.bt = 0; f.d = g.x >= f.x ? 1 : -1; attack(f, m.next); ev.push({ k: 'move', i, m: m.next }); }
+      else if (f.hit === 1 && f.t >= m.e + 2 && (f.bf === 'c' || f.bf === 'u' || (f.bf === 'n' && f.mv[0] !== 'n')) && f.y <= 0) noi(S, i, f.bf, ev);
+      else if (f.t >= m.d && f.y <= 0) { if (m.back && f.hit !== 1) f.en = Math.min(EN, f.en + m.back); go(f, 'idle'); f.vx = 0; }   // I, O hụt hoặc bị đỡ: trả lại một phần năng lượng
+    } else if (f.st === 'hit' && f.hd > 0) {        // bị ghìm chờ đòn nối
+      f.hd--; f.t--; f.vx *= .6; f.vy = 0; if (f.y > 40) f.y -= 5;
     } else if (f.st === 'hit') {
       f.vx *= f.y > 0 ? .985 : .86;
       if (f.y <= 0 && f.t > 2) { if (f.kd) { go(f, f.hp > 0 ? 'down' : 'dead'); f.inv = f.hp > 0 ? 58 : 0; ev.push({ k: 'fall', i }); if (f.hp <= 0 && !S.over) { S.over = 1; S.win = 1 - i; ev.push({ k: 'ko', o: 1 - i }); } } else if (f.t >= f.stun) { go(f, 'idle'); f.cn = 0; } }
@@ -153,7 +179,7 @@
     } else if (f.st === 'dead') f.vx *= .85;
 
     f.x += f.vx;
-    if (f.y > 0 || f.vy > 0) {
+    if ((f.y > 0 || f.vy > 0) && !(f.st === 'hit' && f.hd > 0)) {
       f.y += f.vy; f.vy -= f.st === 'dash' ? .3 : 1.02;
       if (f.y <= 0) { f.y = 0; f.vy = 0; if (f.st === 'jump' || (f.st === 'atk' && f.mv === 'ja')) { go(f, 'idle'); f.vx = 0; ev.push({ k: 'land', i }); } }
     }
@@ -178,7 +204,7 @@
       const s = MOVES[p.ch][p.mv].shot, i = 1 - p.o, f = S.f[i];
       if (p.t > s.life || abs(p.x) > WALL + 200) { p.dead = 1; continue; }
       if (abs(f.x - p.x) < 40 + s.w / 2 && f.y < p.y + s.hh && f.y + 300 > p.y - s.hh) {
-        const r = hurt(S, i, p.o, s, ev); if (r) { p.dead = 1; ev.push({ k: 'burst', x: p.x, y: p.y, ch: p.ch }); }
+        const r = hurt(S, i, p.o, s, ev); if (r) { const w = S.f[p.o]; if (r === 1 && w.st === 'atk' && w.mv === p.mv) w.hit = 1; p.dead = 1; ev.push({ k: 'burst', x: p.x, y: p.y, ch: p.ch }); }
       }
     }
     for (const p of S.pr) for (const q of S.pr) if (!p.dead && !q.dead && p.o < q.o && abs(p.x - q.x) < 80) { p.dead = q.dead = 1; ev.push({ k: 'burst', x: p.x, y: p.y, ch: p.ch }); ev.push({ k: 'burst', x: q.x, y: q.y, ch: q.ch }); }
@@ -204,9 +230,14 @@
       else if (dx < 185) {
         if (U3 && r < .5 + hot) a = X; else if (U2 && r < .34 + hot) a = C; else if (U0 && r < .42 + hot) a = B;
         else if (r < .74 + hot) { a = A; n = 5; } else if (r < .86) a = away; else a = D;
-        if (f.st === 'atk' && f.hit === 1 && rnd() < .8) { const q = rnd(); a = U3 && q < .5 ? X : U2 && q < .4 ? C : U0 && f.mv === 'a2' && q < .4 ? B : A; n = 4; }
+        if (g.st !== 'hit' && r > .66 && r < .72) a = D | A;
+        if (f.st === 'atk' && f.mv === 'l1' && f.hit === 1) { a = U0 && r < .4 ? B : U | to; n = 6; }
+        else if (f.st === 'jump' && g.y > 0) { a = A; n = 6; }
+        else if (f.st === 'atk' && f.hit === 1 && f.mv[0] === 'a' && rnd() < .22) { a = D | A; n = 4; }
+        else if (f.st === 'atk' && f.hit === 1 && rnd() < .8) { const q = rnd(); a = U3 && q < .5 ? X : U2 && q < .4 ? C : U0 && f.mv === 'a2' && q < .4 ? B : A; n = 4; }
       } else if (dx < 420) { a = U3 && r < .2 ? X : U2 && r < .16 + hot ? C : r < .28 ? DASH | to : r < .5 && U0 ? B : r < .46 ? U | to : r < .56 ? away : to; }
       else { a = U3 && r < .3 ? X : r < .3 && U0 ? B : r < .48 ? DASH | to : to; }
+      if (f.st === 'dash' && dx < 330 && r < .6) { a = A; n = 5; }
       if (a & (B | C | X)) save = rnd() < .25;
       hold = a; till = S.t + (a & (A | B | C | X | DASH) ? 3 : n);
       const out = a; if (a & (A | B | C | X | DASH)) { const h = hold; hold = h & (L | R); till = S.t + n; }
