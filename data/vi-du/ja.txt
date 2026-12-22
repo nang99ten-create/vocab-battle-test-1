@@ -1,0 +1,333 @@
+お祖父さん|お祖父さんは毎朝散歩します。|Ông tôi đi dạo mỗi sáng.
+伯母さん|伯母さんは東京に住んでいます。|Bác gái tôi sống ở Tokyo.
+お姉ちゃん|お姉ちゃんと買い物に行きます。|Em đi mua sắm với chị.
+飴|子供に飴をあげました。|Tôi đã cho bọn trẻ kẹo.
+いただきます|みんなで「いただきます」と言います。|Mọi người cùng nói "Xin mời dùng bữa".
+ごちそうさま|「ごちそうさま」と言って、お皿を洗います。|Nói "Cảm ơn vì bữa ăn" rồi rửa bát.
+御飯|朝、御飯を食べます。|Buổi sáng tôi ăn cơm.
+鶏肉|スーパーで鶏肉を買いました。|Tôi đã mua thịt gà ở siêu thị.
+晩御飯|晩御飯は七時です。|Bữa tối lúc 7 giờ.
+昼御飯|友達と昼御飯を食べます。|Tôi ăn trưa với bạn.
+すし|父はすしが好きです。|Bố tôi thích sushi.
+パン屋|駅の前にパン屋があります。|Trước nhà ga có tiệm bánh mì.
+あびる|毎晩シャワーをあびる。|Tối nào tôi cũng tắm vòi sen.
+ふろ|ふろに入ってから寝ます。|Tôi tắm bồn rồi đi ngủ.
+万年筆|父に万年筆をもらいました。|Tôi được bố tặng bút máy.
+ワイシャツ|白いワイシャツを着ます。|Tôi mặc áo sơ mi trắng.
+一昨日|一昨日、映画を見ました。|Hôm kia tôi đã xem phim.
+一昨年|一昨年、日本へ行きました。|Năm kia tôi đã đi Nhật.
+再来年|再来年、大学を出ます。|Năm sau nữa tôi tốt nghiệp đại học.
+春休み|春休みは二週間です。|Kỳ nghỉ xuân dài hai tuần.
+冬休み|冬休みに国へ帰ります。|Kỳ nghỉ đông tôi về nước.
+今週末|今週末、海へ行きます。|Cuối tuần này tôi đi biển.
+二月|二月はとても寒いです。|Tháng 2 rất lạnh.
+十二月|十二月に試験があります。|Tháng 12 có kỳ thi.
+キロ|駅まで一キロです。|Đến nhà ga là 1 ki-lô-mét.
+千|この本は千円です。|Quyển sách này giá 1000 yên.
+たて|この紙はたてが長いです。|Tờ giấy này chiều dọc dài.
+百|百まで数えてください。|Hãy đếm đến 100.
+万|この時計は一万円です。|Chiếc đồng hồ này giá 10.000 yên.
+北|北の町は寒いです。|Thành phố phía bắc lạnh.
+賑やか|この町は賑やかです。|Thị trấn này nhộn nhịp.
+韓国|韓国の歌が好きです。|Tôi thích bài hát Hàn Quốc.
+お帰りなさい|母が「お帰りなさい」と言いました。|Mẹ nói "Con về rồi à".
+背広|父は背広を着て会社へ行きます。|Bố mặc com lê đi làm.
+温い|このお茶はもう温いです。|Trà này nguội mất rồi.
+鳴く|朝、鳥が鳴く。|Buổi sáng chim hót.
+失礼します|「失礼します」と言って部屋に入ります。|Tôi nói "Xin phép" rồi vào phòng.
+コピーする|この紙を十枚コピーする。|Tôi phô tô tờ này thành 10 bản.
+字引|分からない言葉を字引で引きます。|Tôi tra từ không hiểu bằng từ điển.
+葉書|友達に葉書を書きました。|Tôi đã viết bưu thiếp cho bạn.
+みかん|冬はみかんがおいしいです。|Mùa đông quýt rất ngon.
+アニメ|日本のアニメをよく見ます。|Tôi hay xem phim hoạt hình Nhật.
+無くす|かぎを無くすと大変です。|Làm mất chìa khóa thì gay lắm.
+レコード|父は古いレコードを持っています。|Bố tôi có đĩa than cũ.
+ほんとう|その話はほんとうですか。|Chuyện đó có thật không?
+差す|雨の日は傘を差す。|Ngày mưa thì che ô.
+曲る|次の角を右に曲る。|Rẽ phải ở góc tiếp theo.
+終る|授業は五時に終る。|Giờ học kết thúc lúc 5 giờ.
+煩い|隣の部屋が煩いです。|Phòng bên cạnh ồn quá.
+さようなら|先生、さようなら。|Em chào cô, tạm biệt cô.
+行ってきます|「行ってきます」と言って家を出ます。|Tôi nói "Con đi đây" rồi ra khỏi nhà.
+かっこいい|兄の車はかっこいいです。|Xe của anh tôi rất ngầu.
+ただいま|「ただいま」と言って家に入ります。|Tôi nói "Con về rồi" rồi vào nhà.
+四人|家族は四人です。|Gia đình tôi có bốn người.
+あかちゃん|あかちゃんが寝ています。|Em bé đang ngủ.
+お嬢さん|お嬢さんは大学生ですか。|Con gái anh là sinh viên à?
+家内|家内は病院で働いています。|Vợ tôi làm việc ở bệnh viện.
+校長|校長が学生に話しています。|Hiệu trưởng đang nói chuyện với học sinh.
+御主人|御主人はお元気ですか。|Chồng chị có khỏe không?
+すり|電車の中ですりに財布を取られた。|Tôi bị kẻ móc túi lấy ví trên tàu.
+とこや|とこやで髪を切りました。|Tôi đã cắt tóc ở tiệm cắt tóc.
+お子さん|お子さんは何歳ですか。|Con anh mấy tuổi rồi?
+安心|母の声を聞いて安心しました。|Nghe giọng mẹ, tôi thấy yên tâm.
+けがする|走ると危ないから、けがするよ。|Chạy nguy hiểm đấy, bị thương bây giờ.
+指|指を切ってしまいました。|Tôi lỡ cắt vào ngón tay.
+体温計|体温計で熱を計ります。|Tôi đo nhiệt độ bằng nhiệt kế.
+アルコール|この飲み物にはアルコールが入っています。|Đồ uống này có cồn.
+ごちそう|母がごちそうを作ってくれました。|Mẹ đã nấu cho tôi một bữa thịnh soạn.
+サラダ|サラダに塩を少し入れます。|Tôi cho một chút muối vào sa lát.
+ジャム|パンにジャムをつけて食べます。|Tôi phết mứt lên bánh mì ăn.
+食料品|食料品は地下で売っています。|Thực phẩm được bán ở tầng hầm.
+ステーキ|誕生日にステーキを食べました。|Tôi đã ăn bít tết vào ngày sinh nhật.
+漬ける|野菜を塩に漬ける。|Muối rau.
+苦い|この薬は苦いです。|Thuốc này đắng.
+ぶどう|秋はぶどうがおいしいです。|Mùa thu nho rất ngon.
+味噌|味噌でスープを作ります。|Tôi nấu canh bằng tương miso.
+焼く|魚を焼くにおいがします。|Có mùi nướng cá.
+沸かす|お茶を飲むので、お湯を沸かす。|Tôi đun nước sôi để uống trà.
+ハンバーグ|子供はハンバーグが大好きです。|Trẻ con rất thích thịt viên Hamburg.
+ハンバーガー|昼はハンバーガーを食べました。|Buổi trưa tôi đã ăn hamburger.
+卵焼き|お弁当に卵焼きを入れます。|Tôi bỏ trứng cuộn vào hộp cơm.
+天ぷら|この店の天ぷらは有名です。|Món tempura của quán này nổi tiếng.
+焼き肉|家族で焼き肉を食べに行きます。|Cả nhà tôi đi ăn thịt nướng.
+おにぎり|朝はおにぎりを一つ食べます。|Buổi sáng tôi ăn một nắm cơm.
+押し入れ|布団を押し入れに入れます。|Tôi cất chăn đệm vào tủ âm tường.
+会議室|会議室は三階にあります。|Phòng họp ở tầng 3.
+鏡|鏡で自分の顔を見ます。|Tôi soi mặt mình trong gương.
+ガラス|窓のガラスが割れました。|Kính cửa sổ đã vỡ.
+スクリーン|大きいスクリーンで映画を見たい。|Tôi muốn xem phim trên màn hình lớn.
+暖房|寒いので暖房をつけます。|Vì lạnh nên tôi bật máy sưởi.
+引き出し|かぎは机の引き出しにあります。|Chìa khóa ở trong ngăn kéo bàn.
+布団|畳の上に布団を敷きます。|Tôi trải đệm lên chiếu tatami.
+洗濯機|新しい洗濯機を買いました。|Tôi đã mua máy giặt mới.
+電子レンジ|電子レンジで御飯を温めます。|Tôi hâm cơm bằng lò vi sóng.
+ゴミ箱|紙はゴミ箱に捨ててください。|Hãy vứt giấy vào thùng rác.
+アクセサリー|姉はアクセサリーが好きです。|Chị tôi thích đồ trang sức.
+絹|この着物は絹です。|Bộ kimono này bằng lụa.
+着物|正月に着物を着ました。|Tôi đã mặc kimono vào dịp Tết.
+暮れる|冬は早く日が暮れる。|Mùa đông trời tối sớm.
+毛|この犬は毛が長いです。|Con chó này lông dài.
+サンダル|夏はサンダルをはきます。|Mùa hè tôi đi dép xăng đan.
+下着|下着を洗濯しました。|Tôi đã giặt đồ lót.
+拝見|お手紙を拝見しました。|Tôi đã xem thư của ngài.
+ハンドバッグ|母にハンドバッグをあげました。|Tôi đã tặng mẹ túi xách tay.
+ひげ|父は毎朝ひげをそります。|Bố tôi cạo râu mỗi sáng.
+木綿|このシャツは木綿です。|Chiếc áo này bằng vải bông.
+起す|六時に子供を起す。|Tôi đánh thức con lúc 6 giờ.
+このあいだ|このあいだ、先生に会いました。|Hôm nọ tôi đã gặp thầy.
+このごろ|このごろ、とても忙しいです。|Dạo này tôi rất bận.
+再来月|再来月、結婚します。|Tháng sau nữa tôi kết hôn.
+再来週|再来週、試験があります。|Tuần sau nữa có kỳ thi.
+寝坊|寝坊して学校に遅れました。|Tôi ngủ quên nên đến trường muộn.
+昼間|昼間は仕事をしています。|Ban ngày tôi làm việc.
+億|日本の人口は一億人以上です。|Dân số Nhật Bản hơn một trăm triệu người.
+足す|二に三を足すと五です。|2 cộng 3 là 5.
+割合|学生の割合が多いです。|Tỉ lệ sinh viên cao.
+エスカレーター|エスカレーターで二階へ行きます。|Tôi lên tầng 2 bằng thang cuốn.
+オートバイ|兄はオートバイに乗ります。|Anh tôi đi xe máy.
+ガソリン|車にガソリンを入れます。|Tôi đổ xăng cho xe.
+ガソリンスタンド|この近くにガソリンスタンドはありますか。|Gần đây có trạm xăng không?
+汽車|汽車で山へ行きました。|Tôi đã đi lên núi bằng tàu hỏa.
+見物|京都を見物しました。|Tôi đã tham quan Kyoto.
+スーツケース|スーツケースに服を入れます。|Tôi xếp quần áo vào vali.
+特急|特急に乗れば早く着きます。|Nếu đi tàu tốc hành thì sẽ đến sớm.
+乗り物|自転車は便利な乗り物です。|Xe đạp là phương tiện tiện lợi.
+飛行場|飛行場まで友達を送ります。|Tôi tiễn bạn đến sân bay.
+舟|川に小さい舟があります。|Trên sông có chiếc thuyền nhỏ.
+旅館|古い旅館に泊まりました。|Tôi đã nghỉ ở một nhà trọ kiểu Nhật cổ.
+横断歩道|横断歩道を渡りましょう。|Hãy qua đường ở vạch sang đường.
+屋上|屋上から海が見えます。|Từ sân thượng nhìn thấy biển.
+会場|会場は駅の近くです。|Hội trường ở gần nhà ga.
+郊外|郊外に家を買いました。|Tôi đã mua nhà ở ngoại ô.
+隅|部屋の隅に猫がいます。|Có con mèo ở góc phòng.
+駐車場|駐車場に車を止めます。|Tôi đỗ xe ở bãi đỗ xe.
+研究室|先生は研究室にいます。|Thầy đang ở phòng nghiên cứu.
+講義|先生の講義はおもしろいです。|Bài giảng của thầy rất thú vị.
+高等学校|妹は高等学校の生徒です。|Em gái tôi là học sinh trung học phổ thông.
+小学校|弟は小学校に通っています。|Em trai tôi đang học tiểu học.
+地理|日本の地理を勉強します。|Tôi học địa lý Nhật Bản.
+予習|明日の授業を予習します。|Tôi chuẩn bị bài cho buổi học ngày mai.
+アルバイト|週末にアルバイトをします。|Cuối tuần tôi làm thêm.
+課長|課長は今、会議中です。|Trưởng phòng đang họp.
+工業|この町は工業が盛んです。|Thành phố này công nghiệp phát triển.
+新聞社|兄は新聞社で働いています。|Anh tôi làm ở tòa soạn báo.
+先輩|先輩に仕事を教えてもらいました。|Tôi được đàn anh chỉ việc cho.
+店長|店長に相談しました。|Tôi đã trao đổi với cửa hàng trưởng.
+受付|受付で名前を書いてください。|Hãy viết tên ở quầy lễ tân.
+品物|この店は品物がいいです。|Hàng của tiệm này tốt.
+ねだん|この服はねだんが高いです。|Bộ đồ này giá cao.
+輸出|日本は車を輸出しています。|Nhật Bản xuất khẩu ô tô.
+領収書|領収書をください。|Cho tôi xin hóa đơn.
+アジア|アジアの国を旅行したいです。|Tôi muốn đi du lịch các nước châu Á.
+乾く|晴れの日は洗濯物が早く乾く。|Ngày nắng đồ giặt nhanh khô.
+雲|空に白い雲があります。|Trên trời có mây trắng.
+坂|この坂を登ると学校です。|Leo hết con dốc này là đến trường.
+湯|お風呂に湯を入れます。|Tôi xả nước nóng vào bồn tắm.
+エアコン|暑いのでエアコンをつけます。|Vì nóng nên tôi bật điều hòa.
+エコ|エコのために袋を使いません。|Tôi không dùng túi để bảo vệ môi trường.
+植える|庭に木を植える。|Tôi trồng cây trong vườn.
+枝|鳥が木の枝にいます。|Con chim đậu trên cành cây.
+おもちゃ|子供がおもちゃで遊んでいます。|Bọn trẻ đang chơi đồ chơi.
+小鳥|庭に小鳥が来ました。|Có chú chim nhỏ bay đến vườn.
+畳|畳の部屋で寝ます。|Tôi ngủ trong phòng trải chiếu tatami.
+花見|春に花見をします。|Mùa xuân tôi đi ngắm hoa.
+楽しみ|旅行が楽しみです。|Tôi rất mong chờ chuyến du lịch.
+ねっしん|彼はねっしんに勉強しています。|Anh ấy đang học rất chăm chú.
+びっくりする|急に呼ばれるとびっくりする。|Bị gọi bất ngờ thì giật mình.
+浅い|この川は浅いです。|Con sông này nông.
+あいさつする|朝、先生にあいさつする。|Buổi sáng tôi chào thầy cô.
+糸|針と糸でボタンをつけます。|Tôi đính cúc bằng kim và chỉ.
+お祝い|結婚のお祝いに花をあげました。|Tôi đã tặng hoa mừng đám cưới.
+お見舞い|友達のお見舞いに行きました。|Tôi đã đi thăm bạn bị ốm.
+けんかする|兄とよくけんかする。|Tôi hay cãi nhau với anh trai.
+差し上げる|先生に花を差し上げる。|Tôi tặng hoa cho thầy.
+辞典|この辞典はとても便利です。|Quyển từ điển này rất tiện.
+テキスト|テキストの十ページを開いてください。|Hãy mở trang 10 của giáo trình.
+ファックス|会社にファックスを送りました。|Tôi đã gửi fax đến công ty.
+レジ|レジでお金を払います。|Tôi trả tiền ở quầy thu ngân.
+ワープロ|昔はワープロで手紙を書きました。|Ngày xưa người ta viết thư bằng máy đánh chữ.
+訳|この文の訳を書いてください。|Hãy viết bản dịch của câu này.
+忘れ物|電車に忘れ物をしました。|Tôi để quên đồ trên tàu.
+写す|黒板の字をノートに写す。|Tôi chép chữ trên bảng vào vở.
+踊り|妹は踊りが上手です。|Em gái tôi múa giỏi.
+講堂|学生が講堂に集まりました。|Sinh viên đã tập trung ở giảng đường lớn.
+美術館|美術館で有名な絵を見ました。|Tôi đã xem bức tranh nổi tiếng ở bảo tàng mỹ thuật.
+動画|毎晩、動画を見ます。|Tối nào tôi cũng xem video.
+泳ぎ方|父に泳ぎ方を教えてもらいました。|Tôi được bố dạy cách bơi.
+柔道|弟は柔道を習っています。|Em trai tôi đang học judo.
+医学|姉は大学で医学を勉強しています。|Chị tôi học y ở đại học.
+ステレオ|ステレオで音楽を聞きます。|Tôi nghe nhạc bằng dàn âm thanh.
+道具|料理の道具を買いました。|Tôi đã mua dụng cụ nấu ăn.
+用|今日は用があるので帰ります。|Hôm nay tôi có việc nên xin về.
+掃除機|掃除機で部屋をきれいにします。|Tôi dọn phòng bằng máy hút bụi.
+消防車|消防車が走って行きました。|Xe cứu hỏa đã chạy qua.
+充電|寝る前にスマホを充電します。|Tôi sạc điện thoại trước khi ngủ.
+リサイクル|古い紙はリサイクルできます。|Giấy cũ có thể tái chế.
+公務員|父は公務員です。|Bố tôi là công chức.
+盛ん|この国はサッカーが盛んです。|Bóng đá rất phổ biến ở đất nước này.
+西洋|西洋の料理を習っています。|Tôi đang học nấu món Tây.
+二階建て|私の家は二階建てです。|Nhà tôi là nhà hai tầng.
+ご存じ|この人をご存じですか。|Ngài có biết người này không?
+ごらんになる|先生は写真をごらんになる。|Thầy xem ảnh.
+チェックする|メールを毎朝チェックする。|Sáng nào tôi cũng kiểm tra email.
+なるほど|なるほど、よく分かりました。|Ra là vậy, tôi hiểu rồi.
+やはり|やはり母の料理が一番です。|Quả nhiên món mẹ nấu là nhất.
+用事|用事があって、行けません。|Tôi có việc nên không đi được.
+裏|家の裏に川があります。|Sau nhà có con sông.
+触る|この絵に触るな。|Đừng chạm vào bức tranh này.
+滑る|雪の日は道が滑る。|Ngày tuyết rơi đường trơn.
+捕まえる|猫がねずみを捕まえる。|Mèo bắt chuột.
+付く|服にインクが付く。|Mực dính vào quần áo.
+包む|プレゼントをきれいな紙で包む。|Tôi gói quà bằng giấy đẹp.
+動く|この時計は電池で動く。|Đồng hồ này chạy bằng pin.
+退院|父は明日退院します。|Ngày mai bố tôi xuất viện.
+届ける|荷物を会社に届ける。|Tôi giao hàng đến công ty.
+参る|すぐに参ります。|Tôi sẽ đến ngay ạ.
+支度|旅行の支度をします。|Tôi chuẩn bị cho chuyến đi.
+生産|この工場は車を生産しています。|Nhà máy này sản xuất ô tô.
+無くなる|お金が無くなると困ります。|Hết tiền thì gay.
+冷える|冷蔵庫に入れるとよく冷える。|Cho vào tủ lạnh thì sẽ lạnh hẳn.
+止む|もうすぐ雨が止む。|Mưa sắp tạnh rồi.
+承知|はい、承知しました。|Vâng, tôi đã rõ.
+適当|適当な言葉を選んでください。|Hãy chọn từ thích hợp.
+引き出す|銀行でお金を引き出す。|Tôi rút tiền ở ngân hàng.
+ボランティア|休みの日にボランティアをします。|Ngày nghỉ tôi làm tình nguyện.
+以下|六歳以下の子供は無料です。|Trẻ từ 6 tuổi trở xuống được miễn phí.
+表|紙の表に名前を書きます。|Tôi viết tên lên mặt trước tờ giấy.
+下りる|階段をゆっくり下りる。|Tôi đi xuống cầu thang chậm rãi.
+かっこう|変なかっこうで寝ています。|Nó đang ngủ với tư thế kỳ quặc.
+急行|この急行は次の駅に止まりません。|Tàu nhanh này không dừng ở ga tiếp theo.
+細かい|細かいお金がありません。|Tôi không có tiền lẻ.
+凄い|昨日は凄い雨でした。|Hôm qua mưa ghê thật.
+ソフト|新しいソフトを使っています。|Tôi đang dùng phần mềm mới.
+ちっとも|この本はちっともおもしろくない。|Quyển sách này chẳng hay chút nào.
+どんどん|日本語がどんどん上手になります。|Tiếng Nhật ngày càng giỏi lên.
+複雑|この問題は複雑です。|Vấn đề này phức tạp.
+まじめ|彼はまじめな学生です。|Cậu ấy là học sinh chăm chỉ, nghiêm túc.
+痩せる|運動すれば痩せる。|Vận động thì sẽ gầy đi.
+柔らかい|このパンは柔らかいです。|Bánh mì này mềm.
+検索|分からないことを検索します。|Tôi tìm kiếm những điều chưa biết.
+すっと|ドアがすっと開きました。|Cánh cửa nhẹ nhàng mở ra.
+それほど|今日はそれほど寒くないです。|Hôm nay không lạnh đến thế.
+大分|病気は大分よくなりました。|Bệnh đã đỡ khá nhiều.
+例えば|果物、例えばりんごが好きです。|Tôi thích trái cây, ví dụ như táo.
+できるだけ|できるだけ早く来てください。|Hãy đến càng sớm càng tốt.
+中々|この本は中々おもしろいです。|Quyển sách này khá là hay.
+なるべく|なるべく野菜を食べてください。|Hãy cố gắng ăn nhiều rau.
+うん|うん、分かった。|Ừ, hiểu rồi.
+おいでになる|社長は三時においでになる。|Giám đốc sẽ đến lúc 3 giờ.
+または|電話またはメールで連絡してください。|Hãy liên lạc bằng điện thoại hoặc email.
+主人|主人は今、会社にいます。|Chồng tôi bây giờ đang ở công ty.
+一昨年|一昨年、日本へ行きました。|Năm kia tôi đã đi Nhật.
+一月|一月はとても寒いです。|Tháng 1 rất lạnh.
+おやすみなさい|お母さん、おやすみなさい。|Mẹ ơi, chúc mẹ ngủ ngon.
+グラム|肉を三百グラムください。|Cho tôi 300 gam thịt.
+メートル|あの木は十メートルあります。|Cái cây kia cao 10 mét.
+ベトナム|私はベトナムから来ました。|Tôi đến từ Việt Nam.
+角|次の角を右へ行ってください。|Hãy rẽ phải ở góc tiếp theo.
+日本|日本は山が多いです。|Nhật Bản có nhiều núi.
+曇り|明日は曇りです。|Ngày mai trời nhiều mây.
+結構|いいえ、もう結構です。|Không, tôi đủ rồi ạ.
+ページ|五ページを読んでください。|Hãy đọc trang 5.
+引く|ドアを引くと開きます。|Kéo cửa thì cửa sẽ mở.
+後|食事の後で散歩します。|Tôi đi dạo sau bữa ăn.
+こんにちは|こんにちは。お元気ですか。|Xin chào. Bạn khỏe không?
+そうして|手を洗って、そうして食べます。|Tôi rửa tay, rồi sau đó ăn.
+私|私は学生です。|Tôi là học sinh.
+三人|子供が三人います。|Tôi có ba người con.
+具合|今日は体の具合が悪いです。|Hôm nay người tôi không khỏe.
+歯医者|歯が痛いので歯医者に行きます。|Tôi đau răng nên đi nha sĩ.
+米|米を五キロ買いました。|Tôi đã mua 5 cân gạo.
+サンドイッチ|昼はサンドイッチを食べます。|Buổi trưa tôi ăn bánh mì kẹp.
+専門|私の専門は経済です。|Chuyên môn của tôi là kinh tế.
+間|銀行と本屋の間に花屋があります。|Giữa ngân hàng và hiệu sách có tiệm hoa.
+飾る|部屋に花を飾る。|Tôi trang trí hoa trong phòng.
+棚|棚の上に箱があります。|Trên kệ có cái hộp.
+手袋|寒いから手袋をします。|Vì lạnh nên tôi đeo găng tay.
+明日|明日、試験があります。|Ngày mai có kỳ thi.
+パート|母はスーパーでパートをしています。|Mẹ tôi làm bán thời gian ở siêu thị.
+久しぶり|久しぶりに友達に会いました。|Lâu lắm rồi tôi mới gặp bạn.
+半年|日本に来て半年になります。|Tôi đến Nhật được nửa năm.
+億|この家は一億円です。|Căn nhà này giá một trăm triệu yên.
+線|ここに線を引いてください。|Hãy kẻ một đường ở đây.
+直る|自転車が直るまで歩きます。|Tôi đi bộ cho đến khi xe đạp sửa xong.
+下宿|学生の時、下宿に住んでいました。|Thời sinh viên tôi sống ở nhà trọ.
+乗り換える|次の駅で電車を乗り換える。|Tôi đổi tàu ở ga tiếp theo.
+ビザ|ビザを取りに大使館へ行きます。|Tôi đến đại sứ quán xin visa.
+救急車|早く救急車を呼んでください。|Hãy gọi xe cứu thương nhanh lên.
+都|京都は昔、日本の都でした。|Kyoto ngày xưa là kinh đô của Nhật.
+周り|家の周りに木があります。|Xung quanh nhà có cây.
+文法|日本語の文法を勉強しています。|Tôi đang học ngữ pháp tiếng Nhật.
+産業|この町の産業は観光です。|Ngành kinh tế của thành phố này là du lịch.
+贈り物|母に贈り物を買いました。|Tôi đã mua quà tặng mẹ.
+おつり|おつりは二百円です。|Tiền thừa là 200 yên.
+ねだん|このかばんのねだんはいくらですか。|Giá của chiếc cặp này là bao nhiêu?
+貿易|父は貿易の会社で働いています。|Bố tôi làm ở công ty thương mại.
+輸入|日本は石油を輸入しています。|Nhật Bản nhập khẩu dầu mỏ.
+葉|秋になると葉が赤くなります。|Đến mùa thu lá chuyển sang màu đỏ.
+おかしい|この機械は音がおかしい。|Cái máy này kêu lạ quá.
+気持ち|朝の風は気持ちがいいです。|Gió buổi sáng thật dễ chịu.
+役に立つ|この辞書は役に立つ。|Quyển từ điển này hữu ích.
+祈る|家族の健康を祈る。|Tôi cầu mong gia đình khỏe mạnh.
+電報|昔は電報を使いました。|Ngày xưa người ta dùng điện báo.
+踊る|みんなで歌って踊る。|Mọi người cùng hát và nhảy múa.
+競争|兄と走る競争をしました。|Tôi đã chạy thi với anh trai.
+連れる|犬を連れて散歩します。|Tôi dắt chó đi dạo.
+コンピュータ|会社のコンピュータは新しいです。|Máy tính của công ty còn mới.
+仕方|料理の仕方を教えてください。|Hãy chỉ tôi cách nấu món này.
+電灯|部屋の電灯を消しました。|Tôi đã tắt đèn trong phòng.
+規則|学校の規則を守りましょう。|Hãy tuân thủ nội quy trường học.
+ビル|あのビルは三十階です。|Tòa nhà kia có 30 tầng.
+お祭り|夏にお祭りがあります。|Mùa hè có lễ hội.
+神社|正月に神社へ行きます。|Dịp Tết tôi đi đền thờ.
+打つ|頭を打って病院へ行きました。|Tôi bị đập đầu nên đã đến bệnh viện.
+落す|財布を落すと困ります。|Làm rơi ví thì gay.
+折る|木の枝を折るな。|Đừng bẻ cành cây.
+拾う|道でかぎを拾う。|Tôi nhặt được chìa khóa trên đường.
+抱く|母が子供を抱く。|Người mẹ bế con.
+帰り|帰りにパンを買いました。|Trên đường về tôi đã mua bánh mì.
+じゃま|仕事のじゃまをしないでください。|Đừng làm phiền công việc.
+ぜひ|ぜひ家に遊びに来てください。|Nhất định hãy đến nhà tôi chơi nhé.
+訪ねる|週末、先生の家を訪ねる。|Cuối tuần tôi đến thăm nhà thầy.
+通る|このバスは駅の前を通る。|Xe buýt này đi qua trước nhà ga.
+特別|今日は特別な日です。|Hôm nay là một ngày đặc biệt.
+そろそろ|そろそろ帰りましょう。|Đến lúc về rồi, ta về thôi.
+大体|宿題は大体終わりました。|Bài tập đại khái đã xong.
+特に|果物、特にりんごが好きです。|Tôi thích trái cây, đặc biệt là táo.
+非常に|この問題は非常に難しいです。|Bài này vô cùng khó.
+けれど|高いけれど、買いました。|Đắt nhưng tôi vẫn mua.
+それに|この店は安い。それに、おいしい。|Quán này rẻ. Hơn nữa lại ngon.
+お皿|お皿を洗ってください。|Hãy rửa đĩa giúp tôi.
+背中|背中が痛いです。|Tôi bị đau lưng.
+戦争|戦争のない世界がいいです。|Tôi muốn một thế giới không có chiến tranh.

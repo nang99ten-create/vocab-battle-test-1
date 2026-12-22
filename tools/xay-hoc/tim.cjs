@@ -1,0 +1,3 @@
+// public/hoc/tim-<ngôn ngữ>.json: {từ: [[cách đọc, nghĩa, cấp]]}
+const fs=require('fs'),path=require('path'),R=path.join(__dirname,'../../'),V=require(R+'tu-vung.js');
+for(const l of['ja','zh','en']){const o={};for(const f of fs.readdirSync(R+'data/hoc').filter(f=>f.startsWith(l+'-')).sort((a,b)=>l==='ja'?b.localeCompare(a):a.localeCompare(b)))for(const b of V.kho({[f]:fs.readFileSync(R+'data/hoc/'+f,'utf8')}).lay(f.slice(0,-4)))for(const w of b.w){const k=l==='en'?w[0].toLowerCase():w[0];(o[k]=o[k]||[]).push([w[1]||'',w[2],f.slice(3,-4)])}fs.writeFileSync(R+'public/hoc/tim-'+l+'.json',JSON.stringify(o));console.log(l,Object.keys(o).length,fs.statSync(R+'public/hoc/tim-'+l+'.json').size)}

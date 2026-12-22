@@ -237,6 +237,7 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
     <p>Đấu Trí Từ Vựng là trò chơi học tiếng Anh, tiếng Trung và tiếng Nhật: nghe, gõ lại, chọn nghĩa và tung chưởng hạ đối thủ.</p>
     <p>Founder: <b>Nguyễn Quốc Hùng</b>. CEO: <b>Nguyễn Đức Duy</b>.</p>
     <p><b>Nguồn từ vựng.</b> Danh sách HSK 3.0: complete-hsk-vocabulary (MIT) và ofou/hsk theo đại cương HSK 2025. Danh sách JLPT: OpenJLPT, dựa trên danh sách của Jonathan Waller và từ điển JMdict của EDRDG (CC BY-SA 4.0), bổ sung từ open-anki-jlpt-decks (MIT). TOEIC: New General Service List, TOEIC Service List và Business Service List của Browne, C. và Culligan, B. (CC BY-SA 4.0). Nghĩa tiếng Trung đối chiếu với CC-CEDICT và CVDICT (CC BY-SA 4.0). Nghĩa tiếng Việt, cách chia bài, ngữ pháp và đề ôn tập do game tự soạn, chia sẻ theo cùng giấy phép CC BY-SA 4.0. Đây không phải danh sách chính thức của các kỳ thi.</p>
+    <p><b>Câu ví dụ và nét chữ.</b> Một phần câu ví dụ do game tự soạn, một phần từ Tatoeba (CC BY 2.0) và TUFS Asian Language Parallel Corpus, TALPCo (CC BY 4.0). Nét mẫu để chấm chữ vẽ rút gọn từ Make Me a Hanzi, hanzi-writer-data và AnimCJK, gốc là phông Arphic PL KaitiM (Arphic Public License). Tiểu Khô Lâu giải thích bằng AI nên đôi khi có thể sai.</p>
    </div></dialog>
 
  <div id="lobby" class="card hidden"><div class="dautrang"><h1 id="lbt">Phòng chờ</h1><button class="nut" id="leave">Quay về</button></div>
@@ -263,7 +264,7 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
   <details class="them"><summary>Luật chơi</summary><p class="sub">Ai đúng và nhanh hơn sẽ gây sát thương bằng số giây chênh lệch, trả lời sai tính 0 giây. Đúng liên tiếp 3 câu thì ra liên kích, sát thương nhân 3.</p></details></div>
   <div class="batdau" id="batdau"><div id="wait"></div><button type="button" class="nut" id="toi"></button><button class="nut chinh" id="go">Bắt đầu</button></div></div>
 
- <div id="th" class="card hidden"><div class="dautrang"><h1 id="tht">Tự học</h1><button class="nut" id="thve">Quay về</button></div>
+ <div id="th" class="card hidden"><div class="dautrang"><h1 id="tht">Tự học</h1><div class="amth"><button type="button" id="thmute" aria-label="Tắt tiếng" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="so" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="cheo" d="m15.500 9.500 5 5m0-5-5 5"/></svg></button><input type="range" id="thvol" min="0" max="100" value="70" aria-label="Âm lượng"></div><button class="nut" id="thve">Quay về</button></div>
   <p class="nho" id="thdb" role="status"></p>
   <div id="thng" class="chia" hidden></div>
   <nav id="thtab" class="chia" aria-label="Tự học"><button type="button" data-v="nay">Hôm nay</button><button type="button" data-v="so">Sổ từ</button><button type="button" data-v="loi">Sổ lỗi</button><button type="button" data-v="tke">Thống kê</button></nav>
@@ -456,8 +457,12 @@ const SND=(()=>{const buf={},pend={};
    let t=s.connect(g);if(o.pan&&a.createStereoPanner){const p=a.createStereoPanner();p.pan.value=o.pan;t=t.connect(p)}
    t.connect(o.bus||a.destination);s.start(a.currentTime+(o.delay||0));return true}catch(e){return false}};
  return{load,play,has:u=>!!buf[u]}})();
-$('#mute').onclick=()=>{muted=!muted;$('#mute span').textContent=muted?'Bật tiếng':'Tắt tiếng';$('#mute').classList.toggle('im',muted);try{speechSynthesis.cancel()}catch(e){}try{muted&&stopClips()}catch(e){}};
-$('#vol').oninput=e=>vol=e.target.value/100;
+$('#mute').onclick=()=>{muted=!muted;$('#mute span').textContent=muted?'Bật tiếng':'Tắt tiếng';$('#mute').classList.toggle('im',muted);try{speechSynthesis.cancel()}catch(e){}try{muted&&stopClips()}catch(e){}amLuong()};
+$('#vol').oninput=e=>{vol=e.target.value/100;amLuong()};
+// âm lượng dùng chung cho mọi màn, nhớ lại cho lần sau. Phòng tự học có thanh riêng (#thvol)
+function amLuong(){for(const i of ['#vol','#thvol'])if($(i)&&+$(i).value!==Math.round(vol*100))$(i).value=Math.round(vol*100);const b=$('#thmute');b.classList.toggle('im',muted);b.setAttribute('aria-pressed',muted);b.setAttribute('aria-label',muted?'Bật tiếng':'Tắt tiếng');try{localStorage.vbam=JSON.stringify([vol,muted?1:0])}catch(e){}}
+$('#thvol').oninput=e=>{vol=e.target.value/100;if(muted&&vol)$('#mute').click();else amLuong()};$('#thvol').onchange=()=>{try{SFX.ok()}catch(e){}};$('#thmute').onclick=()=>$('#mute').click();
+try{const a=JSON.parse(localStorage.vbam||'null');if(a){vol=Math.max(0,Math.min(1,+a[0]||0));setTimeout(()=>{if(a[1]&&!muted)$('#mute').click();else amLuong()},0)}}catch(e){}
 document.addEventListener('click',()=>ac(),{once:true});
 function speak(w){try{if(muted)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w),vs=speechSynthesis.getVoices();u.lang='en-US';u.rate=.8;u.volume=vol;const v=vs.find(v=>/en[-_]US/i.test(v.lang)&&/google|natural|samantha|aria|jenny/i.test(v.name))||vs.find(v=>/^en/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
 // ===== phòng =====
@@ -528,7 +533,7 @@ const GIONG={en:['en-US',/^en[-_]US/i,/google|natural|samantha|aria|jenny/i,/^en
 let nhacGiong={},daSai=0;
 function docTu(q,cham){try{if(muted&&!q.on)return;const G=GIONG[q.lang||'en']||GIONG.en,vs=speechSynthesis.getVoices(),v=vs.find(v=>G[1].test(v.lang)&&G[2].test(v.name))||vs.find(v=>G[1].test(v.lang))||vs.find(v=>G[3].test(v.lang));
   if(!v&&vs.length&&q.lang!=='en'){if(q.khong)q.khong(G[4]);if(q===cur&&stage<3){$('#bad').textContent='Máy này chưa có giọng đọc '+G[4]+'. Cài thêm giọng trong phần Chuyển văn bản thành giọng nói của máy nhé.';if(q.kieu==='listen')hienChu({...q,r:''},1)}return}
-  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(q.s||q.w);u.lang=v?v.lang.replace('_','-'):G[0];if(v)u.voice=v;u.rate=cham||(q.lang==='en'?.8:.75);u.volume=q.on?Math.max(vol,.5):vol;speechSynthesis.speak(u)}catch(e){}}
+  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(q.s||q.w);u.lang=v?v.lang.replace('_','-'):G[0];if(v)u.voice=v;u.rate=cham||(q.lang==='en'?.8:.75);u.volume=q.on?Math.max(vol,.12):vol;speechSynthesis.speak(u)}catch(e){}}
 try{speechSynthesis.getVoices();addEventListener('pointerdown',()=>{try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{once:true})}catch(e){} // iPhone chỉ cho đọc sau khi người chơi đã chạm
 function hienDap(o){$('#op').textContent='';$('#op').classList.toggle('dai',Math.max(...o.map(x=>x.length))>30);o.forEach((m,k)=>{const b=document.createElement('button');b.className='opt';b.innerHTML='<b>'+(k+1)+'</b><span></span>';b.lastChild.textContent=m;b.onclick=()=>choose(k);$('#op').appendChild(b)})}
 function tick(){const l=Math.max(0,endT-Date.now()),s=l/1000;$('#tm').textContent=s<10?s.toFixed(1):Math.ceil(s);$('#tm').classList.toggle('gap',s<4);$('#pb').style.width=l/((cur.tot||cur.secs)*1000)*100+'%';
@@ -3084,7 +3089,7 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-<script src="/nha.js"></script><script src="/on-tap.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/tien-do.js"></script>
+<script src="/nha.js"></script><script src="/on-tap.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
 <script>/* gỡ bộ giữ ảnh (sw.js) đã cài trên máy người chơi hôm 21/12: ảnh lại do Render gửi như trước */
 if('serviceWorker'in navigator)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
 /* ?perf: bảng đo độ mượt (khung hình chậm, ảnh phải tải mạng) - bấm một chiêu là đo lại từ đầu */

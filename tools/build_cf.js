@@ -36,6 +36,7 @@ fs.writeFileSync(path.join(DIST, '_headers'), [
   '/*.css', '  Cache-Control: public, max-age=31536000, immutable',
   '/*.js', '  Cache-Control: public, max-age=31536000, immutable',   // index.html luôn gọi kèm ?v=<mã>, sửa file thì mã đổi
   '/kho/*', '  Cache-Control: no-cache',
+  '/hoc/*', '  Cache-Control: no-cache',
   '/sprites/*', '  Cache-Control: public, max-age=86400',
   '/index.html', '  Cache-Control: no-cache',
   '/doi-khang', '  Cache-Control: no-cache',

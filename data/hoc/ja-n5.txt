@@ -780,7 +780,7 @@
 皆さん	みなさん	mọi người (lịch sự)
 みんな		mọi người
 より		hơn (so sánh)
-私	わたくし	tôi (trang trọng)
+私	わたし	tôi
 もしもし		a lô
 # Bài 44: Từ khác
 外国	がいこく	nước ngoài

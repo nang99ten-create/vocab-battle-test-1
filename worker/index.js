@@ -7,6 +7,7 @@
 import { makeGame } from '../game.js';
 import { makeDau } from '../dau-phong.js';
 import { makeTaiKhoan } from '../tai-khoan.js';
+import { hoiAI } from './hoi-ai.js';
 import VOCAB, { HOC } from './vocab-data.js';
 
 const MAX_CHARS = 40;
@@ -16,6 +17,7 @@ export default {
   async fetch(req, env) {
     const u = new URL(req.url);
     if (u.pathname === '/ws') return env.GAME.get(env.GAME.idFromName('main')).fetch(req);
+    if (u.pathname === '/hoi-ai') return hoiAI(req, env);
     return env.ASSETS.fetch(req);
   }
 };

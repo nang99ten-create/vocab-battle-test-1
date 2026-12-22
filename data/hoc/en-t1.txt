@@ -29,7 +29,7 @@ dead	ˈdɛd	đã chết
 female	ˈfiˌmeɪl	nữ giới
 sister	ˈsɪstɚ	chị em gái
 # Bài 2: Cơ thể và sức khỏe
-back	ˈbæk	lưng
+back	ˈbæk	phía sau, lưng
 hand	ˈhænd	bàn tay
 face	ˈfeɪs	khuôn mặt
 head	ˈhɛd	đầu
@@ -44,7 +44,7 @@ foot	ˈfʊt	bàn chân
 patient	ˈpeɪʃənt	bệnh nhân
 arm	ˈɑrm	cánh tay
 heart	ˈhɑrt	trái tim
-drug	ˈdrʌɡ	ma túy, dược phẩm
+drug	ˈdrʌɡ	thuốc, ma túy
 doctor	ˈdɑktɚ	bác sĩ
 hospital	ˈhɑˌspɪtəl	bệnh viện
 pressure	ˈprɛʃɚ	áp lực
@@ -95,7 +95,7 @@ next	ˈnɛkst	tiếp theo
 week	ˈwik	tuần
 early	ˈɝli	sớm
 month	ˈmʌnθ	tháng
-second	ˈsɛkənd	giây
+second	ˈsɛkənd	thứ hai, giây
 today	təˈdeɪ	hôm nay
 hour	ˈaʊɚ	giờ
 night	ˈnaɪt	ban đêm
@@ -144,7 +144,7 @@ measure	ˈmɛʒɚ	biện pháp
 standard	ˈstændɚd	tiêu chuẩn
 # Bài 8: Số lượng và đo lường (2)
 percent	pɚˈsɛnt	phần trăm
-single	ˈsɪŋɡəl	độc thân
+single	ˈsɪŋɡəl	đơn lẻ, độc thân
 total	ˈtoʊtəl	tổng cộng
 limit	ˈlɪmət	giới hạn
 factor	ˈfæktɚ	nhân tố
@@ -290,7 +290,7 @@ fund	ˈfʌnd	quỹ
 benefit	ˈbɛnəfɪt	lợi ích
 trade	ˈtreɪd	thương mại
 check	ˈtʃɛk	kiểm tra
-store	ˈstɔr	lưu trữ
+store	ˈstɔr	cửa hàng, lưu trữ
 bank	ˈbæŋk	ngân hàng
 financial	fəˈnænʃəl	thuộc tài chính
 stock	ˈstɑk	cổ phiếu, hàng tồn
@@ -325,7 +325,7 @@ hot	ˈhɑt	nóng
 rock	ˈrɑk	tảng đá
 sea	ˈsi	biển
 # Bài 17: Cảm xúc
-like	ˈlaɪk	thích
+like	ˈlaɪk	thích, giống như
 feel	ˈfil	cảm thấy
 love	ˈlʌv	yêu
 hope	ˈhoʊp	hy vọng
@@ -368,7 +368,7 @@ language	ˈlæŋɡwədʒ	ngôn ngữ
 subject	səbˈdʒɛkt	môn học, chủ đề
 note	ˈnoʊt	ghi chú
 describe	dɪˈskraɪb	mô tả
-please	ˈpliz	làm hài lòng
+please	ˈpliz	làm ơn, xin mời; làm hài lòng
 phone	ˈfoʊn	điện thoại
 explain	ɪkˈspleɪn	giải thích
 sign	ˈsaɪn	biển báo
@@ -402,7 +402,7 @@ reference	ˈrɛfɚəns	tài liệu tham khảo
 argument	ˈɑrɡjəmənt	cuộc tranh cãi
 document	ˈdɑkjəmɛnt	tài liệu
 speech	ˈspitʃ	bài phát biểu
-okay	ˌoʊˈkeɪ	ổn, được
+okay	ˌoʊˈkeɪ	được, ổn
 post	ˈpoʊst	đăng, bưu điện
 newspaper	ˈnuzˌpeɪpɚ	báo
 define	dɪˈfaɪn	định nghĩa (động từ)
@@ -688,9 +688,9 @@ cross	ˈkrɔs	băng qua
 will	ˈwɪl	sẽ
 can	ˈkæn	có thể
 need	ˈnid	cần
-may	ˈmeɪ	tháng Năm
+may	ˈmeɪ	có thể, có lẽ; tháng Năm
 change	ˈtʃeɪndʒ	thay đổi
-start	ˈstɑrt	khởi động
+start	ˈstɑrt	bắt đầu, khởi động
 become	bɪˈkʌm	trở thành
 end	ˈɛnd	phần kết
 begin	bɪˈɡɪn	bắt đầu
@@ -822,7 +822,7 @@ possible	ˈpɑsəbəl	có thể
 hard	ˈhɑrd	cứng, khó khăn
 whole	ˈhoʊl	toàn bộ
 several	ˈsɛvrəl	một vài, nhiều
-light	ˈlaɪt	ánh sáng
+light	ˈlaɪt	ánh sáng, nhẹ
 # Bài 41: Tính chất và trạng thái (3)
 bit	ˈbɪt	miếng nhỏ, một chút
 clear	ˈklɪr	rõ ràng
@@ -964,7 +964,7 @@ he	ˈhi	anh ấy
 for	ˈfɔr	cho, dành cho
 they	ˈðeɪ	họ
 not	ˈnɑt	không
-that	ˈðæt	rằng, đó
+that	ˈðæt	cái đó, rằng
 we	ˈwi	chúng tôi, chúng ta
 on	ˈɑn	ở trên
 with	ˈwɪð	cùng với

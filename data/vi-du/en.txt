@@ -1,0 +1,56 @@
+male|Is the cat male or female?|Con mèo này là đực hay cái?
+drug|This drug is safe for children.|Thuốc này an toàn cho trẻ em.
+pattern|I like the flower pattern on your dress.|Tôi thích họa tiết hoa trên váy của bạn.
+period|We lived there for a short period.|Chúng tôi sống ở đó một thời gian ngắn.
+range|The shop has a wide range of shoes.|Cửa hàng có nhiều loại giày.
+factor|Price is an important factor.|Giá cả là một yếu tố quan trọng.
+cent|I don't have a cent in my pocket.|Trong túi tôi không có một xu.
+separate|We sleep in separate rooms.|Chúng tôi ngủ ở các phòng riêng.
+site|They are building a hotel on this site.|Họ đang xây khách sạn ở khu đất này.
+section|Please read this section of the book.|Hãy đọc phần này của cuốn sách.
+knowledge|He has a good knowledge of history.|Anh ấy có kiến thức tốt về lịch sử.
+management|She works in management.|Cô ấy làm công việc quản lý.
+professional|He is a professional photographer.|Anh ấy là nhiếp ảnh gia chuyên nghiệp.
+agency|I found this job through an agency.|Tôi tìm được việc này qua một công ty môi giới.
+agent|Our travel agent booked the tickets.|Nhân viên du lịch đã đặt vé cho chúng tôi.
+capital|Hanoi is the capital of Vietnam.|Hà Nội là thủ đô của Việt Nam.
+investment|A house is a good investment.|Nhà là một khoản đầu tư tốt.
+resource|Water is an important resource.|Nước là một nguồn tài nguyên quan trọng.
+nature|I love walking in nature.|Tôi thích đi dạo giữa thiên nhiên.
+natural|This juice is made from natural fruit.|Nước ép này làm từ trái cây tự nhiên.
+define|Can you define this word?|Bạn có thể định nghĩa từ này không?
+image|The image on the screen is not clear.|Hình ảnh trên màn hình không rõ.
+series|I watched a new TV series last night.|Tối qua tôi xem một loạt phim truyền hình mới.
+structure|The structure of the bridge is strong.|Kết cấu của cây cầu rất chắc.
+analysis|We need an analysis of the problem.|Chúng ta cần một bản phân tích vấn đề.
+community|Our community has a small park.|Cộng đồng chúng tôi có một công viên nhỏ.
+organization|She works for a large organization.|Cô ấy làm việc cho một tổ chức lớn.
+generation|My generation grew up with computers.|Thế hệ tôi lớn lên cùng máy tính.
+exist|Do ghosts really exist?|Ma có thật sự tồn tại không?
+identify|Can you identify this bird?|Bạn có nhận ra loài chim này không?
+instance|In this instance, you are right.|Trong trường hợp này, bạn đúng.
+possibility|There is a possibility of rain.|Có khả năng trời mưa.
+kill|Cold weather can kill these plants.|Thời tiết lạnh có thể làm chết những cây này.
+activity|Swimming is a fun activity.|Bơi là một hoạt động thú vị.
+current|What is your current address?|Địa chỉ hiện tại của bạn là gì?
+pause|Let's pause for a minute.|Chúng ta tạm dừng một phút nhé.
+influence|Friends have a big influence on children.|Bạn bè có ảnh hưởng lớn đến trẻ em.
+maintain|It is hard to maintain an old car.|Bảo dưỡng một chiếc xe cũ rất khó.
+represent|The red lines represent roads.|Các đường màu đỏ thể hiện đường đi.
+establish|They want to establish a new school.|Họ muốn thành lập một trường mới.
+challenge|Learning Japanese is a big challenge.|Học tiếng Nhật là một thử thách lớn.
+treat|The doctor will treat your cold.|Bác sĩ sẽ chữa cảm lạnh cho bạn.
+relation|Is there a relation between the two events?|Có mối liên hệ nào giữa hai sự kiện không?
+general|The general idea is simple.|Ý tưởng chung rất đơn giản.
+specific|Please be more specific.|Hãy nói cụ thể hơn.
+potential|She has the potential to be a great singer.|Cô ấy có tiềm năng trở thành ca sĩ giỏi.
+positive|Try to be positive.|Hãy cố gắng suy nghĩ tích cực.
+basic|I know some basic English words.|Tôi biết vài từ tiếng Anh cơ bản.
+especially|I love fruit, especially apples.|Tôi thích trái cây, đặc biệt là táo.
+particularly|This food is not particularly good.|Món này không đặc biệt ngon.
+thus|He was sick, and thus he stayed home.|Anh ấy bị ốm, vì thế đã ở nhà.
+nearly|It is nearly ten o'clock.|Gần mười giờ rồi.
+generally|I generally get up at six.|Tôi thường dậy lúc sáu giờ.
+obviously|You are obviously tired.|Rõ ràng là bạn đang mệt.
+yeah|Yeah, that sounds good.|Ừ, nghe hay đấy.
+character|He is the main character of the story.|Anh ấy là nhân vật chính của câu chuyện.

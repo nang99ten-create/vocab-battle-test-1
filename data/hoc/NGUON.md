@@ -7,3 +7,6 @@
 Nghĩa tiếng Việt, cách chia bài, ngữ pháp (`data/ngu-phap`) và đề ôn tập (`data/on-tap`) do game tự soạn, chia sẻ theo CC BY-SA 4.0.
 
 Sửa từ: mỗi dòng là `từ<TAB>cách đọc<TAB>nghĩa`, cột thứ 4 (nếu có) là chữ đưa cho máy đọc khi chữ Hán có nhiều âm.
+
+Câu ví dụ trong trang Tự học (`public/hoc/`, `data/vi-du/`): một phần do game tự soạn, một phần lấy từ Tatoeba (CC BY 2.0, qua Tatoeba-Challenge và chinese-example-sentences của krmanik) và TUFS Asian Language Parallel Corpus, TALPCo (CC BY 4.0). Câu Trung và Anh ghép với bản dịch tiếng Việt của cùng câu trong Tatoeba. Bảng nghĩa từng từ có dùng CVDICT (CC BY-SA 4.0).
+Nét mẫu chữ Hán để chấm chữ vẽ (`public/hoc/net-*.json`): rút gọn từ Make Me a Hanzi, hanzi-writer-data và AnimCJK, dữ liệu gốc là phông Arphic PL KaitiM (Arphic Public License).

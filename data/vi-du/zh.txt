@@ -1,0 +1,187 @@
+小朋友|小朋友在学校玩。|Các em nhỏ chơi ở trường.
+包子|我早上吃两个包子。|Buổi sáng tôi ăn hai cái bánh bao.
+上午|我上午有课。|Buổi sáng tôi có tiết học.
+中午|中午我们一起吃饭吧。|Buổi trưa chúng ta cùng ăn cơm nhé.
+白天|他白天工作，晚上学习。|Ban ngày anh ấy làm việc, buổi tối học.
+星期日|星期日我不上班。|Chủ nhật tôi không đi làm.
+这边|请坐这边。|Mời ngồi bên này.
+中学|我弟弟上中学。|Em trai tôi học trung học.
+中学生|她是中学生。|Cô ấy là học sinh trung học.
+听见|我听见妈妈叫我。|Tôi nghe thấy mẹ gọi tôi.
+有些|有些书很贵。|Có một số quyển sách rất đắt.
+她们|她们是我的同学。|Họ là bạn học của tôi.
+电影院|我们去电影院看电影。|Chúng tôi đến rạp xem phim.
+丈夫|她的丈夫是医生。|Chồng cô ấy là bác sĩ.
+女孩儿|那个女孩儿很漂亮。|Cô bé đó rất xinh.
+小孩儿|小孩儿都喜欢玩。|Trẻ con đều thích chơi.
+白色|我喜欢白色的衣服。|Tôi thích quần áo màu trắng.
+书包|我的书包很新。|Cặp sách của tôi rất mới.
+门票|门票多少钱？|Vé vào cửa bao nhiêu tiền?
+机票|我买了两张机票。|Tôi đã mua hai vé máy bay.
+打车|我们打车去吧。|Chúng ta bắt taxi đi đi.
+里面|房间里面有人。|Trong phòng có người.
+后面|学校后面有一个公园。|Phía sau trường có một công viên.
+右边|他坐在我右边。|Anh ấy ngồi bên phải tôi.
+没意思|这个电影没意思。|Bộ phim này chán lắm.
+回去|我想回去休息。|Tôi muốn về nghỉ.
+出国|他明年出国学习。|Năm sau anh ấy ra nước ngoài học.
+下面|猫在桌子下面。|Con mèo ở dưới bàn.
+药店|药店在医院旁边。|Hiệu thuốc ở cạnh bệnh viện.
+绿茶|爸爸喜欢喝绿茶。|Bố thích uống trà xanh.
+奶茶|我要一杯奶茶。|Cho tôi một cốc trà sữa.
+红茶|这杯红茶很好喝。|Cốc hồng trà này rất ngon.
+前面|前面有一家饭店。|Phía trước có một nhà hàng.
+过年|过年的时候我回家。|Dịp Tết tôi về nhà.
+个子|他个子很高。|Anh ấy dáng người rất cao.
+开学|学校九月开学。|Trường khai giảng vào tháng 9.
+商场|我们去商场买衣服。|Chúng tôi đến trung tâm thương mại mua quần áo.
+上面|书在桌子上面。|Sách ở trên bàn.
+本子|我买了三个本子。|Tôi đã mua ba quyển vở.
+上网|他每天晚上上网。|Tối nào anh ấy cũng lên mạng.
+帮忙|谢谢你来帮忙。|Cảm ơn bạn đã đến giúp.
+男人|那个男人是谁？|Người đàn ông kia là ai?
+女生|我们班有十个女生。|Lớp chúng tôi có mười bạn nữ.
+男生|那个男生很高。|Bạn nam kia rất cao.
+姐妹|她们是姐妹。|Họ là chị em gái.
+名人|他是一个名人。|Ông ấy là một người nổi tiếng.
+爱人|我爱人在银行工作。|Vợ tôi làm việc ở ngân hàng.
+画家|他想当画家。|Cậu ấy muốn làm họa sĩ.
+脸|她的脸红了。|Mặt cô ấy đỏ lên.
+病人|医生在看病人。|Bác sĩ đang khám bệnh nhân.
+住院|爷爷住院了。|Ông nhập viện rồi.
+出院|他明天可以出院。|Ngày mai anh ấy có thể xuất viện.
+糖|咖啡里不要放糖。|Đừng cho đường vào cà phê.
+尝|你尝一下这个菜。|Bạn nếm thử món này đi.
+饮料|你想喝什么饮料？|Bạn muốn uống đồ uống gì?
+饱|我吃饱了。|Tôi ăn no rồi.
+请客|今天我请客。|Hôm nay tôi mời.
+筷子|他会用筷子。|Anh ấy biết dùng đũa.
+矿泉水|我要一瓶矿泉水。|Cho tôi một chai nước khoáng.
+勺子|请给我一个勺子。|Cho tôi xin một cái thìa.
+外卖|今天晚上叫外卖吧。|Tối nay gọi đồ ăn ngoài đi.
+方便面|他常常吃方便面。|Anh ấy hay ăn mì ăn liền.
+花园|花园里有很多花。|Trong vườn có rất nhiều hoa.
+沙发|小猫在沙发上睡觉。|Mèo con đang ngủ trên ghế sô pha.
+屋子|屋子里很热。|Trong nhà rất nóng.
+楼梯|他从楼梯走上去。|Anh ấy đi lên bằng cầu thang.
+瓶子|瓶子里没有水了。|Trong chai hết nước rồi.
+卫生间|卫生间在哪儿？|Nhà vệ sinh ở đâu?
+邮箱|请写你的邮箱。|Hãy viết địa chỉ email của bạn.
+盘子|他在洗盘子。|Anh ấy đang rửa đĩa.
+牙刷|我要买一个新牙刷。|Tôi cần mua bàn chải đánh răng mới.
+蓝|今天的天很蓝。|Bầu trời hôm nay rất xanh.
+大衣|外面冷，穿上大衣吧。|Bên ngoài lạnh, mặc áo khoác vào đi.
+上衣|这件上衣很好看。|Chiếc áo này rất đẹp.
+铅笔|请用铅笔写。|Hãy viết bằng bút chì.
+短裤|夏天我喜欢穿短裤。|Mùa hè tôi thích mặc quần đùi.
+难看|这双鞋很难看。|Đôi giày này xấu lắm.
+雨衣|下雨了，穿雨衣吧。|Mưa rồi, mặc áo mưa vào đi.
+红绿灯|前面有红绿灯。|Phía trước có đèn giao thông.
+后来|后来他去了北京。|Về sau anh ấy đã đến Bắc Kinh.
+晚会|今天晚上有晚会。|Tối nay có dạ hội.
+春天|春天花都开了。|Mùa xuân hoa đều nở.
+前天|我前天见过他。|Hôm kia tôi đã gặp anh ấy.
+后天|后天我们考试。|Ngày kia chúng tôi thi.
+四季|这里四季都很漂亮。|Nơi này bốn mùa đều đẹp.
+工作日|工作日我很忙。|Ngày làm việc tôi rất bận.
+前年|他前年来中国。|Anh ấy đến Trung Quốc năm kia.
+后年|我后年大学毕业。|Năm sau nữa tôi tốt nghiệp đại học.
+以上|这里有一百人以上。|Ở đây có trên một trăm người.
+大小|这件衣服大小正好。|Bộ đồ này cỡ vừa vặn.
+身高|你的身高是多少？|Bạn cao bao nhiêu?
+一块儿|我们一块儿去吧。|Chúng ta cùng đi nhé.
+电子书|我喜欢看电子书。|Tôi thích đọc sách điện tử.
+司机|司机开得很快。|Tài xế lái rất nhanh.
+客人|家里来了客人。|Nhà có khách đến.
+电梯|我们坐电梯上去。|Chúng tôi đi thang máy lên.
+假期|假期你想去哪儿？|Kỳ nghỉ bạn muốn đi đâu?
+路边|路边有一家小店。|Bên đường có một cửa hàng nhỏ.
+做客|欢迎你来我家做客。|Chào mừng bạn đến nhà tôi chơi.
+高铁|坐高铁很快。|Đi tàu cao tốc rất nhanh.
+检票|现在开始检票。|Bây giờ bắt đầu soát vé.
+附近|附近有银行吗？|Gần đây có ngân hàng không?
+方向|这个方向不对。|Hướng này không đúng.
+中间|他坐在我们中间。|Anh ấy ngồi giữa chúng tôi.
+地点|开会的地点在哪儿？|Địa điểm họp ở đâu?
+西方|西方人喜欢喝咖啡。|Người phương Tây thích uống cà phê.
+北方|北方的冬天很冷。|Mùa đông ở miền Bắc rất lạnh.
+东方|太阳从东方升起。|Mặt trời mọc từ phương đông.
+路口|到路口往右走。|Đến ngã tư thì rẽ phải.
+东北|东北冬天常下雪。|Vùng Đông Bắc mùa đông hay có tuyết.
+小区|我们小区很安静。|Khu nhà chúng tôi rất yên tĩnh.
+西南|他家在西南方。|Nhà anh ấy ở phía tây nam.
+西北|西北风很大。|Gió tây bắc rất mạnh.
+外地|他在外地工作。|Anh ấy làm việc ở tỉnh khác.
+东南|越南在东南亚。|Việt Nam ở Đông Nam Á.
+练习|我每天练习写汉字。|Mỗi ngày tôi luyện viết chữ Hán.
+校园|校园里有很多树。|Trong khuôn viên trường có nhiều cây.
+初中|我妹妹在上初中。|Em gái tôi đang học trung học cơ sở.
+放学|他们四点放学。|Họ tan học lúc 4 giờ.
+年级|你上几年级？|Bạn học lớp mấy?
+班级|我们班级有三十个学生。|Lớp chúng tôi có ba mươi học sinh.
+黑板|老师在黑板上写字。|Thầy giáo viết chữ lên bảng đen.
+留学生|他是越南留学生。|Anh ấy là du học sinh Việt Nam.
+安全|这里很安全。|Ở đây rất an toàn.
+银行卡|我的银行卡不见了。|Thẻ ngân hàng của tôi mất rồi.
+草|牛在吃草。|Con bò đang ăn cỏ.
+草地|孩子们在草地上玩。|Bọn trẻ chơi trên bãi cỏ.
+开花|这棵树春天开花。|Cây này nở hoa vào mùa xuân.
+大熊猫|大熊猫喜欢吃竹子。|Gấu trúc lớn thích ăn tre.
+喜爱|他很受学生喜爱。|Thầy rất được học sinh yêu mến.
+难听|这首歌很难听。|Bài hát này nghe dở quá.
+有关|这本书和历史有关。|Quyển sách này liên quan đến lịch sử.
+名单|名单上没有我的名字。|Trong danh sách không có tên tôi.
+聊|我们聊了两个小时。|Chúng tôi đã tán gẫu hai tiếng.
+请假|我今天想请假。|Hôm nay tôi muốn xin nghỉ.
+课文|请读一下课文。|Hãy đọc bài khóa.
+拍照|我们一起拍照吧。|Chúng ta cùng chụp ảnh nhé.
+笔记|上课要记笔记。|Lên lớp phải ghi chép.
+体育|我最喜欢体育课。|Tôi thích giờ thể dục nhất.
+得分|这次考试他得分最高。|Lần thi này cậu ấy được điểm cao nhất.
+球场|他们在球场打球。|Họ đang chơi bóng ở sân.
+体育馆|体育馆在学校里面。|Nhà thi đấu ở trong trường.
+运动会|明天学校开运动会。|Ngày mai trường tổ chức hội thao.
+网站|这个网站很有用。|Trang web này rất hữu ích.
+笔记本|我买了一个笔记本。|Tôi đã mua một quyển sổ tay.
+耳机|他戴着耳机听音乐。|Anh ấy đeo tai nghe nghe nhạc.
+常用|这是一个常用词。|Đây là một từ thường dùng.
+聊天儿|她喜欢和朋友聊天儿。|Cô ấy thích trò chuyện với bạn bè.
+关心|妈妈很关心我。|Mẹ rất quan tâm đến tôi.
+认得|你还认得我吗？|Bạn còn nhận ra tôi không?
+冰激凌|孩子想吃冰激凌。|Đứa trẻ muốn ăn kem.
+挺|今天天气挺好的。|Hôm nay thời tiết khá đẹp.
+刷|睡觉以前要刷牙。|Trước khi ngủ phải đánh răng.
+关机|他的手机关机了。|Điện thoại của anh ấy tắt máy rồi.
+休假|他下个星期休假。|Tuần sau anh ấy nghỉ phép.
+变成|水变成了冰。|Nước đã biến thành băng.
+变化|这个城市变化很大。|Thành phố này thay đổi rất nhiều.
+以下|十岁以下的孩子不用买票。|Trẻ em dưới 10 tuổi không cần mua vé.
+开机|请先开机。|Hãy bật máy trước.
+奇怪|这件事很奇怪。|Chuyện này rất kỳ lạ.
+不久|我来中国不久。|Tôi đến Trung Quốc chưa lâu.
+分开|他们两个人分开了。|Hai người họ đã chia tay.
+矮|我比哥哥矮。|Tôi thấp hơn anh trai.
+有用|这本词典很有用。|Quyển từ điển này rất hữu ích.
+可是|我想去，可是没有时间。|Tôi muốn đi nhưng không có thời gian.
+刚刚|他刚刚走了。|Anh ấy vừa mới đi.
+比如|我喜欢水果，比如苹果。|Tôi thích hoa quả, ví dụ như táo.
+到处|公园里到处都是人。|Trong công viên đâu đâu cũng là người.
+平时|你平时几点起床？|Bình thường bạn dậy lúc mấy giờ?
+一共|一共五十块钱。|Tổng cộng 50 tệ.
+常见|这是很常见的问题。|Đây là vấn đề rất thường gặp.
+过节|过节的时候大家都很高兴。|Dịp lễ mọi người đều vui.
+元|这本书二十元。|Quyển sách này 20 tệ.
+小学|我儿子上小学。|Con trai tôi học tiểu học.
+哪些|你去过哪些国家？|Bạn đã đi những nước nào?
+那些|那些书是我的。|Những quyển sách kia là của tôi.
+有的|有的人喜欢茶。|Có người thích trà.
+男|他是我的男朋友。|Anh ấy là bạn trai tôi.
+姓|你姓什么？|Bạn họ gì?
+绿色|她喜欢绿色的衣服。|Cô ấy thích quần áo màu xanh lá.
+车站|车站离我家很近。|Bến xe gần nhà tôi.
+游|鱼在水里游。|Cá bơi trong nước.
+上来|请上来坐。|Mời lên đây ngồi.
+酒店|我们住在这家酒店。|Chúng tôi ở khách sạn này.
+高中|我弟弟在上高中。|Em trai tôi đang học cấp ba.
+姓名|请在这里写你的姓名。|Hãy viết họ tên của bạn ở đây.
+教|他教我们汉语。|Thầy dạy chúng tôi tiếng Trung.
