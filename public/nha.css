@@ -130,7 +130,7 @@ a.nut{display:inline-grid;place-items:center;text-decoration:none}
 #b2{margin-top:12px}#lobby #picks{max-width:none;margin:0;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:6px}#lobby #picks .pi{height:62px}#game #typ::placeholder{font-size:15px}#lobby #picks .bi{width:20px;height:20px}#lobby #picks .pk{padding:5px 3px 6px}#lobby #picks .pk small{display:none}#lobby #picks .pk b{font-size:12.5px}#pbio.empty{display:none}
 #b3{margin-top:6px}#b3 .row>div{min-width:130px}#b3 .them{margin-top:12px}
 #batdau{justify-content:flex-end}#wait{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}#batdau .nut{margin:0;min-width:0;white-space:nowrap}#go{min-width:130px}
-.caps small.pt,.kieu small.pt{color:var(--vang2)}
+.caps small.tdo,.kieu small.tdo{color:var(--vang2)}
 .sao{font-style:normal;letter-spacing:1px;color:#55456b;white-space:nowrap}.sao span{color:var(--vang2);margin:0!important}.kieu .sao,.thuong .sao{font-size:17px}
 #bai button{background:linear-gradient(90deg,#e3b75e22 var(--p,0%),transparent var(--p,0%))}#bai button[aria-pressed=true]{background:#46331c}#bai i{display:grid;justify-items:end;line-height:1.25}#bai i small{font-size:13px}#bai .sao{font-size:13px}
 /* hướng dẫn gõ, lý do sai */
