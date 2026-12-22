@@ -5,11 +5,13 @@
   const TEN = { levi: 'Levi Hydrosmind', vexor: 'Vexor' }, IM = {};
   const url = n => '/sprites/dau/' + n + '.webp?v=' + DAU_ANH[n];
   const load = n => new Promise(r => { const i = new Image(); i.onload = () => { (i.decode ? i.decode().catch(() => { }) : Promise.resolve()).then(() => { IM[n] = i; r(); }); }; i.onerror = () => r(); i.src = url(n); });
+  // ảnh nền, d: từ chân nhân vật xuống mép dưới ảnh, hoa: có cánh anh đào, troi: nền trôi nhẹ theo camera
+  const SAN = { thien: { u: '/sprites/maps/thien-than.webp?v=667f0277', d: 96, hoa: 1, troi: 0 }, dem: { d: 96, hoa: 1, troi: .08 }, duel: { u: '/sprites/maps/duel.jpg?v=cfe79bc1', d: 112, troi: 0 }, sakura: { u: '/sprites/maps/sakura.jpg?v=5cacd270', d: 108, hoa: 1, troi: 0 } };
+  const taiSan = m => new Promise(r => { const s = SAN[m]; if (!s || !s.u || s.im) return r(); const i = new Image(); i.onload = () => { s.im = i; r(); }; i.onerror = () => r(); i.src = s.u; });   // chỉ tải bản đồ được chọn
   let ready = null;
   function loadAll(on) {                              // tải và giải mã hết ảnh TRƯỚC trận để đang đánh không khựng
     if (ready) return ready;
     const L = [...Object.keys(DAU_ANH)], n = L.length; let k = 0, i = 0;
-    { const im = new Image(); im.onload = () => { IM.bg_thien = im; }; im.src = '/sprites/maps/thien-than.webp?v=667f0277'; }
     const w = async () => { while (i < L.length) { await load(L[i++]); on && on(++k / n); } };
     return ready = Promise.all(Array.from({ length: 8 }, w)).then(() => {
       V.set(DAU_NG, IM, DAU_KC);
@@ -112,11 +114,11 @@
     const mid = (pos[0][0] + pos[1][0]) / 2, gap = Math.abs(pos[0][0] - pos[1][0]), top = Math.max(pos[0][1], pos[1][1]);
     let z = V.cl(1080 / (gap + 420), .86, c ? 1.14 : 1.32); if (top > 180) z = Math.min(z, .98); if (c && c.k === 'u') z = Math.min(z, .92);
     const kk = 1 - Math.pow(.0016, dt); cam.z = lerp(cam.z, z, kk); const hw = 640 / cam.z; cam.x = lerp(cam.x, V.cl(mid, -1010 + hw, 1010 - hw), kk * 1.2 > 1 ? 1 : kk * 1.2); cam.x = V.cl(cam.x, -1010 + hw, 1010 - hw);
-    cam.sh *= Math.pow(.004, dt); const sx = Math.sin(now * .09) * cam.sh, sy = Math.cos(now * .117) * cam.sh * .7, thien = G.cfg && G.cfg.map === 'thien' && IM.bg_thien;
+    cam.sh *= Math.pow(.004, dt); const sx = Math.sin(now * .09) * cam.sh, sy = Math.cos(now * .117) * cam.sh * .7, san = SAN[G.cfg && G.cfg.map] || SAN.dem;
     g.setTransform(1, 0, 0, 1, 0, 0);
-    const Z = cam.z * k, oy = cv.height - 84 * Z, bg = thien || IM.bg_01;
+    const Z = cam.z * k, oy = cv.height - 84 * Z, bg = san.im || IM.bg_01, bd = san.im ? san.d : 96;
     g.setTransform(Z, 0, 0, Z, cv.width / 2 - cam.x * Z + sx * k, oy + sy * k);
-    if (bg) { const w = 2100, h = w * bg.height / bg.width; g.drawImage(bg, -w / 2 + cam.x * (thien ? 0 : .08), 96 - h, w, h); CanhHoa.ve(g, -w / 2, 96 - h, w, h * 1.02, now / 1000); }   // cánh hoa vẽ ngay sau nền nên luôn nằm sau nhân vật và chiêu
+    if (bg) { const w = 2100, h = w * bg.height / bg.width; g.drawImage(bg, -w / 2 + cam.x * san.troi, bd - h, w, h); if (san.hoa) CanhHoa.ve(g, -w / 2, bd - h, w, h * 1.02, now / 1000); }   // cánh hoa vẽ ngay sau nền nên luôn nằm sau nhân vật và chiêu
     const dim = c ? Math.min(A[c.o].ch === 'vexor' ? .24 : .46, c.t / 40) * (c.k === 'u' ? 1 : .6) : (A[0].st === 'atk' && A[0].mv === 'u') || (A[1].st === 'atk' && A[1].mv === 'u') ? .3 : 0;
     if (dim) { g.fillStyle = 'rgba(8,4,18,' + dim + ')'; g.fillRect(-1400, -1500, 2800, 1700); }
     if (!sang) { sang = document.createElement('canvas'); sang.width = sang.height = 128; const q = sang.getContext('2d'), r = q.createRadialGradient(64, 64, 4, 64, 64, 64); r.addColorStop(0, 'rgba(214,186,255,.62)'); r.addColorStop(.5, 'rgba(180,140,250,.24)'); r.addColorStop(1, 'rgba(160,120,240,0)'); q.fillStyle = r; q.fillRect(0, 0, 128, 128); }
@@ -186,9 +188,9 @@
   function err(t) { const e = $('#loi'); e.textContent = t || ''; }
   function pick(c) { pickCh = c; document.querySelectorAll('.nv').forEach(b => { const on = b.dataset.c === c; b.setAttribute('aria-pressed', on); }); if (sock && room) emit('fk:pick', { ch: c }); }
   document.querySelectorAll('.nv').forEach(b => b.onclick = () => { audio(); warm(); pick(b.dataset.c); snd(b.dataset.c + '_pick', .9); });
-  async function prep(fn) { audio(); warm(); const b = $('#tai'); if (ready) await ready; else { b.hidden = false; await loadAll(p => { b.firstElementChild.style.transform = 'scaleX(' + p + ')'; b.lastElementChild.textContent = 'Đang tải ảnh ' + Math.round(p * 100) + '%'; }); b.hidden = true; } fn(); }
+  async function prep(fn, m) { audio(); warm(); const b = $('#tai'); if (ready) await ready; else { b.hidden = false; await loadAll(p => { b.firstElementChild.style.transform = 'scaleX(' + p + ')'; b.lastElementChild.textContent = 'Đang tải ảnh ' + Math.round(p * 100) + '%'; }); b.hidden = true; } await taiSan(m || cfg.map); fn(); }
   $('#may').onclick = () => ngang(() => prep(() => { mode = 'bot'; start({ ch: [pickCh, pickCh === 'levi' ? 'vexor' : 'levi'], me: 0, bot: true, cfg: { ...cfg }, kho: cfg.kho, names: [nm(), 'Máy ' + TENKHO[cfg.kho].toLowerCase()] }); }));
-  $('#lai').onclick = () => { if (lastO.net) { emit('fk:ready', { v: 1 }); $('#lai').disabled = true; $('#lai').textContent = 'Đang chờ đối thủ…'; } else prep(() => start({ ch: lastO.ch, me: 0, bot: true, cfg: lastO.cfg, kho: lastO.kho, names: lastO.names })); };
+  $('#lai').onclick = () => { if (lastO.net) { emit('fk:ready', { v: 1 }); $('#lai').disabled = true; $('#lai').textContent = 'Đang chờ đối thủ…'; } else prep(() => start({ ch: lastO.ch, me: 0, bot: true, cfg: lastO.cfg, kho: lastO.kho, names: lastO.names }), lastO.cfg && lastO.cfg.map); };
   $('#ra').onclick = () => { if (lastO.net && room) emit('fk:phong', {}); else { leave(); show('sanh'); } };
   function conn() {
     if (sock) return; sock = io();
@@ -198,7 +200,7 @@
       veCfg(r.cfg, r.me === 0); if (r.p.length < 2 && !$('#ket').hidden) { $('#lai').disabled = true; $('#lai').textContent = 'Đối thủ đã rời phòng'; }
       const b = $('#san-sang'); b.disabled = r.p.length < 2 || r.p[r.me].rd; b.textContent = r.p.length > 1 && r.p[r.me].rd ? 'Chờ đối thủ bấm sẵn sàng…' : 'Sẵn sàng'; if (!G && $('#ket').hidden) show('phong');
     });
-    sock.on('fk:go', r => { prep(() => start({ ch: r.ch, me: r.me, net: true, cfg: r.cfg, names: r.names })); });
+    sock.on('fk:go', r => { prep(() => start({ ch: r.ch, me: r.me, net: true, cfg: r.cfg, names: r.names }), r.cfg && r.cfg.map); });
     sock.on('fk:phong', () => { if (!G) { $('#ai2').textContent = ''; show('phong'); } });
     sock.on('fk:i', m => { if (G && G.N) G.N.got(m); else early.push(m); });
     sock.on('fk:bye', () => { if (G && G.N) { if (!G.S.over) ghiTran(true, true); G = null; document.body.classList.remove('dau'); } $('#ai2').textContent = 'Đối thủ đã rời phòng. Bạn có thể mời người khác vào bằng mã này.'; if ($('#ket').hidden) show('phong'); });
