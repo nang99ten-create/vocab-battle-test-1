@@ -55,7 +55,7 @@ const {makeGame}=require('./game');
 const loadFiles=()=>Object.fromEntries(fs.readdirSync(DIR).filter(f=>/\.(txt|csv|tsv)$/i.test(f)).map(f=>[f,fs.readFileSync(path.join(DIR,f),'utf8')]));
 // Kho từ theo cấp độ và bài học (HSK, JLPT, TOEIC), đọc một lần lúc khởi động
 const hoc={};
-for(const [d,p] of [['hoc',''],['ngu-phap','np/'],['on-tap','on/']]){const D=path.join(DIR,d);if(fs.existsSync(D))for(const f of fs.readdirSync(D))if(f.endsWith('.txt'))hoc[p+f]=fs.readFileSync(path.join(D,f),'utf8')}
+for(const [d,p] of [['hoc',''],['ngu-phap','np/'],['on-tap','on/'],['gan','gan/']]){const D=path.join(DIR,d);if(fs.existsSync(D))for(const f of fs.readdirSync(D))if(f.endsWith('.txt'))hoc[p+f]=fs.readFileSync(path.join(D,f),'utf8')}
 const {makeDau}=require('./dau-phong');
 // Tài khoản lưu vào luu/tai-khoan.json (không đưa lên GitHub). Lưu ý: Render bản miễn phí xoá file này mỗi lần khởi động lại; bản Cloudflare thì giữ được.
 const {makeTaiKhoan,khoFile}=require('./tai-khoan'),LUU=process.env.LUU_DIR||path.join(__dirname,'luu');fs.mkdirSync(LUU,{recursive:true});

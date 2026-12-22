@@ -49,7 +49,7 @@ if (fs.existsSync(DATA)) for (const f of fs.readdirSync(DATA)) if (/\.(txt|csv|t
 if (!Object.keys(vocab).length) vocab['tu-vung-mau.txt'] = ['chậm rãi = slowly', 'may mắn = fortunately', 'ở nước ngoài = abroad', 'ngay lập tức = immediately', 'thường xuyên = frequently', 'gần đây = recently'].join('\n');
 // kho từ theo cấp độ và bài học (HSK, JLPT, TOEIC)
 const hoc = {};
-for (const [d, p] of [['hoc', ''], ['ngu-phap', 'np/'], ['on-tap', 'on/']]) { const D = path.join(DATA, d); if (fs.existsSync(D)) for (const f of fs.readdirSync(D)) if (f.endsWith('.txt')) hoc[p + f] = fs.readFileSync(path.join(D, f), 'utf8'); }
+for (const [d, p] of [['hoc', ''], ['ngu-phap', 'np/'], ['on-tap', 'on/'], ['gan', 'gan/']]) { const D = path.join(DATA, d); if (fs.existsSync(D)) for (const f of fs.readdirSync(D)) if (f.endsWith('.txt')) hoc[p + f] = fs.readFileSync(path.join(D, f), 'utf8'); }
 fs.writeFileSync(path.join(ROOT, 'worker', 'vocab-data.js'), '// Tạo tự động bởi tools/build_cf.js từ thư mục data/. Không sửa tay.\nexport default ' + JSON.stringify(vocab) + ';\nexport const HOC = ' + JSON.stringify(hoc) + ';\n');
 
 // kiểm tra giới hạn

@@ -35,6 +35,8 @@ function build(r){if(r.cfg.loai==='np')return HOC.deNP(r.cfg.set,r.cfg.les[0]);
   const P=pool(r),c=r.cfg,all=c.set?HOC.lay(c.set).flatMap(b=>b.w.map(w=>w[2])):P.map(x=>x.m);
   const khac={};for(const x of P)(khac[x.w]=khac[x.w]||[]).push(x.m); // chữ có nhiều nghĩa (花: hoa / tiêu tiền): nghĩa kia không được làm đáp án sai
   return sh(P).slice(0,c.n).map(q=>{const o=[q.m];
+    // từ trong kho HSK, JLPT, TOEIC: đáp án sai chọn theo trình độ, cấp càng cao càng dễ nhầm
+    if(c.set){const x=HOC.saiTu(c.set,q);if(x.length===3){const oo=sh([q.m,...x]);return{...q,o:oo,c:oo.indexOf(q.m),h:V.ma(q.w,q.m)}}}
     // 3 nghĩa sai: 1 từ cùng bài (khó phân biệt hơn), còn lại lấy trong cả cấp độ; không lấy nghĩa trùng với đáp án
     for(let k=0;o.length<4&&k<400;k++){const x=o.length===1&&k<30?rnd(P).m:rnd(all);if(!o.some(y=>V.trungNghia(x,y)||x===y)&&!khac[q.w].includes(x))o.push(x)}
     for(let k=0;o.length<4&&k<999;k++){const x=rnd(all);if(!o.includes(x)&&!khac[q.w].includes(x))o.push(x)}
@@ -54,6 +56,8 @@ function may(r){clearTimeout(r.bt);const b=r.p.findIndex(x=>x.bot);if(b<0)return
     r.ans[b]={at:Date.now(),t:q.w,k:ok?q.c:(q.c+1+Math.floor(Math.random()*3))%4};io.to(r.code).emit('got');if(r.ans[0]!==null&&r.ans[1]!==null)resolve(r)},Math.min(c.secs*.9,lau)*1000)}
 function resolve(r){if(r.state!=='play'||r.busy)return;r.busy=true;clearTimeout(r.t);clearTimeout(r.bt);
   const q=r.Q[r.idx],np=r.cfg.loai==='np',het=r.idx+1>=r.Q.length,T=giay(r)*1000,mn=r.ans.map(a=>!!a&&a.k===q.c),sp=r.cfg.kieu==='type'?r.ans.map(a=>!!a&&V.dung(q,a.t)):mn,ok=[sp[0]&&mn[0],sp[1]&&mn[1]];
+  // vì sao sai: saigo = gõ sai, chuago = hết giờ chưa gõ xong, saichon = chọn sai nghĩa, chuachon = hết giờ chưa kịp chọn
+  const kq=r.ans.map((a,i)=>ok[i]?'dung':!sp[i]&&r.cfg.kieu==='type'?(a&&a.g?'saigo':'chuago'):a&&a.k>=0?'saichon':'chuachon');
   // điểm thời gian = thời gian còn lại lúc trả lời xong; trả lời sai / không trả lời = 0
   const tl=r.ans.map((a,i)=>ok[i]?Math.max(0,T-Math.min(T,a.at-r.t0)):0);
   const evo=[false,false];
@@ -68,7 +72,7 @@ function resolve(r){if(r.state!=='play'||r.busy)return;r.busy=true;clearTimeout(
     if(np){dmg=Math.max(1,Math.round(dmg*Math.min(1,9/r.Q.length)));if(!het)dmg=Math.min(dmg,r.p[o].hp-1)}
     r.p[o].hp=Math.max(0,r.p[o].hp-dmg)}
   const fatal=r.p.some(x=>x.hp<=0);
-  io.to(r.code).emit('res',{c:q.c,w:q.w,r:q.r,m:q.m,lang:q.lang,s:q.s,dang:q.dang,f:q.f,ten:q.ten,vd:q.vd,sp,mn,ok,tl,atk,win:fatal?atk:-1,ult,fatal,dmg,hp:r.p.map(x=>x.hp),evo,lv:r.p.map(x=>x.lv),sk:r.p.map(x=>x.sk),cs:r.p.map(x=>x.cs)});
+  io.to(r.code).emit('res',{c:q.c,w:q.w,r:q.r,m:q.m,lang:q.lang,s:q.s,dang:q.dang,f:q.f,ten:q.ten,vd:q.vd,h:q.h,kq,sp,mn,ok,tl,atk,win:fatal?atk:-1,ult,fatal,dmg,hp:r.p.map(x=>x.hp),evo,lv:r.p.map(x=>x.lv),sk:r.p.map(x=>x.sk),cs:r.p.map(x=>x.cs)});
   r.t=setTimeout(()=>{r.busy=false;
     if(r.p.some(x=>x.hp<=0)||r.idx+1>=r.Q.length)finish(r);else next(r)},(fatal?(ult?18000:15000):ult?12500:5800)+evo.filter(Boolean).length*3600)}
 function finish(r){r.state='end';const [a,b]=[r.p[0].hp,r.p[1].hp];
@@ -77,6 +81,7 @@ function join(s,r,name,tok){s.join(r.code);s.rc=r.code;r.p.push({id:s.id,tok:Str
 const doiMay=r=>r.p.forEach(x=>{if(x.bot)do x.ch=Math.floor(Math.random()*r.nch);while(r.nch>1&&x.ch===r.p[0].ch)}); // máy đổi nhân vật mỗi trận
 const onConnection=s=>{
   s.on('kho',(d,cb)=>{if(typeof cb==='function')cb(HOC.mucLuc())}); // danh sách cấp độ và bài học
+  s.on('kho:bai',(d,cb)=>{if(typeof cb==='function'){const k=String(d&&d.set);cb(HOC.co(k)?HOC.maBai(k):[])}}); // mã các từ của từng bài, để đếm từ đã thuộc
   // Ôn tập một mình: lấy đề, chấm từng câu (đáp án chỉ gửi sau khi trả lời)
   s.on('on:de',(d,cb)=>{if(typeof cb!=='function')return;const k=String(d&&d.set),i=d&&d.de|0,q=HOC.co(k)&&HOC.deOn(k,i);cb(q?{q}:{loi:1})});
   s.on('on:cham',(d,cb)=>{if(typeof cb!=='function'||!d)return;const k=String(d.set),D=HOC.co(k)&&HOC.on(k)[d.de|0],x=D&&D[d.i|0];if(!x)return cb({loi:1});
@@ -104,9 +109,9 @@ const onConnection=s=>{
     r.state='play';bc(r);next(r)});
   s.on('spell',({i,t}={},cb)=>{const r=R[s.rc];if(typeof cb!=='function'||!r)return;if(r.state!=='play'||i!==r.idx||r.busy)return cb({retry:1}); // luôn trả lời để client không bị treo
     const q=r.Q[r.idx];cb(V.dung(q,t)?{o:q.o}:{n:V.nhac(q,t)})}); // chỉ gửi nghĩa khi gõ đúng từ
-  s.on('ans',({i,t,k})=>{const r=R[s.rc];if(!r||r.state!=='play'||i!==r.idx||r.busy)return;
+  s.on('ans',({i,t,k,g})=>{const r=R[s.rc];if(!r||r.state!=='play'||i!==r.idx||r.busy)return;
     const pi=r.p.findIndex(x=>x.id===s.id);if(pi<0||r.ans[pi]!==null)return;
-    r.ans[pi]={at:Date.now(),t:String(t||'').slice(0,40),k:Number.isInteger(k)&&k>=0&&k<4?k:-1};s.to(r.code).emit('got');if(r.ans[0]!==null&&r.ans[1]!==null)resolve(r)});
+    r.ans[pi]={at:Date.now(),t:String(t||'').slice(0,40),k:Number.isInteger(k)&&k>=0&&k<4?k:-1,g:!!g};s.to(r.code).emit('got');if(r.ans[0]!==null&&r.ans[1]!==null)resolve(r)});
   s.on('again',()=>{const r=R[s.rc];if(!r||r.state!=='end'||r.p[0].id!==s.id)return;
     r.state='lobby';r.p.forEach(x=>{x.hp=r.cfg.hp;x.lv=1;x.sk=0;x.cs=0});doiMay(r);bc(r)});
   // rời trận: đang đấu thì chờ 20 giây cho người đó quay lại (mất mạng, tải lại trang, khoá màn hình)

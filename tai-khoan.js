@@ -21,6 +21,11 @@ function loc(d, days) {
     if (!/^(np-|on-)?(en|zh|ja)-[a-z0-9]{1,3}$/.test(k) || !d.hoc[k] || typeof d.hoc[k] !== 'object') continue; const b = {}; let n = 0;
     for (const i of Object.keys(d.hoc[k])) if (/^\d{1,3}$/.test(i) && n++ < 260) b[i] = so(d.hoc[k][i], 100); o.hoc[k] = b;
   }
+  // từ đã học của mỗi cấp độ: a = đúng 1 lần, b = đã thuộc (đúng 2 lần). Mỗi từ là 1 mã 4 ký tự (xem hàm ma trong tu-vung.js)
+  o.tu = {}; const S = v => (typeof v === 'string' && v.length <= 16000 && v.length % 4 === 0 && /^[\w-]*$/.test(v) ? v : '');
+  if (d.tu && typeof d.tu === 'object') for (const k of Object.keys(d.tu).slice(0, 24)) if (/^(en|zh|ja)-[a-z0-9]{1,3}$/.test(k) && d.tu[k]) o.tu[k] = { a: S(d.tu[k].a), b: S(d.tu[k].b) };
+  o.av = so(d.av, 99); o.diem = so(d.diem);                      // ảnh đại diện, điểm thưởng nhiệm vụ
+  o.nv = {}; if (d.nv && /^\d{4}-\d\d-\d\d$/.test(d.nv.d)) { o.nv.d = d.nv.d; for (const k of ['dung', 'tran', 'thang', 'bai', 'np', 'on', 'thuoc', 'xong']) o.nv[k] = so(d.nv[k], 9999); }
   const nay = homNay(); o.ngay = [...new Set((Array.isArray(days) ? days : []).filter(x => typeof x === 'string' && /^\d{4}-\d\d-\d\d$/.test(x) && x <= nay))].sort().slice(-400);
   return o;
 }

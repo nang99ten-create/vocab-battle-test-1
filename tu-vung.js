@@ -37,16 +37,51 @@ const YNP = ['vì|do|bởi|nhờ|tại|nên|nguyên nhân|lý do|kết quả|h�
 const cungY = (a, b) => YNP.some(r => r.test(a) && r.test(b));
 const goc = t => t.replace(/[（(].*$/, '').trim();
 const tron = (a, rnd = Math.random) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+/* Trình độ 0 (cấp thấp nhất) đến 1 (cấp cao nhất) của mỗi ngôn ngữ: càng cao thì đáp án sai càng giống đáp án đúng */
+const bac = k => { const s = k.slice(3); return k[0] === 'j' ? (5 - +s[1]) / 4 : (+s.replace(/\D/g, '') - 1) / 5; };
+/* Các từ tiếng Việt coi như cùng nghĩa: không bao giờ đặt chung một câu hỏi */
+const DN = {}; `nhanh,mau,nhanh chóng,mau chóng,cấp tốc|to,lớn,to lớn,khổng lồ,rộng lớn|bé,nhỏ,nhỏ bé|vui,vui vẻ,hạnh phúc,vui mừng,mừng,sung sướng|buồn,đau buồn,buồn bã,u sầu|đẹp,xinh,xinh đẹp,đẹp đẽ|sai,nhầm,lỗi,lỗi sai,sai lầm,nhầm lẫn|đúng,chính xác,đúng đắn|bắt đầu,khởi đầu,mở đầu,khởi động|kết thúc,chấm dứt,hoàn thành,xong,hoàn tất|giúp,giúp đỡ,hỗ trợ,trợ giúp,viện trợ|nói,nói chuyện,trò chuyện,phát biểu,kể|nhìn,xem,ngắm,trông|nghĩ,suy nghĩ,cân nhắc,xem xét|hiểu,biết,nắm rõ|thích,yêu thích,ưa thích|yêu,tình yêu,yêu thương,thương yêu|ghét,căm ghét,không thích|sợ,sợ hãi,lo sợ|lo,lo lắng,bất an,lo ngại|giận,tức giận,nổi giận,phẫn nộ|mệt,mệt mỏi,kiệt sức|khó,khó khăn,gian nan|dễ,đơn giản,dễ dàng|quan trọng,trọng yếu,chủ yếu,then chốt|nổi tiếng,nổi danh,có tiếng|công ty,doanh nghiệp,hãng,xí nghiệp|nhân viên,người làm,người lao động|sếp,cấp trên,quản lý,giám đốc|khách,khách hàng|mua,mua sắm,mua hàng|giá,giá cả,giá tiền|tiền lương,lương|trường,trường học,nhà trường|giáo viên,thầy cô,thầy giáo,cô giáo|học sinh,sinh viên,học trò|bác sĩ,thầy thuốc|bệnh,bệnh tật,ốm|nhà,ngôi nhà,nhà ở,nhà cửa|phòng,căn phòng|đường,con đường,đường phố|phố,thị trấn,thành phố|làng,thôn,làng quê|đất nước,quốc gia,nước nhà|thế giới,toàn cầu|người,con người,nhân loại|trẻ em,đứa trẻ,trẻ con,con nít|bố,cha,ba|mẹ,má|vợ,người vợ,bà xã|chồng,người chồng,ông xã|bạn,bạn bè,người bạn|ngày xưa,hồi xưa,ngày trước|gần đây,dạo này,mới đây|ngay,lập tức,ngay lập tức|luôn luôn,lúc nào cũng,luôn|thường,thường xuyên,hay|đôi khi,thỉnh thoảng,đôi lúc|cuối cùng,sau cùng|tất cả,toàn bộ,mọi,hết thảy,toàn thể|rất,vô cùng,cực kỳ,hết sức,quá|hơi,một chút,một ít|nhiều,rất nhiều,đông|có thể,có lẽ|đột nhiên,bỗng nhiên,bất ngờ|đặc biệt,nhất là|bình thường,thông thường,phổ thông|thay đổi,biến đổi,đổi,thay|tăng,tăng lên,gia tăng|giảm,giảm bớt,cắt giảm,giảm xuống|gửi,gửi đi|nhận,nhận được,tiếp nhận|cho,tặng,biếu|lấy,cầm,nắm|vứt,vứt bỏ,ném đi,bỏ|mở,mở ra|đóng,đóng lại|tìm,tìm kiếm|tìm thấy,phát hiện,phát hiện ra|làm,làm việc,thực hiện,tiến hành|tạo,tạo ra,chế tạo,sản xuất|xây,xây dựng,kiến thiết|dùng,sử dụng|chọn,lựa chọn,chọn lựa|quyết định,quyết|cố gắng,nỗ lực,gắng sức|thành công,thắng lợi|thất bại,hỏng|chết,qua đời,mất|sống,sinh sống,cư trú,ở|đi,đi tới,đi đến|về,trở về,quay về,trở lại|đến,tới|đợi,chờ,chờ đợi|gặp,gặp gỡ,gặp mặt|chia tay,từ biệt|hỏi,đặt câu hỏi|trả lời,đáp,đáp lại,hồi đáp|câu trả lời,đáp án,lời giải|vấn đề,rắc rối|lý do,nguyên nhân|kết quả,thành quả|kế hoạch,dự định,phương án|phương pháp,cách,cách làm,cách thức|kinh nghiệm,trải nghiệm|ý kiến,quan điểm,cách nghĩ|ý nghĩa,nghĩa|luật,pháp luật,luật pháp|quy định,quy tắc,nội quy|cơ hội,dịp|nguy hiểm,hiểm nguy|an toàn,yên ổn|yên tĩnh,yên lặng,im lặng|ồn ào,ầm ĩ|sạch,sạch sẽ|bẩn,dơ|mạnh,khỏe,khỏe mạnh|yếu,yếu ớt|thông minh,khôn ngoan,lanh lợi|ngu ngốc,ngốc,đần|tốt bụng,tử tế,hiền lành,dịu dàng|nghiêm túc,đứng đắn,chăm chỉ,cần cù,siêng năng|tự do,thoải mái|bận,bận rộn|rảnh,rảnh rỗi|đắt,đắt đỏ|rẻ,rẻ tiền|xa,xa xôi|cũ,cũ kỹ|mới,mới mẻ|trẻ,trẻ trung|già,lớn tuổi,cao tuổi|quần áo,trang phục,y phục|đồ ăn,thức ăn,món ăn,thực phẩm|cơm,bữa ăn|ngon,ngon miệng|máy bay,phi cơ|ô tô,xe hơi,xe ô tô|tàu điện,tàu hỏa,xe lửa,tàu|điện thoại di động,di động|máy tính,máy vi tính|sách,quyển sách|báo,tờ báo|tin,tin tức,thời sự|thư,bức thư,lá thư|ảnh,bức ảnh,hình ảnh|tranh,bức tranh|biển,đại dương|núi,ngọn núi|sông,con sông|trời,bầu trời|hợp đồng,khế ước|thỏa thuận,thống nhất,đồng ý,tán thành,chấp thuận|phản đối,chống lại|từ chối,khước từ|cho phép,giấy phép,cấp phép|cung cấp,cấp|yêu cầu,đòi hỏi|đề nghị,đề xuất,kiến nghị|giới thiệu,tiến cử|giải thích,thuyết minh|chứng minh,xác minh|chuẩn bị,sửa soạn|kiểm tra,kiểm nghiệm,xét nghiệm,thanh tra|sửa,sửa chữa,tu sửa|cải thiện,cải tiến,nâng cao|bảo vệ,giữ gìn,bảo quản|tiết kiệm,dè xẻn|lãng phí,phung phí|tham gia,tham dự|phát triển,mở rộng|ảnh hưởng,tác động|quan hệ,mối quan hệ,liên quan|xã hội,cộng đồng|văn hóa,văn minh|chiến tranh,cuộc chiến|hòa bình,thái bình|xin lỗi,tạ lỗi|cảm ơn,cám ơn,biết ơn|khen,khen ngợi,ca ngợi|chê,phê bình,chỉ trích|đánh,đập|ngã,té,đổ|chạy,chạy bộ|nghỉ,nghỉ ngơi,giải lao|ngủ,đi ngủ|dậy,thức dậy,tỉnh dậy`.split('|').forEach((g, i) => g.split(',').forEach(x => { (DN[x] = DN[x] || []).push(i); }));
+const donNghia = m => m.replace(/[(（][^)）]*[)）]/g, ' ').toLowerCase().split(/[,;/]/).map(x => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
+/* Hai nghĩa có thể coi là một: trùng ý, đồng nghĩa trong bảng trên, hoặc nghĩa này nằm gọn trong nghĩa kia (trường / trường học) */
+function ganTrung(a, b) {
+  if (a === b || trungNghia(a, b)) return true; const A = donNghia(a), B = donNghia(b);
+  return A.some(x => B.some(y => x === y || (DN[x] && DN[y] && DN[x].some(i => DN[y].includes(i))) || (' ' + x + ' ').includes(' ' + y + ' ') || (' ' + y + ' ').includes(' ' + x + ' ')));
+}
+const bang2 = s => { const o = new Set(); for (let i = 0; i < s.length - 1; i++) o.add(s.slice(i, i + 2)); return o; };
+const chungNhau = (A, B) => { if (!A.size || !B.size) return 0; let n = 0; for (const x of A) if (B.has(x)) n++; return 2 * n / (A.size + B.size); };
 const xao = (dung, sai) => { const o = tron([dung, ...sai]); return { o, c: o.indexOf(dung) }; };
 function kho(files) {                                // files: {'ja-n5.txt': từ vựng, 'np/ja-n5.txt': ngữ pháp, 'on/ja-n5.txt': ôn tập}; chỉ đọc khi cần, nhớ lại
   const nho = {}, F = k => files[k + '.txt'], K = Object.keys(TEN).filter(F); let ml = null;
   const nhoLai = (k, f) => (nho[k] = nho[k] || f()), lay = k => nhoLai(k, () => (F(k) ? doc(F(k)) : null)), np = k => nhoLai('np/' + k, () => docNP(F('np/' + k))), on = k => nhoLai('on/' + k, () => docOn(F('on/' + k)));
+  // Bảng tra của 1 cấp độ để tìm từ dễ nhầm: cùng chủ đề, chung chữ Hán, viết hoặc đọc gần giống
+  const bangTra = k => nhoLai('bt/' + k, () => {
+    const [LT, CAP] = String(F('gan/' + k) || '').split('\n'), loai = {}, cap = new Set(); for (let i = 0; i + 4 < (LT || '').length; i += 5) loai[LT.slice(i, i + 4)] = LT[i + 4]; for (let i = 0; i + 7 < (CAP || '').length; i += 8) cap.add(CAP.slice(i, i + 8));   // data/gan: loại từ, cặp từ gần như cùng nghĩa
+    const W = [], nhom = {}, chu = {}, them = (o, x, i) => { (o[x] = o[x] || []).push(i); }, lang = k.slice(0, 2);
+    for (const b of lay(k)) { const t = b.t.replace(/ \(\d+\)$/, ''); for (const w of b.w) { const i = W.length, doc = lang === 'en' ? w[0].toLowerCase() : lang === 'ja' ? romaji(w[1] || w[0]) : gapPinyin(w[1] || ''), x = { w: w[0], r: w[1] || w[0], m: w[2], t, h: new Set(lang === 'en' ? [] : w[0].match(/[\u4e00-\u9fff]/g) || []), d: bang2(doc), v: tuVN(w[2]), ma: ma(w[0], w[2]) }; x.ket = loai[x.ma] || ''; W.push(x); them(nhom, t, i); if (lang === 'en') them(chu, w[0].slice(0, 2).toLowerCase(), i); else for (const c of x.h) them(chu, c, i); } }
+    const theo = {}; W.forEach((x, i) => them(theo, x.w, i)); return { W, nhom, chu, theo, cap };
+  });
+  /* 3 nghĩa sai cho 1 từ, giống dần theo trình độ. Không lấy: từ cùng nghĩa, nghĩa khác của chính chữ đó, từ đồng âm (nghe thì không phân biệt được) */
+  function saiTu(k, q, day) {                          // day: trả cả từ {w, r, m} thay vì chỉ nghĩa
+    const { W, nhom, chu, theo, cap } = bangTra(k), en = k[0] === 'e', d = bac(k), cung = theo[q.w] || [], X = W[cung.find(i => W[i].m === q.m)] || W[cung[0]]; if (!X) return []; const U = new Set(nhom[X.t]); for (const c of en ? [q.w.slice(0, 2).toLowerCase()] : X.h) for (const i of chu[c] || []) U.add(i); for (let j = 0; j < 120; j++) U.add(Math.floor(Math.random() * W.length));
+    const dai = q.m.length, L = []; for (const i of U) {
+      const y = W[i]; if (y === X || y.w === q.w || y.r === X.r || cap.has(X.ma + y.ma) || cap.has(y.ma + X.ma)) continue; let h = 0; for (const c of X.h) if (y.h.has(c)) h++;
+      L.push([(y.t === X.t ? .8 : 0) + Math.min(2, h) * .7 + chungNhau(X.d, y.d) * 1.1 + chungNhau(X.v, y.v) * .9 + (X.ket && y.ket === X.ket ? .6 : 0) - Math.min(.6, Math.abs(y.m.length - dai) / 30) + Math.random() * (1.5 - 1.15 * d), y]);
+    }
+    L.sort((a, b) => b[0] - a[0]); const o = [], O = [], nghia = cung.map(i => W[i].m), hop = m => !nghia.some(x => ganTrung(m, x)) && !ganTrung(m, q.m) && !o.some(x => ganTrung(m, x));
+    const de = d < .15 ? 1 : 0;                                      // cấp đầu tiên: 2 đáp án gần giống, 1 đáp án khác hẳn cho dễ thở
+    for (const [, y] of L) { if (o.length >= 3 - de) break; if (hop(y.m)) { o.push(y.m); O.push(y); } }
+    for (let j = 0; o.length < 3 && j < 400; j++) { const y = W[Math.floor(Math.random() * W.length)]; if (y.r !== X.r && hop(y.m)) { o.push(y.m); O.push(y); } }
+    return day ? O : o;
+  }
+  const maBai = k => nhoLai('ma/' + k, () => lay(k).map(b => b.w.map(w => ma(w[0], w[2])).join('')));   // mã 4 ký tự của từng từ trong mỗi bài, để máy người chơi đếm từ đã thuộc
   const soCau = B => B.reduce((a, g) => a + g.c.length * 2, 0);
   // Câu hỏi của 1 bài ngữ pháp: mỗi cách dùng 2 câu (dùng khi nào + dịch câu), số câu cố định
   function deNP(k, i) {
     const lang = k.slice(0, 2), B = np(k)[i], all = np(k).flat(), Q = []; if (!B) return Q;
     for (const g of B) for (const c of g.c) {
-      const sai = []; for (const min of [.34, .5, 1.1]) for (const h of tron([...tron(B), ...tron(all)].slice(0, 90))) { if (sai.length > 2) break; if (h === g || goc(h.ten) === goc(g.ten)) continue; const x = h.c[Math.floor(Math.random() * h.c.length)].d; if (sai.includes(x) || (min < 1 && cungY(x, c.d)) || giong(x, c.d) >= min || sai.some(y => giong(x, y) >= .8)) continue; sai.push(x); }
+      // ưu tiên ngữ pháp dễ nhầm: tên giống nhau, cùng bài, mô tả dài tương đương
+      const G2 = bang2(g.ten), ung = [...new Set([...B, ...all])].map(h => [chungNhau(G2, bang2(h.ten)) * 1.2 + (B.includes(h) ? .5 : 0) - Math.min(.5, Math.abs(h.c[0].d.length - c.d.length) / 50) + Math.random() * (1.3 - .8 * bac(k)), h]).sort((a, b) => b[0] - a[0]).map(x => x[1]);
+      const sai = []; for (const min of [.34, .5, 1.1]) for (const h of ung) { if (sai.length > 2) break; if (h === g || goc(h.ten) === goc(g.ten)) continue; const x = h.c[Math.floor(Math.random() * h.c.length)].d; if (sai.includes(x) || (min < 1 && cungY(x, c.d)) || giong(x, c.d) >= min || sai.some(y => giong(x, y) >= .8)) continue; sai.push(x); }
       Q.push({ w: g.ten, r: '', m: c.d, s: '', lang, dang: 'dung', vd: c.f, ...xao(c.d, sai.slice(0, 3)) });
       const w = cauTron(c.f, lang); Q.push({ w, r: '', f: lang === 'en' ? '' : c.f, m: c.m, s: w, lang, dang: 'dich', ten: g.ten, ...xao(c.m, c.sai) });
     }
@@ -57,7 +92,7 @@ function kho(files) {                                // files: {'ja-n5.txt': t�
     const lang = k.slice(0, 2), D = on(k)[i]; if (!D || !D.length) return null; const all = on(k).flat(), L = tron(D);
     return tron(L.map((x, j) => { const w = cauTron(x.f, lang), q = { i: D.indexOf(x), s: w, lang, kieu: j % 2 ? 'nghia' : 'go' }; if (q.kieu === 'nghia') { const gan = all.filter(y => y !== x && y.m !== x.m).map(y => [(y.t === x.t ? .35 : 0) + giong(y.m, x.m) - Math.abs(y.m.length - x.m.length) / 60 + Math.random() * .15, y.m]).sort((a, b) => b[0] - a[0]); Object.assign(q, xao(x.m, gan.slice(0, 3).map(y => y[1]))); delete q.c; } return q; }));
   }
-  return { co: k => K.includes(k), lay, np, on, deNP, deOn, mucLuc: () => (ml = ml || K.map(k => ({ k, ten: TEN[k][0], ghi: TEN[k][1], bai: lay(k).map(b => [b.t, b.w.length]), np: np(k).map(B => [B.map(g => goc(g.ten)).join(', '), soCau(B), B.length]), on: on(k).map(d => d.length).filter(Boolean) }))) };
+  return { co: k => K.includes(k), lay, np, on, deNP, deOn, saiTu, maBai, mucLuc: () => (ml = ml || K.map(k => ({ k, ten: TEN[k][0], ghi: TEN[k][1], bai: lay(k).map(b => [b.t, b.w.length]), np: np(k).map(B => [B.map(g => goc(g.ten)).join(', '), soCau(B), B.length]), on: on(k).map(d => d.length).filter(Boolean) }))) };
 }
 
 /* ---------- chấm từ gõ ---------- */
@@ -128,4 +163,7 @@ const suaKana = s => s.replace(/じっ/g, 'じゅっ').replace(/ー/g, '').repla
 /* Hai từ có nghĩa trùng nhau (ví dụ cùng là "đẹp") thì không để chung trong 4 đáp án */
 const yNghia = m => gon(m).replace(/\([^)]*\)/g, ' ').split(/[,;/]/).map(x => x.trim()).filter(Boolean);
 const trungNghia = (a, b) => { const A = yNghia(a), B = yNghia(b); return !A.length || !B.length || A.some(x => B.includes(x)); };
-module.exports = { kho, chamCau, catTu, cauTron, dung, nhac, trungNghia, romaji, gapRomaji, gapPinyin };
+/* Mã ngắn của 1 từ (không đổi khi thêm, bớt từ khác trong kho) */
+const CS64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+function ma(w, m) { let h = 2166136261; for (const c of w + '|' + m) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } h = (h ^ (h >>> 15)) >>> 0; let o = ''; for (let i = 0; i < 4; i++) { o += CS64[h & 63]; h >>>= 6; } return o; }
+module.exports = { ma, ganTrung, kho, chamCau, catTu, cauTron, dung, nhac, trungNghia, romaji, gapRomaji, gapPinyin };
