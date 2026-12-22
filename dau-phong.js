@@ -2,7 +2,7 @@
  * (public/dau-sim.js cho kết quả giống nhau). Dùng chung cho server.js và worker/index.js. */
 'use strict';
 function makeDau(io, getName) {
-  const R = {}, CH = ['levi', 'vexor'], MAP = ['thien', 'dem', 'duel', 'sakura'];
+  const R = {}, CH = ['levi', 'vexor', 'macda', 'selina', 'yeti', 'nyxaria', 'richter', 'ariael', 'amanzo', 'zhalech', 'hurri', 'caelor', 'cinder', 'volhaad'], MAP = ['thien', 'dem', 'duel', 'sakura'];
   const ten = (s, n) => (getName && getName(s)) || String(n || 'Chiến binh').slice(0, 14);
   const so = (v, a, b, d) => { v = Math.round(+v); return v >= a && v <= b ? v : d; };
   const bc = r => r.p.forEach((p, i) => io.to(p.id).emit('fk:room', { code: r.code, me: i, cfg: r.cfg, p: r.p.map(x => ({ name: x.name, ch: x.ch, rd: x.rd })) }));

@@ -84,10 +84,10 @@
     if (f.st === 'hit') { if (f.y > 0) return f.vy > -3 ? D3('bay', 0, 1) : D3('roi', 0, 1); return t > Math.max(12, f.stun - 6) ? D3('do', -3) : D3(f.cn % 2 ? 'mat' : 'bung', 0, nay(t)); }
     if (f.st === 'down') return t < 4 ? D3('roi') : t < 28 ? D3('nam') : t < 38 ? D3(Q.rise[0]) : D3(Q.rise[1]);
     if (f.st === 'dead') return t < 4 ? D3('roi') : D3('nam');
-    if (f.st === 'win') return D3(t < 20 ? Q.guard : Q.win[Math.min(2, Math.floor((t - 20) / 14))], 0, 1 + .005 * Math.sin(now * .003));
-    const br = Math.sin(now * .0045 + (f.ch === 'levi' ? 0 : 2)); return D3(Q.guard, br * .5, 1 + br * .009);
+    if (f.st === 'win') return D3(t < 20 ? Q.guard : Q.win[Math.min(Q.win.length - 1, Math.floor((t - 20) / 14))], 0, 1 + .005 * Math.sin(now * .003));
+    const br = Math.sin(now * .0045 + (f.d > 0 ? 0 : 2)); return D3(Q.guard, br * .5, 1 + br * .009);
   }
-  function cinePose(C, who, ch, t) { const [n, u] = seq(C[who], t); return D3(n === 'guard' ? DANG[ch].guard : n, 0, who === 'v' && (n === 'roi' || n === 'nam') ? 1 : nay(u)); }
+  function cinePose(C, who, ch, t) { const [n, u] = seq(C[who], t); return D3(n === 'guard' || n === 'dung' ? DANG[ch].guard : n, 0, who === 'v' && (n === 'roi' || n === 'nam') ? 1 : nay(u)); }
 
   /* ---------- vẽ một dáng, gốc = mặt đất giữa hai chân ---------- */
   let NG = null, IM = {}, KC = {};
@@ -176,12 +176,25 @@ n1: [
   const FULL = { vexor: { u: [[0, 24, ['mo_06', 'mo_05', 'mo_04', 'mo_03', 'mo_02', 'mo_01']], [24, 22, ['mo_01']], [46, 24, ['mo_01', 'mo_02', 'mo_03', 'mo_04', 'mo_05', 'mo_06']], [292, 20, ['mo_06', 'mo_05', 'mo_04', 'mo_03', 'mo_02', 'mo_01']], [312, 18, ['mo_01', 'mo_02', 'mo_04', 'mo_06']]] }, levi: {} };
   const CUT = { levi: { u: [6, 56, 'can_mat', 0] }, vexor: { u: [8, 44, 'face_01', 0], u2: [214, 36, 'face_02', 1] } };
 
-  function names() {
-    const s = new Set(); for (const c in FX) for (const m in FX[c]) for (const e of FX[c][m]) e.im.forEach(i => s.add(i));
-    for (const o of [SHOT, BURST, BURST_TO]) for (const c in o) o[c].im.forEach(i => s.add(i));
-    for (const c in FULL) for (const m in FULL[c]) for (const e of FULL[c][m]) e[2].forEach(i => s.add(i)); for (const c in CUT) for (const m in CUT[c]) s.add(CUT[c][m][2]);
-    s.add('bg_01'); return [...s];
+  function names(chi) {                              // chi: chỉ một nhân vật
+    const FX = chi ? { [chi]: FX0[chi] } : FX0, loc = o => chi ? (o[chi] ? { [chi]: o[chi] } : {}) : o, s = new Set(); for (const c in FX) for (const m in FX[c]) for (const e of FX[c][m]) e.im.forEach(i => s.add(i));
+    for (const o of [SHOT, BURST, BURST_TO].map(loc)) for (const c in o) o[c].im.forEach(i => s.add(i));
+    for (const c in loc(FULL)) for (const m in FULL[c]) for (const e of FULL[c][m]) e[2].forEach(i => s.add(i)); for (const c in loc(CUT)) for (const m in CUT[c]) s.add(CUT[c][m][2]);
+    if (!chi) s.add('bg_01'); return [...s];
   }
+  /* ---------- 12 nhân vật khai trong dau-nv.js: đổi bảng chiêu thành các bảng ở trên ---------- */
+  const FX0 = FX, RONG = {}, NEN = {}, DAUNV = window.DAUNV || {}, FXD = window.DAU_FX_ || (typeof DAU_FX !== 'undefined' ? DAU_FX : null);
+  if (FXD) for (const c in DAUNV) {
+    const n = DAUNV[c], im = t => FXD[c][t].map(e => { RONG[e[0]] = e[1]; return e[0]; }), fx = l => (l || []).map(e => ({ ...e, im: im(e.im) }));
+    SC[c] = 1 / 1.15; DANG[c] = n.dang; ATK[c] = {}; FX[c] = {}; CIN[c] = n.cine; NEN[c] = n.nen; FULL[c] = {};
+    for (const m in n.mv) {
+      const q = n.mv[m], k = q.tu.length, ve = q.sau || q.tu[0], giu = Math.round(q.e + (q.d - q.e) * .45);
+      ATK[c][m] = [...q.tu.map((p, i) => [Math.round(i * (q.s - 1) / k), p]), [q.s - 1, q.tr], [giu, ve], [q.d - 5, m === 'ja' ? n.dang.fall : 'dung']];
+      FX[c][m] = fx(q.fx); if (q.shot) SHOT[c + m] = { im: im(q.shot.im), w: q.shot.iw, day: q.shot.day };
+    }
+    FX[c].cc = fx(n.cine.c.fx); FX[c].uc = fx(n.cine.u.fx); BURST[c] = { im: im(n.no.im), w: n.no.w }; CUT[c] = n.cut ? { u: [n.cut[0], n.cut[1], im(n.cut[2])[0]] } : {};
+  }
+  const shotOf = p => SHOT[p.ch + p.mv] || SHOT[p.ch];
   function fxList(g, list, t, x, d, vx, vy, back, hit) {
     if (list) for (const e of list) {
       if (!!e.bk !== back || t < e.a || t >= e.a + e.b || (e.hit && !hit)) continue;
@@ -194,11 +207,11 @@ n1: [
         const K = KC[e.im[0].slice(0, e.im[0].indexOf('_'))]; if (!K) continue; g.save(); g.translate(e.to === 'v' ? vx + e.x * d : x + e.x * d, -((e.to === 'v' ? vy : 0) + e.y)); g.scale(d * e.k, e.ky || e.k); g.drawImage(im, K[0], K[1], K[2], K[3]); g.restore(); continue;
       }
       const q = out(p), s = (e.s0 == null ? 1 : e.s0 + ((e.s1 == null ? 1 : e.s1) - e.s0) * q), an = e.an || [.5, .5];
-      let w = e.w, h; if (e.rope) { h = e.rope; } else if (e.fit) { h = e.fit * im.height / (660 * .52); w = h * im.width / im.height; } else h = w * im.height / im.width;
+      let w = e.w * (RONG[e.im[Math.min(e.im.length - 1, Math.floor(p * e.im.length))]] || 1), h; if (e.rope) { h = e.rope; } else if (e.fit) { h = e.fit * im.height / (660 * .52); w = h * im.width / im.height; } else h = w * im.height / im.width;
       const px = e.to === 'v' ? vx + e.x * d : x + (e.x + ((e.x1 == null ? e.x : e.x1) - e.x) * q) * d, py = (e.to === 'v' ? vy : 0) + e.y + ((e.y1 == null ? e.y : e.y1) - e.y) * q;
       g.save(); g.globalAlpha = (e.o || 1) * (e.hold ? Math.min(1, p * e.b / 3) : Math.min(1, p * e.b / 2.5, (1 - p) * 3.4)); g.translate(px, -py); g.scale((e.fl ? -d : d) * s, s); const r = (e.r || 0) + ((e.r1 == null ? e.r || 0 : e.r1) - (e.r || 0)) * q; if (r) g.rotate(r * Math.PI / 180);
       g.drawImage(im, -w * an[0], -h * an[1], w, h); g.restore();
     }
   }
-  window.DAUDRAW = { SC, DANG, ATK, FX, SHOT, BURST, BURST_TO, FULL, CUT, CIN, body, seq, poseOf, cinePose, path, fxList, names, frames, out, ease, cl, set(r, i, k) { NG = r; IM = i; KC = k; } };
+  window.DAUDRAW = { SC, DANG, ATK, FX, SHOT, shotOf, RONG, NEN, BURST, BURST_TO, FULL, CUT, CIN, body, seq, poseOf, cinePose, path, fxList, names, frames, out, ease, cl, set(r, i, k) { NG = r; IM = i; KC = k; } };
 })();

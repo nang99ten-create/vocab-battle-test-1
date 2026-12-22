@@ -2,21 +2,31 @@
 (function () {
   'use strict';
   const D = DAU, V = DAUDRAW, $ = s => document.querySelector(s), cv = $('#san'), g = cv.getContext('2d');
-  const TEN = { levi: 'Levi Hydrosmind', vexor: 'Vexor' }, IM = {};
+  const NV = DAUNV, TEN = { levi: 'Levi Hydrosmind', vexor: 'Vexor' }, MO = { levi: 'Roi nước, cá chép, rồng biển', vexor: 'Kim khâu, rối mực, dây rối' }, NT = { levi: 'Dấu nước', vexor: 'Chỉ buộc' }, IM = {};
+  for (const c in NV) { TEN[c] = NV[c].ten; MO[c] = NV[c].mo; NT[c] = NV[c].nt.ten; }
+  const KN = {
+    levi: 'U trúng để lại dấu nước, I kế ăn thêm sát thương.', vexor: 'U kim khâu trúng thì buộc chân, I kế với tới từ xa.', macda: 'Gọi thú trúng 4 lần thì U kế mạnh gấp rưỡi. I: báo chạy sát đất, nhảy là né được.', selina: 'U trúng gắn lông vũ, tối đa 3. I làm nổ hết lông vũ.', yeti: 'Trúng 4 cú thì đối thủ bị chậm 3 giây. I là đòn ôm, đỡ không được, lướt để né.',
+    nyxaria: 'Đánh trúng từ xa hồi thêm năng lượng, U gây rỉ máu. I quăng roi tóm cả người đang đỡ, lướt để né.', richter: 'U cát lún làm chậm. I: bàn tay cát chạy dưới đất, phá đỡ, nhảy là né được.', ariael: 'Trúng 6 cú thì chữ nổ thêm sát thương. I móc câu tóm cả người đang đỡ.', amanzo: 'U đầu gài nấm trên sân, ai giẫm vào thì bật ngã. I: rễ cây chạy sát đất.', zhalech: 'Lướt rồi J phá được đỡ, và lướt lại nhanh hơn người khác.',
+    hurri: 'Có 4 cú J liền. Mỗi cú để lại vết cắt, S + J hoặc I làm bung hết. I dịch chuyển ra sau lưng.', caelor: 'J cuối và lướt J bắn từ xa. Tên trúng 3 lần thì đối thủ choáng lâu.', cinder: 'Trúng 5 cú thì cú J thứ ba phá đỡ và mạnh gần gấp đôi. Vung rìu có giáp.', volhaad: 'Hất ngã 3 lần thì hồi máu. I gọi tay ma dưới chân, nhảy là né được.'
+  };
+  const DS = Object.keys(TEN), bat = m => DS.filter(c => c !== m)[Math.floor(Math.random() * (DS.length - (m ? 1 : 0)))];
   const url = n => '/sprites/dau/' + n + '.webp?v=' + DAU_ANH[n];
   const load = n => new Promise(r => { const i = new Image(); i.onload = () => { (i.decode ? i.decode().catch(() => { }) : Promise.resolve()).then(() => { IM[n] = i; r(); }); }; i.onerror = () => r(); i.src = url(n); });
   // ảnh nền, d: từ chân nhân vật xuống mép dưới ảnh, hoa: có cánh anh đào, troi: nền trôi nhẹ theo camera
   const SAN = { thien: { u: '/sprites/maps/thien-than.webp?v=667f0277', d: 96, hoa: 1, troi: 0 }, dem: { d: 96, hoa: 1, troi: .08 }, duel: { u: '/sprites/maps/duel.jpg?v=cfe79bc1', d: 112, troi: 0 }, sakura: { u: '/sprites/maps/sakura.jpg?v=5cacd270', d: 108, hoa: 1, troi: 0 } };
   const taiSan = m => new Promise(r => { const s = SAN[m]; if (!s || !s.u || s.im) return r(); const i = new Image(); i.onload = () => { s.im = i; r(); }; i.onerror = () => r(); i.src = s.u; });   // chỉ tải bản đồ được chọn
-  let ready = null;
-  function loadAll(on) {                              // tải và giải mã hết ảnh TRƯỚC trận để đang đánh không khựng
-    if (ready) return ready;
-    const L = [...Object.keys(DAU_ANH)], n = L.length; let k = 0, i = 0;
+  /* Chỉ tải ảnh của hai người sắp đánh; giữ tối đa 4 người trong máy cho nhẹ */
+  const DANH = {}, chung = ['bong', 'bg_01']; let gan = [];
+  const canh = c => DANH[c] || (DANH[c] = NV[c] ? Object.keys(DAU_ANH).filter(n => n.startsWith(c + '-') || n.startsWith(c + 'x-')) : [...V.frames()[c].map(n => c + '-' + n), ...V.names(c)].filter(n => DAU_ANH[n]));
+  function loadCh(chs, on) {
+    chs = [...new Set(chs)]; gan = [...chs, ...gan.filter(c => !chs.includes(c))]; for (const c of gan.splice(4)) { for (const n of canh(c)) if (!chung.includes(n)) delete IM[n]; }
+    const L = [...chung, ...chs.flatMap(canh)].filter(n => !IM[n]), n = L.length; let k = 0, i = 0;
+    if (!n) return Promise.resolve();
     const w = async () => { while (i < L.length) { await load(L[i++]); on && on(++k / n); } };
-    return ready = Promise.all(Array.from({ length: 8 }, w)).then(() => {
-      V.set(DAU_NG, IM, DAU_KC);
-    });
+    return Promise.all(Array.from({ length: 8 }, w));
   }
+  V.set(DAU_NG, IM, DAU_KC);
+  const loadAll = () => loadCh(DS.slice(0, 2));      // cho các bài kiểm tra cũ
 
   /* ---------- tiếng ---------- */
   let AC = null, muted = false; const buf = {};
@@ -24,12 +34,25 @@
   const SN = { levi: ['slash', 'lash', 'dart', 'water', 'burst', 'geyser', 'drum', 'roar', 'falls', 'wind', 'drop'], vexor: ['needle', 'punch', 'slam', 'burst', 'flick', 'curtain', 'strings', 'yank', 'shears', 'thudcurtain', 'fall', 'run', 'boot', 'snap'] };
   function audio() { try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); if (AC.state === 'suspended') AC.resume(); } catch (_) { } return AC; }
   const au = (k, u) => { if (buf[k] !== undefined) return; buf[k] = null; fetch(u).then(r => r.ok ? r.arrayBuffer() : Promise.reject()).then(b => AC.decodeAudioData(b)).then(b => { buf[k] = b; }).catch(() => { }); };
-  function warm() { if (!audio()) return; for (const n of SN.levi) au('l' + n, '/sprites/audio/levi/levi_' + n + '.mp3'); for (const n of SN.vexor) au('v' + n, '/sprites/audio/vexor/vexor-' + n + '.mp3'); for (const c of ['levi', 'vexor']) for (const e of ['pick', 'fin']) au(c + '_' + e, '/sprites/audio/vo/' + c + '_' + e + '.mp3'); }
+  /* tiếng trúng đòn [nhẹ, nặng] của từng người */
+  const HS = { levi: ['lwater', 'ldrum'], vexor: ['vpunch', 'vslam'], macda: ['meo_cao', 'no_dem'], selina: ['ring', 'impact'], yeti: ['bop', 'dam_chan'], nyxaria: ['slash', 'whipimpact'], richter: ['dam_cat', 'dam_cuoi'], ariael: ['stamp', 'slam'], amanzo: ['branchhit', 'splat'], zhalech: ['fanhit', 'groundblast'], hurri: ['slice2', 'heelslam'], caelor: ['hit', 'heartburst'], cinder: ['thuc_can', 'bua_1'], volhaad: ['chem_1', 'moc_dinh'] };
+  for (const c in NV) HS[c] = HS[c].map(n => c + ':' + n);
+  const giong = c => { au(c + '_pick', '/sprites/audio/vo/' + c + '_pick.mp3'); };
+  function warm(chs) {
+    if (!audio()) return; for (const n of ['drum', 'water', 'wind']) au('l' + n, '/sprites/audio/levi/levi_' + n + '.mp3'); for (const n of ['punch', 'slam', 'snap', 'fall']) au('v' + n, '/sprites/audio/vexor/vexor-' + n + '.mp3');
+    for (const c of chs || []) {
+      giong(c); au(c + '_fin', '/sprites/audio/vo/' + ((NV[c] && NV[c].fin) || c + '_fin') + '.mp3');
+      if (NV[c]) { const s = new Set(HS[c].map(x => x.slice(c.length + 1))); for (const m of [...Object.values(NV[c].mv), ...Object.values(NV[c].cine)]) for (const e of m.am || []) s.add(e[1]); for (const n of s) au(c + ':' + n, '/sprites/audio/' + c + '/' + c + '-' + n + '.mp3'); }
+      else for (const n of SN[c]) au(c[0] + n, '/sprites/audio/' + c + '/' + c + (c === 'levi' ? '_' : '-') + n + '.mp3');
+    }
+  }
   function snd(k, v, rate) { const b = buf[k]; if (!b || muted || !AC) return; const s = AC.createBufferSource(), a = AC.createGain(); s.buffer = b; s.playbackRate.value = rate || 1; a.gain.value = v == null ? .6 : v; s.connect(a).connect(AC.destination); s.start(); }
   const MSND = {
     levi: { a1: [[3, 'lslash', .4]], a2: [[3, 'llash', .4]], a3: [[6, 'lwater', .5]], l1: [[4, 'llash', .5], [8, 'lgeyser', .35]], da: [[0, 'lwind', .4], [4, 'lslash', .5]], ja: [[3, 'lslash', .4]], n1: [[2, 'lwind', .4], [17, 'lwater', .6], [22, 'lslash', .7]], n2: [[3, 'lwind', .4], [15, 'lfalls', .4], [26, 'lroar', .6], [27, 'ldart', .6]], c: [[6, 'lwater', .6]], u: [[1, 'lfalls', .6]], cc: [[6, 'lslash', .5], [24, 'llash', .5], [44, 'lslash', .6], [62, 'lgeyser', .8], [110, 'ldrum', .8], [112, 'lburst', .9]], uc: [[8, 'levi_fin', 1], [50, 'lfalls', .5], [86, 'lroar', .9], [128, 'llash', .5], [180, 'lgeyser', .7], [222, 'lroar', .7], [234, 'lburst', 1], [262, 'ldrum', 1]] },
     vexor: { a1: [[3, 'vneedle', .35]], a2: [[4, 'vflick', .4]], a3: [[7, 'vboot', .5]], l1: [[5, 'vshears', .5]], da: [[0, 'vrun', .4], [5, 'vflick', .5]], ja: [[3, 'vflick', .4]], n1: [[11, 'vneedle', .7], [18, 'vstrings', .5], [26, 'vyank', .8]], n2: [[2, 'vstrings', .4], [10, 'vrun', .6], [26, 'vboot', .8]], c: [[6, 'vrun', .5]], u: [[1, 'vstrings', .6]], cc: [[8, 'vflick', .5], [32, 'vneedle', .7], [58, 'vstrings', .7], [104, 'vsnap', .8], [119, 'vslam', .8], [120, 'vburst', .9]], uc: [[2, 'vcurtain', .8], [20, 'vexor_fin', 1], [48, 'vcurtain', .6], [72, 'vstrings', .7], [111, 'vpunch', .7], [127, 'vpunch', .7], [145, 'vboot', .7], [167, 'vpunch', .7], [187, 'vboot', .8], [236, 'vshears', .9], [256, 'vslam', 1], [258, 'vburst', .9], [294, 'vcurtain', .7]] }
   };
+
+  for (const c in NV) { const q = MSND[c] = {}, am = l => (l || []).map(e => [e[0], c + ':' + e[1], e[2]]); for (const m in NV[c].mv) q[m] = am(NV[c].mv[m].am); q.cc = am(NV[c].cine.c.am); q.uc = [[8, c + '_fin', 1], ...am(NV[c].cine.u.am)]; }
 
   /* ---------- trận ---------- */
   let G = null, last = 0, acc = 0, sparks = [], nums = [], cam = { x: 0, z: 1, sh: 0 }, played = new Set(), seen = new Set(), trail = [[], []], cbo = [[0, 0], [0, 0]];
@@ -39,7 +62,7 @@
     if (o.bot) { let s = (Date.now() & 0xffff) + 1; G.ai = D.bot(1 - o.me, () => { s = Math.imul(s ^ s >>> 15, 0x2c1b3c6d) + 0x9e3779b9 | 0; return ((s ^ s >>> 13) >>> 0) / 4294967296; }, o.kho); }
     if (o.net) G.N = net(o.me);
     sparks = []; nums = []; played.clear(); seen.clear(); trail = [[], []]; cam = { x: 0, z: 1, sh: 0 }; acc = 0; last = performance.now(); inp.k = inp.t = 0; cbo = [[0, 0], [0, 0]];
-    for (const i of [0, 1]) { $('#t' + i).textContent = (o.names && o.names[i]) || TEN[o.ch[i]]; $('#m' + i).src = url('dung-' + o.ch[i]); }
+    for (const i of [0, 1]) { $('#t' + i).textContent = (o.names && o.names[i]) || TEN[o.ch[i]]; $('#m' + i).src = url('mat-' + o.ch[i]); $('#n' + i).innerHTML = '<span>' + NT[o.ch[i]] + '</span>' + '<i></i>'.repeat((NV[o.ch[i]] ? NV[o.ch[i]].nt.max : 1)); $('#n' + i).hidden = !(NV[o.ch[i]] ? NV[o.ch[i]].nt.max : 1); }
     show(''); document.body.classList.add('dau'); hud(true); say('Chuẩn bị', 900); snd(o.ch[o.me] + '_pick', .9);
   }
   const mine = () => inp.k | inp.t | (luot > performance.now() ? 256 : 0);
@@ -49,12 +72,13 @@
       const f = e.i != null ? S.f[e.i] : null;
       if (e.k === 'hit' || e.k === 'chit') {
         const a = S.f[e.o], big = e.big || e.last; sparks.push({ ch: a.ch, x: f.x, y: f.y + 185, t: 0, w: big ? 1.5 : 1, e: 1, i: e.k === 'chit' ? e.i : -1 });
-        nums.push({ x: f.x, y: f.y + 340, t: 0, n: e.dm, c: big ? 1 : 0, i: e.k === 'chit' ? e.i : -1 }); cam.sh = Math.max(cam.sh, big ? 15 : 6); snd(a.ch === 'levi' ? (big ? 'ldrum' : 'lwater') : (big ? 'vslam' : 'vpunch'), big ? .8 : .5, .95 + Math.random() * .1);
+        nums.push({ x: f.x, y: f.y + 340, t: 0, n: e.dm, c: big ? 1 : 0, i: e.k === 'chit' ? e.i : -1 }); cam.sh = Math.max(cam.sh, big ? 15 : 6); snd(HS[a.ch][big ? 1 : 0], big ? .8 : .5, .95 + Math.random() * .1);
         const o = cbo[e.o]; o[0] = performance.now() - o[1] < 1100 ? o[0] + 1 : 1; o[1] = performance.now(); const el = $('#c' + e.o); if (o[0] > 1) { el.textContent = o[0] + ' đòn liên tiếp'; el.classList.remove('hien'); void el.offsetWidth; el.classList.add('hien'); }
         if (navigator.vibrate && e.i === G.me) try { navigator.vibrate(big ? 40 : 14); } catch (_) { }
       } else if (e.k === 'guard') { sparks.push({ ch: S.f[e.o].ch, x: f.x + f.d * 50, y: 200, t: 0, w: .5 }); snd('vsnap', .5); }
       else if (e.k === 'break') { sparks.push({ ch: S.f[e.o].ch, x: f.x, y: 200, t: 0, w: 1.4 }); nums.push({ x: f.x, y: f.y + 360, t: 0, n: 'Phá đỡ', c: 1, i: -1 }); cam.sh = Math.max(cam.sh, 12); snd('vsnap', .8, .7); snd('vslam', .6); }
       else if (e.k === 'armor') { sparks.push({ ch: S.f[e.o].ch, x: f.x, y: 200, t: 0, w: .8 }); nums.push({ x: f.x, y: f.y + 340, t: 0, n: e.dm, c: 0, i: -1 }); snd('vsnap', .5, .8); }
+      else if (e.k === 'rieng') { nums.push({ x: f.x, y: f.y + 420, t: -.25, n: NT[f.ch], c: 1, i: -1, w: 1 }); snd('vsnap', .6, .8); }
       else if (e.k === 'burst') sparks.push({ ch: e.ch, x: e.x, y: e.y, t: 0, w: 1, to: 1 });
       else if (e.k === 'fall') { cam.sh = Math.max(cam.sh, 7); snd('vfall', .5); }
       else if (e.k === 'dash') snd('lwind', .3, 1.2); else if (e.k === 'jump') snd('lwind', .22, 1.4);
@@ -102,6 +126,7 @@
   }
 
   /* ---------- vẽ ---------- */
+  const TOI = { vexor: 1, macda: 1, nyxaria: 1, zhalech: 1, volhaad: 1 };   // áo đen: cần quầng sáng sau lưng rõ hơn
   const lerp = (a, b, p) => a + (b - a) * p;
   function size() { const w = Math.min(1280, Math.round(cv.clientWidth * Math.min(2, devicePixelRatio || 1))) || 1280; if (cv.width !== w) { cv.width = w; cv.height = Math.round(w * 9 / 16); } }
   function draw(dt, now) {
@@ -119,10 +144,11 @@
     const Z = cam.z * k, oy = cv.height - 84 * Z, bg = san.im || IM.bg_01, bd = san.im ? san.d : 96;
     g.setTransform(Z, 0, 0, Z, cv.width / 2 - cam.x * Z + sx * k, oy + sy * k);
     if (bg) { const w = 2100, h = w * bg.height / bg.width; g.drawImage(bg, -w / 2 + cam.x * san.troi, bd - h, w, h); if (san.hoa) CanhHoa.ve(g, -w / 2, bd - h, w, h * 1.02, now / 1000); }   // cánh hoa vẽ ngay sau nền nên luôn nằm sau nhân vật và chiêu
-    const dim = c ? Math.min(A[c.o].ch === 'vexor' ? .24 : .46, c.t / 40) * (c.k === 'u' ? 1 : .6) : (A[0].st === 'atk' && A[0].mv === 'u') || (A[1].st === 'atk' && A[1].mv === 'u') ? .3 : 0;
+    const nen = c && c.k === 'u' && V.NEN[A[c.o].ch], dim = nen ? 0 : c ? Math.min(A[c.o].ch === 'vexor' ? .24 : .46, c.t / 40) * (c.k === 'u' ? 1 : .6) : (A[0].st === 'atk' && A[0].mv === 'u') || (A[1].st === 'atk' && A[1].mv === 'u') ? .3 : 0;
     if (dim) { g.fillStyle = 'rgba(8,4,18,' + dim + ')'; g.fillRect(-1400, -1500, 2800, 1700); }
+    if (nen) { g.globalAlpha = nen[1] * Math.min(1, c.t / 26, (C.d - c.t) / 22); g.fillStyle = nen[0]; g.fillRect(-1400, -1500, 2800, 1700); g.globalAlpha = 1; }   // kết liễu: sân ngả sang màu của người ra chiêu
     if (!sang) { sang = document.createElement('canvas'); sang.width = sang.height = 128; const q = sang.getContext('2d'), r = q.createRadialGradient(64, 64, 4, 64, 64, 64); r.addColorStop(0, 'rgba(214,186,255,.62)'); r.addColorStop(.5, 'rgba(180,140,250,.24)'); r.addColorStop(1, 'rgba(160,120,240,0)'); q.fillStyle = r; q.fillRect(0, 0, 128, 128); }
-    for (const i of [0, 1]) { g.globalAlpha = A[i].ch === 'vexor' ? 1 : .55; g.drawImage(sang, pos[i][0] - 250, -pos[i][1] - 420, 500, 480); } g.globalAlpha = 1;   // ánh sáng sau lưng để nhân vật tách khỏi nền
+    for (const i of [0, 1]) { g.globalAlpha = TOI[A[i].ch] ? 1 : .5; g.drawImage(sang, pos[i][0] - 250, -pos[i][1] - 420, 500, 480); } g.globalAlpha = 1;   // ánh sáng sau lưng để nhân vật tách khỏi nền
     const ord = c ? [1 - c.o, c.o] : A[0].st === 'atk' || A[0].st === 'dash' ? [1, 0] : [0, 1];
     for (const back of [true, false]) {
       if (!back) for (const i of ord) {
@@ -140,14 +166,14 @@
         else if (f.st === 'atk') { const ja = f.mv === 'ja'; if (ja) { g.save(); g.translate(0, -f.y); } V.fxList(g, V.FX[f.ch][f.mv], f.t, f.x, f.d, A[1 - i].x, A[1 - i].y, back, f.hit === 1); if (ja) g.restore(); }
       }
     }
-    for (const p of S.pr) { const s = V.SHOT[p.ch], im = IM[s.im[(p.t >> 2) % s.im.length]]; if (!im) continue; const w = s.w * Math.min(1, .5 + p.t / 12), h = w * im.height / im.width; g.save(); g.translate(p.x, -p.y); g.scale(p.v > 0 ? 1 : -1, 1); g.drawImage(im, -w * .62, -h / 2, w, h); g.restore(); }
+    for (const p of S.pr) { const s = V.shotOf(p), ten = s.im[(p.t >> 2) % s.im.length], im = IM[ten]; if (!im) continue; const w = s.w * (V.RONG[ten] || 1) * Math.min(1, .5 + p.t / 12), h = w * im.height / im.width; g.save(); g.translate(p.x, s.day ? 0 : -p.y); g.scale((p.v || p.dd) > 0 ? 1 : -1, 1); g.drawImage(im, p.v ? -w * .62 : -w / 2, s.day ? -h * .96 : -h / 2, w, h); g.restore(); }
     sparks = sparks.filter(s => { s.t += dt; const q = s.t / .3; if (q >= 1) return false; const b = (s.to && V.BURST_TO[s.ch]) || V.BURST[s.ch], im = IM[b.im[Math.min(b.im.length - 1, Math.floor(q * b.im.length))]]; if (im) { const X = s.i >= 0 ? pos[s.i][0] : s.x, Y = s.i >= 0 ? pos[s.i][1] + 185 : s.y, w = b.w * s.w * (.65 + .5 * V.out(q)), h = w * im.height / im.width; g.globalAlpha = Math.min(1, (1 - q) * 2.4); g.drawImage(im, X - w / 2, -Y - h / 2, w, h); g.globalAlpha = 1; } return true; });
-    nums = nums.filter(n => { n.t += dt; const q = n.t / .75; if (q >= 1) return false; const X = n.i >= 0 ? pos[n.i][0] : n.x, Y = Math.min(500 / cam.z, n.i >= 0 ? pos[n.i][1] + 340 : n.y) + 30 * V.out(q); g.globalAlpha = Math.min(1, (1 - q) * 3); g.font = '800 ' + (n.c ? 58 : 38) + 'px "Alegreya SC",serif'; g.textAlign = 'center'; g.lineWidth = 7; g.strokeStyle = '#1a0f22'; g.fillStyle = n.c ? '#ffd873' : '#fff6e2'; g.strokeText(n.n, X, -Y); g.fillText(n.n, X, -Y); g.globalAlpha = 1; return true; });
+    nums = nums.filter(n => { n.t += dt; let q = n.t / .75; if (q >= 1) return false; if (q < 0) q = 0; const X = n.i >= 0 ? pos[n.i][0] : n.x, Y = Math.min(500 / cam.z, n.i >= 0 ? pos[n.i][1] + 340 : n.y) + 30 * V.out(q); g.globalAlpha = Math.min(1, (1 - q) * 3); g.font = '800 ' + (n.w ? 40 : n.c ? 58 : 38) + 'px "Alegreya SC",serif'; g.textAlign = 'center'; g.lineWidth = 7; g.strokeStyle = '#1a0f22'; g.fillStyle = n.c ? '#ffd873' : '#fff6e2'; g.strokeText(n.n, X, -Y); g.fillText(n.n, X, -Y); g.globalAlpha = 1; return true; });
     g.setTransform(k, 0, 0, k, 0, 0);
     const own = c ? c.o : A[0].st === 'atk' && A[0].mv === 'u' ? 0 : A[1].st === 'atk' && A[1].mv === 'u' ? 1 : -1;
     if (own >= 0) {
       const ch = A[own].ch;
-      const cut = (e, t) => { if (!e) return; const p = (t - e[0]) / e[1]; if (p < 0 || p >= 1) return; const im = IM[e[2]]; if (!im) return; const inn = V.out(Math.min(1, p * 5)), ot = p > .82 ? (p - .82) / .18 : 0, left = (c ? c.d : A[own].d) > 0, w = ch === 'levi' ? 250 : 420, h = w * im.height / im.width; g.save(); g.globalAlpha = 1 - ot; const X = left ? lerp(-w, 46, inn) - ot * 80 : 1280 - lerp(-w, 46, inn) - w + ot * 80; g.beginPath(); g.moveTo(X + 40, 0); g.lineTo(X + w, 0); g.lineTo(X + w - 40, 720); g.lineTo(X, 720); g.closePath(); g.clip(); g.drawImage(im, X, 360 - h / 2 - 20 + p * 40, w, h); g.restore(); };
+      const cut = (e, t) => { if (!e) return; const p = (t - e[0]) / e[1]; if (p < 0 || p >= 1) return; const im = IM[e[2]]; if (!im) return; const inn = V.out(Math.min(1, p * 5)), ot = p > .82 ? (p - .82) / .18 : 0, left = (c ? c.d : A[own].d) > 0, w = ch === 'levi' ? 250 : ch === 'vexor' ? 420 : 480, h = w * im.height / im.width; g.save(); g.globalAlpha = 1 - ot; const X = left ? lerp(-w, 46, inn) - ot * 80 : 1280 - lerp(-w, 46, inn) - w + ot * 80; g.beginPath(); g.moveTo(X + 40, 0); g.lineTo(X + w, 0); g.lineTo(X + w - 40, 720); g.lineTo(X, 720); g.closePath(); g.clip(); g.drawImage(im, X, 360 - h / 2 - 20 + p * 40, w, h); g.restore(); };
       if (c && c.k === 'u') { const F = V.FULL[ch].u; if (F) for (const e of F) if (c.t >= e[0] && c.t < e[0] + e[1]) { const im = IM[e[2][Math.min(e[2].length - 1, Math.floor((c.t - e[0]) / e[1] * e[2].length))]]; if (im) g.drawImage(im, -20, -16, 1320, 752); } const Q = V.CUT[ch]; cut(Q.u, c.t); cut(Q.u2, c.t); }
     }
     if (c || own >= 0) { const f = A[own], tt = c ? c.t : f.t, l = c || f.mv; /* tiếng của đòn */ void tt; void l; }
@@ -157,7 +183,8 @@
   function hud(now) {
     const S = G.S; for (const i of [0, 1]) {
       const f = S.f[i], h = f.hp / S.hpm; ghost[i] = now === true ? 1 : Math.max(h, ghost[i] - .006); $('#h' + i).style.transform = 'scaleX(' + h.toFixed(4) + ')'; $('#g' + i).style.transform = 'scaleX(' + ghost[i].toFixed(4) + ')';
-      const b = $('#e' + i); for (let j = 0; j < 3; j++) { const v = Math.max(0, Math.min(1, f.en / D.BAR - j)), o = b.children[j]; o.firstChild.style.transform = 'scaleX(' + v.toFixed(3) + ')'; o.classList.toggle('dd', v >= 1); } b.classList.toggle('day', f.en >= D.EN); if (i === G.me) { $('#bU').classList.toggle('co', f.en >= D.BAR / 2); $('#bC').classList.toggle('co', f.en >= D.BAR); $('#bX').classList.toggle('co', f.en >= D.EN); }
+      const b = $('#e' + i); for (let j = 0; j < 3; j++) { const v = Math.max(0, Math.min(1, f.en / D.BAR - j)), o = b.children[j]; o.firstChild.style.transform = 'scaleX(' + v.toFixed(3) + ')'; o.classList.toggle('dd', v >= 1); } b.classList.toggle('day', f.en >= D.EN); const nt = $('#n' + i); if (nt.dataset.v !== String(f.no)) { nt.dataset.v = f.no; nt.querySelectorAll('i').forEach((x, j) => x.classList.toggle('co', j < f.no)); } const ch = f.cham > 0 ? 'Bị chậm' : f.dot > 0 ? 'Gai bám' : '', tt = $('#s' + i); if (tt.textContent !== ch) tt.textContent = ch;
+      if (i === G.me) { $('#bU').classList.toggle('co', f.en >= D.BAR / 2); $('#bC').classList.toggle('co', f.en >= D.BAR); $('#bX').classList.toggle('co', f.en >= D.EN); }
     }
   }
   let sayT = 0; function say(t, ms) { const e = $('#hieu'); e.textContent = t; e.classList.remove('hien'); void e.offsetWidth; e.classList.add('hien'); clearTimeout(sayT); sayT = setTimeout(() => e.classList.remove('hien'), ms); }
@@ -182,25 +209,48 @@
   /* ---------- màn hình ngoài ---------- */
   function show(id) { document.querySelectorAll('.man').forEach(e => e.hidden = e.id !== id); }
   let cfg = { hp: 1000, dm: 100, map: 'thien', kho: 'vua' }; try { cfg = { ...cfg, ...JSON.parse(localStorage.dauCfg || '{}') }; } catch (_) { }
-  let pickCh = 'levi', mode = 'bot', room = null, ping = 0, sock = null;
+  let pickCh = 'levi', pickMay = '', o = 0, mode = 'bot', room = null, ping = 0, sock = null;
   function emit(e, d, cb) { sock && sock.emit(e, d, cb); }
   const nm = () => { try { return (localStorage.nm || '').slice(0, 14) || 'Chiến binh'; } catch (_) { return 'Chiến binh'; } };
   function err(t) { const e = $('#loi'); e.textContent = t || ''; }
-  function pick(c) { pickCh = c; document.querySelectorAll('.nv').forEach(b => { const on = b.dataset.c === c; b.setAttribute('aria-pressed', on); }); if (sock && room) emit('fk:pick', { ch: c }); }
-  document.querySelectorAll('.nv').forEach(b => b.onclick = () => { audio(); warm(); pick(b.dataset.c); snd(b.dataset.c + '_pick', .9); });
-  async function prep(fn, m) { audio(); warm(); const b = $('#tai'); if (ready) await ready; else { b.hidden = false; await loadAll(p => { b.firstElementChild.style.transform = 'scaleX(' + p + ')'; b.lastElementChild.textContent = 'Đang tải ảnh ' + Math.round(p * 100) + '%'; }); b.hidden = true; } await taiSan(m || cfg.map); fn(); }
-  $('#may').onclick = () => ngang(() => prep(() => { mode = 'bot'; start({ ch: [pickCh, pickCh === 'levi' ? 'vexor' : 'levi'], me: 0, bot: true, cfg: { ...cfg }, kho: cfg.kho, names: [nm(), 'Máy ' + TENKHO[cfg.kho].toLowerCase()] }); }));
-  $('#lai').onclick = () => { if (lastO.net) { emit('fk:ready', { v: 1 }); $('#lai').disabled = true; $('#lai').textContent = 'Đang chờ đối thủ…'; } else prep(() => start({ ch: lastO.ch, me: 0, bot: true, cfg: lastO.cfg, kho: lastO.kho, names: lastO.names }), lastO.cfg && lastO.cfg.map); };
+  try { const q = JSON.parse(localStorage.dauCh || '[]'); if (TEN[q[0]]) pickCh = q[0]; if (TEN[q[1]]) pickMay = q[1]; } catch (_) { }
+  /* Chọn nhân vật: hai ô (bạn, đối thủ) và một lưới mặt dùng cho ô đang sáng. Trong phòng online ô bên phải là của người kia */
+  for (const id of ['sanh', 'phong']) {
+    const b = $('#' + id + ' .chon'); b.innerHTML = '<div class="vs">' + [0, 1].map(i => '<button type="button" class="cho" data-o="' + i + '"><img alt=""><small></small><b></b><span></span></button>').join('<em aria-hidden="true">VS</em>') + '</div><div class="luoi" role="group" aria-label="Chọn nhân vật">' + DS.map(c => '<button type="button" class="nv" data-c="' + c + '" aria-label="' + TEN[c] + '"><img src="' + url('mat-' + c) + '" alt="" width="136" height="136" loading="lazy"></button>').join('') + '<button type="button" class="nv ngau" data-c="">Ngẫu nhiên</button></div><p class="kn"></p>';
+    b.querySelectorAll('.nv').forEach(x => x.onclick = () => chonNv(x.dataset.c)); if (id === 'sanh') b.querySelectorAll('.cho').forEach(x => x.onclick = () => { o = +x.dataset.o; veChon(); });
+  }
+  function veChon() {
+    for (const id of ['sanh', 'phong']) {
+      const on = id === 'phong', kia = room && room.p[1 - room.me], ch = [pickCh, on ? (kia ? kia.ch : '') : pickMay], dang = on ? 0 : o, b = $('#' + id + ' .chon');
+      b.querySelectorAll('.cho').forEach((x, i) => {
+        const c = ch[i], im = x.querySelector('img'); im.hidden = !c; if (c) im.src = url('dung-' + c); x.dataset.trong = c ? '' : '?'; x.style.setProperty('--m0', NV[c] ? NV[c].mau[0] : c === 'levi' ? '#17405a' : c ? '#4b1c4f' : '#1d142b');
+        x.querySelector('small').textContent = i ? (on ? (kia ? kia.name : 'Đối thủ') : 'Máy') : 'Bạn'; x.querySelector('b').textContent = c ? TEN[c] : on ? 'Đang chờ' : 'Ngẫu nhiên'; x.querySelector('span').textContent = c ? MO[c] : '';
+        x.setAttribute('aria-pressed', i === dang); x.disabled = on;
+      });
+      b.querySelectorAll('.nv').forEach(x => x.setAttribute('aria-pressed', x.dataset.c === ch[dang])); b.querySelector('.ngau').hidden = on; b.querySelector('.kn').textContent = ch[dang] ? TEN[ch[dang]] + ': ' + KN[ch[dang]] : 'Mỗi trận máy tự chọn một nhân vật khác bạn.';
+    }
+  }
+  function chonNv(c) {
+    audio(); const on = !!room; if (!c && (on || o === 0)) c = bat(pickCh);
+    if (on || o === 0) pickCh = c; else pickMay = c; try { localStorage.dauCh = JSON.stringify([pickCh, pickMay]); } catch (_) { }
+    veChon(); if (on) emit('fk:pick', { ch: c });
+    if (c) { giong(c); let k = 0; const f = () => { if (buf[c + '_pick']) { if (cuoi === c) snd(c + '_pick', .9); } else if (++k < 15) setTimeout(f, 80); }; cuoi = c; f(); clearTimeout(cho); cho = setTimeout(() => loadCh([pickCh]), 500); }
+  }
+  let cuoi = '', cho = 0;
+  async function prep(fn, m, chs) { audio(); warm(chs); const b = $('#tai'); let xong = 0; setTimeout(() => { if (!xong) b.hidden = false; }, 120); await Promise.all([loadCh(chs, p => { b.firstElementChild.style.transform = 'scaleX(' + p + ')'; b.lastElementChild.textContent = 'Đang tải ảnh ' + Math.round(p * 100) + '%'; }), taiSan(m || cfg.map)]); xong = 1; b.hidden = true; fn(); }
+  $('#may').onclick = () => ngang(() => { const ch = [pickCh, pickMay || bat(pickCh)]; prep(() => { mode = 'bot'; start({ ch, me: 0, bot: true, cfg: { ...cfg }, kho: cfg.kho, names: [nm(), 'Máy ' + TENKHO[cfg.kho].toLowerCase()] }); }, null, ch); });
+  $('#lai').onclick = () => { if (lastO.net) { emit('fk:ready', { v: 1 }); $('#lai').disabled = true; $('#lai').textContent = 'Đang chờ đối thủ…'; } else prep(() => start({ ch: lastO.ch, me: 0, bot: true, cfg: lastO.cfg, kho: lastO.kho, names: lastO.names }), lastO.cfg && lastO.cfg.map, lastO.ch); };
   $('#ra').onclick = () => { if (lastO.net && room) emit('fk:phong', {}); else { leave(); show('sanh'); } };
   function conn() {
     if (sock) return; sock = io();
     sock.on('fk:room', r => {
       room = r; $('#ma').textContent = r.code.toUpperCase(); $('#link').value = location.origin + location.pathname + '?p=' + r.code;
       $('#ai').textContent = r.p.length < 2 ? 'Đang chờ bạn vào phòng. Gửi mã hoặc link ở trên cho bạn nhé.' : r.p[1 - r.me].name + ' đã vào, chọn ' + TEN[r.p[1 - r.me].ch] + (r.p[1 - r.me].rd ? ' và đã sẵn sàng.' : '.');
+      veChon(); clearTimeout(cho); cho = setTimeout(() => { if (!G) loadCh(r.p.map(x => x.ch)); }, 900);
       veCfg(r.cfg, r.me === 0); if (r.p.length < 2 && !$('#ket').hidden) { $('#lai').disabled = true; $('#lai').textContent = 'Đối thủ đã rời phòng'; }
       const b = $('#san-sang'); b.disabled = r.p.length < 2 || r.p[r.me].rd; b.textContent = r.p.length > 1 && r.p[r.me].rd ? 'Chờ đối thủ bấm sẵn sàng…' : 'Sẵn sàng'; if (!G && $('#ket').hidden) show('phong');
     });
-    sock.on('fk:go', r => { prep(() => start({ ch: r.ch, me: r.me, net: true, cfg: r.cfg, names: r.names }), r.cfg && r.cfg.map); });
+    sock.on('fk:go', r => { prep(() => start({ ch: r.ch, me: r.me, net: true, cfg: r.cfg, names: r.names }), r.cfg && r.cfg.map, r.ch); });
     sock.on('fk:phong', () => { if (!G) { $('#ai2').textContent = ''; show('phong'); } });
     sock.on('fk:i', m => { if (G && G.N) G.N.got(m); else early.push(m); });
     sock.on('fk:bye', () => { if (G && G.N) { if (!G.S.over) ghiTran(true, true); G = null; document.body.classList.remove('dau'); } $('#ai2').textContent = 'Đối thủ đã rời phòng. Bạn có thể mời người khác vào bằng mã này.'; if ($('#ket').hidden) show('phong'); });
@@ -210,10 +260,10 @@
   }
   const early = [];
   const st0 = start; start = function (o) { st0(o); if (o.net) early.splice(0).forEach(m => G.N.got(m)); };
-  function leave() { if (room) emit('fk:leave', {}); room = null; G = null; document.body.classList.remove('dau'); }
-  $('#tao').onclick = () => { err(); conn(); emit('fk:create', { name: nm(), ch: pickCh, cfg }); $('#ai2').textContent = ''; loadAll(); };
-  $('#vao').onsubmit = e => { e.preventDefault(); const c = $('#nhap').value.trim().toLowerCase(); if (c.length < 4) return err('Nhập mã phòng gồm 5 ký tự.'); err(); conn(); emit('fk:join', { code: c, name: nm(), ch: pickCh }); loadAll(); };
-  $('#san-sang').onclick = () => ngang(() => { audio(); warm(); emit('fk:ready', { v: 1 }); });
+  function leave() { if (room) emit('fk:leave', {}); room = null; veChon(); G = null; document.body.classList.remove('dau'); }
+  $('#tao').onclick = () => { err(); conn(); emit('fk:create', { name: nm(), ch: pickCh, cfg }); $('#ai2').textContent = ''; };
+  $('#vao').onsubmit = e => { e.preventDefault(); const c = $('#nhap').value.trim().toLowerCase(); if (c.length < 4) return err('Nhập mã phòng gồm 5 ký tự.'); err(); conn(); emit('fk:join', { code: c, name: nm(), ch: pickCh }); };
+  $('#san-sang').onclick = () => ngang(() => { audio(); warm(room ? room.p.map(x => x.ch) : [pickCh]); emit('fk:ready', { v: 1 }); });
   $('#link').onclick = e => { e.target.select(); try { navigator.clipboard.writeText(e.target.value); $('#da').textContent = 'Đã chép link.'; } catch (_) { } };
   document.querySelectorAll('.ve').forEach(b => b.onclick = () => { leave(); show('sanh'); });
   $('#dung').onclick = () => { if (!G) return; if (G.N) { if (G.hoi) { leave(); show('sanh'); } else { G.hoi = 1; say('Bấm lần nữa để thoát', 1600); setTimeout(() => { if (G) G.hoi = 0; }, 1700); } } else { G.pause = true; show('nghi'); } };
@@ -266,9 +316,9 @@
   for (const n of ['pointerup', 'pointercancel']) addEventListener(n, e => { const o = pts.get(e.pointerId); if (!o) return; pts.delete(e.pointerId); if (o.mv) num.style.transform = ''; calc(); }); pad.addEventListener('contextmenu', e => e.preventDefault());
 
   /* bóng dưới chân: dùng ảnh vũng mực dẹt có sẵn */
-  loadAll.then; const q = new URLSearchParams(location.search);
-  requestAnimationFrame(loop); show('sanh'); pick('levi');
+  const q = new URLSearchParams(location.search);
+  requestAnimationFrame(loop); show('sanh'); veChon();
   if (q.get('p')) { $('#nhap').value = q.get('p'); conn(); emit('fk:join', { code: q.get('p').toLowerCase(), name: nm(), ch: pickCh }); }
-  (window.requestIdleCallback || (f => setTimeout(f, 600)))(() => loadAll());
-  window.__dau = { get G() { return G; }, start, loadAll, draw, size, IM, cam, D, V, inp, freeze(S) { G = { S, me: 0, ch: [S.f[0].ch, S.f[1].ch], pause: true }; }, set last(v) { last = v; } };
+  (window.requestIdleCallback || (f => setTimeout(f, 600)))(() => loadCh([pickCh]));
+  window.__dau = { get G() { return G; }, start, loadAll, loadCh, warm, draw, size, IM, cam, D, V, inp, freeze(S) { G = { S, me: 0, ch: [S.f[0].ch, S.f[1].ch], pause: true }; }, set last(v) { last = v; } };
 })();

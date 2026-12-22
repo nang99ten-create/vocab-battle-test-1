@@ -51,3 +51,29 @@ for (const ch of ['levi', 'vexor']) for (const kia of ['levi', 'vexor']) {
   { const S = moi(400, 300); danh(S, [], 4, D.D); const ev = danh(S, [[0, D.X]], 100, D.D); assert(ev.some(e => e.k === 'guard') && S.f[0].en === 100, 'O bị đỡ: trả lại 1 thanh'); }
 }
 console.log('đạt: I, O dễ trúng, các nhánh combo');
+
+/* Đủ 14 nhân vật: mọi đòn chạm được trong tầm, J nối U I O chắc chắn trúng, tua lại khớp, không ai quá mạnh hay quá yếu. */
+{
+  const C = Object.keys(D.MOVES); assert.strictEqual(C.length, 14);
+  for (const ch of C) for (const kia of ['levi', 'yeti']) {
+    const M = D.MOVES[ch], moi = (x, en) => { const S = D.create(ch, kia); S.f[0].x = -x / 2; S.f[1].x = x / 2; S.f[0].en = en; return S; };
+    const chay = (S, n, bam, giu) => { const ev = []; for (let t = 0; t < n; t++) D.step(S, bam(S, t), giu || 0, ev); return ev; };
+    const cine = ev => ev.some(e => e.k === 'cine'), hit = ev => ev.filter(e => e.k === 'hit').length;
+    for (const [nut, en, k] of [[D.C, 100, 'c'], [D.X, 300, 'u']]) for (const x of [110, 200, 300, 420, 520]) assert(cine(chay(moi(x, en), 100, (S, t) => t < 3 ? nut : 0)), `${ch} ${k} hụt ở ${x}`);
+    for (const un of [0, 1]) for (const x of [120, 220, 330]) { const S = moi(x, 50); S.f[0].un = un; assert(hit(chay(S, 110, (S, t) => t < 3 ? D.B : 0)) === 1, `${ch} U${un + 1} hụt ở ${x}`); }
+    /* bấm nối ngay khi cú trước trúng */
+    const noi = (truoc, nut, en) => { const S = moi(140, en); let i = 0, giu = 0; return chay(S, 260, S => { const f = S.f[0]; if (S.cine) return 0; if (giu > 0) { giu--; return i ? [...truoc, nut][i - 1] : 0; } if (i === 0 || (i <= truoc.length && f.st === 'atk' && f.hit === 1 && f.t >= M[f.mv].e)) { i++; giu = 2; return [...truoc, nut][i - 1]; } return 0; }); };
+    for (const [nut, en] of [[D.C, 100], [D.X, 300]]) for (const tr of [[D.A], [D.A, D.A], [D.A, D.A, D.A], [D.A, D.D | D.A], [D.B]]) assert(cine(noi(tr, nut, en + (tr[0] === D.B ? 50 : 0))), `${ch} ${tr.length} cú (${tr}) nối ${nut === D.C ? 'I' : 'O'} hụt`);
+    const S = moi(300, 300); chay(S, 6, () => 0, D.D); const ev = chay(S, 110, (S, t) => t < 3 ? D.X : 0, D.D); assert(ev.some(e => e.k === 'guard') && !cine(ev), `${ch} O phải đỡ được`);
+    for (const q of [D.CINE[ch].c, D.CINE[ch].u]) assert(q.hit.every(h => h[0] < q.d), ch);
+  }
+  const W = {}, T = {}; for (const c of C) W[c] = T[c] = 0;
+  for (const a of C) for (const b of C) if (a !== b) for (let m = 0; m < 12; m++) {
+    const S = D.create(a, b), x = D.bot(0, rnd(m * 7 + a.length * 31 + b.charCodeAt(0))), y = D.bot(1, rnd(m * 13 + 5 + b.length * 17 + a.charCodeAt(1))), I = [];
+    while (!S.over && S.t < 60 * 240) { const p = x(S), q = y(S); I.push([p, q]); D.step(S, p, q, []); }
+    assert(S.over, `${a} đấu ${b} không kết thúc`); T[a]++; T[b]++; W[S.win ? b : a]++;
+    if (m === 0) { let Q = D.create(a, b); for (let i = 0; i < I.length; i++) { if (i % 9 === 0) { const K = D.clone(Q); for (let j = 0; j < 8; j++) D.step(K, I[i][0], 0, []); } D.step(Q, I[i][0], I[i][1], []); } assert.strictEqual(D.sum(Q), D.sum(S), `${a} đấu ${b}: tua lại lệch`); }
+  }
+  const tl = C.map(c => [c, Math.round(W[c] / T[c] * 100)]); for (const [c, v] of tl) assert(v > 36 && v < 64, `${c} thắng ${v}%: mất cân bằng`);
+  console.log('đạt: 14 nhân vật, tỉ lệ thắng ' + tl.map(x => x.join(' ')).join(', '));
+}

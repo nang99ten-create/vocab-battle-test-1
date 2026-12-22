@@ -51,9 +51,20 @@
     vexor: { c: { d: 164, x: 240, hit: [[10, 28], [34, 30], [62, 30], [88, 38], [120, 84]] }, u: { d: 330, x: 300, hit: [[112, 40], [128, 40], [146, 45], [168, 45], [188, 55], [256, 215]] } }
   };
   const SPEED = { levi: [5.4, 4.2], vexor: [5.2, 4.4] };
+  /* 12 nhân vật còn lại: số đo nằm chung với dáng và hiệu ứng trong dau-nv.js */
+  const NV = root.DAUNV || (typeof require === 'function' ? require('./dau-nv.js') : {});
+  for (const c in NV) {
+    MOVES[c] = NV[c].mv; CINE[c] = NV[c].cine; SPEED[c] = NV[c].toc;
+    for (const k of ['c', 'u']) { const m = NV[c].mv[k]; if (m.shot) m.shot.life = Math.min(m.shot.life, m.d - m.s - 2); }   // đạn của I phải bay xong trước khi hết đòn
+  }
+  /* KỸ NĂNG RIÊNG, đếm bằng no (điểm của mình), dau (dấu trên người đối thủ), cham (nhịp bị chậm), dot (nhịp bị rỉ máu):
+   * macda: mỗi lần gọi thú trúng +1, đủ 4 thì U kế mạnh gấp rưỡi. selina: U trúng +1 lông vũ, I nổ hết. yeti: 4 cú làm chậm. nyxaria: đánh từ xa hồi thêm năng lượng, U rỉ máu.
+   * richter: U cát lún làm chậm. ariael: đủ 6 chữ thì nổ. amanzo: U gài nấm trên sân. zhalech: lướt đánh phá đỡ, lướt liên tục. hurri: tích vết cắt, S+J hoặc I bung ra.
+   * caelor: tên trúng 3 lần thì choáng lâu. cinder: 5 cú thì J3 kế phá đỡ, gần gấp đôi. volhaad: hất ngã 3 lần thì hồi máu. levi: U đánh dấu, I ăn thêm. vexor: chỉ buộc chân thì I với tới từ xa. */
+  const MAXNO = { macda: 4, selina: 3, yeti: 4, ariael: 6, hurri: 6, caelor: 3, cinder: 5, volhaad: 3, levi: 1, vexor: 1 };
 
   function fighter(ch, x, d) {
-    return { ch, x, y: 0, vx: 0, vy: 0, d, hp: HP, en: 0, un: 0, st: 'idle', t: 0, mv: '', hit: 0, inv: 0, stun: 0, pv: 0, bf: 0, bt: 0, air: 0, cn: 0, cd: 0, kd: 0, hd: 0, ar: 0 };
+    return { ch, x, y: 0, vx: 0, vy: 0, d, hp: HP, en: 0, un: 0, st: 'idle', t: 0, mv: '', hit: 0, inv: 0, stun: 0, pv: 0, bf: 0, bt: 0, air: 0, cn: 0, cd: 0, kd: 0, hd: 0, ar: 0, no: 0, cham: 0, dot: 0 };
   }
   /* o: { hp: máu mỗi người, dm: sát thương tính theo % }. Hai máy phải nhận cùng một o thì trận mới khớp */
   function create(c0, c1, o) {
@@ -63,7 +74,7 @@
   function clone(S) {
     return { t: S.t, n: S.n, hpm: S.hpm, dm: S.dm, fz: S.fz, over: S.over, win: S.win, cine: S.cine && { ...S.cine }, f: [{ ...S.f[0] }, { ...S.f[1] }], pr: S.pr.map(p => ({ ...p })) };
   }
-  const go = (f, st, mv) => { f.st = st; f.t = 0; f.mv = mv || ''; f.hit = 0; };
+  const go = (f, st, mv) => { f.st = st; f.t = 0; f.mv = mv || ''; f.hit = 0; f.ar = 0; };
   const free = f => f.st === 'idle' || f.st === 'walk' || f.st === 'block';
   const abs = v => v < 0 ? -v : v;
 
@@ -79,21 +90,25 @@
     let k = p & X ? 'u' : p & C ? 'c' : p & B ? 'n' : p & A ? (inp & D ? 'l1' : 'a1') : p & DASH ? 'dash' : '';
     if (k) { f.bf = k; f.bt = k === 'c' || k === 'u' || k === 'n' ? 16 : 10; } else if (f.bt > 0 && --f.bt === 0) f.bf = 0;
   }
-  function hurt(S, i, o, m, ev) {                   // f[i] trúng đòn m của f[o]; trả về 1 nếu trúng, 2 nếu đỡ được
+  function hurt(S, i, o, m, ev, mv) {                   // f[i] trúng đòn m của f[o]; trả về 1 nếu trúng, 2 nếu đỡ được
     const f = S.f[i], g = S.f[o];
     if (f.inv > 0 || f.st === 'down' || f.st === 'dead' || f.st === 'cine') return 0;
-    const dir = f.x >= g.x ? 1 : -1;
-    if (f.st === 'block' && f.d === -dir) {
+    if (m.vat && f.st === 'dash') return 0;         // đòn tóm: đỡ không được, phải lướt hoặc đánh chặn
+    const dir = f.x >= g.x ? 1 : -1, ch = g.ch, U = mv === 'n1' || mv === 'n2'; let no = 1, choang = 0;
+    if (ch === 'cinder' && mv === 'a3' && g.no >= 5) { m = { ...m, brk: 1 }; no = 1.8; g.no = 0; ev.push({ k: 'rieng', i: o }); }
+    if (f.st === 'block' && f.d === -dir && !m.vat) {
       if (m.brk) {                                  // I phá đỡ: không ăn trọn chiêu nhưng đối thủ loạng choạng, người đánh rảnh tay trước
-        const pd = Math.max(1, Math.round(45 * S.dm)); f.hp = Math.max(1, f.hp - pd); go(f, 'hit'); f.stun = 30; f.kd = 0; f.hd = 0; f.vx = dir * 7; f.cn = 1; g.t = Math.max(g.t, m.d - 12); g.vx = 0;
+        const pd = Math.max(1, Math.round(45 * S.dm)); f.hp = Math.max(1, f.hp - pd); go(f, 'hit'); f.stun = 30; f.kd = 0; f.hd = 0; f.vx = dir * 7; f.cn = 1; if (m.d) { g.t = Math.max(g.t, m.d - 12); g.vx = 0; }
         S.fz = 6; ev.push({ k: 'break', i, o, dm: pd }); return 2;
       }
       const chip = Math.max(1, Math.round((m.chip || (m.dm || 30) * .12) * S.dm));
       f.hp = Math.max(1, f.hp - chip); f.vx = dir * (m.kb || 8) * .8; f.stun = 10; f.t = 0;
       S.fz = 3; ev.push({ k: 'guard', i, o, dm: chip }); return 2;
     }
+    if (m.cine && (g.st === 'hit' || g.st === 'down' || g.st === 'dead')) m = { dm: 80, kb: 10, st: 28, up: 9 };   // đạn I tới nơi nhưng người bắn đã bị đánh: chỉ còn là một cú thường
     if (m.cine) {
-      S.cine = { o, k: m.cine, t: 0, x: g.x, d: dir, vx: (f.x - g.x) * dir, vy: f.y }; f.hd = g.hd = 0; g.d = dir; f.d = -dir;
+      let b = 0; if (m.cine === 'c' && g.no) { b = ch === 'selina' ? g.no * 18 : ch === 'hurri' ? g.no * 7 : ch === 'levi' ? 40 : 0; if (b || ch === 'vexor') g.no = 0; }
+      S.cine = { o, k: m.cine, t: 0, x: g.x, d: dir, vx: (f.x - g.x) * dir, vy: f.y, b }; f.hd = g.hd = 0; g.d = dir; f.d = -dir;
       go(g, 'cine'); go(f, 'cine'); f.vx = f.vy = g.vx = g.vy = 0; g.y = 0; S.pr = [];
       ev.push({ k: 'cine', i, o, c: m.cine }); return 1;
     }
@@ -102,8 +117,19 @@
     }
     if (f.st === 'hit' && f.cn >= 9) return 0;      // chuỗi tối đa 9 cú, không khóa đối thủ mãi
     f.cn = f.st === 'hit' ? f.cn + 1 : 1; f.hd = 0;
-    const dm = Math.max(1, Math.round(Math.max(6, m.dm * (f.cn > 6 ? .5 : f.cn > 3 ? .7 : 1)) * S.dm));
-    f.hp = Math.max(0, f.hp - dm); f.d = -dir; f.vx = dir * m.kb; f.stun = m.st;
+    if (ch === 'macda') { if (U && g.no >= 4) { no = 1.5; g.no = 0; ev.push({ k: 'rieng', i: o }); } else if (U || mv === 'a3' || mv === 'l1') g.no++; if (g.no > 4) g.no = 4; }
+    else if (ch === 'selina') { if (U && g.no < 3) g.no++; }
+    else if (ch === 'yeti') { if (++g.no >= 4) { g.no = 0; f.cham = 180; ev.push({ k: 'rieng', i: o }); } }
+    else if (ch === 'nyxaria') { if (abs(f.x - g.x) > 190) g.en = Math.min(EN, g.en + 8); if (U) f.dot = 120; }
+    else if (ch === 'richter') { if (mv === 'n1') f.cham = 150; }
+    else if (ch === 'ariael') { if (++g.no >= 6) { g.no = 0; no = 1 + 55 / m.dm; ev.push({ k: 'rieng', i: o }); } }
+    else if (ch === 'hurri') { if (mv === 'l1' && g.no) { no = 1 + g.no * 8 / m.dm; g.no = 0; ev.push({ k: 'rieng', i: o }); } else if (g.no < 6) g.no++; }
+    else if (ch === 'caelor') { if (U || mv === 'a3' || mv === 'da') if (++g.no >= 3) { g.no = 0; choang = 14; no = 1.3; ev.push({ k: 'rieng', i: o }); } }
+    else if (ch === 'cinder') { if (no === 1 && g.no < 5) g.no++; }
+    else if (ch === 'volhaad') { if (m.up && ++g.no >= 3) { g.no = 0; g.hp = Math.min(S.hpm, g.hp + Math.round(S.hpm * .06)); ev.push({ k: 'rieng', i: o }); } }
+    else if (ch === 'levi') { if (U) g.no = 1; } else if (ch === 'vexor') { if (mv === 'n1') g.no = 1; }
+    const dm = Math.max(1, Math.round(Math.max(6, no * m.dm * (f.cn > 6 ? .5 : f.cn > 3 ? .7 : 1)) * S.dm));
+    f.hp = Math.max(0, f.hp - dm); f.d = -dir; f.vx = dir * m.kb; f.stun = m.st + choang;
     go(f, 'hit'); f.kd = 0;
     if (m.up || f.y > 0 || f.hp <= 0) { f.vy = m.up || 7; f.y = Math.max(f.y, 1); f.kd = 1; }
     g.en = Math.min(EN, g.en + (m.en || 0));   // chỉ đánh trúng mới tăng năng lượng
@@ -114,7 +140,7 @@
   function stepCine(S, ev) {
     const c = S.cine, a = S.f[c.o], v = S.f[1 - c.o], q = CINE[a.ch][c.k];
     c.t++; a.t++; v.t++;
-    for (const [t, dm0] of q.hit) if (c.t === t) { const dm = Math.max(1, Math.round(dm0 * S.dm)); v.hp = Math.max(0, v.hp - dm); ev.push({ k: 'chit', i: 1 - c.o, o: c.o, dm, c: c.k, last: t === q.hit[q.hit.length - 1][0] ? 1 : 0 }); }
+    for (const [t, dm0] of q.hit) if (c.t === t) { const cuoi = t === q.hit[q.hit.length - 1][0], dm = Math.max(1, Math.round((dm0 + (cuoi ? c.b : 0)) * S.dm)); v.hp = Math.max(0, v.hp - dm); ev.push({ k: 'chit', i: 1 - c.o, o: c.o, dm, c: c.k, last: cuoi ? 1 : 0 }); }
     if (c.t < q.d) return;
     const x = Math.max(-WALL, Math.min(WALL, c.x + c.d * q.x));
     v.x = x; v.y = 0; a.x = Math.max(-WALL, Math.min(WALL, c.x)); a.y = 0;
@@ -128,10 +154,11 @@
     f.d = g.x >= f.x ? 1 : -1;
     if (!attack(f, k)) { ev.push({ k: 'noen', i }); return; }
     const m = MOVES[f.ch][f.mv]; ev.push({ k: 'move', i, m: f.mv, n: 1 });
-    if (g.st === 'hit' && g.cn < 9) g.hd = m.s + 6 + (m.shot ? Math.ceil(abs(g.x - f.x) / m.shot.v) : m.go ? 10 : 0);
+    if (g.st === 'hit' && g.cn < 9) g.hd = m.s + 6 + (m.shot ? (m.shot.v ? Math.ceil(abs(g.x - f.x) / m.shot.v) : 4) : m.go ? 10 : 0);
   }
   function stepF(S, i, inp, ev) {
-    const f = S.f[i], g = S.f[1 - i], [run, back] = SPEED[f.ch];
+    const f = S.f[i], g = S.f[1 - i], tl = f.cham > 0 ? .58 : 1, run = SPEED[f.ch][0] * tl, back = SPEED[f.ch][1] * tl;
+    if (f.cham > 0) f.cham--; if (f.dot > 0) { f.dot--; if (f.dot % 20 === 0 && f.hp > 1) f.hp = Math.max(1, f.hp - Math.max(1, Math.round(5 * S.dm))); }
     f.t++; if (f.inv > 0) f.inv--; if (f.cd > 0) f.cd--;
     wantMove(f, inp);
     if (S.over && f.st !== 'dead' && f.st !== 'hit' && f.st !== 'down' && f.y === 0) { if (f.st !== 'win') go(f, 'win'); f.vx = 0; f.pv = inp; return; }
@@ -142,7 +169,7 @@
       if (f.st === 'block' && f.stun > 0) { f.stun--; f.vx *= .82; }
       else if (f.bf === 'dash' && f.cd <= 0) {
         const dir = inp & L ? -1 : inp & R ? 1 : f.d;
-        if (f.st !== 'jump' || !f.air) { if (f.st === 'jump') { f.air = 1; f.vy = 2; } go(f, 'dash'); f.vx = dir * 17; f.kd = dir === f.d ? 0 : 1; f.cd = 26; f.bf = 0; f.bt = 0; ev.push({ k: 'dash', i }); }
+        if (f.st !== 'jump' || !f.air) { if (f.st === 'jump') { f.air = 1; f.vy = 2; } go(f, 'dash'); f.vx = dir * 17; f.kd = dir === f.d ? 0 : 1; f.cd = f.ch === 'zhalech' ? 18 : 26; f.bf = 0; f.bt = 0; ev.push({ k: 'dash', i }); }
       } else if (f.bf && f.bf !== 'dash') {
         const k = f.bf;
         if (f.st === 'jump') { if (k === 'a1') { go(f, 'atk', 'ja'); f.bf = 0; f.bt = 0; } }
@@ -160,10 +187,12 @@
       else if (f.t > 4 && f.bf && f.bf !== 'dash' && f.y <= 0) { const k = f.bf === 'a1' && !f.kd ? 'da' : f.bf; f.d = g.x >= f.x ? 1 : -1; if (attack(f, k)) ev.push({ k: 'move', i, m: f.mv }); else ev.push({ k: 'noen', i }); f.bf = 0; f.bt = 0; }
     } else if (m) {
       if (m.go && f.t >= m.go[0] && f.t <= m.go[1] && !(f.hit && f.mv !== 'c')) f.vx = (g.x - f.x) * f.d < 125 ? 0 : f.d * m.go[2]; else if (f.y <= 0) f.vx *= .72;
-      if (m.shot && f.t === m.s) { S.pr.push({ id: ++S.n, o: i, ch: f.ch, mv: f.mv, x: f.x + f.d * 90, y: m.shot.y, v: f.d * m.shot.v, t: 0 }); ev.push({ k: 'shot', i }); }
+      if (m.lui && f.t >= m.lui[0] && f.t <= m.lui[1]) f.vx = -f.d * m.lui[2];
+      if (m.tp && f.t === m.tp[0] && (g.x - f.x) * f.d < m.tp[1]) { const nx = g.x + f.d * 120; if (nx <= WALL && nx >= -WALL) { f.x = nx; f.d = -f.d; } else f.x = g.x - f.d * 120; f.vx = 0; }
+      if (m.shot && f.t === m.s) { const gan = !m.shot.v && (g.x - f.x) * f.d > 60 && (g.x - f.x) * f.d < (g.st === 'hit' ? 420 : m.shot.dx); S.pr.push({ id: ++S.n, o: i, ch: f.ch, mv: f.mv, x: gan ? g.x : f.x + f.d * (m.shot.dx || 90), dd: f.d, y: m.shot.y, v: f.d * m.shot.v, t: 0 }); ev.push({ k: 'shot', i }); }
       if (m.rx && !f.hit && f.t >= m.s && f.t <= m.e) {
         const dx = (g.x - f.x) * f.d, y0 = f.y + m.h[0], y1 = f.y + m.h[1];
-        if (dx > -40 && dx < m.rx && g.y + 300 > y0 && g.y < y1) { const r = hurt(S, 1 - i, i, m, ev); if (r) f.hit = r; if (S.cine) return; }
+        if (dx > -40 && dx < (f.ch === 'vexor' && f.mv === 'c' && f.no ? 1200 : m.rx) && g.y + 300 > y0 && g.y < y1) { const r = hurt(S, 1 - i, i, m, ev, f.mv); if (r) f.hit = r; if (S.cine) return; }
       }
       if (f.hit === 1 && f.t >= m.e + 2 && f.y <= 0 && (f.mv === 'a1' || f.mv === 'a2') && f.bf === 'l1') noi(S, i, 'l1', ev);
       else if (f.hit === 1 && f.mv === 'l1' && f.t >= m.e + 1 && inp & U && f.y <= 0) { go(f, 'jump'); f.vy = 18; f.y = 1; f.air = 0; f.vx = f.d * run; ev.push({ k: 'jump', i }); }
@@ -206,17 +235,18 @@
       const s = MOVES[p.ch][p.mv].shot, i = 1 - p.o, f = S.f[i];
       if (p.t > s.life || abs(p.x) > WALL + 200) { p.dead = 1; continue; }
       if (abs(f.x - p.x) < 40 + s.w / 2 && f.y < p.y + s.hh && f.y + 300 > p.y - s.hh) {
-        const r = hurt(S, i, p.o, s, ev); if (r) { const w = S.f[p.o]; if (r === 1 && w.st === 'atk' && w.mv === p.mv) w.hit = 1; p.dead = 1; ev.push({ k: 'burst', x: p.x, y: p.y, ch: p.ch }); }
+        const r = hurt(S, i, p.o, s, ev, p.mv); if (S.cine) return S; if (r) { const w = S.f[p.o]; if (r === 1 && w.st === 'atk' && w.mv === p.mv) w.hit = 1; p.dead = 1; ev.push({ k: 'burst', x: p.x, y: p.y, ch: p.ch }); }
       }
     }
     for (const p of S.pr) for (const q of S.pr) if (!p.dead && !q.dead && p.o < q.o && abs(p.x - q.x) < 80) { p.dead = q.dead = 1; ev.push({ k: 'burst', x: p.x, y: p.y, ch: p.ch }); ev.push({ k: 'burst', x: q.x, y: q.y, ch: q.ch }); }
     if (S.pr.length) S.pr = S.pr.filter(p => !p.dead);
     return S;
   }
-  const sum = S => { let h = 7; for (const f of S.f) for (const v of [f.x, f.y, f.hp, f.en, f.t, f.un]) h = (Math.imul(h, 31) + Math.round(v * 8)) | 0; return h; };
+  const sum = S => { let h = 7; for (const f of S.f) for (const v of [f.x, f.y, f.hp, f.en, f.t, f.un, f.no, f.cham]) h = (Math.imul(h, 31) + Math.round(v * 8)) | 0; return h; };
 
   /* Máy: trí thông minh trung bình. Có độ trễ phản xạ, thỉnh thoảng bỏ lỡ, thua nhiều thì đánh hăng hơn. */
   /* Độ khó của máy. do: tỉ lệ đỡ, cham: nhịp phản ứng [ít nhất, thêm], nghi: tỉ lệ đứng yên, nhip: nghỉ giữa hai lần bấm, noi: tỉ lệ nối combo, chieu: tỉ lệ chịu ra I, O */
+  const xa = c => { const m = MOVES[c].c; return m.shot || m.rx > 600 || m.tp ? 1 : 0; };        // I đánh được từ xa
   const KHO = { de: { do: .2, cham: [16, 16], nghi: .42, nhip: 2.3, noi: .22, chieu: .35 }, vua: { do: .38, cham: [9, 12], nghi: .2, nhip: 1.5, noi: .5, chieu: .65 }, kho: { do: .56, cham: [5, 7], nghi: 0, nhip: 1, noi: .84, chieu: 1 } };
   function bot(i, rnd, muc) {
     const M = KHO[muc] || KHO.vua;
@@ -225,7 +255,7 @@
       const f = S.f[i], g = S.f[1 - i], dx = abs(g.x - f.x), to = g.x > f.x ? R : L, away = to === R ? L : R;
       const ti = (f.hp - g.hp) / S.hpm, hot = muc === 'de' ? (ti > .1 ? -.16 : 0) : ti < -.18 ? .16 : ti > .25 ? -.14 : 0, dung = rnd() < M.chieu;
       const U3 = dung && f.en >= EN, U2 = dung && f.en >= BAR && !save, U0 = f.en >= U1 && !save;
-      const danger = (g.st === 'atk' && dx < (g.mv[0] === 'n' ? 640 : 290)) || S.pr.some(p => p.o !== i && abs(p.x - f.x) < 260 && (p.v > 0) === (f.x > p.x));
+      const danger = (g.st === 'atk' && dx < (g.mv[0] === 'n' ? 640 : g.mv === 'c' && xa(g.ch) ? 1000 : 290)) || S.pr.some(p => p.o !== i && abs(p.x - f.x) < 260 && (p.v > 0) === (f.x > p.x));
       const key = danger ? g.st + g.mv + (S.t - g.t) : '';
       if (danger && key !== seen) { seen = key; if (rnd() < M.do + hot) { react = S.t + M.cham[0] + Math.floor(rnd() * M.cham[1]); } }
       if (react && S.t >= react) { react = 0; if (rnd() < .22 && dx > 200) { hold = U | to; till = S.t + 4; } else { hold = D; till = S.t + 16 + Math.floor(rnd() * 14); } }
@@ -242,7 +272,7 @@
         else if (f.st === 'atk' && f.hit === 1 && f.mv[0] === 'a' && rnd() < .26 * M.noi) { a = D | A; n = 4; }
         else if (f.st === 'atk' && f.hit === 1 && rnd() < M.noi) { const q = rnd(); a = U3 && q < .5 ? X : U2 && q < .4 ? C : U0 && f.mv === 'a2' && q < .4 ? B : A; n = 4; }
       } else if (dx < 420) { a = U3 && r < .2 ? X : U2 && r < .16 + hot ? C : r < .28 ? DASH | to : r < .5 && U0 ? B : r < .46 ? U | to : r < .56 ? away : to; }
-      else { a = U3 && r < .3 ? X : r < .3 && U0 ? B : r < .48 ? DASH | to : to; }
+      else { a = U3 && r < .3 ? X : U2 && xa(f.ch) && dx < 1000 && r < .2 ? C : r < .3 && U0 ? B : r < .48 ? DASH | to : to; }
       if (f.st === 'dash' && dx < 330 && r < .6) { a = A; n = 5; }
       if (a & (B | C | X)) save = rnd() < .25;
       hold = a; till = S.t + (a & (A | B | C | X | DASH) ? 3 : n);
@@ -250,6 +280,6 @@
       return out;
     };
   }
-  const api = { L, R, U, D, A, B, C, X, DASH, WALL, HP, EN, BAR, MOVES, CINE, create, clone, step, sum, bot, KHO };
+  const api = { MAXNO, L, R, U, D, A, B, C, X, DASH, WALL, HP, EN, BAR, MOVES, CINE, create, clone, step, sum, bot, KHO };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.DAU = api;
 })(typeof window !== 'undefined' ? window : globalThis);
