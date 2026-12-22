@@ -178,7 +178,7 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
 @media(max-width:480px){#picks,#tpicks{grid-template-columns:repeat(3,minmax(0,1fr))}#picks .pi,#tpicks .pi{height:76px}}
 </style><link rel="stylesheet" href="/giao-dien.css"><link rel="stylesheet" href="/nha.css"></head><body>
 <div id="bg"></div>
-<div id="aud"><button id="mute">Tắt tiếng</button><input id="vol" type="range" aria-label="Âm lượng" min="0" max="100" value="70"></div>
+<div id="aud"><button id="mute"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="so" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="cheo" d="m15.500 9.500 5 5m0-5-5 5"/></svg><span>Tắt tiếng</span></button><input id="vol" type="range" aria-label="Âm lượng" min="0" max="100" value="70"></div>
 <div id="lines"></div><div id="flash"></div><div id="vig"></div><div id="ko">K.O.!</div><div id="big"></div>
 <div class="wrap">
  <div id="stage">
@@ -284,14 +284,14 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
   <div id="onhet" hidden><div class="big2" id="onpt"></div><p id="onhg"></p><div class="hang giua"><button type="button" class="nut chinh" id="onlam2">Làm lại đề này</button><button type="button" class="nut" id="onkhac">Chọn đề khác</button></div><div id="onsai" class="dsach"></div></div></div>
 
  <div id="game" class="card hidden">
-  <div class="meta"><span id="cn"></span><span></span><span id="got"></span></div>
-  <div id="chu" hidden><i id="chuh"></i><b id="chuw"></b><span id="chur"></span></div>
-  <div class="spk-row"><button class="btn alt" id="spk">Nghe lại</button>
-  <div id="qm" hidden></div>
-  <input id="typ" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-describedby="hd"><button type="button" class="btn" id="gui">Gửi</button></div><p id="hd"></p><div id="bad" role="status"></div>
-  <p id="lydo" role="status"></p><div id="ow" class="hidden"><div class="opts" id="op"></div></div><div id="dap" hidden></div>
+  <div class="giua2"><b id="tm" aria-label="Thời gian còn lại"></b><span id="cn"></span></div>
+  <div id="bien"><div id="chu" hidden><i id="chuh"></i><b id="chuw"></b><span id="chur"></span></div><p id="lydo" role="status"></p><div id="dap" hidden></div><p id="msg"></p><p id="got"></p></div>
   <div class="pbar"><i id="pb"></i></div>
-  <div class="foot"><span id="msg"></span><span id="tm"></span></div></div>
+  <div class="dayt"><p id="hd"></p><div id="bad" role="status"></div>
+   <div class="spk-row"><button class="btn alt" id="spk" aria-label="Nghe lại"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/></svg><span>Nghe lại</span></button>
+   <div id="qm" hidden></div>
+   <input id="typ" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-describedby="hd"><button type="button" class="btn" id="gui">Gửi</button></div>
+   <div id="ow" class="hidden"><div class="opts" id="op"></div></div></div></div>
 
  <div id="tpick" class="card hidden"><h1>PHÒNG TẬP</h1><div class="sub">Chọn nhân vật rồi vào luyện tập – thử mọi chiêu trên hình nộm.</div><div id="tpicks"></div><div class="bio empty" id="tbio">Di chuột vào một nhân vật (hoặc bấm nút ⓘ) để xem tiểu sử.</div><label>Bản đồ</label><select id="tmap" style="max-width:260px;margin-right:10px"><option value="thien">Đôi Tay Thiên Thần</option><option value="duel">Quyết Đấu</option><option value="sakura">Đêm Trăng Anh Đào</option></select><button class="btn alt" id="tback">Quay lại</button></div>
 
@@ -431,7 +431,7 @@ const FH={n:120,s:105};
 
 for(let i=0;i<9;i++){const l=document.createElement('i');l.className='leaf';l.style.cssText=`left:${55+(i*37)%70}%;top:${(i*23)%55}%;animation-duration:${9+(i*7)%8}s;animation-delay:-${(i*13)%11}s;scale:${.6+(i%3)*.3}`;(i%3?$('#cam'):$('#stage')).appendChild(l)}
 function setScene(){}
-function fit(){const w=$('#stage').clientWidth;if(w)document.documentElement.style.setProperty('--k',Math.max(.2,w*.0006).toFixed(3))} // sân đang ẩn thì rộng 0: bỏ qua, kẻo nhân vật bị thu nhỏ
+function fit(){const s=$('#stage'),w=s.clientWidth,h=s.clientHeight;if(w)document.documentElement.style.setProperty('--k',Math.max(.2,Math.min(h*.0010667,w*.00084)).toFixed(3))} // sân đang ẩn thì rộng 0: bỏ qua, kẻo nhân vật bị thu nhỏ
 new ResizeObserver(fit).observe($('#stage')); // sân vừa hiện ra hoặc đổi cỡ là đo lại ngay
 addEventListener('resize',fit);fit();
 
@@ -456,7 +456,7 @@ const SND=(()=>{const buf={},pend={};
    let t=s.connect(g);if(o.pan&&a.createStereoPanner){const p=a.createStereoPanner();p.pan.value=o.pan;t=t.connect(p)}
    t.connect(o.bus||a.destination);s.start(a.currentTime+(o.delay||0));return true}catch(e){return false}};
  return{load,play,has:u=>!!buf[u]}})();
-$('#mute').onclick=()=>{muted=!muted;$('#mute').textContent=muted?'Bật tiếng':'Tắt tiếng';try{speechSynthesis.cancel()}catch(e){}try{muted&&stopClips()}catch(e){}};
+$('#mute').onclick=()=>{muted=!muted;$('#mute span').textContent=muted?'Bật tiếng':'Tắt tiếng';$('#mute').classList.toggle('im',muted);try{speechSynthesis.cancel()}catch(e){}try{muted&&stopClips()}catch(e){}};
 $('#vol').oninput=e=>vol=e.target.value/100;
 document.addEventListener('click',()=>ac(),{once:true});
 function speak(w){try{if(muted)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w),vs=speechSynthesis.getVoices();u.lang='en-US';u.rate=.8;u.volume=vol;const v=vs.find(v=>/en[-_]US/i.test(v.lang)&&/google|natural|samantha|aria|jenny/i.test(v.name))||vs.find(v=>/^en/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
@@ -499,8 +499,10 @@ const guiCfg=x=>S.emit('cfg',{n:$('#fn').value,secs:$('#fs').value,hp:$('#fh').v
 document.querySelectorAll('.cf').forEach(e=>e.onchange=()=>guiCfg());
 $('#go').onclick=()=>{ac();S.emit('start')};$('#again').onclick=()=>S.emit('again');
 // ===== lượt chơi =====
+// Bàn phím ảo mở lên khi gõ từ: chữ cần gõ và ô nhập nằm gọn trong phần màn hình còn thấy
+{const vv=window.visualViewport;if(vv){const f=()=>{const m=document.body,h=vv.height;m.style.setProperty('--vh',h+'px');m.style.setProperty('--vt',vv.offsetTop+'px');m.classList.toggle('gophim',m.dataset.man==='game'&&document.activeElement===$('#typ')&&h<innerHeight*.78)};vv.addEventListener('resize',f);vv.addEventListener('scroll',f);document.addEventListener('focusout',()=>setTimeout(f,60))}}
 S.on('q',q=>{
-  cur=q;locked=false;stage=1;typed='';reset();show('game');setScene(q.i);
+  cur=q;locked=false;stage=1;typed='';reset();$('#bien').classList.remove('lui');show('game');setScene(q.i);
   $('#cn').textContent='Lượt '+(q.i+1)+' / '+q.n;$('#got').textContent='';$('#msg').textContent='';
   const go=q.kieu!=='listen'&&q.kieu!=='read',nn=q.lang==='zh'||q.lang==='ja';   // go: phải gõ từ trước khi chọn nghĩa
   $('#typ').classList.toggle('hidden',!go);$('#typ').disabled=false;$('#typ').value='';$('#ow').classList.toggle('hidden',go);
@@ -528,8 +530,8 @@ function docTu(q,cham){try{if(muted&&!q.on)return;const G=GIONG[q.lang||'en']||G
   if(!v&&vs.length&&q.lang!=='en'){if(q.khong)q.khong(G[4]);if(q===cur&&stage<3){$('#bad').textContent='Máy này chưa có giọng đọc '+G[4]+'. Cài thêm giọng trong phần Chuyển văn bản thành giọng nói của máy nhé.';if(q.kieu==='listen')hienChu({...q,r:''},1)}return}
   speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(q.s||q.w);u.lang=v?v.lang.replace('_','-'):G[0];if(v)u.voice=v;u.rate=cham||(q.lang==='en'?.8:.75);u.volume=q.on?Math.max(vol,.5):vol;speechSynthesis.speak(u)}catch(e){}}
 try{speechSynthesis.getVoices();addEventListener('pointerdown',()=>{try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{once:true})}catch(e){} // iPhone chỉ cho đọc sau khi người chơi đã chạm
-function hienDap(o){$('#op').textContent='';o.forEach((m,k)=>{const b=document.createElement('button');b.className='opt';b.innerHTML='<b>'+(k+1)+'</b><span></span>';b.lastChild.textContent=m;b.onclick=()=>choose(k);$('#op').appendChild(b)})}
-function tick(){const l=Math.max(0,endT-Date.now()),s=l/1000;$('#tm').textContent='0:'+(s<10?'0':'')+s.toFixed(1);$('#pb').style.width=l/((cur.tot||cur.secs)*1000)*100+'%';
+function hienDap(o){$('#op').textContent='';$('#op').classList.toggle('dai',Math.max(...o.map(x=>x.length))>30);o.forEach((m,k)=>{const b=document.createElement('button');b.className='opt';b.innerHTML='<b>'+(k+1)+'</b><span></span>';b.lastChild.textContent=m;b.onclick=()=>choose(k);$('#op').appendChild(b)})}
+function tick(){const l=Math.max(0,endT-Date.now()),s=l/1000;$('#tm').textContent=s<10?s.toFixed(1):Math.ceil(s);$('#tm').classList.toggle('gap',s<4);$('#pb').style.width=l/((cur.tot||cur.secs)*1000)*100+'%';
   if(!l){clearInterval(tmr);if(!locked){locked=true;S.emit('ans',{i:cur.i,t:stage===1?$('#typ').value:typed,k:-1,g:stage===1&&daSai})}}}
 function confirmType(){if(stage!==1||locked||!$('#typ').value.trim())return;const q=cur,t=$('#typ').value;let tries=0;
   const send=()=>{if(q!==cur||stage!==1||locked)return;let got=0;const rt=setTimeout(()=>{if(!got&&++tries<4)send()},1200);
@@ -877,11 +879,11 @@ S.on('res',async r=>{
   const bs=document.querySelectorAll('#op .opt');bs[r.c]&&bs[r.c].classList.add('ok');$('#bad').textContent='';
   const sp=r.sp[me],mn=r.mn[me];
   const fm=v=>(v/1000).toFixed(1)+'s',df=Math.abs(r.tl[0]-r.tl[1]);
-  const who=r.atk<0?'Hòa thời gian hoặc không ai đúng.':r.atk===me?'Bạn nhanh hơn '+fm(df)+' → gây '+r.dmg+' sát thương.'+(r.ult?' Liên kích!':''):'Đối thủ nhanh hơn '+fm(df)+' → bạn mất '+r.dmg+' máu.'+(r.ult?' Liên kích!':'');
+  const who=r.atk<0?'Hòa thời gian hoặc không ai đúng.':r.atk===me?'Nhanh hơn đối thủ '+fm(df)+', gây '+r.dmg+' sát thương.'+(r.ult?' Liên kích!':''):'Đối thủ nhanh hơn '+fm(df)+', bạn mất '+r.dmg+' máu.'+(r.ult?' Liên kích!':'');
   {const d=$('#dap');d.hidden=false;d.innerHTML='<b></b><span></span><i></i>';d.children[0].textContent=r.w;d.children[0].lang=r.lang||'en';d.children[1].textContent=r.lang==='en'&&r.r?'/'+r.r+'/':r.r||'';d.children[2].textContent=r.m||'';d.classList.toggle('np',!!r.dang);if(r.dang==='dung'){const v=document.createElement('p');v.lang=r.lang;v.append('Ví dụ: ');const s=document.createElement('span');r.lang==='en'?s.textContent=r.vd:veCau(s,r.vd);v.append(s);d.append(v)}else if(r.dang==='dich'){if(r.f)veCau(d.children[0],r.f);const v=document.createElement('p');v.textContent='Ngữ pháp: '+r.ten;d.append(v)}$('#chu').hidden=true;$('#typ').blur()}
   {const go=cur&&cur.kieu==='type',k=(r.kq||[])[me]||'dung',e=$('#lydo');e.className=k==='dung'?'dung':k.startsWith('chua')?'cham':'sai';$('#hd').textContent='';$('#gui').classList.add('hidden');
    e.textContent={dung:'Đúng rồi',saigo:'Bạn gõ sai từ này',chuago:'Hết giờ, bạn chưa gõ xong',saichon:go?'Gõ đúng nhưng chọn sai nghĩa':r.dang==='dung'?'Bạn chọn sai cách dùng':'Bạn chọn sai nghĩa',chuachon:go?'Gõ đúng, nhưng hết giờ trước khi chọn nghĩa':'Hết giờ, bạn chưa kịp chọn'}[k]}
-  $('#msg').textContent='Thời gian còn lại: bạn '+fm(r.tl[me])+' – đối thủ '+fm(r.tl[1-me])+'. '+who;
+  $('#msg').textContent=who;$('#got').textContent='';$('#bien').classList.toggle('lui',!!r.fatal);
   [0,1].forEach(i=>{if(!r.evo[i])setStk(i,r.sk[i],r.lv[i],r.cs[i])});
   const rs=RS={r,done:0};
   if(document.hidden)return settleRound(); // tab đang ẩn: không diễn muộn, nhảy thẳng tới kết quả
@@ -1755,7 +1757,7 @@ const lfPlay=(a,t,r,kind)=>{const c=F(a),two=lvs[a]>1;   // dạng nào chỉ d�
 // ---------- bản đồ ----------
 const MAPS={thien:'/sprites/maps/thien-than.webp?v=667f0277',duel:MAP,sakura:toBlob("/sprites/maps/sakura.jpg?v=2d435cdd")};
 let mapId='',hoaRoi=null; // hoaRoi: lớp cánh hoa vẽ bằng code (canh-hoa.js), nằm sau nhân vật và chiêu
-function setMap(id){if(!MAPS[id])id='duel';if(id===mapId)return;mapId=id;$('#cam').style.background='url('+MAPS[id]+') center/100% 100% no-repeat';$('#stage').classList.toggle('sakura',id==='sakura');hoaRoi=hoaRoi||CanhHoa.lop($('#cam'));hoaRoi(id==='sakura'||id==='thien');$('#stage').classList.toggle('cohoa',id!=='duel')}
+function setMap(id){if(!MAPS[id])id='duel';if(id===mapId)return;mapId=id;$('#cam').style.background='url('+MAPS[id]+') center bottom/cover no-repeat';document.body.style.setProperty('--bd','url('+MAPS[id]+')');$('#stage').classList.toggle('sakura',id==='sakura');hoaRoi=hoaRoi||CanhHoa.lop($('#cam'));hoaRoi(id==='sakura'||id==='thien');$('#stage').classList.toggle('cohoa',id!=='duel')}
 $('#tmap').onchange=e=>setMap(e.target.value);
 </script>
 <script>
