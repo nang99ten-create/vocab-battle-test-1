@@ -58,6 +58,7 @@ const hoc={};
 for(const [d,p] of [['hoc',''],['ngu-phap','np/'],['on-tap','on/'],['gan','gan/']]){const D=path.join(DIR,d);if(fs.existsSync(D))for(const f of fs.readdirSync(D))if(f.endsWith('.txt'))hoc[p+f]=fs.readFileSync(path.join(D,f),'utf8')}
 // Trang Tự học tính bài ngay trên máy người chơi: gửi kho của 1 cấp độ và phần luật chấm từ dùng chung với máy chủ
 const khoCap=k=>JSON.stringify(Object.fromEntries(['','np/','on/','gan/'].map(p=>[p+k+'.txt',hoc[p+k+'.txt']||''])));
+app.get('/kho/muc-luc.json',(q,r)=>r.set('Cache-Control','no-cache').type('json').send(JSON.stringify(G.mucLuc())));
 app.get('/kho/:k.json',(q,r)=>/^(en|zh|ja)-[a-z0-9]{1,3}$/.test(q.params.k)&&hoc[q.params.k+'.txt']?r.set('Cache-Control','no-cache').type('json').send(khoCap(q.params.k)):r.status(404).end());
 app.get('/tu-vung-web.js',(q,r)=>r.set('Cache-Control','no-cache').type('js').send('(function(){var module={exports:{}};'+fs.readFileSync(path.join(__dirname,'tu-vung.js'),'utf8')+'\nwindow.TV=module.exports})();'));
 const {makeDau}=require('./dau-phong');

@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Đấu trí từ vựng - Quyết đấu</title>
-<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="manifest" href="/manifest.webmanifest"><link rel="preload" as="image" href="/sprites/nha/vuon.webp"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#140d1f">
 <style>
@@ -189,29 +189,36 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
  </div>
 
 <div id="nen" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+ <header id="dtr"><h1>Đấu Trí Từ Vựng</h1><nav id="dh" aria-label="Các mục chính"><button type="button" data-m="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>Trang chủ</button><button type="button" data-m="th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9.5 4.4 6.5 4 3.5 4.5V19c3-.5 6-.1 8.5 1.5 2.5-1.6 5.5-2 8.5-1.5V4.5C17.500 4 14.500 4.400 12 6zM12 6v14.500"/></svg>Tự học</button><button type="button" data-m="tdau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l9 10.500M19 4h-3L7 14.500M4.500 14l5.500 5M19.500 14 14 19M4 20l3-3M20 20l-3-3"/></svg>Thi đấu</button><button type="button" data-m="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14a8 8 0 0 1 16 0M4 14v4.500h3.500V14zM20 14v4.500h-3.500V14z"/></svg>Ôn tập</button><button type="button" data-m="tien"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6.500 20v-6M12 20V8M17.500 20V4"/></svg>Tiến độ</button></nav><button class="nut" id="tkbtn">Đăng nhập</button></header>
  <div id="home">
-  <header class="dautrang"><h1>Đấu Trí Từ Vựng</h1><button class="nut" id="tkbtn">Đăng nhập</button></header>
   <section class="san" aria-label="Người chơi"><span class="den d1"></span><span class="den d2"></span>
    <button type="button" id="nvbtn" aria-label="Đổi ảnh đại diện"><img id="nvimg" alt=""></button>
    <div class="hoso"><div class="tenn"><span class="mat" id="mat"></span><input id="nm" maxlength="14" placeholder="Nhập tên của bạn" autocomplete="nickname" aria-label="Tên trong trận"></div>
     <p id="capn"></p><div class="xp"><i id="xpb"></i></div><p id="xpt"></p></div>
    <dl class="so3"><div><dt>Từ đã thuộc</dt><dd id="stu">0</dd></div><div><dt id="sptn">Hoàn thành</dt><dd id="spt">0%</dd></div><div><dt>Sao</dt><dd id="ssao">0</dd></div></dl></section>
   <button class="nut chinh" id="join">Vào phòng</button>
-  <section class="the tuhoc" aria-label="Tự học"><div><h2>Tự học</h2><p id="thtt">Mỗi ngày một ít từ và ngữ pháp, máy nhắc ôn đúng lúc sắp quên.</p><ul id="thsl" hidden></ul></div><button class="nut chinh" id="thmo">Học hôm nay</button></section>
-  <div class="cua">
-   <article class="cuaso tv"><img src="/sprites/nha/tu-vung.webp?v=2" alt="" width="758" height="857"><div><h2>Đấu từ vựng</h2><p>Trả lời đúng và nhanh hơn thì được ra chiêu.</p>
-    <div class="hang"><button class="nut" id="solo">Chơi với máy</button><button class="nut" id="create">Đấu với bạn</button></div></div></article>
-   <article class="cuaso dk"><img src="/sprites/dau/dung-levi.webp" alt="" class="a" width="320" height="496"><img src="/sprites/dau/dung-vexor.webp" alt="" class="b" width="349" height="640"><div><h2>Đối kháng</h2><p>Đánh trực tiếp. Bản thử: Levi đấu Vexor.</p>
-    <div class="hang"><a class="nut chinh" href="/doi-khang.html">Vào sân đấu</a></div></div></article>
-  </div>
-  <form id="vaoma"><label for="mavao">Có mã phòng bạn gửi?</label><div><input id="mavao" maxlength="6" placeholder="Ví dụ k3x9a" autocomplete="off" autocapitalize="off"><button class="nut">Vào</button></div></form>
+  <div class="trang">
+  <section class="the homnay" aria-label="Học hôm nay"><div class="thk"><h2>Học hôm nay</h2><button type="button" class="chu" id="ngdoi">Chọn ngôn ngữ</button></div><div id="hnds"></div></section>
+  <div class="loi2t"><button type="button" class="oto tv" id="qua"><img src="/sprites/nha/tu-vung-nho.webp" alt="" width="520" height="588"><span><b>Đấu từ vựng</b>Với máy hoặc với bạn</span></button><a class="oto dk" href="/doi-khang.html"><img src="/sprites/dau/dung-levi.webp" alt="" class="a" width="320" height="496"><img src="/sprites/dau/dung-vexor.webp" alt="" class="b" width="349" height="640"><span><b>Đối kháng</b>Levi đấu Vexor</span></a></div>
   <div class="hai">
    <section class="the" aria-label="Nhiệm vụ hôm nay"><h2>Nhiệm vụ hôm nay</h2><ul id="nv"></ul></section>
    <section class="the diem" aria-label="Điểm danh"><div class="lua"><b id="chuoi">0</b><span>ngày học<br>liên tiếp</span></div><ol id="tuan"></ol><button class="nut" id="ddanh">Điểm danh hôm nay</button><p id="ddghi"></p></section>
   </div>
-  <section class="the ontap"><div><h2>Ôn tập</h2><p>Mỗi cấp độ có 3 đề, mỗi đề 45 câu nghe. Làm một mình, không tính giờ.</p></div><button class="nut" id="onmo">Chọn đề ôn</button></section>
-  <nav class="phu"><button id="tbtn">Phòng tập xem chiêu</button><button data-d="dStory">Chuyện gì đã xảy ra?</button><button data-d="dAbout">Về chúng tôi</button></nav>
+  </div>
+  <nav class="phu"><button data-d="dStory">Chuyện gì đã xảy ra?</button><button data-d="dAbout">Về chúng tôi</button></nav>
  </div>
+ <div id="tdau" class="hidden">
+  <div class="cua">
+   <article class="cuaso tv"><img src="/sprites/nha/tu-vung-nho.webp" alt="" loading="lazy" width="520" height="588"><div><h2>Đấu từ vựng</h2><p>Trả lời đúng và nhanh hơn thì được ra chiêu.</p>
+    <div class="hang"><button class="nut chinh" id="solo">Chơi với máy</button><button class="nut" id="create">Đấu với bạn</button></div></div></article>
+   <article class="cuaso dk"><img src="/sprites/dau/dung-levi.webp" alt="" loading="lazy" class="a" width="320" height="496"><img src="/sprites/dau/dung-vexor.webp" alt="" loading="lazy" class="b" width="349" height="640"><div><h2>Đối kháng</h2><p>Đánh trực tiếp. Bản thử: Levi đấu Vexor.</p>
+    <div class="hang"><a class="nut chinh" href="/doi-khang.html">Vào sân đấu</a></div></div></article>
+  </div>
+  <form id="vaoma"><label for="mavao">Có mã phòng bạn gửi?</label><div><input id="mavao" maxlength="6" placeholder="Ví dụ k3x9a" autocomplete="off" autocapitalize="off"><button class="nut">Vào</button></div></form>
+  <section class="the ontap"><div><h2>Phòng tập</h2><p>Xem thử mọi chiêu của từng nhân vật trên hình nộm.</p></div><button class="nut" id="tbtn">Vào phòng tập</button></section>
+ </div>
+ <div id="tien" class="hidden"></div>
+ <dialog class="infod" id="dNg"><button class="x" aria-label="Đóng">✕</button><h2>Bạn muốn học tiếng gì?</h2><p class="sub">Chọn được một, hai hoặc cả ba. Trang chủ, nhiệm vụ, Tự học và Ôn tập chỉ hiện những tiếng bạn chọn.</p><div id="ngds"></div><p class="loi" id="ngl" role="alert"></p><button type="button" class="nut chinh to" id="ngluu">Lưu lựa chọn</button></dialog>
  <dialog class="infod" id="dAv"><button class="x" aria-label="Đóng">✕</button><h2>Chọn ảnh đại diện</h2><div id="avs"></div></dialog>
  <dialog class="infod" id="dTk"><button class="x" aria-label="Đóng">✕</button>
   <form id="tkf"><h2 id="tkt">Đăng nhập</h2><div class="chia" id="tkc"><button type="button" data-v="vao" aria-pressed="true">Đăng nhập</button><button type="button" data-v="moi" aria-pressed="false">Tạo tài khoản</button></div>
@@ -256,6 +263,7 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
 
  <div id="th" class="card hidden"><div class="dautrang"><h1 id="tht">Tự học</h1><button class="nut" id="thve">Quay về</button></div>
   <p class="nho" id="thdb" role="status"></p>
+  <div id="thng" class="chia" hidden></div>
   <nav id="thtab" class="chia" aria-label="Tự học"><button type="button" data-v="nay">Hôm nay</button><button type="button" data-v="so">Sổ từ</button><button type="button" data-v="loi">Sổ lỗi</button><button type="button" data-v="tke">Thống kê</button></nav>
   <div id="thv"></div></div>
  <dialog class="infod" id="dTh"><button class="x" aria-label="Đóng">✕</button><div id="dThn"></div></dialog>
@@ -406,7 +414,7 @@ let chs=[0,1],lvs=[1,1];
 const F=i=>CHS[chs[i]].F[lvs[i]-1];
 const spr=f=>`<img src="${SPR[f.img]}" alt="" draggable="false" style="--w:${f.w}">`;
 function setChar(i,ch,lv){chs[i]=ch;lvs[i]=lv||1;const f=F(i),holder=$('#c'+i+' .in');holder.innerHTML=spr(f);$('#c'+i).style.setProperty('--a',f.c2+'cc')}
-setChar(0,0);setChar(1,1);
+if(location.search.includes('room=')){setChar(0,0);setChar(1,1)} // trang chủ không hiện sân đấu: khỏi tải 2 ảnh này, vào trận mới dựng (leaveHome)
 const RL=()=>(room&&room.rules)||{evoAt:5,evoMult:1.25,comboAt:3},CS=[0,0];
 function setStk(i,sk,lv,cs){if(cs!==undefined)CS[i]=cs;const e=$('#s'+i);if(!e)return;const R=RL(),c=CS[i];e.classList.toggle('ev',lv>=2);
   const bar=(n,m)=>'●'.repeat(Math.min(n,m))+'○'.repeat(Math.max(0,m-n));
@@ -466,7 +474,7 @@ S.on('connect',()=>{const code=room&&room.code!=='train'?room.code:(want&&sessio
 S.on('rejoinFail',()=>{if(!room&&want&&sessionStorage.vbroom===want&&!S._again){S._again=1;return setTimeout(()=>S.emit('rejoin',{code:want,tok:TOK}),1500)}if(room&&room.code!=='train'&&room.state!=='lobby'){room=null;show('home');homeScene();alert('Bạn mất kết nối quá lâu nên trận đấu đã kết thúc.')}});
 S.on('peerOff',v=>{const m=$('#msg');if(m)m.textContent=v?'⚠️ Đối thủ mất kết nối, đang chờ quay lại (tối đa 20 giây)…':''});
 S.on('err',m=>alert(m));
-function show(id){['home','lobby','game','end','tpick','train','on','th'].forEach(x=>$('#'+x).classList.toggle('hidden',x!==id))}
+function show(id){['home','lobby','game','end','tpick','train','on','th','tdau','tien'].forEach(x=>$('#'+x).classList.toggle('hidden',x!==id));document.body.dataset.man=id;document.querySelectorAll('#dh button').forEach(b=>{if(b.dataset.m===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')})}
 function setHp(i,v,m){const e=$('#h'+i);e.style.width=Math.max(0,v/m*100)+'%';e.classList.toggle('low',v/m<.3);$('#t'+i).textContent=v+' / '+m}
 function reset(){try{stopClips()}catch(e){}abortFin();document.querySelectorAll('.in').forEach(e=>{e.style.visibility='';e.style.opacity='';if(e._vn){e._vn.cancel();e._vn=null}});document.querySelectorAll('#fx img').forEach(e=>e.remove());['#c0','#c1','#cam'].forEach(s=>$(s).getAnimations({subtree:true}).forEach(a=>{if(!(window.CSSAnimation&&a instanceof CSSAnimation))a.cancel()}));document.querySelectorAll('.dz-clock,.yt-floor,.tt-floor').forEach(e=>e.remove());['#c0','#c1'].forEach(s=>{const e=$(s);e.classList.remove('down');e.style.opacity='';const n=e.querySelector('.in');if(n){n.style.filter='';n.style.opacity='';n.style.visibility=''}});document.body.classList.remove('slow','ult');['#c0','#c1'].forEach(x=>$(x).classList.remove('cast','charge'));$('#c1').classList.remove('charge')}
 S.on('room',r=>{
@@ -529,6 +537,7 @@ function confirmType(){if(stage!==1||locked||!$('#typ').value.trim())return;cons
     hienDap(x.o);$('#typ').blur()});};send()}
 function choose(k){if(stage!==2||locked)return;locked=true;S.emit('ans',{i:cur.i,t:typed,k});document.querySelectorAll('#op .opt')[k].classList.add('sel');SFX.ok();if(cur.kieu==='read'&&!cur.dang)docTu(cur)}
 $('#gui').onclick=confirmType;
+addEventListener('keydown',e=>{if(stage===2&&!locked&&cur&&/^[1-4]$/.test(e.key)&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)&&!$('#game').classList.contains('hidden')){const b=document.querySelectorAll('#op .opt')[e.key-1];if(b)b.click()}}); // máy tính: phím 1 đến 4
 $('#typ').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229)confirmType()}); // đang gõ bộ gõ Trung/Nhật thì Enter là để chọn chữ
 document.addEventListener('keydown',e=>{const k=+e.key;if(k>=1&&k<=4&&stage===2&&document.activeElement.tagName!=='INPUT')choose(k-1)});
 S.on('got',()=>{$('#got').textContent=(room&&room.players.some(p=>p.bot)?'Máy':'Đối thủ')+' đã trả lời'});
@@ -3070,7 +3079,7 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-<script src="/nha.js"></script><script src="/on-tap.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script>
+<script src="/nha.js"></script><script src="/on-tap.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/tien-do.js"></script>
 <script>/* gỡ bộ giữ ảnh (sw.js) đã cài trên máy người chơi hôm 21/12: ảnh lại do Render gửi như trước */
 if('serviceWorker'in navigator)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
 /* ?perf: bảng đo độ mượt (khung hình chậm, ảnh phải tải mạng) - bấm một chiêu là đo lại từ đầu */

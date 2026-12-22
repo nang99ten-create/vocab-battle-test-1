@@ -54,6 +54,7 @@ for (const [d, p] of [['hoc', ''], ['ngu-phap', 'np/'], ['on-tap', 'on/'], ['gan
 // trang Tự học: kho của từng cấp độ và luật chấm từ, chạy trên máy người chơi
 fs.mkdirSync(path.join(DIST, 'kho'), { recursive: true });
 for (const f of Object.keys(hoc)) if (!f.includes('/')) fs.writeFileSync(path.join(DIST, 'kho', f.replace('.txt', '.json')), JSON.stringify(Object.fromEntries(['', 'np/', 'on/', 'gan/'].map(p => [p + f, hoc[p + f] || '']))));
+fs.writeFileSync(path.join(DIST, 'kho', 'muc-luc.json'), JSON.stringify(require('../tu-vung').kho(hoc).mucLuc()));
 fs.writeFileSync(path.join(DIST, 'tu-vung-web.js'), '(function(){var module={exports:{}};' + fs.readFileSync(path.join(ROOT, 'tu-vung.js'), 'utf8') + '\nwindow.TV=module.exports})();');
 fs.writeFileSync(path.join(ROOT, 'worker', 'vocab-data.js'), '// Tạo tự động bởi tools/build_cf.js từ thư mục data/. Không sửa tay.\nexport default ' + JSON.stringify(vocab) + ';\nexport const HOC = ' + JSON.stringify(hoc) + ';\n');
 

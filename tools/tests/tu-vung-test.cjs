@@ -37,6 +37,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   await B('tk:ra', { tok: x.tok }); assert((await A('tk:tiep', { tok: x.tok })).het); for (let i = 0; i < 12; i++) await may()('tk:vao', { u: 'minh_01', k: 'b'.repeat(64) }); assert(/quá nhiều/.test((await may()('tk:vao', { u: 'minh_01', k })).loi));
   await wait(400); const s2 = fs.readFileSync(file, 'utf8'); assert(!s2.includes(k) && !s2.includes(x.tok), 'lộ mật khẩu hoặc mã phiên trong file'); fs.unlinkSync(file);
   assert.strictEqual(chuoi(['2026-12-20', '2026-12-21', '2026-12-22'], '2026-12-22'), 3); assert.strictEqual(chuoi(['2026-12-20', '2026-12-21'], '2026-12-22'), 2); assert.strictEqual(chuoi(['2026-12-20'], '2026-12-22'), 0); assert.strictEqual(loc(null).dung, 0);
+  const ln = loc({ ngon: ['ja', 'xx', 'zh', 'ja'], cap: { ja: 'ja-n4', zh: 'ja-n5', en: 'en-t9', la: 1 }, nv: { d: '2026-12-22', thja: 1, then: 2 } }); assert.deepStrictEqual([ln.ngon, ln.cap, ln.nv.thja, loc({}).ngon], [['zh', 'ja'], { ja: 'ja-n4' }, 1, []]);
   const lx = loc({ tu: { 'ja-n5': { a: 'abcd', b: 'abc' }, 'x y': { a: 'abcd' }, 'zh-1': { a: '<b>x' } }, av: 500, diem: '7', nv: { d: '2026-12-22', dung: 3, la: 9 } }); assert.deepStrictEqual([lx.tu, lx.av, lx.diem, lx.nv.dung, 'la' in lx.nv], [{ 'ja-n5': { a: 'abcd', b: '' }, 'zh-1': { a: '', b: '' } }, 99, 7, 3, false]);
   console.log(`đạt: ${M.length} cấp độ, ${b} bài, ${n} từ, ${np} câu ngữ pháp, ${on} câu ôn`); process.exit(0);
 })().catch(e => { console.error(e); process.exit(1); });

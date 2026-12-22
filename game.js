@@ -134,6 +134,6 @@ function drop(r,p){if(R[r.code]!==r)return;const i=r.p.indexOf(p);if(i<0)return;
   if(r.state==='play'){r.state='end';io.to(r.code).emit('end',{w:0,wid:r.p[0].id,left:true,hp:[r.p[0].hp,0]})}
   else r.state='lobby';
   r.p[0].hp=r.cfg.hp;r.p[0].lv=1;r.p[0].sk=0;r.p[0].cs=0;bc(r)}
-return {onConnection,rooms:R};
+return {onConnection,rooms:R,mucLuc:()=>HOC.mucLuc()};
 }
 module.exports={makeGame,parse};
