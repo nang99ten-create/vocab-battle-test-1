@@ -35,7 +35,7 @@ for(const n in RCD.fx)RCF[n]={src:RCU('fx/'+n,RCD.fx[n].v),...RCD.fx[n]};
   NHOM.richter=[...new Set([...Object.values(RCP).map(f=>f.src),...Object.values(RCF).map(f=>f.src),RCH.nho])];
   CARDS[so]={src:RCP.w6.src,c1:'#ffe0a8',c2:'#c8842e',zap:'#fff3dc',title:'Sa Mạc Bách Quyền!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
-  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.rc1}" alt="" draggable="false" style="--w:${Math.round(216*RCD.nho.w/RCD.nho.h)}"></div><b>${c.n}</b><small>Không có dạng tiến hóa</small></div>`);
+  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.rc1}" alt="" draggable="false" style="--w:${Math.round(216*RCD.nho.w/RCD.nho.h)}"></div><b>${c.n}</b></div>`);
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
 })();
 // lúc đứng: thở nhẹ (ảnh tĩnh nên thêm chuyển động bằng CSS)

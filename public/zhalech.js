@@ -16,7 +16,7 @@ const ZHI=ZHP.idle, ZHnho=ZHU('nho');
  NHOM.zhalech=[ZHI.src,ZHnho,ZHP.dc07.src];
  SAU_NAP.zhalech=()=>{try{zhLoadSounds()}catch(_){};setTimeout(()=>[...Object.entries(ZHP).filter(([n])=>MID.AFR||!/\dm$/.test(n)).map(([,x])=>x.src),...Object.values(ZHF).map(x=>x.src)].forEach(s=>anhKho(s)),0)};
  CARDS[i]={src:ZHP.dc07.src,c1:'#d5afff',c2:'#7420c5',zap:'#ead4ff',title:'Hắc Kính Phá Giới!',r:.75};ganAnhThe(CARDS[i]);
- $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${i}"><div class="pi"><img class="p1" loading="lazy" src="${ZHnho}" alt="" draggable="false" style="--w:${Math.round(216*ZHD.nho.w/ZHD.nho.h)}"></div><b>Zhalech</b><small>Không có dạng tiến hóa</small></div>`);
+ $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${i}"><div class="pi"><img class="p1" loading="lazy" src="${ZHnho}" alt="" draggable="false" style="--w:${Math.round(216*ZHD.nho.w/ZHD.nho.h)}"></div><b>Zhalech</b></div>`);
  $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:i});
 })();
 const zhEase=p=>p*p*(3-2*p),zhClamp=(x,a,b)=>Math.min(b,Math.max(a,x));

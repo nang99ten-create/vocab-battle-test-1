@@ -37,7 +37,7 @@ let VLN=0;                                   // đếm lượt đòn thường (
   NHOM.voltra=[...Object.values(VLP).map(f=>f.src),...Object.values(VLF).map(f=>f.src),VL.nho];
   CARDS[so]={src:VLP.g5.src,c1:'#fff3a8',c2:'#ffc928',zap:'#fffbe0',title:'Thiên Lôi Giáng Thế!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
-  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.vl1}" alt="" draggable="false" style="--w:${Math.round(216*VLD.nho.w/VLD.nho.h)}"></div><b>${c.n}</b><small>Không có dạng tiến hóa</small></div>`);
+  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.vl1}" alt="" draggable="false" style="--w:${Math.round(216*VLD.nho.w/VLD.nho.h)}"></div><b>${c.n}</b></div>`);
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
 })();
 // lúc đứng: thở nhẹ + quầng điện nhấp nháy (ảnh tĩnh nên thêm chuyển động bằng CSS)

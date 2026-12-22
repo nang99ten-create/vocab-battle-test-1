@@ -7,8 +7,9 @@
  * Kết liễu: 4–6 nhân vật khác (3 trên điện thoại) hiện thành hồn ma bị xích vào ngực Volhaad.
  * Tiếng riêng: sprites/audio/volhaad/volhaad-<tên>.mp3, thêm tên vào VH_FILES. Chưa có file thì cú trúng vẫn dùng tiếng chung.
  */
-const VH_FILES = {};
-const VH_TIENG = taoTieng('volhaad', 'volhaad', VH_FILES);
+const VH_FILES = { bo_doc: '915bf531', buoc_toi: 'b1f8a598', cham_nguc: '9082b3c3', chem_1: '4b006027', chem_hon: 'd6e75261', chim: '0980cd04', dap_hon: 'f9ce4846', den_sang: 'd1121064', giat_hon: 'c3f06051', hat_len: '1b4ee2d5', hoi_tho: '2f0a9757', hon_ap: '056388cf', hon_boc: 'c555a4aa', hon_gao: '6752b996', hon_ve: '4cbe104b', hut_hon: '4d218d26', im_lang: '95093616', keo_le: '7411de4c', lay_da_1: '0ee872d2', lay_da_2: 'f92252d8', mo_mat: 'bfad2a98', moc_dinh: '1fe87150', nem_moc: 'c56cb8a9', nguc_sang: '239b6afa', nhac_hon: '7e9c0bf4', nhac_xich: 'd7858c80', nhap_xac: 'ecce375f', nuoc_khep: 'af811d2e', phong_xich: 'ef63ce36', rut_hon: '460fccbd', san_hoa: '0770041d', song_am: '575b641f', song_can: 'bf440d64', suon_khep: 'b4d0c537', suon_khoa: '8faaf259', suon_mo: '2c7dd94a', tat_den: '80cda9e9', tay_ghi: 'bc915b38', tay_ma: '070a1800', tay_troi: 'efa25c3b', thu_xich: '750853df', van_hon: 'c4834de4', vo_xich: '4dc7ed2e', vung_xich: '7ca229f6', xoay_chem: '3606b0dc' };
+const VH_GAIN = { bo_doc: 0.83, buoc_toi: 1.46, cham_nguc: 0.76, chem_1: 2.11, chem_hon: 0.6, chim: 0.4, dap_hon: 1.17, den_sang: 2.28, giat_hon: 1.01, hat_len: 1.02, hoi_tho: 0.61, hon_ap: 1.79, hon_boc: 0.55, hon_gao: 1.65, hon_ve: 1.35, hut_hon: 1.13, im_lang: 0.72, keo_le: 0.55, lay_da_1: 0.39, lay_da_2: 0.45, mo_mat: 0.72, moc_dinh: 2.12, nem_moc: 1.24, nguc_sang: 2.42, nhac_hon: 1.17, nhac_xich: 4.5, nhap_xac: 0.35, nuoc_khep: 1.15, phong_xich: 1.43, rut_hon: 8, san_hoa: 1.62, song_am: 2.3, song_can: 1.73, suon_khep: 4.79, suon_khoa: 0.72, suon_mo: 1.5, tat_den: 4.54, tay_ghi: 6.24, tay_ma: 3.86, tay_troi: 1.31, thu_xich: 1.16, van_hon: 8, vo_xich: 1.42, vung_xich: 0.41, xoay_chem: 1.46 }; // nâng file thu nhỏ (đo độ to lúc gắn), không sửa file mp3
+const VH_TIENG = taoTieng('volhaad', 'volhaad', VH_FILES, VH_GAIN);
 const vhSay = taoGiong('volhaad', 'Volhaad', { pick: 'Hồn ngươi, ta giữ.', fin: 'Thêm một linh hồn.' }, .72, .5);
 /* khung kịch bản (1/12 giây một khung) -> tên tiếng */
 const VH_CUE = {

@@ -55,11 +55,13 @@
   function fighter(ch, x, d) {
     return { ch, x, y: 0, vx: 0, vy: 0, d, hp: HP, en: 0, un: 0, st: 'idle', t: 0, mv: '', hit: 0, inv: 0, stun: 0, pv: 0, bf: 0, bt: 0, air: 0, cn: 0, cd: 0, kd: 0, hd: 0, ar: 0 };
   }
-  function create(c0, c1) {
-    return { t: 0, n: 0, fz: 0, over: 0, win: -1, cine: null, f: [fighter(c0, -230, 1), fighter(c1, 230, -1)], pr: [] };
+  /* o: { hp: máu mỗi người, dm: sát thương tính theo % }. Hai máy phải nhận cùng một o thì trận mới khớp */
+  function create(c0, c1, o) {
+    const hpm = Math.max(200, Math.min(5000, Math.round((o && o.hp) || HP))), S = { t: 0, n: 0, hpm, dm: Math.max(10, Math.min(500, Math.round((o && o.dm) || 100))) / 100, fz: 0, over: 0, win: -1, cine: null, f: [fighter(c0, -230, 1), fighter(c1, 230, -1)], pr: [] };
+    S.f[0].hp = S.f[1].hp = hpm; return S;
   }
   function clone(S) {
-    return { t: S.t, n: S.n, fz: S.fz, over: S.over, win: S.win, cine: S.cine && { ...S.cine }, f: [{ ...S.f[0] }, { ...S.f[1] }], pr: S.pr.map(p => ({ ...p })) };
+    return { t: S.t, n: S.n, hpm: S.hpm, dm: S.dm, fz: S.fz, over: S.over, win: S.win, cine: S.cine && { ...S.cine }, f: [{ ...S.f[0] }, { ...S.f[1] }], pr: S.pr.map(p => ({ ...p })) };
   }
   const go = (f, st, mv) => { f.st = st; f.t = 0; f.mv = mv || ''; f.hit = 0; };
   const free = f => f.st === 'idle' || f.st === 'walk' || f.st === 'block';
@@ -83,10 +85,10 @@
     const dir = f.x >= g.x ? 1 : -1;
     if (f.st === 'block' && f.d === -dir) {
       if (m.brk) {                                  // I phá đỡ: không ăn trọn chiêu nhưng đối thủ loạng choạng, người đánh rảnh tay trước
-        f.hp = Math.max(1, f.hp - 45); go(f, 'hit'); f.stun = 30; f.kd = 0; f.hd = 0; f.vx = dir * 7; f.cn = 1; g.t = Math.max(g.t, m.d - 12); g.vx = 0;
-        S.fz = 6; ev.push({ k: 'break', i, o, dm: 45 }); return 2;
+        const pd = Math.max(1, Math.round(45 * S.dm)); f.hp = Math.max(1, f.hp - pd); go(f, 'hit'); f.stun = 30; f.kd = 0; f.hd = 0; f.vx = dir * 7; f.cn = 1; g.t = Math.max(g.t, m.d - 12); g.vx = 0;
+        S.fz = 6; ev.push({ k: 'break', i, o, dm: pd }); return 2;
       }
-      const chip = m.chip || Math.round((m.dm || 30) * .12);
+      const chip = Math.max(1, Math.round((m.chip || (m.dm || 30) * .12) * S.dm));
       f.hp = Math.max(1, f.hp - chip); f.vx = dir * (m.kb || 8) * .8; f.stun = 10; f.t = 0;
       S.fz = 3; ev.push({ k: 'guard', i, o, dm: chip }); return 2;
     }
@@ -96,11 +98,11 @@
       ev.push({ k: 'cine', i, o, c: m.cine }); return 1;
     }
     if (f.ar > 0 && f.st === 'atk' && f.t >= MOVES[f.ch][f.mv].arm[0] && f.t <= MOVES[f.ch][f.mv].arm[1]) {   // đang lao I: ăn một đòn, đòn vẫn ra
-      f.ar = 0; const d = Math.round(m.dm * .6); f.hp = Math.max(1, f.hp - d); S.fz = 4; ev.push({ k: 'armor', i, o, dm: d }); return 1;
+      f.ar = 0; const d = Math.max(1, Math.round(m.dm * .6 * S.dm)); f.hp = Math.max(1, f.hp - d); S.fz = 4; ev.push({ k: 'armor', i, o, dm: d }); return 1;
     }
     if (f.st === 'hit' && f.cn >= 9) return 0;      // chuỗi tối đa 9 cú, không khóa đối thủ mãi
     f.cn = f.st === 'hit' ? f.cn + 1 : 1; f.hd = 0;
-    const dm = Math.max(6, Math.round(m.dm * (f.cn > 6 ? .5 : f.cn > 3 ? .7 : 1)));
+    const dm = Math.max(1, Math.round(Math.max(6, m.dm * (f.cn > 6 ? .5 : f.cn > 3 ? .7 : 1)) * S.dm));
     f.hp = Math.max(0, f.hp - dm); f.d = -dir; f.vx = dir * m.kb; f.stun = m.st;
     go(f, 'hit'); f.kd = 0;
     if (m.up || f.y > 0 || f.hp <= 0) { f.vy = m.up || 7; f.y = Math.max(f.y, 1); f.kd = 1; }
@@ -112,7 +114,7 @@
   function stepCine(S, ev) {
     const c = S.cine, a = S.f[c.o], v = S.f[1 - c.o], q = CINE[a.ch][c.k];
     c.t++; a.t++; v.t++;
-    for (const [t, dm] of q.hit) if (c.t === t) { v.hp = Math.max(0, v.hp - dm); ev.push({ k: 'chit', i: 1 - c.o, o: c.o, dm, c: c.k, last: t === q.hit[q.hit.length - 1][0] ? 1 : 0 }); }
+    for (const [t, dm0] of q.hit) if (c.t === t) { const dm = Math.max(1, Math.round(dm0 * S.dm)); v.hp = Math.max(0, v.hp - dm); ev.push({ k: 'chit', i: 1 - c.o, o: c.o, dm, c: c.k, last: t === q.hit[q.hit.length - 1][0] ? 1 : 0 }); }
     if (c.t < q.d) return;
     const x = Math.max(-WALL, Math.min(WALL, c.x + c.d * q.x));
     v.x = x; v.y = 0; a.x = Math.max(-WALL, Math.min(WALL, c.x)); a.y = 0;
@@ -214,27 +216,31 @@
   const sum = S => { let h = 7; for (const f of S.f) for (const v of [f.x, f.y, f.hp, f.en, f.t, f.un]) h = (Math.imul(h, 31) + Math.round(v * 8)) | 0; return h; };
 
   /* Máy: trí thông minh trung bình. Có độ trễ phản xạ, thỉnh thoảng bỏ lỡ, thua nhiều thì đánh hăng hơn. */
-  function bot(i, rnd) {
+  /* Độ khó của máy. do: tỉ lệ đỡ, cham: nhịp phản ứng [ít nhất, thêm], nghi: tỉ lệ đứng yên, nhip: nghỉ giữa hai lần bấm, noi: tỉ lệ nối combo, chieu: tỉ lệ chịu ra I, O */
+  const KHO = { de: { do: .2, cham: [16, 16], nghi: .42, nhip: 2.3, noi: .22, chieu: .35 }, vua: { do: .38, cham: [9, 12], nghi: .2, nhip: 1.5, noi: .5, chieu: .65 }, kho: { do: .56, cham: [5, 7], nghi: 0, nhip: 1, noi: .84, chieu: 1 } };
+  function bot(i, rnd, muc) {
+    const M = KHO[muc] || KHO.vua;
     let hold = 0, till = 0, react = 0, seen = '', save = rnd() < .25;   // save: để dành năng lượng cho kết liễu
     return S => {
       const f = S.f[i], g = S.f[1 - i], dx = abs(g.x - f.x), to = g.x > f.x ? R : L, away = to === R ? L : R;
-      const hot = f.hp < g.hp - 180 ? .16 : f.hp > g.hp + 250 ? -.14 : 0;
-      const U3 = f.en >= EN, U2 = f.en >= BAR && !save, U0 = f.en >= U1 && !save;
+      const ti = (f.hp - g.hp) / S.hpm, hot = muc === 'de' ? (ti > .1 ? -.16 : 0) : ti < -.18 ? .16 : ti > .25 ? -.14 : 0, dung = rnd() < M.chieu;
+      const U3 = dung && f.en >= EN, U2 = dung && f.en >= BAR && !save, U0 = f.en >= U1 && !save;
       const danger = (g.st === 'atk' && dx < (g.mv[0] === 'n' ? 640 : 290)) || S.pr.some(p => p.o !== i && abs(p.x - f.x) < 260 && (p.v > 0) === (f.x > p.x));
       const key = danger ? g.st + g.mv + (S.t - g.t) : '';
-      if (danger && key !== seen) { seen = key; if (rnd() < .5 + hot) { react = S.t + 5 + Math.floor(rnd() * 7); } }
+      if (danger && key !== seen) { seen = key; if (rnd() < M.do + hot) { react = S.t + M.cham[0] + Math.floor(rnd() * M.cham[1]); } }
       if (react && S.t >= react) { react = 0; if (rnd() < .22 && dx > 200) { hold = U | to; till = S.t + 4; } else { hold = D; till = S.t + 16 + Math.floor(rnd() * 14); } }
       if (S.t < till) return hold;
-      const r = rnd(); let a = 0, n = 9 + Math.floor(rnd() * 13);
+      const r = rnd(); let a = 0, n = Math.round((9 + Math.floor(rnd() * 13)) * M.nhip);
+      if (f.st !== 'atk' && rnd() < M.nghi) { hold = rnd() < .3 ? away : 0; till = S.t + n; return hold; }
       if (g.st === 'down' || g.inv > 25) { a = dx < 200 ? away : r < .5 ? 0 : to; }
       else if (dx < 185) {
         if (U3 && r < .5 + hot) a = X; else if (U2 && r < .34 + hot) a = C; else if (U0 && r < .42 + hot) a = B;
-        else if (r < .74 + hot) { a = A; n = 5; } else if (r < .86) a = away; else a = D;
+        else if (r < .74 + hot) { a = A; n = Math.round(5 * M.nhip); } else if (r < .86) a = away; else a = D;
         if (g.st !== 'hit' && r > .66 && r < .72) a = D | A;
-        if (f.st === 'atk' && f.mv === 'l1' && f.hit === 1) { a = U0 && r < .4 ? B : U | to; n = 6; }
+        if (f.st === 'atk' && f.mv === 'l1' && f.hit === 1 && rnd() < M.noi) { a = U0 && r < .4 ? B : U | to; n = 6; }
         else if (f.st === 'jump' && g.y > 0) { a = A; n = 6; }
-        else if (f.st === 'atk' && f.hit === 1 && f.mv[0] === 'a' && rnd() < .22) { a = D | A; n = 4; }
-        else if (f.st === 'atk' && f.hit === 1 && rnd() < .8) { const q = rnd(); a = U3 && q < .5 ? X : U2 && q < .4 ? C : U0 && f.mv === 'a2' && q < .4 ? B : A; n = 4; }
+        else if (f.st === 'atk' && f.hit === 1 && f.mv[0] === 'a' && rnd() < .26 * M.noi) { a = D | A; n = 4; }
+        else if (f.st === 'atk' && f.hit === 1 && rnd() < M.noi) { const q = rnd(); a = U3 && q < .5 ? X : U2 && q < .4 ? C : U0 && f.mv === 'a2' && q < .4 ? B : A; n = 4; }
       } else if (dx < 420) { a = U3 && r < .2 ? X : U2 && r < .16 + hot ? C : r < .28 ? DASH | to : r < .5 && U0 ? B : r < .46 ? U | to : r < .56 ? away : to; }
       else { a = U3 && r < .3 ? X : r < .3 && U0 ? B : r < .48 ? DASH | to : to; }
       if (f.st === 'dash' && dx < 330 && r < .6) { a = A; n = 5; }
@@ -244,6 +250,6 @@
       return out;
     };
   }
-  const api = { L, R, U, D, A, B, C, X, DASH, WALL, HP, EN, BAR, MOVES, CINE, create, clone, step, sum, bot };
+  const api = { L, R, U, D, A, B, C, X, DASH, WALL, HP, EN, BAR, MOVES, CINE, create, clone, step, sum, bot, KHO };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.DAU = api;
 })(typeof window !== 'undefined' ? window : globalThis);

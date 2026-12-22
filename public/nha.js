@@ -7,13 +7,17 @@
 
   /* ---------- tiến độ: khách giữ trên máy, có tài khoản thì máy chủ giữ ---------- */
   const api = {};
-  const TRONG = () => ({ ten: '', dung: 0, cau: 0, tran: 0, thang: 0, ky: 0, hoc: {}, ngay: [], tu: {}, av: 0, diem: 0, nv: {}, ngon: [], cap: {} });
+  const TRONG = () => ({ ten: '', dung: 0, cau: 0, tran: 0, thang: 0, dkt: 0, dkw: 0, ky: 0, hoc: {}, ngay: [], tu: {}, av: 0, diem: 0, nv: {}, ngon: [], cap: {} });
   let khach = { ...TRONG(), ...doc('vbhs', {}) }, tk = null, hs = khach;                       // tk: tên tài khoản đang đăng nhập
   const homNay = () => new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10), lui = (d, n) => new Date(Date.parse(d + 'T00:00:00Z') - n * 864e5).toISOString().slice(0, 10);
   const chuoi = () => { const s = new Set(hs.ngay), n0 = homNay(); let d = s.has(n0) ? n0 : lui(n0, 1), n = 0; while (s.has(d)) { n++; d = lui(d, 1); } return n; };
   const luu = () => { if (!tk) return ghi('vbhs', khach); S.emit('tk:luu', { d: hs }, x => { if (x && x.d) nhan(x); else if (x && x.het) het(); }); };
-  function nhan(x) { tk = x.u; hs = { ...TRONG(), ...x.d }; ve(); }
-  function het() { tk = null; hs = khach; ghi('vbtk', null); ve(); }
+  function nhan(x) { tk = x.u; if ('dp' in x) coDP = !!x.dp; hs = { ...TRONG(), ...x.d }; congDK(); ve(); }
+  let coDP = true;                                       // tài khoản đã có mật khẩu dự phòng chưa
+  /* trang Đối kháng ghi kết quả vào hàng chờ vbdk = [[thắng, online]], về đây thì cộng vào hồ sơ */
+  function congDK() { const q = doc('vbdk', []); if (!Array.isArray(q) || !q.length) return; if (!tk && doc('vbtk', '')) return; ghi('vbdk', null); let w = 0; for (const x of q) if (x && x[0]) w++; hs.dkt += q.length; hs.dkw += w; tang({ tran: q.length, thang: w }); luu(); }
+  const soTran = () => ({ t: hs.tran + hs.dkt, w: hs.thang + hs.dkw, p: hs.tran + hs.dkt ? Math.round((hs.thang + hs.dkw) / (hs.tran + hs.dkt) * 100) + '%' : '0%' });
+  function het() { tk = null; hs = khach; ghi('vbtk', null); congDK(); ve(); }
   function diemDanh(tuDong) {
     const xong = () => { ve(); if (!tuDong) $('#ddghi').textContent = 'Đã điểm danh. Mai quay lại để giữ chuỗi nhé.'; };
     if (hs.ngay.includes(homNay())) return;
@@ -25,7 +29,7 @@
   const tongSao = pre => Object.keys(hs.hoc).filter(k => !pre || k.replace(/^(np|on)-/, '') === pre).reduce((a, k) => a + Object.values(hs.hoc[k]).reduce((b, p) => b + sao(p), 0), 0);
   const thuoc = k => dem((hs.tu[k] || {}).b), tongThuoc = () => Object.keys(hs.tu).reduce((a, k) => a + thuoc(k), 0);
   const DANH = [[50, 'Huyền thoại'], [35, 'Đại sư'], [20, 'Cao thủ'], [10, 'Chiến binh'], [5, 'Học trò'], [1, 'Tân binh']];
-  function nguoi() { const x = hs.dung * 2 + hs.thang * 15 + tongSao() * 20 + hs.diem; let c = 1; while (30 * c * (c + 1) <= x) c++; const a = 30 * c * (c - 1), b = 30 * c * (c + 1); return { x, c, a, b, ten: DANH.find(d => c >= d[0])[1] }; }
+  function nguoi() { const x = hs.dung * 2 + (hs.thang + hs.dkw) * 15 + tongSao() * 20 + hs.diem; let c = 1; while (30 * c * (c + 1) <= x) c++; const a = 30 * c * (c - 1), b = 30 * c * (c + 1); return { x, c, a, b, ten: DANH.find(d => c >= d[0])[1] }; }
   // đúng lần 1: ghi nhớ tạm; đúng lần 2: đã thuộc; sai thì lùi 1 bậc
   function ghiTu(set, h, dung) { const T = hs.tu[set] = hs.tu[set] || { a: '', b: '' }, co = s => { for (let i = 0; i < s.length; i += 4) if (s.slice(i, i + 4) === h) return i; return -1; }, bo = k => { const i = co(T[k]); if (i < 0) return false; T[k] = T[k].slice(0, i) + T[k].slice(i + 4); return true; }; if (dung) { if (co(T.b) >= 0) return 0; if (bo('a')) { T.b += h; return 1; } T.a += h; return 0; } if (bo('b')) { T.a += h; return -1; } bo('a'); return 0; }
   const NV2 = [['thuoc', 5, 'Thuộc thêm 5 từ', 40], ['bai', 1, 'Đạt 2 sao ở một bài', 40], ['np', 1, 'Chơi 1 trận ngữ pháp', 30], ['on', 1, 'Làm xong 1 đề ôn tập', 50]], NV3 = [['tran', 2, 'Chơi 2 trận từ vựng', 20], ['thang', 1, 'Thắng 1 trận', 30]];
@@ -39,7 +43,7 @@
   function veNguoi() {
     const n = nguoi(), i = avNay(), g = document.querySelector('#picks .pk[data-i="' + CHS.findIndex(c => c.n === MAT[i]) + '"] img'), c = cap(hs.cap[ngonHoc()[0]]) || cap((doc('vbcuoi', null) || {}).set) || (KHO && KHO[0]), u = g && g.getAttribute('src');
     mat($('#mat'), i); if (u && $('#nvimg').getAttribute('src') !== u) $('#nvimg').src = u; $('#capn').textContent = 'Cấp ' + n.c + ', ' + n.ten; $('#xpb').style.width = (n.x - n.a) / (n.b - n.a) * 100 + '%'; $('#xpt').textContent = 'Còn ' + (n.b - n.x) + ' điểm nữa lên cấp ' + (n.c + 1);
-    $('#stu').textContent = tongThuoc().toLocaleString('vi'); $('#ssao').textContent = tongSao(); if (c) { const t = c.bai.reduce((a, b) => a + b[1], 0); $('#sptn').textContent = 'Xong ' + c.ten; $('#spt').textContent = phan(thuoc(c.k), t); }
+    $('#stu').textContent = tongThuoc().toLocaleString('vi'); $('#ssao').textContent = tongSao(); { const x = soTran(); $('#swin').textContent = x.w + '/' + x.t; $('#srate').textContent = x.p; } if (c) { const t = c.bai.reduce((a, b) => a + b[1], 0); $('#sptn').textContent = 'Xong ' + c.ten; $('#spt').textContent = phan(thuoc(c.k), t); }
     const v = nvNay(), N = $('#nv'); N.textContent = ''; nhiemVu().forEach(([k, m, t, p]) => { const d = Math.min(m, v[k] || 0), x = v.xong & (1 << VT.indexOf(k)), l = el('li', x ? 'xong' : ''), b = el('div', 'tien'), s = el('i'); s.style.width = (x ? 1 : d / m) * 100 + '%'; b.append(s); l.append(el('span', '', t), el('b', '', x ? 'Xong' : '+' + p + ' điểm'), b, el('small', '', (x ? m : d) + '/' + m)); N.append(l); });
   }
   const phan = (a, b) => { const p = b ? a / b * 100 : 0; return (p > 0 && p < 10 ? p.toFixed(1).replace('.', ',') : Math.floor(p)) + '%'; };
@@ -57,18 +61,18 @@
     if (!co) $('#ddghi').textContent = ''; $('#tkbtn').textContent = tk || 'Đăng nhập';
     if (!$('#nm').value) $('#nm').value = hs.ten || (tk || '').slice(0, 14);
     if (tk) {
-      $('#tkten').textContent = tk; const L = [['Chuỗi dài nhất', Math.max(hs.ky, chuoi()) + ' ngày'], ['Ngày đã học', hs.ngay.length], ['Từ trả lời đúng', hs.dung + '/' + hs.cau], ['Trận thắng', hs.thang + '/' + hs.tran]];
+      $('#tkten').textContent = tk; const L = [['Chuỗi dài nhất', Math.max(hs.ky, chuoi()) + ' ngày'], ['Ngày đã học', hs.ngay.length], ['Từ trả lời đúng', hs.dung + '/' + hs.cau], ['Đấu từ vựng', 'thắng ' + hs.thang + '/' + hs.tran], ['Đối kháng', 'thắng ' + hs.dkw + '/' + hs.dkt], ['Tỉ lệ thắng chung', soTran().p]];
       $('#tks').textContent = ''; for (const [a, b] of L) { const d = el('div'); d.append(el('dt', '', a), el('dd', '', b)); $('#tks').append(d); }
     }
-    $('#tkf').hidden = !!tk; $('#tki').hidden = !tk;
+    $('#tkf').hidden = !!tk || quen; $('#tkq').hidden = !quen; $('#tki').hidden = !tk || quen; $('#tkdp').hidden = !tk || coDP; $('#tkdoi').hidden = !tk || !coDP; $('#tkbtn').classList.toggle('nhac', !!tk && !coDP);
   }
   $('#ddanh').onclick = () => diemDanh(false);
 
   /* ---------- đăng nhập ---------- */
-  let moi = false;
-  const kieuTk = m => { moi = m; $('#tkt').textContent = $('#tkgui').textContent = m ? 'Tạo tài khoản' : 'Đăng nhập'; $('#tkp').autocomplete = m ? 'new-password' : 'current-password'; $('#tkl').textContent = ''; $('#tkg').textContent = m ? 'Tên 3 đến 16 ký tự: chữ không dấu, số, gạch dưới. Mật khẩu từ 8 ký tự và nhớ kỹ nhé, vì game không dùng email nên quên là không lấy lại được. Chuỗi ngày học trên máy này sẽ được chuyển vào tài khoản.' : ''; document.querySelectorAll('#tkc button').forEach(b => b.setAttribute('aria-pressed', (b.dataset.v === 'moi') === m)); };
+  let moi = false, quen = false;
+  const kieuTk = m => { moi = m; $('#tkmoi').hidden = !m; $('#tkp2').required = $('#tkd').required = m; $('#tkquen').hidden = m; $('#tkt').textContent = $('#tkgui').textContent = m ? 'Tạo tài khoản' : 'Đăng nhập'; $('#tkp').autocomplete = m ? 'new-password' : 'current-password'; $('#tkl').textContent = ''; $('#tkg').textContent = m ? 'Tên 3 đến 16 ký tự: chữ không dấu, số, gạch dưới. Hai mật khẩu đều từ 8 ký tự. Mật khẩu dự phòng dùng để lấy lại tài khoản khi quên, nên ghi ra giấy và cất riêng. Chuỗi ngày học trên máy này sẽ được chuyển vào tài khoản.' : ''; document.querySelectorAll('#tkc button').forEach(b => b.setAttribute('aria-pressed', (b.dataset.v === 'moi') === m)); };
   document.querySelectorAll('#tkc button').forEach(b => { b.onclick = () => kieuTk(b.dataset.v === 'moi'); });
-  $('#tkbtn').onclick = () => { ve(); $('#tkxf').hidden = true; $('#dTk').showModal(); };
+  $('#tkbtn').onclick = () => { quen = false; ve(); $('#tkxf').hidden = true; $('#dTk').showModal(); };
   // Băm mật khẩu ngay trên máy người chơi, mật khẩu thật không rời khỏi máy
   async function khoa(u, p) {
     const e = new TextEncoder(), k = await crypto.subtle.importKey('raw', e.encode(p.normalize('NFKC')), 'PBKDF2', false, ['deriveBits']);
@@ -78,21 +82,34 @@
     e.preventDefault(); const u = $('#tku').value.trim().toLowerCase(), p = $('#tkp').value, l = $('#tkl'), b = $('#tkgui'); l.textContent = '';
     if (!/^[a-z0-9_]{3,16}$/.test(u)) { l.textContent = 'Tên tài khoản gồm 3 đến 16 ký tự: chữ không dấu, số hoặc gạch dưới.'; return; }
     if (moi && p.length < 8) { l.textContent = 'Mật khẩu cần ít nhất 8 ký tự.'; return; }
+    if (moi && p !== $('#tkp2').value) { l.textContent = 'Hai lần nhập mật khẩu chưa giống nhau.'; return; }
+    const dp = $('#tkd').value; if (moi && dp.length < 8) { l.textContent = 'Mật khẩu dự phòng cần ít nhất 8 ký tự.'; return; }
+    if (moi && dp === p) { l.textContent = 'Mật khẩu dự phòng phải khác mật khẩu chính.'; return; }
     if (!(window.crypto && crypto.subtle)) { l.textContent = 'Đăng nhập chỉ dùng được khi mở web bằng địa chỉ https.'; return; }
-    b.disabled = true; b.textContent = 'Đang xử lý…'; const k = await khoa(u, p), xong = () => { clearTimeout(cho); b.disabled = false; b.textContent = moi ? 'Tạo tài khoản' : 'Đăng nhập'; };
+    b.disabled = true; b.textContent = 'Đang xử lý…'; const k = await khoa(u, p), k2 = moi ? await khoa(u, dp) : '', xong = () => { clearTimeout(cho); b.disabled = false; b.textContent = moi ? 'Tạo tài khoản' : 'Đăng nhập'; };
     const cho = setTimeout(() => { xong(); l.textContent = 'Mạng chậm quá, thử lại nhé.'; }, 12000);
-    S.emit(moi ? 'tk:dangky' : 'tk:vao', moi ? { u, k, khach: { ...khach, ten: $('#nm').value.trim() } } : { u, k }, x => {
+    S.emit(moi ? 'tk:dangky' : 'tk:vao', moi ? { u, k, k2, khach: { ...khach, ten: $('#nm').value.trim() } } : { u, k }, x => {
       xong(); if (!x || !x.ok) { l.textContent = (x && x.loi) || 'Chưa được, thử lại nhé.'; return; }
-      if (moi) { khach = TRONG(); ghi('vbhs', null); } ghi('vbtk', x.tok); $('#tkp').value = ''; nhan(x); $('#dTk').close(); nhapKhach();
+      if (moi) { khach = TRONG(); ghi('vbhs', null); } ghi('vbtk', x.tok); for (const i of ['#tkp', '#tkp2', '#tkd']) $(i).value = ''; nhan(x); $('#dTk').close(); nhapKhach();
     });
   };
+  /* quên hoặc đổi mật khẩu: nhập mật khẩu dự phòng rồi đặt mật khẩu mới */
+  const moQuen = u => { quen = true; ve(); $('#tkqt').textContent = tk ? 'Đổi mật khẩu' : 'Quên mật khẩu'; $('#tkql').textContent = ''; $('#tkqu').value = u || ''; $('#tkqu').readOnly = !!tk; (u ? $('#tkqd') : $('#tkqu')).focus(); };
+  $('#tkquen').onclick = () => moQuen($('#tku').value.trim().toLowerCase()); $('#tkdoi').onclick = () => moQuen(tk); $('#tkqve').onclick = () => { quen = false; ve(); };
+  $('#tkq').onsubmit = async e => {
+    e.preventDefault(); const u = $('#tkqu').value.trim().toLowerCase(), d = $('#tkqd').value, p = $('#tkqp').value, l = $('#tkql'), b = $('#tkqgui'); l.textContent = ''; if (p.length < 8) { l.textContent = 'Mật khẩu mới cần ít nhất 8 ký tự.'; return; } if (p !== $('#tkqp2').value) { l.textContent = 'Hai lần nhập mật khẩu mới chưa giống nhau.'; return; } if (p === d) { l.textContent = 'Mật khẩu mới phải khác mật khẩu dự phòng.'; return; }
+    b.disabled = true; const k = await khoa(u, p), k2 = await khoa(u, d), cho = setTimeout(() => { b.disabled = false; l.textContent = 'Mạng chậm quá, thử lại nhé.'; }, 12000);
+    S.emit('tk:quen', { u, k, k2 }, x => { clearTimeout(cho); b.disabled = false; if (!x || !x.ok) { l.textContent = (x && x.loi) || 'Chưa được, thử lại nhé.'; return; } for (const i of ['#tkqd', '#tkqp', '#tkqp2']) $(i).value = ''; ghi('vbtk', x.tok); quen = false; nhan(x); $('#dTk').close(); nhapKhach(); });
+  };
+  // tài khoản cũ chưa có mật khẩu dự phòng: đặt thêm
+  $('#tkdp').onsubmit = async e => { e.preventDefault(); const p = $('#tkdpp').value, d = $('#tkdpd').value, l = $('#tkdpl'); l.textContent = ''; if (d.length < 8) { l.textContent = 'Mật khẩu dự phòng cần ít nhất 8 ký tự.'; return; } if (d === p) { l.textContent = 'Mật khẩu dự phòng phải khác mật khẩu chính.'; return; } const k = await khoa(tk, p), k2 = await khoa(tk, d); S.emit('tk:duphong', { k, k2 }, x => { if (!x || !x.ok) { l.textContent = (x && x.loi) || 'Chưa lưu được, thử lại nhé.'; return; } $('#tkdpp').value = $('#tkdpd').value = ''; nhan(x); }); };
   const nhapKhach = () => { if (window.__th) window.__th.hoiGop(); };
   $('#tkra').onclick = () => { S.emit('tk:ra', { tok: doc('vbtk', '') }, () => { }); het(); $('#dTk').close(); };
   $('#tkxoa').onclick = () => { $('#tkxf').hidden = false; $('#tkxp').focus(); };
   $('#tkxf').onsubmit = async e => { e.preventDefault(); const k = await khoa(tk, $('#tkxp').value); S.emit('tk:xoa', { k }, x => { $('#tkxp').value = ''; if (x && x.ok) { het(); $('#dTk').close(); } else $('#tkxl').textContent = (x && x.loi) || 'Chưa xóa được, thử lại nhé.'; }); };
   const tiep = () => { const t = doc('vbtk', ''); if (t) S.emit('tk:tiep', { tok: t }, x => { if (x && x.ok) nhan(x); else if (x && x.het) het(); }); };
   addEventListener('visibilitychange', () => { if (!document.hidden && tk && !room && !document.body.classList.contains('danglam') && S.connected) tiep(); });   // vừa học ở máy khác: mở lại trang là lấy tiến độ mới
-  S.on('connect', tiep); if (S.connected) tiep();
+  S.on('connect', tiep); if (S.connected) tiep(); congDK(); kieuTk(false); addEventListener('pageshow', () => { congDK(); ve(); });
 
   /* ---------- chọn cấp độ, bài học ---------- */
   let KHO = doc('vbkho', null); const NG = { en: 'Tiếng Anh', zh: 'Tiếng Trung', ja: 'Tiếng Nhật', '': 'Bộ riêng' };

@@ -21,7 +21,7 @@
   SAU_NAP.nyxaria=()=>{setTimeout(()=>[...src('combo'),...src('fin')].forEach(s=>anhKho(s)),0)};
   CARDS[so]={src:SPR.nx1,c1:'#e2b8ff',c2:'#a855f7',zap:'#f1d4ff',title:'Ngai Vương Vĩnh Dạ!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
-  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.nx1}" alt="" draggable="false" style="--w:${c.F[0].w*.62}"></div><b>${c.n}</b><small>Không có dạng tiến hóa</small></div>`);
+  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.nx1}" alt="" draggable="false" style="--w:${c.F[0].w*.62}"></div><b>${c.n}</b></div>`);
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
 })();
 // quầng aura tím nhẹ quanh dáng đứng

@@ -32,7 +32,7 @@ const mdLoad=()=>mdLoading||(MD_TIENG.warm(),mdLoading=MDSK.loadAll('/sprites/ma
   NHOM_NV[so]='macda';NHOM.macda=[MDI.idle,MDI.card];SAU_NAP.macda=mdLoad;
   CARDS[so]={src:MDI.card,c1:'#d9c2ff',c2:'#7b3cff',zap:'#e6d6ff',title:'Vạn Thú Dạ Yến!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
-  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.macda1}" alt="" draggable="false" style="--w:${c.F[0].w}"></div><b>${c.n}</b><small>Không có dạng tiến hóa</small></div>`);
+  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.macda1}" alt="" draggable="false" style="--w:${c.F[0].w}"></div><b>${c.n}</b></div>`);
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
 })();
 
@@ -50,8 +50,9 @@ function mdCanvases(){
 
 // ---------- kịch bản âm thanh / chữ theo thời gian (giây của đoạn phim) ----------
 // [giây của kịch bản, tên tiếng, tiếng thay tạm khi chưa có file]. Tên khớp file sprites/audio/macda/macda-<tên>.mp3
-const MD_FILES={};
-const MD_TIENG=taoTieng('macda','macda',MD_FILES);
+const MD_FILES={ bao_dap: 'ff976dd7', bao_vo: '3838139d', bung_tay: '23378143', cau_dem: 'e65383fc', dat_den: '1406d3a4', dat_nut: 'a04ef488', doi_bo: 'fc097300', doi_cat: '0e5871e5', doi_chua: '3c01e735', doi_gom: '6bdf364d', doi_hat: '67d3d30b', doi_lao: '50dda0f2', doi_tan: 'c3c4e22e', doi_tu: '389ee730', doi_vong: '16e1da44', gai_dem: '34f9bf30', khoi_mo: '7c7ae152', man_den: 'ab6e2720', meo_cao: 'e5a80f05', meo_len: '5ea0760c', meo_phong: '4231f62d', meo_ve: '3355de44', meo_vong: 'ba6d243d', meo_xuyen: 'd14c25b4', nen_dem: '0876cc59', no_dem: '76fdf71f', phat_tay: '9dfa00ce', qua_keu: '26a3a29f', qua_quat: 'bf11f15a', rong_ban_1: 'd7e3ff7f', rong_ban_2: '5ec37d7d', rong_gam: 'a182baca', rong_nen: 'e6f69b07', rong_phun: 'fdf6cd7b', rong_tan: '938f7a04', rong_troi: 'c522a693', rong_tu: '77a35276', rong_tu_2: '52770fa6', soi_can: '5ea1ef8f', soi_gam: 'daa2dd9c', suong_tran: '03ec256e', thao_khan: '074e7f09', trao_dat: '0927597a' };
+const MD_GAIN={ bao_dap: 2.46, bao_vo: 0.35, bung_tay: 2.44, cau_dem: 0.35, dat_den: 6.95, dat_nut: 1.24, doi_bo: 0.78, doi_cat: 4.55, doi_chua: 2.42, doi_gom: 0.8, doi_hat: 1.72, doi_lao: 1.02, doi_tan: 1.87, doi_tu: 6.03, doi_vong: 1.53, gai_dem: 1.34, khoi_mo: 6.76, man_den: 0.86, meo_cao: 2.08, meo_len: 5.34, meo_phong: 0.45, meo_ve: 2.26, meo_vong: 1.37, meo_xuyen: 1.43, nen_dem: 2.34, no_dem: 0.71, phat_tay: 0.62, qua_keu: 0.94, qua_quat: 0.77, rong_ban_1: 1.0, rong_ban_2: 0.73, rong_gam: 0.35, rong_nen: 0.41, rong_phun: 0.35, rong_tan: 8, rong_troi: 1.02, rong_tu: 2.09, rong_tu_2: 0.55, soi_can: 1.02, soi_gam: 2.8, suong_tran: 8, thao_khan: 8, trao_dat: 1.51 }; // nâng file thu nhỏ (đo độ to lúc gắn), không sửa file mp3
+const MD_TIENG=taoTieng('macda','macda',MD_FILES,MD_GAIN);
 const mdSay=taoGiong('macda','Mặc Dạ',{pick:'Đêm đói rồi.',fin:'Dạ Long, ăn đi.'},.8,.75);
 const MDCUE={
   hit:[[.3,'meo_len','whoosh'],[.565,'meo_phong','whoosh'],[.83,'meo_xuyen'],[1.42,'khoi_mo'],[1.58,'meo_vong','whoosh'],[2.03,'meo_cao'],[2.4,'meo_ve'],[2.66,'bung_tay','cast'],[2.92,'dat_nut','rumble'],[3.02,'trao_dat']],

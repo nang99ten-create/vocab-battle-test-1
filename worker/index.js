@@ -32,6 +32,7 @@ function khoSql(sql) {
     phien: h => mot('SELECT u, han FROM phien WHERE h = ?', h),
     themPhien: (h, u, han) => { sql.exec('DELETE FROM phien WHERE han < ?', Date.now()); sql.exec('INSERT OR REPLACE INTO phien (h, u, han) VALUES (?, ?, ?)', h, u, han); },
     xoaPhien: h => { sql.exec('DELETE FROM phien WHERE h = ?', h); },
+    xoaPhienCua: u => { sql.exec('DELETE FROM phien WHERE u = ?', u); },
     hoc: (u, k) => { const x = mot('SELECT r FROM hoc WHERE u = ? AND k = ?', u, k); return x && JSON.parse(x.r); },
     luuHoc: (u, k, x) => { sql.exec('INSERT OR REPLACE INTO hoc (u, k, r) VALUES (?, ?, ?)', u, k, JSON.stringify(x)); },
     xoa: u => { sql.exec('DELETE FROM tk WHERE u = ?', u); sql.exec('DELETE FROM hoc WHERE u = ?', u); sql.exec('DELETE FROM phien WHERE u = ?', u); }

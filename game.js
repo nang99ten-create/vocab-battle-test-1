@@ -17,12 +17,12 @@ function parse(files){const out={};for(const f in files){
 function makeGame(io,loadFiles,MAX_CHARS,hoc){
 let VOC=parse(loadFiles());
 const HOC=V.kho(hoc||{});
-const EVO_AT=5,EVO_MULT=1.25,COMBO_AT=3; // 5 câu đúng liên tiếp -> dạng 2 (sát thương x1.25, làm tròn lên); 3 câu đúng liên tiếp -> liên kích (rồi reset)
+const COMBO_AT=3; // 3 câu đúng liên tiếp -> liên kích (rồi reset). Cơ chế tiến hóa đã bỏ (12/2026): mọi người luôn ở dạng 1
 const R={},rnd=a=>a[Math.floor(Math.random()*a.length)];
 const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const clamp=(v,a,b,d)=>Math.max(a,Math.min(b,Math.round(+v)||d));
 function bc(r){const files=Object.fromEntries(Object.entries(VOC).map(([k,v])=>[k,v.length]));
-  r.p.forEach((p,i)=>io.to(p.id).emit('room',{code:r.code,cfg:r.cfg,files,pool:pool(r).length,state:r.state,me:i,rules:{evoAt:EVO_AT,evoMult:EVO_MULT,comboAt:COMBO_AT},players:r.p.map(x=>({name:x.name,hp:x.hp,ch:x.ch,lv:x.lv,sk:x.sk,cs:x.cs,bot:!!x.bot}))}))}
+  r.p.forEach((p,i)=>io.to(p.id).emit('room',{code:r.code,cfg:r.cfg,files,pool:pool(r).length,state:r.state,me:i,rules:{comboAt:COMBO_AT},players:r.p.map(x=>({name:x.name,hp:x.hp,ch:x.ch,lv:x.lv,sk:x.sk,cs:x.cs,bot:!!x.bot}))}))}
 // Từ của trận: {w: từ, r: cách đọc, m: nghĩa, s: chữ để máy đọc, lang}
 function pool(r){const c=r.cfg;
   if(c.loai==='np')return HOC.np(c.set)[c.les[0]].flatMap(g=>g.c.flatMap(()=>[0,0])); // ngữ pháp: chỉ cần số câu
@@ -61,19 +61,17 @@ function resolve(r){if(r.state!=='play'||r.busy)return;r.busy=true;clearTimeout(
   // điểm thời gian = thời gian còn lại lúc trả lời xong; trả lời sai / không trả lời = 0
   const tl=r.ans.map((a,i)=>ok[i]?Math.max(0,T-Math.min(T,a.at-r.t0)):0);
   const evo=[false,false];
-  r.p.forEach((p,i)=>{
-    p.cs=ok[i]?Math.min(COMBO_AT,(p.cs||0)+1):0; // chuỗi liên kích (reset sau khi dùng)
-    if(p.lv>=2)return;if(ok[i]){p.sk++;if(p.sk>=EVO_AT){p.lv=2;p.sk=0;evo[i]=true}}else p.sk=0}); // thanh biến hình KHÔNG reset khi liên kích
+  r.p.forEach((p,i)=>{p.cs=ok[i]?Math.min(COMBO_AT,(p.cs||0)+1):0}); // chuỗi liên kích (reset sau khi dùng)
   let atk=-1,dmg=0,ult=false;const diff=Math.abs(tl[0]-tl[1]);
   if(diff>0){atk=tl[0]>tl[1]?0:1;const o=1-atk;
     ult=r.p[atk].cs>=COMBO_AT;if(ult)r.p[atk].cs=0;
-    dmg=Math.ceil(+(diff/1000*r.cfg.dmg*(r.p[atk].lv>=2?EVO_MULT:1)*(ult?3:1)).toFixed(6));
+    dmg=Math.ceil(+(diff/1000*r.cfg.dmg*(ult?3:1)).toFixed(6));
     // Bài ngữ pháp luôn chơi đủ số câu: sát thương chia nhỏ theo số câu, và chưa tới câu cuối thì không hết máu
     if(np){dmg=Math.max(1,Math.round(dmg*Math.min(1,9/r.Q.length)));if(!het)dmg=Math.min(dmg,r.p[o].hp-1)}
     r.p[o].hp=Math.max(0,r.p[o].hp-dmg)}
   const fatal=r.p.some(x=>x.hp<=0);
   io.to(r.code).emit('res',{c:q.c,w:q.w,r:q.r,m:q.m,lang:q.lang,s:q.s,dang:q.dang,f:q.f,ten:q.ten,vd:q.vd,h:q.h,kq,sp,mn,ok,tl,atk,win:fatal?atk:-1,ult,fatal,dmg,hp:r.p.map(x=>x.hp),evo,lv:r.p.map(x=>x.lv),sk:r.p.map(x=>x.sk),cs:r.p.map(x=>x.cs)});
-  const cho=(fatal?(ult?18000:15000):ult?12500:5800)+evo.filter(Boolean).length*3600,sau=()=>{r.busy=false;r.sau=null;
+  const cho=(fatal?(ult?18000:15000):ult?12500:5800),sau=()=>{r.busy=false;r.sau=null;
     if(r.p.some(x=>x.hp<=0)||r.idx+1>=r.Q.length)finish(r);else next(r)};
   r.sau=sau;r.het=Date.now()+cho;r.t=setTimeout(sau,cho)}
 function finish(r){r.state='end';const [a,b]=[r.p[0].hp,r.p[1].hp];
@@ -92,7 +90,7 @@ const onConnection=s=>{
   s.on('create',({name,tok,may:m,nch}={})=>{VOC=parse(loadFiles());const files=Object.keys(VOC);
     if(!files.length&&!HOC.mucLuc().length)return s.emit('err','Chưa có file từ vựng nào trong thư mục data/');
     const code=Math.random().toString(36).slice(2,7);
-    R[code]={code,p:[],state:'lobby',idx:-1,cfg:{n:20,secs:20,hp:100,dmg:1,map:'duel',dir:'vi',file:files[0]||'',loai:'tv',set:HOC.co('en-t1')?'en-t1':'',les:[0],kieu:'type',doc:'kanji'}};
+    R[code]={code,p:[],state:'lobby',idx:-1,cfg:{n:20,secs:20,hp:100,dmg:1,map:'thien',dir:'vi',file:files[0]||'',loai:'tv',set:HOC.co('en-t1')?'en-t1':'',les:[0],kieu:'type',doc:'kanji'}};
     if(m){const r=R[code];r.solo=true;r.nch=clamp(nch,1,MAX_CHARS,2);join(s,r,name,tok);r.p.push({id:'may-'+code,bot:true,name:'Máy',hp:r.cfg.hp,ch:1,lv:1,sk:0,cs:0});doiMay(r);return bc(r)}
     join(s,R[code],name,tok)});
   s.on('join',({code,name,tok}={})=>{const r=R[String(code).toLowerCase()];
@@ -103,7 +101,7 @@ const onConnection=s=>{
     let les=set?[...new Set((Array.isArray(c.les)?c.les:set===o.set?o.les:[0]).filter(i=>Number.isInteger(i)&&i>=0&&i<nb))].sort((a,b)=>a-b):[];
     if(loai==='np')les=[les.length?les[0]:0]; // ngữ pháp: mỗi lần 1 bài, số câu do bài quyết định
     const nn=!set||set.startsWith('en');
-    r.cfg={n:clamp(c.n,3,200,20),secs:clamp(c.secs,5,90,20),hp:clamp(c.hp,20,1000,100),dmg:clamp(c.dmg,1,50,1),map:['duel','sakura'].includes(c.map)?c.map:'duel',dir:['vi','en','mix'].includes(c.dir)?c.dir:'vi',file:f,loai,set,les,ds:set&&loai==='tv'&&typeof c.ds==='string'&&/^([\w-]{4}){4,80}$/.test(c.ds)?c.ds:'',
+    r.cfg={n:clamp(c.n,3,200,20),secs:clamp(c.secs,5,90,20),hp:clamp(c.hp,20,1000,100),dmg:clamp(c.dmg,1,50,1),map:['thien','duel','sakura'].includes(c.map)?c.map:'thien',dir:['vi','en','mix'].includes(c.dir)?c.dir:'vi',file:f,loai,set,les,ds:set&&loai==='tv'&&typeof c.ds==='string'&&/^([\w-]{4}){4,80}$/.test(c.ds)?c.ds:'',
       kieu:loai==='np'?'read':nn?'type':['type','listen','read'].includes(c.kieu)?c.kieu:o.kieu,doc:['kanji','both'].includes(c.doc)?c.doc:o.doc};
     r.p.forEach(x=>x.hp=r.cfg.hp);bc(r)});
   s.on('pick',({ch})=>{const r=R[s.rc];if(!r||r.state!=='lobby')return;const p=r.p.find(x=>x.id===s.id);if(p){p.ch=clamp(ch,0,MAX_CHARS-1,0);bc(r)}});
@@ -115,7 +113,7 @@ const onConnection=s=>{
   s.on('ans',({i,t,k,g})=>{const r=R[s.rc];if(!r||r.state!=='play'||i!==r.idx||r.busy)return;
     const pi=r.p.findIndex(x=>x.id===s.id);if(pi<0||r.ans[pi]!==null)return;
     r.ans[pi]={at:Date.now(),t:String(t||'').slice(0,40),k:Number.isInteger(k)&&k>=0&&k<4?k:-1,g:!!g};s.to(r.code).emit('got');if(r.ans[0]!==null&&r.ans[1]!==null)resolve(r)});
-  s.on('again',()=>{const r=R[s.rc];if(!r||r.state!=='end'||r.p[0].id!==s.id)return;
+  s.on('again',()=>{const r=R[s.rc];if(!r||r.state!=='end'||!r.p.some(x=>x.id===s.id))return; // ai bấm trước cũng được, cả hai cùng về phòng chờ
     r.state='lobby';r.p.forEach(x=>{x.hp=r.cfg.hp;x.lv=1;x.sk=0;x.cs=0});doiMay(r);bc(r)});
   // rời trận: đang đấu thì chờ 20 giây cho người đó quay lại (mất mạng, tải lại trang, khoá màn hình)
   s.on('disconnect',()=>{const r=R[s.rc];if(!r)return;const p=r.p.find(x=>x.id===s.id);if(!p)return;

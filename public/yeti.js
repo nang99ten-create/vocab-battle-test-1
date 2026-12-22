@@ -55,7 +55,7 @@ const yr=(a,b)=>a+Math.random()*(b-a);
   NHOM.yeti=[...Object.values(YP).map(f=>f.src),...Object.values(YX).map(f=>f.src),YT.nho].filter((u,i,a)=>a.indexOf(u)===i);
   CARDS[so]={src:YP.s5.src,c1:'#e8f9ff',c2:'#7fd3ff',zap:'#d8f4ff',title:'Tuyệt Đối Không Độ!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
-  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.yt1}" alt="" draggable="false" style="--w:${c.F[0].w*.62}"></div><b>${c.n}</b><small>Không có dạng tiến hóa</small></div>`);
+  $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.yt1}" alt="" draggable="false" style="--w:${c.F[0].w*.62}"></div><b>${c.n}</b></div>`);
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
 })();
 

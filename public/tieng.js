@@ -1,9 +1,9 @@
 /* TIẾNG CHIÊU THU SẴN: mỗi nhân vật có bảng FILES { tên: phiên bản }. Có file thì phát file, chưa có thì phát tiếng tổng hợp thay tạm.
  * File đặt ở sprites/audio/<thư mục>/<tiền tố>-<tên>.mp3. Thêm tên vào FILES là game tự dùng, không phải sửa chiêu. */
-function taoTieng(dir, prefix, files) {
+function taoTieng(dir, prefix, files, gains) {
   const url = n => '/sprites/audio/' + dir + '/' + prefix + '-' + n + '.mp3?v=' + files[n], thieu = new Set();
   return {
-    play(n, thay) { try { if (files[n] && SND.play(url(n), { gain: 1 })) return; if (window.__TIENG) window.__TIENG.push(n); thieu.add(n); if (thay) thay(); } catch (_) { /* máy không có âm thanh */ } },
+    play(n, thay) { try { if (files[n] && SND.play(url(n), { gain: (gains && gains[n]) || 1 })) return; if (window.__TIENG) window.__TIENG.push(n); thieu.add(n); if (thay) thay(); } catch (_) { /* máy không có âm thanh */ } },
     warm() { Object.keys(files).forEach(n => { try { SND.load(url(n)); } catch (_) { /* bỏ qua */ } }); }
   };
 }
