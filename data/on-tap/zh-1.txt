@@ -1,0 +1,150 @@
+# Chào hỏi
+你好[nǐhǎo] ， 我[wǒ] 叫[jiào] 李[lǐ] 明[míng] 。|Xin chào, tôi tên là Lý Minh.
+你[nǐ] 叫[jiào] 什么[shénme] 名字[míngzi] ？|Bạn tên là gì?
+认识[rènshi] 你[nǐ] 很[hěn] 高兴[gāoxìng] 。|Rất vui được quen bạn.
+你们[nǐmen] 是[shì] 中国[Zhōngguó] 人[rén] 吗[ma] ？|Các bạn là người Trung Quốc à?
+我[wǒ] 是[shì] 越南人[yuènánrén] 。|Tôi là người Việt Nam.
+对不起[duìbuqǐ] ， 我[wǒ] 来[lái] 晚[wǎn] 了[le] 。|Xin lỗi, tôi đến muộn.
+没关系[méiguānxi] ， 请[qǐng] 坐[zuò] 。|Không sao, mời ngồi.
+谢谢[xièxie] 你[nǐ] ， 再见[zàijiàn] ！|Cảm ơn bạn, tạm biệt!
+老师[lǎoshī] ， 您好[nínhǎo] ！|Em chào thầy ạ!
+# Gia đình
+我家[wǒjiā] 有[yǒu] 五口[wǔkǒu] 人[rén] 。|Nhà tôi có năm người.
+我[wǒ] 爸爸[bàba] 是[shì] 医生[yīshēng] 。|Bố tôi là bác sĩ.
+妈妈[māma] 在家[zàijiā] 做饭[zuòfàn] 。|Mẹ nấu cơm ở nhà.
+我[wǒ] 有[yǒu] 一个[yígè] 哥哥[gēge] 。|Tôi có một anh trai.
+姐姐[jiějie] 今年[jīnnián] 二十岁[èrshísuì] 。|Chị gái năm nay hai mươi tuổi.
+弟弟[dìdi] 是[shì] 小学生[xiǎoxuéshēng] 。|Em trai là học sinh tiểu học.
+你[nǐ] 有[yǒu] 孩子[háizi] 吗[ma] ？|Bạn có con không?
+妹妹[mèimei] 很[hěn] 喜欢[xǐhuan] 猫[māo] 。|Em gái rất thích mèo.
+他[tā] 的[de] 儿子[érzi] 很[hěn] 高兴[gāoxìng] 。|Con trai anh ấy rất vui.
+# Trường học
+我们[wǒmen] 学校[xuéxiào] 很大[hěndà] 。|Trường chúng tôi rất to.
+老师[lǎoshī] 在[zài] 教室[jiàoshì] 里[lǐ] 。|Thầy giáo ở trong lớp.
+今天[jīntiān] 有[yǒu] 汉语[Hànyǔ] 课[kè] 。|Hôm nay có tiết tiếng Trung.
+这个[zhège] 汉字[Hànzì] 怎么[zěnme] 读[dú] ？|Chữ Hán này đọc thế nào?
+同学们[tóngxuémen] 都[dōu] 来[lái] 了[le] 。|Các bạn học đều đến rồi.
+我[wǒ] 不会[búhuì] 写[xiě] 这个[zhège] 字[zì] 。|Tôi không biết viết chữ này.
+你[nǐ] 在[zài] 哪儿[nǎr] 上学[shàngxué] ？|Bạn đi học ở đâu?
+请[qǐng] 看[kàn] 第一课[dìyīkè] 。|Mời xem bài một.
+他[tā] 学习[xuéxí] 很[hěn] 好[hǎo] 。|Anh ấy học rất tốt.
+# Ăn uống
+我[wǒ] 想[xiǎng] 喝茶[hēchá] 。|Tôi muốn uống trà.
+你[nǐ] 吃[chī] 米饭[mǐfàn] 吗[ma] ？|Bạn ăn cơm không?
+这个[zhège] 菜[cài] 很[hěn] 好吃[hǎochī] 。|Món này rất ngon.
+早上[zǎoshang] 我[wǒ] 喝牛奶[hēniúnǎi] 。|Buổi sáng tôi uống sữa.
+我们[wǒmen] 去[qù] 饭店[fàndiàn] 吃饭[chīfàn] 吧[ba] 。|Chúng ta đi nhà hàng ăn đi.
+我[wǒ] 不[bù] 爱[ài] 吃[chī] 鸡蛋[jīdàn] 。|Tôi không thích ăn trứng gà.
+他[tā] 买[mǎi] 了[le] 三个[sāngè] 苹果[píngguǒ] 。|Anh ấy đã mua ba quả táo.
+请[qǐng] 给[gěi] 我[wǒ] 一杯[yībēi] 水[shuǐ] 。|Cho tôi một cốc nước.
+晚饭[wǎnfàn] 吃饺子[chījiǎozi] 。|Bữa tối ăn sủi cảo.
+# Thời gian
+现在[xiànzài] 几点[jǐdiǎn] ？|Bây giờ là mấy giờ?
+今天[jīntiān] 星期三[xīngqīsān] 。|Hôm nay là thứ tư.
+明天[míngtiān] 是[shì] 我[wǒ] 的[de] 生日[shēngrì] 。|Ngày mai là sinh nhật tôi.
+我[wǒ] 七点[qīdiǎn] 起床[qǐchuáng] 。|Tôi dậy lúc bảy giờ.
+他[tā] 昨天[zuótiān] 没[méi] 来[lái] 。|Hôm qua anh ấy không đến.
+下午[xiàwǔ] 两点[liǎngdiǎn] 上课[shàngkè] 。|Hai giờ chiều vào học.
+你[nǐ] 什么[shénme] 时候[shíhou] 回家[huíjiā] ？|Khi nào bạn về nhà?
+今年[jīnnián] 是[shì] 二[èr] 零[líng] 二[èr] 六年[liùnián] 。|Năm nay là năm 2026.
+我[wǒ] 睡[shuì] 了[le] 八个[bāgè] 小时[xiǎoshí] 。|Tôi đã ngủ tám tiếng.
+# Mua sắm
+这件[zhèjiàn] 衣服[yīfu] 多少钱[duōshǎoqián] ？|Bộ quần áo này bao nhiêu tiền?
+太贵[tàiguì] 了[le] ， 我[wǒ] 不[bù] 买[mǎi] 。|Đắt quá, tôi không mua.
+这个[zhège] 很[hěn] 便宜[piányi] 。|Cái này rất rẻ.
+妈妈[māma] 去[qù] 超市[chāoshì] 买菜[mǎicài] 。|Mẹ đi siêu thị mua rau.
+你[nǐ] 要[yào] 买[mǎi] 什么[shénme] ？|Bạn muốn mua gì?
+那本书[nàběnshū] 二十块[èrshíkuài] 钱[qián] 。|Quyển sách đó hai mươi tệ.
+我[wǒ] 想[xiǎng] 买[mǎi] 一个[yígè] 手机[shǒujī] 。|Tôi muốn mua một chiếc điện thoại.
+这儿[zhèr] 有[yǒu] 大[dà] 的[de] 吗[ma] ？|Ở đây có cái to không?
+她[tā] 买[mǎi] 了[le] 一把[yībǎ] 椅子[yǐzi] 。|Cô ấy đã mua một cái ghế.
+# Nơi chốn
+你家[nǐjiā] 在[zài] 哪儿[nǎr] ？|Nhà bạn ở đâu?
+医院[yīyuàn] 在[zài] 学校[xuéxiào] 后边[hòubiān] 。|Bệnh viện ở phía sau trường.
+桌子[zhuōzi] 上[shàng] 有[yǒu] 两本书[liǎngběnshū] 。|Trên bàn có hai quyển sách.
+我[wǒ] 住[zhù] 在[zài] 北京[běijīng] 。|Tôi sống ở Bắc Kinh.
+书店[shūdiàn] 在[zài] 前边[qiánbiān] 。|Hiệu sách ở phía trước.
+猫[māo] 在[zài] 椅子[yǐzi] 下边[xiàbiān] 。|Con mèo ở dưới ghế.
+他[tā] 不[bù] 在家[zàijiā] 。|Anh ấy không ở nhà.
+房间[fángjiān] 里[lǐ] 没有[méiyǒu] 人[rén] 。|Trong phòng không có ai.
+那里[nàlǐ] 有[yǒu] 一个[yígè] 超市[chāoshì] 。|Ở đó có một siêu thị.
+# Đi lại
+我[wǒ] 坐[zuò] 出租车[chūzūchē] 去[qù] 。|Tôi đi bằng taxi.
+他[tā] 开车[kāichē] 上班[shàngbān] 。|Anh ấy lái xe đi làm.
+我们[wǒmen] 坐飞机[zuòfēijī] 去[qù] 中国[Zhōngguó] 。|Chúng tôi đi Trung Quốc bằng máy bay.
+火车[huǒchē] 几点[jǐdiǎn] 开[kāi] ？|Mấy giờ tàu chạy?
+你[nǐ] 怎么[zěnme] 来[lái] 的[de] ？|Bạn đến bằng gì?
+我[wǒ] 明天[míngtiān] 去[qù] 北京[běijīng] 。|Ngày mai tôi đi Bắc Kinh.
+她[tā] 去[qù] 商店[shāngdiàn] 了[le] 。|Cô ấy đi cửa hàng rồi.
+我们[wǒmen] 坐火车[zuòhuǒchē] 去[qù] 吧[ba] 。|Chúng ta đi bằng tàu hỏa đi.
+他们[tāmen] 什么[shénme] 时候[shíhou] 到[dào] ？|Khi nào họ đến?
+# Thời tiết
+今天天气[jīntiāntiānqì] 很[hěn] 好[hǎo] 。|Hôm nay thời tiết rất đẹp.
+外边[wàibian] 下雨[xiàyǔ] 了[le] 。|Bên ngoài mưa rồi.
+昨天[zuótiān] 非常[fēicháng] 冷[lěng] 。|Hôm qua rất lạnh.
+今天[jīntiān] 太[tài] 热[rè] 了[le] 。|Hôm nay nóng quá.
+明天[míngtiān] 会[huì] 下雪[xiàxuě] 吗[ma] ？|Ngày mai có tuyết không?
+那里[nàlǐ] 天气[tiānqì] 怎么样[zěnmeyàng] ？|Thời tiết ở đó thế nào?
+我[wǒ] 不[bù] 喜欢[xǐhuan] 下雨天[xiàyǔtiān] 。|Tôi không thích trời mưa.
+今天[jīntiān] 有点儿[yǒudiǎnr] 冷[lěng] 。|Hôm nay hơi lạnh.
+下雨[xiàyǔ] 了[le] ， 别出去[biéchūqù] 。|Mưa rồi, đừng ra ngoài.
+# Công việc
+你[nǐ] 在[zài] 哪儿[nǎr] 工作[gōngzuò] ？|Bạn làm việc ở đâu?
+我[wǒ] 在[zài] 医院[yīyuàn] 工作[gōngzuò] 。|Tôi làm việc ở bệnh viện.
+他[tā] 今天[jīntiān] 很[hěn] 忙[máng] 。|Hôm nay anh ấy rất bận.
+我[wǒ] 九点[jiǔdiǎn] 上班[shàngbān] 。|Tôi đi làm lúc chín giờ.
+她[tā] 是[shì] 我们[wǒmen] 的[de] 老师[lǎoshī] 。|Cô ấy là cô giáo của chúng tôi.
+今天[jīntiān] 我[wǒ] 休息[xiūxi] 。|Hôm nay tôi nghỉ.
+他[tā] 五点[wǔdiǎn] 下班[xiàbān] 。|Anh ấy tan làm lúc năm giờ.
+爸爸[bàba] 的[de] 工作[gōngzuò] 很[hěn] 忙[máng] 。|Công việc của bố rất bận.
+我[wǒ] 没有[méiyǒu] 工作[gōngzuò] 。|Tôi không có việc làm.
+# Sở thích
+你[nǐ] 喜欢[xǐhuan] 什么[shénme] ？|Bạn thích gì?
+我[wǒ] 喜欢[xǐhuan] 看[kàn] 电影[diànyǐng] 。|Tôi thích xem phim.
+他[tā] 爱[ài] 唱歌[chànggē] 。|Anh ấy thích hát.
+我们[wǒmen] 一起[yìqǐ] 看书[kànshū] 吧[ba] 。|Chúng ta cùng đọc sách đi.
+她[tā] 喜欢[xǐhuan] 听歌[tīnggē] 。|Cô ấy thích nghe nhạc.
+我[wǒ] 不[bù] 看电视[kàndiànshì] 。|Tôi không xem tivi.
+你[nǐ] 会[huì] 唱[chàng] 中文[Zhōngwén] 歌[gē] 吗[ma] ？|Bạn biết hát bài tiếng Trung không?
+孩子[háizi] 们[men] 在[zài] 外边[wàibian] 玩儿[wánr] 。|Bọn trẻ đang chơi bên ngoài.
+这个[zhège] 电影[diànyǐng] 很[hěn] 好看[hǎokàn] 。|Bộ phim này rất hay.
+# Sức khỏe
+我[wǒ] 生病[shēngbìng] 了[le] 。|Tôi bị ốm rồi.
+你[nǐ] 怎么[zěnme] 了[le] ？|Bạn sao thế?
+我[wǒ] 要[yào] 去[qù] 看[kàn] 医生[yīshēng] 。|Tôi phải đi khám bác sĩ.
+他[tā] 在[zài] 医院[yīyuàn] 看病[kànbìng] 。|Anh ấy đang khám bệnh ở bệnh viện.
+今天[jīntiān] 我[wǒ] 很[hěn] 累[lèi] 。|Hôm nay tôi rất mệt.
+多喝水[duōhēshuǐ] ， 多[duō] 休息[xiūxi] 。|Uống nhiều nước, nghỉ nhiều vào.
+你好[nǐhǎo] 点儿[diǎnr] 了[le] 吗[ma] ？|Bạn đỡ hơn chưa?
+我[wǒ] 想[xiǎng] 睡觉[shuìjiào] 。|Tôi muốn ngủ.
+奶奶[nǎinai] 身体[shēntǐ] 很[hěn] 好[hǎo] 。|Bà rất khỏe.
+# Điện thoại, giao tiếp
+喂[wèi] ， 你[nǐ] 是[shì] 谁[shuí] ？|A lô, ai đấy?
+我[wǒ] 在[zài] 打电话[dǎdiànhuà] 。|Tôi đang gọi điện.
+请[qǐng] 你[nǐ] 说[shuō] 慢[màn] 一点儿[yìdiǎnr] 。|Xin bạn nói chậm một chút.
+我[wǒ] 听不懂[tīngbùdǒng] 。|Tôi nghe không hiểu.
+你[nǐ] 会[huì] 说[shuō] 汉语[Hànyǔ] 吗[ma] ？|Bạn biết nói tiếng Trung không?
+他[tā] 会[huì] 说[shuō] 三种[sānzhǒng] 语言[yǔyán] 。|Anh ấy nói được ba thứ tiếng.
+这[zhè] 是[shì] 谁[shéi] 的[de] 手机[shǒujī] ？|Đây là điện thoại của ai?
+你[nǐ] 能[néng] 帮[bāng] 我[wǒ] 吗[ma] ？|Bạn giúp tôi được không?
+老师[lǎoshī] 在[zài] 说[shuō] 什么[shénme] ？|Thầy đang nói gì?
+# Bạn bè
+他[tā] 是[shì] 我[wǒ] 的[de] 好[hǎo] 朋友[péngyou] 。|Anh ấy là bạn tốt của tôi.
+我[wǒ] 和[hé] 朋友[péngyou] 去[qù] 看[kàn] 电影[diànyǐng] 。|Tôi đi xem phim với bạn.
+你[nǐ] 认识[rènshi] 她[tā] 吗[ma] ？|Bạn có quen cô ấy không?
+我[wǒ] 的[de] 朋友[péngyou] 都[dōu] 很[hěn] 好[hǎo] 。|Bạn tôi đều rất tốt.
+她[tā] 有[yǒu] 男朋友[nánpéngyou] 了[le] 。|Cô ấy có bạn trai rồi.
+我[wǒ] 请[qǐng] 你[nǐ] 吃饭[chīfàn] 。|Tôi mời bạn ăn cơm.
+朋友[péngyou] 给[gěi] 我[wǒ] 一[yī] 本书[běnshū] 。|Bạn cho tôi một quyển sách.
+我们[wǒmen] 是[shì] 同学[tóngxué] 。|Chúng tôi là bạn học.
+他家[tājiā] 很漂亮[hěnpiàoliàng] 。|Nhà anh ấy rất đẹp.
+# Đồ vật
+这[zhè] 是[shì] 我[wǒ] 的[de] 电脑[diànnǎo] 。|Đây là máy tính của tôi.
+那个[nàge] 杯子[bēizi] 很大[hěndà] 。|Cái cốc kia rất to.
+我[wǒ] 的[de] 书[shū] 在[zài] 哪里[nǎlǐ] ？|Sách của tôi ở đâu?
+桌子[zhuōzi] 上[shàng] 有[yǒu] 一杯[yībēi] 茶[chá] 。|Trên bàn có một cốc trà.
+这[zhè] 不是[búshì] 我[wǒ] 的[de] 东西[dōngxi] 。|Đây không phải đồ của tôi.
+他[tā] 有[yǒu] 两个[liǎnggè] 手机[shǒujī] 。|Anh ấy có hai chiếc điện thoại.
+这些[zhèxiē] 书[shū] 都[dōu] 是[shì] 新[xīn] 的[de] 。|Những quyển sách này đều mới.
+我[wǒ] 没[méi] 看见[kànjiàn] 你[nǐ] 的[de] 包[bāo] 。|Tôi không thấy túi của bạn.
+那[nà] 是[shì] 什么[shénme] ？|Kia là cái gì?

@@ -58,7 +58,7 @@
 領事	りょうじ	lãnh sự
 留守番	るすばん	trông nhà
 # Bài 4: Cơ thể và sức khỏe (1)
-おだいじに		giữ gìn sức khỏe nhé
+お大事に	おだいじに	giữ gìn sức khỏe nhé
 親指	おやゆび	ngón cái
 オルガン		đàn organ
 かゆい		ngứa
@@ -77,8 +77,8 @@
 しゃっくり		nấc cụt
 重体	じゅうたい	bệnh nặng nguy kịch
 生ずる	しょうずる	nảy sinh
-# Bài 5: Cơ thể và sức khỏe (2)
 小便	しょうべん	tiểu tiện
+# Bài 5: Cơ thể và sức khỏe (2)
 消耗	しょうもう	tiêu hao
 芯	しん	lõi, ruột
 心身	しんしん	tâm trí và thân thể
@@ -97,8 +97,8 @@
 内科	ないか	nội khoa
 治す	なおす	chữa bệnh
 中指	なかゆび	ngón giữa
-# Bài 6: Cơ thể và sức khỏe (3)
 睨む	にらむ	lườm
+# Bài 6: Cơ thể và sức khỏe (3)
 吐き気	はきけ	cảm giác buồn nôn
 バック		phía sau, nền
 肘	ひじ	khuỷu tay
@@ -117,6 +117,8 @@
 薬品	やくひん	dược phẩm
 火傷	やけど	vết bỏng
 輸血	ゆけつ	truyền máu
+足元	あしもと	dưới chân
+洗面	せんめん	rửa mặt
 # Bài 7: Ăn uống (1)
 味わう	あじわう	nếm, thưởng thức
 脂	あぶら	mỡ
@@ -188,7 +190,7 @@
 蒸す	むす	hấp
 メニュー		thực đơn
 餅	もち	bánh giầy
-ゆでる		luộc
+茹でる	ゆでる	luộc
 養分	ようぶん	chất dinh dưỡng
 湧く	わく	trào ra, phun lên
 椀	わん	bát canh gỗ
@@ -232,8 +234,8 @@
 じゅうたん		tấm thảm
 障子	しょうじ	cửa trượt giấy
 食器	しょっき	bát đĩa
-# Bài 13: Nhà cửa và đồ dùng (3)
 真空	しんくう	chân không
+# Bài 13: Nhà cửa và đồ dùng (3)
 寝台	しんだい	giường ngủ (tàu, viện)
 水筒	すいとう	bình nước mang theo
 隙間	すきま	khe hở
@@ -273,8 +275,8 @@
 風呂敷	ふろしき	khăn gói đồ
 別荘	べっそう	biệt thự nghỉ mát
 便所	べんじょ	nhà xí
-# Bài 15: Nhà cửa và đồ dùng (5)
 ペンチ		cái kìm
+# Bài 15: Nhà cửa và đồ dùng (5)
 箒	ほうき	cây chổi
 包装	ほうそう	đóng gói
 庖丁	ほうちょう	dao làm bếp
@@ -293,6 +295,7 @@
 ロッカー		tủ khóa
 ロビー		sảnh
 碗	わん	bát sứ
+自宅	じたく	nhà riêng
 # Bài 16: Quần áo và ngoại hình (1)
 青白い	あおじろい	xanh xao
 編物	あみもの	đồ đan
@@ -338,8 +341,8 @@
 足袋	たび	tất kiểu Nhật
 縮れる	ちぢれる	xoăn, quăn
 茶色い	ちゃいろい	nâu (tính từ)
-# Bài 18: Quần áo và ngoại hình (3)
 長方形	ちょうほうけい	hình chữ nhật
+# Bài 18: Quần áo và ngoại hình (3)
 艶	つや	độ bóng
 銅	どう	đồng (kim loại)
 ナイロン		ni lông
@@ -360,10 +363,10 @@
 ブラウス		áo sơ mi nữ
 ブローチ		trâm cài
 閉会	へいかい	bế mạc
-# Bài 19: Quần áo và ngoại hình (4)
 包帯	ほうたい	băng bó
 ぼろ		giẻ rách
 マスク		khẩu trang, mặt nạ
+# Bài 19: Quần áo và ngoại hình (4)
 真っ黒	まっくろ	đen kịt
 真っ青	まっさお	xanh ngắt, tái mét
 真っ白	まっしろ	trắng tinh
@@ -383,12 +386,15 @@
 レンズ		thấu kính
 和服	わふく	trang phục Nhật
 ワンピース		váy liền
+着替える	きがえる	thay quần áo
+見上げる	みあげる	ngước nhìn
+水着	みずぎ	đồ bơi
 # Bài 20: Thời gian (1)
 明け方	あけがた	rạng đông
 改めて	あらためて	lại lần nữa, một dịp khác
 一昨年	いっさくねん	năm kia (trang trọng)
 いっていらっしゃい		đi nhé (lịch sự)
-いってらっしゃい		đi nhé
+行ってらっしゃい	いってらっしゃい	đi nhé
 往復	おうふく	khứ hồi
 おまちください		xin vui lòng chờ
 おやすみ		chúc ngủ ngon
@@ -423,8 +429,8 @@
 月日	つきひ	ngày tháng
 低下	ていか	suy giảm
 定休日	ていきゅうび	ngày nghỉ định kỳ
-# Bài 22: Thời gian (3)
 テンポ		nhịp độ
+# Bài 22: Thời gian (3)
 当日	とうじつ	đúng ngày hôm đó
 登場	とうじょう	xuất hiện (trên sân khấu)
 日時	にちじ	ngày giờ
@@ -443,6 +449,7 @@
 夕立	ゆうだち	mưa rào buổi chiều
 ラッシュアワー		giờ cao điểm
 ランチ		bữa trưa (nhẹ)
+元日	がんじつ	ngày mồng một Tết
 # Bài 23: Số lượng và đo lường (1)
 イコール		bằng, dấu bằng
 一定	いってい	nhất định, cố định
@@ -463,8 +470,8 @@
 区域	くいき	khu vực (phân định)
 偶数	ぐうすう	số chẵn
 桁	けた	hàng số, chữ số
-# Bài 24: Số lượng và đo lường (2)
 限度	げんど	mức giới hạn
+# Bài 24: Số lượng và đo lường (2)
 高度	こうど	độ cao, trình độ cao
 超える	こえる	vượt (mức)
 個体	こたい	cá thể
@@ -483,8 +490,8 @@
 正方形	せいほうけい	hình vuông
 センチ		xăng ti mét
 相違	そうい	sự khác nhau
-# Bài 25: Số lượng và đo lường (3)
 測定	そくてい	đo lường
+# Bài 25: Số lượng và đo lường (3)
 揃う	そろう	đầy đủ, đồng đều
 損得	そんとく	lợi và hại
 対策	たいさく	đối sách
@@ -524,6 +531,7 @@
 リットル		lít
 零点	れいてん	điểm không
 レベル		trình độ, mức độ
+限り	かぎり	giới hạn, trong phạm vi
 # Bài 27: Đi lại và du lịch (1)
 遠足	えんそく	chuyến dã ngoại (trường học)
 大通り	おおどおり	đại lộ
@@ -541,8 +549,8 @@
 線路	せんろ	đường ray
 タイア		lốp xe
 脱線	だっせん	trật đường ray
-# Bài 28: Đi lại và du lịch (2)
 定期券	ていきけん	vé tháng
+# Bài 28: Đi lại và du lịch (2)
 停止	ていし	đình chỉ
 鉄橋	てっきょう	cầu sắt
 上り	のぼり	tàu lên, chiều đi lên
@@ -559,6 +567,7 @@
 来日	らいにち	đến Nhật
 寮	りょう	ký túc xá
 レジャー		giải trí lúc rảnh
+乗り越し	のりこし	đi quá ga
 # Bài 29: Nơi chốn và phương hướng (1)
 緯度	いど	vĩ độ
 欧米	おうべい	Âu Mỹ
@@ -600,8 +609,8 @@
 東西	とうざい	đông tây
 東洋	とうよう	phương Đông
 南極	なんきょく	Nam Cực
-# Bài 31: Nơi chốn và phương hướng (3)
 南米	なんべい	Nam Mỹ
+# Bài 31: Nơi chốn và phương hướng (3)
 南北	なんぼく	bắc nam
 載せる	のせる	đăng lên, đặt lên
 半径	はんけい	bán kính
@@ -621,8 +630,9 @@
 四つ角	よつかど	ngã tư, góc phố
 流域	りゅういき	lưu vực
 両側	りょうがわ	hai bên
+領	りょう	lãnh thổ
 # Bài 32: Trường học và học tập (1)
-あらすじ		tóm tắt cốt truyện
+粗筋	あらすじ	tóm tắt cốt truyện
 育児	いくじ	nuôi dạy trẻ
 一流	いちりゅう	hàng đầu, hạng nhất
 教わる	おそわる	được dạy
@@ -639,6 +649,7 @@
 基礎	きそ	nền móng
 基盤	きばん	nền tảng
 キャンパス		khuôn viên trường
+# Bài 33: Trường học và học tập (2)
 稽古	けいこ	luyện tập, tập dượt
 研修	けんしゅう	đào tạo nghiệp vụ
 高級	こうきゅう	cao cấp (hàng)
@@ -646,7 +657,6 @@
 校舎	こうしゃ	tòa nhà trường học
 功績	こうせき	công lao
 校庭	こうてい	sân trường
-# Bài 33: Trường học và học tập (2)
 高等	こうとう	cao đẳng, bậc cao
 コース		khóa học, lộ trình
 在学	ざいがく	đang theo học
@@ -657,6 +667,7 @@
 小学生	しょうがくせい	học sinh tiểu học
 上級	じょうきゅう	cấp cao, trình độ cao
 初級	しょきゅう	sơ cấp
+# Bài 34: Trường học và học tập (3)
 助教授	じょきょうじゅ	phó giáo sư
 人文科学	じんぶんかがく	khoa học nhân văn
 針路	しんろ	hướng đi (tàu)
@@ -667,12 +678,14 @@
 日課	にっか	việc hằng ngày
 引算	ひきざん	phép trừ
 瞳	ひとみ	con ngươi
-ひゃっかじてん		bách khoa toàn thư
+百科事典	ひゃっかじてん	bách khoa toàn thư
 プログラム		chương trình
 幼稚園	ようちえん	trường mẫu giáo
 予備	よび	dự bị
 和英	わえい	Nhật - Anh
-# Bài 34: Công việc và công ty (1)
+初歩	しょほ	sơ bộ, bước đầu
+弟子	でし	đệ tử, học trò
+# Bài 35: Công việc và công ty (1)
 打合せ	うちあわせ	buổi họp trao đổi trước
 映す	うつす	chiếu, phản chiếu
 御中	おんちゅう	kính gửi (cơ quan)
@@ -688,8 +701,8 @@
 出勤	しゅっきん	đi làm
 主役	しゅやく	vai chính
 商社	しょうしゃ	công ty thương mại
-# Bài 35: Công việc và công ty (2)
 職人	しょくにん	thợ thủ công
+# Bài 36: Công việc và công ty (2)
 制作	せいさく	sáng tác, chế tác
 全集	ぜんしゅう	toàn tập
 造船	ぞうせん	đóng tàu
@@ -704,7 +717,8 @@
 目上	めうえ	cấp trên
 役所	やくしょ	cơ quan hành chính
 役目	やくめ	nhiệm vụ, vai trò
-# Bài 36: Tiền bạc và mua bán (1)
+人事	じんじ	nhân sự
+# Bài 37: Tiền bạc và mua bán (1)
 受取	うけとり	biên lai
 受け持つ	うけもつ	đảm nhận
 売上	うりあげ	doanh thu
@@ -725,7 +739,7 @@
 配る	くばる	phân phát
 月給	げっきゅう	lương tháng
 項目	こうもく	hạng mục
-# Bài 37: Tiền bạc và mua bán (2)
+# Bài 38: Tiền bạc và mua bán (2)
 小遣い	こづかい	tiền tiêu vặt
 差し引き	さしひき	khấu trừ
 紙幣	しへい	tiền giấy
@@ -747,7 +761,7 @@
 定価	ていか	giá niêm yết
 手入れ	ていれ	chăm sóc, bảo dưỡng
 特売	とくばい	bán giảm giá đặc biệt
-# Bài 38: Tiền bạc và mua bán (3)
+# Bài 39: Tiền bạc và mua bán (3)
 売店	ばいてん	quầy bán hàng nhỏ
 売買	ばいばい	mua bán
 発売	はつばい	bán ra thị trường
@@ -768,7 +782,7 @@
 利害	りがい	lợi hại
 領収	りょうしゅう	sự nhận tiền
 割引	わりびき	giảm giá
-# Bài 39: Thiên nhiên và thời tiết (1)
+# Bài 40: Thiên nhiên và thời tiết (1)
 暖まる	あたたまる	ấm lên
 暖める	あたためる	làm ấm
 あふれる		tràn ngập
@@ -789,8 +803,8 @@
 漁業	ぎょぎょう	ngư nghiệp
 空中	くうちゅう	trên không
 クーラー		máy lạnh
-# Bài 40: Thiên nhiên và thời tiết (2)
 くるむ		bọc, quấn
+# Bài 41: Thiên nhiên và thời tiết (2)
 下水	げすい	nước thải
 こぼす		làm đổ, rơi vãi
 こぼれる		tràn ra, vãi ra
@@ -810,9 +824,9 @@
 水滴	すいてき	giọt nước
 水分	すいぶん	hơi nước, độ nước
 水平	すいへい	nằm ngang
-# Bài 41: Thiên nhiên và thời tiết (3)
 水平線	すいへいせん	đường chân trời trên biển
 性質	せいしつ	tính chất
+# Bài 42: Thiên nhiên và thời tiết (3)
 滝	たき	thác nước
 断水	だんすい	cúp nước
 地下水	ちかすい	nước ngầm
@@ -831,9 +845,9 @@
 花火	はなび	pháo hoa
 張り切る	はりきる	hăng hái
 半島	はんとう	bán đảo
-# Bài 42: Thiên nhiên và thời tiết (4)
 日当たり	ひあたり	hướng nắng
 日陰	ひかげ	bóng râm mát
+# Bài 43: Thiên nhiên và thời tiết (4)
 日差し	ひざし	tia nắng
 日の入り	ひのいり	mặt trời lặn
 日の出	ひので	mặt trời mọc
@@ -852,7 +866,10 @@
 溶岩	ようがん	dung nham
 冷凍	れいとう	đông lạnh
 列島	れっとう	quần đảo
-# Bài 43: Động vật và cây cối (1)
+荒れる	あれる	dữ dội, hoang tàn
+地面	じめん	mặt đất
+水面	すいめん	mặt nước
+# Bài 44: Động vật và cây cối (1)
 足跡	あしあと	dấu chân
 生け花	いけばな	nghệ thuật cắm hoa
 植木	うえき	cây cảnh
@@ -870,7 +887,7 @@
 杉	すぎ	cây tuyết tùng
 セメント		xi măng
 大木	たいぼく	cây cổ thụ
-# Bài 44: Động vật và cây cối (2)
+# Bài 45: Động vật và cây cối (2)
 竹	たけ	cây tre
 建つ	たつ	được xây lên
 炭鉱	たんこう	mỏ than
@@ -888,13 +905,13 @@
 真似る	まねる	bắt chước (động từ)
 木材	もくざい	gỗ, vật liệu gỗ
 湯飲み	ゆのみ	chén trà
-# Bài 45: Cảm xúc (1)
-あきれる		ngạc nhiên, chán ngán
+# Bài 46: Cảm xúc (1)
+呆れる	あきれる	ngạc nhiên, chán ngán
 あくび		cái ngáp
 憧れる	あこがれる	ngưỡng mộ, khao khát
 暴れる	あばれる	làm loạn, quậy
 有難い	ありがたい	biết ơn
-あわただしい		vội vã, tất bật
+慌ただしい	あわただしい	vội vã, tất bật
 あわてる		hoảng hốt
 威張る	いばる	ra vẻ, kiêu căng
 嫌がる	いやがる	tỏ ra ghét
@@ -903,15 +920,15 @@
 羨ましい	うらやましい	ghen tị (tính từ)
 羨む	うらやむ	ghen tị, thèm muốn
 拝む	おがむ	chắp tay lạy
-おきのどくに		thật đáng tiếc cho bạn
+お気の毒に	おきのどくに	thật đáng tiếc cho bạn
 惜しい	おしい	đáng tiếc, suýt
-おじゃまします		xin phép làm phiền
+お邪魔します	おじゃまします	xin phép làm phiền
 落着く	おちつく	bình tĩnh lại
 驚かす	おどろかす	làm ngạc nhiên
-おまたせしました		xin lỗi đã để chờ
+お待たせしました	おまたせしました	xin lỗi đã để chờ
 おまちどおさま		xin lỗi vì để đợi lâu
-# Bài 46: Cảm xúc (2)
 恩恵	おんけい	ân huệ, lợi ích
+# Bài 47: Cảm xúc (2)
 かわいがる		cưng chiều
 感激	かんげき	cảm kích
 感ずる	かんずる	cảm nhận
@@ -919,7 +936,7 @@
 空想	くうそう	không tưởng
 くたびれる		mệt lử
 悔やむ	くやむ	hối tiếc
-ごくろうさま		cảm ơn vì đã vất vả
+ご苦労様	ごくろうさま	cảm ơn vì đã vất vả
 娯楽	ごらく	giải trí
 災難	さいなん	tai họa
 妨げる	さまたげる	gây cản trở
@@ -932,8 +949,8 @@
 折角	せっかく	mất công, hiếm khi
 そういえば		nhắc mới nhớ
 溜息	ためいき	tiếng thở dài
-# Bài 47: Cảm xúc (3)
 出合い	であい	chạm mặt, gặp gỡ
+# Bài 48: Cảm xúc (3)
 どきどき		hồi hộp
 慰める	なぐさめる	an ủi
 憎む	にくむ	căm ghét
@@ -947,14 +964,16 @@
 ぶつぶつ		lẩm bẩm
 平気	へいき	dửng dưng, không sao
 まごまご		lúng túng, loay hoay
-みじめ		thảm hại
+惨め	みじめ	thảm hại
 恵まれる	めぐまれる	được ban cho, may mắn có
 めでたい		đáng mừng, vui
 面倒臭い	めんどうくさい	phiền toái
 友好	ゆうこう	hữu nghị
 欲張り	よくばり	kẻ tham lam
 汚す	よごす	làm bẩn
-# Bài 48: Tính cách và con người (1)
+おかまいなく		xin đừng bận tâm
+見詰める	みつめる	nhìn chằm chằm
+# Bài 49: Tính cách và con người (1)
 厚かましい	あつかましい	trơ trẽn
 怪しい	あやしい	đáng ngờ
 勇ましい	いさましい	dũng mãnh
@@ -976,21 +995,21 @@
 しいんと		im phăng phắc
 静まる	しずまる	lắng xuống
 姿勢	しせい	tư thế
-# Bài 49: Tính cách và con người (2)
 しつこい		dai dẳng, nồng
+# Bài 50: Tính cách và con người (2)
 消極的	しょうきょくてき	tiêu cực
 正面	しょうめん	chính diện
-ずうずうしい		mặt dày, trơ
+図々しい	ずうずうしい	mặt dày, trơ
 涼む	すずむ	hóng mát
 素直	すなお	ngoan, thật thà
-ずるい		gian xảo
+狡い	ずるい	gian xảo
 騒々しい	そうぞうしい	huyên náo
 素質	そしつ	tố chất
 そそっかしい		hấp tấp, đoảng
 率直	そっちょく	thẳng thắn
 対照	たいしょう	tương phản, đối chiếu
 頼もしい	たのもしい	đáng tin cậy
-だます		lừa
+騙す	だます	lừa
 ダム		cái đập
 だらしない		luộm thuộm
 力強い	ちからづよい	mạnh mẽ, vững tin
@@ -998,8 +1017,8 @@
 特長	とくちょう	điểm mạnh đặc trưng
 生意気	なまいき	hỗn xược
 憎い	にくい	đáng ghét
-# Bài 50: Tính cách và con người (3)
 憎らしい	にくらしい	dễ ghét
+# Bài 51: Tính cách và con người (3)
 にこにこ		tươi cười
 鈍い	にぶい	cùn, chậm chạp
 呑気	のんき	vô tư lự
@@ -1020,7 +1039,9 @@
 幼稚	ようち	ấu trĩ
 乱暴	らんぼう	thô bạo, bạo lực
 若々しい	わかわかしい	trẻ trung
-# Bài 51: Giao tiếp và ngôn ngữ (1)
+懸命	けんめい	hết sức, chăm chỉ
+喧しい	やかましい	ồn ào
+# Bài 52: Giao tiếp và ngôn ngữ (1)
 あいまい		mơ hồ
 アクセント		trọng âm
 宛名	あてな	tên người nhận
@@ -1042,8 +1063,8 @@
 解説	かいせつ	giải thích, bình luận
 解答	かいとう	lời giải, đáp án
 回答	かいとう	hồi đáp
-# Bài 52: Giao tiếp và ngôn ngữ (2)
 概論	がいろん	khái luận
+# Bài 53: Giao tiếp và ngôn ngữ (2)
 帰す	かえす	cho về
 書取	かきとり	viết chính tả
 過失	かしつ	sơ suất
@@ -1064,8 +1085,8 @@
 形容動詞	けいようどうし	tính từ đuôi na
 気配	けはい	dấu hiệu, cảm giác
 原稿	げんこう	bản thảo
-# Bài 53: Giao tiếp và ngôn ngữ (3)
 請う	こう	xin, cầu xin
+# Bài 54: Giao tiếp và ngôn ngữ (3)
 公式	こうしき	công thức, chính thức
 口実	こうじつ	cái cớ
 公表	こうひょう	công bố công khai
@@ -1085,9 +1106,9 @@
 洒落	しゃれ	câu đùa, chơi chữ
 習字	しゅうじ	tập viết chữ đẹp
 熟語	じゅくご	từ ghép, thành ngữ
-# Bài 54: Giao tiếp và ngôn ngữ (4)
 主語	しゅご	chủ ngữ
 述語	じゅつご	vị ngữ
+# Bài 55: Giao tiếp và ngôn ngữ (4)
 順序	じゅんじょ	trình tự
 省略	しょうりゃく	lược bỏ
 書道	しょどう	thư pháp
@@ -1107,10 +1128,10 @@
 でたらめ		bừa bãi, nói bậy
 問い合わせ	といあわせ	hỏi thông tin
 投書	とうしょ	thư bạn đọc
-# Bài 55: Giao tiếp và ngôn ngữ (5)
-どなる		quát mắng
+怒鳴る	どなる	quát mắng
 謎謎	なぞなぞ	câu đố
 倣う	ならう	bắt chước theo
+# Bài 56: Giao tiếp và ngôn ngữ (5)
 発想	はっそう	ý tưởng, cách nghĩ
 話合い	はなしあい	cuộc bàn bạc
 話し掛ける	はなしかける	bắt chuyện
@@ -1129,11 +1150,11 @@
 振り仮名	ふりがな	chữ kana chú âm
 プリント		bản in, tờ phát
 文房具	ぶんぼうぐ	văn phòng phẩm
-# Bài 56: Giao tiếp và ngôn ngữ (6)
 文脈	ぶんみゃく	ngữ cảnh
 方言	ほうげん	phương ngữ
 見舞う	みまう	thăm hỏi (người ốm)
 名詞	めいし	danh từ
+# Bài 57: Giao tiếp và ngôn ngữ (6)
 命ずる	めいずる	ra lệnh, bổ nhiệm
 面接	めんせつ	phỏng vấn (xin việc)
 物語る	ものがたる	kể lại, cho thấy
@@ -1148,10 +1169,14 @@
 欄	らん	cột, mục
 リポート		bài báo cáo
 略す	りゃくす	viết tắt, giản lược
-ローマじ		chữ cái La tinh
+ローマ字	ローマじ	chữ cái La tinh
 論ずる	ろんずる	bàn luận, tranh luận
 詫びる	わびる	tạ lỗi
-# Bài 57: Nghệ thuật và giải trí (1)
+兆	ちょう	nghìn tỷ
+うなずく		gật đầu
+職場	しょくば	nơi làm việc
+台詞	せりふ	lời thoại
+# Bài 58: Nghệ thuật và giải trí (1)
 写る	うつる	được chụp vào ảnh
 演劇	えんげき	kịch nghệ
 オーケストラ		dàn nhạc
@@ -1174,7 +1199,7 @@
 随筆	ずいひつ	tùy bút
 図鑑	ずかん	sách tranh tra cứu
 ステージ		sân khấu, giai đoạn
-# Bài 58: Nghệ thuật và giải trí (2)
+# Bài 59: Nghệ thuật và giải trí (2)
 創作	そうさく	sáng tác
 だいいち		trước tiên, thứ nhất
 太鼓	たいこ	cái trống
@@ -1196,7 +1221,7 @@
 役者	やくしゃ	diễn viên
 リズム		nhịp điệu
 録音	ろくおん	ghi âm
-# Bài 59: Thể thao và thi đấu
+# Bài 60: Thể thao và thi đấu
 佚	いつ	mất mát, thất lạc
 討つ	うつ	thảo phạt, đánh
 お代わり	おかわり	thêm phần nữa
@@ -1222,7 +1247,7 @@
 やっつける		hạ gục
 ランニング		chạy bộ
 割算	わりざん	phép chia
-# Bài 60: Khoa học và công nghệ (1)
+# Bài 61: Khoa học và công nghệ (1)
 圧縮	あっしゅく	nén
 アンテナ		ăng ten
 一斉	いっせい	đồng loạt
@@ -1242,8 +1267,8 @@
 乾電池	かんでんち	pin khô
 器械	きかい	dụng cụ, máy nhỏ
 屑	くず	đồ bỏ, cặn bã
-# Bài 61: Khoa học và công nghệ (2)
 組合せ	くみあわせ	sự kết hợp
+# Bài 62: Khoa học và công nghệ (2)
 系統	けいとう	hệ thống, dòng
 見学	けんがく	tham quan học tập
 顕微鏡	けんびきょう	kính hiển vi
@@ -1263,8 +1288,8 @@
 磁石	じしゃく	nam châm
 自然科学	しぜんかがく	khoa học tự nhiên
 時速	じそく	vận tốc mỗi giờ
-# Bài 62: Khoa học và công nghệ (3)
 実用	じつよう	thực dụng
+# Bài 63: Khoa học và công nghệ (3)
 社会科学	しゃかいかがく	khoa học xã hội
 受話器	じゅわき	ống nghe điện thoại
 消毒	しょうどく	khử trùng
@@ -1283,8 +1308,8 @@
 体制	たいせい	thể chế
 ダイヤグラム		biểu đồ chạy tàu
 地質	ちしつ	địa chất
-# Bài 63: Khoa học và công nghệ (4)
 調整	ちょうせい	điều chỉnh
+# Bài 64: Khoa học và công nghệ (4)
 調節	ちょうせつ	điều tiết
 直流	ちょくりゅう	dòng điện một chiều
 貯蔵	ちょぞう	tàng trữ, dự trữ
@@ -1304,8 +1329,8 @@
 中味	なかみ	ruột, phần bên trong
 農薬	のうやく	thuốc trừ sâu
 能率	のうりつ	năng suất
-# Bài 64: Khoa học và công nghệ (5)
 乗換	のりかえ	sự chuyển tàu
+# Bài 65: Khoa học và công nghệ (5)
 発電	はつでん	phát điện
 破片	はへん	mảnh vỡ
 響き	ひびき	âm vang
@@ -1324,7 +1349,9 @@
 無限	むげん	vô hạn
 用途	ようと	công dụng
 理科	りか	môn khoa học
-# Bài 65: Pháp luật và chính trị (1)
+思い切り	おもいきり	hết sức mình
+全力	ぜんりょく	toàn lực
+# Bài 66: Pháp luật và chính trị (1)
 預かる	あずかる	nhận giữ hộ
 改正	かいせい	sửa đổi (luật)
 解放	かいほう	giải phóng
@@ -1345,7 +1372,7 @@
 侵入	しんにゅう	xâm nhập
 政党	せいとう	chính đảng
 攻める	せめる	tấn công (địch)
-# Bài 66: Pháp luật và chính trị (2)
+# Bài 67: Pháp luật và chính trị (2)
 宣伝	せんでん	tuyên truyền, quảng bá
 総理大臣	そうりだいじん	thủ tướng (Nhật)
 対立	たいりつ	đối lập
@@ -1365,7 +1392,9 @@
 役人	やくにん	quan chức
 油断	ゆだん	lơ đãng, chủ quan
 連合	れんごう	liên hợp, liên minh
-# Bài 67: Xã hội và văn hóa (1)
+それなら		nếu vậy thì
+行方	ゆくえ	tung tích
+# Bài 68: Xã hội và văn hóa (1)
 衣食住	いしょくじゅう	ăn mặc ở
 宴会	えんかい	tiệc chiêu đãi
 お参り	おまいり	đi lễ chùa
@@ -1384,7 +1413,7 @@
 国籍	こくせき	quốc tịch
 寺院	じいん	chùa chiền
 子孫	しそん	con cháu
-# Bài 68: Xã hội và văn hóa (2)
+# Bài 69: Xã hội và văn hóa (2)
 集合	しゅうごう	tập hợp
 神話	しんわ	thần thoại
 生存	せいぞん	sinh tồn
@@ -1402,7 +1431,7 @@
 催し	もよおし	sự kiện, buổi tổ chức
 蘇る	よみがえる	sống lại
 レクリェーション		hoạt động giải trí
-# Bài 69: Suy nghĩ và ý kiến (1)
+# Bài 70: Suy nghĩ và ý kiến (1)
 アイデア		ý tưởng
 あれこれ		cái này cái kia
 いつのまにか		không biết từ lúc nào
@@ -1427,7 +1456,7 @@
 好き好き	すきずき	tùy sở thích mỗi người
 全般	ぜんぱん	tổng thể
 存じる	ぞんじる	nghĩ, biết (khiêm nhường)
-# Bài 70: Suy nghĩ và ý kiến (2)
+# Bài 71: Suy nghĩ và ý kiến (2)
 存ずる	ぞんずる	nghĩ, biết (văn viết)
 例える	たとえる	ví như
 断定	だんてい	kết luận chắc chắn
@@ -1451,7 +1480,8 @@
 モデル		người mẫu, mô hình
 要領	ようりょう	mấu chốt, bí quyết
 例外	れいがい	ngoại lệ
-# Bài 71: Hành động và thao tác (1)
+お世話になりました	おせわになりました	cảm ơn đã giúp đỡ tôi
+# Bài 72: Hành động và thao tác (1)
 扇ぐ	あおぐ	quạt
 揚げる	あげる	chiên, rán
 埋める	うめる	chôn, lấp
@@ -1473,7 +1503,7 @@
 咥える	くわえる	ngậm
 削る	けずる	gọt, cắt bớt
 蹴る	ける	đá
-# Bài 72: Hành động và thao tác (2)
+# Bài 73: Hành động và thao tác (2)
 擦る	こする	chà xát
 転がす	ころがす	lăn (vật gì)
 転がる	ころがる	lăn
@@ -1495,7 +1525,7 @@
 直線	ちょくせん	đường thẳng
 通ずる	つうずる	thông suốt, am hiểu
 着ける	つける	đeo, đính
-# Bài 73: Hành động và thao tác (3)
+# Bài 74: Hành động và thao tác (3)
 突っ込む	つっこむ	lao vào, nhét vào
 綱	つな	dây chão
 繋がる	つながる	được nối, thông với
@@ -1507,17 +1537,17 @@
 捕える	とらえる	bắt được, nắm bắt
 取り出す	とりだす	lấy ra
 捕る	とる	bắt (cá, thú)
-なぐる		đấm, đánh
+殴る	なぐる	đấm, đánh
 撫でる	なでる	xoa, vuốt ve
 逃がす	にがす	thả đi, để sổng
 縫う	ぬう	khâu
 ねじ		đinh ốc
 捩る	ねじる	vặn, xoắn
-はがす		bóc ra
+剥がす	はがす	bóc ra
 掃く	はく	quét
 外れる	はずれる	tuột ra, trật
 ハンドル		tay lái, vô lăng
-# Bài 74: Hành động và thao tác (4)
+# Bài 75: Hành động và thao tác (4)
 ひっくり返す	ひっくりかえす	lật úp, lật đổ
 捻る	ひねる	vặn, xoay
 拭く	ふく	lau
@@ -1533,13 +1563,13 @@
 ほどく		tháo, cởi (nút)
 掘る	ほる	đào
 彫る	ほる	khắc, chạm
-またぐ		bước qua, vắt ngang
+跨ぐ	またぐ	bước qua, vắt ngang
 まとめる		gom lại, tổng kết
 剥く	むく	bóc, gọt vỏ
 もたれる		dựa vào, tựa
 揉む	もむ	xoa bóp
 破く	やぶく	xé rách (giấy, áo)
-# Bài 75: Di chuyển và vận động (1)
+# Bài 76: Di chuyển và vận động (1)
 移転	いてん	di chuyển, dời địa điểm
 浮かぶ	うかぶ	nổi lên, hiện ra
 浮かべる	うかべる	thả nổi, nghĩ ra
@@ -1557,15 +1587,15 @@
 碁	ご	cờ vây
 交差	こうさ	giao nhau
 腰掛ける	こしかける	ngồi xuống
+# Bài 77: Di chuyển và vận động (2)
 超す	こす	vượt quá (con số)
 ごめんください		có ai ở nhà không ạ
 こらえる		nén chịu
 敷く	しく	trải, lát
-すれちがう		đi ngang qua nhau
+すれ違う	すれちがう	đi ngang qua nhau
 ずれる		bị lệch
 接する	せっする	tiếp xúc
 逸れる	それる	lệch, chệch
-# Bài 76: Di chuyển và vận động (2)
 発つ	たつ	khởi hành
 近寄る	ちかよる	lại gần
 散らかす	ちらかす	bày bừa
@@ -1573,8 +1603,9 @@
 散る	ちる	rơi rụng, tàn
 通路	つうろ	lối đi
 突く	つく	đâm, chọc
-つまずく		vấp ngã
+躓く	つまずく	vấp ngã
 出入り	でいり	ra vào
+# Bài 78: Di chuyển và vận động (3)
 出迎える	でむかえる	ra đón
 通り掛かる	とおりかかる	tình cờ đi ngang
 退く	どく	tránh ra
@@ -1591,10 +1622,11 @@
 潜る	もぐる	lặn, chui vào
 よこす		gửi đến, đưa cho
 よる		do, dựa vào
-# Bài 77: Thay đổi và phát triển (1)
-あくまで		đến cùng
+振り向く	ふりむく	ngoảnh lại
+# Bài 79: Thay đổi và phát triển (1)
+飽くまで	あくまで	đến cùng
 挙げる	あげる	nêu ra, giơ lên
-あてはめる		áp dụng, lắp vào
+当てはめる	あてはめる	áp dụng, lắp vào
 あぶる		hơ lửa, nướng sơ
 余る	あまる	dư thừa
 改める	あらためる	sửa đổi
@@ -1611,7 +1643,7 @@
 きっかけ		cơ duyên, động cơ
 強化	きょうか	củng cố
 区切る	くぎる	ngăn chia
-# Bài 78: Thay đổi và phát triển (2)
+# Bài 80: Thay đổi và phát triển (2)
 激増	げきぞう	tăng vọt
 交替	こうたい	thay ca, thay phiên
 効力	こうりょく	hiệu lực
@@ -1621,7 +1653,7 @@
 仕上がる	しあがる	được hoàn thành
 茂る	しげる	mọc um tùm
 実績	じっせき	thành tích thực tế
-しぼむ		héo, xẹp
+萎む	しぼむ	héo, xẹp
 終了	しゅうりょう	kết thúc (trang trọng)
 縮小	しゅくしょう	thu nhỏ
 循環	じゅんかん	tuần hoàn
@@ -1631,7 +1663,7 @@
 ストップ		ngừng
 ずらす		dời, xê dịch
 生長	せいちょう	sinh trưởng
-# Bài 79: Thay đổi và phát triển (3)
+# Bài 81: Thay đổi và phát triển (3)
 性能	せいのう	tính năng
 整備	せいび	bảo trì, chỉnh trang
 増減	ぞうげん	tăng giảm
@@ -1652,7 +1684,7 @@
 退ける	どける	dẹp sang một bên
 留まる	とどまる	ở lại, dừng ở
 長引く	ながびく	kéo dài lê thê
-# Bài 80: Thay đổi và phát triển (4)
+# Bài 82: Thay đổi và phát triển (4)
 狙う	ねらう	nhắm vào
 延ばす	のばす	kéo dài thời hạn
 延びる	のびる	bị kéo dài
@@ -1672,18 +1704,18 @@
 燃やす	もやす	đốt cháy
 落第	らくだい	thi trượt, lưu ban
 分かれる	わかれる	chia nhánh, chia ra
-# Bài 81: Hợp tác và quan hệ (1)
+# Bài 83: Hợp tác và quan hệ (1)
 遭う	あう	gặp phải (chuyện xấu)
-あてはまる		phù hợp, đúng với
+当てはまる	あてはまる	phù hợp, đúng với
 甘やかす	あまやかす	nuông chiều
 争う	あらそう	tranh giành
 以後	いご	sau đó, từ nay
 映る	うつる	được phản chiếu
 敬う	うやまう	tôn kính, kính trọng
 応援	おうえん	cổ vũ
-おげんきで		chúc mạnh khỏe
+お元気で	おげんきで	chúc mạnh khỏe
 治める	おさめる	cai trị
-おどかす		dọa, hù
+脅かす	おどかす	dọa, hù
 解散	かいさん	giải tán
 係わる	かかわる	liên quan, dính líu
 可決	かけつ	thông qua (dự luật)
@@ -1697,7 +1729,7 @@
 実力	じつりょく	thực lực
 親類	しんるい	bà con thân thích
 成立	せいりつ	được thành lập
-# Bài 82: Hợp tác và quan hệ (2)
+# Bài 84: Hợp tác và quan hệ (2)
 接続	せつぞく	kết nối
 相互	そうご	tương hỗ, lẫn nhau
 属する	ぞくする	thuộc về
@@ -1721,7 +1753,7 @@
 目下	めした	cấp dưới
 盛る	もる	đơm, chất đầy
 やむをえない		bất đắc dĩ
-# Bài 83: Tính chất và trạng thái (1)
+# Bài 85: Tính chất và trạng thái (1)
 あたりまえ		đương nhiên
 あちらこちら		đây đó
 危うい	あやうい	nguy ngập
@@ -1742,14 +1774,14 @@
 御覧	ごらん	xem (lịch sự)
 騒がしい	さわがしい	ồn ã
 至急	しきゅう	khẩn, gấp
-# Bài 84: Tính chất và trạng thái (2)
 実物	じつぶつ	vật thật
+# Bài 86: Tính chất và trạng thái (2)
 地味	じみ	giản dị, mờ nhạt
 弱点	じゃくてん	điểm yếu
 純粋	じゅんすい	thuần khiết
 しょうがない		đành chịu
 人造	じんぞう	do người làm ra, nhân tạo
-すくなくとも		ít nhất
+少なくとも	すくなくとも	ít nhất
 すっきり		gọn gàng, nhẹ nhõm
 スマート		thon thả, thông minh
 澄む	すむ	trong trẻo
@@ -1763,9 +1795,9 @@
 直前	ちょくぜん	ngay trước khi
 釣り合う	つりあう	cân bằng, tương xứng
 的確	てきかく	chính xác, đúng đắn
-# Bài 85: Tính chất và trạng thái (3)
 適確	てきかく	chuẩn xác, phù hợp
 特殊	とくしゅ	đặc thù
+# Bài 87: Tính chất và trạng thái (3)
 特定	とくてい	đặc định, xác định
 永い	ながい	lâu dài
 斜め	ななめ	nghiêng, chéo
@@ -1784,7 +1816,10 @@
 もったいない		phí phạm
 軟らかい	やわらかい	mềm nhũn, mềm
 臨時	りんじ	tạm thời, lâm thời
-# Bài 86: Mức độ và cách thức (1)
+構いません	かまいません	không sao, không phiền
+仕方がない	しかたがない	đành chịu, không còn cách nào
+上品	じょうひん	thanh lịch
+# Bài 88: Mức độ và cách thức (1)
 あいかわらず		như mọi khi
 案外	あんがい	bất ngờ, không ngờ
 生き生き	いきいき	sống động
@@ -1796,19 +1831,19 @@
 一旦	いったん	một khi, tạm
 いよいよ		cuối cùng, càng ngày càng
 うっかり		lỡ, vô ý
-おさきに		tôi xin phép trước
+お先に	おさきに	tôi xin phép trước
 思いっきり	おもいっきり	hết mình, thỏa thích
 却って	かえって	ngược lại, trái lại
 かしこまりました		vâng, tôi đã rõ
 ぎっしり		chật ních
 くれぐれも		rất mong (nhấn mạnh)
 現に	げんに	thực tế là
+# Bài 89: Mức độ và cách thức (2)
 こうして		như thế này, bằng cách này
 こっそり		lén lút
 再三	さいさん	nhiều lần (ba lần bảy lượt)
 さっさと		nhanh lên, mau chóng
 早速	さっそく	ngay tức khắc
-# Bài 87: Mức độ và cách thức (2)
 始終	しじゅう	suốt từ đầu đến cuối
 しみじみ		thấm thía
 ずうっと		suốt, liên tục
@@ -1821,6 +1856,7 @@
 そのほか		ngoài ra
 それなのに		thế mà
 大して	たいして	không ... mấy
+# Bài 90: Mức độ và cách thức (3)
 大層	たいそう	rất, vô cùng
 大分	だいぶん	khá nhiều
 絶えず	たえず	không ngừng
@@ -1832,13 +1868,13 @@
 どうせ		đằng nào cũng
 所々	ところどころ	chỗ này chỗ khác
 とっくに		từ lâu rồi
-# Bài 88: Mức độ và cách thức (3)
 どっと		ồ ạt, ùa
 ともかく		dù thế nào
-なにしろ		dù sao thì
+何しろ	なにしろ	dù sao thì
 俄	にわか	bất chợt
 のろのろ		chậm chạp
 はきはき		rõ ràng, dứt khoát
+# Bài 91: Mức độ và cách thức (4)
 果して	はたして	quả nhiên, liệu có
 比較的	ひかくてき	tương đối
 ぴたり		ngừng phắt, khít
@@ -1852,16 +1888,20 @@
 もしかすると		có khi là, không chừng
 元々	もともと	vốn dĩ, từ đầu
 やたらに		bừa bãi, quá mức
-ようやく		cuối cùng cũng, dần dần
+漸く	ようやく	cuối cùng cũng, dần dần
 余計	よけい	thừa, không cần thiết
-わりあいに		tương đối, khá
+割合に	わりあいに	tương đối, khá
 割と	わりと	khá là, tương đối
-# Bài 89: Từ nối và đại từ
+勝手に	かってに	tự tiện
+# Bài 92: Từ nối và đại từ
 おおよそ		đại khái, khoảng
 各々	おのおの	mỗi người, từng cái
 但し	ただし	tuy nhiên (điều kiện)
 何分	なにぶん	dù sao, mong thông cảm
-なんとも		chẳng thể nào, không gì
+何とも	なんとも	chẳng thể nào, không gì
 残らず	のこらず	không sót cái nào
 銘々	めいめい	mỗi người
 やっぱり		quả đúng như nghĩ
+各	かく	mỗi, các
+自ら	みずから	tự mình
+我が	わが	của chúng ta

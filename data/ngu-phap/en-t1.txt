@@ -1,0 +1,74 @@
+# the
+Người, vật đã được nhắc tới trước đó|I bought a bag. The bag is red.|Tôi mua một cái túi. Cái túi đó màu đỏ.|Tôi mua một cái túi. Túi nào cũng màu đỏ.|Tôi mua một cái túi. Có một túi khác màu đỏ.|Tôi mua hai cái túi màu đỏ.
+Người, vật mà cả hai bên đều biết là cái nào|Please close the door.|Làm ơn đóng cửa lại (cửa đang nói tới).|Làm ơn đóng một cánh cửa nào đó.|Làm ơn mở cửa ra.|Cửa nào cũng nên đóng.
+Vật chỉ có một trên đời|The sun rises in the east.|Mặt trời mọc ở phía đông.|Có một mặt trời ở phía đông.|Mặt trời lặn ở phía đông.|Phía đông không có mặt trời.
+Đứng trước so sánh nhất và số thứ tự|She is the tallest student in my class.|Cô ấy là học sinh cao nhất lớp tôi.|Cô ấy là học sinh cao trong lớp tôi.|Cô ấy cao hơn một học sinh lớp tôi.|Lớp tôi có học sinh cao.
+Đứng trước tính từ để chỉ cả một nhóm người|The rich should help the poor.|Người giàu nên giúp người nghèo.|Người giàu này nên giúp một người nghèo.|Giàu tốt hơn nghèo.|Người nghèo nên giúp người giàu.
+Đứng trước tên sông, biển, dãy núi, nhóm nước|The Pacific is the largest ocean.|Thái Bình Dương là đại dương lớn nhất.|Đại dương nào cũng lớn như Thái Bình Dương.|Thái Bình Dương là một đại dương nhỏ.|Thái Bình Dương lớn hơn đất liền.
+# a / an
+Một người, vật bất kỳ, nhắc lần đầu|I saw a cat in the garden.|Tôi thấy một con mèo trong vườn.|Tôi thấy con mèo của tôi trong vườn.|Tôi thấy mấy con mèo trong vườn.|Con mèo thấy tôi trong vườn.
+Nói nghề nghiệp của ai|My brother is an engineer.|Anh trai tôi là kỹ sư.|Anh trai tôi quen kỹ sư đó.|Anh trai tôi thuê một kỹ sư.|Anh trai tôi muốn làm kỹ sư.
+Nghĩa là "mỗi" khi nói tần suất, giá|I call her twice a week.|Tôi gọi cho cô ấy hai lần mỗi tuần.|Tôi gọi cho cô ấy hai tuần một lần.|Tôi gọi cho cô ấy vào tuần thứ hai.|Tôi gọi cô ấy hai lần trong một tuần đó thôi.
+# Không dùng mạo từ
+Nói chung về cả loại, với danh từ số nhiều hoặc không đếm được|Dogs are friendly animals.|Chó nói chung là loài vật thân thiện.|Con chó này thân thiện.|Có một con chó thân thiện.|Mấy con chó kia thân thiện.
+# am / is / are
+Nói ai, cái gì là gì hoặc như thế nào|They are very busy today.|Hôm nay họ rất bận.|Hôm nay họ rất rảnh.|Hôm qua họ rất bận.|Hôm nay họ có việc không?
+# Hiện tại đơn
+Thói quen lặp lại|She goes to work by bus.|Cô ấy (thường) đi làm bằng xe buýt.|Cô ấy đang đi làm bằng xe buýt.|Cô ấy đã đi làm bằng xe buýt.|Cô ấy sẽ đi làm bằng xe buýt.
+Sự thật luôn đúng|Water boils at 100 degrees.|Nước sôi ở 100 độ.|Nước đang sôi ở 100 độ.|Nước đã sôi được 100 phút.|Nước sẽ không sôi ở 100 độ.
+Lịch trình cố định của tàu xe, sự kiện|The train leaves at six tomorrow.|Tàu chạy lúc sáu giờ ngày mai.|Tàu đã chạy lúc sáu giờ.|Tàu đến lúc sáu giờ ngày mai.|Mai có sáu chuyến tàu.
+# do / does / don't / doesn't
+Tạo câu hỏi và phủ định ở hiện tại đơn|He doesn't eat meat.|Anh ấy không ăn thịt.|Anh ấy đã không ăn thịt.|Anh ấy đang không ăn thịt.|Đừng ăn thịt.
+# Hiện tại tiếp diễn (be + V-ing)
+Việc đang xảy ra ngay lúc nói|I am reading a report now.|Bây giờ tôi đang đọc báo cáo.|Tôi hay đọc báo cáo.|Tôi đã đọc báo cáo.|Tôi sẽ đọc báo cáo.
+Kế hoạch đã sắp xếp trong tương lai gần|We are meeting the client on Monday.|Thứ hai chúng tôi sẽ gặp khách hàng (đã hẹn).|Thứ hai nào chúng tôi cũng gặp khách.|Chúng tôi đã gặp khách thứ hai trước.|Chúng tôi đang ở cùng khách hàng.
+# Quá khứ đơn
+Việc đã xảy ra và kết thúc ở thời điểm rõ ràng|I visited Hanoi last year.|Năm ngoái tôi đã đến thăm Hà Nội.|Tôi đã từng đến Hà Nội vài lần tới nay.|Năm nào tôi cũng đến Hà Nội.|Sang năm tôi đến Hà Nội.
+# was / were
+Trạng thái, nơi ở trong quá khứ|We were at home last night.|Tối qua chúng tôi ở nhà.|Tối nay chúng tôi ở nhà.|Tối qua chúng tôi về nhà.|Tối qua chúng tôi không ở nhà.
+# will
+Quyết định ngay lúc nói|I'm thirsty. I'll buy some water.|Tôi khát. Tôi sẽ đi mua nước.|Tôi khát. Tôi đã mua nước.|Tôi khát nên tôi muốn bán nước.|Tôi khát nhưng không mua nước.
+Dự đoán hoặc lời hứa về tương lai|I will help you tomorrow.|Mai tôi sẽ giúp bạn.|Mai bạn sẽ giúp tôi.|Hôm qua tôi đã giúp bạn.|Mai tôi không giúp bạn.
+# be going to
+Dự định có từ trước|She is going to study abroad.|Cô ấy định đi du học.|Cô ấy đang du học.|Cô ấy đã đi du học về.|Cô ấy không thích du học.
+Đoán việc sắp xảy ra vì có dấu hiệu|Look at the clouds. It is going to rain.|Nhìn mây kìa. Trời sắp mưa.|Nhìn mây kìa. Trời vừa mưa xong.|Nhìn mây kìa. Trời hay mưa.|Nhìn mây kìa. Trời không mưa đâu.
+# can
+Nói khả năng|He can speak three languages.|Anh ấy nói được ba thứ tiếng.|Anh ấy phải nói ba thứ tiếng.|Anh ấy đang nói ba thứ tiếng.|Anh ấy không nói được ba thứ tiếng.
+Xin phép, cho phép (thân mật)|Can I use your phone?|Tôi dùng điện thoại của bạn được không?|Bạn dùng điện thoại của tôi à?|Bạn có điện thoại không?|Bạn phải dùng điện thoại à?
+# must / mustn't
+must: bắt buộc; mustn't: cấm|You mustn't park here.|Bạn không được đỗ xe ở đây.|Bạn không cần đỗ xe ở đây.|Bạn phải đỗ xe ở đây.|Bạn đỗ xe ở đây được.
+# should
+Khuyên nên làm gì|You should see a doctor.|Bạn nên đi khám bác sĩ.|Bạn đã đi khám bác sĩ.|Bạn phải làm bác sĩ.|Bạn không cần đi khám.
+# there is / there are
+Nói có gì ở đâu|There are two meetings this afternoon.|Chiều nay có hai cuộc họp.|Chiều nay họ có hai người họp.|Hai cuộc họp ở đằng kia.|Chiều nay không có cuộc họp nào.
+# some / any
+some trong câu khẳng định, any trong câu hỏi và phủ định|We don't have any paper.|Chúng tôi không có tờ giấy nào.|Chúng tôi có một ít giấy.|Chúng tôi có rất nhiều giấy.|Chúng tôi không cần giấy.
+# much / many / a lot of
+many với danh từ đếm được, much với không đếm được: "nhiều"|How many people came?|Có bao nhiêu người đến?|Có nhiều người đến.|Ai đã đến?|Người ta đến lúc mấy giờ?
+# at / on / in (thời gian)
+at với giờ, on với ngày, in với tháng, năm|The shop opens at nine on Mondays.|Cửa hàng mở lúc chín giờ vào các thứ hai.|Cửa hàng mở chín tiếng vào thứ hai.|Cửa hàng đóng lúc chín giờ thứ hai.|Cửa hàng mở vào ngày chín, thứ hai.
+# at / on / in (nơi chốn)
+at điểm cụ thể, on trên bề mặt, in bên trong|The keys are in the drawer.|Chìa khóa ở trong ngăn kéo.|Chìa khóa ở trên ngăn kéo.|Chìa khóa ở cạnh ngăn kéo.|Chìa khóa của ngăn kéo.
+# to
+Chỉ đích đến hoặc người nhận|He sent an email to the manager.|Anh ấy gửi email cho quản lý.|Quản lý gửi email cho anh ấy.|Anh ấy gửi email về quản lý.|Anh ấy nhận email từ quản lý.
+# for
+Dành cho ai, cho mục đích gì|This gift is for you.|Món quà này dành cho bạn.|Món quà này của bạn tặng.|Món quà này giống của bạn.|Bạn mua món quà này.
+Kéo dài bao lâu|She worked here for ten years.|Cô ấy đã làm ở đây mười năm.|Cô ấy làm ở đây từ mười năm trước.|Mười năm nữa cô ấy làm ở đây.|Cô ấy làm ở đây lúc mười tuổi.
+# this / that / these / those
+Chỉ vật gần (this, these) hoặc xa (that, those)|Those shoes are too expensive.|Đôi giày kia đắt quá.|Đôi giày này đắt quá.|Đôi giày kia rẻ quá.|Giày nào cũng đắt.
+# Sở hữu cách 's
+Nói cái gì thuộc về ai|This is my boss's office.|Đây là văn phòng của sếp tôi.|Sếp tôi ở văn phòng này à?|Đây là sếp của văn phòng tôi.|Sếp tôi có nhiều văn phòng.
+# and / but / or / so
+Nối câu: và, nhưng, hoặc, nên|It was late, so we took a taxi.|Muộn rồi nên chúng tôi đi taxi.|Muộn rồi nhưng chúng tôi đi taxi.|Chúng tôi đi taxi nên bị muộn.|Chúng tôi đi taxi hoặc đến muộn.
+# because
+Nêu lý do|He stayed home because he was sick.|Anh ấy ở nhà vì bị ốm.|Anh ấy ốm vì ở nhà.|Anh ấy ở nhà dù không ốm.|Anh ấy ốm nhưng không ở nhà.
+# Câu mệnh lệnh
+Ra lệnh, hướng dẫn, bắt đầu bằng động từ nguyên mẫu|Turn off the lights.|Hãy tắt đèn đi.|Đèn tắt rồi.|Tôi tắt đèn.|Đừng tắt đèn.
+# Từ hỏi what / where / when / who / why / how
+Đứng đầu câu để hỏi thông tin|Where did you park the car?|Bạn đỗ xe ở đâu?|Bạn đỗ xe khi nào?|Vì sao bạn đỗ xe?|Ai đỗ xe?
+# Tân ngữ me / him / her / us / them
+Đại từ đứng sau động từ, giới từ|Please call them back.|Làm ơn gọi lại cho họ.|Họ sẽ gọi lại.|Làm ơn bảo họ gọi lại.|Họ đã gọi cho bạn.
+# like + V-ing
+Nói sở thích|I like cooking.|Tôi thích nấu ăn.|Tôi đang nấu ăn.|Tôi giống đầu bếp.|Tôi muốn ăn.
+# want to / would like to
+Nói mong muốn; would like lịch sự hơn|I would like to book a room.|Tôi muốn đặt một phòng ạ.|Tôi thích căn phòng đã đặt.|Tôi đã đặt một phòng.|Tôi giống người đặt phòng.

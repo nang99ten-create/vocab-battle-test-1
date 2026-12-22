@@ -1,0 +1,184 @@
+# 〜わけだ
+Rút ra kết luận hiển nhiên, nghĩa là "thảo nào, tức là"|窓[まど] が 開い[あい] て いる 。 寒い[さむい] わけだ 。|Cửa sổ đang mở. Thảo nào lạnh thế.|Cửa sổ mở mà không lạnh.|Lạnh nên hãy đóng cửa sổ.|Cửa sổ mở thì không thể lạnh.
+# 〜わけではない
+Phủ định một phần, "không hẳn là"|肉[にく] が 嫌いな[きらいな] わけ で は ありません 。|Không hẳn là tôi ghét thịt.|Tôi ghét tất cả các loại thịt.|Chắc chắn tôi ghét thịt.|Tôi không được ăn thịt.
+# 〜わけがない
+Phủ định mạnh, "không đời nào"|こんな 難しい[むずかしい] 問題[もんだい] が 分かる[わかる] わけ が ない 。|Bài khó thế này không đời nào hiểu nổi.|Bài khó thế này cũng hiểu được.|Không hẳn là bài này khó.|Bài khó nên phải cố hiểu.
+# 〜わけにはいかない
+Không thể làm vì lý do đạo lý, hoàn cảnh|大事な[だいじな] 会議だ[かいぎだ] から 、 休む[やすむ] わけ に は いかない 。|Họp quan trọng nên tôi không thể nghỉ được.|Họp không quan trọng nên tôi nghỉ.|Tôi không hẳn muốn nghỉ họp.|Họp quan trọng nhưng tôi vẫn nghỉ.
+# 〜ものだ
+Nêu lẽ thường, bản chất chung|人[ひと] は 忘れる[わすれる] ものだ 。|Con người vốn hay quên.|Con người không được quên.|Người đó đã quên rồi.|Đồ vật bị người ta quên.
+Hồi tưởng thói quen trong quá khứ (đi với た)|昔[むかし] は よく 川[かわ] で 遊んだ[あそんだ] ものだ 。|Ngày xưa tôi hay chơi ở sông lắm.|Ngày xưa không ai chơi ở sông.|Ngày xưa sông là chỗ nguy hiểm.|Giờ tôi vẫn hay chơi ở sông.
+# 〜ものだから・〜もので
+Thanh minh, giải thích lý do cho mình|道[みち] が 込ん[こん] で いた ものです から 、 遅れました[おくれました] 。|Tại đường đông quá nên tôi đến muộn ạ.|Đường đông nhưng tôi không muộn.|Đến muộn nên tôi gặp đường đông.|Đường này lúc nào cũng đông.
+# 〜もん・〜もの
+Nêu lý do kiểu nũng nịu, thân mật|だ って 、 眠い[ねむい] んだ もん 。|Thì tại con buồn ngủ mà.|Con không buồn ngủ đâu.|Buồn ngủ thì đi ngủ đi.|Con phải thức khuya.
+# 〜ことだ
+Khuyên nên làm điều quan trọng nhất|合格[ごうかく] したいなら 、 毎日[まいにち] 復習[ふくしゅう] する ことだ 。|Muốn đỗ thì nên ôn tập mỗi ngày.|Đỗ rồi nên không cần ôn nữa.|Tôi ôn mỗi ngày mà không đỗ.|Ôn tập mỗi ngày là chuyện khó.
+# 〜ことはない
+Không cần phải làm, không việc gì phải|心配[しんぱい] する こと は ない よ 。|Không việc gì phải lo đâu.|Đừng có mà lo lắng nữa.|Tôi chưa từng lo lắng.|Chuyện này thật đáng lo.
+# 〜ことにしている
+Thói quen do mình tự đặt ra|寝る[ねる] 前[まえ] に スマホ を 見ない[みない] こと に し て いる 。|Tôi tự đặt lệ không xem điện thoại trước khi ngủ.|Tôi bị cấm xem điện thoại trước khi ngủ.|Tôi quên xem điện thoại trước khi ngủ.|Tôi luôn xem điện thoại trước khi ngủ.
+# 〜ことになっている
+Quy định, lịch đã được định sẵn|ここ で は 靴[くつ] を 脱ぐ[ぬぐ] こと に なっ て います 。|Ở đây quy định phải cởi giày.|Tôi quyết định cởi giày ở đây.|Ở đây được đi giày.|Giày của tôi mất ở đây.
+# 〜ように言う・頼む
+Truyền lại lời bảo, lời nhờ ai làm gì|医者[いしゃ] に 酒[さけ] を やめる ように 言われた[いわれた] 。|Bác sĩ bảo tôi bỏ rượu.|Tôi bảo bác sĩ bỏ rượu.|Bác sĩ nói đã bỏ rượu.|Bác sĩ cho phép tôi uống rượu.
+# 〜ようとする
+Định làm, đang cố làm thì|家[いえ] を 出よう[でよう] と した とき 、 電話[でんわ] が 鳴った[なった] 。|Lúc tôi định ra khỏi nhà thì điện thoại reo.|Sau khi tôi ra khỏi nhà điện thoại reo.|Điện thoại reo nên tôi ra khỏi nhà.|Tôi ra khỏi nhà để gọi điện.
+# 〜そうにない・〜そうもない
+Khó có khả năng xảy ra|今日[きょう] 中[じゅう] に 終わり[おわり] そうに ない 。|Có vẻ trong hôm nay không xong nổi.|Có vẻ trong hôm nay sẽ xong.|Hôm nay phải xong.|Hôm nay xong rồi.
+# 〜一方だ
+Cứ tiếp tục theo một chiều hướng|物価[ぶっか] は 上がる[あがる] 一方だ[いっぽうだ] 。|Giá cả cứ tăng mãi.|Giá cả chỉ tăng một lần.|Giá cả lúc tăng lúc giảm.|Giá cả đang giảm dần.
+# 〜一方で
+Hai mặt đối lập cùng tồn tại|便利に[べんりに] なる 一方[いっぽう] で 、 問題[もんだい] も 増えた[ふえた] 。|Một mặt tiện lợi hơn, mặt khác vấn đề cũng tăng.|Tiện lợi hơn nên hết vấn đề.|Càng tiện lợi thì càng ít vấn đề.|Vấn đề tăng để được tiện lợi.
+# 〜に対して
+Hướng hành động, thái độ tới đối tượng|先生[せんせい] に 対し[たいし] て 失礼な[しつれいな] こと を 言っ[いっ] て は いけない 。|Không được nói lời vô lễ với thầy cô.|Thầy cô không nói lời vô lễ.|Không được nói về thầy cô.|Theo thầy cô, nói thế là vô lễ.
+# 〜について
+Nêu đề tài, nghĩa là "về"|日本[にほん] の 歴史[れきし] に つい て 調べ[しらべ] て います 。|Tôi đang tìm hiểu về lịch sử Nhật.|Tôi đang tìm hiểu nhờ lịch sử Nhật.|Tôi đang học lịch sử ở Nhật.|Lịch sử Nhật đang được viết.
+# 〜によって
+Tùy theo từng trường hợp mà khác nhau|国[くに] に よっ て 習慣[しゅうかん] が 違います[ちがいます] 。|Tùy từng nước mà phong tục khác nhau.|Phong tục do nhà nước đặt ra.|Theo nước này, phong tục là khác.|Các nước có phong tục giống nhau.
+Nêu tác giả, người thực hiện trong câu bị động|この 絵[え] は ピカソ に よっ て 描かれた[えがかれた] 。|Bức tranh này do Picasso vẽ.|Bức tranh này vẽ Picasso.|Bức tranh này vẽ tặng Picasso.|Bức tranh này giống tranh Picasso.
+# 〜によると・〜によれば
+Nêu nguồn thông tin, nghĩa là "theo như"|ニュース に よる と 、 大きな[おおきな] 地震[じしん] が あった そうだ 。|Theo tin tức thì đã có động đất lớn.|Vì có động đất nên có tin tức.|Tin tức nói không có động đất.|Tùy tin tức mà có động đất.
+# 〜だけでなく・〜ばかりでなく
+Không chỉ mà còn|彼[かれ] は 英語[えいご] だけで なく 、 中国[ちゅうごく] 語[ご] も 話せる[はなせる] 。|Anh ấy không chỉ nói được tiếng Anh mà cả tiếng Trung.|Anh ấy chỉ nói được tiếng Anh.|Anh ấy không nói được tiếng Anh lẫn tiếng Trung.|Anh ấy nói tiếng Trung giỏi hơn tiếng Anh.
+# 〜らしい (đúng kiểu)
+Đúng chất, đúng kiểu đặc trưng của|今日[きょう] は 春[はる] らしい 天気です[てんきです] ね 。|Hôm nay thời tiết đúng kiểu mùa xuân nhỉ.|Hôm nay có vẻ như là mùa xuân.|Nghe nói mùa xuân đến rồi.|Thời tiết mùa xuân xấu nhỉ.
+# 〜っぽい
+Có vẻ, có tính chất như, hay (thường không hay)|彼[かれ] は 忘れ[わすれ] っぽい 。|Anh ấy hay quên.|Anh ấy bị quên mất.|Anh ấy không quên.|Anh ấy giả vờ quên.
+# まるで〜ようだ
+So sánh ví von, "cứ như là"|まるで 夢[ゆめ] を 見[み] て いる ようだ 。|Cứ như là đang mơ vậy.|Có lẽ tôi đang mơ thật.|Tôi muốn mơ thấy điều này.|Tôi chẳng mơ thấy gì.
+# 〜ような・〜ように
+Nêu ví dụ minh họa, "giống như"|父[ちち] の ような 医者[いしゃ] に なりたい 。|Tôi muốn thành bác sĩ như bố.|Bố muốn tôi thành bác sĩ.|Bố tôi trông như bác sĩ.|Tôi muốn bố làm bác sĩ.
+# 〜に違いない
+Phỏng đoán rất chắc chắn|あの 人[ひと] は 先生[せんせい] に 違い[ちがい] ない 。|Người kia chắc chắn là giáo viên.|Người kia khác với giáo viên.|Người kia không phải giáo viên.|Người kia có lẽ là giáo viên.
+# 〜に決まっている
+Khẳng định đương nhiên là thế|そんな の 、 うそ に 決まっ[きまっ] て いる 。|Chuyện đó đương nhiên là bịa rồi.|Chuyện đó đã được quyết định.|Chuyện đó không hẳn là bịa.|Chuyện đó phải là thật.
+# 〜気がする
+Có cảm giác rằng|前[まえ] に 会った[あった] こと が ある 気[き] が する 。|Tôi có cảm giác đã từng gặp rồi.|Tôi chắc chắn đã gặp rồi.|Tôi muốn được gặp lại.|Tôi không nhớ đã gặp ai.
+# 〜ずに
+Mà không làm (văn viết của ないで)|昨日[きのう] は 何[なに] も 食べず[たべず] に 寝た[ねた] 。|Hôm qua tôi đi ngủ mà không ăn gì.|Hôm qua tôi ăn rồi đi ngủ.|Hôm qua tôi không ngủ được vì đói.|Hôm qua tôi ăn trước khi ngủ.
+# 〜まま
+Giữ nguyên trạng thái|電気[でんき] を つけた まま 寝[ね] て しまった 。|Tôi ngủ quên mà vẫn để đèn sáng.|Tôi tắt đèn rồi ngủ.|Tôi bật đèn vì không ngủ được.|Đèn tắt nên tôi ngủ quên.
+# 〜うちに
+Tranh thủ làm khi trạng thái còn kéo dài|温かい[あたたかい] うち に 食べ[たべ] て ください 。|Hãy ăn khi còn nóng.|Hãy ăn sau khi nguội.|Hãy ăn trong nhà cho ấm.|Hãy hâm nóng rồi ăn.
+# 〜ところに・〜ところへ
+Đúng lúc đang thì có việc khác xảy đến|出かけよう[でかけよう] と した ところ に 、 客[きゃく] が 来た[きた] 。|Đúng lúc tôi định đi thì khách đến.|Tôi đi đến chỗ của khách.|Khách đến nên tôi ra ngoài.|Tôi đi rồi khách mới đến.
+# 〜ば〜ほど
+Càng ... càng|練習[れんしゅう] すれ ば する ほど 上手に[じょうずに] なる 。|Càng luyện tập càng giỏi.|Chỉ cần luyện tập là giỏi.|Luyện tập mãi mà không giỏi.|Giỏi rồi thì không cần luyện.
+# 〜ほど
+Mức độ đến nỗi|泣きたい[なきたい] ほど 痛い[いたい] 。|Đau đến mức muốn khóc.|Khóc nên bị đau.|Đau nhưng không muốn khóc.|Càng khóc càng đau.
+# 〜さえ
+Đến cả, nhấn mạnh mức tối thiểu|忙しく[いそがしく] て 、 寝る[ねる] 時間[じかん] さえ ない 。|Bận đến nỗi thời gian ngủ cũng không có.|Bận nhưng vẫn có thời gian ngủ.|Chỉ khi ngủ tôi mới không bận.|Vì ngủ nên tôi bận.
+# 〜さえ〜ば
+Chỉ cần có điều kiện đó là đủ|薬[くすり] さえ 飲め[のめ] ば 、 治ります[なおります] 。|Chỉ cần uống thuốc là khỏi.|Uống thuốc cũng không khỏi.|Khỏi rồi thì đừng uống thuốc.|Đến thuốc cũng không uống được.
+# 〜こそ
+Nhấn mạnh "chính là, nhất định"|今年[ことし] こそ 合格[ごうかく] したい 。|Năm nay nhất định tôi muốn đỗ.|Năm nay tôi cũng muốn đỗ.|Năm nay chỉ tôi muốn đỗ.|Năm nay tôi không muốn thi.
+# 〜として
+Với tư cách, vai trò là|留学[りゅうがく] 生[せい] と し て 日本[にほん] に 来ました[きました] 。|Tôi đến Nhật với tư cách du học sinh.|Tôi đến Nhật cùng du học sinh.|Tôi đến Nhật để gặp du học sinh.|Du học sinh đến Nhật thay tôi.
+# 〜にとって
+Đối với (theo góc nhìn của ai)|私[わたし] に とっ て 、 家族[かぞく] が いちばん 大切だ[たいせつだ] 。|Đối với tôi gia đình là quan trọng nhất.|Gia đình coi tôi là quan trọng nhất.|Tôi quan trọng hơn gia đình.|Theo gia đình, tôi rất quan trọng.
+# 〜にしては
+Khác với mức thường thấy ở loại đó|子供[こども] に し て は 、 背[せ] が 高い[たかい] 。|So với một đứa trẻ thì cao đấy.|Vì là trẻ con nên thấp.|Trẻ con cao hơn người lớn.|Dù là trẻ con cũng phải cao.
+# 〜にしても
+Dù là vậy đi nữa thì cũng|冗談[じょうだん] に し て も 、 ひど すぎる 。|Dù là đùa thì cũng quá đáng.|Đùa một chút thì không sao.|Vì là đùa nên không quá đáng.|Nói đùa như thế rất hay.
+# 〜に関して・〜に関する
+Liên quan đến (trang trọng)|環境[かんきょう] に 関する[かんする] 本[ほん] を 読んだ[よんだ] 。|Tôi đã đọc sách liên quan đến môi trường.|Tôi đọc sách trong môi trường tốt.|Môi trường ảnh hưởng đến việc đọc.|Tôi viết sách về môi trường.
+# 〜に比べて
+So với|去年[きょねん] に 比べ[くらべ] て 、 雨[あめ] が 多い[おおい] 。|So với năm ngoái thì mưa nhiều.|Năm ngoái mưa nhiều hơn.|Năm nào cũng mưa nhiều.|Từ năm ngoái mưa ít đi.
+# 〜代わりに
+Làm thay cho, thay vào đó|母[はは] の 代わり[かわり] に 料理[りょうり] を 作った[つくった] 。|Tôi nấu ăn thay cho mẹ.|Tôi nấu ăn cùng mẹ.|Mẹ nấu ăn thay tôi.|Tôi nấu ăn cho mẹ dạy.
+# 〜につれて・〜に従って
+Một việc thay đổi kéo theo việc khác đổi theo|年[とし] を 取る[とる] に つれ て 、 体[からだ] が 弱く[よわく] なる 。|Càng có tuổi, cơ thể càng yếu đi.|Có tuổi nhưng cơ thể vẫn khỏe.|Cơ thể yếu nên trông già.|Chỉ người già mới yếu.
+# 〜とともに
+Cùng với|家族[かぞく] と とも に 新年[しんねん] を 迎えた[むかえた] 。|Tôi đón năm mới cùng gia đình.|Gia đình tôi không đón năm mới.|Năm mới tôi xa gia đình.|Tôi đón gia đình vào năm mới.
+# 〜たびに
+Cứ mỗi lần làm gì thì|この 曲[きょく] を 聞く[きく] たび に 、 昔[むかし] を 思い出す[おもいだす] 。|Cứ mỗi lần nghe bài này tôi lại nhớ ngày xưa.|Tôi nghe bài này một lần hồi xưa.|Nghe bài này xong tôi quên ngày xưa.|Ngày xưa tôi hay nghe bài này.
+# 〜ごとに
+Cứ mỗi khoảng, mỗi đơn vị|一[いち] 時間[じかん] ごと に 薬[くすり] を 飲む[のむ] 。|Cứ mỗi tiếng uống thuốc một lần.|Uống thuốc trong một tiếng.|Một tiếng sau thì uống thuốc.|Uống thuốc lúc một giờ.
+# 〜最中に
+Đúng lúc đang làm dở thì|会議[かいぎ] の 最中[さいちゅう] に 、 電話[でんわ] が 鳴った[なった] 。|Đang giữa cuộc họp thì điện thoại reo.|Họp xong thì điện thoại reo.|Điện thoại reo báo giờ họp.|Trước cuộc họp điện thoại reo.
+# 〜ついでに
+Nhân tiện làm việc khác|散歩[さんぽ] の ついで に 、 手紙[てがみ] を 出した[だした] 。|Nhân tiện đi dạo tôi gửi thư luôn.|Tôi đi dạo thay vì gửi thư.|Tôi ra ngoài chỉ để gửi thư.|Đi dạo xong tôi quên gửi thư.
+# 〜おかげで
+Nhờ có (kết quả tốt)|先生[せんせい] の おかげで 、 合格[ごうかく] できた 。|Nhờ thầy mà tôi đã đỗ.|Tại thầy mà tôi trượt.|Thầy mừng vì tôi đỗ.|Thầy bảo tôi sẽ đỗ.
+# 〜せいで
+Tại vì (kết quả xấu)|雨[あめ] の せい で 、 試合[しあい] が 中止[ちゅうし] に なった 。|Tại mưa mà trận đấu bị hủy.|Nhờ mưa mà trận đấu diễn ra.|Trận đấu vẫn diễn ra dù mưa.|Trận đấu hủy trước khi mưa.
+# 〜たとたん
+Ngay khi vừa làm thì bất ngờ xảy ra|立った[たった] とたん に 、 めまい が した 。|Vừa đứng dậy thì tôi chóng mặt.|Chóng mặt nên tôi đứng dậy.|Đứng một lúc lâu tôi chóng mặt.|Đứng dậy thì hết chóng mặt.
+# 〜たって・〜だって
+Dù có cũng (văn nói)|今[いま] から 行っ[いっ] たって 、 間に合わない[まにあわない] 。|Giờ có đi cũng không kịp.|Giờ đi thì vẫn kịp.|Vì đi bây giờ nên không kịp.|Đi rồi mà không kịp.
+# 〜ないことはない
+Không phải là không, có thể nhưng dè dặt|食べられない[たべられない] こと は ない が 、 好きで[すきで] は ない 。|Không phải không ăn được, nhưng tôi không thích.|Tôi không ăn được và cũng không thích.|Tôi ăn được vì tôi thích.|Không có gì để ăn.
+# 〜てしょうがない・〜てしかたがない
+Cảm xúc, cảm giác không chịu nổi|試験[しけん] の 結果[けっか] が 気[き] に なっ て しょう が ない 。|Tôi cứ bứt rứt vì kết quả thi.|Tôi không quan tâm kết quả thi.|Kết quả thi không thay đổi được.|Tôi đành chấp nhận kết quả thi.
+# 〜てたまらない
+Vô cùng, không chịu được|暑く[あつく] て たまらない 。|Nóng không chịu nổi.|Nóng nhưng chịu được.|Không nóng chút nào.|Không chịu nóng lên.
+# 〜てはじめて
+Phải đến khi làm rồi mới nhận ra|病気[びょうき] に なっ て はじめて 、 健康[けんこう] の 大切[たいせつ] さ が 分かった[わかった] 。|Ốm rồi tôi mới hiểu sức khỏe quan trọng.|Lần đầu tiên tôi bị ốm.|Tôi hiểu sức khỏe nên không ốm.|Trước khi ốm tôi đã giữ sức khỏe.
+# 〜てばかりいる
+Suốt ngày chỉ làm một việc (chê trách)|彼[かれ] は 遊ん[あそん] で ばかり いる 。|Nó suốt ngày chỉ chơi.|Nó vừa mới chơi xong.|Nó chỉ chơi một lần.|Nó không bao giờ chơi.
+# 〜場合は
+Trong trường hợp|火事[かじ] の 場合[ばあい] は 、 この ドア から 逃げ[にげ] て ください 。|Khi có hỏa hoạn hãy thoát qua cửa này.|Hỏa hoạn xảy ra ở cửa này.|Đừng dùng cửa này khi hỏa hoạn.|Sau hỏa hoạn hãy đóng cửa này.
+# 〜としたら・〜とすれば
+Giả sử như|宝くじ[たからくじ] が 当たった[あたった] と したら 、 何[なに] を 買います[かいます] か 。|Giả sử trúng xổ số bạn sẽ mua gì?|Bạn trúng xổ số rồi mua gì?|Bạn mua xổ số ở đâu?|Vì trúng xổ số nên bạn mua gì?
+# 〜としても
+Dù giả sử là thế thì vẫn|反対[はんたい] された と し て も 、 私[わたし] は やる 。|Dù có bị phản đối tôi vẫn làm.|Bị phản đối thì tôi thôi.|Vì bị phản đối nên tôi làm.|Tôi phản đối việc đó.
+# 〜とか (nghe đâu)
+Nghe đâu là, thông tin không chắc|田中[たなか] さん は 入院[にゅういん] した と か 。|Nghe đâu anh Tanaka nhập viện rồi.|Anh Tanaka chắc chắn nhập viện.|Anh Tanaka phải nhập viện.|Anh Tanaka xuất viện rồi.
+# 〜って
+Trích lời, nêu chủ đề trong văn nói|明日[あした] は 休みだ[やすみだ] って 。|Nghe bảo mai được nghỉ đấy.|Mai tôi muốn nghỉ.|Mai có được nghỉ không?|Dù mai nghỉ cũng thế.
+# 〜ということだ
+Truyền đạt thông tin, hoặc kết luận "có nghĩa là"|返事[へんじ] が ない の は 、 来ない[こない] と いう ことだ 。|Không trả lời có nghĩa là không đến.|Không trả lời nhưng vẫn đến.|Không đến nên không trả lời được.|Nghe nói anh ấy trả lời rồi.
+# 〜というのは
+Giải thích định nghĩa|「 コンビニ 」 と いう の は 、 一[いち] 日[にち] 中[じゅう] 開い[あい] て いる 店[みせ] の ことだ 。|"Konbini" nghĩa là cửa hàng mở cả ngày.|Tôi nói rằng "konbini" mở cả ngày.|"Konbini" không mở cả ngày.|Có cửa hàng tên là "konbini".
+# 〜というより
+Đúng hơn phải nói là|彼[かれ] は 先生[せんせい] と いう より 友達[ともだち] の ようだ 。|Nói là thầy chứ đúng hơn anh ấy như bạn.|Anh ấy vừa là thầy vừa là bạn.|Anh ấy là thầy của bạn tôi.|Thầy giỏi hơn bạn.
+# 〜わりに
+So với mức dự đoán thì khác thường|この 店[みせ] は 安い[やすい] わり に おいしい 。|Quán này so với giá rẻ thì ngon.|Quán này rẻ nên dở.|Quán này ngon nên đắt.|Quán này giảm giá món ngon.
+# 〜くせに
+Mặc dù (chê trách, khó chịu)|知っ[しっ] て いる くせ に 、 教え[おしえ] て くれない 。|Biết mà lại không chịu nói cho tôi.|Vì không biết nên không nói.|Biết nên đã nói cho tôi.|Nó có thói quen không nói.
+# 〜から〜にかけて
+Khoảng từ đến (ước chừng)|夜[よる] から 朝[あさ] に かけ て 、 雪[ゆき] が 降った[ふった] 。|Tuyết rơi trong khoảng từ đêm đến sáng.|Tuyết rơi đúng nửa đêm.|Tuyết tạnh từ đêm.|Đêm và sáng đều không có tuyết.
+# 〜ぶり
+Sau bao lâu mới lại|三[さん] 年[ねん] ぶり に 友達[ともだち] に 会った[あった] 。|Sau ba năm tôi mới gặp lại bạn.|Tôi gặp bạn suốt ba năm.|Ba năm nữa tôi gặp bạn.|Tôi có bạn từ ba năm trước.
+# 〜っけ
+Hỏi lại để xác nhận điều đã quên|試験[しけん] は 何時[なんじ] からだ っけ 。|Thi từ mấy giờ ấy nhỉ?|Thi từ giờ nào cũng được.|Thi mấy tiếng rồi?|Thi bắt đầu rồi à?
+# 〜ますように
+Cầu mong, chúc|合格[ごうかく] できます ように 。|Cầu mong sẽ đỗ.|Tôi đỗ được rồi.|Hãy làm để đỗ.|Có vẻ như đỗ rồi.
+# 〜ふりをする
+Giả vờ|彼[かれ] は 寝[ね] て いる ふり を した 。|Anh ấy giả vờ ngủ.|Anh ấy ngủ thật.|Anh ấy cố ngủ.|Anh ấy vừa ngủ dậy.
+# 〜向き・〜向け
+Phù hợp cho (向き) hoặc làm ra dành cho (向け)|これ は 子供[こども] 向け[むけ] の 番組です[ばんぐみです] 。|Đây là chương trình dành cho trẻ em.|Đây là chương trình do trẻ em làm.|Trẻ em không xem chương trình này.|Chương trình này nói về trẻ em.
+# 〜がち
+Có xu hướng dễ (thường xấu)|冬[ふゆ] は 運動[うんどう] 不足に[ふそくに] なり がちだ 。|Mùa đông dễ bị thiếu vận động.|Mùa đông không ai vận động.|Mùa đông phải vận động nhiều.|Mùa đông tôi thích vận động.
+# 〜気味
+Hơi có cảm giác, hơi có dấu hiệu|今日[きょう] は 風邪[かぜ] 気味です[ぎみです] 。|Hôm nay tôi hơi cảm.|Hôm nay tôi cảm nặng.|Hôm nay tôi khỏi cảm.|Hôm nay gió thật dễ chịu.
+# 〜だらけ
+Đầy, toàn là (thứ không tốt)|この 作文[さくぶん] は 間違い[まちがい] だらけだ 。|Bài văn này đầy lỗi sai.|Bài văn này ít lỗi sai.|Bài văn này không có lỗi.|Bài văn này viết về lỗi sai.
+# 〜切る・〜切れない
+Làm hết hoàn toàn, hoặc không thể làm hết|この 量[りょう] は 一人[ひとり] で は 食べ[たべ] 切れない[きれない] 。|Lượng này một người không ăn hết nổi.|Lượng này một người ăn không đủ.|Lượng này một người ăn hết rồi.|Một người không được ăn lượng này.
+# 〜かける
+Đang làm dở dang|読みかけ[よみかけ] の 本[ほん] が 机[つくえ] の 上[うえ] に ある 。|Trên bàn có cuốn sách đang đọc dở.|Trên bàn có cuốn sách đã đọc xong.|Trên bàn có cuốn sách chưa đọc.|Tôi đọc sách trên bàn.
+# 〜合う
+Cùng làm với nhau, lẫn nhau|困った[こまった] とき は 助け合いましょう[たすけあいましょう] 。|Khi khó khăn hãy giúp đỡ lẫn nhau.|Khi khó khăn hãy tự giúp mình.|Khi khó khăn sẽ có người giúp.|Giúp người khác rất khó.
+# 〜直す
+Làm lại cho đúng, tốt hơn|作文[さくぶん] を 書き直し[かきなおし] て ください 。|Hãy viết lại bài văn.|Hãy viết tiếp bài văn.|Hãy viết xong bài văn.|Hãy đọc lại bài văn.
+# 〜づらい
+Khó làm vì ngại hoặc khó chịu|本当[ほんとう] の こと は 言い[いい] づらい 。|Sự thật khó nói ra.|Sự thật rất dễ nói.|Sự thật không nói được.|Sự thật đã nói rồi.
+# 〜べきだ
+Nên, phải làm theo lẽ phải|約束[やくそく] は 守るべきだ[まもるべきだ] 。|Lời hứa thì nên giữ.|Lời hứa đã được giữ.|Lời hứa không cần giữ.|Lời hứa khó giữ.
+# 〜べきではない
+Không nên làm|人[ひと] の 悪口[わるくち] を 言うべきで[いうべきで] は ない 。|Không nên nói xấu người khác.|Không cần nói xấu người khác.|Không ai nói xấu người khác.|Phải nói ra điều xấu.
+# 〜ほど〜はない
+Không gì bằng, nhất|家族[かぞく] ほど 大切な[たいせつな] もの は ない 。|Không gì quan trọng bằng gia đình.|Gia đình không quan trọng lắm.|Có thứ quan trọng hơn gia đình.|Không có gia đình thật khổ.
+# 〜しかない
+Chỉ còn cách|電車[でんしゃ] が ない から 、 歩く[あるく] しか ない 。|Hết tàu rồi, chỉ còn cách đi bộ.|Không có tàu nên tôi không đi.|Chỉ có tàu mới đến được.|Đi bộ thì không cần tàu.
+# 〜ところだった
+Suýt nữa thì|もう 少し[すこし] で 遅刻[ちこく] する ところだった 。|Suýt nữa thì tôi đến muộn.|Tôi đến muộn một chút.|Tôi đang đến muộn.|Tôi vừa mới đến muộn.
+# 〜からといって
+Không phải cứ vì thế mà|高い[たかい] から と いっ て 、 いい 物[もの] と は 限らない[かぎらない] 。|Không phải cứ đắt là đồ tốt.|Vì đắt nên chắc là đồ tốt.|Đồ tốt nên mới đắt.|Đồ rẻ thì không tốt.
+# 〜とおりに
+Theo đúng như|説明[せつめい] 書[しょ] の とおり に 作っ[つくっ] て ください 。|Hãy làm theo đúng sách hướng dẫn.|Hãy viết sách hướng dẫn.|Hãy làm mà không cần hướng dẫn.|Hãy đọc hướng dẫn sau khi làm.
+# 〜なんか・〜なんて
+Tỏ ý coi nhẹ hoặc bất ngờ|彼[かれ] が 負ける[まける] なんて 、 信じられない[しんじられない] 。|Anh ấy mà thua thì thật không tin nổi.|Anh ấy không tin mình thua.|Tôi tin anh ấy sẽ thua.|Anh ấy thua nên không ai tin.

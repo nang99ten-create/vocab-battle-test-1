@@ -1,0 +1,84 @@
+# 过
+Đã từng trải qua|我[wǒ] 去过[qùguò] 北京[běijīng] 。|Tôi đã từng đến Bắc Kinh.|Tôi đang ở Bắc Kinh.|Tôi sắp đi Bắc Kinh.|Tôi đi ngang qua Bắc Kinh.
+# 着
+Trạng thái đang được duy trì|门[mén] 开[kāi] 着[zhe] 。|Cửa đang mở.|Cửa vừa đóng.|Hãy mở cửa.|Cửa không mở được.
+Nơi chốn + động từ + 着 để nói có gì ở đó|墙上[qiángshàng] 挂[guà] 着[zhe] 一张[yīzhāng] 照片[zhàopiàn] 。|Trên tường có treo một bức ảnh.|Hãy treo ảnh lên tường.|Bức ảnh rơi khỏi tường.|Tôi chụp ảnh bức tường.
+# 得
+Nối động từ với lời nhận xét về nó|他[tā] 说[shuō] 得[de] 很快[hěnkuài] 。|Anh ấy nói rất nhanh.|Anh ấy phải nói nhanh.|Anh ấy sắp nói.|Anh ấy nói được rồi.
+# 地
+Đứng sau trạng từ, trước động từ: "một cách"|他[tā] 高兴[gāoxìng] 地[de] 笑[xiào] 了[le] 。|Anh ấy cười một cách vui vẻ.|Anh ấy vui vì tôi cười.|Nơi anh ấy cười rất vui.|Anh ấy không cười.
+# 比
+So sánh hơn: A 比 B + tính từ|今天[jīntiān] 比[bǐ] 昨天[zuótiān] 冷[lěng] 。|Hôm nay lạnh hơn hôm qua.|Hôm qua lạnh hơn hôm nay.|Hôm nay lạnh như hôm qua.|Hôm nay và hôm qua đều lạnh.
+Nêu rõ hơn bao nhiêu|哥哥[gēge] 比[bǐ] 我[wǒ] 大[dà] 三岁[sānsuì] 。|Anh trai lớn hơn tôi ba tuổi.|Tôi lớn hơn anh trai ba tuổi.|Anh trai tôi ba tuổi.|Tôi có ba anh trai lớn.
+# 没有 (so sánh)
+So sánh kém: A không bằng B|我[wǒ] 没有[méiyǒu] 他[tā] 高[gāo] 。|Tôi không cao bằng anh ấy.|Tôi cao hơn anh ấy.|Tôi cao bằng anh ấy.|Tôi không có anh cao.
+# 最
+Nhất|这个[zhège] 最[zuì] 便宜[piányi] 。|Cái này rẻ nhất.|Cái này rẻ hơn.|Cái này khá rẻ.|Cái này không rẻ.
+# 别
+Khuyên ngăn: "đừng"|别[bié] 担心[dānxīn] 。|Đừng lo.|Tôi không lo.|Hãy lo đi.|Người khác lo.
+# 从……到……
+Từ đến (thời gian, nơi chốn)|从[cóng] 家[jiā] 到[dào] 学校[xuéxiào] 要[yào] 十分钟[shífēnzhōng] 。|Từ nhà đến trường mất mười phút.|Mười phút nữa tôi đến trường.|Tôi rời nhà mười phút rồi.|Từ trường về mất nhiều hơn mười phút.
+# 往
+Hướng về phía|请[qǐng] 往[wǎng] 左[zuǒ] 走[zǒu] 。|Xin đi về bên trái.|Xin đi từ bên trái.|Đừng đi về bên trái.|Bên trái không đi được.
+# 给 + người + động từ
+Làm gì cho ai|我[wǒ] 给[gěi] 妈妈[māma] 打电话[dǎdiànhuà] 。|Tôi gọi điện cho mẹ.|Mẹ gọi điện cho tôi.|Tôi cho mẹ điện thoại.|Tôi gọi điện cùng mẹ.
+# 跟……一起
+Cùng với ai|我[wǒ] 跟[gēn] 朋友[péngyou] 一起[yìqǐ] 吃饭[chīfàn] 。|Tôi ăn cơm cùng bạn.|Tôi mời bạn đi ăn sau.|Bạn tôi ăn cơm một mình.|Tôi nấu cơm cho bạn.
+# 因为……所以……
+Nguyên nhân và kết quả|因为[yīnwèi] 下雨[xiàyǔ] ， 所以[suǒyǐ] 我[wǒ] 没[méi] 去[qù] 。|Vì trời mưa nên tôi không đi.|Tuy trời mưa nhưng tôi vẫn đi.|Nếu trời mưa tôi sẽ không đi.|Tôi không đi nên trời mưa.
+# 虽然……但是……
+Tuy nhưng|虽然[suīrán] 很[hěn] 贵[guì] ， 但是[dànshì] 很[hěn] 好[hǎo] 。|Tuy đắt nhưng rất tốt.|Vì đắt nên rất tốt.|Vừa rẻ vừa tốt.|Tuy rẻ nhưng không tốt.
+# 还是
+Câu hỏi lựa chọn: "hay là"|你[nǐ] 喝茶[hēchá] 还是[háishi] 喝咖啡[hēkāfēi] ？|Bạn uống trà hay cà phê?|Bạn uống trà và cà phê à?|Bạn vẫn uống trà chứ?|Bạn không uống cà phê à?
+# 还是……吧
+Khuyên chọn phương án tốt hơn|我们[wǒmen] 还是[háishi] 坐地铁[zuòdìtiě] 吧[ba] 。|Hay là mình đi tàu điện ngầm đi.|Chúng ta vẫn đang trên tàu điện ngầm.|Đi tàu điện ngầm hay xe buýt?|Đừng đi tàu điện ngầm.
+# 一……就……
+Vừa thì đã; hễ thì|我[wǒ] 一[yī] 到[dào] 家[jiā] 就[jiù] 给[gěi] 你[nǐ] 打电话[dǎdiànhuà] 。|Tôi về đến nhà là gọi cho bạn ngay.|Tôi gọi cho bạn rồi mới về nhà.|Tôi về nhà một mình rồi gọi bạn.|Bạn gọi thì tôi về nhà.
+# 要……了・快……了
+Sắp xảy ra|火车[huǒchē] 快要[kuàiyào] 开[kāi] 了[le] 。|Tàu sắp chạy rồi.|Tàu chạy rồi.|Tàu chạy nhanh quá.|Tàu không chạy nữa.
+# 已经……了
+Đã rồi|他[tā] 已经[yǐjīng] 走[zǒu] 了[le] 。|Anh ấy đã đi rồi.|Anh ấy sắp đi.|Anh ấy chưa đi.|Anh ấy vẫn đang đi bộ.
+# 都……了
+Nhấn mạnh đã muộn, đã nhiều|都[dōu] 十二点[shíèrdiǎn] 了[le] ， 快睡吧[kuàishuìba] 。|Đã mười hai giờ rồi, ngủ đi.|Mọi người ngủ lúc mười hai giờ.|Chưa tới mười hai giờ, đừng ngủ.|Ngủ đủ mười hai tiếng đi.
+# 就
+Nhấn mạnh sớm, nhanh, thuận lợi|他[tā] 五点[wǔdiǎn] 就[jiù] 起床[qǐchuáng] 了[le] 。|Mới năm giờ anh ấy đã dậy.|Mãi năm giờ anh ấy mới dậy.|Anh ấy dậy lúc gần sáu giờ.|Năm giờ anh ấy sẽ dậy.
+# 正
+Đúng lúc đang|我[wǒ] 正[zhèng] 想[xiǎng] 找[zhǎo] 你[nǐ] 呢[ne] 。|Tôi đang định tìm bạn đây.|Tôi tìm thấy bạn rồi.|Tôi không muốn tìm bạn.|Bạn đang tìm tôi à?
+# 常・经常
+Thường xuyên|她[tā] 经常[jīngcháng] 迟到[chídào] 。|Cô ấy thường xuyên đến muộn.|Cô ấy chưa từng đến muộn.|Hôm nay cô ấy đến muộn.|Cô ấy không được đến muộn.
+# 有时候
+Có lúc, đôi khi|我[wǒ] 有时候[yǒushíhòu] 坐[zuò] 公交车[gōngjiāochē] 。|Đôi khi tôi đi xe buýt.|Tôi luôn đi xe buýt.|Tôi có giờ đi xe buýt.|Tôi không bao giờ đi xe buýt.
+# 可能
+Có thể, có lẽ|他[tā] 可能[kěnéng] 不[bù] 来[lái] 了[le] 。|Có lẽ anh ấy không đến nữa.|Anh ấy không thể đến.|Chắc chắn anh ấy không đến.|Anh ấy có thể đến được.
+# 为什么
+Hỏi lý do|你[nǐ] 为什么[wèishénme] 学[xué] 中文[Zhōngwén] ？|Vì sao bạn học tiếng Trung?|Bạn học tiếng Trung thế nào?|Bạn học tiếng Trung ở đâu?|Bạn học tiếng Trung để làm việc.
+# 自己
+Tự mình|我[wǒ] 自己[zìjǐ] 做饭[zuòfàn] 。|Tôi tự nấu cơm.|Tôi nấu cơm cho mọi người.|Có người nấu cơm cho tôi.|Tôi không nấu cơm.
+# 每……都……
+Mỗi, tất cả đều|他[tā] 每天[měitiān] 都[dōu] 跑步[pǎobù] 。|Ngày nào anh ấy cũng chạy bộ.|Có ngày anh ấy chạy bộ.|Hôm nay anh ấy chạy bộ.|Mọi người đều chạy bộ.
+# 这么・那么
+Như thế này, như thế kia (mức độ)|今天[jīntiān] 怎么[zěnme] 这么[zhème] 冷[lěng] ？|Sao hôm nay lạnh thế này?|Hôm nay lạnh bao nhiêu độ?|Hôm nay không lạnh như thế.|Sao hôm nay không lạnh?
+# Động từ lặp lại (看看、看一看)
+Làm thử, làm một chút|你[nǐ] 看看[kànkàn] 这[zhè] 本书[běnshū] 。|Bạn xem thử quyển sách này đi.|Bạn xem quyển sách này hai lần rồi.|Bạn phải đọc hết quyển sách này.|Bạn đang xem quyển sách này.
+# Tính từ lặp lại (高高的)
+Tăng mức độ, làm lời tả sinh động|她[tā] 的[de] 眼睛[yǎnjing] 大大的[dàdàde] 。|Mắt cô ấy to to.|Mắt cô ấy không to.|Mắt cô ấy đau.|Cô ấy có hai mắt.
+# Bổ ngữ kết quả 完・好・错・懂
+Kết quả của hành động|我[wǒ] 听懂[tīngdǒng] 了[le] 。|Tôi nghe hiểu rồi.|Tôi đang nghe.|Tôi nghe không hiểu.|Tôi nghe nhầm rồi.
+# Bổ ngữ xu hướng 来・去
+Hướng của hành động lại gần hay ra xa người nói|他[tā] 跑[pǎo] 进去[jìnqù] 了[le] 。|Anh ấy chạy vào trong rồi.|Anh ấy chạy ra đây rồi.|Anh ấy chạy qua đường.|Anh ấy đi vào từ từ.
+# Bổ ngữ thời lượng
+Hành động kéo dài bao lâu|我[wǒ] 学[xué] 了[le] 两年[liǎngnián] 汉语[Hànyǔ] 。|Tôi đã học tiếng Trung hai năm.|Hai năm trước tôi học tiếng Trung.|Hai năm nữa tôi học tiếng Trung.|Tôi học hai lớp tiếng Trung.
+# Động lượng từ 次
+Đếm số lần|这[zhè] 本书[běnshū] 我[wǒ] 看过[kànguò] 三次[sāncì] 。|Quyển sách này tôi đọc ba lần rồi.|Tôi có ba quyển sách này.|Tôi đọc ba trang sách này.|Ba người đọc quyển sách này.
+# 让・叫・请
+Bảo, để, mời ai làm gì|妈妈[māma] 让[ràng] 我[wǒ] 早点儿[zǎodiǎnr] 睡[shuì] 。|Mẹ bảo tôi ngủ sớm.|Tôi bảo mẹ ngủ sớm.|Mẹ ngủ sớm hơn tôi.|Mẹ không cho tôi ngủ.
+# 是……的
+Nhấn mạnh thời gian, nơi chốn, cách thức của việc đã xảy ra|我[wǒ] 是[shì] 坐飞机[zuòfēijī] 来[lái] 的[de] 。|Tôi đến bằng máy bay (nhấn mạnh cách đi).|Tôi là người lái máy bay.|Tôi sẽ đi máy bay đến.|Tôi thích đi máy bay.
+# 几・多 (số ước chừng)
+Nói số ước chừng|教室[jiàoshì] 里[lǐ] 有[yǒu] 二十多个[èrshíduōgè] 人[rén] 。|Trong lớp có hơn hai mươi người.|Trong lớp có đúng hai mươi người.|Trong lớp có gần hai mươi người.|Trong lớp có hai mươi ghế.
+# ……的 (không có danh từ)
+Thay cho danh từ đã biết|红[hóng] 的[de] 是[shì] 我[wǒ] 的[de] 。|Cái màu đỏ là của tôi.|Tôi thích màu đỏ.|Màu đỏ của tôi đẹp.|Tôi là người mặc đồ đỏ.
+# 什么的
+Vân vân, những thứ như thế|我[wǒ] 买[mǎi] 了[le] 苹果[píngguǒ] 、 香蕉[xiāngjiāo] 什么[shénme] 的[de] 。|Tôi mua táo, chuối các thứ.|Tôi mua táo hay chuối gì đây?|Tôi chỉ mua táo và chuối.|Bạn mua táo, chuối gì?
+# Chủ ngữ + vị ngữ là cụm chủ vị (我头疼)
+Nói về chủ thể qua một bộ phận của nó|他[tā] 身体[shēntǐ] 很[hěn] 好[hǎo] 。|Anh ấy sức khỏe rất tốt.|Anh ấy khỏe hơn trước.|Anh ấy có thân hình to.|Anh ấy rất tốt bụng.

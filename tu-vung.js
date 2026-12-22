@@ -15,10 +15,49 @@ function doc(text) {                                 // -> [{t:'Chủ đề', w:
   }
   return B.filter(b => b.w.length);
 }
-function kho(files) {                                // files: {'ja-n5.txt': nội dung}; chỉ đọc khi cần, nhớ lại
+/* Câu có kèm cách đọc: "私[わたし] は 学生[がくせい] です 。" -> câu trơn, hoặc danh sách từ [chữ, cách đọc]. Tiếng Anh để nguyên câu. */
+const catTu = f => f.split(' ').filter(Boolean).map(x => { const m = /^(.*?)\[([^\]]*)\]$/.exec(x); return m ? [m[1], m[2]] : [x, '']; });
+const cauTron = (f, lang) => (lang === 'en' ? f : catTu(f).map(x => x[0]).join(''));
+/* Ngữ pháp (data/ngu-phap): "# tên ngữ pháp", rồi mỗi dòng 1 cách dùng: "dùng khi nào|câu ví dụ|dịch đúng|sai|sai|sai" -> 2 câu hỏi */
+function docNP(text) {
+  const G = []; for (const l of String(text || '').split(/\r?\n/)) { if (l[0] === '#') { G.push({ ten: l.slice(1).trim(), c: [] }); continue; } const p = l.split('|'); if (p.length === 6 && G.length) G[G.length - 1].c.push({ d: p[0], f: p[1], m: p[2], sai: p.slice(3) }); }
+  const D = G.filter(g => g.c.length), n = Math.min(20, Math.max(1, Math.round(D.length / 10))), B = [];   // khoảng 10 ngữ pháp mỗi bài, nhiều quá thì gộp để không quá 20 bài
+  for (let i = 0; i < n; i++) B.push(D.slice(Math.round(i * D.length / n), Math.round((i + 1) * D.length / n)));
+  return B;
+}
+/* Ôn tập (data/on-tap): "# chủ đề" rồi "câu|nghĩa". Mỗi chủ đề 9 câu, chia đều cho 3 đề nên không đề nào trùng câu nào */
+function docOn(text) {
+  const D = [[], [], []]; let t = '', i = 0; for (const l of String(text || '').split(/\r?\n/)) { if (l[0] === '#') { t = l.slice(1).trim(); i = 0; continue; } const p = l.split('|'); if (p.length === 2) D[Math.min(2, Math.floor(i++ / 3))].push({ f: p[0], m: p[1], t }); }
+  return D;
+}
+const tuVN = s => new Set(gon(s).replace(/[^\p{L}\d ]/gu, ' ').split(' ').filter(x => x.length > 1 && !/^(là|và|của|để|cho|một|các|thì|khi|có|việc|gì|đi|với|nghĩa|dùng|hoặc|câu|từ|đứng|sau|trước|nêu|nói)$/.test(x)));
+const giong = (a, b) => { const A = tuVN(a), B = tuVN(b); let n = 0; for (const x of A) if (B.has(x)) n++; return n / Math.max(1, Math.min(A.size, B.size)); };
+// Hai cách dùng cùng một ý (vì / do / nguyên nhân...) thì không đặt chung một câu hỏi, kẻo có 2 đáp án đúng
+const YNP = ['vì|do|bởi|nhờ|tại|nên|nguyên nhân|lý do|kết quả|hậu quả', 'tuy|mặc dù|dù|dẫu|nhưng|trái ngược|đối lập|ngược lại|tương phản|thế mà|vậy mà', 'nếu|giả sử|giả định|điều kiện|miễn là|chỉ cần|trường hợp|hễ', 'phải|bắt buộc|nghĩa vụ|cần', 'có thể|khả năng|được phép|cho phép|xin phép', 'có lẽ|đoán|phỏng đoán|chắc|hình như|dường như|có vẻ|trông|suy đoán|khả năng cao', 'mục đích|để', 'đang|tiếp diễn|kéo dài|suốt', 'ngay khi|vừa|liền|lập tức|ngay sau', 'không chỉ|mà còn|hơn nữa|thêm|cả|cũng|lại còn|ngoài', 'so sánh|hơn|bằng', 'nhất', 'mời|rủ|đề nghị|kêu gọi', 'yêu cầu|nhờ ai|xin|ra lệnh|mệnh lệnh', 'cấm|đừng|không được', 'muốn|mong|ước|hy vọng', 'chỉ có|chỉ|duy nhất|riêng', 'hoặc|hay', 'từng|đã|quá khứ|trải nghiệm', 'càng', 'trước khi|trước', 'sau khi|sau đó', 'khi|lúc|trong lúc', 'dựa|theo|căn cứ', 'về|liên quan', 'không thể|không sao', 'bị động|bị', 'khiến|bắt|sai khiến|làm cho', 'nhấn mạnh', 'ví dụ|liệt kê|chẳng hạn', 'cứ|mỗi|mỗi lần', 'lịch sự|kính ngữ|tôn kính|khiêm nhường', 'thay vì|thay cho|thà', 'ngoại trừ|trừ', 'nghe nói|truyền đạt|kể lại', 'gần như|suýt|hầu như'].map(x => new RegExp('(^|[^\\p{L}])(' + x + ')(?![\\p{L}])', 'iu'));
+const cungY = (a, b) => YNP.some(r => r.test(a) && r.test(b));
+const goc = t => t.replace(/[（(].*$/, '').trim();
+const tron = (a, rnd = Math.random) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const xao = (dung, sai) => { const o = tron([dung, ...sai]); return { o, c: o.indexOf(dung) }; };
+function kho(files) {                                // files: {'ja-n5.txt': từ vựng, 'np/ja-n5.txt': ngữ pháp, 'on/ja-n5.txt': ôn tập}; chỉ đọc khi cần, nhớ lại
   const nho = {}, F = k => files[k + '.txt'], K = Object.keys(TEN).filter(F); let ml = null;
-  const lay = k => (nho[k] = nho[k] || (F(k) ? doc(F(k)) : null));
-  return { co: k => K.includes(k), lay, mucLuc: () => (ml = ml || K.map(k => ({ k, ten: TEN[k][0], ghi: TEN[k][1], bai: lay(k).map(b => [b.t, b.w.length]) }))) };
+  const nhoLai = (k, f) => (nho[k] = nho[k] || f()), lay = k => nhoLai(k, () => (F(k) ? doc(F(k)) : null)), np = k => nhoLai('np/' + k, () => docNP(F('np/' + k))), on = k => nhoLai('on/' + k, () => docOn(F('on/' + k)));
+  const soCau = B => B.reduce((a, g) => a + g.c.length * 2, 0);
+  // Câu hỏi của 1 bài ngữ pháp: mỗi cách dùng 2 câu (dùng khi nào + dịch câu), số câu cố định
+  function deNP(k, i) {
+    const lang = k.slice(0, 2), B = np(k)[i], all = np(k).flat(), Q = []; if (!B) return Q;
+    for (const g of B) for (const c of g.c) {
+      const sai = []; for (const min of [.34, .5, 1.1]) for (const h of tron([...tron(B), ...tron(all)].slice(0, 90))) { if (sai.length > 2) break; if (h === g || goc(h.ten) === goc(g.ten)) continue; const x = h.c[Math.floor(Math.random() * h.c.length)].d; if (sai.includes(x) || (min < 1 && cungY(x, c.d)) || giong(x, c.d) >= min || sai.some(y => giong(x, y) >= .8)) continue; sai.push(x); }
+      Q.push({ w: g.ten, r: '', m: c.d, s: '', lang, dang: 'dung', vd: c.f, ...xao(c.d, sai.slice(0, 3)) });
+      const w = cauTron(c.f, lang); Q.push({ w, r: '', f: lang === 'en' ? '' : c.f, m: c.m, s: w, lang, dang: 'dich', ten: g.ten, ...xao(c.m, c.sai) });
+    }
+    return tron(Q);
+  }
+  // 1 đề ôn 45 câu, máy tự trộn: khoảng nửa gõ lại câu nghe được, nửa chọn nghĩa câu nghe được
+  function deOn(k, i) {
+    const lang = k.slice(0, 2), D = on(k)[i]; if (!D || !D.length) return null; const all = on(k).flat(), L = tron(D);
+    return tron(L.map((x, j) => { const w = cauTron(x.f, lang), q = { i: D.indexOf(x), s: w, lang, kieu: j % 2 ? 'nghia' : 'go' }; if (q.kieu === 'nghia') { const gan = all.filter(y => y !== x && y.m !== x.m).map(y => [(y.t === x.t ? .35 : 0) + giong(y.m, x.m) - Math.abs(y.m.length - x.m.length) / 60 + Math.random() * .15, y.m]).sort((a, b) => b[0] - a[0]); Object.assign(q, xao(x.m, gan.slice(0, 3).map(y => y[1]))); delete q.c; } return q; }));
+  }
+  return { co: k => K.includes(k), lay, np, on, deNP, deOn, mucLuc: () => (ml = ml || K.map(k => ({ k, ten: TEN[k][0], ghi: TEN[k][1], bai: lay(k).map(b => [b.t, b.w.length]), np: np(k).map(B => [B.map(g => goc(g.ten)).join(', '), soCau(B), B.length]), on: on(k).map(d => d.length).filter(Boolean) }))) };
 }
 
 /* ---------- chấm từ gõ ---------- */
@@ -45,7 +84,7 @@ function gapRomaji(s) {                              // gộp các cách viết 
 }
 const gapPinyin = s => s.toLowerCase().replace(/ü|u:|v/g, 'u').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]/g, '').replace(/er$/, 'r');
 const gon = x => String(x || '').normalize('NFKC').trim().toLowerCase().replace(/\s+/g, ' ');
-function dung(q, t) {                                // t: chữ người chơi gõ
+function dungDoc(q, t) {                                // gõ đúng CÁCH ĐỌC (romaji, Hiragana, pinyin): chỉ dùng để nhắc người chơi
   const a = gon(t).slice(0, 60); if (!a) return false; if (a === gon(q.w)) return true;
   if (q.lang === 'zh') { if (/[\u4e00-\u9fff]/.test(a)) return a.replace(/ /g, '') === gon(q.w).replace(/ /g, ''); return gapPinyin(a) !== '' && gapPinyin(a) === gapPinyin(q.r); }
   if (q.lang === 'ja') {
@@ -54,7 +93,39 @@ function dung(q, t) {                                // t: chữ người chơi 
   }
   return false;
 }
+/* Chấm từ gõ. Nhật, Trung: phải gõ ra đúng chữ đang hiện (Kanji, chữ Hán) bằng bàn phím của tiếng đó, không nhận romaji, Hiragana thay Kanji hay pinyin. */
+const chuan = x => hira(gon(x).replace(/[\s~～〜…·・。、,.!?()（）]/g, ''));
+function dung(q, t) { const a = String(t || '').slice(0, 60); return q.lang === 'en' ? !!gon(a) && gon(a) === gon(q.w) : !!chuan(a) && chuan(a) === chuan(q.w); }
+/* Gõ sai kiểu gì để nhắc: 'bp' = đang gõ chữ Latin, 'doc' = đúng cách đọc nhưng chưa đổi ra Kanji / chữ Hán */
+const nhac = (q, t) => (q.lang === 'en' ? '' : /[a-z]/i.test(gon(t)) ? 'bp' : dungDoc(q, t) ? 'doc' : '');
+/* Chấm câu gõ lại theo từng từ. f: câu kèm cách đọc, t: chữ người chơi gõ. -> { ok, tu: [[từ, cách đọc, đúng/sai]] }
+ * Anh: so từng từ, bỏ qua hoa thường và dấu câu. Trung: chữ Hán. Nhật: Kanji hoặc Kana. Gõ chữ Latin thì trả { bp: 1 } để nhắc đổi bàn phím. */
+const SO = { 0: 'zero', 1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten' };
+const chuAnh = s => gon(s).replace(/[\u2018\u2019`]/g, "'").replace(/\bo'clock\b/g, 'oclock').replace(/[^a-z0-9' ]/g, ' ').replace(/'/g, '').split(' ').filter(Boolean).map(x => SO[x] || x);
+const SOHAN = '〇一二三四五六七八九', DAU = /[\s。、，．！？!?.,;:：；「」『』“”"'’…·・()（）\-]/g;
+const soHan = s => s.replace(/\d+/g, d => { const n = +d; if (n > 99 || !n) return [...d].map(c => SOHAN[c]).join(''); const c = Math.floor(n / 10), v = n % 10; return (c > 1 ? SOHAN[c] : '') + (c ? '十' : '') + (v ? SOHAN[v] : ''); });
+function lcs(A, B) {                                 // đánh dấu phần tử của A có mặt đúng thứ tự trong B
+  const n = A.length, m = B.length, T = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1)), g = new Array(n).fill(false);
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) T[i][j] = A[i] === B[j] ? T[i + 1][j + 1] + 1 : Math.max(T[i + 1][j], T[i][j + 1]);
+  for (let i = 0, j = 0; i < n && j < m;) if (A[i] === B[j]) { g[i] = true; i++; j++; } else if (T[i + 1][j] >= T[i][j + 1]) i++; else j++; return g;
+}
+function chamCau(lang, f, t) {
+  t = String(t || '').normalize('NFKC').slice(0, 400);
+  if (lang === 'en') { const W = f.split(' '), A = [], id = [], B = chuAnh(t); W.forEach((w, i) => { for (const x of chuAnh(w)) { A.push(x); id.push(i); } }); const g = lcs(A, B), o = W.map(() => true); g.forEach((v, i) => { if (!v) o[id[i]] = false; }); return { ok: (g.every(Boolean) && A.length === B.length) || A.join('') === B.join(''), tu: W.map((w, i) => [w, '', o[i] || A.join('') === B.join('')]) }; }
+  const W = catTu(f), chu = W.map(w => w[0].replace(DAU, '')), so = (P, x) => {   // P: mỗi từ là 1 chuỗi, x: cả câu người chơi gõ
+    const A = [], id = []; P.forEach((p, i) => { for (const c of p) { A.push(c); id.push(i); } }); const B = [...x], g = lcs(A, B), o = P.map(() => true); g.forEach((v, i) => { if (!v) o[id[i]] = false; }); return { ok: g.every(Boolean) && A.length === B.length, o };
+  };
+  if (/[a-z]/i.test(t) && !/[a-z]/i.test(chu.join(''))) return { bp: 1 };      // phải dùng bàn phím tiếng Nhật / tiếng Trung
+  const ta = s => s.replace(/[她它]/g, '他'), T = soHan(t).replace(DAU, ''); let k;       // nghe thì 他 她 它 giống hệt nhau nên chữ nào cũng được
+  if (lang === 'zh') k = so(chu.map(ta), ta(T));
+  else {                                             // Nhật: nghe nên không biết từ nào viết Kanji, vì vậy từng từ gõ Kanji hay Kana đều được
+    const doc = W.map(w => suaKana(hira(w[1] || w[0]).replace(DAU, ''))); k = so(chu.map(hira), hira(T)); let y = T;
+    if (!k.ok) { [...W].filter(w => w[1]).sort((p, q) => q[0].length - p[0].length).forEach(w => { y = y.split(w[0]).join(w[1]); }); const k2 = so(doc, suaKana(hira(y))); if (k2.ok || k2.o.filter(Boolean).length > k.o.filter(Boolean).length) k = k2; }
+  }
+  return { ok: k.ok, tu: W.map((w, i) => [w[0], w[1], k.o[i]]) };
+}
+const suaKana = s => s.replace(/じっ/g, 'じゅっ').replace(/ー/g, '').replace(/いう|ゆう/g, 'いう');
 /* Hai từ có nghĩa trùng nhau (ví dụ cùng là "đẹp") thì không để chung trong 4 đáp án */
 const yNghia = m => gon(m).replace(/\([^)]*\)/g, ' ').split(/[,;/]/).map(x => x.trim()).filter(Boolean);
 const trungNghia = (a, b) => { const A = yNghia(a), B = yNghia(b); return !A.length || !B.length || A.some(x => B.includes(x)); };
-module.exports = { kho, dung, trungNghia, romaji, gapRomaji, gapPinyin };
+module.exports = { kho, chamCau, catTu, cauTron, dung, nhac, trungNghia, romaji, gapRomaji, gapPinyin };

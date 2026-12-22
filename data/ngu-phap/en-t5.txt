@@ -1,0 +1,72 @@
+# Đảo ngữ với never / rarely / seldom
+Đưa từ phủ định lên đầu để nhấn mạnh|Never have I seen such a crowd.|Chưa bao giờ tôi thấy đông như thế.|Tôi chưa từng ở trong đám đông.|Tôi đã thấy đông thế này nhiều lần.|Đám đông chưa bao giờ thấy tôi.
+# Đảo ngữ với not only
+Nhấn mạnh "không những"|Not only did he apologize, but he also paid for the damage.|Anh ấy không những xin lỗi mà còn bồi thường.|Anh ấy chỉ xin lỗi chứ không bồi thường.|Anh ấy không xin lỗi mà bồi thường.|Anh ấy bồi thường nên khỏi xin lỗi.
+# Only when / Only after + đảo ngữ
+Chỉ khi thì mới|Only after the meeting did I realize my mistake.|Mãi sau cuộc họp tôi mới nhận ra lỗi của mình.|Trước cuộc họp tôi đã nhận ra lỗi.|Tôi chỉ mắc lỗi sau cuộc họp.|Trong cuộc họp tôi nhận ra lỗi ngay.
+# Hardly ... when / No sooner ... than
+Vừa mới thì đã|No sooner had we sat down than the lights went out.|Chúng tôi vừa ngồi xuống thì đèn tắt.|Đèn tắt trước khi chúng tôi ngồi.|Chúng tôi ngồi xuống sớm hơn khi đèn tắt.|Đèn tắt nên chúng tôi ngồi xuống.
+# Had I known / Should you need / Were I
+Bỏ if, đảo trợ động từ lên đầu|Should you need help, please call us.|Nếu cần giúp đỡ xin hãy gọi cho chúng tôi.|Bạn nên cần giúp đỡ và gọi chúng tôi.|Bạn có nên gọi chúng tôi không?|Chúng tôi sẽ gọi khi bạn cần.
+# Điều kiện hỗn hợp
+Điều kiện quá khứ, kết quả hiện tại|If I had taken that job, I would be in Tokyo now.|Nếu hồi đó nhận việc ấy thì giờ tôi đang ở Tokyo.|Tôi nhận việc đó nên giờ ở Tokyo.|Nếu nhận việc đó tôi sẽ đến Tokyo.|Tôi ở Tokyo nên không nhận việc đó.
+# But for / Without
+Nếu không có|Without your help, we would have failed.|Nếu không có bạn giúp chúng tôi đã thất bại.|Bạn không giúp nên chúng tôi thất bại.|Bạn giúp nhưng chúng tôi vẫn thất bại.|Chúng tôi sẽ thành công mà không cần bạn.
+# It is ... that (câu chẻ)
+Nhấn mạnh một thành phần|It was Anna who solved the problem.|Chính Anna là người giải quyết vấn đề.|Anna là vấn đề cần giải quyết.|Anna hỏi ai giải quyết vấn đề.|Vấn đề của Anna đã được giải quyết.
+# What ... is ... (câu chẻ)
+Nhấn mạnh "điều mà"|What we need is more time.|Thứ chúng tôi cần là thêm thời gian.|Chúng tôi cần gì vào lúc này?|Chúng tôi không cần thêm thời gian.|Thời gian cần chúng tôi hơn.
+# It is essential / vital that + V nguyên mẫu
+Điều bắt buộc, quan trọng (giả định)|It is essential that everyone arrive on time.|Điều thiết yếu là mọi người phải đến đúng giờ.|Mọi người đến đúng giờ đều quan trọng.|Mọi người đã đến đúng giờ.|Không nhất thiết phải đến đúng giờ.
+# It is time + quá khứ đơn
+Đã đến lúc phải làm|It's time we left.|Đã đến lúc chúng ta phải đi.|Chúng ta đi từ lúc đó rồi.|Còn thời gian trước khi đi.|Lúc đó chúng ta đã đi.
+# would rather + S + quá khứ
+Muốn người khác làm hoặc không làm|I'd rather you didn't smoke here.|Tôi mong bạn đừng hút thuốc ở đây.|Tôi thích hút thuốc ở đây hơn.|Bạn đã không hút thuốc ở đây.|Bạn nên hút thuốc ở chỗ khác hơn tôi.
+# regret + to V / V-ing
+regret to V: lấy làm tiếc phải báo; V-ing: hối hận đã làm|We regret to inform you that the item is sold out.|Chúng tôi rất tiếc phải báo món hàng đã hết.|Chúng tôi hối hận đã báo cho bạn.|Bạn tiếc vì không mua món hàng.|Chúng tôi vui mừng báo còn hàng.
+# try + to V / V-ing
+try to V: cố gắng; try V-ing: thử|Try restarting the computer.|Hãy thử khởi động lại máy tính xem.|Hãy cố gắng hết sức khởi động máy tính.|Máy tính đang khởi động lại.|Đừng khởi động lại máy tính.
+# be subject to
+Có thể bị, chịu sự|Prices are subject to change.|Giá có thể thay đổi.|Giá là chủ đề thay đổi.|Giá không thay đổi.|Giá đã thay đổi.
+# be entitled to
+Có quyền được hưởng|Employees are entitled to 12 days off.|Nhân viên có quyền nghỉ 12 ngày.|Nhân viên bị bắt nghỉ 12 ngày.|Nhân viên đã nghỉ 12 ngày.|Nhân viên đặt tên cho 12 ngày nghỉ.
+# be responsible for / be in charge of
+Chịu trách nhiệm về|She is in charge of marketing.|Cô ấy phụ trách mảng tiếp thị.|Cô ấy trả phí cho tiếp thị.|Cô ấy học ngành tiếp thị.|Cô ấy nghỉ ở phòng tiếp thị.
+# be capable of + V-ing
+Có khả năng làm|This machine is capable of printing 100 pages a minute.|Máy này có thể in 100 trang một phút.|Máy này đã in 100 trang.|Máy này phải in 100 trang mỗi phút.|Máy này không in nổi 100 trang.
+# be committed to + V-ing
+Cam kết làm|We are committed to improving our service.|Chúng tôi cam kết cải thiện dịch vụ.|Chúng tôi đã cải thiện xong dịch vụ.|Dịch vụ cải thiện chúng tôi.|Chúng tôi bị bắt cải thiện dịch vụ.
+# on + V-ing / upon + N
+Ngay khi, vào lúc|Upon arrival, please check in at the front desk.|Khi đến nơi, xin làm thủ tục tại quầy lễ tân.|Trước khi đến, xin gọi quầy lễ tân.|Quầy lễ tân ở trên chỗ đến.|Làm thủ tục xong thì xin đến.
+# by + V-ing
+Bằng cách|You can save money by booking early.|Bạn tiết kiệm được tiền bằng cách đặt sớm.|Bạn tiết kiệm tiền để đặt sớm.|Bạn đặt sớm nên tốn thêm tiền.|Bạn phải có tiền trước khi đặt.
+# given / considering
+Xét đến, có tính đến|Given his experience, he is the best choice.|Xét kinh nghiệm của anh ấy, anh ấy là lựa chọn tốt nhất.|Anh ấy được cho kinh nghiệm tốt nhất.|Dù ít kinh nghiệm anh ấy vẫn được chọn.|Anh ấy chọn kinh nghiệm tốt nhất.
+# as of
+Kể từ, tính đến ngày|As of May 1, the office will move.|Kể từ ngày 1 tháng 5 văn phòng sẽ chuyển.|Văn phòng chuyển trước ngày 1 tháng 5.|Văn phòng chỉ mở ngày 1 tháng 5.|Ngày 1 tháng 5 giống ngày văn phòng chuyển.
+# in the event of
+Trong trường hợp xảy ra|In the event of fire, use the stairs.|Khi có hỏa hoạn hãy dùng cầu thang bộ.|Hỏa hoạn xảy ra ở cầu thang bộ.|Sự kiện này có dùng cầu thang.|Đừng dùng cầu thang bộ khi cháy.
+# on behalf of
+Thay mặt cho|I am writing on behalf of my company.|Tôi viết thư thay mặt công ty.|Tôi viết thư cho công ty mình.|Công ty viết thư cho tôi.|Tôi viết về một nửa công ty.
+# in accordance with
+Theo đúng quy định|The work was done in accordance with the rules.|Công việc được làm theo đúng quy định.|Công việc làm trái quy định.|Quy định được đặt ra theo công việc.|Công việc là viết quy định.
+# prior to
+Trước khi|Please arrive 15 minutes prior to departure.|Xin đến trước giờ khởi hành 15 phút.|Xin đến sau giờ khởi hành 15 phút.|Xin khởi hành sau 15 phút.|Giờ khởi hành trễ 15 phút.
+# along with / together with
+Cùng với; động từ chia theo chủ ngữ đứng trước|The manager, along with two assistants, is attending.|Quản lý cùng hai trợ lý sẽ tham dự.|Chỉ hai trợ lý tham dự.|Quản lý không tham dự mà hai trợ lý đi.|Quản lý đi dọc theo hai trợ lý.
+# Danh từ ghép
+Danh từ đứng trước làm rõ danh từ sau, thường ở số ít|Please fill in the application form.|Xin điền vào đơn đăng ký.|Xin nộp ứng dụng vào mẫu.|Xin làm đầy đơn vị.|Đơn đã được điền.
+# So sánh gấp bội
+twice, three times as ... as|This room is twice as large as mine.|Phòng này rộng gấp đôi phòng tôi.|Phòng này rộng bằng nửa phòng tôi.|Tôi có hai phòng rộng thế này.|Phòng tôi rộng gấp đôi phòng này.
+# by far
+Nhấn mạnh so sánh nhất: "hơn hẳn"|She is by far the best speaker.|Cô ấy là diễn giả giỏi nhất, hơn hẳn mọi người.|Cô ấy nói từ rất xa.|Cô ấy chưa phải diễn giả giỏi nhất.|Cô ấy giỏi hơn một diễn giả.
+# much / far / a lot + so sánh hơn
+Nhấn mạnh hơn nhiều|The new version is far faster.|Bản mới nhanh hơn nhiều.|Bản mới nhanh hơn một chút.|Bản mới ở xa và nhanh.|Bản cũ nhanh hơn nhiều.
+# Trạng từ hardly / scarcely / barely
+Hầu như không (đã mang nghĩa phủ định)|I can hardly hear you.|Tôi hầu như không nghe thấy bạn.|Tôi nghe bạn rất rõ.|Tôi cố hết sức nghe bạn.|Bạn nói rất to.
+# some of whom / most of which
+Mệnh đề quan hệ chỉ một phần|We hired ten people, most of whom are graduates.|Chúng tôi tuyển mười người, phần lớn là người tốt nghiệp đại học.|Chúng tôi tuyển mười người, không ai tốt nghiệp.|Phần lớn người tốt nghiệp được chúng tôi tuyển.|Chúng tôi tuyển hơn mười người tốt nghiệp.
+# giới từ + which / whom
+Giới từ đưa lên trước đại từ quan hệ|The project on which we worked won an award.|Dự án chúng tôi thực hiện đã giành giải.|Chúng tôi trao giải cho dự án.|Dự án nào làm việc thì giành giải.|Chúng tôi làm việc trên giải thưởng.
+# thereby + V-ing
+Nhờ đó, qua đó|They cut costs, thereby increasing profits.|Họ cắt chi phí, nhờ đó tăng lợi nhuận.|Họ tăng lợi nhuận nên cắt chi phí.|Họ cắt chi phí và lợi nhuận giảm.|Họ cắt lợi nhuận để tăng chi phí.

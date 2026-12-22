@@ -19,6 +19,8 @@
 泥棒	どろぼう	kẻ trộm
 息子	むすこ	con trai
 娘	むすめ	con gái
+パパ		bố (thân mật)
+お子さん	おこさん	con (của người khác)
 # Bài 2: Cơ thể và sức khỏe
 安心	あんしん	yên tâm
 腕	うで	cánh tay
@@ -36,7 +38,8 @@
 歯医者	はいしゃ	nha sĩ
 向かう	むかう	hướng về
 指	ゆび	ngón tay
-# Bài 3: Ăn uống
+体温計	たいおんけい	nhiệt kế
+# Bài 3: Ăn uống (1)
 味	あじ	vị, mùi vị
 アルコール		cồn, đồ uống có cồn
 うまい		ngon, giỏi
@@ -53,6 +56,7 @@
 漬ける	つける	ngâm, muối
 釣る	つる	câu cá
 におい		mùi
+# Bài 4: Ăn uống (2)
 苦い	にがい	đắng
 ぶどう		quả nho
 太る	ふとる	béo lên
@@ -62,7 +66,15 @@
 焼ける	やける	cháy, được nướng chín
 沸かす	わかす	đun sôi
 沸く	わく	sôi lên
-# Bài 4: Nhà cửa và đồ dùng
+ハンバーグ		thịt băm viên áp chảo
+ハンバーガー		bánh kẹp hamburger
+専門	せんもん	chuyên môn
+卵焼き	たまごやき	trứng cuộn
+天ぷら	てんぷら	món tempura
+焼き肉	やきにく	thịt nướng
+おにぎり		cơm nắm
+ダイエット		ăn kiêng
+# Bài 5: Nhà cửa và đồ dùng
 間	あいだ	giữa, trong khoảng
 移る	うつる	chuyển (chỗ)
 押し入れ	おしいれ	tủ âm tường
@@ -82,7 +94,10 @@
 引っ越す	ひっこす	chuyển nhà
 布団	ふとん	chăn đệm
 冷房	れいぼう	máy lạnh, làm mát
-# Bài 5: Quần áo và ngoại hình
+洗濯機	せんたくき	máy giặt
+電子レンジ	でんしレンジ	lò vi sóng
+ゴミ箱	ゴミばこ	thùng rác
+# Bài 6: Quần áo và ngoại hình
 アクセサリー		đồ trang sức
 美しい	うつくしい	đẹp
 髪	かみ	tóc
@@ -105,7 +120,7 @@
 木綿	もめん	vải bông
 指輪	ゆびわ	chiếc nhẫn
 汚れる	よごれる	bị bẩn
-# Bài 6: Thời gian
+# Bài 7: Thời gian
 明日	あす	ngày mai (trang trọng)
 いっぱい		đầy
 遅れる	おくれる	bị trễ, muộn
@@ -128,7 +143,9 @@
 プレゼント		món quà
 間に合う	まにあう	kịp giờ
 昔	むかし	ngày xưa
-# Bài 7: Số lượng và đo lường
+正月	しょうがつ	Tết, năm mới
+半年	はんとし	nửa năm
+# Bài 8: Số lượng và đo lường
 億	おく	một trăm triệu
 過ぎる	すぎる	vượt quá, trôi qua
 線	せん	đường kẻ, tuyến
@@ -137,7 +154,7 @@
 倍	ばい	gấp đôi
 別れる	わかれる	chia tay
 割合	わりあい	tỷ lệ
-# Bài 8: Đi lại và du lịch
+# Bài 9: Đi lại và du lịch (1)
 安全	あんぜん	an toàn
 運転	うんてん	lái xe
 運転手	うんてんしゅ	tài xế
@@ -153,6 +170,7 @@
 下宿	げしゅく	nhà trọ
 見物	けんぶつ	tham quan
 交通	こうつう	giao thông
+# Bài 10: Đi lại và du lịch (2)
 込む	こむ	đông đúc
 事故	じこ	tai nạn
 スーツケース		va li
@@ -164,7 +182,11 @@
 舟	ふね	con thuyền
 予約	よやく	đặt trước
 旅館	りょかん	nhà trọ kiểu Nhật
-# Bài 9: Nơi chốn và phương hướng
+横断歩道	おうだんほどう	vạch sang đường
+終電	しゅうでん	chuyến tàu cuối
+ビザ		thị thực
+救急車	きゅうきゅうしゃ	xe cứu thương
+# Bài 11: Nơi chốn và phương hướng
 アメリカ		nước Mỹ
 田舎	いなか	nông thôn, quê
 屋上	おくじょう	sân thượng
@@ -182,7 +204,7 @@
 真ん中	まんなか	chính giữa
 港	みなと	bến cảng
 両方	りょうほう	cả hai
-# Bài 10: Trường học và học tập
+# Bài 12: Trường học và học tập
 案内	あんない	hướng dẫn
 受ける	うける	nhận, dự (thi)
 教育	きょういく	giáo dục
@@ -207,7 +229,7 @@
 もちろん		tất nhiên
 用意	ようい	chuẩn bị sẵn
 予習	よしゅう	chuẩn bị bài trước
-# Bài 11: Công việc và công ty
+# Bài 13: Công việc và công ty
 アルバイト		việc làm thêm
 会議	かいぎ	cuộc họp
 課長	かちょう	trưởng phòng
@@ -220,7 +242,8 @@
 新聞社	しんぶんしゃ	tòa soạn báo
 先輩	せんぱい	đàn anh, tiền bối
 店員	てんいん	nhân viên cửa hàng
-# Bài 12: Tiền bạc và mua bán
+店長	てんちょう	cửa hàng trưởng
+# Bài 14: Tiền bạc và mua bán
 集める	あつめる	thu thập, sưu tầm
 いただく		nhận (khiêm nhường)
 受付	うけつけ	quầy lễ tân
@@ -241,7 +264,9 @@
 もらう		nhận được
 輸出	ゆしゅつ	xuất khẩu
 輸入	ゆにゅう	nhập khẩu
-# Bài 13: Thiên nhiên và thời tiết
+クレジットカード		thẻ tín dụng
+領収書	りょうしゅうしょ	hóa đơn, biên nhận
+# Bài 15: Thiên nhiên và thời tiết (1)
 アジア		châu Á
 アフリカ		châu Phi
 石	いし	hòn đá
@@ -257,6 +282,7 @@
 水道	すいどう	nước máy
 砂	すな	cát
 台風	たいふう	bão
+# Bài 16: Thiên nhiên và thời tiết (2)
 つき		mặt trăng
 天気予報	てんきよほう	dự báo thời tiết
 遠く	とおく	nơi xa
@@ -270,7 +296,9 @@
 湖	みずうみ	cái hồ
 森	もり	rừng
 湯	ゆ	nước nóng
-# Bài 14: Động vật và cây cối
+エアコン		máy điều hòa
+エコ		thân thiện môi trường
+# Bài 17: Động vật và cây cối
 植える	うえる	trồng cây
 枝	えだ	cành cây
 おもちゃ		đồ chơi
@@ -282,7 +310,7 @@
 葉	は	lá cây
 花見	はなみ	ngắm hoa
 虫	むし	côn trùng
-# Bài 15: Cảm xúc
+# Bài 18: Cảm xúc
 いじめる		bắt nạt
 うれしい		vui mừng
 おかしい		kỳ lạ, buồn cười
@@ -312,7 +340,7 @@
 不便	ふべん	bất tiện
 喜ぶ	よろこぶ	vui mừng, phấn khởi
 笑う	わらう	cười
-# Bài 16: Tính cách và con người
+# Bài 19: Tính cách và con người
 浅い	あさい	nông, cạn
 遠慮	えんりょ	ngại, khách sáo
 片付ける	かたづける	dọn dẹp, sắp xếp
@@ -322,7 +350,7 @@
 注意	ちゅうい	chú ý
 丁寧	ていねい	lịch sự, cẩn thận
 役に立つ	やくにたつ	có ích
-# Bài 17: Giao tiếp và ngôn ngữ (1)
+# Bài 20: Giao tiếp và ngôn ngữ (1)
 あいさつする		chào hỏi
 謝る	あやまる	xin lỗi, tạ lỗi
 糸	いと	sợi chỉ
@@ -343,7 +371,7 @@
 住所	じゅうしょ	địa chỉ
 知らせる	しらせる	thông báo
 説明	せつめい	giải thích
-# Bài 18: Giao tiếp và ngôn ngữ (2)
+# Bài 21: Giao tiếp và ngôn ngữ (2)
 相談	そうだん	trao đổi, bàn bạc
 尋ねる	たずねる	hỏi thăm
 正しい	ただしい	đúng, chính xác
@@ -363,7 +391,7 @@
 ワープロ		máy đánh chữ điện tử
 訳	わけ	lý do, ý nghĩa
 忘れ物	わすれもの	đồ bỏ quên
-# Bài 19: Nghệ thuật và giải trí
+# Bài 22: Nghệ thuật và giải trí
 遊び	あそび	trò chơi, sự vui chơi
 生きる	いきる	sống
 写す	うつす	chép lại, chụp
@@ -384,7 +412,8 @@
 文学	ぶんがく	văn học
 放送	ほうそう	phát sóng
 漫画	まんが	truyện tranh
-# Bài 20: Thể thao và thi đấu
+動画	どうが	video
+# Bài 23: Thể thao và thi đấu
 合う	あう	hợp, khớp
 アナウンサー		phát thanh viên
 運動	うんどう	vận động, tập thể dục
@@ -396,7 +425,9 @@
 連れる	つれる	dẫn theo
 テニス		quần vợt
 負ける	まける	thua
-# Bài 21: Khoa học và công nghệ
+残業	ざんぎょう	làm thêm giờ
+ジョギング		chạy bộ
+# Bài 24: Khoa học và công nghệ
 医学	いがく	y học
 科学	かがく	khoa học
 研究	けんきゅう	nghiên cứu
@@ -412,7 +443,12 @@
 用	よう	việc, việc bận
 予定	よてい	dự định, lịch trình
 利用	りよう	tận dụng, sử dụng
-# Bài 22: Pháp luật và chính trị
+掃除機	そうじき	máy hút bụi
+消防車	しょうぼうしゃ	xe cứu hỏa
+充電	じゅうでん	sạc pin
+画面	がめん	màn hình
+リサイクル		tái chế
+# Bài 25: Pháp luật và chính trị
 規則	きそく	quy tắc
 警察	けいさつ	cảnh sát
 公務員	こうむいん	công chức
@@ -424,7 +460,8 @@
 反対	はんたい	phản đối
 ビル		tòa nhà cao tầng
 法律	ほうりつ	pháp luật
-# Bài 23: Xã hội và văn hóa
+警察官	けいさつかん	cảnh sát
+# Bài 26: Xã hội và văn hóa
 お祭り	おまつり	lễ hội
 教会	きょうかい	nhà thờ
 盛ん	さかん	thịnh vượng, sôi nổi
@@ -439,7 +476,7 @@
 二階建て	にかいだて	nhà hai tầng
 文化	ぶんか	văn hóa
 歴史	れきし	lịch sử
-# Bài 24: Suy nghĩ và ý kiến (1)
+# Bài 27: Suy nghĩ và ý kiến (1)
 以外	いがい	ngoài ra, trừ
 意見	いけん	ý kiến
 致す	いたす	làm (khiêm nhường)
@@ -456,7 +493,7 @@
 ご存じ	ごぞんじ	biết (kính ngữ)
 こと		sự việc
 ごらんになる		xem (kính ngữ)
-# Bài 25: Suy nghĩ và ý kiến (2)
+# Bài 28: Suy nghĩ và ý kiến (2)
 しかる		la mắng
 失敗	しっぱい	thất bại
 チェックする		kiểm tra
@@ -472,7 +509,7 @@
 用事	ようじ	công chuyện, việc riêng
 よろしい		được, tốt (lịch sự)
 理由	りゆう	lý do
-# Bài 26: Hành động và thao tác
+# Bài 29: Hành động và thao tác
 空く	あく	trống, mở
 打つ	うつ	đánh, gõ
 裏	うら	mặt sau
@@ -497,7 +534,8 @@
 拾う	ひろう	nhặt lên
 戻る	もどる	quay lại
 割れる	われる	bị vỡ
-# Bài 27: Di chuyển và vận động
+抱く	だく	ôm, bế
+# Bài 30: Di chuyển và vận động
 上がる	あがる	tăng lên, đi lên
 急ぐ	いそぐ	vội, gấp
 動く	うごく	di chuyển, cử động
@@ -512,7 +550,7 @@
 踏む	ふむ	giẫm lên
 参る	まいる	đi, đến (khiêm nhường)
 揺れる	ゆれる	rung lắc
-# Bài 28: Thay đổi và phát triển
+# Bài 31: Thay đổi và phát triển
 終わり	おわり	sự kết thúc
 変える	かえる	thay đổi (cái gì)
 変わる	かわる	thay đổi (tự động)
@@ -537,7 +575,7 @@
 増える	ふえる	tăng lên
 降り出す	ふりだす	bắt đầu rơi (mưa)
 止む	やむ	tạnh, ngừng
-# Bài 29: Hợp tác và quan hệ
+# Bài 32: Hợp tác và quan hệ
 集まる	あつまる	tập trung lại
 一生懸命	いっしょうけんめい	hết sức mình
 うかがう		hỏi, đến thăm (khiêm nhường)
@@ -558,7 +596,8 @@
 約束	やくそく	lời hứa
 寄る	よる	ghé vào
 連絡	れんらく	liên lạc
-# Bài 30: Tính chất và trạng thái (1)
+ボランティア		tình nguyện viên
+# Bài 33: Tính chất và trạng thái (1)
 以下	いか	trở xuống, dưới
 以上	いじょう	trở lên, trên
 表	おもて	mặt trước
@@ -581,8 +620,8 @@
 大事	だいじ	quan trọng, giữ gìn
 確か	たしか	chắc chắn, đúng
 だめ		không được, hỏng
-# Bài 31: Tính chất và trạng thái (2)
 足りる	たりる	đủ, đầy đủ
+# Bài 34: Tính chất và trạng thái (2)
 力	ちから	sức mạnh
 ちっとも		một chút cũng không
 通る	とおる	đi qua
@@ -605,7 +644,8 @@
 やっと		cuối cùng cũng
 柔らかい	やわらかい	mềm
 留守	るす	vắng nhà
-# Bài 32: Mức độ và cách thức (1)
+検索	けんさく	tìm kiếm (trên mạng)
+# Bài 35: Mức độ và cách thức (1)
 ああ		như thế kia
 あんな		như thế kia (đứng trước danh từ)
 一度	いちど	một lần
@@ -626,7 +666,7 @@
 それほど		đến mức đó
 そろそろ		sắp sửa
 そんなに		đến như thế
-# Bài 33: Mức độ và cách thức (2)
+# Bài 36: Mức độ và cách thức (2)
 大体	だいたい	đại khái
 たいてい		hầu hết, thường thì
 大分	だいぶ	khá, đáng kể
@@ -646,7 +686,7 @@
 見つかる	みつかる	được tìm thấy
 もうすぐ		sắp
 もっとも		nhất, vô cùng
-# Bài 34: Từ nối và đại từ
+# Bài 37: Từ nối và đại từ
 あ		a (cảm thán)
 いらっしゃる		đi, đến, ở (kính ngữ)
 うん		ừ

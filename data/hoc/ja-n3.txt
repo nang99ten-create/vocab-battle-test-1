@@ -44,8 +44,8 @@
 独身	どくしん	độc thân
 年寄	としより	người già
 友	とも	người bạn (văn thơ)
-# Bài 3: Con người và gia đình (3)
 年齢	ねんれい	tuổi tác
+# Bài 3: Con người và gia đình (3)
 農家	のうか	nhà nông
 墓	はか	mộ
 裸	はだか	trần truồng
@@ -67,6 +67,7 @@
 嫁	よめ	cô dâu, con dâu
 離婚	りこん	ly hôn
 老人	ろうじん	người cao tuổi
+姉妹	しまい	chị em gái
 # Bài 4: Cơ thể và sức khỏe (1)
 汗	あせ	mồ hôi
 粗	あら	khuyết điểm, chỗ dở
@@ -260,8 +261,8 @@
 袖	そで	tay áo
 適する	てきする	phù hợp
 典型	てんけい	điển hình
-# Bài 13: Quần áo và ngoại hình (2)
 どうか		xin vui lòng, làm ơn
+# Bài 13: Quần áo và ngoại hình (2)
 ドレス		váy đầm
 縄	なわ	dây thừng
 似合う	にあう	hợp, vừa (với ai)
@@ -284,6 +285,7 @@
 流行	りゅうこう	thịnh hành, mốt
 ロケット		tên lửa
 輪	わ	vòng, bánh xe
+可愛らしい	かわいらしい	đáng yêu
 # Bài 14: Thời gian (1)
 泉	いずみ	con suối
 以前	いぜん	trước đây
@@ -382,8 +384,8 @@
 違い	ちがい	sự khác biệt
 同様	どうよう	tương tự
 トン		tấn
-# Bài 19: Số lượng và đo lường (3)
 パーセント		phần trăm
+# Bài 19: Số lượng và đo lường (3)
 計る	はかる	đo, cân
 幅	はば	bề rộng
 番	ばん	lượt, số
@@ -401,6 +403,7 @@
 率	りつ	tỷ lệ, tỷ suất
 量	りょう	lượng
 列	れつ	hàng (người)
+体重	たいじゅう	cân nặng
 # Bài 20: Đi lại và du lịch (1)
 カー		xe hơi, ô tô con
 観光	かんこう	tham quan du lịch
@@ -545,8 +548,8 @@
 交際	こうさい	giao du, hẹn hò
 個人	こじん	cá nhân
 サービス		dịch vụ
-# Bài 27: Công việc và công ty (2)
 作業	さぎょう	công việc, thao tác
+# Bài 27: Công việc và công ty (2)
 作品	さくひん	tác phẩm
 事務	じむ	công việc văn phòng
 就職	しゅうしょく	tìm được việc làm
@@ -563,6 +566,7 @@
 迎え	むかえ	sự đón
 雇う	やとう	thuê (người)
 労働	ろうどう	lao động
+医院	いいん	phòng khám
 # Bài 28: Tiền bạc và mua bán (1)
 いち		chợ phiên
 市場	いちば	khu chợ
@@ -678,8 +682,8 @@
 で		xuất thân, lượng ra
 天候	てんこう	thời tiết (trang trọng)
 塔	とう	ngọn tháp
-# Bài 33: Thiên nhiên và thời tiết (3)
 登山	とざん	leo núi
+# Bài 33: Thiên nhiên và thời tiết (3)
 泥	どろ	bùn
 流れ	ながれ	dòng chảy
 流れる	ながれる	chảy, trôi
@@ -700,6 +704,7 @@
 ヨーロッパ		châu Âu
 予報	よほう	dự báo
 湾	わん	vịnh
+当然	とうぜん	đương nhiên
 # Bài 34: Động vật và cây cối (1)
 生き物	いきもの	sinh vật
 一種	いっしゅ	một loại
@@ -734,6 +739,7 @@
 松	まつ	cây thông
 真似	まね	bắt chước
 芽	め	mầm, chồi
+菌	きん	vi khuẩn
 # Bài 36: Cảm xúc (1)
 愛	あい	tình yêu
 愛情	あいじょう	tình cảm, lòng yêu thương
@@ -754,8 +760,8 @@
 思い出	おもいで	kỷ niệm
 がっかり		thất vọng, chán nản
 悲しむ	かなしむ	đau buồn
-# Bài 37: Cảm xúc (2)
 空	から	trống rỗng
+# Bài 37: Cảm xúc (2)
 感覚	かんかく	cảm giác, giác quan
 感じ	かんじ	cảm giác, ấn tượng
 感情	かんじょう	tình cảm, cảm xúc
@@ -774,8 +780,8 @@
 苦労	くろう	sự vất vả
 恋	こい	tình yêu nam nữ
 幸福	こうふく	hạnh phúc
-# Bài 38: Cảm xúc (3)
 好み	このみ	sở thích, gu
+# Bài 38: Cảm xúc (3)
 好む	このむ	ưa thích
 幸い	さいわい	may mắn, hạnh phúc
 さっぱり		sảng khoái, hoàn toàn không
@@ -815,6 +821,7 @@
 礼	れい	lời cảm tạ, sự cúi chào
 別れ	わかれ	sự chia ly
 笑い	わらい	tiếng cười
+生涯	しょうがい	cả cuộc đời
 # Bài 40: Tính cách và con người (1)
 御	お	ngài (tiền tố kính ngữ)
 穏やか	おだやか	ôn hòa, êm đềm
@@ -838,8 +845,8 @@
 絶対	ぜったい	tuyệt đối
 態度	たいど	thái độ
 他人	たにん	người khác, người lạ
-# Bài 41: Tính cách và con người (2)
 知恵	ちえ	trí tuệ
+# Bài 41: Tính cách và con người (2)
 手品	てじな	ảo thuật
 徹底	てってい	triệt để
 天然	てんねん	tự nhiên, thiên nhiên
@@ -862,6 +869,7 @@
 礼儀	れいぎ	lễ nghĩa, phép lịch sự
 冷静	れいせい	bình tĩnh
 わがまま		ích kỷ
+正体	しょうたい	bản chất thật, danh tính thật
 # Bài 42: Giao tiếp và ngôn ngữ (1)
 挨拶	あいさつ	lời chào, chào hỏi
 合図	あいず	tín hiệu, ra hiệu
@@ -1019,6 +1027,7 @@
 物音	ものおと	tiếng động
 物語	ものがたり	câu chuyện, truyện kể
 読み	よみ	cách đọc
+イメージ		hình ảnh, ấn tượng
 # Bài 49: Thể thao và thi đấu
 失う	うしなう	đánh mất
 撃つ	うつ	bắn
@@ -1067,8 +1076,8 @@
 建築	けんちく	kiến trúc
 コンピューター		máy tính
 作曲	さっきょく	sáng tác nhạc
-# Bài 51: Khoa học và công nghệ (2)
 酸素	さんそ	khí oxy
+# Bài 51: Khoa học và công nghệ (2)
 式	しき	lễ, nghi thức, công thức
 実験	じっけん	thí nghiệm
 実現	じつげん	thực hiện, thành hiện thực
@@ -1112,6 +1121,7 @@
 有効	ゆうこう	có hiệu lực
 要素	ようそ	yếu tố
 連続	れんぞく	liên tục (danh từ)
+表示	ひょうじ	hiển thị
 # Bài 53: Pháp luật và chính trị (1)
 預ける	あずける	gửi giữ hộ
 一般	いっぱん	nói chung, thông thường

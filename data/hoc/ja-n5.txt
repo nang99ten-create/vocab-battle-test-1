@@ -14,10 +14,10 @@
 お兄さん	おにいさん	anh trai
 お姉さん	おねえさん	chị gái
 おばあさん		bà
-# Bài 2: Con người và gia đình (2)
 伯母さん	おばさん	cô, dì, bác gái
 おまわりさん		chú cảnh sát
 女	おんな	phụ nữ
+# Bài 2: Con người và gia đình (2)
 女の子	おんなのこ	bé gái
 外国人	がいこくじん	người nước ngoài
 家族	かぞく	gia đình
@@ -30,6 +30,12 @@
 八百屋	やおや	cửa hàng rau
 両親	りょうしん	bố mẹ
 若い	わかい	trẻ
+日本人	にほんじん	người Nhật
+花屋	はなや	tiệm hoa
+父	ちち	bố (của mình)
+母	はは	mẹ (của mình)
+お姉ちゃん	おねえちゃん	chị (thân mật)
+主人	しゅじん	chồng (của mình)
 # Bài 3: Cơ thể và sức khỏe
 足	あし	chân
 頭	あたま	cái đầu
@@ -48,6 +54,7 @@
 耳	みみ	cái tai
 目	め	con mắt
 渡す	わたす	đưa, trao
+顔	かお	khuôn mặt
 # Bài 4: Ăn uống (1)
 朝ごはん	あさごはん	bữa sáng
 甘い	あまい	ngọt
@@ -66,13 +73,13 @@
 牛乳	ぎゅうにゅう	sữa bò
 果物	くだもの	trái cây
 紅茶	こうちゃ	hồng trà
+# Bài 5: Ăn uống (2)
 コーヒー		cà phê
 ごちそうさま		cảm ơn vì bữa ăn (nói sau khi ăn)
 御飯	ごはん	cơm, bữa ăn
 砂糖	さとう	đường ăn
 塩	しお	muối
 しょうゆ		nước tương
-# Bài 5: Ăn uống (2)
 吸う	すう	hút, hít
 涼しい	すずしい	mát mẻ
 スプーン		cái thìa
@@ -85,6 +92,7 @@
 肉	にく	thịt
 飲み物	のみもの	đồ uống
 飲む	のむ	uống
+# Bài 6: Ăn uống (3)
 はし		đôi đũa
 バター		bơ
 パン		bánh mì
@@ -96,7 +104,13 @@
 夕飯	ゆうはん	bữa cơm tối
 料理	りょうり	nấu ăn, món ăn
 レストラン		nhà hàng
-# Bài 6: Nhà cửa và đồ dùng (1)
+チョコレート		sô cô la
+バナナ		quả chuối
+すし		sushi
+ラーメン		mì ramen
+パン屋	パンや	tiệm bánh mì
+スーパー		siêu thị
+# Bài 7: Nhà cửa và đồ dùng (1)
 アパート		căn hộ, chung cư
 あびる		tắm, dội nước
 家	いえ	ngôi nhà
@@ -119,8 +133,8 @@
 台所	だいどころ	nhà bếp
 机	つくえ	cái bàn học
 テーブル		cái bàn
-# Bài 7: Nhà cửa và đồ dùng (2)
 戸	と	cửa kéo
+# Bài 8: Nhà cửa và đồ dùng (2)
 ドア		cánh cửa
 トイレ		nhà vệ sinh
 隣	となり	bên cạnh, hàng xóm
@@ -141,7 +155,10 @@
 窓	まど	cửa sổ
 万年筆	まんねんひつ	bút máy
 冷蔵庫	れいぞうこ	tủ lạnh
-# Bài 8: Quần áo và ngoại hình (1)
+一階	いっかい	tầng một
+二階	にかい	tầng hai
+富士山	ふじさん	núi Phú Sĩ
+# Bài 9: Quần áo và ngoại hình (1)
 青	あお	màu xanh dương
 青い	あおい	xanh (tính từ)
 赤	あか	màu đỏ
@@ -162,7 +179,7 @@
 財布	さいふ	cái ví
 シャツ		áo sơ mi
 白	しろ	màu trắng
-# Bài 9: Quần áo và ngoại hình (2)
+# Bài 10: Quần áo và ngoại hình (2)
 白い	しろい	trắng (tính từ)
 スカート		váy
 ズボン		quần dài
@@ -182,7 +199,7 @@
 眼鏡	めがね	kính mắt
 洋服	ようふく	quần áo kiểu Tây
 ワイシャツ		áo sơ mi trắng công sở
-# Bài 10: Thời gian (1)
+# Bài 11: Thời gian (1)
 秋	あき	mùa thu
 朝	あさ	buổi sáng
 あさって		ngày kia
@@ -201,7 +218,7 @@
 金曜日	きんようび	thứ sáu
 今朝	けさ	sáng nay
 月曜日	げつようび	thứ hai
-# Bài 11: Thời gian (2)
+# Bài 12: Thời gian (2)
 午後	ごご	buổi chiều
 九日	ここのか	ngày mùng 9, chín ngày
 午前	ごぜん	buổi sáng (trước 12 giờ)
@@ -220,7 +237,7 @@
 次	つぎ	tiếp theo
 十日	とおか	ngày mùng 10, mười ngày
 年	とし	năm, tuổi
-# Bài 12: Thời gian (3)
+# Bài 13: Thời gian (3)
 土曜日	どようび	thứ bảy
 夏	なつ	mùa hè
 夏休み	なつやすみ	kỳ nghỉ hè
@@ -239,8 +256,8 @@
 二日	ふつか	ngày mùng 2, hai ngày
 冬	ふゆ	mùa đông
 毎朝	まいあさ	mỗi sáng
-# Bài 13: Thời gian (4)
 毎月	まいげつ	mỗi tháng
+# Bài 14: Thời gian (4)
 毎週	まいしゅう	mỗi tuần
 毎日	まいにち	mỗi ngày
 毎年	まいねん	mỗi năm
@@ -258,7 +275,27 @@
 来月	らいげつ	tháng sau
 来週	らいしゅう	tuần sau
 来年	らいねん	năm sau
-# Bài 14: Số lượng và đo lường (1)
+春休み	はるやすみ	kỳ nghỉ xuân
+# Bài 15: Thời gian (5)
+冬休み	ふゆやすみ	kỳ nghỉ đông
+今週末	こんしゅうまつ	cuối tuần này
+週末	しゅうまつ	cuối tuần
+四月	しがつ	tháng tư
+二月	にがつ	tháng hai
+三月	さんがつ	tháng ba
+五月	ごがつ	tháng năm
+六月	ろくがつ	tháng sáu
+七月	しちがつ	tháng bảy
+八月	はちがつ	tháng tám
+九月	くがつ	tháng chín
+十月	じゅうがつ	tháng mười
+十一月	じゅういちがつ	tháng mười một
+十二月	じゅうにがつ	tháng mười hai
+何時	なんじ	mấy giờ
+何曜日	なんようび	thứ mấy
+おやすみなさい		chúc ngủ ngon
+おはようございます		chào buổi sáng (lịch sự)
+# Bài 16: Số lượng và đo lường (1)
 一	いち	số một
 五つ	いつつ	năm cái
 九	きゅう	số chín
@@ -275,7 +312,7 @@
 ゼロ		số không
 千	せん	một nghìn
 たて		chiều dọc
-# Bài 15: Số lượng và đo lường (2)
+# Bài 17: Số lượng và đo lường (2)
 七つ	ななつ	bảy cái
 二	に	số hai
 八	はち	số tám
@@ -292,7 +329,8 @@
 四つ	よっつ	bốn cái
 零	れい	số không (cách đọc Hán)
 六	ろく	số sáu
-# Bài 16: Đi lại và du lịch
+ずつ		mỗi, từng
+# Bài 18: Đi lại và du lịch
 駅	えき	nhà ga
 エレベーター		thang máy
 切符	きっぷ	vé
@@ -310,7 +348,10 @@
 道	みち	con đường
 門	もん	cái cổng
 旅行	りょこう	du lịch
-# Bài 17: Nơi chốn và phương hướng
+ベトナム		Việt Nam
+東京	とうきょう	Tokyo
+駅員	えきいん	nhân viên nhà ga
+# Bài 19: Nơi chốn và phương hướng (1)
 入口	いりぐち	lối vào
 後ろ	うしろ	phía sau
 角	かど	góc
@@ -328,6 +369,7 @@
 出口	でぐち	lối ra
 所	ところ	nơi, chỗ
 中	なか	bên trong
+# Bài 20: Nơi chốn và phương hướng (2)
 賑やか	にぎやか	náo nhiệt
 西	にし	phía tây
 橋	はし	cây cầu
@@ -340,7 +382,12 @@
 村	むら	ngôi làng
 横	よこ	bên cạnh, bề ngang
 廊下	ろうか	hành lang
-# Bài 18: Trường học và học tập
+日本	にほん	Nhật Bản
+中国	ちゅうごく	Trung Quốc
+韓国	かんこく	Hàn Quốc
+お帰りなさい	おかえりなさい	mừng bạn về nhà
+大阪	おおさか	Osaka
+# Bài 21: Trường học và học tập
 学生	がくせい	sinh viên, học sinh
 学校	がっこう	trường học
 紙	かみ	giấy
@@ -357,7 +404,7 @@
 勉強	べんきょう	học tập
 留学生	りゅうがくせい	du học sinh
 練習	れんしゅう	luyện tập
-# Bài 19: Công việc và công ty
+# Bài 22: Công việc và công ty
 会社	かいしゃ	công ty
 仕事	しごと	công việc
 背広	せびろ	bộ com lê
@@ -366,7 +413,9 @@
 デパート		trung tâm thương mại
 働く	はたらく	làm việc
 郵便局	ゆうびんきょく	bưu điện
-# Bài 20: Tiền bạc và mua bán
+会社員	かいしゃいん	nhân viên công ty
+銀行員	ぎんこういん	nhân viên ngân hàng
+# Bài 23: Tiền bạc và mua bán
 売る	うる	bán
 お金	おかね	tiền
 買い物	かいもの	mua sắm
@@ -378,7 +427,8 @@
 せっけん		xà phòng
 店	みせ	cửa hàng
 安い	やすい	rẻ
-# Bài 21: Thiên nhiên và thời tiết
+コンビニ		cửa hàng tiện lợi
+# Bài 24: Thiên nhiên và thời tiết
 暖かい	あたたかい	ấm áp
 暑い	あつい	nóng (thời tiết)
 熱い	あつい	nóng (khi chạm vào)
@@ -402,7 +452,8 @@
 水	みず	nước
 山	やま	ngọn núi
 雪	ゆき	tuyết
-# Bài 22: Động vật và cây cối
+京都	きょうと	Kyoto
+# Bài 25: Động vật và cây cối
 犬	いぬ	con chó
 木	き	cái cây
 魚	さかな	con cá
@@ -412,7 +463,9 @@
 猫	ねこ	con mèo
 花	はな	bông hoa
 ペット		thú cưng
-# Bài 23: Cảm xúc
+りんご		quả táo
+一匹	いっぴき	một con (vật nhỏ)
+# Bài 26: Cảm xúc
 忙しい	いそがしい	bận rộn
 嫌い	きらい	ghét
 暗い	くらい	tối
@@ -422,7 +475,8 @@
 つまらない		chán, tẻ nhạt
 鳴く	なく	kêu, hót
 はじめまして		rất vui được gặp
-# Bài 24: Tính cách và con người
+失礼します	しつれいします	xin phép, xin thất lễ
+# Bài 27: Tính cách và con người
 漢字	かんじ	chữ Hán
 結構	けっこう	tốt, khá là
 静か	しずか	yên tĩnh
@@ -433,7 +487,7 @@
 一人	ひとり	một người
 下手	へた	kém, dở
 りっぱ		tuyệt vời, lộng lẫy
-# Bài 25: Giao tiếp và ngôn ngữ (1)
+# Bài 28: Giao tiếp và ngôn ngữ (1)
 上げる	あげる	cho, tặng
 ありがとう		cảm ơn
 言う	いう	nói
@@ -450,9 +504,9 @@
 答える	こたえる	trả lời
 言葉	ことば	từ ngữ, lời nói
 コピーする		sao chép, phô tô
-# Bài 26: Giao tiếp và ngôn ngữ (2)
 ごめんなさい		xin lỗi
 辞書	じしょ	từ điển
+# Bài 29: Giao tiếp và ngôn ngữ (2)
 質問	しつもん	câu hỏi
 字引	じびき	tự điển
 新聞	しんぶん	báo giấy
@@ -468,7 +522,10 @@
 文章	ぶんしょう	đoạn văn
 ページ		trang (sách)
 ポスト		hòm thư
-# Bài 27: Nghệ thuật và giải trí
+日本語	にほんご	tiếng Nhật
+メール		thư điện tử, tin nhắn
+一冊	いっさつ	một quyển
+# Bài 30: Nghệ thuật và giải trí
 遊ぶ	あそぶ	chơi
 歌	うた	bài hát
 歌う	うたう	hát
@@ -491,7 +548,31 @@
 有名	ゆうめい	nổi tiếng
 ラジオ		đài radio
 ラジカセ		máy cát xét có radio
-# Bài 28: Suy nghĩ và ý kiến
+みかん		quả quýt
+本屋	ほんや	hiệu sách
+アニメ		phim hoạt hình
+カラオケ		karaoke
+# Bài 31: Thể thao và thi đấu
+泳ぐ	およぐ	bơi
+スポーツ		thể thao
+無くす	なくす	làm mất
+走る	はしる	chạy
+マッチ		diêm
+レコード		đĩa hát
+サッカー		bóng đá
+野球	やきゅう	bóng chày
+# Bài 32: Khoa học và công nghệ
+カメラ		máy ảnh
+使う	つかう	sử dụng
+テープレコーダー		máy ghi âm
+電気	でんき	điện, đèn điện
+など		vân vân
+ノート		quyển vở
+携帯電話	けいたいでんわ	điện thoại di động
+インターネット		mạng internet
+一台	いちだい	một chiếc (máy, xe)
+スマホ		điện thoại thông minh
+# Bài 33: Suy nghĩ và ý kiến
 要る	いる	cần
 覚える	おぼえる	ghi nhớ
 おもしろい		thú vị
@@ -509,7 +590,7 @@
 読む	よむ	đọc
 分かる	わかる	hiểu
 忘れる	わすれる	quên
-# Bài 29: Hành động và thao tác
+# Bài 34: Hành động và thao tác
 開く	あく	mở ra (tự động)
 開ける	あける	mở (cửa, hộp)
 洗う	あらう	rửa, giặt
@@ -532,7 +613,7 @@
 磨く	みがく	đánh (răng), mài
 持つ	もつ	cầm, có
 休む	やすむ	nghỉ ngơi
-# Bài 30: Di chuyển và vận động
+# Bài 35: Di chuyển và vận động
 歩く	あるく	đi bộ
 行く	いく	đi
 降りる	おりる	xuống (xe)
@@ -547,7 +628,7 @@
 登る	のぼる	leo, trèo
 入る	はいる	đi vào
 降る	ふる	rơi (mưa, tuyết)
-# Bài 31: Thay đổi và phát triển
+# Bài 36: Thay đổi và phát triển
 終る	おわる	kết thúc
 消える	きえる	biến mất, tắt
 消す	けす	tắt, xóa
@@ -557,7 +638,7 @@
 なる		trở thành
 始まる	はじまる	bắt đầu (tự động)
 初め	はじめ	ban đầu
-# Bài 32: Tính chất và trạng thái (1)
+# Bài 37: Tính chất và trạng thái (1)
 あそこ		chỗ kia
 新しい	あたらしい	mới
 厚い	あつい	dày
@@ -568,7 +649,7 @@
 いい		tốt
 いくつ		mấy cái, mấy tuổi
 いくら		bao nhiêu tiền
-いちばん		nhất, số một
+一番	いちばん	nhất, số một
 嫌	いや	ghét, khó chịu
 入れる	いれる	cho vào, bỏ vào
 いろいろ		nhiều loại, đa dạng
@@ -576,11 +657,11 @@
 薄い	うすい	mỏng, nhạt
 煩い	うるさい	ồn ào
 多い	おおい	nhiều
+# Bài 38: Tính chất và trạng thái (2)
 大きい	おおきい	to, lớn
 大きな	おおきな	to lớn (đứng trước danh từ)
 大勢	おおぜい	đông người
 起きる	おきる	thức dậy
-# Bài 33: Tính chất và trạng thái (2)
 同じ	おなじ	giống nhau
 重い	おもい	nặng
 帰る	かえる	về nhà
@@ -596,6 +677,7 @@
 それから		sau đó
 それでは		vậy thì (lịch sự)
 大切	たいせつ	quan trọng
+# Bài 39: Tính chất và trạng thái (3)
 高い	たかい	cao, đắt
 たくさん		rất nhiều
 出す	だす	lấy ra, nộp
@@ -604,7 +686,6 @@
 小さな	ちいさな	nhỏ bé (đứng trước danh từ)
 強い	つよい	mạnh
 出かける	でかける	đi ra ngoài
-# Bài 34: Tính chất và trạng thái (3)
 では		vậy thì, thế thì
 遠い	とおい	xa
 どちら		phía nào (lịch sự)
@@ -616,6 +697,7 @@
 低い	ひくい	thấp
 便利	べんり	tiện lợi
 ほか		cái khác
+# Bài 40: Tính chất và trạng thái (4)
 細い	ほそい	gầy, mảnh
 まずい		dở, không ngon
 短い	みじかい	ngắn
@@ -627,7 +709,14 @@
 弱い	よわい	yếu
 渡る	わたる	băng qua
 悪い	わるい	xấu, tệ
-# Bài 35: Mức độ và cách thức
+何歳	なんさい	mấy tuổi
+四時	よじ	bốn giờ
+九時	くじ	chín giờ
+一本	いっぽん	một cây (vật dài)
+一枚	いちまい	một tờ (vật mỏng)
+行ってきます	いってきます	con đi đây (khi ra khỏi nhà)
+かっこいい		ngầu, đẹp trai
+# Bài 41: Mức độ và cách thức
 後	あと	sau, sau đó
 一緒	いっしょ	cùng nhau
 いつも		luôn luôn
@@ -637,7 +726,7 @@
 すぐ		ngay, sắp
 すぐに		ngay lập tức
 少し	すこし	một chút
-たいへん		vất vả, rất
+大変	たいへん	vất vả, rất
 たぶん		có lẽ
 だんだん		dần dần
 ちょうど		vừa đúng
@@ -652,7 +741,10 @@
 もう一度	もういちど	một lần nữa
 ゆっくりと		chậm rãi, thong thả
 よく		thường xuyên
-# Bài 36: Từ nối và đại từ (1)
+一回	いっかい	một lần
+ただいま		con về rồi đây
+だけ		chỉ (đứng sau danh từ)
+# Bài 42: Từ nối và đại từ (1)
 あちら		phía kia (lịch sự)
 あなた		bạn, anh, chị
 ある		có (đồ vật)
@@ -671,7 +763,7 @@
 全部	ぜんぶ	toàn bộ
 そうして		rồi thì
 その		... đó
-# Bài 37: Từ nối và đại từ (2)
+# Bài 43: Từ nối và đại từ (2)
 それ		cái đó
 誰	だれ	ai
 でも		nhưng
@@ -689,24 +781,17 @@
 みんな		mọi người
 より		hơn (so sánh)
 私	わたくし	tôi (trang trọng)
-# Bài 38: Từ khác
-泳ぐ	およぐ	bơi
-スポーツ		thể thao
-無くす	なくす	làm mất
-走る	はしる	chạy
-マッチ		diêm
-レコード		đĩa hát
-カメラ		máy ảnh
-使う	つかう	sử dụng
-テープレコーダー		máy ghi âm
-電気	でんき	điện, đèn điện
-など		vân vân
-ノート		quyển vở
+もしもし		a lô
+# Bài 44: Từ khác
 外国	がいこく	nước ngoài
 大使館	たいしかん	đại sứ quán
 パーティー		bữa tiệc
 二人	ふたり	hai người
+何人	なんにん	mấy người
+三人	さんにん	ba người
+四人	よにん	bốn người
 会う	あう	gặp gỡ
 できる		có thể làm được
 どうぞよろしく		rất mong được giúp đỡ
 呼ぶ	よぶ	gọi
+どういたしまして		không có gì (đáp lời cảm ơn)

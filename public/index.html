@@ -200,6 +200,7 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
    <article class="cuaso dk"><img src="/sprites/dau/dung-levi.webp" alt="" class="a" width="320" height="496"><img src="/sprites/dau/dung-vexor.webp" alt="" class="b" width="349" height="640"><div><h2>Đối kháng</h2><p>Đánh trực tiếp theo thời gian thực. Bản thử: Levi đấu Vexor.</p>
     <div class="hang"><a class="nut chinh" href="/doi-khang.html">Vào sân đấu</a></div></div></article>
   </div>
+  <section class="the ontap"><div><h2>Ôn tập</h2><p>Mỗi cấp độ có 3 đề, mỗi đề 45 câu nghe. Làm một mình, không tính giờ.</p></div><button class="nut chinh" id="onmo">Chọn đề ôn</button></section>
   <nav class="phu"><button id="tbtn">Phòng tập xem chiêu</button><button data-d="dStory">Chuyện gì đã xảy ra?</button><button data-d="dAbout">Về chúng tôi</button></nav>
  </div>
  <dialog class="infod" id="dTk"><button class="x" aria-label="Đóng">✕</button>
@@ -216,33 +217,48 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
   <dialog class="infod" id="dAbout"><button class="x" aria-label="Đóng">✕</button><h2>👥 Về chúng tôi</h2><div class="ct">
     <p>Đấu Trí Từ Vựng là trò chơi luyện tiếng Anh: nghe, gõ lại, chọn nghĩa và tung chưởng hạ đối thủ.</p>
     <p>(Chỗ này để giới thiệu nhóm làm game và cách liên hệ.)</p>
-    <p><b>Nguồn từ vựng.</b> Danh sách HSK 3.0: complete-hsk-vocabulary (MIT). Danh sách JLPT: OpenJLPT, dựa trên danh sách của Jonathan Waller và từ điển JMdict của EDRDG (CC BY-SA 4.0). TOEIC: New General Service List và TOEIC Service List của Browne, C. và Culligan, B. (CC BY-SA 4.0). Nghĩa tiếng Trung đối chiếu với CC-CEDICT và CVDICT (CC BY-SA 4.0). Nghĩa tiếng Việt và cách chia bài theo chủ đề do game tự soạn, chia sẻ theo cùng giấy phép CC BY-SA 4.0. Đây không phải danh sách chính thức của các kỳ thi.</p>
+    <p><b>Nguồn từ vựng.</b> Danh sách HSK 3.0: complete-hsk-vocabulary (MIT) và ofou/hsk theo đại cương HSK 2025. Danh sách JLPT: OpenJLPT, dựa trên danh sách của Jonathan Waller và từ điển JMdict của EDRDG (CC BY-SA 4.0), bổ sung từ open-anki-jlpt-decks (MIT). TOEIC: New General Service List, TOEIC Service List và Business Service List của Browne, C. và Culligan, B. (CC BY-SA 4.0). Nghĩa tiếng Trung đối chiếu với CC-CEDICT và CVDICT (CC BY-SA 4.0). Nghĩa tiếng Việt, cách chia bài, ngữ pháp và đề ôn tập do game tự soạn, chia sẻ theo cùng giấy phép CC BY-SA 4.0. Đây không phải danh sách chính thức của các kỳ thi.</p>
    </div></dialog>
 
  <div id="lobby" class="card hidden"><div class="dautrang"><h1 id="lbt">Phòng chờ</h1><button class="nut" id="leave">Quay về</button></div>
   <div id="moi"><label for="lnk">Link mời bạn bè (bấm để chép)</label><input id="lnk" readonly></div>
-  <h2>Từ vựng</h2><p id="tomtat"></p>
-  <section id="chontu">
-   <div class="chia" id="ng"></div>
-   <div id="cap" class="caps"></div>
-   <div id="baiw"><div class="baidau"><button class="nut" id="cacap">Học cả cấp độ</button><input id="timb" type="search" placeholder="Tìm chủ đề" aria-label="Tìm chủ đề"></div><div id="bai"></div></div>
-   <div id="ffw"><label for="ff">Bộ từ của bạn</label><select class="cf" id="ff"></select></div>
-   <div id="kieuw"><h3>Kiểu chơi</h3><div class="kieu" id="kieu"></div><h3 id="doct"></h3><div class="chia" id="doc"></div></div>
-  </section>
-  <h2>Nhân vật</h2><div id="picks"></div><div class="bio empty" id="pbio">Di chuột vào một nhân vật (hoặc bấm nút ⓘ) để xem tiểu sử.</div>
+  <p id="tomtat"></p>
+  <div id="buoc">
+   <section class="bc" data-b="ng"><button type="button" class="gon"></button><div class="mo"><h2>Bạn muốn học tiếng gì?</h2><button type="button" class="nut" id="hoctiep" hidden></button><div class="caps to" id="ng"></div></div></section>
+   <section class="bc" data-b="ff"><button type="button" class="gon"></button><div class="mo"><h2>Chọn bộ từ của bạn</h2><select class="cf" id="ff" aria-label="Bộ từ"></select><button type="button" class="nut chinh tiep">Tiếp tục</button></div></section>
+   <section class="bc" data-b="cap"><button type="button" class="gon"></button><div class="mo"><h2>Chọn cấp độ</h2><div id="cap" class="caps"></div></div></section>
+   <section class="bc" data-b="nd"><button type="button" class="gon"></button><div class="mo"><h2>Học từ vựng hay ngữ pháp?</h2><div id="nd" class="kieu hai"></div></div></section>
+   <section class="bc" data-b="bai"><button type="button" class="gon"></button><div class="mo"><h2 id="bait">Chọn chủ đề</h2><p class="nho" id="baig"></p><div class="baidau"><button type="button" class="nut" id="cacap">Học cả cấp độ</button><input id="timb" type="search" placeholder="Tìm chủ đề" aria-label="Tìm trong danh sách"></div><div id="bai"></div><button type="button" class="nut chinh tiep" id="baitiep">Tiếp tục</button></div></section>
+   <section class="bc" data-b="kieu"><button type="button" class="gon"></button><div class="mo"><h2>Chọn kiểu chơi</h2><div class="kieu" id="kieu"></div></div></section>
+   <section class="bc" data-b="doc"><button type="button" class="gon"></button><div class="mo"><h2 id="doct"></h2><div class="kieu hai" id="doc"></div></div></section>
+  </div>
+  <div id="cuoi"><h2>Chọn nhân vật</h2><div id="picks"></div><div class="bio empty" id="pbio">Di chuột vào một nhân vật (hoặc bấm nút ⓘ) để xem tiểu sử.</div>
   <details class="them"><summary>Luật và cài đặt trận</summary><p class="sub">⏱ Cả hai cùng trả lời: ai đúng và nhanh hơn sẽ gây sát thương = số giây chênh lệch (sai = 0 giây). ⚡ Đúng liên tiếp 3 câu → LIÊN KÍCH (x3, rồi chuỗi reset). 🔥 Đúng liên tiếp 5 câu → tiến hoá dạng 2, sát thương x1.25 (làm tròn lên).</p>
   <div class="row">
-   <div><label for="fn">Số lượt</label><input class="cf" id="fn" type="number" inputmode="numeric" min="3" max="200"></div>
+   <div id="fnw"><label for="fn">Số lượt</label><input class="cf" id="fn" type="number" inputmode="numeric" min="3" max="200"></div>
    <div><label for="fs">Giây mỗi lượt</label><input class="cf" id="fs" type="number" inputmode="numeric" min="5" max="90"></div>
    <div><label for="fh">Máu mỗi người</label><input class="cf" id="fh" type="number" inputmode="numeric" min="20" max="1000"></div>
    <div><label for="fd">Sát thương mỗi giây chênh lệch</label><input class="cf" id="fd" type="number" inputmode="numeric" min="1" max="50"></div>
   </div>
-  <label for="fm">Bản đồ</label><select class="cf" id="fm"><option value="duel">Quyết Đấu</option><option value="sakura">Đêm Trăng Anh Đào</option></select></details>
-  <div class="batdau"><div id="wait"></div><button class="nut chinh" id="go">Bắt đầu</button></div></div>
+  <label for="fm">Bản đồ</label><select class="cf" id="fm"><option value="duel">Quyết Đấu</option><option value="sakura">Đêm Trăng Anh Đào</option></select></details></div>
+  <div class="batdau" id="batdau"><div id="wait"></div><button class="nut chinh" id="go">Bắt đầu</button></div></div>
+
+ <div id="on" class="card hidden"><div class="dautrang"><h1 id="ont">Ôn tập</h1><button class="nut" id="onve">Quay về</button></div>
+  <div id="onchon">
+   <section class="bc" data-b="ng"><button type="button" class="gon"></button><div class="mo"><h2>Bạn muốn ôn tiếng gì?</h2><button type="button" class="nut" id="ondo" hidden></button><div class="caps to" id="onng"></div></div></section>
+   <section class="bc" data-b="cap"><button type="button" class="gon"></button><div class="mo"><h2>Chọn cấp độ</h2><div class="caps" id="oncap"></div></div></section>
+   <section class="bc" data-b="de"><button type="button" class="gon"></button><div class="mo"><h2>Chọn đề</h2><div class="kieu" id="onde"></div><p class="nho">Mỗi đề 45 câu, máy tự trộn 2 dạng: gõ lại câu nghe được và chọn nghĩa câu nghe được. Không tính giờ. Nhớ bật âm lượng.</p></div></section>
+  </div>
+  <div id="onlam" hidden><div class="meta"><span id="onso"></span><span id="ondiem"></span></div><div class="pbar"><i id="onpb"></i></div>
+   <h2 id="onhoi"></h2><div class="hang giua"><button type="button" class="nut chinh" id="onnghe">Nghe</button><button type="button" class="nut" id="oncham">Nghe chậm</button></div><p class="loi" id="onloi" role="status"></p>
+   <form id="onf"><textarea id="ongo" rows="2" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="Gõ lại câu"></textarea><button class="nut chinh">Kiểm tra</button></form>
+   <div class="opts" id="onop"></div>
+   <div id="onkq" hidden aria-live="polite"><b id="onkt"></b><p id="oncau"></p><p id="onnghia"></p><button type="button" class="nut chinh" id="onsau">Câu tiếp</button></div></div>
+  <div id="onhet" hidden><div class="big2" id="onpt"></div><p id="onhg"></p><div class="hang giua"><button type="button" class="nut chinh" id="onlam2">Làm lại đề này</button><button type="button" class="nut" id="onkhac">Chọn đề khác</button></div><div id="onsai" class="dsach"></div></div></div>
 
  <div id="game" class="card hidden">
   <div class="meta"><span id="cn"></span><span></span><span id="got"></span></div>
-  <div id="chu" hidden><b id="chuw"></b><span id="chur"></span></div>
+  <div id="chu" hidden><i id="chuh"></i><b id="chuw"></b><span id="chur"></span></div>
   <div class="spk-row"><button class="btn alt" id="spk">Nghe lại</button>
   <div id="qm" hidden></div>
   <input id="typ" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gõ từ tiếng Anh vừa nghe, rồi Enter"></div><div id="bad"></div>
@@ -258,7 +274,7 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
    <div><button class="btn alt hidden" id="tstop">Dừng / đặt lại</button><button class="btn alt" id="tchange">Đổi nhân vật</button><button class="btn alt" id="texit">Thoát</button></div></div>
 
   <div id="end" class="card hidden"><div class="big2" id="et"></div><div style="text-align:center;font-weight:700" id="es"></div>
-  <div id="onlai"></div><div class="hang giua"><button class="nut chinh" id="again">Chơi lại</button><button class="nut" id="venha">Về trang chủ</button></div></div>
+  <div id="onlai" class="dsach"></div><div class="hang giua"><button class="nut chinh" id="again">Chơi lại</button><button class="nut" id="venha">Về trang chủ</button></div></div>
 </div>
 <script src="/socket.io/socket.io.js"></script>
 <script src="/mid.js"></script>
@@ -433,7 +449,7 @@ S.on('connect',()=>{const code=room&&room.code!=='train'?room.code:(want&&sessio
 S.on('rejoinFail',()=>{if(!room&&want&&sessionStorage.vbroom===want&&!S._again){S._again=1;return setTimeout(()=>S.emit('rejoin',{code:want,tok:TOK}),1500)}if(room&&room.code!=='train'&&room.state!=='lobby'){room=null;show('home');homeScene();alert('Bạn mất kết nối quá lâu nên trận đấu đã kết thúc.')}});
 S.on('peerOff',v=>{const m=$('#msg');if(m)m.textContent=v?'⚠️ Đối thủ mất kết nối, đang chờ quay lại (tối đa 20 giây)…':''});
 S.on('err',m=>alert(m));
-function show(id){['home','lobby','game','end','tpick','train'].forEach(x=>$('#'+x).classList.toggle('hidden',x!==id))}
+function show(id){['home','lobby','game','end','tpick','train','on'].forEach(x=>$('#'+x).classList.toggle('hidden',x!==id))}
 function setHp(i,v,m){const e=$('#h'+i);e.style.width=Math.max(0,v/m*100)+'%';e.classList.toggle('low',v/m<.3);$('#t'+i).textContent=v+' / '+m}
 function reset(){try{stopClips()}catch(e){}abortFin();document.querySelectorAll('.in').forEach(e=>{e.style.visibility='';e.style.opacity='';if(e._vn){e._vn.cancel();e._vn=null}});document.querySelectorAll('#fx img').forEach(e=>e.remove());['#c0','#c1','#cam'].forEach(s=>$(s).getAnimations({subtree:true}).forEach(a=>{if(!(window.CSSAnimation&&a instanceof CSSAnimation))a.cancel()}));document.querySelectorAll('.dz-clock,.yt-floor,.tt-floor').forEach(e=>e.remove());['#c0','#c1'].forEach(s=>{const e=$(s);e.classList.remove('down');e.style.opacity='';const n=e.querySelector('.in');if(n){n.style.filter='';n.style.opacity='';n.style.visibility=''}});document.body.classList.remove('slow','ult');['#c0','#c1'].forEach(x=>$(x).classList.remove('cast','charge'));$('#c1').classList.remove('charge')}
 S.on('room',r=>{
@@ -451,7 +467,7 @@ S.on('room',r=>{
   }
 });
 $('#lnk').onclick=e=>{e.target.select();try{navigator.clipboard.writeText(e.target.value)}catch(x){}};
-const guiCfg=x=>S.emit('cfg',{n:$('#fn').value,secs:$('#fs').value,hp:$('#fh').value,dmg:$('#fd').value,file:$('#ff').value,map:$('#fm').value,set:room.cfg.set,les:room.cfg.les,kieu:room.cfg.kieu,doc:room.cfg.doc,...x});
+const guiCfg=x=>S.emit('cfg',{n:$('#fn').value,secs:$('#fs').value,hp:$('#fh').value,dmg:$('#fd').value,file:$('#ff').value,map:$('#fm').value,set:room.cfg.set,loai:room.cfg.loai,les:room.cfg.les,kieu:room.cfg.kieu,doc:room.cfg.doc,...x});
 document.querySelectorAll('.cf').forEach(e=>e.onchange=()=>guiCfg());
 $('#go').onclick=()=>{ac();S.emit('start')};$('#again').onclick=()=>S.emit('again');
 // ===== lượt chơi =====
@@ -460,21 +476,27 @@ S.on('q',q=>{
   $('#cn').textContent='Lượt '+(q.i+1)+' / '+q.n;$('#got').textContent='';$('#msg').textContent='';
   const go=q.kieu!=='listen'&&q.kieu!=='read',nn=q.lang==='zh'||q.lang==='ja';   // go: phải gõ từ trước khi chọn nghĩa
   $('#typ').classList.toggle('hidden',!go);$('#typ').disabled=false;$('#typ').value='';$('#ow').classList.toggle('hidden',go);
-  $('#typ').placeholder=q.lang==='zh'?'Gõ pinyin (không cần dấu) hoặc chữ Hán':q.lang==='ja'?'Gõ romaji, Hiragana hoặc Kanji':'Gõ từ vừa nghe, rồi Enter';
+  $('#typ').placeholder=q.lang==='zh'?'Gõ lại chữ Hán ở trên':q.lang==='ja'?(/[\u4e00-\u9fff]/.test(q.w)?'Gõ lại Kanji ở trên':'Gõ lại chữ ở trên'):'Gõ từ vừa nghe, rồi Enter';
   hienChu(q,nn&&q.kieu!=='listen'?1:q.kieu==='listen'?2:0);$('#dap').hidden=true;
   $('#op').textContent='';$('#bad').textContent='';if(q.o){stage=2;hienDap(q.o)}window.scrollTo(0,0);fit();
-  setTimeout(()=>{if(q!==cur)return;if(q.kieu!=='read')docTu(q);if(go)$('#typ').focus({preventScroll:true})},400);
+  setTimeout(()=>{if(q!==cur)return;if(q.kieu!=='read'||q.dang==='dich')docTu(q);if(go)$('#typ').focus({preventScroll:true})},400);
   endT=Date.now()+q.secs*1000;clearInterval(tmr);tmr=setInterval(tick,100);tick();
 });
 $('#spk').onclick=()=>cur&&docTu(cur);
+// Câu có kèm cách đọc "私[わたし] は …": chữ nhỏ nằm trên từng chữ Hán; tiếng Nhật bỏ phần đuôi Hiragana trùng nhau (食べる → chỉ ghi た trên 食). dau: [đúng/sai từng từ] để tô màu
+function veCau(e,f,dau){e.textContent='';(typeof f==='string'?f.split(' ').filter(Boolean).map(x=>{const m=/^(.*?)\[([^\]]*)\]$/.exec(x);return m?[m[1],m[2]]:[x,'']}):f).forEach(([w,r],i)=>{
+  const s=document.createElement('span');if(dau)s.className=dau[i]?'dung':'sai';
+  if(r&&/[\u4e00-\u9fff々]/.test(w)){let a=0,b=0;if(/[ぁ-ゖ]/.test(r)){while(b<w.length-1&&b<r.length-1&&w[w.length-1-b]===r[r.length-1-b])b++;while(a<w.length-b-1&&w[a]===r[a])a++}
+    const y=document.createElement('ruby'),t=document.createElement('rt');y.append(w.slice(a,w.length-b));t.textContent=r.slice(a,r.length-b);y.append(t);s.append(w.slice(0,a),y,w.slice(w.length-b))}else if(/^[。、，．！？!?,.：；」』”…]+$/.test(w)&&e.lastChild){e.lastChild.append(w);return}else s.textContent=w;e.append(s)})}
 // Hiện từ trên bảng câu hỏi: 0 = không hiện, 1 = hiện từ (kèm cách đọc nếu phòng chọn), 2 = kiểu nghe, giấu từ
-function hienChu(q,k){const e=$('#chu');e.hidden=!k;e.classList.toggle('nghe',k===2);$('#chuw').textContent=k===1?q.w:k===2?'Nghe rồi chọn nghĩa':'';$('#chuw').lang=k===1?q.lang:'vi';$('#chur').textContent=k===1&&q.r?q.r:''}
+function hienChu(q,k){const e=$('#chu');if(q.dang)k=1;e.hidden=!k;e.classList.toggle('nghe',k===2);e.classList.toggle('cau',q.dang==='dich');$('#chuh').textContent=q.dang==='dung'?'Ngữ pháp này dùng khi nào?':q.dang==='dich'?'Câu này nghĩa là gì?':'';$('#spk').classList.toggle('hidden',q.dang==='dung');
+  $('#chuw').textContent=k===1?q.w:k===2?'Nghe rồi chọn nghĩa':'';if(q.f)veCau($('#chuw'),q.f);$('#chuw').lang=k===1?q.lang:'vi';$('#chur').textContent=k===1&&q.r?q.r:''}
 // Đọc từ đúng thứ tiếng. q.s = chữ đưa cho máy đọc (tiếng Nhật đưa Hiragana để không đọc nhầm âm Kanji; chữ Hán nhiều âm đưa chữ đồng âm)
 const GIONG={en:['en-US',/^en[-_]US/i,/google|natural|samantha|aria|jenny/i,/^en/i,'tiếng Anh'],zh:['zh-CN',/^(zh|cmn)([-_]Hans)?[-_]CN/i,/google|natural|xiaoxiao|tingting|ting-ting/i,/^(zh|cmn)(?![-_](HK|TW|Hant))/i,'tiếng Trung'],ja:['ja-JP',/^ja/i,/google|natural|nanami|kyoko|otoya/i,/^ja/i,'tiếng Nhật']};
 let nhacGiong={};
-function docTu(q,cham){try{if(muted)return;const G=GIONG[q.lang||'en']||GIONG.en,vs=speechSynthesis.getVoices(),v=vs.find(v=>G[1].test(v.lang)&&G[2].test(v.name))||vs.find(v=>G[1].test(v.lang))||vs.find(v=>G[3].test(v.lang));
-  if(!v&&vs.length&&q.lang!=='en'){if(q===cur&&stage<3){$('#bad').textContent='Máy này chưa có giọng đọc '+G[4]+'. Cài thêm giọng trong phần Chuyển văn bản thành giọng nói của máy nhé.';if(q.kieu==='listen')hienChu({...q,r:''},1)}return}
-  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(q.s||q.w);u.lang=v?v.lang.replace('_','-'):G[0];if(v)u.voice=v;u.rate=cham||(q.lang==='en'?.8:.75);u.volume=vol;speechSynthesis.speak(u)}catch(e){}}
+function docTu(q,cham){try{if(muted&&!q.on)return;const G=GIONG[q.lang||'en']||GIONG.en,vs=speechSynthesis.getVoices(),v=vs.find(v=>G[1].test(v.lang)&&G[2].test(v.name))||vs.find(v=>G[1].test(v.lang))||vs.find(v=>G[3].test(v.lang));
+  if(!v&&vs.length&&q.lang!=='en'){if(q.khong)q.khong(G[4]);if(q===cur&&stage<3){$('#bad').textContent='Máy này chưa có giọng đọc '+G[4]+'. Cài thêm giọng trong phần Chuyển văn bản thành giọng nói của máy nhé.';if(q.kieu==='listen')hienChu({...q,r:''},1)}return}
+  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(q.s||q.w);u.lang=v?v.lang.replace('_','-'):G[0];if(v)u.voice=v;u.rate=cham||(q.lang==='en'?.8:.75);u.volume=q.on?Math.max(vol,.5):vol;speechSynthesis.speak(u)}catch(e){}}
 try{speechSynthesis.getVoices();addEventListener('pointerdown',()=>{try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{once:true})}catch(e){} // iPhone chỉ cho đọc sau khi người chơi đã chạm
 function hienDap(o){$('#op').textContent='';o.forEach((m,k)=>{const b=document.createElement('button');b.className='opt';b.innerHTML='<b>'+(k+1)+'</b><span></span>';b.lastChild.textContent=m;b.onclick=()=>choose(k);$('#op').appendChild(b)})}
 function tick(){const l=Math.max(0,endT-Date.now()),s=l/1000;$('#tm').textContent='0:'+(s<10?'0':'')+s.toFixed(1);$('#pb').style.width=l/((cur.tot||cur.secs)*1000)*100+'%';
@@ -483,10 +505,10 @@ function confirmType(){if(stage!==1||locked||!$('#typ').value.trim())return;cons
   const send=()=>{if(q!==cur||stage!==1||locked)return;let got=0;const rt=setTimeout(()=>{if(!got&&++tries<4)send()},1200);
   S.emit('spell',{i:q.i,t},x=>{got=1;clearTimeout(rt);if(q!==cur||stage!==1||locked)return;
     if(x.retry){if(++tries<5)setTimeout(send,350);return}
-    if(!x.o){$('#bad').textContent=q.lang==='en'?'Chưa đúng. Nghe lại rồi gõ lại nhé.':'Chưa đúng cách đọc. Thử lại nhé.';$('#typ').select();SFX.bad();return}
+    if(!x.o){$('#bad').textContent=q.lang==='en'?'Chưa đúng. Nghe lại rồi gõ lại nhé.':x.n==='bp'?'Đổi sang bàn phím tiếng '+(q.lang==='ja'?'Nhật':'Trung')+' rồi gõ lại nhé.':x.n==='doc'?'Đúng cách đọc rồi, giờ chọn ra '+(q.lang==='ja'?'Kanji':'chữ Hán')+' trên bàn phím nhé.':'Chưa đúng chữ. Thử lại nhé.';$('#typ').select();SFX.bad();return}
     typed=t;stage=2;$('#bad').textContent='';$('#typ').disabled=true;$('#ow').classList.remove('hidden');
     hienDap(x.o);$('#typ').blur()});};send()}
-function choose(k){if(stage!==2||locked)return;locked=true;S.emit('ans',{i:cur.i,t:typed,k});document.querySelectorAll('#op .opt')[k].classList.add('sel');SFX.ok();if(cur.kieu==='read')docTu(cur)}
+function choose(k){if(stage!==2||locked)return;locked=true;S.emit('ans',{i:cur.i,t:typed,k});document.querySelectorAll('#op .opt')[k].classList.add('sel');SFX.ok();if(cur.kieu==='read'&&!cur.dang)docTu(cur)}
 $('#typ').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229)confirmType()}); // đang gõ bộ gõ Trung/Nhật thì Enter là để chọn chữ
 document.addEventListener('keydown',e=>{const k=+e.key;if(k>=1&&k<=4&&stage===2&&document.activeElement.tagName!=='INPUT')choose(k-1)});
 S.on('got',()=>{$('#got').textContent=(room&&room.players.some(p=>p.bot)?'Máy':'Đối thủ')+' đã trả lời'});
@@ -823,7 +845,7 @@ S.on('res',async r=>{
   const sp=r.sp[me],mn=r.mn[me];
   const fm=v=>(v/1000).toFixed(1)+'s',df=Math.abs(r.tl[0]-r.tl[1]);
   const who=r.atk<0?'Hòa thời gian hoặc không ai đúng.':r.atk===me?'Bạn nhanh hơn '+fm(df)+' → gây '+r.dmg+' sát thương.'+(r.ult?' Liên kích!':''):'Đối thủ nhanh hơn '+fm(df)+' → bạn mất '+r.dmg+' máu.'+(r.ult?' Liên kích!':'');
-  {const d=$('#dap');d.hidden=false;d.innerHTML='<b></b><span></span><i></i>';d.children[0].textContent=r.w;d.children[0].lang=r.lang||'en';d.children[1].textContent=r.lang==='en'&&r.r?'/'+r.r+'/':r.r||'';d.children[2].textContent=r.m||'';$('#chu').hidden=true;$('#typ').blur()}
+  {const d=$('#dap');d.hidden=false;d.innerHTML='<b></b><span></span><i></i>';d.children[0].textContent=r.w;d.children[0].lang=r.lang||'en';d.children[1].textContent=r.lang==='en'&&r.r?'/'+r.r+'/':r.r||'';d.children[2].textContent=r.m||'';d.classList.toggle('np',!!r.dang);if(r.dang==='dung'){const v=document.createElement('p');v.lang=r.lang;v.append('Ví dụ: ');const s=document.createElement('span');r.lang==='en'?s.textContent=r.vd:veCau(s,r.vd);v.append(s);d.append(v)}else if(r.dang==='dich'){if(r.f)veCau(d.children[0],r.f);const v=document.createElement('p');v.textContent='Ngữ pháp: '+r.ten;d.append(v)}$('#chu').hidden=true;$('#typ').blur()}
   $('#msg').textContent=(cur&&cur.kieu!=='listen'&&cur.kieu!=='read'?'Gõ '+(sp?'đúng':'sai')+', nghĩa '+(mn?'đúng':'sai'):mn?'Bạn chọn đúng':'Bạn chọn sai')+'. Thời gian còn lại: bạn '+fm(r.tl[me])+' – đối thủ '+fm(r.tl[1-me])+'. '+who+(r.evo[me]?' Bạn đã tiến hóa (sát thương x'+RL().evoMult+')!':r.evo[1-me]?' Đối thủ đã tiến hóa!':'');
   [0,1].forEach(i=>{if(!r.evo[i])setStk(i,r.sk[i],r.lv[i],r.cs[i])});
   const rs=RS={r,done:0};
@@ -3026,7 +3048,7 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-<script src="/nha.js"></script>
+<script src="/nha.js"></script><script src="/on-tap.js"></script>
 <script>/* gỡ bộ giữ ảnh (sw.js) đã cài trên máy người chơi hôm 21/12: ảnh lại do Render gửi như trước */
 if('serviceWorker'in navigator)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
 /* ?perf: bảng đo độ mượt (khung hình chậm, ảnh phải tải mạng) - bấm một chiêu là đo lại từ đầu */

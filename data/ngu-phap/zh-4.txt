@@ -1,0 +1,106 @@
+# 即使……也……
+Cho dù cũng (giả thiết)|即使[jíshǐ] 下雨[xiàyǔ] ， 我们[wǒmen] 也[yě] 要[yào] 去[qù] 。|Cho dù mưa chúng ta cũng đi.|Nếu mưa thì chúng ta không đi.|Vì mưa nên chúng ta đi.|Mưa xong chúng ta mới đi.
+# 尽管……但是……
+Mặc dù (sự thật)|尽管[jǐnguǎn] 很[hěn] 累[lèi] ， 但是[dànshì] 他[tā] 没有[méiyǒu] 休息[xiūxi] 。|Mặc dù rất mệt anh ấy vẫn không nghỉ.|Vì mệt nên anh ấy nghỉ.|Nếu mệt anh ấy sẽ nghỉ.|Anh ấy không mệt nên không nghỉ.
+# 不管……都……
+Bất kể thế nào cũng|不管[bùguǎn] 多[duō] 忙[máng] ， 他[tā] 都[dōu] 运动[yùndòng] 。|Dù bận đến đâu anh ấy cũng tập thể dục.|Bận quá nên anh ấy không tập.|Khi nào rảnh anh ấy mới tập.|Anh ấy không quan tâm đến thể dục.
+# 无论……都……
+Bất luận (trang trọng hơn 不管)|无论谁[wúlùnshuí] 来[lái] ， 我[wǒ] 都[dōu] 欢迎[huānyíng] 。|Bất luận ai đến tôi cũng hoan nghênh.|Không ai đến nên tôi buồn.|Tôi chỉ hoan nghênh một người.|Ai đến cũng hoan nghênh tôi.
+# 既然……就……
+Đã thế thì|既然[jìrán] 你[nǐ] 不[bù] 喜欢[xǐhuan] ， 就[jiù] 别[bié] 买[mǎi] 了[le] 。|Đã không thích thì đừng mua nữa.|Không thích nhưng vẫn mua.|Vì mua rồi nên không thích.|Nếu thích thì mua đi.
+# 不是……而是……
+Không phải mà là|他[tā] 不是[búshì] 老师[lǎoshī] ， 而是[érshì] 医生[yīshēng] 。|Anh ấy không phải giáo viên mà là bác sĩ.|Anh ấy là giáo viên hoặc bác sĩ.|Anh ấy vừa là giáo viên vừa là bác sĩ.|Anh ấy không phải giáo viên cũng không phải bác sĩ.
+# 不是……就是……
+Không cái này thì cái kia, một trong hai|他[tā] 周末[zhōumò] 不是[búshì] 睡觉[shuìjiào] 就是[jiùshì] 玩[wán] 手机[shǒujī] 。|Cuối tuần anh ấy không ngủ thì cũng nghịch điện thoại.|Cuối tuần anh ấy không ngủ mà nghịch điện thoại.|Cuối tuần anh ấy không ngủ cũng không nghịch điện thoại.|Cuối tuần anh ấy ngủ xong mới nghịch điện thoại.
+# 既……又/也……
+Vừa vừa (trang trọng)|这件[zhèjiàn] 衣服[yīfu] 既[jì] 便宜[piányi] 又[yòu] 好看[hǎokàn] 。|Bộ này vừa rẻ vừa đẹp.|Bộ này rẻ nhưng xấu.|Bộ này đã rẻ thì không đẹp.|Bộ này đẹp nên đắt.
+# 一方面……另一方面……
+Một mặt, mặt khác|学[xué] 外语[wàiyǔ] 一方面[yìfāngmiàn] 要[yào] 多[duō] 听[tīng] ， 另一方面[lìngyìfāngmiàn] 要[yào] 多[duō] 说[shuō] 。|Học ngoại ngữ một mặt phải nghe nhiều, mặt khác phải nói nhiều.|Học ngoại ngữ chỉ cần nghe nhiều.|Học ngoại ngữ nói nhiều hơn nghe.|Học ngoại ngữ nghe xong mới nói.
+# 首先……其次……
+Đầu tiên, tiếp theo (liệt kê ý)|首先[shǒuxiān] 要[yào] 了解[liǎojiě] 问题[wèntí] ， 其次[qícì] 要[yào] 找[zhǎo] 办法[bànfǎ] 。|Đầu tiên phải hiểu vấn đề, tiếp theo là tìm cách.|Tìm cách xong mới hiểu vấn đề.|Hiểu vấn đề thì không cần tìm cách.|Vấn đề đầu tiên là không có cách.
+# 于是
+Thế là, việc sau nối tiếp việc trước|他[tā] 病[bìng] 了[le] ， 于是[yúshì] 没[méi] 去[qù] 上课[shàngkè] 。|Anh ấy ốm, thế là không đi học.|Anh ấy ốm nhưng vẫn đi học.|Anh ấy đi học nên bị ốm.|Anh ấy hết ốm và đi học.
+# 不仅……还/而且……
+Không chỉ mà còn|她[tā] 不仅[bùjǐn] 会[huì] 唱歌[chànggē] ， 还[hái] 会[huì] 跳舞[tiàowǔ] 。|Cô ấy không chỉ biết hát mà còn biết nhảy.|Cô ấy chỉ biết hát.|Cô ấy biết hát chứ không biết nhảy.|Cô ấy không biết hát lẫn nhảy.
+# 连……都/也……
+Ngay cả cũng|这个[zhège] 字[zì] 连[lián] 老师[lǎoshī] 都[dōu] 不[bù] 认识[rènshi] 。|Chữ này ngay cả thầy giáo cũng không biết.|Chữ này chỉ thầy giáo biết.|Thầy giáo dạy chữ này rồi.|Cả thầy giáo và tôi đều biết chữ này.
+# 甚至
+Thậm chí|他[tā] 忙[máng] 得[de] 甚至[shènzhì] 没[méi] 时间[shíjiān] 吃饭[chīfàn] 。|Anh ấy bận đến mức thậm chí không có giờ ăn.|Anh ấy bận nhưng vẫn ăn đúng giờ.|Anh ấy ăn lâu nên bận.|Anh ấy không bận lúc ăn cơm.
+# 然而
+Thế nhưng (văn viết)|他[tā] 很[hěn] 努力[nǔlì] ， 然而[rán’ér] 没有[méiyǒu] 成功[chénggōng] 。|Anh ấy rất nỗ lực, thế nhưng không thành công.|Anh ấy nỗ lực nên thành công.|Anh ấy không nỗ lực nên thất bại.|Nếu nỗ lực anh ấy sẽ thành công.
+# 不过
+Có điều, nhưng (nhẹ)|这儿[zhèr] 很漂亮[hěnpiàoliàng] ， 不过[búguò] 有点儿[yǒudiǎnr] 远[yuǎn] 。|Ở đây rất đẹp, có điều hơi xa.|Ở đây đẹp vì ở xa.|Ở đây không đẹp cũng không xa.|Ở đây chỉ đẹp khi nhìn xa.
+# 否则
+Nếu không thì|快[kuài] 走[zǒu] 吧[ba] ， 否则[fǒuzé] 要[yào] 迟到[chídào] 了[le] 。|Đi nhanh đi, không thì muộn mất.|Đi nhanh nên không muộn.|Muộn rồi, đừng đi nữa.|Đi chậm cũng không muộn.
+# 要是……就……
+Nếu (văn nói)|要是[yàoshi] 你[nǐ] 忙[máng] ， 我[wǒ] 就[jiù] 自己[zìjǐ] 去[qù] 。|Nếu bạn bận thì tôi tự đi.|Bạn bận nên phải tự đi.|Tôi bận nên bạn đi đi.|Bạn bận nhưng tôi vẫn đợi.
+# 因此
+Do đó (văn viết)|他[tā] 经常[jīngcháng] 锻炼[duànliàn] ， 因此[yīncǐ] 身体[shēntǐ] 很[hěn] 好[hǎo] 。|Anh ấy thường tập luyện, do đó sức khỏe tốt.|Anh ấy khỏe nên không cần tập.|Anh ấy tập nhiều nhưng yếu.|Anh ấy tập để khỏi bệnh.
+# 由于
+Bởi vì, do|由于[yóuyú] 天气[tiānqì] 不好[bùhǎo] ， 飞机[fēijī] 晚点[wǎndiǎn] 了[le] 。|Do thời tiết xấu, máy bay trễ giờ.|Thời tiết xấu nhưng máy bay đúng giờ.|Máy bay trễ nên gặp thời tiết xấu.|Thời tiết tốt nên máy bay đến sớm.
+# 随着
+Cùng với sự thay đổi của|随着[suízhe] 年龄[niánlíng] 的[de] 增长[zēngzhǎng] ， 他[tā] 变得[biàndé] 成熟[chéngshú] 了[le] 。|Cùng với tuổi tác tăng lên, anh ấy trở nên chín chắn.|Anh ấy lớn tuổi mà chưa chín chắn.|Vì chín chắn nên anh ấy trông già.|Anh ấy đi cùng người lớn tuổi.
+# 按照
+Theo, dựa theo quy định|请[qǐng] 按照[ànzhào] 说明[shuōmíng] 做[zuò] 。|Xin làm theo hướng dẫn.|Xin viết hướng dẫn.|Xin làm khác hướng dẫn.|Xin giải thích cách làm.
+# 对于
+Đối với (vấn đề, sự việc)|对于[duìyú] 这个[zhège] 问题[wèntí] ， 我[wǒ] 没有[méiyǒu] 意见[yìjiàn] 。|Đối với vấn đề này tôi không có ý kiến.|Vấn đề này trái với ý kiến tôi.|Tôi có ý kiến về vấn đề này.|Ý kiến của tôi là một vấn đề.
+# 作为
+Với tư cách là|作为[zuòwéi] 学生[xuéshēng] ， 我们[wǒmen] 应该[yīnggāi] 努力学习[nǔlìxuéxí] 。|Là học sinh, chúng ta nên chăm học.|Muốn làm học sinh phải chăm học.|Học sinh làm việc chăm chỉ hơn học.|Chúng ta chăm học hơn học sinh.
+# 将
+Đem, lấy (như 把, văn viết)|请[qǐng] 将[jiāng] 手机[shǒujī] 关掉[guāndiào] 。|Xin hãy tắt điện thoại.|Điện thoại sắp tắt.|Xin hãy bật điện thoại.|Điện thoại đã tắt.
+# 叫・让 (bị động)
+Bị, dùng trong văn nói|我[wǒ] 的[de] 伞[sǎn] 让[ràng] 他[tā] 拿走[názǒu] 了[le] 。|Ô của tôi bị anh ấy lấy đi rồi.|Tôi bảo anh ấy mang ô đi.|Anh ấy cho tôi ô.|Tôi lấy ô của anh ấy.
+# 难道……吗？
+Hỏi vặn "lẽ nào"|难道[nándào] 你[nǐ] 不[bù] 知道[zhīdào] 吗[ma] ？|Lẽ nào bạn không biết?|Bạn khó mà biết được.|Bạn biết chưa?|Bạn không cần biết.
+# 究竟・到底
+Rốt cuộc là (trong câu hỏi)|你[nǐ] 到底[dàodǐ] 去不去[qùbùqù] ？|Rốt cuộc bạn có đi không?|Cuối cùng bạn cũng đi.|Bạn đi đến tận cùng à?|Bạn không đi à?
+# 竟然
+Lại, không ngờ|他[tā] 竟然[jìngrán] 忘[wàng] 了[le] 我[wǒ] 的[de] 生日[shēngrì] 。|Anh ấy lại quên cả sinh nhật tôi.|Anh ấy nhớ sinh nhật tôi.|Anh ấy hay quên sinh nhật tôi.|Anh ấy sẽ quên sinh nhật tôi.
+# 千万
+Nhất thiết (dặn dò)|开车[kāichē] 千万别[qiānwànbié] 喝酒[hējiǔ] 。|Lái xe thì tuyệt đối đừng uống rượu.|Lái xe uống rượu một chút cũng được.|Mười triệu người lái xe không uống rượu.|Uống rượu xong hãy lái xe.
+# 恐怕・也许
+E là, có lẽ|恐怕[kǒngpà] 他[tā] 不会[búhuì] 来[lái] 了[le] 。|E là anh ấy sẽ không đến.|Anh ấy sợ không dám đến.|Chắc chắn anh ấy đến.|Tôi sợ anh ấy đến.
+# 只好
+Đành phải|没有[méiyǒu] 车[chē] ， 我[wǒ] 只好[zhǐhǎo] 走路[zǒulù] 。|Không có xe, tôi đành đi bộ.|Tôi thích đi bộ hơn đi xe.|Có xe nhưng tôi đi bộ.|Chỉ đi bộ mới tốt.
+# 差（一）点儿
+Suýt nữa|我[wǒ] 差点儿[chàdiǎnr] 摔倒[shuāidǎo] 。|Tôi suýt ngã.|Tôi ngã rồi.|Tôi ngã một chút.|Tôi không sợ ngã.
+# 从来不/没
+Chưa từng, không bao giờ|我[wǒ] 从来没[cóngláiméi] 见[jiàn] 过[guò] 雪[xuě] 。|Tôi chưa từng thấy tuyết.|Tôi vừa mới thấy tuyết.|Tôi thấy tuyết từ lâu rồi.|Tôi không muốn thấy tuyết.
+# 重新
+Làm lại từ đầu|请[qǐng] 重新[chóngxīn] 写[xiě] 一遍[yībiàn] 。|Xin viết lại một lần.|Xin viết thêm một trang.|Xin viết chữ mới.|Xin đừng viết nữa.
+# 却
+Lại, ngược lại|大家[dàjiā] 都[dōu] 笑[xiào] 了[le] ， 他[tā] 却[què] 哭[kū] 了[le] 。|Mọi người đều cười, anh ấy lại khóc.|Mọi người cười vì anh ấy khóc.|Mọi người và anh ấy đều cười.|Anh ấy khóc xong thì cười.
+# 尤其
+Nhất là, đặc biệt là|我[wǒ] 喜欢[xǐhuan] 水果[shuǐguǒ] ， 尤其[yóuqí] 是[shì] 苹果[píngguǒ] 。|Tôi thích trái cây, nhất là táo.|Tôi thích trái cây trừ táo.|Tôi chỉ thích táo.|Tôi thích táo hơn mọi món ăn.
+# 至少
+Ít nhất|你[nǐ] 每天[měitiān] 至少[zhìshǎo] 要[yào] 睡[shuì] 七个[qīgè] 小时[xiǎoshí] 。|Mỗi ngày bạn phải ngủ ít nhất bảy tiếng.|Mỗi ngày bạn ngủ nhiều nhất bảy tiếng.|Bạn chỉ được ngủ bảy tiếng.|Bạn ngủ ít hơn bảy tiếng.
+# 故意
+Cố ý|对不起[duìbuqǐ] ， 我[wǒ] 不是故意[búshìgùyì] 的[de] 。|Xin lỗi, tôi không cố ý.|Xin lỗi, tôi không có ý kiến.|Xin lỗi, tôi đã cố ý.|Xin lỗi, đó không phải của tôi.
+# 来得及・来不及
+Kịp hoặc không kịp|现在[xiànzài] 去[qù] 还[hái] 来得及[láidejí] 。|Bây giờ đi vẫn còn kịp.|Bây giờ đi thì không kịp.|Đi bây giờ rồi quay lại.|Bây giờ vẫn chưa muốn đi.
+# 说不定
+Biết đâu, có lẽ|他[tā] 说不定[shuōbudìng] 已经[yǐjīng] 走[zǒu] 了[le] 。|Biết đâu anh ấy đi rồi.|Anh ấy chưa nói là đi.|Anh ấy chắc chắn chưa đi.|Anh ấy không quyết định được.
+# 使・让 (khiến)
+Khiến cho, làm cho|这个[zhège] 消息[xiāoxi] 使[shǐ] 我[wǒ] 很[hěn] 高兴[gāoxìng] 。|Tin này khiến tôi rất vui.|Tôi vui nên báo tin này.|Tin này bảo tôi vui lên.|Tin này không làm tôi vui.
+# A 不如 B
+A không bằng B|走路[zǒulù] 不如[bùrú] 骑车[qíchē] 快[kuài] 。|Đi bộ không nhanh bằng đi xe đạp.|Đi bộ nhanh hơn đi xe đạp.|Đi bộ nhanh như đi xe đạp.|Không nên đi bộ nhanh.
+# 跟……相比
+So với|跟[gēn] 去年[qùnián] 相比[xiāngbǐ] ， 今年[jīnnián] 更[gèng] 热[rè] 。|So với năm ngoái, năm nay nóng hơn.|Năm ngoái nóng hơn năm nay.|Năm nay nóng như năm ngoái.|Năm ngoái và năm nay đều mát.
+# 不得不 (phủ định kép)
+Buộc phải; hai lần phủ định để nhấn mạnh|他[tā] 不得不[bùdébù] 离开[líkāi] 。|Anh ấy buộc phải rời đi.|Anh ấy không được rời đi.|Anh ấy không muốn rời đi.|Anh ấy không rời đi được.
+# 再也不/没
+Không bao giờ nữa|我[wǒ] 再也[zàiyě] 不[bù] 喝酒[hējiǔ] 了[le] 。|Tôi sẽ không bao giờ uống rượu nữa.|Tôi lại uống rượu rồi.|Tôi chưa từng uống rượu.|Tôi uống thêm rượu nữa.
+# 拿……来说
+Lấy làm ví dụ|拿[ná] 我[wǒ] 来说[láishuō] ， 每天[měitiān] 走路[zǒulù] 上班[shàngbān] 。|Lấy tôi làm ví dụ, mỗi ngày tôi đi bộ đi làm.|Tôi bảo mọi người đi bộ đi làm.|Tôi mang đồ đi làm mỗi ngày.|Theo tôi, đi bộ là tốt nhất.
+# Hình dung từ + 死了
+Mức độ cực cao, chết đi được|我[wǒ] 饿死[èsǐ] 了[le] 。|Tôi đói chết đi được.|Tôi không đói lắm.|Có người chết đói.|Tôi hết đói rồi.
+# 得了・不了
+Làm nổi hay không làm nổi|这么[zhème] 多[duō] 菜[cài] ， 我[wǒ] 吃[chī] 不了[bùliǎo] 。|Nhiều món thế này tôi ăn không hết.|Nhiều món thế này tôi không muốn ăn.|Tôi ăn hết nhiều món.|Tôi chưa ăn món nào.
+# X 是 X，就是……
+Công nhận rồi nêu điểm trừ|这[zhè] 衣服[yīfu] 好看[hǎokàn] 是[shì] 好看[hǎokàn] ， 就是[jiùshì] 太贵[tàiguì] 了[le] 。|Áo này đẹp thì đẹp thật, chỉ là đắt quá.|Áo này đẹp nên đắt.|Áo này không đẹp mà đắt.|Áo này đẹp và rẻ.
+# 数词 + 来 + 量词
+Khoảng chừng (số tròn)|他[tā] 三十[sānshí] 来[lái] 岁[suì] 。|Anh ấy khoảng ba mươi tuổi.|Anh ấy đúng ba mươi tuổi.|Ba mươi năm nữa anh ấy đến.|Anh ấy đến được ba mươi năm.
+# 分之
+Phân số, phần trăm|百分之八十[bǎifēnzhībāshí] 的[de] 人[rén] 同意[tóngyì] 。|Tám mươi phần trăm số người đồng ý.|Tám mươi người đồng ý.|Một trăm tám mươi người đồng ý.|Tám mươi phần trăm không đồng ý.
+# 左右
+Khoảng (đứng sau số)|会议[huìyì] 三点[sāndiǎn] 左右[zuǒyòu] 结束[jiéshù] 。|Cuộc họp kết thúc khoảng ba giờ.|Cuộc họp kết thúc đúng ba giờ.|Cuộc họp dài hơn ba tiếng.|Cuộc họp bắt đầu lúc ba giờ.
