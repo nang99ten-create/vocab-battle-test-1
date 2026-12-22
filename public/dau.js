@@ -112,7 +112,7 @@
       P[c.o] = V.cinePose(C, 'a', A[c.o].ch, c.t); const q = P[1 - c.o] = V.cinePose(C, 'v', A[1 - c.o].ch, c.t); if (c.vy > 20 && c.t < 12 && C.v.length > 1 && c.t < C.v[1][0]) q.n = 'bay'; if (v[1] > 60) q.r = Math.sin(c.t * .13) * 5;   // bị treo thì đung đưa
     } else P = A.map(f => V.poseOf(f, now));
     const mid = (pos[0][0] + pos[1][0]) / 2, gap = Math.abs(pos[0][0] - pos[1][0]), top = Math.max(pos[0][1], pos[1][1]);
-    let z = V.cl(1080 / (gap + 420), .86, c ? 1.14 : 1.32); if (top > 180) z = Math.min(z, .98); if (c && c.k === 'u') z = Math.min(z, .92);
+    let z = V.cl(960 / (gap + 620), .72, c ? .98 : .96); if (top > 180) z = Math.min(z, .84); if (c && c.k === 'u') z = Math.min(z, .82);   // camera đứng xa để sân rộng, nhân vật nhỏ và nét
     const kk = 1 - Math.pow(.0016, dt); cam.z = lerp(cam.z, z, kk); const hw = 640 / cam.z; cam.x = lerp(cam.x, V.cl(mid, -1010 + hw, 1010 - hw), kk * 1.2 > 1 ? 1 : kk * 1.2); cam.x = V.cl(cam.x, -1010 + hw, 1010 - hw);
     cam.sh *= Math.pow(.004, dt); const sx = Math.sin(now * .09) * cam.sh, sy = Math.cos(now * .117) * cam.sh * .7, san = SAN[G.cfg && G.cfg.map] || SAN.dem;
     g.setTransform(1, 0, 0, 1, 0, 0);
