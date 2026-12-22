@@ -15,18 +15,28 @@ body:not(.dau) #san,body:not(.dau) #hud,body:not(.dau) #nut{visibility:hidden}
 .mau{position:relative;height:1.35em;background:#1a0f16;border:.14em solid var(--vang);overflow:hidden;clip-path:polygon(0 0,100% 0,calc(100% - .8em) 100%,0 100%)}.p .mau{clip-path:polygon(0 0,100% 0,100% 100%,.8em 100%)}
 .mau i{position:absolute;inset:0;transform-origin:0 0;will-change:transform}.p .mau i,.p .nl i{transform-origin:100% 0}
 .mau .g{background:#f1d9a0}.mau .h{background:linear-gradient(#ff8a62,#d2303d 55%,#8d1730)}
-.nl{position:relative;height:.62em;width:72%;margin-top:.3em;background:#150f20;border:.1em solid #8c7446;overflow:hidden}.p .nl{margin-left:auto}
-.nl i{position:absolute;inset:0;transform-origin:0 0;background:linear-gradient(90deg,#2f8fb0,#66e0ee)}.nl.day i{background:linear-gradient(90deg,#e6a93b,#fff0b8);animation:dayn .7s infinite alternate}@keyframes dayn{to{filter:brightness(1.35)}}
-.nl.thieu{animation:thieu .3s 2}@keyframes thieu{50%{border-color:#ff5b5b;translate:.3em 0}}
+.nl{display:grid;grid-template-columns:repeat(3,1fr);gap:.28em;height:.78em;width:78%;margin-top:.32em}.p .nl{margin-left:auto;direction:rtl}
+.nl b{position:relative;display:block;background:#150f20;border:.1em solid #8c7446;overflow:hidden}.nl b::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:.1em;background:#0b0711b0}
+.nl i{position:absolute;inset:0;transform-origin:0 0;transform:scaleX(0);background:linear-gradient(90deg,#2f8fb0,#66e0ee)}.nl .dd{border-color:#ffe28f}.nl .dd i{background:linear-gradient(90deg,#e6a93b,#ffe9a0)}.nl.day i{animation:dayn .7s infinite alternate}@keyframes dayn{to{filter:brightness(1.35)}}
+.nl.thieu{animation:thieu .3s 2}@keyframes thieu{50%{filter:sepia(1) hue-rotate(-50deg) saturate(5);translate:.3em 0}}
 .cb{position:absolute;top:6.2em;font:800 1.7em var(--tit);color:#ffd873;text-shadow:0 2px 0 #3a1420,0 0 12px #000;opacity:0}.t .cb{left:0}.p .cb{right:0}.cb.hien{animation:cb 1.2s}@keyframes cb{0%{opacity:0;scale:1.7}12%,70%{opacity:1;scale:1}to{opacity:0}}
 #hieu{position:absolute;left:0;right:0;top:34%;text-align:center;font:800 5em/1 var(--tit);color:#fff3d4;text-shadow:0 .04em 0 #7b1c2c,0 0 .4em #000;opacity:0;transition:opacity .25s}#hieu.hien{opacity:1;animation:hieu .35s}@keyframes hieu{from{scale:2.1}}
 #mang{position:absolute;bottom:1%;left:50%;translate:-50% 0;font-size:.85em;color:#d9cbe6cc}
 #dung{position:absolute;left:50%;translate:-50% 0;top:2%;pointer-events:auto;width:44px;height:44px;border-radius:50%;border:2px solid var(--vang);background:#1b1226d9;color:var(--nga);font:700 15px var(--chu);cursor:pointer}
-#nut{position:fixed;inset:auto 0 0 0;height:190px;pointer-events:auto;touch-action:none;display:none;z-index:5}
-.nb{position:absolute;display:grid;place-items:center;border-radius:50%;border:2px solid #f0d08a99;background:#21162fb8;color:var(--nga);font:700 13px/1.1 var(--chu);text-align:center}
-.nb.an{background:#e3b75ecc;color:#201404;scale:.95}.nb.co{border-color:#ffe28f;box-shadow:0 0 16px #ffcf5a}.nb:not(.co).can{opacity:.5}
-@media(pointer:coarse){#nut{display:block}body.dau #khung{margin-top:0}}
-@media(pointer:coarse) and (orientation:landscape){#khung{margin:auto!important}#nut{height:62vh}}
+/* Nút cảm ứng. Ngón phải tựa ở J (to nhất, góc dưới), U I O xếp vòng cung quanh J nên chỉ cần xoay ngón cái. --c = cỡ chung */
+#nut{--c:min(1px,.262vw);--day:calc(max(18px,env(safe-area-inset-bottom)) + var(--them,0px));position:fixed;inset:auto 0 0 0;height:calc(270*var(--c) + var(--day));touch-action:none;display:none;z-index:5;pointer-events:none}
+#vung,.nb{pointer-events:auto;touch-action:none}
+#vung{position:absolute;left:0;bottom:0;width:46%;height:calc(200*var(--c) + var(--day))}
+#can{position:absolute;left:calc(14*var(--c) + env(safe-area-inset-left));bottom:var(--day);width:calc(150*var(--c));height:calc(150*var(--c));border-radius:50%;border:2px solid #f0d08a80;background:#21162fa8}
+#can span{position:absolute;inset:0;display:grid;place-items:center;font:700 calc(12*var(--c))/1 var(--chu);color:#f6e9cfcc}#can span:nth-child(1){inset:4% 0 auto;height:26%}#can span:nth-child(2){inset:auto 0 4%;height:26%}#can span:nth-child(3){inset:0 auto 0 3%;width:28%}#can span:nth-child(4){inset:0 3% 0 auto;width:28%}
+#num{position:absolute;left:31%;top:31%;width:38%;height:38%;border-radius:50%;background:#e3b75ed9;box-shadow:0 2px 8px #000a}
+.nb{position:absolute;right:calc(var(--x)*var(--c) + env(safe-area-inset-right));bottom:calc(var(--y)*var(--c) + var(--day));width:calc(var(--w)*var(--c));height:calc(var(--w)*var(--c));display:grid;place-content:center;justify-items:center;gap:calc(2*var(--c));border-radius:50%;border:2px solid #f0d08a99;background:#21162fc4;color:var(--nga);font:700 calc(12*var(--c))/1.05 var(--chu);text-align:center}
+.nb::before{content:"";position:absolute;inset:calc(-6*var(--c));border-radius:50%}.nb b{font:800 calc(23*var(--c))/1 var(--tit)}.nb[data-k="16"] b{font-size:calc(34*var(--c))}
+.nb.an{background:#e3b75ee6;color:#201404;scale:.94}.nb.can{opacity:.58}.nb.can.co{opacity:1;border-color:#ffe28f;box-shadow:0 0 14px #ffcf5a}#bX.co{background:#8d1730e0}
+#xoay{display:none}
+@media(pointer:coarse){#nut{display:block}body.dau #khung{margin:0 auto auto;top:max(8px,env(safe-area-inset-top))}}
+@media(pointer:coarse) and (orientation:portrait){#nut{--them:4vh}body.dau #xoay{display:block;position:fixed;left:0;right:0;top:calc(100vw*9/16 + max(26px,env(safe-area-inset-top)));text-align:center;font-size:14px;color:#cfc2dc}body.dau #khung{top:0;margin-top:max(8px,env(safe-area-inset-top))}}
+@media(pointer:coarse) and (orientation:landscape){#nut{--c:min(1px,.236vh)}body.dau #khung{margin:auto;top:0}#can{background:#21162f80}.nb{background:#21162f96}}
 .man{position:fixed;inset:0;overflow:auto;touch-action:pan-y;display:grid;place-items:center;padding:max(14px,env(safe-area-inset-top)) 16px max(18px,env(safe-area-inset-bottom));z-index:9;background:linear-gradient(#120b1cb3,#120b1cf2)}.man[hidden]{display:none}
 .bang{width:min(100%,720px)}
 .nvs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
@@ -44,22 +54,25 @@ body:not(.dau) #san,body:not(.dau) #hud,body:not(.dau) #nut{visibility:hidden}
 </style></head><body>
 <div id="khung"><canvas id="san" width="1280" height="720"></canvas>
  <div id="hud">
-  <div class="ben t"><div class="mat"><img id="m0" alt=""></div><div class="ten" id="t0"></div><div class="mau"><i class="g" id="g0"></i><i class="h" id="h0"></i></div><div class="nl" id="e0"><i></i></div><div class="cb" id="c0"></div></div>
-  <div class="ben p"><div class="mat"><img id="m1" alt=""></div><div class="ten" id="t1"></div><div class="mau"><i class="g" id="g1"></i><i class="h" id="h1"></i></div><div class="nl" id="e1"><i></i></div><div class="cb" id="c1"></div></div>
+  <div class="ben t"><div class="mat"><img id="m0" alt=""></div><div class="ten" id="t0"></div><div class="mau"><i class="g" id="g0"></i><i class="h" id="h0"></i></div><div class="nl" id="e0"><b><i></i></b><b><i></i></b><b><i></i></b></div><div class="cb" id="c0"></div></div>
+  <div class="ben p"><div class="mat"><img id="m1" alt=""></div><div class="ten" id="t1"></div><div class="mau"><i class="g" id="g1"></i><i class="h" id="h1"></i></div><div class="nl" id="e1"><b><i></i></b><b><i></i></b><b><i></i></b></div><div class="cb" id="c1"></div></div>
   <button id="dung" aria-label="Tạm dừng">II</button><div id="hieu"></div><div id="mang"></div>
  </div></div>
+<div id="xoay">Xoay ngang điện thoại để màn đấu to hơn</div>
 <div id="nut" aria-hidden="true">
- <div class="nb" data-k="1" style="left:14px;bottom:44px;width:66px;height:66px">Trái</div><div class="nb" data-k="2" style="left:124px;bottom:44px;width:66px;height:66px">Phải</div>
- <div class="nb" data-k="4" style="left:70px;bottom:104px;width:62px;height:62px">Nhảy</div><div class="nb" data-k="8" style="left:72px;bottom:8px;width:58px;height:58px">Đỡ</div>
- <div class="nb" data-k="16" style="right:14px;bottom:20px;width:84px;height:84px;font-size:16px">Đánh</div><div class="nb" data-k="32" style="right:106px;bottom:10px;width:62px;height:62px">Phóng</div>
- <div class="nb" data-k="256" style="right:100px;bottom:80px;width:56px;height:56px">Lướt</div><div class="nb can" id="bC" data-k="64" style="right:18px;bottom:112px;width:62px;height:62px">Liên kích</div><div class="nb can" id="bX" data-k="128" style="right:88px;bottom:140px;width:58px;height:58px">Kết liễu</div>
+ <div id="vung"><div id="can"><span>Nhảy</span><span>Đỡ</span><span>◀</span><span>▶</span><div id="num"></div></div></div>
+ <div class="nb" data-k="16" style="--x:14;--y:0;--w:92"><b>J</b>Đánh</div>
+ <div class="nb can" id="bU" data-k="32" style="--x:120;--y:2;--w:68"><b>U</b>½ thanh</div>
+ <div class="nb can" id="bC" data-k="64" style="--x:98;--y:84;--w:68"><b>I</b>1 thanh</div>
+ <div class="nb can" id="bX" data-k="128" style="--x:14;--y:110;--w:72"><b>O</b>3 thanh</div>
+ <div class="nb" data-k="256" style="--x:104;--y:168;--w:58">Lướt</div>
 </div>
 <section class="man" id="sanh"><div class="bang the"><a class="lui" href="/">Về trang chủ</a><h1>Đối kháng</h1><p>Chọn nhân vật, rồi đánh với máy hoặc rủ bạn đấu online.</p>
- <div class="nvs"><button class="nv levi" data-c="levi"><img src="/sprites/dau/dung-levi.webp" alt=""><b>Levi Hydrosmind</b><span>Phóng cá chép nước, gọi rồng biển</span></button><button class="nv vexor" data-c="vexor"><img src="/sprites/dau/dung-vexor.webp" alt=""><b>Vexor</b><span>Phóng kim, giật dây rối</span></button></div>
+ <div class="nvs"><button class="nv levi" data-c="levi"><img src="/sprites/dau/dung-levi.webp" alt=""><b>Levi Hydrosmind</b><span>Roi nước, cá chép, rồng biển</span></button><button class="nv vexor" data-c="vexor"><img src="/sprites/dau/dung-vexor.webp" alt=""><b>Vexor</b><span>Kim khâu, rối mực, dây rối</span></button></div>
  <div class="hang"><button class="nut chinh" id="may">Đánh với máy</button><button class="nut" id="tao">Tạo phòng online</button></div>
  <form id="vao"><input id="nhap" maxlength="6" placeholder="Mã phòng của bạn bè" aria-label="Mã phòng" autocomplete="off"><button class="nut">Vào phòng</button></form>
  <p id="loi" role="alert"></p><div id="tai" hidden><div></div><span></span></div>
- <div class="phim"><span><b>A D</b> đi</span><span><b>W</b> nhảy</span><span><b>S</b> đỡ</span><span><b>J</b> đánh (bấm 3 lần)</span><span><b>K</b> phóng</span><span><b>L</b> lướt</span><span><b>U</b> liên kích (40 năng lượng)</span><span><b>I</b> kết liễu (đầy năng lượng)</span></div></div></section>
+ <div class="phim"><span><b>A D</b> đi (bấm đúp để lướt)</span><span><b>W</b> nhảy</span><span><b>S</b> đỡ</span><span><b>J</b> đấm đá, bấm liền 3 lần</span><span><b>U</b> đánh thường: ½ thanh</span><span><b>I</b> liên kích: 1 thanh</span><span><b>O</b> kết liễu: 3 thanh</span></div><p style="font-size:14px;margin:8px 0 0;color:#cfc2dc">Đánh trúng đối thủ thì năng lượng mới tăng, đầy là 3 thanh.</p></div></section>
 <section class="man" id="phong" hidden><div class="bang the"><button class="lui ve">Rời phòng</button><h1>Phòng online</h1><p>Mã phòng</p><div id="ma"></div><label for="link">Link mời (bấm để chép)</label><input id="link" readonly><p id="da" aria-live="polite"></p><p id="ai" aria-live="polite"></p>
  <div class="nvs"><button class="nv levi" data-c="levi"><img src="/sprites/dau/dung-levi.webp" alt=""><b>Levi Hydrosmind</b></button><button class="nv vexor" data-c="vexor"><img src="/sprites/dau/dung-vexor.webp" alt=""><b>Vexor</b></button></div><button class="nut chinh" id="san-sang">Sẵn sàng</button></div></section>
 <section class="man" id="nghi" hidden><div class="bang the"><h1>Tạm dừng</h1><div class="hang"><button class="nut chinh" id="tiep">Đánh tiếp</button><button class="nut" id="tieng"></button><button class="nut ve">Thoát trận</button></div></div></section>

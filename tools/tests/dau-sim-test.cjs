@@ -11,3 +11,20 @@ for (let m = 0; m < N; m++) {
   assert.strictEqual(D.sum(Q), D.sum(S), 'tua lại ra kết quả khác');
 }
 console.log(`đạt: ${N} trận, Levi thắng ${win[0]}, Vexor thắng ${win[1]}, trung bình ${(tot / N / 60).toFixed(0)} giây`);
+
+/* Năng lượng: chỉ tăng khi đánh trúng; U tốn nửa thanh, I một thanh, O ba thanh. */
+for (const ch of ['levi', 'vexor']) {
+  const M = D.MOVES[ch], moi = (x, en) => { const S = D.create(ch, ch); S.f[0].x = -x / 2; S.f[1].x = x / 2; S.f[0].en = en; return S; };
+  const bam = (S, k, n, giu) => { const ev = []; for (let i = 0; i < n; i++) D.step(S, i < 3 ? k : 0, giu || 0, ev); return ev; };
+  assert(M.n1.cost === D.BAR / 2 && M.n2.cost === D.BAR / 2 && M.c.cost === D.BAR && M.u.cost === 3 * D.BAR && D.EN === 3 * D.BAR);
+  let S = moi(700, 0); bam(S, 0, 600); assert.strictEqual(S.f[0].en, 0, 'đứng yên không được tăng năng lượng');
+  bam(S, D.A, 40); assert.strictEqual(S.f[0].en, 0, 'đánh hụt không được tăng');
+  S = moi(140, 0); bam(S, D.A, 40); assert(S.f[0].en > 0 && S.f[1].hp < D.HP, 'đánh trúng phải tăng'); assert.strictEqual(S.f[1].en, 0, 'bị đánh không tăng');
+  S = moi(140, 0); bam(S, 0, 5, D.D); bam(S, D.A, 40, D.D); assert.strictEqual(S.f[0].en, 0, 'bị đỡ thì không tăng');
+  for (const [k, c] of [[D.B, D.BAR / 2], [D.C, D.BAR], [D.X, 3 * D.BAR]]) {
+    S = moi(140, c - 1); bam(S, k, 4); assert(S.f[0].st !== 'atk' && S.f[0].en === c - 1, 'thiếu năng lượng mà vẫn ra đòn');
+    S = moi(140, c); bam(S, k, 4); assert(S.f[0].st === 'atk' && S.f[0].en === 0, 'đủ năng lượng mà không ra đòn');
+  }
+  S = moi(300, 300); const ev = [...bam(S, D.B, 110), ...bam(S, D.B, 110)].filter(e => e.k === 'move').map(e => e.m); assert.deepStrictEqual(ev, ['n1', 'n2'], 'U phải luân phiên 2 kiểu');
+}
+console.log('đạt: năng lượng, nút U I O');

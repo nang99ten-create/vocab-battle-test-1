@@ -1,119 +1,98 @@
-/* ĐỐI KHÁNG: hình ảnh. Chỉ xoay, dời, phóng các ẢNH VẼ SẴN (sprites/dau/), không tự vẽ hình.
- * Thân người là bộ ảnh rời (đầu, thân, tay, chân, tóc, váy) gắn khớp; mọi dáng tính thẳng từ trạng thái trận
- * nên chạy đủ 60 hình/giây và tua lại được khi chơi online.
+/* ĐỐI KHÁNG: hình ảnh. Chỉ đặt, xoay, phóng các ẢNH VẼ SẴN (sprites/dau/), không tự vẽ hình.
+ * Nhân vật là ảnh NGUYÊN NGƯỜI, mỗi dáng một ảnh (như Street Fighter 2): mỗi đòn 3 tới 6 dáng, dáng trúng đòn giữ lâu hơn.
+ * Không trộn hai dáng với nhau; vị trí, độ nghiêng, độ nhún vẫn tính 60 lần mỗi giây nên chuyển động không giật.
+ * Mọi dáng tính thẳng từ trạng thái trận nên tua lại được khi chơi online.
  *
- * Góc trong dáng: độ, so với phương thẳng đứng. Tay, chân buông thẳng = 0, đưa ra trước = âm, ra sau = dương.
- * s*, f* (cẳng chân, cẳng tay) tính tiếp từ đùi, bắp tay: gập gối = dương, gập khuỷu = âm.
- * B = tay chân gần người xem, A = phía xa. r = nghiêng thân (dương = chồm tới), h = cúi đầu, w = xoay cả người.
+ * Tên dáng: levi dt1xx, dt2xx, lkxx, klxx (ảnh ở chế độ từ vựng); vexor v1-xx ... v4-xx; còn lại là ảnh riêng của đối kháng:
+ * do (đỡ), mat, bung (trúng đòn), choang, bay, roi, nam, da (đá), di1..di4 (đi), day (đứng dậy), nhay.
  */
 (function () {
   'use strict';
-  const SC = { levi: .74, vexor: .525 };
-  const P = (r, h, tB, sB, tA, sA, aB, fB, aA, fA, w, y) => ({ r, h, tB, sB, tA, sA, aB, fB, aA, fA, w: w || 0, y: y || 0 });
-  const POSE = {
-    guard: P(6, 0, -24, 24, 22, 10, -42, -62, -12, -88), block: P(-5, 8, -20, 32, 20, 22, -62, -92, -50, -98),
-    j1w: P(-4, 0, -22, 26, 24, 8, 34, -112, -58, -66), j1: P(13, -4, -40, 40, 34, 4, -92, -4, 26, -96),
-    j2w: P(8, 0, -36, 38, 28, 10, -60, -70, 40, -104), j2: P(20, -8, -46, 46, 40, 2, 34, -92, -92, -2),
-    k3w: P(-8, 4, -78, 98, 6, 10, 18, -80, -46, -70), k3: P(-26, 14, -92, 4, 10, 4, 34, -50, -34, -76),
-    air: P(10, 4, -72, 88, -18, 74, -58, -44, 34, -56), fall: P(2, 6, -44, 56, 6, 44, -96, -30, 60, -40), ja: P(16, -6, -84, 14, 30, 78, 44, -56, -70, -40),
-    castw: P(-10, 0, -20, 26, 26, 10, 46, -100, 30, -104), cast: P(15, -6, -42, 42, 36, 4, -88, -6, -80, -12),
-    up: P(-8, -12, -20, 24, 22, 12, -166, -10, -150, -14), slam: P(26, 4, -56, 62, 34, 26, -46, -6, -34, -12),
-    dash: P(30, -14, -62, 70, 40, 34, 48, -30, 62, -28), back: P(-14, 8, -34, 20, 10, 40, -40, -60, -20, -70),
-    hit1: P(-17, -18, -14, 24, 18, 16, -34, -30, 22, -44), hit2: P(20, 26, -26, 44, 14, 38, -20, -50, 8, -60),
-    fly: P(-10, -20, -46, 30, -18, 40, -70, -20, -40, -30, -58), down: P(0, -6, -8, 12, 4, 10, -30, -14, 16, -18, -88), rise: P(24, 14, -78, 104, -30, 96, -40, -20, -10, -50),
-    limp: P(0, 34, -4, 12, 8, 20, -164, -14, -172, -10), sag: P(8, 44, -14, 34, 10, 30, -8, -8, 6, -8), win: P(-5, -8, -8, 6, 14, 6, 10, -20, -122, -58),
-    pull: P(-18, 6, -46, 40, 30, 22, 22, -92, 6, -104), snap: P(4, 6, -20, 22, 20, 10, -112, -34, 20, -60), bow: P(38, 30, -14, 16, 14, 10, -30, -70, 48, -10)
+  const SC = { levi: .7, vexor: .69 };              // đơn vị sân trên mỗi px ảnh
+  const DANG = {                                    // dáng dùng chung theo trạng thái
+    levi: { guard: 'dt117', up: 'lk16', top: 'lk18', fall: 'lk20', crouch: 'dt216', dash: 'lk03', back: 'dt215', rise: ['lk13', 'lk15'], win: ['kl41', 'kl40', 'kl39'], walk: ['di1', 'di2', 'di3', 'di4'] },
+    vexor: { guard: 'v4-69', up: 'nhay', top: 'nhay', fall: 'nhay', crouch: 'v4-19', dash: 'v4-30', back: 'v3-17', rise: ['day', 'v4-19'], win: ['v4-08', 'v4-09', 'v4-10'], walk: ['v4-20', 'v4-22', 'v4-24', 'v4-22'] }
   };
-  const mix = (a, b, p) => { const o = {}; for (const k in a) o[k] = a[k] + (b[k] - a[k]) * p; return o; };
-  const ease = p => p < .5 ? 2 * p * p : 1 - (2 - 2 * p) ** 2 / 2, out = p => 1 - (1 - p) ** 3, cl = (v, a, b) => v < a ? a : v > b ? b : v;
-  /* chuỗi dáng: [nhịp, dáng, kiểu], kiểu 'x' = vụt nhanh rồi khựng nhẹ (đòn đánh), mặc định = trôi êm */
-  function seq(list, t) {
-    let i = 0; while (i < list.length - 1 && t >= list[i + 1][0]) i++;
-    const a = list[i], b = list[i + 1]; if (!b) return POSE[a[1]];
-    const p = cl((t - a[0]) / (b[0] - a[0]), 0, 1); return mix(POSE[a[1]], POSE[b[1]], b[2] === 'x' ? out(p) : ease(p));
-  }
+  /* chuỗi dáng: [nhịp, dáng] */
   const ATK = {
-    a1: [[0, 'guard'], [4, 'j1w'], [8, 'j1', 'x'], [12, 'j1'], [19, 'guard']],
-    a2: [[0, 'j1'], [4, 'j2w'], [8, 'j2', 'x'], [12, 'j2'], [21, 'guard']],
-    a3: [[0, 'j2'], [7, 'k3w'], [11, 'k3', 'x'], [17, 'k3'], [31, 'guard']],
-    ja: [[0, 'air'], [5, 'ja', 'x'], [18, 'ja'], [26, 'fall']],
-    k: { levi: [[0, 'guard'], [11, 'castw'], [16, 'cast', 'x'], [25, 'cast'], [36, 'guard']], vexor: [[0, 'guard'], [9, 'j1w'], [14, 'snap', 'x'], [23, 'j1'], [34, 'guard']] },
-    c: [[0, 'guard'], [6, 'back'], [10, 'dash', 'x'], [22, 'dash'], [30, 'slam'], [44, 'guard']],
-    u: [[0, 'guard'], [12, 'castw'], [28, 'up', 'x'], [52, 'up'], [60, 'cast', 'x'], [74, 'guard']]
+    levi: {
+      a1: [[0, 'dt108'], [5, 'dt109'], [7, 'dt110'], [14, 'dt115']],
+      a2: [[0, 'dt105'], [4, 'dt106'], [6, 'dt112'], [13, 'dt114'], [17, 'dt115']],
+      a3: [[0, 'dt116'], [4, 'lk08'], [9, 'da'], [20, 'lk08'], [26, 'dt116']],
+      ja: [[0, 'lk21'], [5, 'lk22'], [18, 'lk20']],
+      n1: [[0, 'dt102'], [4, 'dt103'], [8, 'dt104'], [12, 'dt105'], [16, 'dt107'], [18, 'dt108'], [20, 'dt109'], [22, 'dt110'], [32, 'dt111'], [38, 'dt112'], [43, 'dt113'], [48, 'dt115'], [53, 'dt117']],
+      n2: [[0, 'dt203'], [4, 'dt204'], [8, 'dt206'], [12, 'dt207'], [16, 'dt208'], [21, 'dt209'], [25, 'dt210'], [27, 'dt211'], [38, 'dt212'], [44, 'dt215'], [50, 'dt216'], [55, 'dt217']],
+      c: [[0, 'dt105'], [5, 'lk02'], [8, 'lk03'], [22, 'lk04'], [32, 'dt115']],
+      u: [[0, 'kl02'], [6, 'kl03'], [14, 'kl04'], [24, 'kl06'], [30, 'kl10'], [44, 'kl11'], [60, 'kl12']]
+    },
+    vexor: {
+      a1: [[0, 'v4-31'], [6, 'v4-30'], [14, 'v4-31']],
+      a2: [[0, 'v4-54'], [7, 'v4-55'], [14, 'v4-51']],
+      a3: [[0, 'v4-47'], [5, 'v3-42'], [10, 'v4-48'], [15, 'v4-49'], [24, 'v4-50']],
+      ja: [[0, 'nhay'], [5, 'v4-35'], [18, 'nhay']],
+      n1: [[0, 'v1-01'], [4, 'v1-02'], [8, 'v1-03'], [12, 'v1-04'], [18, 'v1-05'], [21, 'v1-06'], [24, 'v1-07'], [27, 'v1-08'], [36, 'v1-09'], [43, 'v1-10'], [50, 'v1-11']],
+      n2: [[0, 'v2-01'], [4, 'v2-02'], [8, 'v2-03'], [12, 'v2-04'], [17, 'v2-05'], [22, 'v2-06'], [27, 'v2-07'], [38, 'v2-08'], [44, 'v2-09'], [50, 'v2-10'], [56, 'v2-12']],
+      c: [[0, 'v4-31'], [9, 'v4-30'], [24, 'v4-32'], [34, 'v4-31']],
+      u: [[0, 'v4-12'], [8, 'v4-15'], [18, 'v4-26'], [28, 'v2-10'], [50, 'v2-04'], [64, 'v2-08']]
+    }
   };
-  /* Dáng và đường đi trong đoạn diễn. a = người đánh, v = người bị đánh: dáng theo nhịp; ap, vp: [nhịp, x, y] so với chỗ bắt đầu */
+  /* Đoạn diễn. a = dáng người đánh, v = dáng người bị đánh; ap, vp: [nhịp, x, y] so với chỗ bắt đầu; vr: [nhịp, góc nghiêng người bị đánh] */
   const CIN = {
     levi: {
       c: {
-        a: [[0, 'dash'], [4, 'j1w'], [8, 'j1', 'x'], [16, 'j2w'], [25, 'j2', 'x'], [34, 'k3w'], [44, 'k3', 'x'], [54, 'k3'], [64, 'up', 'x'], [80, 'up'], [88, 'air'], [104, 'castw'], [111, 'slam', 'x'], [130, 'slam'], [158, 'guard']],
-        ap: [[0, 0, 0], [30, 20, 0], [44, 40, 0], [80, 40, 0], [98, 96, 270], [106, 110, 290], [112, 120, 170], [124, 60, 0], [158, 0, 0]],
-        v: [[0, 'guard'], [8, 'hit1', 'x'], [22, 'hit1'], [26, 'hit2', 'x'], [40, 'hit2'], [45, 'fly', 'x'], [70, 'fly'], [84, 'limp'], [108, 'limp'], [113, 'fly', 'x'], [122, 'down', 'x'], [158, 'down']],
+        a: [[0, 'lk04'], [4, 'lk05'], [8, 'lk06'], [17, 'lk07'], [22, 'lk08'], [26, 'lk09'], [36, 'lk10'], [42, 'dt112'], [45, 'lk06'], [55, 'lk11'], [61, 'lk12'], [66, 'lk13'], [78, 'lk14'], [86, 'lk15'], [91, 'lk16'], [97, 'lk18'], [103, 'lk26'], [108, 'lk27'], [112, 'lk29'], [120, 'lk30'], [125, 'lk33'], [140, 'lk34'], [150, 'lk36']],
+        ap: [[0, 0, 0], [30, 20, 0], [44, 40, 0], [88, 40, 0], [98, 96, 270], [106, 110, 290], [112, 120, 170], [124, 60, 0], [158, 0, 0]],
+        v: [[0, 'guard'], [8, 'mat'], [26, 'bung'], [45, 'bay'], [70, 'roi'], [84, 'choang'], [112, 'bay'], [118, 'roi'], [126, 'nam']],
         vp: [[0, 150, 0], [8, 156, 0], [26, 172, 0], [45, 196, 30], [62, 214, 60], [70, 216, 100], [84, 216, 300], [108, 216, 330], [118, 226, 0], [126, 236, 24], [134, 246, 0], [158, 250, 0]]
       },
       u: {
-        a: [[0, 'up'], [30, 'castw'], [54, 'up', 'x'], [84, 'up'], [96, 'cast', 'x'], [170, 'cast'], [196, 'up'], [224, 'up'], [232, 'slam', 'x'], [268, 'slam'], [292, 'win'], [318, 'win']], ap: [[0, 0, 0], [96, -24, 0], [318, 0, 0]],
-        v: [[0, 'guard'], [60, 'block'], [96, 'block'], [104, 'hit1', 'x'], [116, 'fly'], [150, 'limp'], [172, 'fly'], [200, 'limp'], [226, 'limp'], [234, 'fly', 'x'], [246, 'down', 'x'], [318, 'down']],
+        a: [[0, 'kl12'], [22, 'kl13'], [34, 'kl14'], [46, 'kl15'], [54, 'kl16'], [66, 'kl17'], [76, 'kl18'], [84, 'kl26'], [92, 'kl27'], [97, 'kl28'], [118, 'kl24'], [138, 'kl23'], [152, 'kl19'], [164, 'kl20'], [178, 'kl21'], [192, 'kl22'], [212, 'kl29'], [222, 'kl31'], [231, 'kl32'], [235, 'kl33'], [250, 'kl34'], [260, 'kl38'], [276, 'kl39'], [288, 'kl41'], [302, 'kl43'], [310, 'kl48']], ap: [[0, 0, 0], [96, -24, 0], [318, 0, 0]],
+        v: [[0, 'guard'], [56, 'do'], [100, 'mat'], [110, 'bay'], [134, 'roi'], [158, 'bay'], [186, 'roi'], [206, 'choang'], [228, 'roi'], [246, 'nam']],
         vp: [[0, 300, 0], [100, 300, 0], [110, 316, 40], [130, 322, 150], [172, 322, 210], [200, 322, 330], [226, 322, 350], [240, 326, 0], [250, 330, 40], [262, 330, 0], [318, 330, 0]]
       }
     },
     vexor: {
       c: {
-        a: [[0, 'dash'], [5, 'j2w'], [10, 'j2', 'x'], [22, 'j2'], [30, 'pull'], [40, 'pull'], [52, 'castw'], [62, 'up', 'x'], [84, 'up'], [94, 'j1w'], [108, 'snap', 'x'], [118, 'snap'], [122, 'slam', 'x'], [140, 'slam'], [164, 'guard']], ap: [[0, 0, 0], [30, -20, 0], [120, -10, 0], [164, 0, 0]],
-        v: [[0, 'guard'], [10, 'hit2', 'x'], [28, 'hit2'], [34, 'sag', 'x'], [56, 'sag'], [64, 'limp', 'x'], [112, 'limp'], [121, 'fly', 'x'], [130, 'down', 'x'], [164, 'down']],
+        a: [[0, 'v4-30'], [5, 'v4-54'], [10, 'v4-55'], [22, 'v4-50'], [28, 'v1-06'], [34, 'v1-07'], [42, 'v1-08'], [52, 'v2-04'], [62, 'v2-10'], [80, 'v2-11'], [88, 'v2-04'], [96, 'v2-08'], [104, 'v3-16'], [110, 'v3-17'], [118, 'v4-28'], [121, 'v2-07'], [136, 'v2-03'], [148, 'v4-69']], ap: [[0, 0, 0], [30, -20, 0], [120, -10, 0], [164, 0, 0]],
+        v: [[0, 'guard'], [10, 'bung'], [34, 'mat'], [48, 'choang'], [112, 'mat'], [121, 'bay'], [126, 'roi'], [134, 'nam']],
         vp: [[0, 150, 0], [10, 160, 0], [34, 176, 0], [56, 178, 0], [70, 184, 170], [86, 186, 210], [112, 188, 220], [122, 200, 0], [131, 226, 30], [140, 238, 0], [164, 240, 0]]
       },
       u: {
-        a: [[0, 'up'], [40, 'castw'], [66, 'up', 'x'], [186, 'up'], [206, 'castw'], [240, 'snap'], [254, 'snap'], [258, 'slam', 'x'], [276, 'slam'], [300, 'bow'], [330, 'bow']], ap: [[0, 0, 0], [70, -70, 0], [330, -20, 0]],
-        v: [[0, 'guard'], [70, 'sag'], [92, 'limp'], [110, 'limp'], [113, 'hit1', 'x'], [122, 'limp'], [129, 'hit1', 'x'], [138, 'limp'], [147, 'hit2', 'x'], [158, 'limp'], [170, 'hit1', 'x'], [180, 'limp'], [189, 'hit2', 'x'], [204, 'limp'], [252, 'limp'], [258, 'fly', 'x'], [268, 'down', 'x'], [330, 'down']],
+        a: [[0, 'v4-14'], [14, 'v4-15'], [30, 'v4-24'], [40, 'v4-26'], [52, 'v2-04'], [66, 'v2-10'], [92, 'v2-05'], [108, 'v2-08'], [117, 'v2-04'], [126, 'v2-12'], [136, 'v2-10'], [146, 'v2-03'], [157, 'v2-04'], [168, 'v2-08'], [178, 'v2-11'], [188, 'v2-07'], [200, 'v4-43'], [212, 'v4-44'], [222, 'v4-48'], [238, 'v4-49'], [250, 'v4-54'], [256, 'v4-55'], [274, 'v4-46'], [288, 'v4-08'], [298, 'v4-09'], [306, 'v4-10']], ap: [[0, 0, 0], [70, -70, 0], [330, -20, 0]],
+        v: [[0, 'guard'], [72, 'choang'], [112, 'mat'], [122, 'choang'], [128, 'bung'], [138, 'choang'], [146, 'mat'], [157, 'choang'], [168, 'bung'], [179, 'choang'], [188, 'mat'], [202, 'choang'], [256, 'roi'], [264, 'nam']],
         vp: [[0, 300, 0], [74, 300, 0], [100, 300, 120], [186, 300, 130], [230, 300, 190], [254, 300, 200], [264, 300, 0], [272, 300, 30], [282, 300, 0], [330, 300, 0]]
       }
     }
   };
+  const ease = p => p < .5 ? 2 * p * p : 1 - (2 - 2 * p) ** 2 / 2, out = p => 1 - (1 - p) ** 3, cl = (v, a, b) => v < a ? a : v > b ? b : v;
+  const seq = (list, t) => { let i = 0; while (i < list.length - 1 && t >= list[i + 1][0]) i++; return [list[i][1], t - list[i][0]]; };
   const path = (l, t) => { let i = 0; while (i < l.length - 1 && t >= l[i + 1][0]) i++; const a = l[i], b = l[i + 1]; if (!b) return [a[1], a[2]]; const p = ease(cl((t - a[0]) / (b[0] - a[0]), 0, 1)); return [a[1] + (b[1] - a[1]) * p, a[2] + (b[2] - a[2]) * p]; };
-
+  /* Dáng đang chiếu: n = tên dáng, r = nghiêng (độ, dương = chồm tới), y = nhún (1 = bình thường), x = dịch theo hướng nhìn */
+  const D3 = (n, r, y, x) => ({ n, r: r || 0, y: y || 1, x: x || 0 });
+  const nay = u => 1 + .045 * Math.exp(-u / 2.4) * Math.cos(u * 1.1);        // vừa đổi dáng thì nhún nhẹ một cái cho có lực
   function poseOf(f, now) {
-    const t = f.t, br = Math.sin(now * .0042 + (f.ch === 'levi' ? 0 : 2));
-    if (f.st === 'atk') { let s = ATK[f.mv]; if (!Array.isArray(s)) s = s[f.ch]; return seq(s, t); }
-    if (f.st === 'walk') {
-      const fw = f.vx * f.d > 0, ph = t * (fw ? .235 : -.2), s = Math.sin(ph), c = Math.cos(ph), g = POSE.guard, am = fw ? 36 : 24;
-      return { ...g, r: fw ? 13 : -3, h: -4, tB: -6 - am * s, sB: 12 + 40 * Math.max(0, c), tA: -6 + am * s, sA: 12 + 40 * Math.max(0, -c), aB: g.aB + 16 * s, aA: g.aA - 18 * s, y: 0 };
-    }
-    if (f.st === 'jump') return f.vy > 0 ? seq([[0, 'slam'], [6, 'air']], t) : seq([[0, 'air'], [18, 'fall']], cl(-f.vy, 0, 18));
-    if (f.st === 'dash') return f.kd ? POSE.back : seq([[0, 'guard'], [3, 'dash', 'x'], [11, 'dash'], [15, 'guard']], t);
-    if (f.st === 'block') return mix(POSE.block, POSE.back, f.stun > 0 ? .25 : 0);
-    if (f.st === 'hit') return f.y > 0 ? seq([[0, 'hit1'], [6, 'fly', 'x']], t) : seq([[0, 'guard'], [3, f.cn % 2 ? 'hit1' : 'hit2', 'x'], [10, f.cn % 2 ? 'hit1' : 'hit2'], [24, 'guard']], t);
-    if (f.st === 'down') return seq([[0, 'fly'], [5, 'down', 'x'], [26, 'down'], [36, 'rise'], [46, 'guard']], t);
-    if (f.st === 'dead') return seq([[0, 'fly'], [6, 'down', 'x']], t);
-    if (f.st === 'win') return seq([[0, 'guard'], [22, f.ch === 'vexor' ? 'bow' : 'win'], [60, f.ch === 'vexor' ? 'bow' : 'win'], [84, 'win']], t);
-    const g = POSE.guard; return { ...g, r: g.r + br * 1.6, h: br * 1.5, aB: g.aB + br * 4, fB: g.fB - br * 3, aA: g.aA - br * 4, sB: g.sB + br * 2.4, sA: g.sA + br * 2.4, tB: g.tB - br * 1.2, tA: g.tA - br * .8 };
+    const t = f.t, Q = DANG[f.ch];
+    if (f.st === 'atk') { const [n, u] = seq(ATK[f.ch][f.mv], t); return D3(n, 0, nay(u)); }
+    if (f.st === 'walk') { const fw = f.vx * f.d > 0, k = Math.floor(t / 8) % 4, i = fw ? k : (4 - k) % 4, u = t % 8 / 8; return D3(Q.walk[i], fw ? 2 : -2, 1 + .012 * Math.sin(u * Math.PI)); }
+    if (f.st === 'jump') return f.vy > 15 ? D3(Q.crouch, 0, .94) : f.vy > 5 ? D3(Q.up, 4) : f.vy > -7 ? D3(Q.top) : D3(Q.fall, f.ch === 'vexor' ? -8 : 0);
+    if (f.st === 'dash') return f.kd ? D3(Q.back, -5) : t < 12 ? D3(Q.dash) : D3(Q.guard);
+    if (f.st === 'block') return D3('do', f.stun > 0 ? -5 : 0, 1, f.stun > 0 ? -6 : 0);
+    if (f.st === 'hit') { if (f.y > 0) return f.vy > -3 ? D3('bay', 0, 1) : D3('roi', 0, 1); return t > Math.max(12, f.stun - 6) ? D3('do', -3) : D3(f.cn % 2 ? 'mat' : 'bung', 0, nay(t)); }
+    if (f.st === 'down') return t < 4 ? D3('roi') : t < 28 ? D3('nam') : t < 38 ? D3(Q.rise[0]) : D3(Q.rise[1]);
+    if (f.st === 'dead') return t < 4 ? D3('roi') : D3('nam');
+    if (f.st === 'win') return D3(t < 20 ? Q.guard : Q.win[Math.min(2, Math.floor((t - 20) / 14))], 0, 1 + .005 * Math.sin(now * .003));
+    const br = Math.sin(now * .0045 + (f.ch === 'levi' ? 0 : 2)); return D3(Q.guard, br * .5, 1 + br * .009);
   }
+  function cinePose(C, who, ch, t) { const [n, u] = seq(C[who], t); return D3(n === 'guard' ? DANG[ch].guard : n, 0, who === 'v' && (n === 'roi' || n === 'nam') ? 1 : nay(u)); }
 
-  /* ---------- gắn khớp ---------- */
-  const mul = (A, B) => [A[0] * B[0] + A[2] * B[1], A[1] * B[0] + A[3] * B[1], A[0] * B[2] + A[2] * B[3], A[1] * B[2] + A[3] * B[3], A[0] * B[4] + A[2] * B[5] + A[4], A[1] * B[4] + A[3] * B[5] + A[5]];
-  const T = (x, y) => [1, 0, 0, 1, x, y], Rt = d => { const r = d * Math.PI / 180, c = Math.cos(r), s = Math.sin(r); return [c, s, -s, c, 0, 0]; }, Sc = (x, y) => [x, 0, 0, y == null ? x : y, 0, 0];
-  const ap = (M, x, y) => [M[0] * x + M[2] * y + M[4], M[1] * x + M[3] * y + M[5]];
-  let RIGD = null, IM = {};
-  function limbs(ch, p, sw, sk) {                   // trả về ma trận từng phần, gốc = giữa hai chân, đơn vị = đơn vị sân
-    const D = RIGD[ch], k = SC[ch], W = {}, ang = { torso: p.r, head: p.r * .35 + p.h - p.r, thighB: p.tB - p.r, shinB: p.sB, thighA: p.tA - p.r, shinA: p.sA, armB: p.aB - p.r, foreB: p.fB, armA: p.aA - p.r, foreA: p.fA };
-    const hang = p.w * .55; for (const n of ['hair', 'braidA', 'braidB']) ang[n] = -(p.r * .35 + p.h) * .7 + sw * 1.5 + (n === 'braidB' ? 7 : 0) - hang * .5; for (const n of ['robe', 'skirt']) ang[n] = -p.r * .7 + sw + (p.tB + p.tA) * .16;
-    const wide = 1 + Math.min(.34, Math.abs(p.tB - p.tA) / 260);
-    const base = mul(Rt(p.w), Sc(k));
-    const go = (n, F) => {
-      const q = D.parts[n]; W[n] = mul(F, mul(n === 'robe' || n === 'skirt' ? Sc(q.s * wide, q.s) : Sc(q.s), T(-q.pv[0], -q.pv[1])));
-      for (const c in D.parts) { const e = D.parts[c]; if (e.par !== n) continue; go(c, mul(F, mul(T((e.at[0] - q.pv[0]) * q.s, (e.at[1] - q.pv[1]) * q.s + (e.limb === 'head' ? .13 * e.h * e.s : 0)), Rt(ang[c] || 0)))); }
-    };
-    go('torso', mul(base, Rt(p.r)));
-    let low = -1e9;
-    for (const n of ['shinA', 'shinB']) { const q = D.parts[n]; for (const c of [[.2, .97], [.95, .97]]) low = Math.max(low, ap(W[n], q.w * c[0], q.h * c[1])[1]); }
-    if (Math.abs(p.w) > 40) { const q = D.parts.torso, h = D.parts.head; low = Math.max(low, ap(W.torso, 0, q.h * .5)[1] - 6, ap(W.torso, 0, q.h * .2)[1] - 6, ap(W.head, h.w * .1, h.h * .4)[1] - 6); }
-    for (const n in W) W[n][5] -= low;
-    return W;
+  /* ---------- vẽ một dáng, gốc = mặt đất giữa hai chân ---------- */
+  let NG = null, IM = {}, KC = {};
+  function body(g, ch, p, alpha) {
+    const im = IM[ch + '-' + p.n], q = NG[ch][p.n]; if (!im || !q) return;
+    const k = SC[ch]; g.save(); g.globalAlpha = alpha; g.translate(p.x, 0); if (p.r) g.rotate(p.r * Math.PI / 180); g.scale(k * (2 - p.y), k * p.y); g.drawImage(im, -q[2], -q[3], q[0], q[1]); g.restore();
   }
-  const hand = (W, ch, s) => { const q = RIGD[ch].parts['fore' + s]; return ap(W['fore' + s], q.w * .5, q.h * .9); };
-  function body(g, ch, W, alpha) {
-    g.globalAlpha = alpha;
-    for (const n of RIGD[ch].order) { const im = IM[ch + '-' + n]; if (!im) continue; const q = RIGD[ch].parts[n], M = W[n]; g.save(); g.transform(M[0], M[1], M[2], M[3], M[4], M[5]); g.drawImage(im, 0, 0, q.w, q.h); g.restore(); }
-    g.globalAlpha = 1;
+  function frames() {                               // mọi dáng cần tải, để tools/build_dau.py gom ảnh
+    const o = {}; for (const c in DANG) { const s = new Set(['do', 'mat', 'bung', 'choang', 'bay', 'roi', 'nam']); for (const v of Object.values(DANG[c])) [v].flat().forEach(n => s.add(n)); for (const l of Object.values(ATK[c])) l.forEach(e => s.add(e[1])); for (const m of Object.values(CIN[c])) m.a.forEach(e => s.add(e[1])); o[c] = [...s]; } return o;
   }
 
   /* ---------- hiệu ứng: mỗi dòng là một chuỗi ảnh vẽ sẵn, đặt theo nhịp của đòn ----------
@@ -126,7 +105,11 @@
       a2: [{ a: 5, b: 15, im: ['roi_cheo_001', 'roi_cheo_002'], x: 120, y: 195, x1: 170, w: 330, s0: .7, s1: 1, r: 24, r1: 4 }],
       a3: [{ a: 9, b: 18, im: ['roi_nuoc_001', 'roi_nuoc_004', 'roi_nuoc_006'], x: 130, y: 190, x1: 185, w: 360, s0: .7, s1: 1.05, r: -14, r1: 0 }],
       ja: [{ a: 4, b: 18, im: ['roi_cheo_003'], x: 90, y: 110, x1: 130, y1: 60, w: 300, s0: .7, s1: 1 }],
-      k: [{ a: 2, b: 20, im: n3('ve_an_', 2, 3), x: 100, y: 200, w: 210, s0: .3, s1: 1, r: 0, r1: 120, bk: 1 }],
+n1: [
+        { a: 0, b: 9, im: n3('tu_nuoc_', 1, 3), x: -70, y: 175, w: 250, s0: .6, s1: 1.1 }, { a: 8, b: 11, im: n3('mo_giay_', 1, 3), x: -130, y: 205, w: 400, s0: .7, s1: 1, an: [.95, .3], bk: 1 },
+        { a: 17, b: 7, im: n3('roi_nuoc_', 1, 3), x: 60, y: 205, w: 560, s0: .7, s1: 1, an: [.06, .56] }, { a: 22, b: 14, im: ['roi_nuoc_004'], x: 90, y: 205, w: 560, s0: .92, s1: 1.04, an: [.04, .5] }, { a: 34, b: 13, im: n3('roi_nuoc_', 5, 6), x: 90, y: 180, w: 520, s0: 1, s1: .9, an: [.08, .56] },
+        { a: 23, b: 20, im: n3('va_cham_', 1, 3), to: 'v', x: 0, y: 190, w: 380, s0: .6, s1: 1.15, hit: 1 }],
+      n2: [{ a: 3, b: 15, im: n3('ve_an_', 2, 3), x: 90, y: 235, w: 230, s0: .3, s1: 1.1, r: 0, r1: 120 }, { a: 15, b: 12, im: n3('nen_nuoc_', 1, 3), x: 130, y: 225, w: 330, s0: .6, s1: 1.05, an: [.2, .5] }, { a: 26, b: 9, im: ['ca_chep_002'], x: 130, y: 210, w: 470, s0: .7, s1: 1, an: [.12, .48] }],
       c: [{ a: 7, b: 24, im: n3('luot_', 1, 3), x: -60, y: 90, w: 330, s0: .8, s1: 1.1 }],
       u: [{ a: 4, b: 66, im: n3('tran_an_', 1, 3), x: 0, y: 34, w: 430, s0: .3, s1: 1.1, bk: 1 }, { a: 10, b: 60, im: n3('ve_an_', 2, 3), x: 0, y: 200, w: 420, s0: .2, s1: 1.1, r: 0, r1: 160, bk: 1 }],
       cc: [
@@ -153,14 +136,20 @@
       a2: [{ a: 6, b: 15, im: ['bk_02', 'bk_04'], x: 120, y: 200, x1: 190, w: 310, s0: .7, s1: 1, r: 14, r1: -6 }],
       a3: [{ a: 10, b: 18, im: ['bk_03', 'bk_02', 'bk_04'], x: 140, y: 195, x1: 200, w: 360, s0: .7, s1: 1.05 }],
       ja: [{ a: 4, b: 18, im: ['bk_03'], x: 90, y: 110, x1: 130, y1: 70, w: 300, s0: .7, s1: 1, r: 34 }],
-      k: [{ a: 3, b: 13, im: ['an_01'], x: 20, y: 270, x1: 80, y1: 230, w: 190, s0: .5, s1: 1, r: 40, r1: 30 }],
+n1: [
+        { a: 11, b: 6, im: ['an_02'], ln: [110, 280], fly: 1, w: 210 }, { a: 17, b: 11, im: ['ct_04'], ln: [70, 250], w: 24, hit: 1 }, { a: 28, b: 8, im: ['ct_04'], ln: [62, 240], w: 24, hit: 1 },
+        ...['s', 't'].flatMap(l => [[17, 3, 1], [20, 3, 2], [23, 4, 3], [27, 8, 4], [35, 9, 5], [44, 7, 6]].map(e => ({ a: e[0], b: e[1], im: ['ast_0' + e[2] + l], to: 'v', x: 0, y: 33, kc: 1, k: .32, bk: l === 's' ? 1 : 0, hit: 1, hold: 1 }))),
+        { a: 26, b: 24, im: n2('ab_', 1, 4), to: 'v', x: 0, y: -4, w: 430, s0: .7, s1: 1.1, an: [.5, .9], hit: 1 }],
+      n2: [
+        ...[[0, 5, 1, 6, 258, 0.3357, 0.2867], [5, 5, 2, 37, 233, 0.3508, 0.2998], [10, 5, 3, 37, 197, 0.376, 0.3039], [15, 5, 4, 37, 285, 0.41, 0.4384], [20, 4, 5, 3, 313, 0.5194, 0.4826], [24, 3, 6, 22, 264, 0.483, 0.41], [27, 11, 7, -14, 282, 0.5553, 0.4189], [38, 7, 8, 48, 285, 0.4672, 0.424], [45, 6, 9, 20, 240, 0.5198, 0.3568], [51, 5, 11, 29, 254, 0.3551, 0.3024], [56, 6, 12, 27, 284, 0.3173, 0.3221]].map(e => ({ a: e[0], b: e[1], im: ['br_' + String(e[2]).padStart(2, '0')], x: e[3], y: e[4], kc: 1, k: e[5], ky: e[6], hold: 1 })),   // [từ, dài, ảnh, x, y, tỉ lệ ngang, dọc]
+        { a: 27, b: 18, im: n2('bk_', 1, 4), x: 250, y: 150, x1: 310, w: 430, s0: .7, s1: 1.1 }],
       c: [{ a: 6, b: 26, im: n2('ab_', 1, 4), x: -40, y: 18, w: 300, s0: .7, s1: 1.1, bk: 1 }],
       u: [{ a: 4, b: 66, im: n2('flat_', 1, 3), x: 0, y: 6, w: 520, s0: .3, s1: 1.1, bk: 1 }, { a: 14, b: 56, im: n2('cb_', 1, 4), x: 0, y: 20, w: 420, s0: .4, s1: 1, an: [.5, .9], bk: 1, o: .8 }],
       cc: [
         { a: 7, b: 16, im: ['bk_02', 'bk_04'], x: 140, y: 200, w: 380, s0: .7, s1: 1.1 },
         { a: 26, b: 26, im: ['cp_01'], x: 60, y: 420, x1: 170, y1: 60, w: 210, s0: 1, s1: 1, an: [.95, .95] }, { a: 34, b: 34, im: ['cp_02', 'cp_03'], x: 172, y: 14, w: 230, s0: 1, s1: 1, an: [.78, .86] }, { a: 40, b: 28, im: ['cp_05', 'cp_06'], x: 184, y: 14, w: 230, s0: 1, s1: 1, an: [.22, .86] },
         { a: 58, b: 60, im: n2('grip_', 1, 3), to: 'v', x: 0, y: 470, w: 520, s0: 1, s1: 1, an: [.5, .3] }, { a: 58, b: 60, im: ['rope'], to: 'v', x: -30, y: 300, w: 12, s0: 1, s1: 1, an: [.5, 0], rope: 170 }, { a: 58, b: 60, im: ['rope'], to: 'v', x: 34, y: 300, w: 12, s0: 1, s1: 1, an: [.5, 0], rope: 170 },
-        { a: 84, b: 20, im: ['cf_01', 'cf_03'], x: 60, y: 300, w: 300, s0: .7, s1: 1 }, { a: 103, b: 18, im: ['cf_04', 'cf_05'], x: 70, y: 300, w: 330, s0: 1, s1: 1.1 },
+        { a: 84, b: 20, im: ['cf_01', 'cf_03'], x: 135, y: 325, w: 300, s0: .7, s1: 1 }, { a: 103, b: 18, im: ['cf_04', 'cf_05'], x: 140, y: 325, w: 330, s0: 1, s1: 1.1 },
         { a: 112, b: 34, im: n2('cd_', 4, 6), x: 206, y: 0, w: 280, s0: 1, s1: 1.15, an: [.5, .97], bk: 1 }, { a: 119, b: 40, im: n2('cb_', 3, 7), x: 214, y: 8, w: 640, s0: .7, s1: 1.15, an: [.5, .88] }
       ],
       uc: [
@@ -172,7 +161,8 @@
       ]
     }
   };
-  const SHOT = { levi: { im: n3('ca_chep_', 1, 4), w: 300, r: 0 }, vexor: { im: ['an_02', 'an_03', 'an_02'], w: 230, r: 0 } };
+  const SHOT = { levi: { im: ['ca_chep_003', 'ca_chep_004'], w: 480, r: 0 } };
+  const BURST_TO = { levi: { im: n3('no_nuoc_', 1, 3), w: 420 } };          // cá chép nước vỡ
   const BURST = { levi: { im: n3('va_cham_', 1, 3), w: 270 }, vexor: { im: ['cb_05', 'cb_07'], w: 300 } };
   /* Màn che cả khung (ảnh đầy màn hình) trong kết liễu: [từ, dài, ảnh] và ảnh cận mặt trượt vào */
   const FULL = { vexor: { u: [[0, 24, ['mo_06', 'mo_05', 'mo_04', 'mo_03', 'mo_02', 'mo_01']], [24, 22, ['mo_01']], [46, 24, ['mo_01', 'mo_02', 'mo_03', 'mo_04', 'mo_05', 'mo_06']], [292, 20, ['mo_06', 'mo_05', 'mo_04', 'mo_03', 'mo_02', 'mo_01']], [312, 18, ['mo_01', 'mo_02', 'mo_04', 'mo_06']]] }, levi: {} };
@@ -180,14 +170,21 @@
 
   function names() {
     const s = new Set(); for (const c in FX) for (const m in FX[c]) for (const e of FX[c][m]) e.im.forEach(i => s.add(i));
-    for (const o of [SHOT, BURST]) for (const c in o) o[c].im.forEach(i => s.add(i));
+    for (const o of [SHOT, BURST, BURST_TO]) for (const c in o) o[c].im.forEach(i => s.add(i));
     for (const c in FULL) for (const m in FULL[c]) for (const e of FULL[c][m]) e[2].forEach(i => s.add(i)); for (const c in CUT) for (const m in CUT[c]) s.add(CUT[c][m][2]);
     s.add('bg_01'); return [...s];
   }
-  function fxList(g, list, t, x, d, vx, vy, back) {
+  function fxList(g, list, t, x, d, vx, vy, back, hit) {
     if (list) for (const e of list) {
-      if (!!e.bk !== back || t < e.a || t >= e.a + e.b) continue;
+      if (!!e.bk !== back || t < e.a || t >= e.a + e.b || (e.hit && !hit)) continue;
       const p = (t - e.a) / e.b, im = IM[e.im[Math.min(e.im.length - 1, Math.floor(p * e.im.length))]]; if (!im) continue;
+      if (e.ln) {                                    // dây hoặc kim nối từ tay người đánh tới cổ chân đối thủ
+        const X = x + e.ln[0] * d, Y = e.ln[1], X1 = vx, Y1 = vy + 34, L = Math.hypot(X1 - X, Y1 - Y), A = Math.atan2(-(Y1 - Y), X1 - X); g.save(); g.translate(X, -Y); g.rotate(A);
+        if (e.fly) { const h = e.w * im.height / im.width; g.drawImage(im, (L - e.w) * p * p, -h / 2, e.w, h); } else { const h = Math.max(e.w, L * .05); g.globalAlpha = Math.min(1, (1 - p) * 4); g.drawImage(im, 0, -h * .5, L, h); } g.restore(); continue;
+      }
+      if (e.kc) {                                    // ảnh nhiều lớp dùng chung một khung
+        const K = KC[e.im[0].slice(0, e.im[0].indexOf('_'))]; if (!K) continue; g.save(); g.translate(e.to === 'v' ? vx + e.x * d : x + e.x * d, -((e.to === 'v' ? vy : 0) + e.y)); g.scale(d * e.k, e.ky || e.k); g.drawImage(im, K[0], K[1], K[2], K[3]); g.restore(); continue;
+      }
       const q = out(p), s = (e.s0 == null ? 1 : e.s0 + ((e.s1 == null ? 1 : e.s1) - e.s0) * q), an = e.an || [.5, .5];
       let w = e.w, h; if (e.rope) { h = e.rope; } else if (e.fit) { h = e.fit * im.height / (660 * .52); w = h * im.width / im.height; } else h = w * im.height / im.width;
       const px = e.to === 'v' ? vx + e.x * d : x + (e.x + ((e.x1 == null ? e.x : e.x1) - e.x) * q) * d, py = (e.to === 'v' ? vy : 0) + e.y + ((e.y1 == null ? e.y : e.y1) - e.y) * q;
@@ -195,5 +192,5 @@
       g.drawImage(im, -w * an[0], -h * an[1], w, h); g.restore();
     }
   }
-  window.DAUDRAW = { POSE, SC, FX, SHOT, BURST, FULL, CUT, CIN, limbs, hand, body, seq, poseOf, path, mix, fxList, names, out, ease, cl, set(r, i) { RIGD = r; IM = i; } };
+  window.DAUDRAW = { SC, DANG, ATK, FX, SHOT, BURST, BURST_TO, FULL, CUT, CIN, body, seq, poseOf, cinePose, path, fxList, names, frames, out, ease, cl, set(r, i, k) { NG = r; IM = i; KC = k; } };
 })();

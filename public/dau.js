@@ -11,10 +11,7 @@
     const L = [...Object.keys(DAU_ANH)], n = L.length; let k = 0, i = 0;
     const w = async () => { while (i < L.length) { await load(L[i++]); on && on(++k / n); } };
     return ready = Promise.all(Array.from({ length: 8 }, w)).then(() => {
-      for (const c in DAU_RIG) for (const p in DAU_RIG[c].parts) if (DAU_RIG[c].parts[p].dark) {   // tay chân phía xa tối hơn một chút
-        const im = IM[c + '-' + p], o = document.createElement('canvas'); o.width = im.width; o.height = im.height; const x = o.getContext('2d'); x.drawImage(im, 0, 0); x.globalCompositeOperation = 'source-atop'; x.fillStyle = 'rgba(12,8,26,.34)'; x.fillRect(0, 0, o.width, o.height); IM[c + '-' + p] = o;
-      }
-      V.set(DAU_RIG, IM);
+      V.set(DAU_NG, IM, DAU_KC);
     });
   }
 
@@ -27,8 +24,8 @@
   function warm() { if (!audio()) return; for (const n of SN.levi) au('l' + n, '/sprites/audio/levi/levi_' + n + '.mp3'); for (const n of SN.vexor) au('v' + n, '/sprites/audio/vexor/vexor-' + n + '.mp3'); for (const c of ['levi', 'vexor']) for (const e of ['pick', 'fin']) au(c + '_' + e, '/sprites/audio/vo/' + c + '_' + e + '.mp3'); }
   function snd(k, v, rate) { const b = buf[k]; if (!b || muted || !AC) return; const s = AC.createBufferSource(), a = AC.createGain(); s.buffer = b; s.playbackRate.value = rate || 1; a.gain.value = v == null ? .6 : v; s.connect(a).connect(AC.destination); s.start(); }
   const MSND = {
-    levi: { a1: [[3, 'lslash', .4]], a2: [[3, 'llash', .4]], a3: [[6, 'lwater', .5]], ja: [[3, 'lslash', .4]], k: [[2, 'lwind', .4], [14, 'ldart', .6]], c: [[6, 'lwater', .6]], u: [[1, 'lfalls', .6]], cc: [[6, 'lslash', .5], [24, 'llash', .5], [44, 'lslash', .6], [62, 'lgeyser', .8], [110, 'ldrum', .8], [112, 'lburst', .9]], uc: [[8, 'levi_fin', 1], [50, 'lfalls', .5], [86, 'lroar', .9], [128, 'llash', .5], [180, 'lgeyser', .7], [222, 'lroar', .7], [234, 'lburst', 1], [262, 'ldrum', 1]] },
-    vexor: { a1: [[3, 'vneedle', .35]], a2: [[4, 'vflick', .4]], a3: [[7, 'vboot', .5]], ja: [[3, 'vflick', .4]], k: [[12, 'vneedle', .7]], c: [[6, 'vrun', .5]], u: [[1, 'vstrings', .6]], cc: [[8, 'vflick', .5], [32, 'vneedle', .7], [58, 'vstrings', .7], [104, 'vsnap', .8], [119, 'vslam', .8], [120, 'vburst', .9]], uc: [[2, 'vcurtain', .8], [20, 'vexor_fin', 1], [48, 'vcurtain', .6], [72, 'vstrings', .7], [111, 'vpunch', .7], [127, 'vpunch', .7], [145, 'vboot', .7], [167, 'vpunch', .7], [187, 'vboot', .8], [236, 'vshears', .9], [256, 'vslam', 1], [258, 'vburst', .9], [294, 'vcurtain', .7]] }
+    levi: { a1: [[3, 'lslash', .4]], a2: [[3, 'llash', .4]], a3: [[6, 'lwater', .5]], ja: [[3, 'lslash', .4]], n1: [[2, 'lwind', .4], [17, 'lwater', .6], [22, 'lslash', .7]], n2: [[3, 'lwind', .4], [15, 'lfalls', .4], [26, 'lroar', .6], [27, 'ldart', .6]], c: [[6, 'lwater', .6]], u: [[1, 'lfalls', .6]], cc: [[6, 'lslash', .5], [24, 'llash', .5], [44, 'lslash', .6], [62, 'lgeyser', .8], [110, 'ldrum', .8], [112, 'lburst', .9]], uc: [[8, 'levi_fin', 1], [50, 'lfalls', .5], [86, 'lroar', .9], [128, 'llash', .5], [180, 'lgeyser', .7], [222, 'lroar', .7], [234, 'lburst', 1], [262, 'ldrum', 1]] },
+    vexor: { a1: [[3, 'vneedle', .35]], a2: [[4, 'vflick', .4]], a3: [[7, 'vboot', .5]], ja: [[3, 'vflick', .4]], n1: [[11, 'vneedle', .7], [18, 'vstrings', .5], [26, 'vyank', .8]], n2: [[2, 'vstrings', .4], [10, 'vrun', .6], [26, 'vboot', .8]], c: [[6, 'vrun', .5]], u: [[1, 'vstrings', .6]], cc: [[8, 'vflick', .5], [32, 'vneedle', .7], [58, 'vstrings', .7], [104, 'vsnap', .8], [119, 'vslam', .8], [120, 'vburst', .9]], uc: [[2, 'vcurtain', .8], [20, 'vexor_fin', 1], [48, 'vcurtain', .6], [72, 'vstrings', .7], [111, 'vpunch', .7], [127, 'vpunch', .7], [145, 'vboot', .7], [167, 'vpunch', .7], [187, 'vboot', .8], [236, 'vshears', .9], [256, 'vslam', 1], [258, 'vburst', .9], [294, 'vcurtain', .7]] }
   };
 
   /* ---------- trận ---------- */
@@ -42,7 +39,7 @@
     for (const i of [0, 1]) { $('#t' + i).textContent = (o.names && o.names[i]) || TEN[o.ch[i]]; $('#m' + i).src = url('dung-' + o.ch[i]); }
     show(''); document.body.classList.add('dau'); hud(true); say('Chuẩn bị', 900); snd(o.ch[o.me] + '_pick', .9);
   }
-  const mine = () => inp.k | inp.t;
+  const mine = () => inp.k | inp.t | (luot > performance.now() ? 256 : 0);
   function onEv(S, ev) {
     for (const e of ev) {
       const key = S.t + e.k + (e.i == null ? '' : e.i) + (e.m || '') + (e.x | 0); if (seen.has(key)) continue; seen.add(key); if (seen.size > 900) seen.clear();
@@ -53,7 +50,7 @@
         const o = cbo[e.o]; o[0] = performance.now() - o[1] < 1100 ? o[0] + 1 : 1; o[1] = performance.now(); const el = $('#c' + e.o); if (o[0] > 1) { el.textContent = o[0] + ' đòn liên tiếp'; el.classList.remove('hien'); void el.offsetWidth; el.classList.add('hien'); }
         if (navigator.vibrate && e.i === G.me) try { navigator.vibrate(big ? 40 : 14); } catch (_) { }
       } else if (e.k === 'guard') { sparks.push({ ch: S.f[e.o].ch, x: f.x + f.d * 50, y: 200, t: 0, w: .5 }); snd('vsnap', .5); }
-      else if (e.k === 'burst') sparks.push({ ch: e.ch, x: e.x, y: e.y, t: 0, w: .9 });
+      else if (e.k === 'burst') sparks.push({ ch: e.ch, x: e.x, y: e.y, t: 0, w: 1, to: 1 });
       else if (e.k === 'fall') { cam.sh = Math.max(cam.sh, 7); snd('vfall', .5); }
       else if (e.k === 'dash') snd('lwind', .3, 1.2); else if (e.k === 'jump') snd('lwind', .22, 1.4);
       else if (e.k === 'noen' && e.i === G.me) { const b = $('#e' + e.i); b.classList.remove('thieu'); void b.offsetWidth; b.classList.add('thieu'); }
@@ -107,7 +104,7 @@
     if (c) {
       C = V.CIN[A[c.o].ch][c.k]; const a = V.path(C.ap, c.t), v = V.path(C.vp, c.t);
       pos[c.o] = [D.WALL < Math.abs(c.x + c.d * a[0]) ? Math.sign(c.x) * D.WALL : c.x + c.d * a[0], a[1]]; pos[1 - c.o] = [V.cl(c.x + c.d * v[0], -D.WALL - 60, D.WALL + 60), v[1]];
-      P[c.o] = V.seq(C.a, c.t); P[1 - c.o] = V.seq(C.v, c.t); if (c.o === 0 && c.k === 'u' || c.k === 'u') { const s = Math.sin(c.t * .13) * 5; P[1 - c.o] = { ...P[1 - c.o], tB: P[1 - c.o].tB + s, tA: P[1 - c.o].tA - s }; }
+      P[c.o] = V.cinePose(C, 'a', A[c.o].ch, c.t); const q = P[1 - c.o] = V.cinePose(C, 'v', A[1 - c.o].ch, c.t); if (v[1] > 60) q.r = Math.sin(c.t * .13) * 5;   // bị treo thì đung đưa
     } else P = A.map(f => V.poseOf(f, now));
     const mid = (pos[0][0] + pos[1][0]) / 2, gap = Math.abs(pos[0][0] - pos[1][0]), top = Math.max(pos[0][1], pos[1][1]);
     let z = V.cl(1080 / (gap + 420), .86, c ? 1.14 : 1.32); if (top > 180) z = Math.min(z, .98); if (c && c.k === 'u') z = Math.min(z, .92);
@@ -126,21 +123,20 @@
       if (!back) for (const i of ord) {
         const f = A[i], [x, y] = pos[i], fl = pos[1 - i], p = P[i], tr = trail[i];
         g.globalAlpha = .5 * Math.max(.25, 1 - y / 420); if (IM.bong) g.drawImage(IM.bong, x - 95, -14, 190, 30); g.globalAlpha = 1;
-        const vx = c ? 0 : f.vx * f.d, W = V.limbs(f.ch, p, V.cl(vx * 2.1 + Math.sin(now * .003 + i) * 1.6 + (f.vy || 0) * .5, -30, 34), IM);
         const fast = f.st === 'dash' || (f.st === 'atk' && Math.abs(f.vx) > 4) || (c && i === c.o);
         const put = (w, X, Y, dd, al) => { g.save(); g.translate(X, -Y); g.scale(dd, 1); V.body(g, f.ch, w, al); g.restore(); };
         if (fast && tr.length && tr[tr.length - 1] && tr[tr.length - 1].ch === f.ch) { if (tr[2]) put(tr[2].W, tr[2].x, tr[2].y, tr[2].d, .13); if (tr[1]) put(tr[1].W, tr[1].x, tr[1].y, tr[1].d, .24); }
         const bl = f.inv > 0 && !c && f.st !== 'down' && (S.t >> 2 & 1) ? .6 : 1, jit = S.fz > 0 && f.st === 'hit' ? (S.t & 1 ? 4 : -4) : 0;
-        put(W, x + jit, y, c ? (i === c.o ? c.d : -c.d) : f.d, bl); if (!tr.t || now - tr.t > 24) { tr.unshift({ ch: f.ch, W, x, y, d: c ? (i === c.o ? c.d : -c.d) : f.d }); tr.length = Math.min(tr.length, 3); tr.t = now; }
+        put(p, x + jit, y, c ? (i === c.o ? c.d : -c.d) : f.d, bl); if (!tr.t || now - tr.t > 24) { tr.unshift({ ch: f.ch, W: p, x, y, d: c ? (i === c.o ? c.d : -c.d) : f.d }); tr.length = Math.min(tr.length, 3); tr.t = now; }
       }
       for (const i of [0, 1]) {
         const f = A[i];
         if (c && i === c.o) V.fxList(g, V.FX[f.ch][c.k + 'c'], c.t, c.x, c.d, pos[1 - i][0], pos[1 - i][1], back);
-        else if (f.st === 'atk') V.fxList(g, V.FX[f.ch][f.mv], f.t, f.x, f.d, 0, 0, back);
+        else if (f.st === 'atk') V.fxList(g, V.FX[f.ch][f.mv], f.t, f.x, f.d, A[1 - i].x, A[1 - i].y, back, f.hit === 1);
       }
     }
     for (const p of S.pr) { const s = V.SHOT[p.ch], im = IM[s.im[(p.t >> 2) % s.im.length]]; if (!im) continue; const w = s.w * Math.min(1, .5 + p.t / 12), h = w * im.height / im.width; g.save(); g.translate(p.x, -p.y); g.scale(p.v > 0 ? 1 : -1, 1); g.drawImage(im, -w * .62, -h / 2, w, h); g.restore(); }
-    sparks = sparks.filter(s => { s.t += dt; const q = s.t / .3; if (q >= 1) return false; const b = V.BURST[s.ch], im = IM[b.im[Math.min(b.im.length - 1, Math.floor(q * b.im.length))]]; if (im) { const X = s.i >= 0 ? pos[s.i][0] : s.x, Y = s.i >= 0 ? pos[s.i][1] + 185 : s.y, w = b.w * s.w * (.65 + .5 * V.out(q)), h = w * im.height / im.width; g.globalAlpha = Math.min(1, (1 - q) * 2.4); g.drawImage(im, X - w / 2, -Y - h / 2, w, h); g.globalAlpha = 1; } return true; });
+    sparks = sparks.filter(s => { s.t += dt; const q = s.t / .3; if (q >= 1) return false; const b = (s.to && V.BURST_TO[s.ch]) || V.BURST[s.ch], im = IM[b.im[Math.min(b.im.length - 1, Math.floor(q * b.im.length))]]; if (im) { const X = s.i >= 0 ? pos[s.i][0] : s.x, Y = s.i >= 0 ? pos[s.i][1] + 185 : s.y, w = b.w * s.w * (.65 + .5 * V.out(q)), h = w * im.height / im.width; g.globalAlpha = Math.min(1, (1 - q) * 2.4); g.drawImage(im, X - w / 2, -Y - h / 2, w, h); g.globalAlpha = 1; } return true; });
     nums = nums.filter(n => { n.t += dt; const q = n.t / .75; if (q >= 1) return false; const X = n.i >= 0 ? pos[n.i][0] : n.x, Y = Math.min(500 / cam.z, n.i >= 0 ? pos[n.i][1] + 340 : n.y) + 30 * V.out(q); g.globalAlpha = Math.min(1, (1 - q) * 3); g.font = '800 ' + (n.c ? 58 : 38) + 'px "Alegreya SC",serif'; g.textAlign = 'center'; g.lineWidth = 7; g.strokeStyle = '#1a0f22'; g.fillStyle = n.c ? '#ffd873' : '#fff6e2'; g.strokeText(n.n, X, -Y); g.fillText(n.n, X, -Y); g.globalAlpha = 1; return true; });
     g.setTransform(k, 0, 0, k, 0, 0);
     const own = c ? c.o : A[0].st === 'atk' && A[0].mv === 'u' ? 0 : A[1].st === 'atk' && A[1].mv === 'u' ? 1 : -1;
@@ -156,7 +152,7 @@
   function hud(now) {
     const S = G.S; for (const i of [0, 1]) {
       const f = S.f[i], h = f.hp / D.HP; ghost[i] = now === true ? 1 : Math.max(h, ghost[i] - .006); $('#h' + i).style.transform = 'scaleX(' + h.toFixed(4) + ')'; $('#g' + i).style.transform = 'scaleX(' + ghost[i].toFixed(4) + ')';
-      const e = f.en / 100, b = $('#e' + i); b.firstChild.style.transform = 'scaleX(' + e.toFixed(3) + ')'; b.classList.toggle('day', f.en >= 100); if (i === G.me) { $('#bC').classList.toggle('co', f.en >= 40); $('#bX').classList.toggle('co', f.en >= 100); }
+      const b = $('#e' + i); for (let j = 0; j < 3; j++) { const v = Math.max(0, Math.min(1, f.en / D.BAR - j)), o = b.children[j]; o.firstChild.style.transform = 'scaleX(' + v.toFixed(3) + ')'; o.classList.toggle('dd', v >= 1); } b.classList.toggle('day', f.en >= D.EN); if (i === G.me) { $('#bU').classList.toggle('co', f.en >= D.BAR / 2); $('#bC').classList.toggle('co', f.en >= D.BAR); $('#bX').classList.toggle('co', f.en >= D.EN); }
     }
   }
   let sayT = 0; function say(t, ms) { const e = $('#hieu'); e.textContent = t; e.classList.remove('hien'); void e.offsetWidth; e.classList.add('hien'); clearTimeout(sayT); sayT = setTimeout(() => e.classList.remove('hien'), ms); }
@@ -171,7 +167,7 @@
   }
   function finish() {
     const S = G.S, w = S.win === G.me, o = G; G = null; document.body.classList.remove('dau');
-    $('#kq').textContent = w ? 'Chiến thắng' : 'Thất bại'; $('#kq2').textContent = w ? TEN[o.ch[o.me]] + ' còn ' + Math.round(S.f[o.me].hp / 10) + '% máu.' : 'Đối thủ còn ' + Math.round(S.f[1 - o.me].hp / 10) + '% máu. Thử đỡ (↓) khi bị áp sát nhé.';
+    $('#kq').textContent = w ? 'Chiến thắng' : 'Thất bại'; $('#kq2').textContent = w ? TEN[o.ch[o.me]] + ' còn ' + Math.round(S.f[o.me].hp / 10) + '% máu.' : 'Đối thủ còn ' + Math.round(S.f[1 - o.me].hp / 10) + '% máu. Thử đỡ (S hoặc kéo xuống) khi bị áp sát nhé.';
     $('#kqa').src = url('dung-' + o.ch[S.win]); $('#lai').textContent = o.net ? 'Đấu lại (chờ đối thủ)' : 'Đấu lại'; $('#lai').disabled = false; show('ket'); lastO = o;
   }
   let lastO = null;
@@ -215,15 +211,24 @@
   const mu = $('#tieng'), mt = () => { mu.textContent = muted ? 'Bật tiếng' : 'Tắt tiếng'; }; mu.onclick = () => { muted = !muted; try { localStorage.dauMute = muted ? '1' : '0'; } catch (_) { } mt(); }; mt();
 
   /* ---------- nút bấm ---------- */
-  const KEY = { KeyA: 1, ArrowLeft: 1, KeyD: 2, ArrowRight: 2, KeyW: 4, ArrowUp: 4, Space: 4, KeyS: 8, ArrowDown: 8, KeyJ: 16, KeyK: 32, KeyU: 64, KeyI: 128, KeyL: 256, ShiftLeft: 256 };
-  addEventListener('keydown', e => { const k = KEY[e.code]; if (!G || !k || e.target.tagName === 'INPUT') { if (G && e.code === 'Escape') $('#dung').click(); return; } e.preventDefault(); inp.k |= k; });
-  addEventListener('keyup', e => { const k = KEY[e.code]; if (k) inp.k &= ~k; }); addEventListener('blur', () => { inp.k = inp.t = 0; });
+  const KEY = { KeyA: 1, ArrowLeft: 1, KeyD: 2, ArrowRight: 2, KeyW: 4, ArrowUp: 4, Space: 4, KeyS: 8, ArrowDown: 8, KeyJ: 16, KeyU: 32, KeyI: 64, KeyO: 128, KeyL: 256, ShiftLeft: 256 };
+  /* bấm đúp trái/phải = lướt */
+  let dup = [0, 0], luot = 0; const tap = k => { if (k !== 1 && k !== 2) return; const t = performance.now(); if (dup[0] === k && t - dup[1] < 260) { luot = t + 90; dup = [0, 0]; } else dup = [k, t]; };
+  addEventListener('keydown', e => { const k = KEY[e.code]; if (!G || !k || e.target.tagName === 'INPUT') { if (G && e.code === 'Escape') $('#dung').click(); return; } if (e.ctrlKey || e.metaKey || e.altKey) return; e.preventDefault(); if (!e.repeat) tap(k); inp.k |= k; });
+  addEventListener('keyup', e => { const k = KEY[e.code]; if (k) inp.k &= ~k; }); addEventListener('blur', () => { inp.k = inp.t = 0; pts.clear(); num.style.transform = ''; });
   document.addEventListener('visibilitychange', () => { if (document.hidden && G && !G.N && !G.endT) { G.pause = true; show('nghi'); } });
-  const pts = new Map(); const calc = () => { let v = 0; for (const x of pts.values()) v |= x; inp.t = v; document.querySelectorAll('[data-k]').forEach(b => b.classList.toggle('an', !!(v & +b.dataset.k))); };
-  const at = e => { const el = document.elementFromPoint(e.clientX, e.clientY), b = el && el.closest('[data-k]'); return b ? +b.dataset.k : 0; };
-  const pad = $('#nut'); pad.addEventListener('pointerdown', e => { e.preventDefault(); audio(); pts.set(e.pointerId, at(e)); calc(); });
-  pad.addEventListener('pointermove', e => { if (pts.has(e.pointerId)) { const k = at(e), o = pts.get(e.pointerId); if ((o | k) & ~15 && o) return; pts.set(e.pointerId, k); calc(); } });
-  for (const n of ['pointerup', 'pointercancel']) addEventListener(n, e => { if (pts.delete(e.pointerId)) calc(); }); pad.addEventListener('contextmenu', e => e.preventDefault());
+  /* Ngón trái: đặt vào vòng di chuyển rồi trượt, tính theo góc (chéo lên = nhảy tới). Ngón phải: chạm nút, trượt sang nút khác cũng nhận. */
+  const pts = new Map(), pad = $('#nut'), can = $('#can'), num = $('#num');
+  const calc = () => { let v = 0; for (const x of pts.values()) v |= x.v; inp.t = v; document.querySelectorAll('.nb[data-k]').forEach(b => b.classList.toggle('an', !!(v & +b.dataset.k))); can.dataset.h = v & 15; };
+  const huong = (e, o) => {
+    const b = can.getBoundingClientRect(), R = b.width / 2, x = e.clientX - b.left - R, y = e.clientY - b.top - R, l = Math.hypot(x, y), m = Math.min(1, R * .62 / (l || 1)); num.style.transform = 'translate(' + x * m + 'px,' + y * m + 'px)';
+    if (l < R * .2) return 0; const a = Math.atan2(-y, x) * 180 / Math.PI, h = a > -35 && a < 62 ? 2 : a > 118 || a < -145 ? 1 : 0, v = a > 32 && a < 148 ? 4 : a < -35 && a > -145 ? 8 : 0;
+    if (h && !(o & h)) tap(h); return h | v;
+  };
+  const at = e => { const el = document.elementFromPoint(e.clientX, e.clientY), b = el && el.closest('.nb[data-k]'); return b ? +b.dataset.k : 0; };
+  pad.addEventListener('pointerdown', e => { e.preventDefault(); audio(); const mv = !!e.target.closest('#vung'); try { pad.setPointerCapture(e.pointerId); } catch (_) { } pts.set(e.pointerId, { mv, v: mv ? huong(e, 0) : at(e) }); calc(); });
+  pad.addEventListener('pointermove', e => { const o = pts.get(e.pointerId); if (!o) return; o.v = o.mv ? huong(e, o.v) : at(e) || o.v; calc(); });
+  for (const n of ['pointerup', 'pointercancel']) addEventListener(n, e => { const o = pts.get(e.pointerId); if (!o) return; pts.delete(e.pointerId); if (o.mv) num.style.transform = ''; calc(); }); pad.addEventListener('contextmenu', e => e.preventDefault());
 
   /* bóng dưới chân: dùng ảnh vũng mực dẹt có sẵn */
   loadAll.then; const q = new URLSearchParams(location.search);
