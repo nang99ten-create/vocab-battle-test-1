@@ -26,9 +26,9 @@ function bc(r){const files=Object.fromEntries(Object.entries(VOC).map(([k,v])=>[
 // Từ của trận: {w: từ, r: cách đọc, m: nghĩa, s: chữ để máy đọc, lang}
 function pool(r){const c=r.cfg;
   if(c.loai==='np')return HOC.np(c.set)[c.les[0]].flatMap(g=>g.c.flatMap(()=>[0,0])); // ngữ pháp: chỉ cần số câu
-  if(c.set&&HOC.co(c.set)){const B=HOC.lay(c.set),lang=c.set.slice(0,2),L=c.les.filter(i=>B[i]);
-    if(r.pk!==c.set+L){r.pk=c.set+L;const seen=new Set();r.pw=[];
-      for(const b of(L.length?L.map(i=>B[i]):B))for(const w of b.w)if(!seen.has(w[0]+w[2])){seen.add(w[0]+w[2]);r.pw.push({w:w[0],r:w[1],m:w[2],s:w[3]||(lang==='ja'&&w[1]?w[1]:w[0]),lang})}}
+  if(c.set&&HOC.co(c.set)){const B=HOC.lay(c.set),lang=c.set.slice(0,2),L=c.les.filter(i=>B[i]),ds=c.ds?new Set(c.ds.match(/.{4}/g)):null; // ds: chỉ đấu với các từ vừa tự học
+    if(r.pk!==c.set+L+(c.ds||'')){r.pk=c.set+L+(c.ds||'');const seen=new Set();r.pw=[];
+      for(const b of(L.length&&!ds?L.map(i=>B[i]):B))for(const w of b.w)if(!seen.has(w[0]+w[2])&&(!ds||ds.has(V.ma(w[0],w[2])))){seen.add(w[0]+w[2]);r.pw.push({w:w[0],r:w[1],m:w[2],s:w[3]||(lang==='ja'&&w[1]?w[1]:w[0]),lang})}}
     return r.pw}
   r.pk='';return(VOC[c.file]||[]).map(w=>({w:w[1],r:'',m:w[0],s:w[1],lang:'en'}))}
 function build(r){if(r.cfg.loai==='np')return HOC.deNP(r.cfg.set,r.cfg.les[0]);
@@ -100,7 +100,7 @@ const onConnection=s=>{
     let les=set?[...new Set((Array.isArray(c.les)?c.les:set===o.set?o.les:[0]).filter(i=>Number.isInteger(i)&&i>=0&&i<nb))].sort((a,b)=>a-b):[];
     if(loai==='np')les=[les.length?les[0]:0]; // ngữ pháp: mỗi lần 1 bài, số câu do bài quyết định
     const nn=!set||set.startsWith('en');
-    r.cfg={n:clamp(c.n,3,200,20),secs:clamp(c.secs,5,90,20),hp:clamp(c.hp,20,1000,100),dmg:clamp(c.dmg,1,50,1),map:['duel','sakura'].includes(c.map)?c.map:'duel',dir:['vi','en','mix'].includes(c.dir)?c.dir:'vi',file:f,loai,set,les,
+    r.cfg={n:clamp(c.n,3,200,20),secs:clamp(c.secs,5,90,20),hp:clamp(c.hp,20,1000,100),dmg:clamp(c.dmg,1,50,1),map:['duel','sakura'].includes(c.map)?c.map:'duel',dir:['vi','en','mix'].includes(c.dir)?c.dir:'vi',file:f,loai,set,les,ds:set&&loai==='tv'&&typeof c.ds==='string'&&/^([\w-]{4}){4,80}$/.test(c.ds)?c.ds:'',
       kieu:loai==='np'?'read':nn?'type':['type','listen','read'].includes(c.kieu)?c.kieu:o.kieu,doc:['kanji','both'].includes(c.doc)?c.doc:o.doc};
     r.p.forEach(x=>x.hp=r.cfg.hp);bc(r)});
   s.on('pick',({ch})=>{const r=R[s.rc];if(!r||r.state!=='lobby')return;const p=r.p.find(x=>x.id===s.id);if(p){p.ch=clamp(ch,0,MAX_CHARS-1,0);bc(r)}});

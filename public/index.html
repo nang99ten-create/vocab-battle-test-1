@@ -197,9 +197,10 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
     <p id="capn"></p><div class="xp"><i id="xpb"></i></div><p id="xpt"></p></div>
    <dl class="so3"><div><dt>Từ đã thuộc</dt><dd id="stu">0</dd></div><div><dt id="sptn">Hoàn thành</dt><dd id="spt">0%</dd></div><div><dt>Sao</dt><dd id="ssao">0</dd></div></dl></section>
   <button class="nut chinh" id="join">Vào phòng</button>
+  <section class="the tuhoc" aria-label="Tự học"><div><h2>Tự học</h2><p id="thtt">Mỗi ngày một ít từ và ngữ pháp, máy nhắc ôn đúng lúc sắp quên.</p><ul id="thsl" hidden></ul></div><button class="nut chinh" id="thmo">Học hôm nay</button></section>
   <div class="cua">
    <article class="cuaso tv"><img src="/sprites/nha/tu-vung.webp?v=2" alt="" width="758" height="857"><div><h2>Đấu từ vựng</h2><p>Trả lời đúng và nhanh hơn thì được ra chiêu.</p>
-    <div class="hang"><button class="nut chinh" id="solo">Chơi với máy</button><button class="nut" id="create">Đấu với bạn</button></div></div></article>
+    <div class="hang"><button class="nut" id="solo">Chơi với máy</button><button class="nut" id="create">Đấu với bạn</button></div></div></article>
    <article class="cuaso dk"><img src="/sprites/dau/dung-levi.webp" alt="" class="a" width="320" height="496"><img src="/sprites/dau/dung-vexor.webp" alt="" class="b" width="349" height="640"><div><h2>Đối kháng</h2><p>Đánh trực tiếp. Bản thử: Levi đấu Vexor.</p>
     <div class="hang"><a class="nut chinh" href="/doi-khang.html">Vào sân đấu</a></div></div></article>
   </div>
@@ -252,6 +253,12 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
   <label for="fm">Bản đồ</label><select class="cf" id="fm"><option value="duel">Quyết Đấu</option><option value="sakura">Đêm Trăng Anh Đào</option></select>
   <details class="them"><summary>Luật chơi</summary><p class="sub">Ai đúng và nhanh hơn sẽ gây sát thương bằng số giây chênh lệch, trả lời sai tính 0 giây. Đúng liên tiếp 3 câu thì ra liên kích, sát thương nhân 3. Đúng liên tiếp 5 câu thì tiến hóa, sát thương nhân 1,25.</p></details></div>
   <div class="batdau" id="batdau"><div id="wait"></div><button type="button" class="nut" id="toi"></button><button class="nut chinh" id="go">Bắt đầu</button></div></div>
+
+ <div id="th" class="card hidden"><div class="dautrang"><h1 id="tht">Tự học</h1><button class="nut" id="thve">Quay về</button></div>
+  <p class="nho" id="thdb" role="status"></p>
+  <nav id="thtab" class="chia" aria-label="Tự học"><button type="button" data-v="nay">Hôm nay</button><button type="button" data-v="so">Sổ từ</button><button type="button" data-v="loi">Sổ lỗi</button><button type="button" data-v="tke">Thống kê</button></nav>
+  <div id="thv"></div></div>
+ <dialog class="infod" id="dTh"><button class="x" aria-label="Đóng">✕</button><div id="dThn"></div></dialog>
 
  <div id="on" class="card hidden"><div class="dautrang"><h1 id="ont">Ôn tập</h1><button class="nut" id="onve">Quay về</button></div>
   <div id="onchon">
@@ -459,7 +466,7 @@ S.on('connect',()=>{const code=room&&room.code!=='train'?room.code:(want&&sessio
 S.on('rejoinFail',()=>{if(!room&&want&&sessionStorage.vbroom===want&&!S._again){S._again=1;return setTimeout(()=>S.emit('rejoin',{code:want,tok:TOK}),1500)}if(room&&room.code!=='train'&&room.state!=='lobby'){room=null;show('home');homeScene();alert('Bạn mất kết nối quá lâu nên trận đấu đã kết thúc.')}});
 S.on('peerOff',v=>{const m=$('#msg');if(m)m.textContent=v?'⚠️ Đối thủ mất kết nối, đang chờ quay lại (tối đa 20 giây)…':''});
 S.on('err',m=>alert(m));
-function show(id){['home','lobby','game','end','tpick','train','on'].forEach(x=>$('#'+x).classList.toggle('hidden',x!==id))}
+function show(id){['home','lobby','game','end','tpick','train','on','th'].forEach(x=>$('#'+x).classList.toggle('hidden',x!==id))}
 function setHp(i,v,m){const e=$('#h'+i);e.style.width=Math.max(0,v/m*100)+'%';e.classList.toggle('low',v/m<.3);$('#t'+i).textContent=v+' / '+m}
 function reset(){try{stopClips()}catch(e){}abortFin();document.querySelectorAll('.in').forEach(e=>{e.style.visibility='';e.style.opacity='';if(e._vn){e._vn.cancel();e._vn=null}});document.querySelectorAll('#fx img').forEach(e=>e.remove());['#c0','#c1','#cam'].forEach(s=>$(s).getAnimations({subtree:true}).forEach(a=>{if(!(window.CSSAnimation&&a instanceof CSSAnimation))a.cancel()}));document.querySelectorAll('.dz-clock,.yt-floor,.tt-floor').forEach(e=>e.remove());['#c0','#c1'].forEach(s=>{const e=$(s);e.classList.remove('down');e.style.opacity='';const n=e.querySelector('.in');if(n){n.style.filter='';n.style.opacity='';n.style.visibility=''}});document.body.classList.remove('slow','ult');['#c0','#c1'].forEach(x=>$(x).classList.remove('cast','charge'));$('#c1').classList.remove('charge')}
 S.on('room',r=>{
@@ -477,7 +484,7 @@ S.on('room',r=>{
   }
 });
 $('#cheplink').onclick=async e=>{const b=e.currentTarget,u=$('#lnk').value;try{if(navigator.share&&matchMedia('(pointer:coarse)').matches)await navigator.share({title:'Đấu Trí Từ Vựng',url:u});else{await navigator.clipboard.writeText(u);b.textContent='Đã chép'}}catch(x){if(x&&x.name!=='AbortError')prompt('Chép link này gửi bạn bè:',u)}setTimeout(()=>{b.textContent='Chép link mời'},1800)};
-const guiCfg=x=>S.emit('cfg',{n:$('#fn').value,secs:$('#fs').value,hp:$('#fh').value,dmg:$('#fd').value,file:$('#ff').value,map:$('#fm').value,set:room.cfg.set,loai:room.cfg.loai,les:room.cfg.les,kieu:room.cfg.kieu,doc:room.cfg.doc,...x});
+const guiCfg=x=>S.emit('cfg',{n:$('#fn').value,secs:$('#fs').value,hp:$('#fh').value,dmg:$('#fd').value,file:$('#ff').value,map:$('#fm').value,set:room.cfg.set,loai:room.cfg.loai,les:room.cfg.les,ds:room.cfg.ds||'',kieu:room.cfg.kieu,doc:room.cfg.doc,...x});
 document.querySelectorAll('.cf').forEach(e=>e.onchange=()=>guiCfg());
 $('#go').onclick=()=>{ac();S.emit('start')};$('#again').onclick=()=>S.emit('again');
 // ===== lượt chơi =====
@@ -3063,7 +3070,7 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-<script src="/nha.js"></script><script src="/on-tap.js"></script>
+<script src="/nha.js"></script><script src="/on-tap.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script>
 <script>/* gỡ bộ giữ ảnh (sw.js) đã cài trên máy người chơi hôm 21/12: ảnh lại do Render gửi như trước */
 if('serviceWorker'in navigator)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
 /* ?perf: bảng đo độ mượt (khung hình chậm, ảnh phải tải mạng) - bấm một chiêu là đo lại từ đầu */

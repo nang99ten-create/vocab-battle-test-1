@@ -28,15 +28,15 @@
   // đúng lần 1: ghi nhớ tạm; đúng lần 2: đã thuộc; sai thì lùi 1 bậc
   function ghiTu(set, h, dung) { const T = hs.tu[set] = hs.tu[set] || { a: '', b: '' }, co = s => { for (let i = 0; i < s.length; i += 4) if (s.slice(i, i + 4) === h) return i; return -1; }, bo = k => { const i = co(T[k]); if (i < 0) return false; T[k] = T[k].slice(0, i) + T[k].slice(i + 4); return true; }; if (dung) { if (co(T.b) >= 0) return 0; if (bo('a')) { T.b += h; return 1; } T.a += h; return 0; } if (bo('b')) { T.a += h; return -1; } bo('a'); return 0; }
   const NV2 = [['thuoc', 5, 'Thuộc thêm 5 từ', 40], ['bai', 1, 'Đạt 2 sao ở một bài', 40], ['np', 1, 'Chơi 1 trận ngữ pháp', 30], ['on', 1, 'Làm xong 1 đề ôn tập', 50]], NV3 = [['tran', 2, 'Chơi 2 trận từ vựng', 20], ['thang', 1, 'Thắng 1 trận', 30]];
-  const nhiemVu = () => { const n = Math.floor(Date.parse(homNay()) / 864e5); return [['dung', 20, 'Trả lời đúng 20 câu', 30], NV2[n % NV2.length], NV3[n % NV3.length]]; };
+  const nhiemVu = () => { const n = Math.floor(Date.parse(homNay()) / 864e5); const x = [...NV2, ...NV3]; return [['th', 1, 'Học xong bài tự học hôm nay', 50], ['dung', 20, 'Trả lời đúng 20 câu', 30], x[n % x.length]]; };
   const nvNay = () => { if (!hs.nv || hs.nv.d !== homNay()) hs.nv = { d: homNay(), xong: 0 }; return hs.nv; };
   function tang(o) { const v = nvNay(), xong = []; for (const k in o) v[k] = (v[k] || 0) + Math.max(0, o[k]); nhiemVu().forEach(([k, n, t, p], i) => { if ((v[k] || 0) >= n && !(v.xong & (1 << i))) { v.xong |= 1 << i; hs.diem += p; xong.push(t + ' (+' + p + ' điểm)'); } }); return xong; }
   const MAT = ['Naruto', 'Sasuke', 'Hùng HUST', 'Luffy', 'Bác Sĩ Duy', 'Eren', 'Lux Slight', 'Mặc Dạ', 'Selina', 'Yeti Hydrosmind', 'Nyxaria', 'Voltra', 'Richter', 'Ariael', 'Amanzo', 'Zhalech', 'Hurri Kaine', 'Levi Hydrosmind', 'Caelor', 'Cinder Magma', 'Vexor', 'Volhaad', 'Steelwie'];
   const mat = (e, i) => { e.style.backgroundPosition = i / (MAT.length - 1) * 100 + '% 0'; }, avNay = () => (hs.av > 0 && hs.av <= MAT.length ? hs.av - 1 : 17);
   function veNguoi() {
-    const n = nguoi(), i = avNay(), g = document.querySelector('#picks .pk[data-i="' + CHS.findIndex(c => c.n === MAT[i]) + '"] img'), c = cap((doc('vbcuoi', null) || {}).set) || (KHO && KHO[0]), u = g && g.getAttribute('src');
+    const n = nguoi(), i = avNay(), g = document.querySelector('#picks .pk[data-i="' + CHS.findIndex(c => c.n === MAT[i]) + '"] img'), c = cap(doc('thc:' + (tk || '~khach'), '')) || cap((doc('vbcuoi', null) || {}).set) || (KHO && KHO[0]), u = g && g.getAttribute('src');
     mat($('#mat'), i); if (u && $('#nvimg').getAttribute('src') !== u) $('#nvimg').src = u; $('#capn').textContent = 'Cấp ' + n.c + ', ' + n.ten; $('#xpb').style.width = (n.x - n.a) / (n.b - n.a) * 100 + '%'; $('#xpt').textContent = 'Còn ' + (n.b - n.x) + ' điểm nữa lên cấp ' + (n.c + 1);
-    $('#stu').textContent = tongThuoc().toLocaleString('vi'); $('#ssao').textContent = tongSao(); if (c) { const t = c.bai.reduce((a, b) => a + b[1], 0); $('#sptn').textContent = 'Hoàn thành ' + c.ten; $('#spt').textContent = phan(thuoc(c.k), t); }
+    $('#stu').textContent = tongThuoc().toLocaleString('vi'); $('#ssao').textContent = tongSao(); if (c) { const t = c.bai.reduce((a, b) => a + b[1], 0); $('#sptn').textContent = 'Xong ' + c.ten; $('#spt').textContent = phan(thuoc(c.k), t); }
     const v = nvNay(), N = $('#nv'); N.textContent = ''; nhiemVu().forEach(([k, m, t, p], j) => { const d = Math.min(m, v[k] || 0), x = v.xong & (1 << j), l = el('li', x ? 'xong' : ''), b = el('div', 'tien'), s = el('i'); s.style.width = (x ? 1 : d / m) * 100 + '%'; b.append(s); l.append(el('span', '', t), el('b', '', x ? 'Xong' : '+' + p + ' điểm'), b, el('small', '', (x ? m : d) + '/' + m)); N.append(l); });
   }
   const phan = (a, b) => { const p = b ? a / b * 100 : 0; return (p > 0 && p < 10 ? p.toFixed(1).replace('.', ',') : Math.floor(p)) + '%'; };
@@ -78,9 +78,10 @@
     const cho = setTimeout(() => { xong(); l.textContent = 'Mạng chậm quá, thử lại nhé.'; }, 12000);
     S.emit(moi ? 'tk:dangky' : 'tk:vao', moi ? { u, k, khach: { ...khach, ten: $('#nm').value.trim() } } : { u, k }, x => {
       xong(); if (!x || !x.ok) { l.textContent = (x && x.loi) || 'Chưa được, thử lại nhé.'; return; }
-      if (moi) { khach = TRONG(); ghi('vbhs', null); } ghi('vbtk', x.tok); $('#tkp').value = ''; nhan(x); $('#dTk').close();
+      if (moi) { khach = TRONG(); ghi('vbhs', null); } ghi('vbtk', x.tok); $('#tkp').value = ''; nhan(x); $('#dTk').close(); nhapKhach();
     });
   };
+  const nhapKhach = () => { if (window.__th) window.__th.hoiGop(); };
   $('#tkra').onclick = () => { S.emit('tk:ra', { tok: doc('vbtk', '') }, () => { }); het(); $('#dTk').close(); };
   $('#tkxoa').onclick = () => { $('#tkxf').hidden = false; $('#tkxp').focus(); };
   $('#tkxf').onsubmit = async e => { e.preventDefault(); const k = await khoa(tk, $('#tkxp').value); S.emit('tk:xoa', { k }, x => { $('#tkxp').value = ''; if (x && x.ok) { het(); $('#dTk').close(); } else $('#tkxl').textContent = (x && x.loi) || 'Chưa xóa được, thử lại nhé.'; }); };
@@ -98,13 +99,13 @@
   const layMa = k => { if (MB[k]) return MB[k]; MB[k] = []; S.emit('kho:bai', { set: k }, x => { MB[k] = x || []; veBai = ''; vePhong(room); }); return MB[k]; };
   const saoChu = n => { const e = el('em', 'sao'); e.setAttribute('aria-label', n + ' trên 3 sao'); e.append(el('span', '', '★'.repeat(n)), '★'.repeat(3 - n)); return e; };
   const daySau = c => { const ng = c.set ? c.set.slice(0, 2) : ''; if (!ng) return ['ng', 'ff', 'xong']; const np = c.loai === 'np', L = ['ng', 'cap', 'nd', 'bai']; if (ng !== 'en') { if (!np) L.push('kieu'); if (np || c.kieu !== 'listen') L.push('doc'); } return [...L, 'xong']; };
-  const gui = x => { room.cfg = { ...room.cfg, ...x }; guiCfg(x); };
+  const gui = x => { if (('les' in x || 'set' in x) && !('ds' in x)) x.ds = ''; room.cfg = { ...room.cfg, ...x }; guiCfg(x); };
   const sang = (b, x) => { if (x) gui(x); const L = daySau(room.cfg); mo = L[L.indexOf(b) + 1] || 'xong'; if (mo === 'xong') tab = 2; vePhong(room); scrollTo(0, 0); };
   document.querySelectorAll('#ba button').forEach(b => { b.onclick = () => { tab = +b.dataset.t; vePhong(room); scrollTo(0, 0); }; });
   $('#toi').onclick = () => { tab = tab === 1 ? 2 : 3; vePhong(room); scrollTo(0, 0); };
   BC.forEach(b => { b.firstElementChild.onclick = () => { mo = b.dataset.b; vePhong(room); }; });
   document.querySelectorAll('#buoc .tiep').forEach(b => { b.onclick = () => sang(b.closest('.bc').dataset.b); });
-  const tenBai = c => { const C = cap(c.set), np = c.loai === 'np'; if (!C) return ''; if (np) return 'Bài ' + (c.les[0] + 1) + ' (' + C.np[c.les[0]][1] + ' câu)'; if (!c.les.length) return 'cả cấp độ'; return c.les.length > 2 ? c.les.length + ' bài' : c.les.map(i => 'Bài ' + (i + 1) + ' ' + C.bai[i][0]).join(', '); };
+  const tenBai = c => { const C = cap(c.set), np = c.loai === 'np'; if (!C) return ''; if (c.ds) return 'Từ vừa học (' + c.ds.length / 4 + ' từ)'; if (np) return 'Bài ' + (c.les[0] + 1) + ' (' + C.np[c.les[0]][1] + ' câu)'; if (!c.les.length) return 'cả cấp độ'; return c.les.length > 2 ? c.les.length + ' bài' : c.les.map(i => 'Bài ' + (i + 1) + ' ' + C.bai[i][0]).join(', '); };
   const tenDoc = c => (c.doc === 'both' ? (c.set.startsWith('ja') ? 'Kanji kèm Hiragana' : 'Chữ Hán kèm pinyin') : c.set.startsWith('ja') ? 'Chỉ Kanji' : 'Chỉ chữ Hán');
   function vePhong(r) {
     if (!r || r.code === 'train' || r.state !== 'lobby' || !KHO) return; const c = r.cfg, ng = c.set ? c.set.slice(0, 2) : '', C = cap(c.set), h = r.me === 0, solo = r.players.some(p => p.bot), np = c.loai === 'np';
@@ -122,11 +123,11 @@
       const N = $('#ng'); N.textContent = ''; for (const k of ['en', 'zh', 'ja', '']) { if (k ? !KHO.some(x => x.k.startsWith(k)) : !Object.keys(r.files).length) continue; const b = nut(NG[k], false, () => sang('ng', k ? { set: (nho(k) && cap(nho(k)[0]) || KHO.find(x => x.k.startsWith(k))).k, les: [0], loai: 'tv' } : { set: '', les: [], loai: 'tv' })); b.append(el('small', '', { en: 'TOEIC 1 đến 6', zh: 'HSK 1 đến 6', ja: 'JLPT N5 đến N1', '': 'Từ trong thư mục data' }[k])); N.append(b); }
       const cu = doc('vbcuoi', null), ht = $('#hoctiep'), D = cu && cap(cu.set), ok = D && (cu.les || []).every(i => (cu.loai === 'np' ? D.np : D.bai)[i]); ht.hidden = !ok; if (ok) { ht.textContent = 'Như lần trước: ' + D.ten + ', ' + (cu.loai === 'np' ? 'ngữ pháp, ' : 'từ vựng, ') + tenBai(cu); ht.onclick = () => { gui(cu); mo = 'xong'; tab = 2; vePhong(room); }; }
     }
-    if (mo === 'cap') { const P = $('#cap'); P.textContent = ''; for (const x of KHO.filter(x => x.k.startsWith(ng))) { const b = nut(x.ten, false, () => { nho(ng, [x.k]); sang('cap', { set: x.k, les: [0], loai: 'tv' }); }); b.append(el('small', '', x.ghi), el('small', 'pt', 'thuộc ' + phan(thuoc(x.k), x.bai.reduce((a, y) => a + y[1], 0)))); P.append(b); } }
+    if (mo === 'cap') { const P = $('#cap'); P.textContent = ''; for (const x of KHO.filter(x => x.k.startsWith(ng))) { const b = nut(x.ten, false, () => { nho(ng, [x.k]); sang('cap', { set: x.k, les: [0], loai: 'tv' }); }); b.append(el('small', '', x.ghi), el('small', 'tdo', 'thuộc ' + phan(thuoc(x.k), x.bai.reduce((a, y) => a + y[1], 0)))); P.append(b); } }
     if (mo === 'nd') {
       const P = $('#nd'); P.textContent = ''; const tu = C.bai.reduce((a, x) => a + x[1], 0), nn = C.np.reduce((a, x) => a + x[2], 0);
-      const a = nut('Từ vựng', false, () => sang('nd', { loai: 'tv', les: [baiTiep(C.k, C.bai)] })); a.append(el('small', '', tu.toLocaleString('vi') + ' từ, ' + C.bai.length + ' chủ đề'), el('small', 'pt', 'Đã thuộc ' + thuoc(C.k) + ' từ (' + phan(thuoc(C.k), tu) + ')')); P.append(a);
-      if (nn) { const b = nut('Ngữ pháp', false, () => sang('nd', { loai: 'np', les: [baiTiep('np-' + C.k, C.np)] })); const xg = Object.values(hs.hoc['np-' + C.k] || {}).filter(p => p >= 60).length; b.append(el('small', '', nn + ' ngữ pháp, ' + C.np.length + ' bài'), el('small', 'pt', 'Xong ' + xg + '/' + C.np.length + ' bài')); P.append(b); }
+      const a = nut('Từ vựng', false, () => sang('nd', { loai: 'tv', les: [baiTiep(C.k, C.bai)] })); a.append(el('small', '', tu.toLocaleString('vi') + ' từ, ' + C.bai.length + ' chủ đề'), el('small', 'tdo', 'Đã thuộc ' + thuoc(C.k) + ' từ (' + phan(thuoc(C.k), tu) + ')')); P.append(a);
+      if (nn) { const b = nut('Ngữ pháp', false, () => sang('nd', { loai: 'np', les: [baiTiep('np-' + C.k, C.np)] })); const xg = Object.values(hs.hoc['np-' + C.k] || {}).filter(p => p >= 60).length; b.append(el('small', '', nn + ' ngữ pháp, ' + C.np.length + ' bài'), el('small', 'tdo', 'Xong ' + xg + '/' + C.np.length + ' bài')); P.append(b); }
     }
     if (mo === 'bai') {
       const M = np ? C.np : C.bai, D = hs.hoc[(np ? 'np-' : '') + C.k] || {}, B = $('#bai'), les = c.les.length ? c.les : null, key = C.k + c.loai + tk + JSON.stringify(D) + thuoc(C.k), MA = np ? [] : layMa(C.k), TB = (hs.tu[C.k] || {}).b || '', biet = new Set(TB.match(/.{4}/g) || []);
@@ -154,7 +155,7 @@
   /* ---------- kết quả trận: ghi tiến độ, liệt kê từ cần ôn ---------- */
   let T = null;
   S.on('q', q => { if (q.i === 0 || !T) T = { d: 0, n: 0, sai: [] }; if (q.i === 0 && chu() && room.cfg.set) { const { set, les, loai, kieu, doc: d } = room.cfg; ghi('vbcuoi', { set, les, loai, kieu, doc: d }); } });
-  S.on('res', r => { if (!T) T = { d: 0, n: 0, sai: [] }; T.n++; if (r.ok[me]) T.d++; else T.sai.push(r); if (r.h && room && room.cfg.set) T.th = (T.th || 0) + ghiTu(room.cfg.set, r.h, r.ok[me]); });
+  S.on('res', r => { if (!T) T = { d: 0, n: 0, sai: [] }; T.n++; if (r.ok[me]) T.d++; else T.sai.push(r); if (r.h && !r.ok[me] && window.__th && room.cfg.set) window.__th.saiDau(room.cfg.set, r, me); if (r.h && room && room.cfg.set) T.th = (T.th || 0) + ghiTu(room.cfg.set, r.h, r.ok[me]); });
   S.on('end', r => {
     const t = T || { d: 0, n: 0, sai: [] }, c = room && room.cfg; T = null; const o = $('#onlai'); o.textContent = ''; if (!c) return;
     const win = r.w >= 0 && (r.wid ? r.wid === S.id : r.w === me);
@@ -166,8 +167,10 @@
     }
     if (t.sai.length) { o.append(el('h2', '', c.loai === 'np' ? 'Câu cần ôn lại' : 'Từ cần ôn lại')); const u = el('ul'); for (const x of t.sai) { const l = el('li'), d = el('div'), b = el('b', '', x.w); b.lang = x.lang || 'en'; if (x.f) veCau(b, x.f); d.append(b, el('span', '', x.lang === 'en' && x.r ? '/' + x.r + '/' : x.r || ''), el('i', '', x.m), el('small', '', { saigo: 'gõ sai', chuago: 'chưa gõ kịp', saichon: 'chọn sai', chuachon: 'chưa kịp chọn' }[(x.kq || [])[me]] || '')); const n = el('button', 'nut', 'Nghe'); n.onclick = () => docTu(x); l.append(d); if (x.dang !== 'dung') l.append(n); u.append(l); } o.append(u); }
   });
+  let sauPhong = null; S.on('room', r => { if (sauPhong && r.me === 0 && r.state === 'lobby') { const x = sauPhong; sauPhong = null; mo = 'xong'; tab = 2; phong = r.code; gui(x); vePhong(room); } });
+  const dauVoi = (x, ban) => { sauPhong = x; $(ban ? '#create' : '#solo').click(); };
   $('#venha').onclick = () => $('#leave').click();
   const m = $('#leave').onclick; $('#leave').onclick = e => { m(e); scrollTo(0, 0); ve(); };
   ve(); setInterval(() => { if (document.body.classList.contains('onha')) ve(); }, 60000);
-  window.__nha = { tang, sao, saoChu, phan, ghiTu, thuoc, nguoi, el, doc, ghi, nut, luu, diemDanh, ve, NG, get KHO() { return KHO; }, get hs() { return hs; }, get tk() { return tk; } };
+  window.__nha = { dauVoi, cap, tang, sao, saoChu, phan, ghiTu, thuoc, nguoi, el, doc, ghi, nut, luu, diemDanh, ve, NG, get KHO() { return KHO; }, get hs() { return hs; }, get tk() { return tk; } };
 })();

@@ -3,6 +3,7 @@
  * máy chủ băm thêm lần nữa với muối ngẫu nhiên rồi mới lưu. Phiên đăng nhập là mã ngẫu nhiên, máy chủ chỉ giữ bản băm.
  * kho: { lay(u), luu(u, dòng), phien(h), themPhien(h, u, hết hạn), xoaPhien(h) } -> xem khoFile() dưới đây và khoSql() trong worker. */
 'use strict';
+const TH = require('./public/tu-hoc');
 const C = globalThis.crypto || require('node:crypto').webcrypto, NGAY = 864e5, HAN = 90 * NGAY;
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
 const ngau = n => hex(C.getRandomValues(new Uint8Array(n)));
@@ -25,7 +26,7 @@ function loc(d, days) {
   o.tu = {}; const S = v => (typeof v === 'string' && v.length <= 16000 && v.length % 4 === 0 && /^[\w-]*$/.test(v) ? v : '');
   if (d.tu && typeof d.tu === 'object') for (const k of Object.keys(d.tu).slice(0, 24)) if (/^(en|zh|ja)-[a-z0-9]{1,3}$/.test(k) && d.tu[k]) o.tu[k] = { a: S(d.tu[k].a), b: S(d.tu[k].b) };
   o.av = so(d.av, 99); o.diem = so(d.diem);                      // ảnh đại diện, điểm thưởng nhiệm vụ
-  o.nv = {}; if (d.nv && /^\d{4}-\d\d-\d\d$/.test(d.nv.d)) { o.nv.d = d.nv.d; for (const k of ['dung', 'tran', 'thang', 'bai', 'np', 'on', 'thuoc', 'xong']) o.nv[k] = so(d.nv[k], 9999); }
+  o.nv = {}; if (d.nv && /^\d{4}-\d\d-\d\d$/.test(d.nv.d)) { o.nv.d = d.nv.d; for (const k of ['dung', 'tran', 'thang', 'bai', 'np', 'on', 'thuoc', 'th', 'xong']) o.nv[k] = so(d.nv[k], 9999); }
   const nay = homNay(); o.ngay = [...new Set((Array.isArray(days) ? days : []).filter(x => typeof x === 'string' && /^\d{4}-\d\d-\d\d$/.test(x) && x <= nay))].sort().slice(-400);
   return o;
 }
@@ -54,6 +55,11 @@ function makeTaiKhoan(kho) {
     // lưu tiến độ. Ngày điểm danh do máy chủ giữ, máy người chơi không tự sửa được
     on('tk:luu', async d => { const r = s.tk && kho.lay(s.tk); if (!r) return { het: 1 }; r.d = loc(d.d, r.d.ngay); kho.luu(s.tk, r); return ra(s.tk, r.d); });
     on('tk:diemdanh', async () => { const r = s.tk && kho.lay(s.tk); if (!r) return { het: 1 }; const x = loc(r.d, [...r.d.ngay, homNay()]); x.ky = Math.max(x.ky, chuoi(x.ngay)); r.d = x; kho.luu(s.tk, r); return ra(s.tk, x); });
+    // tự học: mỗi tài khoản, mỗi cấp độ một bản tiến độ. Người chơi chỉ gửi sự kiện, máy chủ tự tính lịch ôn; sự kiện gửi trùng chỉ tính một lần
+    const bo = d => (/^(en|zh|ja)-[a-z0-9]{1,3}$/.test(d.set) && TH.THANG[d.set] ? d.set : null), phut = () => Math.floor(Date.now() / 6e4);
+    on('th:lay', async d => { const k = bo(d); if (!s.tk || !kho.lay(s.tk) || !k) return { het: 1 }; return { ok: 1, s: kho.hoc(s.tk, k) }; });
+    on('th:gui', async d => { const k = bo(d); if (!s.tk || !kho.lay(s.tk) || !k) return { het: 1 }; const T = kho.hoc(s.tk, k) || TH.moi(k), n = phut(), nhan = []; for (const e of (Array.isArray(d.ev) ? d.ev : []).slice(0, 200)) { const x = TH.sach(e, n); if (e && typeof e.id === 'string') nhan.push(e.id); if (x) TH.ap(T, x); } kho.luuHoc(s.tk, k, T); return { ok: 1, nhan, rev: T.rev, s: d.rev === T.rev ? undefined : T }; });
+    on('th:gop', async d => { const k = bo(d); if (!s.tk || !kho.lay(s.tk) || !k) return { het: 1 }; const T = TH.gop(kho.hoc(s.tk, k) || TH.moi(k), d.s, phut()); kho.luuHoc(s.tk, k, T); return { ok: 1, s: T }; });
     on('tk:xoa', async d => { const r = s.tk && kho.lay(s.tk); if (!r) return { het: 1 }; if (chan('u' + s.tk, 10)) return { loi: 'Thử quá nhiều lần, đợi 10 phút nhé.' }; if (!kOk(d) || !bang(await bam(r.m + d.k), r.h)) return { loi: 'Mật khẩu chưa đúng.' }; kho.xoa(s.tk); s.tk = null; return { ok: 1 }; });
   }
   return { onConnection };
@@ -63,6 +69,6 @@ function khoFile(fs, file) {
   let D = { tk: {}, ph: {} }, hen = null; try { D = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') { try { fs.copyFileSync(file, file + '.hong'); } catch (_) { /* bỏ qua */ } } }
   const ghi = () => { hen = null; try { fs.writeFileSync(file + '.tam', JSON.stringify(D), { mode: 0o600 }); fs.renameSync(file + '.tam', file); } catch (e) { console.log('không ghi được tài khoản:', e.message); } }, g = () => { hen = hen || setTimeout(ghi, 300); };
   const co = (o, k) => (Object.prototype.hasOwnProperty.call(o, k) ? o[k] : null);
-  return { lay: u => { const r = co(D.tk, u); return r && JSON.parse(JSON.stringify(r)); }, luu: (u, r) => { D.tk[u] = r; g(); }, phien: h => co(D.ph, h), themPhien: (h, u, han) => { const n = Date.now(); for (const k in D.ph) if (D.ph[k].han < n) delete D.ph[k]; D.ph[h] = { u, han }; g(); }, xoaPhien: h => { delete D.ph[h]; g(); }, xoa: u => { delete D.tk[u]; for (const k in D.ph) if (D.ph[k].u === u) delete D.ph[k]; g(); } };
+  return { lay: u => { const r = co(D.tk, u); return r && JSON.parse(JSON.stringify(r)); }, luu: (u, r) => { D.tk[u] = r; g(); }, phien: h => co(D.ph, h), themPhien: (h, u, han) => { const n = Date.now(); for (const k in D.ph) if (D.ph[k].han < n) delete D.ph[k]; D.ph[h] = { u, han }; g(); }, xoaPhien: h => { delete D.ph[h]; g(); }, hoc: (u, k) => { const r = co(D.th || {}, u), x = r && co(r, k); return x && JSON.parse(JSON.stringify(x)); }, luuHoc: (u, k, x) => { D.th = D.th || {}; (D.th[u] = D.th[u] || {})[k] = x; g(); }, xoa: u => { delete D.tk[u]; if (D.th) delete D.th[u]; for (const k in D.ph) if (D.ph[k].u === u) delete D.ph[k]; g(); } };
 }
 module.exports = { makeTaiKhoan, khoFile, loc, chuoi, homNay };

@@ -24,6 +24,7 @@ export default {
 function khoSql(sql) {
   sql.exec('CREATE TABLE IF NOT EXISTS tk (u TEXT PRIMARY KEY, r TEXT NOT NULL)');
   sql.exec('CREATE TABLE IF NOT EXISTS phien (h TEXT PRIMARY KEY, u TEXT NOT NULL, han INTEGER NOT NULL)');
+  sql.exec('CREATE TABLE IF NOT EXISTS hoc (u TEXT NOT NULL, k TEXT NOT NULL, r TEXT NOT NULL, PRIMARY KEY (u, k))');   // tiến độ tự học
   const mot = (q, ...a) => sql.exec(q, ...a).toArray()[0] || null;
   return {
     lay: u => { const x = mot('SELECT r FROM tk WHERE u = ?', u); return x && JSON.parse(x.r); },
@@ -31,7 +32,9 @@ function khoSql(sql) {
     phien: h => mot('SELECT u, han FROM phien WHERE h = ?', h),
     themPhien: (h, u, han) => { sql.exec('DELETE FROM phien WHERE han < ?', Date.now()); sql.exec('INSERT OR REPLACE INTO phien (h, u, han) VALUES (?, ?, ?)', h, u, han); },
     xoaPhien: h => { sql.exec('DELETE FROM phien WHERE h = ?', h); },
-    xoa: u => { sql.exec('DELETE FROM tk WHERE u = ?', u); sql.exec('DELETE FROM phien WHERE u = ?', u); }
+    hoc: (u, k) => { const x = mot('SELECT r FROM hoc WHERE u = ? AND k = ?', u, k); return x && JSON.parse(x.r); },
+    luuHoc: (u, k, x) => { sql.exec('INSERT OR REPLACE INTO hoc (u, k, r) VALUES (?, ?, ?)', u, k, JSON.stringify(x)); },
+    xoa: u => { sql.exec('DELETE FROM tk WHERE u = ?', u); sql.exec('DELETE FROM hoc WHERE u = ?', u); sql.exec('DELETE FROM phien WHERE u = ?', u); }
   };
 }
 

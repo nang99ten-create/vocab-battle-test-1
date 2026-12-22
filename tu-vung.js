@@ -75,13 +75,17 @@ function kho(files) {                                // files: {'ja-n5.txt': t�
   }
   const maBai = k => nhoLai('ma/' + k, () => lay(k).map(b => b.w.map(w => ma(w[0], w[2])).join('')));   // mã 4 ký tự của từng từ trong mỗi bài, để máy người chơi đếm từ đã thuộc
   const soCau = B => B.reduce((a, g) => a + g.c.length * 2, 0);
+  // 3 cách dùng sai cho 1 cách dùng: ưu tiên ngữ pháp dễ nhầm (tên giống nhau, cùng bài, mô tả dài tương đương), không lấy cách dùng cùng ý
+  function saiNP(k, g, c, B) {
+    const all = np(k).flat(), G2 = bang2(g.ten), ung = all.map(h => [chungNhau(G2, bang2(h.ten)) * 1.2 + (B && B.includes(h) ? .5 : 0) - Math.min(.5, Math.abs(h.c[0].d.length - c.d.length) / 50) + Math.random() * (1.3 - .8 * bac(k)), h]).sort((a, b) => b[0] - a[0]).map(x => x[1]), sai = [];
+    for (const min of [.34, .5, 1.1]) for (const h of ung) { if (sai.length > 2) break; if (h === g || goc(h.ten) === goc(g.ten)) continue; const x = h.c[Math.floor(Math.random() * h.c.length)].d; if (sai.some(y => y.d === x || giong(x, y.d) >= .8) || (min < 1 && cungY(x, c.d)) || giong(x, c.d) >= min) continue; sai.push({ d: x, ten: h.ten }); }
+    return sai;
+  }
   // Câu hỏi của 1 bài ngữ pháp: mỗi cách dùng 2 câu (dùng khi nào + dịch câu), số câu cố định
   function deNP(k, i) {
-    const lang = k.slice(0, 2), B = np(k)[i], all = np(k).flat(), Q = []; if (!B) return Q;
+    const lang = k.slice(0, 2), B = np(k)[i], Q = []; if (!B) return Q;
     for (const g of B) for (const c of g.c) {
-      // ưu tiên ngữ pháp dễ nhầm: tên giống nhau, cùng bài, mô tả dài tương đương
-      const G2 = bang2(g.ten), ung = [...new Set([...B, ...all])].map(h => [chungNhau(G2, bang2(h.ten)) * 1.2 + (B.includes(h) ? .5 : 0) - Math.min(.5, Math.abs(h.c[0].d.length - c.d.length) / 50) + Math.random() * (1.3 - .8 * bac(k)), h]).sort((a, b) => b[0] - a[0]).map(x => x[1]);
-      const sai = []; for (const min of [.34, .5, 1.1]) for (const h of ung) { if (sai.length > 2) break; if (h === g || goc(h.ten) === goc(g.ten)) continue; const x = h.c[Math.floor(Math.random() * h.c.length)].d; if (sai.includes(x) || (min < 1 && cungY(x, c.d)) || giong(x, c.d) >= min || sai.some(y => giong(x, y) >= .8)) continue; sai.push(x); }
+      const sai = saiNP(k, g, c, B).map(x => x.d);
       Q.push({ w: g.ten, r: '', m: c.d, s: '', lang, dang: 'dung', vd: c.f, ...xao(c.d, sai.slice(0, 3)) });
       const w = cauTron(c.f, lang); Q.push({ w, r: '', f: lang === 'en' ? '' : c.f, m: c.m, s: w, lang, dang: 'dich', ten: g.ten, ...xao(c.m, c.sai) });
     }
@@ -92,7 +96,7 @@ function kho(files) {                                // files: {'ja-n5.txt': t�
     const lang = k.slice(0, 2), D = on(k)[i]; if (!D || !D.length) return null; const all = on(k).flat(), L = tron(D);
     return tron(L.map((x, j) => { const w = cauTron(x.f, lang), q = { i: D.indexOf(x), s: w, lang, kieu: j % 2 ? 'nghia' : 'go' }; if (q.kieu === 'nghia') { const gan = all.filter(y => y !== x && y.m !== x.m).map(y => [(y.t === x.t ? .35 : 0) + giong(y.m, x.m) - Math.abs(y.m.length - x.m.length) / 60 + Math.random() * .15, y.m]).sort((a, b) => b[0] - a[0]); Object.assign(q, xao(x.m, gan.slice(0, 3).map(y => y[1]))); delete q.c; } return q; }));
   }
-  return { co: k => K.includes(k), lay, np, on, deNP, deOn, saiTu, maBai, mucLuc: () => (ml = ml || K.map(k => ({ k, ten: TEN[k][0], ghi: TEN[k][1], bai: lay(k).map(b => [b.t, b.w.length]), np: np(k).map(B => [B.map(g => goc(g.ten)).join(', '), soCau(B), B.length]), on: on(k).map(d => d.length).filter(Boolean) }))) };
+  return { co: k => K.includes(k), lay, np, on, deNP, deOn, saiTu, saiNP, maBai, mucLuc: () => (ml = ml || K.map(k => ({ k, ten: TEN[k][0], ghi: TEN[k][1], bai: lay(k).map(b => [b.t, b.w.length]), np: np(k).map(B => [B.map(g => goc(g.ten)).join(', '), soCau(B), B.length]), on: on(k).map(d => d.length).filter(Boolean) }))) };
 }
 
 /* ---------- chấm từ gõ ---------- */
@@ -166,4 +170,4 @@ const trungNghia = (a, b) => { const A = yNghia(a), B = yNghia(b); return !A.len
 /* Mã ngắn của 1 từ (không đổi khi thêm, bớt từ khác trong kho) */
 const CS64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
 function ma(w, m) { let h = 2166136261; for (const c of w + '|' + m) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } h = (h ^ (h >>> 15)) >>> 0; let o = ''; for (let i = 0; i < 4; i++) { o += CS64[h & 63]; h >>>= 6; } return o; }
-module.exports = { ma, ganTrung, kho, chamCau, catTu, cauTron, dung, nhac, trungNghia, romaji, gapRomaji, gapPinyin };
+module.exports = { ma, ganTrung, cungY, dungDoc, gon, kho, chamCau, catTu, cauTron, dung, nhac, trungNghia, romaji, gapRomaji, gapPinyin };

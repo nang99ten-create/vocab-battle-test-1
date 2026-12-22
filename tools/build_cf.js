@@ -20,7 +20,7 @@ copy(path.join(ROOT, 'public'), DIST);   // public sau cùng: trùng tên thì b
 
 // trang chính
 const PUB = path.join(ROOT, 'public');
-const ver = f => { try { return crypto.createHash('md5').update(fs.readFileSync(path.join(PUB, f))).digest('hex').slice(0, 8); } catch (e) { return null; } };
+const ver = f => { try { if (f === 'tu-vung-web.js') return crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'tu-vung.js'))).digest('hex').slice(0, 8); return crypto.createHash('md5').update(fs.readFileSync(path.join(PUB, f))).digest('hex').slice(0, 8); } catch (e) { return null; } };
 const IO = '<script src="/socket.io/socket.io.js"></script>';
 for (const ten of ['index.html', 'doi-khang.html']) {
   let html = fs.readFileSync(path.join(PUB, ten), 'utf8');
@@ -35,6 +35,7 @@ fs.writeFileSync(path.join(DIST, '_headers'), [
   '/font/*', '  Cache-Control: public, max-age=31536000, immutable',
   '/*.css', '  Cache-Control: public, max-age=31536000, immutable',
   '/*.js', '  Cache-Control: public, max-age=31536000, immutable',   // index.html luôn gọi kèm ?v=<mã>, sửa file thì mã đổi
+  '/kho/*', '  Cache-Control: no-cache',
   '/sprites/*', '  Cache-Control: public, max-age=86400',
   '/index.html', '  Cache-Control: no-cache',
   '/doi-khang', '  Cache-Control: no-cache',
@@ -50,6 +51,10 @@ if (!Object.keys(vocab).length) vocab['tu-vung-mau.txt'] = ['chậm rãi = slowl
 // kho từ theo cấp độ và bài học (HSK, JLPT, TOEIC)
 const hoc = {};
 for (const [d, p] of [['hoc', ''], ['ngu-phap', 'np/'], ['on-tap', 'on/'], ['gan', 'gan/']]) { const D = path.join(DATA, d); if (fs.existsSync(D)) for (const f of fs.readdirSync(D)) if (f.endsWith('.txt')) hoc[p + f] = fs.readFileSync(path.join(D, f), 'utf8'); }
+// trang Tự học: kho của từng cấp độ và luật chấm từ, chạy trên máy người chơi
+fs.mkdirSync(path.join(DIST, 'kho'), { recursive: true });
+for (const f of Object.keys(hoc)) if (!f.includes('/')) fs.writeFileSync(path.join(DIST, 'kho', f.replace('.txt', '.json')), JSON.stringify(Object.fromEntries(['', 'np/', 'on/', 'gan/'].map(p => [p + f, hoc[p + f] || '']))));
+fs.writeFileSync(path.join(DIST, 'tu-vung-web.js'), '(function(){var module={exports:{}};' + fs.readFileSync(path.join(ROOT, 'tu-vung.js'), 'utf8') + '\nwindow.TV=module.exports})();');
 fs.writeFileSync(path.join(ROOT, 'worker', 'vocab-data.js'), '// Tạo tự động bởi tools/build_cf.js từ thư mục data/. Không sửa tay.\nexport default ' + JSON.stringify(vocab) + ';\nexport const HOC = ' + JSON.stringify(hoc) + ';\n');
 
 // kiểm tra giới hạn
