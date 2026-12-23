@@ -16,7 +16,7 @@ RIENG.update({'不着': 'bùzháo', '过得': 'guòde', '长得': 'zhǎngde', '�
 RIENG.update({'沃尔哈德': 'Wòěrhādé', '利维': 'Lìwéi', '辛德': 'Xīndé', '艾瑞尔': 'Àiruìěr', '阿曼佐': 'Āmànzuǒ', '维克索': 'Wéikèsuǒ', '塞琳娜': 'Sàilínnà', '尼克萨莉亚': 'Níkèsàlìyà', '里希特': 'Lǐxītè', '凯洛': 'Kǎiluò', '墨夜': 'Mòyè', '小王': 'Xiǎo Wáng', '小李': 'Xiǎo Lǐ', '小张': 'Xiǎo Zhāng', '早点儿': 'zǎodiǎnr', '玩儿': 'wánr', '讲道理': 'jiǎngdàoli', '学生': 'xuésheng', '变得': 'biànde', '落到实处': 'luòdàoshíchù', '熬过来': 'áoguòlái', '瞒': 'mán', '去': 'qù'})
 RIENG.update({'阿兰': 'Ālán', '阿明': 'Āmíng', '小花': 'Xiǎohuā', '小梅': 'Xiǎoméi', '阿俊': 'Ājùn', '小玲': 'Xiǎolíng', '阿海': 'Āhǎi'})
 RIENG.update({'一杯': 'yìbēi', '一家': 'yìjiā', '一对': 'yíduì', '一次': 'yícì', '一家人': 'yìjiārén', '一轮': 'yìlún', '一部分': 'yíbùfèn', '一无所知': 'yìwúsuǒzhī', '不自在': 'búzìzài', '不太好': 'bútàihǎo', '不再': 'búzài'})
-TACH.update({'在后': 1, '人中': 1, '就学': 1, '五六杯': 2, '喝一杯': 1, '我妈教': 2, '稿发': 1, '发声明': 1, '一枚': 1, '五箱': 1, '一箱': 1, '两箱': 1, '六箱': 1, '三箱': 1, '四箱': 1})
+TACH.update({'重五': 1, '在后': 1, '人中': 1, '就学': 1, '五六杯': 2, '喝一杯': 1, '我妈教': 2, '稿发': 1, '发声明': 1, '一枚': 1, '五箱': 1, '一箱': 1, '两箱': 1, '六箱': 1, '三箱': 1, '四箱': 1})
 for w in RIENG: jieba.add_word(w, 900000)
 CV = {x['s'] for x in json.load(open('/tmp/dl/xue-hanzi/public/data/dictionary.json', encoding='utf8')) if x.get('vi')}      # CVDICT
 BIET = set(V) | set(THEM) | set(RIENG) | {x for x in CV if len(x) > 1}

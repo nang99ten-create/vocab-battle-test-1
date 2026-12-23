@@ -301,3 +301,11 @@ en|ankle|ˈæŋkl|mắt cá chân
 en|handwriting|ˈhændraɪtɪŋ|chữ viết tay
 en|throne|θroʊn|ngai vàng
 en|children's|ˈtʃɪldrənz|của trẻ em
+zh|王先生|Wáng xiānsheng|ông Vương
+zh|这盒|zhè hé|hộp này
+zh|家长会|jiāzhǎnghuì|họp phụ huynh
+zh|听戏|tīngxì|xem hát, nghe hát
+zh|在校|zài xiào|ở trường
+zh|同班|tóngbān|cùng lớp
+zh|看不清楚|kàn bu qīngchu|nhìn không rõ
+zh|那杯|nà bēi|cốc kia
