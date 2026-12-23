@@ -136,7 +136,7 @@
   const cap = k => KHO && KHO.find(x => x.k === k), chu = () => room && room.code !== 'train' && room.me === 0, nho = (l, d) => { const m = doc('vbchon', {}); if (d) { m[l] = d; ghi('vbchon', m); } return m[l]; };
   // mục lục bài học: hiện ngay bản đã lưu lần trước, rồi lấy bản mới (qua web để được nén, lỗi thì hỏi máy chủ game)
   const coKho = x => { if (!Array.isArray(x) || !x.length) return; const moi = JSON.stringify(x) !== JSON.stringify(KHO); KHO = x; if (moi) ghi('vbkho', x); ve(); if (room && room.cfg) vePhong(room); };
-  fetch('/kho/muc-luc.json').then(r => r.json()).then(coKho).catch(() => S.emit('kho', {}, coKho));
+  fetch('/kho/muc-luc.json' + ((window.__bv || {})['kho/muc-luc'] ? '?v=' + window.__bv['kho/muc-luc'] : '')).then(r => r.json()).then(coKho).catch(() => S.emit('kho', {}, coKho));
   const nut = (x, on, f, c) => { const b = el('button', c, x); b.type = 'button'; b.setAttribute('aria-pressed', !!on); b.onclick = f; return b; };
   /* PHÒNG CHỜ: mọi lựa chọn nằm trong một màn hình, có sẵn lựa chọn lần trước, vào là bấm Bắt đầu được ngay */
   let phong = '', veBai = '', sauPhong = null; const MB = {};             // MB: mã các từ của từng bài, tải khi mở danh sách
@@ -205,7 +205,8 @@
   const dauTrum = (x, trum) => { sauPhong = x; S.emit('create', { name: nm(), tok: TOK, may: 1, nch: CHS.length, trum }); };
   $('#venha').onclick = () => $('#leave').click();
   /* ---------- điều hướng ---------- */
-  const DI = { home: () => { show('home'); ve(); }, tdau: () => show('tdau') }, di = k => { try { speechSynthesis.cancel(); } catch (_) { /* máy không có giọng đọc */ } (DI[k] || DI.home)(); scrollTo(0, 0); };
+  let choNv = 0; document.addEventListener('DOMContentLoaded', () => { if (!$('#home').classList.contains('hidden')) ve(); });   // phần học chạy trước, code nhân vật tải xong sau: vẽ lại ảnh đại diện; vào Thi đấu thì đợi đủ nhân vật
+  const DI = { home: () => { show('home'); ve(); }, tdau: () => { if (document.readyState !== 'loading') return show('tdau'); if (!choNv) { choNv = 1; document.addEventListener('DOMContentLoaded', () => { choNv = 0; show('tdau'); }); } } }, di = k => { try { speechSynthesis.cancel(); } catch (_) { /* máy không có giọng đọc */ } (DI[k] || DI.home)(); scrollTo(0, 0); };
   document.querySelectorAll('#dh button').forEach(b => { b.onclick = () => di(b.dataset.m); }); $('#qua').onclick = () => di('tdau'); show('home');
   /* ---------- chọn ngôn ngữ muốn học, mỗi tiếng một cấp độ ---------- */
   function chonNgon() {

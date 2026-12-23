@@ -1773,6 +1773,9 @@ NHAN_VAT_MOI.forEach(n=>{
   $('#picks').lastElementChild.onclick=()=>S.emit('pick',{ch:so});
 });
 </script>
+<!-- Phần trang chủ và tự học đứng TRƯỚC code nhân vật (1,5 MB) để vào học được ngay, không phải đợi tải nhân vật -->
+<script src="/nha.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/bai-tap.js"></script><script src="/hoc-vuot.js"></script><script src="/tro-chuyen.js"></script><script src="/xep-hang.js"></script><script src="/thi-thu.js"></script><script src="/de-thi.js"></script><script src="/on-tap.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
+<!-- code nhân vật (đừng xóa dòng này: nó giữ cho phần nhân vật thành file riêng, tải sau) -->
 <script src="/lux-data.js"></script><script src="/lux.js"></script>
 <script src="/tieng.js"></script>
 <script src="/macda-manifest.js"></script>
@@ -1924,7 +1927,6 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-<script src="/nha.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/bai-tap.js"></script><script src="/hoc-vuot.js"></script><script src="/tro-chuyen.js"></script><script src="/xep-hang.js"></script><script src="/thi-thu.js"></script><script src="/de-thi.js"></script><script src="/on-tap.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
 <script>/* gỡ bộ giữ ảnh (sw.js) đã cài trên máy người chơi hôm 21/12: ảnh lại do Render gửi như trước */
 if('serviceWorker'in navigator)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
 /* ?perf: bảng đo độ mượt (khung hình chậm, ảnh phải tải mạng) - bấm một chiêu là đo lại từ đầu */

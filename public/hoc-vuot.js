@@ -27,17 +27,19 @@ window.HocVuot = (function () {
   function thi(ds, caCap, ten) {
     const H = TH.H, Q = boc(ds), n = Q.length, cho = saiDuoc(n), sai = []; let j = 0, d = 0;
     const cau = () => {
-      K.man('Kiểm tra học vượt'); const m = Q[j], w = H.W.get(m), g = H.G.get(m); K.thanh(j, n, 'Sai ' + sai.length + '/' + cho); const O = el('div', 'thq'); P.append(O); let q;
+      K.man('Kiểm tra học vượt'); document.body.classList.add('dangthi'); const m = Q[j], w = H.W.get(m), g = H.G.get(m); K.thanh(j, n, 'Sai ' + sai.length + '/' + cho); const O = el('div', 'thq'); P.append(O); let q;
       if (w) { const kn = ['n', 'c', ...(TH.khuyet(w) ? ['k'] : [])][Math.floor(Math.random() * (TH.khuyet(w) ? 3 : 2))]; q = TH.hoi(m, kn); O.append(el('h2', '', { n: 'Từ này nghĩa là gì?', c: 'Từ nào có nghĩa này?', k: 'Chọn từ điền vào chỗ trống' }[kn])); if (kn === 'k') { const c = el('p', 'cauvd'); c.lang = H.lang; if (H.lang === 'en') c.textContent = TH.khuyet(w); else veCau(c, TH.khuyet(w)); O.append(c, el('p', 'nho', w.vd.m)); } else { const b = el('div', 'thchu'); b.append(K.chu(kn === 'n' ? w.w : w.n, '', kn === 'n' ? H.lang : 'vi')); O.append(b); } K.dapAn(O, q.o.map(x => ({ t: kn === 'n' ? x.n : x.w, dung: x.dung })), kn === 'n' ? 'vi' : H.lang, sau); }
       else { q = TH.hoi(m, 'm'); O.append(el('h2', '', 'Mẫu này dùng khi nào?')); const b = el('div', 'thchu'); b.append(K.chu(g.ten)); O.append(b); K.dapAn(O, q.o.map(x => ({ t: x.n, dung: x.dung })), 'vi', sau); }
       const kb = nut('Không biết', false, () => { [...O.querySelectorAll('.opt')].forEach((b, i) => { b.disabled = true; if (q.o[i].dung) b.classList.add('ok'); }); sau(false); }, 'nut knkb'); O.append(kb);
       function sau(ok) { kb.remove(); if (ok) d++; else sai.push(m); if (sai.length > cho) return setTimeout(truot, 1000); setTimeout(() => { if (++j < n) cau(); else dat(); }, ok ? 300 : 1100); }
     };
     const dat = () => {
+      document.body.classList.remove('dangthi');
       for (let i = 0; i < ds.length; i += 100) TH.sk({ k: 'vuot', ds: ds.slice(i, i + 100), i }); for (const m of ds) if (m[0] === 't') { N.ghiTu(H.k, m.slice(1), true); N.ghiTu(H.k, m.slice(1), true); } const nv = K.luuDiem('', 0, d, n), KH = N.KHO, sauCap = KH[KH.findIndex(x => x.k === H.k) + 1], len = caCap && sauCap && sauCap.k.slice(0, 2) === H.lang; TH.chotBai(); SFX.ok();
       K.ketQua(d, n, ['Đạt rồi. Bạn đã vượt qua ' + ds.length.toLocaleString('vi') + ' mục' + (caCap ? ' của ' + ten + '.' : ', tới hết "' + ten + '".'), 'Các từ này sẽ được hỏi lại rải rác trong 30 ngày tới.'], nv, [...(len ? [['Học ' + sauCap.ten, () => TH.mo(sauCap.k)]] : []), ['Học tiếp', () => TH.ve('nay')], ['Vượt tiếp', mo]]);
     };
     const truot = () => {
+      document.body.classList.remove('dangthi');
       K.ketQua(d, j + 1, ['Chưa đạt 90%. Phần này vẫn còn từ bạn chưa chắc, học theo lộ trình sẽ nhanh hơn.'], [], [['Học theo lộ trình', () => TH.ve('nay')], ['Chọn phần ngắn hơn', mo]]); const u = el('div', 'thso'); P.append(el('h3', '', 'Những mục bạn trả lời sai'), u);
       for (const m of sai) { const w = H.W.get(m), g = H.G.get(m), x = el('div', 'dg'), b = el('b', '', w ? w.w : g.ten); b.lang = H.lang; x.append(b, el('span', '', w ? w.n : g.c[0].d), el('i', '', w && H.lang !== 'en' ? w.r : '')); u.append(x); }
     }; cau();

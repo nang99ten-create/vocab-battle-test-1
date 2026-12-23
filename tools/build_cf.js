@@ -27,9 +27,9 @@ for (const ten of ['index.html', 'doi-khang.html']) {
   if (!html.includes(IO)) throw new Error(ten + ' không còn dòng nạp socket.io, cần sửa build_cf.js');
   html = html.replace(IO, '<script src="/net.js"></script>');
   // gộp các file .js đứng liền nhau thành 1 file (giữ nguyên thứ tự chạy): điện thoại đỡ phải mở hàng chục yêu cầu
-  if (ten === 'index.html') html = html.replace(/(?:<script src="\/[\w.-]+\.js"><\/script>\s*){2,}/g, m => {
+  let sauNha = 0; if (ten === 'index.html') html = html.replace(/(?:<script src="\/[\w.-]+\.js"><\/script>\s*){2,}/g, m => {
     const F = [...m.matchAll(/src="\/([\w.-]+\.js)"/g)].map(x => x[1]); if (F.some(f => !fs.existsSync(path.join(PUB, f)))) return m;
-    const code = F.map(f => `;/* ${f} */\n` + fs.readFileSync(path.join(PUB, f), 'utf8')).join('\n'), g = 'gop-' + crypto.createHash('md5').update(code).digest('hex').slice(0, 8) + '.js'; fs.writeFileSync(path.join(DIST, g), code); return `<script src="/${g}"></script>\n`;
+    const code = F.map(f => `;/* ${f} */\n` + fs.readFileSync(path.join(PUB, f), 'utf8')).join('\n'), g = 'gop-' + crypto.createHash('md5').update(code).digest('hex').slice(0, 8) + '.js'; fs.writeFileSync(path.join(DIST, g), code); const cham = sauNha ? ' fetchpriority="low"' : ''; if (F.includes('nha.js')) sauNha = 1; return `<script src="/${g}"${cham}></script>\n`;   // code nhân vật: nhường đường truyền cho phần tự học
   });
   html = html.replace(/(src|href)="\/([\w.-]+\.(?:js|css))"/g, (m, a, f) => { const v = ver(f); return v ? `${a}="/${f}?v=${v}"` : m; });
   fs.writeFileSync(path.join(DIST, ten), html);
@@ -40,8 +40,8 @@ fs.writeFileSync(path.join(DIST, '_headers'), [
   '/font/*', '  Cache-Control: public, max-age=31536000, immutable',
   '/*.css', '  Cache-Control: public, max-age=31536000, immutable',
   '/*.js', '  Cache-Control: public, max-age=31536000, immutable',   // index.html luôn gọi kèm ?v=<mã>, sửa file thì mã đổi
-  '/kho/*', '  Cache-Control: no-cache',
-  '/hoc/*', '  Cache-Control: no-cache',
+  '/kho/*', '  Cache-Control: public, max-age=31536000, immutable',   // trang web luôn gọi kèm ?v=<mã> (bảng window.__bv chèn ở cuối file này)
+  '/hoc/*', '  Cache-Control: public, max-age=31536000, immutable',
   '/sprites/*', '  Cache-Control: public, max-age=86400',
   '/de-thi/*', '  Cache-Control: no-cache',
   '/hinh/*', '  Cache-Control: public, max-age=604800',
@@ -65,6 +65,11 @@ for (const f of Object.keys(hoc)) if (!f.includes('/')) fs.writeFileSync(path.jo
 fs.writeFileSync(path.join(DIST, 'kho', 'muc-luc.json'), JSON.stringify(require('../tu-vung').kho(hoc).mucLuc()));
 fs.writeFileSync(path.join(DIST, 'tu-vung-web.js'), '(function(){var module={exports:{}};' + fs.readFileSync(path.join(ROOT, 'tu-vung.js'), 'utf8') + '\nwindow.TV=module.exports})();');
 fs.writeFileSync(path.join(ROOT, 'worker', 'vocab-data.js'), '// Tạo tự động bởi tools/build_cf.js từ thư mục data/. Không sửa tay.\nexport default ' + JSON.stringify(vocab) + ';\nexport const HOC = ' + JSON.stringify(hoc) + ';\n');
+
+// mã nội dung của từng file dữ liệu học: sửa file nào thì chỉ file đó phải tải lại, còn lại lấy ngay trong máy
+const bv = { 'tu-vung-web': ver('tu-vung-web.js') };
+for (const d of ['kho', 'hoc']) for (const f of fs.readdirSync(path.join(DIST, d)).sort()) if (f.endsWith('.json')) bv[d + '/' + f.slice(0, -5)] = crypto.createHash('md5').update(fs.readFileSync(path.join(DIST, d, f))).digest('hex').slice(0, 8);
+{ const f = path.join(DIST, 'index.html'), h = fs.readFileSync(f, 'utf8'); if (!h.includes('</head>')) throw new Error('index.html thiếu </head>'); fs.writeFileSync(f, h.replace('</head>', '<script>window.__bv=' + JSON.stringify(bv) + '</script></head>')); }
 
 // kiểm tra giới hạn
 let count = 0, big = [];
