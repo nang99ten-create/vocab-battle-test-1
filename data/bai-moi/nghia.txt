@@ -1398,3 +1398,4 @@ zh|两杯|liǎng bēi|hai cốc
 en|fisherman|ˈfɪʃərmən|ngư dân, người đánh cá
 ja|互いに|たがいに|lẫn nhau
 ja|負|ふ|âm, số âm
+en|dove|dʌv|chim bồ câu
