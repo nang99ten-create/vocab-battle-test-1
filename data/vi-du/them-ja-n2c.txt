@@ -1,0 +1,521 @@
+針金を手で曲げる。|Bẻ cong dây kim loại bằng tay.|曲げる
+印刷の文字が少しずれることがある。|Chữ in có khi bị lệch một chút.|ずれる
+早く手紙をよこすように伝えて。|Nhắn nó mau gửi thư đến nhé.|よこす
+海に潜って魚を捕る。|Lặn xuống biển bắt cá.|潜る,捕る
+ここで一休みしよう。|Nghỉ một lát ở đây nào.
+どうぞ、こちらにおかけください。|Xin mời ngồi ở đây.
+名前を呼ばれて振り向く。|Bị gọi tên nên tôi ngoảnh lại.|振り向く
+赤ちゃんが床を這う。|Em bé bò trên sàn.|這う
+彼は高く跳ぶことができる。|Anh ấy có thể nhảy lên cao.|跳ぶ
+明朝、東京を発つ予定だ。|Dự định sáng mai khởi hành rời Tokyo.|発つ
+油が跳ねるから気をつけて。|Cẩn thận dầu bắn tung ra đấy.|跳ねる
+池に船の模型を浮かべる。|Thả nổi mô hình thuyền trên ao.|浮かべる
+空港で客を出迎える。|Ra đón khách ở sân bay.|出迎える
+前の車を追い越すのは危ない。|Vượt lên xe trước là nguy hiểm.|追い越す
+亀の頭が甲羅に引っ込む。|Đầu rùa rút vào mai.|引っ込む
+痛みをこらえるのは辛い。|Nén chịu cơn đau thật khổ.|こらえる
+祖父は毎日碁を打つ。|Ông tôi ngày nào cũng đánh cờ vây.
+話が横道に逸れることが多い。|Câu chuyện hay lệch sang hướng khác.|逸れる
+石に躓くと危ないよ。|Vấp ngã vì đá thì nguy hiểm đấy.|躓く
+ベンチに腰掛けると楽だ。|Ngồi xuống ghế băng thấy dễ chịu.|腰掛ける
+警官が泥棒を追い掛ける。|Cảnh sát đuổi theo sau tên trộm.|追い掛ける
+ごめんください、どなたかいらっしゃいますか。|Có ai ở nhà không ạ, xin hỏi có vị nào không?
+犬が鎖から放れると危ない。|Con chó được thả ra khỏi xích thì nguy hiểm.|放れる
+破れた服を縫う。|Khâu áo rách.|縫う
+壁のポスターを剥がす。|Bóc ra tấm áp phích trên tường.|剥がす
+犬が骨を咥える。|Con chó ngậm khúc xương.|咥える
+重い荷物を担ぐ。|Vác trên vai hành lý nặng.|担ぐ
+油で魚を揚げる。|Chiên cá bằng dầu.|揚げる
+氷を砕くのに力が要る。|Đập nát đá cần có sức.|砕く
+子供が坂でボールを転がす。|Đứa bé lăn quả bóng trên dốc.|転がす
+子供に帽子を被せる。|Đội mũ lên cho con.|被せる
+車のドアが凹むほど強くぶつかった。|Đâm mạnh đến mức cửa xe lõm xuống.|凹む
+みかんの皮を剥く。|Bóc vỏ quýt.|剥く
+眠くて目を擦る。|Buồn ngủ nên dụi mắt.|擦る
+猫が花瓶をひっくり返すことがある。|Có khi con mèo lật đổ bình hoa.|ひっくり返す
+子供の頭を撫でる。|Xoa đầu đứa bé.|撫でる
+作文を清書して出す。|Viết lại sạch sẽ bài văn rồi nộp.
+花瓶に花を挿す。|Cắm hoa vào bình.|挿す
+パンを小さくちぎる。|Xé vụn bánh mì thành miếng nhỏ.|ちぎる
+井戸から水を汲む。|Múc nước từ giếng.|汲む
+この部屋は書斎と寝室を兼ねる。|Phòng này kiêm cả thư phòng và phòng ngủ.|兼ねる
+割れた皿をのりでくっつける。|Gắn dính vào nhau cái đĩa vỡ bằng keo.|くっつける
+警察が犯人を捕える。|Cảnh sát bắt được thủ phạm.|捕える
+かゆい所を掻く。|Gãi chỗ ngứa.|掻く
+木に名前を彫る。|Khắc tên lên gỗ.|彫る
+みんなで綱を引く。|Mọi người cùng kéo dây chão.
+波が岩に当たって砕ける。|Sóng đập vào đá vỡ vụn.|砕ける
+魚を裏返すと早く焼ける。|Lật ngược con cá thì mau chín.|裏返す
+靴の紐をほどく。|Tháo dây giày.|ほどく
+道にしゃがむと邪魔だ。|Ngồi xổm ra đường thì vướng.|しゃがむ
+川を跨ぐ橋が架かっている。|Có cây cầu vắt ngang sông.|跨ぐ
+山が二つの村を隔てる。|Ngọn núi ngăn cách hai ngôi làng.|隔てる
+蛇口を右に捻る。|Vặn vòi nước sang phải.|捻る
+仕事を放ることはできない。|Tôi không thể bỏ mặc công việc.|放る|放る=ほうる
+申し込みは明日で締め切る。|Ngày mai chốt hạn đăng ký.|締め切る
+雪で道が塞がることがある。|Có khi đường bị tắc vì tuyết.|塞がる
+天井から電球を吊す。|Treo lơ lửng bóng đèn từ trần.|吊す
+うちわで顔を扇ぐ。|Quạt mặt bằng quạt nan.|扇ぐ
+腰にタオルをぶらさげる。|Treo lủng lẳng cái khăn ở hông.|ぶらさげる
+瓶の蓋を捩る。|Vặn xoắn nắp chai.|捩る
+彼女は芸能界で活躍している。|Cô ấy hoạt động sôi nổi trong giới giải trí.|芸能,活躍
+神様にお願いをする。|Cầu xin thần linh.
+彼は学会で論文を発表した。|Anh ấy trình bày luận văn ở hội khoa học.
+魚の生存には水が必要だ。|Sự sinh tồn của cá cần có nước.
+天皇が国民に手を振った。|Thiên hoàng vẫy tay với dân chúng.
+身分を証明する物を見せてください。|Hãy cho xem vật chứng minh thân phận.
+ギリシャの神話を読む。|Đọc thần thoại Hy Lạp.
+神社で儀式が行われた。|Nghi lễ được cử hành ở đền thần.
+店の前に長い行列ができた。|Có hàng dài người trước tiệm.
+美しい自然を子孫に残す。|Để lại thiên nhiên đẹp cho con cháu.
+彼女の国籍はフランスだ。|Quốc tịch của cô ấy là Pháp.
+趣味は音楽の鑑賞です。|Sở thích của tôi là thưởng thức âm nhạc.
+彼は教養のある人だ。|Ông ấy là người có văn hóa, hiểu biết.
+京都には古い寺院が多い。|Kyoto có nhiều chùa chiền cổ.
+原始時代の人は火を使った。|Người thời nguyên thủy đã dùng lửa.|原始
+この建物の構造は複雑だ。|Cấu trúc tòa nhà này phức tạp.
+彼はフリーのカメラマンだ。|Anh ấy là nhiếp ảnh gia tự do.
+姉は雑誌を編集している。|Chị tôi biên tập tạp chí.
+外国の学生と交流する。|Giao lưu với sinh viên nước ngoài.
+箱の中身は何ですか。|Nội dung bên trong hộp là gì?
+新しい体制で仕事を始める。|Bắt đầu công việc với thể chế mới.
+地球は一日に一回転する。|Trái đất xoay vòng một lần mỗi ngày.|回転
+太陽の光で発電する。|Phát điện bằng ánh sáng mặt trời.
+夏は電力の消費が増える。|Mùa hè tiêu thụ điện lực tăng.
+映画の製作に五年かかった。|Mất năm năm để sản xuất bộ phim.
+携帯電話が急速に普及した。|Điện thoại di động phổ cập nhanh chóng.
+全力で走った。|Tôi chạy toàn lực.
+この本は実用的だ。|Cuốn sách này thực dụng.|実用
+山の中は電波が届かない。|Trong núi không bắt được sóng.|電波
+星を観測する。|Quan trắc các vì sao.
+薬の成分を調べる。|Kiểm tra thành phần của thuốc.
+彼は自然科学の研究者だ。|Anh ấy là nhà nghiên cứu khoa học tự nhiên.
+経済学は社会科学の一つだ。|Kinh tế học là một ngành khoa học xã hội.
+家族の繋がりを大切にする。|Trân trọng sự liên kết gia đình.
+本を種類ごとに分類する。|Phân loại sách theo chủng loại.
+基本を覚えて応用する。|Nhớ cái cơ bản rồi ứng dụng.
+時計を分解して直す。|Tháo rời đồng hồ để sửa.
+この道具は用途が広い。|Dụng cụ này công dụng rộng.
+車が急に加速した。|Chiếc xe đột nhiên tăng tốc.
+水は水素と酸素からできている。|Nước tạo thành từ hydro và oxy.
+二つのクラスが合同で授業を受ける。|Hai lớp kết hợp học chung.
+工場を見学した。|Chúng tôi tham quan học tập nhà máy.
+この言葉は響きが美しい。|Từ này âm vang rất đẹp.
+切手のコレクションを見せた。|Tôi khoe bộ sưu tập tem.
+この切符は三日間通用する。|Vé này có hiệu lực ba ngày.
+ビールの原料は麦だ。|Nguyên liệu thô của bia là lúa mạch.
+エアコンで温度を調節する。|Điều tiết nhiệt độ bằng máy lạnh.
+屋根にアンテナを立てる。|Dựng ăng ten trên mái nhà.
+この線には電流が流れている。|Có dòng điện chạy qua dây này.
+バスの系統が分からない。|Tôi không biết hệ thống tuyến xe buýt.
+伝統の工芸を守る。|Gìn giữ thủ công mỹ nghệ truyền thống.
+傷口を消毒する。|Khử trùng vết thương.
+この植物は南に分布している。|Loài cây này phân bố ở phía nam.
+電車は五分間隔で来る。|Tàu đến với khoảng cách năm phút một chuyến.|間隔
+月給は二十万円だ。|Lương tháng là hai mươi vạn yên.
+駅の売店で新聞を買う。|Mua báo ở quầy bán hàng nhỏ của ga.
+車を道の端に寄せる。|Tấp xe vào sát lề đường.|寄せる
+この商売は儲かるらしい。|Nghe nói nghề buôn này sinh lãi.|儲かる
+荷物の受取にサインをする。|Ký vào biên lai nhận hàng.
+会費を集金する。|Thu tiền hội phí.
+今日は卵の特売日だ。|Hôm nay là ngày bán giảm giá đặc biệt trứng.|特売
+古い寺を修繕する。|Tu bổ ngôi chùa cũ.
+本の貸し出しは二週間です。|Thời hạn cho mượn sách là hai tuần.|貸し出し
+仕事が溜まると大変だ。|Việc dồn lại thì mệt lắm.|溜まる
+客の応対に忙しい。|Tôi bận tiếp đón khách.
+空港の免税店で酒を買う。|Mua rượu ở tiệm miễn thuế sân bay.|免税
+国に税金を納める。|Nộp thuế cho nhà nước.|納める
+銀行の通帳をなくした。|Tôi làm mất sổ ngân hàng.|通帳
+新製品の売れ行きがいい。|Tình hình bán ra của sản phẩm mới rất tốt.|売れ行き
+家の周りを垣根で囲む。|Rào quanh nhà bằng hàng rào.
+この缶詰は正味二百グラムだ。|Đồ hộp này trọng lượng tịnh hai trăm gam.
+落し物を交番に届ける。|Đem đồ đánh rơi đến đồn cảnh sát.
+山田先生が三年生を受け持つ。|Thầy Yamada đảm nhận khối năm ba.|受け持つ
+書面をもって挨拶に代える。|Xin thay thế cho lời chào bằng văn bản này.|代える
+冬に備えて食料を蓄える。|Tích trữ thức ăn để phòng mùa đông.|蓄える
+駅の近くに貸家を探す。|Tìm nhà cho thuê gần ga.
+差し引き一万円の利益だ。|Khấu trừ xong còn lãi một vạn yên.
+人気の商品はすぐ売り切れる。|Hàng hot được bán hết ngay.|売り切れる
+この通りには店屋が多い。|Phố này nhiều cửa hiệu.
+小売店に商品を卸す。|Bán sỉ hàng cho cửa hàng bán lẻ.|卸す
+中止の場合は料金を払い戻す。|Trường hợp hủy sẽ hoàn tiền.|払い戻す
+意見がなかなか纏まることがない。|Ý kiến mãi không thống nhất được.|纏まる
+銀行に授業料を払い込む。|Nộp tiền học vào ngân hàng.|払い込む
+水や米は生活の必需品だ。|Nước và gạo là nhu yếu phẩm cuộc sống.
+父は普通のサラリーマンだ。|Bố tôi là nhân viên làm công ăn lương bình thường.
+彼は負けていても強気だ。|Dù đang thua anh ấy vẫn tự tin.
+兄は商社に勤めている。|Anh tôi làm ở công ty thương mại.
+駅まで出迎えの人が来ていた。|Có người ra đón ở ga.
+彼は公務で外国へ行った。|Ông ấy ra nước ngoài vì công vụ.
+夏目漱石の全集を買う。|Mua toàn tập Natsume Soseki.
+この町は造船業が盛んだ。|Thị trấn này ngành đóng tàu phát triển.|造船
+彼は会社の重役だ。|Ông ấy là ủy viên ban giám đốc công ty.
+県庁は駅の前にある。|Tòa thị chính tỉnh ở trước ga.
+壁に映画を映す。|Chiếu phim lên tường.|映す
+目上の人には敬語を使う。|Dùng kính ngữ với người cấp trên.
+会議の前に打合せをする。|Họp trao đổi trước cuộc họp.|打合せ
+工員が機械を動かす。|Công nhân vận hành máy.
+高いビルディングが並ぶ。|Những tòa nhà cao xếp hàng.
+封筒に「御中」と書く。|Viết "kính gửi" lên phong bì.
+人質が解放された。|Con tin được giải phóng.
+法律が改正された。|Luật đã được sửa đổi.
+ロケットを発射する。|Phóng tên lửa.
+この仕事は民間の会社に頼む。|Việc này nhờ công ty tư nhân làm.|民間
+彼は国立大学に合格した。|Anh ấy đỗ đại học quốc lập.|国立
+テレビで商品を宣伝する。|Quảng bá sản phẩm trên tivi.
+彼は動作が遅い。|Động tác của anh ấy chậm.
+いくつかの国が連合する。|Vài nước lập liên minh.|連合
+大学の自治を守る。|Bảo vệ quyền tự trị của đại học.
+新しい政党ができた。|Một chính đảng mới ra đời.
+猫の行方が分からない。|Không biết tung tích con mèo.
+自然の法則を学ぶ。|Học quy luật tự nhiên.
+旅行の日程を決める。|Quyết định lịch trình chuyến đi.
+彼は社長に就任した。|Ông ấy nhậm chức giám đốc.
+泥棒が家に侵入した。|Tên trộm xâm nhập vào nhà.
+「雨だよ。」「それなら、やめよう。」|"Mưa rồi." "Nếu vậy thì thôi."
+この話は昔から伝わるものだ。|Chuyện này được truyền lại từ xưa.|伝わる
+裁判は公正でなければならない。|Xét xử phải công chính.
+話が意外な方向に展開した。|Câu chuyện triển khai theo hướng bất ngờ.
+チームの守りを強化する。|Củng cố hàng thủ của đội.
+マラソンが九時にスタートした。|Cuộc chạy marathon xuất phát lúc chín giờ.
+この車は性能がいい。|Xe này tính năng tốt.
+車を整備に出す。|Đem xe đi bảo trì.
+優勝を目指す。|Hướng tới chức vô địch.|目指す
+彼には十分な実績がある。|Anh ấy có đủ thành tích thực tế.
+道路を拡張する工事。|Công trình mở rộng đường.
+よく噛むと消化がいい。|Nhai kỹ thì tiêu hóa tốt.
+不要なデータを削除する。|Xóa bỏ dữ liệu không cần.
+会員を増やす計画だ。|Đây là kế hoạch làm tăng hội viên.|増やす
+猫が魚を狙う。|Con mèo nhắm vào con cá.|狙う
+赤信号で車がストップした。|Xe ngừng ở đèn đỏ.
+技術を高める努力をする。|Nỗ lực nâng cao kỹ thuật.|高める
+血液は体の中を循環する。|Máu tuần hoàn trong cơ thể.
+図を半分に縮小する。|Thu nhỏ hình còn một nửa.
+この電車は各駅に停車する。|Tàu này dừng ở mỗi ga.
+春に草が生える。|Mùa xuân cỏ mọc.|生える
+図書館の設備を拡充する。|Mở rộng tăng cường thiết bị thư viện.
+不足した栄養を補う。|Bổ sung dinh dưỡng còn thiếu.|補う
+もう少しここに留まるつもりだ。|Tôi định ở lại đây thêm chút nữa.|留まる
+庭で落ち葉を燃やす。|Đốt cháy lá rụng trong vườn.|燃やす
+時間が余ることはあまりない。|Ít khi dư thừa thời gian.|余る
+新しい技術を世界に広める。|Truyền bá kỹ thuật mới ra thế giới.|広める
+人口の増減を調べる。|Tìm hiểu sự tăng giảm dân số.
+出来上がりは明日の予定だ。|Dự kiến mai là hoàn thành.
+冬は風邪が流行る。|Mùa đông bệnh cảm lan tràn.|流行る
+夜は父と交替で運転した。|Ban đêm tôi thay phiên lái xe với bố.
+交通事故が激増した。|Tai nạn giao thông tăng vọt.
+正月に親類が集まる。|Tết bà con thân thích tụ họp.
+目下の者にも丁寧に話す。|Nói năng lịch sự cả với người cấp dưới.|目下
+会社は来年、新人を採る。|Sang năm công ty tuyển dụng người mới.|採る
+予約を取り消すと料金がかかる。|Hủy bỏ đặt chỗ thì mất phí.|取り消す
+準備が整うまで待つ。|Đợi đến khi chuẩn bị đủ.|整う
+王が国を治める。|Nhà vua cai trị đất nước.|治める
+彼は子供のように振舞う。|Anh ta cư xử như trẻ con.|振舞う
+これは命に係わる問題だ。|Đây là vấn đề liên quan đến tính mạng.|係わる
+お年寄りを敬う心を持つ。|Có lòng tôn kính người già.|敬う
+ご無沙汰しております。|Đã lâu bặt tin, xin thứ lỗi.|無沙汰
+警察が犯人を捜す。|Cảnh sát lùng tìm thủ phạm.|捜す
+祖父母は孫を甘やかす。|Ông bà nuông chiều cháu.|甘やかす
+部屋が片付くと気持ちいい。|Phòng được dọn gọn thì thật dễ chịu.|片付く
+中止はやむをえない。|Việc hủy bỏ là bất đắc dĩ.
+友と酒を酌む。|Rót rượu uống với bạn.|酌む
+父は木で椅子をこしらえる。|Bố làm ghế bằng gỗ.|こしらえる
+さようなら、お元気で。|Tạm biệt, chúc bạn mạnh khỏe.
+来週までにリポートを出す。|Nộp bài báo cáo trước tuần sau.
+文章に符号をつける。|Đánh dấu ký hiệu vào bài văn.
+先生が生徒を呼び出す。|Thầy gọi học sinh ra.|呼び出す
+友達の送別会を開いた。|Tôi mở tiệc tiễn biệt bạn.|送別
+名前をローマ字で書く。|Viết tên bằng chữ cái La tinh.
+彼の返事はあいまいだ。|Câu trả lời của anh ấy mơ hồ.
+国の予算は百兆円を超えた。|Ngân sách quốc gia vượt một trăm nghìn tỷ yên.|兆
+漢字の熟語を覚える。|Học thuộc từ ghép chữ Hán.
+「高い」は形容詞だ。|"Takai" là tính từ.
+早めに生徒を帰す。|Cho học sinh về sớm.|帰す
+英和辞典を引く。|Tra từ điển Anh - Nhật.|英和
+手紙の下書きをする。|Viết bản nháp bức thư.
+許しを請う。|Cầu xin tha thứ.|請う
+子供のころ、習字を習った。|Hồi nhỏ tôi học tập viết chữ đẹp.
+でたらめを言うな。|Đừng nói bậy.
+書類を速達で送った。|Tôi gửi giấy tờ bằng chuyển phát nhanh.
+無断で複写してはいけない。|Không được sao chép khi chưa xin phép.
+文章の要旨をまとめる。|Tóm tắt ý chính của bài.
+弟をからかうと怒る。|Trêu chọc em trai thì nó giận.|からかう
+平仮名と片仮名を覚えた。|Tôi đã nhớ chữ hiragana và chữ katakana.|平仮名,片仮名
+彼に話すのをためらう。|Tôi do dự khi nói với anh ấy.|ためらう
+「国際連合」を略すと「国連」になる。|Viết tắt "Liên Hợp Quốc" thành "Quốc liên".|略す
+新聞に投書した。|Tôi gửi thư bạn đọc cho báo.
+早く返事をするように催促した。|Tôi thúc giục trả lời sớm.
+言葉遣いに気をつけなさい。|Hãy chú ý cách dùng từ.
+子供を怒鳴るのはよくない。|Quát mắng trẻ con là không tốt.|怒鳴る
+この傷は戦争の激しさを物語る。|Vết thương này cho thấy sự khốc liệt của chiến tranh.|物語る
+会社は彼に転勤を命ずる。|Công ty ra lệnh cho anh ấy chuyển chỗ làm.|命ずる
+この単語は単数だ。|Từ này là số ít.
+耳元で小さく囁く。|Thì thầm nhỏ bên tai.|囁く
+客を応接室に案内する。|Dẫn khách vào phòng tiếp khách.|応接
+忘れ物をして家に引き返す。|Quên đồ nên tôi quay trở lại nhà.|引き返す
+五十音の順に並べる。|Xếp theo thứ tự bảng chữ kana 50 âm.
+文に句読点をつける。|Đặt dấu câu vào câu văn.
+食事のエチケットを守る。|Giữ phép xã giao khi ăn.
+封筒に宛名を書く。|Viết tên người nhận lên phong bì.
+括弧の中に答えを書く。|Viết đáp án vào trong dấu ngoặc.
+彼は噂を打ち消すのに必死だ。|Anh ấy cố sức phủ nhận tin đồn.|打ち消す
+送り仮名を間違えた。|Tôi viết sai kana đi kèm chữ Hán.
+漢字に振り仮名をつける。|Ghi chữ kana chú âm cho chữ Hán.
+大学で経済概論を学ぶ。|Học khái luận kinh tế ở đại học.|概論
+新聞で政治を論ずる。|Bàn luận chính trị trên báo.|論ずる
+主語と述語を見つける。|Tìm chủ ngữ và vị ngữ.
+話合いで解決する。|Giải quyết bằng cuộc bàn bạc.
+大切な言葉に下線を引く。|Kẻ gạch chân dưới từ quan trọng.
+漢和辞典で字を調べる。|Tra chữ bằng từ điển Hán - Nhật.|漢和
+「とても」は副詞だ。|"Totemo" là phó từ.
+市民に節水を呼び掛ける。|Kêu gọi người dân tiết kiệm nước.|呼び掛ける
+迷惑をかけたことを詫びる。|Tạ lỗi vì đã làm phiền.|詫びる
+入院中の友達を見舞う。|Thăm hỏi người bạn đang nằm viện.|見舞う
+客の希望に応ずる。|Đáp lại mong muốn của khách.|応ずる
+彼は礼儀を心得る人だ。|Anh ấy là người hiểu rõ lễ nghi.|心得る
+前の人に倣うようにしてください。|Hãy bắt chước theo người đi trước.|倣う
+知らない人に話し掛けるのは苦手だ。|Tôi ngại bắt chuyện với người lạ.|話し掛ける
+古い仮名遣いは読みにくい。|Cách dùng kana cũ khó đọc.
+彼は多くの本を著すだろう。|Có lẽ ông ấy sẽ viết nhiều sách.|著す
+「静か」は形容動詞だ。|"Shizuka" là tính từ đuôi na.
+長い間、御無沙汰しました。|Đã lâu không liên lạc.|御無沙汰
+友達に用件を言付ける。|Nhắn gửi công việc qua bạn.|言付ける
+このことをごぞんじですか。|Ngài có biết việc này không?
+「いってまいります」と言って家を出た。|Tôi nói "con đi đây" rồi ra khỏi nhà.
+人を憎む気持ちは苦しい。|Cảm giác căm ghét người khác thật khổ sở.|憎む
+騒音が睡眠を妨げる。|Tiếng ồn gây cản trở giấc ngủ.|妨げる
+彼を恨む理由はない。|Không có lý do gì oán hận anh ấy.|恨む
+発表の前は胸がどきどきする。|Trước khi phát biểu tim tôi hồi hộp.
+毎日料理するのは面倒臭い。|Nấu ăn mỗi ngày thật phiền toái.
+授業中にあくびが出た。|Tôi có cái ngáp trong giờ học.
+彼の遅刻には呆れる。|Tôi chán ngán vì anh ta đi muộn.|呆れる
+仏像を拝む。|Chắp tay lạy tượng Phật.|拝む
+旅での出合いを大切にする。|Trân trọng những cuộc gặp gỡ trên đường.
+泣いている友達を慰める。|An ủi người bạn đang khóc.|慰める
+彼はぶつぶつ文句を言う。|Anh ta lẩm bẩm phàn nàn.
+母は深い溜息をついた。|Mẹ buông một tiếng thở dài.
+お茶を飲むと気持ちが落着く。|Uống trà thì lòng bình tĩnh lại.|落着く
+後で悔やむことになるよ。|Sau này sẽ hối tiếc đấy.|悔やむ
+服が釘に引っ掛かる。|Áo bị mắc vào cái đinh.|引っ掛かる
+人の成功を羨む。|Ghen tị với thành công của người khác.|羨む
+後ろから友達を驚かす。|Từ phía sau làm bạn giật mình.|驚かす
+急に質問されてあわてる。|Bị hỏi đột ngột nên hoảng hốt.|あわてる
+春の風に暖かさを感ずる。|Cảm nhận hơi ấm trong gió xuân.|感ずる
+年末は慌ただしい。|Cuối năm thật tất bật.
+祖父は犬をかわいがる。|Ông tôi cưng chiều con chó.|かわいがる
+彼は部下に威張る。|Ông ta ra vẻ với cấp dưới.|威張る
+道が分からずまごまごした。|Tôi loay hoay vì không biết đường.
+彼女は彼の顔を見詰める。|Cô ấy nhìn chằm chằm mặt anh ấy.|見詰める
+一日中歩くとくたびれる。|Đi bộ cả ngày thì mệt lử.|くたびれる
+ご苦労様、もう帰っていいよ。|Cảm ơn vì đã vất vả, về được rồi đấy.
+事故に遭われたそうで、お気の毒に。|Nghe nói bạn gặp tai nạn, thật đáng tiếc cho bạn.
+そういえば、彼は元気かな。|Nhắc mới nhớ, không biết anh ấy khỏe không.
+「お邪魔します」と言って部屋に入る。|Nói "xin phép làm phiền" rồi vào phòng.
+どうぞ、おかまいなく。|Xin đừng bận tâm ạ.
+おまちどおさま、ラーメンです。|Xin lỗi vì để đợi lâu, mì ramen đây ạ.
+お待たせしました、こちらへどうぞ。|Xin lỗi đã để chờ, mời đi lối này.
+彼は頼もしい先輩だ。|Anh ấy là đàn anh đáng tin cậy.
+この製品の特長は軽さだ。|Điểm mạnh đặc trưng của sản phẩm này là nhẹ.
+彼の考えは幼稚だ。|Suy nghĩ của anh ta ấu trĩ.
+差し支えなければ教えてください。|Nếu không có gì trở ngại, xin cho tôi biết.|差し支え
+怪しい男がうろうろしている。|Có gã khả nghi đang lảng vảng.
+彼は動きが鈍い。|Anh ấy động tác chậm chạp.
+うちの犬はおとなしい。|Chó nhà tôi ngoan ngoãn.
+工事の音がやかましい。|Tiếng thi công ầm ĩ.
+酔って道で寝るなんてみっともない。|Say rồi ngủ ngoài đường thật mất mặt.
+店員はいつもにこにこしている。|Nhân viên lúc nào cũng tươi cười.
+勇ましい音楽が流れた。|Nhạc dũng mãnh vang lên.
+彼は呑気な性格だ。|Tính anh ấy vô tư lự.
+母はいつまでも若々しい。|Mẹ tôi lúc nào cũng trẻ trung.
+彼は「まだまだです」と謙遜した。|Anh ấy khiêm nhường nói "tôi còn kém lắm".
+図々しいお願いですが。|Tôi mặt dày xin nhờ một việc.
+時間があるので悠々と歩く。|Có thời gian nên ung dung đi bộ.
+親孝行な息子だ。|Đó là người con hiếu thảo.|孝行
+教室が騒々しい。|Lớp học huyên náo.
+彼女は朗らかな人だ。|Cô ấy là người vui tươi.
+この神社は武士を祭る。|Đền này thờ cúng một võ sĩ.|祭る
+厚かましい男だ。|Đúng là gã trơ trẽn.
+自分だけ休むなんて狡い。|Nghỉ một mình thật là gian xảo.|狡い
+憎らしいほど歌がうまい。|Hát hay đến phát ghét.|憎らしい
+嵐が静まるのを待つ。|Đợi cơn bão lắng xuống.|静まる
+犬の声が喧しい。|Tiếng chó ồn ào.
+木の下で涼む。|Hóng mát dưới gốc cây.|涼む
+そんなばからしい話は信じない。|Tôi không tin chuyện ngớ ngẩn như vậy.
+彼は何でも消極的だ。|Anh ấy chuyện gì cũng tiêu cực.
+夜の学校はしいんとしていた。|Trường ban đêm im phăng phắc.
+彼は服装がだらしない。|Anh ta ăn mặc luộm thuộm.
+遅れて申し訳ない。|Thành thật xin lỗi vì đến muộn.
+くだらない番組を見るな。|Đừng xem chương trình nhảm nhí.
+費用の目安は一万円だ。|Mức ước chừng chi phí là một vạn yên.
+彼の話には矛盾がある。|Lời anh ấy có mâu thuẫn.
+あれこれ考えて眠れない。|Nghĩ cái này cái kia nên không ngủ được.
+会話に重点を置いて学ぶ。|Học đặt trọng điểm vào hội thoại.
+弟は算数が得意だ。|Em trai tôi giỏi môn số học.
+原因はまだ断定できない。|Vẫn chưa thể kết luận chắc chắn nguyên nhân.
+人生を旅に例える。|Ví như cuộc đời là chuyến đi.|例える
+彼の説明は抽象的で分かりにくい。|Giải thích của anh ấy trừu tượng khó hiểu.|抽象
+大阪は東京に次ぐ大都市だ。|Osaka là thành phố lớn xếp sau Tokyo.|次ぐ
+実例を挙げて説明する。|Nêu ví dụ thực tế để giải thích.
+いつのまにか外は暗くなっていた。|Không biết từ lúc nào bên ngoài đã tối.
+彼は大きな事を為す人だ。|Anh ấy là người làm việc lớn.|為す
+注意を怠ると事故になる。|Lơ là chú ý thì sẽ xảy ra tai nạn.|怠る|怠る=おこたる
+屋上から町を見下ろす。|Nhìn xuống phố từ sân thượng.|見下ろす
+彼は自分が正しいと思い込む癖がある。|Anh ấy có tật đinh ninh mình đúng.|思い込む
+神を信ずる人々。|Những người tin vào thần.|信ずる
+医者が患者を診る。|Bác sĩ khám bệnh nhân.|診る
+いい方法を思い付くまで考える。|Nghĩ đến khi chợt nghĩ ra cách hay.|思い付く
+見慣れるまで時間がかかる。|Mất thời gian đến khi quen mắt.|見慣れる
+私もそう存ずる次第です。|Tôi cũng nghĩ như vậy ạ.|存ずる
+長い間、お世話になりました。|Cảm ơn đã giúp đỡ tôi suốt thời gian dài.
+至急ご連絡ください。|Xin liên lạc gấp.
+この池は人造湖だ。|Hồ này là hồ nhân tạo.|人造
+今日は雲一つない快晴だ。|Hôm nay trời trong xanh không gợn mây.
+荷物が重たい。|Hành lý nặng nề.
+風呂の後のビールは格別だ。|Bia sau khi tắm ngon đặc biệt.
+こちらの写真を御覧ください。|Xin mời xem tấm ảnh này.|御覧
+今日は波が荒い。|Hôm nay sóng dữ dội.
+親が子を心配するのはあたりまえだ。|Cha mẹ lo cho con là đương nhiên.
+こんな大雪は稀だ。|Tuyết lớn thế này thật hiếm hoi.
+お金がうんとかかった。|Tốn rất nhiều tiền.
+この布は目が粗い。|Vải này sợi thô.
+外が騒がしい。|Bên ngoài ồn ã.
+あちらこちらに花が咲いている。|Hoa nở đây đó.
+広々とした公園で遊ぶ。|Chơi trong công viên rộng rãi.
+彼の指示は適確だ。|Chỉ thị của anh ấy chuẩn xác.
+彼の話はくどい。|Lời anh ta dài dòng.
+永い眠りについた。|Ông đã đi vào giấc ngủ lâu dài.
+被害が甚だしい。|Thiệt hại ghê gớm.
+どの方法にも長短がある。|Cách nào cũng có ưu nhược.
+清い心を持つ。|Có tấm lòng trong sạch.
+収入と支出が釣り合う。|Thu nhập và chi tiêu cân bằng.|釣り合う
+軟らかいご飯が好きだ。|Tôi thích cơm mềm.
+山の水は冷たく澄む。|Nước núi lạnh và trong trẻo.|澄む
+彼は仕事がおおざっぱだ。|Anh ấy làm việc qua loa.|おおざっぱ
+「ありがとう。」「いいえ、こちらこそ。」|"Cảm ơn." "Không, chính tôi mới phải nói."
+ここに座っても構いません。|Ngồi ở đây cũng không sao.
+ポケットの中を探る。|Dò tìm trong túi.|探る
+車は時速六十キロで走った。|Xe chạy với vận tốc sáu mươi cây số mỗi giờ.
+予定を手帳に書く。|Ghi lịch vào sổ tay.
+理科の時間に実験をした。|Chúng tôi làm thí nghiệm trong giờ môn khoa học.
+知識を体系的に学ぶ。|Học kiến thức một cách có hệ thống.|体系
+この野菜は農薬を使っていない。|Rau này không dùng thuốc trừ sâu.
+太陽の光線が強い。|Tia sáng mặt trời rất mạnh.
+この町の特色は温泉だ。|Nét riêng của thị trấn này là suối nước nóng.
+ガラスの破片で指を切った。|Tôi bị mảnh vỡ thủy tinh cắt ngón tay.
+米を倉庫に貯蔵する。|Dự trữ gạo trong kho.
+ファイルを圧縮して送る。|Nén tệp rồi gửi.
+数学の方程式を解く。|Giải phương trình toán.
+古いカセットテープを見つけた。|Tôi tìm thấy cuộn băng cát xét cũ.|カセット
+昆虫の標本を作る。|Làm tiêu bản côn trùng.
+土地を測量する。|Trắc địa mảnh đất.
+町に活力が戻った。|Sức sống đã trở lại với thị trấn.
+この本は活字が大きい。|Sách này chữ in to.
+この地方の地質を調べる。|Khảo sát địa chất vùng này.
+時計を逆さに掛けた。|Tôi treo ngược cái đồng hồ.
+暑いので扇風機をつけた。|Trời nóng nên tôi bật quạt máy.
+望遠鏡で星を見る。|Ngắm sao bằng kính viễn vọng.
+ラジオに雑音が入る。|Đài có tạp âm.
+母はミシンで服を作る。|Mẹ may đồ bằng máy khâu.
+思い切り走った。|Tôi chạy hết sức mình.
+切れた紐を繋げる。|Nối lại sợi dây đứt.|繋げる
+物は加速度をつけて落ちる。|Vật rơi với gia tốc.
+家具の作製には時間がかかる。|Chế tác đồ gỗ tốn thời gian.
+コンセントに差し込む。|Cắm vào ổ cắm điện.
+乗換は次の駅です。|Chuyển tàu ở ga tới.|乗換
+朝のほうが仕事の能率がいい。|Buổi sáng năng suất làm việc tốt hơn.
+色の組合せを考える。|Nghĩ sự kết hợp màu sắc.
+時計の乾電池を替える。|Thay pin khô đồng hồ.
+船で川を遡る。|Đi ngược dòng sông bằng thuyền.|遡る
+内線の五番にかけてください。|Hãy gọi số máy lẻ năm.
+電池の電流は直流だ。|Dòng điện của pin là dòng điện một chiều.
+受話器を取る。|Nhấc ống nghe điện thoại.
+器械を使って体操する。|Tập thể dục với dụng cụ.
+プラットホームで電車を待つ。|Đợi tàu ở sân ga.
+小学二年生で掛け算を習う。|Học phép nhân vào lớp hai.
+結果を図表で示す。|Trình bày kết quả bằng biểu đồ.
+船の速力を上げる。|Tăng tốc lực con tàu.
+まんじゅうの中味は豆だ。|Ruột bánh bao là đậu.
+床に糸の屑が落ちている。|Trên sàn có vụn chỉ.|屑
+乾燥すると板が反る。|Khô quá thì tấm ván bị cong.|反る
+工場はオートメーションで動く。|Nhà máy chạy bằng tự động hóa.
+祖父は算盤で計算する。|Ông tôi tính bằng bàn tính.
+電車のダイヤグラムを作る。|Lập biểu đồ chạy tàu.
+彼の名前が新聞に載る。|Tên anh ấy được đăng báo.|載る
+秋が深まると木の葉が落ちる。|Thu sâu thêm thì lá rụng.|深まる
+勉強しないと落第するよ。|Không học là thi trượt đấy.
+会議が長引くと帰りが遅くなる。|Họp kéo dài lê thê thì về muộn.|長引く
+パンを焼くと膨らむ。|Nướng bánh mì thì nó phồng lên.|膨らむ
+会議の時間が延びることになった。|Giờ họp bị kéo dài.|延びる
+冷えると油が固まる。|Nguội thì mỡ đông cứng lại.|固まる
+三分でラーメンが出来上がる。|Ba phút là mì được làm xong.|出来上がる
+会議の時間を一時間ずらす。|Dời giờ họp một tiếng.|ずらす
+水をやらないと花が枯れる。|Không tưới nước thì hoa khô héo.|枯れる
+植物の生長を観察する。|Quan sát sự sinh trưởng của thực vật.
+洗うとセーターが縮むことがある。|Giặt xong áo len có khi co lại.|縮む
+部屋をカーテンで区切る。|Ngăn chia phòng bằng rèm.|区切る
+ズボンの丈を縮める。|Rút ngắn ống quần.|縮める
+旅行のためにお金を溜める。|Để dành tiền đi du lịch.|溜める
+店の前で立ち止まる。|Đứng dừng lại trước cửa tiệm.|立ち止まる
+この規則を全員に当てはめるのは無理だ。|Áp dụng quy tắc này cho tất cả là không thể.|当てはめる
+作品は明日仕上がる。|Tác phẩm mai được hoàn thành.|仕上がる
+邪魔な石を退ける。|Dẹp sang một bên hòn đá vướng.|退ける|退ける=どける
+スープを水で薄める。|Pha loãng súp bằng nước.|薄める
+順々に名前を呼ぶ。|Gọi tên lần lượt.
+うっかり魚を焦がすところだった。|Suýt nữa lơ đãng làm cháy khét cá.|焦がす
+寒いので火を焚く。|Lạnh nên đốt lửa.|焚く
+飽くまで自分の意見を守る。|Giữ ý kiến mình đến cùng.
+庭に草が茂る。|Cỏ mọc um tùm trong vườn.|茂る
+風船を膨らます。|Thổi phồng bóng bay.|膨らます
+海苔を火であぶる。|Hơ lửa rong biển.|あぶる
+小麦粉を水で溶く。|Hòa tan bột mì với nước.|溶く
+夕方になると花が萎む。|Chiều tối hoa héo lại.|萎む
+ドアを手で押える。|Giữ chặt cửa bằng tay.|押える
+鼠はすぐ殖える。|Chuột sinh sôi rất nhanh.|殖える
+始めに自己紹介をします。|Đầu tiên tôi xin tự giới thiệu.|始めに
+今日はどちらへお出掛けですか。|Hôm nay ngài đi ra ngoài đâu ạ?|お出掛け
+防犯のためにカメラをつける。|Lắp camera để phòng chống tội phạm.
+判事が判決を言い渡した。|Thẩm phán tuyên án.
+隣の人から苦情が来た。|Có lời than phiền từ hàng xóm.
+彼は市の役人だ。|Ông ấy là quan chức thành phố.
+自転車の盗難が増えている。|Nạn mất trộm xe đạp đang tăng.
+ギャングが銀行を襲った。|Băng cướp tấn công ngân hàng.
+この学校は規律が厳しい。|Trường này kỷ luật nghiêm.
+総理大臣が会見を開いた。|Thủ tướng mở họp báo.
+議員の過半数が賛成した。|Quá bán nghị sĩ tán thành.
+巡査が町を見回る。|Cảnh sát tuần tra đi quanh phố.
+敵が城を攻める。|Quân địch tấn công thành.|攻める
+工場の公害が問題になった。|Ô nhiễm công nghiệp của nhà máy thành vấn đề.
+今日は掃除の当番だ。|Hôm nay là phiên trực dọn dẹp của tôi.
+武士が刀で敵を斬る。|Võ sĩ chém địch bằng gươm.|斬る
+猟師が鉄砲を撃った。|Thợ săn bắn súng.
+隣の犬を預かることになった。|Tôi nhận giữ hộ con chó nhà bên.|預かる
+官庁は土日が休みだ。|Cơ quan nhà nước nghỉ thứ bảy chủ nhật.
+漢字の部首を覚える。|Học thuộc bộ thủ chữ Hán.
+風で船が引っ繰り返る。|Thuyền bị lật vì gió.|引っ繰り返る
+公衆電話を探す。|Tìm điện thoại công cộng.|公衆
+会社の宴会に出席する。|Dự tiệc chiêu đãi của công ty.
+鳥の群れが飛んで行く。|Đàn chim bay đi.
+祖母の葬式に親戚が集まった。|Họ hàng tụ họp ở đám tang bà.
+モダンな建物が並ぶ。|Những tòa nhà hiện đại xếp hàng.
+農村の人口が減っている。|Dân số nông thôn đang giảm.
+昔の記憶が蘇る。|Ký ức xưa sống lại.|蘇る
+町の催しに参加する。|Tham gia sự kiện của thị trấn.
+西暦二千年に生まれた。|Tôi sinh năm 2000 Tây lịch.
+祖母は迷信を信じている。|Bà tôi tin chuyện mê tín.
+専制の時代が終わった。|Thời đại chuyên chế đã kết thúc.
+今日はおめでたい日だ。|Hôm nay là ngày đáng mừng.
+神社にお参りに行く。|Đi lễ đền thần.|お参り
+衣食住に困らない生活。|Cuộc sống không lo ăn mặc ở.
+二人は同格の扱いだ。|Hai người được đối xử ngang hàng.
+昔、この国に飢饉があった。|Ngày xưa nước này có nạn đói.
+お茶を盆に載せて運ぶ。|Đặt trà lên cái khay rồi bưng.|盆
+レクリェーションで歌を歌う。|Hát trong hoạt động giải trí.
+やっぱり彼は来なかった。|Quả đúng như nghĩ, anh ấy không đến.
+各々の意見を聞く。|Nghe ý kiến của mỗi người.|各々
+我が国の歴史を学ぶ。|Học lịch sử nước ta.|我が
+各クラスから二人選ぶ。|Mỗi lớp chọn hai người.|各|各=かく
+結果はまだ何とも言えない。|Kết quả thì vẫn chẳng thể nào nói được.
+入場は無料、但し予約が必要だ。|Vào cửa miễn phí, tuy nhiên cần đặt trước.
+参加者はおおよそ百人だ。|Người tham gia khoảng một trăm.
+弁当は銘々で用意してください。|Cơm hộp mỗi người tự chuẩn bị.
+料理を残らず食べた。|Tôi ăn hết đồ ăn, không sót cái nào.

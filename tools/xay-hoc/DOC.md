@@ -26,3 +26,5 @@ Các script ở đây là bản lưu để tham khảo, cần tải thêm kuromo
 - Bài viết riêng ở `data/hoi-thoai`, `data/truyen` vẫn được dùng trước. `0` trong `tr-*` là bài "câu lẻ", trang web tự ghép từ câu ví dụ của bài đó.
 - Trò chuyện theo bài không có dữ liệu riêng: cảnh và từ lấy trong `public/tro-chuyen.js` (`canhCua`, `tuCua`).
 - Kiểm tra: `node tools/tests/bai-moi-test.cjs`.
+
+- `don-ja.cjs [--ghi]`: áp lại bảng sửa cách đọc `SUA` (tach.cjs) cho mọi câu tiếng Nhật đã ghi trong bài học, hội thoại, truyện; báo từ nào chưa có nghĩa. Chạy sau khi thêm dòng vào `SUA` hoặc `data/bai-moi/nghia.txt`.

@@ -339,3 +339,832 @@ zh|害人害己|hài rén hài jǐ|hại người hại mình
 zh|寻人启事|xúnrén qǐshì|thông báo tìm người
 zh|雨势|yǔshì|thế mưa, cơn mưa
 zh|抹|mǒ|trát, bôi
+ja|2ポンド|2ポンド|2 cân Anh (gần 1 kg)
+ja|二百グラム|にひゃくグラム|200 gam
+ja|あぁ||a, ôi
+ja|振り込み|ふりこみ|chuyển khoản
+ja|三百グラム|さんびゃくグラム|300 gam
+ja|十メートル|じゅうメートル|10 mét
+ja|お願いします|おねがいします|xin, làm ơn
+ja|五ページ|ごページ|trang 5
+ja|あかちゃん||em bé
+ja|抱きしめた|だきしめた|đã ôm chặt (抱きしめる)
+ja|第4|だい4|thứ 4, số 4
+ja|ミミッキュ||Mimikyu (tên riêng)
+ja|五キロ|ごキロ|5 kí
+ja|鯛|たい|cá tráp
+ja|ボンネット||nắp ca pô xe
+ja|ちなみに||nhân tiện nói thêm
+ja|ケン||Ken (tên người)
+ja|ひげ||râu
+ja|あまりに||quá, quá mức
+ja|ひと眠り|ひとねむり|chợp mắt một lát
+ja|レイチェル||Rachel (tên người)
+ja|年々|ねんねん|năm này qua năm khác
+ja|たたって||để lại hậu quả xấu (たたる)
+ja|飢え|うえ|cơn đói, nạn đói
+ja|蠢いている|うごめいている|đang ngọ nguậy (蠢く)
+ja|うしろ||phía sau
+ja|十ページ|じゅっページ|trang 10
+ja|ご支援|ごしえん|sự ủng hộ, giúp đỡ (lịch sự)
+ja|アンドレア||Andrea (tên người)
+ja|言い表せない|いいあらわせない|không diễn tả được (言い表す)
+ja|英|えい|Anh, tiếng Anh
+ja|此の|この|này (cách viết cũ)
+ja|ご座います|ございます|có, là (lịch sự)
+ja|200ポイント|200ポイント|200 điểm
+ja|目覚ましい|めざましい|nổi bật, đáng kinh ngạc
+ja|ジョージ||George (tên người)
+ja|やいなや||vừa mới… thì đã
+ja|100メートル|100メートル|100 mét
+ja|12秒|12びょう|12 giây
+ja|威嚇|いかく|sự đe dọa
+ja|にわか雨|にわかあめ|mưa rào bất chợt
+ja|中々|なかなか|khá, mãi mà
+ja|人付き合い|ひとづきあい|sự giao thiệp với người khác
+ja|くい||ăn (食い)
+ja|シェイクスピア||Shakespeare (nhà văn Anh)
+ja|まさかの||không ngờ tới
+ja|打ち勝つ|うちかつ|vượt qua, chiến thắng
+ja|ぴりぴり||cay rát, tê tê
+ja|ボード||ván, bảng
+ja|余り|あまり|phần thừa
+ja|っ||(âm ngắt gọn cuối câu)
+ja|Mary||Mary (tên người)
+ja|ちり||bụi
+ja|2ヶ月|2かげつ|2 tháng
+ja|ネタ切れ|ネタぎれ|cạn ý tưởng
+ja|なびいていた||đã bay phấp phới (なびく)
+ja|ロング||dài
+ja|泣き声|なきごえ|tiếng khóc
+ja|どかして||dẹp sang bên (どかす)
+ja|町並み|まちなみ|dãy phố, cảnh phố
+ja|食い止めなければならない|くいとめなければならない|phải ngăn chặn (食い止める)
+ja|フェンス||hàng rào
+ja|めぐらせている||đang bao quanh (めぐらす)
+ja|かこつけて||viện cớ (かこつける)
+ja|空き地|あきち|bãi đất trống
+ja|滅入らせた|めいらせた|làm cho chán nản
+ja|ツアー||chuyến lưu diễn, chuyến đi
+ja|ジャック||Jack (tên người)
+ja|めちゃめちゃ||tan tành, lộn xộn
+ja|とらわれて||bị cuốn vào, câu nệ (とらわれる)
+ja|やりくり||xoay xở
+ja|ふとした||tình cờ, nhỏ nhặt
+ja|二通り|にとおり|hai cách
+ja|申込書|もうしこみしょ|đơn đăng ký
+ja|レッド||Red (tên người)
+ja|Wang||Vương (họ người)
+ja|青ざめた|あおざめた|tái mặt (青ざめる)
+ja|ユニット||đơn vị, bộ
+ja|書き留めた|かきとめた|đã ghi lại (書き留める)
+ja|遠吠え|とおぼえ|tiếng tru từ xa
+ja|樫|かし|gỗ sồi
+ja|相まって|あいまって|kết hợp với nhau
+ja|じきじき||đích thân
+ja|ミツバチ||ong mật
+ja|そういった||như thế, kiểu đó
+ja|陥る|おちいる|rơi vào (tình trạng xấu)
+ja|着の身着のまま|きのみきのまま|chỉ với bộ đồ trên người
+ja|書き込めます|かきこめます|có thể viết vào (書き込む)
+ja|即して|そくして|dựa sát theo (即する)
+ja|食習慣|しょくしゅうかん|thói quen ăn uống
+ja|1年中|1ねんじゅう|suốt cả năm
+ja|ラズベリー||quả mâm xôi
+ja|1ヶ月|1かげつ|1 tháng
+ja|ちらりと||thoáng qua
+ja|すいすい||nhẹ nhàng, vun vút
+ja|通り抜けられて|とおりぬけられて|có thể lách qua (通り抜ける)
+ja|きかない||không có tác dụng, không được (きく)
+ja|裏切り|うらぎり|sự phản bội
+ja|ブラジル||nước Brazil
+ja|ポルトガル語|ポルトガルご|tiếng Bồ Đào Nha
+ja|やめ||thôi, dừng
+ja|でしょう||chắc là, có lẽ
+ja|クレカ||thẻ tín dụng
+ja|日中|にっちゅう|ban ngày
+ja|重さ|おもさ|cân nặng, độ nặng
+ja|C||C
+ja|加齢|かれい|sự già đi
+ja|かかされ||bị làm cho (xấu hổ)
+ja|さくら材|さくらざい|gỗ anh đào
+ja|DOS||DOS (hệ điều hành cũ)
+ja|モード||chế độ
+ja|レート||tỷ giá
+ja|引きつける|ひきつける|kéo về phía mình, hấp dẫn
+ja|龍|りゅう|con rồng
+ja|弱み|よわみ|điểm yếu
+ja|つけ込む|つけこむ|lợi dụng
+ja|悔しさ|くやしさ|sự cay cú, nỗi tiếc nuối
+ja|追いつこう|おいつこう|định đuổi kịp (追いつく)
+ja|多少なりとも|たしょうなりとも|dù ít dù nhiều
+ja|鳴り出した|なりだした|bắt đầu kêu (鳴り出す)
+ja|ずたずた||nát vụn
+ja|青あざ|あおあざ|vết bầm tím
+ja|振る舞った|ふるまった|đã cư xử (振る舞う)
+ja|禍根|かこん|mầm họa
+ja|ふためいた||cuống quýt (慌てふためく)
+ja|40才|40さい|40 tuổi
+ja|ニーズ||nhu cầu
+ja|口出し|くちだし|sự xen miệng vào
+ja|真っすぐ|まっすぐ|thẳng
+ja|キャリアウーマン||phụ nữ theo đuổi sự nghiệp
+ja|お年玉|おとしだま|tiền lì xì
+ja|くんで||múc (汲む)
+ja|ごみ箱|ごみばこ|thùng rác
+ja|大みそか|おおみそか|ngày cuối năm
+ja|枯らす|からす|làm khô héo
+ja|レモン||quả chanh
+ja|柿|かき|quả hồng
+ja|饅頭|まんじゅう|bánh bao
+ja|ほのか||thoang thoảng
+ja|ごま||mè, vừng
+ja|じゃがいも||khoai tây
+ja|出掛けた|でかけた|đã đi ra ngoài (出掛ける)
+ja|銅メダル|どうメダル|huy chương đồng
+ja|濡れる|ぬれる|bị ướt
+ja|買い替えた|かいかえた|đã mua cái mới thay (買い替える)
+ja|欠かさない|かかさない|không bỏ sót lần nào (欠かす)
+ja|お早め|おはやめ|sớm (lịch sự)
+ja|乗り越してしまった|のりこしてしまった|lỡ đi quá ga (乗り越す)
+ja|達した|たっした|đã đạt đến (達する)
+ja|ペンギン||chim cánh cụt
+ja|五センチ|ごセンチ|5 xăng ti mét
+ja|かく||vẽ, viết
+ja|師匠|ししょう|sư phụ
+ja|ピアニスト||nghệ sĩ piano
+ja|関わる|かかわる|liên quan, tham gia vào
+ja|順序よく|じゅんじょよく|theo đúng thứ tự
+ja|ええと||để xem nào
+ja|入り口|いりぐち|lối vào
+ja|セールス||việc chào hàng
+ja|濡れた|ぬれた|đã ướt (濡れる)
+ja|先々月|せんせんげつ|tháng trước nữa
+ja|先々週|せんせんしゅう|tuần trước nữa
+ja|おまちください||xin hãy chờ
+ja|八十パーセント|はちじゅっパーセント|80 phần trăm
+ja|八十センチ|はちじゅっセンチ|80 xăng ti mét
+ja|大きさ|おおきさ|độ lớn, kích cỡ
+ja|一リットル|いちリットル|1 lít
+ja|鶴|つる|con hạc
+ja|長さ|ながさ|chiều dài
+ja|ずらりと||thành dãy dài
+ja|すいか||dưa hấu
+ja|木の葉|このは|lá cây
+ja|山の上|やまのうえ|trên núi
+ja|流れ込む|ながれこむ|chảy vào
+ja|流れ出た|ながれでた|đã chảy ra (流れ出る)
+ja|掛かっている|かかっている|đang treo (掛かる)
+ja|話し方|はなしかた|cách nói chuyện
+ja|じゃんけん||oẳn tù tì
+ja|引分け|ひきわけ|hòa (tỉ số)
+ja|何々|なになに|cái này cái nọ
+ja|ありがたさ||sự đáng quý, công ơn
+ja|もしかすると||có thể là, không chừng
+ja|もしかしたら||có lẽ, biết đâu
+ja|ずうっと||suốt, mãi
+ja|やたら||bừa bãi, quá mức
+ja|体つき|からだつき|dáng người
+ja|五十ミリ|ごじゅうミリ|50 mi li mét
+ja|清む|すむ|trong trẻo
+ja|亀|かめ|con rùa
+ja|甲羅|こうら|mai rùa
+ja|咥える|くわえる|ngậm
+ja|架かっている|かかっている|đang bắc qua (架かる)
+ja|ギリシャ||Hy Lạp
+ja|麦|むぎ|lúa mạch
+ja|守り|まもり|hàng thủ, sự phòng thủ
+ja|言葉遣い|ことばづかい|cách dùng từ
+ja|激しさ|はげしさ|sự dữ dội, khốc liệt
+ja|送り仮名|おくりがな|kana đi kèm sau chữ Hán
+ja|振り仮名|ふりがな|kana ghi cách đọc chữ Hán
+ja|ごぞんじ||biết (kính ngữ)
+ja|落着く|おちつく|bình tĩnh lại
+ja|暖かさ|あたたかさ|sự ấm áp
+ja|ご苦労様|ごくろうさま|cảm ơn đã vất vả
+ja|おまちどおさま||xin lỗi đã để chờ lâu
+ja|お待たせしました|おまたせしました|xin lỗi đã để chờ
+ja|軽さ|かるさ|độ nhẹ
+ja|だらしない||luộm thuộm
+ja|適確|てきかく|chuẩn xác
+ja|眠り|ねむり|giấc ngủ
+ja|おおざっぱ||qua loa, đại khái
+ja|六十キロ|ろくじゅっキロ|60 ki lô mét
+ja|カセットテープ||băng cát xét
+ja|差し込む|さしこむ|cắm vào
+ja|まんじゅう||bánh bao
+ja|海苔|のり|rong biển
+ja|お出掛け|おでかけ|đi ra ngoài (lịch sự)
+ja|言い渡した|いいわたした|đã tuyên (言い渡す)
+ja|見回る|みまわる|đi tuần
+ja|猟師|りょうし|thợ săn
+ja|我が国|わがくに|nước ta
+ja|隙|すき|khe hở, sơ hở
+ja|そんなふうに||theo kiểu đó, như thế
+ja|搾る|しぼる|vắt (sữa, nước)
+ja|摂氏|せっし|độ C
+ja|剣|けん|kiếm
+ja|ごとく||như là
+ja|ベートーベン||Beethoven (nhà soạn nhạc)
+ja|五十グラム|ごじゅうグラム|50 gam
+ja|浸かった|つかった|bị ngập (浸かる)
+ja|馬鹿げた|ばかげた|ngớ ngẩn
+ja|抑える|おさえる|kìm nén
+ja|屈しよう|くっしよう|chịu khuất phục (屈する)
+ja|振り回されている|ふりまわされている|bị quay như chong chóng (振り回す)
+ja|あきあきしている||chán ngấy (あきあきする)
+ja|置き忘れてきたらしい|おきわすれてきたらしい|hình như đã để quên (置き忘れる)
+ja|ホームレス||người vô gia cư
+ja|ノーベル賞|ノーベルしょう|giải Nobel
+ja|惹かれた|ひかれた|bị cuốn hút (惹かれる)
+ja|波紋|はもん|gợn sóng, tác động lan rộng
+ja|べき||nên, phải
+ja|真摯|しんし|chân thành, nghiêm túc
+ja|すれすれ||sát sạt
+ja|ぎこちない||gượng gạo, vụng về
+ja|ファーストフード店|ファーストフードてん|quán đồ ăn nhanh
+ja|お繰り合わせ|おくりあわせ|sự thu xếp (lịch sự)
+ja|捉える|とらえる|nắm bắt, nhìn nhận
+ja|バカンス||kỳ nghỉ dài
+ja|いざしらず||thì không nói, chứ còn
+ja|だったら||nếu vậy thì
+ja|小池|こいけ|Koike (họ người)
+ja|何枚|なんまい|mấy tờ
+ja|何語|なにご|tiếng gì
+ja|右側|みぎがわ|bên phải
+ja|救助隊|きゅうじょたい|đội cứu hộ
+ja|海老|えび|con tôm
+ja|松井|まつい|Matsui (họ người)
+ja|一億円|いちおくえん|một trăm triệu yên
+ja|死後|しご|sau khi chết
+ja|羽目|はめ|tình cảnh, nông nỗi
+ja|赤外線|せきがいせん|tia hồng ngoại
+ja|紫外線|しがいせん|tia tử ngoại
+ja|略儀|りゃくぎ|hình thức giản lược
+ja|書中|しょちゅう|trong thư
+ja|全国民|ぜんこくみん|toàn dân
+ja|後世|こうせい|đời sau
+ja|株価|かぶか|giá cổ phiếu
+ja|指数|しすう|chỉ số
+ja|乱入|らんにゅう|sự xông vào
+ja|第一|だいいち|thứ nhất
+ja|包囲|ほうい|sự bao vây
+ja|新宿区|しんじゅくく|quận Shinjuku
+ja|三軒|さんげん|ba căn nhà
+ja|医学部|いがくぶ|khoa y
+ja|図書館員|としょかんいん|nhân viên thư viện
+ja|日本製|にほんせい|hàng Nhật
+ja|結婚式|けっこんしき|lễ cưới
+ja|五十代|ごじゅうだい|tuổi năm mươi mấy
+ja|最大|さいだい|lớn nhất
+ja|間食|かんしょく|ăn vặt
+ja|手品師|てじなし|ảo thuật gia
+ja|接戦|せっせん|trận đấu sát nút
+ja|高所|こうしょ|nơi cao
+ja|恐怖症|きょうふしょう|chứng sợ hãi
+ja|臆病者|おくびょうもの|kẻ nhát gan
+ja|紅白|こうはく|đỏ và trắng
+ja|面影|おもかげ|bóng dáng xưa
+ja|全土|ぜんど|toàn lãnh thổ
+ja|離陸|りりく|sự cất cánh
+ja|悲観論|ひかんろん|quan điểm bi quan
+ja|新機能|しんきのう|chức năng mới
+ja|駆使|くし|sự vận dụng thành thạo
+ja|効率化|こうりつか|việc nâng cao hiệu suất
+ja|迫力|はくりょく|sức cuốn hút mạnh
+ja|高品質|こうひんしつ|chất lượng cao
+ja|大都市|だいとし|thành phố lớn
+ja|目先|めさき|trước mắt
+ja|両国|りょうこく|hai nước
+ja|立派|りっぱ|tuyệt vời, đáng nể
+ja|人間的|にんげんてき|có tình người
+ja|盲目|もうもく|mù quáng, mù
+ja|髪形|かみがた|kiểu tóc
+ja|余震|よしん|dư chấn
+ja|新作|しんさく|tác phẩm mới
+ja|前作|ぜんさく|tác phẩm trước
+ja|文法的|ぶんぽうてき|về mặt ngữ pháp
+ja|最大限|さいだいげん|mức tối đa
+ja|煩雑|はんざつ|rắc rối, phiền phức
+ja|早期|そうき|giai đoạn sớm
+ja|根絶|こんぜつ|sự diệt tận gốc
+ja|汚職|おしょく|tham nhũng
+ja|発覚|はっかく|bị lộ ra
+ja|植民|しょくみん|thực dân
+ja|今世紀|こんせいき|thế kỷ này
+ja|左翼|さよく|cánh tả
+ja|安逸|あんいつ|sự nhàn hạ
+ja|軍人|ぐんじん|quân nhân
+ja|不明確|ふめいかく|không rõ ràng
+ja|予見|よけん|sự thấy trước
+ja|持病|じびょう|bệnh mãn tính
+ja|物質的|ぶっしつてき|về vật chất
+ja|精神的|せいしんてき|về tinh thần
+ja|帳簿|ちょうぼ|sổ sách
+ja|競技場|きょうぎじょう|sân thi đấu
+ja|運転士|うんてんし|người lái tàu
+ja|間近|まぢか|ngay gần, sắp tới
+ja|攻撃的|こうげきてき|hung hăng
+ja|独創的|どくそうてき|độc đáo
+ja|学界|がっかい|giới học thuật
+ja|特典|とくてん|ưu đãi đặc biệt
+ja|分割|ぶんかつ|sự chia ra
+ja|新規|しんき|mới
+ja|土壇場|どたんば|phút chót
+ja|白紙|はくし|giấy trắng
+ja|旧友|きゅうゆう|bạn cũ
+ja|作曲家|さっきょくか|nhà soạn nhạc
+ja|口論|こうろん|cuộc cãi vã
+ja|百合|ゆり|hoa loa kèn, hoa ly
+ja|何年|なんねん|mấy năm, năm nào
+ja|来学期|らいがっき|học kỳ sau
+ja|出場|しゅつじょう|sự ra thi đấu
+ja|国中|くにじゅう|khắp cả nước
+ja|再検査|さいけんさ|kiểm tra lại
+ja|親元|おやもと|nhà cha mẹ
+ja|叔父|おじ|chú, cậu
+ja|典型的|てんけいてき|điển hình
+ja|風呂|ふろ|bồn tắm
+ja|約五|やくご|khoảng năm
+ja|上海|シャンハイ|Thượng Hải
+ja|欠航|けっこう|hủy chuyến bay, chuyến tàu
+ja|入場券|にゅうじょうけん|vé vào cửa
+ja|担当|たんとう|sự phụ trách
+ja|不安定|ふあんてい|không ổn định
+ja|駅前|えきまえ|trước ga
+ja|外国語|がいこくご|ngoại ngữ
+ja|一級|いっきゅう|cấp một, hạng nhất
+ja|経営|けいえい|sự kinh doanh
+ja|偽物|にせもの|đồ giả
+ja|定期的|ていきてき|định kỳ
+ja|御両親|ごりょうしん|bố mẹ (của người khác)
+ja|徹底的|てっていてき|triệt để
+ja|手先|てさき|đầu ngón tay, đôi tay
+ja|医療|いりょう|y tế
+ja|救助|きゅうじょ|sự cứu hộ
+ja|六十秒|ろくじゅうびょう|60 giây
+ja|一年中|いちねんじゅう|suốt cả năm
+ja|上唇|うわくちびる|môi trên
+ja|住宅地|じゅうたくち|khu dân cư
+ja|補助金|ほじょきん|tiền trợ cấp
+ja|社会的|しゃかいてき|mang tính xã hội
+ja|野原|のはら|cánh đồng
+ja|大|だい|lớn, to
+ja|香港|ほんこん|Hồng Kông
+ja|参加者|さんかしゃ|người tham gia
+ja|一段|いちだん|một bậc
+ja|親子|おやこ|cha mẹ và con
+ja|食後|しょくご|sau bữa ăn
+ja|豆腐|とうふ|đậu phụ
+ja|近年|きんねん|những năm gần đây
+ja|具体的|ぐたいてき|cụ thể
+ja|進行中|しんこうちゅう|đang tiến hành
+ja|契約書|けいやくしょ|bản hợp đồng
+ja|伯父|おじ|bác trai
+ja|食生活|しょくせいかつ|chế độ ăn uống
+ja|同一人物|どういつじんぶつ|cùng một người
+ja|小企業|しょうきぎょう|doanh nghiệp nhỏ
+ja|合格率|ごうかくりつ|tỉ lệ đỗ
+ja|八十|はちじゅう|tám mươi
+ja|罰金|ばっきん|tiền phạt
+ja|科学者|かがくしゃ|nhà khoa học
+ja|三年間|さんねんかん|trong ba năm
+ja|同窓生|どうそうせい|bạn cùng trường
+ja|放送局|ほうそうきょく|đài phát sóng
+ja|一年間|いちねんかん|trong một năm
+ja|交通費|こうつうひ|tiền đi lại
+ja|販売機|はんばいき|máy bán hàng
+ja|千円札|せんえんさつ|tờ 1000 yên
+ja|旧市役所|きゅうしやくしょ|tòa thị chính cũ
+ja|第一章|だいいっしょう|chương 1
+ja|第三課|だいさんか|bài 3
+ja|滅多|めった|hiếm khi (đi với ない)
+ja|修理代|しゅうりだい|tiền sửa chữa
+ja|社員|しゃいん|nhân viên công ty
+ja|五十|ごじゅう|năm mươi
+ja|全財産|ぜんざいさん|toàn bộ tài sản
+ja|無|む|không có
+ja|頭皮|とうひ|da đầu
+ja|人前|ひとまえ|trước mặt mọi người
+ja|屈辱|くつじょく|sự nhục nhã
+ja|彫像|ちょうぞう|bức tượng
+ja|木片|もくへん|mảnh gỗ
+ja|塩水|しおみず|nước muối
+ja|両社|りょうしゃ|cả hai công ty
+ja|新薬|しんやく|thuốc mới
+ja|臨床|りんしょう|lâm sàng
+ja|称賛|しょうさん|sự khen ngợi
+ja|作動|さどう|sự vận hành (máy)
+ja|河豚|ふぐ|cá nóc
+ja|年収|ねんしゅう|thu nhập một năm
+ja|返金|へんきん|sự hoàn tiền
+ja|応募者|おうぼしゃ|người ứng tuyển
+ja|溺死|できし|chết đuối
+ja|顧客|こきゃく|khách hàng
+ja|無名|むめい|vô danh
+ja|勝手|かって|tự tiện
+ja|病人|びょうにん|người bệnh
+ja|大阪弁|おおさかべん|giọng Osaka
+ja|教育論|きょういくろん|lý luận giáo dục
+ja|上出来|じょうでき|làm rất tốt
+ja|四十年間|よんじゅうねんかん|trong bốn mươi năm
+ja|味気|あじけ|sự thú vị
+ja|通院|つういん|đi khám ở bệnh viện đều đặn
+ja|愛着|あいちゃく|sự gắn bó
+ja|店主|てんしゅ|chủ tiệm
+ja|山田|やまだ|Yamada (họ người)
+ja|旅行中|りょこうちゅう|trong lúc du lịch
+ja|領事館|りょうじかん|lãnh sự quán
+ja|寝台車|しんだいしゃ|toa giường nằm
+ja|北海道|ほっかいどう|Hokkaido
+ja|一粒|ひとつぶ|một hạt
+ja|味噌汁|みそしる|canh miso
+ja|黒髪|くろかみ|tóc đen
+ja|一晩|ひとばん|một đêm
+ja|発表用|はっぴょうよう|dùng để thuyết trình
+ja|年賀状|ねんがじょう|thiệp chúc Tết
+ja|二割|にわり|hai mươi phần trăm
+ja|輸入品|ゆにゅうひん|hàng nhập khẩu
+ja|風邪薬|かぜぐすり|thuốc cảm
+ja|大雪|おおゆき|tuyết lớn
+ja|怪我人|けがにん|người bị thương
+ja|山道|やまみち|đường núi
+ja|日本領|にほんりょう|lãnh thổ Nhật Bản
+ja|新入|しんにゅう|người mới vào
+ja|英会話|えいかいわ|hội thoại tiếng Anh
+ja|学術的|がくじゅつてき|mang tính học thuật
+ja|学級会|がっきゅうかい|buổi họp lớp
+ja|在学中|ざいがくちゅう|khi đang đi học
+ja|百科|ひゃっか|bách khoa
+ja|事典|じてん|từ điển bách khoa
+ja|人文|じんぶん|nhân văn
+ja|野球部|やきゅうぶ|câu lạc bộ bóng chày
+ja|間接的|かんせつてき|gián tiếp
+ja|年下|としした|người nhỏ tuổi hơn
+ja|対照的|たいしょうてき|tương phản
+ja|一晩中|ひとばんじゅう|suốt đêm
+ja|保健室|ほけんしつ|phòng y tế
+ja|化粧品|けしょうひん|mỹ phẩm
+ja|立入禁止|たちいりきんし|cấm vào
+ja|約三倍|やくさんばい|khoảng ba lần
+ja|小数点|しょうすうてん|dấu thập phân
+ja|夜道|よみち|đường ban đêm
+ja|朝日|あさひ|nắng sớm, mặt trời buổi sáng
+ja|水産業|すいさんぎょう|ngành thủy sản
+ja|文芸部|ぶんげいぶ|câu lạc bộ văn nghệ
+ja|部員|ぶいん|thành viên câu lạc bộ
+ja|偉人|いじん|vĩ nhân
+ja|休日|きゅうじつ|ngày nghỉ
+ja|部活|ぶかつ|hoạt động câu lạc bộ
+ja|国技|こくぎ|môn thể thao quốc gia
+ja|優勝者|ゆうしょうしゃ|người vô địch
+ja|一点|いってん|một điểm
+ja|合理的|ごうりてき|hợp lý
+ja|関係者|かんけいしゃ|người liên quan
+ja|明朝|みょうちょう|sáng mai
+ja|横道|よこみち|đường ngang, chuyện ngoài lề
+ja|寝室|しんしつ|phòng ngủ
+ja|邪魔|じゃま|cản trở, vướng
+ja|芸能界|げいのうかい|giới giải trí
+ja|原始時代|げんしじだい|thời nguyên thủy
+ja|実用的|じつようてき|thực dụng
+ja|研究者|けんきゅうしゃ|nhà nghiên cứu
+ja|経済学|けいざいがく|kinh tế học
+ja|傷口|きずぐち|miệng vết thương
+ja|会費|かいひ|hội phí
+ja|特売日|とくばいび|ngày giảm giá
+ja|免税店|めんぜいてん|cửa hàng miễn thuế
+ja|新製品|しんせいひん|sản phẩm mới
+ja|三年生|さんねんせい|học sinh năm ba
+ja|書面|しょめん|văn bản
+ja|小売店|こうりてん|cửa hàng bán lẻ
+ja|授業料|じゅぎょうりょう|học phí
+ja|夏目|なつめ|Natsume (họ người)
+ja|漱石|そうせき|Soseki (tên nhà văn)
+ja|造船業|ぞうせんぎょう|ngành đóng tàu
+ja|不要|ふよう|không cần
+ja|赤信号|あかしんごう|đèn đỏ
+ja|各駅|かくえき|mỗi ga
+ja|祖父母|そふぼ|ông bà
+ja|送別会|そうべつかい|tiệc chia tay
+ja|百兆円|ひゃくちょうえん|một trăm nghìn tỉ yên
+ja|耳元|みみもと|bên tai
+ja|応接室|おうせつしつ|phòng tiếp khách
+ja|節水|せっすい|sự tiết kiệm nước
+ja|入院中|にゅういんちゅう|đang nằm viện
+ja|年末|ねんまつ|cuối năm
+ja|親孝行|おやこうこう|hiếu thảo với cha mẹ
+ja|抽象的|ちゅうしょうてき|trừu tượng
+ja|人造湖|じんぞうこ|hồ nhân tạo
+ja|体系的|たいけいてき|có hệ thống
+ja|五番|ごばん|số năm
+ja|小学|しょうがく|tiểu học
+ja|二年生|にねんせい|học sinh năm hai
+ja|小麦粉|こむぎこ|bột mì
+ja|総理|そうり|thủ tướng
+ja|土日|どにち|thứ bảy và chủ nhật
+ja|数週間|すうしゅうかん|vài tuần
+ja|強敵|きょうてき|đối thủ mạnh
+ja|万病|まんびょう|mọi thứ bệnh
+ja|未曾有|みぞう|chưa từng có
+ja|大震災|だいしんさい|thảm họa động đất lớn
+ja|肝障害|かんしょうがい|tổn thương gan
+ja|島国|しまぐに|đảo quốc
+ja|六畳|ろくじょう|sáu chiếu (khoảng 10 m²)
+ja|人員|じんいん|nhân sự
+ja|喫緊|きっきん|cấp bách
+ja|日和|ひより|thời tiết đẹp để làm gì đó
+ja|欧州|おうしゅう|châu Âu
+ja|想像力|そうぞうりょく|trí tưởng tượng
+ja|最短|さいたん|ngắn nhất
+ja|不具合|ふぐあい|trục trặc
+ja|暴走族|ぼうそうぞく|băng đua xe
+ja|多額|たがく|số tiền lớn
+ja|決壊|けっかい|bị vỡ (đê)
+ja|多大|ただい|rất lớn
+ja|沙汰|さた|chuyện, tin tức
+ja|不注意|ふちゅうい|sự bất cẩn
+ja|部署間|ぶしょかん|giữa các phòng ban
+ja|欠如|けつじょ|sự thiếu
+ja|富士見町|ふじみちょう|phố Fujimi
+ja|宇宙船|うちゅうせん|tàu vũ trụ
+ja|被告|ひこく|bị cáo
+ja|諸説|しょせつ|nhiều giả thuyết
+ja|闘争|とうそう|cuộc đấu tranh
+ja|雨水|あまみず|nước mưa
+ja|遺憾|いかん|đáng tiếc
+ja|万障|ばんしょう|mọi trở ngại
+ja|一概|いちがい|(không) vơ đũa cả nắm
+ja|市政|しせい|chính quyền thành phố
+ja|被災地|ひさいち|vùng bị thiên tai
+ja|難航|なんこう|sự tiến triển khó khăn
+ja|減量|げんりょう|sự giảm cân
+ja|多角的|たかくてき|nhiều mặt
+ja|高血圧|こうけつあつ|cao huyết áp
+ja|先進国|せんしんこく|nước phát triển
+ja|疾患|しっかん|bệnh tật
+ja|魚介類|ぎょかいるい|hải sản
+ja|三割|さんわり|ba mươi phần trăm
+ja|懸念|けねん|sự lo ngại
+ja|順位|じゅんい|thứ hạng
+ja|殺害|さつがい|sự giết hại
+ja|在宅|ざいたく|ở nhà
+ja|納期|のうき|hạn giao hàng
+ja|穴場|あなば|chỗ hay ít người biết
+ja|経営者|けいえいしゃ|nhà kinh doanh
+ja|四十名|よんじゅうめい|bốn mươi người
+ja|謝罪|しゃざい|sự xin lỗi
+ja|対応策|たいおうさく|biện pháp đối phó
+ja|満席だったらしい|まんせきだったらしい|hình như đã kín chỗ
+ja|高齢|こうれい|tuổi cao
+ja|不|ふ|không
+ja|円安|えんやす|đồng yên giảm giá
+ja|節電|せつでん|tiết kiệm điện
+ja|旅先|たびさき|nơi đi du lịch
+ja|長年|ながねん|nhiều năm
+ja|実話|じつわ|chuyện có thật
+ja|恩師|おんし|người thầy có ơn
+ja|光栄|こうえい|vinh hạnh
+ja|仮説|かせつ|giả thuyết
+ja|被災|ひさい|bị thiên tai
+ja|疎遠に|そえんに|xa cách, ít liên lạc
+ja|病状|びょうじょう|tình trạng bệnh
+ja|快方|かいほう|sự hồi phục
+ja|独創|どくそう|sự độc đáo
+ja|決断|けつだん|sự quyết đoán
+ja|少子|しょうし|ít trẻ em
+ja|落胆|らくたん|sự thất vọng
+ja|雑用|ざつよう|việc vặt
+ja|煩雑だ|はんざつだ|rắc rối, phiền phức
+ja|利便|りべん|sự tiện lợi
+ja|再|さい|lại, lần nữa
+ja|逆境|ぎゃっきょう|nghịch cảnh
+ja|抽象|ちゅうしょう|sự trừu tượng
+ja|究明|きゅうめい|sự tìm ra (nguyên nhân)
+ja|繊細な|せんさいな|tinh tế, nhạy cảm
+ja|効率|こうりつ|hiệu suất
+ja|多角|たかく|nhiều mặt
+ja|初心|しょしん|tâm thế lúc ban đầu
+ja|精進|しょうじん|sự chuyên tâm rèn luyện
+ja|遺憾に|いかんに|đáng tiếc
+ja|接戦だった|せっせんだった|là trận sát nút
+ja|東京駅|とうきょうえき|ga Tokyo
+ja|早退|そうたい|về sớm
+ja|返品|へんぴん|trả lại hàng
+ja|今週中|こんしゅうちゅう|trong tuần này
+ja|社内|しゃない|trong công ty
+ja|最優先|さいゆうせん|ưu tiên hàng đầu
+ja|何回|なんかい|mấy lần
+ja|何名|なんめい|mấy người (lịch sự)
+ja|反対側|はんたいがわ|phía đối diện
+ja|窓側|まどがわ|phía cửa sổ
+ja|顔色|かおいろ|sắc mặt
+ja|保険証|ほけんしょう|thẻ bảo hiểm
+ja|口座|こうざ|tài khoản ngân hàng
+ja|証明書|しょうめいしょ|giấy chứng nhận
+ja|番号札|ばんごうふだ|thẻ số thứ tự
+ja|出前|でまえ|đồ ăn giao tận nơi
+ja|宅配便|たくはいびん|dịch vụ giao hàng tận nhà
+ja|道理|どうり|lẽ phải, lý lẽ
+ja|人数|にんずう|số người
+ja|担当者|たんとうしゃ|người phụ trách
+ja|一長一短|いっちょういったん|có ưu có nhược
+ja|何日|なんにち|mấy ngày, ngày mấy
+ja|放題|ほうだい|thoải mái, tha hồ
+ja|収納|しゅうのう|sự cất giữ đồ
+ja|本題|ほんだい|vấn đề chính
+ja|犬猿|けんえん|chó với khỉ (ghét nhau)
+ja|野暮|やぼ|thiếu tinh tế
+ja|昔話|むかしばなし|chuyện ngày xưa
+ja|楽天家|らくてんか|người lạc quan
+ja|鳥肌|とりはだ|da gà
+ja|目頭|めがしら|khóe mắt trong
+ja|得手|えて|sở trường
+ja|不得手|ふえて|sở đoản
+ja|出張中|しゅっちょうちゅう|đang đi công tác
+ja|添付|てんぷ|đính kèm
+ja|不手際|ふてぎわ|sự sơ suất
+ja|後日|ごじつ|hôm khác, sau này
+ja|精算|せいさん|thanh toán, quyết toán
+ja|欠勤|けっきん|nghỉ làm
+ja|賛同|さんどう|sự tán thành
+ja|論点|ろんてん|luận điểm
+ja|賛否|さんぴ|tán thành hay phản đối
+ja|飛躍|ひやく|bước nhảy vọt
+ja|双方|そうほう|cả hai bên
+ja|感情的|かんじょうてき|theo cảm tính
+ja|一存|いちぞん|ý riêng một mình
+ja|名店|めいてん|quán nổi tiếng
+ja|食材|しょくざい|nguyên liệu nấu ăn
+ja|衝動|しょうどう|sự bốc đồng
+ja|安物|やすもの|đồ rẻ tiền
+ja|老後|ろうご|tuổi già
+ja|本末転倒|ほんまつてんとう|lẫn lộn chính phụ
+ja|絶景|ぜっけい|cảnh đẹp tuyệt vời
+ja|三日坊主|みっかぼうず|người cả thèm chóng chán
+ja|試行錯誤|しこうさくご|thử đi thử lại
+ja|独学|どくがく|tự học
+ja|間際|まぎわ|sát lúc
+ja|自業自得|じごうじとく|tự làm tự chịu
+ja|一難|いちなん|một tai nạn
+ja|高齢化|こうれいか|già hóa dân số
+ja|価値観|かちかん|quan niệm giá trị
+ja|吉日|きちじつ|ngày tốt
+ja|当面|とうめん|trước mắt, tạm thời
+ja|二兎|にと|hai con thỏ
+ja|不備|ふび|sự thiếu sót
+ja|更新|こうしん|cập nhật, gia hạn
+ja|敷金|しききん|tiền đặt cọc thuê nhà
+ja|再起動|さいきどう|khởi động lại
+ja|遠距離|えんきょり|khoảng cách xa
+ja|気心|きごころ|tính nết
+ja|間一髪|かんいっぱつ|suýt soát
+ja|彼岸|ひがん|tiết xuân phân, thu phân
+ja|結末|けつまつ|kết cục
+ja|御社|おんしゃ|quý công ty
+ja|内定|ないてい|được nhận việc (chưa chính thức)
+ja|百聞|ひゃくぶん|trăm nghe
+ja|後悔先|こうかいさき|hối hận trước
+ja|福来|ふくきたる|phúc đến
+ja|台下|だいした|dưới đài
+ja|大海|たいかい|biển lớn
+ja|三文|さんもん|ba xu
+ja|千里|せんり|nghìn dặm
+ja|十時半|じゅうじはん|mười giờ rưỡi
+ja|何冊|なんさつ|mấy quyển
+ja|接客|せっきゃく|tiếp khách
+ja|納品|のうひん|giao hàng
+ja|本日中|ほんじつちゅう|trong hôm nay
+ja|境目|さかいめ|ranh giới
+ja|企画書|きかくしょ|bản kế hoạch
+ja|全体的|ぜんたいてき|về tổng thể
+ja|単価|たんか|đơn giá
+ja|来週中|らいしゅうちゅう|trong tuần sau
+ja|不幸中|ふこうちゅう|trong cái rủi
+ja|防止策|ぼうしさく|biện pháp phòng tránh
+ja|後継者|こうけいしゃ|người kế nghiệp
+ja|一時間後|いちじかんご|một tiếng sau
+ja|形見|かたみ|kỷ vật
+ja|何軒|なんけん|mấy căn, mấy tiệm
+ja|通行人|つうこうにん|người qua đường
+ja|異国|いこく|đất khách
+ja|麦畑|むぎばたけ|ruộng lúa mạch
+ja|宛先|あてさき|địa chỉ người nhận
+ja|支配人|しはいにん|người quản lý
+ja|掃除係|そうじがかり|người phụ trách dọn dẹp
+ja|前夜|ぜんや|đêm trước
+ja|何色|なにいろ|màu gì
+ja|六時半|ろくじはん|sáu giờ rưỡi
+ja|北京|ペキン|Bắc Kinh
+ja|看護師|かんごし|y tá
+ja|炊飯器|すいはんき|nồi cơm điện
+ja|六箱|ろっぱこ|sáu hộp
+ja|一箱|ひとはこ|một hộp
+ja|発送|はっそう|gửi đi
+ja|初心者|しょしんしゃ|người mới bắt đầu
+ja|初日|しょにち|ngày đầu tiên
+ja|夜勤|やきん|ca đêm
+ja|両面|りょうめん|hai mặt
+ja|数回|すうかい|vài lần
+ja|三箱|さんぱこ|ba hộp
+ja|腕時計|うでどけい|đồng hồ đeo tay
+ja|四箱|よんはこ|bốn hộp
+ja|料理人|りょうりにん|đầu bếp
+ja|五箱|ごはこ|năm hộp
+ja|二箱|ふたはこ|hai hộp
+ja|夕食|ゆうしょく|bữa tối
+ja|満席|まんせき|kín chỗ
+ja|二十年間|にじゅうねんかん|trong hai mươi năm
+ja|文通|ぶんつう|trao đổi thư từ
+ja|十五年後|じゅうごねんご|mười lăm năm sau
+ja|修理屋|しゅうりや|tiệm sửa chữa
+ja|一番上|いちばんうえ|trên cùng
+ja|各家庭|かくかてい|mỗi gia đình
+ja|五日目|いつかめ|ngày thứ năm
+ja|屋台|やたい|quầy hàng rong
+ja|軒下|のきした|dưới mái hiên
+ja|面接室|めんせつしつ|phòng phỏng vấn
+ja|受講料|じゅこうりょう|học phí khóa học
+ja|自発的|じはつてき|tự giác, tự nguyện
+ja|根本的|こんぽんてき|căn bản
+ja|広報部|こうほうぶ|phòng quan hệ công chúng
+ja|連携|れんけい|sự phối hợp
+ja|適任者|てきにんしゃ|người phù hợp
+ja|始業|しぎょう|bắt đầu giờ làm, giờ học
+ja|人事部|じんじぶ|phòng nhân sự
+ja|試行|しこう|sự thử nghiệm
+ja|数年|すうねん|vài năm
+ja|本番|ほんばん|lúc diễn thật, thi thật
+ja|一時的|いちじてき|tạm thời
+ja|再教育|さいきょういく|đào tạo lại
+ja|工程|こうてい|công đoạn
+ja|昨年|さくねん|năm ngoái
+ja|当社|とうしゃ|công ty chúng tôi
+ja|投稿|とうこう|bài đăng, gửi bài
+ja|先月分|せんげつぶん|phần của tháng trước
+ja|約二|やくに|khoảng hai
+ja|経理部|けいりぶ|phòng kế toán
+ja|学費|がくひ|học phí
+ja|基調|きちょう|tông chủ đạo
+ja|過大|かだい|quá mức
+ja|要約|ようやく|sự tóm tắt
+ja|客観性|きゃっかんせい|tính khách quan
+ja|逸話|いつわ|giai thoại
+ja|数量|すうりょう|số lượng
+ja|営業部|えいぎょうぶ|phòng kinh doanh
+ja|決着|けっちゃく|sự ngã ngũ
+ja|約十|やくじゅう|khoảng mười
+ja|約三|やくさん|khoảng ba
+ja|効率的|こうりつてき|hiệu quả
+ja|是非|ぜひ|nhất định
+ja|心理学|しんりがく|tâm lý học
+ja|一年後|いちねんご|một năm sau
+ja|当初|とうしょ|lúc ban đầu
+ja|共有|きょうゆう|sự chia sẻ
+ja|三日間後|みっかかんご|sau ba ngày
+ja|三年後|さんねんご|ba năm sau
+ja|代価|だいか|cái giá phải trả
+ja|利用者|りようしゃ|người sử dụng
+ja|商談|しょうだん|đàm phán làm ăn
+ja|相手側|あいてがわ|phía đối phương
+ja|転入|てんにゅう|chuyển đến
+ja|悪臭|あくしゅう|mùi hôi
+ja|廃水|はいすい|nước thải
+ja|元看護師|もとかんごし|cựu y tá
+ja|川辺|かわべ|bờ sông
+ja|何百人|なんびゃくにん|mấy trăm người
+ja|連絡先|れんらくさき|thông tin liên lạc
+ja|路地|ろじ|con hẻm
+ja|創設者|そうせつしゃ|người sáng lập
+ja|有名人|ゆうめいじん|người nổi tiếng
+ja|来館者|らいかんしゃ|khách đến tham quan
+ja|大量|たいりょう|số lượng lớn
+ja|閉校|へいこう|trường đóng cửa
+ja|路線|ろせん|tuyến đường
+ja|高齢者|こうれいしゃ|người cao tuổi
+ja|病室|びょうしつ|phòng bệnh
+ja|元先生|もとせんせい|cựu giáo viên
+ja|二週間後|にしゅうかんご|hai tuần sau
+ja|元医者|もといしゃ|cựu bác sĩ
+ja|元運転手|もとうんてんしゅ|cựu tài xế
+ja|元料理人|もとりょうりにん|cựu đầu bếp
+ja|お聞かせください|おきかせください|xin hãy cho nghe, cho biết
+ja|お見せ|おみせ|cho xem (lịch sự)
+ja|お大事に|おだいじに|chúc mau khỏe
+ja|見たり|みたり|lúc thì xem, nào là xem
+ja|撮ったり|とったり|lúc thì chụp, nào là chụp
+ja|みて||thử (…て みる)
+ja|何名様|なんめいさま|mấy vị khách
+ja|お待ちください|おまちください|xin hãy chờ
+ja|一緒に|いっしょに|cùng nhau
+ja|日本中|にほんじゅう|khắp nước Nhật
+ja|レヴィ||Levi (tên nhân vật)
+ja|一泊|いっぱく|ở lại một đêm
+ja|奈良|なら|Nara (tên nơi ở Nhật)
+ja|一回目|いっかいめ|lần thứ nhất
+ja|前職|ぜんしょく|công việc trước
+ja|心配性|しんぱいしょう|tính hay lo
+ja|一歩|いっぽ|một bước
+ja|一口|ひとくち|một miếng, một ngụm
+ja|一通|いっつう|một lá (thư)
+ja|一週間後|いっしゅうかんご|một tuần sau
