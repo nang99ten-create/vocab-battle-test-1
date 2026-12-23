@@ -38,21 +38,21 @@ Object.assign(YX,{
   fl:{src:YU('fl'),w:1344,h:756}});
 const YB={ // thân cột băng (để co giãn đúng cỡ): bề rộng, bề cao của phần thân trong ảnh gốc
   pl:[199,298],pr:[191,297],ml:[137,217],mr:[141,217],cb:[253,309]};
-const YT={idle:YU('y1'),nho:YU('nho'),w:315,h:398,ax:140.5,gy:392};
+const YTI={idle:YU('y1'),nho:YU('nho'),w:315,h:398,ax:140.5,gy:392};
 const yr=(a,b)=>a+Math.random()*(b-a);
 
 // ---------- đăng ký nhân vật ----------
 (()=>{
   const so=CHS.length,TW=283;
-  SPR.yt1=SPR.yt2=YT.idle;NHO.yt1=NHO.yt2=YT.nho;
-  HOMEAX.yt1=HOMEAX.yt2=YT.ax/YT.w;CARDBB.yt1=CARDBB.yt2=[0,1];
+  SPR.yt1=SPR.yt2=YTI.idle;NHO.yt1=NHO.yt2=YTI.nho;
+  HOMEAX.yt1=HOMEAX.yt2=YTI.ax/YTI.w;CARDBB.yt1=CARDBB.yt2=[0,1];
   const sk=['Băng Sơn Đột Thích!'],ult='LIÊN KÍCH BĂNG GIÁ!';
   CHS.push({n:'Yeti Hydrosmind',F:[
     {img:'yt1',yt:1,w:TW,t:'Yeti Hydrosmind',u:'orb',c1:'#e8f9ff',c2:'#7fd3ff',sk,ult},
     {img:'yt2',yt:2,w:TW,t:'Yeti Hydrosmind',u:'orb',c1:'#ffffff',c2:'#8fdcff',sk,ult}]});
   NHOM_NV[so]='yeti';
   SAU_NAP.yeti=()=>Object.keys(YT_VER).forEach(n=>{try{SND.load(ytSnd(n))}catch(e){}});
-  NHOM.yeti=[...Object.values(YP).map(f=>f.src),...Object.values(YX).map(f=>f.src),YT.nho].filter((u,i,a)=>a.indexOf(u)===i);
+  NHOM.yeti=[...Object.values(YP).map(f=>f.src),...Object.values(YX).map(f=>f.src),YTI.nho].filter((u,i,a)=>a.indexOf(u)===i);
   CARDS[so]={src:YP.s5.src,c1:'#e8f9ff',c2:'#7fd3ff',zap:'#d8f4ff',title:'Tuyệt Đối Không Độ!',r:.75};ganAnhThe(CARDS[so]);
   const c=CHS[so];
   $('#picks').insertAdjacentHTML('beforeend',`<div class="pk" data-i="${so}"><div class="pi"><img class="p1" loading="lazy" src="${NHO.yt1}" alt="" draggable="false" style="--w:${c.F[0].w*.62}"></div><b>${c.n}</b></div>`);
@@ -114,8 +114,8 @@ const YT_GAIN = {"bong_tuyet":1.77,"bop":8.0,"chi_tay":4.89,"dong_cua":1.58,"gam
 const ytSnd=n=>'/sprites/audio/yeti/yeti-'+n+'.mp3?v='+YT_VER[n];
 function ytSound(n,o){try{return !!YT_VER[n]&&SND.play(ytSnd(n),{gain:(YT_GAIN[n]||1)*((o&&o.gain)||1),rate:(o&&o.rate)||1,delay:(o&&o.delay)||0})}catch(e){return false}}
 function ytK(a,t,r){
-  const g=gen,A=$('#c'+a),T=$('#c'+t),d=a?-1:1,c=F(a),IH=ih(A),HT=ih(T),kid=IH/YT.h,
-    footY=gnd(A)-(YT.h-YT.gy)*kid,X=homeX(A,a),pt=pos(T),gT=gnd(T),st=$('#stage'),SW=st.clientWidth,SH=st.clientHeight,made=[];
+  const g=gen,A=$('#c'+a),T=$('#c'+t),d=a?-1:1,c=F(a),IH=ih(A),HT=ih(T),kid=IH/YTI.h,
+    footY=gnd(A)-(YTI.h-YTI.gy)*kid,X=homeX(A,a),pt=pos(T),gT=gnd(T),st=$('#stage'),SW=st.clientWidth,SH=st.clientHeight,made=[];
   const K={g,A,T,a,t,r,d,c,IH,HT,kid,footY,X,E:{x:pt.x,y:pt.y},gT,SW,SH,made,extra:[]};
   K.P=async ms=>{await W(ms);if(g!==gen)throw EVAB};
   K.add=el=>{$('#fx').appendChild(el);made.push(el);return el};
