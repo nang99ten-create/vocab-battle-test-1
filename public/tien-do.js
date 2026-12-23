@@ -16,6 +16,7 @@
   }
   function ve() {
     P.textContent = ''; const hs = N.hs, L = N.ngonHoc(), o = el('dl', 'so3 bon'); for (const [a, b] of [['Từ đã thuộc', N.tongThuoc().toLocaleString('vi')], ['Sao', N.tongSao()], ['Ngày đã học', hs.ngay.length], ['Trận thắng', (hs.thang + hs.dkw) + '/' + (hs.tran + hs.dkt)], ['Tỉ lệ thắng', hs.tran + hs.dkt ? Math.round((hs.thang + hs.dkw) / (hs.tran + hs.dkt) * 100) + '%' : '0%']]) { const x = el('div'); x.append(el('dt', '', a), el('dd', '', b)); o.append(x); } P.append(o);
+    if (window.XepHang) window.XepHang.gan(P);
     const g = el('div', 'hai deu'), c = el('section', 'the'), d = el('div', 'thk'); d.append(el('h2', '', 'Từng cấp độ'), nut('Đổi ngôn ngữ', false, N.chonNgon, 'chu')); c.append(d); if (!L.length) c.append(el('p', '', 'Chọn tiếng bạn muốn học để theo dõi tiến độ.')); else { if (!L.includes(ngu)) ngu = L[0]; if (L.length > 1) { const z = el('div', 'chia'); for (const l of L) z.append(nut(NG[l], l === ngu, () => { ngu = l; ve(); })); c.append(z); } for (const x of (N.KHO || []).filter(x => x.k.startsWith(ngu))) c.append(cap(x)); } g.append(c, lich()); P.append(g);
   }
   N.DI.tien = () => { show('tien'); thang = 0; ve(); };

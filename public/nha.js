@@ -7,7 +7,7 @@
 
   /* ---------- tiến độ: khách giữ trên máy, có tài khoản thì máy chủ giữ ---------- */
   const api = {};
-  const TRONG = () => ({ ten: '', dung: 0, cau: 0, tran: 0, thang: 0, dkt: 0, dkw: 0, ky: 0, hoc: {}, ngay: [], tu: {}, av: 0, diem: 0, nv: {}, ngon: [], cap: {} });
+  const TRONG = () => ({ ten: '', dung: 0, cau: 0, tran: 0, thang: 0, dkt: 0, dkw: 0, ky: 0, hoc: {}, ngay: [], tu: {}, av: 0, diem: 0, nv: {}, ngon: [], cap: {}, an: 0, trum: '' });
   let khach = { ...TRONG(), ...doc('vbhs', {}) }, tk = null, hs = khach;                       // tk: tên tài khoản đang đăng nhập
   const homNay = () => new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10), lui = (d, n) => new Date(Date.parse(d + 'T00:00:00Z') - n * 864e5).toISOString().slice(0, 10);
   const chuoi = () => { const s = new Set(hs.ngay), n0 = homNay(); let d = s.has(n0) ? n0 : lui(n0, 1), n = 0; while (s.has(d)) { n++; d = lui(d, 1); } return n; };
@@ -199,6 +199,7 @@
   });
   S.on('room', r => { if (sauPhong && r.me === 0 && r.state === 'lobby') { const x = sauPhong; sauPhong = null; phong = r.code; gui({ kieu: 'read', doc: 'both', ...x }); vePhong(room); } });
   const dauVoi = (x, ban) => { sauPhong = x; $(ban ? '#create' : '#solo').click(); };
+  const dauTrum = (x, trum) => { sauPhong = x; S.emit('create', { name: nm(), tok: TOK, may: 1, nch: CHS.length, trum }); };
   $('#venha').onclick = () => $('#leave').click();
   /* ---------- điều hướng ---------- */
   const DI = { home: () => { show('home'); ve(); }, tdau: () => show('tdau') }, di = k => { try { speechSynthesis.cancel(); } catch (_) { /* máy không có giọng đọc */ } (DI[k] || DI.home)(); scrollTo(0, 0); };
@@ -212,5 +213,5 @@
   const doiNgon = []; $('#ngdoi').onclick = chonNgon;
   const m = $('#leave').onclick; $('#leave').onclick = e => { m(e); scrollTo(0, 0); ve(); };
   ve(); setInterval(() => { if (document.body.classList.contains('onha')) ve(); }, 60000);
-  Object.defineProperties(api, Object.getOwnPropertyDescriptors({ DI, di, chonNgon, doiNgon, ngonHoc, lui, homNay, chuoi, tongSao, tongThuoc, dauVoi, cap, tang, sao, saoChu, phan, ghiTu, thuoc, nguoi, el, doc, ghi, nut, luu, diemDanh, ve, NG, get KHO() { return KHO; }, get hs() { return hs; }, get tk() { return tk; } })); window.__nha = api;
+  Object.defineProperties(api, Object.getOwnPropertyDescriptors({ DI, di, chonNgon, doiNgon, ngonHoc, lui, homNay, chuoi, tongSao, tongThuoc, dauVoi, dauTrum, cap, tang, sao, saoChu, phan, ghiTu, thuoc, nguoi, el, doc, ghi, nut, luu, diemDanh, ve, NG, get KHO() { return KHO; }, get hs() { return hs; }, get tk() { return tk; } })); window.__nha = api;
 })();

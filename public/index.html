@@ -214,6 +214,7 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
    <article class="cuaso dk"><img src="/sprites/dau/dung-levi.webp" alt="" loading="lazy" class="a" width="320" height="496"><img src="/sprites/dau/dung-vexor.webp" alt="" loading="lazy" class="b" width="349" height="640"><div><h2>Đối kháng</h2><p>Đánh trực tiếp với 14 nhân vật và 4 bản đồ, với máy hoặc online.</p>
     <div class="hang"><a class="nut chinh" href="/doi-khang.html">Vào sân đấu</a></div></div></article>
   </div>
+  <section class="the ontap" id="trum"></section>
   <form id="vaoma"><label for="mavao">Có mã phòng bạn gửi?</label><div><input id="mavao" maxlength="6" placeholder="Ví dụ k3x9a" autocomplete="off" autocapitalize="off"><button class="nut">Vào</button></div></form>
   <section class="the ontap"><div><h2>Phòng tập</h2><p>Xem thử mọi chiêu của từng nhân vật trên hình nộm.</p></div><button class="nut" id="tbtn">Vào phòng tập</button></section>
  </div>
@@ -1922,7 +1923,7 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-<script src="/nha.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/hoc-vuot.js"></script><script src="/thi-thu.js"></script><script src="/on-tap.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
+<script src="/nha.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/hoc-vuot.js"></script><script src="/tro-chuyen.js"></script><script src="/xep-hang.js"></script><script src="/thi-thu.js"></script><script src="/on-tap.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
 <script>/* gỡ bộ giữ ảnh (sw.js) đã cài trên máy người chơi hôm 21/12: ảnh lại do Render gửi như trước */
 if('serviceWorker'in navigator)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
 /* ?perf: bảng đo độ mượt (khung hình chậm, ảnh phải tải mạng) - bấm một chiêu là đo lại từ đầu */

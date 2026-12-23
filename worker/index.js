@@ -27,6 +27,8 @@ function khoSql(sql) {
   sql.exec('CREATE TABLE IF NOT EXISTS tk (u TEXT PRIMARY KEY, r TEXT NOT NULL)');
   sql.exec('CREATE TABLE IF NOT EXISTS phien (h TEXT PRIMARY KEY, u TEXT NOT NULL, han INTEGER NOT NULL)');
   sql.exec('CREATE TABLE IF NOT EXISTS hoc (u TEXT NOT NULL, k TEXT NOT NULL, r TEXT NOT NULL, PRIMARY KEY (u, k))');   // tiến độ tự học
+  sql.exec('CREATE TABLE IF NOT EXISTS xh (u TEXT NOT NULL, k TEXT NOT NULL, w TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (u, k))');   // xếp hạng tuần: số từ mới mỗi cấp độ
+  sql.exec('CREATE TABLE IF NOT EXISTS nhom (u TEXT PRIMARY KEY, ma TEXT NOT NULL)');
   const mot = (q, ...a) => sql.exec(q, ...a).toArray()[0] || null;
   return {
     lay: u => { const x = mot('SELECT r FROM tk WHERE u = ?', u); return x && JSON.parse(x.r); },
@@ -37,7 +39,14 @@ function khoSql(sql) {
     xoaPhienCua: u => { sql.exec('DELETE FROM phien WHERE u = ?', u); },
     hoc: (u, k) => { const x = mot('SELECT r FROM hoc WHERE u = ? AND k = ?', u, k); return x && JSON.parse(x.r); },
     luuHoc: (u, k, x) => { sql.exec('INSERT OR REPLACE INTO hoc (u, k, r) VALUES (?, ?, ?)', u, k, JSON.stringify(x)); },
-    xoa: u => { sql.exec('DELETE FROM tk WHERE u = ?', u); sql.exec('DELETE FROM hoc WHERE u = ?', u); sql.exec('DELETE FROM phien WHERE u = ?', u); }
+    xhGhi: (u, k, w, n) => { sql.exec('INSERT OR REPLACE INTO xh (u, k, w, n) VALUES (?, ?, ?, ?)', u, k, w, n); },
+    xhNguoi: (w, u) => (mot('SELECT SUM(n) AS n FROM xh WHERE u = ? AND w = ?', u, w) || {}).n || 0,
+    xhTuan: (w, n) => sql.exec('SELECT u, SUM(n) AS n FROM xh WHERE w = ? GROUP BY u HAVING SUM(n) > 0 ORDER BY n DESC LIMIT ?', w, n).toArray(),
+    nhomCua: u => (mot('SELECT ma FROM nhom WHERE u = ?', u) || {}).ma || '',
+    nhomDs: ma => sql.exec('SELECT u FROM nhom WHERE ma = ? LIMIT 40', ma).toArray().map(x => x.u),
+    nhomVao: (ma, u) => { sql.exec('INSERT OR REPLACE INTO nhom (u, ma) VALUES (?, ?)', u, ma); },
+    nhomRoi: u => { sql.exec('DELETE FROM nhom WHERE u = ?', u); },
+    xoa: u => { sql.exec('DELETE FROM xh WHERE u = ?', u); sql.exec('DELETE FROM nhom WHERE u = ?', u); sql.exec('DELETE FROM tk WHERE u = ?', u); sql.exec('DELETE FROM hoc WHERE u = ?', u); sql.exec('DELETE FROM phien WHERE u = ?', u); }
   };
 }
 

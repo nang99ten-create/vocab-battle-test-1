@@ -26,6 +26,11 @@ for (const ten of ['index.html', 'doi-khang.html']) {
   let html = fs.readFileSync(path.join(PUB, ten), 'utf8');
   if (!html.includes(IO)) throw new Error(ten + ' không còn dòng nạp socket.io, cần sửa build_cf.js');
   html = html.replace(IO, '<script src="/net.js"></script>');
+  // gộp các file .js đứng liền nhau thành 1 file (giữ nguyên thứ tự chạy): điện thoại đỡ phải mở hàng chục yêu cầu
+  if (ten === 'index.html') html = html.replace(/(?:<script src="\/[\w.-]+\.js"><\/script>\s*){2,}/g, m => {
+    const F = [...m.matchAll(/src="\/([\w.-]+\.js)"/g)].map(x => x[1]); if (F.some(f => !fs.existsSync(path.join(PUB, f)))) return m;
+    const code = F.map(f => `;/* ${f} */\n` + fs.readFileSync(path.join(PUB, f), 'utf8')).join('\n'), g = 'gop-' + crypto.createHash('md5').update(code).digest('hex').slice(0, 8) + '.js'; fs.writeFileSync(path.join(DIST, g), code); return `<script src="/${g}"></script>\n`;
+  });
   html = html.replace(/(src|href)="\/([\w.-]+\.(?:js|css))"/g, (m, a, f) => { const v = ver(f); return v ? `${a}="/${f}?v=${v}"` : m; });
   fs.writeFileSync(path.join(DIST, ten), html);
 }
