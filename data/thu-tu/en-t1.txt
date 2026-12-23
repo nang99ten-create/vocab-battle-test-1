@@ -9,7 +9,7 @@ this that a the here there what who where when which why how and or but not thin
 # Số và số lượng
 one first second number many much some any all every each more less most few half single another other both several zero three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million third
 # Thời gian
-time now today tomorrow yesterday morning afternoon evening night week weekend month year hour minute date late early soon before after next last ago season summer holiday Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February march April June July August September October November December birthday
+time now today tomorrow yesterday morning afternoon evening night week weekend month year hour minute date late early soon before after next last ago season summer holiday Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February March April June July August September October November December birthday
 # Mỗi ngày
 get up go come have do make take eat drink sleep work study learn read write play live start finish stop wait walk run sit stand open close rice bread hungry airport
 # Nhà cửa và đồ dùng

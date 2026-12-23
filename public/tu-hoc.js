@@ -7,7 +7,7 @@
   const NHANH = .7;                                   // học nhanh hơn trung bình 30%
   const RIENG = {};                                   // muốn tự đặt cho cấp nào thì ghi, ví dụ 'ja-n5': { tu: 10, np: 1 }
   /* Số bài của từng cấp, mỗi bài học trong 1 ngày ở nhịp Chuẩn. Do tools/xay-hoc/giao-trinh.cjs chia, bộ kiểm thử so lại với public/hoc */
-  const SOBAI = {'ja-n5': 105, 'ja-n4': 106, 'ja-n3': 192, 'ja-n2': 213, 'ja-n1': 404, 'zh-1': 64, 'zh-2': 50, 'zh-3': 81, 'zh-4': 181, 'zh-5': 255, 'zh-6': 383, 'en-t1': 95, 'en-t2': 106, 'en-t3': 106, 'en-t4': 106, 'en-t5': 106, 'en-t6': 134};
+  const SOBAI = {'ja-n5': 105, 'ja-n4': 106, 'ja-n3': 192, 'ja-n2': 213, 'ja-n1': 403, 'zh-1': 64, 'zh-2': 50, 'zh-3': 81, 'zh-4': 181, 'zh-5': 255, 'zh-6': 383, 'en-t1': 95, 'en-t2': 106, 'en-t3': 106, 'en-t4': 106, 'en-t5': 106, 'en-t6': 134};
   const NHIP = { nhe: ['Nhẹ', .5], vua: ['Chuẩn', 1], nhanh: ['Nhanh', 1.5] }, KHOI = 3, QUA = 70;      // cứ 3 bài có 1 bài kiểm tra, đúng từ 70% mới học tiếp
   const HEN = [0, 10, 1440, 4320, 10080, 20160, 43200, 129600];   // cấp 1: 10 phút, rồi 1, 3, 7, 14, 30, 90 ngày
   const MIN3 = 3, KN = { n: 'Nhìn chữ, chọn nghĩa', c: 'Nhìn nghĩa, chọn chữ', x: 'Xếp thành câu', l: 'Nghe hiểu', d: 'Gõ cách đọc', g: 'Gõ đúng chữ', m: 'Nhận diện mẫu', v: 'Vận dụng mẫu', k: 'Điền từ vào câu', e: 'Nghe rồi xếp câu', p: 'Nói theo', h: 'Hoàn thành câu', y: 'Dịch sang tiếng đang học' };
@@ -43,6 +43,13 @@
   const chiTieu = (L, nhip) => { const k = (NHIP[nhip] || NHIP.vua)[1]; return { tu: L.tu ? Math.max(1, Math.round(L.tu * k)) : 0, np: L.np ? Math.max(1, Math.round(L.np * k)) : 0, cau: L.cau ? (nhip === 'nhanh' ? 2 : 1) : 0 }; };   // câu giao tiếp: mỗi ngày 1 câu, nhịp Nhanh thì 2 câu
   const ngayVN = phut => new Date(phut * 6e4 + 7 * 36e5).toISOString().slice(0, 10);
   const moi = set => ({ v: 1, set, rev: 0, ev: [], kh: null, cu: {}, m: {}, loi: {}, tk: {}, nh: 'vua', nhm: null });
+  /* Từ trùng đã gộp hoặc bỏ khỏi kho (mã cũ -> mã mới, 0 = bỏ hẳn): chuyển tiến độ sang từ còn lại để không kẹt bài hôm nay, không đếm mục ma */
+  const DOI = { 'ja-n5': { tRrfx: 'tM2vL', tuDEq: 'tDCx9', tCq99: 't-UOo', t06YY: 'tix7w' }, 'ja-n4': { tjN1F: 0 }, 'ja-n2': { t74xl: 'tUmUI' }, 'ja-n1': { twV9H: 0, tUNKD: 0, tMG91: 0, thER1: 0 } };
+  function chuyen(s) {
+    const D = s && DOI[s.set]; if (!D) return s;
+    for (const k in D) { const n = D[k]; for (const o of [s.m, s.loi, s.cu, s.kn]) if (o && k in o) { if (n && !(n in o) && !(o !== s.m && s.m[n])) o[n] = o[k]; delete o[k]; } if (n && s.m[n]) { delete s.cu[n]; if (s.kn) delete s.kn[n]; } const K = s.kh; if (K && K.tu.includes(k)) { K.tu = K.tu.includes(n) || !n ? K.tu.filter(x => x !== k) : K.tu.map(x => (x === k ? n : x)); if (k in K.x) { if (n) K.x[n] = K.x[k]; delete K.x[k]; } } }
+    return s;
+  }
   const DS = K => [...K.tu, ...K.np, ...(K.cau || [])];   // mọi mục mới của một ngày: t = từ, g = ngữ pháp, c = câu giao tiếp
   const so2 = (s, k) => { const x = s.m[k]; return x ? x[3] || {} : {}; };
   const nhipNgay = (s, d) => (s.nhm && s.nhm.tu <= d ? s.nhm.v : s.nh);
@@ -59,7 +66,7 @@
   /* đã làm bài tập của mọi bài trong ngày chưa (ngày không có gì để học thì coi như xong) */
   const duBt = s => !s.kh || !(s.kh.tu.length + s.kh.np.length) || (s.kh.b || []).every(i => (s.bt || {})[i] != null);
   function ap(s, e) {
-    if (!e || s.ev.includes(e.id)) return false; const t = e.t, d = ngayVN(t); let doi = true;
+    if (!e || s.ev.includes(e.id)) return false; chuyen(s); const t = e.t, d = ngayVN(t); let doi = true;
     if (e.k === 'kh') {
       if (s.kh && s.kh.d === e.d && e.v === 3 && (s.kh.v || 1) < 3 && !xepLai(s, e)) { s.kh.cau = (e.cau || []).filter(k => !s.m[k] && !s.cu[k]); s.kh.v = 3; s.kh.ct[2] = s.kh.cau.length; }   // đang học dở danh sách kiểu cũ: chỉ thêm câu giao tiếp
       else if (s.kh && s.kh.d >= e.d && !xepLai(s, e)) doi = false;          // mỗi ngày chỉ có một danh sách, không bốc lại
@@ -147,5 +154,5 @@
     for (const k of Object.keys(O(g.cu)).slice(0, 500)) if (ID.test(k) && !s.m[k] && !(k in s.cu)) s.cu[k] = nguyen(g.cu[k], 0, 3);
     s.rev++; s.gop = n; return s;
   }
-  return { SOBAI, KHOI, QUA, baiXong, viTri, canThi, duBt, quaKT, rutBai, phanTram, demNguoc, soNgay, DAT, THANG, NHANH, NHIP, HEN, KN, loTrinh, chiTieu, ngayVN, moi, rut, ap, denHan, tiLe, kyNang, tienDo, sach, gop, trong, xepLai, dungNghia };
+  return { SOBAI, KHOI, QUA, baiXong, viTri, canThi, duBt, quaKT, rutBai, phanTram, demNguoc, soNgay, DAT, THANG, NHANH, NHIP, HEN, KN, loTrinh, chiTieu, ngayVN, moi, rut, ap, denHan, tiLe, kyNang, tienDo, sach, gop, trong, xepLai, dungNghia, chuyen };
 });

@@ -1,0 +1,190 @@
+en-t1|actually|thật ra, thực sự
+en-t1|rather|khá, thà … hơn
+en-t1|among|trong số, giữa (nhiều)
+en-t1|per|mỗi, trên mỗi
+en-t1|current|hiện tại
+en-t1|associate|cộng sự, liên kết
+en-t1|march|tháng Ba|March
+en-t1|follow|đi theo, làm theo
+en-t1|wonder|tự hỏi
+en-t1|worry|lo lắng
+en-t1|worth|đáng giá
+en-t1|term|kỳ hạn, thuật ngữ
+en-t1|capital|vốn, thủ đô
+en-t1|point|điểm, ý chính
+en-t1|oil|dầu
+en-t1|form|mẫu đơn, hình thức
+en-t1|part|phần, bộ phận
+en-t1|enter|đi vào, nhập vào
+en-t1|police|cảnh sát
+en-t1|last|cuối cùng, vừa qua
+en-t1|release|phát hành, thả ra
+en-t1|orange|quả cam, màu cam
+en-t1|charge|tính phí, phí
+en-t1|fall|rơi, giảm
+en-t1|worker|người lao động
+en-t1|sale|việc bán, đợt giảm giá
+en-t1|measure|đo, biện pháp
+en-t1|certain|chắc chắn, nào đó
+en-t1|position|vị trí, chức vụ
+en-t1|extend|kéo dài, gia hạn
+en-t1|spend|tiêu (tiền), dành (thời gian)
+en-t1|claim|khẳng định, yêu cầu bồi thường
+en-t1|sign|biển báo, ký tên
+en-t1|board|bảng, ban giám đốc
+en-t1|apply|nộp đơn, áp dụng
+en-t1|order|đặt hàng, thứ tự
+en-t1|book|quyển sách, đặt chỗ
+en-t1|check|kiểm tra, tấm séc
+en-t1|offer|đề nghị, lời mời
+en-t1|record|ghi lại, hồ sơ
+en-t1|target|mục tiêu
+en-t1|support|hỗ trợ, ủng hộ
+en-t1|gain|đạt được, thu được
+en-t1|reflect|phản ánh, phản chiếu
+en-t1|raise|nâng lên, tăng
+en-t1|management|sự quản lý, ban quản lý
+en-t1|exercise|bài tập, tập thể dục
+en-t1|purpose|mục đích
+en-t1|aim|mục tiêu, nhắm tới
+en-t1|carry|mang theo
+en-t1|grandmother|bà nội, bà ngoại
+en-t1|daily|hằng ngày
+en-t1|sound|âm thanh, nghe có vẻ
+en-t1|plan|kế hoạch, dự định
+en-t1|issue|vấn đề, số báo
+en-t1|focus|tập trung
+en-t1|cost|chi phí, có giá
+en-t1|change|thay đổi, tiền lẻ
+en-t1|present|hiện tại, món quà
+en-t1|address|địa chỉ
+en-t1|lead|dẫn dắt, dẫn đầu
+en-t1|turn|rẽ, lượt
+en-t1|break|làm vỡ, giờ nghỉ
+en-t1|rest|nghỉ ngơi, phần còn lại
+en-t1|addition|sự thêm vào, phần bổ sung
+en-t1|round|tròn, vòng đấu
+en-t1|seek|tìm kiếm (trang trọng)
+en-t1|operation|hoạt động, ca phẫu thuật
+en-t1|attempt|cố gắng, nỗ lực thử
+en-t1|accord|thỏa thuận, hiệp định
+en-t2|fair|công bằng, hội chợ
+en-t2|examination|kỳ thi, sự kiểm tra
+en-t2|refrigerator|tủ lạnh
+en-t2|cook|nấu ăn, đầu bếp
+en-t2|tear|xé, nước mắt
+en-t2|schedule|lịch trình, lên lịch
+en-t2|lift|nâng lên, đi nhờ xe
+en-t2|swing|đung đưa, xích đu
+en-t2|lock|khóa, ổ khóa
+en-t2|tie|buộc, cà vạt
+en-t2|estate|bất động sản
+en-t2|draft|bản nháp, phác thảo
+en-t2|chief|người đứng đầu, chính
+en-t2|expand|mở rộng
+en-t2|defend|bảo vệ, phòng thủ
+en-t2|purchase|mua, món hàng mua
+en-t2|acquire|có được, mua lại
+en-t2|permit|cho phép, giấy phép
+en-t2|encounter|gặp phải
+en-t2|acknowledge|thừa nhận, ghi nhận
+en-t2|entry|lối vào, mục nhập
+en-t2|transfer|chuyển, sự chuyển giao
+en-t2|repair|sửa chữa
+en-t2|delay|trì hoãn, làm chậm trễ
+en-t2|decline|suy giảm, từ chối
+en-t2|struggle|vật lộn, cuộc đấu tranh
+en-t2|blame|đổ lỗi
+en-t2|truth|sự thật
+en-t2|grant|cấp, khoản trợ cấp
+en-t2|urge|thúc giục
+en-t2|suspect|nghi ngờ, nghi phạm
+en-t2|award|giải thưởng
+en-t2|thin|gầy, mỏng
+en-t2|glass|cái ly, thủy tinh
+en-t2|dish|món ăn, cái đĩa
+en-t2|label|nhãn
+en-t2|mass|khối lượng, số đông
+en-t2|slip|trượt, mẩu giấy
+en-t2|stick|dán, cây gậy
+en-t2|shift|ca làm việc, chuyển dịch
+en-t2|shut|đóng lại
+en-t2|burn|đốt cháy, làm bỏng
+en-t2|appeal|kêu gọi, sức hấp dẫn
+en-t2|fault|lỗi, khuyết điểm
+en-t2|commercial|thương mại, quảng cáo trên tivi
+en-t2|capture|bắt giữ, ghi lại
+en-t2|fourth|thứ tư (số thứ tự)
+en-t2|coat|áo khoác dài
+en-t2|integrate|tích hợp, hòa nhập
+en-t2|settlement|sự dàn xếp, khu định cư
+en-t2|critical|quan trọng, mang tính phê bình
+en-t2|crash|đâm sầm, tai nạn
+en-t2|producer|nhà sản xuất
+en-t2|protest|biểu tình, phản đối
+en-t3|crew|đội, phi hành đoàn
+en-t3|coverage|phạm vi bảo hiểm, sự đưa tin
+en-t3|resort|khu nghỉ dưỡng
+en-t3|deposit|tiền đặt cọc, gửi tiền
+en-t3|platform|sân ga, nền tảng
+en-t3|remote|từ xa, hẻo lánh
+en-t3|adequate|đầy đủ, thỏa đáng
+en-t3|trail|đường mòn, dấu vết
+en-t3|foundation|nền tảng, quỹ (từ thiện)
+en-t3|twist|vặn, bước ngoặt
+en-t3|inquiry|câu hỏi, cuộc điều tra
+en-t3|entertain|giải trí, tiếp đãi
+en-t3|ruin|phá hỏng, tàn tích
+en-t3|conventional|thông thường, theo lối cũ
+en-t3|charity|từ thiện, tổ chức từ thiện
+en-t3|universe|vũ trụ
+en-t3|remarkable|đáng chú ý, phi thường
+en-t3|consult|tham khảo ý kiến, tư vấn
+en-t3|deposit|tiền đặt cọc, gửi tiền
+en-t3|exhaust|làm kiệt sức, khí thải
+en-t3|stem|thân cây, bắt nguồn
+en-t3|custom|phong tục, đặt làm riêng
+en-t3|spare|dự phòng, phụ tùng
+en-t4|outstanding|xuất sắc, chưa thanh toán
+en-t4|luggage|hành lý
+en-t4|inquire|hỏi thông tin
+en-t4|authorize|cho phép, ủy quyền
+en-t4|supervise|giám sát
+en-t4|disposal|sự vứt bỏ, sự xử lý
+en-t4|proxy|người được ủy quyền
+en-t4|manual|sách hướng dẫn, bằng tay
+en-t4|bargain|món hời, mặc cả
+en-t4|impact|tác động
+en-t4|constitution|hiến pháp
+en-t5|pact|hiệp ước
+en-t5|terminate|chấm dứt
+en-t5|alert|cảnh báo, tỉnh táo
+en-t5|mislead|đánh lừa, làm hiểu sai
+en-t5|vend|bán (qua máy, bán dạo)
+en-t5|institute|viện, học viện
+en-t5|generic|chung, không có thương hiệu
+en-t5|assembly|sự lắp ráp, cuộc họp
+en-t5|superior|vượt trội, cấp trên
+en-t5|cutback|sự cắt giảm
+en-t5|redundancy|sự dư thừa, sa thải vì thừa người
+en-t6|engagement|sự gắn kết, lễ đính hôn
+en-t6|attain|đạt được
+en-t6|slim|thon, mỏng
+en-t6|dual|kép, đôi
+en-t6|integral|không thể thiếu
+ja-n5|毎月|mỗi tháng||まいつき
+ja-n5|毎年|mỗi năm||まいとし
+ja-n5|曲る|x
+ja-n5|たて|x
+ja-n5|醤油|x
+ja-n1|梯子|x
+ja-n5|ほんとう|x
+ja-n1|含嗽|x
+ja-n1|悪い|x
+ja-n1|出切る|x
+ja-n2|清む|x
+en-t1|male|nam, giống đực
+en-t1|female|nữ, giống cái
+en-t1|beyond|bên kia, vượt quá
+en-t1|machine|máy, máy móc
+en-t1|plant|cây, thực vật

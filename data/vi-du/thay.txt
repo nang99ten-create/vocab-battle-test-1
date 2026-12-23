@@ -52,3 +52,811 @@ ja-n1|重|え|八重の桜が咲いた。|Hoa anh đào nhiều lớp đã nở.
 ja-n1|私|あたし|私、甘い物が大好き。|Tôi mê đồ ngọt lắm.
 ja-n1|我|われ|我思う、故に我あり。|Ta tư duy, vậy ta tồn tại.
 ja-n1|的|まと|彼女は注目の的だ。|Cô ấy là tâm điểm chú ý.
+ja-n5|どうぞよろしく||マイです。どうぞよろしく。|Tôi là Mai. Rất mong được giúp đỡ.
+ja-n5|一||一たす一は二です。|Một cộng một bằng hai.
+ja-n5|二||二たす二は四です。|Hai cộng hai bằng bốn.
+ja-n5|三||三たす二は五です。|Ba cộng hai bằng năm.
+ja-n5|四||四たす一は五です。|Bốn cộng một bằng năm.|四[し] たす 一[いち] は 五[ご] です 。
+ja-n5|五||五たす五は十です。|Năm cộng năm bằng mười.
+ja-n5|六||六たす一は七です。|Sáu cộng một bằng bảy.
+ja-n5|七||七たす一は八です。|Bảy cộng một bằng tám.|七[しち] たす 一[いち] は 八[はち] です 。
+ja-n5|八||八たす一は九です。|Tám cộng một bằng chín.
+ja-n5|九||九たす一は十です。|Chín cộng một bằng mười.
+ja-n5|十||一から十まで読みます。|Tôi đọc từ một đến mười.
+ja-n5|百||百円ください。|Cho tôi một trăm yên.|百[ひゃく] 円[えん] ください 。
+ja-n5|千||この本は千円です。|Quyển sách này giá một nghìn yên.|この 本[ほん] は 千[せん] 円[えん] です 。
+ja-n5|万||この時計は二万円です。|Đồng hồ này giá hai mươi nghìn yên.|この 時計[とけい] は 二[に] 万[まん] 円[えん] です 。
+ja-n5|ゼロ||電話番号はゼロから始まります。|Số điện thoại bắt đầu bằng số không.
+ja-n5|零||今、午前零時です。|Bây giờ là không giờ sáng.|今[いま] 、 午前[ごぜん] 零[れい] 時[じ] です 。
+ja-n5|半||今、七時半です。|Bây giờ là bảy giờ rưỡi.|今[いま] 、 七時[しちじ] 半[はん] です 。
+ja-n5|新聞||父は毎朝、新聞を読みます。|Mỗi sáng bố tôi đọc báo giấy.
+ja-n5|物||大きい物は箱に入れます。|Đồ vật to thì cho vào hộp.
+ja-n5|食堂||食堂で昼ごはんを食べます。|Tôi ăn trưa ở nhà ăn.
+ja-n5|コンビニ||コンビニで水を買います。|Tôi mua nước ở cửa hàng tiện lợi.
+ja-n5|いくつ||りんごはいくつありますか。|Có mấy cái táo?
+ja-n5|四つ||いすが四つあります。|Có bốn cái ghế.
+ja-n5|五つ||卵を五つ買いました。|Tôi đã mua năm cái trứng.
+ja-n5|八つ||みかんを八つください。|Cho tôi tám cái quýt.
+ja-n5|一人||今日は一人で帰ります。|Hôm nay tôi về một người thôi.
+ja-n5|一冊||本を一冊買いました。|Tôi đã mua một quyển sách.
+ja-n5|枚||紙を三枚ください。|Cho tôi ba tờ giấy.|紙[かみ] を 三[さん] 枚[まい] ください 。
+ja-n5|階段||階段はあそこです。|Cầu thang ở đằng kia.
+ja-n5|晩||きのうの晩、雨が降りました。|Buổi tối hôm qua trời mưa.
+ja-n5|午前||午前九時に始まります。|Bắt đầu lúc chín giờ buổi sáng.
+ja-n5|昨夜||昨夜、早く寝ました。|Tối hôm qua tôi ngủ sớm.|昨夜[ゆうべ] 、 早く[はやく] 寝ました[ねました] 。
+ja-n5|四時||四時に友達と会います。|Bốn giờ tôi gặp bạn.
+ja-n5|分||駅まで五分です。|Đến ga mất năm phút.|駅[えき] まで 五[ご] 分[ふん] です 。
+ja-n5|出口||出口はどこですか。|Lối ra ở đâu ạ?
+ja-n5|二日||五月二日は休みです。|Ngày mùng 2 tháng 5 được nghỉ.
+ja-n5|四日||今日は四日です。|Hôm nay là ngày mùng 4.
+ja-n5|六日||六日は金曜日です。|Ngày mùng 6 là thứ sáu.
+ja-n5|七日||テストは七日です。|Bài kiểm tra vào ngày mùng 7.
+ja-n5|九日||九日に京都へ行きます。|Ngày mùng 9 tôi đi Kyoto.
+ja-n5|みかん||みかんを三つ食べました。|Tôi đã ăn ba quả quýt.
+ja-n5|ラーメン||昼はラーメンを食べます。|Buổi trưa tôi ăn mì ramen.
+ja-n5|お酒||私はお酒を飲みません。|Tôi không uống rượu.
+ja-n5|時々||時々、映画を見ます。|Thỉnh thoảng tôi xem phim.
+ja-n5|貸す||友達に本を貸します。|Tôi cho bạn mượn sách.
+ja-n5|ポスト||駅の前にポストがあります。|Trước ga có hòm thư.
+ja-n5|はし||はしでごはんを食べます。|Tôi ăn cơm bằng đũa.
+ja-n5|スプーン||スプーンをください。|Cho tôi cái thìa.
+ja-n5|ナイフ||ナイフでパンを切ります。|Tôi cắt bánh mì bằng con dao.
+ja-n5|おばあさん||おばあさんは元気ですか。|Bà bạn có khỏe không?
+ja-n5|男の子||男の子が二人います。|Có hai bé trai.
+ja-n5|主人||主人は会社員です。|Chồng tôi là nhân viên công ty.
+ja-n5|古い||この車は古いです。|Chiếc xe này cũ.
+ja-n5|悪い||今日は天気が悪いです。|Hôm nay thời tiết xấu.
+ja-n5|有名||この店は有名です。|Quán này nổi tiếng.
+ja-n5|あまり||肉はあまり食べません。|Tôi không ăn thịt lắm.
+ja-n5|赤||赤が好きです。|Tôi thích màu đỏ.
+ja-n5|茶色||かばんは茶色です。|Cái cặp màu nâu.
+ja-n5|全部||全部でいくらですか。|Toàn bộ hết bao nhiêu tiền?
+ja-n5|後ろ||学校の後ろに山があります。|Phía sau trường có núi.
+ja-n5|左||銀行は左にあります。|Ngân hàng ở bên trái.
+ja-n5|花屋||花屋で花を買います。|Tôi mua hoa ở tiệm hoa.
+ja-n5|建物||あの建物は学校です。|Tòa nhà kia là trường học.
+ja-n5|交番||交番は駅の前です。|Đồn cảnh sát nhỏ ở trước ga.
+ja-n5|橋||橋を渡ります。|Tôi băng qua cây cầu.
+ja-n5|西||駅の西に海があります。|Phía tây nhà ga có biển.
+ja-n5|台所||母は台所にいます。|Mẹ tôi ở trong nhà bếp.
+ja-n5|玄関||玄関に靴があります。|Ở cửa vào nhà có đôi giày.
+ja-n5|戸||戸を閉めてください。|Hãy đóng cửa kéo lại.
+ja-n5|冷蔵庫||水は冷蔵庫にあります。|Nước ở trong tủ lạnh.
+ja-n5|ラジオ||毎朝、ラジオを聞きます。|Mỗi sáng tôi nghe đài.
+ja-n5|昼御飯||昼御飯を食べましょう。|Mình ăn bữa trưa nhé.
+ja-n5|カップ||カップでコーヒーを飲みます。|Tôi uống cà phê bằng cốc có quai.
+ja-n5|ちゃわん||ちゃわんを洗います。|Tôi rửa bát ăn cơm.
+ja-n5|しょうゆ||魚にしょうゆをかけます。|Tôi rưới nước tương lên cá.
+ja-n5|チョコレート||チョコレートは甘いです。|Sô cô la ngọt.
+ja-n5|いただきます||おいしそうですね。いただきます。|Trông ngon quá. Tôi xin phép dùng bữa.
+ja-n5|鳥||木の上に鳥がいます。|Trên cây có con chim.
+ja-n5|ペット||ペットは猫です。|Thú cưng của tôi là mèo.
+ja-n5|冬||冬は寒いです。|Mùa đông lạnh.
+ja-n5|毎年||毎年、日本へ行きます。|Mỗi năm tôi đều đi Nhật.|毎年[まいとし] 、 日本[にほん] へ 行きます[いきます] 。
+ja-n5|どちら||トイレはどちらですか。|Nhà vệ sinh ở phía nào ạ?
+ja-n5|遊ぶ||公園で遊びます。|Tôi chơi ở công viên.
+ja-n5|持つ||かばんを持ちます。|Tôi cầm cặp.
+ja-n5|入れる||お茶に砂糖を入れます。|Tôi cho đường vào trà.
+ja-n5|出す||宿題を出してください。|Hãy nộp bài tập về nhà.
+ja-n5|取る||塩を取ってください。|Lấy giúp tôi muối.
+ja-n5|走る||毎朝、公園を走ります。|Mỗi sáng tôi chạy ở công viên.
+ja-n5|歌う||みんなで歌います。|Mọi người cùng hát.
+ja-n5|並ぶ||店の前に並びます。|Tôi xếp hàng trước tiệm.
+ja-n5|締める||ネクタイを締めます。|Tôi thắt cà vạt.
+ja-n5|鳴く||猫が鳴いています。|Con mèo đang kêu.
+ja-n5|方||あの方は先生です。|Vị kia là thầy giáo.|あの 方[かた] は 先生[せんせい] です 。
+ja-n5|スカート||赤いスカートを買いました。|Tôi đã mua cái váy đỏ.
+ja-n5|コート||寒いからコートを着ます。|Vì lạnh nên tôi mặc áo choàng dài.
+ja-n5|洋服||新しい洋服が欲しいです。|Tôi muốn có quần áo kiểu Tây mới.
+ja-n5|眼鏡||私の眼鏡はどこですか。|Kính mắt của tôi ở đâu?
+ja-n5|ネクタイ||父のネクタイは青いです。|Cà vạt của bố tôi màu xanh.
+ja-n5|脱ぐ||ここで靴を脱いでください。|Xin cởi giày ở đây.
+ja-n5|スマホ||新しいスマホを買いました。|Tôi đã mua điện thoại thông minh mới.
+ja-n5|インターネット||インターネットで本を買います。|Tôi mua sách trên mạng internet.
+ja-n5|ギター||兄はギターが上手です。|Anh tôi giỏi đàn ghi ta.
+ja-n5|ボタン||このボタンを押してください。|Hãy ấn nút bấm này.
+ja-n5|ラジカセ||古いラジカセがあります。|Có cái máy cát xét có radio cũ.
+ja-n5|レコード||父はレコードが好きです。|Bố tôi thích đĩa hát.
+ja-n5|字引||字引で漢字を調べます。|Tôi tra chữ Hán bằng tự điển.
+ja-n5|風邪||風邪で学校を休みます。|Tôi nghỉ học vì cảm cúm.
+ja-n5|細い||この道は細いです。|Con đường này nhỏ, mảnh.
+ja-n5|同じ||私と同じ本ですね。|Sách giống nhau với tôi nhỉ.
+ja-n5|いろいろ||いろいろな花があります。|Có nhiều loại hoa.
+ja-n5|クラス||クラスに学生が十人います。|Trong lớp học có mười học sinh.
+ja-n5|答える||質問に答えてください。|Hãy trả lời câu hỏi.
+ja-n5|覚える||毎日、漢字を覚えます。|Mỗi ngày tôi ghi nhớ chữ Hán.
+ja-n5|言葉||この言葉の意味は何ですか。|Nghĩa của từ ngữ này là gì?
+ja-n5|文章||短い文章を書きます。|Tôi viết một đoạn văn ngắn.
+ja-n5|大切||家族はとても大切です。|Gia đình rất quan trọng.
+ja-n5|生まれる||妹は五月に生まれました。|Em gái tôi được sinh ra vào tháng năm.
+ja-n5|家庭||明るい家庭が欲しいです。|Tôi muốn có một gia đình vui vẻ.
+ja-n5|おまわりさん||おまわりさんに道を聞きます。|Tôi hỏi đường chú cảnh sát.
+ja-n5|大勢||駅に人が大勢います。|Ở ga có đông người.
+ja-n5|声||先生の声は大きいです。|Giọng nói của thầy to.
+ja-n5|できる||日本語ができます。|Tôi có thể nói tiếng Nhật.
+ja-n5|困る||お金がなくて困ります。|Không có tiền nên tôi gặp khó khăn.
+ja-n5|先||先に帰ります。|Tôi về trước.
+ja-n5|後||仕事の後で映画を見ます。|Sau giờ làm tôi xem phim.
+ja-n5|一回||一週間に一回泳ぎます。|Một tuần tôi bơi một lần.
+ja-n5|それから||朝ごはんを食べます。それから、学校へ行きます。|Tôi ăn sáng. Sau đó tôi đến trường.
+ja-n5|しかし||この店は安いです。しかし、おいしくないです。|Quán này rẻ. Tuy nhiên không ngon.
+ja-n5|では||では、始めましょう。|Vậy thì, bắt đầu thôi.
+ja-n5|それでは||それでは、また明日。|Vậy thì, hẹn mai gặp lại.
+ja-n5|こっち||こっちへ来てください。|Lại phía này đi.
+ja-n5|そちら||明日、そちらへ行きます。|Ngày mai tôi sẽ đến phía đó.
+ja-n5|そっち||そっちは寒いですか。|Phía đó có lạnh không?
+ja-n5|あちら||出口はあちらです。|Lối ra ở phía kia ạ.
+ja-n5|あっち||駅はあっちです。|Nhà ga ở đằng kia.
+ja-n5|たぶん||明日はたぶん雨です。|Ngày mai có lẽ mưa.
+ja-n5|ちょうど||今、ちょうど六時です。|Bây giờ vừa đúng sáu giờ.
+ja-n5|お帰りなさい||お母さん、お帰りなさい。|Mẹ ơi, mừng mẹ về nhà.
+ja-n5|失礼します||お先に失礼します。|Tôi xin phép về trước.
+ja-n5|ゆっくりと||ゆっくりと話してください。|Xin hãy nói chậm rãi.
+ja-n5|みんな||みんな元気です。|Mọi người đều khỏe.
+ja-n5|自分||自分で料理を作ります。|Tôi tự bản thân nấu ăn.
+ja-n5|あれ||あれは何ですか。|Cái kia là cái gì?
+ja-n5|その||その本を見せてください。|Cho tôi xem quyển sách đó.
+ja-n5|あの||あの人は誰ですか。|Người kia là ai?
+ja-n5|女||あの女の人は先生です。|Người phụ nữ kia là cô giáo.|あの 女[おんな] の 人[ひと] は 先生[せんせい] です 。
+ja-n5|どなた||あの方はどなたですか。|Vị kia là vị nào ạ?|あの 方[かた] は どなた です か 。
+ja-n5|おやすみなさい||もう十時ですね。おやすみなさい。|Mười giờ rồi nhỉ. Chúc ngủ ngon.
+ja-n5|昼||昼に友達と会います。|Buổi trưa tôi gặp bạn.
+ja-n4|あいさつする||先生に元気にあいさつする。|Tôi vui vẻ chào hỏi thầy.
+ja-n4|お礼||先生にお礼を言いました。|Tôi đã nói lời cảm ơn thầy.
+ja-n4|返事||早く返事をください。|Xin sớm trả lời cho tôi.
+ja-n4|女性||この店は女性に人気がある。|Tiệm này được nữ giới yêu thích.
+ja-n4|赤ん坊||赤ん坊がよく寝ている。|Trẻ sơ sinh đang ngủ ngon.
+ja-n4|今夜||今夜は早く寝よう。|Đêm nay ngủ sớm thôi.
+ja-n4|昼休み||昼休みに友達と話す。|Giờ nghỉ trưa tôi nói chuyện với bạn.
+ja-n4|しばらく||しばらく待ってください。|Xin đợi một lúc.
+ja-n4|途中||家へ帰る途中で雨が降った。|Giữa đường về nhà thì trời mưa.
+ja-n4|用意||食事の用意ができました。|Bữa ăn đã chuẩn bị sẵn xong.
+ja-n4|片付ける||自分の部屋を片付けなさい。|Hãy dọn dẹp phòng của mình đi.
+ja-n4|間に合う||急げば電車に間に合う。|Nhanh lên thì kịp giờ tàu.
+ja-n4|寄る||帰りに本屋に寄る。|Lúc về tôi ghé vào hiệu sách.
+ja-n4|都合||明日は都合が悪いです。|Ngày mai tôi không thuận tiện.
+ja-n4|理由||遅れた理由を話してください。|Hãy nói lý do đến muộn.
+ja-n4|放送||試合はテレビで放送される。|Trận đấu được phát sóng trên tivi.
+ja-n4|写す||友達のノートを写す。|Tôi chép lại vở của bạn.
+ja-n4|聞こえる||隣の部屋から音楽が聞こえる。|Nghe thấy tiếng nhạc từ phòng bên.
+ja-n4|遠慮||遠慮しないで食べてください。|Đừng khách sáo, cứ ăn đi.
+ja-n4|失敗||一度の失敗は大丈夫だ。|Một lần thất bại không sao đâu.
+ja-n4|けんかする||弟とよくけんかする。|Tôi hay cãi nhau với em trai.
+ja-n4|騒ぐ||夜に騒ぐのはやめなさい。|Thôi làm ồn ban đêm đi.
+ja-n4|故障||車が故障して動かない。|Xe hỏng hóc nên không chạy.
+ja-n4|落す||道で財布を落した。|Tôi đánh rơi ví trên đường.
+ja-n4|立てる||駅の前に大きい木を立てる。|Dựng một cây to trước ga.
+ja-n4|引き出す||銀行でお金を引き出した。|Tôi đã rút tiền ra ở ngân hàng.
+ja-n4|泥棒||昨日、隣の家に泥棒が入った。|Hôm qua kẻ trộm vào nhà bên.
+ja-n4|かっこう||そのかっこうは寒そうだ。|Dáng vẻ ăn mặc đó trông lạnh quá.
+ja-n4|形||この皿は形がおもしろい。|Cái đĩa này hình dạng thú vị.
+ja-n4|似る||妹は母に似ている。|Em gái tôi giống với mẹ.
+ja-n4|糸||赤い糸で服を直す。|Sửa quần áo bằng sợi chỉ đỏ.
+ja-n4|カーテン||朝、カーテンを開ける。|Buổi sáng tôi mở rèm cửa.
+ja-n4|席||この席は空いていますか。|Chỗ ngồi này còn trống không?
+ja-n4|冷房||夏は冷房をつける。|Mùa hè tôi bật máy lạnh.
+ja-n4|港||港に大きい船が見える。|Thấy con tàu to ở bến cảng.
+ja-n4|運ぶ||重い荷物を車で運ぶ。|Vận chuyển đồ nặng bằng xe.
+ja-n4|利用||毎日、図書館を利用する。|Mỗi ngày tôi sử dụng thư viện.
+ja-n4|変える||髪の色を変える。|Thay đổi màu tóc.
+ja-n4|増える||外国人の客が増えた。|Khách nước ngoài đã tăng lên.
+ja-n4|進む||この道をまっすぐ進んでください。|Hãy tiến lên thẳng theo đường này.
+ja-n4|一度||一度富士山に登りたい。|Tôi muốn một lần leo núi Phú Sĩ.
+ja-n4|市民||この公園は市民の場所だ。|Công viên này là nơi của công dân.
+ja-n4|時代||学生時代は楽しかった。|Thời đại sinh viên thật vui.|学生[がくせい] 時代[じだい] は 楽しかった[たのしかった] 。
+ja-n4|習慣||早く起きる習慣がある。|Tôi có thói quen dậy sớm.
+ja-n4|社会||学校で社会の勉強をする。|Tôi học về xã hội ở trường.
+ja-n4|腕||腕が痛くて動かない。|Cánh tay đau không cử động được.
+ja-n4|血||指から血が出ている。|Ngón tay đang chảy máu.
+ja-n4|けがする||走ると、けがするよ。|Chạy là bị thương đấy.
+ja-n4|看護婦||母は若い時、看護婦だった。|Hồi trẻ mẹ tôi là nữ y tá.
+ja-n4|注射||子供は注射が嫌いだ。|Trẻ con ghét tiêm.
+ja-n4|体温計||体温計はどこにありますか。|Nhiệt kế ở đâu?
+ja-n4|倒れる||強い風で木が倒れた。|Gió mạnh làm cây đổ.
+ja-n4|医学||兄は医学を勉強している。|Anh tôi đang học y học.
+ja-n4|ひどい||昨日はひどい雨だった。|Hôm qua mưa thật tồi tệ.
+ja-n4|汽車||昔は汽車で旅行した。|Ngày xưa đi du lịch bằng tàu hơi nước.
+ja-n4|乗り換える||次の駅でバスに乗り換える。|Đến ga tới thì đổi xe sang xe buýt.
+ja-n4|横断歩道||横断歩道を渡ってください。|Hãy sang đường ở vạch sang đường.
+ja-n4|通う||自転車で学校に通う。|Tôi đi lại trường bằng xe đạp.
+ja-n4|上がる||来月、バスの値段が上がる。|Tháng sau giá xe buýt tăng lên.
+ja-n4|下がる||薬を飲んだら熱が下がった。|Uống thuốc xong thì hạ sốt.
+ja-n4|回る||地球は太陽の周りを回る。|Trái đất quay quanh mặt trời.
+ja-n4|込む||朝の電車は込んでいる。|Tàu buổi sáng đông đúc.
+ja-n4|焼ける||パンが焼けました。|Bánh mì đã được nướng chín.
+ja-n4|沸かす||お茶のためにお湯を沸かす。|Đun sôi nước để pha trà.
+ja-n4|沸く||お風呂が沸きました。|Nước tắm đã sôi lên, đủ nóng rồi.
+ja-n4|電子レンジ||電子レンジで牛乳を温める。|Hâm sữa bằng lò vi sóng.
+ja-n4|足す||スープに塩を足す。|Cộng thêm muối vào súp.
+ja-n4|味噌||スーパーで味噌を買う。|Mua tương miso ở siêu thị.
+ja-n4|食料品||食料品は一階にあります。|Thực phẩm ở tầng một.
+ja-n4|いただく||先生に本をいただいた。|Tôi được nhận sách từ thầy.
+ja-n4|場所||会う場所を決めよう。|Mình quyết định địa điểm gặp nhé.
+ja-n4|ビル||駅の前に高いビルがある。|Trước ga có tòa nhà cao tầng.
+ja-n4|とこや||毎月、とこやへ行く。|Tháng nào tôi cũng đi tiệm cắt tóc.
+ja-n4|市||私の市には大学が三つある。|Thành phố tôi có ba trường đại học.
+ja-n4|アメリカ||姉はアメリカに住んでいる。|Chị tôi sống ở nước Mỹ.
+ja-n4|会話||毎日、日本語の会話を練習する。|Mỗi ngày tôi luyện hội thoại tiếng Nhật.
+ja-n4|テキスト||テキストの五ページを見てください。|Hãy xem trang năm sách giáo khoa.
+ja-n4|消しゴム||消しゴムを貸してください。|Cho tôi mượn cục tẩy.
+ja-n4|間違える||電話番号を間違えた。|Tôi nhầm lẫn số điện thoại.
+ja-n4|一生懸命||試験のために一生懸命勉強する。|Tôi học hết sức mình cho kỳ thi.
+ja-n4|研究||先生は歴史を研究している。|Thầy tôi đang nghiên cứu lịch sử.
+ja-n4|翻訳||英語の本を日本語に翻訳する。|Biên dịch sách tiếng Anh sang tiếng Nhật.
+ja-n4|訳||遅れた訳を話してください。|Hãy nói lý do bạn đến muộn.|遅れた[おくれた] 訳[わけ] を 話してください[はなしてください] 。
+ja-n4|水泳||夏は毎日水泳をする。|Mùa hè ngày nào tôi cũng tập môn bơi lội.
+ja-n4|競争||二つの店が競争している。|Hai cửa tiệm đang cạnh tranh.
+ja-n4|動く||写真を撮るから動かないで。|Chụp ảnh đấy, đừng cử động.
+ja-n4|捕まえる||警察が泥棒を捕まえた。|Cảnh sát đã bắt giữ tên trộm.
+ja-n4|釣る||川で魚を釣る。|Câu cá ở sông.
+ja-n4|力||父は力が強い。|Bố tôi sức mạnh lắm.
+ja-n4|しかる||母が弟をしかる。|Mẹ la mắng em trai.
+ja-n4|踏む||バスで足を踏まれた。|Tôi bị giẫm lên chân trên xe buýt.
+ja-n4|産業||この国の産業は農業だ。|Ngành sản xuất của nước này là nông nghiệp.
+ja-n4|貿易||兄は貿易の会社で働いている。|Anh tôi làm ở công ty thương mại quốc tế.
+ja-n4|アフリカ||アフリカにはきれいな海がある。|Châu Phi có biển đẹp.
+ja-n4|移る||来月、新しい家に移る。|Tháng sau tôi chuyển sang nhà mới.
+ja-n4|向かう||今、駅に向かっています。|Bây giờ tôi đang hướng về nhà ga.
+ja-n4|高校||弟は高校で野球をしている。|Em trai tôi chơi bóng chày ở trường cấp ba.
+ja-n4|高校生||妹は高校生です。|Em gái tôi là học sinh cấp ba.
+ja-n4|高等学校||兄は高等学校の先生だ。|Anh tôi là giáo viên trường trung học phổ thông.
+ja-n4|大学生||兄は大学生です。|Anh trai tôi là sinh viên đại học.
+ja-n4|入学||四月に大学に入学する。|Tháng tư tôi nhập học đại học.
+ja-n4|文学||日本の文学が好きだ。|Tôi thích văn học Nhật.
+ja-n4|数学||数学の試験は難しかった。|Bài thi toán học khó.
+ja-n4|科学||科学の本を読むのが好きだ。|Tôi thích đọc sách khoa học.
+ja-n4|教育||子供の教育は大切だ。|Giáo dục trẻ em rất quan trọng.
+ja-n4|寂しい||友達がいなくて寂しい。|Không có bạn nên tôi cô đơn.
+ja-n4|恥ずかしい||みんなの前で歌うのは恥ずかしい。|Hát trước mọi người thật xấu hổ.
+ja-n4|びっくりする||大きい音にびっくりする。|Giật mình vì tiếng động lớn.
+ja-n4|残念||雨で行けなくて残念だ。|Mưa không đi được, thật đáng tiếc.
+ja-n4|気分||今日は気分がいい。|Hôm nay tâm trạng tôi tốt.
+ja-n4|心||彼女は心が優しい。|Cô ấy có tâm hồn hiền lành.
+ja-n4|おかしい||この機械はちょっとおかしい。|Cái máy này hơi kỳ lạ.
+ja-n4|祈る||神社で家族の安全を祈る。|Cầu nguyện cho gia đình an toàn ở đền.
+ja-n4|天気予報||毎朝、天気予報を見る。|Mỗi sáng tôi xem dự báo thời tiết.
+ja-n4|乾く||シャツはもう乾いた。|Áo sơ mi đã khô.
+ja-n4|冷える||夜は体が冷える。|Ban đêm người lạnh đi.
+ja-n4|揺れる||地震で家が揺れた。|Nhà rung lắc vì động đất.
+ja-n4|警察官||弟は警察官になりたい。|Em trai tôi muốn làm cảnh sát.
+ja-n4|おつり||おつりを忘れないでください。|Đừng quên tiền thối lại.
+ja-n4|選ぶ||好きな色を選んでください。|Hãy lựa chọn màu bạn thích.
+ja-n4|クレジットカード||クレジットカードで払えますか。|Trả bằng thẻ tín dụng được không?
+ja-n4|タイプ||新しいタイプの車を買った。|Tôi đã mua xe kiểu mới.
+ja-n4|スクリーン||映画館のスクリーンは大きい。|Màn hình chiếu của rạp rất to.
+ja-n4|ステレオ||新しいステレオで音楽を聞く。|Nghe nhạc bằng dàn âm thanh nổi mới.
+ja-n4|ワープロ||父は昔のワープロを持っている。|Bố tôi có máy đánh chữ điện tử đời cũ.
+ja-n4|伝える||先生にこの話を伝えてください。|Hãy truyền đạt chuyện này đến thầy.
+ja-n4|尋ねる||道で会った人に駅を尋ねる。|Hỏi thăm nhà ga với người gặp trên đường.
+ja-n4|エコ||この車はエコで人気がある。|Xe này được thích vì thân thiện môi trường.
+ja-n4|拾う||道でお金を拾った。|Tôi nhặt được tiền trên đường.
+ja-n4|大事||これは大事な手紙です。|Đây là bức thư quan trọng.
+ja-n4|珍しい||動物園で珍しい鳥を見た。|Tôi thấy loài chim hiếm có ở sở thú.
+ja-n4|自由||今日の午後は自由な時間だ。|Chiều nay là thời gian tự do.
+ja-n4|空気||山の空気はきれいだ。|Không khí trên núi trong lành.
+ja-n4|光||窓から朝の光が入る。|Ánh sáng buổi sáng lọt vào cửa sổ.
+ja-n4|光る||夜の空に星が光っている。|Sao tỏa sáng trên trời đêm.
+ja-n4|海岸||海岸を散歩するのが好きだ。|Tôi thích đi dạo bờ biển.
+ja-n4|葉||木の葉が赤くなった。|Lá cây đã chuyển đỏ.|木[き] の 葉[は] が 赤く[あかく] なった 。
+ja-n4|育てる||母は庭で花を育てている。|Mẹ tôi nuôi dưỡng hoa trong vườn.
+ja-n4|堅い||この肉は堅い。|Miếng thịt này cứng.
+ja-n4|急||急に雨が降り出した。|Trời đột ngột đổ mưa.
+ja-n4|下げる||テレビの音を下げてください。|Hãy hạ tiếng tivi xuống.
+ja-n4|いっぱい||箱に本がいっぱいある。|Trong hộp đầy sách.
+ja-n4|ずいぶん||今日はずいぶん寒いですね。|Hôm nay lạnh khá là nhiều nhỉ.
+ja-n4|普通||普通の日は七時に起きる。|Ngày bình thường tôi dậy lúc bảy giờ.
+ja-n4|決して||決して約束を忘れません。|Tôi tuyệt đối không quên lời hứa.
+ja-n4|そんなに||そんなに食べると太りますよ。|Ăn nhiều đến như thế thì béo đấy.
+ja-n4|あんな||あんな大きい家に住みたい。|Tôi muốn sống trong căn nhà to như thế kia.
+ja-n4|こう||こう書くと分かりやすい。|Viết như thế này thì dễ hiểu.
+ja-n4|たまに||たまに外で食事をする。|Đôi khi tôi ăn ngoài.
+ja-n4|倍||値段が倍になった。|Giá đã tăng gấp đôi.
+ja-n4|以上||二十歳以上の人は飲めます。|Người từ hai mươi tuổi trở lên thì uống được.
+ja-n4|以下||千円以下の本を探す。|Tìm sách từ một nghìn yên trở xuống.
+ja-n4|以内||一週間以内に返してください。|Hãy trả lại trong vòng một tuần.
+ja-n4|それで||熱がありました。それで、学校を休みました。|Tôi bị sốt. Vì vậy tôi nghỉ học.
+ja-n4|すると||窓を開けた。すると、鳥が入ってきた。|Tôi mở cửa sổ. Thế là con chim bay vào.
+ja-n4|または||バスまたは電車で行けます。|Có thể đi bằng xe buýt hoặc là tàu.
+ja-n4|やっと||やっと宿題が終わった。|Cuối cùng cũng làm xong bài tập.
+ja-n4|とうとう||とうとう夏休みが終わった。|Cuối cùng thì nghỉ hè đã hết.
+ja-n4|しっかり||靴のひもをしっかり結ぶ。|Buộc dây giày thật chắc chắn.
+ja-n4|もっとも||これは日本でもっとも高い山だ。|Đây là ngọn núi cao nhất Nhật Bản.
+ja-n4|残業||今日は残業で遅くなる。|Hôm nay tôi về muộn vì làm thêm giờ.
+ja-n4|決まる||旅行の日が決まった。|Ngày đi du lịch đã được quyết định.
+ja-n4|集まる||駅の前に九時に集まる。|Chín giờ tập trung lại trước ga.
+ja-n4|おっしゃる||先生は何とおっしゃいましたか。|Thầy đã nói gì ạ?
+ja-n4|申す||はじめまして、田中と申します。|Rất vui được gặp, tôi tên là Tanaka.
+ja-n4|申し上げる||皆様にお礼を申し上げます。|Tôi xin nói lời cảm ơn quý vị.
+ja-n4|致す||準備は私が致します。|Phần chuẩn bị xin để tôi làm.
+ja-n4|うかがう||明日、お宅にうかがいます。|Ngày mai tôi xin đến thăm nhà ngài.
+ja-n4|おかげ||先生のおかげで試験に受かった。|Nhờ có thầy mà tôi thi đỗ.
+ja-n4|かまう||私にかまわないでください。|Xin đừng bận tâm đến tôi.
+ja-n4|お金持ち||お金持ちになりたいですか。|Bạn có muốn thành người giàu không?
+ja-n5|弾く||姉はピアノを弾きます。|Chị tôi chơi đàn piano.|姉[あね] は ピアノ を 弾きます[ひきます] 。
+ja-n5|コピーする||この紙をコピーする。|Phô tô tờ giấy này.
+zh-1|你好||你好！你叫什么名字？|Xin chào! Bạn tên là gì?
+zh-1|六||现在六点。|Bây giờ là sáu giờ.
+zh-1|不客气||谢谢你！——不客气！|Cảm ơn bạn! — Đừng khách sáo!
+zh-1|千||这个电脑五千块钱。|Cái máy tính này năm nghìn tệ.
+zh-1|半||现在九点半。|Bây giờ là chín giờ rưỡi (chín giờ và một nửa).
+zh-1|女儿||她的女儿三岁。|Con gái cô ấy ba tuổi.
+zh-1|家人||我爱我的家人。|Tôi yêu người nhà của tôi.
+zh-1|女||她是我的女老师。|Cô ấy là giáo viên nữ của tôi.
+zh-1|认识||认识你很高兴。|Rất vui được quen biết bạn.
+zh-1|歌||我很喜欢这个歌。|Tôi rất thích bài hát này.
+zh-1|日||今天是十月一日。|Hôm nay là ngày 1 tháng 10.
+zh-1|明年||我明年去中国。|Sang năm tôi đi Trung Quốc.
+zh-1|面条儿||我爱吃面条儿。|Tôi thích ăn mì sợi.
+zh-1|包子||这个包子很好吃。|Cái bánh bao này rất ngon.
+zh-1|卖||这个商店卖水果。|Cửa hàng này bán hoa quả.
+zh-1|少||今天学生很少。|Hôm nay học sinh rất ít.
+zh-1|一些||我想买一些水果。|Tôi muốn mua một ít hoa quả.
+zh-1|哪些||你认识哪些人？|Bạn quen những người nào?
+zh-1|里||老师在学校里。|Thầy giáo ở bên trong trường.
+zh-1|外||他在家外打电话。|Anh ấy gọi điện ở bên ngoài nhà.
+zh-1|大学生||我哥哥是大学生。|Anh trai tôi là sinh viên đại học.
+zh-1|公司||爸爸在公司工作。|Bố làm việc ở công ty.
+zh-1|分钟||我学习了三十分钟。|Tôi đã học ba mươi phút.
+zh-1|读书||弟弟在家读书。|Em trai đọc sách ở nhà.
+zh-1|雨||今天的雨很大。|Mưa hôm nay rất to.
+zh-1|好听||这个歌很好听。|Bài hát này rất hay.
+zh-1|好玩儿||北京很好玩儿。|Bắc Kinh rất vui, thú vị.
+zh-1|只||我家有一只猫。|Nhà tôi có một con mèo.
+zh-1|没事||对不起！——没事！|Xin lỗi! — Không sao!
+zh-1|看见||我看见你的狗了。|Tôi nhìn thấy con chó của bạn rồi.
+zh-1|听见||你听见了吗？|Bạn có nghe thấy không?
+zh-1|一半||这个苹果我吃一半。|Quả táo này tôi ăn một nửa.
+zh-1|有的||有的人喝茶，有的人喝水。|Có người uống trà, có người uống nước.
+zh-1|有些||有些学生没来。|Có một số học sinh không đến.
+zh-1|它||这是我的狗，它很小。|Đây là con chó của tôi, nó rất nhỏ.
+zh-1|它们||这些猫很小，我爱它们。|Mấy con mèo này rất nhỏ, tôi yêu chúng nó.
+zh-2|时||下雨时，我不出门。|Lúc trời mưa, tôi không ra ngoài.
+zh-2|有时||我有时坐公共汽车去学校。|Có lúc tôi đi xe buýt đến trường.
+zh-2|打开||请打开门。|Xin hãy mở cửa ra.
+zh-2|床||我的床很大。|Cái giường của tôi rất to.
+zh-2|楼||我家在三楼。|Nhà tôi ở tầng ba.
+zh-2|门口||我在学校门口等你。|Tôi đợi bạn ở cửa ra vào của trường.
+zh-2|条||他买了一条鱼。|Anh ấy mua một con cá.
+zh-2|手表||这个手表很贵。|Chiếc đồng hồ đeo tay này rất đắt.
+zh-2|那样||你不要那样说。|Bạn đừng nói như thế.
+zh-2|名||我是一名学生。|Tôi là một học sinh (có danh là học sinh).
+zh-2|从小||他从小就喜欢唱歌。|Từ nhỏ anh ấy đã thích hát.
+zh-2|小时候||小时候我住在北京。|Lúc nhỏ tôi sống ở Bắc Kinh.
+zh-2|希望||我希望明天不下雨。|Tôi hy vọng ngày mai không mưa.
+zh-2|不好意思||不好意思，我来晚了。|Xin lỗi, tôi đến muộn.
+zh-2|不错||他的汉语不错。|Tiếng Trung của anh ấy không tệ.
+zh-2|动||请不要动。|Xin đừng động đậy.
+zh-2|间||这间房间很大。|Gian phòng này rất rộng.
+zh-2|肉||弟弟很爱吃肉。|Em trai rất thích ăn thịt.
+zh-2|饭馆||我们去饭馆吃饭吧。|Chúng ta đi quán ăn ăn cơm nhé.
+zh-2|让||妈妈不让我玩手机。|Mẹ không cho phép tôi chơi điện thoại.
+zh-2|但||这件衣服很好看，但很贵。|Cái áo này đẹp nhưng rất đắt.
+zh-2|路||这条路很长。|Con đường này rất dài.
+zh-2|过来||你过来看看。|Bạn lại đây xem này.
+zh-2|过去||你过去问问他。|Bạn đi qua hỏi anh ấy xem.
+zh-2|下来||你快下来吃饭。|Bạn mau xuống đây ăn cơm.
+zh-2|上去||他在楼上，你上去吧。|Anh ấy ở trên tầng, bạn đi lên trên đi.
+zh-2|题||这个题我不会做。|Câu hỏi này tôi không biết làm.
+zh-2|笔||我的笔在哪儿？|Cây bút của tôi đâu?
+zh-2|坏||我的手机坏了。|Điện thoại của tôi hỏng rồi.
+zh-2|比||哥哥比我高。|Anh trai cao hơn so với tôi.
+zh-2|爱好||你的爱好是什么？|Sở thích của bạn là gì?
+zh-2|跳舞||姐姐喜欢跳舞。|Chị gái thích nhảy múa.
+zh-2|网上||我在网上买了一本书。|Tôi đã mua một quyển sách trên mạng.
+zh-3|游戏||弟弟每天都玩游戏。|Em trai ngày nào cũng chơi trò chơi.
+zh-3|地图||我买了一张北京地图。|Tôi đã mua một tấm bản đồ Bắc Kinh.
+zh-3|过去||过去这里没有地铁。|Trước đây ở đây không có tàu điện ngầm.
+zh-3|以后||我以后想当老师。|Sau này tôi muốn làm giáo viên.
+zh-3|最后||这是最后一个问题。|Đây là câu hỏi cuối cùng.
+zh-3|脚||我的脚很疼。|Bàn chân tôi rất đau.
+zh-3|容易||这个题很容易。|Câu này rất dễ dàng.
+zh-3|受到||他受到了老师的表扬。|Anh ấy nhận được lời khen của thầy.
+zh-3|新鲜||这些水果很新鲜。|Chỗ hoa quả này rất tươi.
+zh-3|比赛||我们去看足球比赛吧。|Chúng ta đi xem trận đấu bóng đá nhé.
+zh-3|好像||外面好像下雨了。|Bên ngoài hình như mưa rồi.
+zh-3|为||妈妈为我做饭。|Mẹ nấu cơm cho tôi.
+zh-3|感冒||他感冒了，没来上课。|Anh ấy bị cảm cúm, không đến lớp.
+zh-3|旧||这辆自行车很旧了。|Chiếc xe đạp này cũ lắm rồi.
+zh-3|合适||这条裤子你穿很合适。|Chiếc quần này bạn mặc rất thích hợp.
+zh-3|耳朵||这只猫的耳朵很小。|Cái tai của con mèo này rất nhỏ.
+zh-3|短||她的头发很短。|Tóc cô ấy rất ngắn.
+zh-3|比较||今天比较冷。|Hôm nay khá là lạnh.
+zh-3|离开||他昨天离开了北京。|Hôm qua anh ấy đã rời khỏi Bắc Kinh.
+zh-3|刚才||刚才谁来了？|Vừa rồi ai đến vậy?
+zh-3|锻炼||爸爸每天早上锻炼身体。|Mỗi sáng bố đều rèn luyện thân thể.
+zh-3|夫妻||他们是夫妻。|Họ là vợ chồng.
+zh-3|咱们||咱们一起去吧。|Chúng ta cùng đi nhé.
+zh-3|一样||我和你一样高。|Tôi và bạn cao giống nhau.
+zh-3|层||我住在五层。|Tôi ở tầng năm.
+zh-3|几乎||他几乎每天都来。|Hầu như ngày nào anh ấy cũng đến.
+zh-3|室||你在办公室吗？|Bạn đang ở văn phòng (phòng làm việc) à?
+zh-3|刮||外面刮大风了。|Bên ngoài gió thổi mạnh.
+zh-3|箱子||这个箱子很重。|Cái va li này rất nặng.
+zh-3|参加||你参加比赛吗？|Bạn có tham gia thi đấu không?
+zh-3|影响||不要影响别人学习。|Đừng làm ảnh hưởng người khác học.
+zh-3|页||请看第十页。|Xin xem trang mười.
+zh-3|学期||这个学期我很忙。|Học kỳ này tôi rất bận.
+zh-3|外语||你会说几种外语？|Bạn biết nói mấy ngoại ngữ?
+zh-3|数学||我最喜欢数学课。|Tôi thích nhất giờ toán học.
+zh-3|凉快||晚上比较凉快。|Buổi tối khá mát mẻ.
+zh-3|河||河里有很多鱼。|Dưới con sông có nhiều cá.
+zh-3|海||我喜欢去看海。|Tôi thích đi ngắm biển.
+zh-3|街||这条街很漂亮。|Đường phố này rất đẹp.
+zh-3|环境||这里的环境很好。|Môi trường ở đây rất tốt.
+zh-3|忘记||别忘记带护照。|Đừng quên mất mang hộ chiếu.
+zh-3|信用卡||我可以用信用卡吗？|Tôi dùng thẻ tín dụng được không?
+zh-3|卡||这张卡里没有钱。|Trong tấm thẻ này không có tiền.
+zh-3|服务||这个宾馆的服务很好。|Dịch vụ của khách sạn này rất tốt.
+zh-3|总||他总说自己很忙。|Anh ấy luôn nói mình rất bận.
+zh-3|大小||这双鞋大小合适吗？|Kích cỡ đôi giày này có vừa không?
+zh-3|差不多||我们俩差不多高。|Hai chúng tôi cao gần như nhau.
+zh-3|方便||坐地铁很方便。|Đi tàu điện ngầm rất thuận tiện.
+zh-3|发现||我发现他没来。|Tôi phát hiện anh ấy không đến.
+zh-3|游客||这里有很多外国游客。|Ở đây có nhiều du khách nước ngoài.
+zh-3|有名||这个饭馆很有名。|Quán ăn này rất nổi tiếng.
+zh-3|汽车||他买了一辆新汽车。|Anh ấy đã mua một chiếc ô tô mới.
+zh-3|经过||这辆车经过医院吗？|Xe này có đi qua bệnh viện không?
+zh-3|急||别急，慢慢说。|Đừng vội, từ từ nói.
+zh-3|中||这五个人中，他最高。|Trong năm người này, anh ấy cao nhất.
+zh-3|面前||他站在我面前。|Anh ấy đứng trước mặt tôi.
+zh-3|月亮||今天晚上的月亮很圆。|Mặt trăng tối nay rất tròn.
+zh-3|故事||奶奶给我讲故事。|Bà kể câu chuyện cho tôi nghe.
+zh-3|表演||她的表演很好看。|Màn biểu diễn của cô ấy rất hay.
+zh-3|难听||这个歌真难听。|Bài hát này thật khó nghe.
+zh-3|网球||周末我们去打网球吧。|Cuối tuần mình đi đánh quần vợt nhé.
+zh-3|水平||他的汉语水平很高。|Trình độ tiếng Trung của anh ấy rất cao.
+zh-3|提高||我想提高汉语水平。|Tôi muốn nâng cao trình độ tiếng Trung.
+zh-3|要求||老师的要求很高。|Yêu cầu của thầy rất cao.
+zh-3|新闻||爸爸每天看新闻。|Ngày nào bố cũng xem tin tức.
+zh-3|出生||我在河内出生。|Tôi được sinh ra ở Hà Nội.
+zh-3|世界||世界上有很多国家。|Trên thế giới có rất nhiều nước.
+zh-3|检查||老师在检查作业。|Thầy đang kiểm tra bài tập.
+zh-3|难题||这是一个难题。|Đây là một vấn đề khó.
+zh-3|怎样||怎样才能学好汉语？|Làm thế nào mới học giỏi tiếng Trung?
+zh-3|懂得||他懂得很多。|Anh ấy hiểu được rất nhiều điều.
+zh-3|不行||今天不行，明天可以。|Hôm nay không được, mai thì được.
+zh-3|怎么办||手机坏了，怎么办？|Điện thoại hỏng rồi, làm thế nào đây?
+zh-3|放心||放心吧，没问题。|Yên tâm đi, không vấn đề gì.
+zh-3|身边||你身边有笔吗？|Bên cạnh bạn có bút không?
+zh-3|一定||我明天一定来。|Ngày mai tôi nhất định đến.
+zh-3|认真||她学习很认真。|Cô ấy học rất chăm chỉ.
+zh-3|动物||你最喜欢什么动物？|Bạn thích động vật nào nhất?
+zh-3|毛||这只猫的毛很长。|Lông con mèo này rất dài.
+zh-3|关系||我和他关系很好。|Quan hệ của tôi với anh ấy rất tốt.
+zh-3|主要||我来北京主要是学习。|Tôi đến Bắc Kinh chủ yếu là để học.
+zh-3|了解||我很了解他。|Tôi rất hiểu rõ anh ấy.
+zh-3|来自||我来自越南。|Tôi đến từ Việt Nam.
+zh-3|加||咖啡里要加糖吗？|Có thêm đường vào cà phê không?
+zh-3|得到||他得到了一个好机会。|Anh ấy nhận được một cơ hội tốt.
+zh-3|受||这个歌很受欢迎。|Bài hát này rất được (nhận) yêu thích.
+zh-3|只是||没事，我只是有点儿累。|Không sao, tôi chỉ là hơi mệt.
+zh-3|只能||我只能帮你这些。|Tôi chỉ có thể giúp bạn chừng này.
+zh-3|一般||我一般七点起床。|Thông thường tôi dậy lúc bảy giờ.
+zh-3|看来||看来今天要下雨。|Xem ra hôm nay sắp mưa.
+zh-1|女士||李女士，你好！|Chào cô Lý!|李[lǐ] 女士[nǚshì] ， 你好[nǐhǎo] ！
+zh-1|先生||王先生是医生。|Ông Vương là bác sĩ.|王[wáng] 先生[xiānsheng] 是[shì] 医生[yīshēng] 。
+zh-1|穿||今天很冷，多穿衣服。|Hôm nay lạnh, mặc nhiều áo vào.|今天[jīntiān] 很[hěn] 冷[lěng] ， 多[duō] 穿[chuān] 衣服[yīfu] 。
+zh-1|开||爸爸开车去工作。|Bố lái xe đi làm.|爸爸[bàba] 开[kāi] 车[chē] 去[qù] 工作[gōngzuò] 。
+zh-1|分||现在八点十分。|Bây giờ là tám giờ mười phút.|现在[xiànzài] 八[bā] 点[diǎn] 十[shí] 分[fēn] 。
+zh-1|一下||请等一下。|Xin đợi một chút.|请[qǐng] 等[děng] 一下[yíxià] 。
+zh-1|第||今天是第一天。|Hôm nay là ngày thứ nhất.|今天[jīntiān] 是[shì] 第[dì] 一[yī] 天[tiān] 。
+zh-2|万||这辆车十万块钱。|Chiếc xe này mười vạn tệ (một trăm nghìn).|这[zhè] 辆[liàng] 车[chē] 十[shí] 万[wàn] 块[kuài] 钱[qián] 。
+zh-2|晴||今天天晴了。|Hôm nay trời nắng rồi.|今天[jīntiān] 天[tiān] 晴[qíng] 了[le] 。
+zh-2|出||他出门了。|Anh ấy đã ra khỏi cửa.|他[tā] 出[chū] 门[mén] 了[le] 。
+zh-2|位||这位老师很好。|Vị thầy giáo này rất tốt.|这[zhè] 位[wèi] 老师[lǎoshī] 很[hěn] 好[hǎo] 。
+zh-2|手||吃饭前要洗手。|Trước khi ăn phải rửa tay (bàn tay).|吃饭[chīfàn] 前[qián] 要[yào] 洗[xǐ] 手[shǒu] 。
+zh-2|服务员||服务员，我们要两杯茶。|Nhân viên phục vụ ơi, cho chúng tôi hai cốc trà.|服务员[fúwùyuán] ， 我们[wǒmen] 要[yào] 两[liǎng] 杯[bēi] 茶[chá] 。
+zh-3|电||手机没电了。|Điện thoại hết điện (pin) rồi.|手机[shǒujī] 没[méi] 电[diàn] 了[le] 。
+zh-3|脸||快去洗脸吧。|Mau đi rửa khuôn mặt đi.|快[kuài] 去[qù] 洗[xǐ] 脸[liǎn] 吧[ba] 。
+zh-3|兴趣||我对音乐很感兴趣。|Tôi rất có hứng thú với âm nhạc.|我[wǒ] 对[duì] 音乐[yīnyuè] 很[hěn] 感[gǎn] 兴趣[xìngqù] 。
+zh-3|干||你在干什么？|Bạn đang làm gì?|你[nǐ] 在[zài] 干[gàn] 什么[shénme] ？
+zh-3|扫||我每天扫地。|Ngày nào tôi cũng quét nhà.|我[wǒ] 每天[měitiān] 扫[sǎo] 地[dì] 。
+zh-3|米||桌子长一米。|Cái bàn dài một mét.
+en-t1|kid||The kid is playing in the park.|Đứa trẻ đang chơi trong công viên.
+en-t1|wife||His wife is a teacher.|Vợ anh ấy là giáo viên.
+en-t1|those||Those books are old.|Những cái kia là sách cũ.
+en-t1|many||I have many friends.|Tôi có nhiều bạn.
+en-t1|any||Do you have any questions?|Bạn có bất kỳ câu hỏi nào không?
+en-t1|third||My room is on the third floor.|Phòng tôi ở tầng thứ ba.
+en-t1|wall||The picture is on the wall.|Bức tranh ở trên bức tường.
+en-t1|green||She has a green bag.|Cô ấy có cái túi màu xanh lá.
+en-t1|low||The price is very low.|Giá rất thấp.
+en-t1|up||Please stand up.|Xin hãy đứng lên.
+en-t1|street||We live on this street.|Chúng tôi sống trên đường phố này.
+en-t1|across||She walked across the street.|Cô ấy đi bộ băng qua đường.
+en-t1|along||We walked along the river.|Chúng tôi đi bộ dọc theo con sông.
+en-t1|into||He walked into the room.|Anh ấy đi vào trong phòng.
+en-t1|believe||I believe you.|Tôi tin tưởng bạn.
+en-t1|face||Wash your face.|Hãy rửa khuôn mặt của bạn.
+en-t1|foot||My left foot hurts.|Bàn chân trái của tôi đau.
+en-t1|college||My brother goes to college.|Anh tôi học trường cao đẳng.
+en-t1|sea||We went to the sea last week.|Tuần trước chúng tôi đi biển.
+en-t1|cow||The cow eats grass.|Con bò ăn cỏ.
+en-t1|cent||It costs fifty cents.|Nó giá năm mươi xu.
+en-t1|usually||I usually get up at six.|Tôi thường thường dậy lúc sáu giờ.
+en-t1|could||I could swim when I was five.|Hồi năm tuổi tôi đã có thể bơi.
+en-t1|moment||Please wait a moment.|Xin đợi một khoảnh khắc (một lát).
+en-t1|period||It was a difficult period for my family.|Đó là giai đoạn khó khăn của gia đình tôi.
+en-t1|daily||I read the daily news.|Tôi đọc tin tức hằng ngày.
+en-t1|recent||This is a recent photo of my family.|Đây là ảnh gần đây của gia đình tôi.
+en-t1|century||This house is one century old.|Ngôi nhà này đã một thế kỷ tuổi.
+en-t1|bar||They met at a bar.|Họ gặp nhau ở quán bar.
+en-t1|track||This is my favorite track.|Đây là bài nhạc tôi thích nhất.
+en-t1|field||The cows are in the field.|Mấy con bò ở ngoài cánh đồng.
+en-t1|base||The house has a strong base.|Ngôi nhà có nền móng chắc.
+en-t1|central||The hotel is in the central part of the city.|Khách sạn ở khu trung tâm thành phố.
+en-t1|access||I don't have access to this file.|Tôi không có quyền truy cập tệp này.
+en-t1|region||This region is very cold.|Vùng miền này rất lạnh.
+en-t1|toward||She walked toward the door.|Cô ấy đi về phía cửa.
+en-t1|human||Every human needs food.|Con người ai cũng cần thức ăn.
+en-t1|disease||The disease is very serious.|Căn bệnh này rất nặng.
+en-t1|suffer||Many people suffer from the cold.|Nhiều người chịu khổ vì cái lạnh.
+en-t1|deal||We made a deal with them.|Chúng tôi đã có một giao dịch với họ.
+en-t1|value||This old watch has great value.|Chiếc đồng hồ cũ này có giá trị lớn.
+en-t1|tax||The price includes tax.|Giá đã gồm thuế.
+en-t1|trade||Trade between the two countries is good.|Thương mại giữa hai nước rất tốt.
+en-t1|pattern||The shirt has a flower pattern.|Áo này có hoa văn bông hoa.
+en-t1|natural||She has natural black hair.|Cô ấy có tóc đen tự nhiên.
+en-t1|instead||I don't want tea. Can I have coffee instead?|Tôi không muốn trà. Thay vào đó cho tôi cà phê được không?
+en-t1|range||Our price range is ten to twenty dollars.|Phạm vi giá của chúng tôi là mười đến hai mươi đô.
+en-t1|couple||The couple has two children.|Cặp đôi này có hai con.
+en-t1|fear||She has a fear of dogs.|Cô ấy có nỗi sợ hãi loài chó.
+en-t1|level||What is your English level?|Trình độ tiếng Anh của bạn thế nào?
+en-t1|general||This is a general question.|Đây là câu hỏi chung.
+en-t1|major||This is a major problem.|Đây là vấn đề chính.
+en-t1|main||This is the main road.|Đây là con đường chính.
+en-t1|lead||She will lead the team.|Cô ấy sẽ dẫn dắt đội.
+en-t1|turn||Turn right at the bank.|Rẽ phải ở chỗ ngân hàng.
+en-t1|press||Press this button.|Hãy nhấn nút này.
+en-t1|step||The baby took her first step.|Em bé đã đi bước chân đầu tiên.
+en-t1|kill||This disease can kill people.|Bệnh này có thể giết người.
+en-t1|cover||Snow covers the ground.|Tuyết bao phủ mặt đất.
+en-t1|pick||Pick a number from one to ten.|Chọn lựa một số từ một đến mười.
+en-t1|touch||Don't touch the picture.|Đừng chạm vào bức tranh.
+en-t1|carry||Can you carry this bag?|Bạn mang theo cái túi này được không?
+en-t1|catch||Catch the ball!|Bắt lấy quả bóng!
+en-t1|round||The table is round.|Cái bàn hình tròn.
+en-t1|match||We watched a football match.|Chúng tôi đã xem một trận đấu bóng đá.
+en-t1|attack||The dog may attack you.|Con chó có thể tấn công bạn.
+en-t1|though||Though it was raining, we went out.|Mặc dù trời mưa, chúng tôi vẫn ra ngoài.
+en-t1|anyone||Does anyone know the answer?|Có bất cứ ai biết câu trả lời không?
+en-t1|himself||He made the cake himself.|Chính anh ấy đã làm cái bánh.
+en-t1|despite||We went out despite the rain.|Chúng tôi vẫn ra ngoài bất chấp trời mưa.
+en-t1|part||This is the best part of the movie.|Đây là phần hay nhất của bộ phim.
+en-t1|point||That is a good point.|Đó là một ý chính rất hay.
+en-t1|view||The room has a nice view.|Căn phòng có quang cảnh đẹp.
+en-t1|end||I like the end of the story.|Tôi thích phần kết của câu chuyện.
+en-t1|cause||What was the cause of the fire?|Nguyên nhân vụ cháy là gì?
+en-t1|focus||Please focus on your work.|Hãy tập trung vào công việc của bạn.
+en-t1|grow||Children grow very fast.|Trẻ con lớn lên rất nhanh.
+en-t1|development||Good food is important for a child's development.|Ăn tốt rất quan trọng cho sự phát triển của trẻ.
+en-t1|return||She will return home tomorrow.|Ngày mai cô ấy sẽ trở về nhà.
+en-t1|follow||Please follow me.|Xin hãy đi theo tôi.
+en-t1|enter||Please enter the room.|Mời đi vào phòng.
+en-t1|mark||Mark the right answer.|Hãy đánh dấu câu trả lời đúng.
+en-t1|figure||Look at this figure. It is too high.|Nhìn con số này đi. Nó cao quá.
+en-t1|speech||He gave a short speech.|Anh ấy đã đọc một bài phát biểu ngắn.
+en-t1|stage||The singer is on the stage.|Ca sĩ đang ở trên sân khấu.
+en-t1|movement||The cat saw a small movement.|Con mèo thấy một chuyển động nhỏ.
+en-t1|performance||Her performance was great.|Màn trình diễn của cô ấy rất tuyệt.
+en-t1|property||My father sells property.|Bố tôi bán bất động sản.
+en-t1|economic||The country has economic problems.|Đất nước có vấn đề thuộc về kinh tế.
+en-t1|capital||Hanoi is the capital of Vietnam.|Hà Nội là thủ đô của Việt Nam.
+en-t1|fund||The school has a fund for poor students.|Trường có một quỹ cho học sinh nghèo.
+en-t1|supply||They supply food to the hotel.|Họ cung ứng thực phẩm cho khách sạn.
+en-t1|economy||The economy is growing.|Nền kinh tế đang phát triển.
+en-t1|benefit||Walking has many benefits.|Đi bộ có nhiều lợi ích.
+en-t1|own||They own a small shop.|Họ sở hữu một cửa hàng nhỏ.
+en-t1|allow||My mother doesn't allow me to go out.|Mẹ không cho phép tôi ra ngoài.
+en-t1|link||Click the link to open the page.|Bấm vào đường liên kết để mở trang.
+en-t1|demand||The workers demand more money.|Công nhân đòi hỏi thêm tiền.
+en-t1|common||This is a very common name.|Đây là cái tên rất phổ biến.
+en-t1|style||I like the style of this house.|Tôi thích phong cách của ngôi nhà này.
+en-t1|similar||Our bags are similar.|Túi của chúng ta tương tự nhau.
+en-t1|huge||They live in a huge house.|Họ sống trong một ngôi nhà khổng lồ.
+en-t1|simple||The question is simple.|Câu hỏi này đơn giản.
+en-t1|available||The room is available today.|Phòng hôm nay có sẵn.
+en-t1|fit||These shoes fit me well.|Đôi giày này vừa vặn với tôi.
+en-t1|lack||There is a lack of water.|Đang có sự thiếu hụt nước.
+en-t1|ahead||There is a gas station ahead.|Phía trước có trạm xăng.
+en-t1|except||Everyone came except Tom.|Mọi người đều đến, ngoại trừ Tom.
+en-t1|nearly||It is nearly ten o'clock.|Gần như đã mười giờ.
+en-t1|thus||He was sick, thus he stayed home.|Anh ấy ốm, do đó ở nhà.
+en-t1|especially||I love fruit, especially apples.|Tôi thích hoa quả, đặc biệt là táo.
+en-t1|clearly||Please speak clearly.|Xin hãy nói rõ ràng.
+en-t1|throughout||It rained throughout the day.|Trời mưa xuyên suốt cả ngày.
+en-t1|obviously||You are obviously tired.|Hiển nhiên là bạn đang mệt.
+en-t1|action||We need action, not words.|Chúng ta cần hành động, không cần lời nói.
+en-t1|upon||The book is upon the table.|Quyển sách ở trên bàn.
+en-t1|review||I read a review of the movie.|Tôi đã đọc một bài đánh giá về bộ phim.
+en-t1|certain||Are you certain about that?|Bạn có chắc chắn về điều đó không?
+en-t1|sort||What sort of music do you like?|Bạn thích loại nhạc nào?
+en-t1|addition||The new room is an addition to the house.|Căn phòng mới là phần bổ sung cho ngôi nhà.
+en-t1|individual||Every individual is different.|Mỗi cá nhân đều khác nhau.
+en-t1|separate||Separate the white clothes from the black ones.|Hãy tách ra quần áo trắng và đen.
+en-t1|factor||Price is an important factor.|Giá là một nhân tố quan trọng.
+en-t1|pound||The book costs five pounds.|Quyển sách giá năm bảng Anh.
+en-t1|former||She is my former teacher.|Cô ấy là giáo viên trước đây của tôi.
+en-t1|industry||My city has a big car industry.|Thành phố tôi có ngành công nghiệp ô tô lớn.
+en-t1|agent||I called the travel agent.|Tôi đã gọi cho đại lý du lịch.
+en-t1|agency||She works for a travel agency.|Cô ấy làm cho một đại lý du lịch.
+en-t1|task||This task is very easy.|Phần việc này rất dễ.
+en-t1|facility||The school has good sports facilities.|Trường có cơ sở vật chất thể thao tốt.
+en-t1|associate||People associate the color red with love.|Người ta liên kết màu đỏ với tình yêu.
+en-t1|character||He is the main character of the story.|Anh ấy là nhân vật chính của câu chuyện.
+en-t1|effort||Thank you for your effort.|Cảm ơn sự cố gắng của bạn.
+en-t1|appear||The sun appeared in the sky.|Mặt trời xuất hiện trên bầu trời.
+en-t1|target||Our target is ten new students.|Mục tiêu của chúng tôi là mười học sinh mới.
+en-t1|approach||We need a new approach.|Chúng ta cần một cách tiếp cận mới.
+en-t1|develop||The city is developing fast.|Thành phố đang phát triển nhanh.
+en-t1|occur||The problem occurred last night.|Sự cố diễn ra tối qua.
+en-t1|reflect||The water reflects the sky.|Mặt nước phản chiếu bầu trời.
+en-t1|set||Set your phone to English.|Hãy cài đặt điện thoại sang tiếng Anh.
+en-t1|public||This is a public park.|Đây là công viên công cộng.
+en-t1|society||We live in a modern society.|Chúng ta sống trong một xã hội hiện đại.
+en-t1|culture||I love Japanese culture.|Tôi thích văn hóa Nhật Bản.
+en-t1|conference||The conference is on Monday.|Hội nghị vào thứ hai.
+en-t1|generation||My parents are from a different generation.|Bố mẹ tôi thuộc một thế hệ khác.
+en-t1|traditional||This is a traditional Vietnamese dress.|Đây là áo truyền thống của Việt Nam.
+en-t1|basis||Trust is the basis of love.|Niềm tin là cơ sở của tình yêu.
+en-t1|nor||He doesn't smoke, nor does he drink.|Anh ấy không hút thuốc, cũng không uống rượu.
+en-t1|prove||Can you prove it?|Bạn có chứng minh được không?
+en-t1|purpose||What is the purpose of your visit?|Mục đích chuyến thăm của bạn là gì?
+en-t1|attempt||She passed on her second attempt.|Cô ấy đỗ ở lần nỗ lực thử thứ hai.
+en-t1|realize||I realized my mistake.|Tôi đã nhận ra lỗi của mình.
+en-t1|express||It is hard to express my feelings.|Thật khó diễn đạt cảm xúc của tôi.
+en-t1|reference||Use this book as a reference.|Hãy dùng sách này làm tài liệu tham khảo.
+en-t1|newspaper||My father reads the newspaper every day.|Ngày nào bố tôi cũng đọc báo.
+en-t1|define||Can you define this word?|Bạn định nghĩa được từ này không?
+en-t1|indicate||The sign indicates the way out.|Tấm biển chỉ ra lối ra.
+en-t1|previous||I met him the previous day.|Tôi đã gặp anh ấy ngày trước đó.
+en-t1|feature||This phone has many new features.|Điện thoại này có nhiều đặc điểm mới.
+en-t1|useful||This book is very useful.|Quyển sách này rất có ích.
+en-t1|require||This job requires English.|Công việc này yêu cầu tiếng Anh.
+en-t1|necessary||Water is necessary for life.|Nước cần thiết cho sự sống.
+en-t1|significant||There is a significant change in price.|Có thay đổi đáng kể về giá.
+en-t1|contain||This box contains books.|Cái hộp này chứa đựng sách.
+en-t1|involve||My job involves a lot of travel.|Việc của tôi liên quan đến đi lại nhiều.
+en-t1|source||The sun is a source of light.|Mặt trời là nguồn ánh sáng.
+en-t1|cell||The body has many cells.|Cơ thể có nhiều tế bào.
+en-t1|computer||I use a computer at work.|Tôi dùng máy tính ở chỗ làm.
+en-t1|technology||Technology changes very fast.|Công nghệ thay đổi rất nhanh.
+en-t1|method||This is a good method to learn words.|Đây là phương pháp tốt để học từ.
+en-t1|analysis||His analysis of the problem was good.|Sự phân tích vấn đề của anh ấy rất tốt.
+en-t1|function||What is the function of this button?|Chức năng của nút này là gì?
+en-t1|structure||The structure of the house is strong.|Cấu trúc của ngôi nhà rất chắc.
+en-t1|clock||There is a clock on the wall.|Có một cái đồng hồ treo tường.
+en-t1|seek||They seek a better life.|Họ tìm kiếm cuộc sống tốt hơn.
+en-t1|perform||The doctor will perform the test today.|Hôm nay bác sĩ sẽ thực hiện xét nghiệm.
+en-t1|advance||The soldiers advanced to the city.|Những người lính tiến lên thành phố.
+en-t1|attend||All students must attend the class.|Mọi học sinh phải tham dự lớp học.
+en-t1|represent||She will represent our school.|Cô ấy sẽ đại diện cho trường ta.
+en-t1|proposal||They like our proposal.|Họ thích đề án của chúng tôi.
+en-t1|depend||It depends on the weather.|Cái đó phụ thuộc vào thời tiết.
+en-t1|strategy||We need a new strategy to win.|Chúng ta cần chiến lược mới để thắng.
+en-t1|concern||My main concern is money.|Mối lo ngại chính của tôi là tiền.
+en-t1|aim||My aim is to speak good English.|Mục tiêu của tôi là nói tiếng Anh giỏi.
+en-t1|identify||Can you identify this bird?|Bạn nhận dạng được con chim này không?
+en-t1|recognize||I didn't recognize her voice.|Tôi không nhận biết được giọng cô ấy.
+en-t1|possibility||There is a possibility of rain.|Có khả năng xảy ra mưa.
+en-t1|court||They went to court.|Họ đã ra tòa án.
+en-t1|vote||We count every vote.|Chúng tôi đếm từng phiếu bầu.
+en-t1|legal||Is it legal to park here?|Đỗ xe ở đây có hợp pháp không?
+en-t1|leader||She is a good leader.|Cô ấy là người lãnh đạo giỏi.
+en-t1|election||The election is next week.|Cuộc bầu cử vào tuần tới.
+en-t1|international||This is an international school.|Đây là trường quốc tế.
+en-t1|release||They will release the new game in June.|Họ sẽ phát hành trò chơi mới vào tháng sáu.
+en-t1|nation||Vietnam is a beautiful nation.|Việt Nam là một quốc gia đẹp.
+en-t1|sound||I heard a strange sound.|Tôi nghe thấy một âm thanh lạ.
+en-t1|market||She buys fish at the market.|Cô ấy mua cá ở chợ.
+en-t1|current||What is your current job?|Công việc hiện tại của bạn là gì?
+en-t2|fresh||I buy fresh fish every morning.|Sáng nào tôi cũng mua cá tươi.
+en-t2|beef||I'd like the beef soup, please.|Cho tôi món súp thịt bò.
+en-t2|tiny||The baby has tiny hands.|Em bé có đôi tay tí hon.
+en-t2|index||Look for the word in the index.|Hãy tìm từ đó trong mục lục.
+en-t2|proportion||A large proportion of students work part-time.|Một tỷ trọng lớn sinh viên đi làm thêm.
+en-t2|additional||We need additional time.|Chúng tôi cần bổ sung thêm thời gian.
+en-t2|capacity||The hall has a capacity of 500 people.|Hội trường có sức chứa 500 người.
+en-t2|artist||The artist painted this picture.|Người nghệ sĩ đã vẽ bức tranh này.
+en-t2|scene||The first scene of the movie is funny.|Khung cảnh đầu phim rất vui.
+en-t2|root||The tree has deep roots.|Cái cây có rễ cây sâu.
+en-t2|seed||We planted seeds in the garden.|Chúng tôi gieo hạt giống trong vườn.
+en-t2|crop||The farmers had a good crop this year.|Năm nay nông dân được vụ mùa tốt.
+en-t2|hunt||Lions hunt at night.|Sư tử săn bắn vào ban đêm.
+en-t2|ad||I saw your ad in the newspaper.|Tôi thấy mẩu quảng cáo của bạn trên báo.
+en-t2|selection||The shop has a large selection of books.|Cửa hàng có sự tuyển chọn sách phong phú.
+en-t2|select||Please select a seat.|Xin hãy chọn một chỗ ngồi.
+en-t2|fee||How much is the entrance fee?|Lệ phí vào cửa bao nhiêu?
+en-t2|net||The fisherman threw his net into the sea.|Ngư dân quăng lưới xuống biển.
+en-t2|instruction||Read the instructions before you start.|Hãy đọc lời chỉ dẫn trước khi bắt đầu.
+en-t2|title||What is the title of the book?|Tiêu đề của quyển sách là gì?
+en-t2|stomach||My stomach hurts.|Dạ dày của tôi đau.
+en-t2|session||The training session starts at nine.|Buổi tập huấn bắt đầu lúc chín giờ.
+en-t2|chapter||I have read the first chapter.|Tôi đã đọc chương sách đầu tiên.
+en-t2|text||Please read the text on page ten.|Hãy đọc văn bản ở trang mười.
+en-t2|definition||Look up the definition of this word.|Hãy tra định nghĩa của từ này.
+en-t2|guide||The guide showed us the old town.|Hướng dẫn viên đưa chúng tôi xem phố cổ.
+en-t2|north||The wind is blowing from the north.|Gió thổi từ phía bắc.
+en-t2|bottom||The key is at the bottom of my bag.|Chìa khóa ở đáy túi của tôi.
+en-t2|locate||The hotel is located near the airport.|Khách sạn đặt ở gần sân bay.
+en-t2|urban||Urban life is busy.|Đời sống thành thị bận rộn.
+en-t2|rural||My grandparents live in a rural area.|Ông bà tôi sống ở vùng nông thôn.
+en-t2|northern||Hanoi is in northern Vietnam.|Hà Nội ở phía bắc Việt Nam.
+en-t2|tip||We left a tip for the waiter.|Chúng tôi để lại tiền boa cho bồi bàn.
+en-t2|recommend||Can you recommend a good restaurant?|Bạn khuyên dùng nhà hàng nào ngon không?
+en-t2|reality||The job looks easy, but in reality it is hard.|Việc trông dễ nhưng thực tế thì khó.
+en-t2|judgment||I trust your judgment.|Tôi tin vào sự phán xét của bạn.
+en-t2|absolutely||You are absolutely right.|Bạn hoàn toàn đúng.
+en-t2|directly||You can call me directly.|Bạn có thể gọi trực tiếp cho tôi.
+en-t2|slightly||Today is slightly colder than yesterday.|Hôm nay hơi lạnh hơn hôm qua.
+en-t2|mainly||The customers are mainly students.|Khách hàng chủ yếu là sinh viên.
+en-t2|currently||She is currently working in Japan.|Hiện tại cô ấy đang làm việc ở Nhật.
+en-t2|partly||The delay was partly my fault.|Sự chậm trễ một phần là lỗi của tôi.
+en-t2|inform||Please inform me if you are late.|Hãy báo cho biết nếu bạn đến muộn.
+en-t2|shout||Don't shout at the children.|Đừng quát to với bọn trẻ.
+en-t2|illustrate||The teacher used a picture to illustrate the idea.|Cô giáo dùng tranh để minh họa ý tưởng.
+en-t2|shock||The news was a shock to everyone.|Tin đó là cú sốc với mọi người.
+en-t2|unusual||It is unusual to see snow here.|Thấy tuyết ở đây là chuyện khác thường.
+en-t2|proper||You need proper shoes for running.|Bạn cần đôi giày thích hợp để chạy.
+en-t2|practical||She gave me some practical advice.|Cô ấy cho tôi vài lời khuyên thiết thực.
+en-t2|valuable||This ring is very valuable.|Chiếc nhẫn này rất có giá trị.
+en-t2|user||The app has a million users.|Ứng dụng có một triệu người dùng.
+en-t2|fuel||This car uses little fuel.|Xe này tốn ít nhiên liệu.
+en-t2|instrument||Can you play a musical instrument?|Bạn có chơi được nhạc cụ nào không?
+en-t2|trend||Short hair is the new trend.|Tóc ngắn là trào lưu mới.
+en-t2|decline||She declined the job offer.|Cô ấy đã từ chối lời mời làm việc.
+en-t2|chief||He is the chief of our team.|Anh ấy là người đứng đầu đội chúng tôi.
+en-t2|troop||The troops returned home last month.|Quân lính đã về nước tháng trước.
+en-t2|victim||The victims were taken to the hospital.|Các nạn nhân được đưa đến bệnh viện.
+en-t2|prison||He spent two years in prison.|Anh ta ở nhà tù hai năm.
+en-t2|protein||Eggs contain a lot of protein.|Trứng chứa nhiều chất đạm.
+en-t2|severe||He has a severe headache.|Anh ấy đau đầu nghiêm trọng.
+en-t2|procedure||The procedure is very simple.|Thủ tục rất đơn giản.
+en-t2|transport||Public transport is cheap in this city.|Vận tải công cộng ở thành phố này rẻ.
+en-t2|soul||She put her soul into the song.|Cô ấy đặt cả linh hồn vào bài hát.
+en-t2|spirit||The team has a good spirit.|Đội có tinh thần tốt.
+en-t2|pleasure||Reading is a great pleasure for me.|Đọc sách là niềm vui thích lớn của tôi.
+en-t2|confidence||She spoke with confidence.|Cô ấy nói với sự tự tin.
+en-t2|surely||Surely you remember me!|Chắc hẳn bạn còn nhớ tôi!
+en-t2|somehow||We will finish it somehow.|Bằng cách nào đó chúng tôi sẽ làm xong.
+en-t2|closely||We work closely with our customers.|Chúng tôi làm việc chặt chẽ với khách hàng.
+en-t2|strength||He lifted the box with all his strength.|Anh ấy nâng cái hộp bằng hết sức mạnh.
+en-t2|manner||He spoke in a friendly manner.|Anh ấy nói theo cách thức thân thiện.
+en-t2|prime||Safety is our prime concern.|An toàn là mối quan tâm hàng đầu của chúng tôi.
+en-t2|context||Guess the meaning from the context.|Hãy đoán nghĩa từ ngữ cảnh.
+en-t2|recall||I can't recall his name.|Tôi không hồi tưởng nổi tên anh ấy.
+en-t2|acknowledge||He acknowledged his mistake.|Anh ấy đã thừa nhận lỗi của mình.
+en-t2|strongly||I strongly agree with you.|Tôi đồng ý một cách mạnh mẽ với bạn.
+en-t2|plot||The plot of the movie is simple.|Cốt truyện của phim đơn giản.
+en-t2|latter||I like tea and coffee, but I prefer the latter.|Tôi thích trà và cà phê, nhưng thích cái sau hơn.
+en-t2|disappear||The cat disappeared last night.|Con mèo đã biến mất tối qua.
+en-t2|complicate||Don't complicate the problem.|Đừng làm phức tạp vấn đề.
+en-t2|reputation||The restaurant has a good reputation.|Nhà hàng có uy tín tốt.
+en-t2|highlight||The beach was the highlight of our trip.|Bãi biển là điểm nổi bật của chuyến đi.
+en-t2|consist||The team consists of five people.|Đội gồm có năm người.
+en-t2|comfort||These shoes are made for comfort.|Đôi giày này làm ra cho sự thoải mái.
+en-t2|divide||Divide the cake into four pieces.|Hãy chia ra cái bánh thành bốn miếng.
+en-t2|elect||They elected a new president.|Họ đã bầu chọn tổng thống mới.
+en-t2|ancient||We visited an ancient temple.|Chúng tôi đã thăm một ngôi đền cổ xưa.
+en-t2|household||Every household has a television.|Hộ gia đình nào cũng có tivi.
+en-t2|convention||The convention will be held in Tokyo.|Hội nghị sẽ tổ chức ở Tokyo.
+en-t2|environmental||We must solve environmental problems.|Chúng ta phải giải quyết các vấn đề môi trường.
+en-t2|critic||The critic didn't like the film.|Nhà phê bình không thích bộ phim.
+en-t2|murder||The police solved the murder.|Cảnh sát đã phá vụ giết người.
+en-t2|examine||The doctor examined my eyes.|Bác sĩ đã kiểm tra kỹ mắt tôi.
+en-t2|insist||She insisted on paying.|Cô ấy khăng khăng đòi trả tiền.
+en-t2|requirement||English is a requirement for this job.|Tiếng Anh là yêu cầu bắt buộc của việc này.
+en-t2|expectation||The result was above my expectations.|Kết quả vượt kỳ vọng của tôi.
+en-t2|ban||There is a ban on smoking here.|Ở đây có lệnh cấm hút thuốc.
+en-t2|criminal||The police caught the criminal.|Cảnh sát đã bắt được kẻ phạm tội.
+en-t2|domestic||I took a domestic flight to Da Nang.|Tôi đi chuyến bay nội địa đến Đà Nẵng.
+en-t1|male||My cat is male.|Con mèo của tôi là giống đực.
+en-t1|female||Our new teacher is female.|Giáo viên mới của chúng tôi là nữ.
+en-t1|beyond||The village is beyond the river.|Ngôi làng ở bên kia con sông.
+en-t1|another||Can I have another apple?|Cho tôi một quả táo khác được không?
+en-t1|plant||This plant needs water.|Cái cây này cần nước.
+en-t1|machine||This machine makes coffee.|Cái máy này pha cà phê.
+en-t1|over||The bird is flying over the house.|Con chim đang bay qua ngôi nhà.
+en-t2|besides||Besides English, he speaks Chinese.|Ngoài tiếng Anh ra, anh ấy còn nói được tiếng Trung.
+en-t2|proceed||Please proceed to gate five.|Mời quý khách đi tiếp đến cổng số năm.
+ja-n4|熊||山で大きい熊を見た。|Tôi thấy con gấu to trên núi.|山[やま] で 大きい[おおきい] 熊[くま] を 見た[みた] 。

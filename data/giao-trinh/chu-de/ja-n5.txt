@@ -468,7 +468,6 @@
 いただきます		mời dùng bữa (nói trước khi ăn)
 ごちそうさま		cảm ơn vì bữa ăn (nói sau khi ăn)
 喫茶店	きっさてん	quán cà phê
-醤油	しょうゆ	nước tương
 # Bài 23: Thời tiết và thiên nhiên
 天気	てんき	thời tiết
 雨	あめ	mưa
@@ -515,8 +514,8 @@
 誕生日	たんじょうび	sinh nhật
 カレンダー		lịch
 毎週	まいしゅう	mỗi tuần
-毎月	まいげつ	mỗi tháng
-毎年	まいねん	mỗi năm
+毎月	まいつき	mỗi tháng
+毎年	まいとし	mỗi năm
 # Bài 25: Ngày trong tháng
 一日	いちにち	một ngày
 二日	ふつか	ngày mùng 2, hai ngày
@@ -803,7 +802,6 @@
 貼る	はる	dán
 締める	しめる	thắt, buộc
 差す	さす	giương ô, che ô
-曲る	まがる	rẽ, quẹo
 吹く	ふく	thổi
 鳴く	なく	kêu, hót
 咲く	さく	nở (hoa)
@@ -819,13 +817,11 @@
 煩い	うるさい	ồn ào
 方	かた	vị, người (lịch sự)
 ほか		cái khác
-ほんとう		sự thật
 こんな		như thế này
 キロ		ki lô mét, ki lô gam
 グラム		gam
 メートル		mét
 ずつ		mỗi, từng
-たて		chiều dọc
 さあ		nào, thôi nào
 ええ		vâng, ừ
 そうして		rồi thì

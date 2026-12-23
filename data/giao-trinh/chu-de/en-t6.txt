@@ -61,7 +61,7 @@ cotton	kɒtn	bông, vải bông
 patch	pætʃ	miếng vá
 rubber	ˈrʌbər	cao su
 outfit	ˈaʊtˌfɪt	bộ trang phục
-slim	slɪm	thon, mỏng manh
+slim	slɪm	thon, mỏng		7RI2
 fabric	ˈfæbrɪk	vải
 sheer	ʃɪə(r)	tuyệt đối, thuần túy
 helmet	ˈhelmət	mũ bảo hiểm
@@ -306,13 +306,13 @@ sue	suː	kiện
 guidance	ˈɡaɪdəns	sự hướng dẫn
 loyalty	ˈlɔɪəlti	lòng trung thành
 actively	ˈæktɪvli	một cách tích cực
-engagement	enˈɡeɪdʒmənt	lễ đính hôn
+engagement	enˈɡeɪdʒmənt	sự gắn kết, lễ đính hôn		uyRi
 compliance	kəmˈplaɪəns	sự tuân thủ
 boycott	ˈbɔɪkɒt	tẩy chay
 interfere	ˌɪntərˈfɪr	can thiệp
 abide	əˈbaɪd	tuân theo
 fairness	ˈfeənəs	sự công bằng
-attain	əˈteɪn	giành được
+attain	əˈteɪn	đạt được		NHGX
 hereby	hɪrˈbaɪ	bằng văn bản này
 reluctant	rɪˈlʌktənt	miễn cưỡng
 assurance	əˈʃʊrəns	sự đảm bảo
@@ -434,7 +434,7 @@ meaningful	ˈmiːnɪŋfəl	có ý nghĩa
 timely	ˈtaɪmli	kịp thời
 occasional	əˈkeɪʒənl	thỉnh thoảng
 clarity	ˈklærəti	sự rõ ràng
-integral	ˈɪntəɡrəl	cốt yếu
+integral	ˈɪntəɡrəl	không thể thiếu		kYTe
 rigid	ˈrɪdʒɪd	cứng nhắc
 beneficial	ˌbenəˈfɪʃəl	có lợi
 tremendous	trəˈmendəs	to lớn lạ thường
@@ -766,11 +766,11 @@ depositor	dɪˈpɒzɪtə(r)	người gửi tiền
 proprietorship	prəˈpraɪətəʃɪp	quyền sở hữu
 externality	ˌekˌstɜːˈnæləti	ngoại tác
 realizable	ˈriːəˌlɑːɪzəbəl	có thể thực hiện được
-remittance		tiền gửi, sự chuyển tiền
-disburse		chi trả, giải ngân
-delinquent		quá hạn, trễ nợ
-surpass		vượt qua
-bookkeeping		ghi sổ sách
+remittance	rəˈmɪtəns	tiền gửi, sự chuyển tiền
+disburse	dɪsˈbərs	chi trả, giải ngân
+delinquent	dɪˈlɪŋkwənt	quá hạn, trễ nợ
+surpass	sərˈpæs	vượt qua
+bookkeeping	ˈbʊkˌkiːpɪŋ	ghi sổ sách
 # Bài 42: Pháp luật và chính trị (1)
 by-law	baɪ lɔː	quy định nội bộ
 theft	θeft	sự trộm cắp
@@ -811,14 +811,14 @@ paralegal	ˌperəˈliːɡəl	trợ lý luật sư
 underwriter	ˈʌndəraɪtə(r)	người bảo lãnh phát hành
 flextime	ˈflekˌstaɪm	giờ làm linh hoạt
 housekeep	ˈhaʊsˌkiːp	dọn dẹp nhà cửa
-dignitary		quan khách cấp cao
-inaugurate		khánh thành, nhậm chức
-solicit		xin, kêu gọi
-proximity		sự gần gũi (khoảng cách)
-proficient		thành thạo
-reputable		có uy tín
-withstand		chịu được
-refrain		kiềm chế, tránh
+dignitary	ˈdɪɡnəˌteri	quan khách cấp cao
+inaugurate	ˌɪˈnɔːɡjəˌreɪt	khánh thành, nhậm chức
+solicit	səˈlɪsɪt	xin, kêu gọi
+proximity	prɑːkˈsɪməti	sự gần gũi (khoảng cách)
+proficient	prɑːˈfɪʃənt	thành thạo
+reputable	ˈrepjətəbəl	có uy tín
+withstand	wɪθˈstænd	chịu được
+refrain	rɪˈfreɪn	kiềm chế, tránh
 # Bài 44: Suy nghĩ và ý kiến (2)
 doubtful	daʊtfl	nghi ngờ
 realization	ˌriːələˈzeɪʃən	sự nhận ra, sự thực hiện
@@ -880,11 +880,11 @@ paramilitary	ˌpærəˈmɪlətri	bán quân sự
 peacekeeping	ˈpiːskiːpɪŋ	gìn giữ hòa bình
 reformist	rɪˈfɔːmɪst	người theo phái cải cách
 nationalize	ˈnæʃnəˌlɑːɪz	quốc hữu hóa
-arrears		tiền nợ quá hạn
-bylaw		nội quy, quy chế
-waiver		giấy từ bỏ quyền, miễn trừ
-notary		công chứng viên
-eligibility		tư cách, đủ điều kiện
-unanimous		nhất trí
-confidentiality		sự bảo mật
-convene		triệu tập, họp
+arrears	ərɪrz	tiền nợ quá hạn
+bylaw	ˈbaɪˌlɔː	nội quy, quy chế
+waiver	ˈweɪvər	giấy từ bỏ quyền, miễn trừ
+notary	ˈnoʊtəri	công chứng viên
+eligibility	ˌelɪdʒəˈbɪlɪti	tư cách, đủ điều kiện
+unanimous	juːˈnænəməs	nhất trí
+confidentiality	ˌkɑːnfəˌdenʃiˈæləti	sự bảo mật
+convene	kənˈviːn	triệu tập, họp

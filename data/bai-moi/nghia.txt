@@ -1393,3 +1393,6 @@ ja|運転中|うんてんちゅう|đang lái xe
 ja|音楽会|おんがくかい|buổi hòa nhạc
 ja|包丁|ほうちょう|dao bếp
 ja|無罪|むざい|vô tội
+zh|李女士|lǐ nǚshì|cô Lý, bà Lý
+zh|两杯|liǎng bēi|hai cốc
+en|fisherman|ˈfɪʃərmən|ngư dân, người đánh cá

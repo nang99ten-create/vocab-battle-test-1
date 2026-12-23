@@ -11,7 +11,7 @@ function lay(r, ten, ds, n, dung, khoa = x => JSON.stringify([x.h, x.d, x.canh, 
 /* câu hỏi 1 đáp án đúng: trộn chỗ, không cho trùng */
 const cau = (r, h, dung, sai, g, them) => { const S = [...new Set(sai)].filter(x => x && x !== dung); const o = r.xao([dung, ...S]); return { h, o, c: o.indexOf(dung), g, ...them }; };
 const tuKhuon = (r, x) => ({ ...x, q: x.q.map(q => (Array.isArray(q) ? cau(r, q[0], q[1], q[2], q[3]) : q)) });
-const doc = k => JSON.parse(fs.readFileSync(R + 'public/hoc/' + k + '.json')), tuCua = k => fs.readFileSync(R + 'data/hoc/' + k + '.txt', 'utf8').split('\n').filter(d => d.trim() && d[0] !== '#').map(d => { const [w, a, m] = d.split('\t'); return { w, r: a || w, m, ma: V.ma(w, m) }; });
+const doc = k => JSON.parse(fs.readFileSync(R + 'public/hoc/' + k + '.json')), tuCua = k => fs.readFileSync(R + 'data/hoc/' + k + '.txt', 'utf8').split('\n').filter(d => d.trim() && d[0] !== '#').map(d => { const [w, a, m, , c] = d.split('\t'); return { w, r: a || w, m, ma: c || V.ma(w, m) }; });
 const nganM = m => m.replace(/\s*[(（][^)）]*[)）]/g, '').split(/[;,]/).map(x => x.trim().toLowerCase()).filter(Boolean);
 const tuVN = s => new Set(nganM(s).join(' ').split(/\s+/).filter(x => x.length > 1)), gan = (a, b) => { const A = tuVN(a), B = tuVN(b); for (const x of A) if (B.has(x) && !/^(cái|sự|người|việc|không|làm|có|được|cho|một|tính|nơi|đồ|ra|vào|lên)$/.test(x)) return true; return false; };
 const IC = () => require('/tmp/hinh/node_modules/@iconify-json/fluent-emoji-flat/icons.json');

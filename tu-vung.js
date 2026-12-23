@@ -1,17 +1,19 @@
 /* Kho từ theo cấp độ và bài học (data/hoc/*.txt), và cách chấm từ người chơi gõ.
  * Mỗi file: dòng "# Bài 1: Chủ đề", rồi mỗi dòng "từ<TAB>cách đọc<TAB>nghĩa[<TAB>chữ đưa cho máy đọc]".
- * Cách đọc: Hiragana/Katakana (Nhật), pinyin (Trung), phiên âm (Anh). Cột 4 chỉ có khi chữ Hán nhiều âm và máy hay đọc sai. */
+ * Cách đọc: Hiragana/Katakana (Nhật), pinyin (Trung), phiên âm (Anh). Cột 4 chỉ có khi chữ Hán nhiều âm và máy hay đọc sai.
+ * Cột 5: mã của từ, chỉ ghi khi đã sửa nghĩa hoặc sửa chữ, để tiến độ học và câu ví dụ gắn với mã cũ vẫn còn nguyên. */
 'use strict';
 const TEN = {
   'en-t1': ['TOEIC 1', 'Cơ bản'], 'en-t2': ['TOEIC 2', 'Dễ'], 'en-t3': ['TOEIC 3', 'Trung bình'], 'en-t4': ['TOEIC 4', 'Khá'], 'en-t5': ['TOEIC 5', 'Khó'], 'en-t6': ['TOEIC 6', 'Chuyên đề công việc'],
   'zh-1': ['HSK 1', 'Mới bắt đầu'], 'zh-2': ['HSK 2', 'Sơ cấp'], 'zh-3': ['HSK 3', 'Sơ trung cấp'], 'zh-4': ['HSK 4', 'Trung cấp'], 'zh-5': ['HSK 5', 'Trung cao cấp'], 'zh-6': ['HSK 6', 'Cao cấp'],
   'ja-n5': ['N5', 'Mới bắt đầu'], 'ja-n4': ['N4', 'Sơ cấp'], 'ja-n3': ['N3', 'Trung cấp'], 'ja-n2': ['N2', 'Trung cao cấp'], 'ja-n1': ['N1', 'Cao cấp']
 };
+const MACU = new Map();                              // từ|nghĩa mới -> mã cũ
 function doc(text) {                                 // -> [{t:'Chủ đề', w:[[từ, cách đọc, nghĩa, chữ để đọc]]}]
   const B = [];
   for (const l of String(text).replace(/^\uFEFF/, '').split(/\r?\n/)) {
     if (l[0] === '#') { B.push({ t: l.replace(/^#\s*(Bài\s*\d+\s*:\s*)?/, '').trim(), w: [] }); continue; }
-    const p = l.split('\t'); if (p.length < 3 || !p[0] || !p[2]) continue; if (!B.length) B.push({ t: 'Từ vựng', w: [] }); B[B.length - 1].w.push(p);
+    const p = l.split('\t'); if (p.length < 3 || !p[0] || !p[2]) continue; if (p[4]) MACU.set(p[0] + '|' + p[2], p[4]); if (!B.length) B.push({ t: 'Từ vựng', w: [] }); B[B.length - 1].w.push(p);
   }
   return B.filter(b => b.w.length);
 }
@@ -175,5 +177,5 @@ const yNghia = m => gon(m).replace(/\([^)]*\)/g, ' ').split(/[,;/]/).map(x => x.
 const trungNghia = (a, b) => { const A = yNghia(a), B = yNghia(b); return !A.length || !B.length || A.some(x => B.includes(x)); };
 /* Mã ngắn của 1 từ (không đổi khi thêm, bớt từ khác trong kho) */
 const CS64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
-function ma(w, m) { let h = 2166136261; for (const c of w + '|' + m) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } h = (h ^ (h >>> 15)) >>> 0; let o = ''; for (let i = 0; i < 4; i++) { o += CS64[h & 63]; h >>>= 6; } return o; }
-module.exports = { ma, canGoi, coY, ganTrung, cungY, dungDoc, gon, kho, chamCau, catTu, cauTron, dung, nhac, trungNghia, romaji, gapRomaji, gapPinyin };
+function ma(w, m) { const cu = MACU.get(w + '|' + m); if (cu) return cu; let h = 2166136261; for (const c of w + '|' + m) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } h = (h ^ (h >>> 15)) >>> 0; let o = ''; for (let i = 0; i < 4; i++) { o += CS64[h & 63]; h >>>= 6; } return o; }
+module.exports = { doc, ma, canGoi, coY, ganTrung, cungY, dungDoc, gon, kho, chamCau, catTu, cauTron, dung, nhac, trungNghia, romaji, gapRomaji, gapPinyin };

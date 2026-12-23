@@ -71,5 +71,6 @@ window.DanhTrum = (function () {
   function thoat() { R = null; SAN = null; TH.dangLam(0); N.di('tdau'); }
   $('#thve').addEventListener('click', e => { if ($('#tht').textContent !== 'Đánh trùm' && !R) return; e.stopImmediatePropagation(); K.im(); thoat(); }, true);
   const cu = N.DI.tdau; N.DI.tdau = () => { cu(); veChon(); };
-  return { ve: veChon, vao, soan, loiCua, thoat, get R() { return R; } };
+  const toi = () => { N.di('tdau'); const o = $('#trum'); if (o) o.scrollIntoView({ block: 'start' }); };          // các trang khác mời đánh trùm: tới thẳng khung trùm
+  return { ve: veChon, toi, vao, soan, loiCua, thoat, get R() { return R; } };
 })();

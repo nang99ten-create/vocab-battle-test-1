@@ -1246,12 +1246,12 @@
 すっきり		gọn gàng, nhẹ nhõm
 妥当	だとう	thỏa đáng
 膨大	ぼうだい	khổng lồ, đồ sộ
-清む	すむ	trong, trở nên trong
 長所	ちょうしょ	sở trường, ưu điểm
 短編	たんぺん	truyện ngắn
 真っ暗	まっくら	tối đen
 平凡	へいぼん	bình thường, tầm thường
 近々	ちかぢか	sắp tới đây
+至急	しきゅう	khẩn, gấp
 # Chương 18: Động tác (1)
 よる		do, dựa vào
 お帰り	おかえり	mừng về nhà
@@ -1716,7 +1716,6 @@
 存ずる	ぞんずる	nghĩ, biết (văn viết)
 存じる	ぞんじる	nghĩ, biết (khiêm nhường)
 お世話になりました	おせわになりました	cảm ơn đã giúp đỡ tôi
-至急	しきゅう	khẩn, gấp
 人造	じんぞう	do người làm ra, nhân tạo
 早口	はやくち	nói nhanh
 快晴	かいせい	trời trong xanh

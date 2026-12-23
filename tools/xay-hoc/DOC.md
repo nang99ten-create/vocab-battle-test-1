@@ -28,3 +28,8 @@ Các script ở đây là bản lưu để tham khảo, cần tải thêm kuromo
 - Kiểm tra: `node tools/tests/bai-moi-test.cjs`.
 
 - `don-ja.cjs [--ghi]`: áp lại bảng sửa cách đọc `SUA` (tach.cjs) cho mọi câu tiếng Nhật đã ghi trong bài học, hội thoại, truyện; báo từ nào chưa có nghĩa. Chạy sau khi thêm dòng vào `SUA` hoặc `data/bai-moi/nghia.txt`.
+
+## Sửa nghĩa, sửa chữ, bỏ từ trùng
+Viết vào `data/bai-moi/sua-nghia.txt` (`cấp|từ|nghĩa mới|chữ mới|cách đọc mới`, nghĩa `x` = bỏ từ) rồi chạy `sua-nghia.cjs`, `tim.cjs`. Đổi nghĩa thì từ giữ mã cũ ở cột 5 của `data/hoc/*.txt`, nên tiến độ, câu ví dụ và hình của người học không mất.
+Bỏ một từ trùng: thêm mã cũ -> mã từ còn lại vào `DOI` trong `public/tu-hoc.js` để tiến độ chuyển sang. Tên từ còn nằm trong `data/thu-tu/*` thì sửa ở đó, chạy lại `giao-trinh.cjs`, xem lại `SOBAI`.
+Thay câu ví dụ quá khó hoặc sai nghĩa: thêm dòng vào `data/vi-du/thay.txt` rồi chạy `vi-du-them.cjs --thay`.

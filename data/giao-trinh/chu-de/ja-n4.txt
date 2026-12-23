@@ -447,7 +447,7 @@
 空気	くうき	không khí
 雲	くも	đám mây
 星	ほし	ngôi sao
-つき		mặt trăng
+熊	くま	con gấu
 光	ひかり	ánh sáng
 光る	ひかる	tỏa sáng
 海岸	かいがん	bờ biển

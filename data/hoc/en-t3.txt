@@ -1,5 +1,5 @@
 # Chương 1: Văn phòng
-crew	kruː	phi hành đoàn
+crew	kruː	đội, phi hành đoàn		g0J9
 personnel	ˌpɜːrsəˈnel	nhân sự
 retirement	riˈtaɪərmənt	nghỉ hưu
 promotion	prəˈmoʊʃən	thăng chức, khuyến mãi
@@ -31,7 +31,7 @@ submit	səbˈmɪt	nộp, phục tùng
 universal	ˌjuːnəˈvɜːrsəl	phổ quát, chung
 bless	bles	ban phước
 permission	pərˈmɪʃən	sự cho phép
-inquiry	ˌɪnˈkwaɪˌriː	cuộc điều tra hỏi
+inquiry	ˌɪnˈkwaɪˌriː	câu hỏi, cuộc điều tra		hr-P
 broadcast	ˈbrɔːdˌkæst	chương trình phát sóng
 hint	hɪnt	gợi ý
 grammar	ˈɡræmər	ngữ pháp
@@ -46,7 +46,7 @@ prompt	prɑːmpt	thúc giục
 invitation	ˌɪnvɪˈteɪʃən	lời mời
 paragraph	ˈpærəˌɡræf	đoạn văn
 greet	ɡriːt	chào hỏi
-consult	kənˈsʌlt	tham khảo ý kiến
+consult	kənˈsʌlt	tham khảo ý kiến, tư vấn		Z5Oq
 verb	vɜːrb	động từ
 dismiss	dɪˈsmɪs	sa thải, bác bỏ
 indication	ˌɪndəˈkeɪʃən	dấu hiệu, sự chỉ dẫn
@@ -67,7 +67,7 @@ characterize	ˈkerəktərˌaɪz	mô tả đặc trưng
 # Chương 3: Nhân sự (1)
 rescue	ˈreskjuː	cứu
 assist	əˈsɪst	hỗ trợ
-charity	ˈtʃerɪti	tổ từ thiện
+charity	ˈtʃerɪti	từ thiện, tổ chức từ thiện		Ttdc
 approval	əˈpruːvəl	sự phê duyệt
 assistance	əˈsɪstəns	sự hỗ trợ
 mutual	ˈmjuːtʃuːəl	lẫn nhau, chung
@@ -103,7 +103,7 @@ persuade	pərˈsweɪd	thuyết phục làm
 govern	ˈɡʌvərn	cai trị
 determination	dɪˌtɜːrməˈneɪʃən	sự quyết tâm
 assign	əˈsaɪn	giao việc
-entertain	ˌentərˈteɪn	giải khuây
+entertain	ˌentərˈteɪn	giải trí, tiếp đãi		lwN9
 suspend	səˈspend	đình chỉ
 constitute	ˈkɑːnstəˌtuːt	cấu thành
 devote	dɪˈvoʊt	tận tâm dành cho
@@ -144,7 +144,7 @@ apartment	əˈpɑːrtmənt	căn hộ
 log	lɔːɡ	khúc gỗ, nhật ký
 tube	tuːb	ống
 chamber	ˈtʃeɪmbər	phòng, buồng
-spare	sper	dự phòng, dư
+spare	sper	dự phòng, phụ tùng		DS_-
 alarm	əˈlɑːrm	báo động
 wooden	ˈwʊdən	bằng gỗ
 # Chương 4: Nhà đất, đồ dùng (2)
@@ -187,7 +187,7 @@ thirst	θɜːrst	cơn khát
 # Chương 6: Mua sắm, thanh toán (1)
 retail	ˈriːˌteɪl	bán lẻ
 wealth	welθ	sự giàu có
-coverage	ˈkʌvərədʒ	phạm vi đưa tin
+coverage	ˈkʌvərədʒ	phạm vi bảo hiểm, sự đưa tin		arq_
 bid	bɪd	đấu thầu, trả giá
 luxury	ˈlʌɡʒəri	sự xa xỉ
 coin	kɔɪn	đồng xu
@@ -200,7 +200,7 @@ dealer	ˈdiːlər	đại lý buôn bán
 venture	ˈventʃər	mạo hiểm
 ownership	ˈoʊnərˌʃɪp	quyền sở hữu
 # Chương 6: Mua sắm, thanh toán (2)
-deposit	dəˈpɑːzɪt	tiền đặt cọc
+deposit	dəˈpɑːzɪt	tiền đặt cọc, gửi tiền		4x1W
 pension	ˈpenʃən	lương hưu
 overseas	ˈoʊvərˈsiːz	ở nước ngoài
 wealthy	ˈwelθi	giàu có
@@ -227,7 +227,7 @@ castle	ˈkæsəl	lâu đài
 strip	strɪp	dải, lột ra
 interior	ˌɪnˈtɪriər	nội thất bên trong
 territory	ˈterɪˌtɔːri	lãnh thổ
-resort	rɪˈzɔːrt	phải dùng đến
+resort	rɪˈzɔːrt	khu nghỉ dưỡng		wnOY
 province	ˈprɑːvəns	tỉnh
 entrance	ˈentrəns	lối vào
 beside	bɪˈsaɪd	bên cạnh
@@ -316,12 +316,12 @@ cable	ˈkeɪbəl	dây cáp
 motor	ˈmoʊtər	mô tơ
 electric	ɪˈlektrɪk	thuộc điện
 carbon	ˈkɑːrbən	cacbon
-platform	ˈplætˌfɔːrm	sân ga
+platform	ˈplætˌfɔːrm	sân ga, nền tảng		yOqR
 layer	ˈleɪər	lớp
 format	ˈfɔːrˌmæt	định dạng
 server	ˈsɜːrvər	máy chủ
 pen	pen	bút mực
-remote	rɪˈmoʊt	hẻo lánh
+remote	rɪˈmoʊt	từ xa, hẻo lánh		43cK
 liquid	ˈlɪkwəd	chất lỏng
 formula	ˈfɔːrmjələ	công thức
 external	ɪkˈstɜːrnəl	bên ngoài
@@ -354,7 +354,7 @@ module	ˈmɑːdʒuːl	học phần, mô đun
 experimental	ɪkˌsperɪˈmentəl	thuộc thí nghiệm
 phenomenon	fəˈnɑːməˌnɑːn	hiện tượng
 capability	ˌkeɪpəˈbɪləti	khả năng
-exhaust	ɪɡˈzɔːst	làm kiệt sức
+exhaust	ɪɡˈzɔːst	làm kiệt sức, khí thải		Ujdf
 theoretical	ˌθiːərˈetɪkəl	thuộc lý thuyết
 invent	ˌɪnˈvent	sáng chế
 demonstration	ˌdemənˈstreɪʃən	cuộc biểu tình, minh họa
@@ -387,7 +387,7 @@ mood	muːd	tâm trạng
 anger	ˈæŋɡər	cơn giận
 anxiety	æŋˈzaɪəti	sự lo âu
 dare	der	dám
-ruin	ˈruːən	tàn tích
+ruin	ˈruːən	phá hỏng, tàn tích		STJH
 passion	ˈpæʃən	đam mê
 regret	rəˈɡret	hối tiếc
 nervous	ˈnɜːrvəs	lo lắng, hồi hộp
@@ -434,7 +434,7 @@ gear	ɡɪr	đồ nghề
 flash	flæʃ	lóe sáng
 belt	belt	thắt lưng
 shell	ʃel	vỏ sò
-custom	ˈkʌstəm	phong tục
+custom	ˈkʌstəm	phong tục, đặt làm riêng		nt-B
 fancy	ˈfænsi	cầu kỳ, thích
 clothing	ˈkloʊðɪŋ	quần áo
 jacket	ˈdʒækət	áo khoác
@@ -481,10 +481,10 @@ stream	striːm	dòng suối
 wet	wet	ướt
 solar	ˈsoʊlər	thuộc mặt trời
 coal	koʊl	than đá
-trail	treɪl	dấu vết
+trail	treɪl	đường mòn, dấu vết		z_Vc
 sand	sænd	cát
 dust	dʌst	bụi
-universe	ˈjuːnəˌvɜːrs	vũ trụ bao la
+universe	ˈjuːnəˌvɜːrs	vũ trụ		JpZk
 shadow	ˈʃæˌdoʊ	cái bóng
 flood	flʌd	lũ lụt
 desert	ˈdezərt	sa mạc
@@ -510,7 +510,7 @@ soil	sɔɪl	đất trồng
 grass	ɡræs	cỏ
 tail	teɪl	cái đuôi
 trap	træp	cái bẫy
-stem	stem	ngăn lại, bắt nguồn
+stem	stem	thân cây, bắt nguồn		jmBy
 rat	ræt	con chuột cống
 stamp	stæmp	con tem
 breed	briːd	nhân giống
@@ -587,7 +587,7 @@ god	ɡɑːd	thần, chúa
 royal	ˈrɔɪəl	thuộc hoàng gia
 gender	ˈdʒendər	giới tính
 festival	ˈfestəvəl	lễ hội
-foundation	faʊnˈdeɪʃən	nền tảng
+foundation	faʊnˈdeɪʃən	nền tảng, quỹ (từ thiện)		FCIn
 boom	buːm	sự bùng nổ
 historic	hɪˈstɔːrɪk	mang tính lịch sử
 ethnic	ˈeθnɪk	thuộc dân tộc
@@ -686,16 +686,16 @@ pleasant	ˈplezənt	dễ chịu
 precise	prɪˈsaɪs	chính xác tuyệt đối
 emphasis	ˈemfəsəs	sự nhấn mạnh
 weakness	ˈwiːknəs	điểm yếu
-remarkable	rɪˈmɑːrkəbəl	phi thường đáng nể
+remarkable	rɪˈmɑːrkəbəl	đáng chú ý, phi thường		qO-h
 flexible	ˈfleksəbəl	linh hoạt
 acceptable	ækˈseptəbəl	có thể chấp nhận
 functional	ˈfʌŋkʃənəl	thuộc chức năng
 continuous	kənˈtɪnjuːəs	liên tục không ngừng
-adequate	ˈædəkwət	thỏa đáng
+adequate	ˈædəkwət	đầy đủ, thỏa đáng		al0L
 structural	ˈstrʌktʃərəl	thuộc cấu trúc
 extraordinary	ˌekstrəˈɔːrdəˌneri	phi thường
 comprehensive	ˌkɑːmpriˈhensɪv	toàn diện
-conventional	kənˈvenʃənəl	theo lối cũ
+conventional	kənˈvenʃənəl	thông thường, theo lối cũ		bPgL
 significance	səɡˈnɪfɪkəns	ý nghĩa quan trọng
 complexity	kəmˈpleksəti	sự phức tạp
 dominate	ˈdɑːməˌneɪt	thống trị
@@ -788,7 +788,7 @@ drag	dræɡ	kéo lê
 tap	tæp	vòi nước, gõ nhẹ
 reverse	rɪˈvɜːrs	đảo ngược
 dig	dɪɡ	đào
-twist	twɪst	khúc ngoặt
+twist	twɪst	vặn, bước ngoặt		8ddj
 snap	snæp	bẻ gãy, chụp nhanh
 wrap	ræp	gói
 pile	paɪl	chồng, đống

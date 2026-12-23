@@ -17,12 +17,12 @@ they	ðeɪ	họ
 be	biː	thì, là, ở
 hello	həˈloʊ	xin chào
 bye	baɪ	tạm biệt
-goodbye		tạm biệt
+goodbye	ˌɡʊdˈbaɪ	tạm biệt
 # Bài 2: Từ đầu tiên
 water	ˈwɔːtər	nước
 food	fuːd	thức ăn
 house	haʊs	ngôi nhà
-book	bʊk	quyển sách
+book	bʊk	quyển sách, đặt chỗ		2NNn
 dog	dɔːɡ	con chó
 man	mæn	đàn ông
 woman	ˈwʊmən	phụ nữ
@@ -31,17 +31,17 @@ day	deɪ	ngày
 car	kɑːr	ô tô
 good	ɡʊd	tốt
 big	bɪɡ	to lớn
-your		của bạn
-his		của anh ấy
-her		của cô ấy; cô ấy (tân ngữ)
-its		của nó
-our		của chúng tôi
-their		của họ
-me		tôi (tân ngữ)
-him		anh ấy (tân ngữ)
-us		chúng tôi (tân ngữ)
-them		họ (tân ngữ)
-yours		cái của bạn
+your	jʊr	của bạn
+his	hɪz	của anh ấy
+her	hər	của cô ấy; cô ấy (tân ngữ)
+its	ɪts	của nó
+our	ɑːr	của chúng tôi
+their	ðer	của họ
+me	miː	tôi (tân ngữ)
+him	ɪm	anh ấy (tân ngữ)
+us	ˈjuːˈes	chúng tôi (tân ngữ)
+them	ðem	họ (tân ngữ)
+yours	jʊrz	cái của bạn
 # Bài 3: Con người và gia đình (1)
 person	ˈpɜːrsən	người
 people	ˈpiːpəl	mọi người
@@ -65,8 +65,8 @@ young	jʌŋ	trẻ
 old	oʊld	cũ, già
 age	eɪdʒ	tuổi
 adult	əˈdʌlt	người lớn
-male	meɪl	nam giới
-female	ˈfiːˌmeɪl	nữ giới
+male	meɪl	nam, giống đực		t9dg
+female	ˈfiːˌmeɪl	nữ, giống cái		_HvL
 member	ˈmembər	thành viên
 # Bài 4: Cái này, cái kia
 this	ðɪs	cái này
@@ -87,8 +87,8 @@ or	ɔːr	hoặc
 but	bʌt	nhưng
 not	nɑːt	không
 thing	θɪŋ	đồ vật, điều
-these		những cái này
-those		những cái kia
+these	ðiːz	những cái này
+those	ðoʊz	những cái kia
 # Bài 5: Số và số lượng
 one	wʌn	một
 first	fɜːrst	đầu tiên
@@ -111,36 +111,36 @@ another	əˈnʌðər	một cái khác
 other	ˈʌðər	khác
 both	boʊθ	cả hai
 several	ˈsevrəl	một vài, nhiều
-zero		số không
-three		ba
-four		bốn
-five		năm (số 5)
-six		sáu
-seven		bảy
-eight		tám
-nine		chín
-ten		mười
-eleven		mười một
-twelve		mười hai
-thirteen		mười ba
-fourteen		mười bốn
-fifteen		mười lăm
-sixteen		mười sáu
-seventeen		mười bảy
-eighteen		mười tám
-nineteen		mười chín
-twenty		hai mươi
-thirty		ba mươi
-forty		bốn mươi
-fifty		năm mươi
-sixty		sáu mươi
-seventy		bảy mươi
-eighty		tám mươi
-ninety		chín mươi
-hundred		một trăm
-thousand		một nghìn
-million		một triệu
-third		thứ ba
+zero	ˈziːroʊ	số không
+three	θriː	ba
+four	fɔːr	bốn
+five	faɪv	năm (số 5)
+six	sɪks	sáu
+seven	ˈsevən	bảy
+eight	eɪt	tám
+nine	naɪn	chín
+ten	ten	mười
+eleven	ˈiːlevən	mười một
+twelve	twelv	mười hai
+thirteen	ˈθərˈtiːn	mười ba
+fourteen	ˌfɔːrˈtiːn	mười bốn
+fifteen	ˈfɪfˈtiːn	mười lăm
+sixteen	ˈsɪkˈstiːn	mười sáu
+seventeen	ˈsevənˈtiːn	mười bảy
+eighteen	ˈeɪˈtiːn	mười tám
+nineteen	ˈnaɪnˈtiːn	mười chín
+twenty	tˈwenti	hai mươi
+thirty	ˈθərˌdiː	ba mươi
+forty	ˈfɔːrti	bốn mươi
+fifty	ˈfɪfti	năm mươi
+sixty	ˈsɪksti	sáu mươi
+seventy	ˈsevənti	bảy mươi
+eighty	ˈeɪti	tám mươi
+ninety	ˈnaɪnti	chín mươi
+hundred	ˈhənərd	một trăm
+thousand	ˈθaʊzənd	một nghìn
+million	ˈmɪljən	một triệu
+third	θərd	thứ ba
 # Bài 6: Thời gian (1)
 time	taɪm	thời gian
 now	naʊ	bây giờ
@@ -164,7 +164,7 @@ soon	suːn	sớm, chẳng bao lâu
 before	bɪˈfɔːr	trước, trước khi
 after	ˈæftər	sau, sau khi
 next	nekst	tiếp theo
-last	læst	cuối cùng
+last	læst	cuối cùng, vừa qua		xeql
 ago	əˈɡoʊ	trước đây, cách đây
 season	ˈsiːzən	mùa
 summer	ˈsʌmər	mùa hè
@@ -305,7 +305,7 @@ light	laɪt	ánh sáng, nhẹ
 deep	diːp	sâu
 wide	waɪd	rộng
 pink	pɪŋk	màu hồng
-orange	ˈɔːrəndʒ	quả cam
+orange	ˈɔːrəndʒ	quả cam, màu cam		nGRC
 # Bài 14: Cơ thể và sức khỏe (1)
 body	ˈbɑːdi	cơ thể
 head	hed	đầu
@@ -369,7 +369,7 @@ page	peɪdʒ	trang
 job	dʒɑːb	công việc
 office	ˈɔːfɪs	văn phòng
 company	ˈkʌmpəˌniː	công ty
-worker	ˈwɜːrkər	công nhân
+worker	ˈwɜːrkər	người lao động		l_UJ
 manager	ˈmænədʒər	người quản lý
 business	ˈbɪznəs	kinh doanh
 staff	stæf	đội ngũ nhân viên
@@ -377,13 +377,13 @@ staff	stæf	đội ngũ nhân viên
 buy	baɪ	mua
 sell	sel	bán
 pay	peɪ	trả tiền
-cost	kɑːst	chi phí
+cost	kɑːst	chi phí, có giá		RVMt
 price	praɪs	giá cả
 money	ˈmʌni	tiền
 dollar	ˈdɑːlər	đô la
 cent	sent	xu
 card	kɑːrd	tấm thiệp, thẻ
-check	tʃek	kiểm tra
+check	tʃek	kiểm tra, tấm séc		iRNQ
 bill	bɪl	hóa đơn
 free	friː	rảnh, miễn phí
 customer	ˈkʌstəmər	khách hàng
@@ -397,7 +397,7 @@ fire	ˈfaɪər	lửa
 sea	siː	biển
 rock	rɑːk	tảng đá
 tree	triː	cái cây
-plant	plænt	thực vật
+plant	plænt	cây, thực vật		UojV
 animal	ˈænəməl	động vật
 bear	ber	con gấu
 fish	fɪʃ	cá
@@ -450,10 +450,10 @@ since	sɪns	kể từ khi
 death	deθ	cái chết
 dead	ded	đã chết
 marry	ˈmeri	kết hôn
-grandfather		ông nội, ông ngoại
-grandmother	ˈɡrændˌmʌðər	bà
-boyfriend		bạn trai
-girlfriend		bạn gái
+grandfather	ˈɡrænˌfɑːðər	ông nội, ông ngoại
+grandmother	ˈɡrændˌmʌðər	bà nội, bà ngoại		aSaU
+boyfriend	ˈbɔɪˌfrend	bạn trai
+girlfriend	ˈɡərlˌfrend	bạn gái
 uncle	ˈʌŋkəl	chú, bác trai
 aunt	ænt	cô, dì
 cousin	ˈkʌzən	anh chị em họ
@@ -464,34 +464,34 @@ event	ɪˈvent	sự kiện
 moment	ˈmoʊmənt	khoảnh khắc
 period	ˈpɪriəd	giai đoạn
 daily	ˈdeɪli	hằng ngày
-present	ˈprezənt	hiện tại, quà
+present	ˈprezənt	hiện tại, món quà		ty0_
 recent	ˈriːsənt	gần đây
 century	ˈsentʃəri	thế kỷ
-Monday		thứ Hai
-Tuesday		thứ Ba
-Wednesday		thứ Tư
-Thursday		thứ Năm
-Friday		thứ Sáu
-Saturday		thứ Bảy
-Sunday		Chủ nhật
-January		tháng Một
-February		tháng Hai
-march	mɑːrtʃ	tháng Ba
-April		tháng Tư
-June		tháng Sáu
-July		tháng Bảy
-August		tháng Tám
-September		tháng Chín
-October		tháng Mười
-November		tháng Mười Một
-December		tháng Mười Hai
+Monday	ˈmənˌdeɪ	thứ Hai
+Tuesday	ˈtuːzˌdeɪ	thứ Ba
+Wednesday	ˈwenzˌdeɪ	thứ Tư
+Thursday	ˈθərzˌdeɪ	thứ Năm
+Friday	ˈfraɪˌdeɪ	thứ Sáu
+Saturday	ˈsæˌtɪˌdeɪ	thứ Bảy
+Sunday	ˈsənˌdiː	Chủ nhật
+January	ˈdʒænjuːˌeri	tháng Một
+February	ˈfebruːˌeri	tháng Hai
+March	mɑːrtʃ	tháng Ba		GpEX
+April	ˈeɪprəl	tháng Tư
+June	dʒuːn	tháng Sáu
+July	ˌdʒuːˈlaɪ	tháng Bảy
+August	ˈɔːɡəst	tháng Tám
+September	sepˈtembər	tháng Chín
+October	ɑːkˈtoʊbər	tháng Mười
+November	noʊˈvembər	tháng Mười Một
+December	dɪˈsembər	tháng Mười Hai
 birthday	ˈbɜːrθˌdeɪ	sinh nhật
 # Bài 24: Nhà cửa và đồ dùng (2)
 bar	bɑːr	quán bar, thanh
-building		tòa nhà
-pencil		bút chì
-notebook		quyển vở
-toilet		nhà vệ sinh, bồn cầu
+building	ˈbɪldɪŋ	tòa nhà
+pencil	ˈpensəl	bút chì
+notebook	ˈnoʊtˌbʊk	quyển vở
+toilet	ˈtɔɪlət	nhà vệ sinh, bồn cầu
 # Bài 25: Đi lại và du lịch
 track	træk	đường mòn, bài nhạc
 # Bài 26: Nơi chốn và phương hướng
@@ -508,7 +508,7 @@ site	saɪt	địa điểm
 center	ˈsentər	trung tâm
 middle	ˈmɪdəl	ở giữa
 base	beɪs	nền móng
-position	pəˈzɪʃən	chức vụ, vị thế
+position	pəˈzɪʃən	vị trí, chức vụ		jP7Z
 central	ˈsentrəl	trung tâm
 access	ˈækˌses	quyền truy cập
 region	ˈriːdʒən	vùng miền
@@ -524,21 +524,21 @@ pressure	ˈpreʃər	áp lực
 disease	dɪˈziːz	căn bệnh
 treatment	ˈtriːtmənt	sự điều trị
 condition	kənˈdɪʃən	điều kiện
-exercise	ˈeksərˌsaɪz	bài tập, thể dục
+exercise	ˈeksərˌsaɪz	bài tập, tập thể dục		42b-
 suffer	ˈsʌfər	chịu khổ
 # Bài 28: Tiền bạc và mua bán (1)
-order	ˈɔːrdər	đặt hàng
+order	ˈɔːrdər	đặt hàng, thứ tự		VxD6
 deal	diːl	giao dịch
 share	ʃer	chia sẻ
-worth	wɜːrθ	giá trị đáng
+worth	wɜːrθ	đáng giá		rYPP
 value	ˈvæljuː	giá trị
 tax	tæks	thuế
 trade	treɪd	thương mại
 account	əˈkaʊnt	tài khoản
 provide	prəˈvaɪd	cung cấp
-sale	seɪl	đợt giảm giá
-spend	spend	chi tiêu
-charge	tʃɑːrdʒ	phí tổn
+sale	seɪl	việc bán, đợt giảm giá		5KcL
+spend	spend	tiêu (tiền), dành (thời gian)		hTW4
+charge	tʃɑːrdʒ	tính phí, phí		ZUF2
 stock	stɑːk	cổ phiếu, hàng tồn
 credit	ˈkredət	tín dụng
 income	ˈɪnˌkʌm	thu nhập
@@ -566,8 +566,8 @@ enough	ɪˈnʌf	đủ
 yeah	jæ	ừ
 almost	ˈɔːlˌmoʊst	gần như
 quite	kwaɪt	khá
-actually	ˈækˌtʃuːəli	thà, khá
-rather	ˈræðər	thực ra
+actually	ˈækˌtʃuːəli	thật ra, thực sự		uq8T
+rather	ˈræðər	khá, thà … hơn		lHxj
 together	təˈɡeðər	cùng nhau
 probably	ˈprɑːbəˌbliː	có lẽ, chắc là
 alone	əˈloʊn	một mình
@@ -586,7 +586,7 @@ least	liːst	ít nhất, tối thiểu
 total	ˈtoʊtəl	tổng cộng
 above	əˈbʌv	ở trên
 rate	reɪt	tỷ lệ
-record	rəˈkɔːrd	ghi lại
+record	rəˈkɔːrd	ghi lại, hồ sơ		5f6p
 size	saɪz	kích cỡ
 range	reɪndʒ	phạm vi
 couple	ˈkʌpəl	cặp đôi
@@ -599,8 +599,8 @@ wish	wɪʃ	ước, mong muốn
 mine	maɪn	của tôi
 fear	fɪr	sợ hãi
 dream	driːm	mơ
-wonder	ˈwʌndər	kỳ quan
-worry	ˈwɜːri	nỗi lo
+wonder	ˈwʌndər	tự hỏi		0RW5
+worry	ˈwɜːri	lo lắng		35dj
 trouble	ˈtrʌbəl	rắc rối
 surprise	sərˈpraɪz	làm ngạc nhiên
 # Bài 35: Tính chất và trạng thái (1)
@@ -613,7 +613,7 @@ level	ˈlevəl	trình độ
 large	lɑːrdʒ	rộng lớn
 bit	bɪt	miếng nhỏ, một chút
 general	ˈdʒenərəl	chung, tổng quát
-form	fɔːrm	hình thành
+form	fɔːrm	mẫu đơn, hình thức		pnDX
 different	ˈdɪfərənt	khác nhau
 major	ˈmeɪdʒər	chính, chủ yếu
 problem	ˈprɑːbləm	vấn đề
@@ -623,24 +623,24 @@ fine	faɪn	ổn
 lead	led	dẫn dắt, dẫn đầu
 special	ˈspeʃəl	đặc biệt (tính từ)
 important	ˌɪmˈpɔːrtənt	quan trọng
-sound	saʊnd	âm thanh
+sound	saʊnd	âm thanh, nghe có vẻ		oYww
 # Bài 36: Hành động và thao tác
 off	ɔːf	tắt, rời khỏi
 put	pʊt	đặt vào
 keep	kiːp	giữ lại
 let	let	để cho
 hit	hɪt	đánh
-turn	tɜːrn	rẽ
+turn	tɜːrn	rẽ, lượt		OZcZ
 cut	kʌt	cắt
 hold	hoʊld	giữ
-break	breɪk	phá vỡ
+break	breɪk	làm vỡ, giờ nghỉ		-3-J
 press	pres	báo chí, nhấn
 step	step	bước chân
 kill	kɪl	giết
 cover	ˈkʌvər	bao phủ
 pick	pɪk	chọn lựa
 drop	drɑːp	đánh rơi
-release	riˈliːs	phóng thích, phát hành
+release	riˈliːs	phát hành, thả ra		trnU
 touch	tʌtʃ	chạm
 carry	ˈkæri	mang theo
 catch	kætʃ	bắt lấy
@@ -656,7 +656,7 @@ win	wɪn	thắng
 final	ˈfaɪnəl	cuối cùng, chung kết
 fight	faɪt	đánh nhau
 club	klʌb	câu lạc bộ
-round	raʊnd	tròn
+round	raʊnd	tròn, vòng đấu		umbb
 match	mætʃ	trận đấu, que diêm
 player	ˈpleɪər	người chơi
 lose	luːz	mất
@@ -669,7 +669,7 @@ competition	ˌkɑːmpəˈtɪʃən	cuộc thi
 # Bài 38: Từ nối và đại từ
 something	ˈsʌmθɪŋ	điều gì đó
 someone	ˈsʌmˌwʌn	ai đó
-per	pɜːr	trong số, giữa
+per	pɜːr	mỗi, trên mỗi		-Evm
 however	ˌhaʊˈevər	tuy nhiên
 though	ðoʊ	mặc dù
 nothing	ˈnʌθɪŋ	không có gì
@@ -692,12 +692,12 @@ therefore	ˈðerˌfɔːr	do đó
 somebody	ˈsʌmˌbɑːdi	một người nào đó
 everybody	ˈevriˌbɑːdi	tất cả mọi người
 # Bài 39: Suy nghĩ và ý kiến (1)
-part	pɑːrt	bộ phận
+part	pɑːrt	phần, bộ phận		k425
 sure	ʃʊr	chắc chắn, chắc
 might	maɪt	có lẽ, có thể
 real	riːl	có thật
 case	keɪs	trường hợp, vụ
-point	pɔɪnt	chỉ
+point	pɔɪnt	điểm, ý chính		q-y8
 mean	miːn	có nghĩa là
 kind	kaɪnd	loại
 fact	fækt	sự thật
@@ -707,25 +707,25 @@ wrong	rɔːŋ	sai
 else	els	khác, nữa
 idea	aɪˈdiːə	ý tưởng
 matter	ˈmætər	vấn đề
-plan	plæn	lên kế hoạch
+plan	plæn	kế hoạch, dự định		nbNC
 type	taɪp	kiểu loại
 reason	ˈriːzən	lý do
-issue	ˈɪʃuː	vấn đề nổi cộm
+issue	ˈɪʃuː	vấn đề, số báo		Bfzi
 view	vjuː	quang cảnh
 # Bài 40: Thay đổi và phát triển (1)
 end	end	phần kết
-change	tʃeɪndʒ	thay đổi
+change	tʃeɪndʒ	thay đổi, tiền lẻ		ZYJb
 cause	kɑːz	nguyên nhân
 due	duː	đến hạn, do
 become	bɪˈkʌm	trở thành
 future	ˈfjuːtʃər	tương lai
-current	ˈkɜːrənt	dòng chảy
+current	ˈkɜːrənt	hiện tại		U3lr
 process	ˈprɑːˌses	quá trình
 happen	ˈhæpən	xảy ra
 result	rɪˈzʌlt	kết quả
 add	æd	thêm vào
 build	bɪld	xây dựng
-focus	ˈfoʊkəs	trọng tâm
+focus	ˈfoʊkəs	tập trung		HQjk
 growth	ɡroʊθ	tăng trưởng
 effect	ɪˈfekt	tác động
 create	kriˈeɪt	tạo ra
@@ -742,16 +742,16 @@ stay	steɪ	ở lại
 ready	ˈredi	sẵn sàng
 meet	miːt	gặp
 bring	brɪŋ	mang
-rest	rest	nghỉ ngơi
-fall	fɔːl	rơi
+rest	rest	nghỉ ngơi, phần còn lại		Q3op
+fall	fɔːl	rơi, giảm		zhUC
 return	rɪˈtɜːrn	trở về
-follow	ˈfɑːloʊ	theo dõi
+follow	ˈfɑːloʊ	đi theo, làm theo		FEZh
 die	daɪ	chết
 pass	pæs	vượt qua, đỗ
 cross	krɔːs	băng qua
 forward	ˈfɔːrwərd	về phía trước
 reach	riːtʃ	đạt tới
-enter	ˈentər	nhập vào
+enter	ˈentər	đi vào, nhập vào		COQn
 arrive	ərˈaɪv	đến nơi
 # Bài 42: Giao tiếp và ngôn ngữ (1)
 show	ʃoʊ	cho xem
@@ -759,9 +759,9 @@ news	nuːz	tin tức
 post	poʊst	đăng, bưu điện
 list	lɪst	danh sách
 report	riˈpɔːrt	báo cáo
-term	tɜːrm	học kỳ
+term	tɜːrm	kỳ hạn, thuật ngữ		OARk
 send	send	gửi
-sign	saɪn	biển báo
+sign	saɪn	biển báo, ký tên		Uh4x
 voice	vɔɪs	giọng nói
 mark	mɑːrk	đánh dấu
 note	noʊt	ghi chú
@@ -801,7 +801,7 @@ television	ˈteləˌvɪʒən	ti vi
 # Bài 44: Tiền bạc và mua bán (2)
 property	ˈprɑːpərti	bất động sản
 economic	ˌekəˈnɑːmɪk	thuộc về kinh tế
-capital	ˈkæpətəl	thủ đô
+capital	ˈkæpətəl	vốn, thủ đô		FD6s
 fund	fʌnd	quỹ
 product	ˈprɑːdəkt	sản phẩm
 financial	fəˈnænʃəl	thuộc tài chính
@@ -817,18 +817,18 @@ resource	ˈriːsɔːrs	tài nguyên
 # Bài 45: Hợp tác và quan hệ (1)
 own	oʊn	sở hữu
 group	ɡruːp	nhóm
-support	səˈpɔːrt	ủng hộ
+support	səˈpɔːrt	hỗ trợ, ủng hộ		pkmc
 act	ækt	hành động
 further	ˈfɜːrðər	xa hơn, thêm
 save	seɪv	tiết kiệm
-offer	ˈɔːfər	đưa ra
+offer	ˈɔːfər	đề nghị, lời mời		nyCD
 shall	ʃæl	sẽ (trang trọng)
 allow	əˈlaʊ	cho phép
 join	dʒɔɪn	tham gia
 link	lɪŋk	đường liên kết
 contact	ˈkɑːnˌtækt	liên hệ
 serve	sɜːrv	phục vụ
-apply	əˈplaɪ	nộp đơn
+apply	əˈplaɪ	nộp đơn, áp dụng		E_1w
 protect	prəˈtekt	bảo vệ
 demand	dɪˈmænd	đòi hỏi
 treat	triːt	đối xử
@@ -861,7 +861,7 @@ perhaps	pərˈhæps	có lẽ, có thể là
 except	ɪkˈsept	ngoại trừ
 nearly	ˈnɪrli	gần như
 thus	ðʌs	do đó
-beyond	bɪˈɑːnd	vượt ra ngoài
+beyond	bɪˈɑːnd	bên kia, vượt quá		DGmj
 especially	əˈspeʃli	đặc biệt
 anyway	ˈeniˌweɪ	dù sao
 easily	ˈiːzəli	một cách dễ dàng
@@ -887,12 +887,12 @@ model	ˈmɑːdəl	người mẫu, mô hình
 upon	əˈpɑːn	trên, ngay khi
 goal	ɡoʊl	mục tiêu, bàn thắng
 review	ˌriːˈvjuː	bài đánh giá
-certain	ˈsɜːrtən	chắc chắn
+certain	ˈsɜːrtən	chắc chắn, nào đó		VdVr
 choice	tʃɔɪs	sự lựa chọn
 sort	sɔːrt	loại, sắp xếp
 agree	əˈɡriː	đồng ý
 interest	ˈɪntrəst	sự quan tâm
-claim	kleɪm	lời khẳng định
+claim	kleɪm	khẳng định, yêu cầu bồi thường		QIiz
 judge	dʒʌdʒ	thẩm phán
 rule	ruːl	quy tắc
 expect	ɪkˈspekt	mong đợi
@@ -902,8 +902,8 @@ experience	ɪkˈspɪriəns	kinh nghiệm
 percent	pərˈsent	phần trăm
 increase	ˌɪnˈkriːs	tăng
 standard	ˈstændərd	tiêu chuẩn
-gain	ɡeɪn	thu được
-addition	əˈdɪʃən	sự bổ sung
+gain	ɡeɪn	đạt được, thu được		jAl0
+addition	əˈdɪʃən	sự thêm vào, phần bổ sung		QXEa
 limit	ˈlɪmət	giới hạn
 individual	ˌɪndəˈvɪdʒəwəl	cá nhân
 separate	ˈsepərˌeɪt	tách ra
@@ -911,12 +911,12 @@ factor	ˈfæktər	nhân tố
 mile	maɪl	dặm
 quarter	ˈkwɔːrtər	một phần tư, quý
 item	ˈaɪtəm	món đồ
-measure	ˈmeʒər	biện pháp
+measure	ˈmeʒər	đo, biện pháp		jlA7
 pound	paʊnd	bảng Anh
 estimate	ˈestəmət	ước tính
 # Bài 50: Công việc và công ty
 service	ˈsɜːrvəs	dịch vụ
-board	bɔːrd	cái bảng
+board	bɔːrd	bảng, ban giám đốc		cZJI
 former	ˈfɔːrmər	trước đây, cựu
 project	ˈprɑːdʒekt	dự án
 private	ˈpraɪvət	riêng tư
@@ -928,16 +928,16 @@ department	dɪˈpɑːrtmənt	phòng ban
 agent	ˈeɪdʒənt	đại lý, người đại diện
 agency	ˈeɪdʒənsi	đại lý, cơ quan
 firm	fɜːrm	hãng
-management	ˈmænədʒmənt	ban quản lý
+management	ˈmænədʒmənt	sự quản lý, ban quản lý		hJi8
 contract	ˈkɑːnˌtrækt	hợp đồng
 task	tæsk	phần việc
 professional	prəˈfeʃənəl	chuyên nghiệp
 facility	fəˈsɪlɪti	cơ sở vật chất
 employee	emˈplɔɪi	nhân viên
-associate	əˈsoʊsiət	liên tưởng
+associate	əˈsoʊsiət	cộng sự, liên kết		ZRQG
 # Bài 51: Từ khác
 fun	fʌn	niềm vui
-oil	ɔɪl	dầu ăn
+oil	ɔɪl	dầu		r1XI
 character	ˈkerɪktər	tính cách, nhân vật
 behavior	bɪˈheɪvjər	hành vi
 # Bài 52: Thay đổi và phát triển (2)
@@ -947,8 +947,8 @@ ability	əˈbɪləˌtiː	khả năng
 rise	raɪz	tăng lên
 appear	əˈpɪr	xuất hiện
 remain	rɪˈmeɪn	còn lại
-raise	reɪz	nâng lên
-target	ˈtɑːrɡət	đích nhắm
+raise	reɪz	nâng lên, tăng		CGb6
+target	ˈtɑːrɡət	mục tiêu		j2it
 approach	əˈproʊtʃ	cách tiếp cận
 reduce	rəˈduːs	giảm bớt
 activity	ækˈtɪvəti	hoạt động
@@ -961,15 +961,15 @@ occur	əˈkɜːr	diễn ra
 maintain	meɪnˈteɪn	duy trì
 replace	ˌriːˈpleɪs	thay thế
 prepare	priˈper	chuẩn bị
-extend	ɪkˈstend	gia hạn
-reflect	rɪˈflekt	phản chiếu
+extend	ɪkˈstend	kéo dài, gia hạn		Oqw4
+reflect	rɪˈflekt	phản ánh, phản chiếu		5FWM
 pause	pɔːz	tạm dừng
 # Bài 53: Xã hội và văn hóa
 set	set	cài đặt
 public	ˈpʌblɪk	công cộng, công chúng
 party	ˈpɑːrti	bữa tiệc
 social	ˈsoʊʃəl	xã hội
-among	əˈmʌŋ	mỗi, trên mỗi
+among	əˈmʌŋ	trong số, giữa (nhiều)		KCeE
 history	ˈhɪstəri	lịch sử
 community	kəˈmjuːnəti	cộng đồng
 society	səˈsaɪəti	xã hội
@@ -995,11 +995,11 @@ imagine	ˌɪˈmædʒən	tưởng tượng
 nor	nɔːr	cũng không
 accept	ækˈsept	chấp nhận
 prove	pruːv	chứng minh
-purpose	ˈpɜːrpəs	mục đích sử dụng
+purpose	ˈpɜːrpəs	mục đích		d7jn
 memory	ˈmeməri	trí nhớ, kỷ niệm
 exist	ɪɡˈzɪst	tồn tại
 decide	ˌdɪˈsaɪd	quyết định
-attempt	əˈtempt	nỗ lực thử
+attempt	əˈtempt	cố gắng, nỗ lực thử		VpCE
 realize	ˈriːəˌlaɪz	nhận ra
 difference	ˈdɪfərəns	sự khác biệt
 # Bài 55: Giao tiếp và ngôn ngữ (2)
@@ -1062,14 +1062,14 @@ search	sɜːrtʃ	tìm kiếm
 network	ˈneˌtwɜːrk	mạng lưới
 cell	sel	tế bào
 production	prəˈdʌkʃən	sự sản xuất
-machine	məˈʃiːn	máy móc
+machine	məˈʃiːn	máy, máy móc		3l2W
 computer	kəmˈpjuːtər	máy tính
 technology	tekˈnɑːlədʒi	công nghệ
 material	məˈtɪriəl	vật liệu
 method	ˈmeθəd	phương pháp
 analysis	əˈnæləsəs	sự phân tích
 produce	prəˈduːs	sản xuất
-operation	ˌɑːpərˈeɪʃən	ca phẫu thuật, vận hành
+operation	ˌɑːpərˈeɪʃən	hoạt động, ca phẫu thuật		_-4y
 solution	səˈluːʃən	giải pháp
 function	ˈfʌŋkʃən	chức năng
 structure	ˈstrʌktʃər	cấu trúc
@@ -1077,7 +1077,7 @@ environment	ɪnˈvaɪrənmənt	môi trường
 application	ˌæpləˈkeɪʃən	đơn xin, ứng dụng
 clock	klɑːk	đồng hồ treo tường
 # Bài 58: Hợp tác và quan hệ (2)
-seek	siːk	tìm kiếm mục tiêu
+seek	siːk	tìm kiếm (trang trọng)		h6HO
 challenge	ˈtʃæləndʒ	thử thách
 agreement	əˈɡriːmənt	thỏa thuận
 opportunity	ˌɑːpərˈtuːnəti	thời cơ
@@ -1095,13 +1095,13 @@ depend	dɪˈpend	phụ thuộc
 responsibility	riˌspɑːnsəˈbɪləti	trách nhiệm
 relation	riˈleɪʃən	mối liên hệ, quan hệ
 organize	ˈɔːrɡəˌnaɪz	tổ chức, sắp xếp
-accord	əˈkɔːrd	hòa hợp, thỏa thuận
+accord	əˈkɔːrd	thỏa thuận, hiệp định		76Z1
 # Bài 59: Suy nghĩ và ý kiến (4)
 particular	pərˈtɪkjələr	cụ thể, đặc biệt
 promise	ˈprɑːməs	hứa
 strategy	ˈstrætədʒi	chiến lược
 concern	kənˈsɜːrn	mối lo ngại
-aim	eɪm	mục đích
+aim	eɪm	mục tiêu, nhắm tới		pZkE
 assume	əˈsuːm	giả định
 prefer	prəˈfɜːr	thích hơn
 object	ˈɑːbdʒekt	đồ vật
@@ -1124,7 +1124,7 @@ law	lɔː	luật pháp
 war	wɔːr	chiến tranh
 court	kɔːrt	tòa án, sân đấu
 national	ˈnæʃənəl	thuộc quốc gia
-police	pəˈliːs	công an
+police	pəˈliːs	cảnh sát		2blI
 force	fɔːrs	lực
 government	ˈɡʌvərmənt	chính phủ
 president	ˈprezəˌdent	tổng thống

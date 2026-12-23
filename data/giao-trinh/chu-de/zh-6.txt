@@ -935,7 +935,7 @@
 出游	chūyóu	đi chơi xa
 机动车	jīdòngchē	xe cơ giới
 轮子	lúnzi	bánh xe
-倒车	dǎochē	lùi xe
+倒车	dàochē	lùi xe
 路况	lùkuàng	tình trạng đường sá
 游人	yóurén	khách du lịch
 晕车	yùnchē	say xe

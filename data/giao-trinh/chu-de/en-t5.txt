@@ -170,7 +170,7 @@ tier	tɪə(r)	bậc, tầng
 auction	ˈɑːkʃən	cuộc đấu giá
 toll	toʊl	phí cầu đường
 junk	dʒʌŋk	đồ bỏ đi
-generic	dʒəˈnerɪk	chung chung
+generic	dʒəˈnerɪk	chung, không có thương hiệu		AuYC
 portfolio	pɔːrtˈfoʊliˌoʊ	danh mục đầu tư, hồ sơ năng lực
 costly	ˈkɑːstli	tốn kém
 niche	niːʃ	thị trường ngách
@@ -201,7 +201,7 @@ icy	ˈaɪsi	đóng băng, lạnh giá
 seaside	ˈsiːˌsaɪd	bờ biển
 firework	ˈfaɪrˌwɜːrk	pháo hoa
 # Bài 11: Trường học và học tập
-institute	ˈɪnstəˌtuːt	lập nên
+institute	ˈɪnstəˌtuːt	viện, học viện		8EUu
 campus	ˈkæmpəs	khuôn viên trường
 faculty	ˈfækəlti	khoa, đội ngũ giảng viên
 classroom	ˈklɑːsruːm	lớp học
@@ -323,8 +323,8 @@ exceptional	ɪkˈsepʃənəl	ngoại lệ, xuất sắc
 # Bài 17: Khoa học và công nghệ (1)
 tech	tek	công nghệ (viết tắt)
 acid	ˈæsɪd	axit
-assembly	əˈsembli	sự lắp ráp
-superior	suːˈpɪriər	vượt trội
+assembly	əˈsembli	sự lắp ráp, cuộc họp		ZTnR
+superior	suːˈpɪriər	vượt trội, cấp trên		EhIG
 statistics	stəˈtɪstɪks	số liệu thống kê
 robot	ˈrəʊbɒt	rô-bốt
 rocket	ˈrɒkɪt	tên lửa đẩy, tăng vọt
@@ -346,7 +346,7 @@ interact	ˌɪntərˈækt	tương tác
 forge	fɔːdʒ	rèn, giả mạo
 applicable	ˈæpləkəbəl	có thể áp dụng
 inclusion	ɪnˈkluːʒn	sự bao gồm
-pact	pækt	hiệp ước (ngắn gọn)
+pact	pækt	hiệp ước		tS_y
 strive	straɪv	phấn đấu
 jointly	ˈdʒɔɪntli	cùng nhau, chung
 whereby	weəˈbaɪ	nhờ đó, theo đó
@@ -379,11 +379,11 @@ complement	ˈkɒmplɪment	bổ sung cho
 reinforce	ˌriːɪnˈfɔːrs	củng cố
 persist	pəˈsɪst	dai dẳng, kiên trì
 advancement	ədˈvænsmənt	sự tiến bộ, thăng tiến
-terminate	ˈtɜːrməˌneɪt	kết liễu hợp đồng
+terminate	ˈtɜːrməˌneɪt	chấm dứt		Z0T8
 disruption	dɪsˈrʌpʃən	sự gián đoạn
 mitigate	ˈmɪtɪɡeɪt	giảm nhẹ
 # Bài 20: Tính cách và con người
-alert	əˈlɜːrt	tỉnh táo
+alert	əˈlɜːrt	cảnh báo, tỉnh táo		msn9
 awkward	ˈɔːkwəd	lúng túng, vụng về
 clever	ˈklevə(r)	thông minh
 peaceful	piːsfl	yên bình
@@ -566,9 +566,9 @@ reconciliation	ˌrekənsɪliˈeɪʃn	sự hòa giải
 certify	ˈsɜːrtəˌfaɪ	chứng nhận
 confine	kənˈfaɪn	giam hãm, giới hạn
 constrain	kənˈstreɪn	hạn chế, ràng buộc
-collaborate		cộng tác
-liaison		người liên lạc, sự liên kết
-courteous		lịch sự, nhã nhặn
+collaborate	kəˈlæbərˌeɪt	cộng tác
+liaison	liˈeɪˌzɑːn	người liên lạc, sự liên kết
+courteous	ˈkərtiəs	lịch sự, nhã nhặn
 # Bài 29: Tính chất và trạng thái (2)
 enjoyable	ˌenˈdʒɔɪəbəl	thú vị, dễ chịu
 inherent	ɪnˈhɪərənt	vốn có
@@ -619,10 +619,10 @@ disagreement	dɪsəˈɡriːmənt	sự bất đồng
 contemplate	ˈkɒntəmpleɪt	suy ngẫm, dự tính
 inexperience	ˌɪnɪkˈspɪriəns	sự thiếu kinh nghiệm
 predetermine	ˌpriːdɪˈtɜːmɪn	định trước
-tentative		tạm thời, dự kiến
-versatile		đa năng, linh hoạt
-shortlist		danh sách rút gọn
-perishable		dễ hỏng (thực phẩm)
+tentative	ˈtentətɪv	tạm thời, dự kiến
+versatile	ˈvərsətəl	đa năng, linh hoạt
+shortlist	ˈʃɔːrtlɪst	danh sách rút gọn
+perishable	ˈperɪʃəbəl	dễ hỏng (thực phẩm)
 # Bài 31: Công việc và công ty
 founder	ˈfaʊndər	người sáng lập
 advisory	ædˈvaɪzəri	mang tính tư vấn
@@ -647,13 +647,13 @@ reorganization	riˌɔːɡənaɪˈzeɪʃn	sự tổ chức lại
 boardroom	ˈbɔːrˌdruːm	phòng họp ban giám đốc
 stockholder	ˈstɑːkˌhoʊldər	cổ đông (người giữ cổ phiếu)
 businessperson	ˈbɪznəˈspɜːrsən	doanh nhân
-clientele		khách hàng (nói chung)
-subcontractor		nhà thầu phụ
-treasurer		thủ quỹ
-backlog		việc tồn đọng
-cutback		cắt giảm
-severance		trợ cấp thôi việc
-requisition		phiếu yêu cầu, trưng dụng
+clientele	ˌklaɪənˈtel	khách hàng (nói chung)
+subcontractor	səbˈkɑːnˌtræktər	nhà thầu phụ
+treasurer	ˈtreʒərər	thủ quỹ
+backlog	ˈbæˌklɔːɡ	việc tồn đọng
+cutback	ˈkətˌbæk	sự cắt giảm		Z37g
+severance	ˈseˌvərəns	trợ cấp thôi việc
+requisition	ˌrekwəˈzɪʃən	phiếu yêu cầu, trưng dụng
 # Bài 32: Pháp luật và chính trị (1)
 combat	ˈkɒmbæt	chiến đấu
 attorney	əˈtɜːrni	luật sư
@@ -688,7 +688,7 @@ authorization	ˌɔːθərəˈzeɪʃən	sự ủy quyền, cho phép
 sender	ˈsendər	người gửi
 descriptive	dɪˈskrɪptɪv	mang tính mô tả
 congratulate	kənˈɡrætʃəˌleɪt	chúc mừng
-mislead	mɪˈsliːd	làm lạc lối
+mislead	mɪˈsliːd	đánh lừa, làm hiểu sai		GBBH
 denounce	dɪˈnaʊns	tố cáo
 formulate	ˈfɔːmjuːleɪt	xây dựng, công thức hóa
 distort	dɪˈstɔːt	bóp méo
@@ -756,7 +756,7 @@ tranche	træntʃ	đợt phát hành
 newsstand	ˈnuːzˌstænd	quầy báo
 fundraise	ˈfʌndˌreɪz	gây quỹ
 carmaker	ˈkɑːrˌmeɪkər	hãng xe hơi
-vend	vend	bán dạo
+vend	vend	bán (qua máy, bán dạo)		4LpQ
 counterparty	ˈkaʊntərˌpɑːrti	bên đối tác giao dịch
 maximization	ˌmæksɪmaɪˈzeɪʃn	sự tối đa hóa
 debenture	dɪˈbentʃə(r)	trái phiếu tín chấp
@@ -795,7 +795,7 @@ microscope	ˈmaɪkrəˌskoʊp	kính hiển vi
 utilization	ˌjuːtəlaɪˈzeɪʃn	sự sử dụng
 toner	ˈtoʊnər	mực in bột
 convergence	kənˈvɜːdʒənts	sự hội tụ
-redundancy	rɪˈdʌndənsi	sự dư thừa, sa thải do dư người
+redundancy	rɪˈdʌndənsi	sự dư thừa, sa thải vì thừa người		pehk
 handset	ˈhændset	thiết bị cầm tay
 computation	ˌkɒmpjuːˈteɪʃn	sự tính toán
 substitution	ˌsʌbstɪˈtjuːʃn	sự thay thế
@@ -804,10 +804,10 @@ malfunction	mælˈfʌŋkʃən	sự trục trặc
 incorporation	ɪnˌkɔːpəˈreɪʃn	sự thành lập công ty
 periodical	ˌpɪriˈɑːdɪkəl	ấn phẩm định kỳ
 covariance	ˌkoʊˈveriənts	hiệp phương sai
-refurbish		tân trang
-insulation		cách nhiệt, cách điện
-restoration		phục chế, khôi phục
-scaffolding		giàn giáo
+refurbish	riˈfərbɪʃ	tân trang
+insulation	ˌɪnsəˈleɪʃən	cách nhiệt, cách điện
+restoration	ˌrestərˈeɪʃən	phục chế, khôi phục
+scaffolding	ˈskæfəldɪŋ	giàn giáo
 # Bài 39: Pháp luật và chính trị (3)
 convict	kənˈvɪkt	kết án, người bị kết án
 kidnap	ˈkɪdnæp	bắt cóc

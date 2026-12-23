@@ -142,7 +142,7 @@ refund	rɪˈfʌnd	hoàn tiền
 affordable	əˈfɔːrdəbəl	giá phải chăng
 inventory	ˌɪnvənˈtɔːri	hàng tồn kho
 broker	ˈbroʊkər	người môi giới
-bargain	ˈbɑːrɡən	mặc cả
+bargain	ˈbɑːrɡən	món hời, mặc cả		6gK_
 # Bài 9: Cơ thể và sức khỏe
 dental	ˈdentəl	thuộc nha khoa
 flu	fluː	bệnh cúm
@@ -174,7 +174,7 @@ outflow	ˈaʊtfləʊ	dòng chảy ra
 queue	kjuː	hàng đợi, xếp hàng
 shuttle	ˈʃʌtəl	xe đưa đón
 airplane	ˈerˌpleɪn	máy bay (chở khách)
-luggage	ˈlʌɡədʒ	hành lý xách tay
+luggage	ˈlʌɡədʒ	hành lý		PM9-
 petrol	ˈpetrəl	xăng
 baggage	ˈbæɡədʒ	hành lý
 automobile	ˈɔːtəmoʊˌbiːl	xe ô tô
@@ -188,9 +188,9 @@ commuter	kəˈmjuːtər	người đi làm hằng ngày
 concession	kənˈseʃn	sự nhượng bộ
 convertible	kənˈvɜːtəbl	có thể chuyển đổi
 itinerary	aɪˈtɪnərˌeri	lịch trình chuyến đi
-kiosk		quầy, máy tự phục vụ
-billboard		bảng quảng cáo ngoài trời
-intermission		giờ giải lao (buổi diễn)
+kiosk	kiɔːsk	quầy, máy tự phục vụ
+billboard	ˈbɪlˌbɔːrd	bảng quảng cáo ngoài trời
+intermission	ˌɪntərˈmɪʃən	giờ giải lao (buổi diễn)
 # Bài 13: Cảm xúc
 fate	feɪt	số phận
 terror	ˈterə(r)	nỗi khiếp sợ
@@ -354,7 +354,7 @@ productive	prəˈdʌktɪv	có năng suất
 vulnerable	ˈvʌlnərəbl	dễ bị tổn thương
 widespread	ˈwaɪdspred	lan rộng
 # Bài 22: Thay đổi và phát triển (1)
-impact	ˌɪmˈpækt	ảnh hưởng mạnh
+impact	ˌɪmˈpækt	tác động		ANlK
 quit	kwɪt	bỏ việc
 cease	siːs	ngừng
 completion	kəmˈpliːʃən	sự hoàn thành
@@ -423,7 +423,7 @@ download	ˈdaʊnˌloʊd	tải xuống
 lab	læb	phòng thí nghiệm (viết tắt)
 battery	ˈbætəri	pin
 worldwide	ˈwɜːrlˈdwaɪd	trên toàn thế giới
-manual	ˈmænjuːəl	sách hướng dẫn, thủ công
+manual	ˈmænjuːəl	sách hướng dẫn, bằng tay		em11
 domain	dəˈmeɪn	lĩnh vực, tên miền
 usage	ˈjuːsədʒ	cách dùng
 virtual	ˈvɜːtʃuːəl	ảo, gần như
@@ -449,7 +449,7 @@ frontier	ˈfrʌntɪə(r)	biên giới
 orient	ˈɔːriənt	định hướng
 # Bài 28: Công việc và công ty (1)
 client	ˈklaɪənt	khách hàng (dịch vụ)
-outstanding	ˌaʊtˈstændɪŋ	kiệt xuất
+outstanding	ˌaʊtˈstændɪŋ	xuất sắc, chưa thanh toán		JfAA
 franchise	ˈfrænˌtʃaɪz	nhượng quyền thương mại
 clerk	klɜːrk	nhân viên văn phòng
 inspector	ˌɪnˈspektər	thanh tra viên
@@ -594,8 +594,8 @@ discourage	dɪsˈkʌrɪdʒ	làm nản lòng
 compel	kəmˈpel	buộc phải
 defer	dɪˈfɜː(r)	hoãn lại
 devise	dɪˈvaɪz	nghĩ ra
-authorize	ˈɔːθərˌaɪz	ủy quyền
-supervise	ˈsuːpərˌvaɪz	quản đốc
+authorize	ˈɔːθərˌaɪz	cho phép, ủy quyền		kNhV
+supervise	ˈsuːpərˌvaɪz	giám sát		mmD_
 subordinate	səˈbɔːdɪnət	cấp dưới
 contingency	kənˈtɪndʒənsi	tình huống bất ngờ
 contractual	kənˈtræktʃuːəl	theo hợp đồng
@@ -610,7 +610,7 @@ interface	ˈɪntəfeɪs	giao diện
 infrastructure	ˈɪnfrəstrʌktʃə(r)	cơ sở hạ tầng
 pipeline	ˈpaɪplaɪn	đường ống dẫn
 integration	ˌɪntɪˈɡreɪʃn	sự hội nhập
-disposal	dɪˈspoʊzəl	sự vứt bỏ, xử lý
+disposal	dɪˈspoʊzəl	sự vứt bỏ, sự xử lý		WJ2U
 pioneer	ˌpaɪəˈnɪə(r)	người tiên phong
 machinery	məˈʃiːnəri	máy móc
 algorithm	ˈælɡərɪðəm	thuật toán
@@ -635,7 +635,7 @@ booklet	ˈbʊklɪt	sách mỏng
 interrupt	ˌɪntərˈʌpt	ngắt lời
 rewrite	riˈraɪt	viết lại
 announcer	əˈnaʊnsər	người thông báo, phát thanh viên
-inquire	ˌɪnˈkwaɪr	thẩm vấn hỏi
+inquire	ˌɪnˈkwaɪr	hỏi thông tin		y8aH
 denote	dɪˈnəʊt	biểu thị
 correspondence	ˌkɔːrəˈspɑːndəns	thư từ, sự tương ứng
 brochure	broʊˈʃʊr	tờ quảng cáo
@@ -648,8 +648,8 @@ explanatory	ɪkˈsplænəˌtɔːri	mang tính giải thích
 questionnaire	ˌkwestʃəˈner	bảng câu hỏi
 underline	ˈʌndərˌlaɪn	gạch chân
 congratulation	kənˌɡrætʃəˈleɪʃən	lời chúc mừng
-keynote		bài phát biểu chính
-tutorial		bài hướng dẫn
+keynote	ˈkiːˌnoʊt	bài phát biểu chính
+tutorial	tuːˈtɔːriəl	bài hướng dẫn
 # Bài 38: Pháp luật và chính trị (1)
 authority	əˈθɔːrəti	chính quyền, thẩm quyền
 gang	ɡæŋ	băng nhóm
@@ -713,10 +713,10 @@ receivable	rɪˈsiːvəbl	khoản phải thu
 underwrite	ˌʌndəˈraɪt	bảo lãnh, bảo hiểm
 depreciate	dɪˈpriːʃieɪt	mất giá
 stockmarket	ˈstɑːkˌmɑːrkɪt	thị trường chứng khoán
-surcharge		phụ phí
-gratuity		tiền boa
-accounting		kế toán
-packaging		bao bì
+surcharge	ˈsərˌtʃɑːrdʒ	phụ phí
+gratuity	ɡrəˈtuːɪti	tiền boa
+accounting	əˈkaʊnɪŋ	kế toán
+packaging	ˈpækɪdʒɪŋ	bao bì
 # Bài 41: Công việc và công ty (2)
 paperwork	ˈpeɪpərˌwɜːrk	công việc giấy tờ
 trustee	trʌˈstiː	người được ủy thác
@@ -740,12 +740,12 @@ stakeholder	ˈsteɪkhəʊldə(r)	bên liên quan
 lessee	leˈsiː	người đi thuê
 salesperson	ˈseɪlzˌpɜːrsən	nhân viên bán hàng
 headquarter	ˈhedˌkwɔːrtər	trụ sở chính
-workload		khối lượng công việc
-housekeeping		dọn phòng, việc nhà
-headquarters		trụ sở chính
-roster		bảng phân công
-handout		tài liệu phát tay
-startup		công ty khởi nghiệp
+workload	ˈwərˌkloʊd	khối lượng công việc
+housekeeping	ˈhaʊˌskiːpɪŋ	dọn phòng, việc nhà
+headquarters	ˈhedˌkɔːrtərz	trụ sở chính
+roster	ˈrɑːstər	bảng phân công
+handout	ˈhænˌdaʊt	tài liệu phát tay
+startup	ˈstɑːrˌtəp	công ty khởi nghiệp
 # Bài 42: Pháp luật và chính trị (2)
 corruption	kəˈrʌpʃn	tham nhũng
 missile	ˈmɪsaɪl	tên lửa

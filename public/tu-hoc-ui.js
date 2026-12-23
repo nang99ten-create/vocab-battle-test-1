@@ -27,7 +27,7 @@
   }
 
   /* ---------- lưu và đồng bộ ---------- */
-  const lay = (k = set) => doc(kS(k), null) || T.moi(k), hang = (k = set) => doc(kQ(k), []);
+  const lay = (k = set) => T.chuyen(doc(kS(k), null)) || T.moi(k), hang = (k = set) => doc(kQ(k), []);
   function bao(x) { const e = $('#thdb'); e.textContent = x || (N.tk ? (hang().length ? 'Đang chờ đồng bộ ' + hang().length + ' câu trả lời.' : '') : view === 'nay' && !p ? 'Bạn đang học chế độ khách: tiến độ chỉ lưu trên máy này. Đăng nhập để không bị mất.' : ''); }
   function sk(e, k = set) { const s = lay(k); e.id = ma8(); e.t = phut(); const x = T.ap(s, e); ghi(kS(k), s); if (N.tk) { ghi(kQ(k), [...hang(k), e]); gui(k); } return x; }
   function nhanBan(k, s) { const q = hang(k); s = s || T.moi(k); for (const e of q) T.ap(s, e); ghi(kS(k), s); }
@@ -87,7 +87,7 @@
     const da = homNayXong(s), o = el('div', 'hang'); if (dau < 0) { P.append(el('p', 'vis', i0 < 0 ? 'Vào Luyện tập hoặc Ôn tập để giữ kiến thức nhé.' : 'Hôm nay xong rồi. Mai học tiếp bài ' + (xongBai + 1) + '.')); }
     if (xongMoi && i0 >= 0 && th < 0 && b4.length && !T.duBt(s)) P.append(el('p', 'vis', 'Muốn học luôn bài ' + (xongBai + 1) + ' thì làm xong bài tập hôm nay nhé. Không thì mai học tiếp.'));
     if (xongMoi && i0 >= 0 && th < 0 && b4.length && T.duBt(s)) o.append(nut(dn.cham ? 'Học bù bài ' + (xongBai + 1) : 'Học thêm bài ' + (xongBai + 1), false, () => { sk({ k: 'them' }); ve('nay'); scrollTo(0, 0); }, dn.cham ? 'nut chinh' : 'nut'));
-    if (xongMoi && Object.keys(s.m).length) o.append(nut('Ôn thêm từ cũ', false, () => batDau('luyen'), 'nut')); if (da.length) o.append(nut('Đấu với từ vừa học', false, () => dauTu(da), 'nut')); if (pa && (!paTruoc || daPa.length)) o.append(nut('Luyện phát âm', false, () => window.LuyenAm.ve(), 'nut')); if (pa && !paTruoc) o.append(nut('Ôn phát âm', false, () => hop(d => { d.append(el('h2', '', 'Phát âm tiếng Trung')); const u = el('div', 'thso'); for (let i = 0; i < pa.SO; i++) u.append(nut('Bài ' + (i + 1) + ': ' + pa.ten(i), false, () => { $('#dTh').close(); moPa(i); }, 'nut')); d.append(u); }), 'nut')); if (o.children.length) P.append(o);
+    if (xongMoi && Object.keys(s.m).length) o.append(nut('Ôn thêm từ cũ', false, () => batDau('luyen'), 'nut')); const nl = Object.keys(s.loi).filter(m => ten(m)).length; if (xongMoi && nl > 4) o.append(nut('Đánh trùm ' + nl + ' lỗi', false, () => window.DanhTrum.toi(), 'nut')); if (da.length) o.append(nut('Đấu với từ vừa học', false, () => dauTu(da), 'nut')); if (pa && (!paTruoc || daPa.length)) o.append(nut('Luyện phát âm', false, () => window.LuyenAm.ve(), 'nut')); if (pa && !paTruoc) o.append(nut('Ôn phát âm', false, () => hop(d => { d.append(el('h2', '', 'Phát âm tiếng Trung')); const u = el('div', 'thso'); for (let i = 0; i < pa.SO; i++) u.append(nut('Bài ' + (i + 1) + ': ' + pa.ten(i), false, () => { $('#dTh').close(); moPa(i); }, 'nut')); d.append(u); }), 'nut')); if (o.children.length) P.append(o);
     if (window.KyNang && (xongBai || xongMoi)) window.KyNang.kemBai(P);
     if (window.HocVuot && i0 >= 0) P.append(nut('Đã biết phần này? Học vượt', false, () => window.HocVuot.mo(), 'chu'));
     // toàn bộ giáo trình: chương nào, bài nào, đang ở đâu
@@ -262,7 +262,7 @@
   function veSoTay() { const n = Object.keys(lay().loi).filter(m => ten(m)).length, c = el('div', 'chia sotay'); for (const [k, t] of [['so', 'Từ và mẫu'], ['loi', 'Lỗi hay sai' + (n ? ' (' + n + ')' : '')]]) c.append(nut(t, trang === k, () => { trang = k; ve('so'); })); P.append(c); (trang === 'so' ? veSo : veLoi)(); }
   function veLoi() {
     const s = lay(), D = Object.keys(s.loi).filter(m => ten(m)).sort((a, b) => s.loi[b][1] - s.loi[a][1]); if (!D.length) return P.append(el('p', 'nho', 'Chưa có lỗi nào. Câu sai khi tự học và khi đấu sẽ được gom ở đây.'));
-    P.append(el('p', 'nho', D.length + ' mục cần khắc phục. Trả lời đúng ở 2 lượt ôn khác nhau thì mục đó tự ra khỏi sổ.'), nut('Luyện lại ' + Math.min(15, D.length) + ' mục', false, () => batDau(D.slice(0, 15)), 'nut chinh to')); const u = el('div', 'thso'); P.append(u);
+    P.append(el('p', 'nho', D.length + ' mục cần khắc phục. Trả lời đúng ở 2 lượt ôn khác nhau thì mục đó tự ra khỏi sổ.'), nut('Luyện lại ' + Math.min(15, D.length) + ' mục', false, () => batDau(D.slice(0, 15)), 'nut chinh to'), nut('Đánh trùm để xóa lỗi', false, () => window.DanhTrum.toi(), 'nut')); const u = el('div', 'thso'); P.append(u);
     for (const m of D.slice(0, 100)) { const e = s.loi[m], b = nut('', false, () => chiTiet(m), 'dg loi2'), n = el('b', '', ten(m)); b.removeAttribute('aria-pressed'); n.lang = H.lang; b.append(n, el('span', '', ngh(m)), el('i', '', 'sai ' + e[0] + ' lần'), el('small', '', e[5] === 'het' ? 'Chưa trả lời kịp, nên ôn ' + (e[2] === 'g' ? 'gõ chữ' : 'nghĩa') : (e[5] === 'go' ? 'Gõ sai' : 'Chọn sai') + (e[3] ? ': ' + e[3] : '') + (e[4] ? '. Đã đúng lại 1 lần' : ''))); u.append(b); }
   }
   let soNgay = 7;
