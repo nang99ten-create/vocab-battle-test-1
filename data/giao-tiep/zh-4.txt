@@ -41,3 +41,144 @@
 你什么时候能完成？|Khi nào bạn làm xong?
 我有几年的工作经验。|Tôi có vài năm kinh nghiệm làm việc.
 失败是成功之母。|Thất bại là mẹ thành công.
+# Ở nhà
+你怎么还没起床？都八点了！|Sao bạn chưa dậy? Tám giờ rồi!
+衣服洗好了，你去晾一下。|Quần áo giặt xong rồi, bạn đi phơi đi.
+家里乱七八糟的，该收拾了。|Nhà bừa bộn quá, phải dọn thôi.
+今天我来做饭，你休息吧。|Hôm nay tôi nấu cơm, bạn nghỉ đi.
+洗衣机好像出毛病了。|Máy giặt hình như bị trục trặc.
+楼上太吵了，我睡不着。|Tầng trên ồn quá, tôi không ngủ được.
+出门前记得关窗户。|Trước khi ra ngoài nhớ đóng cửa sổ.
+盐放多了，有点儿咸。|Cho nhiều muối quá, hơi mặn.
+家里没牛奶了，顺便买一盒。|Nhà hết sữa rồi, tiện thể mua một hộp nhé.
+你把袜子扔哪儿了？|Bạn vứt tất đi đâu rồi?
+沙发上别放那么多东西。|Đừng để nhiều đồ thế trên ghế sofa.
+孩子刚睡着，小声点儿。|Con vừa ngủ, nói nhỏ thôi.
+# Tán gẫu
+你最近在忙什么？|Dạo này bạn bận gì thế?
+你怎么知道的？|Sao bạn biết?
+原来是这样。|Hóa ra là vậy.
+我只是开个玩笑。|Tôi chỉ đùa thôi.
+这件事千万别告诉别人。|Chuyện này nhất định đừng nói với ai.
+你猜后来怎么了？|Đoán xem sau đó thế nào?
+真巧，在这儿碰到你！|Trùng hợp thật, gặp bạn ở đây!
+时间过得真快啊。|Thời gian trôi nhanh thật.
+听说你要结婚了，恭喜恭喜！|Nghe nói bạn sắp cưới, chúc mừng nhé!
+这话是谁说的？|Câu đó ai nói vậy?
+我早就知道了。|Tôi biết từ lâu rồi.
+你们俩是怎么认识的？|Hai bạn quen nhau thế nào?
+聊得真开心。|Nói chuyện vui thật.
+对了，我有件事想问你。|À đúng rồi, tôi có chuyện muốn hỏi bạn.
+# Rủ và từ chối
+你周末有什么安排？|Cuối tuần bạn có kế hoạch gì?
+不好意思，我那天有事。|Xin lỗi, hôm đó tôi bận.
+下次吧，今天实在太累了。|Để lần sau nhé, hôm nay mệt quá.
+要不我们换个时间？|Hay là mình đổi giờ khác?
+人越多越热闹。|Càng đông càng vui.
+我马上就到，再等我五分钟。|Tôi đến ngay đây, đợi tôi năm phút nữa.
+路上堵车，你们先吃吧。|Đường tắc, mọi người ăn trước đi.
+既然来了，就多坐一会儿。|Đã đến rồi thì ngồi chơi thêm lúc nữa.
+要是下雨，咱们就不去了。|Nếu mưa thì mình không đi nữa.
+票已经买好了，你一定要来。|Vé mua rồi, bạn nhất định phải đến.
+别客气，就像在自己家一样。|Đừng khách sáo, cứ như ở nhà mình.
+我送你到门口。|Tôi tiễn bạn ra cửa.
+# Ăn uống
+你尝尝这个，味道不错。|Bạn nếm thử món này đi, ngon đấy.
+这个菜太辣了，我受不了。|Món này cay quá, tôi chịu không nổi.
+我请客，你别跟我抢。|Tôi mời, đừng giành trả với tôi.
+能不能少放点儿盐？|Cho ít muối thôi được không?
+这家店得排队。|Quán này phải xếp hàng.
+麻烦给我一双筷子。|Phiền cho tôi một đôi đũa.
+剩下的菜打包带走吧。|Đồ thừa gói mang về đi.
+我们点的菜怎么还没来？|Món chúng tôi gọi sao chưa ra?
+我吃饱了，你们慢慢吃。|Tôi no rồi, mọi người cứ ăn từ từ.
+空着肚子喝酒对身体不好。|Uống rượu lúc đói không tốt đâu.
+我对海鲜过敏。|Tôi dị ứng hải sản.
+这个汤趁热喝。|Canh này uống lúc còn nóng nhé.
+# Mua sắm
+这件衣服打几折？|Áo này giảm mấy phần trăm?
+质量怎么样？|Chất lượng thế nào?
+太贵了，我再考虑考虑。|Đắt quá, để tôi nghĩ thêm.
+可以退换吗？|Đổi trả được không?
+这个牌子挺有名的。|Hãng này khá nổi tiếng.
+买一送一，挺划算的。|Mua một tặng một, hời đấy.
+网上买更便宜。|Mua trên mạng rẻ hơn.
+收银台在哪儿？|Quầy thu ngân ở đâu?
+有没有小一号的？|Có cỡ nhỏ hơn một số không?
+我的包裹到了吗？|Bưu kiện của tôi đến chưa?
+这个月钱花得太多了。|Tháng này tiêu nhiều tiền quá.
+便宜没好货。|Của rẻ là của ôi.
+# Đi lại
+请问，去机场怎么走？|Xin hỏi, đi sân bay đường nào?
+师傅，前面路口停一下。|Bác tài ơi, dừng ở ngã rẽ phía trước nhé.
+这趟车到火车站吗？|Chuyến xe này có đến ga không?
+我坐过站了。|Tôi đi quá bến rồi.
+地铁比公共汽车快多了。|Tàu điện ngầm nhanh hơn xe buýt nhiều.
+飞机晚点了两个小时。|Máy bay trễ hai tiếng.
+请系好安全带。|Xin thắt dây an toàn.
+这附近有加油站吗？|Quanh đây có trạm xăng không?
+走路大概要二十分钟。|Đi bộ mất khoảng hai mươi phút.
+我迷路了，你能来接我吗？|Tôi lạc đường rồi, bạn đến đón tôi được không?
+请出示您的护照。|Xin cho xem hộ chiếu.
+我想订一个双人间。|Tôi muốn đặt một phòng đôi.
+# Sức khỏe
+你脸色不太好，怎么了？|Sắc mặt bạn không tốt lắm, sao thế?
+我感冒了，嗓子疼。|Tôi bị cảm, đau họng.
+我从昨天开始咳嗽。|Tôi ho từ hôm qua.
+多喝热水，好好休息。|Uống nhiều nước ấm, nghỉ ngơi nhé.
+这种药一天吃三次。|Thuốc này ngày uống ba lần.
+医生让我少吃甜的。|Bác sĩ bảo tôi bớt ăn đồ ngọt.
+我最近总是睡不好。|Dạo này tôi toàn ngủ không ngon.
+需要打针吗？|Có cần tiêm không?
+祝你早日恢复健康。|Chúc bạn sớm khỏe lại.
+为了减肥，我每天跑步。|Để giảm cân, ngày nào tôi cũng chạy bộ.
+抽烟对身体没好处。|Hút thuốc không có lợi cho sức khỏe.
+眼睛累了就看看远处。|Mỏi mắt thì nhìn ra xa một lúc.
+# Học hành
+这道题我不会做，你教教我。|Câu này tôi không làm được, chỉ tôi với.
+考试考得怎么样？|Thi thế nào?
+我终于通过考试了！|Cuối cùng tôi cũng thi đỗ rồi!
+作业写完了才能玩。|Làm xong bài tập mới được chơi.
+我记不住这么多生词。|Tôi không nhớ nổi nhiều từ mới thế này.
+学语言要多听多说。|Học ngôn ngữ phải nghe nhiều nói nhiều.
+说错了也没关系。|Nói sai cũng không sao.
+请大家安静一下。|Xin mọi người trật tự một chút.
+下个月我要参加考试。|Tháng sau tôi đi thi.
+你的中文说得真流利。|Bạn nói tiếng Trung trôi chảy thật.
+只要坚持，就会有进步。|Chỉ cần kiên trì là sẽ tiến bộ.
+# Đi làm
+经理现在不在办公室。|Giám đốc hiện không có ở văn phòng.
+会议改到下午三点了。|Cuộc họp dời sang ba giờ chiều rồi.
+材料我已经发给你了。|Tài liệu tôi gửi cho bạn rồi.
+今天又要加班。|Hôm nay lại phải tăng ca.
+我想请两天假。|Tôi muốn xin nghỉ hai ngày.
+请您留个电话号码。|Xin anh để lại số điện thoại.
+这件事由我负责。|Việc này do tôi phụ trách.
+按时完成没问题。|Xong đúng hạn không vấn đề gì.
+你面试准备得怎么样了？|Bạn chuẩn bị phỏng vấn đến đâu rồi?
+工资不高，但是工作很轻松。|Lương không cao nhưng việc nhẹ nhàng.
+我刚换了工作。|Tôi vừa đổi việc.
+有不懂的地方尽管问。|Chỗ nào không hiểu cứ hỏi.
+# Cảm xúc
+我高兴得跳了起来。|Tôi vui đến nhảy cẫng lên.
+别难过，一切都会好的。|Đừng buồn, mọi chuyện sẽ ổn thôi.
+我真后悔没听你的话。|Tôi hối hận vì không nghe lời bạn.
+他到底为什么生气？|Rốt cuộc sao anh ấy giận?
+太让人失望了。|Thật đáng thất vọng.
+你别吓我！|Đừng dọa tôi!
+我好想你。|Tôi nhớ bạn lắm.
+我真羡慕你。|Tôi ghen tị với bạn thật.
+这不是你的错。|Đây không phải lỗi của bạn.
+放松点儿，没那么严重。|Thoải mái đi, không nghiêm trọng thế đâu.
+我心情好多了。|Tâm trạng tôi khá hơn nhiều rồi.
+# Khi có chuyện
+我的手机没电了。|Điện thoại tôi hết pin rồi.
+密码是多少？|Mật khẩu là gì?
+我把钱包弄丢了。|Tôi làm mất ví rồi.
+对不起，我打错电话了。|Xin lỗi, tôi gọi nhầm số.
+信号不好，我听不见。|Sóng yếu, tôi không nghe thấy.
+请帮我叫一辆救护车。|Làm ơn gọi xe cấp cứu giúp tôi.
+快报警！|Báo cảnh sát mau!
+你能帮我修一下电脑吗？|Bạn sửa máy tính giúp tôi được không?
+电梯坏了，只能走楼梯。|Thang máy hỏng, chỉ còn cách đi thang bộ.
+别着急，慢慢找。|Đừng vội, cứ tìm từ từ.

@@ -36,3 +36,189 @@
 いざとなったら、手伝うよ。|Khi cần thì tôi sẽ giúp.
 君ならきっとできるよ。|Là bạn thì chắc chắn làm được.
 焦らずに、一つずつやっていこう。|Đừng vội, làm từng việc một thôi.
+# Trong nhà
+電気をつけっぱなしにしないで。|Đừng để đèn bật mãi thế.
+冷蔵庫の野菜、早く使わないと腐るよ。|Rau trong tủ lạnh không dùng sớm là hỏng đấy.
+ブレーカーが落ちたみたい。|Hình như cầu dao bị ngắt.
+床が濡れてるから、滑らないようにね。|Sàn ướt đấy, coi chừng trượt.
+今日は作るのが面倒だから、出前を取ろう。|Hôm nay ngại nấu, gọi đồ về ăn đi.
+布団を干すのにちょうどいい天気だ。|Trời đúng kiểu để phơi chăn.
+もったいないから、捨てないで。|Phí lắm, đừng vứt đi.
+子供が寝ているので、静かにしてください。|Con đang ngủ, xin nói khẽ thôi.
+引っ越しの準備で部屋が散らかっている。|Đang chuẩn bị chuyển nhà nên phòng bừa bộn.
+洗濯機の調子が悪い。|Máy giặt dạo này trục trặc.
+宅配便が届くはずなんだけど。|Đáng lẽ hàng phải giao đến rồi chứ.
+鍵をかけたかどうか、確かめてきて。|Đi xem lại khóa cửa chưa nhé.
+# Tán gẫu
+それで、結局どうなったの？|Thế rốt cuộc sao rồi?
+まさか本当に来るとは思わなかった。|Không ngờ bạn đến thật.
+うわさをすれば、本人が来た。|Vừa nhắc xong thì người ta đến.
+道理で見かけないと思った。|Thảo nào không thấy bạn đâu.
+冗談に決まってるでしょう。|Tất nhiên là đùa rồi.
+それ、どこかで聞いたことがある。|Chuyện đó tôi nghe ở đâu rồi thì phải.
+そう言えば、彼は元気にしてる？|À mà anh ấy vẫn khỏe chứ?
+見た目と違って、優しい人だよ。|Khác với vẻ ngoài, anh ấy hiền lắm.
+あの二人、付き合ってるらしいよ。|Nghe nói hai người đó đang hẹn hò.
+人によって好みが違うからね。|Mỗi người mỗi sở thích mà.
+あっという間に一年が過ぎた。|Thoáng cái đã hết một năm.
+懐かしいな、昔よくここで遊んだよ。|Nhớ ghê, ngày xưa tôi hay chơi ở đây.
+何度見ても飽きないね。|Xem bao nhiêu lần cũng không chán nhỉ.
+言うのを忘れてたけど、明日は休みだよ。|Quên chưa nói, mai được nghỉ đấy.
+# Rủ và từ chối
+都合がつけば、ぜひ参加します。|Nếu sắp xếp được, tôi nhất định tham gia.
+あいにく、その日は予定が入っています。|Tiếc quá, hôm đó tôi có lịch rồi.
+また今度誘ってください。|Lần sau lại rủ tôi nhé.
+気が変わったら、連絡してね。|Đổi ý thì báo tôi nhé.
+直前でもキャンセルできますか。|Hủy sát giờ có được không?
+せっかくのお誘いですが、今回は遠慮します。|Cảm ơn bạn đã mời, nhưng lần này tôi xin phép.
+行くか行かないか、早めに決めて。|Đi hay không thì quyết sớm nhé.
+人数が決まり次第、予約します。|Chốt số người xong là tôi đặt chỗ.
+雨が降ったら、中止にしましょう。|Nếu mưa thì mình hủy nhé.
+せめて一時間だけでも来てよ。|Ít nhất cũng đến một tiếng đi.
+予定が重なってしまいました。|Tôi bị trùng lịch mất rồi.
+遠慮しないで、たくさん食べてね。|Đừng khách sáo, ăn nhiều vào nhé.
+# Đi làm
+この書類に目を通しておいてください。|Bạn xem qua tài liệu này trước nhé.
+部長はただいま席を外しております。|Trưởng phòng hiện không có ở chỗ ạ.
+折り返しお電話いただけますか。|Phiền anh gọi lại cho tôi được không?
+会議の時間を変更させてください。|Cho tôi xin đổi giờ họp.
+進み具合はどうですか。|Tiến độ đến đâu rồi?
+予定どおりに進んでいます。|Đang đúng theo kế hoạch.
+少し遅れが出ています。|Đang bị chậm một chút.
+私の確認不足でした。|Do tôi kiểm tra chưa kỹ.
+今後このようなことがないように気をつけます。|Tôi sẽ chú ý để không lặp lại chuyện này.
+何か手伝えることはありますか。|Có việc gì tôi giúp được không?
+今日中に仕上げなければなりません。|Phải hoàn thành trong hôm nay.
+担当者に確認してからお答えします。|Tôi sẽ hỏi người phụ trách rồi trả lời ạ.
+新しい仕事にはもう慣れましたか。|Bạn quen việc mới chưa?
+体調が悪いので、早退してもよろしいですか。|Tôi thấy không khỏe, xin về sớm được không ạ?
+来月、転勤することになりました。|Tháng sau tôi sẽ chuyển chỗ làm.
+この仕事は向いていないと思う。|Tôi nghĩ mình không hợp việc này.
+給料は安いが、やりがいがある。|Lương thấp nhưng việc đáng làm.
+# Ý kiến
+私はその意見に賛成です。|Tôi đồng ý với ý kiến đó.
+必ずしもそうとは限りません。|Chưa chắc lúc nào cũng thế.
+その点については、同感です。|Điểm đó tôi cũng nghĩ vậy.
+どちらかと言えば、前の案のほうがいい。|Nói đúng ra thì tôi thích phương án trước hơn.
+もっといい方法があるんじゃないかな。|Tôi nghĩ có cách hay hơn đấy.
+問題は、誰がやるかということです。|Vấn đề là ai sẽ làm.
+一度試してみる価値はあります。|Đáng để thử một lần.
+見方を変えれば、チャンスでもある。|Nhìn theo cách khác thì đây cũng là cơ hội.
+それは言いすぎだと思う。|Tôi nghĩ nói thế là quá lời.
+例を挙げてもらえますか。|Bạn cho ví dụ được không?
+要するに、お金が足りないんです。|Tóm lại là không đủ tiền.
+決めるのは、よく調べてからにしよう。|Tìm hiểu kỹ rồi hãy quyết.
+今のところ、特に問題はありません。|Hiện giờ không có vấn đề gì.
+両方とも一長一短ですね。|Cả hai đều có mặt được mặt chưa nhỉ.
+# Cảm xúc
+思わず笑ってしまった。|Tôi bật cười lúc nào không hay.
+もう二度と行くものか。|Còn lâu tôi mới đến đó lần nữa.
+悔しくてたまらない。|Tôi ấm ức không chịu nổi.
+心配で仕事が手につかない。|Lo quá, chẳng làm được việc gì.
+そう言ってもらえると嬉しいです。|Nghe bạn nói thế tôi vui lắm.
+一人でいるほうが気が楽だ。|Ở một mình thấy thoải mái hơn.
+彼の態度には本当に呆れた。|Tôi chán hẳn thái độ của anh ta.
+胸がどきどきして眠れない。|Tim đập thình thịch, không ngủ được.
+言わなければよかった。|Giá mà tôi đừng nói ra.
+もっと早く知っていればなあ。|Giá mà biết sớm hơn.
+気持ちはよくわかります。|Tôi rất hiểu cảm giác của bạn.
+どうしても納得できない。|Tôi không tài nào chấp nhận được.
+緊張しなくてもいいよ、気楽にね。|Không cần căng thẳng, cứ thoải mái nhé.
+くよくよしても仕方がないよ。|Buồn mãi cũng chẳng ích gì đâu.
+# Đi chơi, du lịch
+現地の人に聞くのが一番早い。|Hỏi người địa phương là nhanh nhất.
+部屋からの眺めが素晴らしい。|Từ phòng nhìn ra cảnh đẹp tuyệt.
+朝食は料金に含まれていますか。|Giá đã gồm bữa sáng chưa?
+予約を一泊延ばせますか。|Tôi ở thêm một đêm được không?
+お湯が出ないのですが。|Phòng tôi không có nước nóng ạ.
+この辺で有名な料理は何ですか。|Quanh đây món nào nổi tiếng?
+観光客が少ない場所に行きたい。|Tôi muốn đến chỗ ít khách du lịch.
+パスポートをなくしてしまいました。|Tôi làm mất hộ chiếu rồi.
+空港までどのくらいかかりますか。|Ra sân bay mất bao lâu?
+飛行機が三時間も遅れた。|Máy bay trễ những ba tiếng.
+荷物が一つ見つからないんです。|Tôi không tìm thấy một kiện hành lý.
+円に両替したいのですが。|Tôi muốn đổi sang tiền yên ạ.
+ここは撮影禁止です。|Ở đây cấm chụp ảnh.
+帰りたくないくらい楽しかった。|Vui đến mức không muốn về.
+# Mua sắm, dịch vụ
+在庫があるか調べてもらえますか。|Kiểm tra giúp tôi còn hàng không?
+取り寄せるのに何日かかりますか。|Đặt hàng về mất mấy ngày?
+使ってみたら、意外と便利だった。|Dùng thử thấy tiện hơn tôi tưởng.
+保証期間はどのくらいですか。|Bảo hành bao lâu?
+説明書を読んでもよくわからない。|Đọc hướng dẫn mà tôi vẫn không hiểu.
+注文した物と違うんですが。|Hàng này khác với hàng tôi đặt ạ.
+領収書をいただけますか。|Cho tôi xin hóa đơn được không?
+送料はかかりますか。|Có mất phí gửi không?
+申し込みは今日までです。|Hôm nay là hạn đăng ký cuối.
+会員になると割引がありますか。|Làm hội viên có được giảm giá không?
+この機械の使い方がわかりません。|Tôi không biết dùng máy này.
+電波が悪くて、よく聞こえません。|Sóng yếu nên tôi nghe không rõ.
+パスワードを忘れてしまった。|Tôi quên mật khẩu mất rồi.
+画面が急に消えたんです。|Màn hình tự nhiên tắt ạ.
+# Sức khỏe
+最近、疲れが取れない。|Dạo này tôi mệt mãi không hết.
+肩がこって頭まで痛い。|Mỏi vai đến mức đau cả đầu.
+健康のために、階段を使うようにしている。|Để khỏe hơn, tôi cố đi cầu thang bộ.
+寝不足で頭が回らない。|Thiếu ngủ nên đầu óc không chạy nổi.
+医者に酒を止められている。|Bác sĩ cấm tôi uống rượu.
+風邪がはやっているから、気をつけて。|Đang có dịch cảm, bạn cẩn thận nhé.
+症状はいつからですか。|Triệu chứng có từ khi nào?
+アレルギーがあるので、卵は食べられません。|Tôi bị dị ứng nên không ăn được trứng.
+検査の結果はいつわかりますか。|Khi nào có kết quả xét nghiệm?
+体を壊したら、元も子もないよ。|Hỏng sức khỏe thì mất hết đấy.
+ダイエットは明日からにしよう。|Giảm cân để mai bắt đầu vậy.
+お酒はほどほどにね。|Uống rượu vừa phải thôi nhé.
+# Học hành
+勉強すればするほど面白くなる。|Càng học càng thấy thú vị.
+やると言ったからには、最後までやる。|Đã nói làm là làm đến cùng.
+覚えたはずなのに、出てこない。|Rõ ràng đã thuộc mà không nhớ ra.
+基礎からやり直したほうがいい。|Nên học lại từ căn bản.
+辞書を引かずに読めるようになった。|Tôi đọc được mà không cần tra từ điển rồi.
+締め切りに追われている。|Tôi đang bị hạn chót đuổi.
+この問題は難しくて手に負えない。|Bài này khó quá, tôi chịu.
+発表の順番を変わってくれない？|Đổi lượt thuyết trình với tôi được không?
+結果はどうあれ、よく頑張ったね。|Kết quả thế nào thì bạn cũng cố gắng lắm rồi.
+集中したいから、携帯は切っておこう。|Muốn tập trung nên tắt điện thoại đã.
+留学するかどうか、迷っています。|Tôi đang phân vân có đi du học không.
+習うより慣れろ。|Học không bằng làm quen tay.
+# Tin tức, thời tiết
+台風が近づいているそうです。|Nghe nói bão đang đến gần.
+さっき、地震があったみたい。|Hình như vừa có động đất.
+念のため、水を買っておこう。|Mua sẵn nước cho chắc.
+この暑さはいつまで続くんだろう。|Nóng thế này đến bao giờ nhỉ?
+天気予報が外れたね。|Dự báo thời tiết sai rồi nhỉ.
+花粉がひどくて、目がかゆい。|Phấn hoa nhiều quá, ngứa hết mắt.
+物価が上がる一方だ。|Giá cả cứ tăng mãi.
+そのニュース、本当かどうか怪しいよ。|Tin đó đáng ngờ lắm.
+事故があったらしく、道が混んでいる。|Hình như có tai nạn nên đường tắc.
+急に冷え込んできたね。|Trời đột nhiên trở lạnh nhỉ.
+# Quyết định
+迷ったときは、やってみることにしている。|Khi phân vân, tôi chọn cứ thử.
+仕事を辞めようか考えているところです。|Tôi đang nghĩ có nên nghỉ việc không.
+一晩考えさせてください。|Cho tôi suy nghĩ một đêm.
+やるだけやってみよう。|Cứ làm hết sức xem sao.
+今日はこのくらいにしておこう。|Hôm nay đến đây thôi.
+後悔しないように選んでね。|Chọn sao cho khỏi hối hận nhé.
+決めたことは変えないつもりです。|Đã quyết thì tôi không định đổi.
+様子を見てから決めましょう。|Xem tình hình rồi hãy quyết.
+迷惑をかけたくなかったんです。|Tôi không muốn làm phiền mọi người.
+済んだことは仕方がない。|Chuyện đã qua thì đành chịu.
+自分のペースでやればいいよ。|Cứ làm theo nhịp của mình là được.
+これからもよろしくお願いします。|Từ nay cũng mong được giúp đỡ ạ.
+# Hỏi han
+ご家族の皆さんはお元気ですか。|Gia đình mình khỏe cả chứ ạ?
+お仕事は何をなさっていますか。|Anh làm công việc gì ạ?
+どちらのご出身ですか。|Anh quê ở đâu ạ?
+日本に来たきっかけは何ですか。|Điều gì khiến bạn đến Nhật?
+どのくらい日本に住んでいますか。|Bạn sống ở Nhật bao lâu rồi?
+休みの日は何をして過ごしますか。|Ngày nghỉ bạn thường làm gì?
+お会いできて光栄です。|Rất vinh hạnh được gặp anh.
+お名前はかねがね伺っております。|Tôi đã nghe danh anh từ lâu.
+皆様によろしくお伝えください。|Cho tôi gửi lời chào mọi người ạ.
+どうぞお体に気をつけてください。|Mong anh giữ gìn sức khỏe ạ.
+ご結婚おめでとうございます。|Chúc mừng đám cưới của anh chị.
+日本での生活にはもう慣れましたか。|Bạn đã quen cuộc sống ở Nhật chưa?
+お子さんはおいくつになりましたか。|Cháu nhà mình mấy tuổi rồi ạ?
+また近いうちにお会いしましょう。|Sớm gặp lại nhau nhé.
+何かあったら、遠慮なく言ってください。|Có gì cứ nói, đừng ngại nhé.
+ご親切にありがとうございます。|Cảm ơn anh đã tử tế.

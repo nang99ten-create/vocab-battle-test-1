@@ -1,6 +1,6 @@
 # Dữ liệu trang Tự học (`public/hoc/`)
 
-- `<cấp>.json`: `vd` là câu ví dụ theo mã từ `[câu có cách đọc, nghĩa]`, `tt` là thứ tự học `[chủ đề, mã 4 ký tự của từng từ]` (đúng theo thứ tự bài trong `data/hoc/`), `cau` là câu giao tiếp `[chủ đề, câu có cách đọc, nghĩa]` lấy từ `data/giao-tiep/`.
+- `<cấp>.json`: `vd` là câu ví dụ theo mã từ `[câu có cách đọc, nghĩa]`, `tt` là thứ tự học `[chủ đề, mã 4 ký tự của từng từ]` (đúng theo thứ tự bài trong `data/hoc/`), `cau` là câu giao tiếp `[chủ đề, câu có cách đọc, nghĩa]` lấy từ `data/giao-tiep/`, trong đó `rieng` câu đầu là của chính cấp đó, phần sau mượn của cấp gần nhất cho đủ mỗi ngày 1 đến 2 câu ở cả 3 nhịp học.
 - `nghia-ja|zh|en.json`: bảng nghĩa từng từ trong câu, dạng `gốc|cách đọc|nghĩa|ghi chú`, nhiều mảnh nối bằng `~`.
 - `han-viet.json`: âm Hán Việt từng chữ và những từ đọc khác âm chính.
 

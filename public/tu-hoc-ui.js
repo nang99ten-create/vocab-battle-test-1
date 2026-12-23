@@ -20,7 +20,8 @@
     // thứ tự học theo giáo trình và câu ví dụ riêng của từng từ (public/hoc). Thiếu file thì vẫn học được theo thứ tự cũ
     let w0 = [...W.keys()]; const D = await TR.tai(k).catch(() => null); if (lang !== 'en') TR.tai('han-viet').catch(() => { });
     if (D) { const o = []; for (const [t, s] of D.tt) for (let i = 0; i < s.length; i += 4) { const m = 't' + s.slice(i, i + 4), w = W.get(m); if (w) { w.t = t; o.push(m); } } w0 = [...new Set([...o, ...w0])]; for (const [t, f, m] of D.cau || []) { const w = window.TV.cauTron(f, lang), k2 = 'c' + window.TV.ma(w, m); C.set(k2, { m: k2, w, f, n: m, t, r: '', s: w }); } for (const c in D.vd) { const w = W.get('t' + c); if (w) w.vd = { f: D.vd[c][0], m: D.vd[c][1] }; } }
-    const g0 = [...G.keys()], c0 = [...C.keys()]; return (nho[k] = { k, lang, K, W, G, C, vd, w0, g0, c0, L: T.loTrinh(k, w0.length, g0.length, c0.length) });
+    const g0 = [...G.keys()], c0 = [...C.keys()], cr = Math.min(D.rieng || c0.length, c0.length); return (nho[k] = {   // cr: số câu riêng của cấp này, phần sau là câu mượn của cấp gần nhất để ngày nào cũng có câu
+      cr, k, lang, K, W, G, C, vd, w0, g0, c0, L: T.loTrinh(k, w0.length, g0.length, c0.length) });
   }
 
   /* ---------- lưu và đồng bộ ---------- */
@@ -42,7 +43,7 @@
     try { H = await moKho(k); await dongBo(k); } catch (e) { if (lan !== tai) return; P.textContent = ''; P.append(el('p', 'loi', 'Chưa tải được dữ liệu của cấp độ này. Kiểm tra mạng rồi thử lại nhé.'), nut('Thử lại', false, () => mo(k), 'nut chinh')); return; }
     if (lan !== tai) return; if (N.hs.cap[ngu] !== k || !N.hs.ngon.includes(ngu)) { N.hs.cap[ngu] = k; if (!N.hs.ngon.includes(ngu)) N.hs.ngon = [...N.hs.ngon, ngu]; N.luu(); veNgon(); } chotBai(); p = null; ve('nay');
   }
-  function chotBai() { const s = lay(), d = T.ngayVN(phut()); if (!s.kh || s.kh.d < d || (s.kh.v || 1) < 3) sk(T.rut(s, H.w0, H.g0, H.L, phut(), H.c0)); }
+  function chotBai() { const s = lay(), d = T.ngayVN(phut()); if (!s.kh || s.kh.d < d || (s.kh.v || 1) < 3) sk(T.rut(s, H.w0, H.g0, H.L, phut(), [...H.w0, ...H.g0].every(k => s.m[k]) ? H.c0.slice(0, H.cr) : H.c0)); }
 
   /* ---------- các màn hình ---------- */
   function ve(v) {
@@ -59,7 +60,7 @@
   function veNay() {
     const s = lay(), t = T.tienDo(s), han = T.denHan(s, phut()), C = N.cap(set), L = H.L, ct = T.chiTieu(L, s.nh), conT = H.w0.filter(k => !s.m[k]).length, conG = H.g0.filter(k => !s.m[k]).length, do1 = doc(kP(set), null), dd = do1 && do1.i < do1.q.length;
     const h = el('div', 'thk'); h.append(el('h2', '', C.ten), nut('Đổi cấp độ', false, chonKhoa, 'nut')); P.append(h);
-    const daH = Object.keys(s.m).length, tg = H.w0.length + H.g0.length + H.c0.length, lt = el('div', 'ltr'), tb = el('div', 'tien'), ti = el('i'); ti.style.width = daH / tg * 100 + '%'; tb.append(ti); if (window.KyNang) window.KyNang.nhac(P); lt.append(el('span', '', 'Đã học ' + daH.toLocaleString('vi') + '/' + tg.toLocaleString('vi') + ' mục'), el('b', '', N.phan(daH, tg)), tb); P.append(lt);
+    const tg = H.w0.length + H.g0.length + H.cr, daH = Math.min(tg, [...H.w0, ...H.g0, ...H.c0.slice(0, H.cr)].filter(k => s.m[k]).length), lt = el('div', 'ltr'), tb = el('div', 'tien'), ti = el('i'); ti.style.width = daH / tg * 100 + '%'; tb.append(ti); if (window.KyNang) window.KyNang.nhac(P); lt.append(el('span', '', 'Đã học ' + daH.toLocaleString('vi') + '/' + tg.toLocaleString('vi') + ' mục'), el('b', '', N.phan(daH, tg)), tb); P.append(lt);
     const xongHet = !t.con.length && !t.cu.length, nd = Math.max(ct.tu ? Math.ceil(conT / ct.tu) : 0, ct.np ? Math.ceil(conG / ct.np) : 0);
     const pa = H.lang === 'zh' && window.PhatAm, daPa = (s.pa || []).filter(i => i < (pa ? pa.SO : 0)), tiepPa = pa ? Array.from({ length: pa.SO }, (_, i) => i).find(i => !daPa.includes(i)) : undefined, moPa = i => pa.hoc(i, n => sk({ k: 'pa', n })), paTruoc = set === 'zh-1' && tiepPa !== undefined && !s.bo;   // tiếng Trung cấp 1: học phát âm trước
     if (paTruoc) { const o = el('div', 'patruoc'); o.append(el('b', '', daPa.length ? 'Phát âm: đã xong ' + daPa.length + ' trên ' + pa.SO + ' bài' : 'Học phát âm trước đã'), el('p', '', daPa.length ? 'Bài tiếp theo: ' + pa.ten(tiepPa) + '.' : 'Tiếng Trung có 4 thanh và vài âm tiếng Việt không có. Học ' + pa.SO + ' bài ngắn này trước thì đọc từ mới sẽ đúng ngay.'), nut('Học phát âm, bài ' + (tiepPa + 1), false, () => moPa(tiepPa), 'nut chinh to'), nut('Bỏ qua phát âm', false, () => window.HocVuot.boQua(), 'chu')); P.append(o); }
@@ -75,7 +76,7 @@
     if (window.HocVuot && (conT || conG)) bd.append(nut('Đã biết phần này? Học vượt', false, () => window.HocVuot.mo(), 'chu'));
     const da = homNayXong(s), o = el('div', 'hang'); if (xongHet && window.KyNang) window.KyNang.goiY(bd); if (xongHet && Object.keys(s.m).length) o.append(nut('Ôn thêm từ cũ', false, () => batDau('luyen'), 'nut')); if (da.length) o.append(nut('Đấu với từ vừa học', false, () => dauTu(da), 'nut')); if (pa && !paTruoc) o.append(nut('Ôn phát âm', false, () => hop(d => { d.append(el('h2', '', 'Phát âm tiếng Trung')); const u = el('div', 'thso'); for (let i = 0; i < pa.SO; i++) u.append(nut('Bài ' + (i + 1) + ': ' + pa.ten(i), false, () => { $('#dTh').close(); moPa(i); }, 'nut')); d.append(u); }), 'nut')); if (o.children.length) P.append(o);
     const tl = el('details', 'them'); tl.append(el('summary', '', 'Lộ trình ' + C.ten + (nd ? ', còn khoảng ' + nd + ' ngày' : ', đã học hết phần mới')));
-    tl.append(el('p', '', 'Cấp độ này có ' + H.w0.length.toLocaleString('vi') + ' từ và ' + H.g0.length + ' mẫu ngữ pháp' + (H.c0.length ? ', ' + H.c0.length + ' câu giao tiếp' : '') + '. Người học trung bình mất ' + thangDep(L.tb) + ' tháng, lộ trình của bạn là ' + thangDep(L.thang) + ' tháng nên mỗi ngày học ' + L.tu + ' từ, ' + L.np + ' mẫu' + (L.cau ? ' và 1 câu giao tiếp' : '') + '.' + (nd ? ' Học đều thì xong khoảng ' + ngayDep(cong(T.ngayVN(phut()), nd)) + '.' : '')), el('p', 'nho', 'Đổi nhịp học thì áp dụng từ ngày mai, bài hôm nay giữ nguyên.'));
+    tl.append(el('p', '', 'Cấp độ này có ' + H.w0.length.toLocaleString('vi') + ' từ và ' + H.g0.length + ' mẫu ngữ pháp' + (H.cr ? ', ' + H.cr + ' câu giao tiếp' : '') + '. Người học trung bình mất ' + thangDep(L.tb) + ' tháng, lộ trình của bạn là ' + thangDep(L.thang) + ' tháng nên mỗi ngày học ' + L.tu + ' từ, ' + L.np + ' mẫu' + (L.cau ? ' và 1 câu giao tiếp' : '') + '.' + (nd ? ' Học đều thì xong khoảng ' + ngayDep(cong(T.ngayVN(phut()), nd)) + '.' : '')), el('p', 'nho', 'Đổi nhịp học thì áp dụng từ ngày mai, bài hôm nay giữ nguyên.'));
     const q = el('div', 'kieu'), hien = s.nhm ? s.nhm.v : s.nh; for (const k in T.NHIP) { const c = T.chiTieu(L, k), b = nut(T.NHIP[k][0], hien === k, () => { sk({ k: 'nhip', v: k }); ve(); document.querySelector('#thv details').open = true; }); b.append(el('small', '', c.tu + ' từ, ' + c.np + ' mẫu' + (c.cau ? ', ' + c.cau + ' câu' : '') + ' mỗi ngày')); q.append(b); } tl.append(q); P.append(tl);
   }
   /* gọi từ hoc-vuot.js: mở hộp thoại dùng chung */

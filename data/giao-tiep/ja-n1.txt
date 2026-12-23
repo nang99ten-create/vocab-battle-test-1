@@ -32,3 +32,399 @@
 継続は力なり。|Kiên trì làm nên sức mạnh.
 案ずるより産むが易し。|Cứ làm đi, dễ hơn lo lắng nhiều.
 七転び八起き。|Ngã bảy lần, đứng dậy tám lần.
+# Trong nhà
+散らかり放題の部屋を何とかしなさい。|Dọn ngay cái phòng bừa bộn này đi.
+たまには家事を分担してほしい。|Thỉnh thoảng tôi muốn anh chia việc nhà.
+食べ終わったら、食器を下げてね。|Ăn xong thì dọn bát đĩa nhé.
+朝からばたばたしていて、朝食を抜いた。|Sáng nay tất bật quá nên tôi bỏ bữa.
+生ごみは早めに処分したほうがいい。|Rác nhà bếp nên vứt sớm.
+物が多すぎて、収納が追いつかない。|Đồ nhiều quá, chẳng còn chỗ cất.
+節電のために、こまめに消しましょう。|Để tiết kiệm điện, nhớ tắt thường xuyên nhé.
+週末はもっぱら家でごろごろしている。|Cuối tuần tôi chỉ nằm dài ở nhà.
+水回りの掃除はどうも気が重い。|Cứ nghĩ đến dọn bếp với nhà tắm là ngại.
+作り置きしておくと、平日が楽だよ。|Nấu sẵn để đó thì ngày thường đỡ hẳn.
+近所迷惑だから、音を下げて。|Phiền hàng xóm đấy, vặn nhỏ xuống.
+子育てに追われて、自分の時間がない。|Bận nuôi con nên tôi không có giờ cho mình.
+# Tán gẫu
+どうりで話がかみ合わないわけだ。|Thảo nào nói chuyện chẳng khớp gì cả.
+それはさておき、本題に入ろう。|Chuyện đó để sau, vào việc chính đi.
+噂を真に受けないほうがいいよ。|Đừng tin lời đồn là thật.
+口が滑って、つい言ってしまった。|Tôi lỡ miệng nói ra mất rồi.
+ここだけの話だけど、彼は辞めるらしい。|Nói riêng với bạn thôi, nghe đâu anh ấy sắp nghỉ.
+話を盛りすぎじゃない？|Bạn nói quá lên rồi đấy?
+あの二人は犬猿の仲だ。|Hai người đó như chó với mèo.
+彼女とは妙に馬が合う。|Tôi với cô ấy hợp nhau lạ kỳ.
+顔は知っているけど、名前が出てこない。|Mặt thì biết mà không nhớ ra tên.
+世間は狭いものですね。|Trái đất tròn thật nhỉ.
+何気ない一言に救われた。|Một câu nói bâng quơ đã cứu tôi.
+そんなつもりで言ったわけではない。|Tôi không có ý như vậy.
+空気を読んで黙っていた。|Tôi biết ý nên im lặng.
+話の腰を折らないでくれる？|Đừng cắt ngang câu chuyện được không?
+言いたいことは山ほどある。|Điều muốn nói thì nhiều như núi.
+聞くだけ野暮だよ。|Hỏi thế là vô duyên đấy.
+相変わらず口が達者だね。|Bạn vẫn khéo mồm như xưa nhỉ.
+昔話に花が咲いた。|Chuyện xưa nói mãi không hết.
+# Tính người
+彼は一見冷たそうだが、根は優しい。|Thoáng nhìn thì lạnh lùng, nhưng bản chất anh ấy hiền.
+彼女は芯が強い。|Cô ấy bên trong rất cứng cỏi.
+あの人は融通が利かない。|Người đó cứng nhắc lắm.
+彼は口が堅いから、安心していい。|Anh ấy kín miệng, cứ yên tâm.
+彼は何事にも動じない。|Anh ấy chẳng nao núng trước chuyện gì.
+彼女は面倒見がいい。|Cô ấy hay chăm lo cho người khác.
+彼はすぐ調子に乗る。|Anh ta dễ được đà lấn tới.
+飽きっぽい性格で、何も続かない。|Tính tôi chóng chán, làm gì cũng không bền.
+人見知りが激しくて困る。|Tôi rất hay ngại người lạ, khổ lắm.
+彼女は誰に対しても分け隔てがない。|Cô ấy đối với ai cũng như nhau.
+彼は約束を破ったためしがない。|Anh ấy chưa từng thất hứa.
+あの子は大人びている。|Đứa bé đó già dặn trước tuổi.
+負けず嫌いにもほどがある。|Hiếu thắng cũng phải có mức độ thôi.
+彼は根っからの楽天家だ。|Anh ấy lạc quan từ trong máu.
+人を見る目がある。|Bạn có mắt nhìn người đấy.
+自分に厳しく、人に優しくありたい。|Tôi muốn nghiêm với mình, hiền với người.
+# Cảm xúc
+胸がいっぱいで、言葉にならない。|Xúc động quá, tôi không nói nên lời.
+腹が立つのを通り越して、呆れた。|Không còn giận nữa mà là chán hẳn.
+肩の荷が下りた気分だ。|Cảm giác như trút được gánh nặng.
+後ろめたい気持ちになった。|Tôi thấy áy náy.
+あまりの美しさに息をのんだ。|Đẹp đến nín thở.
+いてもたってもいられなかった。|Tôi đứng ngồi không yên.
+悔やんでも悔やみきれない。|Hối hận bao nhiêu cũng không hết.
+気が気でなくて、眠れなかった。|Lòng như lửa đốt, tôi không ngủ được.
+穴があったら入りたい。|Xấu hổ muốn chui xuống đất.
+思い出すだけで鳥肌が立つ。|Chỉ nhớ lại thôi đã nổi da gà.
+心にぽっかり穴が空いたようだ。|Trong lòng như trống một khoảng.
+素直に喜べない自分がいる。|Tôi không vui trọn vẹn được.
+いらいらしても始まらないよ。|Bực bội cũng chẳng ích gì.
+肝を冷やしたよ。|Tôi sợ toát mồ hôi.
+目頭が熱くなった。|Tôi rưng rưng nước mắt.
+ようやく気持ちの整理がついた。|Cuối cùng tôi cũng nguôi ngoai.
+寂しい限りです。|Buồn vô cùng.
+感謝の念に堪えません。|Tôi biết ơn không sao kể xiết.
+# Động viên
+くじけそうになったら、いつでも頼って。|Lúc nào nản thì cứ dựa vào tôi.
+失敗を恐れていては、前に進めない。|Cứ sợ thất bại thì không tiến lên được.
+結果はおのずとついてくるよ。|Kết quả rồi sẽ tự đến thôi.
+ここが踏ん張りどころだ。|Đây là lúc phải trụ vững.
+一人で抱え込まないで。|Đừng ôm hết một mình.
+君の努力は決して無駄にならない。|Công sức của bạn không bao giờ uổng.
+気持ちを切り替えて、次に行こう。|Đổi tâm trạng rồi làm việc tiếp theo thôi.
+焦りは禁物だよ。|Tối kỵ nóng vội đấy.
+できることから始めればいい。|Cứ bắt đầu từ việc làm được.
+たまには息抜きも必要だよ。|Thỉnh thoảng cũng cần xả hơi chứ.
+その調子で頑張って。|Cứ thế mà phát huy nhé.
+誰にでも得手不得手がある。|Ai cũng có cái giỏi cái kém.
+人と比べても仕方がない。|So với người khác cũng chẳng để làm gì.
+胸を張っていいと思う。|Tôi nghĩ bạn đáng tự hào.
+雨降って地固まると言うじゃない。|Người ta bảo sau cơn mưa trời lại sáng mà.
+いつか報われる日が来るよ。|Rồi sẽ có ngày được đền đáp.
+# Công sở
+お手すきの際にご確認ください。|Khi nào rảnh anh xem giúp ạ.
+取り急ぎご報告いたします。|Tôi xin báo cáo nhanh ạ.
+ご足労いただき、ありがとうございます。|Cảm ơn anh đã cất công đến đây.
+お待ちしておりました。|Chúng tôi đang đợi anh ạ.
+あいにく田中は出張中でございます。|Rất tiếc, anh Tanaka đang đi công tác ạ.
+ご用件を承ります。|Tôi xin nghe việc của quý khách ạ.
+のちほど担当者から連絡させます。|Lát nữa tôi sẽ để người phụ trách liên lạc ạ.
+資料を添付しましたので、ご覧ください。|Tôi đã đính kèm tài liệu, mời anh xem.
+納期を延ばしていただくことは可能でしょうか。|Có thể lùi hạn giao hàng được không ạ?
+前向きに検討させていただきます。|Chúng tôi sẽ xem xét theo hướng tích cực.
+行き違いがあったようです。|Hình như có sự hiểu lầm.
+こちらの不手際でご迷惑をおかけしました。|Do sơ suất của chúng tôi mà phiền quý khách.
+今回は見送らせていただきます。|Lần này chúng tôi xin phép chưa nhận.
+その件は一旦持ち帰らせてください。|Việc đó cho tôi mang về bàn thêm ạ.
+詳細は追ってご連絡いたします。|Chi tiết tôi sẽ báo sau ạ.
+お力添えのほど、お願い申し上げます。|Rất mong được anh giúp sức ạ.
+引き継ぎは滞りなく終わりました。|Bàn giao đã xong suôn sẻ.
+部下に仕事を任せるのも上司の役目だ。|Giao việc cho cấp dưới cũng là việc của sếp.
+経費は後日精算します。|Chi phí sẽ thanh toán sau.
+会議は長引きそうだ。|Cuộc họp chắc sẽ kéo dài.
+優先順位をつけて片付けよう。|Xếp thứ tự ưu tiên rồi giải quyết dần đi.
+人手が足りなくて、手が回らない。|Thiếu người nên làm không xuể.
+この企画は見直しが必要だ。|Kế hoạch này cần xem lại.
+契約の内容を改めて確認しましょう。|Ta xem lại nội dung hợp đồng nhé.
+無断で欠勤するのは困ります。|Nghỉ không phép là không được đâu.
+円満に退職することができた。|Tôi đã nghỉ việc êm đẹp.
+# Bàn luận
+その意見には賛同しかねます。|Tôi khó mà tán thành ý kiến đó.
+論点がずれている気がします。|Tôi thấy lạc đề rồi.
+裏を返せば、それだけ期待されている。|Nói ngược lại là bạn được kỳ vọng ngần ấy.
+そこまで言い切れるでしょうか。|Có chắc nói thế được không?
+物事には限度というものがある。|Việc gì cũng có giới hạn.
+理屈の上では可能だ。|Về lý thì làm được.
+前例がないからといって、無理とは限らない。|Chưa có tiền lệ không có nghĩa là không thể.
+賛否が分かれるのも無理はない。|Ý kiến trái chiều cũng dễ hiểu thôi.
+話が飛躍しすぎています。|Lập luận nhảy cóc quá rồi.
+双方の言い分を聞くべきだ。|Nên nghe cả hai bên.
+結論を急ぐ必要はありません。|Không cần vội kết luận.
+いずれにせよ、早めに手を打つべきだ。|Đằng nào cũng nên xử lý sớm.
+代わりの案がないなら、反対しないでほしい。|Không có phương án khác thì đừng phản đối.
+見落としている点はありませんか。|Có điểm nào bị bỏ sót không?
+その場しのぎの対策では意味がない。|Biện pháp chữa cháy thì chẳng có nghĩa gì.
+実情を踏まえて判断すべきです。|Nên xét theo tình hình thực tế.
+大筋では合意しています。|Về cơ bản thì đã đồng ý.
+感情的になっては話が進まない。|Nóng lên thì chẳng bàn được gì.
+数字だけでは語れないこともある。|Có những điều con số không nói hết.
+要点を絞って話してください。|Bạn nói gọn vào ý chính thôi.
+どこかで折り合いをつけなければ。|Phải tìm được điểm chung ở đâu đó.
+その可能性は否定できない。|Không loại trừ khả năng đó.
+# Nhờ vả và từ chối
+折り入ってお願いしたいことがあります。|Tôi có việc riêng muốn nhờ anh.
+無理を承知でお願いします。|Biết là khó nhưng tôi vẫn xin nhờ.
+差し出がましいようですが、一言よろしいですか。|Có thể hơi nhiều chuyện, nhưng tôi xin nói một câu được không?
+お気持ちだけいただきます。|Tôi xin nhận tấm lòng thôi ạ.
+今回はご遠慮させていただきます。|Lần này tôi xin phép từ chối ạ.
+お構いなく。|Xin đừng bận tâm vì tôi.
+お言葉ですが、それは違うと思います。|Xin lỗi, nhưng tôi nghĩ không phải thế.
+私の一存では決めかねます。|Một mình tôi thì không quyết được.
+もしご迷惑でなければ、お願いできますか。|Nếu không phiền thì nhờ anh được không ạ?
+お察しいただけると助かります。|Mong anh hiểu cho.
+力になれなくて、申し訳ない。|Xin lỗi vì không giúp được gì.
+お安いご用です。|Chuyện nhỏ ấy mà.
+貸し借りなしにしよう。|Coi như không ai nợ ai nhé.
+お礼と言っては何ですが、どうぞ。|Gọi là chút quà cảm ơn, mời anh.
+# Ăn uống
+お口に合うかわかりませんが、どうぞ。|Không biết có hợp khẩu vị không, mời bạn.
+この店は知る人ぞ知る名店だ。|Quán này ai sành mới biết.
+甘いものには目がない。|Tôi mê đồ ngọt lắm.
+見た目はともかく、味は確かだ。|Hình thức chưa bàn, vị thì ngon thật.
+脂っこいものは控えている。|Tôi đang bớt đồ dầu mỡ.
+旬の食材を使った料理が味わえる。|Ở đây được ăn món theo mùa.
+隠し味に味噌を入れてみた。|Tôi cho thêm chút miso làm vị bí mật.
+つまみ食いしたのは誰？|Ai ăn vụng đấy?
+値段もさることながら、量もすごい。|Giá đã tốt mà lượng cũng khủng.
+行列ができるだけのことはある。|Người ta xếp hàng cũng đáng.
+食べず嫌いはもったいないよ。|Chưa ăn đã chê thì phí lắm.
+二日酔いで頭が割れそうだ。|Say từ hôm qua, đầu đau như búa bổ.
+# Tiền bạc
+今月は赤字だ。|Tháng này âm tiền rồi.
+財布のひもが固い。|Tôi chi tiêu chặt lắm.
+衝動買いをしてしまった。|Tôi lỡ mua theo hứng mất rồi.
+安物買いの銭失いだったね。|Đúng là của rẻ của ôi nhỉ.
+無駄遣いは慎もう。|Bớt tiêu hoang đi thôi.
+貯金を切り崩して暮らしている。|Tôi đang sống bằng tiền tiết kiệm.
+老後に備えて、少しずつ貯めている。|Tôi để dành dần cho tuổi già.
+元が取れるまで使うつもりだ。|Tôi định dùng cho đáng tiền.
+割り勘にしましょう。|Mình chia đều tiền nhé.
+うまい話には裏がある。|Chuyện ngon ăn thường có gì đằng sau.
+ローンを組んで家を買った。|Tôi vay trả góp để mua nhà.
+金額の問題ではない。|Vấn đề không phải ở số tiền.
+# Sức khỏe
+体が資本だから、大事にしてね。|Sức khỏe là vốn quý, giữ gìn nhé.
+年のせいか、疲れやすくなった。|Chắc do tuổi tác, tôi dễ mệt hơn.
+働きすぎて体を壊しては本末転倒だ。|Làm quá đến ốm thì ngược đời rồi.
+熱っぽいので、早めに休みます。|Tôi thấy hơi sốt nên xin nghỉ sớm.
+ぎっくり腰で動けない。|Tôi bị sụn lưng, không cử động được.
+経過は良好です。|Tình hình hồi phục tốt.
+めまいがして、立っていられない。|Tôi chóng mặt, không đứng nổi.
+薬の副作用が心配です。|Tôi lo tác dụng phụ của thuốc.
+無理が祟って、寝込んでしまった。|Cố quá nên tôi ốm nằm liệt.
+季節の変わり目は体調を崩しやすい。|Lúc giao mùa dễ ốm lắm.
+規則正しい生活を心がけている。|Tôi cố sống điều độ.
+気のせいか、少し痩せた？|Không biết có phải tưởng tượng không, bạn gầy đi à?
+# Đi lại, du lịch
+思いつきで旅に出た。|Tôi nổi hứng xách balô lên đường.
+計画倒れに終わってしまった。|Rốt cuộc kế hoạch chỉ nằm trên giấy.
+地元の人しか知らない穴場です。|Đây là chỗ chỉ dân địa phương mới biết.
+あいにくの天気で、景色が見えなかった。|Trời xấu nên không ngắm được cảnh.
+乗り継ぎの時間に余裕がない。|Thời gian nối chuyến gấp lắm.
+運転を見合わせております。|Tàu hiện đang tạm ngừng chạy.
+お忘れ物のないようご注意ください。|Quý khách chú ý đừng để quên đồ.
+人混みは苦手なので、平日に行く。|Tôi ngại đông người nên đi ngày thường.
+足を延ばして、隣の町まで行った。|Tôi đi xa thêm, sang tận thị trấn bên.
+旅は道連れ、世は情け。|Đi đường cần bạn, ở đời cần tình.
+絶景を前に、疲れも吹き飛んだ。|Trước cảnh tuyệt đẹp, mệt mỏi bay sạch.
+時差ぼけがまだ治らない。|Tôi vẫn chưa hết lệch múi giờ.
+# Học và làm
+三日坊主で終わらないようにしたい。|Tôi không muốn được ba bữa rồi bỏ.
+試行錯誤を重ねて、やっと完成した。|Thử sai mãi, cuối cùng cũng xong.
+一夜漬けでは身につかない。|Học nhồi một đêm thì không ngấm.
+基本をおろそかにしてはいけない。|Không được lơ là căn bản.
+集中力が途切れてしまった。|Tôi mất tập trung rồi.
+頭が真っ白になった。|Đầu tôi trống rỗng.
+彼の上達ぶりには目を見張る。|Anh ấy tiến bộ đáng kinh ngạc.
+独学で身につけたとは驚きだ。|Tự học mà được vậy, đáng nể thật.
+自分なりに工夫してみた。|Tôi thử cải tiến theo cách của mình.
+壁にぶつかったときこそ、成長できる。|Chính lúc gặp khó mới lớn lên được.
+締め切り間際になって慌てる。|Sát hạn chót mới cuống lên.
+言葉の壁を感じることがある。|Đôi khi tôi thấy rào cản ngôn ngữ.
+覚えが早いね。|Bạn học nhanh thật.
+やり方次第でどうにでもなる。|Tùy cách làm mà được hết.
+初心を忘れないようにしたい。|Tôi muốn giữ tinh thần ban đầu.
+学ぶことに終わりはない。|Học thì không có điểm dừng.
+# Rắc rối
+話が違うじゃないですか。|Khác với lúc trước nói mà.
+責任の所在をはっきりさせてください。|Hãy làm rõ ai chịu trách nhiệm.
+言い訳はもう聞き飽きた。|Tôi nghe viện cớ chán rồi.
+そこを何とかお願いできませんか。|Xin anh cố giúp cho được không?
+今さら言われても困ります。|Giờ mới nói thì khó cho tôi quá.
+とんだ勘違いをしていました。|Tôi hiểu lầm to rồi.
+見て見ぬふりはできない。|Tôi không thể làm ngơ được.
+泣き寝入りするつもりはない。|Tôi không định ngậm đắng nuốt cay.
+事を荒立てたくない。|Tôi không muốn làm to chuyện.
+お互い水に流そう。|Hai bên bỏ qua cho nhau đi.
+自業自得だよ。|Tự làm tự chịu thôi.
+取り返しのつかないことをしてしまった。|Tôi làm chuyện không cứu vãn được rồi.
+火に油を注ぐようなものだ。|Khác nào đổ thêm dầu vào lửa.
+原因を突き止めなければならない。|Phải tìm cho ra nguyên nhân.
+被害が広がらないうちに止めよう。|Chặn lại trước khi thiệt hại lan rộng.
+一難去ってまた一難だ。|Hết nạn này đến nạn khác.
+# Tin tức, xã hội
+少子高齢化は深刻な問題だ。|Già hóa dân số là vấn đề nghiêm trọng.
+景気は回復の兆しを見せている。|Kinh tế có dấu hiệu hồi phục.
+その報道は事実に反します。|Bản tin đó sai sự thật.
+情報をうのみにしないほうがいい。|Đừng tin ngay mọi thông tin.
+値上げの波が押し寄せている。|Làn sóng tăng giá đang ập đến.
+若者の間で流行っているらしい。|Nghe nói đang thịnh trong giới trẻ.
+便利になった反面、失ったものも多い。|Tiện hơn nhưng cũng mất đi nhiều thứ.
+環境への配慮が欠かせない。|Không thể thiếu ý thức về môi trường.
+時代の流れには逆らえない。|Không cưỡng lại được dòng thời đại.
+その制度は形だけになっている。|Chế độ đó giờ chỉ còn hình thức.
+技術の進歩には目を見張るものがある。|Công nghệ tiến bộ thật đáng kinh ngạc.
+多様な価値観を認め合う社会にしたい。|Tôi muốn một xã hội tôn trọng nhiều cách nghĩ.
+避難場所を確認しておいてください。|Hãy xem trước chỗ sơ tán.
+備えあれば憂いなし。|Có chuẩn bị thì khỏi lo.
+# Quyết định, dự định
+思い立ったが吉日だよ。|Đã nghĩ ra thì làm luôn đi.
+腹をくくるしかない。|Chỉ còn cách quyết liều thôi.
+迷った末に、断ることにした。|Phân vân mãi, tôi quyết từ chối.
+背に腹は代えられない。|Cực chẳng đã thôi.
+乗りかかった船だから、最後までやるよ。|Đã lỡ lên thuyền thì làm đến cùng.
+当面は様子を見ることにする。|Trước mắt tôi cứ xem tình hình đã.
+二の足を踏んでいる場合ではない。|Không phải lúc chần chừ.
+引き際が肝心だ。|Biết dừng đúng lúc mới quan trọng.
+万が一に備えておこう。|Phòng khi bất trắc nhé.
+石の上にも三年だ。|Kiên trì rồi sẽ có kết quả.
+行き当たりばったりでは困る。|Làm tới đâu hay tới đó thì không ổn.
+二兎を追う者は一兎をも得ず。|Bắt cá hai tay, tuột ngay cả cặp.
+選択肢は多いに越したことはない。|Càng nhiều lựa chọn càng tốt.
+先のことは誰にもわからない。|Chuyện mai sau chẳng ai biết.
+自分の気持ちに正直でいたい。|Tôi muốn sống thật với lòng mình.
+やらずに後悔するより、やって後悔したい。|Thà làm rồi hối hận còn hơn không làm.
+# Khen và đáp lại
+さすが、目の付け所が違いますね。|Quả nhiên bạn nhìn ra điểm khác người.
+お見事です。|Tuyệt vời.
+私などまだまだです。|Tôi còn kém lắm ạ.
+買いかぶりすぎですよ。|Bạn đánh giá tôi cao quá rồi.
+お世辞でもうれしいです。|Dù là khách sáo tôi cũng vui.
+非の打ち所がない。|Không chê vào đâu được.
+足元にも及びません。|Tôi còn thua xa ạ.
+彼の右に出る者はいない。|Không ai hơn được anh ấy.
+ひとえに皆様のおかげです。|Tất cả là nhờ mọi người ạ.
+期待以上の出来栄えだ。|Làm tốt hơn mong đợi.
+センスがいいね。|Bạn có gu đấy.
+今後のご活躍をお祈りしております。|Chúc anh sau này thành công.
+# Lễ nghĩa
+ご無沙汰しております。|Đã lâu không liên lạc với anh ạ.
+その節は大変お世話になりました。|Dạo đó tôi được anh giúp nhiều quá.
+末永くお幸せに。|Chúc hai bạn hạnh phúc dài lâu.
+心よりお悔やみ申し上げます。|Tôi xin thành thật chia buồn.
+つまらないものですが、どうぞ。|Chút quà mọn, xin nhận cho ạ.
+お元気そうで何よりです。|Thấy anh khỏe là tôi mừng rồi.
+お変わりありませんか。|Anh vẫn khỏe như trước chứ ạ?
+本日はお招きいただき、ありがとうございます。|Cảm ơn anh hôm nay đã mời tôi.
+お名残惜しいですが、これで失礼します。|Tiếc quá nhưng tôi xin phép về đây ạ.
+どうぞお楽になさってください。|Xin cứ tự nhiên ạ.
+お足元の悪い中、ありがとうございます。|Cảm ơn anh đã đến dù trời đường xấu.
+ご自愛ください。|Mong anh giữ gìn sức khỏe.
+# Nhà cửa, giấy tờ
+申請の手続きが思いのほか煩雑だった。|Thủ tục xin rắc rối hơn tôi tưởng.
+書類に不備があると言われました。|Người ta bảo giấy tờ của tôi còn thiếu.
+契約を更新するかどうか迷っている。|Tôi đang phân vân có gia hạn hợp đồng không.
+家賃の割に日当たりがいい。|So với tiền thuê thì phòng khá nhiều nắng.
+敷金は戻ってきますか。|Tiền đặt cọc có được trả lại không?
+代理の者でも受け取れますか。|Người khác nhận thay được không?
+窓口が混み合っております。|Quầy đang rất đông ạ.
+有効期限が切れていますよ。|Cái này hết hạn rồi đấy.
+控えを取っておいてください。|Bạn giữ lại một bản nhé.
+お手元の番号をお知らせください。|Xin cho biết số quý khách đang cầm.
+雨漏りがするので、見ていただけますか。|Nhà bị dột, anh xem giúp được không ạ?
+引っ越しの見積もりをお願いします。|Cho tôi xin báo giá chuyển nhà.
+# Máy móc, mạng
+動作が重くて、仕事にならない。|Máy chạy ì ạch, chẳng làm được gì.
+再起動したら直りました。|Khởi động lại là được rồi ạ.
+データが全部飛んでしまった。|Dữ liệu mất sạch rồi.
+こまめに保存しておくべきだった。|Đáng lẽ tôi phải lưu thường xuyên.
+個人情報の扱いには気をつけて。|Cẩn thận với thông tin cá nhân nhé.
+既読がついたのに、返事が来ない。|Đã xem rồi mà không thấy trả lời.
+通知を切っておくと、集中できるよ。|Tắt thông báo đi thì tập trung hơn.
+怪しいリンクは開かないように。|Đừng mở đường dẫn lạ nhé.
+説明書どおりにやったのに、動かない。|Làm đúng hướng dẫn mà nó không chạy.
+機械には疎いので、教えてください。|Tôi mù máy móc, chỉ tôi với.
+# Tình cảm
+末っ子なので、甘やかされて育った。|Tôi là con út nên được chiều từ bé.
+親のありがたみが身にしみる。|Giờ tôi mới thấm công cha mẹ.
+一目惚れだったんです。|Tôi yêu từ cái nhìn đầu tiên.
+付かず離れずの関係がちょうどいい。|Không gần quá không xa quá là vừa đẹp.
+すれ違いが続いて、別れることになった。|Cứ lệch nhau mãi nên chúng tôi chia tay.
+仲直りのきっかけがつかめない。|Tôi chưa tìm được dịp làm lành.
+言葉にしないと伝わらないよ。|Không nói ra thì người ta không biết đâu.
+遠距離でもうまくやっています。|Yêu xa nhưng chúng tôi vẫn ổn.
+彼とは気心が知れている。|Tôi với anh ấy hiểu nhau lắm.
+喧嘩するほど仲がいいと言うからね。|Người ta bảo thân mới hay cãi nhau mà.
+# Thời gian
+時間が経つのは早いものだ。|Thời gian trôi nhanh thật.
+約束の時間をとっくに過ぎている。|Quá giờ hẹn từ lâu rồi.
+間一髪で間に合った。|Suýt soát thì kịp.
+ぎりぎりまで粘ってみよう。|Cố đến phút chót xem sao.
+暇を持て余している。|Tôi rảnh đến phát chán.
+気がつけば、もう年末だ。|Ngoảnh đi ngoảnh lại đã cuối năm.
+善は急げと言うし、今すぐ始めよう。|Việc tốt chớ chần chừ, bắt đầu luôn đi.
+時間を割いていただき、感謝します。|Cảm ơn anh đã dành thời gian.
+もう少し早く言ってくれれば間に合ったのに。|Bạn nói sớm hơn chút thì đã kịp.
+待ちくたびれたよ。|Tôi đợi mỏi cả người rồi.
+# Thời tiết
+蒸し暑くて、寝苦しい夜が続く。|Mấy đêm liền oi bức khó ngủ.
+雲行きが怪しくなってきた。|Trời có vẻ sắp chuyển xấu.
+土砂降りで、びしょ濡れになった。|Mưa như trút, tôi ướt sũng.
+ようやく春めいてきましたね。|Cuối cùng cũng có hơi xuân rồi nhỉ.
+木枯らしが身にしみる季節になった。|Đã đến mùa gió lạnh cắt da.
+暑さ寒さも彼岸までだね。|Nóng lạnh rồi cũng dịu dần thôi nhỉ.
+降ったりやんだりで、はっきりしない天気だ。|Trời lúc mưa lúc tạnh, ẩm ương quá.
+日が暮れるのが早くなった。|Trời tối sớm hơn rồi.
+# Sở thích
+音楽にはちょっとうるさいんです。|Về âm nhạc thì tôi hơi khó tính.
+最近、山登りにはまっている。|Dạo này tôi mê leo núi.
+下手の横好きで、絵を描いています。|Vẽ dở nhưng tôi thích nên cứ vẽ.
+続きが気になって、一気に読んだ。|Tò mò đoạn sau nên tôi đọc một mạch.
+結末は言わないで、楽しみが減るから。|Đừng kể đoạn kết, mất hay đấy.
+あの映画は期待外れだった。|Phim đó không được như mong đợi.
+彼の演技は真に迫っていた。|Anh ấy diễn như thật.
+気晴らしに散歩でもしようか。|Đi dạo cho khuây khỏa không?
+趣味が高じて、店を開いた。|Mê quá nên tôi mở luôn cửa hàng.
+素人にしては上出来だよ。|Dân nghiệp dư mà thế là giỏi rồi.
+# Phỏng vấn, xin việc
+御社を志望した理由を申し上げます。|Tôi xin trình bày lý do chọn quý công ty.
+前職では営業を担当しておりました。|Ở công ty cũ tôi phụ trách kinh doanh.
+即戦力になれるよう努めます。|Tôi sẽ cố để làm được việc ngay.
+長所は粘り強いところです。|Điểm mạnh của tôi là kiên trì.
+短所は心配性なところです。|Điểm yếu của tôi là hay lo.
+残業は月にどのくらいありますか。|Mỗi tháng làm thêm khoảng bao nhiêu ạ?
+いつから勤務できますか。|Khi nào bạn đi làm được?
+経験を生かせる仕事がしたいです。|Tôi muốn làm việc dùng được kinh nghiệm của mình.
+結果は一週間以内にお知らせします。|Trong một tuần chúng tôi sẽ báo kết quả.
+内定をいただきました。|Tôi được nhận vào làm rồi ạ.
+採用を見送ることになりました。|Rất tiếc chúng tôi chưa thể nhận bạn.
+何か質問はございますか。|Bạn có câu hỏi nào không ạ?
+# Câu người Nhật hay nói
+備え付けのものはご自由にお使いください。|Đồ có sẵn, xin cứ tự nhiên dùng ạ.
+塵も積もれば山となる。|Tích tiểu thành đại.
+百聞は一見に如かず。|Trăm nghe không bằng một thấy.
+猿も木から落ちる。|Giỏi mấy cũng có lúc sai.
+聞くは一時の恥、聞かぬは一生の恥。|Hỏi thì ngượng một lúc, không hỏi thì dốt cả đời.
+人は見かけによらない。|Đừng trông mặt mà bắt hình dong.
+終わりよければすべてよし。|Kết thúc tốt là tốt cả.
+郷に入っては郷に従え。|Nhập gia tùy tục.
+類は友を呼ぶ。|Ngưu tầm ngưu, mã tầm mã.
+失敗は成功のもと。|Thất bại là mẹ thành công.
+好きこそ物の上手なれ。|Có thích thì mới giỏi.
+後悔先に立たず。|Hối hận thì đã muộn.
+笑う門には福来たる。|Nhà nào hay cười thì phúc đến.
+時は金なり。|Thời gian là vàng.
+灯台下暗し。|Dưới chân đèn thường tối.
+井の中の蛙大海を知らず。|Ếch ngồi đáy giếng.
+能ある鷹は爪を隠す。|Người giỏi không khoe tài.
+口は災いの元。|Họa từ miệng mà ra.
+早起きは三文の徳。|Dậy sớm có lợi.
+噂をすれば影がさす。|Nhắc ai là người đó đến.
+千里の道も一歩から。|Đường ngàn dặm bắt đầu từ một bước.
+楽あれば苦あり。|Có sướng thì có khổ.

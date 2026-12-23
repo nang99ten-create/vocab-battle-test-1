@@ -55,3 +55,19 @@
 我喜欢看电影。|Tôi thích xem phim.
 你会做饭吗？|Bạn biết nấu ăn không?
 我爱你。|Tôi yêu bạn.
+# Ở nhà
+我回来了。|Con về rồi.
+妈妈，我饿了。|Mẹ ơi, con đói rồi.
+我去睡觉了。|Tôi đi ngủ đây.
+晚安！|Chúc ngủ ngon!
+爸爸不在家。|Bố không có nhà.
+你在做什么？|Bạn đang làm gì đấy?
+我在看书。|Tôi đang đọc sách.
+# Nói về mình
+我家有四口人。|Nhà tôi có bốn người.
+我喜欢吃水果。|Tôi thích ăn hoa quả.
+我不会开车。|Tôi không biết lái xe.
+我住在河内。|Tôi sống ở Hà Nội.
+今天我很忙。|Hôm nay tôi rất bận.
+我的老师是中国人。|Thầy của tôi là người Trung Quốc.
+星期天我休息。|Chủ nhật tôi nghỉ.

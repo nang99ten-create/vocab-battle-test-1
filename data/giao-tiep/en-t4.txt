@@ -35,3 +35,80 @@ I'm fed up with this traffic.|Tôi chán ngấy cảnh kẹt xe này.
 It's worth every penny.|Đáng đồng tiền lắm.
 I wish I had more time.|Ước gì tôi có thêm thời gian.
 Sooner or later, you'll find out.|Sớm muộn gì bạn cũng biết.
+# Trò chuyện
+I'm looking forward to the holidays.|Tôi đang mong đến kỳ nghỉ.
+How did it go?|Mọi chuyện thế nào rồi?
+I'll keep my fingers crossed.|Tôi sẽ cầu may cho bạn.
+That's none of my business.|Đó không phải việc của tôi.
+It depends on the situation.|Còn tùy tình hình.
+You must be joking.|Chắc bạn đùa.
+I've heard a lot about you.|Tôi nghe nói nhiều về bạn.
+What brings you here?|Bạn đến đây có việc gì?
+It's a small world.|Trái đất tròn thật.
+Let's change the subject.|Đổi chủ đề đi.
+I'll let you know as soon as possible.|Tôi sẽ báo bạn sớm nhất có thể.
+# Ở văn phòng
+The printer is out of paper.|Máy in hết giấy rồi.
+Could you proofread this report?|Bạn đọc soát báo cáo này giúp tôi được không?
+I'll forward you the email.|Tôi sẽ chuyển tiếp email cho bạn.
+She's on a business trip this week.|Tuần này cô ấy đi công tác.
+He's in a meeting right now.|Anh ấy đang họp.
+Can I leave early today?|Hôm nay tôi về sớm được không?
+I'm working from home tomorrow.|Mai tôi làm việc ở nhà.
+We're short on staff.|Chúng tôi đang thiếu người.
+Who's responsible for this project?|Ai phụ trách dự án này?
+I've finished the first draft.|Tôi viết xong bản nháp đầu rồi.
+Please fill out this form.|Xin điền vào mẫu này.
+I need your signature here.|Tôi cần bạn ký vào đây.
+Let's take a short break.|Mình nghỉ một lát nhé.
+I'll be on vacation next week.|Tuần sau tôi nghỉ phép.
+# Điện thoại, thư
+May I ask who's calling?|Xin hỏi ai đang gọi ạ?
+Would you like to leave a message?|Anh có muốn để lại lời nhắn không?
+I'll put you through to the manager.|Tôi sẽ nối máy cho quản lý.
+Could you call back later?|Lát nữa anh gọi lại được không?
+Did you get my email?|Bạn nhận được email của tôi chưa?
+I'm sorry for the late reply.|Xin lỗi vì trả lời muộn.
+I'm calling about the job ad.|Tôi gọi về tin tuyển dụng.
+Let me write that down.|Để tôi ghi lại.
+Could you confirm the date?|Bạn xác nhận ngày giúp tôi được không?
+# Mua sắm, dịch vụ
+I'd like to exchange this for a larger size.|Tôi muốn đổi cái này lấy cỡ lớn hơn.
+Is delivery free?|Giao hàng có miễn phí không?
+It comes with a two-year warranty.|Hàng có bảo hành hai năm.
+The item is out of stock.|Món này hết hàng rồi.
+When will my order arrive?|Khi nào đơn hàng của tôi đến?
+I was charged twice.|Tôi bị tính tiền hai lần.
+Can you give me a discount?|Giảm giá cho tôi được không?
+I'm calling to cancel my order.|Tôi gọi để hủy đơn hàng.
+It stopped working after a week.|Dùng một tuần thì nó hỏng.
+# Đi lại, khách sạn
+My flight was canceled.|Chuyến bay của tôi bị hủy.
+Could I have a late checkout?|Tôi trả phòng muộn được không?
+There's no hot water in my room.|Phòng tôi không có nước nóng.
+I'd like to rent a car for three days.|Tôi muốn thuê xe ba ngày.
+Is there a shuttle to the hotel?|Có xe đưa đón về khách sạn không?
+How far is it from here?|Từ đây đến đó bao xa?
+The road is under construction.|Đường đang thi công.
+You'd better take the subway.|Bạn nên đi tàu điện ngầm.
+I left my bag on the train.|Tôi để quên túi trên tàu.
+# Lời khuyên
+If I were you, I'd wait.|Nếu là bạn thì tôi sẽ đợi.
+You might want to double-check it.|Bạn nên kiểm tra lại.
+Why don't you ask for help?|Sao bạn không nhờ giúp?
+Don't be so hard on yourself.|Đừng khắt khe với mình quá.
+It's worth a try.|Đáng để thử.
+Practice makes perfect.|Có công mài sắt có ngày nên kim.
+You'll get used to it.|Rồi bạn sẽ quen thôi.
+Let's look on the bright side.|Hãy nhìn vào mặt tốt.
+# Cảm xúc
+I'm so relieved to hear that.|Nghe vậy tôi nhẹ cả người.
+I can't stand the noise.|Tôi không chịu nổi tiếng ồn.
+I was really looking forward to it.|Tôi đã rất mong chờ nó.
+I'm worried about the results.|Tôi lo về kết quả.
+That's very kind of you.|Bạn tử tế quá.
+I regret not going with you.|Tôi tiếc là đã không đi với bạn.
+I was moved by his speech.|Bài nói của anh ấy làm tôi cảm động.
+It's driving me crazy.|Chuyện này làm tôi phát điên.
+I'm glad it worked out.|Mừng là mọi chuyện đã ổn.
+I owe you an apology.|Tôi nợ bạn một lời xin lỗi.

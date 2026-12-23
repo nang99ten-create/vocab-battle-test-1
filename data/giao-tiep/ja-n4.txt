@@ -63,3 +63,50 @@
 すぐに直します。|Tôi sửa ngay.
 電話が聞こえにくいです。|Điện thoại nghe không rõ.
 もう一度説明してもらえますか。|Bạn giải thích lại cho tôi được không?
+# Ở nhà
+もう起きる時間だよ。|Đến giờ dậy rồi đấy.
+電気がついたままだよ。|Đèn vẫn còn bật kìa.
+ごみを出しておいてくれる？|Đổ rác giúp tôi nhé?
+晩ご飯は何にしようか。|Tối nay ăn gì đây?
+部屋を片付けなさい。|Dọn phòng đi con.
+今日は早く寝たほうがいいよ。|Hôm nay nên ngủ sớm đi.
+お皿は私が洗うよ。|Để tôi rửa bát cho.
+傘を忘れないようにね。|Nhớ đừng quên ô nhé.
+お湯が沸いたよ。|Nước sôi rồi đấy.
+# Rủ bạn
+今度の日曜日、空いてる？|Chủ nhật tới bạn rảnh không?
+映画を見に行かない？|Đi xem phim không?
+いいね、行こう。|Hay đấy, đi thôi.
+ごめん、その日はちょっと。|Xin lỗi, hôm đó hơi kẹt.
+どこで待ち合わせる？|Hẹn gặp ở đâu?
+駅に着いたら電話して。|Đến ga thì gọi tôi nhé.
+少し遅れるかもしれない。|Có thể tôi sẽ đến muộn một chút.
+先に行ってて。|Bạn đi trước đi.
+楽しみにしてるよ。|Tôi mong lắm đấy.
+# Cảm nghĩ
+だんだん寒くなってきましたね。|Trời lạnh dần rồi nhỉ.
+この曲を聞くと元気が出ます。|Nghe bài này là tôi thấy khỏe hẳn ra.
+びっくりしました。|Tôi giật cả mình.
+とても残念です。|Tiếc quá.
+うまくいくといいですね。|Mong là mọi chuyện suôn sẻ.
+おかしいなあ。|Lạ nhỉ.
+もう少しで終わりそうです。|Sắp xong rồi.
+やっぱり家が一番だね。|Quả nhiên ở nhà là nhất.
+緊張して眠れませんでした。|Hồi hộp quá nên tôi không ngủ được.
+# Hỏi cách làm
+これはどうやって食べるんですか。|Món này ăn thế nào vậy?
+どれがおすすめですか。|Bạn khuyên chọn cái nào?
+何時までに行けばいいですか。|Tôi phải đến trước mấy giờ?
+ここに名前を書けばいいですか。|Tôi viết tên vào đây là được phải không?
+ほかの色はありますか。|Có màu khác không?
+どちらが近いですか。|Đằng nào gần hơn?
+もう一回やってみます。|Để tôi thử lại lần nữa.
+# Khi có chuyện
+電車に乗り遅れてしまいました。|Tôi lỡ mất chuyến tàu rồi.
+携帯の電池が切れそうです。|Điện thoại tôi sắp hết pin.
+パソコンが動かなくなりました。|Máy tính của tôi không chạy nữa.
+お腹が痛くなってきました。|Tôi bắt đầu đau bụng.
+けがはありませんか。|Bạn có bị thương không?
+心配しなくても大丈夫です。|Không cần lo, ổn cả thôi.
+気をつけて帰ってください。|Bạn về cẩn thận nhé.
+お大事にしてください。|Bạn giữ gìn sức khỏe nhé.

@@ -52,3 +52,47 @@
 真没想到！|Thật không ngờ!
 我有点儿紧张。|Tôi hơi hồi hộp.
 只要努力，就会有进步。|Chỉ cần cố gắng là sẽ tiến bộ.
+# Ở nhà
+你先洗澡吧，我还不困。|Bạn tắm trước đi, tôi chưa buồn ngủ.
+冰箱里什么都没有了。|Trong tủ lạnh chẳng còn gì cả.
+把灯关了吧。|Tắt đèn đi.
+你帮我把碗洗了，好吗？|Bạn rửa bát giúp tôi nhé?
+我忘了带钥匙。|Tôi quên mang chìa khóa.
+垃圾满了，该倒了。|Rác đầy rồi, phải đổ thôi.
+别玩手机了，快睡觉。|Đừng nghịch điện thoại nữa, ngủ mau.
+空调坏了，热死了。|Điều hòa hỏng rồi, nóng chết mất.
+# Mua sắm
+我可以试一下吗？|Tôi thử được không?
+这双鞋很适合你。|Đôi giày này rất hợp với bạn.
+能不能便宜一点儿？|Bớt chút được không?
+我再看看，谢谢。|Tôi xem thêm đã, cảm ơn.
+这个多少钱一斤？|Cái này bao nhiêu tiền một cân?
+这件衬衫有别的颜色吗？|Áo sơ mi này có màu khác không?
+# Thời tiết
+看样子要下雨了。|Xem ra sắp mưa rồi.
+今天比昨天冷多了。|Hôm nay lạnh hơn hôm qua nhiều.
+出门别忘了带伞。|Ra ngoài nhớ mang ô nhé.
+这里的冬天常常刮大风。|Mùa đông ở đây hay có gió to.
+天黑得越来越早了。|Trời tối ngày càng sớm.
+# Bạn bè
+好久没联系了，你还好吗？|Lâu rồi không liên lạc, bạn vẫn ổn chứ?
+我想介绍一个朋友给你认识。|Tôi muốn giới thiệu với bạn một người bạn.
+你跟以前一样，没变。|Bạn vẫn như trước, không thay đổi.
+有什么事就告诉我。|Có chuyện gì thì cứ nói với tôi.
+我们是从小一起长大的。|Chúng tôi lớn lên cùng nhau từ nhỏ.
+这是送给你的礼物。|Đây là quà tặng bạn.
+你猜我是谁？|Đoán xem tôi là ai?
+代我向你父母问好。|Cho tôi gửi lời hỏi thăm bố mẹ bạn.
+# Sở thích
+你平时喜欢做什么？|Bình thường bạn thích làm gì?
+我对音乐很感兴趣。|Tôi rất thích âm nhạc.
+我每天早上锻炼半个小时。|Sáng nào tôi cũng tập nửa tiếng.
+这部电影真有意思。|Phim này hay thật.
+我唱歌唱得不好。|Tôi hát không hay.
+你会弹什么乐器？|Bạn biết chơi nhạc cụ gì?
+# Hỏi và đáp
+我不太明白你的意思。|Tôi không hiểu ý bạn lắm.
+这个字怎么写？|Chữ này viết thế nào?
+你说慢一点儿，我听不清楚。|Bạn nói chậm thôi, tôi nghe không rõ.
+当然可以。|Tất nhiên là được.
+没问题，交给我吧。|Không vấn đề gì, cứ giao cho tôi.

@@ -83,3 +83,27 @@ Be careful!|Cẩn thận!
 Don't worry.|Đừng lo.
 I need a doctor.|Tôi cần bác sĩ.
 Call me later.|Gọi cho tôi sau nhé.
+# Ở nhà
+I'm home!|Tôi về rồi đây!
+Dinner is ready.|Cơm tối xong rồi.
+Where are my keys?|Chìa khóa của tôi đâu rồi?
+Please close the window.|Làm ơn đóng cửa sổ.
+I'm going to bed.|Tôi đi ngủ đây.
+Good night. Sleep well.|Chúc ngủ ngon.
+It's your turn to wash the dishes.|Đến lượt bạn rửa bát.
+Don't forget your umbrella.|Đừng quên ô nhé.
+# Nói về mình
+I have two brothers.|Tôi có hai anh em trai.
+I live with my parents.|Tôi sống cùng bố mẹ.
+I like cooking.|Tôi thích nấu ăn.
+I don't drink coffee.|Tôi không uống cà phê.
+I usually get up at six.|Tôi thường dậy lúc sáu giờ.
+I'm not good at singing.|Tôi hát không hay.
+My birthday is in May.|Sinh nhật tôi vào tháng Năm.
+I'm learning English.|Tôi đang học tiếng Anh.
+I want to visit Japan.|Tôi muốn đi thăm Nhật Bản.
+I was at home yesterday.|Hôm qua tôi ở nhà.
+# Khi có chuyện
+I'm lost. Can you help me?|Tôi bị lạc. Bạn giúp tôi được không?
+I lost my phone.|Tôi mất điện thoại rồi.
+Please call a doctor.|Làm ơn gọi bác sĩ.

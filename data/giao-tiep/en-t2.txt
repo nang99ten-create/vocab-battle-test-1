@@ -58,3 +58,60 @@ Good job!|Làm tốt lắm!
 Keep trying.|Cố gắng tiếp nhé.
 I made a mistake.|Tôi làm sai rồi.
 It won't happen again.|Chuyện đó sẽ không xảy ra nữa.
+# Ở nhà
+Can you take out the trash?|Bạn đổ rác giúp tôi được không?
+I'll do the laundry today.|Hôm nay tôi sẽ giặt đồ.
+We're out of milk.|Nhà hết sữa rồi.
+Turn off the lights before you leave.|Tắt đèn trước khi ra ngoài nhé.
+What's for dinner?|Tối nay ăn gì?
+The shower isn't working.|Vòi hoa sen không chạy.
+Let me help you with that.|Để tôi giúp bạn việc đó.
+Could you turn down the music?|Bạn vặn nhỏ nhạc được không?
+I'm just relaxing at home.|Tôi chỉ đang nghỉ ngơi ở nhà.
+Your room is a mess.|Phòng bạn bừa quá.
+# Cảm nghĩ
+That sounds great.|Nghe hay đấy.
+I'm so excited.|Tôi háo hức quá.
+I'm a little nervous.|Tôi hơi hồi hộp.
+What a surprise!|Bất ngờ thật!
+I had a long day.|Hôm nay tôi mệt cả ngày.
+I'm proud of you.|Tôi tự hào về bạn.
+Don't worry about it.|Đừng lo chuyện đó.
+It was easier than I thought.|Nó dễ hơn tôi nghĩ.
+I can't wait for the weekend.|Tôi mong đến cuối tuần quá.
+I miss my family.|Tôi nhớ gia đình.
+That's too bad.|Tiếc quá.
+You did a good job.|Bạn làm tốt lắm.
+# Mua sắm
+Can I try this on?|Tôi thử cái này được không?
+Do you have this in a smaller size?|Cái này có cỡ nhỏ hơn không?
+It's too expensive for me.|Với tôi thì đắt quá.
+Is this on sale?|Cái này có đang giảm giá không?
+I'm just looking, thank you.|Tôi chỉ xem thôi, cảm ơn.
+Where can I pay?|Tôi trả tiền ở đâu?
+I'd like a receipt, please.|Cho tôi xin hóa đơn.
+This one looks better.|Cái này trông đẹp hơn.
+Do you accept credit cards?|Ở đây có nhận thẻ tín dụng không?
+I bought it online.|Tôi mua nó trên mạng.
+# Điện thoại, mạng
+My battery is almost dead.|Điện thoại tôi sắp hết pin.
+What's the Wi-Fi password?|Mật khẩu Wi-Fi là gì?
+I'll text you later.|Lát nữa tôi nhắn cho bạn.
+Sorry, I missed your call.|Xin lỗi, tôi bị lỡ cuộc gọi của bạn.
+Can you hear me?|Bạn nghe tôi nói không?
+Please send me the address.|Gửi địa chỉ cho tôi nhé.
+The internet is slow today.|Hôm nay mạng chậm quá.
+Can I use your charger?|Tôi dùng sạc của bạn được không?
+# Thời tiết
+It looks like rain.|Trời có vẻ sắp mưa.
+It's getting colder.|Trời lạnh dần rồi.
+It's a beautiful day, isn't it?|Hôm nay trời đẹp nhỉ?
+Take a jacket with you.|Mang theo áo khoác nhé.
+I hope it stops raining soon.|Mong là trời mau tạnh mưa.
+# Học hành
+How do you spell that?|Từ đó đánh vần thế nào?
+What's the difference between these two words?|Hai từ này khác nhau chỗ nào?
+I forgot to do my homework.|Tôi quên làm bài tập rồi.
+I passed the test!|Tôi thi đỗ rồi!
+Could you explain it again?|Bạn giải thích lại được không?
+I practice English every day.|Ngày nào tôi cũng luyện tiếng Anh.

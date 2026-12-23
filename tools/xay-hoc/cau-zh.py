@@ -11,9 +11,13 @@ THEM = ['阿南', '越南', '要不要', '网速', '不胜感激', '恕我直言
 RIENG = {'要不要': 'yàobuyào', '想不起来': 'xiǎngbuqǐlái', '说得对': 'shuōdeduì', '想一想': 'xiǎngyixiǎng', '阿南': 'Ānán', '越南': 'Yuènán', '不胜感激': 'búshènggǎnjī', '己所不欲': 'jǐsuǒbúyù', '事儿': 'shìr', '点儿': 'diǎnr', '空儿': 'kòngr'}
 for w in THEM: jieba.add_word(w, 900000)
 RIENG.update({'看看': 'kànkan', '试试': 'shìshi', '想想': 'xiǎngxiang', '慢慢': 'mànmàn', '恨不得': 'hènbude', '归根到底': 'guīgēndàodǐ', '多此一举': 'duōcǐyìjǔ', '忍不住': 'rěnbuzhù', '此一时': 'cǐyìshí', '彼一时': 'bǐyìshí', '豆腐心': 'dòufuxīn', '这话': 'zhèhuà', '卖关子': 'màiguānzi'})
+TACH = {'没变': 1, '没来': 1, '没好': 1, '没写': 1, '没处': 1, '积了': 1, '天塌': 1, '一盒': 1, '熬过': 1, '遇事': 1, '我持': 1, '我情': 1, '长一智': 1, '送君': 1, '终须': 1, '今日毕': 2, '盏灯': 1, '不着': 0, '有话直说': 2, '欺软怕硬': 0}      # cụm phải tách sau chữ thứ mấy
+RIENG.update({'不着': 'bùzháo', '过得': 'guòde', '长得': 'zhǎngde', '没劲儿': 'méijìnr', '优缺点': 'yōuquēdiǎn', '人不可貌相': 'rénbùkěmàoxiàng', '有话直说': 'yǒuhuàzhíshuō', '欺软怕硬': 'qīruǎnpàyìng', '情何以堪': 'qínghéyǐkān', '吃一堑': 'chīyíqiàn', '八字还没一撇': 'bāzìháiméiyīpiě', '何足挂齿': 'hézúguàchǐ', '色香味': 'sèxiāngwèi', '学无止境': 'xuéwúzhǐjìng', '瑞雪兆丰年': 'ruìxuězhàofēngnián', '此话怎讲': 'cǐhuàzěnjiǎng', '仁者见仁': 'rénzhějiànrén', '智者见智': 'zhìzhějiànzhì', '祸从口出': 'huòcóngkǒuchū', '病从口入': 'bìngcóngkǒurù', '不入虎穴': 'bùrùhǔxué', '焉得虎子': 'yāndéhǔzǐ', '冤有头': 'yuānyǒutóu', '债有主': 'zhàiyǒuzhǔ', '一寸光阴一寸金': 'yícùnguāngyīnyícùnjīn', '入口即化': 'rùkǒujíhuà', '肥而不腻': 'féiérbúnì', '手把手': 'shǒubǎshǒu'})
+for w in RIENG: jieba.add_word(w, 900000)
 CV = {x['s'] for x in json.load(open('/tmp/dl/xue-hanzi/public/data/dictionary.json', encoding='utf8')) if x.get('vi')}      # CVDICT
 BIET = set(V) | set(THEM) | set(RIENG) | {x for x in CV if len(x) > 1}
 def che(t):                                              # cụm chưa có trong kho: chẻ thành các từ có trong kho, từ dài trước
+    if TACH.get(t): return che(t[:TACH[t]]) + che(t[TACH[t]:])
     if len(t) == 1 or t in BIET: return [t]
     o, i = [], 0
     while i < len(t):
@@ -29,6 +33,14 @@ def cat(s):
         r = RIENG.get(t) or (V[t] if t in V and len(t) > 1 else r)
         if t == '得': r = 'de'
         if t == '长' and '多长' in s: r = 'cháng'
+        if t == '长' and ('长痛' in s): r = 'cháng'
+        if t == '长' and '长一智' in s: r = 'zhǎng'
+        if t == '没': r = 'méi'
+        if t == '都': r = 'dōu'
+        if t == '教' and '教' in s: r = 'jiāo'
+        if t == '弹': r = 'tán'
+        if t == '干' and '先干' in s: r = 'gān'
+        if t == '倒' and '就倒' in s: r = 'dǎo'
         if t == '尽' and '尽最大' in s: r = 'jìn'
         o.append([t, r.replace(' ', '')])
     return o

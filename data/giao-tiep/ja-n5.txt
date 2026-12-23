@@ -97,3 +97,20 @@
 助けてください。|Cứu tôi với.
 気をつけてください。|Hãy cẩn thận nhé.
 お大事に。|Chúc bạn mau khỏe.
+# Ở nhà
+ただいま。|Con về rồi đây.
+おかえりなさい。|Mừng con về.
+いってきます。|Con đi đây.
+いってらっしゃい。|Đi cẩn thận nhé.
+おふろに入ります。|Tôi đi tắm đây.
+テレビを消してください。|Tắt tivi giúp tôi.
+窓を開けてもいいですか。|Tôi mở cửa sổ được không?
+鍵はどこですか。|Chìa khóa ở đâu nhỉ?
+# Nói về mình
+犬が好きです。|Tôi thích chó.
+兄が二人います。|Tôi có hai anh trai.
+日本の音楽をよく聞きます。|Tôi hay nghe nhạc Nhật.
+料理が下手です。|Tôi nấu ăn dở lắm.
+朝は何も食べません。|Buổi sáng tôi không ăn gì cả.
+夏休みに海へ行きました。|Kỳ nghỉ hè tôi đã đi biển.
+来年、日本へ行きたいです。|Năm sau tôi muốn đi Nhật.

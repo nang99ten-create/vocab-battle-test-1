@@ -49,3 +49,17 @@
 我每天学习汉语。|Ngày nào tôi cũng học tiếng Trung.
 给我打电话吧。|Gọi điện cho tôi nhé.
 我准备好了。|Tôi chuẩn bị xong rồi.
+# Ở nhà
+快起床，要迟到了！|Dậy mau, sắp muộn rồi!
+外面很冷，多穿点儿衣服。|Ngoài trời lạnh, mặc thêm áo vào.
+你看见我的手机了吗？|Bạn có thấy điện thoại của tôi không?
+房间太热了，开门吧。|Phòng nóng quá, mở cửa đi.
+我正在洗衣服。|Tôi đang giặt quần áo.
+晚饭已经准备好了。|Cơm tối chuẩn bị xong rồi.
+早点儿睡吧。|Ngủ sớm đi.
+# Rủ bạn
+周末一起去跑步吧。|Cuối tuần cùng đi chạy bộ đi.
+我可能晚到十分钟。|Có thể tôi đến muộn mười phút.
+你到了给我打电话。|Bạn đến thì gọi cho tôi.
+下次我请你吃饭。|Lần sau tôi mời bạn ăn cơm.
+我们在学校门口见。|Gặp nhau ở cổng trường nhé.
