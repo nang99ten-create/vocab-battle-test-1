@@ -317,3 +317,7 @@ ja|鹿|しか|con hươu
 ja|故に|ゆえに|vì vậy
 zh|得了|dé le|được (điểm)
 zh|结了|jiē le|ra (quả)
+zh|喝杯|hē bēi|uống một cốc
+zh|应少|yīng shǎo|nên ít
+zh|磨成|mó chéng|nghiền thành
+zh|前人栽树|qiánrén zāi shù|người trước trồng cây
