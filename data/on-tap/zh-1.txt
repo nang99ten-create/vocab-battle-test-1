@@ -148,3 +148,191 @@
 这些[zhèxiē] 书[shū] 都[dōu] 是[shì] 新[xīn] 的[de] 。|Những quyển sách này đều mới.
 我[wǒ] 没[méi] 看见[kànjiàn] 你[nǐ] 的[de] 包[bāo] 。|Tôi không thấy túi của bạn.
 那[nà] 是[shì] 什么[shénme] ？|Kia là cái gì?
+#4 Câu có ngữ pháp
+我[wǒ] 不[bù] 喝茶[hēchá] 。|Tôi không uống trà.
+学校[xuéxiào] 后边[hòubiān] 是[shì] 医院[yīyuàn] 。|Phía sau trường là bệnh viện.
+他[tā] 睡觉[shuìjiào] 呢[ne] 。|Anh ấy đang ngủ đấy.
+你[nǐ] 是[shì] 学生[xuéshēng] 吗[ma] ？|Bạn là học sinh à?
+你[nǐ] 喜欢[xǐhuan] 吃[chī] 什么[shénme] ？|Bạn thích ăn gì?
+那个[nàge] 人[rén] 是[shì] 谁[shuí] ？|Người kia là ai?
+他[tā] 是[shì] 我[wǒ] 的[de] 老师[lǎoshī] 。|Anh ấy là thầy giáo của tôi.
+我[wǒ] 的[de] 书[shū] 呢[ne] ？|Sách của tôi đâu rồi?
+他[tā] 在[zài] 看电视[kàndiànshì] 。|Anh ấy đang xem tivi.
+我[wǒ] 也[yě] 喜欢[xǐhuan] 猫[māo] 。|Tôi cũng thích mèo.
+这[zhè] 是[shì] 我[wǒ] 的[de] 手机[shǒujī] 。|Đây là điện thoại của tôi.
+#4 Câu với từ vựng
+我[wǒ] 很[hěn] 好[hǎo] 。|Tôi khỏe.
+我[wǒ] 叫[jiào] 阿南[Ānán] 。|Tôi tên là Nam.
+我[wǒ] 是[shì] 学生[xuéshēng] 。|Tôi là học sinh.
+他[tā] 是[shì] 谁[shuí] ？|Anh ấy là ai?
+你[nǐ] 今年[jīnnián] 多大[duōdà] ？|Bạn năm nay bao nhiêu tuổi?
+我[wǒ] 不[bù] 知道[zhīdào] 。|Tôi không biết.
+这[zhè] 是[shì] 什么[shénme] ？|Đây là cái gì?
+我[wǒ] 不想[bùxiǎng] 吃[chī] 。|Tôi không muốn ăn.
+太[tài] 贵[guì] 了[le] ！|Đắt quá!
+我[wǒ] 要[yào] 这个[zhège] 。|Tôi lấy cái này.
+我[wǒ] 不要[búyào] ， 谢谢[xièxie] 。|Tôi không cần, cảm ơn.
+今天[jīntiān] 星期[xīngqī] 几[jǐ] ？|Hôm nay thứ mấy?
+洗手间[xǐshǒujiān] 在[zài] 哪儿[nǎr] ？|Nhà vệ sinh ở đâu?
+你[nǐ] 在[zài] 哪儿[nǎr] ？|Bạn đang ở đâu?
+我[wǒ] 在[zài] 家[jiā] 。|Tôi ở nhà.
+你[nǐ] 去[qù] 哪儿[nǎr] ？|Bạn đi đâu đấy?
+我[wǒ] 去[qù] 学校[xuéxiào] 。|Tôi đi học.
+我[wǒ] 爱[ài] 你[nǐ] 。|Tôi yêu bạn.
+他[tā] 是[shì] 我[wǒ] 朋友[péngyou] 。|Anh ấy là bạn tôi.
+请[qǐng] 说[shuō] 慢[màn] 一点儿[yìdiǎnr] 。|Xin nói chậm một chút.
+这个[zhège] 字[zì] 怎么[zěnme] 读[dú] ？|Chữ này đọc thế nào?
+你[nǐ] 想[xiǎng] 吃[chī] 什么[shénme] ？|Bạn muốn ăn gì?
+我[wǒ] 想[xiǎng] 喝[hē] 水[shuǐ] 。|Tôi muốn uống nước.
+我[wǒ] 要[yào] 一杯[yībēi] 茶[chá] 。|Cho tôi một ly trà.
+有没有[yǒuméiyǒu] 大[dà] 一点儿[yìdiǎnr] 的[de] ？|Có cái nào lớn hơn chút không?
+你[nǐ] 会[huì] 做饭[zuòfàn] 吗[ma] ？|Bạn biết nấu ăn không?
+有些[yǒuxiē] 书[shū] 很[hěn] 贵[guì] 。|Có một số quyển sách rất đắt.
+孩子[háizi] 想[xiǎng] 吃[chī] 冰激凌[bīngjīlíng] 。|Đứa trẻ muốn ăn kem.
+明天[míngtiān] 是[shì] 星期天[xīngqītiān] 。|Ngày mai là Chủ nhật.
+我[wǒ] 儿子[érzi] 上[shàng] 小学[xiǎoxué] 。|Con trai tôi học tiểu học.
+爸爸[bàba] 喜欢[xǐhuan] 喝[hē] 绿茶[lǜchá] 。|Bố thích uống trà xanh.
+门票[ménpiào] 多少[duōshao] 钱[qián] ？|Vé vào cửa bao nhiêu tiền?
+我[wǒ] 会[huì] 说[shuō] 一点儿[yìdiǎnr] 汉语[Hànyǔ] 。|Tôi biết nói một chút tiếng Trung.
+我[wǒ] 弟弟[dìdi] 上[shàng] 中学[zhōngxué] 。|Em trai tôi học trung học.
+#5 Câu có ngữ pháp
+我们[wǒmen] 都[dōu] 是[shì] 学生[xuéshēng] 。|Chúng tôi đều là học sinh.
+我[wǒ] 有[yǒu] 两个[liǎnggè] 姐姐[jiějie] 。|Tôi có hai chị gái.
+我[wǒ] 很[hěn] 好[hǎo] ， 你[nǐ] 呢[ne] ？|Tôi khỏe, còn bạn?
+我[wǒ] 昨天[zuótiān] 没[méi] 上班[shàngbān] 。|Hôm qua tôi không đi làm.
+今天[jīntiān] 非常[fēicháng] 热[rè] 。|Hôm nay cực kỳ nóng.
+你[nǐ] 住[zhù] 在[zài] 哪儿[nǎr] ？|Bạn sống ở đâu?
+她[tā] 是[shì] 很[hěn] 好[hǎo] 的[de] 朋友[péngyou] 。|Cô ấy là một người bạn rất tốt.
+我[wǒ] 有点儿[yǒudiǎnr] 累[lèi] 。|Tôi hơi mệt.
+你[nǐ] 是[shì] 哪[nǎ] 国人[guórén] ？|Bạn là người nước nào?
+我[wǒ] 和[hé] 他[tā] 是[shì] 同学[tóngxué] 。|Tôi và anh ấy là bạn học.
+我家[wǒjiā] 有[yǒu] 四口[sìkǒu] 人[rén] 。|Nhà tôi có bốn người.
+#5 Câu với từ vựng
+小朋友[xiǎopéngyǒu] 在[zài] 学校[xuéxiào] 玩[wán] 。|Các em nhỏ chơi ở trường.
+我们[wǒmen] 打车[dǎchē] 去[qù] 吧[ba] 。|Chúng ta bắt taxi đi đi.
+有的[yǒude] 人[rén] 喜欢[xǐhuan] 茶[chá] 。|Có người thích trà.
+请[qǐng] 坐[zuò] 这边[zhèbiān] 。|Mời ngồi bên này.
+我[wǒ] 刚[gāng] 下课[xiàkè] 。|Tôi vừa tan học.
+她[tā] 是[shì] 中学生[zhōngxuéshēng] 。|Cô ấy là học sinh trung học.
+前面[qiánmiàn] 有[yǒu] 一[yī] 家[jiā] 饭店[fàndiàn] 。|Phía trước có một nhà hàng.
+她[tā] 喜欢[xǐhuan] 和[hé] 朋友[péngyou] 聊天儿[liáotiānr] 。|Cô ấy thích trò chuyện với bạn bè.
+你[nǐ] 家[jiā] 有[yǒu] 几[jǐ] 口[kǒu] 人[rén] ？|Nhà bạn có mấy người?
+我[wǒ] 上午[shàngwǔ] 有[yǒu] 课[kè] 。|Buổi sáng tôi có tiết học.
+我[wǒ] 听见[tīngjiàn] 妈妈[māma] 叫[jiào] 我[wǒ] 。|Tôi nghe thấy mẹ gọi tôi.
+星期日[xīngqīrì] 我[wǒ] 不[bù] 上班[shàngbān] 。|Chủ nhật tôi không đi làm.
+他[tā] 是[shì] 我[wǒ] 的[de] 男朋友[nánpéngyou] 。|Anh ấy là bạn trai tôi.
+小孩儿[xiǎoháir] 都[dōu] 喜欢[xǐhuan] 玩[wán] 。|Trẻ con đều thích chơi.
+超市[chāoshì] 里[lǐ] 人[rén] 很[hěn] 多[duō] 。|Trong siêu thị rất đông người.
+他[tā] 三[sān] 十[shí] 来[lái] 岁[suì] 。|Anh ấy khoảng ba mươi tuổi.
+学校[xuéxiào] 九[jiǔ] 月[yuè] 开学[kāixué] 。|Trường khai giảng vào tháng 9.
+他[tā] 白天[báitiān] 工作[gōngzuò] ， 晚上[wǎnshang] 学习[xuéxí] 。|Ban ngày anh ấy làm việc, buổi tối học.
+他[tā] 下[xià] 个[gè] 星期[xīngqī] 休假[xiūjià] 。|Tuần sau anh ấy nghỉ phép.
+这[zhè] 件[jiàn] 上衣[shàngyī] 很[hěn] 好看[hǎokàn] 。|Chiếc áo này rất đẹp.
+我[wǒ] 在[zài] 等[děng] 我[wǒ] 的[de] 女朋友[nǚpéngyou] 。|Tôi đang đợi bạn gái của tôi.
+谢谢[xièxie] 你[nǐ] 来[lái] 帮忙[bāngmáng] 。|Cảm ơn bạn đã đến giúp.
+请[qǐng] 读[dú] 一下[yíxià] 课文[kèwén] 。|Hãy đọc bài khóa.
+这个[zhège] 电影[diànyǐng] 没意思[méiyìsi] 。|Bộ phim này chán lắm.
+我[wǒ] 学[xué] 了[le] 两[liǎng] 年[nián] 中文[Zhōngwén] 。|Tôi đã học tiếng Trung hai năm.
+我[wǒ] 想[xiǎng] 回去[huíqù] 休息[xiūxi] 。|Tôi muốn về nghỉ.
+我[wǒ] 早上[zǎoshang] 吃[chī] 两[liǎng] 个[gè] 包子[bāozi] 。|Buổi sáng tôi ăn hai cái bánh bao.
+你[nǐ] 姓[xìng] 什么[shénme] ？|Bạn họ gì?
+他[tā] 什么[shénme] 都[dōu] 知道[zhīdào] 。|Cái gì anh ấy cũng biết.
+中午[zhōngwǔ] 我们[wǒmen] 一起[yìqǐ] 吃[chī] 饭[fàn] 吧[ba] 。|Buổi trưa chúng ta cùng ăn cơm nhé.
+她们[tāmen] 是[shì] 我[wǒ] 的[de] 同学[tóngxué] 。|Họ là bạn học của tôi.
+我[wǒ] 想[xiǎng] 去[qù] ， 可是[kěshì] 没有[méiyǒu] 时间[shíjiān] 。|Tôi muốn đi nhưng không có thời gian.
+他[tā] 习惯[xíguàn] 早[zǎo] 睡[shuì] 早[zǎo] 起[qǐ] 。|Anh ấy quen ngủ sớm dậy sớm.
+你[nǐ] 去[qù] 不[bù] 去[qù] ？|Bạn có đi không?
+#6 Câu có ngữ pháp
+桌子[zhuōzi] 上[shàng] 有[yǒu] 一[yī] 本书[běnshū] 。|Trên bàn có một quyển sách.
+我会[wǒhuì] 说[shuō] 汉语[Hànyǔ] 。|Tôi biết nói tiếng Trung.
+我[wǒ] 早上[zǎoshang] 七点[qīdiǎn] 起床[qǐchuáng] 。|Tôi dậy lúc bảy giờ sáng.
+我[wǒ] 在[zài] 学校[xuéxiào] 吃[chī] 午饭[wǔfàn] 。|Tôi ăn trưa ở trường.
+他们[tāmen] 正在[zhèngzài] 上课[shàngkè] 。|Họ đang học.
+我[wǒ] 想[xiǎng] 去[qù] 中国[Zhōngguó] 。|Tôi muốn đi Trung Quốc.
+你们[nǐmen] 学校[xuéxiào] 有[yǒu] 多少[duōshao] 学生[xuéshēng] ？|Trường các bạn có bao nhiêu học sinh?
+我们[wǒmen] 走[zǒu] 吧[ba] 。|Chúng ta đi thôi.
+老师[lǎoshī] 们[men] 都[dōu] 来[lái] 了[le] 。|Các thầy cô đều đến rồi.
+请[qǐng] 再说[zàishuō] 一次[yīcì] 。|Xin nói lại một lần nữa.
+这儿[zhèr] 可以[kěyǐ] 打电话[dǎdiànhuà] 吗[ma] ？|Ở đây gọi điện được không?
+#6 Câu với từ vựng
+今天[jīntiān] 天气[tiānqì] 怎么样[zěnmeyàng] ？|Hôm nay thời tiết thế nào?
+鱼[yú] 在[zài] 水[shuǐ] 里[lǐ] 游[yóu] 。|Cá bơi trong nước.
+他[tā] 是[shì] 去年[qùnián] 来[lái] 中国[Zhōngguó] 的[de] 。|Anh ấy đến Trung Quốc năm ngoái.
+外面[wàimiàn] 下[xià] 着[zhe] 大[dà] 雨[yǔ] 。|Bên ngoài đang mưa to.
+最好[zuìhǎo] 多[duō] 来[lái] 几[jǐ] 位[wèi] 女[nǚ] 歌手[gēshǒu] 。|Nếu có thêm vài ca sỹ nữ nữa tới thì không còn gì tuyệt hơn.
+我[wǒ] 决定[juédìng] 明年[míngnián] 去[qù] 中国[Zhōngguó] 留学[liúxué] 。|Tôi quyết định sang năm đi du học Trung Quốc.
+他[tā] 高兴[gāoxìng] 地[de] 笑[xiào] 了[le] 。|Anh ấy cười một cách vui vẻ.
+别[bié] 净[jìng] 说[shuō] 好听[hǎotīng] 的[de] 。|Đừng chỉ toàn nói lời hay.
+这[zhè] 本[běn] 书[shū] 二[èr] 十[shí] 元[yuán] 。|Quyển sách này 20 tệ.
+他[tā] 工作[gōngzuò] 了[le] 十[shí] 年[nián] 了[le] 。|Anh ấy đã đi làm mười năm rồi.
+出口[chūkǒu] 占[zhàn] 公司[gōngsī] 收入[shōurù] 的[de] 一半[yíbàn] 。|Xuất khẩu chiếm một nửa thu nhập công ty.
+房间[fángjiān] 里面[lǐmiàn] 有[yǒu] 人[rén] 。|Trong phòng có người.
+这里[zhèlǐ] 有[yǒu] 一[yī] 百[bǎi] 人[rén] 以上[yǐshàng] 。|Ở đây có trên một trăm người.
+我们[wǒmen] 去[qù] 电影院[diànyǐngyuàn] 看[kàn] 电影[diànyǐng] 。|Chúng tôi đến rạp xem phim.
+他[tā] 教[jiāo] 我们[wǒmen] 汉语[Hànyǔ] 。|Thầy dạy chúng tôi tiếng Trung.
+她[tā] 买[mǎi] 了[le] 水果[shuǐguǒ] 、 牛奶[niúnǎi] 什么[shénme] 的[de] 。|Cô ấy mua trái cây, sữa các thứ.
+我们[wǒmen] 是[shì] 在[zài] 大学[dàxué] 认识[rènshi] 的[de] 。|Chúng tôi quen nhau ở đại học.
+请[qǐng] 上来[shànglái] 坐[zuò] 。|Mời lên đây ngồi.
+多[duō] 读书[dúshū] 有助于[yǒuzhùyú] 提高[tígāo] 写作[xiězuò] 水平[shuǐpíng] 。|Đọc nhiều giúp nâng cao khả năng viết.
+你[nǐ] 去[qù] 过[guò] 哪些[nǎxiē] 国家[guójiā] ？|Bạn đã đi những nước nào?
+您[nín] 叫[jiào] 什么[shénme] 名字[míngzi] ？|Ông tên là gì?
+我[wǒ] 前天[qiántiān] 见[jiàn] 过[guò] 他[tā] 。|Hôm kia tôi đã gặp anh ấy.
+那些[nàxiē] 书[shū] 是[shì] 我[wǒ] 的[de] 。|Những quyển sách kia là của tôi.
+医生[yīshēng] 在[zài] 看病[kànbìng] 人[rén] 。|Bác sĩ đang khám bệnh nhân.
+我[wǒ] 一[yī] 个[gè] 人[rén] 去[qù] 那边[nàbiān] 。|Tôi đi qua đó một mình.
+我[wǒ] 的[de] 书包[shūbāo] 很[hěn] 新[xīn] 。|Cặp sách của tôi rất mới.
+猫[māo] 在[zài] 桌子[zhuōzi] 下面[xiàmiàn] 。|Con mèo ở dưới bàn.
+生日[shēngrì] 是[shì] 几[jǐ] 月[yuè] 几[jǐ] 号[hào] ？|Sinh nhật là ngày mấy tháng mấy?
+他[tā] 坐[zuò] 在[zài] 我[wǒ] 右边[yòubian] 。|Anh ấy ngồi bên phải tôi.
+女儿[nǚ’ér] 养[yǎng] 的[de] 小[xiǎo] 狗[gǒu] 跑[pǎo] 丢[diū] 了[le] 。|Chú chó con gái nuôi chạy lạc mất rồi.
+这[zhè] 是[shì] 很[hěn] 常见[chángjiàn] 的[de] 问题[wèntí] 。|Đây là vấn đề rất thường gặp.
+全[quán] 家人[jiārén] 一起[yìqǐ] 包[bāo] 饺子[jiǎozi] ， 热闹[rènao] 极[jí] 了[le] 。|Cả nhà cùng gói sủi cảo, vui nhộn vô cùng.
+我[wǒ] 等[děng] 了[le] 你[nǐ] 半[bàn] 个[gè] 小时[xiǎoshí] 。|Tôi đã đợi bạn nửa tiếng.
+你[nǐ] 想[xiǎng] 买[mǎi] 些[xiē] 什么[shénme] ？|Anh muốn mua những gì?
+#7 Câu có ngữ pháp
+这个[zhège] 字[zì] 怎么[zěnme] 写[xiě] ？|Chữ này viết thế nào?
+上课[shàngkè] 不要[búyào] 说话[shuōhuà] 。|Trong giờ học đừng nói chuyện.
+我[wǒ] 要[yào] 买[mǎi] 一件[yījiàn] 衣服[yīfu] 。|Tôi muốn mua một bộ quần áo.
+我[wǒ] 还[hái] 没[méi] 吃饭[chīfàn] 。|Tôi vẫn chưa ăn cơm.
+你[nǐ] 明天[míngtiān] 能[néng] 来[lái] 吗[ma] ？|Mai bạn đến được không?
+这[zhè] 是[shì] 我[wǒ] 第一次[dìyīcì] 来[lái] 中国[Zhōngguó] 。|Đây là lần đầu tôi đến Trung Quốc.
+我[wǒ] 去[qù] 商店[shāngdiàn] 买[mǎi] 东西[dōngxi] 。|Tôi đi cửa hàng mua đồ.
+我[wǒ] 买[mǎi] 了[le] 三个[sāngè] 苹果[píngguǒ] 。|Tôi đã mua ba quả táo.
+老师[lǎoshī] 对[duì] 我们[wǒmen] 很[hěn] 好[hǎo] 。|Thầy đối với chúng tôi rất tốt.
+他[tā] 给[gěi] 我[wǒ] 一[yī] 本书[běnshū] 。|Anh ấy cho tôi một quyển sách.
+你[nǐ] 的[de] 孩子[háizi] 多[duō] 大[dà] ？|Con bạn bao nhiêu tuổi?
+#7 Câu với từ vựng
+我[wǒ] 每[měi] 天[tiān] 早上[zǎoshang] 六[liù] 点[diǎn] 起床[qǐchuáng] 。|Mỗi ngày tôi dậy lúc sáu giờ sáng.
+你[nǐ] 在[zài] 哪个[nǎge] 学校[xuéxiào] 上学[shàngxué] ？|Anh học ở trường nào?
+请问[qǐngwèn] ， 去[qù] 火车[huǒchē] 站[zhàn] 怎么[zěnme] 走[zǒu] ？|Xin hỏi, đi ga tàu thế nào?
+狗[gǒu] 叫[jiào] 了[le] 吗[ma] ？|Con chó có sủa không?
+时间[shíjiān] 过[guò] 得[de] 真[zhēn] 快[kuài] 。|Thời gian trôi nhanh thật.
+你[nǐ] 再[zài] 想[xiǎng] 想[xiǎng] 吧[ba] 。|Bạn nghĩ lại xem.
+她[tā] 的[de] 丈夫[zhàngfu] 是[shì] 医生[yīshēng] 。|Chồng cô ấy là bác sĩ.
+我[wǒ] 找[zhǎo] 到[dào] 新[xīn] 工作[gōngzuò] 了[le] 。|Tôi tìm được việc mới rồi.
+你[nǐ] 觉得[juéde] 今天[jīntiān] 冷[lěng] 不[bù] 冷[lěng] ？|Bạn thấy hôm nay có lạnh không?
+早饭[zǎofàn] 我[wǒ] 只[zhǐ] 吃[chī] 了[le] 一[yī] 个[gè] 鸡蛋[jīdàn] 。|Bữa sáng tôi chỉ ăn một quả trứng.
+上课[shàngkè] 的[de] 时候[shíhou] 不要[búyào] 玩[wán] 手机[shǒujī] 。|Trong giờ học đừng nghịch điện thoại.
+面条儿[miàntiáor] 做[zuò] 好[hǎo] 了[le] ， 快[kuài] 来[lái] 吃[chī] 吧[ba] 。|Mì nấu xong rồi, mau lại ăn đi.
+过年[guònián] 的[de] 时候[shíhou] 我[wǒ] 回[huí] 家[jiā] 。|Dịp Tết tôi về nhà.
+医生[yīshēng] 说[shuō] 我[wǒ] 需要[xūyào] 多[duō] 休息[xiūxi] 。|Bác sĩ nói tôi cần nghỉ ngơi nhiều.
+我们[wǒmen] 住[zhù] 在[zài] 这[zhè] 家[jiā] 酒店[jiǔdiàn] 。|Chúng tôi ở khách sạn này.
+下雨[xiàyǔ] 了[le] ， 穿[chuān] 雨衣[yǔyī] 吧[ba] 。|Mưa rồi, mặc áo mưa vào đi.
+路边[lùbiān] 有[yǒu] 一[yī] 家[jiā] 小[xiǎo] 店[diàn] 。|Bên đường có một cửa hàng nhỏ.
+我[wǒ] 喜欢[xǐhuan] 白色[báisè] 的[de] 衣服[yīfu] 。|Tôi thích quần áo màu trắng.
+请[qǐng] 在[zài] 这里[zhèlǐ] 写[xiě] 你[nǐ] 的[de] 姓名[xìngmíng] 。|Hãy viết họ tên của bạn ở đây.
+你[nǐ] 知道[zhīdào] 他[tā] 的[de] 电话[diànhuà] 号码[hàomǎ] 吗[ma] ？|Bạn có biết số điện thoại của anh ấy không?
+这个[zhège] 孩子[háizi] 今年[jīnnián] 八[bā] 岁[suì] 了[le] 。|Đứa bé này năm nay tám tuổi rồi.
+你[nǐ] 还[hái] 认得[rènde] 我[wǒ] 吗[ma] ？|Bạn còn nhận ra tôi không?
+他[tā] 被[bèi] 公司[gōngsī] 派[pài] 到[dào] 国[guó] 外[wài] 工作[gōngzuò] 。|Anh ấy được công ty cử ra nước ngoài làm việc.
+我们[wǒmen] 去[qù] 唱[chàng] 歌[gē] ， 怎么样[zěnmeyàng] ？|Chúng ta đi hát, thấy sao?
+有[yǒu] 什么[shénme] 事[shì] 可以[kěyǐ] 给[gěi] 我[wǒ] 打电话[dǎdiànhuà] 。|Có việc gì thì có thể gọi cho tôi.
+司机[sījī] 开[kāi] 得[de] 很[hěn] 快[kuài] 。|Tài xế lái rất nhanh.
+他们[tāmen] 两[liǎng] 个[gè] 人[rén] 分开[fēnkāi] 了[le] 。|Hai người họ đã chia tay.
+我[wǒ] 希望[xīwàng] 你[nǐ] 能[néng] 来[lái] 。|Tôi mong bạn có thể đến.
+我们[wǒmen] 只是[zhǐshì] 认识[rènshi] ， 谈[tán] 不[bù] 上[shàng] 朋友[péngyou] 。|Chúng tôi chỉ quen biết, chưa gọi là bạn.
+反正[fǎnzhèng] 没事[méishì] ， 我[wǒ] 陪[péi] 你[nǐ] 去[qù] 吧[ba] 。|Đằng nào cũng rảnh, tôi đi cùng bạn nhé.
+那儿[nàr] 的[de] 风景[fēngjǐng] 漂亮[piàoliang] 极[jí] 了[le] 。|Phong cảnh ở đó đẹp vô cùng.
+我[wǒ] 昨天[zuótiān] 睡[shuì] 得[de] 很[hěn] 晚[wǎn] 。|Hôm qua tôi ngủ rất muộn.
+下[xià] 一[yī] 个[gè] 节假日[jiéjiàrì] 正好[zhènghǎo] 是[shì] 周[zhōu] 日[rì] 。|Kỳ nghỉ tới rơi đúng vào ngày chủ nhật.
+羊[yáng] 屁股[pìgǔ] 先生[xiānsheng] 可[kě] 没[méi] 告诉[gàosu] 我[wǒ] 还[hái] 有[yǒu] 搭档[dādàng] 。|Ông Ramsbottom chẳng nói cho tôi biết còn có đối tác.
