@@ -1,0 +1,54 @@
+zh-1|谁|shéi|这是谁的书？|Đây là sách của ai?
+zh-2|过|guo|我去过北京。|Tôi từng đi Bắc Kinh.
+zh-3|还|huán|这本书我明天还你。|Cuốn sách này mai tôi trả lại bạn.
+zh-3|得|dé|他考试得了一百分。|Cậu ấy thi được một trăm điểm.|他[tā] 考试[kǎoshì] 得[dé] 了[le] 一百[yìbǎi] 分[fēn] 。
+zh-3|长|zhǎng|孩子长高了。|Đứa bé cao lên rồi.
+zh-3|地|dì|书掉在地上了。|Sách rơi xuống đất rồi.
+zh-3|只|zhǐ|他只会说汉语。|Anh ấy chỉ biết nói tiếng Trung.
+zh-4|啊|ā|啊，下雪了！|A, tuyết rơi rồi!
+zh-4|干|gān|衣服还没干。|Quần áo vẫn chưa khô.
+zh-4|血|xiě|他的手流血了。|Tay anh ấy chảy máu rồi.
+zh-4|空|kōng|这个箱子是空的。|Cái thùng này trống rỗng.
+zh-4|重|zhòng|这个箱子很重，我搬不动。|Cái thùng này rất nặng, tôi bê không nổi.
+zh-4|着|zháo|灯怎么也点不着。|Cái đèn thắp mãi không cháy.
+zh-4|为|wéi|他被选为班长。|Cậu ấy được chọn làm lớp trưởng.
+zh-4|嗯|ǹg|嗯，我知道了。|Ừ, tôi biết rồi.
+zh-4|种|zhòng|爷爷在院子里种花。|Ông trồng hoa trong sân.
+zh-5|处|chù|这篇作文有几处错误。|Bài văn này có mấy chỗ sai.
+zh-5|好|hào|他很好学，每天都看书。|Cậu ấy rất ham học, ngày nào cũng đọc sách.
+zh-5|倒|dǎo|大风把树吹倒了。|Gió lớn thổi đổ cây.
+zh-5|看|kān|奶奶在家看孩子。|Bà ở nhà trông trẻ.
+zh-5|当|dàng|他把我当小孩儿。|Anh ấy coi tôi như trẻ con.
+zh-5|行|háng|请从第二行开始读。|Hãy đọc từ dòng thứ hai.
+zh-5|量|liàng|这种药的用量很小。|Lượng dùng của thuốc này rất ít.
+zh-5|系|xì|他是中文系的学生。|Anh ấy là sinh viên khoa tiếng Trung.
+zh-5|调|diào|他被调到上海工作了。|Anh ấy được điều đến Thượng Hải làm việc.
+zh-5|挣|zhèng|他一个月挣八千块。|Một tháng anh ấy kiếm tám nghìn tệ.
+zh-5|哦|ò|哦，原来是这样。|Ồ, thì ra là vậy.
+zh-5|头|tou|外头很冷，快进来。|Bên ngoài lạnh lắm, mau vào đi.
+zh-5|唉|ài|唉，又没考好。|Haiz, lại thi không tốt.
+zh-5|切|qiē|妈妈在切菜。|Mẹ đang thái rau.
+zh-5|背|bèi|我每天背十个单词。|Mỗi ngày tôi học thuộc mười từ.
+zh-5|为|wéi|大家都为他的话所感动。|Mọi người đều được lời của anh ấy làm cảm động.
+zh-6|结|jiē|树上结了很多苹果。|Trên cây ra nhiều quả táo.|树[shù] 上[shàng] 结[jiē] 了[le] 很多[hěnduō] 苹果[píngguǒ] 。
+zh-6|转|zhuàn|地球围着太阳转。|Trái đất quay quanh mặt trời.
+zh-6|待|dài|他待人很热情。|Anh ấy đối xử với người khác rất nhiệt tình.
+zh-6|散|sàn|会议结束，人都散了。|Họp xong, mọi người tan về hết rồi.
+zh-6|中|zhòng|他买彩票中了大奖。|Anh ấy mua vé số trúng giải lớn.
+ja-n4|明日|あす|明日、試験があります。|Ngày mai có kỳ thi.
+ja-n3|間|ま|出発までまだ間がある。|Vẫn còn khoảng trống trước giờ khởi hành.
+ja-n3|表|ひょう|結果を表にまとめる。|Tổng hợp kết quả vào bảng.
+ja-n3|日本|にっぽん|がんばれ、日本！|Cố lên, Nhật Bản!
+ja-n3|後|のち|晴れ後曇りでしょう。|Trời nắng, sau đó nhiều mây.|晴れ[はれ] 後[のち] 曇り[くもり] でしょう 。
+ja-n3|角|つの|鹿には立派な角がある。|Con hươu có cái sừng rất đẹp.
+ja-n3|抱く|いだく|若者は大きな夢を抱く。|Người trẻ ấp ủ giấc mơ lớn.
+ja-n3|都|みやこ|京都は昔、日本の都でした。|Kyoto ngày xưa là kinh đô của Nhật Bản.
+ja-n3|来|らい|来学期から日本語を習う。|Từ học kỳ tới tôi học tiếng Nhật.
+ja-n2|一昨年|いっさくねん|一昨年、この学校を卒業いたしました。|Năm kia tôi đã tốt nghiệp trường này.
+ja-n2|大分|だいぶん|病気は大分よくなりました。|Bệnh đã đỡ khá nhiều.
+ja-n1|畳|じょう|私の部屋は六畳です。|Phòng tôi rộng sáu chiếu.
+ja-n1|角|かく|この机は角が丸い。|Cái bàn này góc tròn.
+ja-n1|重|え|八重の桜が咲いた。|Hoa anh đào nhiều lớp đã nở.|八重[やえ] の 桜[さくら] が 咲いた[さいた] 。
+ja-n1|私|あたし|私、甘い物が大好き。|Tôi mê đồ ngọt lắm.
+ja-n1|我|われ|我思う、故に我あり。|Ta tư duy, vậy ta tồn tại.
+ja-n1|的|まと|彼女は注目の的だ。|Cô ấy là tâm điểm chú ý.

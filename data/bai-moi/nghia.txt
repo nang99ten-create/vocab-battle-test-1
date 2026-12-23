@@ -309,3 +309,11 @@ zh|在校|zài xiào|ở trường
 zh|同班|tóngbān|cùng lớp
 zh|看不清楚|kàn bu qīngchu|nhìn không rõ
 zh|那杯|nà bēi|cốc kia
+ja|がんばれ||cố lên
+ja|晴れ|はれ|trời nắng
+ja|曇り|くもり|trời nhiều mây
+ja|八重|やえ|nhiều lớp (cánh hoa)
+ja|鹿|しか|con hươu
+ja|故に|ゆえに|vì vậy
+zh|得了|dé le|được (điểm)
+zh|结了|jiē le|ra (quả)
