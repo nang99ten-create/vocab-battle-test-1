@@ -8,22 +8,23 @@
   const RIENG = {};                                   // muốn tự đặt cho cấp nào thì ghi, ví dụ 'ja-n5': { tu: 10, np: 1 }
   const NHIP = { nhe: ['Nhẹ', .6], vua: ['Chuẩn', 1], nhanh: ['Nhanh', 1.5] };
   const HEN = [0, 10, 1440, 4320, 10080, 20160, 43200, 129600];   // cấp 1: 10 phút, rồi 1, 3, 7, 14, 30, 90 ngày
-  const MIN3 = 3, KN = { n: 'Nhìn từ, chọn nghĩa', c: 'Nhìn nghĩa, chọn từ', l: 'Nghe hiểu', d: 'Gõ cách đọc', g: 'Gõ đúng chữ', m: 'Nhận diện mẫu', v: 'Vận dụng mẫu' };
-  function loTrinh(set, soTu, soNp) {                 // tính từ số từ, số mẫu có thật trong kho
+  const MIN3 = 3, KN = { n: 'Nhìn chữ, chọn nghĩa', c: 'Nhìn nghĩa, chọn chữ', x: 'Xếp thành câu', l: 'Nghe hiểu', d: 'Gõ cách đọc', g: 'Gõ đúng chữ', m: 'Nhận diện mẫu', v: 'Vận dụng mẫu' };
+  function loTrinh(set, soTu, soNp, soCau) {                 // tính từ số từ, số mẫu có thật trong kho
     const tb = THANG[set] || 5, ngay = Math.max(1, Math.round(tb * NHANH * 30.4)), r = RIENG[set] || {}, tu = soTu ? r.tu || Math.max(1, Math.ceil(soTu / ngay - 1e-9)) : 0, np = soNp ? r.np || Math.max(1, Math.ceil(soNp / ngay - 1e-9)) : 0;
     const can = Math.max(tu ? Math.ceil(soTu / tu) : 0, np ? Math.ceil(soNp / np) : 0);
-    return { tb, thang: tb * NHANH, ngay, tu, np, can, phut: Math.round((tu * 40 + np * 110 + (tu + np) * 7 * 8) / 60) };   // khoảng 40 giây 1 từ mới, 110 giây 1 mẫu, ngày đều có chừng 7 lượt ôn cho mỗi mục mới, 8 giây 1 lượt
+    return { tb, thang: tb * NHANH, ngay, tu, np, cau: soCau ? 1 : 0, can, phut: Math.round((tu * 40 + np * 110 + (tu + np) * 7 * 8) / 60) };   // khoảng 40 giây 1 từ mới, 110 giây 1 mẫu, ngày đều có chừng 7 lượt ôn cho mỗi mục mới, 8 giây 1 lượt
   }
-  const chiTieu = (L, nhip) => { const k = (NHIP[nhip] || NHIP.vua)[1]; return { tu: L.tu ? Math.max(1, Math.round(L.tu * k)) : 0, np: L.np ? Math.max(1, Math.round(L.np * k)) : 0 }; };
+  const chiTieu = (L, nhip) => { const k = (NHIP[nhip] || NHIP.vua)[1]; return { tu: L.tu ? Math.max(1, Math.round(L.tu * k)) : 0, np: L.np ? Math.max(1, Math.round(L.np * k)) : 0, cau: L.cau ? (nhip === 'nhanh' ? 2 : 1) : 0 }; };   // câu giao tiếp: mỗi ngày 1 câu, nhịp Nhanh thì 2 câu
   const ngayVN = phut => new Date(phut * 6e4 + 7 * 36e5).toISOString().slice(0, 10);
   const moi = set => ({ v: 1, set, rev: 0, ev: [], kh: null, cu: {}, m: {}, loi: {}, tk: {}, nh: 'vua', nhm: null });
+  const DS = K => [...K.tu, ...K.np, ...(K.cau || [])];   // mọi mục mới của một ngày: t = từ, g = ngữ pháp, c = câu giao tiếp
   const so2 = (s, k) => { const x = s.m[k]; return x ? x[3] || {} : {}; };
   const nhipNgay = (s, d) => (s.nhm && s.nhm.tu <= d ? s.nhm.v : s.nh);
 
   /* Rút bài cho 1 ngày: từ và ngữ pháp đều lấy lần lượt theo thứ tự giáo trình (từ dễ, gần gũi trước). Trả về sự kiện, chưa lưu */
-  function rut(s, dsTu, dsNp, L, phut) {
-    const d = ngayVN(phut), c = chiTieu(L, nhipNgay(s, d)), ban = k => !s.m[k] && !s.cu[k] && !(s.kh && s.kh.x[k]), T = [...new Set(dsTu)].filter(ban), G = [...new Set(dsNp)].filter(ban);
-    return { k: 'kh', d, v: 2, tu: T.slice(0, c.tu), np: G.slice(0, c.np), ct: [c.tu, c.np] };
+  function rut(s, dsTu, dsNp, L, phut, dsCau = []) {
+    const d = ngayVN(phut), c = chiTieu(L, nhipNgay(s, d)), ban = k => !s.m[k] && !s.cu[k] && !(s.kh && s.kh.x[k]), T = [...new Set(dsTu)].filter(ban), G = [...new Set(dsNp)].filter(ban), C = [...new Set(dsCau)].filter(ban);
+    return { k: 'kh', d, v: 3, tu: T.slice(0, c.tu), np: G.slice(0, c.np), cau: C.slice(0, c.cau || 0), ct: [c.tu, c.np, c.cau || 0] };
   }
   const NHAN = { n: 1, m: 1 };                        // nhận biết: 1, tự nhớ hoặc vận dụng: 2
   const tkNgay = (s, d) => (s.tk[d] = s.tk[d] || [0, 0, 0, {}]);
@@ -32,19 +33,21 @@
   function ap(s, e) {
     if (!e || s.ev.includes(e.id)) return false; const t = e.t, d = ngayVN(t); let doi = true;
     if (e.k === 'kh') {
-      if (s.kh && s.kh.d >= e.d && !xepLai(s, e)) doi = false;          // mỗi ngày chỉ có một danh sách, không bốc lại
-      else { if (s.kh) for (const k of [...s.kh.tu, ...s.kh.np]) if (s.kh.x[k] && !s.m[k]) s.cu[k] = s.kh.x[k] & 3; if (s.nhm && s.nhm.tu <= e.d) { s.nh = s.nhm.v; s.nhm = null; } const ok = k => !s.m[k] && !s.cu[k]; s.kh = { d: e.d, tu: e.tu.filter(ok), np: e.np.filter(ok), ct: e.ct, x: {}, ...(e.v ? { v: e.v } : {}) }; }
-    } else if (e.k === 'xem') { if (s.kh && !s.m[e.m] && [...s.kh.tu, ...s.kh.np].includes(e.m)) s.kh.x[e.m] = (s.kh.x[e.m] || 0) | 4; else doi = false; }
+      if (s.kh && s.kh.d === e.d && e.v === 3 && (s.kh.v || 1) < 3 && !xepLai(s, e)) { s.kh.cau = (e.cau || []).filter(k => !s.m[k] && !s.cu[k]); s.kh.v = 3; s.kh.ct[2] = s.kh.cau.length; }   // đang học dở danh sách kiểu cũ: chỉ thêm câu giao tiếp
+      else if (s.kh && s.kh.d >= e.d && !xepLai(s, e)) doi = false;          // mỗi ngày chỉ có một danh sách, không bốc lại
+      else { if (s.kh) for (const k of DS(s.kh)) if (s.kh.x[k] && !s.m[k]) s.cu[k] = s.kh.x[k] & 3; if (s.nhm && s.nhm.tu <= e.d) { s.nh = s.nhm.v; s.nhm = null; } const ok = k => !s.m[k] && !s.cu[k]; s.kh = { d: e.d, tu: e.tu.filter(ok), np: e.np.filter(ok), cau: (e.cau || []).filter(ok), ct: e.ct, x: {}, ...(e.v ? { v: e.v } : {}) }; }
+    } else if (e.k === 'xem') { if (s.kh && !s.m[e.m] && DS(s.kh).includes(e.m)) s.kh.x[e.m] = (s.kh.x[e.m] || 0) | 4; else doi = false; }
     else if (e.k === 'biet') { const c = trong(s, e.m); if (c && !s.m[e.m]) xong(s, e.m, t, d); else doi = false; }
     else if (e.k === 'nhip') s.nhm = { v: e.v, tu: ngayVN(t + 1440) };
+    else if (e.k === 'pa') { s.pa = [...new Set([...(s.pa || []), e.n])]; }   // học xong một bài phát âm
     else if (e.k === 'kp') { if (s.loi[e.m]) delete s.loi[e.m]; else doi = false; }
     else if (e.k === 'tl') tl(s, e, t, d); else doi = false;
     s.ev.push(e.id); if (s.ev.length > 400) s.ev = s.ev.slice(-300); s.rev++; return doi;
   }
   /* Danh sách hôm nay bốc theo cách cũ (xáo trộn) mà chưa đụng tới mục nào: cho xếp lại theo thứ tự mới */
-  const xepLai = (s, e) => !!(e.v && s.kh && !s.kh.v && s.kh.d === e.d && !Object.keys(s.kh.x).length && ![...s.kh.tu, ...s.kh.np].some(k => s.m[k]));
-  const trong = (s, k) => (k in s.cu ? s.cu : s.kh && (s.kh.tu.includes(k) || s.kh.np.includes(k)) ? s.kh.x : null);
-  function xong(s, k, t, d) { s.m[k] = [1, t + HEN[1], t, (s.kn && s.kn[k]) || {}]; if (s.kn) delete s.kn[k]; if (s.kh && k in s.kh.x) s.kh.x[k] |= 3; delete s.cu[k]; tkNgay(s, d)[k[0] === 'g' ? 1 : 0]++; }
+  const xepLai = (s, e) => !!(e.v && s.kh && (s.kh.v || 1) < e.v && s.kh.d === e.d && !Object.keys(s.kh.x).length && !DS(s.kh).some(k => s.m[k]));
+  const trong = (s, k) => (k in s.cu ? s.cu : s.kh && DS(s.kh).includes(k) ? s.kh.x : null);
+  function xong(s, k, t, d) { s.m[k] = [1, t + HEN[1], t, (s.kn && s.kn[k]) || {}]; if (s.kn) delete s.kn[k]; if (s.kh && k in s.kh.x) s.kh.x[k] |= 3; delete s.cu[k]; const q = tkNgay(s, d); if (k[0] === 'c') q[4] = (q[4] || 0) + 1; else q[k[0] === 'g' ? 1 : 0]++; }
   function tl(s, e, t, d) {
     const k = e.m, dung = e.d && !e.g, X = s.m[k];
     if (e.src !== 'dau' && !e.sua && e.d !== null) {  // thống kê kỹ năng: chỉ lần đầu của câu độc lập, giữ 10 lần gần nhất
@@ -65,7 +68,7 @@
     const K = so2(s, k), A = co.map(x => ({ x, ...tiLe(K[x]), t: K[x] ? K[x][1] : 0 })), du = A.filter(a => a.du).sort((a, b) => a.d / a.n - b.d / b.n || a.t - b.t), it = A.filter(a => !a.du).sort((a, b) => a.n - b.n || a.t - b.t);
     if (it.length && (!du.length || du[0].d / du[0].n >= .8)) return it[0].x; return du.length ? du[0].x : co[0];
   }
-  const tienDo = s => { const K = s.kh, x = A => A.filter(k => s.m[k]).length; return K ? { tu: x(K.tu), soTu: K.tu.length, np: x(K.np), soNp: K.np.length, ct: K.ct, con: [...K.tu, ...K.np].filter(k => !s.m[k]), cu: Object.keys(s.cu) } : null; };
+  const tienDo = s => { const K = s.kh, x = A => A.filter(k => s.m[k]).length; return K ? { tu: x(K.tu), soTu: K.tu.length, np: x(K.np), soNp: K.np.length, cau: x(K.cau || []), soCau: (K.cau || []).length, ct: K.ct, con: DS(K).filter(k => !s.m[k]), cu: Object.keys(s.cu) } : null; };
 
   /* Chấm nghĩa tiếng Việt người học tự gõ. Trả về 2 = đúng, 1 = gần đúng (thiếu dấu, sai 1 chữ), 0 = sai. Chỉ cần đúng một nghĩa của từ */
   const boDau = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd'), DAU1 = /^(cái|con|chiếc|quả|trái|cây|người|sự|việc|cuộc|nỗi|niềm|món|bị|được|thì|là|một|những|các|cô|ông|bà|anh|chị)\s+(?=\S)/;
@@ -81,10 +84,11 @@
   }
 
   /* ---------- lọc dữ liệu lạ (máy chủ dùng) ---------- */
-  const ID = /^[tg][\w-]{4}$/, nguyen = (v, a, b) => Math.max(a, Math.min(b, Math.floor(+v) || 0));
+  const ID = /^[tgc][\w-]{4}$/, nguyen = (v, a, b) => Math.max(a, Math.min(b, Math.floor(+v) || 0));
   function sach(e, nay) {
     if (!e || typeof e !== 'object' || !/^[\w-]{6,24}$/.test(e.id)) return null; const o = { id: e.id, t: nguyen(e.t, nay - 43200, nay), k: e.k }, ds = a => (Array.isArray(a) ? [...new Set(a.filter(x => typeof x === 'string' && ID.test(x)))].slice(0, 80) : []);
-    if (e.k === 'kh') { o.d = ngayVN(o.t); o.tu = ds(e.tu).filter(x => x[0] === 't'); o.np = ds(e.np).filter(x => x[0] === 'g'); o.ct = [nguyen(e.ct && e.ct[0], 0, 80), nguyen(e.ct && e.ct[1], 0, 80)]; if (e.v === 2) o.v = 2; return o; }
+    if (e.k === 'kh') { o.d = ngayVN(o.t); o.tu = ds(e.tu).filter(x => x[0] === 't'); o.np = ds(e.np).filter(x => x[0] === 'g'); o.cau = ds(e.cau).filter(x => x[0] === 'c').slice(0, 4); o.ct = [0, 1, 2].map(i => nguyen(e.ct && e.ct[i], 0, 80)); if (e.v === 2 || e.v === 3) o.v = e.v; return o; }
+    if (e.k === 'pa') { o.n = nguyen(e.n, 0, 30); return o; }
     if (e.k === 'nhip') { o.v = NHIP[e.v] ? e.v : 'vua'; return o; }
     if (!ID.test(e.m)) return null; o.m = e.m; if (['biet', 'xem', 'kp'].includes(e.k)) return o; if (e.k !== 'tl' || !KN[e.s] || !['moi', 'on', 'luyen', 'dau'].includes(e.src)) return null;
     o.s = e.s; o.src = e.src; o.d = e.d === null ? null : e.d ? 1 : 0; if (e.g) o.g = 1; if (e.sua) o.sua = 1; if (e.ch) o.ch = String(e.ch).slice(0, 80); if (['go', 'chon', 'het'].includes(e.l)) o.l = e.l; return o;
@@ -94,8 +98,9 @@
     if (!g || typeof g !== 'object') return s; const O = o => (o && typeof o === 'object' ? o : {}), KNs = K => { const r = {}; for (const x in KN) if (O(K)[x] && /^[01]{1,10}$/.test(K[x][0])) r[x] = [K[x][0], nguyen(K[x][1], 0, nay)]; return r; }; let n = 0;
     for (const k of Object.keys(O(g.m)).slice(0, 6000)) { const x = g.m[k]; if (ID.test(k) && Array.isArray(x) && !s.m[k]) { s.m[k] = [nguyen(x[0], 1, 7), nguyen(x[1], 0, nay + 129600), nguyen(x[2], 0, nay), KNs(x[3])]; delete s.cu[k]; n++; } }
     for (const k of Object.keys(O(g.loi)).slice(0, 3000)) { const x = g.loi[k]; if (ID.test(k) && Array.isArray(x) && !s.loi[k] && KN[x[2]]) s.loi[k] = [nguyen(x[0], 1, 999), nguyen(x[1], 0, nay), x[2], String(x[3] || '').slice(0, 80), nguyen(x[4], 0, 1), ['go', 'chon', 'het'].includes(x[5]) ? x[5] : 'chon']; }
-    for (const d of Object.keys(O(g.tk)).slice(-400)) { const x = g.tk[d]; if (/^\d{4}-\d\d-\d\d$/.test(d) && Array.isArray(x) && !s.tk[d]) { const q = {}; for (const y in KN) if (O(x[3])[y]) q[y] = [nguyen(x[3][y][0], 0, 9999), nguyen(x[3][y][1], 0, 9999)]; s.tk[d] = [nguyen(x[0], 0, 999), nguyen(x[1], 0, 999), nguyen(x[2], 0, 9999), q]; } }
-    const H = O(g.kh); if (!s.kh && /^\d{4}-\d\d-\d\d$/.test(H.d)) { const e = sach({ id: 'gopgop', t: nay, k: 'kh', tu: H.tu, np: H.np, ct: H.ct }, nay); s.kh = { d: H.d, tu: e.tu, np: e.np, ct: e.ct, x: {} }; for (const k of [...e.tu, ...e.np]) if (O(H.x)[k]) s.kh.x[k] = nguyen(H.x[k], 0, 7); }
+    for (const d of Object.keys(O(g.tk)).slice(-400)) { const x = g.tk[d]; if (/^\d{4}-\d\d-\d\d$/.test(d) && Array.isArray(x) && !s.tk[d]) { const q = {}; for (const y in KN) if (O(x[3])[y]) q[y] = [nguyen(x[3][y][0], 0, 9999), nguyen(x[3][y][1], 0, 9999)]; s.tk[d] = [nguyen(x[0], 0, 999), nguyen(x[1], 0, 999), nguyen(x[2], 0, 9999), q]; if (x[4]) s.tk[d][4] = nguyen(x[4], 0, 999); } }
+    if (Array.isArray(g.pa)) s.pa = [...new Set([...(s.pa || []), ...g.pa.slice(0, 40).map(x => nguyen(x, 0, 30))])];
+    const H = O(g.kh); if (!s.kh && /^\d{4}-\d\d-\d\d$/.test(H.d)) { const e = sach({ id: 'gopgop', t: nay, k: 'kh', tu: H.tu, np: H.np, cau: H.cau, ct: H.ct, v: H.v }, nay); s.kh = { d: H.d, tu: e.tu, np: e.np, cau: e.cau, ct: e.ct, x: {}, ...(e.v ? { v: e.v } : {}) }; for (const k of DS(e)) if (O(H.x)[k]) s.kh.x[k] = nguyen(H.x[k], 0, 7); }
     for (const k of Object.keys(O(g.cu)).slice(0, 500)) if (ID.test(k) && !s.m[k] && !(k in s.cu)) s.cu[k] = nguyen(g.cu[k], 0, 3);
     s.rev++; s.gop = n; return s;
   }

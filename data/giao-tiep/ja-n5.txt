@@ -1,0 +1,99 @@
+# Chào hỏi
+こんにちは。|Xin chào.
+おはようございます。|Chào buổi sáng.
+こんばんは。|Chào buổi tối.
+ありがとうございます。|Cảm ơn bạn.
+すみません。|Xin lỗi. / Cho tôi hỏi chút.
+さようなら。|Tạm biệt.
+またあした。|Hẹn mai gặp lại.
+おやすみなさい。|Chúc ngủ ngon.
+はい、そうです。|Vâng, đúng vậy.
+いいえ、ちがいます。|Không, không phải.
+# Làm quen
+はじめまして。|Rất vui được gặp bạn (lần đầu gặp).
+私はナムです。|Tôi là Nam.
+どうぞよろしくお願いします。|Mong bạn giúp đỡ.
+お名前は何ですか。|Bạn tên là gì?
+ベトナムから来ました。|Tôi đến từ Việt Nam.
+学生です。|Tôi là học sinh.
+お元気ですか。|Bạn có khỏe không?
+はい、元気です。|Vâng, tôi khỏe.
+おいくつですか。|Bạn bao nhiêu tuổi?
+お仕事は何ですか。|Bạn làm nghề gì?
+# Khi chưa hiểu
+わかりません。|Tôi không hiểu.
+もう一度お願いします。|Xin nhắc lại một lần nữa.
+ゆっくり話してください。|Hãy nói chậm thôi.
+日本語が少しわかります。|Tôi hiểu tiếng Nhật một chút.
+これは何ですか。|Đây là cái gì?
+これは日本語で何ですか。|Cái này tiếng Nhật là gì?
+ちょっと待ってください。|Chờ một chút.
+大丈夫です。|Không sao đâu.
+# Hỏi đường
+トイレはどこですか。|Nhà vệ sinh ở đâu?
+駅はどこですか。|Nhà ga ở đâu?
+あそこです。|Ở đằng kia.
+まっすぐ行ってください。|Hãy đi thẳng.
+右に曲がってください。|Hãy rẽ phải.
+ここから遠いですか。|Từ đây có xa không?
+歩いて五分です。|Đi bộ mất năm phút.
+この電車は東京へ行きますか。|Tàu này có đi Tokyo không?
+# Mua sắm
+いくらですか。|Bao nhiêu tiền?
+これをください。|Cho tôi cái này.
+あれを見せてください。|Cho tôi xem cái kia.
+ちょっと高いです。|Hơi đắt.
+もっと安いのはありますか。|Có cái nào rẻ hơn không?
+カードでもいいですか。|Trả bằng thẻ được không?
+袋をお願いします。|Cho tôi xin cái túi.
+# Ăn uống
+おなかがすきました。|Tôi đói rồi.
+のどがかわきました。|Tôi khát rồi.
+何を食べますか。|Bạn ăn gì?
+水をお願いします。|Cho tôi xin nước.
+メニューをお願いします。|Cho tôi xem thực đơn.
+いただきます。|Mời mọi người (nói trước khi ăn).
+おいしいです。|Ngon quá.
+ごちそうさまでした。|Cảm ơn vì bữa ăn (nói sau khi ăn).
+お会計をお願いします。|Cho tôi tính tiền.
+# Giờ giấc và hẹn nhau
+今、何時ですか。|Bây giờ là mấy giờ?
+三時です。|Ba giờ.
+今日は何曜日ですか。|Hôm nay là thứ mấy?
+誕生日はいつですか。|Sinh nhật bạn là khi nào?
+明日、時間がありますか。|Ngày mai bạn có thời gian không?
+一緒に行きませんか。|Mình cùng đi nhé?
+いいですね。|Hay đấy.
+すみません、明日はちょっと……。|Xin lỗi, ngày mai thì hơi…
+何時に会いましょうか。|Mình gặp nhau lúc mấy giờ nhỉ?
+駅の前で会いましょう。|Gặp nhau trước nhà ga nhé.
+# Trò chuyện hằng ngày
+今日は暑いですね。|Hôm nay nóng nhỉ.
+週末は何をしましたか。|Cuối tuần bạn đã làm gì?
+家で休みました。|Tôi nghỉ ở nhà.
+趣味は何ですか。|Sở thích của bạn là gì?
+音楽が好きです。|Tôi thích âm nhạc.
+日本の映画を見たことがありますか。|Bạn đã từng xem phim Nhật chưa?
+どこに住んでいますか。|Bạn sống ở đâu?
+家族は何人ですか。|Gia đình bạn có mấy người?
+毎日日本語を勉強しています。|Ngày nào tôi cũng học tiếng Nhật.
+日本へ行きたいです。|Tôi muốn đi Nhật.
+# Nhờ vả và xin phép
+写真を撮ってもいいですか。|Tôi chụp ảnh được không?
+ここに座ってもいいですか。|Tôi ngồi đây được không?
+手伝ってください。|Giúp tôi với.
+ここに名前を書いてください。|Hãy viết tên vào đây.
+電話番号を教えてください。|Cho tôi biết số điện thoại của bạn.
+ドアを閉めてください。|Đóng cửa giúp tôi.
+心配しないでください。|Đừng lo.
+早く行きましょう。|Đi nhanh thôi.
+# Khi có chuyện
+頭が痛いです。|Tôi đau đầu.
+病院に行きたいです。|Tôi muốn đi bệnh viện.
+薬を飲みましたか。|Bạn uống thuốc chưa?
+今日は休みます。|Hôm nay tôi xin nghỉ.
+道がわかりません。|Tôi không biết đường.
+携帯電話をなくしました。|Tôi làm mất điện thoại rồi.
+助けてください。|Cứu tôi với.
+気をつけてください。|Hãy cẩn thận nhé.
+お大事に。|Chúc bạn mau khỏe.

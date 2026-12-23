@@ -1,90 +1,90 @@
 # 是
 Nói cái gì là cái gì, giới thiệu, phân loại|他[tā] 是[shì] 我[wǒ] 的[de] 老师[lǎoshī] 。|Anh ấy là thầy giáo của tôi.|Anh ấy có thầy giáo.|Anh ấy không phải thầy giáo của tôi.|Thầy giáo của tôi tìm anh ấy.
 Nói ở một nơi là cái gì (nơi chốn + 是 + vật)|学校[xuéxiào] 后边[hòubiān] 是[shì] 医院[yīyuàn] 。|Phía sau trường là bệnh viện.|Phía sau bệnh viện là trường.|Trường ở trong bệnh viện.|Phía trước trường là bệnh viện.
-# 有
-Nói ai có, sở hữu gì|我[wǒ] 有[yǒu] 两个[liǎnggè] 姐姐[jiějie] 。|Tôi có hai chị gái.|Tôi là chị cả.|Hai chị gái có tôi.|Tôi không có chị gái.
-Nói ở một nơi có vật, người gì|桌子[zhuōzi] 上[shàng] 有[yǒu] 一[yī] 本书[běnshū] 。|Trên bàn có một quyển sách.|Quyển sách này ở trên bàn tôi.|Dưới bàn có một quyển sách.|Trên bàn không có sách.
-# 在
-Nói người, vật ở đâu|妈妈[māma] 在家[zàijiā] 。|Mẹ ở nhà.|Mẹ về nhà.|Mẹ có nhà.|Mẹ không ở nhà.
-Đứng trước động từ, nêu nơi diễn ra hành động|我[wǒ] 在[zài] 学校[xuéxiào] 吃[chī] 午饭[wǔfàn] 。|Tôi ăn trưa ở trường.|Tôi về trường sau bữa trưa.|Ở trường không có bữa trưa.|Tôi ăn trưa rồi đến trường.
-Đứng trước động từ, nói hành động đang diễn ra|他[tā] 在[zài] 看电视[kàndiànshì] 。|Anh ấy đang xem tivi.|Anh ấy xem tivi rồi.|Anh ấy muốn xem tivi.|Anh ấy ở chỗ tivi.
+# 不
+Phủ định thói quen, ý muốn, tính chất|我[wǒ] 不[bù] 喝茶[hēchá] 。|Tôi không uống trà.|Tôi chưa uống trà.|Tôi đã không uống trà.|Đừng uống trà.
+# 吗
+Biến câu kể thành câu hỏi có hay không|你[nǐ] 是[shì] 学生[xuéshēng] 吗[ma] ？|Bạn là học sinh à?|Bạn là học sinh.|Ai là học sinh?|Bạn không phải học sinh.
 # 的
 Chỉ sở hữu, thuộc về|这[zhè] 是[shì] 我[wǒ] 的[de] 手机[shǒujī] 。|Đây là điện thoại của tôi.|Đây là tôi và điện thoại.|Tôi có điện thoại này.|Tôi muốn điện thoại này.
 Nối phần miêu tả với danh từ|她[tā] 是[shì] 很[hěn] 好[hǎo] 的[de] 朋友[péngyou] 。|Cô ấy là một người bạn rất tốt.|Bạn cô ấy rất tốt.|Cô ấy rất tốt với bạn.|Cô ấy có nhiều bạn tốt.
-# 吗
-Biến câu kể thành câu hỏi có hay không|你[nǐ] 是[shì] 学生[xuéshēng] 吗[ma] ？|Bạn là học sinh à?|Bạn là học sinh.|Ai là học sinh?|Bạn không phải học sinh.
+# 什么
+Hỏi về đồ vật, sự việc: "cái gì"|你[nǐ] 喜欢[xǐhuan] 吃[chī] 什么[shénme] ？|Bạn thích ăn gì?|Bạn thích ăn ở đâu?|Bạn không thích ăn à?|Khi nào bạn ăn?
+# 谁
+Hỏi về người: "ai"|那个[nàge] 人[rén] 是[shì] 谁[shuí] ？|Người kia là ai?|Người kia ở đâu?|Ai cũng biết người kia.|Người kia làm gì?
 # 呢
 Hỏi ngược lại "còn ... thì sao"|我[wǒ] 很[hěn] 好[hǎo] ， 你[nǐ] 呢[ne] ？|Tôi khỏe, còn bạn?|Tôi khỏe hơn bạn.|Tôi và bạn đều khỏe.|Bạn có khỏe như tôi không?
 Hỏi người, vật đang ở đâu|我[wǒ] 的[de] 书[shū] 呢[ne] ？|Sách của tôi đâu rồi?|Đây là sách của tôi à?|Sách của tôi đây.|Sách của ai vậy?
 Cuối câu, nhấn mạnh việc đang diễn ra|他[tā] 睡觉[shuìjiào] 呢[ne] 。|Anh ấy đang ngủ đấy.|Anh ấy ngủ chưa?|Anh ấy ngủ dậy rồi.|Anh ấy muốn ngủ.
-# 吧
-Đề nghị, rủ rê ở cuối câu|我们[wǒmen] 走[zǒu] 吧[ba] 。|Chúng ta đi thôi.|Chúng ta đi rồi.|Chúng ta không đi.|Chúng ta đi đâu?
-# 了
-Đứng sau động từ, việc đã hoàn thành|我[wǒ] 买[mǎi] 了[le] 三个[sāngè] 苹果[píngguǒ] 。|Tôi đã mua ba quả táo.|Tôi muốn mua ba quả táo.|Tôi bán ba quả táo.|Tôi đang mua ba quả táo.
-Cuối câu, báo tình hình đã thay đổi|下雨[xiàyǔ] 了[le] 。|Trời mưa rồi.|Trời sắp hết mưa.|Trời không mưa.|Trời hay mưa.
-# 不
-Phủ định thói quen, ý muốn, tính chất|我[wǒ] 不[bù] 喝茶[hēchá] 。|Tôi không uống trà.|Tôi chưa uống trà.|Tôi đã không uống trà.|Đừng uống trà.
+# 也
+Cũng|我[wǒ] 也[yě] 喜欢[xǐhuan] 猫[māo] 。|Tôi cũng thích mèo.|Tôi chỉ thích mèo.|Tôi không thích mèo.|Tôi thích mèo hơn.
+# 都
+Tất cả đều|我们[wǒmen] 都[dōu] 是[shì] 学生[xuéshēng] 。|Chúng tôi đều là học sinh.|Chúng tôi không phải học sinh.|Có người trong chúng tôi là học sinh.|Chỉ tôi là học sinh.
+# 和
+Nối hai danh từ: "và, với"|我[wǒ] 和[hé] 他[tā] 是[shì] 同学[tóngxué] 。|Tôi và anh ấy là bạn học.|Tôi không phải bạn học anh ấy.|Tôi hay anh ấy là bạn học?|Anh ấy có bạn học.
+# 有
+Nói ai có, sở hữu gì|我[wǒ] 有[yǒu] 两个[liǎnggè] 姐姐[jiějie] 。|Tôi có hai chị gái.|Tôi là chị cả.|Hai chị gái có tôi.|Tôi không có chị gái.
+Nói ở một nơi có vật, người gì|桌子[zhuōzi] 上[shàng] 有[yǒu] 一[yī] 本书[běnshū] 。|Trên bàn có một quyển sách.|Quyển sách này ở trên bàn tôi.|Dưới bàn có một quyển sách.|Trên bàn không có sách.
 # 没（有）
 Phủ định việc trong quá khứ hoặc sự sở hữu|我[wǒ] 昨天[zuótiān] 没[méi] 上班[shàngbān] 。|Hôm qua tôi không đi làm.|Hôm nay tôi không đi làm.|Hôm qua tôi đi làm.|Tôi không muốn đi làm.
-# 不要
-Bảo ai đừng làm gì|上课[shàngkè] 不要[búyào] 说话[shuōhuà] 。|Trong giờ học đừng nói chuyện.|Trong giờ học hãy nói chuyện.|Trong giờ học không ai nói chuyện.|Hết giờ học hãy nói chuyện.
+# 在
+Nói người, vật ở đâu|妈妈[māma] 在家[zàijiā] 。|Mẹ ở nhà.|Mẹ về nhà.|Mẹ có nhà.|Mẹ không ở nhà.
+Đứng trước động từ, nêu nơi diễn ra hành động|我[wǒ] 在[zài] 学校[xuéxiào] 吃[chī] 午饭[wǔfàn] 。|Tôi ăn trưa ở trường.|Tôi về trường sau bữa trưa.|Ở trường không có bữa trưa.|Tôi ăn trưa rồi đến trường.
+Đứng trước động từ, nói hành động đang diễn ra|他[tā] 在[zài] 看电视[kàndiànshì] 。|Anh ấy đang xem tivi.|Anh ấy xem tivi rồi.|Anh ấy muốn xem tivi.|Anh ấy ở chỗ tivi.
+# 哪儿・哪里
+Hỏi nơi chốn: "ở đâu"|你[nǐ] 住[zhù] 在[zài] 哪儿[nǎr] ？|Bạn sống ở đâu?|Bạn sống với ai?|Bạn sống ở đó à?|Nhà nào là của bạn?
+# 上・下・里・前・后
+Chỉ vị trí, đứng sau danh từ|猫[māo] 在[zài] 椅子[yǐzi] 下[xià] 。|Con mèo ở dưới ghế.|Con mèo ở trên ghế.|Con mèo ở sau ghế.|Con mèo nhảy xuống ghế.
+# 哪
+Hỏi chọn trong nhiều cái: "nào"|你[nǐ] 是[shì] 哪[nǎ] 国人[guórén] ？|Bạn là người nước nào?|Nước bạn có bao nhiêu người?|Bạn có phải người Trung Quốc không?|Bạn ở nước ngoài à?
+# 几・多少
+Hỏi số lượng: 几 cho số nhỏ, 多少 cho số bất kỳ|你们[nǐmen] 学校[xuéxiào] 有[yǒu] 多少[duōshao] 学生[xuéshēng] ？|Trường các bạn có bao nhiêu học sinh?|Trường các bạn có nhiều học sinh.|Trường bạn có mấy lớp?|Học sinh trường nào đông?
+# Lượng từ 个、本、件、口、块
+Đứng giữa số và danh từ để đếm|我家[wǒjiā] 有[yǒu] 四口[sìkǒu] 人[rén] 。|Nhà tôi có bốn người.|Nhà tôi ở số bốn.|Bốn người đến nhà tôi.|Nhà tôi có bốn cái miệng.
+# 们
+Thêm sau đại từ, danh từ chỉ người để thành số nhiều|老师[lǎoshī] 们[men] 都[dōu] 来[lái] 了[le] 。|Các thầy cô đều đến rồi.|Một thầy giáo đến rồi.|Thầy cô chưa đến.|Chúng tôi gọi thầy cô đến.
+# Cách nói ngày giờ
+Thời gian nói từ lớn đến nhỏ, đứng trước động từ|我[wǒ] 早上[zǎoshang] 七点[qīdiǎn] 起床[qǐchuáng] 。|Tôi dậy lúc bảy giờ sáng.|Tôi dậy trước bảy giờ sáng.|Tôi ngủ bảy tiếng.|Bảy giờ sáng tôi đi ngủ.
+# 第 + số
+Tạo số thứ tự|这[zhè] 是[shì] 我[wǒ] 第一次[dìyīcì] 来[lái] 中国[Zhōngguó] 。|Đây là lần đầu tôi đến Trung Quốc.|Tôi đến Trung Quốc một lần rồi.|Tôi đến Trung Quốc ngày mùng một.|Đây là lần cuối tôi đến Trung Quốc.
+# 很・非常・太・真
+Chỉ mức độ cao của tính chất|今天[jīntiān] 非常[fēicháng] 热[rè] 。|Hôm nay cực kỳ nóng.|Hôm nay hơi nóng.|Hôm nay không nóng.|Hôm nay nóng hơn hôm qua.
+# 怎么样
+Hỏi ý kiến, tình trạng: "như thế nào"|今天天气[jīntiāntiānqì] 怎么样[zěnmeyàng] ？|Hôm nay thời tiết thế nào?|Hôm nay thời tiết đẹp.|Hôm nay là ngày mấy?|Sao hôm nay trời mưa?
+# 有点儿
+Hơi, một chút (thường không vừa ý)|我[wǒ] 有点儿[yǒudiǎnr] 累[lèi] 。|Tôi hơi mệt.|Tôi rất mệt.|Tôi không mệt.|Tôi có một ít.
+# 想
+Muốn, có mong ước làm gì|我[wǒ] 想[xiǎng] 去[qù] 中国[Zhōngguó] 。|Tôi muốn đi Trung Quốc.|Tôi đã đi Trung Quốc.|Tôi phải đi Trung Quốc.|Tôi không đi Trung Quốc.
+# 要
+Muốn chắc chắn, sẽ làm; cần|我[wǒ] 要[yào] 买[mǎi] 一件[yījiàn] 衣服[yīfu] 。|Tôi muốn mua một bộ quần áo.|Tôi mua một bộ quần áo rồi.|Tôi không cần mua quần áo.|Tôi bán một bộ quần áo.
 # 会
 Biết làm gì nhờ học|我会[wǒhuì] 说[shuō] 汉语[Hànyǔ] 。|Tôi biết nói tiếng Trung.|Tôi đang nói tiếng Trung.|Tôi muốn nói tiếng Trung.|Tôi nghe tiếng Trung.
 # 能
 Có khả năng, có điều kiện làm|你[nǐ] 明天[míngtiān] 能[néng] 来[lái] 吗[ma] ？|Mai bạn đến được không?|Mai bạn phải đến à?|Mai bạn muốn đến à?|Mai ai đến?
 # 可以
 Được phép làm|这儿[zhèr] 可以[kěyǐ] 打电话[dǎdiànhuà] 吗[ma] ？|Ở đây gọi điện được không?|Ở đây có điện thoại không?|Ai gọi điện ở đây?|Ở đây phải gọi điện à?
-# 想
-Muốn, có mong ước làm gì|我[wǒ] 想[xiǎng] 去[qù] 中国[Zhōngguó] 。|Tôi muốn đi Trung Quốc.|Tôi đã đi Trung Quốc.|Tôi phải đi Trung Quốc.|Tôi không đi Trung Quốc.
-# 要
-Muốn chắc chắn, sẽ làm; cần|我[wǒ] 要[yào] 买[mǎi] 一件[yījiàn] 衣服[yīfu] 。|Tôi muốn mua một bộ quần áo.|Tôi mua một bộ quần áo rồi.|Tôi không cần mua quần áo.|Tôi bán một bộ quần áo.
-# 什么
-Hỏi về đồ vật, sự việc: "cái gì"|你[nǐ] 喜欢[xǐhuan] 吃[chī] 什么[shénme] ？|Bạn thích ăn gì?|Bạn thích ăn ở đâu?|Bạn không thích ăn à?|Khi nào bạn ăn?
-# 谁
-Hỏi về người: "ai"|那个[nàge] 人[rén] 是[shì] 谁[shuí] ？|Người kia là ai?|Người kia ở đâu?|Ai cũng biết người kia.|Người kia làm gì?
-# 哪儿・哪里
-Hỏi nơi chốn: "ở đâu"|你[nǐ] 住[zhù] 在[zài] 哪儿[nǎr] ？|Bạn sống ở đâu?|Bạn sống với ai?|Bạn sống ở đó à?|Nhà nào là của bạn?
-# 哪
-Hỏi chọn trong nhiều cái: "nào"|你[nǐ] 是[shì] 哪[nǎ] 国人[guórén] ？|Bạn là người nước nào?|Nước bạn có bao nhiêu người?|Bạn có phải người Trung Quốc không?|Bạn ở nước ngoài à?
+# 去/来 + động từ (câu liên động)
+Đi hoặc đến để làm gì|我[wǒ] 去[qù] 商店[shāngdiàn] 买[mǎi] 东西[dōngxi] 。|Tôi đi cửa hàng mua đồ.|Tôi mua đồ rồi đi cửa hàng.|Cửa hàng bán đồ cho tôi.|Tôi mua cửa hàng.
 # 怎么
 Hỏi cách làm: "thế nào, bằng cách nào"|这个[zhège] 字[zì] 怎么[zěnme] 写[xiě] ？|Chữ này viết thế nào?|Vì sao viết chữ này?|Ai viết chữ này?|Chữ này là chữ gì?
-# 怎么样
-Hỏi ý kiến, tình trạng: "như thế nào"|今天天气[jīntiāntiānqì] 怎么样[zěnmeyàng] ？|Hôm nay thời tiết thế nào?|Hôm nay thời tiết đẹp.|Hôm nay là ngày mấy?|Sao hôm nay trời mưa?
-# 几・多少
-Hỏi số lượng: 几 cho số nhỏ, 多少 cho số bất kỳ|你们[nǐmen] 学校[xuéxiào] 有[yǒu] 多少[duōshao] 学生[xuéshēng] ？|Trường các bạn có bao nhiêu học sinh?|Trường các bạn có nhiều học sinh.|Trường bạn có mấy lớp?|Học sinh trường nào đông?
-# 多 + tính từ
-Hỏi mức độ: bao nhiêu tuổi, bao lớn|你[nǐ] 的[de] 孩子[háizi] 多[duō] 大[dà] ？|Con bạn bao nhiêu tuổi?|Con bạn lớn thật.|Bạn có nhiều con không?|Con bạn có lớn không?
-# 很・非常・太・真
-Chỉ mức độ cao của tính chất|今天[jīntiān] 非常[fēicháng] 热[rè] 。|Hôm nay cực kỳ nóng.|Hôm nay hơi nóng.|Hôm nay không nóng.|Hôm nay nóng hơn hôm qua.
-# 有点儿
-Hơi, một chút (thường không vừa ý)|我[wǒ] 有点儿[yǒudiǎnr] 累[lèi] 。|Tôi hơi mệt.|Tôi rất mệt.|Tôi không mệt.|Tôi có một ít.
-# 都
-Tất cả đều|我们[wǒmen] 都[dōu] 是[shì] 学生[xuéshēng] 。|Chúng tôi đều là học sinh.|Chúng tôi không phải học sinh.|Có người trong chúng tôi là học sinh.|Chỉ tôi là học sinh.
-# 也
-Cũng|我[wǒ] 也[yě] 喜欢[xǐhuan] 猫[māo] 。|Tôi cũng thích mèo.|Tôi chỉ thích mèo.|Tôi không thích mèo.|Tôi thích mèo hơn.
+# 正在
+Đang làm (nhấn mạnh lúc này)|他们[tāmen] 正在[zhèngzài] 上课[shàngkè] 。|Họ đang học.|Họ tan học rồi.|Họ sắp vào học.|Họ không đi học.
+# 了
+Đứng sau động từ, việc đã hoàn thành|我[wǒ] 买[mǎi] 了[le] 三个[sāngè] 苹果[píngguǒ] 。|Tôi đã mua ba quả táo.|Tôi muốn mua ba quả táo.|Tôi bán ba quả táo.|Tôi đang mua ba quả táo.
+Cuối câu, báo tình hình đã thay đổi|下雨[xiàyǔ] 了[le] 。|Trời mưa rồi.|Trời sắp hết mưa.|Trời không mưa.|Trời hay mưa.
+# 吧
+Đề nghị, rủ rê ở cuối câu|我们[wǒmen] 走[zǒu] 吧[ba] 。|Chúng ta đi thôi.|Chúng ta đi rồi.|Chúng ta không đi.|Chúng ta đi đâu?
 # 还
 Vẫn còn; ngoài ra còn|我[wǒ] 还[hái] 没[méi] 吃饭[chīfàn] 。|Tôi vẫn chưa ăn cơm.|Tôi ăn cơm rồi.|Tôi không ăn cơm nữa.|Tôi còn cơm.
 # 再
 Lại nữa (việc chưa xảy ra)|请[qǐng] 再说[zàishuō] 一次[yīcì] 。|Xin nói lại một lần nữa.|Anh đã nói lại rồi.|Đừng nói nữa.|Xin nói một lần thôi.
-# 正在
-Đang làm (nhấn mạnh lúc này)|他们[tāmen] 正在[zhèngzài] 上课[shàngkè] 。|Họ đang học.|Họ tan học rồi.|Họ sắp vào học.|Họ không đi học.
-# 和
-Nối hai danh từ: "và, với"|我[wǒ] 和[hé] 他[tā] 是[shì] 同学[tóngxué] 。|Tôi và anh ấy là bạn học.|Tôi không phải bạn học anh ấy.|Tôi hay anh ấy là bạn học?|Anh ấy có bạn học.
 # 对
 Đối với, hướng tới ai|老师[lǎoshī] 对[duì] 我们[wǒmen] 很[hěn] 好[hǎo] 。|Thầy đối với chúng tôi rất tốt.|Chúng tôi rất tốt với thầy.|Thầy nói chúng tôi đúng.|Thầy của chúng tôi giỏi.
-# Lượng từ 个、本、件、口、块
-Đứng giữa số và danh từ để đếm|我家[wǒjiā] 有[yǒu] 四口[sìkǒu] 人[rén] 。|Nhà tôi có bốn người.|Nhà tôi ở số bốn.|Bốn người đến nhà tôi.|Nhà tôi có bốn cái miệng.
-# 第 + số
-Tạo số thứ tự|这[zhè] 是[shì] 我[wǒ] 第一次[dìyīcì] 来[lái] 中国[Zhōngguó] 。|Đây là lần đầu tôi đến Trung Quốc.|Tôi đến Trung Quốc một lần rồi.|Tôi đến Trung Quốc ngày mùng một.|Đây là lần cuối tôi đến Trung Quốc.
-# 们
-Thêm sau đại từ, danh từ chỉ người để thành số nhiều|老师[lǎoshī] 们[men] 都[dōu] 来[lái] 了[le] 。|Các thầy cô đều đến rồi.|Một thầy giáo đến rồi.|Thầy cô chưa đến.|Chúng tôi gọi thầy cô đến.
-# 上・下・里・前・后
-Chỉ vị trí, đứng sau danh từ|猫[māo] 在[zài] 椅子[yǐzi] 下[xià] 。|Con mèo ở dưới ghế.|Con mèo ở trên ghế.|Con mèo ở sau ghế.|Con mèo nhảy xuống ghế.
-# Động từ + 不 + động từ
-Câu hỏi chính phản|你[nǐ] 去不去[qùbùqù] ？|Bạn có đi không?|Bạn không đi à, sao vậy?|Bạn đi đâu?|Bạn đi rồi à?
-# 去/来 + động từ (câu liên động)
-Đi hoặc đến để làm gì|我[wǒ] 去[qù] 商店[shāngdiàn] 买[mǎi] 东西[dōngxi] 。|Tôi đi cửa hàng mua đồ.|Tôi mua đồ rồi đi cửa hàng.|Cửa hàng bán đồ cho tôi.|Tôi mua cửa hàng.
 # 给 + người + vật
 Câu hai tân ngữ: cho ai cái gì|他[tā] 给[gěi] 我[wǒ] 一[yī] 本书[běnshū] 。|Anh ấy cho tôi một quyển sách.|Tôi cho anh ấy một quyển sách.|Anh ấy mượn tôi quyển sách.|Anh ấy đọc sách cho tôi.
-# Cách nói ngày giờ
-Thời gian nói từ lớn đến nhỏ, đứng trước động từ|我[wǒ] 早上[zǎoshang] 七点[qīdiǎn] 起床[qǐchuáng] 。|Tôi dậy lúc bảy giờ sáng.|Tôi dậy trước bảy giờ sáng.|Tôi ngủ bảy tiếng.|Bảy giờ sáng tôi đi ngủ.
+# 多 + tính từ
+Hỏi mức độ: bao nhiêu tuổi, bao lớn|你[nǐ] 的[de] 孩子[háizi] 多[duō] 大[dà] ？|Con bạn bao nhiêu tuổi?|Con bạn lớn thật.|Bạn có nhiều con không?|Con bạn có lớn không?
+# Động từ + 不 + động từ
+Câu hỏi chính phản|你[nǐ] 去不去[qùbùqù] ？|Bạn có đi không?|Bạn không đi à, sao vậy?|Bạn đi đâu?|Bạn đi rồi à?
+# 不要
+Bảo ai đừng làm gì|上课[shàngkè] 不要[búyào] 说话[shuōhuà] 。|Trong giờ học đừng nói chuyện.|Trong giờ học hãy nói chuyện.|Trong giờ học không ai nói chuyện.|Hết giờ học hãy nói chuyện.

@@ -18,8 +18,8 @@ const so = (v, m = 1e7) => Math.max(0, Math.min(m, Math.floor(+v) || 0));
 /* Chỉ giữ đúng những mục cho phép, đúng kiểu, có giới hạn, để không ai nhét dữ liệu lạ vào máy chủ */
 function loc(d, days) {
   d = d && typeof d === 'object' ? d : {}; const o = { ten: String(d.ten || '').slice(0, 14), dung: so(d.dung), cau: so(d.cau), tran: so(d.tran), thang: so(d.thang), dkt: so(d.dkt), dkw: so(d.dkw), ky: so(d.ky, 9999), hoc: {} };
-  if (d.hoc && typeof d.hoc === 'object') for (const k of Object.keys(d.hoc).slice(0, 60)) {
-    if (!/^(np-|on-)?(en|zh|ja)-[a-z0-9]{1,3}$/.test(k) || !d.hoc[k] || typeof d.hoc[k] !== 'object') continue; const b = {}; let n = 0;
+  if (d.hoc && typeof d.hoc === 'object') for (const k of Object.keys(d.hoc).slice(0, 90)) {
+    if (!/^(np-|on-|b2-|np2-)?(en|zh|ja)-[a-z0-9]{1,3}$/.test(k) || !d.hoc[k] || typeof d.hoc[k] !== 'object') continue; const b = {}; let n = 0;
     for (const i of Object.keys(d.hoc[k])) if (/^\d{1,3}$/.test(i) && n++ < 260) b[i] = so(d.hoc[k][i], 100); o.hoc[k] = b;
   }
   // từ đã học của mỗi cấp độ: a = đúng 1 lần, b = đã thuộc (đúng 2 lần). Mỗi từ là 1 mã 4 ký tự (xem hàm ma trong tu-vung.js)
@@ -74,6 +74,13 @@ function makeTaiKhoan(kho) {
     on('th:lay', async d => { const k = bo(d); if (!s.tk || !kho.lay(s.tk) || !k) return { het: 1 }; return { ok: 1, s: kho.hoc(s.tk, k) }; });
     on('th:gui', async d => { const k = bo(d); if (!s.tk || !kho.lay(s.tk) || !k) return { het: 1 }; const T = kho.hoc(s.tk, k) || TH.moi(k), n = phut(), nhan = []; for (const e of (Array.isArray(d.ev) ? d.ev : []).slice(0, 200)) { const x = TH.sach(e, n); if (e && typeof e.id === 'string') nhan.push(e.id); if (x) TH.ap(T, x); } kho.luuHoc(s.tk, k, T); return { ok: 1, nhan, rev: T.rev, s: d.rev === T.rev ? undefined : T }; });
     on('th:gop', async d => { const k = bo(d); if (!s.tk || !kho.lay(s.tk) || !k) return { het: 1 }; const T = TH.gop(kho.hoc(s.tk, k) || TH.moi(k), d.s, phut()); kho.luuHoc(s.tk, k, T); return { ok: 1, s: T }; });
+    // học lại từ đầu: xóa tiến độ của những tiếng được chọn, giữ tài khoản, trận đấu, điểm thưởng, chuỗi ngày
+    on('th:xoa', async d => {
+      const r = s.tk && kho.lay(s.tk), L = ['en', 'zh', 'ja'].filter(x => Array.isArray(d.l) && d.l.includes(x)); if (!r) return { het: 1 }; if (!L.length) return { loi: 'Chưa chọn tiếng nào.' };
+      for (const k of Object.keys(TH.THANG)) if (L.includes(k.slice(0, 2)) && kho.hoc(s.tk, k)) kho.luuHoc(s.tk, k, TH.moi(k));
+      const x = loc(r.d, r.d.ngay); for (const k of Object.keys(x.hoc)) if (L.includes(k.replace(/^(b2|np2|np|on)-/, '').slice(0, 2))) delete x.hoc[k]; for (const k of Object.keys(x.tu)) if (L.includes(k.slice(0, 2))) delete x.tu[k];
+      r.d = x; kho.luu(s.tk, r); return ra(s.tk, x);
+    });
     on('tk:xoa', async d => { const r = s.tk && kho.lay(s.tk); if (!r) return { het: 1 }; if (chan('u' + s.tk, 10)) return { loi: 'Thử quá nhiều lần, đợi 10 phút nhé.' }; if (!kOk(d) || !bang(await bam(r.m + d.k), r.h)) return { loi: 'Mật khẩu chưa đúng.' }; kho.xoa(s.tk); s.tk = null; return { ok: 1 }; });
   }
   return { onConnection };

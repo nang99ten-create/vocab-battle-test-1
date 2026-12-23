@@ -1,65 +1,33 @@
-# 把 + 在/到
-Đưa vật tới vị trí nào đó|请[qǐng] 把[bǎ] 书[shū] 放在[fàngzài] 桌子[zhuōzi] 上[shàng] 。|Xin đặt sách lên bàn.|Sách ở trên bàn.|Xin lấy sách trên bàn.|Bàn đặt cạnh sách.
-# 把 + kết quả
-Xử lý vật và nêu kết quả|我[wǒ] 把[bǎ] 作业[zuòyè] 做[zuò] 完[wán] 了[le] 。|Tôi đã làm xong bài tập.|Tôi đang làm bài tập.|Tôi chưa làm bài tập.|Tôi quên bài tập.
-# 被
-Bị động: bị, được ai làm gì|我[wǒ] 的[de] 自行车[zìxíngchē] 被[bèi] 偷[tōu] 了[le] 。|Xe đạp của tôi bị trộm rồi.|Tôi trộm xe đạp.|Tôi mất chìa khóa xe đạp.|Xe đạp của tôi bị hỏng.
-# 只要……就……
-Chỉ cần thì|只要[zhǐyào] 努力[nǔlì] ， 就[jiù] 会[huì] 成功[chénggōng] 。|Chỉ cần nỗ lực là sẽ thành công.|Chỉ có nỗ lực mới thành công.|Dù nỗ lực cũng không thành công.|Thành công thì thôi nỗ lực.
-# 只有……才……
-Chỉ có mới (điều kiện duy nhất)|只有[zhǐyǒu] 你[nǐ] 去[qù] ， 他[tā] 才[cái] 会[huì] 来[lái] 。|Chỉ khi bạn đi anh ấy mới đến.|Bạn đi thì anh ấy không đến.|Chỉ có bạn đi, anh ấy không đi.|Anh ấy đến rồi bạn mới đi.
+# 一直
+Suốt, liên tục; đi thẳng|他[tā] 一直[yìzhí] 在[zài] 等[děng] 你[nǐ] 。|Anh ấy vẫn luôn đợi bạn.|Anh ấy đợi bạn một lần.|Anh ấy hết đợi bạn rồi.|Anh ấy sẽ đợi bạn.
+# 越来越
+Càng ngày càng|天气[tiānqì] 越来越[yuèláiyuè] 热[rè] 了[le] 。|Trời càng ngày càng nóng.|Trời nóng lên rồi mát.|Trời nóng nhất hôm nay.|Trời bớt nóng rồi.
+# 比较・更・特别・挺
+Các mức độ: khá, càng hơn, đặc biệt|这家[zhèjiā] 饭馆[fànguǎn] 的[de] 菜[cài] 比较[bǐjiào] 辣[là] 。|Món ở quán này khá cay.|Món ở quán này không cay.|Món ở quán này cay nhất.|So với quán này món kia cay.
+# 先……再/然后……
+Trước tiên rồi sau đó|我们[wǒmen] 先[xiān] 吃饭[chīfàn] ， 然后[ránhòu] 看[kàn] 电影[diànyǐng] 。|Chúng ta ăn cơm trước rồi xem phim.|Chúng ta xem phim trước rồi ăn cơm.|Chúng ta vừa ăn vừa xem phim.|Chúng ta ăn cơm chứ không xem phim.
 # 如果……就……
 Nếu thì|如果[rúguǒ] 明天[míngtiān] 下雨[xiàyǔ] ， 我[wǒ] 就[jiù] 不[bù] 去[qù] 。|Nếu mai mưa thì tôi không đi.|Mai mưa tôi vẫn đi.|Vì mai mưa nên tôi đi.|Mai tôi đi thì trời mưa.
 # ……的话
 Nếu (văn nói)|有[yǒu] 时间[shíjiān] 的话[dehuà] ， 来[lái] 我家[wǒjiā] 玩吧[wánba] 。|Nếu có thời gian thì đến nhà tôi chơi.|Anh ấy nói có thời gian đến nhà tôi.|Tôi có thời gian nên đến nhà bạn.|Không có thời gian thì cũng đến.
-# 不但……而且……
-Không những mà còn|他[tā] 不但[búdàn] 聪明[cōngmíng] ， 而且[érqiě] 很[hěn] 努力[nǔlì] 。|Anh ấy không những thông minh mà còn rất chăm.|Anh ấy thông minh nhưng lười.|Anh ấy không thông minh nhưng chăm.|Anh ấy chăm nên mới thông minh.
-# 为了
-Để, vì mục đích|为了[wèile] 学好[xuéhǎo] 中文[Zhōngwén] ， 他[tā] 去[qù] 了[le] 中国[Zhōngguó] 。|Để học tốt tiếng Trung, anh ấy đã đến Trung Quốc.|Vì ở Trung Quốc nên anh ấy giỏi tiếng Trung.|Anh ấy học tiếng Trung xong mới đi.|Anh ấy dạy tiếng Trung ở Trung Quốc.
-# 先……再/然后……
-Trước tiên rồi sau đó|我们[wǒmen] 先[xiān] 吃饭[chīfàn] ， 然后[ránhòu] 看[kàn] 电影[diànyǐng] 。|Chúng ta ăn cơm trước rồi xem phim.|Chúng ta xem phim trước rồi ăn cơm.|Chúng ta vừa ăn vừa xem phim.|Chúng ta ăn cơm chứ không xem phim.
+# 把 + 在/到
+Đưa vật tới vị trí nào đó|请[qǐng] 把[bǎ] 书[shū] 放在[fàngzài] 桌子[zhuōzi] 上[shàng] 。|Xin đặt sách lên bàn.|Sách ở trên bàn.|Xin lấy sách trên bàn.|Bàn đặt cạnh sách.
+# 把 + kết quả
+Xử lý vật và nêu kết quả|我[wǒ] 把[bǎ] 作业[zuòyè] 做[zuò] 完[wán] 了[le] 。|Tôi đã làm xong bài tập.|Tôi đang làm bài tập.|Tôi chưa làm bài tập.|Tôi quên bài tập.
 # 或者……或者……
 Hoặc là hoặc là (câu kể)|周末[zhōumò] 我[wǒ] 或者[huòzhě] 看书[kànshū] ， 或者[huòzhě] 睡觉[shuìjiào] 。|Cuối tuần tôi hoặc đọc sách hoặc ngủ.|Cuối tuần tôi đọc sách rồi ngủ.|Cuối tuần bạn đọc sách hay ngủ?|Cuối tuần tôi không đọc sách cũng không ngủ.
 # 一边……一边……
 Vừa làm này vừa làm kia|他[tā] 一边[yìbiān] 走路[zǒulù] 一边[yìbiān] 听[tīng] 音乐[yīnyuè] 。|Anh ấy vừa đi vừa nghe nhạc.|Anh ấy đi xong rồi nghe nhạc.|Anh ấy đi một bên đường nghe nhạc.|Anh ấy dừng lại nghe nhạc.
-# 又……又……
-Vừa có tính chất này vừa có tính chất kia|这个[zhège] 房间[fángjiān] 又[yòu] 大[dà] 又[yòu] 干净[gānjìng] 。|Phòng này vừa rộng vừa sạch.|Phòng này rộng nhưng bẩn.|Phòng này lại to thêm.|Phòng này nhỏ mà sạch.
-# 一会儿……一会儿……
-Lúc thì lúc thì, thay đổi liên tục|天气[tiānqì] 一会儿[yíhuìr] 冷[lěng] ， 一会儿[yíhuìr] 热[rè] 。|Thời tiết lúc lạnh lúc nóng.|Thời tiết lạnh một lát thôi.|Thời tiết vừa ấm vừa mát.|Lát nữa trời sẽ nóng.
-# 除了……以外，都……
-Trừ ra thì tất cả đều|除了[chúle] 他[tā] 以外[yǐwài] ， 我们[wǒmen] 都[dōu] 去过[qùguò] 。|Trừ anh ấy ra, chúng tôi đều đi rồi.|Cả anh ấy và chúng tôi đều đi rồi.|Chỉ anh ấy đi rồi.|Chúng tôi chưa ai đi.
-# 除了……以外，还/也……
-Ngoài ra còn|除了[chúle] 英语[yīngyǔ] ， 他[tā] 还[hái] 会[huì] 说[shuō] 法语[fǎyǔ] 。|Ngoài tiếng Anh anh ấy còn nói được tiếng Pháp.|Anh ấy chỉ nói được tiếng Anh.|Anh ấy nói được mọi thứ tiếng trừ tiếng Pháp.|Anh ấy không nói được tiếng Anh.
-# 从……起/开始
-Bắt đầu từ mốc nào đó|从[cóng] 明天[míngtiān] 起[qǐ] ， 我[wǒ] 每天[měitiān] 早起[zǎoqǐ] 。|Từ ngày mai tôi sẽ dậy sớm mỗi ngày.|Đến ngày mai tôi thôi dậy sớm.|Mai tôi dậy muộn.|Mỗi ngày tôi dậy sớm hơn một chút.
-# 对……来说
-Đối với ai mà nói|对[duì] 我[wǒ] 来说[láishuō] ， 汉字[Hànzì] 很[hěn] 难[nán] 。|Đối với tôi chữ Hán rất khó.|Người ta bảo tôi chữ Hán khó.|Tôi nói đúng chữ Hán.|Chữ Hán không khó với tôi.
-# 一……也/都不
-Phủ định tuyệt đối: không một chút nào|我[wǒ] 一个[yígè] 人[rén] 也[yě] 不[bù] 认识[rènshi] 。|Tôi không quen một ai cả.|Tôi quen một người.|Có một người không quen tôi.|Tôi đi một mình.
-# 越来越
-Càng ngày càng|天气[tiānqì] 越来越[yuèláiyuè] 热[rè] 了[le] 。|Trời càng ngày càng nóng.|Trời nóng lên rồi mát.|Trời nóng nhất hôm nay.|Trời bớt nóng rồi.
-# 越……越……
-Càng thì càng|雨[yǔ] 越[yuè] 下[xià] 越[yuè] 大[dà] 。|Mưa càng lúc càng to.|Mưa to rồi tạnh.|Mưa không to lắm.|Mưa nhỏ dần.
 # 才
 Nhấn mạnh muộn, chậm, khó khăn|他[tā] 十点[shídiǎn] 才[cái] 来[lái] 。|Mãi mười giờ anh ấy mới đến.|Mới mười giờ anh ấy đã đến.|Anh ấy đến trước mười giờ.|Anh ấy vừa đi lúc mười giờ.
 # 刚・刚刚
 Vừa mới|我[wǒ] 刚[gāng] 下课[xiàkè] 。|Tôi vừa tan học.|Tôi sắp tan học.|Tôi tan học lâu rồi.|Tôi chưa tan học.
-# 一直
-Suốt, liên tục; đi thẳng|他[tā] 一直[yìzhí] 在[zài] 等[děng] 你[nǐ] 。|Anh ấy vẫn luôn đợi bạn.|Anh ấy đợi bạn một lần.|Anh ấy hết đợi bạn rồi.|Anh ấy sẽ đợi bạn.
 # 又
 Lại (việc lặp lại đã xảy ra)|他[tā] 又[yòu] 迟到[chídào] 了[le] 。|Anh ấy lại đến muộn rồi.|Anh ấy sẽ lại đến muộn.|Anh ấy chưa đến muộn lần nào.|Anh ấy cũng đến muộn.
 # 总是
 Luôn luôn|她[tā] 总是[zǒngshì] 很[hěn] 忙[máng] 。|Cô ấy lúc nào cũng bận.|Cô ấy đôi khi bận.|Cô ấy không còn bận.|Cô ấy bận nhất.
 # 马上
 Ngay lập tức|我[wǒ] 马上[mǎshàng] 回来[huílái] 。|Tôi quay lại ngay.|Tôi vừa mới quay lại.|Tôi cưỡi ngựa về.|Tôi lâu nữa mới về.
-# 比较・更・特别・挺
-Các mức độ: khá, càng hơn, đặc biệt|这家[zhèjiā] 饭馆[fànguǎn] 的[de] 菜[cài] 比较[bǐjiào] 辣[là] 。|Món ở quán này khá cay.|Món ở quán này không cay.|Món ở quán này cay nhất.|So với quán này món kia cay.
-# 几乎・差不多
-Gần như, xấp xỉ|我[wǒ] 几乎[jīhū] 每天[měitiān] 都[dōu] 喝咖啡[hēkāfēi] 。|Tôi gần như ngày nào cũng uống cà phê.|Tôi hiếm khi uống cà phê.|Tôi uống mấy cốc cà phê mỗi ngày.|Tôi suýt uống cà phê.
-# 其实
-Thật ra|其实[qíshí] 我[wǒ] 不[bù] 喜欢[xǐhuan] 他[tā] 。|Thật ra tôi không thích anh ấy.|Đương nhiên tôi không thích anh ấy.|Có lẽ tôi không thích anh ấy.|Thật ra anh ấy không thích tôi.
-# 终于
-Cuối cùng cũng (sau chờ đợi)|我[wǒ] 终于[zhōngyú] 找到[zhǎodào] 工作[gōngzuò] 了[le] 。|Cuối cùng tôi cũng tìm được việc.|Tôi bỏ việc cuối cùng.|Tôi vẫn chưa tìm được việc.|Cuối tuần tôi sẽ tìm việc.
 # 应该・该
 Nên, phải|你[nǐ] 应该[yīnggāi] 多[duō] 休息[xiūxi] 。|Bạn nên nghỉ ngơi nhiều hơn.|Bạn đã nghỉ nhiều rồi.|Bạn không cần nghỉ.|Bạn muốn nghỉ thêm.
 # 得（děi）
@@ -70,33 +38,65 @@ Sẵn lòng, bằng lòng|你[nǐ] 愿意[yuànyì] 帮[bāng] 我[wǒ] 吗[ma] 
 Phải, nhất định|你[nǐ] 明天[míngtiān] 必须[bìxū] 来[lái] 。|Mai bạn nhất định phải đến.|Mai bạn có thể đến.|Mai bạn không cần đến.|Mai chắc bạn đến.
 # 不用・不必
 Không cần|你[nǐ] 不用[búyòng] 等[děng] 我[wǒ] 。|Bạn không cần đợi tôi.|Bạn đừng quên đợi tôi.|Bạn không đợi được tôi.|Bạn phải đợi tôi.
-# 向
-Hướng về phía ai, phía nào|他[tā] 向[xiàng] 我[wǒ] 走[zǒu] 过来[guòlái] 。|Anh ấy đi về phía tôi.|Anh ấy đi xa khỏi tôi.|Tôi đi về phía anh ấy.|Anh ấy đi cùng tôi.
-# 关于
-Về, liên quan đến|这[zhè] 是[shì] 一本[yīběn] 关于[guānyú] 历史[lìshǐ] 的[de] 书[shū] 。|Đây là quyển sách về lịch sử.|Đây là quyển sách rất cũ.|Lịch sử không có trong sách này.|Quyển sách này có trong lịch sử.
-# 根据
-Căn cứ theo|根据[gēnjù] 天气预报[tiānqìyùbào] ， 明天[míngtiān] 有[yǒu] 雪[xuě] 。|Theo dự báo thời tiết, mai có tuyết.|Dự báo thời tiết không nói về tuyết.|Vì có tuyết nên có dự báo.|Mai dự báo thời tiết sai.
+# 一……也/都不
+Phủ định tuyệt đối: không một chút nào|我[wǒ] 一个[yígè] 人[rén] 也[yě] 不[bù] 认识[rènshi] 。|Tôi không quen một ai cả.|Tôi quen một người.|Có một người không quen tôi.|Tôi đi một mình.
+# 从……起/开始
+Bắt đầu từ mốc nào đó|从[cóng] 明天[míngtiān] 起[qǐ] ， 我[wǒ] 每天[měitiān] 早起[zǎoqǐ] 。|Từ ngày mai tôi sẽ dậy sớm mỗi ngày.|Đến ngày mai tôi thôi dậy sớm.|Mai tôi dậy muộn.|Mỗi ngày tôi dậy sớm hơn một chút.
+# 为了
+Để, vì mục đích|为了[wèile] 学好[xuéhǎo] 中文[Zhōngwén] ， 他[tā] 去[qù] 了[le] 中国[Zhōngguó] 。|Để học tốt tiếng Trung, anh ấy đã đến Trung Quốc.|Vì ở Trung Quốc nên anh ấy giỏi tiếng Trung.|Anh ấy học tiếng Trung xong mới đi.|Anh ấy dạy tiếng Trung ở Trung Quốc.
 # 跟……一样
 Giống như, bằng|他[tā] 跟[gēn] 我[wǒ] 一样[yíyàng] 高[gāo] 。|Anh ấy cao bằng tôi.|Anh ấy cao hơn tôi.|Anh ấy không cao bằng tôi.|Anh ấy với tôi khác nhau.
 # 比……更/还
 Còn hơn nữa|今天[jīntiān] 比[bǐ] 昨天[zuótiān] 更[gèng] 冷[lěng] 。|Hôm nay còn lạnh hơn hôm qua.|Hôm qua còn lạnh hơn hôm nay.|Hôm nay bớt lạnh hơn hôm qua.|Hôm nay lạnh như hôm qua.
 # 比……多/少/早/晚 + động từ
 Làm nhiều, ít, sớm, muộn hơn bao nhiêu|我[wǒ] 比[bǐ] 他[tā] 早[zǎo] 到[dào] 十分钟[shífēnzhōng] 。|Tôi đến sớm hơn anh ấy mười phút.|Anh ấy đến sớm hơn tôi mười phút.|Tôi đợi anh ấy mười phút nữa.|Tôi đến muộn mười phút.
+# 又……又……
+Vừa có tính chất này vừa có tính chất kia|这个[zhège] 房间[fángjiān] 又[yòu] 大[dà] 又[yòu] 干净[gānjìng] 。|Phòng này vừa rộng vừa sạch.|Phòng này rộng nhưng bẩn.|Phòng này lại to thêm.|Phòng này nhỏ mà sạch.
+# 除了……以外，都……
+Trừ ra thì tất cả đều|除了[chúle] 他[tā] 以外[yǐwài] ， 我们[wǒmen] 都[dōu] 去过[qùguò] 。|Trừ anh ấy ra, chúng tôi đều đi rồi.|Cả anh ấy và chúng tôi đều đi rồi.|Chỉ anh ấy đi rồi.|Chúng tôi chưa ai đi.
+# 除了……以外，还/也……
+Ngoài ra còn|除了[chúle] 英语[yīngyǔ] ， 他[tā] 还[hái] 会[huì] 说[shuō] 法语[fǎyǔ] 。|Ngoài tiếng Anh anh ấy còn nói được tiếng Pháp.|Anh ấy chỉ nói được tiếng Anh.|Anh ấy nói được mọi thứ tiếng trừ tiếng Pháp.|Anh ấy không nói được tiếng Anh.
+# 几乎・差不多
+Gần như, xấp xỉ|我[wǒ] 几乎[jīhū] 每天[měitiān] 都[dōu] 喝咖啡[hēkāfēi] 。|Tôi gần như ngày nào cũng uống cà phê.|Tôi hiếm khi uống cà phê.|Tôi uống mấy cốc cà phê mỗi ngày.|Tôi suýt uống cà phê.
+# 其实
+Thật ra|其实[qíshí] 我[wǒ] 不[bù] 喜欢[xǐhuan] 他[tā] 。|Thật ra tôi không thích anh ấy.|Đương nhiên tôi không thích anh ấy.|Có lẽ tôi không thích anh ấy.|Thật ra anh ấy không thích tôi.
+# 终于
+Cuối cùng cũng (sau chờ đợi)|我[wǒ] 终于[zhōngyú] 找到[zhǎodào] 工作[gōngzuò] 了[le] 。|Cuối cùng tôi cũng tìm được việc.|Tôi bỏ việc cuối cùng.|Tôi vẫn chưa tìm được việc.|Cuối tuần tôi sẽ tìm việc.
+# 向
+Hướng về phía ai, phía nào|他[tā] 向[xiàng] 我[wǒ] 走[zǒu] 过来[guòlái] 。|Anh ấy đi về phía tôi.|Anh ấy đi xa khỏi tôi.|Tôi đi về phía anh ấy.|Anh ấy đi cùng tôi.
+# 关于
+Về, liên quan đến|这[zhè] 是[shì] 一本[yīběn] 关于[guānyú] 历史[lìshǐ] 的[de] 书[shū] 。|Đây là quyển sách về lịch sử.|Đây là quyển sách rất cũ.|Lịch sử không có trong sách này.|Quyển sách này có trong lịch sử.
+# 根据
+Căn cứ theo|根据[gēnjù] 天气预报[tiānqìyùbào] ， 明天[míngtiān] 有[yǒu] 雪[xuě] 。|Theo dự báo thời tiết, mai có tuyết.|Dự báo thời tiết không nói về tuyết.|Vì có tuyết nên có dự báo.|Mai dự báo thời tiết sai.
 # Bổ ngữ khả năng 得/不
 Có làm được hay không|我[wǒ] 听[tīng] 不[bù] 清楚[qīngchu] 。|Tôi nghe không rõ.|Tôi nghe rất rõ.|Tôi không muốn nghe.|Tôi chưa nghe.
-# 极了
-Cực kỳ (đứng sau tính từ)|这个[zhège] 菜[cài] 好吃[hǎochī] 极了[jíle] 。|Món này ngon cực kỳ.|Món này không ngon lắm.|Món này ăn được.|Món này hết ngon rồi.
-# 起来 (nghĩa mở rộng)
-Bắt đầu và tiếp diễn|孩子[háizi] 哭[kū] 起来[qǐlái] 了[le] 。|Đứa bé bật khóc.|Đứa bé nín khóc.|Đứa bé dậy rồi khóc.|Đứa bé khóc xong rồi.
-# 看起来
-Trông có vẻ|他[tā] 看起来[kànqǐlái] 很[hěn] 年轻[niánqīng] 。|Anh ấy trông rất trẻ.|Anh ấy nhìn thấy người trẻ.|Anh ấy thật ra rất già.|Anh ấy đứng dậy nhìn.
-# 不是……吗？
-Câu hỏi tu từ để nhấn mạnh|你[nǐ] 不是[búshì] 去过[qùguò] 上海[shànghǎi] 吗[ma] ？|Chẳng phải bạn từng đến Thượng Hải rồi sao?|Bạn chưa từng đến Thượng Hải à?|Bạn không muốn đến Thượng Hải à?|Bạn có phải người Thượng Hải không?
-# Động từ + 着 + động từ
-Làm việc sau trong tư thế, trạng thái trước|他[tā] 站[zhàn] 着[zhe] 吃饭[chīfàn] 。|Anh ấy đứng ăn cơm.|Anh ấy đứng dậy sau khi ăn.|Anh ấy ngồi ăn cơm.|Anh ấy ăn ở nhà ga.
 # Động từ + tân ngữ + động từ + 得
 Lặp động từ khi có cả tân ngữ và nhận xét|他[tā] 唱[chàng] 歌唱[gēchàng] 得[de] 很[hěn] 好[hǎo] 。|Anh ấy hát rất hay.|Anh ấy thích hát.|Bài hát của anh ấy cũ.|Anh ấy phải hát.
+# 极了
+Cực kỳ (đứng sau tính từ)|这个[zhège] 菜[cài] 好吃[hǎochī] 极了[jíle] 。|Món này ngon cực kỳ.|Món này không ngon lắm.|Món này ăn được.|Món này hết ngon rồi.
+# 看起来
+Trông có vẻ|他[tā] 看起来[kànqǐlái] 很[hěn] 年轻[niánqīng] 。|Anh ấy trông rất trẻ.|Anh ấy nhìn thấy người trẻ.|Anh ấy thật ra rất già.|Anh ấy đứng dậy nhìn.
+# 起来 (nghĩa mở rộng)
+Bắt đầu và tiếp diễn|孩子[háizi] 哭[kū] 起来[qǐlái] 了[le] 。|Đứa bé bật khóc.|Đứa bé nín khóc.|Đứa bé dậy rồi khóc.|Đứa bé khóc xong rồi.
+# Động từ + 着 + động từ
+Làm việc sau trong tư thế, trạng thái trước|他[tā] 站[zhàn] 着[zhe] 吃饭[chīfàn] 。|Anh ấy đứng ăn cơm.|Anh ấy đứng dậy sau khi ăn.|Anh ấy ngồi ăn cơm.|Anh ấy ăn ở nhà ga.
 # 在……上/下/中
 Trong phạm vi, điều kiện nào đó|在[zài] 老师[lǎoshī] 的[de] 帮助[bāngzhù] 下[xià] ， 我[wǒ] 进步[jìnbù] 很大[hěndà] 。|Với sự giúp đỡ của thầy, tôi tiến bộ nhiều.|Tôi giúp thầy tiến bộ nhiều.|Không có thầy tôi tiến bộ nhiều.|Dưới thầy còn có tôi tiến bộ.
 # 疑问代词 + 都 (谁都、什么都)
 Từ hỏi dùng để chỉ "tất cả, bất kỳ"|他[tā] 什么[shénme] 都[dōu] 知道[zhīdào] 。|Cái gì anh ấy cũng biết.|Anh ấy biết điều gì?|Anh ấy không biết gì.|Ai cũng biết anh ấy.
+# 一会儿……一会儿……
+Lúc thì lúc thì, thay đổi liên tục|天气[tiānqì] 一会儿[yíhuìr] 冷[lěng] ， 一会儿[yíhuìr] 热[rè] 。|Thời tiết lúc lạnh lúc nóng.|Thời tiết lạnh một lát thôi.|Thời tiết vừa ấm vừa mát.|Lát nữa trời sẽ nóng.
+# 不但……而且……
+Không những mà còn|他[tā] 不但[búdàn] 聪明[cōngmíng] ， 而且[érqiě] 很[hěn] 努力[nǔlì] 。|Anh ấy không những thông minh mà còn rất chăm.|Anh ấy thông minh nhưng lười.|Anh ấy không thông minh nhưng chăm.|Anh ấy chăm nên mới thông minh.
+# 只要……就……
+Chỉ cần thì|只要[zhǐyào] 努力[nǔlì] ， 就[jiù] 会[huì] 成功[chénggōng] 。|Chỉ cần nỗ lực là sẽ thành công.|Chỉ có nỗ lực mới thành công.|Dù nỗ lực cũng không thành công.|Thành công thì thôi nỗ lực.
+# 只有……才……
+Chỉ có mới (điều kiện duy nhất)|只有[zhǐyǒu] 你[nǐ] 去[qù] ， 他[tā] 才[cái] 会[huì] 来[lái] 。|Chỉ khi bạn đi anh ấy mới đến.|Bạn đi thì anh ấy không đến.|Chỉ có bạn đi, anh ấy không đi.|Anh ấy đến rồi bạn mới đi.
+# 越……越……
+Càng thì càng|雨[yǔ] 越[yuè] 下[xià] 越[yuè] 大[dà] 。|Mưa càng lúc càng to.|Mưa to rồi tạnh.|Mưa không to lắm.|Mưa nhỏ dần.
+# 被
+Bị động: bị, được ai làm gì|我[wǒ] 的[de] 自行车[zìxíngchē] 被[bèi] 偷[tōu] 了[le] 。|Xe đạp của tôi bị trộm rồi.|Tôi trộm xe đạp.|Tôi mất chìa khóa xe đạp.|Xe đạp của tôi bị hỏng.
+# 不是……吗？
+Câu hỏi tu từ để nhấn mạnh|你[nǐ] 不是[búshì] 去过[qùguò] 上海[shànghǎi] 吗[ma] ？|Chẳng phải bạn từng đến Thượng Hải rồi sao?|Bạn chưa từng đến Thượng Hải à?|Bạn không muốn đến Thượng Hải à?|Bạn có phải người Thượng Hải không?
+# 对……来说
+Đối với ai mà nói|对[duì] 我[wǒ] 来说[láishuō] ， 汉字[Hànzì] 很[hěn] 难[nán] 。|Đối với tôi chữ Hán rất khó.|Người ta bảo tôi chữ Hán khó.|Tôi nói đúng chữ Hán.|Chữ Hán không khó với tôi.

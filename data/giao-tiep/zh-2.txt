@@ -1,0 +1,51 @@
+# Nhờ vả
+请问，车站怎么走？|Cho hỏi, bến xe đi thế nào?
+你能帮我一下吗？|Bạn giúp tôi một chút được không?
+可以进来吗？|Tôi vào được không?
+请坐。|Mời ngồi.
+请给我一杯咖啡。|Cho tôi một ly cà phê.
+别着急，慢慢来。|Đừng vội, cứ từ từ.
+没问题！|Không vấn đề gì!
+不好意思，我来晚了。|Ngại quá, tôi đến trễ.
+# Đi lại
+离这儿远吗？|Cách đây có xa không?
+往前走，然后左转。|Đi thẳng rồi rẽ trái.
+坐地铁去比较快。|Đi tàu điện ngầm nhanh hơn.
+我们打车去吧。|Mình bắt xe đi nhé.
+到了告诉我。|Đến nơi báo tôi nhé.
+路上小心。|Đi đường cẩn thận.
+# Mua sắm
+可以便宜一点儿吗？|Bớt một chút được không?
+我可以试试吗？|Tôi thử được không?
+这件衣服很好看。|Bộ đồ này đẹp quá.
+有别的颜色吗？|Có màu khác không?
+可以用手机付钱吗？|Trả tiền bằng điện thoại được không?
+# Ăn uống
+你吃饭了吗？|Bạn ăn cơm chưa?
+我饿了。|Tôi đói rồi.
+我们一起吃饭吧。|Mình cùng ăn cơm nhé.
+这个菜辣不辣？|Món này có cay không?
+买单！|Tính tiền!
+# Sức khỏe
+你怎么了？|Bạn sao vậy?
+我有点儿不舒服。|Tôi hơi khó chịu trong người.
+我头疼。|Tôi đau đầu.
+你要多喝水。|Bạn phải uống nhiều nước.
+好好休息。|Nghỉ ngơi cho khỏe nhé.
+# Trò chuyện
+好久不见！|Lâu rồi không gặp!
+你最近忙吗？|Dạo này bạn bận không?
+周末你做什么？|Cuối tuần bạn làm gì?
+今天比昨天冷。|Hôm nay lạnh hơn hôm qua.
+你去过中国吗？|Bạn từng đến Trung Quốc chưa?
+我也这么想。|Tôi cũng nghĩ vậy.
+真的吗？|Thật không?
+太好了！|Tuyệt quá!
+祝你生日快乐！|Chúc bạn sinh nhật vui vẻ!
+# Học tập
+这个词是什么意思？|Từ này nghĩa là gì?
+我听不懂。|Tôi nghe không hiểu.
+你说得很好。|Bạn nói tốt lắm.
+我每天学习汉语。|Ngày nào tôi cũng học tiếng Trung.
+给我打电话吧。|Gọi điện cho tôi nhé.
+我准备好了。|Tôi chuẩn bị xong rồi.

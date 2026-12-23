@@ -26,7 +26,8 @@
   }
   /* ---------- cấp độ người chơi, sao, từ đã thuộc, nhiệm vụ ---------- */
   const sao = p => (p >= 95 ? 3 : p >= 80 ? 2 : p >= 60 ? 1 : 0), dem = s => (s ? s.length / 4 : 0);
-  const tongSao = pre => Object.keys(hs.hoc).filter(k => !pre || k.replace(/^(np|on)-/, '') === pre).reduce((a, k) => a + Object.values(hs.hoc[k]).reduce((b, p) => b + sao(p), 0), 0);
+  const KH = (np, set) => (np ? 'np2-' : 'b2-') + set;   // điểm từng bài. Bài đã xếp lại từ dễ đến khó ngày 23/12/2026 nên dùng khóa mới, điểm cũ vẫn giữ trong tổng số sao
+  const tongSao = pre => Object.keys(hs.hoc).filter(k => !pre || /^(b2|np2|on)-/.test(k) && k.replace(/^(b2|np2|on)-/, '') === pre).reduce((a, k) => a + Object.values(hs.hoc[k]).reduce((b, p) => b + sao(p), 0), 0);
   const thuoc = k => dem((hs.tu[k] || {}).b), tongThuoc = () => Object.keys(hs.tu).reduce((a, k) => a + thuoc(k), 0);
   const DANH = [[50, 'Huyền thoại'], [35, 'Đại sư'], [20, 'Cao thủ'], [10, 'Chiến binh'], [5, 'Học trò'], [1, 'Tân binh']];
   function nguoi() { const x = hs.dung * 2 + (hs.thang + hs.dkw) * 15 + tongSao() * 20 + hs.diem; let c = 1; while (30 * c * (c + 1) <= x) c++; const a = 30 * c * (c - 1), b = 30 * c * (c + 1); return { x, c, a, b, ten: DANH.find(d => c >= d[0])[1] }; }
@@ -72,7 +73,7 @@
   let moi = false, quen = false;
   const kieuTk = m => { moi = m; $('#tkmoi').hidden = !m; $('#tkp2').required = $('#tkd').required = m; $('#tkquen').hidden = m; $('#tkt').textContent = $('#tkgui').textContent = m ? 'Tạo tài khoản' : 'Đăng nhập'; $('#tkp').autocomplete = m ? 'new-password' : 'current-password'; $('#tkl').textContent = ''; $('#tkg').textContent = m ? 'Tên 3 đến 16 ký tự: chữ không dấu, số, gạch dưới. Hai mật khẩu đều từ 8 ký tự. Mật khẩu dự phòng dùng để lấy lại tài khoản khi quên, nên ghi ra giấy và cất riêng. Chuỗi ngày học trên máy này sẽ được chuyển vào tài khoản.' : ''; document.querySelectorAll('#tkc button').forEach(b => b.setAttribute('aria-pressed', (b.dataset.v === 'moi') === m)); };
   document.querySelectorAll('#tkc button').forEach(b => { b.onclick = () => kieuTk(b.dataset.v === 'moi'); });
-  $('#tkbtn').onclick = () => { quen = false; ve(); $('#tkxf').hidden = true; $('#dTk').showModal(); };
+  $('#tkbtn').onclick = () => { quen = false; ve(); $('#hlf').hidden = true; $('#hlb').hidden = false; $('#hlx').textContent = ''; $('#tkxf').hidden = true; $('#dTk').showModal(); };
   // Băm mật khẩu ngay trên máy người chơi, mật khẩu thật không rời khỏi máy
   async function khoa(u, p) {
     const e = new TextEncoder(), k = await crypto.subtle.importKey('raw', e.encode(p.normalize('NFKC')), 'PBKDF2', false, ['deriveBits']);
@@ -103,6 +104,21 @@
   };
   // tài khoản cũ chưa có mật khẩu dự phòng: đặt thêm
   $('#tkdp').onsubmit = async e => { e.preventDefault(); const p = $('#tkdpp').value, d = $('#tkdpd').value, l = $('#tkdpl'); l.textContent = ''; if (d.length < 8) { l.textContent = 'Mật khẩu dự phòng cần ít nhất 8 ký tự.'; return; } if (d === p) { l.textContent = 'Mật khẩu dự phòng phải khác mật khẩu chính.'; return; } const k = await khoa(tk, p), k2 = await khoa(tk, d); S.emit('tk:duphong', { k, k2 }, x => { if (!x || !x.ok) { l.textContent = (x && x.loi) || 'Chưa lưu được, thử lại nhé.'; return; } $('#tkdpp').value = $('#tkdpd').value = ''; nhan(x); }); };
+  /* Học lại từ đầu: xóa tiến độ học của những tiếng được chọn. Giữ tài khoản, trận thắng, điểm thưởng và chuỗi ngày */
+  const boHoc = (o, L) => { for (const k of Object.keys(o.hoc)) if (L.includes(k.replace(/^(b2|np2|np|on)-/, '').slice(0, 2))) delete o.hoc[k]; for (const k of Object.keys(o.tu)) if (L.includes(k.slice(0, 2))) delete o.tu[k]; };
+  function veXoaHoc() {
+    const F = $('#hlf'), O = $('#hlo'), l = $('#hll'); F.hidden = false; O.textContent = l.textContent = ''; $('#hlb').hidden = true; let n = 0;
+    for (const x of ['en', 'zh', 'ja']) { const da = window.__th ? window.__th.demHoc(x) : 0, t = Object.keys(hs.tu).filter(k => k.startsWith(x)).reduce((a, k) => a + thuoc(k), 0); if (!da && !t && !hs.ngon.includes(x)) continue; n++; const a = el('label', 'hlc'), c = el('input'); c.type = 'checkbox'; c.value = x; a.append(c, el('span', '', NG[x]), el('small', '', da + ' mục đã tự học, ' + t + ' từ đã thuộc')); O.append(a); }
+    if (!n) { l.textContent = 'Chưa có quá trình học nào để xóa.'; $('#hlg').hidden = true; } else $('#hlg').hidden = false; F.scrollIntoView({ block: 'nearest' });
+  }
+  $('#hlb').onclick = veXoaHoc; $('#hlh').onclick = () => { $('#hlf').hidden = true; $('#hlb').hidden = false; };
+  $('#hlf').onsubmit = e => {
+    e.preventDefault(); const L = [...document.querySelectorAll('#hlo input:checked')].map(x => x.value), l = $('#hll'), b = $('#hlg'); l.textContent = ''; if (!L.length) { l.textContent = 'Tích vào tiếng muốn học lại từ đầu.'; return; }
+    const xong = () => { if (window.__th) window.__th.xoaHoc(L); ghi('vbcuoi', null); const m = doc('vbchon', {}); for (const x of L) delete m[x]; ghi('vbchon', m); $('#hlf').hidden = true; $('#hlb').hidden = false; $('#hlx').textContent = 'Đã xóa quá trình học ' + L.map(x => NG[x].replace('Tiếng', 'tiếng')).join(', ') + '. Bạn bắt đầu lại từ bài 1.'; ve(); };
+    if (!tk) { boHoc(hs, L); luu(); return xong(); }
+    b.disabled = true; const cho = setTimeout(() => { b.disabled = false; l.textContent = 'Mạng chậm quá, chưa xóa được. Thử lại nhé.'; }, 12000);
+    S.emit('th:xoa', { l: L }, x => { clearTimeout(cho); b.disabled = false; if (!x || !x.ok) { l.textContent = (x && x.loi) || 'Chưa xóa được, thử lại nhé.'; return; } nhan(x); xong(); });
+  };
   const nhapKhach = () => { if (window.__th) window.__th.hoiGop(); };
   $('#tkra').onclick = () => { S.emit('tk:ra', { tok: doc('vbtk', '') }, () => { }); het(); $('#dTk').close(); };
   $('#tkxoa').onclick = () => { $('#tkxf').hidden = false; $('#tkxp').focus(); };
@@ -151,11 +167,11 @@
     if (mo === 'cap') { const P = $('#cap'); P.textContent = ''; for (const x of KHO.filter(x => x.k.startsWith(ng))) { const b = nut(x.ten, false, () => { nho(ng, [x.k]); sang('cap', { set: x.k, les: [0], loai: 'tv' }); }); b.append(el('small', '', x.ghi), el('small', 'tdo', 'thuộc ' + phan(thuoc(x.k), x.bai.reduce((a, y) => a + y[1], 0)))); P.append(b); } }
     if (mo === 'nd') {
       const P = $('#nd'); P.textContent = ''; const tu = C.bai.reduce((a, x) => a + x[1], 0), nn = C.np.reduce((a, x) => a + x[2], 0);
-      const a = nut('Từ vựng', false, () => sang('nd', { loai: 'tv', les: [baiTiep(C.k, C.bai)] })); a.append(el('small', '', tu.toLocaleString('vi') + ' từ, ' + C.bai.length + ' chủ đề'), el('small', 'tdo', 'Đã thuộc ' + thuoc(C.k) + ' từ (' + phan(thuoc(C.k), tu) + ')')); P.append(a);
-      if (nn) { const b = nut('Ngữ pháp', false, () => sang('nd', { loai: 'np', les: [baiTiep('np-' + C.k, C.np)] })); const xg = Object.values(hs.hoc['np-' + C.k] || {}).filter(p => p >= 60).length; b.append(el('small', '', nn + ' ngữ pháp, ' + C.np.length + ' bài'), el('small', 'tdo', 'Xong ' + xg + '/' + C.np.length + ' bài')); P.append(b); }
+      const a = nut('Từ vựng', false, () => sang('nd', { loai: 'tv', les: [baiTiep(KH(0, C.k), C.bai)] })); a.append(el('small', '', tu.toLocaleString('vi') + ' từ, ' + C.bai.length + ' chủ đề'), el('small', 'tdo', 'Đã thuộc ' + thuoc(C.k) + ' từ (' + phan(thuoc(C.k), tu) + ')')); P.append(a);
+      if (nn) { const b = nut('Ngữ pháp', false, () => sang('nd', { loai: 'np', les: [baiTiep(KH(1, C.k), C.np)] })); const xg = Object.values(hs.hoc[KH(1, C.k)] || {}).filter(p => p >= 60).length; b.append(el('small', '', nn + ' ngữ pháp, ' + C.np.length + ' bài'), el('small', 'tdo', 'Xong ' + xg + '/' + C.np.length + ' bài')); P.append(b); }
     }
     if (mo === 'bai') {
-      const M = np ? C.np : C.bai, D = hs.hoc[(np ? 'np-' : '') + C.k] || {}, B = $('#bai'), les = c.les.length ? c.les : null, key = C.k + c.loai + tk + JSON.stringify(D) + thuoc(C.k), MA = np ? [] : layMa(C.k), TB = (hs.tu[C.k] || {}).b || '', biet = new Set(TB.match(/.{4}/g) || []);
+      const M = np ? C.np : C.bai, D = hs.hoc[KH(np, C.k)] || {}, B = $('#bai'), les = c.les.length ? c.les : null, key = C.k + c.loai + tk + JSON.stringify(D) + thuoc(C.k), MA = np ? [] : layMa(C.k), TB = (hs.tu[C.k] || {}).b || '', biet = new Set(TB.match(/.{4}/g) || []);
       $('#bait').textContent = np ? 'Chọn bài ngữ pháp' : 'Chọn chủ đề'; { const tg = M.reduce((a, x) => a + x[1], 0), ss = Object.values(D).reduce((a, p) => a + sao(p), 0); $('#baig').textContent = np ? 'Bấm vào bài để chọn, trận sẽ hỏi hết các câu. Bạn có ' + ss + '/' + M.length * 3 + ' sao.' : 'Đã thuộc ' + thuoc(C.k) + '/' + tg.toLocaleString('vi') + ' từ (' + phan(thuoc(C.k), tg) + '), ' + ss + '/' + M.length * 3 + ' sao. Chọn được nhiều chủ đề cùng lúc.'; } $('#cacap').parentNode.hidden = $('#baitiep').hidden = np;
       $('#cacap').setAttribute('aria-pressed', !les); $('#cacap').onclick = () => { gui({ les: les ? [] : [0] }); vePhong(room); };
       if (veBai !== key) {                          // chỉ dựng lại danh sách khi đổi cấp độ hoặc nội dung
@@ -186,7 +202,7 @@
     const win = r.w >= 0 && (r.wid ? r.wid === S.id : r.w === me);
     if (t.n) {
       const c0 = nguoi().c; let st = 0;
-      hs.cau += t.n; hs.dung += t.d; hs.tran++; if (win) hs.thang++; if (c.set && c.les.length === 1 && t.n >= 5) { const kk = (c.loai === 'np' ? 'np-' : '') + c.set, h = hs.hoc[kk] = hs.hoc[kk] || {}; st = sao(Math.round(t.d / t.n * 100)); h[c.les[0]] = Math.max(h[c.les[0]] || 0, Math.round(t.d / t.n * 100)); }
+      hs.cau += t.n; hs.dung += t.d; hs.tran++; if (win) hs.thang++; if (c.set && c.les.length === 1 && t.n >= 5) { const kk = KH(c.loai === 'np', c.set), h = hs.hoc[kk] = hs.hoc[kk] || {}; st = sao(Math.round(t.d / t.n * 100)); h[c.les[0]] = Math.max(h[c.les[0]] || 0, Math.round(t.d / t.n * 100)); }
       hs.ten = nm() === 'Chiến binh' ? hs.ten : nm(); const nx = tang({ dung: t.d, tran: 1, thang: win ? 1 : 0, np: c.loai === 'np' ? 1 : 0, thuoc: t.th || 0, bai: st >= 2 ? 1 : 0 }), c1 = nguoi(); luu(); diemDanh(true);
       const kq = el('div', 'thuong'); kq.append(el('p', '', 'Đúng ' + t.d + ' trong ' + t.n + (c.loai === 'np' ? ' câu.' : ' từ.'))); if (st) kq.firstChild.append(' ', saoChu(st)); if (t.th > 0) kq.append(el('p', '', 'Thuộc thêm ' + t.th + ' từ.')); for (const x of nx) kq.append(el('p', 'vang', 'Nhiệm vụ xong: ' + x)); if (c1.c > c0) kq.append(el('p', 'vang', 'Lên cấp ' + c1.c + ', ' + c1.ten + '.')); o.append(kq);
     }

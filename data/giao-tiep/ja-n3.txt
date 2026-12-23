@@ -1,0 +1,49 @@
+# Nói chuyện tự nhiên hơn
+ところで、昨日の試合を見た？|À mà, hôm qua bạn có xem trận đấu không?
+え、本当？知らなかった。|Ơ, thật à? Tôi không biết đấy.
+それで、どうなったの？|Rồi sao nữa?
+まあ、いいんじゃない？|Thì cũng được mà.
+気にしないで。|Đừng để bụng.
+ちょっと考えさせてください。|Cho tôi suy nghĩ một chút.
+どちらでもかまいません。|Cái nào cũng được.
+正直に言うと、あまり好きじゃない。|Nói thật thì tôi không thích lắm.
+人によって違うと思います。|Tôi nghĩ mỗi người mỗi khác.
+話が変わりますが。|Tôi xin chuyển sang chuyện khác.
+# Cảm xúc
+うれしくて涙が出そうです。|Tôi vui đến muốn khóc.
+緊張してきました。|Tôi bắt đầu thấy hồi hộp.
+びっくりさせないでよ。|Đừng làm tôi giật mình chứ.
+思ったより簡単でした。|Dễ hơn tôi nghĩ.
+せっかく来たのに、閉まっていました。|Mất công đến mà lại đóng cửa.
+どうしても納得できません。|Tôi không thể nào chấp nhận được.
+おかげで助かりました。|Nhờ bạn mà tôi đỡ quá.
+# Từ chối và xin lỗi
+申し訳ありませんが、その日は都合が悪いです。|Rất xin lỗi, hôm đó tôi không tiện.
+行きたいのはやまやまなんですが。|Tôi rất muốn đi, nhưng mà…
+迷惑をかけてすみませんでした。|Xin lỗi vì đã làm phiền bạn.
+わざとじゃないんです。|Tôi không cố ý.
+また誘ってください。|Lần sau lại rủ tôi nhé.
+# Ở chỗ làm
+お世話になっております。|Cảm ơn anh chị luôn giúp đỡ (câu mở đầu khi làm việc).
+今、お時間よろしいでしょうか。|Bây giờ anh chị có rảnh không ạ?
+確認してからご連絡します。|Tôi kiểm tra rồi sẽ liên lạc lại.
+会議は三時からに変わりました。|Cuộc họp đổi sang ba giờ.
+できるだけ早くお願いします。|Làm sớm nhất có thể giúp tôi.
+担当の者に代わります。|Tôi xin chuyển máy cho người phụ trách.
+あとは私に任せてください。|Phần còn lại cứ để tôi.
+体調が悪いので、早退してもいいですか。|Tôi không khỏe, xin về sớm được không?
+# Giải quyết rắc rối
+注文したものと違うんですが。|Món này không giống món tôi gọi.
+お湯が出ないんですが、見ていただけますか。|Nước nóng không chảy, xem giúp tôi được không?
+財布を落としたみたいです。|Hình như tôi làm rơi ví rồi.
+返品できますか。|Tôi trả hàng được không?
+電車が遅れているせいで、間に合いそうもありません。|Vì tàu trễ nên chắc tôi không kịp.
+どこに相談すればいいでしょうか。|Tôi nên hỏi ở đâu ạ?
+# Nêu ý kiến
+私の考えでは、もっと時間が必要です。|Theo tôi thì cần thêm thời gian.
+例えば、こういう方法はどうですか。|Ví dụ, cách như thế này thì sao?
+それも一つの考え方ですね。|Đó cũng là một cách nghĩ.
+賛成ですが、心配な点もあります。|Tôi đồng ý, nhưng cũng có điểm lo.
+言いたいことはわかります。|Tôi hiểu ý bạn muốn nói.
+つまり、やめたほうがいいということですね。|Tức là không nên làm, đúng không?
+続ければ続けるほど、上手になります。|Càng làm đều thì càng giỏi.

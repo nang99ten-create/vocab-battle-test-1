@@ -1,0 +1,65 @@
+# Trò chuyện
+お久しぶりです。|Lâu rồi không gặp.
+最近どうですか。|Dạo này bạn thế nào?
+おかげさまで元気です。|Nhờ trời tôi vẫn khỏe.
+どうしたんですか。|Có chuyện gì vậy?
+なるほど。|Ra là vậy.
+そうかもしれません。|Có thể là vậy.
+私もそう思います。|Tôi cũng nghĩ vậy.
+もちろんです。|Tất nhiên rồi.
+楽しみにしています。|Tôi rất mong chờ.
+よかったですね。|Tốt quá nhỉ.
+それは残念ですね。|Tiếc quá nhỉ.
+おめでとうございます。|Chúc mừng bạn.
+# Nhờ vả lịch sự
+ちょっとお願いがあるんですが。|Tôi có chuyện muốn nhờ một chút.
+使い方を教えていただけませんか。|Bạn chỉ giúp tôi cách dùng được không?
+手伝ってくれてありがとう。|Cảm ơn bạn đã giúp tôi.
+荷物を持ちましょうか。|Để tôi xách đồ giúp nhé?
+すみませんが、もう少し大きい声でお願いします。|Xin lỗi, nói to hơn một chút giúp tôi.
+写真を撮っていただけませんか。|Bạn chụp ảnh giúp tôi được không?
+少々お待ちください。|Xin vui lòng chờ một lát.
+お先に失礼します。|Tôi xin phép về trước.
+お疲れさまでした。|Bạn vất vả rồi.
+# Hẹn gặp
+都合はいかがですか。|Bạn có tiện không?
+何時ごろがいいですか。|Khoảng mấy giờ thì được?
+少し遅れます。|Tôi sẽ đến trễ một chút.
+遅れてすみません。|Xin lỗi vì đến trễ.
+約束を忘れないでください。|Đừng quên hẹn nhé.
+着いたら連絡します。|Đến nơi tôi sẽ báo.
+また今度にしましょう。|Để lần sau nhé.
+雨が降ったら、行きません。|Nếu mưa thì tôi không đi.
+# Đi lại
+東京駅までどうやって行けばいいですか。|Đến ga Tokyo thì đi thế nào?
+どこで乗り換えますか。|Đổi tàu ở đâu?
+道に迷ってしまいました。|Tôi bị lạc đường mất rồi.
+この近くに銀行はありますか。|Gần đây có ngân hàng không?
+次の角を右に曲がると、駅があります。|Rẽ phải ở góc tiếp theo là thấy nhà ga.
+終電は何時ですか。|Chuyến tàu cuối lúc mấy giờ?
+予約したいんですが。|Tôi muốn đặt chỗ.
+# Ở quán và cửa hàng
+おすすめは何ですか。|Món nào nên thử?
+試着してもいいですか。|Tôi mặc thử được không?
+もう少し大きいサイズはありますか。|Có cỡ lớn hơn một chút không?
+辛くないものがいいです。|Tôi muốn món không cay.
+これとそれとどちらが安いですか。|Cái này với cái đó cái nào rẻ hơn?
+やっぱりやめておきます。|Thôi, tôi không lấy nữa.
+別々にお願いします。|Tính tiền riêng giúp tôi.
+# Sức khỏe
+気分が悪いんです。|Tôi thấy trong người khó chịu.
+熱があるようです。|Hình như tôi bị sốt.
+昨日から喉が痛いんです。|Tôi đau họng từ hôm qua.
+無理をしないほうがいいですよ。|Bạn đừng cố quá thì hơn.
+早く帰って休んだほうがいいです。|Bạn nên về sớm nghỉ ngơi.
+# Việc học, việc làm
+この漢字は何と読みますか。|Chữ Hán này đọc là gì?
+これはどういう意味ですか。|Cái này nghĩa là gì?
+日本語がだんだん話せるようになりました。|Tôi dần nói được tiếng Nhật rồi.
+明日までに終わらせます。|Tôi sẽ làm xong trước ngày mai.
+何か質問はありますか。|Có câu hỏi nào không?
+間違えてしまいました。|Tôi lỡ làm sai rồi.
+頑張ってください。|Cố lên nhé.
+すぐに直します。|Tôi sửa ngay.
+電話が聞こえにくいです。|Điện thoại nghe không rõ.
+もう一度説明してもらえますか。|Bạn giải thích lại cho tôi được không?

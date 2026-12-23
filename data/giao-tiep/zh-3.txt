@@ -1,0 +1,54 @@
+# Trò chuyện
+你觉得怎么样？|Bạn thấy thế nào?
+我觉得不错。|Tôi thấy được đấy.
+随便，都可以。|Sao cũng được.
+没事，别担心。|Không sao, đừng lo.
+我差点儿忘了。|Suýt nữa tôi quên.
+你先忙，我们以后再聊。|Bạn cứ làm đi, mình nói chuyện sau.
+你说得对。|Bạn nói đúng.
+其实我不太喜欢。|Thật ra tôi không thích lắm.
+让我想一想。|Để tôi nghĩ chút.
+一会儿见！|Lát nữa gặp!
+# Hẹn hò, rủ rê
+你有空儿吗？|Bạn có rảnh không?
+要不要一起去？|Có muốn đi cùng không?
+我们几点见面？|Mấy giờ mình gặp nhau?
+我请客！|Tôi mời!
+对不起，我今天有事。|Xin lỗi, hôm nay tôi có việc.
+改天吧。|Để hôm khác nhé.
+我马上就到。|Tôi đến ngay đây.
+如果下雨，我们就不去了。|Nếu mưa thì mình không đi nữa.
+# Ở quán ăn, khách sạn
+我想订一个房间。|Tôi muốn đặt một phòng.
+请给我看看菜单。|Cho tôi xem thực đơn.
+有什么好吃的？|Có món gì ngon không?
+不要放辣椒。|Đừng cho ớt.
+可以刷卡吗？|Quẹt thẻ được không?
+请帮我打包。|Gói mang về giúp tôi.
+房间里的空调坏了。|Điều hòa trong phòng hỏng rồi.
+# Đi lại
+从这儿到机场要多长时间？|Từ đây ra sân bay mất bao lâu?
+请在前面停一下。|Dừng ở phía trước giúp tôi.
+我迷路了。|Tôi bị lạc đường.
+我的行李不见了。|Hành lý của tôi mất rồi.
+# Sức khỏe
+我感冒了，还有点儿发烧。|Tôi bị cảm, còn hơi sốt.
+这个药怎么吃？|Thuốc này uống thế nào?
+你应该去看医生。|Bạn nên đi khám bác sĩ.
+多穿点儿衣服，别感冒了。|Mặc thêm áo vào, kẻo bị cảm.
+# Việc học, việc làm
+作业写完了吗？|Làm xong bài tập chưa?
+我没听清楚。|Tôi nghe không rõ.
+你可以再解释一下吗？|Bạn giải thích lại được không?
+会议几点开始？|Mấy giờ họp?
+我想请一天假。|Tôi muốn xin nghỉ một ngày.
+我把文件发给你了。|Tôi gửi tài liệu cho bạn rồi.
+辛苦了！|Vất vả rồi!
+加油！|Cố lên!
+慢慢就习惯了。|Dần dần sẽ quen thôi.
+# Cảm xúc
+我很担心你。|Tôi lo cho bạn lắm.
+别生气了。|Đừng giận nữa.
+真没想到！|Thật không ngờ!
+我有点儿紧张。|Tôi hơi hồi hộp.
+只要努力，就会有进步。|Chỉ cần cố gắng là sẽ tiến bộ.

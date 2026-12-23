@@ -1,0 +1,43 @@
+# Nói cho khéo
+打扰一下，可以问您一个问题吗？|Xin phép làm phiền, tôi hỏi một câu được không?
+麻烦您帮我看一下。|Phiền anh chị xem giúp tôi.
+实在抱歉，让您久等了。|Thật xin lỗi đã để anh chị đợi lâu.
+如果方便的话，请给我回个电话。|Nếu tiện, xin gọi lại cho tôi.
+您太客气了。|Anh chị khách sáo quá.
+这是我应该做的。|Đó là việc tôi nên làm.
+# Nêu ý kiến
+我不太同意你的看法。|Tôi không đồng ý lắm với ý bạn.
+从我的角度来看，这样更好。|Theo góc nhìn của tôi, như vậy tốt hơn.
+这要看情况。|Còn tùy tình hình.
+说实话，我也不清楚。|Nói thật, tôi cũng không rõ.
+不管怎么样，先试试吧。|Dù sao thì cứ thử trước đi.
+你的意思是我们应该放弃？|Ý bạn là mình nên bỏ cuộc?
+各有各的优点。|Mỗi cái có ưu điểm riêng.
+# Đời sống
+最近压力太大了。|Dạo này áp lực quá.
+堵车堵得很厉害。|Kẹt xe kinh khủng.
+差点儿就来不及了。|Suýt nữa thì không kịp.
+质量不错，价格也合适。|Chất lượng tốt, giá cũng hợp lý.
+这个可以退换吗？|Cái này đổi trả được không?
+我想办一张卡。|Tôi muốn làm một cái thẻ.
+网速太慢了。|Mạng chậm quá.
+请填一下这张表格。|Xin điền vào mẫu này.
+# Bạn bè
+恭喜你！|Chúc mừng bạn!
+多亏你帮忙。|May nhờ có bạn giúp.
+别放在心上。|Đừng để bụng.
+有什么需要就告诉我。|Cần gì cứ nói với tôi.
+我们保持联系。|Mình giữ liên lạc nhé.
+你误会我了。|Bạn hiểu lầm tôi rồi.
+我不是故意的。|Tôi không cố ý.
+你开什么玩笑！|Bạn đùa à!
+祝你一切顺利！|Chúc bạn mọi việc suôn sẻ!
+# Công việc
+这件事由我来负责。|Việc này để tôi phụ trách.
+我需要跟经理商量一下。|Tôi cần bàn với quản lý.
+请尽快回复我。|Xin trả lời tôi sớm nhất có thể.
+我们按照计划进行吧。|Mình làm theo kế hoạch nhé.
+请允许我介绍一下。|Cho phép tôi giới thiệu.
+你什么时候能完成？|Khi nào bạn làm xong?
+我有几年的工作经验。|Tôi có vài năm kinh nghiệm làm việc.
+失败是成功之母。|Thất bại là mẹ thành công.

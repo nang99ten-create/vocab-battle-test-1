@@ -1,3 +1,37 @@
+# It takes ... to V
+Mất bao lâu để làm gì|It takes thirty minutes to get there.|Mất ba mươi phút để đến đó.|Ba mươi phút nữa sẽ đến đó.|Đến đó lúc ba mươi phút.|Ở đó ba mươi phút.
+# It is + adj + to V
+Nhận xét một việc là dễ, khó, quan trọng|It is important to keep records.|Việc lưu hồ sơ là quan trọng.|Hồ sơ quan trọng đã được lưu.|Người lưu hồ sơ rất quan trọng.|Không cần lưu hồ sơ.
+# although / even though
+Mặc dù (sau là một mệnh đề)|Although he was tired, he kept working.|Mặc dù mệt anh ấy vẫn tiếp tục làm.|Vì mệt nên anh ấy ngừng làm.|Anh ấy làm tiếp nên mới mệt.|Nếu mệt anh ấy sẽ ngừng làm.
+# however
+Tuy nhiên, nối hai câu trái ngược|The price is high. However, the quality is excellent.|Giá cao. Tuy nhiên chất lượng rất tốt.|Giá cao. Vì vậy chất lượng rất tốt.|Giá cao. Hơn nữa chất lượng kém.|Giá cao dù chất lượng thế nào.
+# therefore
+Vì vậy, nối nguyên nhân với kết quả|Sales fell. Therefore, we cut costs.|Doanh số giảm. Vì vậy chúng tôi cắt chi phí.|Doanh số giảm. Tuy nhiên chúng tôi tăng chi phí.|Chúng tôi cắt chi phí nên doanh số giảm.|Doanh số giảm dù đã cắt chi phí.
+# because of / due to
+Vì, do (sau là danh từ)|The flight was delayed due to fog.|Chuyến bay bị hoãn do sương mù.|Chuyến bay vẫn cất cánh dù có sương mù.|Chuyến bay hoãn đến khi có sương mù.|Sương mù có vì chuyến bay hoãn.
+# despite / in spite of
+Mặc dù (sau là danh từ hoặc V-ing)|Despite the rain, the event went well.|Mặc dù mưa, sự kiện vẫn diễn ra tốt đẹp.|Vì mưa nên sự kiện bị hủy.|Sự kiện tốt đẹp vì không mưa.|Trời mưa sau khi sự kiện kết thúc.
+# so that / in order to
+Để, nhằm mục đích|Speak slowly so that everyone can understand.|Hãy nói chậm để mọi người hiểu.|Nói chậm nên mọi người đã hiểu.|Nói chậm quá nên không ai hiểu.|Mọi người hiểu nên cứ nói nhanh.
+# instead of
+Thay vì|We took the stairs instead of the elevator.|Chúng tôi đi cầu thang bộ thay vì thang máy.|Chúng tôi đi thang máy thay vì cầu thang bộ.|Chúng tôi đi cả thang bộ và thang máy.|Thang máy ở bên trong cầu thang.
+# as soon as
+Ngay khi|Call me as soon as you arrive.|Hãy gọi tôi ngay khi bạn đến.|Hãy gọi tôi trước khi bạn đến.|Bạn đến sớm thì đừng gọi.|Tôi gọi bạn ngay khi tôi đến.
+# as long as
+Miễn là|You can stay as long as you are quiet.|Bạn được ở lại miễn là giữ yên lặng.|Bạn ở lại lâu nên phải yên lặng.|Bạn không được ở lại dù yên lặng.|Bạn ở lại đến khi hết yên lặng.
+# ask / tell + O + to V
+Bảo, yêu cầu ai làm gì|My boss told me to call the client.|Sếp bảo tôi gọi cho khách hàng.|Sếp nói sẽ gọi cho khách hàng.|Tôi bảo sếp gọi cho khách hàng.|Sếp hỏi tôi về cuộc gọi của khách.
+# Câu gián tiếp
+Thuật lại lời người khác, động từ lùi một thì|She said she was busy.|Cô ấy nói cô ấy bận.|Cô ấy nói tôi bận.|Cô ấy bận nói chuyện.|Cô ấy hỏi tôi có bận không.
+# Câu hỏi gián tiếp
+Hỏi lịch sự, trật tự từ như câu kể|Could you tell me where the station is?|Bạn cho tôi biết nhà ga ở đâu được không?|Bạn nói với nhà ga giúp tôi được không?|Bạn đang ở nhà ga à?|Nhà ga có ở đây không?
+# where / when (mệnh đề quan hệ)
+Bổ sung cho danh từ chỉ nơi chốn, thời gian|This is the office where I work.|Đây là văn phòng nơi tôi làm việc.|Tôi làm việc ở đâu trong văn phòng này?|Đây là văn phòng tôi muốn làm.|Văn phòng này ở gần chỗ tôi làm.
+# whose
+Của người, vật đó (mệnh đề quan hệ chỉ sở hữu)|The man whose car was stolen called the police.|Người đàn ông bị mất xe đã gọi cảnh sát.|Người trộm xe đã gọi cảnh sát.|Cảnh sát gọi người đàn ông có xe.|Người đàn ông gọi xe cảnh sát.
+# what (điều mà)
+Nghĩa là "điều mà, cái mà"|I don't understand what he said.|Tôi không hiểu điều anh ấy nói.|Anh ấy nói gì mà tôi không nói?|Tôi không hiểu anh ấy là ai.|Anh ấy nói tôi không hiểu.
 # Hiện tại hoàn thành tiếp diễn
 Nhấn mạnh việc kéo dài liên tục đến giờ|I have been waiting for an hour.|Tôi đã đợi suốt một tiếng rồi (vẫn đang đợi).|Tôi đợi xong một tiếng trước.|Tôi sẽ đợi một tiếng.|Tôi đợi từ lúc một giờ đến ba giờ.
 # Quá khứ hoàn thành (had + V3)
@@ -6,71 +40,37 @@ Việc xảy ra trước một việc khác trong quá khứ|The train had left 
 Việc sẽ đang diễn ra ở một thời điểm tương lai|This time tomorrow I will be flying to Paris.|Giờ này ngày mai tôi sẽ đang bay đến Paris.|Giờ này hôm qua tôi đang bay đến Paris.|Mai tôi sẽ đến Paris rồi.|Mai tôi quyết định bay đến Paris hay không.
 # Tương lai hoàn thành (will have + V3)
 Việc sẽ hoàn tất trước một mốc tương lai|I will have finished by noon.|Đến trưa thì tôi đã làm xong.|Đến trưa tôi mới bắt đầu làm.|Tôi đã làm xong từ trưa qua.|Buổi trưa tôi sẽ đang làm.
+# Bị động hiện tại hoàn thành (has been + V3)
+Việc đã được làm, không cần nói ai làm|The meeting has been canceled.|Cuộc họp đã bị hủy.|Cuộc họp sắp bị hủy.|Người ta đang hủy cuộc họp.|Cuộc họp không bị hủy.
+# Bị động với động từ khuyết thiếu
+can, must, should + be + V3|The form must be signed today.|Mẫu đơn phải được ký hôm nay.|Mẫu đơn đã được ký hôm nay.|Mẫu đơn có thể ký hôm nay hoặc mai.|Hôm nay phải viết mẫu đơn.
 # Câu điều kiện loại 2
 Giả sử điều không có thật ở hiện tại|If I had more time, I would travel.|Nếu có nhiều thời gian hơn tôi sẽ đi du lịch (thực ra không có).|Tôi có thời gian nên sẽ đi du lịch.|Khi có thời gian tôi hay đi du lịch.|Tôi đã đi du lịch vì có thời gian.
 # unless
 Trừ khi, nếu không|You will be late unless you hurry.|Bạn sẽ muộn trừ khi nhanh lên.|Bạn sẽ muộn nếu nhanh lên.|Bạn muộn dù đã nhanh.|Bạn không muộn vì đã nhanh.
-# although / even though
-Mặc dù (sau là một mệnh đề)|Although he was tired, he kept working.|Mặc dù mệt anh ấy vẫn tiếp tục làm.|Vì mệt nên anh ấy ngừng làm.|Anh ấy làm tiếp nên mới mệt.|Nếu mệt anh ấy sẽ ngừng làm.
-# despite / in spite of
-Mặc dù (sau là danh từ hoặc V-ing)|Despite the rain, the event went well.|Mặc dù mưa, sự kiện vẫn diễn ra tốt đẹp.|Vì mưa nên sự kiện bị hủy.|Sự kiện tốt đẹp vì không mưa.|Trời mưa sau khi sự kiện kết thúc.
-# however
-Tuy nhiên, nối hai câu trái ngược|The price is high. However, the quality is excellent.|Giá cao. Tuy nhiên chất lượng rất tốt.|Giá cao. Vì vậy chất lượng rất tốt.|Giá cao. Hơn nữa chất lượng kém.|Giá cao dù chất lượng thế nào.
-# therefore
-Vì vậy, nối nguyên nhân với kết quả|Sales fell. Therefore, we cut costs.|Doanh số giảm. Vì vậy chúng tôi cắt chi phí.|Doanh số giảm. Tuy nhiên chúng tôi tăng chi phí.|Chúng tôi cắt chi phí nên doanh số giảm.|Doanh số giảm dù đã cắt chi phí.
-# because of / due to
-Vì, do (sau là danh từ)|The flight was delayed due to fog.|Chuyến bay bị hoãn do sương mù.|Chuyến bay vẫn cất cánh dù có sương mù.|Chuyến bay hoãn đến khi có sương mù.|Sương mù có vì chuyến bay hoãn.
-# so that / in order to
-Để, nhằm mục đích|Speak slowly so that everyone can understand.|Hãy nói chậm để mọi người hiểu.|Nói chậm nên mọi người đã hiểu.|Nói chậm quá nên không ai hiểu.|Mọi người hiểu nên cứ nói nhanh.
-# Câu gián tiếp
-Thuật lại lời người khác, động từ lùi một thì|She said she was busy.|Cô ấy nói cô ấy bận.|Cô ấy nói tôi bận.|Cô ấy bận nói chuyện.|Cô ấy hỏi tôi có bận không.
-# ask / tell + O + to V
-Bảo, yêu cầu ai làm gì|My boss told me to call the client.|Sếp bảo tôi gọi cho khách hàng.|Sếp nói sẽ gọi cho khách hàng.|Tôi bảo sếp gọi cho khách hàng.|Sếp hỏi tôi về cuộc gọi của khách.
-# Câu hỏi gián tiếp
-Hỏi lịch sự, trật tự từ như câu kể|Could you tell me where the station is?|Bạn cho tôi biết nhà ga ở đâu được không?|Bạn nói với nhà ga giúp tôi được không?|Bạn đang ở nhà ga à?|Nhà ga có ở đây không?
-# make / let + O + V
-make: bắt, khiến; let: để, cho phép|They let us leave early.|Họ cho chúng tôi về sớm.|Họ bắt chúng tôi về sớm.|Họ không cho chúng tôi về sớm.|Họ về sớm hơn chúng tôi.
-# have / get something done
-Nhờ, thuê người khác làm cho mình|I had my car repaired.|Tôi đã đem xe đi cho người ta sửa.|Tôi đã tự sửa xe.|Tôi phải sửa xe cho họ.|Xe tôi hỏng lại rồi.
-# be used to + V-ing
-Đã quen với việc gì|She is used to working late.|Cô ấy quen với việc làm khuya.|Trước đây cô ấy làm khuya, giờ thì không.|Cô ấy được dùng để làm khuya.|Cô ấy không chịu được làm khuya.
-# whose
-Của người, vật đó (mệnh đề quan hệ chỉ sở hữu)|The man whose car was stolen called the police.|Người đàn ông bị mất xe đã gọi cảnh sát.|Người trộm xe đã gọi cảnh sát.|Cảnh sát gọi người đàn ông có xe.|Người đàn ông gọi xe cảnh sát.
-# where / when (mệnh đề quan hệ)
-Bổ sung cho danh từ chỉ nơi chốn, thời gian|This is the office where I work.|Đây là văn phòng nơi tôi làm việc.|Tôi làm việc ở đâu trong văn phòng này?|Đây là văn phòng tôi muốn làm.|Văn phòng này ở gần chỗ tôi làm.
-# what (điều mà)
-Nghĩa là "điều mà, cái mà"|I don't understand what he said.|Tôi không hiểu điều anh ấy nói.|Anh ấy nói gì mà tôi không nói?|Tôi không hiểu anh ấy là ai.|Anh ấy nói tôi không hiểu.
-# Bị động với động từ khuyết thiếu
-can, must, should + be + V3|The form must be signed today.|Mẫu đơn phải được ký hôm nay.|Mẫu đơn đã được ký hôm nay.|Mẫu đơn có thể ký hôm nay hoặc mai.|Hôm nay phải viết mẫu đơn.
-# Bị động hiện tại hoàn thành (has been + V3)
-Việc đã được làm, không cần nói ai làm|The meeting has been canceled.|Cuộc họp đã bị hủy.|Cuộc họp sắp bị hủy.|Người ta đang hủy cuộc họp.|Cuộc họp không bị hủy.
-# must have / may have + V3
-Suy đoán về việc đã xảy ra|She must have missed the bus.|Chắc hẳn cô ấy đã lỡ xe buýt.|Cô ấy phải lỡ xe buýt.|Cô ấy không thể lỡ xe buýt.|Cô ấy nhớ xe buýt lắm.
-# should have + V3
-Đáng lẽ nên làm mà đã không làm|You should have told me earlier.|Đáng lẽ bạn phải nói với tôi sớm hơn.|Bạn đã nói với tôi từ sớm.|Bạn nên nói với tôi sớm nhé.|Bạn không nên nói với tôi.
+# had better
+Tốt hơn hết là nên (cảnh báo)|You had better leave now.|Bạn tốt hơn hết nên đi ngay.|Bạn đi rồi thì tốt hơn.|Bạn được phép đi bây giờ.|Bạn không cần đi ngay.
+# would rather
+Thích hơn, thà|I would rather stay home.|Tôi thích ở nhà hơn.|Tôi phải ở nhà.|Tôi đã ở nhà.|Tôi không muốn ở nhà.
 # stop / remember / forget + V-ing hoặc to V
 stop V-ing: thôi làm; stop to V: dừng lại để làm|He stopped smoking last year.|Anh ấy bỏ hút thuốc năm ngoái.|Anh ấy dừng lại để hút thuốc năm ngoái.|Năm ngoái anh ấy bắt đầu hút thuốc.|Năm ngoái anh ấy cấm hút thuốc.
+# be used to + V-ing
+Đã quen với việc gì|She is used to working late.|Cô ấy quen với việc làm khuya.|Trước đây cô ấy làm khuya, giờ thì không.|Cô ấy được dùng để làm khuya.|Cô ấy không chịu được làm khuya.
 # look forward to + V-ing
 Mong chờ|I look forward to hearing from you.|Tôi mong nhận được hồi âm của bạn.|Tôi đã nghe tin về bạn.|Tôi nhìn về phía bạn để nghe.|Tôi không muốn nghe bạn nói.
 # Phân từ -ing / -ed làm tính từ
 -ing: gây ra cảm xúc; -ed: có cảm xúc|The audience was bored.|Khán giả thấy chán.|Khán giả làm người khác chán.|Buổi diễn không có khán giả.|Khán giả rất thích thú.
+# make / let + O + V
+make: bắt, khiến; let: để, cho phép|They let us leave early.|Họ cho chúng tôi về sớm.|Họ bắt chúng tôi về sớm.|Họ không cho chúng tôi về sớm.|Họ về sớm hơn chúng tôi.
+# have / get something done
+Nhờ, thuê người khác làm cho mình|I had my car repaired.|Tôi đã đem xe đi cho người ta sửa.|Tôi đã tự sửa xe.|Tôi phải sửa xe cho họ.|Xe tôi hỏng lại rồi.
+# must have / may have + V3
+Suy đoán về việc đã xảy ra|She must have missed the bus.|Chắc hẳn cô ấy đã lỡ xe buýt.|Cô ấy phải lỡ xe buýt.|Cô ấy không thể lỡ xe buýt.|Cô ấy nhớ xe buýt lắm.
+# should have + V3
+Đáng lẽ nên làm mà đã không làm|You should have told me earlier.|Đáng lẽ bạn phải nói với tôi sớm hơn.|Bạn đã nói với tôi từ sớm.|Bạn nên nói với tôi sớm nhé.|Bạn không nên nói với tôi.
 # not only ... but also
 Không những mà còn|He not only sings but also dances.|Anh ấy không những hát mà còn nhảy.|Anh ấy chỉ hát chứ không nhảy.|Anh ấy không hát cũng không nhảy.|Anh ấy hát hoặc nhảy.
 # either ... or / neither ... nor
 Hoặc hoặc; không cũng không|Neither Tom nor Ann came.|Cả Tom và Ann đều không đến.|Tom hoặc Ann đã đến.|Cả Tom và Ann đều đến.|Tom đến nhưng Ann thì không.
 # the more ... the more
 Càng càng|The more you practice, the better you get.|Càng luyện tập bạn càng giỏi.|Bạn giỏi rồi nên tập ít thôi.|Tập nhiều hơn vẫn không giỏi.|Người giỏi nhất tập nhiều nhất.
-# would rather
-Thích hơn, thà|I would rather stay home.|Tôi thích ở nhà hơn.|Tôi phải ở nhà.|Tôi đã ở nhà.|Tôi không muốn ở nhà.
-# had better
-Tốt hơn hết là nên (cảnh báo)|You had better leave now.|Bạn tốt hơn hết nên đi ngay.|Bạn đi rồi thì tốt hơn.|Bạn được phép đi bây giờ.|Bạn không cần đi ngay.
-# as soon as
-Ngay khi|Call me as soon as you arrive.|Hãy gọi tôi ngay khi bạn đến.|Hãy gọi tôi trước khi bạn đến.|Bạn đến sớm thì đừng gọi.|Tôi gọi bạn ngay khi tôi đến.
-# as long as
-Miễn là|You can stay as long as you are quiet.|Bạn được ở lại miễn là giữ yên lặng.|Bạn ở lại lâu nên phải yên lặng.|Bạn không được ở lại dù yên lặng.|Bạn ở lại đến khi hết yên lặng.
-# instead of
-Thay vì|We took the stairs instead of the elevator.|Chúng tôi đi cầu thang bộ thay vì thang máy.|Chúng tôi đi thang máy thay vì cầu thang bộ.|Chúng tôi đi cả thang bộ và thang máy.|Thang máy ở bên trong cầu thang.
-# It takes ... to V
-Mất bao lâu để làm gì|It takes thirty minutes to get there.|Mất ba mươi phút để đến đó.|Ba mươi phút nữa sẽ đến đó.|Đến đó lúc ba mươi phút.|Ở đó ba mươi phút.
-# It is + adj + to V
-Nhận xét một việc là dễ, khó, quan trọng|It is important to keep records.|Việc lưu hồ sơ là quan trọng.|Hồ sơ quan trọng đã được lưu.|Người lưu hồ sơ rất quan trọng.|Không cần lưu hồ sơ.

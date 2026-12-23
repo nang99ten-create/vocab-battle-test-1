@@ -25,5 +25,11 @@
     const thieu = Object.keys(T).filter(k => T[k][0] / T[k][1] > .55).map(Number), muc = d < .105 && hang === 0 ? 2 : (hang >= 0 && hang < 4 && d < .2 && d - nhat < .022) || (hang === 0 && d < .2) ? 1 : 0;
     return { muc, d, hang, giong: D[0] && D[0][0] !== c ? D[0][0] : '', thieu, soNet: b.k, daVe: a.k };
   }
-  return { giai, may, doan, cham };
+  /* Vẽ một nét: chỗ gập giữ góc nhọn, chỗ cong thì uốn mềm */
+  function duong(g, s) {
+    g.beginPath(); g.moveTo(s[0][0], s[0][1]); const n = s.length; if (n < 2) { g.lineTo(s[0][0] + .1, s[0][1]); return; }
+    for (let i = 1; i < n - 1; i++) { const [a, b, c] = [s[i - 1], s[i], s[i + 1]], u = Math.atan2(b[1] - a[1], b[0] - a[0]), v = Math.atan2(c[1] - b[1], c[0] - b[0]); let q = Math.abs(v - u); if (q > Math.PI) q = 2 * Math.PI - q; if (q > .85) g.lineTo(b[0], b[1]); else { g.quadraticCurveTo(b[0], b[1], (b[0] + c[0]) / 2, (b[1] + c[1]) / 2); } }
+    g.lineTo(s[n - 1][0], s[n - 1][1]);
+  }
+  return { giai, may, doan, cham, duong };
 });

@@ -1,11 +1,13 @@
-# Please find attached / enclosed
-Câu mẫu báo có tệp hoặc giấy tờ gửi kèm|Please find attached the invoice for March.|Xin xem hóa đơn tháng ba đính kèm.|Xin tìm giúp hóa đơn tháng ba bị mất.|Xin gửi cho tôi hóa đơn tháng ba.|Hóa đơn tháng ba chưa được gửi.
 # I am writing to + V
 Mở đầu thư công việc, nêu lý do viết|I am writing to inquire about your prices.|Tôi viết thư để hỏi về giá của quý công ty.|Tôi viết giá của mình cho quý công ty.|Tôi viết thư phàn nàn về giá.|Tôi đang ghi lại giá cả.
-# We would appreciate it if
-Nhờ vả trang trọng trong thư|We would appreciate it if you could reply by Monday.|Chúng tôi rất cảm kích nếu quý vị trả lời trước thứ hai.|Chúng tôi cảm ơn vì quý vị đã trả lời thứ hai.|Quý vị sẽ cảm kích nếu chúng tôi trả lời.|Chúng tôi không cần quý vị trả lời.
+# Please find attached / enclosed
+Câu mẫu báo có tệp hoặc giấy tờ gửi kèm|Please find attached the invoice for March.|Xin xem hóa đơn tháng ba đính kèm.|Xin tìm giúp hóa đơn tháng ba bị mất.|Xin gửi cho tôi hóa đơn tháng ba.|Hóa đơn tháng ba chưa được gửi.
+# subject line / Dear / Sincerely
+Quy ước mở và kết thư công việc|I look forward to working with you. Sincerely, Mai.|Tôi mong được làm việc cùng bạn. Trân trọng, Mai.|Tôi đã làm việc cùng bạn. Tạm biệt, Mai.|Tôi thật lòng không muốn làm việc cùng bạn, Mai.|Mai mong bạn làm việc thật lòng.
 # be pleased / delighted to + V
 Vui mừng thông báo, mời|We are pleased to offer you the position.|Chúng tôi vui mừng mời bạn nhận vị trí này.|Bạn vui vì chúng tôi nhận vị trí này.|Chúng tôi tiếc không thể nhận bạn.|Chúng tôi vui vì bạn từ chối vị trí.
+# We would appreciate it if
+Nhờ vả trang trọng trong thư|We would appreciate it if you could reply by Monday.|Chúng tôi rất cảm kích nếu quý vị trả lời trước thứ hai.|Chúng tôi cảm ơn vì quý vị đã trả lời thứ hai.|Quý vị sẽ cảm kích nếu chúng tôi trả lời.|Chúng tôi không cần quý vị trả lời.
 # be required to
 Được yêu cầu, bắt buộc phải|Visitors are required to sign in.|Khách đến phải ký tên.|Khách đến yêu cầu ký tên.|Khách không cần ký tên.|Khách đã ký tên.
 # be expected to
@@ -42,18 +44,18 @@ apply for: xin (việc, vị trí); apply to: áp dụng cho|This rule applies t
 Tham khảo, đề cập tới|Please refer to page ten.|Xin xem trang mười.|Xin giới thiệu mười trang.|Xin trả lại trang mười.|Xin đọc hết mười trang.
 # take place / be held
 Diễn ra, được tổ chức|The conference will be held in Da Nang.|Hội nghị sẽ được tổ chức ở Đà Nẵng.|Hội nghị giữ Đà Nẵng lại.|Hội nghị sẽ rời Đà Nẵng.|Hội nghị đã diễn ra ở Đà Nẵng.
-# result in / result from
-result in: dẫn đến; result from: do mà ra|The error resulted in a delay.|Lỗi này dẫn đến chậm trễ.|Sự chậm trễ gây ra lỗi này.|Lỗi này được sửa đúng hạn.|Lỗi này là do chậm trễ.
-# account for
-Chiếm (tỷ lệ), giải thích cho|Exports account for 60 percent of sales.|Xuất khẩu chiếm 60 phần trăm doanh số.|Xuất khẩu giảm 60 phần trăm.|Kế toán xuất khẩu 60 phần trăm.|Doanh số chiếm 60 phần trăm xuất khẩu.
-# rise / raise
-rise: tự tăng; raise: nâng cái gì lên|The company raised its prices.|Công ty đã tăng giá.|Giá của công ty tự tăng.|Công ty đã giảm giá.|Công ty đứng dậy vì giá.
-# affect / effect
-affect: động từ, ảnh hưởng tới; effect: danh từ, tác động|The strike affected production.|Cuộc đình công đã ảnh hưởng đến sản xuất.|Sản xuất ảnh hưởng đến cuộc đình công.|Cuộc đình công không tác động gì đến sản xuất.|Cuộc đình công yêu cầu sản xuất.
 # borrow / lend
 borrow: mượn vào; lend: cho mượn ra|The bank lent us the money.|Ngân hàng đã cho chúng tôi vay tiền.|Chúng tôi cho ngân hàng vay tiền.|Ngân hàng vay tiền của chúng tôi.|Ngân hàng trả tiền cho chúng tôi.
 # say / tell / speak / talk
 tell + người; say + nội dung; speak, talk: nói chuyện|He told us the news.|Anh ấy kể tin đó cho chúng tôi.|Chúng tôi kể tin đó cho anh ấy.|Anh ấy nói về chúng tôi trên bản tin.|Anh ấy bảo chúng tôi xem tin tức.
+# rise / raise
+rise: tự tăng; raise: nâng cái gì lên|The company raised its prices.|Công ty đã tăng giá.|Giá của công ty tự tăng.|Công ty đã giảm giá.|Công ty đứng dậy vì giá.
+# affect / effect
+affect: động từ, ảnh hưởng tới; effect: danh từ, tác động|The strike affected production.|Cuộc đình công đã ảnh hưởng đến sản xuất.|Sản xuất ảnh hưởng đến cuộc đình công.|Cuộc đình công không tác động gì đến sản xuất.|Cuộc đình công yêu cầu sản xuất.
+# result in / result from
+result in: dẫn đến; result from: do mà ra|The error resulted in a delay.|Lỗi này dẫn đến chậm trễ.|Sự chậm trễ gây ra lỗi này.|Lỗi này được sửa đúng hạn.|Lỗi này là do chậm trễ.
+# account for
+Chiếm (tỷ lệ), giải thích cho|Exports account for 60 percent of sales.|Xuất khẩu chiếm 60 phần trăm doanh số.|Xuất khẩu giảm 60 phần trăm.|Kế toán xuất khẩu 60 phần trăm.|Doanh số chiếm 60 phần trăm xuất khẩu.
 # used to / be used to / be used for
 Từng làm; quen với; dùng để|This room is used for storage.|Phòng này dùng để chứa đồ.|Phòng này trước đây chứa đồ.|Phòng này quen với việc chứa đồ.|Phòng này không chứa được đồ.
 # Từ loại sau mạo từ và tính từ
@@ -70,5 +72,3 @@ Tự mình, một mình|She completed the project on her own.|Cô ấy tự mìn
 Ủng hộ; phản đối|Most members are in favor of the plan.|Đa số thành viên ủng hộ kế hoạch.|Đa số thành viên phản đối kế hoạch.|Kế hoạch có lợi cho đa số thành viên.|Đa số thành viên lập kế hoạch.
 # be about / be concerned with / be concerned about
 concerned with: liên quan đến; concerned about: lo lắng về|We are concerned about the delay.|Chúng tôi lo lắng về sự chậm trễ.|Sự chậm trễ không liên quan đến chúng tôi.|Chúng tôi gây ra sự chậm trễ.|Chúng tôi yên tâm về sự chậm trễ.
-# subject line / Dear / Sincerely
-Quy ước mở và kết thư công việc|I look forward to working with you. Sincerely, Mai.|Tôi mong được làm việc cùng bạn. Trân trọng, Mai.|Tôi đã làm việc cùng bạn. Tạm biệt, Mai.|Tôi thật lòng không muốn làm việc cùng bạn, Mai.|Mai mong bạn làm việc thật lòng.

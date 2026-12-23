@@ -1,5 +1,3 @@
-# 哪怕……也……
-Dù cho cũng (giả thiết cực đoan)|哪怕[nǎpà] 只有[zhǐyǒu] 一个[yígè] 人[rén] ， 我[wǒ] 也[yě] 要[yào] 讲[jiǎng] 。|Dù chỉ có một người tôi cũng sẽ giảng.|Chỉ có một người nên tôi không giảng.|Sợ có một người nên tôi không giảng.|Có một người giảng thay tôi.
 # 假如……就……
 Giả sử thì|假如[jiǎrú] 我[wǒ] 是[shì] 你[nǐ] ， 就[jiù] 不会[búhuì] 去[qù] 。|Giả sử tôi là bạn thì tôi sẽ không đi.|Tôi và bạn đều không đi.|Vì tôi là bạn của anh nên tôi đi.|Bạn không đi thì tôi đi.
 # 一旦……就……
@@ -8,18 +6,8 @@ Một khi thì|一旦[yídàn] 决定[juédìng] 了[le] ， 就[jiù] 不要[b�
 Lỡ như, chẳng may|万一[wànyī] 下雨[xiàyǔ] ， 就[jiù] 在[zài] 室内[shìnèi] 举行[jǔxíng] 。|Lỡ trời mưa thì tổ chức trong nhà.|Trời mưa nên hủy.|Chắc chắn mưa nên tổ chức trong nhà.|Một vạn người ở trong nhà.
 # 要不然・不然
 Nếu không thì|带上[dàishàng] 伞[sǎn] 吧[ba] ， 不然[bùrán] 会[huì] 淋湿[línshī] 的[de] 。|Mang ô đi, không thì bị ướt đấy.|Mang ô rồi mà vẫn ướt.|Không mang ô cũng không ướt.|Ướt rồi thì mang ô.
-# 因而
-Vì thế mà|他[tā] 工作[gōngzuò] 认真[rènzhēn] ， 因而[yīn’ér] 受到[shòudào] 表扬[biǎoyáng] 。|Anh ấy làm việc nghiêm túc, vì thế được khen.|Anh ấy được khen nên làm nghiêm túc.|Anh ấy nghiêm túc nhưng không được khen.|Anh ấy khen người làm nghiêm túc.
-# 可见
-Có thể thấy, suy ra|他[tā] 天天[tiāntiān] 迟到[chídào] ， 可见[kějiàn] 他[tā] 不想[bùxiǎng] 上班[shàngbān] 。|Ngày nào anh ta cũng muộn, đủ thấy không muốn đi làm.|Ngày nào cũng thấy anh ta đi làm sớm.|Anh ta muộn nhưng rất muốn đi làm.|Có thể gặp anh ta ở chỗ làm.
-# 不但不……反而……
-Không những không mà ngược lại còn|吃[chī] 了[le] 药[yào] ， 不但[búdàn] 没[méi] 好[hǎo] ， 反而[fǎn’ér] 更[gèng] 严重[yánzhòng] 了[le] 。|Uống thuốc rồi không những không khỏi mà còn nặng hơn.|Uống thuốc rồi đã khỏi hẳn.|Không uống thuốc nên nặng hơn.|Uống thuốc rồi không khỏi cũng không nặng.
-# 为的是
-Mục đích là để|他[tā] 努力[nǔlì] 工作[gōngzuò] ， 为的是[wèideshì] 给[gěi] 家人[jiārén] 更好[gènghǎo] 的[de] 生活[shēnghuó] 。|Anh ấy chăm làm để cho gia đình cuộc sống tốt hơn.|Gia đình sống tốt nên anh ấy chăm làm.|Anh ấy bỏ việc vì gia đình.|Gia đình muốn anh ấy làm việc.
-# 再……也……
-Dù có đến mấy cũng|你[nǐ] 再说[zàishuō] 也[yě] 没用[méiyòng] 。|Bạn có nói nữa cũng vô ích.|Bạn nói thêm sẽ có ích.|Bạn đừng nói lại.|Bạn nói rồi nên có ích.
-# 便
-Thì, liền (văn viết của 就)|他[tā] 看[kàn] 了[le] 一眼[yīyǎn] ， 便[biàn] 走[zǒu] 了[le] 。|Anh ấy nhìn một cái rồi đi luôn.|Anh ấy đi để nhìn một cái.|Anh ấy nhìn mãi không đi.|Anh ấy tiện đường đi xem.
+# 哪怕……也……
+Dù cho cũng (giả thiết cực đoan)|哪怕[nǎpà] 只有[zhǐyǒu] 一个[yígè] 人[rén] ， 我[wǒ] 也[yě] 要[yào] 讲[jiǎng] 。|Dù chỉ có một người tôi cũng sẽ giảng.|Chỉ có một người nên tôi không giảng.|Sợ có một người nên tôi không giảng.|Có một người giảng thay tôi.
 # 过于・相当・极其
 Mức độ: quá mức, khá là, cực kỳ|这个[zhège] 问题[wèntí] 相当[xiāngdāng] 复杂[fùzá] 。|Vấn đề này khá phức tạp.|Vấn đề này không phức tạp.|Vấn đề này hết phức tạp.|Vấn đề này ít phức tạp nhất.
 # 曾经
@@ -36,34 +24,46 @@ Cố gắng hết mức có thể|我[wǒ] 尽量[jǐnliàng] 早点儿[zǎodiǎ
 Đích thân|校长[xiàozhǎng] 亲自[qīnzì] 来[lái] 接[jiē] 我们[wǒmen] 。|Hiệu trưởng đích thân đến đón chúng tôi.|Hiệu trưởng nhờ người đón chúng tôi.|Chúng tôi tự đi đón hiệu trưởng.|Người nhà hiệu trưởng đón chúng tôi.
 # 似乎・仿佛
 Dường như|他[tā] 似乎[sìhū] 不[bù] 太高兴[tàigāoxìng] 。|Anh ấy dường như không vui lắm.|Anh ấy chắc chắn không vui.|Anh ấy giống người vui vẻ.|Anh ấy rất vui.
-# 毕竟
-Dù sao thì, rốt cuộc vẫn|他[tā] 毕竟[bìjìng] 还是[háishi] 个[gè] 孩子[háizi] 。|Dù sao nó vẫn là một đứa trẻ.|Cuối cùng nó đã có con.|Nó không còn là trẻ con.|Nó sắp trở thành trẻ con.
-# 居然
-Không ngờ lại|他[tā] 居然[jūrán] 考[kǎo] 了[le] 第一名[dìyìmíng] 。|Không ngờ anh ấy lại đứng nhất.|Đương nhiên anh ấy đứng nhất.|Anh ấy sẽ đứng nhất.|Anh ấy suýt đứng nhất.
-# 反正
-Dù sao cũng, đằng nào cũng|反正[fǎnzhèng] 没事[méishì] ， 我[wǒ] 陪你去[péinǐqù] 吧[ba] 。|Đằng nào cũng rảnh, tôi đi cùng bạn nhé.|Tôi bận nên không đi cùng bạn.|Không có việc gì cũng đừng đi.|Bạn rảnh thì đi cùng tôi.
-# 根本
-Hoàn toàn không, không hề|我[wǒ] 根本[gēnběn] 不[bù] 认识[rènshi] 他[tā] 。|Tôi hoàn toàn không quen anh ta.|Tôi mới quen anh ta.|Tôi quen anh ta từ gốc.|Tôi không quen anh ta lắm.
-# 果然
-Quả nhiên đúng như dự đoán|天气预报[tiānqìyùbào] 说[shuō] 有[yǒu] 雨[yǔ] ， 果然[guǒrán] 下雨[xiàyǔ] 了[le] 。|Dự báo nói có mưa, quả nhiên mưa thật.|Dự báo nói có mưa nhưng trời nắng.|Dự báo không nói gì mà trời mưa.|Không ngờ trời lại mưa.
-# 简直
-Quả thật như là (phóng đại)|这儿[zhèr] 简直[jiǎnzhí] 是[shì] 天堂[tiāntáng] 。|Nơi này quả thật là thiên đường.|Nơi này không phải thiên đường.|Đây là đường thẳng lên trời.|Nơi này từng là thiên đường.
-# 反而
-Trái lại (kết quả ngược)|他[tā] 没生气[méishēngqì] ， 反而[fǎn’ér] 笑[xiào] 了[le] 。|Anh ấy không giận, trái lại còn cười.|Anh ấy giận nên không cười.|Anh ấy cười xong thì giận.|Anh ấy không giận cũng không cười.
 # 自从
 Kể từ khi|自从[zìcóng] 搬家[bānjiā] 以后[yǐhòu] ， 我们[wǒmen] 很少[hěnshǎo] 见面[jiànmiàn] 。|Kể từ khi chuyển nhà chúng tôi ít gặp nhau.|Chúng tôi gặp nhau rồi mới chuyển nhà.|Trước khi chuyển nhà chúng tôi ít gặp.|Chuyển nhà nên chúng tôi gặp nhiều.
 # 朝・沿着
 Hướng về (朝), dọc theo (沿着)|沿着[yánzhe] 这[zhè] 条[tiáo] 路[lù] 一直[yìzhí] 走[zǒu] 。|Cứ đi thẳng dọc theo con đường này.|Đừng đi con đường này.|Đi ngang qua con đường này.|Con đường này rất thẳng.
 # 替
 Thay, giùm ai|我[wǒ] 替[tì] 他[tā] 去[qù] 开会[kāihuì] 。|Tôi đi họp thay anh ấy.|Tôi đi họp cùng anh ấy.|Anh ấy đi họp thay tôi.|Tôi mời anh ấy đi họp.
-# 凭
-Dựa vào|他[tā] 凭[píng] 自己[zìjǐ] 的[de] 能力[nénglì] 成功[chénggōng] 了[le] 。|Anh ấy thành công bằng năng lực của mình.|Anh ấy thành công nhờ người khác.|Anh ấy có năng lực nhưng không thành công.|Anh ấy mất năng lực khi thành công.
-# 从而
-Từ đó mà (dẫn đến kết quả)|他[tā] 改变[gǎibiàn] 了[le] 方法[fāngfǎ] ， 从而[cóng’ér] 提高[tígāo] 了[le] 效率[xiàolǜ] 。|Anh ấy đổi phương pháp, từ đó nâng cao hiệu suất.|Anh ấy đổi phương pháp nhưng hiệu suất giảm.|Hiệu suất tăng nên anh ấy đổi phương pháp.|Anh ấy không đổi phương pháp.
 # 以及
 Và, cùng với (liệt kê trang trọng)|会上[huìshàng] 讨论[tǎolùn] 了[le] 价格[jiàgé] 以及[yǐjí] 质量[zhìliàng] 问题[wèntí] 。|Cuộc họp bàn về giá cả và vấn đề chất lượng.|Cuộc họp bàn về giá chứ không bàn chất lượng.|Cuộc họp bàn giá cao hay chất lượng tốt.|Cuộc họp không bàn vấn đề gì.
 # 总之
 Tóm lại|总之[zǒngzhī] ， 我们[wǒmen] 不能[bùnéng] 放弃[fàngqì] 。|Tóm lại, chúng ta không được bỏ cuộc.|Tất cả chúng ta đã bỏ cuộc.|Nói chung chúng ta có thể bỏ cuộc.|Chúng ta không thể tóm tắt.
+# 果然
+Quả nhiên đúng như dự đoán|天气预报[tiānqìyùbào] 说[shuō] 有[yǒu] 雨[yǔ] ， 果然[guǒrán] 下雨[xiàyǔ] 了[le] 。|Dự báo nói có mưa, quả nhiên mưa thật.|Dự báo nói có mưa nhưng trời nắng.|Dự báo không nói gì mà trời mưa.|Không ngờ trời lại mưa.
+# 反正
+Dù sao cũng, đằng nào cũng|反正[fǎnzhèng] 没事[méishì] ， 我[wǒ] 陪你去[péinǐqù] 吧[ba] 。|Đằng nào cũng rảnh, tôi đi cùng bạn nhé.|Tôi bận nên không đi cùng bạn.|Không có việc gì cũng đừng đi.|Bạn rảnh thì đi cùng tôi.
+# 根本
+Hoàn toàn không, không hề|我[wǒ] 根本[gēnběn] 不[bù] 认识[rènshi] 他[tā] 。|Tôi hoàn toàn không quen anh ta.|Tôi mới quen anh ta.|Tôi quen anh ta từ gốc.|Tôi không quen anh ta lắm.
+# 居然
+Không ngờ lại|他[tā] 居然[jūrán] 考[kǎo] 了[le] 第一名[dìyìmíng] 。|Không ngờ anh ấy lại đứng nhất.|Đương nhiên anh ấy đứng nhất.|Anh ấy sẽ đứng nhất.|Anh ấy suýt đứng nhất.
+# 毕竟
+Dù sao thì, rốt cuộc vẫn|他[tā] 毕竟[bìjìng] 还是[háishi] 个[gè] 孩子[háizi] 。|Dù sao nó vẫn là một đứa trẻ.|Cuối cùng nó đã có con.|Nó không còn là trẻ con.|Nó sắp trở thành trẻ con.
+# 简直
+Quả thật như là (phóng đại)|这儿[zhèr] 简直[jiǎnzhí] 是[shì] 天堂[tiāntáng] 。|Nơi này quả thật là thiên đường.|Nơi này không phải thiên đường.|Đây là đường thẳng lên trời.|Nơi này từng là thiên đường.
+# 反而
+Trái lại (kết quả ngược)|他[tā] 没生气[méishēngqì] ， 反而[fǎn’ér] 笑[xiào] 了[le] 。|Anh ấy không giận, trái lại còn cười.|Anh ấy giận nên không cười.|Anh ấy cười xong thì giận.|Anh ấy không giận cũng không cười.
+# 便
+Thì, liền (văn viết của 就)|他[tā] 看[kàn] 了[le] 一眼[yīyǎn] ， 便[biàn] 走[zǒu] 了[le] 。|Anh ấy nhìn một cái rồi đi luôn.|Anh ấy đi để nhìn một cái.|Anh ấy nhìn mãi không đi.|Anh ấy tiện đường đi xem.
+# 因而
+Vì thế mà|他[tā] 工作[gōngzuò] 认真[rènzhēn] ， 因而[yīn’ér] 受到[shòudào] 表扬[biǎoyáng] 。|Anh ấy làm việc nghiêm túc, vì thế được khen.|Anh ấy được khen nên làm nghiêm túc.|Anh ấy nghiêm túc nhưng không được khen.|Anh ấy khen người làm nghiêm túc.
+# 可见
+Có thể thấy, suy ra|他[tā] 天天[tiāntiān] 迟到[chídào] ， 可见[kějiàn] 他[tā] 不想[bùxiǎng] 上班[shàngbān] 。|Ngày nào anh ta cũng muộn, đủ thấy không muốn đi làm.|Ngày nào cũng thấy anh ta đi làm sớm.|Anh ta muộn nhưng rất muốn đi làm.|Có thể gặp anh ta ở chỗ làm.
+# 从而
+Từ đó mà (dẫn đến kết quả)|他[tā] 改变[gǎibiàn] 了[le] 方法[fāngfǎ] ， 从而[cóng’ér] 提高[tígāo] 了[le] 效率[xiàolǜ] 。|Anh ấy đổi phương pháp, từ đó nâng cao hiệu suất.|Anh ấy đổi phương pháp nhưng hiệu suất giảm.|Hiệu suất tăng nên anh ấy đổi phương pháp.|Anh ấy không đổi phương pháp.
+# 为的是
+Mục đích là để|他[tā] 努力[nǔlì] 工作[gōngzuò] ， 为的是[wèideshì] 给[gěi] 家人[jiārén] 更好[gènghǎo] 的[de] 生活[shēnghuó] 。|Anh ấy chăm làm để cho gia đình cuộc sống tốt hơn.|Gia đình sống tốt nên anh ấy chăm làm.|Anh ấy bỏ việc vì gia đình.|Gia đình muốn anh ấy làm việc.
+# 不但不……反而……
+Không những không mà ngược lại còn|吃[chī] 了[le] 药[yào] ， 不但[búdàn] 没[méi] 好[hǎo] ， 反而[fǎn’ér] 更[gèng] 严重[yánzhòng] 了[le] 。|Uống thuốc rồi không những không khỏi mà còn nặng hơn.|Uống thuốc rồi đã khỏi hẳn.|Không uống thuốc nên nặng hơn.|Uống thuốc rồi không khỏi cũng không nặng.
+# 再……也……
+Dù có đến mấy cũng|你[nǐ] 再说[zàishuō] 也[yě] 没用[méiyòng] 。|Bạn có nói nữa cũng vô ích.|Bạn nói thêm sẽ có ích.|Bạn đừng nói lại.|Bạn nói rồi nên có ích.
+# 凭
+Dựa vào|他[tā] 凭[píng] 自己[zìjǐ] 的[de] 能力[nénglì] 成功[chénggōng] 了[le] 。|Anh ấy thành công bằng năng lực của mình.|Anh ấy thành công nhờ người khác.|Anh ấy có năng lực nhưng không thành công.|Anh ấy mất năng lực khi thành công.
 # 似的
 Giống như, tựa như|他[tā] 像[xiàng] 孩子[háizi] 似的[shìde] 笑[xiào] 了[le] 。|Anh ấy cười như một đứa trẻ.|Anh ấy cười đứa trẻ.|Đứa trẻ giống anh ấy.|Anh ấy cười với đứa trẻ.
 # 不得了

@@ -1,0 +1,85 @@
+# Chào hỏi
+Hello!|Xin chào!
+Good morning.|Chào buổi sáng.
+How are you?|Bạn khỏe không?
+I'm fine, thank you.|Tôi khỏe, cảm ơn.
+Thank you very much.|Cảm ơn bạn rất nhiều.
+You're welcome.|Không có gì.
+I'm sorry.|Tôi xin lỗi.
+Excuse me.|Xin lỗi, cho tôi hỏi.
+Goodbye.|Tạm biệt.
+See you tomorrow.|Hẹn mai gặp lại.
+# Làm quen
+What's your name?|Bạn tên là gì?
+My name is Nam.|Tôi tên là Nam.
+Nice to meet you.|Rất vui được gặp bạn.
+Where are you from?|Bạn đến từ đâu?
+I'm from Vietnam.|Tôi đến từ Việt Nam.
+How old are you?|Bạn bao nhiêu tuổi?
+What do you do?|Bạn làm nghề gì?
+I'm a student.|Tôi là học sinh.
+Where do you live?|Bạn sống ở đâu?
+Do you have any brothers or sisters?|Bạn có anh chị em không?
+# Khi chưa hiểu
+I don't know.|Tôi không biết.
+I don't understand.|Tôi không hiểu.
+Can you say that again?|Bạn nói lại được không?
+Please speak slowly.|Xin nói chậm thôi.
+What does this word mean?|Từ này nghĩa là gì?
+How do you spell it?|Từ đó đánh vần thế nào?
+I speak a little English.|Tôi nói được một chút tiếng Anh.
+Just a moment, please.|Xin chờ một chút.
+# Ăn uống
+I'm hungry.|Tôi đói.
+I'm thirsty.|Tôi khát.
+What would you like to drink?|Bạn muốn uống gì?
+I'd like a coffee, please.|Cho tôi một ly cà phê.
+Can I see the menu?|Cho tôi xem thực đơn được không?
+It's very good.|Ngon lắm.
+Can I have the bill, please?|Cho tôi tính tiền.
+# Mua sắm
+How much is this?|Cái này bao nhiêu tiền?
+It's too expensive.|Đắt quá.
+I'll take this one.|Tôi lấy cái này.
+I'm just looking, thanks.|Tôi chỉ xem thôi, cảm ơn.
+Do you have a smaller size?|Có cỡ nhỏ hơn không?
+Can I pay by card?|Tôi trả bằng thẻ được không?
+# Đường đi
+Where is the bathroom?|Nhà vệ sinh ở đâu?
+How do I get to the station?|Đến nhà ga đi thế nào?
+Go straight and turn left.|Đi thẳng rồi rẽ trái.
+Is it far from here?|Có xa đây không?
+It's next to the bank.|Nó ở cạnh ngân hàng.
+I'm lost.|Tôi bị lạc.
+# Giờ giấc, hẹn nhau
+What time is it?|Mấy giờ rồi?
+What day is it today?|Hôm nay thứ mấy?
+Are you free tomorrow?|Ngày mai bạn rảnh không?
+Let's go together.|Mình cùng đi nhé.
+What time shall we meet?|Mấy giờ mình gặp nhau?
+That sounds good.|Nghe hay đấy.
+Sorry, I can't.|Xin lỗi, tôi không đi được.
+I'm on my way.|Tôi đang trên đường tới.
+Sorry I'm late.|Xin lỗi, tôi đến trễ.
+# Trò chuyện
+It's hot today.|Hôm nay nóng.
+What do you like to do?|Bạn thích làm gì?
+I like listening to music.|Tôi thích nghe nhạc.
+What are you doing?|Bạn đang làm gì vậy?
+How was your day?|Hôm nay của bạn thế nào?
+I'm very tired.|Tôi mệt quá.
+Me too.|Tôi cũng vậy.
+Really?|Thật à?
+That's great!|Tuyệt quá!
+Have a nice day!|Chúc một ngày tốt lành!
+# Nhờ vả
+Can you help me?|Bạn giúp tôi được không?
+Can I sit here?|Tôi ngồi đây được không?
+Can I ask you a question?|Tôi hỏi một câu được không?
+Please open the window.|Mở cửa sổ giúp tôi.
+Here you are.|Của bạn đây.
+No problem.|Không vấn đề gì.
+Be careful!|Cẩn thận!
+Don't worry.|Đừng lo.
+I need a doctor.|Tôi cần bác sĩ.
+Call me later.|Gọi cho tôi sau nhé.

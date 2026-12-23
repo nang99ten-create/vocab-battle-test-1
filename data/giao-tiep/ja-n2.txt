@@ -1,0 +1,38 @@
+# Nói cho khéo
+差し支えなければ、理由を教えていただけますか。|Nếu không phiền, cho tôi biết lý do được không?
+お言葉に甘えて、いただきます。|Vậy tôi xin nhận lòng tốt của bạn.
+念のため、もう一度確認させてください。|Cho chắc, để tôi kiểm tra lại lần nữa.
+お忙しいところ、恐れ入ります。|Xin lỗi đã làm phiền lúc anh chị đang bận.
+できれば今週中にお返事をいただきたいのですが。|Nếu được, tôi mong nhận câu trả lời trong tuần này.
+それについては、改めてご相談させてください。|Việc đó cho tôi xin trao đổi lại sau.
+お役に立てず、申し訳ございません。|Rất xin lỗi vì không giúp được anh chị.
+# Bàn bạc
+結論から言うと、予定を変えるしかありません。|Nói kết luận trước: chỉ còn cách đổi lịch.
+おっしゃることはわかりますが、難しいと思います。|Tôi hiểu ý anh chị, nhưng tôi nghĩ là khó.
+費用はともかく、時間が足りません。|Chưa nói chi phí, thời gian không đủ.
+今の説明で、何かご不明な点はありますか。|Phần giải thích vừa rồi có chỗ nào chưa rõ không?
+もう少し具体的に話してもらえますか。|Bạn nói cụ thể hơn được không?
+この件は私が責任を持って進めます。|Việc này tôi sẽ chịu trách nhiệm thực hiện.
+やってみないことには、わかりません。|Chưa thử thì chưa biết được.
+予算に応じて決めましょう。|Mình quyết định theo ngân sách nhé.
+# Kể chuyện
+慌てていたものだから、鍵を忘れてしまった。|Vì vội quá nên tôi quên mất chìa khóa.
+ちょうど出かけようとしたところに、電話が来た。|Đúng lúc tôi định ra ngoài thì có điện thoại.
+彼が怒るのも無理はない。|Anh ấy giận cũng phải thôi.
+あの店は安いばかりか、味もいい。|Quán đó không chỉ rẻ mà còn ngon.
+笑わずにはいられなかった。|Tôi không nhịn được cười.
+思い切って話してよかった。|May mà tôi đã mạnh dạn nói ra.
+# Đời sống
+引っ越したばかりで、まだ片付いていないんです。|Tôi vừa chuyển nhà nên vẫn chưa dọn xong.
+急に用事ができて、行けなくなりました。|Tôi có việc đột xuất nên không đi được nữa.
+手続きはどこですればいいですか。|Làm thủ tục ở đâu ạ?
+この書類に記入してください。|Hãy điền vào giấy tờ này.
+混んでいるから、別の道で行こう。|Đông quá, mình đi đường khác đi.
+値段のわりに質がいいですね。|So với giá thì chất lượng tốt nhỉ.
+最近、忙しくて寝る暇もない。|Dạo này bận đến mức không có thời gian ngủ.
+# Động viên
+失敗しても、やり直せばいい。|Có thất bại thì làm lại là được.
+そんなに自分を責めないで。|Đừng tự trách mình như vậy.
+いざとなったら、手伝うよ。|Khi cần thì tôi sẽ giúp.
+君ならきっとできるよ。|Là bạn thì chắc chắn làm được.
+焦らずに、一つずつやっていこう。|Đừng vội, làm từng việc một thôi.

@@ -9,4 +9,6 @@ Nghĩa tiếng Việt, cách chia bài, ngữ pháp (`data/ngu-phap`) và đề 
 Sửa từ: mỗi dòng là `từ<TAB>cách đọc<TAB>nghĩa`, cột thứ 4 (nếu có) là chữ đưa cho máy đọc khi chữ Hán có nhiều âm.
 
 Câu ví dụ trong trang Tự học (`public/hoc/`, `data/vi-du/`): một phần do game tự soạn, một phần lấy từ Tatoeba (CC BY 2.0, qua Tatoeba-Challenge và chinese-example-sentences của krmanik) và TUFS Asian Language Parallel Corpus, TALPCo (CC BY 4.0). Câu Trung và Anh ghép với bản dịch tiếng Việt của cùng câu trong Tatoeba. Bảng nghĩa từng từ có dùng CVDICT (CC BY-SA 4.0).
-Nét mẫu chữ Hán để chấm chữ vẽ (`public/hoc/net-*.json`): rút gọn từ Make Me a Hanzi, hanzi-writer-data và AnimCJK, dữ liệu gốc là phông Arphic PL KaitiM (Arphic Public License).
+Nét mẫu chữ Hán để tập viết và chấm chữ vẽ (`public/hoc/net-*.json`), đã nắn thẳng bằng `tools/xay-hoc/net.py`: chữ Nhật từ KanjiVG của Ulrich Apel (CC BY-SA 3.0), chữ Trung từ Make Me a Hanzi và hanzi-writer-data (phông Arphic PL KaitiM, Arphic Public License).
+Thứ tự bài từ dễ đến khó (`tools/xep-bai.py`): 7 cấp soạn tay trong `data/thu-tu/`, các cấp còn lại xếp theo độ hay gặp của từ (wordfreq của Robyn Speer, dữ liệu CC BY-SA 4.0) và cấp HSK bản cũ (complete-hsk-vocabulary, MIT).
+Câu giao tiếp (`data/giao-tiep/`) do game tự soạn. Phiên âm tiếng Anh theo IPA, một phần từ CMU Pronouncing Dictionary.

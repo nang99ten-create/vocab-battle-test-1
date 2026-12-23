@@ -1,0 +1,34 @@
+# Trang trọng
+お手数をおかけしますが、よろしくお願いいたします。|Phiền anh chị giúp cho, xin cảm ơn.
+貴重なお時間をいただき、ありがとうございます。|Cảm ơn anh chị đã dành thời gian quý báu.
+ご期待に添えず、誠に申し訳ございません。|Thành thật xin lỗi vì không đáp ứng được mong đợi.
+早急に対応いたします。|Chúng tôi sẽ xử lý ngay.
+ご検討いただければ幸いです。|Rất mong anh chị xem xét.
+その件につきましては、社内で検討いたします。|Về việc đó, chúng tôi sẽ bàn trong công ty.
+恐縮ですが、お名前を伺ってもよろしいでしょうか。|Xin lỗi, tôi có thể hỏi tên anh chị không ạ?
+# Tranh luận
+一概にそうとは言えません。|Không thể nói chung như vậy được.
+その点に関しては、見解が分かれています。|Về điểm đó, ý kiến còn chia rẽ.
+根拠を示していただけますか。|Anh chị đưa ra căn cứ được không?
+長い目で見れば、そのほうが得です。|Về lâu dài thì như vậy lợi hơn.
+言うまでもなく、安全が最優先です。|Không cần nói cũng biết an toàn là trên hết.
+仮にそうだとしても、問題は残ります。|Cứ cho là vậy đi, vấn đề vẫn còn đó.
+話を元に戻しましょう。|Mình quay lại chuyện chính nhé.
+お互いに歩み寄る必要があります。|Hai bên cần nhường nhau.
+# Nói chuyện sâu hơn
+身に覚えがありません。|Tôi không nhớ là mình có làm chuyện đó.
+それは初耳です。|Chuyện đó tôi mới nghe lần đầu.
+頭では分かっていても、なかなかできない。|Trong đầu thì hiểu nhưng mãi không làm được.
+気が進まないなら、断ってもいいよ。|Nếu không muốn thì từ chối cũng được.
+腹を割って話そう。|Mình nói chuyện thẳng thắn với nhau đi.
+今さら後悔しても始まらない。|Giờ có hối hận cũng chẳng ích gì.
+あの人には頭が上がらない。|Tôi chịu ơn người đó nhiều lắm.
+手が離せないので、後でかけ直します。|Tôi đang dở tay, lát nữa sẽ gọi lại.
+猫の手も借りたいほど忙しい。|Bận đến mức tối mắt tối mũi.
+口で言うほど簡単ではない。|Không dễ như nói miệng đâu.
+彼の話はあてにならない。|Lời anh ta không tin được đâu.
+# Lời hay
+急がば回れ。|Muốn nhanh thì phải từ từ.
+継続は力なり。|Kiên trì làm nên sức mạnh.
+案ずるより産むが易し。|Cứ làm đi, dễ hơn lo lắng nhiều.
+七転び八起き。|Ngã bảy lần, đứng dậy tám lần.

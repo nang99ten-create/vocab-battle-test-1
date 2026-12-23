@@ -1,0 +1,57 @@
+# Chào hỏi
+你好！|Xin chào!
+谢谢！|Cảm ơn!
+再见！|Tạm biệt!
+不客气。|Không có gì.
+对不起。|Xin lỗi.
+没关系。|Không sao.
+你好吗？|Bạn khỏe không?
+我很好。|Tôi khỏe.
+你呢？|Còn bạn?
+明天见！|Mai gặp nhé!
+# Làm quen
+我叫阿南。|Tôi tên là Nam.
+你叫什么名字？|Bạn tên là gì?
+我是越南人。|Tôi là người Việt Nam.
+你是哪国人？|Bạn là người nước nào?
+我是学生。|Tôi là học sinh.
+他是谁？|Anh ấy là ai?
+他是我朋友。|Anh ấy là bạn tôi.
+认识你很高兴。|Rất vui được quen bạn.
+你家有几口人？|Nhà bạn có mấy người?
+你今年多大？|Bạn năm nay bao nhiêu tuổi?
+# Khi chưa hiểu
+我不知道。|Tôi không biết.
+请再说一次。|Xin nói lại một lần nữa.
+请说慢一点儿。|Xin nói chậm một chút.
+这是什么？|Đây là cái gì?
+这个字怎么读？|Chữ này đọc thế nào?
+我会说一点儿汉语。|Tôi biết nói một chút tiếng Trung.
+请等一下。|Xin chờ một chút.
+# Ăn uống
+你想吃什么？|Bạn muốn ăn gì?
+我想喝水。|Tôi muốn uống nước.
+我要一杯茶。|Cho tôi một ly trà.
+很好吃！|Ngon lắm!
+我不想吃。|Tôi không muốn ăn.
+# Mua sắm
+多少钱？|Bao nhiêu tiền?
+太贵了！|Đắt quá!
+我要这个。|Tôi lấy cái này.
+我不要，谢谢。|Tôi không cần, cảm ơn.
+有没有大一点儿的？|Có cái nào lớn hơn chút không?
+# Giờ giấc và đường đi
+现在几点？|Bây giờ mấy giờ?
+今天星期几？|Hôm nay thứ mấy?
+洗手间在哪儿？|Nhà vệ sinh ở đâu?
+你在哪儿？|Bạn đang ở đâu?
+我在家。|Tôi ở nhà.
+你去哪儿？|Bạn đi đâu đấy?
+我去学校。|Tôi đi học.
+我们走吧。|Mình đi thôi.
+# Trò chuyện
+今天很热。|Hôm nay nóng quá.
+你喜欢什么？|Bạn thích gì?
+我喜欢看电影。|Tôi thích xem phim.
+你会做饭吗？|Bạn biết nấu ăn không?
+我爱你。|Tôi yêu bạn.

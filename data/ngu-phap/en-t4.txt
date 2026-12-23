@@ -1,23 +1,63 @@
-# Câu điều kiện loại 3
-Giả sử điều trái với quá khứ|If we had left earlier, we would have caught the train.|Nếu đi sớm hơn thì chúng tôi đã kịp tàu (thực tế đã lỡ).|Chúng tôi đi sớm nên kịp tàu.|Nếu đi sớm chúng ta sẽ kịp tàu.|Chúng tôi kịp tàu dù đi muộn.
-# wish + quá khứ đơn
-Ước điều không có thật ở hiện tại|I wish I knew the answer.|Ước gì tôi biết câu trả lời (thực ra không biết).|Tôi mừng vì biết câu trả lời.|Tôi đã biết câu trả lời.|Tôi muốn trả lời bạn.
-# wish + quá khứ hoàn thành
-Tiếc điều đã xảy ra|I wish I had studied harder.|Giá mà trước đây tôi học chăm hơn.|Tôi mong sẽ học chăm hơn.|Tôi đã học rất chăm.|Tôi chúc bạn học chăm hơn.
+# such as
+Chẳng hạn như|We sell items such as pens and notebooks.|Chúng tôi bán các món như bút và vở.|Chúng tôi bán bút giống như vở.|Chúng tôi chỉ bán bút và vở đó.|Chúng tôi mua bút và vở để bán.
+# according to
+Theo như|According to the report, profits increased.|Theo báo cáo, lợi nhuận đã tăng.|Báo cáo tăng theo lợi nhuận.|Lợi nhuận tăng nhờ báo cáo.|Báo cáo không nói lợi nhuận tăng.
+# as well as
+Cũng như, và cả|She speaks French as well as English.|Cô ấy nói được cả tiếng Pháp lẫn tiếng Anh.|Cô ấy nói tiếng Pháp giỏi hơn tiếng Anh.|Cô ấy nói tiếng Pháp chứ không nói tiếng Anh.|Cô ấy nói tiếng Pháp hoặc tiếng Anh.
+# rather than
+Thay vì, hơn là|He chose to walk rather than drive.|Anh ấy chọn đi bộ thay vì lái xe.|Anh ấy chọn lái xe thay vì đi bộ.|Anh ấy đi bộ rồi lái xe.|Anh ấy đi bộ khá nhanh hơn lái xe.
+# in terms of
+Xét về mặt|In terms of price, this one is best.|Xét về giá thì cái này tốt nhất.|Trong thời hạn này giá tốt nhất.|Giá cái này theo điều khoản tốt nhất.|Cái này tốt nhất nên giá cao.
+# otherwise
+Nếu không thì|Book now; otherwise, seats may sell out.|Đặt ngay đi, nếu không có thể hết chỗ.|Đặt ngay thì sẽ hết chỗ.|Đặt chỗ khác vì chỗ này hết.|Hết chỗ rồi, đừng đặt nữa.
+# as a result
+Kết quả là|He missed the deadline. As a result, we lost the contract.|Anh ấy trễ hạn. Kết quả là chúng tôi mất hợp đồng.|Anh ấy trễ hạn vì chúng tôi mất hợp đồng.|Anh ấy trễ hạn nhưng hợp đồng vẫn còn.|Kết quả hợp đồng làm anh ấy trễ hạn.
+# moreover / furthermore / in addition
+Hơn nữa, thêm ý cùng hướng|The room is small. Moreover, it is noisy.|Phòng nhỏ. Hơn nữa còn ồn.|Phòng nhỏ. Tuy nhiên yên tĩnh.|Phòng nhỏ vì ồn.|Phòng nhỏ nhưng không ồn.
+# whereas
+Trong khi đó thì ngược lại|He likes tea, whereas his wife prefers coffee.|Anh ấy thích trà, còn vợ anh ấy lại thích cà phê.|Anh ấy và vợ đều thích trà.|Anh ấy thích trà ở nơi vợ uống cà phê.|Anh ấy thích trà vì vợ thích cà phê.
+# be supposed to
+Đáng ra phải, được cho là phải|You are supposed to wear a helmet.|Bạn phải đội mũ bảo hiểm (theo quy định).|Bạn đoán là có mũ bảo hiểm.|Bạn không được đội mũ bảo hiểm.|Bạn đã đội mũ bảo hiểm.
+# be about to
+Sắp sửa làm ngay|The show is about to start.|Buổi diễn sắp bắt đầu.|Buổi diễn nói về sự khởi đầu.|Buổi diễn đã bắt đầu.|Buổi diễn bắt đầu lại.
+# be likely to
+Có khả năng cao|Prices are likely to rise.|Giá có khả năng sẽ tăng.|Giá thích hợp để tăng.|Giá đã tăng.|Giá khó mà tăng.
+# suggest + V-ing
+Gợi ý cùng làm|She suggested eating out.|Cô ấy gợi ý đi ăn ngoài.|Cô ấy đang ăn ngoài.|Cô ấy từ chối ăn ngoài.|Cô ấy bắt tôi ăn ngoài.
+# prefer A to B
+Thích A hơn B|I prefer trains to planes.|Tôi thích tàu hơn máy bay.|Tôi thích máy bay hơn tàu.|Tôi thích cả tàu và máy bay.|Tôi đi tàu đến chỗ máy bay.
+# used for + V-ing
+Dùng để làm gì|This tool is used for cutting metal.|Dụng cụ này dùng để cắt kim loại.|Dụng cụ này từng cắt kim loại.|Dụng cụ này quen cắt kim loại.|Dụng cụ này làm bằng kim loại cắt.
+# prevent / stop ... from + V-ing
+Ngăn không cho làm|The rain prevented us from leaving.|Cơn mưa khiến chúng tôi không đi được.|Chúng tôi đi để tránh mưa.|Cơn mưa ngừng khi chúng tôi đi.|Chúng tôi đi trước cơn mưa.
+# must / can't be (suy luận hiện tại)
+Chắc hẳn là; không thể là|She can't be the manager. She's only eighteen.|Cô ấy không thể là quản lý. Cô ấy mới mười tám.|Cô ấy không được làm quản lý. Cô ấy mười tám.|Cô ấy chắc là quản lý. Cô ấy mười tám.|Cô ấy không biết quản lý. Cô ấy mới mười tám.
+# Bị động tiếp diễn (is being + V3)
+Đang được làm|The bridge is being repaired.|Cây cầu đang được sửa.|Cây cầu đã sửa xong.|Cây cầu sẽ được sửa.|Cây cầu cần được sửa.
+# It is said that / be said to
+Người ta nói rằng|He is said to be very rich.|Người ta nói anh ấy rất giàu.|Anh ấy nói mình rất giàu.|Anh ấy bảo người khác rất giàu.|Anh ấy muốn giàu.
 # in case
 Phòng khi|Take a map in case you get lost.|Mang bản đồ phòng khi bị lạc.|Bị lạc thì mới mang bản đồ.|Mang bản đồ nên không bị lạc.|Bạn lạc vì không có bản đồ.
 # provided that
 Với điều kiện là|You may leave provided that the work is done.|Bạn được về với điều kiện đã xong việc.|Bạn được về dù chưa xong việc.|Bạn về rồi mới làm việc.|Bạn phải cung cấp việc trước khi về.
 # whether ... or not
 Dù có hay không|We will go whether it rains or not.|Chúng tôi sẽ đi dù trời có mưa hay không.|Chúng tôi đi nếu trời không mưa.|Chúng tôi chưa biết trời có mưa không.|Trời mưa thì chúng tôi không đi.
-# whereas
-Trong khi đó thì ngược lại|He likes tea, whereas his wife prefers coffee.|Anh ấy thích trà, còn vợ anh ấy lại thích cà phê.|Anh ấy và vợ đều thích trà.|Anh ấy thích trà ở nơi vợ uống cà phê.|Anh ấy thích trà vì vợ thích cà phê.
-# moreover / furthermore / in addition
-Hơn nữa, thêm ý cùng hướng|The room is small. Moreover, it is noisy.|Phòng nhỏ. Hơn nữa còn ồn.|Phòng nhỏ. Tuy nhiên yên tĩnh.|Phòng nhỏ vì ồn.|Phòng nhỏ nhưng không ồn.
-# otherwise
-Nếu không thì|Book now; otherwise, seats may sell out.|Đặt ngay đi, nếu không có thể hết chỗ.|Đặt ngay thì sẽ hết chỗ.|Đặt chỗ khác vì chỗ này hết.|Hết chỗ rồi, đừng đặt nữa.
-# as a result
-Kết quả là|He missed the deadline. As a result, we lost the contract.|Anh ấy trễ hạn. Kết quả là chúng tôi mất hợp đồng.|Anh ấy trễ hạn vì chúng tôi mất hợp đồng.|Anh ấy trễ hạn nhưng hợp đồng vẫn còn.|Kết quả hợp đồng làm anh ấy trễ hạn.
+# no matter what / how / where
+Dù thế nào đi nữa|Call me no matter how late it is.|Hãy gọi tôi dù có muộn đến đâu.|Muộn quá thì đừng gọi tôi.|Gọi muộn thì không có vấn đề gì xảy ra.|Tôi gọi bạn dù muộn thế nào.
+# whoever / whatever / whenever / wherever
+Bất cứ ai, gì, khi nào, ở đâu|You can come whenever you like.|Bạn có thể đến bất cứ khi nào bạn thích.|Khi nào thì bạn thích đến?|Bạn chỉ đến khi tôi thích.|Bạn không thích đến lúc nào cả.
+# regardless of
+Bất kể|Everyone is welcome regardless of age.|Ai cũng được chào đón bất kể tuổi tác.|Chỉ người lớn tuổi được chào đón.|Mọi người được chào đón theo tuổi.|Không ai quan tâm đến người lớn tuổi.
+# suggest / recommend that + S + V nguyên mẫu
+Đề nghị, yêu cầu (thức giả định)|I suggest that he take a taxi.|Tôi đề nghị anh ấy đi taxi.|Tôi nghĩ anh ấy đã đi taxi.|Anh ấy đề nghị tôi đi taxi.|Tôi thấy anh ấy đi taxi.
+# need + V-ing
+Cần được làm (nghĩa bị động)|The carpet needs cleaning.|Tấm thảm cần được giặt.|Tấm thảm đang giặt.|Tấm thảm dùng để lau.|Tấm thảm giặt rồi.
+# Câu điều kiện loại 3
+Giả sử điều trái với quá khứ|If we had left earlier, we would have caught the train.|Nếu đi sớm hơn thì chúng tôi đã kịp tàu (thực tế đã lỡ).|Chúng tôi đi sớm nên kịp tàu.|Nếu đi sớm chúng ta sẽ kịp tàu.|Chúng tôi kịp tàu dù đi muộn.
+# wish + quá khứ đơn
+Ước điều không có thật ở hiện tại|I wish I knew the answer.|Ước gì tôi biết câu trả lời (thực ra không biết).|Tôi mừng vì biết câu trả lời.|Tôi đã biết câu trả lời.|Tôi muốn trả lời bạn.
+# wish + quá khứ hoàn thành
+Tiếc điều đã xảy ra|I wish I had studied harder.|Giá mà trước đây tôi học chăm hơn.|Tôi mong sẽ học chăm hơn.|Tôi đã học rất chăm.|Tôi chúc bạn học chăm hơn.
 # Rút gọn mệnh đề bằng V-ing
 Người đứng trước tự làm hành động|The man standing by the door is my boss.|Người đàn ông đứng cạnh cửa là sếp tôi.|Sếp tôi bảo người đàn ông đứng cạnh cửa.|Người đàn ông đang đi đến cửa của sếp.|Sếp tôi đứng dậy mở cửa.
 # Rút gọn mệnh đề bằng V3
@@ -28,45 +68,5 @@ Nêu lý do hoặc việc xảy ra cùng lúc, cùng chủ ngữ|Feeling tired, 
 Sau khi đã làm xong việc gì|Having finished the report, he went home.|Làm xong báo cáo rồi anh ấy về nhà.|Về nhà rồi anh ấy làm báo cáo.|Anh ấy phải làm xong báo cáo ở nhà.|Anh ấy về nhà mà chưa xong báo cáo.
 # to have + V3
 Diễn tả việc xảy ra trước động từ chính|He seems to have forgotten the meeting.|Có vẻ anh ấy đã quên cuộc họp.|Có vẻ anh ấy sắp quên cuộc họp.|Anh ấy muốn quên cuộc họp.|Anh ấy nhìn thấy cuộc họp bị quên.
-# suggest / recommend that + S + V nguyên mẫu
-Đề nghị, yêu cầu (thức giả định)|I suggest that he take a taxi.|Tôi đề nghị anh ấy đi taxi.|Tôi nghĩ anh ấy đã đi taxi.|Anh ấy đề nghị tôi đi taxi.|Tôi thấy anh ấy đi taxi.
-# suggest + V-ing
-Gợi ý cùng làm|She suggested eating out.|Cô ấy gợi ý đi ăn ngoài.|Cô ấy đang ăn ngoài.|Cô ấy từ chối ăn ngoài.|Cô ấy bắt tôi ăn ngoài.
-# be supposed to
-Đáng ra phải, được cho là phải|You are supposed to wear a helmet.|Bạn phải đội mũ bảo hiểm (theo quy định).|Bạn đoán là có mũ bảo hiểm.|Bạn không được đội mũ bảo hiểm.|Bạn đã đội mũ bảo hiểm.
-# be about to
-Sắp sửa làm ngay|The show is about to start.|Buổi diễn sắp bắt đầu.|Buổi diễn nói về sự khởi đầu.|Buổi diễn đã bắt đầu.|Buổi diễn bắt đầu lại.
-# be likely to
-Có khả năng cao|Prices are likely to rise.|Giá có khả năng sẽ tăng.|Giá thích hợp để tăng.|Giá đã tăng.|Giá khó mà tăng.
-# need + V-ing
-Cần được làm (nghĩa bị động)|The carpet needs cleaning.|Tấm thảm cần được giặt.|Tấm thảm đang giặt.|Tấm thảm dùng để lau.|Tấm thảm giặt rồi.
-# It is said that / be said to
-Người ta nói rằng|He is said to be very rich.|Người ta nói anh ấy rất giàu.|Anh ấy nói mình rất giàu.|Anh ấy bảo người khác rất giàu.|Anh ấy muốn giàu.
-# Bị động tiếp diễn (is being + V3)
-Đang được làm|The bridge is being repaired.|Cây cầu đang được sửa.|Cây cầu đã sửa xong.|Cây cầu sẽ được sửa.|Cây cầu cần được sửa.
-# must / can't be (suy luận hiện tại)
-Chắc hẳn là; không thể là|She can't be the manager. She's only eighteen.|Cô ấy không thể là quản lý. Cô ấy mới mười tám.|Cô ấy không được làm quản lý. Cô ấy mười tám.|Cô ấy chắc là quản lý. Cô ấy mười tám.|Cô ấy không biết quản lý. Cô ấy mới mười tám.
-# used for + V-ing
-Dùng để làm gì|This tool is used for cutting metal.|Dụng cụ này dùng để cắt kim loại.|Dụng cụ này từng cắt kim loại.|Dụng cụ này quen cắt kim loại.|Dụng cụ này làm bằng kim loại cắt.
-# prefer A to B
-Thích A hơn B|I prefer trains to planes.|Tôi thích tàu hơn máy bay.|Tôi thích máy bay hơn tàu.|Tôi thích cả tàu và máy bay.|Tôi đi tàu đến chỗ máy bay.
-# prevent / stop ... from + V-ing
-Ngăn không cho làm|The rain prevented us from leaving.|Cơn mưa khiến chúng tôi không đi được.|Chúng tôi đi để tránh mưa.|Cơn mưa ngừng khi chúng tôi đi.|Chúng tôi đi trước cơn mưa.
-# no matter what / how / where
-Dù thế nào đi nữa|Call me no matter how late it is.|Hãy gọi tôi dù có muộn đến đâu.|Muộn quá thì đừng gọi tôi.|Gọi muộn thì không có vấn đề gì xảy ra.|Tôi gọi bạn dù muộn thế nào.
-# whoever / whatever / whenever / wherever
-Bất cứ ai, gì, khi nào, ở đâu|You can come whenever you like.|Bạn có thể đến bất cứ khi nào bạn thích.|Khi nào thì bạn thích đến?|Bạn chỉ đến khi tôi thích.|Bạn không thích đến lúc nào cả.
-# such as
-Chẳng hạn như|We sell items such as pens and notebooks.|Chúng tôi bán các món như bút và vở.|Chúng tôi bán bút giống như vở.|Chúng tôi chỉ bán bút và vở đó.|Chúng tôi mua bút và vở để bán.
-# according to
-Theo như|According to the report, profits increased.|Theo báo cáo, lợi nhuận đã tăng.|Báo cáo tăng theo lợi nhuận.|Lợi nhuận tăng nhờ báo cáo.|Báo cáo không nói lợi nhuận tăng.
-# regardless of
-Bất kể|Everyone is welcome regardless of age.|Ai cũng được chào đón bất kể tuổi tác.|Chỉ người lớn tuổi được chào đón.|Mọi người được chào đón theo tuổi.|Không ai quan tâm đến người lớn tuổi.
-# in terms of
-Xét về mặt|In terms of price, this one is best.|Xét về giá thì cái này tốt nhất.|Trong thời hạn này giá tốt nhất.|Giá cái này theo điều khoản tốt nhất.|Cái này tốt nhất nên giá cao.
-# as well as
-Cũng như, và cả|She speaks French as well as English.|Cô ấy nói được cả tiếng Pháp lẫn tiếng Anh.|Cô ấy nói tiếng Pháp giỏi hơn tiếng Anh.|Cô ấy nói tiếng Pháp chứ không nói tiếng Anh.|Cô ấy nói tiếng Pháp hoặc tiếng Anh.
-# rather than
-Thay vì, hơn là|He chose to walk rather than drive.|Anh ấy chọn đi bộ thay vì lái xe.|Anh ấy chọn lái xe thay vì đi bộ.|Anh ấy đi bộ rồi lái xe.|Anh ấy đi bộ khá nhanh hơn lái xe.
 # Sự hòa hợp chủ ngữ và động từ
 the number of + số ít; a number of + số nhiều|The number of visitors is growing.|Số lượng khách đang tăng.|Một số khách đang lớn lên.|Khách đang đếm số.|Nhiều khách đang đến.

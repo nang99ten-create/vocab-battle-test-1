@@ -1,1050 +1,1053 @@
 # Bài 1: Con người và gia đình (1)
-之	zhī	của (văn viết)
-生	shēng	sống, chưa chín
-生	shēng	sinh, đẻ
-生命	shēngmìng	sinh mệnh
-家庭	jiātíng	gia đình
-父亲	fùqīn	người cha
 记者	jìzhě	phóng viên
-父母	fùmǔ	bố mẹ
-母亲	mǔqīn	người mẹ
-兄弟	xiōngdì	anh em trai
-律师	lǜshī	luật sư
-女性	nǚxìng	nữ giới
-姑娘	gūniang	cô gái
+生命	shēngmìng	sinh mệnh
+之	zhī	của (văn viết)
 儿童	értóng	nhi đồng
+家庭	jiātíng	gia đình
+母亲	mǔqīn	người mẹ
+律师	lǜshī	luật sư
+父亲	fùqīn	người cha
 年龄	niánlíng	tuổi tác
-浪漫	làngmàn	lãng mạn
-家长	jiāzhǎng	phụ huynh
-男性	nánxìng	nam giới
-歌手	gēshǒu	ca sĩ
-# Bài 2: Con người và gia đình (2)
+兄弟	xiōngdì	anh em trai
+女性	nǚxìng	nữ giới
+网友	wǎngyǒu	bạn mạng
 青年	qīngnián	thanh niên
 少年	shàonián	thiếu niên
-会员	huìyuán	hội viên
-小伙子	xiǎohuǒzi	chàng trai
-男士	nánshì	quý ông
-童年	tóngnián	tuổi thơ
 孙子	sūnzi	cháu trai (nội)
-父子	fùzǐ	cha con
-老年	lǎonián	tuổi già
-房东	fángdōng	chủ nhà
-孙女	sūnnǚ	cháu gái (nội)
-母女	mǔnǚ	mẹ con gái
-母子	mǔzǐ	mẹ con trai
-摄氏度	shèshìdù	độ C
-父女	fùnǚ	cha con gái
-网友	wǎngyǒu	bạn mạng
-袋子	dàizi	cái túi
-动车	dòngchē	tàu cao tốc
-换乘	huànchéng	đổi tàu xe, chuyển tuyến
-# Bài 3: Cơ thể và sức khỏe
-心	xīn	trái tim, lòng
-原因	yuányīn	nguyên nhân
-指	zhǐ	chỉ, trỏ
-首	shǒu	bài (hát, thơ)
-血	xiě	máu
-严重	yánzhòng	nghiêm trọng
-项	xiàng	hạng, mục
-乱	luàn	lộn xộn
-痛	tòng	đau (đớn)
-受伤	shòushāng	bị thương
-皮肤	pífū	da
-内心	nèixīn	nội tâm
-放松	fàngsōng	thả lỏng
-吸	xī	hút, hít
-博士	bóshì	tiến sĩ
-缺	quē	thiếu, sứt
-眼前	yǎnqián	trước mắt
-肚子	dùzi	cái bụng
-卫生	wèishēng	vệ sinh
-全身	quánshēn	toàn thân
-鼻子	bízi	cái mũi
-护士	hùshi	y tá
-耐心	nàixīn	kiên nhẫn
-体重	tǐzhòng	cân nặng
-胳膊	gēbo	cánh tay
-咳嗽	késou	ho
-头痛	tóutòng	đau đầu
-# Bài 4: Ăn uống (1)
-结果	jiéguǒ	kết quả
-油	yóu	dầu
-味道	wèidào	mùi vị
-食物	shíwù	đồ ăn, thức ăn
-香	xiāng	thơm
-食品	shípǐn	thực phẩm
-汤	tāng	canh, súp
-辣	là	cay
-早餐	zǎocān	bữa sáng
-巧克力	qiǎokèlì	sô cô la
-熟	shú	chín, quen
-烤	kǎo	nướng
-酸	suān	chua
-晚餐	wǎncān	bữa tối
-盐	yán	muối
-午餐	wǔcān	bữa trưa
-美食	měishí	món ngon
-饼干	bǐnggān	bánh quy
-# Bài 5: Ăn uống (2)
-葡萄	pútao	quả nho
-葡萄酒	pútaojiǔ	rượu vang
-酸奶	suānnǎi	sữa chua
-果汁	guǒzhī	nước ép trái cây
-厨师	chúshī	đầu bếp
-零食	língshí	đồ ăn vặt
-小吃	xiǎochī	món ăn vặt đường phố
-西红柿	xīhóngshì	cà chua
-快餐	kuàicān	thức ăn nhanh
-茶叶	cháyè	lá trà
-白酒	báijiǔ	rượu trắng
-干杯	gānbēi	cạn ly
-中餐	zhōngcān	món ăn Trung Quốc
-汽水	qìshuǐ	nước ngọt có ga
-馒头	mántou	bánh màn thầu
-月饼	yuèbing	bánh trung thu
-聚餐	jùcān	liên hoan, ăn cùng nhau
-# Bài 6: Nhà cửa và đồ dùng
-场	chǎng	trận, bãi (lượng từ)
-座	zuò	tòa, ngọn (lượng từ)
-刀	dāo	con dao
-空	kòng	lúc rảnh, chỗ trống	控
-牌	pái	thẻ, nhãn hiệu, bài
-篇	piān	bài, thiên (lượng từ)
-烟	yān	khói, thuốc lá
-厨房	chúfáng	nhà bếp
-餐厅	cāntīng	nhà ăn, nhà hàng
-钥匙	yàoshi	chìa khóa
-厕所	cèsuǒ	nhà vệ sinh, toa lét
-桶	tǒng	cái thùng
-大厅	dàtīng	đại sảnh
-窗户	chuānghu	cửa sổ
-家具	jiājù	đồ nội thất
-座位	zuòwèi	chỗ ngồi
-镜子	jìngzi	cái gương
-客厅	kètīng	phòng khách
-盒子	hézi	cái hộp
-院子	yuànzi	sân
-毛巾	máojīn	khăn mặt
-食堂	shítáng	nhà ăn (tập thể)
-表格	biǎogé	bảng biểu
-房租	fángzū	tiền thuê nhà
-牙膏	yágāo	kem đánh răng
-乒乓球	pīngpāngqiú	bóng bàn
-# Bài 7: Quần áo và ngoại hình
-装	zhuāng	lắp, đựng
-假	jiǎ	giả
-适合	shìhé	phù hợp, thích hợp với
-美丽	měilì	mỹ lệ, đẹp
-表	biǎo	đồng hồ, bảng
-美好	měihǎo	tốt đẹp
-修	xiū	sửa, tu sửa
-戴	dài	đeo, đội
-外套	wàitào	áo khoác
-帽子	màozi	cái mũ
-眼镜	yǎnjìng	kính mắt
-毛衣	máoyī	áo len
-袜子	wàzi	tất, vớ
-背包	bēibāo	ba lô
-皮鞋	píxié	giày da
-理发	lǐfà	cắt tóc
-# Bài 8: Thời gian (1)
-之前	zhīqián	trước khi, trước đó
+家长	jiāzhǎng	phụ huynh
+会员	huìyuán	hội viên
+浪漫	làngmàn	lãng mạn
+男性	nánxìng	nam giới
+# Bài 2: Thời gian (1)
 目前	mùqián	hiện nay
-再次	zàicì	lần nữa
-夜	yè	đêm
-晚安	wǎn’ān	chúc ngủ ngon
-日子	rìzi	ngày, cuộc sống
-期	qī	kỳ, thời kỳ
+随着	suízhe	theo, cùng với
 提前	tíqián	trước thời hạn, sớm
 及时	jíshí	kịp thời
-早晨	zǎochen	sáng sớm
-随着	suízhe	theo, cùng với
-夜晚	yèwǎn	ban đêm
-日期	rìqī	ngày tháng
+之前	zhīqián	trước khi, trước đó
 其次	qícì	thứ hai là, kế đến
-迟	chí	muộn, trễ
-# Bài 9: Thời gian (2)
-等到	děngdào	đợi đến khi
-此次	cǐ cì	lần này
 日常	rìcháng	hằng ngày
-度假	dùjià	đi nghỉ mát
-月份	yuèfèn	tháng
-来不及	láibují	không kịp
+日期	rìqī	ngày tháng
+再次	zàicì	lần nữa
+日子	rìzi	ngày, cuộc sống
 准时	zhǔnshí	đúng giờ
-中年	zhōngnián	trung niên
-来得及	láidejí	kịp
-按时	ànshí	đúng giờ, đúng hạn
-暑假	shǔjià	nghỉ hè
-假日	jiàrì	ngày nghỉ
-时间表	shíjiānbiǎo	thời gian biểu
+来不及	láibují	không kịp
 年底	niándǐ	cuối năm
-寒假	hánjià	nghỉ đông
-# Bài 10: Số lượng và đo lường (1)
-两	liǎng	lạng (50 gam)
+此次	cǐ cì	lần này
+晚安	wǎn’ān	chúc ngủ ngon
+# Bài 3: Hợp tác và quan hệ (1)
+进行	jìnxíng	tiến hành
+教育	jiàoyù	giáo dục
+作用	zuòyòng	tác dụng
+接受	jiēshòu	chấp nhận
+支持	zhīchí	ủng hộ
+作为	zuòwéi	với tư cách là
+部分	bùfen	bộ phận, một phần
+管理	guǎnlǐ	quản lý
+保护	bǎohù	bảo vệ
+反对	fǎnduì	phản đối
+举办	jǔbàn	tổ chức (sự kiện)
+使	shǐ	khiến, làm cho
+放弃	fàngqì	từ bỏ
+演出	yǎnchū	buổi diễn
+安排	ānpái	sắp xếp
+邀请	yāoqǐng	mời
+责任	zérèn	trách nhiệm
+符合	fúhé	phù hợp với (tiêu chuẩn)
+信心	xìnxīn	lòng tin
+允许	yǔnxǔ	cho phép
+尊重	zūnzhòng	tôn trọng
+拒绝	jùjué	từ chối
+互相	hùxiāng	lẫn nhau
+能够	nénggòu	có thể
+# Bài 4: Tiền bạc và mua bán (1)
+经济	jīngjì	kinh tế
+市场	shìchǎng	thị trường
+提供	tígōng	cung cấp
+获得	huòdé	giành được, có được
+不仅	bùjǐn	không chỉ
+负责	fùzé	chịu trách nhiệm
+交流	jiāoliú	giao lưu
+广告	guǎnggào	quảng cáo
+价格	jiàgé	giá cả
+值得	zhídé	đáng, đáng giá
+保证	bǎozhèng	bảo đảm
+收入	shōurù	thu nhập
+工资	gōngzī	tiền lương
+只好	zhǐhǎo	đành phải
+商品	shāngpǐn	hàng hóa, sản phẩm
+费用	fèiyong	chi phí, phí tổn
+购物	gòuwù	mua sắm
+取得	qǔdé	đạt được, giành lấy
+浪费	làngfèi	lãng phí
+购买	gòumǎi	mua (văn viết)
+现金	xiànjīn	tiền mặt
+奖金	jiǎngjīn	tiền thưởng
+交	jiāo	giao, nộp
+# Bài 5: Số lượng và đo lường (1)
 其中	qízhōng	trong đó
-整个	zhěnggè	cả, toàn bộ
-另外	lìngwài	ngoài ra
-约	yuē	hẹn, mời
-数	shù	số
-同样	tóngyàng	cũng như vậy, giống
-秒	miǎo	giây
 超过	chāoguò	vượt quá
-排	pái	xếp, hàng
-标准	biāozhǔn	tiêu chuẩn
-速度	sùdù	tốc độ
-倍	bèi	lần, gấp bội
-俩	liǎ	hai (người)
-幅	fú	bức (tranh)
-数字	shùzì	chữ số, con số
-# Bài 11: Số lượng và đo lường (2)
-加上	jiāshàng	cộng thêm
-千万	qiānwàn	nhất thiết, dù sao cũng
-全球	quánqiú	toàn cầu
+两	liǎng	lạng (50 gam)
 相同	xiāngtóng	giống nhau, tương đồng
-量	liáng	đo	粮
+标准	biāozhǔn	tiêu chuẩn
+数字	shùzì	chữ số, con số
 公里	gōnglǐ	ki lô mét
-不如	bùrú	không bằng, chi bằng
+另外	lìngwài	ngoài ra
+整个	zhěnggè	cả, toàn bộ
 数量	shùliàng	số lượng
+全球	quánqiú	toàn cầu
+速度	sùdù	tốc độ
+千万	qiānwàn	nhất thiết, dù sao cũng
+同样	tóngyàng	cũng như vậy, giống
+不如	bùrú	không bằng, chi bằng
 人数	rénshù	số người
-亲戚	qīnqi	họ hàng
-高于	gāoyú	cao hơn
-体检	tǐjiǎn	khám sức khỏe
-少量	shǎoliàng	một lượng nhỏ
-零下	líng xià	dưới 0 độ
-千克	qiānkè	ki lô gam
-扫码	sǎomǎ	quét mã
-# Bài 12: Đi lại và du lịch
-道	dào	đạo, con đường
-弄	nòng	làm, nghịch
+# Bài 6: Thay đổi và phát triển (1)
+出现	chūxiàn	xuất hiện
+因此	yīncǐ	vì thế
+由于	yóuyú	do, bởi vì
+成功	chénggōng	thành công
+改变	gǎibiàn	thay đổi
+继续	jìxù	tiếp tục
+增加	zēngjiā	tăng thêm
+增长	zēngzhǎng	tăng trưởng
+引起	yǐnqǐ	gây ra, dẫn tới
+减少	jiǎnshǎo	giảm bớt
+目标	mùbiāo	mục tiêu
+达到	dádào	đạt đến
+效果	xiàoguǒ	hiệu quả
+适应	shìyìng	thích ứng
+提出	tíchū	đưa ra, nêu ra
+停止	tíngzhǐ	ngừng, dừng lại
+丰富	fēngfù	phong phú
+将来	jiānglái	tương lai
+降低	jiàngdī	hạ thấp, giảm
+死	sǐ	chết
+污染	wūrǎn	ô nhiễm
+积累	jīlěi	tích lũy
+# Bài 7: Mức độ và cách thức (1)
+不过	búguò	nhưng mà, chẳng qua
+当时	dāngshí	lúc đó
+同时	tóngshí	đồng thời
+就是	jiùshì	chính là, cho dù
+十分	shífēn	vô cùng
+实在	shízài	thực sự, quả thật
+于是	yúshì	thế là
+永远	yǒngyuǎn	mãi mãi
+肯定	kěndìng	khẳng định, chắc chắn
+确实	quèshí	quả thật, đích thực
+也许	yěxǔ	có lẽ
+至少	zhìshǎo	ít nhất
+到底	dàodǐ	rốt cuộc
+尤其	yóuqí	nhất là
+从来	cónglái	từ trước đến nay
+更加	gèngjiā	càng thêm
+首先	shǒuxiān	trước tiên, đầu tiên
+往往	wǎngwǎng	thường hay, nhiều khi
+大约	dàyuē	khoảng chừng
+竟然	jìngrán	không ngờ, lại
+正好	zhènghǎo	vừa đúng, đúng lúc
+不必	búbì	không cần, chẳng cần
+已	yǐ	đã (văn viết)
+好好	hǎohǎo	tử tế, đàng hoàng
+有着	yǒuzhe	có (sẵn)
+# Bài 8: Giao tiếp và ngôn ngữ (1)
+表示	biǎoshì	biểu thị, bày tỏ
+说明	shuōmíng	nói rõ, thuyết minh
+重点	zhòngdiǎn	trọng điểm
+规定	guīdìng	quy định
+信息	xìnxī	thông tin
+解释	jiěshì	giải thích
+难道	nándào	lẽ nào
+消息	xiāoxi	tin tức, tin nhắn
+文章	wénzhāng	bài văn, bài viết
+申请	shēnqǐng	đơn xin, xin
+讨论	tǎolùn	thảo luận
+通知	tōngzhī	thông báo
+总结	zǒngjié	tổng kết
+文件	wénjiàn	văn kiện, tệp
+批评	pīpíng	phê bình
+答案	dá’àn	đáp án
+地址	dìzhǐ	địa chỉ
+翻译	fānyì	phiên dịch, dịch
+日记	rìjì	nhật ký
+笑话	xiàohua	truyện cười
+密码	mìmǎ	mật khẩu
+# Bài 9: Thiên nhiên và thời tiết (1)
+自然	zìrán	tự nhiên
+地球	dìqiú	trái đất
+压力	yālì	áp lực
+亚洲	Yàzhōu	châu Á
+空气	kōngqì	không khí
+气候	qìhòu	khí hậu
+人生	rénshēng	cuộc đời
+海洋	hǎiyáng	hải dương, đại dương
+轻松	qīngsōng	nhẹ nhõm, thoải mái
+阳光	yángguāng	ánh nắng
+森林	sēnlín	rừng rậm
+风景	fēngjǐng	phong cảnh
+温度	wēndù	nhiệt độ
+光	guāng	ánh sáng, chỉ
+火	huǒ	lửa
+生意	shēngyi	buôn bán, làm ăn
+景色	jǐngsè	cảnh sắc
+# Bài 10: Cảm xúc (1)
+感觉	gǎnjué	cảm giác
+啊	ā	a, ồ (ngạc nhiên, khen)	阿
+爱情	àiqíng	tình yêu
+感情	gǎnqíng	tình cảm
+面对	miànduì	đối mặt
+紧张	jǐnzhāng	căng thẳng
+危险	wēixiǎn	nguy hiểm
+激动	jīdòng	kích động, xúc động
+可惜	kěxī	đáng tiếc
+兴奋	xīngfèn	phấn khởi, hưng phấn
+失望	shīwàng	thất vọng
+随便	suíbiàn	tùy ý, tùy tiện
+幸福	xìngfú	hạnh phúc
+恐怕	kǒngpà	e rằng
+讨厌	tǎoyàn	ghét
+麻烦	máfan	phiền phức
+无聊	wúliáo	buồn chán, nhàm chán
+伤心	shāngxīn	đau lòng
+后悔	hòuhuǐ	hối hận
+受不了	shòubuliǎo	chịu không nổi
+难受	nánshòu	khó chịu, buồn
+骄傲	jiāo’ào	kiêu ngạo, tự hào
+# Bài 11: Tính chất và trạng thái (1)
+完全	wánquán	hoàn toàn
+直接	zhíjiē	trực tiếp
+真正	zhēnzhèng	chân chính, thật sự
+许多	xǔduō	rất nhiều
+共同	gòngtóng	chung, cùng nhau
+然而	rán’ér	thế nhưng, tuy nhiên
+重新	chóngxīn	làm lại, lần nữa
+正常	zhèngcháng	bình thường
+方式	fāngshì	phương thức
+甚至	shènzhì	thậm chí
+全部	quánbù	toàn bộ, tất cả
+样子	yàngzi	dáng vẻ
+仍然	réngrán	vẫn, vẫn cứ
+正确	zhèngquè	chính xác, đúng
+困难	kùnnan	khó khăn
+基本	jīběn	cơ bản
+复杂	fùzá	phức tạp
+理想	lǐxiǎng	lý tưởng
+好处	hǎochù	lợi ích, điểm tốt
+即使	jíshǐ	cho dù
+质量	zhìliàng	chất lượng
+# Bài 12: Suy nghĩ và ý kiến (1)
+计划	jìhuà	kế hoạch
+方面	fāngmiàn	phương diện, mặt
+对于	duìyú	đối với
+条件	tiáojiàn	điều kiện
+意见	yìjiàn	ý kiến
+目的	mùdì	mục đích
+理解	lǐjiě	thấu hiểu
+经历	jīnglì	trải nghiệm, từng trải
+经验	jīngyàn	kinh nghiệm
+证明	zhèngmíng	chứng minh
+考虑	kǎolǜ	suy nghĩ, cân nhắc
+实际	shíjì	thực tế
+阅读	yuèdú	đọc hiểu, đọc
+基础	jīchǔ	nền tảng, cơ sở
+区别	qūbié	sự khác biệt
+不管	bùguǎn	bất kể
+建议	jiànyì	kiến nghị, đề nghị
+# Bài 13: Ăn uống (1)
+结果	jiéguǒ	kết quả
+食品	shípǐn	thực phẩm
+食物	shíwù	đồ ăn, thức ăn
+味道	wèidào	mùi vị
+葡萄	pútao	quả nho
+果汁	guǒzhī	nước ép trái cây
+巧克力	qiǎokèlì	sô cô la
+饼干	bǐnggān	bánh quy
+香	xiāng	thơm
+小吃	xiǎochī	món ăn vặt đường phố
+馒头	mántou	bánh màn thầu
+美食	měishí	món ngon
+汤	tāng	canh, súp
+西红柿	xīhóngshì	cà chua
+午餐	wǔcān	bữa trưa
+早餐	zǎocān	bữa sáng
+盐	yán	muối
+# Bài 14: Nghệ thuật và giải trí (1)
+小说	xiǎoshuō	tiểu thuyết
+作者	zuòzhě	tác giả
+表现	biǎoxiàn	biểu hiện, thể hiện
+本来	běnlái	vốn, ban đầu
+原来	yuánlái	hóa ra, vốn dĩ
+艺术	yìshù	nghệ thuật
+演员	yǎnyuán	diễn viên
+有趣	yǒuqù	thú vị, lý thú
+著名	zhùmíng	nổi tiếng, trứ danh
+图片	túpiàn	hình ảnh
+杂志	zázhì	tạp chí
+视频	shìpín	video
+作家	zuòjiā	nhà văn
+开玩笑	kāi wánxiào	nói đùa
+文字	wénzì	chữ viết
+# Bài 15: Nơi chốn và phương hướng (1)
+街道	jiēdào	đường phố, khu phố
+距离	jùlí	khoảng cách
+内	nèi	bên trong, nội
+农村	nóngcūn	nông thôn
+出口	chūkǒu	lối ra, xuất khẩu
+首都	shǒudū	thủ đô
+周围	zhōuwéi	xung quanh
+左右	zuǒyòu	khoảng, trên dưới
+相反	xiāngfǎn	trái lại, ngược lại
+对面	duìmiàn	đối diện
+各地	gèdì	các nơi
+区	qū	khu, quận
+之中	zhīzhōng	trong, ở trong
+家乡	jiāxiāng	quê hương
+市区	shìqū	nội thành
+西部	xībù	miền tây, phía tây
+# Bài 16: Từ nối và đại từ
+为	wéi	làm, là	围
+所有	suǒyǒu	tất cả
+与	yǔ	và, với
+而	ér	mà, và (liên từ)
+一切	yíqiè	mọi thứ, tất cả
+任何	rènhé	bất kỳ
+并且	bìngqiě	hơn nữa, đồng thời
+多么	duōme	biết bao
+感谢	gǎnxiè	cảm ơn, cảm tạ
+当	dāng	làm (nghề), khi
+是否	shìfǒu	có phải không
+却	què	lại, nhưng
+尽管	jǐnguǎn	mặc dù
+此外	cǐwài	ngoài ra, bên cạnh đó
+既然	jìrán	đã ... thì
+要是	yàoshi	nếu như, nếu
+并	bìng	và, đồng thời
+各	gè	các, mỗi
+各位	gèwèi	các vị
+各个	gègè	từng, mỗi cái
+全都	quándōu	đều, tất cả đều
+不论	búlùn	bất kể, dù
+全	quán	toàn bộ
+底	dǐ	đáy
+嗯	ǹg	ừ (đáp lại)
+咸	xián	mặn
+# Bài 17: Cơ thể và sức khỏe
+原因	yuányīn	nguyên nhân
+严重	yánzhòng	nghiêm trọng
+博士	bóshì	tiến sĩ
+护士	hùshi	y tá
+受伤	shòushāng	bị thương
+鼻子	bízi	cái mũi
+皮肤	pífū	da
+指	zhǐ	chỉ, trỏ
+卫生	wèishēng	vệ sinh
+耐心	nàixīn	kiên nhẫn
+肚子	dùzi	cái bụng
+放松	fàngsōng	thả lỏng
+眼前	yǎnqián	trước mắt
+乱	luàn	lộn xộn
+全身	quánshēn	toàn thân
+心	xīn	trái tim, lòng
+血	xiě	máu
+内心	nèixīn	nội tâm
+项	xiàng	hạng, mục
+体重	tǐzhòng	cân nặng
+咳嗽	késou	ho
+胳膊	gēbo	cánh tay
+头痛	tóutòng	đau đầu
+首	shǒu	bài (hát, thơ)
+痛	tòng	đau (đớn)
+吸	xī	hút, hít
+缺	quē	thiếu, sứt
+# Bài 18: Quần áo và ngoại hình
+适合	shìhé	phù hợp, thích hợp với
+美丽	měilì	mỹ lệ, đẹp
+眼镜	yǎnjìng	kính mắt
+帽子	màozi	cái mũ
+假	jiǎ	giả
+美好	měihǎo	tốt đẹp
+袜子	wàzi	tất, vớ
+戴	dài	đeo, đội
+修	xiū	sửa, tu sửa
+装	zhuāng	lắp, đựng
+理发	lǐfà	cắt tóc
+表	biǎo	đồng hồ, bảng
+皮鞋	píxié	giày da
+外套	wàitào	áo khoác
+背包	bēibāo	ba lô
+毛衣	máoyī	áo len
+# Bài 19: Nhà cửa và đồ dùng
+厨房	chúfáng	nhà bếp
+场	chǎng	trận, bãi (lượng từ)
+厕所	cèsuǒ	nhà vệ sinh, toa lét
+座位	zuòwèi	chỗ ngồi
+镜子	jìngzi	cái gương
+餐厅	cāntīng	nhà ăn, nhà hàng
+盒子	hézi	cái hộp
+家具	jiājù	đồ nội thất
+表格	biǎogé	bảng biểu
+钥匙	yàoshi	chìa khóa
+座	zuò	tòa, ngọn (lượng từ)
+篇	piān	bài, thiên (lượng từ)
+窗户	chuānghu	cửa sổ
+毛巾	máojīn	khăn mặt
+客厅	kètīng	phòng khách
+刀	dāo	con dao
+大厅	dàtīng	đại sảnh
+牙膏	yágāo	kem đánh răng
+院子	yuànzi	sân
+房租	fángzū	tiền thuê nhà
+乒乓球	pīngpāngqiú	bóng bàn
+空	kòng	lúc rảnh, chỗ trống	控
+食堂	shítáng	nhà ăn (tập thể)
+烟	yān	khói, thuốc lá
+牌	pái	thẻ, nhãn hiệu, bài
+桶	tǒng	cái thùng
+# Bài 20: Khoa học và công nghệ (1)
+使用	shǐyòng	sử dụng
+能力	nénglì	năng lực
+内容	nèiróng	nội dung
+技术	jìshù	kỹ thuật
+单位	dānwèi	đơn vị, cơ quan
+专业	zhuānyè	chuyên ngành, chuyên nghiệp
+科学	kēxué	khoa học
+资料	zīliào	tài liệu
+联系	liánxì	liên hệ
+例如	lìrú	ví dụ
+按照	ànzhào	theo, dựa theo
+免费	miǎnfèi	miễn phí
+材料	cáiliào	vật liệu, tài liệu
+普遍	pǔbiàn	phổ biến
+信号	xìnhào	tín hiệu
+台	tái	bệ, chiếc (máy)
+科技	kējì	khoa học công nghệ
+用于	yòngyú	dùng vào
+# Bài 21: Trường học và học tập (1)
+等	děng	vân vân, v.v.
+过程	guòchéng	quá trình
+知识	zhīshi	kiến thức
+教授	jiàoshòu	giáo sư
+毕业	bìyè	tốt nghiệp
+学院	xuéyuàn	học viện
+研究	yánjiū	nghiên cứu
+教师	jiàoshī	giáo viên
+课程	kèchéng	khóa học, chương trình học
+教练	jiàoliàn	huấn luyện viên
+硕士	shuòshì	thạc sĩ
+教学	jiàoxué	dạy học
+语法	yǔfǎ	ngữ pháp
+师傅	shīfu	bác thợ, sư phụ
+# Bài 22: Trường học và học tập (2)
+研究生	yánjiūshēng	nghiên cứu sinh, học viên cao học
+本科	běnkē	hệ đại học
+高考	gāokǎo	kỳ thi đại học
+证件	zhèngjiàn	giấy tờ
+考生	kǎoshēng	thí sinh
+分数	fēnshù	điểm số
+师生	shīshēng	thầy trò
+毕业生	bìyèshēng	sinh viên tốt nghiệp
+自学	zìxué	tự học
+入学	rùxué	nhập học
+课堂	kètáng	lớp học (giờ học)
+功课	gōngkè	bài vở
+奖学金	jiǎngxuéjīn	học bổng
+笔试	bǐshì	thi viết
+预习	yùxí	chuẩn bị bài
+# Bài 23: Hành động và thao tác (1)
+成为	chéngwéi	trở thành
+着	zháo	cháy, bắt lửa	着火
+举行	jǔxíng	tổ chức, cử hành
+重视	zhòngshì	coi trọng
+整理	zhěnglǐ	sắp xếp, chỉnh lý
+接着	jiēzhe	tiếp theo, tiếp đó
+顺利	shùnlì	thuận lợi
+拉	lā	kéo
+推出	tuīchū	cho ra mắt
+收拾	shōushi	dọn dẹp, thu dọn
+拍	pāi	vỗ, chụp
+提	tí	nhắc, xách
+打印	dǎyìn	in ấn
+取	qǔ	lấy
+挂	guà	treo, cúp máy
+推	tuī	đẩy
+倒	dào	rót; ngược	到
+抱	bào	ôm, bế
+垃圾	lājī	rác
+# Bài 24: Đi lại và du lịch
 交通	jiāotōng	giao thông
 道路	dàolù	con đường, đường sá
-旅行	lǚxíng	du lịch, chuyến đi
-公路	gōnglù	đường quốc lộ
-乘	chéng	đi (xe, tàu)
-乘客	chéngkè	hành khách
+入口	rùkǒu	lối vào
 高速	gāosù	cao tốc
 航班	hángbān	chuyến bay
-停车场	tíngchēchǎng	bãi đỗ xe
-乘坐	chéngzuò	đi (phương tiện)
-旅馆	lǚguǎn	nhà trọ, khách sạn
-旅客	lǚkè	lữ khách
-入口	rùkǒu	lối vào
+公路	gōnglù	đường quốc lộ
+旅行	lǚxíng	du lịch, chuyến đi
+道	dào	đạo, con đường
 出差	chūchāi	đi công tác
-目的地	mùdìdì	điểm đến
-加油站	jiāyóuzhàn	trạm xăng
+乘坐	chéngzuò	đi (phương tiện)
+旅客	lǚkè	lữ khách
+旅馆	lǚguǎn	nhà trọ, khách sạn
+弄	nòng	làm, nghịch
 导游	dǎoyóu	hướng dẫn viên
-登机	dēngjī	lên máy bay
-堵车	dǔchē	kẹt xe
-大巴	dàbā	xe khách lớn
-交警	jiāojǐng	cảnh sát giao thông
-车速	chēsù	tốc độ xe
+乘客	chéngkè	hành khách
+加油站	jiāyóuzhàn	trạm xăng
+目的地	mùdìdì	điểm đến
+停车场	tíngchēchǎng	bãi đỗ xe
 电动车	diàndòngchē	xe điện
-# Bài 13: Nơi chốn và phương hướng (1)
-内	nèi	bên trong, nội
-区	qū	khu, quận
-城	chéng	thành, thành trì
-左右	zuǒyòu	khoảng, trên dưới
-之中	zhīzhōng	trong, ở trong
-周围	zhōuwéi	xung quanh
-出口	chūkǒu	lối ra, xuất khẩu
-距离	jùlí	khoảng cách
-桥	qiáo	cây cầu
-村	cūn	làng
-各地	gèdì	các nơi
-西部	xībù	miền tây, phía tây
-相反	xiāngfǎn	trái lại, ngược lại
-街道	jiēdào	đường phố, khu phố
-末	mò	cuối
-远离	yuǎnlí	tránh xa
-# Bài 14: Nơi chốn và phương hướng (2)
-对面	duìmiàn	đối diện
-家乡	jiāxiāng	quê hương
-首都	shǒudū	thủ đô
+堵车	dǔchē	kẹt xe
+乘	chéng	đi (xe, tàu)
+交警	jiāojǐng	cảnh sát giao thông
+登机	dēngjī	lên máy bay
+大巴	dàbā	xe khách lớn
+车速	chēsù	tốc độ xe
+# Bài 25: Suy nghĩ và ý kiến (2)
+关键	guānjiàn	mấu chốt
+看法	kànfǎ	quan điểm, cách nhìn
+无论	wúlùn	bất luận
+心情	xīnqíng	tâm trạng
+感受	gǎnshòu	cảm nhận, cảm giác
+错误	cuòwù	sai lầm
+不得不	bùdébù	không thể không, đành phải
+提醒	tíxǐng	nhắc nhở
+无	wú	không có, vô
+估计	gūjì	ước tính, đoán chừng
+故意	gùyì	cố ý
+怀疑	huáiyí	nghi ngờ
+回忆	huíyì	hồi ức, nhớ lại
+判断	pànduàn	phán đoán
+将	jiāng	sẽ, đem
+究竟	jiūjìng	rốt cuộc, cuối cùng
+印象	yìnxiàng	ấn tượng
+# Bài 26: Con người và gia đình (2)
+姑娘	gūniang	cô gái
+歌手	gēshǒu	ca sĩ
+父母	fùmǔ	bố mẹ
+生	shēng	sống, chưa chín
+生	shēng	sinh, đẻ
+房东	fángdōng	chủ nhà
+小伙子	xiǎohuǒzi	chàng trai
+老年	lǎonián	tuổi già
+童年	tóngnián	tuổi thơ
+男士	nánshì	quý ông
+父子	fùzǐ	cha con
+孙女	sūnnǚ	cháu gái (nội)
+动车	dòngchē	tàu cao tốc
+母子	mǔzǐ	mẹ con trai
+母女	mǔnǚ	mẹ con gái
+袋子	dàizi	cái túi
+父女	fùnǚ	cha con gái
+摄氏度	shèshìdù	độ C
+换乘	huànchéng	đổi tàu xe, chuyển tuyến
+# Bài 27: Giao tiếp và ngôn ngữ (2)
+广播	guǎngbō	phát thanh
+道歉	dàoqiàn	xin lỗi, tạ lỗi
+词语	cíyǔ	từ ngữ
+答应	dāying	đồng ý, trả lời
+指出	zhǐchū	chỉ ra
+发出	fāchū	phát ra
+云	yún	mây
+说法	shuōfǎ	cách nói
+网址	wǎngzhǐ	địa chỉ web
+网页	wǎngyè	trang web, trang mạng
+谈	tán	bàn, nói chuyện
+播放	bōfàng	phát sóng, phát
+提到	tídào	nhắc đến
+签证	qiānzhèng	visa, thị thực
+重	chóng	lại lần nữa, trùng	虫
+重	zhòng	nặng
+商量	shāngliang	bàn bạc
+短信	duǎnxìn	tin nhắn
+原谅	yuánliàng	tha thứ
+再说	zàishuō	hơn nữa, để sau
+普通话	pǔtōnghuà	tiếng phổ thông
+祝	zhù	chúc
+# Bài 28: Hợp tác và quan hệ (2)
+无法	wúfǎ	không thể, không cách nào
+鼓励	gǔlì	khích lệ
+办理	bànlǐ	làm (thủ tục)
+吸引	xīyǐn	thu hút
+禁止	jìnzhǐ	cấm
+报名	bàomíng	đăng ký
+加入	jiārù	gia nhập
+省	shěng	tỉnh (đơn vị hành chính)
+连	lián	liền, ngay cả
+取消	qǔxiāo	hủy bỏ
+友谊	yǒuyì	tình hữu nghị
+合格	hégé	đạt chuẩn, đỗ
+分为	fēnwéi	chia thành
+者	zhě	người (hậu tố)
+庆祝	qìngzhù	chúc mừng, ăn mừng
+小组	xiǎozǔ	tổ nhỏ, nhóm
+推迟	tuīchí	hoãn lại
+今后	jīnhòu	từ nay về sau
+相互	xiānghù	lẫn nhau, qua lại
+办事	bànshì	làm việc, giải quyết công việc
+陪	péi	đi cùng, bầu bạn
+克	kè	gam
+组	zǔ	tổ, nhóm
+管	guǎn	quản, lo
+# Bài 29: Thời gian (2)
+等到	děngdào	đợi đến khi
+期	qī	kỳ, thời kỳ
+按时	ànshí	đúng giờ, đúng hạn
+月份	yuèfèn	tháng
+来得及	láidejí	kịp
+早晨	zǎochen	sáng sớm
+中年	zhōngnián	trung niên
+夜晚	yèwǎn	ban đêm
+度假	dùjià	đi nghỉ mát
+假日	jiàrì	ngày nghỉ
+夜	yè	đêm
+暑假	shǔjià	nghỉ hè
+时间表	shíjiānbiǎo	thời gian biểu
+寒假	hánjià	nghỉ đông
+迟	chí	muộn, trễ
+# Bài 30: Tính chất và trạng thái (2)
+之后	zhīhòu	sau khi
+干	gān	khô	甘
+厉害	lìhai	lợi hại, giỏi
+否则	fǒuzé	nếu không thì
+优秀	yōuxiù	ưu tú
+各种	gèzhǒng	các loại
+准确	zhǔnquè	chính xác, chuẩn xác
+低	dī	thấp
+详细	xiángxì	tỉ mỉ, chi tiết
+大量	dàliàng	số lượng lớn
+少数	shǎoshù	thiểu số
+缺少	quēshǎo	thiếu
+有效	yǒuxiào	hữu hiệu
+精彩	jīngcǎi	đặc sắc, tuyệt vời
+用来	yònglái	dùng để
+力气	lìqi	sức lực
+缺点	quēdiǎn	khuyết điểm
+快速	kuàisù	nhanh chóng
+平常	píngcháng	bình thường, ngày thường
+做法	zuòfǎ	cách làm
+轻	qīng	nhẹ
+# Bài 31: Công việc và công ty
+任务	rènwu	nhiệm vụ
+人员	rényuán	nhân viên, người
+职业	zhíyè	nghề nghiệp
+作品	zuòpǐn	tác phẩm
+部门	bùmén	ban ngành, bộ phận
+专门	zhuānmén	chuyên, đặc biệt
+工人	gōngrén	công nhân
+顾客	gùkè	khách hàng
+暂时	zànshí	tạm thời
+工厂	gōngchǎng	nhà máy
+约会	yuēhuì	hẹn hò
+招聘	zhāopìn	tuyển dụng
+院长	yuànzhǎng	viện trưởng
+加班	jiābān	tăng ca
+打工	dǎgōng	làm thuê, làm thêm
+办公	bàngōng	làm việc văn phòng
+租	zū	thuê
+部	bù	bộ phận, bộ
+应聘	yìngpìn	ứng tuyển
+售票员	shòupiàoyuán	người bán vé
+# Bài 32: Tính cách và con người (1)
+特点	tèdiǎn	đặc điểm
+不断	búduàn	không ngừng
+积极	jījí	tích cực
+态度	tàidù	thái độ
+友好	yǒuhǎo	thân thiện, hữu nghị
+严格	yángé	nghiêm khắc
+冷静	lěngjìng	bình tĩnh
+愉快	yúkuài	vui vẻ, dễ chịu
+性格	xìnggé	tính cách
+仔细	zǐxì	tỉ mỉ, cẩn thận
+自信	zìxìn	tự tin
+勇敢	yǒnggǎn	dũng cảm
+敢	gǎn	dám
+自	zì	từ (nơi, lúc)
+# Bài 33: Tính cách và con người (2)
+脾气	píqi	tính khí
+礼貌	lǐmào	lễ phép
+辛苦	xīnkǔ	vất vả
+诚实	chéngshí	thành thật
+幽默	yōumò	hài hước
+活泼	huópō	hoạt bát
+客气	kèqi	khách sáo, lịch sự
+性	xìng	tính, giới
+不便	búbiàn	bất tiện
+好笑	hǎoxiào	buồn cười
+游玩	yóuwán	đi chơi, tham quan
+懒	lǎn	lười
+细心	xìxīn	tỉ mỉ, chu đáo
+笨	bèn	ngốc, vụng về
+粗心	cūxīn	bất cẩn, sơ ý
+# Bài 34: Thể thao và thi đấu
+活动	huódòng	hoạt động
+失败	shībài	thất bại
+失去	shīqù	mất đi
+竞争	jìngzhēng	cạnh tranh
+最终	zuìzhōng	cuối cùng, sau rốt
+观众	guānzhòng	khán giả
+赢	yíng	thắng
+赢得	yíngdé	giành được (thắng)
+大赛	dàsài	giải đấu lớn
+球队	qiúduì	đội bóng
+输	shū	thua
+参赛	cānsài	tham gia thi đấu
+队长	duìzhǎng	đội trưởng
+打败	dǎbài	đánh bại
+队员	duìyuán	đội viên
+健身	jiànshēn	tập gym
+队	duì	đội
+健身房	jiànshēnfáng	phòng tập gym
+奖	jiǎng	giải thưởng
+获奖	huòjiǎng	đoạt giải
+排球	páiqiú	bóng chuyền
+# Bài 35: Xã hội và văn hóa
+社会	shèhuì	xã hội
+世纪	shìjì	thế kỷ
+民族	mínzú	dân tộc
+流行	liúxíng	thịnh hành, phổ biến
+性别	xìngbié	giới tính
+公共	gōnggòng	công cộng
+国籍	guójí	quốc tịch
+多样	duōyàng	đa dạng
+听众	tīngzhòng	thính giả
+节假日	jiéjiàrì	ngày lễ và ngày nghỉ
+# Bài 36: Cảm xúc (2)
+梦想	mèngxiǎng	ước mơ
+一生	yìshēng	cả đời
+爱心	àixīn	tấm lòng yêu thương
+不满	bùmǎn	bất mãn
+得意	déyì	đắc ý
+抱歉	bàoqiàn	xin lỗi, áy náy
+烦恼	fánnǎo	phiền não
+热闹	rènao	náo nhiệt
+打扰	dǎrǎo	làm phiền
+吃惊	chījīng	giật mình
+害羞	hàixiū	xấu hổ, thẹn
+错过	cuòguò	bỏ lỡ
+羡慕	xiànmù	ngưỡng mộ, ghen tị
+减轻	jiǎnqīng	giảm nhẹ
+苦	kǔ	đắng, khổ
+醒	xǐng	tỉnh, thức dậy
+做梦	zuòmèng	nằm mơ
+感	gǎn	cảm thấy, cảm giác
+友情	yǒuqíng	tình bạn
+坏处	huàichù	điểm xấu, tác hại
+熊	xióng	con gấu
+烦	fán	phiền, bực
+咳	ké	ho
+# Bài 37: Ăn uống (2)
+零食	língshí	đồ ăn vặt
+晚餐	wǎncān	bữa tối
+酸	suān	chua
+厨师	chúshī	đầu bếp
+干杯	gānbēi	cạn ly
+茶叶	cháyè	lá trà
+汽水	qìshuǐ	nước ngọt có ga
+辣	là	cay
+白酒	báijiǔ	rượu trắng
+葡萄酒	pútaojiǔ	rượu vang
+油	yóu	dầu
+熟	shú	chín, quen
+快餐	kuàicān	thức ăn nhanh
+酸奶	suānnǎi	sữa chua
+月饼	yuèbing	bánh trung thu
+烤	kǎo	nướng
+中餐	zhōngcān	món ăn Trung Quốc
+聚餐	jùcān	liên hoan, ăn cùng nhau
+# Bài 38: Nơi chốn và phương hướng (2)
 南部	nánbù	miền nam, phía nam
 东部	dōngbù	miền đông, phía đông
+远离	yuǎnlí	tránh xa
+郊区	jiāoqū	ngoại ô
 北部	běibù	miền bắc, phía bắc
-市区	shìqū	nội thành
+桥	qiáo	cây cầu
+城	chéng	thành, thành trì
+景点	jǐngdiǎn	điểm tham quan
+景区	jǐngqū	khu du lịch
 底下	dǐxia	bên dưới, phía dưới
 老家	lǎojiā	quê nhà
 以内	yǐnèi	trong vòng, trong
-郊区	jiāoqū	ngoại ô
-农村	nóngcūn	nông thôn
+村	cūn	làng
 操场	cāochǎng	sân vận động (trường)
-车位	chēwèi	chỗ đỗ xe
-景点	jǐngdiǎn	điểm tham quan
+末	mò	cuối
 十字路口	shízì lùkǒu	ngã tư
-景区	jǐngqū	khu du lịch
-# Bài 15: Trường học và học tập
-等	děng	vân vân, v.v.
-研究	yánjiū	nghiên cứu
-过程	guòchéng	quá trình
-教授	jiàoshòu	giáo sư
-毕业	bìyè	tốt nghiệp
-教练	jiàoliàn	huấn luyện viên
-知识	zhīshi	kiến thức
-学院	xuéyuàn	học viện
-教师	jiàoshī	giáo viên
-课程	kèchéng	khóa học, chương trình học
-教学	jiàoxué	dạy học
-师傅	shīfu	bác thợ, sư phụ
-证件	zhèngjiàn	giấy tờ
-毕业生	bìyèshēng	sinh viên tốt nghiệp
-分数	fēnshù	điểm số
-课堂	kètáng	lớp học (giờ học)
-研究生	yánjiūshēng	nghiên cứu sinh, học viên cao học
-奖学金	jiǎngxuéjīn	học bổng
-入学	rùxué	nhập học
-功课	gōngkè	bài vở
-硕士	shuòshì	thạc sĩ
-高考	gāokǎo	kỳ thi đại học
-语法	yǔfǎ	ngữ pháp
-自学	zìxué	tự học
-师生	shīshēng	thầy trò
-本科	běnkē	hệ đại học
-笔试	bǐshì	thi viết
-考生	kǎoshēng	thí sinh
-预习	yùxí	chuẩn bị bài
-# Bài 16: Công việc và công ty
-部	bù	bộ phận, bộ
-任务	rènwu	nhiệm vụ
-人员	rényuán	nhân viên, người
-部门	bùmén	ban ngành, bộ phận
-职业	zhíyè	nghề nghiệp
-作品	zuòpǐn	tác phẩm
-暂时	zànshí	tạm thời
-专门	zhuānmén	chuyên, đặc biệt
-租	zū	thuê
-工人	gōngrén	công nhân
-工厂	gōngchǎng	nhà máy
-顾客	gùkè	khách hàng
-约会	yuēhuì	hẹn hò
-打工	dǎgōng	làm thuê, làm thêm
-办公	bàngōng	làm việc văn phòng
-加班	jiābān	tăng ca
-院长	yuànzhǎng	viện trưởng
-招聘	zhāopìn	tuyển dụng
-应聘	yìngpìn	ứng tuyển
-售票员	shòupiàoyuán	người bán vé
-# Bài 17: Tiền bạc và mua bán (1)
-保证	bǎozhèng	bảo đảm
-提供	tígōng	cung cấp
-获得	huòdé	giành được, có được
-交	jiāo	giao, nộp
-负责	fùzé	chịu trách nhiệm
-值得	zhídé	đáng, đáng giá
-广告	guǎnggào	quảng cáo
-市场	shìchǎng	thị trường
-值	zhí	trị giá, đáng
-经济	jīngjì	kinh tế
-不仅	bùjǐn	không chỉ
-取得	qǔdé	đạt được, giành lấy
-货	huò	hàng hóa
-价格	jiàgé	giá cả
-交流	jiāoliú	giao lưu
-付	fù	trả (tiền)
-浪费	làngfèi	lãng phí
-费	fèi	chi phí, tốn
-现金	xiànjīn	tiền mặt
-存	cún	gửi (tiền), lưu
-赚	zhuàn	kiếm (tiền)
-收入	shōurù	thu nhập
-费用	fèiyong	chi phí, phí tổn
-# Bài 18: Tiền bạc và mua bán (2)
-工资	gōngzī	tiền lương
-支付	zhīfù	chi trả
-负责人	fùzérén	người phụ trách
-购物	gòuwù	mua sắm
-相比	xiāngbǐ	so với, so sánh
-购买	gòumǎi	mua (văn viết)
-只好	zhǐhǎo	đành phải
-奖金	jiǎngjīn	tiền thưởng
-商品	shāngpǐn	hàng hóa, sản phẩm
-收费	shōufèi	thu phí
-获取	huòqǔ	thu được, lấy được
-出租	chūzū	cho thuê
-价钱	jiàqián	giá tiền
-学费	xuéfèi	học phí
-节约	jiéyuē	tiết kiệm
-打折	dǎzhé	giảm giá
-低价	dījià	giá thấp
-高价	gāojià	giá cao
-降价	jiàngjià	hạ giá
-红包	hóngbāo	bao lì xì
-结账	jiézhàng	thanh toán, tính tiền
-零花钱	línghuāqián	tiền tiêu vặt
-网购	wǎnggòu	mua hàng trên mạng
-# Bài 19: Thiên nhiên và thời tiết (1)
-气	qì	khí, hơi, giận
-光	guāng	ánh sáng, chỉ
-人生	rénshēng	cuộc đời
-自然	zìrán	tự nhiên
-压力	yālì	áp lực
-火	huǒ	lửa
-空	kōng	trống, rỗng
-轻松	qīngsōng	nhẹ nhõm, thoải mái
-地球	dìqiú	trái đất
-阳光	yángguāng	ánh nắng
-空气	kōngqì	không khí
-生意	shēngyi	buôn bán, làm ăn
-土	tǔ	đất, quê mùa
-亚洲	Yàzhōu	châu Á
-森林	sēnlín	rừng rậm
-温度	wēndù	nhiệt độ
-风景	fēngjǐng	phong cảnh
-# Bài 20: Thiên nhiên và thời tiết (2)
-凉	liáng	mát, nguội
-海洋	hǎiyáng	hải dương, đại dương
-江	jiāng	sông (lớn)
-星星	xīngxing	ngôi sao
-气候	qìhòu	khí hậu
-寒冷	hánlěng	lạnh giá
-树林	shùlín	rừng cây
-气温	qìwēn	nhiệt độ không khí
-体温	tǐwēn	thân nhiệt
-大自然	dàzìrán	thiên nhiên
-暖和	nuǎnhuo	ấm áp
-着火	zháohuǒ	bốc cháy
-高温	gāowēn	nhiệt độ cao
-景色	jǐngsè	cảnh sắc
-低温	dīwēn	nhiệt độ thấp
-美景	měijǐng	cảnh đẹp
-降温	jiàngwēn	hạ nhiệt độ
-# Bài 21: Cảm xúc (1)
-啊	ā	a, ồ (ngạc nhiên, khen)	阿
-感觉	gǎnjué	cảm giác
-幸福	xìngfú	hạnh phúc
-感	gǎn	cảm thấy, cảm giác
-面对	miànduì	đối mặt
-紧张	jǐnzhāng	căng thẳng
-爱情	àiqíng	tình yêu
-危险	wēixiǎn	nguy hiểm
-感情	gǎnqíng	tình cảm
-醒	xǐng	tỉnh, thức dậy
-讨厌	tǎoyàn	ghét
-梦想	mèngxiǎng	ước mơ
-麻烦	máfan	phiền phức
-错过	cuòguò	bỏ lỡ
-一生	yìshēng	cả đời
-兴奋	xīngfèn	phấn khởi, hưng phấn
-激动	jīdòng	kích động, xúc động
-无聊	wúliáo	buồn chán, nhàm chán
-可惜	kěxī	đáng tiếc
-随便	suíbiàn	tùy ý, tùy tiện
-烦	fán	phiền, bực
-失望	shīwàng	thất vọng
-# Bài 22: Cảm xúc (2)
-恐怕	kǒngpà	e rằng
-苦	kǔ	đắng, khổ
-伤心	shāngxīn	đau lòng
-后悔	hòuhuǐ	hối hận
-熊	xióng	con gấu
-骄傲	jiāo’ào	kiêu ngạo, tự hào
-难受	nánshòu	khó chịu, buồn
-受不了	shòubuliǎo	chịu không nổi
-烦恼	fánnǎo	phiền não
-吃惊	chījīng	giật mình
-羡慕	xiànmù	ngưỡng mộ, ghen tị
-减轻	jiǎnqīng	giảm nhẹ
-打扰	dǎrǎo	làm phiền
-做梦	zuòmèng	nằm mơ
-抱歉	bàoqiàn	xin lỗi, áy náy
-不满	bùmǎn	bất mãn
-爱心	àixīn	tấm lòng yêu thương
-热闹	rènao	náo nhiệt
-得意	déyì	đắc ý
-友情	yǒuqíng	tình bạn
-害羞	hàixiū	xấu hổ, thẹn
-咳	ké	ho
-坏处	huàichù	điểm xấu, tác hại
-# Bài 23: Tính cách và con người
-自	zì	từ (nơi, lúc)
-性	xìng	tính, giới
-敢	gǎn	dám
-不断	búduàn	không ngừng
-态度	tàidù	thái độ
-积极	jījí	tích cực
-仔细	zǐxì	tỉ mỉ, cẩn thận
-严格	yángé	nghiêm khắc
-辛苦	xīnkǔ	vất vả
-自信	zìxìn	tự tin
-愉快	yúkuài	vui vẻ, dễ chịu
-冷静	lěngjìng	bình tĩnh
-勇敢	yǒnggǎn	dũng cảm
-性格	xìnggé	tính cách
-友好	yǒuhǎo	thân thiện, hữu nghị
-笨	bèn	ngốc, vụng về
-脾气	píqi	tính khí
-特点	tèdiǎn	đặc điểm
-好笑	hǎoxiào	buồn cười
-幽默	yōumò	hài hước
-客气	kèqi	khách sáo, lịch sự
-诚实	chéngshí	thành thật
-懒	lǎn	lười
-礼貌	lǐmào	lễ phép
-不便	búbiàn	bất tiện
-活泼	huópō	hoạt bát
-细心	xìxīn	tỉ mỉ, chu đáo
-游玩	yóuwán	đi chơi, tham quan
-粗心	cūxīn	bất cẩn, sơ ý
-# Bài 24: Giao tiếp và ngôn ngữ (1)
-消息	xiāoxi	tin tức, tin nhắn
-重	chóng	lại lần nữa, trùng	虫
-重	zhòng	nặng
-信息	xìnxī	thông tin
-表示	biǎoshì	biểu thị, bày tỏ
-谈	tán	bàn, nói chuyện
-解释	jiěshì	giải thích
-说明	shuōmíng	nói rõ, thuyết minh
-讨论	tǎolùn	thảo luận
-地址	dìzhǐ	địa chỉ
-难道	nándào	lẽ nào
-规定	guīdìng	quy định
-祝	zhù	chúc
-通知	tōngzhī	thông báo
-文件	wénjiàn	văn kiện, tệp
-重点	zhòngdiǎn	trọng điểm
-申请	shēnqǐng	đơn xin, xin
-证	zhèng	chứng, giấy chứng nhận
-答案	dá’àn	đáp án
-文章	wénzhāng	bài văn, bài viết
-发出	fāchū	phát ra
-喊	hǎn	hét, gọi
-# Bài 25: Giao tiếp và ngôn ngữ (2)
-答应	dāying	đồng ý, trả lời
-说法	shuōfǎ	cách nói
-再说	zàishuō	hơn nữa, để sau
-闻	wén	ngửi
-回复	huífù	hồi âm, trả lời
-指出	zhǐchū	chỉ ra
-提到	tídào	nhắc đến
-答	dá	trả lời, đáp
-原谅	yuánliàng	tha thứ
-寄	jì	gửi (bưu điện)
-密码	mìmǎ	mật khẩu
-道歉	dàoqiàn	xin lỗi, tạ lỗi
-广播	guǎngbō	phát thanh
-云	yún	mây
-祝贺	zhùhè	chúc mừng (ai đó)
-批评	pīpíng	phê bình
-播放	bōfàng	phát sóng, phát
-面试	miànshì	phỏng vấn
-翻译	fānyì	phiên dịch, dịch
-笑话	xiàohua	truyện cười
-身份证	shēnfènzhèng	chứng minh thư
-# Bài 26: Giao tiếp và ngôn ngữ (3)
-商量	shāngliang	bàn bạc
-日记	rìjì	nhật ký
-总结	zǒngjié	tổng kết
-牌子	páizi	biển hiệu, nhãn hiệu
-点头	diǎntóu	gật đầu
-快递	kuàidì	chuyển phát nhanh
-打招呼	dǎ zhāohu	chào hỏi
-签证	qiānzhèng	visa, thị thực
-表扬	biǎoyáng	khen ngợi
-收听	shōutīng	nghe (đài)
-网页	wǎngyè	trang web, trang mạng
-听力	tīnglì	khả năng nghe
-词语	cíyǔ	từ ngữ
-回信	huíxìn	thư trả lời
-普通话	pǔtōnghuà	tiếng phổ thông
-流利	liúlì	lưu loát
-试题	shìtí	đề thi
-网址	wǎngzhǐ	địa chỉ web
-叫作	jiàozuò	gọi là
-口语	kǒuyǔ	khẩu ngữ, nói
-转发	zhuǎnfā	chuyển tiếp (tin nhắn, bài viết)
-短信	duǎnxìn	tin nhắn
-# Bài 27: Nghệ thuật và giải trí (1)
-表现	biǎoxiàn	biểu hiện, thể hiện
-活	huó	sống
-原来	yuánlái	hóa ra, vốn dĩ
-本来	běnlái	vốn, ban đầu
-著名	zhùmíng	nổi tiếng, trứ danh
-艺术	yìshù	nghệ thuật
-杂志	zázhì	tạp chí
-演员	yǎnyuán	diễn viên
-视频	shìpín	video
-有趣	yǒuqù	thú vị, lý thú
-小说	xiǎoshuō	tiểu thuyết
-作者	zuòzhě	tác giả
-图片	túpiàn	hình ảnh
-作家	zuòjiā	nhà văn
-观看	guānkàn	xem, theo dõi
-功夫	gōngfu	công phu, võ thuật
-# Bài 28: Nghệ thuật và giải trí (2)
-开玩笑	kāi wánxiào	nói đùa
-演唱	yǎnchàng	hát, trình diễn
-球迷	qiúmí	người hâm mộ bóng
-文字	wénzì	chữ viết
-电视剧	diànshìjù	phim truyền hình
-读者	dúzhě	độc giả
-钢琴	gāngqín	đàn piano
-琴	qín	cây đàn
-难忘	nánwàng	khó quên
-歌声	gēshēng	tiếng hát
-剧院	jùyuàn	nhà hát
-作文	zuòwén	bài tập làm văn
-话剧	huàjù	kịch nói
-起到	qǐdào	có tác dụng
-京剧	jīngjù	kinh kịch
-# Bài 29: Thể thao và thi đấu
-队	duì	đội
-活动	huódòng	hoạt động
-最终	zuìzhōng	cuối cùng, sau rốt
-失去	shīqù	mất đi
-赢	yíng	thắng
-观众	guānzhòng	khán giả
-输	shū	thua
-竞争	jìngzhēng	cạnh tranh
-失败	shībài	thất bại
-队员	duìyuán	đội viên
-赢得	yíngdé	giành được (thắng)
-奖	jiǎng	giải thưởng
-球队	qiúduì	đội bóng
-大赛	dàsài	giải đấu lớn
-队长	duìzhǎng	đội trưởng
-参赛	cānsài	tham gia thi đấu
-健身	jiànshēn	tập gym
-打败	dǎbài	đánh bại
-获奖	huòjiǎng	đoạt giải
-健身房	jiànshēnfáng	phòng tập gym
-排球	páiqiú	bóng chuyền
-# Bài 30: Khoa học và công nghệ (1)
-能力	nénglì	năng lực
-片	piàn	tấm, miếng, phim
-份	fèn	phần, bản
-使用	shǐyòng	sử dụng
-联系	liánxì	liên hệ
-台	tái	bệ, chiếc (máy)
-技术	jìshù	kỹ thuật
-资料	zīliào	tài liệu
-专业	zhuānyè	chuyên ngành, chuyên nghiệp
-图	tú	hình, tranh
-内容	nèiróng	nội dung
-科学	kēxué	khoa học
-流	liú	chảy
-按照	ànzhào	theo, dựa theo
-免费	miǎnfèi	miễn phí
-背	bēi	cõng, đeo (trên lưng)	杯
-信号	xìnhào	tín hiệu
-材料	cáiliào	vật liệu, tài liệu
-# Bài 31: Khoa học và công nghệ (2)
-科技	kējì	khoa học công nghệ
-响	xiǎng	vang, kêu
-单位	dānwèi	đơn vị, cơ quan
-用于	yòngyú	dùng vào
-例如	lìrú	ví dụ
-环保	huánbǎo	bảo vệ môi trường
-发送	fāsòng	gửi (tin, thư)
-塑料	sùliào	nhựa
-互联网	hùliánwǎng	mạng internet
-普遍	pǔbiàn	phổ biến
-顺序	shùnxù	thứ tự
-查找	cházhǎo	tìm kiếm, tra
-说明书	shuōmíngshū	sách hướng dẫn
-打针	dǎzhēn	tiêm
-安检	ānjiǎn	kiểm tra an ninh
-复印	fùyìn	phô tô
-打印机	dǎyìnjī	máy in
-举例	jǔlì	nêu ví dụ
-干活儿	gànhuór	làm việc (chân tay)
-# Bài 32: Pháp luật và chính trị
-情况	qíngkuàng	tình hình
-调查	diàochá	điều tra
-法	fǎ	phép, luật
-法律	fǎlǜ	pháp luật
-警察	jǐngchá	cảnh sát
-对方	duìfāng	đối phương
-正式	zhèngshì	chính thức
-国际	guójì	quốc tế
-动作	dòngzuò	động tác
-帅	shuài	đẹp trai
-聚会	jùhuì	tụ họp, liên hoan
-多数	duōshù	đa số
-大夫	dàifu	bác sĩ (khẩu ngữ)	带夫
-期中	qīzhōng	giữa kỳ
-# Bài 33: Xã hội và văn hóa
-社会	shèhuì	xã hội
-世纪	shìjì	thế kỷ
-公共	gōnggòng	công cộng
-流行	liúxíng	thịnh hành, phổ biến
-民族	mínzú	dân tộc
-性别	xìngbié	giới tính
-听众	tīngzhòng	thính giả
-国籍	guójí	quốc tịch
-节假日	jiéjiàrì	ngày lễ và ngày nghỉ
-多样	duōyàng	đa dạng
-# Bài 34: Suy nghĩ và ý kiến (1)
-将	jiāng	sẽ, đem
-无	wú	không có, vô
-计划	jìhuà	kế hoạch
-对于	duìyú	đối với
-方面	fāngmiàn	phương diện, mặt
-考虑	kǎolǜ	suy nghĩ, cân nhắc
-算	suàn	tính, coi là
-建议	jiànyì	kiến nghị, đề nghị
-证明	zhèngmíng	chứng minh
-不管	bùguǎn	bất kể
-理解	lǐjiě	thấu hiểu
-梦	mèng	giấc mơ
-意见	yìjiàn	ý kiến
-经历	jīnglì	trải nghiệm, từng trải
-无论	wúlùn	bất luận
-条件	tiáojiàn	điều kiện
-关键	guānjiàn	mấu chốt
-# Bài 35: Suy nghĩ và ý kiến (2)
-通	tōng	thông, thông suốt
-目的	mùdì	mục đích
-经验	jīngyàn	kinh nghiệm
-感受	gǎnshòu	cảm nhận, cảm giác
-心情	xīnqíng	tâm trạng
-错误	cuòwù	sai lầm
-想法	xiǎngfǎ	ý tưởng
-估计	gūjì	ước tính, đoán chừng
-不得不	bùdébù	không thể không, đành phải
-提醒	tíxǐng	nhắc nhở
-怀疑	huáiyí	nghi ngờ
-究竟	jiūjìng	rốt cuộc, cuối cùng
-实际	shíjì	thực tế
-回忆	huíyì	hồi ức, nhớ lại
-熟悉	shúxi	quen thuộc
-印象	yìnxiàng	ấn tượng
-基础	jīchǔ	nền tảng, cơ sở
-猜	cāi	đoán
-# Bài 36: Suy nghĩ và ý kiến (3)
-故意	gùyì	cố ý
-看法	kànfǎ	quan điểm, cách nhìn
-判断	pànduàn	phán đoán
-区别	qūbié	sự khác biệt
-订	dìng	đặt trước, đính
-主意	zhǔyi	ý tưởng, chủ ý
-查看	chákàn	xem, kiểm tra
-阅读	yuèdú	đọc hiểu, đọc
-误会	wùhuì	hiểu lầm
-例子	lìzi	ví dụ (cụ thể)
-优点	yōudiǎn	ưu điểm
-窗	chuāng	cửa sổ (từ ghép)
-身	shēn	thân mình, bộ (quần áo)
-使馆	shǐguǎn	sứ quán
-味	wèi	mùi, vị
-纸巾	zhǐjīn	khăn giấy
-自习	zìxí	tự học
-# Bài 37: Hành động và thao tác (1)
-着	zháo	cháy, bắt lửa	着火
-成为	chéngwéi	trở thành
-拉	lā	kéo
-拍	pāi	vỗ, chụp
-定	dìng	định, cố định
-按	àn	theo, ấn
-倒	dào	rót; ngược	到
-提	tí	nhắc, xách
-挂	guà	treo, cúp máy
-取	qǔ	lấy
-棒	bàng	giỏi, gậy
-抱	bào	ôm, bế
-推	tuī	đẩy
-接着	jiēzhe	tiếp theo, tiếp đó
-举行	jǔxíng	tổ chức, cử hành
-顺利	shùnlì	thuận lợi
-压	yā	ép, đè
-垃圾	lājī	rác
-吹	chuī	thổi
-# Bài 38: Hành động và thao tác (2)
-擦	cā	lau
-列	liè	hàng, xếp vào
-脱	tuō	cởi, thoát
-举	jǔ	giơ, nêu
-扔	rēng	ném, vứt
-弹	tán	đàn, gảy	谈
-整理	zhěnglǐ	sắp xếp, chỉnh lý
-停车	tíngchē	đỗ xe
-收拾	shōushi	dọn dẹp, thu dọn
-重视	zhòngshì	coi trọng
-抬	tái	nhấc, khiêng
-敲	qiāo	gõ
-推出	tuīchū	cho ra mắt
-暂停	zàntíng	tạm dừng
-赶上	gǎnshàng	đuổi kịp, gặp đúng
-上门	shàngmén	đến tận nhà
-打印	dǎyìn	in ấn
-点名	diǎnmíng	điểm danh
-线下	xiànxià	ngoài đời, trực tiếp
-# Bài 39: Di chuyển và vận động
+车位	chēwèi	chỗ đỗ xe
+# Bài 39: Di chuyển và vận động (1)
 通过	tōngguò	thông qua
 由	yóu	do, bởi
+产生	chǎnshēng	sinh ra, nảy sinh
 进入	jìnrù	đi vào, bước vào
 之间	zhījiān	giữa (hai bên)
-掉	diào	rơi, mất
-留	liú	giữ lại, ở lại
-入	rù	nhập, vào
-步	bù	bước chân
-产生	chǎnshēng	sinh ra, nảy sinh
-留下	liúxia	để lại, ở lại
-待	dāi	ở lại, nán lại	呆
-落	luò	rơi, rụng
-躺	tǎng	nằm
-赶	gǎn	đuổi kịp, vội
 感动	gǎndòng	cảm động
-到来	dàolái	sự đến, tới nơi
-降	jiàng	giảm, hạ
-趟	tàng	chuyến, lượt
-聚	jù	tụ tập
 参观	cānguān	tham quan
-路过	lùguò	đi ngang qua
-逛	guàng	dạo, đi dạo phố
-外出	wàichū	đi ra ngoài
+留下	liúxia	để lại, ở lại
+到来	dàolái	sự đến, tới nơi
+留	liú	giữ lại, ở lại
+掉	diào	rơi, mất
 散步	sànbù	đi dạo
-感人	gǎnrén	cảm động lòng người
+躺	tǎng	nằm
 降落	jiàngluò	hạ cánh
+# Bài 40: Di chuyển và vận động (2)
+外出	wàichū	đi ra ngoài
+路过	lùguò	đi ngang qua
+入	rù	nhập, vào
+感人	gǎnrén	cảm động lòng người
 出行	chūxíng	đi lại, xuất hành
 报考	bàokǎo	đăng ký thi
+待	dāi	ở lại, nán lại	呆
+步	bù	bước chân
 入住	rùzhù	nhận phòng, dọn vào ở
-# Bài 40: Thay đổi và phát triển (1)
-死	sǐ	chết
-继续	jìxù	tiếp tục
-出现	chūxiàn	xuất hiện
-成功	chénggōng	thành công
-改变	gǎibiàn	thay đổi
-目标	mùbiāo	mục tiêu
-因此	yīncǐ	vì thế
-停	tíng	dừng
-满	mǎn	đầy
-由于	yóuyú	do, bởi vì
-改	gǎi	sửa, đổi
-加油	jiāyóu	cố lên, đổ xăng
-提出	tíchū	đưa ra, nêu ra
-引起	yǐnqǐ	gây ra, dẫn tới
-达到	dádào	đạt đến
-破	pò	vỡ, rách
-效果	xiàoguǒ	hiệu quả
-不够	búgòu	không đủ
-增加	zēngjiā	tăng thêm
-演	yǎn	diễn
-顿	dùn	bữa, trận (lượng từ)
-停止	tíngzhǐ	ngừng, dừng lại
-# Bài 41: Thay đổi và phát triển (2)
-适应	shìyìng	thích ứng
-下降	xiàjiàng	hạ xuống, giảm
-减少	jiǎnshǎo	giảm bớt
-剩	shèng	còn lại, thừa
-将来	jiānglái	tương lai
-丰富	fēngfù	phong phú
+逛	guàng	dạo, đi dạo phố
+降	jiàng	giảm, hạ
+赶	gǎn	đuổi kịp, vội
+趟	tàng	chuyến, lượt
+落	luò	rơi, rụng
+聚	jù	tụ tập
+# Bài 41: Tiền bạc và mua bán (2)
+相比	xiāngbǐ	so với, so sánh
+节约	jiéyuē	tiết kiệm
+收费	shōufèi	thu phí
+支付	zhīfù	chi trả
+赚	zhuàn	kiếm (tiền)
+获取	huòqǔ	thu được, lấy được
+出租	chūzū	cho thuê
+红包	hóngbāo	bao lì xì
+负责人	fùzérén	người phụ trách
+价钱	jiàqián	giá tiền
+打折	dǎzhé	giảm giá
+学费	xuéfèi	học phí
+值	zhí	trị giá, đáng
+存	cún	gửi (tiền), lưu
+费	fèi	chi phí, tốn
+高价	gāojià	giá cao
+降价	jiàngjià	hạ giá
+低价	dījià	giá thấp
+货	huò	hàng hóa
+结账	jiézhàng	thanh toán, tính tiền
+付	fù	trả (tiền)
+网购	wǎnggòu	mua hàng trên mạng
+零花钱	línghuāqián	tiền tiêu vặt
+# Bài 42: Pháp luật và chính trị
+国际	guójì	quốc tế
+情况	qíngkuàng	tình hình
+调查	diàochá	điều tra
+法律	fǎlǜ	pháp luật
+正式	zhèngshì	chính thức
+警察	jǐngchá	cảnh sát
+动作	dòngzuò	động tác
+对方	duìfāng	đối phương
+多数	duōshù	đa số
+大夫	dàifu	bác sĩ (khẩu ngữ)	带夫
+聚会	jùhuì	tụ họp, liên hoan
+法	fǎ	phép, luật
+帅	shuài	đẹp trai
+期中	qīzhōng	giữa kỳ
+# Bài 43: Mức độ và cách thức (2)
+赶快	gǎnkuài	mau, nhanh lên
+从此	cóngcǐ	từ đó về sau
+顺便	shùnbiàn	tiện thể
+忽然	hūrán	bỗng nhiên
+偶尔	ǒu’ěr	thỉnh thoảng
+大大	dàdà	rất nhiều, cực lớn
+稍微	shāowēi	hơi, một chút
+实际上	shíjìshàng	trên thực tế
+赶紧	gǎnjǐn	vội vàng, mau
+前后	qiánhòu	trước sau, khoảng
+仅仅	jǐnjǐn	chỉ, vẻn vẹn (nhấn mạnh)
+从中	cóngzhōng	từ trong đó
+仍	réng	vẫn (văn viết)
+能否	néng fǒu	có thể ... hay không
+基本上	jīběnshàng	về cơ bản
+仅	jǐn	chỉ, vẻn vẹn
+前方	qiánfāng	phía trước, tiền phương
+老是	lǎoshì	lúc nào cũng, cứ
+既	jì	đã, vừa
+厂	chǎng	nhà máy, xưởng
+少见	shǎojiàn	hiếm thấy
+整	zhěng	trọn, chỉnh
+稍	shāo	hơi, một chút
+差点儿	chàdiǎnr	suýt nữa
+巧	qiǎo	khéo, trùng hợp
+# Bài 44: Từ khác
+种	zhòng	trồng	众
+植物	zhíwù	thực vật
+老虎	lǎohǔ	con hổ
+叶子	yèzi	lá cây
+鲜花	xiānhuā	hoa tươi
+困	kùn	buồn ngủ, khốn khó
+棵	kē	cây (lượng từ)
+# Bài 45: Thay đổi và phát triển (2)
 加强	jiāqiáng	tăng cường
-降低	jiàngdī	hạ thấp, giảm
-污染	wūrǎn	ô nhiễm
-增长	zēngzhǎng	tăng trưởng
-减	jiǎn	trừ, giảm
-加快	jiākuài	tăng tốc, đẩy nhanh
+养成	yǎngchéng	hình thành (thói quen)
+不够	búgòu	không đủ
 现有	xiànyǒu	hiện có
+满	mǎn	đầy
+加快	jiākuài	tăng tốc, đẩy nhanh
+下降	xiàjiàng	hạ xuống, giảm
+加油	jiāyóu	cố lên, đổ xăng
+破	pò	vỡ, rách
+低于	dīyú	thấp hơn
+顿	dùn	bữa, trận (lượng từ)
+零钱	língqián	tiền lẻ
+剩	shèng	còn lại, thừa
 修理	xiūlǐ	sửa chữa
 将要	jiāngyào	sắp, sẽ
-低于	dīyú	thấp hơn
-抬头	táitóu	ngẩng đầu
-积累	jīlěi	tích lũy
+改	gǎi	sửa, đổi
 填写	tiánxiě	điền vào
+抬头	táitóu	ngẩng đầu
+演	yǎn	diễn
+停	tíng	dừng
 期末	qīmò	cuối kỳ
-养成	yǎngchéng	hình thành (thói quen)
-零钱	língqián	tiền lẻ
-# Bài 42: Hợp tác và quan hệ (1)
-进行	jìnxíng	tiến hành
-使	shǐ	khiến, làm cho
-作为	zuòwéi	với tư cách là
-连	lián	liền, ngay cả
-接受	jiēshòu	chấp nhận
-能够	nénggòu	có thể
-无法	wúfǎ	không thể, không cách nào
-者	zhě	người (hậu tố)
-部分	bùfen	bộ phận, một phần
-保护	bǎohù	bảo vệ
-管	guǎn	quản, lo
-支持	zhīchí	ủng hộ
-组	zǔ	tổ, nhóm
-克	kè	gam
-安排	ānpái	sắp xếp
-责任	zérèn	trách nhiệm
-作用	zuòyòng	tác dụng
-放弃	fàngqì	từ bỏ
-加入	jiārù	gia nhập
-省	shěng	tỉnh (đơn vị hành chính)
-陪	péi	đi cùng, bầu bạn
-教育	jiàoyù	giáo dục
-管理	guǎnlǐ	quản lý
-反对	fǎnduì	phản đối
-# Bài 43: Hợp tác và quan hệ (2)
-拒绝	jùjué	từ chối
-演出	yǎnchū	buổi diễn
-允许	yǔnxǔ	cho phép
-吸引	xīyǐn	thu hút
-小组	xiǎozǔ	tổ nhỏ, nhóm
-邀请	yāoqǐng	mời
-符合	fúhé	phù hợp với (tiêu chuẩn)
-取消	qǔxiāo	hủy bỏ
-尊重	zūnzhòng	tôn trọng
-互相	hùxiāng	lẫn nhau
-信心	xìnxīn	lòng tin
-相互	xiānghù	lẫn nhau, qua lại
-庆祝	qìngzhù	chúc mừng, ăn mừng
-鼓励	gǔlì	khích lệ
-举办	jǔbàn	tổ chức (sự kiện)
-禁止	jìnzhǐ	cấm
-今后	jīnhòu	từ nay về sau
-友谊	yǒuyì	tình hữu nghị
-报名	bàomíng	đăng ký
-办事	bànshì	làm việc, giải quyết công việc
-合格	hégé	đạt chuẩn, đỗ
-推迟	tuīchí	hoãn lại
-办理	bànlǐ	làm (thủ tục)
-分为	fēnwéi	chia thành
-# Bài 44: Tính chất và trạng thái (1)
-之后	zhīhòu	sau khi
-美	měi	đẹp
-此	cǐ	này (văn viết)
-完全	wánquán	hoàn toàn
-干	gān	khô	甘
-甚至	shènzhì	thậm chí
-转	zhuǎn	chuyển, rẽ
-方式	fāngshì	phương thức
-强	qiáng	mạnh
-另	lìng	khác, ngoài ra
-真正	zhēnzhèng	chân chính, thật sự
-直接	zhíjiē	trực tiếp
-全部	quánbù	toàn bộ, tất cả
-正常	zhèngcháng	bình thường
-重新	chóngxīn	làm lại, lần nữa
-低	dī	thấp
-许多	xǔduō	rất nhiều
-即使	jíshǐ	cho dù
-深	shēn	sâu
-仍然	réngrán	vẫn, vẫn cứ
-基本	jīběn	cơ bản
-# Bài 45: Tính chất và trạng thái (2)
-样子	yàngzi	dáng vẻ
-困难	kùnnan	khó khăn
-正确	zhèngquè	chính xác, đúng
-够	gòu	đủ
-共	gòng	tổng cộng, cùng
-精彩	jīngcǎi	đặc sắc, tuyệt vời
+减	jiǎn	trừ, giảm
+# Bài 46: Nghệ thuật và giải trí (2)
+读者	dúzhě	độc giả
+功夫	gōngfu	công phu, võ thuật
+球迷	qiúmí	người hâm mộ bóng
+观看	guānkàn	xem, theo dõi
+作文	zuòwén	bài tập làm văn
+电视剧	diànshìjù	phim truyền hình
+演唱	yǎnchàng	hát, trình diễn
+起到	qǐdào	có tác dụng
+活	huó	sống
+歌声	gēshēng	tiếng hát
+京剧	jīngjù	kinh kịch
+剧院	jùyuàn	nhà hát
+钢琴	gāngqín	đàn piano
+难忘	nánwàng	khó quên
+话剧	huàjù	kịch nói
+琴	qín	cây đàn
+# Bài 47: Thiên nhiên và thời tiết (2)
+星星	xīngxing	ngôi sao
+气温	qìwēn	nhiệt độ không khí
+暖和	nuǎnhuo	ấm áp
+高温	gāowēn	nhiệt độ cao
+大自然	dàzìrán	thiên nhiên
+气	qì	khí, hơi, giận
+着火	zháohuǒ	bốc cháy
+寒冷	hánlěng	lạnh giá
+树林	shùlín	rừng cây
+空	kōng	trống, rỗng
+低温	dīwēn	nhiệt độ thấp
+美景	měijǐng	cảnh đẹp
+体温	tǐwēn	thân nhiệt
+土	tǔ	đất, quê mùa
+降温	jiàngwēn	hạ nhiệt độ
+江	jiāng	sông (lớn)
+凉	liáng	mát, nguội
+# Bài 48: Số lượng và đo lường (2)
+加上	jiāshàng	cộng thêm
+亲戚	qīnqi	họ hàng
+约	yuē	hẹn, mời
+倍	bèi	lần, gấp bội
+数	shù	số
+高于	gāoyú	cao hơn
+俩	liǎ	hai (người)
+秒	miǎo	giây
+少量	shǎoliàng	một lượng nhỏ
+体检	tǐjiǎn	khám sức khỏe
+量	liáng	đo	粮
+幅	fú	bức (tranh)
+排	pái	xếp, hàng
+零下	líng xià	dưới 0 độ
+千克	qiānkè	ki lô gam
+扫码	sǎomǎ	quét mã
+# Bài 49: Hành động và thao tác (2)
+脱	tuō	cởi, thoát
+定	dìng	định, cố định
+按	àn	theo, ấn
+弹	tán	đàn, gảy	谈
+棒	bàng	giỏi, gậy
+停车	tíngchē	đỗ xe
+暂停	zàntíng	tạm dừng
+扔	rēng	ném, vứt
+上门	shàngmén	đến tận nhà
+擦	cā	lau
+吹	chuī	thổi
+举	jǔ	giơ, nêu
+赶上	gǎnshàng	đuổi kịp, gặp đúng
+点名	diǎnmíng	điểm danh
+线下	xiànxià	ngoài đời, trực tiếp
+敲	qiāo	gõ
+抬	tái	nhấc, khiêng
+压	yā	ép, đè
+列	liè	hàng, xếp vào
+# Bài 50: Giao tiếp và ngôn ngữ (3)
+祝贺	zhùhè	chúc mừng (ai đó)
+表扬	biǎoyáng	khen ngợi
+面试	miànshì	phỏng vấn
+点头	diǎntóu	gật đầu
+回复	huífù	hồi âm, trả lời
+寄	jì	gửi (bưu điện)
+收听	shōutīng	nghe (đài)
+转发	zhuǎnfā	chuyển tiếp (tin nhắn, bài viết)
+流利	liúlì	lưu loát
+闻	wén	ngửi
+喊	hǎn	hét, gọi
+口语	kǒuyǔ	khẩu ngữ, nói
+牌子	páizi	biển hiệu, nhãn hiệu
+身份证	shēnfènzhèng	chứng minh thư
+打招呼	dǎ zhāohu	chào hỏi
+快递	kuàidì	chuyển phát nhanh
+答	dá	trả lời, đáp
+叫作	jiàozuò	gọi là
+听力	tīnglì	khả năng nghe
+试题	shìtí	đề thi
+回信	huíxìn	thư trả lời
+证	zhèng	chứng, giấy chứng nhận
+# Bài 51: Suy nghĩ và ý kiến (3)
+熟悉	shúxi	quen thuộc
+算	suàn	tính, coi là
+主意	zhǔyi	ý tưởng, chủ ý
+想法	xiǎngfǎ	ý tưởng
+优点	yōudiǎn	ưu điểm
+误会	wùhuì	hiểu lầm
+梦	mèng	giấc mơ
+查看	chákàn	xem, kiểm tra
+猜	cāi	đoán
+例子	lìzi	ví dụ (cụ thể)
+使馆	shǐguǎn	sứ quán
+身	shēn	thân mình, bộ (quần áo)
+通	tōng	thông, thông suốt
+味	wèi	mùi, vị
+订	dìng	đặt trước, đính
+纸巾	zhǐjīn	khăn giấy
+窗	chuāng	cửa sổ (từ ghép)
+自习	zìxí	tự học
+# Bài 52: Tính chất và trạng thái (3)
 普通	pǔtōng	phổ thông, bình thường
-有效	yǒuxiào	hữu hiệu
-准	zhǔn	chuẩn, cho phép
-否则	fǒuzé	nếu không thì
-各种	gèzhǒng	các loại
-共同	gòngtóng	chung, cùng nhau
-复杂	fùzá	phức tạp
-优秀	yōuxiù	ưu tú
-亮	liàng	sáng
-大量	dàliàng	số lượng lớn
-轻	qīng	nhẹ
-然而	rán’ér	thế nhưng, tuy nhiên
-厉害	lìhai	lợi hại, giỏi
-快速	kuàisù	nhanh chóng
-好处	hǎochù	lợi ích, điểm tốt
-# Bài 46: Tính chất và trạng thái (3)
-理想	lǐxiǎng	lý tưởng
-质量	zhìliàng	chất lượng
-准确	zhǔnquè	chính xác, chuẩn xác
-详细	xiángxì	tỉ mỉ, chi tiết
-做法	zuòfǎ	cách làm
-用来	yònglái	dùng để
-细	xì	nhỏ, mảnh, kỹ
-厚	hòu	dày
-平常	píngcháng	bình thường, ngày thường
-粗	cū	thô, to
-排队	páiduì	xếp hàng
-汗	hàn	mồ hôi
-缺少	quēshǎo	thiếu
-力气	lìqi	sức lực
-缺点	quēdiǎn	khuyết điểm
-少数	shǎoshù	thiểu số
-鲜	xiān	tươi, ngon
-不光	bùguāng	không chỉ
-转机	zhuǎnjī	chuyển máy bay
+此	cǐ	này (văn viết)
+深	shēn	sâu
+够	gòu	đủ
+另	lìng	khác, ngoài ra
+共	gòng	tổng cộng, cùng
 便于	biànyú	tiện cho việc
 线上	xiànshàng	trực tuyến
-# Bài 47: Mức độ và cách thức (1)
-就是	jiùshì	chính là, cho dù
-不过	búguò	nhưng mà, chẳng qua
-已	yǐ	đã (văn viết)
-肯定	kěndìng	khẳng định, chắc chắn
-当时	dāngshí	lúc đó
-同时	tóngshí	đồng thời
-永远	yǒngyuǎn	mãi mãi
-也许	yěxǔ	có lẽ
-到底	dàodǐ	rốt cuộc
-好好	hǎohǎo	tử tế, đàng hoàng
-确实	quèshí	quả thật, đích thực
-至少	zhìshǎo	ít nhất
-首先	shǒuxiān	trước tiên, đầu tiên
-仍	réng	vẫn (văn viết)
-仅	jǐn	chỉ, vẻn vẹn
-十分	shífēn	vô cùng
-于是	yúshì	thế là
-更加	gèngjiā	càng thêm
-从来	cónglái	từ trước đến nay
-实际上	shíjìshàng	trên thực tế
-整	zhěng	trọn, chỉnh
-实在	shízài	thực sự, quả thật
-竟然	jìngrán	không ngờ, lại
-既	jì	đã, vừa
-赶紧	gǎnjǐn	vội vàng, mau
-# Bài 48: Mức độ và cách thức (2)
-不必	búbì	không cần, chẳng cần
-仅仅	jǐnjǐn	chỉ, vẻn vẹn (nhấn mạnh)
-大约	dàyuē	khoảng chừng
-有着	yǒuzhe	có (sẵn)
-厂	chǎng	nhà máy, xưởng
-能否	néng fǒu	có thể ... hay không
-尤其	yóuqí	nhất là
-正好	zhènghǎo	vừa đúng, đúng lúc
-稍	shāo	hơi, một chút
-赶快	gǎnkuài	mau, nhanh lên
-大大	dàdà	rất nhiều, cực lớn
-基本上	jīběnshàng	về cơ bản
-偶尔	ǒu’ěr	thỉnh thoảng
-顺便	shùnbiàn	tiện thể
-从此	cóngcǐ	từ đó về sau
-往往	wǎngwǎng	thường hay, nhiều khi
-稍微	shāowēi	hơi, một chút
-巧	qiǎo	khéo, trùng hợp
-忽然	hūrán	bỗng nhiên
-老是	lǎoshì	lúc nào cũng, cứ
-从中	cóngzhōng	từ trong đó
-前后	qiánhòu	trước sau, khoảng
-前方	qiánfāng	phía trước, tiền phương
-少见	shǎojiàn	hiếm thấy
-差点儿	chàdiǎnr	suýt nữa
-# Bài 49: Từ nối và đại từ
-为	wéi	làm, là	围
-而	ér	mà, và (liên từ)
-与	yǔ	và, với
-并	bìng	và, đồng thời
-当	dāng	làm (nghề), khi
-却	què	lại, nhưng
-所有	suǒyǒu	tất cả
-一切	yíqiè	mọi thứ, tất cả
-任何	rènhé	bất kỳ
-全	quán	toàn bộ
-是否	shìfǒu	có phải không
-感谢	gǎnxiè	cảm ơn, cảm tạ
-各位	gèwèi	các vị
-并且	bìngqiě	hơn nữa, đồng thời
-底	dǐ	đáy
-尽管	jǐnguǎn	mặc dù
-各	gè	các, mỗi
-嗯	ǹg	ừ (đáp lại)
-要是	yàoshi	nếu như, nếu
-既然	jìrán	đã ... thì
-多么	duōme	biết bao
-全都	quándōu	đều, tất cả đều
-不论	búlùn	bất kể, dù
-此外	cǐwài	ngoài ra, bên cạnh đó
-各个	gègè	từng, mỗi cái
-咸	xián	mặn
-# Bài 50: Từ khác
-种	zhòng	trồng	众
-困	kùn	buồn ngủ, khốn khó
-植物	zhíwù	thực vật
-棵	kē	cây (lượng từ)
-老虎	lǎohǔ	con hổ
-鲜花	xiānhuā	hoa tươi
-叶子	yèzi	lá cây
+美	měi	đẹp
+排队	páiduì	xếp hàng
+亮	liàng	sáng
+强	qiáng	mạnh
+转	zhuǎn	chuyển, rẽ
+厚	hòu	dày
+汗	hàn	mồ hôi
+准	zhǔn	chuẩn, cho phép
+不光	bùguāng	không chỉ
+转机	zhuǎnjī	chuyển máy bay
+细	xì	nhỏ, mảnh, kỹ
+粗	cū	thô, to
+鲜	xiān	tươi, ngon
+# Bài 53: Khoa học và công nghệ (2)
+顺序	shùnxù	thứ tự
+图	tú	hình, tranh
+互联网	hùliánwǎng	mạng internet
+份	fèn	phần, bản
+环保	huánbǎo	bảo vệ môi trường
+片	piàn	tấm, miếng, phim
+发送	fāsòng	gửi (tin, thư)
+响	xiǎng	vang, kêu
+打针	dǎzhēn	tiêm
+复印	fùyìn	phô tô
+塑料	sùliào	nhựa
+背	bēi	cõng, đeo (trên lưng)	杯
+查找	cházhǎo	tìm kiếm, tra
+说明书	shuōmíngshū	sách hướng dẫn
+流	liú	chảy
+安检	ānjiǎn	kiểm tra an ninh
+举例	jǔlì	nêu ví dụ
+打印机	dǎyìnjī	máy in
+干活儿	gànhuór	làm việc (chân tay)

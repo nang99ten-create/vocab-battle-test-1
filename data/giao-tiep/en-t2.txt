@@ -1,0 +1,60 @@
+# Trò chuyện
+Long time no see!|Lâu rồi không gặp!
+How have you been?|Dạo này bạn thế nào?
+What's going on?|Có chuyện gì vậy?
+Guess what!|Đoán xem nào!
+I'm glad to hear that.|Nghe vậy tôi mừng quá.
+I'm sorry to hear that.|Tôi rất tiếc khi nghe vậy.
+It depends.|Còn tùy.
+I think so.|Tôi nghĩ vậy.
+I don't think so.|Tôi không nghĩ vậy.
+You're right.|Bạn nói đúng.
+Take your time.|Cứ từ từ.
+It doesn't matter.|Không quan trọng đâu.
+# Nhờ vả lịch sự
+Could you do me a favor?|Bạn giúp tôi một việc được không?
+Would you mind closing the door?|Bạn đóng cửa giúp tôi được không?
+Could you speak up a little?|Bạn nói to hơn một chút được không?
+May I borrow your pen?|Tôi mượn bút của bạn được không?
+I appreciate your help.|Tôi rất biết ơn bạn đã giúp.
+Let me check.|Để tôi kiểm tra.
+Let me know if you need anything.|Cần gì thì cho tôi biết nhé.
+# Hẹn và rủ
+Would you like to join us?|Bạn có muốn đi cùng chúng tôi không?
+I'd love to, but I'm busy.|Tôi rất muốn, nhưng tôi bận.
+Can we make it another day?|Để hôm khác được không?
+How about Friday evening?|Tối thứ Sáu thì sao?
+I'm looking forward to it.|Tôi rất mong chờ.
+I'll be there in ten minutes.|Mười phút nữa tôi tới.
+Something came up.|Tôi có việc đột xuất.
+# Ở quán, khách sạn
+I have a reservation.|Tôi có đặt chỗ trước.
+Do you have a table for two?|Có bàn cho hai người không?
+What do you recommend?|Bạn gợi ý món nào?
+I'm allergic to seafood.|Tôi dị ứng hải sản.
+This isn't what I ordered.|Đây không phải món tôi gọi.
+I'd like to check in, please.|Tôi muốn nhận phòng.
+Is breakfast included?|Có kèm bữa sáng không?
+Keep the change.|Khỏi thối lại.
+# Đi lại
+How long does it take?|Mất bao lâu?
+Which bus goes to the airport?|Xe buýt nào đi sân bay?
+Could you drop me off here?|Cho tôi xuống ở đây nhé?
+I missed my flight.|Tôi lỡ chuyến bay rồi.
+My luggage is missing.|Hành lý của tôi bị mất.
+# Sức khỏe
+I don't feel well.|Tôi thấy không khỏe.
+I have a sore throat.|Tôi bị đau họng.
+You should get some rest.|Bạn nên nghỉ ngơi.
+I hope you feel better soon.|Mong bạn mau khỏe.
+# Công việc
+Could you send me the file?|Bạn gửi tôi tệp đó được không?
+The meeting starts at nine.|Cuộc họp bắt đầu lúc chín giờ.
+I'll get back to you soon.|Tôi sẽ sớm trả lời bạn.
+Can I leave a message?|Tôi để lại lời nhắn được không?
+He's not available right now.|Bây giờ anh ấy không tiếp được.
+I'm working on it.|Tôi đang làm việc đó.
+Good job!|Làm tốt lắm!
+Keep trying.|Cố gắng tiếp nhé.
+I made a mistake.|Tôi làm sai rồi.
+It won't happen again.|Chuyện đó sẽ không xảy ra nữa.

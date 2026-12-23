@@ -1,0 +1,35 @@
+# Nói chuyện tự nhiên
+你说到点子上了。|Bạn nói đúng trọng tâm rồi.
+话虽如此，做起来不容易。|Nói thì vậy, làm mới khó.
+这事儿不能怪你。|Chuyện này không trách bạn được.
+我一时想不起来了。|Nhất thời tôi không nhớ ra.
+何必那么认真呢？|Việc gì phải nghiêm túc thế?
+别卖关子了，快说吧！|Đừng úp mở nữa, nói mau đi!
+说来话长。|Chuyện dài lắm.
+我心里有数。|Trong lòng tôi biết rõ rồi.
+# Bàn bạc
+咱们换个角度想想。|Mình thử nghĩ theo hướng khác xem.
+我保留我的意见。|Tôi giữ ý kiến của mình.
+这个方案有待改进。|Phương án này cần cải thiện thêm.
+关键在于时间。|Mấu chốt nằm ở thời gian.
+总的来说，效果不错。|Nói chung hiệu quả khá tốt.
+双方都要让一步。|Hai bên đều phải nhường một bước.
+我们先达成一致再说。|Mình thống nhất trước rồi hẵng tính.
+能不能再优惠一些？|Có thể ưu đãi thêm chút không?
+# Công việc
+感谢您的支持与配合。|Cảm ơn anh chị đã ủng hộ và phối hợp.
+请您稍等，我核实一下。|Xin chờ chút, tôi xác minh lại.
+合同什么时候可以签？|Khi nào ký hợp đồng được?
+希望我们合作愉快。|Mong chúng ta hợp tác vui vẻ.
+我会尽最大的努力。|Tôi sẽ cố gắng hết sức.
+请把资料发到我的邮箱。|Xin gửi tài liệu vào hộp thư của tôi.
+# Cảm xúc
+我真替你高兴。|Tôi thật sự mừng cho bạn.
+别灰心，还有机会。|Đừng nản, vẫn còn cơ hội.
+我实在忍不住了。|Tôi thật sự không nhịn được nữa.
+你让我刮目相看。|Bạn làm tôi phải nhìn bằng con mắt khác.
+后悔也来不及了。|Hối hận cũng muộn rồi.
+# Lời hay
+熟能生巧。|Quen tay hay việc.
+慢工出细活。|Chậm mà chắc, làm kỹ mới đẹp.
+活到老，学到老。|Còn sống là còn học.

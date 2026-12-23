@@ -1,318 +1,322 @@
-# Bài 1: Con người và gia đình
-家	jiā	nhà, gia đình
-孩子	háizi	đứa trẻ, con cái
-朋友	péngyou	bạn bè
-女	nǚ	nữ
+# Bài 1: Những chữ đầu tiên
+你	nǐ	bạn, anh, chị
+好	hǎo	tốt, khỏe
+你好	nǐ hǎo	xin chào
+我	wǒ	tôi
+他	tā	anh ấy
+她	tā	cô ấy
+是	shì	là
+不	bù	không
+人	rén	người
+大	dà	to, lớn
+小	xiǎo	nhỏ, bé
+# Bài 2: Đếm từ 1 đến 10
+一	yī	một
+二	èr	số hai
+三	sān	số ba
+四	sì	số bốn
+五	wǔ	số năm
+六	liù	số sáu
+七	qī	số bảy
+八	bā	số tám
+九	jiǔ	số chín
+十	shí	số mười
+# Bài 3: Bố mẹ và quanh nhà
+爸爸	bàba	bố
 妈妈	māma	mẹ
-先生	xiānsheng	ông, ngài
+家	jiā	nhà, gia đình
+水	shuǐ	nước
+茶	chá	trà
+书	shū	sách
+猫	māo	con mèo
+狗	gǒu	con chó
+很	hěn	rất
+# Bài 4: Chào và cảm ơn
+谢谢	xièxie	cảm ơn
+再见	zàijiàn	tạm biệt
+请	qǐng	mời, xin
+您	nín	ngài, ông, bà (lịch sự)
+我们	wǒmen	chúng tôi, chúng ta
+你们	nǐmen	các bạn
+他们	tāmen	họ, bọn họ
+她们	tāmen	các cô ấy
+也	yě	cũng
+吗	ma	không? (trợ từ hỏi)
+# Bài 5: Tên và bạn bè
+叫	jiào	gọi, tên là
+什么	shénme	cái gì
+谁	shéi	ai
+的	de	của (trợ từ)
+呢	ne	thế, nhỉ (trợ từ hỏi)
+名字	míngzi	tên
+朋友	péngyou	bạn bè
+老师	lǎoshī	thầy cô giáo
+学生	xuéshēng	học sinh
+学校	xuéxiào	trường học
+# Bài 6: Phép lịch sự
+对不起	duìbuqǐ	xin lỗi
+没关系	méi guānxi	không sao
+不客气	bú kèqi	đừng khách sáo
+请问	qǐngwèn	xin hỏi
+同学	tóngxué	bạn học
+中国	Zhōngguó	Trung Quốc
+国	guó	đất nước
+汉语	Hànyǔ	tiếng Hán
+中文	Zhōngwén	tiếng Trung (chữ viết)
+汉字	Hànzì	chữ Hán
+# Bài 7: Gia đình
+哥哥	gēge	anh trai
+姐姐	jiějie	chị gái
+弟弟	dìdi	em trai
+妹妹	mèimei	em gái
 儿子	érzi	con trai
 女儿	nǚ’ér	con gái
-爸爸	bàba	bố
-姐姐	jiějie	chị gái
+孩子	háizi	đứa trẻ, con cái
 家人	jiārén	người nhà
-哥哥	gēge	anh trai
-妹妹	mèimei	em gái
+男	nán	nam
+女	nǚ	nữ
+先生	xiānsheng	ông, ngài
 女士	nǚshì	quý bà, cô
-弟弟	dìdi	em trai
-女朋友	nǚpéngyou	bạn gái
-男朋友	nánpéngyou	bạn trai
 小朋友	xiǎopéngyǒu	bạn nhỏ, trẻ em
-汉字	Hànzì	chữ Hán
-# Bài 2: Ăn uống
-吧	ba	nhé, đi (trợ từ cuối câu)
-年	nián	năm
-吃	chī	ăn
-喝	hē	uống
-菜	cài	rau, món ăn
-饭	fàn	cơm, bữa ăn
-茶	chá	trà
-好吃	hǎochī	ngon
-苹果	píngguǒ	quả táo
-牛奶	niúnǎi	sữa bò
-水果	shuǐguǒ	trái cây
-晚饭	wǎnfàn	bữa tối
-饭店	fàndiàn	khách sạn, nhà hàng
-面包	miànbāo	bánh mì
-超市	chāoshì	siêu thị
-午饭	wǔfàn	bữa trưa
-做饭	zuò fàn	nấu cơm
-早饭	zǎofàn	bữa sáng
-米饭	mǐfàn	cơm trắng
-饺子	jiǎozi	sủi cảo
-包子	bāozi	bánh bao
-面条儿	miàntiáor	mì sợi
-# Bài 3: Thời gian
-天	tiān	trời, ngày
-时候	shíhou	lúc, khi
-时间	shíjiān	thời gian
-今天	jīntiān	hôm nay
-岁	suì	tuổi
-小时	xiǎoshí	tiếng, giờ đồng hồ
-早	zǎo	sớm, chào buổi sáng
-分钟	fēnzhōng	phút (khoảng thời gian)
-明天	míngtiān	ngày mai
-晚上	wǎnshang	buổi tối
-昨天	zuótiān	hôm qua
-晚	wǎn	muộn, tối
-下午	xiàwǔ	buổi chiều
-今年	jīnnián	năm nay
-去年	qùnián	năm ngoái
-早上	zǎoshang	buổi sáng
-星期	xīngqī	tuần, thứ
-上午	shàngwǔ	buổi sáng (trước trưa)
-明年	míngnián	sang năm
-中午	zhōngwǔ	buổi trưa
-白天	báitiān	ban ngày
-星期天	xīngqītiān	chủ nhật
-星期日	xīngqīrì	chủ nhật (cách nói khác)
-# Bài 4: Số lượng và đo lường
-个	gè	cái, chiếc (lượng từ)
-和	hé	và, với
-一	yī	một
-多	duō	nhiều
-两	liǎng	hai (dùng với lượng từ)
-太	tài	quá, lắm
-三	sān	số ba
-件	jiàn	chiếc, việc (lượng từ)
-四	sì	số bốn
-块	kuài	tệ (tiền), miếng
-多少	duōshao	bao nhiêu
-五	wǔ	số năm
-二	èr	số hai
-半	bàn	một nửa
-元	yuán	đồng (tiền tệ)
-六	liù	số sáu
-十	shí	số mười
-七	qī	số bảy
-一半	yíbàn	một nửa (phần)
-千	qiān	nghìn
-九	jiǔ	số chín
-百	bǎi	trăm
+男朋友	nánpéngyou	bạn trai
+女朋友	nǚpéngyou	bạn gái
+大家	dàjiā	mọi người
+# Bài 8: Số lớn hơn và lượng từ
 零	líng	số không
-# Bài 5: Nơi chốn và phương hướng
-都	dōu	đều
-后	hòu	sau, phía sau
-前	qián	trước, phía trước
-东西	dōngxi	đồ vật
-正在	zhèngzài	đang
-外	wài	bên ngoài, ngoài
+百	bǎi	trăm
+千	qiān	nghìn
+两	liǎng	hai (dùng với lượng từ)
+半	bàn	một nửa
+几	jǐ	mấy, vài
+多少	duōshao	bao nhiêu
+岁	suì	tuổi
+个	gè	cái, chiếc (lượng từ)
+口	kǒu	miệng, nhân khẩu
+本	běn	quyển, cuốn (lượng từ)
+第	dì	thứ (số thứ tự)
+# Bài 9: Cái này, ở đâu (1)
+这	zhè	này, đây
+那	nà	kia, đó
+哪	nǎ	nào
+这个	zhège	cái này
+那个	nàge	cái kia, cái đó
+哪个	nǎge	cái nào
+这些	zhèxiē	những ... này
+那些	nàxiē	những ... kia
+哪些	nǎxiē	những cái nào
+这里	zhèlǐ	ở đây
 那里	nàlǐ	ở đó, chỗ kia
+哪里	nǎlǐ	ở đâu
+这儿	zhèr	ở đây (khẩu ngữ)
+那儿	nàr	ở đó (khẩu ngữ)
+哪儿	nǎr	ở đâu (khẩu ngữ)
+# Bài 10: Cái này, ở đâu (2)
+在	zài	ở, tại
+有	yǒu	có
+没有	méiyǒu	không có, chưa
+都	dōu	đều
+和	hé	và, với
+里	lǐ	bên trong
+上	shàng	trên, lên
+下	xià	dưới, xuống
+前	qián	trước, phía trước
+后	hòu	sau, phía sau
+外	wài	bên ngoài, ngoài
 边	biān	bên, cạnh
 这边	zhèbiān	bên này
+那边	nàbiān	bên kia, đằng kia
 外边	wàibian	bên ngoài, phía ngoài
-# Bài 6: Trường học và học tập
-学校	xuéxiào	trường học
-学	xué	học
-学生	xuéshēng	học sinh
+# Bài 11: Hôm nay, ngày mai
+今天	jīntiān	hôm nay
+明天	míngtiān	ngày mai
+昨天	zuótiān	hôm qua
+年	nián	năm
+月	yuè	tháng, mặt trăng
+日	rì	ngày, mặt trời
+号	hào	số, ngày (trong tháng)
+今年	jīnnián	năm nay
+明年	míngnián	sang năm
+去年	qùnián	năm ngoái
+星期	xīngqī	tuần, thứ
+星期天	xīngqītiān	chủ nhật
+星期日	xīngqīrì	chủ nhật (cách nói khác)
+天	tiān	trời, ngày
+# Bài 12: Mấy giờ rồi
+现在	xiànzài	bây giờ
+点	diǎn	giờ (đồng hồ), điểm
+分	fēn	phút, chia
+分钟	fēnzhōng	phút (khoảng thời gian)
+小时	xiǎoshí	tiếng, giờ đồng hồ
+时间	shíjiān	thời gian
+时候	shíhou	lúc, khi
+早上	zǎoshang	buổi sáng
+上午	shàngwǔ	buổi sáng (trước trưa)
+中午	zhōngwǔ	buổi trưa
+下午	xiàwǔ	buổi chiều
+晚上	wǎnshang	buổi tối
+白天	báitiān	ban ngày
+早	zǎo	sớm, chào buổi sáng
+晚	wǎn	muộn, tối
+# Bài 13: Đồ ăn, đồ uống
+吃	chī	ăn
+喝	hē	uống
+想	xiǎng	nghĩ, muốn, nhớ
+要	yào	muốn, cần
+米饭	mǐfàn	cơm trắng
+饭	fàn	cơm, bữa ăn
+菜	cài	rau, món ăn
+苹果	píngguǒ	quả táo
+水果	shuǐguǒ	trái cây
+牛奶	niúnǎi	sữa bò
+鸡蛋	jīdàn	trứng gà
+面包	miànbāo	bánh mì
+面条儿	miàntiáor	mì sợi
+包子	bāozi	bánh bao
+饺子	jiǎozi	sủi cảo
+早饭	zǎofàn	bữa sáng
+午饭	wǔfàn	bữa trưa
+晚饭	wǎnfàn	bữa tối
+好吃	hǎochī	ngon
+吧	ba	nhé, đi (trợ từ cuối câu)
+# Bài 14: Mỗi ngày làm gì
+看	kàn	nhìn, xem
+听	tīng	nghe
+说	shuō	nói
+读	dú	đọc
+写	xiě	viết
+做	zuò	làm
+去	qù	đi (đến)
+来	lái	đến, lại đây
+回	huí	về, trở về
+到	dào	đến, tới
+工作	gōngzuò	công việc, làm việc
 学习	xuéxí	học tập
-老师	lǎoshī	thầy cô giáo
-大学	dàxué	trường đại học
-第	dì	thứ (số thứ tự)
-课	kè	bài học, tiết học
-同学	tóngxué	bạn học
-上学	shàngxué	đi học, đến trường
+学	xué	học
+睡觉	shuìjiào	ngủ, đi ngủ
+睡	shuì	ngủ
+起床	qǐchuáng	thức dậy
+休息	xiūxi	nghỉ ngơi
+上班	shàngbān	đi làm
+下班	xiàbān	tan làm
 上课	shàngkè	lên lớp, vào học
+下课	xiàkè	tan học, hết tiết
+上学	shàngxué	đi học, đến trường
+做饭	zuò fàn	nấu cơm
+打电话	dǎ diànhuà	gọi điện thoại
+说话	shuōhuà	nói chuyện
 读书	dúshū	đọc sách, học
+# Bài 15: Biết, có thể, thích
+会	huì	biết, sẽ
+能	néng	có thể, năng lực
+可以	kěyǐ	có thể, được
+喜欢	xǐhuan	thích
+爱	ài	yêu, thích
+知道	zhīdào	biết
+认识	rènshi	quen biết
+觉得	juéde	cảm thấy, cho rằng
+找	zhǎo	tìm
+问	wèn	hỏi
+给	gěi	cho
+住	zhù	ở, sống
+坐	zuò	ngồi
+开	kāi	mở, lái (xe)
+玩	wán	chơi
+唱	chàng	hát
+歌	gē	bài hát
+不要	búyào	đừng
+# Bài 16: Trường học và nơi làm
+大学	dàxué	trường đại học
 小学	xiǎoxué	trường tiểu học
 中学	zhōngxué	trường trung học
 大学生	dàxuéshēng	sinh viên đại học
-书店	shūdiàn	hiệu sách
-下课	xiàkè	tan học, hết tiết
-小学生	xiǎoxuéshēng	học sinh tiểu học
 中学生	zhōngxuéshēng	học sinh trung học
-# Bài 7: Thiên nhiên và thời tiết
-月	yuè	tháng, mặt trăng
-水	shuǐ	nước
-日	rì	ngày, mặt trời
-热	rè	nóng
-冷	lěng	lạnh
-天气	tiānqì	thời tiết
-雨	yǔ	mưa
-雪	xuě	tuyết
-那边	nàbiān	bên kia, đằng kia
-下雨	xià yǔ	trời mưa, mưa rơi
-# Bài 8: Cảm xúc
-爱	ài	yêu, thích
-喜欢	xǐhuan	thích
-听	tīng	nghe
-号	hào	số, ngày (trong tháng)
-忙	máng	bận
-高兴	gāoxìng	vui vẻ, vui mừng
-对不起	duìbuqǐ	xin lỗi
-好听	hǎotīng	hay (nghe)
-# Bài 9: Giao tiếp và ngôn ngữ
-呢	ne	thế, nhỉ (trợ từ hỏi)
-问题	wèntí	vấn đề, câu hỏi
-叫	jiào	gọi, tên là
-请	qǐng	mời, xin
-问	wèn	hỏi
-写	xiě	viết
-电话	diànhuà	điện thoại
-们	men	những (chỉ số nhiều)
-谢谢	xièxie	cảm ơn
-书	shū	sách
-名字	míngzi	tên
-手机	shǒujī	điện thoại di động
-说话	shuōhuà	nói chuyện
+小学生	xiǎoxuéshēng	học sinh tiểu học
+课	kè	bài học, tiết học
 字	zì	chữ
-读	dú	đọc
-打电话	dǎ diànhuà	gọi điện thoại
-再见	zàijiàn	tạm biệt
-听见	tīngjiàn	nghe thấy
-请问	qǐngwèn	xin hỏi
-中文	Zhōngwén	tiếng Trung (chữ viết)
-汉语	Hànyǔ	tiếng Hán
-不客气	bú kèqi	đừng khách sáo
-# Bài 10: Suy nghĩ và ý kiến
-在	zài	ở, tại
-要	yào	muốn, cần
-会	huì	biết, sẽ
-对	duì	đúng, đối với
-想	xiǎng	nghĩ, muốn, nhớ
-那	nà	kia, đó
-看	kàn	nhìn, xem
-点	diǎn	giờ (đồng hồ), điểm
-知道	zhīdào	biết
-事	shì	việc
-找	zhǎo	tìm
-觉得	juéde	cảm thấy, cho rằng
-不要	búyào	đừng
-认识	rènshi	quen biết
-看见	kànjiàn	nhìn thấy
-没关系	méi guānxi	không sao
-哪些	nǎxiē	những cái nào
-没事	méishì	không sao, không có việc gì
-# Bài 11: Di chuyển và vận động
-到	dào	đến, tới
-来	lái	đến, lại đây
-去	qù	đi (đến)
-见	jiàn	gặp, thấy
-回	huí	về, trở về
-住	zhù	ở, sống
-休息	xiūxi	nghỉ ngơi
-生病	shēngbìng	bị ốm
-# Bài 12: Tính chất và trạng thái
-的	de	của (trợ từ)
-我	wǒ	tôi
-不	bù	không
-他	tā	anh ấy
-这	zhè	này, đây
-好	hǎo	tốt, khỏe
-上	shàng	trên, lên
-大	dà	to, lớn
-小	xiǎo	nhỏ, bé
-新	xīn	mới
-少	shǎo	ít
-些	xiē	một vài, những
-漂亮	piàoliang	đẹp, xinh đẹp
-八	bā	số tám
-好看	hǎokàn	đẹp, hay (xem)
-便宜	piányi	rẻ
-一点儿	yìdiǎnr	một chút
-哪个	nǎge	cái nào
-那个	nàge	cái kia, cái đó
-你好	nǐ hǎo	xin chào
-这个	zhège	cái này
-# Bài 13: Mức độ và cách thức
-有	yǒu	có
-也	yě	cũng
-很	hěn	rất
-没有	méiyǒu	không có, chưa
-真	zhēn	thật
-现在	xiànzài	bây giờ
-再	zài	lại, lần nữa
-非常	fēicháng	vô cùng, rất
-有点儿	yǒudiǎnr	hơi, có chút
-# Bài 14: Từ nối và đại từ (1)
-了	le	rồi (trợ từ hoàn thành)
-是	shì	là
-你	nǐ	bạn, anh, chị
-我们	wǒmen	chúng tôi, chúng ta
-她	tā	cô ấy
-给	gěi	cho
-他们	tāmen	họ, bọn họ
-什么	shénme	cái gì
-吗	ma	không? (trợ từ hỏi)
-它	tā	nó
-你们	nǐmen	các bạn
-怎么	zěnme	thế nào, tại sao
-这些	zhèxiē	những ... này
-谁	shéi	ai
-一些	yìxiē	một số, một ít
-# Bài 15: Từ nối và đại từ (2)
-大家	dàjiā	mọi người
-这里	zhèlǐ	ở đây
-那些	nàxiē	những ... kia
-您	nín	ngài, ông, bà (lịch sự)
-有些	yǒuxiē	có một số, hơi
-哪	nǎ	nào
-哪里	nǎlǐ	ở đâu
-它们	tāmen	chúng nó
-她们	tāmen	các cô ấy
-有的	yǒude	có cái, có người
-喂	wèi	a lô, này
-怎么样	zěnmeyàng	thế nào, ra sao
-这儿	zhèr	ở đây (khẩu ngữ)
-哪儿	nǎr	ở đâu (khẩu ngữ)
-那儿	nàr	ở đó (khẩu ngữ)
-# Bài 16: Từ khác (1)
-睡	shuì	ngủ
-医院	yīyuàn	bệnh viện
-口	kǒu	miệng, nhân khẩu
-病	bìng	bệnh, ốm
-医生	yīshēng	bác sĩ
-看病	kànbìng	khám bệnh
-几	jǐ	mấy, vài
-睡觉	shuìjiào	ngủ, đi ngủ
-房间	fángjiān	căn phòng
-起床	qǐchuáng	thức dậy
-桌子	zhuōzi	cái bàn
-椅子	yǐzi	cái ghế
-杯子	bēizi	cái cốc, cái ly
-里	lǐ	bên trong
-穿	chuān	mặc, đi (giày)
-中国	Zhōngguó	Trung Quốc
-衣服	yīfu	quần áo
-车	chē	xe
-店	diàn	cửa hàng, tiệm
-# Bài 17: Từ khác (2)
-飞机	fēijī	máy bay
-开车	kāichē	lái xe
-出租车	chūzūchē	xe taxi
-火车	huǒchē	tàu hỏa
-工作	gōngzuò	công việc, làm việc
+问题	wèntí	vấn đề, câu hỏi
 公司	gōngsī	công ty
-上班	shàngbān	đi làm
-还	hái	vẫn, còn
+医院	yīyuàn	bệnh viện
+医生	yīshēng	bác sĩ
+商店	shāngdiàn	cửa hàng
+超市	chāoshì	siêu thị
+书店	shūdiàn	hiệu sách
+饭店	fàndiàn	khách sạn, nhà hàng
+电影院	diànyǐngyuàn	rạp chiếu phim
+# Bài 17: Mua sắm
 钱	qián	tiền
+块	kuài	tệ (tiền), miếng
+元	yuán	đồng (tiền tệ)
 买	mǎi	mua
 卖	mài	bán
 贵	guì	đắt
-商店	shāngdiàn	cửa hàng
-本	běn	quyển, cuốn (lượng từ)
-男	nán	nam
-狗	gǒu	con chó
-猫	māo	con mèo
-鸡蛋	jīdàn	trứng gà
-好玩儿	hǎowánr	vui, thú vị (để chơi)
-玩	wán	chơi
-# Bài 18: Từ khác (3)
-电影	diànyǐng	phim điện ảnh
-歌	gē	bài hát
-电视	diànshì	ti vi
-唱	chàng	hát
-电影院	diànyǐngyuàn	rạp chiếu phim
+便宜	piányi	rẻ
+太	tài	quá, lắm
+东西	dōngxi	đồ vật
+衣服	yīfu	quần áo
+穿	chuān	mặc, đi (giày)
+件	jiàn	chiếc, việc (lượng từ)
+多	duō	nhiều
+少	shǎo	ít
+一些	yìxiē	một số, một ít
+一点儿	yìdiǎnr	một chút
+店	diàn	cửa hàng, tiệm
+# Bài 18: Đồ trong nhà
+房间	fángjiān	căn phòng
+桌子	zhuōzi	cái bàn
+椅子	yǐzi	cái ghế
+杯子	bēizi	cái cốc, cái ly
+手机	shǒujī	điện thoại di động
 电脑	diànnǎo	máy tính
-国	guó	đất nước
-人	rén	người
-下	xià	dưới, xuống
-开	kāi	mở, lái (xe)
-坐	zuò	ngồi
-一下	yíxià	một chút, một lát (sau động từ)
-能	néng	có thể, năng lực
-可以	kěyǐ	có thể, được
+电视	diànshì	ti vi
+电话	diànhuà	điện thoại
+电影	diànyǐng	phim điện ảnh
+# Bài 19: Đi lại
+车	chē	xe
+火车	huǒchē	tàu hỏa
+飞机	fēijī	máy bay
+出租车	chūzūchē	xe taxi
+开车	kāichē	lái xe
+# Bài 20: Thời tiết và sức khỏe
+天气	tiānqì	thời tiết
+热	rè	nóng
+冷	lěng	lạnh
+雨	yǔ	mưa
+下雨	xià yǔ	trời mưa, mưa rơi
+雪	xuě	tuyết
+病	bìng	bệnh, ốm
+生病	shēngbìng	bị ốm
+看病	kànbìng	khám bệnh
+# Bài 21: Miêu tả
+真	zhēn	thật
+非常	fēicháng	vô cùng, rất
+有点儿	yǒudiǎnr	hơi, có chút
+漂亮	piàoliang	đẹp, xinh đẹp
+好看	hǎokàn	đẹp, hay (xem)
+好听	hǎotīng	hay (nghe)
+好玩儿	hǎowánr	vui, thú vị (để chơi)
+高兴	gāoxìng	vui vẻ, vui mừng
+忙	máng	bận
+新	xīn	mới
+怎么	zěnme	thế nào, tại sao
+怎么样	zěnmeyàng	thế nào, ra sao
+对	duì	đúng, đối với
 只	zhī	con, cái (lượng từ)	之
-下班	xiàbān	tan làm
-说	shuō	nói
-做	zuò	làm
-分	fēn	phút, chia
+事	shì	việc
+没事	méishì	không sao, không có việc gì
+# Bài 22: Từ trong câu
+了	le	rồi (trợ từ hoàn thành)
+还	hái	vẫn, còn
+再	zài	lại, lần nữa
+正在	zhèngzài	đang
+见	jiàn	gặp, thấy
+看见	kànjiàn	nhìn thấy
+听见	tīngjiàn	nghe thấy
+一下	yíxià	một chút, một lát (sau động từ)
+一半	yíbàn	một nửa (phần)
+些	xiē	một vài, những
+有的	yǒude	có cái, có người
+有些	yǒuxiē	có một số, hơi
+它	tā	nó
+它们	tāmen	chúng nó
+们	men	những (chỉ số nhiều)
+喂	wèi	a lô, này
