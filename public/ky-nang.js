@@ -76,6 +76,7 @@ window.KyNang = (function () {
     const da = Object.keys(s.m).filter(k => k[0] === 't').length;
     nhom('Bắt đầu', 'Dành cho người mới, hoặc chưa biết nên học cấp nào.');
     muc(ten[l], { ja: 'Mẹo nhớ, nghe, nhận mặt chữ, tập viết từng hàng.', zh: 'Bốn thanh, âm bật hơi, âm cong lưỡi.', en: 'Từng cặp âm hay lẫn, đuôi ed, đuôi s, trọng âm.' }[l], ntXong ? 'Học tiếp' : 'Bắt đầu', dsBai, 'Xong ' + ntXong + '/' + dau + ' bài');
+    if (zh) muc('Luyện phát âm', 'Nghe chọn thanh, 22 cặp âm dễ nhầm, gõ pinyin, đọc to, bảng pinyin có tiếng.', 'Luyện', () => window.LuyenAm.ve());
     muc('Đo trình độ', 'Khoảng 3 phút, để biết nên bắt đầu từ cấp nào.', 'Đo', doTrinh);
     const BT = window.BaiTap, cl = BT.chuaLam().length, th = T.canThi(s, H.B); nhom('Bài tập của bạn', 'Làm bằng đúng những gì vừa học.');
     muc('Bài tập theo bài', 'Hoàn thành câu theo từ gợi ý, dịch câu tiếng Việt.', 'Chọn bài', BT.ds, cl ? 'Còn ' + cl + ' bài chưa làm' : ''); if (th >= 0) muc('Bài kiểm tra', 'Bài ' + (th * T.KHOI + 1) + ' đến ' + Math.min(H.B.length, (th + 1) * T.KHOI) + ', đúng từ ' + T.QUA + '% để học tiếp.', 'Làm', () => BT.thi(th));
@@ -272,5 +273,5 @@ window.KyNang = (function () {
         thanh(j, n, b.t); const [q, ok, ...sai] = b.h[j], O = el('div', 'thq'), t = el('h2', '', q); if (l === 'en') t.lang = 'en'; O.append(t); P.append(O); dapAn(O, xao([{ t: ok, dung: 1 }, ...sai.map(t => ({ t }))]), l === 'en' ? 'en' : 'vi', x => { if (x) d++; const r = el('div', 'hang'), t = nut('Tiếp', false, () => { j++; cau(); }, 'nut chinh'); r.append(t); P.append(r); if (dang(m2)) t.focus({ preventScroll: true }); }); }; cau();
     }
   }
-  return { lan: () => lan, bao, man, thanh, dapAn, ketQua, luuDiem, tai, noi, chu, P, dang, ve, nhac, goiY, ro, nutRo, romaji, soNoi, dsBai, bai, hoiThoai, truyen, dsTruyen, doTrinh, deNen };
+  return { oNoi, lan: () => lan, bao, man, thanh, dapAn, ketQua, luuDiem, tai, noi, chu, P, dang, ve, nhac, goiY, ro, nutRo, romaji, soNoi, dsBai, bai, hoiThoai, truyen, dsTruyen, doTrinh, deNen };
 })();
