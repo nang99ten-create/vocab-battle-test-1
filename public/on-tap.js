@@ -12,9 +12,10 @@
     if (m === 'ng' || !C) { if (!D.includes(ng)) ng = D[0]; C = nho(ng); } if (!C) return;
     const P = $('#onng'); P.textContent = ''; P.hidden = D.length < 2; for (const k of D) P.append(nut(NG[k], k === ng, () => { ng = k; C = nho(k); chon(); }));
     $('#ont').textContent = 'Ôn tập ' + C.ten; const Q = $('#oncap'); Q.hidden = true; Q.textContent = ''; for (const x of K().filter(x => x === C)) { const b = nut(x.ten.replace(/^(TOEIC|HSK|JLPT) /, ''), x === C, () => { C = x; chon(); }); b.setAttribute('aria-label', x.ten); Q.append(b); }
-    const d = doc('vbon', null), o = $('#ondo'), T = window.ThiThu, t = T.dangDo(), ok = d && Array.isArray(d.q) && d.q.length && ten(d); o.hidden = !ok && !t; if (t) { o.textContent = 'Làm tiếp ' + T.ten(t); o.onclick = T.tiep; } else if (ok) { o.textContent = 'Làm tiếp ' + ten(d) + (d.i < d.q.length ? ', câu ' + (d.i + 1) : ', xem kết quả'); o.onclick = () => { B = d; ng = d.set.slice(0, 2); C = kho().find(x => x.k === d.set); if (B.i < B.q.length) cau(); else het(); }; }
+    const d = doc('vbon', null), o = $('#ondo'), E9 = window.DeThi.dangDo(), T = E9 ? window.DeThi : window.ThiThu, t = E9 || T.dangDo(), ok = d && Array.isArray(d.q) && d.q.length && ten(d); o.hidden = !ok && !t; if (t) { o.textContent = 'Làm tiếp ' + T.ten(t); o.onclick = T.tiep; } else if (ok) { o.textContent = 'Làm tiếp ' + ten(d) + (d.i < d.q.length ? ', câu ' + (d.i + 1) : ', xem kết quả'); o.onclick = () => { B = d; ng = d.set.slice(0, 2); C = kho().find(x => x.k === d.set); if (B.i < B.q.length) cau(); else het(); }; }
     const ds = (O, n, H, chua, f) => { O.textContent = ''; for (let i = 0; i < n; i++) { const b = nut('Đề ' + (i + 1), false, () => f(i)); b.removeAttribute('aria-pressed'); b.append(el('small', '', H[i] != null ? H[i] + '%' : chua)); if (H[i] != null) b.classList.add(H[i] >= 60 ? 'dat' : 'do'); O.append(b); } };
-    ds($('#onthids'), T.DE, N.hs.hoc['thi-' + C.k] || {}, 'chưa thi', i => T.mo(C.k, i)); ds($('#onde'), C.on.length, N.hs.hoc['on-' + C.k] || {}, 'chưa làm', lam);
+    const Z = window.ThiThu, ln = C.k.slice(0, 2), so9 = window.DeThi.SO[ln] || 0; $('#dtsec').hidden = !so9; $('#dtten').textContent = { ja: 'Thi JLPT như thật', zh: 'Thi HSK như thật', en: 'Thi TOEIC như thật' }[ln]; $('#dtmo').textContent = { ja: 'Đủ 3 phần từ vựng, ngữ pháp và đọc, nghe. ', zh: 'Đủ phần nghe và phần đọc theo HSK 3.0, không có phần viết. ', en: '200 câu trong 2 giờ, đủ 7 phần nghe và đọc. ' }[ln] + 'Có bấm giờ, làm xong xem lời giải từng câu.'; { const H = N.hs.hoc['de-' + C.k] || {}, O = $('#dtds'); ds(O, so9, Object.fromEntries(Object.keys(H).map(i => [i - 1, H[i]])), 'chưa thi', i => window.DeThi.mo(C.k, i + 1)); }
+    ds($('#onthids'), Z.DE, N.hs.hoc['thi-' + C.k] || {}, 'chưa thi', i => Z.mo(C.k, i)); ds($('#onde'), C.on.length, N.hs.hoc['on-' + C.k] || {}, 'chưa làm', lam);
   }
   function lam(de) { S.emit('on:de', { set: C.k, de }, x => { if (!x || !x.q) return; B = { set: C.k, de, q: x.q, i: 0, d: 0, sai: [] }; cau(); }); }
   const nghe = cham => { if (noi) docTu(noi, cham); };
@@ -53,6 +54,6 @@
   addEventListener('keydown', e => { if (!/^[1-4]$/.test(e.key) || khoa || !B || $('#onlam').hidden || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return; const b = $('#onop').children[e.key - 1]; if (b && !$('#on').classList.contains('hidden')) b.click(); });
   $('#onnghe').onclick = () => nghe(); $('#oncham').onclick = () => nghe(.5);
   $('#onsau').onclick = () => { if (!B || $('#onkq').hidden) return; if (++B.i < B.q.length) cau(); else het(); };
-  N.DI.on = () => { B = null; window.ThiThu.thoat(); show('on'); chon('ng'); scrollTo(0, 0); };
-  $('#onve').onclick = () => { try { speechSynthesis.cancel(); } catch (_) { /* máy không có giọng đọc */ } noi = null; B = null; window.ThiThu.thoat(); chon(); scrollTo(0, 0); };
+  N.DI.on = () => { B = null; window.ThiThu.thoat(); window.DeThi.thoat(); show('on'); chon('ng'); scrollTo(0, 0); };
+  $('#onve').onclick = () => { try { speechSynthesis.cancel(); } catch (_) { /* máy không có giọng đọc */ } noi = null; B = null; window.ThiThu.thoat(); window.DeThi.thoat(); chon(); scrollTo(0, 0); };
 })();
