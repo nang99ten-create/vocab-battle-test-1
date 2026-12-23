@@ -1168,3 +1168,65 @@ ja|一歩|いっぽ|một bước
 ja|一口|ひとくち|một miếng, một ngụm
 ja|一通|いっつう|một lá (thư)
 ja|一週間後|いっしゅうかんご|một tuần sau
+ja|ライオン||sư tử
+ja|たてがみ||bờm
+ja|経|きょう|kinh Phật
+ja|ねじ回し|ねじまわし|tua vít
+ja|けが人|けがにん|người bị thương
+ja|インターフォン||máy liên lạc nội bộ, chuông cửa
+ja|食|しょく|sự ăn, bữa ăn
+ja|酸っぱい|すっぱい|chua
+ja|蜂|はち|con ong
+ja|ふんだんに||dồi dào
+ja|まく||tưới, vãi
+ja|射る|いる|bắn (cung)
+ja|赤み|あかみ|sắc đỏ
+ja|嫋か|しなやか|mềm mại
+ja|見すぼらしい|みすぼらしい|tồi tàn, rách rưới
+ja|煌びやかな|きらびやかな|lộng lẫy, rực rỡ
+ja|踊り子|おどりこ|vũ nữ
+ja|リーダー||người lãnh đạo
+ja|芽生える|めばえる|nảy mầm, nảy sinh
+ja|ソファ||ghế sofa
+ja|座り|すわり|sự ngồi
+ja|闘|とう|chiến đấu
+ja|せがむ||nài nỉ, vòi
+ja|跡|あと|dấu vết
+ja|熊|くま|con gấu
+ja|すぎ||quá mức
+ja|悲しみ|かなしみ|nỗi buồn
+ja|ヨーグルト||sữa chua
+ja|頬っぺた|ほっぺた|má
+ja|鳩|はと|chim bồ câu
+ja|お断り|おことわり|sự từ chối
+ja|成して|なして|tạo thành (成す)
+ja|纏め|まとめ|tóm tắt, tổng kết
+ja|画びょう|がびょう|đinh ghim
+ja|金メダル|きんメダル|huy chương vàng
+ja|体付き|からだつき|dáng người
+ja|気障|きざ|điệu đà, làm bộ
+ja|ラッシュ||giờ cao điểm
+ja|たたえる||ca ngợi
+ja|夜更かし|よふかし|thức khuya
+ja|すみか||nơi ở
+ja|かし||(từ cổ nhấn mạnh cuối câu)
+ja|スイカ||dưa hấu
+ja|ずらっと||thành dãy dài
+ja|海沿い|うみぞい|ven biển
+ja|走り去った|はしりさった|đã chạy vụt đi
+ja|値上がり|ねあがり|sự tăng giá
+ja|バス停|バスてい|trạm xe buýt
+ja|さんずい||bộ thủy (氵)
+ja|漁|りょう|việc đánh cá
+ja|天|てん|trời
+ja|占い|うらない|bói toán
+ja|十キロ|じゅっキロ|10 ki lô mét
+ja|素っ気ない|そっけない|lạnh lùng
+ja|バラ||hoa hồng
+ja|灌漑|かんがい|tưới tiêu
+ja|佳句|かく|câu thơ hay
+ja|頑張ろう|がんばろう|cùng cố lên (頑張る)
+ja|将|しょう|tướng
+ja|探偵|たんてい|thám tử
+ja|申し訳ございません|もうしわけございません|vô cùng xin lỗi
+ja|タウン||khu phố

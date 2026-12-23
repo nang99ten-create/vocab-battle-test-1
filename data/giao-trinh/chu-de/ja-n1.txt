@@ -13,7 +13,7 @@
 兵士	へいし	binh sĩ
 青春	せいしゅん	thanh xuân
 旦那	だんな	ông chủ, chồng
-奴	やっこ	đầy tớ, gã
+奴	やつ	đầy tớ, gã
 出産	しゅっさん	sinh con
 親父	おやじ	bố (nam giới nói)
 # Bài 2: Thời gian (1)
@@ -27,7 +27,7 @@
 初	はつ	đầu tiên
 悪日	あくび	ngày xấu
 期	き	kỳ, thời kỳ
-夜中	やちゅう	giữa đêm
+夜中	よなか	giữa đêm
 連休	れんきゅう	kỳ nghỉ dài
 未	ひつじ	năm Mùi
 末期	まっき	thời kỳ cuối
@@ -628,7 +628,7 @@
 帳	とばり	màn che
 戸	こ	hộ, nhà (đếm)
 構える	かまえる	chuẩn bị sẵn, dựng lên
-梯子	ていし	cái thang
+梯子	はしご	cái thang
 柱	はしら	cây cột
 カーペット		thảm trải sàn
 陶器	とうき	đồ gốm
@@ -1759,7 +1759,7 @@
 天災	てんさい	thiên tai
 海運	かいうん	vận tải biển
 岩石	がんせき	nham thạch
-天津	あまつ	Thiên Tân (địa danh)
+天津	てんしん	Thiên Tân (địa danh)
 海抜	かいばつ	độ cao so với mặt biển
 海流	かいりゅう	hải lưu
 丘陵	きゅうりょう	đồi núi
@@ -2579,7 +2579,7 @@
 布巾	ふきん	khăn lau bát
 軋む	きしむ	cót két
 ドライクリーニング		giặt hấp
-鉄片	てっぺん	chóp, đỉnh đầu
+天辺	てっぺん	chóp, đỉnh đầu
 夜具	やぐ	chăn đệm
 空ろ	うつろ	trống rỗng, vô hồn
 時刻表	じこくひょう	bảng giờ tàu xe

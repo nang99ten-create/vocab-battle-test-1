@@ -23,7 +23,7 @@
     else { const W = t.toLowerCase().replace(/’/g, "'").match(/[a-zé][a-zé'-]*/g) || []; W.forEach((w, a) => { const b = gocEn(w); g(w, i); if (b) g(b, i); let x = w, y = b || w; for (let q = a + 1; q < Math.min(W.length, a + 4); q++) { x += ' ' + W[q]; y += ' ' + W[q]; g(x, i); g(y, i); } }); }
   });
   const bo = s => s.normalize('NFC').toLowerCase(), khop = (m, vi) => { const v = ' ' + bo(vi).replace(/[^\p{L}\d]+/gu, ' ') + ' '; return m.replace(/[(（][^)）]*[)）]/g, ' ').split(/[,;/]/).map(x => bo(x).trim()).filter(x => x.length > 1).some(x => v.includes(' ' + x + ' ') || v.includes(' ' + x.replace(/^(sự|cái|con|việc|quả|người|chiếc|món|cuộc|nỗi|làm|bị|tính|có|sẽ|được|thuộc|một cách) /, '') + ' ')); };
-  const dung = new Set, BO = { 'ja-n1': ['火傷', '物好き'] };              // máy ghép nhầm, phải viết câu riêng
+  const dung = new Set, BO = { 'ja-n1': ['火傷', '物好き', '正しく', '汚す', '何々'] };              // máy ghép nhầm, phải viết câu riêng
   for (const k of ks) {
     const D = JSON.parse(fs.readFileSync(KQ(k), 'utf8')), con = [], nghi = [], docSai = [], da = new Set; let n = 0;
     for (const b of K.lay(k)) for (const w of b.w) {
