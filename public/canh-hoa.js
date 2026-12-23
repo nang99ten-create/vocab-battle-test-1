@@ -23,7 +23,7 @@
   /* lớp canvas cho sân đấu từ vựng: 30 hình/giây, tự nghỉ khi sân bị ẩn hoặc máy đặt giảm chuyển động */
   function lop(cha) {
     const c = document.createElement('canvas'), g = c.getContext('2d'); c.className = 'canhhoa'; c.setAttribute('aria-hidden', 'true'); cha.prepend(c); let cu = 0, on = false; const it = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
-    const chay = n => { if (!on) return; requestAnimationFrame(chay); if (n - cu < 32 || document.hidden) return; cu = n; const w = c.clientWidth, h = c.clientHeight; if (!w) return; const k = Math.min(1.5, devicePixelRatio || 1), W = Math.round(w * k); if (c.width !== W) { c.width = W; c.height = Math.round(h * k); } g.clearRect(0, 0, c.width, c.height); ve(g, 0, 0, c.width, c.height, it ? 0 : n / 1000); };
+    const chay = n => { if (!on) return; requestAnimationFrame(chay); if (n - cu < 32 || document.hidden) return; cu = n; const w = c.clientWidth, h = c.clientHeight; if (!w) return; const k = matchMedia('(pointer:coarse)').matches ? 1 : Math.min(1.5, devicePixelRatio || 1), W = Math.round(w * k); if (c.width !== W) { c.width = W; c.height = Math.round(h * k); } g.clearRect(0, 0, c.width, c.height); ve(g, 0, 0, c.width, c.height, it ? 0 : n / 1000); };
     return b => { c.style.display = b ? 'block' : 'none'; if (b && !on) { on = true; requestAnimationFrame(chay); } else if (!b) on = false; };
   }
   window.CanhHoa = { ve, lop };

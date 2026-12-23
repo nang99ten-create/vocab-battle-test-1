@@ -77,3 +77,22 @@ console.log('đạt: I, O dễ trúng, các nhánh combo');
   const tl = C.map(c => [c, Math.round(W[c] / T[c] * 100)]); for (const [c, v] of tl) assert(v > 36 && v < 64, `${c} thắng ${v}%: mất cân bằng`);
   console.log('đạt: 14 nhân vật, tỉ lệ thắng ' + tl.map(x => x.join(' ')).join(', '));
 }
+
+/* Đổi người: J trúng rồi K là người mới chắc chắn đánh trúng, I đang diễn bấm K thì nối tiếp, hết cả đội mới thua, tua lại khớp. */
+{
+  const C = Object.keys(D.MOVES); let hut = 0;
+  for (const c of C) for (const d of C) {
+    if (c === d) continue; let S = D.create([c, d], 'levi'), L = []; S.f[0].x = -80; S.f[1].x = 80; S.f[0].en = 50;
+    for (let t = 0; t < 100; t++) { const ev = []; D.step(S, t < 3 ? D.A : t >= 14 && t < 17 ? D.K : t >= 40 && t < 43 ? D.B : 0, 0, ev); for (const e of ev) if (e.k === 'hit' || e.k === 'doi') L.push(e.k); }
+    if (L.slice(0, 4).join() !== 'hit,doi,hit,hit') hut++; assert.strictEqual(S.f[0].ch, d);
+    S = D.create([c, d], 'levi'); L = []; S.f[0].x = -80; S.f[1].x = 80; S.f[0].en = 250; for (let t = 0; t < 420; t++) { const ev = []; D.step(S, t < 3 ? D.A : t >= 12 && t < 15 ? D.C : S.cine && S.cine.t === 100 ? D.K : 0, 0, ev); for (const e of ev) if (['hit', 'doi', 'cine'].includes(e.k)) L.push(e.k); }
+    if (L.slice(-3).join() !== 'cine,doi,hit') hut++;
+  }
+  assert.strictEqual(hut, 0, 'nối đòn bằng đổi người bị hụt ' + hut + ' lần');
+  { const S = D.create(['levi', 'vexor'], 'yeti'); D.step(S, D.K, 0, []); assert(S.f[0].ch === 'vexor' && S.f[0].dc > 0); for (let t = 0; t < 30; t++) D.step(S, t % 2 ? D.K : 0, 0, []); assert.strictEqual(S.f[0].ch, 'vexor', 'phải chờ mới đổi tiếp được'); for (let t = 0; t < 200; t++) D.step(S, 0, 0, []); D.step(S, D.K, 0, []); assert.strictEqual(S.f[0].ch, 'levi', 'đổi qua đổi lại được'); }
+  for (const n of [2, 3]) for (let m = 0; m < 30; m++) {
+    const T = i => [0, 1, 2].slice(0, n).map(j => C[(m * 3 + i * 7 + j * 5) % C.length]), S = D.create(T(0), T(1)), a = D.bot(0, rnd(m * 7 + 1)), b = D.bot(1, rnd(m * 9 + 4)), I = []; while (!S.over && S.t < 60 * 400) { const x = a(S), y = b(S); I.push([x, y]); D.step(S, x, y, []); }
+    assert(S.over && S.f[1 - S.win].mau.every(h => h <= 0), 'phải hạ hết cả đội'); const Q = D.create(T(0), T(1)); I.forEach(([x, y], i) => { if (i % 9 === 0) { const K = D.clone(Q); for (let j = 0; j < 8; j++) D.step(K, x, D.K, []); } D.step(Q, x, y, []); }); assert.strictEqual(D.sum(Q), D.sum(S), 'tua lại ra kết quả khác');
+  }
+  console.log('đạt: đổi nhân vật, đội 2 và 3 người');
+}
