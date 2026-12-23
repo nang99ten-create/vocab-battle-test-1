@@ -188,3 +188,92 @@ en-t1|female|nữ, giống cái
 en-t1|beyond|bên kia, vượt quá
 en-t1|machine|máy, máy móc
 en-t1|plant|cây, thực vật
+ja-n3|で|xuất thân, sự ra|出|で
+ja-n3|表|bảng, bảng biểu
+ja-n3|直に|trực tiếp
+ja-n3|俳優|diễn viên
+ja-n3|名人|bậc thầy, cao thủ
+ja-n3|語学|việc học ngoại ngữ
+ja-n3|梅|cây mơ, quả mơ
+ja-n3|中央|trung tâm, chính giữa
+ja-n3|冒険|phiêu lưu, mạo hiểm
+ja-n3|権利|quyền, quyền lợi
+ja-n3|年間|trong một năm, hằng năm
+ja-n3|成績|kết quả học tập, thành tích
+ja-n2|懐かしい|nhớ (chuyện xưa), thân thương
+ja-n2|私立|tư thục, dân lập
+ja-n2|国立|quốc gia, do nhà nước lập
+ja-n2|公害|ô nhiễm môi trường
+ja-n2|県庁|trụ sở tỉnh
+ja-n2|高等|bậc cao, cao cấp
+ja-n2|短所|khuyết điểm, sở đoản
+ja-n1|奴|gã, thằng, tên
+ja-n1|華奢|mảnh mai, mảnh khảnh||きゃしゃ
+ja-n1|兵器|vũ khí, binh khí
+ja-n1|発育|sự lớn lên, phát triển cơ thể
+ja-n1|風俗|phong tục, tập quán
+ja-n1|デモンストレーション|trình diễn thử, biểu tình
+ja-n1|審議|thảo luận, xem xét (dự luật)
+ja-n1|一見|thoạt nhìn, nhìn qua||いっけん
+ja-n1|予言|lời tiên tri, tiên đoán||よげん
+ja-n1|一目|một cái liếc mắt, nhìn qua||ひとめ
+ja-n1|立方|lập phương, khối||りっぽう
+ja-n1|種々|nhiều loại, đủ thứ||しゅじゅ
+ja-n1|何々|nào, để xem nào
+ja-n1|件|vụ việc, vụ||けん
+ja-n2|特殊|đặc biệt, đặc thù
+ja-n2|特定|nhất định, cụ thể
+ja-n2|継続|tiếp tục, kéo dài
+ja-n2|公正|công bằng, chính đáng
+ja-n2|実用|thiết thực, dùng được thực tế
+ja-n2|停止|dừng, ngừng
+ja-n2|政党|đảng phái chính trị
+ja-n2|文献|tài liệu tham khảo, văn hiến
+ja-n1|協議|bàn bạc, thảo luận
+ja-n1|簡易|đơn giản, giản tiện
+ja-n1|特有|riêng có, đặc trưng riêng
+ja-n1|救済|cứu trợ, giúp đỡ
+ja-n1|独自|riêng, độc đáo
+zh-5|市民|người dân thành phố
+zh-5|权利|quyền, quyền lợi
+zh-5|讲座|buổi giảng, buổi nói chuyện chuyên đề
+zh-5|暴雨|mưa to, mưa bão
+zh-5|商务|công việc kinh doanh, thương mại
+zh-5|心态|tâm lý, thái độ
+zh-5|形象|hình ảnh, hình tượng
+zh-5|整体|toàn thể, tổng thể
+zh-5|体会|cảm nhận, hiểu ra
+zh-5|精力|sức lực, tinh lực
+zh-5|协议|thỏa thuận, hiệp định
+zh-5|特殊|đặc biệt, đặc thù
+zh-5|特色|nét đặc sắc, đặc trưng
+zh-6|发育|phát triển (cơ thể), lớn lên
+zh-6|启事|thông báo (tìm người, tuyển người)
+zh-6|法规|quy định pháp luật
+zh-6|后期|giai đoạn sau, hậu kỳ
+zh-6|前期|giai đoạn đầu, tiền kỳ
+zh-6|上旬|đầu tháng, thượng tuần
+zh-6|中旬|giữa tháng, trung tuần
+zh-6|下旬|cuối tháng, hạ tuần
+zh-6|财务|tài chính, tài vụ
+zh-6|文物|cổ vật, di vật văn hóa
+zh-6|遗址|di tích, di chỉ
+zh-6|诚信|giữ chữ tín, trung thực
+zh-6|人士|nhân sĩ, người trong giới
+zh-6|融合|hòa hợp, hòa trộn
+zh-6|筹备|chuẩn bị, trù bị
+zh-6|传承|kế thừa và truyền lại
+zh-6|方位|phương hướng, vị trí
+zh-6|气体|chất khí
+zh-6|动态|tình hình diễn biến, động thái
+zh-6|层次|tầng bậc, cấp độ
+zh-6|特定|riêng, cụ thể, nhất định
+zh-6|内涵|nội dung bên trong, chiều sâu
+zh-6|部位|bộ phận (cơ thể), vị trí
+zh-6|健全|đầy đủ, hoàn thiện
+zh-6|地域|vùng, khu vực
+zh-6|策略|chiến lược, sách lược
+zh-6|决策|ra quyết định, quyết sách
+zh-6|职责|trách nhiệm, chức trách
+zh-6|以往|trước kia, trước đây
+zh-6|公正|công bằng, chính trực

@@ -7,7 +7,7 @@
 兵士	へいし	binh sĩ
 青春	せいしゅん	thanh xuân
 旦那	だんな	ông chủ, chồng
-奴	やつ	đầy tớ, gã
+奴	やつ	gã, thằng, tên		4zTz
 出産	しゅっさん	sinh con
 親父	おやじ	bố (nam giới nói)
 人	じん	người (hậu tố)
@@ -310,7 +310,7 @@
 織	おり	vải dệt, cách dệt
 弓	ゆみ	cung tên
 シック		sang, lịch lãm
-華奢	かしゃ	xa hoa
+華奢	きゃしゃ	mảnh mai, mảnh khảnh		ZXw-
 ジャンパー		áo khoác jacket
 コントラスト		tương phản
 エレガント		thanh lịch
@@ -352,16 +352,16 @@
 完璧	かんぺき	hoàn hảo
 個性	こせい	cá tính
 自覚	じかく	tự giác, ý thức được
-風俗	ふうぞく	thuần phong, tục lệ
+風俗	ふうぞく	phong tục, tập quán		qNmH
 人格	じんかく	nhân cách
 貴族	きぞく	quý tộc
 誇る	ほこる	tự hào
 追跡	ついせき	truy đuổi
 信者	しんじゃ	tín đồ
 活発	かっぱつ	hoạt bát, sôi nổi
-特有	とくゆう	đặc hữu
-簡易	かんい	giản tiện
-一目	いちもく	một cái liếc mắt
+特有	とくゆう	riêng có, đặc trưng riêng		lIax
+簡易	かんい	đơn giản, giản tiện		BXqd
+一目	ひとめ	một cái liếc mắt, nhìn qua		_H0W
 無茶	むちゃ	quá đáng, liều
 無用	むよう	không cần thiết, cấm
 # Chương 3: Tính người (2)
@@ -523,7 +523,7 @@
 歯科	しか	nha khoa
 # Chương 5: Thân thể, y tế (2)
 処置	しょち	xử trí
-救済	きゅうさい	cứu tế
+救済	きゅうさい	cứu trợ, giúp đỡ		lkRB
 背後	はいご	phía sau lưng
 脳	のう	não
 疲労	ひろう	mệt mỏi, kiệt sức
@@ -665,7 +665,7 @@
 象徴	しょうちょう	biểu tượng, tượng trưng
 記述	きじゅつ	mô tả, ghi chép
 本名	ほんみょう	tên thật
-審議	しんぎ	thẩm nghị
+審議	しんぎ	thảo luận, xem xét (dự luật)		hsM1
 勘弁	かんべん	tha thứ, miễn cho
 言い訳	いいわけ	lời bào chữa
 認める	したためる	viết ra, ghi
@@ -674,7 +674,7 @@
 主体	しゅたい	chủ thể
 ポーズ		tạm dừng, tư thế
 警戒	けいかい	cảnh giác
-一見	いちげん	thoạt nhìn, lần đầu gặp
+一見	いっけん	thoạt nhìn, nhìn qua		Wk3O
 無断	むだん	không xin phép
 名称	めいしょう	tên gọi
 勧誘	かんゆう	mời gọi, dụ dỗ
@@ -1465,7 +1465,7 @@
 出演	しゅつえん	biểu diễn, góp mặt
 公演	こうえん	công diễn
 展示	てんじ	trưng bày, triển lãm
-独自	どくじ	riêng, độc tự
+独自	どくじ	riêng, độc đáo		KeQ3
 特集	とくしゅう	chuyên đề đặc biệt
 ショー		buổi biểu diễn
 版	はん	bản in, ấn bản
@@ -1525,7 +1525,7 @@
 囀る	さえずる	chim hót
 陳列	ちんれつ	trưng bày
 佳句	かく	câu thơ hay
-立方	たちかた	điệu bộ đứng, múa
+立方	りっぽう	lập phương, khối		hXyr
 団扇	うちわ	quạt tròn
 雅致	がち	tao nhã
 勝利	しょうり	thắng lợi
@@ -1606,7 +1606,7 @@
 確信	かくしん	tin chắc
 # Chương 15: Suy nghĩ (2)
 事項	じこう	điều khoản, hạng mục
-件	くだん	vụ việc, việc đã nói
+件	けん	vụ việc, vụ		1gTF
 原則	げんそく	nguyên tắc
 判定	はんてい	phán định
 個別	こべつ	riêng biệt, từng cái
@@ -1634,7 +1634,7 @@
 技能	ぎのう	kỹ năng
 # Chương 15: Suy nghĩ (3)
 意向	いこう	ý hướng, dự định
-予言	かねごと	lời hứa trước
+予言	よげん	lời tiên tri, tiên đoán		GI0e
 視覚	しかく	thị giác
 推理	すいり	suy luận
 不審	ふしん	khả nghi
@@ -1890,7 +1890,7 @@
 名誉	めいよ	danh dự
 復興	ふっこう	phục hưng
 履歴	りれき	lý lịch, lịch sử
-協議	きょうぎ	hiệp nghị, bàn thảo
+協議	きょうぎ	bàn bạc, thảo luận		WX6Z
 知的	ちてき	thuộc trí tuệ
 派	は	phái, nhóm
 # Chương 19: Văn hóa, tôn giáo (2)
@@ -2084,7 +2084,7 @@
 政権	せいけん	chính quyền
 規制	きせい	quy chế, hạn chế
 危機	きき	nguy cơ, khủng hoảng
-兵器	へいき	binh khí
+兵器	へいき	vũ khí, binh khí		LKRB
 防衛	ぼうえい	phòng vệ
 当選	とうせん	trúng cử, trúng giải
 上司	じょうし	cấp trên, sếp
@@ -2815,7 +2815,7 @@
 結び付き	むすびつき	sự gắn kết
 オートマチック		tự động (từ mượn)
 紡績	ぼうせき	kéo sợi, dệt
-デモンストレーション		biểu tình (đầy đủ)
+デモンストレーション		trình diễn thử, biểu tình		NW4W
 壇	だん	bục, đàn
 化繊	かせん	sợi tổng hợp
 廃れる	すたれる	lỗi thời, tàn lụi
@@ -2829,7 +2829,7 @@
 捗る	はかどる	tiến triển thuận lợi
 期末	きまつ	cuối kỳ
 # Chương 27: Công nghệ, phát triển (5)
-発育	はついく	phát dục, lớn lên
+発育	はついく	sự lớn lên, phát triển cơ thể		-Zsg
 着工	ちゃっこう	khởi công
 発芽	はつが	nảy mầm
 改悪	かいあく	sửa đổi cho tệ hơn
@@ -2998,7 +2998,7 @@
 考古学	こうこがく	khảo cổ học
 封建	ほうけん	phong kiến
 # Chương 28: Chính trị, quốc tế (6)
-種々	くさぐさ	nhiều thứ
+種々	しゅじゅ	nhiều loại, đủ thứ		Yklc
 繁盛	はんじょう	buôn bán phát đạt
 名高い	なだかい	trứ danh, có tiếng
 式場	しきじょう	nơi làm lễ
@@ -3251,7 +3251,7 @@
 おいて		tại, ở
 対して	たいして	đối với, trái với
 私	あたし	tôi (nữ, thân mật)
-何々	どれどれ	cái nào cái nào
+何々	どれどれ	nào, để xem nào		TxBZ
 否	いな	không, phủ nhận
 嗚呼	ああ	than ôi, chao ôi
 其れ共	それとも	hoặc giả, hay là

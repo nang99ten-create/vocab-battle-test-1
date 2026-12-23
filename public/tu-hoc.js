@@ -105,7 +105,8 @@
       const c0 = X[0]; X[0] = dung ? Math.min(7, c0 + 1) : e.d ? c0 : Math.max(1, c0 - 2); X[1] = t + (dung ? HEN[X[0]] : HEN[1]); X[2] = t; tkNgay(s, d)[2]++;
       const L = s.loi[k]; if (L && dung && ++L[4] >= 2) delete s.loi[k];                              // khắc phục sau 2 lần đúng ở 2 lượt ôn khác nhau
     }
-    if (e.src === 'boss' && e.d) { delete s.loi[k]; if (!s.m[k]) { s.m[k] = [1, t + HEN[1], t, {}]; delete s.cu[k]; if (k[0] !== 'c') tkNgay(s, d)[k[0] === 't' ? 0 : 1]++; } }   // hạ được câu sai: ra khỏi sổ lỗi, vào sổ từ
+    if (e.src === 'luyen' && dung && !X && !e.sua && s.loi[k] && ++s.loi[k][4] >= 2) delete s.loi[k];   // mục chưa vào lịch ôn: luyện lại đúng 2 lần là xong
+    if (e.src === 'boss' && e.d) { delete s.loi[k]; if (!s.m[k] && !e.o) { s.m[k] = [1, t + HEN[1], t, {}]; delete s.cu[k]; if (k[0] !== 'c') tkNgay(s, d)[k[0] === 't' ? 0 : 1]++; } }   // hạ được câu sai: ra khỏi sổ lỗi, vào sổ từ
     if (!e.d && !e.sua && !CAU[e.s]) { const L = s.loi[k] || [0]; s.loi[k] = [L[0] + 1, t, e.s, e.ch || '', 0, e.l || 'chon']; }
   }
   const denHan = (s, phut) => Object.keys(s.m).filter(k => s.m[k][1] <= phut).sort((a, b) => s.m[a][1] - s.m[b][1]);
@@ -140,7 +141,7 @@
     if (e.k === 'nhip') { o.v = NHIP[e.v] ? e.v : 'vua'; return o; }
     if (e.k === 'bo') { o.b = e.b ? 1 : 0; return o; } if (e.k === 'vuot') { o.ds = (Array.isArray(e.ds) ? [...new Set(e.ds.filter(x => typeof x === 'string' && ID.test(x)))] : []).slice(0, 120); o.i = nguyen(e.i, 0, 9999); return o.ds.length ? o : null; }
     if (!ID.test(e.m)) return null; o.m = e.m; if (['biet', 'xem', 'kp'].includes(e.k)) return o; if (e.k !== 'tl' || !KN[e.s] || !['moi', 'on', 'luyen', 'dau', 'bt', 'kt', 'boss'].includes(e.src)) return null;
-    o.s = e.s; o.src = e.src; o.d = e.d === null ? null : e.d ? 1 : 0; if (e.g) o.g = 1; if (e.sua) o.sua = 1; if (e.ch) o.ch = String(e.ch).slice(0, 80); if (['go', 'chon', 'het'].includes(e.l)) o.l = e.l; return o;
+    o.s = e.s; o.src = e.src; o.d = e.d === null ? null : e.d ? 1 : 0; if (e.g) o.g = 1; if (e.sua) o.sua = 1; if (e.o) o.o = 1; if (e.ch) o.ch = String(e.ch).slice(0, 80); if (['go', 'chon', 'het'].includes(e.l)) o.l = e.l; return o;
   }
   /* Nhập tiến độ khách vào tài khoản: giữ nguyên mọi thứ tài khoản đã có, chỉ thêm mục còn thiếu */
   function gop(s, g, nay) {

@@ -1396,3 +1396,5 @@ ja|無罪|むざい|vô tội
 zh|李女士|lǐ nǚshì|cô Lý, bà Lý
 zh|两杯|liǎng bēi|hai cốc
 en|fisherman|ˈfɪʃərmən|ngư dân, người đánh cá
+ja|互いに|たがいに|lẫn nhau
+ja|負|ふ|âm, số âm

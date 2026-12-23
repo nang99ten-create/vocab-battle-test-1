@@ -40,7 +40,6 @@ ja-n3|間|ま|出発までまだ間がある。|Vẫn còn khoảng trống trư
 ja-n3|表|ひょう|結果を表にまとめる。|Tổng hợp kết quả vào bảng.
 ja-n3|日本|にっぽん|がんばれ、日本！|Cố lên, Nhật Bản!
 ja-n3|後|のち|晴れ後曇りでしょう。|Trời nắng, sau đó nhiều mây.|晴れ[はれ] 後[のち] 曇り[くもり] でしょう 。
-ja-n3|角|つの|鹿には立派な角がある。|Con hươu có cái sừng rất đẹp.
 ja-n3|抱く|いだく|若者は大きな夢を抱く。|Người trẻ ấp ủ giấc mơ lớn.
 ja-n3|都|みやこ|京都は昔、日本の都でした。|Kyoto ngày xưa là kinh đô của Nhật Bản.
 ja-n3|来|らい|来学期から日本語を習う。|Từ học kỳ tới tôi học tiếng Nhật.
@@ -860,3 +859,291 @@ en-t1|over||The bird is flying over the house.|Con chim đang bay qua ngôi nhà
 en-t2|besides||Besides English, he speaks Chinese.|Ngoài tiếng Anh ra, anh ấy còn nói được tiếng Trung.
 en-t2|proceed||Please proceed to gate five.|Mời quý khách đi tiếp đến cổng số năm.
 ja-n4|熊||山で大きい熊を見た。|Tôi thấy con gấu to trên núi.|山[やま] で 大きい[おおきい] 熊[くま] を 見た[みた] 。
+ja-n1|華奢||彼女は華奢な体をしている。|Cô ấy có thân hình mảnh mai.
+ja-n1|一目||一目で本物だと分かった。|Nhìn qua một cái là biết đồ thật.|一目[ひとめ] で 本物[ほんもの] だ と 分かった[わかった] 。
+ja-n1|一見||一見簡単そうだが、実は難しい。|Thoạt nhìn có vẻ dễ nhưng thật ra khó.|一見[いっけん] 簡単[かんたん] そう だ が 、 実は[じつは] 難しい[むずかしい] 。
+ja-n1|立方||この箱の大きさは一立方メートルだ。|Cái hộp này to một mét khối.|この 箱[はこ] の 大きさ[おおきさ] は 一[いち] 立方[りっぽう] メートル だ 。
+ja-n1|件||その件は私に任せてください。|Vụ đó xin cứ giao cho tôi.|その 件[けん] は 私[わたし] に 任せてください[まかせてください] 。
+ja-n1|予言||彼の予言は当たった。|Lời tiên tri của ông ấy đã đúng.|彼[かれ] の 予言[よげん] は 当たった[あたった] 。
+ja-n1|種々||種々の方法を試した。|Tôi đã thử nhiều loại cách khác nhau.|種々[しゅじゅ] の 方法[ほうほう] を 試した[ためした] 。
+ja-n1|何々||何々、ちょっと見せて。|Nào, để xem nào, cho tôi xem chút.|何々[どれどれ] 、 ちょっと 見せて[みせて] 。
+ja-n1|デモンストレーション||店で新しい掃除機のデモンストレーションを見た。|Tôi xem trình diễn thử máy hút bụi mới ở cửa hàng.
+ja-n3|出|で|彼は貧しい家の出だ。|Anh ấy xuất thân từ gia đình nghèo.|彼[かれ] は 貧しい[まずしい] 家[いえ] の 出[で] だ 。
+ja-n3|証明||彼は自分が正しいことを証明した。|Anh ấy đã chứng minh mình đúng.
+ja-n3|遂に||遂に試験の日が来た。|Cuối cùng ngày thi cũng đến.
+ja-n3|実|み|この木には赤い実がなる。|Cây này ra quả màu đỏ.|この 木[き] に は 赤い[あかい] 実[み] が なる 。
+ja-n3|違反||駐車違反でお金を払った。|Tôi phải trả tiền vì vi phạm đỗ xe.
+ja-n3|場|ば|ここは話し合いの場だ。|Đây là nơi để bàn bạc.|ここ は 話し合い[はなしあい] の 場[ば] だ 。
+ja-n3|移す||机を窓のそばに移した。|Tôi dời cái bàn ra cạnh cửa sổ.
+ja-n3|詩人||彼は有名な詩人だ。|Ông ấy là nhà thơ nổi tiếng.
+ja-n3|膝||転んで膝にけがをした。|Tôi ngã bị thương ở đầu gối.
+ja-n3|互い||二人は互いに助け合った。|Hai người giúp đỡ lẫn nhau.
+ja-n3|数|かず|参加者の数を数える。|Đếm số lượng người tham gia.|参加者[さんかしゃ] の 数[かず] を 数える[かぞえる] 。
+ja-n3|大臣||父の友人は大臣になった。|Bạn của bố tôi đã làm bộ trưởng.
+ja-n3|悪魔||悪魔が出る夢を見た。|Tôi mơ thấy ác quỷ hiện ra.
+ja-n3|目的||旅行の目的は何ですか。|Mục đích chuyến đi là gì?
+ja-n3|しばしば||彼はしばしば遅刻する。|Anh ấy nhiều lần đến muộn.
+ja-n3|設備||この病院は設備がいい。|Bệnh viện này có thiết bị tốt.
+ja-n3|ママ||ママ、おなかがすいた。|Mẹ ơi, con đói rồi.
+ja-n3|博士||彼は医学の博士だ。|Anh ấy là tiến sĩ y học.
+ja-n3|職||兄は新しい職を探している。|Anh tôi đang tìm việc làm mới.|兄[あに] は 新しい[あたらしい] 職[しょく] を 探している[さがしている] 。
+ja-n3|居間||家族は居間でテレビを見ている。|Cả nhà đang xem tivi ở phòng khách.
+ja-n3|食卓||食卓に皿を並べる。|Bày đĩa lên bàn ăn.
+ja-n3|主義||彼は平和主義の人だ。|Ông ấy là người theo chủ nghĩa hòa bình.|彼[かれ] は 平和[へいわ] 主義[しゅぎ] の 人[ひと] だ 。
+ja-n3|渋滞||朝はいつも道が渋滞する。|Buổi sáng lúc nào cũng tắc đường.
+ja-n3|便|びん|次の便で東京へ行く。|Tôi đi Tokyo bằng chuyến bay kế tiếp.|次[つぎ] の 便[びん] で 東京[とうきょう] へ 行く[いく] 。
+ja-n3|繰り返す||同じ間違いを繰り返すな。|Đừng lặp lại cùng một lỗi.
+ja-n3|一家||一家で海へ行った。|Cả nhà cùng đi biển.
+ja-n3|愛||母の愛は深い。|Tình yêu của mẹ thật sâu.
+ja-n3|国家||国家の安全を守る。|Bảo vệ an toàn quốc gia.
+ja-n3|積極的||彼女は積極的に質問する。|Cô ấy tích cực đặt câu hỏi.
+ja-n3|金属||この箱は金属でできている。|Cái hộp này làm bằng kim loại.
+ja-n3|作業||工場の作業は五時に終わる。|Công việc ở nhà máy kết thúc lúc năm giờ.
+ja-n3|慎重||慎重に運転してください。|Hãy lái xe thận trọng.
+ja-n3|周囲||池の周囲を散歩する。|Đi dạo xung quanh ao.
+ja-n3|伸ばす||彼女は髪を伸ばしている。|Cô ấy đang nuôi (kéo dài) tóc.
+ja-n3|救う||医者が子供の命を救った。|Bác sĩ đã cứu mạng đứa trẻ.
+ja-n3|順調||仕事は順調に進んでいる。|Công việc đang tiến triển thuận lợi.
+ja-n3|評判||あの店は評判がいい。|Quán đó có danh tiếng tốt.
+ja-n3|一致||二人の意見が一致した。|Ý kiến hai người đã nhất trí.
+ja-n3|必ずしも||高い物が必ずしもいいとは言えない。|Đồ đắt không nhất thiết là tốt.
+ja-n3|続き||話の続きが知りたい。|Tôi muốn biết phần tiếp theo của câu chuyện.
+ja-n3|スピーチ||結婚式でスピーチをした。|Tôi đã đọc bài phát biểu ở đám cưới.
+ja-n3|省く||時間がないから説明を省く。|Không có thời gian nên tôi lược bớt phần giải thích.
+ja-n3|記憶||子供の時の記憶がない。|Tôi không có ký ức hồi nhỏ.
+ja-n3|ぐっすり||赤ん坊はぐっすり寝ている。|Em bé đang ngủ say.
+ja-n3|回り||家の回りに木を植えた。|Tôi trồng cây vòng quanh nhà.
+ja-n3|軍隊||軍隊が町に入った。|Quân đội đã vào thành phố.
+ja-n3|敵||彼は敵が多い。|Anh ta có nhiều kẻ địch.
+ja-n3|通り過ぎる||バスが店の前を通り過ぎた。|Xe buýt đi ngang qua trước cửa tiệm.
+ja-n3|示す||地図で場所を示す。|Chỉ ra địa điểm trên bản đồ.
+ja-n3|現代||現代の生活は便利だ。|Cuộc sống hiện đại thật tiện lợi.
+ja-n3|広告||新聞の広告を見た。|Tôi đã xem quảng cáo trên báo.
+ja-n3|注文||コーヒーを二つ注文した。|Tôi đã gọi món hai cà phê.
+ja-n3|舞台||彼女は舞台で歌った。|Cô ấy đã hát trên sân khấu.
+ja-n3|同僚||同僚と昼ご飯を食べる。|Ăn trưa với đồng nghiệp.
+ja-n3|収入||今月は収入が少ない。|Tháng này thu nhập ít.
+ja-n3|無駄||時間を無駄にするな。|Đừng lãng phí thời gian.
+ja-n3|名|な|花の名を覚える。|Ghi nhớ tên các loài hoa.|花[はな] の 名[な] を 覚える[おぼえる] 。
+ja-n3|エネルギー||太陽のエネルギーを使う。|Sử dụng năng lượng mặt trời.
+ja-n3|供給||この川は町に水を供給している。|Con sông này cung cấp nước cho thị trấn.
+ja-n3|人類||人類は月へ行った。|Nhân loại đã lên mặt trăng.
+ja-n3|どうしても||どうしても留学したい。|Dù thế nào tôi cũng muốn đi du học.
+ja-n3|最終||最終の電車に間に合った。|Tôi đã kịp chuyến tàu cuối cùng.
+ja-n3|現場||警察が現場を調べている。|Cảnh sát đang điều tra hiện trường.
+ja-n3|地方||この地方は雪が多い。|Địa phương này có nhiều tuyết.
+ja-n3|論文||毎日論文を書いている。|Ngày nào tôi cũng viết luận văn.
+ja-n3|雇う||店でアルバイトを二人雇った。|Cửa tiệm đã thuê hai người làm thêm.
+ja-n3|ヨーロッパ||夏休みにヨーロッパを旅行した。|Nghỉ hè tôi đã du lịch châu Âu.
+ja-n3|禁止||ここは駐車禁止です。|Ở đây cấm đỗ xe.
+ja-n3|当たる||ボールが頭に当たった。|Quả bóng trúng đầu tôi.
+ja-n3|付ける|つける|かばんに名札を付ける。|Gắn thẻ tên vào cặp.
+ja-n3|至る||この道は駅に至る。|Con đường này dẫn đến nhà ga.
+ja-n3|直ちに||直ちに病院へ行きなさい。|Hãy đến bệnh viện ngay lập tức.
+ja-n3|今回||今回の試験は難しかった。|Kỳ thi lần này khó.
+ja-n3|微笑む||彼女は私に微笑んだ。|Cô ấy mỉm cười với tôi.
+ja-n3|予報||予報では明日は雪だ。|Theo dự báo thì mai có tuyết.
+ja-n3|けち||彼はお金持ちなのにけちだ。|Anh ta giàu mà keo kiệt.
+ja-n3|噂||彼の噂を聞いた。|Tôi đã nghe tin đồn về anh ấy.
+ja-n3|調査||警察は事件を調査している。|Cảnh sát đang điều tra vụ án.
+ja-n3|去る||彼は何も言わずに去った。|Anh ấy rời khỏi mà không nói gì.
+ja-n3|役割||父親の役割は大切だ。|Vai trò của người cha rất quan trọng.
+ja-n3|質||この紙は質がいい。|Giấy này chất lượng tốt.|この 紙[かみ] は 質[しつ] が いい 。
+ja-n3|振る||彼は笑って手を振った。|Anh ấy cười và vẫy tay.
+ja-n3|教科書||教科書を家に忘れた。|Tôi để quên sách giáo khoa ở nhà.
+ja-n3|当時||当時、私はまだ学生だった。|Lúc đó tôi vẫn còn là sinh viên.
+ja-n3|拡大||写真を拡大して見る。|Phóng to bức ảnh để xem.
+ja-n3|全国||全国から人が集まった。|Người từ toàn quốc đã tụ về.
+ja-n3|作品||この作品は有名だ。|Tác phẩm này nổi tiếng.
+ja-n3|者|もの|私は田中という者です。|Tôi là người tên Tanaka.|私[わたし] は 田中[たなか] と いう 者[もの] です 。
+ja-n3|贈る||母の誕生日に花を贈った。|Tôi tặng hoa nhân sinh nhật mẹ.
+ja-n3|勢い||水が勢いよく出た。|Nước phun ra với sức mạnh lớn.
+ja-n3|支える||家族がいつも私を支えてくれる。|Gia đình luôn ủng hộ tôi.
+ja-n3|張る||公園にテントを張る。|Căng lều trong công viên.
+ja-n3|たまたま||駅でたまたま先生に会った。|Tôi ngẫu nhiên gặp thầy ở ga.
+ja-n3|突然||突然電気が消えた。|Đột nhiên đèn tắt.
+ja-n3|哲学||兄は大学で哲学を学んだ。|Anh tôi học triết học ở đại học.
+ja-n3|効く||この薬は風邪によく効く。|Thuốc này rất có hiệu quả với cảm cúm.
+ja-n3|賛成||私はあなたの意見に賛成だ。|Tôi tán thành ý kiến của bạn.
+ja-n3|試す||新しい方法を試す。|Thử phương pháp mới.
+ja-n3|実際||実際に見ると、とても大きい。|Nhìn thực tế thì rất to.
+ja-n3|たびたび||彼はたびたび日本へ行く。|Anh ấy thường đi Nhật.
+ja-n3|睡眠||睡眠が足りないと疲れる。|Thiếu giấc ngủ thì mệt.
+ja-n3|営業||この店は十時から営業する。|Cửa tiệm này kinh doanh từ mười giờ.
+ja-n3|農業||村の人は農業をしている。|Dân làng làm nông nghiệp.
+ja-n3|ハンサム||彼は背が高くてハンサムだ。|Anh ấy cao và đẹp trai.
+ja-n3|発見||新しい星を発見した。|Đã phát hiện một ngôi sao mới.
+ja-n3|精神||彼は精神が強い。|Anh ấy có tinh thần vững.
+ja-n3|分ける||ケーキを五つに分ける。|Chia bánh ra làm năm.
+ja-n3|可愛らしい||可愛らしい女の子が歌っている。|Một bé gái đáng yêu đang hát.
+ja-n3|費用||旅行の費用は高い。|Chi phí đi du lịch cao.
+ja-n3|一時|いちじ|雨で試合を一時止めた。|Vì mưa nên trận đấu tạm thời dừng.|雨[あめ] で 試合[しあい] を 一時[いちじ] 止めた[とめた] 。
+ja-n3|集中||勉強に集中しなさい。|Hãy tập trung vào việc học.
+ja-n3|お目に掛かる||明日先生にお目に掛かる。|Ngày mai tôi được gặp thầy.|明日[あした] 先生[せんせい] に お目に掛かる[おめにかかる] 。
+ja-n3|ボート||湖でボートに乗った。|Tôi đã đi thuyền nhỏ trên hồ.
+ja-n3|乗せる||子供を車に乗せる。|Cho trẻ lên xe.
+ja-n3|知識||本から知識を得る。|Thu được tri thức từ sách.
+ja-n3|売れる||この本はよく売れる。|Quyển sách này bán chạy.
+ja-n3|霧||霧で前が見えない。|Sương mù nên không thấy phía trước.
+ja-n3|才能||彼女は音楽の才能がある。|Cô ấy có tài năng âm nhạc.
+ja-n3|付き合い||彼とは長い付き合いだ。|Tôi có quan hệ lâu năm với anh ấy.
+ja-n3|思想||この本は彼の思想を伝える。|Quyển sách này truyền đạt tư tưởng của ông.
+ja-n3|認める||彼は自分の間違いを認めた。|Anh ấy đã thừa nhận lỗi của mình.
+ja-n3|予測||将来を予測するのは難しい。|Dự đoán tương lai là việc khó.
+ja-n3|昨|さく|昨年日本へ行った。|Năm vừa qua tôi đã đi Nhật.|昨[さく] 年[ねん] 日本[にほん] へ 行った[いった] 。
+ja-n3|議長||議長が会議を始めた。|Chủ tọa bắt đầu cuộc họp.
+ja-n3|個人||個人の意見を大切にする。|Coi trọng ý kiến cá nhân.
+ja-n3|住民||町の住民が集まった。|Cư dân thị trấn đã tụ họp.
+ja-n3|与える||子供に本を与える。|Ban cho con quyển sách.
+ja-n3|戻す||本を棚に戻してください。|Hãy trả lại sách về kệ.
+ja-n3|体温||毎朝体温を計る。|Mỗi sáng tôi đo nhiệt độ cơ thể.
+ja-n3|経由||大阪経由で東京へ行く。|Đi Tokyo qua ngả Osaka.|大阪[おおさか] 経由[けいゆ] で 東京[とうきょう] へ 行く[いく] 。
+ja-n3|迷子||弟が駅で迷子になった。|Em trai tôi thành trẻ lạc ở nhà ga.
+ja-n3|最高||今日は最高の天気だ。|Hôm nay thời tiết tuyệt nhất.
+ja-n3|交換||彼と電話番号を交換した。|Tôi đã trao đổi số điện thoại với anh ấy.
+ja-n3|首相||首相がテレビで話した。|Thủ tướng đã nói trên tivi.
+ja-n3|責任||これは私の責任です。|Đây là trách nhiệm của tôi.
+ja-n3|障害||その計画には障害が多い。|Kế hoạch đó có nhiều trở ngại.
+ja-n3|具体||具体的に話してください。|Hãy nói cụ thể.|具体[ぐたい] 的[てき] に 話してください[はなしてください] 。
+ja-n3|連想||海と言えば夏を連想する。|Nói đến biển là liên tưởng đến mùa hè.
+ja-n3|牛||牛が草を食べている。|Con bò đang ăn cỏ.
+ja-n3|馬||馬に乗ったことがある。|Tôi đã từng cưỡi con ngựa.
+ja-n3|演技||彼女の演技は素晴らしい。|Diễn xuất của cô ấy tuyệt vời.
+ja-n3|そっと||そっとドアを閉めた。|Tôi nhẹ nhàng đóng cửa.
+ja-n3|怠ける||怠けないで勉強しなさい。|Đừng lười biếng, hãy học đi.
+ja-n3|節|ふし|この歌は節がきれいだ。|Bài hát này giai điệu đẹp.|この 歌[うた] は 節[ふし] が きれい だ 。
+ja-n3|芽||春になって木の芽が出た。|Xuân đến, mầm cây nhú ra.|春[はる] に なって 木[き] の 芽[め] が 出た[でた] 。
+ja-n3|札|さつ|財布に札が三枚ある。|Trong ví có ba tờ tiền.|財布[さいふ] に 札[さつ] が 三[さん] 枚[まい] ある 。
+ja-n3|章||この本は十の章がある。|Quyển sách này có mười chương.|この 本[ほん] は 十[じゅう] の 章[しょう] が ある 。
+ja-n3|角|つの|牛には角がある。|Con bò có cái sừng.|牛[うし] に は 角[つの] が ある 。
+ja-n3|仲間||彼は仕事の仲間だ。|Anh ấy là bạn bè cùng làm việc.
+ja-n3|本物||これは本物のダイヤだ。|Đây là kim cương thật, đồ thật đấy.
+ja-n3|トン||この石は二トンある。|Tảng đá này nặng hai tấn.|この 石[いし] は 二[に] トン ある 。
+ja-n3|約||駅まで約十分かかる。|Đến ga mất khoảng mười phút.|駅[えき] まで 約[やく] 十[じゅっ] 分[ぷん] かかる 。
+ja-n3|達する||人口が百万に達した。|Dân số đã đạt đến một triệu.
+ja-n3|区別||この二つの区別は難しい。|Phân biệt hai cái này khó.
+ja-n3|能||能ある人は静かだ。|Người có năng lực thì trầm lặng.|能[のう] ある 人[ひと] は 静か[しずか] だ 。
+ja-n3|毒||この花には毒がある。|Loài hoa này có chất độc.
+ja-n3|秒||一分は六十秒だ。|Một phút có sáu mươi giây.|一[いっ] 分[ぷん] は 六十[ろくじゅう] 秒[びょう] だ 。
+ja-n3|正|せい|正の数と負の数がある。|Có số chính (dương) và số âm.|正[せい] の 数[すう] と 負[ふ] の 数[すう] が ある 。
+zh-4|减||十减三等于七。|Mười trừ ba bằng bảy.
+zh-4|乱||他的房间很乱。|Phòng anh ấy rất lộn xộn.
+zh-4|喊||外面有人喊你。|Bên ngoài có người gọi bạn.
+zh-4|家庭||他的家庭很幸福。|Gia đình anh ấy rất hạnh phúc.
+zh-4|规定||这是学校的规定。|Đây là quy định của trường.
+zh-4|已||时间已到。|Thời gian đã đến.|时间[shíjiān] 已[yǐ] 到[dào] 。
+zh-4|郊区||我家住在郊区。|Nhà tôi ở ngoại ô.
+zh-4|整个||他整个晚上都没睡。|Cả đêm anh ấy không ngủ.
+zh-4|暂停||比赛暂停十分钟。|Trận đấu tạm dừng mười phút.
+zh-4|不断||他不断地练习。|Anh ấy luyện tập không ngừng.
+zh-4|演员||她是一个有名的演员。|Cô ấy là một diễn viên nổi tiếng.
+zh-4|赶||我要赶八点的火车。|Tôi phải đuổi kịp chuyến tàu tám giờ.
+zh-4|交通||这里的交通很方便。|Giao thông ở đây rất thuận tiện.
+zh-4|提供||宾馆提供早饭。|Khách sạn cung cấp bữa sáng.
+zh-4|背|bēi|他背着一个书包。|Cậu ấy đeo một cái cặp sách.|他[tā] 背[bēi] 着[zhe] 一[yí] 个[gè] 书包[shūbāo] 。
+zh-4|详细||请你说得详细一点儿。|Bạn hãy nói chi tiết hơn một chút.
+zh-4|儿童||这本书适合儿童看。|Quyển sách này hợp cho nhi đồng đọc.
+zh-4|耐心||老师对学生很有耐心。|Thầy rất kiên nhẫn với học sinh.
+zh-4|者||他是一位爱好音乐者。|Anh ấy là một người yêu âm nhạc.|他[tā] 是[shì] 一[yí] 位[wèi] 爱好[àihào] 音乐[yīnyuè] 者[zhě] 。
+zh-4|并||他会唱歌，并会跳舞。|Anh ấy biết hát và biết nhảy.|他[tā] 会[huì] 唱歌[chànggē] ， 并[bìng] 会[huì] 跳舞[tiàowǔ] 。
+zh-4|植物||公园里有很多植物。|Trong công viên có rất nhiều thực vật.
+zh-4|细||她的手很细。|Tay cô ấy rất nhỏ.
+zh-4|粗||这棵树很粗。|Cái cây này rất to.|这[zhè] 棵[kē] 树[shù] 很[hěn] 粗[cū] 。
+zh-4|科技||现在科技发展得很快。|Bây giờ khoa học công nghệ phát triển rất nhanh.
+zh-4|基本||这是最基本的要求。|Đây là yêu cầu cơ bản nhất.
+zh-4|歌声||她的歌声很好听。|Tiếng hát của cô ấy rất hay.
+zh-4|下降||今天的气温下降了。|Nhiệt độ hôm nay đã giảm.
+zh-4|各||各班都有一位老师。|Mỗi lớp đều có một thầy cô.|各[gè] 班[bān] 都[dōu] 有[yǒu] 一[yí] 位[wèi] 老师[lǎoshī] 。
+zh-4|感受||说说你的感受吧。|Hãy nói về cảm nhận của bạn đi.
+zh-4|研究生||我姐姐是研究生。|Chị tôi là học viên cao học.
+zh-4|经历||这是一次难忘的经历。|Đây là một trải nghiệm khó quên.
+zh-4|指||他指着地图问我。|Anh ấy chỉ vào bản đồ hỏi tôi.|他[tā] 指[zhǐ] 着[zhe] 地图[dìtú] 问[wèn] 我[wǒ] 。
+zh-4|心||她的心很好。|Lòng cô ấy rất tốt.|她[tā] 的[de] 心[xīn] 很[hěn] 好[hǎo] 。
+zh-4|路过||我每天都路过那家书店。|Ngày nào tôi cũng đi ngang qua hiệu sách đó.
+zh-4|好好||你要好好学习。|Bạn phải học hành đàng hoàng.|你[nǐ] 要[yào] 好好[hǎohǎo] 学习[xuéxí] 。
+zh-4|专门||这是专门为你做的。|Cái này làm đặc biệt cho bạn.
+zh-4|茶叶||我买了一些茶叶。|Tôi đã mua ít lá trà.
+zh-4|经验||他工作经验很多。|Anh ấy có nhiều kinh nghiệm làm việc.
+zh-4|学费||这个学校的学费很贵。|Học phí trường này rất đắt.
+zh-4|感情||他们的感情很好。|Tình cảm của họ rất tốt.
+zh-4|最终||他最终还是来了。|Cuối cùng anh ấy vẫn đến.
+zh-4|餐厅||这家餐厅的菜很好吃。|Món ăn của nhà hàng này rất ngon.
+zh-4|性格||她的性格很好。|Tính cách cô ấy rất tốt.
+zh-4|重点||这是今天的重点。|Đây là trọng điểm hôm nay.
+zh-4|赢得||他们赢得了比赛。|Họ đã giành được chiến thắng trận đấu.
+zh-4|之后||吃完饭之后，我们去散步。|Sau khi ăn xong, chúng tôi đi dạo.
+zh-4|直接||你可以直接给他打电话。|Bạn có thể gọi trực tiếp cho anh ấy.
+zh-4|全||全班同学都来了。|Toàn bộ học sinh trong lớp đều đến.|全[quán] 班[bān] 同学[tóngxué] 都[dōu] 来[lái] 了[le] 。
+zh-4|地球||我们都住在地球上。|Chúng ta đều sống trên trái đất.
+zh-4|海洋||海洋里有很多动物。|Trong đại dương có rất nhiều động vật.
+zh-4|脾气||他的脾气不太好。|Tính khí anh ấy không tốt lắm.
+zh-4|民族||中国有五十六个民族。|Trung Quốc có năm mươi sáu dân tộc.
+zh-4|停止||雨停止了。|Mưa đã ngừng.
+zh-4|降低||手机的价格降低了。|Giá điện thoại đã giảm.
+zh-4|有效||这种药很有效。|Loại thuốc này rất hữu hiệu.
+zh-4|底||鞋底坏了。|Đáy giày hỏng rồi.|鞋[xié] 底[dǐ] 坏[huài] 了[le] 。
+zh-4|记者||他想当一名记者。|Anh ấy muốn làm phóng viên.
+zh-4|美丽||这个城市很美丽。|Thành phố này rất đẹp.
+zh-4|农村||爷爷住在农村。|Ông sống ở nông thôn.
+zh-4|经济||这个国家的经济很好。|Kinh tế nước này rất tốt.
+zh-4|联系||我们经常联系。|Chúng tôi thường xuyên liên hệ.
+zh-4|证明||你怎么证明？|Bạn chứng minh thế nào?
+zh-4|成为||他成为了一名医生。|Anh ấy đã trở thành bác sĩ.
+zh-4|重视||爸爸很重视我的学习。|Bố rất coi trọng việc học của tôi.
+zh-4|目标||我的目标是学好汉语。|Mục tiêu của tôi là học giỏi tiếng Trung.
+zh-4|积累||工作可以积累经验。|Đi làm có thể tích lũy kinh nghiệm.
+zh-4|正确||你的回答是正确的。|Câu trả lời của bạn là đúng.
+zh-4|少数||只有少数人知道这件事。|Chỉ có thiểu số người biết việc này.
+zh-4|更加||他比以前更加努力了。|Anh ấy càng thêm cố gắng hơn trước.
+zh-4|速度||你开车的速度太快了。|Tốc độ lái xe của bạn quá nhanh.
+zh-4|危险||在路上玩很危险。|Chơi trên đường rất nguy hiểm.
+zh-4|文章||这篇文章写得很好。|Bài văn này viết rất hay.
+zh-4|出现||他突然出现在我面前。|Anh ấy đột nhiên xuất hiện trước mặt tôi.
+zh-4|进行||比赛正在进行。|Trận đấu đang tiến hành.
+zh-4|报名||我想报名参加比赛。|Tôi muốn đăng ký tham gia thi đấu.
+zh-4|项||他完成了一项工作。|Anh ấy đã hoàn thành một hạng mục công việc.|他[tā] 完成[wánchéng] 了[le] 一[yí] 项[xiàng] 工作[gōngzuò] 。
+zh-4|气候||南方的气候很暖和。|Khí hậu miền Nam rất ấm áp.
+zh-4|严格||老师对我们很严格。|Thầy rất nghiêm khắc với chúng tôi.
+zh-4|竞争||这个工作竞争很大。|Công việc này cạnh tranh rất lớn.
+zh-4|警察||有问题可以找警察。|Có vấn đề thì có thể tìm cảnh sát.
+zh-4|城||他住在城里。|Anh ấy sống trong thành phố.|他[tā] 住[zhù] 在[zài] 城[chéng] 里[lǐ] 。
+zh-4|信息||我在网上找到了一些信息。|Tôi tìm được ít thông tin trên mạng.
+zh-4|云||今天天上有很多云。|Hôm nay trên trời có nhiều mây.
+zh-4|艺术||她从小就喜欢艺术。|Cô ấy thích nghệ thuật từ nhỏ.
+zh-4|难忘||那是一个难忘的晚上。|Đó là một buổi tối khó quên.
+zh-4|观众||今天的观众很多。|Khán giả hôm nay rất đông.
+zh-4|举||请举一个例子。|Hãy nêu một ví dụ.
+zh-4|与||我与他是朋友。|Tôi và anh ấy là bạn.
+zh-4|烦||别烦我，我很忙。|Đừng làm phiền tôi, tôi đang bận.
+zh-5|应用||这种技术应用很广泛。|Công nghệ này được ứng dụng rất rộng rãi.
+zh-5|利益||我们要保护大家的利益。|Chúng ta phải bảo vệ lợi ích của mọi người.
+zh-5|需||去国外旅游需办签证。|Đi du lịch nước ngoài cần làm visa.
+zh-5|掌声||观众的掌声很热烈。|Tiếng vỗ tay của khán giả rất nhiệt liệt.
+zh-5|样式||这件衣服的样式很新。|Kiểu dáng chiếc áo này rất mới.
+zh-5|删||我把照片删了。|Tôi đã xóa tấm ảnh rồi.
+zh-5|妇女||这位妇女带着两个孩子。|Người phụ nữ này dẫn theo hai đứa trẻ.
+zh-5|合同||我们已经签了合同。|Chúng tôi đã ký hợp đồng rồi.
+zh-5|签||请在这里签名字。|Xin ký tên ở đây.|请[qǐng] 在[zài] 这里[zhèlǐ] 签[qiān] 名字[míngzi] 。
+zh-5|持续||大雨持续了三天。|Mưa to kéo dài ba ngày.
+zh-5|凭借||他凭借努力取得了成功。|Anh ấy thành công nhờ nỗ lực.
+zh-5|出色||她的表演非常出色。|Màn biểu diễn của cô ấy vô cùng xuất sắc.
+zh-5|亲||他是我的亲哥哥。|Anh ấy là anh ruột của tôi.
+zh-5|硬||这张床太硬了。|Cái giường này cứng quá.
+zh-5|产||这里产茶叶。|Nơi này sản xuất lá trà.
+zh-5|粮食||不要浪费粮食。|Đừng lãng phí lương thực.
+zh-5|连续||他连续工作了十个小时。|Anh ấy làm việc liên tục mười tiếng.
+zh-5|明显||他的汉语有了明显的提高。|Tiếng Trung của anh ấy tiến bộ rõ rệt.
+zh-5|长期||长期熬夜对身体不好。|Thức khuya dài hạn không tốt cho sức khỏe.
+zh-5|天空||天空中有很多星星。|Trên bầu trời có rất nhiều ngôi sao.
+zh-5|人工||这是一个人工湖。|Đây là hồ nhân tạo.
+zh-5|物品||请带好自己的物品。|Xin mang theo đầy đủ vật phẩm của mình.
+zh-5|随||孩子随父母去旅行了。|Đứa trẻ đi du lịch theo bố mẹ.
+zh-5|过分||你这样说太过分了。|Bạn nói thế thì quá đáng quá.
+ja-n3|主に||客は主に学生だ。|Khách chủ yếu là sinh viên.|客[きゃく] は 主に[おもに] 学生[がくせい] だ 。
+ja-n3|対する||質問に対する答えを書く。|Viết câu trả lời đối với câu hỏi.|質問[しつもん] に 対する[たいする] 答え[こたえ] を 書く[かく] 。
+zh-4|日常||这些都是日常用的东西。|Đây đều là đồ dùng hằng ngày.|这些[zhèxiē] 都[dōu] 是[shì] 日常[rìcháng] 用[yòng] 的[de] 东西[dōngxi] 。
+zh-4|身||她买了一身新衣服。|Cô ấy mua một bộ quần áo mới.|她[tā] 买[mǎi] 了[le] 一[yì] 身[shēn] 新[xīn] 衣服[yīfu] 。
+zh-4|感||我感到很高兴。|Tôi cảm thấy rất vui.|我[wǒ] 感[gǎn] 到[dào] 很[hěn] 高兴[gāoxìng] 。
+zh-4|通||这条路不通。|Con đường này không thông.|这[zhè] 条[tiáo] 路[lù] 不[bù] 通[tōng] 。
+zh-4|现有||公司现有一百个人。|Công ty hiện có một trăm người.|公司[gōngsī] 现有[xiànyǒu] 一[yì] 百[bǎi] 个[gè] 人[rén] 。
+zh-4|缺点||每个人都有缺点。|Ai cũng có khuyết điểm.|每[měi] 个[gè] 人[rén] 都[dōu] 有[yǒu] 缺点[quēdiǎn] 。

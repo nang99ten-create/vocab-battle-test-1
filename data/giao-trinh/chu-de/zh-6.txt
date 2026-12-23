@@ -25,9 +25,9 @@
 混合	hùnhé	hỗn hợp
 小麦	xiǎomài	lúa mì
 花生	huāshēng	lạc, đậu phộng
-融合	rónghé	dung hợp
+融合	rónghé	hòa hợp, hòa trộn		DK6v
 酒精	jiǔjīng	cồn
-筹备	chóubèi	trù bị
+筹备	chóubèi	chuẩn bị, trù bị		Af7o
 消耗	xiāohào	tiêu hao
 气味	qìwèi	mùi
 结实	jiēshi	chắc chắn, bền
@@ -62,14 +62,14 @@
 公告	gōnggào	thông cáo
 周期	zhōuqī	chu kỳ
 当天	dàngtiān	ngày hôm đó
-以往	yǐwǎng	dĩ vãng, trước kia
+以往	yǐwǎng	trước kia, trước đây		OqxA
 日益	rìyì	ngày càng
 时光	shíguāng	thời gian, năm tháng
 一辈子	yíbèizi	cả đời người
 凌晨	língchén	rạng sáng
 日前	rìqián	mấy hôm trước
 时机	shíjī	thời cơ
-后期	hòuqī	hậu kỳ
+后期	hòuqī	giai đoạn sau, hậu kỳ		dnsl
 起点	qǐdiǎn	điểm xuất phát
 一时	yìshí	một lúc, nhất thời
 期限	qīxiàn	thời hạn
@@ -139,7 +139,7 @@
 造型	zàoxíng	tạo hình
 热门	rèmén	hot, được ưa chuộng
 图案	tú’àn	hoa văn, họa tiết
-部位	bùwèi	bộ vị, vị trí
+部位	bùwèi	bộ phận (cơ thể), vị trí		ru9s
 模样	múyàng	dáng dấp
 布	bù	vải
 线	xiàn	sợi, tuyến
@@ -344,7 +344,7 @@
 监督	jiāndū	giám sát
 许可	xǔkě	cho phép, giấy phép
 划分	huàfēn	phân chia
-公正	gōngzhèng	công chính
+公正	gōngzhèng	công bằng, chính trực		y9j4
 优先	yōuxiān	ưu tiên
 承诺	chéngnuò	cam kết
 认定	rèndìng	nhận định
@@ -425,15 +425,15 @@
 此刻	cǐkè	giờ phút này
 过后	guòhòu	sau đó, qua rồi
 岁月	suìyuè	tháng năm
-中旬	zhōngxún	trung tuần
+中旬	zhōngxún	giữa tháng, trung tuần		3DM8
 深夜	shēnyè	đêm khuya
-前期	qiánqī	tiền kỳ
+前期	qiánqī	giai đoạn đầu, tiền kỳ		VNHq
 事后	shìhòu	sau việc, sau đó
 常年	chángnián	quanh năm
 日夜	rìyè	ngày đêm
 片刻	piànkè	chốc lát
 时速	shísù	vận tốc giờ
-下旬	xiàxún	hạ tuần
+下旬	xiàxún	cuối tháng, hạ tuần		B0kd
 后人	hòurén	người đời sau
 往年	wǎngnián	những năm trước
 听觉	tīngjué	thính giác
@@ -442,7 +442,7 @@
 寒冬	hándōng	mùa đông giá rét
 钟头	zhōngtóu	tiếng đồng hồ
 味觉	wèijué	vị giác
-上旬	shàngxún	thượng tuần
+上旬	shàngxún	đầu tháng, thượng tuần		KzK8
 # Bài 23: Cơ thể và sức khỏe (3)
 免疫	miǎnyì	miễn dịch
 按摩	ànmó	mát xa
@@ -490,7 +490,7 @@
 当下	dāngxià	lúc này, trước mắt
 不时	bùshí	thỉnh thoảng
 # Bài 25: Tính cách và con người (1)
-人士	rénshì	nhân sĩ
+人士	rénshì	nhân sĩ, người trong giới		CEq2
 坚决	jiānjué	kiên quyết
 老实	lǎoshi	thật thà
 活跃	huóyuè	sôi nổi
@@ -562,7 +562,7 @@
 港口	gǎngkǒu	bến cảng
 热点	rèdiǎn	điểm nóng
 角落	jiǎoluò	góc, xó
-地域	dìyù	địa vực
+地域	dìyù	vùng, khu vực		6MQ_
 内外	nèiwài	trong ngoài
 大都	dàdū	đều, phần lớn	大督
 海域	hǎiyù	hải vực
@@ -575,14 +575,14 @@
 村庄	cūnzhuāng	thôn trang
 重心	zhòngxīn	trọng tâm
 州	zhōu	bang, châu
-方位	fāngwèi	phương vị
+方位	fāngwèi	phương hướng, vị trí		QB47
 # Bài 29: Hợp tác và quan hệ (3)
 对立	duìlì	đối lập
 认同	rèntóng	đồng tình, công nhận
 确立	quèlì	xác lập
 修复	xiūfù	sửa chữa, phục hồi
 占据	zhànjù	chiếm giữ
-职责	zhízé	chức trách
+职责	zhízé	trách nhiệm, chức trách		DyPR
 激励	jīlì	khích lệ, khuyến khích
 树立	shùlì	xây dựng, nêu (gương)
 征求	zhēngqiú	trưng cầu, hỏi (ý kiến)
@@ -620,7 +620,7 @@
 方言	fāngyán	tiếng địa phương
 # Bài 31: Tính chất và trạng thái (1)
 好不	hǎobù	biết bao, vô cùng
-特定	tèdìng	đặc định
+特定	tèdìng	riêng, cụ thể, nhất định		8cKi
 就算	jiùsuàn	cho dù là
 素质	sùzhì	tố chất
 人为	rénwéi	do con người
@@ -666,7 +666,7 @@
 调节	tiáojié	điều tiết
 启动	qǐdòng	khởi động
 转换	zhuǎnhuàn	chuyển đổi
-发育	fāyù	phát dục, lớn lên
+发育	fāyù	phát triển (cơ thể), lớn lên		ksFe
 当今	dāngjīn	hiện nay, đương thời
 优化	yōuhuà	tối ưu hóa
 打造	dǎzào	xây dựng, rèn
@@ -690,7 +690,7 @@
 势力	shìlì	thế lực
 动力	dònglì	động lực
 机制	jīzhì	cơ chế
-动态	dòngtài	động thái
+动态	dòngtài	tình hình diễn biến, động thái		gDFc
 目录	mùlù	mục lục
 通讯	tōngxùn	thông tin liên lạc
 装备	zhuāngbèi	trang bị
@@ -865,12 +865,12 @@
 人家	rénjia	người ta
 联合国	Liánhéguó	Liên Hợp Quốc
 荣誉	róngyù	vinh dự
-文物	wénwù	văn vật
+文物	wénwù	cổ vật, di vật văn hóa		mIEP
 遗产	yíchǎn	di sản
 仪式	yíshì	nghi thức
 贫困	pínkùn	nghèo khó
 灾害	zāihài	thiên tai
-遗址	yízhǐ	di chỉ
+遗址	yízhǐ	di tích, di chỉ		aAcA
 截至	jiézhì	tính đến (thời điểm)
 祖先	zǔxiān	tổ tiên
 考古	kǎogǔ	khảo cổ
@@ -988,7 +988,7 @@
 听取	tīngqǔ	lắng nghe (ý kiến)
 交谈	jiāotán	trò chuyện
 描绘	miáohuì	phác họa, khắc họa
-内涵	nèihán	nội hàm
+内涵	nèihán	nội dung bên trong, chiều sâu		0X8H
 追究	zhuījiū	truy cứu
 亲密	qīnmì	thân mật
 言语	yányǔ	lời nói
@@ -1021,7 +1021,7 @@
 投票	tóupiào	bỏ phiếu
 除非	chúfēi	trừ phi
 正义	zhèngyì	chính nghĩa
-法规	fǎguī	pháp quy
+法规	fǎguī	quy định pháp luật		mDqu
 暴力	bàolì	bạo lực
 将军	jiāngjūn	tướng quân
 当选	dāngxuǎn	trúng cử
@@ -1066,7 +1066,7 @@
 姨	yí	dì
 小偷儿	xiǎotōur	kẻ trộm
 # Bài 53: Suy nghĩ và ý kiến (2)
-决策	juécè	quyết sách
+决策	juécè	ra quyết định, quyết sách		f_0n
 手法	shǒufǎ	thủ pháp
 动机	dòngjī	động cơ (lý do)
 理念	lǐniàn	triết lý, quan niệm
@@ -1079,7 +1079,7 @@
 识别	shíbié	nhận dạng
 区分	qūfēn	phân biệt
 课题	kètí	đề tài nghiên cứu
-策略	cèlüè	sách lược
+策略	cèlüè	chiến lược, sách lược		ufw0
 例外	lìwài	ngoại lệ
 不顾	búgù	bất chấp
 信念	xìnniàn	niềm tin
@@ -1096,7 +1096,7 @@
 漫长	màncháng	dài đằng đẵng
 精确	jīngquè	chính xác, chuẩn
 庞大	pángdà	khổng lồ
-健全	jiànquán	kiện toàn
+健全	jiànquán	đầy đủ, hoàn thiện		7IUt
 切实	qièshí	thiết thực
 力度	lìdù	lực, độ mạnh
 一流	yīliú	hạng nhất
@@ -1147,7 +1147,7 @@
 步骤	bùzhòu	các bước
 细胞	xìbāo	tế bào
 专利	zhuānlì	bằng sáng chế
-层次	céngcì	tầng thứ
+层次	céngcì	tầng bậc, cấp độ		rc5W
 进化	jìnhuà	tiến hóa
 制	zhì	chế, làm
 轨道	guǐdào	quỹ đạo
@@ -1182,7 +1182,7 @@
 # Bài 58: Tính cách và con người (2)
 困扰	kùnrǎo	làm khó, vướng mắc
 精心	jīngxīn	dốc lòng, tỉ mỉ
-诚信	chéngxìn	thành tín
+诚信	chéngxìn	giữ chữ tín, trung thực		s7V3
 圆满	yuánmǎn	viên mãn
 气质	qìzhì	khí chất
 巧妙	qiǎomiào	khéo léo
@@ -1398,7 +1398,7 @@
 电饭锅	diànfànguō	nồi cơm điện
 # Bài 68: Di chuyển và vận động (2)
 出场	chūchǎng	ra sân, xuất hiện
-传承	chuánchéng	truyền thừa
+传承	chuánchéng	kế thừa và truyền lại		PQF6
 出入	chūrù	ra vào
 落地	luòdì	chạm đất
 来往	láiwǎng	đi lại, giao thiệp
@@ -1431,7 +1431,7 @@
 液体	yètǐ	chất lỏng
 建筑物	jiànzhùwù	công trình kiến trúc
 障碍	zhàng’ài	chướng ngại
-气体	qìtǐ	khí thể
+气体	qìtǐ	chất khí		TX6Y
 类别	lèibié	loại, hạng
 消防	xiāofáng	phòng cháy chữa cháy
 天然气	tiānránqì	khí tự nhiên
@@ -1707,7 +1707,7 @@
 稿子	gǎozi	bản thảo
 保修	bǎoxiū	bảo hành
 误	wù	lầm, lỡ
-启事	qǐshì	thông báo tìm
+启事	qǐshì	thông báo (tìm người, tuyển người)		4Fq_
 尺	chǐ	thước, xích
 # Bài 83: Xã hội và văn hóa (2)
 悲剧	bēijù	bi kịch
@@ -1762,7 +1762,7 @@
 撤销	chèxiāo	hủy bỏ, thu hồi
 自杀	zìshā	tự sát
 惩罚	chéngfá	trừng phạt
-财务	cáiwù	tài vụ
+财务	cáiwù	tài chính, tài vụ		gL6m
 公安	gōng’ān	công an
 举动	jǔdòng	cử động, hành động
 大臣	dàchén	đại thần

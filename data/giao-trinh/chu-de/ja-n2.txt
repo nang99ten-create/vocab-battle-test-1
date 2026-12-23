@@ -29,7 +29,7 @@
 工夫	くふう	tìm tòi, sáng kiến
 助かる	たすかる	được cứu, đỡ quá
 知人	ちじん	người quen biết
-懐かしい	なつかしい	đáng nhớ, hoài niệm
+懐かしい	なつかしい	nhớ (chuyện xưa), thân thương		e56S
 夫妻	ふさい	hai vợ chồng
 先祖	せんぞ	tổ tiên
 王女	おうじょ	công chúa
@@ -130,13 +130,13 @@
 上級	じょうきゅう	cấp cao, trình độ cao
 予備	よび	dự bị
 実習	じっしゅう	thực tập
-高等	こうとう	cao đẳng, bậc cao
+高等	こうとう	bậc cao, cao cấp		PZ0h
 幼稚園	ようちえん	trường mẫu giáo
 スクール		trường, lớp học
 弟子	でし	đệ tử, học trò
 学科	がっか	môn học, ngành
 # Bài 8: Đi lại và du lịch (1)
-停止	ていし	đình chỉ
+停止	ていし	dừng, ngừng		tb8e
 関西	かんさい	vùng Kansai
 輸送	ゆそう	vận tải
 出張	しゅっちょう	đi công tác
@@ -170,7 +170,7 @@
 ボーナス		tiền thưởng
 賞金	しょうきん	tiền thưởng (giải)
 給与	きゅうよ	tiền lương (trang trọng)
-私立	しりつ	tư lập
+私立	しりつ	tư thục, dân lập		_yEl
 定価	ていか	giá niêm yết
 為替	かわせ	hối đoái
 名刺	めいし	danh thiếp
@@ -376,7 +376,7 @@
 役者	やくしゃ	diễn viên
 傑作	けっさく	kiệt tác
 執筆	しっぴつ	chấp bút
-文献	ぶんけん	văn hiến, tài liệu
+文献	ぶんけん	tài liệu tham khảo, văn hiến		dCnF
 図鑑	ずかん	sách tranh tra cứu
 # Bài 20: Trường học và học tập (2)
 学年	がくねん	năm học, khối lớp
@@ -452,7 +452,7 @@
 中指	なかゆび	ngón giữa
 不規則	ふきそく	bất quy tắc
 めまい		chóng mặt
-短所	たんしょ	sở đoản
+短所	たんしょ	khuyết điểm, sở đoản		NLS9
 小指	こゆび	ngón út
 まぶた		mí mắt
 かゆい		ngứa
@@ -535,7 +535,7 @@
 普及	ふきゅう	phổ cập
 全力	ぜんりょく	toàn lực
 過程	かてい	quá trình
-実用	じつよう	thực dụng
+実用	じつよう	thiết thực, dùng được thực tế		kLI4
 電波	でんぱ	sóng điện từ
 無限	むげん	vô hạn
 # Bài 28: Hợp tác và quan hệ (1)
@@ -545,7 +545,7 @@
 成立	せいりつ	được thành lập
 統一	とういつ	thống nhất
 相互	そうご	tương hỗ, lẫn nhau
-継続	けいぞく	kế tục, tiếp tục
+継続	けいぞく	tiếp tục, kéo dài		5nGH
 実力	じつりょく	thực lực
 ついで		tiện thể
 透明	とうめい	trong suốt
@@ -649,10 +649,10 @@
 湿気	しっけ	hơi ẩm
 海水浴	かいすいよく	tắm biển
 # Bài 33: Tính chất và trạng thái (1)
-特定	とくてい	đặc định, xác định
+特定	とくてい	nhất định, cụ thể		bydA
 バランス		cân bằng
 直前	ちょくぜん	ngay trước khi
-特殊	とくしゅ	đặc thù
+特殊	とくしゅ	đặc biệt, đặc thù		M_GB
 少なくとも	すくなくとも	ít nhất
 スマート		thon thả, thông minh
 地味	じみ	giản dị, mờ nhạt
@@ -1125,13 +1125,13 @@
 発射	はっしゃ	phóng, bắn ra
 民間	みんかん	dân gian, tư nhân
 警備	けいび	canh gác, an ninh
-国立	こくりつ	quốc lập
+国立	こくりつ	quốc gia, do nhà nước lập		nwHs
 宣伝	せんでん	tuyên truyền, quảng bá
 対立	たいりつ	đối lập
 動作	どうさ	động tác
 連合	れんごう	liên hợp, liên minh
 自治	じち	tự trị
-政党	せいとう	chính đảng
+政党	せいとう	đảng phái chính trị		TbfF
 行方	ゆくえ	tung tích
 法則	ほうそく	quy luật
 日程	にってい	lịch trình
@@ -1139,7 +1139,7 @@
 侵入	しんにゅう	xâm nhập
 それなら		nếu vậy thì
 伝わる	つたわる	được truyền lại
-公正	こうせい	công chính
+公正	こうせい	công bằng, chính đáng		y9j4
 # Bài 57: Tính chất và trạng thái (2)
 巡る	めぐる	đi vòng quanh, xoay quanh
 すっきり		gọn gàng, nhẹ nhõm
@@ -1319,7 +1319,7 @@
 全集	ぜんしゅう	toàn tập
 造船	ぞうせん	đóng tàu
 重役	じゅうやく	ủy viên ban giám đốc
-県庁	けんちょう	tòa thị chính tỉnh
+県庁	けんちょう	trụ sở tỉnh		TGDj
 映す	うつす	chiếu, phản chiếu
 目上	めうえ	cấp trên
 打合せ	うちあわせ	buổi họp trao đổi trước
@@ -1703,7 +1703,7 @@
 過半数	かはんすう	quá bán
 巡査	じゅんさ	cảnh sát tuần tra
 攻める	せめる	tấn công (địch)
-公害	こうがい	ô nhiễm công nghiệp
+公害	こうがい	ô nhiễm môi trường		rbzo
 当番	とうばん	phiên trực
 斬る	きる	chém
 鉄砲	てっぽう	súng (cách gọi cũ)

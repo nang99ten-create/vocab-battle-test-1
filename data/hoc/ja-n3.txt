@@ -86,7 +86,7 @@
 家具	かぐ	đồ nội thất
 ベンチ		ghế dài
 流す	ながす	làm chảy, xả
-表	ひょう	bảng, bề mặt
+表	ひょう	bảng, bảng biểu		_ad5
 テント		cái lều
 毛布	もうふ	cái chăn
 金庫	きんこ	két sắt
@@ -296,7 +296,7 @@
 費用	ひよう	chi phí
 現金	げんきん	tiền mặt
 会計	かいけい	kế toán, thanh toán
-冒険	ぼうけん	mạo hiểm
+冒険	ぼうけん	phiêu lưu, mạo hiểm		_jq7
 需要	じゅよう	nhu cầu
 配達	はいたつ	giao hàng
 金額	きんがく	số tiền
@@ -332,8 +332,8 @@
 学問	がくもん	học thuật
 級	きゅう	cấp, hạng
 上等	じょうとう	cao cấp
-名人	めいじん	danh nhân, bậc thầy
-語学	ごがく	ngôn ngữ học, học ngoại ngữ
+名人	めいじん	bậc thầy, cao thủ		CdXH
+語学	ごがく	việc học ngoại ngữ		DYiw
 専攻	せんこう	chuyên ngành
 暗記	あんき	học thuộc lòng
 黒板	こくばん	bảng đen
@@ -530,7 +530,7 @@
 過去	かこ	quá khứ
 事件	じけん	vụ án, sự kiện
 最終	さいしゅう	cuối cùng, sau chót
-年間	ねんかん	suốt năm, thời gian năm
+年間	ねんかん	trong một năm, hằng năm		ykH9
 当時	とうじ	lúc đó, thời đó
 期間	きかん	thời kỳ, khoảng thời gian
 記録	きろく	ghi chép, kỷ lục
@@ -607,7 +607,7 @@
 限界	げんかい	giới hạn, hạn chế
 回り	まわり	vòng quanh
 # Chương 13: Thời tiết, bốn mùa (1)
-で		xuất thân, lượng ra
+出	で	xuất thân, sự ra		b3Ar
 地球	ちきゅう	trái đất
 流れ	ながれ	dòng chảy
 自然	しぜん	thiên nhiên
@@ -658,8 +658,8 @@
 位置	いち	vị trí
 現場	げんば	hiện trường
 県	けん	tỉnh (của Nhật)
-権利	けんり	quyền lợi
-中央	ちゅうおう	trung ương
+権利	けんり	quyền, quyền lợi		JS4Z
+中央	ちゅうおう	trung tâm, chính giữa		ZK0c
 左右	さゆう	trái phải
 辺り	あたり	vùng xung quanh
 場	ば	nơi, tình huống
@@ -711,7 +711,7 @@
 芸術	げいじゅつ	nghệ thuật
 演奏	えんそう	biểu diễn nhạc
 読書	どくしょ	đọc sách
-俳優	はいゆう	nam diễn viên
+俳優	はいゆう	diễn viên		wuqa
 演技	えんぎ	diễn xuất
 # Chương 15: Phim, nhạc, sách (2)
 光景	こうけい	quang cảnh
@@ -956,7 +956,7 @@
 根	ね	rễ, gốc
 虎	とら	con hổ
 菌	きん	vi khuẩn
-梅	うめ	quả mơ
+梅	うめ	cây mơ, quả mơ		Ud2t
 巣	す	cái tổ
 芽	め	mầm, chồi
 象	ぞう	con voi
@@ -1547,7 +1547,7 @@
 僅か	わずか	chỉ một chút
 少しも	すこしも	không hề
 直	じき	sắp, chẳng mấy chốc
-直に	じかに	ngay, trực tiếp
+直に	じかに	trực tiếp		tdQz
 それと		và, với lại
 近頃	ちかごろ	dạo gần đây
 たびたび		thường, nhiều lần
@@ -1612,7 +1612,7 @@
 役	やく	vai trò, chức vụ
 請求	せいきゅう	yêu cầu thanh toán
 印刷	いんさつ	in ấn
-成績	せいせき	thành tích
+成績	せいせき	kết quả học tập, thành tích		bC-1
 騒音	そうおん	tiếng ồn
 酸素	さんそ	khí oxy
 誤り	あやまり	lỗi sai

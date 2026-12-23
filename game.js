@@ -116,7 +116,7 @@ const onConnection=s=>{
   // Ôn tập một mình: lấy đề, chấm từng câu (đáp án chỉ gửi sau khi trả lời)
   s.on('on:de',(d,cb)=>{if(typeof cb!=='function')return;const k=String(d&&d.set),i=d&&d.de|0,q=HOC.co(k)&&HOC.deOn(k,i);cb(q?{q}:{loi:1})});
   s.on('on:cham',(d,cb)=>{if(typeof cb!=='function'||!d)return;const k=String(d.set),D=HOC.co(k)&&HOC.on(k)[d.de|0],x=D&&D[d.i|0];if(!x)return cb({loi:1});
-    const lang=k.slice(0,2),q={w:V.cauTron(x.f,lang),f:lang==='en'?'':x.f,m:x.m};const kq=d.t===undefined?{ok:d.m===x.m}:V.chamCau(lang,x.f,d.t);cb(kq.bp?kq:{...q,...kq})});
+    const lang=k.slice(0,2),q={w:V.cauTron(x.f,lang),f:lang==='en'?'':x.f,m:x.m,ma:V.ma(V.cauTron(x.f,lang),x.m)};const kq=d.t===undefined?{ok:d.m===x.m}:V.chamCau(lang,x.f,d.t);cb(kq.bp?kq:{...q,...kq})});
   s.on('create',({name,tok,may:m,nch,trum}={})=>{VOC=parse(loadFiles());const files=Object.keys(VOC);
     if(!files.length&&!HOC.mucLuc().length)return s.emit('err','Chưa có file từ vựng nào trong thư mục data/');
     const code=Math.random().toString(36).slice(2,7);

@@ -72,7 +72,7 @@
 中心	zhōngxīn	trung tâm
 当地	dāngdì	tại địa phương, bản địa
 面积	miànjī	diện tích
-权利	quánlì	quyền lợi
+权利	quánlì	quyền, quyền lợi		n7Me
 广场	guǎngchǎng	quảng trường
 地位	dìwèi	địa vị
 指导	zhǐdǎo	chỉ đạo, hướng dẫn
@@ -85,7 +85,7 @@
 县	xiàn	huyện
 背后	bèihòu	sau lưng
 乡村	xiāngcūn	nông thôn, làng quê
-市民	shìmín	thị dân
+市民	shìmín	người dân thành phố		WYPi
 # Bài 5: Tiền bạc và mua bán (1)
 产品	chǎnpǐn	sản phẩm
 项目	xiàngmù	dự án, hạng mục
@@ -464,7 +464,7 @@
 实习	shíxí	thực tập
 简历	jiǎnlì	sơ yếu lý lịch
 初级	chūjí	sơ cấp
-讲座	jiǎngzuò	buổi tọa đàm
+讲座	jiǎngzuò	buổi giảng, buổi nói chuyện chuyên đề		o5lN
 # Bài 24: Trường học và học tập (2)
 学科	xuékē	môn học, khoa
 测试	cèshì	kiểm tra, đo thử
@@ -543,7 +543,7 @@
 沉默	chénmò	im lặng
 热烈	rèliè	nhiệt liệt
 生动	shēngdòng	sinh động
-心态	xīntài	tâm thái
+心态	xīntài	tâm lý, thái độ		62zZ
 亲切	qīnqiè	thân thiết, gần gũi
 热心	rèxīn	nhiệt tình, tốt bụng
 善于	shànyú	giỏi về, khéo
@@ -554,7 +554,7 @@
 排列	páiliè	sắp xếp
 出席	chūxí	tham dự, có mặt
 阻止	zǔzhǐ	ngăn cản
-协议	xiéyì	hiệp nghị, thỏa thuận
+协议	xiéyì	thỏa thuận, hiệp định		-r7K
 采用	cǎiyòng	áp dụng, chọn dùng
 操作	cāozuò	thao tác
 确保	quèbǎo	bảo đảm chắc chắn
@@ -671,7 +671,7 @@
 # Bài 34: Tính chất và trạng thái (2)
 缺乏	quēfá	thiếu, thiếu hụt
 具备	jùbèi	có đủ, có sẵn
-特殊	tèshū	đặc thù
+特殊	tèshū	đặc biệt, đặc thù		M_GB
 强烈	qiángliè	mãnh liệt
 表明	biǎomíng	cho thấy rõ
 迅速	xùnsù	nhanh chóng, cấp tốc
@@ -756,7 +756,7 @@
 网络	wǎngluò	mạng, mạng lưới
 用户	yònghù	người dùng
 机构	jīgòu	cơ quan, tổ chức
-整体	zhěngtǐ	chỉnh thể, toàn thể
+整体	zhěngtǐ	toàn thể, tổng thể		WbRm
 制造	zhìzào	chế tạo
 对象	duìxiàng	đối tượng, người yêu
 自动	zìdòng	tự động
@@ -1027,8 +1027,8 @@
 # Bài 51: Khoa học và công nghệ (3)
 发明	fāmíng	phát minh
 机器	jīqì	máy móc
-形象	xíngxiàng	hình tượng
-特色	tèsè	đặc sắc
+形象	xíngxiàng	hình ảnh, hình tượng		qLQU
+特色	tèsè	nét đặc sắc, đặc trưng		YUSB
 模式	móshì	mô hình, chế độ
 特征	tèzhēng	đặc trưng
 来源	láiyuán	nguồn gốc
@@ -1041,7 +1041,7 @@
 适当	shìdàng	thích đáng, vừa phải
 效率	xiàolǜ	hiệu suất
 加工	jiāgōng	gia công
-精力	jīnglì	tinh lực, sức lực
+精力	jīnglì	sức lực, tinh lực		6tG6
 人工	réngōng	nhân tạo, nhân công
 单元	dānyuán	đơn vị, bài (học)
 # Bài 52: Suy nghĩ và ý kiến (3)
@@ -1050,7 +1050,7 @@
 非洲	Fēizhōu	châu Phi
 趋势	qūshì	xu thế
 应当	yīngdāng	nên (trang trọng)
-体会	tǐhuì	thể nghiệm, thấm hiểu
+体会	tǐhuì	cảm nhận, hiểu ra		wQHo
 逻辑	luójí	logic
 矛盾	máodùn	mâu thuẫn
 万一	wànyī	lỡ như, vạn nhất
@@ -1161,7 +1161,7 @@
 职工	zhígōng	công nhân viên
 交往	jiāowǎng	qua lại, giao du
 分手	fēnshǒu	chia tay
-商务	shāngwù	thương vụ
+商务	shāngwù	công việc kinh doanh, thương mại		qr49
 人力	rénlì	nhân lực
 家务	jiāwù	việc nhà
 邮局	yóujú	bưu điện
@@ -1220,7 +1220,7 @@
 加热	jiārè	làm nóng
 雨水	yǔshuǐ	nước mưa
 热量	rèliàng	nhiệt lượng
-暴雨	bàoyǔ	mưa bão
+暴雨	bàoyǔ	mưa to, mưa bão		MMfu
 洞	dòng	cái hang, lỗ
 晒	shài	phơi
 沙子	shāzi	cát

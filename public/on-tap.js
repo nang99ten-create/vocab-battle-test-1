@@ -29,11 +29,12 @@
     scrollTo(0, 0); setTimeout(() => { if (B && B.q[B.i] === q && !khoa) { nghe(); if (go) g.focus({ preventScroll: true }); } }, 350);
   }
   function cham(d, nutBam) {
-    if (khoa) return; khoa = true; const b = B, q = b.q[b.i]; if (nutBam) nutBam.classList.add('sel');
+    if (khoa) return; khoa = true; const b = B, q = b.q[b.i], go = q.kieu === 'go'; if (nutBam) nutBam.classList.add('sel');
     const cho = setTimeout(() => { khoa = false; $('#onloi').textContent = 'Mạng chậm quá, thử bấm lại nhé.'; if (nutBam) nutBam.classList.remove('sel'); }, 9000);
     S.emit('on:cham', { set: b.set, de: b.de, i: q.i, ...d }, x => {
       clearTimeout(cho); if (x && x.bp && B === b && b.q[b.i] === q) { khoa = false; $('#onloi').textContent = 'Đổi sang bàn phím tiếng ' + (q.lang === 'ja' ? 'Nhật' : 'Trung') + ' rồi gõ lại nhé. Chưa tính là sai.'; $('#ongo').select(); return; } if (!x || x.loi || B !== b || b.q[b.i] !== q || !$('#onkq').hidden) return; khoa = true; $('#onloi').textContent = '';
-      if (x.ok) b.d++; else b.sai.push({ w: x.w, f: x.f, m: x.m, lang: q.lang }); (x.ok ? SFX.ok : SFX.bad)();
+      if (x.ok) b.d++; else { b.sai.push({ w: x.w, f: x.f, m: x.m, lang: q.lang }); if (x.ma && window.__th) window.__th.sk({ k: 'tl', m: 'c' + x.ma, s: 'n', src: 'dau', d: 0, l: go ? 'go' : 'chon', ch: String(d.t || d.m || '').slice(0, 80) }, b.set); }   // cả câu vào sổ lỗi, trùm sẽ hỏi lại
+      (x.ok ? SFX.ok : SFX.bad)();
       $('#onkq').hidden = false; $('#onkq').className = x.ok ? 'dung' : 'sai'; $('#onkt').textContent = x.ok ? 'Đúng rồi' : q.kieu === 'go' ? 'Chưa đúng, xem chỗ tô đỏ' : 'Chưa đúng'; $('#ondiem').textContent = 'Đúng ' + b.d;
       const c = $('#oncau'); c.lang = q.lang; c.className = q.lang === 'en' ? 'anh' : ''; if (x.tu) veCau(c, x.tu, x.tu.map(t => t[2])); else if (x.f) veCau(c, x.f); else c.textContent = x.w;
       $('#onnghia').textContent = x.m; $('#onf button').hidden = true; $('#ongo').disabled = true;
@@ -44,7 +45,7 @@
   }
   function het() {
     const b = B, n = b.q.length, pt = Math.round(b.d / n * 100), hs = N.hs, k = 'on-' + b.set, h = hs.hoc[k] = hs.hoc[k] || {}, cu = h[b.de]; h[b.de] = Math.max(cu || 0, pt); hs.cau += n; hs.dung += b.d; const nx = N.tang({ dung: b.d, on: 1 }); N.luu(); N.diemDanh(true); ghi('vbon', null);
-    dangLam(0); phan('onhet'); $('#onpt').textContent = b.d + ' / ' + n; $('#onhg').textContent = pt >= 90 ? 'Rất chắc rồi, sang đề khác được.' : pt >= 70 ? 'Khá ổn. Xem lại các câu sai bên dưới nhé.' : 'Nên xem lại các câu sai rồi làm lại đề này.'; for (const x of nx) $('#onhg').append(el('br'), 'Nhiệm vụ xong: ' + x);
+    dangLam(0); phan('onhet'); $('#onpt').textContent = b.d + ' / ' + n; $('#onhg').textContent = pt >= 90 ? 'Rất chắc rồi, sang đề khác được.' : pt >= 70 ? 'Khá ổn. Xem lại các câu sai bên dưới nhé.' : 'Nên xem lại các câu sai rồi làm lại đề này.'; if (b.sai.length) { const t = nut('Đánh trùm để xóa lỗi', false, () => window.DanhTrum.toi(), 'nut'); $('#onhg').append(el('br'), b.sai.length + ' câu sai đã vào sổ lỗi, trùm sẽ hỏi lại. ', el('br'), t); } for (const x of nx) $('#onhg').append(el('br'), 'Nhiệm vụ xong: ' + x);
     const o = $('#onsai'); o.textContent = ''; if (b.sai.length) { o.append(el('h2', '', 'Câu cần ôn lại')); const u = el('ul'); for (const x of b.sai) { const l = el('li'), d = el('div'), t = el('b'), g = el('button', 'nut', 'Nghe'); t.lang = x.lang; if (x.f) veCau(t, x.f); else t.textContent = x.w; d.append(t, el('i', '', x.m)); g.type = 'button'; g.onclick = () => docTu({ s: x.w, w: x.w, lang: x.lang, on: 1 }); l.append(d, g); u.append(l); } o.append(u); }
     scrollTo(0, 0); $('#onlam2').onclick = () => lam(b.de); $('#onkhac').onclick = () => { B = null; chon(); }; noi = null;
   }
