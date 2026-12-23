@@ -1,6 +1,7 @@
-/* BẢNG XẾP HẠNG TUẦN (trang Tiến độ) và ĐẤU TRÙM CUỐI TUẦN (trang Thi đấu).
+/* BẢNG XẾP HẠNG TUẦN (trang Tiến độ) và ĐẤU TRÙM (trang Thi đấu).
  * Xếp hạng: số từ mới học trong tuần, máy chủ tự tính từ phần Tự học (tai-khoan.js, sự kiện xh:*). Nhóm bạn vào bằng mã 6 ký tự.
- * Đấu trùm: Thứ Bảy, Chủ Nhật, hỏi đúng những từ bạn hay sai ở cấp đang học. Thắng được 100 điểm, mỗi cuối tuần một lần. */
+ * Đấu trùm: hỏi đúng những từ bạn hay sai ở cấp đang học. Thắng được 100 điểm, mỗi ngày một lần.
+ * MOI_NGAY = true: ngày nào cũng mở. Đổi thành false thì chỉ mở Thứ Bảy, Chủ Nhật, thưởng mỗi cuối tuần một lần. */
 (function () {
   'use strict';
   const N = window.__nha, { el, nut } = N;
@@ -29,14 +30,14 @@
   window.XepHang = { gan: P => { const O = el('section', 'the xh'); P.append(O); ve(O); tai(O); } };
 
   /* ---------- đấu trùm ---------- */
-  const TRUM = 'Volhaad', T7 = () => { const d = N.homNay(), t = new Date(d + 'T00:00:00Z').getUTCDay(); return t === 6 ? d : t === 0 ? N.lui(d, 1) : ''; };
+  const MOI_NGAY = true, TRUM = 'Volhaad', T7 = () => { const d = N.homNay(); if (MOI_NGAY) return d; const t = new Date(d + 'T00:00:00Z').getUTCDay(); return t === 6 ? d : t === 0 ? N.lui(d, 1) : ''; };
   /* Từ yếu nhất trước: hay sai, rồi tới từ mới nhớ được ít lần */
   function tuYeu(k) { const s = window.__th.lay(k), sai = m => { const x = (s.m[m] || [])[3] || {}; return Object.values(x).reduce((a, v) => a + [...(v[0] || '')].filter(c => c === '0').length, 0); }; return Object.keys(s.m).filter(m => m[0] === 't').map(m => [sai(m), s.m[m][0], m.slice(1)]).sort((a, b) => b[0] - a[0] || a[1] - b[1]).slice(0, 20).map(x => x[2]); }
   function veTrum() {
     const O = document.querySelector('#trum'); if (!O) return; O.textContent = ''; const l = N.ngonHoc()[0], C = l && N.cap(N.hs.cap[l]), mo = T7(), xong = mo && N.hs.trum === mo, a = el('div'), i = el('img'); i.src = '/sprites/nha/mat/21.webp'; i.alt = ''; i.width = i.height = 72; i.loading = 'lazy';
-    a.append(el('h2', '', 'Đấu trùm cuối tuần'), el('p', '', !mo ? 'Trùm ' + TRUM + ' xuất hiện vào Thứ Bảy và Chủ Nhật, hỏi lại những từ bạn hay sai.' : xong ? 'Bạn đã hạ trùm tuần này. Vẫn đấu lại được để luyện từ hay sai.' : 'Trùm ' + TRUM + ' đang chờ, hỏi lại những từ bạn hay sai. Thắng được 100 điểm.')); O.append(i, a);
+    a.append(el('h2', '', MOI_NGAY ? 'Đấu trùm' : 'Đấu trùm cuối tuần'), el('p', '', !mo ? 'Trùm ' + TRUM + ' xuất hiện vào Thứ Bảy và Chủ Nhật, hỏi lại những từ bạn hay sai.' : xong ? 'Bạn đã hạ trùm ' + (MOI_NGAY ? 'hôm nay' : 'tuần này') + '. Vẫn đấu lại được để luyện từ hay sai.' : 'Trùm ' + TRUM + ' đang chờ, hỏi lại những từ bạn hay sai. Thắng được 100 điểm.')); O.append(i, a);
     const b = nut(!mo ? 'Thứ Bảy mở' : xong ? 'Đấu lại' : 'Đấu trùm', false, () => { if (!C) return N.chonNgon(); const ds = tuYeu(C.k), so = ds.length >= 4 ? ds.length : 15; N.dauTrum({ set: C.k, les: [], loai: 'tv', kieu: 'read', n: Math.max(8, Math.min(15, so)), secs: 15, dmg: 2, hp: 100, ds: ds.length >= 4 ? ds.join('') : '' }, CHS.findIndex(c => c.n === TRUM)); }, mo && !xong ? 'nut chinh' : 'nut'); b.disabled = !mo; O.append(b);
   }
-  S.on('end', r => { if (!room || !room.trum) return; const mo = T7(), thang = r.w >= 0 && r.wid === S.id, O = document.querySelector('#onlai'); if (!thang) return O.prepend(el('p', '', 'Trùm thắng lượt này. Xem lại các từ bên dưới rồi thử lại nhé.')); if (mo && N.hs.trum !== mo) { N.hs.trum = mo; N.hs.diem += 100; N.luu(); O.prepend(el('p', 'vang', 'Hạ trùm cuối tuần, thêm 100 điểm.')); } });
+  S.on('end', r => { if (!room || !room.trum) return; const mo = T7(), thang = r.w >= 0 && r.wid === S.id, O = document.querySelector('#onlai'); if (!thang) return O.prepend(el('p', '', 'Trùm thắng lượt này. Xem lại các từ bên dưới rồi thử lại nhé.')); if (mo && N.hs.trum !== mo) { N.hs.trum = mo; N.hs.diem += 100; N.luu(); O.prepend(el('p', 'vang', 'Hạ trùm, thêm 100 điểm.')); } });
   const cu = N.DI.tdau; N.DI.tdau = () => { cu(); veTrum(); }; window.Trum = { tuYeu, ve: veTrum };
 })();
