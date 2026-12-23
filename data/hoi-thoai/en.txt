@@ -83,3 +83,255 @@ A|Good. We will contact you by next Tuesday.|Tốt. Chúng tôi sẽ liên lạc
 ?|What was the applicant's last job?|Accountant|Designer|Salesperson
 ?|Why did the applicant leave?|To get more responsibility|To move to another city|To go back to school
 ?|What does the new job require?|Travel|Night work|A driving license
+# t1|Asking for directions|Hỏi đường tới ngân hàng.
+A|Excuse me. Is there a bank near here?|Xin lỗi, gần đây có ngân hàng không?
+B|Yes. Go straight and turn left at the corner.|Có. Đi thẳng rồi rẽ trái ở góc đường.
+A|Is it far from here?|Có xa đây không?
+B|No, it's only a five-minute walk. It's next to the post office.|Không, chỉ năm phút đi bộ. Nó cạnh bưu điện.
+A|What time does it close?|Mấy giờ nó đóng cửa?
+B|I think it closes at four, so you should hurry.|Tôi nghĩ bốn giờ, nên bạn nhanh lên nhé.
+?|Where does the first speaker want to go?|To a bank|To a post office|To a train station
+?|How long does it take to walk there?|Five minutes|Fifteen minutes|Four minutes
+?|Why should the speaker hurry?|It closes at four|It is going to rain|The bus is leaving
+# t1|Shopping for a jacket|Khách mua áo khoác.
+A|Hi, can I help you find something?|Chào anh, tôi giúp anh tìm gì nhé?
+B|Yes, I'm looking for a warm jacket.|Vâng, tôi đang tìm áo khoác ấm.
+A|What size do you wear?|Anh mặc cỡ nào?
+B|Medium. Do you have this one in black?|Cỡ vừa. Cái này có màu đen không?
+A|Yes, here you are. The fitting room is over there.|Có, đây ạ. Phòng thử đồ ở đằng kia.
+B|It fits well. How much is it?|Vừa lắm. Bao nhiêu tiền vậy?
+A|It's sixty dollars, but today it's ten percent off.|Sáu mươi đô, nhưng hôm nay giảm mười phần trăm.
+?|What is the customer looking for?|A warm jacket|A pair of shoes|A black bag
+?|What size does the customer wear?|Medium|Small|Large
+?|What is special today?|There is a discount|The store closes early|Jackets are free
+# t1|Calling in sick|Gọi điện báo nghỉ ốm.
+A|Good morning, this is Anna. I'm sorry, but I can't come in today.|Chào buổi sáng, tôi là Anna. Xin lỗi, hôm nay tôi không đi làm được.
+B|Oh no. What's wrong?|Ôi. Chị bị sao vậy?
+A|I have a bad cold and a fever.|Tôi bị cảm nặng và sốt.
+B|Please stay home and rest. Do you have any meetings today?|Chị cứ ở nhà nghỉ đi. Hôm nay chị có cuộc họp nào không?
+A|Yes, one at two o'clock with Mr. Lee.|Có, một cuộc lúc hai giờ với ông Lee.
+B|Don't worry. I'll call him and change the date.|Đừng lo. Tôi sẽ gọi ông ấy đổi ngày.
+?|Why is Anna calling?|She is sick|She is late|She lost her phone
+?|What time is her meeting?|At two|At ten|At noon
+?|What will the other person do?|Call Mr. Lee|Visit Anna|Go to the meeting
+# t1|At the airport|Làm thủ tục lên máy bay.
+A|Good afternoon. May I see your passport and ticket?|Chào anh. Cho tôi xem hộ chiếu và vé.
+B|Here you are. Can I have a window seat?|Đây ạ. Cho tôi ghế cạnh cửa sổ được không?
+A|Let me check. Yes, there's one in row twelve.|Để tôi xem. Có, còn một ghế ở hàng mười hai.
+B|Great. I have one suitcase and a small bag.|Tuyệt. Tôi có một va li và một túi nhỏ.
+A|You can carry the small bag with you. Your gate is number eight.|Anh mang túi nhỏ theo người được. Cửa số tám nhé.
+B|What time do we board?|Mấy giờ lên máy bay?
+A|At three thirty. Have a good flight!|Ba giờ rưỡi. Chúc anh chuyến bay vui vẻ!
+?|What seat does the passenger want?|A window seat|An aisle seat|A front seat
+?|Which gate is it?|Eight|Twelve|Three
+?|What can the passenger carry on the plane?|The small bag|The suitcase|Nothing
+# t1|The printer is broken|Máy in ở văn phòng bị hỏng.
+A|Is the printer working? I need to print ten pages.|Máy in có chạy không? Tôi cần in mười trang.
+B|No, it stopped this morning. There's no paper inside.|Không, sáng nay nó ngừng rồi. Bên trong hết giấy.
+A|Where do we keep the paper?|Mình để giấy ở đâu?
+B|In the storage room on the second floor.|Trong phòng kho ở tầng hai.
+A|Okay, I'll go and get some. Do you need anything?|Được, để tôi đi lấy. Anh cần gì không?
+B|Yes, please bring me two blue pens.|Có, lấy giúp tôi hai cây bút xanh.
+?|What is wrong with the printer?|It has no paper|It has no ink|It is too old
+?|Where is the paper?|In the storage room|On the desk|In the meeting room
+?|What does the second speaker ask for?|Two pens|Ten pages|A cup of coffee
+# t1|Weekend plans|Hai đồng nghiệp nói chuyện cuối tuần.
+A|Do you have any plans for the weekend?|Cuối tuần bạn có kế hoạch gì không?
+B|I'm going to visit my parents on Saturday. How about you?|Thứ Bảy tôi về thăm bố mẹ. Còn bạn?
+A|I'm going to clean my apartment and watch a movie.|Tôi sẽ dọn nhà rồi xem phim.
+B|There's a street market on Sunday. Would you like to come?|Chủ nhật có chợ đường phố. Bạn đi cùng không?
+A|Sure! What time does it start?|Đi chứ! Mấy giờ bắt đầu?
+B|At nine. Let's meet at the station at eight forty-five.|Chín giờ. Mình gặp ở ga lúc chín giờ kém mười lăm nhé.
+?|What will the second speaker do on Saturday?|Visit family|Clean the apartment|Watch a movie
+?|What is happening on Sunday?|A street market|A concert|A soccer game
+?|Where will they meet?|At the station|At the market|At the apartment
+# t2|Renting a car|Khách thuê xe ở quầy.
+A|I'd like to rent a small car for three days.|Tôi muốn thuê một chiếc xe nhỏ trong ba ngày.
+B|Certainly. May I see your driver's license and a credit card?|Vâng. Cho tôi xem bằng lái và thẻ tín dụng.
+A|Here they are. Is insurance included in the price?|Đây ạ. Giá đã gồm bảo hiểm chưa?
+B|Basic insurance is included, but full coverage is twelve dollars a day.|Có bảo hiểm cơ bản, còn bảo hiểm toàn phần là mười hai đô một ngày.
+A|I'll take the full coverage. Can I return the car at the airport?|Tôi lấy toàn phần. Tôi trả xe ở sân bay được không?
+B|Yes, but please fill up the tank before you return it.|Được, nhưng anh đổ đầy bình trước khi trả nhé.
+?|How long will the customer keep the car?|Three days|Twelve days|One week
+?|What costs extra?|Full insurance|Airport return|A credit card
+?|What must the customer do before returning the car?|Fill the tank|Wash the car|Call the office
+# t2|A broken air conditioner|Người thuê nhà gọi quản lý.
+A|Hello, this is Mark in apartment 5B. My air conditioner isn't working.|Xin chào, tôi là Mark phòng 5B. Điều hòa của tôi không chạy.
+B|I'm sorry to hear that. When did the problem start?|Rất tiếc. Sự cố bắt đầu từ khi nào ạ?
+A|Last night. It makes a loud noise, but the air is still warm.|Tối qua. Nó kêu to mà gió vẫn nóng.
+B|I can send a technician tomorrow morning between nine and eleven.|Tôi có thể cho thợ tới sáng mai, từ chín đến mười một giờ.
+A|I'll be at work then. Could he come after five?|Lúc đó tôi đi làm. Anh ấy tới sau năm giờ được không?
+B|Yes, that's possible. I'll put a fan in your room for tonight.|Được. Tối nay tôi sẽ mang một cái quạt lên phòng anh.
+?|What is the problem?|The air conditioner is not cooling|The door is locked|The lights are out
+?|Why can't the technician come in the morning?|Mark will be at work|He is on vacation|The office is closed
+?|What will the manager do tonight?|Provide a fan|Fix the machine|Call the police
+# t2|Planning a farewell party|Tổ chức tiệc chia tay đồng nghiệp.
+A|Susan is retiring next month. We should organize a party.|Tháng sau Susan nghỉ hưu. Mình nên tổ chức tiệc.
+B|Good idea. How about the Italian restaurant across the street?|Ý hay. Nhà hàng Ý bên kia đường thì sao?
+A|It's nice, but it only seats twenty people. We need room for thirty.|Chỗ đó đẹp nhưng chỉ có hai mươi chỗ. Mình cần chỗ cho ba mươi người.
+B|Then let's use the conference room and order food.|Vậy dùng phòng họp rồi đặt đồ ăn đi.
+A|That would be cheaper, too. Can you take care of the invitations?|Thế còn rẻ hơn. Bạn lo giấy mời được không?
+B|Sure. I'll send them out by Wednesday.|Được. Tôi sẽ gửi trước thứ Tư.
+?|Why is there a party?|A coworker is retiring|It is a birthday|The company opened a new office
+?|Why don't they choose the restaurant?|It is too small|It is too far|It is closed
+?|What will the second speaker do?|Send invitations|Cook dinner|Book a hotel
+# t3|A change in the budget|Hai trưởng nhóm bàn ngân sách quảng cáo.
+A|Have you seen the revised budget? Our advertising funds were cut by fifteen percent.|Anh xem ngân sách đã sửa chưa? Tiền quảng cáo bị cắt mười lăm phần trăm.
+B|Yes, and the product launch is only six weeks away.|Rồi, mà còn sáu tuần nữa là ra mắt sản phẩm.
+A|We may have to drop the television commercial.|Có thể phải bỏ quảng cáo truyền hình.
+B|I agree. Online ads reach more young customers, and they cost less.|Tôi đồng ý. Quảng cáo trên mạng tới nhiều khách trẻ hơn, lại rẻ hơn.
+A|Could you prepare a new proposal before Thursday's meeting?|Anh soạn đề xuất mới trước cuộc họp thứ Năm được không?
+B|No problem. I'll include last year's sales figures for comparison.|Không vấn đề gì. Tôi sẽ thêm doanh số năm ngoái để so sánh.
+?|What is the problem?|The advertising budget was reduced|The product is not ready|Sales are too high
+?|What do the speakers agree to do?|Focus on online ads|Delay the launch|Hire more staff
+?|What will be added to the proposal?|Last year's sales figures|Customer photos|A list of employees
+# t3|Lost luggage|Hành khách báo mất hành lý.
+A|My suitcase didn't arrive on the flight from Chicago.|Va li của tôi không tới theo chuyến bay từ Chicago.
+B|I'm sorry for the inconvenience. Do you have your baggage claim ticket?|Xin lỗi vì sự bất tiện. Chị có phiếu nhận hành lý không?
+A|Yes, right here. It's a dark green suitcase with a red ribbon.|Có, đây. Đó là va li xanh lá đậm có buộc ruy băng đỏ.
+B|According to the system, it was loaded onto a later flight. It should arrive tonight.|Theo hệ thống, nó được xếp lên chuyến sau. Tối nay sẽ tới.
+A|I have a presentation at eight tomorrow morning, and my suit is in it.|Tám giờ sáng mai tôi có buổi thuyết trình mà bộ vest ở trong đó.
+B|We'll deliver it to your hotel by midnight at no charge.|Chúng tôi sẽ giao tới khách sạn trước nửa đêm, không tính phí.
+?|What happened to the suitcase?|It was put on a later flight|It was stolen|It was damaged
+?|Why is the passenger worried?|Her suit is in the suitcase|Her passport is missing|Her hotel is full
+?|What does the airline offer?|Free delivery to the hotel|A new suitcase|A refund for the ticket
+# t3|Signing up for a workshop|Đăng ký lớp học của công ty.
+A|Is there still space in the time management workshop?|Lớp quản lý thời gian còn chỗ không?
+B|The morning session is full, but there are a few seats in the afternoon.|Buổi sáng kín rồi, buổi chiều còn vài chỗ.
+A|That works better for me anyway. Do I need my manager's approval?|Buổi chiều càng hợp với tôi. Tôi có cần sếp duyệt không?
+B|Yes, please have her sign this form and return it by Friday.|Có, nhờ sếp ký mẫu này rồi nộp lại trước thứ Sáu.
+A|Should I bring anything to the session?|Tôi có cần mang gì tới không?
+B|Just a laptop. Lunch won't be provided, but there will be coffee.|Chỉ cần máy tính xách tay. Không có bữa trưa, nhưng có cà phê.
+?|Which session will the speaker attend?|The afternoon session|The morning session|The evening session
+?|What is required to register?|A signed form|A payment|A test
+?|What should participants bring?|A laptop|Lunch|A notebook
+# t3|An unhappy customer|Khách trả lại máy pha cà phê.
+A|I bought this coffee maker last week, but it leaks every time I use it.|Tuần trước tôi mua máy pha cà phê này, mà lần nào dùng cũng rỉ nước.
+B|I apologize. Would you like to exchange it for a new one?|Tôi xin lỗi. Anh muốn đổi máy mới không?
+A|Actually, I'd prefer a refund. I've already bought a different brand.|Thật ra tôi muốn hoàn tiền. Tôi mua hãng khác rồi.
+B|I understand. Do you have the receipt with you?|Tôi hiểu. Anh có mang hóa đơn không?
+A|I only have the email confirmation. Is that acceptable?|Tôi chỉ có email xác nhận. Được không?
+B|Yes, that's fine. The money will be returned to your card within five business days.|Được ạ. Tiền sẽ về thẻ của anh trong năm ngày làm việc.
+?|What is wrong with the coffee maker?|It leaks|It is too loud|It will not turn on
+?|What does the customer want?|A refund|An exchange|A repair
+?|How long will the refund take?|Up to five business days|One day|Two weeks
+# t4|Choosing a supplier|Chọn nhà cung cấp bao bì.
+A|I've narrowed our packaging suppliers down to two companies.|Tôi đã rút danh sách nhà cung cấp bao bì còn hai công ty.
+B|What's the main difference between them?|Hai bên khác nhau chủ yếu ở điểm nào?
+A|Greenline is slightly more expensive, but all of its materials are recyclable.|Greenline đắt hơn một chút, nhưng mọi vật liệu đều tái chế được.
+B|That matters to our customers. Can they handle orders on short notice?|Khách mình quan tâm điều đó. Họ xử lý được đơn gấp không?
+A|They guarantee delivery within ten days, whereas the other firm needs three weeks.|Họ cam kết giao trong mười ngày, còn công ty kia cần ba tuần.
+B|Then I think the extra cost is justified. Let's request a sample first.|Vậy phần chi thêm là đáng. Mình xin mẫu thử trước đã.
+?|What is an advantage of Greenline?|Its materials can be recycled|It is cheaper|It is located nearby
+?|How long does the other company need?|Three weeks|Ten days|Two months
+?|What will the speakers probably do next?|Ask for a sample|Sign a contract|Visit the factory
+# t4|Remote work policy|Nhân viên hỏi về quy định làm từ xa.
+A|I heard the company is revising its remote work policy.|Tôi nghe nói công ty đang sửa quy định làm từ xa.
+B|That's right. Starting in March, employees may work from home up to two days a week.|Đúng vậy. Từ tháng Ba, nhân viên được làm ở nhà tối đa hai ngày một tuần.
+A|Does that apply to new hires as well?|Nhân viên mới cũng được à?
+B|Only after they complete their three-month probation period.|Chỉ sau khi hết ba tháng thử việc.
+A|Will the company cover our internet expenses?|Công ty có trả tiền mạng không?
+B|Partially. You can submit a claim for up to thirty dollars a month.|Một phần thôi. Anh có thể làm đơn thanh toán tối đa ba mươi đô mỗi tháng.
+?|When does the new policy begin?|In March|Immediately|Next year
+?|Who cannot work from home yet?|Employees on probation|Managers|Part-time workers
+?|What will the company pay for?|Part of the internet cost|New computers|Office furniture
+# t4|Preparing for an inspection|Chuẩn bị đón đoàn kiểm tra an toàn.
+A|The safety inspectors are coming on Tuesday instead of Friday.|Đoàn kiểm tra an toàn sẽ tới thứ Ba thay vì thứ Sáu.
+B|That gives us only two days. Have the fire extinguishers been checked?|Vậy chỉ còn hai ngày. Bình chữa cháy đã kiểm tra chưa?
+A|Yes, but some emergency exits are still blocked by boxes.|Rồi, nhưng vài lối thoát hiểm vẫn bị thùng hàng chặn.
+B|I'll ask the warehouse team to move them this afternoon.|Tôi sẽ bảo đội kho dời đi chiều nay.
+A|We should also update the training records. Three employees missed the last session.|Mình cũng nên cập nhật hồ sơ đào tạo. Ba người đã vắng buổi trước.
+B|Let's schedule a make-up class for them tomorrow morning.|Vậy xếp cho họ học bù sáng mai.
+?|What has changed?|The inspection date|The inspector's name|The location of the warehouse
+?|What problem does the first speaker mention?|Blocked exits|Broken extinguishers|Missing uniforms
+?|What will happen tomorrow morning?|A make-up training class|The inspection|A delivery
+# t4|A keynote speaker cancels|Diễn giả chính hủy lịch trước hội nghị.
+A|Dr. Owens just called. Her flight was canceled, so she can't give the keynote speech.|Tiến sĩ Owens vừa gọi. Chuyến bay bị hủy nên bà không đọc bài chính được.
+B|The conference begins in five hours! Is there anyone who could replace her?|Năm tiếng nữa hội nghị bắt đầu rồi! Có ai thay được không?
+A|Professor Kim is already here, but his talk is scheduled for tomorrow.|Giáo sư Kim tới rồi, nhưng bài của ông xếp vào ngày mai.
+B|Let's ask whether he would mind switching. Dr. Owens could speak tomorrow by video.|Hỏi xem ông có ngại đổi không. Mai tiến sĩ Owens nói qua video cũng được.
+A|I'll contact him right away and revise the program.|Tôi liên lạc với ông ấy ngay rồi sửa chương trình.
+B|Good. I'll let the audience know at registration.|Tốt. Tôi sẽ báo cho khách lúc đăng ký.
+?|Why can't Dr. Owens come?|Her flight was canceled|She is ill|She forgot the date
+?|What do they plan to ask Professor Kim?|To speak today|To cancel his talk|To pick up Dr. Owens
+?|Who will inform the audience?|The second speaker|Professor Kim|Dr. Owens
+# t5|Negotiating a lease|Thương lượng thuê văn phòng.
+A|We're interested in renewing the lease, provided the rent stays at the current rate.|Chúng tôi muốn gia hạn thuê, với điều kiện giữ nguyên giá.
+B|Property values have risen considerably, so a modest increase is unavoidable.|Giá nhà đất tăng đáng kể nên tăng nhẹ là không tránh được.
+A|We've been reliable tenants for eight years. Surely that counts for something.|Chúng tôi thuê ổn định tám năm rồi. Điều đó cũng phải được tính chứ.
+B|It does. If you commit to five years, I can limit the increase to three percent.|Có chứ. Nếu bên chị cam kết năm năm, tôi chỉ tăng ba phần trăm.
+A|And would you be willing to renovate the lobby at your expense?|Thế bên anh có chịu tiền sửa sảnh không?
+B|I'd have to consult the owner, but I'm optimistic he'll agree.|Tôi phải hỏi chủ nhà, nhưng tôi nghĩ ông ấy sẽ đồng ý.
+?|What are the speakers discussing?|An office lease|A house sale|A bank loan
+?|What does the landlord's agent offer?|A smaller increase for a longer lease|Free rent for a month|A larger office
+?|What must the agent do?|Consult the owner|Repair the elevator|Find a new tenant
+# t5|A merger rumor|Nhân viên bàn tin đồn sáp nhập.
+A|There's speculation that we're being acquired by a larger competitor.|Có tin đồn mình sắp bị một đối thủ lớn hơn mua lại.
+B|Management neither confirmed nor denied it at this morning's briefing.|Sáng nay họp, ban lãnh đạo không xác nhận cũng không phủ nhận.
+A|That's hardly reassuring. Redundancies usually follow a takeover.|Chẳng yên tâm chút nào. Sau khi mua lại thường có cắt giảm người.
+B|Not necessarily. They may want our research team precisely because they lack one.|Chưa chắc. Có khi họ cần đội nghiên cứu của mình chính vì họ không có.
+A|Even so, I'm going to update my résumé, just in case.|Dù vậy tôi vẫn sẽ cập nhật hồ sơ xin việc, phòng khi cần.
+B|That's prudent. An official statement is expected by the end of the week.|Cẩn thận thế là phải. Cuối tuần này sẽ có thông báo chính thức.
+?|What is the rumor about?|A company takeover|A new product|A pay raise
+?|Why might the competitor want the company?|For its research team|For its buildings|For its name
+?|What will the first speaker do?|Update a résumé|Quit immediately|Speak to the press
+# t5|Interpreting survey results|Phân tích khảo sát khách hàng.
+A|Overall satisfaction went up, yet repeat purchases declined. That seems contradictory.|Mức hài lòng tăng mà lượng mua lại giảm. Nghe mâu thuẫn quá.
+B|Not if you look at who responded. Most of them were first-time buyers.|Không đâu, nếu nhìn xem ai trả lời. Đa số là khách mua lần đầu.
+A|So the survey overlooked our long-standing customers.|Vậy khảo sát đã bỏ sót khách lâu năm.
+B|Exactly. We should follow up with those who haven't ordered in six months.|Chính xác. Mình nên hỏi những người sáu tháng chưa đặt hàng.
+A|Phone interviews might yield more detailed answers than another questionnaire.|Phỏng vấn qua điện thoại có khi được câu trả lời kỹ hơn là gửi thêm bảng hỏi.
+B|Agreed. I'll draft a list of about fifty accounts.|Đồng ý. Tôi sẽ lập danh sách khoảng năm mươi khách.
+?|What puzzled the first speaker?|Satisfaction rose but repeat sales fell|No one answered the survey|Prices went down
+?|Who answered the survey mostly?|New customers|Long-term customers|Employees
+?|What method will they use next?|Phone interviews|Another questionnaire|A public event
+# t5|Presenting to investors|Tập thuyết trình gọi vốn.
+A|Your opening is compelling, but the financial section drags.|Phần mở đầu cuốn hút, nhưng phần tài chính lê thê.
+B|I was afraid of that. Which slides would you leave out?|Tôi cũng sợ thế. Anh thấy nên bỏ trang nào?
+A|Condense the cost breakdown into a single chart and move the details to an appendix.|Gộp phần chi phí thành một biểu đồ, chi tiết thì đưa vào phụ lục.
+B|Won't investors want to see how we reached those projections?|Nhà đầu tư không muốn xem mình tính ra số đó thế nào à?
+A|They'll ask if they're curious. Be ready to explain your assumptions.|Họ tò mò thì họ sẽ hỏi. Cứ sẵn sàng giải thích các giả định.
+B|Good point. I'll rehearse the revised version tomorrow.|Đúng đấy. Mai tôi sẽ tập lại bản đã sửa.
+?|Which part needs improvement?|The financial section|The opening|The ending
+?|What does the first speaker suggest?|Using one chart|Adding more slides|Removing the appendix
+?|What will the second speaker do tomorrow?|Practice again|Meet the investors|Hire a designer
+# t6|Handling a product recall|Họp khẩn về thu hồi sản phẩm.
+A|The defect affects fewer than one in ten thousand units. Is a full recall warranted?|Lỗi xảy ra ở chưa tới một phần mười nghìn sản phẩm. Có đáng thu hồi toàn bộ không?
+B|If even one battery overheats, the damage to our credibility would be irreparable.|Chỉ cần một viên pin quá nóng là uy tín mất không cứu được.
+A|The cost would wipe out this quarter's earnings.|Chi phí sẽ xóa sạch lợi nhuận quý này.
+B|Granted, but regulators look favorably on companies that act voluntarily.|Đúng, nhưng cơ quan quản lý có thiện cảm với công ty tự nguyện xử lý.
+A|Then we should announce it before the story leaks to the press.|Vậy mình nên công bố trước khi tin lọt ra báo.
+B|Precisely. I'll have the legal team review the wording within the hour.|Chính xác. Tôi sẽ cho bộ phận pháp lý xem lại câu chữ trong một tiếng.
+?|What is the product's problem?|A battery may overheat|It breaks easily|It is mislabeled
+?|What is the first speaker's concern?|The cost of the recall|A lack of staff|The design
+?|Why act before being ordered to?|Regulators view it favorably|It is required by contract|It is free of charge
+# t6|Debating expansion overseas|Tranh luận về mở rộng ra nước ngoài.
+A|Expanding abroad now would spread our resources too thin.|Mở rộng ra nước ngoài lúc này sẽ dàn mỏng nguồn lực.
+B|On the contrary, the domestic market is saturated. Standing still is the greater risk.|Trái lại, thị trường trong nước bão hòa rồi. Đứng yên mới rủi ro hơn.
+A|I'm not opposed in principle. I simply question the timing.|Về nguyên tắc tôi không phản đối. Tôi chỉ băn khoăn thời điểm.
+B|What if we partnered with a local distributor rather than opening our own branches?|Nếu hợp tác với nhà phân phối địa phương thay vì tự mở chi nhánh thì sao?
+A|That would mitigate the upfront costs, though we'd relinquish some control.|Như vậy giảm được vốn ban đầu, dù mình phải nhường bớt quyền kiểm soát.
+B|It's a reasonable trade-off. Let's commission a feasibility study.|Đổi vậy là hợp lý. Mình đặt một nghiên cứu khả thi đi.
+?|What does the first speaker doubt?|The timing|The product|The staff's skill
+?|What alternative is proposed?|Working with a local distributor|Closing domestic stores|Cutting prices
+?|What is a disadvantage of that plan?|Less control|Higher initial cost|Slower shipping
+# t6|An ethics question|Trưởng phòng nhận quà từ nhà cung cấp.
+A|One of our vendors sent me tickets to the opera. They're worth several hundred dollars.|Một nhà cung cấp gửi tôi vé xem opera, trị giá mấy trăm đô.
+B|You'd better disclose that. Anything over fifty dollars violates our code of conduct.|Chị nên khai báo. Trên năm mươi đô là vi phạm quy tắc ứng xử.
+A|I suspected as much. Their contract is up for renewal next month, too.|Tôi cũng nghĩ thế. Hợp đồng của họ tháng sau lại tới hạn gia hạn nữa.
+B|All the more reason to decline. It could be construed as a bribe.|Càng phải từ chối. Có thể bị hiểu là hối lộ.
+A|How do I return them without souring the relationship?|Trả lại sao cho khỏi mất lòng đây?
+B|Thank them warmly, cite the policy, and copy me on the message.|Cảm ơn thật ấm áp, nêu quy định, rồi gửi kèm cho tôi một bản.
+?|What did the vendor send?|Opera tickets|Cash|A sample product
+?|Why is the timing a problem?|The contract is about to be renewed|The opera is tonight|The vendor is moving
+?|What does the second speaker advise?|Politely return the gift|Accept it quietly|End the contract
+# t6|Reviewing a manuscript|Biên tập viên góp ý bản thảo.
+A|The research is meticulous, but the argument gets buried under the footnotes.|Nghiên cứu rất tỉ mỉ, nhưng lập luận bị chôn dưới chú thích.
+B|I was reluctant to omit anything that might invite criticism.|Tôi ngại bỏ thứ gì vì sợ bị chê.
+A|Readers will forgive an omission sooner than they'll forgive tedium.|Độc giả tha thứ cho chỗ thiếu dễ hơn là cho sự nhàm chán.
+B|Fair enough. Would you restructure the chapters or merely trim them?|Cũng đúng. Anh sẽ sắp lại chương hay chỉ cắt bớt?
+A|Open with the court case in chapter four. It illustrates everything you claim later.|Mở đầu bằng vụ kiện ở chương bốn. Nó minh họa mọi điều anh nói về sau.
+B|That's an intriguing idea. I'll send you an outline by Monday.|Ý thú vị đấy. Tôi gửi anh dàn ý trước thứ Hai.
+?|What is the manuscript's weakness?|The argument is hard to follow|The facts are wrong|It is too short
+?|Why did the writer include so much?|To avoid criticism|To reach a word count|To please a friend
+?|What should come first in the book?|A court case|The footnotes|A biography

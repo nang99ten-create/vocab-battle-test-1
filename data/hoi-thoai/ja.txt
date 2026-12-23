@@ -80,3 +80,228 @@ B|ありがとう 。 そう します 。|Cảm ơn. Mình sẽ làm vậy.
 ?|Người B định đi đâu?|Kyoto|Tokyo|Osaka
 ?|Người B đã từng tới đó chưa?|Chưa, đây là lần đầu|Rồi, một lần|Rồi, nhiều lần
 ?|Người A khuyên ghé thêm nơi nào?|Nara|Kobe|Hokkaido
+# n5|Mua vé tàu|Khách hỏi mua vé đi Kyoto ở quầy.
+A|すみません 。 京都[きょうと] まで 一枚[いちまい] ください 。|Xin lỗi, cho tôi một vé đi Kyoto.
+B|はい 。 何時[なんじ] の 電車[でんしゃ] です か 。|Vâng. Chuyến tàu mấy giờ ạ?
+A|十時[じゅうじ] の 電車[でんしゃ] は あります か 。|Có chuyến 10 giờ không?
+B|十時[じゅうじ] は ありません 。 十時半[じゅうじはん] が あります 。|Không có 10 giờ. Có chuyến 10 giờ rưỡi ạ.
+A|じゃあ 、 それ を お願いします[おねがいします] 。 いくら です か 。|Vậy cho tôi chuyến đó. Bao nhiêu tiền?
+B|二千五百円[にせんごひゃくえん] です 。|2.500 yên ạ.
+?|Khách đi đâu?|Kyoto|Tokyo|Osaka
+?|Khách đi chuyến mấy giờ?|10 giờ rưỡi|10 giờ|11 giờ
+?|Vé giá bao nhiêu?|2.500 yên|2.000 yên|1.500 yên
+# n5|Gia đình của Lan|Tanaka xem ảnh gia đình Lan.
+A|これ は だれ の 写真[しゃしん] です か 。|Đây là ảnh của ai vậy?
+B|私[わたし] の 家族[かぞく] の 写真[しゃしん] です 。|Ảnh gia đình tôi.
+A|この 人[ひと] は お母さん[おかあさん] です か 。|Người này là mẹ bạn à?
+B|はい 、 母[はは] です 。 母[はは] は 先生[せんせい] です 。|Vâng, mẹ tôi. Mẹ tôi là giáo viên.
+A|兄弟[きょうだい] が います か 。|Bạn có anh chị em không?
+B|はい 。 兄[あに] が 一人[ひとり] と 妹[いもうと] が 二人[ふたり] います 。|Có. Tôi có một anh trai và hai em gái.
+A|にぎやか な 家族[かぞく] です ね 。|Gia đình đông vui nhỉ.
+?|Họ đang xem gì?|Ảnh gia đình|Ảnh trường học|Ảnh du lịch
+?|Mẹ của Lan làm nghề gì?|Giáo viên|Bác sĩ|Nhân viên công ty
+?|Lan có mấy em gái?|Hai|Một|Ba
+# n5|Tìm chìa khóa|Hai vợ chồng tìm chìa khóa trước khi ra ngoài.
+A|かぎ が ありません 。 どこ です か 。|Không thấy chìa khóa đâu. Ở đâu nhỉ?
+B|机[つくえ] の 上[うえ] に ありません か 。|Không có trên bàn à?
+A|机[つくえ] の 上[うえ] に は ありません 。|Trên bàn không có.
+B|かばん の 中[なか] を 見ました[みました] か 。|Anh xem trong cặp chưa?
+A|はい 、 見ました[みました] 。 でも 、 ありませんでした 。|Rồi, anh xem rồi. Nhưng không có.
+B|あ 、 ドア の 前[まえ] に あります よ 。|A, ở trước cửa kìa.
+A|よかった 。 ありがとう 。|May quá. Cảm ơn em.
+?|Họ tìm cái gì?|Chìa khóa|Điện thoại|Ví tiền
+?|Chỗ nào đã xem mà không có?|Trong cặp|Trong bếp|Dưới ghế
+?|Cuối cùng nó ở đâu?|Trước cửa|Trên bàn|Trong cặp
+# n5|Món ăn thích|Hai người bạn nói về đồ ăn.
+A|リン さん は どんな 食べ物[たべもの] が 好き[すき] です か 。|Linh thích đồ ăn gì?
+B|魚[さかな] が 好き[すき] です 。 肉[にく] は あまり 食べません[たべません] 。|Mình thích cá. Mình không ăn thịt nhiều.
+A|辛い[からい] 料理[りょうり] は どう です か 。|Còn món cay thì sao?
+B|辛い[からい] 料理[りょうり] も 大好き[だいすき] です 。|Món cay mình cũng rất thích.
+A|駅[えき] の 近く[ちかく] に 新しい[あたらしい] 店[みせ] が あります 。 明日[あした] 、 一緒[いっしょ] に 行きません[いきません] か 。|Gần ga có quán mới. Mai mình cùng đi không?
+B|明日[あした] は 忙しいです[いそがしいです] 。 日曜日[にちようび] は どう です か 。|Mai mình bận. Chủ nhật thì sao?
+A|いいです ね 。 日曜日[にちようび] に 行きましょう[いきましょう] 。|Được đấy. Chủ nhật mình đi nhé.
+?|Linh không hay ăn gì?|Thịt|Cá|Món cay
+?|Quán mới ở đâu?|Gần ga|Gần trường|Gần công viên
+?|Họ sẽ đi hôm nào?|Chủ nhật|Ngày mai|Thứ Bảy
+# n5|Ở bưu điện|Gửi một gói hàng về Việt Nam.
+A|この 荷物[にもつ] を ベトナム に 送りたいです[おくりたいです] 。|Tôi muốn gửi gói hàng này về Việt Nam.
+B|飛行機[ひこうき] と 船[ふね] が あります 。 飛行機[ひこうき] は 高いです[たかいです] が 、 早いです[はやいです] 。|Có máy bay và tàu thủy. Máy bay đắt nhưng nhanh.
+A|飛行機[ひこうき] は 何日[なんにち] かかります か 。|Máy bay mất mấy ngày?
+B|五日[いつか] ぐらい です 。 船[ふね] は 一か月[いっかげつ] かかります 。|Khoảng năm ngày. Tàu thủy mất một tháng.
+A|じゃあ 、 飛行機[ひこうき] で お願いします[おねがいします] 。|Vậy cho tôi gửi máy bay.
+B|はい 。 ここ に 名前[なまえ] と 住所[じゅうしょ] を 書いてください[かいてください] 。|Vâng. Mời anh viết tên và địa chỉ vào đây.
+?|Gói hàng gửi đi đâu?|Việt Nam|Nhật Bản|Hàn Quốc
+?|Gửi bằng tàu thủy mất bao lâu?|Một tháng|Năm ngày|Một tuần
+?|Khách chọn cách nào?|Máy bay|Tàu thủy|Tàu hỏa
+# n5|Thời tiết và kỳ nghỉ|Hỏi thăm chuyến đi Hokkaido.
+A|北海道[ほっかいどう] の 旅行[りょこう] は どう でした か 。|Chuyến đi Hokkaido thế nào?
+B|とても 楽しかったです[たのしかったです] 。 でも 、 寒かったです[さむかったです] 。|Vui lắm. Nhưng lạnh.
+A|雪[ゆき] が 降りました[ふりました] か 。|Có tuyết rơi không?
+B|はい 、 たくさん 降りました[ふりました] 。 写真[しゃしん] を たくさん 撮りました[とりました] 。|Có, rơi nhiều lắm. Tôi chụp nhiều ảnh lắm.
+A|何[なに] を 食べました[たべました] か 。|Bạn đã ăn gì?
+B|毎日[まいにち] ラーメン を 食べました[たべました] 。 おいしかったです 。|Ngày nào tôi cũng ăn ramen. Ngon lắm.
+?|Chuyến đi thế nào?|Vui nhưng lạnh|Chán và lạnh|Vui và ấm
+?|Bạn ấy chụp gì nhiều?|Ảnh|Phim|Không chụp gì
+?|Ngày nào cũng ăn gì?|Ramen|Sushi|Cá nướng
+# n4|Mượn sách ở thư viện|Hỏi cách mượn sách và hạn trả.
+A|この 本[ほん] を 借りたい[かりたい] ん です が 、 どう すればいいです か 。|Tôi muốn mượn quyển này thì phải làm sao ạ?
+B|図書館[としょかん] の カード は お 持ちです[もちです] か 。|Bạn có thẻ thư viện không?
+A|いいえ 、 まだ 持っていません[もっていません] 。|Chưa ạ, tôi chưa có.
+B|では 、 この 紙[かみ] に 名前[なまえ] と 電話[でんわ] 番号[ばんごう] を 書いてください[かいてください] 。 すぐ に 作れます[つくれます] 。|Vậy bạn viết tên và số điện thoại vào giấy này. Làm được ngay.
+A|何冊[なんさつ] まで 借りられます[かりられます] か 。|Được mượn tối đa mấy quyển ạ?
+B|五冊[ごさつ] まで 、 二週間[にしゅうかん] 借りられます[かりられます] 。 返す[かえす] の が 遅れない[おくれない] よう に してください 。|Tối đa năm quyển trong hai tuần. Bạn nhớ đừng trả muộn nhé.
+A|分かりました[わかりました] 。|Tôi hiểu rồi.
+?|Người mượn chưa có gì?|Thẻ thư viện|Giấy tờ tùy thân|Số điện thoại
+?|Được mượn trong bao lâu?|Hai tuần|Một tuần|Năm ngày
+?|Được mượn tối đa mấy quyển?|Năm|Hai|Mười
+# n4|Điện thoại bị hỏng|Mang điện thoại đi sửa.
+A|昨日[きのう] 、 携帯[けいたい] 電話[でんわ] を 水[みず] の 中[なか] に 落としてしまいました[おとしてしまいました] 。|Hôm qua tôi lỡ làm rơi điện thoại xuống nước.
+B|今[いま] 、 電気[でんき] は つきます か 。|Giờ máy có lên nguồn không ạ?
+A|つきます が 、 音[おと] が 聞こえなく[きこえなく] なりました 。|Có lên, nhưng không nghe thấy tiếng nữa.
+B|直す[なおす] の に 三日[みっか] ぐらい かかる と 思います[おもいます] 。|Tôi nghĩ sửa mất khoảng ba ngày.
+A|お金[おかね] は いくら かかります か 。|Hết bao nhiêu tiền ạ?
+B|見てみない[みてみない] と 分かりません[わかりません] 。 後で[あとで] お電話[おでんわ] します 。|Phải xem mới biết được. Lát nữa tôi sẽ gọi cho anh.
+?|Điện thoại bị sao?|Rơi xuống nước|Bị mất|Rơi vỡ màn hình
+?|Giờ máy bị lỗi gì?|Không có tiếng|Không lên nguồn|Không sạc được
+?|Tiền sửa bao nhiêu?|Phải xem mới biết|Ba nghìn yên|Miễn phí
+# n4|Chuyển nhà|Nhờ bạn giúp dọn nhà cuối tuần.
+A|来週[らいしゅう] の 土曜日[どようび] に 引っ越す[ひっこす] こと に なりました 。|Thứ Bảy tuần sau mình sẽ chuyển nhà.
+B|そう な ん です か 。 手伝いましょう[てつだいましょう] か 。|Vậy à. Mình giúp nhé?
+A|本当[ほんとう] です か 。 助かります[たすかります] 。|Thật à? Đỡ quá.
+B|今度[こんど] の 部屋[へや] は 広いです[ひろいです] か 。|Phòng mới có rộng không?
+A|広くないです[ひろくないです] が 、 会社[かいしゃ] に 近くて[ちかくて] 便利[べんり] です 。|Không rộng, nhưng gần công ty nên tiện.
+B|じゃあ 、 朝[あさ] 九時[きゅうじ] に 行きます[いきます] 。 車[くるま] も 出せます[だせます] よ 。|Vậy chín giờ sáng mình tới. Mình lấy xe đi được luôn.
+?|Khi nào chuyển nhà?|Thứ Bảy tuần sau|Chủ nhật này|Ngày mai
+?|Phòng mới có gì tốt?|Gần công ty|Rộng|Rẻ
+?|Người bạn sẽ mang gì tới?|Xe ô tô|Đồ ăn|Thùng giấy
+# n4|Lớp nấu ăn|Rủ nhau học nấu món Nhật.
+A|最近[さいきん] 、 料理[りょうり] を 習い始めた[ならいはじめた] そう です ね 。|Nghe nói dạo này bạn bắt đầu học nấu ăn.
+B|はい 、 毎週[まいしゅう] 水曜日[すいようび] に 通っています[かよっています] 。|Vâng, tuần nào mình cũng học thứ Tư.
+A|難しいです[むずかしいです] か 。|Có khó không?
+B|思った[おもった] より 簡単[かんたん] です よ 。 先生[せんせい] が ゆっくり 教えてくれます[おしえてくれます] から 。|Dễ hơn mình nghĩ. Vì cô giáo dạy chậm.
+A|私[わたし] も 行って[いって] みたい です 。|Mình cũng muốn đi thử.
+B|一回目[いっかいめ] は ただ な ので 、 来週[らいしゅう] 一緒[いっしょ] に 行きましょう[いきましょう] 。|Buổi đầu miễn phí, tuần sau mình cùng đi nhé.
+?|Lớp học vào thứ mấy?|Thứ Tư|Thứ Hai|Thứ Sáu
+?|Vì sao lớp học dễ hơn tưởng tượng?|Cô giáo dạy chậm|Món ăn đơn giản|Chỉ học một buổi
+?|Buổi đầu tốn bao nhiêu?|Miễn phí|Một nghìn yên|Nửa giá
+# n3|Bàn việc ở lại hay về nước|Hai du học sinh nói về dự định sau khi tốt nghiệp.
+A|卒業[そつぎょう] したら 、 どう する つもり ？|Tốt nghiệp xong cậu định làm gì?
+B|国[くに] に 帰る[かえる] か 日本[にほん] で 働く[はたらく] か 、 まだ 迷っている[まよっている] ん だ 。|Về nước hay làm ở Nhật, tớ vẫn đang phân vân.
+A|日本[にほん] で 働きたいなら[はたらきたいなら] 、 早く[はやく] 準備[じゅんび] した ほう が いい よ 。|Nếu muốn làm ở Nhật thì nên chuẩn bị sớm đi.
+B|そう だ ね 。 でも 、 両親[りょうしん] が 心配[しんぱい] している から 。|Ừ. Nhưng bố mẹ tớ đang lo.
+A|一度[いちど] ゆっくり 話し合ってみたら[はなしあってみたら] どう ？|Hay là cậu thử nói chuyện kỹ với bố mẹ một lần xem?
+B|うん 、 今度[こんど] の 休み[やすみ] に 帰って[かえって] 相談[そうだん] してみる よ 。|Ừ, kỳ nghỉ tới tớ về rồi bàn thử.
+?|B đang phân vân chuyện gì?|Về nước hay ở lại Nhật làm việc|Học tiếp hay nghỉ học|Chuyển nhà hay không
+?|A khuyên gì?|Nói chuyện kỹ với bố mẹ|Về nước ngay|Hỏi thầy giáo
+?|B sẽ làm gì trong kỳ nghỉ?|Về bàn với gia đình|Đi phỏng vấn|Đi du lịch
+# n3|Trả lại hàng|Khách mang máy sấy tóc bị lỗi tới cửa hàng.
+A|先週[せんしゅう] こちら で 買った[かった] ドライヤー な ん です が 、 急[きゅう] に 動かなく[うごかなく] なってしまって 。|Máy sấy tôi mua ở đây tuần trước tự nhiên không chạy nữa.
+B|申し訳[もうしわけ] ございません 。 レシート は お 持ちでしょう[もちでしょう] か 。|Tôi xin lỗi. Quý khách có hóa đơn không ạ?
+A|はい 、 これ です 。 箱[はこ] は 捨ててしまった[すててしまった] ん です が 、 大丈夫[だいじょうぶ] です か 。|Có, đây ạ. Hộp thì tôi lỡ vứt rồi, có sao không?
+B|はい 、 問題[もんだい] ございません 。 新しい[あたらしい] もの と 交換[こうかん] する か 、 お金[おかね] を お返し[おかえし] する こと が できます 。|Không sao ạ. Quý khách có thể đổi cái mới hoặc nhận lại tiền.
+A|同じ[おなじ] 物[もの] だ と また 壊れる[こわれる] かも しれない ので 、 返金[へんきん] で お願いします[おねがいします] 。|Cùng loại thì có khi lại hỏng, nên cho tôi nhận lại tiền.
+B|かしこまりました 。 少々[しょうしょう] お待ち[おまち] ください 。|Vâng ạ. Xin quý khách chờ một lát.
+?|Khách không còn giữ gì?|Cái hộp|Hóa đơn|Máy sấy
+?|Khách chọn cách nào?|Nhận lại tiền|Đổi cái mới|Mang đi sửa
+?|Vì sao khách chọn vậy?|Sợ lại hỏng|Vì đang vội|Vì muốn mua loại đắt hơn
+# n3|Lỡ chuyến tàu cuối|Hai đồng nghiệp ra ga muộn.
+A|あっ 、 終電[しゅうでん] が もう 出てしまった[でてしまった] みたい 。|Ôi, hình như chuyến tàu cuối đi mất rồi.
+B|うそ 、 あと 五分[ごふん] 早く[はやく] 店[みせ] を 出ればよかった[でればよかった] ね 。|Thôi xong, giá mà ra khỏi quán sớm hơn năm phút.
+A|タクシー だ と 一万円[いちまんえん] 以上[いじょう] かかる よ 。|Đi taxi thì hơn mười nghìn yên đấy.
+B|それなら 、 駅前[えきまえ] の ホテル に 泊まった[とまった] ほう が 安い[やすい] かも 。|Thế thì ngủ ở khách sạn trước ga có khi rẻ hơn.
+A|でも 、 明日[あした] の 朝[あさ] 、 会議[かいぎ] の 資料[しりょう] が 家[いえ] に ある ん だ 。|Nhưng tài liệu họp sáng mai lại để ở nhà.
+B|じゃあ 、 二人[ふたり] で タクシー に 乗って[のって] 、 半分[はんぶん] ずつ 払おう[はらおう] 。|Vậy hai đứa đi chung taxi, mỗi người trả một nửa.
+?|Vì sao họ không đi tàu được?|Chuyến cuối đã đi|Tàu bị hỏng|Ga đóng cửa vì bão
+?|Vì sao A phải về nhà?|Tài liệu họp để ở nhà|Con đang đợi|Quên ví ở nhà
+?|Cuối cùng họ làm gì?|Đi chung taxi|Ngủ khách sạn|Đi bộ về
+# n3|Phỏng vấn làm thêm|Sinh viên xin làm ở quán cà phê.
+A|どうして この 店[みせ] で 働きたい[はたらきたい] と 思った[おもった] ん です か 。|Vì sao bạn muốn làm ở quán này?
+B|コーヒー が 好き[すき] で 、 接客[せっきゃく] の 経験[けいけん] も 積みたい[つみたい] から です 。|Vì tôi thích cà phê và muốn có kinh nghiệm phục vụ khách.
+A|週[しゅう] に 何日[なんにち] ぐらい 働けます[はたらけます] か 。|Một tuần bạn làm được mấy ngày?
+B|平日[へいじつ] は 授業[じゅぎょう] が ある ので 、 夕方[ゆうがた] から 三日[みっか] ぐらい なら 大丈夫[だいじょうぶ] です 。|Ngày thường tôi có giờ học, nên khoảng ba ngày từ chiều tối thì được.
+A|土日[どにち] は どう です か 。 土日[どにち] が 一番[いちばん] 忙しい[いそがしい] ん です 。|Thứ Bảy, Chủ nhật thì sao? Hai ngày đó đông nhất.
+B|土曜日[どようび] なら 一日中[いちにちじゅう] 働けます[はたらけます] 。|Thứ Bảy thì tôi làm được cả ngày.
+A|分かりました[わかりました] 。 結果[けっか] は 金曜日[きんようび] まで に 連絡[れんらく] します 。|Được rồi. Tôi sẽ báo kết quả trước thứ Sáu.
+?|Vì sao B muốn làm ở đây?|Thích cà phê và muốn có kinh nghiệm|Vì gần nhà|Vì lương cao
+?|Ngày nào B làm được cả ngày?|Thứ Bảy|Chủ nhật|Thứ Sáu
+?|Khi nào có kết quả?|Trước thứ Sáu|Ngay hôm nay|Tuần sau nữa
+# n2|Đổi lịch giao hàng|Gọi điện cho công ty đối tác.
+A|お世話[おせわ] に なっております 。 先日[せんじつ] 注文[ちゅうもん] した 商品[しょうひん] の 件[けん] で お電話[おでんわ] しました 。|Xin chào, tôi gọi về lô hàng đã đặt hôm trước.
+B|いつも ありがとうございます 。 どの よう な ご用件[ごようけん] でしょう か 。|Cảm ơn quý khách luôn ủng hộ. Quý khách cần gì ạ?
+A|実は[じつは] 、 イベント の 日程[にってい] が 早まりまして[はやまりまして] 、 納品[のうひん] を 三日[みっか] ほど 早めて[はやめて] いただけない か と 。|Thật ra lịch sự kiện bị đẩy lên, không biết bên mình giao sớm khoảng ba ngày được không.
+B|そう です か 。 全部[ぜんぶ] と なる と 難しいです[むずかしいです] が 、 半分[はんぶん] で あれ ば 間に合う[まにあう] か と 存じます[ぞんじます] 。|Vậy ạ. Giao hết thì khó, nhưng một nửa thì tôi nghĩ kịp.
+A|それで 結構[けっこう] です 。 残り[のこり] は 予定[よてい] どおり で 構いません[かまいません] 。|Vậy là được rồi. Phần còn lại cứ theo lịch cũ.
+B|承知[しょうち] いたしました 。 工場[こうじょう] に 確認[かくにん] の うえ 、 本日中[ほんじつちゅう] に 折り返し[おりかえし] ご連絡[ごれんらく] いたします 。|Vâng ạ. Tôi sẽ xác nhận với nhà máy rồi gọi lại trong hôm nay.
+?|Vì sao A muốn nhận hàng sớm?|Sự kiện diễn ra sớm hơn|Hàng cũ bị lỗi|Kho sắp đóng cửa
+?|Có thể giao sớm bao nhiêu?|Một nửa|Toàn bộ|Không giao sớm được
+?|B sẽ làm gì tiếp theo?|Hỏi nhà máy rồi gọi lại|Gửi hàng ngay|Hủy đơn
+# n2|Làm việc tại nhà|Hai đồng nghiệp bàn chuyện làm từ xa.
+A|在宅[ざいたく] 勤務[きんむ] に なって から 、 かえって 残業[ざんぎょう] が 増えた[ふえた] 気[き] が する ん だ よ ね 。|Từ khi làm ở nhà, tôi thấy tăng ca lại còn nhiều hơn.
+B|分かる[わかる] 。 仕事[しごと] と 生活[せいかつ] の 境目[さかいめ] が なくなる から ね 。|Hiểu mà. Vì ranh giới giữa việc và đời sống mất luôn.
+A|通勤[つうきん] 時間[じかん] が なくなった の は ありがたい ん だ けど 。|Dù không phải đi làm thì cũng quý thật.
+B|私[わたし] は 毎日[まいにち] 六時[ろくじ] に なったら パソコン を 片づける[かたづける] こと に している よ 。|Tôi thì cứ sáu giờ là cất máy tính.
+A|それ は いい ね 。 目[め] に 入る[はいる] と 、 つい 開いてしまう[ひらいてしまう] から なあ 。|Hay đấy. Cứ nhìn thấy là lại mở ra.
+B|そう そう 。 見えない[みえない] 所[ところ] に 置く[おく] だけ で 、 だいぶ 違う[ちがう] よ 。|Đúng thế. Chỉ cần để chỗ khuất mắt là khác hẳn.
+?|A thấy điều gì từ khi làm ở nhà?|Tăng ca nhiều hơn|Rảnh hơn|Lương giảm
+?|Điều A thấy quý là gì?|Không mất thời gian đi làm|Được ăn cơm nhà|Không phải họp
+?|B làm gì lúc sáu giờ?|Cất máy tính|Đi tập thể dục|Gửi báo cáo
+# n2|Bàn về rác nhựa|Trao đổi sau một buổi nói chuyện ở trường.
+A|レジ袋[れじぶくろ] が 有料[ゆうりょう] に なって も 、 ごみ の 量[りょう] は あまり 減っていないらしい[へっていないらしい] よ 。|Nghe nói túi ni lông tính tiền rồi mà lượng rác chẳng giảm mấy.
+B|えっ 、 そう な の ？ あんなに 話題[わだい] に なった のに 。|Ơ, thế à? Được nhắc tới nhiều thế cơ mà.
+A|袋[ふくろ] は ごみ 全体[ぜんたい] の ほんの 一部[いちぶ] に すぎない ん だ って 。|Người ta bảo túi chỉ là một phần rất nhỏ của toàn bộ rác.
+B|じゃあ 、 意味[いみ] が なかった という こと ？|Vậy là vô nghĩa à?
+A|いや 、 一人[ひとり] 一人[ひとり] の 意識[いしき] が 変わった[かわった] という 点[てん] で は 、 効果[こうか] が あった そう だ よ 。|Không, nghe nói vẫn có tác dụng ở chỗ ý thức của từng người đã thay đổi.
+B|なるほど 。 きっかけ として は 大事[だいじ] だった わけ だ 。|Ra vậy. Nghĩa là nó quan trọng như một bước khởi đầu.
+?|Theo A, lượng rác thế nào?|Không giảm nhiều|Giảm một nửa|Tăng gấp đôi
+?|Vì sao như vậy?|Túi chỉ là phần nhỏ của rác|Không ai trả tiền túi|Luật chưa áp dụng
+?|Việc tính tiền túi có tác dụng gì?|Thay đổi ý thức mọi người|Giúp cửa hàng có lãi|Không có tác dụng gì
+# n2|Phản hồi bản kế hoạch|Trưởng nhóm góp ý cho nhân viên mới.
+A|企画書[きかくしょ] 、 読ませてもらった[よませてもらった] よ 。 発想[はっそう] は 面白い[おもしろい] と 思う[おもう] 。|Tôi đọc bản kế hoạch rồi. Ý tưởng thú vị đấy.
+B|ありがとうございます 。 直した[なおした] ほう が いい 点[てん] は あります か 。|Cảm ơn anh. Có chỗ nào nên sửa không ạ?
+A|費用[ひよう] の 説明[せつめい] が 足りない[たりない] か な 。 数字[すうじ] が ない と 、 上[うえ] の 人[ひと] は 納得[なっとく] しない から ね 。|Phần chi phí giải thích còn thiếu. Không có con số thì cấp trên không chịu đâu.
+B|では 、 去年[きょねん] の 例[れい] と 比べた[くらべた] 表[ひょう] を 加えてみます[くわえてみます] 。|Vậy em sẽ thêm bảng so với năm ngoái.
+A|それ が いい 。 それから 、 全体的[ぜんたいてき] に もう少し[もうすこし] 短く[みじかく] まとめて 。|Thế thì tốt. Với lại rút gọn toàn bộ thêm chút nữa.
+B|はい 。 木曜日[もくようび] まで に 書き直して[かきなおして] 、 もう一度[もういちど] お見せ[おみせ] します 。|Vâng. Em sẽ viết lại trước thứ Năm rồi đưa anh xem lần nữa.
+?|Bản kế hoạch thiếu gì?|Phần chi phí|Ý tưởng|Tên người viết
+?|B sẽ thêm gì?|Bảng so với năm ngoái|Ảnh minh họa|Lời cảm ơn
+?|Khi nào B nộp lại?|Trước thứ Năm|Ngày mai|Tuần sau
+# n1|Thương lượng giá|Hai công ty đàm phán hợp đồng.
+A|率直[そっちょく] に 申し上げます[もうしあげます] と 、 この 金額[きんがく] で は 弊社[へいしゃ] として も 採算[さいさん] が 取れません[とれません] 。|Nói thẳng là với mức giá này, bên tôi cũng không có lãi.
+B|ごもっとも です 。 ただ 、 こちら も 予算[よさん] に 限り[かぎり] が ございまして 。|Anh nói phải. Có điều bên tôi ngân sách cũng có hạn.
+A|では 、 契約[けいやく] 期間[きかん] を 二年[にねん] に 延ばしていただく[のばしていただく] という 条件[じょうけん] で は いかが でしょう 。|Vậy nếu kéo dài hợp đồng lên hai năm thì sao ạ?
+B|長期[ちょうき] 契約[けいやく] を 前提[ぜんてい] に 、 単価[たんか] を 抑えて[おさえて] いただける という こと です ね 。|Tức là bên anh giảm đơn giá với điều kiện ký dài hạn đúng không.
+A|さよう で ございます 。 五パーセント[ごぱーせんと] まで なら 譲歩[じょうほ] いたします 。|Vâng. Chúng tôi nhượng bộ tối đa năm phần trăm.
+B|前向き[まえむき] に 検討[けんとう] いたします 。 来週中[らいしゅうちゅう] に は お返事[おへんじ] を 差し上げられる[さしあげられる] か と 。|Tôi sẽ cân nhắc theo hướng tích cực. Có lẽ trong tuần sau sẽ trả lời được.
+?|Vì sao A không chịu mức giá đầu?|Không có lãi|Hàng đã hết|Đã ký với bên khác
+?|Điều kiện A đưa ra là gì?|Ký hợp đồng hai năm|Trả tiền trước|Mua số lượng gấp đôi
+?|A giảm tối đa bao nhiêu?|5%|2%|15%
+# n1|Đọc sách giấy hay sách điện tử|Hai người bạn tranh luận nhẹ nhàng.
+A|電子[でんし] 書籍[しょせき] が 普及[ふきゅう] した と は いえ 、 私[わたし] は やはり 紙[かみ] の 本[ほん] に 愛着[あいちゃく] が ある ね 。|Sách điện tử phổ biến thật, nhưng tôi vẫn gắn bó với sách giấy.
+B|場所[ばしょ] を 取らない[とらない] し 、 検索[けんさく] も できる し 、 便利[べんり] さ は 比べもの[くらべもの] に ならない と 思う[おもう] けど 。|Không chiếm chỗ, lại tìm kiếm được, tôi thấy độ tiện thì không so được.
+A|便利[べんり] さ に 異論[いろん] は ない よ 。 ただ 、 内容[ないよう] が 頭[あたま] に 残りにくい[のこりにくい] 気[き] が してならない ん だ 。|Tiện thì tôi không cãi. Chỉ là tôi cứ thấy nội dung khó đọng lại trong đầu.
+B|それ は 慣れ[なれ] の 問題[もんだい] に すぎない ん じゃ ない か な 。|Chuyện đó chắc chỉ là do quen thôi.
+A|そう かも しれない 。 でも 、 ページ を めくる 手触り[てざわり] も 読書[どくしょ] の うち だ から ね 。|Có thể. Nhưng cảm giác lật trang cũng là một phần của việc đọc mà.
+B|結局[けっきょく] 、 目的[もくてき] に 応じて[おうじて] 使い分ける[つかいわける] の が 一番[いちばん] という こと か 。|Rốt cuộc tốt nhất là tùy mục đích mà dùng.
+?|A nghĩ gì về sách điện tử?|Tiện nhưng khó nhớ nội dung|Bất tiện và đắt|Tốt hơn sách giấy mọi mặt
+?|B cho rằng việc khó nhớ là do đâu?|Do chưa quen|Do màn hình nhỏ|Do sách viết dở
+?|Kết luận cuối là gì?|Dùng loại nào tùy mục đích|Nên bỏ sách giấy|Nên bỏ sách điện tử
+# n1|Xin lỗi vì sai sót|Nhân viên báo cáo sự cố với cấp trên.
+A|今回[こんかい] の 件[けん] は 、 私[わたし] の 確認[かくにん] 不足[ふそく] が 招いた[まねいた] こと で 、 弁解[べんかい] の 余地[よち] も ございません 。|Chuyện lần này là do tôi kiểm tra không kỹ, tôi không có gì để biện minh.
+B|責任[せきにん] を 問う[とう] 前[まえ] に 、 まず 被害[ひがい] が どこ まで 広がった[ひろがった] か を 説明[せつめい] してくれ 。|Trước khi hỏi trách nhiệm, cậu giải thích thiệt hại lan tới đâu đã.
+A|誤った[あやまった] メール が 届いた[とどいた] の は 四十名[よんじゅうめい] の お客様[おきゃくさま] で 、 個人[こじん] 情報[じょうほう] は 含まれておりません[ふくまれておりません] 。|Bốn mươi khách nhận nhầm thư, trong thư không có thông tin cá nhân.
+B|不幸中[ふこうちゅう] の 幸い[さいわい] だ な 。 お客様[おきゃくさま] へ の 連絡[れんらく] は 済んだ[すんだ] の か 。|Còn may trong cái rủi. Đã liên lạc với khách chưa?
+A|先[さき] ほど 全員[ぜんいん] に お詫び[おわび] を お送り[おおくり] しました 。 再発[さいはつ] 防止策[ぼうしさく] は 明日[あした] まで に 提出[ていしゅつ] いたします 。|Tôi vừa gửi lời xin lỗi tới tất cả. Tôi sẽ nộp cách phòng tránh trước ngày mai.
+B|分かった[わかった] 。 二度と[にどと] 繰り返さない[くりかえさない] 仕組み[しくみ] を 作る[つくる] こと が 肝心[かんじん] だ 。|Được. Quan trọng là lập ra cách làm để không lặp lại lần nữa.
+?|Sự cố là gì?|Gửi nhầm thư cho khách|Làm mất hàng|Lộ mật khẩu
+?|Điều may mắn là gì?|Thư không có thông tin cá nhân|Không khách nào đọc thư|Cấp trên đi vắng
+?|Mai A phải nộp gì?|Cách phòng tránh lặp lại|Đơn xin nghỉ|Tiền bồi thường
+# n1|Làng nghề sắp mất|Phóng viên hỏi chuyện một nghệ nhân gốm.
+A|後継者[こうけいしゃ] が いない と 伺いました[うかがいました] が 、 今[いま] の お気持ち[おきもち] を お聞かせください[おきかせください] 。|Tôi nghe nói bác không có người nối nghiệp, bác cho biết cảm nghĩ được không ạ?
+B|寂しくない[さびしくない] と 言えば[いえば] うそ に なります が 、 無理[むり] に 継がせる[つがせる] もの で も ありません 。|Bảo không buồn là nói dối, nhưng cũng không phải thứ ép người ta nối nghiệp được.
+A|技術[ぎじゅつ] が 途絶えてしまう[とだえてしまう] おそれ も あります よ ね 。|Cũng có nguy cơ kỹ thuật bị thất truyền nhỉ.
+B|ですから 、 作り方[つくりかた] を すべて 映像[えいぞう] に 残している[のこしている] ところ です 。|Vì thế tôi đang ghi hình lại toàn bộ cách làm.
+A|若い[わかい] 人[ひと] たち の 反応[はんのう] は いかが です か 。|Người trẻ phản ứng thế nào ạ?
+B|意外[いがい] に も 海外[かいがい] から 問い合わせ[といあわせ] が 相次いでいまして[あいついでいまして] 、 来月[らいげつ] は 二人[ふたり] を 受け入れます[うけいれます] 。|Không ngờ nhiều người nước ngoài liên tục hỏi, tháng sau tôi nhận hai người.
+?|Vấn đề của nghệ nhân là gì?|Không có người nối nghiệp|Thiếu đất sét|Không bán được hàng
+?|Ông làm gì để giữ kỹ thuật?|Ghi hình cách làm|Viết sách|Mở trường học
+?|Tháng sau có gì?|Nhận hai người học việc|Đóng cửa xưởng|Đi nước ngoài

@@ -46,3 +46,171 @@ N|Now you need to book a table two weeks in advance.|Giờ muốn ăn phải đ�
 ?|Why did customers stop coming?|The cooks argued every day|The food was expensive|The kitchen was closed
 ?|What did the girl order?|Soup and ice cream|Only soup|Only ice cream
 ?|What happens at the end?|The restaurant is very busy|The restaurant closes|The cooks stop talking
+# t1|Yeti's Cold Room|Yeti tìm phòng ở và gặp một vấn đề.
+N|Yeti needed a new apartment. He looked at three places on Monday.|Yeti cần căn hộ mới. Thứ Hai anh xem ba nơi.
+N|The first apartment was big, but it was very hot.|Căn đầu rộng nhưng rất nóng.
+N|The second one was cheap, but it had no windows.|Căn thứ hai rẻ nhưng không có cửa sổ.
+N|The third one was small, old, and very cold.|Căn thứ ba nhỏ, cũ và rất lạnh.
+N|The owner said, "I'm sorry. The heater is broken."|Chủ nhà nói: "Xin lỗi. Máy sưởi bị hỏng."
+N|Yeti smiled and said, "I'll take it!"|Yeti cười và nói: "Tôi thuê!"
+N|The owner was surprised. "Do you want me to fix the heater?"|Chủ nhà ngạc nhiên. "Anh có muốn tôi sửa máy sưởi không?"
+N|"No, thank you," said Yeti. "Please don't touch it."|"Không, cảm ơn," Yeti nói. "Xin đừng đụng vào nó."
+?|How many apartments did Yeti see?|Three|Two|One
+?|What was wrong with the third apartment?|The heater was broken|It was too expensive|It had no windows
+?|Why did Yeti like it?|It was cold|It was big|It was new
+# t1|The Wrong Coffee|Levi đi làm ngày đầu và nhầm lẫn.
+N|It was Levi's first day at the café.|Hôm đó là ngày đầu Levi làm ở quán cà phê.
+N|He was nervous, and there were many customers.|Anh hồi hộp, mà khách thì đông.
+N|A woman ordered tea with lemon. Levi gave her coffee with milk.|Một phụ nữ gọi trà chanh. Levi đưa bà cà phê sữa.
+N|He saw his mistake and said, "I'm so sorry!"|Anh nhận ra mình nhầm và nói: "Tôi rất xin lỗi!"
+N|The woman tried the coffee and laughed.|Người phụ nữ nếm thử cà phê rồi cười.
+N|"This is delicious," she said. "I always order tea. Today I tried something new."|"Ngon quá," bà nói. "Tôi luôn gọi trà. Hôm nay tôi được thử món mới."
+N|She came back the next day with three friends.|Hôm sau bà quay lại cùng ba người bạn.
+N|"Four wrong coffees, please," she said.|"Cho bốn cốc cà phê nhầm nhé," bà nói.
+?|What did the woman order?|Tea|Coffee|Milk
+?|How did she feel about the coffee?|She liked it|She was angry|She did not drink it
+?|Who came with her the next day?|Three friends|Her husband|Levi's boss
+# t1|A Bag on the Train|Selina nhặt được chiếc túi bỏ quên.
+N|Selina takes the train to work every morning.|Sáng nào Selina cũng đi tàu tới chỗ làm.
+N|One day, she saw a small red bag on the seat.|Một hôm, cô thấy một chiếc túi đỏ nhỏ trên ghế.
+N|There was a phone and a birthday card in the bag.|Trong túi có điện thoại và một tấm thiệp sinh nhật.
+N|The phone rang, and Selina answered it.|Điện thoại reo, Selina nghe máy.
+N|"That's my bag!" said an old man. "The card is for my wife."|"Đó là túi của tôi!" một ông cụ nói. "Tấm thiệp là cho vợ tôi."
+N|Selina got off at the next station and waited for him.|Selina xuống ga kế tiếp và chờ ông.
+N|She was late for work, but she was not sad.|Cô đi làm muộn, nhưng không buồn.
+N|The old man gave her a flower and said, "You saved her birthday."|Ông cụ tặng cô một bông hoa và nói: "Cháu đã cứu ngày sinh nhật của bà ấy."
+?|Where did Selina find the bag?|On a train seat|In a park|At her office
+?|Who was the birthday card for?|The man's wife|Selina|The man's son
+?|What happened to Selina?|She was late for work|She lost her phone|She missed her birthday
+# t1|Vexor Learns to Cook|Vexor nấu ăn quá nhanh.
+N|Vexor does everything fast. He walks fast, talks fast, and eats fast.|Vexor làm gì cũng nhanh. Anh đi nhanh, nói nhanh và ăn nhanh.
+N|On Sunday, he wanted to make soup for his friends.|Chủ nhật, anh muốn nấu súp cho bạn bè.
+N|The recipe said, "Cook for one hour."|Công thức ghi: "Nấu trong một tiếng."
+N|Vexor cooked it for ten minutes. The potatoes were hard.|Vexor nấu mười phút. Khoai tây còn cứng.
+N|His friends tried to eat, but they couldn't.|Bạn bè cố ăn nhưng không ăn nổi.
+N|Vexor put the soup back on the stove, and they played cards.|Vexor đặt nồi súp lại lên bếp, rồi cả nhóm chơi bài.
+N|After an hour, the kitchen smelled wonderful.|Một tiếng sau, căn bếp thơm nức.
+N|"Slow is good, too," said Vexor. Then he finished his soup in one minute.|"Chậm cũng tốt," Vexor nói. Rồi anh ăn hết bát súp trong một phút.
+?|What did Vexor want to make?|Soup|Cake|Bread
+?|What was wrong the first time?|The potatoes were hard|It was too salty|It was cold
+?|What did they do while they waited?|Played cards|Went shopping|Slept
+# t2|The Night Guard|Volhaad trông bảo tàng ban đêm.
+N|Volhaad worked as a night guard at a small museum.|Volhaad làm bảo vệ đêm ở một bảo tàng nhỏ.
+N|Every night at two o'clock, he heard footsteps upstairs.|Đêm nào lúc hai giờ, anh cũng nghe tiếng bước chân trên lầu.
+N|He checked every room, but he never found anyone.|Anh kiểm tra mọi phòng nhưng chưa bao giờ thấy ai.
+N|One night, he decided to wait in the dark without his flashlight.|Một đêm, anh quyết định chờ trong bóng tối, không bật đèn pin.
+N|The door opened slowly, and an old woman walked in with a cloth.|Cánh cửa từ từ mở, một bà cụ bước vào cầm chiếc khăn.
+N|She began to clean the frame of a painting.|Bà bắt đầu lau khung một bức tranh.
+N|"My father painted this," she explained. "Nobody dusts it properly."|"Bố tôi vẽ bức này," bà giải thích. "Chẳng ai lau bụi cho tử tế."
+N|From then on, Volhaad left the back door open and made tea for two.|Từ đó Volhaad để ngỏ cửa sau và pha trà cho hai người.
+?|What did Volhaad hear every night?|Footsteps|Music|A telephone
+?|Why did the woman come?|To clean her father's painting|To steal a painting|To look for her cat
+?|What did Volhaad do in the end?|He let her in and made tea|He called the police|He quit his job
+# t2|The Empty Garden|Amanzo gieo hạt mà không thấy cây mọc.
+N|Amanzo planted fifty seeds behind the community center.|Amanzo gieo năm mươi hạt sau nhà văn hóa.
+N|He watered them every day, but nothing grew for weeks.|Ngày nào anh cũng tưới, nhưng nhiều tuần chẳng gì mọc.
+N|His neighbors told him that the soil was too poor.|Hàng xóm bảo anh đất cằn quá.
+N|Instead of giving up, he asked them to bring their kitchen waste.|Thay vì bỏ cuộc, anh nhờ họ mang rác bếp tới.
+N|They mixed it into the ground and waited through the winter.|Họ trộn vào đất rồi chờ qua mùa đông.
+N|In April, green leaves appeared everywhere.|Tháng Tư, lá xanh hiện ra khắp nơi.
+N|There were tomatoes, pumpkins, and flowers that nobody had planted.|Có cà chua, bí đỏ và cả những bông hoa chẳng ai trồng.
+N|"The seeds came from your kitchens," Amanzo said. "This is our garden now."|"Hạt đến từ bếp của mọi người đấy," Amanzo nói. "Giờ đây là vườn của chúng ta."
+?|Why didn't the seeds grow at first?|The soil was poor|There was no water|Birds ate them
+?|What did the neighbors bring?|Kitchen waste|New seeds|Tools
+?|Where did the extra plants come from?|Seeds in the kitchen waste|A flower shop|The community center
+# t3|The Last Page|Caelor làm ở hiệu sách cũ và để ý một vị khách.
+N|Every Friday, a quiet man came to Caelor's bookstore and read the same novel.|Thứ Sáu nào, một người đàn ông trầm lặng cũng tới hiệu sách của Caelor đọc cùng một cuốn tiểu thuyết.
+N|He never bought it, and he always stopped before the last page.|Ông không bao giờ mua, và luôn dừng trước trang cuối.
+N|After several months, Caelor finally asked him why.|Sau vài tháng, Caelor cuối cùng cũng hỏi vì sao.
+N|"My wife and I used to read it together," he replied. "She passed away before we finished."|"Vợ chồng tôi từng đọc chung," ông đáp. "Bà ấy mất trước khi chúng tôi đọc xong."
+N|Caelor didn't know what to say, so he pulled up a second chair.|Caelor không biết nói gì, bèn kéo thêm một chiếc ghế.
+N|"Would you like me to read it to you?" he asked.|"Ông có muốn cháu đọc cho ông nghe không?" anh hỏi.
+N|The man nodded, and Caelor read the last page aloud.|Người đàn ông gật đầu, và Caelor đọc to trang cuối.
+N|The following Friday, the man returned and chose a different book.|Thứ Sáu sau, ông quay lại và chọn một cuốn khác.
+?|What was unusual about the customer?|He never read the last page|He read very loudly|He bought the same book every week
+?|Why did he behave this way?|He used to read it with his late wife|He could not afford it|He did not like the ending
+?|What happened the next Friday?|He chose another book|He stopped coming|He bought the store
+# t3|A Fair Trade|Hurri Kaine và chiếc xe đạp bị mượn.
+N|Hurri Kaine's bicycle disappeared from outside the office on Monday morning.|Sáng thứ Hai, xe đạp của Hurri Kaine biến mất trước cửa văn phòng.
+N|He reported it to security and walked to all of his deliveries.|Anh báo bảo vệ rồi đi bộ giao mọi đơn hàng.
+N|By evening his feet hurt, but he had noticed shops he had never seen before.|Tới tối chân anh đau, nhưng anh để ý thấy những cửa hàng chưa từng thấy.
+N|On Tuesday the bicycle was back, with a note attached to the handlebars.|Thứ Ba chiếc xe trở lại, có mẩu giấy gắn trên tay lái.
+N|"My daughter was being born. I couldn't find a taxi. Forgive me."|"Con gái tôi sắp chào đời. Tôi không gọi được taxi. Xin tha lỗi."
+N|The brakes had been repaired, and the tires were new.|Phanh đã được sửa, lốp cũng mới.
+N|Hurri Kaine smiled, turned the note over, and wrote, "Congratulations."|Hurri Kaine mỉm cười, lật mẩu giấy lại và viết: "Chúc mừng."
+N|He left it on the bicycle rack for a week.|Anh để nó ở giá xe suốt một tuần.
+?|How did Hurri Kaine make deliveries on Monday?|On foot|By taxi|By bicycle
+?|Why was the bicycle taken?|To get to a birth in time|To sell it|To win a race
+?|In what condition was it returned?|Better than before|Badly damaged|Without tires
+# t4|The Silent Violin|Ariael nhờ sửa một cây đàn đã lâu không kêu.
+N|The violin had belonged to Ariael's grandmother, and it hadn't been played for decades.|Cây vĩ cầm là của bà Ariael, mấy chục năm rồi không ai chơi.
+N|One expert after another told her that it wasn't worth restoring.|Hết chuyên gia này đến chuyên gia khác bảo nó không đáng phục chế.
+N|A retired carpenter offered to try, although he had never repaired an instrument.|Một ông thợ mộc về hưu nhận thử, dù chưa từng sửa nhạc cụ.
+N|He spent the winter studying old drawings and replacing one tiny piece at a time.|Cả mùa đông ông nghiên cứu bản vẽ cũ và thay từng mảnh nhỏ.
+N|When Ariael finally drew the bow, the sound was rough and slightly uneven.|Khi Ariael cuối cùng kéo vĩ, tiếng đàn thô và hơi gập ghềnh.
+N|She considered having it adjusted, but then she recognized something familiar.|Cô định cho chỉnh lại, nhưng rồi nhận ra điều gì quen thuộc.
+N|It was exactly how her grandmother's voice had sounded.|Nó y hệt giọng của bà cô ngày trước.
+N|She has refused every offer to improve it since.|Từ đó cô từ chối mọi lời đề nghị chỉnh cho hay hơn.
+?|What did the experts say about the violin?|It was not worth repairing|It was very valuable|It was a copy
+?|Who repaired it?|A retired carpenter|A famous musician|Ariael herself
+?|Why did Ariael keep the rough sound?|It reminded her of her grandmother|It was cheaper|Audiences preferred it
+# t4|The Shortcut|Richter đi đường tắt và học được một bài học.
+N|Richter was proud of knowing every shortcut in the city.|Richter tự hào vì biết mọi đường tắt trong thành phố.
+N|When a delivery company offered a bonus for speed, he applied immediately.|Khi một công ty giao hàng thưởng cho người nhanh, anh nộp đơn ngay.
+N|For the first two weeks he finished well ahead of schedule.|Hai tuần đầu, anh xong việc sớm hơn lịch nhiều.
+N|Then a client complained that her package had arrived broken.|Rồi một khách phàn nàn gói hàng tới nơi đã vỡ.
+N|Richter retraced his route and realized that the shortcut crossed old railway tracks.|Richter lần lại đường đi và nhận ra đường tắt băng qua đường ray cũ.
+N|He could keep the bonus, or he could take the longer road.|Anh có thể giữ tiền thưởng, hoặc đi đường dài hơn.
+N|He paid for the broken item himself and never mentioned it to his manager.|Anh tự trả tiền món đồ vỡ và không hề nhắc với quản lý.
+N|At the end of the year, he received an award for the fewest complaints.|Cuối năm, anh nhận giải người ít bị phàn nàn nhất.
+?|What did the company reward at first?|Speed|Politeness|Low fuel use
+?|What damaged the package?|Crossing railway tracks|Heavy rain|Careless packing
+?|What award did Richter receive?|For the fewest complaints|For the fastest delivery|For the longest route
+# t5|The Unsigned Painting|Một bức tranh vô danh khiến giới phê bình tranh cãi.
+N|When an unsigned painting turned up at a rural auction, Nyxaria bought it for next to nothing.|Khi một bức tranh không ký tên xuất hiện ở phiên đấu giá vùng quê, Nyxaria mua gần như cho không.
+N|Critics soon attributed it to a celebrated master, and its estimated value soared.|Giới phê bình sớm cho là của một bậc thầy nổi tiếng, giá ước tính tăng vọt.
+N|Museums competed for it, while collectors made increasingly extravagant offers.|Các bảo tàng tranh nhau, còn nhà sưu tập đưa giá ngày càng khủng.
+N|Laboratory tests, however, proved that the canvas was barely thirty years old.|Tuy nhiên xét nghiệm cho thấy tấm vải chưa tới ba mươi năm tuổi.
+N|Overnight the same critics dismissed it as clumsy and derivative.|Chỉ sau một đêm, cũng những nhà phê bình ấy chê nó vụng về và bắt chước.
+N|Nyxaria was amused, for not a single brushstroke had changed.|Nyxaria thấy buồn cười, vì chẳng nét cọ nào thay đổi.
+N|She hung it above her desk with a small label underneath.|Cô treo nó phía trên bàn, bên dưới gắn tấm nhãn nhỏ.
+N|It reads: "Worth exactly what you see in it."|Trên đó ghi: "Đáng giá đúng bằng những gì bạn thấy ở nó."
+?|Why did the value rise at first?|It was thought to be by a famous artist|It was very large|It had a signature
+?|What did the tests show?|It was fairly recent|It was stolen|It was a photograph
+?|What is the point of the story?|Opinions change with a name, not with the art|Old paintings are always better|Auctions are unfair
+# t5|The Translator's Mistake|Mặc Dạ dịch sai một chữ trong cuộc đàm phán.
+N|Midway through a tense negotiation, Mặc Dạ mistranslated a single word.|Giữa cuộc đàm phán căng thẳng, Mặc Dạ dịch sai đúng một chữ.
+N|Instead of "demand," he said "hope," and the atmosphere shifted at once.|Thay vì "đòi", anh nói "mong", và không khí đổi ngay.
+N|The opposing side, expecting hostility, responded with unexpected courtesy.|Bên kia vốn chờ sự thù địch, lại đáp bằng sự nhã nhặn bất ngờ.
+N|By the time he noticed the error, both parties were pouring tea.|Lúc anh nhận ra lỗi, hai bên đã rót trà cho nhau.
+N|His professional conscience urged him to correct it without delay.|Lương tâm nghề nghiệp giục anh sửa ngay.
+N|He confessed privately to the head of each delegation that evening.|Tối đó anh nhận lỗi riêng với trưởng đoàn mỗi bên.
+N|One laughed. The other admitted that "hope" was what he had meant all along.|Một người bật cười. Người kia thừa nhận "mong" mới là điều ông vốn muốn nói.
+N|The agreement was signed the next day, word for word as mistranslated.|Hôm sau thỏa thuận được ký, giữ nguyên từng chữ như bản dịch sai.
+?|What was the effect of the mistake?|The mood improved|The talks ended|A fight began
+?|What did Mặc Dạ do that evening?|He admitted his error|He resigned|He hid the document
+?|What was finally signed?|The version with the mistake|A corrected version|Nothing
+# t6|The Clockmaker's Apprentice|Cinder học nghề ở tiệm đồng hồ.
+N|Cinder was notorious for his impatience, so his apprenticeship to a clockmaker baffled everyone.|Cinder nổi tiếng nóng vội, nên việc anh học nghề đồng hồ khiến ai cũng khó hiểu.
+N|For six months his master allowed him to do nothing but sweep the floor.|Suốt sáu tháng, thầy chỉ cho anh quét sàn.
+N|Seething with resentment, he resolved to leave the moment winter ended.|Sôi sục bất mãn, anh quyết hết đông là bỏ đi.
+N|One evening, while sweeping in silence, he became aware that one clock was lagging.|Một tối, đang lặng lẽ quét, anh nhận ra có chiếc đồng hồ chạy chậm.
+N|Amid two hundred ticking faces, he had somehow singled out the faulty one by ear alone.|Giữa hai trăm mặt đồng hồ tích tắc, bằng cách nào đó anh lọc ra được chiếc hỏng chỉ nhờ đôi tai.
+N|The old man set down his tools and handed Cinder his first screwdriver.|Ông lão đặt đồ nghề xuống và trao cho Cinder chiếc tua vít đầu tiên.
+N|"I couldn't teach you to listen," he remarked. "I could only make it quiet enough."|"Ta không dạy con cách lắng nghe được," ông nói. "Ta chỉ có thể làm cho nơi này đủ yên."
+N|Cinder never did leave, though he remains impatient with practically everything else.|Cinder không bao giờ bỏ đi, dù với hầu hết mọi thứ khác anh vẫn nóng vội.
+?|What was Cinder's only task at first?|Sweeping the floor|Repairing clocks|Serving customers
+?|What did he notice one evening?|One clock was running slow|A tool was missing|His master had left
+?|What had the master been trying to give him?|The quiet needed to learn to listen|A higher salary|A place to sleep
+# t6|The Village Without a Map|Selina vẽ bản đồ cho một ngôi làng không muốn được tìm thấy.
+N|Commissioned to chart a remote valley, Selina stumbled upon a village absent from every record.|Được thuê vẽ một thung lũng hẻo lánh, Selina tình cờ gặp một ngôi làng không có trong tài liệu nào.
+N|Its residents received her hospitably but grew evasive whenever she unpacked her instruments.|Dân làng tiếp cô nồng hậu, nhưng cứ cô lấy dụng cụ ra là họ lảng tránh.
+N|An elder eventually explained that a neighboring town had been mapped a generation earlier.|Rồi một cụ già giải thích rằng thị trấn bên từng được vẽ bản đồ một thế hệ trước.
+N|Within a decade it had been overrun by speculators, and its springs had run dry.|Trong vòng mười năm, dân đầu cơ tràn vào và các con suối cạn khô.
+N|Selina was torn between professional integrity and an uneasy sympathy.|Selina giằng xé giữa sự trung thực nghề nghiệp và lòng cảm thông day dứt.
+N|The map she finally submitted was flawless in every detail but one.|Tấm bản đồ cô nộp hoàn hảo ở mọi chi tiết, trừ một.
+N|Where the village stood, she had drawn a marsh and labeled it "impassable."|Ở chỗ ngôi làng, cô vẽ một đầm lầy và ghi "không thể đi qua".
+N|No one has ever questioned it, and the springs still flow.|Chưa ai từng nghi ngờ, và những con suối vẫn chảy.
+?|What was unusual about the village?|It was not in any records|It had no water|It was very rich
+?|What happened to the neighboring town?|It was ruined after being mapped|It was flooded|It became a museum
+?|What did Selina do?|She hid the village on her map|She refused to draw a map|She moved to the town
