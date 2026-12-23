@@ -241,9 +241,63 @@ en|sunset|ˈsʌnset|hoàng hôn
 en|honey|ˈhʌni|mật ong
 en|roman|ˈroʊmən|thuộc La Mã
 en|palace|ˈpæləs|cung điện
-en|cafe|kæˈfeɪ|quán cà phê
 en|curly|ˈkɜːrli|xoăn
 en|italy|ˈɪtəli|nước Ý
 en|temple|ˈtempl|đền, chùa
 ja|負けなかった|まけなかった|đã không thua
 ja|かかって||tốn, mất
+en|cafe|kæˈfeɪ|quán cà phê
+en|nuts|nʌts|các loại hạt
+en|lowered|ˈloʊərd|đã hạ xuống
+en|spices|ˈspaɪsɪz|gia vị
+en|india|ˈɪndiə|Ấn Độ
+en|tenth|tenθ|thứ mười
+en|twenty-dollar|ˌtwentiˈdɑːlər|hai mươi đô la
+en|lowers|ˈloʊərz|làm giảm
+en|sank|sæŋk|đã lặn, đã chìm
+en|thieves|θiːvz|những tên trộm
+en|german|ˈdʒɜːrmən|thuộc nước Đức
+en|useless|ˈjuːsləs|vô dụng
+en|screws|skruːz|đinh ốc
+en|marathon|ˈmærəθɑːn|cuộc chạy marathon
+en|rope|roʊp|sợi dây thừng
+en|congress|ˈkɑːŋɡrəs|quốc hội
+en|clown|klaʊn|chú hề
+en|cave|keɪv|hang động
+en|u|juː|U (trong U.S.: nước Mỹ)
+en|shelves|ʃelvz|những cái kệ
+en|inbox|ˈɪnbɑːks|hộp thư đến
+en|hammer|ˈhæmər|cái búa
+en|witch|wɪtʃ|phù thủy
+en|roadside|ˈroʊdsaɪd|ven đường
+en|first-aid|ˌfɜːrst ˈeɪd|sơ cứu
+en|africa|ˈæfrɪkə|châu Phi
+en|latin|ˈlætn|tiếng Latin
+en|thai|taɪ|thuộc Thái Lan
+en|hue|hweɪ|Huế (thành phố)
+en|spit|spɪt|khạc nhổ
+en|haunted|ˈhɔːntɪd|bị ma ám
+en|autographs|ˈɔːtəɡræfs|chữ ký tặng
+en|dam|dæm|con đập
+en|cheerful|ˈtʃɪrfl|vui vẻ
+en|feelings|ˈfiːlɪŋz|cảm xúc
+en|pronoun|ˈproʊnaʊn|đại từ
+en|silk|sɪlk|lụa
+en|sunken|ˈsʌŋkən|bị chìm
+en|fifty-dollar|ˌfɪftiˈdɑːlər|năm mươi đô la
+en|oscar|ˈɑːskər|giải Oscar
+en|waist|weɪst|eo, cạp quần
+en|swiss|swɪs|thuộc Thụy Sĩ
+en|millimeters|ˈmɪlɪmiːtərz|mi li mét
+en|ramp|ræmp|đường dốc
+en|christmas|ˈkrɪsməs|Giáng sinh
+en|einstein|ˈaɪnstaɪn|Einstein (nhà khoa học)
+en|mushrooms|ˈmʌʃruːmz|nấm
+en|fake|feɪk|giả
+en|cliff|klɪf|vách đá
+en|sunlight|ˈsʌnlaɪt|ánh nắng
+en|mekong|ˈmeɪkɔːŋ|Mê Kông (sông)
+en|ankle|ˈæŋkl|mắt cá chân
+en|handwriting|ˈhændraɪtɪŋ|chữ viết tay
+en|throne|θroʊn|ngai vàng
+en|children's|ˈtʃɪldrənz|của trẻ em

@@ -117,7 +117,7 @@
   /* f: câu (kèm cách đọc), coi: các mã từ của bài đang làm, cũng tính là đã biết. Trả về [từ gốc, …] chưa học. Bảng nghĩa chưa tải xong thì trả [] */
   function chuaBiet(f, coi) {
     const D = TR.co('nghia-' + H.lang), I = TR.co('tim-' + H.lang); if (!D || !I) return []; const s = lay(), en = H.lang === 'en', c0 = bac(H.k.slice(3)), o = [], biet = m => s.m[m] || (coi && coi.has(m));
-    for (const t0 of en ? f.match(/[A-Za-z][A-Za-z'’-]*/g) || [] : window.TV.catTu(f).map(x => x[0])) {
+    for (const t0 of en ? f.match(/[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ'’-]*/g) || [] : window.TV.catTu(f).map(x => x[0])) {
       const t = en ? t0.toLowerCase().replace(/’/g, "'") : t0; if (/^[\s。，、！？；：“”「」『』…（）()_＿!?,.・ー]+$/.test(t) || /^[0-9０-９]+$/.test(t) || NHO[H.lang].test(t)) continue;
       const E9 = (D[t] || '').split('~').map(x => x.split('|')).filter(x => x[0]), G9 = [...new Set([...(H.theoW.has(t) || I[t] ? [t] : []), ...(E9.length && E9[0][1] ? E9.filter(x => x[1]) : E9).map(x => x[0]).filter(x => !(/^[ァ-ヺー]+$/.test(t) && /[\u4e00-\u9fff]/.test(x)))])]; if (G9.some(x => NHO[H.lang].test(x))) continue; if (!G9.length) continue;
       if (!G9.some(g => (H.theoW.get(g) || []).some(biet) || (!H.theoW.has(g) && !((I[g] || []).length && Math.min(...I[g].map(x => bac(x[2]) || 0)) > c0)))) { const g = G9.find(x => H.theoW.has(x)) || G9[G9.length - 1]; if (!o.includes(g)) o.push(g); }

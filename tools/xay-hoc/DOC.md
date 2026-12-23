@@ -5,6 +5,7 @@
 - `han-viet.json`: âm Hán Việt từng chữ và những từ đọc khác âm chính.
 
 Sửa một câu ví dụ thì sửa thẳng trong file json. Câu tự viết nằm ở `data/vi-du/` (`từ|câu|nghĩa`).
+Từ chưa có câu ví dụ: viết câu vào `data/vi-du/them-<tiếng>-*.txt` (`câu|nghĩa|từ nhắm tới|từ=cách đọc`, hai cột sau có thể bỏ) rồi chạy `node tools/xay-hoc/vi-du-them.cjs <cấp> --ghi`. Máy tự ghép câu với từ, báo từ nào còn thiếu. Nghĩa của từ lạ trong câu ghi vào `data/bai-moi/nghia.txt`.
 Các script ở đây là bản lưu để tham khảo, cần tải thêm kuromoji, jieba, pypinyin, Tatoeba, TALPCo và CVDICT nên không chạy trong lúc deploy.
 Đổi nghĩa hoặc chữ của một từ trong `data/hoc/` làm mã của từ đó đổi, khi đó phải đổi mã trong hai file json.
 
