@@ -24,13 +24,11 @@
 # Bài 2: Thời gian (1)
 日中	にっちゅう	trong ngày, ban ngày
 今日	こんにち	ngày nay
-日	にち	ngày, Nhật Bản
 時	とき	lúc, khi
 以前	いぜん	trước đây
 過去	かこ	quá khứ
 事件	じけん	vụ án, sự kiện
 最終	さいしゅう	cuối cùng, sau chót
-週間	しゅうかん	tuần lễ
 年間	ねんかん	suốt năm, thời gian năm
 当時	とうじ	lúc đó, thời đó
 期間	きかん	thời kỳ, khoảng thời gian
@@ -179,7 +177,6 @@
 バッグ		cái túi
 型	かた	khuôn mẫu, kiểu
 金属	きんぞく	kim loại
-台	だい	bệ, chiếc (máy móc)
 タオル		khăn tắm
 屋根	やね	mái nhà
 座席	ざせき	ghế ngồi (trên xe)
@@ -203,8 +200,6 @@
 いえ		không (đáp lại)
 何	なに	cái gì
 全て	すべて	toàn bộ, tất cả
-誰か	だれか	ai đó
-どんな		như thế nào (loại)
 しかも		hơn nữa lại
 来	らい	tới, sau
 それぞれ		từng cái, mỗi
@@ -229,7 +224,6 @@
 一方	いっぽう	một mặt, mặt khác
 ほぼ		gần như, khoảng
 ちゃんと		đàng hoàng, cẩn thận
-じゃあ		vậy, thế thì
 結局	けっきょく	rốt cuộc, kết cục
 現在	げんざい	hiện tại
 後	のち	sau này
@@ -369,7 +363,6 @@
 注文	ちゅうもん	đặt hàng, gọi món
 # Bài 18: Thay đổi và phát triển (1)
 結果	けっか	kết quả
-しまう		làm xong mất, cất
 活動	かつどう	hoạt động
 開始	かいし	khởi đầu, bắt đầu
 効果	こうか	hiệu quả
@@ -390,7 +383,6 @@
 最高	さいこう	tuyệt nhất, cao nhất
 違い	ちがい	sự khác biệt
 分	ぶん	phần
-回	かい	lần, số lần
 数	かず	số, số lượng
 消費	しょうひ	tiêu dùng
 最低	さいてい	thấp nhất, tồi tệ
@@ -456,7 +448,6 @@
 労働	ろうどう	lao động
 仲間	なかま	đồng bọn, bạn bè
 経営	けいえい	quản lý kinh doanh
-会	かい	hội, cuộc gặp
 委員	いいん	ủy viên
 維持	いじ	duy trì
 働き	はたらき	công việc, tác dụng
@@ -680,7 +671,6 @@
 使用	しよう	việc sử dụng
 情報	じょうほう	thông tin
 方法	ほうほう	phương pháp
-通り	とおり	con phố, đúng theo
 発見	はっけん	phát hiện
 移動	いどう	di chuyển
 機能	きのう	chức năng
@@ -780,7 +770,6 @@
 小包	こづつみ	bưu kiện
 停留所	ていりゅうじょ	điểm dừng xe buýt
 # Bài 38: Xã hội và văn hóa (1)
-人気	にんき	được yêu thích
 人生	じんせい	cuộc đời
 記念	きねん	kỷ niệm (sự kiện)
 大会	たいかい	đại hội, giải đấu
@@ -823,7 +812,6 @@
 滞在	たいざい	lưu lại, ở lại
 # Bài 40: Số lượng và đo lường (2)
 計算	けいさん	tính toán
-番	ばん	lượt, số
 単位	たんい	đơn vị, tín chỉ
 プラス		cộng, điểm cộng
 身長	しんちょう	chiều cao cơ thể
@@ -960,7 +948,6 @@
 許可	きょか	cho phép
 冗談	じょうだん	nói đùa
 正式	せいしき	chính thức
-語	ご	ngôn ngữ, từ
 教科書	きょうかしょ	sách giáo khoa (ở trường)
 挨拶	あいさつ	lời chào, chào hỏi
 表す	あらわす	biểu thị, diễn tả
@@ -994,7 +981,6 @@
 氷	こおり	băng, đá lạnh
 灯	ひ	ánh đèn (văn thơ)
 # Bài 48: Hành động và thao tác (1)
-円	えん	hình tròn, yên Nhật
 含む	ふくむ	bao gồm
 当たる	あたる	trúng, va phải
 殺す	ころす	giết
@@ -1587,7 +1573,6 @@
 観察	かんさつ	quan sát
 衛星	えいせい	vệ tinh
 抵抗	ていこう	kháng cự
-式	しき	lễ, nghi thức, công thức
 現象	げんしょう	hiện tượng
 役	やく	vai trò, chức vụ
 請求	せいきゅう	yêu cầu thanh toán
@@ -1643,7 +1628,6 @@
 計る	はかる	đo, cân
 陸	りく	đất liền
 束	たば	bó, chùm
-よると		theo như
 一人一人	ひとりひとり	từng người một
 # Bài 78: Hợp tác và quan hệ (4)
 誘う	さそう	rủ, mời
@@ -1749,3 +1733,6 @@
 できれば		nếu có thể
 とんでもない		vớ vẩn, không thể có
 積極的	せっきょくてき	tích cực
+# Bài 83: Từ bổ sung
+出場	しゅつじょう	tham dự (thi đấu)
+迷う	まよう	lạc đường, phân vân

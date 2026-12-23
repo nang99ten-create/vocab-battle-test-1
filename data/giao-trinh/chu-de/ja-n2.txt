@@ -132,7 +132,6 @@
 実習	じっしゅう	thực tập
 高等	こうとう	cao đẳng, bậc cao
 幼稚園	ようちえん	trường mẫu giáo
-学部	がくぶ	khoa (đại học)
 スクール		trường, lớp học
 弟子	でし	đệ tử, học trò
 学科	がっか	môn học, ngành
@@ -1905,3 +1904,12 @@
 間も無く	まもなく	chẳng bao lâu nữa
 やたらに		bừa bãi, quá mức
 かしこまりました		vâng, tôi đã rõ
+# Bài 93: Từ bổ sung
+済み	ずみ	đã xong (hậu tố)
+弁	べん	tiếng địa phương, cách nói
+っぽい		có vẻ, hơi giống
+論	ろん	thuyết, lý luận
+おじ		chú, bác (nói khiêm nhường)
+おば		cô, dì (nói khiêm nhường)
+なだらか		thoai thoải
+ふるさと		quê hương

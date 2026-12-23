@@ -18,6 +18,14 @@ paralegal	ˌperəˈliːɡəl	trợ lý luật sư
 underwriter	ˈʌndəraɪtə(r)	người bảo lãnh phát hành
 flextime	ˈflekˌstaɪm	giờ làm linh hoạt
 housekeep	ˈhaʊsˌkiːp	dọn dẹp nhà cửa
+dignitary	ˈdɪɡnəˌteri	quan khách cấp cao
+inaugurate	ˌɪˈnɔːɡjəˌreɪt	khánh thành, nhậm chức
+solicit	səˈlɪsɪt	xin, kêu gọi
+proximity	prɑːkˈsɪməti	sự gần gũi (khoảng cách)
+proficient	prɑːˈfɪʃənt	thành thạo
+reputable	ˈrepjətəbəl	có uy tín
+withstand	wɪθˈstænd	chịu được
+refrain	rɪˈfreɪn	kiềm chế, tránh
 # Chương 2: Tuyển dụng (1)
 foster	ˈfɑːstər	nuôi dưỡng
 sue	suː	kiện
@@ -103,7 +111,6 @@ considerate	kənˈsɪdərət	ân cần
 hardworking	ˈhɑːrˌdwɜːrkɪŋ	chăm chỉ
 cleanliness	ˈklenlinɪs	sự sạch sẽ
 # Chương 3: Hội họp (1)
-bye	baɪ	tạm biệt
 petition	pəˈtɪʃən	đơn kiến nghị
 diary	ˈdaɪəri	nhật ký
 copyright	ˈkɑːpiˌraɪt	bản quyền
@@ -124,8 +131,8 @@ compliment	ˈkɑːmpləment	lời khen
 vow	vaʊ	lời thề
 dispatch	dɪˈspætʃ	gửi đi, phái đi
 transmit	trænzˈmɪt	truyền tải
-# Chương 3: Hội họp (2)
 fluent	ˈfluːənt	trôi chảy
+# Chương 3: Hội họp (2)
 pronounce	prəˈnaʊns	phát âm, tuyên bố
 assertion	əˈsɜːʃn	sự khẳng định
 endorsement	ɪnˈdɔːsmənt	sự ủng hộ, chứng thực
@@ -171,10 +178,10 @@ syndicate	ˈsɪndɪkət	tổ hợp, nghiệp đoàn
 resale	ˈriːseɪl	sự bán lại
 dealership	ˈdiːlərˌʃɪp	đại lý ô tô
 smuggle	smʌɡl	buôn lậu
-# Chương 4: Tài chính, ngân hàng (2)
 downgrade	ˌdaʊnˈɡreɪd	hạ cấp
 unsecured	ʌnsɪkjˈɔːd	không có bảo đảm
 importer	ɪmˈpɔːtə(r)	nhà nhập khẩu
+# Chương 4: Tài chính, ngân hàng (2)
 negotiable	nɪˈɡəʊʃiəbl	có thể thương lượng
 reimbursement	ˌriːɪmˈbɜːrsmənt	sự hoàn trả chi phí
 outlay	ˈaʊtleɪ	khoản chi ban đầu
@@ -196,6 +203,11 @@ depositor	dɪˈpɒzɪtə(r)	người gửi tiền
 proprietorship	prəˈpraɪətəʃɪp	quyền sở hữu
 externality	ˌekˌstɜːˈnæləti	ngoại tác
 realizable	ˈriːəˌlɑːɪzəbəl	có thể thực hiện được
+remittance	rəˈmɪtəns	tiền gửi, sự chuyển tiền
+disburse	dɪsˈbərs	chi trả, giải ngân
+delinquent	dɪˈlɪŋkwənt	quá hạn, trễ nợ
+surpass	sərˈpæs	vượt qua
+bookkeeping	ˈbʊkˌkiːpɪŋ	ghi sổ sách
 # Chương 5: Hợp đồng (1)
 by-law	baɪ lɔː	quy định nội bộ
 theft	θeft	sự trộm cắp
@@ -216,11 +228,11 @@ imminent	ˈɪmɪnənt	sắp xảy ra
 sovereignty	ˈsɒvrənti	chủ quyền
 dismissal	dɪsˈmɪsl	sự sa thải
 dissent	dɪˈsent	sự bất đồng
-# Chương 5: Hợp đồng (2)
 overhaul	ˈəʊvəhɔːl	đại tu
 ideological	ˌaɪdiəˈlɒdʒɪkl	thuộc hệ tư tưởng
 pursuant	pəˈsjuːənt	theo như, chiếu theo
 disastrous	dɪˈzɑːstrəs	thảm khốc
+# Chương 5: Hợp đồng (2)
 electorate	ɪˈlektərət	cử tri đoàn
 legitimacy	lɪˈdʒɪtɪməsi	tính hợp pháp
 clout	klaʊt	ảnh hưởng, quyền lực
@@ -236,6 +248,14 @@ paramilitary	ˌpærəˈmɪlətri	bán quân sự
 peacekeeping	ˈpiːskiːpɪŋ	gìn giữ hòa bình
 reformist	rɪˈfɔːmɪst	người theo phái cải cách
 nationalize	ˈnæʃnəˌlɑːɪz	quốc hữu hóa
+arrears	ərɪrz	tiền nợ quá hạn
+bylaw	ˈbaɪˌlɔː	nội quy, quy chế
+waiver	ˈweɪvər	giấy từ bỏ quyền, miễn trừ
+notary	ˈnoʊtəri	công chứng viên
+eligibility	ˌelɪdʒəˈbɪlɪti	tư cách, đủ điều kiện
+unanimous	juːˈnænəməs	nhất trí
+confidentiality	ˌkɑːnfəˌdenʃiˈæləti	sự bảo mật
+convene	kənˈviːn	triệu tập, họp
 # Chương 6: Sản xuất (1)
 steam	stiːm	hơi nước
 audio	ˈɔːdiəʊ	âm thanh
@@ -324,7 +344,6 @@ cotton	kɒtn	bông, vải bông
 patch	pætʃ	miếng vá
 rubber	ˈrʌbər	cao su
 outfit	ˈaʊtˌfɪt	bộ trang phục
-jeans	dʒiːnz	quần bò
 slim	slɪm	thon, mỏng manh
 fabric	ˈfæbrɪk	vải
 sheer	ʃɪə(r)	tuyệt đối, thuần túy
@@ -341,8 +360,8 @@ comb	koʊm	cái lược
 elastic	ɪˈlæstɪk	co giãn
 stripe	straɪp	kẻ sọc
 attire	əˈtaɪər	trang phục, quần áo
-# Chương 7: Vận chuyển, tồn kho (2)
 footwear	ˈfʊˌtwer	giày dép
+# Chương 7: Vận chuyển, tồn kho (2)
 sunscreen	sənˈskriːn	kem chống nắng
 raincoat	ˈreɪnˌkoʊt	áo mưa
 wristwatch	ˈrɪsˌtwɑːtʃ	đồng hồ đeo tay
@@ -385,7 +404,6 @@ amenity	əˈmenəti	tiện nghi
 # Chương 9: Sự kiện, tiệc (1)
 butter	ˈbʌtər	bơ
 pepper	ˈpepər	hạt tiêu
-fork	fɔːrk	cái nĩa
 flour	ˈflaʊər	bột mì
 bean	biːn	hạt đậu
 steak	steɪk	bít tết
@@ -396,12 +414,10 @@ tasty	ˈteɪsti	ngon
 nutrition	nuːˈtrɪʃən	dinh dưỡng
 vanilla	vəˈnɪlə	vani
 tuna	ˈtuːnə	cá ngừ
-thirsty	ˈθɜːrsti	khát
 homemade	ˈhoʊmˈmeɪd	tự làm tại nhà
 popcorn	ˈpɑːpˌkɔːrn	bỏng ngô
 seafood	ˈsiːˌfuːd	hải sản
 pastry	ˈpeɪstri	bánh ngọt
-# Chương 9: Sự kiện, tiệc (2)
 barbecue	ˈbɑːrbɪˌkjuː	tiệc nướng ngoài trời
 donut	ˈdoʊˌnʌt	bánh rán
 hamburger	ˈhæmbərɡər	bánh hăm bơ gơ
@@ -412,16 +428,14 @@ appetizer	ˈæpəˌtaɪzər	món khai vị
 healthful	ˈhelθfəl	tốt cho sức khỏe
 brick	brɪk	viên gạch
 spray	spreɪ	xịt
+# Chương 9: Sự kiện, tiệc (2)
 cage	keɪdʒ	cái lồng
 drain	dreɪn	làm cạn kiệt, cống thoát
 dash	dæʃ	lao nhanh, dấu gạch ngang
 insert	ˌɪnˈsɜːrt	chèn vào
-blanket	ˈblæŋkət	chăn
-pillow	ˈpɪloʊ	cái gối
 aluminum	ˌæljəˈmɪniəm	nhôm
 mold	məʊld	khuôn đúc, nấm mốc
 antique	ænˈtiːk	đồ cổ
-# Chương 9: Sự kiện, tiệc (3)
 rug	rʌɡ	thảm nhỏ
 tile	taɪl	gạch lát
 bracket	ˈbrækɪt	dấu ngoặc, khung bậc
@@ -497,7 +511,6 @@ apprehensive	ˌæprɪˈhensɪv	e ngại, lo sợ
 horror	ˈhɒrə(r)	sự kinh hoàng
 genre	ˈʒɑːnrə	thể loại
 drum	drʌm	cái trống
-cinema	ˈsɪnəmə	rạp chiếu phim
 sketch	sketʃ	bản phác thảo
 artistic	ɑːrˈtɪstɪk	thuộc nghệ thuật
 circus	ˈsɜːrkəs	rạp xiếc
@@ -510,8 +523,8 @@ audition	ɑːˈdɪʃən	buổi thử vai
 rehearsal	rɪˈhɜːrsəl	buổi diễn tập
 paperback	ˈpeɪpərˌbæk	sách bìa mềm
 ballroom	ˈbɔːlˌruːm	phòng khiêu vũ
-# Chương 11: Truyền thông, quảng cáo (2)
 intrigue	ɪnˈtriːɡ	gây tò mò
+# Chương 11: Truyền thông, quảng cáo (2)
 acclaim	əˈkleɪm	sự hoan nghênh
 junior	ˈdʒuːnjər	cấp dưới, nhỏ tuổi hơn
 premier	ˈpremiə(r)	thủ tướng, hàng đầu
@@ -657,7 +670,6 @@ bug	bʌɡ	con bọ, lỗi phần mềm
 cattle	kætl	gia súc
 bacteria	bækˈtɪriə	vi khuẩn
 timber	ˈtɪmbə(r)	gỗ xẻ
-elephant	ˈeləfənt	con voi
 tick	tɪk	đánh dấu, tiếng tích tắc
 greenhouse	ˈɡriːnhaʊs	nhà kính
 mosquito	məˈskiːtoʊ	con muỗi

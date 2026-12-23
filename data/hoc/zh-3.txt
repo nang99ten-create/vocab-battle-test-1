@@ -73,6 +73,7 @@
 勺子	sháozi	cái thìa
 外卖	wàimài	đồ ăn giao tận nơi
 请客	qǐngkè	mời khách, đãi
+白菜	báicài	cải thảo
 或者	huòzhě	hoặc là
 # Chương 4: Cô ấy hay cười với khách
 比赛	bǐsài	trận đấu, thi đấu
@@ -177,6 +178,7 @@
 咱们	zánmen	chúng ta
 一样	yíyàng	giống nhau
 可爱	kě’ài	đáng yêu
+帅哥	shuàigē	anh chàng đẹp trai
 # Chương 8: Bạn đi đâu tôi theo đó (1)
 又	yòu	lại, vừa
 满意	mǎnyì	hài lòng
@@ -294,6 +296,7 @@
 太阳	tàiyáng	mặt trời
 西	xī	phía tây
 生气	shēngqì	tức giận
+行李箱	xínglixiāng	va li
 发现	fāxiàn	phát hiện
 护照	hùzhào	hộ chiếu
 起飞	qǐfēi	cất cánh
@@ -320,6 +323,8 @@
 园	yuán	vườn
 外地	wàidì	nơi khác, tỉnh ngoài
 有名	yǒumíng	nổi tiếng
+照相机	zhàoxiàngjī	máy ảnh
+长城	Chángchéng	Vạn Lý Trường Thành
 汽车	qìchē	xe hơi, ô tô
 骑	qí	cưỡi, đi (xe đạp)
 船	chuán	con thuyền
@@ -371,8 +376,8 @@
 声音	shēngyīn	âm thanh, giọng nói
 菜单	càidān	thực đơn
 简单	jiǎndān	đơn giản
-# Chương 14: Mang hoa quả ra đây (2)
 香蕉	xiāngjiāo	chuối
+# Chương 14: Mang hoa quả ra đây (2)
 声	shēng	tiếng, thanh
 表演	biǎoyǎn	biểu diễn
 丢	diū	mất, vứt
@@ -388,6 +393,7 @@
 网站	wǎngzhàn	trang web
 网球	wǎngqiú	quần vợt
 羽毛球	yǔmáoqiú	cầu lông
+聊天	liáotiān	trò chuyện
 # Chương 15: Ngoài ra đều ổn (1)
 留学	liúxué	du học
 水平	shuǐpíng	trình độ
@@ -435,6 +441,7 @@
 身边	shēnbiān	bên mình, bên cạnh
 一定	yídìng	nhất định
 必须	bìxū	phải, bắt buộc
+抽烟	chōuyān	hút thuốc
 如果	rúguǒ	nếu
 认真	rènzhēn	chăm chỉ, nghiêm túc
 # Chương 17: Ai cũng khen
@@ -505,8 +512,8 @@
 根据	gēnjù	căn cứ, theo
 以为	yǐwéi	tưởng là
 认为	rènwéi	cho rằng
-# Chương 19: Nói rõ ý mình (2)
 相信	xiāngxìn	tin tưởng
+# Chương 19: Nói rõ ý mình (2)
 同意	tóngyì	đồng ý
 比如	bǐrú	ví dụ như
 极	jí	cực
@@ -524,3 +531,4 @@
 才	cái	mới, vừa mới
 常见	cháng jiàn	thường gặp
 以外	yǐwài	ngoài ... ra, bên ngoài
+慢慢	mànmàn	chầm chậm, dần dần

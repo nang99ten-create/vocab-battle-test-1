@@ -1,0 +1,14 @@
+@Du lịch
++照相机|zhàoxiàngjī|máy ảnh|这个照相机很贵。|Cái máy ảnh này rất đắt.
++长城|Chángchéng|Vạn Lý Trường Thành|我去过长城。|Tôi từng đến Vạn Lý Trường Thành.
++行李箱|xínglixiāng|va li|我的行李箱是黑色的。|Va li của tôi màu đen.
+@Giải trí
++聊天|liáotiān|trò chuyện|我和朋友聊天。|Tôi trò chuyện với bạn.
+@Đồ ăn, đồ uống
++白菜|báicài|cải thảo|妈妈买了一棵白菜。|Mẹ mua một cây cải thảo.
+@Người quanh ta
++帅哥|shuàigē|anh chàng đẹp trai|他是个帅哥。|Anh ấy là một chàng đẹp trai.
+@Sức khỏe
++抽烟|chōuyān|hút thuốc|这里不能抽烟。|Ở đây không được hút thuốc.
+@Mức độ và tần suất
++慢慢|mànmàn|chầm chậm, dần dần|慢慢吃，别着急。|Cứ ăn từ từ, đừng vội.

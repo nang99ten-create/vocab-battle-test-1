@@ -1051,3 +1051,12 @@
 举例	jǔlì	nêu ví dụ
 打印机	dǎyìnjī	máy in
 干活儿	gànhuór	làm việc (chân tay)
+# Bài 54: Từ bổ sung
+塑料袋	sùliàodài	túi ni lông
+大使馆	dàshǐguǎn	đại sứ quán
+充电器	chōngdiànqì	cục sạc
+售货员	shòuhuòyuán	nhân viên bán hàng
+做生意	zuò shēngyi	làm ăn, buôn bán
+孤单	gūdān	cô đơn
+流泪	liúlèi	rơi nước mắt
+登山	dēngshān	leo núi (môn thể thao)

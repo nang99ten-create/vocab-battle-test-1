@@ -1,25 +1,25 @@
 # Gia đình và bạn bè
 dad guest neighbor friendly king lady gentleman youth childhood birth marriage lovely personality habit fellow relationship native hi dear everywhere
 # Bữa ăn
-meal breakfast lunch dinner cook taste sweet fresh meat fruit egg milk tea coffee wine cup glass plate bottle dish mix diet fat empty feed
+meal breakfast lunch dinner cook taste sweet fresh meat fruit egg milk tea coffee wine cup glass plate bottle dish mix diet fat empty feed chicken beef juice vegetable potato tomato sugar salt cake cookie chocolate cream soup salad sandwich pizza pork banana lemon grape onion carrot sauce spoon fork knife bowl
 # Trong nhà
-kitchen bedroom hall yard chair desk bag tape wash cheap expensive pretty clean tool hole wood plastic glass metal frame quiet
+kitchen bedroom hall yard chair desk bag tape wash cheap expensive pretty clean tool hole wood plastic glass metal frame quiet fridge refrigerator sofa couch lamp curtain shower pillow blanket
 # Quần áo và màu sắc
-shirt shoe coat hat pocket suit chain gold brown yellow gray pair label fashion beauty suitable tiny weak thin thick soft
+shirt shoe coat hat pocket suit chain gold brown yellow gray pair label fashion beauty suitable tiny weak thin thick soft purple pants shorts socks jeans
 # Sức khỏe
-sick ill hurt pain blood skin leg finger shoulder neck ear mouth brain bone breath tear nurse medicine medical healthy illness injury emergency alive safe
+sick ill hurt pain blood skin leg finger shoulder neck ear mouth brain bone breath tear nurse medicine medical healthy illness injury emergency alive safe knee stomach tooth nose dentist pharmacy toe elbow
 # Thời tiết
-weather wind warm cool dry heat rain snow storm ice sun sky climate temperature smoke wave winter spring freeze blow
+weather wind warm cool dry heat rain snow storm ice sun sky climate temperature smoke wave winter spring freeze blow cloud cloudy sunny rainy autumn umbrella
 # Thiên nhiên
-river lake hill mountain forest island beach coast stone earth farm farmer flower root seed bird horse cat mouse wild crop hunt landscape
+river lake hill mountain forest island beach coast stone earth farm farmer flower root seed bird horse cat mouse wild crop hunt landscape monkey tiger lion duck rabbit snake elephant sheep moon zoo
 # Đi lại
-ride drive driver taxi bike boat ship plane flight traffic wheel tire vehicle passenger crash jump climb escape rush path bridge
+ride drive driver taxi bike boat ship plane flight traffic wheel tire vehicle passenger crash jump climb escape rush path bridge subway truck bicycle motorcycle passport suitcase
 # Du lịch
 tour tourist journey visitor ticket guide map abroad camp swim luggage accommodation pilot aircraft launch wake tonight twice famous museum
 # Chỉ đường và vị trí
 left north south east west corner spot edge bottom top location distance straight nearby opposite upper somewhere anywhere elsewhere route locate
 # Khu phố và đất nước
-neighborhood district county region regional urban rural northern southern border occupy resident citizen passage tip narrow
+neighborhood district county region regional urban rural northern southern border occupy resident citizen passage tip narrow supermarket bakery cinema
 # Mua sắm
 gift collect sample size cash exchange discount brand quality pack package delivery advertise advertisement ad deliver selection select sheet flat
 # Tiền bạc
@@ -29,25 +29,25 @@ boss secretary senior colleague assistant employ employer employment hire labor 
 # Công ty
 corporate corporation executive administration division branch sector manufacturer manufacture producer owner chairman representative factory license appointment appoint temporary retire unemployment
 # Trường học
-lesson library grade graduate principal professor academic education educational educate instruction master mathematics examination spell phrase sentence topic title outline
+lesson library grade graduate principal professor academic education educational educate instruction master mathematics examination spell phrase sentence topic title outline homework exam dictionary
 # Viết và đọc
 writer novel chapter text reader print literature article editor reporter journalist quote brief introduction description definition explanation summary extra update
 # Trò chuyện
 advice advise joke repeat correct inform warn remind explain remark speaker shout secret tone reaction complain complaint excuse communicate emphasize illustrate
 # Cảm xúc
-glad sad afraid angry funny wonderful excite cry kiss hate bother relax lucky luck proud amaze terrible strange shock grateful calm emotion emotional
+glad sad afraid angry funny wonderful excite cry kiss hate bother relax lucky luck proud amaze terrible strange shock grateful calm emotion emotional tired bored lonely lazy thirsty
 # Giải trí
-video camera photo photograph band concert theater actor artist drama studio musical pop scene fan theme classic exhibition exhibit cast audience toy
+video camera photo photograph band concert theater actor artist drama studio musical pop scene fan theme classic exhibition exhibit cast audience toy soccer basketball baseball guitar piano singer
 # Thể thao
 ball football tennis coach shoot beat kick compete competitive victory defeat winner award celebrate team bet row speed
 # Số lượng
-count dozen extra additional double multiple plus minimum maximum percentage majority rare plenty none equal scale load volume sum length capacity
+count dozen extra additional double multiple plus minimum maximum percentage majority rare plenty none equal scale load volume sum length capacity billion fourth fifth
 # Hình dạng và kích thước
 circle square column row index peak tall broad rank vary variable proportion enormous massive huge vast heavy bright sharp tough
 # Hành động bằng tay
 hang lift lay roll shake switch lock shut tie bind attach stick slip knock slide split swing stretch install block shot burn mark
 # Công nghệ
-software electronic online mobile code disk chip output device signal channel monitor connect connection equipment radio user transfer update repair operate
+software electronic online mobile code disk chip output device signal channel monitor connect connection equipment radio user transfer update repair operate internet website laptop keyboard printer
 # Khoa học
 scientist scientific experiment researcher gas fuel engine engineer nuclear chemical component element mechanism core motion instrument surface atmosphere waste combine combination
 # Trạng từ hay gặp

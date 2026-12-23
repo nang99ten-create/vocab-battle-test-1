@@ -44,6 +44,9 @@
 どなた		vị nào
 お願いします	おねがいします	làm ơn, xin nhờ
 どうぞよろしく		rất mong được giúp đỡ
+さん		anh, chị, cô, chú (gắn sau tên)
+語	ご	tiếng, ngôn ngữ (gắn sau tên nước)
+たち		các, những (gắn sau từ chỉ người)
 # Bài 4: Cái này, cái kia
 これ		cái này
 それ		cái đó
@@ -68,6 +71,9 @@
 車	くるま	xe ô tô
 机	つくえ	cái bàn học
 いす		cái ghế
+そう		đúng vậy, thế
+どんな		như thế nào, loại nào
+ああ		à, ồ (cảm thán)
 # Bài 5: Số đếm
 一	いち	số một
 二	に	số hai
@@ -85,6 +91,8 @@
 ゼロ		số không
 零	れい	số không (cách đọc Hán)
 半	はん	một nửa, rưỡi
+歳	さい	tuổi (đếm tuổi)
+番	ばん	số, số thứ tự
 # Bài 6: Ở đâu
 ここ		chỗ này
 そこ		chỗ đó
@@ -132,6 +140,8 @@
 大人	おとな	người lớn
 奥さん	おくさん	vợ (của người khác)
 主人	しゅじん	chồng (của mình)
+うち		nhà (của mình)
+おじさん		chú, bác, cậu
 # Bài 8: Đồ ăn, đồ uống
 お茶	おちゃ	trà
 コーヒー		cà phê
@@ -178,6 +188,10 @@
 何時	なんじ	mấy giờ
 四時	よじ	bốn giờ
 九時	くじ	chín giờ
+時	じ	giờ (đồng hồ)
+分	ふん	phút
+ころ		khoảng, lúc, hồi
+過ぎ	すぎ	quá, hơn (giờ)
 # Bài 10: Thứ trong tuần
 月曜日	げつようび	thứ hai
 火曜日	かようび	thứ ba
@@ -193,6 +207,8 @@
 先週	せんしゅう	tuần trước
 今週末	こんしゅうまつ	cuối tuần này
 休み	やすみ	ngày nghỉ, giờ nghỉ
+週間	しゅうかん	tuần (đếm số tuần)
+か月	かげつ	tháng (đếm số tháng)
 # Bài 11: Mỗi ngày làm gì
 起きる	おきる	thức dậy
 寝る	ねる	ngủ
@@ -306,6 +322,7 @@
 本屋	ほんや	hiệu sách
 花屋	はなや	tiệm hoa
 パン屋	パンや	tiệm bánh mì
+ない		không có
 # Bài 16: Mua sắm và đếm đồ
 お金	おかね	tiền
 いくら		bao nhiêu tiền
@@ -332,6 +349,16 @@
 買い物	かいもの	mua sắm
 ください		xin hãy, cho tôi
 財布	さいふ	cái ví
+円	えん	yên (tiền Nhật)
+個	こ	cái, quả (đếm đồ nhỏ)
+枚	まい	tờ, tấm, cái (đếm đồ mỏng)
+冊	さつ	quyển (đếm sách vở)
+台	だい	chiếc (đếm xe, máy)
+匹	ひき	con (đếm thú nhỏ)
+杯	はい	cốc, bát (đếm đồ uống)
+回	かい	lần (đếm số lần)
+階	かい	tầng (đếm tầng nhà)
+屋	や	tiệm, cửa hàng (gắn sau tên hàng)
 # Bài 17: Màu sắc
 色	いろ	màu sắc
 白	しろ	màu trắng
@@ -366,6 +393,7 @@
 はく		mặc, đi (quần, giày)
 かける		gọi (điện thoại)
 脱ぐ	ぬぐ	cởi (quần áo)
+かぶる		đội (mũ)
 # Bài 19: Cơ thể và sức khỏe
 体	からだ	cơ thể
 頭	あたま	cái đầu
@@ -440,6 +468,7 @@
 いただきます		mời dùng bữa (nói trước khi ăn)
 ごちそうさま		cảm ơn vì bữa ăn (nói sau khi ăn)
 喫茶店	きっさてん	quán cà phê
+醤油	しょうゆ	nước tương
 # Bài 23: Thời tiết và thiên nhiên
 天気	てんき	thời tiết
 雨	あめ	mưa
@@ -465,6 +494,7 @@
 東京	とうきょう	Tokyo
 京都	きょうと	Kyoto
 大阪	おおさか	Osaka
+月	つき	mặt trăng
 # Bài 24: Mùa và lịch
 春	はる	mùa xuân
 夏	なつ	mùa hè
@@ -511,6 +541,8 @@
 十月	じゅうがつ	tháng mười
 十一月	じゅういちがつ	tháng mười một
 十二月	じゅうにがつ	tháng mười hai
+月	がつ	tháng (trong lịch)
+日	にち	ngày (trong lịch)
 # Bài 26: Ở trường
 授業	じゅぎょう	giờ học
 クラス		lớp học
@@ -534,6 +566,9 @@
 ページ		trang (sách)
 生徒	せいと	học sinh
 番号	ばんごう	số (điện thoại, nhà)
+ひらがな		chữ Hiragana
+カタカナ		chữ Katakana
+本当	ほんとう	thật, sự thật
 # Bài 27: Động từ hằng ngày (1)
 待つ	まつ	chờ đợi
 持つ	もつ	cầm, có
@@ -612,6 +647,8 @@
 外国人	がいこくじん	người nước ngoài
 プール		bể bơi
 八百屋	やおや	cửa hàng rau
+側	がわ	phía, bên
+曲がる	まがる	rẽ, quẹo
 # Bài 31: Tính từ thêm (1)
 長い	ながい	dài
 短い	みじかい	ngắn
@@ -699,6 +736,7 @@
 だけ		chỉ (đứng sau danh từ)
 より		hơn (so sánh)
 など		vân vân
+じゃあ		vậy thì, thế thì
 # Bài 36: Con người và công việc (1)
 生まれる	うまれる	được sinh ra
 二十歳	はたち	hai mươi tuổi
@@ -791,3 +829,6 @@
 さあ		nào, thôi nào
 ええ		vâng, ừ
 そうして		rồi thì
+度	ど	lần, độ
+誰か	だれか	ai đó
+縦	たて	chiều dọc

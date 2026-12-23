@@ -10,6 +10,8 @@
 旅游	lǚyóu	du lịch
 地	de	một cách (trợ từ trạng ngữ)	的
 出	chū	ra
+春节	Chūnjié	Tết Nguyên đán
+回国	huíguó	về nước
 最	zuì	nhất
 为什么	wèi shénme	tại sao
 运动	yùndòng	vận động, thể thao
@@ -33,6 +35,7 @@
 楼	lóu	tầng, tòa nhà
 门口	ménkǒu	cửa ra vào
 包	bāo	túi, bao, gói
+刷牙	shuāyá	đánh răng
 每	měi	mỗi
 身体	shēntǐ	cơ thể, sức khỏe
 # Chương 3: Cái màu đỏ là của tôi (1)
@@ -51,6 +54,7 @@
 那样	nàyàng	như thế kia
 万	wàn	vạn, mười nghìn
 送	sòng	tặng, tiễn
+蓝色	lánsè	màu xanh lam
 # Chương 3: Cái màu đỏ là của tôi (2)
 爷爷	yéye	ông nội
 奶奶	nǎinai	bà nội
@@ -68,6 +72,7 @@
 个子	gèzi	vóc người, chiều cao
 高	gāo	cao
 长	cháng	dài	常
+全家	quánjiā	cả nhà
 # Chương 4: Đã... rồi
 已经	yǐjīng	đã, rồi
 介绍	jièshào	giới thiệu
@@ -100,6 +105,9 @@
 一起	yìqǐ	cùng nhau
 还是	háishi	hay là, vẫn
 得	de	được, đến mức (trợ từ sau động từ)	的
+服务员	fúwùyuán	nhân viên phục vụ
+羊肉	yángròu	thịt dê, thịt cừu
+面条	miàntiáo	mì sợi
 # Chương 6: Vì sao, cho nên
 因为	yīnwèi	bởi vì
 所以	suǒyǐ	cho nên
@@ -155,6 +163,7 @@
 上去	shàngqù	lên trên (đi)
 出来	chūlái	ra đây
 进	jìn	vào, tiến
+公共汽车	gōnggòng qìchē	xe buýt công cộng
 # Chương 9: Đề nhiều quá, chưa làm xong
 班	bān	lớp, ca
 教室	jiàoshì	phòng học
@@ -175,6 +184,8 @@
 考试	kǎoshì	kỳ thi, thi
 准备	zhǔnbèi	chuẩn bị
 次	cì	lần (lượng từ)
+第一	dì-yī	thứ nhất
+生词	shēngcí	từ mới
 # Chương 10: Đừng tìm nữa
 头	tóu	cái đầu
 手	shǒu	bàn tay
@@ -210,3 +221,5 @@
 有意思	yǒu yìsi	thú vị
 没意思	méi yìsi	chán, vô vị
 一会儿	yíhuìr	một lát
+爬山	páshān	leo núi
+熊猫	xióngmāo	gấu trúc

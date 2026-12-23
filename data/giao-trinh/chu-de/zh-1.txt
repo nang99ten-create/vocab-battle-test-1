@@ -126,6 +126,7 @@
 这边	zhèbiān	bên này
 那边	nàbiān	bên kia, đằng kia
 外边	wàibian	bên ngoài, phía ngoài
+没	méi	không, chưa
 # Bài 11: Hôm nay, ngày mai
 今天	jīntiān	hôm nay
 明天	míngtiān	ngày mai
@@ -157,6 +158,7 @@
 白天	báitiān	ban ngày
 早	zǎo	sớm, chào buổi sáng
 晚	wǎn	muộn, tối
+下次	xià cì	lần sau
 # Bài 13: Đồ ăn, đồ uống
 吃	chī	ăn
 喝	hē	uống
@@ -224,6 +226,7 @@
 唱	chàng	hát
 歌	gē	bài hát
 不要	búyào	đừng
+唱歌	chànggē	hát
 # Bài 16: Trường học và nơi làm
 大学	dàxué	trường đại học
 小学	xiǎoxué	trường tiểu học
@@ -242,6 +245,7 @@
 书店	shūdiàn	hiệu sách
 饭店	fàndiàn	khách sạn, nhà hàng
 电影院	diànyǐngyuàn	rạp chiếu phim
+英语	Yīngyǔ	tiếng Anh
 # Bài 17: Mua sắm
 钱	qián	tiền
 块	kuài	tệ (tiền), miếng
@@ -270,12 +274,15 @@
 电视	diànshì	ti vi
 电话	diànhuà	điện thoại
 电影	diànyǐng	phim điện ảnh
+楼上	lóushàng	trên lầu
+楼下	lóuxià	dưới lầu
 # Bài 19: Đi lại
 车	chē	xe
 火车	huǒchē	tàu hỏa
 飞机	fēijī	máy bay
 出租车	chūzūchē	xe taxi
 开车	kāichē	lái xe
+北京	Běijīng	Bắc Kinh
 # Bài 20: Thời tiết và sức khỏe
 天气	tiānqì	thời tiết
 热	rè	nóng

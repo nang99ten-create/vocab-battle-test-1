@@ -1,0 +1,31 @@
+@Khu phố và nơi chốn
++区|く|quận|私は新宿区に住んでいます。|Tôi sống ở quận Shinjuku.
++通り|とおり|con đường, phố|この通りは車が多いです。|Con đường này nhiều xe.
++軒|けん|căn (đếm nhà)|家が三軒あります。|Có ba căn nhà.
+@Kính ngữ thường gặp
++ございます||có, là (lịch sự)|こちらにございます。|Dạ ở đằng này ạ.
++様|さま|ngài, quý khách (kính trọng)|田中様、どうぞ。|Mời ngài Tanaka.
++失礼|しつれい|thất lễ, xin phép|お先に失礼します。|Tôi xin phép về trước.
+@Trường học
++学部|がくぶ|khoa (đại học)|兄は医学部の学生です。|Anh tôi là sinh viên khoa y.
+@Đi làm
++会|かい|buổi họp, hội|明日、会があります。|Ngày mai có buổi họp.
++員|いん|nhân viên, thành viên (hậu tố)|姉は図書館員です。|Chị tôi là nhân viên thư viện.
+@Mua sắm
++製|せい|làm tại, sản xuất ở|この時計は日本製です。|Đồng hồ này sản xuất ở Nhật.
+@Chuyện hằng ngày
++式|しき|lễ, nghi thức|来月、結婚式があります。|Tháng sau có lễ cưới.
++しまう||cất đi, lỡ mất|本を箱にしまいました。|Tôi đã cất sách vào hộp.
++点ける|つける|bật (đèn, máy)|電気を点けてください。|Hãy bật đèn lên.
+@Mức độ và số lượng
++ばかり||toàn là, vừa mới|弟はゲームばかりしています。|Em trai tôi toàn chơi game.
++おき||cách mỗi|一日おきに走ります。|Cứ cách một ngày tôi lại chạy bộ.
++代|だい|độ tuổi, thời|父は五十代です。|Bố tôi ở độ tuổi năm mươi.
+@Từ nối và phó từ
++まま||nguyên như vậy|靴のまま入らないでください。|Xin đừng để nguyên giày mà vào.
++よると||theo như|ニュースによると、明日は雨です。|Theo bản tin thì ngày mai mưa.
++ついて||về (chủ đề)|日本の文化について話します。|Tôi sẽ nói về văn hóa Nhật.
+@Tính chất
++にくい||khó (làm gì)|この字は読みにくいです。|Chữ này khó đọc.
+@Suy nghĩ và ý kiến
++人気|にんき|sự yêu thích, nổi tiếng|この歌は人気があります。|Bài hát này được yêu thích.

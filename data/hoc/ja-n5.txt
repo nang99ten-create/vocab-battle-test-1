@@ -19,9 +19,9 @@
 犬	いぬ	con chó
 猫	ねこ	con mèo
 男	おとこ	đàn ông
-# Chương 1: Giới thiệu bản thân (2)
 女	おんな	phụ nữ
 子供	こども	trẻ em
+# Chương 1: Giới thiệu bản thân (2)
 友達	ともだち	bạn bè
 先生	せんせい	thầy cô giáo
 学生	がくせい	sinh viên, học sinh
@@ -40,10 +40,13 @@
 銀行員	ぎんこういん	nhân viên ngân hàng
 留学生	りゅうがくせい	du học sinh
 誰	だれ	ai
-# Chương 1: Giới thiệu bản thân (3)
 どなた		vị nào
 お願いします	おねがいします	làm ơn, xin nhờ
 どうぞよろしく		rất mong được giúp đỡ
+さん		anh, chị, cô, chú (gắn sau tên)
+# Chương 1: Giới thiệu bản thân (3)
+語	ご	tiếng, ngôn ngữ (gắn sau tên nước)
+たち		các, những (gắn sau từ chỉ người)
 一	いち	số một
 二	に	số hai
 三	さん	số ba
@@ -60,9 +63,11 @@
 ゼロ		số không
 零	れい	số không (cách đọc Hán)
 半	はん	một nửa, rưỡi
+歳	さい	tuổi (đếm tuổi)
+番	ばん	số, số thứ tự
 何歳	なんさい	mấy tuổi
 二十歳	はたち	hai mươi tuổi
-# Chương 2: Đồ vật quanh ta
+# Chương 2: Đồ vật quanh ta (1)
 これ		cái này
 それ		cái đó
 あれ		cái kia
@@ -77,6 +82,7 @@
 かばん		cặp, túi xách
 辞書	じしょ	từ điển
 雑誌	ざっし	tạp chí
+# Chương 2: Đồ vật quanh ta (2)
 新聞	しんぶん	báo giấy
 ノート		quyển vở
 ペン		cây bút
@@ -86,6 +92,9 @@
 車	くるま	xe ô tô
 机	つくえ	cái bàn học
 いす		cái ghế
+そう		đúng vậy, thế
+どんな		như thế nào, loại nào
+ああ		à, ồ (cảm thán)
 ええ		vâng, ừ
 物	もの	đồ vật
 # Chương 3: Ở đâu, bao nhiêu tiền (1)
@@ -109,13 +118,13 @@
 コンビニ		cửa hàng tiện lợi
 レストラン		nhà hàng
 ホテル		khách sạn
+# Chương 3: Ở đâu, bao nhiêu tiền (2)
 図書館	としょかん	thư viện
 大学	だいがく	trường đại học
 大使館	たいしかん	đại sứ quán
 お金	おかね	tiền
 いくら		bao nhiêu tiền
 いくつ		mấy cái, mấy tuổi
-# Chương 3: Ở đâu, bao nhiêu tiền (2)
 一つ	ひとつ	một cái
 二つ	ふたつ	hai cái
 三つ	みっつ	ba cái
@@ -131,6 +140,7 @@
 四人	よにん	bốn người
 何人	なんにん	mấy người
 一枚	いちまい	một tờ (vật mỏng)
+# Chương 3: Ở đâu, bao nhiêu tiền (3)
 一本	いっぽん	một cây (vật dài)
 一冊	いっさつ	một quyển
 一台	いちだい	một chiếc (máy, xe)
@@ -138,6 +148,16 @@
 買い物	かいもの	mua sắm
 ください		xin hãy, cho tôi
 財布	さいふ	cái ví
+円	えん	yên (tiền Nhật)
+個	こ	cái, quả (đếm đồ nhỏ)
+枚	まい	tờ, tấm, cái (đếm đồ mỏng)
+冊	さつ	quyển (đếm sách vở)
+台	だい	chiếc (đếm xe, máy)
+匹	ひき	con (đếm thú nhỏ)
+杯	はい	cốc, bát (đếm đồ uống)
+回	かい	lần (đếm số lần)
+階	かい	tầng (đếm tầng nhà)
+屋	や	tiệm, cửa hàng (gắn sau tên hàng)
 一階	いっかい	tầng một
 二階	にかい	tầng hai
 エレベーター		thang máy
@@ -163,9 +183,13 @@
 何時	なんじ	mấy giờ
 四時	よじ	bốn giờ
 九時	くじ	chín giờ
+時	じ	giờ (đồng hồ)
+分	ふん	phút
+ころ		khoảng, lúc, hồi
+過ぎ	すぎ	quá, hơn (giờ)
 月曜日	げつようび	thứ hai
-火曜日	かようび	thứ ba
 # Chương 4: Giờ giấc và một ngày (2)
+火曜日	かようび	thứ ba
 水曜日	すいようび	thứ tư
 木曜日	もくようび	thứ năm
 金曜日	きんようび	thứ sáu
@@ -178,6 +202,8 @@
 先週	せんしゅう	tuần trước
 今週末	こんしゅうまつ	cuối tuần này
 休み	やすみ	ngày nghỉ, giờ nghỉ
+週間	しゅうかん	tuần (đếm số tuần)
+か月	かげつ	tháng (đếm số tháng)
 起きる	おきる	thức dậy
 寝る	ねる	ngủ
 働く	はたらく	làm việc
@@ -211,9 +237,9 @@
 荷物	にもつ	hành lý
 旅行	りょこう	du lịch
 一日	いちにち	một ngày
-# Chương 5: Đi lại (2)
 二日	ふつか	ngày mùng 2, hai ngày
 三日	みっか	ngày mùng 3, ba ngày
+# Chương 5: Đi lại (2)
 四日	よっか	ngày mùng 4, bốn ngày
 五日	いつか	ngày mùng 5, năm ngày
 六日	むいか	ngày mùng 6, sáu ngày
@@ -234,6 +260,9 @@
 十月	じゅうがつ	tháng mười
 十一月	じゅういちがつ	tháng mười một
 十二月	じゅうにがつ	tháng mười hai
+月	つき	mặt trăng
+月	がつ	tháng (trong lịch)
+日	にち	ngày (trong lịch)
 誕生日	たんじょうび	sinh nhật
 # Chương 6: Ăn uống, rủ nhau (1)
 食べる	たべる	ăn
@@ -294,8 +323,8 @@
 紙	かみ	giấy
 花	はな	bông hoa
 もう		đã, rồi
-# Chương 7: Cho và nhận (2)
 まだ		vẫn, chưa
+# Chương 7: Cho và nhận (2)
 父	ちち	bố (của mình)
 母	はは	mẹ (của mình)
 お父さん	おとうさん	bố
@@ -318,6 +347,8 @@
 大人	おとな	người lớn
 奥さん	おくさん	vợ (của người khác)
 主人	しゅじん	chồng (của mình)
+うち		nhà (của mình)
+おじさん		chú, bác, cậu
 # Chương 8: Miêu tả người và nơi chốn (1)
 大きい	おおきい	to, lớn
 小さい	ちいさい	nhỏ
@@ -405,6 +436,7 @@
 本屋	ほんや	hiệu sách
 花屋	はなや	tiệm hoa
 パン屋	パンや	tiệm bánh mì
+ない		không có
 村	むら	ngôi làng
 # Chương 10: Có gì, ở đâu (2)
 建物	たてもの	tòa nhà
@@ -429,6 +461,8 @@
 外国人	がいこくじん	người nước ngoài
 プール		bể bơi
 八百屋	やおや	cửa hàng rau
+側	がわ	phía, bên
+曲がる	まがる	rẽ, quẹo
 # Chương 11: Trong nhà và trên bàn ăn (1)
 アパート		căn hộ, chung cư
 台所	だいどころ	nhà bếp
@@ -451,8 +485,8 @@
 昼御飯	ひるごはん	bữa trưa
 晩御飯	ばんごはん	bữa tối
 夕飯	ゆうはん	bữa cơm tối
-# Chương 11: Trong nhà và trên bàn ăn (2)
 お弁当	おべんとう	cơm hộp
+# Chương 11: Trong nhà và trên bàn ăn (2)
 お皿	おさら	cái đĩa
 コップ		cái cốc thủy tinh
 カップ		cái cốc có quai
@@ -473,6 +507,7 @@
 いただきます		mời dùng bữa (nói trước khi ăn)
 ごちそうさま		cảm ơn vì bữa ăn (nói sau khi ăn)
 喫茶店	きっさてん	quán cà phê
+醤油	しょうゆ	nước tương
 だけ		chỉ (đứng sau danh từ)
 # Chương 12: So sánh, mùa và thời tiết (1)
 天気	てんき	thời tiết
@@ -572,8 +607,8 @@
 無くす	なくす	làm mất
 あびる		tắm, dội nước
 かかる		tốn, mất (thời gian, tiền)
-# Chương 14: Nhờ vả, đang làm gì (2)
 やる		làm (thân mật)
+# Chương 14: Nhờ vả, đang làm gì (2)
 コピーする		sao chép, phô tô
 低い	ひくい	thấp
 煩い	うるさい	ồn ào
@@ -588,6 +623,9 @@
 たて		chiều dọc
 さあ		nào, thôi nào
 そうして		rồi thì
+度	ど	lần, độ
+誰か	だれか	ai đó
+縦	たて	chiều dọc
 # Chương 15: Xin phép và cấm (1)
 服	ふく	quần áo
 シャツ		áo sơ mi
@@ -608,6 +646,7 @@
 はく		mặc, đi (quần, giày)
 かける		gọi (điện thoại)
 脱ぐ	ぬぐ	cởi (quần áo)
+かぶる		đội (mũ)
 知る	しる	biết
 住む	すむ	sống, cư trú
 座る	すわる	ngồi
@@ -697,7 +736,7 @@
 結構	けっこう	tốt, khá là
 同じ	おなじ	giống nhau
 いろいろ		nhiều loại, đa dạng
-# Chương 17: Phải làm, không phải làm
+# Chương 17: Phải làm, không phải làm (1)
 授業	じゅぎょう	giờ học
 クラス		lớp học
 宿題	しゅくだい	bài tập về nhà
@@ -712,6 +751,7 @@
 忘れる	わすれる	quên
 漢字	かんじ	chữ Hán
 英語	えいご	tiếng Anh
+# Chương 17: Phải làm, không phải làm (2)
 言葉	ことば	từ ngữ, lời nói
 意味	いみ	ý nghĩa
 文章	ぶんしょう	đoạn văn
@@ -719,6 +759,9 @@
 ページ		trang (sách)
 生徒	せいと	học sinh
 番号	ばんごう	số (điện thoại, nhà)
+ひらがな		chữ Hiragana
+カタカナ		chữ Katakana
+本当	ほんとう	thật, sự thật
 薬	くすり	thuốc
 病気	びょうき	bệnh, ốm
 大切	たいせつ	quan trọng
@@ -770,6 +813,7 @@
 たぶん		có lẽ
 ちょうど		vừa đúng
 など		vân vân
+じゃあ		vậy thì, thế thì
 なる		trở thành
 # Chương 20: Nói tự nhiên hơn
 行ってきます	いってきます	con đi đây (khi ra khỏi nhà)

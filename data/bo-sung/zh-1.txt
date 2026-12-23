@@ -1,0 +1,13 @@
+@Cái này, ở đâu
++没|méi|không, chưa|我没去学校。|Tôi không đi đến trường.
+@Đi lại
++北京|Běijīng|Bắc Kinh|我想去北京。|Tôi muốn đi Bắc Kinh.
+@Biết, có thể, thích
++唱歌|chànggē|hát|她喜欢唱歌。|Cô ấy thích hát.
+@Trường học và nơi làm
++英语|Yīngyǔ|tiếng Anh|我会说英语。|Tôi biết nói tiếng Anh.
+@Đồ trong nhà
++楼上|lóushàng|trên lầu|他在楼上。|Anh ấy ở trên lầu.
++楼下|lóuxià|dưới lầu|妈妈在楼下。|Mẹ ở dưới lầu.
+@Mấy giờ rồi
++下次|xià cì|lần sau|下次见！|Hẹn gặp lần sau!

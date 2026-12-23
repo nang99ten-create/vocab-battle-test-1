@@ -1,0 +1,94 @@
+@Xin chào
+<hello
+<bye
++goodbye||tạm biệt|She said goodbye to me.|Cô ấy đã nói lời tạm biệt với tôi.
+@Từ đầu tiên
++your||của bạn|What is your name?|Bạn tên là gì?
++his||của anh ấy|His name is John.|Tên anh ấy là John.
++her||của cô ấy; cô ấy (tân ngữ)|Her house is big.|Nhà của cô ấy lớn.
++its||của nó|The dog likes its food.|Con chó thích đồ ăn của nó.
++our||của chúng tôi|This is our car.|Đây là xe của chúng tôi.
++their||của họ|Their house is new.|Nhà của họ mới.
++me||tôi (tân ngữ)|Please help me.|Làm ơn giúp tôi.
++him||anh ấy (tân ngữ)|I know him.|Tôi biết anh ấy.
++us||chúng tôi (tân ngữ)|Come with us.|Hãy đi cùng chúng tôi.
++them||họ (tân ngữ)|I like them.|Tôi thích họ.
++yours||cái của bạn|Is this book yours?|Quyển sách này là của bạn à?
+@Con người và gia đình
++grandfather||ông nội, ông ngoại|My grandfather is eighty.|Ông tôi tám mươi tuổi.
+<grandmother
++boyfriend||bạn trai|Her boyfriend is tall.|Bạn trai cô ấy cao.
++girlfriend||bạn gái|His girlfriend is a doctor.|Bạn gái anh ấy là bác sĩ.
+<uncle
+<aunt
+<cousin
+@Cái này, cái kia
++these||những cái này|These are my books.|Đây là những quyển sách của tôi.
++those||những cái kia|Those are his shoes.|Kia là đôi giày của anh ấy.
+@Số và số lượng
++zero||số không|The number is zero.|Con số là không.
++three||ba|I have three dogs.|Tôi có ba con chó.
++four||bốn|She has four children.|Cô ấy có bốn đứa con.
++five||năm (số 5)|There are five people here.|Ở đây có năm người.
++six||sáu|I get up at six.|Tôi dậy lúc sáu giờ.
++seven||bảy|A week has seven days.|Một tuần có bảy ngày.
++eight||tám|He works eight hours a day.|Anh ấy làm việc tám tiếng một ngày.
++nine||chín|The store opens at nine.|Cửa hàng mở lúc chín giờ.
++ten||mười|I have ten dollars.|Tôi có mười đô la.
++eleven||mười một|My son is eleven.|Con trai tôi mười một tuổi.
++twelve||mười hai|A year has twelve months.|Một năm có mười hai tháng.
++thirteen||mười ba|She is thirteen years old.|Cô bé mười ba tuổi.
++fourteen||mười bốn|We need fourteen tables.|Chúng tôi cần mười bốn cái bàn.
++fifteen||mười lăm|Wait fifteen minutes.|Hãy đợi mười lăm phút.
++sixteen||mười sáu|He is sixteen.|Cậu ấy mười sáu tuổi.
++seventeen||mười bảy|There are seventeen students.|Có mười bảy học sinh.
++eighteen||mười tám|My sister is eighteen.|Em gái tôi mười tám tuổi.
++nineteen||mười chín|The bus is number nineteen.|Xe buýt là số mười chín.
++twenty||hai mươi|It costs twenty dollars.|Nó giá hai mươi đô la.
++thirty||ba mươi|The class has thirty students.|Lớp có ba mươi học sinh.
++forty||bốn mươi|My father is forty.|Bố tôi bốn mươi tuổi.
++fifty||năm mươi|We sold fifty books.|Chúng tôi đã bán năm mươi quyển sách.
++sixty||sáu mươi|An hour has sixty minutes.|Một giờ có sáu mươi phút.
++seventy||bảy mươi|My mother is seventy.|Mẹ tôi bảy mươi tuổi.
++eighty||tám mươi|The room costs eighty dollars.|Căn phòng giá tám mươi đô la.
++ninety||chín mươi|He is ninety years old.|Ông ấy chín mươi tuổi.
++hundred||một trăm|I need a hundred dollars.|Tôi cần một trăm đô la.
++thousand||một nghìn|A thousand people came.|Một nghìn người đã đến.
++million||một triệu|The city has a million people.|Thành phố có một triệu dân.
++third||thứ ba|This is my third cup of coffee.|Đây là cốc cà phê thứ ba của tôi.
+@Thời gian
++Monday||thứ Hai|I work on Monday.|Tôi làm việc vào thứ Hai.
++Tuesday||thứ Ba|See you on Tuesday.|Hẹn gặp bạn thứ Ba.
++Wednesday||thứ Tư|The test is on Wednesday.|Bài kiểm tra vào thứ Tư.
++Thursday||thứ Năm|We meet every Thursday.|Chúng tôi gặp nhau mỗi thứ Năm.
++Friday||thứ Sáu|I am free on Friday.|Thứ Sáu tôi rảnh.
++Saturday||thứ Bảy|The bank is closed on Saturday.|Ngân hàng đóng cửa vào thứ Bảy.
++Sunday||Chủ nhật|We go to the park on Sunday.|Chủ nhật chúng tôi đi công viên.
++January||tháng Một|It is cold in January.|Tháng Một trời lạnh.
++February||tháng Hai|My birthday is in February.|Sinh nhật tôi vào tháng Hai.
+<march
++April||tháng Tư|The class starts in April.|Lớp học bắt đầu vào tháng Tư.
++June||tháng Sáu|We have a holiday in June.|Chúng tôi có kỳ nghỉ vào tháng Sáu.
++July||tháng Bảy|It is very hot in July.|Tháng Bảy rất nóng.
++August||tháng Tám|They travel in August.|Họ đi du lịch vào tháng Tám.
++September||tháng Chín|School opens in September.|Trường khai giảng vào tháng Chín.
++October||tháng Mười|I will visit you in October.|Tháng Mười tôi sẽ đến thăm bạn.
++November||tháng Mười Một|He started work in November.|Anh ấy bắt đầu đi làm vào tháng Mười Một.
++December||tháng Mười Hai|The store is busy in December.|Cửa hàng đông khách vào tháng Mười Hai.
+<birthday
+@Nhà cửa và đồ dùng
++building||tòa nhà|The bank is in this building.|Ngân hàng nằm trong tòa nhà này.
++pencil||bút chì|Do you have a pencil?|Bạn có bút chì không?
++notebook||quyển vở|Write it in your notebook.|Hãy viết nó vào vở của bạn.
++toilet||nhà vệ sinh, bồn cầu|Where is the toilet?|Nhà vệ sinh ở đâu?
+@Mỗi ngày
+<rice
+<bread
+<hungry
+<airport
+@Thiên nhiên
+<pig
+<cow
+@Màu sắc và miêu tả
+<pink
+<orange

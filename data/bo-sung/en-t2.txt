@@ -1,0 +1,118 @@
+@Bữa ăn
+<chicken
+<beef
+<juice
+<vegetable
+<potato
+<tomato
+<sugar
+<salt
+<cake
+<cookie
+<chocolate
+<cream
+<soup
+<salad
+<sandwich
+<pizza
++pork||thịt lợn|I don't eat pork.|Tôi không ăn thịt lợn.
++banana||quả chuối|He eats a banana every morning.|Sáng nào anh ấy cũng ăn một quả chuối.
++lemon||quả chanh vàng|Put some lemon in your tea.|Hãy cho chút chanh vào trà của bạn.
++grape||quả nho|These grapes are very sweet.|Những quả nho này rất ngọt.
++onion||hành tây|This soup has onion in it.|Món súp này có hành tây.
++carrot||cà rốt|Rabbits like carrots.|Thỏ thích cà rốt.
++sauce||nước xốt|Would you like some sauce?|Bạn có muốn chút nước xốt không?
++spoon||cái thìa|Can I have a spoon, please?|Cho tôi xin một cái thìa được không?
+<fork
+<knife
+<bowl
+@Trong nhà
++fridge||tủ lạnh|The milk is in the fridge.|Sữa ở trong tủ lạnh.
+<refrigerator
+<sofa
++couch||ghế dài, sô pha|The cat is on the couch.|Con mèo ở trên ghế dài.
+<lamp
+<curtain
+<shower
+<pillow
+<blanket
+@Quần áo và màu sắc
++purple||màu tím|She has a purple dress.|Cô ấy có một chiếc váy tím.
++pants||quần dài|These pants are too long.|Cái quần này dài quá.
++shorts||quần đùi|He wears shorts in summer.|Mùa hè anh ấy mặc quần đùi.
++socks||đôi tất|I need new socks.|Tôi cần đôi tất mới.
+<jeans
+@Thiên nhiên
++monkey||con khỉ|The monkey is eating a banana.|Con khỉ đang ăn chuối.
++tiger||con hổ|The tiger is a strong animal.|Hổ là một con vật khỏe.
++lion||sư tử|We saw a lion at the zoo.|Chúng tôi thấy một con sư tử ở sở thú.
++duck||con vịt|There are ducks on the lake.|Có những con vịt trên hồ.
++rabbit||con thỏ|The rabbit runs very fast.|Con thỏ chạy rất nhanh.
++snake||con rắn|I am afraid of snakes.|Tôi sợ rắn.
+<elephant
+<sheep
+<moon
+<zoo
+@Thời tiết
+<cloud
+<cloudy
+<sunny
+<rainy
+<autumn
+<umbrella
+@Sức khỏe
+<knee
+<stomach
+<tooth
+<nose
+<dentist
+<pharmacy
++toe||ngón chân|My toe hurts.|Ngón chân tôi bị đau.
++elbow||khuỷu tay|He hurt his elbow.|Anh ấy bị đau khuỷu tay.
+@Cảm xúc
++tired||mệt|I am very tired today.|Hôm nay tôi rất mệt.
++bored||chán, buồn chán|The children are bored.|Bọn trẻ đang chán.
++lonely||cô đơn|She feels lonely in the big city.|Cô ấy thấy cô đơn ở thành phố lớn.
+<lazy
+<thirsty
+@Con người và gia đình
++wedding||đám cưới|Their wedding is in June.|Đám cưới của họ vào tháng Sáu.
++nephew||cháu trai (của chú, cô)|My nephew is three years old.|Cháu trai tôi ba tuổi.
++niece||cháu gái (của chú, cô)|Her niece is a student.|Cháu gái cô ấy là sinh viên.
++grandson||cháu trai (của ông bà)|His grandson lives in London.|Cháu trai ông ấy sống ở London.
++granddaughter||cháu gái (của ông bà)|They visit their granddaughter every month.|Tháng nào họ cũng đến thăm cháu gái.
+@Số lượng
++billion||tỉ (1.000.000.000)|The company made a billion dollars.|Công ty đã kiếm được một tỉ đô la.
++fourth||thứ tư (số thứ tự)|My office is on the fourth floor.|Văn phòng tôi ở tầng bốn.
++fifth||thứ năm (số thứ tự)|This is their fifth meeting.|Đây là cuộc họp thứ năm của họ.
+@Đi lại
+<subway
+<truck
+<bicycle
+<motorcycle
+<passport
+<suitcase
+@Giải trí
+<soccer
+<basketball
+<baseball
+<guitar
+<piano
+<singer
+@Trường học
+<homework
+<exam
++dictionary||từ điển|Look up the word in a dictionary.|Hãy tra từ đó trong từ điển.
+@Công nghệ
+<internet
+<website
+<laptop
+<keyboard
+<printer
+@Khu phố và đất nước
+<supermarket
+<bakery
+<cinema
+@Thời gian
+<midnight
+<noon

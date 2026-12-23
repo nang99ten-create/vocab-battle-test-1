@@ -1,0 +1,19 @@
+@Công việc và công ty
++workload||khối lượng công việc|My workload is heavy this month.|Khối lượng công việc của tôi tháng này rất nặng.
++housekeeping||dọn phòng, việc nhà|Please call housekeeping for clean towels.|Hãy gọi bộ phận dọn phòng để lấy khăn sạch.
++headquarters||trụ sở chính|Our headquarters is in Singapore.|Trụ sở chính của chúng tôi ở Singapore.
++roster||bảng phân công|Check the roster for your shift.|Hãy xem bảng phân công để biết ca của bạn.
++handout||tài liệu phát tay|Please take a handout before the talk.|Hãy lấy một bản tài liệu trước buổi nói chuyện.
++startup||công ty khởi nghiệp|She works for a small startup.|Cô ấy làm cho một công ty khởi nghiệp nhỏ.
+@Tiền bạc và mua bán
++surcharge||phụ phí|There is a surcharge for late delivery.|Có phụ phí cho việc giao hàng muộn.
++gratuity||tiền boa|Gratuity is included in the bill.|Tiền boa đã tính trong hóa đơn.
++accounting||kế toán|He works in the accounting department.|Anh ấy làm ở phòng kế toán.
++packaging||bao bì|The new packaging is easy to open.|Bao bì mới dễ mở.
+@Đi lại và du lịch
++kiosk||quầy, máy tự phục vụ|You can buy tickets at the kiosk.|Bạn có thể mua vé ở quầy.
++billboard||bảng quảng cáo ngoài trời|I saw the ad on a billboard.|Tôi thấy quảng cáo đó trên bảng ngoài trời.
++intermission||giờ giải lao (buổi diễn)|Drinks are sold during the intermission.|Đồ uống được bán trong giờ giải lao.
+@Giao tiếp và ngôn ngữ
++keynote||bài phát biểu chính|She gave the keynote speech.|Cô ấy đã đọc bài phát biểu chính.
++tutorial||bài hướng dẫn|Watch the tutorial before you start.|Hãy xem bài hướng dẫn trước khi bắt đầu.

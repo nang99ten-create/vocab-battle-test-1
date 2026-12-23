@@ -511,7 +511,6 @@
 実習	じっしゅう	thực tập
 高等	こうとう	cao đẳng, bậc cao
 幼稚園	ようちえん	trường mẫu giáo
-学部	がくぶ	khoa (đại học)
 スクール		trường, lớp học
 弟子	でし	đệ tử, học trò
 学科	がっか	môn học, ngành
@@ -523,8 +522,8 @@
 功績	こうせき	công lao
 基盤	きばん	nền tảng
 改札	かいさつ	soát vé
-# Chương 5: Học hành, thi cử (2)
 学力	がくりょく	học lực
+# Chương 5: Học hành, thi cử (2)
 課程	かてい	khóa trình
 ゼミ		lớp thảo luận
 稽古	けいこ	luyện tập, tập dượt
@@ -1895,3 +1894,12 @@
 何分	なにぶん	dù sao, mong thông cảm
 銘々	めいめい	mỗi người
 残らず	のこらず	không sót cái nào
+# Chương 29: Ôn và bổ sung
+済み	ずみ	đã xong (hậu tố)
+弁	べん	tiếng địa phương, cách nói
+っぽい		có vẻ, hơi giống
+論	ろん	thuyết, lý luận
+おじ		chú, bác (nói khiêm nhường)
+おば		cô, dì (nói khiêm nhường)
+なだらか		thoai thoải
+ふるさと		quê hương

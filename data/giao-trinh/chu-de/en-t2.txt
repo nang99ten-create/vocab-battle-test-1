@@ -44,6 +44,33 @@ diet	ˈdaɪət	chế độ ăn
 fat	fæt	béo
 empty	ˈempti	trống rỗng
 feed	fiːd	cho ăn
+chicken	ˈtʃɪkən	thịt gà
+beef	biːf	thịt bò
+juice	dʒuːs	nước ép
+vegetable	ˈvedʒtəbəl	rau củ
+potato	pəˈteɪˌtoʊ	khoai tây
+tomato	təˈmeɪˌtoʊ	cà chua
+sugar	ˈʃʊɡər	đường
+salt	sɔːlt	muối
+cake	keɪk	bánh ngọt
+cookie	ˈkʊki	bánh quy
+chocolate	ˈtʃɔːklət	sô cô la
+cream	kriːm	kem sữa
+soup	suːp	súp, canh
+salad	ˈsæləd	rau trộn
+sandwich	ˈsændwɪtʃ	bánh kẹp
+pizza	ˈpiːtsə	bánh pizza
+pork		thịt lợn
+banana		quả chuối
+lemon		quả chanh vàng
+grape		quả nho
+onion		hành tây
+carrot		cà rốt
+sauce		nước xốt
+spoon		cái thìa
+fork	fɔːrk	cái nĩa
+knife	naɪf	con dao
+bowl	boʊl	cái bát
 # Bài 3: Trong nhà
 kitchen	ˈkɪtʃən	nhà bếp
 bedroom	ˈbeˌdruːm	phòng ngủ
@@ -63,6 +90,15 @@ plastic	ˈplæstɪk	nhựa
 metal	ˈmetəl	kim loại
 frame	freɪm	khung
 quiet	ˈkwaɪət	yên tĩnh
+fridge		tủ lạnh
+refrigerator	rəˈfrɪdʒərˌeɪtər	tủ đông lạnh
+sofa	ˈsoʊfə	ghế sô pha
+couch		ghế dài, sô pha
+lamp	læmp	đèn bàn
+curtain	ˈkɜːrtən	rèm cửa
+shower	ˈʃaʊər	vòi sen
+pillow	ˈpɪloʊ	cái gối
+blanket	ˈblæŋkət	chăn
 # Bài 4: Quần áo và màu sắc
 shirt	ʃɜːrt	áo sơ mi
 shoe	ʃuː	chiếc giày
@@ -85,6 +121,11 @@ weak	wiːk	yếu
 thin	θɪn	gầy
 thick	θɪk	dày
 soft	sɑːft	mềm
+purple		màu tím
+pants		quần dài
+shorts		quần đùi
+socks		đôi tất
+jeans	dʒiːnz	quần bò
 # Bài 5: Sức khỏe
 sick	sɪk	ốm
 ill	ɪl	đau ốm
@@ -111,6 +152,14 @@ injury	ˈɪndʒəri	chấn thương
 emergency	ɪˈmɜːrdʒənsi	tình huống khẩn cấp
 alive	əˈlaɪv	còn sống
 safe	seɪf	an toàn
+knee	niː	đầu gối
+stomach	ˈstʌmək	dạ dày
+tooth	tuːθ	răng
+nose	noʊz	mũi
+dentist	ˈdentəst	nha sĩ
+pharmacy	ˈfɑːrməsi	hiệu thuốc
+toe		ngón chân
+elbow		khuỷu tay
 # Bài 6: Thời tiết
 weather	ˈweðər	thời tiết
 wind	waɪnd	gió
@@ -132,6 +181,12 @@ winter	ˈwɪntər	mùa đông
 spring	sprɪŋ	mùa xuân
 freeze	friːz	đóng băng
 blow	bloʊ	thổi
+cloud	klaʊd	đám mây
+cloudy	ˈklaʊdi	nhiều mây
+sunny	ˈsʌni	có nắng
+rainy	ˈreɪni	có mưa
+autumn	ˈɔːtəm	mùa thu
+umbrella	əmˈbrelə	cái ô
 # Bài 7: Thiên nhiên
 river	ˈrɪvər	dòng sông
 lake	leɪk	hồ
@@ -156,6 +211,16 @@ wild	waɪld	hoang dã
 crop	krɑːp	vụ mùa
 hunt	hʌnt	săn bắn
 landscape	ˈlændˌskeɪp	phong cảnh
+monkey		con khỉ
+tiger		con hổ
+lion		sư tử
+duck		con vịt
+rabbit		con thỏ
+snake		con rắn
+elephant	ˈeləfənt	con voi
+sheep	ʃiːp	con cừu
+moon	muːn	mặt trăng
+zoo	zuː	sở thú
 # Bài 8: Đi lại
 ride	raɪd	cưỡi, đi xe
 driver	ˈdraɪvər	tài xế
@@ -177,6 +242,12 @@ escape	ɪˈskeɪp	thoát khỏi
 rush	rʌʃ	lao đi
 path	pæθ	lối đi
 bridge	brɪdʒ	cây cầu
+subway	ˈsʌbˌweɪ	tàu điện ngầm
+truck	trʌk	xe tải
+bicycle	ˈbaɪsɪkəl	xe đạp
+motorcycle	ˈmoʊtərˌsaɪkəl	xe mô tô
+passport	ˈpæˌspɔːrt	hộ chiếu
+suitcase	ˈsuːtˌkeɪs	va li
 # Bài 9: Du lịch
 tour	tʊr	chuyến tham quan
 tourist	ˈtʊrəst	khách du lịch
@@ -234,6 +305,9 @@ citizen	ˈsɪtəzən	công dân
 passage	ˈpæsədʒ	đoạn trích, lối đi
 tip	tɪp	tiền boa, mẹo
 narrow	ˈneroʊ	hẹp
+supermarket	ˈsuːpərˌmɑːrkɪt	siêu thị
+bakery	ˈbeɪkəri	tiệm bánh mì
+cinema	ˈsɪnəmə	rạp chiếu phim
 # Bài 12: Mua sắm
 gift	ɡɪft	món quà
 collect	kəˈlekt	thu thập
@@ -336,6 +410,9 @@ sentence	ˈsentəns	câu
 topic	ˈtɑːpɪk	đề tài
 title	ˈtaɪtəl	tiêu đề
 outline	ˈaʊtˌlaɪn	dàn ý
+homework	ˈhoʊmˌwɜːrk	bài tập về nhà
+exam	ɪɡˈzæm	kỳ thi
+dictionary		từ điển
 # Bài 17: Viết và đọc
 writer	ˈraɪtər	nhà văn
 novel	ˈnɑːvəl	tiểu thuyết
@@ -423,6 +500,12 @@ exhibit	ɪɡˈzɪbɪt	trưng bày (động từ)
 cast	kæst	dàn diễn viên, ném
 audience	ˈɑːdiəns	khán giả
 toy	tɔɪ	đồ chơi
+soccer	ˈsɑːkər	bóng đá
+basketball	ˈbæskətˌbɔːl	bóng rổ
+baseball	ˈbeɪsˈbɔːl	bóng chày
+guitar	ɡɪˈtɑːr	đàn ghi ta
+piano	piˈænoʊ	đàn piano
+singer	ˈsɪŋər	ca sĩ
 # Bài 21: Thể thao
 ball	bɔːl	quả bóng
 football	ˈfʊtˌbɔːl	bóng đá
@@ -462,6 +545,9 @@ volume	ˈvɑːljuːm	âm lượng, thể tích
 sum	sʌm	tổng số tiền
 length	leŋkθ	chiều dài
 capacity	kəˈpæsəti	sức chứa, năng lực
+billion		tỉ (1.000.000.000)
+fourth		thứ tư (số thứ tự)
+fifth		thứ năm (số thứ tự)
 # Bài 23: Hình dạng và kích thước
 circle	ˈsɜːrkəl	hình tròn
 square	skwer	hình vuông, quảng trường
@@ -524,6 +610,11 @@ radio	ˈreɪdiˌoʊ	đài radio
 user	ˈjuːzər	người dùng
 transfer	trænsˈfɜːr	sự chuyển giao
 repair	rɪˈper	việc sửa chữa
+internet	ˈɪntərˌnet	mạng internet
+website	ˈwebˌsaɪt	trang web
+laptop	ˈlæpˌtɑːp	máy tính xách tay
+keyboard	ˈkiːˌbɔːrd	bàn phím
+printer	ˈprɪntər	máy in
 # Bài 26: Khoa học
 scientist	ˈsaɪəntɪst	nhà khoa học
 scientific	ˌsaɪənˈtɪfɪk	thuộc khoa học
@@ -704,11 +795,18 @@ sex	seks	giới tính
 guard	ɡɑːrd	lính gác
 affair	əˈfer	vụ việc, công việc
 bore	bɔːr	làm buồn chán
+wedding		đám cưới
+nephew		cháu trai (của chú, cô)
+niece		cháu gái (của chú, cô)
+grandson		cháu trai (của ông bà)
+granddaughter		cháu gái (của ông bà)
 # Bài 36: Thời gian
 annual	ˈænjuːəl	hằng năm
 prior	ˈpraɪər	trước, ưu tiên
 cycle	ˈsaɪkəl	chu kỳ
 decade	deˈkeɪd	thập kỷ
+midnight	ˈmɪdˌnaɪt	nửa đêm
+noon	nuːn	buổi trưa
 # Bài 37: Quần áo và ngoại hình
 display	dɪˈspleɪ	trưng bày
 background	ˈbækˌɡraʊnd	lý lịch, nền tảng
@@ -758,6 +856,11 @@ confidence	ˈkɑːnfədəns	sự tự tin
 expression	ɪkˈspreʃən	biểu cảm
 delight	dɪˈlaɪt	làm thích thú
 disappoint	ˌdɪsəˈpɔɪnt	làm thất vọng
+tired		mệt
+bored		chán, buồn chán
+lonely		cô đơn
+lazy	ˈleɪzi	lười biếng
+thirsty	ˈθɜːrsti	khát
 # Bài 45: Tiền bạc và mua bán
 purchase	ˈpɜːrtʃəs	món hàng mua
 revenue	ˈrevəˌnuː	doanh thu

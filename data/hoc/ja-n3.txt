@@ -75,7 +75,6 @@
 バッグ		cái túi
 型	かた	khuôn mẫu, kiểu
 金属	きんぞく	kim loại
-台	だい	bệ, chiếc (máy móc)
 タオル		khăn tắm
 屋根	やね	mái nhà
 座席	ざせき	ghế ngồi (trên xe)
@@ -91,6 +90,7 @@
 テント		cái lều
 毛布	もうふ	cái chăn
 金庫	きんこ	két sắt
+袋	ふくろ	túi, bao
 # Chương 2: Bếp và bữa ăn
 ビール		bia
 生	なま	sống, tươi
@@ -163,7 +163,6 @@
 適する	てきする	phù hợp
 どうか		xin vui lòng, làm ơn
 # Chương 3: Giặt giũ, ăn mặc, dọn dẹp (3)
-円	えん	hình tròn, yên Nhật
 含む	ふくむ	bao gồm
 当たる	あたる	trúng, va phải
 殺す	ころす	giết
@@ -186,8 +185,8 @@
 当てる	あてる	đánh trúng, đoán trúng
 奪う	うばう	cướp đoạt
 抱える	かかえる	ôm, gánh vác
-# Chương 3: Giặt giũ, ăn mặc, dọn dẹp (4)
 加える	くわえる	thêm vào
+# Chương 3: Giặt giũ, ăn mặc, dọn dẹp (4)
 向ける	むける	hướng (cái gì) về
 割る	わる	chia, đập vỡ
 解く	とく	tháo gỡ, giải
@@ -355,10 +354,10 @@
 労働	ろうどう	lao động
 仲間	なかま	đồng bọn, bạn bè
 経営	けいえい	quản lý kinh doanh
-会	かい	hội, cuộc gặp
 委員	いいん	ủy viên
 維持	いじ	duy trì
 働き	はたらき	công việc, tác dụng
+事務	じむ	công việc văn phòng
 # Chương 8: Nói chuyện, liên lạc (1)
 言う	ゆう	nói, bảo
 発表	はっぴょう	công bố
@@ -526,13 +525,11 @@
 # Chương 12: Thời gian và con số (1)
 日中	にっちゅう	trong ngày, ban ngày
 今日	こんにち	ngày nay
-日	にち	ngày, Nhật Bản
 時	とき	lúc, khi
 以前	いぜん	trước đây
 過去	かこ	quá khứ
 事件	じけん	vụ án, sự kiện
 最終	さいしゅう	cuối cùng, sau chót
-週間	しゅうかん	tuần lễ
 年間	ねんかん	suốt năm, thời gian năm
 当時	とうじ	lúc đó, thời đó
 期間	きかん	thời kỳ, khoảng thời gian
@@ -545,7 +542,6 @@
 先日	せんじつ	mấy hôm trước
 日曜	にちよう	chủ nhật (nói tắt)
 一瞬	いっしゅん	khoảnh khắc
-# Chương 12: Thời gian và con số (2)
 外出	がいしゅつ	đi ra ngoài (việc)
 クリスマス		lễ Giáng sinh
 手間	てま	công sức, thời gian
@@ -554,6 +550,7 @@
 頃	ころ	khoảng, thời điểm
 月曜	げつよう	thứ hai (nói tắt)
 長期	ちょうき	dài hạn
+# Chương 12: Thời gian và con số (2)
 近代	きんだい	cận đại
 土産	みやげ	quà đặc sản
 夜中	よなか	nửa đêm
@@ -567,7 +564,6 @@
 木曜	もくよう	thứ năm (nói tắt)
 週	しゅう	tuần
 火曜	かよう	thứ ba (nói tắt)
-# Chương 12: Thời gian và con số (3)
 年中	ねんじゅう	quanh năm
 夜明け	よあけ	bình minh
 正午	しょうご	chính ngọ, giữa trưa
@@ -582,14 +578,13 @@
 覚める	さめる	tỉnh giấc
 泉	いずみ	con suối
 今にも	いまにも	sắp sửa, chực
+# Chương 12: Thời gian và con số (3)
 夕べ	ゆうべ	buổi tối (tối qua)
 昨	さく	vừa qua, trước
 あと		dấu vết
 最高	さいこう	tuyệt nhất, cao nhất
 違い	ちがい	sự khác biệt
 分	ぶん	phần
-回	かい	lần, số lần
-# Chương 12: Thời gian và con số (4)
 数	かず	số, số lượng
 消費	しょうひ	tiêu dùng
 最低	さいてい	thấp nhất, tồi tệ
@@ -604,7 +599,6 @@
 合計	ごうけい	tổng cộng
 拡大	かくだい	mở rộng, phóng to
 計算	けいさん	tính toán
-番	ばん	lượt, số
 単位	たんい	đơn vị, tín chỉ
 プラス		cộng, điểm cộng
 身長	しんちょう	chiều cao cơ thể
@@ -779,7 +773,6 @@
 一方	いっぽう	một mặt, mặt khác
 ほぼ		gần như, khoảng
 ちゃんと		đàng hoàng, cẩn thận
-じゃあ		vậy, thế thì
 結局	けっきょく	rốt cuộc, kết cục
 現在	げんざい	hiện tại
 後	のち	sau này
@@ -795,8 +788,8 @@
 まさに		chính xác là, đúng là
 まさか		không lẽ nào
 ゆっくり		từ từ, thong thả
-# Chương 17: Mức độ và trạng thái (2)
 主に	おもに	chủ yếu
+# Chương 17: Mức độ và trạng thái (2)
 とにかく		dù sao đi nữa
 他	た	cái khác, ngoài ra
 現代	げんだい	hiện đại
@@ -811,6 +804,7 @@
 単に	たんに	đơn giản là
 約	やく	khoảng, độ chừng
 大半	たいはん	quá nửa, phần lớn
+感動	かんどう	cảm động
 まあ		ôi, cũng được
 重要	じゅうよう	trọng yếu
 可能	かのう	có thể, khả năng
@@ -1026,7 +1020,6 @@
 かわいらしい		dễ thương, xinh xắn
 稲	いね	cây lúa
 # Chương 21: Mời khách, đãi tiệc (2)
-袋	ふくろ	túi, bao
 包み	つつみ	gói, bọc
 鉄	てつ	sắt
 板	いた	tấm ván
@@ -1053,7 +1046,6 @@
 使用	しよう	việc sử dụng
 情報	じょうほう	thông tin
 方法	ほうほう	phương pháp
-通り	とおり	con phố, đúng theo
 発見	はっけん	phát hiện
 移動	いどう	di chuyển
 機能	きのう	chức năng
@@ -1101,10 +1093,9 @@
 許可	きょか	cho phép
 冗談	じょうだん	nói đùa
 正式	せいしき	chính thức
-語	ご	ngôn ngữ, từ
 教科書	きょうかしょ	sách giáo khoa (ở trường)
-# Chương 23: Nhờ vả và cảm ơn (2)
 挨拶	あいさつ	lời chào, chào hỏi
+# Chương 23: Nhờ vả và cảm ơn (2)
 表す	あらわす	biểu thị, diễn tả
 喧嘩	けんか	trận cãi vã
 警告	けいこく	cảnh cáo
@@ -1120,6 +1111,7 @@
 文	ぶん	câu văn
 繰り返す	くりかえす	lặp lại
 贈る	おくる	tặng quà
+要するに	ようするに	tóm lại, chủ yếu là
 防ぐ	ふせぐ	phòng ngừa, ngăn
 共に	ともに	cùng với
 寄付	きふ	quyên góp
@@ -1146,7 +1138,6 @@
 招く	まねく	mời, vẫy gọi
 援助	えんじょ	viện trợ
 # Chương 24: Văn hóa, phong tục (1)
-人気	にんき	được yêu thích
 人生	じんせい	cuộc đời
 記念	きねん	kỷ niệm (sự kiện)
 大会	たいかい	đại hội, giải đấu
@@ -1168,8 +1159,8 @@
 世間	せけん	thế gian, người đời
 伝統	でんとう	truyền thống
 優秀	ゆうしゅう	ưu tú
-# Chương 24: Văn hóa, phong tục (2)
 共通	きょうつう	điểm chung
+# Chương 24: Văn hóa, phong tục (2)
 組合	くみあい	công đoàn, hiệp hội
 文明	ぶんめい	nền văn minh
 改善	かいぜん	cải thiện
@@ -1194,7 +1185,6 @@
 人込み	ひとごみ	đám đông
 # Chương 25: Thay đổi quanh ta (1)
 結果	けっか	kết quả
-しまう		làm xong mất, cất
 活動	かつどう	hoạt động
 開始	かいし	khởi đầu, bắt đầu
 効果	こうか	hiệu quả
@@ -1219,6 +1209,7 @@
 意志	いし	ý chí
 効く	きく	có hiệu quả
 急速	きゅうそく	nhanh chóng, cấp tốc
+生じる	しょうじる	phát sinh
 # Chương 25: Thay đổi quanh ta (2)
 供給	きょうきゅう	cung cấp
 盛り	さかり	đỉnh điểm, thời kỳ rực rỡ
@@ -1245,7 +1236,6 @@
 計る	はかる	đo, cân
 陸	りく	đất liền
 束	たば	bó, chùm
-よると		theo như
 一人一人	ひとりひとり	từng người một
 # Chương 26: Quy định, xã hội (1)
 行動	こうどう	hành động
@@ -1362,7 +1352,6 @@
 粗	あら	khuyết điểm, chỗ dở
 罹る	かかる	mắc (bệnh)
 # Chương 28: Công ty và tiền nong (1)
-事務	じむ	công việc văn phòng
 監督	かんとく	đạo diễn, huấn luyện viên
 建設	けんせつ	xây dựng (công trình)
 マスター		ông chủ quán, nắm vững
@@ -1495,7 +1484,6 @@
 とんでもない		vớ vẩn, không thể có
 積極的	せっきょくてき	tích cực
 # Chương 30: Kể lại câu chuyện (1)
-要するに	ようするに	tóm lại, chủ yếu là
 握手	あくしゅ	bắt tay
 知らせ	しらせ	tin báo, thông báo
 記入	きにゅう	điền vào
@@ -1532,7 +1520,6 @@
 論じる	ろんじる	bàn luận
 句	く	cụm từ, câu thơ
 諺	ことわざ	tục ngữ
-感動	かんどう	cảm động
 おそらく		có lẽ (trang trọng)
 突然	とつぜん	đột nhiên, bất ngờ
 急に	きゅうに	đột nhiên
@@ -1576,7 +1563,6 @@
 いつまでも		mãi mãi
 かもしれない		có thể là
 # Chương 31: Kinh tế, kỹ thuật (1)
-生じる	しょうじる	phát sinh
 前進	ぜんしん	tiến về trước
 避ける	さける	tránh
 育つ	そだつ	lớn lên
@@ -1616,13 +1602,12 @@
 設備	せつび	thiết bị
 実現	じつげん	thực hiện, thành hiện thực
 製造	せいぞう	chế tạo
-作曲	さっきょく	sáng tác nhạc
 # Chương 31: Kinh tế, kỹ thuật (3)
+作曲	さっきょく	sáng tác nhạc
 発明	はつめい	phát minh
 観察	かんさつ	quan sát
 衛星	えいせい	vệ tinh
 抵抗	ていこう	kháng cự
-式	しき	lễ, nghi thức, công thức
 現象	げんしょう	hiện tượng
 役	やく	vai trò, chức vụ
 請求	せいきゅう	yêu cầu thanh toán
@@ -1705,8 +1690,6 @@
 いえ		không (đáp lại)
 何	なに	cái gì
 全て	すべて	toàn bộ, tất cả
-誰か	だれか	ai đó
-どんな		như thế nào (loại)
 しかも		hơn nữa lại
 来	らい	tới, sau
 それぞれ		từng cái, mỗi
@@ -1716,9 +1699,9 @@
 いずれ		sớm muộn, một lúc nào đó
 そこで		do đó, thế là
 何で	なんで	tại sao
-# Chương 32: Tin tức (4)
 それでも		tuy vậy
 あるいは		hoặc, có lẽ
+# Chương 32: Tin tức (4)
 だが		tuy nhiên, nhưng
 ノー		không (từ chối)
 こんなに		đến thế này
@@ -1743,3 +1726,5 @@
 否	いや	không, từ chối
 ですから		vì vậy (lịch sự)
 なにも		không gì cả
+出場	しゅつじょう	tham dự (thi đấu)
+迷う	まよう	lạc đường, phân vân

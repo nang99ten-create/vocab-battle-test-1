@@ -1,16 +1,13 @@
 # Bài 1: Nhà cửa và đồ dùng (1)
 iron	ˈaɪərn	sắt, bàn là
 steel	stiːl	thép
-bowl	boʊl	cái bát
 tank	tæŋk	bể chứa, xe tăng
 roof	ruːf	mái nhà
 bath	bæθ	bồn tắm
 storage	ˈstɔːrədʒ	sự lưu trữ, kho
 wire	ˈwaɪər	dây điện
-shower	ˈʃaʊər	vòi sen
 rear	rɪr	phía sau
 counter	ˈkaʊntər	quầy
-knife	naɪf	con dao
 mirror	ˈmɪrər	gương
 apartment	əˈpɑːrtmənt	căn hộ
 log	lɔːɡ	khúc gỗ, nhật ký
@@ -22,16 +19,12 @@ sir	sɜːr	ngài
 gay	ɡeɪ	đồng tính, vui vẻ
 hero	ˈhɪroʊ	anh hùng
 mate	meɪt	bạn thân
-uncle	ˈʌŋkəl	chú, bác trai
-singer	ˈsɪŋər	ca sĩ
 pregnant	ˈpreɡnənt	mang thai
-cousin	ˈkʌzən	anh chị em họ
 twin	twɪn	sinh đôi
 slave	sleɪv	nô lệ
 lover	ˈlʌvər	người yêu
 divorce	dɪˈvɔːrs	ly hôn
 poet	ˈpoʊət	nhà thơ
-aunt	ænt	cô, dì
 stranger	ˈstreɪndʒər	người lạ
 elderly	ˈeldərli	người lớn tuổi
 servant	ˈsɜːrvənt	người hầu
@@ -39,44 +32,31 @@ infant	ˈɪnfənt	trẻ sơ sinh
 teenager	ˈtiːˌneɪdʒər	thiếu niên
 supporter	səˈpɔːrtər	người ủng hộ
 immigrant	ˈɪməɡrənt	người nhập cư
-grandmother	ˈɡrændˌmʌðər	bà
 # Bài 3: Ăn uống (1)
 beer	bɪr	bia
-sugar	ˈʃʊɡər	đường
-cream	kriːm	kem sữa
-salt	sɔːlt	muối
-rice	raɪs	cơm, gạo
-cake	keɪk	bánh ngọt
 raw	rɑː	sống, thô
-bread	bred	bánh mì
 cheese	tʃiːz	phô mai
-chicken	ˈtʃɪkən	thịt gà
 alcohol	ˈælkəˌhɑːl	cồn, rượu
 pot	pɑːt	cái nồi
 organic	ɔːrˈɡænɪk	hữu cơ
 menu	ˈmenjuː	thực đơn
 # Bài 4: Ăn uống (2)
 pub	pʌb	quán rượu
-chocolate	ˈtʃɔːklət	sô cô la
 grain	ɡreɪn	ngũ cốc
 pour	pɔːr	rót
 mixture	ˈmɪkstʃər	hỗn hợp
-potato	pəˈteɪˌtoʊ	khoai tây
 hunger	ˈhʌŋɡər	cơn đói
 slice	slaɪs	thái lát
 stir	stɜːr	khuấy
 extract	ˈekˌstrækt	chiết xuất
 consume	kənˈsuːm	tiêu thụ
 supplement	ˈsʌpləmənt	bổ sung thêm
-vegetable	ˈvedʒtəbəl	rau củ
 thirst	θɜːrst	cơn khát
 # Bài 5: Quần áo và ngoại hình
 silver	ˈsɪlvər	bạc
 golden	ˈɡoʊldən	bằng vàng
 bell	bel	cái chuông
 flag	flæɡ	lá cờ
-orange	ˈɔːrəndʒ	quả cam
-pink	pɪŋk	màu hồng
 cap	kæp	mũ lưỡi trai
 button	ˈbʌtən	cái nút
 gear	ɡɪr	đồ nghề
@@ -98,17 +78,14 @@ skirt	skɜːrt	chân váy
 stain	steɪn	làm ố
 # Bài 6: Cơ thể và sức khỏe (1)
 chest	tʃest	ngực
-nose	noʊz	mũi
 surgery	ˈsɜːrdʒəri	phẫu thuật
 harm	hɑːrm	tổn hại
 virus	ˈvaɪrəs	vi rút
 therapy	ˈθerəpi	liệu pháp
 muscle	ˈmʌsəl	cơ bắp
-knee	niː	đầu gối
 bite	baɪt	cắn
 clinical	ˈklɪnəkəl	thuộc lâm sàng
 tongue	tʌŋ	lưỡi
-stomach	ˈstʌmək	dạ dày
 tissue	ˈtɪsˌjuː	khăn giấy, mô
 wound	waʊnd	vết thương
 routine	ruːˈtiːn	lịch trình quen thuộc
@@ -129,11 +106,12 @@ tent	tent	cái lều
 shelf	ʃelf	cái kệ
 furniture	ˈfɜːrnɪtʃər	đồ nội thất
 cigarette	ˌsɪɡərˈet	điếu thuốc lá
-curtain	ˈkɜːrtən	rèm cửa
 envelope	ˈenvəˌloʊp	phong bì
 stair	ster	bậc cầu thang
+faucet		vòi nước
+utensil		dụng cụ nhà bếp
+plumbing		hệ thống ống nước
 # Bài 8: Thiên nhiên và thời tiết (1)
-moon	muːn	mặt trăng
 ocean	ˈoʊʃən	đại dương
 valley	ˈvæli	thung lũng
 planet	ˈplænət	hành tinh
@@ -141,7 +119,6 @@ stream	striːm	dòng suối
 wet	wet	ướt
 solar	ˈsoʊlər	thuộc mặt trời
 coal	koʊl	than đá
-cloud	klaʊd	đám mây
 trail	treɪl	dấu vết
 sand	sænd	cát
 dust	dʌst	bụi
@@ -194,7 +171,6 @@ stroke	stroʊk	đột quỵ, nét
 nerve	nɜːrv	dây thần kinh
 lip	lɪp	môi
 disorder	dɪˈsɔːrdər	sự rối loạn
-tooth	tuːθ	răng
 strain	streɪn	làm căng
 infection	ˌɪnˈfekʃən	nhiễm trùng
 pregnancy	ˈpreɡnənsi	thai kỳ
@@ -224,6 +200,8 @@ harbor	ˈhɑːrbər	bến cảng
 distant	ˈdɪstənt	xa xôi
 boundary	ˈbaʊndəri	ranh giới
 situate	ˈsɪtʃuːˌeɪt	đặt ở vị trí
+landmark		địa danh, công trình nổi tiếng
+lodge		nhà nghỉ
 # Bài 13: Động vật và cây cối
 rose	roʊz	hoa hồng
 species	ˈspiːʃiz	loài
@@ -234,10 +212,7 @@ grass	ɡræs	cỏ
 tail	teɪl	cái đuôi
 trap	træp	cái bẫy
 stem	stem	ngăn lại, bắt nguồn
-sheep	ʃiːp	con cừu
 rat	ræt	con chuột cống
-pig	pɪɡ	con lợn
-cow	kaʊ	con bò
 stamp	stæmp	con tem
 breed	briːd	nhân giống
 creature	ˈkriːtʃər	sinh vật
@@ -294,7 +269,6 @@ insure	ˌɪnˈʃʊr	mua bảo hiểm
 expenditure	ɪkˈspendətʃər	sự chi tiêu
 # Bài 17: Trường học và học tập
 journal	ˈdʒɜːrnəl	tạp chí chuyên ngành, nhật ký
-exam	ɪɡˈzæm	kỳ thi
 peer	pɪr	người ngang hàng
 achievement	əˈtʃiːvmənt	thành tựu
 preparation	ˌprepərˈeɪʃən	sự chuẩn bị
@@ -373,7 +347,6 @@ bunch	bʌntʃ	bó, chùm
 wise	waɪz	khôn ngoan
 silly	ˈsɪli	ngớ ngẩn
 fool	fuːl	kẻ ngốc
-lazy	ˈleɪzi	lười biếng
 humor	ˈhjuːmər	khiếu hài hước
 strict	strɪkt	nghiêm khắc
 mere	mɪr	chỉ, đơn thuần
@@ -383,7 +356,6 @@ aggressive	əˈɡresɪv	hung hăng
 gesture	ˈdʒestʃər	cử chỉ
 faithfully	ˈfeɪθfəli	một cách trung thành, trân trọng
 # Bài 22: Giao tiếp và ngôn ngữ (1)
-website	ˈwebˌsaɪt	trang web
 blog	blɔːɡ	nhật ký mạng
 profile	ˈproʊˌfaɪl	hồ sơ
 chat	tʃæt	tán gẫu
@@ -411,11 +383,9 @@ album	ˈælbəm	album nhạc
 episode	ˈepəˌsoʊd	tập phim
 edition	əˈdɪʃən	ấn bản
 comedy	ˈkɑːmədi	hài kịch
-guitar	ɡɪˈtɑːr	đàn ghi ta
 gallery	ˈɡæləri	phòng trưng bày
 poetry	ˈpoʊətri	thơ ca
 mystery	ˈmɪstəri	điều bí ẩn
-piano	piˈænoʊ	đàn piano
 fiction	ˈfɪkʃən	hư cấu
 craft	kræft	nghề thủ công
 tale	teɪl	câu chuyện kể
@@ -568,11 +538,8 @@ probability	ˌprɑːbəˈbɪləˌtiː	xác suất
 statistic	stəˈtɪstɪk	số liệu thống kê
 correspond	ˌkɔːrəˈspɑːnd	tương ứng
 # Bài 30: Từ khác
-march	mɑːrtʃ	tháng Ba
 van	væn	xe tải nhỏ
-hello	həˈloʊ	xin chào
 era	ˈerə	kỷ nguyên
-truck	trʌk	xe tải
 weekly	ˈwiːkli	hằng tuần
 chase	tʃeɪs	đuổi theo
 whenever	weˈnevər	bất cứ khi nào
@@ -580,7 +547,6 @@ rail	reɪl	đường ray
 monthly	ˈmʌnθli	hằng tháng
 arrival	ərˈaɪvəl	sự đến nơi
 versus	ˈvɜːrsəs	đấu với, so với
-autumn	ˈɔːtəm	mùa thu
 tourism	ˈtʊˌrɪzəm	ngành du lịch
 wherever	weˈrevər	bất cứ nơi nào
 transportation	ˌtrænspərˈteɪʃən	giao thông vận tải
@@ -654,6 +620,9 @@ attendance	əˈtendəns	sự có mặt
 adviser	ædˈvaɪzər	cố vấn
 consultant	kənˈsʌltənt	nhà tư vấn
 shareholder	ˈʃerˌhoʊldər	cổ đông
+janitor		nhân viên vệ sinh
+errand		việc vặt
+carpool		đi chung xe
 # Bài 35: Mức độ và cách thức (3)
 successfully	səkˈsesfəli	một cách thành công
 automatically	ˌɔːtəˈmætɪkli	tự động
@@ -822,7 +791,6 @@ composition	ˌkɑːmpəˈzɪʃən	sự cấu thành, bố cục
 registration	ˌredʒɪˈstreɪʃən	sự đăng ký
 module	ˈmɑːdʒuːl	học phần, mô đun
 experimental	ɪkˌsperɪˈmentəl	thuộc thí nghiệm
-printer	ˈprɪntər	máy in
 phenomenon	fəˈnɑːməˌnɑːn	hiện tượng
 capability	ˌkeɪpəˈbɪləti	khả năng
 exhaust	ɪɡˈzɔːst	làm kiệt sức
@@ -834,6 +802,7 @@ limitation	ˌlɪmɪˈteɪʃən	sự giới hạn
 fragment	ˈfræɡmənt	mảnh vỡ
 compute	kəmˈpjuːt	tính toán
 constraint	kənˈstreɪnt	sự hạn chế
+workstation		chỗ làm việc, máy trạm
 # Bài 44: Pháp luật và chính trị (2)
 amendment	əˈmendmənt	sự sửa đổi luật
 independence	ˌɪndɪˈpendəns	độc lập
@@ -851,3 +820,8 @@ controversial	ˌkɑːntrəˈvɜːrʃəl	gây tranh cãi
 restriction	riˈstrɪkʃən	sự hạn chế
 sanction	ˈsæŋkʃən	lệnh trừng phạt
 allege	əˈledʒ	cáo buộc
+# Bài 45: Từ bổ sung
+souvenir		quà lưu niệm
+detour		đường vòng
+crosswalk		vạch qua đường
+pavement		mặt đường, vỉa hè

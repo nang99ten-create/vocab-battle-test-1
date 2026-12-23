@@ -1888,3 +1888,12 @@
 新能源	xīnnéngyuán	năng lượng mới
 煤	méi	than
 新媒体	xīnméitǐ	truyền thông mới
+# Bài 91: Từ bổ sung
+崩溃	bēngkuì	sụp đổ, suy sụp
+报酬	bàochou	thù lao
+保守	bǎoshǒu	bảo thủ
+悲惨	bēicǎn	bi thảm
+边缘	biānyuán	rìa, bờ vực
+弊端	bìduān	mặt hại, tiêu cực
+半途而废	bàntú'érfèi	bỏ dở giữa chừng
+拜托	bàituō	nhờ vả

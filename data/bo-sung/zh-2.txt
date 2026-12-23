@@ -1,0 +1,21 @@
+@Trường học
++第一|dì-yī|thứ nhất|今天是第一天。|Hôm nay là ngày đầu tiên.
++生词|shēngcí|từ mới|今天的生词很多。|Từ mới hôm nay rất nhiều.
+@Ăn uống
++服务员|fúwùyuán|nhân viên phục vụ|服务员，我要一杯水。|Phục vụ ơi, cho tôi một cốc nước.
++羊肉|yángròu|thịt dê, thịt cừu|你吃羊肉吗？|Bạn có ăn thịt dê không?
++面条|miàntiáo|mì sợi|我喜欢吃面条。|Tôi thích ăn mì.
+@Đi lại
++公共汽车|gōnggòng qìchē|xe buýt công cộng|我坐公共汽车去学校。|Tôi đi xe buýt đến trường.
+@Sở thích
++爬山|páshān|leo núi|周末我们去爬山。|Cuối tuần chúng tôi đi leo núi.
++熊猫|xióngmāo|gấu trúc|熊猫很可爱。|Gấu trúc rất dễ thương.
+@Mua sắm
++蓝色|lánsè|màu xanh lam|我喜欢蓝色。|Tôi thích màu xanh lam.
+@Thời tiết và ngày lễ
++春节|Chūnjié|Tết Nguyên đán|春节我回家。|Tết tôi về nhà.
++回国|huíguó|về nước|他明年回国。|Sang năm anh ấy về nước.
+@Gia đình tôi
++全家|quánjiā|cả nhà|全家都很高兴。|Cả nhà đều rất vui.
+@Mỗi ngày
++刷牙|shuāyá|đánh răng|我每天早上刷牙。|Sáng nào tôi cũng đánh răng.

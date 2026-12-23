@@ -15,6 +15,9 @@ it	ɪt	nó
 we	wiː	chúng tôi, chúng ta
 they	ðeɪ	họ
 be	biː	thì, là, ở
+hello	həˈloʊ	xin chào
+bye	baɪ	tạm biệt
+goodbye		tạm biệt
 # Bài 2: Từ đầu tiên
 water	ˈwɔːtər	nước
 food	fuːd	thức ăn
@@ -28,6 +31,17 @@ day	deɪ	ngày
 car	kɑːr	ô tô
 good	ɡʊd	tốt
 big	bɪɡ	to lớn
+your		của bạn
+his		của anh ấy
+her		của cô ấy; cô ấy (tân ngữ)
+its		của nó
+our		của chúng tôi
+their		của họ
+me		tôi (tân ngữ)
+him		anh ấy (tân ngữ)
+us		chúng tôi (tân ngữ)
+them		họ (tân ngữ)
+yours		cái của bạn
 # Bài 3: Con người và gia đình (1)
 person	ˈpɜːrsən	người
 people	ˈpiːpəl	mọi người
@@ -73,6 +87,8 @@ or	ɔːr	hoặc
 but	bʌt	nhưng
 not	nɑːt	không
 thing	θɪŋ	đồ vật, điều
+these		những cái này
+those		những cái kia
 # Bài 5: Số và số lượng
 one	wʌn	một
 first	fɜːrst	đầu tiên
@@ -95,6 +111,36 @@ another	əˈnʌðər	một cái khác
 other	ˈʌðər	khác
 both	boʊθ	cả hai
 several	ˈsevrəl	một vài, nhiều
+zero		số không
+three		ba
+four		bốn
+five		năm (số 5)
+six		sáu
+seven		bảy
+eight		tám
+nine		chín
+ten		mười
+eleven		mười một
+twelve		mười hai
+thirteen		mười ba
+fourteen		mười bốn
+fifteen		mười lăm
+sixteen		mười sáu
+seventeen		mười bảy
+eighteen		mười tám
+nineteen		mười chín
+twenty		hai mươi
+thirty		ba mươi
+forty		bốn mươi
+fifty		năm mươi
+sixty		sáu mươi
+seventy		bảy mươi
+eighty		tám mươi
+ninety		chín mươi
+hundred		một trăm
+thousand		một nghìn
+million		một triệu
+third		thứ ba
 # Bài 6: Thời gian (1)
 time	taɪm	thời gian
 now	naʊ	bây giờ
@@ -153,6 +199,10 @@ sit	sɪt	ngồi
 stand	stænd	đứng
 open	ˈoʊpən	mở
 close	kloʊs	đóng
+rice	raɪs	cơm, gạo
+bread	bred	bánh mì
+hungry	ˈhʌŋɡri	đói
+airport	ˈerˌpɔːrt	sân bay
 # Bài 9: Nhà cửa và đồ dùng (1)
 home	hoʊm	nhà, tổ ấm
 room	ruːm	phòng
@@ -254,6 +304,8 @@ dark	dɑːrk	tối
 light	laɪt	ánh sáng, nhẹ
 deep	diːp	sâu
 wide	waɪd	rộng
+pink	pɪŋk	màu hồng
+orange	ˈɔːrəndʒ	quả cam
 # Bài 14: Cơ thể và sức khỏe (1)
 body	ˈbɑːdi	cơ thể
 head	hed	đầu
@@ -350,6 +402,8 @@ animal	ˈænəməl	động vật
 bear	ber	con gấu
 fish	fɪʃ	cá
 star	stɑːr	ngôi sao
+pig	pɪɡ	con lợn
+cow	kaʊ	con bò
 # Bài 20: Từ hay gặp trong câu (1)
 very	ˈveri	rất
 too	tuː	quá
@@ -396,6 +450,13 @@ since	sɪns	kể từ khi
 death	deθ	cái chết
 dead	ded	đã chết
 marry	ˈmeri	kết hôn
+grandfather		ông nội, ông ngoại
+grandmother	ˈɡrændˌmʌðər	bà
+boyfriend		bạn trai
+girlfriend		bạn gái
+uncle	ˈʌŋkəl	chú, bác trai
+aunt	ænt	cô, dì
+cousin	ˈkʌzən	anh chị em họ
 # Bài 23: Thời gian (2)
 past	pæst	quá khứ
 miss	mɪs	bỏ lỡ
@@ -406,8 +467,31 @@ daily	ˈdeɪli	hằng ngày
 present	ˈprezənt	hiện tại, quà
 recent	ˈriːsənt	gần đây
 century	ˈsentʃəri	thế kỷ
+Monday		thứ Hai
+Tuesday		thứ Ba
+Wednesday		thứ Tư
+Thursday		thứ Năm
+Friday		thứ Sáu
+Saturday		thứ Bảy
+Sunday		Chủ nhật
+January		tháng Một
+February		tháng Hai
+march	mɑːrtʃ	tháng Ba
+April		tháng Tư
+June		tháng Sáu
+July		tháng Bảy
+August		tháng Tám
+September		tháng Chín
+October		tháng Mười
+November		tháng Mười Một
+December		tháng Mười Hai
+birthday	ˈbɜːrθˌdeɪ	sinh nhật
 # Bài 24: Nhà cửa và đồ dùng (2)
 bar	bɑːr	quán bar, thanh
+building		tòa nhà
+pencil		bút chì
+notebook		quyển vở
+toilet		nhà vệ sinh, bồn cầu
 # Bài 25: Đi lại và du lịch
 track	træk	đường mòn, bài nhạc
 # Bài 26: Nơi chốn và phương hướng

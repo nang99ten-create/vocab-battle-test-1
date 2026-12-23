@@ -15,24 +15,39 @@ it	ɪt	nó
 we	wiː	chúng tôi, chúng ta
 they	ðeɪ	họ
 be	biː	thì, là, ở
+hello	həˈloʊ	xin chào
+bye	baɪ	tạm biệt
+goodbye	ˌɡʊdˈbaɪ	tạm biệt
 water	ˈwɔːtər	nước
 food	fuːd	thức ăn
 house	haʊs	ngôi nhà
 book	bʊk	quyển sách
+# Chương 1: Gặp gỡ, giới thiệu (2)
 dog	dɔːɡ	con chó
 man	mæn	đàn ông
 woman	ˈwʊmən	phụ nữ
-# Chương 1: Gặp gỡ, giới thiệu (2)
 friend	frend	bạn bè
 day	deɪ	ngày
 car	kɑːr	ô tô
 good	ɡʊd	tốt
 big	bɪɡ	to lớn
+your	jʊr	của bạn
+his	hɪz	của anh ấy
+her	hər	của cô ấy; cô ấy (tân ngữ)
+its	ɪts	của nó
+our	ɑːr	của chúng tôi
+their	ðer	của họ
+me	miː	tôi (tân ngữ)
+him	ɪm	anh ấy (tân ngữ)
+us	ˈjuːˈes	chúng tôi (tân ngữ)
+them	ðem	họ (tân ngữ)
+yours	jʊrz	cái của bạn
 person	ˈpɜːrsən	người
 people	ˈpiːpəl	mọi người
 child	tʃaɪld	đứa trẻ
 kid	kɪd	đứa trẻ
 boy	bɔɪ	cậu bé
+# Chương 1: Gặp gỡ, giới thiệu (3)
 girl	ɡɜːrl	cô bé
 guy	ɡaɪ	anh chàng
 mother	ˈmʌðər	mẹ
@@ -47,13 +62,20 @@ wife	waɪf	vợ
 husband	ˈhʌzbənd	chồng
 family	ˈfæməli	gia đình
 young	jʌŋ	trẻ
-# Chương 1: Gặp gỡ, giới thiệu (3)
 old	oʊld	cũ, già
 age	eɪdʒ	tuổi
 adult	əˈdʌlt	người lớn
 male	meɪl	nam giới
 female	ˈfiːˌmeɪl	nữ giới
 member	ˈmembər	thành viên
+grandfather	ˈɡrænˌfɑːðər	ông nội, ông ngoại
+grandmother	ˈɡrændˌmʌðər	bà
+boyfriend	ˈbɔɪˌfrend	bạn trai
+# Chương 1: Gặp gỡ, giới thiệu (4)
+girlfriend	ˈɡərlˌfrend	bạn gái
+uncle	ˈʌŋkəl	chú, bác trai
+aunt	ænt	cô, dì
+cousin	ˈkʌzən	anh chị em họ
 this	ðɪs	cái này
 that	ðæt	cái đó, rằng
 a	ə	một
@@ -72,6 +94,8 @@ or	ɔːr	hoặc
 but	bʌt	nhưng
 not	nɑːt	không
 thing	θɪŋ	đồ vật, điều
+these	ðiːz	những cái này
+those	ðoʊz	những cái kia
 # Chương 2: Quanh nhà, quanh ta (1)
 one	wʌn	một
 first	fɜːrst	đầu tiên
@@ -94,9 +118,40 @@ another	əˈnʌðər	một cái khác
 other	ˈʌðər	khác
 both	boʊθ	cả hai
 several	ˈsevrəl	một vài, nhiều
+zero	ˈziːroʊ	số không
+three	θriː	ba
+four	fɔːr	bốn
+five	faɪv	năm (số 5)
+six	sɪks	sáu
+# Chương 2: Quanh nhà, quanh ta (2)
+seven	ˈsevən	bảy
+eight	eɪt	tám
+nine	naɪn	chín
+ten	ten	mười
+eleven	ˈiːlevən	mười một
+twelve	twelv	mười hai
+thirteen	ˈθərˈtiːn	mười ba
+fourteen	ˌfɔːrˈtiːn	mười bốn
+fifteen	ˈfɪfˈtiːn	mười lăm
+sixteen	ˈsɪkˈstiːn	mười sáu
+seventeen	ˈsevənˈtiːn	mười bảy
+eighteen	ˈeɪˈtiːn	mười tám
+nineteen	ˈnaɪnˈtiːn	mười chín
+twenty	tˈwenti	hai mươi
+thirty	ˈθərˌdiː	ba mươi
+forty	ˈfɔːrti	bốn mươi
+fifty	ˈfɪfti	năm mươi
+sixty	ˈsɪksti	sáu mươi
+seventy	ˈsevənti	bảy mươi
+eighty	ˈeɪti	tám mươi
+ninety	ˈnaɪnti	chín mươi
+hundred	ˈhənərd	một trăm
+thousand	ˈθaʊzənd	một nghìn
+million	ˈmɪljən	một triệu
+third	θərd	thứ ba
 home	hoʊm	nhà, tổ ấm
 room	ruːm	phòng
-# Chương 2: Quanh nhà, quanh ta (2)
+# Chương 2: Quanh nhà, quanh ta (3)
 door	dɔːr	cửa ra vào
 window	ˈwɪndoʊ	cửa sổ
 wall	wɔːl	bức tường
@@ -114,14 +169,18 @@ picture	ˈpɪktʃər	bức tranh
 clothes	kloʊðz	quần áo
 dress	dres	váy liền
 ring	rɪŋ	chiếc nhẫn
+building	ˈbɪldɪŋ	tòa nhà
+pencil	ˈpensəl	bút chì
+notebook	ˈnoʊtˌbʊk	quyển vở
+toilet	ˈtɔɪlət	nhà vệ sinh, bồn cầu
 white	waɪt	màu trắng
 black	blæk	màu đen
 red	red	màu đỏ
 blue	bluː	màu xanh dương
 green	ɡriːn	màu xanh lá
 color	ˈkʌlər	màu sắc
+# Chương 2: Quanh nhà, quanh ta (4)
 new	nuː	mới
-# Chương 2: Quanh nhà, quanh ta (3)
 small	smɔːl	nhỏ
 little	ˈlɪtəl	ít, nhỏ
 long	lɔːŋ	dài
@@ -146,6 +205,8 @@ dark	dɑːrk	tối
 light	laɪt	ánh sáng, nhẹ
 deep	diːp	sâu
 wide	waɪd	rộng
+pink	pɪŋk	màu hồng
+orange	ˈɔːrəndʒ	quả cam
 # Chương 3: Một ngày của tôi (1)
 time	taɪm	thời gian
 now	naʊ	bây giờ
@@ -165,7 +226,6 @@ minute	ˈmɪnət	phút
 date	deɪt	ngày tháng, cuộc hẹn
 late	leɪt	muộn
 early	ˈɜːrli	sớm
-# Chương 3: Một ngày của tôi (2)
 soon	suːn	sớm, chẳng bao lâu
 before	bɪˈfɔːr	trước, trước khi
 after	ˈæftər	sau, sau khi
@@ -174,17 +234,37 @@ last	læst	cuối cùng
 ago	əˈɡoʊ	trước đây, cách đây
 season	ˈsiːzən	mùa
 summer	ˈsʌmər	mùa hè
+# Chương 3: Một ngày của tôi (2)
 holiday	ˈhɑːləˌdeɪ	kỳ nghỉ
+Monday	ˈmənˌdeɪ	thứ Hai
+Tuesday	ˈtuːzˌdeɪ	thứ Ba
+Wednesday	ˈwenzˌdeɪ	thứ Tư
+Thursday	ˈθərzˌdeɪ	thứ Năm
+Friday	ˈfraɪˌdeɪ	thứ Sáu
+Saturday	ˈsæˌtɪˌdeɪ	thứ Bảy
+Sunday	ˈsənˌdiː	Chủ nhật
+January	ˈdʒænjuːˌeri	tháng Một
+February	ˈfebruːˌeri	tháng Hai
+march	mɑːrtʃ	tháng Ba
+April	ˈeɪprəl	tháng Tư
+June	dʒuːn	tháng Sáu
+July	ˌdʒuːˈlaɪ	tháng Bảy
+August	ˈɔːɡəst	tháng Tám
+September	sepˈtembər	tháng Chín
+October	ɑːkˈtoʊbər	tháng Mười
+November	noʊˈvembər	tháng Mười Một
+December	dɪˈsembər	tháng Mười Hai
+birthday	ˈbɜːrθˌdeɪ	sinh nhật
 get	ɡet	nhận được, lấy
 up	ʌp	lên
 go	ɡoʊ	đi
 come	kʌm	đến
 have	hæv	có
 do	duː	làm
+# Chương 3: Một ngày của tôi (3)
 make	meɪk	làm cho
 take	teɪk	lấy
 eat	iːt	ăn
-# Chương 3: Một ngày của tôi (3)
 drink	drɪŋk	uống
 sleep	sliːp	ngủ
 work	wɜːrk	làm việc
@@ -204,6 +284,10 @@ sit	sɪt	ngồi
 stand	stænd	đứng
 open	ˈoʊpən	mở
 close	kloʊs	đóng
+rice	raɪs	cơm, gạo
+bread	bred	bánh mì
+hungry	ˈhʌŋɡri	đói
+airport	ˈerˌpɔːrt	sân bay
 # Chương 4: Đi trong thành phố (1)
 city	ˈsɪti	thành phố
 town	taʊn	thị trấn
@@ -315,8 +399,8 @@ job	dʒɑːb	công việc
 office	ˈɔːfɪs	văn phòng
 company	ˈkʌmpəˌniː	công ty
 worker	ˈwɜːrkər	công nhân
-# Chương 6: Chuyện đã qua (2)
 manager	ˈmænədʒər	người quản lý
+# Chương 6: Chuyện đã qua (2)
 business	ˈbɪznəs	kinh doanh
 staff	stæf	đội ngũ nhân viên
 world	wɜːrld	thế giới
@@ -332,6 +416,8 @@ animal	ˈænəməl	động vật
 bear	ber	con gấu
 fish	fɪʃ	cá
 star	stɑːr	ngôi sao
+pig	pɪɡ	con lợn
+cow	kaʊ	con bò
 # Chương 7: Kế hoạch
 buy	baɪ	mua
 sell	sel	bán

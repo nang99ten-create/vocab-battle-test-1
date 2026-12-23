@@ -1,0 +1,22 @@
+@Công việc và công ty
++clientele||khách hàng (nói chung)|The hotel has a wealthy clientele.|Khách sạn có lượng khách giàu có.
++subcontractor||nhà thầu phụ|We hired a subcontractor to paint the walls.|Chúng tôi thuê nhà thầu phụ sơn tường.
++treasurer||thủ quỹ|The treasurer presented the budget.|Thủ quỹ đã trình bày ngân sách.
++backlog||việc tồn đọng|We have a backlog of orders.|Chúng tôi đang tồn đọng nhiều đơn hàng.
++cutback||cắt giảm|The cutbacks affected every department.|Đợt cắt giảm ảnh hưởng tới mọi phòng ban.
++severance||trợ cấp thôi việc|She received six months of severance pay.|Cô ấy nhận sáu tháng trợ cấp thôi việc.
++requisition||phiếu yêu cầu, trưng dụng|Fill out a requisition for new equipment.|Hãy điền phiếu yêu cầu thiết bị mới.
+@Khoa học và công nghệ
++refurbish||tân trang|The hotel was refurbished last year.|Khách sạn đã được tân trang năm ngoái.
++insulation||cách nhiệt, cách điện|Good insulation keeps the house warm.|Cách nhiệt tốt giữ cho nhà ấm.
++restoration||phục chế, khôi phục|The restoration of the old theater took two years.|Việc phục chế nhà hát cũ mất hai năm.
++scaffolding||giàn giáo|Workers are standing on the scaffolding.|Công nhân đang đứng trên giàn giáo.
+@Hợp tác và quan hệ
++collaborate||cộng tác|The two teams collaborate on the project.|Hai nhóm cộng tác trong dự án.
++liaison||người liên lạc, sự liên kết|He is our liaison with the factory.|Anh ấy là người liên lạc của chúng tôi với nhà máy.
++courteous||lịch sự, nhã nhặn|The staff are always courteous.|Nhân viên luôn nhã nhặn.
+@Suy nghĩ và ý kiến
++tentative||tạm thời, dự kiến|We have a tentative date for the meeting.|Chúng tôi có ngày họp dự kiến.
++versatile||đa năng, linh hoạt|This is a versatile tool.|Đây là một dụng cụ đa năng.
++shortlist||danh sách rút gọn|Three people are on the shortlist.|Có ba người trong danh sách rút gọn.
++perishable||dễ hỏng (thực phẩm)|Perishable food must be kept cold.|Thực phẩm dễ hỏng phải được giữ lạnh.

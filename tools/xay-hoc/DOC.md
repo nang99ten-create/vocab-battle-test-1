@@ -14,3 +14,7 @@ Các script ở đây là bản lưu để tham khảo, cần tải thêm kuromo
    `node tools/xay-hoc/hinh.cjs`: hình minh họa từ `tools/xay-hoc/hinh.txt`.
 3. `python3 tools/xay-hoc/ipa.py` rồi `node tools/xay-hoc/tim.cjs`: phiên âm IPA cho tiếng Anh, bảng tra của Tiểu Khô Lâu.
 `python3 tools/xay-hoc/net.py` dựng nét mẫu tập viết.
+
+## Bổ sung từ còn thiếu
+`data/bo-sung/<cấp>.txt` (cách ghi nằm ở đầu `tools/xay-hoc/bo-sung.cjs`), rồi chạy lần lượt `bo-sung.cjs`, `giao-trinh.cjs`, `ipa.py`, `tim.cjs`, `hinh.cjs`; số bài đổi thì sửa `SOBAI` trong `public/tu-hoc.js`.
+`am-zh.py`: chữ mẫu cho mục Luyện phát âm tiếng Trung.

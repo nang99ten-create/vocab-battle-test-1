@@ -1,0 +1,12 @@
+@*
++済み|ずみ|đã xong (hậu tố)|この書類は確認済みです。|Giấy tờ này đã được kiểm tra xong.
++弁|べん|tiếng địa phương, cách nói|彼は大阪弁で話します。|Anh ấy nói giọng Osaka.
++っぽい||có vẻ, hơi giống|この服は子供っぽいです。|Bộ đồ này hơi trẻ con.
++論|ろん|thuyết, lý luận|彼は教育論を書きました。|Ông ấy đã viết một bài lý luận về giáo dục.
++おじ||chú, bác (nói khiêm nhường)|おじは農業をしています。|Chú tôi làm nông.
++おば||cô, dì (nói khiêm nhường)|おばは大阪に住んでいます。|Dì tôi sống ở Osaka.
++塩辛い|しおからい|mặn|このスープは塩辛いです。|Món súp này mặn.
++なだらか||thoai thoải|道はなだらかな坂になっています。|Con đường là một dốc thoai thoải.
++生意気|なまいき|hỗn, xấc xược|弟は最近生意気です。|Dạo này em trai tôi xấc lắm.
++ふるさと||quê hương|正月にふるさとへ帰ります。|Tết tôi về quê.
++惨め|みじめ|thảm hại, khốn khổ|惨めな気持ちになりました。|Tôi thấy mình thật thảm hại.

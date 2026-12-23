@@ -1,0 +1,18 @@
+@Nhà cửa và đồ dùng
++faucet||vòi nước|The kitchen faucet is leaking.|Vòi nước trong bếp bị rỉ.
++utensil||dụng cụ nhà bếp|All cooking utensils are on sale.|Tất cả dụng cụ nấu ăn đang giảm giá.
++plumbing||hệ thống ống nước|The plumbing in this house is old.|Hệ thống ống nước trong nhà này đã cũ.
+@Đi lại và du lịch
++souvenir||quà lưu niệm|I bought a souvenir for my sister.|Tôi đã mua một món quà lưu niệm cho em gái.
++detour||đường vòng|We took a detour because the road was closed.|Chúng tôi đi đường vòng vì đường bị chặn.
++crosswalk||vạch qua đường|Please use the crosswalk.|Hãy đi ở vạch qua đường.
++pavement||mặt đường, vỉa hè|The pavement is wet after the rain.|Mặt đường ướt sau cơn mưa.
+@Nơi chốn và phương hướng
++landmark||địa danh, công trình nổi tiếng|The tower is a famous landmark.|Tòa tháp là một công trình nổi tiếng.
++lodge||nhà nghỉ|We stayed at a lodge near the lake.|Chúng tôi ở một nhà nghỉ gần hồ.
+@Công việc và công ty
++janitor||nhân viên vệ sinh|The janitor cleans the office at night.|Nhân viên vệ sinh dọn văn phòng vào buổi tối.
++errand||việc vặt|I have a few errands to run.|Tôi có vài việc vặt phải làm.
++carpool||đi chung xe|We carpool to work to save money.|Chúng tôi đi chung xe đi làm để tiết kiệm.
+@Khoa học và công nghệ
++workstation||chỗ làm việc, máy trạm|Each employee has a workstation.|Mỗi nhân viên có một chỗ làm việc.

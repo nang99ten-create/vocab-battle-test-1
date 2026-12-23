@@ -7,7 +7,7 @@
   const NHANH = .7;                                   // học nhanh hơn trung bình 30%
   const RIENG = {};                                   // muốn tự đặt cho cấp nào thì ghi, ví dụ 'ja-n5': { tu: 10, np: 1 }
   /* Số bài của từng cấp, mỗi bài học trong 1 ngày ở nhịp Chuẩn. Do tools/xay-hoc/giao-trinh.cjs chia, bộ kiểm thử so lại với public/hoc */
-  const SOBAI = {'ja-n5': 105, 'ja-n4': 105, 'ja-n3': 192, 'ja-n2': 213, 'ja-n1': 403, 'zh-1': 63, 'zh-2': 53, 'zh-3': 84, 'zh-4': 180, 'zh-5': 254, 'zh-6': 383, 'en-t1': 95, 'en-t2': 106, 'en-t3': 106, 'en-t4': 105, 'en-t5': 105, 'en-t6': 135};
+  const SOBAI = {'ja-n5': 105, 'ja-n4': 106, 'ja-n3': 192, 'ja-n2': 213, 'ja-n1': 404, 'zh-1': 64, 'zh-2': 50, 'zh-3': 81, 'zh-4': 181, 'zh-5': 255, 'zh-6': 383, 'en-t1': 95, 'en-t2': 106, 'en-t3': 106, 'en-t4': 106, 'en-t5': 106, 'en-t6': 134};
   const NHIP = { nhe: ['Nhẹ', .5], vua: ['Chuẩn', 1], nhanh: ['Nhanh', 1.5] }, KHOI = 3, QUA = 70;      // cứ 3 bài có 1 bài kiểm tra, đúng từ 70% mới học tiếp
   const HEN = [0, 10, 1440, 4320, 10080, 20160, 43200, 129600];   // cấp 1: 10 phút, rồi 1, 3, 7, 14, 30, 90 ngày
   const MIN3 = 3, KN = { n: 'Nhìn chữ, chọn nghĩa', c: 'Nhìn nghĩa, chọn chữ', x: 'Xếp thành câu', l: 'Nghe hiểu', d: 'Gõ cách đọc', g: 'Gõ đúng chữ', m: 'Nhận diện mẫu', v: 'Vận dụng mẫu', k: 'Điền từ vào câu', e: 'Nghe rồi xếp câu', p: 'Nói theo', h: 'Hoàn thành câu', y: 'Dịch sang tiếng đang học' };

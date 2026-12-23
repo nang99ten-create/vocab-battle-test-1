@@ -13,8 +13,10 @@ attendance	əˈtendəns	sự có mặt
 adviser	ædˈvaɪzər	cố vấn
 consultant	kənˈsʌltənt	nhà tư vấn
 shareholder	ˈʃerˌhoʊldər	cổ đông
+janitor	ˈdʒænətər	nhân viên vệ sinh
+errand	ˈerənd	việc vặt
+carpool	ˈkɑːrˌpuːl	đi chung xe
 # Chương 2: Thư từ, điện thoại (1)
-website	ˈwebˌsaɪt	trang web
 blog	blɔːɡ	nhật ký mạng
 profile	ˈproʊˌfaɪl	hồ sơ
 chat	tʃæt	tán gẫu
@@ -37,8 +39,8 @@ lecture	ˈlektʃər	bài giảng
 assure	əˈʃʊr	cam đoan
 clause	klɔːz	mệnh đề, điều khoản
 apologize	əˈpɑːləˌdʒaɪz	xin lỗi, tạ lỗi
-# Chương 2: Thư từ, điện thoại (2)
 announcement	əˈnaʊnsmənt	lời thông báo
+# Chương 2: Thư từ, điện thoại (2)
 equation	ɪˈkweɪʒən	phương trình
 prompt	prɑːmpt	thúc giục
 invitation	ˌɪnvɪˈteɪʃən	lời mời
@@ -83,8 +85,8 @@ dependent	dɪˈpendənt	phụ thuộc
 behave	bɪˈheɪv	cư xử
 privilege	ˈprɪvlədʒ	đặc quyền
 unite	ˈjuːˌnaɪt	đoàn kết
-sponsor	ˈspɑːnsər	nhà tài trợ
 # Chương 3: Nhân sự (2)
+sponsor	ˈspɑːnsər	nhà tài trợ
 involvement	ˌɪnˈvɑːlvmənt	sự tham gia
 cooperation	koʊˌɑːpərˈeɪʃən	sự hợp tác
 possess	pəˈzes	có trong tay
@@ -105,8 +107,8 @@ entertain	ˌentərˈteɪn	giải khuây
 suspend	səˈspend	đình chỉ
 constitute	ˈkɑːnstəˌtuːt	cấu thành
 devote	dɪˈvoʊt	tận tâm dành cho
-undertake	ˈʌndərˌteɪk	đảm nhận
 # Chương 3: Nhân sự (3)
+undertake	ˈʌndərˌteɪk	đảm nhận
 motivate	ˈmoʊtəˌveɪt	tạo động lực
 dedicate	ˈdedəˌkeɪt	cống hiến
 entitle	enˈtaɪtəl	cho quyền
@@ -119,7 +121,6 @@ bunch	bʌntʃ	bó, chùm
 wise	waɪz	khôn ngoan
 silly	ˈsɪli	ngớ ngẩn
 fool	fuːl	kẻ ngốc
-lazy	ˈleɪzi	lười biếng
 humor	ˈhjuːmər	khiếu hài hước
 strict	strɪkt	nghiêm khắc
 mere	mɪr	chỉ, đơn thuần
@@ -131,25 +132,22 @@ faithfully	ˈfeɪθfəli	một cách trung thành, trân trọng
 # Chương 4: Nhà đất, đồ dùng (1)
 iron	ˈaɪərn	sắt, bàn là
 steel	stiːl	thép
-bowl	boʊl	cái bát
 tank	tæŋk	bể chứa, xe tăng
 roof	ruːf	mái nhà
 bath	bæθ	bồn tắm
 storage	ˈstɔːrədʒ	sự lưu trữ, kho
 wire	ˈwaɪər	dây điện
-shower	ˈʃaʊər	vòi sen
 rear	rɪr	phía sau
 counter	ˈkaʊntər	quầy
-knife	naɪf	con dao
 mirror	ˈmɪrər	gương
 apartment	əˈpɑːrtmənt	căn hộ
 log	lɔːɡ	khúc gỗ, nhật ký
 tube	tuːb	ống
 chamber	ˈtʃeɪmbər	phòng, buồng
-# Chương 4: Nhà đất, đồ dùng (2)
 spare	sper	dự phòng, dư
 alarm	əˈlɑːrm	báo động
 wooden	ˈwʊdən	bằng gỗ
+# Chương 4: Nhà đất, đồ dùng (2)
 pipe	paɪp	ống nước
 brush	brʌʃ	bàn chải
 bin	bɪn	thùng rác
@@ -162,38 +160,29 @@ tent	tent	cái lều
 shelf	ʃelf	cái kệ
 furniture	ˈfɜːrnɪtʃər	đồ nội thất
 cigarette	ˌsɪɡərˈet	điếu thuốc lá
-curtain	ˈkɜːrtən	rèm cửa
 envelope	ˈenvəˌloʊp	phong bì
 stair	ster	bậc cầu thang
-# Chương 5: Nhà hàng, tiệc (1)
+faucet	ˈfɔːsət	vòi nước
+utensil	juːˈtensəl	dụng cụ nhà bếp
+plumbing	ˈpləmɪŋ	hệ thống ống nước
+# Chương 5: Nhà hàng, tiệc
 beer	bɪr	bia
-sugar	ˈʃʊɡər	đường
-cream	kriːm	kem sữa
-salt	sɔːlt	muối
-rice	raɪs	cơm, gạo
-cake	keɪk	bánh ngọt
 raw	rɑː	sống, thô
-bread	bred	bánh mì
 cheese	tʃiːz	phô mai
-chicken	ˈtʃɪkən	thịt gà
 alcohol	ˈælkəˌhɑːl	cồn, rượu
 pot	pɑːt	cái nồi
 organic	ɔːrˈɡænɪk	hữu cơ
 menu	ˈmenjuː	thực đơn
-# Chương 5: Nhà hàng, tiệc (2)
 pub	pʌb	quán rượu
-chocolate	ˈtʃɔːklət	sô cô la
 grain	ɡreɪn	ngũ cốc
 pour	pɔːr	rót
 mixture	ˈmɪkstʃər	hỗn hợp
-potato	pəˈteɪˌtoʊ	khoai tây
 hunger	ˈhʌŋɡər	cơn đói
 slice	slaɪs	thái lát
 stir	stɜːr	khuấy
 extract	ˈekˌstrækt	chiết xuất
 consume	kənˈsuːm	tiêu thụ
 supplement	ˈsʌpləmənt	bổ sung thêm
-vegetable	ˈvedʒtəbəl	rau củ
 thirst	θɜːrst	cơn khát
 # Chương 6: Mua sắm, thanh toán (1)
 retail	ˈriːˌteɪl	bán lẻ
@@ -246,31 +235,29 @@ harbor	ˈhɑːrbər	bến cảng
 distant	ˈdɪstənt	xa xôi
 boundary	ˈbaʊndəri	ranh giới
 situate	ˈsɪtʃuːˌeɪt	đặt ở vị trí
+landmark	ˈlændˌmɑːrk	địa danh, công trình nổi tiếng
+lodge	lɑːdʒ	nhà nghỉ
 # Chương 8: Y tế, bảo hiểm (1)
 chest	tʃest	ngực
-nose	noʊz	mũi
 surgery	ˈsɜːrdʒəri	phẫu thuật
 harm	hɑːrm	tổn hại
 virus	ˈvaɪrəs	vi rút
 therapy	ˈθerəpi	liệu pháp
 muscle	ˈmʌsəl	cơ bắp
-knee	niː	đầu gối
 bite	baɪt	cắn
 clinical	ˈklɪnəkəl	thuộc lâm sàng
 tongue	tʌŋ	lưỡi
-stomach	ˈstʌmək	dạ dày
 tissue	ˈtɪsˌjuː	khăn giấy, mô
 wound	waʊnd	vết thương
 routine	ruːˈtiːn	lịch trình quen thuộc
 throat	θroʊt	cổ họng
-# Chương 8: Y tế, bảo hiểm (2)
 depression	dɪˈpreʃən	trầm cảm, suy thoái
+# Chương 8: Y tế, bảo hiểm (2)
 bloody	ˈblʌdi	đẫm máu
 stroke	stroʊk	đột quỵ, nét
 nerve	nɜːrv	dây thần kinh
 lip	lɪp	môi
 disorder	dɪˈsɔːrdər	sự rối loạn
-tooth	tuːθ	răng
 strain	streɪn	làm căng
 infection	ˌɪnˈfekʃən	nhiễm trùng
 pregnancy	ˈpreɡnənsi	thai kỳ
@@ -285,11 +272,9 @@ album	ˈælbəm	album nhạc
 episode	ˈepəˌsoʊd	tập phim
 edition	əˈdɪʃən	ấn bản
 comedy	ˈkɑːmədi	hài kịch
-guitar	ɡɪˈtɑːr	đàn ghi ta
 gallery	ˈɡæləri	phòng trưng bày
 poetry	ˈpoʊətri	thơ ca
 mystery	ˈmɪstəri	điều bí ẩn
-piano	piˈænoʊ	đàn piano
 fiction	ˈfɪkʃən	hư cấu
 craft	kræft	nghề thủ công
 tale	teɪl	câu chuyện kể
@@ -302,8 +287,8 @@ pose	poʊz	đặt ra, tạo dáng
 literary	ˈlɪtərˌeri	thuộc văn học
 entertainment	ˌentərˈteɪnmənt	giải trí
 publication	ˌpʌblɪˈkeɪʃən	xuất bản phẩm
-# Chương 9: Giải trí (2)
 portrait	ˈpɔːrtrət	chân dung
+# Chương 9: Giải trí (2)
 contemporary	kənˈtempərˌeri	đương đại
 classical	ˈklæsɪkəl	cổ điển
 publisher	ˈpʌblɪʃər	nhà xuất bản
@@ -367,7 +352,6 @@ composition	ˌkɑːmpəˈzɪʃən	sự cấu thành, bố cục
 registration	ˌredʒɪˈstreɪʃən	sự đăng ký
 module	ˈmɑːdʒuːl	học phần, mô đun
 experimental	ɪkˌsperɪˈmentəl	thuộc thí nghiệm
-printer	ˈprɪntər	máy in
 phenomenon	fəˈnɑːməˌnɑːn	hiện tượng
 capability	ˌkeɪpəˈbɪləti	khả năng
 exhaust	ɪɡˈzɔːst	làm kiệt sức
@@ -379,9 +363,9 @@ limitation	ˌlɪmɪˈteɪʃən	sự giới hạn
 fragment	ˈfræɡmənt	mảnh vỡ
 compute	kəmˈpjuːt	tính toán
 constraint	kənˈstreɪnt	sự hạn chế
+workstation	ˈwərkˌsteɪʃən	chỗ làm việc, máy trạm
 # Chương 11: Đào tạo (1)
 journal	ˈdʒɜːrnəl	tạp chí chuyên ngành, nhật ký
-exam	ɪɡˈzæm	kỳ thi
 peer	pɪr	người ngang hàng
 achievement	əˈtʃiːvmənt	thành tựu
 preparation	ˌprepərˈeɪʃən	sự chuẩn bị
@@ -444,8 +428,6 @@ silver	ˈsɪlvər	bạc
 golden	ˈɡoʊldən	bằng vàng
 bell	bel	cái chuông
 flag	flæɡ	lá cờ
-orange	ˈɔːrəndʒ	quả cam
-pink	pɪŋk	màu hồng
 cap	kæp	mũ lưỡi trai
 button	ˈbʌtən	cái nút
 gear	ɡɪr	đồ nghề
@@ -465,8 +447,8 @@ charm	tʃɑːrm	sự quyến rũ
 pale	peɪl	nhợt nhạt
 skirt	skɜːrt	chân váy
 stain	steɪn	làm ố
-# Chương 12: Kho hàng (2)
 inch	ɪntʃ	inch (2,54 cm)
+# Chương 12: Kho hàng (2)
 height	haɪt	chiều cao
 portion	ˈpɔːrʃən	khẩu phần
 angle	ˈæŋɡəl	góc độ
@@ -492,7 +474,6 @@ probability	ˌprɑːbəˈbɪləˌtiː	xác suất
 statistic	stəˈtɪstɪk	số liệu thống kê
 correspond	ˌkɔːrəˈspɑːnd	tương ứng
 # Chương 13: Môi trường (1)
-moon	muːn	mặt trăng
 ocean	ˈoʊʃən	đại dương
 valley	ˈvæli	thung lũng
 planet	ˈplænət	hành tinh
@@ -500,7 +481,6 @@ stream	striːm	dòng suối
 wet	wet	ướt
 solar	ˈsoʊlər	thuộc mặt trời
 coal	koʊl	than đá
-cloud	klaʊd	đám mây
 trail	treɪl	dấu vết
 sand	sænd	cát
 dust	dʌst	bụi
@@ -514,8 +494,8 @@ disaster	dɪˈzæstər	thảm họa
 shine	ʃaɪn	chiếu sáng
 ski	skiː	trượt tuyết
 shelter	ˈʃeltər	nơi trú ẩn
-darkness	ˈdɑːrknəs	bóng tối
 # Chương 13: Môi trường (2)
+darkness	ˈdɑːrknəs	bóng tối
 sail	seɪl	đi thuyền buồm
 float	floʊt	nổi
 pollution	pəˈluːʃən	ô nhiễm
@@ -531,10 +511,7 @@ grass	ɡræs	cỏ
 tail	teɪl	cái đuôi
 trap	træp	cái bẫy
 stem	stem	ngăn lại, bắt nguồn
-sheep	ʃiːp	con cừu
 rat	ræt	con chuột cống
-pig	pɪɡ	con lợn
-cow	kaʊ	con bò
 stamp	stæmp	con tem
 breed	briːd	nhân giống
 creature	ˈkriːtʃər	sinh vật
@@ -785,27 +762,22 @@ sir	sɜːr	ngài
 gay	ɡeɪ	đồng tính, vui vẻ
 hero	ˈhɪroʊ	anh hùng
 mate	meɪt	bạn thân
-uncle	ˈʌŋkəl	chú, bác trai
-singer	ˈsɪŋər	ca sĩ
 pregnant	ˈpreɡnənt	mang thai
-cousin	ˈkʌzən	anh chị em họ
 twin	twɪn	sinh đôi
 slave	sleɪv	nô lệ
 lover	ˈlʌvər	người yêu
 divorce	dɪˈvɔːrs	ly hôn
 poet	ˈpoʊət	nhà thơ
-aunt	ænt	cô, dì
 stranger	ˈstreɪndʒər	người lạ
 elderly	ˈeldərli	người lớn tuổi
 servant	ˈsɜːrvənt	người hầu
 infant	ˈɪnfənt	trẻ sơ sinh
 teenager	ˈtiːˌneɪdʒər	thiếu niên
 supporter	səˈpɔːrtər	người ủng hộ
-# Chương 18: Ôn và bổ sung (2)
 immigrant	ˈɪməɡrənt	người nhập cư
-grandmother	ˈɡrændˌmʌðər	bà
 click	klɪk	nhấp chuột
 grab	ɡræb	vồ lấy
+# Chương 18: Ôn và bổ sung (2)
 rid	rɪd	thoát khỏi, tống khứ
 mount	maʊnt	gắn lên, leo lên
 loose	luːs	lỏng lẻo
@@ -824,13 +796,10 @@ bend	bend	uốn cong
 fold	foʊld	gấp
 wipe	waɪp	lau chùi
 sweep	swiːp	quét
-# Chương 18: Ôn và bổ sung (3)
 bury	ˈberi	chôn
-march	mɑːrtʃ	tháng Ba
 van	væn	xe tải nhỏ
-hello	həˈloʊ	xin chào
+# Chương 18: Ôn và bổ sung (3)
 era	ˈerə	kỷ nguyên
-truck	trʌk	xe tải
 weekly	ˈwiːkli	hằng tuần
 chase	tʃeɪs	đuổi theo
 whenever	weˈnevər	bất cứ khi nào
@@ -838,7 +807,6 @@ rail	reɪl	đường ray
 monthly	ˈmʌnθli	hằng tháng
 arrival	ərˈaɪvəl	sự đến nơi
 versus	ˈvɜːrsəs	đấu với, so với
-autumn	ˈɔːtəm	mùa thu
 tourism	ˈtʊˌrɪzəm	ngành du lịch
 wherever	weˈrevər	bất cứ nơi nào
 transportation	ˌtrænspərˈteɪʃən	giao thông vận tải
@@ -847,3 +815,7 @@ airline	ˈerˌlaɪn	hãng hàng không
 withdraw	wɪðˈdrɔː	rút lại
 attraction	əˈtrækʃən	điểm thu hút
 wander	ˈwɑːndər	đi lang thang
+souvenir	ˌsuːvəˈnɪr	quà lưu niệm
+detour	ˈdiːtʊr	đường vòng
+crosswalk	ˈkrɑːsˌwɑːk	vạch qua đường
+pavement	ˈpeɪvmənt	mặt đường, vỉa hè

@@ -20,6 +20,7 @@
 像	xiàng	giống, như
 一样	yíyàng	giống nhau
 可爱	kě’ài	đáng yêu
+帅哥	shuàigē	anh chàng đẹp trai
 # Bài 2: Cơ thể và dáng vẻ
 脸	liǎn	khuôn mặt
 嘴	zuǐ	cái miệng, mồm
@@ -64,6 +65,7 @@
 菜单	càidān	thực đơn
 外卖	wàimài	đồ ăn giao tận nơi
 请客	qǐngkè	mời khách, đãi
+白菜	báicài	cải thảo
 # Bài 4: Quần áo
 衬衫	chènshān	áo sơ mi
 裙子	qúnzi	váy
@@ -205,6 +207,9 @@
 园	yuán	vườn
 外地	wàidì	nơi khác, tỉnh ngoài
 有名	yǒumíng	nổi tiếng
+照相机	zhàoxiàngjī	máy ảnh
+长城	Chángchéng	Vạn Lý Trường Thành
+行李箱	xínglixiāng	va li
 # Bài 10: Trường học (1)
 年级	niánjí	khối lớp
 班级	bānjí	lớp học
@@ -283,6 +288,7 @@
 身边	shēnbiān	bên mình, bên cạnh
 一定	yídìng	nhất định
 必须	bìxū	phải, bắt buộc
+抽烟	chōuyān	hút thuốc
 # Bài 14: Tính tình và cảm xúc
 开心	kāixīn	vui, hớn hở
 难过	nánguò	buồn
@@ -329,6 +335,7 @@
 网站	wǎngzhàn	trang web
 网球	wǎngqiú	quần vợt
 羽毛球	yǔmáoqiú	cầu lông
+聊天	liáotiān	trò chuyện
 # Bài 16: Thể thao
 体育	tǐyù	thể dục, thể thao
 体育馆	tǐyùguǎn	nhà thi đấu
@@ -491,6 +498,7 @@
 才	cái	mới, vừa mới
 常见	cháng jiàn	thường gặp
 以外	yǐwài	ngoài ... ra, bên ngoài
+慢慢	mànmàn	chầm chậm, dần dần
 # Bài 24: Thay đổi và quan hệ (1)
 变	biàn	biến đổi
 变成	biànchéng	biến thành

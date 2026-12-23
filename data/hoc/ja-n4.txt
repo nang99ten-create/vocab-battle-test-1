@@ -8,8 +8,6 @@
 もちろん		tất nhiên
 なるほど		ra là thế
 よろしい		được, tốt (lịch sự)
-ああ		như thế kia
-そう		đúng vậy
 彼	かれ	anh ấy, bạn trai
 彼女	かのじょ	cô ấy, bạn gái
 僕	ぼく	tôi (nam giới)
@@ -19,8 +17,8 @@
 うん		ừ
 子	こ	đứa bé
 親	おや	cha mẹ
-# Chương 1: Nghĩ gì, nói gì (2)
 息子	むすこ	con trai
+# Chương 1: Nghĩ gì, nói gì (2)
 娘	むすめ	con gái
 お子さん	おこさん	con (của người khác)
 夫	おっと	chồng (của mình)
@@ -84,6 +82,9 @@
 約束	やくそく	lời hứa
 都合	つごう	điều kiện, sự thuận tiện
 このごろ		dạo này
+式	しき	lễ, nghi thức
+しまう		cất đi, lỡ mất
+点ける	つける	bật (đèn, máy)
 理由	りゆう	lý do
 探す	さがす	tìm kiếm
 # Chương 4: Làm được gì
@@ -371,6 +372,9 @@
 遠く	とおく	nơi xa
 受付	うけつけ	quầy lễ tân
 アメリカ		nước Mỹ
+区	く	quận
+通り	とおり	con đường, phố
+軒	けん	căn (đếm nhà)
 # Chương 13: Luyện để làm được (1)
 予習	よしゅう	chuẩn bị bài trước
 復習	ふくしゅう	ôn tập
@@ -461,6 +465,7 @@
 出席	しゅっせき	có mặt, tham dự
 遊び	あそび	trò chơi, sự vui chơi
 盛ん	さかん	thịnh vượng, sôi nổi
+学部	がくぶ	khoa (đại học)
 # Chương 16: Vì chuyện gì (1)
 うれしい		vui mừng
 悲しい	かなしい	buồn
@@ -524,6 +529,7 @@
 適当	てきとう	thích hợp
 必要	ひつよう	cần thiết
 # Chương 17: Có hay không, làm thử (2)
+製	せい	làm tại, sản xuất ở
 パソコン		máy tính cá nhân
 コンピュータ		máy vi tính
 画面	がめん	màn hình
@@ -573,6 +579,7 @@
 ぜひ		nhất định, bằng mọi giá
 特に	とくに	đặc biệt là
 ごらんになる		xem (kính ngữ)
+人気	にんき	sự yêu thích, nổi tiếng
 為	ため	vì, để
 用	よう	việc, việc bận
 # Chương 20: Trông có vẻ, bắt đầu thay đổi
@@ -612,7 +619,8 @@
 下げる	さげる	hạ, treo
 塗る	ぬる	sơn, bôi
 すっと		thẳng, suốt
-# Chương 22: Vừa mới, sắp, chắc là
+にくい		khó (làm gì)
+# Chương 22: Vừa mới, sắp, chắc là (1)
 いっぱい		đầy
 ほとんど		hầu hết
 大体	だいたい	đại khái
@@ -627,6 +635,7 @@
 それほど		đến mức đó
 そんなに		đến như thế
 あんな		như thế kia (đứng trước danh từ)
+# Chương 22: Vừa mới, sắp, chắc là (2)
 そんな		như thế đó
 こう		như thế này, theo cách này
 たまに		hiếm khi, đôi khi
@@ -638,6 +647,9 @@
 以内	いない	trong vòng
 以外	いがい	ngoài ra, trừ
 億	おく	một trăm triệu
+ばかり		toàn là, vừa mới
+おき		cách mỗi
+代	だい	độ tuổi, thời
 # Chương 23: Nghe nói, hình như
 それで		vì vậy
 それに		hơn nữa, thêm vào đó
@@ -659,8 +671,10 @@
 どんどん		ùn ùn, nhanh chóng
 まず		trước hết
 もっとも		nhất, vô cùng
-うち		bên trong, trong khi
 あ		a (cảm thán)
+まま		nguyên như vậy
+よると		theo như
+ついて		về (chủ đề)
 # Chương 24: Quyết định, bắt làm, cho làm
 アルバイト		việc làm thêm
 パート		việc bán thời gian
@@ -680,6 +694,8 @@
 承知	しょうち	đồng ý, hiểu rõ
 専門	せんもん	chuyên môn
 慣れる	なれる	quen với
+会	かい	buổi họp, hội
+員	いん	nhân viên, thành viên (hậu tố)
 # Chương 25: Kính ngữ
 いらっしゃる		đi, đến, ở (kính ngữ)
 おいでになる		đi, đến, ở (rất kính trọng)
@@ -697,3 +713,6 @@
 代わり	かわり	sự thay thế
 ボランティア		tình nguyện viên
 お金持ち	おかねもち	người giàu
+ございます		có, là (lịch sự)
+様	さま	ngài, quý khách (kính trọng)
+失礼	しつれい	thất lễ, xin phép

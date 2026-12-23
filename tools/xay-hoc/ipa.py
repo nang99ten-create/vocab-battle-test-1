@@ -23,7 +23,7 @@ def doi(r):
         else: o += {'i': 'iː' if nhan else 'i', 'u': 'uː', 'ɔ': 'ɔː', 'ɑ': 'ɑː', 'ɛ': 'e', 'ɝ': 'ɜːr', 'ɚ': 'ər', 'ɜ': 'ɜː'}.get(v, v)
         nhan = False
     return o.replace('rr', 'r')
-RIENG = {'résumé': 'ˈrezəˌmeɪ', 'distractor': 'dɪˈstræktər', 'entrée': 'ˈɑːntreɪ', 'repairperson': 'rɪˈperˌpɜːrsən', 'subprime': 'ˈsʌbˌpraɪm', 'fundraise': 'ˈfʌndˌreɪz', 'vend': 'vend', 'housekeep': 'ˈhaʊsˌkiːp', 'carry-on': 'ˈkæriˌɑːn', 'first-come': 'ˌfɜːrstˈkʌm', 'first-served': 'ˌfɜːrstˈsɜːrvd', 'don’t': 'doʊnt', 'didn’t': 'ˈdɪdənt', 'meeting': 'ˈmiːtɪŋ', 'born': 'bɔːrn', 'café': 'kæˈfeɪ', 'behavioral': 'bɪˈheɪvjərəl', 'marketplace': 'ˈmɑːrkɪtpleɪs', 'payout': 'ˈpeɪaʊt', "o'clock": 'əˈklɑːk', 'tv': 'ˌtiːˈviː', 'mr': 'ˈmɪstər', 'mrs': 'ˈmɪsɪz', 'ms': 'mɪz'}
+RIENG = {'shortlist': 'ˈʃɔːrtlɪst', 'résumé': 'ˈrezəˌmeɪ', 'distractor': 'dɪˈstræktər', 'entrée': 'ˈɑːntreɪ', 'repairperson': 'rɪˈperˌpɜːrsən', 'subprime': 'ˈsʌbˌpraɪm', 'fundraise': 'ˈfʌndˌreɪz', 'vend': 'vend', 'housekeep': 'ˈhaʊsˌkiːp', 'carry-on': 'ˈkæriˌɑːn', 'first-come': 'ˌfɜːrstˈkʌm', 'first-served': 'ˌfɜːrstˈsɜːrvd', 'don’t': 'doʊnt', 'didn’t': 'ˈdɪdənt', 'meeting': 'ˈmiːtɪŋ', 'born': 'bɔːrn', 'café': 'kæˈfeɪ', 'behavioral': 'bɪˈheɪvjərəl', 'marketplace': 'ˈmɑːrkɪtpleɪs', 'payout': 'ˈpeɪaʊt', "o'clock": 'əˈklɑːk', 'tv': 'ˌtiːˈviː', 'mr': 'ˈmɪstər', 'mrs': 'ˈmɪsɪz', 'ms': 'mɪz'}
 def lay(w):
     if w.lower() in RIENG: return RIENG[w.lower()]
     x = E.convert(w, stress_marks='both')

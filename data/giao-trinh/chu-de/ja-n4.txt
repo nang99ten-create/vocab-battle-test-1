@@ -8,8 +8,6 @@
 もちろん		tất nhiên
 なるほど		ra là thế
 よろしい		được, tốt (lịch sự)
-ああ		như thế kia
-そう		đúng vậy
 # Bài 2: Tôi, bạn và mọi người
 彼	かれ	anh ấy, bạn trai
 彼女	かのじょ	cô ấy, bạn gái
@@ -60,6 +58,9 @@
 約束	やくそく	lời hứa
 都合	つごう	điều kiện, sự thuận tiện
 このごろ		dạo này
+式	しき	lễ, nghi thức
+しまう		cất đi, lỡ mất
+点ける	つける	bật (đèn, máy)
 # Bài 4: Sáng, trưa, tối và lịch hẹn
 明日	あす	ngày mai (trang trọng)
 今夜	こんや	đêm nay
@@ -176,6 +177,9 @@
 遠く	とおく	nơi xa
 受付	うけつけ	quầy lễ tân
 アメリカ		nước Mỹ
+区	く	quận
+通り	とおり	con đường, phố
+軒	けん	căn (đếm nhà)
 # Bài 9: Đi lại
 運転	うんてん	lái xe
 運転手	うんてんしゅ	tài xế
@@ -248,6 +252,7 @@
 適当	てきとう	thích hợp
 必要	ひつよう	cần thiết
 為	ため	vì, để
+製	せい	làm tại, sản xuất ở
 # Bài 12: Quần áo và dáng vẻ
 着物	きもの	áo kimono
 下着	したぎ	đồ lót
@@ -320,6 +325,7 @@
 出席	しゅっせき	có mặt, tham dự
 遊び	あそび	trò chơi, sự vui chơi
 盛ん	さかん	thịnh vượng, sôi nổi
+学部	がくぶ	khoa (đại học)
 # Bài 15: Học hành
 予習	よしゅう	chuẩn bị bài trước
 復習	ふくしゅう	ôn tập
@@ -542,6 +548,8 @@
 招待	しょうたい	mời
 専門	せんもん	chuyên môn
 慣れる	なれる	quen với
+会	かい	buổi họp, hội
+員	いん	nhân viên, thành viên (hậu tố)
 # Bài 25: Suy nghĩ và ý kiến
 思う	おもう	nghĩ
 考える	かんがえる	suy nghĩ
@@ -567,6 +575,7 @@
 ぜひ		nhất định, bằng mọi giá
 特に	とくに	đặc biệt là
 ごらんになる		xem (kính ngữ)
+人気	にんき	sự yêu thích, nổi tiếng
 # Bài 26: Mức độ và số lượng
 いっぱい		đầy
 ほとんど		hầu hết
@@ -593,6 +602,9 @@
 以内	いない	trong vòng
 以外	いがい	ngoài ra, trừ
 億	おく	một trăm triệu
+ばかり		toàn là, vừa mới
+おき		cách mỗi
+代	だい	độ tuổi, thời
 # Bài 27: Từ nối và phó từ
 それで		vì vậy
 それに		hơn nữa, thêm vào đó
@@ -616,8 +628,10 @@
 まず		trước hết
 もっとも		nhất, vô cùng
 一度	いちど	một lần
-うち		bên trong, trong khi
 あ		a (cảm thán)
+まま		nguyên như vậy
+よると		theo như
+ついて		về (chủ đề)
 # Bài 28: Thay đổi và công việc nhà nước
 変える	かえる	thay đổi (cái gì)
 変わる	かわる	thay đổi (tự động)
@@ -662,6 +676,9 @@
 代わり	かわり	sự thay thế
 ボランティア		tình nguyện viên
 お金持ち	おかねもち	người giàu
+ございます		có, là (lịch sự)
+様	さま	ngài, quý khách (kính trọng)
+失礼	しつれい	thất lễ, xin phép
 # Bài 30: Xã hội và kinh tế
 文化	ぶんか	văn hóa
 政治	せいじ	chính trị
@@ -696,3 +713,4 @@
 下げる	さげる	hạ, treo
 塗る	ぬる	sơn, bôi
 すっと		thẳng, suốt
+にくい		khó (làm gì)

@@ -16,6 +16,7 @@
 个子	gèzi	vóc người, chiều cao
 高	gāo	cao
 长	cháng	dài	常
+全家	quánjiā	cả nhà
 # Bài 2: Mỗi ngày
 起来	qǐlái	đứng dậy, dậy
 洗	xǐ	rửa, giặt
@@ -37,6 +38,7 @@
 楼	lóu	tầng, tòa nhà
 门口	ménkǒu	cửa ra vào
 包	bāo	túi, bao, gói
+刷牙	shuāyá	đánh răng
 # Bài 3: Hỏi đường
 走	zǒu	đi, đi bộ
 走路	zǒulù	đi bộ
@@ -86,6 +88,7 @@
 上去	shàngqù	lên trên (đi)
 出来	chūlái	ra đây
 进	jìn	vào, tiến
+公共汽车	gōnggòng qìchē	xe buýt công cộng
 # Bài 5: Ăn uống
 肉	ròu	thịt
 鱼	yú	con cá
@@ -100,6 +103,9 @@
 一起	yìqǐ	cùng nhau
 还是	háishi	hay là, vẫn
 得	de	được, đến mức (trợ từ sau động từ)	的
+服务员	fúwùyuán	nhân viên phục vụ
+羊肉	yángròu	thịt dê, thịt cừu
+面条	miàntiáo	mì sợi
 # Bài 6: Mua sắm
 商场	shāngchǎng	trung tâm thương mại
 条	tiáo	sợi, con (lượng từ dài)
@@ -118,6 +124,7 @@
 那样	nàyàng	như thế kia
 万	wàn	vạn, mười nghìn
 送	sòng	tặng, tiễn
+蓝色	lánsè	màu xanh lam
 # Bài 7: Sức khỏe
 身体	shēntǐ	cơ thể, sức khỏe
 头	tóu	cái đầu
@@ -153,6 +160,8 @@
 考试	kǎoshì	kỳ thi, thi
 准备	zhǔnbèi	chuẩn bị
 次	cì	lần (lượng từ)
+第一	dì-yī	thứ nhất
+生词	shēngcí	từ mới
 # Bài 9: Sở thích
 爱好	àihào	sở thích
 运动	yùndòng	vận động, thể thao
@@ -174,6 +183,8 @@
 有意思	yǒu yìsi	thú vị
 没意思	méi yìsi	chán, vô vị
 一会儿	yíhuìr	một lát
+爬山	páshān	leo núi
+熊猫	xióngmāo	gấu trúc
 # Bài 10: Thời tiết và ngày lễ
 晴	qíng	trời nắng, quang
 阴	yīn	âm u, râm
@@ -186,6 +197,8 @@
 旅游	lǚyóu	du lịch
 地	de	một cách (trợ từ trạng ngữ)	的
 出	chū	ra
+春节	Chūnjié	Tết Nguyên đán
+回国	huíguó	về nước
 # Bài 11: Nhờ vả và trò chuyện
 帮	bāng	giúp
 帮忙	bāngmáng	giúp đỡ (việc)

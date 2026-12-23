@@ -1,0 +1,57 @@
+@Cái này, cái kia
++そう||đúng vậy, thế|はい、そうです。|Vâng, đúng vậy.
++どんな||như thế nào, loại nào|どんな本が好きですか。|Bạn thích loại sách nào?
++ああ||à, ồ (cảm thán)|ああ、これは私のです。|À, cái này là của tôi.
+@Tôi và mọi người
++さん||anh, chị, cô, chú (gắn sau tên)|田中さんは先生です。|Anh Tanaka là giáo viên.
++語|ご|tiếng, ngôn ngữ (gắn sau tên nước)|これは何語ですか。|Đây là tiếng gì?
++たち||các, những (gắn sau từ chỉ người)|子供たちは元気です。|Bọn trẻ khỏe mạnh.
+@Số đếm
++歳|さい|tuổi (đếm tuổi)|私は二十歳です。|Tôi hai mươi tuổi.
++番|ばん|số, số thứ tự|私は一番です。|Tôi là số một.
+@Mua sắm và đếm đồ
++円|えん|yên (tiền Nhật)|この本は千円です。|Quyển sách này giá một nghìn yên.
++個|こ|cái, quả (đếm đồ nhỏ)|りんごを五個ください。|Cho tôi năm quả táo.
++枚|まい|tờ, tấm, cái (đếm đồ mỏng)|切手を三枚買いました。|Tôi đã mua ba con tem.
++冊|さつ|quyển (đếm sách vở)|本が二冊あります。|Có hai quyển sách.
++台|だい|chiếc (đếm xe, máy)|車が三台あります。|Có ba chiếc xe hơi.
++匹|ひき|con (đếm thú nhỏ)|猫が二匹います。|Có hai con mèo.
++杯|はい|cốc, bát (đếm đồ uống)|水を一杯ください。|Cho tôi một cốc nước.
++回|かい|lần (đếm số lần)|一日に三回食べます。|Một ngày tôi ăn ba lần.
++階|かい|tầng (đếm tầng nhà)|トイレは二階です。|Nhà vệ sinh ở tầng hai.
++屋|や|tiệm, cửa hàng (gắn sau tên hàng)|駅の前に本屋があります。|Trước ga có hiệu sách.
+@Hôm nay, ngày mai
++時|じ|giờ (đồng hồ)|今、三時です。|Bây giờ là ba giờ.
++分|ふん|phút|今、三時十五分です。|Bây giờ là ba giờ mười lăm phút.
++ころ||khoảng, lúc, hồi|子供のころ、東京に住んでいました。|Hồi nhỏ tôi sống ở Tokyo.
++過ぎ|すぎ|quá, hơn (giờ)|もう十時過ぎです。|Đã quá mười giờ rồi.
+@Thứ trong tuần
++週間|しゅうかん|tuần (đếm số tuần)|一週間は七日です。|Một tuần có bảy ngày.
++か月|かげつ|tháng (đếm số tháng)|日本に三か月いました。|Tôi đã ở Nhật ba tháng.
+@Ngày trong tháng
++月|がつ|tháng (trong lịch)|今は十二月です。|Bây giờ là tháng mười hai.
++日|にち|ngày (trong lịch)|今日は二十三日です。|Hôm nay là ngày hai mươi ba.
+@Gia đình
++うち||nhà (của mình)|私のうちは駅の近くです。|Nhà tôi ở gần ga.
++おじさん||chú, bác, cậu|おじさんは医者です。|Chú tôi là bác sĩ.
+@Ở trường
++ひらがな||chữ Hiragana|ひらがなを書いてください。|Hãy viết chữ Hiragana.
++カタカナ||chữ Katakana|カタカナは難しいです。|Chữ Katakana khó.
++本当|ほんとう|thật, sự thật|それは本当ですか。|Điều đó có thật không?
+@Quần áo
++かぶる||đội (mũ)|父は帽子をかぶります。|Bố tôi đội mũ.
+@Trên bàn ăn
++醤油|しょうゆ|nước tương|醤油をください。|Cho tôi nước tương.
+@Trong thành phố
++側|がわ|phía, bên|銀行は右側です。|Ngân hàng ở phía bên phải.
++曲がる|まがる|rẽ, quẹo|右に曲がってください。|Hãy rẽ phải.
+@Có gì, ở đâu
++ない||không có|時間がない。|Không có thời gian.
+@Động từ và từ khác
++度|ど|lần, độ|もう一度言ってください。|Hãy nói lại một lần nữa.
++誰か|だれか|ai đó|誰かいますか。|Có ai không?
++縦|たて|chiều dọc|縦に書いてください。|Hãy viết theo chiều dọc.
+@Từ nối câu
++じゃあ||vậy thì, thế thì|じゃあ、また明日。|Vậy hẹn gặp lại ngày mai.
+@Thời tiết và thiên nhiên
++月|つき|mặt trăng|今晩は月がきれいです。|Tối nay trăng đẹp.

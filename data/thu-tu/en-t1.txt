@@ -1,25 +1,25 @@
 # Xin chào
-yes no okay please sorry thank welcome name i you he she it we they be
+yes no okay please sorry thank welcome name i you he she it we they be hello bye goodbye
 # Từ đầu tiên
-water food house book dog man woman friend day car good big
+water food house book dog man woman friend day car good big your his her its our their me him us them yours
 # Con người và gia đình
-person people child kid boy girl guy mother father parent brother sister son daughter baby wife husband family young old age adult male female member
+person people child kid boy girl guy mother father parent brother sister son daughter baby wife husband family young old age adult male female member grandfather grandmother boyfriend girlfriend uncle aunt cousin
 # Cái này, cái kia
-this that a the here there what who where when which why how and or but not thing
+this that a the here there what who where when which why how and or but not thing these those
 # Số và số lượng
-one first second number many much some any all every each more less most few half single another other both several
+one first second number many much some any all every each more less most few half single another other both several zero three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million third
 # Thời gian
-time now today tomorrow yesterday morning afternoon evening night week weekend month year hour minute date late early soon before after next last ago season summer holiday
+time now today tomorrow yesterday morning afternoon evening night week weekend month year hour minute date late early soon before after next last ago season summer holiday Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February march April June July August September October November December birthday
 # Mỗi ngày
-get up go come have do make take eat drink sleep work study learn read write play live start finish stop wait walk run sit stand open close
+get up go come have do make take eat drink sleep work study learn read write play live start finish stop wait walk run sit stand open close rice bread hungry airport
 # Nhà cửa và đồ dùng
-home room door window wall floor table bed seat key box garden phone screen paper picture clothes dress ring
+home room door window wall floor table bed seat key box garden phone screen paper picture clothes dress ring building pencil notebook toilet
 # Thành phố và đi lại
 city town street road school hospital bank store shop restaurant hotel church park station bus train trip travel drive fly visit village
 # Phương hướng
 in on at to from down right near far behind under over between across inside outside front back top around along through into away
 # Màu sắc và miêu tả
-white black red blue green color new small little long short high low hot cold easy difficult hard happy beautiful pretty nice bad great fast quickly clean dark light deep wide
+white black red blue green color new small little long short high low hot cold easy difficult hard happy beautiful pretty nice bad great fast quickly clean dark light deep wide pink orange
 # Cơ thể và sức khỏe
 body head face eye hand arm foot heart hair health doctor patient drug
 # Thích, muốn, biết
@@ -29,6 +29,6 @@ class student teacher college university test question word language letter page
 # Mua sắm
 buy sell pay cost price money dollar cent card check bill free customer market
 # Thiên nhiên
-world air land ground fire sea rock tree plant animal bear fish star
+world air land ground fire sea rock tree plant animal bear fish star pig cow
 # Từ hay gặp trong câu
 very too so also only just always usually often sometimes never again still already yet maybe really well with without for of about by if because than then as can will would could should may must while until during since

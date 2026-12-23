@@ -22,8 +22,6 @@ cage	keɪdʒ	cái lồng
 drain	dreɪn	làm cạn kiệt, cống thoát
 dash	dæʃ	lao nhanh, dấu gạch ngang
 insert	ˌɪnˈsɜːrt	chèn vào
-blanket	ˈblæŋkət	chăn
-pillow	ˈpɪloʊ	cái gối
 aluminum	ˌæljəˈmɪniəm	nhôm
 mold	məʊld	khuôn đúc, nấm mốc
 antique	ænˈtiːk	đồ cổ
@@ -34,7 +32,6 @@ bulb	bʌlb	bóng đèn
 # Bài 3: Ăn uống
 butter	ˈbʌtər	bơ
 pepper	ˈpepər	hạt tiêu
-fork	fɔːrk	cái nĩa
 flour	ˈflaʊər	bột mì
 bean	biːn	hạt đậu
 steak	steɪk	bít tết
@@ -45,7 +42,6 @@ tasty	ˈteɪsti	ngon
 nutrition	nuːˈtrɪʃən	dinh dưỡng
 vanilla	vəˈnɪlə	vani
 tuna	ˈtuːnə	cá ngừ
-thirsty	ˈθɜːrsti	khát
 homemade	ˈhoʊmˈmeɪd	tự làm tại nhà
 popcorn	ˈpɑːpˌkɔːrn	bỏng ngô
 seafood	ˈsiːˌfuːd	hải sản
@@ -65,7 +61,6 @@ cotton	kɒtn	bông, vải bông
 patch	pætʃ	miếng vá
 rubber	ˈrʌbər	cao su
 outfit	ˈaʊtˌfɪt	bộ trang phục
-jeans	dʒiːnz	quần bò
 slim	slɪm	thon, mỏng manh
 fabric	ˈfæbrɪk	vải
 sheer	ʃɪə(r)	tuyệt đối, thuần túy
@@ -156,7 +151,6 @@ bug	bʌɡ	con bọ, lỗi phần mềm
 cattle	kætl	gia súc
 bacteria	bækˈtɪriə	vi khuẩn
 timber	ˈtɪmbə(r)	gỗ xẻ
-elephant	ˈeləfənt	con voi
 tick	tɪk	đánh dấu, tiếng tích tắc
 greenhouse	ˈɡriːnhaʊs	nhà kính
 mosquito	məˈskiːtoʊ	con muỗi
@@ -286,7 +280,6 @@ intensity	ɪnˈtensəti	cường độ
 evident	ˈevədənt	rõ rành rành
 delicate	ˈdeləkət	mỏng manh
 # Bài 16: Giao tiếp và ngôn ngữ (1)
-bye	baɪ	tạm biệt
 petition	pəˈtɪʃən	đơn kiến nghị
 diary	ˈdaɪəri	nhật ký
 copyright	ˈkɑːpiˌraɪt	bản quyền
@@ -346,7 +339,6 @@ monopolist	məˈnɒpəlɪst	nhà độc quyền
 horror	ˈhɒrə(r)	sự kinh hoàng
 genre	ˈʒɑːnrə	thể loại
 drum	drʌm	cái trống
-cinema	ˈsɪnəmə	rạp chiếu phim
 sketch	sketʃ	bản phác thảo
 artistic	ɑːrˈtɪstɪk	thuộc nghệ thuật
 circus	ˈsɜːrkəs	rạp xiếc
@@ -774,6 +766,11 @@ depositor	dɪˈpɒzɪtə(r)	người gửi tiền
 proprietorship	prəˈpraɪətəʃɪp	quyền sở hữu
 externality	ˌekˌstɜːˈnæləti	ngoại tác
 realizable	ˈriːəˌlɑːɪzəbəl	có thể thực hiện được
+remittance		tiền gửi, sự chuyển tiền
+disburse		chi trả, giải ngân
+delinquent		quá hạn, trễ nợ
+surpass		vượt qua
+bookkeeping		ghi sổ sách
 # Bài 42: Pháp luật và chính trị (1)
 by-law	baɪ lɔː	quy định nội bộ
 theft	θeft	sự trộm cắp
@@ -814,6 +811,14 @@ paralegal	ˌperəˈliːɡəl	trợ lý luật sư
 underwriter	ˈʌndəraɪtə(r)	người bảo lãnh phát hành
 flextime	ˈflekˌstaɪm	giờ làm linh hoạt
 housekeep	ˈhaʊsˌkiːp	dọn dẹp nhà cửa
+dignitary		quan khách cấp cao
+inaugurate		khánh thành, nhậm chức
+solicit		xin, kêu gọi
+proximity		sự gần gũi (khoảng cách)
+proficient		thành thạo
+reputable		có uy tín
+withstand		chịu được
+refrain		kiềm chế, tránh
 # Bài 44: Suy nghĩ và ý kiến (2)
 doubtful	daʊtfl	nghi ngờ
 realization	ˌriːələˈzeɪʃən	sự nhận ra, sự thực hiện
@@ -875,3 +880,11 @@ paramilitary	ˌpærəˈmɪlətri	bán quân sự
 peacekeeping	ˈpiːskiːpɪŋ	gìn giữ hòa bình
 reformist	rɪˈfɔːmɪst	người theo phái cải cách
 nationalize	ˈnæʃnəˌlɑːɪz	quốc hữu hóa
+arrears		tiền nợ quá hạn
+bylaw		nội quy, quy chế
+waiver		giấy từ bỏ quyền, miễn trừ
+notary		công chứng viên
+eligibility		tư cách, đủ điều kiện
+unanimous		nhất trí
+confidentiality		sự bảo mật
+convene		triệu tập, họp

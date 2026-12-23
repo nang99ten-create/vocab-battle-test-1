@@ -1,16 +1,13 @@
 # Bài 1: Ăn uống
 apple	ˈæpəl	quả táo
-pizza	ˈpiːtsə	bánh pizza
 pan	pæn	cái chảo
 candy	ˈkændi	kẹo
-beef	biːf	thịt bò
 pie	paɪ	bánh nướng nhân
 jam	dʒæm	mứt
 bitter	ˈbɪrər	đắng, cay đắng
 tobacco	təˈbækəʊ	thuốc lá
 dip	dɪp	nhúng, sụt nhẹ
 wheat	wiːt	lúa mì
-cookie	ˈkʊki	bánh quy
 blend	blend	pha trộn
 consumption	kənˈsʌmpʃən	sự tiêu thụ
 pasta	ˈpɑːstə	mì Ý
@@ -18,8 +15,6 @@ bake	beɪk	nướng (lò)
 batch	bætʃ	lô, mẻ
 mineral	ˈmɪnərəl	khoáng chất
 fry	fraɪ	chiên rán
-tomato	təˈmeɪˌtoʊ	cà chua
-bakery	ˈbeɪkəri	tiệm bánh mì
 crunch	krʌntʃ	khủng hoảng, nhai rào rạo
 diner	ˈdaɪnər	thực khách, quán ăn
 culinary	ˈkjuːlɪˌneri	thuộc nấu ăn
@@ -152,7 +147,6 @@ rig	rɪɡ	giàn khoan, gian lận
 freight	freɪt	hàng hóa vận chuyển, cước phí
 bomber	ˈbɒmə(r)	máy bay ném bom
 leisure	ˈleʒər	thời gian nhàn rỗi
-motorcycle	ˈmoʊtərˌsaɪkəl	xe mô tô
 recreation	ˌrekriˈeɪʃən	giải trí tiêu khiển
 mileage	ˈmaɪlədʒ	số dặm đã đi
 pedestrian	pəˈdestriən	người đi bộ
@@ -162,7 +156,6 @@ concierge	ˌkɑːnsiˈerʒ	nhân viên hỗ trợ khách
 # Bài 8: Động vật và cây cối
 mill	mɪl	nhà máy, cối xay
 corn	kɔːn	ngô
-zoo	zuː	sở thú
 wildlife	ˈwaɪldˌlaɪf	động vật hoang dã
 cheat	tʃiːt	gian lận, lừa
 poison	pɔɪzn	chất độc
@@ -186,7 +179,6 @@ unlimited	ənˈlɪmətɪd	không giới hạn
 vendor	ˈvendər	người bán, nhà cung ứng
 overhead	ˈoʊvərˈhed	chi phí chung, trên đầu
 withdrawal	wɪðˈdrɔːəl	sự rút tiền, rút lui
-pharmacy	ˈfɑːrməsi	hiệu thuốc
 royalty	ˈrɔɪəlti	hoàng gia, tiền bản quyền
 payroll	ˈpeɪˌroʊl	bảng lương
 dividend	ˈdɪvɪˌdend	cổ tức
@@ -329,7 +321,6 @@ influential	ˌɪnfluːˈenʃəl	có ảnh hưởng
 informal	ˌɪnˈfɔːrməl	thân mật, không trang trọng
 exceptional	ɪkˈsepʃənəl	ngoại lệ, xuất sắc
 # Bài 17: Khoa học và công nghệ (1)
-internet	ˈɪntərˌnet	mạng internet
 tech	tek	công nghệ (viết tắt)
 acid	ˈæsɪd	axit
 assembly	əˈsembli	sự lắp ráp
@@ -575,6 +566,9 @@ reconciliation	ˌrekənsɪliˈeɪʃn	sự hòa giải
 certify	ˈsɜːrtəˌfaɪ	chứng nhận
 confine	kənˈfaɪn	giam hãm, giới hạn
 constrain	kənˈstreɪn	hạn chế, ràng buộc
+collaborate		cộng tác
+liaison		người liên lạc, sự liên kết
+courteous		lịch sự, nhã nhặn
 # Bài 29: Tính chất và trạng thái (2)
 enjoyable	ˌenˈdʒɔɪəbəl	thú vị, dễ chịu
 inherent	ɪnˈhɪərənt	vốn có
@@ -625,6 +619,10 @@ disagreement	dɪsəˈɡriːmənt	sự bất đồng
 contemplate	ˈkɒntəmpleɪt	suy ngẫm, dự tính
 inexperience	ˌɪnɪkˈspɪriəns	sự thiếu kinh nghiệm
 predetermine	ˌpriːdɪˈtɜːmɪn	định trước
+tentative		tạm thời, dự kiến
+versatile		đa năng, linh hoạt
+shortlist		danh sách rút gọn
+perishable		dễ hỏng (thực phẩm)
 # Bài 31: Công việc và công ty
 founder	ˈfaʊndər	người sáng lập
 advisory	ædˈvaɪzəri	mang tính tư vấn
@@ -649,6 +647,13 @@ reorganization	riˌɔːɡənaɪˈzeɪʃn	sự tổ chức lại
 boardroom	ˈbɔːrˌdruːm	phòng họp ban giám đốc
 stockholder	ˈstɑːkˌhoʊldər	cổ đông (người giữ cổ phiếu)
 businessperson	ˈbɪznəˈspɜːrsən	doanh nhân
+clientele		khách hàng (nói chung)
+subcontractor		nhà thầu phụ
+treasurer		thủ quỹ
+backlog		việc tồn đọng
+cutback		cắt giảm
+severance		trợ cấp thôi việc
+requisition		phiếu yêu cầu, trưng dụng
 # Bài 32: Pháp luật và chính trị (1)
 combat	ˈkɒmbæt	chiến đấu
 attorney	əˈtɜːrni	luật sư
@@ -799,6 +804,10 @@ malfunction	mælˈfʌŋkʃən	sự trục trặc
 incorporation	ɪnˌkɔːpəˈreɪʃn	sự thành lập công ty
 periodical	ˌpɪriˈɑːdɪkəl	ấn phẩm định kỳ
 covariance	ˌkoʊˈveriənts	hiệp phương sai
+refurbish		tân trang
+insulation		cách nhiệt, cách điện
+restoration		phục chế, khôi phục
+scaffolding		giàn giáo
 # Bài 39: Pháp luật và chính trị (3)
 convict	kənˈvɪkt	kết án, người bị kết án
 kidnap	ˈkɪdnæp	bắt cóc

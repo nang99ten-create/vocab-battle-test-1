@@ -1,4 +1,4 @@
-# Chương 1: Tổ chức công ty
+# Chương 1: Tổ chức công ty (1)
 founder	ˈfaʊndər	người sáng lập
 advisory	ædˈvaɪzəri	mang tính tư vấn
 postal	ˈpoʊstəl	thuộc bưu chính
@@ -14,6 +14,7 @@ coordinator	koʊˈɔːrdəˌneɪtər	người điều phối
 foreman	ˈfɔːrmən	quản đốc
 planner	ˈplænər	người lập kế hoạch
 referral	rɪˈfɜːrəl	sự giới thiệu (khách)
+# Chương 1: Tổ chức công ty (2)
 procurement	prəˈkjʊəmənt	sự mua sắm vật tư
 managerial	ˌmænɪˈdʒɪriəl	thuộc quản lý
 recruiter	rɪˈkruːtər	nhà tuyển dụng
@@ -22,6 +23,13 @@ reorganization	riˌɔːɡənaɪˈzeɪʃn	sự tổ chức lại
 boardroom	ˈbɔːrˌdruːm	phòng họp ban giám đốc
 stockholder	ˈstɑːkˌhoʊldər	cổ đông (người giữ cổ phiếu)
 businessperson	ˈbɪznəˈspɜːrsən	doanh nhân
+clientele	ˌklaɪənˈtel	khách hàng (nói chung)
+subcontractor	səbˈkɑːnˌtræktər	nhà thầu phụ
+treasurer	ˈtreʒərər	thủ quỹ
+backlog	ˈbæˌklɔːɡ	việc tồn đọng
+cutback	ˈkətˌbæk	cắt giảm
+severance	ˈseˌvərəns	trợ cấp thôi việc
+requisition	ˌrekwəˈzɪʃən	phiếu yêu cầu, trưng dụng
 # Chương 2: Tuyển dụng (1)
 comply	kəmˈplaɪ	tuân thủ
 punish	ˈpʌnɪʃ	trừng phạt
@@ -45,8 +53,8 @@ mutually	ˈmjuːtʃəwəlli	lẫn nhau
 redeem	rɪˈdiːm	chuộc lại, đổi lấy
 prospective	prəˈspektɪv	tương lai, tiềm năng
 assemble	əˈsembəl	lắp ráp
-# Chương 2: Tuyển dụng (2)
 enact	ɪˈnækt	ban hành
+# Chương 2: Tuyển dụng (2)
 contend	kənˈtend	tranh đua, cho rằng
 transparency	trænsˈpærənsi	tính minh bạch
 coordination	koʊˌɔːrdɪˈneɪʃən	sự phối hợp
@@ -66,9 +74,12 @@ reconciliation	ˌrekənsɪliˈeɪʃn	sự hòa giải
 certify	ˈsɜːrtəˌfaɪ	chứng nhận
 confine	kənˈfaɪn	giam hãm, giới hạn
 constrain	kənˈstreɪn	hạn chế, ràng buộc
+collaborate	kəˈlæbərˌeɪt	cộng tác
+liaison	liˈeɪˌzɑːn	người liên lạc, sự liên kết
+courteous	ˈkərtiəs	lịch sự, nhã nhặn
 alert	əˈlɜːrt	tỉnh táo
-awkward	ˈɔːkwəd	lúng túng, vụng về
 # Chương 2: Tuyển dụng (3)
+awkward	ˈɔːkwəd	lúng túng, vụng về
 clever	ˈklevə(r)	thông minh
 peaceful	piːsfl	yên bình
 petty	ˈpeti	nhỏ nhặt, vụn vặt
@@ -155,15 +166,14 @@ unlimited	ənˈlɪmətɪd	không giới hạn
 vendor	ˈvendər	người bán, nhà cung ứng
 overhead	ˈoʊvərˈhed	chi phí chung, trên đầu
 withdrawal	wɪðˈdrɔːəl	sự rút tiền, rút lui
-pharmacy	ˈfɑːrməsi	hiệu thuốc
 royalty	ˈrɔɪəlti	hoàng gia, tiền bản quyền
 payroll	ˈpeɪˌroʊl	bảng lương
 dividend	ˈdɪvɪˌdend	cổ tức
 turnover	ˈtɜːrˌnoʊvər	doanh số, tỷ lệ thay nhân viên
 scarce	skeəs	khan hiếm
 bankrupt	ˈbæŋkrəpt	phá sản
-# Chương 4: Tài chính, ngân hàng (2)
 bribe	braɪb	hối lộ
+# Chương 4: Tài chính, ngân hàng (2)
 takeover	ˈteɪˌkoʊvər	sự tiếp quản
 promotional	prəˈmoʊʃənəl	thuộc khuyến mãi, quảng bá
 compensate	ˈkɑːmpənˌseɪt	bồi thường
@@ -271,7 +281,6 @@ bureaucrat	ˈbjʊərəkræt	quan chức
 liberalization	ˌlɪbrəlaɪˈzeɪʃn	sự tự do hóa
 policymaker	ˈpɑːləsiˌmeɪkər	nhà hoạch định chính sách
 # Chương 6: Sản xuất (1)
-internet	ˈɪntərˌnet	mạng internet
 tech	tek	công nghệ (viết tắt)
 acid	ˈæsɪd	axit
 assembly	əˈsembli	sự lắp ráp
@@ -296,9 +305,9 @@ graphics	ˈɡræfɪks	đồ họa
 mechanical	məˈkænɪkəl	thuộc cơ khí
 tablet	ˈtæblət	viên thuốc, máy tính bảng
 static	ˈstætɪk	tĩnh
-# Chương 6: Sản xuất (2)
 protocol	ˈprəʊtəkɒl	nghi thức, giao thức
 receiver	rɪˈsiːvə(r)	người nhận, ống nghe
+# Chương 6: Sản xuất (2)
 desktop	ˈdeskˌtɑːp	máy tính để bàn
 controller	kənˈtrəʊlə(r)	bộ điều khiển
 separation	ˌsepəˈreɪʃn	sự chia cắt
@@ -322,10 +331,10 @@ login	ˈlɔːˌɡɪn	sự đăng nhập
 molecule	ˈmɒlɪkjuːl	phân tử
 projection	prəˈdʒekʃən	sự dự đoán, phép chiếu
 broadband	ˈbrɔːdbænd	băng thông rộng
-# Chương 6: Sản xuất (3)
 analytical	ˌænəˈlɪtɪkl	thuộc phân tích
 numerical	nʊˈmerɪkəl	bằng số
 duplicate	ˈduːpləkət	nhân bản
+# Chương 6: Sản xuất (3)
 pharmaceutical	ˌfɑːrməˈsuːtɪkəl	thuộc dược phẩm
 conceptual	kənˈseptʃuːəl	thuộc khái niệm
 proprietary	prəˈpraɪətri	độc quyền sở hữu
@@ -349,6 +358,10 @@ malfunction	mælˈfʌŋkʃən	sự trục trặc
 incorporation	ɪnˌkɔːpəˈreɪʃn	sự thành lập công ty
 periodical	ˌpɪriˈɑːdɪkəl	ấn phẩm định kỳ
 covariance	ˌkoʊˈveriənts	hiệp phương sai
+refurbish	riˈfərbɪʃ	tân trang
+insulation	ˌɪnsəˈleɪʃən	cách nhiệt, cách điện
+restoration	ˌrestərˈeɪʃən	phục chế, khôi phục
+scaffolding	ˈskæfəldɪŋ	giàn giáo
 # Chương 7: Vận chuyển, tồn kho (1)
 mask	mæsk	mặt nạ, khẩu trang
 clip	klɪp	kẹp, đoạn phim ngắn
@@ -413,7 +426,6 @@ rig	rɪɡ	giàn khoan, gian lận
 freight	freɪt	hàng hóa vận chuyển, cước phí
 bomber	ˈbɒmə(r)	máy bay ném bom
 leisure	ˈleʒər	thời gian nhàn rỗi
-motorcycle	ˈmoʊtərˌsaɪkəl	xe mô tô
 recreation	ˌrekriˈeɪʃən	giải trí tiêu khiển
 mileage	ˈmaɪlədʒ	số dặm đã đi
 pedestrian	pəˈdestriən	người đi bộ
@@ -422,17 +434,14 @@ walkway	ˈwɔːˌkweɪ	lối đi bộ
 concierge	ˌkɑːnsiˈerʒ	nhân viên hỗ trợ khách
 # Chương 9: Sự kiện, tiệc (1)
 apple	ˈæpəl	quả táo
-pizza	ˈpiːtsə	bánh pizza
 pan	pæn	cái chảo
 candy	ˈkændi	kẹo
-beef	biːf	thịt bò
 pie	paɪ	bánh nướng nhân
 jam	dʒæm	mứt
 bitter	ˈbɪrər	đắng, cay đắng
 tobacco	təˈbækəʊ	thuốc lá
 dip	dɪp	nhúng, sụt nhẹ
 wheat	wiːt	lúa mì
-cookie	ˈkʊki	bánh quy
 blend	blend	pha trộn
 consumption	kənˈsʌmpʃən	sự tiêu thụ
 pasta	ˈpɑːstə	mì Ý
@@ -440,16 +449,14 @@ bake	beɪk	nướng (lò)
 batch	bætʃ	lô, mẻ
 mineral	ˈmɪnərəl	khoáng chất
 fry	fraɪ	chiên rán
-tomato	təˈmeɪˌtoʊ	cà chua
-bakery	ˈbeɪkəri	tiệm bánh mì
 crunch	krʌntʃ	khủng hoảng, nhai rào rạo
 diner	ˈdaɪnər	thực khách, quán ăn
 culinary	ˈkjuːlɪˌneri	thuộc nấu ăn
 caterer	ˈkeɪtərər	người cung cấp tiệc
 entrée	ˈɑːntreɪ	món chính
-# Chương 9: Sự kiện, tiệc (2)
 kit	kɪt	bộ dụng cụ
 deck	dek	boong tàu, sàn gỗ
+# Chương 9: Sự kiện, tiệc (2)
 soap	soʊp	xà phòng
 booth	buːθ	gian hàng, buồng
 ceiling	ˈsiːlɪŋ	trần nhà
@@ -534,7 +541,7 @@ performer	pərˈfɔːrmər	người biểu diễn
 forthcoming	ˌfɔːθˈkʌmɪŋ	sắp tới
 reviewer	riˈvjuːər	người đánh giá, phê bình
 auditorium	ˌɔːdəˈtɔːriəm	khán phòng
-# Chương 12: Nghiên cứu thị trường
+# Chương 12: Nghiên cứu thị trường (1)
 wisdom	ˈwɪzdəm	sự khôn ngoan
 layout	ˈleɪˌaʊt	bố cục
 opt	ɑːpt	chọn làm
@@ -550,6 +557,7 @@ necessity	nəˈsesəti	điều thiết yếu
 reliance	rɪˈlaɪəns	sự phụ thuộc
 validity	vəˈlɪdəti	tính hợp lệ
 relevance	ˈreləvəns	sự liên quan
+# Chương 12: Nghiên cứu thị trường (2)
 subjective	səbˈdʒektɪv	chủ quan
 plausible	ˈplɔːzəbəl	nghe hợp lý
 overlook	ˈoʊvərˌlʊk	bỏ qua
@@ -561,6 +569,10 @@ disagreement	dɪsəˈɡriːmənt	sự bất đồng
 contemplate	ˈkɒntəmpleɪt	suy ngẫm, dự tính
 inexperience	ˌɪnɪkˈspɪriəns	sự thiếu kinh nghiệm
 predetermine	ˌpriːdɪˈtɜːmɪn	định trước
+tentative	ˈtentətɪv	tạm thời, dự kiến
+versatile	ˈvərsətəl	đa năng, linh hoạt
+shortlist	ˈʃɔːrtlɪst	danh sách rút gọn
+perishable	ˈperɪʃəbəl	dễ hỏng (thực phẩm)
 # Chương 13: Đào tạo, lịch làm việc (1)
 institute	ˈɪnstəˌtuːt	lập nên
 campus	ˈkæmpəs	khuôn viên trường
@@ -650,7 +662,6 @@ seaside	ˈsiːˌsaɪd	bờ biển
 firework	ˈfaɪrˌwɜːrk	pháo hoa
 mill	mɪl	nhà máy, cối xay
 corn	kɔːn	ngô
-zoo	zuː	sở thú
 wildlife	ˈwaɪldˌlaɪf	động vật hoang dã
 cheat	tʃiːt	gian lận, lừa
 # Chương 15: Cộng đồng, môi trường (2)

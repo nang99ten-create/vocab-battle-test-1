@@ -13,7 +13,6 @@
 兵士	へいし	binh sĩ
 青春	せいしゅん	thanh xuân
 旦那	だんな	ông chủ, chồng
-員	いん	thành viên, nhân viên
 奴	やっこ	đầy tớ, gã
 出産	しゅっさん	sinh con
 親父	おやじ	bố (nam giới nói)
@@ -23,8 +22,8 @@
 イエス		Chúa Giê su, đồng ý
 死	し	cái chết
 同居	どうきょ	sống chung
-# Chương 1: Gia đình, đời sống (2)
 紳士	しんし	quý ông
+# Chương 1: Gia đình, đời sống (2)
 弟	おと	em trai (cổ)
 牧師	ぼくし	mục sư
 証人	しょうにん	nhân chứng
@@ -98,10 +97,9 @@
 流し	ながし	bồn rửa, dòng chảy
 実家	じっか	nhà bố mẹ đẻ
 ホール		hội trường, đại sảnh
-枚	まい	tờ, tấm (đếm)
 スペース		khoảng trống, không gian
-# Chương 1: Gia đình, đời sống (5)
 シート		chỗ ngồi, tấm phủ
+# Chương 1: Gia đình, đời sống (5)
 内閣	ないかく	nội các
 室	しつ	phòng
 片付け	かたづけ	việc dọn dẹp
@@ -126,8 +124,8 @@
 ガレージ		ga ra
 印	いん	con dấu, ấn
 タイマー		đồng hồ hẹn giờ
-# Chương 1: Gia đình, đời sống (6)
 扉	とびら	cánh cửa
+# Chương 1: Gia đình, đời sống (6)
 帳	とばり	màn che
 戸	こ	hộ, nhà (đếm)
 構える	かまえる	chuẩn bị sẵn, dựng lên
@@ -349,7 +347,6 @@
 悪い	にくい	khó (làm gì)
 自己	じこ	tự mình, bản ngã
 気軽	きがる	thoải mái, nhẹ nhõm
-様	さま	ngài, quý ông bà
 お使い	おつかい	việc vặt, chạy việc
 振り	ふり	giả vờ, dáng điệu
 浮気	うわき	ngoại tình, lăng nhăng
@@ -367,8 +364,8 @@
 特有	とくゆう	đặc hữu
 簡易	かんい	giản tiện
 一目	いちもく	một cái liếc mắt
-# Chương 3: Tính người (2)
 無茶	むちゃ	quá đáng, liều
+# Chương 3: Tính người (2)
 無用	むよう	không cần thiết, cấm
 御	ご	ngài, quý (tiền tố)
 大胆	だいたん	táo bạo
@@ -389,8 +386,8 @@
 自我	じが	cái tôi
 束縛	そくばく	trói buộc
 大げさ	おおげさ	phóng đại, làm quá
-# Chương 3: Tính người (3)
 緩やか	ゆるやか	thoai thoải, nhẹ
+# Chương 3: Tính người (3)
 洒落	しゃらく	phóng khoáng
 気障	きざ	điệu đà, làm bộ
 傾斜	けいしゃ	độ nghiêng
@@ -412,6 +409,7 @@
 素朴	そぼく	chất phác
 自尊心	じそんしん	lòng tự trọng
 軽快	けいかい	nhẹ nhàng, linh hoạt
+達者	たっしゃ	khỏe, thành thạo
 # Chương 4: Nội tâm (1)
 なんか		những thứ như là
 ファン		người hâm mộ
@@ -552,8 +550,8 @@
 画	かく	nét (chữ)
 圧迫	あっぱく	áp bức, đè nén
 レバー		cần gạt, gan
-救援	きゅうえん	cứu viện
 # Chương 5: Thân thể, y tế (3)
+救援	きゅうえん	cứu viện
 補充	ほじゅう	bổ sung
 取り扱い	とりあつかい	cách xử lý, sử dụng
 待遇	たいぐう	đãi ngộ
@@ -561,7 +559,6 @@
 産む	うむ	sinh đẻ
 内心	ないしん	trong thâm tâm
 体格	たいかく	thể trạng, vóc dáng
-匹	ひき	con (đếm thú nhỏ)
 火傷	かしょう	vết bỏng (y học)
 引き起こす	ひきおこす	gây ra
 下痢	げり	tiêu chảy
@@ -580,8 +577,8 @@
 保養	ほよう	an dưỡng
 不振	ふしん	ế ẩm, sa sút
 眼球	がんきゅう	nhãn cầu
-# Chương 5: Thân thể, y tế (4)
 取り扱う	とりあつかう	xử lý, đối đãi
+# Chương 5: Thân thể, y tế (4)
 生身	なまみ	người bằng xương bằng thịt
 カルテ		bệnh án
 建前	たてまえ	nguyên tắc bề ngoài
@@ -637,7 +634,6 @@
 含嗽	うがい	súc miệng
 聴診器	ちょうしんき	ống nghe
 # Chương 6: Lời ăn tiếng nói (1)
-さん		anh, chị (gắn sau tên)
 一部	いちぶ	một phần
 番目	ばんめ	thứ (số thứ tự)
 報道	ほうどう	đưa tin, báo chí
@@ -662,8 +658,8 @@
 勧め	すすめ	lời khuyên, sự gợi ý
 告白	こくはく	thú nhận, tỏ tình
 前提	ぜんてい	tiền đề
-# Chương 6: Lời ăn tiếng nói (2)
 説得	せっとく	thuyết phục
+# Chương 6: Lời ăn tiếng nói (2)
 会見	かいけん	hội kiến, họp báo
 拒否	きょひ	từ chối, phủ quyết
 形態	けいたい	hình thái
@@ -673,7 +669,6 @@
 認める	したためる	viết ra, ghi
 象徴	しょうちょう	biểu tượng, tượng trưng
 記述	きじゅつ	mô tả, ghi chép
-個	こ	cái (đếm đồ vật)
 本名	ほんみょう	tên thật
 審議	しんぎ	thẩm nghị
 勘弁	かんべん	tha thứ, miễn cho
@@ -688,9 +683,9 @@
 名称	めいしょう	tên gọi
 勧誘	かんゆう	mời gọi, dụ dỗ
 会談	かいだん	hội đàm
-# Chương 6: Lời ăn tiếng nói (3)
 叫び	さけび	tiếng hét
 声明	せいめい	tuyên bố
+# Chương 6: Lời ăn tiếng nói (3)
 本文	ほんぶん	chính văn, nội dung chính
 頼み	たのみ	lời nhờ vả
 助言	じょげん	lời khuyên
@@ -714,9 +709,9 @@
 用紙	ようし	giấy (mẫu đơn)
 促す	うながす	thúc đẩy, thúc giục
 中傷	ちゅうしょう	vu khống
-# Chương 6: Lời ăn tiếng nói (4)
 刊行	かんこう	phát hành, xuất bản
 異議	いぎ	sự phản đối, dị nghị
+# Chương 6: Lời ăn tiếng nói (4)
 過ち	あやまち	lỗi lầm
 拒絶	きょぜつ	cự tuyệt
 ラベル		nhãn
@@ -741,6 +736,7 @@
 票	ひょう	phiếu bầu
 主題	しゅだい	chủ đề, đề tài
 原文	げんぶん	nguyên văn
+サンキュー		cảm ơn (từ mượn)
 # Chương 7: Quan hệ giữa người với người (1)
 合わせ	あわせ	sự kết hợp, đối diện
 助け	たすけ	sự giúp đỡ
@@ -1003,11 +999,9 @@
 聴講	ちょうこう	dự thính
 躾	しつけ	sự dạy dỗ
 # Chương 11: Thời gian, con số (1)
-過ぎ	すぎ	quá, vượt
 ヶ月	かげつ	... tháng (đếm)
 年生	ねんせい	học sinh năm thứ
 十分	じっぷん	mười phút
-分	ふん	phút
 事前	じぜん	trước, trước khi xảy ra
 タイム		thời gian (từ mượn)
 日々	ひび	hằng ngày
@@ -1028,9 +1022,9 @@
 転落	てんらく	rơi xuống, sa ngã
 手遅れ	ておくれ	quá muộn
 行進	こうしん	diễu hành
-# Chương 11: Thời gian, con số (2)
 暇	いとま	thời gian rảnh, sự cáo lui
 期日	きじつ	ngày đã định, kỳ hạn
+# Chương 11: Thời gian, con số (2)
 元年	がんねん	năm đầu niên hiệu
 初耳	はつみみ	lần đầu nghe thấy
 スプリング		lò xo, mùa xuân
@@ -1054,9 +1048,9 @@
 束の間	つかのま	chốc lát, khoảnh khắc
 月並み	つきなみ	tầm thường, nhàm
 咄嗟	とっさ	chớp mắt, tức thì
-# Chương 11: Thời gian, con số (3)
 日取り	ひどり	ngày đã chọn
 夜更け	よふけ	đêm khuya
+# Chương 11: Thời gian, con số (3)
 年賀	ねんが	lời chúc năm mới
 先だって	せんだって	mới đây, hôm nọ
 卯	う	năm Mão
@@ -1081,8 +1075,8 @@
 号	ごう	số hiệu
 規格	きかく	quy cách, tiêu chuẩn
 補給	ほきゅう	tiếp tế
-# Chương 11: Thời gian, con số (4)
 増し	まし	tốt hơn, tăng
+# Chương 11: Thời gian, con số (4)
 並み	なみ	mức thường, trung bình
 措置	そち	biện pháp
 拘束	こうそく	gò bó, giam giữ
@@ -1107,8 +1101,8 @@
 相応	そうおう	tương ứng, xứng
 秩序	ちつじょ	trật tự
 成熟	せいじゅく	chín, trưởng thành
-# Chương 11: Thời gian, con số (5)
 倍率	ばいりつ	tỷ lệ chọi, bội suất
+# Chương 11: Thời gian, con số (5)
 未定	みてい	chưa quyết định
 炭素	たんそ	cacbon
 角	かく	góc
@@ -1133,8 +1127,8 @@
 ワット		oát
 出直し	でなおし	làm lại từ đầu
 計器	けいき	đồng hồ đo, dụng cụ đo
-# Chương 11: Thời gian, con số (6)
 産出	さんしゅつ	sản xuất ra, khai thác
+# Chương 11: Thời gian, con số (6)
 一様	いちよう	đồng đều, giống nhau
 甲	きのえ	Giáp (can thứ nhất)
 手数	てすう	phiền phức, công sức
@@ -1221,8 +1215,6 @@
 現地	げんち	tại chỗ, thực địa
 避難	ひなん	lánh nạn
 領域	りょういき	lĩnh vực, phạm vi
-側	がわ	phía, bên
-区	く	quận
 コーナー		góc, gian hàng
 際	きわ	mép, ngay lúc
 向き	むき	hướng, phù hợp với
@@ -1242,8 +1234,8 @@
 軌道	きどう	quỹ đạo
 東	あずま	phía đông (cổ)
 沿い	ぞい	men theo, dọc theo
-# Chương 12: Đi lại, địa lý (4)
 字	あざ	xóm, khu trong làng
+# Chương 12: Đi lại, địa lý (4)
 末	うら	ngọn, đầu cành
 家出	いえで	bỏ nhà đi
 区間	くかん	đoạn đường, khoảng
@@ -1269,8 +1261,8 @@
 領地	りょうち	lãnh địa
 裏返し	うらがえし	mặt trái, lộn trái
 幹線	かんせん	tuyến chính
-# Chương 12: Đi lại, địa lý (5)
 土手	どて	bờ đất, đê
+# Chương 12: Đi lại, địa lý (5)
 本館	ほんかん	tòa nhà chính
 真上	まうえ	ngay phía trên
 軒並み	のきなみ	hàng loạt, nhà nào cũng
@@ -1496,7 +1488,6 @@
 ジャズ		nhạc jazz
 一連	いちれん	một chuỗi, một loạt
 # Chương 14: Nghệ thuật, thể thao (2)
-階	かい	tầng
 適応	てきおう	thích ứng
 演じる	えんじる	diễn, đóng vai
 神秘	しんぴ	thần bí
@@ -1512,15 +1503,14 @@
 観覧	かんらん	tham quan, xem
 作物	さくぶつ	cây trồng, tác phẩm
 上演	じょうえん	trình diễn (kịch)
-冊	さつ	quyển (đếm sách)
 像	ぞう	bức tượng
 舞う	まう	bay lượn, múa
 喜劇	きげき	hài kịch
 書評	しょひょう	bình luận sách
 アンコール		diễn lại theo yêu cầu
 メロディー		giai điệu
-# Chương 14: Nghệ thuật, thể thao (3)
 版画	はんが	tranh khắc gỗ
+# Chương 14: Nghệ thuật, thể thao (3)
 芸	げい	tài nghệ
 初版	しょはん	ấn bản đầu
 デッサン		phác họa
@@ -1543,8 +1533,8 @@
 見せ物	みせもの	trò biểu diễn, trò cười
 囀る	さえずる	chim hót
 勝利	しょうり	thắng lợi
-# Chương 14: Nghệ thuật, thể thao (4)
 タイトル		tiêu đề (từ mượn)
+# Chương 14: Nghệ thuật, thể thao (4)
 クラブ		câu lạc bộ (từ mượn)
 レース		cuộc đua, ren
 マーク		ký hiệu, nhãn
@@ -1719,7 +1709,6 @@
 外方	そっぽ	ngoảnh mặt
 仕様	しよう	thông số, cách làm
 緊急	きんきゅう	khẩn cấp, cấp bách
-歳	さい	tuổi
 新	しん	mới
 超	ちょう	siêu
 主なる	おもなる	chính, chủ chốt
@@ -1844,7 +1833,6 @@
 投入	とうにゅう	đưa vào, đầu tư
 保つ	たもつ	giữ gìn, duy trì
 分裂	ぶんれつ	chia rẽ
-製	せい	làm bằng, sản xuất tại
 打撃	だげき	cú đánh, đòn đau
 ロープ		dây thừng (từ mượn)
 キャッチ		bắt, chụp
@@ -1857,8 +1845,8 @@
 養う	やしなう	nuôi nấng, bồi dưỡng
 営む	いとなむ	kinh doanh, tiến hành
 整える	ととのえる	chuẩn bị, chỉnh đốn
-# Chương 18: Hành động (4)
 打開	だかい	phá vỡ bế tắc
+# Chương 18: Hành động (4)
 休める	やすめる	cho nghỉ, làm dịu
 捧げる	ささげる	dâng hiến
 控える	ひかえる	kiềm chế, chờ sẵn
@@ -1880,6 +1868,7 @@
 組み込む	くみこむ	đưa vào, tích hợp
 仕切る	しきる	ngăn ra, điều hành
 絶つ	たつ	cắt đứt
+盲点	もうてん	điểm mù
 # Chương 19: Văn hóa, tôn giáo (1)
 開催	かいさい	tổ chức (sự kiện)
 教え	おしえ	lời dạy
@@ -2247,7 +2236,6 @@
 契る	ちぎる	thề nguyền
 備え付ける	そなえつける	trang bị sẵn
 即する	そくする	phù hợp, dựa theo
-サンキュー		cảm ơn (từ mượn)
 参上	さんじょう	đến thăm (khiêm nhường)
 # Chương 23: Đàm phán (4)
 世辞	せじ	lời xã giao, khen lấy lòng
@@ -2274,8 +2262,8 @@
 ネガ		phim âm bản
 間違う	まちがう	sai, nhầm
 激励	げきれい	động viên, khích lệ
-# Chương 23: Đàm phán (5)
 享受	きょうじゅ	hưởng thụ
+# Chương 23: Đàm phán (5)
 討議	とうぎ	thảo luận, bàn thảo
 弁論	べんろん	hùng biện
 英字	えいじ	chữ tiếng Anh
@@ -2545,8 +2533,8 @@
 敬具	けいぐ	kính thư
 浅ましい	あさましい	đê hèn, đáng xấu hổ
 恥じらう	はじらう	e thẹn
-案じる	あんじる	lo nghĩ
 # Chương 25: Đánh giá con người (4)
+案じる	あんじる	lo nghĩ
 危ぶむ	あやぶむ	lo ngại, e sợ
 げっそり		hốc hác
 震わせる	ふるわせる	làm rung
@@ -2556,7 +2544,6 @@
 恵む	めぐむ	ban cho, bố thí
 歎	たん	than thở, đau buồn
 決まり悪い	きまりわるい	ngượng, xấu hổ
-達者	たっしゃ	khỏe, thành thạo
 貧弱	ひんじゃく	nghèo nàn, gầy yếu
 辛抱	しんぼう	kiên nhẫn, nhẫn nại
 優美	ゆうび	tao nhã, duyên dáng
@@ -2571,8 +2558,8 @@
 健やか	すこやか	khỏe mạnh, lành mạnh
 質素	しっそ	giản dị, mộc mạc
 瞬き	またたき	cái chớp mắt
-# Chương 25: Đánh giá con người (5)
 悩ましい	なやましい	phiền não, quyến rũ
+# Chương 25: Đánh giá con người (5)
 カンニング		quay cóp
 こもる		ở lì, chứa đầy
 励む	はげむ	chăm chỉ, nỗ lực
@@ -3155,7 +3142,6 @@
 無闇に	むやみに	bừa bãi, vô cớ
 矢鱈に	やたらに	lung tung, bừa bãi
 # Chương 30: Diễn đạt tinh tế (1)
-盲点	もうてん	điểm mù
 自転	じてん	tự quay
 催す	もよおす	tổ chức, cảm thấy buồn (nôn)
 埋め込む	うめこむ	nhúng vào, gắn vào
@@ -3272,6 +3258,18 @@
 如何に	いかに	như thế nào, biết bao
 おいて		tại, ở
 対して	たいして	đối với, trái với
-ございます		có, là (lịch sự)
 其れ共	それとも	hoặc giả, hay là
 其れ故	それゆえ	chính vì thế
+# Chương 31: Ôn và bổ sung
+さする		xoa, vuốt
+どころか		đâu chỉ, trái lại
+情けない	なさけない	đáng xấu hổ, thảm
+受け持ち	うけもち	phần phụ trách
+大まか	おおまか	đại khái, sơ lược
+かなわない		không địch nổi, không chịu nổi
+だったら		nếu vậy thì
+著	ちょ	tác phẩm của, do ai viết
+割	わり	tỉ lệ, một phần mười
+我	われ	ta, bản thân
+的	まと	đích ngắm, tâm điểm
+まみれ		dính đầy

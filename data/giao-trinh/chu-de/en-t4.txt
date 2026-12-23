@@ -11,12 +11,10 @@ barrel	ˈbærəl	thùng (dầu)
 outdoor	ˈaʊtˌdɔːr	ngoài trời
 drill	drɪl	khoan, luyện tập
 closet	ˈklɑːzət	tủ quần áo
-lamp	læmp	đèn bàn
 oven	ˈʌvən	lò nướng
 garbage	ˈɡɑːrbɪdʒ	rác
 lobby	ˈlɑːbi	sảnh
 # Bài 2: Đi lại và du lịch (1)
-airport	ˈerˌpɔːrt	sân bay
 lane	leɪn	làn đường
 auto	ˈɔːtoʊ	ô tô (viết tắt)
 highway	ˈhaɪˌweɪ	đường cao tốc
@@ -30,20 +28,13 @@ transit	ˈtrænzɪt	sự vận chuyển, quá cảnh
 ferry	ˈferi	phà
 dock	dɑːk	bến tàu, bốc dỡ
 cart	kɑːrt	xe đẩy
-subway	ˈsʌbˌweɪ	tàu điện ngầm
 cab	kæb	xe taxi
 fare	fer	tiền vé
-bicycle	ˈbaɪsɪkəl	xe đạp
 # Bài 3: Ăn uống
-hungry	ˈhʌŋɡri	đói
-juice	dʒuːs	nước ép
 chef	ʃef	bếp trưởng
 recipe	ˈresəpi	công thức nấu ăn
-salad	ˈsæləd	rau trộn
-soup	suːp	súp, canh
 delicious	dɪˈlɪʃəs	ngon
 flavor	ˈfleɪvər	hương vị
-sandwich	ˈsændwɪtʃ	bánh kẹp
 grocery	ˈɡroʊsəri	hàng tạp hóa
 snack	snæk	đồ ăn vặt
 ice cream	aɪs kriːm	kem
@@ -73,18 +64,14 @@ cloth	klɔːθ	vải
 oval	ˈoʊvəl	hình bầu dục
 jewelry	ˈdʒuːəlri	trang sức
 dial	ˈdaɪəl	quay số
-umbrella	əmˈbrelə	cái ô
 sweater	ˈswetər	áo len
 garment	ˈɡɑːrmənt	quần áo, trang phục
 pant	pænt	quần dài
 decorate	ˈdekərˌeɪt	trang trí
 # Bài 5: Thời gian
-birthday	ˈbɜːrθˌdeɪ	sinh nhật
 vacation	veɪˈkeɪʃən	kỳ nghỉ phép
 upcoming	ˈʌpˌkʌmɪŋ	sắp tới
-noon	nuːn	buổi trưa
 anniversary	ˌænəˈvɜːrsəri	lễ kỷ niệm
-midnight	ˈmɪdˌnaɪt	nửa đêm
 calendar	ˈkæləndər	lịch
 annually	ˈænjuːəli	hằng năm, mỗi năm
 duration	ˈdʊˈreɪʃən	khoảng thời gian kéo dài
@@ -124,7 +111,6 @@ respondent	rɪˈspɑːndənt	người trả lời khảo sát
 replacement	rɪˈpleɪsmənt	sự thay thế, người thay thế
 indoor	ˈɪnˌdɔːr	trong nhà
 lounge	laʊndʒ	phòng chờ
-sofa	ˈsoʊfə	ghế sô pha
 cleaner	ˈkliːnər	người dọn dẹp
 container	kənˈteɪnər	vật chứa
 elevator	ˈeləˌveɪtər	thang máy
@@ -133,7 +119,6 @@ drawer	drɔːr	ngăn kéo
 fountain	ˈfaʊntən	đài phun nước
 packet	ˈpækət	gói nhỏ
 spacious	ˈspeɪʃəs	rộng rãi
-refrigerator	rəˈfrɪdʒərˌeɪtər	tủ đông lạnh
 exporter	ekˈspɔːtə(r)	nhà xuất khẩu
 conditioner	kənˈdɪʃənər	máy điều hòa, dầu xả
 briefcase	ˈbriːfˌkeɪs	cặp tài liệu
@@ -165,7 +150,6 @@ breakdown	ˈbreɪkdaʊn	sự hỏng hóc, bản phân tích
 medication	ˌmedəˈkeɪʃən	thuốc men
 remedy	ˈremədi	biện pháp khắc phục
 adverse	ˈædvɜːs	bất lợi, có hại
-dentist	ˈdentəst	nha sĩ
 discharge	dɪsˈtʃɑːdʒ	xả ra, cho xuất viện
 sensitivity	ˌsen(t)səˈtɪvəti	độ nhạy
 prescription	prəˈskrɪpʃən	đơn thuốc
@@ -173,27 +157,20 @@ elasticity	elæsˈtɪsɪri	độ co giãn
 # Bài 10: Thể thao và thi đấu
 stadium	ˈsteɪdiəm	sân vận động
 gym	dʒɪm	phòng tập
-soccer	ˈsɑːkər	bóng đá
 rally	ˈræli	tăng giá, cuộc mít tinh
-baseball	ˈbeɪsˈbɔːl	bóng chày
 odds	ɒdz	khả năng, tỷ lệ cược
 fitness	ˈfɪtnəs	thể lực
-basketball	ˈbæskətˌbɔːl	bóng rổ
 fighter	ˈfɑːɪtɜː	võ sĩ, máy bay chiến đấu
 trainer	ˈtreɪnər	người đào tạo
 # Bài 11: Thiên nhiên và thời tiết
 summit	ˈsʌmɪt	hội nghị thượng đỉnh, đỉnh núi
 leak	liːk	rò rỉ
 bubble	bʌbl	bong bóng
-sunny	ˈsʌni	có nắng
 horizon	həˈraɪzn	đường chân trời, tầm nhìn
-rainy	ˈreɪni	có mưa
 offshore	ˌɒfˈʃɔː(r)	ngoài khơi, ở nước ngoài
 windy	ˈwɪndi	có gió
-cloudy	ˈklaʊdi	nhiều mây
 outflow	ˈaʊtfləʊ	dòng chảy ra
 # Bài 12: Đi lại và du lịch (2)
-passport	ˈpæˌspɔːrt	hộ chiếu
 queue	kjuː	hàng đợi, xếp hàng
 shuttle	ˈʃʌtəl	xe đưa đón
 airplane	ˈerˌpleɪn	máy bay (chở khách)
@@ -207,11 +184,13 @@ reservation	ˌrezərˈveɪʃən	việc đặt chỗ
 sidewalk	ˈsaɪˌdwɔːk	vỉa hè
 commute	kəˈmjuːt	đi lại làm việc hằng ngày
 traveler	ˈtrævələr	lữ khách
-suitcase	ˈsuːtˌkeɪs	va li
 commuter	kəˈmjuːtər	người đi làm hằng ngày
 concession	kənˈseʃn	sự nhượng bộ
 convertible	kənˈvɜːtəbl	có thể chuyển đổi
 itinerary	aɪˈtɪnərˌeri	lịch trình chuyến đi
+kiosk		quầy, máy tự phục vụ
+billboard		bảng quảng cáo ngoài trời
+intermission		giờ giải lao (buổi diễn)
 # Bài 13: Cảm xúc
 fate	feɪt	số phận
 terror	ˈterə(r)	nỗi khiếp sợ
@@ -248,7 +227,6 @@ commodity	kəˈmɑːdəti	hàng hóa cơ bản
 lender	ˈlendə(r)	người cho vay
 # Bài 15: Trường học và học tập
 workshop	ˈwɜːrkˌʃɑːp	hội thảo, xưởng
-homework	ˈhoʊmˌwɜːrk	bài tập về nhà
 overview	ˈoʊvərˌvjuː	tổng quan
 admission	ædˈmɪʃən	sự nhận vào
 semester	səˈmestər	học kỳ
@@ -413,7 +391,6 @@ subsidy	ˈsʌbsədi	tiền trợ cấp
 bidder	ˈbɪdə(r)	người đấu thầu
 marketplace	ˈmɑːrkɪtpleɪs	thị trường, chợ
 allocation	ˌæləˈkeɪʃn	sự phân bổ
-supermarket	ˈsuːpərˌmɑːrkɪt	siêu thị
 voucher	ˈvaʊtʃər	phiếu mua hàng
 collateral	kəˈlætərəl	tài sản thế chấp
 # Bài 24: Hành động và thao tác
@@ -451,7 +428,6 @@ domain	dəˈmeɪn	lĩnh vực, tên miền
 usage	ˈjuːsədʒ	cách dùng
 virtual	ˈvɜːtʃuːəl	ảo, gần như
 grid	ɡrɪd	lưới, mạng lưới
-laptop	ˈlæpˌtɑːp	máy tính xách tay
 default	dɪˈfɔːlt	vỡ nợ, mặc định
 distribution	ˌdɪstrəˈbjuːʃən	sự phân phối
 utility	juːˈtɪləti	tiện ích, dịch vụ công cộng
@@ -463,7 +439,6 @@ graph	ɡræf	đồ thị
 hybrid	ˈhaɪbrɪd	lai, kết hợp
 axis	ˈæksɪs	trục
 matrix	ˈmeɪtrɪks	ma trận
-keyboard	ˈkiːˌbɔːrd	bàn phím
 # Bài 27: Từ khác
 pet	pet	thú cưng
 venue	ˈvenjuː	địa điểm tổ chức
@@ -673,6 +648,8 @@ explanatory	ɪkˈsplænəˌtɔːri	mang tính giải thích
 questionnaire	ˌkwestʃəˈner	bảng câu hỏi
 underline	ˈʌndərˌlaɪn	gạch chân
 congratulation	kənˌɡrætʃəˈleɪʃən	lời chúc mừng
+keynote		bài phát biểu chính
+tutorial		bài hướng dẫn
 # Bài 38: Pháp luật và chính trị (1)
 authority	əˈθɔːrəti	chính quyền, thẩm quyền
 gang	ɡæŋ	băng nhóm
@@ -736,6 +713,10 @@ receivable	rɪˈsiːvəbl	khoản phải thu
 underwrite	ˌʌndəˈraɪt	bảo lãnh, bảo hiểm
 depreciate	dɪˈpriːʃieɪt	mất giá
 stockmarket	ˈstɑːkˌmɑːrkɪt	thị trường chứng khoán
+surcharge		phụ phí
+gratuity		tiền boa
+accounting		kế toán
+packaging		bao bì
 # Bài 41: Công việc và công ty (2)
 paperwork	ˈpeɪpərˌwɜːrk	công việc giấy tờ
 trustee	trʌˈstiː	người được ủy thác
@@ -759,6 +740,12 @@ stakeholder	ˈsteɪkhəʊldə(r)	bên liên quan
 lessee	leˈsiː	người đi thuê
 salesperson	ˈseɪlzˌpɜːrsən	nhân viên bán hàng
 headquarter	ˈhedˌkwɔːrtər	trụ sở chính
+workload		khối lượng công việc
+housekeeping		dọn phòng, việc nhà
+headquarters		trụ sở chính
+roster		bảng phân công
+handout		tài liệu phát tay
+startup		công ty khởi nghiệp
 # Bài 42: Pháp luật và chính trị (2)
 corruption	kəˈrʌpʃn	tham nhũng
 missile	ˈmɪsaɪl	tên lửa
