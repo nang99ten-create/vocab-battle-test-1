@@ -39,17 +39,6 @@ window.KyNang = (function () {
   const bat = () => { const x = doc('thro', null); return lang() === 'ja' && (x === null ? canNen() : !!x); };
   const ro = k => (TH.H && lang() === 'ja' && /^[ぁ-ゖァ-ヺー～〜]+$/.test(k) && bat() ? romaji(k) : '');
   const nutRo = (O, lai) => { if (lang() === 'ja') O.append(nut(bat() ? 'Ẩn romaji' : 'Hiện romaji', false, () => { ghi('thro', bat() ? 0 : 1); lai(); }, 'chu')); };
-  /* Ở màn Hôm nay: người mới tinh thì nhắc học đọc trước */
-  function nhac(O) {
-    if (!canNen()) return; const d = el('div', 'knnhac'), h = el('div', 'hang');
-    d.append(el('b', '', 'Chưa đọc được Hiragana?'), el('p', '', 'Học bảng chữ trước, mỗi hàng khoảng 5 phút. Đọc được rồi thì nhớ từ mới nhanh hơn nhiều.'));
-    h.append(nut(soBai('ja') ? 'Học tiếp bảng chữ' : 'Học bảng chữ trước', false, () => { TH.ve('kn'); dsBai(); }, 'nut chinh'), nut('Bỏ qua bảng chữ', false, () => window.HocVuot.boQua(), 'nut')); d.append(h); O.append(d);
-  }
-  /* Học xong bài hôm nay thì gợi ý đúng một bài luyện, mỗi ngày một kiểu */
-  function goiY(O) {
-    const D = [['Nói theo', 'Đọc to 12 câu, máy chỉ ra từ chưa rõ.', () => luyenCau('p')], ['Nghe rồi xếp câu', 'Luyện tai với câu bạn vừa học.', () => luyenCau('e')], ['Hội thoại', 'Nghe một đoạn ngắn rồi nhập vai.', dsHoi], ['Điền từ vào câu', 'Dùng từ đã học trong câu thật.', dienTu]], x = D[Math.floor(Date.parse(N.homNay()) / 864e5) % D.length], d = el('div', 'knnhac'), h = el('div', 'hang');
-    d.append(el('b', '', 'Còn 5 phút? Luyện thêm: ' + x[0]), el('p', '', x[1])); h.append(nut('Luyện ngay', false, () => { TH.ve('kn'); x[2](); }, 'nut chinh')); d.append(h); O.append(d);
-  }
 
   /* ---------- khung chung ---------- */
   function man(tieu, sau) {                             // mở 1 màn con, ẩn thanh điều hướng
@@ -58,10 +47,10 @@ window.KyNang = (function () {
   const tai = async f => { const x = lan; P.append(el('p', 'nho', 'Đang tải…')); try { const D = await TR.tai(f); if (!dang(x)) return null; P.lastChild.remove(); return D; } catch (_) { if (dang(x)) { P.lastChild.textContent = 'Chưa tải được bài. Kiểm tra mạng rồi mở lại nhé.'; } return null; } };
   const thanh = (i, n, t) => { const m = el('div', 'meta'), b = el('div', 'pbar'), s = el('i'); m.append(el('span', '', 'Câu ' + Math.min(i + 1, n) + ' / ' + n), el('span', '', t || '')); s.style.width = i / n * 100 + '%'; b.append(s); P.append(m, b); };
   function luuDiem(k, i, d, n) {                        // cộng điểm, nhiệm vụ, điểm danh như các bài khác
-    const hs = N.hs, pt = n ? Math.round(d / n * 100) : 0; if (k) { const h = hs.hoc[k] = hs.hoc[k] || {}; h[i] = Math.max(h[i] || 0, pt); } hs.cau += n; hs.dung += d; const x = N.tang({ dung: d, bai: k && N.sao(pt) >= 2 ? 1 : 0 }); N.luu(); N.diemDanh(true); return x;
+    const hs = N.hs, pt = n ? Math.round(d / n * 100) : 0; if (k) { const h = hs.hoc[k] = hs.hoc[k] || {}; h[i] = Math.max(h[i] || 0, pt); } hs.cau += n; hs.dung += d; const w = !k ? '' : /^(ht|tr|tc)-/.test(k) ? k.slice(0, 2) : k === 'ja-nt' && pt >= 60 ? 'nt' : ''; if (w && TH.H) TH.sk({ k: 'lam', w }); const x = [...N.tang({ dung: d, bai: k && N.sao(pt) >= 2 ? 1 : 0 }), ...(TH.set ? TH.thuongNV() : [])]; N.luu(); N.diemDanh(true); return x;
   }
   function ketQua(d, n, dong, nv, nutDs) {
-    im(); lan++; P.textContent = ''; $('#tht').textContent = 'Xong bài'; const o = el('div', 'thuong'); o.append(el('div', 'big2', d + ' / ' + n), el('p', '', 'đúng ngay lần đầu')); for (const t of dong) o.append(el('p', '', t)); for (const x of nv) o.append(el('p', 'vang', 'Nhiệm vụ xong: ' + x)); P.append(o); const h = el('div', 'hang giua'); nutDs.forEach(([t, f], i) => h.append(nut(t, false, f, i ? 'nut' : 'nut chinh'))); P.append(h); scrollTo(0, 0);
+    im(); lan++; P.textContent = ''; $('#tht').textContent = 'Xong bài'; const o = el('div', 'thuong'); o.append(el('div', 'big2', d + ' / ' + n), el('p', '', 'đúng ngay lần đầu')); for (const t of dong) o.append(el('p', '', t)); for (const x of nv) o.append(el('p', 'vang', 'Nhiệm vụ xong: ' + x)); P.append(o); const h = el('div', 'hang giua'), c0 = N.hs.cap[N.ngonHoc().includes((TH.set || '').slice(0, 2)) ? TH.set.slice(0, 2) : ''], tn = c0 && !/^(Làm lại|Làm bài kiểm tra)$/.test(nutDs[0] && nutDs[0][0]) ? TH.tiepNV(c0) : null; if (tn) h.append(nut('Tiếp: ' + tn.chu[0], false, () => TH.diNV(c0), 'nut chinh')); nutDs.forEach(([t, f], i) => h.append(nut(t, false, f, i || tn ? 'nut' : 'nut chinh'))); P.append(h); scrollTo(0, 0);
   }
   /* 4 đáp án dùng chung. xong(đúng, đáp án đã chọn) */
   function dapAn(O, ds, l, xong) {
@@ -92,11 +81,6 @@ window.KyNang = (function () {
     const x7 = lan; for (const k of ['ht', 'tr']) if (N.hs.hoc[l + '-' + k] && !N.hs.hoc[khoa(k)]) TR.tai(khoa(k)).then(B => { if (chuyenDiem(k, B) && dang(x7)) TH.ve('kn'); }).catch(() => { });
   }
 
-  /* Màn Hôm nay: ba bài luyện đi kèm bài học của hôm nay */
-  function kemBai(O) {
-    const i = baiNay(), d = el('div', 'knnhac kem'), h = el('div', 'hang'); d.append(el('b', '', 'Luyện thêm bài ' + (i + 1)), el('p', '', 'Một đoạn hội thoại, một bài đọc và một cuộc trò chuyện dùng từ của bài này.'));
-    for (const [t, k, f] of [['Hội thoại', 'ht', () => hoiThoai(i)], ['Đọc', 'tr', () => truyen(i)], ['Trò chuyện', 'tc', () => window.TroChuyen.choi(i)]]) { const p = diemCua(k)[i]; h.append(nut(t + (p != null ? ' (' + p + '%)' : ''), false, () => { TH.ve('kn'); f(); }, 'nut')); } d.append(h); O.append(d);
-  }
   /* ==================== 1. HỌC ĐỌC TỪ SỐ 0 ==================== */
   async function dsBai() {
     const l = lang(); man('Học đọc'); if (l === 'zh') return dsPhatAm(); const B = await tai('nen-' + l); if (!B) return; const D = N.hs.hoc[l + '-nt'] || {}, tiep = B.findIndex((_, i) => !(D[i] >= 60));
@@ -299,5 +283,5 @@ window.KyNang = (function () {
         thanh(j, n, b.t); const [q, ok, ...sai] = b.h[j], O = el('div', 'thq'), t = el('h2', '', q); if (en) t.lang = 'en'; O.append(t); P.append(O); dapAn(O, xao([{ t: ok, dung: 1 }, ...sai.map(t => ({ t }))]), en ? 'en' : 'vi', x => { if (x) d++; const r = el('div', 'hang'), t = nut('Tiếp', false, () => { j++; cau(); }, 'nut chinh'); r.append(t); P.append(r); if (dang(m2)) t.focus({ preventScroll: true }); }); }; cau();
     }
   }
-  return { im, oNoi, lan: () => lan, bao, man, thanh, dapAn, ketQua, luuDiem, tai, noi, chu, P, dang, ve, nhac, goiY, ro, nutRo, romaji, soNoi, dsBai, bai, hoiThoai, truyen, dsTruyen, dsHoi, dsTheoBai, baiNay, kemBai, khoa, cauCua, docLe, doTrinh, deNen };
+  return { im, oNoi, lan: () => lan, bao, man, thanh, dapAn, ketQua, luuDiem, tai, noi, chu, P, dang, ve, ro, nutRo, romaji, soNoi, dsBai, bai, hoiThoai, truyen, dsTruyen, dsHoi, dsTheoBai, baiNay, khoa, cauCua, docLe, doTrinh, deNen };
 })();

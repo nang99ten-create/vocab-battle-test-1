@@ -41,3 +41,29 @@ Muốn sửa: mở `public/tu-hoc.js`, đổi `THANG` (số tháng trung bình),
 - N2, N1: suy từ bảng giờ học của người chưa biết chữ Hán (N3 950 đến 1.700, N2 1.600 đến 2.800, N1 3.000 đến 4.800 giờ), lấy phần tăng thêm chia cho 3 giờ mỗi ngày, ra khoảng 10 và 19 tháng. https://en.wikibooks.org/wiki/JLPT_Guide/About_JLPT
 - HSK 1 đến 6: mốc cộng dồn 3 / 5,5 / 9,5 / 18 / 30 / 48 tháng ở mức 10 giờ mỗi tuần, lấy hiệu giữa hai cấp. https://www.lingobright.com/statistics/hsk-preparation-timeline-and-hours-needed-per-level/
 - TOEIC 1 đến 6: coi mỗi cấp là một bậc 100 điểm từ 250 lên 850. Bảng giờ học của Oxford là 200, 225, 225, 225, 225, 275 giờ, chia cho 10 giờ mỗi tuần. https://nativecamp.net/blog/20241206_study_abroad_global
+
+## Nhiệm vụ mỗi ngày và số phút
+
+Danh sách nhiệm vụ tính ở `nhiemVu` trong `public/tu-hoc.js`, vẽ ở phần NHIỆM VỤ HÔM NAY của `public/tu-hoc-ui.js`. Thứ tự: ôn mục cũ (tối đa 100), bài mới, bài tập, rồi xoay theo nhóm 3 bài (bài 1 hội thoại và đánh trùm, bài 2 bài đọc, bài 3 kiểm tra), cuối cùng ôn lại từ vừa học sau 10 phút. Chậm thì mỗi ngày thêm 1 lượt học bù. Xong hết thì mở nhiệm vụ thêm.
+
+Số phút là trung bình khi học thử cả cấp (`node tools/xay-hoc/thoi-gian.cjs`, thêm `--ghi` để ghi lại sau khi đổi số bài, số từ hay cách xếp nhiệm vụ). Mỗi từ mới 40 giây, mẫu ngữ pháp 110 giây, lượt ôn 8 giây, câu bài tập 16 giây.
+
+| Cấp | Nhẹ | Chuẩn | Nhanh |
+|---|---|---|---|
+| ja-n5 | 15 | 27 | 38 |
+| ja-n4 | 14 | 25 | 36 |
+| ja-n3 | 17 | 29 | 42 |
+| ja-n2 | 17 | 29 | 42 |
+| ja-n1 | 18 | 29 | 40 |
+| zh-1 | 12 | 21 | 29 |
+| zh-2 | 11 | 20 | 29 |
+| zh-3 | 13 | 24 | 34 |
+| zh-4 | 13 | 23 | 33 |
+| zh-5 | 14 | 25 | 35 |
+| zh-6 | 13 | 22 | 31 |
+| en-t1 | 18 | 32 | 45 |
+| en-t2 | 17 | 31 | 43 |
+| en-t3 | 14 | 26 | 37 |
+| en-t4 | 14 | 26 | 36 |
+| en-t5 | 14 | 26 | 37 |
+| en-t6 | 14 | 24 | 34 |

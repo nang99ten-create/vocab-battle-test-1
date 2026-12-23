@@ -28,7 +28,7 @@ function loc(d, days) {
   o.ngon = ['en', 'zh', 'ja'].filter(x => Array.isArray(d.ngon) && d.ngon.includes(x)); o.cap = {}; if (d.cap && typeof d.cap === 'object') for (const x of ['en', 'zh', 'ja']) if (typeof d.cap[x] === 'string' && d.cap[x].slice(0, 3) === x + '-' && TH.THANG[d.cap[x]]) o.cap[x] = d.cap[x];   // ngôn ngữ muốn học, cấp độ đang học của mỗi tiếng
   o.an = d.an ? 1 : 0; o.trum = typeof d.trum === 'string' && /^\d{4}-\d\d-\d\d$/.test(d.trum) ? d.trum : '';   // ẩn tên trên bảng xếp hạng; tuần gần nhất đã thắng trùm
   o.av = so(d.av, 99); o.diem = so(d.diem);                      // ảnh đại diện, điểm thưởng nhiệm vụ
-  o.nv = {}; if (d.nv && /^\d{4}-\d\d-\d\d$/.test(d.nv.d)) { o.nv.d = d.nv.d; for (const k of ['dung', 'tran', 'thang', 'bai', 'np', 'on', 'thuoc', 'then', 'thzh', 'thja', 'xong']) o.nv[k] = so(d.nv[k], 9999); }
+  o.nv = {}; if (d.nv && /^\d{4}-\d\d-\d\d$/.test(d.nv.d)) { o.nv.d = d.nv.d; for (const k of ['dung', 'tran', 'thang', 'bai', 'np', 'on', 'thuoc', 'then', 'thzh', 'thja', 'ven', 'vzh', 'vja', 'xong']) o.nv[k] = so(d.nv[k], 9999); }
   const nay = homNay(); o.ngay = [...new Set((Array.isArray(days) ? days : []).filter(x => typeof x === 'string' && /^\d{4}-\d\d-\d\d$/.test(x) && x <= nay))].sort().slice(-400);
   return o;
 }
