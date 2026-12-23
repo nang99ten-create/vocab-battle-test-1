@@ -18,7 +18,7 @@ function page(ten){if(PAGE[ten])return PAGE[ten];const p=path.join(PUB,ten);if(!
 const sendPage=ten=>(q,r)=>{const h=page(ten);if(!h)return r.status(404).send('Thiếu file index.html');r.set('Cache-Control','no-cache');r.type('html').send(h)};
 app.get(['/','/index.html'],sendPage('index.html'));app.get(['/doi-khang','/doi-khang.html'],sendPage('doi-khang.html'));
 // ẢNH + ÂM THANH QUA GITHUB PAGES (để không tốn 5 GB băng thông miễn phí của Render).
-// Mỗi lần đẩy lên main, .github/workflows/anh-len-github-pages.yml đưa thư mục sprites/ lên GitHub Pages
+// Khi bấm chạy tay (không còn tự chạy), .github/workflows/anh-len-github-pages.yml đưa thư mục sprites/ lên GitHub Pages
 // và ghi mã commit vào cdn-version.txt. Máy chủ chỉ chuyển người chơi sang GitHub Pages khi bản ở đó
 // TRÙNG đúng commit Render đang chạy; nếu chưa trùng (Pages đang cập nhật, hoặc Pages chưa bật/hỏng)
 // thì tự phục vụ ảnh từ Render như cũ, nên game không bao giờ thiếu ảnh. Kiểm tra lại mỗi phút.

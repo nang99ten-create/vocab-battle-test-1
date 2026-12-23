@@ -1,10 +1,9 @@
-# Đưa ảnh và âm thanh (thư mục sprites/) lên GitHub Pages mỗi lần main thay đổi,
+# Đưa ảnh và âm thanh (thư mục sprites/) lên GitHub Pages khi bấm tay,
 # để người chơi tải ảnh từ GitHub thay vì tốn băng thông của Render. Xem phần đầu server.js.
 name: Anh len GitHub Pages
 
+# Game giờ chạy trên Cloudflare (play.vocabbattle.workers.dev) nên không tự chạy nữa, chỉ chạy khi bấm tay.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
