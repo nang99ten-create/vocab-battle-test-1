@@ -1,0 +1,860 @@
+开车要遵守交通规范。|Lái xe phải tuân thủ chuẩn mực giao thông.
+他的成绩已经超越了老师。|Thành tích của cậu ấy đã vượt qua thầy.
+这所大学在全国排名第五。|Trường đại học này xếp hạng năm toàn quốc.
+每个个体都有自己的特点。|Mỗi cá thể đều có đặc điểm riêng.
+对这些问题要加以分析。|Cần tiến hành phân tích những vấn đề này.
+请找出与图片对应的词语。|Hãy tìm từ đối ứng với bức hình.
+南北方的饮食差异很大。|Khác biệt ăn uống giữa hai miền Nam Bắc rất lớn.
+这些钱足以买一辆新车。|Chỗ tiền này đủ để mua một chiếc xe mới.
+我大致明白了你的意思。|Tôi đại khái hiểu ý bạn rồi.
+我这个月的手机流量用完了。|Tháng này tôi dùng hết dung lượng mạng điện thoại rồi.
+这个箱子体积大，但是不重。|Cái thùng này thể tích lớn nhưng không nặng.
+参加比赛的人数目不小。|Con số người tham gia thi không nhỏ.
+他在一所高等学校当讲师。|Anh ấy làm giảng viên ở một trường cao đẳng đại học.|高等
+这个城市的人均收入很高。|Thu nhập bình quân đầu người của thành phố này rất cao.
+请去正规医院看病。|Hãy đi khám ở bệnh viện chính quy.
+这根线只有一毫米粗。|Sợi dây này chỉ dày một mi li mét.
+大城市的人口密度很高。|Mật độ dân số ở thành phố lớn rất cao.
+这套住宅有一百平方米。|Căn nhà ở này rộng một trăm mét vuông.
+三的平方是九。|Bình phương của ba là chín.
+他开的是国产汽车。|Anh ấy lái ô tô sản xuất trong nước.
+服务业在经济中的比重越来越大。|Tỷ trọng của ngành dịch vụ trong kinh tế ngày càng lớn.
+这次活动共计花费两万元。|Hoạt động này tổng cộng tốn hai vạn tệ.
+今年房价上涨的幅度不大。|Mức tăng giá nhà năm nay không lớn.
+这个水壶的容量是两升。|Dung lượng ấm nước này là hai lít.|容量,升
+剩余的食物放进冰箱吧。|Đồ ăn còn thừa cho vào tủ lạnh đi.
+支持率提高了五个百分点。|Tỷ lệ ủng hộ tăng năm điểm phần trăm.|百分点,率
+请量一下窗户的尺寸。|Hãy đo kích thước cửa sổ.
+这两条边的长度相等。|Độ dài hai cạnh này bằng nhau.
+兄弟俩相差三岁。|Hai anh em chênh nhau ba tuổi.
+我的忍耐是有限度的。|Sự nhẫn nại của tôi có hạn độ.
+他在北京住了三年，其间换了两次工作。|Anh ấy ở Bắc Kinh ba năm, trong khoảng đó đổi việc hai lần.
+这两条线是垂直的。|Hai đường này thẳng đứng với nhau.|垂直
+他的作品入选了这次展览。|Tác phẩm của anh ấy lọt vào danh sách triển lãm lần này.
+这个班只剩两个名额了。|Lớp này chỉ còn hai suất.
+两棵树之间间隔三米。|Khoảng cách giữa hai cây là ba mét.
+他带病上班，加重了病情。|Anh ấy đi làm khi đang ốm, làm bệnh nặng thêm.
+总计有两百人报名。|Tính tổng có hai trăm người đăng ký.
+每年有成千上万的游客来这里。|Mỗi năm có hàng nghìn hàng vạn du khách đến đây.
+请大家有序上车。|Mời mọi người lên xe có trật tự.
+为了通过考试，他加倍努力。|Để thi đỗ, anh ấy cố gắng gấp bội.
+这两根绳子长短一样。|Hai sợi dây này dài ngắn như nhau.
+这部电影晚上还有两个场次。|Phim này buổi tối còn hai suất chiếu.
+汉字“一”是一个横。|Chữ "nhất" là một nét ngang.|横
+“十”字有一横一竖。|Chữ "thập" có một nét ngang một nét dọc.|竖
+这款手机性价比很高。|Mẫu điện thoại này tỷ lệ chất lượng trên giá rất cao.
+飞机在跑道上滑行。|Máy bay lướt đi trên đường băng.
+这瓶水有五百毫升。|Chai nước này có năm trăm mi li lít.
+工厂发生了爆炸。|Nhà máy đã xảy ra nổ.
+网上购物已成为主流。|Mua sắm qua mạng đã thành dòng chính.
+这种饮料用的是天然材料。|Loại đồ uống này dùng nguyên liệu thiên nhiên.
+太阳下山时，影子变得很长。|Khi mặt trời lặn, cái bóng trở nên rất dài.
+大自然真是神奇。|Thiên nhiên thật thần kỳ.
+地震是一场可怕的灾难。|Động đất là một thảm họa đáng sợ.
+警察找到了新的线索。|Cảnh sát tìm được manh mối mới.
+互联网是获取信息的主要渠道。|Internet là kênh chính để có thông tin.
+春天来了，大地变绿了。|Xuân đến, mặt đất xanh trở lại.
+这座山海拔三千米。|Ngọn núi này có độ cao ba nghìn mét so với mặt biển.
+他来自遥远的北方。|Anh ấy đến từ phương Bắc xa xôi.
+洪水淹没了整个村子。|Lũ lụt nhấn chìm cả ngôi làng.
+她总是跟着时尚潮流走。|Cô ấy luôn chạy theo trào lưu thời trang.
+这座水库为全市供水。|Hồ chứa nước này cấp nước cho toàn thành phố.
+这条河最后流入大海。|Con sông này cuối cùng chảy vào biển lớn.
+水面上漂着几片叶子。|Trên mặt nước trôi nổi mấy chiếc lá.|水面,漂
+太阳一出来，雪就融化了。|Mặt trời vừa ló, tuyết đã tan chảy.
+这种鱼在黑暗中会发光。|Loài cá này phát sáng trong bóng tối.
+他点燃了生日蜡烛。|Anh ấy châm lửa nến sinh nhật.
+这里的地形很复杂。|Địa hình ở đây rất phức tạp.
+人类已经登上了月球。|Con người đã đặt chân lên mặt trăng.
+桌子上有一层灰尘。|Trên bàn có một lớp bụi.
+冬天我们去北方滑雪。|Mùa đông chúng tôi đi miền Bắc trượt tuyết.
+今天海边的风力很大。|Hôm nay sức gió ở bờ biển rất mạnh.
+南方的湿度比北方高。|Độ ẩm miền Nam cao hơn miền Bắc.
+今天道路畅通，没有堵车。|Hôm nay đường sá thông suốt, không tắc xe.
+炎热的夏天要多喝水。|Mùa hè nóng bức phải uống nhiều nước.
+他们终于爬上了山峰。|Cuối cùng họ đã leo lên đỉnh núi.
+小心，这种花有刺。|Cẩn thận, loài hoa này có gai.|刺
+她望着远处的大海。|Cô ấy nhìn ra biển xa.|望
+山坡上长满了野花。|Sườn núi mọc đầy hoa dại.|山坡
+这里的自来水不能直接喝。|Nước máy ở đây không uống trực tiếp được.
+北方的冬天有暖气，屋里很暖和。|Mùa đông miền Bắc có hơi ấm sưởi, trong nhà rất ấm.
+人们给受灾地区送去了食物。|Mọi người gửi thực phẩm đến vùng bị thiên tai.
+他在车站向我招手。|Anh ấy vẫy tay với tôi ở bến xe.
+河的两岸种满了树。|Hai bờ sông trồng đầy cây.|两岸
+祝你的事业一帆风顺！|Chúc sự nghiệp của bạn thuận buồm xuôi gió!
+上了这个坡，就到我家了。|Lên con dốc này là đến nhà tôi.|坡
+那年的旱灾让农民损失很大。|Hạn hán năm đó khiến nông dân thiệt hại lớn.
+这种药在常温下保存就行。|Thuốc này bảo quản ở nhiệt độ thường là được.
+这一年又有水灾又有旱灾。|Năm đó vừa có lũ lụt vừa có hạn hán.|旱灾
+天灾来了，大家要互相帮助。|Tai ương đến, mọi người phải giúp nhau.|灾
+地下车库被水淹了。|Nhà để xe tầng hầm bị ngập nước.|淹
+狮子是草原上的动物。|Sư tử là loài vật trên thảo nguyên.
+厨房里有一只老鼠。|Trong bếp có một con chuột.
+他出于好心帮助了我。|Anh ấy giúp tôi xuất phát từ lòng tốt.
+我无法忍受这么大的噪声。|Tôi không thể chịu đựng tiếng ồn lớn như vậy.
+这里的土壤很肥沃，庄稼长得好。|Đất ở đây phì nhiêu, hoa màu lớn tốt.|土壤,肥沃,庄稼
+这个县的农产品销往全国。|Nông sản của huyện này bán ra cả nước.
+工人正在往墙上抹水泥。|Công nhân đang trát xi măng lên tường.
+她是一名美食主播。|Cô ấy là một streamer ẩm thực.
+博物馆里有恐龙的化石。|Trong bảo tàng có hóa thạch khủng long.
+不洗手容易感染细菌。|Không rửa tay dễ nhiễm vi khuẩn.
+我们要保护野生动物。|Ta phải bảo vệ động vật hoang dại.
+城市绿化做得越来越好。|Việc phủ xanh thành phố ngày càng tốt.
+苏州的园林非常有名。|Vườn cảnh Tô Châu rất nổi tiếng.
+兔子的繁殖能力很强。|Khả năng sinh sản của thỏ rất mạnh.
+这片海域有鲨鱼。|Vùng biển này có cá mập.
+今年农民迎来了大丰收。|Năm nay nông dân được mùa lớn.
+春天是播种的季节。|Mùa xuân là mùa gieo hạt.
+狼常常一群一群地生活。|Con sói thường sống theo bầy.
+他吃了坏的蘑菇，中毒了。|Anh ấy ăn nấm hỏng nên bị trúng độc.
+爷爷喜欢在公园下象棋。|Ông thích chơi cờ tướng trong công viên.
+蜜蜂在花丛中飞来飞去。|Con ong mật bay qua bay lại giữa bụi hoa.
+冬天，梅花开了。|Mùa đông, hoa mai nở.
+这种蛇有毒。|Loài rắn này có chất độc.|毒
+下雨后，他的鞋上都是泥。|Sau mưa, giày anh ấy dính đầy bùn.|泥
+院子里种着几株玫瑰。|Trong sân trồng mấy gốc hồng.|株
+他折了一枝桃花。|Anh ấy bẻ một cành hoa đào.|枝
+航空公司取消了这次航班。|Công ty hàng không hủy chuyến bay này.
+船慢慢靠近了码头。|Con thuyền từ từ cập bến tàu.
+学校注重培育优秀人才。|Trường chú trọng vun trồng nhân tài ưu tú.
+很多外国人来这里观光。|Nhiều người nước ngoài đến đây tham quan ngắm cảnh.
+这家饭馆的四川菜很地道。|Món Tứ Xuyên của quán này rất chính gốc.
+港口里停着许多船只。|Trong bến cảng đậu nhiều tàu bè.
+救援人员正在运送药品。|Nhân viên cứu viện đang vận chuyển thuốc men.
+这是一次难忘的旅程。|Đây là một chuyến đi khó quên.
+一辆货车挡住了路。|Một chiếc xe tải chắn đường.
+他的办公室在走廊的尽头。|Văn phòng anh ấy ở cuối hành lang.
+两车碰撞，幸好没有伤亡。|Hai xe va chạm, may không có thương vong.
+他每周都买一张彩票。|Tuần nào anh ấy cũng mua một tờ vé số.
+年底是快递员最繁忙的时候。|Cuối năm là lúc nhân viên giao hàng bận bịu nhất.
+管道把天然气输送到各地。|Đường ống dẫn khí tự nhiên đi các nơi.
+下雪后路面很滑。|Sau khi tuyết rơi, mặt đường rất trơn.
+这辆客车能坐五十人。|Xe khách này ngồi được năm mươi người.
+请不要在人行道上骑车。|Xin đừng đạp xe trên vỉa hè.
+爷爷坐着轮椅去公园。|Ông ngồi xe lăn ra công viên.
+春天很适合出游。|Mùa xuân rất hợp để đi chơi xa.
+这条路禁止机动车通行。|Đường này cấm xe cơ giới đi qua.
+自行车的轮子坏了。|Bánh xe đạp hỏng rồi.
+他倒车时撞到了墙。|Anh ấy đâm vào tường khi lùi xe.|倒车|倒车=dàochē
+城市中央有一个大湖。|Ở giữa thành phố có một cái hồ lớn.|中央
+这里是重要的科研基地。|Đây là căn cứ nghiên cứu khoa học quan trọng.
+女性员工的占比达到一半。|Tỷ lệ chiếm của nhân viên nữ đạt một nửa.
+学校周边有很多小饭馆。|Vùng xung quanh trường có nhiều quán nhỏ.
+他的梦想是去太空旅行。|Ước mơ của anh ấy là du hành vũ trụ.
+城镇人口越来越多。|Dân số thành thị ngày càng đông.
+山里的人很少和外界联系。|Người trong núi ít liên lạc với thế giới bên ngoài.
+这件事给他带来了正面的影响。|Việc này đem lại ảnh hưởng tích cực cho anh ấy.
+电影最后的场景让我流泪了。|Cảnh cuối của phim làm tôi rơi lệ.
+长江上有很多桥梁。|Trên Trường Giang có nhiều cầu cống.|桥梁
+环保是当前的热点话题。|Bảo vệ môi trường là chủ đề điểm nóng hiện nay.
+小猫躲在房间的角落里。|Mèo con trốn trong góc phòng.
+比赛的场地还没确定。|Địa điểm thi đấu vẫn chưa xác định.
+地球是我们共同的家园。|Trái đất là mái ấm chung của chúng ta.
+马拉松全程四十二公里。|Toàn bộ chặng đường marathon là bốn mươi hai cây số.
+这里的自然景观非常美。|Cảnh quan thiên nhiên ở đây rất đẹp.
+他很爱面子，不肯认错。|Anh ấy rất trọng thể diện, không chịu nhận lỗi.
+出境时要检查护照。|Khi xuất cảnh phải kiểm tra hộ chiếu.
+今天会议的重心是产品质量。|Trọng tâm cuộc họp hôm nay là chất lượng sản phẩm.
+美国有五十个州。|Nước Mỹ có năm mươi bang.|州
+请告诉我学校的具体方位。|Hãy cho tôi biết phương vị cụ thể của trường.
+黄山是中国的名胜。|Hoàng Sơn là danh lam thắng cảnh của Trung Quốc.
+工地上禁止抽烟。|Trên công trường cấm hút thuốc.
+这家公司专做高端产品。|Công ty này chuyên làm sản phẩm cao cấp.
+他在比赛中得了亚军。|Anh ấy giành á quân trong giải đấu.
+北极非常寒冷。|Bắc Cực vô cùng lạnh giá.
+从这儿到机场的路程很远。|Quãng đường từ đây đến sân bay rất xa.
+我们在野外住了一夜。|Chúng tôi ngủ một đêm ngoài dã ngoại.
+他们家住在郊外。|Nhà họ ở vùng ngoại ô.
+他走到我跟前，小声说了几句话。|Anh ấy đi đến trước mặt tôi, nói nhỏ mấy câu.
+农民在田里劳动。|Nông dân lao động trong ruộng.|田
+楼道里不要放东西。|Đừng để đồ ở hành lang cầu thang.
+山上有很多野果。|Trên núi có nhiều quả hoang dã.|野
+请把软件更新到最新版本。|Hãy cập nhật phần mềm lên phiên bản mới nhất.
+弟弟喜欢看漫画。|Em trai thích đọc truyện tranh.
+这是他最重要的著作。|Đây là tác phẩm quan trọng nhất của ông.
+那里还保留着原始森林。|Ở đó vẫn giữ được rừng nguyên thủy.
+学校举办了文艺晚会。|Trường tổ chức đêm văn nghệ.
+她在剧中扮演一个医生。|Cô ấy đóng vai bác sĩ trong phim.
+这颗星以他的名字命名。|Ngôi sao này được đặt tên theo tên ông.
+谁是这个故事的主角？|Ai là nhân vật chính của câu chuyện này?
+这本小说一共有三卷。|Tiểu thuyết này có tất cả ba quyển.|卷
+她从小喜欢诗歌。|Cô ấy thích thơ ca từ nhỏ.
+这个广告很有创意。|Quảng cáo này rất có ý tưởng sáng tạo.
+电脑正在处理图像。|Máy tính đang xử lý hình ảnh.
+这位歌手是她的偶像。|Ca sĩ này là thần tượng của cô ấy.
+这部喜剧的主演非常有名。|Diễn viên chính của vở hài kịch này rất nổi tiếng.
+太好啦，我们赢啦！|Tuyệt quá, chúng ta thắng rồi!|啦
+他把孩子的表演录像了。|Anh ấy ghi hình buổi diễn của con.
+这位艺人唱歌跳舞都很棒。|Nghệ sĩ này hát hay nhảy giỏi.
+他当场就答应了我们。|Anh ấy đồng ý với chúng tôi ngay tại chỗ.
+这里的夜景十分迷人。|Cảnh đêm ở đây hết sức mê hoặc.
+她用钢琴演奏了一首乐曲。|Cô ấy diễn tấu một nhạc khúc bằng đàn piano.
+老人们喜欢听戏曲。|Người già thích nghe hí khúc.
+故事的结尾出人意料。|Phần kết của câu chuyện rất bất ngờ.
+这首民歌已经流传了几百年。|Bài dân ca này đã lưu truyền mấy trăm năm.
+他的鞋破了，脚趾都露出来了。|Giày anh ấy rách, ngón chân lộ cả ra.|露
+听相声常常让人大笑。|Nghe tấu hài thường khiến người ta cười to.
+演出前要多次排练。|Trước khi diễn phải diễn tập nhiều lần.
+棋盘上只剩几个棋子了。|Trên bàn cờ chỉ còn mấy quân cờ.
+黄河是中华文明的发源地。|Hoàng Hà là nơi khởi nguồn văn minh Trung Hoa.
+他加入了作家协会。|Ông ấy gia nhập hiệp hội nhà văn.
+联合国总部在纽约。|Trụ sở Liên Hợp Quốc ở New York.
+获得这个奖是我的荣誉。|Nhận giải này là vinh dự của tôi.
+长城是世界文化遗产。|Trường Thành là di sản văn hóa thế giới.
+欢迎仪式非常热闹。|Nghi thức chào đón rất náo nhiệt.
+他出生在一个贫困家庭。|Anh ấy sinh ra trong một gia đình nghèo khó.
+那里经常发生自然灾害。|Ở đó thường xảy ra thiên tai.
+截至昨天，已有五千人报名。|Tính đến hôm qua đã có năm nghìn người đăng ký.
+我们的祖先生活在这片土地上。|Tổ tiên ta sống trên mảnh đất này.
+考古是一项有意思的工作。|Khảo cổ là một công việc thú vị.
+各地的过年习俗不同。|Tập tục đón Tết mỗi nơi khác nhau.
+这个节日起源于古代。|Ngày lễ này khởi nguồn từ thời cổ.
+本土品牌越来越受欢迎。|Thương hiệu trong nước ngày càng được ưa chuộng.
+人工智能是一个新兴行业。|Trí tuệ nhân tạo là một ngành mới nổi.
+这部电影是一个爱情悲剧。|Bộ phim này là một bi kịch tình yêu.
+我属龙，你属什么？|Tôi cầm tinh con rồng, còn bạn?|属
+这个词源于一个古老的故事。|Từ này bắt nguồn từ một câu chuyện xưa.
+古人相信山里有神。|Người xưa tin trong núi có thần.|古人,神
+雪地上有动物走过的痕迹。|Trên tuyết có dấu vết động vật đi qua.
+她在一家报社当记者。|Cô ấy làm phóng viên ở một tòa soạn báo.
+唐朝是中国强大的朝代。|Nhà Đường là một triều đại hùng mạnh của Trung Quốc.
+国歌响起，国旗慢慢升起。|Quốc ca vang lên, quốc kỳ từ từ kéo lên.
+这种纸是用再生材料做的。|Loại giấy này làm bằng vật liệu tái sinh.
+制定政策要考虑国情。|Đặt chính sách phải xét tình hình đất nước.
+很多年轻人崇拜明星。|Nhiều người trẻ sùng bái ngôi sao.
+他在研究当地的民俗。|Anh ấy đang nghiên cứu phong tục dân gian địa phương.
+图书馆是公家的，大家都可以用。|Thư viện là của công, ai cũng dùng được.|公
+他参加了学校的诗社。|Cậu ấy tham gia hội thơ của trường.|社
+大熊猫是中国的国宝。|Gấu trúc là quốc bảo của Trung Quốc.
+窗台上摆着一盆兰花。|Trên bệ cửa sổ bày một chậu hoa lan.|兰花,摆
+我最爱吃妈妈做的家常菜。|Tôi thích nhất món ăn thường ngày mẹ nấu.
+他们家有喜事，儿子要结婚了。|Nhà họ có chuyện vui, con trai sắp cưới.
+请给我盛一碗饭。|Xới giúp tôi một bát cơm.|盛
+谁知道这个地名的由来？|Ai biết nguồn gốc của địa danh này?
+他参加了一个足球俱乐部。|Anh ấy tham gia một câu lạc bộ bóng đá.
+这个项目由我们公司主导。|Dự án này do công ty chúng tôi chủ đạo.
+校长率领学生参观工厂。|Hiệu trưởng dẫn đầu học sinh tham quan nhà máy.
+他终于战胜了病魔。|Cuối cùng anh ấy đã chiến thắng bệnh tật.
+不要丧失信心。|Đừng đánh mất lòng tin.
+她在体操比赛中获得金牌。|Cô ấy giành huy chương vàng thể dục dụng cụ.
+两队争夺冠军。|Hai đội tranh đoạt chức vô địch.
+我们以三比零击败了对手。|Chúng tôi đánh bại đối thủ ba không.
+两个孩子又打架了。|Hai đứa trẻ lại đánh nhau.
+节目已经录制完了。|Chương trình đã ghi xong.
+遇到挫折不要灰心。|Gặp trắc trở đừng nản lòng.
+他很有音乐才华。|Anh ấy rất có tài hoa âm nhạc.
+爷爷年轻时打过仗。|Ông hồi trẻ từng đánh trận.|打仗
+这座体育场馆能坐两万人。|Nhà thi đấu này ngồi được hai vạn người.
+小女孩儿在街上卖火柴。|Cô bé bán que diêm trên phố.
+他抽奖中了一台电视。|Anh ấy bốc thăm trúng thưởng một cái tivi.
+孩子们在草地上奔跑。|Bọn trẻ chạy nhanh trên bãi cỏ.
+第一名的奖品是一台电脑。|Phần thưởng hạng nhất là một máy tính.
+没想到我也能中奖！|Không ngờ tôi cũng trúng thưởng!
+他从小练习田径。|Anh ấy tập điền kinh từ nhỏ.
+工人每天清扫街道。|Công nhân quét dọn đường phố mỗi ngày.
+他得了季军，拿到一枚铜牌。|Anh ấy được giải ba, nhận một huy chương đồng.
+他们以一比二败给了对手。|Họ thua đối thủ một hai.|败
+周末我们去打台球。|Cuối tuần chúng tôi đi chơi bi a.
+这里的设备很落后。|Thiết bị ở đây rất lạc hậu.
+他想回报父母的爱。|Anh ấy muốn báo đáp tình yêu của cha mẹ.
+血液在身体里不停地循环。|Máu tuần hoàn không ngừng trong cơ thể.
+列车于晚上八点抵达北京。|Đoàn tàu đến nơi Bắc Kinh lúc tám giờ tối.|抵达
+阳光透过窗户照进来。|Ánh nắng xuyên qua cửa sổ chiếu vào.
+请把我的话传达给他。|Hãy truyền đạt lời tôi cho anh ấy.
+早上的地铁非常拥挤。|Tàu điện ngầm buổi sáng rất chật chội.
+他回头看了我一眼。|Anh ấy quay đầu nhìn tôi một cái.
+手机容易分散注意力。|Điện thoại dễ làm phân tán chú ý.
+春天是冬天到夏天的过渡。|Mùa xuân là sự chuyển tiếp từ đông sang hè.
+健身热在各地兴起。|Phong trào tập gym nổi lên khắp nơi.|兴起
+穿过这条街就是医院。|Đi xuyên qua phố này là bệnh viện.
+入境时请填写这张表。|Khi nhập cảnh xin điền tờ đơn này.
+她上台领奖时很激动。|Cô ấy rất xúc động khi lên sân khấu nhận giải.
+新年即将来临。|Năm mới sắp tới gần.
+主角一出场，观众就鼓掌。|Nhân vật chính vừa xuất hiện, khán giả liền vỗ tay.
+年轻人应该传承传统文化。|Người trẻ nên truyền thừa văn hóa truyền thống.
+出入学校要带证件。|Ra vào trường phải mang giấy tờ.
+路上来往的车辆很多。|Xe cộ đi lại trên đường rất nhiều.
+请按时归还图书。|Xin trả lại sách đúng hạn.
+小偷儿逃走了。|Kẻ trộm chạy trốn mất rồi.|逃
+请大家往后退一步。|Mời mọi người lùi lại một bước.
+遇到困难我们也不后退。|Gặp khó khăn ta cũng không lùi lại.
+犯人逃跑了，警察正在找他。|Phạm nhân bỏ trốn, cảnh sát đang tìm hắn.
+竹子弯曲了，但没有断。|Cây tre uốn cong nhưng không gãy.
+他的真诚打动了我。|Sự chân thành của anh ấy làm tôi xúc động.
+相传，这口井是神仙挖的。|Tương truyền, cái giếng này do thần tiên đào.|相传,挖
+这块地每年产出很多粮食。|Mảnh đất này mỗi năm sản xuất ra nhiều lương thực.
+他发错了消息，赶忙撤回。|Anh ấy gửi nhầm tin, vội thu hồi.|撤回,赶忙
+对不起，我踩到你的脚了。|Xin lỗi, tôi giẫm vào chân bạn rồi.|踩
+她获得了跳水冠军。|Cô ấy giành chức vô địch nhảy cầu.
+我把钥匙落在办公室了。|Tôi để quên chìa khóa ở văn phòng rồi.|落
+请在重要的句子下面划线。|Hãy kẻ vạch dưới câu quan trọng.|划
+请帮我把这封信转交给他。|Nhờ bạn chuyển giao bức thư này cho anh ấy.
+这个话题的热度很高。|Độ hot của chủ đề này rất cao.
+鞋带散了，你小心点儿。|Dây giày lỏng ra rồi, bạn cẩn thận chút.|散
+他蹲在地上找钥匙。|Anh ấy ngồi xổm dưới đất tìm chìa khóa.|蹲
+有人闯红灯，真危险。|Có người xông qua đèn đỏ, thật nguy hiểm.|闯
+股票又跌了。|Cổ phiếu lại rớt rồi.|跌
+往前走，到路口向右拐弯。|Đi thẳng, đến ngã tư rẽ phải.
+我们在树下避雨。|Chúng tôi tránh mưa dưới gốc cây.|避
+他拾到一个钱包，交给了警察。|Anh ấy nhặt được cái ví, giao cho cảnh sát.|拾
+孩子们在公园放飞气球。|Bọn trẻ thả bay bóng bay trong công viên.
+星星在天上一闪一闪的。|Những ngôi sao lóe sáng trên trời.|闪
+红旗在空中飘着。|Lá cờ đỏ bay phấp phới trên không.|飘
+木头会浮在水上。|Gỗ sẽ nổi trên nước.|浮
+他仰起头看星星。|Anh ấy ngửa đầu nhìn sao.|仰
+他是个上进的年轻人。|Anh ấy là người trẻ cầu tiến.
+法律限制了官员的权力。|Pháp luật hạn chế quyền lực của quan chức.
+爸爸最爱看体育频道。|Bố thích xem kênh thể thao nhất.
+这个国家的教育体系很完善。|Hệ thống giáo dục nước này rất hoàn thiện.
+创新是公司的核心。|Đổi mới là cốt lõi của công ty.
+这股势力越来越强。|Thế lực này ngày càng mạnh.
+我常在网上看朋友的动态。|Tôi hay lên mạng xem động thái của bạn bè.
+请先看书的目录。|Hãy xem mục lục sách trước.
+现代通讯非常方便。|Thông tin liên lạc hiện đại rất tiện.
+登山要准备专业的装备。|Leo núi phải chuẩn bị trang bị chuyên nghiệp.
+这种饼干的主要原料是面粉。|Nguyên liệu chính của bánh quy này là bột mì.
+病人的档案要好好保管。|Hồ sơ bệnh nhân phải bảo quản cẩn thận.
+这家工厂生产农业机械。|Nhà máy này sản xuất máy móc nông nghiệp.
+他送给儿子一个飞机模型。|Anh ấy tặng con trai một mô hình máy bay.
+电力不足，全市停电了。|Thiếu điện lực, cả thành phố mất điện.
+这款车的性能非常好。|Tính năng của mẫu xe này rất tốt.
+请看镜头，笑一笑！|Hãy nhìn vào ống kính, cười nào!
+人类一直在探索太空。|Con người luôn tìm tòi khám phá vũ trụ.
+水由两种元素组成。|Nước do hai nguyên tố tạo thành.
+每件产品都要经过检测。|Sản phẩm nào cũng phải qua kiểm tra.
+请把合同传真给我。|Hãy gửi hợp đồng qua máy fax cho tôi.|传真
+他研究这一带的地质。|Anh ấy nghiên cứu địa chất vùng này.
+这个词的使用频率很高。|Tần suất dùng từ này rất cao.
+英语是国际通用语言。|Tiếng Anh là ngôn ngữ thông dụng quốc tế.
+请按步骤操作。|Hãy thao tác theo các bước.
+他拥有三项专利。|Anh ấy có ba bằng sáng chế.
+读者的层次不同，需求也不同。|Tầng thứ độc giả khác nhau, nhu cầu cũng khác.
+人类是由古猿进化来的。|Loài người tiến hóa từ vượn cổ.
+这是一件木制家具。|Đây là một món đồ gỗ chế tác.|制
+卫星进入了预定轨道。|Vệ tinh đã vào quỹ đạo định trước.
+请输入验证码。|Xin nhập mã xác minh.|验证
+这个小区的配套设施很齐全。|Cơ sở đi kèm của khu dân cư này rất đầy đủ.
+这两件事没有关联。|Hai việc này không liên quan.
+这座城市充满活力。|Thành phố này tràn đầy sức sống.
+时间是小说的重要要素。|Thời gian là yếu tố quan trọng của tiểu thuyết.
+医生给我讲了心脏的构造。|Bác sĩ giảng cho tôi cấu tạo của tim.
+这里用风力发电。|Ở đây phát điện bằng sức gió.
+他把店铺转让给了朋友。|Anh ấy chuyển nhượng cửa hiệu cho bạn.
+这里有很多古老的建筑物。|Ở đây có nhiều công trình kiến trúc cổ.
+语言是交流的最大障碍。|Ngôn ngữ là chướng ngại lớn nhất trong giao tiếp.
+书按类别放在书架上。|Sách xếp theo loại trên giá.
+消防队很快扑灭了大火。|Đội phòng cháy nhanh chóng dập tắt đám cháy lớn.
+实验室里有很多精密仪器。|Phòng thí nghiệm có nhiều thiết bị tinh vi.
+离开前请关闭电源。|Trước khi rời đi xin tắt nguồn điện.
+他的话被证实是真的。|Lời anh ấy được chứng thực là thật.
+结果比预期的好。|Kết quả tốt hơn dự kiến.
+上述问题需要尽快解决。|Những vấn đề kể trên cần giải quyết sớm.
+这是一个典型的例子。|Đây là một ví dụ điển hình.
+在这种情形下，只能等待。|Trong tình huống này chỉ có thể chờ.
+请注意以下事项。|Xin chú ý các việc sau đây.
+他详细叙述了事情的经过。|Anh ấy thuật lại chi tiết diễn biến sự việc.
+这只是一个假设。|Đây chỉ là một giả thiết.
+他们正在寻求解决办法。|Họ đang tìm kiếm cách giải quyết.
+信任是合作的前提。|Tin tưởng là tiền đề của hợp tác.
+老师用真实案例讲解法律。|Thầy giảng giải pháp luật bằng vụ việc thực tế.
+回顾过去，我没有遗憾。|Nhìn lại quá khứ, tôi không hối tiếc.
+这是一个重要的决策。|Đây là một quyết sách quan trọng.
+作者用了夸张的手法。|Tác giả dùng thủ pháp khoa trương.
+没有人知道他的动机。|Không ai biết động cơ của anh ta.
+你怎么看待这个问题？|Bạn nhìn nhận vấn đề này thế nào?
+在正式场合要穿西装。|Trường hợp trang trọng phải mặc vest.
+这件事影响到生活的各个层面。|Việc này ảnh hưởng đến mọi phương diện cuộc sống.
+他们占有大量的土地。|Họ chiếm hữu nhiều đất đai.
+遇到问题要保持理性。|Gặp vấn đề phải giữ lý tính.
+手机能识别人脸。|Điện thoại có thể nhận dạng khuôn mặt.
+你能区分这两个声调吗？|Bạn phân biệt được hai thanh điệu này không?
+这是我们今年的研究课题。|Đây là đề tài nghiên cứu năm nay của chúng tôi.
+公司调整了销售策略。|Công ty điều chỉnh sách lược bán hàng.
+人人都要排队，你也不例外。|Ai cũng phải xếp hàng, bạn cũng không ngoại lệ.
+他不顾危险跳进水里救人。|Anh ấy bất chấp nguy hiểm nhảy xuống nước cứu người.
+坚定的信念让他成功了。|Niềm tin kiên định khiến anh ấy thành công.
+失败以后要学会反思。|Sau thất bại phải học cách tự nhìn lại.
+他得了第一，为此全家都很高兴。|Cậu ấy đứng nhất, vì việc này cả nhà đều vui.
+这幅画太抽象了，我看不懂。|Bức tranh này trừu tượng quá, tôi xem không hiểu.
+员工每年都要参加考核。|Nhân viên mỗi năm đều phải dự sát hạch.
+这次活动是她策划的。|Hoạt động này do cô ấy lên kế hoạch.
+你误解了我的意思。|Bạn hiểu sai ý tôi rồi.
+这只是我的推测。|Đây chỉ là suy đoán của tôi.
+事情没有我设想的那么简单。|Việc không đơn giản như tôi hình dung.
+湖水平静，犹如一面镜子。|Mặt hồ phẳng lặng như là tấm gương.
+他写文章的思路很清楚。|Mạch suy nghĩ khi viết của anh ấy rất rõ.
+这个游戏可以开发孩子的智力。|Trò chơi này phát triển trí lực của trẻ.
+不进则退。|Không tiến thì ắt lùi.|则
+我原本打算坐火车去。|Tôi vốn định đi tàu hỏa.
+我从未见过这么美的海岸。|Tôi chưa từng thấy bờ biển đẹp thế này.
+这个问题极为复杂。|Vấn đề này vô cùng phức tạp.
+我们一同度过了童年。|Chúng tôi cùng nhau trải qua tuổi thơ.
+这无疑是最好的选择。|Đây không nghi ngờ gì là lựa chọn tốt nhất.
+我跟你一道去吧。|Tôi đi cùng với bạn nhé.|一道
+他不止一次迟到了。|Anh ấy không chỉ một lần đi muộn.
+这和他先前说的不一样。|Cái này khác với điều anh ấy nói trước đây.
+这里原先是一片农田。|Chỗ này trước kia là một cánh đồng.
+十年后，他仍旧住在那里。|Mười năm sau anh ấy vẫn cứ sống ở đó.
+当下最重要的是救人。|Lúc này quan trọng nhất là cứu người.
+店里的商品一律八折。|Hàng trong tiệm nhất loạt giảm hai mươi phần trăm.
+没有你的帮助可不成。|Không có bạn giúp thì không xong đâu.
+我差点儿上当。|Tôi suýt nữa mắc lừa.
+城里处处都能看到鲜花。|Trong thành phố đâu đâu cũng thấy hoa tươi.|处处
+这件事日后再谈吧。|Chuyện này ngày sau hẵng bàn.
+这些树种得很均匀。|Những cái cây này trồng rất đều đặn.
+弟弟偷偷吃了我的蛋糕。|Em trai lén lút ăn bánh của tôi.
+看到这个景象，他激动不已。|Thấy cảnh này anh ấy xúc động không ngớt.
+他毫不犹豫地答应了。|Anh ấy đồng ý không chút do dự.
+这是我特地为你准备的。|Đây là tôi đặc biệt chuẩn bị cho bạn.
+适度运动对身体好。|Vận động vừa mức tốt cho cơ thể.
+我到的时候，他恰好也到了。|Lúc tôi đến, vừa khéo anh ấy cũng tới.
+地球的两极非常冷。|Hai cực của trái đất rất lạnh.
+这恰恰是问题所在。|Đây chính là chỗ có vấn đề.
+春天，遍地都是野花。|Mùa xuân, hoa dại nở khắp nơi.
+语法是学习中的难点。|Ngữ pháp là điểm khó khi học.
+他匆匆吃完饭就走了。|Anh ấy vội vã ăn xong rồi đi.
+科技在飞速发展。|Khoa học kỹ thuật phát triển nhanh như bay.
+生命有时很脆弱。|Sinh mệnh đôi khi rất mong manh.
+他个子中等，不高也不矮。|Anh ấy vóc người trung bình, không cao không thấp.
+认真是他一贯的态度。|Nghiêm túc là thái độ nhất quán của anh ấy.
+我不曾去过那个地方。|Tôi chưa từng đến nơi đó.
+他对自己信心十足。|Anh ấy đầy đủ tự tin vào mình.
+村里人的生活越来越富裕。|Cuộc sống người làng ngày càng giàu có.
+这个盒子做得很精致。|Cái hộp này làm rất tinh xảo.
+他抵抗不住美食的诱惑。|Anh ấy không chống cự nổi sức quyến rũ của món ngon.
+这种茶是当地特产。|Loại trà này là đặc sản địa phương.|特产
+今天特冷，多穿点儿。|Hôm nay đặc biệt lạnh, mặc thêm vào.|特
+护士的照顾非常细致。|Sự chăm sóc của y tá rất tỉ mỉ.
+狼很少攻击自己的同类。|Sói hiếm khi tấn công đồng loại.
+这种款式已经过时了。|Kiểu dáng này đã lỗi thời.
+英语是他的薄弱科目。|Tiếng Anh là môn yếu kém của cậu ấy.
+他再三向我道歉。|Anh ấy nhiều lần xin lỗi tôi.
+同学们用上了崭新的电脑。|Các bạn học được dùng máy tính mới tinh.
+礼物的包装十分精美。|Bao bì món quà đẹp tinh xảo.
+唱歌是她的特长。|Hát là sở trường đặc biệt của cô ấy.
+她特别喜欢古代诗词。|Cô ấy đặc biệt thích thơ ca cổ.
+他的画画技术很高超。|Kỹ thuật vẽ của anh ấy rất cao siêu.
+这是今年的新款手机。|Đây là mẫu mới điện thoại năm nay.
+桌上摆着三样菜。|Trên bàn bày ba kiểu món.|样
+这些粮食足够吃一年，数量很足。|Chỗ lương thực này đủ ăn một năm, số lượng rất đủ.|足
+奶奶长寿的秘密是爱笑。|Bí quyết trường thọ của bà là hay cười.
+手机支付非常便捷。|Thanh toán bằng điện thoại rất nhanh và tiện.
+坐高铁既快捷又舒适。|Đi tàu cao tốc vừa nhanh gọn vừa dễ chịu.
+商店不能向未成年人卖酒。|Cửa hàng không được bán rượu cho người vị thành niên.
+他身体强壮，很少生病。|Anh ấy cơ thể cường tráng, hiếm khi ốm.
+这部小说的场面很宏大。|Cảnh tượng trong tiểu thuyết này rất hoành tráng.
+这枚戒指是纯金的。|Chiếc nhẫn này bằng vàng nguyên chất.|纯
+这条山路很险，要小心。|Đường núi này rất hiểm, phải cẩn thận.|险
+他是个好学的学生。|Cậu ấy là học sinh ham học.
+这本书的内容很枯燥。|Nội dung cuốn sách này rất khô khan.
+自己做错了，不要赖别人。|Mình làm sai thì đừng đổ lỗi cho người khác.|赖
+想学好外语，就要下功夫。|Muốn giỏi ngoại ngữ phải bỏ công sức.
+这支铅笔很尖。|Cây bút chì này rất nhọn.|尖
+我好容易才找到这家店。|Tôi khó khăn lắm mới tìm được quán này.
+政府关心百姓的衣食住行。|Chính phủ quan tâm chuyện ăn mặc ở đi lại của dân.
+这种苹果又甜又脆。|Loại táo này vừa ngọt vừa giòn.|脆
+唱歌可以释放压力。|Hát có thể giải phóng áp lực.
+这次失败对他打击很大。|Thất bại lần này là đả kích lớn với anh ấy.
+新手机下个月上市。|Điện thoại mới tháng sau đưa ra thị trường.
+这条路因为施工封闭了。|Đường này bị phong tỏa vì thi công.
+大雪覆盖了整个城市。|Tuyết lớn bao phủ cả thành phố.
+他终于摆脱了贫困。|Cuối cùng anh ấy đã thoát khỏi nghèo khó.
+射击需要集中注意力。|Bắn súng cần tập trung chú ý.
+四根柱子支撑着屋顶。|Bốn cây cột chống đỡ mái nhà.
+他持有这家公司的股票。|Anh ấy nắm giữ cổ phiếu công ty này.
+请把文件压缩后再发给我。|Hãy nén tài liệu rồi gửi cho tôi.
+工厂引入了先进设备。|Nhà máy đưa vào thiết bị tiên tiến.
+记者正在采集资料。|Phóng viên đang thu thập tư liệu.
+这座旧楼下个月拆除。|Tòa nhà cũ này tháng sau dỡ bỏ.
+他开启了人生的新阶段。|Anh ấy mở ra giai đoạn mới của cuộc đời.
+可以从花中提取香味。|Có thể rút ra mùi thơm từ hoa.
+他迫切需要一份工作。|Anh ấy bức thiết cần một công việc.
+春节是法定假日。|Tết là ngày nghỉ theo luật định.
+她转身离开了。|Cô ấy quay người rời đi.
+孩子们坐在旋转木马上。|Bọn trẻ ngồi trên ngựa gỗ xoay tròn.
+报名截止到本周五。|Đăng ký hết hạn vào thứ sáu tuần này.
+他在第一轮比赛中就被淘汰了。|Anh ấy bị loại ngay vòng đấu đầu tiên.
+这种药要饭后服用。|Thuốc này phải uống sau bữa ăn.
+他每天早上跑三圈。|Sáng nào anh ấy cũng chạy ba vòng.|圈
+中国队夺取了金牌。|Đội Trung Quốc đoạt huy chương vàng.
+他故意躲避我的目光。|Anh ấy cố ý né tránh ánh mắt tôi.
+我们可以借鉴别人的经验。|Ta có thể học hỏi kinh nghiệm người khác.
+他出生在一个小镇。|Anh ấy sinh ra ở một thị trấn nhỏ.|镇
+风车慢慢地转动。|Cối xay gió từ từ xoay.
+这部电视剧很贴近生活。|Phim này rất gần gũi cuộc sống.
+我可以搭你的车吗？|Tôi đi nhờ xe bạn được không?|搭
+不要随便砍树。|Đừng tùy tiện chặt cây.|砍
+他拖着一个大箱子。|Anh ấy kéo một cái va li lớn.|拖
+看到行人，司机赶紧刹车。|Thấy người đi bộ, tài xế vội phanh xe.
+博物馆里有一把古剑。|Bảo tàng có một thanh kiếm cổ.|剑
+我的手指被针扎了一下。|Ngón tay tôi bị kim đâm một cái.|扎
+书架上的书摆放得很整齐。|Sách trên giá bày biện rất ngay ngắn.
+这所学校管得很严。|Trường này quản rất nghiêm.|严
+他把衣服塞进包里。|Anh ấy nhét quần áo vào túi.|塞
+闭上眼睛休息一会儿。|Nhắm mắt nghỉ một lát đi.|闭
+用胶水把照片粘贴在本子上。|Dùng keo dán dán ảnh vào sổ.|胶水,粘贴
+迟到一次扣五十块钱。|Đi muộn một lần trừ năm mươi tệ.|扣
+她披着一条围巾。|Cô ấy khoác một chiếc khăn.|披
+妈妈牵着孩子的手。|Mẹ dắt tay con.|牵
+小狗高兴地向我扑过来。|Chú chó vui mừng lao vào tôi.|扑
+汤里再撒点儿盐。|Rắc thêm chút muối vào canh.|撒
+农民在田里割麦子。|Nông dân gặt lúa mì ngoài ruộng.|割
+房顶上吊着一盏灯。|Trên trần treo một ngọn đèn.|吊
+请用筷子夹菜。|Hãy gắp thức ăn bằng đũa.|夹
+小狗把骨头埋在树下。|Chú chó chôn khúc xương dưới gốc cây.|埋
+我要十串羊肉。|Cho tôi mười xiên thịt cừu.|串
+他侧着身子睡觉。|Anh ấy nằm nghiêng ngủ.|侧
+他从坏人手里夺下了刀。|Anh ấy đoạt con dao từ tay kẻ xấu.|夺
+她捧着一束鲜花走来。|Cô ấy bưng một bó hoa tươi đi tới.|捧
+他累得眼睛都睁不开了。|Anh ấy mệt đến mức mở mắt không nổi.|睁
+猫会捉老鼠。|Mèo biết bắt chuột.|捉
+别拦我，我一定要去。|Đừng ngăn tôi, tôi nhất định phải đi.|拦
+路边有一条小沟。|Bên đường có một cái mương nhỏ.|沟
+他把球抛给了我。|Anh ấy ném quả bóng cho tôi.|抛
+糖化了，粘在手上。|Kẹo chảy, dính vào tay.|粘
+渔民在海上捕鱼。|Ngư dân bắt cá trên biển.|捕
+他扭了一下水龙头，水就停了。|Anh ấy vặn vòi nước, nước liền ngừng.|扭
+他们全家移民到了加拿大。|Cả nhà họ di cư sang Canada.
+城市规划要考虑未来。|Quy hoạch thành phố phải tính đến tương lai.
+学校发动学生参加植树活动。|Trường phát động học sinh trồng cây.
+他想转移话题。|Anh ấy muốn chuyển dời chủ đề.
+科学家取得了重大突破。|Các nhà khoa học đạt được đột phá lớn.
+两家公司决定合并。|Hai công ty quyết định sáp nhập.
+运动可以消除疲劳。|Vận động có thể loại bỏ mệt mỏi.
+地震后，人们重建了家园。|Sau động đất, mọi người xây lại quê nhà.
+我们要强化安全管理。|Ta phải tăng cường quản lý an toàn.
+眼前呈现出一片美丽的景色。|Trước mắt hiện ra một cảnh sắc tuyệt đẹp.
+他有乱花钱的倾向。|Anh ấy có khuynh hướng tiêu tiền bừa bãi.
+保险公司赔偿了他的损失。|Công ty bảo hiểm đền bù thiệt hại cho anh ấy.
+这个传统延续了几百年。|Truyền thống này tiếp nối mấy trăm năm.
+这条路一直延伸到海边。|Con đường này kéo dài ra tận biển.
+公司的业务扩展到了海外。|Nghiệp vụ công ty mở rộng ra nước ngoài.
+警方排除了自杀的可能。|Cảnh sát loại trừ khả năng tự sát.
+双方达成了初步协议。|Hai bên đạt được thỏa thuận bước đầu.
+广告的效应很明显。|Hiệu ứng của quảng cáo rất rõ.
+这种货币已经不流通了。|Loại tiền này đã không còn lưu thông.
+空调能调节室内温度。|Điều hòa điều tiết được nhiệt độ trong phòng.
+请先启动电脑。|Xin khởi động máy tính trước.
+这个软件可以把语音转换成文字。|Phần mềm này chuyển đổi giọng nói thành chữ.
+充足的营养有助于孩子发育。|Dinh dưỡng đủ giúp trẻ phát triển, lớn lên.|发育
+当今社会竞争激烈。|Xã hội hiện nay cạnh tranh gay gắt.
+我们要优化服务流程。|Ta phải tối ưu hóa quy trình phục vụ.
+他们想打造一个新品牌。|Họ muốn xây dựng một thương hiệu mới.
+这个地区遭受了严重的水灾。|Vùng này chịu trận lũ lụt nghiêm trọng.
+政府推行垃圾分类。|Chính phủ phổ biến phân loại rác.
+法律对每个人都有约束力。|Pháp luật có sức ràng buộc với mọi người.
+系统会自动生成密码。|Hệ thống sẽ tự động tạo ra mật khẩu.
+医院简化了看病的手续。|Bệnh viện đơn giản hóa thủ tục khám bệnh.
+这条裤子有弹性，很舒服。|Cái quần này có tính đàn hồi, rất thoải mái.
+战争加剧了粮食危机。|Chiến tranh làm khủng hoảng lương thực trầm trọng thêm.
+这套房子昨天成交了。|Căn nhà này hôm qua đã chốt giao dịch.
+公司给加班的员工一些补偿。|Công ty bù đắp cho nhân viên tăng ca.
+会上大家民主讨论。|Trong cuộc họp mọi người thảo luận dân chủ.
+手机带来了一场生活革命。|Điện thoại mang đến một cuộc cách mạng đời sống.
+敌人放下了武器。|Quân địch hạ vũ khí xuống.
+军队到灾区救援群众。|Quân đội đến vùng thiên tai cứu viện người dân.
+官方还没有公布结果。|Phía chính thức vẫn chưa công bố kết quả.
+两国边境发生了冲突。|Biên giới hai nước xảy ra xung đột.
+他在部队当了五年兵。|Anh ấy đi lính năm năm trong bộ đội.|部队,兵
+他每天要处理很多事务。|Mỗi ngày anh ấy phải xử lý nhiều công việc.
+全班投票选出了班长。|Cả lớp bỏ phiếu bầu lớp trưởng.
+正义终将战胜邪恶。|Chính nghĩa cuối cùng sẽ thắng cái ác.
+暴力不能解决问题。|Bạo lực không giải quyết được vấn đề.
+他们突然受到了攻击。|Họ đột nhiên bị tấn công.
+那个杀人的坏人被抓住了。|Kẻ xấu giết người đó đã bị bắt.|杀
+做错事就要受到惩罚。|Làm sai thì phải chịu trừng phạt.
+他在公安局工作。|Anh ấy làm ở sở công an.
+他的举动让大家很吃惊。|Hành động của anh ấy khiến mọi người kinh ngạc.
+皇帝听取了大臣的意见。|Hoàng đế lắng nghe ý kiến đại thần.
+农村缺少年轻劳动力。|Nông thôn thiếu sức lao động trẻ.
+他热心公益活动。|Anh ấy nhiệt tình với hoạt động công ích.
+他爷爷当过官。|Ông nội anh ấy từng làm quan chức.|官
+警察身上带着枪。|Cảnh sát mang súng trên người.|枪
+我完全赞同你的看法。|Tôi hoàn toàn tán đồng cách nhìn của bạn.
+专家们在探讨环境问题。|Các chuyên gia đang thảo luận nghiên cứu vấn đề môi trường.|探讨
+他用好茶招待客人。|Anh ấy chiêu đãi khách bằng trà ngon.
+超速驾驶会受到处罚。|Lái quá tốc độ sẽ bị xử phạt.
+考试时不许说话。|Khi thi không được phép nói chuyện.
+要减少汽车尾气排放。|Phải giảm xả thải khí của ô tô.
+大雪阻碍了交通。|Tuyết lớn cản trở giao thông.
+这只是辅助工具。|Đây chỉ là công cụ phụ trợ.
+这件事暴露了管理上的问题。|Việc này phơi bày vấn đề quản lý.
+他率先完成了任务。|Anh ấy đi đầu hoàn thành nhiệm vụ.
+老师善于调动学生的积极性。|Thầy giỏi huy động tính tích cực của học sinh.
+姐姐每天辅导我做作业。|Chị ngày nào cũng phụ đạo tôi làm bài.
+电影还原了当时的场景。|Phim khôi phục nguyên trạng bối cảnh lúc đó.
+他搜集了很多老照片。|Anh ấy sưu tầm nhiều ảnh cũ.
+这是一个名人访谈节目。|Đây là chương trình phỏng vấn trò chuyện với người nổi tiếng.
+他是公认的好老师。|Thầy là giáo viên giỏi được công nhận.
+双方要履行合同。|Hai bên phải thực hiện hợp đồng.
+法律赋予我们权利。|Pháp luật trao cho ta quyền lợi.
+他借助词典读完了这本书。|Nhờ vào từ điển, anh ấy đọc hết cuốn sách này.
+别在这儿妨碍别人工作。|Đừng ở đây cản trở người khác làm việc.
+志愿者正在救助受伤的小动物。|Tình nguyện viên đang cứu trợ động vật nhỏ bị thương.
+求你帮帮我吧。|Cầu xin bạn giúp tôi với.|求
+两座楼由一条走廊相连。|Hai tòa nhà liền nhau bằng một hành lang.
+他把一生奉献给了教育。|Ông dâng hiến cả đời cho giáo dục.
+加油站严禁吸烟。|Trạm xăng nghiêm cấm hút thuốc.
+这次大会由我们学校承办。|Đại hội lần này do trường tôi nhận tổ chức.
+邻居之间应该互助。|Hàng xóm nên giúp đỡ lẫn nhau.
+他是一个值得信赖的朋友。|Anh ấy là người bạn đáng tin cậy.
+导航的定位很精准。|Định vị của chỉ đường rất chuẩn xác.
+我们分工合作，很快就做完了。|Chúng tôi phân công hợp tác, làm xong rất nhanh.
+她学会了理财。|Cô ấy đã học được quản lý tài chính.
+山里有人在求救。|Trong núi có người đang kêu cứu.
+救命啊，有人掉进水里了！|Cứu mạng với, có người rơi xuống nước!
+抽烟害人害己。|Hút thuốc hại người hại mình.|害
+趁年轻多学点儿东西。|Nhân lúc còn trẻ học thêm chút gì đi.|趁
+他使劲推门，门还是不开。|Anh ấy ra sức đẩy, cửa vẫn không mở.
+他们上个月订婚了。|Tháng trước họ đã đính hôn.
+下雨了，快把伞撑开。|Mưa rồi, mau bật ô ra.|撑
+老师纠正了我的发音。|Thầy uốn nắn phát âm cho tôi.
+他们参加了国际博览会。|Họ tham gia hội chợ triển lãm quốc tế.
+请在三天内给我答复。|Hãy phúc đáp tôi trong ba ngày.
+他不愿透露自己的年龄。|Anh ấy không muốn tiết lộ tuổi mình.
+不要嘲笑别人的缺点。|Đừng chế giễu khuyết điểm người khác.
+她不太擅长交际。|Cô ấy không giỏi giao tế lắm.
+顾客的反馈非常重要。|Phản hồi của khách rất quan trọng.
+遇到麻烦可以向警察求助。|Gặp rắc rối có thể cầu cứu cảnh sát.
+北京曾被称作北平。|Bắc Kinh từng được gọi là Bắc Bình.
+她总是默默地帮助别人。|Cô ấy luôn lặng thầm giúp người khác.
+他负责解说足球比赛。|Anh ấy phụ trách bình luận bóng đá.
+你说得太夸张了。|Bạn nói khoa trương quá.
+老师们正在编写新教材。|Các thầy cô đang biên soạn giáo trình mới.
+通话时请小声一点儿。|Khi gọi điện xin nhỏ tiếng.
+汉语有四个声调。|Tiếng Hán có bốn thanh điệu.
+这种布易于清洗。|Loại vải này dễ giặt.
+请拨打我们的服务热线。|Xin gọi đường dây nóng phục vụ của chúng tôi.
+公司召开了产品研讨会。|Công ty mở hội thảo nghiên cứu sản phẩm.|研讨
+众所周知，地球是圆的。|Ai cũng biết trái đất hình tròn.
+这个故事给了我很大的启示。|Câu chuyện này cho tôi khải thị lớn.
+他乐于帮助别人。|Anh ấy sẵn lòng giúp người khác.
+阅览室里有各种报刊。|Phòng đọc có đủ loại báo và tạp chí.
+我在网上下单了一双鞋。|Tôi đặt đơn hàng một đôi giày trên mạng.
+请对着麦克风说话。|Hãy nói vào micro.
+两个系统终于对接成功。|Hai hệ thống cuối cùng kết nối thành công.
+开学前妈妈给我买了文具。|Trước khai giảng mẹ mua văn phòng phẩm cho tôi.
+“你好”有两个音节。|"Ni hao" có hai âm tiết.
+他负责婚礼的摄像。|Anh ấy phụ trách quay phim đám cưới.
+编辑正在修改稿件。|Biên tập đang sửa bản thảo.
+这片树林长得很密。|Khu rừng này cây mọc rất dày.|密
+请大声朗读课文。|Hãy đọc diễn cảm bài khóa thật to.
+老师夸他聪明。|Thầy khen cậu ấy thông minh.|夸
+得到夸奖，他高兴极了。|Được khen ngợi, cậu ấy vui lắm.
+奶奶常常自言自语。|Bà hay nói một mình.
+墙上贴着一张寻人启事。|Trên tường dán thông báo tìm người.|启事
+这块布有三尺长。|Tấm vải này dài ba thước.|尺
+现存的古城墙不多了。|Tường thành cổ hiện còn không nhiều.
+他每天上门推销保险。|Ngày nào anh ấy cũng đến tận nhà tiếp thị bảo hiểm.
+花园里散发着花香。|Khu vườn tỏa ra hương hoa.
+银行会收取一定的费用。|Ngân hàng sẽ thu một khoản phí nhất định.
+牛奶制品要放进冰箱。|Chế phẩm từ sữa phải cho vào tủ lạnh.
+医院的药品短缺。|Thuốc của bệnh viện bị thiếu hụt.
+他把书捐赠给了学校。|Anh ấy quyên tặng sách cho trường.
+这里的房价太高了。|Giá nhà ở đây cao quá.
+结果出乎大家的预料。|Kết quả ngoài dự liệu của mọi người.
+最近股市不太稳定。|Gần đây thị trường chứng khoán không ổn định lắm.
+周末我去拜访了老师。|Cuối tuần tôi đi thăm hỏi thầy giáo.
+他父亲年轻时经商。|Bố anh ấy hồi trẻ kinh doanh buôn bán.
+卡里的余额不多了。|Số dư trong thẻ không còn nhiều.
+这件商品的定价太高。|Định giá món hàng này quá cao.
+这本书在国内外都很畅销。|Cuốn sách này bán chạy cả trong và ngoài nước.
+妈妈去百货商店买衣服。|Mẹ đi cửa hàng bách hóa mua quần áo.
+我多带了一把备用钥匙。|Tôi mang thêm một chìa khóa dự phòng.
+请保管好您的财物。|Xin giữ kỹ tiền của của quý khách.
+这家店的东西又好又实惠。|Đồ tiệm này vừa tốt vừa phải chăng.
+今年有两百家公司参展。|Năm nay có hai trăm công ty tham gia triển lãm.
+我去银行给家里汇款。|Tôi ra ngân hàng chuyển tiền về nhà.
+这款鞋有现货，马上能发。|Mẫu giày này có hàng có sẵn, gửi được ngay.
+这位歌手在海内外都很有名。|Ca sĩ này nổi tiếng trong và ngoài nước.
+机场有免税商店。|Sân bay có cửa hàng miễn thuế.
+他从小养成了储蓄的习惯。|Anh ấy có thói quen gửi tiết kiệm từ nhỏ.
+早起对身体有很多益处。|Dậy sớm có nhiều ích lợi cho cơ thể.|益处
+他每月给父母汇一千块。|Mỗi tháng anh ấy chuyển cho bố mẹ một nghìn tệ.|汇
+行李太重，需要托运。|Hành lý nặng quá, phải ký gửi.
+外国游客购物可以退税。|Du khách nước ngoài mua sắm được hoàn thuế.
+大年初一，孩子们给长辈拜年。|Mùng một Tết, trẻ con chúc Tết người lớn.
+这张券可以换一杯咖啡。|Phiếu này đổi được một cốc cà phê.|券
+他靠炒股赚了一些钱。|Anh ấy kiếm chút tiền nhờ chơi chứng khoán.
+公司有五十名职员。|Công ty có năm mươi nhân viên.
+他跟同行交流经验。|Anh ấy trao đổi kinh nghiệm với người cùng nghề.
+学校今年招收两千名新生。|Trường năm nay tuyển nhận hai nghìn tân sinh viên.
+这座桥非常坚固。|Cây cầu này rất kiên cố.
+我们直接从厂家进货。|Chúng tôi lấy hàng trực tiếp từ nhà sản xuất.
+毕业生正忙着求职。|Sinh viên tốt nghiệp đang bận tìm việc.
+今晚轮到我值班。|Tối nay đến lượt tôi trực ban.
+这是一家自助餐厅。|Đây là nhà hàng tự phục vụ.|自助
+做一双皮鞋有很多道工序。|Làm một đôi giày da có nhiều công đoạn.
+这把椅子做得很牢。|Cái ghế này đóng rất chắc.|牢
+城市里有很多外来人口。|Thành phố có nhiều dân cư ngoại lai.
+光纤传输数据非常快。|Cáp quang truyền tải dữ liệu rất nhanh.
+这部电影塑造了一个英雄形象。|Bộ phim xây dựng một hình tượng anh hùng.
+蝴蝶的两只翅膀是对称的。|Hai cánh bướm đối xứng nhau.
+很多年轻人喜欢日本动漫。|Nhiều người trẻ thích hoạt hình và truyện tranh Nhật.
+电梯出了故障。|Thang máy bị trục trặc.
+这个产品的设计有缺陷。|Thiết kế sản phẩm này có khiếm khuyết.
+流星在瞬间消失了。|Sao băng biến mất trong chớp mắt.
+请扫描桌上的二维码。|Xin quét mã QR trên bàn.
+这台设备能监测空气质量。|Thiết bị này giám sát đo lường chất lượng không khí.
+请打开浏览器，输入网址。|Hãy mở trình duyệt, nhập địa chỉ web.
+这种灯泡很节能。|Loại bóng đèn này rất tiết kiệm năng lượng.
+这种茶的产地是福建。|Nơi sản xuất loại trà này là Phúc Kiến.
+他对天文很感兴趣。|Anh ấy rất hứng thú với thiên văn.
+这套西装是定制的。|Bộ vest này là hàng đặt làm riêng.
+灯的开关在门旁边。|Công tắc đèn ở cạnh cửa.
+这是一本儿童科普书。|Đây là sách phổ biến khoa học cho trẻ em.
+手机没有联网，发不了消息。|Điện thoại không kết nối mạng, không gửi được tin.
+请把文档发到我的邮箱。|Hãy gửi tài liệu vào hộp thư của tôi.
+空闲的时候我喜欢听音乐。|Lúc rảnh rỗi tôi thích nghe nhạc.
+公司要从一百份简历中筛选五个人。|Công ty phải sàng lọc năm người từ một trăm hồ sơ.
+这里的水流很急。|Dòng nước ở đây rất xiết.
+高山上氧气少。|Trên núi cao ít khí oxy.
+他被一家大公司录用了。|Anh ấy được một công ty lớn nhận vào làm.
+塑料袋的用处很多。|Túi ni lông có nhiều chỗ dùng.
+这个地区重点发展高新技术产业。|Vùng này tập trung phát triển ngành công nghệ cao và mới.|高新技术
+图书馆正在进行数字化。|Thư viện đang tiến hành số hóa.
+很晚了，我要下线睡觉了。|Muộn rồi, tôi thoát mạng đi ngủ đây.
+她的工作是模特儿。|Công việc của cô ấy là người mẫu.
+锅里冒着热气。|Trong nồi bốc lên hơi nóng.|冒
+他爱看科幻小说。|Anh ấy thích đọc tiểu thuyết khoa học viễn tưởng.
+沙滩上留下了一串脚印。|Trên bãi cát để lại một chuỗi dấu chân.
+用胶带把盒子封好。|Dùng băng dính dán hộp lại.
+植物能吸收二氧化碳。|Thực vật hấp thu được khí CO2.
+港口里停着一艘大船。|Trong cảng đậu một chiếc tàu lớn.|艘
+他拿起话筒唱起歌来。|Anh ấy cầm micro lên hát.
+爷爷种了一辈子地。|Ông làm ruộng cả đời.|种地
+新媒体改变了人们的阅读习惯。|Truyền thông mới thay đổi thói quen đọc của mọi người.
+训练已经有了成效。|Việc huấn luyện đã có hiệu quả.
+做练习可以巩固知识。|Làm bài tập giúp củng cố kiến thức.
+他做事很专注。|Anh ấy làm việc rất chuyên chú.
+这篇文章的开头很精彩。|Phần mở đầu bài này rất hay.
+请把这张照片放大。|Hãy phóng to tấm ảnh này.
+运输时不要损坏货物。|Khi vận chuyển đừng làm hỏng hàng.
+他开创了一个新的时代。|Ông đã mở ra một thời đại mới.
+她抑制不住自己的眼泪。|Cô ấy không kiềm chế được nước mắt.
+这个办法有它的局限。|Cách này có hạn chế của nó.
+可以添加您的微信吗？|Tôi thêm WeChat của bạn được không?|添加
+我们轮流打扫房间。|Chúng tôi luân phiên dọn phòng.
+金钱弥补不了失去的时间。|Tiền không bù đắp được thời gian đã mất.
+比赛因为下雨延期了。|Trận đấu bị hoãn vì mưa.
+他接连赢了三场比赛。|Anh ấy liên tiếp thắng ba trận.
+这一带人口很密集。|Khu này dân cư rất dày đặc.
+这个优惠只限于会员。|Ưu đãi này chỉ giới hạn ở hội viên.
+别再拖延了，今天就做完。|Đừng trì hoãn nữa, hôm nay làm xong đi.
+没有什么能阻挡我们前进。|Không gì ngăn cản được ta tiến lên.
+路上堵车，耽误了时间。|Đường tắc làm chậm trễ thời gian.
+这部电影是由小说改编的。|Phim này cải biên từ tiểu thuyết.
+雨势渐渐减弱了。|Cơn mưa dần yếu đi.
+近年来涌现出很多优秀青年。|Những năm gần đây ùn ùn xuất hiện nhiều thanh niên ưu tú.
+遇到突发情况要冷静。|Gặp tình huống đột xuất phải bình tĩnh.
+他上个星期突然发病了。|Tuần trước anh ấy đột nhiên phát bệnh.
+往后的日子会越来越好。|Những ngày về sau sẽ ngày càng tốt.
+空调可以定时关闭。|Điều hòa có thể hẹn giờ tắt.
+她穿红色显年轻。|Cô ấy mặc màu đỏ trông trẻ hơn.|显
+每人限买两张票。|Mỗi người giới hạn mua hai vé.|限
+听音乐是减压的好办法。|Nghe nhạc là cách giảm áp lực hay.
+工资倍增，他高兴极了。|Lương tăng gấp bội, anh ấy vui lắm.
+气球突然爆了。|Quả bóng bay đột nhiên nổ.|爆
+员工上班要先打卡。|Nhân viên đi làm phải chấm công trước.
+风一吹，蜡烛就灭了。|Gió vừa thổi, nến đã tắt.|灭
+按摩能让人放松。|Mát xa giúp người ta thư giãn.
+如果感到不适，请马上看医生。|Nếu thấy khó chịu trong người, hãy đi khám ngay.
+难民们忍受着饥饿和寒冷。|Người tị nạn chịu đựng đói khát và giá rét.
+长时间看手机会影响视力。|Xem điện thoại lâu ảnh hưởng thị lực.
+他的手臂受伤了。|Cánh tay anh ấy bị thương.
+爷爷的血压有点儿高。|Huyết áp của ông hơi cao.
+门口安装了摄像头。|Cửa ra vào lắp camera.
+她的眉毛又细又长。|Lông mày cô ấy vừa mảnh vừa dài.
+护士教我们急救知识。|Y tá dạy chúng tôi kiến thức cấp cứu.
+他一口气喝完了一瓶水。|Anh ấy uống cạn chai nước trong một hơi.
+运动时面部要注意防晒。|Khi vận động phải chú ý chống nắng phần mặt.
+这盒牛奶已经变质了。|Hộp sữa này đã biến chất rồi.
+打疫苗能预防传染病。|Tiêm vắc xin phòng được bệnh truyền nhiễm.
+新教学楼既实用又美观。|Tòa nhà học mới vừa thực dụng vừa đẹp mắt.
+不要随地吐痰。|Đừng khạc nhổ bừa bãi.|吐
+他晕车，吐了一路。|Anh ấy say xe, nôn suốt dọc đường.|吐|吐=tù
+医生听了听他的胸。|Bác sĩ nghe ngực anh ấy.|胸
+每天刷牙可以保持口腔健康。|Đánh răng mỗi ngày giữ khoang miệng khỏe mạnh.
+青春期的孩子情绪变化大。|Trẻ tuổi dậy thì cảm xúc thay đổi nhiều.
+他的喉咙发炎了。|Cổ họng anh ấy bị viêm.
+孩子发烧了，妈妈带他去看儿科。|Con sốt, mẹ đưa đi khám khoa nhi.
+抽烟对肺不好。|Hút thuốc không tốt cho phổi.|肺
+蚊子咬的地方很痒。|Chỗ muỗi đốt rất ngứa.|痒
+他患有心脏病。|Anh ấy mắc bệnh tim.|患
+这种药可以治疗炎症。|Thuốc này trị được chứng viêm.
+喝酒太多会伤肝。|Uống rượu nhiều sẽ hại gan.|肝
+他的脚肿得穿不上鞋。|Chân anh ấy sưng đến mức không xỏ được giày.|肿
+总是低头看手机，颈椎容易出问题。|Cứ cúi đầu xem điện thoại, đốt sống cổ dễ có vấn đề.
+孩子们盼望着过年。|Bọn trẻ trông mong Tết đến.
+父母为他的健康担忧。|Cha mẹ lo âu cho sức khỏe của anh ấy.
+这是一个很有趣味的游戏。|Đây là một trò chơi rất thú vị.|趣味
+老师对他的努力十分赞赏。|Thầy rất tán thưởng nỗ lực của cậu ấy.
+你别为难他了。|Bạn đừng làm khó xử anh ấy nữa.|为难
+去看长城是我的心愿。|Đi xem Trường Thành là tâm nguyện của tôi.
+她受了委屈，一个人哭了。|Cô ấy chịu oan ức, khóc một mình.
+看到孩子生病，妈妈很心疼。|Thấy con ốm, mẹ rất xót xa.
+天气太热，我没有胃口。|Trời nóng quá, tôi không có khẩu vị ăn uống.
+哇，这里真漂亮！|Oa, ở đây đẹp thật!
+请接受我最美好的祝愿。|Xin nhận lời chúc tốt đẹp nhất của tôi.
+他正为找工作发愁。|Anh ấy đang lo rầu chuyện tìm việc.
+红色在中国代表吉祥。|Màu đỏ ở Trung Quốc tượng trưng cho cát tường.
+生病时没有食欲。|Lúc ốm không có cảm giác thèm ăn.
+别把两种药混在一起。|Đừng trộn hai loại thuốc với nhau.|混
+看到账单，他大吃一惊。|Thấy hóa đơn, anh ấy giật nảy mình.
+他很会逗孩子笑。|Anh ấy rất biết trêu cho trẻ cười.|逗
+她嫌房间太小。|Cô ấy chê phòng quá nhỏ.|嫌
+嘿，你要去哪儿？|Này, cậu đi đâu đấy?|嘿
+别愁了，总会有办法的。|Đừng lo nữa, rồi sẽ có cách.|愁
+经过专家鉴定，这幅画是真的。|Qua chuyên gia giám định, bức tranh này là thật.
+别猜测了，直接问他吧。|Đừng suy đoán nữa, hỏi thẳng anh ấy đi.
+请记下会议的要点。|Hãy ghi lại điểm chính của cuộc họp.
+这只是常规检查，别担心。|Đây chỉ là kiểm tra thông thường, đừng lo.
+明天下雨的概率很高。|Xác suất mưa ngày mai rất cao.
+他被评选为最佳员工。|Anh ấy được bình chọn là nhân viên xuất sắc nhất.
+保护孩子是母亲的本能。|Bảo vệ con là bản năng của người mẹ.
+教练正在选拔新队员。|Huấn luyện viên đang tuyển chọn đội viên mới.
+不能只用金钱衡量成功。|Không thể chỉ dùng tiền để đo thành công.
+请谈谈你的感想。|Hãy nói về cảm tưởng của bạn.
+老师耐心地解答了我的问题。|Thầy kiên nhẫn giải đáp câu hỏi của tôi.
+这件事看似简单，其实很难。|Việc này trông có vẻ đơn giản, thật ra rất khó.
+春天万物生长。|Mùa xuân vạn vật sinh sôi.
+这个硬盘可以存储很多照片。|Ổ cứng này lưu trữ được nhiều ảnh.
+他用了一个很恰当的比喻。|Anh ấy dùng một ví von rất thỏa đáng.
+在我心目中，她是最好的老师。|Trong lòng tôi, cô là giáo viên tốt nhất.
+经理采纳了我的建议。|Giám đốc tiếp nhận đề nghị của tôi.
+他一脸疑惑地看着我。|Anh ấy nhìn tôi với vẻ mặt nghi hoặc.
+她对他很有好感。|Cô ấy rất có thiện cảm với anh ấy.
+这家公司很看重经验。|Công ty này rất coi trọng kinh nghiệm.
+你瞧，那边有彩虹！|Nhìn kìa, đằng kia có cầu vồng!|瞧
+自律的人更容易成功。|Người kỷ luật bản thân dễ thành công hơn.
+巴西是南美洲最大的国家。|Brazil là nước lớn nhất Nam Mỹ.
+这件衣服的材质很好。|Chất liệu áo này rất tốt.
+他的孩子在国外念书。|Con anh ấy đi học ở nước ngoài.
+打个比方，时间就像流水。|Lấy ví dụ, thời gian giống như nước chảy.
+她看中了一条裙子。|Cô ấy nhắm trúng một chiếc váy.
+这家店卖家居用品。|Tiệm này bán đồ dùng trong nhà.
+大伙儿都来帮忙了。|Mọi người đều đến giúp.
+他得了肺炎，住院了。|Anh ấy bị viêm phổi, phải nằm viện.
+地上有很多蚂蚁。|Dưới đất có nhiều con kiến.
+我们住在一家安静的民宿。|Chúng tôi ở một nhà nghỉ homestay yên tĩnh.
+加拿大在北美洲。|Canada ở Bắc Mỹ.
+澳大利亚位于大洋洲。|Úc nằm ở châu Đại Dương.
+妈妈怀里抱着孩子。|Mẹ ôm con trong lòng.|怀
+我外甥今年五岁。|Cháu trai tôi năm nay năm tuổi.
+天太热，小心中暑。|Trời nóng quá, coi chừng say nắng.
+他忙得顾不上吃饭。|Anh ấy bận đến mức không chú ý được chuyện ăn.|顾
+这本书介绍了生活的方方面面。|Cuốn sách này giới thiệu mọi mặt của cuộc sống.
+南极洲生活着很多企鹅。|Châu Nam Cực có nhiều chim cánh cụt sinh sống.
+元宵节要吃元宵。|Rằm tháng Giêng phải ăn bánh trôi.|元宵
+她多才多艺，会唱歌也会画画儿。|Cô ấy đa tài đa nghệ, biết hát cũng biết vẽ.
+他洗漱完就去上班了。|Anh ấy đánh răng rửa mặt xong là đi làm.
+吃饱了才有劲干活儿。|Ăn no mới có sức làm việc.
+问题本身并不难。|Bản thân nó, câu hỏi không hề khó.|本身
+他为何不来？|Vì sao anh ấy không đến?
+这里的物价较为便宜。|Giá cả ở đây tương đối rẻ.
+这次培训为期两周。|Đợt đào tạo này kéo dài trong hai tuần.
+房子虽小，却很温暖。|Nhà tuy nhỏ nhưng rất ấm áp.|虽
+船已经到岸了。|Con thuyền đã đến bờ.|岸
+大楼里要有消防设备。|Trong tòa nhà phải có thiết bị phòng cháy chữa cháy.|消防
+他对这件事毫不关心。|Anh ấy không chút nào quan tâm chuyện này.|毫不
+哇，好大的雪！|Oa, tuyết to quá!|哇

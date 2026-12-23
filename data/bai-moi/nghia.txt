@@ -321,3 +321,21 @@ zh|喝杯|hē bēi|uống một cốc
 zh|应少|yīng shǎo|nên ít
 zh|磨成|mó chéng|nghiền thành
 zh|前人栽树|qiánrén zāi shù|người trước trồng cây
+zh|这瓶|zhè píng|chai này
+zh|变绿|biàn lǜ|trở nên xanh
+zh|屋里|wūlǐ|trong nhà
+zh|销往|xiāo wǎng|bán đến
+zh|专做|zhuān zuò|chuyên làm
+zh|野果|yěguǒ|quả dại
+zh|剧中|jù zhōng|trong phim, trong vở kịch
+zh|星以|xīng yǐ|(ngôi) sao lấy
+zh|打过仗|dǎguo zhàng|từng đánh trận
+zh|这股|zhè gǔ|luồng này
+zh|古猿|gǔyuán|vượn cổ
+zh|这枚|zhè méi|chiếc này (vật nhỏ)
+zh|一盏灯|yì zhǎn dēng|một ngọn đèn
+zh|终将|zhōng jiāng|cuối cùng sẽ
+zh|害人害己|hài rén hài jǐ|hại người hại mình
+zh|寻人启事|xúnrén qǐshì|thông báo tìm người
+zh|雨势|yǔshì|thế mưa, cơn mưa
+zh|抹|mǒ|trát, bôi
