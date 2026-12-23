@@ -148,3 +148,238 @@
 限られた[かぎられた] 時間[じかん] の 中[なか] で 、 最善[さいぜん] を 尽くした[つくした] 。|Tôi đã làm hết sức trong thời gian có hạn.
 泣かず[なかず] に は いられない 話だった[はなしだった] 。|Đó là câu chuyện khiến tôi không thể không khóc.
 彼[かれ] の 英語[えいご] は 通訳[つうやく] が できる ほどだ 。|Tiếng Anh của anh ấy đến mức phiên dịch được.
+#4 Câu có ngữ pháp
+経験[けいけん] を 問わず[とわず] 、 応募[おうぼ] できます 。|Bất kể kinh nghiệm đều ứng tuyển được.
+謝らない[あやまらない] かぎり 、 許さない[ゆるさない] 。|Chừng nào chưa xin lỗi thì tôi chưa tha.
+事実[じじつ] に 基づい[もとづい] て 書かれた[かかれた] 小説です[しょうせつです] 。|Đây là tiểu thuyết viết dựa trên sự thật.
+会議[かいぎ] は 東京[とうきょう] に おい て 行われる[おこなわれる] 。|Hội nghị được tổ chức tại Tokyo.
+インターネット を 通じ[つうじ] て 彼[かれ] と 知り合った[しりあった] 。|Tôi quen anh ấy qua mạng internet.
+実話[じつわ] を もと に 映画[えいが] が 作られた[つくられた] 。|Bộ phim được làm dựa trên chuyện có thật.
+狭い[せまい] ながら も 、 楽しい[たのしい] 我が家[わがや] 。|Tuy chật nhưng là mái nhà vui vẻ.
+若者[わかもの] を 中心[ちゅうしん] に 人気[にんき] が ある 。|Được yêu thích chủ yếu ở giới trẻ.
+電話[でんわ] した ところ 、 留守だった[るすだった] 。|Tôi gọi điện thì thấy không có ai ở nhà.
+経験[けいけん] に 応じ[おうじ] て 給料[きゅうりょう] が 決まる[きまる] 。|Lương được quyết định tùy theo kinh nghiệm.
+好きだ[すきだ] から こそ 、 厳しく[きびしく] 言う[いう] のだ 。|Chính vì yêu quý nên tôi mới nói nghiêm khắc.
+予想[よそう] に 反し[はんし] て 、 試験[しけん] は 易しかった[やさしかった] 。|Trái với dự đoán, bài thi dễ.
+努力[どりょく] し て こそ 、 成功[せいこう] できる 。|Chỉ có nỗ lực mới thành công được.
+土地[とち] を めぐっ て 争い[あらそい] が 起きた[おきた] 。|Đã xảy ra tranh chấp xoay quanh đất đai.
+年齢[ねんれい] に かかわらず 、 参加[さんか] できます 。|Bất kể tuổi tác đều tham gia được.
+雨[あめ] に 加え[くわえ] て 、 風[かぜ] も 強く[つよく] なった 。|Thêm vào mưa, gió cũng mạnh lên.
+決まり[きまり] 次第[しだい] 、 ご 連絡[れんらく] します 。|Ngay khi có quyết định tôi sẽ liên lạc.
+家族[かぞく] と 相談[そうだん] した 上[うえ] で 、 決めます[きめます] 。|Tôi sẽ quyết định sau khi bàn với gia đình.
+約束[やくそく] した 以上[いじょう] は 、 守らなけれ[まもらなけれ] ば ならない 。|Một khi đã hứa thì phải giữ.
+忙しく[いそがしく] て 、 旅行[りょこう] どころで は ない 。|Bận quá, chẳng phải lúc để du lịch.
+#4 Câu với từ vựng
+お言葉[おことば] に 甘えて[あまえて] 、 いただきます 。|Vậy tôi xin nhận lòng tốt của bạn.
+予算[よさん] に 応じて[おうじて] 決めましょう[きめましょう] 。|Mình quyết định theo ngân sách nhé.
+笑わず[わらわず] に は いられなかった 。|Tôi không nhịn được cười.
+失敗[しっぱい] して も 、 やり直せばいい[やりなおせばいい] 。|Có thất bại thì làm lại là được.
+そんなに 自分[じぶん] を 責めないで[せめないで] 。|Đừng tự trách mình như vậy.
+お役[おやく] に 立てず[たてず] 、 申し訳[もうしわけ] ございません 。|Rất xin lỗi vì không giúp được anh chị.
+故郷[こきょう] が 恋しくて[こいしくて] たまらない 。|Tôi nhớ quê da diết.
+もう少し[もうすこし] 具体的[ぐたいてき] に 話してもらえます[はなしてもらえます] か 。|Bạn nói cụ thể hơn được không?
+やってみない こと に は 、 わかりません 。|Chưa thử thì chưa biết được.
+説明書[せつめいしょ] を 読まないで[よまないで] 組み立てた[くみたてた] 。|Tôi lắp ráp mà không đọc hướng dẫn.
+この 書類[しょるい] に 記入[きにゅう] してください 。|Hãy điền vào giấy tờ này.
+差し支えなければ[さしつかえなければ] 、 理由[りゆう] を 教えて[おしえて] いただけます か 。|Nếu không phiền, cho tôi biết lý do được không?
+いざ と なったら 、 手伝う[てつだう] よ 。|Khi cần thì tôi sẽ giúp.
+念[ねん] の ため 、 もう一度[もういちど] 確認[かくにん] させてください 。|Cho chắc, để tôi kiểm tra lại lần nữa.
+君[きみ] なら きっと できる よ 。|Là bạn thì chắc chắn làm được.
+焦らず[あせらず] に 、 一つ[ひとつ] ずつ やっていこう 。|Đừng vội, làm từng việc một thôi.
+それ について は 、 改めて[あらためて] ご相談[ごそうだん] させてください 。|Việc đó cho tôi xin trao đổi lại sau.
+マスク を つけています か ?|Bạn có đang đeo khẩu trang không?
+費用[ひよう] は ともかく 、 時間[じかん] が 足りません[たりません] 。|Chưa nói chi phí, thời gian không đủ.
+一昨年[おととし] 、 日本[にほん] へ 行きました[いきました] 。|Năm kia tôi đã đi Nhật.
+頭皮[とうひ] が かゆい の です 。|Da đầu tôi rất ngứa
+あなた の 唇[くちびる] は 赤いです[あかいです] 。|Môi bạn đỏ quá.
+心身[しんしん] とも に 疲れ[つかれ] 果てた[はてた] 。|Tôi kiệt sức cả thể xác lẫn tinh thần.
+手続き[てつづき] は どこ で すればいいです か 。|Làm thủ tục ở đâu ạ?
+校庭[こうてい] は たいへん 小さかったです[ちいさかったです] 。|Sân trường rất nhỏ.
+#5 Câu có ngữ pháp
+期待[きたい] し て いた だけ に 、 残念だ[ざんねんだ] 。|Chính vì đã kỳ vọng nên càng tiếc.
+プロ だけ あっ て 、 本当[ほんとう] に 上手だ[じょうずだ] 。|Quả đúng là dân chuyên, giỏi thật.
+夏[なつ] は 冷たい[つめたい] ビール に 限る[かぎる] 。|Mùa hè thì bia lạnh là nhất.
+会議[かいぎ] は 三[みっ] 日間[かかん] に わたっ て 行われた[おこなわれた] 。|Cuộc họp diễn ra suốt ba ngày.
+最後[さいご] まで 走り[はしり] 抜いた[ぬいた] 。|Tôi đã chạy đến tận cùng.
+彼女[かのじょ] は 寂し[さびし] げに 笑った[わらった] 。|Cô ấy cười trông có vẻ buồn.
+将来[しょうらい] が 心配で[しんぱいで] ならない 。|Tôi lo cho tương lai vô cùng.
+彼[かれ] は 休む[やすむ] こと なく 働き[はたらき] 続けた[つづけた] 。|Anh ấy làm việc liên tục không hề nghỉ.
+泣く[なく] やら 笑う[わらう] やら 、 大騒ぎだった[おおさわぎだった] 。|Nào khóc nào cười, náo loạn cả lên.
+試合[しあい] に 先立っ[さきだっ] て 、 開会[かいかい] 式[しき] が 行われた[おこなわれた] 。|Trước trận đấu, lễ khai mạc đã được tổ chức.
+工事[こうじ] 中[ちゅう] に つき 、 通行[つうこう] 止めです[どめです] 。|Vì đang thi công nên cấm đường.
+安い[やすい] に 越した[こした] こと は ない 。|Rẻ thì càng tốt chứ sao.
+日本[にほん] と いえ ば 、 桜[さくら] を 思い出す[おもいだす] 。|Nhắc đến Nhật là tôi nhớ đến hoa anh đào.
+お 金持ち[かねもち] が 幸せだ[しあわせだ] と は 限らない[かぎらない] 。|Giàu chưa chắc đã hạnh phúc.
+旅行[りょこう] を きっかけ に 、 日本[にほん] 語[ご] を 習い[ならい] 始めた[はじめた] 。|Nhân chuyến du lịch tôi bắt đầu học tiếng Nhật.
+彼[かれ] は 遅れた[おくれた] ばかり か 、 謝り[あやまり] も しなかった 。|Anh ta không chỉ đến muộn mà còn chẳng xin lỗi.
+今[いま] から 急いだ[いそいだ] ところ で 、 間に合わない[まにあわない] 。|Giờ có vội cũng không kịp.
+それ は 信じ[しんじ] がたい 話だ[はなしだ] 。|Đó là chuyện khó tin.
+人口[じんこう] の 増加[ぞうか] に 伴っ[ともなっ] て 、 ゴミ も 増えた[ふえた] 。|Dân số tăng kéo theo rác cũng tăng.
+さんざん 迷った[まよった] あげく 、 何[なに] も 買わなかった[かわなかった] 。|Phân vân mãi rồi rốt cuộc chẳng mua gì.
+#5 Câu với từ vựng
+家族[かぞく] ぐるみ で 付き合っている[つきあっている] 。|Hai bên chơi thân cả gia đình.
+最近[さいきん] 、 忙しくて[いそがしくて] 寝る[ねる] 暇[ひま] も ない 。|Dạo này bận đến mức không có thời gian ngủ.
+冷める[さめる] 前[まえ] に 、 どうぞ 召し上がってください[めしあがってください] 。|Xin mời dùng trước khi nguội.
+叔父さん[おじさん] は 若くない[わかくない] が 健康[けんこう] です 。|Tuy chú của tôi không còn trẻ nhưng ông vẫn rất khỏe mạnh.
+クーラー が 故障[こしょう] してしまった 。|Cái điều hòa hỏng rồi.
+往復[おうふく] 旅行[りょこう] ? 片道[かたみち] だけ です 。|Vé khứ hồi phải không? Một chiều thôi.
+林檎[りんご] の 芯[しん] は 食べない[たべない] よ 。|Tôi không ăn lõi táo.
+慌てていた[あわてていた] もの だ から 、 鍵[かぎ] を 忘れてしまった[わすれてしまった] 。|Vì vội quá nên tôi quên mất chìa khóa.
+立った[たった] とたん に 、 めまい が した 。|Vừa đứng dậy thì tôi chóng mặt.
+私[わたし] は 炊事[すいじ] が 全然[ぜんぜん] できない 。|Tôi không biết gì chuyện bếp núc.
+引っ越した[ひっこした] ばかり で 、 まだ 片付いていない[かたづいていない] ん です 。|Tôi vừa chuyển nhà nên vẫn chưa dọn xong.
+急[きゅう] に 用事[ようじ] が できて 、 行けなく[いけなく] なりました 。|Tôi có việc đột xuất nên không đi được nữa.
+列車[れっしゃ] で 出勤[しゅっきん] します か ?|Bạn có thể đến văn phòng bằng xe hỏa không?
+この じゅうたん を 取り除かなくて[とりのぞかなくて] は ならない 。|Tớ còn phải bỏ tấm thảm đi.
+混んでいる[こんでいる] から 、 別[べつ] の 道[みち] で 行こう[いこう] 。|Đông quá, mình đi đường khác đi.
+この 店[みせ] は 瀬戸物[せともの] を 売っている[うっている] 。|Cửa hàng này có bán đồ gốm sứ.
+その トラック は 家具[かぐ] を 積んでいる[つんでいる] 。|Chiếc xe tải đó đang chất đầy nội thất.
+学校[がっこう] で 口紅[くちべに] は 禁止[きんし] されています 。|Ở trường cấm bôi son.
+引力[いんりょく] が 惑星[わくせい] を 引きつける[ひきつける] 。|Lực hấp dẫn giữ các hành tinh quanh mặt trời.
+ダイヤモンド ほど 硬い[かたい] もの は ない 。|Không có gì cứng bằng kim cương.
+おっしゃる こと は わかります が 、 難しい[むずかしい] と 思います[おもいます] 。|Tôi hiểu ý anh chị, nhưng tôi nghĩ là khó.
+地面[じめん] が ぬれている よう だ 。|Mặt đất dường như ẩm ướt.
+水道[すいどう] メーター の 数字[すうじ] を 読んで下さい[よんでください] 。|Vui lòng đọc các con số trên đồng hồ đo nước.
+彼[かれ] が 怒る[おこる] の も 無理[むり] は ない 。|Anh ấy giận cũng phải thôi.
+出張[しゅっちょう] に かこつけて 、 観光[かんこう] を 楽しんだ[たのしんだ] 。|Lấy cớ đi công tác để đi tham quan.
+#6 Câu có ngữ pháp
+津波[つなみ] の おそれ が あります 。|Có nguy cơ xảy ra sóng thần.
+緊張[きんちょう] の あまり 、 声[こえ] が 出なかった[でなかった] 。|Vì quá căng thẳng nên không nói nên lời.
+病気[びょうき] は 治り[なおり] つつ ある 。|Bệnh đang dần khỏi.
+これ は 私[わたし] の 意見[いけん] に 過ぎません[すぎません] 。|Đây chỉ là ý kiến của tôi thôi.
+月曜[げつよう] 日[び] を 除い[のぞい] て 、 毎日[まいにち] 開い[あい] て います 。|Trừ thứ hai, ngày nào cũng mở cửa.
+どんなに 心配[しんぱい] した こと か 。|Tôi đã lo lắng biết bao nhiêu.
+試合[しあい] に 向け[むけ] て 、 毎日[まいにち] 練習[れんしゅう] し て いる 。|Tôi luyện tập mỗi ngày hướng tới trận đấu.
+田中[たなか] 先生[せんせい] の もと で 研究[けんきゅう] し て いる 。|Tôi nghiên cứu dưới sự hướng dẫn của thầy Tanaka.
+彼[かれ] は 英語[えいご] は もちろん 、 フランス 語[ご] も 話せる[はなせる] 。|Tiếng Anh thì đương nhiên, anh ấy còn nói được cả tiếng Pháp.
+東京[とうきょう] を はじめ 、 大[だい] 都市[とし] で は 家賃[やちん] が 高い[たかい] 。|Ở các thành phố lớn, tiêu biểu là Tokyo, tiền thuê nhà cao.
+この 店[みせ] は 安い[やすい] 上[うえ] に 、 量[りょう] も 多い[おおい] 。|Quán này rẻ, lại còn nhiều nữa.
+それ は 十分[じゅうぶん] あり 得る[える] 話だ[はなしだ] 。|Chuyện đó hoàn toàn có thể xảy ra.
+契約[けいやく] に 際し[さいし] て 、 書類[しょるい] を よく 読ん[よん] で ください 。|Khi ký hợp đồng, xin đọc kỹ giấy tờ.
+お 金[かね] が ない ばかり に 、 大学[だいがく] に 行けなかった[いけなかった] 。|Chỉ vì không có tiền mà tôi không học được đại học.
+速けれ[はやけれ] ば いい と いう もので は ない 。|Không phải cứ nhanh là tốt.
+休み[やすみ] どころ か 、 食事[しょくじ] の 時間[じかん] も ない 。|Nói gì đến ngày nghỉ, giờ ăn còn không có.
+卒業[そつぎょう] し て 以来[いらい] 、 彼[かれ] に 会っ[あっ] て いない 。|Từ khi tốt nghiệp đến giờ tôi chưa gặp anh ấy.
+水[みず] を 出し[だし] っぱなしに しない で ください 。|Đừng để nước chảy mãi như thế.
+人目[ひとめ] も かまわず 、 泣き[なき] 出した[だした] 。|Cô ấy òa khóc mặc kệ người khác nhìn.
+富士[ふじ] 山[やま] が 見える[みえる] こと から 、 富士見町[ふじみちょう] と 名付けられた[なづけられた] 。|Vì nhìn thấy núi Phú Sĩ nên được đặt tên là Fujimi.
+#6 Câu với từ vựng
+踏ん[ふん] だり 蹴っ[けっ] たり 。|Phúc bất trùng lai, họa vô đơn chí.
+書道[しょどう] について は 、 多少なりとも[たしょうなりとも] 知っている[しっている] 。|Tôi biết ít nhiều về thư pháp.
+それ は 文脈[ぶんみゃく] に よる 。|Cái đó tùy thuộc vào văn cảnh.
+値段[ねだん] の わり に 質[しつ] が いいです ね 。|So với giá thì chất lượng tốt nhỉ.
+できれば 今週中[こんしゅうちゅう] に お返事[おへんじ] を いただきたい の です が 。|Nếu được, tôi mong nhận câu trả lời trong tuần này.
+結論[けつろん] から 言う[いう] と 、 予定[よてい] を 変える[かえる] しか ありません 。|Nói kết luận trước: chỉ còn cách đổi lịch.
+海[うみ] が 荒れていて[あれていて] 、 船[ふね] が 出せない[だせない] 。|Biển động nên tàu không ra khơi được.
+彼[かれ] は 顕微鏡[けんびきょう] を のぞいていた 。|Anh ta nhìn bằng kính hiển vi.
+龍[りゅう] は 空想[くうそう] の 動物[どうぶつ] だ 。|Rồng là động vật không tưởng.
+この 件[けん] は 私[わたし] が 責任[せきにん] を 持って[もって] 進めます[すすめます] 。|Việc này tôi sẽ chịu trách nhiệm thực hiện.
+だが 宇宙[うちゅう] は 無限[むげん] だ 。|Nhưng mà vũ trụ là vô tận.
+誰[だれ] に でも 長所[ちょうしょ] と 短所[たんしょ] が ある 。|Người nào cũng có cái hay và cái dở của họ.
+加[か] 齢[よわい] によって 体[からだ] の 皮膚[ひふ] が 弛みはじめます[たるみはじめます] 。|Khi tuổi càng cao, da trên cơ thể sẽ bắt đầu chảy xệ.
+ちょうど 出かけよう[でかけよう] と した ところ に 、 電話[でんわ] が 来た[きた] 。|Đúng lúc tôi định ra ngoài thì có điện thoại.
+今日[きょう] を 限り[かぎり] に たばこ を やめる 。|Từ hôm nay tôi bỏ hẳn thuốc lá.
+太陽[たいよう] が 西[にし] に 傾いた[かたむいた] 。|Mặt trời đã ngả đằng Tây.
+人前[ひとまえ] で 恥[はじ] を かかされ 、 屈辱[くつじょく] を 味わった[あじわった] 。|Bị làm mất mặt trước mọi người, tôi nếm mùi nhục nhã.
+そんなに 早口[はやくち] で しゃべらないでください 。|Xin đừng nói nhanh như vậy.
+あの 店[みせ] は 安い[やすい] ばかり か 、 味[あじ] も いい 。|Quán đó không chỉ rẻ mà còn ngon.
+外[そと] は 真っ暗[まっくら] だ 。|Bên ngoài trời rất tối.
+新しい[あたらしい] 校舎[こうしゃ] は 村[むら] の 誇り[ほこり] だ 。|Ngôi trường mới xây là niềm tự hào của xã.
+彼[かれ] の 功績[こうせき] は 称賛[しょうさん] に 値する[あたいする] 。|Công trạng của anh ấy đáng được ca ngợi.
+両社[りょうしゃ] は 合併[がっぺい] に 向けて[むけて] 協議[きょうぎ] を 重ねている[かさねている] 。|Hai công ty liên tục bàn bạc tiến tới sáp nhập.
+これ は 職人[しょくにん] ならでは の 技[わざ] だ 。|Đây là kỹ thuật chỉ nghệ nhân mới có.
+私[わたし] は 梯子[はしご] を 使って[つかって] 屋根[やね] に 登った[のぼった] 。|Tôi đã dùng thang để leo lên mái nhà.
+#7 Câu có ngữ pháp
+客[きゃく] の 要望[ようぼう] に こたえ て 、 営業[えいぎょう] 時間[じかん] を 延ばした[のばした] 。|Đáp ứng yêu cầu của khách, họ kéo dài giờ mở cửa.
+買った[かった] もの の 、 一[いち] 度[ど] も 使っ[つかっ] て いない 。|Tuy đã mua nhưng chưa dùng lần nào.
+台風[たいふう] の ため 、 中止[ちゅうし] せざる を 得ない[えない] 。|Vì bão nên buộc phải hủy.
+成功[せいこう] は 努力[どりょく] の 結果[けっか] に ほか ならない 。|Thành công chính là kết quả của nỗ lực.
+彼[かれ] の ことだ から 、 また 遅れるだろう[おくれるだろう] 。|Anh ta mà, thế nào cũng lại đến muộn.
+成功[せいこう] する か どう か は 、 努力[どりょく] 次第だ[しだいだ] 。|Thành công hay không là tùy vào nỗ lực.
+長い[ながい] 話し合い[はなしあい] の 末[すえ] に 、 結論[けつろん] が 出た[でた] 。|Sau cuộc thảo luận dài cuối cùng có kết luận.
+値段[ねだん] は ともかく 、 味[あじ] は 最高だ[さいこうだ] 。|Khoan nói giá cả, vị thì tuyệt nhất.
+朝食[ちょうしょく] 抜き[ぬき] で 会社[かいしゃ] に 行った[いった] 。|Tôi đi làm mà không ăn sáng.
+女性[じょせい] に 限らず[かぎらず] 、 男性[だんせい] に も 人気[にんき] が ある 。|Không chỉ phụ nữ mà nam giới cũng thích.
+川[かわ] に 沿っ[そっ] て 桜[さくら] の 木[き] が 並ん[ならん] で いる 。|Hàng cây anh đào chạy dọc theo sông.
+雨[あめ] に も かかわらず 、 大勢[おおぜい] の 人[ひと] が 集まった[あつまった] 。|Bất chấp trời mưa, rất đông người đã đến.
+たとえ 失敗[しっぱい] し て も 、 後悔[こうかい] は しない 。|Cho dù thất bại tôi cũng không hối hận.
+この 薬[くすり] は よく 効く[きく] 反面[はんめん] 、 副[ふく] 作用[さよう] も 強い[つよい] 。|Thuốc này hiệu quả tốt nhưng mặt khác tác dụng phụ cũng mạnh.
+試験[しけん] が 近い[ちかい] から 、 遊ん[あそん] で は いられない 。|Sắp thi rồi, không thể cứ chơi mãi được.
+料理[りょうり] が できる と いっ て も 、 簡単な[かんたんな] もの だけだ 。|Nói là biết nấu ăn nhưng chỉ món đơn giản.
+戻れる[もどれる] ものなら 、 子供[こども] の ころ に 戻りたい[もどりたい] 。|Nếu quay lại được, tôi muốn về thời thơ ấu.
+彼[かれ] に 頼む[たのむ] くらいなら 、 自分[じぶん] で やる 。|Nhờ anh ta thì thà tự làm còn hơn.
+困った[こまった] 時[とき] に 助ける[たすける] の が 友達[ともだち] と いう ものだ 。|Giúp nhau lúc khó mới gọi là bạn.
+そんな 運転[うんてん] で は 、 事故[じこ] を 起こし[おこし] かねない 。|Lái xe thế thì dễ gây tai nạn lắm.
+#7 Câu với từ vựng
+外貨[がいか] の 為替[かわせ] レート は 毎日[まいにち] 変わる[かわる] 。|Tỷ giá hối đoái của ngoại tệ thay đổi mỗi ngày.
+送料[そうりょう] は 無料[むりょう] という こと に なっています 。|Theo quy định thì phí gửi miễn phí.
+彼女[かのじょ] は 火[ひ] にあたって 体[からだ] を 暖めた[あたためた] 。|Bà ấy tự sưởi ấm bằng lửa.
+トム なら ロビー で メアリー を 待ってる[まってる] よ 。|Tom đang đợi Mary ở sảnh đấy.
+井戸[いど] に は ほとんど 水[みず] が なかった 。|Có một ít nước trong giếng.
+この 時計[とけい] は 電池[でんち] で 動く[うごく] 。|Đồng hồ này chạy bằng pin.
+家[いえ] へ 帰ったら[かえったら] 、 初め[はじめ] に 宿題[しゅくだい] を します 。|Về đến nhà tôi bắt tay vào làm bài tập ngay.
+彼[かれ] は 信頼[しんらい] する に 足る[たる] 人物[じんぶつ] だ 。|Anh ấy là người đáng tin cậy.
+思いがけない[おもいがけない] 客[きゃく] に 、 慌て[あわて] ふためいた 。|Có khách bất ngờ, tôi cuống cả lên.
+新薬[しんやく] は 臨床[りんしょう] 試験[しけん] の 段階[だんかい] に 入った[はいった] 。|Thuốc mới đã vào giai đoạn thử nghiệm lâm sàng.
+夜[よる] 更かしがた[ふかしがた] たって 、 体調[たいちょう] を 崩した[くずした] 。|Thức khuya nhiều nên tôi sinh bệnh.
+その 彫像[ちょうぞう] は さくら材[さくらざい] の 木片[もくへん] を 刻んで[きざんで] 作らせた[つくらせた] 。|Bức tượng được chạm khắc từ gỗ cây anh đào.
+私[わたし] は 解答[かいとう] が 見[み] つかれない 。 助けてくれ[たすけてくれ] 。|Tôi không thể tìm được lời giải. Giúp tôi với.
+彼[かれ] の 演技[えんぎ] は 真に[しんに] 迫っていた[せまっていた] 。|Diễn xuất của anh ấy rất chân thực.
+彼[かれ] は 殴られて[なぐられて] 青あざ[あおあざ] が できた 。|Anh ta bị đánh bầm dập.
+その 車[くるま] は 壁[かべ] に ぶつかった 。|Cái xe đã đụng vô tường.
+病気[びょうき] は 大分[だいぶ] よく なりました 。|Bệnh đã đỡ khá nhiều.
+社長[しゃちょう] は もう お帰り[おかえり] に なりました 。|Giám đốc đã về rồi ạ.
+みんな から 近寄りがたい[ちかよりがたい] って よく 言われます[いわれます] 。|Mọi người thường nói tôi khó gần.
+片付けた[かたづけた] そば から 、 子供[こども] が 散らかす[ちらかす] 。|Vừa dọn xong là con lại bày bừa.
+今[いま] 、 何時[なんじ] 何分[なにぶん] です か 。|Bây giờ là mấy giờ mấy phút?
+ここ が トム の 職場[しょくば] な の ?|Đây có phải nơi Tom làm việc không?
+本日[ほんじつ] をもって 営業[えいぎょう] を 終了[しゅうりょう] いたします 。|Kể từ hôm nay chúng tôi ngừng kinh doanh ạ.
+応援[おうえん] していた チーム が 優勝[ゆうしょう] した 。|Đội tôi cổ vũ đã vô địch.
+教会[きょうかい] の 鐘[かね] が 一斉[いっせい] に 鳴り出した[なりだした] 。|Tất cả chiếc chuông nhà thờ đồng loạt bắt đầu vang lên.
+#8 Câu có ngữ pháp
+心[こころ] を こめ て 手紙[てがみ] を 書いた[かいた] 。|Tôi viết thư bằng cả tấm lòng.
+彼[かれ] は 出[で] て 行った[いった] きり 、 帰っ[かえっ] て こない 。|Anh ấy đi rồi không thấy về nữa.
+もう 二[に] 度[ど] と 酒[さけ] は 飲むまい[のむまい] 。|Tôi quyết không uống rượu nữa.
+急い[いそい] で いる 時[とき] に 限っ[かぎっ] て 、 バス が 来ない[こない] 。|Đúng lúc vội thì xe buýt lại không đến.
+こんな 量[りょう] 、 一人[ひとり] で 食べられ[たべられ] っこ ない 。|Từng này một mình không thể nào ăn hết.
+手[て] を 洗っ[あらっ] て からで ない と 、 食べ[たべ] て は いけません 。|Chưa rửa tay thì không được ăn.
+泣いた[ないた] か と 思う[おもう] と 、 もう 笑っ[わらっ] て いる 。|Vừa mới khóc đấy mà đã cười rồi.
+あの 映画[えいが] を 見る[みる] と 、 泣かず[なかず] に は いられない 。|Xem phim đó là tôi không thể không khóc.
+行く[いく] に しろ 行かない[いかない] に しろ 、 連絡[れんらく] し て ください 。|Dù đi hay không cũng hãy báo.
+終電[しゅうでん] が ない ので 、 タクシー で 帰る[かえる] ほか ない 。|Hết tàu rồi, đành phải về bằng taxi.
+住所[じゅうしょ] が 分からない[わからない] ので 、 連絡[れんらく] し よう が ない 。|Không biết địa chỉ nên không có cách nào liên lạc.
+その ご 質問[しつもん] に は お 答え[こたえ] し かねます 。|Tôi khó lòng trả lời câu hỏi đó ạ.
+彼[かれ] は 何[なに] も 知らない[しらない] か の ように 話した[はなした] 。|Anh ta nói cứ như thể không biết gì.
+食べ[たべ] て みない こと に は 、 味[あじ] は 分からない[わからない] 。|Không ăn thử thì không biết vị.
+二[に] 度[ど] と あんな 店[みせ] に 行く[いく] もの か 。|Còn lâu tôi mới đến quán đó lần nữa.
+友達[ともだち] が 貸し[かし] て くれた ので 、 買わず[かわず] に 済んだ[すんだ] 。|Bạn cho mượn nên tôi khỏi phải mua.
+驚いた[おどろいた] こと に 、 彼[かれ] は もう 結婚[けっこん] し て いた 。|Điều ngạc nhiên là anh ấy đã kết hôn rồi.
+親[おや] から する と 、 子供[こども] は いつ まで も 子供だ[こどもだ] 。|Đối với cha mẹ thì con mãi là trẻ con.
+体[からだ] に 悪い[わるい] と 知り[しり] つつ も 、 たばこ を 吸っ[すっ] て しまう 。|Dù biết có hại tôi vẫn hút thuốc.
+彼[かれ] の 歌[うた] に は 人[ひと] を 感動[かんどう] させる もの が ある 。|Bài hát của anh ấy có gì đó làm người ta xúc động.
+#8 Câu với từ vựng
+あの きれい な 女[おんな] の 人[ひと] は 木村[きむら] さん です 。|Người phụ nữ xinh đẹp kia là chị Kimura.
+妹[いもうと] の 誕生日[たんじょうび] に 真珠[しんじゅ] の ネックレス を 贈った[おくった] 。|Tôi tặng em gái tôi dây chuyền châu vào ngày sinh nhật của nó.
+実[み] を 言う[いう] と 彼女[かのじょ] は 私[わたし] の 姪[めい] です 。|Nói thiệt nha, nó là cháu gái của tôi đó.
+河豚[ふぐ] は 食いた[くいた] し 命[いのち] は 惜し[おし] し 。|Hoa hồng nào mà chẳng có gai.
+船便[ふなびん] は 時間[じかん] が かかります が 、 安いです[やすいです] 。|Gửi bằng đường biển lâu hơn nhưng lại rẻ.
+余震[よしん] が 続き[つづき] 、 油断[ゆだん] は 禁物[きんもつ] だ 。|Dư chấn tiếp diễn, không được chủ quan.
+彼女[かのじょ] は 短編[たんぺん] 小説[しょうせつ] 作家[さっか] です 。|Bà ấy viết truyện ngắn.
+初めて[はじめて] 来日[らいにち] した の は いつ だっ た の ?|Bạn đến Nhật Bản lần đầu tiên khi nào?
+ニューヨーク に は たくさん の 高層[こうそう] ビル が あります 。|Có rất nhiều nhà cao tầng ở New York.
+塩水[えんすい] の 方[ほう] が 淡水[たんすい] より も 浮力[ふりょく] が 大きい[おおきい] 。|Nước muối có lực đẩy mạnh hơn nước ngọt.
+畳[たたみ] の 上[うえ] に 布団[ふとん] を 敷きます[しきます] 。|Tôi trải đệm lên chiếu tatami.
+面接[めんせつ] の とき 、 緊張[きんちょう] して 声[こえ] が 出なかった[でなかった] 。|Lúc phỏng vấn tôi căng thẳng không nói nên lời.
+この 文章[ぶんしょう] を 訳す[やくす] こと は とても 易しいでしょう[やさしいでしょう] 。|Dịch đoạn văn này sẽ rất dễ.
+不意[ふい] を 突かれて[つかれて] 、 返す[かえす] 言葉[ことば] が なかった 。|Bị hỏi bất ngờ, tôi không đáp được lời nào.
+我々[われわれ] は その 自動車[じどうしゃ] メーカー に 部品[ぶひん] を 供給[きょうきゅう] している 。|Chúng tôi cung cấp phụ tùng cho nhà sản xuất xe hơi
+窓口[まどぐち] に いる 銀行員[ぎんこういん] は 女[おんな] の 人[ひと] が 多いです[おおいです] 。|Nhân viên ngân hàng ở quầy lễ tân đa phần là nữ.
+生活[せいかつ] 習慣[しゅうかん] を 改めない[あらためない] かぎり 、 再発[さいはつ] しかねない 。|Không đổi thói quen sinh hoạt thì dễ tái phát.
+許可なし[きょかなし] に 撮影[さつえい] する こと は 禁止[きんし] されています 。|Cấm quay chụp khi chưa được phép.
+この コーヒー は 焦げた[こげた] 味[あじ] が する 。|Cà phê này có vị khét.
+この 画家[がか] は 美しい[うつくしい] 絵画[かいが] を 創作[そうさく] する 。|Người họa sĩ này vẽ nên những bức tranh đẹp.
+水泳[すいえい] で は 兄[あに] と いい 勝負[しょうぶ] だ 。|Tôi có thể bơi ngang ngửa với anh tôi.
+この 温泉[おんせん] は 冬[ふゆ] に 来た[きた] ほう が いいです 。|Suối nước nóng này nên đến vào mùa đông.
+散歩[さんぽ] の ついで に 、 手紙[てがみ] を 出した[だした] 。|Nhân tiện đi dạo tôi gửi thư luôn.
+会議[かいぎ] の 前[まえ] に 資料[しりょう] を 準備[じゅんび] しておきます 。|Tôi chuẩn bị sẵn tài liệu trước cuộc họp.
+今[いま] の 説明[せつめい] で 、 何[なに] か ご不明[ごふめい] な 点[てん] は あります か 。|Phần giải thích vừa rồi có chỗ nào chưa rõ không?

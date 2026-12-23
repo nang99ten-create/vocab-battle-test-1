@@ -27,7 +27,7 @@ function docNP(text) {
 }
 /* Ôn tập (data/on-tap): "# chủ đề" rồi "câu|nghĩa". Mỗi chủ đề 9 câu, chia đều cho 3 đề nên không đề nào trùng câu nào */
 function docOn(text) {
-  const D = [[], [], []]; let t = '', i = 0; for (const l of String(text || '').split(/\r?\n/)) { if (l[0] === '#') { t = l.slice(1).trim(); i = 0; continue; } const p = l.split('|'); if (p.length === 2) D[Math.min(2, Math.floor(i++ / 3))].push({ f: p[0], m: p[1], t }); }
+  const D = [[], [], []]; let t = '', i = 0, de = -1; for (const l of String(text || '').split(/\r?\n/)) { if (l[0] === '#') { const x = /^#(\d+) (.*)$/.exec(l); de = x ? +x[1] - 1 : -1; t = (x ? x[2] : l.slice(1)).trim(); i = 0; continue; } const p = l.split('|'); if (p.length === 2) { const d = de < 0 ? Math.min(2, Math.floor(i++ / 3)) : de; (D[d] = D[d] || []).push({ f: p[0], m: p[1], t }); } }   // "#4 chủ đề": câu của riêng đề 4
   return D;
 }
 const tuVN = s => new Set(gon(s).replace(/[^\p{L}\d ]/gu, ' ').split(' ').filter(x => x.length > 1 && !/^(là|và|của|để|cho|một|các|thì|khi|có|việc|gì|đi|với|nghĩa|dùng|hoặc|câu|từ|đứng|sau|trước|nêu|nói)$/.test(x)));

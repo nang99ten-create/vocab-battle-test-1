@@ -41,6 +41,8 @@
     else if (e.k === 'biet') { const c = trong(s, e.m); if (c && !s.m[e.m]) xong(s, e.m, t, d); else doi = false; }
     else if (e.k === 'nhip') s.nhm = { v: e.v, tu: ngayVN(t + 1440) };
     else if (e.k === 'pa') { s.pa = [...new Set([...(s.pa || []), e.n])]; }   // học xong một bài phát âm
+    else if (e.k === 'bo') s.bo = e.b ? 1 : 0;           // bỏ qua phần học đọc (bảng chữ, phát âm)
+    else if (e.k === 'vuot') doi = vuot(s, e, t);
     else if (e.k === 'kp') { if (s.loi[e.m]) delete s.loi[e.m]; else doi = false; }
     else if (e.k === 'tl') tl(s, e, t, d); else doi = false;
     s.ev.push(e.id); if (s.ev.length > 400) s.ev = s.ev.slice(-300); s.rev++; return doi;
@@ -49,6 +51,12 @@
   const xepLai = (s, e) => !!(e.v && s.kh && (s.kh.v || 1) < e.v && s.kh.d === e.d && !Object.keys(s.kh.x).length && !DS(s.kh).some(k => s.m[k]));
   const trong = (s, k) => (k in s.cu ? s.cu : s.kh && DS(s.kh).includes(k) ? s.kh.x : null);
   function xong(s, k, t, d) { s.m[k] = [1, t + HEN[1], t, (s.kn && s.kn[k]) || {}]; if (s.kn) delete s.kn[k]; if (s.kh && k in s.kh.x) s.kh.x[k] |= 3; delete s.cu[k]; const q = tkNgay(s, d); if (k[0] === 'c') q[4] = (q[4] || 0) + 1; else q[k[0] === 'g' ? 1 : 0]++; }
+  /* Học vượt: đã làm đúng từ 90% bài kiểm tra thì cả phần đó coi như đã học, vào lịch ôn từ cấp 4. Ngày ôn rải đều 30 ngày để không dồn một lúc */
+  const DAT = .9;
+  function vuot(s, e, t) {
+    const L = e.ds.filter(k => !s.m[k]); if (!L.length) return false; L.forEach((k, i) => { s.m[k] = [4, t + 4320 + ((e.i || 0) + i) % 27 * 1440, t, (s.kn && s.kn[k]) || {}]; if (s.kn) delete s.kn[k]; delete s.cu[k]; });
+    const W = s.kh ? DS(s.kh).filter(k => k[0] === 't') : [], V = new Set(L); if (W.some(k => V.has(k)) && W.every(k => s.m[k])) s.kh = null; return true;           // từ của hôm nay nằm trong phần vừa vượt: bốc bài mới
+  }
   function tl(s, e, t, d) {
     const k = e.m, dung = e.d && !e.g, X = s.m[k];
     if (e.src !== 'dau' && !e.sua && e.d !== null) {  // thống kê kỹ năng: chỉ lần đầu của câu độc lập, giữ 10 lần gần nhất
@@ -91,6 +99,7 @@
     if (e.k === 'kh') { o.d = ngayVN(o.t); o.tu = ds(e.tu).filter(x => x[0] === 't'); o.np = ds(e.np).filter(x => x[0] === 'g'); o.cau = ds(e.cau).filter(x => x[0] === 'c').slice(0, 4); o.ct = [0, 1, 2].map(i => nguyen(e.ct && e.ct[i], 0, 80)); if (e.v === 2 || e.v === 3) o.v = e.v; return o; }
     if (e.k === 'pa') { o.n = nguyen(e.n, 0, 30); return o; }
     if (e.k === 'nhip') { o.v = NHIP[e.v] ? e.v : 'vua'; return o; }
+    if (e.k === 'bo') { o.b = e.b ? 1 : 0; return o; } if (e.k === 'vuot') { o.ds = (Array.isArray(e.ds) ? [...new Set(e.ds.filter(x => typeof x === 'string' && ID.test(x)))] : []).slice(0, 120); o.i = nguyen(e.i, 0, 9999); return o.ds.length ? o : null; }
     if (!ID.test(e.m)) return null; o.m = e.m; if (['biet', 'xem', 'kp'].includes(e.k)) return o; if (e.k !== 'tl' || !KN[e.s] || !['moi', 'on', 'luyen', 'dau'].includes(e.src)) return null;
     o.s = e.s; o.src = e.src; o.d = e.d === null ? null : e.d ? 1 : 0; if (e.g) o.g = 1; if (e.sua) o.sua = 1; if (e.ch) o.ch = String(e.ch).slice(0, 80); if (['go', 'chon', 'het'].includes(e.l)) o.l = e.l; return o;
   }
@@ -100,10 +109,10 @@
     for (const k of Object.keys(O(g.m)).slice(0, 6000)) { const x = g.m[k]; if (ID.test(k) && Array.isArray(x) && !s.m[k]) { s.m[k] = [nguyen(x[0], 1, 7), nguyen(x[1], 0, nay + 129600), nguyen(x[2], 0, nay), KNs(x[3])]; delete s.cu[k]; n++; } }
     for (const k of Object.keys(O(g.loi)).slice(0, 3000)) { const x = g.loi[k]; if (ID.test(k) && Array.isArray(x) && !s.loi[k] && KN[x[2]]) s.loi[k] = [nguyen(x[0], 1, 999), nguyen(x[1], 0, nay), x[2], String(x[3] || '').slice(0, 80), nguyen(x[4], 0, 1), ['go', 'chon', 'het'].includes(x[5]) ? x[5] : 'chon']; }
     for (const d of Object.keys(O(g.tk)).slice(-400)) { const x = g.tk[d]; if (/^\d{4}-\d\d-\d\d$/.test(d) && Array.isArray(x) && !s.tk[d]) { const q = {}; for (const y in KN) if (O(x[3])[y]) q[y] = [nguyen(x[3][y][0], 0, 9999), nguyen(x[3][y][1], 0, 9999)]; s.tk[d] = [nguyen(x[0], 0, 999), nguyen(x[1], 0, 999), nguyen(x[2], 0, 9999), q]; if (x[4]) s.tk[d][4] = nguyen(x[4], 0, 999); } }
-    if (Array.isArray(g.pa)) s.pa = [...new Set([...(s.pa || []), ...g.pa.slice(0, 40).map(x => nguyen(x, 0, 30))])];
+    if (g.bo) s.bo = 1; if (Array.isArray(g.pa)) s.pa = [...new Set([...(s.pa || []), ...g.pa.slice(0, 40).map(x => nguyen(x, 0, 30))])];
     const H = O(g.kh); if (!s.kh && /^\d{4}-\d\d-\d\d$/.test(H.d)) { const e = sach({ id: 'gopgop', t: nay, k: 'kh', tu: H.tu, np: H.np, cau: H.cau, ct: H.ct, v: H.v }, nay); s.kh = { d: H.d, tu: e.tu, np: e.np, cau: e.cau, ct: e.ct, x: {}, ...(e.v ? { v: e.v } : {}) }; for (const k of DS(e)) if (O(H.x)[k]) s.kh.x[k] = nguyen(H.x[k], 0, 7); }
     for (const k of Object.keys(O(g.cu)).slice(0, 500)) if (ID.test(k) && !s.m[k] && !(k in s.cu)) s.cu[k] = nguyen(g.cu[k], 0, 3);
     s.rev++; s.gop = n; return s;
   }
-  return { THANG, NHANH, NHIP, HEN, KN, loTrinh, chiTieu, ngayVN, moi, rut, ap, denHan, tiLe, kyNang, tienDo, sach, gop, trong, xepLai, dungNghia };
+  return { DAT, THANG, NHANH, NHIP, HEN, KN, loTrinh, chiTieu, ngayVN, moi, rut, ap, denHan, tiLe, kyNang, tienDo, sach, gop, trong, xepLai, dungNghia };
 });

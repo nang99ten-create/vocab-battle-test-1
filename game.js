@@ -34,16 +34,23 @@ function pool(r){const c=r.cfg;
 function build(r){if(r.cfg.loai==='np')return HOC.deNP(r.cfg.set,r.cfg.les[0]);
   const P=pool(r),c=r.cfg,all=c.set?HOC.lay(c.set).flatMap(b=>b.w.map(w=>w[2])):P.map(x=>x.m);
   const khac={};for(const x of P)(khac[x.w]=khac[x.w]||[]).push(x.m); // chữ có nhiều nghĩa (花: hoa / tiêu tiền): nghĩa kia không được làm đáp án sai
+  const moi=c.set?HOC.lay(c.set).flatMap(b=>b.w):P.map(x=>[x.w,'',x.m]);
   return sh(P).slice(0,c.n).map(q=>{const o=[q.m];
+    // nhìn nghĩa chọn từ: từ sai lấy theo nghĩa sai cùng trình độ, thiếu thì lấy ngẫu nhiên; bỏ từ cùng nghĩa với đáp án
+    if(c.kieu==='chon'){const t=[q.w],them=x=>{if(x&&t.length<4&&!t.includes(x[0])&&!V.trungNghia(x[2],q.m)&&!khac[q.w].includes(x[2]))t.push(x[0])};
+      if(c.set)for(const x of HOC.saiTu(c.set,q,true))them([x.w,x.r,x.m]);for(let k=0;t.length<4&&k<999;k++)them(rnd(moi));
+      const oo=sh(t);return{...q,o:oo,c:oo.indexOf(q.w),h:c.set?V.ma(q.w,q.m):undefined}}
     // từ trong kho HSK, JLPT, TOEIC: đáp án sai chọn theo trình độ, cấp càng cao càng dễ nhầm
     if(c.set){const x=HOC.saiTu(c.set,q);if(x.length===3){const oo=sh([q.m,...x]);return{...q,o:oo,c:oo.indexOf(q.m),h:V.ma(q.w,q.m)}}}
     // 3 nghĩa sai: 1 từ cùng bài (khó phân biệt hơn), còn lại lấy trong cả cấp độ; không lấy nghĩa trùng với đáp án
     for(let k=0;o.length<4&&k<400;k++){const x=o.length===1&&k<30?rnd(P).m:rnd(all);if(!o.some(y=>V.trungNghia(x,y)||x===y)&&!khac[q.w].includes(x))o.push(x)}
     for(let k=0;o.length<4&&k<999;k++){const x=rnd(all);if(!o.includes(x)&&!khac[q.w].includes(x))o.push(x)}
     const oo=sh(o);return{...q,o:oo,c:oo.indexOf(q.m)}})}
-// Câu hỏi gửi cho người chơi. kieu: type = gõ từ rồi chọn nghĩa, listen = chỉ nghe rồi chọn nghĩa, read = nhìn từ rồi chọn nghĩa
+// Câu hỏi gửi cho người chơi. kieu: type = gõ từ rồi chọn nghĩa, listen = chỉ nghe rồi chọn nghĩa, read = nhìn từ rồi chọn nghĩa, chon = nhìn nghĩa rồi chọn từ
 const hoi=(r,q,secs,tot)=>{const k=r.cfg.kieu,d={i:r.idx,n:r.Q.length,w:q.w,s:q.s,lang:q.lang,kieu:k,secs};
-  if(tot)d.tot=tot;if(q.dang){d.dang=q.dang;if(q.ten)d.ten=q.ten;if(q.f&&r.cfg.doc==='both')d.f=q.f}if(q.lang!=='en'&&r.cfg.doc==='both'&&q.r&&k!=='listen')d.r=q.r;if(k!=='type')d.o=q.o;return d};
+  if(k==='chon')Object.assign(d,{w:q.m,s:'',lang:'vi',ol:q.lang}); // đề là nghĩa: không gửi từ để khỏi lộ đáp án
+  if(k==='read'&&q.lang==='en'&&q.r)d.r='/'+q.r+'/';
+  if(tot)d.tot=tot;if(q.dang){d.dang=q.dang;if(q.ten)d.ten=q.ten;if(q.f&&r.cfg.doc==='both')d.f=q.f}if(q.lang!=='en'&&r.cfg.doc==='both'&&q.r&&k!=='listen'&&k!=='chon')d.r=q.r;if(k!=='type')d.o=q.o;return d};
 const giay=r=>r.cfg.secs+(r.cfg.loai==='np'?10:0); // câu ngữ pháp dài hơn nên thêm 10 giây
 function next(r){r.idx++;r.ans=[null,null];r.t0=Date.now();const q=r.Q[r.idx];
   io.to(r.code).emit('q',hoi(r,q,giay(r)));
@@ -90,7 +97,7 @@ const onConnection=s=>{
   s.on('create',({name,tok,may:m,nch}={})=>{VOC=parse(loadFiles());const files=Object.keys(VOC);
     if(!files.length&&!HOC.mucLuc().length)return s.emit('err','Chưa có file từ vựng nào trong thư mục data/');
     const code=Math.random().toString(36).slice(2,7);
-    R[code]={code,p:[],state:'lobby',idx:-1,cfg:{n:20,secs:20,hp:100,dmg:1,map:'thien',dir:'vi',file:files[0]||'',loai:'tv',set:HOC.co('en-t1')?'en-t1':'',les:[0],kieu:'type',doc:'kanji'}};
+    R[code]={code,p:[],state:'lobby',idx:-1,cfg:{n:20,secs:20,hp:100,dmg:1,map:'thien',dir:'vi',file:files[0]||'',loai:'tv',set:HOC.co('en-t1')?'en-t1':'',les:[0],kieu:'read',doc:'both'}};
     if(m){const r=R[code];r.solo=true;r.nch=clamp(nch,1,MAX_CHARS,2);join(s,r,name,tok);r.p.push({id:'may-'+code,bot:true,name:'Máy',hp:r.cfg.hp,ch:1,lv:1,sk:0,cs:0});doiMay(r);return bc(r)}
     join(s,R[code],name,tok)});
   s.on('join',({code,name,tok}={})=>{const r=R[String(code).toLowerCase()];
@@ -100,9 +107,8 @@ const onConnection=s=>{
     const f=VOC[c.file]?c.file:r.cfg.file,o=r.cfg,set=c.set===''?'':HOC.co(c.set)?c.set:o.set,loai=set&&(c.loai||o.loai)==='np'&&HOC.np(set).length?'np':'tv',nb=loai==='np'?HOC.np(set).length:set?HOC.lay(set).length:0;
     let les=set?[...new Set((Array.isArray(c.les)?c.les:set===o.set?o.les:[0]).filter(i=>Number.isInteger(i)&&i>=0&&i<nb))].sort((a,b)=>a-b):[];
     if(loai==='np')les=[les.length?les[0]:0]; // ngữ pháp: mỗi lần 1 bài, số câu do bài quyết định
-    const nn=!set||set.startsWith('en');
     r.cfg={n:clamp(c.n,3,200,20),secs:clamp(c.secs,5,90,20),hp:clamp(c.hp,20,1000,100),dmg:clamp(c.dmg,1,50,1),map:['thien','duel','sakura'].includes(c.map)?c.map:'thien',dir:['vi','en','mix'].includes(c.dir)?c.dir:'vi',file:f,loai,set,les,ds:set&&loai==='tv'&&typeof c.ds==='string'&&/^([\w-]{4}){4,80}$/.test(c.ds)?c.ds:'',
-      kieu:loai==='np'?'read':nn?'type':['type','listen','read'].includes(c.kieu)?c.kieu:o.kieu,doc:['kanji','both'].includes(c.doc)?c.doc:o.doc};
+      kieu:loai==='np'?'read':['read','chon','listen','type'].includes(c.kieu)?c.kieu:o.kieu,doc:['kanji','both'].includes(c.doc)?c.doc:o.doc};
     r.p.forEach(x=>x.hp=r.cfg.hp);bc(r)});
   s.on('pick',({ch})=>{const r=R[s.rc];if(!r||r.state!=='lobby')return;const p=r.p.find(x=>x.id===s.id);if(p){p.ch=clamp(ch,0,MAX_CHARS-1,0);bc(r)}});
   s.on('start',()=>{const r=R[s.rc];if(!r||r.state!=='lobby'||r.p[0].id!==s.id||r.p.length<2)return;

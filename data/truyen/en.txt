@@ -1,0 +1,48 @@
+# t1|The Quiet Giant|Volhaad trông rất to và dữ, nên hàng xóm ai cũng tránh.
+N|Volhaad is very big and very quiet.|Volhaad rất to lớn và rất ít nói.
+N|When he moves to a new street, his neighbors are afraid.|Khi anh chuyển tới một con phố mới, hàng xóm đều sợ.
+N|Nobody says hello to him.|Không ai chào anh cả.
+N|One night, a strong wind breaks the roof of the school.|Một đêm, gió mạnh làm hỏng mái trường học.
+N|In the morning, the children cannot go to class.|Buổi sáng, bọn trẻ không vào lớp được.
+N|Volhaad brings his tools and works all day.|Volhaad mang dụng cụ tới và làm suốt cả ngày.
+N|By evening, the roof is new again.|Đến tối, mái trường lại như mới.
+N|The next day, there are ten cakes at his door.|Hôm sau, trước cửa nhà anh có mười chiếc bánh.
+?|Why are the neighbors afraid of Volhaad?|He is big and quiet|He is noisy at night|He breaks the roof
+?|What does Volhaad fix?|The school roof|His own door|A small bridge
+?|What does he find at his door?|Ten cakes|A letter|New tools
+# t1|A Map in the Coat|Richter mua một chiếc áo cũ và tìm thấy thứ gì đó trong túi.
+N|Richter buys an old coat at the market.|Richter mua một chiếc áo khoác cũ ở chợ.
+N|There is a small map in the pocket.|Trong túi áo có một tấm bản đồ nhỏ.
+N|The map shows a tree next to a river.|Tấm bản đồ vẽ một cái cây cạnh dòng sông.
+N|He walks for two hours and finds the tree.|Anh đi bộ hai tiếng và tìm thấy cái cây.
+N|An old woman is sitting under it.|Một bà lão đang ngồi dưới gốc cây.
+N|"That was my husband's coat," she says.|"Đó là áo của chồng tôi", bà nói.
+N|"We had lunch here every Sunday."|"Chủ nhật nào chúng tôi cũng ăn trưa ở đây."
+N|Richter gives the coat back and stays for lunch.|Richter trả lại chiếc áo và ở lại ăn trưa.
+?|Where does Richter find the map?|In the coat pocket|Under the tree|At the river
+?|Who is under the tree?|An old woman|A young man|Two children
+?|What does Richter do with the coat?|He gives it back|He sells it|He keeps it
+# t2|The Late Letter|Hurri Kaine đưa thư nhanh nhất vùng, nhưng có một lá thư tới trễ mười năm.
+N|Hurri Kaine delivers letters faster than anyone else.|Hurri Kaine đưa thư nhanh hơn bất cứ ai.
+N|One morning, he found an old letter behind a desk at the post office.|Một buổi sáng, anh tìm thấy một lá thư cũ sau chiếc bàn ở bưu điện.
+N|It was ten years late.|Nó đã trễ mười năm.
+N|The address was on an island, so he had to take a boat.|Địa chỉ ở trên một hòn đảo, nên anh phải đi thuyền.
+N|A man with gray hair opened the door and read the letter slowly.|Một người đàn ông tóc bạc mở cửa và chậm rãi đọc thư.
+N|It was from his brother, who wanted to say sorry.|Thư của em trai ông, người muốn nói lời xin lỗi.
+N|"Is it too late to answer?" the man asked.|"Giờ trả lời có muộn quá không?", ông hỏi.
+N|"Write it now," said Hurri. "I will deliver it today."|"Ông viết ngay đi", Hurri nói. "Hôm nay cháu sẽ đưa tới."
+?|Where was the letter?|Behind a desk|On a boat|Under a door
+?|Who wrote the letter?|The man's brother|The man's son|Hurri Kaine
+?|What will Hurri do today?|Deliver the answer|Repair the boat|Move to the island
+# t2|Two Cooks, One Kitchen|Cinder và Yeti cùng nấu ăn, một người thích nóng, một người thích lạnh.
+N|Cinder and Yeti opened a small restaurant together.|Cinder và Yeti cùng mở một nhà hàng nhỏ.
+N|Cinder wanted to serve hot soup, but Yeti wanted to serve ice cream.|Cinder muốn bán súp nóng, còn Yeti muốn bán kem.
+N|They argued every day, and customers stopped coming.|Ngày nào họ cũng cãi nhau, và khách không tới nữa.
+N|One evening, a little girl ordered both.|Một tối, một bé gái gọi cả hai món.
+N|She ate the hot soup first and the ice cream after it.|Cô bé ăn súp nóng trước rồi ăn kem sau.
+N|"This is the best dinner in town," she said.|"Đây là bữa tối ngon nhất thị trấn", cô bé nói.
+N|Since then, the menu has had only one dish: soup and ice cream.|Từ đó thực đơn chỉ có một món: súp và kem.
+N|Now you need to book a table two weeks in advance.|Giờ muốn ăn phải đặt bàn trước hai tuần.
+?|Why did customers stop coming?|The cooks argued every day|The food was expensive|The kitchen was closed
+?|What did the girl order?|Soup and ice cream|Only soup|Only ice cream
+?|What happens at the end?|The restaurant is very busy|The restaurant closes|The cooks stop talking

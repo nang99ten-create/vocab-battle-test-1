@@ -35,7 +35,7 @@ window.KyNang = (function () {
     } return o;
   }
   const soBai = l => Object.values(N.hs.hoc[l + '-nt'] || {}).filter(x => x >= 60).length;
-  const canNen = () => { const H = TH.H; return !!H && H.k === 'ja-n5' && soBai('ja') < 9 && !doc('ntbo:ja', 0); };   // tiếng Trung có lời nhắc riêng trong tu-hoc-ui.js
+  const canNen = () => { const H = TH.H; return !!H && H.k === 'ja-n5' && soBai('ja') < 9 && !TH.lay().bo; };   // tiếng Trung có lời nhắc riêng trong tu-hoc-ui.js
   const bat = () => { const x = doc('thro', null); return lang() === 'ja' && (x === null ? canNen() : !!x); };
   const ro = k => (TH.H && lang() === 'ja' && /^[ぁ-ゖァ-ヺー～〜]+$/.test(k) && bat() ? romaji(k) : '');
   const nutRo = (O, lai) => { if (lang() === 'ja') O.append(nut(bat() ? 'Ẩn romaji' : 'Hiện romaji', false, () => { ghi('thro', bat() ? 0 : 1); lai(); }, 'chu')); };
@@ -43,7 +43,7 @@ window.KyNang = (function () {
   function nhac(O) {
     if (!canNen()) return; const d = el('div', 'knnhac'), h = el('div', 'hang');
     d.append(el('b', '', 'Chưa đọc được Hiragana?'), el('p', '', 'Học bảng chữ trước, mỗi hàng khoảng 5 phút. Đọc được rồi thì nhớ từ mới nhanh hơn nhiều.'));
-    h.append(nut(soBai('ja') ? 'Học tiếp bảng chữ' : 'Học bảng chữ trước', false, () => { TH.ve('kn'); dsBai(); }, 'nut chinh'), nut('Tôi đọc được rồi', false, () => { ghi('ntbo:ja', 1); TH.ve('nay'); }, 'nut')); d.append(h); O.append(d);
+    h.append(nut(soBai('ja') ? 'Học tiếp bảng chữ' : 'Học bảng chữ trước', false, () => { TH.ve('kn'); dsBai(); }, 'nut chinh'), nut('Bỏ qua bảng chữ', false, () => window.HocVuot.boQua(), 'nut')); d.append(h); O.append(d);
   }
   /* Học xong bài hôm nay thì gợi ý đúng một bài luyện, mỗi ngày một kiểu */
   function goiY(O) {
@@ -83,6 +83,8 @@ window.KyNang = (function () {
     nhom('Nghe và nói', 'Nên có tai nghe và micro.');
     muc('Nói theo', 'Nghe mẫu, nói lại, máy chỉ ra từ nào chưa rõ.', 'Luyện', () => luyenCau('p'));
     muc('Hội thoại', 'Nghe đoạn ngắn, trả lời câu hỏi, rồi nhập vai.', 'Chọn bài', dsHoi, 'Đã làm ' + ht + '/8 bài');
+    nhom('Đọc', 'Chạm vào từ chưa biết để xem nghĩa.');
+    muc('Truyện ngắn', 'Truyện riêng của các chiến binh trong game, mỗi truyện 2 phút.', 'Chọn truyện', dsTruyen, 'Đã đọc ' + Object.keys(D[l + '-tr'] || {}).length + '/4 truyện');
   }
 
   /* ==================== 1. HỌC ĐỌC TỪ SỐ 0 ==================== */
@@ -241,5 +243,20 @@ window.KyNang = (function () {
     }
   }
   $('#thve').addEventListener('click', () => { lan++; P.classList.remove('kn'); dungMic(); im(); }, true); document.querySelectorAll('#thtab button').forEach(b => b.addEventListener('click', () => { lan++; dungMic(); }, true));
-  return { ve, nhac, goiY, ro, nutRo, romaji, soNoi, dsBai, bai, hoiThoai, doTrinh, deNen, noi };
+  /* ---------- truyện ngắn: đọc từng câu, nghĩa ẩn sẵn, bấm câu nào hiện nghĩa câu đó, xong thì trả lời 3 câu ---------- */
+  async function dsTruyen() {
+    const l = lang(); man('Truyện ngắn'); const B = await tai('tr-' + l); if (!B) return; const D = N.hs.hoc[l + '-tr'] || {}, o = el('div', 'knds');
+    B.forEach((b, i) => { const x = nut('', false, () => truyen(i), 'knbai'), t = el('span', '', b.t), C = N.cap(b.k); x.removeAttribute('aria-pressed'); if (l === 'en') t.lang = 'en'; const g = el('small', '', b.g); g.lang = 'vi'; t.append(g); x.append(t, el('i', '', D[i] != null ? D[i] + '%' : C ? C.ten : '')); o.append(x); }); P.append(o);
+  }
+  async function truyen(i) {
+    const l = lang(), m = man('Truyện ngắn', ['Danh sách truyện', dsTruyen]), B = await tai('tr-' + l); if (!B) return; const b = B[i], h1 = el('h2', '', b.t); if (l === 'en') h1.lang = 'en'; P.append(h1, el('p', 'knghi', b.g)); let chay = 0;
+    const D = el('div', 'kntr'), dong = b.c.map(([, f, n]) => { const d = el('div', 'knc2'), g = el('div'); TR.cau(g, f, l, { hoi: TH.hoiKL }); const ng = el('p', 'nho', n); ng.hidden = true; const h = el('div', 'kntn'), v = nut('Nghĩa', false, () => { ng.hidden = !ng.hidden; v.setAttribute('aria-pressed', !ng.hidden); }, 'chu'), loa = TR.nutNghe(tron(f), l); loa.onclick = () => { chay++; noi(tron(f)); }; h.append(loa, v); d.append(g, h, ng); D.append(d); return d; });
+    const phat = nut('Nghe cả truyện', false, async () => { if (phat.dataset.on) { chay++; im(); return; } const c = ++chay; phat.dataset.on = 1; phat.textContent = 'Dừng'; for (let j = 0; j < dong.length; j++) { if (c !== chay || !dang(m)) break; dong.forEach((d, k) => d.classList.toggle('dang', k === j)); dong[j].scrollIntoView({ block: 'nearest', behavior: 'smooth' }); await noi(tron(b.c[j][1])); await new Promise(r => setTimeout(r, 300)); } dong.forEach(d => d.classList.remove('dang')); delete phat.dataset.on; phat.textContent = 'Nghe lại cả truyện'; }, 'nut chinh');
+    const an = nut('Hiện hết nghĩa', false, () => { const h = an.getAttribute('aria-pressed') !== 'true'; an.setAttribute('aria-pressed', h); an.textContent = h ? 'Ẩn hết nghĩa' : 'Hiện hết nghĩa'; dong.forEach(d => { d.lastChild.hidden = !h; }); }, 'nut'), h = el('div', 'hang'), e = el('p', 'loi', ''); e.id = 'knbao'; h.append(phat, an); P.append(h, e, D, nut('Đọc xong, trả lời câu hỏi', false, hoi, 'nut chinh to'));
+    function hoi() {
+      let j = 0, d = 0; const n = b.h.length, cau = () => { const m2 = man('Truyện ngắn', ['Về truyện', () => truyen(i)]); if (j >= n) { const nv = luuDiem(l + '-tr', i, d, n); return ketQua(d, n, [d === n ? 'Bạn hiểu trọn câu chuyện rồi.' : 'Đọc lại một lượt, để ý chỗ vừa trả lời sai nhé.'], nv, [...(B[i + 1] ? [['Truyện tiếp theo', () => truyen(i + 1)]] : []), ['Đọc lại', () => truyen(i)], ['Danh sách truyện', dsTruyen]]); }
+        thanh(j, n, b.t); const [q, ok, ...sai] = b.h[j], O = el('div', 'thq'), t = el('h2', '', q); if (l === 'en') t.lang = 'en'; O.append(t); P.append(O); dapAn(O, xao([{ t: ok, dung: 1 }, ...sai.map(t => ({ t }))]), l === 'en' ? 'en' : 'vi', x => { if (x) d++; const r = el('div', 'hang'), t = nut('Tiếp', false, () => { j++; cau(); }, 'nut chinh'); r.append(t); P.append(r); if (dang(m2)) t.focus({ preventScroll: true }); }); }; cau();
+    }
+  }
+  return { man, thanh, dapAn, ketQua, luuDiem, tai, noi, chu, P, dang, ve, nhac, goiY, ro, nutRo, romaji, soNoi, dsBai, bai, hoiThoai, truyen, dsTruyen, doTrinh, deNen };
 })();
