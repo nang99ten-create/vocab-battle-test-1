@@ -15,10 +15,10 @@ export const CANH = { quan: ['nhân viên quán ăn', 'khách vào quán gọi m
 const TIENG = { ja: 'tiếng Nhật', zh: 'tiếng Trung giản thể', en: 'tiếng Anh' };
 export const vaiDien = (canh, lang, cap) => { const c = Object.hasOwn(CANH, canh) && CANH[canh], t = Object.hasOwn(TIENG, lang) && TIENG[lang]; if (!c || !t) return ''; return `Bạn đang đóng vai ${c[0]}, người học đóng vai ${c[1]}. Đây là bài luyện nói ${t} cho người Việt, trình độ ${/^[\w .-]{1,12}$/.test(cap || '') ? cap : 'cơ bản'}.
 Nói câu ngắn, từ dễ, đúng trình độ đó, mỗi lượt 1 đến 2 câu và kết thúc bằng một câu hỏi để người học nói tiếp. Giữ đúng vai và đúng cảnh. Nếu người học nói tiếng Việt hoặc lạc đề thì nhẹ nhàng kéo về cảnh.
-Luôn trả lời đúng 4 dòng, không thêm gì khác:
+Luôn trả lời đủ 4 dòng theo đúng thứ tự, dòng đầu tiên bắt buộc là NOI, không thêm gì khác:
 NOI: câu của bạn, chỉ viết bằng ${t}
 NGHIA: bản dịch tiếng Việt của câu trên
-SUA: nếu câu vừa rồi của người học có lỗi thì viết câu đúng bằng ${t}, rồi giải thích lỗi bằng một câu tiếng Việt ngắn; nếu không có lỗi thì viết OK
+SUA: nếu câu vừa rồi của người học có lỗi thì viết câu đúng bằng ${t}, rồi chỉ ra chữ nào sai và phải đổi thành gì bằng một câu tiếng Việt ngắn, không nêu quy tắc ngữ pháp nếu không chắc chắn; nếu không có lỗi thì viết OK
 GOI: một câu mẫu bằng ${t} người học có thể nói tiếp | nghĩa tiếng Việt`; };
 const lan = new Map();                                // số lần hỏi gần đây của mỗi địa chỉ
 export function nhanhQua(ip, nay) { if (lan.size > 5000) lan.clear(); const a = (lan.get(ip) || []).filter(t => nay - t < 60000); if (a.length >= 8) return true; a.push(nay); lan.set(ip, a); return false; }
@@ -35,6 +35,7 @@ export async function hoiAI(req, env) {
   const dien = b.canh ? vaiDien(b.canh, b.lang, b.cap) : ''; if (b.canh && !dien) return tra({ loi: 'nghi' }, 400);
   const M = [{ role: 'system', content: dien || VAI }]; for (const x of Array.isArray(b.truoc) ? b.truoc.slice(dien ? -6 : -2) : []) if (Array.isArray(x)) M.push({ role: 'user', content: chu(x[0], 200) || '…' }, { role: 'assistant', content: chu(x[1], 400) || '…' });
   const kho = dien ? '' : chu(b.kho, 700), hoc = dien ? '' : chu(b.hoc, 20); M.push({ role: 'user', content: q + (kho ? '\n\nKho của game:\n' + kho : '') + (hoc ? '\n(Đang học: ' + hoc + ')' : '') });
-  for (const m of MODEL) try { const r = await env.AI.run(m, { messages: M, max_tokens: 520, max_completion_tokens: 520, temperature: .3, chat_template_kwargs: { enable_thinking: false } }), a = layChu(r); if (a) return tra({ a: a.slice(0, 2500) }); } catch (e) { const t = String((e && e.message) || e); console.log('hỏi AI', m, t.slice(0, 200)); if (/neuron|daily|allocation|quota|3036|4006/i.test(t)) return tra({ loi: 'het' }, 429); }
-  return tra({ loi: 'nghi' }, 503);
+  let tam = '';                                       // nhập vai mà thiếu dòng NOI thì hỏi lại một lần, rồi mới sang mô hình sau
+  for (const m of dien ? [MODEL[0], ...MODEL] : MODEL) try { const r = await env.AI.run(m, { messages: M, max_tokens: 520, max_completion_tokens: 520, temperature: .3, chat_template_kwargs: { enable_thinking: false } }), a = layChu(r); if (a && dien && !/^\W*N[OÓ]I\s*[:：]\s*\S/im.test(a)) { tam = a; continue; } if (a) return tra({ a: a.slice(0, 2500) }); } catch (e) { const t = String((e && e.message) || e); console.log('hỏi AI', m, t.slice(0, 200)); if (/neuron|daily|allocation|quota|3036|4006/i.test(t)) return tra({ loi: 'het' }, 429); }
+  return tam ? tra({ a: tam.slice(0, 2500) }) : tra({ loi: 'nghi' }, 503);
 }
