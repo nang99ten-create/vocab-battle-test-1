@@ -43,6 +43,7 @@ fs.writeFileSync(path.join(DIST, '_headers'), [
   '/kho/*', '  Cache-Control: no-cache',
   '/hoc/*', '  Cache-Control: no-cache',
   '/sprites/*', '  Cache-Control: public, max-age=86400',
+  '/hinh/*', '  Cache-Control: public, max-age=604800',
   '/index.html', '  Cache-Control: no-cache',
   '/doi-khang', '  Cache-Control: no-cache',
   '/doi-khang.html', '  Cache-Control: no-cache',

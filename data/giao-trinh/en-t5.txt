@@ -1,0 +1,68 @@
+# Tổ chức công ty
+chude: Công việc và công ty
+cau: ~
+np: be responsible for / be in charge of ;; be capable of + V-ing
+# Tuyển dụng
+chude: Hợp tác và quan hệ; Tính cách và con người
+cau: ~
+np: be subject to ;; be entitled to
+# Hội họp
+chude: Giao tiếp và ngôn ngữ
+cau: ~
+np: be committed to + V-ing ;; by + V-ing
+# Tài chính, ngân hàng
+chude: Tiền bạc và mua bán
+cau: ~
+np: on + V-ing / upon + N ;; given / considering
+# Hợp đồng
+chude: Pháp luật và chính trị
+cau: ~
+np: prior to ;; along with / together with
+# Sản xuất
+chude: Khoa học và công nghệ
+cau: ~
+np: on behalf of ;; in accordance with
+# Vận chuyển, tồn kho
+chude: Quần áo và ngoại hình; Số lượng và đo lường
+cau: ~
+np: in the event of ;; as of
+# Du lịch, khách sạn
+chude: Đi lại và du lịch; Nơi chốn và phương hướng
+cau: ~
+np: Danh từ ghép ;; by far
+# Sự kiện, tiệc
+chude: Ăn uống; Nhà cửa và đồ dùng
+cau: ~
+np: much / far / a lot + so sánh hơn ;; So sánh gấp bội ;; Trạng từ hardly / scarcely / barely
+# Sức khỏe, phúc lợi
+chude: Cơ thể và sức khỏe; Cảm xúc
+cau: ~
+np: giới từ + which / whom ;; some of whom / most of which
+# Truyền thông, quảng cáo
+chude: Nghệ thuật và giải trí; Thể thao và thi đấu
+cau: ~
+np: try + to V / V-ing ;; regret + to V / V-ing
+# Nghiên cứu thị trường
+chude: Suy nghĩ và ý kiến
+cau: ~
+np: would rather + S + quá khứ ;; It is time + quá khứ đơn
+# Đào tạo, lịch làm việc
+chude: Trường học và học tập; Thời gian
+cau: ~
+np: It is essential / vital that + V nguyên mẫu ;; It is ... that (câu chẻ)
+# Mở rộng kinh doanh
+chude: Thay đổi và phát triển
+cau: ~
+np: What ... is ... (câu chẻ) ;; Điều kiện hỗn hợp
+# Cộng đồng, môi trường
+chude: Thiên nhiên và thời tiết; Động vật và cây cối; Xã hội và văn hóa
+cau: ~
+np: But for / Without ;; Đảo ngữ với never / rarely / seldom
+# Báo cáo
+chude: Tính chất và trạng thái; Mức độ và cách thức
+cau: ~
+np: Đảo ngữ với not only ;; Only when / Only after + đảo ngữ
+# Ôn và bổ sung
+chude: *
+cau: ~
+np: Hardly ... when / No sooner ... than ;; Had I known / Should you need / Were I ;; thereby + V-ing

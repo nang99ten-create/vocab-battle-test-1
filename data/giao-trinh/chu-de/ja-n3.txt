@@ -1,0 +1,1751 @@
+# Bài 1: Con người và gia đình (1)
+相手	あいて	đối phương, đối tượng
+女子	じょし	con gái, nữ
+誕生	たんじょう	sự ra đời
+生まれ	うまれ	sự ra đời, nơi sinh
+友人	ゆうじん	bạn hữu
+少女	しょうじょ	thiếu nữ
+少年	しょうねん	thiếu niên
+男子	だんし	con trai, nam
+性	せい	giới tính, bản tính
+メンバー		thành viên
+ママ		mẹ, má
+連れ	つれ	người đi cùng
+女優	じょゆう	nữ diễn viên
+母親	ははおや	người mẹ
+父親	ちちおや	người cha
+記者	きしゃ	phóng viên
+住宅	じゅうたく	nhà ở
+年齢	ねんれい	tuổi tác
+美人	びじん	người đẹp
+しまい		phần cuối, hết
+味方	みかた	đồng minh, phe ta
+夫婦	ふうふ	vợ chồng
+# Bài 2: Thời gian (1)
+日中	にっちゅう	trong ngày, ban ngày
+今日	こんにち	ngày nay
+日	にち	ngày, Nhật Bản
+時	とき	lúc, khi
+以前	いぜん	trước đây
+過去	かこ	quá khứ
+事件	じけん	vụ án, sự kiện
+最終	さいしゅう	cuối cùng, sau chót
+週間	しゅうかん	tuần lễ
+年間	ねんかん	suốt năm, thời gian năm
+当時	とうじ	lúc đó, thời đó
+期間	きかん	thời kỳ, khoảng thời gian
+記録	きろく	ghi chép, kỷ lục
+時期	じき	thời kỳ, lúc
+度	たび	mỗi lần, lần
+瞬間	しゅんかん	chốc lát, tích tắc
+デート		hẹn hò
+一時	いちじ	một lúc, tạm thời
+先日	せんじつ	mấy hôm trước
+# Bài 3: Cơ thể và sức khỏe (1)
+非常	ひじょう	khẩn cấp
+疲れ	つかれ	sự mệt mỏi
+機関	きかん	cơ quan, tổ chức
+死亡	しぼう	tử vong
+辛い	つらい	khổ sở, đau đớn
+不足	ふそく	thiếu hụt
+医療	いりょう	y tế
+痛み	いたみ	cơn đau
+笑顔	えがお	khuôn mặt tươi cười
+手術	しゅじゅつ	phẫu thuật
+被害	ひがい	thiệt hại, tổn hại
+神経	しんけい	thần kinh
+身体	しんたい	thân thể
+困難	こんなん	khó khăn
+患者	かんじゃ	bệnh nhân
+異常	いじょう	bất thường
+健康	けんこう	sức khỏe
+医師	いし	bác sĩ (trang trọng)
+# Bài 4: Ăn uống (1)
+ビール		bia
+生	なま	sống, tươi
+ワイン		rượu vang
+バン		xe tải nhỏ, bùm
+弁当	べんとう	cơm hộp (nói chung)
+臭い	くさい	hôi, thối
+チーズ		phô mai
+議会	ぎかい	quốc hội, nghị viện
+食う	くう	ăn (nam, thô)
+香り	かおり	hương thơm
+材料	ざいりょう	nguyên liệu
+食料	しょくりょう	thực phẩm (nói chung)
+スープ		món súp
+ミルク		sữa
+酒	さけ	rượu sake
+ジュース		nước ép
+お昼	おひる	giờ trưa, bữa trưa
+熱中	ねっちゅう	say mê
+新鮮	しんせん	tươi mới
+菓子	かし	bánh kẹo (nói chung)
+クリーム		kem (tươi, bôi da)
+石油	せきゆ	dầu mỏ
+# Bài 5: Con người và gia đình (2)
+恋人	こいびと	người yêu
+悪魔	あくま	ác quỷ
+姉妹	しまい	chị em gái
+王子	おうじ	hoàng tử
+親友	しんゆう	bạn thân
+夫人	ふじん	phu nhân
+金持ち	かねもち	kẻ giàu có
+同僚	どうりょう	đồng nghiệp
+離婚	りこん	ly hôn
+ダイヤ		kim cương, lịch chạy tàu
+老人	ろうじん	người cao tuổi
+青年	せいねん	thanh niên
+歌手	かしゅ	ca sĩ
+主婦	しゅふ	bà nội trợ
+成人	せいじん	người trưởng thành
+婦人	ふじん	phụ nữ (trang trọng)
+婚約	こんやく	đính hôn
+王	おう	vua
+家事	かじ	việc nhà
+大使	たいし	đại sứ
+双子	ふたご	song sinh
+ボーイ		bồi bàn, cậu bé
+# Bài 6: Tiền bạc và mua bán (1)
+ね		nhé, nhỉ
+ただ		miễn phí, chỉ
+無料	むりょう	miễn phí
+カード		thẻ
+販売	はんばい	bán hàng
+交換	こうかん	trao đổi
+商品	しょうひん	sản phẩm, hàng hóa
+市場	いちば	khu chợ
+担当	たんとう	đảm nhiệm, phụ trách
+収入	しゅうにゅう	thu nhập
+金	かね	tiền, kim loại
+評価	ひょうか	đánh giá
+食品	しょくひん	thực phẩm (chế biến)
+価値	かち	giá trị
+得る	える	đạt được
+製品	せいひん	sản phẩm (chế tạo)
+料金	りょうきん	phí, tiền cước
+価格	かかく	giá cả (trang trọng)
+比較	ひかく	so sánh (danh từ)
+いち		chợ phiên
+利益	りえき	lợi nhuận, lợi ích
+財産	ざいさん	tài sản
+# Bài 7: Nơi chốn và phương hướng (1)
+日本	にっぽん	nước Nhật Bản
+中	ちゅう	trung bình, bên trong
+部分	ぶぶん	bộ phận, phần
+方	ほう	phía, hướng
+全国	ぜんこく	toàn quốc
+中心	ちゅうしん	trung tâm, tâm điểm
+地域	ちいき	khu vực, vùng
+地方	ちほう	địa phương
+方向	ほうこう	phương hướng
+上	うわ	phần trên
+都市	とし	đô thị
+トップ		đứng đầu
+土地	とち	đất đai
+センター		trung tâm
+位置	いち	vị trí
+現場	げんば	hiện trường
+県	けん	tỉnh (của Nhật)
+権利	けんり	quyền lợi
+中央	ちゅうおう	trung ương
+左右	さゆう	trái phải
+辺り	あたり	vùng xung quanh
+場	ば	nơi, tình huống
+表面	ひょうめん	bề mặt
+地区	ちく	quận, khu
+# Bài 8: Đi lại và du lịch (1)
+観光	かんこう	tham quan du lịch
+中止	ちゅうし	hủy, dừng
+カー		xe hơi, ô tô con
+駐車	ちゅうしゃ	đỗ xe
+鉄道	てつどう	đường sắt
+到着	とうちゃく	đến nơi
+道路	どうろ	đường sá
+トラック		xe tải
+飛行	ひこう	chuyến bay, sự bay
+列車	れっしゃ	đoàn tàu
+信号	しんごう	đèn tín hiệu
+ドライブ		lái xe dạo chơi
+航空	こうくう	hàng không
+入場	にゅうじょう	vào cửa
+下り	くだり	xuống dốc, chiều đi xuống
+乗客	じょうきゃく	hành khách
+宿泊	しゅくはく	trọ, lưu trú
+# Bài 9: Nhà cửa và đồ dùng (1)
+セット		bộ (đồ), cài đặt
+間	ま	khoảng trống, gian phòng
+地下	ちか	dưới lòng đất
+バッグ		cái túi
+型	かた	khuôn mẫu, kiểu
+金属	きんぞく	kim loại
+台	だい	bệ, chiếc (máy móc)
+タオル		khăn tắm
+屋根	やね	mái nhà
+座席	ざせき	ghế ngồi (trên xe)
+グラス		cái ly
+小屋	こや	túp lều
+空き	あき	chỗ trống
+一家	いっか	cả nhà
+パイプ		ống, tẩu thuốc
+家具	かぐ	đồ nội thất
+ベンチ		ghế dài
+流す	ながす	làm chảy, xả
+表	ひょう	bảng, bề mặt
+テント		cái lều
+毛布	もうふ	cái chăn
+金庫	きんこ	két sắt
+# Bài 10: Từ nối và đại từ (1)
+あっ		a, ôi (ngạc nhiên)
+何か	なにか	cái gì đó
+そして		và, rồi
+だって		nhưng, tại vì
+いえ		không (đáp lại)
+何	なに	cái gì
+全て	すべて	toàn bộ, tất cả
+誰か	だれか	ai đó
+どんな		như thế nào (loại)
+しかも		hơn nữa lại
+来	らい	tới, sau
+それぞれ		từng cái, mỗi
+これら		những cái này
+感謝	かんしゃ	cảm tạ, biết ơn
+以来	いらい	kể từ đó
+いずれ		sớm muộn, một lúc nào đó
+そこで		do đó, thế là
+何で	なんで	tại sao
+それでも		tuy vậy
+あるいは		hoặc, có lẽ
+だが		tuy nhiên, nhưng
+ノー		không (từ chối)
+# Bài 11: Mức độ và cách thức (1)
+何でも	なんでも	bất cứ cái gì
+今回	こんかい	lần này
+ずっと		suốt, mãi
+かなり		khá, tương đối
+全く	まったく	hoàn toàn, thật là
+全体	ぜんたい	toàn thể
+なお		hơn nữa, vẫn
+一方	いっぽう	một mặt, mặt khác
+ほぼ		gần như, khoảng
+ちゃんと		đàng hoàng, cẩn thận
+じゃあ		vậy, thế thì
+結局	けっきょく	rốt cuộc, kết cục
+現在	げんざい	hiện tại
+後	のち	sau này
+実は	じつは	thật ra
+常に	つねに	luôn luôn (trang trọng)
+普段	ふだん	thường ngày
+そのうち		chẳng bao lâu
+さて		nào, thế thì
+別に	べつに	không có gì đặc biệt
+# Bài 12: Thiên nhiên và thời tiết (1)
+で		xuất thân, lượng ra
+地球	ちきゅう	trái đất
+流れ	ながれ	dòng chảy
+自然	しぜん	thiên nhiên
+スター		ngôi sao (nổi tiếng)
+当然	とうぜん	đương nhiên
+爆発	ばくはつ	nổ, bùng nổ
+見事	みごと	tuyệt vời, ngoạn mục
+宇宙	うちゅう	vũ trụ
+気温	きおん	nhiệt độ không khí
+太陽	たいよう	mặt trời
+温度	おんど	nhiệt độ
+風景	ふうけい	phong cảnh
+地	ち	đất, mặt đất
+ヨーロッパ		châu Âu
+登山	とざん	leo núi
+予報	よほう	dự báo
+スキー		trượt tuyết
+汚染	おせん	ô nhiễm
+流れる	ながれる	chảy, trôi
+豊富	ほうふ	phong phú
+# Bài 13: Cảm xúc (1)
+感じ	かんじ	cảm giác, ấn tượng
+不安	ふあん	bất an
+幸せ	しあわせ	hạnh phúc (cảm giác)
+感じる	かんじる	cảm thấy
+ミス		lỗi, sai sót
+好み	このみ	sở thích, gu
+無駄	むだ	lãng phí
+希望	きぼう	hy vọng
+満足	まんぞく	thỏa mãn
+感覚	かんかく	cảm giác, giác quan
+別れ	わかれ	sự chia ly
+一生	いっしょう	cả đời
+思い出	おもいで	kỷ niệm
+喜び	よろこび	niềm vui
+必死	ひっし	quyết tâm, liều mạng
+笑い	わらい	tiếng cười
+願い	ねがい	nguyện vọng
+びっくり		sự giật mình
+得意	とくい	sở trường, đắc ý
+# Bài 14: Trường học và học tập (1)
+基本	きほん	cơ bản
+程度	ていど	mức độ
+教授	きょうじゅ	giáo sư
+指導	しどう	chỉ đạo, hướng dẫn
+学習	がくしゅう	việc học tập
+検査	けんさ	kiểm tra, xét nghiệm
+知識	ちしき	tri thức
+実行	じっこう	thi hành
+博士	はかせ	tiến sĩ
+学者	がくしゃ	học giả
+中学	ちゅうがく	trung học cơ sở
+学ぶ	まなぶ	học hỏi
+訓練	くんれん	huấn luyện
+出身	しゅっしん	xuất thân
+教師	きょうし	giáo viên
+位	くらい	khoảng, địa vị
+体育	たいいく	giáo dục thể chất
+完了	かんりょう	kết thúc, hoàn tất
+留学	りゅうがく	du học
+# Bài 15: Thời gian (2)
+日曜	にちよう	chủ nhật (nói tắt)
+一瞬	いっしゅん	khoảnh khắc
+外出	がいしゅつ	đi ra ngoài (việc)
+クリスマス		lễ Giáng sinh
+手間	てま	công sức, thời gian
+金曜	きんよう	thứ sáu (nói tắt)
+土曜	どよう	thứ bảy (nói tắt)
+頃	ころ	khoảng, thời điểm
+月曜	げつよう	thứ hai (nói tắt)
+長期	ちょうき	dài hạn
+近代	きんだい	cận đại
+土産	みやげ	quà đặc sản
+夜中	よなか	nửa đêm
+少々	しょうしょう	một chút (lịch sự)
+日付	ひづけ	ngày tháng
+休暇	きゅうか	kỳ nghỉ phép
+時刻	じこく	thời khắc, giờ giấc
+曜日	ようび	thứ (trong tuần)
+秒	びょう	giây
+# Bài 16: Quần áo và ngoại hình (1)
+切れ	きれ	mảnh, miếng
+選択	せんたく	lựa chọn, chọn lọc
+スタイル		phong cách, vóc dáng
+ピン		ghim, chốt
+魅力	みりょく	sức hấp dẫn
+ドレス		váy đầm
+流行	りゅうこう	thịnh hành, mốt
+模様	もよう	hoa văn
+髪の毛	かみのけ	sợi tóc
+マイク		cái micro
+ベルト		dây lưng
+オーバー		áo khoác dài, vượt quá
+宝石	ほうせき	đá quý
+ライター		bật lửa
+ロケット		tên lửa
+隠す	かくす	giấu
+似合う	にあう	hợp, vừa (với ai)
+丸	まる	hình tròn
+生地	きじ	vải, chất liệu
+服装	ふくそう	trang phục
+豪華	ごうか	sang trọng
+典型	てんけい	điển hình
+真っ赤	まっか	đỏ rực
+# Bài 17: Giao tiếp và ngôn ngữ (1)
+言う	ゆう	nói, bảo
+発表	はっぴょう	công bố
+記事	きじ	bài báo
+確認	かくにん	xác nhận
+話題	わだい	chủ đề nói chuyện
+内容	ないよう	nội dung
+文字	もじ	chữ cái, ký tự
+参考	さんこう	tham khảo
+報告	ほうこく	báo cáo
+表現	ひょうげん	biểu hiện, diễn đạt
+コード		mã, dây điện
+注目	ちゅうもく	chú ý, để mắt
+本物	ほんもの	đồ thật
+申し訳	もうしわけ	lời xin lỗi, bào chữa
+言語	げんご	ngôn ngữ
+通信	つうしん	thông tin liên lạc
+直接	ちょくせつ	trực tiếp
+名	な	danh, tên
+広告	こうこく	quảng cáo
+主張	しゅちょう	chủ trương, khẳng định
+注文	ちゅうもん	đặt hàng, gọi món
+# Bài 18: Thay đổi và phát triển (1)
+結果	けっか	kết quả
+しまう		làm xong mất, cất
+活動	かつどう	hoạt động
+開始	かいし	khởi đầu, bắt đầu
+効果	こうか	hiệu quả
+変化	へんか	sự biến đổi
+変更	へんこう	thay đổi (kế hoạch)
+そのまま		cứ như thế, giữ nguyên
+無し	なし	không có
+回復	かいふく	hồi phục
+未来	みらい	tương lai (xa)
+成長	せいちょう	trưởng thành, tăng trưởng
+発展	はってん	phát triển, mở rộng
+様々	さまざま	nhiều loại khác nhau
+完成	かんせい	hoàn thành
+起こる	おこる	xảy ra
+増加	ぞうか	gia tăng
+# Bài 19: Số lượng và đo lường (1)
+あと		dấu vết
+最高	さいこう	tuyệt nhất, cao nhất
+違い	ちがい	sự khác biệt
+分	ぶん	phần
+回	かい	lần, số lần
+数	かず	số, số lượng
+消費	しょうひ	tiêu dùng
+最低	さいてい	thấp nhất, tồi tệ
+高速	こうそく	cao tốc
+大部分	だいぶぶん	đại bộ phận
+速度	そくど	tốc độ
+同様	どうよう	tương tự
+体重	たいじゅう	cân nặng
+トン		tấn
+目標	もくひょう	mục tiêu
+数字	すうじ	chữ số
+合計	ごうけい	tổng cộng
+拡大	かくだい	mở rộng, phóng to
+# Bài 20: Cơ thể và sức khỏe (2)
+呼吸	こきゅう	hô hấp
+筋肉	きんにく	cơ bắp
+表情	ひょうじょう	nét mặt
+心臓	しんぞう	trái tim (cơ quan)
+睡眠	すいみん	giấc ngủ
+予防	よぼう	phòng bệnh, dự phòng
+頭痛	ずつう	đau đầu
+面	めん	mặt, mặt nạ
+緊張	きんちょう	căng thẳng
+苦痛	くつう	nỗi đau đớn
+混乱	こんらん	hỗn loạn
+食欲	しょくよく	sự thèm ăn
+怪我	けが	vết thương, bị thương
+症状	しょうじょう	triệu chứng
+景気	けいき	tình hình kinh tế
+救助	きゅうじょ	cứu hộ
+グランド		sân vận động, sân chơi
+身	み	thân mình
+# Bài 21: Hợp tác và quan hệ (1)
+参加	さんか	tham gia
+全員	ぜんいん	toàn thể mọi người
+関連	かんれん	liên quan
+今後	こんご	từ nay về sau
+協力	きょうりょく	hợp tác, cộng tác
+能力	のうりょく	năng lực
+解決	かいけつ	giải quyết
+グループ		nhóm
+無事	ぶじ	bình an vô sự
+守る	まもる	bảo vệ, tuân thủ
+会員	かいいん	hội viên
+信頼	しんらい	tin cậy
+役割	やくわり	vai trò, phận sự
+チャンス		cơ hội, dịp may
+義務	ぎむ	nghĩa vụ
+次第	しだい	tùy theo, ngay khi
+引退	いんたい	giải nghệ, nghỉ hưu
+信用	しんよう	tín nhiệm
+# Bài 22: Công việc và công ty (1)
+作品	さくひん	tác phẩm
+企業	きぎょう	doanh nghiệp
+個人	こじん	cá nhân
+プロ		chuyên nghiệp
+作業	さぎょう	công việc, thao tác
+サービス		dịch vụ
+出会い	であい	cuộc gặp gỡ
+契約	けいやく	hợp đồng
+迎え	むかえ	sự đón
+営業	えいぎょう	kinh doanh
+労働	ろうどう	lao động
+仲間	なかま	đồng bọn, bạn bè
+経営	けいえい	quản lý kinh doanh
+会	かい	hội, cuộc gặp
+委員	いいん	ủy viên
+維持	いじ	duy trì
+働き	はたらき	công việc, tác dụng
+# Bài 23: Tính chất và trạng thái (1)
+まあ		ôi, cũng được
+重要	じゅうよう	trọng yếu
+可能	かのう	có thể, khả năng
+実際	じっさい	thực tế
+つまり		tóm lại
+状態	じょうたい	trạng thái
+新た	あらた	mới mẻ
+よい		tốt, được
+大	だい	đại, lớn
+安定	あんてい	ổn định
+明らか	あきらか	rõ ràng, hiển nhiên
+相当	そうとう	tương đương, khá
+影響	えいきょう	ảnh hưởng
+集中	しゅうちゅう	tập trung
+日常	にちじょう	ngày thường
+環境	かんきょう	môi trường
+苦手	にがて	kém, không giỏi
+意外	いがい	bất ngờ, ngoài dự đoán
+強力	きょうりょく	mạnh mẽ, hùng mạnh
+# Bài 24: Suy nghĩ và ý kiến (1)
+考え	かんがえ	suy nghĩ, ý tưởng
+せい		tại, do lỗi của
+決定	けってい	quyết định (chính thức)
+存在	そんざい	tồn tại
+主義	しゅぎ	chủ nghĩa
+理解	りかい	lý giải, hiểu
+目的	もくてき	mục đích
+間違い	まちがい	sự nhầm lẫn
+期待	きたい	kỳ vọng
+意識	いしき	ý thức
+精神	せいしん	tinh thần
+記憶	きおく	ký ức, trí nhớ
+事実	じじつ	sự thật, thực tế
+支配	しはい	thống trị, chi phối
+判断	はんだん	phán đoán
+面倒	めんどう	phiền phức
+いけない		không được
+立場	たちば	lập trường
+# Bài 25: Mức độ và cách thức (2)
+よろしく		gửi lời hỏi thăm, tốt
+いつか		một ngày nào đó
+再び	ふたたび	một lần nữa (trang trọng)
+まさに		chính xác là, đúng là
+まさか		không lẽ nào
+ゆっくり		từ từ, thong thả
+主に	おもに	chủ yếu
+とにかく		dù sao đi nữa
+他	た	cái khác, ngoài ra
+現代	げんだい	hiện đại
+まるで		cứ như là, hoàn toàn
+既に	すでに	đã, rồi (trang trọng)
+唯一	ゆいいつ	duy nhất
+いつでも		bất cứ lúc nào
+多少	たしょう	ít nhiều
+何とか	なんとか	bằng cách nào đó
+やや		hơi, có phần
+あんまり		không ... lắm (văn nói)
+単に	たんに	đơn giản là
+約	やく	khoảng, độ chừng
+大半	たいはん	quá nửa, phần lớn
+# Bài 26: Tính cách và con người (1)
+者	もの	người (khiêm nhường)
+絶対	ぜったい	tuyệt đối
+完全	かんぜん	hoàn toàn, hoàn hảo
+自身	じしん	chính bản thân
+本人	ほんにん	chính người đó
+正直	しょうじき	thật thà
+人物	じんぶつ	nhân vật
+正確	せいかく	chính xác
+性格	せいかく	tính cách
+努力	どりょく	nỗ lực
+他人	たにん	người khác, người lạ
+馬鹿	ばか	đồ ngốc
+傾向	けいこう	khuynh hướng
+正体	しょうたい	bản chất thật, danh tính thật
+冷静	れいせい	bình tĩnh
+我慢	がまん	chịu đựng
+態度	たいど	thái độ
+雰囲気	ふんいき	bầu không khí
+勇気	ゆうき	dũng cảm
+天然	てんねん	tự nhiên, thiên nhiên
+思わず	おもわず	bất giác, vô ý
+豊か	ゆたか	giàu có, phong phú
+快適	かいてき	thoải mái, dễ chịu
+# Bài 27: Nghệ thuật và giải trí (1)
+読み	よみ	cách đọc
+イメージ		hình ảnh, ấn tượng
+ドラマ		phim truyền hình
+物語	ものがたり	câu chuyện, truyện kể
+舞台	ぶたい	sân khấu
+続き	つづき	phần tiếp theo
+調子	ちょうし	trạng thái, phong độ
+不思議	ふしぎ	kỳ lạ, bí ẩn
+ダンス		khiêu vũ
+ビデオ		video
+アルバム		cuốn album
+作家	さっか	nhà văn
+場面	ばめん	cảnh, tình huống
+劇場	げきじょう	nhà hát
+コピー		bản sao
+出版	しゅっぱん	xuất bản
+音	おん	âm, tiếng
+芸術	げいじゅつ	nghệ thuật
+演奏	えんそう	biểu diễn nhạc
+読書	どくしょ	đọc sách
+俳優	はいゆう	nam diễn viên
+演技	えんぎ	diễn xuất
+# Bài 28: Cảm xúc (2)
+不正	ふせい	bất chính
+感情	かんじょう	tình cảm, cảm xúc
+恐怖	きょうふ	nỗi khiếp sợ
+不満	ふまん	bất mãn
+永遠	えいえん	vĩnh viễn, đời đời
+迷惑	めいわく	phiền hà
+苦労	くろう	sự vất vả
+自慢	じまん	khoe khoang
+真剣	しんけん	nghiêm túc, hết lòng
+気味	きみ	cảm giác, có vẻ
+夢中	むちゅう	say sưa, mải mê
+騒ぎ	さわぎ	sự ồn ào
+機嫌	きげん	tâm trạng, tính khí
+幸い	さいわい	may mắn, hạnh phúc
+激しい	はげしい	mãnh liệt, dữ dội
+願う	ねがう	cầu mong
+不幸	ふこう	bất hạnh
+愛	あい	tình yêu
+恐ろしい	おそろしい	khủng khiếp
+空	から	trống rỗng
+# Bài 29: Tiền bạc và mua bán (2)
+貸し	かし	việc cho vay
+金融	きんゆう	tài chính, tín dụng
+借金	しゃっきん	khoản nợ
+余裕	よゆう	sự dư dả
+給料	きゅうりょう	tiền lương
+費用	ひよう	chi phí
+現金	げんきん	tiền mặt
+会計	かいけい	kế toán, thanh toán
+冒険	ぼうけん	mạo hiểm
+需要	じゅよう	nhu cầu
+配達	はいたつ	giao hàng
+金額	きんがく	số tiền
+資本	しほん	vốn, tư bản
+保証	ほしょう	bảo đảm
+稼ぐ	かせぐ	kiếm tiền
+節約	せつやく	tiết kiệm
+支店	してん	chi nhánh
+売れる	うれる	bán chạy
+税金	ぜいきん	tiền thuế
+都	みやこ	kinh đô
+刺激	しげき	kích thích
+貯金	ちょきん	tiền tiết kiệm
+支払う	しはらう	chi trả
+# Bài 30: Giao tiếp và ngôn ngữ (2)
+定期	ていき	định kỳ
+発行	はっこう	phát hành
+提案	ていあん	đề xuất
+おめでとう		chúc mừng
+語る	かたる	kể chuyện
+明確	めいかく	rõ ràng, minh xác
+要求	ようきゅう	yêu cầu, đòi hỏi
+依頼	いらい	nhờ vả, yêu cầu
+一言	ひとこと	một lời
+訪問	ほうもん	thăm viếng
+サイン		chữ ký, dấu hiệu
+メモ		ghi chú
+引用	いんよう	trích dẫn
+議論	ぎろん	tranh luận
+疑問	ぎもん	sự nghi vấn
+否定	ひてい	phủ định
+命令	めいれい	mệnh lệnh
+批判	ひはん	phê phán
+いわゆる		cái gọi là
+郵便	ゆうびん	bưu chính
+覚悟	かくご	sự sẵn sàng, giác ngộ
+# Bài 31: Con người và gia đình (3)
+助手	じょしゅ	trợ lý
+友	とも	người bạn (văn thơ)
+農家	のうか	nhà nông
+幼い	おさない	thơ ấu, non nớt
+キャプテン		đội trưởng
+商人	しょうにん	thương nhân
+いたずら		trò nghịch ngợm
+大家	おおや	chủ nhà cho thuê
+独身	どくしん	độc thân
+迷子	まいご	trẻ lạc
+王様	おうさま	đức vua
+鬼	おに	con quỷ
+独り	ひとり	một mình
+詩人	しじん	nhà thơ
+嫁	よめ	cô dâu, con dâu
+老い	おい	tuổi già
+従兄弟	いとこ	anh em họ
+墓	はか	mộ
+裸	はだか	trần truồng
+酔う	よう	say (rượu, xe)
+孫	まご	cháu (của ông bà)
+年寄	としより	người già
+男の人	おとこのひと	người đàn ông
+# Bài 32: Động vật và cây cối (1)
+人間	にんげん	con người
+工場	こうば	xưởng
+残り	のこり	phần còn lại
+植物	しょくぶつ	thực vật
+真似	まね	bắt chước
+女王	じょおう	nữ hoàng
+生き物	いきもの	sinh vật
+農業	のうぎょう	nông nghiệp
+一種	いっしゅ	một loại
+収穫	しゅうかく	thu hoạch
+種	たね	hạt giống
+馬	うま	con ngựa
+角	つの	cái sừng
+牛	うし	con bò
+作物	さくもつ	nông sản
+桜	さくら	hoa anh đào
+# Bài 33: Khoa học và công nghệ (1)
+使用	しよう	việc sử dụng
+情報	じょうほう	thông tin
+方法	ほうほう	phương pháp
+通り	とおり	con phố, đúng theo
+発見	はっけん	phát hiện
+移動	いどう	di chuyển
+機能	きのう	chức năng
+自動	じどう	tự động
+管理	かんり	quản lý
+連続	れんぞく	liên tục (danh từ)
+対象	たいしょう	đối tượng
+電子	でんし	điện tử
+表示	ひょうじ	hiển thị
+一体	いったい	rốt cuộc
+制度	せいど	chế độ
+特徴	とくちょう	đặc trưng
+分野	ぶんや	lĩnh vực
+物質	ぶっしつ	vật chất
+装置	そうち	thiết bị, cơ cấu
+処理	しょり	xử lý
+具体	ぐたい	cụ thể
+# Bài 34: Ăn uống (2)
+食物	しょくもつ	đồ ăn thức uống
+昼食	ちゅうしょく	bữa ăn trưa
+抜く	ぬく	rút, nhổ
+栄養	えいよう	dinh dưỡng
+飯	めし	cơm (nam, thô)
+実	み	quả, hạt
+茶	ちゃ	trà, chè
+ウイスキー		rượu whisky
+小麦	こむぎ	lúa mì
+皿	さら	đĩa ăn
+田	た	ruộng lúa
+油	あぶら	dầu
+穀物	こくもつ	ngũ cốc
+アイスクリーム		kem
+鍋	なべ	cái nồi
+豆	まめ	hạt đậu
+ピクニック		đi dã ngoại
+餌	えさ	thức ăn cho vật nuôi, mồi
+粉	こな	bột
+凍る	こおる	đóng băng
+かわいらしい		dễ thương, xinh xắn
+稲	いね	cây lúa
+# Bài 35: Thời gian (3)
+遅刻	ちこく	đến muộn
+木曜	もくよう	thứ năm (nói tắt)
+週	しゅう	tuần
+火曜	かよう	thứ ba (nói tắt)
+年中	ねんじゅう	quanh năm
+夜明け	よあけ	bình minh
+正午	しょうご	chính ngọ, giữa trưa
+延期	えんき	trì hoãn, dời lại
+年月	としつき	năm tháng
+暮れ	くれ	cuối năm, chiều tà
+明後日	みょうごにち	ngày kia (trang trọng)
+徹夜	てつや	thức trắng đêm
+陽気	ようき	vui tươi
+梅雨	つゆ	mùa mưa
+ちょうだい		xin hãy cho tôi
+覚める	さめる	tỉnh giấc
+泉	いずみ	con suối
+今にも	いまにも	sắp sửa, chực
+夕べ	ゆうべ	buổi tối (tối qua)
+昨	さく	vừa qua, trước
+# Bài 36: Cơ thể và sức khỏe (3)
+損害	そんがい	thiệt hại
+骨折	こっせつ	gãy xương
+欠点	けってん	nhược điểm
+吐く	はく	nôn, thở ra
+胸	むね	ngực
+不自由	ふじゆう	không tự do, bất tiện
+混雑	こんざつ	đông nghịt, hỗn tạp
+尻	しり	cái mông
+腹	はら	cái bụng
+診察	しんさつ	khám bệnh
+向く	むく	hướng, quay về
+禁煙	きんえん	cấm hút thuốc
+筋	すじ	đường gân, cốt truyện
+虫歯	むしば	răng sâu
+肌	はだ	làn da
+欠陥	けっかん	khiếm khuyết
+息	いき	hơi thở
+用心	ようじん	đề phòng
+# Bài 37: Đi lại và du lịch (2)
+ブレーキ		cái phanh
+パイロット		phi công
+ボート		thuyền nhỏ
+トンネル		đường hầm
+旅	たび	chuyến du hành
+歩道	ほどう	vỉa hè
+船	ふね	tàu thủy
+便	びん	chuyến (bay, xe)
+発車	はっしゃ	xe khởi hành
+贅沢	ぜいたく	xa xỉ
+パスポート		hộ chiếu
+券	けん	vé, phiếu
+ヨット		thuyền buồm
+宿	やど	chỗ trọ
+ジェット機	ジェットき	máy bay phản lực
+小包	こづつみ	bưu kiện
+停留所	ていりゅうじょ	điểm dừng xe buýt
+# Bài 38: Xã hội và văn hóa (1)
+人気	にんき	được yêu thích
+人生	じんせい	cuộc đời
+記念	きねん	kỷ niệm (sự kiện)
+大会	たいかい	đại hội, giải đấu
+団体	だんたい	đoàn thể
+組織	そしき	tổ chức
+年代	ねんだい	niên đại, thế hệ
+集団	しゅうだん	tập thể
+生命	せいめい	sinh mệnh
+始まり	はじまり	sự khởi đầu
+暮らし	くらし	cuộc sống, sinh kế
+保存	ほぞん	bảo quản, lưu
+神	かみ	thần, chúa
+元	もと	nguồn gốc, vốn dĩ
+構成	こうせい	cấu thành
+人類	じんるい	nhân loại
+世紀	せいき	thế kỷ
+世の中	よのなか	thế gian, xã hội
+宗教	しゅうきょう	tôn giáo
+世間	せけん	thế gian, người đời
+伝統	でんとう	truyền thống
+優秀	ゆうしゅう	ưu tú
+# Bài 39: Di chuyển và vận động (1)
+行き	いき	chuyến đi, lượt đi
+パス		vé tháng, chuyền bóng
+通過	つうか	đi qua, thông qua
+届く	とどく	đến, tới nơi
+帰宅	きたく	về đến nhà
+残す	のこす	để lại
+休憩	きゅうけい	giải lao
+過ごす	すごす	trải qua (thời gian)
+至る	いたる	đến, dẫn đến
+取れる	とれる	rời ra, tuột
+スタンド		khán đài, giá đỡ
+動かす	うごかす	làm chuyển động
+出会う	であう	gặp gỡ tình cờ
+広がる	ひろがる	lan rộng
+経つ	たつ	trôi qua (thời gian)
+回す	まわす	xoay, quay (vật gì)
+通す	とおす	cho đi qua
+滞在	たいざい	lưu lại, ở lại
+# Bài 40: Số lượng và đo lường (2)
+計算	けいさん	tính toán
+番	ばん	lượt, số
+単位	たんい	đơn vị, tín chỉ
+プラス		cộng, điểm cộng
+身長	しんちょう	chiều cao cơ thể
+予算	よさん	ngân sách
+平均	へいきん	trung bình
+限界	げんかい	giới hạn, hạn chế
+回り	まわり	vòng quanh
+供給	きょうきゅう	cung cấp
+盛り	さかり	đỉnh điểm, thời kỳ rực rỡ
+小	しょう	tiểu, nhỏ
+水準	すいじゅん	tiêu chuẩn, trình độ
+姿	すがた	dáng vẻ, hình bóng
+率	りつ	tỷ lệ, tỷ suất
+差	さ	sự chênh lệch
+量	りょう	lượng
+親戚	しんせき	họ hàng
+# Bài 41: Cảm xúc (3)
+永久	えいきゅう	vĩnh cửu
+生涯	しょうがい	cả cuộc đời
+悩む	なやむ	băn khoăn, phiền muộn
+望む	のぞむ	mong muốn
+好む	このむ	ưa thích
+誇り	ほこり	niềm tự hào
+愛する	あいする	yêu, yêu thương
+さっぱり		sảng khoái, hoàn toàn không
+偉大	いだい	vĩ đại
+抱く	いだく	ôm, ấp ủ
+苦しむ	くるしむ	chịu khổ
+幸福	こうふく	hạnh phúc
+感心	かんしん	khâm phục
+がっかり		thất vọng, chán nản
+嫌う	きらう	ghét bỏ
+愛情	あいじょう	tình cảm, lòng yêu thương
+恋	こい	tình yêu nam nữ
+拍手	はくしゅ	vỗ tay
+望み	のぞみ	ước mong
+# Bài 42: Hợp tác và quan hệ (2)
+歓迎	かんげい	chào đón
+お互い	おたがい	lẫn nhau, đôi bên
+与える	あたえる	ban cho, gây ra
+共同	きょうどう	cùng nhau, hợp tác
+平和	へいわ	hòa bình
+求める	もとめる	tìm kiếm, yêu cầu
+防ぐ	ふせぐ	phòng ngừa, ngăn
+共に	ともに	cùng với
+寄付	きふ	quyên góp
+承認	しょうにん	phê duyệt
+救う	すくう	cứu giúp
+扱う	あつかう	xử lý, đối xử
+進める	すすめる	thúc đẩy, tiến hành
+戻す	もどす	trả lại, đưa về chỗ cũ
+免許	めんきょ	giấy phép, bằng lái
+貢献	こうけん	đóng góp, cống hiến
+慎重	しんちょう	thận trọng
+許す	ゆるす	tha thứ, cho phép
+# Bài 43: Suy nghĩ và ý kiến (2)
+手段	しゅだん	phương tiện, cách thức
+障害	しょうがい	trở ngại, khuyết tật
+心理	しんり	tâm lý
+生物	せいぶつ	sinh vật (học)
+設計	せっけい	thiết kế
+関心	かんしん	mối quan tâm
+確実	かくじつ	chắc chắn, xác thực
+想像	そうぞう	tưởng tượng
+様子	ようす	tình trạng, dáng vẻ
+現実	げんじつ	hiện thực
+印象	いんしょう	ấn tượng
+証明	しょうめい	chứng minh
+検討	けんとう	xem xét, thảo luận
+意思	いし	ý định
+制限	せいげん	hạn chế
+違いない	ちがいない	chắc chắn, không sai
+考慮	こうりょ	cân nhắc
+事情	じじょう	hoàn cảnh, sự tình
+無視	むし	phớt lờ
+# Bài 44: Thể thao và thi đấu
+ゲーム		trò chơi điện tử
+選手	せんしゅ	tuyển thủ
+チーム		đội
+負け	まけ	sự thua cuộc
+戦い	たたかい	trận chiến
+勝ち	かち	chiến thắng, sự thắng
+優勝	ゆうしょう	vô địch
+ボール		quả bóng
+成功	せいこう	thành công
+戦う	たたかう	chiến đấu
+競技	きょうぎ	thi đấu thể thao
+ゴール		đích, bàn thắng
+合格	ごうかく	thi đỗ
+コーチ		huấn luyện viên thể thao
+失う	うしなう	đánh mất
+人種	じんしゅ	chủng tộc
+才能	さいのう	tài năng
+スケート		trượt băng
+通じる	つうじる	thông, hiểu được
+賞	しょう	giải thưởng
+玉	たま	viên ngọc, quả bóng
+撃つ	うつ	bắn
+損	そん	tổn thất, lỗ
+ばったり		bất ngờ gặp, ngã lăn
+追い付く	おいつく	đuổi kịp
+# Bài 45: Nhà cửa và đồ dùng (2)
+袋	ふくろ	túi, bao
+包み	つつみ	gói, bọc
+鉄	てつ	sắt
+板	いた	tấm ván
+棒	ぼう	cây gậy
+額	がく	số tiền, khung tranh
+床	ゆか	sàn nhà
+沈む	しずむ	chìm
+ソファー		ghế sô pha
+食卓	しょくたく	bàn ăn
+刀	かたな	thanh kiếm
+アイロン		bàn là
+宅	たく	nhà, nơi ở
+管	くだ	ống dẫn
+瓶	びん	cái chai
+はさみ		cái kéo
+ラケット		cái vợt
+居間	いま	phòng khách (gia đình)
+軒	のき	mái hiên
+幕	まく	màn, rèm sân khấu
+籠	かご	cái giỏ, cái lồng
+積もる	つもる	chất đống, tích tụ
+塀	へい	tường rào
+# Bài 46: Giao tiếp và ngôn ngữ (3)
+示す	しめす	chỉ ra, cho thấy
+単語	たんご	từ đơn, từ vựng
+納得	なっとく	thấu hiểu, chấp nhận
+文句	もんく	lời phàn nàn
+氏	し	ông, ngài (văn viết)
+たとえ		cho dù
+書類	しょるい	giấy tờ, tài liệu
+許可	きょか	cho phép
+冗談	じょうだん	nói đùa
+正式	せいしき	chính thức
+語	ご	ngôn ngữ, từ
+教科書	きょうかしょ	sách giáo khoa (ở trường)
+挨拶	あいさつ	lời chào, chào hỏi
+表す	あらわす	biểu thị, diễn tả
+喧嘩	けんか	trận cãi vã
+警告	けいこく	cảnh cáo
+署名	しょめい	ký tên
+講演	こうえん	bài thuyết trình
+命	いのち	tính mạng
+解釈	かいしゃく	cách giải thích, diễn giải
+国語	こくご	quốc ngữ, tiếng Nhật
+# Bài 47: Thiên nhiên và thời tiết (2)
+大陸	たいりく	đại lục
+日光	にっこう	ánh nắng
+土	つち	đất
+大気	たいき	khí quyển
+温暖	おんだん	ấm áp (khí hậu)
+輝く	かがやく	lấp lánh
+砂漠	さばく	sa mạc
+体温	たいおん	nhiệt độ cơ thể
+気候	きこう	khí hậu
+穴	あな	cái lỗ
+振る	ふる	vẫy, lắc
+天候	てんこう	thời tiết (trang trọng)
+熱帯	ねったい	nhiệt đới
+球	きゅう	quả bóng, hình cầu
+泳ぎ	およぎ	việc bơi lội
+炎	ほのお	ngọn lửa
+波	なみ	sóng
+嵐	あらし	cơn bão tố
+谷	たに	thung lũng
+氷	こおり	băng, đá lạnh
+灯	ひ	ánh đèn (văn thơ)
+# Bài 48: Hành động và thao tác (1)
+円	えん	hình tròn, yên Nhật
+含む	ふくむ	bao gồm
+当たる	あたる	trúng, va phải
+殺す	ころす	giết
+描く	えがく	vẽ, miêu tả
+アウト		ra ngoài, bị loại
+付ける	つける	gắn, đính
+倒す	たおす	đánh đổ
+化粧	けしょう	trang điểm
+スイッチ		công tắc
+打つ	ぶつ	đánh đập
+触れる	ふれる	chạm đến
+弾	たま	viên đạn
+切れる	きれる	cắt tốt, đứt, hết
+外す	はずす	tháo ra
+逆	ぎゃく	ngược lại
+順番	じゅんばん	lượt, thứ tự
+結ぶ	むすぶ	buộc, kết nối
+支える	ささえる	nâng đỡ, ủng hộ
+叩く	たたく	đánh, vỗ
+当てる	あてる	đánh trúng, đoán trúng
+奪う	うばう	cướp đoạt
+抱える	かかえる	ôm, gánh vác
+# Bài 49: Mức độ và cách thức (3)
+感動	かんどう	cảm động
+おそらく		có lẽ (trang trọng)
+突然	とつぜん	đột nhiên, bất ngờ
+急に	きゅうに	đột nhiên
+どうしても		dù thế nào cũng
+きちんと		ngăn nắp, đàng hoàng
+ふと		chợt, bỗng nhiên
+ところで		nhân tiện
+たまたま		ngẫu nhiên
+実に	じつに	thật là
+やがて		chẳng bao lâu, rồi thì
+ぴったり		vừa khít
+徐々に	じょじょに	từ từ
+ますます		ngày càng
+大いに	おおいに	rất nhiều, hết sức
+そっと		nhẹ nhàng, lén
+偶然	ぐうぜん	tình cờ
+必ずしも	かならずしも	không nhất thiết
+直ちに	ただちに	ngay lập tức (trang trọng)
+途端	とたん	ngay khi, vừa mới
+しばしば		nhiều lần, thường
+# Bài 50: Nơi chốn và phương hướng (2)
+周囲	しゅうい	chu vi, xung quanh
+首都	しゅと	thủ đô
+最中	さいちゅう	đang giữa lúc
+向かい	むかい	phía đối diện
+キャンプ		cắm trại
+都会	とかい	thành thị
+半ば	なかば	giữa chừng, một nửa
+地位	ちい	địa vị
+街	まち	khu phố, phố xá
+国境	こっきょう	biên giới
+故郷	こきょう	cố hương, quê nhà
+横断	おうだん	băng ngang qua
+城	しろ	lâu đài
+上京	じょうきょう	lên Tokyo
+原	はら	cánh đồng, thảo nguyên
+乗せる	のせる	cho lên xe, đặt lên
+奥	おく	phía trong cùng
+野	の	cánh đồng, đồng nội
+頂上	ちょうじょう	đỉnh núi
+底	そこ	đáy
+畑	はたけ	ruộng, nương rẫy
+脇	わき	bên cạnh, nách
+離す	はなす	tách ra, rời ra
+境	さかい	ranh giới
+# Bài 51: Tính chất và trạng thái (2)
+巨大	きょだい	khổng lồ
+条件	じょうけん	điều kiện
+種類	しゅるい	chủng loại
+様	よう	dáng vẻ, như là
+中古	ちゅうこ	đồ cũ, đã qua sử dụng
+理想	りそう	lý tưởng
+適切	てきせつ	thích đáng
+経由	けいゆ	quá cảnh, đi qua
+単純	たんじゅん	đơn thuần, đơn giản
+貴重	きちょう	quý giá
+強調	きょうちょう	nhấn mạnh
+単なる	たんなる	chỉ là, đơn thuần
+有利	ゆうり	có lợi
+重大	じゅうだい	trọng đại, nghiêm trọng
+重視	じゅうし	xem trọng
+大した	たいした	đáng kể, to tát
+後者	こうしゃ	cái sau, người sau
+きつい		chật, vất vả
+たっぷり		đầy đủ, dư dả
+# Bài 52: Trường học và học tập (2)
+提出	ていしゅつ	nộp
+組	くみ	tổ, nhóm, lớp
+論文	ろんぶん	luận văn
+通学	つうがく	đi học (đến trường)
+学	がく	học vấn
+科目	かもく	môn học
+進学	しんがく	học lên cao
+あんなに		đến mức như thế kia
+学問	がくもん	học thuật
+級	きゅう	cấp, hạng
+上等	じょうとう	cao cấp
+名人	めいじん	danh nhân, bậc thầy
+語学	ごがく	ngôn ngữ học, học ngoại ngữ
+専攻	せんこう	chuyên ngành
+暗記	あんき	học thuộc lòng
+黒板	こくばん	bảng đen
+書斎	しょさい	thư phòng
+答案	とうあん	bài làm, đáp án
+奨学金	しょうがくきん	học bổng
+# Bài 53: Thay đổi và phát triển (2)
+吸収	きゅうしゅう	hấp thụ
+発達	はったつ	phát triển (cơ thể, kỹ năng)
+除く	のぞく	loại bỏ, trừ
+修理	しゅうり	sửa chữa (đồ vật)
+進歩	しんぽ	sự tiến bộ
+現れる	あらわれる	xuất hiện, lộ ra
+意志	いし	ý chí
+効く	きく	có hiệu quả
+急速	きゅうそく	nhanh chóng, cấp tốc
+生じる	しょうじる	phát sinh
+前進	ぜんしん	tiến về trước
+避ける	さける	tránh
+育つ	そだつ	lớn lên
+減る	へる	giảm đi
+増す	ます	tăng thêm
+末	すえ	cuối, sau khi
+上達	じょうたつ	tiến bộ, giỏi lên
+適度	てきど	điều độ, vừa phải
+# Bài 54: Tiền bạc và mua bán (3)
+商売	しょうばい	buôn bán
+失業	しつぎょう	thất nghiệp
+資源	しげん	tài nguyên
+金銭	きんせん	tiền bạc
+支給	しきゅう	cấp, chi trả
+支出	ししゅつ	chi tiêu
+運	うん	vận may
+高価	こうか	giá cao, đắt tiền
+破産	はさん	phá sản
+家賃	やちん	tiền thuê nhà
+受け取る	うけとる	nhận lấy
+代金	だいきん	tiền hàng
+マーケット		thị trường
+支払	しはらい	sự chi trả
+税	ぜい	thuế
+備える	そなえる	trang bị, phòng bị
+株	かぶ	cổ phiếu, gốc cây
+物価	ぶっか	vật giá
+収める	おさめる	thu được, cất vào
+替える	かえる	thay thế (cái mới)
+硬貨	こうか	tiền xu
+札	さつ	tờ tiền
+換える	かえる	đổi (lấy thứ khác)
+# Bài 55: Khoa học và công nghệ (2)
+操作	そうさ	thao tác, điều khiển
+機械	きかい	máy móc
+要素	ようそ	yếu tố
+ホーム		sân ga
+実験	じっけん	thí nghiệm
+エンジン		động cơ
+適用	てきよう	áp dụng
+活用	かつよう	tận dụng, vận dụng
+人工	じんこう	nhân tạo
+勢い	いきおい	sức mạnh, khí thế
+化学	かがく	hóa học
+分析	ぶんせき	phân tích
+現れ	あらわれ	sự biểu hiện
+エネルギー		năng lượng
+物理	ぶつり	vật lý
+同時	どうじ	đồng thời
+建築	けんちく	kiến trúc
+デモ		biểu tình
+有効	ゆうこう	có hiệu lực
+整理	せいり	sắp xếp, chỉnh lý
+設備	せつび	thiết bị
+実現	じつげん	thực hiện, thành hiện thực
+# Bài 56: Từ nối và đại từ (2)
+こんなに		đến thế này
+更に	さらに	hơn nữa, thêm nữa
+おまえ		mày
+居る	おる	có, ở (khiêm nhường)
+我々	われわれ	chúng ta (trang trọng)
+それとも		hay là
+あらゆる		tất cả, mọi
+全	ぜん	toàn, tất cả
+無	む	không, vô
+およそ		khoảng chừng
+どんなに		dù thế nào, biết bao
+だけど		nhưng mà
+もしも		giả sử
+そっくり		giống hệt
+ところが		thế nhưng (bất ngờ)
+はあ		vâng, hả
+対	たい	đối với, đấu với
+なぜなら		bởi vì
+したがって		do đó
+否	いや	không, từ chối
+ですから		vì vậy (lịch sự)
+なにも		không gì cả
+# Bài 57: Hợp tác và quan hệ (3)
+手伝い	てつだい	sự giúp đỡ
+すなわち		tức là
+いらっしゃい		chào mừng quý khách
+辞める	やめる	nghỉ việc
+友情	ゆうじょう	tình bạn
+賛成	さんせい	tán thành
+尊敬	そんけい	tôn kính
+尊重	そんちょう	tôn trọng
+合わせる	あわせる	ghép lại, kết hợp
+試す	ためす	thử
+招く	まねく	mời, vẫy gọi
+援助	えんじょ	viện trợ
+頼る	たよる	dựa vào, trông cậy
+断る	ことわる	từ chối
+従う	したがう	tuân theo
+分ける	わける	chia ra
+祝う	いわう	chúc mừng
+助ける	たすける	cứu, giúp
+# Bài 58: Công việc và công ty (2)
+事務	じむ	công việc văn phòng
+監督	かんとく	đạo diễn, huấn luyện viên
+建設	けんせつ	xây dựng (công trình)
+マスター		ông chủ quán, nắm vững
+オフィス		văn phòng làm việc
+主要	しゅよう	chủ yếu, chính
+職業	しょくぎょう	nghề nghiệp
+議長	ぎちょう	chủ tọa, chủ tịch
+務め	つとめ	nhiệm vụ, bổn phận
+交際	こうさい	giao du, hẹn hò
+勤め	つとめ	công việc, việc làm
+就職	しゅうしょく	tìm được việc làm
+会合	かいごう	buổi họp mặt
+局	きょく	cục, đài
+医院	いいん	phòng khám
+職	しょく	nghề, việc làm
+技師	ぎし	kỹ sư
+雇う	やとう	thuê (người)
+# Bài 59: Quần áo và ngoại hình (2)
+インク		mực
+すてき		đáng yêu, tuyệt đẹp
+銀	ぎん	bạc
+輪	わ	vòng, bánh xe
+被る	かぶる	đội (mũ), trùm
+衣服	いふく	y phục
+影	かげ	cái bóng
+ジーンズ		quần bò
+縁	ふち	viền, mép
+布	ぬの	tấm vải
+隠れる	かくれる	trốn, ẩn náu
+ペンキ		sơn
+旗	はた	lá cờ
+紐	ひも	sợi dây
+可愛らしい	かわいらしい	đáng yêu
+陰	かげ	bóng râm
+鎖	くさり	dây xích
+革	かわ	da thuộc
+綿	めん	bông (vải)
+袖	そで	tay áo
+縄	なわ	dây thừng
+適する	てきする	phù hợp
+どうか		xin vui lòng, làm ơn
+# Bài 60: Suy nghĩ và ý kiến (3)
+異なる	ことなる	khác nhau
+一致	いっち	sự nhất trí
+思想	しそう	tư tưởng
+際	さい	khi, nhân dịp
+範囲	はんい	phạm vi
+詳しい	くわしい	chi tiết, am hiểu
+予測	よそく	dự đoán
+プラン		kế hoạch, phương án
+品	しな	hàng, món đồ
+結論	けつろん	kết luận
+常識	じょうしき	thường thức, lẽ thường
+物事	ものごと	sự vật, sự việc
+哲学	てつがく	triết học
+例	れい	ví dụ (danh từ)
+認める	みとめる	công nhận, thừa nhận
+区別	くべつ	phân biệt
+わざと		cố ý
+見解	けんかい	quan điểm, kiến giải
+信じる	しんじる	tin tưởng
+# Bài 61: Giao tiếp và ngôn ngữ (4)
+指す	さす	chỉ, trỏ
+誤解	ごかい	hiểu lầm
+問い	とい	câu hỏi, vấn đề
+演説	えんぜつ	bài diễn thuyết
+文	ぶん	câu văn
+繰り返す	くりかえす	lặp lại
+贈る	おくる	tặng quà
+要するに	ようするに	tóm lại, chủ yếu là
+握手	あくしゅ	bắt tay
+知らせ	しらせ	tin báo, thông báo
+記入	きにゅう	điền vào
+見舞い	みまい	việc thăm bệnh
+叫ぶ	さけぶ	hét lên
+章	しょう	chương (sách)
+謎	なぞ	điều bí ẩn
+論争	ろんそう	tranh cãi, luận chiến
+推薦	すいせん	tiến cử
+スピーチ		bài phát biểu
+鋭い	するどい	sắc bén
+おしゃべり		tán gẫu
+親しい	したしい	thân thiết
+# Bài 62: Cơ thể và sức khỏe (4)
+汗	あせ	mồ hôi
+涙	なみだ	nước mắt
+骨	ほね	xương
+肩	かた	vai
+傷	きず	vết thương
+腰	こし	eo, thắt lưng
+皮	かわ	da, vỏ
+うがい		súc miệng, súc họng
+膝	ひざ	đầu gối
+舌	した	cái lưỡi
+居眠り	いねむり	ngủ gật
+胃	い	dạ dày
+針	はり	cây kim
+害	がい	điều hại
+頬	ほほ	cái má
+微笑む	ほほえむ	mỉm cười
+咳	せき	cơn ho
+粗	あら	khuyết điểm, chỗ dở
+罹る	かかる	mắc (bệnh)
+# Bài 63: Pháp luật và chính trị (1)
+行動	こうどう	hành động
+海外	かいがい	hải ngoại
+議員	ぎいん	nghị sĩ
+代表	だいひょう	đại diện
+試し	ためし	sự thử
+一般	いっぱん	nói chung, thông thường
+調査	ちょうさ	điều tra, khảo sát
+政府	せいふ	chính phủ
+国民	こくみん	quốc dân
+国家	こっか	quốc gia
+状況	じょうきょう	tình hình
+攻撃	こうげき	tấn công
+首相	しゅしょう	thủ tướng
+逮捕	たいほ	bắt giữ, bắt bớ
+住民	じゅうみん	cư dân
+ケース		trường hợp, cái hộp
+投票	とうひょう	bỏ phiếu
+大統領	だいとうりょう	tổng thống
+責任	せきにん	trách nhiệm
+禁止	きんし	cấm
+違反	いはん	vi phạm
+国会	こっかい	quốc hội
+# Bài 64: Tính chất và trạng thái (3)
+深刻	しんこく	nghiêm trọng
+容易	ようい	dễ dàng
+現状	げんじょう	hiện trạng
+苦しい	くるしい	đau khổ, khó thở
+不利	ふり	bất lợi
+楽	らく	dễ chịu, nhàn hạ
+組む	くむ	lắp ghép, khoanh
+前者	ぜんしゃ	cái trước, người trước
+濃い	こい	đậm, đặc
+微妙	びみょう	tinh tế, khó nói
+あちこち		chỗ này chỗ kia
+順調	じゅんちょう	thuận lợi
+質	しつ	chất lượng
+有能	ゆうのう	có năng lực
+幸運	こううん	may mắn
+旧	きゅう	cũ, cựu
+硬い	かたい	rắn, cứng
+正	せい	đúng, chính
+莫大	ばくだい	khổng lồ, vô kể
+# Bài 65: Cảm xúc (4)
+奇妙	きみょう	kỳ lạ
+たまらない		không chịu nổi
+退屈	たいくつ	buồn chán
+失望	しつぼう	thất vọng
+震える	ふるえる	run rẩy
+哀れ	あわれ	đáng thương
+気の毒	きのどく	đáng thương, tội
+見送り	みおくり	tiễn đưa
+裏切る	うらぎる	phản bội
+飽きる	あきる	chán ngấy
+狂う	くるう	phát điên, loạn
+礼	れい	lời cảm tạ, sự cúi chào
+悲しむ	かなしむ	đau buồn
+恐れる	おそれる	sợ, e sợ
+黙る	だまる	im lặng
+溺れる	おぼれる	chết đuối
+覚ます	さます	đánh thức, làm tỉnh
+気に入る	きにいる	ưng ý, thích
+いらいら		sốt ruột, bực bội
+うなる		gầm gừ, rên rỉ
+# Bài 66: Nghệ thuật và giải trí (2)
+光景	こうけい	quang cảnh
+眺め	ながめ	quang cảnh nhìn ra
+絵画	かいが	hội họa
+暮らす	くらす	sinh sống
+トランプ		bài tây
+著者	ちょしゃ	tác giả
+博物館	はくぶつかん	bảo tàng
+クラシック		cổ điển
+評判	ひょうばん	danh tiếng
+画家	がか	họa sĩ
+帯	おび	thắt lưng kimono, dải
+図書	としょ	sách (thư viện)
+図	ず	hình vẽ
+芝居	しばい	vở kịch, diễn trò
+書物	しょもつ	sách vở
+節	ふし	đốt, khớp, giai điệu
+バイオリン		đàn vi ô lông
+劇	げき	vở kịch
+筆	ふで	bút lông
+詩	し	bài thơ
+物音	ものおと	tiếng động
+笛	ふえ	cây sáo, còi
+訓	くん	âm đọc thuần Nhật
+# Bài 67: Tính cách và con người (2)
+独特	どくとく	độc đáo
+かわいそう		tội nghiệp
+のんびり		thong thả, thư thái
+賢い	かしこい	thông minh, khôn ngoan
+御	お	ngài (tiền tố kính ngữ)
+知恵	ちえ	trí tuệ
+穏やか	おだやか	ôn hòa, êm đềm
+徹底	てってい	triệt để
+礼儀	れいぎ	lễ nghĩa, phép lịch sự
+ユーモア		khiếu hài hước
+わがまま		ích kỷ
+作法	さほう	phép tắc, lễ nghi
+ぼんやり		mơ màng, lờ mờ
+器用	きよう	khéo tay
+愉快	ゆかい	vui vẻ, sảng khoái
+ハンサム		đẹp trai
+利口	りこう	lanh lợi
+手品	てじな	ảo thuật
+癖	くせ	thói quen xấu, tật
+行儀	ぎょうぎ	cách cư xử
+能	のう	năng lực, tài
+けち		keo kiệt
+怠ける	なまける	lười biếng
+# Bài 68: Thay đổi và phát triển (3)
+移す	うつす	di chuyển, dời
+減らす	へらす	làm giảm
+伸びる	のびる	dài ra, giãn ra
+下す	くだす	hạ xuống, đưa ra (phán quyết)
+終える	おえる	làm xong
+燃える	もえる	cháy
+限る	かぎる	giới hạn
+渋滞	じゅうたい	tắc đường
+伸ばす	のばす	kéo dài, duỗi
+両替	りょうがえ	đổi tiền
+順	じゅん	thứ tự
+済ませる	すませる	làm cho xong
+腐る	くさる	thối rữa, hỏng
+現す	あらわす	để lộ, thể hiện ra
+端	はし	rìa, đầu mút
+優れる	すぐれる	ưu tú, xuất sắc
+持ち上げる	もちあげる	nâng lên
+満ちる	みちる	đầy, tràn
+# Bài 69: Di chuyển và vận động (2)
+去る	さる	rời khỏi, trôi qua
+通行	つうこう	qua lại, lưu thông
+抜ける	ぬける	rụng, tuột ra
+追う	おう	đuổi theo
+達する	たっする	đạt đến
+段	だん	bậc, nấc
+注ぐ	そそぐ	rót, đổ vào
+離れる	はなれる	xa cách, rời khỏi
+劣る	おとる	thua kém
+飛び出す	とびだす	lao ra, nhảy ra
+就く	つく	nhậm chức, bắt tay vào
+立ち上がる	たちあがる	đứng lên
+転ぶ	ころぶ	ngã, té
+解ける	とける	được giải, tan ra
+昇る	のぼる	mọc, lên cao
+横切る	よこぎる	băng qua, cắt ngang
+通り過ぎる	とおりすぎる	đi ngang qua
+轢く	ひく	cán (xe)
+# Bài 70: Xã hội và văn hóa (2)
+共通	きょうつう	điểm chung
+組合	くみあい	công đoàn, hiệp hội
+文明	ぶんめい	nền văn minh
+改善	かいぜん	cải thiện
+集まり	あつまり	cuộc tụ họp
+付き合い	つきあい	giao thiệp, quan hệ
+不	ふ	bất, không
+祭	まつり	ngày hội
+同一	どういつ	đồng nhất
+火災	かさい	vụ hỏa hoạn
+祝い	いわい	sự chúc mừng
+観客	かんきゃく	khán giả
+悲劇	ひげき	bi kịch
+衝突	しょうとつ	va chạm
+道徳	どうとく	đạo đức
+絶滅	ぜつめつ	tuyệt chủng
+克服	こくふく	khắc phục
+学期	がっき	học kỳ
+素	もと	nguyên liệu, thành phần
+印	しるし	dấu hiệu
+宝	たから	kho báu
+仏	ほとけ	Đức Phật
+人込み	ひとごみ	đám đông
+# Bài 71: Hành động và thao tác (2)
+加える	くわえる	thêm vào
+向ける	むける	hướng (cái gì) về
+割る	わる	chia, đập vỡ
+解く	とく	tháo gỡ, giải
+握る	にぎる	nắm chặt
+ノック		gõ cửa
+破る	やぶる	làm rách, phá vỡ
+閉じる	とじる	đóng, gập lại
+繋ぐ	つなぐ	nối, buộc
+覆う	おおう	che phủ
+張る	はる	căng, giăng
+掴む	つかむ	nắm, tóm
+取り上げる	とりあげる	cầm lên, tước đi
+飼う	かう	nuôi (động vật)
+清潔	せいけつ	sạch sẽ
+譲る	ゆずる	nhường
+缶	かん	lon, hộp thiếc
+引っ張る	ひっぱる	kéo mạnh, lôi
+柄	え	cán, tay cầm
+留める	とめる	cài, ghim
+囲む	かこむ	bao quanh
+詰める	つめる	nhồi, lấp đầy
+降ろす	おろす	cho xuống, hạ xuống
+刈る	かる	gặt, cắt (cỏ)
+# Bài 72: Động vật và cây cối (2)
+農民	のうみん	nông dân
+芝生	しばふ	bãi cỏ
+毒	どく	chất độc
+松	まつ	cây thông
+羽	はね	lông vũ, cánh
+猿	さる	con khỉ
+翼	つばさ	đôi cánh
+根	ね	rễ, gốc
+虎	とら	con hổ
+菌	きん	vi khuẩn
+梅	うめ	quả mơ
+巣	す	cái tổ
+芽	め	mầm, chồi
+象	ぞう	con voi
+吠える	ほえる	sủa, gầm
+兎	うさぎ	con thỏ
+鼠	ねずみ	con chuột
+# Bài 73: Pháp luật và chính trị (2)
+差別	さべつ	phân biệt đối xử
+実施	じっし	tiến hành, áp dụng
+刑事	けいじ	thanh tra, hình sự
+犯罪	はんざい	tội phạm
+自殺	じさつ	tự sát
+修正	しゅうせい	chỉnh sửa
+事態	じたい	tình thế
+方々	かたがた	các vị, mọi người
+大臣	だいじん	bộ trưởng
+秘密	ひみつ	bí mật
+武器	ぶき	vũ khí
+法	ほう	luật, phương pháp
+外交	がいこう	ngoại giao
+代理	だいり	người thay mặt
+憲法	けんぽう	hiến pháp
+独立	どくりつ	độc lập
+出来事	できごと	sự kiện, việc xảy ra
+知事	ちじ	tỉnh trưởng, thống đốc
+大戦	たいせん	đại chiến
+犯人	はんにん	thủ phạm
+裁判	さいばん	phiên tòa, xét xử
+次々	つぎつぎ	lần lượt
+# Bài 74: Thiên nhiên và thời tiết (3)
+明かり	あかり	ánh đèn
+泥	どろ	bùn
+岩	いわ	tảng đá
+岸	きし	bờ
+ハイキング		đi bộ đường dài
+灰	はい	tro
+塔	とう	ngọn tháp
+雷	かみなり	sấm sét
+丘	おか	ngọn đồi
+煙	けむり	khói
+沖	おき	ngoài khơi
+明ける	あける	rạng sáng, hửng sáng
+泡	あわ	bọt, bong bóng
+霧	きり	sương mù
+湾	わん	vịnh
+河	かわ	dòng sông lớn
+地平線	ちへいせん	đường chân trời
+埃	ほこり	bụi bặm
+塵	ちり	bụi
+釣	つり	việc câu cá
+霜	しも	sương giá
+濠	ほり	hào nước
+# Bài 75: Khoa học và công nghệ (3)
+製造	せいぞう	chế tạo
+作曲	さっきょく	sáng tác nhạc
+発明	はつめい	phát minh
+観察	かんさつ	quan sát
+衛星	えいせい	vệ tinh
+抵抗	ていこう	kháng cự
+式	しき	lễ, nghi thức, công thức
+現象	げんしょう	hiện tượng
+役	やく	vai trò, chức vụ
+請求	せいきゅう	yêu cầu thanh toán
+印刷	いんさつ	in ấn
+成績	せいせき	thành tích
+騒音	そうおん	tiếng ồn
+酸素	さんそ	khí oxy
+誤り	あやまり	lỗi sai
+用いる	もちいる	dùng, áp dụng
+コンピューター		máy tính
+占める	しめる	chiếm
+活気	かっき	sự sôi động
+石炭	せきたん	than đá
+申し込む	もうしこむ	đăng ký
+タイプライター		máy đánh chữ
+# Bài 76: Giao tiếp và ngôn ngữ (5)
+合図	あいず	tín hiệu, ra hiệu
+噂	うわさ	tin đồn
+確かめる	たしかめる	xác nhận lại, kiểm tra
+課	か	bài (học), phòng ban
+しゃべる		nói chuyện, tán chuyện
+批評	ひひょう	phê bình, bình luận
+述べる	のべる	trình bày, nêu
+動詞	どうし	động từ
+要点	ようてん	ý chính
+責める	せめる	trách móc
+命じる	めいじる	ra lệnh
+話し合う	はなしあう	bàn bạc
+勧める	すすめる	khuyên, gợi ý
+掲示	けいじ	thông báo dán bảng
+題	だい	tiêu đề, đề tài
+注	ちゅう	chú thích
+便り	たより	tin tức, thư từ
+言わば	いわば	có thể nói là
+叱る	しかる	mắng
+論じる	ろんじる	bàn luận
+句	く	cụm từ, câu thơ
+諺	ことわざ	tục ngữ
+# Bài 77: Số lượng và đo lường (3)
+加減	かげん	mức độ, sự điều chỉnh
+越える	こえる	vượt qua
+パーセント		phần trăm
+等しい	ひとしい	bằng nhau
+見当	けんとう	ước chừng, phỏng đoán
+数える	かぞえる	đếm
+余分	よぶん	phần dư
+背	せい	lưng, chiều cao
+列	れつ	hàng (người)
+ざっと		sơ qua, đại khái
+幅	はば	bề rộng
+勘定	かんじょう	tính tiền, thanh toán
+平ら	たいら	bằng phẳng
+計る	はかる	đo, cân
+陸	りく	đất liền
+束	たば	bó, chùm
+よると		theo như
+一人一人	ひとりひとり	từng người một
+# Bài 78: Hợp tác và quan hệ (4)
+誘う	さそう	rủ, mời
+決心	けっしん	quyết tâm
+諦める	あきらめる	từ bỏ
+敬意	けいい	sự kính trọng
+互い	たがい	lẫn nhau
+訴える	うったえる	kiện, kêu gọi
+加わる	くわわる	gia nhập
+任せる	まかせる	giao phó
+及ぼす	およぼす	gây ra (ảnh hưởng)
+仲	なか	mối quan hệ
+基	もと	nền tảng, cơ sở
+応じる	おうじる	đáp ứng
+対する	たいする	đối với, đối lại
+逆らう	さからう	chống lại
+恩	おん	ân huệ
+罰する	ばっする	trừng phạt
+止す	よす	ngừng, thôi
+お目に掛かる	おめにかかる	gặp (khiêm nhường)
+# Bài 79: Suy nghĩ và ý kiến (4)
+不可	ふか	không được, trượt
+信仰	しんこう	tín ngưỡng
+気付く	きづく	nhận ra
+知能	ちのう	trí thông minh
+飛ばす	とばす	làm bay, bỏ qua
+厄介	やっかい	rắc rối
+説	せつ	thuyết, giả thuyết
+基づく	もとづく	dựa trên
+疑う	うたがう	nghi ngờ
+案	あん	đề án, ý tưởng
+連想	れんそう	liên tưởng
+計	けい	tổng cộng, kế hoạch
+万一	まんいち	vạn nhất
+眺める	ながめる	ngắm nhìn
+予期	よき	dự kiến, mong đợi
+省く	はぶく	lược bớt
+勘	かん	trực giác
+尤も	もっとも	hợp lý, đúng
+しまった		thôi chết, hỏng rồi
+# Bài 80: Mức độ và cách thức (4)
+遂に	ついに	rốt cuộc, cuối cùng
+じっと		im lặng, chăm chú
+急激	きゅうげき	đột ngột, dữ dội
+僅か	わずか	chỉ một chút
+少しも	すこしも	không hề
+直	じき	sắp, chẳng mấy chốc
+直に	じかに	ngay, trực tiếp
+それと		và, với lại
+近頃	ちかごろ	dạo gần đây
+たびたび		thường, nhiều lần
+ぐっすり		ngủ ngon, say
+寧ろ	むしろ	đúng hơn là, thà
+極	ごく	cực kỳ
+精々	せいぜい	nhiều nhất là, cố hết sức
+あいにく		thật không may
+にっこり		mỉm cười tươi
+滅多に	めったに	hiếm khi
+しきりに		liên tục
+どこか		nơi nào đó
+いつまでも		mãi mãi
+かもしれない		có thể là
+# Bài 81: Pháp luật và chính trị (3)
+決まり	きまり	quy định, sự quyết định
+候補	こうほ	ứng cử viên
+相続	そうぞく	thừa kế
+消防	しょうぼう	chữa cháy
+軍	ぐん	quân, quân đội
+強盗	ごうとう	cướp
+悪口	わるくち	nói xấu
+敵	てき	kẻ địch
+公平	こうへい	công bằng
+軍隊	ぐんたい	quân đội, binh lính
+平等	びょうどう	bình đẳng
+州	しゅう	bang, tiểu bang
+罪	つみ	tội lỗi
+捕まる	つかまる	bị bắt
+反抗	はんこう	phản kháng
+銃	じゅう	súng
+審判	しんぱん	trọng tài
+党	とう	đảng phái
+食糧	しょくりょう	lương thực
+係	かかり	người phụ trách
+預ける	あずける	gửi giữ hộ
+不平	ふへい	bất bình
+# Bài 82: Tính chất và trạng thái (4)
+貧しい	まずしい	nghèo
+一層	いっそう	hơn nữa, càng
+欠席	けっせき	vắng mặt
+可	か	được, đạt
+欠ける	かける	thiếu, sứt mẻ
+妙	みょう	lạ lùng
+粗末	そまつ	tồi tàn, thô sơ
+密	みつ	dày đặc, mật
+越す	こす	vượt, chuyển (nhà)
+善	ぜん	điều thiện
+今に	いまに	chẳng bao lâu nữa
+放す	はなす	thả ra
+或	ある	một ... nào đó
+関する	かんする	liên quan đến
+偶	たま	hiếm, thi thoảng
+一度に	いちどに	cùng một lúc
+できれば		nếu có thể
+とんでもない		vớ vẩn, không thể có
+積極的	せっきょくてき	tích cực

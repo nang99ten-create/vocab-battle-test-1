@@ -1,4 +1,4 @@
-# Bài 1: Xin chào
+# Chương 1: Gặp gỡ, giới thiệu (1)
 yes	jes	vâng, có
 no	noʊ	không
 okay	ˌoʊˈkeɪ	được, ổn
@@ -15,7 +15,6 @@ it	ɪt	nó
 we	wiː	chúng tôi, chúng ta
 they	ðeɪ	họ
 be	biː	thì, là, ở
-# Bài 2: Từ đầu tiên
 water	ˈwɔːtər	nước
 food	fuːd	thức ăn
 house	haʊs	ngôi nhà
@@ -23,12 +22,12 @@ book	bʊk	quyển sách
 dog	dɔːɡ	con chó
 man	mæn	đàn ông
 woman	ˈwʊmən	phụ nữ
+# Chương 1: Gặp gỡ, giới thiệu (2)
 friend	frend	bạn bè
 day	deɪ	ngày
 car	kɑːr	ô tô
 good	ɡʊd	tốt
 big	bɪɡ	to lớn
-# Bài 3: Con người và gia đình (1)
 person	ˈpɜːrsən	người
 people	ˈpiːpəl	mọi người
 child	tʃaɪld	đứa trẻ
@@ -48,13 +47,13 @@ wife	waɪf	vợ
 husband	ˈhʌzbənd	chồng
 family	ˈfæməli	gia đình
 young	jʌŋ	trẻ
+# Chương 1: Gặp gỡ, giới thiệu (3)
 old	oʊld	cũ, già
 age	eɪdʒ	tuổi
 adult	əˈdʌlt	người lớn
 male	meɪl	nam giới
 female	ˈfiːˌmeɪl	nữ giới
 member	ˈmembər	thành viên
-# Bài 4: Cái này, cái kia
 this	ðɪs	cái này
 that	ðæt	cái đó, rằng
 a	ə	một
@@ -73,7 +72,7 @@ or	ɔːr	hoặc
 but	bʌt	nhưng
 not	nɑːt	không
 thing	θɪŋ	đồ vật, điều
-# Bài 5: Số và số lượng
+# Chương 2: Quanh nhà, quanh ta (1)
 one	wʌn	một
 first	fɜːrst	đầu tiên
 second	ˈsekənd	thứ hai, giây
@@ -95,7 +94,59 @@ another	əˈnʌðər	một cái khác
 other	ˈʌðər	khác
 both	boʊθ	cả hai
 several	ˈsevrəl	một vài, nhiều
-# Bài 6: Thời gian (1)
+home	hoʊm	nhà, tổ ấm
+room	ruːm	phòng
+# Chương 2: Quanh nhà, quanh ta (2)
+door	dɔːr	cửa ra vào
+window	ˈwɪndoʊ	cửa sổ
+wall	wɔːl	bức tường
+floor	flɔːr	sàn nhà
+table	ˈteɪbəl	cái bàn
+bed	bed	cái giường
+seat	siːt	chỗ ngồi
+key	kiː	chìa khóa
+box	bɑːks	cái hộp
+garden	ˈɡɑːrdən	khu vườn
+phone	foʊn	điện thoại
+screen	skriːn	màn hình
+paper	ˈpeɪpər	giấy
+picture	ˈpɪktʃər	bức tranh
+clothes	kloʊðz	quần áo
+dress	dres	váy liền
+ring	rɪŋ	chiếc nhẫn
+white	waɪt	màu trắng
+black	blæk	màu đen
+red	red	màu đỏ
+blue	bluː	màu xanh dương
+green	ɡriːn	màu xanh lá
+color	ˈkʌlər	màu sắc
+new	nuː	mới
+# Chương 2: Quanh nhà, quanh ta (3)
+small	smɔːl	nhỏ
+little	ˈlɪtəl	ít, nhỏ
+long	lɔːŋ	dài
+short	ʃɔːrt	ngắn, thấp
+high	haɪ	cao
+low	loʊ	thấp
+hot	hɑːt	nóng
+cold	koʊld	lạnh
+easy	ˈiːzi	dễ
+difficult	ˈdɪfəkəlt	khó
+hard	hɑːrd	cứng, khó khăn
+happy	ˈhæpi	vui vẻ
+beautiful	ˈbjuːtəfəl	xinh đẹp
+pretty	ˈprɪti	dễ thương, xinh
+nice	naɪs	tử tế, đẹp
+bad	bæd	xấu, tệ
+great	ɡreɪt	tuyệt vời
+fast	fæst	nhanh
+quickly	ˈkwɪkli	nhanh chóng
+clean	kliːn	sạch
+dark	dɑːrk	tối
+light	laɪt	ánh sáng, nhẹ
+deep	diːp	sâu
+wide	waɪd	rộng
+# Chương 3: Một ngày của tôi (1)
 time	taɪm	thời gian
 now	naʊ	bây giờ
 today	təˈdeɪ	hôm nay
@@ -114,6 +165,7 @@ minute	ˈmɪnət	phút
 date	deɪt	ngày tháng, cuộc hẹn
 late	leɪt	muộn
 early	ˈɜːrli	sớm
+# Chương 3: Một ngày của tôi (2)
 soon	suːn	sớm, chẳng bao lâu
 before	bɪˈfɔːr	trước, trước khi
 after	ˈæftər	sau, sau khi
@@ -123,7 +175,6 @@ ago	əˈɡoʊ	trước đây, cách đây
 season	ˈsiːzən	mùa
 summer	ˈsʌmər	mùa hè
 holiday	ˈhɑːləˌdeɪ	kỳ nghỉ
-# Bài 7: Mỗi ngày (1)
 get	ɡet	nhận được, lấy
 up	ʌp	lên
 go	ɡoʊ	đi
@@ -133,12 +184,12 @@ do	duː	làm
 make	meɪk	làm cho
 take	teɪk	lấy
 eat	iːt	ăn
+# Chương 3: Một ngày của tôi (3)
 drink	drɪŋk	uống
 sleep	sliːp	ngủ
 work	wɜːrk	làm việc
 study	ˈstʌdi	học tập
 learn	lɜːrn	học
-# Bài 8: Mỗi ngày (2)
 read	red	đọc
 write	raɪt	viết
 play	pleɪ	chơi
@@ -153,27 +204,7 @@ sit	sɪt	ngồi
 stand	stænd	đứng
 open	ˈoʊpən	mở
 close	kloʊs	đóng
-# Bài 9: Nhà cửa và đồ dùng (1)
-home	hoʊm	nhà, tổ ấm
-room	ruːm	phòng
-door	dɔːr	cửa ra vào
-window	ˈwɪndoʊ	cửa sổ
-wall	wɔːl	bức tường
-floor	flɔːr	sàn nhà
-table	ˈteɪbəl	cái bàn
-bed	bed	cái giường
-seat	siːt	chỗ ngồi
-key	kiː	chìa khóa
-box	bɑːks	cái hộp
-garden	ˈɡɑːrdən	khu vườn
-phone	foʊn	điện thoại
-screen	skriːn	màn hình
-paper	ˈpeɪpər	giấy
-picture	ˈpɪktʃər	bức tranh
-clothes	kloʊðz	quần áo
-dress	dres	váy liền
-ring	rɪŋ	chiếc nhẫn
-# Bài 10: Thành phố và đi lại
+# Chương 4: Đi trong thành phố (1)
 city	ˈsɪti	thành phố
 town	taʊn	thị trấn
 street	striːt	đường phố
@@ -196,8 +227,8 @@ drive	draɪv	lái xe
 fly	flaɪ	bay
 visit	ˈvɪzɪt	thăm
 village	ˈvɪlədʒ	ngôi làng
-# Bài 11: Phương hướng
 in	ɪn	ở trong
+# Chương 4: Đi trong thành phố (2)
 on	ɑːn	ở trên
 at	æt	tại, ở
 to	tuː	đến, để
@@ -221,54 +252,7 @@ along	əˈlɔːŋ	dọc theo
 through	θruː	xuyên qua, thông qua
 into	ˈɪntuː	vào trong
 away	əˈweɪ	xa, đi khỏi
-# Bài 12: Màu sắc và miêu tả (1)
-white	waɪt	màu trắng
-black	blæk	màu đen
-red	red	màu đỏ
-blue	bluː	màu xanh dương
-green	ɡriːn	màu xanh lá
-color	ˈkʌlər	màu sắc
-new	nuː	mới
-small	smɔːl	nhỏ
-little	ˈlɪtəl	ít, nhỏ
-long	lɔːŋ	dài
-short	ʃɔːrt	ngắn, thấp
-high	haɪ	cao
-low	loʊ	thấp
-hot	hɑːt	nóng
-cold	koʊld	lạnh
-# Bài 13: Màu sắc và miêu tả (2)
-easy	ˈiːzi	dễ
-difficult	ˈdɪfəkəlt	khó
-hard	hɑːrd	cứng, khó khăn
-happy	ˈhæpi	vui vẻ
-beautiful	ˈbjuːtəfəl	xinh đẹp
-pretty	ˈprɪti	dễ thương, xinh
-nice	naɪs	tử tế, đẹp
-bad	bæd	xấu, tệ
-great	ɡreɪt	tuyệt vời
-fast	fæst	nhanh
-quickly	ˈkwɪkli	nhanh chóng
-clean	kliːn	sạch
-dark	dɑːrk	tối
-light	laɪt	ánh sáng, nhẹ
-deep	diːp	sâu
-wide	waɪd	rộng
-# Bài 14: Cơ thể và sức khỏe (1)
-body	ˈbɑːdi	cơ thể
-head	hed	đầu
-face	feɪs	khuôn mặt
-eye	aɪ	mắt
-hand	hænd	bàn tay
-arm	ɑːrm	cánh tay
-foot	fʊt	bàn chân
-heart	hɑːrt	trái tim
-hair	her	tóc
-health	helθ	sức khỏe
-doctor	ˈdɑːktər	bác sĩ
-patient	ˈpeɪʃənt	bệnh nhân
-drug	drʌɡ	thuốc, ma túy
-# Bài 15: Thích, muốn, biết (1)
+# Chương 5: Đang diễn ra (1)
 like	laɪk	thích, giống như
 love	lʌv	yêu
 want	wɑːnt	muốn
@@ -285,13 +269,13 @@ say	seɪ	nói
 tell	tel	kể
 speak	spiːk	nói chuyện
 talk	tɔːk	nói chuyện
-# Bài 16: Thích, muốn, biết (2)
 ask	æsk	hỏi
 answer	ˈænsər	câu trả lời
 call	kɔːl	gọi
 help	help	giúp đỡ
 give	ɡɪv	cho
 use	juːs	sử dụng
+# Chương 5: Đang diễn ra (2)
 find	faɪnd	tìm thấy
 try	traɪ	thử
 remember	rɪˈmembər	nhớ
@@ -302,7 +286,20 @@ hope	hoʊp	hy vọng
 enjoy	ˌenˈdʒɔɪ	thưởng thức
 laugh	læf	cười lớn
 smile	smaɪl	mỉm cười
-# Bài 17: Trường học và nơi làm
+body	ˈbɑːdi	cơ thể
+head	hed	đầu
+face	feɪs	khuôn mặt
+eye	aɪ	mắt
+hand	hænd	bàn tay
+arm	ɑːrm	cánh tay
+foot	fʊt	bàn chân
+heart	hɑːrt	trái tim
+hair	her	tóc
+health	helθ	sức khỏe
+doctor	ˈdɑːktər	bác sĩ
+patient	ˈpeɪʃənt	bệnh nhân
+drug	drʌɡ	thuốc, ma túy
+# Chương 6: Chuyện đã qua (1)
 class	klæs	lớp học
 student	ˈstuːdənt	học sinh, sinh viên
 teacher	ˈtiːtʃər	giáo viên
@@ -318,10 +315,24 @@ job	dʒɑːb	công việc
 office	ˈɔːfɪs	văn phòng
 company	ˈkʌmpəˌniː	công ty
 worker	ˈwɜːrkər	công nhân
+# Chương 6: Chuyện đã qua (2)
 manager	ˈmænədʒər	người quản lý
 business	ˈbɪznəs	kinh doanh
 staff	stæf	đội ngũ nhân viên
-# Bài 18: Mua sắm
+world	wɜːrld	thế giới
+air	er	không khí
+land	lænd	đất liền
+ground	ɡraʊnd	mặt đất
+fire	ˈfaɪər	lửa
+sea	siː	biển
+rock	rɑːk	tảng đá
+tree	triː	cái cây
+plant	plænt	thực vật
+animal	ˈænəməl	động vật
+bear	ber	con gấu
+fish	fɪʃ	cá
+star	stɑːr	ngôi sao
+# Chương 7: Kế hoạch
 buy	baɪ	mua
 sell	sel	bán
 pay	peɪ	trả tiền
@@ -336,21 +347,7 @@ bill	bɪl	hóa đơn
 free	friː	rảnh, miễn phí
 customer	ˈkʌstəmər	khách hàng
 market	ˈmɑːrkət	chợ
-# Bài 19: Thiên nhiên
-world	wɜːrld	thế giới
-air	er	không khí
-land	lænd	đất liền
-ground	ɡraʊnd	mặt đất
-fire	ˈfaɪər	lửa
-sea	siː	biển
-rock	rɑːk	tảng đá
-tree	triː	cái cây
-plant	plænt	thực vật
-animal	ˈænəməl	động vật
-bear	ber	con gấu
-fish	fɪʃ	cá
-star	stɑːr	ngôi sao
-# Bài 20: Từ hay gặp trong câu (1)
+# Chương 8: Nên và phải (1)
 very	ˈveri	rất
 too	tuː	quá
 so	soʊ	vậy nên, rất
@@ -371,13 +368,13 @@ really	ˈrɪli	thực sự
 well	wel	tốt, khỏe
 with	wɪð	cùng với
 without	wɪˈθaʊt	không có
-# Bài 21: Từ hay gặp trong câu (2)
 for	fɔːr	cho, dành cho
 of	ʌv	của
 about	əˈbaʊt	về, khoảng
 by	baɪ	qua, bởi, trước lúc
 if	ɪf	nếu
 because	bɪˈkɔːz	bởi vì
+# Chương 8: Nên và phải (2)
 than	ðæn	hơn (so sánh)
 then	ðen	sau đó
 as	æz	như, khi, với tư cách
@@ -392,11 +389,9 @@ while	waɪl	trong khi
 until	ənˈtɪl	cho đến khi
 during	ˈdʊrɪŋ	trong suốt
 since	sɪns	kể từ khi
-# Bài 22: Con người và gia đình (2)
 death	deθ	cái chết
 dead	ded	đã chết
 marry	ˈmeri	kết hôn
-# Bài 23: Thời gian (2)
 past	pæst	quá khứ
 miss	mɪs	bỏ lỡ
 event	ɪˈvent	sự kiện
@@ -406,11 +401,9 @@ daily	ˈdeɪli	hằng ngày
 present	ˈprezənt	hiện tại, quà
 recent	ˈriːsənt	gần đây
 century	ˈsentʃəri	thế kỷ
-# Bài 24: Nhà cửa và đồ dùng (2)
 bar	bɑːr	quán bar, thanh
-# Bài 25: Đi lại và du lịch
+# Chương 8: Nên và phải (3)
 track	træk	đường mòn, bài nhạc
-# Bài 26: Nơi chốn và phương hướng
 out	aʊt	ra ngoài
 place	pleɪs	nơi, chỗ
 side	saɪd	bên, phía
@@ -431,18 +424,17 @@ region	ˈriːdʒən	vùng miền
 section	ˈsekʃən	phần, mục
 toward	təˈwɔːrd	về phía
 direction	dərˈekʃən	phương hướng
-# Bài 27: Cơ thể và sức khỏe (2)
 care	ker	chăm sóc, quan tâm
 human	ˈhjuːmən	con người
 risk	rɪsk	rủi ro
 damage	ˈdæmədʒ	thiệt hại
 pressure	ˈpreʃər	áp lực
 disease	dɪˈziːz	căn bệnh
+# Chương 8: Nên và phải (4)
 treatment	ˈtriːtmənt	sự điều trị
 condition	kənˈdɪʃən	điều kiện
 exercise	ˈeksərˌsaɪz	bài tập, thể dục
 suffer	ˈsʌfər	chịu khổ
-# Bài 28: Tiền bạc và mua bán (1)
 order	ˈɔːrdər	đặt hàng
 deal	diːl	giao dịch
 share	ʃer	chia sẻ
@@ -458,22 +450,19 @@ charge	tʃɑːrdʒ	phí tổn
 stock	stɑːk	cổ phiếu, hàng tồn
 credit	ˈkredət	tín dụng
 income	ˈɪnˌkʌm	thu nhập
-# Bài 29: Quần áo và ngoại hình
 wear	wer	mặc
 paint	peɪnt	sơn
 pattern	ˈpætərn	hoa văn, khuôn mẫu
-# Bài 30: Trường học và học tập
 course	kɔːrs	khóa học
 research	riˈsɜːrtʃ	nghiên cứu
 education	ˌedʒəˈkeɪʃən	giáo dục
 degree	dɪˈɡriː	độ, bằng cấp
+# Chương 8: Nên và phải (5)
 practice	ˈpræktəs	thực hành
 knowledge	ˈnɑːlədʒ	kiến thức
 teach	tiːtʃ	dạy
-# Bài 31: Thiên nhiên và thời tiết
 natural	ˈnætʃərəl	tự nhiên
 nature	ˈneɪtʃər	thiên nhiên
-# Bài 32: Mức độ và cách thức (1)
 even	ˈiːvɪn	ngay cả
 such	sʌtʃ	như vậy, như thế
 ever	ˈevər	từng, bao giờ
@@ -494,9 +483,9 @@ below	bɪˈloʊ	bên dưới
 finally	ˈfaɪnəli	cuối cùng
 exactly	ɪɡˈzæktli	chính xác
 simply	ˈsɪmpli	đơn giản là
-# Bài 33: Số lượng và đo lường (1)
 lot	lɑːt	nhiều, lô
 full	fʊl	đầy, no
+# Chương 8: Nên và phải (6)
 line	laɪn	đường kẻ, hàng
 least	liːst	ít nhất, tối thiểu
 total	ˈtoʊtəl	tổng cộng
@@ -510,7 +499,6 @@ amount	əˈmaʊnt	lượng
 average	ˈævərɪdʒ	mức trung bình
 unit	ˈjuːnət	đơn vị
 weight	weɪt	cân nặng
-# Bài 34: Cảm xúc
 wish	wɪʃ	ước, mong muốn
 mine	maɪn	của tôi
 fear	fɪr	sợ hãi
@@ -519,13 +507,13 @@ wonder	ˈwʌndər	kỳ quan
 worry	ˈwɜːri	nỗi lo
 trouble	ˈtrʌbəl	rắc rối
 surprise	sərˈpraɪz	làm ngạc nhiên
-# Bài 35: Tính chất và trạng thái (1)
 way	weɪ	cách, đường đi
 life	laɪf	cuộc sống
 same	seɪm	giống nhau
 whole	hoʊl	toàn bộ
 able	ˈeɪbəl	có khả năng
 level	ˈlevəl	trình độ
+# Chương 8: Nên và phải (7)
 large	lɑːrdʒ	rộng lớn
 bit	bɪt	miếng nhỏ, một chút
 general	ˈdʒenərəl	chung, tổng quát
@@ -540,7 +528,6 @@ lead	led	dẫn dắt, dẫn đầu
 special	ˈspeʃəl	đặc biệt (tính từ)
 important	ˌɪmˈpɔːrtənt	quan trọng
 sound	saʊnd	âm thanh
-# Bài 36: Hành động và thao tác
 off	ɔːf	tắt, rời khỏi
 put	pʊt	đặt vào
 keep	kiːp	giữ lại
@@ -553,6 +540,7 @@ break	breɪk	phá vỡ
 press	pres	báo chí, nhấn
 step	step	bước chân
 kill	kɪl	giết
+# Chương 8: Nên và phải (8)
 cover	ˈkʌvər	bao phủ
 pick	pɪk	chọn lựa
 drop	drɑːp	đánh rơi
@@ -565,7 +553,6 @@ pull	pʊl	kéo
 push	pʊʃ	đẩy
 draw	drɔː	vẽ
 strike	straɪk	cuộc đình công
-# Bài 37: Thể thao và thi đấu
 team	tiːm	đội
 against	əˈɡenst	chống lại
 win	wɪn	thắng
@@ -581,8 +568,8 @@ loss	lɔːs	mất mát
 attack	əˈtæk	tấn công
 score	skɔːr	điểm số (trận đấu)
 sport	spɔːrt	thể thao
+# Chương 8: Nên và phải (9)
 competition	ˌkɑːmpəˈtɪʃən	cuộc thi
-# Bài 38: Từ nối và đại từ
 something	ˈsʌmθɪŋ	điều gì đó
 someone	ˈsʌmˌwʌn	ai đó
 per	pɜːr	trong số, giữa
@@ -607,9 +594,9 @@ herself	hərˈself	chính cô ấy
 therefore	ˈðerˌfɔːr	do đó
 somebody	ˈsʌmˌbɑːdi	một người nào đó
 everybody	ˈevriˌbɑːdi	tất cả mọi người
-# Bài 39: Suy nghĩ và ý kiến (1)
 part	pɑːrt	bộ phận
 sure	ʃʊr	chắc chắn, chắc
+# Chương 8: Nên và phải (10)
 might	maɪt	có lẽ, có thể
 real	riːl	có thật
 case	keɪs	trường hợp, vụ
@@ -628,7 +615,6 @@ type	taɪp	kiểu loại
 reason	ˈriːzən	lý do
 issue	ˈɪʃuː	vấn đề nổi cộm
 view	vjuː	quang cảnh
-# Bài 40: Thay đổi và phát triển (1)
 end	end	phần kết
 change	tʃeɪndʒ	thay đổi
 cause	kɑːz	nguyên nhân
@@ -637,6 +623,7 @@ become	bɪˈkʌm	trở thành
 future	ˈfjuːtʃər	tương lai
 current	ˈkɜːrənt	dòng chảy
 process	ˈprɑːˌses	quá trình
+# Chương 8: Nên và phải (11)
 happen	ˈhæpən	xảy ra
 result	rɪˈzʌlt	kết quả
 add	æd	thêm vào
@@ -651,7 +638,6 @@ development	dɪˈveləpmənt	sự phát triển
 complete	kəmˈpliːt	hoàn thành
 continue	kənˈtɪnjuː	tiếp tục
 avoid	əˈvɔɪd	tránh
-# Bài 41: Di chuyển và vận động
 move	muːv	di chuyển
 leave	liːv	rời đi
 stay	steɪ	ở lại
@@ -665,11 +651,11 @@ follow	ˈfɑːloʊ	theo dõi
 die	daɪ	chết
 pass	pæs	vượt qua, đỗ
 cross	krɔːs	băng qua
+# Chương 8: Nên và phải (12)
 forward	ˈfɔːrwərd	về phía trước
 reach	riːtʃ	đạt tới
 enter	ˈentər	nhập vào
 arrive	ərˈaɪv	đến nơi
-# Bài 42: Giao tiếp và ngôn ngữ (1)
 show	ʃoʊ	cho xem
 news	nuːz	tin tức
 post	poʊst	đăng, bưu điện
@@ -693,7 +679,7 @@ subject	səbˈdʒekt	môn học, chủ đề
 response	rɪˈspɑːns	câu phản hồi
 speech	spiːtʃ	bài phát biểu
 address	ˈæˌdres	địa chỉ
-# Bài 43: Nghệ thuật và giải trí
+# Chương 8: Nên và phải (13)
 game	ɡeɪm	trò chơi
 music	ˈmjuːzɪk	âm nhạc
 story	ˈstɔːri	câu chuyện
@@ -714,13 +700,13 @@ performance	pərˈfɔːrməns	màn trình diễn
 sing	sɪŋ	hát
 magazine	ˈmæɡəˌziːn	tạp chí
 television	ˈteləˌvɪʒən	ti vi
-# Bài 44: Tiền bạc và mua bán (2)
 property	ˈprɑːpərti	bất động sản
 economic	ˌekəˈnɑːmɪk	thuộc về kinh tế
 capital	ˈkæpətəl	thủ đô
 fund	fʌnd	quỹ
 product	ˈprɑːdəkt	sản phẩm
 financial	fəˈnænʃəl	thuộc tài chính
+# Chương 8: Nên và phải (14)
 supply	səˈplaɪ	cung ứng
 economy	ɪˈkɑːnəmi	nền kinh tế
 option	ˈɑːpʃən	lựa chọn
@@ -730,7 +716,6 @@ profit	ˈprɑːfət	lợi nhuận
 investment	ˌɪnˈvestmənt	khoản đầu tư
 earn	ɜːrn	kiếm được
 resource	ˈriːsɔːrs	tài nguyên
-# Bài 45: Hợp tác và quan hệ (1)
 own	oʊn	sở hữu
 group	ɡruːp	nhóm
 support	səˈpɔːrt	ủng hộ
@@ -749,8 +734,8 @@ protect	prəˈtekt	bảo vệ
 demand	dɪˈmænd	đòi hỏi
 treat	triːt	đối xử
 relationship	riˈleɪʃənˌʃɪp	mối quan hệ
+# Chương 8: Nên và phải (15)
 fail	feɪl	thất bại
-# Bài 46: Tính chất và trạng thái (2)
 strong	strɔːŋ	mạnh mẽ
 possible	ˈpɑːsəbəl	có thể
 stuff	stʌf	thứ, đồ đạc
@@ -771,13 +756,13 @@ fit	fɪt	vừa vặn, phù hợp
 normal	ˈnɔːrməl	bình thường
 popular	ˈpɑːpjələr	được ưa chuộng
 lack	læk	sự thiếu hụt
-# Bài 47: Mức độ và cách thức (2)
 ahead	əˈhed	phía trước, sắp tới
 perhaps	pərˈhæps	có lẽ, có thể là
 except	ɪkˈsept	ngoại trừ
 nearly	ˈnɪrli	gần như
 thus	ðʌs	do đó
 beyond	bɪˈɑːnd	vượt ra ngoài
+# Chương 8: Nên và phải (16)
 especially	əˈspeʃli	đặc biệt
 anyway	ˈeniˌweɪ	dù sao
 easily	ˈiːzəli	một cách dễ dàng
@@ -793,7 +778,6 @@ immediately	ˌɪˈmiːˌdiːətli	ngay lập tức
 obviously	ˈɑːbviəsli	hiển nhiên
 suddenly	ˈsʌdənli	đột nhiên
 particularly	ˌpɑːrˈtɪkjələrli	đặc biệt là
-# Bài 48: Suy nghĩ và ý kiến (2)
 sense	sens	giác quan, ý thức
 chance	tʃæns	cơ hội
 action	ˈækʃən	hành động
@@ -805,6 +789,7 @@ goal	ɡoʊl	mục tiêu, bàn thắng
 review	ˌriːˈvjuː	bài đánh giá
 certain	ˈsɜːrtən	chắc chắn
 choice	tʃɔɪs	sự lựa chọn
+# Chương 8: Nên và phải (17)
 sort	sɔːrt	loại, sắp xếp
 agree	əˈɡriː	đồng ý
 interest	ˈɪntrəst	sự quan tâm
@@ -814,7 +799,6 @@ rule	ruːl	quy tắc
 expect	ɪkˈspekt	mong đợi
 evidence	ˈevədəns	bằng chứng
 experience	ɪkˈspɪriəns	kinh nghiệm
-# Bài 49: Số lượng và đo lường (2)
 percent	pərˈsent	phần trăm
 increase	ˌɪnˈkriːs	tăng
 standard	ˈstændərd	tiêu chuẩn
@@ -830,10 +814,10 @@ item	ˈaɪtəm	món đồ
 measure	ˈmeʒər	biện pháp
 pound	paʊnd	bảng Anh
 estimate	ˈestəmət	ước tính
-# Bài 50: Công việc và công ty
 service	ˈsɜːrvəs	dịch vụ
 board	bɔːrd	cái bảng
 former	ˈfɔːrmər	trước đây, cựu
+# Chương 8: Nên và phải (18)
 project	ˈprɑːdʒekt	dự án
 private	ˈpraɪvət	riêng tư
 career	kərˈɪr	sự nghiệp
@@ -851,18 +835,17 @@ professional	prəˈfeʃənəl	chuyên nghiệp
 facility	fəˈsɪlɪti	cơ sở vật chất
 employee	emˈplɔɪi	nhân viên
 associate	əˈsoʊsiət	liên tưởng
-# Bài 51: Từ khác
 fun	fʌn	niềm vui
 oil	ɔɪl	dầu ăn
 character	ˈkerɪktər	tính cách, nhân vật
 behavior	bɪˈheɪvjər	hành vi
-# Bài 52: Thay đổi và phát triển (2)
 effort	ˈefərt	sự cố gắng
 begin	bɪˈɡɪn	bắt đầu
 ability	əˈbɪləˌtiː	khả năng
 rise	raɪz	tăng lên
 appear	əˈpɪr	xuất hiện
 remain	rɪˈmeɪn	còn lại
+# Chương 8: Nên và phải (19)
 raise	reɪz	nâng lên
 target	ˈtɑːrɡət	đích nhắm
 approach	əˈproʊtʃ	cách tiếp cận
@@ -880,7 +863,6 @@ prepare	priˈper	chuẩn bị
 extend	ɪkˈstend	gia hạn
 reflect	rɪˈflekt	phản chiếu
 pause	pɔːz	tạm dừng
-# Bài 53: Xã hội và văn hóa
 set	set	cài đặt
 public	ˈpʌblɪk	công cộng, công chúng
 party	ˈpɑːrti	bữa tiệc
@@ -890,6 +872,7 @@ history	ˈhɪstəri	lịch sử
 community	kəˈmjuːnəti	cộng đồng
 society	səˈsaɪəti	xã hội
 modern	ˈmɑːdərn	hiện đại
+# Chương 8: Nên và phải (20)
 culture	ˈkʌltʃər	văn hóa
 population	ˌpɑːpjəˈleɪʃən	dân số
 conference	ˈkɑːnfərəns	hội nghị
@@ -897,7 +880,6 @@ variety	vərˈaɪəti	sự phong phú
 generation	ˌdʒenərˈeɪʃən	thế hệ
 organization	ˌɔːrɡənəˈzeɪʃən	tổ chức
 traditional	trəˈdɪʃənəl	truyền thống
-# Bài 54: Suy nghĩ và ý kiến (3)
 doubt	daʊt	nghi ngờ
 respect	rɪˈspekt	sự tôn trọng
 decision	dɪˈsɪʒən	quyết định (danh từ)
@@ -918,7 +900,7 @@ decide	ˌdɪˈsaɪd	quyết định
 attempt	əˈtempt	nỗ lực thử
 realize	ˈriːəˌlaɪz	nhận ra
 difference	ˈdɪfərəns	sự khác biệt
-# Bài 55: Giao tiếp và ngôn ngữ (2)
+# Chương 8: Nên và phải (21)
 explain	ɪkˈspleɪn	giải thích
 file	faɪl	tập tin
 comment	ˈkɑːment	bình luận
@@ -942,11 +924,11 @@ define	dɪˈfaɪn	định nghĩa (động từ)
 indicate	ˈɪndəˌkeɪt	chỉ ra
 communication	kəˌmjuːnəˈkeɪʃən	giao tiếp
 introduce	ˌɪntrəˈduːs	giới thiệu
-# Bài 56: Tính chất và trạng thái (3)
 basic	ˈbeɪsɪk	cơ bản
 specific	spəˈsɪfɪk	cụ thể, rõ ràng
 situation	ˌsɪtʃuːˈeɪʃən	tình huống
 previous	ˈpriːviəs	trước đó
+# Chương 8: Nên và phải (22)
 positive	ˈpɑːzətɪv	tích cực
 fix	fɪks	sửa
 potential	pəˈtenʃəl	tiềm năng
@@ -964,7 +946,6 @@ advantage	ædˈvæntɪdʒ	lợi thế
 contain	kənˈteɪn	chứa đựng
 involve	ˌɪnˈvɑːlv	liên quan đến
 unclear	ənˈklɪr	không rõ ràng
-# Bài 57: Khoa học và công nghệ
 power	ˈpaʊər	quyền lực, sức mạnh
 system	ˈsɪstəm	hệ thống
 data	ˈdeɪtə	dữ liệu
@@ -974,6 +955,7 @@ program	ˈproʊˌɡræm	chương trình
 design	dɪˈzaɪn	thiết kế
 source	sɔːrs	nguồn
 science	ˈsaɪəns	khoa học
+# Chương 8: Nên và phải (23)
 search	sɜːrtʃ	tìm kiếm
 network	ˈneˌtwɜːrk	mạng lưới
 cell	sel	tế bào
@@ -992,7 +974,6 @@ structure	ˈstrʌktʃər	cấu trúc
 environment	ɪnˈvaɪrənmənt	môi trường
 application	ˌæpləˈkeɪʃən	đơn xin, ứng dụng
 clock	klɑːk	đồng hồ treo tường
-# Bài 58: Hợp tác và quan hệ (2)
 seek	siːk	tìm kiếm mục tiêu
 challenge	ˈtʃæləndʒ	thử thách
 agreement	əˈɡriːmənt	thỏa thuận
@@ -1002,6 +983,7 @@ advance	ədˈvæns	tiến lên
 attend	əˈtend	tham dự
 manage	ˈmænədʒ	quản lý
 achieve	əˈtʃiːv	đạt được
+# Chương 8: Nên và phải (24)
 operate	ˈɑːpərˌeɪt	vận hành
 represent	ˌreprɪˈzent	đại diện
 proposal	prəˈpoʊzəl	đề án
@@ -1012,7 +994,6 @@ responsibility	riˌspɑːnsəˈbɪləti	trách nhiệm
 relation	riˈleɪʃən	mối liên hệ, quan hệ
 organize	ˈɔːrɡəˌnaɪz	tổ chức, sắp xếp
 accord	əˈkɔːrd	hòa hợp, thỏa thuận
-# Bài 59: Suy nghĩ và ý kiến (4)
 particular	pərˈtɪkjələr	cụ thể, đặc biệt
 promise	ˈprɑːməs	hứa
 strategy	ˈstrætədʒi	chiến lược
@@ -1030,11 +1011,11 @@ compare	kəmˈper	so sánh
 regard	rɪˈɡɑːrd	coi như
 recognize	ˈrekəɡˌnaɪz	nhận biết
 discover	dɪˈskʌvər	khám phá
+# Chương 8: Nên và phải (25)
 relate	rɪˈleɪt	liên hệ đến
 possibility	ˌpɑːsəˈbɪləˌtiː	khả năng xảy ra
 conclusion	kənˈkluːʒən	kết luận
 propose	prəˈpoʊz	đề nghị
-# Bài 60: Pháp luật và chính trị
 state	steɪt	tiểu bang, trạng thái
 law	lɔː	luật pháp
 war	wɔːr	chiến tranh

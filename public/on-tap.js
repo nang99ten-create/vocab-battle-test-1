@@ -9,9 +9,9 @@
   /* Một màn duy nhất: tiếng và cấp độ ở trên, đề thi thử và đề ôn tập ở dưới. Mặc định là cấp độ đang học */
   function chon(m) {
     dangLam(0); phan('onchon'); $('#ont').textContent = 'Ôn tập'; const D = dsNg(), K = () => kho().filter(x => x.k.startsWith(ng) && x.on.length), nho = k => N.cap(N.hs.cap[k]) || kho().find(x => x.k.startsWith(k));
-    if (m === 'ng' || !C) { if (!D.includes(ng)) ng = D[0]; if (!C || !C.k.startsWith(ng)) C = nho(ng); } if (!C) return;
+    if (m === 'ng' || !C) { if (!D.includes(ng)) ng = D[0]; C = nho(ng); } if (!C) return;
     const P = $('#onng'); P.textContent = ''; P.hidden = D.length < 2; for (const k of D) P.append(nut(NG[k], k === ng, () => { ng = k; C = nho(k); chon(); }));
-    const Q = $('#oncap'); Q.textContent = ''; for (const x of K()) { const b = nut(x.ten.replace(/^(TOEIC|HSK|JLPT) /, ''), x === C, () => { C = x; chon(); }); b.setAttribute('aria-label', x.ten); Q.append(b); }
+    $('#ont').textContent = 'Ôn tập ' + C.ten; const Q = $('#oncap'); Q.hidden = true; Q.textContent = ''; for (const x of K().filter(x => x === C)) { const b = nut(x.ten.replace(/^(TOEIC|HSK|JLPT) /, ''), x === C, () => { C = x; chon(); }); b.setAttribute('aria-label', x.ten); Q.append(b); }
     const d = doc('vbon', null), o = $('#ondo'), T = window.ThiThu, t = T.dangDo(), ok = d && Array.isArray(d.q) && d.q.length && ten(d); o.hidden = !ok && !t; if (t) { o.textContent = 'Làm tiếp ' + T.ten(t); o.onclick = T.tiep; } else if (ok) { o.textContent = 'Làm tiếp ' + ten(d) + (d.i < d.q.length ? ', câu ' + (d.i + 1) : ', xem kết quả'); o.onclick = () => { B = d; ng = d.set.slice(0, 2); C = kho().find(x => x.k === d.set); if (B.i < B.q.length) cau(); else het(); }; }
     const ds = (O, n, H, chua, f) => { O.textContent = ''; for (let i = 0; i < n; i++) { const b = nut('Đề ' + (i + 1), false, () => f(i)); b.removeAttribute('aria-pressed'); b.append(el('small', '', H[i] != null ? H[i] + '%' : chua)); if (H[i] != null) b.classList.add(H[i] >= 60 ? 'dat' : 'do'); O.append(b); } };
     ds($('#onthids'), T.DE, N.hs.hoc['thi-' + C.k] || {}, 'chưa thi', i => T.mo(C.k, i)); ds($('#onde'), C.on.length, N.hs.hoc['on-' + C.k] || {}, 'chưa làm', lam);

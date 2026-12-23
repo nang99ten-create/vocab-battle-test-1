@@ -1,0 +1,72 @@
+# Văn phòng
+chude: Công việc và công ty
+cau: ~
+np: It takes ... to V ;; It is + adj + to V
+# Thư từ, điện thoại
+chude: Giao tiếp và ngôn ngữ
+cau: ~
+np: although / even though ;; however
+# Nhân sự
+chude: Hợp tác và quan hệ; Tính cách và con người
+cau: ~
+np: therefore ;; because of / due to
+# Nhà đất, đồ dùng
+chude: Nhà cửa và đồ dùng
+cau: ~
+np: despite / in spite of ;; so that / in order to
+# Nhà hàng, tiệc
+chude: Ăn uống
+cau: ~
+np: instead of ;; as soon as
+# Mua sắm, thanh toán
+chude: Tiền bạc và mua bán
+cau: ~
+np: as long as ;; ask / tell + O + to V
+# Đi công tác
+chude: Đi lại và du lịch; Nơi chốn và phương hướng
+cau: ~
+np: Câu gián tiếp ;; Câu hỏi gián tiếp
+# Y tế, bảo hiểm
+chude: Cơ thể và sức khỏe
+cau: ~
+np: where / when (mệnh đề quan hệ) ;; whose
+# Giải trí
+chude: Nghệ thuật và giải trí; Thể thao và thi đấu
+cau: ~
+np: what (điều mà) ;; Hiện tại hoàn thành tiếp diễn ;; Quá khứ hoàn thành (had + V3)
+# Kỹ thuật
+chude: Khoa học và công nghệ
+cau: ~
+np: Tương lai tiếp diễn (will be + V-ing) ;; Tương lai hoàn thành (will have + V3)
+# Đào tạo
+chude: Trường học và học tập; Cảm xúc
+cau: ~
+np: Bị động hiện tại hoàn thành (has been + V3) ;; Bị động với động từ khuyết thiếu
+# Kho hàng
+chude: Quần áo và ngoại hình; Số lượng và đo lường
+cau: ~
+np: Câu điều kiện loại 2 ;; unless
+# Môi trường
+chude: Thiên nhiên và thời tiết; Động vật và cây cối
+cau: ~
+np: had better ;; would rather
+# Khảo sát, ý kiến
+chude: Suy nghĩ và ý kiến
+cau: ~
+np: stop / remember / forget + V-ing hoặc to V ;; be used to + V-ing
+# Quy định
+chude: Pháp luật và chính trị; Xã hội và văn hóa
+cau: ~
+np: look forward to + V-ing ;; Phân từ -ing / -ed làm tính từ
+# Phát triển
+chude: Thay đổi và phát triển
+cau: ~
+np: make / let + O + V ;; have / get something done
+# Miêu tả sản phẩm
+chude: Tính chất và trạng thái; Mức độ và cách thức
+cau: ~
+np: must have / may have + V3 ;; should have + V3
+# Ôn và bổ sung
+chude: *
+cau: ~
+np: not only ... but also ;; either ... or / neither ... nor ;; the more ... the more

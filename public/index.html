@@ -195,7 +195,7 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
    <button type="button" id="nvbtn" aria-label="Đổi ảnh đại diện"><img id="nvimg" alt=""></button>
    <div class="hoso"><div class="tenn"><span class="mat" id="mat"></span><input id="nm" maxlength="14" placeholder="Nhập tên của bạn" autocomplete="nickname" aria-label="Tên trong trận"></div>
     <p id="capn"></p><div class="xp"><i id="xpb"></i></div><p id="xpt"></p></div>
-   <dl class="so3"><div><dt>Từ đã thuộc</dt><dd id="stu">0</dd></div><div><dt id="sptn">Hoàn thành</dt><dd id="spt">0%</dd></div><div><dt>Sao</dt><dd id="ssao">0</dd></div><div><dt>Trận thắng</dt><dd id="swin">0/0</dd></div><div><dt>Tỉ lệ thắng</dt><dd id="srate">0%</dd></div></dl></section>
+   <dl class="so3"><div><dt>Từ đã học</dt><dd id="stu">0</dd></div><div id="sngon"></div><div><dt>Sao</dt><dd id="ssao">0</dd></div><div><dt>Trận thắng</dt><dd id="swin">0/0</dd></div><div><dt>Tỉ lệ thắng</dt><dd id="srate">0%</dd></div></dl></section>
   <button class="nut chinh" id="join">Vào phòng</button>
   <div class="trang">
   <section class="the homnay" aria-label="Học hôm nay"><div class="thk"><h2>Học hôm nay</h2><button type="button" class="chu" id="ngdoi">Chọn ngôn ngữ</button></div><div id="hnds"></div></section>
@@ -239,7 +239,7 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
     <p>Đấu Trí Từ Vựng là trò chơi học tiếng Anh, tiếng Trung và tiếng Nhật: nghe, gõ lại, chọn nghĩa và tung chưởng hạ đối thủ.</p>
     <p>Founder: <b>Nguyễn Quốc Hùng</b>. CEO: <b>Nguyễn Đức Duy</b>.</p>
     <p><b>Nguồn từ vựng.</b> Danh sách HSK 3.0: complete-hsk-vocabulary (MIT) và ofou/hsk theo đại cương HSK 2025. Danh sách JLPT: OpenJLPT, dựa trên danh sách của Jonathan Waller và từ điển JMdict của EDRDG (CC BY-SA 4.0), bổ sung từ open-anki-jlpt-decks (MIT). TOEIC: New General Service List, TOEIC Service List và Business Service List của Browne, C. và Culligan, B. (CC BY-SA 4.0). Nghĩa tiếng Trung đối chiếu với CC-CEDICT và CVDICT (CC BY-SA 4.0). Nghĩa tiếng Việt, cách chia bài, ngữ pháp và đề ôn tập do game tự soạn, chia sẻ theo cùng giấy phép CC BY-SA 4.0. Đây không phải danh sách chính thức của các kỳ thi.</p>
-    <p><b>Câu ví dụ và nét chữ.</b> Một phần câu ví dụ do game tự soạn, một phần từ Tatoeba (CC BY 2.0) và TUFS Asian Language Parallel Corpus, TALPCo (CC BY 4.0). Nét mẫu để tập viết đã nắn thẳng cho dễ viết: chữ Nhật từ KanjiVG của Ulrich Apel (CC BY-SA 3.0), chữ Trung từ Make Me a Hanzi và hanzi-writer-data (Arphic Public License). Bài học xếp từ dễ đến khó theo độ hay gặp của từ, có dùng dữ liệu wordfreq (CC BY-SA 4.0). Tiểu Khô Lâu giải thích bằng AI nên đôi khi có thể sai.</p>
+    <p><b>Câu ví dụ và nét chữ.</b> Một phần câu ví dụ do game tự soạn, một phần từ Tatoeba (CC BY 2.0) và TUFS Asian Language Parallel Corpus, TALPCo (CC BY 4.0). Nét mẫu để tập viết đã nắn thẳng cho dễ viết: chữ Nhật từ KanjiVG của Ulrich Apel (CC BY-SA 3.0), chữ Trung từ Make Me a Hanzi và hanzi-writer-data (Arphic Public License). Bài học xếp từ dễ đến khó theo độ hay gặp của từ, có dùng dữ liệu wordfreq (CC BY-SA 4.0). Hình minh họa từ: Fluent Emoji của Microsoft (MIT). Tiểu Khô Lâu giải thích bằng AI nên đôi khi có thể sai.</p>
    </div></dialog>
 
  <div id="lobby" class="card hidden"><div class="dautrang"><h1 id="lbt">Phòng chờ</h1><button class="nut" id="leave">Quay về</button></div>
@@ -1923,7 +1923,7 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-<script src="/nha.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/hoc-vuot.js"></script><script src="/tro-chuyen.js"></script><script src="/xep-hang.js"></script><script src="/thi-thu.js"></script><script src="/on-tap.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
+<script src="/nha.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/bai-tap.js"></script><script src="/hoc-vuot.js"></script><script src="/tro-chuyen.js"></script><script src="/xep-hang.js"></script><script src="/thi-thu.js"></script><script src="/on-tap.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
 <script>/* gỡ bộ giữ ảnh (sw.js) đã cài trên máy người chơi hôm 21/12: ảnh lại do Render gửi như trước */
 if('serviceWorker'in navigator)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
 /* ?perf: bảng đo độ mượt (khung hình chậm, ảnh phải tải mạng) - bấm một chiêu là đo lại từ đầu */

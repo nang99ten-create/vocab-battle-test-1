@@ -13,3 +13,4 @@ Nét mẫu chữ Hán để tập viết và chấm chữ vẽ (`public/hoc/net-
 Thứ tự bài từ dễ đến khó (`tools/xep-bai.py`): 7 cấp soạn tay trong `data/thu-tu/`, các cấp còn lại xếp theo độ hay gặp của từ (wordfreq của Robyn Speer, dữ liệu CC BY-SA 4.0) và cấp HSK bản cũ (complete-hsk-vocabulary, MIT).
 Câu giao tiếp (`data/giao-tiep/`) do game tự soạn. Phiên âm tiếng Anh theo IPA, một phần từ CMU Pronouncing Dictionary.
 Nét Hiragana, Katakana (`public/hoc/net-kana.json`): KanjiVG của Ulrich Apel (CC BY-SA 3.0). Bài học đọc (`data/nen-tang`) và hội thoại (`data/hoi-thoai`) do game tự soạn: sửa file .txt rồi chạy `python3 tools/xay-hoc/nen.py`.
+Lộ trình học (`data/giao-trinh/`) do game tự soạn theo trình tự chung của giáo trình sơ cấp đến cao cấp, không chép bài của cuốn nào. Hình minh họa từ (`public/hinh/`): Fluent Emoji của Microsoft (MIT).

@@ -31,13 +31,23 @@ function pool(r){const c=r.cfg;
       for(const b of(L.length&&!ds?L.map(i=>B[i]):B))for(const w of b.w)if(!seen.has(w[0]+w[2])&&(!ds||ds.has(V.ma(w[0],w[2])))){seen.add(w[0]+w[2]);r.pw.push({w:w[0],r:w[1],m:w[2],s:w[3]||(lang==='ja'&&w[1]?w[1]:w[0]),lang})}}
     return r.pw}
   r.pk='';return(VOC[c.file]||[]).map(w=>({w:w[1],r:'',m:w[0],s:w[1],lang:'en'}))}
+const KIEU=['read','chon','listen','type']; // 'tron' = mỗi câu một kiểu
+// Đấu trùm: câu hỏi lấy từ sổ lỗi của người chơi (từ, ngữ pháp, câu), máy người chơi soạn sẵn đủ 4 đáp án. Chỉ nhận trong phòng đấu trùm một người
+const chuoi=(x,n)=>typeof x==='string'?x.slice(0,n):'';
+function soanTrum(qs){return(Array.isArray(qs)?qs:[]).slice(0,30).map(q=>{if(!q||typeof q!=='object'||!Array.isArray(q.o)||q.o.length!==4||!/^[tgc][\w-]{4}$/.test(q.mid))return null;const o=q.o.map(x=>chuoi(x,200)),c=Math.floor(+q.c);
+  if(!(c>=0&&c<4)||o.some(x=>!x))return null;const lang=['ja','zh','en'].includes(q.lang)?q.lang:'en';return{w:chuoi(q.w,200),r:chuoi(q.r,80),m:chuoi(q.m,200),s:chuoi(q.s,200),f:chuoi(q.f,400),ten:chuoi(q.ten,80),lang,dang:['dung','dich'].includes(q.dang)?q.dang:undefined,kieu:KIEU.includes(q.kieu)?q.kieu:'read',o,c,mid:q.mid}}).filter(Boolean)}
 function build(r){if(r.cfg.loai==='np')return HOC.deNP(r.cfg.set,r.cfg.les[0]);
+  if(r.trum!=null&&r.qs&&r.qs.length>=4)return sh(r.qs).slice(0,r.cfg.n);
+  const Q=buildTu(r);if(!r.cfg.kem||!r.cfg.set)return Q; // trộn thêm ngữ pháp: cứ 10 câu có 3 câu ngữ pháp
+  const N=HOC.np(r.cfg.set).length,n=Math.max(1,Math.round(Q.length*.3)),G=[];for(let i=0;G.length<n&&i<60&&N;i++){const x=rnd(HOC.deNP(r.cfg.set,Math.floor(Math.random()*N)));if(!G.some(y=>y.w===x.w&&y.dang===x.dang))G.push({...x,kieu:'read'})}
+  return sh([...Q.slice(0,Q.length-G.length),...G])}
+function buildTu(r){
   const P=pool(r),c=r.cfg,all=c.set?HOC.lay(c.set).flatMap(b=>b.w.map(w=>w[2])):P.map(x=>x.m);
   const khac={};for(const x of P)(khac[x.w]=khac[x.w]||[]).push(x.m); // chữ có nhiều nghĩa (花: hoa / tiêu tiền): nghĩa kia không được làm đáp án sai
   const moi=c.set?HOC.lay(c.set).flatMap(b=>b.w):P.map(x=>[x.w,'',x.m]);
-  return sh(P).slice(0,c.n).map(q=>{const o=[q.m];
+  return sh(P).slice(0,c.n).map(q=>{const o=[q.m],kieu=c.kieu==='tron'?rnd(KIEU):c.kieu;q={...q,kieu};
     // nhìn nghĩa chọn từ: từ sai lấy theo nghĩa sai cùng trình độ, thiếu thì lấy ngẫu nhiên; bỏ từ cùng nghĩa với đáp án
-    if(c.kieu==='chon'){const t=[q.w],them=x=>{if(x&&t.length<4&&!t.includes(x[0])&&!V.trungNghia(x[2],q.m)&&!khac[q.w].includes(x[2]))t.push(x[0])};
+    if(kieu==='chon'){const t=[q.w],them=x=>{if(x&&t.length<4&&!t.includes(x[0])&&!V.trungNghia(x[2],q.m)&&!khac[q.w].includes(x[2]))t.push(x[0])};
       if(c.set)for(const x of HOC.saiTu(c.set,q,true))them([x.w,x.r,x.m]);for(let k=0;t.length<4&&k<999;k++)them(rnd(moi));
       const oo=sh(t);return{...q,o:oo,c:oo.indexOf(q.w),h:c.set?V.ma(q.w,q.m):undefined}}
     // từ trong kho HSK, JLPT, TOEIC: đáp án sai chọn theo trình độ, cấp càng cao càng dễ nhầm
@@ -47,24 +57,24 @@ function build(r){if(r.cfg.loai==='np')return HOC.deNP(r.cfg.set,r.cfg.les[0]);
     for(let k=0;o.length<4&&k<999;k++){const x=rnd(all);if(!o.includes(x)&&!khac[q.w].includes(x))o.push(x)}
     const oo=sh(o);return{...q,o:oo,c:oo.indexOf(q.m)}})}
 // Câu hỏi gửi cho người chơi. kieu: type = gõ từ rồi chọn nghĩa, listen = chỉ nghe rồi chọn nghĩa, read = nhìn từ rồi chọn nghĩa, chon = nhìn nghĩa rồi chọn từ
-const hoi=(r,q,secs,tot)=>{const k=r.cfg.kieu,d={i:r.idx,n:r.Q.length,w:q.w,s:q.s,lang:q.lang,kieu:k,secs};
+const hoi=(r,q,secs,tot)=>{const k=q.kieu||r.cfg.kieu,d={i:r.idx,n:r.Q.length,w:q.w,s:q.s,lang:q.lang,kieu:k,secs};
   if(k==='chon')Object.assign(d,{w:q.m,s:'',lang:'vi',ol:q.lang}); // đề là nghĩa: không gửi từ để khỏi lộ đáp án
   if(k==='read'&&q.lang==='en'&&q.r)d.r='/'+q.r+'/';
   if(tot)d.tot=tot;if(q.dang){d.dang=q.dang;if(q.ten)d.ten=q.ten;if(q.f&&r.cfg.doc==='both')d.f=q.f}if(q.lang!=='en'&&r.cfg.doc==='both'&&q.r&&k!=='listen'&&k!=='chon')d.r=q.r;if(k!=='type')d.o=q.o;return d};
-const giay=r=>r.cfg.secs+(r.cfg.loai==='np'?10:0); // câu ngữ pháp dài hơn nên thêm 10 giây
+const giay=r=>r.cfg.secs+(r.cfg.loai==='np'||(r.Q[r.idx]||{}).dang?10:0); // câu ngữ pháp dài hơn nên thêm 10 giây
 function next(r){r.idx++;r.ans=[null,null];r.t0=Date.now();const q=r.Q[r.idx];
   io.to(r.code).emit('q',hoi(r,q,giay(r)));
   clearTimeout(r.t);r.t=setTimeout(()=>resolve(r),giay(r)*1000+1000);may(r)}
 // MÁY: sức trung bình. Đúng khoảng 72%; bạn đang dẫn xa thì máy tập trung hơn, đang thua xa thì máy hay sai hơn.
 function may(r){clearTimeout(r.bt);const b=r.p.findIndex(x=>x.bot);if(b<0)return;const q=r.Q[r.idx],c=r.cfg,lech=(r.p[1-b].hp-r.p[b].hp)/c.hp;
   const T=r.trum!=null,gioi=Math.max(T?.65:.55,Math.min(T?.92:.85,(T?.8:.72)+lech*.35)),ok=Math.random()<gioi,nn=Math.random()+Math.random();
-  const lau=c.kieu==='type'?4.2+Math.min(5,(q.r||q.w).length*.28)+nn*2.4+(q.lang==='en'?0:2):c.kieu==='listen'?3+nn*2.2:c.loai==='np'?5+nn*3.5:2.4+nn*2.1;
+  const kq9=q.kieu||c.kieu,lau=kq9==='type'?4.2+Math.min(5,(q.r||q.w).length*.28)+nn*2.4+(q.lang==='en'?0:2):kq9==='listen'?3+nn*2.2:q.dang?5+nn*3.5:2.4+nn*2.1;
   r.bt=setTimeout(()=>{if(R[r.code]!==r||r.state!=='play'||r.busy||r.ans[b]!==null)return;
     r.ans[b]={at:Date.now(),t:q.w,k:ok?q.c:(q.c+1+Math.floor(Math.random()*3))%4};io.to(r.code).emit('got');if(r.ans[0]!==null&&r.ans[1]!==null)resolve(r)},Math.min(c.secs*.9,T?lau*.85:lau)*1000)}
 function resolve(r){if(r.state!=='play'||r.busy)return;r.busy=true;clearTimeout(r.t);clearTimeout(r.bt);
-  const q=r.Q[r.idx],np=r.cfg.loai==='np',het=r.idx+1>=r.Q.length,T=giay(r)*1000,mn=r.ans.map(a=>!!a&&a.k===q.c),sp=r.cfg.kieu==='type'?r.ans.map(a=>!!a&&V.dung(q,a.t)):mn,ok=[sp[0]&&mn[0],sp[1]&&mn[1]];
+  const q=r.Q[r.idx],np=r.cfg.loai==='np',het=r.idx+1>=r.Q.length,T=giay(r)*1000,mn=r.ans.map(a=>!!a&&a.k===q.c),sp=(q.kieu||r.cfg.kieu)==='type'?r.ans.map(a=>!!a&&V.dung(q,a.t)):mn,ok=[sp[0]&&mn[0],sp[1]&&mn[1]];
   // vì sao sai: saigo = gõ sai, chuago = hết giờ chưa gõ xong, saichon = chọn sai nghĩa, chuachon = hết giờ chưa kịp chọn
-  const kq=r.ans.map((a,i)=>ok[i]?'dung':!sp[i]&&r.cfg.kieu==='type'?(a&&a.g?'saigo':'chuago'):a&&a.k>=0?'saichon':'chuachon');
+  const kq=r.ans.map((a,i)=>ok[i]?'dung':!sp[i]&&(q.kieu||r.cfg.kieu)==='type'?(a&&a.g?'saigo':'chuago'):a&&a.k>=0?'saichon':'chuachon');
   // điểm thời gian = thời gian còn lại lúc trả lời xong; trả lời sai / không trả lời = 0
   const tl=r.ans.map((a,i)=>ok[i]?Math.max(0,T-Math.min(T,a.at-r.t0)):0);
   const evo=[false,false];
@@ -73,11 +83,11 @@ function resolve(r){if(r.state!=='play'||r.busy)return;r.busy=true;clearTimeout(
   if(diff>0){atk=tl[0]>tl[1]?0:1;const o=1-atk;
     ult=r.p[atk].cs>=COMBO_AT;if(ult)r.p[atk].cs=0;
     dmg=Math.ceil(+(diff/1000*r.cfg.dmg*(ult?3:1)).toFixed(6));
-    // Bài ngữ pháp luôn chơi đủ số câu: sát thương chia nhỏ theo số câu, và chưa tới câu cuối thì không hết máu
-    if(np){dmg=Math.max(1,Math.round(dmg*Math.min(1,9/r.Q.length)));if(!het)dmg=Math.min(dmg,r.p[o].hp-1)}
+    // Bài ngữ pháp, và trùm giữ câu sai: luôn chơi đủ số câu: sát thương chia nhỏ theo số câu, và chưa tới câu cuối thì không hết máu
+    if(np||(r.trum!=null&&r.qs&&r.qs.length>=4)){dmg=Math.max(1,Math.round(dmg*Math.min(1,9/r.Q.length)));if(!het)dmg=Math.min(dmg,r.p[o].hp-1)}
     r.p[o].hp=Math.max(0,r.p[o].hp-dmg)}
   const fatal=r.p.some(x=>x.hp<=0);
-  io.to(r.code).emit('res',{c:q.c,w:q.w,r:q.r,m:q.m,lang:q.lang,s:q.s,dang:q.dang,f:q.f,ten:q.ten,vd:q.vd,h:q.h,kq,sp,mn,ok,tl,atk,win:fatal?atk:-1,ult,fatal,dmg,hp:r.p.map(x=>x.hp),evo,lv:r.p.map(x=>x.lv),sk:r.p.map(x=>x.sk),cs:r.p.map(x=>x.cs)});
+  io.to(r.code).emit('res',{c:q.c,w:q.w,r:q.r,m:q.m,lang:q.lang,s:q.s,dang:q.dang,f:q.f,ten:q.ten,vd:q.vd,h:q.h,mid:q.mid,kieu:q.kieu,kq,sp,mn,ok,tl,atk,win:fatal?atk:-1,ult,fatal,dmg,hp:r.p.map(x=>x.hp),evo,lv:r.p.map(x=>x.lv),sk:r.p.map(x=>x.sk),cs:r.p.map(x=>x.cs)});
   const cho=(fatal?(ult?18000:15000):ult?12500:5800),sau=()=>{r.busy=false;r.sau=null;
     if(r.p.some(x=>x.hp<=0)||r.idx+1>=r.Q.length)finish(r);else next(r)};
   r.sau=sau;r.het=Date.now()+cho;r.t=setTimeout(sau,cho)}
@@ -109,11 +119,12 @@ const onConnection=s=>{
     let les=set?[...new Set((Array.isArray(c.les)?c.les:set===o.set?o.les:[0]).filter(i=>Number.isInteger(i)&&i>=0&&i<nb))].sort((a,b)=>a-b):[];
     if(loai==='np')les=[les.length?les[0]:0]; // ngữ pháp: mỗi lần 1 bài, số câu do bài quyết định
     r.cfg={n:clamp(c.n,3,200,20),secs:clamp(c.secs,5,90,20),hp:clamp(c.hp,20,1000,100),dmg:clamp(c.dmg,1,50,1),map:['thien','duel','sakura'].includes(c.map)?c.map:'thien',dir:['vi','en','mix'].includes(c.dir)?c.dir:'vi',file:f,loai,set,les,ds:set&&loai==='tv'&&typeof c.ds==='string'&&/^([\w-]{4}){4,80}$/.test(c.ds)?c.ds:'',
-      kieu:loai==='np'?'read':['read','chon','listen','type'].includes(c.kieu)?c.kieu:o.kieu,doc:['kanji','both'].includes(c.doc)?c.doc:o.doc};
+      kieu:loai==='np'?'read':[...KIEU,'tron'].includes(c.kieu)?c.kieu:o.kieu,kem:set&&loai==='tv'&&c.kem?1:0,doc:['kanji','both'].includes(c.doc)?c.doc:o.doc};
+    if(r.trum!=null&&c.qs)r.qs=soanTrum(c.qs);else if(set!==o.set)r.qs=null;
     r.p.forEach(x=>x.hp=r.cfg.hp);bc(r)});
   s.on('pick',({ch})=>{const r=R[s.rc];if(!r||r.state!=='lobby')return;const p=r.p.find(x=>x.id===s.id);if(p){p.ch=clamp(ch,0,MAX_CHARS-1,0);bc(r)}});
   s.on('start',()=>{const r=R[s.rc];if(!r||r.state!=='lobby'||r.p[0].id!==s.id||r.p.length<2)return;
-    if(pool(r).length<4)return s.emit('err','Bộ từ này có ít hơn 4 từ, hãy chọn bộ khác.');r.Q=build(r);r.idx=-1;r.st=[0,0];r.busy=false;r.p.forEach(x=>{x.hp=r.cfg.hp;x.lv=1;x.sk=0;x.cs=0});
+    if(!(r.qs&&r.qs.length>=4)&&pool(r).length<4)return s.emit('err','Bộ từ này có ít hơn 4 từ, hãy chọn bộ khác.');r.Q=build(r);r.idx=-1;r.st=[0,0];r.busy=false;r.p.forEach(x=>{x.hp=r.cfg.hp;x.lv=1;x.sk=0;x.cs=0});
     r.state='play';bc(r);next(r)});
   s.on('spell',({i,t}={},cb)=>{const r=R[s.rc];if(typeof cb!=='function'||!r)return;if(r.state!=='play'||i!==r.idx||r.busy)return cb({retry:1}); // luôn trả lời để client không bị treo
     const q=r.Q[r.idx];cb(V.dung(q,t)?{o:q.o}:{n:V.nhac(q,t)})}); // chỉ gửi nghĩa khi gõ đúng từ

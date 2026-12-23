@@ -1,0 +1,100 @@
+# Nghĩ gì, nói gì
+tu: @Làm quen và đáp lời @Tôi, bạn và mọi người 思う 考える 意見
+cau: Trò chuyện
+np: 〜と思う ;; 〜と言う
+# Khi nào, nếu thì
+tu: @Sáng, trưa, tối và lịch hẹn もし 場合
+cau: Hẹn gặp; Rủ bạn
+np: 〜とき ;; 〜たら ;; 〜と (điều kiện) ;; 〜ても
+# Giải thích, xin lời khuyên
+tu: @Chuyện hằng ngày 理由 探す
+cau: Nhờ vả lịch sự
+np: 〜んです・〜のです ;; 〜ていただけませんか ;; 〜けど・〜けれども
+# Làm được gì
+tu: @Sở thích và giải trí 出来る 聞こえる 見える
+cau: Cảm nghĩ
+np: 〜ことができる ;; Thể khả năng 〜える・〜られる ;; 〜しか〜ない ;; 〜でも
+# Vừa thế này vừa thế kia
+tu: @Tính tình và cách cư xử
+cau: Trò chuyện
+np: 〜し ;; 〜とか〜とか
+# Lỡ mất rồi
+tu: @Đồ đạc hỏng hóc @Quần áo và dáng vẻ
+cau: Khi có chuyện
+np: 〜てしまう ;; 〜始める ;; 〜終わる ;; 〜続ける
+# Chuẩn bị sẵn
+tu: @Nhà của tôi @Du lịch
+cau: Ở nhà
+np: 〜てある ;; 〜ておく
+# Dự định
+tu: @Thay đổi và công việc nhà nước 将来 予定 続ける
+cau: Việc học, việc làm
+np: Thể ý chí 〜（よ）う ;; 〜（よ）うと思う ;; 〜つもりだ ;; 〜予定だ
+# Khuyên nhủ
+tu: @Sức khỏe
+cau: Sức khỏe
+np: 〜ほうがいい ;; 〜たらどうですか ;; 〜かもしれない
+# Mệnh lệnh, biển báo
+tu: @Đi lại 規則 危険 逃げる 急ぐ
+cau: Đi lại
+np: Thể mệnh lệnh 〜え・〜ろ ;; 〜な (cấm đoán) ;; 〜なさい ;; 〜までに
+# Cách làm, làm theo
+tu: @Nấu nướng @Đồ ăn, đồ uống
+cau: Hỏi cách làm
+np: 〜方 ;; 〜ないで
+# Nếu... thì
+tu: @Khu phố và nơi chốn
+cau: Hỏi cách làm; Đi lại
+np: 〜ば ;; 〜なら
+# Luyện để làm được
+tu: @Học hành @Thể thao và vận động
+cau: Việc học, việc làm
+np: 〜ように (mục đích) ;; 〜ようになる ;; 〜ようにする
+# Bị, được
+tu: 褒める しかる 誘う 招待 盗む 踏む 起す @Xã hội và kinh tế
+cau: Khi có chuyện
+np: Thể bị động 〜れる・〜られる
+# Việc này thì thế nào
+tu: @Trường học
+cau: Cảm nghĩ
+np: 〜の・〜こと ;; 〜さ
+# Vì chuyện gì
+tu: @Cảm xúc @Thời tiết và thiên tai
+cau: Khi có chuyện
+np: 〜ので ;; 〜たがる ;; 〜がする
+# Có hay không, làm thử
+tu: @Mua sắm @Máy móc và liên lạc
+cau: Ở quán và cửa hàng
+np: 〜かどうか ;; 〜てみる ;; 〜かな・〜かしら
+# Cho, nhận và giúp nhau
+tu: くれる もらう くださる 差し上げる 直す 連れる 拾う お祝い 贈り物
+cau: Nhờ vả lịch sự
+np: 〜あげる ;; 〜くれる ;; 〜もらう ;; 〜てあげる ;; 〜てくれる ;; 〜てもらう ;; 〜ていただく ;; 〜てほしい
+# Để làm gì
+tu: @Suy nghĩ và ý kiến 為 用
+cau: Việc học, việc làm
+np: 〜ために ;; 〜のに ;; 〜おきに
+# Trông có vẻ, bắt đầu thay đổi
+tu: @Thiên nhiên
+cau: Cảm nghĩ
+np: 〜そうだ (trông có vẻ) ;; 〜てくる ;; 〜ていく ;; 〜出す ;; 〜間・〜間に
+# Quá, dễ, khó
+tu: @Tính chất
+cau: Ở quán và cửa hàng
+np: 〜すぎる ;; 〜やすい ;; 〜にくい ;; 〜くする・〜にする
+# Vừa mới, sắp, chắc là
+tu: @Mức độ và số lượng
+cau: Hẹn gặp
+np: 〜ばかり ;; 〜たばかり ;; 〜ところだ ;; 〜はずだ ;; 〜はずがない ;; なかなか〜ない ;; 〜ほど〜ない
+# Nghe nói, hình như
+tu: @Từ nối và phó từ
+cau: Rủ bạn
+np: 〜そうだ (nghe nói) ;; 〜らしい ;; 〜ようだ・〜みたい ;; 〜ばよかった
+# Quyết định, bắt làm, cho làm
+tu: @Đi làm
+cau: Việc học, việc làm
+np: 〜ことにする ;; 〜ことになる ;; 〜ことがある ;; Thể sai khiến 〜せる・〜させる ;; 〜させてください ;; Thể bị động sai khiến 〜せられる・〜させられる
+# Kính ngữ
+tu: @Kính ngữ thường gặp @*
+cau: *
+np: お〜になる (kính ngữ) ;; お〜する (khiêm nhường)

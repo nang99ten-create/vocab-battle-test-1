@@ -1,0 +1,40 @@
+# Thói quen
+chude: Gia đình và bạn bè; Bữa ăn; Trong nhà
+cau: Trò chuyện; Ở nhà
+np: Trạng từ tần suất ;; Trạng từ đuôi -ly ;; each / every ;; a few / a little ;; few / little
+# So sánh
+chude: Quần áo và màu sắc; Hình dạng và kích thước; Số lượng
+cau: Mua sắm
+np: So sánh hơn (-er / more ... than) ;; So sánh nhất (the -est / the most) ;; as ... as ;; too / enough
+# Rủ nhau, trước và sau
+chude: Giải trí; Thể thao; Thời tiết; Thiên nhiên
+cau: Hẹn và rủ; Thời tiết
+np: Let's / Shall we ;; before / after ;; when / while ;; Quá khứ tiếp diễn (was/were + V-ing)
+# Vì mục đích gì
+chude: Mua sắm; Tiền bạc; Trường học
+cau: Học hành
+np: to + V (mục đích) ;; V-ing làm chủ ngữ ;; enjoy / finish / avoid + V-ing ;; decide / hope / plan + to V
+# Bắt buộc và khả năng
+chude: Sức khỏe; Văn phòng; Viết và đọc
+cau: Sức khỏe
+np: have to / don't have to ;; could ;; may / might
+# Trải nghiệm
+chude: Đi lại; Du lịch; Chỉ đường và vị trí; Khu phố và đất nước
+cau: Đi lại; Ở quán, khách sạn
+np: Hiện tại hoàn thành (have + V3) ;; already / yet / just ;; since / for ;; ever / never ;; used to
+# Nếu thì
+chude: Kế hoạch và quyết định; Suy nghĩ; Trạng từ hay gặp; Từ nối
+cau: Điện thoại, mạng
+np: Câu điều kiện loại 0 ;; Câu điều kiện loại 1 ;; by / until ;; during
+# Lựa chọn
+chude: Trò chuyện; Cảm xúc; Tính chất
+cau: Cảm nghĩ
+np: both / either / neither ;; another / other / the other ;; so / such ... that
+# Người mà, vật mà
+chude: Công ty; Công nghệ; Khoa học; Hành động bằng tay
+cau: Công việc
+np: who / which / that (mệnh đề quan hệ) ;; Câu bị động hiện tại, quá khứ (be + V3)
+# Lịch sự nơi công sở
+chude: Làm việc cùng nhau; Tiến triển và thay đổi; Tin tức; *
+cau: Nhờ vả lịch sự
+np: would you mind + V-ing ;; Câu hỏi đuôi

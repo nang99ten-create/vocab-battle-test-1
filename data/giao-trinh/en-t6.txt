@@ -1,0 +1,68 @@
+# Tổ chức công ty
+chude: Công việc và công ty
+cau: ~
+np: I am writing to + V ;; Please find attached / enclosed
+# Tuyển dụng
+chude: Hợp tác và quan hệ; Tính cách và con người
+cau: ~
+np: subject line / Dear / Sincerely ;; be pleased / delighted to + V
+# Hội họp
+chude: Giao tiếp và ngôn ngữ
+cau: ~
+np: We would appreciate it if ;; be required to
+# Tài chính, ngân hàng
+chude: Tiền bạc và mua bán
+cau: ~
+np: be expected to ;; be scheduled to / for
+# Hợp đồng
+chude: Pháp luật và chính trị
+cau: ~
+np: be eligible for / to ;; be aware of / that
+# Sản xuất
+chude: Khoa học và công nghệ
+cau: ~
+np: with regard to / regarding ;; effective + ngày ;; no later than
+# Vận chuyển, tồn kho
+chude: Quần áo và ngoại hình; Số lượng và đo lường
+cau: ~
+np: in advance ;; upon request
+# Du lịch, khách sạn
+chude: Đi lại và du lịch; Nơi chốn và phương hướng
+cau: ~
+np: free of charge ;; on a regular basis
+# Sự kiện, tiệc
+chude: Ăn uống; Nhà cửa và đồ dùng
+cau: ~
+np: at your earliest convenience ;; as follows / the following
+# Sức khỏe, phúc lợi
+chude: Cơ thể và sức khỏe; Cảm xúc
+cau: ~
+np: comply with / conform to ;; apply for / apply to
+# Truyền thông, quảng cáo
+chude: Nghệ thuật và giải trí; Thể thao và thi đấu
+cau: ~
+np: refer to ;; take place / be held
+# Nghiên cứu thị trường
+chude: Suy nghĩ và ý kiến
+cau: ~
+np: borrow / lend ;; say / tell / speak / talk ;; rise / raise
+# Đào tạo, lịch làm việc
+chude: Trường học và học tập; Thời gian
+cau: ~
+np: affect / effect ;; result in / result from
+# Mở rộng kinh doanh
+chude: Thay đổi và phát triển
+cau: ~
+np: account for ;; used to / be used to / be used for
+# Cộng đồng, môi trường
+chude: Thiên nhiên và thời tiết; Động vật và cây cối; Xã hội và văn hóa
+cau: ~
+np: Từ loại sau mạo từ và tính từ ;; Trạng từ bổ nghĩa tính từ và động từ
+# Báo cáo
+chude: Tính chất và trạng thái; Mức độ và cách thức
+cau: ~
+np: those who ;; each other / one another
+# Ôn và bổ sung
+chude: *
+cau: ~
+np: on one's own / by oneself ;; in favor of / opposed to ;; be about / be concerned with / be concerned about

@@ -9,7 +9,8 @@ Các script ở đây là bản lưu để tham khảo, cần tải thêm kuromo
 Đổi nghĩa hoặc chữ của một từ trong `data/hoc/` làm mã của từ đó đổi, khi đó phải đổi mã trong hai file json.
 
 ## Đổi thứ tự bài, thêm câu giao tiếp
-1. `python3 tools/xep-bai.py`: xếp lại `data/hoc/` và `data/ngu-phap/` từ dễ đến khó (sửa thứ tự tay trong `data/thu-tu/`, ngữ pháp là file `np-<cấp>.txt`).
-2. `node tools/xay-hoc/xay-cau.cjs`: ghi thứ tự và câu giao tiếp vào `public/hoc/`.
+1. `node tools/xay-hoc/xay-cau.cjs`: ghi câu giao tiếp vào `public/hoc/`.
+2. `node tools/xay-hoc/giao-trinh.cjs`: chia chương, chia bài theo `data/giao-trinh/<cấp>.txt`, ghi lại `data/hoc/`, `data/ngu-phap/` và phần `gt` trong `public/hoc/`. Đổi số bài thì sửa `SOBAI` trong `public/tu-hoc.js` (bộ kiểm thử sẽ báo). `tools/xep-bai.py` là bản cũ, không chạy nữa.
+   `node tools/xay-hoc/hinh.cjs`: hình minh họa từ `tools/xay-hoc/hinh.txt`.
 3. `python3 tools/xay-hoc/ipa.py` rồi `node tools/xay-hoc/tim.cjs`: phiên âm IPA cho tiếng Anh, bảng tra của Tiểu Khô Lâu.
 `python3 tools/xay-hoc/net.py` dựng nét mẫu tập viết.

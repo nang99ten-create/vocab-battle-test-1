@@ -1,0 +1,72 @@
+# Văn phòng
+chude: Công việc và công ty
+cau: ~
+np: such as ;; according to
+# Thư từ, điện thoại
+chude: Giao tiếp và ngôn ngữ
+cau: ~
+np: as well as ;; rather than
+# Nhân sự
+chude: Hợp tác và quan hệ; Tính cách và con người
+cau: ~
+np: in terms of ;; otherwise
+# Nhà đất, đồ dùng
+chude: Nhà cửa và đồ dùng
+cau: ~
+np: as a result ;; moreover / furthermore / in addition
+# Nhà hàng, tiệc
+chude: Ăn uống
+cau: ~
+np: whereas ;; be supposed to
+# Mua sắm, thanh toán
+chude: Tiền bạc và mua bán
+cau: ~
+np: be about to ;; be likely to
+# Đi công tác
+chude: Đi lại và du lịch; Nơi chốn và phương hướng
+cau: ~
+np: suggest + V-ing ;; prefer A to B
+# Y tế, bảo hiểm
+chude: Cơ thể và sức khỏe
+cau: ~
+np: used for + V-ing ;; prevent / stop ... from + V-ing
+# Giải trí
+chude: Nghệ thuật và giải trí; Thể thao và thi đấu
+cau: ~
+np: must / can't be (suy luận hiện tại) ;; Bị động tiếp diễn (is being + V3)
+# Kỹ thuật
+chude: Khoa học và công nghệ
+cau: ~
+np: It is said that / be said to ;; in case
+# Đào tạo
+chude: Trường học và học tập; Cảm xúc
+cau: ~
+np: provided that ;; whether ... or not
+# Kho hàng
+chude: Quần áo và ngoại hình; Số lượng và đo lường
+cau: ~
+np: no matter what / how / where ;; whoever / whatever / whenever / wherever
+# Môi trường
+chude: Thiên nhiên và thời tiết; Động vật và cây cối
+cau: ~
+np: regardless of ;; suggest / recommend that + S + V nguyên mẫu
+# Khảo sát, ý kiến
+chude: Suy nghĩ và ý kiến
+cau: ~
+np: need + V-ing ;; Câu điều kiện loại 3
+# Quy định
+chude: Pháp luật và chính trị; Xã hội và văn hóa
+cau: ~
+np: wish + quá khứ đơn ;; wish + quá khứ hoàn thành
+# Phát triển
+chude: Thay đổi và phát triển
+cau: ~
+np: Rút gọn mệnh đề bằng V-ing ;; Rút gọn mệnh đề bằng V3
+# Miêu tả sản phẩm
+chude: Tính chất và trạng thái; Mức độ và cách thức
+cau: ~
+np: Cụm phân từ đầu câu (V-ing ...) ;; Having + V3
+# Ôn và bổ sung
+chude: *
+cau: ~
+np: to have + V3 ;; Sự hòa hợp chủ ngữ và động từ

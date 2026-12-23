@@ -1,0 +1,75 @@
+# Cuối tuần định làm gì
+tu: 周末 打算 一直 游戏 作业 复习 南方 北方 面包 带 地图 搬 @Hôm qua, hôm nay, mai sau
+cau: Bạn bè; Trò chuyện
+np: 一直 ;; 马上 ;; 先……再/然后……
+# Mấy giờ anh ấy về
+tu: 腿 疼 脚 树 容易 难 秘书 经理 办公室 辆 楼 拿 伞 @Đi làm
+cau: Việc học, việc làm
+np: 才 ;; 刚・刚刚 ;; 又
+# Trên bàn có nhiều đồ uống
+tu: 饮料 @Đồ ăn, đồ uống 或者 花 绿
+cau: Ở quán ăn, khách sạn
+np: 或者……或者…… ;; 关于 ;; 疑问代词 + 都 (谁都、什么都)
+# Cô ấy hay cười với khách
+tu: 比赛 照片 年级 聪明 热情 努力 总是 回答 @Tính tình và cảm xúc
+cau: Cảm xúc
+np: Động từ + 着 + động từ ;; 总是 ;; 看起来
+# Dạo này béo lên rồi
+tu: 发烧 为 照顾 感冒 季节 当然 春天 草 夏天 裙子 最近 越 @Quần áo @Cơ thể và dáng vẻ
+cau: Sức khỏe
+np: 越来越 ;; 起来 (nghĩa mở rộng) ;; 越……越……
+# Sao tự nhiên không thấy đâu
+tu: 眼镜 突然 离开 清楚 刚才 帮忙 特别 讲 明白 锻炼 音乐 公园 聊天儿 睡着 更
+cau: Hỏi và đáp
+np: Bổ ngữ khả năng 得/不 ;; 比较・更・特别・挺 ;; 比……更/还 ;; 比……多/少/早/晚 + động từ
+# Quen nhau năm năm rồi
+tu: 同事 银行 久 感兴趣 结婚 欢迎 迟到 半 接 刻 差 @Người quanh ta
+cau: Bạn bè
+np: 跟……一样 ;; 从……起/开始 ;; 把 + kết quả
+# Bạn đi đâu tôi theo đó
+tu: 又 满意 电梯 层 害怕 熊猫 见面 安静 可乐 一会儿 马上 老 几乎 变化 健康 重要 @Trong nhà
+cau: Ở nhà
+np: 又……又…… ;; 几乎・差不多 ;; 一会儿……一会儿…… ;; 把 + 在/到
+# Nói tiếng Trung như người bản xứ
+tu: 中间 参加 影响 @Trường học
+cau: Việc học, việc làm; Hỏi và đáp
+np: Động từ + tân ngữ + động từ + 得 ;; 对……来说 ;; 应该・该
+# Hôm nay lạnh hơn hôm qua
+tu: 数学 @Thiên nhiên và mùa 历史 体育 自行车 街 环境
+cau: Thời tiết
+np: 为了 ;; 其实 ;; 终于
+# Đừng quên mang ví
+tu: 还 灯 会议 结束 忘记 空调 关 地铁 双 筷子 啤酒 口 瓶子 笔记本 电子邮件 习惯 把 图书馆 词典 @Tiền bạc và mua bán
+cau: Mua sắm
+np: 得（děi） ;; 必须・一定 ;; 不用・不必 ;; 愿意
+# Để những thứ quan trọng ở chỗ tôi
+tu: 太阳 西 生气 行李箱 自己 包 发现 护照 起飞 司机 教 画 需要 黑板 重要 @Du lịch @Đi lại
+cau: Đi lại
+np: 一边……一边…… ;; 向 ;; 在……上/下/中
+# Đi đâu, ở đâu
+tu: @Đi đâu, ở đâu
+cau: Đi lại
+np: 一……也/都不 ;; 极了
+# Mang hoa quả ra đây
+tu: 打扫 干净 然后 冰箱 洗澡 节目 月亮 像 盘子 刮风 叔叔 阿姨 故事 声音 菜单 简单 香蕉 @Giải trí
+cau: Sở thích
+np: 不是……吗？ ;; 根据
+# Ngoài ra đều ổn
+tu: 留学 水平 提高 练习 完成 句子 其他 发 要求 注意 除了 新闻 文化 节日 @Lễ tết và chuyện vui @Học thế nào
+cau: Việc học, việc làm
+np: 除了……以外，都…… ;; 除了……以外，还/也……
+# Mệt chỉ muốn ngủ
+tu: @Sức khỏe 如果 认真
+cau: Sức khỏe
+np: 如果……就…… ;; ……的话
+# Ai cũng khen
+tu: @Thể thao @Động vật 请假 一共 邻居 后来 爱好 办法
+cau: Sở thích
+np: 不但……而且…… ;; 只要……就…… ;; 只有……才……
+# Bị ảnh hưởng
+tu: @Thay đổi và quan hệ
+cau: Hẹn hò, rủ rê
+np: 被
+# Nói rõ ý mình
+tu: @Nói rõ ý mình @Mức độ và tần suất @*
+cau: *

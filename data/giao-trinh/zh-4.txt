@@ -1,0 +1,92 @@
+# Tình yêu giản dị
+chude: Cảm xúc; Con người và gia đình
+cau: ~
+np: 不仅……还/而且…… ;; 不过
+# Bạn thật sự
+chude: Hợp tác và quan hệ
+cau: ~
+np: 要是……就…… ;; 既……又/也……
+# Gây ấn tượng với giám đốc
+chude: Công việc và công ty
+cau: ~
+np: 不管……都…… ;; 无论……都……
+# Đừng vội kiếm tiền
+chude: Tiền bạc và mua bán
+cau: ~
+np: 即使……也…… ;; 尽管……但是…… ;; 既然……就……
+# Mua đúng, không mua đắt
+chude: Tiền bạc và mua bán; Quần áo và ngoại hình
+cau: ~
+np: 连……都/也…… ;; 因此
+# Tiền nào của nấy
+chude: Tính chất và trạng thái
+cau: ~
+np: 由于 ;; 于是
+# Tự chăm sóc sức khỏe
+chude: Cơ thể và sức khỏe
+cau: ~
+np: 首先……其次…… ;; 然而 ;; 否则
+# Cuộc sống không thiếu cái đẹp
+chude: Thiên nhiên và thời tiết
+cau: ~
+np: 甚至 ;; 却
+# Sau mưa trời lại sáng
+chude: Tính cách và con người
+cau: ~
+np: 尤其 ;; 至少
+# Thế nào là hạnh phúc
+chude: Cảm xúc; Mức độ và cách thức
+cau: ~
+np: 从来不/没 ;; 再也不/没 ;; 差（一）点儿
+# Đọc sách
+chude: Trường học và học tập
+cau: ~
+np: 只好 ;; 恐怕・也许
+# Khám phá bằng cả trái tim
+chude: Suy nghĩ và ý kiến
+cau: ~
+np: 千万 ;; 重新
+# Xem kịch, uống trà
+chude: Nghệ thuật và giải trí; Xã hội và văn hóa
+cau: ~
+np: 故意 ;; 来得及・来不及
+# Bảo vệ môi trường
+chude: Thiên nhiên và thời tiết; Pháp luật và chính trị
+cau: ~
+np: 说不定 ;; 使・让 (khiến) ;; 叫・让 (bị động)
+# Dạy con
+chude: Trường học và học tập; Con người và gia đình
+cau: ~
+np: 将 ;; 作为
+# Cuộc sống có thể tốt hơn
+chude: Nhà cửa và đồ dùng; Thời gian
+cau: ~
+np: 对于 ;; 按照
+# Con người và thiên nhiên
+chude: Động vật và cây cối; Nơi chốn và phương hướng
+cau: ~
+np: 随着 ;; 不是……而是…… ;; 不是……就是……
+# Công nghệ và thế giới
+chude: Khoa học và công nghệ
+cau: ~
+np: 一方面……另一方面…… ;; 难道……吗？
+# Hương vị cuộc sống
+chude: Ăn uống
+cau: ~
+np: 究竟・到底 ;; 竟然
+# Phong cảnh trên đường
+chude: Đi lại và du lịch; Di chuyển và vận động; Thể thao và thi đấu
+cau: ~
+np: A 不如 B ;; 跟……相比 ;; 不得不 (phủ định kép)
+# Nói cho rõ
+chude: Giao tiếp và ngôn ngữ; Hành động và thao tác; Số lượng và đo lường
+cau: ~
+np: 拿……来说 ;; Hình dung từ + 死了
+# Đổi thay
+chude: Thay đổi và phát triển; Từ nối và đại từ
+cau: ~
+np: 得了・不了 ;; X 是 X，就是……
+# Ôn và bổ sung
+chude: *
+cau: ~
+np: 数词 + 来 + 量词 ;; 分之 ;; 左右

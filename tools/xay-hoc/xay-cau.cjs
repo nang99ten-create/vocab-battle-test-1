@@ -1,5 +1,5 @@
-/* Dựng lại thứ tự học (tt) từ data/hoc và câu giao tiếp (cau) từ data/giao-tiep vào public/hoc/<cấp>.json, thêm nghĩa từng từ còn thiếu vào nghia-<tiếng>.json.
- * node tools/xay-hoc/xay-cau.cjs (chạy sau tools/xep-bai.py; cần kuromoji như ja.cjs, jieba và pypinyin cho tiếng Trung) */
+/* Dựng câu giao tiếp (cau) từ data/giao-tiep vào public/hoc/<cấp>.json, thêm nghĩa từng từ còn thiếu vào nghia-<tiếng>.json.
+ * node tools/xay-hoc/xay-cau.cjs (chạy trước giao-trinh.cjs; cần kuromoji như ja.cjs, jieba và pypinyin cho tiếng Trung) */
 (async () => {
   const X = require('./xay.cjs'), { fs, R, L, K, V, TU, HAN, hira } = X, J = await require('./ja.cjs')(), cp = require('child_process'), O = R + 'public/hoc/';
   const DOC = { 二人: 'ふたり', 一口: 'ひとくち', 一晩: 'ひとばん', 一泊: 'いっぱく', 一回: 'いっかい', 一歩: 'いっぽ', 何分: 'なんぷん', 洗濯物: 'せんたくもの', 隠し味: 'かくしあじ', 脂っこい: 'あぶらっこい', 前職: 'ぜんしょく', 心配性: 'しんぱいしょう', 一週間: 'いっしゅうかん', 今日中: 'きょうじゅう', 預けられます: 'あずけられます', 入ろう: 'はいろう', 堪えません: 'たえません', 描いています: 'かいています', 日本: 'にほん', 私: 'わたし', 明日: 'あした', 昨日: 'きのう', 今日: 'きょう', 日本人: 'にほんじん', 日本語: 'にほんご', 何: 'なん', 何人: 'なんにん', 何曜日: 'なんようび', 何時: 'なんじ', 何時ごろ: 'なんじごろ', 五分: 'ごふん', 三時: 'さんじ', 一緒: 'いっしょ', 一つ: 'ひとつ', 辛く: 'からく', 他: 'ほか', 後: 'あと', 方: 'ほう', 角: 'かど', 一人: 'ひとり', 上手: 'じょうず', 喉: 'のど', 頭: 'あたま', 君: 'きみ', 質: 'しつ', 点: 'てん', 者: 'もの', 腹: 'はら', 口: 'くち', 身: 'み', 手: 'て', 猫: 'ねこ', 力: 'ちから', 道: 'みち', 別: 'べつ', 話: 'はなし', 気: 'き' };
@@ -13,8 +13,7 @@
   const zhCau = {}; { const S = []; for (const k of L.zh) for (const d of fs.readFileSync(R + 'data/giao-tiep/' + k + '.txt', 'utf8').split('\n')) if (d && d[0] !== '#') S.push(d.split('|')[0]); fs.writeFileSync('/tmp/cau-zh.json', JSON.stringify(S)); cp.execFileSync('python3', [__dirname + '/cau-zh.py']); const T = JSON.parse(fs.readFileSync('/tmp/cau-zh-ra.json')); S.forEach((s, i) => { zhCau[s] = T[i]; }); }
   const G = {}; for (const l in L) G[l] = JSON.parse(fs.readFileSync(O + 'nghia-' + l + '.json')); const them = (l, s, v) => { if (s in G[l]) return; if (THEM[l][s]) v = [s, ...THEM[l][s], '']; if (!v) return thieu[l].add(s); if (!(s in G[l])) G[l][s] = v.map(y => String(y).replace(/[|~～]/g, ' ').trim()).join('|'); }, thieu = { ja: new Set, zh: new Set, en: new Set };
   for (const l in L) for (const k of L[l]) {
-    const o = JSON.parse(fs.readFileSync(O + k + '.json')), tt = [], da = new Set;
-    for (const b of K.lay(k)) { const t = b.t.replace(/ \(\d+\)$/, ''), A = b.w.map(w => V.ma(w[0], w[2])).filter(m => !da.has(m) && da.add(m)); if (!A.length) continue; const c = tt[tt.length - 1]; if (c && c[0] === t) c[1] += A.join(''); else tt.push([t, A.join('')]); }
+    const o = JSON.parse(fs.readFileSync(O + k + '.json'));
     let t = ''; const cau = []; for (const d of fs.readFileSync(R + 'data/giao-tiep/' + k + '.txt', 'utf8').split('\n')) {
       if (d[0] === '#') { t = d.slice(1).trim(); continue; } if (!d) continue; const [s, m] = d.split('|'); let f = s;
       if (l === 'ja') { let P = TAY[s] ? doan(TAY[s]) : J(s); for (let i = 1; i < P.length; i++) if (P[i].s === 'ませ' && P[i + 1] && P[i + 1].s === 'ん') { P[i - 1].s += 'ません'; if (P[i - 1].r) P[i - 1].r += 'ません'; P.splice(i, 2); } else if (P[i].s === 'た' && P[i - 1].s === 'でし') { P[i - 1].s = 'でした'; P.splice(i, 1); } for (const p of P) p.s = p.s.replace(/^\?$/, '？').replace(/^\.{3,}$/, '……').replace(/^……。$/, '……。'); for (let i = 0; i < P.length; i++) { const p = P[i]; if (p.s === '何' && P[i + 1] && !/^(です|の|でし|だ)/.test(P[i + 1].s) && !/^と/.test(P[i + 1].s)) p.r = 'なに'; else if (DOC[p.s] && !TAY[s]) p.r = DOC[p.s]; if (!/^[\s。、！？「」…・,.!?『』（）()]+$/.test(p.s)) them('ja', p.s, X.nghiaJa(p)); } f = P.map(p => (HAN.test(p.s) && p.r ? p.s + '[' + hira(p.r) + ']' : p.s)).join(' '); }
@@ -22,13 +21,13 @@
       else for (const w of s.match(/[A-Za-z][A-Za-z'’-]*/g) || []) them('en', w.toLowerCase().replace(/’/g, "'"), X.nghiaEn(w));
       if (V.cauTron(f, l).normalize('NFKC') !== s.normalize('NFKC')) console.log('lệch', k, s, f); cau.push([t, f, m]);
     }
-    o.tt = tt; o.cau = cau; fs.writeFileSync(O + k + '.json', JSON.stringify(o)); console.log(k, tt.length, 'nhóm', cau.length, 'câu', process.argv[2] === k ? cau.map(c => c[1]).join('\n') : '');
+    o.cau = cau; fs.writeFileSync(O + k + '.json', JSON.stringify(o)); console.log(k, cau.length, 'câu', process.argv[2] === k ? cau.map(c => c[1]).join('\n') : '');
   }
-  /* ngày nào cũng phải có câu, kể cả nhịp Nhẹ (học lâu hơn) và Nhanh (2 câu một ngày): câu riêng của cấp hết thì mượn tiếp câu của cấp gần nhất, cấp dưới trước */
+  /* mỗi bài học 1 ngày có 2 câu, nhịp Nhẹ học 1 bài trong 2 ngày nên ngày nào cũng có câu: câu riêng của cấp hết thì mượn tiếp câu của cấp gần nhất, cấp dưới trước */
   const TH = require(R + 'public/tu-hoc.js'), TEN = Object.fromEntries(K.mucLuc().map(c => [c.k, c.ten]));
   for (const l in L) { const C = {}; for (const k of L[l]) C[k] = JSON.parse(fs.readFileSync(O + k + '.json')); const B = [...L[l]].sort(), RI = Object.fromEntries(B.map(k => [k, C[k].cau]));
     const thu = k => +k.slice(-1) * (l === 'ja' ? -1 : 1);
-    for (const k of B) { const w = C[k].tt.reduce((a, x) => a + x[1].length / 4, 0), g = K.np(k).flat().length, T1 = TH.loTrinh(k, w, g, 1), can = Math.max(...Object.keys(TH.NHIP).map(n => { const c = TH.chiTieu(T1, n); return Math.max(Math.ceil(w / c.tu), Math.ceil(g / c.np)) * c.cau; })) + 3, co = new Set(RI[k].map(c => c[1])), G = [...RI[k]];
+    for (const k of B) { const can = 2 * Math.round(TH.THANG[k] * TH.NHANH * 30.4) + 2, co = new Set(RI[k].map(c => c[1])), G = [...RI[k]];
       for (const x of [...B.filter(x => thu(x) < thu(k)).sort((a, b) => thu(b) - thu(a)), ...B.filter(x => thu(x) > thu(k)).sort((a, b) => thu(a) - thu(b))]) for (const c of RI[x]) if (G.length < can && !co.has(c[1])) { co.add(c[1]); G.push([TEN[x] + ', ' + c[0], c[1], c[2]]); }
       C[k].cau = G; C[k].rieng = RI[k].length; fs.writeFileSync(O + k + '.json', JSON.stringify(C[k])); console.log(k, 'riêng', RI[k].length, 'cần', can, 'có', G.length); } }
   for (const l in L) { fs.writeFileSync(O + 'nghia-' + l + '.json', JSON.stringify(G[l])); console.log(l, 'chưa có nghĩa:', [...thieu[l]].join(' ')); }

@@ -1,0 +1,793 @@
+# Bài 1: Chào hỏi
+こんにちは		xin chào
+おはよう		chào buổi sáng
+おはようございます		chào buổi sáng (lịch sự)
+こんばんは		chào buổi tối
+はい		vâng
+いいえ		không (trả lời)
+ありがとう		cảm ơn
+すみません		xin lỗi, làm phiền
+はじめまして		rất vui được gặp
+どうぞ		xin mời
+さようなら		tạm biệt
+おやすみなさい		chúc ngủ ngon
+# Bài 2: Từ đầu tiên
+私	わたし	tôi
+人	ひと	người
+水	みず	nước
+本	ほん	quyển sách
+家	いえ	ngôi nhà
+犬	いぬ	con chó
+猫	ねこ	con mèo
+男	おとこ	đàn ông
+女	おんな	phụ nữ
+子供	こども	trẻ em
+友達	ともだち	bạn bè
+先生	せんせい	thầy cô giáo
+学生	がくせい	sinh viên, học sinh
+# Bài 3: Tôi và mọi người
+あなた		bạn, anh, chị
+名前	なまえ	tên
+日本	にほん	Nhật Bản
+日本人	にほんじん	người Nhật
+日本語	にほんご	tiếng Nhật
+ベトナム		Việt Nam
+中国	ちゅうごく	Trung Quốc
+韓国	かんこく	Hàn Quốc
+国	くに	đất nước
+学校	がっこう	trường học
+会社	かいしゃ	công ty
+会社員	かいしゃいん	nhân viên công ty
+銀行員	ぎんこういん	nhân viên ngân hàng
+留学生	りゅうがくせい	du học sinh
+誰	だれ	ai
+どなた		vị nào
+お願いします	おねがいします	làm ơn, xin nhờ
+どうぞよろしく		rất mong được giúp đỡ
+# Bài 4: Cái này, cái kia
+これ		cái này
+それ		cái đó
+あれ		cái kia
+この		... này
+その		... đó
+あの		... kia (xa cả hai)
+何	なん	cái gì
+どれ		cái nào (trong ba cái trở lên)
+どの		... nào
+傘	かさ	cái ô
+かぎ		chìa khóa
+かばん		cặp, túi xách
+辞書	じしょ	từ điển
+雑誌	ざっし	tạp chí
+新聞	しんぶん	báo giấy
+ノート		quyển vở
+ペン		cây bút
+鉛筆	えんぴつ	bút chì
+時計	とけい	đồng hồ
+電話	でんわ	điện thoại
+車	くるま	xe ô tô
+机	つくえ	cái bàn học
+いす		cái ghế
+# Bài 5: Số đếm
+一	いち	số một
+二	に	số hai
+三	さん	số ba
+四	し	số bốn
+五	ご	số năm
+六	ろく	số sáu
+七	しち	số bảy
+八	はち	số tám
+九	きゅう	số chín
+十	じゅう	số mười
+百	ひゃく	một trăm
+千	せん	một nghìn
+万	まん	mười nghìn
+ゼロ		số không
+零	れい	số không (cách đọc Hán)
+半	はん	một nửa, rưỡi
+# Bài 6: Ở đâu
+ここ		chỗ này
+そこ		chỗ đó
+あそこ		chỗ kia
+どこ		ở đâu
+駅	えき	nhà ga
+病院	びょういん	bệnh viện
+銀行	ぎんこう	ngân hàng
+郵便局	ゆうびんきょく	bưu điện
+店	みせ	cửa hàng
+トイレ		nhà vệ sinh
+お手洗い	おてあらい	nhà vệ sinh (lịch sự)
+部屋	へや	căn phòng
+教室	きょうしつ	phòng học
+食堂	しょくどう	nhà ăn
+公園	こうえん	công viên
+デパート		trung tâm thương mại
+スーパー		siêu thị
+コンビニ		cửa hàng tiện lợi
+レストラン		nhà hàng
+ホテル		khách sạn
+図書館	としょかん	thư viện
+大学	だいがく	trường đại học
+大使館	たいしかん	đại sứ quán
+# Bài 7: Gia đình
+父	ちち	bố (của mình)
+母	はは	mẹ (của mình)
+お父さん	おとうさん	bố
+お母さん	おかあさん	mẹ
+兄	あに	anh trai (của mình)
+姉	あね	chị gái (của mình)
+弟	おとうと	em trai
+妹	いもうと	em gái
+お兄さん	おにいさん	anh trai
+お姉さん	おねえさん	chị gái
+家族	かぞく	gia đình
+兄弟	きょうだい	anh chị em
+両親	りょうしん	bố mẹ
+おばあさん		bà
+お祖父さん	おじいさん	ông
+伯母さん	おばさん	cô, dì, bác gái
+お姉ちゃん	おねえちゃん	chị (thân mật)
+男の子	おとこのこ	bé trai
+女の子	おんなのこ	bé gái
+大人	おとな	người lớn
+奥さん	おくさん	vợ (của người khác)
+主人	しゅじん	chồng (của mình)
+# Bài 8: Đồ ăn, đồ uống
+お茶	おちゃ	trà
+コーヒー		cà phê
+牛乳	ぎゅうにゅう	sữa bò
+紅茶	こうちゃ	hồng trà
+飲み物	のみもの	đồ uống
+御飯	ごはん	cơm, bữa ăn
+パン		bánh mì
+卵	たまご	quả trứng
+肉	にく	thịt
+魚	さかな	con cá
+野菜	やさい	rau
+果物	くだもの	trái cây
+りんご		quả táo
+みかん		quả quýt
+バナナ		quả chuối
+食べ物	たべもの	đồ ăn
+料理	りょうり	nấu ăn, món ăn
+すし		sushi
+ラーメン		mì ramen
+カレー		cà ri
+お酒	おさけ	rượu
+食べる	たべる	ăn
+飲む	のむ	uống
+おいしい		ngon
+# Bài 9: Hôm nay, ngày mai
+今	いま	bây giờ
+今日	きょう	hôm nay
+明日	あした	ngày mai
+昨日	きのう	hôm qua
+あさって		ngày kia
+一昨日	おととい	hôm kia
+朝	あさ	buổi sáng
+昼	ひる	buổi trưa
+夜	よる	đêm
+晩	ばん	buổi tối
+夕方	ゆうがた	chiều tối
+午前	ごぜん	buổi sáng (trước 12 giờ)
+午後	ごご	buổi chiều
+今朝	けさ	sáng nay
+今晩	こんばん	tối nay
+昨夜	ゆうべ	tối hôm qua
+時間	じかん	thời gian, giờ
+何時	なんじ	mấy giờ
+四時	よじ	bốn giờ
+九時	くじ	chín giờ
+# Bài 10: Thứ trong tuần
+月曜日	げつようび	thứ hai
+火曜日	かようび	thứ ba
+水曜日	すいようび	thứ tư
+木曜日	もくようび	thứ năm
+金曜日	きんようび	thứ sáu
+土曜日	どようび	thứ bảy
+日曜日	にちようび	chủ nhật
+何曜日	なんようび	thứ mấy
+週末	しゅうまつ	cuối tuần
+今週	こんしゅう	tuần này
+来週	らいしゅう	tuần sau
+先週	せんしゅう	tuần trước
+今週末	こんしゅうまつ	cuối tuần này
+休み	やすみ	ngày nghỉ, giờ nghỉ
+# Bài 11: Mỗi ngày làm gì
+起きる	おきる	thức dậy
+寝る	ねる	ngủ
+行く	いく	đi
+来る	くる	đến
+帰る	かえる	về nhà
+見る	みる	nhìn, xem
+聞く	きく	nghe, hỏi
+読む	よむ	đọc
+書く	かく	viết
+話す	はなす	nói chuyện
+買う	かう	mua
+する		làm
+会う	あう	gặp gỡ
+勉強	べんきょう	học tập
+働く	はたらく	làm việc
+仕事	しごと	công việc
+休む	やすむ	nghỉ ngơi
+毎日	まいにち	mỗi ngày
+毎朝	まいあさ	mỗi sáng
+毎晩	まいばん	mỗi tối
+いつも		luôn luôn
+時々	ときどき	thỉnh thoảng
+# Bài 12: Đi lại
+電車	でんしゃ	tàu điện
+バス		xe buýt
+タクシー		xe taxi
+自転車	じてんしゃ	xe đạp
+自動車	じどうしゃ	xe hơi
+飛行機	ひこうき	máy bay
+地下鉄	ちかてつ	tàu điện ngầm
+歩く	あるく	đi bộ
+乗る	のる	lên xe, đi xe
+降りる	おりる	xuống (xe)
+切符	きっぷ	vé
+道	みち	con đường
+入る	はいる	đi vào
+出る	でる	ra ngoài, xuất hiện
+出口	でぐち	lối ra
+入口	いりぐち	lối vào
+荷物	にもつ	hành lý
+旅行	りょこう	du lịch
+# Bài 13: To, nhỏ, đẹp, tốt
+大きい	おおきい	to, lớn
+小さい	ちいさい	nhỏ
+新しい	あたらしい	mới
+古い	ふるい	cũ
+いい		tốt
+悪い	わるい	xấu, tệ
+高い	たかい	cao, đắt
+安い	やすい	rẻ
+暑い	あつい	nóng (thời tiết)
+寒い	さむい	lạnh (thời tiết)
+熱い	あつい	nóng (khi chạm vào)
+冷たい	つめたい	lạnh (khi chạm vào)
+おもしろい		thú vị
+つまらない		chán, tẻ nhạt
+忙しい	いそがしい	bận rộn
+楽しい	たのしい	vui
+きれい		đẹp, sạch
+静か	しずか	yên tĩnh
+賑やか	にぎやか	náo nhiệt
+有名	ゆうめい	nổi tiếng
+元気	げんき	khỏe mạnh
+とても		rất
+あまり		không ... lắm
+どう		thế nào
+# Bài 14: Thích và ghét
+好き	すき	thích
+大好き	だいすき	rất thích
+嫌い	きらい	ghét
+上手	じょうず	giỏi
+下手	へた	kém, dở
+音楽	おんがく	âm nhạc
+歌	うた	bài hát
+映画	えいが	phim điện ảnh
+スポーツ		thể thao
+サッカー		bóng đá
+野球	やきゅう	bóng chày
+絵	え	bức tranh
+写真	しゃしん	bức ảnh
+カラオケ		karaoke
+アニメ		phim hoạt hình
+欲しい	ほしい	muốn có
+分かる	わかる	hiểu
+少し	すこし	một chút
+ちょっと		một chút, hơi
+たくさん		rất nhiều
+全部	ぜんぶ	toàn bộ
+# Bài 15: Có gì, ở đâu
+ある		có (đồ vật)
+いる		có, ở (người, động vật)
+上	うえ	bên trên
+下	した	bên dưới
+前	まえ	phía trước, trước đây
+後ろ	うしろ	phía sau
+中	なか	bên trong
+外	そと	bên ngoài
+隣	となり	bên cạnh, hàng xóm
+右	みぎ	bên phải
+左	ひだり	bên trái
+近く	ちかく	gần đây (địa điểm)
+そば		bên cạnh, gần
+テーブル		cái bàn
+本棚	ほんだな	giá sách
+ドア		cánh cửa
+窓	まど	cửa sổ
+箱	はこ	cái hộp
+花	はな	bông hoa
+木	き	cái cây
+本屋	ほんや	hiệu sách
+花屋	はなや	tiệm hoa
+パン屋	パンや	tiệm bánh mì
+# Bài 16: Mua sắm và đếm đồ
+お金	おかね	tiền
+いくら		bao nhiêu tiền
+いくつ		mấy cái, mấy tuổi
+一つ	ひとつ	một cái
+二つ	ふたつ	hai cái
+三つ	みっつ	ba cái
+四つ	よっつ	bốn cái
+五つ	いつつ	năm cái
+六つ	むっつ	sáu cái
+七つ	ななつ	bảy cái
+八つ	やっつ	tám cái
+九つ	ここのつ	chín cái
+一人	ひとり	một người
+二人	ふたり	hai người
+三人	さんにん	ba người
+四人	よにん	bốn người
+何人	なんにん	mấy người
+一枚	いちまい	một tờ (vật mỏng)
+一本	いっぽん	một cây (vật dài)
+一冊	いっさつ	một quyển
+一台	いちだい	một chiếc (máy, xe)
+一匹	いっぴき	một con (vật nhỏ)
+買い物	かいもの	mua sắm
+ください		xin hãy, cho tôi
+財布	さいふ	cái ví
+# Bài 17: Màu sắc
+色	いろ	màu sắc
+白	しろ	màu trắng
+黒	くろ	màu đen
+赤	あか	màu đỏ
+青	あお	màu xanh dương
+白い	しろい	trắng (tính từ)
+黒い	くろい	đen (tính từ)
+赤い	あかい	đỏ (tính từ)
+青い	あおい	xanh (tính từ)
+黄色	きいろ	màu vàng
+黄色い	きいろい	vàng (tính từ)
+緑	みどり	màu xanh lá
+茶色	ちゃいろ	màu nâu
+# Bài 18: Quần áo
+服	ふく	quần áo
+シャツ		áo sơ mi
+ワイシャツ		áo sơ mi trắng công sở
+ズボン		quần dài
+スカート		váy
+セーター		áo len
+コート		áo choàng dài
+上着	うわぎ	áo khoác
+洋服	ようふく	quần áo kiểu Tây
+靴	くつ	giày
+靴下	くつした	tất, vớ
+帽子	ぼうし	cái mũ
+眼鏡	めがね	kính mắt
+ネクタイ		cà vạt
+ハンカチ		khăn tay
+着る	きる	mặc (áo)
+はく		mặc, đi (quần, giày)
+かける		gọi (điện thoại)
+脱ぐ	ぬぐ	cởi (quần áo)
+# Bài 19: Cơ thể và sức khỏe
+体	からだ	cơ thể
+頭	あたま	cái đầu
+顔	かお	khuôn mặt
+目	め	con mắt
+耳	みみ	cái tai
+口	くち	miệng
+鼻	はな	cái mũi
+歯	は	răng
+手	て	bàn tay
+足	あし	chân
+おなか		bụng
+背	せ	chiều cao
+痛い	いたい	đau
+病気	びょうき	bệnh, ốm
+風邪	かぜ	cảm cúm
+薬	くすり	thuốc
+医者	いしゃ	bác sĩ
+大丈夫	だいじょうぶ	ổn, không sao
+薄い	うすい	mỏng, nhạt
+# Bài 20: Nhà cửa
+アパート		căn hộ, chung cư
+台所	だいどころ	nhà bếp
+お風呂	おふろ	bồn tắm
+ふろ		bồn tắm
+シャワー		vòi hoa sen
+玄関	げんかん	cửa vào nhà, tiền sảnh
+階段	かいだん	cầu thang
+庭	にわ	khu vườn
+戸	と	cửa kéo
+門	もん	cái cổng
+廊下	ろうか	hành lang
+ベッド		cái giường
+冷蔵庫	れいぞうこ	tủ lạnh
+テレビ		ti vi
+ラジオ		đài radio
+電気	でんき	điện, đèn điện
+掃除	そうじ	dọn dẹp
+洗濯	せんたく	giặt giũ
+住む	すむ	sống, cư trú
+一階	いっかい	tầng một
+二階	にかい	tầng hai
+エレベーター		thang máy
+# Bài 21: Trên bàn ăn (1)
+朝ごはん	あさごはん	bữa sáng
+昼御飯	ひるごはん	bữa trưa
+晩御飯	ばんごはん	bữa tối
+夕飯	ゆうはん	bữa cơm tối
+お弁当	おべんとう	cơm hộp
+お皿	おさら	cái đĩa
+コップ		cái cốc thủy tinh
+カップ		cái cốc có quai
+ちゃわん		bát ăn cơm
+はし		đôi đũa
+スプーン		cái thìa
+フォーク		cái nĩa
+ナイフ		con dao
+牛肉	ぎゅうにく	thịt bò
+# Bài 22: Trên bàn ăn (2)
+豚肉	ぶたにく	thịt lợn
+鶏肉	とりにく	thịt gà
+砂糖	さとう	đường ăn
+塩	しお	muối
+しょうゆ		nước tương
+バター		bơ
+お菓子	おかし	bánh kẹo
+チョコレート		sô cô la
+飴	あめ	kẹo
+甘い	あまい	ngọt
+辛い	からい	cay
+まずい		dở, không ngon
+いただきます		mời dùng bữa (nói trước khi ăn)
+ごちそうさま		cảm ơn vì bữa ăn (nói sau khi ăn)
+喫茶店	きっさてん	quán cà phê
+# Bài 23: Thời tiết và thiên nhiên
+天気	てんき	thời tiết
+雨	あめ	mưa
+雪	ゆき	tuyết
+風	かぜ	gió
+晴れ	はれ	trời nắng
+晴れる	はれる	trời quang, nắng lên
+曇り	くもり	trời nhiều mây
+曇る	くもる	trở nên u ám, có mây
+降る	ふる	rơi (mưa, tuyết)
+山	やま	ngọn núi
+川	かわ	con sông
+海	うみ	biển
+空	そら	bầu trời
+池	いけ	cái ao
+動物	どうぶつ	động vật
+鳥	とり	con chim
+ペット		thú cưng
+暖かい	あたたかい	ấm áp
+涼しい	すずしい	mát mẻ
+温い	ぬるい	nguội, âm ấm
+富士山	ふじさん	núi Phú Sĩ
+東京	とうきょう	Tokyo
+京都	きょうと	Kyoto
+大阪	おおさか	Osaka
+# Bài 24: Mùa và lịch
+春	はる	mùa xuân
+夏	なつ	mùa hè
+秋	あき	mùa thu
+冬	ふゆ	mùa đông
+年	とし	năm, tuổi
+今年	ことし	năm nay
+来年	らいねん	năm sau
+去年	きょねん	năm ngoái
+一昨年	おととし	năm kia
+再来年	さらいねん	năm sau nữa
+今月	こんげつ	tháng này
+来月	らいげつ	tháng sau
+先月	せんげつ	tháng trước
+夏休み	なつやすみ	kỳ nghỉ hè
+冬休み	ふゆやすみ	kỳ nghỉ đông
+春休み	はるやすみ	kỳ nghỉ xuân
+誕生日	たんじょうび	sinh nhật
+カレンダー		lịch
+毎週	まいしゅう	mỗi tuần
+毎月	まいげつ	mỗi tháng
+毎年	まいねん	mỗi năm
+# Bài 25: Ngày trong tháng
+一日	いちにち	một ngày
+二日	ふつか	ngày mùng 2, hai ngày
+三日	みっか	ngày mùng 3, ba ngày
+四日	よっか	ngày mùng 4, bốn ngày
+五日	いつか	ngày mùng 5, năm ngày
+六日	むいか	ngày mùng 6, sáu ngày
+七日	なのか	ngày mùng 7, bảy ngày
+八日	ようか	ngày mùng 8, tám ngày
+九日	ここのか	ngày mùng 9, chín ngày
+十日	とおか	ngày mùng 10, mười ngày
+二十日	はつか	ngày 20, hai mươi ngày
+一月	ひとつき	một tháng
+二月	にがつ	tháng hai
+三月	さんがつ	tháng ba
+四月	しがつ	tháng tư
+五月	ごがつ	tháng năm
+六月	ろくがつ	tháng sáu
+七月	しちがつ	tháng bảy
+八月	はちがつ	tháng tám
+九月	くがつ	tháng chín
+十月	じゅうがつ	tháng mười
+十一月	じゅういちがつ	tháng mười một
+十二月	じゅうにがつ	tháng mười hai
+# Bài 26: Ở trường
+授業	じゅぎょう	giờ học
+クラス		lớp học
+宿題	しゅくだい	bài tập về nhà
+テスト		bài kiểm tra
+練習	れんしゅう	luyện tập
+質問	しつもん	câu hỏi
+問題	もんだい	vấn đề, bài tập
+答える	こたえる	trả lời
+教える	おしえる	dạy
+習う	ならう	học (từ ai đó)
+覚える	おぼえる	ghi nhớ
+忘れる	わすれる	quên
+漢字	かんじ	chữ Hán
+英語	えいご	tiếng Anh
+言葉	ことば	từ ngữ, lời nói
+意味	いみ	ý nghĩa
+文章	ぶんしょう	đoạn văn
+作文	さくぶん	bài tập làm văn
+紙	かみ	giấy
+ページ		trang (sách)
+生徒	せいと	học sinh
+番号	ばんごう	số (điện thoại, nhà)
+# Bài 27: Động từ hằng ngày (1)
+待つ	まつ	chờ đợi
+持つ	もつ	cầm, có
+開ける	あける	mở (cửa, hộp)
+閉める	しめる	đóng (cửa)
+開く	あく	mở ra (tự động)
+閉まる	しまる	đóng lại (tự động)
+つける		bật (đèn, điện)
+消す	けす	tắt, xóa
+消える	きえる	biến mất, tắt
+入れる	いれる	cho vào, bỏ vào
+出す	だす	lấy ra, nộp
+使う	つかう	sử dụng
+作る	つくる	làm ra, chế tạo
+切る	きる	cắt
+洗う	あらう	rửa, giặt
+磨く	みがく	đánh (răng), mài
+立つ	たつ	đứng
+座る	すわる	ngồi
+# Bài 28: Động từ hằng ngày (2)
+置く	おく	đặt, để
+取る	とる	lấy
+押す	おす	ấn, đẩy
+引く	ひく	kéo
+言う	いう	nói
+呼ぶ	よぶ	gọi
+知る	しる	biết
+要る	いる	cần
+遊ぶ	あそぶ	chơi
+泳ぐ	およぐ	bơi
+走る	はしる	chạy
+歌う	うたう	hát
+撮る	とる	chụp ảnh
+弾く	ひく	chơi (đàn)
+登る	のぼる	leo, trèo
+散歩	さんぽ	đi dạo
+出かける	でかける	đi ra ngoài
+着く	つく	đến nơi
+# Bài 29: Cho và nhận
+上げる	あげる	cho, tặng
+借りる	かりる	mượn, vay
+貸す	かす	cho mượn
+返す	かえす	trả lại
+渡す	わたす	đưa, trao
+見せる	みせる	cho xem
+頼む	たのむ	nhờ, gọi món
+手紙	てがみ	lá thư
+切手	きって	con tem
+葉書	はがき	bưu thiếp
+封筒	ふうとう	phong bì
+ポスト		hòm thư
+メール		thư điện tử, tin nhắn
+もしもし		a lô
+# Bài 30: Trong thành phố
+町	まち	thị trấn, phố
+村	むら	ngôi làng
+建物	たてもの	tòa nhà
+映画館	えいがかん	rạp chiếu phim
+交番	こうばん	đồn cảnh sát nhỏ
+橋	はし	cây cầu
+角	かど	góc
+交差点	こうさてん	ngã tư
+横	よこ	bên cạnh, bề ngang
+所	ところ	nơi, chỗ
+辺	へん	vùng, khu vực
+東	ひがし	phía đông
+西	にし	phía tây
+南	みなみ	phía nam
+北	きた	phía bắc
+向こう	むこう	phía đối diện, bên kia
+まっすぐ		thẳng
+地図	ちず	bản đồ
+渡る	わたる	băng qua
+止まる	とまる	dừng lại
+外国	がいこく	nước ngoài
+外国人	がいこくじん	người nước ngoài
+プール		bể bơi
+八百屋	やおや	cửa hàng rau
+# Bài 31: Tính từ thêm (1)
+長い	ながい	dài
+短い	みじかい	ngắn
+重い	おもい	nặng
+軽い	かるい	nhẹ
+広い	ひろい	rộng
+狭い	せまい	chật, hẹp
+明るい	あかるい	sáng, tươi sáng
+暗い	くらい	tối
+近い	ちかい	gần
+遠い	とおい	xa
+速い	はやい	nhanh
+早い	はやい	sớm
+遅い	おそい	chậm, muộn
+多い	おおい	nhiều
+少ない	すくない	ít
+強い	つよい	mạnh
+弱い	よわい	yếu
+太い	ふとい	béo, dày
+細い	ほそい	gầy, mảnh
+# Bài 32: Tính từ thêm (2)
+厚い	あつい	dày
+丸い	まるい	tròn
+若い	わかい	trẻ
+難しい	むずかしい	khó
+易しい	やさしい	dễ
+便利	べんり	tiện lợi
+大切	たいせつ	quan trọng
+丈夫	じょうぶ	bền, chắc
+汚い	きたない	bẩn
+危ない	あぶない	nguy hiểm
+かわいい		đáng yêu
+かっこいい		ngầu, đẹp trai
+大きな	おおきな	to lớn (đứng trước danh từ)
+小さな	ちいさな	nhỏ bé (đứng trước danh từ)
+嫌	いや	ghét, khó chịu
+りっぱ		tuyệt vời, lộng lẫy
+結構	けっこう	tốt, khá là
+同じ	おなじ	giống nhau
+いろいろ		nhiều loại, đa dạng
+# Bài 33: Câu nói hằng ngày
+行ってきます	いってきます	con đi đây (khi ra khỏi nhà)
+ただいま		con về rồi đây
+お帰りなさい	おかえりなさい	mừng bạn về nhà
+ごめんなさい		xin lỗi
+どういたしまして		không có gì (đáp lời cảm ơn)
+失礼します	しつれいします	xin phép, xin thất lễ
+どうも		cảm ơn, xin chào
+いかが		như thế nào (lịch sự)
+もう一度	もういちど	một lần nữa
+ゆっくりと		chậm rãi, thong thả
+よく		thường xuyên
+一緒	いっしょ	cùng nhau
+皆さん	みなさん	mọi người (lịch sự)
+みんな		mọi người
+自分	じぶん	bản thân
+# Bài 34: Từ nối câu (1)
+それから		sau đó
+でも		nhưng
+しかし		tuy nhiên
+じゃ		vậy thì
+では		vậy thì, thế thì
+それでは		vậy thì (lịch sự)
+いつ		khi nào
+なぜ		vì sao
+どうして		tại sao
+どちら		phía nào (lịch sự)
+どっち		phía nào, cái nào
+こちら		phía này (lịch sự)
+こっち		phía này
+そちら		phía đó (lịch sự)
+# Bài 35: Từ nối câu (2)
+そっち		phía đó
+あちら		phía kia (lịch sự)
+あっち		phía kia, đằng kia
+もう		đã, rồi
+まだ		vẫn, chưa
+また		lại, lần nữa
+すぐ		ngay, sắp
+すぐに		ngay lập tức
+もっと		hơn nữa
+一番	いちばん	nhất, số một
+たぶん		có lẽ
+ちょうど		vừa đúng
+だけ		chỉ (đứng sau danh từ)
+より		hơn (so sánh)
+など		vân vân
+# Bài 36: Con người và công việc (1)
+生まれる	うまれる	được sinh ra
+二十歳	はたち	hai mươi tuổi
+何歳	なんさい	mấy tuổi
+結婚	けっこん	kết hôn
+家庭	かてい	gia đình, tổ ấm
+警官	けいかん	viên cảnh sát
+おまわりさん		chú cảnh sát
+駅員	えきいん	nhân viên nhà ga
+勤める	つとめる	làm việc tại
+売る	うる	bán
+大勢	おおぜい	đông người
+話	はなし	câu chuyện
+声	こえ	giọng nói
+パーティー		bữa tiệc
+# Bài 37: Con người và công việc (2)
+できる		có thể làm được
+困る	こまる	gặp khó khăn, bối rối
+疲れる	つかれる	mệt
+大変	たいへん	vất vả, rất
+初めて	はじめて	lần đầu tiên
+初め	はじめ	ban đầu
+始まる	はじまる	bắt đầu (tự động)
+終る	おわる	kết thúc
+次	つぎ	tiếp theo
+先	さき	phía trước, trước đó
+後	あと	sau, sau đó
+半分	はんぶん	một nửa
+一回	いっかい	một lần
+だんだん		dần dần
+# Bài 38: Đồ dùng quanh nhà
+スマホ		điện thoại thông minh
+携帯電話	けいたいでんわ	điện thoại di động
+インターネット		mạng internet
+カメラ		máy ảnh
+ギター		đàn ghi ta
+ニュース		tin tức
+ボールペン		bút bi
+万年筆	まんねんひつ	bút máy
+ボタン		cúc áo, nút bấm
+ポケット		túi áo, túi quần
+スリッパ		dép đi trong nhà
+せっけん		xà phòng
+ストーブ		lò sưởi
+花瓶	かびん	bình hoa
+灰皿	はいざら	cái gạt tàn
+たばこ		thuốc lá
+吸う	すう	hút, hít
+テープ		băng dính, băng từ
+テープレコーダー		máy ghi âm
+ラジカセ		máy cát xét có radio
+レコード		đĩa hát
+フィルム		cuộn phim
+マッチ		diêm
+背広	せびろ	bộ com lê
+字引	じびき	tự điển
+物	もの	đồ vật
+# Bài 39: Động từ và từ khác (1)
+なる		trở thành
+違う	ちがう	khác, sai
+飛ぶ	とぶ	bay, nhảy
+並ぶ	ならぶ	xếp hàng
+並べる	ならべる	bày ra, xếp thành hàng
+貼る	はる	dán
+締める	しめる	thắt, buộc
+差す	さす	giương ô, che ô
+曲る	まがる	rẽ, quẹo
+吹く	ふく	thổi
+鳴く	なく	kêu, hót
+咲く	さく	nở (hoa)
+死ぬ	しぬ	chết
+無くす	なくす	làm mất
+あびる		tắm, dội nước
+かかる		tốn, mất (thời gian, tiền)
+# Bài 40: Động từ và từ khác (2)
+やる		làm (thân mật)
+コピーする		sao chép, phô tô
+暇	ひま	rảnh rỗi
+低い	ひくい	thấp
+煩い	うるさい	ồn ào
+方	かた	vị, người (lịch sự)
+ほか		cái khác
+ほんとう		sự thật
+こんな		như thế này
+キロ		ki lô mét, ki lô gam
+グラム		gam
+メートル		mét
+ずつ		mỗi, từng
+たて		chiều dọc
+さあ		nào, thôi nào
+ええ		vâng, ừ
+そうして		rồi thì

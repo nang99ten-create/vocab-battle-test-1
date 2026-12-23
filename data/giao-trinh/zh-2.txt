@@ -1,0 +1,48 @@
+# Đi du lịch lúc nào đẹp nhất
+tu: @Thời tiết và ngày lễ 最 为什么 也 运动 觉得
+cau: Trò chuyện
+np: 最 ;; 要……了・快……了 ;; 还是
+# Sáng dậy lúc mấy giờ
+tu: @Mỗi ngày 每 早上 身体
+cau: Ở nhà
+np: 每……都…… ;; 常・经常 ;; 有时候 ;; 几・多 (số ước chừng)
+# Cái màu đỏ là của tôi
+tu: @Mua sắm @Gia đình tôi
+cau: Mua sắm
+np: ……的 (không có danh từ) ;; 是……的 ;; Động lượng từ 次
+# Đã... rồi
+tu: 已经 介绍 @Nhờ vả và trò chuyện
+cau: Nhờ vả
+np: 已经……了 ;; 都……了 ;; 就 ;; Chủ ngữ + vị ngữ là cụm chủ vị (我头疼)
+# Vậy mua cái này đi
+tu: @Ăn uống
+cau: Ăn uống
+np: 还是……吧 ;; Tính từ lặp lại (高高的) ;; 什么的
+# Vì sao, cho nên
+tu: @Nói lý do
+cau: Trò chuyện
+np: 因为……所以…… ;; 虽然……但是…… ;; 为什么
+# Nhà bạn có xa công ty không
+tu: @Hỏi đường
+cau: Đi lại
+np: 往 ;; 从……到…… ;; 这么・那么
+# Nghĩ một chút đã
+tu: @Đi lại
+cau: Đi lại; Rủ bạn
+np: Động từ lặp lại (看看、看一看) ;; 跟……一起 ;; 给 + người + động từ ;; 可能
+# Đề nhiều quá, chưa làm xong
+tu: @Trường học
+cau: Học tập
+np: Bổ ngữ kết quả 完・好・错・懂 ;; 自己 ;; 一……就…… ;; 正
+# Đừng tìm nữa
+tu: @Sức khỏe
+cau: Sức khỏe
+np: 别 ;; 让・叫・请 ;; Bổ ngữ xu hướng 来・去
+# Cao hơn, nhanh hơn
+tu: 比 @Sở thích
+cau: Trò chuyện
+np: 比 ;; 没有 (so sánh) ;; 得 ;; 地
+# Cửa đang mở
+tu: @*
+cau: *
+np: 着 ;; 过 ;; Bổ ngữ thời lượng

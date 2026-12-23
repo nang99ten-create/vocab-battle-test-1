@@ -2,6 +2,8 @@
 always, usually, often, sometimes, rarely, never: mức độ thường xuyên|He rarely complains.|Anh ấy hiếm khi phàn nàn.|Anh ấy thường phàn nàn.|Anh ấy không bao giờ phàn nàn.|Anh ấy luôn phàn nàn.
 # Trạng từ đuôi -ly
 Miêu tả cách làm của hành động|She speaks English fluently.|Cô ấy nói tiếng Anh trôi chảy.|Cô ấy nói về tiếng Anh.|Tiếng Anh của cô ấy kém.|Cô ấy thích nói tiếng Anh.
+# each / every
+Mỗi, mọi; động từ chia số ít|Every employee has a badge.|Nhân viên nào cũng có thẻ.|Một số nhân viên có thẻ.|Chỉ một nhân viên có thẻ.|Nhân viên phải mua thẻ.
 # a few / a little
 Một ít (đủ dùng): few với đếm được, little với không đếm được|We have a little time left.|Chúng ta còn một ít thời gian.|Chúng ta hầu như hết thời gian.|Chúng ta có nhiều thời gian.|Chúng ta đi lúc còn sớm.
 # few / little
@@ -53,23 +55,21 @@ Thói quen, tình trạng ngày xưa, nay không còn|He used to smoke.|Trước
 Sự thật hiển nhiên, cứ thế thì thế|If you heat ice, it melts.|Đun nóng đá thì đá chảy.|Đá chảy rồi mới đun.|Đun đá thì đá không chảy.|Nếu đá đã chảy, bạn nên đun.
 # Câu điều kiện loại 1
 Điều có thể xảy ra ở tương lai|If it rains, we will stay home.|Nếu trời mưa chúng tôi sẽ ở nhà.|Vì trời mưa nên chúng tôi ở nhà.|Dù trời mưa chúng tôi vẫn đi.|Trời mưa thì chúng tôi đã ở nhà.
-# each / every
-Mỗi, mọi; động từ chia số ít|Every employee has a badge.|Nhân viên nào cũng có thẻ.|Một số nhân viên có thẻ.|Chỉ một nhân viên có thẻ.|Nhân viên phải mua thẻ.
-# both / either / neither
-both: cả hai; either: một trong hai; neither: không cái nào|Neither answer is correct.|Cả hai câu trả lời đều không đúng.|Cả hai câu trả lời đều đúng.|Một trong hai câu trả lời đúng.|Không có câu trả lời thứ hai.
-# another / other / the other
-another: một cái khác; the other: cái còn lại|Can I have another cup?|Cho tôi thêm một cốc nữa được không?|Cho tôi cái cốc còn lại được không?|Cho tôi những cái cốc kia được không?|Tôi có cốc khác không?
 # by / until
 by: hạn chót; until: kéo dài đến|Please finish it by Friday.|Xin làm xong chậm nhất là thứ sáu.|Xin làm liên tục đến thứ sáu.|Xin bắt đầu làm từ thứ sáu.|Xin làm vào mỗi thứ sáu.
 # during
 Trong suốt, trong khoảng (đi với danh từ)|He fell asleep during the meeting.|Anh ấy ngủ gật trong cuộc họp.|Anh ấy ngủ sau cuộc họp.|Anh ấy ngủ thay vì đi họp.|Anh ấy ngủ trước cuộc họp.
+# both / either / neither
+both: cả hai; either: một trong hai; neither: không cái nào|Neither answer is correct.|Cả hai câu trả lời đều không đúng.|Cả hai câu trả lời đều đúng.|Một trong hai câu trả lời đúng.|Không có câu trả lời thứ hai.
+# another / other / the other
+another: một cái khác; the other: cái còn lại|Can I have another cup?|Cho tôi thêm một cốc nữa được không?|Cho tôi cái cốc còn lại được không?|Cho tôi những cái cốc kia được không?|Tôi có cốc khác không?
+# so / such ... that
+Quá đến nỗi mà|It was so cold that we went home.|Lạnh đến nỗi chúng tôi đi về.|Lạnh nhưng chúng tôi không về.|Chúng tôi về nên bị lạnh.|Lạnh để chúng tôi về.
 # who / which / that (mệnh đề quan hệ)
 Bổ sung thông tin cho danh từ đứng trước|The woman who called you is my aunt.|Người phụ nữ đã gọi cho bạn là cô tôi.|Cô tôi gọi người phụ nữ đó.|Bạn gọi cho cô tôi.|Ai đã gọi cho cô tôi?
 # Câu bị động hiện tại, quá khứ (be + V3)
 Khi người, vật chịu tác động quan trọng hơn người làm|The report was written by Lan.|Báo cáo được Lan viết.|Báo cáo viết về Lan.|Lan đang đọc báo cáo.|Báo cáo được viết cho Lan.
 # would you mind + V-ing
 Nhờ vả rất lịch sự: "phiền bạn"|Would you mind waiting here?|Phiền bạn đợi ở đây được không?|Bạn có ghét đợi ở đây không?|Bạn đã đợi ở đây à?|Bạn có nhớ đợi ở đây không?
-# so / such ... that
-Quá đến nỗi mà|It was so cold that we went home.|Lạnh đến nỗi chúng tôi đi về.|Lạnh nhưng chúng tôi không về.|Chúng tôi về nên bị lạnh.|Lạnh để chúng tôi về.
 # Câu hỏi đuôi
 Hỏi lại để xác nhận: "đúng không?"|You work here, don't you?|Bạn làm ở đây, đúng không?|Bạn không làm ở đây à?|Bạn đừng làm ở đây.|Bạn làm gì ở đây?

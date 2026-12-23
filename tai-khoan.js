@@ -17,9 +17,9 @@ function chuoi(days, nay = homNay()) {               // số ngày liên tiếp 
 const so = (v, m = 1e7) => Math.max(0, Math.min(m, Math.floor(+v) || 0));
 /* Chỉ giữ đúng những mục cho phép, đúng kiểu, có giới hạn, để không ai nhét dữ liệu lạ vào máy chủ */
 function loc(d, days) {
-  d = d && typeof d === 'object' ? d : {}; const o = { ten: String(d.ten || '').slice(0, 14), dung: so(d.dung), cau: so(d.cau), tran: so(d.tran), thang: so(d.thang), dkt: so(d.dkt), dkw: so(d.dkw), ky: so(d.ky, 9999), hoc: {} };
+  d = d && typeof d === 'object' ? d : {}; const o = { ten: String(d.ten || '').slice(0, 14), dung: so(d.dung), cau: so(d.cau), tran: so(d.tran), thang: so(d.thang), dkt: so(d.dkt), dkw: so(d.dkw), ky: so(d.ky, 9999), lon: so(d.lon), nboss: so(d.nboss), hboss: so(d.hboss), hoc: {} };
   if (d.hoc && typeof d.hoc === 'object') for (const k of Object.keys(d.hoc).slice(0, 160)) {
-    if (!/^(np-|on-|b2-|np2-|thi-)?(en|zh|ja)-[a-z0-9]{1,3}$/.test(k) || !d.hoc[k] || typeof d.hoc[k] !== 'object') continue; const b = {}; let n = 0;
+    if (!/^(np-|on-|b[23]-|np[23]-|thi-|de-)?(en|zh|ja)-[a-z0-9]{1,3}$/.test(k) || !d.hoc[k] || typeof d.hoc[k] !== 'object') continue; const b = {}; let n = 0;
     for (const i of Object.keys(d.hoc[k])) if (/^\d{1,3}$/.test(i) && n++ < 260) b[i] = so(d.hoc[k][i], 100); o.hoc[k] = b;
   }
   // từ đã học của mỗi cấp độ: a = đúng 1 lần, b = đã thuộc (đúng 2 lần). Mỗi từ là 1 mã 4 ký tự (xem hàm ma trong tu-vung.js)
@@ -90,7 +90,7 @@ function makeTaiKhoan(kho) {
     on('th:xoa', async d => {
       const r = s.tk && kho.lay(s.tk), L = ['en', 'zh', 'ja'].filter(x => Array.isArray(d.l) && d.l.includes(x)); if (!r) return { het: 1 }; if (!L.length) return { loi: 'Chưa chọn tiếng nào.' };
       for (const k of Object.keys(TH.THANG)) if (L.includes(k.slice(0, 2)) && kho.hoc(s.tk, k)) { kho.luuHoc(s.tk, k, TH.moi(k)); ghiHang(s.tk, k, {}); }
-      const x = loc(r.d, r.d.ngay); for (const k of Object.keys(x.hoc)) if (L.includes(k.replace(/^(b2|np2|np|on|thi)-/, '').slice(0, 2))) delete x.hoc[k]; for (const k of Object.keys(x.tu)) if (L.includes(k.slice(0, 2))) delete x.tu[k];
+      const x = loc(r.d, r.d.ngay); for (const k of Object.keys(x.hoc)) if (L.includes(k.replace(/^(b[23]|np[23]?|on|thi|de)-/, '').slice(0, 2))) delete x.hoc[k]; for (const k of Object.keys(x.tu)) if (L.includes(k.slice(0, 2))) delete x.tu[k];
       r.d = x; kho.luu(s.tk, r); return ra(s.tk, x);
     });
     on('tk:xoa', async d => { const r = s.tk && kho.lay(s.tk); if (!r) return { het: 1 }; if (chan('u' + s.tk, 10)) return { loi: 'Thử quá nhiều lần, đợi 10 phút nhé.' }; if (!kOk(d) || !bang(await bam(r.m + d.k), r.h)) return { loi: 'Mật khẩu chưa đúng.' }; kho.xoa(s.tk); s.tk = null; return { ok: 1 }; });

@@ -33,6 +33,8 @@ Lịch trình cố định của tàu xe, sự kiện|The train leaves at six to
 Tạo câu hỏi và phủ định ở hiện tại đơn|He doesn't eat meat.|Anh ấy không ăn thịt.|Anh ấy đã không ăn thịt.|Anh ấy đang không ăn thịt.|Đừng ăn thịt.
 # Từ hỏi what / where / when / who / why / how
 Đứng đầu câu để hỏi thông tin|Where did you park the car?|Bạn đỗ xe ở đâu?|Bạn đỗ xe khi nào?|Vì sao bạn đỗ xe?|Ai đỗ xe?
+# at / on / in (thời gian)
+at với giờ, on với ngày, in với tháng, năm|The shop opens at nine on Mondays.|Cửa hàng mở lúc chín giờ vào các thứ hai.|Cửa hàng mở chín tiếng vào thứ hai.|Cửa hàng đóng lúc chín giờ thứ hai.|Cửa hàng mở vào ngày chín, thứ hai.
 # can
 Nói khả năng|He can speak three languages.|Anh ấy nói được ba thứ tiếng.|Anh ấy phải nói ba thứ tiếng.|Anh ấy đang nói ba thứ tiếng.|Anh ấy không nói được ba thứ tiếng.
 Xin phép, cho phép (thân mật)|Can I use your phone?|Tôi dùng điện thoại của bạn được không?|Bạn dùng điện thoại của tôi à?|Bạn có điện thoại không?|Bạn phải dùng điện thoại à?
@@ -40,17 +42,8 @@ Xin phép, cho phép (thân mật)|Can I use your phone?|Tôi dùng điện tho�
 Ra lệnh, hướng dẫn, bắt đầu bằng động từ nguyên mẫu|Turn off the lights.|Hãy tắt đèn đi.|Đèn tắt rồi.|Tôi tắt đèn.|Đừng tắt đèn.
 # at / on / in (nơi chốn)
 at điểm cụ thể, on trên bề mặt, in bên trong|The keys are in the drawer.|Chìa khóa ở trong ngăn kéo.|Chìa khóa ở trên ngăn kéo.|Chìa khóa ở cạnh ngăn kéo.|Chìa khóa của ngăn kéo.
-# at / on / in (thời gian)
-at với giờ, on với ngày, in với tháng, năm|The shop opens at nine on Mondays.|Cửa hàng mở lúc chín giờ vào các thứ hai.|Cửa hàng mở chín tiếng vào thứ hai.|Cửa hàng đóng lúc chín giờ thứ hai.|Cửa hàng mở vào ngày chín, thứ hai.
 # to
 Chỉ đích đến hoặc người nhận|He sent an email to the manager.|Anh ấy gửi email cho quản lý.|Quản lý gửi email cho anh ấy.|Anh ấy gửi email về quản lý.|Anh ấy nhận email từ quản lý.
-# for
-Dành cho ai, cho mục đích gì|This gift is for you.|Món quà này dành cho bạn.|Món quà này của bạn tặng.|Món quà này giống của bạn.|Bạn mua món quà này.
-Kéo dài bao lâu|She worked here for ten years.|Cô ấy đã làm ở đây mười năm.|Cô ấy làm ở đây từ mười năm trước.|Mười năm nữa cô ấy làm ở đây.|Cô ấy làm ở đây lúc mười tuổi.
-# and / but / or / so
-Nối câu: và, nhưng, hoặc, nên|It was late, so we took a taxi.|Muộn rồi nên chúng tôi đi taxi.|Muộn rồi nhưng chúng tôi đi taxi.|Chúng tôi đi taxi nên bị muộn.|Chúng tôi đi taxi hoặc đến muộn.
-# because
-Nêu lý do|He stayed home because he was sick.|Anh ấy ở nhà vì bị ốm.|Anh ấy ốm vì ở nhà.|Anh ấy ở nhà dù không ốm.|Anh ấy ốm nhưng không ở nhà.
 # Hiện tại tiếp diễn (be + V-ing)
 Việc đang xảy ra ngay lúc nói|I am reading a report now.|Bây giờ tôi đang đọc báo cáo.|Tôi hay đọc báo cáo.|Tôi đã đọc báo cáo.|Tôi sẽ đọc báo cáo.
 Kế hoạch đã sắp xếp trong tương lai gần|We are meeting the client on Monday.|Thứ hai chúng tôi sẽ gặp khách hàng (đã hẹn).|Thứ hai nào chúng tôi cũng gặp khách.|Chúng tôi đã gặp khách thứ hai trước.|Chúng tôi đang ở cùng khách hàng.
@@ -62,12 +55,19 @@ Nói mong muốn; would like lịch sự hơn|I would like to book a room.|Tôi 
 Trạng thái, nơi ở trong quá khứ|We were at home last night.|Tối qua chúng tôi ở nhà.|Tối nay chúng tôi ở nhà.|Tối qua chúng tôi về nhà.|Tối qua chúng tôi không ở nhà.
 # Quá khứ đơn
 Việc đã xảy ra và kết thúc ở thời điểm rõ ràng|I visited Hanoi last year.|Năm ngoái tôi đã đến thăm Hà Nội.|Tôi đã từng đến Hà Nội vài lần tới nay.|Năm nào tôi cũng đến Hà Nội.|Sang năm tôi đến Hà Nội.
+# for
+Dành cho ai, cho mục đích gì|This gift is for you.|Món quà này dành cho bạn.|Món quà này của bạn tặng.|Món quà này giống của bạn.|Bạn mua món quà này.
+Kéo dài bao lâu|She worked here for ten years.|Cô ấy đã làm ở đây mười năm.|Cô ấy làm ở đây từ mười năm trước.|Mười năm nữa cô ấy làm ở đây.|Cô ấy làm ở đây lúc mười tuổi.
 # be going to
 Dự định có từ trước|She is going to study abroad.|Cô ấy định đi du học.|Cô ấy đang du học.|Cô ấy đã đi du học về.|Cô ấy không thích du học.
 Đoán việc sắp xảy ra vì có dấu hiệu|Look at the clouds. It is going to rain.|Nhìn mây kìa. Trời sắp mưa.|Nhìn mây kìa. Trời vừa mưa xong.|Nhìn mây kìa. Trời hay mưa.|Nhìn mây kìa. Trời không mưa đâu.
 # will
 Quyết định ngay lúc nói|I'm thirsty. I'll buy some water.|Tôi khát. Tôi sẽ đi mua nước.|Tôi khát. Tôi đã mua nước.|Tôi khát nên tôi muốn bán nước.|Tôi khát nhưng không mua nước.
 Dự đoán hoặc lời hứa về tương lai|I will help you tomorrow.|Mai tôi sẽ giúp bạn.|Mai bạn sẽ giúp tôi.|Hôm qua tôi đã giúp bạn.|Mai tôi không giúp bạn.
+# and / but / or / so
+Nối câu: và, nhưng, hoặc, nên|It was late, so we took a taxi.|Muộn rồi nên chúng tôi đi taxi.|Muộn rồi nhưng chúng tôi đi taxi.|Chúng tôi đi taxi nên bị muộn.|Chúng tôi đi taxi hoặc đến muộn.
+# because
+Nêu lý do|He stayed home because he was sick.|Anh ấy ở nhà vì bị ốm.|Anh ấy ốm vì ở nhà.|Anh ấy ở nhà dù không ốm.|Anh ấy ốm nhưng không ở nhà.
 # should
 Khuyên nên làm gì|You should see a doctor.|Bạn nên đi khám bác sĩ.|Bạn đã đi khám bác sĩ.|Bạn phải làm bác sĩ.|Bạn không cần đi khám.
 # must / mustn't

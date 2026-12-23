@@ -1,0 +1,80 @@
+# Giới thiệu bản thân
+tu: @Chào hỏi 私 人 @Từ đầu tiên @Tôi và mọi người @Số đếm 何歳 二十歳
+cau: Chào hỏi; Làm quen
+np: 〜です ;; 〜は ;; 〜ではありません ;; 〜か ;; 〜も ;; 〜の
+# Đồ vật quanh ta
+tu: @Cái này, cái kia そう ええ 物
+cau: Khi chưa hiểu
+np: これ・それ・あれ ;; 〜ね
+# Ở đâu, bao nhiêu tiền
+tu: @Ở đâu @Mua sắm và đếm đồ 一階 二階 エレベーター 階段
+cau: Mua sắm; Hỏi đường
+np: ここ・そこ・あそこ ;; 〜をください
+# Giờ giấc và một ngày
+tu: @Hôm nay, ngày mai @Thứ trong tuần 起きる 寝る 働く 勉強 休む 終る 毎日 毎朝 毎晩 仕事
+cau: Giờ giấc và hẹn nhau
+np: 〜ます ;; 〜ません ;; 〜ました ;; 〜ませんでした ;; 〜から ;; 〜まで ;; 〜くらい・〜ごろ
+# Đi lại
+tu: 行く 来る 帰る @Đi lại @Ngày trong tháng 誕生日
+cau: Hỏi đường
+np: 〜へ ;; 〜と ;; 〜でした
+# Ăn uống, rủ nhau
+tu: 食べる 飲む @Đồ ăn, đồ uống @Mỗi ngày làm gì 一緒 時々 いつも
+cau: Ăn uống
+np: 〜を ;; 〜で ;; 〜ませんか ;; 〜ましょう
+# Cho và nhận
+tu: @Cho và nhận 切る 箸 はし スプーン ナイフ フォーク 紙 花 もう まだ @Gia đình
+cau: Nhờ vả và xin phép
+np: 〜に ;; もう〜ました ;; まだ〜ていない
+# Miêu tả người và nơi chốn
+tu: @To, nhỏ, đẹp, tốt @Màu sắc 町 山 食べ物 とても あまり
+cau: Trò chuyện hằng ngày
+np: 〜よ ;; 〜くない・〜かった ;; あまり〜ない
+# Thích, giỏi, hiểu
+tu: @Thích và ghét ある 早く 用事 暇
+cau: Nói về mình
+np: 〜が好き ;; 〜が上手・下手 ;; 全然〜ない
+# Có gì, ở đâu
+tu: @Có gì, ở đâu @Trong thành phố
+cau: Ở nhà
+np: 〜がある・いる ;; 〜が ;; 〜や
+# Trong nhà và trên bàn ăn
+tu: @Nhà cửa @Trên bàn ăn だけ
+cau: Ăn uống
+np: 〜だけ ;; 何も・誰も〜ない
+# So sánh, mùa và thời tiết
+tu: @Thời tiết và thiên nhiên @Mùa và lịch どちら 一番 もっと より
+cau: Trò chuyện hằng ngày
+np: 〜より ;; 〜のほうが〜より ;; 〜と〜とどちらが ;; 〜の中で〜がいちばん
+# Muốn gì, đi làm gì
+tu: 欲しい 遊ぶ 泳ぐ 散歩 出かける 疲れる @Động từ hằng ngày
+cau: Nói về mình
+np: 〜がほしい ;; 〜たい ;; 〜に行く ;; 何か・誰か・どこか
+# Nhờ vả, đang làm gì
+tu: @Động từ và từ khác
+cau: Nhờ vả và xin phép
+np: 〜てください ;; 〜ている ;; 〜ましょうか
+# Xin phép và cấm
+tu: @Quần áo 知る 住む 座る 立つ 置く 使う 作る 売る 結婚 @Đồ dùng quanh nhà
+cau: Nhờ vả và xin phép
+np: 〜てもいい ;; 〜てはいけない
+# Kể theo thứ tự
+tu: @Cơ thể và sức khỏe @Tính từ thêm
+cau: Khi có chuyện
+np: 〜て ;; 〜てから ;; 〜くて・〜で
+# Phải làm, không phải làm
+tu: @Ở trường 薬 病気 大切 大丈夫 危ない
+cau: Khi có chuyện
+np: 〜ないでください ;; 〜なければならない ;; 〜なくてもいい
+# Trước, sau và cùng lúc
+tu: @Con người và công việc
+cau: Giờ giấc và hẹn nhau
+np: 〜前に ;; 〜後で ;; 〜ながら ;; 〜にする
+# Đã từng, thay đổi
+tu: @Từ nối câu なる
+cau: Trò chuyện hằng ngày
+np: 〜たことがある ;; 〜たり〜たりする ;; 〜くなる・になる
+# Nói tự nhiên hơn
+tu: @Câu nói hằng ngày @*
+cau: *
+np: 〜という ;; 〜でしょう

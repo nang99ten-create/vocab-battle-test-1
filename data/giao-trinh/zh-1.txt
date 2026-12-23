@@ -1,0 +1,56 @@
+# Xin chào
+tu: @Những chữ đầu tiên 您 你们 @Đếm từ 1 đến 10
+cau: Chào hỏi
+np: 是 ;; 不
+# Cảm ơn, xin lỗi
+tu: 谢谢 不客气 对不起 没关系 再见 @Bố mẹ và quanh nhà @Phép lịch sự
+cau: Chào hỏi
+np: 很・非常・太・真
+# Bạn tên gì
+tu: @Tên và bạn bè 吗 我们
+cau: Làm quen
+np: 吗 ;; 什么 ;; 们
+# Cô ấy là ai
+tu: @Chào và cảm ơn
+cau: Làm quen
+np: 谁 ;; 的 ;; 呢 ;; 哪
+# Bao nhiêu tuổi, nhà mấy người
+tu: @Số lớn hơn và lượng từ @Gia đình
+cau: Nói về mình
+np: 几・多少 ;; 多 + tính từ ;; Lượng từ 个、本、件、口、块 ;; 了
+# Biết nói tiếng Trung
+tu: 会 能 说 写 听 读 做 好吃 怎么 @Biết, có thể, thích
+cau: Khi chưa hiểu
+np: 会 ;; 能 ;; 怎么
+# Hôm nay ngày mấy
+tu: @Hôm nay, ngày mai 去 看
+cau: Giờ giấc và đường đi
+np: Cách nói ngày giờ ;; 第 + số ;; 去/来 + động từ (câu liên động)
+# Tôi muốn uống trà
+tu: @Đồ ăn, đồ uống @Mua sắm
+cau: Ăn uống; Mua sắm
+np: 想 ;; 要 ;; 给 + người + vật
+# Làm ở đâu, ở chỗ nào
+tu: @Cái này, ở đâu @Trường học và nơi làm
+cau: Giờ giấc và đường đi
+np: 在 ;; 哪儿・哪里 ;; 上・下・里・前・后 ;; 也 ;; 都 ;; 和
+# Ngồi đây được không
+tu: @Đồ trong nhà 坐
+cau: Ở nhà
+np: 有 ;; 没（有） ;; 可以 ;; Động từ + 不 + động từ
+# Mấy giờ rồi
+tu: @Mấy giờ rồi @Mỗi ngày làm gì
+cau: Giờ giấc và đường đi
+np: 对 ;; 不要
+# Thời tiết thế nào
+tu: @Thời tiết và sức khỏe
+cau: Trò chuyện
+np: 怎么样 ;; 有点儿 ;; 吧
+# Đang làm gì
+tu: @Đi lại 喂 也 正在
+cau: Ở nhà
+np: 正在 ;; 还
+# Quần áo đẹp quá
+tu: @Miêu tả @*
+cau: *
+np: 再

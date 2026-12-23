@@ -1,0 +1,124 @@
+# Gia đình, đời sống
+chude: Con người và gia đình; Nhà cửa và đồ dùng
+cau: ~
+np: 〜をもって ;; 〜を機に ;; 〜を皮切りに
+# Ăn, mặc
+chude: Ăn uống; Quần áo và ngoại hình
+cau: ~
+np: 〜を限りに ;; 〜ゆえに ;; 〜とはいえ ;; 〜のみならず
+# Tính người
+chude: Tính cách và con người
+cau: ~
+np: 〜にとどまらず ;; 〜までもない ;; 〜までだ・〜までのことだ
+# Nội tâm
+chude: Cảm xúc
+cau: ~
+np: 〜べく ;; 〜を禁じ得ない ;; 〜に至る・〜に至って ;; 〜ともなると・〜ともなれば
+# Thân thể, y tế
+chude: Cơ thể và sức khỏe
+cau: ~
+np: 〜ならでは ;; 〜とあって ;; 〜とあれば
+# Lời ăn tiếng nói
+chude: Giao tiếp và ngôn ngữ
+cau: ~
+np: 〜ときたら ;; 〜とは ;; 〜といえども ;; 〜すら
+# Quan hệ giữa người với người
+chude: Hợp tác và quan hệ
+cau: ~
+np: 〜はおろか ;; 〜なり〜なり ;; 〜なりに・〜なりの
+# Công việc
+chude: Công việc và công ty
+cau: ~
+np: 〜であれ ;; 〜（よ）うが・〜（よ）うと ;; 〜（よ）うが〜まいが ;; 〜（よ）うにも〜ない
+# Tiền bạc, giao dịch
+chude: Tiền bạc và mua bán
+cau: ~
+np: 〜がてら ;; 〜かたわら ;; 〜が早いか
+# Giáo dục
+chude: Trường học và học tập
+cau: ~
+np: 〜や否や ;; 〜そばから ;; 〜なり ;; 〜と相まって
+# Thời gian, con số
+chude: Thời gian; Số lượng và đo lường
+cau: ~
+np: 〜てからというもの ;; 〜たら最後・〜が最後 ;; 〜に即して
+# Đi lại, địa lý
+chude: Đi lại và du lịch; Nơi chốn và phương hướng
+cau: ~
+np: 〜を踏まえて ;; 〜にあって ;; 〜を余儀なくされる ;; 〜始末だ
+# Tự nhiên
+chude: Thiên nhiên và thời tiết; Động vật và cây cối
+cau: ~
+np: 〜ずじまい ;; 〜ずくめ ;; 〜まみれ
+# Nghệ thuật, thể thao
+chude: Nghệ thuật và giải trí; Thể thao và thi đấu
+cau: ~
+np: 〜手前 ;; 〜あっての ;; 〜いかんで・〜いかんによらず ;; 〜かと思いきや
+# Suy nghĩ
+chude: Suy nghĩ và ý kiến
+cau: ~
+np: 〜きらいがある ;; 〜かぎりだ ;; 〜といったところだ
+# Sắc thái, mức độ
+chude: Mức độ và cách thức
+cau: ~
+np: 〜といったらない ;; 〜といい〜といい ;; 〜の極み・〜の至り ;; 〜極まる・〜極まりない
+# Trạng thái
+chude: Tính chất và trạng thái
+cau: ~
+np: 〜ごとき・〜ごとく ;; 〜こととて ;; 〜ことなしに
+# Hành động
+chude: Di chuyển và vận động; Hành động và thao tác
+cau: ~
+np: 〜ずにはすまない ;; 〜ずにはおかない ;; 〜たりとも ;; 〜だに
+# Văn hóa, tôn giáo
+chude: Xã hội và văn hóa
+cau: ~
+np: 〜たる ;; 〜てしかるべきだ ;; 〜ではあるまいし
+# Khoa học
+chude: Khoa học và công nghệ
+cau: ~
+np: 〜つ〜つ ;; 〜としたところで・〜にしたところで ;; 〜とばかりに ;; 〜ともなく・〜ともなしに
+# Biến đổi
+chude: Thay đổi và phát triển
+cau: ~
+np: 〜ないまでも ;; 〜ないものでもない ;; 〜ながらに・〜ながらの
+# Pháp luật
+chude: Pháp luật và chính trị
+cau: ~
+np: 〜なくして ;; 〜ならいざしらず ;; 〜ならまだしも ;; 〜には当たらない
+# Đàm phán
+chude: Hợp tác và quan hệ; Giao tiếp và ngôn ngữ
+cau: ~
+np: 〜に難くない ;; 〜にして ;; 〜に堪える・〜に堪えない
+# Doanh nghiệp, tài chính
+chude: Công việc và công ty; Tiền bạc và mua bán
+cau: ~
+np: 〜に足る ;; 〜にひきかえ ;; 〜にもまして ;; 〜ばこそ
+# Đánh giá con người
+chude: Cảm xúc; Tính cách và con người
+cau: ~
+np: 〜ばそれまでだ ;; 〜べからず・〜べからざる ;; 〜まじき
+# Phê bình, bình luận
+chude: Suy nghĩ và ý kiến; Mức độ và cách thức
+cau: ~
+np: 〜めく ;; 〜もさることながら ;; 〜ものを ;; 〜をおいて
+# Công nghệ, phát triển
+chude: Khoa học và công nghệ; Thay đổi và phát triển
+cau: ~
+np: 〜をものともせず ;; 〜をよそに ;; 〜んがために
+# Chính trị, quốc tế
+chude: Pháp luật và chính trị; Xã hội và văn hóa
+cau: ~
+np: 〜んばかり ;; 〜てはばからない ;; 〜ともあろう ;; 〜にかこつけて
+# Văn viết
+chude: Tính chất và trạng thái; Mức độ và cách thức
+cau: ~
+np: 〜に言わせれば ;; 〜かいもなく ;; 〜べくして
+# Diễn đạt tinh tế
+chude: Hành động và thao tác; Di chuyển và vận động; Từ nối và đại từ
+cau: ~
+np: 〜じみる ;; 〜ぐるみ ;; 〜にもほどがある ;; 〜をいいことに
+# Ôn và bổ sung
+chude: *
+cau: ~
+np: 〜ことこの上ない ;; 〜ないとも限らない ;; 〜てやまない ;; 〜（よ）うものなら

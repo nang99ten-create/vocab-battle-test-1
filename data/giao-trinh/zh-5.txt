@@ -1,0 +1,116 @@
+# Tình yêu và gia đình
+chude: Cảm xúc; Con người và gia đình
+cau: ~
+np: 假如……就……
+# Nhà cửa
+chude: Nhà cửa và đồ dùng
+cau: ~
+np: 一旦……就…… ;; 万一……（就）……
+# Quý thời gian
+chude: Thời gian
+cau: ~
+np: 要不然・不然 ;; 哪怕……也……
+# Ăn uống
+chude: Ăn uống
+cau: ~
+np: 过于・相当・极其
+# Các vùng miền
+chude: Đi lại và du lịch; Nơi chốn và phương hướng
+cau: ~
+np: 曾经 ;; 始终
+# Học tập
+chude: Trường học và học tập
+cau: ~
+np: 即将 ;; 渐渐
+# Giao tiếp
+chude: Giao tiếp và ngôn ngữ
+cau: ~
+np: 尽量 ;; 亲自
+# Bạn và đồng nghiệp
+chude: Hợp tác và quan hệ
+cau: ~
+np: 似乎・仿佛
+# Tìm việc
+chude: Công việc và công ty
+cau: ~
+np: 自从 ;; 朝・沿着
+# Tiêu tiền
+chude: Tiền bạc và mua bán
+cau: ~
+np: 替 ;; 以及
+# Tính cách
+chude: Tính cách và con người
+cau: ~
+np: 总之
+# Sức khỏe
+chude: Cơ thể và sức khỏe
+cau: ~
+np: 果然 ;; 反正
+# Nghệ thuật
+chude: Nghệ thuật và giải trí
+cau: ~
+np: 根本 ;; 居然
+# Truyện xưa, phong tục
+chude: Xã hội và văn hóa
+cau: ~
+np: 毕竟 ;; 简直
+# Thiên nhiên
+chude: Thiên nhiên và thời tiết; Động vật và cây cối
+cau: ~
+np: 反而
+# Phát minh
+chude: Khoa học và công nghệ
+cau: ~
+np: 便 ;; 因而
+# Vận động
+chude: Thể thao và thi đấu; Di chuyển và vận động
+cau: ~
+np: 可见 ;; 从而
+# Suy nghĩ
+chude: Suy nghĩ và ý kiến
+cau: ~
+np: 为的是 ;; 不但不……反而……
+# Miêu tả
+chude: Mức độ và cách thức; Tính chất và trạng thái
+cau: ~
+np: 再……也……
+# Con số, hình dáng
+chude: Số lượng và đo lường; Quần áo và ngoại hình
+cau: ~
+np: 凭 ;; 似的
+# Kinh doanh
+chude: Tiền bạc và mua bán; Công việc và công ty
+cau: ~
+np: 不得了 ;; 用不着
+# Thay đổi
+chude: Thay đổi và phát triển
+cau: ~
+np: 从……来看
+# Quy định
+chude: Pháp luật và chính trị
+cau: ~
+np: ……以来 ;; 由……组成
+# Thuyết phục, thương lượng
+chude: Hợp tác và quan hệ; Giao tiếp và ngôn ngữ
+cau: ~
+np: 不管怎么说 ;; 说 A 就 A
+# Công nghệ mới
+chude: Khoa học và công nghệ; Thay đổi và phát triển
+cau: ~
+np: A 来 A 去 ;; 不 X 白不 X
+# Hành động
+chude: Hành động và thao tác; Di chuyển và vận động
+cau: ~
+np: 下来・下去 (nghĩa mở rộng)
+# Nhìn nhận vấn đề
+chude: Suy nghĩ và ý kiến; Tính chất và trạng thái
+cau: ~
+np: 过来 (nghĩa mở rộng) ;; 得 + cụm từ (bổ ngữ trạng thái)
+# Thái độ sống
+chude: Cảm xúc; Tính cách và con người; Từ nối và đại từ
+cau: ~
+np: 被/叫/让……给…… ;; 有 + 着
+# Ôn và bổ sung
+chude: *
+cau: ~
+np: 或是……或是…… ;; 没有……就没有……

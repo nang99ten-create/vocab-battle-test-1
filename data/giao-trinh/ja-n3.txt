@@ -1,0 +1,132 @@
+# Trong nhà, trong gia đình
+chude: Con người và gia đình; Nhà cửa và đồ dùng
+cau: ~
+np: 〜について ;; 〜に対して
+# Bếp và bữa ăn
+chude: Ăn uống
+cau: ~
+np: 〜によって ;; 〜にとって ;; 〜として
+# Giặt giũ, ăn mặc, dọn dẹp
+chude: Quần áo và ngoại hình; Hành động và thao tác
+cau: ~
+np: 〜ような・〜ように ;; まるで〜ようだ ;; 〜らしい (đúng kiểu)
+# Tàu xe, đi lại
+chude: Đi lại và du lịch; Di chuyển và vận động
+cau: ~
+np: 〜ほど ;; 〜まま ;; 〜うちに
+# Đi mua sắm
+chude: Tiền bạc và mua bán
+cau: ~
+np: 〜ずに ;; 〜おかげで
+# Ở trường
+chude: Trường học và học tập
+cau: ~
+np: 〜せいで ;; 〜たびに ;; 〜代わりに
+# Đi làm
+chude: Công việc và công ty
+cau: ~
+np: 〜ところだった ;; 〜とおりに ;; 〜場合は
+# Nói chuyện, liên lạc
+chude: Giao tiếp và ngôn ngữ
+cau: ~
+np: 〜ところに・〜ところへ ;; 〜ようとする ;; 〜ように言う・頼む
+# Vui, buồn, giận
+chude: Cảm xúc
+cau: ~
+np: 〜ことにしている ;; 〜ことになっている
+# Người thế nào
+chude: Tính cách và con người
+cau: ~
+np: 〜っけ ;; 〜って ;; 〜ということだ
+# Cơ thể, đi khám
+chude: Cơ thể và sức khỏe
+cau: ~
+np: 〜というのは ;; 〜というより ;; 〜によると・〜によれば
+# Thời gian và con số
+chude: Thời gian; Số lượng và đo lường
+cau: ~
+np: 〜とか (nghe đâu) ;; 〜だけでなく・〜ばかりでなく ;; 〜に関して・〜に関する
+# Thời tiết, bốn mùa
+chude: Thiên nhiên và thời tiết
+cau: ~
+np: 〜に比べて ;; 〜につれて・〜に従って
+# Phố xá, vị trí
+chude: Nơi chốn và phương hướng
+cau: ~
+np: 〜とともに ;; 〜ごとに ;; 〜最中に
+# Phim, nhạc, sách
+chude: Nghệ thuật và giải trí
+cau: ~
+np: 〜ついでに ;; 〜一方で ;; 〜一方だ
+# Bạn bè, đồng nghiệp
+chude: Hợp tác và quan hệ
+cau: ~
+np: 〜ば〜ほど ;; 〜こそ ;; 〜さえ
+# Mức độ và trạng thái
+chude: Mức độ và cách thức; Tính chất và trạng thái
+cau: ~
+np: 〜さえ〜ば ;; 〜しかない
+# Ý kiến của tôi
+chude: Suy nghĩ và ý kiến
+cau: ~
+np: 〜べきだ ;; 〜べきではない ;; 〜としたら・〜とすれば
+# Thể thao, vận động
+chude: Thể thao và thi đấu; Di chuyển và vận động
+cau: ~
+np: 〜としても ;; 〜たとたん ;; 〜てはじめて
+# Thiên nhiên, động vật
+chude: Động vật và cây cối; Thiên nhiên và thời tiết
+cau: ~
+np: 〜てばかりいる ;; 〜から〜にかけて ;; 〜ぶり
+# Mời khách, đãi tiệc
+chude: Ăn uống; Nhà cửa và đồ dùng
+cau: ~
+np: 〜そうにない・〜そうもない ;; 〜に違いない
+# Máy móc, mạng
+chude: Khoa học và công nghệ
+cau: ~
+np: 〜に決まっている ;; 〜気がする ;; 〜わけだ
+# Nhờ vả và cảm ơn
+chude: Giao tiếp và ngôn ngữ; Hợp tác và quan hệ
+cau: ~
+np: 〜わけではない ;; 〜わけがない ;; 〜わけにはいかない
+# Văn hóa, phong tục
+chude: Xã hội và văn hóa
+cau: ~
+np: 〜ことだ ;; 〜ことはない ;; 〜ものだ
+# Thay đổi quanh ta
+chude: Thay đổi và phát triển; Số lượng và đo lường
+cau: ~
+np: 〜ものだから・〜もので ;; 〜もん・〜もの
+# Quy định, xã hội
+chude: Pháp luật và chính trị
+cau: ~
+np: 〜にしては ;; 〜にしても ;; 〜わりに
+# Mệt mỏi, căng thẳng
+chude: Cảm xúc; Cơ thể và sức khỏe
+cau: ~
+np: 〜くせに ;; 〜ますように ;; 〜ふりをする
+# Công ty và tiền nong
+chude: Công việc và công ty; Tiền bạc và mua bán
+cau: ~
+np: 〜っぽい ;; 〜向き・〜向け ;; 〜がち
+# Bàn luận
+chude: Suy nghĩ và ý kiến; Tính chất và trạng thái
+cau: ~
+np: 〜気味 ;; 〜だらけ
+# Kể lại câu chuyện
+chude: Giao tiếp và ngôn ngữ; Mức độ và cách thức
+cau: ~
+np: 〜切る・〜切れない ;; 〜かける ;; 〜合う
+# Kinh tế, kỹ thuật
+chude: Thay đổi và phát triển; Khoa học và công nghệ
+cau: ~
+np: 〜直す ;; 〜づらい ;; 〜てしょうがない・〜てしかたがない
+# Tin tức
+chude: Pháp luật và chính trị; Hợp tác và quan hệ; Từ nối và đại từ
+cau: ~
+np: 〜てたまらない ;; 〜ないことはない ;; 〜ほど〜はない
+# Ôn và bổ sung
+chude: *
+cau: ~
+np: 〜たって・〜だって ;; 〜からといって ;; 〜なんか・〜なんて

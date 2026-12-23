@@ -1,4 +1,57 @@
-# Bài 1: Gia đình tôi
+# Chương 1: Đi du lịch lúc nào đẹp nhất
+晴	qíng	trời nắng, quang
+阴	yīn	âm u, râm
+生日	shēngrì	sinh nhật
+过年	guònián	đón Tết
+周	zhōu	tuần, chu
+快要	kuàiyào	sắp, sắp sửa
+外国	wàiguó	nước ngoài
+出国	chūguó	ra nước ngoài
+旅游	lǚyóu	du lịch
+地	de	một cách (trợ từ trạng ngữ)	的
+出	chū	ra
+最	zuì	nhất
+为什么	wèi shénme	tại sao
+运动	yùndòng	vận động, thể thao
+# Chương 2: Sáng dậy lúc mấy giờ
+起来	qǐlái	đứng dậy, dậy
+洗	xǐ	rửa, giặt
+洗手间	xǐshǒujiān	nhà vệ sinh
+出门	chūmén	ra khỏi nhà
+上来	shànglái	lên đây
+时	shí	lúc, giờ
+点	diǎn	gọi món, chọn
+正	zhèng	đang, chính
+就	jiù	thì, liền, ngay
+经常	jīngcháng	thường xuyên
+有时	yǒushí	có lúc
+开始	kāishǐ	bắt đầu
+完	wán	xong, hết
+打开	dǎkāi	mở ra
+门	mén	cửa
+床	chuáng	cái giường
+楼	lóu	tầng, tòa nhà
+门口	ménkǒu	cửa ra vào
+包	bāo	túi, bao, gói
+每	měi	mỗi
+身体	shēntǐ	cơ thể, sức khỏe
+# Chương 3: Cái màu đỏ là của tôi (1)
+商场	shāngchǎng	trung tâm thương mại
+条	tiáo	sợi, con (lượng từ dài)
+裤子	kùzi	cái quần
+手表	shǒubiǎo	đồng hồ đeo tay
+颜色	yánsè	màu sắc
+红色	hóngsè	màu đỏ
+黑色	hēisè	màu đen
+绿色	lǜsè	màu xanh lá
+白色	báisè	màu trắng
+这么	zhème	như thế này, đến thế
+那么	nàme	vậy thì, như thế
+这样	zhèyàng	như thế này
+那样	nàyàng	như thế kia
+万	wàn	vạn, mười nghìn
+送	sòng	tặng, tiễn
+# Chương 3: Cái màu đỏ là của tôi (2)
 爷爷	yéye	ông nội
 奶奶	nǎinai	bà nội
 丈夫	zhàngfu	người chồng
@@ -10,34 +63,50 @@
 姓名	xìngmíng	họ tên
 名	míng	tên, danh
 自己	zìjǐ	tự mình, bản thân
-每	měi	mỗi
 从小	cóngxiǎo	từ nhỏ
 小时候	xiǎoshíhou	lúc nhỏ
 个子	gèzi	vóc người, chiều cao
 高	gāo	cao
 长	cháng	dài	常
-# Bài 2: Mỗi ngày
-起来	qǐlái	đứng dậy, dậy
-洗	xǐ	rửa, giặt
-洗手间	xǐshǒujiān	nhà vệ sinh
-出门	chūmén	ra khỏi nhà
-上来	shànglái	lên đây
-时	shí	lúc, giờ
-点	diǎn	gọi món, chọn
-正	zhèng	đang, chính
-就	jiù	thì, liền, ngay
+# Chương 4: Đã... rồi
 已经	yǐjīng	đã, rồi
-经常	jīngcháng	thường xuyên
-有时	yǒushí	có lúc
-开始	kāishǐ	bắt đầu
-完	wán	xong, hết
-打开	dǎkāi	mở ra
-门	mén	cửa
-床	chuáng	cái giường
-楼	lóu	tầng, tòa nhà
-门口	ménkǒu	cửa ra vào
-包	bāo	túi, bao, gói
-# Bài 3: Hỏi đường
+介绍	jièshào	giới thiệu
+帮	bāng	giúp
+帮忙	bāngmáng	giúp đỡ (việc)
+告诉	gàosu	nói cho biết
+希望	xīwàng	hy vọng
+可能	kěnéng	có thể, có lẽ
+事情	shìqing	sự việc
+意思	yìsi	ý nghĩa
+不好意思	bù hǎoyìsi	ngại, xin lỗi
+不错	búcuò	không tệ, đúng
+拿	ná	cầm, lấy
+动	dòng	động, chuyển động
+着	zhe	đang, trạng thái tiếp diễn
+位	wèi	vị (lượng từ người)
+间	jiān	gian (phòng), giữa
+啊	a	a, à (cảm thán)
+# Chương 5: Vậy mua cái này đi
+肉	ròu	thịt
+鱼	yú	con cá
+咖啡	kāfēi	cà phê
+红茶	hóngchá	hồng trà
+绿茶	lǜchá	trà xanh
+奶茶	nǎichá	trà sữa
+饭馆	fànguǎn	quán ăn
+酒店	jiǔdiàn	khách sạn
+让	ràng	để, cho phép
+跟	gēn	cùng, theo
+一起	yìqǐ	cùng nhau
+还是	háishi	hay là, vẫn
+得	de	được, đến mức (trợ từ sau động từ)	的
+# Chương 6: Vì sao, cho nên
+因为	yīnwèi	bởi vì
+所以	suǒyǐ	cho nên
+虽然	suīrán	tuy, mặc dù
+但是	dànshì	nhưng mà
+但	dàn	nhưng
+# Chương 7: Nhà bạn có xa công ty không
 走	zǒu	đi, đi bộ
 走路	zǒulù	đi bộ
 路	lù	con đường
@@ -60,7 +129,7 @@
 从	cóng	từ (điểm bắt đầu)
 过	guò	qua, đi qua
 过	guo	đã từng (trợ từ)
-# Bài 4: Đi lại
+# Chương 8: Nghĩ một chút đã
 站	zhàn	trạm, bến
 车站	chēzhàn	bến xe, nhà ga
 公交车	gōngjiāochē	xe buýt
@@ -86,54 +155,7 @@
 上去	shàngqù	lên trên (đi)
 出来	chūlái	ra đây
 进	jìn	vào, tiến
-# Bài 5: Ăn uống
-肉	ròu	thịt
-鱼	yú	con cá
-咖啡	kāfēi	cà phê
-红茶	hóngchá	hồng trà
-绿茶	lǜchá	trà xanh
-奶茶	nǎichá	trà sữa
-饭馆	fànguǎn	quán ăn
-酒店	jiǔdiàn	khách sạn
-让	ràng	để, cho phép
-跟	gēn	cùng, theo
-一起	yìqǐ	cùng nhau
-还是	háishi	hay là, vẫn
-得	de	được, đến mức (trợ từ sau động từ)	的
-# Bài 6: Mua sắm
-商场	shāngchǎng	trung tâm thương mại
-条	tiáo	sợi, con (lượng từ dài)
-裤子	kùzi	cái quần
-手表	shǒubiǎo	đồng hồ đeo tay
-颜色	yánsè	màu sắc
-红色	hóngsè	màu đỏ
-黑色	hēisè	màu đen
-绿色	lǜsè	màu xanh lá
-白色	báisè	màu trắng
-比	bǐ	so với
-最	zuì	nhất
-这么	zhème	như thế này, đến thế
-那么	nàme	vậy thì, như thế
-这样	zhèyàng	như thế này
-那样	nàyàng	như thế kia
-万	wàn	vạn, mười nghìn
-送	sòng	tặng, tiễn
-# Bài 7: Sức khỏe
-身体	shēntǐ	cơ thể, sức khỏe
-头	tóu	cái đầu
-手	shǒu	bàn tay
-眼睛	yǎnjing	con mắt
-疼	téng	đau
-累	lèi	mệt
-药	yào	thuốc
-药店	yàodiàn	hiệu thuốc
-坏	huài	hỏng, xấu
-舒服	shūfu	dễ chịu, thoải mái
-别	bié	đừng
-笑	xiào	cười
-快乐	kuàilè	vui vẻ, hạnh phúc
-面	miàn	mặt, phía
-# Bài 8: Trường học
+# Chương 9: Đề nhiều quá, chưa làm xong
 班	bān	lớp, ca
 教室	jiàoshì	phòng học
 高中	gāozhōng	trường cấp ba
@@ -153,9 +175,23 @@
 考试	kǎoshì	kỳ thi, thi
 准备	zhǔnbèi	chuẩn bị
 次	cì	lần (lượng từ)
-# Bài 9: Sở thích
+# Chương 10: Đừng tìm nữa
+头	tóu	cái đầu
+手	shǒu	bàn tay
+眼睛	yǎnjing	con mắt
+疼	téng	đau
+累	lèi	mệt
+药	yào	thuốc
+药店	yàodiàn	hiệu thuốc
+坏	huài	hỏng, xấu
+舒服	shūfu	dễ chịu, thoải mái
+别	bié	đừng
+笑	xiào	cười
+快乐	kuàilè	vui vẻ, hạnh phúc
+面	miàn	mặt, phía
+# Chương 11: Cao hơn, nhanh hơn
+比	bǐ	so với
 爱好	àihào	sở thích
-运动	yùndòng	vận động, thể thao
 跑	pǎo	chạy
 跑步	pǎobù	chạy bộ
 游泳	yóuyǒng	bơi lội
@@ -174,39 +210,3 @@
 有意思	yǒu yìsi	thú vị
 没意思	méi yìsi	chán, vô vị
 一会儿	yíhuìr	một lát
-# Bài 10: Thời tiết và ngày lễ
-晴	qíng	trời nắng, quang
-阴	yīn	âm u, râm
-生日	shēngrì	sinh nhật
-过年	guònián	đón Tết
-周	zhōu	tuần, chu
-快要	kuàiyào	sắp, sắp sửa
-外国	wàiguó	nước ngoài
-出国	chūguó	ra nước ngoài
-旅游	lǚyóu	du lịch
-地	de	một cách (trợ từ trạng ngữ)	的
-出	chū	ra
-# Bài 11: Nhờ vả và trò chuyện
-帮	bāng	giúp
-帮忙	bāngmáng	giúp đỡ (việc)
-告诉	gàosu	nói cho biết
-介绍	jièshào	giới thiệu
-希望	xīwàng	hy vọng
-可能	kěnéng	có thể, có lẽ
-事情	shìqing	sự việc
-意思	yìsi	ý nghĩa
-不好意思	bù hǎoyìsi	ngại, xin lỗi
-不错	búcuò	không tệ, đúng
-拿	ná	cầm, lấy
-动	dòng	động, chuyển động
-着	zhe	đang, trạng thái tiếp diễn
-位	wèi	vị (lượng từ người)
-间	jiān	gian (phòng), giữa
-啊	a	a, à (cảm thán)
-# Bài 12: Nói lý do
-因为	yīnwèi	bởi vì
-所以	suǒyǐ	cho nên
-虽然	suīrán	tuy, mặc dù
-但是	dànshì	nhưng mà
-但	dàn	nhưng
-为什么	wèi shénme	tại sao

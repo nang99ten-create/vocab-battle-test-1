@@ -47,7 +47,7 @@ window.KyNang = (function () {
   }
   /* Học xong bài hôm nay thì gợi ý đúng một bài luyện, mỗi ngày một kiểu */
   function goiY(O) {
-    const D = [['Nói theo', 'Đọc to 8 câu, máy chỉ ra từ chưa rõ.', () => luyenCau('p')], ['Nghe rồi xếp câu', 'Luyện tai với câu bạn vừa học.', () => luyenCau('e')], ['Hội thoại', 'Nghe một đoạn ngắn rồi nhập vai.', dsHoi], ['Điền từ vào câu', 'Dùng từ đã học trong câu thật.', dienTu]], x = D[Math.floor(Date.parse(N.homNay()) / 864e5) % D.length], d = el('div', 'knnhac'), h = el('div', 'hang');
+    const D = [['Nói theo', 'Đọc to 12 câu, máy chỉ ra từ chưa rõ.', () => luyenCau('p')], ['Nghe rồi xếp câu', 'Luyện tai với câu bạn vừa học.', () => luyenCau('e')], ['Hội thoại', 'Nghe một đoạn ngắn rồi nhập vai.', dsHoi], ['Điền từ vào câu', 'Dùng từ đã học trong câu thật.', dienTu]], x = D[Math.floor(Date.parse(N.homNay()) / 864e5) % D.length], d = el('div', 'knnhac'), h = el('div', 'hang');
     d.append(el('b', '', 'Còn 5 phút? Luyện thêm: ' + x[0]), el('p', '', x[1])); h.append(nut('Luyện ngay', false, () => { TH.ve('kn'); x[2](); }, 'nut chinh')); d.append(h); O.append(d);
   }
 
@@ -71,23 +71,28 @@ window.KyNang = (function () {
 
   /* ---------- màn chính của tab: chia nhóm theo thứ tự nên học ---------- */
   function ve() {
-    lan++; P.classList.remove('kn'); const H = TH.H, l = H.lang, s = TH.lay(), C = N.cap(H.k), D = N.hs.hoc, zh = l === 'zh', ntXong = zh ? (s.pa || []).filter(i => i < window.PhatAm.SO).length : soBai(l), dau = l === 'ja' ? 24 : zh ? window.PhatAm.SO : 14, ht = Object.keys(D[l + '-ht'] || {}).length;
+    lan++; P.classList.remove('kn'); const H = TH.H, l = H.lang, s = TH.lay(), C = N.cap(H.k), D = N.hs.hoc, zh = l === 'zh', ntXong = zh ? (s.pa || []).filter(i => i < window.PhatAm.SO).length : soBai(l), dau = l === 'ja' ? 24 : zh ? window.PhatAm.SO : 14, ht = 0;
     const nhom = (t, m) => P.append(el('h2', 'knnhom', t), el('p', 'nho', m)), muc = (t, m, b, f, tt) => { const d = el('div', 'knmuc'), a = el('div'); a.append(el('h3', '', t), el('p', '', m)); if (tt) a.append(el('small', '', tt)); d.append(a, nut(b, false, f, 'nut')); P.append(d); };
     const da = Object.keys(s.m).filter(k => k[0] === 't').length;
     nhom('Bắt đầu', 'Dành cho người mới, hoặc chưa biết nên học cấp nào.');
     muc(ten[l], { ja: 'Mẹo nhớ, nghe, nhận mặt chữ, tập viết từng hàng.', zh: 'Bốn thanh, âm bật hơi, âm cong lưỡi.', en: 'Từng cặp âm hay lẫn, đuôi ed, đuôi s, trọng âm.' }[l], ntXong ? 'Học tiếp' : 'Bắt đầu', dsBai, 'Xong ' + ntXong + '/' + dau + ' bài');
     muc('Đo trình độ', 'Khoảng 3 phút, để biết nên bắt đầu từ cấp nào.', 'Đo', doTrinh);
+    const BT = window.BaiTap, cl = BT.chuaLam().length, th = T.canThi(s, H.B); nhom('Bài tập của bạn', 'Làm bằng đúng những gì vừa học.');
+    muc('Bài tập theo bài', 'Hoàn thành câu theo từ gợi ý, dịch câu tiếng Việt.', 'Chọn bài', BT.ds, cl ? 'Còn ' + cl + ' bài chưa làm' : ''); if (th >= 0) muc('Bài kiểm tra', 'Bài ' + (th * T.KHOI + 1) + ' đến ' + Math.min(H.B.length, (th + 1) * T.KHOI) + ', đúng từ ' + T.QUA + '% để học tiếp.', 'Làm', () => BT.thi(th));
     nhom('Dùng từ trong câu', da >= 5 ? 'Câu lấy từ ' + da + ' từ bạn đã học ở ' + C.ten + '.' : 'Bạn chưa học nhiều từ, nên lấy câu ngắn ở những bài đầu ' + C.ten + '.');
     muc('Điền từ vào câu', 'Chọn đúng từ cho chỗ trống.', 'Luyện', dienTu);
     muc('Nghe rồi xếp câu', 'Nghe cả câu, xếp lại các từ đúng thứ tự.', 'Luyện', () => luyenCau('e'));
     nhom('Nghe và nói', 'Nên có tai nghe và micro.');
     muc('Nói theo', 'Nghe mẫu, nói lại, máy chỉ ra từ nào chưa rõ.', 'Luyện', () => luyenCau('p'));
-    muc('Hội thoại', 'Nghe đoạn ngắn, trả lời câu hỏi, rồi nhập vai.', 'Chọn bài', dsHoi, 'Đã làm ' + ht + '/8 bài');
+    muc('Hội thoại', 'Nghe đoạn ngắn, trả lời câu hỏi, rồi nhập vai.', 'Chọn bài', dsHoi, '…');
     muc('Trò chuyện với Tiểu Khô Lâu', 'Nhập vai gọi món, hỏi đường, phỏng vấn. Tiểu Khô Lâu sửa lỗi từng câu.', 'Chọn cảnh', () => window.TroChuyen.ds());
     nhom('Đọc', 'Chạm vào từ chưa biết để xem nghĩa.');
-    muc('Truyện ngắn', 'Truyện riêng của các chiến binh trong game, mỗi truyện 2 phút.', 'Chọn truyện', dsTruyen, 'Đã đọc ' + Object.keys(D[l + '-tr'] || {}).length + '/4 truyện');
+    muc('Truyện ngắn', 'Truyện riêng của các chiến binh trong game, mỗi truyện 2 phút.', 'Chọn truyện', dsTruyen, '…');
+    demBai('ht-' + l, l + '-ht', 'Đã làm ', ' bài'); demBai('tr-' + l, l + '-tr', 'Đã đọc ', ' truyện');
   }
 
+  /* Đếm số bài đã làm của riêng cấp đang học, tải danh sách xong mới hiện */
+  function demBai(f, khoa, dau, dv) { const x = lan, e = [...P.querySelectorAll('.knmuc small')].filter(y => y.textContent === '…')[0]; if (!e) return; e.textContent = ' '; TR.tai(f).then(B => { if (!dang(x)) return; const A = cungCap(B), D = N.hs.hoc[khoa] || {}; e.textContent = A.length ? dau + A.filter(([, i]) => D[i] != null).length + '/' + A.length + dv : 'Cấp này chưa có bài'; }).catch(() => { e.textContent = ''; }); }
   /* ==================== 1. HỌC ĐỌC TỪ SỐ 0 ==================== */
   async function dsBai() {
     const l = lang(); man('Học đọc'); if (l === 'zh') return dsPhatAm(); const B = await tai('nen-' + l); if (!B) return; const D = N.hs.hoc[l + '-nt'] || {}, tiep = B.findIndex((_, i) => !(D[i] >= 60));
@@ -153,23 +158,24 @@ window.KyNang = (function () {
 
   /* ==================== 2. LUYỆN CÂU ==================== */
   const sach = w => w.replace(/[\s.,!?;:"“”。、，！？：；（）()「」『』…]/g, ''), manhCau = f => (lang() === 'en' ? f.split(' ').map(x => [x.replace(/^["“(]+|[.,!?;:"”)]+$/g, ''), '']) : window.TV.catTu(f)).filter(x => sach(x[0])), tron = f => window.TV.cauTron(f, lang());
-  /* Các câu dùng được: ưu tiên từ đã học, chưa đủ thì lấy câu ngắn của những bài đầu */
-  function kho(dem) {
-    const H = TH.H, s = TH.lay(), hop = m => { const w = H.W.get(m); if (!w || !w.vd) return false; const n = manhCau(w.vd.f).length; return n > 2 && n < 10; }, da = Object.keys(s.m).filter(hop); if (dem) return da.length ? da : H.w0.filter(hop).slice(0, 1);
-    const O = [], co = new Set(), them = H.w0.filter(m => !s.m[m] && hop(m)).slice(0, 60).sort((a, b) => manhCau(H.W.get(a).vd.f).length - manhCau(H.W.get(b).vd.f).length).slice(0, 30); for (const m of [...xao(da), ...xao(them)]) { const f = H.W.get(m).vd.f; if (O.length < 8 && !co.has(f)) { co.add(f); O.push(m); } } return O;
+  /* Các câu dùng được: câu giao tiếp, câu mẫu ngữ pháp và câu ví dụ của những gì đã học. Chưa đủ thì lấy câu ngắn của những bài đầu */
+  const SO = 12, hopCau = f => { const n = manhCau(f).length; return n > 2 && n < 11; };
+  function kho() {
+    const H = TH.H, s = TH.lay(), ra = m => { const w = H.W.get(m), c = H.C.get(m), g = H.G.get(m); return (w ? (w.vd ? [[w.vd.f, w.vd.m]] : []) : c ? [[c.f, c.n]] : g ? g.c.map(x => [x.f, x.m]) : []).filter(x => hopCau(x[0])).map(([f, n]) => ({ m, f, n })); }, da = Object.keys(s.m).flatMap(ra), it = x => { const k = ((s.m[x.m] || [])[3] || {}), a = T.tiLe(k.e), b = T.tiLe(k.p); return a.n + b.n; };
+    const O = [], co = new Set(), them = H.B.slice(0, 12).flatMap(b => [...b.s.slice(0, 1), ...b.g, ...b.w]).filter(m => !s.m[m]).flatMap(ra).sort((a, b) => a.f.length - b.f.length).slice(0, 40); for (const x of [...xao(da).sort((a, b) => it(a) - it(b)), ...xao(them)]) if (O.length < SO && !co.has(x.f)) { co.add(x.f); O.push(x); } return xao(O);
   }
   function dienTu() {
-    const H = TH.H, s = TH.lay(), co = m => H.W.has(m) && TH.khuyet(H.W.get(m)), da = Object.keys(s.m).filter(co), ti = m => { const a = T.tiLe((s.m[m][3] || {}).k); return a.n ? a.d / a.n : -1; }, D = xao(da).sort((a, b) => ti(a) - ti(b)).slice(0, 10); for (const m of xao(H.w0.filter(m => !s.m[m] && co(m)).slice(0, 24))) { if (D.length >= 10) break; D.push(m); }
+    const H = TH.H, s = TH.lay(), co = m => H.W.has(m) && TH.khuyet(H.W.get(m)), da = Object.keys(s.m).filter(co), ti = m => { const a = T.tiLe((s.m[m][3] || {}).k); return a.n ? a.d / a.n : -1; }, D = xao(da).sort((a, b) => ti(a) - ti(b)).slice(0, 15); for (const m of xao(H.w0.filter(m => !s.m[m] && co(m)).slice(0, 40))) { if (D.length >= 15) break; D.push(m); }
     if (D.length) TH.batDau({ kn: 'k', ds: xao(D) });
   }
   function luyenCau(k) {
-    const H = TH.H, D = kho().map(m => ({ m })); if (!D.length) return; let j = 0, d = 0, n = 0; const t9 = k === 'e' ? 'Xếp câu' : 'Nói theo', ghi1 = (q, ok) => { if (q.lai) return; n++; if (ok) d++; TH.sk({ k: 'tl', m: q.m, s: k, src: 'luyen', d: ok ? 1 : 0 }); };
+    const H = TH.H, D = kho(); if (!D.length) return; let j = 0, d = 0, n = 0; const t9 = k === 'e' ? 'Xếp câu' : 'Nói theo', ghi1 = (q, ok) => { if (q.lai) return; n++; if (ok) d++; TH.sk({ k: 'tl', m: q.m, s: k, src: 'luyen', d: ok ? 1 : 0 }); };
     const cau = () => {
-      const m = man(t9); if (j >= D.length) { const nv = n ? luuDiem('', 0, d, n) : []; if (!n) return TH.ve('kn'); return ketQua(d, n, [], nv, [['Thêm 8 câu', () => luyenCau(k)], ['Về Luyện tập', () => TH.ve('kn')]]); } thanh(j, D.length, N.cap(H.k).ten); const q = D[j], v = H.W.get(q.m).vd, O = el('div', 'thq'); P.append(O);
+      const m = man(t9); if (j >= D.length) { const nv = n ? luuDiem('', 0, d, n) : []; if (!n) return TH.ve('kn'); return ketQua(d, n, [], nv, [['Thêm ' + SO + ' câu', () => luyenCau(k)], ['Về Luyện tập', () => TH.ve('kn')]]); } thanh(j, D.length, N.cap(H.k).ten); const q = D[j], v = { f: q.f, m: q.n }, O = el('div', 'thq'); P.append(O);
       if (k === 'p') { O.append(el('h2', '', 'Nghe mẫu rồi nói lại')); oNoi(O, v.f, v.m, m, x => { if (x !== null) ghi1(q, x); j++; cau(); }); return; }
       const s = tron(v.f), M = manhCau(v.f).map(x => x[0]); O.append(el('h2', '', 'Nghe rồi xếp lại câu')); const a = el('div', 'hang giua'); a.append(nut('Nghe', false, () => noi(s), 'nut chinh'), nut('Nghe chậm', false, () => noi(s, { cham: .5 }), 'nut'), nut('Xem nghĩa', false, e => { e.currentTarget.replaceWith(el('p', 'nho', v.m)); }, 'chu')); O.append(a, el('p', 'loi', '')); O.lastChild.id = 'knbao'; setTimeout(() => { if (dang(m)) noi(s); }, 300);
       let W = xao(M.map((x, i) => [x, i])); if (W.every((x, i) => x[1] === i)) W.reverse(); const chon = [], tren = el('div', 'xep tren'), duoi = el('div', 'xep'); let khoa = 0; const kt = nut('Kiểm tra', false, () => {
-        khoa = 1; const ok = chon.map(i => W[i][0]).join('\u0001').toLowerCase() === M.join('\u0001').toLowerCase(); (ok ? SFX.ok : SFX.bad)(); ghi1(q, ok); if (!ok && !q.lai) D.push({ m: q.m, lai: 1 }); [...tren.children].forEach((b, i) => { b.disabled = true; b.classList.add(W[chon[i]][0].toLowerCase() === M[i].toLowerCase() ? 'ok' : 'no'); }); kt.remove(); boqua.remove();
+        khoa = 1; const ok = chon.map(i => W[i][0]).join('\u0001').toLowerCase() === M.join('\u0001').toLowerCase(); (ok ? SFX.ok : SFX.bad)(); ghi1(q, ok); if (!ok && !q.lai) D.push({ ...q, lai: 1 }); [...tren.children].forEach((b, i) => { b.disabled = true; b.classList.add(W[chon[i]][0].toLowerCase() === M[i].toLowerCase() ? 'ok' : 'no'); }); kt.remove(); boqua.remove();
         const r = el('div', 'thkq ' + (ok ? 'dung' : 'sai')); r.append(el('b', '', ok ? 'Đúng rồi' : 'Chưa đúng, câu đúng là:')); TR.cau(r, v.f, H.lang, { hoi: TH.hoiKL }); r.append(el('p', 'nho', v.m)); const h = el('div', 'hang'), t = nut('Tiếp', false, () => { j++; cau(); }, 'nut chinh'); h.append(t, nutNghe(s)); r.append(h); P.append(r); t.focus({ preventScroll: true }); r.scrollIntoView({ block: 'nearest' }); noi(s);
       }, 'nut chinh'), boqua = nut('Bỏ qua', false, () => { j++; cau(); }, 'chu');
       const xep = () => { tren.textContent = duoi.textContent = ''; chon.forEach((i, c) => { const b = nut(W[i][0], false, () => { if (!khoa) { chon.splice(c, 1); xep(); } }, 'manh'); b.lang = H.lang; tren.append(b); }); W.forEach((x, i) => { if (chon.includes(i)) return; const b = nut(x[0], false, () => { if (!khoa) { chon.push(i); xep(); } }, 'manh'); b.lang = H.lang; duoi.append(b); }); kt.disabled = chon.length < W.length; }; xep(); O.append(tren, duoi, kt, boqua);
@@ -204,8 +210,10 @@ window.KyNang = (function () {
   }
 
   /* ==================== 3. HỘI THOẠI ==================== */
+  /* Chỉ hiện bài của cấp đang học, số thứ tự lưu điểm vẫn tính trên cả danh sách */
+  const cungCap = B => B.map((b, i) => [b, i]).filter(([b]) => b.k === TH.H.k);
   async function dsHoi() {
-    const l = lang(); man('Hội thoại'); const B = await tai('ht-' + l); if (!B) return; const D = N.hs.hoc[l + '-ht'] || {}; P.append(el('p', 'nho', 'Nghe trước, đọc sau. Nghe chưa ra thì mở chữ lên xem.')); const o = el('div', 'knds'); B.forEach((b, i) => { const x = nut('', false, () => hoiThoai(i), 'knbai'), t = el('span', '', b.t), C = N.cap(b.k); x.removeAttribute('aria-pressed'); if (l === 'en') t.lang = 'en'; t.append(el('small', '', b.g)); x.append(t, el('i', '', D[i] != null ? D[i] + '%' : C ? C.ten : '')); o.append(x); }); P.append(o);
+    const l = lang(); man('Hội thoại', ['Về Luyện tập', () => TH.ve('kn')]); const B = await tai('ht-' + l); if (!B) return; const D = N.hs.hoc[l + '-ht'] || {}; P.append(el('p', 'nho', 'Nghe trước, đọc sau. Nghe chưa ra thì mở chữ lên xem.')); const o = el('div', 'knds'); cungCap(B).forEach(([b, i]) => { const x = nut('', false, () => hoiThoai(i), 'knbai'), t = el('span', '', b.t); x.removeAttribute('aria-pressed'); if (l === 'en') t.lang = 'en'; t.append(el('small', '', b.g)); x.append(t, el('i', '', D[i] != null ? D[i] + '%' : '')); o.append(x); }); P.append(o);
   }
   const giongAB = x => ({ cao: x === 'A' ? .85 : 1.2 });
   async function hoiThoai(i) {
@@ -246,8 +254,8 @@ window.KyNang = (function () {
   $('#thve').addEventListener('click', () => { lan++; P.classList.remove('kn'); dungMic(); im(); }, true); document.querySelectorAll('#thtab button').forEach(b => b.addEventListener('click', () => { lan++; dungMic(); }, true));
   /* ---------- truyện ngắn: đọc từng câu, nghĩa ẩn sẵn, bấm câu nào hiện nghĩa câu đó, xong thì trả lời 3 câu ---------- */
   async function dsTruyen() {
-    const l = lang(); man('Truyện ngắn'); const B = await tai('tr-' + l); if (!B) return; const D = N.hs.hoc[l + '-tr'] || {}, o = el('div', 'knds');
-    B.forEach((b, i) => { const x = nut('', false, () => truyen(i), 'knbai'), t = el('span', '', b.t), C = N.cap(b.k); x.removeAttribute('aria-pressed'); if (l === 'en') t.lang = 'en'; const g = el('small', '', b.g); g.lang = 'vi'; t.append(g); x.append(t, el('i', '', D[i] != null ? D[i] + '%' : C ? C.ten : '')); o.append(x); }); P.append(o);
+    const l = lang(); man('Truyện ngắn', ['Về Luyện tập', () => TH.ve('kn')]); const B = await tai('tr-' + l); if (!B) return; const D = N.hs.hoc[l + '-tr'] || {}, o = el('div', 'knds');
+    cungCap(B).forEach(([b, i]) => { const x = nut('', false, () => truyen(i), 'knbai'), t = el('span', '', b.t), C = N.cap(b.k); x.removeAttribute('aria-pressed'); if (l === 'en') t.lang = 'en'; const g = el('small', '', b.g); g.lang = 'vi'; t.append(g); x.append(t, el('i', '', D[i] != null ? D[i] + '%' : C ? C.ten : '')); o.append(x); }); P.append(o);
   }
   async function truyen(i) {
     const l = lang(), m = man('Truyện ngắn', ['Danh sách truyện', dsTruyen]), B = await tai('tr-' + l); if (!B) return; const b = B[i], h1 = el('h2', '', b.t); if (l === 'en') h1.lang = 'en'; P.append(h1, el('p', 'knghi', b.g)); let chay = 0;
@@ -259,5 +267,5 @@ window.KyNang = (function () {
         thanh(j, n, b.t); const [q, ok, ...sai] = b.h[j], O = el('div', 'thq'), t = el('h2', '', q); if (l === 'en') t.lang = 'en'; O.append(t); P.append(O); dapAn(O, xao([{ t: ok, dung: 1 }, ...sai.map(t => ({ t }))]), l === 'en' ? 'en' : 'vi', x => { if (x) d++; const r = el('div', 'hang'), t = nut('Tiếp', false, () => { j++; cau(); }, 'nut chinh'); r.append(t); P.append(r); if (dang(m2)) t.focus({ preventScroll: true }); }); }; cau();
     }
   }
-  return { man, thanh, dapAn, ketQua, luuDiem, tai, noi, chu, P, dang, ve, nhac, goiY, ro, nutRo, romaji, soNoi, dsBai, bai, hoiThoai, truyen, dsTruyen, doTrinh, deNen };
+  return { lan: () => lan, bao, man, thanh, dapAn, ketQua, luuDiem, tai, noi, chu, P, dang, ve, nhac, goiY, ro, nutRo, romaji, soNoi, dsBai, bai, hoiThoai, truyen, dsTruyen, doTrinh, deNen };
 })();
