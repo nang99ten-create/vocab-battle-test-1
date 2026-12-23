@@ -65,6 +65,9 @@ app.get('/tu-vung-web.js',(q,r)=>r.set('Cache-Control','no-cache').type('js').se
 const {makeDau}=require('./dau-phong');
 // Tài khoản lưu vào luu/tai-khoan.json (không đưa lên GitHub). Lưu ý: Render bản miễn phí xoá file này mỗi lần khởi động lại; bản Cloudflare thì giữ được.
 const {makeTaiKhoan,khoFile}=require('./tai-khoan'),LUU=process.env.LUU_DIR||path.join(__dirname,'luu');fs.mkdirSync(LUU,{recursive:true});
-const G=makeGame(io,loadFiles,MAX_CHARS,hoc),DK=makeDau(io),TK=makeTaiKhoan(khoFile(fs,path.join(LUU,'tai-khoan.json')));
-io.on('connection',s=>{G.onConnection(s);DK.onConnection(s);TK.onConnection(s)});
+const G=makeGame(io,loadFiles,MAX_CHARS,hoc),DK=makeDau(io);
+// Học qua video, đăng nhập Google/Facebook: khóa lấy từ biến môi trường. THU_VIDEO: file giả lập AI và mạng để kiểm thử (tools/tests/gia-lap-video.cjs)
+const {makeVideo}=require('./hoc-video'),{duong}=require('./dang-nhap'),MT={...process.env,...(process.env.THU_VIDEO?require(path.resolve(process.env.THU_VIDEO)):{})},KF=khoFile(fs,path.join(LUU,'tai-khoan.json')),TK=makeTaiKhoan(KF,MT),VD=makeVideo(KF,MT);
+app.use('/dn',express.text({type:()=>true,limit:'4kb'}),async(q,r)=>{const x=await duong(new Request(q.protocol+'://'+q.get('host')+q.originalUrl,{method:q.method,headers:q.headers,body:q.method==='POST'?String(q.body||''):undefined}),MT,async(h,id,ten)=>TK.fbXong(h,id,ten));r.status(x.status);x.headers.forEach((v,k)=>r.setHeader(k,v));r.send(await x.text())});
+io.on('connection',s=>{G.onConnection(s);DK.onConnection(s);TK.onConnection(s);VD.onConnection(s)});
 srv.listen(process.env.PORT||3000,()=>console.log('Chạy tại http://localhost:'+(process.env.PORT||3000)));

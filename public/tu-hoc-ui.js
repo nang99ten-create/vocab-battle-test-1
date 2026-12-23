@@ -93,13 +93,14 @@
   function tinhNV(k = set) {
     const B = layB(k); if (!B || !B.length) return null; const s = lay(k), l = k.slice(0, 2), C = N.cap(k), hoc = N.hs.hoc, dem = x => Object.keys(hoc[x + '-' + k] || {}).length;
     const pa = s.bo ? 0 : k === 'zh-1' && window.PhatAm ? window.PhatAm.SO - (s.pa || []).length : k === 'ja-n5' ? 9 - Object.values(hoc[l + '-nt'] || {}).filter(x => x >= 60).length : 0;
-    return T.nhiemVu(s, B, k, phut(), { pa: Math.max(0, pa), de: C ? C.on.length - dem('on') : 0, thi: window.ThiThu ? window.ThiThu.DE - dem('thi') : 0, toc: doc('vbtoc', 1) });
+    return T.nhiemVu(s, B, k, phut(), { pa: Math.max(0, pa), de: C ? C.on.length - dem('on') : 0, thi: window.ThiThu ? window.ThiThu.DE - dem('thi') : 0, toc: doc('vbtoc', 1), vd: window.HocVideo ? window.HocVideo.viec(l) : null });
   }
   function chuNV(v, B, k) {                             // [tên việc, giải thích, chữ trên nút]
     const b = v.b || [], ten = b.length ? b.map(i => (B[i] || {}).ten).filter(Boolean).join(', ') : '', x = v.bai != null ? ' bài ' + (v.bai + 1) : '';
     return ({
       pa: () => [k.startsWith('zh') ? 'Học ' + v.n + ' bài phát âm' : 'Học ' + v.n + ' hàng trong bảng chữ', (v.a ? 'Đã xong ' + v.a + '/' + v.n + '. ' : '') + (k.startsWith('zh') ? 'Nghe đúng thanh trước thì đọc từ mới sẽ đúng ngay.' : 'Đọc được chữ rồi thì nhớ từ mới nhanh hơn nhiều.'), 'Học'],
       on: () => ['Ôn ' + v.n + ' mục sắp quên', (v.a ? 'Đã ôn ' + v.a + '/' + v.n + '. ' : '') + (v.du > v.n - v.a ? 'Đang dồn ' + v.du + ' mục, mỗi ngày ôn ' + v.n + ' là đủ.' : 'Ôn trước rồi mới học bài mới.'), 'Ôn'],
+      vd: () => ['Ôn ' + v.n + ' từ từ video', (v.a ? 'Đã ôn ' + v.a + '/' + v.n + '. ' : '') + 'Từ bạn đã lưu khi xem video.', 'Ôn'],
       moi: () => [b.length ? (v.bu ? 'Học bù ' + baiSo(b) : hoa(baiSo(b))) + ': ' + ten : 'Bài hôm nay', v.dem.map((n, j) => (n ? n + [' từ', ' mẫu ngữ pháp', ' câu giao tiếp'][j] : '')).filter(Boolean).join(', ') + (v.a && !v.xong ? '. Đã xong ' + v.a + '/' + v.n : ''), v.a ? 'Học tiếp' : v.bu ? 'Học bù' : 'Học bài mới'],
       bt: () => ['Bài tập ' + baiSo(b), 'Hoàn thành câu, dịch câu bằng từ vừa học.', 'Làm bài tập'],
       kt: () => { const a = v.nhom * T.KHOI, z = Math.min(B.length, a + T.KHOI), c = (lay(k).kt || {})[v.nhom]; return ['Kiểm tra bài ' + (a + 1) + ' đến ' + z, (c != null && !v.xong ? 'Lần trước ' + c + '%. ' : '') + 'Đúng từ ' + T.QUA + '% mới mở bài ' + (z + 1) + '.', 'Làm bài kiểm tra']; },
@@ -111,7 +112,7 @@
     })[v.k]();
   }
   function lamNV(v) {
-    const K = window.KyNang, BT = window.BaiTap; if (v.k === 'on' || v.k === 'on2') return batDau('on'); if (v.k === 'bt') { const D = lay().bt || {}; return BT.mo(v.b.find(i => D[i] == null)); } if (v.k === 'kt') return BT.thi(v.nhom);
+    const K = window.KyNang, BT = window.BaiTap; if (v.k === 'on' || v.k === 'on2') return batDau('on'); if (v.k === 'vd') return window.HocVideo.on(ngu); if (v.k === 'bt') { const D = lay().bt || {}; return BT.mo(v.b.find(i => D[i] == null)); } if (v.k === 'kt') return BT.thi(v.nhom);
     if (v.k === 'moi' || v.k === 'them') { if (v.cho || v.k === 'them') { sk({ k: 'them' }); chotBai(); } return batDau('moi'); }
     if (v.k === 'ht') return K.hoiThoai(v.bai); if (v.k === 'tr') return K.truyen(v.bai); if (v.k === 'tc') return window.TroChuyen.choi(v.bai); if (v.k === 'de' || v.k === 'thi') return N.di('on');
     if (v.k === 'boss') return void window.DanhTrum.vao(ngu, doc('vbtrumk', 'tron')).then(e => { if (e) bao(e); });
@@ -306,7 +307,7 @@
   }
   /* Sổ tay: từ đã học và lỗi hay sai nằm chung một chỗ */
   let trang = 'so';
-  function veSoTay() { const n = Object.keys(lay().loi).filter(m => ten(m)).length, c = el('div', 'chia sotay'); for (const [k, t] of [['so', 'Từ và mẫu'], ['loi', 'Lỗi hay sai' + (n ? ' (' + n + ')' : '')]]) c.append(nut(t, trang === k, () => { trang = k; ve('so'); })); P.append(c); (trang === 'so' ? veSo : veLoi)(); }
+  function veSoTay() { const n = Object.keys(lay().loi).filter(m => ten(m)).length, c = el('div', 'chia sotay'); for (const [k, t] of [['so', 'Từ và mẫu'], ['loi', 'Lỗi hay sai' + (n ? ' (' + n + ')' : '')], ['vd', 'Từ video']]) c.append(nut(t, trang === k, () => { trang = k; ve('so'); })); P.append(c); if (trang === 'vd') window.HocVideo.veSo(P, H.lang); else (trang === 'so' ? veSo : veLoi)(); }
   function veLoi() {
     const s = lay(), D = Object.keys(s.loi).filter(m => ten(m)).sort((a, b) => s.loi[b][1] - s.loi[a][1]); if (!D.length) return P.append(el('p', 'nho', 'Chưa có lỗi nào. Câu sai khi tự học và khi đấu sẽ được gom ở đây.'));
     P.append(el('p', 'nho', D.length + ' mục cần khắc phục. Trả lời đúng ở 2 lượt ôn khác nhau, hoặc đánh trùm thắng câu đó, thì mục đó ra khỏi sổ.')); const hg = el('div', 'hang'); hg.append(nut('Luyện lại ' + Math.min(15, D.length) + ' mục', false, () => batDau(D.slice(0, 15)), 'nut chinh'), nut('Đánh trùm', false, () => window.DanhTrum.toi(), 'nut')); P.append(hg); const u = el('div', 'thso'); P.append(u);

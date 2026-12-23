@@ -3,7 +3,7 @@
  * máy chủ băm thêm lần nữa với muối ngẫu nhiên rồi mới lưu. Phiên đăng nhập là mã ngẫu nhiên, máy chủ chỉ giữ bản băm.
  * kho: { lay(u), luu(u, dòng), phien(h), themPhien(h, u, hết hạn), xoaPhien(h) } -> xem khoFile() dưới đây và khoSql() trong worker. */
 'use strict';
-const TH = require('./public/tu-hoc');
+const TH = require('./public/tu-hoc'), { xacGoogle } = require('./dang-nhap');
 const C = globalThis.crypto || require('node:crypto').webcrypto, NGAY = 864e5, HAN = 90 * NGAY;
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
 const ngau = n => hex(C.getRandomValues(new Uint8Array(n)));
@@ -32,7 +32,7 @@ function loc(d, days) {
   const nay = homNay(); o.ngay = [...new Set((Array.isArray(days) ? days : []).filter(x => typeof x === 'string' && /^\d{4}-\d\d-\d\d$/.test(x) && x <= nay))].sort().slice(-400);
   return o;
 }
-function makeTaiKhoan(kho) {
+function makeTaiKhoan(kho, env = {}) {
   /* Xếp hạng tuần: số từ mới học trong tuần, tính từ sự kiện tự học do máy chủ giữ. Chỉ gửi ra tên hiển thị, không bao giờ gửi tên đăng nhập */
   const dauTuan = () => { const d = homNay(), t = (new Date(d + 'T00:00:00Z').getUTCDay() + 6) % 7; return lui(d, t); };
   const ghiHang = (u, k, T) => { const w = dauTuan(); let n = 0; for (const d in T.tk || {}) if (d >= w && T.tk[d]) n += so(T.tk[d][0], 9999); kho.xhGhi(u, k, w, n); };
@@ -41,8 +41,18 @@ function makeTaiKhoan(kho) {
   const xepHang = u => { const w = dauTuan(), L = bangHang(kho.xhTuan(w, 500), u), t = L.find(x => x.toi), ma = kho.nhomCua(u); return { ok: 1, tuan: w, ds: L.slice(0, 20), toi: t || null, an: (kho.lay(u).d || {}).an ? 1 : 0, nhom: ma ? { ma, ds: bangHang(kho.nhomDs(ma).map(v => ({ u: v, n: kho.xhNguoi(w, v) })).sort((a, b) => b.n - a.n), u, true) } : null }; };
   const thu = new Map();                             // chống dò mật khẩu: đếm số lần thử trong 10 phút
   const chan = (k, max) => { const n = Date.now(), v = (thu.get(k) || []).filter(t => n - t < 6e5); if (thu.size > 5000) thu.clear(); v.push(n); thu.set(k, v); return v.length > max; };
-  const ra = (u, d, r) => ({ ok: 1, u, dp: (r || kho.lay(u) || {}).h2 ? 1 : 0, d: { ...d, chuoi: chuoi(d.ngay), nay: homNay(), diemDanh: d.ngay.includes(homNay()) } });
+  const ra = (u, d, r) => ({ ok: 1, u, dp: (r || kho.lay(u) || {}).h2 || !(r || kho.lay(u) || {}).h ? 1 : 0, mk: (r || kho.lay(u) || {}).h ? 1 : 0, lk: kho.lkCua(u), d: { ...d, chuoi: chuoi(d.ngay), nay: homNay(), diemDanh: d.ngay.includes(homNay()) } });
   async function phien(u) { const t = ngau(32); kho.themPhien(await bam(t), u, Date.now() + HAN); return t; }
+  /* Vào bằng Google (g) hoặc Facebook (f). noi: đang đăng nhập và muốn nối thêm cách vào; chưa từng vào thì tạo tài khoản mới, mang theo tiến độ khách */
+  const fbCho = new Map(), fbXong = (h, id, ten) => { for (const [k, v] of fbCho) if (v.han < Date.now()) fbCho.delete(k); if (fbCho.size < 2000) fbCho.set(h, { id, ten, han: Date.now() + 5 * 6e4 }); };
+  const NGOAI = { g: 'Google', f: 'Facebook' };
+  async function vaoNgoai(s, loai, x, d) {
+    const k = loai + ':' + x.id, co = kho.lkLay(k), cu = co && kho.lay(co) ? co : '';
+    if (d.noi) { if (!s.tk || !kho.lay(s.tk)) return { het: 1 }; if (cu && cu !== s.tk) return { loi: NGOAI[loai] + ' này đang gắn với một tài khoản khác. Đăng xuất rồi vào bằng ' + NGOAI[loai] + ' để mở tài khoản đó.' }; if (!cu && kho.lkCua(s.tk).includes(loai)) return { loi: 'Tài khoản này đã nối với một ' + NGOAI[loai] + ' khác rồi.' }; kho.lkGhi(k, s.tk); return { ...ra(s.tk, loc(kho.lay(s.tk).d, kho.lay(s.tk).d.ngay)), noi: loai }; }
+    if (cu) { s.tk = cu; const r = kho.lay(cu); return { ...ra(cu, loc(r.d, r.d.ngay)), tok: await phien(cu) }; }
+    if (chan('dk' + (s.ip || s.id), 6)) return { loi: 'Bạn tạo quá nhiều tài khoản, đợi 10 phút nhé.' }; let u = ''; do u = loai + '_' + ngau(6); while (kho.lay(u));
+    const y = loc(d.khach, d.khach && d.khach.ngay); if (!y.ten) y.ten = x.ten.replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, 14); kho.luu(u, { d: y, tao: Date.now(), ng: loai }); kho.lkGhi(k, u); s.tk = u; return { ...ra(u, y), tok: await phien(u), moi: 1 };
+  }
   function onConnection(s) {
     const on = (e, f) => s.on(e, async (d, cb) => { if (typeof cb !== 'function') return; try { cb(await f(d && typeof d === 'object' ? d : {})); } catch (err) { console.log('tài khoản', e, err && err.message); cb({ loi: 'Máy chủ đang bận, thử lại sau ít phút nhé.' }); } });
     const ten = d => String(d.u || '').trim().toLowerCase(), kOk = d => /^[0-9a-f]{64}$/.test(d.k || ''), k2Ok = d => /^[0-9a-f]{64}$/.test(d.k2 || '');
@@ -53,9 +63,12 @@ function makeTaiKhoan(kho) {
       const m = ngau(16), h = await bam(m + d.k), m2 = ngau(16), h2 = await bam(m2 + d.k2); if (kho.lay(u)) return { loi: 'Tên này đã có người dùng, chọn tên khác nhé.' };
       const x = loc(d.khach, d.khach && d.khach.ngay); kho.luu(u, { m, h, m2, h2, d: x, tao: Date.now() }); s.tk = u; return { ...ra(u, x), tok: await phien(u) };
     });
+    on('tk:cach', () => { s.nonce = env.GOOGLE_CLIENT_ID ? ngau(16) : ''; return { ok: 1, google: env.GOOGLE_CLIENT_ID || '', nonce: s.nonce, fb: env.FB_APP_ID && env.FB_APP_SECRET ? 1 : 0 }; });
+    on('tk:gg', async d => { if (chan('gg' + (s.ip || s.id), 20)) return { loi: 'Thử quá nhiều lần, đợi 10 phút nhé.' }; const n = s.nonce; s.nonce = ''; const x = await xacGoogle(d.the, env.GOOGLE_CLIENT_ID, n, env.fetch || fetch); if (!x) return { loi: 'Google chưa xác nhận được. Đóng bảng này, mở lại rồi thử lần nữa nhé.' }; return vaoNgoai(s, 'g', x, d); });
+    on('tk:fb', async d => { if (!/^[0-9a-f]{64}$/.test(d.v || '')) return { loi: 'Phiên đăng nhập Facebook đã hết hạn, thử lại nhé.' }; const h = await bam(d.v), x = fbCho.get(h); fbCho.delete(h); if (!x || x.han < Date.now()) return { loi: 'Phiên đăng nhập Facebook đã hết hạn, thử lại nhé.' }; return vaoNgoai(s, 'f', x, d); });
     on('tk:vao', async d => {
       const u = ten(d), S = 'Sai tên tài khoản hoặc mật khẩu.'; if (chan('u' + u, 10) || chan('s' + (s.ip || s.id), 25)) return { loi: 'Thử quá nhiều lần, đợi 10 phút rồi đăng nhập lại nhé.' };
-      const r = kho.lay(u), h = await bam((r ? r.m : 'x') + (d.k || '')); if (!r || !kOk(d) || !bang(h, r.h)) return { loi: S };
+      const r = kho.lay(u), h = await bam((r && r.h ? r.m : 'x') + (d.k || '')); if (!r || !r.h || !kOk(d) || !bang(h, r.h)) return { loi: S };
       thu.delete('u' + u); s.tk = u; const x = loc(r.d, r.d.ngay); return { ...ra(u, x), tok: await phien(u) };
     });
     // Quên hoặc đổi mật khẩu: đúng mật khẩu dự phòng thì đặt mật khẩu mới, mọi máy khác bị đăng xuất. Không tiết lộ tên tài khoản có tồn tại hay không
@@ -68,7 +81,7 @@ function makeTaiKhoan(kho) {
     // đặt hoặc thay mật khẩu dự phòng: phải nhập đúng mật khẩu đang dùng
     on('tk:duphong', async d => {
       const r = s.tk && kho.lay(s.tk); if (!r) return { het: 1 }; if (chan('u' + s.tk, 10)) return { loi: 'Thử quá nhiều lần, đợi 10 phút nhé.' };
-      if (!kOk(d) || !bang(await bam(r.m + d.k), r.h)) return { loi: 'Mật khẩu đang dùng chưa đúng.' }; if (!k2Ok(d) || d.k2 === d.k) return { loi: 'Mật khẩu dự phòng phải khác mật khẩu chính.' };
+      if (!r.h || !kOk(d) || !bang(await bam(r.m + d.k), r.h)) return { loi: 'Mật khẩu đang dùng chưa đúng.' }; if (!k2Ok(d) || d.k2 === d.k) return { loi: 'Mật khẩu dự phòng phải khác mật khẩu chính.' };
       const m2 = ngau(16), h2 = await bam(m2 + d.k2), r2 = kho.lay(s.tk); r2.m2 = m2; r2.h2 = h2; kho.luu(s.tk, r2); thu.delete('u' + s.tk); return ra(s.tk, loc(r2.d, r2.d.ngay), r2);
     });
     on('tk:tiep', async d => { if (!/^[0-9a-f]{64}$/.test(d.tok || '')) return { het: 1 }; const p = kho.phien(await bam(d.tok)); if (!p || p.han < Date.now()) return { het: 1 }; const r = kho.lay(p.u); if (!r) return { het: 1 }; s.tk = p.u; return ra(p.u, loc(r.d, r.d.ngay)); });
@@ -93,9 +106,9 @@ function makeTaiKhoan(kho) {
       const x = loc(r.d, r.d.ngay); for (const k of Object.keys(x.hoc)) if (L.includes(k.replace(/^(b[23]|np[23]?|on|thi|de|ht|tr|tc)-/, '').slice(0, 2))) delete x.hoc[k]; for (const k of Object.keys(x.tu)) if (L.includes(k.slice(0, 2))) delete x.tu[k];
       r.d = x; kho.luu(s.tk, r); return ra(s.tk, x);
     });
-    on('tk:xoa', async d => { const r = s.tk && kho.lay(s.tk); if (!r) return { het: 1 }; if (chan('u' + s.tk, 10)) return { loi: 'Thử quá nhiều lần, đợi 10 phút nhé.' }; if (!kOk(d) || !bang(await bam(r.m + d.k), r.h)) return { loi: 'Mật khẩu chưa đúng.' }; kho.xoa(s.tk); s.tk = null; return { ok: 1 }; });
+    on('tk:xoa', async d => { const r = s.tk && kho.lay(s.tk); if (!r) return { het: 1 }; if (chan('u' + s.tk, 10)) return { loi: 'Thử quá nhiều lần, đợi 10 phút nhé.' }; if (r.h ? !kOk(d) || !bang(await bam(r.m + d.k), r.h) : d.xn !== 'XOA') return { loi: r.h ? 'Mật khẩu chưa đúng.' : 'Gõ chữ XOA để xác nhận.' }; kho.xoa(s.tk); s.tk = null; return { ok: 1 }; });
   }
-  return { onConnection };
+  return { onConnection, fbXong };
 }
 /* Kho lưu bằng 1 file (chạy trên máy hoặc Render) */
 function khoFile(fs, file) {
@@ -103,6 +116,10 @@ function khoFile(fs, file) {
   const ghi = () => { hen = null; try { fs.writeFileSync(file + '.tam', JSON.stringify(D), { mode: 0o600 }); fs.renameSync(file + '.tam', file); } catch (e) { console.log('không ghi được tài khoản:', e.message); } }, g = () => { hen = hen || setTimeout(ghi, 300); };
   const co = (o, k) => (Object.prototype.hasOwnProperty.call(o, k) ? o[k] : null);
   const xh = () => (D.xh = D.xh || {}), nh = () => (D.nhom = D.nhom || {});   // xh[u][cấp] = [tuần, số từ]; nhom[u] = mã nhóm
-  return { xhGhi: (u, k, w, n) => { (xh()[u] = xh()[u] || {})[k] = [w, n]; g(); }, xhNguoi: (w, u) => Object.values(co(xh(), u) || {}).reduce((a, x) => a + (x[0] === w ? x[1] : 0), 0), xhTuan(w, n) { return Object.keys(xh()).map(u => ({ u, n: this.xhNguoi(w, u) })).filter(x => x.n > 0).sort((a, b) => b.n - a.n).slice(0, n); }, nhomCua: u => co(nh(), u) || '', nhomDs: ma => Object.keys(nh()).filter(u => nh()[u] === ma), nhomVao: (ma, u) => { nh()[u] = ma; g(); }, nhomRoi: u => { delete nh()[u]; g(); }, lay: u => { const r = co(D.tk, u); return r && JSON.parse(JSON.stringify(r)); }, luu: (u, r) => { D.tk[u] = r; g(); }, phien: h => co(D.ph, h), themPhien: (h, u, han) => { const n = Date.now(); for (const k in D.ph) if (D.ph[k].han < n) delete D.ph[k]; D.ph[h] = { u, han }; g(); }, xoaPhien: h => { delete D.ph[h]; g(); }, xoaPhienCua: u => { for (const k in D.ph) if (D.ph[k].u === u) delete D.ph[k]; g(); }, hoc: (u, k) => { const r = co(D.th || {}, u), x = r && co(r, k); return x && JSON.parse(JSON.stringify(x)); }, luuHoc: (u, k, x) => { D.th = D.th || {}; (D.th[u] = D.th[u] || {})[k] = x; g(); }, xoa: u => { delete D.tk[u]; if (D.th) delete D.th[u]; delete xh()[u]; delete nh()[u]; for (const k in D.ph) if (D.ph[k].u === u) delete D.ph[k]; g(); } };
+  const vd = () => (D.vd = D.vd || {}), vl = () => (D.vl = D.vl || {}), lk = () => (D.lk = D.lk || {});      // video[id/tiếng], lượt[ngày][người], lk['g:123'] = tài khoản
+  return { lkLay: k => co(lk(), k) || '', lkGhi: (k, u) => { lk()[k] = u; g(); }, lkCua: u => Object.keys(lk()).filter(k => lk()[k] === u).map(k => k[0]),
+    vdDoc: (id, l) => { const x = co(vd(), id + '/' + l); return x && JSON.parse(x); }, vdGhi: (id, l, r) => { vd()[id + '/' + l] = JSON.stringify(r); g(); }, vdDs: (l, rieng, n) => Object.keys(vd()).filter(k => k.slice(12) === l || k.slice(12) === rieng).map(k => [k.slice(0, 11), JSON.parse(vd()[k])]).sort((a, b) => b[1].t - a[1].t).slice(0, n).map(([id, r]) => ({ id, ten: r.ten, kenh: r.kenh, phut: Math.max(1, Math.round((r.c.length ? r.c[r.c.length - 1][1] : 0) / 60)) })),
+    vdLuot: (u, d) => co(co(vl(), d) || {}, u) || 0, vdCong: (u, d) => { for (const k of Object.keys(vl())) if (k < d) delete vl()[k]; (vl()[d] = vl()[d] || {})[u] = (vl()[d][u] || 0) + 1; g(); }, vdNgay: d => Object.values(co(vl(), d) || {}).reduce((a, x) => a + x, 0),
+    xhGhi: (u, k, w, n) => { (xh()[u] = xh()[u] || {})[k] = [w, n]; g(); }, xhNguoi: (w, u) => Object.values(co(xh(), u) || {}).reduce((a, x) => a + (x[0] === w ? x[1] : 0), 0), xhTuan(w, n) { return Object.keys(xh()).map(u => ({ u, n: this.xhNguoi(w, u) })).filter(x => x.n > 0).sort((a, b) => b.n - a.n).slice(0, n); }, nhomCua: u => co(nh(), u) || '', nhomDs: ma => Object.keys(nh()).filter(u => nh()[u] === ma), nhomVao: (ma, u) => { nh()[u] = ma; g(); }, nhomRoi: u => { delete nh()[u]; g(); }, lay: u => { const r = co(D.tk, u); return r && JSON.parse(JSON.stringify(r)); }, luu: (u, r) => { D.tk[u] = r; g(); }, phien: h => co(D.ph, h), themPhien: (h, u, han) => { const n = Date.now(); for (const k in D.ph) if (D.ph[k].han < n) delete D.ph[k]; D.ph[h] = { u, han }; g(); }, xoaPhien: h => { delete D.ph[h]; g(); }, xoaPhienCua: u => { for (const k in D.ph) if (D.ph[k].u === u) delete D.ph[k]; g(); }, hoc: (u, k) => { const r = co(D.th || {}, u), x = r && co(r, k); return x && JSON.parse(JSON.stringify(x)); }, luuHoc: (u, k, x) => { D.th = D.th || {}; (D.th[u] = D.th[u] || {})[k] = x; g(); }, xoa: u => { for (const k in lk()) if (lk()[k] === u) delete lk()[k]; for (const k in vd()) if (k.endsWith('~' + u)) delete vd()[k]; delete D.tk[u]; if (D.th) delete D.th[u]; delete xh()[u]; delete nh()[u]; for (const k in D.ph) if (D.ph[k].u === u) delete D.ph[k]; g(); } };
 }
 module.exports = { makeTaiKhoan, khoFile, loc, chuoi, homNay };

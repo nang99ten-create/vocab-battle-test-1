@@ -16,7 +16,8 @@
   { const c = doc('vbhd', null); if (doc('vbtk', '') && c && c.u && c.d) { tk = c.u; hs = { ...TRONG(), ...c.d }; goc = JSON.stringify(hs); tam = true; } }
   function congLech(moi) { const cu = JSON.parse(goc), nay = hs; if (JSON.stringify(nay) === goc) return moi; const r = { ...TRONG(), ...moi }; for (const k in TRONG()) { if (typeof nay[k] === 'number' && typeof cu[k] === 'number' && nay[k] !== cu[k]) r[k] = ['an', 'av'].includes(k) ? nay[k] : (r[k] || 0) + nay[k] - cu[k]; else if (JSON.stringify(nay[k]) !== JSON.stringify(cu[k]) && !['hoc', 'ngay', 'tu'].includes(k)) r[k] = nay[k]; } for (const k in nay.hoc) for (const i in nay.hoc[k]) if (nay.hoc[k][i] !== (cu.hoc[k] || {})[i]) (r.hoc[k] = r.hoc[k] || {})[i] = Math.max((r.hoc[k] || {})[i] || 0, nay.hoc[k][i]); for (const k in nay.tu) if (JSON.stringify(nay.tu[k]) !== JSON.stringify(cu.tu[k])) r.tu[k] = nay.tu[k]; return r; }
   const luu = () => { if (tam) return; if (!tk) return ghi('vbhs', khach); S.emit('tk:luu', { d: hs }, x => { if (x && x.d) nhan(x); else if (x && x.het) het(); }); };
-  function nhan(x) { let gop = false; if (tam) { tam = false; if (x.u === tk) { const g = congLech(x.d); gop = g !== x.d; x = { ...x, d: g }; } } tk = x.u; if ('dp' in x) coDP = !!x.dp; hs = { ...TRONG(), ...x.d }; ghi('vbhd', { u: tk, d: hs }); if (gop) luu(); congDK(); ve(); choTk.splice(0).forEach(f => f()); }
+  function nhan(x) { let gop = false; if (tam) { tam = false; if (x.u === tk) { const g = congLech(x.d); gop = g !== x.d; x = { ...x, d: g }; } } tk = x.u; if ('dp' in x) { coDP = !!x.dp; coMK = !!x.mk; noiVoi = x.lk || []; } hs = { ...TRONG(), ...x.d }; ghi('vbhd', { u: tk, d: hs }); if (gop) luu(); congDK(); ve(); choTk.splice(0).forEach(f => f()); }
+  let coMK = true, noiVoi = [];                          // tài khoản có mật khẩu không; đã nối với g (Google), f (Facebook)
   let coDP = true;                                       // tài khoản đã có mật khẩu dự phòng chưa
   /* trang Đối kháng ghi kết quả vào hàng chờ vbdk = [[thắng, online]], về đây thì cộng vào hồ sơ */
   function congDK() { const q = doc('vbdk', []); if (!Array.isArray(q) || !q.length) return; if (tam || (!tk && doc('vbtk', ''))) return; ghi('vbdk', null); let w = 0; for (const x of q) if (x && x[0]) w++; hs.dkt += q.length; hs.dkw += w; tang({ tran: q.length, thang: w }); luu(); }
@@ -66,13 +67,13 @@
     $('#chuoi').textContent = chuoi(); $('#tuan').textContent = '';
     ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'].forEach((x, i) => { const d = lui(t2, -i), l = el('li', (hs.ngay.includes(d) ? 'co ' : '') + (i === th ? 'nay' : ''), x); l.setAttribute('aria-label', x + (hs.ngay.includes(d) ? ': đã điểm danh' : ': chưa điểm danh')); $('#tuan').append(l); });
     $('#ddanh').disabled = co; $('#ddanh').textContent = co ? 'Hôm nay đã điểm danh' : 'Điểm danh hôm nay';
-    if (!co) $('#ddghi').textContent = ''; $('#tkbtn').textContent = tk || 'Đăng nhập';
+    if (!co) $('#ddghi').textContent = ''; $('#tkbtn').textContent = !tk ? 'Đăng nhập' : coMK ? tk : hs.ten || tk;
     if (!$('#nm').value) $('#nm').value = hs.ten || (tk || '').slice(0, 14);
     if (tk) {
-      $('#tkten').textContent = tk; const L = [['Chuỗi dài nhất', Math.max(hs.ky, chuoi()) + ' ngày'], ['Ngày đã học', hs.ngay.length], ['Từ trả lời đúng', hs.dung + '/' + hs.cau], ['Đấu từ vựng', 'thắng ' + hs.thang + '/' + hs.tran], ['Đối kháng', 'thắng ' + hs.dkw + '/' + hs.dkt], ['Tỉ lệ thắng chung', soTran().p]];
+      const L = [['Chuỗi dài nhất', Math.max(hs.ky, chuoi()) + ' ngày'], ['Ngày đã học', hs.ngay.length], ['Từ trả lời đúng', hs.dung + '/' + hs.cau], ['Đấu từ vựng', 'thắng ' + hs.thang + '/' + hs.tran], ['Đối kháng', 'thắng ' + hs.dkw + '/' + hs.dkt], ['Tỉ lệ thắng chung', soTran().p]];
       $('#tks').textContent = ''; for (const [a, b] of L) { const d = el('div'); d.append(el('dt', '', a), el('dd', '', b)); $('#tks').append(d); }
     }
-    $('#tkf').hidden = !!tk || quen; $('#tkq').hidden = !quen; $('#tki').hidden = !tk || quen; $('#tkdp').hidden = !tk || coDP; $('#tkdoi').hidden = !tk || !coDP; $('#tkbtn').classList.toggle('nhac', !!tk && !coDP);
+    $('#tkf').hidden = !!tk || quen; $('#tkq').hidden = !quen; $('#tki').hidden = !tk || quen; $('#tkdp').hidden = !tk || coDP; $('#tkdoi').hidden = !tk || !coDP || !coMK; $('#tkten').textContent = !tk ? '' : coMK ? tk : hs.ten || tk; veNgoai(); $('#tkbtn').classList.toggle('nhac', !!tk && !coDP);
     if (api.sauVe) { const f = api.sauVe; api.sauVe = null; try { f(); } catch (e) { console.error(e); } finally { api.sauVe = f; } }   // phần Tự học vẽ thêm SAU cùng: nó lỗi thì nhiệm vụ, điểm danh vẫn hiện đủ
   }
   $('#ddanh').onclick = () => diemDanh(false);
@@ -81,7 +82,7 @@
   let moi = false, quen = false;
   const kieuTk = m => { moi = m; $('#tkmoi').hidden = !m; $('#tkp2').required = $('#tkd').required = m; $('#tkquen').hidden = m; $('#tkt').textContent = $('#tkgui').textContent = m ? 'Tạo tài khoản' : 'Đăng nhập'; $('#tkp').autocomplete = m ? 'new-password' : 'current-password'; $('#tkl').textContent = ''; $('#tkg').textContent = m ? 'Tên 3 đến 16 ký tự: chữ không dấu, số, gạch dưới. Hai mật khẩu đều từ 8 ký tự. Mật khẩu dự phòng dùng để lấy lại tài khoản khi quên, nên ghi ra giấy và cất riêng. Chuỗi ngày học trên máy này sẽ được chuyển vào tài khoản.' : ''; document.querySelectorAll('#tkc button').forEach(b => b.setAttribute('aria-pressed', (b.dataset.v === 'moi') === m)); };
   document.querySelectorAll('#tkc button').forEach(b => { b.onclick = () => kieuTk(b.dataset.v === 'moi'); });
-  $('#tkbtn').onclick = () => { quen = false; ve(); $('#hlf').hidden = true; $('#hlb').hidden = false; $('#hlx').textContent = ''; $('#tkxf').hidden = true; $('#dTk').showModal(); };
+  $('#tkbtn').onclick = () => { quen = false; ve(); $('#hlf').hidden = true; $('#hlb').hidden = false; $('#hlx').textContent = ''; $('#tkxf').hidden = true; $('#dTk').showModal(); moNgoai(); };
   // Băm mật khẩu ngay trên máy người chơi, mật khẩu thật không rời khỏi máy
   async function khoa(u, p) {
     const e = new TextEncoder(), k = await crypto.subtle.importKey('raw', e.encode(p.normalize('NFKC')), 'PBKDF2', false, ['deriveBits']);
@@ -102,6 +103,27 @@
       if (moi) { khach = TRONG(); ghi('vbhs', null); } ghi('vbtk', x.tok); for (const i of ['#tkp', '#tkp2', '#tkd']) $(i).value = ''; nhan(x); $('#dTk').close(); nhapKhach();
     });
   };
+  /* ---------- đăng nhập bằng Google, Facebook (máy chủ: dang-nhap.js). Nút chỉ hiện khi web đã gắn khóa ---------- */
+  let cach = null, gsi = null, khNg = ''; const TEN = { g: 'Google', f: 'Facebook' }, loiNg = t => { $(tk ? '#tknl' : '#tkl').textContent = t; };
+  const xongNg = x => { if (!x || !x.ok) { loiNg((x && x.loi) || 'Chưa được, thử lại nhé.'); if (cach) moNgoai(); return; } if (x.noi) { nhan(x); loiNg('Đã nối với ' + TEN[x.noi] + '. Lần sau vào bằng ' + TEN[x.noi] + ' cũng được.'); return; } if (x.moi) { khach = TRONG(); ghi('vbhs', null); } ghi('vbtk', x.tok); quen = false; nhan(x); $('#dTk').close(); nhapKhach(); };
+  const guiKhach = () => (tk ? { noi: 1 } : { khach: { ...khach, ten: $('#nm').value.trim() } });
+  function moNgoai() { S.emit('tk:cach', {}, x => { cach = x && x.ok ? x : null; veNgoai(); }); }
+  function veNgoai() {
+    const o = $('#tkng'), n = $('#tknoi'); if (!o || !n) return; const L = cach ? [cach.google && 'g', cach.fb && 'f'].filter(Boolean) : []; o.hidden = !!tk || quen || !L.length; n.hidden = !tk || !L.length; const O = tk ? n : o, kh = $('#dTk').open && !O.hidden ? [tk, cach.nonce, noiVoi.join('')].join() : ''; if (kh && kh === khNg) return; khNg = kh; o.textContent = n.textContent = ''; if (!kh) return;
+    if (tk) { n.append(el('h3', '', 'Vào nhanh bằng Google, Facebook'), el('p', 'nho', L.every(x => noiVoi.includes(x)) ? 'Đã nối với ' + L.map(x => TEN[x]).join(' và ') + '.' : 'Nối vào tài khoản này để lần sau khỏi gõ mật khẩu. Tiến độ giữ nguyên.')); const e = el('p', 'loi', ''); e.id = 'tknl'; e.setAttribute('role', 'status'); n.append(e); }
+    if (L.includes('g') && !(tk && noiVoi.includes('g'))) { const g = el('div', 'nutgg'); O.append(g); taiGsi().then(() => { if (!g.isConnected || !cach) return; google.accounts.id.initialize({ client_id: cach.google, nonce: cach.nonce, callback: r => S.emit('tk:gg', { the: r.credential, ...guiKhach() }, xongNg) }); google.accounts.id.renderButton(g, { theme: 'filled_black', size: 'large', text: 'continue_with', locale: 'vi', width: Math.min(360, O.clientWidth || 300) }); }, () => { g.append(el('p', 'nho', 'Chưa tải được nút Google. Kiểm tra mạng, hoặc mở web bằng Chrome, Safari.')); }); }
+    if (L.includes('f') && !(tk && noiVoi.includes('f'))) { const b = nut('Tiếp tục với Facebook', false, vaoFb, 'nut nutfb'); O.append(b); } if (!tk) O.append(el('p', 'hoac', 'hoặc dùng tên tài khoản'));
+  }
+  const taiGsi = () => (gsi = gsi || new Promise((ok, loi) => { const s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client'; s.async = true; s.onload = ok; s.onerror = () => { gsi = null; loi(); }; document.head.append(s); }));
+  async function vaoFb() {
+    try { const v = [...crypto.getRandomValues(new Uint8Array(32))].map(x => x.toString(16).padStart(2, '0')).join(''), h = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(v)))].map(x => x.toString(16).padStart(2, '0')).join(''), r = await fetch('/dn/fb', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ h }) }), x = await r.json(); if (!x.url) throw 0; ghi('vbfb', { v, t: Date.now(), noi: tk ? 1 : 0 }); location.href = x.url; } catch (_) { loiNg('Chưa mở được Facebook, thử lại nhé.'); }
+  }
+  /* quay về từ Facebook: đưa mã bí mật đang giữ cho máy chủ để nhận tài khoản */
+  function veTuFb() {
+    const q = new URLSearchParams(location.search).get('dn'); if (!q) return; history.replaceState(null, '', location.pathname); const f = doc('vbfb', null); ghi('vbfb', null); if (q === 'huy') return; const mo9 = t => { $('#dTk').showModal(); moNgoai(); loiNg(t); }; if (q !== 'fb' || !f || Date.now() - f.t > 6e5) return mo9('Đăng nhập Facebook chưa xong, thử lại nhé.');
+    const gui9 = () => S.emit('tk:fb', { v: f.v, ...(f.noi ? { noi: 1 } : { khach: { ...khach, ten: $('#nm').value.trim() } }) }, x => { if (!x || !x.ok) return mo9((x && x.loi) || 'Đăng nhập Facebook chưa xong, thử lại nhé.'); if (x.noi) { $('#dTk').showModal(); moNgoai(); } xongNg(x); });
+    if (f.noi) { let n = 0; const cho = setInterval(() => { if ((tk && !tam) || ++n > 40) { clearInterval(cho); gui9(); } }, 200); } else gui9();
+  }
   /* quên hoặc đổi mật khẩu: nhập mật khẩu dự phòng rồi đặt mật khẩu mới */
   const moQuen = u => { quen = true; ve(); $('#tkqt').textContent = tk ? 'Đổi mật khẩu' : 'Quên mật khẩu'; $('#tkql').textContent = ''; $('#tkqu').value = u || ''; $('#tkqu').readOnly = !!tk; (u ? $('#tkqd') : $('#tkqu')).focus(); };
   $('#tkquen').onclick = () => moQuen($('#tku').value.trim().toLowerCase()); $('#tkdoi').onclick = () => moQuen(tk); $('#tkqve').onclick = () => { quen = false; ve(); };
@@ -129,11 +151,11 @@
   };
   const nhapKhach = () => { if (window.__th) window.__th.hoiGop(); };
   $('#tkra').onclick = () => { S.emit('tk:ra', { tok: doc('vbtk', '') }, () => { }); het(); $('#dTk').close(); };
-  $('#tkxoa').onclick = () => { $('#tkxf').hidden = false; $('#tkxp').focus(); };
-  $('#tkxf').onsubmit = async e => { e.preventDefault(); const k = await khoa(tk, $('#tkxp').value); S.emit('tk:xoa', { k }, x => { $('#tkxp').value = ''; if (x && x.ok) { het(); $('#dTk').close(); } else $('#tkxl').textContent = (x && x.loi) || 'Chưa xóa được, thử lại nhé.'; }); };
+  $('#tkxoa').onclick = () => { $('#tkxf').hidden = false; $('#tkxf label').textContent = coMK ? 'Nhập mật khẩu để xóa hẳn tài khoản' : 'Gõ chữ XOA để xóa hẳn tài khoản'; $('#tkxp').type = coMK ? 'password' : 'text'; $('#tkxp').focus(); };
+  $('#tkxf').onsubmit = async e => { e.preventDefault(); const g = $('#tkxp').value, y = coMK ? { k: await khoa(tk, g) } : { xn: g.trim().toUpperCase().replace('Ó', 'O') }; S.emit('tk:xoa', y, x => { $('#tkxp').value = ''; if (x && x.ok) { het(); $('#dTk').close(); } else $('#tkxl').textContent = (x && x.loi) || 'Chưa xóa được, thử lại nhé.'; }); };
   const tiep = () => { const t = doc('vbtk', ''); if (t) S.emit('tk:tiep', { tok: t }, x => { if (x && x.ok) nhan(x); else if (x && x.het) het(); }); };
   addEventListener('visibilitychange', () => { if (!document.hidden && tk && !room && !document.body.classList.contains('danglam') && S.connected) tiep(); });   // vừa học ở máy khác: mở lại trang là lấy tiến độ mới
-  S.on('connect', tiep); if (S.connected) tiep(); congDK(); kieuTk(false); addEventListener('pageshow', () => { congDK(); ve(); });
+  S.on('connect', tiep); S.on('connect', () => { if ($('#dTk').open) moNgoai(); }); if (S.connected) tiep(); congDK(); kieuTk(false); setTimeout(veTuFb, 0); addEventListener('pageshow', () => { congDK(); ve(); });
 
   /* ---------- chọn cấp độ, bài học ---------- */
   let KHO = doc('vbkho', null); const NG = { en: 'Tiếng Anh', zh: 'Tiếng Trung', ja: 'Tiếng Nhật', '': 'Bộ riêng' };

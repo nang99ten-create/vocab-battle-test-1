@@ -7,6 +7,8 @@
 import { makeGame } from '../game.js';
 import { makeDau } from '../dau-phong.js';
 import { makeTaiKhoan } from '../tai-khoan.js';
+import { makeVideo } from '../hoc-video.js';
+import { duong } from '../dang-nhap.js';
 import { hoiAI } from './hoi-ai.js';
 import VOCAB, { HOC } from './vocab-data.js';
 
@@ -18,6 +20,7 @@ export default {
     const u = new URL(req.url);
     if (u.pathname === '/ws') return env.GAME.get(env.GAME.idFromName('main')).fetch(req);
     if (u.pathname === '/hoi-ai') return hoiAI(req, env);
+    if (u.pathname.startsWith('/dn/')) return duong(req, env, async (h, id, ten) => { await env.GAME.get(env.GAME.idFromName('main')).fetch('https://trong/fb', { method: 'POST', body: JSON.stringify({ h, id, ten }) }); });
     return env.ASSETS.fetch(req);
   }
 };
@@ -30,6 +33,9 @@ function khoSql(sql) {
   sql.exec('CREATE TABLE IF NOT EXISTS xh (u TEXT NOT NULL, k TEXT NOT NULL, w TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (u, k))');   // xếp hạng tuần: số từ mới mỗi cấp độ
   sql.exec('CREATE TABLE IF NOT EXISTS nhom (u TEXT PRIMARY KEY, ma TEXT NOT NULL)');
   sql.exec('CREATE TABLE IF NOT EXISTS phong (ma TEXT PRIMARY KEY, r TEXT NOT NULL, t INTEGER NOT NULL)');   // bản sao phòng đấu đang chơi, để cập nhật máy chủ không làm mất trận
+  sql.exec('CREATE TABLE IF NOT EXISTS lk (k TEXT PRIMARY KEY, u TEXT NOT NULL)');                       // Google, Facebook nối với tài khoản nào
+  sql.exec('CREATE TABLE IF NOT EXISTS video (id TEXT NOT NULL, l TEXT NOT NULL, ten TEXT, kenh TEXT, phut INTEGER, t INTEGER, r TEXT NOT NULL, PRIMARY KEY (id, l))');   // phụ đề song ngữ, xem hoc-video.js
+  sql.exec('CREATE TABLE IF NOT EXISTS vluot (u TEXT NOT NULL, d TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (u, d))');
   const mot = (q, ...a) => sql.exec(q, ...a).toArray()[0] || null;
   return {
     lay: u => { const x = mot('SELECT r FROM tk WHERE u = ?', u); return x && JSON.parse(x.r); },
@@ -47,12 +53,21 @@ function khoSql(sql) {
     nhomDs: ma => sql.exec('SELECT u FROM nhom WHERE ma = ? LIMIT 40', ma).toArray().map(x => x.u),
     nhomVao: (ma, u) => { sql.exec('INSERT OR REPLACE INTO nhom (u, ma) VALUES (?, ?)', u, ma); },
     nhomRoi: u => { sql.exec('DELETE FROM nhom WHERE u = ?', u); },
+    lkLay: k => (mot('SELECT u FROM lk WHERE k = ?', k) || {}).u || '',
+    lkGhi: (k, u) => { sql.exec('INSERT OR REPLACE INTO lk (k, u) VALUES (?, ?)', k, u); },
+    lkCua: u => sql.exec('SELECT k FROM lk WHERE u = ?', u).toArray().map(x => x.k[0]),
+    vdDoc: (id, l) => { const x = mot('SELECT r FROM video WHERE id = ? AND l = ?', id, l); return x && JSON.parse(x.r); },
+    vdGhi: (id, l, r) => { sql.exec('INSERT OR REPLACE INTO video (id, l, ten, kenh, phut, t, r) VALUES (?, ?, ?, ?, ?, ?, ?)', id, l, r.ten, r.kenh, Math.max(1, Math.round((r.c.length ? r.c[r.c.length - 1][1] : 0) / 60)), r.t, JSON.stringify(r)); },
+    vdDs: (l, rieng, n) => sql.exec('SELECT id, ten, kenh, phut FROM video WHERE l = ? OR l = ? ORDER BY t DESC LIMIT ?', l, rieng || l, n).toArray(),
+    vdLuot: (u, d) => (mot('SELECT n FROM vluot WHERE u = ? AND d = ?', u, d) || {}).n || 0,
+    vdCong: (u, d) => { sql.exec('DELETE FROM vluot WHERE d < ?', d); sql.exec('INSERT INTO vluot (u, d, n) VALUES (?, ?, 1) ON CONFLICT (u, d) DO UPDATE SET n = n + 1', u, d); },
+    vdNgay: d => (mot('SELECT SUM(n) AS n FROM vluot WHERE d = ?', d) || {}).n || 0,
     phong: {
       ghi: (ma, r) => { sql.exec('INSERT OR REPLACE INTO phong (ma, r, t) VALUES (?, ?, ?)', ma, r, Date.now()); },
       doc: ma => { const x = mot('SELECT r, t FROM phong WHERE ma = ?', ma); return x && Date.now() - x.t < 120000 ? x.r : null; },   // quá 2 phút thì coi như trận đã bỏ
       xoa: ma => { sql.exec('DELETE FROM phong WHERE ma = ? OR t < ?', ma, Date.now() - 864e5); }
     },
-    xoa: u => { sql.exec('DELETE FROM xh WHERE u = ?', u); sql.exec('DELETE FROM nhom WHERE u = ?', u); sql.exec('DELETE FROM tk WHERE u = ?', u); sql.exec('DELETE FROM hoc WHERE u = ?', u); sql.exec('DELETE FROM phien WHERE u = ?', u); }
+    xoa: u => { sql.exec('DELETE FROM lk WHERE u = ?', u); sql.exec('DELETE FROM video WHERE l IN (?, ?, ?)', 'ja~' + u, 'zh~' + u, 'en~' + u); sql.exec('DELETE FROM xh WHERE u = ?', u); sql.exec('DELETE FROM nhom WHERE u = ?', u); sql.exec('DELETE FROM tk WHERE u = ?', u); sql.exec('DELETE FROM hoc WHERE u = ?', u); sql.exec('DELETE FROM phien WHERE u = ?', u); }
   };
 }
 
@@ -75,11 +90,13 @@ export class Game {
     const kho = khoSql(state.storage.sql);
     this.game = makeGame(this.io, () => VOCAB, MAX_CHARS, HOC, kho.phong);
     this.dau = makeDau(this.io);
-    this.tk = makeTaiKhoan(kho);
+    this.tk = makeTaiKhoan(kho, env);
+    this.vd = makeVideo(kho, env);
     this.timer = null;
   }
 
   async fetch(req) {
+    if (new URL(req.url).pathname === '/fb' && req.method === 'POST') { const d = await req.json(); this.tk.fbXong(d.h, d.id, d.ten); return new Response('ok'); }   // chỉ worker gọi được: từ ngoài vào chỉ có /ws
     if (req.headers.get('Upgrade') !== 'websocket') return new Response('Cần WebSocket', { status: 426 });
     const pair = new WebSocketPair(), client = pair[0], ws = pair[1];
     ws.accept();
@@ -99,7 +116,7 @@ export class Game {
     };
     s.rooms.add(id);
     this.socks.set(id, s);
-    this.game.onConnection(s); this.dau.onConnection(s); this.tk.onConnection(s);
+    this.game.onConnection(s); this.dau.onConnection(s); this.tk.onConnection(s); this.vd.onConnection(s);
     this.send(s, JSON.stringify({ e: '__id', d: id }));
     ws.addEventListener('message', ev => {
       let m;

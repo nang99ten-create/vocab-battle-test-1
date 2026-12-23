@@ -132,6 +132,7 @@
    * viec: việc phải làm để kịp tiến độ. them: việc thêm khi đã xong hết (học vượt). Mỗi việc: { k, xong, khoa, a: đã làm, n: tổng, phut: cả việc, con: còn lại }.
    *   pa  bảng chữ, phát âm (người mới)      on  ôn mục cũ tới hạn, tối đa TOI_ON mục     moi  bài mới (bu: bài học bù)      bt  bài tập của bài đó
    *   kt  kiểm tra sau mỗi 3 bài              ht, tr  hội thoại, bài đọc                    boss  đánh trùm khi sổ lỗi nhiều    on2  ôn lại mục vừa học, sau 10 phút
+   *   vd  ôn từ đã lưu khi xem video (public/tu-video.js), chỉ có khi có từ tới hạn
    *   de, thi  đề ôn tập, thi thử (học hết cấp)                                             tc  trò chuyện     them  mời học bài tiếp theo
    * Xếp lịch theo nhóm 3 bài: ngày 1 hội thoại và đánh trùm, ngày 2 bài đọc, ngày 3 kiểm tra (không thêm việc khác). Chậm thì mỗi ngày bù thêm 1 lượt bài, không dồn hết vào một hôm. */
   const TOI_ON = 100, GIAY = { t: 40, g: 110, c: 60, on: 8 }, PHUT = { ht: 4, tr: 4, tc: 5, boss: 4, pa: 5, kt: 5, de: 15, thi: 40 };
@@ -148,6 +149,7 @@
     const nhom = l => [...new Set(l.het.filter(j => j % KHOI === KHOI - 1 || j === len - 1).map(j => Math.floor(j / KHOI)))], daXep = new Set(luot.flatMap(nhom));
     const thi = (L, n, x) => lam(L, 'kt', { nhom: n, xong: quaKT(s, n), ...x }), xepLuot = (L, l, j) => { const truoc = L.some(v => !v.xong && ['moi', 'bt', 'kt'].includes(v.k)); lam(L, 'moi', { b: l.b, bu: j > 0 && j < can, a: l.a, n: l.ds.length, dem: ['t', 'g', 'c'].map(c => l.ds.filter(k => k[0] === c).length), xong: l.xong, khoa: !!l.cho && truoc, cho: l.cho, phut: giay(l.ds) }); if (l.het.length) lam(L, 'bt', { b: l.het, xong: l.het.every(x => (s.bt || {})[x] != null), khoa: !l.xong, phut: l.het.reduce((a, x) => { const n = B[x].w.length; return a + (9 + Math.min(9, n) + Math.min(6, n)) * 16 / 60; }, 0) }); for (const n of nhom(l)) thi(L, n, { khoa: th !== n && !quaKT(s, n) }); };
     if (o.pa > 0 || w.pa || w.nt) { const a = Math.max(w.pa || 0, w.nt || 0), n = Math.min(2, a + (o.pa || 0)); if (n) lam(viec, 'pa', { a: Math.min(a, n), n, xong: a >= n, phut: n * PHUT.pa }); }
+    if (o.vd && o.vd.con + o.vd.da) { const n = Math.min(30, o.vd.con + o.vd.da); lam(viec, 'vd', { a: Math.min(n, o.vd.da), n, xong: !o.vd.con || o.vd.da >= n, phut: n * GIAY.on / 60 }); }
     const han = denHan(s, phut), cu = han.filter(k => ngayVN(s.m[k][2]) < d).length, nOn = Math.min(TOI_ON, nk.o + cu); if (nOn) lam(viec, 'on', { a: Math.min(nk.o, nOn), n: nOn, du: cu, xong: nk.o >= nOn, phut: nOn * GIAY.on / 60 });
     for (const n of new Set([...nk.kt, ...(th >= 0 ? [th] : [])])) if (!daXep.has(n) && (!luot.length || n * KHOI < Math.min(...luot.map(l => l.b[0] || 0), len))) thi(viec, n, {});       // còn nợ bài kiểm tra từ hôm trước
     const chinh = luot.slice(0, can), phu = luot.slice(can), L0 = chinh[0]; chinh.forEach((l, j) => xepLuot(viec, l, j));
