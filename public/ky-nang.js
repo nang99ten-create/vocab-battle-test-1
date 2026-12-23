@@ -83,6 +83,7 @@ window.KyNang = (function () {
     nhom('Nghe và nói', 'Nên có tai nghe và micro.');
     muc('Nói theo', 'Nghe mẫu, nói lại, máy chỉ ra từ nào chưa rõ.', 'Luyện', () => luyenCau('p'));
     muc('Hội thoại', 'Nghe đoạn ngắn, trả lời câu hỏi, rồi nhập vai.', 'Chọn bài', dsHoi, 'Đã làm ' + ht + '/8 bài');
+    muc('Trò chuyện với Tiểu Khô Lâu', 'Nhập vai gọi món, hỏi đường, phỏng vấn. Tiểu Khô Lâu sửa lỗi từng câu.', 'Chọn cảnh', () => window.TroChuyen.ds());
     nhom('Đọc', 'Chạm vào từ chưa biết để xem nghĩa.');
     muc('Truyện ngắn', 'Truyện riêng của các chiến binh trong game, mỗi truyện 2 phút.', 'Chọn truyện', dsTruyen, 'Đã đọc ' + Object.keys(D[l + '-tr'] || {}).length + '/4 truyện');
   }

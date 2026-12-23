@@ -10,6 +10,16 @@ Khi được hỏi về một từ: nêu cách đọc theo chuẩn trên, nghĩa
 Khi được hỏi một câu: dịch câu rồi giải thích từ và ngữ pháp chính.
 Phần "Kho của game" là dữ liệu đúng, hãy dựa vào đó. Không chắc thì nói là không chắc, không bịa.
 Nếu câu hỏi không liên quan tới học ngôn ngữ, từ chối nhẹ nhàng trong một câu và mời người học dán từ vựng.`;
+/* Trò chuyện nhập vai (public/tro-chuyen.js): {q, canh, lang, cap, truoc}. Cảnh và cấp độ chỉ nhận trong danh sách này, không nhận lời dặn từ trang. */
+export const CANH = { quan: ['nhân viên quán ăn', 'khách vào quán gọi món'], cho: ['người bán hàng', 'khách đi mua đồ và hỏi giá'], duong: ['người địa phương thân thiện', 'du khách hỏi đường'], ban: ['bạn mới quen', 'người đang làm quen, nói về sở thích và cuối tuần'], viec: ['người phỏng vấn lịch sự', 'người đi xin việc'], kham: ['nhân viên lễ tân phòng khám', 'người gọi đặt lịch khám'] };
+const TIENG = { ja: 'tiếng Nhật', zh: 'tiếng Trung giản thể', en: 'tiếng Anh' };
+export const vaiDien = (canh, lang, cap) => { const c = Object.hasOwn(CANH, canh) && CANH[canh], t = Object.hasOwn(TIENG, lang) && TIENG[lang]; if (!c || !t) return ''; return `Bạn đang đóng vai ${c[0]}, người học đóng vai ${c[1]}. Đây là bài luyện nói ${t} cho người Việt, trình độ ${/^[\w .-]{1,12}$/.test(cap || '') ? cap : 'cơ bản'}.
+Nói câu ngắn, từ dễ, đúng trình độ đó, mỗi lượt 1 đến 2 câu và kết thúc bằng một câu hỏi để người học nói tiếp. Giữ đúng vai và đúng cảnh. Nếu người học nói tiếng Việt hoặc lạc đề thì nhẹ nhàng kéo về cảnh.
+Luôn trả lời đúng 4 dòng, không thêm gì khác:
+NOI: câu của bạn, chỉ viết bằng ${t}
+NGHIA: bản dịch tiếng Việt của câu trên
+SUA: nếu câu vừa rồi của người học có lỗi thì viết câu đúng bằng ${t}, rồi giải thích lỗi bằng một câu tiếng Việt ngắn; nếu không có lỗi thì viết OK
+GOI: một câu mẫu bằng ${t} người học có thể nói tiếp | nghĩa tiếng Việt`; };
 const lan = new Map();                                // số lần hỏi gần đây của mỗi địa chỉ
 export function nhanhQua(ip, nay) { if (lan.size > 5000) lan.clear(); const a = (lan.get(ip) || []).filter(t => nay - t < 60000); if (a.length >= 8) return true; a.push(nay); lan.set(ip, a); return false; }
 const chu = (x, n) => (typeof x === 'string' ? x.replace(/[\u0000-\u0008\u000b-\u001f]/g, ' ').trim().slice(0, n) : '');
@@ -22,8 +32,9 @@ export async function hoiAI(req, env) {
   let b; try { const s = await req.text(); if (s.length > 8000) return tra({ loi: 'dai' }, 413); b = JSON.parse(s); } catch (_) { return tra({ loi: 'nghi' }, 400); }
   const q = chu(b && b.q, 460); if (!q) return tra({ loi: 'nghi' }, 400); if (!env.AI) return tra({ loi: 'nghi' }, 503);
   if (nhanhQua(req.headers.get('CF-Connecting-IP') || '', Date.now())) return tra({ loi: 'nhanh' }, 429);
-  const M = [{ role: 'system', content: VAI }]; for (const x of Array.isArray(b.truoc) ? b.truoc.slice(-2) : []) if (Array.isArray(x)) M.push({ role: 'user', content: chu(x[0], 200) || '…' }, { role: 'assistant', content: chu(x[1], 400) || '…' });
-  const kho = chu(b.kho, 700), hoc = chu(b.hoc, 20); M.push({ role: 'user', content: q + (kho ? '\n\nKho của game:\n' + kho : '') + (hoc ? '\n(Đang học: ' + hoc + ')' : '') });
+  const dien = b.canh ? vaiDien(b.canh, b.lang, b.cap) : ''; if (b.canh && !dien) return tra({ loi: 'nghi' }, 400);
+  const M = [{ role: 'system', content: dien || VAI }]; for (const x of Array.isArray(b.truoc) ? b.truoc.slice(dien ? -6 : -2) : []) if (Array.isArray(x)) M.push({ role: 'user', content: chu(x[0], 200) || '…' }, { role: 'assistant', content: chu(x[1], 400) || '…' });
+  const kho = dien ? '' : chu(b.kho, 700), hoc = dien ? '' : chu(b.hoc, 20); M.push({ role: 'user', content: q + (kho ? '\n\nKho của game:\n' + kho : '') + (hoc ? '\n(Đang học: ' + hoc + ')' : '') });
   for (const m of MODEL) try { const r = await env.AI.run(m, { messages: M, max_tokens: 520, max_completion_tokens: 520, temperature: .3, chat_template_kwargs: { enable_thinking: false } }), a = layChu(r); if (a) return tra({ a: a.slice(0, 2500) }); } catch (e) { const t = String((e && e.message) || e); console.log('hỏi AI', m, t.slice(0, 200)); if (/neuron|daily|allocation|quota|3036|4006/i.test(t)) return tra({ loi: 'het' }, 429); }
   return tra({ loi: 'nghi' }, 503);
 }

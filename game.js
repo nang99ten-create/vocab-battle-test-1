@@ -22,7 +22,7 @@ const R={},rnd=a=>a[Math.floor(Math.random()*a.length)];
 const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const clamp=(v,a,b,d)=>Math.max(a,Math.min(b,Math.round(+v)||d));
 function bc(r){const files=Object.fromEntries(Object.entries(VOC).map(([k,v])=>[k,v.length]));
-  r.p.forEach((p,i)=>io.to(p.id).emit('room',{code:r.code,cfg:r.cfg,files,pool:pool(r).length,state:r.state,me:i,rules:{comboAt:COMBO_AT},players:r.p.map(x=>({name:x.name,hp:x.hp,ch:x.ch,lv:x.lv,sk:x.sk,cs:x.cs,bot:!!x.bot}))}))}
+  r.p.forEach((p,i)=>io.to(p.id).emit('room',{code:r.code,cfg:r.cfg,files,pool:pool(r).length,state:r.state,trum:r.trum!=null,me:i,rules:{comboAt:COMBO_AT},players:r.p.map(x=>({name:x.name,hp:x.hp,ch:x.ch,lv:x.lv,sk:x.sk,cs:x.cs,bot:!!x.bot}))}))}
 // Từ của trận: {w: từ, r: cách đọc, m: nghĩa, s: chữ để máy đọc, lang}
 function pool(r){const c=r.cfg;
   if(c.loai==='np')return HOC.np(c.set)[c.les[0]].flatMap(g=>g.c.flatMap(()=>[0,0])); // ngữ pháp: chỉ cần số câu
@@ -57,10 +57,10 @@ function next(r){r.idx++;r.ans=[null,null];r.t0=Date.now();const q=r.Q[r.idx];
   clearTimeout(r.t);r.t=setTimeout(()=>resolve(r),giay(r)*1000+1000);may(r)}
 // MÁY: sức trung bình. Đúng khoảng 72%; bạn đang dẫn xa thì máy tập trung hơn, đang thua xa thì máy hay sai hơn.
 function may(r){clearTimeout(r.bt);const b=r.p.findIndex(x=>x.bot);if(b<0)return;const q=r.Q[r.idx],c=r.cfg,lech=(r.p[1-b].hp-r.p[b].hp)/c.hp;
-  const gioi=Math.max(.55,Math.min(.85,.72+lech*.35)),ok=Math.random()<gioi,nn=Math.random()+Math.random();
+  const T=r.trum!=null,gioi=Math.max(T?.65:.55,Math.min(T?.92:.85,(T?.8:.72)+lech*.35)),ok=Math.random()<gioi,nn=Math.random()+Math.random();
   const lau=c.kieu==='type'?4.2+Math.min(5,(q.r||q.w).length*.28)+nn*2.4+(q.lang==='en'?0:2):c.kieu==='listen'?3+nn*2.2:c.loai==='np'?5+nn*3.5:2.4+nn*2.1;
   r.bt=setTimeout(()=>{if(R[r.code]!==r||r.state!=='play'||r.busy||r.ans[b]!==null)return;
-    r.ans[b]={at:Date.now(),t:q.w,k:ok?q.c:(q.c+1+Math.floor(Math.random()*3))%4};io.to(r.code).emit('got');if(r.ans[0]!==null&&r.ans[1]!==null)resolve(r)},Math.min(c.secs*.9,lau)*1000)}
+    r.ans[b]={at:Date.now(),t:q.w,k:ok?q.c:(q.c+1+Math.floor(Math.random()*3))%4};io.to(r.code).emit('got');if(r.ans[0]!==null&&r.ans[1]!==null)resolve(r)},Math.min(c.secs*.9,T?lau*.85:lau)*1000)}
 function resolve(r){if(r.state!=='play'||r.busy)return;r.busy=true;clearTimeout(r.t);clearTimeout(r.bt);
   const q=r.Q[r.idx],np=r.cfg.loai==='np',het=r.idx+1>=r.Q.length,T=giay(r)*1000,mn=r.ans.map(a=>!!a&&a.k===q.c),sp=r.cfg.kieu==='type'?r.ans.map(a=>!!a&&V.dung(q,a.t)):mn,ok=[sp[0]&&mn[0],sp[1]&&mn[1]];
   // vì sao sai: saigo = gõ sai, chuago = hết giờ chưa gõ xong, saichon = chọn sai nghĩa, chuachon = hết giờ chưa kịp chọn
@@ -84,7 +84,7 @@ function resolve(r){if(r.state!=='play'||r.busy)return;r.busy=true;clearTimeout(
 function finish(r){r.state='end';const [a,b]=[r.p[0].hp,r.p[1].hp];
   const w=a===b?-1:a>b?0:1;io.to(r.code).emit('end',{w,wid:w<0?null:r.p[w].id,hp:[a,b]});bc(r)}
 function join(s,r,name,tok){s.join(r.code);s.rc=r.code;r.p.push({id:s.id,tok:String(tok||'').slice(0,40),name:String(name||'Chiến binh').slice(0,14),hp:r.cfg.hp,ch:r.p.length%MAX_CHARS,lv:1,sk:0,cs:0});bc(r)}
-const doiMay=r=>r.p.forEach(x=>{if(x.bot)do x.ch=Math.floor(Math.random()*r.nch);while(r.nch>1&&x.ch===r.p[0].ch)}); // máy đổi nhân vật mỗi trận
+const doiMay=r=>r.p.forEach(x=>{if(x.bot&&r.trum!=null)x.ch=r.trum;else if(x.bot)do x.ch=Math.floor(Math.random()*r.nch);while(r.nch>1&&x.ch===r.p[0].ch)}); // máy đổi nhân vật mỗi trận
 const onConnection=s=>{
   s.on('kho',(d,cb)=>{if(typeof cb==='function')cb(HOC.mucLuc())}); // danh sách cấp độ và bài học
   // chiêu đang diễn dài hơn thời gian chờ mặc định: máy người chơi xin thêm, mỗi câu một lần, tối đa 2 giây
@@ -94,11 +94,12 @@ const onConnection=s=>{
   s.on('on:de',(d,cb)=>{if(typeof cb!=='function')return;const k=String(d&&d.set),i=d&&d.de|0,q=HOC.co(k)&&HOC.deOn(k,i);cb(q?{q}:{loi:1})});
   s.on('on:cham',(d,cb)=>{if(typeof cb!=='function'||!d)return;const k=String(d.set),D=HOC.co(k)&&HOC.on(k)[d.de|0],x=D&&D[d.i|0];if(!x)return cb({loi:1});
     const lang=k.slice(0,2),q={w:V.cauTron(x.f,lang),f:lang==='en'?'':x.f,m:x.m};const kq=d.t===undefined?{ok:d.m===x.m}:V.chamCau(lang,x.f,d.t);cb(kq.bp?kq:{...q,...kq})});
-  s.on('create',({name,tok,may:m,nch}={})=>{VOC=parse(loadFiles());const files=Object.keys(VOC);
+  s.on('create',({name,tok,may:m,nch,trum}={})=>{VOC=parse(loadFiles());const files=Object.keys(VOC);
     if(!files.length&&!HOC.mucLuc().length)return s.emit('err','Chưa có file từ vựng nào trong thư mục data/');
     const code=Math.random().toString(36).slice(2,7);
     R[code]={code,p:[],state:'lobby',idx:-1,cfg:{n:20,secs:20,hp:100,dmg:1,map:'thien',dir:'vi',file:files[0]||'',loai:'tv',set:HOC.co('en-t1')?'en-t1':'',les:[0],kieu:'read',doc:'both'}};
-    if(m){const r=R[code];r.solo=true;r.nch=clamp(nch,1,MAX_CHARS,2);join(s,r,name,tok);r.p.push({id:'may-'+code,bot:true,name:'Máy',hp:r.cfg.hp,ch:1,lv:1,sk:0,cs:0});doiMay(r);return bc(r)}
+    if(m){const r=R[code];r.solo=true;r.nch=clamp(nch,1,MAX_CHARS,2);if(Number.isInteger(trum)&&trum>=0&&trum<r.nch)r.trum=trum; // đấu trùm cuối tuần: nhân vật cố định, đánh giỏi và nhanh hơn
+      join(s,r,name,tok);r.p.push({id:'may-'+code,bot:true,name:r.trum!=null?'Trùm':'Máy',hp:r.cfg.hp,ch:1,lv:1,sk:0,cs:0});doiMay(r);return bc(r)}
     join(s,R[code],name,tok)});
   s.on('join',({code,name,tok}={})=>{const r=R[String(code).toLowerCase()];
     if(!r)return s.emit('err','Phòng không tồn tại hoặc đã đóng.');
