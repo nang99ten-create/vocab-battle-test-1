@@ -55,7 +55,7 @@
   const DAT = .9;
   function vuot(s, e, t) {
     const L = e.ds.filter(k => !s.m[k]); if (!L.length) return false; L.forEach((k, i) => { s.m[k] = [4, t + 4320 + ((e.i || 0) + i) % 27 * 1440, t, (s.kn && s.kn[k]) || {}]; if (s.kn) delete s.kn[k]; delete s.cu[k]; });
-    if (s.kh && DS(s.kh).length && DS(s.kh).every(k => s.m[k])) s.kh = null; return true;           // bài hôm nay nằm trong phần vừa vượt: bốc bài mới
+    const W = s.kh ? DS(s.kh).filter(k => k[0] === 't') : [], V = new Set(L); if (W.some(k => V.has(k)) && W.every(k => s.m[k])) s.kh = null; return true;           // từ của hôm nay nằm trong phần vừa vượt: bốc bài mới
   }
   function tl(s, e, t, d) {
     const k = e.m, dung = e.d && !e.g, X = s.m[k];

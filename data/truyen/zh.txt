@@ -1,0 +1,48 @@
+# 1|Con mèo của Nyxaria|Nyxaria trông đáng sợ, nhưng có một bí mật nhỏ.
+N|大家[dàjiā] 都[dōu] 怕[pà] 她[tā] 。|Mọi người đều sợ cô ấy.
+N|她[tā] 不[bù] 爱[ài] 说话[shuōhuà] ， 也[yě] 不[bù] 爱[ài] 笑[xiào] 。|Cô không thích nói chuyện, cũng không thích cười.
+N|一[yì] 天[tiān] 晚上[wǎnshang] ， 天气[tiānqì] 很[hěn] 冷[lěng] 。|Một buổi tối, trời rất lạnh.
+N|她[tā] 在[zài] 门口[ménkǒu] 看见[kànjiàn] 一[yì] 只[zhī] 小[xiǎo] 猫[māo] 。|Cô thấy một con mèo nhỏ ở trước cửa.
+N|小[xiǎo] 猫[māo] 没有[méiyǒu] 家[jiā] 。|Con mèo nhỏ không có nhà.
+N|她[tā] 给[gěi] 小[xiǎo] 猫[māo] 吃[chī] 东西[dōngxi] ， 喝[hē] 水[shuǐ] 。|Cô cho mèo con ăn và uống nước.
+N|小[xiǎo] 猫[māo] 在[zài] 她[tā] 的[de] 床[chuáng] 上[shang] 睡觉[shuìjiào] 了[le] 。|Mèo con ngủ trên giường của cô.
+N|她[tā] 看着[kànzhe] 小[xiǎo] 猫[māo] ， 笑[xiào] 了[le] 。|Cô nhìn con mèo rồi mỉm cười.
+?|Cô gặp con mèo ở đâu?|Trước cửa|Trong trường|Ở chợ
+?|Buổi tối hôm đó thời tiết thế nào?|Rất lạnh|Rất nóng|Có mưa to
+?|Cuối truyện cô làm gì?|Mỉm cười|Khóc|Đuổi con mèo đi
+# 1|Cốc trà cuối cùng|Quán trà sắp đóng cửa thì có một ông khách lạ bước vào.
+N|晚上[wǎnshang] 九[jiǔ] 点[diǎn] ， 茶[chá] 店[diàn] 里[li] 没有[méiyǒu] 人[rén] 了[le] 。|Chín giờ tối, trong quán trà không còn ai.
+N|一[yí] 个[gè] 老人[lǎorén] 来[lái] 了[le] 。|Một ông lão bước vào.
+N|他[tā] 说[shuō] ： “ 我[wǒ] 想[xiǎng] 喝[hē] 一[yì] 杯[bēi] 热[rè] 茶[chá] 。 ”|Ông nói: "Tôi muốn uống một cốc trà nóng."
+N|他[tā] 没有[méiyǒu] 钱[qián] 。|Ông không có tiền.
+N|店[diàn] 里[li] 的[de] 女孩儿[nǚháir] 说[shuō] ： “ 没关系[méiguānxi] ， 请[qǐng] 坐[zuò] 。 ”|Cô gái trong quán nói: "Không sao, mời ông ngồi."
+N|老人[lǎorén] 喝[hē] 了[le] 茶[chá] ， 很[hěn] 高兴[gāoxìng] 。|Ông lão uống trà, rất vui.
+N|第二[dì'èr] 天[tiān] ， 他[tā] 又[yòu] 来[lái] 了[le] 。|Hôm sau ông lại tới.
+N|他[tā] 和[hé] 十[shí] 个[gè] 朋友[péngyou] 一起[yìqǐ] 来[lái] 喝[hē] 茶[chá] 。|Ông cùng mười người bạn tới uống trà.
+?|Ông lão tới quán lúc mấy giờ?|Chín giờ tối|Chín giờ sáng|Mười giờ tối
+?|Vì sao cô gái nói "không sao"?|Vì ông lão không có tiền|Vì ông lão tới trễ|Vì trà bị nguội
+?|Hôm sau ông lão đi cùng ai?|Mười người bạn|Vợ của ông|Cháu gái của ông
+# 2|Vexor đi chạy bộ|Vexor nhanh nhất vùng, nhưng hôm nay lại về cuối.
+N|他[tā] 是[shì] 这里[zhèlǐ] 跑[pǎo] 得[de] 最[zuì] 快[kuài] 的[de] 人[rén] 。|Anh là người chạy nhanh nhất ở đây.
+N|今天[jīntiān] 学校[xuéxiào] 有[yǒu] 一[yí] 个[gè] 跑步[pǎobù] 比赛[bǐsài] 。|Hôm nay trường có cuộc thi chạy.
+N|大家[dàjiā] 都[dōu] 觉得[juéde] 他[tā] 会[huì] 得[dé] 第一[dìyī] 。|Mọi người đều nghĩ anh sẽ về nhất.
+N|可是[kěshì] 在[zài] 路[lù] 上[shang] ， 他[tā] 看见[kànjiàn] 一[yí] 个[gè] 孩子[háizi] 在[zài] 哭[kū] 。|Nhưng trên đường, anh thấy một đứa trẻ đang khóc.
+N|孩子[háizi] 找[zhǎo] 不[bu] 到[dào] 妈妈[māma] 了[le] 。|Đứa trẻ không tìm thấy mẹ.
+N|他[tā] 停[tíng] 下来[xiàlai] ， 帮[bāng] 孩子[háizi] 找[zhǎo] 妈妈[māma] 。|Anh dừng lại, giúp đứa trẻ tìm mẹ.
+N|他[tā] 是[shì] 最后[zuìhòu] 一[yí] 个[gè] 到[dào] 的[de] 。|Anh là người về đích cuối cùng.
+N|但是[dànshì] ， 大家[dàjiā] 都[dōu] 为[wèi] 他[tā] 高兴[gāoxìng] 。|Nhưng mọi người đều vui cho anh.
+?|Mọi người nghĩ anh sẽ thế nào?|Về nhất|Bỏ cuộc|Về cuối
+?|Vì sao đứa trẻ khóc?|Không tìm thấy mẹ|Bị ngã|Thua cuộc thi
+?|Anh về đích thứ mấy?|Cuối cùng|Đầu tiên|Thứ hai
+# 2|Quyển sách không có chữ|Caelor mượn được một quyển sách lạ ở thư viện.
+N|他[tā] 在[zài] 图书馆[túshūguǎn] 借[jiè] 了[le] 一[yì] 本[běn] 旧[jiù] 书[shū] 。|Anh mượn một quyển sách cũ ở thư viện.
+N|回家[huíjiā] 以后[yǐhòu] ， 他[tā] 发现[fāxiàn] 书[shū] 里[li] 没有[méiyǒu] 字[zì] 。|Về nhà, anh phát hiện trong sách không có chữ.
+N|他[tā] 觉得[juéde] 很[hěn] 奇怪[qíguài] 。|Anh thấy rất lạ.
+N|他[tā] 在[zài] 第一[dìyī] 页[yè] 写[xiě] 了[le] 今天[jīntiān] 的[de] 事情[shìqing] 。|Anh viết chuyện hôm nay vào trang đầu.
+N|第二[dì'èr] 天[tiān] ， 书[shū] 里[li] 多[duō] 了[le] 一[yí] 句[jù] 话[huà] 。|Hôm sau, trong sách có thêm một câu.
+N|“ 谢谢[xièxie] 你[nǐ] ， 请[qǐng] 再[zài] 给[gěi] 我[wǒ] 讲[jiǎng] 一[yí] 个[gè] 故事[gùshi] 。 ”|"Cảm ơn bạn, hãy kể cho tôi thêm một câu chuyện."
+N|从[cóng] 那[nà] 天[tiān] 开始[kāishǐ] ， 他[tā] 每天[měitiān] 都[dōu] 写[xiě] 一点儿[yìdiǎnr] 。|Từ hôm đó, ngày nào anh cũng viết một chút.
+N|一[yì] 年[nián] 以后[yǐhòu] ， 他[tā] 写[xiě] 完[wán] 了[le] 一[yì] 本[běn] 书[shū] 。|Một năm sau, anh viết xong một quyển sách.
+?|Quyển sách có gì lạ?|Bên trong không có chữ|Rất nặng|Không mở ra được
+?|Anh viết gì vào trang đầu?|Chuyện hôm nay|Tên của mình|Một bài thơ
+?|Bao lâu sau anh viết xong quyển sách?|Một năm|Một tháng|Một tuần
