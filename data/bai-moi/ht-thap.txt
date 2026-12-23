@@ -1,0 +1,240 @@
+# Rủ đi ăn {mon}|{ban} rủ bạn đi ăn trưa.
+A|Trưa nay bạn ăn gì?|お昼に何を食べますか。|你中午吃什么？|What are you having for lunch?
+B|Mình muốn ăn {mon}.|{mon}を食べたいです。|我想吃{mon}。|I want to eat {mon}.
+A|Gần {noi} có một quán ngon.|{noi}の近くにおいしい店があります。|{noi}附近有一家很好吃的饭店。|There is a good restaurant near {noi}.
+B|Hay quá. Mấy giờ mình đi?|いいですね。何時に行きますか。|太好了。我们几点去？|Great. What time shall we go?
+A|Mười hai giờ nhé. {ban} cũng đi.|十二時に行きましょう。{ban}さんも行きます。|十二点吧。{ban}也去。|Let's go at twelve. {ban} is coming, too.
+B|Được, hẹn gặp ở đó.|はい、店で会いましょう。|好，在那儿见。|OK, see you there.
+?|Người bạn muốn ăn gì?|{mon}|{mon!}|{mon!}
+?|Quán ăn ở gần đâu?|{noi}|{noi!}|{noi!}
+?|Ai cũng đi cùng?|{ban}|{ban!}|{ban!}
+# Tìm {do}|Để quên đồ trong nhà.
+A|Bạn có thấy {do} của mình không?|私の{do}を見ましたか。|你看见我的{do}了吗？|Did you see my {do}?
+B|Không. Nó màu gì?|いいえ。何色ですか。|没有。是什么颜色的？|No. What color is it?
+A|Màu {mau}. Hôm qua mình để {cho}.|{mau}のです。昨日、{cho}に置きました。|{mau}。昨天我放在{cho}了。|It is {mau}. I put it {cho} yesterday.
+B|Bạn xem {cho2} chưa?|{cho2}は見ましたか。|你看{cho2}了吗？|Did you look {cho2}?
+A|Chưa. A, đây rồi!|まだです。あ、ありました！|还没有。啊，在这儿！|Not yet. Oh, here it is!
+B|May quá.|よかったですね。|太好了。|I'm glad you found it.
+?|Bạn ấy tìm gì?|{do}|{do!}|{do!}
+?|Nó màu gì?|{mau}|{mau!}|{mau!}
+?|Cuối cùng nó ở đâu?|{cho2}|{cho}|{cho!}
+# Đi {tp} bằng {xe}|Hỏi về chuyến đi cuối tuần.
+A|Cuối tuần bạn làm gì?|週末は何をしますか。|周末你做什么？|What are you doing this weekend?
+B|Mình đi {tp}.|{tp}へ行きます。|我去{tp}。|I'm going to {tp}.
+A|Bạn đi bằng gì?|何で行きますか。|你怎么去？|How are you getting there?
+B|Mình đi {xe}. Rẻ và tiện.|{xe}で行きます。安くて便利です。|坐{xe}去。又便宜又方便。|By {xe}. It's cheap and easy.
+A|Bạn đi với ai?|だれと行きますか。|你和谁去？|Who are you going with?
+B|Với {nha}. {thu} mình về.|{nha}と行きます。{thu}に帰ります。|和我{nha}去。{thu}回来。|With my {nha}. We'll be back on {thu}.
+?|Bạn ấy đi đâu?|{tp}|{tp!}|{tp!}
+?|Đi bằng gì?|{xe}|{xe!}|{xe!}
+?|Hôm nào về?|{thu}|{thu!}|{thu!}
+# Bị {benh}|Hỏi thăm bạn bị ốm.
+A|Bạn sao thế? Trông bạn mệt quá.|どうしましたか。疲れていますね。|你怎么了？看起来很累。|What's wrong? You look tired.
+B|Mình {benh}.|{benh}んです。|我{benh}。|I have {benh}.
+A|Bị từ khi nào?|いつからですか。|什么时候开始的？|Since when?
+B|Từ sáng nay.|今朝からです。|今天早上开始的。|Since this morning.
+A|Bạn uống thuốc chưa?|薬を飲みましたか。|吃药了吗？|Did you take any medicine?
+B|Rồi. Hôm nay mình ngủ sớm.|はい。今日は早く寝ます。|吃了。今天我早点睡。|Yes. I'll go to bed early today.
+?|Bạn ấy bị sao?|{benh}|{benh!}|{benh!}
+?|Bị từ khi nào?|Sáng nay|Tối qua|Tuần trước
+?|Bạn ấy sẽ làm gì?|Ngủ sớm|Đi bệnh viện|Đi làm
+# Mua {do} màu {mau}|Khách mua đồ ở cửa hàng.
+A|Xin chào, bạn cần gì ạ?|いらっしゃいませ。何をお探しですか。|您好，您想买什么？|Hello, can I help you?
+B|Tôi muốn mua một {do}.|{do}がほしいです。|我想买{do}。|I'm looking for a new {do}.
+A|Cái màu {mau2} này thì sao?|この{mau2}のはどうですか。|这个{mau2}怎么样？|How about this {mau2} one?
+B|Đẹp, nhưng tôi thích màu {mau} hơn.|きれいですが、{mau}のが好きです。|很好看，但是我更喜欢{mau}。|It's nice, but I like {mau} better.
+A|Đây ạ. Giá {tien}.|はい、どうぞ。{tien}です。|给您。{tien}。|Here you are. It's {tien}.
+B|Tôi lấy cái này.|これをください。|我要这个。|I'll take it.
+?|Khách mua gì?|{do}|{do!}|{do!}
+?|Khách chọn màu gì?|{mau}|{mau2}|{mau!}
+?|Giá bao nhiêu?|{tien}|{tien!}|{tien!}
+# Sở thích của {ban}|Hai bạn mới quen nói về sở thích.
+A|{ban} ơi, bạn thích gì?|{ban}さん、趣味は何ですか。|{ban}，你喜欢做什么？|{ban}, what do you like to do?
+B|Mình thích {thich}.|{thich}が好きです。|我喜欢{thich}。|I like {thich}.
+A|Bạn hay làm lúc nào?|いつしますか。|你一般什么时候做？|When do you usually do it?
+B|{thu} nào mình cũng làm, từ {gio}.|毎週{thu}の{gio}からします。|每个{thu}{gio}开始。|Every {thu}, from {gio}.
+A|Mình thì thích {thich2}.|私は{thich2}が好きです。|我喜欢{thich2}。|I like {thich2}.
+B|Lần sau mình cùng làm nhé.|今度、一緒にしましょう。|下次我们一起吧。|Let's do something together next time.
+?|{ban} thích gì?|{thich}|{thich2}|{thich!}
+?|{ban} hay làm vào hôm nào?|{thu}|{thu!}|{thu!}
+?|Bắt đầu từ mấy giờ?|{gio}|{gio!}|{gio!}
+# Nhà {ban} có ai|Hỏi về công việc của người nhà.
+A|{ban} ơi, nhà bạn có mấy người?|{ban}さんの家族は何人ですか。|{ban}，你家有几口人？|{ban}, how many people are in your family?
+B|Bốn người.|四人です。|四口人。|There are four of us.
+A|{nha} bạn làm nghề gì?|{nha~}の仕事は何ですか。|你{nha}做什么工作？|What does your {nha} do?
+B|{nha} mình là {nghe}.|{nha}は{nghe}です。|我{nha}是{nghe}。|My {nha} is {nghe}.
+A|Làm ở đâu vậy?|どこで働いていますか。|在哪儿工作？|Where does that person work?
+B|Ở {tp}. Cuối tuần mới về nhà.|{tp}です。週末に家へ帰ります。|在{tp}。周末才回家。|In {tp}. They come home on weekends.
+?|Nhà {ban} có mấy người?|Bốn|Ba|Năm
+?|{nha} của {ban} làm nghề gì?|{nghe}|{nghe!}|{nghe!}
+?|Người đó làm ở đâu?|{tp}|{tp!}|{tp!}
+# Dự báo thời tiết {tp}|Xem trời trước khi đi.
+A|Mai mình đi {tp}.|明日、{tp}へ行きます。|明天我去{tp}。|I'm going to {tp} tomorrow.
+B|Thời tiết ở đó thế nào?|天気はどうですか。|那儿天气怎么样？|What will the weather be like?
+A|Người ta nói mai {troi}.|明日は{troi}。|听说明天{troi}。|They say {troi}.
+B|Bạn nhớ mang {do} nhé.|{do}を持って行ってください。|别忘了带{do}。|Don't forget to take your {do}.
+A|Ừ. {gio} mình đi rồi.|はい。{gio}に出ます。|好。我{gio}就走。|I won't. I leave at {gio}.
+B|Đi vui nhé.|楽しんでください。|玩得开心！|Have fun!
+?|Ngày mai thời tiết thế nào?|{troi}|{troi!}|{troi!}
+?|Nên mang theo gì?|{do}|{do!}|{do!}
+?|Mấy giờ xuất phát?|{gio}|{gio!}|{gio!}
+# Đường tới {noi}|Người lạ đường hỏi đường.
+A|Xin lỗi, {noi} ở đâu ạ?|すみません、{noi}はどこですか。|请问，{noi}在哪儿？|Excuse me, where is {noi}?
+B|Đi thẳng rồi rẽ trái ở {noi2}.|まっすぐ行って、{noi2}を左に曲がってください。|一直走，到{noi2}往左拐。|Go straight and turn left at {noi2}.
+A|Có xa không ạ?|遠いですか。|远不远？|Is it far?
+B|Không, đi bộ khoảng mười phút.|いいえ、歩いて十分ぐらいです。|不远，走路十分钟左右。|No, about ten minutes on foot.
+A|Có {xe} không ạ?|{xe}もありますか。|有{xe}吗？|Is there a {xe}?
+B|Có, nhưng đi bộ nhanh hơn.|ありますが、歩くほうが早いです。|有，但是走路更快。|Yes, but walking is faster.
+?|Người hỏi muốn đi đâu?|{noi}|{noi2}|{noi!}
+?|Rẽ trái ở đâu?|{noi2}|{noi}|{noi!}
+?|Đi cách nào nhanh hơn?|Đi bộ|{xe}|Đi xe đạp
+# {ban} không tới được|Đổi buổi hẹn.
+A|A lô, {ban} à? Mai bạn đi {noi} không?|もしもし、{ban}さん。明日、{noi}へ行きますか。|喂，{ban}吗？明天你去{noi}吗？|Hello, {ban}? Are you going to {noi} tomorrow?
+B|Xin lỗi, mai mình bận.|すみません、明日は忙しいです。|对不起，明天我很忙。|Sorry, I'm busy tomorrow.
+A|Bạn phải làm gì?|何をしますか。|你要做什么？|What do you have to do?
+B|Mình phải {viec}.|{viec}ます。|我要{viec}。|I have to {viec}.
+A|Vậy {thu} thì sao?|じゃあ、{thu}はどうですか。|那{thu}怎么样？|How about {thu}, then?
+B|{thu} thì được.|{thu}は大丈夫です。|{thu}可以。|{thu} is fine.
+?|Định đi đâu?|{noi}|{noi!}|{noi!}
+?|Vì sao mai {ban} không đi được?|Phải {viec}|Phải {viec!}|Phải {viec!}
+?|Đổi sang hôm nào?|{thu}|{thu!}|{thu!}
+# Gọi {mon} và {uong}|Gọi món ở quán ăn.
+A|Quý khách dùng gì ạ?|ご注文は何ですか。|您吃点儿什么？|What would you like?
+B|Cho tôi {mon}.|{mon}をお願いします。|我要{mon}。|I'd like some {mon}, please.
+A|Quý khách uống gì ạ?|お飲み物は？|喝什么？|Anything to drink?
+B|Cho tôi {uong}.|{uong}をください。|来一杯{uong}。|Some {uong}, please.
+A|Xin lỗi, {uong} hết rồi. {uong2} thì có ạ.|すみません、{uong}はもうありません。{uong2}はあります。|对不起，{uong}没有了。有{uong2}。|Sorry, we're out of {uong}. We have {uong2}.
+B|Vậy cho tôi {uong2}.|じゃあ、{uong2}をお願いします。|那就来{uong2}吧。|Then I'll have {uong2}.
+?|Khách ăn gì?|{mon}|{mon!}|{mon!}
+?|Đồ uống nào đã hết?|{uong}|{uong2}|{uong!}
+?|Cuối cùng khách uống gì?|{uong2}|{uong}|{uong!}
+# Một ngày của {ban}|Hỏi về giờ giấc.
+A|{ban} dậy lúc mấy giờ?|{ban}さんは何時に起きますか。|{ban}，你几点起床？|What time do you get up, {ban}?
+B|Mình dậy lúc sáu giờ rưỡi.|六時半に起きます。|我六点半起床。|I get up at six thirty.
+A|Buổi sáng bạn ăn gì?|朝、何を食べますか。|早上吃什么？|What do you eat in the morning?
+B|Mình ăn {mon} và uống {uong}.|{mon}を食べて、{uong}を飲みます。|我吃{mon}，喝{uong}。|I eat {mon} and drink {uong}.
+A|Buổi tối bạn làm gì?|夜は何をしますか。|晚上你做什么？|What do you do in the evening?
+B|Mình {viec} rồi đi ngủ.|{viec}ます。それから寝ます。|我{viec}，然后睡觉。|I {viec} and then go to bed.
+?|{ban} dậy lúc mấy giờ?|6 giờ rưỡi|7 giờ|5 giờ rưỡi
+?|Buổi sáng {ban} uống gì?|{uong}|{uong!}|{uong!}
+?|Buổi tối {ban} làm gì?|{viec}|{viec!}|{viec!}
+# Quà cho {nha}|Bàn chuyện mua quà sinh nhật.
+A|{thu} là sinh nhật {nha} mình.|{thu}は{nha}の誕生日です。|{thu}是我{nha}的生日。|{thu} is my {nha}'s birthday.
+B|Bạn tặng gì?|何をあげますか。|你送什么？|What are you giving?
+A|Mình muốn tặng một {do}.|{do}をあげたいです。|我想送{do}。|I want to give a {do}.
+B|Người ấy thích màu gì?|何色が好きですか。|喜欢什么颜色？|What color is best?
+A|Màu {mau}.|{mau}色が好きです。|喜欢{mau}。|I think {mau} is best.
+B|Mình cùng đi mua nhé.|一緒に買いに行きましょう。|我们一起去买吧。|Let's go and buy it together.
+?|Sinh nhật của ai?|{nha}|{nha!}|{nha!}
+?|Định tặng gì?|{do}|{do!}|{do!}
+?|Chọn màu gì?|{mau}|{mau!}|{mau!}
+# Bạn mới từ {tp}|Làm quen ở lớp học.
+A|Xin chào. Mình là {ban}.|はじめまして。{ban}です。|你好，我叫{ban}。|Hi, I'm {ban}.
+B|Chào {ban}. Mình là {ban2}. Bạn từ đâu tới?|はじめまして、{ban2}です。どこから来ましたか。|你好，我是{ban2}。你从哪儿来？|Hi, {ban}. I'm {ban2}. Where are you from?
+A|Mình tới từ {tp}.|{tp}から来ました。|我从{tp}来。|I'm from {tp}.
+B|Bạn học ở đây lâu chưa?|ここでどのくらい勉強していますか。|你在这儿学多长时间了？|How long have you studied here?
+A|Mới {bao} thôi.|まだ{bao}です。|才{bao}。|Only {bao}.
+B|Có gì cứ hỏi mình nhé.|何でも聞いてくださいね。|有问题就问我吧。|Ask me anything.
+?|{ban} từ đâu tới?|{tp}|{tp!}|{tp!}
+?|{ban} học ở đây bao lâu rồi?|{bao}|{bao!}|{bao!}
+?|Người còn lại tên gì?|{ban2}|{ban!}|{ban!}
+# Giúp nhau dọn nhà|Chia việc nhà.
+A|Hôm nay có nhiều việc quá.|今日は仕事がたくさんあります。|今天事情很多。|There's so much to do today.
+B|Để mình giúp. Mình làm gì đây?|手伝います。何をしますか。|我来帮你。我做什么？|I'll help. What can I do?
+A|Bạn {viec} được không?|{viec~}ください。|你能{viec}吗？|Could you {viec}?
+B|Được. Còn bạn?|はい。あなたは？|可以。你呢？|Sure. And you?
+A|Mình {viec2}.|私は{viec2}ます。|我{viec2}。|I'll {viec2}.
+B|Xong rồi mình uống {uong} nhé.|終わったら、{uong}を飲みましょう。|做完了一起喝{uong}吧。|Let's have some {uong} after that.
+?|Người bạn sẽ làm gì?|{viec}|{viec2}|{viec!}
+?|Người nhờ sẽ làm gì?|{viec2}|{viec}|{viec!}
+?|Xong việc họ uống gì?|{uong}|{uong!}|{uong!}
+# Ảnh chụp ở {tp}|Xem ảnh chuyến đi.
+A|Đây là ảnh ở đâu vậy?|これはどこの写真ですか。|这是哪儿的照片？|Where is this photo from?
+B|Ở {tp}. Tháng trước mình đi.|{tp}です。先月行きました。|{tp}。我上个月去的。|It's {tp}. I went last month.
+A|Người này là ai?|この人はだれですか。|这个人是谁？|Who is this person?
+B|Là {nha} mình.|{nha}です。|是我{nha}。|That's my {nha}.
+A|Ở đó món gì ngon?|何がおいしかったですか。|那儿什么好吃？|What food was good there?
+B|{mon} ngon lắm.|{mon}がとてもおいしかったです。|{mon}特别好吃。|The {mon} was really good.
+?|Ảnh chụp ở đâu?|{tp}|{tp!}|{tp!}
+?|Người trong ảnh là ai?|{nha}|{nha!}|{nha!}
+?|Món gì ngon?|{mon}|{mon!}|{mon!}
+# Học ngoại ngữ|Hai bạn nói chuyện học tiếng.
+A|Bạn học lúc nào?|いつ勉強しますか。|你什么时候学习？|When do you study?
+B|Ngày nào mình cũng học từ {gio}.|毎日{gio}から勉強します。|我每天{gio}开始学习。|I study every day from {gio}.
+A|Bạn học ở nhà à?|家で勉強しますか。|在家学吗？|Do you study at home?
+B|Không, mình học ở {noi}.|いいえ、{noi}でします。|不，我在{noi}学。|No, I study near {noi}.
+A|Khó nhất là gì?|何が一番難しいですか。|什么最难？|What is the hardest part?
+B|Nghe khó nhất. Nhưng vui lắm.|聞くことが一番難しいです。でも、楽しいです。|听力最难。但是很有意思。|Listening is the hardest. But it's fun.
+?|Bạn ấy học từ mấy giờ?|{gio}|{gio!}|{gio!}
+?|Bạn ấy học ở đâu?|{noi}|{noi!}|Ở nhà
+?|Phần nào khó nhất?|Nghe|Viết|Đọc
+# Trễ hẹn|Bạn tới muộn vì {xe}.
+A|Xin lỗi, mình tới muộn.|遅くなって、すみません。|对不起，我来晚了。|I'm sorry I'm late.
+B|Không sao. Có chuyện gì thế?|大丈夫ですよ。どうしましたか。|没关系。怎么了？|That's OK. What happened?
+A|{xe} mãi không tới.|{xe}がなかなか来ませんでした。|{xe}一直没来。|The {xe} didn't come for a long time.
+B|Phim bắt đầu lúc {gio}. Vẫn còn kịp.|映画は{gio}からです。まだ間に合います。|电影{gio}开始。还来得及。|The movie starts at {gio}. We still have time.
+A|Mình mua {uong} trước nhé?|先に{uong}を買いましょうか。|先买{uong}吧？|Shall we get some {uong} first?
+B|Ừ, mua đi.|はい、買いましょう。|好，买吧。|Yes, let's.
+?|Vì sao tới muộn?|{xe} mãi không tới|{xe!} mãi không tới|Ngủ dậy muộn
+?|Phim bắt đầu lúc mấy giờ?|{gio}|{gio!}|{gio!}
+?|Họ mua gì trước?|{uong}|{uong!}|{uong!}
+# Nghỉ {bao}|Hỏi về kỳ nghỉ.
+A|Kỳ nghỉ của bạn bao lâu?|休みはどのくらいですか。|你的假期有多长？|How long is your vacation?
+B|{bao}.|{bao}です。|{bao}。|It's {bao}.
+A|Bạn đi đâu?|どこへ行きますか。|你去哪儿？|Where are you going?
+B|Mình về {tp} thăm {nha}.|{tp}へ帰って、{nha}に会います。|我回{tp}看我{nha}。|I'm going to {tp} to see my {nha}.
+A|Bạn mang gì về?|何を持って帰りますか。|你带什么回去？|What are you taking with you?
+B|Một {do} mới làm quà.|新しい{do}です。プレゼントです。|一个新的{do}，是礼物。|A new {do} as a present.
+?|Kỳ nghỉ bao lâu?|{bao}|{bao!}|{bao!}
+?|Bạn ấy về thăm ai?|{nha}|{nha!}|{nha!}
+?|Quà là gì?|{do}|{do!}|{do!}
+# Gửi đồ ở bưu điện|Gửi {do} đi {tp}.
+A|Tôi muốn gửi cái này tới {tp}.|これを{tp}に送りたいです。|我想把这个寄到{tp}。|I'd like to send this to {tp}.
+B|Bên trong là gì ạ?|中は何ですか。|里面是什么？|What's inside?
+A|Là một {do}.|{do}です。|是{do}。|It's a {do}.
+B|Hết {tien} ạ.|{tien}です。|{tien}。|That will be {tien}.
+A|Mấy ngày thì tới?|何日かかりますか。|几天能到？|How long will it take?
+B|Khoảng {bao}.|{bao}ぐらいです。|{bao}左右。|About {bao}.
+?|Gửi tới đâu?|{tp}|{tp!}|{tp!}
+?|Bên trong là gì?|{do}|{do!}|{do!}
+?|Bao lâu thì tới?|{bao}|{bao!}|{bao!}
+# Cùng học {lop}|Rủ nhau tập cùng.
+A|{thu} này bạn rảnh không?|{thu}はひまですか。|这个{thu}你有空吗？|Are you free this {thu}?
+B|Rảnh. Có gì không?|はい、ひまです。どうしてですか。|有空。什么事？|Yes. Why?
+A|Mình với {ban} đi học {lop}. Bạn đi không?|{ban}さんと{lop}を習いに行きます。一緒にどうですか。|我和{ban}去学{lop}。你去吗？|{ban} and I are taking a {lop} class. Want to come?
+B|Có, nhưng mình không giỏi.|行きたいです。でも、上手じゃないです。|想去，但是我不太会。|Yes, but I'm not good at it.
+A|Không sao. Lớp bắt đầu lúc {gio}.|大丈夫ですよ。{gio}からです。|没关系。{gio}开始。|That's fine. It starts at {gio}.
+B|Vậy gặp ở {noi} nhé.|じゃあ、{noi}で会いましょう。|那在{noi}见吧。|Let's meet at {noi}, then.
+?|Họ đi học gì?|{lop}|{lop!}|{lop!}
+?|Lớp bắt đầu lúc mấy giờ?|{gio}|{gio!}|{gio!}
+?|Gặp nhau ở đâu?|{noi}|{noi!}|{noi!}
+# Mất {do}|Báo mất đồ ở nhà ga.
+A|Xin lỗi, tôi bị mất {do}.|すみません、{do}をなくしました。|对不起，我的{do}丢了。|Excuse me, I lost my {do}.
+B|Anh chị mất ở đâu?|どこでなくしましたか。|在哪儿丢的？|Where did you lose it?
+A|Trên {xe}, khoảng {gio}.|{xe}の中です。{gio}ごろです。|在{xe}上，{gio}左右。|On the {xe}, around {gio}.
+B|Nó màu gì?|何色ですか。|什么颜色的？|What color is it?
+A|Màu {mau}, và không to lắm.|{mau}です。あまり大きくないです。|{mau}，不太大。|It's {mau} and not very big.
+B|Xin viết tên và số điện thoại vào đây.|ここに名前と電話番号を書いてください。|请在这儿写名字和电话。|Please write your name and number here.
+?|Mất gì?|{do}|{do!}|{do!}
+?|Mất ở đâu?|Trên {xe}|Trên {xe!}|Ở nhà ga
+?|Nó màu gì?|{mau}|{mau!}|{mau!}
+# Tiệc ở nhà {ban}|Phân công mang đồ ăn.
+A|{thu} nhà {ban} có tiệc đấy.|{thu}に{ban}さんの家でパーティーがあります。|{thu}{ban}家有聚会。|There's a party at {ban}'s house on {thu}.
+B|Mình mang gì đi?|何を持って行きましょうか。|我们带什么去？|What should we bring?
+A|Mình làm {mon}. Bạn mua {uong} nhé.|私は{mon}を作ります。{uong}を買ってください。|我做{mon}。你买{uong}吧。|I'll make {mon}. Can you buy some {uong}?
+B|Được. Có bao nhiêu người?|はい。何人来ますか。|好。有多少人？|Sure. How many people are coming?
+A|Khoảng mười người.|十人ぐらいです。|十个人左右。|About ten.
+B|Vậy phải mua nhiều nhỉ.|じゃあ、たくさん買いますね。|那得多买一点儿。|I'll get a lot, then.
+?|Tiệc hôm nào?|{thu}|{thu!}|{thu!}
+?|Người kia mua gì?|{uong}|{mon}|{uong!}
+?|Có khoảng mấy người?|Mười|Năm|Hai mươi
+# Hỏi giờ {xe}|Ở bến xe.
+A|{xe} đi {tp} mấy giờ chạy ạ?|{tp}へ行く{xe}は何時ですか。|去{tp}的{xe}几点开？|What time does the {xe} to {tp} leave?
+B|{gio} và {gio2}.|{gio}と{gio2}です。|{gio}和{gio2}。|At {gio} and {gio2}.
+A|Chuyến {gio} còn vé không?|{gio}のはまだありますか。|{gio}的还有票吗？|Are there any tickets left for {gio}?
+B|Hết rồi. Chuyến {gio2} thì còn.|もうありません。{gio2}のはあります。|没有了。{gio2}的还有。|No, but there are some for {gio2}.
+A|Cho tôi hai vé.|二枚ください。|请给我两张。|Two tickets, please.
+B|Vâng, {tien}.|はい、{tien}です。|好的，{tien}。|That's {tien}.
+?|Khách đi đâu?|{tp}|{tp!}|{tp!}
+?|Khách đi chuyến mấy giờ?|{gio2}|{gio}|{gio!}
+?|Khách mua mấy vé?|Hai|Một|Ba

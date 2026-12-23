@@ -1,0 +1,190 @@
+# Đàm phán giá {hang}|Bên mua và bên bán thương lượng.
+A|Với số lượng này, quý công ty có thể giảm {pt} cho {hang} không?|この数量でしたら、{hang}を{pt}お引きいただくことは可能でしょうか。|按照这个数量，{hang}能否给我们优惠{pt}？|For this quantity, could you offer us {pt} off the {hang}?
+B|Thú thật, giá hiện tại đã sát mức chi phí rồi.|正直に申し上げますと、現在の価格でもぎりぎりの線でございます。|坦率地说，目前的价格已经接近成本了。|Frankly, the current price is already close to our cost.
+A|Nếu chúng tôi ký hợp đồng dài hạn thì sao?|長期契約を結ぶということであれば、いかがでしょう。|如果我们签订长期合同呢？|What if we signed a long-term contract?
+B|Trường hợp đó thì có thể xem xét, với điều kiện thanh toán trong vòng {bao}.|その場合は、{bao}以内のお支払いを条件に検討させていただきます。|那样的话可以考虑，前提是{bao}之内付款。|In that case we could consider it, provided you pay within {bao}.
+A|Điều kiện đó chấp nhận được. Tôi sẽ trao đổi lại với {bp}.|その条件なら問題ございません。{bp}と相談いたします。|这个条件可以接受，我会跟{bp}商量。|That condition is acceptable. I'll discuss it with {bp}.
+B|Rất mong tin tốt từ quý công ty.|良いお返事をお待ちしております。|期待您的好消息。|I look forward to hearing good news.
+?|Bên mua muốn gì?|Được giảm {pt}|Được giao hàng sớm|Được đổi mẫu mã
+?|Bên bán ra điều kiện gì?|Thanh toán trong vòng {bao}|Thanh toán trong vòng {bao!}|Đặt gấp đôi số lượng
+?|Bên mua sẽ trao đổi với ai?|{bp}|{bp!}|{bp!}
+# Dự án chậm tiến độ|Họp khẩn tìm cách xử lý.
+A|Dự án ở {tp} đang chậm {bao} so với kế hoạch.|{tp}のプロジェクトは、計画より{bao}遅れています。|{tp}的项目比计划晚了{bao}。|The {tp} project is {bao} behind schedule.
+B|Nguyên nhân cốt lõi là gì?|根本的な原因は何でしょうか。|根本原因是什么？|What's the root cause?
+A|Phối hợp giữa chúng ta và {bp} chưa trơn tru.|{bp}との連携がうまくいっていないことです。|我们跟{bp}的配合不够顺畅。|We haven't been coordinating well with {bp}.
+B|Vậy từ nay mỗi {thu} hai bên họp ngắn một lần.|では、今後は毎週{thu}に短い打ち合わせを行いましょう。|那么从现在起，每个{thu}双方开个短会。|From now on, let's hold a short joint meeting every {thu}.
+A|Tôi đồng ý. Cũng nên thêm một người chuyên theo dõi tiến độ.|賛成です。進捗を管理する担当者も一人置くべきだと思います。|我同意，还应该安排一个人专门跟踪进度。|I agree. We should also assign someone to track progress.
+B|Được, anh đề xuất người phù hợp trước {gio} chiều nay nhé.|分かりました。{gio}までに適任者を推薦してください。|好，请在{gio}之前推荐一位合适的人选。|Fine. Please recommend someone suitable by {gio}.
+?|Dự án chậm bao lâu?|{bao}|{bao!}|{bao!}
+?|Nguyên nhân chính là gì?|Phối hợp chưa tốt với {bp}|Thiếu vốn|Thời tiết xấu
+?|Giải pháp nào được đưa ra?|Họp ngắn mỗi {thu}|Hủy dự án|Tăng ngân sách
+# Phỏng vấn chuyên gia về {cd}|Chương trình phát thanh buổi sáng.
+A|Thưa ông, vì sao gần đây {cd} được quan tâm đến vậy?|近年、{cd}がこれほど注目されているのはなぜでしょうか。|请问，为什么近年来{cd}如此受关注？|Why has {cd} attracted so much attention recently?
+B|Vì nó không còn là chuyện tương lai mà đã ảnh hưởng tới đời sống hằng ngày.|もはや未来の話ではなく、日常生活に影響を及ぼしているからです。|因为它已经不是未来的事，而是影响到了日常生活。|Because it is no longer about the future; it already affects daily life.
+A|Có ý kiến lo rằng nó làm rộng thêm khoảng cách giàu nghèo.|格差を広げるのではないかという懸念もありますが。|也有人担心它会加大贫富差距。|Some fear it will widen the gap between rich and poor.
+B|Lo ngại đó có cơ sở. Theo khảo sát, {pt} hộ gia đình chưa tiếp cận được.|もっともな懸念です。調査によれば、{pt}の世帯がまだ利用できていません。|这种担心是有道理的。调查显示，还有{pt}的家庭无法享受到。|That fear is justified. A survey shows {pt} of households still have no access.
+A|Vậy chính quyền nên làm gì trước tiên?|では、行政はまず何をすべきでしょうか。|那么政府首先应该做什么？|What should the authorities do first, then?
+B|Đầu tư vào những nơi đang bị bỏ lại phía sau, như {nuoc} đã làm.|{nuoc}のように、取り残された地域に投資することです。|像{nuoc}那样，先投资被落在后面的地区。|Invest in the areas left behind, as {nuoc} has done.
+?|Vì sao đề tài này được quan tâm?|Đã ảnh hưởng tới đời sống|Vì chi phí rẻ|Vì mới được phát minh
+?|Bao nhiêu hộ chưa tiếp cận được?|{pt}|{pt!}|{pt!}
+?|Chuyên gia khuyên gì?|Đầu tư vào nơi bị bỏ lại|Tăng thuế|Chờ thêm vài năm
+# Xin tăng lương|Nhân viên nói chuyện với cấp trên.
+A|Tôi muốn trao đổi thẳng thắn về mức lương của mình.|給与について、率直にご相談したいことがあります。|我想坦诚地跟您谈谈我的工资。|I'd like to speak openly about my salary.
+B|Mời anh nói. Anh có căn cứ gì không?|どうぞ。何か根拠となるものはありますか。|请说。你有什么依据吗？|Go ahead. What are you basing this on?
+A|Năm qua nhóm tôi đã tăng doanh số thêm {pt} dù thiếu người.|この一年、人手不足の中で売り上げを{pt}伸ばしました。|过去一年，在人手不足的情况下，我们组的销售额增长了{pt}。|Over the past year my team raised sales by {pt} despite being short-staffed.
+B|Tôi ghi nhận điều đó. Có điều ngân sách phải qua {bp} duyệt.|それは十分評価しています。ただ、予算は{bp}の承認が必要でして。|这一点我非常认可，不过预算需要{bp}批准。|I appreciate that. However, the budget has to be approved by {bp}.
+A|Nếu chưa tăng ngay được, tôi mong có lộ trình rõ ràng.|すぐに難しいのであれば、今後の見通しを示していただけると助かります。|如果暂时不能涨，我希望能有一个明确的时间表。|If an immediate raise isn't possible, I'd like a clear timeline.
+B|Hợp lý. Cho tôi {bao}, tôi sẽ trả lời bằng văn bản.|もっともです。{bao}ください。書面でお答えします。|合情合理。给我{bao}，我会书面答复你。|That's reasonable. Give me {bao} and I'll reply in writing.
+?|Căn cứ để xin tăng lương là gì?|Doanh số tăng {pt}|Thâm niên lâu năm|Có công ty khác mời
+?|Khó khăn là gì?|Cần {bp} duyệt|Công ty đang lỗ|Anh ấy hay đi muộn
+?|Cấp trên hứa gì?|Trả lời bằng văn bản sau {bao}|Tăng lương ngay|Đổi vị trí
+# Khủng hoảng vì {hang}|Xử lý phàn nàn trên mạng.
+A|Bài viết chê {hang} của ta đang lan rất nhanh trên mạng.|当社の{hang}を批判する投稿が、ネットで急速に広まっています。|批评我们{hang}的帖子正在网上迅速传播。|A post criticizing our {hang} is spreading fast online.
+B|Nội dung có đúng sự thật không?|内容は事実なのですか。|内容属实吗？|Is what it says true?
+A|Một phần. Khoảng {pt} lô hàng tháng trước bị lỗi.|一部は事実です。先月分の約{pt}に不具合がありました。|部分属实，上个月那批货大约有{pt}存在问题。|Partly. About {pt} of last month's batch was defective.
+B|Vậy đừng xóa bình luận. Công khai xin lỗi và nêu cách khắc phục.|では、コメントは消さないこと。公に謝罪し、対応策を示しましょう。|那就不要删评论，公开道歉并说明解决办法。|Then don't delete any comments. Apologize publicly and explain our solution.
+A|{bp} muốn đợi tới {thu} mới lên tiếng.|{bp}は{thu}まで発表を待ちたいと言っています。|{bp}想等到{thu}再发声明。|{bp} would rather wait until {thu} to make a statement.
+B|Càng im lặng càng mất lòng tin. Phải làm ngay hôm nay.|黙っているほど信頼を失います。今日中に対応すべきです。|越沉默越失去信任，今天就必须处理。|The longer we stay silent, the more trust we lose. We must act today.
+?|Bao nhiêu hàng bị lỗi?|Khoảng {pt}|Khoảng {pt!}|Không có hàng lỗi
+?|Người chỉ đạo muốn làm gì?|Công khai xin lỗi|Xóa bình luận|Kiện người viết
+?|{bp} muốn thế nào?|Đợi tới {thu}|Lên tiếng ngay|Thu hồi toàn bộ
+# Bỏ phố về quê|Hai người bạn bàn chuyện rời {tp}.
+A|Tôi đang tính bỏ việc ở {tp} để về quê làm nông.|{tp}の仕事を辞めて、田舎で農業を始めようかと考えているんだ。|我在考虑辞掉{tp}的工作，回老家种地。|I'm thinking of quitting my job in {tp} and going back to farm.
+B|Anh đã tính kỹ chưa, hay chỉ vì mệt mỏi nhất thời?|よく考えた上でのこと？それとも一時的に疲れているだけ？|你是深思熟虑，还是一时疲惫？|Have you thought it through, or are you just worn out?
+A|Tôi đã về thử {bao}. Lần đầu tiên sau nhiều năm tôi ngủ ngon.|試しに{bao}過ごしてみたら、何年かぶりにぐっすり眠れたんだ。|我回去试住了{bao}，多年来第一次睡得那么踏实。|I tried it for {bao}, and slept well for the first time in years.
+B|Nhưng thu nhập bấp bênh lắm. Chị nhà nghĩ sao?|でも、収入は不安定だろう。奥さんは何て言っているの？|可是收入很不稳定。你爱人怎么看？|But the income is uncertain. What does your wife think?
+A|Vợ tôi còn hào hứng hơn tôi, cô ấy định mở lớp {lop} ở đó.|妻のほうが乗り気で、向こうで{lop}教室を開くつもりらしい。|她比我还积极，打算在那儿开个{lop}班。|She's more excited than I am. She wants to open a {lop} class there.
+B|Nghe vậy thì tôi yên tâm. Có vấp ngã cũng còn đường quay lại.|それを聞いて安心したよ。つまずいても、やり直しはきくからね。|听你这么说我就放心了。就算摔了跤，也还能重来。|That's a relief. Even if you stumble, you can always start over.
+?|Anh ấy định làm gì?|Về quê làm nông|Mở công ty|Ra nước ngoài
+?|Anh ấy đã thử trong bao lâu?|{bao}|{bao!}|{bao!}
+?|Người vợ thấy thế nào?|Rất ủng hộ|Phản đối|Chưa biết chuyện
+# Tranh cãi về {cd}|Hai đồng nghiệp tranh luận.
+A|Theo tôi, {cd} đang được thổi phồng quá mức.|私に言わせれば、{cd}は過大評価されていますね。|依我看，{cd}被过分吹捧了。|If you ask me, {cd} is overrated.
+B|Tôi không phủ nhận có phần cường điệu, song số liệu thì không nói dối.|誇張がある点は否定しませんが、数字はうそをつきません。|我不否认有夸张的成分，但数据不会说谎。|I don't deny there's some exaggeration, but the numbers don't lie.
+A|Số liệu cũng có thể được chọn lọc theo ý người trình bày.|数字だって、見せる側の都合で選ばれているかもしれませんよ。|数据也可能是按照发布者的意图挑选出来的。|Numbers can be picked to suit whoever presents them.
+B|Đúng, bởi vậy tôi mới xem báo cáo gốc của {nuoc} chứ không đọc tóm tắt.|ですから、私は要約ではなく{nuoc}の報告書の原文を読んだんです。|没错，所以我看的是{nuoc}的报告原文，而不是摘要。|True, which is why I read the original report from {nuoc}, not a summary.
+A|Vậy báo cáo ấy kết luận gì?|で、その報告書の結論は？|那份报告的结论是什么？|And what does the report conclude?
+B|Hiệu quả là có thật, nhưng chỉ khoảng {pt}, và cần thời gian.|効果は確かにあるが、{pt}程度で、時間がかかるということです。|效果确实存在，但只有{pt}左右，而且需要时间。|The effect is real, but only about {pt}, and it takes time.
+?|Người nói trước nghĩ gì?|Bị thổi phồng quá mức|Rất đáng đầu tư|Chưa đủ thông tin
+?|Người kia đọc gì?|Báo cáo gốc|Bản tóm tắt|Bài báo
+?|Báo cáo kết luận thế nào?|Có hiệu quả nhưng cần thời gian|Hoàn toàn vô ích|Hiệu quả ngay lập tức
+# Bàn giao công việc|Người sắp nghỉ dặn dò người mới.
+A|Trước khi nghỉ, tôi muốn bàn giao cho em khách hàng ở {nuoc}.|退職する前に、{nuoc}の取引先を引き継いでおきたいんです。|离职之前，我想把{nuoc}的客户交接给你。|Before I leave, I'd like to hand over our client in {nuoc}.
+B|Vâng. Em cần lưu ý điều gì nhất ạ?|はい。特に気をつけることは何でしょうか。|好的。最需要注意什么？|All right. What should I be most careful about?
+A|Họ rất coi trọng thời hạn. Trễ một ngày cũng phải báo trước.|納期に大変厳しいので、一日でも遅れるなら必ず事前に連絡してください。|他们非常重视期限，哪怕晚一天也要提前通知。|They take deadlines seriously. Tell them in advance if you'll be even a day late.
+B|Còn đơn {hang} đang làm dở thì sao ạ?|進行中の{hang}の件はどうなっていますか。|正在进行的{hang}订单怎么办？|What about the {hang} order in progress?
+A|Tới {thu} phải chốt. Hồ sơ tôi để {cho}.|{thu}までに決着をつける必要があります。書類は{cho}に置いてあります。|{thu}之前必须敲定，文件我放在{cho}了。|It must be settled by {thu}. The file is {cho}.
+B|Em hiểu rồi. Em sẽ cố gắng không phụ lòng tin của anh chị.|承知しました。ご期待に添えるよう努めます。|明白了，我一定不辜负您的信任。|Understood. I'll do my best to live up to your trust.
+?|Khách hàng này coi trọng điều gì?|Thời hạn|Giá rẻ|Quà tặng
+?|Khi nào phải chốt đơn hàng?|{thu}|{thu!}|{thu!}
+?|Hồ sơ để ở đâu?|{cho}|{cho!}|{cho!}
+# Hội nghị ở {tp}|Ban tổ chức gặp sự cố phút chót.
+A|Diễn giả chính vừa báo là không tới {tp} được.|基調講演の講師から、{tp}に来られないと連絡がありました。|主讲人刚刚通知说来不了{tp}了。|The keynote speaker just told us she can't get to {tp}.
+B|Còn {bao} nữa là khai mạc. Có ai thay được không?|開会まであと{bao}しかありません。代わりの方はいますか。|离开幕只剩{bao}了，有人能代替吗？|The opening is only {bao} away. Can anyone replace her?
+A|Có giáo sư chuyên về {cd}, nhưng ông ấy yêu cầu đổi lịch sang {thu}.|{cd}が専門の教授がいますが、{thu}に変更してほしいそうです。|有一位研究{cd}的教授，不过他要求改到{thu}。|There's a professor of {cd}, but he'd need us to move the talk to {thu}.
+B|Đổi lịch thì phải báo lại cho toàn bộ người tham dự.|日程を変えるなら、参加者全員に知らせなければなりません。|改日程的话，就得重新通知所有参会者。|If we change the date, we'll have to notify every participant.
+A|Tôi có thể soạn thư ngay trong chiều nay.|案内は今日の午後のうちに作成できます。|我今天下午就能把通知写好。|I can draft the message this afternoon.
+B|Làm vậy đi. Tiện thể xin lỗi về sự bất tiện.|ではお願いします。ご迷惑をおかけするお詫びも添えてください。|就这么办，顺便对造成的不便表示歉意。|Please do. And apologize for the inconvenience.
+?|Sự cố là gì?|Diễn giả chính không tới được|Hội trường bị cháy|Thiếu người tham dự
+?|Giáo sư chuyên về lĩnh vực gì?|{cd}|{cd!}|{cd!}
+?|Phải làm gì sau khi đổi lịch?|Báo cho mọi người tham dự|Hoàn tiền vé|Tìm khách sạn khác
+# Con đi du học {nuoc}|Hai vợ chồng bàn chuyện của con.
+A|Con bé nói muốn sang {nuoc} học về {cd}.|あの子、{nuoc}で{cd}を学びたいって言うんだ。|孩子说想去{nuoc}学习{cd}。|Our daughter says she wants to study {cd} in {nuoc}.
+B|Em lo nó còn non nớt, chưa từng sống xa nhà.|まだ幼いし、親元を離れたこともないから心配だわ。|我担心她还不成熟，从来没离开过家。|I'm worried. She's young and has never lived away from home.
+A|Chính vì thế mới nên để nó va chạm.|だからこそ、外の世界を経験させるべきじゃないかな。|正因为这样，才应该让她出去闯一闯。|That's exactly why she should see the world.
+B|Còn học phí? Nghe nói năm nay lại tăng {pt}.|学費はどうするの？今年また{pt}上がったそうよ。|那学费呢？听说今年又涨了{pt}。|And the tuition? I hear it's gone up another {pt} this year.
+A|Nó đã tự tìm được học bổng một phần rồi.|自分で奨学金の一部を見つけてきたんだよ。|她自己已经申请到了一部分奖学金。|She's already found a partial scholarship on her own.
+B|Thật sao? Xem ra em đã đánh giá thấp con mình.|本当に？私、あの子を見くびっていたみたいね。|真的吗？看来是我低估了自己的孩子。|Really? It seems I've underestimated her.
+?|Người con muốn học gì?|{cd}|{cd!}|{cd!}
+?|Người mẹ lo điều gì?|Con chưa từng sống xa nhà|Con học kém|Con không biết tiếng
+?|Điều gì khiến người mẹ đổi ý?|Con tự tìm được học bổng|Học phí giảm|Có người quen ở đó
+# Báo cáo khảo sát|{bp} trình bày kết quả.
+A|Khảo sát cho thấy {pt} nhân viên muốn đổi giờ làm.|調査の結果、{pt}の社員が勤務時間の変更を望んでいます。|调查显示，有{pt}的员工希望调整工作时间。|The survey shows that {pt} of employees want different working hours.
+B|Con số cao hơn tôi tưởng. Lý do chủ yếu là gì?|思ったより多いですね。主な理由は？|比我想象的多，主要原因是什么？|That's higher than I expected. What's the main reason?
+A|Phần lớn phải đưa con tới trường rồi mới đi làm.|子どもを学校へ送ってから出勤する人が多いためです。|大部分人要先送孩子上学再来上班。|Most of them have to take children to school before work.
+B|Nếu cho bắt đầu từ {gio} thì có ảnh hưởng tới {bp} không?|始業を{gio}からにした場合、{bp}に影響は出ますか。|如果改为{gio}开始，会不会影响{bp}？|If we allowed people to start at {gio}, would it affect {bp}?
+A|Có thể, nhưng ta có thể thử nghiệm trong {bao} rồi đánh giá.|多少は出るでしょうが、{bao}試行して評価してはどうでしょう。|可能会，但我们可以先试行{bao}再评估。|Possibly, but we could run a trial for {bao} and then evaluate it.
+B|Được, cứ thử rồi điều chỉnh, còn hơn là bàn mãi.|いいでしょう。議論を重ねるより、試しながら調整しましょう。|好，与其一直讨论，不如边试边调整。|Good. Better to try and adjust than to keep debating.
+?|Bao nhiêu nhân viên muốn đổi giờ?|{pt}|{pt!}|{pt!}
+?|Lý do chính là gì?|Phải đưa con đi học|Nhà ở xa|Thích ngủ muộn
+?|Họ quyết định thế nào?|Thử trong {bao}|Từ chối|Áp dụng vĩnh viễn ngay
+# Quyên góp cho {noi}|Bàn cách gây quỹ trong khu phố.
+A|{noi} của khu mình sắp phải đóng cửa vì hết kinh phí.|資金不足で、地域の{noi}が閉鎖されそうなんです。|因为经费不足，我们社区的{noi}快要关门了。|We may lose {noi} in our neighborhood because the money has run out.
+B|Không thể khoanh tay đứng nhìn được. Mình gây quỹ đi.|手をこまねいてはいられませんね。募金を始めましょう。|不能袖手旁观，我们来筹款吧。|We can't just stand by. Let's raise some money.
+A|Tôi nghĩ tới việc mở phiên chợ vào {thu}, bán đồ tự làm.|{thu}に手作り品の市を開こうかと考えています。|我想在{thu}办一个市集，卖手工制品。|I was thinking of a market on {thu} with handmade goods.
+B|Hay đấy. Tôi có thể dạy {lop} để góp tiền học phí.|いいですね。私は{lop}を教えて、受講料を寄付します。|好主意。我可以教{lop}，把学费捐出来。|Good idea. I could teach {lop} and donate the fees.
+A|Nếu mỗi nhà góp {tien}, ta sẽ đủ cho sáu tháng.|各家庭が{tien}ずつ出せば、半年はもちます。|如果每家出{tien}，就够维持半年了。|If every family gives {tien}, that would cover six months.
+B|Đừng ép ai cả. Tự nguyện thì mới bền.|無理強いはやめましょう。自発的でこそ長続きします。|不要勉强任何人，自愿才能长久。|Let's not push anyone. It only lasts if it's voluntary.
+?|Vì sao nơi đó sắp đóng cửa?|Hết kinh phí|Quá cũ|Không ai tới
+?|Người kia đóng góp bằng cách nào?|Dạy {lop}|Bán nhà|Viết báo
+?|Người kia nhắc điều gì?|Không nên ép ai|Phải làm thật nhanh|Phải báo cảnh sát
+# Bác sĩ và bệnh nhân|Bàn về cách điều trị.
+A|Kết quả xét nghiệm tốt hơn lần trước, nhưng chưa thể chủ quan.|検査の結果は前回より良くなっていますが、油断は禁物です。|检查结果比上次好，但还不能掉以轻心。|Your results are better than last time, but we can't be careless.
+B|Tôi có thể ngừng thuốc được chưa?|薬はもうやめてもよろしいでしょうか。|我可以停药了吗？|Can I stop taking the medicine now?
+A|Nếu ngừng đột ngột sẽ dễ tái phát. Hãy uống thêm {bao}.|急にやめると再発しやすいので、あと{bao}は続けてください。|突然停药容易复发，请再吃{bao}。|Stopping suddenly could bring it back. Please continue for another {bao}.
+B|Tôi được đi {tp} công tác không?|{tp}へ出張に行っても差し支えありませんか。|我能去{tp}出差吗？|Is it all right if I travel to {tp} for work?
+A|Được, miễn là không làm việc quá sức và ngủ đủ giấc.|無理をせず、睡眠を十分に取るのであれば構いません。|可以，只要不过度劳累，保证睡眠。|Yes, as long as you don't overwork and you sleep enough.
+B|Vâng, tôi sẽ quay lại tái khám vào {thu}.|分かりました。{thu}にまた伺います。|好的，我{thu}再来复查。|All right. I'll come back for a check-up on {thu}.
+?|Kết quả xét nghiệm thế nào?|Tốt hơn lần trước|Xấu đi|Không đổi
+?|Phải uống thuốc thêm bao lâu?|{bao}|{bao!}|{bao!}
+?|Vì sao không nên ngừng thuốc ngay?|Dễ tái phát|Thuốc còn nhiều|Sẽ bị đau
+# Mua nhà cũ|Tư vấn trước khi ký giấy.
+A|Căn nhà này rẻ hơn giá thị trường {pt}. Có vấn đề gì không?|この家は相場より{pt}安いですが、何か問題があるんですか。|这套房子比市场价便宜{pt}，有什么问题吗？|This house is {pt} below the market price. Is something wrong with it?
+B|Tôi xin nói thẳng: mái nhà phải thay trong vài năm tới.|率直に申しますと、数年以内に屋根の葺き替えが必要です。|实话实说，几年之内屋顶需要更换。|To be honest, the roof must be replaced within a few years.
+A|Chi phí sửa chừng nào?|修理にはどのくらいかかりそうですか。|维修费用大概是多少？|How much would the repair cost?
+B|Khó nói chính xác, nên mời thợ tới xem trước khi ký.|正確には申し上げられませんので、契約前に業者に見てもらうべきです。|很难说准，签约前最好请人来看看。|It's hard to say, so have someone inspect it before you sign.
+A|Bù lại thì {noi} ở ngay gần, cũng tiện.|その代わり、{noi}がすぐ近くで便利ですね。|不过离{noi}很近，倒是挺方便。|On the other hand, it's convenient to be so close to {noi}.
+B|Vâng, nhưng đừng để sự tiện lợi che mất nhược điểm.|ええ。ただ、便利さに目を奪われて欠点を見落とさないようにしてください。|是的，但别让方便掩盖了缺点。|Yes, but don't let convenience hide the drawbacks.
+?|Vì sao nhà rẻ?|Mái nhà sắp phải thay|Ở xa trung tâm|Chủ cũ đang vội
+?|Người bán khuyên gì?|Mời thợ tới xem trước khi ký|Ký ngay|Chờ giá giảm
+?|Ưu điểm của căn nhà là gì?|Gần {noi}|Có vườn rộng|Mới xây
+# Biên tập và tác giả|Góp ý bản thảo về {cd}.
+A|Bản thảo về {cd} của anh có lập luận chặt chẽ, nhưng hơi khô.|{cd}についての原稿、論理は緻密ですが、やや味気ないですね。|您关于{cd}的稿子论证严密，但有些枯燥。|Your manuscript on {cd} is well argued but a little dry.
+B|Tôi ngại thêm chuyện kể vì sợ mất tính khách quan.|客観性を損なうのが怖くて、逸話を入れるのをためらいました。|我怕失去客观性，所以没敢加故事。|I hesitated to add stories for fear of losing objectivity.
+A|Độc giả nhớ con người chứ không nhớ con số.|読者の記憶に残るのは、数字ではなく人間ですよ。|读者记住的是人，而不是数字。|Readers remember people, not numbers.
+B|Vậy tôi có thể kể về chuyến đi {nuoc} năm ngoái.|では、昨年{nuoc}で出会った人々の話を加えてみます。|那我可以写写去年在{nuoc}的经历。|Then I could write about my trip to {nuoc} last year.
+A|Rất nên. Chỉ cần đặt nó ở đầu chương một.|ぜひ。第一章の冒頭に置くだけで、ぐっと引き込まれます。|非常好，只要放在第一章开头就行。|By all means. Just put it at the start of chapter one.
+B|Cho tôi {bao}, tôi sẽ gửi lại bản mới.|{bao}いただければ、書き直した原稿をお送りします。|给我{bao}，我会把新稿发过去。|Give me {bao} and I'll send you a new version.
+?|Bản thảo có nhược điểm gì?|Hơi khô khan|Lập luận yếu|Quá dài
+?|Vì sao tác giả không kể chuyện?|Sợ mất tính khách quan|Không có thời gian|Không có gì để kể
+?|Câu chuyện nên đặt ở đâu?|Đầu chương một|Cuối sách|Phần chú thích
+# Đêm trước buổi diễn|Hai nghệ sĩ nói chuyện sau cánh gà.
+A|Ngày mai diễn ở {tp} rồi mà tay tôi vẫn run.|明日は{tp}での本番なのに、手の震えが止まらない。|明天就要在{tp}演出了，我的手还在抖。|Tomorrow we perform in {tp}, and my hands are still shaking.
+B|Ba mươi năm trong nghề, đêm nào trước buổi diễn tôi cũng thế.|三十年やっている私でさえ、前の晩はいつもそうだよ。|我干这行三十年了，每次演出前夜都是这样。|I've done this for thirty years, and it's the same every time.
+A|Thật sao? Trông anh lúc nào cũng điềm tĩnh.|本当ですか。いつも落ち着いて見えるのに。|真的吗？您看起来总是那么从容。|Really? You always look so calm.
+B|Hồi hộp không phải kẻ thù. Nó nhắc ta rằng việc này quan trọng.|緊張は敵じゃない。大切なことだと教えてくれているんだ。|紧张不是敌人，它在提醒我们这件事很重要。|Nerves aren't the enemy. They remind us that this matters.
+A|Vậy anh làm gì để ngủ được?|それで、どうやって眠るんですか。|那您怎么才能睡着呢？|So how do you get to sleep?
+B|Uống một cốc {uong} ấm, rồi thôi không nghĩ tới sân khấu nữa.|温かい{uong}を一杯飲んで、舞台のことは考えないようにする。|喝一杯热{uong}，然后不再去想舞台。|I have some warm {uong} and stop thinking about the stage.
+?|Người nói trước thấy thế nào?|Hồi hộp|Chán nản|Tự tin
+?|Theo người kia, hồi hộp có ý nghĩa gì?|Nhắc rằng việc này quan trọng|Là dấu hiệu bệnh|Là do thiếu tập luyện
+?|Người kia uống gì trước khi ngủ?|{uong} ấm|{uong!} ấm|{uong!} ấm
+# Dây chuyền ở {nuoc}|Cân nhắc dời nhà máy.
+A|Dời dây chuyền sản xuất {hang} sang {nuoc} sẽ giảm {pt} chi phí.|{hang}の生産を{nuoc}に移せば、費用を{pt}削減できます。|把{hang}的生产线迁到{nuoc}，可以降低{pt}的成本。|Moving production of the {hang} to {nuoc} would cut costs by {pt}.
+B|Trên giấy thì vậy, còn những người thợ đã gắn bó với ta thì sao?|数字の上ではそうでしょう。しかし、長年勤めてくれた職人たちは？|账面上是这样，可是那些跟了我们多年的工人呢？|On paper, yes. But what about the workers who have been with us for years?
+A|Ta có thể đào tạo lại để họ làm việc cho {bp}.|再教育して、{bp}で働いてもらうこともできます。|可以重新培训，让他们到{bp}工作。|We could retrain them to work with {bp}.
+B|Không phải ai cũng chuyển nghề được ở tuổi năm mươi.|五十歳で職を変えられる人ばかりではありませんよ。|不是每个人五十岁还能转行。|Not everyone can change careers at fifty.
+A|Tôi hiểu. Vậy dời một phần thôi, giữ lại khâu khó nhất?|分かります。では、一部だけ移して、難しい工程は残しましょうか。|我理解。那只迁一部分，把最难的工序留下来？|I understand. Then shall we move only part of it and keep the hardest steps here?
+B|Hướng đó đáng cân nhắc. Soạn cho tôi hai phương án trước {thu}.|それは検討に値します。{thu}までに二つの案を出してください。|这个思路值得考虑，{thu}之前给我两套方案。|That's worth considering. Give me two proposals by {thu}.
+?|Dời nhà máy giúp giảm bao nhiêu chi phí?|{pt}|{pt!}|{pt!}
+?|Người kia lo điều gì?|Số phận những người thợ lâu năm|Chất lượng hàng|Thời gian vận chuyển
+?|Hướng nào được cân nhắc?|Chỉ dời một phần|Dời toàn bộ|Đóng cửa nhà máy
+# Người gìn giữ nghề cũ|Phóng viên phỏng vấn nghệ nhân.
+A|Vì sao bác vẫn theo nghề này khi máy móc đã làm nhanh hơn nhiều?|機械のほうがはるかに速い時代に、なぜこの仕事を続けるのですか。|机器已经快得多了，您为什么还坚持这门手艺？|Why do you keep at this craft when machines are so much faster?
+B|Nhanh không có nghĩa là hơn. Máy không biết lắng nghe chất gỗ.|速いことと優れていることは違います。機械は木の声を聞けません。|快并不等于好，机器听不懂木头的声音。|Faster doesn't mean better. A machine can't listen to the wood.
+A|Bác có lo nghề này sẽ thất truyền không?|技が途絶えるご不安はありませんか。|您担心这门手艺失传吗？|Are you worried it will disappear?
+B|Trước thì có. Nhưng năm ngoái có một bạn trẻ từ {nuoc} tới xin học.|以前はね。でも昨年、{nuoc}から若者が弟子入りに来たんです。|以前担心，不过去年有个{nuoc}的年轻人来拜师。|I used to be. But last year a young person from {nuoc} came to learn.
+A|Người ấy học được bao lâu rồi ạ?|どのくらい修業されているのですか。|学了多久了？|How long has that person been studying?
+B|Mới {bao} mà đã quét xưởng sạch hơn tôi. Đó là dấu hiệu tốt.|まだ{bao}ですが、掃除が私より丁寧です。いい兆しですよ。|才{bao}，打扫作坊比我还认真，这是个好兆头。|Only {bao}, but the workshop has never been so clean. That's a good sign.
+?|Theo nghệ nhân, máy móc thiếu điều gì?|Không biết lắng nghe chất gỗ|Tốn điện|Quá đắt
+?|Người học trò đến từ đâu?|{nuoc}|{nuoc!}|{nuoc!}
+?|Dấu hiệu tốt là gì?|Quét dọn rất cẩn thận|Làm việc rất nhanh|Đã bán được hàng
+# Nói chuyện với {ban}|Khuyên bạn sau thất bại.
+A|Tôi trượt vòng cuối rồi. Công sức {bao} qua coi như đổ sông đổ biển.|最終選考で落ちたよ。この{bao}の努力が水の泡だ。|最后一轮我被淘汰了，这{bao}的努力全白费了。|I failed the final round. All the work of the past {bao} went down the drain.
+B|Khoan vội kết luận. {ban} trượt ba lần mới đậu đấy.|そう決めつけないで。{ban}さんだって三回落ちてから受かったんだよ。|先别急着下结论，{ban}落选三次才成功的。|Don't be so quick to say that. {ban} failed three times before getting in.
+A|Người ta có năng khiếu, còn tôi thì không.|あの人には才能がある。僕とは違うよ。|人家有天赋，我可没有。|Some people have talent. I don't.
+B|Cái ta gọi là năng khiếu thường là số lần thử mà ta không thấy.|才能と呼ばれるものは、たいてい見えない挑戦の回数なんだ。|我们所说的天赋，往往是没被看见的尝试次数。|What we call talent is often just the number of attempts we never saw.
+A|Nghe cũng có lý. Nhưng giờ tôi chỉ muốn nghỉ một chút.|なるほどね。でも、今は少し休みたい。|有道理，不过现在我只想歇一歇。|That makes sense. But right now I just want a break.
+B|Cứ nghỉ đi. {thu} tôi đợi bạn ở {noi}, mình bắt đầu lại.|休めばいい。{thu}に{noi}で待っているから、またやり直そう。|那就歇吧。{thu}我在{noi}等你，我们重新开始。|Then rest. I'll be waiting near {noi} on {thu}, and we'll start again.
+?|{ban} đã trượt mấy lần?|Ba|Một|Năm
+?|Theo người bạn, năng khiếu là gì?|Nhiều lần thử mà ta không thấy|Bẩm sinh đã có|Sự may mắn
+?|Họ hẹn gặp ở đâu?|{noi}|{noi!}|{noi!}

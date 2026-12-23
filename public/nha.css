@@ -369,3 +369,6 @@ body:is([data-man=home]:not(.danglam),[data-man=th]:not(.dangthi)) .klx{display:
 #home [aria-label^=Nhi]{padding:10px 16px 8px}#home [aria-label^=Nhi] h2{margin:0 0 2px;font-size:17px}
 #nv li{grid-template-columns:minmax(0,1fr) auto auto;gap:3px 10px;padding:5px 0 6px;font-size:14.5px;line-height:1.3}#nv li>small{grid-area:1/2}#nv li>b{grid-area:1/3;font-size:13px;min-width:56px;text-align:right}#nv li>.tien{grid-column:1/-1;height:3px}
 @media(min-width:900px){.trang .hai{display:flex;flex-direction:column;grid-area:1/2/3/3;margin:0;gap:14px}.trang .diem{flex:1}}
+
+/* hội thoại, bài đọc, trò chuyện theo từng bài */
+.kch summary{font-weight:600}.kch .knds{margin-top:2px}.kntr h3{margin:18px 0 6px;font-size:18px}.tctu{margin:0 0 10px}.tctu .nho{margin:0 0 6px}.tctus{display:flex;flex-wrap:wrap;gap:6px}.tct{min-height:38px;padding:5px 10px;border:1px solid #57466e;border-radius:4px;background:#1b122a;color:var(--mo);font:400 14px/1.3 var(--chu);cursor:pointer}.tct b{color:var(--nga);font-size:16px}.tct.co{border-color:#6fe0a4;color:#8fe8b6}.tct.co b{color:#8fe8b6}

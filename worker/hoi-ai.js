@@ -14,8 +14,9 @@ Nếu câu hỏi không liên quan tới học ngôn ngữ, từ chối nhẹ nh
 export const CANH = { quan: ['nhân viên quán ăn', 'khách vào quán gọi món'], cho: ['người bán hàng', 'khách đi mua đồ và hỏi giá'], duong: ['người địa phương thân thiện', 'du khách hỏi đường'], ban: ['bạn mới quen', 'người đang làm quen, nói về sở thích và cuối tuần'], viec: ['người phỏng vấn lịch sự', 'người đi xin việc'], kham: ['nhân viên lễ tân phòng khám', 'người gọi đặt lịch khám'],
   ga: ['nhân viên bán vé tàu', 'khách mua vé'], khachsan: ['lễ tân khách sạn', 'khách tới nhận phòng'], taxi: ['tài xế taxi', 'khách đi xe'], rap: ['người bạn thân', 'người đang hẹn bạn đi chơi cuối tuần'], giadinh: ['bạn cùng lớp', 'người kể về gia đình mình'], thoiquen: ['bạn cùng lớp', 'người kể về giờ giấc và thói quen hằng ngày'], thuenha: ['người cho thuê nhà', 'người đi xem phòng'], trahang: ['nhân viên cửa hàng', 'khách muốn đổi hoặc trả hàng'], hop: ['trưởng nhóm ở công ty', 'nhân viên báo cáo tiến độ'], khieunai: ['nhân viên tổng đài chăm sóc khách hàng', 'khách phàn nàn đơn hàng bị trễ'] };
 const TIENG = { ja: 'tiếng Nhật', zh: 'tiếng Trung giản thể', en: 'tiếng Anh' };
-export const vaiDien = (canh, lang, cap) => { const c = Object.hasOwn(CANH, canh) && CANH[canh], t = Object.hasOwn(TIENG, lang) && TIENG[lang]; if (!c || !t) return ''; return `Bạn đang đóng vai ${c[0]}, người học đóng vai ${c[1]}. Đây là bài luyện nói ${t} cho người Việt, trình độ ${/^[\w .-]{1,12}$/.test(cap || '') ? cap : 'cơ bản'}.
-Nói câu ngắn, từ dễ, đúng trình độ đó, mỗi lượt 1 đến 2 câu và kết thúc bằng một câu hỏi để người học nói tiếp. Giữ đúng vai và đúng cảnh. Nếu người học nói tiếng Việt hoặc lạc đề thì nhẹ nhàng kéo về cảnh.
+export const locTu = v => (Array.isArray(v) ? v : []).filter(x => typeof x === 'string' && /^[\p{L}\p{M}ー々' -]{1,24}$/u.test(x)).slice(0, 5);   // từ của bài học: chỉ nhận chữ, tối đa 5 từ
+export const vaiDien = (canh, lang, cap, tu) => { const c = Object.hasOwn(CANH, canh) && CANH[canh], t = Object.hasOwn(TIENG, lang) && TIENG[lang]; if (!c || !t) return ''; return `Bạn đang đóng vai ${c[0]}, người học đóng vai ${c[1]}. Đây là bài luyện nói ${t} cho người Việt, trình độ ${/^[\w .-]{1,12}$/.test(cap || '') ? cap : 'cơ bản'}.
+Nói câu ngắn, từ dễ, đúng trình độ đó, mỗi lượt 1 đến 2 câu và kết thúc bằng một câu hỏi để người học nói tiếp. Giữ đúng vai và đúng cảnh.${locTu(tu).length ? ` Người học vừa học các từ: ${locTu(tu).join(', ')}. Khi hợp cảnh thì hỏi sao cho người học có dịp dùng các từ đó, và dùng chúng trong câu mẫu ở dòng GOI. Không ép nếu câu trở nên gượng.` : ''} Nếu người học nói tiếng Việt hoặc lạc đề thì nhẹ nhàng kéo về cảnh.
 Luôn trả lời đủ 4 dòng theo đúng thứ tự, dòng đầu tiên bắt buộc là NOI, không thêm gì khác:
 NOI: câu của bạn, chỉ viết bằng ${t}
 NGHIA: bản dịch tiếng Việt của câu trên
@@ -33,7 +34,7 @@ export async function hoiAI(req, env) {
   let b; try { const s = await req.text(); if (s.length > 8000) return tra({ loi: 'dai' }, 413); b = JSON.parse(s); } catch (_) { return tra({ loi: 'nghi' }, 400); }
   const q = chu(b && b.q, 460); if (!q) return tra({ loi: 'nghi' }, 400); if (!env.AI) return tra({ loi: 'nghi' }, 503);
   if (nhanhQua(req.headers.get('CF-Connecting-IP') || '', Date.now())) return tra({ loi: 'nhanh' }, 429);
-  const dien = b.canh ? vaiDien(b.canh, b.lang, b.cap) : ''; if (b.canh && !dien) return tra({ loi: 'nghi' }, 400);
+  const dien = b.canh ? vaiDien(b.canh, b.lang, b.cap, b.tu) : ''; if (b.canh && !dien) return tra({ loi: 'nghi' }, 400);
   const M = [{ role: 'system', content: dien || VAI }]; for (const x of Array.isArray(b.truoc) ? b.truoc.slice(dien ? -6 : -2) : []) if (Array.isArray(x)) M.push({ role: 'user', content: chu(x[0], 200) || '…' }, { role: 'assistant', content: chu(x[1], 400) || '…' });
   const kho = dien ? '' : chu(b.kho, 700), hoc = dien ? '' : chu(b.hoc, 20); M.push({ role: 'user', content: q + (kho ? '\n\nKho của game:\n' + kho : '') + (hoc ? '\n(Đang học: ' + hoc + ')' : '') });
   let tam = '';                                       // nhập vai mà thiếu dòng NOI thì hỏi lại một lần, rồi mới sang mô hình sau

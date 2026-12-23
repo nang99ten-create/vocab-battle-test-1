@@ -18,3 +18,10 @@ Các script ở đây là bản lưu để tham khảo, cần tải thêm kuromo
 ## Bổ sung từ còn thiếu
 `data/bo-sung/<cấp>.txt` (cách ghi nằm ở đầu `tools/xay-hoc/bo-sung.cjs`), rồi chạy lần lượt `bo-sung.cjs`, `giao-trinh.cjs`, `ipa.py`, `tim.cjs`, `hinh.cjs`; số bài đổi thì sửa `SOBAI` trong `public/tu-hoc.js`.
 `am-zh.py`: chữ mẫu cho mục Luyện phát âm tiếng Trung.
+
+## Hội thoại, bài đọc cho đủ số bài
+`node tools/xay-hoc/bai-moi.cjs [cấp…]` ghi `public/hoc/ht-<cấp>.json` và `tr-<cấp>.json`, mục thứ i là của bài học thứ i, số mục = `SOBAI`. Đổi số bài hoặc sửa mẫu thì chạy lại.
+- Mẫu nằm ở `data/bai-moi/` (`ht-thap`, `ht-vua`, `ht-cao`, `tr-vua`, `tr-cao`), từ thay vào chỗ trống ở `ds.txt`, nghĩa từ mới ở `nghia.txt` (`tiếng|từ|cách đọc|nghĩa`). Thêm mẫu mới là các bài bớt lặp ngay.
+- Bài viết riêng ở `data/hoi-thoai`, `data/truyen` vẫn được dùng trước. `0` trong `tr-*` là bài "câu lẻ", trang web tự ghép từ câu ví dụ của bài đó.
+- Trò chuyện theo bài không có dữ liệu riêng: cảnh và từ lấy trong `public/tro-chuyen.js` (`canhCua`, `tuCua`).
+- Kiểm tra: `node tools/tests/bai-moi-test.cjs`.

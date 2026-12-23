@@ -1,0 +1,183 @@
+ja|ホア||Hoa (tên người)
+ja|ハイ||Hải (tên người)
+ja|トゥアン||Tuấn (tên người)
+ja|ミン||Minh (tên người)
+ja|チャーハン||cơm rang
+ja|ソウル||Seoul (thủ đô Hàn Quốc)
+ja|フォー||phở
+ja|餃子|ぎょうざ|sủi cảo
+ja|ダナン||Đà Nẵng
+ja|ハノイ||Hà Nội
+ja|ヨガ||yoga
+ja|だれです||là ai
+ja|スペイン語|スペインご|tiếng Tây Ban Nha
+ja|目覚まし|めざまし|báo thức
+ja|乗り遅れた|のりおくれた|lỡ (tàu, xe, máy bay)
+ja|乗り場|のりば|bến, chỗ lên xe
+ja|そうですね||ừ nhỉ, đúng vậy
+ja|イヤホン||tai nghe
+ja|お買い上げ|おかいあげ|việc mua hàng (kính ngữ)
+ja|おわび||lời xin lỗi
+ja|ギフト||quà tặng
+ja|ボックス||hộp
+ja|タイ||Thái Lan
+ja|インフルエンザ||bệnh cúm
+ja|クリーン||sạch
+ja|オーストラリア||nước Úc
+ja|オフィス用|オフィスよう|dùng cho văn phòng
+ja|ドイツ||nước Đức
+ja|プリンター||máy in
+ja|作り直しました|つくりなおしました|đã làm lại
+ja|きいていない||không nói chuyện (口をきく: nói chuyện với nhau)
+ja|片づけ|かたづけ|dọn dẹp
+ja|翌月|よくげつ|tháng sau đó
+ja|手作り|てづくり|tự tay làm
+ja|手作り品|てづくりひん|đồ thủ công
+ja|後ろ前|うしろまえ|mặc ngược trước ra sau
+ja|笑い声|わらいごえ|tiếng cười
+ja|こまねいて||khoanh tay đứng nhìn
+ja|無理強い|むりじい|ép buộc
+ja|長続き|ながつづき|kéo dài, bền lâu
+ja|五パーセント|ごパーセント|5 phần trăm
+ja|十パーセント|じゅっパーセント|10 phần trăm
+ja|十五パーセント|じゅうごパーセント|15 phần trăm
+ja|二十パーセント|にじゅっパーセント|20 phần trăm
+ja|三十パーセント|さんじゅっパーセント|30 phần trăm
+ja|取り残された|とりのこされた|bị bỏ lại
+ja|取り残さない|とりのこさない|không bỏ lại
+ja|プロジェクト||dự án
+ja|打ち合わせ|うちあわせ|buổi họp bàn
+ja|進捗|しんちょく|tiến độ
+ja|葺き替え|ふきかえ|lợp lại mái
+ja|震え|ふるえ|run rẩy
+ja|乗り気|のりき|hào hứng, muốn làm
+ja|やり直し|やりなおし|việc làm lại
+ja|やり直そう|やりなおそう|làm lại nào
+ja|きく||được, có thể (やり直しがきく: làm lại được)
+ja|入り|いり|vào, gia nhập
+ja|伺います|うかがいます|đến thăm, hỏi (khiêm nhường)
+ja|だからこそ||chính vì thế
+ja|見くびっていた|みくびっていた|đã coi thường
+ja|緻密|ちみつ|tỉ mỉ, chặt chẽ
+ja|引き込まれます|ひきこまれます|bị cuốn vào
+ja|書き直した|かきなおした|đã viết lại
+ja|水の泡|みずのあわ|công cốc, đổ sông đổ bể
+ja|決めつけないで|きめつけないで|đừng vội kết luận
+ja|お支払い|おしはらい|việc thanh toán
+ja|引き継いでおきたい|ひきついでおきたい|muốn bàn giao trước
+ja|行き渡る|いきわたる|lan tới khắp mọi người
+ja|隔たり|へだたり|khoảng cách
+ja|義務づけられた|ぎむづけられた|bị bắt buộc
+ja|気まずい|きまずい|ngượng, khó xử
+ja|気づいた|きづいた|đã nhận ra
+ja|話し込み|はなしこみ|nói chuyện say sưa
+ja|いつの間にか|いつのまにか|từ lúc nào không hay
+ja|大喜び|おおよろこび|vui mừng khôn xiết
+ja|断り|ことわり|lời từ chối
+ja|さりげなく||khéo léo, như không cố ý
+ja|放っていた|はなっていた|tỏa ra (mùi)
+ja|科した|かした|đã áp (hình phạt)
+ja|カウンター||quầy
+ja|次第に|しだいに|dần dần
+ja|見知らぬ|みしらぬ|không quen biết
+ja|翌朝|よくあさ|sáng hôm sau
+ja|飛び立つ|とびたつ|cất cánh
+ja|一つ分|ひとつぶん|bằng một (cái)
+ja|持ち主|もちぬし|chủ nhân
+ja|手書き|てがき|viết tay
+ja|拒んだ|こばんだ|đã từ chối
+ja|一か月後|いっかげつご|một tháng sau
+zh|五箱|wǔ xiāng|năm thùng
+zh|收摊|shōutān|dọn hàng
+zh|礼盒|lǐhé|hộp quà
+zh|办公椅|bàngōngyǐ|ghế văn phòng
+zh|掉以轻心|diàoyǐqīngxīn|chủ quan, lơ là
+zh|参会者|cānhuìzhě|người dự họp
+zh|迁到|qiāndào|chuyển tới
+zh|误诊|wùzhěn|chẩn đoán sai
+zh|流经|liújīng|chảy qua
+zh|始于|shǐyú|bắt đầu từ
+zh|鱼儿|yúr|cá
+zh|译出|yìchū|dịch ra
+zh|价格战|jiàgézhàn|cuộc chiến giá cả
+zh|阿海|Āhǎi|Hải (tên người)
+zh|阿俊|Ājùn|Tuấn (tên người)
+zh|阿兰|Ālán|Lan (tên người)
+zh|阿明|Āmíng|Minh (tên người)
+zh|小梅|Xiǎoméi|Mai (tên người)
+zh|小玲|Xiǎolíng|Linh (tên người)
+zh|小花|Xiǎohuā|Hoa (tên người)
+en|hoa|hwɑː|Hoa (tên người)
+en|hoa's|hwɑːz|của Hoa
+en|minh|mɪn|Minh (tên người)
+en|minh's|mɪnz|của Minh
+en|linh|lɪn|Linh (tên người)
+en|linh's|lɪnz|của Linh
+en|tuan|twɑːn|Tuấn (tên người)
+en|tuan's|twɑːnz|của Tuấn
+en|hai|haɪ|Hải (tên người)
+en|hai's|haɪz|của Hải
+en|nam's|nɑːmz|của Nam
+en|shanghai|ˌʃæŋˈhaɪ|Thượng Hải
+en|beijing|ˌbeɪˈdʒɪŋ|Bắc Kinh
+en|seoul|soʊl|Seoul (thủ đô Hàn Quốc)
+en|osaka|oʊˈsɑːkə|Osaka (thành phố ở Nhật)
+en|pho|fʌ|phở
+en|ok|ˌoʊˈkeɪ|được, ổn
+en|stomachache|ˈstʌməkeɪk|đau bụng
+en|dumplings|ˈdʌmplɪŋz|sủi cảo
+en|noodles|ˈnuːdəlz|mì
+en|curry|ˈkɜːri|cà ri
+en|spanish|ˈspænɪʃ|tiếng Tây Ban Nha
+en|spoil|spɔɪl|làm hỏng
+en|overworked|ˌoʊvərˈwɜːrkt|làm việc quá sức
+en|overwork|ˌoʊvərˈwɜːrk|làm việc quá sức
+en|thailand|ˈtaɪlænd|Thái Lan
+en|part-time|ˌpɑːrtˈtaɪm|bán thời gian
+en|cute|kjuːt|dễ thương
+en|australia|ɔːˈstreɪliə|nước Úc
+en|headset|ˈhedset|tai nghe
+en|germany|ˈdʒɜːrməni|nước Đức
+en|france|fræns|nước Pháp
+en|canada|ˈkænədə|Canada
+en|thank-you|ˈθæŋk juː|(lời, quà) cảm ơn
+en|awake|əˈweɪk|thức, tỉnh
+en|dripping|ˈdrɪpɪŋ|nhỏ giọt
+en|moonlight|ˈmuːnlaɪt|ánh trăng
+en|no-power|ˌnoʊˈpaʊər|không có điện
+en|inconvenient|ˌɪnkənˈviːniənt|bất tiện
+en|repairman|rɪˈpermæn|thợ sửa
+en|screw|skruː|con ốc, vặn ốc
+en|messy|ˈmesi|bừa bộn
+en|hugged|hʌɡd|đã ôm
+en|medal|ˈmedəl|huy chương
+en|short-staffed|ˌʃɔːrtˈstæft|thiếu người làm
+en|he'd|hiːd|anh ấy đã, anh ấy sẽ
+en|retrain|ˌriːˈtreɪn|đào tạo lại
+en|check-up|ˈtʃekʌp|kiểm tra sức khỏe
+en|stumble|ˈstʌmbəl|vấp ngã
+en|frankly|ˈfræŋkli|nói thẳng ra
+en|overrated|ˌoʊvərˈreɪtɪd|được đánh giá quá cao
+en|exaggeration|ɪɡˌzædʒəˈreɪʃən|sự phóng đại
+en|handmade|ˌhændˈmeɪd|làm bằng tay
+en|manuscript|ˈmænjəskrɪpt|bản thảo
+en|objectivity|ˌɑːbdʒekˈtɪvəti|tính khách quan
+en|outskirts|ˈaʊtskɜːrts|ngoại ô
+en|psychologists|saɪˈkɑːlədʒɪsts|các nhà tâm lý học
+en|adaptation|ˌædæpˈteɪʃən|sự thích nghi
+en|bedside|ˈbedsaɪd|cạnh giường
+en|snowstorm|ˈsnoʊstɔːrm|bão tuyết
+en|tactfully|ˈtæktfəli|một cách khéo léo
+en|untrue|ʌnˈtruː|không đúng
+en|pronunciation|prəˌnʌnsiˈeɪʃən|phát âm
+en|sixty-five|ˌsɪkstiˈfaɪv|sáu mươi lăm
+en|villagers|ˈvɪlɪdʒərz|dân làng
+en|twenty-eight|ˌtwentiˈeɪt|hai mươi tám
+en|alley|ˈæli|con hẻm
+en|handwritten|ˌhændˈrɪtən|viết tay
+ja|元エンジニア|もとエンジニア|cựu kỹ sư
+ja|イヤ||tai (イヤホン: tai nghe)
+ja|さりげ||(さりげなく: khéo léo, như không cố ý)
+ja|広さ|ひろさ|độ rộng
+zh|我妈|wǒ mā|mẹ tôi
+zh|问问|wènwen|hỏi thử

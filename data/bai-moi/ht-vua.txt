@@ -1,0 +1,200 @@
+# Nhờ {lam}|Đồng nghiệp nhờ nhau vì bận họp.
+A|{ban} ơi, giờ bạn có rảnh không?|{ban}さん、今、手が空いていますか。|{ban}，你现在有空吗？|{ban}, do you have a minute?
+B|Có, có chuyện gì vậy?|はい、どうしましたか。|有啊，怎么了？|Sure, what's up?
+A|Mình phải họp tới {gio}, mà lại phải {lam} trước đó.|{gio}まで会議があるのですが、その前に{lam}必要があるんです。|我要开会开到{gio}，可是在那之前还得{lam}。|I'm in a meeting until {gio}, but I have to {lam} before then.
+B|Để mình làm cho. Tài liệu ở đâu?|じゃあ、私がやっておきますよ。資料はどこですか。|那我来帮你做吧。材料在哪儿？|I can do it for you. Where are the papers?
+A|Để {cho}. Cảm ơn bạn nhiều lắm.|{cho}に置いてあります。本当に助かります。|放在{cho}了。太谢谢你了。|They're {cho}. Thank you so much.
+B|Không có gì. Hôm nào mời mình {uong} là được.|いいえ。今度{uong}でもごちそうしてくださいね。|别客气，下次请我喝{uong}就行。|No problem. Just buy me some {uong} sometime.
+?|Vì sao người kia không tự làm được?|Đang bận họp|Bị ốm|Không biết làm
+?|Việc cần giúp là gì?|{lam}|{lam!}|{lam!}
+?|Tài liệu để ở đâu?|{cho}|{cho!}|{cho!}
+# {may} bị hỏng|Gọi trung tâm bảo hành.
+A|Tôi mới mua {may} mà nó không chạy.|買ったばかりの{may}が動かないんです。|我刚买的{may}不能用了。|The {may} I just bought doesn't work.
+B|Xin lỗi anh chị. Anh chị mua cách đây bao lâu?|申し訳ございません。お買い上げはいつごろでしょうか。|非常抱歉。您买了多长时间了？|I'm sorry about that. When did you buy it?
+A|Mới được {bao}. Tôi vẫn giữ hóa đơn.|まだ{bao}です。レシートもあります。|才{bao}，发票还在。|Only {bao} ago. I still have the receipt.
+B|Nếu vậy thì được sửa miễn phí ạ.|それでしたら、無料で修理いたします。|那可以免费修理。|In that case, we can repair it for free.
+A|Sửa mất bao lâu ạ?|どのくらいかかりますか。|要修多久？|How long will that take?
+B|Khoảng {bao2}. Xong chúng tôi sẽ gọi.|{bao2}ほどかかります。終わりましたらお電話します。|大概{bao2}，修好了我们给您打电话。|About {bao2}. We'll call you when it's ready.
+?|Món gì bị hỏng?|{may}|{may!}|{may!}
+?|Tiền sửa thế nào?|Miễn phí|Trả một nửa|Trả toàn bộ
+?|Sửa mất bao lâu?|{bao2}|{bao}|{bao!}
+# Đăng ký lớp {lop}|Hỏi thông tin lớp học.
+A|Tôi muốn đăng ký lớp {lop} cho người mới.|初心者向けの{lop}のクラスに申し込みたいのですが。|我想报名参加{lop}初级班。|I'd like to sign up for the beginner {lop} class.
+B|Có lớp {thu} và lớp {thu2}. Anh chị chọn lớp nào?|{thu}のクラスと{thu2}のクラスがございます。|有{thu}的班和{thu2}的班，您选哪个？|We have one on {thu} and one on {thu2}. Which would you like?
+A|{thu} tôi thường tăng ca, nên cho tôi lớp {thu2}.|{thu}は残業が多いので、{thu2}にします。|{thu}我常常加班，就选{thu2}吧。|I often work late on {thu}, so I'll take {thu2}.
+B|Vâng. Lớp bắt đầu lúc {gio}, mỗi tháng {tien}.|かしこまりました。{gio}からで、料金は月に{tien}です。|好的。{gio}开始，每个月{tien}。|All right. It starts at {gio} and costs {tien} a month.
+A|Buổi đầu tôi có cần mang gì không?|最初の日に何か必要な物はありますか。|第一次上课需要带什么吗？|Do I need to bring anything the first day?
+B|Không ạ, cứ đến sớm mười phút là được.|いいえ、十分前に来ていただければ大丈夫です。|不用，提前十分钟到就可以了。|No, just come ten minutes early.
+?|Khách đăng ký lớp gì?|{lop}|{lop!}|{lop!}
+?|Vì sao không chọn lớp {thu}?|Hay phải tăng ca|Lớp đã kín|Học phí cao hơn
+?|Buổi đầu cần làm gì?|Đến sớm mười phút|Mang theo sách|Nộp ảnh
+# Chuyển nhà tới {tp}|Bạn báo tin chuyển việc.
+A|Nghe nói bạn sắp chuyển tới {tp} à?|{tp}に引っ越すそうですね。|听说你要搬到{tp}去？|I heard you're moving to {tp}.
+B|Ừ, mình tìm được việc mới ở đó.|ええ、向こうで新しい仕事が見つかったんです。|是啊，我在那儿找到了新工作。|Yes, I found a new job there.
+A|Chúc mừng nhé! Bao giờ bạn đi?|おめでとうございます。いつ出発しますか。|恭喜你！什么时候走？|Congratulations! When do you leave?
+B|{thu} tuần sau. Mình vẫn chưa đóng gói xong.|来週の{thu}です。まだ荷造りが終わっていなくて。|下{thu}。行李还没收拾完呢。|Next {thu}. I haven't finished packing yet.
+A|Vậy để mình với {ban} tới giúp.|じゃあ、{ban}さんと手伝いに行きますよ。|那我和{ban}去帮你吧。|{ban} and I can come and help you.
+B|Quý hóa quá. Mình sẽ nấu {mon} mời hai bạn.|助かります。お礼に{mon}を作りますね。|太好了，我做{mon}请你们吃。|That would be great. I'll make {mon} for you both.
+?|Vì sao bạn ấy chuyển nhà?|Có việc mới|Lấy chồng|Đi học
+?|Khi nào đi?|{thu} tuần sau|{thu!} tuần sau|Tháng sau
+?|Bạn ấy cảm ơn bằng cách nào?|Nấu {mon}|Nấu {mon!}|Tặng quà
+# Quên cuộc hẹn|Xin lỗi bạn vì quên hẹn.
+A|Hôm qua mình đợi bạn ở {noi} suốt một tiếng đấy.|昨日、{noi}の前で一時間も待っていたんですよ。|昨天我在{noi}门口等了你一个小时。|I waited an hour for you near {noi} yesterday.
+B|Thôi chết! Mình cứ nghĩ là hẹn {thu}.|しまった。約束は{thu}だと思っていました。|糟糕！我还以为是{thu}呢。|Oh no! I thought we were meeting on {thu}.
+A|Mình gọi mấy lần mà không ai nghe.|何度も電話したのに、出なかったでしょう。|我打了好几次电话，都没人接。|I called you several times, but nobody answered.
+B|Điện thoại mình hết pin. Mình xin lỗi nhé.|電池が切れていたんです。本当にごめんなさい。|手机没电了。真对不起。|My phone was dead. I'm really sorry.
+A|Thôi, lần sau nhớ ghi vào lịch.|もういいですよ。次はカレンダーに書いてくださいね。|算了，下次记得写在日历上。|It's all right. Just put it on your calendar next time.
+B|Để bù lại, mình mời bạn ăn {mon}.|おわびに{mon}をごちそうします。|为了表示歉意，我请你吃{mon}。|Let me make it up to you with some {mon}.
+?|Vì sao bạn ấy không tới?|Nhớ nhầm ngày|Bị ốm|Kẹt xe
+?|Vì sao không nghe điện thoại?|Hết pin|Để quên ở nhà|Đang ngủ
+?|Bạn ấy xin lỗi bằng cách nào?|Mời ăn {mon}|Mời ăn {mon!}|Tặng một món quà
+# Đặt phòng khách sạn ở {tp}|Gọi điện đặt phòng.
+A|Tôi muốn đặt phòng ở {bao}, từ {thu}.|{thu}から{bao}、部屋を予約したいのですが。|我想从{thu}开始订房间，住{bao}。|I'd like to book a room for {bao}, starting {thu}.
+B|Vâng. Anh chị đi mấy người ạ?|はい。何名様でしょうか。|好的，请问几位？|Certainly. How many guests?
+A|{so} người. Có phòng yên tĩnh không?|{so}人です。静かな部屋はありますか。|{so}个人。有安静一点儿的房间吗？|{so}. Do you have a quiet room?
+B|Có phòng ở tầng cao, nhìn ra {noi}.|上の階で、{noi}が見える部屋がございます。|高层有一间，可以看到{noi}。|There's one on a high floor with a view of {noi}.
+A|Tốt quá. Có gồm bữa sáng không?|いいですね。朝食は付いていますか。|太好了。包括早餐吗？|Perfect. Is breakfast included?
+B|Có ạ. Tổng cộng {tien} một đêm.|はい。一泊{tien}になります。|包括。一晚{tien}。|Yes. It comes to {tien} a night.
+?|Khách đi mấy người?|{so}|{so!}|{so!}
+?|Khách muốn phòng thế nào?|Yên tĩnh|Rẻ nhất|Gần thang máy
+?|Giá phòng gồm cả gì?|Bữa sáng|Bữa tối|Vé tham quan
+# {ban} {xui}|Hỏi thăm sau kỳ nghỉ.
+A|Kỳ nghỉ ở {tp} của bạn thế nào?|{tp}の旅行はどうでしたか。|你去{tp}旅行怎么样？|How was your trip to {tp}?
+B|Đừng nhắc nữa. Ngày đầu mình đã {xui}.|それが、初日に{xui}んです。|别提了，第一天我就{xui}。|Don't ask. I {xui} on the first day.
+A|Trời đất! Rồi bạn làm sao?|えっ、それでどうしたんですか。|天哪！那后来怎么办？|Oh no! What did you do?
+B|May mà nhân viên khách sạn giúp mình rất nhiệt tình.|幸い、ホテルの人が親切に助けてくれました。|幸好酒店的人很热情地帮了我。|Luckily, the hotel staff were very helpful.
+A|Vậy là vẫn còn may.|それは不幸中の幸いでしたね。|那还算幸运。|You were lucky, then.
+B|Ừ. Những ngày sau mình ăn {mon} ngon tuyệt.|ええ。後の日はおいしい{mon}も食べられました。|是啊，后来几天还吃到了很好吃的{mon}。|Yes. I had some wonderful {mon} after that.
+?|Chuyện gì xảy ra ngày đầu?|{xui}|{xui!}|{xui!}
+?|Ai đã giúp?|Nhân viên khách sạn|Cảnh sát|Bạn cùng đi
+?|Sau đó thế nào?|Được ăn ngon|Về nhà ngay|Nằm viện
+# Chọn quà cưới cho {ban}|Hai bạn góp tiền mua quà.
+A|{ban} cưới vào {thu} tuần sau. Mình tặng gì đây?|{ban}さんの結婚式、来週の{thu}ですよね。何を贈りましょうか。|{ban}下{thu}结婚，我们送什么好呢？|{ban}'s wedding is next {thu}. What should we give?
+B|Hay là tặng {may}?|{may}はどうでしょう。|送{may}怎么样？|How about a {may}?
+A|Nghe nói nhà họ có rồi. Hay hỏi thẳng luôn?|もう持っているそうですよ。本人に聞いてみますか。|听说他们已经有了。要不直接问问？|I hear they already have one. Should we just ask?
+B|Hỏi thì mất vui. Mình tặng {may2} đi.|聞いたら面白くないですよ。じゃあ、{may2}にしましょう。|问了就没有惊喜了。那就送{may2}吧。|That would spoil the surprise. Let's get a {may2}.
+A|Được, chia đôi thì mỗi người {tien}.|いいですね。二人で出せば、一人{tien}ぐらいです。|好，两个人平分，每人{tien}。|Good. If we split it, that's {tien} each.
+B|Để mình mua, bạn viết thiệp nhé.|私が買っておくので、カードをお願いします。|我去买，你来写贺卡吧。|I'll buy it if you write the card.
+?|Vì sao không tặng {may}?|Nhà họ đã có|Quá đắt|Đã bán hết
+?|Cuối cùng họ chọn gì?|{may2}|{may}|{may!}
+?|Ai viết thiệp?|Người nói trước|Người nói sau|{ban}
+# Sống khỏe|Bàn cách bỏ thói quen xấu.
+A|Dạo này mình cứ thức khuya xem điện thoại.|最近、夜遅くまで携帯を見てしまうんです。|最近我总是熬夜看手机。|Lately I keep staying up late with my phone.
+B|Mình cũng từng thế. Giờ mình để điện thoại {cho}.|私もそうでした。今は携帯を{cho}に置いています。|我以前也这样。现在我把手机放在{cho}。|I used to do that. Now I leave my phone {cho}.
+A|Làm vậy có tác dụng thật à?|それだけで効果がありますか。|这样真的有用吗？|Does that really work?
+B|Có chứ. Mình còn bắt đầu tập {lop} mỗi {thu}.|ありますよ。それに、毎週{thu}に{lop}も始めました。|有用。而且我每个{thu}还开始学{lop}。|It does. I've also started {lop} every {thu}.
+A|Chắc mình cũng nên thử.|私もやってみようかな。|看来我也该试试。|Maybe I should try that, too.
+B|Cứ thử {bao} xem, bạn sẽ thấy khác ngay.|まず{bao}だけ続けてみてください。違いが分かりますよ。|先坚持{bao}，你就会感觉不一样。|Try it for {bao} and you'll feel the difference.
+?|Thói quen xấu là gì?|Thức khuya xem điện thoại|Ăn quá nhiều|Uống nhiều cà phê
+?|Bạn kia để điện thoại ở đâu?|{cho}|{cho!}|{cho!}
+?|Nên thử trong bao lâu?|{bao}|{bao!}|{bao!}
+# Đi chung xe|Kẹt xe trên đường tới {noi}.
+A|Đường tắc quá, chắc mình không kịp {gio} rồi.|道が込んでいて、{gio}に間に合いそうにないですね。|路上太堵了，恐怕{gio}到不了。|The traffic is terrible. We won't make it by {gio}.
+B|Hay xuống đi {xe}?|降りて{xe}で行きましょうか。|要不我们下车坐{xe}？|Should we get out and take the {xe}?
+A|Từ đây tới bến gần nhất phải đi bộ khá xa.|ここからだと、乗り場までかなり歩きますよ。|从这儿走到最近的车站挺远的。|It's a long walk to the nearest stop from here.
+B|Vẫn hơn là ngồi chờ thế này.|このまま待つよりはいいと思います。|那也比坐在这儿等强。|It's still better than sitting here.
+A|Ừ. Để mình nhắn {ban} là mình tới muộn.|そうですね。{ban}さんに遅れると連絡しておきます。|也是。我给{ban}发个信息，说我们会晚到。|You're right. I'll tell {ban} we'll be late.
+B|Nhớ bảo cứ vào {noi} trước nhé.|先に{noi}に入っていてくださいと伝えてください。|让他先进{noi}吧。|Say it's fine to go into {noi} first.
+?|Vấn đề là gì?|Tắc đường|Xe hỏng|Lạc đường
+?|Họ định đi tiếp bằng gì?|{xe}|{xe!}|{xe!}
+?|{ban} được nhắn điều gì?|Cứ vào trước|Về nhà đi|Đợi ở ngoài
+# Con mèo của {ban}|Hàng xóm nói chuyện nuôi thú.
+A|Con mèo nhà bạn dễ thương quá. Nuôi lâu chưa?|かわいい猫ですね。飼って長いんですか。|你家的猫真可爱，养了很久了吗？|Your cat is so cute. Have you had it long?
+B|Mới {bao}. Mình nhặt được nó gần {noi}.|まだ{bao}です。{noi}の近くで拾ったんです。|才{bao}，是在{noi}附近捡到的。|Only {bao}. I found it near {noi}.
+A|Chăm nó có vất vả không?|世話は大変ですか。|照顾它辛苦吗？|Is it hard to take care of?
+B|Cũng hơi. Sáng nào nó cũng gọi mình dậy lúc sáu giờ.|少しね。毎朝六時に起こされます。|有一点儿，每天早上六点就把我叫醒。|A little. It wakes me up at six every morning.
+A|Vậy là khỏi cần đồng hồ báo thức nhỉ.|目覚まし時計がいりませんね。|那就不需要闹钟了。|Then you don't need an alarm clock.
+B|Đúng vậy. Từ khi có nó, mình bớt cô đơn hẳn.|ええ。でも、この子が来てから寂しくなくなりました。|是啊，自从有了它，我一点儿也不孤单了。|That's right. I've felt much less lonely since it came.
+?|Mèo được nhặt ở gần đâu?|{noi}|{noi!}|{noi!}
+?|Sáng nào con mèo cũng làm gì?|Gọi chủ dậy|Ra ngoài chơi|Làm vỡ đồ
+?|Từ khi có mèo, người chủ thấy sao?|Bớt cô đơn|Mệt hơn|Hối hận
+# Trả lại {hang}|Hàng giao không đúng.
+A|Chúng tôi đặt {so} thùng {hang}, nhưng chỉ nhận được một.|{hang}を{so}箱注文したのに、一箱しか届いていません。|我们订了{so}箱{hang}，可是只收到一箱。|We ordered {so} boxes of {hang}, but only one arrived.
+B|Thành thật xin lỗi. Anh chị cho tôi xin số đơn hàng.|大変申し訳ございません。注文番号をお願いできますか。|非常抱歉，请告诉我订单号。|I'm very sorry. May I have your order number?
+A|Số 3718. Chúng tôi cần gấp trước {thu}.|3718です。{thu}までに必要なんです。|3718。我们{thu}以前急用。|It's 3718. We need them before {thu}.
+B|Tôi hiểu rồi. Phần còn lại sẽ được gửi ngay hôm nay.|承知しました。残りは本日中に発送いたします。|明白了，剩下的今天就发出。|I understand. The rest will be shipped today.
+A|Có phải trả thêm phí giao nhanh không?|速達の料金はかかりますか。|加急要另外付钱吗？|Is there an extra charge for fast delivery?
+B|Không ạ, đó là lỗi của chúng tôi.|いいえ、こちらのミスですので。|不用，这是我们的错。|No, this was our mistake.
+?|Vấn đề là gì?|Giao thiếu hàng|Hàng bị vỡ|Giao nhầm địa chỉ
+?|Khi nào phần còn lại được gửi?|Hôm nay|{thu}|Tuần sau
+?|Vì sao không tính thêm phí?|Lỗi do bên bán|Khách quen|Đơn hàng lớn
+# Đi khám ở {noi}|Bác sĩ dặn bệnh nhân.
+A|Anh chị thấy trong người thế nào?|どうされましたか。|你哪儿不舒服？|What seems to be the problem?
+B|Tôi {benh} đã {bao} rồi.|{bao}前から{benh}んです。|我{benh}已经{bao}了。|I've had {benh} for {bao}.
+A|Dạo này anh chị có ngủ đủ không?|最近、よく眠れていますか。|最近睡得好吗？|Have you been sleeping well?
+B|Không ạ, vì phải làm việc tới khuya.|いいえ、夜遅くまで仕事をしているので。|不太好，因为工作到很晚。|No, because I work until late at night.
+A|Có lẽ do quá sức. Tôi kê thuốc, uống sau bữa ăn nhé.|疲れがたまっているようですね。薬を出しますから、食後に飲んでください。|可能是太累了。我给你开点儿药，饭后吃。|You're probably overworked. I'll give you some medicine to take after meals.
+B|Vâng. Tôi có cần quay lại khám không?|はい。また来たほうがいいですか。|好的，我还需要再来吗？|All right. Do I need to come back?
+?|Bệnh nhân bị sao?|{benh}|{benh!}|{benh!}
+?|Nguyên nhân có thể là gì?|Làm việc quá sức|Ăn đồ lạ|Bị ngã
+?|Uống thuốc khi nào?|Sau bữa ăn|Trước khi ngủ|Khi thấy đau
+# Tìm việc làm thêm|Bạn giới thiệu việc cho {ban}.
+A|{ban}, bạn vẫn đang tìm việc làm thêm chứ?|{ban}さん、まだアルバイトを探していますか。|{ban}，你还在找兼职吗？|{ban}, are you still looking for a part-time job?
+B|Ừ, nhưng mình chỉ rảnh {thu} với {thu2}.|はい。でも、{thu}と{thu2}しか空いていないんです。|是啊，可是我只有{thu}和{thu2}有空。|Yes, but I'm only free on {thu} and {thu2}.
+A|Vừa hay, quán gần {noi} đang cần người hai ngày đó.|ちょうどいいですね。{noi}の近くの店が、その二日に人を探しています。|正好，{noi}附近的店那两天需要人。|That's perfect. The shop near {noi} needs someone on those days.
+B|Có cần kinh nghiệm không?|経験は必要ですか。|需要经验吗？|Do they want experience?
+A|Không, họ sẽ dạy từ đầu. Chỉ cần đúng giờ.|いいえ、一から教えてくれます。時間を守れば大丈夫です。|不需要，他们会从头教，只要准时就行。|No, they'll train you. You just have to be on time.
+B|Tuyệt! Mình gọi cho họ ngay đây.|よかった。すぐ電話してみます。|太好了！我马上给他们打电话。|Great! I'll call them right away.
+?|{ban} rảnh hôm nào?|{thu} và {thu2}|Ngày nào cũng rảnh|Chỉ cuối tuần
+?|Quán ở gần đâu?|{noi}|{noi!}|{noi!}
+?|Quán yêu cầu điều gì?|Đúng giờ|Có kinh nghiệm|Biết ngoại ngữ
+# Sửa bài thuyết trình|Góp ý cho đồng nghiệp trước buổi họp.
+A|Bạn xem giúp mình bài thuyết trình về {cd} với.|{cd}についての発表を見てもらえませんか。|你能帮我看看关于{cd}的报告吗？|Could you look at my presentation on {cd}?
+B|Nội dung hay đấy, nhưng chữ trên màn hình nhiều quá.|内容はいいですが、文字が多すぎますね。|内容不错，就是屏幕上的字太多了。|The content is good, but there's too much text on the slides.
+A|Mình cũng thấy vậy. Bỏ phần nào thì được?|やはりそうですか。どこを減らせばいいでしょう。|我也这么觉得。删掉哪部分好呢？|I thought so, too. What should I cut?
+B|Phần đầu có thể thay bằng một biểu đồ.|最初の部分はグラフ一つにできますよ。|开头可以换成一张图表。|You could replace the first part with a chart.
+A|Ý hay. Họp vào {thu}, chắc vẫn kịp sửa.|いい考えですね。会議は{thu}だから、まだ直せます。|好主意。{thu}才开会，还来得及改。|Good idea. The meeting is on {thu}, so there's still time.
+B|Sửa xong bạn nói thử mình nghe nhé.|直したら、一度聞かせてください。|改好以后先讲给我听听。|Practice it with me when you're done.
+?|Bài thuyết trình nói về gì?|{cd}|{cd!}|{cd!}
+?|Bài có nhược điểm gì?|Quá nhiều chữ|Quá ngắn|Sai số liệu
+?|Phần đầu nên thay bằng gì?|Một biểu đồ|Một đoạn phim|Một câu chuyện
+# Món {mon} của mẹ|Hỏi công thức nấu ăn.
+A|{mon} này ngon thật. Bạn học ở đâu thế?|この{mon}、本当においしいですね。どこで習ったんですか。|这个{mon}真好吃，你在哪儿学的？|This {mon} is delicious. Where did you learn to make it?
+B|Mẹ mình dạy đấy. Bí quyết là nấu thật chậm.|母に教わりました。ゆっくり作るのがこつです。|我妈教的，秘诀是慢慢做。|My mother taught me. The secret is to cook it slowly.
+A|Lần trước mình làm bị mặn quá.|前に作ったとき、塩辛くなってしまいました。|上次我做得太咸了。|Mine was too salty last time.
+B|Đừng cho muối ngay từ đầu, nếm rồi hãy thêm.|塩は最初に入れないで、味を見てから足してください。|别一开始就放盐，尝了以后再加。|Don't add salt at the beginning. Taste it first.
+A|Hóa ra thế. {thu} này mình làm thử.|なるほど。今度の{thu}にやってみます。|原来如此。这个{thu}我试试。|I see. I'll try it this {thu}.
+B|Làm xong nhớ gọi mình sang ăn nhé!|できたら、呼んでくださいね。|做好了别忘了叫我去吃！|Don't forget to invite me when you do!
+?|Ai dạy nấu món này?|Mẹ|Bạn|Giáo viên
+?|Lần trước món ăn bị sao?|Quá mặn|Bị cháy|Quá ngọt
+?|Khi nào nên cho muối?|Sau khi nếm|Ngay từ đầu|Lúc rửa rau
+# Lần đầu đi {nuoc}|Hỏi kinh nghiệm người từng ở đó.
+A|Bạn từng sống ở {nuoc} đúng không? Tháng sau mình sang đó.|{nuoc}に住んでいたんですよね。来月行くことになりました。|你在{nuoc}住过吧？我下个月要去。|You lived in {nuoc}, didn't you? I'm going there next month.
+B|Đúng, mình ở đó hai năm. Bạn đi công tác à?|ええ、二年いました。出張ですか。|对，住了两年。你是去出差吗？|Yes, for two years. Is it for work?
+A|Ừ, mình ở lại {bao}. Mình nên chuẩn bị gì?|はい、{bao}滞在します。何を準備したらいいですか。|是的，待{bao}。我该准备什么？|Yes, I'll be there for {bao}. What should I prepare?
+B|Áo ấm, và nhớ đổi tiền trước.|暖かい服ですね。それから、お金を替えておいてください。|带厚衣服，还有提前换好钱。|Warm clothes, and exchange some money in advance.
+A|Người ở đó thế nào?|向こうの人はどんな感じですか。|那儿的人怎么样？|What are the people like?
+B|Lúc đầu hơi xa cách, quen rồi thì rất tốt bụng.|最初は少し距離がありますが、親しくなるととても優しいです。|一开始有点儿冷淡，熟了以后非常热心。|They seem distant at first, but they're very kind once you know them.
+?|Sang {nuoc} để làm gì?|Công tác|Du lịch|Du học
+?|Ở lại bao lâu?|{bao}|{bao!}|{bao!}
+?|Người ở đó thế nào?|Quen rồi thì rất tốt|Lúc nào cũng lạnh lùng|Rất ồn ào
+# Tranh luận về {cd}|Hai người bạn có ý kiến khác nhau.
+A|Mình nghĩ {cd} chỉ toàn lợi thôi.|{cd}には、いいことしかないと思います。|我觉得{cd}只有好处。|I think {cd} has nothing but advantages.
+B|Chưa chắc. Cái gì cũng có hai mặt.|そうとは限りませんよ。何でも両面がありますから。|不一定，什么事都有两面。|Not necessarily. There are two sides to everything.
+A|Vậy theo bạn mặt xấu là gì?|じゃあ、悪い面は何だと思いますか。|那你觉得坏处是什么？|What's the bad side, then?
+B|Chi phí ban đầu khá cao, không phải ai cũng tiếp cận được.|最初の費用が高くて、だれでも利用できるわけではないんです。|一开始的费用比较高，不是每个人都用得起。|The cost is high at first, so not everyone can benefit.
+A|Cũng có lý. Mình chưa nghĩ tới điều đó.|確かにそうですね。そこまで考えていませんでした。|有道理，我没想到这一点。|Good point. I hadn't thought of that.
+B|Nói chuyện thế này mới thấy nhiều góc nhìn.|話してみると、いろいろな見方が分かりますね。|这样聊聊才能看到不同的角度。|Talking like this helps us see different views.
+?|Họ nói về chuyện gì?|{cd}|{cd!}|{cd!}
+?|Mặt xấu được nêu là gì?|Chi phí ban đầu cao|Gây ồn|Mất nhiều thời gian học
+?|Cuối cùng người nói trước thấy sao?|Thấy bạn nói có lý|Tức giận|Không quan tâm
+# Nhà bên sửa chữa|Phàn nàn chuyện ồn ào.
+A|Xin lỗi, anh chị có thể bớt ồn buổi sáng được không?|すみませんが、朝の音を少し小さくしていただけませんか。|不好意思，早上能不能小声一点儿？|Excuse me, could you make a little less noise in the morning?
+B|Ôi, xin lỗi. Nhà tôi đang sửa bếp.|申し訳ありません。台所の工事をしているんです。|哎呀，对不起，我家在装修厨房。|Oh, I'm sorry. We're having our kitchen repaired.
+A|Tôi làm ca đêm nên ngày tôi mới ngủ được.|夜勤なので、昼間に寝ているんです。|我上夜班，白天才能睡觉。|I work nights, so I sleep during the day.
+B|Vậy tôi sẽ bảo thợ bắt đầu từ {gio2}.|では、{gio2}から始めるように頼んでおきます。|那我让工人从{gio2}开始。|I'll ask them to start at {gio2}, then.
+A|Cảm ơn anh chị. Bao giờ thì xong ạ?|助かります。いつごろ終わりますか。|谢谢您。什么时候能完工？|Thank you. When will it be finished?
+B|Khoảng {bao} nữa. Làm phiền anh chị quá.|あと{bao}ぐらいです。ご迷惑をおかけします。|大概还要{bao}，给您添麻烦了。|In about {bao}. Sorry for the trouble.
+?|Vì sao ồn?|Đang sửa bếp|Mở tiệc|Trẻ con khóc
+?|Vì sao người kia ngủ ban ngày?|Làm ca đêm|Bị ốm|Thích thức khuya
+?|Bao lâu nữa thì xong?|{bao}|{bao!}|{bao!}
+# Xem hàng ở chợ đồ cũ|Trả giá một món đồ.
+A|Cái {may} này còn dùng tốt không ạ?|この{may}、まだ使えますか。|这个{may}还能用吗？|Does this {may} still work?
+B|Còn tốt lắm, tôi mới dùng có vài lần.|ええ、数回しか使っていませんよ。|好用着呢，我只用过几次。|Very well. I've only used it a few times.
+A|{tien} thì hơi đắt. Bớt chút được không?|{tien}はちょっと高いですね。少し安くなりませんか。|{tien}有点儿贵，能便宜点儿吗？|{tien} is a bit much. Could you lower the price?
+B|Nếu mua kèm {may2} thì tôi bớt cho.|{may2}も一緒に買うなら、安くしますよ。|你要是连{may2}一起买，我就给你便宜点儿。|If you take the {may2} as well, I'll give you a discount.
+A|Để tôi nghĩ đã. Mấy giờ chị dọn hàng?|少し考えます。何時までやっていますか。|我考虑一下。你们几点收摊？|Let me think about it. How late are you open?
+B|Tới {gio}. Nhưng đồ tốt thì hết nhanh lắm!|{gio}までです。でも、いい物はすぐ売れますよ。|到{gio}。不过好东西卖得快！|Until {gio}. But good things sell fast!
+?|Khách hỏi mua gì?|{may}|{may2}|{may!}
+?|Làm sao để được bớt giá?|Mua kèm {may2}|Trả tiền mặt|Đến sớm
+?|Khách trả lời thế nào?|Để suy nghĩ thêm|Mua ngay|Không mua nữa

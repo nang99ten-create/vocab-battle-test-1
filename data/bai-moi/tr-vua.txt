@@ -1,0 +1,176 @@
+# Chiếc {do} để lại|Một món đồ bỏ quên trên {xe}.
+N|Tối {thu}, tôi nhặt được một chiếc {do} trên {xe}.|{thu}の夜、{xe}の中で{do}を拾いました。|{thu}晚上，我在{xe}上捡到了一个{do}。|On {thu} night, I found a {do} on the {xe}.
+N|Bên trong có một mẩu giấy ghi số điện thoại.|中に電話番号を書いた紙が入っていました。|里面有一张写着电话号码的纸条。|There was a piece of paper with a phone number inside.
+N|Tôi gọi thử, và một bà cụ nghe máy.|電話してみると、おばあさんが出ました。|我打了过去，接电话的是一位老奶奶。|I called it, and an old woman answered.
+N|Bà nói đó là quà chồng bà tặng bốn mươi năm trước.|それは四十年前にご主人からもらった物だと言いました。|她说那是四十年前丈夫送给她的礼物。|She said it was a present from her husband forty years ago.
+N|Chúng tôi hẹn gặp nhau trước {noi}.|私たちは{noi}の前で会うことにしました。|我们约好在{noi}门口见面。|We agreed to meet in front of {noi}.
+N|Bà mang cho tôi {mon} bà tự làm để cảm ơn.|おばあさんはお礼に手作りの{mon}を持って来てくれました。|为了感谢我，她带来了自己做的{mon}。|She brought me some homemade {mon} to thank me.
+N|Từ đó, tháng nào tôi cũng tới thăm bà.|それから、私は毎月おばあさんに会いに行っています。|从那以后，我每个月都去看她。|I've visited her every month since then.
+?|Người kể nhặt được gì?|{do}|{do!}|{do!}
+?|Vì sao món đồ quan trọng?|Là quà của chồng bà cụ|Rất đắt tiền|Có tiền bên trong
+?|Bà cụ cảm ơn bằng gì?|{mon}|{mon!}|{mon!}
+# Lần đầu nấu {mon}|{ban} vào bếp và gặp rắc rối.
+N|{ban} chưa bao giờ nấu ăn, vì lúc nào cũng ăn ngoài.|{ban}さんはいつも外で食べるので、料理をしたことがありませんでした。|{ban}总是在外面吃，从来没做过饭。|{ban} always ate out and had never cooked before.
+N|{thu} vừa rồi, {ban} quyết định nấu {mon} mời bạn bè.|先週の{thu}、友達のために{mon}を作ることにしました。|上个{thu}，{ban}决定做{mon}请朋友吃。|Last {thu}, {ban} decided to make {mon} for some friends.
+N|{ban} xem công thức trên mạng và mua đủ mọi thứ.|インターネットで作り方を調べて、材料を全部買いました。|{ban}在网上查了做法，买齐了材料。|{ban} looked up the recipe online and bought everything.
+N|Nhưng vì mải nói chuyện điện thoại, món ăn bị cháy.|でも、電話で話しているうちに、焦げてしまいました。|可是因为一直在打电话，菜烧焦了。|But while talking on the phone, {ban} burned the food.
+N|Đúng lúc đó thì bạn bè bấm chuông.|ちょうどそのとき、友達が来ました。|就在这时，朋友们按了门铃。|Just then, the friends rang the bell.
+N|Mọi người cười rồi cùng nhau nấu lại từ đầu.|みんなは笑って、もう一度一緒に作り直しました。|大家笑了，然后一起重新做。|Everyone laughed, and they cooked it again together.
+N|{ban} nói đó là bữa tối vui nhất từ trước tới nay.|{ban}さんは、今までで一番楽しい夕食だったと言っています。|{ban}说，那是有生以来最开心的一顿晚饭。|{ban} says it was the most enjoyable dinner ever.
+?|Vì sao {ban} chưa từng nấu ăn?|Luôn ăn ngoài|Sợ lửa|Không có bếp
+?|Vì sao món ăn bị cháy?|Mải nói chuyện điện thoại|Ngủ quên|Bếp bị hỏng
+?|Cuối cùng mọi người làm gì?|Cùng nấu lại|Đi ăn ngoài|Về nhà
+# Học {lop} ở tuổi bảy mươi|Bà của {ban} bắt đầu điều mới.
+N|Bà của {ban} năm nay bảy mươi tuổi.|{ban}さんのおばあさんは今年七十歳です。|{ban}的奶奶今年七十岁。|{ban}'s grandmother is seventy this year.
+N|{bao} trước, bà bất ngờ đăng ký một lớp {lop}.|{bao}前、突然{lop}のクラスに申し込みました。|{bao}前，她突然报名参加了{lop}班。|{bao} ago, she suddenly signed up for a {lop} class.
+N|Cả nhà lo bà sẽ không theo kịp.|家族は、続けられないのではないかと心配しました。|家人都担心她跟不上。|The family worried that she couldn't keep up.
+N|Nhưng ngày nào bà cũng dậy sớm và luyện tập.|しかし、おばあさんは毎日早く起きて練習しました。|可是她每天早早起床练习。|But she got up early every day to practice.
+N|Bà nói học không phải để giỏi, mà để mỗi ngày có điều mong chờ.|上手になるためではなく、毎日楽しみがほしいのだそうです。|她说学习不是为了多厉害，而是为了每天都有盼头。|She says she isn't studying to be good, but to have something to look forward to.
+N|Giờ các bạn trong lớp đều gọi bà là "tiền bối".|今ではクラスのみんなに「先輩」と呼ばれています。|现在班里的同学都叫她"前辈"。|Now everyone in the class calls her "the senior student."
+N|Nhìn bà, {ban} cũng quyết định học lại từ {thu} này.|それを見て、{ban}さんも今度の{thu}からまた勉強を始めることにしました。|看着奶奶，{ban}也决定从这个{thu}开始重新学习。|Watching her, {ban} decided to start studying again this {thu}.
+?|Bà học gì?|{lop}|{lop!}|{lop!}
+?|Theo bà, học để làm gì?|Để ngày nào cũng có điều mong chờ|Để thi lấy bằng|Để kiếm tiền
+?|{ban} quyết định điều gì?|Học lại|Bỏ học|Dạy bà học
+# Ngày {tp} mất điện|Cả khu phố ngồi dưới ánh nến.
+N|Một tối {thu}, cả khu phố ở {tp} bị mất điện.|ある{thu}の夜、{tp}の町が停電しました。|一个{thu}的晚上，{tp}的一个小区停电了。|One {thu} night, the power went out in a neighborhood in {tp}.
+N|Không có tivi, không có mạng, ai cũng thấy chán.|テレビもインターネットも使えず、みんな退屈でした。|没有电视，也没有网络，大家都很无聊。|There was no TV and no Internet, and everyone was bored.
+N|{ban} mang ghế ra trước nhà và bắt đầu chơi đàn.|{ban}さんはいすを外に出して、ギターを弾き始めました。|{ban}搬了把椅子到门口，开始弹吉他。|{ban} took a chair outside and began to play the guitar.
+N|Hàng xóm lần lượt đi ra, có người mang theo {uong}.|近所の人が次々に出て来て、{uong}を持って来る人もいました。|邻居们一个接一个地走出来，有人还带来了{uong}。|One by one the neighbors came out, some bringing {uong}.
+N|Bọn trẻ chạy chơi dưới ánh trăng.|子どもたちは月の下で遊びました。|孩子们在月光下玩耍。|The children played in the moonlight.
+N|Khi có điện trở lại, không ai muốn vào nhà.|電気がついても、だれも家に入りたがりませんでした。|来电以后，谁也不想回家。|When the lights came back on, nobody wanted to go inside.
+N|Từ đó, tháng nào khu phố cũng có một "tối không điện".|それ以来、町では毎月「電気のない夜」を作っています。|从那以后，小区每个月都有一个"无电之夜"。|Since then, the neighborhood has held a "no-power night" every month.
+?|Lúc đầu mọi người thấy thế nào?|Chán|Vui|Sợ hãi
+?|Ai chơi đàn?|{ban}|{ban!}|{ban!}
+?|Sau đó khu phố làm gì?|Mỗi tháng có một tối không điện|Mua máy phát điện|Chuyển đi nơi khác
+# Bức thư gửi {nuoc}|Kết bạn qua thư.
+N|Hồi nhỏ, {ban} có một người bạn qua thư ở {nuoc}.|子どものころ、{ban}さんには{nuoc}に文通している友達がいました。|小时候，{ban}有一个住在{nuoc}的笔友。|As a child, {ban} had a pen friend in {nuoc}.
+N|Hai người viết cho nhau mỗi tháng một lá thư.|二人は毎月一通ずつ手紙を書きました。|两个人每个月互相写一封信。|They wrote each other a letter every month.
+N|Rồi vì bận học, họ dần dần không viết nữa.|しかし、勉強が忙しくなって、だんだん書かなくなりました。|后来因为学习忙，慢慢就不写了。|But they became busy with school and gradually stopped.
+N|Mười lăm năm sau, {ban} được công ty cử sang {nuoc}.|十五年後、{ban}さんは会社の仕事で{nuoc}へ行くことになりました。|十五年后，公司派{ban}去{nuoc}出差。|Fifteen years later, {ban} was sent to {nuoc} for work.
+N|{ban} thử tới địa chỉ cũ, tay cầm lá thư cuối cùng.|最後の手紙を持って、昔の住所を訪ねてみました。|{ban}拿着最后一封信，找到了以前的地址。|{ban} went to the old address with the last letter.
+N|Người mở cửa nhìn lá thư và kêu lên: "Là bạn à!"|ドアを開けた人は手紙を見て、「あなただったんですね」と叫びました。|开门的人看到信，叫了起来："是你啊！"|The person who opened the door saw the letter and cried, "It's you!"
+N|Tối hôm đó họ nói chuyện tới tận khuya.|その夜、二人は遅くまで話しました。|那天晚上，他们聊到了深夜。|That night they talked until very late.
+?|Vì sao họ ngừng viết thư?|Bận học|Cãi nhau|Mất địa chỉ
+?|{ban} sang {nuoc} để làm gì?|Công tác|Du lịch|Du học
+?|Người bạn nhận ra {ban} nhờ đâu?|Lá thư cũ|Giọng nói|Tấm ảnh
+# Quán {uong} ở góc phố|Quán nhỏ có một quy định lạ.
+N|Gần {noi} có một quán nhỏ chỉ bán {uong}.|{noi}の近くに、{uong}だけを出す小さな店があります。|{noi}附近有一家只卖{uong}的小店。|Near {noi}, there is a small shop that serves only {uong}.
+N|Trên cửa có dòng chữ: "Xin cất điện thoại đi."|ドアには「携帯電話はしまってください」と書いてあります。|门上写着："请收起手机。"|A sign on the door says, "Please put your phone away."
+N|Lúc đầu nhiều khách bỏ về vì thấy bất tiện.|最初は、不便だと言って帰る客も多かったそうです。|刚开始很多客人觉得不方便就走了。|At first, many customers left because it was inconvenient.
+N|Nhưng những người ở lại bắt đầu trò chuyện với nhau.|でも、残った人たちは、お互いに話し始めました。|但是留下来的人开始互相聊天。|But the people who stayed began to talk to each other.
+N|Có đôi đã quen nhau ở đây rồi cưới.|ここで出会って結婚した二人もいます。|有一对情侣就是在这里认识后结婚的。|One couple met here and got married.
+N|Chủ quán nói: "Tôi không bán đồ uống, tôi bán thời gian."|店の主人は「私は飲み物ではなく、時間を売っているんです」と言います。|老板说："我卖的不是饮料，而是时间。"|The owner says, "I don't sell drinks. I sell time."
+N|{thu} nào quán cũng kín chỗ.|{thu}はいつも満席です。|每个{thu}店里都坐满了人。|The shop is always full on {thu}.
+?|Quán có quy định gì?|Cất điện thoại|Không nói chuyện|Phải đặt chỗ trước
+?|Vì sao lúc đầu khách bỏ về?|Thấy bất tiện|Đồ uống dở|Giá quá đắt
+?|Chủ quán nói mình bán gì?|Thời gian|Đồ uống|Sách
+# {ban} và cơn mưa|Một lần trú mưa đổi cả công việc.
+N|Hôm ấy {ban} đi phỏng vấn thì trời đổ mưa.|その日、{ban}さんは面接に行く途中で雨に降られました。|那天{ban}去面试，路上突然下起了雨。|That day, {ban} was on the way to an interview when it started to rain.
+N|Không mang ô, {ban} đành trú dưới mái hiên {noi}.|傘がなかったので、{noi}の軒下で雨宿りをしました。|没带伞，只好在{noi}的屋檐下躲雨。|Without an umbrella, {ban} waited under the roof near {noi}.
+N|Bên cạnh có một người đàn ông cũng đang đợi tạnh mưa.|隣で、男の人も雨がやむのを待っていました。|旁边有一位先生也在等雨停。|Next to {ban}, a man was also waiting for the rain to stop.
+N|Hai người nói chuyện về {cd} rất hợp nhau.|二人は{cd}の話で盛り上がりました。|两个人聊起{cd}，非常投机。|They had a lively talk about {cd}.
+N|Khi {ban} tới nơi thì đã trễ hai mươi phút.|会社に着いたとき、もう二十分も遅れていました。|{ban}到公司的时候，已经迟到了二十分钟。|By the time {ban} arrived, it was twenty minutes late.
+N|Cửa phòng phỏng vấn mở ra, người ngồi trong chính là người đàn ông đó.|面接室のドアを開けると、そこに座っていたのはあの男の人でした。|面试室的门开了，坐在里面的正是那位先生。|The door opened, and the interviewer was that very man.
+N|Ông cười: "Ta phỏng vấn xong rồi, phải không?"|「面接はもう終わりましたよね」と、その人は笑いました。|他笑着说："我们已经面试完了，对吧？"|He smiled and said, "We've already finished the interview, haven't we?"
+?|{ban} định đi đâu?|Đi phỏng vấn|Đi học|Về nhà
+?|{ban} trú mưa ở đâu?|{noi}|{noi!}|{noi!}
+?|Người đàn ông là ai?|Người phỏng vấn|Bạn học cũ|Tài xế
+# Chuyến {xe} cuối ngày|Tài xế và vị khách quen.
+N|Bác tài lái chuyến {xe} cuối cùng từ {noi} đã hai mươi năm.|その運転手は二十年間、{noi}から出る最終の{xe}を運転しています。|这位司机开了二十年从{noi}出发的末班{xe}。|The driver has driven the last {xe} from {noi} for twenty years.
+N|Đêm nào cũng có một cô y tá lên xe lúc mười một giờ.|毎晩十一時に、一人の看護師が乗ってきます。|每天晚上十一点，都有一位护士上车。|Every night at eleven, a nurse gets on.
+N|Cô luôn ngồi ghế đầu và ngủ thiếp đi.|いつも一番前の席に座って、すぐ眠ってしまいます。|她总是坐在第一排，很快就睡着了。|She always sits in the front seat and falls asleep.
+N|Tới bến của cô, bác tài khẽ gọi: "Tới nơi rồi."|降りる所に着くと、運転手は「着きましたよ」と優しく起こします。|到站时，司机轻轻地说："到了。"|At her stop, the driver says softly, "We're here."
+N|Đêm cuối trước khi bác nghỉ hưu, cô không ngủ.|運転手が辞める前の最後の夜、彼女は眠りませんでした。|司机退休前的最后一晚，她没有睡。|On his last night before retiring, she stayed awake.
+N|Cô tặng bác {uong} nóng và một tấm thiệp.|彼女は温かい{uong}とカードを渡しました。|她送给司机一杯热{uong}和一张卡片。|She gave him some hot {uong} and a card.
+N|Trong thiệp viết: "Cảm ơn bác đã đưa cháu về nhà bảy nghìn lần."|カードには「七千回も家まで送ってくれて、ありがとう」と書いてありました。|卡片上写着："谢谢您送我回家七千次。"|The card said, "Thank you for taking me home seven thousand times."
+?|Cô khách làm nghề gì?|Y tá|Giáo viên|Tài xế
+?|Lên xe cô thường làm gì?|Ngủ|Đọc sách|Nói chuyện
+?|Vì sao đêm cuối đặc biệt?|Bác tài sắp nghỉ hưu|Cô ấy chuyển nhà|Xe bị hỏng
+# Vườn trên sân thượng|{ban} trồng rau giữa {tp}.
+N|{ban} sống ở tầng thượng một tòa nhà cũ ở {tp}.|{ban}さんは{tp}の古いビルの一番上に住んでいます。|{ban}住在{tp}一栋旧楼的顶层。|{ban} lives on the top floor of an old building in {tp}.
+N|Sân thượng rộng nhưng chỉ toàn rác.|屋上は広いのに、ごみだらけでした。|楼顶很大，却堆满了垃圾。|The roof was large but covered with trash.
+N|{ban} mất {bao} để dọn sạch, rồi mang đất lên trồng rau.|{bao}かけて片づけ、土を運んで野菜を植えました。|{ban}花了{bao}把它清理干净，然后运来土种菜。|It took {ban} {bao} to clean it up, bring in soil, and plant vegetables.
+N|Ban đầu hàng xóm phàn nàn vì nước chảy xuống dưới.|最初は、水が下に落ちると苦情を言われました。|一开始邻居抱怨水漏到楼下。|At first the neighbors complained about dripping water.
+N|{ban} sửa lại ống nước và chia cho mỗi nhà một túi rau.|{ban}さんは水道を直し、各家庭に野菜を配りました。|{ban}修好了水管，还给每家送了一袋菜。|{ban} fixed the pipes and gave each family a bag of vegetables.
+N|Tháng sau, có người mang hạt giống hoa tới góp.|翌月、花の種を持って来てくれる人がいました。|第二个月，有人带来了花的种子。|The next month, someone brought flower seeds.
+N|Giờ {thu} nào cả tòa nhà cũng lên đó ăn {mon}.|今では毎週{thu}に、みんなで屋上で{mon}を食べています。|现在每个{thu}，全楼的人都在楼顶一起吃{mon}。|Now everyone in the building eats {mon} up there every {thu}.
+?|Ban đầu sân thượng thế nào?|Toàn rác|Đầy hoa|Bị khóa
+?|Vì sao hàng xóm phàn nàn?|Nước chảy xuống dưới|Ồn ào|Có mùi hôi
+?|{ban} chia cho hàng xóm gì?|Rau|Hoa|Tiền
+# Bài học từ chiếc {may}|Sửa hay mua mới?
+N|Chiếc {may} của {ban} hỏng đúng lúc hết bảo hành.|{ban}さんの{may}は、保証が切れたとたんに壊れました。|{ban}的{may}刚过保修期就坏了。|{ban}'s {may} broke just after the warranty ended.
+N|Cửa hàng khuyên mua cái mới, giá {tien}.|店の人は{tien}の新しいのを買うようにすすめました。|店员建议买新的，要{tien}。|The store suggested buying a new one for {tien}.
+N|{ban} tiếc nên mang tới tiệm sửa nhỏ cạnh {noi}.|もったいないと思って、{noi}の横の小さな修理屋に持って行きました。|{ban}觉得可惜，就拿到{noi}旁边的小修理店。|Not wanting to waste it, {ban} took it to a small repair shop near {noi}.
+N|Ông thợ chỉ thay một con ốc và lấy rất ít tiền.|職人はねじを一つ替えただけで、お金もほとんど取りませんでした。|师傅只换了一颗螺丝，收了很少的钱。|The repairman changed one screw and charged very little.
+N|Ông nói: "Đồ vật cũng như người, thường chỉ hỏng một chỗ nhỏ."|「物も人と同じで、悪いのはたいてい小さな所だけですよ」と言いました。|他说："东西跟人一样，坏的常常只是一个小地方。"|He said, "Things are like people. Usually only one small part is broken."
+N|{ban} nhớ tới người bạn mà mình giận đã {bao}.|{ban}さんは、{bao}も口をきいていない友達のことを思い出しました。|{ban}想起了那个自己生了{bao}气的朋友。|{ban} thought of a friend who hadn't gotten a call for {bao}.
+N|Tối đó, {ban} gọi điện làm lành.|その晩、{ban}さんは電話をかけて仲直りしました。|当天晚上，{ban}就打电话跟朋友和好了。|That evening, {ban} called to make up.
+?|Cửa hàng khuyên gì?|Mua cái mới|Mang đi sửa|Trả lại tiền
+?|Ông thợ đã làm gì?|Thay một con ốc|Thay cả máy|Không sửa được
+?|Cuối cùng {ban} làm gì?|Gọi điện làm lành với bạn|Mua cái mới|Mở tiệm sửa đồ
+# Thử sống không {uong}|Thử thách trong {bao}.
+N|{ban} nghiện {uong}, ngày nào cũng uống năm, sáu cốc.|{ban}さんは{uong}が大好きで、毎日五、六杯も飲んでいました。|{ban}特别爱喝{uong}，每天要喝五六杯。|{ban} loved {uong} and had five or six cups a day.
+N|Một hôm bạn đố {ban} nhịn trong {bao}.|ある日、友達に「{bao}やめられるか」と言われました。|有一天，朋友跟{ban}打赌，看能不能{bao}不喝。|One day a friend bet that {ban} couldn't stop for {bao}.
+N|Hai ngày đầu, {ban} đau đầu và hay cáu.|最初の二日間は頭が痛くて、いらいらしました。|头两天，{ban}头疼，还容易发脾气。|For the first two days, {ban} had headaches and got angry easily.
+N|Đến ngày thứ năm thì bắt đầu ngủ ngon hơn.|五日目からは、よく眠れるようになりました。|从第五天开始，睡得越来越好。|From the fifth day, {ban} began to sleep better.
+N|Số tiền tiết kiệm được, {ban} dùng mua {do} mới.|節約したお金で、新しい{do}を買いました。|{ban}用省下来的钱买了一个新的{do}。|{ban} used the money saved to buy a new {do}.
+N|Hết hạn, {ban} vẫn uống, nhưng chỉ một cốc mỗi ngày.|約束の日が過ぎてからも、一日一杯だけにしています。|期限过后，{ban}还是喝，但每天只喝一杯。|After that, {ban} went back to it, but only one cup a day.
+N|"Uống ít lại thấy ngon hơn," {ban} nói.|「少しだけ飲むほうが、おいしいですよ」と{ban}さんは言います。|"喝得少，反而觉得更好喝。"{ban}说。|"It tastes better when you have less," says {ban}.
+?|Trước đây {ban} uống bao nhiêu?|Năm, sáu cốc mỗi ngày|Một cốc mỗi ngày|Hai cốc mỗi tuần
+?|Hai ngày đầu {ban} thấy sao?|Đau đầu, hay cáu|Rất khỏe|Buồn ngủ
+?|Tiền tiết kiệm được dùng làm gì?|Mua {do}|Mua {do!}|Đi du lịch
+# Người bán {mon} ở {tp}|Một xe hàng nhỏ và lời hứa.
+N|Ở {tp}, có một ông cụ bán {mon} bằng xe đẩy.|{tp}に、屋台で{mon}を売るおじいさんがいます。|在{tp}，有一位推着小车卖{mon}的老爷爷。|In {tp}, there is an old man who sells {mon} from a cart.
+N|Giá vẫn y như hai mươi năm trước.|値段は二十年前と同じです。|价格跟二十年前一样。|His prices are the same as twenty years ago.
+N|Có người hỏi sao ông không tăng giá.|どうして値上げしないのかと聞く人がいました。|有人问他为什么不涨价。|Someone asked why he doesn't raise them.
+N|Ông kể hồi trẻ, có hôm ông đói mà không có tiền.|若いころ、お金がなくておなかがすいていた日があったそうです。|他说，年轻的时候，有一天他又饿又没有钱。|He said that once, when he was young, he was hungry and had no money.
+N|Một người lạ đã cho ông ăn và nói: "Sau này cậu giúp người khác nhé."|知らない人が食べさせてくれて、「いつかだれかを助けてあげて」と言いました。|一个陌生人请他吃了饭，说："以后你也帮帮别人吧。"|A stranger gave him food and said, "Someday, help someone else."
+N|Từ đó, sinh viên nghèo tới ăn, ông không lấy tiền.|それで、お金のない学生からは代金を取りません。|所以穷学生来吃，他从来不收钱。|That's why he never takes money from poor students.
+N|Ông nói mình đang trả một món nợ rất ngon.|「とてもおいしい借りを返しているんだよ」とおじいさんは笑います。|他笑着说，自己在还一笔很好吃的债。|He says he is paying back a very delicious debt.
+?|Giá bán thế nào?|Hai mươi năm không đổi|Tăng mỗi năm|Rất đắt
+?|Ai được ăn miễn phí?|Sinh viên nghèo|Trẻ em|Người già
+?|Vì sao ông làm vậy?|Từng được người lạ giúp|Muốn nổi tiếng|Không cần tiền
+# Ngày làm bố của {ban}|Trông con một mình lần đầu.
+N|Vợ đi công tác {nuoc}, {ban} ở nhà trông con {bao}.|妻が{nuoc}へ出張して、{ban}さんは{bao}、一人で子どもの世話をしました。|妻子去{nuoc}出差，{ban}一个人在家照顾孩子{bao}。|{ban}'s wife went to {nuoc} on business, so he looked after their child alone for {bao}.
+N|Anh nghĩ chuyện đó dễ thôi.|簡単なことだと思っていました。|他觉得这很简单。|He thought it would be easy.
+N|Sáng đầu tiên, anh cho con mặc áo ngược và quên cặp.|最初の朝、服を後ろ前に着せて、かばんも忘れました。|第一天早上，他给孩子把衣服穿反了，还忘了带书包。|The first morning, he put the child's shirt on backward and forgot the school bag.
+N|Buổi tối anh nấu {mon}, con bảo không giống mẹ nấu.|夜は{mon}を作りましたが、「ママのと違う」と言われました。|晚上他做了{mon}，孩子说跟妈妈做的不一样。|In the evening he made {mon}, but the child said it wasn't like Mom's.
+N|Tới cuối tuần, hai bố con đã tự nghĩ ra món riêng.|週末には、二人だけの新しい料理ができました。|到了周末，父子俩发明了自己的菜。|By the weekend, the two had invented their own dish.
+N|Khi vợ về, nhà cửa hơi bừa nhưng đầy tiếng cười.|妻が帰ったとき、家は散らかっていましたが、笑い声でいっぱいでした。|妻子回来时，家里有点儿乱，却充满了笑声。|When his wife returned, the house was messy but full of laughter.
+N|{ban} ôm vợ và nói: "Mỗi ngày em vất vả quá."|{ban}さんは妻に「毎日大変だったんだね」と言いました。|{ban}对妻子说："你每天太辛苦了。"|{ban} hugged her and said, "You work so hard every day."
+?|Người vợ đi đâu?|{nuoc}|{nuoc!}|{nuoc!}
+?|Sáng đầu tiên có chuyện gì?|Mặc áo ngược cho con|Con bị ốm|Nhà mất điện
+?|Anh ấy hiểu ra điều gì?|Vợ vất vả mỗi ngày|Nấu ăn rất dễ|Con thích đi xa
+# Thư viện của {ban}|Sách cũ trên {xe}.
+N|Làng của {ban} không có thư viện, chỗ gần nhất ở tận {tp}.|{ban}さんの村には図書館がなく、一番近くても{tp}でした。|{ban}的村子没有图书馆，最近的在{tp}。|{ban}'s village had no library. The nearest was in {tp}.
+N|Năm mười hai tuổi, {ban} phải đi {xe} hai tiếng mới mượn được sách.|十二歳のとき、本を借りるために{xe}で二時間かけて行っていました。|十二岁时，{ban}要坐两个小时{xe}才能借到书。|At twelve, {ban} rode the {xe} for two hours just to borrow books.
+N|Lớn lên, {ban} mua một chiếc xe tải cũ và chất đầy sách.|大人になって、古いトラックを買い、本をたくさん積みました。|长大以后，{ban}买了一辆旧卡车，装满了书。|As an adult, {ban} bought an old truck and filled it with books.
+N|{thu} nào chiếc xe cũng ghé năm ngôi làng.|トラックは毎週{thu}に五つの村を回ります。|每个{thu}，这辆车都会去五个村子。|Every {thu}, the truck visits five villages.
+N|Trẻ con chạy theo từ xa, vừa chạy vừa reo.|子どもたちは遠くから見つけて、喜んで走って来ます。|孩子们老远就跑过来，一边跑一边叫。|Children come running and cheering from far away.
+N|Có em trả sách kèm một bức tranh cảm ơn.|本と一緒に、お礼の絵を返してくれる子もいます。|有的孩子还书时，会夹一张感谢的画。|Some return the books with a thank-you picture inside.
+N|{ban} dán hết tranh lên thành xe.|{ban}さんはその絵を全部トラックに貼っています。|{ban}把这些画都贴在了车上。|{ban} puts all the pictures on the side of the truck.
+?|Hồi nhỏ {ban} mượn sách ở đâu?|{tp}|{tp!}|Trong làng
+?|Chiếc xe đi vào hôm nào?|{thu}|{thu!}|{thu!}
+?|Tranh của bọn trẻ được để ở đâu?|Dán lên xe|Trong thư viện|Ở nhà {ban}
+# Cuộc thi chạy ở {tp}|Người về cuối được nhớ nhất.
+N|{ban} tham gia cuộc thi chạy ở {tp} lần đầu tiên.|{ban}さんは初めて{tp}のマラソン大会に出ました。|{ban}第一次参加{tp}的长跑比赛。|{ban} entered a race in {tp} for the first time.
+N|Dù đã tập {bao}, {ban} vẫn chạy chậm hơn mọi người.|{bao}練習しましたが、ほかの人より遅いままでした。|虽然练了{bao}，{ban}还是跑得比别人慢。|Even after training for {bao}, {ban} was slower than everyone else.
+N|Trời bắt đầu mưa, khán giả lần lượt ra về.|雨が降り始めて、見ている人も帰っていきました。|天下起了雨，观众陆续离开了。|It started to rain, and the crowd began to leave.
+N|{ban} định bỏ cuộc thì nghe có tiếng gọi tên mình.|やめようと思ったとき、名前を呼ぶ声が聞こえました。|{ban}正想放弃，忽然听到有人喊自己的名字。|{ban} was about to give up when a voice called out.
+N|{nha} đứng đợi ở vạch đích, tay cầm {do}.|{nha}が{do}を持って、ゴールで待っていました。|{nha}拿着{do}，在终点等着。|There, waiting at the finish line with a {do}, was {ban}'s {nha}.
+N|{ban} chạy tiếp và về cuối cùng.|{ban}さんは走り続けて、最後にゴールしました。|{ban}继续跑，最后一个到达终点。|{ban} kept running and finished last.
+N|Ban tổ chức tặng một huy chương ghi: "Không bỏ cuộc."|大会の人が「あきらめなかった賞」をくれました。|主办方颁给{ban}一枚奖牌，上面写着"永不放弃"。|The organizers gave {ban} a medal that said, "Never gave up."
+?|{ban} đã tập trong bao lâu?|{bao}|{bao!}|{bao!}
+?|Ai đợi ở vạch đích?|{nha}|{nha!}|{nha!}
+?|Kết quả của {ban} thế nào?|Về cuối nhưng được huy chương|Về nhất|Bỏ cuộc giữa chừng
+# Hàng xóm khó tính|{ban} và ông cụ tầng dưới.
+N|Ông cụ tầng dưới lúc nào cũng gõ trần nhà khi {ban} tập {lop}.|{ban}さんが{lop}の練習をすると、下の階のおじいさんがいつも天井をたたきます。|{ban}一练{lop}，楼下的老爷爷就敲天花板。|Whenever {ban} practices {lop}, the old man downstairs knocks on the ceiling.
+N|{ban} nghĩ ông rất ghét mình.|{ban}さんは、嫌われているのだと思っていました。|{ban}以为他很讨厌自己。|{ban} thought he hated the noise.
+N|Rồi suốt {bao}, không còn tiếng gõ nào nữa.|ところが、{bao}も音がしなくなりました。|可是有{bao}，再也没有敲击声了。|Then for {bao}, there was no knocking at all.
+N|Lo lắng, {ban} xuống bấm chuông.|心配になって、{ban}さんは下へ行ってみました。|{ban}很担心，就下楼按了门铃。|Worried, {ban} went down and rang the bell.
+N|Ông mở cửa, chân bó bột: "Cuối cùng cũng có người tới!"|おじいさんは足をけがしていて、「やっとだれか来てくれた」と言いました。|老爷爷开了门，腿上打着石膏："终于有人来了！"|The old man opened the door with a broken leg. "Somebody came at last!" he said.
+N|Hóa ra ông gõ trần là để chào.|天井をたたいていたのは、あいさつのつもりだったのです。|原来他敲天花板是在打招呼。|It turned out that the knocking was his way of saying hello.
+N|Từ đó, mỗi {thu} {ban} đều xuống ăn {mon} với ông.|それから、毎週{thu}に二人で{mon}を食べています。|从那以后，每个{thu}{ban}都下楼跟他一起吃{mon}。|Since then, they have eaten {mon} together every {thu}.
+?|{ban} tưởng ông cụ thế nào?|Ghét mình|Quý mình|Bị điếc
+?|Vì sao ông không gõ nữa?|Bị đau chân|Chuyển nhà|Đi du lịch
+?|Ông gõ trần để làm gì?|Để chào|Để phàn nàn|Để sửa nhà

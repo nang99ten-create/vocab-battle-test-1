@@ -1,0 +1,150 @@
+# Bàn về {cd}|Vì sao {cd} được chú ý nhiều như vậy.
+N|Vài năm gần đây, {cd} được nhắc tới khắp nơi, từ báo chí tới bàn ăn gia đình.|近年、{cd}は新聞でも家庭の食卓でも話題に上るようになった。|近年来，从媒体报道到家庭餐桌，{cd}成了人们谈论的热门话题。|In recent years, {cd} has become a topic everywhere, from newspapers to family dinner tables.
+N|Người ủng hộ cho rằng nó giúp xã hội vận hành hiệu quả hơn.|賛成する人は、それによって社会がより効率的になると主張する。|支持者认为，它能让社会运转得更有效率。|Supporters argue that it makes society run more efficiently.
+N|Tuy nhiên, lợi ích ấy không chia đều cho tất cả mọi người.|しかし、その恩恵がすべての人に等しく行き渡るわけではない。|然而，这些好处并没有平均地分给每一个人。|However, its benefits are not shared equally by everyone.
+N|Theo một khảo sát ở {tp}, chỉ {pt} người được hỏi nói cuộc sống của họ thật sự thay đổi.|{tp}で行われた調査では、生活が実際に変わったと答えた人は{pt}にすぎなかった。|{tp}的一项调查显示，只有{pt}的受访者表示自己的生活真正发生了改变。|In a survey carried out in {tp}, only {pt} of respondents said their lives had actually changed.
+N|Con số này cho thấy khoảng cách giữa lời hứa và thực tế.|この数字は、期待と現実の間に隔たりがあることを示している。|这个数字说明，承诺与现实之间还有一段距离。|This figure shows the gap between promise and reality.
+N|Điều cần bàn không phải là nên hay không nên, mà là làm thế nào để không ai bị bỏ lại.|問うべきなのは是非ではなく、だれも取り残さないためにどうするかである。|该讨论的不是要不要做，而是怎样做才能不让任何人掉队。|The question is not whether to do it, but how to do it without leaving anyone behind.
+?|Bài viết nói về đề tài gì?|{cd}|{cd!}|{cd!}
+?|Bao nhiêu người nói cuộc sống thật sự thay đổi?|{pt}|{pt!}|{pt!}
+?|Theo người viết, điều quan trọng nhất là gì?|Không để ai bị bỏ lại|Làm càng nhanh càng tốt|Dừng hẳn lại
+# Quyết định của {bp}|Một thay đổi nhỏ trong cách họp.
+N|Mùa xuân năm nay, {bp} quyết định cắt một nửa số cuộc họp.|この春、{bp}は会議の数を半分に減らすことを決めた。|今年春天，{bp}决定把会议减少一半。|This spring, {bp} decided to cut the number of meetings in half.
+N|Ban đầu, nhiều người lo rằng thông tin sẽ không được chia sẻ đầy đủ.|当初は、情報が十分に共有されなくなるのではないかと心配する声が多かった。|起初，很多人担心信息无法充分共享。|At first, many people worried that information would not be shared properly.
+N|Thay cho họp, mỗi người viết một bản tóm tắt ngắn vào sáng {thu}.|会議の代わりに、{thu}の朝に各自が短い報告を書くことになった。|作为替代，每个人在{thu}早上写一份简短的总结。|Instead of meeting, everyone now writes a short summary on {thu} morning.
+N|Sau {bao}, thời gian làm thêm giảm {pt}.|{bao}後、残業時間は{pt}減少した。|{bao}后，加班时间减少了{pt}。|After {bao}, overtime had fallen by {pt}.
+N|Trưởng phòng nói rằng viết ra khiến người ta suy nghĩ kỹ hơn trước khi lên tiếng.|部長は、書くことで発言の前によく考えるようになったと話す。|部门经理说，写下来会让人在发言之前想得更清楚。|The manager says that writing things down makes people think more carefully before they speak.
+N|Dù vậy, những việc cần lắng nghe nhau thì vẫn nên gặp trực tiếp.|とはいえ、互いの気持ちを聞くべき場面では、やはり直接会うほうがよい。|不过，需要倾听彼此想法的事情，还是当面谈比较好。|Even so, when people need to listen to each other, it is still better to meet in person.
+?|Bộ phận nào thay đổi cách họp?|{bp}|{bp!}|{bp!}
+?|Thời gian làm thêm giảm bao nhiêu?|{pt}|{pt!}|{pt!}
+?|Khi nào vẫn nên gặp trực tiếp?|Khi cần lắng nghe nhau|Khi cần nộp báo cáo|Khi có khách hàng mới
+# Xưởng {hang} trăm năm|Một xưởng nhỏ tìm cách sống sót.
+N|Ở ngoại ô {tp}, có một xưởng làm {hang} đã hoạt động hơn một trăm năm.|{tp}の郊外に、百年以上続く{hang}の工場がある。|在{tp}郊区，有一家生产{hang}、已经营了一百多年的工厂。|On the outskirts of {tp}, there is a workshop that has been making {hang} for over a hundred years.
+N|Mười năm trước, hàng giá rẻ tràn vào và doanh thu giảm {pt}.|十年前、安い製品が大量に入ってきて、売り上げは{pt}落ち込んだ。|十年前，廉价产品大量涌入，工厂的销售额下降了{pt}。|Ten years ago, cheap products flooded the market and sales dropped by {pt}.
+N|Người chủ trẻ từ chối giảm chất lượng để cạnh tranh về giá.|若い経営者は、価格競争のために品質を下げることを拒んだ。|年轻的老板不愿意为了打价格战而降低质量。|The young owner refused to lower the quality to compete on price.
+N|Thay vào đó, anh nhận sửa miễn phí mọi sản phẩm mà xưởng từng bán ra.|その代わりに、これまで売った製品をすべて無料で修理することにした。|相反，他决定免费维修工厂卖出去的每一件产品。|Instead, he offered to repair, free of charge, everything the workshop had ever sold.
+N|Khách quen kể cho nhau nghe, và đơn đặt hàng dần quay lại, có cả từ {nuoc}.|その話が客の間で広まり、{nuoc}からも含めて注文が少しずつ戻ってきた。|老顾客口口相传，订单渐渐多了起来，其中还有来自{nuoc}的。|Loyal customers spread the word, and orders slowly came back, some of them from {nuoc}.
+N|Theo anh, thứ người ta mua không chỉ là đồ vật mà còn là sự yên tâm.|彼によれば、客が買っているのは物だけではなく、安心なのだという。|他认为，人们买的不仅是东西，更是一份安心。|In his view, people are buying not only an object but also peace of mind.
+?|Xưởng này làm gì?|{hang}|{hang!}|{hang!}
+?|Người chủ trẻ đã làm gì để giữ khách?|Sửa miễn phí sản phẩm đã bán|Giảm giá một nửa|Chuyển xưởng ra nước ngoài
+?|Đơn hàng còn đến từ nước nào?|{nuoc}|{nuoc!}|{nuoc!}
+# Người trẻ rời {tp}|Một thành phố lớn không còn hấp dẫn như trước.
+N|Lần đầu tiên sau hai mươi năm, số người trẻ rời {tp} nhiều hơn số người chuyển đến.|二十年ぶりに、{tp}を離れる若者の数が転入する若者を上回った。|二十年来，离开{tp}的年轻人第一次超过了搬来的年轻人。|For the first time in twenty years, more young people left {tp} than moved there.
+N|Tiền thuê nhà tăng {pt}, trong khi lương hầu như không đổi.|家賃は{pt}上がったのに、給料はほとんど変わっていない。|房租上涨了{pt}，工资却几乎没有变化。|Rents have gone up by {pt}, while wages have hardly changed.
+N|Nhờ {cd}, nhiều người nhận ra họ không nhất thiết phải sống ở trung tâm.|{cd}が広がり、都心に住む必要はないと気づいた人も多い。|随着{cd}的发展，很多人发现自己不一定非要住在市中心。|Thanks to {cd}, many people have realized that they do not need to live in the center.
+N|{ban}, hai mươi tám tuổi, vừa chuyển về một thị trấn ven biển.|二十八歳の{ban}さんは、最近海辺の町に引っ越した。|二十八岁的{ban}刚刚搬到了一个海边小镇。|{ban}, who is twenty-eight, has just moved to a small town by the sea.
+N|"Thu nhập ít đi, nhưng tôi có thời gian để {thich}", {ban} nói.|「収入は減りましたが、{thich}を楽しむ時間ができました」と{ban}さんは言う。|“收入少了，但我有时间{thich}了。”{ban}说。|"I earn less, but I finally have time for {thich}," {ban} says.
+N|Các chuyên gia cho rằng thành phố cần thay đổi nếu muốn giữ chân thế hệ này.|専門家は、この世代を引き止めたいなら都市の側が変わる必要があると指摘する。|专家指出，城市如果想留住这一代人，就必须做出改变。|Experts say the city must change if it wants to keep this generation.
+?|Bài viết nói về thành phố nào?|{tp}|{tp!}|{tp!}
+?|Tiền thuê nhà tăng bao nhiêu?|{pt}|{pt!}|{pt!}
+?|{ban} chuyển đi đâu?|Một thị trấn ven biển|Một thành phố lớn hơn|Ra nước ngoài
+# Sai lầm của người thầy thuốc|Một bác sĩ kể lại bài học khó quên.
+N|Hai mươi năm trước, tôi từng chẩn đoán sai cho một bệnh nhân.|二十年前、私はある患者の診断を誤ったことがある。|二十年前，我曾经误诊过一位病人。|Twenty years ago, I once gave a patient the wrong diagnosis.
+N|Người ấy chỉ nói rằng mình {benh}, và tôi đã vội kết luận.|その人は「{benh}」と言っただけで、私は急いで結論を出してしまった。|他只说自己{benh}，我就匆忙下了结论。|He only told me he had {benh}, and I jumped to a conclusion.
+N|May mắn là một đồng nghiệp trẻ đã nghi ngờ và đề nghị kiểm tra lại.|幸い、若い同僚が疑問を持ち、再検査を提案してくれた。|幸好一位年轻同事产生了怀疑，建议重新检查。|Fortunately, a young colleague had doubts and suggested checking again.
+N|Tôi đến tận giường bệnh để xin lỗi, nghĩ rằng mình sẽ bị trách mắng.|私は責められる覚悟で病室へ行き、謝罪した。|我做好了挨骂的准备，到病床前向他道歉。|I went to his bedside to apologize, expecting to be blamed.
+N|Nhưng ông chỉ nói: "Bác sĩ chịu nhận sai thì tôi mới dám tin."|ところが彼は「間違いを認める先生だからこそ信じられます」と言った。|可他只说：“肯承认错误的医生，我才敢相信。”|But he only said, "I can trust a doctor who admits a mistake."
+N|Từ đó, trước khi kết luận, tôi luôn hỏi thêm một câu nữa.|それ以来、結論を出す前に必ずもう一つ質問することにしている。|从那以后，在下结论之前，我总会再多问一个问题。|Since then, I have always asked one more question before reaching a conclusion.
+?|Người bệnh nói mình bị sao?|{benh}|{benh!}|{benh!}
+?|Ai phát hiện chỗ sai?|Một đồng nghiệp trẻ|Người nhà bệnh nhân|Chính bệnh nhân
+?|Người bệnh phản ứng thế nào khi được xin lỗi?|Càng tin bác sĩ hơn|Đòi đổi bác sĩ|Không nói gì
+# {may} và lòng tham|Vì sao đồ mới không làm ta vui lâu.
+N|Tháng trước tôi mua một chiếc {may} mới, dù cái cũ vẫn còn dùng tốt.|先月、古い物がまだ使えるのに、新しい{may}を買ってしまった。|上个月，旧的明明还能用，我却买了一个新{may}。|Last month I bought a new {may}, although the old one still worked perfectly well.
+N|Niềm vui kéo dài đúng {bao}.|喜びが続いたのは、わずか{bao}だった。|这份快乐只持续了{bao}。|The pleasure lasted exactly {bao}.
+N|Các nhà tâm lý gọi đó là sự thích nghi: ta nhanh chóng quen với mọi thứ mình có.|心理学では、人は手に入れた物にすぐ慣れてしまうと言われている。|心理学家认为，人很快就会习惯自己拥有的一切。|Psychologists call this adaptation: we quickly get used to whatever we have.
+N|Quảng cáo lợi dụng đúng điểm yếu ấy để khiến ta muốn nhiều hơn.|広告はまさにその弱点を利用して、もっと欲しいと思わせる。|广告正是利用了这个弱点，让我们想要得到更多。|Advertising takes advantage of this weakness to make us want more.
+N|Ngược lại, những trải nghiệm như một buổi {thich} cùng bạn bè lại ở lại rất lâu trong trí nhớ.|それに対して、友人と{thich}を楽しんだような経験は長く記憶に残る。|相反，和朋友一起{thich}这样的经历，却会长久地留在记忆里。|By contrast, experiences such as {thich} with friends stay in our memory for a long time.
+N|Có lẽ câu hỏi nên đặt ra trước khi mua là: một năm nữa mình còn nhớ tới nó không?|買う前に「一年後もこれを覚えているだろうか」と自分に問うべきなのかもしれない。|也许买东西之前应该问问自己：一年以后，我还会记得它吗？|Perhaps the question to ask before buying is this: will I still remember it a year from now?
+?|Người viết mua món gì?|{may}|{may!}|{may!}
+?|Niềm vui kéo dài bao lâu?|{bao}|{bao!}|{bao!}
+?|Theo bài viết, điều gì ở lại lâu trong trí nhớ?|Những trải nghiệm|Đồ đắt tiền|Quảng cáo hay
+# Bảo tàng nhỏ ở {tp}|Nơi trưng bày những thứ bình thường.
+N|Trong một con hẻm ở {tp}, có một bảo tàng chỉ rộng bằng một căn phòng.|{tp}の路地に、部屋一つ分の広さしかない博物館がある。|在{tp}的一条小巷里，有一座只有一个房间那么大的博物馆。|In an alley in {tp}, there is a museum no bigger than a single room.
+N|Ở đó không có vàng bạc, chỉ có đồ dùng hằng ngày của người dân trong vùng.|金や宝石はなく、地域の人々が使った日用品だけが並んでいる。|那里没有金银珠宝，只有当地人用过的日常用品。|There is no gold or silver there, only everyday things used by local people.
+N|Mỗi món đồ kèm theo một câu chuyện do chính chủ nhân viết tay.|一つ一つに、持ち主が手書きした物語が添えられている。|每件物品旁边，都有主人亲手写下的故事。|Each object comes with a story handwritten by its owner.
+N|Tôi đứng rất lâu trước một chiếc {do} cũ của một người {nha} đã mất.|亡くなった{nha}の古い{do}の前で、私は長い間立ち止まった。|在一位已故{nha}留下的旧{do}前，我站了很久。|I stood for a long time in front of an old {do} that had belonged to someone's late {nha}.
+N|Người sáng lập nói rằng lịch sử không chỉ thuộc về những người nổi tiếng.|創設者は、歴史は有名人だけのものではないと語る。|创办人说，历史并不只属于名人。|The founder says that history does not belong only to famous people.
+N|Trước khi về, khách được mời để lại một món đồ của chính mình.|帰る前に、来館者は自分の物を一つ残していくように勧められる。|离开之前，参观者会被邀请留下一件自己的东西。|Before leaving, visitors are invited to leave behind an object of their own.
+?|Bảo tàng nằm ở thành phố nào?|{tp}|{tp!}|{tp!}
+?|Người viết đứng lâu trước món đồ gì?|{do}|{do!}|{do!}
+?|Bảo tàng trưng bày gì?|Đồ dùng hằng ngày của người dân|Vàng bạc châu báu|Tranh của họa sĩ nổi tiếng
+# Lời từ chối của {ban}|Khi nói không là một kỹ năng.
+N|{ban} nổi tiếng trong công ty vì chưa bao giờ từ chối ai.|{ban}さんは、決して断らない人として社内で知られていた。|{ban}在公司里出了名地好说话，从来不拒绝别人。|{ban} was known in the company for never saying no to anyone.
+N|Ai nhờ {lam}, {ban} cũng gật đầu, kể cả vào tối {thu}.|「{lam}」という仕事を頼まれれば、{thu}の夜でも引き受けていた。|不管谁请{ban}帮忙{lam}，哪怕是{thu}晚上，{ban}也会答应。|Whenever someone asked for help to {lam}, {ban} agreed, even on a {thu} night.
+N|Kết quả là việc của chính mình ngày càng chậm, và sức khỏe cũng sa sút.|その結果、自分の仕事は遅れ、体調まで崩してしまった。|结果，自己的工作越拖越久，身体也垮了下来。|As a result, {ban}'s own work fell behind, and so did {ban}'s health.
+N|Một người bạn khuyên: "Nhận lời với người khác tức là từ chối chính mình."|ある友人は「人に『はい』と言うことは、自分に『いいえ』と言うことだ」と忠告した。|一位朋友劝{ban}说：“答应别人，就等于拒绝自己。”|A friend warned, "Every yes to someone else is a no to yourself."
+N|{ban} bắt đầu tập nói: "Tôi muốn giúp, nhưng tuần này thì không được."|{ban}さんは「お手伝いしたいのですが、今週は難しいです」と言う練習を始めた。|{ban}开始练习这样说：“我很想帮忙，但是这周不行。”|{ban} started practicing this sentence: "I'd like to help, but I can't this week."
+N|Điều bất ngờ là đồng nghiệp lại tôn trọng {ban} hơn trước.|意外なことに、同僚たちは以前よりも{ban}さんを尊重するようになった。|出乎意料的是，同事们反而比以前更尊重{ban}了。|Surprisingly, colleagues came to respect {ban} more than before.
+?|Mọi người hay nhờ {ban} việc gì?|{lam}|{lam!}|{lam!}
+?|Vì sao sức khỏe {ban} sa sút?|Vì nhận quá nhiều việc|Vì ăn uống thất thường|Vì đi công tác nhiều
+?|Sau khi biết từ chối, đồng nghiệp thế nào?|Tôn trọng hơn|Giận và xa lánh|Không nhận ra gì
+# Dòng sông của {tp}|Một dòng sông chết đã sống lại.
+N|Bốn mươi năm trước, con sông chảy qua {tp} đen và bốc mùi.|四十年前、{tp}を流れる川は黒く濁り、悪臭を放っていた。|四十年前，流经{tp}的那条河又黑又臭。|Forty years ago, the river running through {tp} was black and smelled terrible.
+N|Nhà máy đổ nước thải thẳng ra sông, còn người dân thì quay lưng lại với nó.|工場は廃水をそのまま流し、住民は川に背を向けて暮らしていた。|工厂把废水直接排进河里，居民们也对它视而不见。|Factories poured waste straight into it, and residents turned their backs on it.
+N|Sự thay đổi bắt đầu từ một {nghe} về hưu, mỗi sáng nhặt rác một mình.|変化は、毎朝一人でごみを拾う、元{nghe}の行動から始まった。|改变始于一位退休的{nghe}，他每天早上独自捡垃圾。|The change began with a retired person who had worked as {nghe} and picked up trash alone every morning.
+N|Sau {bao}, có thêm mười người, rồi một trăm người tham gia.|{bao}後には十人、やがて百人が加わった。|{bao}后，有十个人加入，后来增加到一百人。|After {bao}, ten people had joined, and later a hundred.
+N|Dưới áp lực của dư luận, thành phố ban hành quy định mới và phạt nặng các nhà máy vi phạm.|世論に押されて、市は新しい規則を定め、違反した工場に重い罰金を科した。|在舆论的压力下，市政府出台了新规定，对违规工厂处以重罚。|Under public pressure, the city passed new rules and fined factories that broke them.
+N|Ngày nay cá đã trở lại, và trẻ con lại {thich} bên bờ sông.|今では魚が戻り、川辺で{thich}を楽しむ子どもの姿も見られる。|如今，鱼儿回来了，孩子们又可以在河边{thich}了。|Today the fish have returned, and children enjoy {thich} by the river again.
+?|Con sông ở thành phố nào?|{tp}|{tp!}|{tp!}
+?|Ai bắt đầu sự thay đổi?|Một {nghe} về hưu|Một nhóm học sinh|Chủ nhà máy
+?|Thành phố đã làm gì với nhà máy vi phạm?|Phạt nặng|Hỗ trợ tiền|Chuyển ra nước ngoài
+# Học ngoại ngữ khi đã lớn|Người lớn có thật sự học kém hơn trẻ con?
+N|Nhiều người tin rằng qua tuổi ba mươi thì không thể học giỏi ngoại ngữ.|三十歳を過ぎると外国語は身につかないと信じている人は多い。|很多人相信，过了三十岁就学不好外语了。|Many people believe that after thirty you can no longer learn a language well.
+N|Nghiên cứu cho thấy điều đó chỉ đúng một phần, chủ yếu ở phát âm.|研究によれば、それが当てはまるのは主に発音に限られる。|研究表明，这种说法只说对了一部分，主要是指发音方面。|Research shows that this is only partly true, mainly when it comes to pronunciation.
+N|Người lớn có vốn sống, biết đặt mục tiêu và hiểu ngữ pháp nhanh hơn trẻ em.|大人には人生経験があり、目標を立て、文法を子どもより速く理解できる。|成年人有生活经验，会制定目标，理解语法也比孩子快。|Adults have life experience, can set goals, and understand grammar faster than children.
+N|Thứ họ thiếu thường không phải là khả năng mà là thời gian đều đặn.|足りないのは能力ではなく、毎日続ける時間であることが多い。|他们缺少的往往不是能力，而是固定的学习时间。|What they lack is usually not ability but regular time.
+N|{ban}, một {nghe} ở {tp}, chỉ học mười lăm phút mỗi sáng trên {xe}.|{tp}で働く{nghe}の{ban}さんは、毎朝{xe}の中で十五分だけ勉強している。|{ban}是{tp}的一名{nghe}，每天早上只在{xe}上学习十五分钟。|{ban}, who works in {tp} as {nghe}, studies for just fifteen minutes on the {xe} every morning.
+N|Ba năm sau, {ban} đọc được cả cuốn tiểu thuyết đầu tiên bằng tiếng nước ngoài.|三年後、{ban}さんは初めて外国語の小説を一冊読み終えた。|三年后，{ban}第一次读完了一整本外语小说。|Three years later, {ban} finished a whole novel in a foreign language for the first time.
+?|Người lớn thật sự khó hơn trẻ em ở điểm nào?|Phát âm|Ngữ pháp|Đặt mục tiêu
+?|{ban} học ở đâu mỗi sáng?|Trên {xe}|Trên {xe!}|Trên {xe!}
+?|Người lớn thường thiếu gì?|Thời gian đều đặn|Khả năng|Sách hay
+# Chuyến bay bị hủy|Một đêm ở sân bay {tp}.
+N|Vì bão tuyết, mọi chuyến bay rời {tp} tối hôm đó đều bị hủy.|吹雪のため、その夜{tp}を出発する便はすべて欠航になった。|由于暴风雪，当晚从{tp}起飞的航班全部取消了。|Because of a snowstorm, every flight leaving {tp} that night was canceled.
+N|Hàng trăm người chen nhau trước quầy, tiếng phàn nàn vang khắp nơi.|何百人もの客がカウンターに押し寄せ、あちこちで不満の声が上がった。|几百名旅客挤在柜台前，到处都是抱怨声。|Hundreds of people crowded around the counter, and complaints could be heard everywhere.
+N|Giữa lúc đó, một {nghe} lấy đàn ra và chơi một bản nhạc chậm.|そのとき、ある{nghe}が楽器を取り出し、静かな曲を弾き始めた。|就在这时，一名{nghe}拿出琴，拉起了一首缓慢的曲子。|Just then, someone who worked as {nghe} took out an instrument and played a slow tune.
+N|Tiếng ồn dần lắng xuống, và người lạ bắt đầu bắt chuyện với nhau.|騒ぎは次第に収まり、見知らぬ者同士が言葉を交わすようになった。|嘈杂声渐渐平息，陌生人开始互相攀谈。|The noise gradually died down, and strangers began to talk to one another.
+N|Có người chia {mon}, có người nhường ghế cho một bà mẹ bế con nhỏ.|{mon}を分ける人もいれば、赤ん坊を抱いた母親に席を譲る人もいた。|有人分享{mon}，有人把座位让给抱着孩子的母亲。|Some shared their {mon}, and others gave up their seats to a mother with a baby.
+N|Sáng hôm sau, khi máy bay cất cánh, nhiều người trao nhau số điện thoại như bạn cũ.|翌朝、飛行機が飛び立つころには、旧友のように連絡先を交換する人が大勢いた。|第二天早上飞机起飞时，许多人像老朋友一样交换了电话号码。|By the time the planes took off the next morning, many had exchanged numbers like old friends.
+?|Vì sao chuyến bay bị hủy?|Vì bão tuyết|Vì máy bay hỏng|Vì đình công
+?|Điều gì làm mọi người bình tĩnh lại?|Tiếng đàn|Thông báo của sân bay|Tiền đền bù
+?|Mọi người chia nhau món gì?|{mon}|{mon!}|{mon!}
+# Dữ liệu và niềm tin|Bao nhiêu thông tin là quá nhiều?
+N|Mỗi lần dùng ứng dụng miễn phí, chúng ta trả giá bằng dữ liệu cá nhân.|無料のアプリを使うたびに、私たちは個人情報という代価を払っている。|每次使用免费软件，我们其实都在用个人信息付费。|Every time we use a free app, we pay for it with our personal data.
+N|Một khảo sát cho biết {pt} người dùng chưa từng đọc điều khoản trước khi đồng ý.|ある調査では、利用者の{pt}が規約を一度も読まずに同意したと答えた。|一项调查显示，{pt}的用户从来没看过条款就点了同意。|According to one survey, {pt} of users have never read the terms before agreeing to them.
+N|Công ty nói rằng dữ liệu giúp họ phục vụ khách tốt hơn, và điều đó không sai.|企業は、データのおかげでより良いサービスが提供できると言う。それは間違いではない。|企业说数据能帮助他们更好地服务顾客，这话并没有错。|Companies say the data helps them serve customers better, and that is not untrue.
+N|Vấn đề là người dùng hiếm khi biết thông tin của mình đi về đâu.|問題は、自分の情報がどこへ行くのか、利用者がほとんど知らないことだ。|问题在于，用户很少知道自己的信息去了哪里。|The problem is that users rarely know where their information goes.
+N|{nuoc} đã yêu cầu các công ty giải thích điều này bằng ngôn ngữ dễ hiểu.|{nuoc}では、それを分かりやすい言葉で説明することが企業に義務づけられた。|{nuoc}已经要求企业用通俗易懂的语言说明这一点。|{nuoc} now requires companies to explain this in plain language.
+N|Niềm tin mất rất nhanh, nhưng xây lại thì phải mất nhiều năm.|信頼は一瞬で失われるが、取り戻すには何年もかかる。|信任失去得很快，重新建立却需要很多年。|Trust can be lost very quickly, but it takes years to rebuild.
+?|Bao nhiêu người chưa từng đọc điều khoản?|{pt}|{pt!}|{pt!}
+?|Theo bài viết, vấn đề chính là gì?|Người dùng không biết thông tin đi về đâu|Ứng dụng quá đắt|Công ty phục vụ kém
+?|Nước nào đã yêu cầu công ty giải thích dễ hiểu?|{nuoc}|{nuoc!}|{nuoc!}
+# Người phiên dịch thầm lặng|{ban} kể về nghề đứng giữa hai thứ tiếng.
+N|{ban} làm phiên dịch đã mười năm, phần lớn cho các cuộc đàm phán về {hang}.|{ban}さんは通訳として十年働いており、主に{hang}の商談を担当している。|{ban}做翻译已经十年了，主要负责{hang}方面的商务谈判。|{ban} has been an interpreter for ten years, mostly for business talks about {hang}.
+N|Theo {ban}, dịch từng chữ thì dễ, dịch được ý định mới khó.|{ban}さんによれば、言葉を訳すのは易しいが、意図を訳すのは難しいという。|{ban}认为，翻译字面意思很容易，译出说话人的意图才难。|According to {ban}, translating words is easy; translating intentions is hard.
+N|Có lần, đối tác từ {nuoc} nói "Chúng tôi sẽ xem xét", và phía bên kia mừng rỡ.|あるとき、{nuoc}の取引先が「検討します」と言い、相手側は大喜びした。|有一次，{nuoc}的合作方说“我们会考虑”，对方听了非常高兴。|Once, partners from {nuoc} said, "We will consider it," and the other side was delighted.
+N|{ban} biết rằng câu ấy thật ra gần với một lời từ chối.|しかし{ban}さんは、それが実は断りに近い表現だと知っていた。|可{ban}知道，这句话其实更接近拒绝。|{ban} knew, however, that the sentence was actually close to a refusal.
+N|Trong giờ nghỉ, {ban} khéo léo nhắc hai bên hỏi lại cho rõ.|休憩時間に、{ban}さんは双方にもう一度確認するようさりげなく促した。|休息的时候，{ban}委婉地提醒双方再确认一下。|During the break, {ban} tactfully suggested that both sides check what was meant.
+N|Cuộc đàm phán được cứu, dù chẳng ai nhắc tới người phiên dịch.|商談は救われたが、通訳のことを口にする人はいなかった。|谈判得救了，虽然没有人提到翻译的功劳。|The deal was saved, although nobody ever mentioned the interpreter.
+?|Các cuộc đàm phán chủ yếu về gì?|{hang}|{hang!}|{hang!}
+?|Câu "Chúng tôi sẽ xem xét" thật ra có ý gì?|Gần như từ chối|Đồng ý ngay|Muốn giảm giá
+?|{ban} đã làm gì?|Nhắc hai bên hỏi lại cho rõ|Tự ý sửa hợp đồng|Bỏ về giữa chừng
+# Già đi ở {nuoc}|Một ngôi làng tìm cách sống cùng tuổi già.
+N|Ở một ngôi làng tại {nuoc}, cứ hai người thì có một người trên sáu mươi lăm tuổi.|{nuoc}のある村では、二人に一人が六十五歳以上である。|在{nuoc}的一个村子里，每两个人中就有一个超过六十五岁。|In a village in {nuoc}, one in two people is over sixty-five.
+N|Trường học đóng cửa, và chuyến {tau} cuối cùng cũng ngừng chạy.|学校は閉校し、最後の{tau}の路線も廃止された。|学校关了门，最后一班{tau}也停运了。|The school closed, and the last {tau} service stopped running.
+N|Thay vì chờ trợ cấp, dân làng biến trường học thành nơi sinh hoạt chung.|村人たちは補助金を待つ代わりに、学校を交流の場に作り変えた。|村民们没有等待补贴，而是把学校改造成了公共活动中心。|Instead of waiting for subsidies, the villagers turned the school into a shared community space.
+N|Người già dạy trẻ em {thich}, còn trẻ em chỉ họ cách dùng điện thoại.|高齢者は子どもに{thich}を教え、子どもは携帯電話の使い方を教える。|老人教孩子们{thich}，孩子们则教老人用手机。|Older people teach children {thich}, and the children show them how to use their phones.
+N|Số lần đi khám bệnh trong làng giảm {pt} chỉ sau một năm.|わずか一年で、村人の通院回数は{pt}減った。|仅仅一年，村民看病的次数就减少了{pt}。|In just one year, visits to the doctor in the village fell by {pt}.
+N|Bài học ở đây là: người ta cần được cần đến, dù ở tuổi nào.|人はいくつになっても、だれかに必要とされることが必要なのだ。|这件事告诉我们：无论多大年纪，人都需要被别人需要。|The lesson is that people need to be needed, whatever their age.
+?|Ngôi làng ở nước nào?|{nuoc}|{nuoc!}|{nuoc!}
+?|Dân làng làm gì với ngôi trường cũ?|Biến thành nơi sinh hoạt chung|Bán cho công ty|Phá đi xây nhà
+?|Số lần đi khám giảm bao nhiêu?|{pt}|{pt!}|{pt!}
+# Bữa tối không điện thoại|Thử nghiệm {bao} của một gia đình.
+N|Gia đình {ban} quyết định cất hết điện thoại trong bữa tối suốt {bao}.|{ban}さんの家族は、{bao}、夕食の間は携帯電話をしまうことにした。|{ban}一家决定，在{bao}里，吃晚饭时把手机全部收起来。|{ban}'s family decided to put away all phones during dinner for {bao}.
+N|Ngày đầu tiên, sự im lặng nặng nề tới mức ai cũng thấy khó chịu.|初日は、沈黙が重く、だれもが気まずい思いをした。|第一天，气氛沉默得让每个人都不自在。|On the first day, the silence was so heavy that everyone felt uncomfortable.
+N|Họ nhận ra mình gần như không biết gì về một ngày của nhau.|互いの一日についてほとんど何も知らないことに気づいたのだ。|他们发现，自己对彼此的一天几乎一无所知。|They realized that they knew almost nothing about one another's days.
+N|Đến {thu}, {nha} của {ban} bất ngờ kể rằng mình đang gặp khó khăn ở chỗ làm.|{thu}になって、{ban}さんの{nha}が、職場で悩みを抱えていることを突然打ち明けた。|到了{thu}，{ban}的{nha}突然说起自己在工作上遇到了困难。|On {thu}, {ban}'s {nha} suddenly talked about having trouble at work.
+N|Cả nhà nói chuyện tới khuya, bát {mon} nguội từ lúc nào không hay.|家族は夜遅くまで話し込み、{mon}はいつの間にか冷めていた。|一家人聊到深夜，{mon}不知什么时候都凉了。|The family talked late into the night, and the {mon} went cold without anyone noticing.
+N|Thử nghiệm đã kết thúc, nhưng chiếc hộp đựng điện thoại vẫn nằm trên bàn.|実験は終わったが、携帯電話を入れる箱は今も食卓に置かれている。|实验已经结束了，可是装手机的盒子还放在餐桌上。|The experiment is over, but the box for the phones is still on the table.
+?|Thử nghiệm kéo dài bao lâu?|{bao}|{bao!}|{bao!}
+?|Ai kể chuyện khó khăn ở chỗ làm?|{nha} của {ban}|{nha!} của {ban}|{nha!} của {ban}
+?|Sau thử nghiệm thì sao?|Chiếc hộp vẫn nằm trên bàn|Mọi người lại dùng điện thoại khi ăn|Họ bán hết điện thoại

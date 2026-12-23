@@ -1,0 +1,198 @@
+@ban
+Lan|ラン|阿兰|Lan
+Minh|ミン|阿明|Minh
+Hoa|ホア|小花|Hoa
+Nam|ナム|阿南|Nam
+Mai|マイ|小梅|Mai
+Tuấn|トゥアン|阿俊|Tuan
+Linh|リン|小玲|Linh
+Hải|ハイ|阿海|Hai
+@mon
+phở|フォー|河粉|pho
+mì|ラーメン|面条|noodles
+cơm rang|チャーハン|炒饭|fried rice
+bánh mì|パン|面包|bread
+súp|スープ|汤|soup
+cá|魚|鱼|fish
+thịt gà|鶏肉|鸡肉|chicken
+cà ri|カレー|咖喱饭|curry
+sủi cảo|餃子|饺子|dumplings
+@uong
+cà phê|コーヒー|咖啡|coffee
+trà|お茶|茶|tea
+nước cam|オレンジジュース|橙汁|orange juice
+sữa|牛乳|牛奶|milk
+nước|水|水|water
+@do
+ví|財布|钱包|wallet
+điện thoại|携帯電話|手机|phone
+chìa khóa|かぎ|钥匙|key
+cái ô|傘|雨伞|umbrella
+quyển sách|本|书|book
+túi|かばん|包|bag
+mũ|帽子|帽子|hat
+máy ảnh|カメラ|照相机|camera
+@noi
+công viên|公園|公园|the park
+thư viện|図書館|图书馆|the library
+nhà ga|駅|火车站|the station
+bệnh viện|病院|医院|the hospital
+siêu thị|スーパー|超市|the supermarket
+ngân hàng|銀行|银行|the bank
+bưu điện|郵便局|邮局|the post office
+trường học|学校|学校|the school
+@tp
+Hà Nội|ハノイ|河内|Hanoi
+Đà Nẵng|ダナン|岘港|Da Nang
+Tokyo|東京|东京|Tokyo
+Bắc Kinh|北京|北京|Beijing
+London|ロンドン|伦敦|London
+Seoul|ソウル|首尔|Seoul
+Osaka|大阪|大阪|Osaka
+Thượng Hải|上海|上海|Shanghai
+@gio
+7 giờ|七時|七点|seven o'clock
+8 giờ|八時|八点|eight o'clock
+9 giờ|九時|九点|nine o'clock
+10 giờ|十時|十点|ten o'clock
+2 giờ|二時|两点|two o'clock
+3 giờ|三時|三点|three o'clock
+6 giờ|六時|六点|six o'clock
+@thu
+thứ Hai|月曜日|星期一|Monday
+thứ Ba|火曜日|星期二|Tuesday
+thứ Tư|水曜日|星期三|Wednesday
+thứ Năm|木曜日|星期四|Thursday
+thứ Sáu|金曜日|星期五|Friday
+thứ Bảy|土曜日|星期六|Saturday
+Chủ nhật|日曜日|星期天|Sunday
+@xe
+xe buýt|バス|公共汽车|bus
+tàu điện ngầm|地下鉄|地铁|subway
+taxi|タクシー|出租车|taxi
+tàu hỏa|電車|火车|train
+@mau
+đỏ|赤い|红色的|red
+xanh dương|青い|蓝色的|blue
+trắng|白い|白色的|white
+đen|黒い|黑色的|black
+@thich
+bơi|水泳|游泳|swimming
+đọc sách|読書|看书|reading
+nấu ăn|料理|做饭|cooking
+chụp ảnh|写真|拍照|photography
+chạy bộ|ジョギング|跑步|jogging
+nghe nhạc|音楽|听音乐|music
+nhảy|ダンス|跳舞|dancing
+@benh
+đau đầu|頭が痛い|头疼|a headache
+đau bụng|おなかが痛い|肚子疼|a stomachache
+bị sốt|熱がある|发烧|a fever
+đau họng|のどが痛い|嗓子疼|a sore throat
+@nghe
+giáo viên|先生|老师|a teacher
+bác sĩ|医者|医生|a doctor
+kỹ sư|エンジニア|工程师|an engineer
+y tá|看護師|护士|a nurse
+đầu bếp|料理人|厨师|a cook
+tài xế|運転手|司机|a driver
+@nha
+anh trai|兄|哥哥|brother
+chị gái|姉|姐姐|sister
+mẹ|母|妈妈|mother
+bố|父|爸爸|father
+@troi
+trời mưa|雨が降ります|会下雨|it will rain
+trời nắng|晴れます|是晴天|it will be sunny
+trời rất lạnh|とても寒いです|很冷|it will be very cold
+trời rất nóng|とても暑いです|很热|it will be very hot
+@viec
+giặt quần áo|洗濯をし|洗衣服|do the laundry
+dọn phòng|部屋を掃除し|打扫房间|clean the room
+đi mua đồ|買い物に行き|去买东西|go shopping
+nấu bữa tối|晩ご飯を作り|做晚饭|cook dinner
+làm bài tập|宿題をし|做作业|do homework
+viết thư|手紙を書き|写信|write a letter
+xem phim|映画を見|看电影|watch a movie
+@so
+hai|二|两|two
+ba|三|三|three
+bốn|四|四|four
+năm|五|五|five
+sáu|六|六|six
+@tien
+500 yên/50 tệ/20 đô|五百円|五十块|twenty dollars
+800 yên/80 tệ/30 đô|八百円|八十块|thirty dollars
+1.000 yên/100 tệ/40 đô|千円|一百块|forty dollars
+1.500 yên/150 tệ/50 đô|千五百円|一百五十块|fifty dollars
+2.000 yên/200 tệ/60 đô|二千円|两百块|sixty dollars
+@cho
+trên bàn|机の上|桌子上|on the desk
+dưới ghế|いすの下|椅子下面|under the chair
+trong phòng ngủ|寝室|卧室里|in the bedroom
+cạnh cửa|ドアの横|门旁边|by the door
+trong xe|車の中|车里|in the car
+@bao
+một tuần|一週間|一个星期|a week
+hai tuần|二週間|两个星期|two weeks
+một tháng|一か月|一个月|a month
+ba ngày|三日間|三天|three days
+@lam
+gửi báo cáo|報告書を送る|发报告|send the report
+đặt phòng họp|会議室を予約する|订会议室|book the meeting room
+sửa bản kế hoạch|企画書を直す|修改方案|revise the proposal
+gọi cho khách hàng|お客様に電話する|给客户打电话|call the client
+chuẩn bị tài liệu|資料を準備する|准备资料|prepare the documents
+kiểm tra đơn hàng|注文を確認する|核对订单|check the order
+dịch hợp đồng|契約書を翻訳する|翻译合同|translate the contract
+@hang
+ghế văn phòng|オフィス用のいす|办公椅|office chairs
+máy in|プリンター|打印机|printers
+đồng phục|制服|制服|uniforms
+sách giáo khoa|教科書|教材|textbooks
+hộp quà|ギフトボックス|礼盒|gift boxes
+@may
+máy hút bụi|掃除機|吸尘器|vacuum cleaner
+quạt điện|扇風機|电风扇|electric fan
+nồi cơm điện|炊飯器|电饭锅|rice cooker
+tai nghe|イヤホン|耳机|headset
+đồng hồ|腕時計|手表|watch
+@lop
+tiếng Tây Ban Nha|スペイン語|西班牙语|Spanish
+yoga|ヨガ|瑜伽|yoga
+guitar|ギター|吉他|guitar
+nấu ăn|料理|烹饪|cooking
+nhiếp ảnh|写真|摄影|photography
+@xui
+bị cúm|インフルエンザにかかった|得了流感|caught the flu
+mất hộ chiếu|パスポートをなくした|丢了护照|lost my passport
+lỡ chuyến bay|飛行機に乗り遅れた|误了飞机|missed my flight
+bị hỏng máy tính|パソコンが壊れた|电脑坏了|had computer trouble
+@cd
+làm việc từ xa|在宅勤務|远程办公|remote work
+trí tuệ nhân tạo|人工知能|人工智能|artificial intelligence
+năng lượng sạch|クリーンエネルギー|清洁能源|clean energy
+giáo dục trực tuyến|オンライン教育|在线教育|online education
+giao thông công cộng|公共交通|公共交通|public transportation
+du lịch bền vững|持続可能な観光|可持续旅游|sustainable tourism
+@pt
+5%|五パーセント|百分之五|five percent
+10%|十パーセント|百分之十|ten percent
+15%|十五パーセント|百分之十五|fifteen percent
+20%|二十パーセント|百分之二十|twenty percent
+30%|三十パーセント|百分之三十|thirty percent
+@bp
+phòng kinh doanh|営業部|销售部|the sales department
+phòng nhân sự|人事部|人事部|the personnel department
+phòng kế toán|経理部|财务部|the accounting department
+phòng quảng cáo|広報部|公关部|the public relations department
+@nuoc
+Đức|ドイツ|德国|Germany
+Canada|カナダ|加拿大|Canada
+Pháp|フランス|法国|France
+Úc|オーストラリア|澳大利亚|Australia
+Thái Lan|タイ|泰国|Thailand
+@tau
+xe buýt|バス|公共汽车|bus
+tàu điện ngầm|地下鉄|地铁|subway
+tàu hỏa|電車|火车|train
