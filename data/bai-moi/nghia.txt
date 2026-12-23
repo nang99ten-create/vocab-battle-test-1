@@ -1230,3 +1230,166 @@ ja|将|しょう|tướng
 ja|探偵|たんてい|thám tử
 ja|申し訳ございません|もうしわけございません|vô cùng xin lỗi
 ja|タウン||khu phố
+ja|成る|なる|gồm có, trở thành
+ja|くじ||vé số, lá thăm
+ja|パンチ||cú đấm
+ja|書|しょ|giấy tờ, văn bản
+ja|考え直す|かんがえなおす|nghĩ lại
+ja|チラシ||tờ rơi
+ja|くむ||múc, bơm (nước)
+ja|廃墟|はいきょ|phế tích
+ja|見守る|みまもる|dõi theo
+ja|罠|わな|cái bẫy
+ja|関ヶ原|せきがはら|Sekigahara (nơi có trận đánh lớn)
+ja|言|げん|lời nói
+ja|洋|よう|kiểu Tây
+ja|醸した|かもした|đã gây ra (醸す)
+ja|られる||(đuôi thể bị động, khả năng)
+ja|鞄|かばん|cái cặp
+ja|労る|いたわる|chăm sóc, đối tốt
+ja|然も|さも|cứ như thể
+ja|一人暮らし|ひとりぐらし|sống một mình
+ja|登り|のぼり|sự leo
+ja|悲|ひ|buồn
+ja|見つめる|みつめる|nhìn chằm chằm
+ja|心配り|こころくばり|sự quan tâm chu đáo
+ja|見とれた|みとれた|đã mê mẩn ngắm (見とれる)
+ja|蝉|せみ|con ve
+ja|O||O (ký hiệu oxy)
+ja|静岡|しずおか|Shizuoka (tên nơi ở Nhật)
+ja|指紋|しもん|dấu vân tay
+ja|現|げん|hiện ra, hiện nay
+ja|狐|きつね|con cáo
+ja|完|かん|hoàn tất
+ja|行く手|ゆくて|phía trước, lối đi
+ja|感|かん|cảm giác
+ja|民|たみ|dân
+ja|羊|ひつじ|con cừu
+ja|見分ける|みわける|phân biệt
+ja|だろう||chắc là, có lẽ
+ja|お申し付けください|おもうしつけください|xin cứ sai bảo
+ja|傷付いた|きずついた|bị tổn thương (傷付く)
+ja|真ん丸い|まんまるい|tròn xoe
+ja|代わる代わる|かわるがわる|lần lượt thay phiên
+ja|延いては|ひいては|rộng ra là
+ja|丸っきり|まるっきり|hoàn toàn
+ja|籠もる|こもる|giam mình trong
+ja|遣り通す|やりとおす|làm đến cùng
+ja|辿り着く|たどりつく|tìm đến nơi
+ja|御覧なさい|ごらんなさい|hãy xem
+ja|如何に|いかに|như thế nào
+ja|先生方|せんせいがた|các thầy cô
+ja|強者|きょうしゃ|kẻ mạnh
+ja|傷付く|きずつく|bị tổn thương
+ja|以て|もって|bằng, với
+ja|箇条書き|かじょうがき|viết gạch đầu dòng
+ja|各国|かっこく|các nước
+ja|罪人|ざいにん|tội nhân
+ja|陸軍|りくぐん|lục quân
+ja|三十|さんじゅう|ba mươi
+ja|衣食|いしょく|ăn và mặc
+ja|脇役|わきやく|vai phụ
+ja|煙草|たばこ|thuốc lá
+ja|煮汁|にじる|nước hầm
+ja|店内|てんない|trong tiệm
+ja|砂浜|すなはま|bãi cát
+ja|青空|あおぞら|trời xanh
+ja|格好|かっこう|dáng vẻ, cách ăn mặc
+ja|一別以来|いちべついらい|từ lần chia tay đến nay
+ja|公私|こうし|việc công và việc tư
+ja|一点差|いってんさ|cách nhau một điểm
+ja|立体的|りったいてき|có hình khối
+ja|不眠|ふみん|mất ngủ
+ja|長話|ながばなし|chuyện dài dòng
+ja|一挙|いっきょ|một lần, một hành động
+ja|二番|にばん|số hai
+ja|受賞|じゅしょう|sự nhận giải
+ja|新政府|しんせいふ|chính phủ mới
+ja|警報|けいほう|cảnh báo, báo động
+ja|係員|かかりいん|nhân viên phụ trách
+ja|二国間|にこくかん|giữa hai nước
+ja|右手|みぎて|tay phải
+ja|商店街|しょうてんがい|phố mua sắm
+ja|偽札|にせさつ|tiền giả
+ja|選挙権|せんきょけん|quyền bầu cử
+ja|茶道|さどう|trà đạo
+ja|学位|がくい|học vị
+ja|男女|だんじょ|nam nữ
+ja|維新|いしん|cuộc Duy Tân
+ja|江戸|えど|Edo (tên cũ của Tokyo)
+ja|明治|めいじ|thời Minh Trị
+ja|生年|せいねん|năm sinh
+ja|最新|さいしん|mới nhất
+ja|身柄|みがら|(giam giữ) một người
+ja|電圧|でんあつ|điện áp
+ja|五倍|ごばい|gấp năm lần
+ja|両者|りょうしゃ|cả hai bên
+ja|塩分|えんぶん|lượng muối
+ja|六十|ろくじゅう|sáu mươi
+ja|期限内|きげんない|trong thời hạn
+ja|上役|うわやく|cấp trên
+ja|会長|かいちょう|hội trưởng, chủ tịch
+ja|九州|きゅうしゅう|Kyushu
+ja|百名|ひゃくめい|một trăm người
+ja|記念品|きねんひん|quà kỷ niệm
+ja|銀座|ぎんざ|Ginza (khu phố ở Tokyo)
+ja|投手|とうしゅ|người ném bóng
+ja|海底|かいてい|đáy biển
+ja|四角形|しかくけい|hình tứ giác
+ja|水道管|すいどうかん|ống nước
+ja|運動会|うんどうかい|hội thao
+ja|五百|ごひゃく|năm trăm
+ja|茶畑|ちゃばたけ|ruộng chè
+ja|親鳥|おやどり|chim bố mẹ
+ja|身分証|みぶんしょう|giấy tờ tùy thân
+ja|球場|きゅうじょう|sân bóng chày
+ja|国歌|こっか|quốc ca
+ja|反則|はんそく|sự phạm luật
+ja|王者|おうじゃ|nhà vô địch
+ja|力士|りきし|lực sĩ sumo
+ja|中華|ちゅうか|món Hoa, Trung Hoa
+ja|嗅覚|きゅうかく|khứu giác
+ja|哲学者|てつがくしゃ|triết gia
+ja|開店|かいてん|mở cửa tiệm
+ja|栄養失調|えいようしっちょう|suy dinh dưỡng
+ja|五万|ごまん|năm mươi nghìn
+ja|桃太郎|ももたろう|Momotaro (cậu bé quả đào)
+ja|前世|ぜんせ|kiếp trước
+ja|社交的|しゃこうてき|giỏi xã giao
+ja|一億|いちおく|một trăm triệu
+ja|国際的|こくさいてき|mang tính quốc tế
+ja|遭難者|そうなんしゃ|người gặp nạn
+ja|週休|しゅうきゅう|ngày nghỉ hằng tuần
+ja|髪型|かみがた|kiểu tóc
+ja|忍耐|にんたい|sự nhẫn nại
+ja|消火器|しょうかき|bình cứu hỏa
+ja|一社|いっしゃ|một công ty
+ja|他国|たこく|nước khác
+ja|部隊|ぶたい|đơn vị quân đội
+ja|委員会|いいんかい|ủy ban
+ja|小声|こごえ|giọng nhỏ
+ja|館内|かんない|trong tòa nhà
+ja|一代|いちだい|một đời
+ja|子犬|こいぬ|chó con
+ja|追求|ついきゅう|sự theo đuổi
+ja|昼食代|ちゅうしょくだい|tiền bữa trưa
+ja|子猫|こねこ|mèo con
+ja|白鳥|はくちょう|thiên nga
+ja|寿司|すし|món sushi
+ja|裁判官|さいばんかん|thẩm phán
+ja|一行|いちぎょう|một dòng
+ja|夜空|よぞら|bầu trời đêm
+ja|番号順|ばんごうじゅん|theo thứ tự số
+ja|各部|かくぶ|từng phòng ban
+ja|海水|かいすい|nước biển
+ja|真水|まみず|nước ngọt (không mặn)
+ja|体育館|たいいくかん|nhà thể thao
+ja|違反者|いはんしゃ|người vi phạm
+ja|二国|にこく|hai nước
+ja|予算案|よさんあん|dự toán ngân sách
+ja|戦後|せんご|sau chiến tranh
+ja|鈴木|すずき|Suzuki (họ người)
+ja|運転中|うんてんちゅう|đang lái xe
+ja|音楽会|おんがくかい|buổi hòa nhạc
+ja|包丁|ほうちょう|dao bếp
+ja|無罪|むざい|vô tội
