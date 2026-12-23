@@ -14,14 +14,24 @@ function parse(files){const out={};for(const f in files){
     const i=l.indexOf(s),a=l.slice(0,i).trim(),b=l.slice(i+1).trim();if(a&&b)w.push([a,b]);}
   if(w.length>=4)out[f]=w;}return out}
 // hoc: { 'ja-n5.txt': nội dung, ... } kho từ theo cấp độ (data/hoc). Không có thì chỉ dùng các file trong data/.
-function makeGame(io,loadFiles,MAX_CHARS,hoc){
+// giu (không bắt buộc): { ghi(mã, chuỗi), doc(mã), xoa(mã) } nơi cất bản sao phòng đấu. Máy chủ khởi động lại giữa trận (cập nhật bản mới) thì người chơi nối lại vẫn đấu tiếp được.
+function makeGame(io,loadFiles,MAX_CHARS,hoc,giu){
 let VOC=parse(loadFiles());
 const HOC=V.kho(hoc||{});
 const COMBO_AT=3; // 3 câu đúng liên tiếp -> liên kích (rồi reset). Cơ chế tiến hóa đã bỏ (12/2026): mọi người luôn ở dạng 1
 const R={},rnd=a=>a[Math.floor(Math.random()*a.length)];
 const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const clamp=(v,a,b,d)=>Math.max(a,Math.min(b,Math.round(+v)||d));
-function bc(r){const files=Object.fromEntries(Object.entries(VOC).map(([k,v])=>[k,v.length]));
+// cất bản sao phòng, bỏ các hẹn giờ và phần tính lại được
+function cat(r){if(!giu||R[r.code]!==r)return;const{t,bt,sau,pw,pk,...x}=r;try{giu.ghi(r.code,JSON.stringify({...x,p:r.p.map(({offT,...y})=>y)}))}catch(e){console.log('không cất được phòng',e&&e.message)}}
+function bo(r){delete R[r.code];if(giu)try{giu.xoa(r.code)}catch(e){}}
+// dựng lại phòng từ bản sao: coi như mọi người vừa rớt mạng, chờ họ nối lại
+function dung(code){let x=null;try{x=giu&&giu.doc(code)}catch(e){}if(!x)return null;const r=JSON.parse(x);if(!r||r.code!==code||!Array.isArray(r.p))return null;R[code]=r;
+  for(const p of r.p)if(!p.bot){p.off=true;p.offT=setTimeout(()=>drop(r,p),30000)}
+  if(r.state==='play'){if(r.busy){r.sau=()=>{r.busy=false;r.sau=null;if(r.p.some(y=>y.hp<=0)||r.idx+1>=r.Q.length)finish(r);else next(r)};r.het=Date.now()+4000;r.t=setTimeout(r.sau,4000)}
+    else{r.ans=[null,null];r.t0=Date.now()+1500;r.t=setTimeout(()=>resolve(r),giay(r)*1000+2500);may(r)}}
+  return r}
+function bc(r){cat(r);const files=Object.fromEntries(Object.entries(VOC).map(([k,v])=>[k,v.length]));
   r.p.forEach((p,i)=>io.to(p.id).emit('room',{code:r.code,cfg:r.cfg,files,pool:pool(r).length,state:r.state,trum:r.trum!=null,me:i,rules:{comboAt:COMBO_AT},players:r.p.map(x=>({name:x.name,hp:x.hp,ch:x.ch,lv:x.lv,sk:x.sk,cs:x.cs,bot:!!x.bot}))}))}
 // Từ của trận: {w: từ, r: cách đọc, m: nghĩa, s: chữ để máy đọc, lang}
 function pool(r){const c=r.cfg;
@@ -62,7 +72,7 @@ const hoi=(r,q,secs,tot)=>{const k=q.kieu||r.cfg.kieu,d={i:r.idx,n:r.Q.length,w:
   if(k==='read'&&q.lang==='en'&&q.r)d.r='/'+q.r+'/';
   if(tot)d.tot=tot;if(q.dang){d.dang=q.dang;if(q.ten)d.ten=q.ten;if(q.f&&r.cfg.doc==='both')d.f=q.f}if(q.lang!=='en'&&r.cfg.doc==='both'&&q.r&&k!=='listen'&&k!=='chon')d.r=q.r;if(k!=='type')d.o=q.o;return d};
 const giay=r=>r.cfg.secs+(r.cfg.loai==='np'||(r.Q[r.idx]||{}).dang?10:0); // câu ngữ pháp dài hơn nên thêm 10 giây
-function next(r){r.idx++;r.ans=[null,null];r.t0=Date.now();const q=r.Q[r.idx];
+function next(r){r.idx++;r.ans=[null,null];r.t0=Date.now();const q=r.Q[r.idx];cat(r);
   io.to(r.code).emit('q',hoi(r,q,giay(r)));
   clearTimeout(r.t);r.t=setTimeout(()=>resolve(r),giay(r)*1000+1000);may(r)}
 // MÁY: sức trung bình. Đúng khoảng 72%; bạn đang dẫn xa thì máy tập trung hơn, đang thua xa thì máy hay sai hơn.
@@ -90,7 +100,7 @@ function resolve(r){if(r.state!=='play'||r.busy)return;r.busy=true;clearTimeout(
   io.to(r.code).emit('res',{c:q.c,w:q.w,r:q.r,m:q.m,lang:q.lang,s:q.s,dang:q.dang,f:q.f,ten:q.ten,vd:q.vd,h:q.h,mid:q.mid,kieu:q.kieu,kq,sp,mn,ok,tl,atk,win:fatal?atk:-1,ult,fatal,dmg,hp:r.p.map(x=>x.hp),evo,lv:r.p.map(x=>x.lv),sk:r.p.map(x=>x.sk),cs:r.p.map(x=>x.cs)});
   const cho=(fatal?(ult?18000:15000):ult?12500:5800),sau=()=>{r.busy=false;r.sau=null;
     if(r.p.some(x=>x.hp<=0)||r.idx+1>=r.Q.length)finish(r);else next(r)};
-  r.sau=sau;r.het=Date.now()+cho;r.t=setTimeout(sau,cho)}
+  r.sau=sau;r.het=Date.now()+cho;r.t=setTimeout(sau,cho);cat(r)}
 function finish(r){r.state='end';const [a,b]=[r.p[0].hp,r.p[1].hp];
   const w=a===b?-1:a>b?0:1;io.to(r.code).emit('end',{w,wid:w<0?null:r.p[w].id,hp:[a,b]});bc(r)}
 function join(s,r,name,tok){s.join(r.code);s.rc=r.code;r.p.push({id:s.id,tok:String(tok||'').slice(0,40),name:String(name||'Chiến binh').slice(0,14),hp:r.cfg.hp,ch:r.p.length%MAX_CHARS,lv:1,sk:0,cs:0});bc(r)}
@@ -118,7 +128,7 @@ const onConnection=s=>{
     const f=VOC[c.file]?c.file:r.cfg.file,o=r.cfg,set=c.set===''?'':HOC.co(c.set)?c.set:o.set,loai=set&&(c.loai||o.loai)==='np'&&HOC.np(set).length?'np':'tv',nb=loai==='np'?HOC.np(set).length:set?HOC.lay(set).length:0;
     let les=set?[...new Set((Array.isArray(c.les)?c.les:set===o.set?o.les:[0]).filter(i=>Number.isInteger(i)&&i>=0&&i<nb))].sort((a,b)=>a-b):[];
     if(loai==='np')les=[les.length?les[0]:0]; // ngữ pháp: mỗi lần 1 bài, số câu do bài quyết định
-    r.cfg={n:clamp(c.n,3,200,20),secs:clamp(c.secs,5,90,20),hp:clamp(c.hp,20,1000,100),dmg:clamp(c.dmg,1,50,1),map:['thien','duel','sakura'].includes(c.map)?c.map:'thien',dir:['vi','en','mix'].includes(c.dir)?c.dir:'vi',file:f,loai,set,les,ds:set&&loai==='tv'&&typeof c.ds==='string'&&/^([\w-]{4}){4,80}$/.test(c.ds)?c.ds:'',
+    r.cfg={n:clamp(c.n,3,200,20),secs:clamp(c.secs,5,90,20),hp:clamp(c.hp,20,1000,100),dmg:clamp(c.dmg,1,50,1),map:'thien',dir:['vi','en','mix'].includes(c.dir)?c.dir:'vi',file:f,loai,set,les,ds:set&&loai==='tv'&&typeof c.ds==='string'&&/^([\w-]{4}){4,80}$/.test(c.ds)?c.ds:'',
       kieu:loai==='np'?'read':[...KIEU,'tron'].includes(c.kieu)?c.kieu:o.kieu,kem:set&&loai==='tv'&&c.kem?1:0,doc:['kanji','both'].includes(c.doc)?c.doc:o.doc};
     if(r.trum!=null&&c.qs)r.qs=soanTrum(c.qs);else if(set!==o.set)r.qs=null;
     r.p.forEach(x=>x.hp=r.cfg.hp);bc(r)});
@@ -131,15 +141,16 @@ const onConnection=s=>{
   s.on('ans',({i,t,k,g})=>{const r=R[s.rc];if(!r||r.state!=='play'||i!==r.idx||r.busy)return;
     const pi=r.p.findIndex(x=>x.id===s.id);if(pi<0||r.ans[pi]!==null)return;
     r.ans[pi]={at:Date.now(),t:String(t||'').slice(0,40),k:Number.isInteger(k)&&k>=0&&k<4?k:-1,g:!!g};s.to(r.code).emit('got');if(r.ans[0]!==null&&r.ans[1]!==null)resolve(r)});
-  s.on('again',()=>{const r=R[s.rc];if(!r||r.state!=='end'||!r.p.some(x=>x.id===s.id))return; // ai bấm trước cũng được, cả hai cùng về phòng chờ
+  s.on('again',(d,cb)=>{const r=R[s.rc];if(typeof cb==='function')cb(!!r&&r.p.some(x=>x.id===s.id));if(!r||r.state!=='end'||!r.p.some(x=>x.id===s.id))return; // ai bấm trước cũng được, cả hai cùng về phòng chờ
     r.state='lobby';r.p.forEach(x=>{x.hp=r.cfg.hp;x.lv=1;x.sk=0;x.cs=0});doiMay(r);bc(r)});
   // rời trận: đang đấu thì chờ 20 giây cho người đó quay lại (mất mạng, tải lại trang, khoá màn hình)
   s.on('disconnect',()=>{const r=R[s.rc];if(!r)return;const p=r.p.find(x=>x.id===s.id);if(!p)return;
-    if(r.state==='play'&&p.tok&&r.p.length===2&&!r.p.some(x=>x.off)){p.off=true;p.offT=setTimeout(()=>drop(r,p),20000);s.to(r.code).emit('peerOff',1);return}
+    if(p.tok&&!p.off){p.off=true;p.offT=setTimeout(()=>drop(r,p),20000);if(r.state==='play')s.to(r.code).emit('peerOff',1);return} // ở phòng chờ hay màn kết quả cũng chờ, để còn đấu lại được
     drop(r,p)});
+  s.on('roi',()=>{const r=R[s.rc],p=r&&r.p.find(x=>x.id===s.id);s.rc=null;if(p)drop(r,p)}); // tự bấm rời phòng: đối thủ biết ngay, không phải chờ 20 giây
   // quay lại trận đang dở (cùng mã bí mật của trình duyệt)
-  s.on('rejoin',({code,tok}={})=>{const r=R[String(code||'').toLowerCase()];
-    const p=r&&tok&&r.p.find(x=>x.tok===String(tok)&&x.off);
+  s.on('rejoin',({code,tok}={})=>{const ma=String(code||'').toLowerCase().slice(0,8),r=R[ma]||dung(ma);
+    const p=r&&tok&&r.p.find(x=>x.tok===String(tok)); // không đòi x.off: máy chủ có thể chưa kịp biết đường truyền cũ đã đứt
     if(!p)return s.emit('rejoinFail');
     clearTimeout(p.offT);p.off=false;p.id=s.id;s.rc=r.code;s.join(r.code);s.to(r.code).emit('peerOff',0);bc(r);
     const i=r.p.indexOf(p);
@@ -148,7 +159,7 @@ const onConnection=s=>{
 };
 function drop(r,p){if(R[r.code]!==r)return;const i=r.p.indexOf(p);if(i<0)return;clearTimeout(p.offT);r.p.splice(i,1);
   clearTimeout(r.t);clearTimeout(r.bt);
-  if(r.p.every(x=>x.bot)){delete R[r.code];return}
+  if(r.p.every(x=>x.bot)){bo(r);return}
   // wid = mã của người thắng (người còn lại) -> máy nào cũng tự biết mình thắng hay thua, không nhầm
   if(r.state==='play'){r.state='end';io.to(r.code).emit('end',{w:0,wid:r.p[0].id,left:true,hp:[r.p[0].hp,0]})}
   else r.state='lobby';

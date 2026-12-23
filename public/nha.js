@@ -56,7 +56,6 @@
   const ngonHoc = () => hs.ngon.filter(x => !KHO || KHO.some(k => k.k.startsWith(x)));
   $('#nm').addEventListener('change', () => { hs.ten = $('#nm').value.trim().slice(0, 14); luu(); });
   function ve() {
-    if (api.sauVe) { const f = api.sauVe; api.sauVe = null; f(); api.sauVe = f; }
     veNguoi();
     const n = homNay(), co = hs.ngay.includes(n), th = (new Date(n + 'T00:00:00Z').getUTCDay() + 6) % 7, t2 = lui(n, th);
     $('#chuoi').textContent = chuoi(); $('#tuan').textContent = '';
@@ -69,6 +68,7 @@
       $('#tks').textContent = ''; for (const [a, b] of L) { const d = el('div'); d.append(el('dt', '', a), el('dd', '', b)); $('#tks').append(d); }
     }
     $('#tkf').hidden = !!tk || quen; $('#tkq').hidden = !quen; $('#tki').hidden = !tk || quen; $('#tkdp').hidden = !tk || coDP; $('#tkdoi').hidden = !tk || !coDP; $('#tkbtn').classList.toggle('nhac', !!tk && !coDP);
+    if (api.sauVe) { const f = api.sauVe; api.sauVe = null; try { f(); } catch (e) { console.error(e); } finally { api.sauVe = f; } }   // phần Tự học vẽ thêm SAU cùng: nó lỗi thì nhiệm vụ, điểm danh vẫn hiện đủ
   }
   $('#ddanh').onclick = () => diemDanh(false);
 
@@ -215,7 +215,7 @@
     $('#ngluu').onclick = () => { if (!co.size) { $('#ngl').textContent = 'Chọn ít nhất một ngôn ngữ nhé.'; return; } hs.ngon = ['ja', 'zh', 'en'].filter(l => co.has(l)); for (const l of hs.ngon) hs.cap[l] = cp[l]; luu(); $('#dNg').close(); ve(); for (const f of doiNgon) f(); }; $('#dNg').showModal();
   }
   const doiNgon = []; $('#ngdoi').onclick = chonNgon;
-  const m = $('#leave').onclick; $('#leave').onclick = e => { m(e); scrollTo(0, 0); ve(); };
-  ve(); setInterval(() => { if (document.body.classList.contains('onha')) ve(); }, 60000);
+  const m = $('#leave').onclick; $('#leave').onclick = e => { try { m(e); } catch (x) { console.error(x); room = null; show('home'); homeScene(); } document.body.classList.remove('danglam', 'dangthi'); scrollTo(0, 0); ve(); };
   Object.defineProperties(api, Object.getOwnPropertyDescriptors({ so1, DI, di, chonNgon, doiNgon, ngonHoc, lui, homNay, chuoi, tongSao, tongThuoc, dauVoi, dauTrum, cap, tang, sao, saoChu, phan, ghiTu, thuoc, nguoi, el, doc, ghi, nut, luu, diemDanh, ve, NG, get KHO() { return KHO; }, get hs() { return hs; }, get tk() { return tk; } })); window.__nha = api;
+  try { ve(); } catch (e) { console.error(e); } setInterval(() => { if (document.body.classList.contains('onha')) ve(); }, 60000);   // vẽ SAU khi đã xuất __nha: lỡ một phần lỗi thì các nút vẫn chạy
 })();

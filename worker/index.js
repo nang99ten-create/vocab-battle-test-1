@@ -29,6 +29,7 @@ function khoSql(sql) {
   sql.exec('CREATE TABLE IF NOT EXISTS hoc (u TEXT NOT NULL, k TEXT NOT NULL, r TEXT NOT NULL, PRIMARY KEY (u, k))');   // tiến độ tự học
   sql.exec('CREATE TABLE IF NOT EXISTS xh (u TEXT NOT NULL, k TEXT NOT NULL, w TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (u, k))');   // xếp hạng tuần: số từ mới mỗi cấp độ
   sql.exec('CREATE TABLE IF NOT EXISTS nhom (u TEXT PRIMARY KEY, ma TEXT NOT NULL)');
+  sql.exec('CREATE TABLE IF NOT EXISTS phong (ma TEXT PRIMARY KEY, r TEXT NOT NULL, t INTEGER NOT NULL)');   // bản sao phòng đấu đang chơi, để cập nhật máy chủ không làm mất trận
   const mot = (q, ...a) => sql.exec(q, ...a).toArray()[0] || null;
   return {
     lay: u => { const x = mot('SELECT r FROM tk WHERE u = ?', u); return x && JSON.parse(x.r); },
@@ -46,6 +47,11 @@ function khoSql(sql) {
     nhomDs: ma => sql.exec('SELECT u FROM nhom WHERE ma = ? LIMIT 40', ma).toArray().map(x => x.u),
     nhomVao: (ma, u) => { sql.exec('INSERT OR REPLACE INTO nhom (u, ma) VALUES (?, ?)', u, ma); },
     nhomRoi: u => { sql.exec('DELETE FROM nhom WHERE u = ?', u); },
+    phong: {
+      ghi: (ma, r) => { sql.exec('INSERT OR REPLACE INTO phong (ma, r, t) VALUES (?, ?, ?)', ma, r, Date.now()); },
+      doc: ma => { const x = mot('SELECT r, t FROM phong WHERE ma = ?', ma); return x && Date.now() - x.t < 120000 ? x.r : null; },   // quá 2 phút thì coi như trận đã bỏ
+      xoa: ma => { sql.exec('DELETE FROM phong WHERE ma = ? OR t < ?', ma, Date.now() - 864e5); }
+    },
     xoa: u => { sql.exec('DELETE FROM xh WHERE u = ?', u); sql.exec('DELETE FROM nhom WHERE u = ?', u); sql.exec('DELETE FROM tk WHERE u = ?', u); sql.exec('DELETE FROM hoc WHERE u = ?', u); sql.exec('DELETE FROM phien WHERE u = ?', u); }
   };
 }
@@ -66,9 +72,10 @@ export class Game {
     });
     this.io = { to: t => toTarget(t) };
     this.pack = pack; this.send = send; this.toTarget = toTarget;
-    this.game = makeGame(this.io, () => VOCAB, MAX_CHARS, HOC);
+    const kho = khoSql(state.storage.sql);
+    this.game = makeGame(this.io, () => VOCAB, MAX_CHARS, HOC, kho.phong);
     this.dau = makeDau(this.io);
-    this.tk = makeTaiKhoan(khoSql(state.storage.sql));
+    this.tk = makeTaiKhoan(kho);
     this.timer = null;
   }
 

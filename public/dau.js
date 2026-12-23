@@ -13,7 +13,7 @@
   const url = n => '/sprites/dau/' + n + '.webp?v=' + DAU_ANH[n];
   const load = n => new Promise(r => { const i = new Image(); i.onload = () => { (i.decode ? i.decode().catch(() => { }) : Promise.resolve()).then(() => { IM[n] = i; r(); }); }; i.onerror = () => r(); i.src = url(n); });
   // ảnh nền, d: từ chân nhân vật xuống mép dưới ảnh, hoa: có cánh anh đào, troi: nền trôi nhẹ theo camera
-  const SAN = { thien: { u: '/sprites/maps/thien-than.webp?v=667f0277', d: 96, hoa: 1, troi: 0 }, dem: { d: 96, hoa: 1, troi: .08 }, duel: { u: '/sprites/maps/duel.jpg?v=cfe79bc1', d: 112, troi: 0 }, sakura: { u: '/sprites/maps/sakura.jpg?v=5cacd270', d: 108, hoa: 1, troi: 0 } };
+  const SAN = { thien: { u: '/sprites/maps/thien-than.webp?v=667f0277', d: 96, hoa: 1, troi: 0 }, dem: { d: 96, hoa: 1, troi: .08 } };
   const taiSan = m => new Promise(r => { const s = SAN[m]; if (!s || !s.u || s.im) return r(); const i = new Image(); i.onload = () => { s.im = i; r(); }; i.onerror = () => r(); i.src = s.u; });   // chỉ tải bản đồ được chọn
   /* Chỉ tải ảnh của hai người sắp đánh; giữ tối đa 4 người trong máy cho nhẹ */
   const DANH = {}, chung = ['bong', 'bg_01']; let gan = [];
@@ -208,7 +208,7 @@
 
   /* ---------- màn hình ngoài ---------- */
   function show(id) { document.querySelectorAll('.man').forEach(e => e.hidden = e.id !== id); }
-  let cfg = { hp: 1000, dm: 100, map: 'thien', kho: 'vua' }; try { cfg = { ...cfg, ...JSON.parse(localStorage.dauCfg || '{}') }; } catch (_) { }
+  let cfg = { hp: 1000, dm: 100, map: 'thien', kho: 'vua' }; try { cfg = { ...cfg, ...JSON.parse(localStorage.dauCfg || '{}') }; } catch (_) { } if (!SAN[cfg.map]) cfg.map = 'thien';
   let pickCh = 'levi', pickMay = '', o = 0, mode = 'bot', room = null, ping = 0, sock = null;
   function emit(e, d, cb) { sock && sock.emit(e, d, cb); }
   const nm = () => { try { return (localStorage.nm || '').slice(0, 14) || 'Chiến binh'; } catch (_) { return 'Chiến binh'; } };
@@ -247,7 +247,7 @@
       room = r; $('#ma').textContent = r.code.toUpperCase(); $('#link').value = location.origin + location.pathname + '?p=' + r.code;
       $('#ai').textContent = r.p.length < 2 ? 'Đang chờ bạn vào phòng. Gửi mã hoặc link ở trên cho bạn nhé.' : r.p[1 - r.me].name + ' đã vào, chọn ' + TEN[r.p[1 - r.me].ch] + (r.p[1 - r.me].rd ? ' và đã sẵn sàng.' : '.');
       veChon(); clearTimeout(cho); cho = setTimeout(() => { if (!G) loadCh(r.p.map(x => x.ch)); }, 900);
-      veCfg(r.cfg, r.me === 0); if (r.p.length < 2 && !$('#ket').hidden) { $('#lai').disabled = true; $('#lai').textContent = 'Đối thủ đã rời phòng'; }
+      veCfg(r.cfg, r.me === 0); if (!G && !$('#ket').hidden && r.p.length > 1 && r.p[1 - r.me].rd && !r.p[r.me].rd) { $('#kq3').textContent = r.p[1 - r.me].name + ' muốn đấu lại. Bấm Đấu lại ngay để đánh tiếp.'; $('#lai').disabled = false; } if (r.p.length < 2 && !$('#ket').hidden) { $('#lai').disabled = true; $('#lai').textContent = 'Đối thủ đã rời phòng'; }
       const b = $('#san-sang'); b.disabled = r.p.length < 2 || r.p[r.me].rd; b.textContent = r.p.length > 1 && r.p[r.me].rd ? 'Chờ đối thủ bấm sẵn sàng…' : 'Sẵn sàng'; if (!G && $('#ket').hidden) show('phong');
     });
     sock.on('fk:go', r => { prep(() => start({ ch: r.ch, me: r.me, net: true, cfg: r.cfg, names: r.names }), r.cfg && r.cfg.map, r.ch); });
