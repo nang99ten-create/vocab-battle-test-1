@@ -56,6 +56,8 @@
   const tkNgay = (s, d) => (s.tk[d] = s.tk[d] || [0, 0, 0, {}]);
 
   /* Áp 1 sự kiện vào tiến độ. Trả về true nếu có thay đổi, false nếu trùng hoặc không hợp lệ */
+  /* đã làm bài tập của mọi bài trong ngày chưa (ngày không có gì để học thì coi như xong) */
+  const duBt = s => !s.kh || !(s.kh.tu.length + s.kh.np.length) || (s.kh.b || []).every(i => (s.bt || {})[i] != null);
   function ap(s, e) {
     if (!e || s.ev.includes(e.id)) return false; const t = e.t, d = ngayVN(t); let doi = true;
     if (e.k === 'kh') {
@@ -68,7 +70,7 @@
     else if (e.k === 'pa') { s.pa = [...new Set([...(s.pa || []), e.n])]; }   // học xong một bài phát âm
     else if (e.k === 'kt') { s.kt = s.kt || {}; s.kt[e.n] = Math.max(s.kt[e.n] || 0, e.d); if (e.d >= QUA && s.kh && !s.kh.tu.length && !s.kh.np.length) s.kh = null; }      // bài kiểm tra 3 bài. Đạt thì mở bài mới ngay
     else if (e.k === 'bt') { s.bt = s.bt || {}; s.bt[e.n] = Math.max(s.bt[e.n] || 0, e.d); }                       // làm xong bài tập của bài n
-    else if (e.k === 'them') { if (s.kh && [...s.kh.tu, ...s.kh.np].every(k => s.m[k])) s.kh = null; else doi = false; }   // học thêm 1 bài trong ngày (học bù)
+    else if (e.k === 'them') { if (s.kh && [...s.kh.tu, ...s.kh.np].every(k => s.m[k]) && duBt(s)) s.kh = null; else doi = false; }   // học thêm 1 bài trong ngày: phải làm xong bài tập của hôm nay
     else if (e.k === 'bo') s.bo = e.b ? 1 : 0;           // bỏ qua phần học đọc (bảng chữ, phát âm)
     else if (e.k === 'vuot') doi = vuot(s, e, t);
     else if (e.k === 'kp') { if (s.loi[e.m]) delete s.loi[e.m]; else doi = false; }
@@ -145,5 +147,5 @@
     for (const k of Object.keys(O(g.cu)).slice(0, 500)) if (ID.test(k) && !s.m[k] && !(k in s.cu)) s.cu[k] = nguyen(g.cu[k], 0, 3);
     s.rev++; s.gop = n; return s;
   }
-  return { SOBAI, KHOI, QUA, baiXong, viTri, canThi, quaKT, rutBai, phanTram, demNguoc, soNgay, DAT, THANG, NHANH, NHIP, HEN, KN, loTrinh, chiTieu, ngayVN, moi, rut, ap, denHan, tiLe, kyNang, tienDo, sach, gop, trong, xepLai, dungNghia };
+  return { SOBAI, KHOI, QUA, baiXong, viTri, canThi, duBt, quaKT, rutBai, phanTram, demNguoc, soNgay, DAT, THANG, NHANH, NHIP, HEN, KN, loTrinh, chiTieu, ngayVN, moi, rut, ap, denHan, tiLe, kyNang, tienDo, sach, gop, trong, xepLai, dungNghia };
 });
