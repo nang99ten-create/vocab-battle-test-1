@@ -245,12 +245,12 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
   <div id="moi"><span>Mã phòng <b id="maphong"></b></span><button type="button" class="nut" id="cheplink">Chép link mời</button><input id="lnk" readonly hidden></div>
   <p id="tomtat"></p>
   <section id="chonbai"><h2>Học từ cấp nào?</h2><div id="ng" class="chia"></div><div id="cap" class="caps"></div><select class="cf" id="ff" aria-label="Bộ từ của bạn"></select>
-   <div id="ndw"><h2>Hỏi những từ nào?</h2><div id="nd" class="chia"></div><p class="nho" id="baig"></p><div id="baiw"><input id="timb" type="search" placeholder="Tìm chủ đề" aria-label="Tìm trong danh sách"><div id="bai"></div></div></div></section>
+   <div id="ndw"><h2>Hỏi những từ nào?</h2><div id="nd" class="chia"></div><p class="nho" id="baig"></p><div id="baiw"><input id="timb" type="search" placeholder="Tìm chủ đề" aria-label="Tìm trong danh sách"><div id="bai"></div></div></div>
+   <div id="kieuw"><h2>Trả lời kiểu nào?</h2><div class="chia" id="kieu"></div><p class="nho" id="kieug"></p></div></section>
   <section id="b2"><h2>Nhân vật của bạn</h2><div id="picks"></div><div class="bio empty" id="pbio"></div></section>
   <section id="b3"><h2>Trận đấu</h2>
    <div class="keo" id="fnw"><label for="fn">Số câu hỏi</label><output id="fno" for="fn"></output><input class="cf" id="fn" type="range" min="3" max="60" step="1"></div>
    <div class="keo"><label for="fd">Sát thương</label><output id="fdo" for="fd"></output><input class="cf" id="fd" type="range" min="1" max="10" step="1"></div>
-   <div id="kieuw"><h3>Kiểu chơi</h3><div class="chia" id="kieu"></div><p class="nho" id="kieug"></p></div>
    <details class="them"><summary>Tùy chọn khác</summary>
     <div id="docw"><h3 id="doct"></h3><div class="chia" id="doc"></div></div>
     <div class="keo"><label for="fs">Thời gian mỗi câu</label><output id="fso" for="fs"></output><input class="cf" id="fs" type="range" min="5" max="60" step="5"></div>
@@ -267,11 +267,10 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
  <dialog class="infod" id="dTh"><button class="x" aria-label="Đóng">✕</button><div id="dThn"></div></dialog>
 
  <div id="on" class="card hidden"><div class="dautrang"><h1 id="ont">Ôn tập</h1><button class="nut" id="onve">Quay về</button></div>
-  <div id="onchon">
-   <section class="bc" data-b="ng"><button type="button" class="gon"></button><div class="mo"><h2>Bạn muốn ôn tiếng gì?</h2><button type="button" class="nut" id="ondo" hidden></button><div class="caps to" id="onng"></div></div></section>
-   <section class="bc" data-b="cap"><button type="button" class="gon"></button><div class="mo"><h2>Chọn cấp độ</h2><div class="caps" id="oncap"></div></div></section>
-   <section class="bc" data-b="de"><button type="button" class="gon"></button><div class="mo"><h2>Chọn đề</h2><div class="kieu" id="onde"></div><p class="nho">Mỗi đề 45 câu, máy tự trộn 2 dạng: gõ lại câu nghe được và chọn nghĩa câu nghe được. Không tính giờ. Nhớ bật âm lượng.</p></div></section>
-  </div>
+  <div id="onchon"><div class="chia" id="onng"></div><div class="chia" id="oncap"></div><button type="button" class="nut chinh" id="ondo" hidden></button>
+   <section><h2>Thi thử</h2><p class="nho">40 câu trong 25 phút: từ vựng, ngữ pháp, đọc, nghe. Nộp bài mới biết điểm, đúng từ 60% là đạt.</p><div class="onds" id="onthids"></div></section>
+   <section><h2>Đề ôn tập</h2><p class="nho">45 câu nghe, không tính giờ: gõ lại câu hoặc chọn nghĩa. Chấm ngay từng câu.</p><div class="onds" id="onde"></div></section></div>
+  <div id="onthi" hidden></div>
   <div id="onlam" hidden><div class="meta"><span id="onso"></span><span id="ondiem"></span></div><div class="pbar"><i id="onpb"></i></div>
    <h2 id="onhoi"></h2><div class="hang giua"><button type="button" class="nut chinh" id="onnghe">Nghe</button><button type="button" class="nut" id="oncham">Nghe chậm</button></div><p class="loi" id="onloi" role="status"></p>
    <form id="onf"><textarea id="ongo" rows="2" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="Gõ lại câu" aria-describedby="onhd"></textarea><p id="onhd"></p><button class="nut chinh">Kiểm tra</button></form>
@@ -504,7 +503,7 @@ function docTu(q,cham){try{if(muted&&!q.on)return;const G=GIONG[q.lang||'en']||G
   speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(q.s||q.w);u.lang=v?v.lang.replace('_','-'):G[0];if(v)u.voice=v;u.rate=cham||(q.lang==='en'?.8:.75);u.volume=q.on?Math.max(vol,.12):vol;speechSynthesis.speak(u)}catch(e){}}
 try{speechSynthesis.getVoices();addEventListener('pointerdown',()=>{try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{once:true})}catch(e){} // iPhone chỉ cho đọc sau khi người chơi đã chạm
 function hienDap(o){$('#op').textContent='';$('#op').classList.toggle('dai',Math.max(...o.map(x=>x.length))>30);o.forEach((m,k)=>{const b=document.createElement('button');b.className='opt';b.innerHTML='<b>'+(k+1)+'</b><span></span>';b.lastChild.textContent=m;b.lastChild.lang=(cur&&cur.ol)||'vi';b.onclick=()=>choose(k);$('#op').appendChild(b)})}
-function tick(){const l=Math.max(0,endT-Date.now()),s=l/1000;$('#tm').textContent=s<10?s.toFixed(1):Math.ceil(s);$('#tm').classList.toggle('gap',s<4);$('#pb').style.width=l/((cur.tot||cur.secs)*1000)*100+'%';
+function tick(){if(!cur)return clearInterval(tmr);const l=Math.max(0,endT-Date.now()),s=l/1000;$('#tm').textContent=s<10?s.toFixed(1):Math.ceil(s);$('#tm').classList.toggle('gap',s<4);$('#pb').style.width=l/((cur.tot||cur.secs)*1000)*100+'%';
   if(!l){clearInterval(tmr);if(!locked){locked=true;S.emit('ans',{i:cur.i,t:stage===1?$('#typ').value:typed,k:-1,g:stage===1&&daSai})}}}
 function confirmType(){if(stage!==1||locked||!$('#typ').value.trim())return;const q=cur,t=$('#typ').value;let tries=0;
   const send=()=>{if(q!==cur||stage!==1||locked)return;let got=0;const rt=setTimeout(()=>{if(!got&&++tries<4)send()},1200);
@@ -1923,7 +1922,7 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-<script src="/nha.js"></script><script src="/on-tap.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/hoc-vuot.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
+<script src="/nha.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/hoc-vuot.js"></script><script src="/thi-thu.js"></script><script src="/on-tap.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
 <script>/* gỡ bộ giữ ảnh (sw.js) đã cài trên máy người chơi hôm 21/12: ảnh lại do Render gửi như trước */
 if('serviceWorker'in navigator)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
 /* ?perf: bảng đo độ mượt (khung hình chậm, ảnh phải tải mạng) - bấm một chiêu là đo lại từ đầu */

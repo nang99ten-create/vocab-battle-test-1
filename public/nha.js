@@ -27,7 +27,7 @@
   /* ---------- cấp độ người chơi, sao, từ đã thuộc, nhiệm vụ ---------- */
   const sao = p => (p >= 95 ? 3 : p >= 80 ? 2 : p >= 60 ? 1 : 0), dem = s => (s ? s.length / 4 : 0);
   const KH = (np, set) => (np ? 'np2-' : 'b2-') + set;   // điểm từng bài. Bài đã xếp lại từ dễ đến khó ngày 23/12/2026 nên dùng khóa mới, điểm cũ vẫn giữ trong tổng số sao
-  const tongSao = pre => Object.keys(hs.hoc).filter(k => !pre || /^(b2|np2|on)-/.test(k) && k.replace(/^(b2|np2|on)-/, '') === pre).reduce((a, k) => a + Object.values(hs.hoc[k]).reduce((b, p) => b + sao(p), 0), 0);
+  const tongSao = pre => Object.keys(hs.hoc).filter(k => !pre || /^(b2|np2|on|thi)-/.test(k) && k.replace(/^(b2|np2|on|thi)-/, '') === pre).reduce((a, k) => a + Object.values(hs.hoc[k]).reduce((b, p) => b + sao(p), 0), 0);
   const thuoc = k => dem((hs.tu[k] || {}).b), tongThuoc = () => Object.keys(hs.tu).reduce((a, k) => a + thuoc(k), 0);
   const DANH = [[50, 'Huyền thoại'], [35, 'Đại sư'], [20, 'Cao thủ'], [10, 'Chiến binh'], [5, 'Học trò'], [1, 'Tân binh']];
   function nguoi() { const x = hs.dung * 2 + (hs.thang + hs.dkw) * 15 + tongSao() * 20 + hs.diem; let c = 1; while (30 * c * (c + 1) <= x) c++; const a = 30 * c * (c - 1), b = 30 * c * (c + 1); return { x, c, a, b, ten: DANH.find(d => c >= d[0])[1] }; }
@@ -172,7 +172,7 @@
       }
       [...B.children].forEach((b, i) => b.setAttribute('aria-pressed', !!L && L.includes(i)));
     }
-    if (ng !== 'en') {
+    {
       const K = $('#kieu'); K.textContent = ''; for (const [k, a] of KIEU) K.append(nut(a, c.kieu === k, () => doi({ kieu: k }))); const g = KIEU.find(x => x[0] === c.kieu)[2]; $('#kieug').textContent = (ng !== 'zh' && ng !== 'ja' && c.kieu === 'type' ? 'Nghe rồi gõ lại từ tiếng Anh, sau đó chọn nghĩa' : ng === 'zh' ? g.replace('Kanji', 'chữ Hán').replace('tiếng Nhật', 'tiếng Trung') : g) + '.';
       const ja = ng === 'ja', d = $('#doc'); $('#doct').textContent = ja ? 'Từ có Kanji' : 'Chữ Hán'; d.textContent = ''; d.append(nut(ja ? 'Kèm Hiragana' : 'Kèm pinyin', c.doc === 'both', () => doi({ doc: 'both' })), nut('Chỉ hiện chữ', c.doc !== 'both', () => doi({ doc: 'kanji' })));
     }
