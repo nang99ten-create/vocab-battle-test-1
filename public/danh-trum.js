@@ -39,7 +39,7 @@ window.DanhTrum = (function () {
   async function vao(l, chon) {
     const L = l === '*' ? N.ngonHoc() : [l]; let ds = L.flatMap(loiCua).sort((a, b) => b.n - a.n || b.t - a.t).slice(0, TOI), thieu = 0; if (!ds.length) ds = xao(L.flatMap(yeu)).slice(0, 8);
     if (!ds.length) return 'Chưa có từ nào để hỏi. Học một bài trong Tự học trước nhé.'; const giu = TH.set;
-    try { for (const k of new Set(ds.map(x => x.k))) { await TH.moKho(k); await TH.san(k); } } catch (_) { return 'Chưa tải được câu hỏi. Kiểm tra mạng rồi thử lại nhé.'; }
+    try { for (const k of new Set(ds.map(x => x.k))) { await TH.moKho(k); TH.san(k); /* bảng tra nghĩa tải ngầm, không bắt chờ */ } } catch (_) { return 'Chưa tải được câu hỏi. Kiểm tra mạng rồi thử lại nhé.'; }
     const Q = soan(ds, chon); if (!Q.length) { if (giu) TH.dung(giu); return 'Các câu trong sổ lỗi không còn trong bài học nữa. Học bài mới rồi quay lại nhé.'; } void thieu;
     const n = Q.length, sat = Math.ceil(MAU / n), hoi9 = { }; for (const q of Q) { const x = q.kho + q.m; hoi9[x] = (hoi9[x] || 0) + 1; }
     R = { l, chon, Q, n, i: 0, trum: MAU, ta: MAU, sat, dau: Math.ceil(MAU / Math.max(3, Math.min(8, Math.round(n * .45)))), con: hoi9, chuoi: 0, dai: 0, d: 0, sai: new Map(), hetLoi: 0, t0: Date.now(), giu }; N.hs.nboss = (N.hs.nboss || 0) + 1; N.luu(); show('th'); cau(); return '';

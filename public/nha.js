@@ -11,16 +11,21 @@
   let khach = { ...TRONG(), ...doc('vbhs', {}) }, tk = null, hs = khach;                       // tk: tên tài khoản đang đăng nhập
   const homNay = () => new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10), lui = (d, n) => new Date(Date.parse(d + 'T00:00:00Z') - n * 864e5).toISOString().slice(0, 10);
   const chuoi = () => { const s = new Set(hs.ngay), n0 = homNay(); let d = s.has(n0) ? n0 : lui(n0, 1), n = 0; while (s.has(d)) { n++; d = lui(d, 1); } return n; };
-  const luu = () => { if (!tk) return ghi('vbhs', khach); S.emit('tk:luu', { d: hs }, x => { if (x && x.d) nhan(x); else if (x && x.het) het(); }); };
-  function nhan(x) { tk = x.u; if ('dp' in x) coDP = !!x.dp; hs = { ...TRONG(), ...x.d }; congDK(); ve(); }
+  /* Có tài khoản: hồ sơ lần trước được giữ trên máy (vbhd) để hiện ngay, không phải đợi nối máy chủ. Trong lúc đợi (tam), thay đổi được ghi lại rồi cộng vào khi máy chủ trả lời. */
+  let tam = false, goc = null, choTk = [];
+  { const c = doc('vbhd', null); if (doc('vbtk', '') && c && c.u && c.d) { tk = c.u; hs = { ...TRONG(), ...c.d }; goc = JSON.stringify(hs); tam = true; } }
+  function congLech(moi) { const cu = JSON.parse(goc), nay = hs; if (JSON.stringify(nay) === goc) return moi; const r = { ...TRONG(), ...moi }; for (const k in TRONG()) { if (typeof nay[k] === 'number' && typeof cu[k] === 'number' && nay[k] !== cu[k]) r[k] = ['an', 'av'].includes(k) ? nay[k] : (r[k] || 0) + nay[k] - cu[k]; else if (JSON.stringify(nay[k]) !== JSON.stringify(cu[k]) && !['hoc', 'ngay', 'tu'].includes(k)) r[k] = nay[k]; } for (const k in nay.hoc) for (const i in nay.hoc[k]) if (nay.hoc[k][i] !== (cu.hoc[k] || {})[i]) (r.hoc[k] = r.hoc[k] || {})[i] = Math.max((r.hoc[k] || {})[i] || 0, nay.hoc[k][i]); for (const k in nay.tu) if (JSON.stringify(nay.tu[k]) !== JSON.stringify(cu.tu[k])) r.tu[k] = nay.tu[k]; return r; }
+  const luu = () => { if (tam) return; if (!tk) return ghi('vbhs', khach); S.emit('tk:luu', { d: hs }, x => { if (x && x.d) nhan(x); else if (x && x.het) het(); }); };
+  function nhan(x) { let gop = false; if (tam) { tam = false; if (x.u === tk) { const g = congLech(x.d); gop = g !== x.d; x = { ...x, d: g }; } } tk = x.u; if ('dp' in x) coDP = !!x.dp; hs = { ...TRONG(), ...x.d }; ghi('vbhd', { u: tk, d: hs }); if (gop) luu(); congDK(); ve(); choTk.splice(0).forEach(f => f()); }
   let coDP = true;                                       // tài khoản đã có mật khẩu dự phòng chưa
   /* trang Đối kháng ghi kết quả vào hàng chờ vbdk = [[thắng, online]], về đây thì cộng vào hồ sơ */
-  function congDK() { const q = doc('vbdk', []); if (!Array.isArray(q) || !q.length) return; if (!tk && doc('vbtk', '')) return; ghi('vbdk', null); let w = 0; for (const x of q) if (x && x[0]) w++; hs.dkt += q.length; hs.dkw += w; tang({ tran: q.length, thang: w }); luu(); }
+  function congDK() { const q = doc('vbdk', []); if (!Array.isArray(q) || !q.length) return; if (tam || (!tk && doc('vbtk', ''))) return; ghi('vbdk', null); let w = 0; for (const x of q) if (x && x[0]) w++; hs.dkt += q.length; hs.dkw += w; tang({ tran: q.length, thang: w }); luu(); }
   const soTran = () => ({ t: hs.tran + hs.dkt, w: hs.thang + hs.dkw, p: hs.tran + hs.dkt ? Math.round((hs.thang + hs.dkw) / (hs.tran + hs.dkt) * 100) + '%' : '0%' });
-  function het() { tk = null; hs = khach; ghi('vbtk', null); congDK(); ve(); }
+  function het() { tam = false; choTk = []; ghi('vbhd', null); tk = null; hs = khach; ghi('vbtk', null); congDK(); ve(); }
   function diemDanh(tuDong) {
     const xong = () => { ve(); if (!tuDong) $('#ddghi').textContent = 'Đã điểm danh. Mai quay lại để giữ chuỗi nhé.'; };
     if (hs.ngay.includes(homNay())) return;
+    if (tam) return void choTk.push(() => diemDanh(tuDong));
     if (tk) return S.emit('tk:diemdanh', {}, x => { if (x && x.ok) { nhan(x); xong(); } else if (x && x.het) het(); });
     khach.ngay = [...new Set([...khach.ngay, homNay()])].slice(-400); khach.ky = Math.max(khach.ky, chuoi()); ghi('vbhs', khach); xong();
   }

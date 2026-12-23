@@ -72,15 +72,16 @@ const hoi=(r,q,secs,tot)=>{const k=q.kieu||r.cfg.kieu,d={i:r.idx,n:r.Q.length,w:
   if(k==='read'&&q.lang==='en'&&q.r)d.r='/'+q.r+'/';
   if(tot)d.tot=tot;if(q.dang){d.dang=q.dang;if(q.ten)d.ten=q.ten;if(q.f&&r.cfg.doc==='both')d.f=q.f}if(q.lang!=='en'&&r.cfg.doc==='both'&&q.r&&k!=='listen'&&k!=='chon')d.r=q.r;if(k!=='type')d.o=q.o;return d};
 const giay=r=>r.cfg.secs+(r.cfg.loai==='np'||(r.Q[r.idx]||{}).dang?10:0); // câu ngữ pháp dài hơn nên thêm 10 giây
-function next(r){r.idx++;r.ans=[null,null];r.t0=Date.now();const q=r.Q[r.idx];cat(r);
+function next(r){r.idx++;r.ans=[null,null];r.tiep=[];r.mayTinh=null;r.t0=Date.now();const q=r.Q[r.idx];cat(r);
   io.to(r.code).emit('q',hoi(r,q,giay(r)));
   clearTimeout(r.t);r.t=setTimeout(()=>resolve(r),giay(r)*1000+1000);may(r)}
 // MÁY: sức trung bình. Đúng khoảng 72%; bạn đang dẫn xa thì máy tập trung hơn, đang thua xa thì máy hay sai hơn.
 function may(r){clearTimeout(r.bt);const b=r.p.findIndex(x=>x.bot);if(b<0)return;const q=r.Q[r.idx],c=r.cfg,lech=(r.p[1-b].hp-r.p[b].hp)/c.hp;
   const T=r.trum!=null,gioi=Math.max(T?.65:.55,Math.min(T?.92:.85,(T?.8:.72)+lech*.35)),ok=Math.random()<gioi,nn=Math.random()+Math.random();
   const kq9=q.kieu||c.kieu,lau=kq9==='type'?4.2+Math.min(5,(q.r||q.w).length*.28)+nn*2.4+(q.lang==='en'?0:2):kq9==='listen'?3+nn*2.2:q.dang?5+nn*3.5:2.4+nn*2.1;
+  const giay9=Math.min(c.secs*.9,T?lau*.85:lau)*1000;r.mayTinh={b,at:r.t0+giay9,t:q.w,k:ok?q.c:(q.c+1+Math.floor(Math.random()*3))%4}; // máy quyết sẵn: người chơi trả lời trước thì lấy luôn kết quả này, không phải ngồi chờ máy
   r.bt=setTimeout(()=>{if(R[r.code]!==r||r.state!=='play'||r.busy||r.ans[b]!==null)return;
-    r.ans[b]={at:Date.now(),t:q.w,k:ok?q.c:(q.c+1+Math.floor(Math.random()*3))%4};io.to(r.code).emit('got');if(r.ans[0]!==null&&r.ans[1]!==null)resolve(r)},Math.min(c.secs*.9,T?lau*.85:lau)*1000)}
+    r.ans[b]={at:Date.now(),t:r.mayTinh.t,k:r.mayTinh.k};io.to(r.code).emit('got');if(r.ans[0]!==null&&r.ans[1]!==null)resolve(r)},giay9)}
 function resolve(r){if(r.state!=='play'||r.busy)return;r.busy=true;clearTimeout(r.t);clearTimeout(r.bt);
   const q=r.Q[r.idx],np=r.cfg.loai==='np',het=r.idx+1>=r.Q.length,T=giay(r)*1000,mn=r.ans.map(a=>!!a&&a.k===q.c),sp=(q.kieu||r.cfg.kieu)==='type'?r.ans.map(a=>!!a&&V.dung(q,a.t)):mn,ok=[sp[0]&&mn[0],sp[1]&&mn[1]];
   // vì sao sai: saigo = gõ sai, chuago = hết giờ chưa gõ xong, saichon = chọn sai nghĩa, chuachon = hết giờ chưa kịp chọn
@@ -109,6 +110,8 @@ const onConnection=s=>{
   s.on('kho',(d,cb)=>{if(typeof cb==='function')cb(HOC.mucLuc())}); // danh sách cấp độ và bài học
   // chiêu đang diễn dài hơn thời gian chờ mặc định: máy người chơi xin thêm, mỗi câu một lần, tối đa 2 giây
   s.on('lau',n=>{const r=R[s.rc];if(!r||!r.busy||!r.sau||r.lau===r.idx)return;r.lau=r.idx;clearTimeout(r.t);r.het+=clamp(n,0,2000,0);r.t=setTimeout(r.sau,Math.max(0,r.het-Date.now()))});
+  // máy người chơi diễn xong chiêu (hoặc người chơi bấm qua): mọi người trong phòng cùng xong thì sang câu mới ngay, không chờ hết giờ mặc định
+  s.on('tiep',i=>{const r=R[s.rc];if(!r||!r.busy||!r.sau||i!==r.idx)return;const L=r.tiep=r.tiep||[];if(!L.includes(s.id))L.push(s.id);if(r.p.every(x=>x.bot||x.off||L.includes(x.id))){clearTimeout(r.t);r.t=setTimeout(r.sau,120)}});
   s.on('kho:bai',(d,cb)=>{if(typeof cb==='function'){const k=String(d&&d.set);cb(HOC.co(k)?HOC.maBai(k):[])}}); // mã các từ của từng bài, để đếm từ đã thuộc
   // Ôn tập một mình: lấy đề, chấm từng câu (đáp án chỉ gửi sau khi trả lời)
   s.on('on:de',(d,cb)=>{if(typeof cb!=='function')return;const k=String(d&&d.set),i=d&&d.de|0,q=HOC.co(k)&&HOC.deOn(k,i);cb(q?{q}:{loi:1})});
@@ -140,7 +143,7 @@ const onConnection=s=>{
     const q=r.Q[r.idx];cb(V.dung(q,t)?{o:q.o}:{n:V.nhac(q,t)})}); // chỉ gửi nghĩa khi gõ đúng từ
   s.on('ans',({i,t,k,g})=>{const r=R[s.rc];if(!r||r.state!=='play'||i!==r.idx||r.busy)return;
     const pi=r.p.findIndex(x=>x.id===s.id);if(pi<0||r.ans[pi]!==null)return;
-    r.ans[pi]={at:Date.now(),t:String(t||'').slice(0,40),k:Number.isInteger(k)&&k>=0&&k<4?k:-1,g:!!g};s.to(r.code).emit('got');if(r.ans[0]!==null&&r.ans[1]!==null)resolve(r)});
+    r.ans[pi]={at:Date.now(),t:String(t||'').slice(0,40),k:Number.isInteger(k)&&k>=0&&k<4?k:-1,g:!!g};s.to(r.code).emit('got');const m=r.mayTinh;if(m&&r.ans[m.b]===null)r.ans[m.b]={at:Math.max(m.at,r.t0+1),t:m.t,k:m.k};if(r.ans[0]!==null&&r.ans[1]!==null)resolve(r)});
   s.on('again',(d,cb)=>{const r=R[s.rc];if(typeof cb==='function')cb(!!r&&r.p.some(x=>x.id===s.id));if(!r||r.state!=='end'||!r.p.some(x=>x.id===s.id))return; // ai bấm trước cũng được, cả hai cùng về phòng chờ
     r.state='lobby';r.p.forEach(x=>{x.hp=r.cfg.hp;x.lv=1;x.sk=0;x.cs=0});doiMay(r);bc(r)});
   // rời trận: đang đấu thì chờ 20 giây cho người đó quay lại (mất mạng, tải lại trang, khoá màn hình)

@@ -21,6 +21,7 @@ copy(path.join(ROOT, 'public'), DIST);   // public sau cùng: trùng tên thì b
 // trang chính
 const PUB = path.join(ROOT, 'public');
 const ver = f => { try { if (f === 'tu-vung-web.js') return crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'tu-vung.js'))).digest('hex').slice(0, 8); return crypto.createHash('md5').update(fs.readFileSync(path.join(PUB, f))).digest('hex').slice(0, 8); } catch (e) { return null; } };
+const LUAT = '(function(){var module={exports:{}};' + fs.readFileSync(path.join(ROOT, 'tu-vung.js'), 'utf8') + '\nwindow.TV=module.exports})();';   // luật chấm từ, chạy trên máy người chơi
 const IO = '<script src="/socket.io/socket.io.js"></script>';
 for (const ten of ['index.html', 'doi-khang.html']) {
   let html = fs.readFileSync(path.join(PUB, ten), 'utf8');
@@ -28,8 +29,8 @@ for (const ten of ['index.html', 'doi-khang.html']) {
   html = html.replace(IO, '<script src="/net.js"></script>');
   // gộp các file .js đứng liền nhau thành 1 file (giữ nguyên thứ tự chạy): điện thoại đỡ phải mở hàng chục yêu cầu
   let sauNha = 0; if (ten === 'index.html') html = html.replace(/(?:<script src="\/[\w.-]+\.js"><\/script>\s*){2,}/g, m => {
-    const F = [...m.matchAll(/src="\/([\w.-]+\.js)"/g)].map(x => x[1]); if (F.some(f => !fs.existsSync(path.join(PUB, f)))) return m;
-    const code = F.map(f => `;/* ${f} */\n` + fs.readFileSync(path.join(PUB, f), 'utf8')).join('\n'), g = 'gop-' + crypto.createHash('md5').update(code).digest('hex').slice(0, 8) + '.js'; fs.writeFileSync(path.join(DIST, g), code); const cham = sauNha ? ' fetchpriority="low"' : ''; if (F.includes('nha.js')) sauNha = 1; return `<script src="/${g}"${cham}></script>\n`;   // code nhân vật: nhường đường truyền cho phần tự học
+    const F = [...m.matchAll(/src="\/([\w.-]+\.js)"/g)].map(x => x[1]); if (F.some(f => f !== 'tu-vung-web.js' && !fs.existsSync(path.join(PUB, f)))) return m;
+    const code = F.map(f => `;/* ${f} */\n` + (f === 'tu-vung-web.js' ? LUAT : fs.readFileSync(path.join(PUB, f), 'utf8'))).join('\n'), g = 'gop-' + crypto.createHash('md5').update(code).digest('hex').slice(0, 8) + '.js'; fs.writeFileSync(path.join(DIST, g), code); const cham = sauNha ? ' fetchpriority="low"' : ''; if (F.includes('nha.js')) sauNha = 1; return `<script src="/${g}"${cham}></script>\n`;   // code nhân vật: nhường đường truyền cho phần tự học
   });
   html = html.replace(/(src|href)="\/([\w.-]+\.(?:js|css))"/g, (m, a, f) => { const v = ver(f); return v ? `${a}="/${f}?v=${v}"` : m; });
   fs.writeFileSync(path.join(DIST, ten), html);
@@ -42,7 +43,7 @@ fs.writeFileSync(path.join(DIST, '_headers'), [
   '/*.js', '  Cache-Control: public, max-age=31536000, immutable',   // index.html luôn gọi kèm ?v=<mã>, sửa file thì mã đổi
   '/kho/*', '  Cache-Control: public, max-age=31536000, immutable',   // trang web luôn gọi kèm ?v=<mã> (bảng window.__bv chèn ở cuối file này)
   '/hoc/*', '  Cache-Control: public, max-age=31536000, immutable',
-  '/sprites/*', '  Cache-Control: public, max-age=86400',
+  '/sprites/*', '  Cache-Control: public, max-age=86400, stale-while-revalidate=2592000',   // quá 1 ngày vẫn dùng ngay bản trong máy, kiểm tra bản mới ở phía sau
   '/de-thi/*', '  Cache-Control: no-cache',
   '/hinh/*', '  Cache-Control: public, max-age=604800',
   '/index.html', '  Cache-Control: no-cache',
@@ -63,13 +64,16 @@ for (const [d, p] of [['hoc', ''], ['ngu-phap', 'np/'], ['on-tap', 'on/'], ['gan
 fs.mkdirSync(path.join(DIST, 'kho'), { recursive: true });
 for (const f of Object.keys(hoc)) if (!f.includes('/')) fs.writeFileSync(path.join(DIST, 'kho', f.replace('.txt', '.json')), JSON.stringify(Object.fromEntries(['', 'np/', 'on/', 'gan/'].map(p => [p + f, hoc[p + f] || '']))));
 fs.writeFileSync(path.join(DIST, 'kho', 'muc-luc.json'), JSON.stringify(require('../tu-vung').kho(hoc).mucLuc()));
-fs.writeFileSync(path.join(DIST, 'tu-vung-web.js'), '(function(){var module={exports:{}};' + fs.readFileSync(path.join(ROOT, 'tu-vung.js'), 'utf8') + '\nwindow.TV=module.exports})();');
+fs.writeFileSync(path.join(DIST, 'tu-vung-web.js'), LUAT);
 fs.writeFileSync(path.join(ROOT, 'worker', 'vocab-data.js'), '// Tạo tự động bởi tools/build_cf.js từ thư mục data/. Không sửa tay.\nexport default ' + JSON.stringify(vocab) + ';\nexport const HOC = ' + JSON.stringify(hoc) + ';\n');
 
 // mã nội dung của từng file dữ liệu học: sửa file nào thì chỉ file đó phải tải lại, còn lại lấy ngay trong máy
 const bv = { 'tu-vung-web': ver('tu-vung-web.js') };
 for (const d of ['kho', 'hoc']) for (const f of fs.readdirSync(path.join(DIST, d)).sort()) if (f.endsWith('.json')) bv[d + '/' + f.slice(0, -5)] = crypto.createHash('md5').update(fs.readFileSync(path.join(DIST, d, f))).digest('hex').slice(0, 8);
-{ const f = path.join(DIST, 'index.html'), h = fs.readFileSync(f, 'utf8'); if (!h.includes('</head>')) throw new Error('index.html thiếu </head>'); fs.writeFileSync(f, h.replace('</head>', '<script>window.__bv=' + JSON.stringify(bv) + '</script></head>')); }
+{ const f = path.join(DIST, 'index.html'), h = fs.readFileSync(f, 'utf8'); if (!h.includes('</head>')) throw new Error('index.html thiếu </head>'); 
+  // Đầu trang: gọi trước file code chính, và bài của cấp đang học (vbcap), để tải song song với trang thay vì nối đuôi nhau. Tải bằng fetch cùng địa chỉ nên trang dùng lại ngay
+  const g = [...h.matchAll(/<script src="(\/gop-\w+\.js)"><\/script>/g)].map(x => x[1]).pop(), dau = '<script>window.__bv=' + JSON.stringify(bv) + ';try{var k=JSON.parse(localStorage.vbcap||\'""\');if(__bv["kho/"+k])["kho/"+k,"hoc/"+k,"kho/muc-luc"].forEach(function(p){var l=document.createElement("link");l.rel="preload";l.as="fetch";l.crossOrigin="anonymous";l.href="/"+p+".json?v="+__bv[p];document.head.appendChild(l)})}catch(e){}</script>';
+  fs.writeFileSync(f, h.replace(/(<meta charset="utf-8">)/, (g ? '$1<link rel="preload" as="script" href="' + g + '" fetchpriority="high">' : '$1') + dau.replace(/\$/g, '$$$$'))); }
 
 // kiểm tra giới hạn
 let count = 0, big = [];

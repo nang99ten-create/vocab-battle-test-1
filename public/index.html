@@ -671,15 +671,20 @@ S.on('res',async r=>{if(!room)return;
    e.textContent={dung:'Đúng rồi',saigo:'Bạn gõ sai từ này',chuago:'Hết giờ, bạn chưa gõ xong',saichon:go?'Gõ đúng nhưng chọn sai nghĩa':r.dang==='dung'?'Bạn chọn sai cách dùng':cur&&cur.kieu==='chon'?'Bạn chọn sai từ':'Bạn chọn sai nghĩa',chuachon:go?'Gõ đúng, nhưng hết giờ trước khi chọn nghĩa':'Hết giờ, bạn chưa kịp chọn'}[k]}
   $('#msg').textContent=who;$('#got').textContent='';$('#bien').classList.toggle('lui',!!r.fatal);
   [0,1].forEach(i=>{if(!r.evo[i])setStk(i,r.sk[i],r.lv[i],r.cs[i])});
-  const rs=RS={r,done:0};
-  if(document.hidden)return settleRound(); // tab đang ẩn: không diễn muộn, nhảy thẳng tới kết quả
+  const rs=RS={r,done:0,t0:performance.now()};
+  if(!r.fatal&&room.players.some(p=>p.bot))$('#got').textContent='Chạm vào sân để qua nhanh';
+  if(document.hidden){settleRound();return sangCau(rs,0)} // tab đang ẩn: không diễn muộn, nhảy thẳng tới kết quả
   try{
   if(r.fatal)await runFinisher(r);
   else if(r.atk>=0)await hit(r.atk,1-r.atk,r);
   else{[0,1].forEach(i=>setHp(i,r.hp[i],room.cfg.hp));SFX.bad();
     for(const i of [0,1]){const p=pos($('#c'+i));pop('😵 Trượt!',p.x,p.y-90,44,'#9fd0ff');$('#c'+i).animate([{transform:'translateX(0)'},{transform:'translateX(-14px)'},{transform:'translateX(14px)'},{transform:'translateX(0)'}],{duration:500})}}
-  }catch(e){if(!rs.done)console.error(e)}finally{rs.done=1}
+  }catch(e){if(!rs.done)console.error(e)}finally{rs.done=1;sangCau(rs,r.fatal?0:r.ok[me]?350:1500)}
 });
+// diễn xong: đúng thì sang câu mới gần như ngay, sai thì để lại 1,5 giây đọc đáp án. Bấm vào sân (hoặc phím Enter, dấu cách) để qua luôn
+function sangCau(rs,ms){if(!room||room.code==='train'||rs.gui)return;const i=cur&&cur.i;clearTimeout(rs.t);rs.t=setTimeout(()=>{if(RS!==rs||rs.gui)return;rs.gui=1;S.emit('tiep',i)},ms)}
+function quaNhanh(){const rs=RS;if(!rs||stage!==3||rs.gui||rs.r.fatal||!room||room.state!=='play')return;if(performance.now()-rs.t0<350)return;if(!rs.done)settleRound();sangCau(rs,0)}
+$('#stage').addEventListener('click',quaNhanh);$('#bien').addEventListener('click',quaNhanh);addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&!e.repeat&&stage===3&&document.body.dataset.man==='game'&&!/INPUT|TEXTAREA/.test(e.target.tagName)){e.preventDefault();quaNhanh()}});
 // ===== ĐỒNG BỘ KHI ĐỔI TAB =====
 // Trình duyệt dừng hoạt ảnh khi tab bị ẩn, còn máy chủ vẫn chạy tiếp. Nếu bạn rời tab lúc chiêu đang diễn
 // (hoặc chiêu tới khi tab đang ẩn) thì khi quay lại sẽ bỏ phần còn lại và hiện ngay kết quả, khớp với đối thủ.
@@ -1719,13 +1724,13 @@ homeScene();
 // ===================== TẢI ẢNH THEO NHÂN VẬT =====================
 const napNhanVat=i=>Promise.all([napNhom('chung'),napNhom(NHOM_NV[i])]);
 // trước khi ra chiêu: đợi ảnh về đủ (mạng chậm thì đợi tối đa 6 giây)
-const choAnh=i=>Promise.race([napNhanVat(i),new Promise(r=>setTimeout(r,6000))]);
+const choAnh=i=>Promise.race([napNhanVat(i),new Promise(r=>setTimeout(r,3000))]);
 // Tải ảnh nhân vật mình chọn + nhân vật đối thủ. Trong phòng chờ: đủ 2 người và không ai đổi
 // trong 4 giây thì tải trước (khỏi tải nhầm khi đang lướt chọn); vào trận thì tải ngay.
 let henTai=0;
 S.on('room',r=>{clearTimeout(henTai);
   const tai=()=>r.players.forEach(p=>{if(p&&p.ch!==undefined)napNhanVat(p.ch)});
-  if(r.state!=='lobby')tai();else if(r.players.length>1)henTai=setTimeout(tai,4000)});
+  if(r.state!=='lobby')tai();else if(r.players.length>1)henTai=setTimeout(tai,1500)});
 {const vao=trEnter;trEnter=ch=>{napNhanVat(ch);return vao(ch)}}
 {const h=hit,f=finisher,e=evolve;
  hit=async(a,t,r)=>{const g=gen;await choAnh(chs[a]);if(g!==gen)return;
@@ -1776,7 +1781,7 @@ NHAN_VAT_MOI.forEach(n=>{
 });
 </script>
 <!-- Phần trang chủ và tự học đứng TRƯỚC code nhân vật (1,5 MB) để vào học được ngay, không phải đợi tải nhân vật -->
-<script src="/nha.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/bai-tap.js"></script><script src="/luyen-am.js"></script><script src="/danh-trum.js"></script><script src="/hoc-vuot.js"></script><script src="/tro-chuyen.js"></script><script src="/xep-hang.js"></script><script src="/thi-thu.js"></script><script src="/de-thi.js"></script><script src="/on-tap.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
+<script src="/tu-vung-web.js"></script><script src="/nha.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/bai-tap.js"></script><script src="/luyen-am.js"></script><script src="/danh-trum.js"></script><script src="/hoc-vuot.js"></script><script src="/tro-chuyen.js"></script><script src="/xep-hang.js"></script><script src="/thi-thu.js"></script><script src="/de-thi.js"></script><script src="/on-tap.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
 <!-- code nhân vật (đừng xóa dòng này: nó giữ cho phần nhân vật thành file riêng, tải sau) -->
 <script src="/lux-data.js"></script><script src="/lux.js"></script>
 <script src="/tieng.js"></script>
@@ -1916,7 +1921,8 @@ function voWarm(i){try{const c=CHS[chs[i]];if(c)VO.warm(c.n)}catch(e){}}
 function voFire(c){if(!voCues.includes(c))return;clearTimeout(c.t);voCues=voCues.filter(x=>x!==c);VO.play(c.ch,c.k,c.o)}
 function voText(t,a){voCues.filter(c=>c.re.test(t)&&(a===undefined||a===c.i)).forEach(voFire)}
 // tải trước sau lần chạm đầu tiên (trình duyệt chỉ cho phát âm thanh sau khi người chơi bấm)
-['pointerdown','keydown'].forEach(ev=>addEventListener(ev,()=>{try{VO.preload()}catch(e){}},{once:true,capture:true}));
+// chỉ tải giọng của các nhân vật trong phòng đấu; lúc tự học thì không tải để nhường mạng cho bài học
+S.on('room',r=>{try{for(const p of r.players){const c=CHS[p.ch];if(c)VO.warm(c.n)}}catch(e){}});
 $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 {const h=hit,f=finisher,e=evolve,sp=speak,rs=reset,bt=bigText,sh=shout;
  bigText=(t,...x)=>{try{voText(String(t))}catch(e){}return bt(t,...x)};

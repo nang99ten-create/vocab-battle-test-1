@@ -41,7 +41,8 @@
 
   /* ---------- mở khóa học, chốt bài hôm nay ---------- */
   async function mo(k) {
-    const lan = ++tai; set = k; ngu = k.slice(0, 2); dangLam(0); veNgon(); P.textContent = ''; P.append(el('p', 'nho', 'Đang tải bài…')); $('#thtab').hidden = true;
+    const lan = ++tai; set = k; ngu = k.slice(0, 2); ghi('vbcap', k);   // lần sau mở web là tải sẵn bài của cấp này (xem tools/build_cf.js)
+    dangLam(0); veNgon(); P.textContent = ''; P.append(el('p', 'nho', 'Đang tải bài…')); $('#thtab').hidden = true;
     const co = doc(kS(k), null), cho = dongBo(k); try { const x = await moKho(k); if (lan !== tai) return; H = x; if (!co) await cho; } catch (e) { if (lan !== tai) return; P.textContent = ''; P.append(el('p', 'loi', 'Chưa tải được dữ liệu của cấp độ này. Kiểm tra mạng rồi thử lại nhé.'), nut('Thử lại', false, () => mo(k), 'nut chinh')); return; }
     if (lan !== tai) return; if (N.hs.cap[ngu] !== k || !N.hs.ngon.includes(ngu)) { N.hs.cap[ngu] = k; if (!N.hs.ngon.includes(ngu)) N.hs.ngon = [...N.hs.ngon, ngu]; N.luu(); veNgon(); } chotBai(); p = null; ve('nay'); const r0 = lay().rev;
     if (co) cho.then(() => { if (lan === tai && set === k && !p && lay().rev !== r0 && view === 'nay' && !document.body.classList.contains('danglam') && !document.querySelector('dialog[open]')) ve(); });   // có tiến độ trên máy rồi: vẽ ngay, đồng bộ xong mà khác thì vẽ lại
