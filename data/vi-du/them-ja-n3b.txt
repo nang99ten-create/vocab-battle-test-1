@@ -1,0 +1,430 @@
+紙に名前と性を書いてください。|Hãy ghi họ tên và giới tính vào giấy.|性|性=せい
+父は住宅ローンを払っている。|Bố tôi đang trả tiền vay mua nhà ở.
+これは典型的な日本の家だ。|Đây là ngôi nhà Nhật điển hình.|典型
+日曜日の朝、駅前にいちが立つ。|Sáng chủ nhật trước ga có họp chợ phiên.|いち
+彼は学のある人だ。|Ông ấy là người có học vấn.|学|学=がく
+この店は定期的に休む。|Cửa hàng này nghỉ định kỳ.|定期
+御両親によろしくお伝えください。|Cho tôi gửi lời hỏi thăm hai bác nhà ngài.|御
+部屋を徹底的に掃除した。|Tôi dọn phòng thật triệt để.|徹底
+この映画を見る度に泣いてしまう。|Mỗi lần xem phim này tôi đều khóc.|度|度=たび
+一分は六十秒だ。|Một phút là sáu mươi giây.|秒
+日が暮れて、年の暮れの町は静かだ。|Mặt trời lặn, phố phường cuối năm thật yên tĩnh.|暮れ
+象の重さは約五トンだ。|Con voi nặng khoảng năm tấn.|トン,約
+熱いスープで上唇を火傷した。|Súp nóng làm tôi bỏng môi trên.|上|上唇=うわくちびる
+階段を一段ずつ上がる。|Bước lên từng bậc cầu thang.|段
+庭に大きな松の木がある。|Trong vườn có cây thông lớn.|松
+鳥が羽を広げて飛んだ。|Con chim xòe cánh bay đi.
+山で猿の親子を見た。|Tôi thấy mẹ con con khỉ trên núi.
+飛行機の翼が見える。|Nhìn thấy đôi cánh của máy bay.
+この木は根が深い。|Cây này rễ sâu.
+動物園で虎を見た。|Tôi đã xem con hổ ở sở thú.
+手には目に見えない菌がたくさんいる。|Trên tay có nhiều vi khuẩn không nhìn thấy được.
+祖母は梅でお酒を作る。|Bà tôi làm rượu từ quả mơ.
+木の上に鳥の巣がある。|Trên cây có cái tổ chim.
+春になると木の芽が出る。|Xuân về cây ra mầm.|芽
+妹は兎を飼っている。|Em gái tôi nuôi thỏ.|兎
+台所に鼠が出た。|Có chuột trong bếp.|鼠
+バナナは熱帯の果物だ。|Chuối là trái cây nhiệt đới.
+地球は球の形をしている。|Trái đất có dạng hình cầu.|球
+家が炎に包まれた。|Ngôi nhà chìm trong ngọn lửa.
+遠くに町の灯が見える。|Xa xa thấy ánh đèn thành phố.|灯|灯=ひ
+雨で靴が泥だらけになった。|Mưa làm giày dính đầy bùn.
+海の近くに大きな岩がある。|Gần biển có tảng đá lớn.
+船がゆっくり岸に着いた。|Con thuyền từ từ cập bờ.
+日曜に家族とハイキングに行った。|Chủ nhật tôi đi bộ đường dài với gia đình.
+紙が燃えて灰になった。|Giấy cháy thành tro.
+この寺には高い塔がある。|Chùa này có ngọn tháp cao.
+雷が鳴って、雨が降り出した。|Sấm sét vang lên rồi mưa đổ xuống.
+丘の上から海が見える。|Từ trên ngọn đồi nhìn thấy biển.
+台所から煙が出ている。|Khói đang bốc ra từ bếp.
+沖に船が見える。|Ngoài khơi thấy có con thuyền.
+夜が明ける前に出発した。|Chúng tôi khởi hành trước khi trời hửng sáng.
+ビールの泡がおいしい。|Bọt bia rất ngon.
+この湾には船がたくさんいる。|Vịnh này có nhiều thuyền.
+この国には大きな河が流れている。|Có dòng sông lớn chảy qua đất nước này.|河
+太陽が地平線に沈む。|Mặt trời chìm xuống đường chân trời.
+本棚に埃がたまっている。|Kệ sách bám đầy bụi bặm.
+塵一つないきれいな部屋だ。|Căn phòng sạch không một hạt bụi.|塵|塵=ちり
+祖父の趣味は釣です。|Sở thích của ông tôi là việc câu cá.|釣|釣=つり
+今朝は庭に霜が降りた。|Sáng nay sương giá phủ khu vườn.
+城の周りに濠がある。|Quanh lâu đài có hào nước.
+山へ行く時は食物を持って行く。|Đi núi thì mang theo đồ ăn thức uống.|食物|食物=しょくもつ
+卵は栄養がある。|Trứng có nhiều dinh dưỡng.
+温かい飯を食べる。|Ăn cơm nóng.|飯|飯=めし
+食後に熱い茶を飲む。|Uống trà nóng sau bữa ăn.|茶
+父は寝る前にウイスキーを飲む。|Bố uống rượu whisky trước khi ngủ.
+パンは小麦から作られる。|Bánh mì làm từ lúa mì.
+使った皿を洗ってください。|Hãy rửa đĩa ăn đã dùng.
+村の周りには田が広がっている。|Quanh làng ruộng lúa trải rộng.|田|田=た
+米や小麦は穀物だ。|Gạo và lúa mì là ngũ cốc.
+鍋でスープを作る。|Nấu súp bằng cái nồi.
+豆腐は豆から作られる。|Đậu phụ làm từ hạt đậu.|豆
+公園へピクニックに行こう。|Đi dã ngoại ở công viên nào.
+粉に水を混ぜる。|Trộn nước vào bột.|粉|粉=こな
+冬になると、この湖は凍る。|Mùa đông hồ này đóng băng.
+かわいらしい声が聞こえた。|Tôi nghe thấy giọng nói dễ thương.
+机の上に小さな包みがあった。|Trên bàn có một gói nhỏ.|包み
+この橋は鉄でできている。|Cây cầu này làm bằng sắt.
+板に釘を打つ。|Đóng đinh vào tấm ván.
+長い棒でボールを取った。|Tôi lấy bóng bằng cây gậy dài.
+石は水に沈む。|Đá chìm trong nước.
+ソファーに座ってテレビを見る。|Ngồi trên ghế sô pha xem tivi.
+博物館で古い刀を見た。|Tôi xem thanh kiếm cổ ở bảo tàng.
+シャツにアイロンをかける。|Là áo sơ mi bằng bàn là.
+先生のお宅に伺った。|Tôi đến thăm nhà thầy.|宅
+ガスの管が壊れて危険だ。|Ống dẫn ga hỏng rất nguy hiểm.|管|管=くだ
+空の瓶を捨てる。|Vứt cái chai rỗng.|瓶
+はさみで紙を切る。|Cắt giấy bằng cái kéo.
+雨なので店の軒の下で待った。|Trời mưa nên tôi đợi dưới mái hiên cửa hàng.
+籠に果物を入れた。|Tôi bỏ trái cây vào cái giỏ.
+会議室の使用は五時までです。|Việc sử dụng phòng họp đến năm giờ.
+バスで次の町へ移動した。|Chúng tôi di chuyển sang thị trấn sau bằng xe buýt.
+この携帯は機能が多い。|Điện thoại này nhiều chức năng.
+このドアは自動で開く。|Cửa này mở tự động.
+お金の管理は母がしている。|Việc quản lý tiền là do mẹ tôi làm.
+この本は子供を対象にしている。|Cuốn sách này dành cho đối tượng trẻ em.
+画面に時間が表示される。|Giờ hiển thị trên màn hình.
+一体どうしたんですか。|Rốt cuộc là có chuyện gì vậy?
+この鳥の特徴は長い尾だ。|Đặc trưng của loài chim này là cái đuôi dài.
+彼は医学の分野で有名だ。|Ông ấy nổi tiếng trong lĩnh vực y học.
+水は大切な物質だ。|Nước là vật chất quan trọng.
+ごみの処理にお金がかかる。|Việc xử lý rác tốn tiền.
+具体的な例を挙げてください。|Hãy nêu ví dụ cụ thể.|具体
+信頼は成功の大切な要素だ。|Lòng tin là yếu tố quan trọng của thành công.
+電車を駅のホームで待つ。|Đợi tàu ở sân ga.
+車のエンジンが止まった。|Động cơ xe tắt rồi.
+この規則は学生にも適用される。|Quy định này áp dụng cho cả học sinh.
+彼の話には疑問がある。|Lời anh ấy nói còn có sự nghi vấn.
+彼はその噂を否定した。|Anh ấy phủ định tin đồn đó.
+部下に命令を出す。|Đưa ra mệnh lệnh cho cấp dưới.
+彼はいわゆる天才だ。|Anh ấy là cái gọi là thiên tài.
+郵便で書類を送る。|Gửi giấy tờ qua bưu chính.
+失敗する覚悟はできている。|Tôi đã sẵn sàng tinh thần cho thất bại.|覚悟
+二人は正式に結婚した。|Hai người chính thức kết hôn.
+気持ちを言葉で表す。|Diễn tả cảm xúc bằng lời.
+警察は運転手に警告した。|Cảnh sát cảnh cáo tài xế.
+契約書に署名した。|Tôi đã ký tên vào hợp đồng.
+有名な作家の講演を聞いた。|Tôi nghe bài thuyết trình của nhà văn nổi tiếng.
+次の問いに答えなさい。|Hãy trả lời câu hỏi sau.
+学校に本を寄付した。|Tôi quyên góp sách cho trường.
+計画は会議で承認された。|Kế hoạch đã được phê duyệt trong cuộc họp.
+この問題は慎重に扱うべきだ。|Vấn đề này cần xử lý thận trọng.
+計画を予定通りに進める。|Tiến hành kế hoạch theo dự định.
+彼は社会に大きく貢献した。|Ông ấy đã cống hiến lớn cho xã hội.
+彼は母の兄、すなわち私の伯父だ。|Ông ấy là anh của mẹ, tức là bác tôi.
+いらっしゃい、何にしますか。|Chào mừng quý khách, quý khách dùng gì ạ?
+私は両親を尊敬している。|Tôi tôn kính cha mẹ.
+二人の力を合わせる。|Kết hợp sức của hai người.
+貧しい国に食糧を援助する。|Viện trợ lương thực cho nước nghèo.
+団体で旅行すると安い。|Du lịch theo đoàn thể thì rẻ.
+彼は大きな組織で働いている。|Anh ấy làm trong tổ chức lớn.
+同じ年代の人と話すのは楽しい。|Nói chuyện với người cùng thế hệ thật vui.
+日本人は集団で行動することが多い。|Người Nhật hay hành động theo tập thể.
+医者は彼の生命を救った。|Bác sĩ đã cứu sinh mệnh anh ấy.
+春は新しい生活の始まりだ。|Mùa xuân là sự khởi đầu của cuộc sống mới.
+神に家族の健康を祈る。|Cầu thần phù hộ cho sức khỏe gia đình.
+この建物は元は学校だった。|Tòa nhà này vốn dĩ là trường học.|元
+この本は五つの章で構成されている。|Cuốn sách này cấu thành từ năm chương.
+この寺は十世紀に建てられた。|Ngôi chùa này xây vào thế kỷ mười.|世紀
+世の中にはいろいろな人がいる。|Trên thế gian có nhiều loại người.
+彼女は優秀な学生だ。|Cô ấy là sinh viên ưu tú.
+二人には共通の趣味がある。|Hai người có điểm chung về sở thích.
+会社の組合に入った。|Tôi vào công đoàn của công ty.
+古い文明は大きな川の近くで生まれた。|Các nền văn minh cổ ra đời gần sông lớn.
+食生活を改善したほうがいい。|Nên cải thiện việc ăn uống.
+今日は親戚の集まりがある。|Hôm nay có cuộc tụ họp họ hàng.
+不まじめな学生が多い。|Có nhiều sinh viên không nghiêm túc.|不|不=ふ
+町の祭で踊りを見た。|Tôi xem múa ở ngày hội của thị trấn.|祭|祭=まつり
+二つの事件の犯人は同一人物だ。|Thủ phạm của hai vụ án là cùng một người.|同一
+昨夜、近くで火災があった。|Đêm qua gần đây có vụ hỏa hoạn.
+結婚の祝いに花を贈った。|Tôi tặng hoa thay sự chúc mừng đám cưới.
+観客は立って拍手した。|Khán giả đứng dậy vỗ tay.
+その劇は悲劇で終わった。|Vở kịch đó kết thúc bằng bi kịch.
+車とバスが衝突した。|Ô tô và xe buýt va chạm.
+学校で道徳を学ぶ。|Học đạo đức ở trường.
+彼は病気を克服した。|Anh ấy đã khắc phục bệnh tật.
+新しい学期が始まる。|Học kỳ mới bắt đầu.
+この粉がカレーの素になる。|Bột này là nguyên liệu nấu cà ri.|素|素=もと
+大切な所に印をつける。|Đánh dấu hiệu vào chỗ quan trọng.|印
+子供は親の宝だ。|Con cái là kho báu của cha mẹ.
+仏の前に花を供える。|Dâng hoa trước Đức Phật.|仏|仏=ほとけ
+人込みは苦手だ。|Tôi không thích đám đông.
+試合は二時に開始する。|Trận đấu bắt đầu lúc hai giờ.
+そのままにしておいてください。|Hãy để nguyên cứ như thế.
+今日は宿題無しだ。|Hôm nay không có bài tập.|無し
+この布は水をよく吸収する。|Vải này hấp thụ nước tốt.
+雲の間から月が現れる。|Mặt trăng xuất hiện từ giữa đám mây.
+彼は意志が強い。|Anh ấy có ý chí mạnh mẽ.
+新しい問題が生じるかもしれない。|Có thể sẽ phát sinh vấn đề mới.
+桜は今が盛りだ。|Hoa anh đào đang ở thời kỳ rực rỡ.|盛り
+小企業で働いている。|Tôi làm ở doanh nghiệp nhỏ.|小|小=しょう
+この国は生活水準が高い。|Nước này có tiêu chuẩn sống cao.|水準
+今年は合格率が上がった。|Năm nay tỷ lệ đỗ tăng.|率
+二人の年の差は十歳だ。|Chênh lệch tuổi của hai người là mười.|差
+お正月に親戚が集まる。|Tết họ hàng tụ họp.
+塩の加減がちょうどいい。|Mức độ muối vừa chuẩn.
+学生の八十パーセントが賛成した。|Tám mươi phần trăm học sinh tán thành.|パーセント|=学生[がくせい] の 八十[はちじゅう] パーセント が 賛成[さんせい] した 。
+二つの箱の重さは等しい。|Trọng lượng hai cái hộp bằng nhau.
+余分なお金は使わない。|Tôi không tiêu phần tiền dư.|余分
+弟は私より背が高い。|Em trai có chiều cao hơn tôi.|背|背=せい
+書類にざっと目を通した。|Tôi xem sơ qua giấy tờ.
+この道は幅が狭い。|Con đường này bề rộng hẹp.
+食事の勘定を済ませた。|Tôi đã tính tiền bữa ăn xong.
+平らな道は歩きやすい。|Đường bằng phẳng dễ đi.
+船から陸が見えた。|Từ thuyền đã thấy đất liền.
+花の束を母に渡した。|Tôi đưa mẹ một bó hoa.|束|束=たば
+先生は一人一人に声をかけた。|Thầy nói chuyện với từng người một.
+彼は国会議員になった。|Ông ấy trở thành nghị sĩ quốc hội.|国会,議員
+クラスの代表に選ばれた。|Tôi được chọn làm đại diện lớp.
+一般に女性のほうが長生きだ。|Nói chung phụ nữ sống lâu hơn.
+敵の攻撃を受けた。|Bị địch tấn công.
+眼鏡をケースに入れる。|Cất kính vào cái hộp.
+刑事が犯罪を調べている。|Thanh tra đang điều tra tội phạm.
+その作家は自殺した。|Nhà văn đó đã tự sát.
+間違いを修正する。|Chỉnh sửa lỗi sai.
+多くの方々に感謝します。|Xin cảm ơn các vị.
+武器を捨てろ。|Bỏ vũ khí xuống!
+誰もが平和を望む。|Ai cũng mong muốn hòa bình.
+祖母は甘い物を好む。|Bà tôi ưa thích đồ ngọt.
+風呂に入ってさっぱりした。|Tắm xong tôi thấy sảng khoái.
+彼は偉大な科学者だった。|Ông ấy là nhà khoa học vĩ đại.
+多くの人が病気に苦しむ。|Nhiều người chịu khổ vì bệnh.
+彼の努力に感心した。|Tôi khâm phục nỗ lực của anh ấy.
+母の愛情を感じる。|Cảm nhận được tình cảm của mẹ.
+私の望みは医者になることだ。|Ước mong của tôi là thành bác sĩ.
+話が長くて退屈だった。|Câu chuyện dài nên thật buồn chán.
+結果を聞いて失望した。|Tôi thất vọng khi nghe kết quả.
+哀れな猫を助けた。|Tôi cứu con mèo đáng thương.
+彼の話を聞いて気の毒に思った。|Nghe chuyện anh ấy tôi thấy thật tội.
+空港へ友達の見送りに行った。|Tôi ra sân bay tiễn đưa bạn.
+暑くて気が狂うかと思った。|Nóng đến mức tôi tưởng phát điên.
+先生に礼を言った。|Tôi nói lời cảm tạ thầy.
+川で溺れる子供を助けた。|Tôi cứu đứa trẻ chết đuối dưới sông.|溺れる
+大きな音が彼の目を覚ます。|Tiếng động lớn đánh thức anh ấy.
+犬が知らない人にうなる。|Con chó gầm gừ với người lạ.
+台風で大きな損害が出た。|Bão gây thiệt hại lớn.
+車に酔って吐くことがある。|Có khi tôi say xe rồi nôn.
+胸が痛い時は医者に行きなさい。|Khi đau ngực hãy đi bác sĩ.
+彼は目が不自由だ。|Mắt anh ấy bất tiện.
+朝の電車は混雑している。|Tàu buổi sáng đông nghịt.
+転んで尻を打った。|Tôi ngã đập cái mông.
+病院で診察を受けた。|Tôi được khám bệnh ở bệnh viện.
+この映画は筋が面白い。|Phim này cốt truyện hay.|筋|筋=すじ
+虫歯が痛くて眠れない。|Đau răng sâu nên không ngủ được.
+赤ちゃんの肌は柔らかい。|Làn da em bé mềm mại.
+この車には欠陥がある。|Chiếc xe này có khiếm khuyết.
+深く息を吸ってください。|Hãy hít hơi thở sâu.
+火の用心をしましょう。|Hãy đề phòng hỏa hoạn.
+傷に薬を塗る。|Bôi thuốc vào vết thương.
+りんごの皮をむく。|Gọt vỏ táo.|皮
+家に帰ったらうがいをする。|Về nhà thì súc miệng.|うがい|=家[いえ] に 帰ったら[かえったら] うがい を する 。
+授業中に居眠りをした。|Tôi ngủ gật trong giờ học.
+食べ過ぎて胃が痛い。|Ăn quá nhiều nên đau dạ dày.
+針と糸でボタンをつける。|Đính cúc bằng cây kim và sợi chỉ.
+たばこは体に害がある。|Thuốc lá có điều hại cho cơ thể.|害
+彼女は頬が赤い。|Cái má cô ấy đỏ hồng.|頬
+夜になると咳が出る。|Đến đêm là ho.|咳
+人の粗を探すのはよくない。|Bới khuyết điểm của người khác là không tốt.|粗|粗=あら
+子供が罹る病気が多い。|Có nhiều bệnh mà trẻ con mắc.|罹る|罹る=かかる
+監督は選手を集めた。|Huấn luyện viên tập hợp cầu thủ.
+新しい空港を建設する。|Xây dựng sân bay mới.
+この喫茶店のマスターは親切だ。|Ông chủ quán cà phê này tốt bụng.
+彼のオフィスは駅の近くだ。|Văn phòng làm việc của anh ấy ở gần ga.
+職業は何ですか。|Nghề nghiệp của bạn là gì?
+国を守るのが私の務めだ。|Bảo vệ đất nước là nhiệm vụ của tôi.
+二人は三年間交際している。|Hai người hẹn hò ba năm rồi.
+父は勤めに出ている。|Bố đang đi làm công việc.
+兄は銀行に就職した。|Anh tôi tìm được việc làm ở ngân hàng.
+今夜、同窓生の会合がある。|Tối nay có buổi họp mặt bạn học cũ.
+彼は放送局に勤めている。|Anh ấy làm ở đài phát thanh.|局
+近くの医院で薬をもらった。|Tôi lấy thuốc ở phòng khám gần đây.
+この時計は一年間の保証がある。|Đồng hồ này được bảo đảm một năm.
+この会社は海外に支店がある。|Công ty này có chi nhánh ở nước ngoài.
+コーヒーは胃を刺激する。|Cà phê kích thích dạ dày.
+現金で支払うつもりだ。|Tôi định chi trả bằng tiền mặt.
+会社が倒産して失業した。|Công ty phá sản nên tôi thất nghiệp.
+金銭の問題で友達と喧嘩した。|Tôi cãi nhau với bạn vì chuyện tiền bạc.
+会社は交通費を支給する。|Công ty chi trả tiền đi lại.
+今月は支出が多かった。|Tháng này chi tiêu nhiều.
+今日は運がいい。|Hôm nay tôi có vận may.
+本の代金を送った。|Tôi đã gửi tiền hàng mua sách.
+海外のマーケットを調べる。|Tìm hiểu thị trường nước ngoài.
+家賃の支払は月末だ。|Sự chi trả tiền nhà là vào cuối tháng.|支払|支払=しはらい
+地震に備えることが大切だ。|Phòng bị cho động đất là điều quan trọng.
+彼は株で儲けた。|Anh ấy kiếm lời nhờ cổ phiếu.
+彼はその仕事で成功を収める。|Anh ấy thu được thành công trong công việc đó.
+電池を新しいのに替える。|Thay thế pin mới.
+自動販売機に硬貨を入れた。|Tôi bỏ tiền xu vào máy bán hàng.
+財布に千円札が三枚ある。|Trong ví có ba tờ tiền một nghìn yên.|札|札=さつ
+円をドルに換える。|Đổi yên sang đô la.
+旅行のプランを立てる。|Lập kế hoạch du lịch.
+店に珍しい品が並んでいる。|Trong tiệm bày những món đồ hiếm.
+それは常識だよ。|Đó là lẽ thường mà.
+本物と偽物を区別する。|Phân biệt đồ thật và đồ giả.
+専門家の見解を聞く。|Nghe quan điểm của chuyên gia.
+ここでの撮影は不可です。|Ở đây không được chụp ảnh.
+信仰の自由を守る。|Bảo vệ tự do tín ngưỡng.
+子供が紙飛行機を飛ばす。|Trẻ con làm bay máy bay giấy.|飛ばす
+厄介な問題が起きた。|Xảy ra vấn đề rắc rối.
+警察は彼を疑う。|Cảnh sát nghi ngờ anh ta.
+いい案が浮かんだ。|Tôi nảy ra ý tưởng hay.
+この曲を聞くと海を連想する。|Nghe bài này tôi liên tưởng đến biển.
+計で五十人が参加した。|Tổng cộng năm mươi người tham gia.|計|計=けい
+万一の時は電話してください。|Vạn nhất có chuyện gì hãy gọi điện.
+予期しない結果になった。|Kết quả không như dự kiến.
+母は勘が鋭い。|Mẹ tôi có trực giác sắc bén.
+彼が怒るのも尤もだ。|Anh ấy giận cũng là hợp lý.
+会社の現状を説明する。|Giải thích hiện trạng công ty.
+雨は私たちのチームに不利だ。|Mưa bất lợi cho đội chúng tôi.
+この仕事は楽だ。|Công việc này nhàn hạ.
+彼は足を組む癖がある。|Anh ấy có tật khoanh chân.
+二つの色は微妙に違う。|Hai màu khác nhau một cách tinh tế.
+町をあちこち歩いた。|Tôi đi bộ chỗ này chỗ kia trong phố.
+彼は有能な部下だ。|Anh ấy là cấp dưới có năng lực.
+旧市役所は今、図書館だ。|Tòa thị chính cũ giờ là thư viện.|旧
+正と悪を考える。|Suy nghĩ về cái đúng và cái ác.|正|正=せい
+彼は莫大な財産を残した。|Ông ấy để lại tài sản khổng lồ.
+雨が一層激しくなった。|Mưa càng dữ dội hơn nữa.
+風邪で学校を欠席した。|Tôi vắng mặt ở trường vì cảm.
+辞書の使用も可です。|Dùng từ điển cũng được.|可
+彼は経験に欠ける。|Anh ấy thiếu kinh nghiệm.
+外で妙な音がした。|Bên ngoài có tiếng lạ lùng.
+食べ物を粗末にするな。|Đừng phí phạm thức ăn.|粗末
+この地域は人口が密だ。|Khu vực này dân cư dày đặc.|密
+善を行うのは難しくない。|Làm điều thiện không khó.
+今に分かるよ。|Chẳng bao lâu nữa cậu sẽ hiểu.
+釣った魚を川に放す。|Thả ra sông con cá câu được.|放す
+或日、彼から手紙が来た。|Một ngày nào đó có thư anh ấy gửi đến.|或|或=ある
+環境に関する本を読む。|Đọc sách liên quan đến môi trường.|関する
+こんな静かな日は偶だ。|Ngày yên tĩnh thế này thật hiếm.|偶|偶=たま
+一度に全部は食べられない。|Không thể ăn hết cùng một lúc.
+とんでもない間違いだ。|Đó là sai lầm không thể có.|とんでもない|=とんでもない 間違い[まちがい] だ 。
+病院へ友達の見舞いに行く。|Đến bệnh viện thăm bạn.|見舞い
+この本の第一章は面白い。|Chương một của cuốn sách này hay.|章
+宇宙には謎が多い。|Vũ trụ có nhiều điều bí ẩn.
+二人は激しく論争した。|Hai người tranh cãi dữ dội.
+先生が私を推薦してくれた。|Thầy đã tiến cử tôi.
+このナイフは刃が鋭い。|Con dao này lưỡi sắc bén.
+今日は第三課を勉強する。|Hôm nay học bài ba.|課
+批評を気にしない。|Tôi không bận tâm lời phê bình.
+自分の意見を述べる。|Trình bày ý kiến của mình.
+この動詞の使い方が難しい。|Cách dùng động từ này khó.
+社長は彼に出張を命じる。|Giám đốc ra lệnh cho anh ấy đi công tác.
+家族で将来について話し合う。|Cả nhà bàn bạc về tương lai.
+医者は父に運動を勧める。|Bác sĩ khuyên bố tôi vận động.
+掲示をよく読んでください。|Hãy đọc kỹ thông báo dán bảng.
+作文の題を決める。|Quyết định tiêu đề bài văn.
+本の下に注がある。|Cuối trang sách có chú thích.|注|注=ちゅう
+友達から便りが来た。|Có tin tức từ bạn.
+彼は言わば私の先生だ。|Anh ấy có thể nói là thầy của tôi.
+会議で経済問題を論じる。|Bàn luận vấn đề kinh tế trong cuộc họp.
+好きな句をノートに書く。|Chép câu thơ yêu thích vào vở.|句
+これは有名な諺だ。|Đây là câu tục ngữ nổi tiếng.
+おそらく彼は来ないだろう。|Có lẽ anh ấy sẽ không đến.
+服をきちんと畳む。|Gấp quần áo ngăn nắp.
+ふと昔のことを思い出した。|Tôi chợt nhớ chuyện ngày xưa.
+これは実に面白い本だ。|Đây thật là cuốn sách hay.
+やがて春が来る。|Chẳng bao lâu xuân sẽ đến.
+この靴は足にぴったりだ。|Đôi giày này vừa khít chân.
+病気は徐々によくなった。|Bệnh từ từ khá lên.
+今夜は大いに楽しもう。|Tối nay hãy vui hết sức.
+赤ちゃんをそっと寝かせた。|Tôi nhẹ nhàng đặt em bé ngủ.
+外に出た途端、雨が降り出した。|Ngay khi ra ngoài thì trời đổ mưa.
+彼は私の顔をじっと見た。|Anh ấy chăm chú nhìn mặt tôi.
+気温が急激に下がった。|Nhiệt độ giảm đột ngột.
+残りは僅かしかない。|Phần còn lại chỉ một chút.
+もう直、春が来る。|Chẳng mấy chốc xuân sẽ đến.|直|直=じき
+社長に直に話した。|Tôi nói trực tiếp với giám đốc.|直に|直に=じかに
+パンを一つ、それとジュースをください。|Cho tôi một cái bánh mì và một nước ép.|それと
+近頃、彼を見ない。|Dạo gần đây không thấy anh ấy.
+暑いより寧ろ痛いくらいの日差しだ。|Nắng đúng hơn là rát chứ không chỉ nóng.
+それは極普通のことだ。|Đó là chuyện cực kỳ bình thường.|極|極=ごく
+かかっても精々三日だ。|Có lâu thì nhiều nhất là ba ngày.|精々|=かかって も 精々[せいぜい] 三日[みっか] だ 。
+彼女は私を見てにっこり笑った。|Cô ấy nhìn tôi mỉm cười tươi.
+父は滅多に怒らない。|Bố tôi hiếm khi giận.
+彼はしきりに時計を見た。|Anh ấy liên tục nhìn đồng hồ.
+どこかで会ったことがある。|Tôi đã gặp ở nơi nào đó.
+適度な運動は体にいい。|Vận động điều độ tốt cho cơ thể.
+髪が伸びるのが早い。|Tóc tôi dài ra nhanh.
+部長は部下に命令を下す。|Trưởng phòng đưa ra mệnh lệnh cho cấp dưới.
+紙はよく燃える。|Giấy dễ cháy.
+空港で両替をした。|Tôi đổi tiền ở sân bay.
+背の高い順に並ぶ。|Xếp theo thứ tự chiều cao.
+彼は決して怒りを現すことがない。|Anh ấy không bao giờ để lộ cơn giận.|現す
+道の端を歩いてください。|Hãy đi ở rìa đường.|端
+彼は音楽の才能に優れる。|Anh ấy xuất sắc về tài năng âm nhạc.
+部屋に花の香りが満ちる。|Hương hoa tràn đầy phòng.
+涙は喜びの現れだ。|Nước mắt là sự biểu hiện của niềm vui.
+二人は同時に話し始めた。|Hai người đồng thời bắt đầu nói.|同時
+大学で建築を学ぶ。|Học kiến trúc ở đại học.
+町でデモが行われた。|Có cuộc biểu tình trong thành phố.
+この切符は明日まで有効だ。|Vé này có hiệu lực đến ngày mai.
+机の中を整理する。|Sắp xếp ngăn bàn.
+この工場は電池を製造している。|Nhà máy này chế tạo pin.
+彼はこの歌を作曲した。|Anh ấy sáng tác nhạc bài hát này.
+電話を発明したのは誰ですか。|Ai phát minh ra điện thoại?
+町の人々は敵に抵抗した。|Người dân thị trấn kháng cự quân địch.
+虹は自然の現象だ。|Cầu vồng là hiện tượng tự nhiên.
+彼は劇で王の役をした。|Anh ấy đóng vai trò nhà vua trong vở kịch.|役
+修理代を請求された。|Tôi nhận yêu cầu thanh toán tiền sửa.
+資料を印刷してください。|Hãy in ấn tài liệu.
+人は酸素がないと生きられない。|Không có khí oxy con người không sống được.
+新しい方法を用いることにした。|Chúng tôi quyết định áp dụng phương pháp mới.|用いる
+女性が社員の半分を占める。|Nữ chiếm một nửa nhân viên.
+この町は活気がある。|Thị trấn này có sự sôi động.
+昔は石炭で電車が走った。|Ngày xưa tàu chạy bằng than đá.
+外交で問題を解決する。|Giải quyết vấn đề bằng ngoại giao.
+部長の代理で会議に出た。|Tôi dự họp với tư cách người thay mặt trưởng phòng.
+憲法は国の基本の法律だ。|Hiến pháp là luật cơ bản của quốc gia.
+今日の出来事を日記に書く。|Viết sự kiện hôm nay vào nhật ký.
+知事が町を訪れた。|Tỉnh trưởng đến thăm thị trấn.
+祖父は大戦を経験した。|Ông tôi đã trải qua cuộc đại chiến.
+彼は選挙の候補になった。|Ông ấy thành ứng cử viên bầu cử.
+彼は父の家を相続した。|Anh ấy thừa kế nhà của bố.
+消防の車が走って行った。|Xe chữa cháy chạy qua.
+軍は町を守った。|Quân đội đã bảo vệ thị trấn.
+銀行に強盗が入った。|Có cướp vào ngân hàng.
+人の悪口を言うな。|Đừng nói xấu người khác.|悪口
+先生は公平だ。|Thầy giáo rất công bằng.
+アメリカには五十の州がある。|Nước Mỹ có năm mươi tiểu bang.
+彼は罪を認めた。|Anh ta nhận tội lỗi.
+子供は親に反抗する時期がある。|Trẻ con có thời kỳ phản kháng cha mẹ.
+審判が笛を吹いた。|Trọng tài thổi còi.
+彼は新しい党を作った。|Ông ấy lập một đảng phái mới.
+島には食糧が残っていない。|Trên đảo không còn lương thực.
+分からない時は係の人に聞いてください。|Không hiểu thì hỏi người phụ trách.|係
+彼はいつも不平を言う。|Anh ấy lúc nào cũng tỏ ý bất bình.
+友達の誕生日を祝う。|Chúc mừng sinh nhật bạn.
+留学する決心をした。|Tôi đã quyết tâm đi du học.
+夢を諦めるな。|Đừng từ bỏ ước mơ.|諦める
+先生に敬意を表す。|Bày tỏ sự kính trọng với thầy.
+彼は会社を訴えるつもりだ。|Anh ấy định kiện công ty.
+新しい人がチームに加わる。|Người mới gia nhập đội.
+この仕事は君に任せる。|Tôi giao phó việc này cho cậu.
+台風は農業に影響を及ぼす。|Bão gây ra ảnh hưởng cho nông nghiệp.
+事実を基に書いた小説だ。|Đây là tiểu thuyết viết trên nền tảng sự thật.|基|基=もと
+質問に対する答えを書く。|Viết câu trả lời đối với câu hỏi.|対する
+彼は決して親に逆らうことがない。|Anh ấy không bao giờ chống lại cha mẹ.
+先生の恩は忘れない。|Tôi không quên ân huệ của thầy.
+法律は罪を犯した人を罰する。|Luật pháp trừng phạt người phạm tội.
+雨だから出かけるのは止す。|Trời mưa nên tôi thôi không ra ngoài.|止す|止す=よす
+先生にお目に掛かるのは久しぶりだ。|Lâu rồi tôi mới được gặp thầy.|お目に掛かる
+この店は安くて、しかもおいしい。|Quán này rẻ, hơn nữa lại ngon.
+これらの本は全部私のだ。|Những cuốn sách này đều là của tôi.|これら
+雨が降った。そこで試合は中止になった。|Trời mưa. Thế là trận đấu bị hủy.
+疲れた。それでも歩き続けた。|Mệt. Tuy vậy tôi vẫn đi tiếp.
+電話あるいはメールで連絡します。|Tôi sẽ liên lạc bằng điện thoại hoặc email.
+彼の答えはノーだった。|Câu trả lời của anh ấy là không.
+雨は更に強くなった。|Mưa mạnh hơn nữa.
+おまえは何をしているんだ。|Mày đang làm gì vậy?
+彼は全財産を失った。|Anh ấy mất toàn bộ tài sản.|全|全=ぜん
+無から何かを作るのは難しい。|Tạo ra thứ gì từ hư không thật khó.|無|無=む
+駅までおよそ一キロだ。|Đến ga khoảng chừng một cây số.
+もしも負けたら、どうしよう。|Giả sử thua thì làm sao đây?
+彼は父親にそっくりだ。|Anh ấy giống hệt bố.
+はあ、分かりました。|Vâng, tôi hiểu rồi.
+今夜は日本対韓国の試合だ。|Tối nay là trận Nhật Bản đấu với Hàn Quốc.|対
+行かない。なぜなら忙しいからだ。|Tôi không đi. Bởi vì tôi bận.
+彼は若い。したがって経験が少ない。|Anh ấy trẻ. Do đó ít kinh nghiệm.
+否、それは違う。|Không, điều đó sai rồi.|否|否=いや
+昨日はなにも食べなかった。|Hôm qua tôi không ăn gì cả.

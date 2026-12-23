@@ -181,3 +181,69 @@ ja|さりげ||(さりげなく: khéo léo, như không cố ý)
 ja|広さ|ひろさ|độ rộng
 zh|我妈|wǒ mā|mẹ tôi
 zh|问问|wènwen|hỏi thử
+ja|供えた|そなえた|đã dâng cúng
+ja|供える|そなえる|dâng cúng
+ja|お年寄り|おとしより|người già
+ja|イチゴ||dâu tây
+ja|気持ちいい|きもちいい|dễ chịu
+ja|びん||chai, lọ
+ja|ピザ||bánh pizza
+ja|バスケット||bóng rổ
+ja|釣り|つり|câu cá
+ja|話しかけた|はなしかけた|đã bắt chuyện
+ja|年の暮れ|としのくれ|cuối năm
+ja|昨|さく|vừa qua, trước
+ja|節々|ふしぶし|các khớp
+ja|乗り越えた|のりこえた|đã vượt qua
+ja|何らかの|なんらかの|một … nào đó
+ja|手助け|てだすけ|sự giúp đỡ
+ja|かいた||đã đổ (mồ hôi)
+ja|くじら||cá voi
+ja|松の木|まつのき|cây thông
+ja|木の芽|きのめ|mầm cây
+ja|伺った|うかがった|đã đến thăm (khiêm nhường)
+ja|不まじめ|ふまじめ|không nghiêm túc
+ja|長生き|ながいき|sống lâu
+ja|むく||gọt, bóc
+ja|ドル||đô la
+ja|同時に|どうじに|cùng lúc
+ja|に対する|にたいする|đối với
+ja|掛かる|かかる|gặp (trong お目に掛かる)
+ja|一キロ|いちキロ|một ki lô mét
+zh|王经理|Wáng jīnglǐ|giám đốc Vương
+zh|音乐学院|yīnyuè xuéyuàn|học viện âm nhạc
+zh|真话|zhēnhuà|lời nói thật
+zh|一股|yìgǔ|một luồng, một mùi
+zh|桌上|zhuōshàng|trên bàn
+zh|全校师生|quánxiào shīshēng|thầy trò toàn trường
+zh|新手机|xīn shǒujī|điện thoại mới
+en|s|s|('s) của, là
+en|paintings|ˈpeɪntɪŋz|những bức tranh
+en|dubai|duːˈbaɪ|Dubai (thành phố)
+en|york|jɔːrk|York (trong New York)
+en|obeyed|əˈbeɪd|đã tuân theo
+en|dolphins|ˈdɑːlfɪnz|cá heo
+en|caves|keɪvz|những hang động
+en|honesty|ˈɑːnəsti|sự trung thực
+en|eve|iːv|đêm trước (ngày lễ)
+en|chess|tʃes|cờ vua
+en|id|ˌaɪˈdiː|giấy tờ tùy thân
+en|dawn|dɔːn|bình minh
+en|candle|ˈkændl|cây nến
+en|no-parking|ˌnoʊˈpɑːrkɪŋ|cấm đỗ xe
+en|grandma|ˈɡrænmɑː|bà
+en|prince|prɪns|hoàng tử
+en|queen|kwiːn|nữ hoàng
+en|olympics|əˈlɪmpɪks|Thế vận hội
+en|pdf|ˌpiːdiːˈef|PDF (loại tệp)
+en|oxygen|ˈɑːksɪdʒən|khí oxy
+en|sunset|ˈsʌnset|hoàng hôn
+en|honey|ˈhʌni|mật ong
+en|roman|ˈroʊmən|thuộc La Mã
+en|palace|ˈpæləs|cung điện
+en|cafe|kæˈfeɪ|quán cà phê
+en|curly|ˈkɜːrli|xoăn
+en|italy|ˈɪtəli|nước Ý
+en|temple|ˈtempl|đền, chùa
+ja|負けなかった|まけなかった|đã không thua
+ja|かかって||tốn, mất
