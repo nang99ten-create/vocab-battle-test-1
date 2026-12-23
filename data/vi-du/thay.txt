@@ -1147,3 +1147,24 @@ zh-4|感||我感到很高兴。|Tôi cảm thấy rất vui.|我[wǒ] 感[gǎn] 
 zh-4|通||这条路不通。|Con đường này không thông.|这[zhè] 条[tiáo] 路[lù] 不[bù] 通[tōng] 。
 zh-4|现有||公司现有一百个人。|Công ty hiện có một trăm người.|公司[gōngsī] 现有[xiànyǒu] 一[yì] 百[bǎi] 个[gè] 人[rén] 。
 zh-4|缺点||每个人都有缺点。|Ai cũng có khuyết điểm.|每[měi] 个[gè] 人[rén] 都[dōu] 有[yǒu] 缺点[quēdiǎn] 。
+ja-n3|上|うわ|上着を脱いでください。|Xin cởi áo khoác (lớp phần trên) ra.|上[うわ] 着[ぎ] を 脱いでください[ぬいでください] 。
+ja-n2|努める||毎日早く起きるように努めている。|Tôi cố gắng dậy sớm mỗi ngày.
+ja-n2|可決||新しい法律が国会で可決された。|Luật mới đã được quốc hội thông qua.
+ja-n2|自ら||社長が自ら客を案内した。|Giám đốc tự mình dẫn khách đi.|社長[しゃちょう] が 自ら[みずから] 客[きゃく] を 案内[あんない] した 。
+ja-n2|当てはまる||この説明は私にも当てはまる。|Lời giải thích này cũng đúng với tôi.
+ja-n2|言い出す||弟が急に留学したいと言い出した。|Em trai tôi đột nhiên nói ra là muốn du học.
+ja-n2|接近||台風が日本に接近している。|Bão đang tiếp cận Nhật Bản.
+ja-n2|重ねる||皿を重ねて棚に置く。|Chồng đĩa lên nhau rồi để lên kệ.
+en-t2|faith||I have faith in you.|Tôi có đức tin nơi bạn.
+en-t3|digital||I bought a new digital camera.|Tôi đã mua một máy ảnh kỹ thuật số mới.
+en-t3|fragment||We found fragments of an old pot.|Chúng tôi tìm thấy các mảnh vỡ của một cái bình cổ.
+en-t3|experimental||The new drug is still experimental.|Loại thuốc mới vẫn thuộc giai đoạn thí nghiệm.
+en-t3|consume||This car consumes a lot of fuel.|Chiếc xe này tiêu thụ nhiều nhiên liệu.
+en-t3|comedy||We watched a comedy last night.|Tối qua chúng tôi xem một bộ hài kịch.
+en-t3|cable||This cable is too short.|Dây cáp này ngắn quá.
+en-t3|drag||He dragged the heavy box across the floor.|Anh ấy kéo lê cái hộp nặng qua sàn.
+en-t3|symbol||The dove is a symbol of peace.|Bồ câu là biểu tượng của hòa bình.
+en-t3|eastern||They live in the eastern part of the country.|Họ sống ở phía đông đất nước.
+en-t3|pupil||The teacher knows every pupil in the class.|Cô giáo biết từng học sinh trong lớp.
+en-t3|bite||The dog bit my leg.|Con chó đã cắn chân tôi.
+en-t3|shell||The children collected shells on the beach.|Bọn trẻ nhặt vỏ sò trên bãi biển.
