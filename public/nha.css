@@ -301,3 +301,12 @@ body:is([data-man=game],[data-man=train],[data-man=end]) #vol{position:absolute;
 @media(max-width:640px){.knmuc .nut{min-width:92px}}
 .knbd{margin:14px 0 4px}.knbd .vis{margin:0 0 10px}.knbd .nut.to{width:100%}.knct{margin:22px 0 4px;color:var(--mo)}
 @media(max-width:640px){.klnut img{width:48px;height:48px}.klnut span{padding:0 7px;font-size:11px}}
+/* học vượt */
+.vuotds{max-height:min(46vh,420px);overflow:auto;border:1px solid #46385a}.vuotds .trong{background:#33254d}.vuotds .knbai[aria-pressed=true]{background:#46331c;color:var(--vang2)}.knbd .chu,.patruoc .chu{display:block;margin:10px auto 0}
+
+/* ---------- PHÒNG ĐẤU TỪ VỰNG: một màn hình ---------- */
+#lobby section{margin-top:18px}#lobby section[hidden],#lobby [hidden]{display:none!important}#lobby h2{margin:0 0 10px;font-size:22px}#lobby h3{margin:14px 0 8px}#ndw{margin-top:20px}#lobby #cap{margin-top:10px;grid-template-columns:repeat(auto-fit,minmax(92px,1fr))}#lobby #cap button{min-height:54px}#ff{width:100%;margin-top:10px}
+#baiw{margin-top:10px}#baiw input{width:100%;box-sizing:border-box}#baiw #bai{max-height:250px;overflow:auto;margin-top:8px;border:1px solid #46385a}
+#lobby #picks{display:grid;grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:84px;gap:8px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding:2px 2px 8px;justify-content:start}#lobby #picks .pk{scroll-snap-align:center}
+.keo{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 12px;margin:10px 0}.keo label{margin:0;font-size:16px;color:var(--nga)}.keo output{font:800 20px/1.2 var(--tit);color:var(--vang2)}.keo input[type=range]{grid-column:1/-1;width:100%;height:36px;margin:0}
+#tongket{display:block;font-size:15px;color:var(--vang2);line-height:1.3}#tongket+#wait{font-weight:400;font-size:14px;color:var(--mo)}#tongket+#wait:empty{display:none}#lobby .batdau{z-index:6}

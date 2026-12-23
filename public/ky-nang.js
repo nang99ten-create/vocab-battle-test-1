@@ -35,7 +35,7 @@ window.KyNang = (function () {
     } return o;
   }
   const soBai = l => Object.values(N.hs.hoc[l + '-nt'] || {}).filter(x => x >= 60).length;
-  const canNen = () => { const H = TH.H; return !!H && H.k === 'ja-n5' && soBai('ja') < 9 && !doc('ntbo:ja', 0); };   // tiếng Trung có lời nhắc riêng trong tu-hoc-ui.js
+  const canNen = () => { const H = TH.H; return !!H && H.k === 'ja-n5' && soBai('ja') < 9 && !TH.lay().bo; };   // tiếng Trung có lời nhắc riêng trong tu-hoc-ui.js
   const bat = () => { const x = doc('thro', null); return lang() === 'ja' && (x === null ? canNen() : !!x); };
   const ro = k => (TH.H && lang() === 'ja' && /^[ぁ-ゖァ-ヺー～〜]+$/.test(k) && bat() ? romaji(k) : '');
   const nutRo = (O, lai) => { if (lang() === 'ja') O.append(nut(bat() ? 'Ẩn romaji' : 'Hiện romaji', false, () => { ghi('thro', bat() ? 0 : 1); lai(); }, 'chu')); };
@@ -43,7 +43,7 @@ window.KyNang = (function () {
   function nhac(O) {
     if (!canNen()) return; const d = el('div', 'knnhac'), h = el('div', 'hang');
     d.append(el('b', '', 'Chưa đọc được Hiragana?'), el('p', '', 'Học bảng chữ trước, mỗi hàng khoảng 5 phút. Đọc được rồi thì nhớ từ mới nhanh hơn nhiều.'));
-    h.append(nut(soBai('ja') ? 'Học tiếp bảng chữ' : 'Học bảng chữ trước', false, () => { TH.ve('kn'); dsBai(); }, 'nut chinh'), nut('Tôi đọc được rồi', false, () => { ghi('ntbo:ja', 1); TH.ve('nay'); }, 'nut')); d.append(h); O.append(d);
+    h.append(nut(soBai('ja') ? 'Học tiếp bảng chữ' : 'Học bảng chữ trước', false, () => { TH.ve('kn'); dsBai(); }, 'nut chinh'), nut('Bỏ qua bảng chữ', false, () => window.HocVuot.boQua(), 'nut')); d.append(h); O.append(d);
   }
   /* Học xong bài hôm nay thì gợi ý đúng một bài luyện, mỗi ngày một kiểu */
   function goiY(O) {
@@ -241,5 +241,5 @@ window.KyNang = (function () {
     }
   }
   $('#thve').addEventListener('click', () => { lan++; P.classList.remove('kn'); dungMic(); im(); }, true); document.querySelectorAll('#thtab button').forEach(b => b.addEventListener('click', () => { lan++; dungMic(); }, true));
-  return { ve, nhac, goiY, ro, nutRo, romaji, soNoi, dsBai, bai, hoiThoai, doTrinh, deNen, noi };
+  return { man, thanh, dapAn, ketQua, luuDiem, tai, noi, chu, P, dang, ve, nhac, goiY, ro, nutRo, romaji, soNoi, dsBai, bai, hoiThoai, doTrinh, deNen };
 })();

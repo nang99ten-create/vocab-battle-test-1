@@ -243,27 +243,21 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
 
  <div id="lobby" class="card hidden"><div class="dautrang"><h1 id="lbt">Phòng chờ</h1><button class="nut" id="leave">Quay về</button></div>
   <div id="moi"><span>Mã phòng <b id="maphong"></b></span><button type="button" class="nut" id="cheplink">Chép link mời</button><input id="lnk" readonly hidden></div>
-  <ol id="ba"><li><button type="button" data-t="1"><b>1</b>Chọn bài</button></li><li><button type="button" data-t="2"><b>2</b>Nhân vật</button></li><li><button type="button" data-t="3"><b>3</b>Cài đặt</button></li></ol>
   <p id="tomtat"></p>
-  <div id="buoc">
-   <section class="bc" data-b="ng"><button type="button" class="gon"></button><div class="mo"><h2>Bạn muốn học tiếng gì?</h2><button type="button" class="nut" id="hoctiep" hidden></button><div class="caps to" id="ng"></div></div></section>
-   <section class="bc" data-b="ff"><button type="button" class="gon"></button><div class="mo"><h2>Chọn bộ từ của bạn</h2><select class="cf" id="ff" aria-label="Bộ từ"></select><button type="button" class="nut chinh tiep">Tiếp tục</button></div></section>
-   <section class="bc" data-b="cap"><button type="button" class="gon"></button><div class="mo"><h2>Chọn cấp độ</h2><div id="cap" class="caps"></div></div></section>
-   <section class="bc" data-b="nd"><button type="button" class="gon"></button><div class="mo"><h2>Học từ vựng hay ngữ pháp?</h2><div id="nd" class="kieu hai"></div></div></section>
-   <section class="bc" data-b="bai"><button type="button" class="gon"></button><div class="mo"><h2 id="bait">Chọn chủ đề</h2><p class="nho" id="baig"></p><div class="baidau"><button type="button" class="nut" id="cacap">Học cả cấp độ</button><input id="timb" type="search" placeholder="Tìm chủ đề" aria-label="Tìm trong danh sách"></div><div id="bai"></div><button type="button" class="nut chinh tiep" id="baitiep">Tiếp tục</button></div></section>
-   <section class="bc" data-b="kieu"><button type="button" class="gon"></button><div class="mo"><h2>Chọn kiểu chơi</h2><div class="kieu" id="kieu"></div></div></section>
-   <section class="bc" data-b="doc"><button type="button" class="gon"></button><div class="mo"><h2 id="doct"></h2><div class="kieu hai" id="doc"></div></div></section>
-  </div>
-  <div id="b2" hidden><div id="picks"></div><div class="bio empty" id="pbio"></div></div>
-  <div id="b3" hidden><div class="row">
-   <div id="fnw"><label for="fn">Số lượt</label><input class="cf" id="fn" type="number" inputmode="numeric" min="3" max="200"></div>
-   <div><label for="fs">Giây mỗi lượt</label><input class="cf" id="fs" type="number" inputmode="numeric" min="5" max="90"></div>
-   <div><label for="fh">Máu mỗi người</label><input class="cf" id="fh" type="number" inputmode="numeric" min="20" max="1000"></div>
-   <div><label for="fd">Sát thương mỗi giây</label><input class="cf" id="fd" type="number" inputmode="numeric" min="1" max="50"></div>
-  </div>
-  <label for="fm">Bản đồ</label><select class="cf" id="fm"><option value="thien">Đôi Tay Thiên Thần</option><option value="duel">Quyết Đấu</option><option value="sakura">Đêm Trăng Anh Đào</option></select>
-  <details class="them"><summary>Luật chơi</summary><p class="sub">Ai đúng và nhanh hơn sẽ gây sát thương bằng số giây chênh lệch, trả lời sai tính 0 giây. Đúng liên tiếp 3 câu thì ra liên kích, sát thương nhân 3.</p></details></div>
-  <div class="batdau" id="batdau"><div id="wait"></div><button type="button" class="nut" id="toi"></button><button class="nut chinh" id="go">Bắt đầu</button></div></div>
+  <section id="chonbai"><h2>Học từ cấp nào?</h2><div id="ng" class="chia"></div><div id="cap" class="caps"></div><select class="cf" id="ff" aria-label="Bộ từ của bạn"></select>
+   <div id="ndw"><h2>Hỏi những từ nào?</h2><div id="nd" class="chia"></div><p class="nho" id="baig"></p><div id="baiw"><input id="timb" type="search" placeholder="Tìm chủ đề" aria-label="Tìm trong danh sách"><div id="bai"></div></div></div></section>
+  <section id="b2"><h2>Nhân vật của bạn</h2><div id="picks"></div><div class="bio empty" id="pbio"></div></section>
+  <section id="b3"><h2>Trận đấu</h2>
+   <div class="keo" id="fnw"><label for="fn">Số câu hỏi</label><output id="fno" for="fn"></output><input class="cf" id="fn" type="range" min="3" max="60" step="1"></div>
+   <div class="keo"><label for="fd">Sát thương</label><output id="fdo" for="fd"></output><input class="cf" id="fd" type="range" min="1" max="10" step="1"></div>
+   <div id="kieuw"><h3>Kiểu chơi</h3><div class="chia" id="kieu"></div><p class="nho" id="kieug"></p></div>
+   <details class="them"><summary>Tùy chọn khác</summary>
+    <div id="docw"><h3 id="doct"></h3><div class="chia" id="doc"></div></div>
+    <div class="keo"><label for="fs">Thời gian mỗi câu</label><output id="fso" for="fs"></output><input class="cf" id="fs" type="range" min="5" max="60" step="5"></div>
+    <div class="keo"><label for="fh">Máu mỗi người</label><output id="fho" for="fh"></output><input class="cf" id="fh" type="range" min="50" max="500" step="10"></div>
+    <label for="fm">Bản đồ</label><select class="cf" id="fm"><option value="thien">Đôi Tay Thiên Thần</option><option value="duel">Quyết Đấu</option><option value="sakura">Đêm Trăng Anh Đào</option></select>
+    <p class="nho">Ai đúng và nhanh hơn sẽ gây sát thương theo số giây chênh lệch, trả lời sai tính 0 giây. Đúng liên tiếp 3 câu thì ra liên kích, sát thương nhân 3.</p></details></section>
+  <div class="batdau" id="batdau"><div><b id="tongket"></b><div id="wait"></div></div><button class="nut chinh" id="go">Bắt đầu</button></div></div>
 
  <div id="th" class="card hidden"><div class="dautrang"><h1 id="tht">Tự học</h1><div class="amth"><button type="button" id="thmute" aria-label="Tắt tiếng" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="so" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="cheo" d="m15.500 9.500 5 5m0-5-5 5"/></svg></button><input type="range" id="thvol" min="0" max="100" value="70" aria-label="Âm lượng"></div><button class="nut" id="thve">Quay về</button></div>
   <p class="nho" id="thdb" role="status"></p>
@@ -3090,7 +3084,7 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-<script src="/nha.js"></script><script src="/on-tap.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
+<script src="/nha.js"></script><script src="/on-tap.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/hoc-vuot.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
 <script>/* gỡ bộ giữ ảnh (sw.js) đã cài trên máy người chơi hôm 21/12: ảnh lại do Render gửi như trước */
 if('serviceWorker'in navigator)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
 /* ?perf: bảng đo độ mượt (khung hình chậm, ảnh phải tải mạng) - bấm một chiêu là đo lại từ đầu */
