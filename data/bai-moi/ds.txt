@@ -196,3 +196,64 @@ Thái Lan|タイ|泰国|Thailand
 xe buýt|バス|公共汽车|bus
 tàu điện ngầm|地下鉄|地铁|subway
 tàu hỏa|電車|火车|train
+@nghecu
+dệt lụa|絹織物|丝绸纺织|silk weaving
+làm gốm|陶芸|陶艺|pottery
+làm giấy thủ công|和紙作り|手工造纸|papermaking
+sơn mài|漆器作り|漆器制作|lacquerware
+khắc gỗ|木彫り|木雕|wood carving
+@loai
+rùa biển|ウミガメ|海龟|sea turtles
+cá heo|イルカ|海豚|dolphins
+đom đóm|ホタル|萤火虫|fireflies
+gấu đen|クマ|黑熊|black bears
+đại bàng|ワシ|老鹰|eagles
+@mh
+kinh tế học|経済学|经济学|economics
+triết học|哲学|哲学|philosophy
+luật học|法学|法学|law
+tâm lý học|心理学|心理学|psychology
+xã hội học|社会学|社会学|sociology
+@nam
+mười năm|十年|十年|ten years
+mười lăm năm|十五年|十五年|fifteen years
+hai mươi năm|二十年|二十年|twenty years
+ba mươi năm|三十年|三十年|thirty years
+@tac
+cuốn tiểu thuyết|小説|小说|novel
+bộ phim|映画|电影|film
+vở kịch|芝居|话剧|play
+cuốn hồi ký|回想録|回忆录|memoir
+@nhac
+piano|ピアノ|钢琴|piano
+violin|バイオリン|小提琴|violin
+sáo|フルート|长笛|flute
+trống|太鼓|鼓|drum
+@tai
+trận lũ|洪水|洪水|flood
+trận động đất|地震|地震|earthquake
+cơn bão|台風|台风|typhoon
+trận tuyết lớn|大雪|大雪|heavy snow
+@nganh
+nông nghiệp|農業|农业|agriculture
+du lịch|観光業|旅游业|tourism
+y tế|医療|医疗行业|health care
+xây dựng|建設業|建筑业|construction
+xuất bản|出版業|出版业|publishing
+@doco
+chiếc bình hoa|花瓶|花瓶|vase
+hộp trang sức|宝石箱|首饰盒|jewelry box
+tách trà|茶わん|茶杯|teacup
+thanh kiếm|刀|剑|sword
+con dấu|印鑑|印章|seal
+@chuc
+hai mươi|二十|二十|twenty
+ba mươi|三十|三十|thirty
+bốn mươi|四十|四十|forty
+năm mươi|五十|五十|fifty
+@canh
+đom đóm|ホタル|萤火虫|fireflies
+cò trắng|白鷺|白鹭|egrets
+chim én|ツバメ|燕子|swallows
+con cáo|キツネ|狐狸|foxes
+con rái cá|カワウソ|水獭|otters

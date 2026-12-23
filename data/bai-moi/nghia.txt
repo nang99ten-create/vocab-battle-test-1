@@ -1399,3 +1399,169 @@ en|fisherman|ˈfɪʃərmən|ngư dân, người đánh cá
 ja|互いに|たがいに|lẫn nhau
 ja|負|ふ|âm, số âm
 en|dove|dʌv|chim bồ câu
+ja|ですが|ですが|nhưng, tuy nhiên
+ja|父さん|とうさん|bố
+ja|聞き取れなかった|ききとれなかった|không nghe ra được
+ja|聞き取れる|ききとれる|nghe ra được
+ja|不謹慎|ふきんしん|thiếu ý tứ, thất lễ
+ja|見送り方|みおくりかた|cách tiễn đưa
+ja|見捨てず|みすてず|không bỏ rơi
+ja|持ち帰る|もちかえる|mang về
+ja|持ち帰れる|もちかえれる|có thể mang về
+ja|蓄え|たくわえ|tiền dành dụm
+ja|時に|ときに|đôi khi
+ja|突き止めました|つきとめました|đã tìm ra, xác định được
+ja|イルカ|いるか|cá heo
+ja|黙り込んでしまって|だまりこんでしまって|im bặt
+ja|黙り込む|だまりこむ|im bặt
+ja|問い詰めず|といつめず|không hỏi dồn
+ja|売れ残っています|うれのこっています|còn ế lại
+ja|手放しがたく|てばなしがたく|khó mà bỏ được
+ja|手放す|てばなす|buông bỏ, bán đi
+ja|読み書き|よみかき|đọc và viết
+ja|おられた|おられた|đã (kính ngữ)
+ja|おられる|おられる|đang (kính ngữ)
+ja|まずは|まずは|trước hết
+ja|書き出してみましょう|かきだしてみましょう|hãy thử viết ra
+ja|支払い|しはらい|việc trả tiền
+ja|空き家|あきや|nhà bỏ trống
+ja|好かれたい|すかれたい|muốn được quý mến
+ja|褒めて|ほめて|khen
+ja|褒め|ほめ|khen
+ja|値下げ|ねさげ|hạ giá
+ja|共倒れ|ともだおれ|cùng thất bại
+ja|上乗せ|うわのせ|cộng thêm
+ja|書き直します|かきなおします|viết lại
+ja|年寄り|としより|người già
+ja|おばあちゃん|おばあちゃん|bà
+ja|強み|つよみ|điểm mạnh
+ja|二百メートル|にひゃくメートル|hai trăm mét
+ja|三百メートル|さんびゃくメートル|ba trăm mét
+ja|四百メートル|よんひゃくメートル|bốn trăm mét
+ja|五百メートル|ごひゃくメートル|năm trăm mét
+ja|六百メートル|ろっぴゃくメートル|sáu trăm mét
+ja|フルート|ふるーと|sáo tây
+ja|気づかない|きづかない|không nhận ra
+ja|気づいてもらう|きづいてもらう|được người khác nhận ra
+ja|あく|あく|hở ra, trống
+ja|薪|まき|củi
+ja|すべ|すべ|cách, phương cách
+ja|ワシ|わし|đại bàng
+ja|語り継がれてきた|かたりつがれてきた|được kể truyền đời
+ja|あんた|あんた|cậu, cháu (thân mật)
+ja|落ち度|おちど|sơ suất
+ja|アカウント|あかうんと|tài khoản
+ja|ログイン|ろぐいん|đăng nhập
+ja|ネットワーク|ねっとわーく|mạng
+ja|切り離してください|きりはなしてください|xin hãy ngắt ra
+ja|言いよどんだ|いいよどんだ|ngập ngừng
+ja|ため息|ためいき|tiếng thở dài
+ja|生み出します|うみだします|tạo ra
+ja|拒む|こばむ|từ chối
+ja|拒んでいた|こばんでいた|đã từ chối
+ja|ほら|ほら|này, thấy không
+ja|償えば|つぐなえば|nếu đền bù
+ja|渡し船|わたしぶね|đò ngang
+ja|喜ばしい|よろこばしい|đáng mừng
+ja|打ち破っています|うちやぶっています|phá vỡ
+ja|型破り|かたやぶり|phá cách
+ja|生き残ったら|いきのこったら|nếu sống sót
+ja|生き延びる|いきのびる|sống sót
+ja|漆器|しっき|đồ sơn mài
+ja|買い取らせていただきたい|かいとらせていただきたい|muốn xin được mua lại
+ja|詫び状|わびじょう|thư xin lỗi
+ja|いまだに|いまだに|cho tới giờ vẫn
+ja|筆遣い|ふでづかい|nét bút
+ja|引っかかります|ひっかかります|thấy vướng mắc
+ja|とんでも|とんでも|không hề
+ja|聴き|きき|nghe
+ja|聴かせてほしい|きかせてほしい|muốn được cho nghe
+ja|聴けなかった|きけなかった|không nghe được
+ja|きかなかった|きかなかった|không mở lời
+ja|それとなく|それとなく|một cách khéo léo
+ja|腫瘍|しゅよう|khối u
+ja|伏せてほしい|ふせてほしい|muốn giữ kín
+ja|仕入れ|しいれ|nhập hàng
+ja|悔い|くい|sự hối tiếc
+ja|ホタル|ほたる|đom đóm
+ja|ウミガメ|うみがめ|rùa biển
+ja|ツバメ|つばめ|chim én
+ja|白鷺|しらさぎ|cò trắng
+ja|キツネ|きつね|con cáo
+ja|カワウソ|かわうそ|con rái cá
+ja|木彫り|きぼり|khắc gỗ
+ja|茶わん|ちゃわん|tách trà, bát cơm
+ja|偽って|いつわって|giả mạo
+ja|偽|にせ|giả
+ja|偽り|いつわり|sự dối trá
+ja|年老いた|としおいた|già nua
+ja|引き合わせる|ひきあわせる|giới thiệu cho gặp
+ja|トマト|とまと|cà chua
+ja|伸び|のび|sự vươn vai
+ja|下回る|したまわる|thấp hơn
+ja|たもと|たもと|chân (cầu)
+ja|いつしか|いつしか|tự lúc nào
+ja|今や|いまや|bây giờ thì
+ja|考え出す|かんがえだす|nghĩ ra
+ja|三か月後|さんかげつご|ba tháng sau
+ja|立ち尽くす|たちつくす|đứng lặng
+ja|静まり返った|しずまりかえった|lặng phắc
+ja|静けさ|しずけさ|sự yên lặng
+ja|すすり泣き|すすりなき|tiếng khóc thút thít
+ja|差し替えられた|さしかえられた|bị thay thế
+ja|翌日|よくじつ|hôm sau
+ja|かけ合って|かけあって|gọi cho nhau
+ja|それでいて|それでいて|vậy mà
+ja|ぜいたく品|ぜいたくひん|hàng xa xỉ
+ja|気遣ってくれる|きづかってくれる|quan tâm hỏi han
+ja|途切れて|とぎれて|bị ngắt
+ja|はっ|はっ|giật mình
+ja|ううん|ううん|không (thân mật)
+ja|一隻|いっせき|một con tàu
+ja|何十隻|なんじゅっせき|hàng chục con tàu
+ja|見守られていた|みまもられていた|được dõi theo
+ja|見守っていた|みまもっていた|dõi theo
+ja|見破る|みやぶる|nhìn thấu, phát hiện
+ja|功|こう|công hiệu
+ja|奏し|そうし|đạt được (hiệu quả)
+ja|名乗り|なのり|xưng tên
+ja|作り話|つくりばなし|chuyện bịa
+ja|作り笑い|つくりわらい|cười gượng
+ja|歩み寄り|あゆみより|bước lại gần
+ja|勝ち負け|かちまけ|thắng thua
+ja|見分けられなく|みわけられなく|không phân biệt được
+ja|ライバル|らいばる|đối thủ
+ja|行き詰まる|ゆきづまる|bế tắc
+ja|問いかける|といかける|đặt câu hỏi
+ja|巻き込まれ|まきこまれ|bị cuốn vào
+ja|この世|このよ|cõi đời này
+ja|負い目|おいめ|cảm giác mang ơn, áy náy
+ja|取り外した|とりはずした|tháo gỡ
+ja|見張った|みはった|mở to (mắt)
+ja|ハノイ市|ハノイし|thành phố Hà Nội
+ja|ソウル市|ソウルし|thành phố Seoul
+ja|ロンドン市|ロンドンし|thành phố London
+ja|ダナン市|ダナンし|thành phố Đà Nẵng
+ja|大阪市|おおさかし|thành phố Osaka
+zh|别许|bié xǔ|đừng hứa
+zh|钟声|zhōngshēng|tiếng chuông
+zh|送杯|sòng bēi|đưa một cốc
+zh|租客|zūkè|người thuê nhà
+zh|起疑|qǐyí|sinh nghi
+zh|判得|pàn de|phán xử
+zh|照实|zhàoshí|đúng sự thật
+zh|托人|tuō rén|nhờ người khác
+zh|不译|bú yì|không dịch
+zh|相告|xiānggào|nói cho biết
+zh|识字|shízì|biết chữ
+zh|耐得|nài de|chịu được
+zh|木雕|mùdiāo|khắc gỗ
+zh|笛声|díshēng|tiếng sáo, tiếng còi
+zh|一剂|yí jì|một liều
+zh|愣住|lèngzhù|sững người
+zh|肩上|jiān shang|trên vai
+zh|鸣响|míngxiǎng|vang lên
+zh|红着眼睛|hóngzhe yǎnjing|đỏ hoe mắt
+zh|匠人|jiàngrén|người thợ thủ công
+zh|老师傅|lǎo shīfu|bác thợ già
+zh|起薪|qǐxīn|lương khởi điểm

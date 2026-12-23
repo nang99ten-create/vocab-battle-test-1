@@ -7,5 +7,4 @@ Thêm từ mới thì chạy `node tools/xay-hoc/vi-du-them.cjs <cấp>` để i
 Từ báo "chưa có nghĩa" thì thêm vào `data/bai-moi/nghia.txt`. Tiếng Nhật chạy thêm `node tools/xay-hoc/don-ja.cjs --ghi`.
 
 Việc sau đó (chưa làm):
-- Thêm mẫu hội thoại, bài đọc cho N1 và HSK 6 (hiện còn lặp nhiều).
 - Prompt giọng nói, âm thanh cho Bác Sĩ Duy, Lux Slight, Voltra; âm thanh chiêu cho Hùng HUST.
