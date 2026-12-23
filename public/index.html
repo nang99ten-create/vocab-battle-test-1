@@ -268,7 +268,7 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
  <div id="th" class="card hidden"><div class="dautrang"><h1 id="tht">Tự học</h1><div class="amth"><button type="button" id="thmute" aria-label="Tắt tiếng" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="so" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="cheo" d="m15.500 9.500 5 5m0-5-5 5"/></svg></button><input type="range" id="thvol" min="0" max="100" value="70" aria-label="Âm lượng"></div><button class="nut" id="thve">Quay về</button></div>
   <p class="nho" id="thdb" role="status"></p>
   <div id="thng" class="chia" hidden></div>
-  <nav id="thtab" class="chia" aria-label="Tự học"><button type="button" data-v="nay">Hôm nay</button><button type="button" data-v="so">Sổ từ</button><button type="button" data-v="loi">Sổ lỗi</button><button type="button" data-v="tke">Thống kê</button></nav>
+  <nav id="thtab" class="chia" aria-label="Tự học"><button type="button" data-v="nay">Hôm nay</button><button type="button" data-v="kn">Luyện tập</button><button type="button" data-v="so">Sổ tay</button><button type="button" data-v="tke">Thống kê</button></nav>
   <div id="thv"></div></div>
  <dialog class="infod" id="dTh"><button class="x" aria-label="Đóng">✕</button><div id="dThn"></div></dialog>
 
@@ -3090,7 +3090,7 @@ $('#mute').addEventListener('click',()=>{if(muted)VO.stop()});
 document.addEventListener('click',e=>{const k=e.target.closest('#picks .pk,#tpicks .tk');if(!k)return;
  const c=CHS[+k.dataset.i],v=c&&VO_MAP[c.n];if(v&&v.pick)VO.play('pick',v.pick,{max:1500});if(c)VO.warm(c.n)});
 </script>
-<script src="/nha.js"></script><script src="/on-tap.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
+<script src="/nha.js"></script><script src="/on-tap.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script>
 <script>/* gỡ bộ giữ ảnh (sw.js) đã cài trên máy người chơi hôm 21/12: ảnh lại do Render gửi như trước */
 if('serviceWorker'in navigator)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
 /* ?perf: bảng đo độ mượt (khung hình chậm, ảnh phải tải mạng) - bấm một chiêu là đo lại từ đầu */

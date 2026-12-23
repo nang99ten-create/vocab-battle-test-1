@@ -76,8 +76,8 @@ window.OnTay = (function () {
   function ket() {
     const b = R, S2 = [...b.sai.values()]; N.hs.cau += b.tong; N.hs.dung += b.dung; const nx = N.tang({ dung: b.dung }); N.luu(); P.textContent = ''; $('#tht').textContent = 'Ôn xong'; const o = el('div', 'thuong'); o.append(el('div', 'big2', b.dung + ' / ' + b.tong), el('p', '', 'đúng ngay lần đầu, qua cả 3 bước')); for (const x of nx) o.append(el('p', 'vang', 'Nhiệm vụ xong: ' + x)); P.append(o);
     if (S2.length) { P.append(el('h3', '', 'Từ nên ôn thêm')); const u = el('div', 'thso'); for (const w of S2) { const d = el('div', 'dg'), n = el('b', '', w.w); n.lang = H.lang; d.append(n, el('span', '', w.n), el('i', '', H.lang === 'en' ? '' : w.r)); u.append(d); } P.append(u); }
-    const h = el('div', 'hang giua'); if (S2.length) h.append(nut('Ôn lại ' + S2.length + ' từ này', false, () => batDau(S2, H, b.set, b.xong), 'nut chinh')); h.append(nut('Về sổ từ', false, thoat, S2.length ? 'nut' : 'nut chinh')); P.append(h); scrollTo(0, 0);
+    const h = el('div', 'hang giua'); if (S2.length) h.append(nut('Ôn lại ' + S2.length + ' từ này', false, () => batDau(S2, H, b.set, b.xong), 'nut chinh')); h.append(nut('Về Sổ tay', false, thoat, S2.length ? 'nut' : 'nut chinh')); P.append(h); scrollTo(0, 0);
   }
   $('#thve').addEventListener('click', () => { if (R) { R = null; document.body.classList.remove('danglam'); } }, true);
-  return { batDau };
+  return { batDau, bang };
 })();

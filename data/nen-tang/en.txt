@@ -1,0 +1,59 @@
+# i dài và i ngắn
+~ Âm dài thì cười rộng miệng và giữ hơi. Âm ngắn thì thả lỏng, nghe giữa "i" và "ê".
+/iː/|sheep:con cừu, seat:chỗ ngồi, leave:rời đi, feel:cảm thấy|Kéo dài, miệng bè ra như đang cười.
+/ɪ/|ship:con tàu, sit:ngồi, live:sống, fill:làm đầy|Ngắn, thả lỏng môi, gần giữa "i" và "ê".
+# e và a bẹt
+~ Người Việt hay đọc cả hai thành "e". Với âm a bẹt, hãy hạ hàm xuống hẳn.
+/e/|bed:giường, men:những người đàn ông, pen:cây bút, said:đã nói|Như "e" ngắn, miệng mở vừa.
+/æ/|bad:tệ, man:người đàn ông, pan:cái chảo, sad:buồn|Giữa "a" và "e", hạ hàm và kéo khóe miệng.
+# ʌ và ɑː
+~ Âm ʌ ngắn như "ă" pha "ơ". Âm ɑː mở miệng to như đi khám họng.
+/ʌ/|cup:cái cốc, luck:may mắn, shut:đóng lại, nut:hạt|Ngắn, như "ă" pha "ơ".
+/ɑː/|cop:cảnh sát, lock:khóa, shot:cú bắn, not:không|Giọng Mỹ: mở to miệng, như "a" kéo dài.
+# u dài và u ngắn
+~ Âm dài thì chu môi, âm ngắn thì môi chỉ hơi tròn, gần "ư".
+/uː/|pool:bể bơi, fool:kẻ ngốc, Luke:tên Luke|Chu môi, kéo dài.
+/ʊ/|pull:kéo, full:đầy, look:nhìn|Ngắn, môi hơi tròn, giữa "u" và "ư".
+# th vô thanh với s và t
+~ Đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi. Đừng đọc thành "th" của tiếng Việt.
+/θ/|think:nghĩ, thick:dày, mouth:miệng, path:lối đi|Lưỡi thò nhẹ giữa răng, thổi hơi, cổ họng không rung.
+/s/|sink:bồn rửa, sick:ốm, mouse:con chuột, pass:vượt qua|Lưỡi nằm sau răng.
+# th hữu thanh với d
+~ Vẫn đặt lưỡi giữa răng như bài trước, nhưng rung cổ họng.
+/ð/|they:họ, then:sau đó, those:những cái kia, breathe:hít thở|Lưỡi giữa răng, cổ họng rung.
+/d/|day:ngày, den:hang thú, doze:ngủ gật, breed:giống loài|Đầu lưỡi chạm lợi trên rồi bật.
+# sh và s
+~ Âm ʃ chu môi như ra hiệu im lặng "suỵt".
+/ʃ/|she:cô ấy, shoe:chiếc giày, show:cho xem, sheet:tờ giấy|Chu môi, hơi thổi mạnh: "suỵt".
+/s/|sea:biển, sue:kiện, sew:may vá, seat:chỗ ngồi|Môi bè, như "x" tiếng Việt.
+# ch và sh
+~ Âm tʃ có một cú chặn hơi rồi bật ra. Âm ʃ thì hơi chảy liền.
+/tʃ/|cheap:rẻ, chair:cái ghế, watch:đồng hồ, chew:nhai|Chặn hơi rồi bật ra, như "ch" chu môi.
+/ʃ/|sheep:con cừu, share:chia sẻ, wash:rửa, shoe:chiếc giày|Hơi chảy liền, không chặn.
+# Âm cuối s và z
+~ Tiếng Việt không có âm cuối này nên hay bị nuốt. Với z, cổ họng rung và nguyên âm phía trước dài hơn.
+/s/|price:giá tiền, ice:nước đá, rice:cơm, bus:xe buýt|Thổi hơi, cổ họng không rung.
+/z/|prize:giải thưởng, eyes:đôi mắt, rise:tăng lên, buzz:tiếng vo ve|Cổ họng rung, nguyên âm trước kéo dài.
+# Âm cuối vô thanh và hữu thanh
+~ Mẹo nghe: trước b, d, g thì nguyên âm dài hơn hẳn so với trước p, t, k.
+/p t k/|cap:mũ lưỡi trai, seat:chỗ ngồi, back:lưng, right:đúng|Nguyên âm ngắn, dừng gọn.
+/b d g/|cab:xe taxi, seed:hạt giống, bag:cái túi, ride:đi xe|Nguyên âm dài, cổ họng rung.
+# Đuôi ed đọc 3 kiểu
+~ Sau t và d thì đọc ɪd. Sau âm vô thanh (p, k, s, f, sh, ch) thì đọc t. Còn lại đọc d.
+đọc /t/|worked:đã làm việc, stopped:đã dừng, washed:đã rửa, laughed:đã cười|Sau p, k, s, f, sh, ch.
+đọc /d/|called:đã gọi, opened:đã mở, played:đã chơi, lived:đã sống|Sau nguyên âm và âm rung.
+đọc /ɪd/|wanted:đã muốn, needed:đã cần, started:đã bắt đầu, decided:đã quyết định|Sau t và d, thêm hẳn một tiếng.
+# Đuôi s và es đọc 3 kiểu
+~ Sau s, z, sh, ch, x, ge thì đọc ɪz. Sau p, t, k, f thì đọc s. Còn lại đọc z.
+đọc /s/|books:những quyển sách, cats:những con mèo, stops:dừng lại, laughs:cười|Sau p, t, k, f.
+đọc /z/|bags:những cái túi, dogs:những con chó, calls:gọi, plays:chơi|Sau nguyên âm và âm rung.
+đọc /ɪz/|boxes:những cái hộp, watches:những cái đồng hồ, pages:những trang giấy, buses:những xe buýt|Thêm hẳn một tiếng.
+# Trọng âm từ 2 âm tiết
+~ Danh từ và tính từ hai âm tiết thường nhấn âm đầu, động từ thường nhấn âm sau. Âm được nhấn thì to, cao và dài hơn.
+nhấn âm 1|table:cái bàn, happy:vui, office:văn phòng, market:chợ|To và cao ở đầu: TA-ble.
+nhấn âm 2|begin:bắt đầu, hotel:khách sạn, relax:thư giãn, result:kết quả|To và cao ở cuối: be-GIN.
+# Trọng âm từ 3 âm tiết trở lên
+~ Từ có đuôi -tion, -sion, -ic, -ity thì nhấn vào âm ngay trước đuôi đó.
+nhấn âm 1|company:công ty, customer:khách hàng, manager:quản lý, hospital:bệnh viện|COM-pa-ny.
+nhấn âm 2|computer:máy tính, important:quan trọng, department:phòng ban, employment:việc làm|com-PU-ter.
+nhấn âm 3|information:thông tin, conversation:cuộc trò chuyện, engineer:kỹ sư, understand:hiểu|in-for-MA-tion.

@@ -8,7 +8,8 @@
   const RIENG = {};                                   // muốn tự đặt cho cấp nào thì ghi, ví dụ 'ja-n5': { tu: 10, np: 1 }
   const NHIP = { nhe: ['Nhẹ', .6], vua: ['Chuẩn', 1], nhanh: ['Nhanh', 1.5] };
   const HEN = [0, 10, 1440, 4320, 10080, 20160, 43200, 129600];   // cấp 1: 10 phút, rồi 1, 3, 7, 14, 30, 90 ngày
-  const MIN3 = 3, KN = { n: 'Nhìn chữ, chọn nghĩa', c: 'Nhìn nghĩa, chọn chữ', x: 'Xếp thành câu', l: 'Nghe hiểu', d: 'Gõ cách đọc', g: 'Gõ đúng chữ', m: 'Nhận diện mẫu', v: 'Vận dụng mẫu' };
+  const MIN3 = 3, KN = { n: 'Nhìn chữ, chọn nghĩa', c: 'Nhìn nghĩa, chọn chữ', x: 'Xếp thành câu', l: 'Nghe hiểu', d: 'Gõ cách đọc', g: 'Gõ đúng chữ', m: 'Nhận diện mẫu', v: 'Vận dụng mẫu', k: 'Điền từ vào câu', e: 'Nghe rồi xếp câu', p: 'Nói theo' };
+  const CAU = { e: 1, p: 1 };                         // luyện cả câu: chỉ ghi thống kê, không đưa vào sổ lỗi
   function loTrinh(set, soTu, soNp, soCau) {                 // tính từ số từ, số mẫu có thật trong kho
     const tb = THANG[set] || 5, ngay = Math.max(1, Math.round(tb * NHANH * 30.4)), r = RIENG[set] || {}, tu = soTu ? r.tu || Math.max(1, Math.ceil(soTu / ngay - 1e-9)) : 0, np = soNp ? r.np || Math.max(1, Math.ceil(soNp / ngay - 1e-9)) : 0;
     const can = Math.max(tu ? Math.ceil(soTu / tu) : 0, np ? Math.ceil(soNp / np) : 0);
@@ -59,7 +60,7 @@
       const c0 = X[0]; X[0] = dung ? Math.min(7, c0 + 1) : e.d ? c0 : Math.max(1, c0 - 2); X[1] = t + (dung ? HEN[X[0]] : HEN[1]); X[2] = t; tkNgay(s, d)[2]++;
       const L = s.loi[k]; if (L && dung && ++L[4] >= 2) delete s.loi[k];                              // khắc phục sau 2 lần đúng ở 2 lượt ôn khác nhau
     }
-    if (!e.d && !e.sua) { const L = s.loi[k] || [0]; s.loi[k] = [L[0] + 1, t, e.s, e.ch || '', 0, e.l || 'chon']; }
+    if (!e.d && !e.sua && !CAU[e.s]) { const L = s.loi[k] || [0]; s.loi[k] = [L[0] + 1, t, e.s, e.ch || '', 0, e.l || 'chon']; }
   }
   const denHan = (s, phut) => Object.keys(s.m).filter(k => s.m[k][1] <= phut).sort((a, b) => s.m[a][1] - s.m[b][1]);
   const tiLe = a => { const n = a ? a[0].length : 0; return { d: a ? [...a[0]].filter(x => x === '1').length : 0, n, du: n >= MIN3 }; };

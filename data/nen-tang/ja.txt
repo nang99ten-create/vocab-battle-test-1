@@ -1,0 +1,211 @@
+# Hiragana 1: あ い う え お
+~ Năm nguyên âm là gốc của mọi chữ sau này. Đọc ngắn và gọn, không kéo dài.
+あ|a|Như "a". Hình giống dấu cộng có thêm vòng tròn vắt chéo.|あめ|mưa
+い|i|Như "i". Hai nét đứng cạnh nhau như hai con cá bơi song song.|いぬ|chó
+う|u|Gần như "ư", môi không chu ra. Hình giống cái tai nghiêng.|うみ|biển
+え|e|Như "ê". Hình giống người đang chạy, chân dưới sải dài.|えき|nhà ga
+お|o|Như "ô". Giống あ nhưng có thêm một chấm bên phải.|おかね|tiền
+# Hiragana 2: か き く け こ
+~ Đọc như "c, k" trong tiếng Việt, hơi bật nhẹ ở đầu từ.
+か|ka|Như "ca". Bên trái giống chữ カ trong Katakana, thêm một chấm.|かさ|cái ô
+き|ki|Như "ki". Hình giống chiếc chìa khóa có hai răng cưa.|きって|con tem
+く|ku|Gần như "cư". Hình giống cái mỏ chim đang mở.|くるま|xe ô tô
+け|ke|Như "kê". Hình giống cái cổng có thanh ngang bên phải.|けさ|sáng nay
+こ|ko|Như "cô". Hai nét ngang như hai con sâu nằm trên dưới.|ここ|ở đây
+# Hiragana 3: さ し す せ そ
+~ し đọc là "shi" (gần như "si" cong lưỡi nhẹ), không phải "xi".
+さ|sa|Như "xa". Giống き nhưng chỉ có một nét ngang.|さかな|con cá
+し|shi|Gần như "shi". Hình giống lưỡi câu cá.|しお|muối
+す|su|Gần như "xư". Nét dọc có một vòng xoắn ở giữa.|すし|món sushi
+せ|se|Như "xê". Hình giống người bế em bé trên tay.|せんせい|giáo viên
+そ|so|Như "xô". Viết liền một nét, gấp khúc như chữ Z.|そら|bầu trời
+# Hiragana 4: た ち つ て と
+~ Hai chữ dễ sai: ち đọc "chi", つ đọc "tsu" (đầu lưỡi chạm răng rồi bật ra "tsư").
+た|ta|Như "ta". Bên trái giống chữ t, bên phải là こ thu nhỏ.|たまご|quả trứng
+ち|chi|Như "chi". Giống số 5 nhưng bụng tròn.|ちず|bản đồ
+つ|tsu|"tsư", không phải "chư" hay "xư". Hình giống con sóng.|つくえ|cái bàn
+て|te|Như "tê". Hình giống bàn tay chìa ra.|てがみ|bức thư
+と|to|Như "tô". Hình giống ngón chân có gai đâm vào.|とけい|đồng hồ
+# Hiragana 5: な に ぬ ね の
+~ ぬ và ね dễ nhầm với め và れ: ぬ, ね luôn có vòng xoắn ở cuối.
+な|na|Như "na". Có dấu cộng, một chấm và một vòng xoắn dưới cùng.|なつ|mùa hè
+に|ni|Như "ni". Nét đứng bên trái và こ nhỏ bên phải.|にく|thịt
+ぬ|nu|Gần như "nư". Giống め nhưng có vòng xoắn ở cuối.|ぬの|vải
+ね|ne|Như "nê". Giống れ nhưng cuối có vòng xoắn như đuôi mèo.|ねこ|mèo
+の|no|Như "nô". Một nét cuộn tròn, giống biển cấm.|のみもの|đồ uống
+# Hiragana 6: は ひ ふ へ ほ
+~ ふ thổi hơi nhẹ giữa hai môi, nằm giữa "hư" và "phư". Khi は làm trợ từ thì đọc là "wa", へ làm trợ từ thì đọc là "e".
+は|ha|Như "ha". Nét đứng bên trái, bên phải có vòng xoắn.|はな|bông hoa
+ひ|hi|Như "hi". Hình giống miệng đang cười.|ひと|người
+ふ|fu|Giữa "hư" và "phư". Hình giống núi Phú Sĩ có khói bay.|ふゆ|mùa đông
+へ|he|Như "hê". Hình giống mái nhà thấp.|へや|căn phòng
+ほ|ho|Như "hô". Giống は nhưng thêm một nét ngang trên đầu.|ほん|quyển sách
+# Hiragana 7: ま み む め も
+~ Cả hàng này đọc như "m" trong tiếng Việt.
+ま|ma|Như "ma". Hai nét ngang và một nét dọc có vòng xoắn.|まど|cửa sổ
+み|mi|Như "mi". Hình giống số 2 và số 1 viết dính nhau.|みず|nước
+む|mu|Gần như "mư". Hình giống mặt con bò có sừng bên phải.|むし|côn trùng
+め|me|Như "mê". Giống ぬ nhưng không có vòng xoắn ở cuối.|め|mắt
+も|mo|Như "mô". Lưỡi câu し có thêm hai con mồi.|もり|khu rừng
+# Hiragana 8: や ゆ よ わ を ん
+~ を đọc giống お, chỉ dùng làm trợ từ. ん là âm mũi cuối vần, giống "n" hoặc "ng".
+や|ya|Như "ia" đọc nhanh thành một tiếng. Hình giống đầu con bò Tây Tạng.|やま|ngọn núi
+ゆ|yu|Như "iu" đọc nhanh. Hình giống con cá đang bơi.|ゆき|tuyết
+よ|yo|Như "iô" đọc nhanh. Nét dọc có vòng xoắn, thêm một gạch ngắn bên phải.|よる|buổi tối
+わ|wa|Như "oa". Giống れ nhưng cuối bụng tròn vào trong.|わたし|tôi
+を|o|Đọc như お. Chỉ gặp sau danh từ, ví dụ みずをのむ (uống nước).|みずをのむ|uống nước
+ん|n|Như "n" hoặc "ng" ở cuối tiếng. Hình giống chữ h viết tay.|でんわ|điện thoại
+# Hiragana 9: ら り る れ ろ
+~ Âm r của Nhật nằm giữa "r" và "l": đầu lưỡi chạm nhẹ một cái vào vòm miệng.
+ら|ra|Giữa "ra" và "la". Giống số 5 thiếu nét ngang trên.|さくら|hoa anh đào
+り|ri|Giữa "ri" và "li". Hai nét đứng, nét phải dài hơn.|りんご|quả táo
+る|ru|Giữa "rư" và "lư". Giống ろ nhưng cuối có vòng xoắn.|さる|con khỉ
+れ|re|Giữa "rê" và "lê". Cuối nét hất ra ngoài.|れきし|lịch sử
+ろ|ro|Giữa "rô" và "lô". Giống số 3, không có vòng xoắn.|いろ|màu sắc
+# Hiragana 10: が ざ (thêm hai chấm)
+~ Thêm hai chấm nhỏ thì âm nặng hơn: k thành g, s thành z. じ đọc "ji".
+が|ga|か thêm hai chấm, đọc "ga".|がくせい|học sinh, sinh viên
+ぎ|gi|き thêm hai chấm, đọc "ghi".|みぎ|bên phải
+ぐ|gu|く thêm hai chấm, đọc gần như "gư".|かぐ|đồ nội thất
+げ|ge|け thêm hai chấm, đọc "ghê".|げんき|khỏe mạnh
+ご|go|こ thêm hai chấm, đọc "gô".|ごはん|cơm
+ざ|za|さ thêm hai chấm, "z" rung cổ họng.|ひざ|đầu gối
+じ|ji|し thêm hai chấm, đọc "ji".|じかん|thời gian
+ず|zu|す thêm hai chấm, đọc gần như "zư".|みず|nước
+ぜ|ze|せ thêm hai chấm, đọc "zê".|かぜ|gió
+ぞ|zo|そ thêm hai chấm, đọc "zô".|かぞく|gia đình
+# Hiragana 11: だ ば ぱ
+~ Hai chấm: t thành d, h thành b. Vòng tròn nhỏ: h thành p. Còn ぢ đọc như じ, づ đọc như ず, ít gặp.
+だ|da|た thêm hai chấm, đọc "đa".|だれ|ai
+で|de|て thêm hai chấm, đọc "đê".|でんしゃ|tàu điện
+ど|do|と thêm hai chấm, đọc "đô".|どこ|ở đâu
+ば|ba|は thêm hai chấm, đọc "ba".|かばん|cái cặp
+び|bi|ひ thêm hai chấm, đọc "bi".|えび|con tôm
+ぶ|bu|ふ thêm hai chấm, đọc gần như "bư".|ぶた|con lợn
+べ|be|へ thêm hai chấm, đọc "bê".|べんとう|cơm hộp
+ぼ|bo|ほ thêm hai chấm, đọc "bô".|ぼうし|cái mũ
+ぱ|pa|は thêm vòng tròn, đọc "pa".|いっぱい|đầy, nhiều
+ぴ|pi|ひ thêm vòng tròn, đọc "pi".|えんぴつ|bút chì
+ぷ|pu|ふ thêm vòng tròn, đọc gần như "pư".|てんぷら|món tempura
+ぺ|pe|へ thêm vòng tròn, đọc "pê".|ぺらぺら|nói trôi chảy
+ぽ|po|ほ thêm vòng tròn, đọc "pô".|さんぽ|đi dạo
+# Hiragana 12: きゃ しゃ ちゃ (âm ghép)
+~ Chữ や, ゆ, よ viết nhỏ thì đọc dính vào chữ trước thành một tiếng.
+きゃ|kya|き và や nhỏ, đọc liền "kya".|おきゃくさん|khách
+きゅ|kyu|き và ゆ nhỏ, đọc liền "kyu".|きゅうり|quả dưa chuột
+きょ|kyo|き và よ nhỏ, đọc liền "kyo".|きょう|hôm nay
+しゃ|sha|し và や nhỏ, đọc "sha".|しゃしん|bức ảnh
+しゅ|shu|し và ゆ nhỏ, đọc "shu".|しゅくだい|bài tập về nhà
+しょ|sho|し và よ nhỏ, đọc "sho".|じしょ|từ điển
+ちゃ|cha|ち và や nhỏ, đọc "cha".|おちゃ|trà
+ちゅ|chu|ち và ゆ nhỏ, đọc "chu".|ちゅうごく|Trung Quốc
+ちょ|cho|ち và よ nhỏ, đọc "cho".|ちょっと|một chút
+# Hiragana 13: じゃ りょ ひゃ (âm ghép tiếp)
+~ Cách ghép giống bài trước, chỉ đổi phụ âm đầu.
+にゃ|nya|に và や nhỏ, giống tiếng "nha".|にゃあ|meo (tiếng mèo)
+にゅ|nyu|に và ゆ nhỏ.|ぎゅうにゅう|sữa bò
+ひゃ|hya|ひ và や nhỏ.|ひゃく|một trăm
+びょ|byo|び và よ nhỏ.|びょういん|bệnh viện
+みょ|myo|み và よ nhỏ.|みょうじ|họ (tên)
+りゅ|ryu|り và ゆ nhỏ.|りゅうがくせい|du học sinh
+りょ|ryo|り và よ nhỏ.|りょこう|chuyến du lịch
+ぎょ|gyo|ぎ và よ nhỏ.|ぎょうざ|bánh gyoza
+じゃ|ja|じ và や nhỏ, đọc "ja".|じゃがいも|khoai tây
+じゅ|ju|じ và ゆ nhỏ, đọc "ju".|じゅぎょう|giờ học
+じょ|jo|じ và よ nhỏ, đọc "jo".|じょうず|giỏi
+# Katakana 1: ア イ ウ エ オ
+~ Katakana cùng cách đọc với Hiragana, dùng cho từ mượn nước ngoài, tên người, tên món. Dấu ー nghĩa là kéo dài âm trước.
+ア|a|Cùng âm với あ. Hình giống cái rìu.|アイス|kem
+イ|i|Cùng âm với い. Hình giống giá vẽ tranh.|イタリア|nước Ý
+ウ|u|Cùng âm với う. Có mái che và một nét dựng trên đầu.|ウイスキー|rượu whisky
+エ|e|Cùng âm với え. Hình giống thanh dầm chữ I.|エアコン|máy lạnh
+オ|o|Cùng âm với お. Giống chữ 才.|オレンジ|quả cam
+# Katakana 2: カ キ ク ケ コ
+~ カ và キ gần giống か và き, chỉ bỏ bớt nét cong.
+カ|ka|Giống か bỏ dấu chấm.|カメラ|máy ảnh
+キ|ki|Giống き bỏ nét cong bên dưới.|キロ|ki lô gam, ki lô mét
+ク|ku|Giống ケ nhưng không có nét ngang thò ra.|クラス|lớp học
+ケ|ke|Giống chữ K nghiêng.|ケーキ|bánh kem
+コ|ko|Hai góc vuông, hình giống cái hộp mở bên trái.|コーヒー|cà phê
+# Katakana 3: サ シ ス セ ソ
+~ シ và ソ dễ nhầm với ツ và ン. シ có hai chấm xếp dọc, nét dài hất từ dưới lên.
+サ|sa|Hình giống hàng rào có hai cọc.|サラダ|món salad
+シ|shi|Hai chấm xếp dọc, nét dài hất từ dưới lên.|シャツ|áo sơ mi
+ス|su|Hình giống cái móc áo.|スポーツ|thể thao
+セ|se|Gần giống せ nhưng ít nét hơn.|セーター|áo len
+ソ|so|Một chấm dựng đứng, nét dài kéo từ trên xuống.|ソース|nước sốt
+# Katakana 4: タ チ ツ テ ト
+~ ツ có hai chấm xếp ngang, nét dài kéo từ trên xuống. Khi viết nhỏ (ッ) thì ngắt hơi một nhịp.
+タ|ta|Giống ク có thêm một gạch bên trong.|タクシー|taxi
+チ|chi|Giống chữ 千 (một nghìn).|チーズ|phô mai
+ツ|tsu|Hai chấm xếp ngang, nét dài kéo từ trên xuống.|ツアー|chuyến tham quan
+テ|te|Hình giống cột điện thoại.|テレビ|ti vi
+ト|to|Hình giống cột có một cành bên phải.|トイレ|nhà vệ sinh
+# Katakana 5: ナ ニ ヌ ネ ノ
+~ ノ chỉ là một nét phẩy, dễ viết nhất bảng chữ.
+ナ|na|Hình giống con dao cắm nghiêng.|ナイフ|con dao
+ニ|ni|Hai nét ngang, giống số hai trong chữ Hán.|ニュース|tin tức
+ヌ|nu|Giống ス có thêm một nét cắt ngang.|ヌードル|mì
+ネ|ne|Hình giống cái giá treo có hai chân.|ネクタイ|cà vạt
+ノ|no|Một nét phẩy từ phải sang trái.|ノート|quyển vở
+# Katakana 6: ハ ヒ フ ヘ ホ
+~ ヘ giống hệt へ của Hiragana.
+ハ|ha|Hai nét xòe ra như chữ 八 (tám).|ハンカチ|khăn tay
+ヒ|hi|Hình giống người ngồi tựa lưng.|ヒーター|máy sưởi
+フ|fu|Một nét gấp, giống ワ bỏ nét đứng bên trái.|フランス|nước Pháp
+ヘ|he|Giống hệt へ.|ヘリコプター|trực thăng
+ホ|ho|Hình giống cây thánh giá có hai chấm hai bên.|ホテル|khách sạn
+# Katakana 7: マ ミ ム メ モ
+~ メ là hai nét chéo nhau, đừng nhầm với ナ hay ヌ.
+マ|ma|Giống ア nhưng nét dưới ngắn và chéo sang phải.|マスク|khẩu trang
+ミ|mi|Ba nét nghiêng song song.|ミルク|sữa
+ム|mu|Hình giống khuỷu tay gập lại.|ゲーム|trò chơi
+メ|me|Hai nét chéo nhau như dấu x.|メール|thư điện tử
+モ|mo|Giống も bỏ phần móc câu.|メモ|ghi chú
+# Katakana 8: ヤ ユ ヨ ワ ン
+~ ン có một chấm và nét dài hất từ dưới lên. ソ thì nét dài kéo từ trên xuống.
+ヤ|ya|Giống や bỏ một chấm.|タイヤ|lốp xe
+ユ|yu|Giống コ nhưng nét dưới thò dài ra.|ユーモア|khiếu hài hước
+ヨ|yo|Giống chữ E quay ngược.|ヨーロッパ|châu Âu
+ワ|wa|Giống ウ bỏ nét dựng trên đầu.|ワイン|rượu vang
+ン|n|Một chấm, nét dài hất từ dưới lên.|パン|bánh mì
+# Katakana 9: ラ リ ル レ ロ
+~ Từ mượn có chữ "l" hay "r" trong tiếng Anh đều viết bằng hàng này.
+ラ|ra|Giống フ có thêm nét ngang trên đầu.|ラーメン|mì ramen
+リ|ri|Gần giống り.|リモコン|điều khiển từ xa
+ル|ru|Hai chân, chân phải hất lên.|ルール|quy tắc
+レ|re|Một nét gấp giống dấu tích.|レストラン|nhà hàng
+ロ|ro|Hình vuông, giống cái miệng 口.|ロボット|người máy
+# Katakana 10: ガ ザ ダ バ パ
+~ Hai chấm và vòng tròn nhỏ dùng y như Hiragana.
+ガ|ga|カ thêm hai chấm.|ガム|kẹo cao su
+ギ|gi|キ thêm hai chấm.|ギター|đàn ghi ta
+グ|gu|ク thêm hai chấm.|グラス|ly thủy tinh
+ゴ|go|コ thêm hai chấm.|ゴルフ|môn golf
+ジ|ji|シ thêm hai chấm.|ジュース|nước ép
+ズ|zu|ス thêm hai chấm.|ズボン|quần
+ダ|da|タ thêm hai chấm.|ダンス|nhảy múa
+デ|de|テ thêm hai chấm.|デパート|trung tâm thương mại
+ド|do|ト thêm hai chấm.|ドア|cửa ra vào
+バ|ba|ハ thêm hai chấm.|バス|xe buýt
+ビ|bi|ヒ thêm hai chấm.|ビール|bia
+ボ|bo|ホ thêm hai chấm.|ボール|quả bóng
+パ|pa|ハ thêm vòng tròn.|パソコン|máy tính cá nhân
+ピ|pi|ヒ thêm vòng tròn.|ピアノ|đàn piano
+プ|pu|フ thêm vòng tròn.|プール|bể bơi
+ペ|pe|ヘ thêm vòng tròn.|ペン|bút bi
+ポ|po|ホ thêm vòng tròn.|ポスト|hòm thư
+# Katakana 11: シャ チェ ファ ティ (âm ghép)
+~ Từ mượn có nhiều âm tiếng Nhật không có sẵn, nên ghép chữ to với nguyên âm nhỏ.
+シャ|sha|シ và ヤ nhỏ.|シャワー|vòi sen
+ショ|sho|シ và ヨ nhỏ.|ショップ|cửa hàng
+チャ|cha|チ và ヤ nhỏ.|チャンス|cơ hội
+チェ|che|チ và エ nhỏ.|チェック|kiểm tra
+ジュ|ju|ジ và ユ nhỏ.|ジュース|nước ép
+ジェ|je|ジ và エ nhỏ.|ジェット|máy bay phản lực
+ファ|fa|フ và ア nhỏ, đọc "pha".|ファン|người hâm mộ
+フィ|fi|フ và イ nhỏ, đọc "phi".|フィルム|cuộn phim
+フォ|fo|フ và オ nhỏ, đọc "phô".|フォーク|cái nĩa
+ティ|ti|テ và イ nhỏ, đọc "ti".|パーティー|bữa tiệc
+ディ|di|デ và イ nhỏ, đọc "đi".|ディスク|đĩa
+ウェ|we|ウ và エ nhỏ, đọc "uê".|ウェブ|trang web

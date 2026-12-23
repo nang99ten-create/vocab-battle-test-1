@@ -12,3 +12,4 @@ Câu ví dụ trong trang Tự học (`public/hoc/`, `data/vi-du/`): một phầ
 Nét mẫu chữ Hán để tập viết và chấm chữ vẽ (`public/hoc/net-*.json`), đã nắn thẳng bằng `tools/xay-hoc/net.py`: chữ Nhật từ KanjiVG của Ulrich Apel (CC BY-SA 3.0), chữ Trung từ Make Me a Hanzi và hanzi-writer-data (phông Arphic PL KaitiM, Arphic Public License).
 Thứ tự bài từ dễ đến khó (`tools/xep-bai.py`): 7 cấp soạn tay trong `data/thu-tu/`, các cấp còn lại xếp theo độ hay gặp của từ (wordfreq của Robyn Speer, dữ liệu CC BY-SA 4.0) và cấp HSK bản cũ (complete-hsk-vocabulary, MIT).
 Câu giao tiếp (`data/giao-tiep/`) do game tự soạn. Phiên âm tiếng Anh theo IPA, một phần từ CMU Pronouncing Dictionary.
+Nét Hiragana, Katakana (`public/hoc/net-kana.json`): KanjiVG của Ulrich Apel (CC BY-SA 3.0). Bài học đọc (`data/nen-tang`) và hội thoại (`data/hoi-thoai`) do game tự soạn: sửa file .txt rồi chạy `python3 tools/xay-hoc/nen.py`.
