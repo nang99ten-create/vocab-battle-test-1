@@ -123,16 +123,16 @@
   }
   /* Dòng báo từ chưa học trong câu vượt cấp: chữ, cách đọc, nghĩa, bấm để nghe */
   function tuMoi(O, L) { if (!L.length) return; const p = el('p', 'tumoi'), D = TR.co('nghia-' + H.lang) || {}, I = TR.co('tim-' + H.lang) || {}; p.append(el('span', '', 'Câu nâng cao, có từ chưa học: ')); L.slice(0, 4).forEach((g, i) => { const w = (H.theoW.get(g) || []).map(m => H.W.get(m))[0], v = w ? [w.r, w.n] : I[g] ? [I[g][0][0], I[g][0][1]] : ((D[g] || '').split('~')[0].split('|')).slice(1), b = el('button', 'chu', g + (H.lang !== 'en' && v[0] && v[0] !== g ? ' (' + v[0] + ')' : '')); b.type = 'button'; b.lang = H.lang; b.onclick = () => nghe(w ? w.s : g, 0, 1); p.append(i ? '; ' : '', b, ' ' + (v[1] || '')); }); O.append(p); }
-  /* Đáp án sai lấy từ những từ đã học (kể cả từ của bài hôm nay), chưa đủ 3 thì mới lấy trong cả cấp */
+  /* Đáp án sai lấy từ những từ đã học và từ của bài hôm nay, chọn từ dễ nhầm nhất: cùng chủ đề, chung chữ Hán, đọc na ná, nghĩa gần. Chưa đủ 3 thì lấy trong cả cấp */
   function saiDaHoc(w, m) {
-    const s = lay(), A = [...new Set([...Object.keys(s.m), ...(s.kh ? s.kh.tu : []), ...(H.B.find(b => b.w.includes(m)) || { w: [] }).w])].filter(x => x !== m && H.W.has(x)).map(x => H.W.get(x)).filter(x => x.w !== w.w && x.r !== w.r && !window.TV.cungY(x.n, w.n)), chung = x => [...x.w].filter(c => w.w.includes(c)).length + (x.t === w.t ? .6 : 0), o = [];
-    for (const x of A.map(x => [chung(x) * .5 + Math.random() * 1.5, x]).sort((a, b) => b[0] - a[0]).map(x => x[1])) if (o.length < 3 && !o.some(y => y.w === x.w || window.TV.cungY(y.n, x.n))) o.push(x); return o.length === 3 ? o.map(x => ({ w: x.w, r: x.r, m: x.n })) : null;
+    const s = lay(), i = H.B.findIndex(b => b.w.includes(m)), A = new Set([...Object.keys(s.m), ...(s.kh ? s.kh.tu : []), ...(i < 0 ? [] : H.B.slice(Math.max(0, i - 1), i + 1).flatMap(b => b.w))].filter(x => x[0] === 't' && H.W.has(x)).map(x => x.slice(1))); if (A.size < 6) return null;
+    const o = H.K.saiTu(set, { w: w.w, m: w.n }, true, A); return o.length === 3 ? o : null;
   }
   function hoi(m, k, src, sua) {
     const q = { m, k, src }; if (sua) q.sua = 1;
     if (m[0] === 'c') { const c = H.C.get(m); if (k === 'x') { const w = manhCau(c); q.w = xao(w.map((x, i) => [x, i])); if (q.w.every((x, i) => x[1] === i)) q.w.reverse(); return q; } const i = H.c0.indexOf(m), S4 = []; for (const y of xao(H.c0.filter((_, j) => Math.abs(j - i) < 14)).concat(xao(H.c0))) { const z = H.C.get(y); if (S4.length < 3 && y !== m && !S4.some(a => a.n === z.n) && !window.TV.cungY(z.n, c.n)) S4.push({ w: z.w, r: '', n: z.n }); } q.o = xao([{ w: c.w, r: '', n: c.n, dung: 1 }, ...S4]); return q; }
     if (k === 'n' || k === 'l' || k === 'c' || k === 'k') { const w = H.W.get(m), S3 = (saiDaHoc(w, m) || H.K.saiTu(set, { w: w.w, m: w.n }, true)).map(x => ({ w: x.w, r: x.r === x.w ? '' : x.r, n: x.m })); q.o = xao([{ w: w.w, r: w.r, n: w.n, dung: 1 }, ...S3]); }
-    else if (k === 'm') { const g = H.G.get(m), u = Math.floor(Math.random() * g.c.length), c = g.c[u]; q.u = u; q.o = xao([{ n: c.d, dung: 1 }, ...H.K.saiNP(set, g, c).slice(0, 3).map(x => ({ n: x.d, cua: x.ten }))]); }
+    else if (k === 'm') { const g = H.G.get(m), u = Math.floor(Math.random() * g.c.length), c = g.c[u]; q.u = u; q.o = xao([{ n: c.d, dung: 1 }, ...H.K.saiNP(set, g, c, null, 1).slice(0, 3).map(x => ({ n: x.d, cua: x.ten }))]); }
     else if (k === 'v') vanDung(q, H.G.get(m)); return q;
   }
   const manh = t => t.replace(/[（(][^)）]*[)）]/g, '').split(/[・/／、,]/).map(x => x.replace(/^[〜～~\s…]+|[〜～~\s…]+$/g, '')).filter(x => x.length > 1 && !/[〜～~\s…]/.test(x));
@@ -304,5 +304,7 @@
   /* Đang ở trang chủ rảnh rỗi: tải sẵn bài của cấp độ đang học, bấm Tự học là có ngay */
   const taiSan = () => { if (navigator.connection && navigator.connection.saveData) return; const k = N.ngonHoc().map(l => N.hs.cap[l]).find(x => T.SOBAI[x]); if (k) moKho(k).catch(() => { }); }, ranh = f => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 4000 }) : setTimeout(f, 600));
   if (document.readyState === 'complete') ranh(taiSan); else addEventListener('load', () => ranh(taiSan));
-  window.__th = { hoSo, soBaiXong, demHoc, xoaHoc, hoiGop, saiDau, mo, lay, sk, ve, get p() { return p; }, get H() { return H; }, get set() { return set; }, moKho, batDau, khuyet, san, chuaBiet, tuMoi, docO, veLai: () => { if (view === 'nay' && H && !p && !document.body.classList.contains('danglam') && document.body.dataset.man === 'th') ve(); }, dangLam, chotBai, hop: f => hop(f), hoi: (m, k, K9) => { if (!K9 || K9 === H) return hoi(m, k, 'luyen'); const cu = H, cs = set; H = K9; set = K9.k; try { return hoi(m, k, 'luyen'); } finally { H = cu; set = cs; } }, kieuCo, cauTron, xao, hoiKL };
+  /* đấu trùm: đổi kho đang dùng mà không vẽ lại màn hình (kho phải tải xong bằng moKho) */
+  const dung = k => { if (nho[k]) { set = k; H = nho[k]; p = null; } return !!nho[k]; };
+  window.__th = { dung, hoSo, soBaiXong, demHoc, xoaHoc, hoiGop, saiDau, mo, lay, sk, ve, get p() { return p; }, get H() { return H; }, get set() { return set; }, moKho, batDau, khuyet, san, chuaBiet, tuMoi, docO, veLai: () => { if (view === 'nay' && H && !p && !document.body.classList.contains('danglam') && document.body.dataset.man === 'th') ve(); }, dangLam, chotBai, hop: f => hop(f), hoi: (m, k, K9) => { if (!K9 || K9 === H) return hoi(m, k, 'luyen'); const cu = H, cs = set; H = K9; set = K9.k; try { return hoi(m, k, 'luyen'); } finally { H = cu; set = cs; } }, kieuCo, cauTron, xao, hoiKL };
 })();

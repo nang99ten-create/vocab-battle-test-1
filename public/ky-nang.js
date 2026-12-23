@@ -273,5 +273,5 @@ window.KyNang = (function () {
         thanh(j, n, b.t); const [q, ok, ...sai] = b.h[j], O = el('div', 'thq'), t = el('h2', '', q); if (l === 'en') t.lang = 'en'; O.append(t); P.append(O); dapAn(O, xao([{ t: ok, dung: 1 }, ...sai.map(t => ({ t }))]), l === 'en' ? 'en' : 'vi', x => { if (x) d++; const r = el('div', 'hang'), t = nut('Tiếp', false, () => { j++; cau(); }, 'nut chinh'); r.append(t); P.append(r); if (dang(m2)) t.focus({ preventScroll: true }); }); }; cau();
     }
   }
-  return { oNoi, lan: () => lan, bao, man, thanh, dapAn, ketQua, luuDiem, tai, noi, chu, P, dang, ve, nhac, goiY, ro, nutRo, romaji, soNoi, dsBai, bai, hoiThoai, truyen, dsTruyen, doTrinh, deNen };
+  return { im, oNoi, lan: () => lan, bao, man, thanh, dapAn, ketQua, luuDiem, tai, noi, chu, P, dang, ve, nhac, goiY, ro, nutRo, romaji, soNoi, dsBai, bai, hoiThoai, truyen, dsTruyen, doTrinh, deNen };
 })();

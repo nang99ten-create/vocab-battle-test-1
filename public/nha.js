@@ -176,7 +176,7 @@
       [...B.children].forEach((b, i) => b.setAttribute('aria-pressed', !!L && L.includes(i)));
     }
     {
-      const K = $('#kieu'); K.textContent = ''; for (const [k, a] of KIEU) K.append(nut(a, c.kieu === k, () => (r.trum ? window.Trum.doiKieu(k, doi) : doi({ kieu: k })))); const g = KIEU.find(x => x[0] === c.kieu)[2]; $('#kieug').textContent = (ng !== 'zh' && ng !== 'ja' && c.kieu === 'type' ? 'Nghe rồi gõ lại từ tiếng Anh, sau đó chọn nghĩa' : ng === 'zh' ? g.replace('Kanji', 'chữ Hán').replace('tiếng Nhật', 'tiếng Trung') : g) + '.';
+      const K = $('#kieu'); K.textContent = ''; for (const [k, a] of KIEU) K.append(nut(a, c.kieu === k, () => doi({ kieu: k }))); const g = KIEU.find(x => x[0] === c.kieu)[2]; $('#kieug').textContent = (ng !== 'zh' && ng !== 'ja' && c.kieu === 'type' ? 'Nghe rồi gõ lại từ tiếng Anh, sau đó chọn nghĩa' : ng === 'zh' ? g.replace('Kanji', 'chữ Hán').replace('tiếng Nhật', 'tiếng Trung') : g) + '.';
       const ja = ng === 'ja', d = $('#doc'); $('#doct').textContent = ja ? 'Từ có Kanji' : 'Chữ Hán'; d.textContent = ''; d.append(nut(ja ? 'Kèm Hiragana' : 'Kèm pinyin', c.doc === 'both', () => doi({ doc: 'both' })), nut('Chỉ hiện chữ', c.doc !== 'both', () => doi({ doc: 'kanji' })));
     }
   }

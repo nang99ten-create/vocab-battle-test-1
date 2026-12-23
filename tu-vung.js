@@ -61,23 +61,24 @@ function kho(files) {                                // files: {'ja-n5.txt': t�
     const theo = {}; W.forEach((x, i) => them(theo, x.w, i)); return { W, nhom, chu, theo, cap };
   });
   /* 3 nghĩa sai cho 1 từ, giống dần theo trình độ. Không lấy: từ cùng nghĩa, nghĩa khác của chính chữ đó, từ đồng âm (nghe thì không phân biệt được) */
-  function saiTu(k, q, day) {                          // day: trả cả từ {w, r, m} thay vì chỉ nghĩa
-    const { W, nhom, chu, theo, cap } = bangTra(k), en = k[0] === 'e', d = bac(k), cung = theo[q.w] || [], X = W[cung.find(i => W[i].m === q.m)] || W[cung[0]]; if (!X) return []; const U = new Set(nhom[X.t]); for (const c of en ? [q.w.slice(0, 2).toLowerCase()] : X.h) for (const i of chu[c] || []) U.add(i); for (let j = 0; j < 120; j++) U.add(Math.floor(Math.random() * W.length));
+  function saiTu(k, q, day, loc) {                     // day: trả cả từ {w, r, m} thay vì chỉ nghĩa. loc: chỉ lấy trong các mã từ này (từ đã học), và chọn sát hơn
+    const { W, nhom, chu, theo, cap } = bangTra(k), en = k[0] === 'e', d = bac(k), cung = theo[q.w] || [], X = W[cung.find(i => W[i].m === q.m)] || W[cung[0]]; if (!X) return []; const U = new Set(nhom[X.t]); for (const c of en ? [q.w.slice(0, 2).toLowerCase()] : X.h) for (const i of chu[c] || []) U.add(i); if (loc) W.forEach((y, i) => { if (loc.has(y.ma)) U.add(i); }); else for (let j = 0; j < 120; j++) U.add(Math.floor(Math.random() * W.length));
     const dai = q.m.length, L = []; for (const i of U) {
-      const y = W[i]; if (y === X || y.w === q.w || y.r === X.r || cap.has(X.ma + y.ma) || cap.has(y.ma + X.ma)) continue; let h = 0; for (const c of X.h) if (y.h.has(c)) h++;
-      L.push([(y.t === X.t ? .8 : 0) + Math.min(2, h) * .7 + chungNhau(X.d, y.d) * 1.1 + chungNhau(X.v, y.v) * .9 + (X.ket && y.ket === X.ket ? .6 : 0) - Math.min(.6, Math.abs(y.m.length - dai) / 30) + Math.random() * (1.5 - 1.15 * d), y]);
+      const y = W[i]; if ((loc && !loc.has(y.ma)) || y === X || y.w === q.w || y.r === X.r || cap.has(X.ma + y.ma) || cap.has(y.ma + X.ma)) continue; let h = 0; for (const c of X.h) if (y.h.has(c)) h++;
+      L.push([(y.t === X.t ? .8 : 0) + Math.min(2, h) * .7 + chungNhau(X.d, y.d) * 1.1 + chungNhau(X.v, y.v) * .9 + (X.ket && y.ket === X.ket ? .6 : 0) - Math.min(.6, Math.abs(y.m.length - dai) / 30) + Math.random() * (loc ? .35 : 1.5 - 1.15 * d), y]);
     }
     L.sort((a, b) => b[0] - a[0]); const o = [], O = [], nghia = cung.map(i => W[i].m), hop = m => !nghia.some(x => ganTrung(m, x)) && !ganTrung(m, q.m) && !o.some(x => ganTrung(m, x));
-    const de = d < .15 ? 1 : 0;                                      // cấp đầu tiên: 2 đáp án gần giống, 1 đáp án khác hẳn cho dễ thở
+    const de = d < .15 && !loc ? 1 : 0;                                      // cấp đầu tiên: 2 đáp án gần giống, 1 đáp án khác hẳn cho dễ thở
     for (const [, y] of L) { if (o.length >= 3 - de) break; if (hop(y.m)) { o.push(y.m); O.push(y); } }
+    if (loc) return O;
     for (let j = 0; o.length < 3 && j < 400; j++) { const y = W[Math.floor(Math.random() * W.length)]; if (y.r !== X.r && hop(y.m)) { o.push(y.m); O.push(y); } }
     return day ? O : o;
   }
   const maBai = k => nhoLai('ma/' + k, () => lay(k).map(b => b.w.map(w => ma(w[0], w[2])).join('')));   // mã 4 ký tự của từng từ trong mỗi bài, để máy người chơi đếm từ đã thuộc
   const soCau = B => B.reduce((a, g) => a + g.c.length * 2, 0);
   // 3 cách dùng sai cho 1 cách dùng: ưu tiên ngữ pháp dễ nhầm (tên giống nhau, cùng bài, mô tả dài tương đương), không lấy cách dùng cùng ý
-  function saiNP(k, g, c, B) {
-    const all = np(k).flat(), G2 = bang2(g.ten), ung = all.map(h => [chungNhau(G2, bang2(h.ten)) * 1.2 + (B && B.includes(h) ? .5 : 0) - Math.min(.5, Math.abs(h.c[0].d.length - c.d.length) / 50) + Math.random() * (1.3 - .8 * bac(k)), h]).sort((a, b) => b[0] - a[0]).map(x => x[1]), sai = [];
+  function saiNP(k, g, c, B, kho) {                    // kho: chọn sát hơn
+    const all = np(k).flat(), G2 = bang2(g.ten), ung = all.map(h => [chungNhau(G2, bang2(h.ten)) * 1.2 + (B && B.includes(h) ? .5 : 0) - Math.min(.5, Math.abs(h.c[0].d.length - c.d.length) / 50) + Math.random() * (kho ? .35 : 1.3 - .8 * bac(k)), h]).sort((a, b) => b[0] - a[0]).map(x => x[1]), sai = [];
     for (const min of [.34, .5, 1.1]) for (const h of ung) { if (sai.length > 2) break; if (h === g || goc(h.ten) === goc(g.ten)) continue; const x = h.c[Math.floor(Math.random() * h.c.length)].d; if (sai.some(y => y.d === x || giong(x, y.d) >= .8) || (min < 1 && cungY(x, c.d)) || giong(x, c.d) >= min) continue; sai.push({ d: x, ten: h.ten }); }
     return sai;
   }
