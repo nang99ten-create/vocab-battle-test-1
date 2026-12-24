@@ -71,6 +71,24 @@ spoon	spuːn	cái thìa
 fork	fɔːrk	cái nĩa
 knife	naɪf	con dao
 bowl	boʊl	cái bát
+butter	ˈbʌtər	bơ
+pepper	ˈpepər	hạt tiêu
+flour	ˈflaʊər	bột mì
+bean	biːn	hạt đậu
+tasty	ˈteɪsti	ngon
+hamburger	ˈhæmbərɡər	bánh hăm bơ gơ
+steak	steɪk	bít tết
+delicious	dɪˈlɪʃəs	ngon
+picnic	ˈpɪkˌnɪk	dã ngoại
+snack	snæk	đồ ăn vặt
+chef	ʃef	bếp trưởng
+waiter	ˈweɪtər	bồi bàn nam
+waitress	ˈweɪtrəs	bồi bàn nữ
+apple	ˈæpəl	quả táo
+candy	ˈkændi	kẹo
+pasta	ˈpɑːstə	mì Ý
+bake	beɪk	nướng (lò)
+corn	kɔːn	ngô
 # Bài 3: Trong nhà
 kitchen	ˈkɪtʃən	nhà bếp
 bedroom	ˈbeˌdruːm	phòng ngủ
@@ -99,6 +117,14 @@ curtain	ˈkɜːrtən	rèm cửa
 shower	ˈʃaʊər	vòi sen
 pillow	ˈpɪloʊ	cái gối
 blanket	ˈblæŋkət	chăn
+bathroom	ˈbæˌθruːm	phòng tắm
+garbage	ˈɡɑːrbɪdʒ	rác
+trash	træʃ	đồ bỏ đi
+oven	ˈʌvən	lò nướng
+microwave	ˈmaɪkrəˌweɪv	lò vi sóng
+soap	soʊp	xà phòng
+basket	ˈbæskət	cái giỏ
+towel	ˈtaʊəl	khăn tắm
 # Bài 4: Quần áo và màu sắc
 shirt	ʃɜːrt	áo sơ mi
 shoe	ʃuː	chiếc giày
@@ -126,6 +152,17 @@ pants	pænts	quần dài
 shorts	ʃɔːrts	quần đùi
 socks	sɑːks	đôi tất
 jeans	dʒiːnz	quần bò
+necklace	ˈnekləs	dây chuyền
+wool	wʊl	len
+cotton	kɒtn	bông, vải bông
+raincoat	ˈreɪnˌkoʊt	áo mưa
+sweater	ˈswetər	áo len
+cloth	klɔːθ	vải
+sock	sɑːk	tất ngắn
+glove	ɡlʌv	găng tay
+scarf	skɑːrf	khăn quàng
+wallet	ˈwɔːlət	ví tiền
+jewelry	ˈdʒuːəlri	trang sức
 # Bài 5: Sức khỏe
 sick	sɪk	ốm
 ill	ɪl	đau ốm
@@ -160,6 +197,10 @@ dentist	ˈdentəst	nha sĩ
 pharmacy	ˈfɑːrməsi	hiệu thuốc
 toe	toʊ	ngón chân
 elbow	ˈelˌboʊ	khuỷu tay
+thumb	θʌm	ngón tay cái
+headache	ˈheˌdeɪk	đau đầu
+sleepy	ˈsliːpi	buồn ngủ
+asleep	əˈsliːp	đang ngủ
 # Bài 6: Thời tiết
 weather	ˈweðər	thời tiết
 wind	waɪnd	gió
@@ -187,6 +228,10 @@ sunny	ˈsʌni	có nắng
 rainy	ˈreɪni	có mưa
 autumn	ˈɔːtəm	mùa thu
 umbrella	əmˈbrelə	cái ô
+fog	fɑːɡ	sương mù
+snowy	ˈsnoʊi	có tuyết
+windy	ˈwɪndi	có gió
+sunshine	ˈsʌnˌʃaɪn	ánh nắng
 # Bài 7: Thiên nhiên
 river	ˈrɪvər	dòng sông
 lake	leɪk	hồ
@@ -221,6 +266,10 @@ elephant	ˈeləfənt	con voi
 sheep	ʃiːp	con cừu
 moon	muːn	mặt trăng
 zoo	zuː	sở thú
+whale	weɪl	cá voi
+mosquito	məˈskiːtoʊ	con muỗi
+pet	pet	thú cưng
+countryside	ˈkʌntriˌsaɪd	vùng quê
 # Bài 8: Đi lại
 ride	raɪd	cưỡi, đi xe
 driver	ˈdraɪvər	tài xế
@@ -248,6 +297,10 @@ bicycle	ˈbaɪsɪkəl	xe đạp
 motorcycle	ˈmoʊtərˌsaɪkəl	xe mô tô
 passport	ˈpæˌspɔːrt	hộ chiếu
 suitcase	ˈsuːtˌkeɪs	va li
+helicopter	ˈhelɪkɒptə(r)	máy bay trực thăng
+airplane	ˈerˌpleɪn	máy bay (chở khách)
+highway	ˈhaɪˌweɪ	đường cao tốc
+cab	kæb	xe taxi
 # Bài 9: Du lịch
 tour	tʊr	chuyến tham quan
 tourist	ˈtʊrəst	khách du lịch
@@ -268,6 +321,8 @@ tonight	təˈnaɪt	tối nay
 twice	twaɪs	hai lần
 famous	ˈfeɪməs	nổi tiếng
 museum	mjuːˈziːəm	bảo tàng
+luggage	ˈlʌɡədʒ	hành lý		PM9-
+vacation	veɪˈkeɪʃən	kỳ nghỉ phép
 # Bài 10: Chỉ đường và vị trí
 left	left	bên trái
 north	nɔːrθ	phía bắc
@@ -308,6 +363,9 @@ narrow	ˈneroʊ	hẹp
 supermarket	ˈsuːpərˌmɑːrkɪt	siêu thị
 bakery	ˈbeɪkəri	tiệm bánh mì
 cinema	ˈsɪnəmə	rạp chiếu phim
+mall	mɔːl	trung tâm mua sắm
+downtown	ˈdaʊnˈtaʊn	trung tâm thành phố
+policeman	pəˈliːsmən	cảnh sát nam
 # Bài 12: Mua sắm
 gift	ɡɪft	món quà
 collect	kəˈlekt	thu thập
@@ -413,6 +471,13 @@ outline	ˈaʊtˌlaɪn	dàn ý
 homework	ˈhoʊmˌwɜːrk	bài tập về nhà
 exam	ɪɡˈzæm	kỳ thi
 dictionary	ˈdɪkʃəˌneri	từ điển
+geography	dʒiˈɑːɡrəfi	địa lý
+biology	baɪˈɑːlədʒi	sinh học
+textbook	ˈtekstˌbʊk	sách giáo khoa
+semester	səˈmestər	học kỳ
+classroom	ˈklɑːsruːm	lớp học
+classmate	ˈklæˌsmeɪt	bạn cùng lớp
+beginner	bɪˈɡɪnər	người mới bắt đầu
 # Bài 17: Viết và đọc
 writer	ˈraɪtər	nhà văn
 novel	ˈnɑːvəl	tiểu thuyết
@@ -432,6 +497,8 @@ definition	ˌdefəˈnɪʃən	định nghĩa
 explanation	ˌekspləˈneɪʃən	lời giải thích
 extra	ˈekstrə	thêm, bổ sung
 update	əpˈdeɪt	bản cập nhật
+diary	ˈdaɪəri	nhật ký
+poster	ˈpoʊstər	áp phích
 # Bài 18: Trò chuyện
 advice	ædˈvaɪs	lời khuyên
 advise	ædˈvaɪz	khuyên
@@ -506,6 +573,9 @@ baseball	ˈbeɪsˈbɔːl	bóng chày
 guitar	ɡɪˈtɑːr	đàn ghi ta
 piano	piˈænoʊ	đàn piano
 singer	ˈsɪŋər	ca sĩ
+balloon	bəˈluːn	bóng bay, khinh khí cầu
+drum	drʌm	cái trống
+hobby	ˈhɑːbi	sở thích
 # Bài 21: Thể thao
 ball	bɔːl	quả bóng
 football	ˈfʊtˌbɔːl	bóng đá
@@ -524,6 +594,7 @@ celebrate	ˈseləˌbreɪt	ăn mừng
 bet	bet	đặt cược
 row	roʊ	hàng, dãy
 speed	spiːd	tốc độ
+volleyball	ˈvɑːliˌbɔːl	bóng chuyền
 # Bài 22: Số lượng
 count	kaʊnt	đếm
 dozen	ˈdʌzən	một tá
@@ -548,6 +619,11 @@ capacity	kəˈpæsəti	sức chứa, năng lực
 billion	ˈbɪljən	tỉ (1.000.000.000)
 fourth	fɔːrθ	thứ tư (số thứ tự)
 fifth	fɪθ	thứ năm (số thứ tự)
+gram	ɡræm	gam
+liter	ˈliːtər	lít
+kilogram	ˈkɪləˌɡræm	ki lô gam
+centimeter	ˈsentəˌmiːtər	xăng ti mét
+kilometer	kəˈlɑːmətər	ki lô mét
 # Bài 23: Hình dạng và kích thước
 circle	ˈsɜːrkəl	hình tròn
 square	skwer	hình vuông, quảng trường
@@ -615,6 +691,8 @@ website	ˈwebˌsaɪt	trang web
 laptop	ˈlæpˌtɑːp	máy tính xách tay
 keyboard	ˈkiːˌbɔːrd	bàn phím
 printer	ˈprɪntər	máy in
+smartphone	ˈsmɑːrtˌfoʊn	điện thoại thông minh
+elevator	ˈeləˌveɪtər	thang máy
 # Bài 26: Khoa học
 scientist	ˈsaɪəntɪst	nhà khoa học
 scientific	ˌsaɪənˈtɪfɪk	thuộc khoa học
@@ -769,6 +847,13 @@ valuable	ˈvæljəbəl	có giá trị
 effective	ɪˈfektɪv	hiệu quả
 efficient	ɪˈfɪʃənt	hiệu suất cao
 powerful	ˈpaʊərfəl	mạnh mẽ
+brave	breɪv	dũng cảm
+intelligent	ɪnˈtelɪdʒənt	thông minh, có trí tuệ
+careless	ˈkerləs	bất cẩn
+polite	pəˈlaɪt	lịch sự
+clever	ˈklevə(r)	thông minh
+noisy	ˈnɔɪzi	ầm ĩ
+unfair	ˌʌnˈfeə(r)	không công bằng
 # Bài 34: Tin tức
 announce	əˈnaʊns	thông báo
 crime	kraɪm	tội phạm
@@ -861,6 +946,9 @@ bored	bɔːrd	chán, buồn chán
 lonely	ˈloʊnli	cô đơn
 lazy	ˈleɪzi	lười biếng
 thirsty	ˈθɜːrsti	khát
+uncomfortable	ənˈkʌmfərtəbəl	không thoải mái
+unhappy	ənˈhæpi	không vui
+cheer	tʃɪr	cổ vũ
 # Bài 45: Tiền bạc và mua bán
 purchase	ˈpɜːrtʃəs	mua, món hàng mua		5_vh
 revenue	ˈrevəˌnuː	doanh thu

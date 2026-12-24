@@ -116,3 +116,109 @@
 @Thời gian
 <midnight
 <noon
+
+@Bữa ăn
+<butter
+<pepper
+<flour
+<bean
+<tasty
+<hamburger
+<steak
+<delicious
+<picnic
+<snack
+<chef
+<waiter
+<waitress
+<apple
+<candy
+<pasta
+<bake
+<corn
+@Trong nhà
+<bathroom
+<garbage
+<trash
+<oven
+<microwave
+<soap
+<basket
+<towel
+@Quần áo và màu sắc
+<necklace
+<wool
+<cotton
+<raincoat
+<sweater
+<cloth
+<sock
+<glove
+<scarf
+<wallet
+<jewelry
+@Sức khỏe
+<thumb
+<headache
+<sleepy
+<asleep
+@Thời tiết
+<fog
+<snowy
+<windy
+<sunshine
+@Thiên nhiên
+<whale
+<mosquito
+<pet
+<countryside
+@Đi lại
+<helicopter
+<airplane
+<highway
+<cab
+@Du lịch
+<luggage
+<vacation
+@Trường học
+<geography
+<biology
+<textbook
+<semester
+<classroom
+<classmate
+<beginner
+@Viết và đọc
+<diary
+<poster
+@Cảm xúc
+<uncomfortable
+<unhappy
+<cheer
+@Giải trí
+<balloon
+<drum
+<hobby
+@Thể thao
+<volleyball
+@Số lượng
+<gram
+<liter
+<kilogram
+<centimeter
+<kilometer
+@Công nghệ
+<smartphone
+<elevator
+@Tính chất
+<brave
+<intelligent
+<careless
+<polite
+<clever
+<noisy
+<unfair
+@Khu phố và đất nước
+<mall
+<downtown
+<policeman

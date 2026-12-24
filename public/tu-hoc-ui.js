@@ -205,7 +205,7 @@
   }
   const dungOn = (ds, src) => { const s = lay(); return ds.filter(m => H.W.has(m) || H.G.has(m) || H.C.has(m)).map(m => hoi(m, T.kyNang(s, m, kieuCo(m)), src)); };
   function batDau(loai) {
-    const s = lay(), t = T.tienDo(s), han = T.denHan(s, phut()).slice(0, 40); let Q = [];
+    const s = lay(), t = T.tienDo(s), han = T.denHan(s, phut()).filter(m => H.W.has(m) || H.G.has(m) || H.C.has(m)).slice(0, 40); let Q = [];
     if (loai === 'on' || loai === 'het') Q = dungOn(han, 'on'); if (loai === 'cu' || loai === 'het' || loai === 'moi') Q.push(...dungMoi(t.cu)); if (loai === 'het' || loai === 'moi') Q.push(...dungMoi(t.con)); if (loai === 't' || loai === 'g' || loai === 'c') Q = dungMoi(t.con.filter(k => k[0] === loai)); if (loai && loai.kn) Q = loai.ds.map(m => hoi(m, loai.kn, 'luyen')); if (loai === 'luyen') Q = dungOn(xao(Object.keys(s.m)).sort((a, b) => s.m[a][0] - s.m[b][0]).slice(0, 15), 'luyen'); if (Array.isArray(loai)) Q = dungOn(loai, 'luyen');
     if (!Q.length) return ve('nay'); p = { q: Q, i: 0, d: 0, n: 0, d0: T.ngayVN(phut()), tu0: Object.keys(s.m).length, t0: Date.now(), loai: typeof loai === 'object' ? 'luyen' : loai }; cau();
   }

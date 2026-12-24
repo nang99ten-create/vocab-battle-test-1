@@ -16,3 +16,171 @@
 +carpool||đi chung xe|We carpool to work to save money.|Chúng tôi đi chung xe đi làm để tiết kiệm.
 @Khoa học và công nghệ
 +workstation||chỗ làm việc, máy trạm|Each employee has a workstation.|Mỗi nhân viên có một chỗ làm việc.
+
+@Nghệ thuật và giải trí
+<violin
+<painter
+<statue
+<jazz
+@Tính cách và con người
+<energetic
+<impatient
+<hardworking
+<peaceful
+<tidy
+@Mức độ và cách thức
+<fortunately
+<sadly
+<loudly
+<someday
+@Thiên nhiên và thời tiết
+<tropical
+<scenery
+<chilly
+<seaside
+<icy
+<spill
+<earthquake
+@Nhà cửa và đồ dùng
+<heater
+<hallway
+<decoration
+<rug
+<brick
+<cushion
+<broom
+<bookcase
+<tablecloth
+<cage
+<indoor
+<outdoor
+<garage
+<bench
+<drawer
+<closet
+<fountain
+<cleaner
+<basement
+<balcony
+<vase
+<tray
+<locker
+<laundry
+<upstairs
+<downstairs
+@Khoa học và công nghệ
+<physics
+<headphone
+<battery
+<folder
+<cellphone
+<calculator
+<microscope
+<robot
+<rocket
+@Tính chất và trạng thái
+<neat
+<unpleasant
+<unused
+@Cảm xúc
+<clap
+<dislike
+@Suy nghĩ và ý kiến
+<puzzle
+<memorize
+@Ăn uống
+<grill
+<seafood
+<barbecue
+<popcorn
+<cheeseburger
+<donut
+<pastry
+<cookbook
+<homemade
+<vanilla
+<tuna
+<gum
+<dessert
+<flavor
+<recipe
+<grocery
+<bitter
+<tobacco
+<pie
+<jam
+<pan
+@Quần áo và ngoại hình
+<skate
+<diamond
+<comb
+<pin
+<helmet
+<sticker
+<wristwatch
+<backpack
+<ink
+<collar
+<sleeve
+<costume
+<clip
+<purse
+@*
+<skateboard
+<wheelchair
+<escalator
+<ladder
+<calendar
+<weekday
+<anniversary
+<hike
+<lunchtime
+<lifetime
+<yearly
+@Hành động và thao tác
+<unplug
+<fasten
+@Trường học và học tập
+<workbook
+<worksheet
+<librarian
+@Giao tiếp và ngôn ngữ
+<pronounce
+<farewell
+<postcard
+@Cơ thể và sức khỏe
+<checkup
+<yoga
+<clinic
+<pill
+<vitamin
+<painful
+@Con người và gia đình
+<plumber
+<coworker
+<photographer
+<foreigner
+<spy
+<celebrity
+<landlord
+<gardener
+<carpenter
+<firefighter
+<businessman
+<actress
+@Tiền bạc và mua bán
+<bookstore
+<shopper
+@Thể thao và thi đấu
+<gym
+<stadium
+@Động vật và cây cối
+<poison
+<wildlife
+<lawn
+<harvest
+@Xã hội và văn hóa
+<parade
+@Từ khác
+<runner
+<jog

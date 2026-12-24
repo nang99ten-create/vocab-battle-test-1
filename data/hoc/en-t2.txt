@@ -72,9 +72,27 @@ spoon	spuːn	cái thìa
 fork	fɔːrk	cái nĩa
 knife	naɪf	con dao
 bowl	boʊl	cái bát
+butter	ˈbʌtər	bơ
+pepper	ˈpepər	hạt tiêu
+flour	ˈflaʊər	bột mì
+# Chương 1: Thói quen (4)
+bean	biːn	hạt đậu
+tasty	ˈteɪsti	ngon
+hamburger	ˈhæmbərɡər	bánh hăm bơ gơ
+steak	steɪk	bít tết
+delicious	dɪˈlɪʃəs	ngon
+picnic	ˈpɪkˌnɪk	dã ngoại
+snack	snæk	đồ ăn vặt
+chef	ʃef	bếp trưởng
+waiter	ˈweɪtər	bồi bàn nam
+waitress	ˈweɪtrəs	bồi bàn nữ
+apple	ˈæpəl	quả táo
+candy	ˈkændi	kẹo
+pasta	ˈpɑːstə	mì Ý
+bake	beɪk	nướng (lò)
+corn	kɔːn	ngô
 kitchen	ˈkɪtʃən	nhà bếp
 bedroom	ˈbeˌdruːm	phòng ngủ
-# Chương 1: Thói quen (4)
 hall	hɔːl	hội trường
 yard	jɑːrd	cái sân
 chair	tʃer	cái ghế
@@ -83,6 +101,7 @@ bag	bæɡ	cái túi
 tape	teɪp	băng dính
 wash	wɑːʃ	giặt
 cheap	tʃiːp	rẻ
+# Chương 1: Thói quen (5)
 expensive	ɪkˈspensɪv	đắt
 tool	tuːl	công cụ
 hole	hoʊl	cái lỗ
@@ -100,6 +119,14 @@ curtain	ˈkɜːrtən	rèm cửa
 shower	ˈʃaʊər	vòi sen
 pillow	ˈpɪloʊ	cái gối
 blanket	ˈblæŋkət	chăn
+bathroom	ˈbæˌθruːm	phòng tắm
+garbage	ˈɡɑːrbɪdʒ	rác
+trash	træʃ	đồ bỏ đi
+oven	ˈʌvən	lò nướng
+microwave	ˈmaɪkrəˌweɪv	lò vi sóng
+soap	soʊp	xà phòng
+basket	ˈbæskət	cái giỏ
+towel	ˈtaʊəl	khăn tắm
 # Chương 2: So sánh (1)
 shirt	ʃɜːrt	áo sơ mi
 shoe	ʃuː	chiếc giày
@@ -122,17 +149,29 @@ weak	wiːk	yếu
 thin	θɪn	gầy, mỏng		h6Vt
 thick	θɪk	dày
 soft	sɑːft	mềm
+# Chương 2: So sánh (2)
 purple	ˈpərpəl	màu tím
 pants	pænts	quần dài
-# Chương 2: So sánh (2)
 shorts	ʃɔːrts	quần đùi
 socks	sɑːks	đôi tất
 jeans	dʒiːnz	quần bò
+necklace	ˈnekləs	dây chuyền
+wool	wʊl	len
+cotton	kɒtn	bông, vải bông
+raincoat	ˈreɪnˌkoʊt	áo mưa
+sweater	ˈswetər	áo len
+cloth	klɔːθ	vải
+sock	sɑːk	tất ngắn
+glove	ɡlʌv	găng tay
+scarf	skɑːrf	khăn quàng
+wallet	ˈwɔːlət	ví tiền
+jewelry	ˈdʒuːəlri	trang sức
 circle	ˈsɜːrkəl	hình tròn
 square	skwer	hình vuông, quảng trường
 column	ˈkɑːləm	cột
 row	roʊ	hàng, dãy
 index	ˈɪndeks	chỉ số, mục lục
+# Chương 2: So sánh (3)
 peak	piːk	đỉnh cao
 tall	tɔːl	cao (người)
 broad	brɔːd	rộng rãi
@@ -148,13 +187,13 @@ bright	braɪt	sáng
 sharp	ʃɑːrp	sắc bén
 tough	tʌf	khó khăn, cứng rắn
 count	kaʊnt	đếm
-# Chương 2: So sánh (3)
 dozen	ˈdʌzən	một tá
 extra	ˈekstrə	thêm, bổ sung
 additional	əˈdɪʃənəl	bổ sung thêm
 double	ˈdʌbəl	nhân đôi
 multiple	ˈmʌltəpəl	nhiều, bội số
 plus	plʌs	cộng, thêm vào
+# Chương 2: So sánh (4)
 minimum	ˈmɪnəməm	tối thiểu
 maximum	ˈmæksəməm	tối đa
 percentage	pərˈsentədʒ	tỷ lệ phần trăm
@@ -172,6 +211,11 @@ capacity	kəˈpæsəti	sức chứa, năng lực
 billion	ˈbɪljən	tỉ (1.000.000.000)
 fourth	fɔːrθ	thứ tư (số thứ tự)
 fifth	fɪθ	thứ năm (số thứ tự)
+gram	ɡræm	gam
+liter	ˈliːtər	lít
+kilogram	ˈkɪləˌɡræm	ki lô gam
+centimeter	ˈsentəˌmiːtər	xăng ti mét
+kilometer	kəˈlɑːmətər	ki lô mét
 # Chương 3: Rủ nhau, trước và sau (1)
 video	ˈvɪdioʊ	đoạn phim
 camera	ˈkæmərə	máy ảnh
@@ -196,12 +240,15 @@ cast	kæst	dàn diễn viên, ném
 audience	ˈɑːdiəns	khán giả
 toy	tɔɪ	đồ chơi
 soccer	ˈsɑːkər	bóng đá
+# Chương 3: Rủ nhau, trước và sau (2)
 basketball	ˈbæskətˌbɔːl	bóng rổ
 baseball	ˈbeɪsˈbɔːl	bóng chày
-# Chương 3: Rủ nhau, trước và sau (2)
 guitar	ɡɪˈtɑːr	đàn ghi ta
 piano	piˈænoʊ	đàn piano
 singer	ˈsɪŋər	ca sĩ
+balloon	bəˈluːn	bóng bay, khinh khí cầu
+drum	drʌm	cái trống
+hobby	ˈhɑːbi	sở thích
 ball	bɔːl	quả bóng
 football	ˈfʊtˌbɔːl	bóng đá
 tennis	ˈtenəs	quần vợt
@@ -217,7 +264,9 @@ winner	ˈwɪnər	người chiến thắng
 award	əˈwɔːrd	giải thưởng		MLtj
 celebrate	ˈseləˌbreɪt	ăn mừng
 bet	bet	đặt cược
+# Chương 3: Rủ nhau, trước và sau (3)
 speed	spiːd	tốc độ
+volleyball	ˈvɑːliˌbɔːl	bóng chuyền
 weather	ˈweðər	thời tiết
 wind	waɪnd	gió
 warm	wɔːrm	ấm
@@ -225,7 +274,6 @@ cool	kuːl	mát mẻ
 dry	draɪ	khô
 heat	hiːt	sức nóng
 rain	reɪn	mưa
-# Chương 3: Rủ nhau, trước và sau (3)
 snow	snoʊ	tuyết
 storm	stɔːrm	cơn bão
 ice	aɪs	nước đá
@@ -240,11 +288,16 @@ spring	sprɪŋ	mùa xuân
 freeze	friːz	đóng băng
 blow	bloʊ	thổi
 cloud	klaʊd	đám mây
+# Chương 3: Rủ nhau, trước và sau (4)
 cloudy	ˈklaʊdi	nhiều mây
 sunny	ˈsʌni	có nắng
 rainy	ˈreɪni	có mưa
 autumn	ˈɔːtəm	mùa thu
 umbrella	əmˈbrelə	cái ô
+fog	fɑːɡ	sương mù
+snowy	ˈsnoʊi	có tuyết
+windy	ˈwɪndi	có gió
+sunshine	ˈsʌnˌʃaɪn	ánh nắng
 river	ˈrɪvər	dòng sông
 lake	leɪk	hồ
 hill	hɪl	ngọn đồi
@@ -252,7 +305,6 @@ mountain	ˈmaʊntən	ngọn núi
 forest	ˈfɔːrəst	khu rừng
 island	ˈaɪlənd	hòn đảo
 beach	biːtʃ	bãi biển
-# Chương 3: Rủ nhau, trước và sau (4)
 coast	koʊst	bờ biển
 stone	stoʊn	hòn đá
 earth	ɜːrθ	trái đất
@@ -260,6 +312,7 @@ farm	fɑːrm	trang trại
 farmer	ˈfɑːrmər	nông dân
 flower	ˈflaʊər	bông hoa
 root	ruːt	rễ cây
+# Chương 3: Rủ nhau, trước và sau (5)
 seed	siːd	hạt giống
 bird	bɜːrd	con chim
 horse	hɔːrs	con ngựa
@@ -279,6 +332,10 @@ elephant	ˈeləfənt	con voi
 sheep	ʃiːp	con cừu
 moon	muːn	mặt trăng
 zoo	zuː	sở thú
+whale	weɪl	cá voi
+mosquito	məˈskiːtoʊ	con muỗi
+pet	pet	thú cưng
+countryside	ˈkʌntriˌsaɪd	vùng quê
 # Chương 4: Vì mục đích gì (1)
 gift	ɡɪft	món quà
 collect	kəˈlekt	thu thập
@@ -300,9 +357,9 @@ sheet	ʃiːt	tờ, tấm
 flat	flæt	bằng phẳng
 payment	ˈpeɪmənt	khoản thanh toán
 fee	fiː	học phí, lệ phí
-# Chương 4: Vì mục đích gì (2)
 rent	rent	tiền thuê
 salary	ˈsæləri	lương
+# Chương 4: Vì mục đích gì (2)
 wage	weɪdʒ	tiền công
 borrow	ˈbɑːˌroʊ	vay
 debt	det	món nợ
@@ -321,11 +378,11 @@ reserve	rɪˈzɜːrv	đặt trước
 net	net	lưới
 lesson	ˈlesən	bài học
 library	ˈlaɪbreˌriː	thư viện
-# Chương 4: Vì mục đích gì (3)
 grade	ɡreɪd	điểm số, lớp
 graduate	ˈɡrædʒəwət	tốt nghiệp
 principal	ˈprɪnsəpəl	chính, hiệu trưởng
 professor	prəˈfesər	giáo sư
+# Chương 4: Vì mục đích gì (3)
 academic	ˌækəˈdemɪk	thuộc học thuật
 educational	ˌedʒəˈkeɪʃənəl	thuộc giáo dục
 educate	ˈedʒəˌkeɪt	giáo dục, dạy dỗ
@@ -342,6 +399,13 @@ outline	ˈaʊtˌlaɪn	dàn ý
 homework	ˈhoʊmˌwɜːrk	bài tập về nhà
 exam	ɪɡˈzæm	kỳ thi
 dictionary	ˈdɪkʃəˌneri	từ điển
+geography	dʒiˈɑːɡrəfi	địa lý
+biology	baɪˈɑːlədʒi	sinh học
+textbook	ˈtekstˌbʊk	sách giáo khoa
+semester	səˈmestər	học kỳ
+classroom	ˈklɑːsruːm	lớp học
+classmate	ˈklæˌsmeɪt	bạn cùng lớp
+beginner	bɪˈɡɪnər	người mới bắt đầu
 # Chương 5: Bắt buộc và khả năng (1)
 sick	sɪk	ốm
 ill	ɪl	đau ốm
@@ -366,9 +430,9 @@ healthy	ˈhelθi	khỏe mạnh
 illness	ˈɪlnəs	bệnh tật
 injury	ˈɪndʒəri	chấn thương
 emergency	ɪˈmɜːrdʒənsi	tình huống khẩn cấp
-# Chương 5: Bắt buộc và khả năng (2)
 alive	əˈlaɪv	còn sống
 safe	seɪf	an toàn
+# Chương 5: Bắt buộc và khả năng (2)
 knee	niː	đầu gối
 stomach	ˈstʌmək	dạ dày
 tooth	tuːθ	răng
@@ -377,6 +441,10 @@ dentist	ˈdentəst	nha sĩ
 pharmacy	ˈfɑːrməsi	hiệu thuốc
 toe	toʊ	ngón chân
 elbow	ˈelˌboʊ	khuỷu tay
+thumb	θʌm	ngón tay cái
+headache	ˈheˌdeɪk	đau đầu
+sleepy	ˈsliːpi	buồn ngủ
+asleep	əˈsliːp	đang ngủ
 boss	bɑːs	sếp
 secretary	ˈsekrəˌteri	thư ký
 senior	ˈsiːnjər	cấp cao, lớn tuổi
@@ -415,6 +483,8 @@ description	dɪˈskrɪpʃən	bản mô tả
 definition	ˌdefəˈnɪʃən	định nghĩa
 explanation	ˌekspləˈneɪʃən	lời giải thích
 update	əpˈdeɪt	bản cập nhật
+diary	ˈdaɪəri	nhật ký
+poster	ˈpoʊstər	áp phích
 # Chương 6: Trải nghiệm (1)
 ride	raɪd	cưỡi, đi xe
 driver	ˈdraɪvər	tài xế
@@ -436,13 +506,17 @@ escape	ɪˈskeɪp	thoát khỏi
 rush	rʌʃ	lao đi
 path	pæθ	lối đi
 bridge	brɪdʒ	cây cầu
-# Chương 6: Trải nghiệm (2)
 subway	ˈsʌbˌweɪ	tàu điện ngầm
 truck	trʌk	xe tải
 bicycle	ˈbaɪsɪkəl	xe đạp
+# Chương 6: Trải nghiệm (2)
 motorcycle	ˈmoʊtərˌsaɪkəl	xe mô tô
 passport	ˈpæˌspɔːrt	hộ chiếu
 suitcase	ˈsuːtˌkeɪs	va li
+helicopter	ˈhelɪkɒptə(r)	máy bay trực thăng
+airplane	ˈerˌpleɪn	máy bay (chở khách)
+highway	ˈhaɪˌweɪ	đường cao tốc
+cab	kæb	xe taxi
 tour	tʊr	chuyến tham quan
 tourist	ˈtʊrəst	khách du lịch
 journey	ˈdʒɜːrni	hành trình
@@ -453,6 +527,7 @@ map	mæp	bản đồ
 abroad	əˈbrɔːd	ở nước ngoài
 camp	kæmp	trại
 swim	swɪm	bơi
+luggage	ˈlʌɡədʒ	hành lý		PM9-
 accommodation	əˌkɑːməˈdeɪʃən	chỗ ở
 pilot	ˈpaɪlət	phi công
 aircraft	ˈerˌkræft	máy bay
@@ -463,6 +538,7 @@ tonight	təˈnaɪt	tối nay
 twice	twaɪs	hai lần
 famous	ˈfeɪməs	nổi tiếng
 museum	mjuːˈziːəm	bảo tàng
+vacation	veɪˈkeɪʃən	kỳ nghỉ phép
 left	left	bên trái
 north	nɔːrθ	phía bắc
 south	saʊθ	phía nam
@@ -480,8 +556,8 @@ opposite	ˈɑːpəzət	đối diện
 upper	ˈʌpər	phía trên
 somewhere	ˈsʌmˌwer	ở đâu đó
 anywhere	ˈeniˌwer	bất cứ đâu
-# Chương 6: Trải nghiệm (4)
 elsewhere	ˈelˌswer	nơi khác
+# Chương 6: Trải nghiệm (4)
 route	ruːt	tuyến đường
 locate	ˈloʊˌkeɪt	định vị, đặt ở
 neighborhood	ˈneɪbərˌhʊd	khu phố
@@ -502,6 +578,9 @@ narrow	ˈneroʊ	hẹp
 supermarket	ˈsuːpərˌmɑːrkɪt	siêu thị
 bakery	ˈbeɪkəri	tiệm bánh mì
 cinema	ˈsɪnəmə	rạp chiếu phim
+mall	mɔːl	trung tâm mua sắm
+downtown	ˈdaʊnˈtaʊn	trung tâm thành phố
+policeman	pəˈliːsmən	cảnh sát nam
 # Chương 7: Nếu thì (1)
 suggestion	səˈdʒestʃən	lời gợi ý
 recommend	ˌrekəˈmend	khuyên dùng
@@ -601,10 +680,10 @@ emphasize	ˈemfəˌsaɪz	nhấn mạnh
 illustrate	ˈɪləˌstreɪt	minh họa
 glad	ɡlæd	vui mừng
 sad	sæd	buồn
-# Chương 8: Lựa chọn (2)
 afraid	əˈfreɪd	sợ
 angry	ˈæŋɡri	tức giận
 funny	ˈfʌni	buồn cười
+# Chương 8: Lựa chọn (2)
 wonderful	ˈwʌndərfəl	kỳ diệu
 excite	ɪkˈsaɪt	làm phấn khích
 cry	kraɪ	khóc
@@ -624,11 +703,14 @@ calm	kɑːm	bình tĩnh
 emotion	ɪˈmoʊʃən	cảm xúc
 emotional	ɪˈmoʊʃənəl	thuộc cảm xúc
 tired	taɪərd	mệt
-# Chương 8: Lựa chọn (3)
 bored	bɔːrd	chán, buồn chán
 lonely	ˈloʊnli	cô đơn
 lazy	ˈleɪzi	lười biếng
 thirsty	ˈθɜːrsti	khát
+uncomfortable	ənˈkʌmfərtəbəl	không thoải mái
+unhappy	ənˈhæpi	không vui
+cheer	tʃɪr	cổ vũ
+# Chương 8: Lựa chọn (3)
 excellent	ˈeksələnt	xuất sắc
 perfect	pərˈfekt	hoàn hảo
 ordinary	ˈɔːrdəˌneri	bình thường
@@ -648,6 +730,13 @@ valuable	ˈvæljəbəl	có giá trị
 effective	ɪˈfektɪv	hiệu quả
 efficient	ɪˈfɪʃənt	hiệu suất cao
 powerful	ˈpaʊərfəl	mạnh mẽ
+brave	breɪv	dũng cảm
+intelligent	ɪnˈtelɪdʒənt	thông minh, có trí tuệ
+careless	ˈkerləs	bất cẩn
+polite	pəˈlaɪt	lịch sự
+clever	ˈklevə(r)	thông minh
+noisy	ˈnɔɪzi	ầm ĩ
+unfair	ˌʌnˈfeə(r)	không công bằng
 # Chương 9: Người mà, vật mà (1)
 corporate	ˈkɔːrpərət	thuộc công ty
 corporation	ˌkɔːrpərˈeɪʃən	tập đoàn
@@ -670,8 +759,8 @@ temporary	ˈtempərˌeri	tạm thời
 retire	rɪˈtaɪr	nghỉ hưu (động từ)
 unemployment	ˌʌnɪmˈplɔɪmənt	tình trạng thất nghiệp
 software	ˈsɔːfˌtwer	phần mềm
-# Chương 9: Người mà, vật mà (2)
 electronic	ˌɪˌlekˈtrɑːnɪk	điện tử
+# Chương 9: Người mà, vật mà (2)
 online	ˈɔːnˌlaɪn	trực tuyến
 mobile	ˈmoʊbəl	di động
 code	koʊd	mã
@@ -693,8 +782,10 @@ internet	ˈɪntərˌnet	mạng internet
 website	ˈwebˌsaɪt	trang web
 laptop	ˈlæpˌtɑːp	máy tính xách tay
 keyboard	ˈkiːˌbɔːrd	bàn phím
-# Chương 9: Người mà, vật mà (3)
 printer	ˈprɪntər	máy in
+# Chương 9: Người mà, vật mà (3)
+smartphone	ˈsmɑːrtˌfoʊn	điện thoại thông minh
+elevator	ˈeləˌveɪtər	thang máy
 scientist	ˈsaɪəntɪst	nhà khoa học
 scientific	ˌsaɪənˈtɪfɪk	thuộc khoa học
 experiment	ɪkˈsperəmənt	thí nghiệm
@@ -715,8 +806,8 @@ surface	ˈsɜːrfəs	bề mặt
 atmosphere	ˈætməsˌfɪr	bầu không khí
 waste	weɪst	chất thải
 combine	ˈkɑːmbaɪn	kết hợp
-combination	ˌkɑːmbəˈneɪʃən	sự kết hợp
 # Chương 9: Người mà, vật mà (4)
+combination	ˌkɑːmbəˈneɪʃən	sự kết hợp
 hang	hæŋ	treo
 lift	lɪft	nâng lên, đi nhờ xe		-Ju2
 lay	leɪ	đặt xuống

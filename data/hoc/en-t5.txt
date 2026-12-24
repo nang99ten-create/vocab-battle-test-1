@@ -53,8 +53,8 @@ mutually	ˈmjuːtʃəwəlli	lẫn nhau
 redeem	rɪˈdiːm	chuộc lại, đổi lấy
 prospective	prəˈspektɪv	tương lai, tiềm năng
 assemble	əˈsembəl	lắp ráp
-enact	ɪˈnækt	ban hành
 # Chương 2: Tuyển dụng (2)
+enact	ɪˈnækt	ban hành
 contend	kənˈtend	tranh đua, cho rằng
 transparency	trænsˈpærənsi	tính minh bạch
 coordination	koʊˌɔːrdɪˈneɪʃən	sự phối hợp
@@ -76,12 +76,10 @@ confine	kənˈfaɪn	giam hãm, giới hạn
 constrain	kənˈstreɪn	hạn chế, ràng buộc
 collaborate	kəˈlæbərˌeɪt	cộng tác
 liaison	liˈeɪˌzɑːn	người liên lạc, sự liên kết
+# Chương 2: Tuyển dụng (3)
 courteous	ˈkərtiəs	lịch sự, nhã nhặn
 alert	əˈlɜːrt	cảnh báo, tỉnh táo		msn9
-# Chương 2: Tuyển dụng (3)
 awkward	ˈɔːkwəd	lúng túng, vụng về
-clever	ˈklevə(r)	thông minh
-peaceful	piːsfl	yên bình
 petty	ˈpeti	nhỏ nhặt, vụn vặt
 pursuit	pəˈsjuːt	sự theo đuổi
 courtesy	ˈkɜːrtəsi	phép lịch sự
@@ -94,7 +92,6 @@ trait	treɪt	đặc điểm
 ambitious	æmˈbɪʃəs	tham vọng
 outright	ˈaʊtraɪt	hoàn toàn, ngay lập tức
 dedication	ˌdedəˈkeɪʃən	sự cống hiến
-tidy	ˈtaɪdi	gọn gàng
 optimistic	ˌɑːptəˈmɪstɪk	lạc quan
 portray	pɔːˈtreɪ	khắc họa
 skeptical	ˈskeptɪkl	hoài nghi
@@ -133,7 +130,6 @@ concede	kənˈsiːd	thừa nhận, nhượng bộ
 translator	trænˈsleɪtər	biên dịch viên
 appendix	əˈpendɪks	phụ lục
 hotline	ˈhɑːtˌlaɪn	đường dây nóng
-postcard	ˈpoʊstˌkɑːrd	bưu thiếp
 webpage	ˈwebpɪdʒ	trang web (một trang)
 obituary	əˈbɪtʃuːəri	cáo phó
 authorization	ˌɔːθərəˈzeɪʃən	sự ủy quyền, cho phép
@@ -286,8 +282,6 @@ acid	ˈæsɪd	axit
 assembly	əˈsembli	sự lắp ráp, cuộc họp		ZTnR
 superior	suːˈpɪriər	vượt trội, cấp trên		EhIG
 statistics	stəˈtɪstɪks	số liệu thống kê
-robot	ˈrəʊbɒt	rô-bốt
-rocket	ˈrɒkɪt	tên lửa đẩy, tăng vọt
 instant	ˈɪnstənt	tức thì
 patent	ˈpætənt	bằng sáng chế
 hardware	ˈhɑːrˌdwer	phần cứng
@@ -307,8 +301,8 @@ tablet	ˈtæblət	viên thuốc, máy tính bảng
 static	ˈstætɪk	tĩnh
 protocol	ˈprəʊtəkɒl	nghi thức, giao thức
 receiver	rɪˈsiːvə(r)	người nhận, ống nghe
-# Chương 6: Sản xuất (2)
 desktop	ˈdeskˌtɑːp	máy tính để bàn
+# Chương 6: Sản xuất (2)
 controller	kənˈtrəʊlə(r)	bộ điều khiển
 separation	ˌsepəˈreɪʃn	sự chia cắt
 exploration	ˌekspləˈreɪʃn	sự thám hiểm
@@ -345,7 +339,6 @@ programmer	ˈproʊˌɡræmər	lập trình viên
 distortion	dɪˈstɔːʃn	sự bóp méo
 intrinsic	ɪnˈtrɪnsɪk	thuộc bản chất
 optimization	ˌɑːptəməˈzeɪʃən	sự tối ưu hóa
-microscope	ˈmaɪkrəˌskoʊp	kính hiển vi
 utilization	ˌjuːtəlaɪˈzeɪʃn	sự sử dụng
 toner	ˈtoʊnər	mực in bột
 convergence	kənˈvɜːdʒənts	sự hội tụ
@@ -364,35 +357,27 @@ restoration	ˌrestərˈeɪʃən	phục chế, khôi phục
 scaffolding	ˈskæfəldɪŋ	giàn giáo
 # Chương 7: Vận chuyển, tồn kho (1)
 mask	mæsk	mặt nạ, khẩu trang
-clip	klɪp	kẹp, đoạn phim ngắn
 shield	ʃiːld	tấm khiên, che chắn
 polish	ˈpɑːlɪʃ	đánh bóng
 nail	neɪl	móng, đinh
 copper	ˈkɒpə(r)	đồng (kim loại)
 icon	ˈaɪkɒn	biểu tượng
 dot	dɒt	dấu chấm
-costume	kɑːˈstuːm	trang phục hóa trang
 badge	bædʒ	huy hiệu, thẻ tên
-collar	ˈkɒlə(r)	cổ áo
-purse	pɜːrs	ví nữ
 sterling	ˈstɜːlɪŋ	đồng bảng Anh
 trim	trɪm	cắt tỉa
-sleeve	sliːv	tay áo
 elegant	ˈeləɡənt	thanh lịch
 fringe	frɪndʒ	rìa, mép
-glove	ɡlʌv	găng tay
 vest	vest	áo ghi-lê, trao quyền
-scarf	skɑːrf	khăn quàng
-sock	sɑːk	tất ngắn
 textile	ˈtekstaɪl	dệt may
 colorful	ˈkʌlərfəl	nhiều màu sắc
 accessory	ækˈsesəri	phụ kiện
 loom	luːm	hiện ra lờ mờ, khung cửi
-# Chương 7: Vận chuyển, tồn kho (2)
 ton	tʌn	tấn
 triple	trɪpl	gấp ba
 gauge	ɡeɪdʒ	đo lường, đồng hồ đo
 crude	kruːd	thô, dầu thô
+# Chương 7: Vận chuyển, tồn kho (2)
 median	ˈmiːdiən	trung vị
 acre	ˈeɪkə(r)	mẫu Anh
 remainder	rɪˈmeɪndər	phần còn lại
@@ -411,7 +396,6 @@ estimation	ˌestɪˈmeɪʃn	sự ước tính
 proportional	prəˈpɔːʃənl	tỷ lệ thuận
 peso	ˈpeɪsəʊ	đồng peso
 variability	ˌveəriəˈbɪləti	tính dễ biến đổi
-kilometer	kəˈlɑːmətər	ki lô mét
 subtract	səbˈtrækt	trừ đi
 attributable	əˈtrɪbjətəbl	có thể quy cho
 determinant	dɪˈtɜːmɪnənt	yếu tố quyết định
@@ -432,20 +416,11 @@ pedestrian	pəˈdestriən	người đi bộ
 excursion	ɪkˈskɜːrʒən	chuyến du ngoạn
 walkway	ˈwɔːˌkweɪ	lối đi bộ
 concierge	ˌkɑːnsiˈerʒ	nhân viên hỗ trợ khách
-# Chương 9: Sự kiện, tiệc (1)
-apple	ˈæpəl	quả táo
-pan	pæn	cái chảo
-candy	ˈkændi	kẹo
-pie	paɪ	bánh nướng nhân
-jam	dʒæm	mứt
-bitter	ˈbɪrər	đắng, cay đắng
-tobacco	təˈbækəʊ	thuốc lá
+# Chương 9: Sự kiện, tiệc
 dip	dɪp	nhúng, sụt nhẹ
 wheat	wiːt	lúa mì
 blend	blend	pha trộn
 consumption	kənˈsʌmpʃən	sự tiêu thụ
-pasta	ˈpɑːstə	mì Ý
-bake	beɪk	nướng (lò)
 batch	bætʃ	lô, mẻ
 mineral	ˈmɪnərəl	khoáng chất
 fry	fraɪ	chiên rán
@@ -456,24 +431,12 @@ caterer	ˈkeɪtərər	người cung cấp tiệc
 entrée	ˈɑːntreɪ	món chính
 kit	kɪt	bộ dụng cụ
 deck	dek	boong tàu, sàn gỗ
-# Chương 9: Sự kiện, tiệc (2)
-soap	soʊp	xà phòng
 booth	buːθ	gian hàng, buồng
 ceiling	ˈsiːlɪŋ	trần nhà
 pad	pæd	miếng đệm, tập giấy
-basket	ˈbæskət	cái giỏ
-basement	ˈbeɪsmənt	tầng hầm
 spa	spɑː	suối khoáng, spa
-towel	ˈtaʊəl	khăn tắm
-laundry	ˈlɔːndri	đồ giặt
 rack	ræk	giá để đồ
-locker	ˈlɑːkər	tủ có khóa
 stall	stɔːl	quầy hàng, chết máy
-tray	treɪ	cái khay
-upstairs	əpˈsterz	tầng trên
-balcony	ˈbælkəni	ban công
-vase	veɪs	bình hoa
-downstairs	ˈdaʊnˈsterz	tầng dưới
 sauna	ˈsɔːnə	phòng xông hơi
 compartment	kəmˈpɑːrtmənt	ngăn, khoang
 restroom	ˈreˌstruːm	phòng vệ sinh
@@ -485,19 +448,13 @@ stapler	ˈsteɪpələr	cái dập ghim
 cure	kjʊə(r)	chữa khỏi
 oral	ˈɔːrəl	bằng miệng
 removal	rɪˈmuːvəl	sự loại bỏ, dọn đi
-yoga	ˈjoʊɡə	môn yoga
-painful	peɪnfl	đau đớn
-clinic	ˈklɪnɪk	phòng khám
 organ	ˈɔːɡən	cơ quan nội tạng, đàn organ
 healthcare	ˈhelθˌker	chăm sóc sức khỏe
-pill	pɪl	viên thuốc
 prevention	prɪˈvenʃn	sự phòng ngừa
 physician	fəˈzɪʃən	bác sĩ (trang trọng)
-vitamin	ˈvaɪtəmən	vi ta min
 massage	məˈsɑːʒ	xoa bóp
 disability	ˌdɪsəˈbɪləti	sự khuyết tật
 vaccine	ˈvæksiːn	vắc-xin
-headache	ˈheˌdeɪk	đau đầu
 lump	lʌmp	cục, tảng
 relieve	rɪˈliːv	làm nhẹ bớt
 operative	ˈɒpərətɪv	đang hoạt động, có hiệu lực
@@ -505,12 +462,11 @@ cosmetic	kɑːzˈmetɪk	mỹ phẩm
 infect	ɪnˈfekt	lây nhiễm
 diagnose	ˌdaɪəɡˈnoʊs	chẩn đoán
 impairment	ɪmˈpeəmənt	sự suy giảm
-# Chương 10: Sức khỏe, phúc lợi (2)
 practitioner	prækˈtɪʃənə(r)	người hành nghề
 pharmacist	ˈfɑːrməsɪst	dược sĩ
+# Chương 10: Sức khỏe, phúc lợi (2)
 unspecified	ənˈspesəˌfaɪd	không được nêu rõ
 enlargement	ɪnˈlɑːdʒmənt	sự mở rộng
-asleep	əˈsliːp	đang ngủ
 chaos	ˈkeɪɒs	sự hỗn loạn
 eager	ˈiːɡər	háo hức
 sacrifice	ˈsækrɪfaɪs	hy sinh
@@ -518,7 +474,6 @@ patience	ˈpeɪʃəns	sự kiên nhẫn
 unexpected	ˌʌnɪkˈspektɪd	bất ngờ, không lường trước
 endure	ɪnˈdjʊə(r)	chịu đựng
 sentiment	ˈsentɪmənt	tình cảm, tâm lý thị trường
-dislike	dɪˈslaɪk	không thích
 appetite	ˈæpɪtaɪt	sự thèm ăn
 rejection	rɪˈdʒekʃn	sự từ chối, bác bỏ
 distract	dɪˈstrækt	làm xao lãng
@@ -531,10 +486,7 @@ overwhelm	ˌəʊvəˈwelm	áp đảo, choáng ngợp
 indifference	ɪnˈdɪfrəns	sự thờ ơ
 dissatisfy	dɪˈsætəsˌfaɪ	làm không hài lòng
 # Chương 11: Truyền thông, quảng cáo
-jazz	dʒæz	nhạc jazz
 graphic	ˈɡræfɪk	sinh động chi tiết
-statue	ˈstæˌtʃuː	bức tượng
-hobby	ˈhɑːbi	sở thích
 notable	ˈnəʊtəbl	đáng chú ý
 documentary	ˌdɑːkjəˈmentəri	phim tài liệu
 performer	pərˈfɔːrmər	người biểu diễn
@@ -573,36 +525,30 @@ tentative	ˈtentətɪv	tạm thời, dự kiến
 versatile	ˈvərsətəl	đa năng, linh hoạt
 shortlist	ˈʃɔːrtlɪst	danh sách rút gọn
 perishable	ˈperɪʃəbəl	dễ hỏng (thực phẩm)
-# Chương 13: Đào tạo, lịch làm việc (1)
+# Chương 13: Đào tạo, lịch làm việc
 institute	ˈɪnstəˌtuːt	viện, học viện		8EUu
 campus	ˈkæmpəs	khuôn viên trường
 faculty	ˈfækəlti	khoa, đội ngũ giảng viên
-classroom	ˈklɑːsruːm	lớp học
 mentor	ˈmenˌtɔːr	người cố vấn
 tuition	tjuːˈɪʃən	học phí
 scholarship	ˈskɑːlərˌʃɪp	học bổng
 graduation	ˌɡrædʒuːˈeɪʃən	lễ tốt nghiệp
 certification	ˌsɜːrtəfəˈkeɪʃən	sự chứng nhận
 apprentice	əˈprentəs	người học việc
-librarian	laɪˈbreˌriːən	thủ thư
 competence	ˈkɒmpɪtəns	năng lực
 appraisal	əˈpreɪzəl	sự đánh giá, định giá
 encyclopedia	ɪnˌsɑːɪkləˈpiːdiə	bách khoa toàn thư
-# Chương 13: Đào tạo, lịch làm việc (2)
 introductory	ˌɪntrəˈdʌktəri	mang tính giới thiệu, mở đầu
 competency	ˈkɑːmpətɪnsi	năng lực chuyên môn
 rehearse	riˈhɜːrs	diễn tập
 macroeconomics	ˌmækrəʊˌiːkəˈnɒmɪks	kinh tế học vĩ mô
-lifetime	ˈlaɪfˌtaɪm	cả đời, suốt đời
 meantime	ˈmiːnˌtaɪm	trong lúc đó
 nap	næp	giấc ngủ ngắn
-yearly	ˈjɪrli	mỗi năm, thường niên
 seasonal	ˈsiːzənəl	theo mùa
 quarterly	ˈkwɔːrtərli	hằng quý
 hourly	ˈaʊrli	hằng giờ
 timetable	ˈtaɪmˌteɪbəl	thời gian biểu
 expiration	ˌekspərˈeɪʃən	sự hết hạn
-lunchtime	ˈlʌntʃˌtaɪm	giờ ăn trưa
 # Chương 14: Mở rộng kinh doanh (1)
 ongoing	ˈɑːnˌɡoʊɪŋ	đang diễn ra
 halt	hɔːlt	dừng lại
@@ -645,29 +591,18 @@ deflation	ˌdiːˈfleɪʃn	sự giảm phát
 privatize	ˈprɑːɪvəˌtɑːɪz	tư nhân hóa (động từ)
 centralize	ˈsentrəˌlɑːɪz	tập trung hóa
 accustom	əˈkʌstəm	làm quen với
-# Chương 15: Cộng đồng, môi trường (1)
-sunshine	ˈsʌnˌʃaɪn	ánh nắng
+# Chương 15: Cộng đồng, môi trường
 explosion	ɪkˈspləʊʒn	vụ nổ
 surf	sɜːrf	lướt sóng, lướt mạng
-spill	spɪl	làm đổ
 drift	drɪft	trôi dạt
-earthquake	ˈɜːrθˌkweɪk	động đất
 continent	ˈkɑːnt(ə)nənt	lục địa
 drought	draʊt	hạn hán
 mainland	ˈmeɪnlænd	đất liền, đại lục
 spectacular	spekˈtækjələ(r)	ngoạn mục
 humidity	hjuːˈmɪdəti	độ ẩm
-icy	ˈaɪsi	đóng băng, lạnh giá
-seaside	ˈsiːˌsaɪd	bờ biển
 firework	ˈfaɪrˌwɜːrk	pháo hoa
 mill	mɪl	nhà máy, cối xay
-corn	kɔːn	ngô
-wildlife	ˈwaɪldˌlaɪf	động vật hoang dã
 cheat	tʃiːt	gian lận, lừa
-# Chương 15: Cộng đồng, môi trường (2)
-poison	pɔɪzn	chất độc
-lawn	lɔːn	bãi cỏ
-harvest	ˈhɑː(r)vəst	mùa gặt, thu hoạch
 artificial	ˌɑːtɪˈfɪʃl	nhân tạo
 macro	ˈmækrəʊ	vĩ mô
 lure	lʊə(r)	dụ dỗ
@@ -675,7 +610,6 @@ republic	rɪˈpʌblɪk	nước cộng hòa
 forum	ˈfɔːrəm	diễn đàn
 legacy	ˈleɡəsi	di sản
 unity	ˈjuːnəti	sự thống nhất
-parade	pərˈeɪd	cuộc diễu hành
 migration	maɪˈɡreɪʃn	sự di cư
 faction	fækʃn	phe phái
 migrant	ˈmaɪɡrənt	người di cư
@@ -703,11 +637,10 @@ portable	ˈpɔːrtəbəl	dễ mang theo
 authentic	əˈθentɪk	đích thực
 lengthy	ˈleŋθi	dài dòng
 inclusive	ˌɪnˈkluːsɪv	bao trùm
-noisy	ˈnɔɪzi	ầm ĩ
 influential	ˌɪnfluːˈenʃəl	có ảnh hưởng
 informal	ˌɪnˈfɔːrməl	thân mật, không trang trọng
-# Chương 16: Báo cáo (2)
 exceptional	ɪkˈsepʃənəl	ngoại lệ, xuất sắc
+# Chương 16: Báo cáo (2)
 enjoyable	ˌenˈdʒɔɪəbəl	thú vị, dễ chịu
 inherent	ɪnˈhɪərənt	vốn có
 specialty	ˈspeʃəlti	đặc sản, chuyên môn
@@ -775,42 +708,30 @@ periodically	ˌpiːriˈɑːdɪkəli	theo định kỳ
 conveniently	kənˈviːnjəntli	một cách thuận tiện
 materially	məˈtɪriəlli	về mặt vật chất, đáng kể
 # Chương 17: Ôn và bổ sung (1)
-actress	ˈæktrəs	nữ diễn viên
-spy	spaɪ	gián điệp
-celebrity	səˈlebrɪti	người nổi tiếng
 loser	ˈluːzə(r)	kẻ thua cuộc
 escort	eˈskɔːrt	hộ tống
 spouse	spaʊs	vợ hoặc chồng
 ruler	ˈruːlə(r)	nhà cai trị, cái thước
-landlord	ˈlændˌlɔːrd	chủ nhà
-businessman	ˈbɪznəˌsmæn	doanh nhân
-carpenter	ˈkɑːrpəntər	thợ mộc
-policeman	pəˈliːsmən	cảnh sát nam
 salesman	ˈseɪlzmən	nam nhân viên bán hàng
 teller	ˈtelər	giao dịch viên ngân hàng
 inherit	ɪnˈherɪt	thừa kế
 follower	ˈfɒləʊə(r)	người theo dõi
 seeker	ˈsiːkər	người tìm kiếm
-gardener	ˈɡɑːrdənər	người làm vườn
 spokesperson	ˈspoʊkspərsən	người phát ngôn
 realtor	ˈriːəltər	nhân viên bất động sản
-classmate	ˈklæˌsmeɪt	bạn cùng lớp
-firefighter	ˈfaɪrˌfaɪtər	lính cứu hỏa
 protester	prəˈtestə(r)	người biểu tình
 bondholder	ˈbɑːndˌhoʊldɜː	người giữ trái phiếu
 shed	ʃed	rũ bỏ, nhà kho
 plug	plʌɡ	phích cắm
 closure	ˈkloʊʒər	sự đóng cửa
-# Chương 17: Ôn và bổ sung (2)
 haul	hɔːl	lôi, chuyên chở
 tow	toʊ	kéo xe
 slash	slæʃ	cắt giảm mạnh, chém
+# Chương 17: Ôn và bổ sung (2)
 reopen	riˈoʊpən	mở cửa lại
 unveil	ˌʌnˈveɪl	công bố, vén màn
 detach	ˈdɪˌtætʃ	tháo rời
-fasten	ˈfæsən	thắt chặt
 misplace	mɪˈspleɪs	để quên, để nhầm chỗ
-runner	ˈrʌnər	người chạy
 steep	stiːp	dốc, cao quá mức
 clash	klaʃ	va chạm, xung đột
 residential	ˌrezɪˈdenʃəl	thuộc khu dân cư
@@ -826,5 +747,4 @@ recreational	ˌrekriˈeɪʃənəl	thuộc giải trí
 geographical	dʒiəˈɡræfɪkl	thuộc về địa lý
 divert	daɪˈvɜːt	chuyển hướng
 tumble	tʌmbl	ngã nhào
-jog	dʒɑːɡ	chạy bộ
 outperform	ˌaʊtpəˈfɔːm	làm tốt hơn

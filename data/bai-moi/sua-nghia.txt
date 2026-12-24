@@ -277,3 +277,25 @@ zh-6|决策|ra quyết định, quyết sách
 zh-6|职责|trách nhiệm, chức trách
 zh-6|以往|trước kia, trước đây
 zh-6|公正|công bằng, chính trực
+en-t6|by-law|x
+en-t4|stockmarket|x
+en-t4|headquarter|x
+en-t6|housekeep|x
+en-t6|reflexive|x
+en-t6|partially|một phần, phần nào
+en-t6|tailor|thợ may; điều chỉnh cho phù hợp
+en-t6|duly|đúng thủ tục, đúng như phải làm
+en-t6|induction|lễ nhậm chức, buổi giới thiệu cho người mới
+en-t6|autonomous|tự chủ, tự vận hành
+en-t6|dependency|sự phụ thuộc
+en-t6|outlay|khoản chi, khoản bỏ ra
+en-t6|deficiency|sự thiếu hụt
+en-t6|entrant|người mới tham gia, người dự thi
+en-t6|proprietorship|quyền sở hữu, doanh nghiệp tư nhân
+en-t6|overhaul|đại tu, cải tổ toàn diện
+en-t6|contraction|sự thu hẹp, sự co lại
+en-t6|bracket|khung (thuế, giá), dấu ngoặc
+en-t6|resume|tiếp tục lại (sau khi dừng)
+en-t6|constituent|cử tri, thành phần
+en-t6|outgoing|sắp mãn nhiệm, cởi mở
+en-t6|void|vô hiệu, khoảng trống

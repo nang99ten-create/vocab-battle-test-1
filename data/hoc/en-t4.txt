@@ -23,8 +23,8 @@ intern	ˈɪntərn	thực tập sinh
 subsidiary	səbˈsɪdiəri	công ty con
 paperwork	ˈpeɪpərˌwɜːrk	công việc giấy tờ
 trustee	trʌˈstiː	người được ủy thác
-vacancy	ˈveɪkənsi	vị trí trống
 # Chương 1: Văn phòng (2)
+vacancy	ˈveɪkənsi	vị trí trống
 administrator	ədˈmɪnəˌstreɪtər	quản trị viên
 confidential	ˌkɑːnfəˈdenʃəl	bảo mật
 accountant	əˈkaʊntənt	kế toán viên
@@ -43,7 +43,6 @@ marketer	ˈmɑːrkətər	người làm tiếp thị
 stakeholder	ˈsteɪkhəʊldə(r)	bên liên quan
 lessee	leˈsiː	người đi thuê
 salesperson	ˈseɪlzˌpɜːrsən	nhân viên bán hàng
-headquarter	ˈhedˌkwɔːrtər	trụ sở chính
 workload	ˈwərˌkloʊd	khối lượng công việc
 housekeeping	ˈhaʊˌskiːpɪŋ	dọn phòng, việc nhà
 headquarters	ˈhedˌkɔːrtərz	trụ sở chính
@@ -114,7 +113,6 @@ renewal	rɪˈnuːəl	sự gia hạn
 exploit	ɪkˈsplɔɪt	khai thác, bóc lột
 leverage	ˈliːvərɪdʒ	đòn bẩy
 deploy	dɪˈplɔɪ	triển khai
-# Chương 3: Nhân sự (2)
 disclose	dɪsˈkləʊz	tiết lộ
 amend	əˈmend	sửa đổi
 initiate	ɪˈnɪʃieɪt	khởi xướng
@@ -123,6 +121,7 @@ inspect	ˌɪnˈspekt	thanh tra
 endorse	ɪnˈdɔːs	tán thành, ký hậu
 coordinate	koʊˈɔːrdənət	điều phối
 prevail	prɪˈveɪl	thắng thế, phổ biến
+# Chương 3: Nhân sự (2)
 enroll	enˈroʊl	ghi danh, đăng ký học
 undermine	ˌʌndəˈmaɪn	làm suy yếu
 prohibit	proʊˈhɪbət	nghiêm cấm
@@ -133,7 +132,6 @@ defer	dɪˈfɜː(r)	hoãn lại
 devise	dɪˈvaɪz	nghĩ ra
 authorize	ˈɔːθərˌaɪz	cho phép, ủy quyền		kNhV
 supervise	ˈsuːpərˌvaɪz	giám sát		mmD_
-# Chương 3: Nhân sự (3)
 subordinate	səˈbɔːdɪnət	cấp dưới
 contingency	kənˈtɪndʒənsi	tình huống bất ngờ
 contractual	kənˈtræktʃuːəl	theo hợp đồng
@@ -142,61 +140,36 @@ intermediary	ˌɪntəˈmiːdiəri	bên trung gian
 lessor	leˈsɔː(r)	bên cho thuê
 loyal	ˈlɔɪəl	trung thành
 casual	ˈkæʒəwəl	thường phục, bình thường
-unfair	ˌʌnˈfeə(r)	không công bằng
 generous	ˈdʒenərəs	hào phóng
 modest	ˈmɒdɪst	khiêm tốn
 ethical	ˈeθɪkl	có đạo đức
 virtue	ˈvɜːtʃuː	đức hạnh
-polite	pəˈlaɪt	lịch sự
 sensible	ˈsensəbl	hợp lý, biết điều
 sincerely	sɪnˈsɪrli	một cách chân thành
 boast	bəʊst	khoe khoang, tự hào có
 knowledgeable	ˈnɑːlədʒəbəl	am hiểu
 illogical	ˌɪˈlɑːdʒɪkəl	phi logic
-# Chương 4: Nhà đất, đồ dùng (1)
+# Chương 4: Nhà đất, đồ dùng
 mini	ˈmɪni	nhỏ, mini
-trash	træʃ	đồ bỏ đi
-bench	bentʃ	ghế dài
 cabinet	ˈkæbənət	tủ, nội các
-bathroom	ˈbæˌθruːm	phòng tắm
-garage	ɡərˈɑːʒ	nhà để xe
 suite	swiːt	phòng hạng sang, dãy phòng
 cabin	ˈkæbən	khoang, buồng nhỏ
 barrel	ˈbærəl	thùng (dầu)
-outdoor	ˈaʊtˌdɔːr	ngoài trời
 drill	drɪl	khoan, luyện tập
-closet	ˈklɑːzət	tủ quần áo
-oven	ˈʌvən	lò nướng
-garbage	ˈɡɑːrbɪdʒ	rác
-# Chương 4: Nhà đất, đồ dùng (2)
 lobby	ˈlɑːbi	sảnh
 replacement	rɪˈpleɪsmənt	sự thay thế, người thay thế
-indoor	ˈɪnˌdɔːr	trong nhà
 lounge	laʊndʒ	phòng chờ
-cleaner	ˈkliːnər	người dọn dẹp
 container	kənˈteɪnər	vật chứa
-elevator	ˈeləˌveɪtər	thang máy
 aisle	aɪl	lối đi giữa các dãy
-drawer	drɔːr	ngăn kéo
-fountain	ˈfaʊntən	đài phun nước
 packet	ˈpækət	gói nhỏ
 spacious	ˈspeɪʃəs	rộng rãi
 exporter	ekˈspɔːtə(r)	nhà xuất khẩu
 conditioner	kənˈdɪʃənər	máy điều hòa, dầu xả
 briefcase	ˈbriːfˌkeɪs	cặp tài liệu
 # Chương 5: Nhà hàng, tiệc
-chef	ʃef	bếp trưởng
-recipe	ˈresəpi	công thức nấu ăn
-delicious	dɪˈlɪʃəs	ngon
-flavor	ˈfleɪvər	hương vị
-grocery	ˈɡroʊsəri	hàng tạp hóa
-snack	snæk	đồ ăn vặt
 ice cream	aɪs kriːm	kem
 café	kæˈfeɪ	quán cà phê
-picnic	ˈpɪkˌnɪk	dã ngoại
-dessert	dɪˈzɜːrt	món tráng miệng
 cater	ˈkeɪtər	cung cấp đồ ăn cho tiệc
-waiter	ˈweɪtər	bồi bàn nam
 dine	daɪn	ăn tối
 beverage	ˈbevərɪdʒ	thức uống
 buffet	ˈbʌfət	tiệc đứng
@@ -233,8 +206,8 @@ coupon	ˈkuːˌpɔːn	phiếu giảm giá
 donation	doʊˈneɪʃən	khoản quyên góp
 transaction	trænˈzækʃən	giao dịch
 receipt	rɪˈsiːt	biên lai
-sustainable	səˈsteɪnəbl	bền vững
 # Chương 6: Mua sắm, thanh toán (2)
+sustainable	səˈsteɪnəbl	bền vững
 hedge	hedʒ	phòng ngừa rủi ro
 subscribe	səbˈskraɪb	đăng ký theo dõi
 surplus	ˈsɜːpləs	thặng dư
@@ -260,9 +233,9 @@ valuation	ˌvæljuːˈeɪʃn	định giá
 goodwill	ˌɡʊdˈwɪl	thiện chí, uy tín thương hiệu
 tangible	ˈtændʒəbl	hữu hình
 cashier	kæˈʃɪr	nhân viên thu ngân
+# Chương 6: Mua sắm, thanh toán (3)
 tariff	ˈtærɪf	thuế quan
 ledger	ˈledʒə(r)	sổ cái
-# Chương 6: Mua sắm, thanh toán (3)
 cheque	tʃek	tấm séc
 subsidy	ˈsʌbsədi	tiền trợ cấp
 bidder	ˈbɪdə(r)	người đấu thầu
@@ -284,13 +257,11 @@ repayment	rɪˈpeɪmənt	sự trả nợ
 installment	ɪnˈstɔːlmənt	đợt trả góp
 consolidation	kənˌsɒlɪˈdeɪʃn	sự hợp nhất
 volatility	ˌvɒləˈtɪləti	tính biến động
-bookstore	ˈbʊkˌstɔːr	hiệu sách
 issuance	ˈɪʃəwənts	sự phát hành
 invoice	ˈɪnvɔɪs	hóa đơn
 brokerage	ˈbrəʊkərɪdʒ	công ty môi giới
-withhold	wɪðˈhəʊld	giữ lại, khấu trừ
 # Chương 6: Mua sắm, thanh toán (4)
-shopper	ˈʃɑːpər	người mua sắm
+withhold	wɪðˈhəʊld	giữ lại, khấu trừ
 borrower	ˈbɒrəʊə(r)	người vay
 debtor	ˈdetə(r)	con nợ
 issuer	ˈɪˌʃuːɜː	bên phát hành
@@ -312,7 +283,6 @@ amortization	əˌmɔːtaɪˈzeɪʃn	sự trả dần
 receivable	rɪˈsiːvəbl	khoản phải thu
 underwrite	ˌʌndəˈraɪt	bảo lãnh, bảo hiểm
 depreciate	dɪˈpriːʃieɪt	mất giá
-stockmarket	ˈstɑːkˌmɑːrkɪt	thị trường chứng khoán
 surcharge	ˈsərˌtʃɑːrdʒ	phụ phí
 gratuity	ɡrəˈtuːɪti	tiền boa
 accounting	əˈkaʊnɪŋ	kế toán
@@ -320,8 +290,6 @@ packaging	ˈpækɪdʒɪŋ	bao bì
 # Chương 7: Đi công tác (1)
 lane	leɪn	làn đường
 auto	ˈɔːtoʊ	ô tô (viết tắt)
-highway	ˈhaɪˌweɪ	đường cao tốc
-mall	mɔːl	trung tâm mua sắm
 jet	dʒet	máy bay phản lực
 carrier	ˈkæriər	hãng vận chuyển
 cruise	kruːz	chuyến du lịch bằng tàu
@@ -331,14 +299,11 @@ transit	ˈtrænzɪt	sự vận chuyển, quá cảnh
 ferry	ˈferi	phà
 dock	dɑːk	bến tàu, bốc dỡ
 cart	kɑːrt	xe đẩy
-cab	kæb	xe taxi
 fare	fer	tiền vé
 queue	kjuː	hàng đợi, xếp hàng
 shuttle	ˈʃʌtəl	xe đưa đón
-# Chương 7: Đi công tác (2)
-airplane	ˈerˌpleɪn	máy bay (chở khách)
-luggage	ˈlʌɡədʒ	hành lý		PM9-
 petrol	ˈpetrəl	xăng
+# Chương 7: Đi công tác (2)
 baggage	ˈbæɡədʒ	hành lý
 automobile	ˈɔːtəmoʊˌbiːl	xe ô tô
 shipment	ˈʃɪpmənt	lô hàng, chuyến hàng
@@ -367,15 +332,11 @@ prescription	prəˈskrɪpʃən	đơn thuốc
 elasticity	elæsˈtɪsɪri	độ co giãn
 # Chương 9: Giải trí
 e-book	iː bʊk	sách điện tử
-poster	ˈpoʊstər	áp phích
 photography	fəˈtɑːɡrəfi	nghề nhiếp ảnh
 preview	ˈpriːˌvjuː	xem trước
-painter	ˈpeɪntər	thợ sơn, họa sĩ
 sculpture	ˈskʌlptʃər	điêu khắc
 presenter	ˈprezəntər	người trình bày
 depict	dɪˈpɪkt	miêu tả
-stadium	ˈsteɪdiəm	sân vận động
-gym	dʒɪm	phòng tập
 rally	ˈræli	tăng giá, cuộc mít tinh
 odds	ɒdz	khả năng, tỷ lệ cược
 fitness	ˈfɪtnəs	thể lực
@@ -385,7 +346,6 @@ trainer	ˈtreɪnər	người đào tạo
 media	ˈmiːdiə	truyền thông
 download	ˈdaʊnˌloʊd	tải xuống
 lab	læb	phòng thí nghiệm (viết tắt)
-battery	ˈbætəri	pin
 worldwide	ˈwɜːrlˈdwaɪd	trên toàn thế giới
 manual	ˈmænjuːəl	sách hướng dẫn, bằng tay		em11
 domain	dəˈmeɪn	lĩnh vực, tên miền
@@ -417,7 +377,6 @@ machinery	məˈʃiːnəri	máy móc
 algorithm	ˈælɡərɪðəm	thuật toán
 proxy	ˈprɒksi	người được ủy quyền
 statistical	stəˈtɪstɪkl	thuộc thống kê
-folder	ˈfoʊldər	bìa hồ sơ, thư mục
 installation	ˌɪnstəˈleɪʃən	sự lắp đặt
 defect	ˈdiːfekt	lỗi, khuyết tật
 utilize	ˈjuːtəˌlɑːɪz	tận dụng
@@ -430,7 +389,6 @@ emission	iˈmɪʃn	khí thải, sự phát thải
 # Chương 10: Kỹ thuật (3)
 telecom	ˈteləkɑːm	viễn thông
 periodic	ˌpɪəriˈɒdɪk	định kỳ
-cellphone	ˈselfoʊn	điện thoại di động
 microphone	ˈmaɪkrəˌfoʊn	mi crô
 regulator	ˈreɡjuːleɪtə(r)	cơ quan quản lý
 differential	ˌdɪfəˈren(t)ʃəl	mức chênh lệch
@@ -439,7 +397,6 @@ cartridge	ˈkɑːrtrədʒ	hộp mực
 defective	dɪˈfektɪv	bị lỗi
 parameter	pəˈræmɪtə(r)	tham số, giới hạn
 quantitative	ˈkwɒntɪtətɪv	về mặt định lượng
-calculator	ˈkælkjəˌleɪtər	máy tính bỏ túi
 specification	ˌspesɪfɪˈkeɪʃən	thông số kỹ thuật
 equilibrium	ˌiːkwəˈlɪbriəm	trạng thái cân bằng
 regression	rɪˈɡreʃn	hồi quy
@@ -455,13 +412,11 @@ distractor	dɪˈstræktər	phương án nhiễu
 workshop	ˈwɜːrkˌʃɑːp	hội thảo, xưởng
 overview	ˈoʊvərˌvjuː	tổng quan
 admission	ædˈmɪʃən	sự nhận vào
-semester	səˈmestər	học kỳ
 expertise	ˌekspərˈtiːz	kiến thức chuyên môn
 intensive	ɪnˈtensɪv	chuyên sâu, cường độ cao
 instructor	ˌɪnˈstrʌktər	người hướng dẫn
 orientation	ˌɔːrienˈteɪʃən	buổi định hướng
 seminar	ˈseməˌnɑːr	hội thảo
-textbook	ˈtekstˌbʊk	sách giáo khoa
 systematic	ˌsɪstəˈmætɪk	có hệ thống
 behavioral	bɪˈheɪvjərəl	thuộc hành vi
 comparative	kəmˈpærətɪv	mang tính so sánh
@@ -470,7 +425,6 @@ attendee	əˈtenˈdiː	người tham dự
 fate	feɪt	số phận
 terror	ˈterə(r)	nỗi khiếp sợ
 spite	spaɪt	ác ý, mặc dù
-unhappy	ənˈhæpi	không vui
 distress	dɪˈstres	sự đau khổ, cảnh khốn cùng
 inevitable	ɪnˈevɪtəbl	không thể tránh khỏi
 ambition	æmˈbɪʃn	tham vọng
@@ -482,14 +436,9 @@ inconvenience	ˌɪnkənˈviːnjəns	sự bất tiện
 sole	səʊl	duy nhất
 logo	ˈloʊɡoʊ	biểu tượng, logo
 bold	boʊld	táo bạo, in đậm
-wallet	ˈwɔːlət	ví tiền
-ink	ɪŋk	mực
 bust	bʌst	vỡ, phá sản
-cloth	klɔːθ	vải
 oval	ˈoʊvəl	hình bầu dục
-jewelry	ˈdʒuːəlri	trang sức
 dial	ˈdaɪəl	quay số
-sweater	ˈswetər	áo len
 garment	ˈɡɑːrmənt	quần áo, trang phục
 pant	pænt	quần dài
 decorate	ˈdekərˌeɪt	trang trí
@@ -502,9 +451,9 @@ vertical	ˈvɜːtɪkl	thẳng đứng
 identical	aɪˈdentɪkl	giống hệt
 offset	ˈɒfset	bù đắp
 metric	ˈmetrɪk	thước đo, chỉ số
-# Chương 12: Kho hàng (2)
 tolerance	ˈtɒlərəns	sự khoan dung, dung sai
 digit	ˈdɪdʒɪt	chữ số
+# Chương 12: Kho hàng (2)
 fraction	frækʃn	phân số, phần nhỏ
 threshold	ˈθreʃhəʊld	ngưỡng
 comparable	ˈkɒmpərəbl	có thể so sánh
@@ -532,7 +481,6 @@ leak	liːk	rò rỉ
 bubble	bʌbl	bong bóng
 horizon	həˈraɪzn	đường chân trời, tầm nhìn
 offshore	ˌɒfˈʃɔː(r)	ngoài khơi, ở nước ngoài
-windy	ˈwɪndi	có gió
 outflow	ˈaʊtfləʊ	dòng chảy ra
 # Chương 14: Khảo sát, ý kiến
 valid	ˈvælɪd	hợp lệ
@@ -739,10 +687,7 @@ inevitably	ɪˈnevətəbli	không tránh khỏi
 simultaneously	ˌsɑːɪməlˈteɪniəsli	đồng thời
 efficiently	ɪˈfɪʃəntli	một cách hiệu quả, năng suất
 # Chương 18: Ôn và bổ sung (1)
-vacation	veɪˈkeɪʃən	kỳ nghỉ phép
 upcoming	ˈʌpˌkʌmɪŋ	sắp tới
-anniversary	ˌænəˈvɜːrsəri	lễ kỷ niệm
-calendar	ˈkæləndər	lịch
 annually	ˈænjuːəli	hằng năm, mỗi năm
 duration	ˈdʊˈreɪʃən	khoảng thời gian kéo dài
 deadline	ˈdedˌlaɪn	hạn chót
@@ -751,29 +696,23 @@ o'clock	əˈklɑːk	giờ (đúng)
 overtime	ˈoʊvərˌtaɪm	giờ làm thêm
 overdue	ˈoʊvərˈduː	quá hạn
 postpone	poʊstˈpoʊn	hoãn lại
-weekday	ˈwiːkˌdeɪ	ngày trong tuần
 reschedule	riˈskedʒuːl	dời lịch
 born	bɔːrn	được sinh ra
 captain	ˈkæptən	thuyền trưởng, đội trưởng
 donor	ˈdəʊnə(r)	nhà tài trợ
-photographer	fəˈtɑːɡrəfər	nhiếp ảnh gia
 successor	səkˈsesə(r)	người kế nhiệm
 patron	ˈpeɪtrən	khách quen, người bảo trợ
 recipient	rəˈsɪpiənt	người nhận
-# Chương 18: Ôn và bổ sung (2)
 mechanic	məˈkænɪk	thợ máy
 conductor	kənˈdʌktər	người soát vé, nhạc trưởng
 diplomat	ˈdɪpləmæt	nhà ngoại giao
 predecessor	ˈpriːdɪsesə(r)	người tiền nhiệm
-waitress	ˈweɪtrəs	bồi bàn nữ
 outsider	ˌaʊtˈsaɪdə(r)	người ngoài cuộc
 attendant	əˈtendənt	người phục vụ, tiếp viên
 organizer	ˈɔːrɡəˌnaɪzər	người tổ chức
 plaintiff	ˈpleɪntɪf	nguyên đơn
 taker	ˈteɪkər	người nhận, người lấy
-plumber	ˈplʌmər	thợ sửa ống nước
-foreigner	ˈfɒrənə(r)	người nước ngoài
-coworker	ˈkoʊˈwɜːrkər	đồng nghiệp
+# Chương 18: Ôn và bổ sung (2)
 beneficiary	ˌbenɪˈfɪʃəri	người thụ hưởng
 housekeeper	ˈhaʊˌskiːpər	người dọn phòng
 respondent	rɪˈspɑːndənt	người trả lời khảo sát
@@ -782,21 +721,16 @@ grip	ɡrɪp	nắm chặt
 dump	dʌmp	vứt bỏ, bán phá giá
 stack	stæk	chồng, xếp chồng
 sack	sæk	sa thải, bao tải
-# Chương 18: Ôn và bổ sung (3)
 squeeze	skwiːz	bóp, vắt
 seize	siːz	tịch thu, nắm lấy
 recycle	riˈsaɪkəl	tái chế
 enclose	ɪnˈkloʊz	gửi kèm, rào quanh
-pet	pet	thú cưng
 venue	ˈvenjuː	địa điểm tổ chức
-downtown	ˈdaʊnˈtaʊn	trung tâm thành phố
 agriculture	ˈæɡrɪkʌltʃə(r)	nông nghiệp
 destination	ˌdestəˈneɪʃən	điểm đến
 frontier	ˈfrʌntɪə(r)	biên giới
 orient	ˈɔːriənt	định hướng
 exit	ˈeɡzɪt	lối ra
-ladder	ˈlædər	cái thang
-hike	haɪk	đi bộ đường dài
 amid	əˈmɪd	giữa lúc
 departure	dɪˈpɑːrtʃər	sự khởi hành
 flee	fliː	chạy trốn
