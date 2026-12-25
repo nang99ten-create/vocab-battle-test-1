@@ -1565,3 +1565,258 @@ zh|红着眼睛|hóngzhe yǎnjing|đỏ hoe mắt
 zh|匠人|jiàngrén|người thợ thủ công
 zh|老师傅|lǎo shīfu|bác thợ già
 zh|起薪|qǐxīn|lương khởi điểm
+en|e-mail|ˈiːmeɪl|thư điện tử
+en|cupboards|ˈkʌbərdz|tủ (đựng bát đĩa, đồ)
+en|fireplace|ˈfaɪərpleɪs|lò sưởi
+en|mushroom|ˈmʌʃruːm|nấm
+en|soda|ˈsoʊdə|nước ngọt có ga
+en|two-minute|ˌtuːˈmɪnɪt|hai phút
+en|one-year|ˌwʌnˈjɪr|một năm
+en|makeup|ˈmeɪkʌp|đồ trang điểm
+en|earrings|ˈɪrɪŋz|hoa tai
+en|barn|bɑːrn|nhà kho ở trang trại
+en|thirty-two|ˌθɜːrtiˈtuː|ba mươi hai
+en|th|θ|đuôi số thứ tự
+en|unpack|ˌʌnˈpæk|lấy đồ ra, dỡ đồ
+en|lid|lɪd|nắp
+en|shut-off|ˈʃʌtɔːf|sự ngắt, bộ ngắt
+en|chemist|ˈkemɪst|nhà hóa học
+en|glue|ɡluː|keo dán
+en|choir|ˈkwaɪər|ca đoàn, dàn hợp xướng
+en|sticky|ˈstɪki|dính
+en|ceramic|səˈræmɪk|bằng gốm
+en|crates|kreɪts|thùng gỗ, thùng lớn
+en|twenty-five|ˌtwentiˈfaɪv|hai mươi lăm
+en|whichever|wɪtʃˈevər|cái nào cũng được, bất kỳ cái nào
+en|width|wɪdθ|chiều rộng
+en|elm|elm|cây du; Elm (tên)
+en|bistro|ˈbiːstroʊ|quán ăn nhỏ
+en|beeping|ˈbiːpɪŋ|kêu bíp bíp
+en|cereal|ˈsɪriəl|ngũ cốc ăn sáng
+en|fifty-four|ˌfɪftiˈfɔːr|năm mươi tư
+en|one-third|ˌwʌnˈθɜːrd|một phần ba
+en|two-thirds|ˌtuːˈθɜːrdz|hai phần ba
+en|marine|məˈriːn|thuộc về biển, hàng hải
+en|boatyard|ˈboʊtjɑːrd|xưởng đóng tàu
+en|coral|ˈkɔːrəl|san hô; Coral (tên hãng)
+en|coral's|ˈkɔːrəlz|của Coral (tên hãng)
+en|fondue|fɑːnˈduː|lẩu phô mai
+en|eyesight|ˈaɪsaɪt|thị lực
+en|annex|ˈæneks|tòa nhà phụ
+en|reassigned|ˌriːəˈsaɪnd|được phân công lại, giao cho nơi khác
+en|eleven-year|ɪˈlevən jɪr|mười một năm
+en|unconcerned|ˌʌnkənˈsɜːrnd|không lo lắng
+en|fluency|ˈfluːənsi|sự trôi chảy
+en|tact|tækt|sự khéo léo, tế nhị
+en|forceful|ˈfɔːrsfəl|mạnh mẽ, quyết đoán
+en|six-month|ˌsɪksˈmʌnθ|sáu tháng
+en|re|riː|về việc (đầu thư)
+en|cement|sɪˈment|xi măng
+en|arbitrator|ˈɑːrbɪtreɪtər|trọng tài phân xử
+en|arbitrator's|ˈɑːrbɪtreɪtərz|của trọng tài phân xử
+en|unaware|ˌʌnəˈwer|không hay biết
+en|misheard|ˌmɪsˈhɜːrd|nghe nhầm
+en|damp|dæmp|ẩm ướt
+en|thirty-day|ˈθɜːrti deɪ|ba mươi ngày
+en|twenty-one|ˌtwentiˈwʌn|hai mươi mốt
+en|legible|ˈledʒəbəl|đọc được, rõ chữ
+en|sympathetic|ˌsɪmpəˈθetɪk|thông cảm
+en|tedious|ˈtiːdiəs|tẻ nhạt, chán
+en|reinstate|ˌriːɪnˈsteɪt|cho trở lại vị trí cũ
+en|lawful|ˈlɔːfəl|hợp pháp
+en|overheat|ˌoʊvərˈhiːt|quá nóng
+en|pickup|ˈpɪkʌp|việc tới lấy hàng
+en|affection|əˈfekʃən|tình cảm yêu mến
+en|finnish|ˈfɪnɪʃ|tiếng Phần Lan
+en|thirty-minute|ˌθɜːrtiˈmɪnɪt|ba mươi phút
+en|rewrote|ˌriːˈroʊt|viết lại (quá khứ)
+en|mistaken|mɪˈsteɪkən|nhầm lẫn
+en|improbable|ɪmˈprɑːbəbəl|khó có thể xảy ra
+en|cutlery|ˈkʌtləri|dao nĩa thìa
+en|forty-eight|ˌfɔːrtiˈeɪt|bốn mươi tám
+en|half-price|ˌhæfˈpraɪs|nửa giá
+en|lighthouse|ˈlaɪthaʊs|hải đăng
+en|nostalgia|nəˈstældʒə|nỗi hoài niệm
+en|nineteen-year-old|ˌnaɪntiːn jɪr ˈoʊld|người mười chín tuổi
+en|unbearably|ʌnˈberəbli|không chịu nổi
+en|dim|dɪm|mờ, tối
+en|hopeless|ˈhoʊpləs|vô vọng, dở tệ
+en|rosy|ˈroʊzi|màu hồng, lạc quan
+en|hindsight|ˈhaɪndsaɪt|sự nhìn lại khi việc đã qua
+en|quarry|ˈkwɔːri|mỏ đá
+en|respectfully|rɪˈspektfəli|kính thư, một cách kính trọng
+en|breakage|ˈbreɪkɪdʒ|sự vỡ, đồ bị vỡ
+en|dishonest|dɪsˈɑːnɪst|không trung thực
+en|withdrew|wɪðˈdruː|rút lui, rút ra (quá khứ)
+en|fifty-nine|ˌfɪftiˈnaɪn|năm mươi chín
+en|four-day|ˈfɔːr deɪ|bốn ngày
+en|noticeably|ˈnoʊtɪsəbli|thấy rõ
+en|trivial|ˈtrɪviəl|vụn vặt
+en|thirty-one|ˌθɜːrtiˈwʌn|ba mươi mốt
+en|furious|ˈfjʊriəs|giận dữ
+en|sunglasses|ˈsʌnɡlæsɪz|kính râm
+en|three-bedroom|ˌθriːˈbedruːm|có ba phòng ngủ
+en|harmless|ˈhɑːrmləs|vô hại
+en|pillar|ˈpɪlər|cây cột
+en|alder|ˈɔːldər|cây tổng quán sủi; Alder (tên)
+en|portugal|ˈpɔːrtʃəɡəl|Bồ Đào Nha
+en|vienna|viˈenə|Vienna (thủ đô nước Áo)
+en|lisbon|ˈlɪzbən|Lisbon (thủ đô Bồ Đào Nha)
+en|madrid|məˈdrɪd|Madrid (thủ đô Tây Ban Nha)
+en|dublin|ˈdʌblɪn|Dublin (thủ đô Ireland)
+en|oslo|ˈɑːzloʊ|Oslo (thủ đô Na Uy)
+en|lima|ˈliːmə|Lima (thủ đô Peru)
+en|ohio|oʊˈhaɪoʊ|Ohio (bang của Mỹ)
+en|illinois|ˌɪləˈnɔɪ|Illinois (bang của Mỹ)
+en|mississippi|ˌmɪsɪˈsɪpi|Mississippi (sông lớn ở Mỹ)
+en|leaf|liːf|lá cây
+en|m|em|chữ M (tên viết tắt)
+en|q|kjuː|hỏi (câu hỏi trong phỏng vấn)
+en|mia||Mia (tên riêng)
+en|nina||Nina (tên riêng)
+en|costa||Costa (tên riêng)
+en|emma||Emma (tên riêng)
+en|reed||Reed (tên riêng)
+en|joan||Joan (tên riêng)
+en|pete||Pete (tên riêng)
+en|harriet||Harriet (tên riêng)
+en|leo||Leo (tên riêng)
+en|weiss||Weiss (tên riêng)
+en|berg||Berg (tên riêng)
+en|sam's||Sam's (tên riêng)
+en|omar||Omar (tên riêng)
+en|ben||Ben (tên riêng)
+en|carla||Carla (tên riêng)
+en|paula||Paula (tên riêng)
+en|alan||Alan (tên riêng)
+en|reyes||Reyes (tên riêng)
+en|sofia||Sofia (tên riêng)
+en|lund||Lund (tên riêng)
+en|rita||Rita (tên riêng)
+en|boyd||Boyd (tên riêng)
+en|delgado||Delgado (tên riêng)
+en|pappas||Pappas (tên riêng)
+en|finley||Finley (tên riêng)
+en|irene||Irene (tên riêng)
+en|gruber||Gruber (tên riêng)
+en|marcela||Marcela (tên riêng)
+en|rojas||Rojas (tên riêng)
+en|laura||Laura (tên riêng)
+en|marcus||Marcus (tên riêng)
+en|webb||Webb (tên riêng)
+en|norwood||Norwood (tên riêng)
+en|daniel||Daniel (tên riêng)
+en|osei||Osei (tên riêng)
+en|brightline||Brightline (tên riêng)
+en|renata||Renata (tên riêng)
+en|bauer||Bauer (tên riêng)
+en|gloria||Gloria (tên riêng)
+en|medina||Medina (tên riêng)
+en|teresa||Teresa (tên riêng)
+en|vaughn||Vaughn (tên riêng)
+en|highfield||Highfield (tên riêng)
+en|hana||Hana (tên riêng)
+en|suzuki||Suzuki (tên riêng)
+en|lindgren||Lindgren (tên riêng)
+en|olga||Olga (tên riêng)
+en|farouk||Farouk (tên riêng)
+en|spencer||Spencer (tên riêng)
+en|bristol||Bristol (tên riêng)
+en|colin||Colin (tên riêng)
+en|laurent||Laurent (tên riêng)
+en|claire||Claire (tên riêng)
+en|fairway||Fairway (tên riêng)
+en|hull||Hull (tên riêng)
+en|kerr||Kerr (tên riêng)
+en|milford||Milford (tên riêng)
+en|mei||Mei (tên riêng)
+en|tanaka||Tanaka (tên riêng)
+en|rosa||Rosa (tên riêng)
+en|lindholm||Lindholm (tên riêng)
+en|riverside||Riverside (tên riêng)
+en|sparkleco||Sparkleco (tên riêng)
+en|greenway||Greenway (tên riêng)
+en|sparkleco's||Sparkleco's (tên riêng)
+en|greenway's||Greenway's (tên riêng)
+en|dana||Dana (tên riêng)
+en|whitlock||Whitlock (tên riêng)
+en|ingrid||Ingrid (tên riêng)
+en|solano||Solano (tên riêng)
+en|meridian||Meridian (tên riêng)
+en|tomas||Tomas (tên riêng)
+en|brandt||Brandt (tên riêng)
+en|calder||Calder (tên riêng)
+en|priya||Priya (tên riêng)
+en|raman||Raman (tên riêng)
+en|oduya||Oduya (tên riêng)
+en|helen||Helen (tên riêng)
+en|chennai||Chennai (tên riêng)
+en|farrow||Farrow (tên riêng)
+en|fontaine||Fontaine (tên riêng)
+en|mbeki||Mbeki (tên riêng)
+en|hsu||Hsu (tên riêng)
+en|ortega||Ortega (tên riêng)
+en|novak||Novak (tên riêng)
+en|lumen||Lumen (tên riêng)
+en|martin||Martin (tên riêng)
+en|keogh||Keogh (tên riêng)
+en|belford||Belford (tên riêng)
+en|yusuf||Yusuf (tên riêng)
+en|demir||Demir (tên riêng)
+en|voss||Voss (tên riêng)
+en|tessell||Tessell (tên riêng)
+en|kestrel||Kestrel (tên riêng)
+en|leeds||Leeds (tên riêng)
+en|halden||Halden (tên riêng)
+en|lyon||Lyon (tên riêng)
+en|noor||Noor (tên riêng)
+en|atelier||Atelier (tên riêng)
+en|vance||Vance (tên riêng)
+en|rowan||Rowan (tên riêng)
+en|penrose||Penrose (tên riêng)
+en|alton||Alton (tên riêng)
+en|seaview||Seaview (tên riêng)
+en|marlowe||Marlowe (tên riêng)
+en|hartwell||Hartwell (tên riêng)
+en|rotterdam||Rotterdam (tên riêng)
+en|orpheum||Orpheum (tên riêng)
+en|amara||Amara (tên riêng)
+en|quist||Quist (tên riêng)
+en|ellis||Ellis (tên riêng)
+en|tran||Tran (tên riêng)
+en|beatriz||Beatriz (tên riêng)
+en|alonso||Alonso (tên riêng)
+en|kenji||Kenji (tên riêng)
+en|orrin||Orrin (tên riêng)
+en|petrie||Petrie (tên riêng)
+en|philippa||Philippa (tên riêng)
+en|renner||Renner (tên riêng)
+en|sugarloaf||Sugarloaf (tên riêng)
+en|loftwise||Loftwise (tên riêng)
+en|halloran||Halloran (tên riêng)
+en|valmeyer||Valmeyer (tên riêng)
+en|greystone||Greystone (tên riêng)
+en|fenwick||Fenwick (tên riêng)
+en|howard||Howard (tên riêng)
+en|lindqvist||Lindqvist (tên riêng)
+en|simone||Simone (tên riêng)
+en|achterberg||Achterberg (tên riêng)
+en|rahul||Rahul (tên riêng)
+en|menon||Menon (tên riêng)
+en|simone's||Simone's (tên riêng)
+en|lowell||Lowell (tên riêng)
+en|pike||Pike (tên riêng)
+en|odile||Odile (tên riêng)
+en|garnier||Garnier (tên riêng)
+en|cr||CR (mã chuyến bay)
+en|pf||PF (viết tắt của quỹ hưu trí)
+en|kp||KP (mã số máy)
+en|p||chữ P (tên viết tắt)
+en|d||chữ D (tên viết tắt)
+en|b||chữ B
+en|r||chữ R (tên viết tắt)
+en|l||chữ L (tên viết tắt)
+en|j||chữ J (tên viết tắt)
+en|g||chữ G (tên viết tắt)
+en|c||chữ C
+en|tony||Tony (tên riêng)

@@ -11,7 +11,7 @@ Dù cho cũng (giả thiết cực đoan)|哪怕[nǎpà] 只有[zhǐyǒu] 一个
 # 过于・相当・极其
 Mức độ: quá mức, khá là, cực kỳ|这个[zhège] 问题[wèntí] 相当[xiāngdāng] 复杂[fùzá] 。|Vấn đề này khá phức tạp.|Vấn đề này không phức tạp.|Vấn đề này hết phức tạp.|Vấn đề này ít phức tạp nhất.
 # 曾经
-Đã từng (trong quá khứ)|他[tā] 曾经[céngjīng] 当[dāng] 过[guò] 老师[lǎoshī] 。|Anh ấy từng làm giáo viên.|Anh ấy đang làm giáo viên.|Anh ấy sẽ làm giáo viên.|Anh ấy chưa từng làm giáo viên.
+Đã từng (trong quá khứ)|他[tā] 曾经[céngjīng] 当[dāng] 过[guo] 老师[lǎoshī] 。|Anh ấy từng làm giáo viên.|Anh ấy đang làm giáo viên.|Anh ấy sẽ làm giáo viên.|Anh ấy chưa từng làm giáo viên.
 # 始终
 Từ đầu đến cuối|他[tā] 始终[shǐzhōng] 没有[méiyǒu] 回答[huídá] 。|Từ đầu đến cuối anh ấy không trả lời.|Cuối cùng anh ấy trả lời.|Anh ấy trả lời ngay từ đầu.|Anh ấy trả lời xong rồi.
 # 即将

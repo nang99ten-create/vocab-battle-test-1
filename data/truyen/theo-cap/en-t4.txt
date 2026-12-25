@@ -1,0 +1,188 @@
+# t4@Văn phòng|Notice: The Elevators|Thông báo bảo trì thang máy trong tòa nhà.
+N|Both elevators will be out of service on Saturday, May 10, from 8:00 A.M. to 5:00 P.M.|Cả hai thang máy sẽ ngừng hoạt động thứ Bảy ngày 10 tháng 5, từ 8 giờ sáng đến 5 giờ chiều.
+N|A contractor will inspect them and replace several old parts.|Nhà thầu sẽ kiểm tra và thay vài bộ phận cũ.
+N|If you plan to work that day, please use the stairs at the north end of the lobby.|Nếu hôm đó bạn định đi làm, hãy dùng cầu thang ở đầu phía bắc của sảnh.
+N|The stairs near the parking garage will be locked.|Cầu thang gần nhà để xe sẽ bị khóa.
+N|Large deliveries cannot be accepted, so ask your suppliers to come on another day.|Không nhận được hàng cồng kềnh, nên hãy nhờ nhà cung cấp tới vào ngày khác.
+N|Tenants who have difficulty with stairs should call the building supervisor by Thursday.|Người thuê nào khó đi cầu thang nên gọi quản lý tòa nhà trước thứ Năm.
+?|What will happen on May 10?|Some equipment will be repaired|The lobby will be painted|New tenants will arrive|The garage will be cleaned|=Nhà thầu kiểm tra và thay bộ phận cũ của thang máy.
+?|Which stairs can people use?|The ones at the north end|The ones near the garage|The ones behind the office|All of them|="use the stairs at the north end of the lobby".
+?|What should tenants tell their suppliers?|To come on a different day|To use the garage|To call the contractor|To bring smaller boxes|="ask your suppliers to come on another day".
+# t4@Thư từ, điện thoại|E-mail: Changing an Appointment|E-mail xin đổi lịch hẹn với khách hàng.
+N|To: Mr. Alan Reyes. From: Sofia Lund.|Gửi: Ông Alan Reyes. Từ: Sofia Lund.
+N|I am sorry, but I have to reschedule our meeting on Tuesday.|Rất xin lỗi, tôi phải dời cuộc họp thứ Ba của chúng ta.
+N|Our client in Oslo has asked me to visit their factory that day, and I could not refuse.|Khách hàng của chúng tôi ở Oslo nhờ tôi tới thăm nhà máy hôm đó, và tôi không thể từ chối.
+N|Would Thursday at 10:00 or Friday at 2:00 suit you?|10 giờ thứ Năm hoặc 2 giờ thứ Sáu có tiện cho ông không?
+N|I have attached the brochure that you requested, along with the new price list.|Tôi gửi kèm tập giới thiệu mà ông yêu cầu, cùng bảng giá mới.
+N|Please look at page four, where we describe the larger model.|Xin ông xem trang bốn, ở đó có mô tả mẫu lớn hơn.
+N|I think that it would fit your warehouse better than the one we discussed.|Tôi nghĩ nó hợp với kho của ông hơn mẫu mà ta đã bàn.
+?|Why is Ms. Lund changing the meeting?|She must visit another customer|She is ill|Her factory is closed|She lost the price list|=Khách ở Oslo nhờ cô tới thăm nhà máy đúng hôm đó.
+?|What did Mr. Reyes ask for earlier?|A brochure|A discount|A larger office|A trip to Oslo|="the brochure that you requested".
+?|What does Ms. Lund suggest?|A different model might be better|The price is too low|The warehouse is too small|The meeting should be canceled|="it would fit your warehouse better than the one we discussed".
+# t4@Nhân sự|Employee of the Month: Rita Boyd|Bản tin công ty về nhân viên của tháng.
+N|Rita Boyd has been a receptionist here for nine years, and she knows almost every visitor by name.|Rita Boyd làm lễ tân ở đây chín năm, và chị nhớ tên hầu hết khách tới.
+N|Last month a taxi driver returned a briefcase that contained $4,000 but no address.|Tháng trước, một tài xế taxi trả lại chiếc cặp có 4.000 đô la nhưng không có địa chỉ.
+N|Rita found a restaurant receipt inside and called the restaurant.|Rita tìm thấy một hóa đơn nhà hàng bên trong và gọi tới nhà hàng đó.
+N|The owner remembered the customer, and by evening the briefcase was back in his hands.|Chủ quán nhớ ra vị khách, và tới tối chiếc cặp đã về tay ông.
+N|He turned out to be a buyer for a large hotel company.|Hóa ra ông là người mua hàng cho một tập đoàn khách sạn lớn.
+N|Two weeks later he placed an order with us.|Hai tuần sau, ông đặt hàng của chúng ta.
+N|"I didn't do it for the order," Rita says. "I did it because he must have been so worried."|"Tôi không làm vì đơn hàng," Rita nói. "Tôi làm vì chắc ông ấy lo lắm."
+?|How did Rita find the owner of the briefcase?|She used a receipt|She asked the driver|She found an address|She put up a notice|="found a restaurant receipt inside and called the restaurant".
+?|What happened two weeks later?|The man became a customer|Rita was given a new job|The driver returned|The hotel closed|="he placed an order with us".
+?|Why did Rita help?|She understood how the man felt|She wanted a bonus|Her manager told her to|She knew the hotel company|="because he must have been so worried".
+# t4@Nhân sự|Internship at Delgado Architects|Tin tuyển thực tập sinh ở công ty kiến trúc.
+N|Delgado Architects is offering a three-month internship to students in their final year.|Delgado Architects nhận thực tập ba tháng cho sinh viên năm cuối.
+N|The intern will assist with drawings, visit building sites, and prepare materials for client meetings.|Thực tập sinh sẽ phụ vẽ, đi công trường và chuẩn bị tài liệu cho các buổi gặp khách.
+N|No experience is necessary, but applicants must know how to use at least one design program.|Không cần kinh nghiệm, nhưng phải biết dùng ít nhất một phần mềm thiết kế.
+N|The position is paid, and lunch is provided.|Vị trí này có lương và có bữa trưa.
+N|Interns who do well may be invited to stay as trainees after graduation.|Thực tập sinh làm tốt có thể được mời ở lại làm nhân viên tập sự sau khi tốt nghiệp.
+N|To apply, send three examples of your work and a short letter by March 31.|Để ứng tuyển, gửi ba mẫu bài làm của bạn và một lá thư ngắn trước ngày 31 tháng 3.
+N|Please do not call the office; we will answer every letter.|Xin đừng gọi tới văn phòng; chúng tôi sẽ trả lời mọi lá thư.
+?|Who can apply?|Students who are about to graduate|Experienced architects|Anyone who lives nearby|Clients of the company|="students in their final year".
+?|What skill is required?|Using design software|Speaking two languages|Driving to building sites|Cooking lunch|="know how to use at least one design program".
+?|What should applicants NOT do?|Telephone the company|Write a letter|Send examples of their work|Apply before March 31|="Please do not call the office".
+# t4@Nhà đất, đồ dùng|Two Apartments for Rent|Hai tin cho thuê căn hộ để so sánh.
+N|Apartment A: Two bedrooms on Lake Street, fourth floor, no elevator. $980 a month, heating included.|Căn A: Hai phòng ngủ ở phố Lake, tầng bốn, không thang máy. 980 đô la mỗi tháng, gồm tiền sưởi.
+N|The kitchen was renovated last year. Pets are welcome.|Bếp được sửa mới năm ngoái. Được nuôi thú cưng.
+N|Available from June 1. One month's rent is required as a deposit.|Vào ở từ 1 tháng 6. Đặt cọc một tháng tiền nhà.
+N|Apartment B: One bedroom downtown, ground floor, with a small garden. $1,050 a month. Tenants pay for heating.|Căn B: Một phòng ngủ ở trung tâm, tầng trệt, có vườn nhỏ. 1.050 đô la mỗi tháng. Người thuê tự trả tiền sưởi.
+N|It is a two-minute walk from the train station. No pets, please.|Đi bộ hai phút là tới ga tàu. Không nuôi thú cưng.
+N|Available immediately. No deposit for tenants with a letter from a former owner.|Vào ở ngay. Không cần cọc nếu có thư của chủ nhà cũ.
+?|Which person should choose Apartment A?|A person who has a dog|A person who cannot climb stairs|A person who needs a home today|A person who wants a garden|=Căn A cho nuôi thú cưng, căn B thì không.
+?|What is an advantage of Apartment B?|It is close to public transportation|It has two bedrooms|Heating is included|It is cheaper|="a two-minute walk from the train station".
+?|How can a tenant avoid paying a deposit for Apartment B?|By showing a letter|By paying early|By living there for a year|By working in the garden|="with a letter from a former owner".
+# t4@Mua sắm, thanh toán|Return Policy|Quy định đổi trả hàng của một cửa hàng.
+N|You may return any item within thirty days if you have the receipt.|Bạn được trả lại mọi món hàng trong ba mươi ngày nếu có hóa đơn.
+N|We will refund the full price in the same way that you paid.|Chúng tôi hoàn đủ tiền theo đúng cách bạn đã trả.
+N|If you do not have a receipt, we can offer a voucher for the current price of the item.|Nếu không có hóa đơn, chúng tôi có thể đưa phiếu mua hàng theo giá hiện tại của món đó.
+N|Electrical goods must be returned in their original box.|Đồ điện phải trả lại trong hộp gốc.
+N|If such an item is defective, bring it back at any time during the one-year warranty.|Nếu đồ điện bị lỗi, hãy mang lại bất cứ lúc nào trong một năm bảo hành.
+N|For health reasons, we cannot take back food, makeup, or earrings.|Vì lý do vệ sinh, chúng tôi không nhận lại đồ ăn, mỹ phẩm hay hoa tai.
+N|Items bought in our outlet store can be exchanged but not refunded.|Hàng mua ở cửa hàng giảm giá được đổi nhưng không được hoàn tiền.
+?|What will a customer without a receipt get?|A voucher|Cash|Nothing|A new receipt|="we can offer a voucher".
+?|Which item can never be returned?|A pair of earrings|A radio with its box|A shirt with a receipt|A broken lamp|="we cannot take back food, makeup, or earrings".
+?|What is true about the outlet store?|It does not give money back|It sells only food|It has no warranty desk|It is open for thirty days|="can be exchanged but not refunded".
+# t4@Mua sắm, thanh toán|A Late Payment|Hai lá thư về một hóa đơn trả trễ.
+N|Dear Ms. Pappas, our records show that invoice 3308 for $640 was due on April 15 and has not been paid.|Kính gửi bà Pappas, sổ sách cho thấy hóa đơn 3308 trị giá 640 đô la đến hạn ngày 15 tháng 4 và chưa được trả.
+N|Please send the amount by May 5, or a charge of 3 percent will be added. Finley Office Supply.|Xin gửi số tiền trước ngày 5 tháng 5, nếu không sẽ cộng thêm phí 3 phần trăm. Finley Office Supply.
+N|Dear Finley Office Supply, I was surprised to receive your letter.|Kính gửi Finley Office Supply, tôi ngạc nhiên khi nhận được thư của quý công ty.
+N|I paid this invoice at your store on April 12, and the cashier gave me a receipt. A copy is enclosed.|Tôi đã trả hóa đơn này tại cửa hàng ngày 12 tháng 4, và thu ngân đã đưa biên lai. Tôi gửi kèm bản sao.
+N|As you will see, the invoice number on it is 3380, so I suspect that someone typed it incorrectly.|Như quý công ty thấy, số hóa đơn trên đó là 3380, nên tôi ngờ có người đã gõ nhầm.
+N|Please correct your records and confirm this in writing. Irene Pappas.|Xin sửa lại sổ sách và xác nhận bằng văn bản. Irene Pappas.
+?|What did Finley Office Supply believe?|A customer had not paid|A cashier had made a mistake|An order was lost|A price was too high|=Thư đầu nói hóa đơn 3308 chưa được trả.
+?|What probably caused the problem?|Two numbers were switched|The payment was too small|The letter arrived late|The store was closed|=3308 bị gõ thành 3380.
+?|What does Ms. Pappas want?|A written confirmation|A refund of $640|A new cashier|More time to pay|="confirm this in writing".
+# t4@Mua sắm, thanh toán|Why Free Samples Work|Bài báo: vì sao phát mẫu thử lại bán được hàng.
+N|A grocery store in Ohio once gave away small pieces of cheese for a single afternoon.|Có lần một cửa hàng tạp hóa ở Ohio phát những miếng phô mai nhỏ trong đúng một buổi chiều.
+N|Sales of that cheese rose by 600 percent, although it was the most expensive one in the shop.|Doanh số loại phô mai đó tăng 600 phần trăm, dù nó đắt nhất tiệm.
+N|Taste is only part of the explanation.|Vị ngon chỉ là một phần lời giải thích.
+N|When someone gives us something, even a tiny gift, we feel that we should give something back.|Khi ai đó cho ta thứ gì, dù chỉ là món quà bé xíu, ta thấy mình nên đáp lại.
+N|A smile from the person holding the tray makes the feeling stronger.|Nụ cười của người bưng khay khiến cảm giác ấy mạnh hơn.
+N|If you want to protect your wallet, the experts offer simple advice.|Nếu muốn giữ ví tiền, chuyên gia có lời khuyên đơn giản.
+N|Take the sample, say thank you, and walk once around the store before you decide.|Nhận mẫu, nói cảm ơn, và đi một vòng quanh cửa hàng rồi hãy quyết định.
+?|What was surprising about the cheese?|It sold well although it cost a lot|It was given away for a week|It came from another country|It had no taste|=Loại đắt nhất mà doanh số tăng 600%.
+?|According to the article, why do people buy after a free sample?|They feel they owe something|They are very hungry|They forget the price|They want another gift|="we feel that we should give something back".
+?|What do experts advise?|Waiting before buying|Refusing every sample|Shopping in the afternoon|Leaving your wallet at home|=Đi một vòng quanh cửa hàng rồi hãy quyết định.
+# t4@Mua sắm, thanh toán|Membership at Budget Barn|Quảng cáo thẻ thành viên của siêu thị.
+N|Join Budget Barn today and start saving at all 85 of our stores.|Hãy gia nhập Budget Barn hôm nay và bắt đầu tiết kiệm ở cả 85 cửa hàng của chúng tôi.
+N|A basic card costs $30 a year and gives you 5 percent off every purchase.|Thẻ cơ bản 30 đô la mỗi năm, giảm 5 phần trăm mỗi lần mua.
+N|A gold card costs $60 and gives you 10 percent off, free delivery, and an extra hour of shopping on Sunday mornings.|Thẻ vàng 60 đô la, giảm 10 phần trăm, giao hàng miễn phí và thêm một giờ mua sắm vào sáng Chủ nhật.
+N|Students and anyone over sixty-five pay half price for either card.|Sinh viên và người trên sáu mươi lăm tuổi được mua một trong hai thẻ với nửa giá.
+N|If you are not happy, cancel within ninety days, and we will return the fee.|Nếu không hài lòng, hãy hủy trong chín mươi ngày, chúng tôi sẽ trả lại phí.
+N|The discount cannot be used for gasoline, medicine, or gift cards.|Không áp dụng giảm giá cho xăng, thuốc và thẻ quà tặng.
+?|How much does a gold card cost for a student?|$30|$60|$15|$45|=Nửa giá của 60 là 30.
+?|What can only gold card members do?|Shop early on Sundays|Get a discount|Cancel their card|Buy gift cards|="an extra hour of shopping on Sunday mornings".
+?|Which purchase will NOT be cheaper with a card?|Medicine|Vegetables|A blanket|Shoes|="cannot be used for gasoline, medicine, or gift cards".
+# t4@Đi công tác|Itinerary for Ms. Okafor|Lịch trình công tác hai ngày.
+N|Monday, 7:20 A.M.: Flight to Vienna. Please be at the airport by 5:45.|Thứ Hai, 7 giờ 20 sáng: Bay đi Vienna. Xin có mặt ở sân bay trước 5 giờ 45.
+N|10:30 A.M.: A driver will meet you at the exit. Your hotel room will not be ready until 2:00, but you can leave your luggage at the front desk.|10 giờ 30 sáng: Tài xế đón ở cửa ra. Phòng khách sạn 2 giờ mới xong, nhưng chị có thể gửi hành lý ở lễ tân.
+N|1:00 P.M.: Lunch with Mr. Gruber from the Vienna branch. He does not eat meat.|1 giờ chiều: Ăn trưa với ông Gruber của chi nhánh Vienna. Ông ấy không ăn thịt.
+N|3:00 P.M.: Factory tour. Wear flat, closed shoes.|3 giờ chiều: Tham quan nhà máy. Hãy đi giày bệt, kín mũi.
+N|Tuesday, 9:00 A.M.: Contract meeting at the hotel, second floor.|Thứ Ba, 9 giờ sáng: Họp hợp đồng tại khách sạn, tầng hai.
+N|4:15 P.M.: Flight home. If the meeting runs late, there is another flight at 8:30.|4 giờ 15 chiều: Bay về. Nếu họp kéo dài, còn một chuyến lúc 8 giờ 30 tối.
+?|What can Ms. Okafor do at the hotel on Monday morning?|Leave her bags|Go to her room|Sign the contract|Meet Mr. Gruber|=Phòng 2 giờ mới xong, nhưng gửi được hành lý.
+?|Why is Mr. Gruber's diet mentioned?|To help choose a restaurant|To explain why he is ill|To plan the factory tour|To order food on the flight|=Ông không ăn thịt nên cần chọn quán phù hợp cho bữa trưa.
+?|What should she do if Tuesday's meeting is long?|Take a later flight|Stay another night|Call the driver|Cancel the tour|="there is another flight at 8:30".
+# t4@Đi công tác|Lost Luggage|Thư khách gửi hãng bay về hành lý thất lạc.
+N|I flew from Lima to Madrid on September 3, flight CR 208, and my suitcase did not arrive.|Tôi bay từ Lima tới Madrid ngày 3 tháng 9, chuyến CR 208, và vali của tôi không tới.
+N|It is a medium blue case with a red ribbon on the handle.|Đó là vali cỡ vừa màu xanh dương, có dải ruy băng đỏ ở tay cầm.
+N|Your staff at the airport were kind and told me that it would be delivered within two days.|Nhân viên của quý hãng ở sân bay rất tử tế và nói sẽ giao trong hai ngày.
+N|That was a week ago.|Đó là một tuần trước.
+N|I had to buy a suit for my conference, and I enclose the receipt for $210.|Tôi phải mua một bộ com lê để dự hội nghị, và tôi gửi kèm hóa đơn 210 đô la.
+N|What worries me most, however, is a notebook that belonged to my grandfather.|Tuy nhiên, điều tôi lo nhất là cuốn sổ tay của ông tôi.
+N|It has no value to anyone else, but I cannot replace it.|Với người khác nó chẳng đáng gì, nhưng tôi không thể thay thế nó.
+N|Please tell me what you are doing to find my case. Marcela Rojas.|Xin cho tôi biết quý hãng đang làm gì để tìm vali. Marcela Rojas.
+?|How long has Ms. Rojas been waiting?|One week|Two days|One month|Three days|="That was a week ago."
+?|Why did she buy a suit?|She needed it for an event|It was cheap|Her old one was damaged|It was a gift|="I had to buy a suit for my conference".
+?|What does she care about most?|A family object|The price of the suitcase|Her conference papers|A red ribbon|=Cuốn sổ tay của ông cô.
+# t4@Giải trí|Summer Concerts in the Square|Lịch hòa nhạc mùa hè ngoài trời.
+N|The city is happy to present six free concerts in Market Square this July and August.|Thành phố vui mừng tổ chức sáu buổi hòa nhạc miễn phí ở quảng trường Market vào tháng 7 và 8.
+N|Every Friday at 7:00 P.M., a different band will play on the outdoor stage.|Mỗi thứ Sáu lúc 7 giờ tối, một ban nhạc khác nhau chơi trên sân khấu ngoài trời.
+N|There are only 200 chairs, so we suggest that you bring a blanket or arrive early.|Chỉ có 200 ghế, nên bạn nên mang theo chăn trải hoặc tới sớm.
+N|Food and drinks will be sold by local cafés; please do not bring glass bottles.|Các quán cà phê địa phương bán đồ ăn uống; xin đừng mang chai thủy tinh.
+N|Parking downtown will be difficult, but the number 9 bus will run every ten minutes until midnight.|Đỗ xe ở trung tâm sẽ khó, nhưng xe buýt số 9 chạy mười phút một chuyến tới nửa đêm.
+N|If it rains, the concert will be moved to Sunday at the same time.|Nếu mưa, buổi diễn dời sang Chủ nhật cùng giờ.
+?|Why should people come early?|There are not many seats|The concerts are short|The food will run out|The bus stops at seven|="There are only 200 chairs".
+?|What should people leave at home?|Glass bottles|Blankets|Chairs|Food|="please do not bring glass bottles".
+?|What happens if the weather is bad?|The concert takes place on another day|The concert is held inside|Tickets are refunded|A different band plays|=Dời sang Chủ nhật.
+# t4@Kỹ thuật|How to Take Care of Your Battery|Hướng dẫn giữ pin laptop bền lâu.
+N|The battery in your laptop will last for about 800 charges if you treat it well.|Pin laptop dùng được khoảng 800 lần sạc nếu bạn giữ gìn tốt.
+N|Heat is its worst enemy. Never leave the computer in a parked car or use it on a bed, where air cannot reach it.|Nóng là kẻ thù số một. Đừng bao giờ để máy trong xe đỗ hoặc dùng trên giường, nơi không khí không lọt tới.
+N|You do not have to wait until the battery is empty; in fact, it is better to charge it when it falls to 20 percent.|Bạn không cần đợi hết pin; thật ra nên sạc khi còn 20 phần trăm.
+N|If you will not use the computer for a month or more, leave the battery half full and store it in a cool, dry place.|Nếu từ một tháng trở lên không dùng, hãy để pin còn một nửa và cất nơi mát, khô.
+N|Use only the charger that came in the box.|Chỉ dùng bộ sạc có trong hộp.
+N|Cheap copies look identical, but they can damage the machine and even start a fire.|Đồ nhái rẻ tiền trông y hệt, nhưng có thể làm hỏng máy, thậm chí gây cháy.
+?|Why should a laptop not be used on a bed?|It may become too hot|It may fall|It may get dirty|It may lose its connection|=Không khí không lọt tới nên máy bị nóng.
+?|When is the best time to charge the battery?|When 20 percent is left|When it is empty|When it is half full|Every morning|="better to charge it when it falls to 20 percent".
+?|What is said about cheap chargers?|They can be dangerous|They work more slowly|They look different|They are sold in the box|="can damage the machine and even start a fire".
+# t4@Đào tạo|Evening Courses This Autumn|Thông tin các lớp học buổi tối mùa thu.
+N|Accounting for Beginners: Mondays, 6:30 to 8:30, twelve weeks, $240. The textbook is included.|Kế toán cho người mới: thứ Hai, 6 giờ 30 đến 8 giờ 30, mười hai tuần, 240 đô la. Gồm sách giáo khoa.
+N|Business Writing: Tuesdays and Thursdays, 6:00 to 7:30, six weeks, $260. Bring your own laptop.|Viết trong công việc: thứ Ba và thứ Năm, 6 giờ đến 7 giờ 30, sáu tuần, 260 đô la. Tự mang laptop.
+N|Speaking in Public: Wednesdays, 7:00 to 9:00, eight weeks, $300. No more than ten students.|Nói trước đám đông: thứ Tư, 7 giờ đến 9 giờ, tám tuần, 300 đô la. Không quá mười học viên.
+N|All instructors work in the fields that they teach.|Mọi giảng viên đều đang làm trong lĩnh vực mình dạy.
+N|If you enroll in two courses, you will receive 15 percent off the second.|Nếu đăng ký hai lớp, bạn được giảm 15 phần trăm cho lớp thứ hai.
+N|You may attend the first class of any course before you pay.|Bạn được học thử buổi đầu của bất kỳ lớp nào trước khi đóng tiền.
+?|Which course finishes first?|Business Writing|Accounting for Beginners|Speaking in Public|They finish together|=Viết trong công việc chỉ sáu tuần.
+?|What is special about Speaking in Public?|The class is small|The book is free|It meets twice a week|It is the cheapest|="No more than ten students."
+?|What can students do before paying?|Try one class|Meet all the instructors|Borrow a laptop|Take a test|="You may attend the first class of any course before you pay."
+# t4@Kho hàng|New Rules for the Loading Dock|Quy định mới ở khu bốc dỡ hàng.
+N|From Monday, every truck must have an appointment before it can use the loading dock.|Từ thứ Hai, xe tải nào cũng phải đặt giờ trước mới được vào khu bốc dỡ.
+N|Drivers can book a time on our website up to one week ahead.|Tài xế có thể đặt giờ trên trang web trước tối đa một tuần.
+N|Trucks that arrive more than thirty minutes late will have to wait until the next free time.|Xe tới trễ hơn ba mươi phút phải chờ đến lượt trống tiếp theo.
+N|Engines must be turned off while goods are being unloaded.|Phải tắt máy xe trong lúc dỡ hàng.
+N|Our staff will count the boxes together with the driver, and both must sign the form.|Nhân viên chúng tôi đếm thùng cùng tài xế, và cả hai phải ký vào mẫu đơn.
+N|If any box is damaged, take a photo before it is moved.|Nếu có thùng bị hỏng, hãy chụp ảnh trước khi di chuyển.
+N|Last month the average truck waited 95 minutes. With this system, we hope to bring that down to 20.|Tháng trước mỗi xe chờ trung bình 95 phút. Với cách này, chúng tôi mong giảm còn 20.
+?|What must a driver do before coming?|Reserve a time|Sign a form|Take a photo|Call the staff|="every truck must have an appointment".
+?|A truck has an appointment at 9:00 and arrives at 9:45. What will happen?|It will wait for a free space|It will be unloaded at once|It will be sent home|It will pay a fine|=Trễ hơn 30 phút thì phải chờ lượt trống.
+?|What is the purpose of the new rules?|To shorten waiting times|To hire fewer drivers|To save fuel|To sell more goods|=Mong giảm từ 95 xuống 20 phút.
+# t4@Kho hàng|Out of Stock|Trao đổi giữa cửa hàng và kho về hàng hết.
+N|Store, Monday: We have sold all the garden chairs, and customers are still asking for them. Can you send forty more?|Cửa hàng, thứ Hai: Chúng tôi bán hết ghế sân vườn rồi mà khách vẫn hỏi. Gửi thêm bốn mươi cái được không?
+N|Warehouse, Monday: We have only sixteen. The next shipment from Vietnam is due on June 20.|Kho, thứ Hai: Chỉ còn mười sáu. Chuyến hàng tiếp theo từ Việt Nam về ngày 20 tháng 6.
+N|Store, Tuesday: Please send the sixteen today. Is the green model available?|Cửa hàng, thứ Ba: Vậy gửi mười sáu cái hôm nay nhé. Mẫu màu xanh lá còn không?
+N|Warehouse, Tuesday: Yes, plenty, but it costs $8 more.|Kho, thứ Ba: Còn nhiều, nhưng đắt hơn 8 đô la.
+N|Store, Tuesday: Then send twenty-four green ones as well. I'll ask our manager if we can sell them at the same price until the white ones arrive.|Cửa hàng, thứ Ba: Vậy gửi thêm hai mươi tư cái xanh. Tôi sẽ hỏi quản lý xem có bán cùng giá được không cho đến khi ghế trắng về.
+N|Warehouse, Tuesday: They are already on the truck.|Kho, thứ Ba: Hàng lên xe rồi nhé.
+?|What is the store's problem?|A popular product has sold out|A shipment was damaged|The prices are too high|The truck is late|="We have sold all the garden chairs".
+?|How many chairs is the store getting in total this week?|40|16|24|64|=16 ghế trắng + 24 ghế xanh.
+?|What does the store want to do with the green chairs?|Sell them for the price of the white ones|Return them in June|Paint them white|Give them to the manager|="sell them at the same price".
+# t4@Khảo sát, ý kiến|What Commuters Told Us|Kết quả khảo sát người đi làm bằng xe buýt.
+N|Last month we gave a questionnaire to 900 people who take the bus to work.|Tháng trước chúng tôi phát bảng hỏi cho 900 người đi làm bằng xe buýt.
+N|We expected complaints about the fare, but only 12 percent mentioned it.|Chúng tôi nghĩ họ sẽ kêu về giá vé, nhưng chỉ 12 phần trăm nhắc tới.
+N|The most common problem was not knowing when the next bus would come.|Vấn đề hay gặp nhất là không biết khi nào có chuyến tiếp theo.
+N|"I don't mind waiting ten minutes," one person wrote. "I mind not knowing if it is ten or forty."|"Tôi không ngại chờ mười phút," một người viết. "Tôi ngại không biết là mười hay bốn mươi."
+N|Because of these answers, we will put electronic signs at sixty stops by the end of the year.|Từ những câu trả lời này, chúng tôi sẽ đặt bảng điện tử ở sáu mươi trạm trước cuối năm.
+N|Each sign costs about as much as a used car, but it is still far cheaper than buying more buses.|Mỗi bảng tốn bằng một chiếc ô tô cũ, nhưng vẫn rẻ hơn nhiều so với mua thêm xe buýt.
+?|What surprised the bus company?|Few people complained about the price|Few people answered the questions|Most people drive to work|Most people like waiting|=Chỉ 12% nhắc tới giá vé.
+?|What do passengers want most?|Information about arrival times|Cheaper tickets|More seats|Newer buses|="not knowing when the next bus would come".
+?|What will the company do?|Install signs at bus stops|Buy sixty buses|Raise the fare|Send another questionnaire|="put electronic signs at sixty stops".
+# t4@Quy định|Photography in the Factory|Quy định chụp ảnh trong nhà máy.
+N|Visitors often ask whether they may take pictures during a tour.|Khách tham quan hay hỏi có được chụp ảnh không.
+N|In the entrance hall and the showroom, you are welcome to do so.|Ở sảnh vào và phòng trưng bày, xin cứ tự nhiên.
+N|In all other areas, photography is prohibited unless you have written permission from the public relations office.|Ở mọi khu vực khác, cấm chụp ảnh trừ khi có văn bản cho phép của phòng đối ngoại.
+N|This rule protects both our designs and the privacy of our workers.|Quy định này bảo vệ thiết kế của chúng tôi lẫn sự riêng tư của công nhân.
+N|Guides will ask you to put your phone in a small bag, which stays with you but cannot be opened until the end of the tour.|Hướng dẫn viên sẽ mời bạn bỏ điện thoại vào một túi nhỏ, bạn vẫn giữ túi nhưng không mở được cho đến khi kết thúc.
+N|If you need to make an urgent call, tell your guide, who will take you to an exit and open the bag.|Nếu cần gọi gấp, hãy nói với hướng dẫn viên, họ sẽ đưa bạn ra lối thoát và mở túi.
+?|Where may visitors take pictures freely?|In the showroom|Near the machines|In the offices|At the exits|="In the entrance hall and the showroom".
+?|What is one reason for the rule?|To respect the workers|To save time|To sell more postcards|To prevent accidents|="protects both our designs and the privacy of our workers".
+?|What happens to visitors' phones during a tour?|They stay with the visitors in a closed bag|They are kept at the entrance|They are given to the guide|They must be left at home|="which stays with you but cannot be opened".

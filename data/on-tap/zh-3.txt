@@ -5,7 +5,7 @@
 如果[rúguǒ] 有[yǒu] 问题[wèntí] ， 就[jiù] 给[gěi] 我[wǒ] 打电话[dǎdiànhuà] 。|Nếu có vấn đề thì gọi cho tôi.
 我[wǒ] 终于[zhōngyú] 把[bǎ] 工作[gōngzuò] 做[zuò] 完[wán] 了[le] 。|Cuối cùng tôi cũng làm xong việc.
 新[xīn] 来[lái] 的[de] 同事[tóngshì] 很[hěn] 热情[rèqíng] 。|Đồng nghiệp mới đến rất nhiệt tình.
-他[tā] 除了[chúle] 上班[shàngbān] ， 还[hái] 在[zài] 学[xué] 英语[yīngyǔ] 。|Ngoài đi làm anh ấy còn học tiếng Anh.
+他[tā] 除了[chúle] 上班[shàngbān] ， 还[hái] 在[zài] 学[xué] 英语[Yīngyǔ] 。|Ngoài đi làm anh ấy còn học tiếng Anh.
 这件[zhèjiàn] 事[shì] 必须[bìxū] 今天[jīntiān] 完成[wánchéng] 。|Việc này phải hoàn thành hôm nay.
 公司[gōngsī] 离[lí] 地铁站[dìtiězhàn] 不远[bùyuǎn] 。|Công ty không xa ga tàu điện ngầm.
 # Học tập
@@ -99,7 +99,7 @@
 我们[wǒmen] 是[shì] 在[zài] 大学[dàxué] 认识[rènshi] 的[de] 。|Chúng tôi quen nhau ở đại học.
 他[tā] 说话[shuōhuà] 的[de] 声音[shēngyīn] 很大[hěndà] 。|Giọng nói của anh ấy rất to.
 # Thời tiết, thiên nhiên
-秋天[qiūtiān] 是[shì] 北京[běijīng] 最好[zuìhǎo] 的[de] 季节[jìjié] 。|Mùa thu là mùa đẹp nhất ở Bắc Kinh.
+秋天[qiūtiān] 是[shì] 北京[Běijīng] 最好[zuìhǎo] 的[de] 季节[jìjié] 。|Mùa thu là mùa đẹp nhất ở Bắc Kinh.
 刮风[guāfēng] 了[le] ， 把[bǎ] 窗户[chuānghu] 关上[guānshàng] 吧[ba] 。|Có gió rồi, đóng cửa sổ lại đi.
 雨[yǔ] 越[yuè] 下[xià] 越[yuè] 大[dà] ， 我们[wǒmen] 走[zǒu] 不了[bùliǎo] 了[le] 。|Mưa càng lúc càng to, chúng ta không đi được nữa.
 天[tiān] 慢慢[mànmàn] 黑下来[hēixiàlái] 了[le] 。|Trời từ từ tối xuống.
@@ -267,7 +267,7 @@
 你[nǐ] 可以[kěyǐ] 再[zài] 解释[jiěshì] 一下[yíxià] 吗[ma] ？|Bạn giải thích lại được không?
 坐[zuò] 高铁[gāotiě] 很[hěn] 快[kuài] 。|Đi tàu cao tốc rất nhanh.
 他[tā] 从[cóng] 楼梯[lóutī] 走[zǒu] 上去[shàngqù] 。|Anh ấy đi lên bằng cầu thang.
-我[wǒ] 想[xiǎng] 请[qǐng] 一[yī] 天[tiān] 假[jiǎ] 。|Tôi muốn xin nghỉ một ngày.
+我[wǒ] 想[xiǎng] 请[qǐng] 一[yī] 天[tiān] 假[jià] 。|Tôi muốn xin nghỉ một ngày.
 瓶子[píngzi] 里[lǐ] 没有[méiyǒu] 水[shuǐ] 了[le] 。|Trong chai hết nước rồi.
 我[wǒ] 把[bǎ] 文件[wénjiàn] 发给[fāgěi] 你[nǐ] 了[le] 。|Tôi gửi tài liệu cho bạn rồi.
 请[qǐng] 写[xiě] 你[nǐ] 的[de] 邮箱[yóuxiāng] 。|Hãy viết địa chỉ email của bạn.
@@ -287,7 +287,7 @@
 越[yuè] 南[nán] 在[zài] 东南亚[dōngnányà] 。|Việt Nam ở Đông Nam Á.
 他们[tāmen] 夫妻[fūqī] 俩[liǎ] 从来[cónglái] 不[bù] 吵架[chǎojià] 。|Hai vợ chồng họ chưa bao giờ cãi nhau.
 下雨[xiàyǔ] 了[le] ， 穿[chuān] 雨衣[yǔyī] 吧[ba] 。|Mưa rồi, mặc áo mưa vào đi.
-后来[hòulái] 他[tā] 去[qù] 了[le] 北京[běijīng] 。|Về sau anh ấy đã đến Bắc Kinh.
+后来[hòulái] 他[tā] 去[qù] 了[le] 北京[Běijīng] 。|Về sau anh ấy đã đến Bắc Kinh.
 他们[tāmen] 四[sì] 点[diǎn] 放学[fàngxué] 。|Họ tan học lúc 4 giờ.
 #7 Câu có ngữ pháp
 我[wǒ] 比[bǐ] 他[tā] 早[zǎo] 到[dào] 十分钟[shífēnzhōng] 。|Tôi đến sớm hơn anh ấy mười phút.
@@ -299,14 +299,14 @@
 天气[tiānqì] 一会儿[yíhuìr] 冷[lěng] ， 一会儿[yíhuìr] 热[rè] 。|Thời tiết lúc lạnh lúc nóng.
 他[tā] 唱[chàng] 歌唱[gēchàng] 得[de] 很[hěn] 好[hǎo] 。|Anh ấy hát rất hay.
 只要[zhǐyào] 努力[nǔlì] ， 就[jiù] 会[huì] 成功[chénggōng] 。|Chỉ cần nỗ lực là sẽ thành công.
-除了[chúle] 英语[yīngyǔ] ， 他[tā] 还[hái] 会[huì] 说[shuō] 法语[fǎyǔ] 。|Ngoài tiếng Anh anh ấy còn nói được tiếng Pháp.
+除了[chúle] 英语[Yīngyǔ] ， 他[tā] 还[hái] 会[huì] 说[shuō] 法语[fǎyǔ] 。|Ngoài tiếng Anh anh ấy còn nói được tiếng Pháp.
 雨[yǔ] 越[yuè] 下[xià] 越[yuè] 大[dà] 。|Mưa càng lúc càng to.
 #7 Câu với từ vựng
 这儿[zhèr] 的[de] 夏天[xiàtiān] 非常[fēicháng] 热[rè] 。|Mùa hè ở đây cực kỳ nóng.
 你[nǐ] 上[shàng] 几[jǐ] 年级[niánjí] ？|Bạn học lớp mấy?
 北方[běifāng] 的[de] 冬天[dōngtiān] 很[hěn] 冷[lěng] 。|Mùa đông ở miền Bắc rất lạnh.
 春天[chūntiān] 花[huā] 都[dōu] 开[kāi] 了[le] 。|Mùa xuân hoa đều nở.
-我[wǒ] 前天[qiántiān] 见[jiàn] 过[guò] 他[tā] 。|Hôm kia tôi đã gặp anh ấy.
+我[wǒ] 前天[qiántiān] 见[jiàn] 过[guo] 他[tā] 。|Hôm kia tôi đã gặp anh ấy.
 你[nǐ] 先[xiān] 忙[máng] ， 我们[wǒmen] 以后[yǐhòu] 再[zài] 聊[liáo] 。|Bạn cứ làm đi, mình nói chuyện sau.
 这里[zhèlǐ] 四季[sìjì] 都[dōu] 很[hěn] 漂亮[piàoliang] 。|Nơi này bốn mùa đều đẹp.
 蛋糕[dàngāo] 让[ràng] 弟弟[dìdi] 给[gěi] 吃[chī] 了[le] 。|Bánh bị em trai ăn mất rồi.
@@ -380,6 +380,6 @@
 欢迎[huānyíng] 你[nǐ] 来[lái] 我[wǒ] 家[jiā] 做客[zuòkè] 。|Chào mừng bạn đến nhà tôi chơi.
 命运[mìngyùn] 掌握[zhǎngwò] 在[zài] 自己[zìjǐ] 手[shǒu] 中[zhōng] 。|Vận mệnh nằm trong tay mình.
 妈妈[māma] 很[hěn] 关心[guānxīn] 我[wǒ] 。|Mẹ rất quan tâm đến tôi.
-他[tā] 很[hěn] 受[shòu] 学生[xuéshēng] 喜爱[xǐ’ài] 。|Thầy rất được học sinh yêu mến.
+他[tā] 很[hěn] 受[shòu] 学生[xuésheng] 喜爱[xǐ’ài] 。|Thầy rất được học sinh yêu mến.
 别[bié] 着急[zháojí] ， 慢[màn] 慢[màn] 来[lái] 。|Đừng vội, cứ từ từ.
 孩子[háizi] 想[xiǎng] 吃[chī] 冰激凌[bīngjīlíng] 。|Đứa trẻ muốn ăn kem.

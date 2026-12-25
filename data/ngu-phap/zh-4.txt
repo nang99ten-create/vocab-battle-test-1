@@ -65,7 +65,7 @@ Bị, dùng trong văn nói|我[wǒ] 的[de] 伞[sǎn] 让[ràng] 他[tā] 拿�
 # 将
 Đem, lấy (như 把, văn viết)|请[qǐng] 将[jiāng] 手机[shǒujī] 关掉[guāndiào] 。|Xin hãy tắt điện thoại.|Điện thoại sắp tắt.|Xin hãy bật điện thoại.|Điện thoại đã tắt.
 # 作为
-Với tư cách là|作为[zuòwéi] 学生[xuéshēng] ， 我们[wǒmen] 应该[yīnggāi] 努力学习[nǔlìxuéxí] 。|Là học sinh, chúng ta nên chăm học.|Muốn làm học sinh phải chăm học.|Học sinh làm việc chăm chỉ hơn học.|Chúng ta chăm học hơn học sinh.
+Với tư cách là|作为[zuòwéi] 学生[xuésheng] ， 我们[wǒmen] 应该[yīnggāi] 努力学习[nǔlìxuéxí] 。|Là học sinh, chúng ta nên chăm học.|Muốn làm học sinh phải chăm học.|Học sinh làm việc chăm chỉ hơn học.|Chúng ta chăm học hơn học sinh.
 # 对于
 Đối với (vấn đề, sự việc)|对于[duìyú] 这个[zhège] 问题[wèntí] ， 我[wǒ] 没有[méiyǒu] 意见[yìjiàn] 。|Đối với vấn đề này tôi không có ý kiến.|Vấn đề này trái với ý kiến tôi.|Tôi có ý kiến về vấn đề này.|Ý kiến của tôi là một vấn đề.
 # 按照

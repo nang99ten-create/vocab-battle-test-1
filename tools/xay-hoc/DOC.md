@@ -33,3 +33,9 @@ Các script ở đây là bản lưu để tham khảo, cần tải thêm kuromo
 Viết vào `data/bai-moi/sua-nghia.txt` (`cấp|từ|nghĩa mới|chữ mới|cách đọc mới`, nghĩa `x` = bỏ từ) rồi chạy `sua-nghia.cjs`, `tim.cjs`. Đổi nghĩa thì từ giữ mã cũ ở cột 5 của `data/hoc/*.txt`, nên tiến độ, câu ví dụ và hình của người học không mất.
 Bỏ một từ trùng: thêm mã cũ -> mã từ còn lại vào `DOI` trong `public/tu-hoc.js` để tiến độ chuyển sang. Tên từ còn nằm trong `data/thu-tu/*` thì sửa ở đó, chạy lại `giao-trinh.cjs`, xem lại `SOBAI`.
 Thay câu ví dụ quá khó hoặc sai nghĩa: thêm dòng vào `data/vi-du/thay.txt` rồi chạy `vi-du-them.cjs --thay`.
+
+## Bài đọc theo cấp và sửa cách đọc (25/12/2026)
+- Đoạn văn viết riêng cho từng cấp: `data/truyen/theo-cap/<cấp>.txt` (khuôn ghi ở đầu `bai-moi.cjs`). Sửa xong chạy `node tools/xay-hoc/bai-moi.cjs <cấp>`.
+- Đoạn văn chỉ nằm ở bài 2, 5, 8… (đúng bài mà nhiệm vụ hằng ngày giao đọc). Mẫu `tr-vua`, `tr-cao`, `tr-sau` mỗi mẫu chỉ thuộc một cấp của mỗi thứ tiếng, không dùng lại ở cấp khác.
+- Cách đọc bị máy gán sai (了 liǎo, 很长 zhǎng, 七時 ななじ…): thêm luật vào `tools/xay-hoc/sua-doc.cjs` rồi chạy nó, đừng sửa tay trong `public/hoc`.
+- Từ dễ nằm nhầm cấp cao: chuyển bằng dòng `<từ` trong `data/bo-sung/<cấp thấp>.txt`, rồi thêm mã từ vào `XUONG` ở `public/tu-hoc.js` để tiến độ cũ không bị kẹt mục ôn.

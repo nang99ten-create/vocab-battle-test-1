@@ -1,0 +1,178 @@
+# t3@Văn phòng|A New Coffee Machine|Thông báo máy pha cà phê mới ở văn phòng.
+N|Good news! There is a new coffee machine in the kitchen on the second floor.|Tin vui! Có máy pha cà phê mới trong bếp tầng hai.
+N|Coffee and tea are free for all staff.|Cà phê và trà miễn phí cho mọi nhân viên.
+N|Please bring your own cup, because we will stop buying paper cups next week.|Hãy mang cốc riêng, vì tuần sau công ty ngừng mua cốc giấy.
+N|After you use the machine, press the green button to clean it.|Dùng xong, hãy bấm nút xanh lá để rửa máy.
+N|If the red light is on, do not try to fix it yourself. Call Mia at extension 14.|Nếu đèn đỏ sáng, đừng tự sửa. Hãy gọi Mia, số máy lẻ 14.
+N|The old machine still works. If you would like to take it home, speak to Mia before Friday.|Máy cũ vẫn chạy được. Nếu muốn mang về nhà, hãy nói với Mia trước thứ Sáu.
+?|What must employees bring?|A cup|Money|Some tea|A key|="Please bring your own cup".
+?|What should people do when the red light is on?|Call Mia|Press the green button|Clean the machine|Use the old machine|="Call Mia at extension 14."
+?|What can someone do with the old machine?|Take it home|Sell it to Mia|Move it to the second floor|Fix it on Friday|="If you would like to take it home, speak to Mia".
+# t3@Thư từ, điện thoại|A Phone Message|Lời nhắn điện thoại ghi lại cho đồng nghiệp.
+N|For: Mr. Hall. From: Ms. Grant, City Bank. Time: 11:20.|Gửi: Ông Hall. Từ: Bà Grant, City Bank. Lúc: 11 giờ 20.
+N|Ms. Grant called about your meeting tomorrow.|Bà Grant gọi về cuộc gặp ngày mai của ông.
+N|She cannot come at two o'clock because her train arrives later than she thought.|Bà không tới lúc hai giờ được vì tàu tới muộn hơn bà nghĩ.
+N|She can be here at half past three instead.|Thay vào đó bà có thể tới lúc ba giờ rưỡi.
+N|She also needs a copy of last year's report. She would like to read it on the train.|Bà cũng cần một bản báo cáo năm ngoái. Bà muốn đọc trên tàu.
+N|Please send it by e-mail this afternoon and call her back before five.|Xin gửi qua e-mail chiều nay và gọi lại cho bà trước năm giờ.
+N|I told her that you were at lunch. Nina.|Tôi đã nói với bà là ông đang đi ăn trưa. Nina.
+?|Why did Ms. Grant call?|To change the time of a meeting|To ask about lunch|To buy a train ticket|To open a bank account|=Bà không tới lúc 2 giờ được, xin đổi sang 3 giờ 30.
+?|When can Ms. Grant arrive?|At 3:30|At 2:00|At 5:00|At 11:20|="half past three".
+?|What should Mr. Hall send?|A report|A ticket|A letter|A photo|="a copy of last year's report".
+# t3@Thư từ, điện thoại|A Thank-You Letter|Thư cảm ơn sau chuyến thăm nhà máy.
+N|Dear Mr. Costa,|Kính gửi ông Costa,
+N|Thank you for showing our class around your chocolate factory last Thursday.|Cảm ơn ông đã dẫn lớp chúng tôi tham quan nhà máy sô-cô-la hôm thứ Năm vừa rồi.
+N|The students have talked about nothing else since then.|Từ hôm đó các em không nói chuyện gì khác.
+N|They were surprised that one small bean needs so many steps before it becomes chocolate.|Các em ngạc nhiên vì một hạt nhỏ phải qua nhiều bước như vậy mới thành sô-cô-la.
+N|Several of them now want to be engineers, and one wants to be your official taster.|Vài em giờ muốn làm kỹ sư, và một em muốn làm người nếm chính thức của ông.
+N|I am sending some pictures that they drew for you and your workers.|Tôi gửi kèm vài bức tranh các em vẽ tặng ông và công nhân.
+N|We hope to visit you again next year. Yours sincerely, Emma Reed.|Chúng tôi mong năm sau lại được tới thăm. Trân trọng, Emma Reed.
+?|Who is Emma Reed?|A teacher|A factory worker|An engineer|A student|="our class", bà viết thay cho cả lớp.
+?|What surprised the students?|How much work it takes to make chocolate|How large the factory was|How many people worked there|How expensive chocolate is|="needs so many steps before it becomes chocolate".
+?|What is in the envelope with the letter?|Drawings|Chocolate|Photographs of the factory|Money|="some pictures that they drew".
+# t3@Nhân sự|Help Wanted: Weekend Driver|Tin tuyển tài xế cuối tuần.
+N|Green Basket needs a driver to bring fruit and vegetables to our customers.|Green Basket cần tài xế giao rau quả cho khách.
+N|You will work on Saturdays and Sundays from 6 A.M. to noon.|Bạn làm thứ Bảy và Chủ nhật, từ 6 giờ sáng tới trưa.
+N|You need a driver's license and a friendly manner. We will give you the van.|Bạn cần bằng lái và thái độ thân thiện. Chúng tôi có sẵn xe tải nhỏ.
+N|The boxes can weigh up to fifteen kilograms, so you should be strong.|Thùng hàng nặng tới mười lăm ki lô gam, nên bạn cần khỏe.
+N|We pay $18 an hour, and you can take home a free box of vegetables every week.|Chúng tôi trả 18 đô la một giờ, và mỗi tuần bạn được mang về một thùng rau miễn phí.
+N|Come to the shop any morning this week and ask for Tony.|Hãy tới cửa hàng bất kỳ sáng nào trong tuần này và hỏi gặp Tony.
+?|What is NOT needed for this job?|A car|A driver's license|A friendly manner|Free weekends|=Cửa hàng có sẵn xe: "We will give you the van."
+?|How long does the driver work each day?|Six hours|Twelve hours|Eight hours|Four hours|=Từ 6 giờ sáng tới 12 giờ trưa.
+?|What does the driver get besides money?|Vegetables|A van|Lunch|A license|="a free box of vegetables every week".
+# t3@Nhà đất, đồ dùng|Moving Day Checklist|Danh sách việc cần làm trước ngày chuyển nhà.
+N|Four weeks before: Choose a moving company and ask for the price in writing.|Trước bốn tuần: Chọn công ty chuyển nhà và hỏi giá bằng văn bản.
+N|Two weeks before: Tell the post office, your bank, and your doctor about your new address.|Trước hai tuần: Báo địa chỉ mới cho bưu điện, ngân hàng và bác sĩ.
+N|One week before: Pack the things that you do not use every day. Write the name of the room on every box.|Trước một tuần: Đóng gói những thứ không dùng hằng ngày. Ghi tên phòng lên mỗi thùng.
+N|One day before: Empty the refrigerator. Put your keys, papers, and medicine in a small bag and keep it with you.|Trước một ngày: Dọn sạch tủ lạnh. Để chìa khóa, giấy tờ và thuốc vào túi nhỏ và luôn mang theo người.
+N|On the day: Walk through every room before you leave. Look inside the cupboards.|Đúng ngày: Đi qua từng phòng trước khi rời đi. Nhìn vào trong các tủ.
+N|Many people forget what is behind the bathroom door.|Nhiều người quên thứ ở sau cánh cửa phòng tắm.
+?|What should people do two weeks before moving?|Give others their new address|Empty the refrigerator|Pack every box|Choose a company|=Báo địa chỉ mới cho bưu điện, ngân hàng, bác sĩ.
+?|What should be written on each box?|The name of a room|The new address|The price|The date|="Write the name of the room on every box."
+?|Why should people keep a small bag with them?|It holds important things|It is easy to lose|It has food in it|It belongs to the company|=Túi đựng chìa khóa, giấy tờ, thuốc.
+# t3@Nhà đất, đồ dùng|The Neighbor's Tree|Hai mẩu giấy nhắn giữa hai người hàng xóm.
+N|Dear neighbor, the big tree in your garden is beautiful, but it now covers our kitchen window.|Chào bác hàng xóm, cái cây lớn trong vườn bác rất đẹp, nhưng giờ nó che cửa sổ bếp nhà chúng tôi.
+N|We need a lamp even at noon. Could you please cut the lowest branches? Joan and Pete, number 12.|Giữa trưa chúng tôi cũng phải bật đèn. Bác cắt giúp mấy cành thấp nhất được không ạ? Joan và Pete, nhà số 12.
+N|Dear Joan and Pete, I am so sorry. I never go to that side of the house, so I did not know.|Chào Joan và Pete, tôi rất xin lỗi. Tôi không bao giờ ra phía đó của nhà nên không biết.
+N|A man will come on Saturday to cut the branches.|Thứ Bảy sẽ có người tới cắt cành.
+N|There will be a lot of wood. Would you like some for your fireplace?|Sẽ có rất nhiều gỗ. Anh chị có muốn lấy một ít cho lò sưởi không?
+N|Please come over for tea when he has finished. Harriet, number 14.|Khi ông ấy làm xong, mời anh chị sang uống trà. Harriet, nhà số 14.
+?|What is Joan and Pete's problem?|Their kitchen is dark|Their window is broken|Their garden is too small|Their lamp does not work|=Cây che cửa sổ bếp, giữa trưa vẫn phải bật đèn.
+?|Why did Harriet not do anything before?|She had not seen the problem|She did not like her neighbors|She was away|She had no money|="I never go to that side of the house, so I did not know."
+?|What does Harriet offer?|Wood and tea|A new lamp|Help in the kitchen|A small tree|=Mời lấy gỗ và sang uống trà.
+# t3@Nhà hàng, tiệc|Lunch Menu Changes|Thông báo thay đổi thực đơn bữa trưa.
+N|Starting Monday, the Sunny Side Café will serve lunch from 11:30 to 3:00.|Từ thứ Hai, quán Sunny Side phục vụ bữa trưa từ 11 giờ 30 đến 3 giờ.
+N|You asked for more dishes without meat, so we have added a mushroom burger and a bean soup.|Quý khách muốn thêm món không thịt, nên chúng tôi thêm bánh kẹp nấm và súp đậu.
+N|The soup comes with bread and costs $6.|Súp ăn kèm bánh mì, giá 6 đô la.
+N|The fish of the day will now be fresh from Harbor Market, but only on Tuesdays and Fridays.|Món cá trong ngày giờ là cá tươi từ chợ Harbor, nhưng chỉ có thứ Ba và thứ Sáu.
+N|We have stopped selling soda. Try our lemon tea instead; the first glass is free this week.|Chúng tôi ngừng bán nước ngọt. Hãy thử trà chanh; tuần này ly đầu miễn phí.
+N|If you have a food allergy, please tell your waiter before you order.|Nếu bạn dị ứng món nào, hãy nói với người phục vụ trước khi gọi món.
+?|Why did the café add new dishes?|Customers wanted them|Meat became too expensive|A new cook arrived|The market closed|="You asked for more dishes without meat".
+?|On which day can a customer order fish?|Friday|Monday|Wednesday|Saturday|="only on Tuesdays and Fridays".
+?|What is free this week?|A glass of lemon tea|A bowl of soup|A burger|Bread|="the first glass is free this week".
+# t3@Mua sắm, thanh toán|Online Order Problem|E-mail khiếu nại đơn hàng sai cỡ.
+N|To: Customer Service. From: Leo Park. Order number: 88412.|Gửi: Chăm sóc khách hàng. Từ: Leo Park. Số đơn: 88412.
+N|I ordered a pair of black boots, size 42, on March 2.|Tôi đặt một đôi ủng đen cỡ 42 ngày 2 tháng 3.
+N|Today I received brown boots in size 42. They fit well, but the color is wrong.|Hôm nay tôi nhận được ủng nâu cỡ 42. Đi vừa, nhưng sai màu.
+N|I need black ones for my new job, which begins next Monday.|Tôi cần đôi đen cho công việc mới, bắt đầu thứ Hai tới.
+N|Can you send the right pair before then?|Bên bạn gửi đúng đôi trước hôm đó được không?
+N|If not, I would like my money back, and I will buy them in a store.|Nếu không, tôi muốn được trả tiền, và tôi sẽ mua ở cửa hàng.
+N|Please also tell me how to return the brown boots. I hope that I do not have to pay for the postage.|Cũng xin cho biết cách trả lại đôi nâu. Tôi mong không phải trả bưu phí.
+?|What is wrong with the boots?|The color|The size|The price|The quality|="the color is wrong".
+?|Why does Leo need the boots soon?|He is starting a job|He is going on a trip|The store is closing|Winter is coming|="my new job, which begins next Monday".
+?|What will Leo do if the boots cannot arrive in time?|Ask for a refund|Keep the brown pair|Order another size|Change his job|="I would like my money back".
+# t3@Đi công tác|Hotel Information Card|Thẻ thông tin cho khách ở khách sạn.
+N|Welcome to the Garden Hotel. Breakfast is served on the top floor from 6:30 to 10:00.|Chào mừng tới khách sạn Garden. Bữa sáng phục vụ ở tầng trên cùng từ 6 giờ 30 đến 10 giờ.
+N|If you must leave earlier, call the front desk before 9 P.M., and we will prepare a box for you.|Nếu phải đi sớm hơn, hãy gọi lễ tân trước 9 giờ tối, chúng tôi sẽ chuẩn bị một hộp mang đi.
+N|The Wi-Fi password is your room number and your family name.|Mật khẩu Wi-Fi là số phòng và họ của bạn.
+N|A free bus goes to the airport every hour. Tell us your flight time, and we will save you a seat.|Xe buýt miễn phí ra sân bay mỗi giờ một chuyến. Cho biết giờ bay, chúng tôi sẽ giữ chỗ.
+N|Please leave your room by 11:00 on your last day.|Xin trả phòng trước 11 giờ vào ngày cuối.
+N|You can leave your bags with us until the evening.|Bạn có thể gửi hành lý tới tối.
+?|What can a guest get if he or she leaves at 5 A.M.?|Breakfast in a box|Breakfast on the top floor|A free room|A later bus|="we will prepare a box for you".
+?|How often does the airport bus leave?|Once an hour|Once a day|Every thirty minutes|Only in the evening|="every hour".
+?|What may guests do after 11:00 on the last day?|Leave their luggage at the hotel|Stay in their room|Have breakfast|Change the password|="You can leave your bags with us until the evening."
+# t3@Y tế, bảo hiểm|Before Your Appointment|Dặn dò trước khi đi khám.
+N|Your appointment with Dr. Weiss is on Thursday, April 4, at 8:45 A.M.|Lịch hẹn của bạn với bác sĩ Weiss là thứ Năm ngày 4 tháng 4, 8 giờ 45 sáng.
+N|Please arrive fifteen minutes early to fill out a form.|Xin tới sớm mười lăm phút để điền mẫu đơn.
+N|Do not eat anything after midnight, because the nurse will take some blood. You may drink water.|Đừng ăn gì sau nửa đêm, vì y tá sẽ lấy máu. Bạn được uống nước.
+N|Bring your insurance card and a list of the medicines that you take.|Hãy mang thẻ bảo hiểm và danh sách thuốc bạn đang uống.
+N|If you cannot come, call us at least one day before. Otherwise, you will have to pay $25.|Nếu không tới được, hãy gọi trước ít nhất một ngày. Nếu không, bạn phải trả 25 đô la.
+N|The results will be sent to you in about a week.|Kết quả sẽ gửi cho bạn sau khoảng một tuần.
+?|What time should the patient arrive?|8:30|8:45|9:00|8:15|=Sớm 15 phút so với 8 giờ 45.
+?|What may the patient have on Thursday morning before the visit?|Water|Coffee and bread|Breakfast|Fruit|="You may drink water."
+?|When does a person have to pay $25?|When he or she misses the visit without calling|When he or she forgets the card|When he or she arrives early|When the results are late|=Không báo trước ít nhất một ngày thì phải trả 25 đô la.
+# t3@Giải trí|Book Club News|Bản tin câu lạc bộ đọc sách.
+N|Our book club met last night, and eighteen people came, more than ever before.|Câu lạc bộ sách họp tối qua, mười tám người tới, đông nhất từ trước tới nay.
+N|We talked about "The Long Road." Half of us loved it, and the other half could not finish it.|Chúng tôi nói về cuốn "The Long Road". Một nửa rất thích, nửa kia đọc không nổi tới cuối.
+N|That made it the best discussion of the year.|Nhờ vậy đó là buổi bàn luận hay nhất năm.
+N|Next month we will read a short book of travel stories by Anna Berg.|Tháng sau chúng tôi đọc một cuốn truyện du lịch ngắn của Anna Berg.
+N|The writer lives in our town, and she has promised to join us.|Tác giả sống ở thị trấn này, và cô đã hứa tới dự.
+N|Because we need more space, we will meet in the library, not in Sam's living room.|Vì cần thêm chỗ, chúng tôi sẽ họp ở thư viện chứ không ở phòng khách nhà Sam.
+N|Please bring one question for her and something small to eat.|Hãy mang một câu hỏi cho cô ấy và chút đồ ăn nhẹ.
+?|Why was the discussion good?|People had different opinions|Everyone finished the book|The writer was there|The book was short|=Nửa thích, nửa không đọc nổi nên bàn luận sôi nổi.
+?|What is special about the next meeting?|The author will come|It will be in Sam's house|There will be no book|It will be the last one|="she has promised to join us".
+?|Why will the club meet in the library?|The old place is too small|The library is quiet|Sam is moving|The books are free there|="Because we need more space".
+# t3@Kỹ thuật|Your New Phone: First Steps|Các bước đầu tiên với điện thoại mới.
+N|Open the back of the phone with the small tool in the box and put in your card.|Mở nắp lưng bằng dụng cụ nhỏ trong hộp và lắp thẻ của bạn vào.
+N|Charge the phone for two hours before you turn it on.|Sạc điện thoại hai tiếng trước khi bật.
+N|Choose your language and enter the date.|Chọn ngôn ngữ và nhập ngày tháng.
+N|To move the photos from your old phone, place the two phones next to each other and press "Copy."|Để chuyển ảnh từ máy cũ, đặt hai máy cạnh nhau rồi bấm "Copy".
+N|This may take an hour if you have many pictures, so do not use either phone until it is finished.|Nếu nhiều ảnh có thể mất một tiếng, nên đừng dùng máy nào cho đến khi xong.
+N|Keep the box and the receipt. You will need both if the phone has a problem in the first year.|Hãy giữ hộp và hóa đơn. Nếu máy hỏng trong năm đầu, bạn cần cả hai.
+?|What should you do before turning on the phone?|Charge it|Copy the photos|Enter the date|Call the shop|="Charge the phone for two hours before you turn it on."
+?|How can you move your pictures?|By putting the phones side by side|By using the small tool|By sending them by e-mail|By changing the card|="place the two phones next to each other and press 'Copy'".
+?|Why should you keep the box?|You may need it if something goes wrong|It is expensive|The card is inside|It protects the old phone|=Máy hỏng trong năm đầu thì cần cả hộp lẫn hóa đơn.
+# t3@Đào tạo|A Day with a New Worker|Lịch ngày đầu tiên đi làm của nhân viên mới.
+N|9:00: Meet your team leader, Omar, at the main door. He will give you a name card.|9 giờ: Gặp trưởng nhóm Omar ở cửa chính. Anh sẽ đưa bạn thẻ tên.
+N|9:30: Watch a short film about safety. There will be a test with ten questions.|9 giờ 30: Xem phim ngắn về an toàn. Sẽ có bài kiểm tra mười câu.
+N|You need eight correct answers. If you do not pass, you can try again after lunch.|Bạn cần đúng tám câu. Nếu không đạt, sau bữa trưa được làm lại.
+N|11:00: Visit the four departments and learn who does what.|11 giờ: Thăm bốn phòng ban và biết ai làm việc gì.
+N|12:30: Lunch with your team. The company pays today.|12 giờ 30: Ăn trưa cùng nhóm. Hôm nay công ty mời.
+N|1:30: Sit with a partner and watch how he or she works. Ask as many questions as you like.|1 giờ 30: Ngồi cùng một người bạn hướng dẫn và xem họ làm. Cứ hỏi thoải mái.
+N|4:30: Tell Omar one thing that was not clear. Then go home and rest.|4 giờ 30: Nói với Omar một điều bạn chưa rõ. Rồi về nhà nghỉ ngơi.
+?|What happens if a new worker gets seven correct answers?|He or she takes the test again|He or she goes home|He or she passes|He or she watches a longer film|=Cần 8 câu đúng, không đạt thì làm lại sau bữa trưa.
+?|Who pays for lunch on the first day?|The company|Omar|The new worker|The partner|="The company pays today."
+?|What should a new worker do at 4:30?|Talk about something he or she did not understand|Take a test|Visit a department|Return the name card|="Tell Omar one thing that was not clear."
+# t3@Kho hàng|Please Check the Boxes|Lời nhắn về lô hàng vừa tới.
+N|Hi Ben, sixty boxes of glasses arrived this morning while you were at the bank.|Chào Ben, sáng nay lúc anh ở ngân hàng, sáu mươi thùng ly đã tới.
+N|I counted them and signed the paper, but I did not have time to open them.|Tôi đã đếm và ký giấy, nhưng chưa kịp mở ra.
+N|Three boxes on the left feel wet. Please open those first.|Ba thùng bên trái sờ thấy ướt. Anh mở mấy thùng đó trước nhé.
+N|If any glasses are broken, take a photo and send it to the seller today, because we can complain only within 24 hours.|Nếu ly nào vỡ, hãy chụp ảnh gửi người bán ngay hôm nay, vì ta chỉ được khiếu nại trong 24 giờ.
+N|Do not put the boxes near the back door. It rained in there last night.|Đừng để thùng gần cửa sau. Tối qua mưa hắt vào đó.
+N|I will be back at four. Thanks! Carla|Bốn giờ tôi về. Cảm ơn nhé! Carla
+?|What did Carla do with the boxes?|She counted them|She opened them|She moved them outside|She sent them back|="I counted them and signed the paper".
+?|Why must Ben act quickly?|There is little time to complain|The bank is closing|Carla is leaving the company|The seller is coming at four|="we can complain only within 24 hours".
+?|Why should the boxes not be near the back door?|They could get wet|They could be stolen|They would block the way|They are too heavy|="It rained in there last night."
+# t3@Môi trường|Clean River Day|Lời kêu gọi dọn sông cuối tuần.
+N|Last year, 140 people came to Clean River Day and took two tons of garbage out of the water.|Năm ngoái, 140 người tới Ngày làm sạch sông và vớt hai tấn rác khỏi nước.
+N|We found bottles, bicycles, and even a piano.|Chúng tôi tìm thấy chai lọ, xe đạp, và cả một cây đàn piano.
+N|This year we will meet at the old bridge on Sunday, May 18, at 9:00.|Năm nay chúng ta gặp nhau ở cây cầu cũ, Chủ nhật 18 tháng 5, lúc 9 giờ.
+N|We will give you gloves and bags. Wear old clothes and strong shoes.|Chúng tôi phát găng tay và túi. Hãy mặc đồ cũ và đi giày chắc.
+N|Children are welcome, but they must stay on the grass with an adult.|Trẻ em được tham gia, nhưng phải ở trên cỏ cùng người lớn.
+N|At noon there will be free soup for everyone.|Buổi trưa có súp miễn phí cho mọi người.
+N|The fish are coming back. Last week a boy saw one near the school.|Cá đang quay lại. Tuần trước một cậu bé thấy một con gần trường.
+?|What should people bring or wear?|Strong shoes|Gloves|Bags|Soup|=Găng tay và túi được phát, chỉ cần đồ cũ và giày chắc.
+?|What is the rule for children?|They cannot go into the water|They cannot come|They must wear gloves|They must bring a bag|="they must stay on the grass with an adult".
+?|What does the last part show?|The river is getting cleaner|The school teaches fishing|The boy fell into the river|There is no more garbage|=Cá quay lại nghĩa là nước sạch hơn.
+# t3@Khảo sát, ý kiến|Your Opinion, Please|Phiếu góp ý của một phòng tập.
+N|Thank you for using City Gym. Your answers help us improve.|Cảm ơn bạn đã tập ở City Gym. Câu trả lời của bạn giúp chúng tôi tốt hơn.
+N|How often do you come? Three times a week, usually before work.|Bạn tới bao lâu một lần? Ba lần một tuần, thường trước giờ làm.
+N|What do you like most? The trainers. They remember my name and my bad knee.|Bạn thích gì nhất? Huấn luyện viên. Họ nhớ tên tôi và cái đầu gối đau của tôi.
+N|What should we change? The music is too loud at seven in the morning.|Chúng tôi nên thay đổi gì? Bảy giờ sáng mà nhạc to quá.
+N|Also, two of the five showers have had no hot water since January.|Với lại, hai trong năm vòi sen không có nước nóng từ tháng 1.
+N|Would you tell a friend about us? I already have. She joined last week.|Bạn có giới thiệu chúng tôi cho bạn bè không? Tôi giới thiệu rồi. Cô ấy đăng ký tuần trước.
+N|Name (not necessary): Paula D.|Tên (không bắt buộc): Paula D.
+?|When does Paula usually go to the gym?|In the morning|At noon|In the evening|Only on weekends|="usually before work".
+?|What problem does Paula report?|Some showers are cold|The trainers are rude|The gym is too far|The music is too quiet|="two of the five showers have had no hot water".
+?|What did Paula do last week or before?|She told a friend about the gym|She hurt her knee|She became a trainer|She stopped coming|="I already have. She joined last week."
+# t3@Quy định|Library Rules|Nội quy thư viện.
+N|You can borrow six books at a time and keep them for three weeks.|Bạn được mượn sáu cuốn mỗi lần và giữ trong ba tuần.
+N|If nobody else is waiting for a book, you can keep it for three more weeks. Just ask us or use the website.|Nếu không ai khác đang chờ, bạn được giữ thêm ba tuần. Chỉ cần hỏi hoặc dùng trang web.
+N|Late books cost 20 cents a day.|Trả trễ mất 20 xu mỗi ngày.
+N|You can drink water at the tables, but please eat outside.|Bạn được uống nước ở bàn, nhưng xin ăn ở bên ngoài.
+N|The second floor is for quiet study, so turn off your phone there.|Tầng hai để học yên tĩnh, nên hãy tắt điện thoại ở đó.
+N|On the first floor you may talk softly.|Ở tầng một bạn được nói chuyện khẽ.
+N|If you lose your card, tell us at once. A new one costs $2.|Nếu mất thẻ, hãy báo ngay. Làm thẻ mới tốn 2 đô la.
+?|How long can a person keep a book if nobody is waiting for it?|Six weeks|Three weeks|Two weeks|As long as he or she likes|=Ba tuần cộng thêm ba tuần.
+?|What is allowed at the tables?|Drinking water|Eating|Making phone calls|Playing music|="You can drink water at the tables".
+?|A book is ten days late. How much must the reader pay?|$2|20 cents|$10|$6|=20 xu x 10 ngày = 2 đô la.

@@ -53,7 +53,7 @@ Cố tình dành riêng, cất công|我[wǒ] 特意[tèyì] 给[gěi] 你[nǐ] 
 # 不时
 Chốc chốc, thỉnh thoảng|他[tā] 不时[bùshí] 看看[kànkàn] 手表[shǒubiǎo] 。|Chốc chốc anh ấy lại nhìn đồng hồ.|Anh ấy không nhìn đồng hồ.|Anh ấy nhìn đồng hồ một lần.|Đồng hồ của anh ấy chạy sai.
 # 大都
-Phần lớn đều|这里[zhèlǐ] 的[de] 学生[xuéshēng] 大都[dàdū] 住校[zhùxiào] 。|Học sinh ở đây phần lớn ở nội trú.|Học sinh ở đây không ai ở nội trú.|Học sinh ở đây đến từ thủ đô.|Ít học sinh ở đây ở nội trú.
+Phần lớn đều|这里[zhèlǐ] 的[de] 学生[xuésheng] 大都[dàdū] 住校[zhùxiào] 。|Học sinh ở đây phần lớn ở nội trú.|Học sinh ở đây không ai ở nội trú.|Học sinh ở đây đến từ thủ đô.|Ít học sinh ở đây ở nội trú.
 # 净
 Toàn là, chỉ|别[bié] 净[jìng] 说好听[shuōhǎotīng] 的[de] 。|Đừng chỉ toàn nói lời hay.|Đừng nói lời hay cho sạch.|Hãy nói lời hay.|Lời nói này rất hay.
 # 不禁

@@ -113,7 +113,7 @@ A|啊[a] ， 对不起[duìbuqǐ] ！ 谢谢[xièxie] 你[nǐ] 。|A, xin lỗi!
 A|你[nǐ] 会[huì] 说[shuō] 汉语[Hànyǔ] 吗[ma] ？|Bạn biết nói tiếng Trung không?
 B|会[huì] 一点儿[yìdiǎnr] 。 我[wǒ] 学[xué] 了[le] 三[sān] 个[gè] 月[yuè] 。|Biết một chút. Mình học được ba tháng rồi.
 A|你[nǐ] 的[de] 老师[lǎoshī] 是[shì] 中国[Zhōngguó] 人[rén] 吗[ma] ？|Thầy cô của bạn là người Trung Quốc à?
-B|是[shì] ， 她[tā] 是[shì] 北京[běijīng] 人[rén] ， 非常[fēicháng] 好[hǎo] 。|Đúng, cô ấy là người Bắc Kinh, rất tốt.
+B|是[shì] ， 她[tā] 是[shì] 北京[Běijīng] 人[rén] ， 非常[fēicháng] 好[hǎo] 。|Đúng, cô ấy là người Bắc Kinh, rất tốt.
 A|写[xiě] 汉字[Hànzì] 难[nán] 不[bù] 难[nán] ？|Viết chữ Hán có khó không?
 B|很[hěn] 难[nán] ， 但是[dànshì] 我[wǒ] 很[hěn] 喜欢[xǐhuan] 。|Khó lắm, nhưng mình rất thích.
 ?|B học tiếng Trung bao lâu rồi?|Ba tháng|Ba năm|Một tháng
@@ -121,7 +121,7 @@ B|很[hěn] 难[nán] ， 但是[dànshì] 我[wǒ] 很[hěn] 喜欢[xǐhuan] �
 ?|B thấy viết chữ Hán thế nào?|Khó nhưng thích|Dễ|Chán
 # 1|Ở quán cà phê|Khách mua đồ uống.
 A|你好[nǐhǎo] ， 你[nǐ] 想[xiǎng] 喝[hē] 什么[shénme] ？|Xin chào, bạn muốn uống gì?
-B|我[wǒ] 要[yào] 一杯[yībēi] 咖啡[kāfēi] 和[hé] 一杯[yībēi] 茶[chá] 。|Cho tôi một cà phê và một trà.
+B|我[wǒ] 要[yào] 一杯[yìbēi] 咖啡[kāfēi] 和[hé] 一杯[yìbēi] 茶[chá] 。|Cho tôi một cà phê và một trà.
 A|咖啡[kāfēi] 要[yào] 热[rè] 的[de] 吗[ma] ？|Cà phê uống nóng ạ?
 B|要[yào] 热[rè] 的[de] 。 多少[duōshao] 钱[qián] ？|Nóng nhé. Bao nhiêu tiền?
 A|一共[yígòng] 三十[sānshí] 块[kuài] 。|Tổng cộng ba mươi tệ.
@@ -213,7 +213,7 @@ B|也好[yěhǎo] ， 我[wǒ] 带[dài] 几[jǐ] 本[běn] 练习册[liànxíc�
 # 3|Nhờ trông mèo|Đi công tác nên nhờ hàng xóm.
 A|我[wǒ] 要[yào] 出差[chūchāi] 一[yí] 个[gè] 星期[xīngqī] ， 你[nǐ] 能[néng] 帮[bāng] 我[wǒ] 照顾[zhàogù] 小猫[xiǎomāo] 吗[ma] ？|Mình đi công tác một tuần, bạn trông mèo giúp mình được không?
 B|没[méi] 问题[wèntí] 。 它[tā] 一[yī] 天[tiān] 吃[chī] 几次[jǐcì] ？|Không vấn đề gì. Nó ăn một ngày mấy lần?
-A|早晚[zǎowǎn] 各[gè] 一次[yīcì] ， 别[bié] 给[gěi] 它[tā] 喝[hē] 牛奶[niúnǎi] ， 它[tā] 会[huì] 肚子[dùzi] 疼[téng] 。|Sáng tối mỗi bữa một lần, đừng cho uống sữa, nó sẽ đau bụng.
+A|早晚[zǎowǎn] 各[gè] 一次[yícì] ， 别[bié] 给[gěi] 它[tā] 喝[hē] 牛奶[niúnǎi] ， 它[tā] 会[huì] 肚子[dùzi] 疼[téng] 。|Sáng tối mỗi bữa một lần, đừng cho uống sữa, nó sẽ đau bụng.
 B|好[hǎo] ， 我[wǒ] 记住[jìzhù] 了[le] 。 钥匙[yàoshi] 放[fàng] 在[zài] 哪儿[nǎr] ？|Được, mình nhớ rồi. Chìa khóa để đâu?
 A|今天[jīntiān] 晚上[wǎnshang] 我[wǒ] 给[gěi] 你[nǐ] 送[sòng] 过去[guòqù] 。 回来[huílái] 请[qǐng] 你[nǐ] 吃饭[chīfàn] ！|Tối nay mình mang qua. Về mình mời bạn ăn cơm!
 B|别[bié] 客气[kèqi] ， 邻居[línjū] 应该[yīnggāi] 互相[hùxiāng] 帮忙[bāngmáng] 。|Đừng khách sáo, hàng xóm nên giúp nhau mà.
@@ -261,7 +261,7 @@ B|原来[yuánlái] 是[shì] 这样[zhèyàng] ！ 我[wǒ] 得[děi] 马上[m�
 ?|Lý do thật là gì?|Mẹ bạn ấy nhập viện|Bạn ấy quên|Bạn ấy đi công tác
 ?|B định làm gì?|Đi xin lỗi|Gọi điện mắng|Không gặp nữa
 # 5|Mở quán ăn|Bàn chuyện góp vốn.
-A|我[wǒ] 打算[dǎsuàn] 辞职[cízhí] 开[kāi] 一家[yījiā] 小[xiǎo] 餐馆[cānguǎn] ， 你[nǐ] 有[yǒu] 兴趣[xìngqù] 合作[hézuò] 吗[ma] ？|Tôi định nghỉ việc mở quán ăn nhỏ, anh có hứng hợp tác không?
+A|我[wǒ] 打算[dǎsuàn] 辞职[cízhí] 开[kāi] 一家[yìjiā] 小[xiǎo] 餐馆[cānguǎn] ， 你[nǐ] 有[yǒu] 兴趣[xìngqù] 合作[hézuò] 吗[ma] ？|Tôi định nghỉ việc mở quán ăn nhỏ, anh có hứng hợp tác không?
 B|餐饮[cānyǐn] 业[yè] 竞争[jìngzhēng] 那么[nàme] 激烈[jīliè] ， 你[nǐ] 做[zuò] 过[guo] 市场[shìchǎng] 调查[diàochá] 吗[ma] ？|Ngành ăn uống cạnh tranh gay gắt thế, anh khảo sát thị trường chưa?
 A|调查[diàochá] 过[guo] 了[le] ， 附近[fùjìn] 写字楼[xiězìlóu] 多[duō] ， 缺少[quēshǎo] 健康[jiànkāng] 的[de] 快餐[kuàicān] 。|Rồi, quanh đây nhiều cao ốc văn phòng, thiếu đồ ăn nhanh lành mạnh.
 B|想法[xiǎngfǎ] 不错[búcuò] ， 资金[zījīn] 方面[fāngmiàn] 还[hái] 差[chà] 多少[duōshao] ？|Ý hay đấy, vốn còn thiếu bao nhiêu?

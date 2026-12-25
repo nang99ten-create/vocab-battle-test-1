@@ -79,6 +79,6 @@ Nối động từ với lời nhận xét về nó|他[tā] 说[shuō] 得[de] 
 Trạng thái đang được duy trì|门[mén] 开[kāi] 着[zhe] 。|Cửa đang mở.|Cửa vừa đóng.|Hãy mở cửa.|Cửa không mở được.
 Nơi chốn + động từ + 着 để nói có gì ở đó|墙上[qiángshàng] 挂[guà] 着[zhe] 一张[yīzhāng] 照片[zhàopiàn] 。|Trên tường có treo một bức ảnh.|Hãy treo ảnh lên tường.|Bức ảnh rơi khỏi tường.|Tôi chụp ảnh bức tường.
 # 过
-Đã từng trải qua|我[wǒ] 去过[qùguò] 北京[běijīng] 。|Tôi đã từng đến Bắc Kinh.|Tôi đang ở Bắc Kinh.|Tôi sắp đi Bắc Kinh.|Tôi đi ngang qua Bắc Kinh.
+Đã từng trải qua|我[wǒ] 去过[qùguò] 北京[Běijīng] 。|Tôi đã từng đến Bắc Kinh.|Tôi đang ở Bắc Kinh.|Tôi sắp đi Bắc Kinh.|Tôi đi ngang qua Bắc Kinh.
 # Bổ ngữ thời lượng
 Hành động kéo dài bao lâu|我[wǒ] 学[xué] 了[le] 两年[liǎngnián] 汉语[Hànyǔ] 。|Tôi đã học tiếng Trung hai năm.|Hai năm trước tôi học tiếng Trung.|Hai năm nữa tôi học tiếng Trung.|Tôi học hai lớp tiếng Trung.

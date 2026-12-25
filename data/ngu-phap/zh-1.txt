@@ -6,7 +6,7 @@ Phủ định thói quen, ý muốn, tính chất|我[wǒ] 不[bù] 喝茶[hēch
 # 很・非常・太・真
 Chỉ mức độ cao của tính chất|今天[jīntiān] 非常[fēicháng] 热[rè] 。|Hôm nay cực kỳ nóng.|Hôm nay hơi nóng.|Hôm nay không nóng.|Hôm nay nóng hơn hôm qua.
 # 吗
-Biến câu kể thành câu hỏi có hay không|你[nǐ] 是[shì] 学生[xuéshēng] 吗[ma] ？|Bạn là học sinh à?|Bạn là học sinh.|Ai là học sinh?|Bạn không phải học sinh.
+Biến câu kể thành câu hỏi có hay không|你[nǐ] 是[shì] 学生[xuésheng] 吗[ma] ？|Bạn là học sinh à?|Bạn là học sinh.|Ai là học sinh?|Bạn không phải học sinh.
 # 什么
 Hỏi về đồ vật, sự việc: "cái gì"|你[nǐ] 喜欢[xǐhuan] 吃[chī] 什么[shénme] ？|Bạn thích ăn gì?|Bạn thích ăn ở đâu?|Bạn không thích ăn à?|Khi nào bạn ăn?
 # 们
@@ -23,7 +23,7 @@ Cuối câu, nhấn mạnh việc đang diễn ra|他[tā] 睡觉[shuìjiào] �
 # 哪
 Hỏi chọn trong nhiều cái: "nào"|你[nǐ] 是[shì] 哪[nǎ] 国人[guórén] ？|Bạn là người nước nào?|Nước bạn có bao nhiêu người?|Bạn có phải người Trung Quốc không?|Bạn ở nước ngoài à?
 # 几・多少
-Hỏi số lượng: 几 cho số nhỏ, 多少 cho số bất kỳ|你们[nǐmen] 学校[xuéxiào] 有[yǒu] 多少[duōshao] 学生[xuéshēng] ？|Trường các bạn có bao nhiêu học sinh?|Trường các bạn có nhiều học sinh.|Trường bạn có mấy lớp?|Học sinh trường nào đông?
+Hỏi số lượng: 几 cho số nhỏ, 多少 cho số bất kỳ|你们[nǐmen] 学校[xuéxiào] 有[yǒu] 多少[duōshao] 学生[xuésheng] ？|Trường các bạn có bao nhiêu học sinh?|Trường các bạn có nhiều học sinh.|Trường bạn có mấy lớp?|Học sinh trường nào đông?
 # 多 + tính từ
 Hỏi mức độ: bao nhiêu tuổi, bao lớn|你[nǐ] 的[de] 孩子[háizi] 多[duō] 大[dà] ？|Con bạn bao nhiêu tuổi?|Con bạn lớn thật.|Bạn có nhiều con không?|Con bạn có lớn không?
 # Lượng từ 个、本、件、口、块
@@ -60,7 +60,7 @@ Chỉ vị trí, đứng sau danh từ|猫[māo] 在[zài] 椅子[yǐzi] 下[xi�
 # 也
 Cũng|我[wǒ] 也[yě] 喜欢[xǐhuan] 猫[māo] 。|Tôi cũng thích mèo.|Tôi chỉ thích mèo.|Tôi không thích mèo.|Tôi thích mèo hơn.
 # 都
-Tất cả đều|我们[wǒmen] 都[dōu] 是[shì] 学生[xuéshēng] 。|Chúng tôi đều là học sinh.|Chúng tôi không phải học sinh.|Có người trong chúng tôi là học sinh.|Chỉ tôi là học sinh.
+Tất cả đều|我们[wǒmen] 都[dōu] 是[shì] 学生[xuésheng] 。|Chúng tôi đều là học sinh.|Chúng tôi không phải học sinh.|Có người trong chúng tôi là học sinh.|Chỉ tôi là học sinh.
 # 和
 Nối hai danh từ: "và, với"|我[wǒ] 和[hé] 他[tā] 是[shì] 同学[tóngxué] 。|Tôi và anh ấy là bạn học.|Tôi không phải bạn học anh ấy.|Tôi hay anh ấy là bạn học?|Anh ấy có bạn học.
 # 有
@@ -87,4 +87,4 @@ Hơi, một chút (thường không vừa ý)|我[wǒ] 有点儿[yǒudiǎnr] 累
 # 还
 Vẫn còn; ngoài ra còn|我[wǒ] 还[hái] 没[méi] 吃饭[chīfàn] 。|Tôi vẫn chưa ăn cơm.|Tôi ăn cơm rồi.|Tôi không ăn cơm nữa.|Tôi còn cơm.
 # 再
-Lại nữa (việc chưa xảy ra)|请[qǐng] 再说[zàishuō] 一次[yīcì] 。|Xin nói lại một lần nữa.|Anh đã nói lại rồi.|Đừng nói nữa.|Xin nói một lần thôi.
+Lại nữa (việc chưa xảy ra)|请[qǐng] 再说[zàishuō] 一次[yícì] 。|Xin nói lại một lần nữa.|Anh đã nói lại rồi.|Đừng nói nữa.|Xin nói một lần thôi.

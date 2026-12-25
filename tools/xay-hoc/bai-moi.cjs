@@ -3,7 +3,9 @@
  * Nguồn: bài viết riêng trong data/hoi-thoai, data/truyen (đứng trước), rồi tới mẫu trong data/bai-moi: ht-thap, ht-vua, ht-cao, ht-sau, tr-vua, tr-cao, tr-sau, thay chỗ trống {mon}, {noi}… bằng từ trong ds.txt.
  *   {x} lấy một từ trong nhóm @x, {x2} từ thứ hai khác {x}, {x!} từ khác hẳn (đáp án sai), {nha~} cách gọi người nhà của người khác (Nhật), {viec~} thể て (Nhật).
  * Cùng một mẫu lặp lại ở nhiều bài nhưng khác chi tiết, không bao giờ trùng hẳn nhau trong một cấp.
- * tr: 0 = bài đọc "câu lẻ", trang web tự ghép từ các câu ví dụ của chính bài đó (cấp thấp là chính, cấp giữa và cao thì xen kẽ một bài đoạn văn, một bài câu lẻ).
+ * tr: 0 = bài đọc "câu lẻ", trang web tự ghép từ các câu ví dụ của chính bài đó. Đoạn văn chỉ đặt ở bài thứ 2 của mỗi nhóm 3 bài, đúng những bài mà nhiệm vụ hằng ngày giao đọc.
+ *   Đoạn văn viết riêng cho từng cấp ở data/truyen/theo-cap/<cấp>.txt: "# <cấp>@<tên chương>|tên bài|giới thiệu", "N|câu|nghĩa", "?|câu hỏi|đúng|sai|sai|sai|=giải thích". Bài gắn tên chương nào thì nằm trong chương đó.
+ *   Mẫu chỉ dùng cho đúng một cấp (MAUTR) và dùng tối đa LAPTR lần, để cấp khó không lấy lại truyện của cấp dễ.
  * o = số thứ tự cũ trong danh sách trước đây (để chuyển điểm đã có). v = 1: câu hỏi bằng tiếng Việt. */
 (async () => {
   const fs = require('fs'), T = await require('./tach.cjs')(), R = T.X.R, V = T.X.V, TH = require(R + 'public/tu-hoc.js'), doc = f => fs.readFileSync(R + 'data/bai-moi/' + f + '.txt', 'utf8').split('\n').filter(Boolean), COT = { ja: 1, zh: 2, en: 3 };
@@ -30,21 +32,29 @@
     'ja-n5': [['thap', 1]], 'ja-n4': [['thap', .4], ['vua', 1]], 'ja-n3': [['thap', .25], ['vua', 1]], 'ja-n2': [['vua', .5], ['cao', 1]], 'ja-n1': [['vua', .15], ['sau', 1]],
     'zh-1': [['thap', 1]], 'zh-2': [['thap', 1]], 'zh-3': [['thap', .5], ['vua', 1]], 'zh-4': [['thap', .2], ['vua', 1]], 'zh-5': [['vua', .5], ['cao', 1]], 'zh-6': [['vua', .15], ['sau', 1]],
     'en-t1': [['thap', 1]], 'en-t2': [['thap', .5], ['vua', 1]], 'en-t3': [['thap', .2], ['vua', 1]], 'en-t4': [['vua', .6], ['cao', 1]], 'en-t5': [['vua', .4], ['cao', 1]], 'en-t6': [['vua', .3], ['cao', 1]] };
-  const THAP = new Set(['ja-n5', 'ja-n4', 'zh-1', 'zh-2', 'zh-3', 'en-t1', 'en-t2']);
+const MAUTR = { 'en-t3': 'tr-vua', 'en-t4': 'tr-cao', 'zh-4': 'tr-vua', 'zh-5': 'tr-cao', 'zh-6': 'tr-sau', 'ja-n3': 'tr-vua', 'ja-n2': 'tr-cao', 'ja-n1': 'tr-sau' }, LAPTR = k => (k[0] === 'e' ? 1 : 2);
+  const rieng = k => { const f = R + 'data/truyen/theo-cap/' + k + '.txt', A = []; if (!fs.existsSync(f)) return A; for (const d of fs.readFileSync(f, 'utf8').split('\n')) { if (!d.trim()) continue; const x = d.split('|').map(y => y.trim()), b = A[A.length - 1]; if (d[0] === '#') { const [c, ch] = x[0].slice(2).split('@'); if (k.slice(k[0] === 'j' ? 3 : 3) !== c) throw Error(f + ' sai cấp ' + d); A.push({ t: x[1], g: x[2], c: [], h: [], ...(k[0] === 'e' ? {} : { v: 1 }), ch }); } else if (d[0] === '?') { const gi = x[x.length - 1][0] === '=' ? x.pop().slice(1) : ''; b.h.push(x.slice(1)); if (gi) (b.e = b.e || [])[b.h.length - 1] = gi; } else { if (x.length !== 3) throw Error('dòng lỗi ' + d); b.c.push(x); } } return A; };
   const ch = process.argv.slice(2), RA = {}, het = { ja: new Set(), zh: new Set() };
   for (const k in TH.SOBAI) {
     if (ch.length && !ch.includes(k)) continue; const l = k.slice(0, 2), n = TH.SOBAI[k];
     for (const loai of ['ht', 'tr']) {
       const san = JSON.parse(fs.readFileSync(R + 'public/hoc/' + loai + '-' + l + '.json')).map((b, i) => ({ ...b, o: i })).filter(b => b.k === k).map(({ k: _, ...b }) => ({ ...b, san: 1 })), rnd = ngau(n * 31 + k.charCodeAt(4 - (l === 'zh')) * 977 + (loai === 'tr' ? 5 : 0)), A = Array(n).fill(null), co = new Set();
-      if (loai === 'ht') san.forEach((b, i) => { A[i] = b; }); else san.forEach((b, i) => { A[Math.floor((i + .5) * n / san.length)] = b; });
+      if (loai === 'ht') san.forEach((b, i) => { A[i] = b; }); else {
+        const O = []; for (let i = 1; i < n; i += TH.KHOI) O.push(i); const trong = i => O.filter(x => !A[x]).sort((a, b) => Math.abs(a - i) - Math.abs(b - i) || a - b)[0];
+        const CH = {}; let c0 = 0; for (const [t, L] of JSON.parse(fs.readFileSync(R + 'public/hoc/' + k + '.json')).gt) { (CH[t] = CH[t] || []).push(...L.map(() => c0++)); }
+        const du = []; for (const b of rieng(k)) { if (b.ch && !CH[b.ch]) throw Error(k + ' không có chương ' + b.ch); const x = b.ch && CH[b.ch].find(i => O.includes(i) && !A[i]); if (x != null) A[x] = b; else du.push(b); }
+        for (const b of du) { const x = trong(b.ch ? CH[b.ch][0] : n * (du.indexOf(b) + .5) / du.length); if (x == null) throw Error(k + ' thừa bài đọc ' + b.t); A[x] = b; } A.forEach(b => b && delete b.ch);
+        san.forEach((b, i) => { const x = trong((i + .5) * n / san.length); if (x != null) A[x] = b; else console.log(k, 'không còn chỗ cho', b.t); });
+      }
       const tui = {}, sinh = f => { for (let t = 0; t < 400; t++) { if (!(tui[f] || []).length) { tui[f] = M[f].slice(); for (let i = tui[f].length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [tui[f][i], tui[f][j]] = [tui[f][j], tui[f][i]]; } } const m = tui[f].pop(); let o = null; for (let q = 0; q < 60; q++) { o = dien(m, l, rnd); const key = o && o.c.map(x => x[2]).join('\n'), ten = o && o.t + '|' + o.g; if (o && !co.has(key) && (q > 45 || !co.has(ten))) { co.add(key); co.add(ten); return o; } } } throw Error('hết mẫu ' + f + ' ở ' + k); };
+      if (loai === 'tr' && MAUTR[k]) { const O = []; for (let i = 1; i < n; i += TH.KHOI) if (!A[i]) O.push(i); const m = M[MAUTR[k]].length * LAPTR(k), so = Math.min(m, O.length); for (let j = 0; j < so; j++) A[O[Math.floor((j + .5) * O.length / so)]] = sinh(MAUTR[k]); }
       for (let i = 0; i < n; i++) if (!A[i]) {
-        if (loai === 'tr' && (THAP.has(k) || i % 2 === 0)) { A[i] = 0; continue; }
-        const f = loai === 'tr' ? (k === 'ja-n1' || k === 'zh-6' ? (i < n * .15 ? 'tr-vua' : 'tr-sau') : /(n[12]|[56]|t[456])$/.test(k) ? (i < n * .3 ? 'tr-vua' : 'tr-cao') : 'tr-vua') : 'ht-' + NGUON[k].find(x => i < x[1] * n)[0]; A[i] = sinh(f);
+        if (loai === 'tr') { A[i] = 0; continue; } const f = 'ht-' + NGUON[k].find(x => i < x[1] * n)[0]; A[i] = sinh(f);
       }
       RA[loai + '-' + k] = [l, A]; if (l !== 'en') A.forEach(b => b && !b.san && b.c.forEach(x => het[l].add(x[1])));
     }
   }
-  T.nap('zh', [...het.zh]); const nho = {}; for (const f in RA) { const [l, A] = RA[f]; for (const b of A) if (b) { if (!b.san) for (const x of b.c) x[1] = nho[x[1]] || (nho[x[1]] = l === 'en' ? (T.cau(l, x[1]), x[1]) : T.cau(l, x[1])); delete b.san; } fs.writeFileSync(R + 'public/hoc/' + f + '.json', JSON.stringify(A)); console.log(f, A.length, 'bài, câu lẻ', A.filter(x => !x).length, (JSON.stringify(A).length / 1024 | 0) + 'KB'); }
+  const nho = {}; for (const f of fs.readdirSync(R + 'public/hoc').filter(f => /^(ht|tr)-(ja|zh)-/.test(f))) for (const b of JSON.parse(fs.readFileSync(R + 'public/hoc/' + f))) if (b) for (const x of b.c) nho[V.cauTron(x[1], f.slice(3, 5))] = x[1];   // câu đã có cách đọc thì giữ nguyên
+  T.nap('zh', [...het.zh].filter(s => !nho[s])); for (const f in RA) { const [l, A] = RA[f]; for (const b of A) if (b) { if (!b.san) for (const x of b.c) x[1] = nho[x[1]] || (nho[x[1]] = l === 'en' ? (T.cau(l, x[1]), x[1]) : require('./sua-doc.cjs')(l, T.cau(l, x[1]))); delete b.san; } fs.writeFileSync(R + 'public/hoc/' + f + '.json', JSON.stringify(A)); console.log(f, A.length, 'bài, câu lẻ', A.filter(x => !x).length, (JSON.stringify(A).length / 1024 | 0) + 'KB'); }
   T.luu();
 })();

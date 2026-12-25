@@ -105,7 +105,7 @@
 智能[zhìnéng] 设备[shèbèi] 给[gěi] 我们[wǒmen] 带来[dàilái] 了[le] 诸多[zhūduō] 便利[biànlì] 。|Thiết bị thông minh đem lại nhiều tiện lợi.
 这个[zhège] 程序[chéngxù] 存在[cúnzài] 严重[yánzhòng] 的[de] 漏洞[lòudòng] 。|Chương trình này có lỗ hổng nghiêm trọng.
 过分[guòfèn] 依赖[yīlài] 科技[kējì] 未必[wèibì] 是[shì] 好事[hǎoshì] 。|Quá phụ thuộc công nghệ chưa chắc là điều tốt.
-记者[jìzhě] 如实[rúshí] 报道[bàodào] 了[liǎo] 事件[shìjiàn] 的[de] 经过[jīngguò] 。|Phóng viên đưa tin đúng sự thật diễn biến sự việc.
+记者[jìzhě] 如实[rúshí] 报道[bàodào] 了[le] 事件[shìjiàn] 的[de] 经过[jīngguò] 。|Phóng viên đưa tin đúng sự thật diễn biến sự việc.
 视频[shìpín] 刚[gāng] 发布[fābù] 就[jiù] 引起[yǐnqǐ] 了[le] 轰动[hōngdòng] 。|Video vừa đăng đã gây chấn động.
 数据[shùjù] 泄露[xièlòu] 的[de] 后果[hòuguǒ] 不堪设想[bùkānshèxiǎng] 。|Hậu quả của rò rỉ dữ liệu khó mà tưởng tượng.
 # Suy ngẫm
@@ -139,7 +139,7 @@
 幸好[xìnghǎo] 有人[yǒurén] 及时[jíshí] 伸出[shēnchū] 了[le] 援手[yuánshǒu] 。|May mà có người kịp thời giúp đỡ.
 他[tā] 索性[suǒxìng] 把手[bǎshou] 机关[jīguān] 了[le] ， 专心[zhuānxīn] 工作[gōngzuò] 。|Anh ấy dứt khoát tắt điện thoại, tập trung làm việc.
 # Công việc
-他[tā] 被[bèi] 任命[rènmìng] 为[wèi] 部门[bùmén] 负责人[fùzérén] 。|Anh ấy được bổ nhiệm làm người phụ trách bộ phận.
+他[tā] 被[bèi] 任命[rènmìng] 为[wéi] 部门[bùmén] 负责人[fùzérén] 。|Anh ấy được bổ nhiệm làm người phụ trách bộ phận.
 这份[zhèfèn] 报告[bàogào] 的[de] 数据[shùjù] 有待[yǒudài] 核实[héshí] 。|Số liệu trong báo cáo này còn chờ xác minh.
 她[tā] 主动[zhǔdòng] 请缨[qǐngyīng] ， 接下[jiēxià] 了[le] 最[zuì] 棘手[jíshǒu] 的[de] 任务[rènwu] 。|Cô ấy xung phong nhận nhiệm vụ gai góc nhất.
 工作[gōngzuò] 中[zhōng] 出现分歧[chūxiànfēnqí] 是[shì] 在所难免[zàisuǒnánmiǎn] 的[de] 。|Bất đồng trong công việc là điều khó tránh khỏi.
@@ -202,7 +202,7 @@
 不论[búlùn] 晴天[qíngtiān] 还是[háishi] 雨天[yǔtiān] ， 他[tā] 都[dōu] 跑步[pǎobù] 。|Bất kể nắng hay mưa anh ấy đều chạy bộ.
 你[nǐ] 明明[míngmíng] 知道[zhīdào] ， 为什么[wèishénme] 不[bù] 说[shuō] ？|Bạn rõ ràng biết, sao không nói?
 生命[shēngmìng] 在于[zàiyú] 运动[yùndòng] 。|Cuộc sống là ở vận động.
-这里[zhèlǐ] 的[de] 学生[xuéshēng] 大都[dàdū] 住校[zhùxiào] 。|Học sinh ở đây phần lớn ở nội trú.
+这里[zhèlǐ] 的[de] 学生[xuésheng] 大都[dàdū] 住校[zhùxiào] 。|Học sinh ở đây phần lớn ở nội trú.
 与其[yǔqí] 等[děng] 他[tā] ， 不如[bùrú] 我们[wǒmen] 先[xiān] 走[zǒu] 。|Thay vì đợi anh ấy, chi bằng chúng ta đi trước.
 太晚[tàiwǎn] 了[le] ， 干脆[gāncuì] 住[zhù] 这儿[zhèr] 吧[ba] 。|Muộn quá rồi, thôi ở lại đây luôn đi.
 他[tā] 宁可[nìngkě] 饿[è] 着[zhe] ， 也[yě] 不吃[bùchī] 肉[ròu] 。|Anh ấy thà nhịn đói chứ không ăn thịt.
@@ -233,7 +233,7 @@
 比尔[bǐěr] 是[shì] 一[yī] 名[míng] 棒球[bàngqiú] 运动员[yùndòngyuán] 。|Bill là một cầu thủ bóng chày.
 我[wǒ] 想[xiǎng] 更加[gèngjiā] 自[zì] 立[lì] 。|Tôi muốn tự lập hơn.
 我[wǒ] 买[mǎi] 到[dào] 了[le] 一[yī] 辆[liàng] 新[xīn] 摩托车[mótuōchē] 。|Tôi mua được một cái mô-tô mới.
-听[tīng] 到[dào] 消息[xiāoxi] ， 她[tā] 晕[yūn] 倒[dào] 了[le] 。|Nghe được tin, cô ấy liền ngất xỉu.
+听[tīng] 到[dào] 消息[xiāoxi] ， 她[tā] 晕[yūn] 倒[dǎo] 了[le] 。|Nghe được tin, cô ấy liền ngất xỉu.
 他们[tāmen] 经过[jīngguò] 努力[nǔlì] ， 终于[zhōngyú] 得了[déle] 第[dì] 一[yī] 名[míng] 。|Qua nỗ lực, cuối cùng họ được giải nhất.
 不要[búyào] 笑[xiào] 他[tā] 犯[fàn] 了[le] 错误[cuòwù] 。|Đừng cười nó vì đã phạm sai lầm.
 人类[rénlèi] 应该[yīnggāi] 与[yǔ] 自然[zìrán] 和平[hépíng] 相处[xiāngchǔ] 。|Con người nên chung sống hòa bình với thiên nhiên.
@@ -271,7 +271,7 @@
 他[tā] 的[de] 作品[zuòpǐn] 在[zài] 国[guó] 内外[nèiwài] 都[dōu] 很[hěn] 有名[yǒumíng] 。|Tác phẩm của ông nổi tiếng trong và ngoài nước.
 从[cóng] 结果[jiéguǒ] 来[lái] 看[kàn] ， 他[tā] 的[de] 办法[bànfǎ] 是[shì] 对[duì] 的[de] 。|Xét từ kết quả thì cách của anh ấy đúng.
 我[wǒ] 无奈[wúnài] 只得[zhǐdé] 跟随[gēnsuí] 着[zhe] 她[tā] 。|Tôi chẳng biết phải làm sao, đành phải theo cô ấy.
-孙子[sūnzi] 长[cháng] 得[de] 跟[gēn] 爷爷[yéye] 年轻[niánqīng] 时[shí] 一模一样[yìmúyíyàng] 。|Đứa cháu giống hệt ông hồi trẻ.
+孙子[sūnzi] 长[zhǎng] 得[de] 跟[gēn] 爷爷[yéye] 年轻[niánqīng] 时[shí] 一模一样[yìmúyíyàng] 。|Đứa cháu giống hệt ông hồi trẻ.
 这个[zhège] 囚犯[qiúfàn] 被[bèi] 带[dài] 到[dào] 法官[fǎguān] 面前[miànqián] 。|Phạm nhân được đưa đến trước thẩm phán.
 这[zhè] 笔[bǐ] 贷款[dàikuǎn] 要[yào] 分[fēn] 十[shí] 年[nián] 还[hái] 清[qīng] 。|Khoản vay này phải trả hết trong mười năm.
 怎么[zěnme] 说[shuō] 他[tā] 都[dōu] 不[bù] 肯[kěn] 去[qù] 。|Nói thế nào anh ấy cũng không chịu đi.
@@ -288,7 +288,7 @@
 这[zhè] 项[xiàng] 政策[zhèngcè] 受到[shòudào] 了[le] 广泛[guǎngfàn] 的[de] 欢迎[huānyíng] 。|Chính sách này được đón nhận rộng rãi.
 从[cóng] 失败[shībài] 中[zhōng] 吸取[xīqǔ] 教训[jiàoxùn] 才能[cáinéng] 进步[jìnbù] 。|Rút bài học từ thất bại mới tiến bộ được.
 博物馆[bówùguǎn] 里[lǐ] 展出[zhǎnchū] 了[le] 许多[xǔduō] 珍贵[zhēnguì] 的[de] 文物[wénwù] 。|Bảo tàng trưng bày nhiều cổ vật quý.
-你[nǐ] 就[jiù] 只[zhī] 抄[chāo] 了[le] 这么[zhème] 多[duō] 张[zhāng] 啊[a] ？|Anh chỉ chép được có bây nhiêu trang thôi à?
+你[nǐ] 就[jiù] 只[zhǐ] 抄[chāo] 了[le] 这么[zhème] 多[duō] 张[zhāng] 啊[a] ？|Anh chỉ chép được có bây nhiêu trang thôi à?
 #7 Câu có ngữ pháp
 她[tā] 善于[shànyú] 与[yǔ] 人[rén] 沟通[gōutōng] 。|Cô ấy giỏi giao tiếp với người khác.
 他[tā] 没[méi] 来[lái] ， 莫非[mòfēi] 病[bìng] 了[le] ？|Anh ấy không đến, phải chăng ốm rồi?
@@ -333,6 +333,6 @@
 你[nǐ] 这么[zhème] 忙[máng] ， 我[wǒ] 不[bù] 想[xiǎng] 给[gěi] 你[nǐ] 添[tiān] 麻烦[máfan] 。|Anh bận rộn như vậy, tôi không muốn anh bận tâm thêm.
 人[rén] 人[rén] 都[dōu] 愿意[yuànyì] 相信[xiāngxìn] 美[měi] 梦[mèng] 可以[kěyǐ] 成[chéng] 真[zhēn] 。|Ai cũng muốn tin rằng mọi giấc mơ đều có thể trở thành hiện thực.
 既然[jìrán] 你[nǐ] 看得起[kàndeqǐ] 我[wǒ] ， 我[wǒ] 就[jiù] 一定[yídìng] 热情[rèqíng] 帮助[bāngzhù] 你[nǐ] 。|Nếu cậu đã coi trọng tôi, thì tôi nhất định nhiệt tình giúp đỡ cậu.
-站[zhàn] 在[zài] 高[gāo] 处[chǔ] ， 整个[zhěnggè] 城市[chéngshì] 的[de] 风景[fēngjǐng] 尽[jìn] 收[shōu] 眼[yǎn] 底[dǐ] 。|Đứng trên cao, thu trọn cảnh cả thành phố vào mắt.
+站[zhàn] 在[zài] 高[gāo] 处[chù] ， 整个[zhěnggè] 城市[chéngshì] 的[de] 风景[fēngjǐng] 尽[jìn] 收[shōu] 眼[yǎn] 底[dǐ] 。|Đứng trên cao, thu trọn cảnh cả thành phố vào mắt.
 好像[hǎoxiàng] 我[wǒ] 做[zuò] 电[diàn] 灯[dēng] 泡[pào] 了[le] 。 我[wǒ] 该[gāi] 走[zǒu] 了[le] 。|Tôi là người thứ ba rùi, vậy phải đi thôi.
 清理[qīnglǐ] 的[de] 时候[shíhou] ， 我们[wǒmen] 看[kàn] 到[dào] 了[le] 些[xiē] 他[tā] 的[de] 东西[dōngxi] 。|Trong lúc dọn dẹp, chúng tôi đã tình cờ tìm được một số thứ của ông nhà.

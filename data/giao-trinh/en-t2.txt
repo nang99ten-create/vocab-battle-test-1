@@ -1,7 +1,11 @@
 # Thói quen
-chude: Gia đình và bạn bè; Bữa ăn; Trong nhà
-cau: Trò chuyện; Ở nhà
-np: Trạng từ tần suất ;; Trạng từ đuôi -ly ;; each / every ;; a few / a little ;; few / little
+chude: Gia đình và bạn bè; Bữa ăn
+cau: Trò chuyện
+np: Trạng từ tần suất ;; Trạng từ đuôi -ly ;; each / every
+# Trong nhà
+chude: Trong nhà; Nhà cửa và đồ dùng
+cau: Ở nhà
+np: a few / a little ;; few / little
 # So sánh
 chude: Quần áo và màu sắc; Hình dạng và kích thước; Số lượng
 cau: Mua sắm
@@ -11,30 +15,46 @@ chude: Giải trí; Thể thao; Thời tiết; Thiên nhiên
 cau: Hẹn và rủ; Thời tiết
 np: Let's / Shall we ;; before / after ;; when / while ;; Quá khứ tiếp diễn (was/were + V-ing)
 # Vì mục đích gì
-chude: Mua sắm; Tiền bạc; Trường học
+chude: Mua sắm; Tiền bạc; Trường học; Trường học và học tập
 cau: Học hành
 np: to + V (mục đích) ;; V-ing làm chủ ngữ ;; enjoy / finish / avoid + V-ing ;; decide / hope / plan + to V
 # Bắt buộc và khả năng
-chude: Sức khỏe; Văn phòng; Viết và đọc
+chude: Sức khỏe; Viết và đọc; Cơ thể và sức khỏe
 cau: Sức khỏe
 np: have to / don't have to ;; could ;; may / might
 # Trải nghiệm
 chude: Đi lại; Du lịch; Chỉ đường và vị trí; Khu phố và đất nước
 cau: Đi lại; Ở quán, khách sạn
-np: Hiện tại hoàn thành (have + V3) ;; already / yet / just ;; since / for ;; ever / never ;; used to
+np: Hiện tại hoàn thành (have + V3) ;; already / yet / just ;; since / for ;; ever / never
+# Ngày trước
+chude: Con người và gia đình; Thời gian; Xã hội và văn hóa
+cau: Trò chuyện
+np: used to ;; during ;; by / until
 # Nếu thì
 chude: Kế hoạch và quyết định; Suy nghĩ; Trạng từ hay gặp; Từ nối
 cau: Điện thoại, mạng
-np: Câu điều kiện loại 0 ;; Câu điều kiện loại 1 ;; by / until ;; during
+np: Câu điều kiện loại 0 ;; Câu điều kiện loại 1
 # Lựa chọn
 chude: Trò chuyện; Cảm xúc; Tính chất
 cau: Cảm nghĩ
-np: both / either / neither ;; another / other / the other ;; so / such ... that
+np: both / either / neither ;; another / other / the other
 # Người mà, vật mà
 chude: Công ty; Công nghệ; Khoa học; Hành động bằng tay
 cau: Công việc
-np: who / which / that (mệnh đề quan hệ) ;; Câu bị động hiện tại, quá khứ (be + V3)
+np: who / which / that (mệnh đề quan hệ)
+# Được làm, bị làm
+chude: Tiến triển và thay đổi; Khoa học và công nghệ; Thay đổi và phát triển
+cau: Công việc
+np: Câu bị động hiện tại, quá khứ (be + V3)
 # Lịch sự nơi công sở
-chude: Làm việc cùng nhau; Tiến triển và thay đổi; Tin tức; *
+chude: Văn phòng; Làm việc cùng nhau; Hợp tác và quan hệ; Tiền bạc và mua bán
 cau: Nhờ vả lịch sự
-np: would you mind + V-ing ;; Câu hỏi đuôi
+np: would you mind + V-ing
+# Ý kiến của bạn
+chude: Suy nghĩ và ý kiến; Giao tiếp và ngôn ngữ; Mức độ và cách thức
+cau: ~
+np: Câu hỏi đuôi
+# Tin tức và đời sống
+chude: Tin tức; Pháp luật và chính trị; Tính chất và trạng thái; *
+cau: ~
+np: so / such ... that

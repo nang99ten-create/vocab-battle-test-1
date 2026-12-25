@@ -25,7 +25,7 @@ N|他[tā] 和[hé] 十[shí] 个[gè] 朋友[péngyou] 一起[yìqǐ] 来[lái]
 # 2|Vexor đi chạy bộ|Vexor nhanh nhất vùng, nhưng hôm nay lại về cuối.
 N|他[tā] 是[shì] 这里[zhèlǐ] 跑[pǎo] 得[de] 最[zuì] 快[kuài] 的[de] 人[rén] 。|Anh là người chạy nhanh nhất ở đây.
 N|今天[jīntiān] 学校[xuéxiào] 有[yǒu] 一[yí] 个[gè] 跑步[pǎobù] 比赛[bǐsài] 。|Hôm nay trường có cuộc thi chạy.
-N|大家[dàjiā] 都[dōu] 觉得[juéde] 他[tā] 会[huì] 得[dé] 第一[dìyī] 。|Mọi người đều nghĩ anh sẽ về nhất.
+N|大家[dàjiā] 都[dōu] 觉得[juéde] 他[tā] 会[huì] 得[dé] 第一[dì-yī] 。|Mọi người đều nghĩ anh sẽ về nhất.
 N|可是[kěshì] 在[zài] 路[lù] 上[shang] ， 他[tā] 看见[kànjiàn] 一[yí] 个[gè] 孩子[háizi] 在[zài] 哭[kū] 。|Nhưng trên đường, anh thấy một đứa trẻ đang khóc.
 N|孩子[háizi] 找[zhǎo] 不[bu] 到[dào] 妈妈[māma] 了[le] 。|Đứa trẻ không tìm thấy mẹ.
 N|他[tā] 停[tíng] 下来[xiàlai] ， 帮[bāng] 孩子[háizi] 找[zhǎo] 妈妈[māma] 。|Anh dừng lại, giúp đứa trẻ tìm mẹ.
@@ -38,7 +38,7 @@ N|但是[dànshì] ， 大家[dàjiā] 都[dōu] 为[wèi] 他[tā] 高兴[gāox
 N|他[tā] 在[zài] 图书馆[túshūguǎn] 借[jiè] 了[le] 一[yì] 本[běn] 旧[jiù] 书[shū] 。|Anh mượn một quyển sách cũ ở thư viện.
 N|回家[huíjiā] 以后[yǐhòu] ， 他[tā] 发现[fāxiàn] 书[shū] 里[li] 没有[méiyǒu] 字[zì] 。|Về nhà, anh phát hiện trong sách không có chữ.
 N|他[tā] 觉得[juéde] 很[hěn] 奇怪[qíguài] 。|Anh thấy rất lạ.
-N|他[tā] 在[zài] 第一[dìyī] 页[yè] 写[xiě] 了[le] 今天[jīntiān] 的[de] 事情[shìqing] 。|Anh viết chuyện hôm nay vào trang đầu.
+N|他[tā] 在[zài] 第一[dì-yī] 页[yè] 写[xiě] 了[le] 今天[jīntiān] 的[de] 事情[shìqing] 。|Anh viết chuyện hôm nay vào trang đầu.
 N|第二[dì'èr] 天[tiān] ， 书[shū] 里[li] 多[duō] 了[le] 一[yí] 句[jù] 话[huà] 。|Hôm sau, trong sách có thêm một câu.
 N|“ 谢谢[xièxie] 你[nǐ] ， 请[qǐng] 再[zài] 给[gěi] 我[wǒ] 讲[jiǎng] 一[yí] 个[gè] 故事[gùshi] 。 ”|"Cảm ơn bạn, hãy kể cho tôi thêm một câu chuyện."
 N|从[cóng] 那[nà] 天[tiān] 开始[kāishǐ] ， 他[tā] 每天[měitiān] 都[dōu] 写[xiě] 一点儿[yìdiǎnr] 。|Từ hôm đó, ngày nào anh cũng viết một chút.
@@ -66,7 +66,7 @@ N|他[tā] 看[kàn] 着[zhe] 老板[lǎobǎn] ， 不[bù] 说话[shuōhuà] �
 N|老板[lǎobǎn] 也[yě] 看[kàn] 着[zhe] 他[tā] ， 有点儿[yǒudiǎnr] 怕[pà] 。|Ông chủ cũng nhìn anh, hơi sợ.
 N|后来[hòulái] ， 沃尔哈德[Wòěrhādé] 写[xiě] 了[le] 三[sān] 个[gè] 字[zì] ： " 买[mǎi] 苹果[píngguǒ] " 。|Sau đó Volhaad viết ba chữ: "mua táo".
 N|老板[lǎobǎn] 笑[xiào] 了[le] ， 说[shuō] ： " 你[nǐ] 的[de] 字[zì] 很[hěn] 漂亮[piàoliang] ！ "|Ông chủ cười nói: "Chữ của cậu đẹp lắm!"
-N|" 谢谢[xièxie] ！ " 沃尔哈德[Wòěrhādé] 说[shuō] 。 这[zhè] 是[shì] 他[tā] 今天[jīntiān] 说[shuō] 的[de] 第一[dìyī] 句[jù] 汉语[Hànyǔ] 。|"Cảm ơn!" Volhaad nói. Đó là câu tiếng Trung đầu tiên trong ngày của anh.
+N|" 谢谢[xièxie] ！ " 沃尔哈德[Wòěrhādé] 说[shuō] 。 这[zhè] 是[shì] 他[tā] 今天[jīntiān] 说[shuō] 的[de] 第一[dì-yī] 句[jù] 汉语[Hànyǔ] 。|"Cảm ơn!" Volhaad nói. Đó là câu tiếng Trung đầu tiên trong ngày của anh.
 ?|Volhaad biết làm gì?|Viết|Nói|Hát
 ?|Anh muốn mua gì?|Táo|Trà|Sách
 ?|Câu đầu tiên anh nói là gì?|Cảm ơn|Xin chào|Mua táo
@@ -112,14 +112,14 @@ N|他[tā] 跑[pǎo] 得[de] 很[hěn] 快[kuài] ， 可是[kěshì] 路[lù] �
 N|饭[fàn] 没有[méiyǒu] 洒[sǎ] ， 但是[dànshì] 晚[wǎn] 了[le] 十分钟[shífēnzhōng] 。|Cơm không đổ, nhưng trễ mười phút.
 N|门[mén] 开[kāi] 了[le] ， 里面[lǐmiàn] 是[shì] 一[yī] 位[wèi] 老奶奶[lǎonǎinǎi] 。|Cửa mở, bên trong là một bà cụ.
 N|" 对不起[duìbuqǐ] ， 我[wǒ] 来[lái] 晚[wǎn] 了[le] 。 " 他[tā] 说[shuō] 。|"Xin lỗi, cháu tới muộn," anh nói.
-N|老奶奶[lǎonǎinǎi] 没有[méiyǒu] 生气[shēngqì] ， 她[tā] 给[gěi] 了[le] 他[tā] 一杯[yībēi] 热茶[rèchá] 。|Bà cụ không giận, bà đưa anh một cốc trà nóng.
+N|老奶奶[lǎonǎinǎi] 没有[méiyǒu] 生气[shēngqì] ， 她[tā] 给[gěi] 了[le] 他[tā] 一杯[yìbēi] 热茶[rèchá] 。|Bà cụ không giận, bà đưa anh một cốc trà nóng.
 N|" 下雪[xiàxuě] 天[tiān] ， 安全[ānquán] 比[bǐ] 时间[shíjiān] 重要[zhòngyào] 。 "|"Ngày tuyết thì an toàn quan trọng hơn giờ giấc."
 ?|Thời tiết thế nào?|Tuyết rơi dày|Mưa to|Nắng nóng
 ?|Vì sao anh tới muộn?|Bị ngã vì đường trơn|Lạc đường|Xe hỏng
 ?|Bà cụ cho anh gì?|Trà nóng|Tiền|Cơm
 # 3|Bức ảnh trong ví|Vexor nhặt được một chiếc ví.
 N|维克索[Wéikèsuǒ] 在[zài] 地铁[dìtiě] 里[lǐ] 捡[jiǎn] 到[dào] 一[yí] 个[gè] 钱包[qiánbāo] ， 里面[lǐmiàn] 没有[méiyǒu] 名片[míngpiàn] ， 只有[zhǐyǒu] 一[yī] 张[zhāng] 旧[jiù] 照片[zhàopiàn] 。|Vexor nhặt được một cái ví trong tàu điện ngầm, bên trong không có danh thiếp, chỉ có một tấm ảnh cũ.
-N|照片[zhàopiàn] 上[shàng] 是[shì] 一对[yīduì] 年轻人[niánqīngrén] ， 站[zhàn] 在[zài] 一家[yījiā] 面包[miànbāo] 店[diàn] 前面[qiánmiàn] 。|Trong ảnh là một đôi trẻ, đứng trước một tiệm bánh mì.
+N|照片[zhàopiàn] 上[shàng] 是[shì] 一对[yíduì] 年轻人[niánqīngrén] ， 站[zhàn] 在[zài] 一家[yìjiā] 面包[miànbāo] 店[diàn] 前面[qiánmiàn] 。|Trong ảnh là một đôi trẻ, đứng trước một tiệm bánh mì.
 N|他[tā] 想[xiǎng] 起来[qǐlái] ， 那[nà] 家[jiā] 店[diàn] 就[jiù] 在[zài] 他[tā] 小时候[xiǎoshíhou] 住[zhù] 的[de] 街上[jiēshàng] 。|Anh nhớ ra tiệm đó ở con phố anh sống hồi nhỏ.
 N|周末[zhōumò] ， 他[tā] 特意[tèyì] 去[qù] 了[le] 一[yī] 趟[tàng] 。|Cuối tuần, anh cố ý tới đó một chuyến.
 N|面包[miànbāo] 店[diàn] 还[hái] 在[zài] ， 老板[lǎobǎn] 是[shì] 一[yī] 位[wèi] 头发[tóufa] 花白[huābái] 的[de] 爷爷[yéye] 。|Tiệm vẫn còn, chủ là một ông tóc hoa râm.
@@ -134,18 +134,18 @@ N|塞琳娜[Sàilínnà] 学[xué] 了[le] 一[yī] 年[nián] 钢琴[gāngqín]
 N|她[tā] 对[duì] 老师[lǎoshī] 说[shuō] ： " 我[wǒ] 不想[bùxiǎng] 学[xué] 了[le] ， 太[tài] 难[nán] 了[le] 。 "|Cô nói với cô giáo: "Em không muốn học nữa, khó quá."
 N|老师[lǎoshī] 没有[méiyǒu] 回答[huídá] ， 只是[zhǐshì] 打开[dǎkāi] 了[le] 一[yī] 段[duàn] 录音[lùyīn] 。|Cô giáo không đáp, chỉ mở một đoạn ghi âm.
 N|录音[lùyīn] 里[lǐ] 的[de] 人[rén] 弹[tán] 得[de] 很[hěn] 慢[màn] ， 还[hái] 弹[tán] 错[cuò] 了[le] 好几[hǎojǐ] 个[gè] 地方[dìfang] 。|Người trong đoạn ghi âm đàn rất chậm, còn sai mấy chỗ.
-N|" 这个[zhège] 人[rén] 弹[tán] 得[de] 不太好[bùtàihǎo] 。 " 塞琳娜[Sàilínnà] 说[shuō] 。|"Người này đàn không hay lắm," Selina nói.
+N|" 这个[zhège] 人[rén] 弹[tán] 得[de] 不太好[bútàihǎo] 。 " 塞琳娜[Sàilínnà] 说[shuō] 。|"Người này đàn không hay lắm," Selina nói.
 N|" 这[zhè] 是[shì] 你[nǐ] 一[yī] 年[nián] 以前[yǐqián] 弹[tán] 的[de] 。 " 老师[lǎoshī] 笑[xiào] 着[zhe] 说[shuō] 。|"Đây là em đàn một năm trước," cô giáo cười nói.
 N|塞琳娜[Sàilínnà] 不好意思[bùhǎoyìsi] 地[de] 低下[dīxià] 了[le] 头[tóu] 。|Selina ngượng ngùng cúi đầu.
-N|从[cóng] 那天[nàtiān] 起[qǐ] ， 她[tā] 每[měi] 个[gè] 月[yuè] 都[dōu] 给[gěi] 自己[zìjǐ] 录[lù] 一次[yīcì] 音[yīn] 。|Từ hôm đó, tháng nào cô cũng tự ghi âm một lần.
+N|从[cóng] 那天[nàtiān] 起[qǐ] ， 她[tā] 每[měi] 个[gè] 月[yuè] 都[dōu] 给[gěi] 自己[zìjǐ] 录[lù] 一次[yícì] 音[yīn] 。|Từ hôm đó, tháng nào cô cũng tự ghi âm một lần.
 ?|Vì sao Selina muốn bỏ học?|Thấy mình không tiến bộ|Hết tiền|Cô giáo quá nghiêm
 ?|Người trong đoạn ghi âm là ai?|Selina một năm trước|Cô giáo|Một học sinh khác
 ?|Sau đó cô làm gì?|Mỗi tháng ghi âm một lần|Đổi cô giáo|Bán đàn
 # 4|Cửa hàng không người bán|Richter thử lòng người trong thị trấn.
-N|里希特[Lǐxītè] 在[zài] 小镇[xiǎozhèn] 上[shàng] 开[kāi] 了[le] 一家[yījiā] 没有[méiyǒu] 售货员[shòuhuòyuán] 的[de] 书店[shūdiàn] 。|Richter mở ở thị trấn nhỏ một hiệu sách không có người bán.
+N|里希特[Lǐxītè] 在[zài] 小镇[xiǎozhèn] 上[shàng] 开[kāi] 了[le] 一家[yìjiā] 没有[méiyǒu] 售货员[shòuhuòyuán] 的[de] 书店[shūdiàn] 。|Richter mở ở thị trấn nhỏ một hiệu sách không có người bán.
 N|门口[ménkǒu] 只[zhǐ] 放[fàng] 了[le] 一[yí] 个[gè] 盒子[hézi] ， 顾客[gùkè] 自己[zìjǐ] 把[bǎ] 钱[qián] 放进[fàngjìn] 去[qù] 。|Ở cửa chỉ đặt một chiếc hộp, khách tự bỏ tiền vào.
 N|朋友们[péngyoumen] 都[dōu] 笑[xiào] 他[tā] 太[tài] 天真[tiānzhēn] ， 说[shuō] 书[shū] 很[hěn] 快[kuài] 就[jiù] 会[huì] 被[bèi] 拿[ná] 光[guāng] 。|Bạn bè đều cười anh ngây thơ, bảo sách sẽ sớm bị lấy sạch.
-N|第一[dìyí] 个[gè] 月[yuè] ， 盒子[hézi] 里[lǐ] 的[de] 钱[qián] 果然[guǒrán] 比[bǐ] 应该[yīnggāi] 收[shōu] 的[de] 少[shǎo] 了[le] 一些[yìxiē] 。|Tháng đầu, tiền trong hộp quả nhiên ít hơn số phải thu.
+N|第一[dì-yī] 个[gè] 月[yuè] ， 盒子[hézi] 里[lǐ] 的[de] 钱[qián] 果然[guǒrán] 比[bǐ] 应该[yīnggāi] 收[shōu] 的[de] 少[shǎo] 了[le] 一些[yìxiē] 。|Tháng đầu, tiền trong hộp quả nhiên ít hơn số phải thu.
 N|里希特[Lǐxītè] 没有[méiyǒu] 放弃[fàngqì] ， 只[zhǐ] 在[zài] 墙[qiáng] 上[shàng] 写[xiě] 了[le] 一句[yījù] 话[huà] ： " 没[méi] 带[dài] 钱[qián] ？ 下次[xiàcì] 再[zài] 给[gěi] 。 "|Richter không bỏ cuộc, chỉ viết lên tường một câu: "Không mang tiền? Lần sau trả."
 N|没想到[méixiǎngdào] ， 从[cóng] 第二[dìèr] 个[gè] 月[yuè] 开始[kāishǐ] ， 钱[qián] 竟然[jìngrán] 越来越[yuèláiyuè] 多[duō] 。|Không ngờ từ tháng thứ hai, tiền lại ngày càng nhiều.
 N|盒子[hézi] 里[lǐ] 还有[háiyǒu] 一[yī] 张[zhāng] 纸条[zhǐtiáo] ： " 上次[shàngcì] 没[méi] 带[dài] 钱[qián] 的[de] 人[rén] 是[shì] 我[wǒ] ， 谢谢[xièxie] 你[nǐ] 的[de] 信任[xìnrèn] 。 "|Trong hộp còn có mẩu giấy: "Người lần trước không mang tiền là tôi, cảm ơn anh đã tin."
@@ -159,7 +159,7 @@ N|她[tā] 从[cóng] 窗户[chuānghu] 只能[zhǐnéng] 看见[kànjiàn] 一�
 N|凯洛[Kǎiluò] 答应[dāying] 她[tā] ， 春天[chūntiān] 的[de] 时候[shíhou] 那里[nàlǐ] 会[huì] 开满[kāimǎn] 花[huā] 。|Caelor hứa với em, mùa xuân chỗ ấy sẽ nở đầy hoa.
 N|整个[zhěnggè] 冬天[dōngtiān] ， 他[tā] 一[yī] 下班[xiàbān] 就[jiù] 去[qù] 那儿[nàr] 挖[wā] 土[tǔ] 、 浇水[jiāoshuǐ] 。|Suốt mùa đông, cứ tan làm là anh ra đó xới đất, tưới nước.
 N|有人[yǒurén] 说[shuō] 这么[zhème] 冷[lěng] 的[de] 天气[tiānqì] 什么[shénme] 都[dōu] 活[huó] 不了[bùliǎo] 。|Có người nói trời lạnh thế này chẳng gì sống nổi.
-N|可是[kěshì] 三月[sānyuè] 的[de] 一[yí] 个[gè] 早上[zǎoshang] ， 第一[dìyī] 朵[duǒ] 黄色[huángsè] 的[de] 花[huā] 开[kāi] 了[le] 。|Thế mà một sáng tháng Ba, bông hoa vàng đầu tiên nở.
+N|可是[kěshì] 三月[sānyuè] 的[de] 一[yí] 个[gè] 早上[zǎoshang] ， 第一[dì-yī] 朵[duǒ] 黄色[huángsè] 的[de] 花[huā] 开[kāi] 了[le] 。|Thế mà một sáng tháng Ba, bông hoa vàng đầu tiên nở.
 N|不到[búdào] 一[yí] 个[gè] 月[yuè] ， 空地[kòngdì] 就[jiù] 变成[biànchéng] 了[le] 花园[huāyuán] 。|Chưa đầy một tháng, bãi đất đã thành vườn hoa.
 N|小女孩[xiǎonǚhái] 在[zài] 窗户[chuānghu] 上[shàng] 贴[tiē] 了[le] 一[yī] 张[zhāng] 画[huà] ， 画[huà] 上[shàng] 是[shì] 一[yí] 个[gè] 浇花[jiāohuā] 的[de] 叔叔[shūshu] 。|Bé gái dán lên cửa sổ một bức tranh, trong tranh là một chú đang tưới hoa.
 ?|Vì sao bé gái không ra ngoài?|Bị bệnh|Trời lạnh|Bố mẹ cấm
@@ -173,7 +173,7 @@ N|一[yí] 个[gè] 孩子[háizi] 吓[xià] 得[de] 哭[kū] 了[le] 起来[qǐ
 N|墨夜[Mòyè] 便[biàn] 轻声[qīngshēng] 唱[chàng] 起[qǐ] 了[le] 家乡[jiāxiāng] 的[de] 歌[gē] ， 不久[bùjiǔ] ， 有人[yǒurén] 跟着[gēnzhe] 打[dǎ] 起[qǐ] 了[le] 拍子[pāizi] 。|Mặc Dạ bèn khẽ hát bài hát quê mình, chẳng mấy chốc có người gõ nhịp theo.
 N|等到[děngdào] 维修[wéixiū] 人员[rényuán] 赶来[gǎnlái] ， 电梯[diàntī] 里[lǐ] 已经[yǐjīng] 笑声[xiàoshēng] 不断[búduàn] 。|Đến khi thợ sửa tới, trong thang máy đã rộn tiếng cười.
 N|从[cóng] 那[nà] 以后[yǐhòu] ， 邻居[línjū] 们[men] 见面[jiànmiàn] 都[dōu] 会[huì] 主动[zhǔdòng] 打招呼[dǎzhāohu] 。|Từ đó, hàng xóm gặp nhau đều chủ động chào hỏi.
-N|有人[yǒurén] 甚至[shènzhì] 开玩笑[kāiwánxiào] 说[shuō] ， 希望[xīwàng] 电梯[diàntī] 再[zài] 坏[huài] 一次[yīcì] 。|Có người còn đùa, mong thang máy hỏng thêm lần nữa.
+N|有人[yǒurén] 甚至[shènzhì] 开玩笑[kāiwánxiào] 说[shuō] ， 希望[xīwàng] 电梯[diàntī] 再[zài] 坏[huài] 一次[yícì] 。|Có người còn đùa, mong thang máy hỏng thêm lần nữa.
 ?|Lúc đầu hàng xóm thế nào?|Không quen nhau|Hay cãi nhau|Rất thân
 ?|Mặc Dạ làm gì khi đứa bé khóc?|Hát bài hát quê mình|Gọi thợ|Kể chuyện
 ?|Sau chuyện đó có gì đổi?|Mọi người chào hỏi nhau|Tòa nhà thay thang máy|Mặc Dạ dọn đi
@@ -195,7 +195,7 @@ N|村民[cūnmín] 们[men] 议论纷纷[yìlùnfēnfēn] ， 却[què] 始终[s
 N|沃尔哈德[Wòěrhādé] 路过[lùguò] 此地[cǐdì] ， 二话不说[èrhuàbùshuō] ， 挽起[wǎnqǐ] 袖子[xiùzi] 就[jiù] 搬[bān] 起[qǐ] 了[le] 石头[shítou] 。|Volhaad đi ngang qua, không nói hai lời, xắn tay áo là khuân đá.
 N|起初[qǐchū] 有人[yǒurén] 冷嘲热讽[lěngcháorèfěng] ， 以为[yǐwéi] 他[tā] 不过[búguò] 是[shì] 图名图利[túmíngtúlì] 。|Ban đầu có kẻ mỉa mai, tưởng anh chỉ ham danh lợi.
 N|日复一日[rìfùyírì] ， 他[tā] 的[de] 手[shǒu] 磨出[móchū] 了[le] 血[xuè] 泡[pào] ， 桥[qiáo] 却[què] 一[yī] 寸[cùn] 一[yī] 寸[cùn] 地[de] 稳固[wěngù] 起来[qǐlái] 。|Ngày qua ngày, tay anh phồng rộp rớm máu, còn cây cầu vững lên từng tấc.
-N|渐渐[jiànjiàn] 地[dì] ， 送[sòng] 水[shuǐ] 的[de] 、 递[dì] 工具[gōngjù] 的[de] 、 扛[káng] 木头[mùtou] 的[de] ， 人[rén] 越[yuè] 聚[jù] 越[yuè] 多[duō] 。|Dần dần, người đưa nước, kẻ chuyền đồ nghề, người vác gỗ, tụ lại ngày càng đông.
+N|渐渐[jiànjiàn] 地[de] ， 送[sòng] 水[shuǐ] 的[de] 、 递[dì] 工具[gōngjù] 的[de] 、 扛[káng] 木头[mùtou] 的[de] ， 人[rén] 越[yuè] 聚[jù] 越[yuè] 多[duō] 。|Dần dần, người đưa nước, kẻ chuyền đồ nghề, người vác gỗ, tụ lại ngày càng đông.
 N|桥[qiáo] 修好[xiūhǎo] 的[de] 那天[nàtiān] ， 大家[dàjiā] 才[cái] 发现[fāxiàn] 不[bù] 知道[zhīdào] 这位[zhèwèi] 恩人[ēnrén] 姓甚名谁[xìngshènmíngshuí] 。|Ngày cầu sửa xong, mọi người mới nhận ra không biết ân nhân tên họ là gì.
 N|桥头[qiáotóu] 只[zhǐ] 留下[liúxia] 一行[yīháng] 字[zì] ： " 过[guò] 桥[qiáo] 的[de] 人[rén] ， 就是[jiùshì] 修[xiū] 桥[qiáo] 的[de] 人[rén] 。 "|Đầu cầu chỉ còn một dòng chữ: "Người qua cầu chính là người sửa cầu."
 ?|Cây cầu có vấn đề gì?|Cũ và sắp đổ|Quá hẹp|Bị nước cuốn mất
@@ -209,7 +209,7 @@ N|她[tā] 模仿[mófǎng] 过[guo] ， 修改[xiūgǎi] 过[guo] ， 最终[zu
 N|三[sān] 年[nián] 后[hòu] ， 她[tā] 重新[chóngxīn] 翻开[fānkāi] 手稿[shǒugǎo] ， 忽然[hūrán] 注意[zhùyì] 到[dào] 最后[zuìhòu] 一[yī] 页[yè] 的[de] 边[biān] 角[jiǎo] 写[xiě] 着[zhe] 四[sì] 个[gè] 小[xiǎo] 字[zì] ： 到此为止[dàocǐwéizhǐ] 。|Ba năm sau, cô mở lại bản thảo, chợt để ý góc trang cuối có bốn chữ nhỏ: đến đây là hết.
 N|原来[yuánlái] ， 这[zhè] 本[běn] 书[shū] 早已[zǎoyǐ] 写[xiě] 完[wán] ， 未[wèi] 完成[wánchéng] 的[de] 只是[zhǐshì] 她[tā] 的[de] 执着[zhízhuó] 。|Hóa ra quyển sách đã viết xong từ lâu, cái chưa xong chỉ là sự cố chấp của cô.
 N|她[tā] 恍然大悟[huǎngrándàwù] ， 将[jiāng] 手稿[shǒugǎo] 原封不动[yuánfēngbùdòng] 地[de] 送[sòng] 去[qù] 付印[fùyìn] 。|Cô bừng tỉnh, đem in nguyên vẹn bản thảo.
-N|而[ér] 她[tā] 自己[zìjǐ] ， 也[yě] 终于[zhōngyú] 提笔[tíbǐ] 写下[xiěxià] 了[le] 第一[dìyī] 本[běn] 属于[shǔyú] 自己[zìjǐ] 的[de] 书[shū] 。|Còn cô cũng cuối cùng cầm bút viết quyển sách đầu tiên của chính mình.
+N|而[ér] 她[tā] 自己[zìjǐ] ， 也[yě] 终于[zhōngyú] 提笔[tíbǐ] 写下[xiěxià] 了[le] 第一[dì-yī] 本[běn] 属于[shǔyú] 自己[zìjǐ] 的[de] 书[shū] 。|Còn cô cũng cuối cùng cầm bút viết quyển sách đầu tiên của chính mình.
 ?|Thầy giao cho Nyxaria điều gì?|Bản thảo dở dang|Một ngôi nhà|Một bức tranh
 ?|Trang cuối viết gì?|Đến đây là hết|Hãy viết tiếp|Xin lỗi
 ?|Cuối cùng cô làm gì?|In nguyên bản rồi viết sách của mình|Viết đoạn kết mới|Đốt bản thảo

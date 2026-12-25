@@ -1,32 +1,63 @@
 # Gặp gỡ, giới thiệu
-chude: Xin chào; Từ đầu tiên; Con người và gia đình; Cái này, cái kia
+chude: Xin chào; Từ đầu tiên; Con người và gia đình
 cau: Chào hỏi; Làm quen
-np: am / is / are ;; a / an ;; this / that / these / those ;; Tân ngữ me / him / her / us / them ;; Sở hữu cách 's
-# Quanh nhà, quanh ta
-chude: Số và số lượng; Nhà cửa và đồ dùng; Màu sắc và miêu tả
-cau: Ở nhà; Khi chưa hiểu
-np: there is / there are ;; the ;; Không dùng mạo từ ;; some / any ;; much / many / a lot of
+np: am / is / are ;; a / an ;; Sở hữu cách 's
+# Cái này, cái kia
+chude: Cái này, cái kia; Nhà cửa và đồ dùng; Màu sắc và miêu tả
+cau: Ở nhà
+np: this / that / these / those ;; there is / there are ;; the
+# Số đếm và giờ giấc
+chude: Số và số lượng; Thời gian
+cau: Giờ giấc, hẹn nhau; Khi chưa hiểu
+np: at / on / in (thời gian) ;; some / any
 # Một ngày của tôi
-chude: Thời gian; Mỗi ngày
-cau: Giờ giấc, hẹn nhau; Nói về mình
-np: Hiện tại đơn ;; do / does / don't / doesn't ;; Từ hỏi what / where / when / who / why / how ;; at / on / in (thời gian)
+chude: Mỗi ngày
+cau: Nói về mình
+np: Hiện tại đơn ;; do / does / don't / doesn't ;; Từ hỏi what / where / when / who / why / how
 # Đi trong thành phố
 chude: Thành phố và đi lại; Phương hướng
 cau: Đường đi
 np: can ;; Câu mệnh lệnh ;; at / on / in (nơi chốn) ;; to
-# Đang diễn ra
+# Thích và muốn
 chude: Thích, muốn, biết; Cơ thể và sức khỏe
 cau: Ăn uống
-np: Hiện tại tiếp diễn (be + V-ing) ;; like + V-ing ;; want to / would like to
-# Chuyện đã qua
-chude: Trường học và nơi làm; Thiên nhiên
-cau: Trò chuyện
-np: was / were ;; Quá khứ đơn ;; for
-# Kế hoạch
-chude: Mua sắm
+np: Tân ngữ me / him / her / us / them ;; want to / would like to
+# Mua bán
+chude: Mua sắm; Tiền bạc và mua bán
 cau: Mua sắm
-np: be going to ;; will ;; and / but / or / so ;; because
-# Nên và phải
-chude: *
-cau: Khi có chuyện; Nhờ vả
-np: should ;; must / mustn't
+np: much / many / a lot of ;; Không dùng mạo từ
+# Đang diễn ra
+chude: Trường học và nơi làm; Thiên nhiên; Từ hay gặp trong câu
+cau: Trò chuyện
+np: Hiện tại tiếp diễn (be + V-ing) ;; and / but / or / so
+# Chuyện đã qua
+chude: Di chuyển và vận động; Hành động và thao tác; Cảm xúc
+cau: Khi có chuyện
+np: was / were ;; Quá khứ đơn
+# Bạn bè và chỗ ở
+chude: Nơi chốn và phương hướng; Hợp tác và quan hệ
+cau: Nhờ vả
+np: for
+# Đi học, đi làm
+chude: Công việc và công ty; Trường học và học tập; Số lượng và đo lường
+cau: Nói về mình
+np: should
+# Kế hoạch
+chude: Thay đổi và phát triển
+cau: Giờ giấc, hẹn nhau
+np: be going to ;; will
+# Kể và giải thích
+chude: Giao tiếp và ngôn ngữ; Từ nối và đại từ
+cau: Trò chuyện
+np: because
+# Giải trí và thể thao
+chude: Nghệ thuật và giải trí; Thể thao và thi đấu; Tính chất và trạng thái
+cau: Trò chuyện
+np: like + V-ing
+# Suy nghĩ của tôi
+chude: Suy nghĩ và ý kiến; Mức độ và cách thức
+cau: ~
+np: must / mustn't
+# Đời sống quanh ta
+chude: Xã hội và văn hóa; Khoa học và công nghệ; Pháp luật và chính trị; *
+cau: ~

@@ -170,7 +170,7 @@ B|そう な ん です か 。 手伝いましょう[てつだいましょう] 
 A|本当[ほんとう] です か 。 助かります[たすかります] 。|Thật à? Đỡ quá.
 B|今度[こんど] の 部屋[へや] は 広いです[ひろいです] か 。|Phòng mới có rộng không?
 A|広くないです[ひろくないです] が 、 会社[かいしゃ] に 近くて[ちかくて] 便利[べんり] です 。|Không rộng, nhưng gần công ty nên tiện.
-B|じゃあ 、 朝[あさ] 九時[きゅうじ] に 行きます[いきます] 。 車[くるま] も 出せます[だせます] よ 。|Vậy chín giờ sáng mình tới. Mình lấy xe đi được luôn.
+B|じゃあ 、 朝[あさ] 九時[くじ] に 行きます[いきます] 。 車[くるま] も 出せます[だせます] よ 。|Vậy chín giờ sáng mình tới. Mình lấy xe đi được luôn.
 ?|Khi nào chuyển nhà?|Thứ Bảy tuần sau|Chủ nhật này|Ngày mai
 ?|Phòng mới có gì tốt?|Gần công ty|Rộng|Rẻ
 ?|Người bạn sẽ mang gì tới?|Xe ô tô|Đồ ăn|Thùng giấy

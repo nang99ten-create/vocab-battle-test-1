@@ -1,0 +1,370 @@
+# t5@Tổ chức công ty|Announcement: Department Reorganization|Thông báo sắp xếp lại phòng ban.
+N|To: All staff. From: Laura Kim, Director of Operations.|Gửi: Toàn thể nhân viên. Từ: Laura Kim, Giám đốc vận hành.
+N|On October 1, the purchasing and logistics teams will become one department.|Ngày 1 tháng 10, nhóm mua hàng và nhóm hậu cần sẽ gộp thành một phòng.
+N|The reorganization should help us clear the backlog of orders that has built up since spring.|Việc sắp xếp lại sẽ giúp chúng ta giải quyết số đơn hàng tồn đọng từ mùa xuân.
+N|Marcus Webb, our current logistics coordinator, will lead the new department.|Marcus Webb, điều phối viên hậu cần hiện tại, sẽ phụ trách phòng mới.
+N|Nobody will lose a job, but some duties will change.|Không ai mất việc, nhưng một số nhiệm vụ sẽ thay đổi.
+N|Each employee will meet with a supervisor before September 20 to discuss his or her new role.|Mỗi nhân viên sẽ gặp cấp trên trước ngày 20 tháng 9 để bàn về vai trò mới.
+N|The two offices on the second floor will be joined during the last weekend of September, so please remove personal items by that Friday.|Hai văn phòng ở tầng hai sẽ được thông nhau vào cuối tuần cuối cùng của tháng 9, nên hãy dọn đồ cá nhân trước thứ Sáu đó.
+?|Why are the two teams being combined?|To deal with delayed orders|To reduce the number of staff|To make room for a new office|To replace a manager|="help us clear the backlog of orders".
+?|What will happen before September 20?|Employees will talk about their new duties|Mr. Webb will leave the company|The offices will be painted|New staff will be hired|=Mỗi nhân viên gặp cấp trên để bàn vai trò mới.
+?|What are staff asked to do?|Take their belongings away|Work on the weekend|Choose a new supervisor|Write a report|="please remove personal items by that Friday".
+# t5@Tuyển dụng|Equal Opportunity Statement|Cam kết tuyển dụng công bằng của một công ty.
+N|Norwood Glass wants its workforce to reflect the community that it serves.|Norwood Glass muốn đội ngũ nhân viên phản ánh đúng cộng đồng mà công ty phục vụ.
+N|We judge applicants on their skills alone, never on their age, gender, or background.|Chúng tôi chỉ xét ứng viên qua kỹ năng, không bao giờ qua tuổi, giới tính hay xuất thân.
+N|All managers must complete a course on fair hiring before they may interview anyone.|Mọi quản lý phải học xong khóa tuyển dụng công bằng rồi mới được phỏng vấn.
+N|If you need special equipment or extra time during an interview, tell us, and we will arrange it.|Nếu cần thiết bị đặc biệt hay thêm thời gian khi phỏng vấn, hãy cho biết, chúng tôi sẽ sắp xếp.
+N|Such a request will not affect our decision.|Yêu cầu đó không ảnh hưởng tới quyết định của chúng tôi.
+N|Applicants who believe that they were treated unfairly may write to the director of personnel within thirty days.|Ứng viên cho rằng mình bị đối xử bất công có thể viết cho giám đốc nhân sự trong vòng ba mươi ngày.
+N|Every complaint is examined by two people who took no part in the original interview.|Mỗi khiếu nại do hai người không tham gia buổi phỏng vấn ban đầu xem xét.
+?|What must managers do before interviewing applicants?|Take a training course|Write to the director|Check the applicants' age|Buy special equipment|="must complete a course on fair hiring".
+?|What is said about asking for extra time?|It does not influence the result|It must be done in writing|It is allowed only once|It costs a small fee|="Such a request will not affect our decision."
+?|Who looks into complaints?|People who were not at the interview|The manager who held the interview|Two other applicants|A lawyer from outside|="two people who took no part in the original interview".
+# t5@Tuyển dụng|A Referral Bonus|Thông báo thưởng cho nhân viên giới thiệu người mới.
+N|Do you know a good electrician? Tell us, and you could earn $500.|Bạn có quen thợ điện giỏi không? Hãy cho chúng tôi biết, bạn có thể nhận 500 đô la.
+N|Because recruitment has been slow this year, we are asking employees to help us find reliable people.|Vì năm nay tuyển dụng chậm, chúng tôi nhờ nhân viên giúp tìm người đáng tin.
+N|To take part, send the person's name and phone number to the hiring office before he or she applies.|Để tham gia, hãy gửi tên và số điện thoại của người đó cho phòng tuyển dụng trước khi họ nộp đơn.
+N|You will receive half of the bonus when the person is hired and the other half after six months.|Bạn nhận một nửa tiền thưởng khi người đó được tuyển và nửa còn lại sau sáu tháng.
+N|There is no limit to the number of people you may suggest.|Không giới hạn số người bạn giới thiệu.
+N|Managers cannot receive a bonus for people who will work in their own departments.|Quản lý không được nhận thưởng cho người sẽ làm trong chính phòng mình.
+N|Last year this program brought us fourteen new colleagues, and thirteen of them are still here.|Năm ngoái chương trình này đem về mười bốn đồng nghiệp mới, và mười ba người vẫn còn ở đây.
+?|When must an employee send the information?|Before the person applies|After the person is hired|Within six months|At the end of the year|="before he or she applies".
+?|How much does an employee receive when the new person is hired?|$250|$500|$600|$1,000|=Một nửa của 500 đô la.
+?|What is suggested about last year's program?|It was successful|It was too expensive|It was only for managers|It lasted six months|=Mười ba trong mười bốn người vẫn còn làm.
+# t5@Tuyển dụng|Reference Letter for Daniel Osei|Thư giới thiệu cho một nhân viên cũ.
+N|To whom it may concern,|Kính gửi người có liên quan,
+N|I supervised Daniel Osei for four years at Brightline Travel, where he worked in customer service.|Tôi là cấp trên của Daniel Osei trong bốn năm ở Brightline Travel, nơi anh làm chăm sóc khách hàng.
+N|He is courteous, punctual, and able to stay calm when others do not.|Anh lịch sự, đúng giờ và giữ được bình tĩnh khi người khác thì không.
+N|Last winter a storm canceled all our flights, and hundreds of angry travelers filled the office.|Mùa đông năm ngoái, một cơn bão khiến mọi chuyến bay bị hủy và hàng trăm khách tức giận kéo kín văn phòng.
+N|Daniel remained at his desk for eleven hours and found a solution for every one of them.|Daniel ngồi ở bàn suốt mười một tiếng và tìm ra cách giải quyết cho từng người.
+N|If he has a weakness, it is that he finds it hard to ask for help.|Nếu anh có điểm yếu, thì đó là anh thấy khó nhờ người khác giúp.
+N|We were sorry when he resigned in order to move closer to his parents, and I would gladly hire him again.|Chúng tôi rất tiếc khi anh xin nghỉ để chuyển về gần bố mẹ, và tôi sẵn lòng tuyển anh lần nữa.
+N|Sincerely, Renata Bauer.|Trân trọng, Renata Bauer.
+?|Why does Ms. Bauer describe the storm?|To give an example of Daniel's dedication|To explain why he left|To complain about the airline|To show that the office was too small|=Kể chuyện để minh họa anh tận tâm và bình tĩnh.
+?|What is Daniel's weak point?|He does not like asking others for assistance|He is often late|He becomes angry with customers|He works too slowly|="he finds it hard to ask for help".
+?|Why did Daniel leave his job?|To live near his family|To earn more money|To work for an airline|To study abroad|="in order to move closer to his parents".
+# t5@Tuyển dụng|Memo: Protecting Personal Information|Nhắc nhở nhân viên bảo vệ thông tin khách hàng.
+N|Last week a printed list of customer addresses was found in the recycling box by the front door.|Tuần trước, một danh sách in địa chỉ khách hàng được tìm thấy trong thùng tái chế cạnh cửa trước.
+N|Nothing was stolen, but the mistake could have cost us the trust of a great many people.|Không có gì bị mất cắp, nhưng sai sót đó có thể đã khiến chúng ta mất lòng tin của rất nhiều người.
+N|From now on, any paper that contains personal details must go into the locked gray container on each floor.|Từ nay, mọi giấy tờ có thông tin cá nhân phải bỏ vào thùng xám có khóa ở mỗi tầng.
+N|Do not leave such papers on a printer, even for a few minutes.|Đừng để những giấy đó trên máy in, dù chỉ vài phút.
+N|When you leave your desk, lock your computer screen.|Khi rời bàn, hãy khóa màn hình máy tính.
+N|If you think that information has been lost, tell the security office at once; you will not be punished for reporting an honest mistake.|Nếu nghĩ thông tin bị lộ, hãy báo ngay phòng an ninh; bạn sẽ không bị phạt vì báo một sai sót vô ý.
+N|What we cannot accept is silence.|Điều chúng tôi không thể chấp nhận là im lặng.
+?|What led to this memo?|A document was thrown away carelessly|A computer was stolen|A customer complained|A container was left open|=Danh sách địa chỉ khách hàng bị bỏ vào thùng tái chế.
+?|Where should papers with personal details be placed?|In a locked container|In the box by the door|On the printer|In a desk drawer|="must go into the locked gray container on each floor".
+?|What does the last sentence mean?|Employees must report problems|Employees should talk quietly|The security office is often closed|Mistakes are never forgiven|=Lỗi thì tha được, giấu lỗi thì không.
+# t5@Hội họp|Tips for a Clear Presentation|Mẹo trình bày rõ ràng, dễ nghe.
+N|Most presentations fail for the same reason: the speaker tries to say everything.|Phần lớn bài trình bày thất bại vì cùng một lý do: người nói cố nói hết mọi thứ.
+N|Before you begin to write, decide what one idea you want people to remember tomorrow.|Trước khi viết, hãy quyết định một ý bạn muốn mọi người còn nhớ vào ngày mai.
+N|If a slide does not support that idea, delete it.|Nếu một trang chiếu không phục vụ ý đó, hãy xóa đi.
+N|Do not read your script aloud; the audience can read faster than you can speak.|Đừng đọc to kịch bản; khán giả đọc nhanh hơn bạn nói.
+N|Use notes with a few key words instead.|Thay vào đó, dùng ghi chú chỉ có vài từ khóa.
+N|Do not worry about your accent. Listeners adjust to an accent within a minute, but they never adjust to a voice that is too quiet.|Đừng lo về giọng của bạn. Người nghe quen với giọng lạ trong một phút, nhưng không bao giờ quen được với giọng quá nhỏ.
+N|Finally, leave time for questions, and if you do not know an answer, say so and promise to find out.|Cuối cùng, hãy chừa thời gian cho câu hỏi, và nếu không biết câu trả lời, hãy nói thật và hứa sẽ tìm hiểu.
+?|According to the text, why do many presentations fail?|They contain too much information|They are too short|The slides are not colorful|The speakers are nervous|="the speaker tries to say everything".
+?|What does the writer say about accents?|They are not a serious problem|They should be hidden|They make a voice too quiet|They take an hour to understand|=Người nghe quen giọng lạ chỉ sau một phút.
+?|What should a speaker do when unable to answer a question?|Admit it and look for the answer later|Change the subject|Ask the audience|End the presentation|="say so and promise to find out".
+# t5@Hội họp|A Letter to the Editor|Thư bạn đọc phản hồi một bài báo sai sự thật.
+N|Dear Editor,|Kính gửi tòa soạn,
+N|Your article of May 4 claimed that Wells Street Market is closing because it has too few customers.|Bài báo ngày 4 tháng 5 của quý báo nói chợ Wells Street sắp đóng cửa vì quá ít khách.
+N|This is simply not true, and I am surprised that nobody called us to check.|Điều này hoàn toàn không đúng, và tôi ngạc nhiên là không ai gọi cho chúng tôi để kiểm tra.
+N|The market will close for six weeks, starting June 1, so that the roof can be repaired.|Chợ sẽ đóng cửa sáu tuần, từ ngày 1 tháng 6, để sửa mái.
+N|All thirty-two sellers plan to return, and four new ones have asked to join us.|Cả ba mươi hai người bán đều định quay lại, và bốn người mới đã xin tham gia.
+N|Since your article appeared, several of them have received worried calls from regular customers.|Từ khi bài báo ra, vài người bán đã nhận được cuộc gọi lo lắng từ khách quen.
+N|I would be grateful if you would print this letter in a place where readers will see it, and not on the last page.|Tôi rất biết ơn nếu quý báo in thư này ở chỗ bạn đọc nhìn thấy, chứ không phải ở trang cuối.
+N|Gloria Medina, market manager.|Gloria Medina, quản lý chợ.
+?|Why did Ms. Medina write the letter?|To correct false information|To advertise a new market|To thank the newspaper|To look for more sellers|="This is simply not true".
+?|What will happen on June 1?|Repair work will begin|The market will move|New sellers will arrive|The newspaper will apologize|=Chợ đóng cửa sáu tuần để sửa mái.
+?|What does Ms. Medina ask the editor to do?|Put her letter where people will notice it|Visit the market|Call the regular customers|Remove the article|="in a place where readers will see it".
+# t5@Tài chính, ngân hàng|Notice of a Price Change|Thư báo tăng giá của một nhà cung cấp.
+N|Dear customer,|Kính gửi quý khách,
+N|For three years we have kept our prices the same, even though the cost of paper and postage has risen by almost 30 percent.|Suốt ba năm chúng tôi giữ nguyên giá, dù chi phí giấy và bưu phí tăng gần 30 phần trăm.
+N|Unfortunately, we can no longer do so.|Đáng tiếc là chúng tôi không thể làm vậy nữa.
+N|Beginning February 1, the price of all printed products will increase by 8 percent.|Từ ngày 1 tháng 2, giá mọi sản phẩm in sẽ tăng 8 phần trăm.
+N|Digital products and services will not be affected.|Sản phẩm và dịch vụ kỹ thuật số không bị ảnh hưởng.
+N|Orders received before January 31 will be charged at the old price, even if they are delivered later.|Đơn nhận trước ngày 31 tháng 1 vẫn tính giá cũ, kể cả khi giao sau đó.
+N|Customers who order more than $5,000 a year will continue to receive their usual discount.|Khách đặt trên 5.000 đô la mỗi năm vẫn được giảm giá như thường lệ.
+N|We value your business and hope that you will understand.|Chúng tôi trân trọng quý khách và mong quý khách thông cảm.
+?|Why is the company raising its prices?|Its own costs have gone up|It is offering new products|It has lost customers|It is moving to a new office|=Chi phí giấy và bưu phí tăng gần 30%.
+?|What will NOT become more expensive?|Digital services|Printed books|Paper products|Postcards|="Digital products and services will not be affected."
+?|A customer orders on January 20 and receives the goods on February 10. What price applies?|The old price|The new price|Half of the new price|The old price plus postage|=Đơn nhận trước 31/1 tính giá cũ dù giao sau.
+# t5@Tài chính, ngân hàng|Your Payroll Questions Answered|Hỏi đáp về bảng lương và tiền trừ.
+N|Why is my first paycheck smaller than I expected?|Sao lương tháng đầu của tôi ít hơn tôi nghĩ?
+N|Salaries are paid on the 25th, and the payroll closes on the 15th.|Lương trả ngày 25, còn bảng lương chốt ngày 15.
+N|If you started on the 8th, for example, your first payment covers only one week; the rest will be added the following month.|Ví dụ bạn vào làm ngày 8, lần trả đầu chỉ tính một tuần; phần còn lại cộng vào tháng sau.
+N|What is the deduction marked "PF"?|Khoản trừ ghi "PF" là gì?
+N|It is your payment into the pension fund. The company adds the same amount.|Đó là tiền bạn đóng vào quỹ hưu trí. Công ty đóng thêm một khoản bằng vậy.
+N|Can I receive part of my salary early?|Tôi có thể nhận trước một phần lương không?
+N|Yes, up to 40 percent, but not more than twice a year. Ask your manager to sign the form.|Được, tối đa 40 phần trăm, nhưng không quá hai lần một năm. Hãy nhờ quản lý ký vào mẫu đơn.
+N|Whom should I tell if I change banks?|Nếu đổi ngân hàng tôi báo cho ai?
+N|Write to the payroll office before the 10th. Later changes will take effect the next month.|Viết cho phòng lương trước ngày 10. Báo muộn hơn thì tháng sau mới có hiệu lực.
+?|When does the company calculate salaries?|On the 15th|On the 8th|On the 10th|On the 25th|="the payroll closes on the 15th".
+?|What does the company do for the pension fund?|It pays as much as the employee does|It pays 40 percent|It pays twice a year|It pays only for managers|="The company adds the same amount."
+?|An employee reports a new bank on March 12. When will the change take effect?|In April|In March|Immediately|In June|=Sau ngày 10 thì tháng sau mới có hiệu lực.
+# t5@Tài chính, ngân hàng|Small Shop, Big Decision|Bài báo về chủ tiệm từ chối bán cho tập đoàn.
+N|When a national chain offered to buy her bicycle shop, Teresa Vaughn asked for a week to think.|Khi một chuỗi toàn quốc ngỏ ý mua tiệm xe đạp của mình, Teresa Vaughn xin một tuần để suy nghĩ.
+N|The price was generous, about nine times her yearly profit.|Giá rất hào phóng, gấp khoảng chín lần lợi nhuận một năm của bà.
+N|Her accountant told her to accept.|Kế toán bảo bà nên nhận.
+N|Instead, she invited her five employees to dinner and showed them the figures.|Thay vào đó, bà mời năm nhân viên đi ăn tối và cho họ xem các con số.
+N|Together they made her a different offer: they would buy the shop themselves, paying a little each month for ten years.|Họ cùng đưa ra một đề nghị khác: chính họ sẽ mua lại tiệm, trả dần mỗi tháng trong mười năm.
+N|She will earn less than the chain would have paid, and she will have to wait for it.|Bà sẽ nhận ít hơn mức chuỗi kia trả, và phải chờ.
+N|"But I can walk past the window in ten years and still know everyone inside," she says.|"Nhưng mười năm nữa đi ngang cửa kính, tôi vẫn biết mọi người bên trong," bà nói.
+?|What did the accountant advise?|Selling to the chain|Refusing every offer|Hiring more employees|Raising prices|="Her accountant told her to accept."
+?|Who will own the shop?|The people who work there|A national chain|Ms. Vaughn's accountant|Ms. Vaughn's children|=Năm nhân viên cùng mua lại tiệm.
+?|What was most important to Ms. Vaughn?|Keeping a connection with the shop|Getting the highest price|Being paid immediately|Opening more shops|=Bà muốn mười năm nữa vẫn quen mọi người trong tiệm.
+# t5@Hợp đồng|Rental Agreement: Main Points|Các điểm chính của hợp đồng thuê căn hộ.
+N|1. The rent of $1,150 is payable on the first day of each month. A charge of $40 will be added after the fifth.|1. Tiền thuê 1.150 đô la trả vào ngày đầu mỗi tháng. Sau ngày mùng năm cộng thêm phí 40 đô la.
+N|2. The renter shall not make changes to the apartment, including painting, without written permission.|2. Người thuê không được thay đổi căn hộ, kể cả sơn, khi chưa có văn bản cho phép.
+N|3. Repairs to the heating and water systems are the owner's responsibility and will be carried out within three days.|3. Sửa hệ thống sưởi và nước là trách nhiệm của chủ nhà, thực hiện trong vòng ba ngày.
+N|4. The owner may enter the apartment only after giving 24 hours' notice, except in an emergency.|4. Chủ nhà chỉ được vào căn hộ sau khi báo trước 24 tiếng, trừ trường hợp khẩn cấp.
+N|5. Either side may end this agreement by giving two months' notice in writing.|5. Mỗi bên có thể chấm dứt hợp đồng bằng cách báo trước hai tháng bằng văn bản.
+N|6. The deposit will be returned within thirty days, less the cost of repairing any damage beyond normal wear.|6. Tiền cọc được trả lại trong ba mươi ngày, trừ chi phí sửa những hư hại quá mức hao mòn bình thường.
+?|What must a renter pay if the rent is sent on the 9th?|$1,190|$1,150|$1,110|$1,200|=Sau ngày 5 cộng 40 đô la: 1.150 + 40.
+?|When may the owner enter without notice?|When there is an emergency|When the rent is late|When a wall has been painted|When the agreement ends|="except in an emergency".
+?|What is a renter allowed to do?|Leave after giving two months' notice|Paint the kitchen without asking|Repair the heating and send the bill|Keep the apartment for thirty extra days|=Điểm 5: báo trước hai tháng là được chấm dứt.
+# t5@Hợp đồng|Court Rules on Package Names|Tin tòa: hai hãng trà tranh nhau tên gọi.
+N|A court in Dublin has decided that two tea companies may both use the word "Mountain" on their boxes.|Một tòa án ở Dublin quyết định rằng cả hai công ty trà đều được dùng chữ "Mountain" trên hộp.
+N|Highfield Tea had complained that its younger rival, Mountain Leaf, was confusing customers.|Highfield Tea khiếu nại rằng đối thủ trẻ hơn, Mountain Leaf, đang làm khách nhầm lẫn.
+N|The judge disagreed. "No single firm can own a mountain," she wrote.|Thẩm phán không đồng ý. "Không công ty nào có thể sở hữu một ngọn núi," bà viết.
+N|She did, however, order Mountain Leaf to change the color of its package, which was almost the same shade of green.|Tuy nhiên, bà buộc Mountain Leaf đổi màu hộp, vốn gần như cùng một sắc xanh lá.
+N|The company has four months to do so.|Công ty có bốn tháng để thực hiện.
+N|Both sides claimed victory.|Cả hai bên đều tuyên bố thắng.
+N|Lawyers estimate that the case cost more than either company earned from tea last year.|Giới luật sư ước tính vụ kiện tốn hơn số tiền mà mỗi công ty kiếm được từ trà năm ngoái.
+?|What did Highfield Tea complain about?|Customers might mix up the two brands|Its tea had been stolen|A rival's tea was too cheap|A judge had been unfair|="was confusing customers".
+?|What must Mountain Leaf do?|Use a different color on its boxes|Choose a new name|Pay Highfield Tea|Stop selling tea for four months|="order Mountain Leaf to change the color of its package".
+?|What does the last sentence suggest?|The case was not worth the money|Tea is a profitable business|The lawyers worked for free|Both companies will close|=Vụ kiện tốn hơn cả tiền kiếm được từ trà.
+# t5@Hợp đồng|E-mail: A Delay in Signing|E-mail giải thích vì sao chưa ký được hợp đồng.
+N|To: Hana Suzuki. From: Peter Lindgren.|Gửi: Hana Suzuki. Từ: Peter Lindgren.
+N|Thank you for sending the final version of the contract so quickly.|Cảm ơn bà đã gửi bản cuối của hợp đồng nhanh như vậy.
+N|Our attorney has approved everything except paragraph 7, which makes us responsible for damage during transport.|Luật sư của chúng tôi đã đồng ý mọi thứ trừ đoạn 7, đoạn buộc chúng tôi chịu trách nhiệm về hư hại khi vận chuyển.
+N|In our earlier talks we agreed that this risk would be shared equally, so I believe that the wording is simply a mistake.|Trong những lần bàn trước, ta đã thống nhất chia đều rủi ro này, nên tôi tin rằng câu chữ chỉ là nhầm lẫn.
+N|Could you correct it and send me a new copy?|Bà có thể sửa và gửi tôi bản mới không?
+N|I will be traveling from Thursday, but my assistant, Olga, has the authority to sign for me.|Tôi đi công tác từ thứ Năm, nhưng trợ lý của tôi, Olga, có quyền ký thay.
+N|I am sorry for the delay and still hope to ship the first order on the 18th as planned.|Tôi xin lỗi vì chậm trễ và vẫn mong giao đơn đầu tiên vào ngày 18 như dự định.
+?|What is the problem with paragraph 7?|It does not match what was agreed|It is missing a date|It is written in another language|It was removed by the attorney|=Đã thống nhất chia đều rủi ro, đoạn 7 lại bắt một bên chịu.
+?|What does Mr. Lindgren ask Ms. Suzuki to do?|Send a corrected contract|Travel with him on Thursday|Pay for the damage|Find another attorney|="correct it and send me a new copy".
+?|Who can sign the contract on Friday?|Olga|Mr. Lindgren|The attorney|Ms. Suzuki's assistant|=Ông Lindgren đi từ thứ Năm, Olga có quyền ký thay.
+# t5@Sản xuất|Installation Guide: Wireless Printer|Hướng dẫn lắp đặt máy in không dây.
+N|Unpack the printer and remove all the blue tape, including the piece inside the paper tray.|Lấy máy in ra và gỡ hết băng dính xanh, kể cả miếng bên trong khay giấy.
+N|Place the machine on a flat surface at least ten centimeters from the wall, so that air can move freely.|Đặt máy lên mặt phẳng, cách tường ít nhất mười xăng ti mét để không khí lưu thông.
+N|Plug in the power cable and wait until the light on the front stops flashing.|Cắm dây điện và chờ đến khi đèn phía trước ngừng nháy.
+N|Next, download the setup program from our website and follow the steps on your screen.|Tiếp theo, tải chương trình cài đặt từ trang web của chúng tôi và làm theo các bước trên màn hình.
+N|When you are asked for a password, enter the eight numbers printed under the lid.|Khi được hỏi mật khẩu, hãy nhập tám con số in dưới nắp máy.
+N|If the printer is not found, turn off any other wireless devices nearby and try again.|Nếu không tìm thấy máy in, hãy tắt các thiết bị không dây gần đó rồi thử lại.
+N|Do not connect the gray cable during setup; it is needed only for computers without a wireless connection.|Đừng nối dây cáp xám khi cài đặt; nó chỉ cần cho máy tính không có kết nối không dây.
+?|Why should the printer not stand against the wall?|It needs air around it|It is too heavy|The light must be visible|The lid could not be opened|="so that air can move freely".
+?|Where can the password be found?|Under the lid|On the website|On the blue tape|In the paper tray|="the eight numbers printed under the lid".
+?|Who needs the gray cable?|A person whose computer has no wireless connection|Everyone who installs the printer|A person whose printer light is flashing|A person who has lost the password|="needed only for computers without a wireless connection".
+# t5@Sản xuất|Safety Inspection Results|Kết quả kiểm tra an toàn nhà xưởng.
+N|Inspector: M. Farouk. Site: Assembly Hall 2. Date: March 11.|Người kiểm tra: M. Farouk. Địa điểm: Xưởng lắp ráp 2. Ngày: 11 tháng 3.
+N|The hall was clean, and all workers were wearing gloves and eye protection.|Xưởng sạch sẽ, mọi công nhân đều đeo găng và kính bảo hộ.
+N|The automatic shut-off on machine 6 did not work when it was tested.|Bộ ngắt tự động của máy số 6 không hoạt động khi thử.
+N|The machine must not be used again until it has been repaired and tested twice.|Không được dùng lại máy này cho đến khi sửa xong và thử hai lần.
+N|Two fire doors were blocked by boxes. They were cleared while I was there, but this was also noted in my last report.|Hai cửa chống cháy bị thùng hàng chặn. Chúng được dọn khi tôi có mặt, nhưng lỗi này đã ghi trong báo cáo trước.
+N|If it happens a third time, a fine will follow.|Nếu xảy ra lần thứ ba sẽ bị phạt tiền.
+N|The new air filters are excellent, and the level of dust has fallen by half.|Bộ lọc khí mới rất tốt, và lượng bụi đã giảm một nửa.
+N|I will return without notice before the end of April.|Tôi sẽ quay lại không báo trước, trước cuối tháng 4.
+?|What must happen before machine 6 can be used?|It must be fixed and tested|It must be moved to another hall|Its operator must be trained|Its filter must be changed|="until it has been repaired and tested twice".
+?|What problem did the inspector find for the second time?|Doors that could not be used|Workers without gloves|Too much dust|A broken light|="this was also noted in my last report".
+?|What is true about the next inspection?|The date will not be announced|It will take place in May|It will be paid for by workers|It will cover only the filters|="I will return without notice".
+# t5@Sản xuất|The Accidental Invention|Bài báo về một phát minh tình cờ.
+N|In 1968 a chemist named Spencer Silver was trying to make a very strong glue.|Năm 1968, nhà hóa học Spencer Silver đang cố chế ra một loại keo thật chắc.
+N|He produced the opposite: a weak one that held paper lightly and could be pulled off without a mark.|Ông lại tạo ra thứ ngược hẳn: một loại keo yếu, giữ giấy nhè nhẹ và gỡ ra không để lại vết.
+N|For years he told his colleagues about it, and for years nobody could think of a use.|Nhiều năm ông kể với đồng nghiệp, và nhiều năm chẳng ai nghĩ ra công dụng.
+N|Then Art Fry, who sang in a church choir, grew tired of losing the bits of paper that marked his songs.|Rồi Art Fry, người hát trong ca đoàn nhà thờ, phát chán vì cứ đánh rơi mẩu giấy đánh dấu bài hát.
+N|He remembered Silver's glue, and the sticky note was born.|Ông nhớ tới keo của Silver, và giấy nhớ dán ra đời.
+N|At first shops did not want it, because customers could not imagine why they would need such a thing.|Ban đầu các cửa hàng không muốn bán, vì khách không hình dung nổi cần thứ đó để làm gì.
+N|The company therefore gave away thousands of free samples in one city, and nine out of ten people who tried them asked for more.|Vì vậy công ty phát hàng nghìn mẫu miễn phí ở một thành phố, và mười người dùng thử thì chín người muốn mua thêm.
+?|What had Spencer Silver hoped to create?|A powerful glue|A new kind of paper|A song book|A free sample|="trying to make a very strong glue".
+?|What gave Art Fry his idea?|A problem in his free time|A request from a customer|A meeting with shop owners|A mistake in the laboratory|=Ông hay đánh rơi giấy đánh dấu bài hát ở ca đoàn.
+?|How did the company persuade people to buy the product?|By letting them use it for free|By lowering its price|By changing its color|By selling it in churches|=Phát mẫu miễn phí, 9/10 người muốn thêm.
+# t5@Sản xuất|Technical Support Chat|Đoạn chat với bộ phận hỗ trợ kỹ thuật.
+N|Customer, 2:04 P.M.: My tablet will not turn on. I charged it all night.|Khách, 2 giờ 04 chiều: Máy tính bảng của tôi không bật được. Tôi đã sạc cả đêm.
+N|Support, 2:05 P.M.: I'm sorry to hear that. Does a red light appear when you plug it in?|Hỗ trợ, 2 giờ 05: Rất tiếc về chuyện đó. Khi cắm sạc có đèn đỏ hiện lên không?
+N|Customer, 2:07 P.M.: Yes, for about two seconds.|Khách, 2 giờ 07: Có, chừng hai giây.
+N|Support, 2:08 P.M.: Then the battery is receiving power, and the software is probably stuck.|Hỗ trợ, 2 giờ 08: Vậy pin có nhận điện, có lẽ phần mềm bị treo.
+N|Please hold the power button and the volume button together for fifteen seconds.|Bạn hãy giữ nút nguồn và nút âm lượng cùng lúc trong mười lăm giây.
+N|Customer, 2:10 P.M.: It works! But will I lose my photos?|Khách, 2 giờ 10: Được rồi! Nhưng tôi có bị mất ảnh không?
+N|Support, 2:11 P.M.: No, this does not delete anything. If it happens again, please install the update that came out last Tuesday.|Hỗ trợ, 2 giờ 11: Không, cách này không xóa gì cả. Nếu bị lại, bạn hãy cài bản cập nhật ra hôm thứ Ba vừa rồi.
+N|It was made to correct exactly this problem.|Bản đó làm ra để sửa đúng lỗi này.
+?|What does the red light show?|The battery is getting power|The tablet is broken|The software is new|The photos are safe|="Then the battery is receiving power".
+?|How was the problem solved?|By pressing two buttons at once|By changing the battery|By charging the tablet all night|By deleting some photos|=Giữ nút nguồn và nút âm lượng cùng lúc.
+?|What was released last Tuesday?|An update that fixes this fault|A new tablet|A photo program|A different charger|="made to correct exactly this problem".
+# t5@Vận chuyển, tồn kho|Damaged Shipment Report|Báo cáo lô hàng hư hỏng khi nhận.
+N|Order 5521, containing 300 ceramic lamps, was delivered to our warehouse on August 9.|Đơn 5521 gồm 300 đèn gốm được giao tới kho chúng tôi ngày 9 tháng 8.
+N|The driver mentioned that one of the crates had shifted during the trip.|Tài xế có nói một thùng hàng bị xê dịch trên đường.
+N|We opened all twelve crates in his presence and took photographs.|Chúng tôi mở cả mười hai thùng trước mặt anh ấy và chụp ảnh.
+N|Eleven crates were in perfect condition. In the last one, nineteen of the twenty-five lamps were cracked.|Mười một thùng còn nguyên vẹn. Ở thùng cuối, mười chín trong hai mươi lăm đèn bị nứt.
+N|It had been packed without the usual textile lining.|Thùng này được đóng mà không có lớp vải lót như thường lệ.
+N|The driver signed this report and kept a copy.|Tài xế đã ký vào báo cáo và giữ một bản.
+N|We are asking the supplier for replacements rather than a refund, since the lamps are needed for the opening of our Bristol store on September 1.|Chúng tôi đề nghị nhà cung cấp gửi hàng thay thế chứ không hoàn tiền, vì cần đèn cho ngày khai trương cửa hàng Bristol 1 tháng 9.
+?|How many lamps were damaged?|19|25|12|300|=Mười chín đèn ở thùng cuối bị nứt.
+?|What was probably the cause of the damage?|Poor packing|Bad weather|A careless warehouse worker|A traffic accident|=Thùng bị đóng thiếu lớp vải lót.
+?|Why does the writer not want a refund?|The lamps are needed soon|The price has gone up|The driver has already paid|The supplier has closed|=Cần đèn cho ngày khai trương 1/9.
+# t5@Vận chuyển, tồn kho|Weighing Your Parcel Correctly|Hướng dẫn cân gói hàng để tính cước đúng.
+N|Many customers are surprised to learn that a large, light parcel can cost more to send than a small, heavy one.|Nhiều khách ngạc nhiên khi biết gói to mà nhẹ có thể tốn cước hơn gói nhỏ mà nặng.
+N|The reason is space. An airplane can be full long before it is heavy.|Lý do là chỗ chứa. Máy bay có thể đầy từ lâu trước khi nặng.
+N|We therefore make two calculations and charge for whichever number is greater.|Vì vậy chúng tôi tính hai con số và thu theo con số lớn hơn.
+N|The first is the actual weight. The second is the length times the width times the height, in centimeters, divided by 5,000.|Số thứ nhất là cân nặng thật. Số thứ hai là dài nhân rộng nhân cao, tính bằng xăng ti mét, chia cho 5.000.
+N|For example, a box of 50 by 40 by 30 counts as 12 kilograms, even if it contains only a pillow.|Ví dụ, hộp 50 x 40 x 30 tính là 12 ki lô gam, dù bên trong chỉ có cái gối.
+N|To reduce the cost, choose the smallest box that will protect your goods.|Để giảm chi phí, hãy chọn hộp nhỏ nhất vẫn bảo vệ được hàng.
+N|Do not trim the box yourself after it has been measured, because it will be measured again before it leaves.|Đừng tự cắt bớt hộp sau khi đã đo, vì hộp sẽ được đo lại trước khi gửi.
+?|Why can a light parcel be expensive?|It takes up a lot of room|It breaks easily|It must travel by ship|It needs a stronger box|="The reason is space."
+?|A box measures 50 by 40 by 30 and weighs 15 kilograms. What weight is charged?|15 kilograms|12 kilograms|27 kilograms|3 kilograms|=Lấy số lớn hơn giữa 15 (thật) và 12 (tính theo kích thước).
+?|What does the text advise?|Using a box that is not too big|Packing goods with a pillow|Cutting the box after measuring|Sending heavy goods by air|="choose the smallest box that will protect your goods".
+# t5@Sự kiện, tiệc|Invitation to the Harvest Dinner|Thư mời dự bữa tối gây quỹ.
+N|The Friends of Elm Park invite you to our tenth Harvest Dinner on Saturday, October 12, at 6:30 P.M.|Hội Những người bạn của công viên Elm mời bạn dự Bữa tối Mùa gặt lần thứ mười, thứ Bảy ngày 12 tháng 10, lúc 6 giờ 30 tối.
+N|Long tables will be set under the trees, and four local restaurants will each prepare one course.|Những dãy bàn dài được bày dưới tán cây, bốn nhà hàng địa phương mỗi nơi nấu một món.
+N|Tickets are $45, or $20 for children under twelve, and must be bought by October 5.|Vé 45 đô la, trẻ dưới mười hai tuổi 20 đô la, phải mua trước ngày 5 tháng 10.
+N|All profits will be used to rebuild the park's old bridge, which has been closed since the storm in March.|Toàn bộ lợi nhuận dùng để dựng lại cây cầu cũ trong công viên, đóng cửa từ trận bão tháng 3.
+N|Please tell us in advance about any foods you cannot eat.|Xin báo trước những món bạn không ăn được.
+N|If it rains, dinner will be moved to the gymnasium of Elm School; it will not be canceled.|Nếu mưa, bữa tối chuyển vào nhà thể dục trường Elm chứ không bị hủy.
+N|Bring a warm coat, since the evenings are already cool.|Hãy mang áo ấm, vì buổi tối đã se lạnh.
+?|What is the purpose of the dinner?|To collect money for a repair|To open a new restaurant|To thank a school|To celebrate a wedding|=Lợi nhuận dùng để dựng lại cây cầu.
+?|How much would two adults and one ten-year-old pay?|$110|$135|$90|$65|=45 + 45 + 20 = 110.
+?|What will happen in bad weather?|The event will be held indoors|The event will be canceled|The event will start earlier|Tickets will be cheaper|=Chuyển vào nhà thể dục trường Elm.
+# t5@Sự kiện, tiệc|A Diner's Complaint and the Reply|Lời phàn nàn của thực khách và phản hồi của nhà hàng.
+N|Posted by Colin R., June 3: We waited fifty minutes for our entrées, and mine was cold.|Colin R. đăng ngày 3 tháng 6: Chúng tôi chờ món chính năm mươi phút, và món của tôi bị nguội.
+N|The waiter was polite but told us nothing until we asked.|Người phục vụ lịch sự nhưng không nói gì cho đến khi chúng tôi hỏi.
+N|The soup, I admit, was the best I have ever had.|Món súp thì tôi phải thừa nhận là ngon nhất tôi từng ăn.
+N|Reply from Bistro Laurent, June 4: Thank you for being fair to our soup, and we are sorry about everything else.|Bistro Laurent trả lời ngày 4 tháng 6: Cảm ơn anh đã công bằng với món súp, và chúng tôi xin lỗi về mọi thứ còn lại.
+N|One of our two ovens failed that evening, and we should have told every table immediately.|Tối đó một trong hai lò nướng bị hỏng, và đáng lẽ chúng tôi phải báo ngay cho mọi bàn.
+N|The oven has been replaced, and our staff now have a clear rule: if a dish will take more than thirty minutes, the guest must be told.|Lò đã được thay, và nhân viên nay có quy định rõ: nếu món ăn mất hơn ba mươi phút thì phải báo khách.
+N|If you will give us another chance, please ask for me by name. Dinner will be on us. Claire Laurent, owner.|Nếu anh cho chúng tôi thêm một cơ hội, xin cứ hỏi gặp tôi. Bữa tối chúng tôi mời. Claire Laurent, chủ quán.
+?|What did Colin like?|The soup|The speed of the service|The temperature of his meal|The size of the restaurant|="was the best I have ever had".
+?|What caused the delay?|A piece of equipment broke|A cook was ill|There were too many guests|The order was lost|="One of our two ovens failed".
+?|What does "Dinner will be on us" mean?|The restaurant will pay for the meal|The owner will eat with him|Dinner will be served late|He should bring his own food|="on us" nghĩa là quán trả tiền.
+# t5@Sức khỏe, phúc lợi|Visiting the Company Clinic|Thông tin về phòng khám của công ty.
+N|The company clinic is on the ground floor, next to the cafeteria, and is open on weekdays from 8:00 to 4:00.|Phòng khám công ty ở tầng trệt, cạnh nhà ăn, mở các ngày trong tuần từ 8 giờ đến 4 giờ.
+N|A nurse is always present. A physician visits on Tuesdays and Fridays, and appointments with her must be made one day ahead.|Luôn có một y tá. Bác sĩ tới vào thứ Ba và thứ Sáu, muốn gặp phải hẹn trước một ngày.
+N|Simple medicines and vaccines are free.|Thuốc thông thường và vắc-xin được miễn phí.
+N|If the physician writes a prescription, you may take it to any pharmacist, and the insurance company will pay 80 percent.|Nếu bác sĩ kê đơn, bạn có thể mang tới bất kỳ nhà thuốc nào, và công ty bảo hiểm trả 80 phần trăm.
+N|Your visits are private. The clinic does not tell your manager why you came.|Việc bạn đi khám là riêng tư. Phòng khám không nói cho quản lý biết lý do bạn tới.
+N|In a serious emergency, do not come to the clinic; call 112 first and then the front desk, which will send the nurse to you.|Khi khẩn cấp nghiêm trọng, đừng tới phòng khám; hãy gọi 112 trước, rồi gọi lễ tân để họ cử y tá tới chỗ bạn.
+?|When should an employee make an appointment to see the physician on Friday?|On Thursday at the latest|On Friday morning|On Tuesday only|No appointment is needed|="must be made one day ahead".
+?|How much of a $50 prescription does the employee pay?|$10|$40|$50|Nothing|=Bảo hiểm trả 80%, còn 20% của 50 là 10.
+?|What should a person do first in a serious emergency?|Call 112|Go to the clinic|Tell a manager|Find a pharmacist|="call 112 first and then the front desk".
+# t5@Sức khỏe, phúc lợi|The Quiet Hour|Bài báo: siêu thị có giờ yên tĩnh cho khách nhạy cảm.
+N|Every Wednesday from two to three, the Fairway supermarket in Hull turns off its music.|Mỗi thứ Tư từ hai đến ba giờ, siêu thị Fairway ở Hull tắt nhạc.
+N|The lights are lowered, the checkout machines stop beeping, and nobody makes announcements.|Đèn được giảm bớt, máy tính tiền ngừng kêu bíp, và không ai đọc thông báo.
+N|The idea came from a cashier whose son has a disability that makes loud places painful.|Ý tưởng đến từ một thu ngân có con trai bị khuyết tật khiến nơi ồn ào làm cậu khổ sở.
+N|"He loves to choose his own cereal," she says, "but he could never stay long enough."|"Con tôi thích tự chọn ngũ cốc," chị nói, "nhưng chẳng bao giờ ở lại đủ lâu."
+N|The manager agreed to try it for a month and expected to lose money.|Quản lý đồng ý thử một tháng và nghĩ sẽ lỗ.
+N|To his surprise, sales during the quiet hour rose by a tenth, because older customers and tired parents came too.|Ông bất ngờ khi doanh số trong giờ yên tĩnh tăng một phần mười, vì người lớn tuổi và các bố mẹ mệt mỏi cũng tới.
+N|Forty other stores have now copied the plan. The cashier has been given a new title and a small bonus, but what she values most, she says, is the cereal.|Nay bốn mươi cửa hàng khác đã làm theo. Chị thu ngân được chức danh mới và một khoản thưởng nhỏ, nhưng chị nói thứ quý nhất với chị là hộp ngũ cốc.
+?|Who suggested the quiet hour?|An employee|A customer|The manager|A doctor|=Ý tưởng của một thu ngân trong siêu thị.
+?|What did the manager expect?|The plan would hurt business|The plan would spread quickly|Older people would complain|The cashier would leave|="expected to lose money".
+?|What does the cashier mean by "the cereal"?|Her son can now shop with her|She receives free food|Cereal has become cheaper|She was promoted to a new department|=Con trai chị giờ có thể ở lại đủ lâu để tự chọn ngũ cốc.
+# t5@Nghiên cứu thị trường|Results of the Coffee Test|Kết quả thử nếm cà phê và quyết định của công ty.
+N|In May we asked 400 people to taste two versions of our instant coffee without telling them which was which.|Tháng 5, chúng tôi mời 400 người nếm hai phiên bản cà phê hòa tan mà không cho biết cái nào là cái nào.
+N|Version A is the coffee we sell today. Version B costs 12 percent less to produce.|Bản A là loại đang bán. Bản B có chi phí sản xuất thấp hơn 12 phần trăm.
+N|Fifty-four percent preferred B, which seemed to settle the matter.|54 phần trăm thích B hơn, tưởng như vậy là xong.
+N|However, when we looked only at people who drink our coffee every day, 71 percent chose A.|Tuy nhiên, khi chỉ xét người uống cà phê của ta mỗi ngày, 71 phần trăm chọn A.
+N|These loyal customers are one-third of our buyers but account for two-thirds of our sales.|Nhóm khách trung thành này chỉ là một phần ba số người mua nhưng chiếm hai phần ba doanh số.
+N|We therefore recommend keeping A and offering B under a new name at a lower price.|Vì vậy chúng tôi đề xuất giữ A và bán B dưới tên mới với giá thấp hơn.
+N|A second test, with the packages visible, is planned for September.|Lần thử thứ hai, có cho xem bao bì, dự kiến vào tháng 9.
+?|What is an advantage of version B?|It is cheaper to make|It is sold in larger packages|Daily drinkers prefer it|It has been on sale for years|="costs 12 percent less to produce".
+?|Why does the company not simply replace A with B?|Its best customers like A more|Most people disliked B|B has no name|A is easier to produce|=71% khách uống hằng ngày chọn A, nhóm này chiếm 2/3 doanh số.
+?|How will the September test be different?|People will see the packages|People will taste only one coffee|Only new customers will take part|The coffee will be free|="with the packages visible".
+# t5@Đào tạo, lịch làm việc|Apprentice Program at Kerr Marine|Thông tin chương trình học nghề có lương.
+N|Would you like to earn a certificate and a salary at the same time?|Bạn có muốn vừa lấy chứng chỉ vừa có lương không?
+N|Kerr Marine is looking for twelve apprentices to begin training in September.|Kerr Marine đang tìm mười hai người học nghề, bắt đầu đào tạo vào tháng 9.
+N|For two years you will spend four days a week in our boatyard and one day at Milford Institute, where your tuition is paid by us.|Trong hai năm, mỗi tuần bạn làm bốn ngày ở xưởng đóng tàu và học một ngày ở Học viện Milford, học phí do chúng tôi trả.
+N|Each apprentice works with a mentor who has at least fifteen years of experience.|Mỗi người học nghề có một người hướng dẫn với ít nhất mười lăm năm kinh nghiệm.
+N|You must be at least seventeen and able to swim. Good grades are welcome, but patience and careful hands matter more to us.|Bạn phải từ mười bảy tuổi và biết bơi. Điểm cao thì tốt, nhưng chúng tôi coi trọng sự kiên nhẫn và đôi tay cẩn thận hơn.
+N|After graduation, about 80 percent of our apprentices are offered a permanent position.|Sau khi tốt nghiệp, khoảng 80 phần trăm người học nghề được mời làm chính thức.
+N|Come and see the yard on Open Day, April 26; no registration is required.|Hãy tới thăm xưởng vào Ngày mở cửa 26 tháng 4; không cần đăng ký.
+?|Who pays for the classes at Milford Institute?|Kerr Marine|The apprentices|The government|The mentors|="your tuition is paid by us".
+?|What is a requirement for applicants?|Being able to swim|Having excellent grades|Owning a boat|Having fifteen years of experience|="at least seventeen and able to swim".
+?|What happens to most apprentices when they finish?|They are given a regular job|They become mentors|They continue at the institute|They start their own company|=Khoảng 80% được mời làm chính thức.
+# t5@Mở rộng kinh doanh|Press Release: Two Airlines Join Forces|Thông cáo báo chí: hai hãng bay hợp nhất.
+N|Coral Air and Pacific Wings announced today that they will merge by the end of the year.|Coral Air và Pacific Wings hôm nay thông báo sẽ sáp nhập trước cuối năm.
+N|The new airline will keep the name Coral Air and will serve 74 cities.|Hãng mới giữ tên Coral Air và phục vụ 74 thành phố.
+N|"Our routes complement each other almost perfectly," said Coral's president, Mei Tanaka. "They fly where we do not."|"Đường bay của hai bên bổ sung cho nhau gần như hoàn hảo," chủ tịch Coral, bà Mei Tanaka nói. "Họ bay tới nơi chúng tôi không bay."
+N|Only three cities are currently served by both companies, and no flights there will be cut before next summer.|Hiện chỉ có ba thành phố được cả hai hãng phục vụ, và không chuyến nào ở đó bị cắt trước mùa hè tới.
+N|Tickets that have already been sold will remain valid.|Vé đã bán vẫn có giá trị.
+N|Members of the two travel clubs will have their points combined automatically.|Hội viên hai câu lạc bộ bay sẽ được cộng dồn điểm tự động.
+N|The agreement must still be approved by the authorities, who are expected to decide in August.|Thỏa thuận còn phải được cơ quan chức năng phê duyệt, dự kiến quyết định vào tháng 8.
+?|Why does Ms. Tanaka think the merger is a good idea?|The airlines fly to different places|The airlines have the same prices|Pacific Wings has newer planes|Coral Air needs more pilots|="They fly where we do not."
+?|What must club members do to keep their points?|Nothing|Buy a new ticket|Apply before August|Choose one airline|="combined automatically".
+?|What could still prevent the merger?|A decision by the authorities|A lack of customers|The loss of three cities|The new name|="must still be approved by the authorities".
+# t5@Mở rộng kinh doanh|Simplify Before You Expand|Bài tư vấn: hãy làm gọn trước khi mở rộng.
+N|A restaurant owner once showed me a menu with 112 dishes and asked why his kitchen was so slow.|Có lần một chủ nhà hàng cho tôi xem thực đơn 112 món và hỏi sao bếp của ông chậm thế.
+N|He wanted to open a second branch in order to increase his income.|Ông muốn mở chi nhánh thứ hai để tăng thu nhập.
+N|I asked him to count how many dishes had been ordered fewer than five times that month. The answer was 61.|Tôi nhờ ông đếm xem tháng đó bao nhiêu món được gọi chưa tới năm lần. Câu trả lời là 61.
+N|We removed them, and a few regular customers complained.|Chúng tôi bỏ chúng, và vài khách quen phàn nàn.
+N|But the food arrived sooner, less of it was thrown away, and profits rose by a quarter without a single new table.|Nhưng đồ ăn ra nhanh hơn, ít phải đổ bỏ hơn, và lợi nhuận tăng một phần tư mà không thêm cái bàn nào.
+N|Many businesses believe that they need to grow when what they need is to stop doing things.|Nhiều doanh nghiệp tin rằng mình cần lớn lên, trong khi điều họ cần là ngừng làm bớt việc.
+N|If a business is confused at one address, it will be twice as confused at two.|Một nơi mà đã rối thì hai nơi sẽ rối gấp đôi.
+?|What was the real cause of the slow kitchen?|There were too many dishes|There were too few cooks|The restaurant was too small|Customers arrived too late|=Thực đơn 112 món, 61 món gần như không ai gọi.
+?|What was one result of the change?|Less food was wasted|All customers were pleased|A second branch was opened|More tables were added|="less of it was thrown away".
+?|What is the main message of the text?|A business should fix its problems before growing|A business should have many products|A restaurant needs two branches|Owners should listen to every complaint|=Làm gọn rồi hãy mở rộng.
+# t5@Cộng đồng, môi trường|Water Restrictions Begin Monday|Thông báo hạn chế dùng nước do hạn hán.
+N|After the driest spring in forty years, the city will limit the use of water from Monday, July 8.|Sau mùa xuân khô nhất trong bốn mươi năm, thành phố sẽ hạn chế dùng nước từ thứ Hai ngày 8 tháng 7.
+N|Lawns may be watered only before 7:00 A.M. or after 9:00 P.M., and on no more than two days a week.|Chỉ được tưới cỏ trước 7 giờ sáng hoặc sau 9 giờ tối, không quá hai ngày một tuần.
+N|Houses with even numbers may do so on Tuesdays and Saturdays, and those with odd numbers on Wednesdays and Sundays.|Nhà số chẵn tưới vào thứ Ba và thứ Bảy, nhà số lẻ vào thứ Tư và Chủ nhật.
+N|Washing cars at home is not allowed, but car washes that recycle their water may stay open.|Không được rửa xe tại nhà, nhưng tiệm rửa xe có tái sử dụng nước vẫn được mở.
+N|Vegetable gardens and farms are not affected.|Vườn rau và trang trại không bị ảnh hưởng.
+N|The first violation will bring a warning; the second, a fine of $100.|Vi phạm lần đầu bị nhắc nhở; lần hai phạt 100 đô la.
+N|The rules will continue until the lake returns to 60 percent of its normal level. It now stands at 41 percent.|Quy định kéo dài cho đến khi hồ trở lại 60 phần trăm mức bình thường. Hiện nay là 41 phần trăm.
+?|Why is the city limiting water?|There has been very little rain|The lake is being cleaned|Pipes are being repaired|Prices have risen|="After the driest spring in forty years".
+?|When may the owner of house number 18 water the lawn?|Saturday at 6:00 A.M.|Sunday at 6:00 A.M.|Tuesday at noon|Wednesday at 10:00 P.M.|=Số chẵn: thứ Ba, thứ Bảy, trước 7 giờ sáng hoặc sau 9 giờ tối.
+?|When will the rules end?|When there is enough water in the lake|On July 8|After forty years|When everyone has been warned|=Khi hồ đạt lại 60% mức bình thường.
+# t5@Cộng đồng, môi trường|A Library of Things|Bài báo về thư viện cho mượn đồ dùng.
+N|It is often said that an electric drill is used for only thirteen minutes in its entire life.|Người ta hay nói một chiếc khoan điện chỉ được dùng mười ba phút trong cả đời nó.
+N|That thought gave Rosa Lindholm an idea, and five years ago she opened a library that has no books.|Câu nói đó cho Rosa Lindholm một ý tưởng, và năm năm trước cô mở một thư viện không có sách.
+N|For $30 a year, members can borrow tools, tents, sewing machines, and even a wedding dress.|Với 30 đô la mỗi năm, hội viên được mượn dụng cụ, lều, máy khâu, thậm chí cả váy cưới.
+N|Everything has been donated, and volunteers check each item when it comes back.|Mọi thứ đều do người ta tặng, và tình nguyện viên kiểm tra từng món khi trả về.
+N|In the beginning Ms. Lindholm feared that things would be lost or broken.|Lúc đầu cô Lindholm sợ đồ bị mất hoặc hỏng.
+N|In fact, fewer than one in a hundred is, and some members return tools cleaner than they found them.|Thực tế chưa tới một phần trăm bị vậy, và có hội viên trả đồ còn sạch hơn lúc mượn.
+N|The real problem is storage: people give much more than they borrow.|Vấn đề thật sự là chỗ để: người ta cho nhiều hơn hẳn mượn.
+N|"We have nineteen fondue sets," she says. "Please, no more."|"Chúng tôi có mười chín bộ nồi lẩu phô mai," cô nói. "Làm ơn, đừng tặng nữa."
+?|What does the library lend?|Useful objects|Electronic books|Money|Rooms|=Dụng cụ, lều, máy khâu, váy cưới.
+?|What was Ms. Lindholm worried about at first?|Damage to the items|A lack of volunteers|The price of membership|A shortage of donations|="feared that things would be lost or broken".
+?|What difficulty does the library have now?|It has too many donated items|It has too few members|Its tools are dirty|Its rent has gone up|="people give much more than they borrow".
+# t5@Báo cáo|Monthly Report: Riverside Branch|Báo cáo tháng của một chi nhánh.
+N|Sales at the Riverside branch reached $184,000 in April, 6 percent more than in March.|Doanh số chi nhánh Riverside đạt 184.000 đô la trong tháng 4, nhiều hơn tháng 3 là 6 phần trăm.
+N|The increase came mainly from garden products, thanks to unusually mild weather.|Mức tăng chủ yếu nhờ đồ làm vườn, do thời tiết ôn hòa khác thường.
+N|Sales of kitchen goods were weak. The new shelves arrived two weeks late, and for much of the month customers could not see the full range.|Đồ bếp bán chậm. Kệ mới tới trễ hai tuần, và phần lớn thời gian trong tháng khách không thấy được đầy đủ mặt hàng.
+N|Two members of staff left, and only one has been replaced.|Hai nhân viên nghỉ việc, và mới có một người thay.
+N|As a result, the branch closed an hour early on four evenings.|Kết quả là chi nhánh phải đóng cửa sớm một tiếng trong bốn buổi tối.
+N|Complaints fell from eleven to five, all of them about parking.|Số khiếu nại giảm từ mười một xuống năm, tất cả đều về chỗ đỗ xe.
+N|Our main goals for May are to fill the empty position and to hold a cooking demonstration to draw attention to the new kitchen area.|Mục tiêu chính tháng 5 là tuyển đủ người và tổ chức buổi nấu ăn mẫu để thu hút khách tới khu đồ bếp mới.
+?|Why did garden products sell well?|The weather was good|Prices were cut|New shelves were installed|A demonstration was held|="thanks to unusually mild weather".
+?|Why did the branch sometimes close early?|It did not have enough staff|There were too few customers|The parking lot was full|The shelves were being repaired|=Hai người nghỉ, mới thay được một.
+?|What will the branch do in May?|Show people how to cook|Open a parking lot|Close the kitchen area|Order more garden products|="hold a cooking demonstration".
+# t5@Báo cáo|Comparing Two Cleaning Companies|Bản so sánh hai công ty vệ sinh để chọn một.
+N|Our contract for office cleaning ends in June, and two companies have made offers.|Hợp đồng vệ sinh văn phòng của ta hết hạn vào tháng 6, và hai công ty đã gửi đề nghị.
+N|SparkleCo asks $2,400 a month. Its staff would come every evening, and it can begin at once.|SparkleCo lấy 2.400 đô la mỗi tháng. Nhân viên họ tới mỗi tối và có thể bắt đầu ngay.
+N|Greenway asks $2,900. It uses only products that are safe for the environment, and the same two people would come each time.|Greenway lấy 2.900. Họ chỉ dùng sản phẩm an toàn cho môi trường, và lần nào cũng là hai người cố định.
+N|We called three customers of each company.|Chúng tôi gọi cho ba khách hàng của mỗi công ty.
+N|SparkleCo's customers were satisfied but said that the workers changed constantly and that small objects had twice gone missing.|Khách của SparkleCo hài lòng nhưng nói nhân viên thay đổi liên tục và đã hai lần mất đồ nhỏ.
+N|Greenway's customers had no complaints at all.|Khách của Greenway không phàn nàn gì.
+N|Although it is more expensive, we recommend Greenway for one year.|Dù đắt hơn, chúng tôi đề xuất Greenway trong một năm.
+N|Our offices contain confidential papers, and it is worth paying to know who is in the building at night.|Văn phòng ta có giấy tờ mật, và bỏ tiền để biết ai ở trong tòa nhà ban đêm là đáng.
+?|What is an advantage of SparkleCo?|Its price is lower|Its workers never change|It uses natural products|It has no complaints|=2.400 so với 2.900.
+?|What did SparkleCo's customers report?|Things had disappeared|The work was done badly|The staff came too late|The price had increased|="small objects had twice gone missing".
+?|Why is Greenway recommended?|It is considered more trustworthy|It can start immediately|It offers a free month|It cleans twice a day|=Biết rõ ai vào tòa nhà ban đêm vì có giấy tờ mật.
+# t5@Báo cáo|Museum Audio Guide: Visitor Feedback|Báo cáo góp ý về máy thuyết minh ở bảo tàng.
+N|During the summer, 1,150 visitors tried our new audio guide and answered six short questions.|Mùa hè qua, 1.150 khách dùng thử máy thuyết minh mới và trả lời sáu câu hỏi ngắn.
+N|Most found it easy to use, and 82 percent said that they would recommend it.|Phần lớn thấy dễ dùng, và 82 phần trăm nói sẽ giới thiệu cho người khác.
+N|The favorite feature was the children's version, in which a mouse tells the story of each painting.|Tính năng được thích nhất là bản cho trẻ em, có chú chuột kể chuyện từng bức tranh.
+N|Several adults admitted that they had secretly switched to it.|Vài người lớn thú nhận đã lén chuyển sang bản đó.
+N|The most frequent criticism concerned length. The average recording lasts three minutes, but most people move on after ninety seconds.|Lời chê hay gặp nhất là độ dài. Mỗi đoạn ghi âm trung bình ba phút, nhưng đa số bỏ đi sau chín mươi giây.
+N|Visitors with poor eyesight also found the numbers on the buttons too small.|Khách mắt kém cũng thấy số trên nút quá nhỏ.
+N|We suggest cutting each recording by half, enlarging the numbers, and giving the mouse a few more paintings.|Chúng tôi đề nghị cắt mỗi đoạn còn một nửa, làm số to hơn, và giao cho chú chuột thêm vài bức tranh.
+?|What did visitors like best?|A version made for children|The size of the buttons|The length of the recordings|The free tickets|="The favorite feature was the children's version".
+?|What was the most common complaint?|The recordings were too long|The guide was difficult to use|The mouse spoke too fast|There were too few paintings|=Đoạn ghi âm ba phút, khách bỏ đi sau 90 giây.
+?|What is suggested about some adults?|They enjoyed the children's version|They did not listen at all|They could not find the paintings|They answered no questions|="they had secretly switched to it".
+# t5@Báo cáo|Is the Office Printer Dying?|Bản tin nội bộ: giảm giấy in trong văn phòng.
+N|Five years ago this office printed 1.2 million pages a year. Last year it printed 480,000.|Năm năm trước, văn phòng này in 1,2 triệu trang mỗi năm. Năm ngoái in 480.000 trang.
+N|Nobody ordered people to stop; the habit simply faded as screens improved and more of us worked from home.|Không ai ra lệnh ngừng; thói quen cứ thế phai dần khi màn hình tốt lên và nhiều người làm ở nhà hơn.
+N|What remains is interesting. Almost half of all pages now come from just two departments, legal and accounting.|Phần còn lại mới thú vị. Gần nửa số trang giờ đến từ đúng hai phòng, pháp chế và kế toán.
+N|Both must keep signed paper copies for seven years.|Cả hai đều phải giữ bản giấy có chữ ký trong bảy năm.
+N|A new rule, expected next January, will finally allow them to store documents electronically.|Một quy định mới, dự kiến tháng 1 tới, rốt cuộc sẽ cho phép họ lưu tài liệu điện tử.
+N|When that happens, we plan to remove four of our six printers and turn the space into a reading corner.|Khi đó, chúng tôi định bỏ bốn trong sáu máy in và biến chỗ đó thành góc đọc sách.
+N|The books, we are told, will be on paper.|Nghe nói sách ở đó sẽ là sách giấy.
+?|What does the text say about printing in the office?|It has fallen without any order|It was forbidden five years ago|It has doubled since last year|It is done mostly at home|="Nobody ordered people to stop".
+?|Why do two departments still print so much?|They are required to keep paper records|Their screens are old|Their staff dislike computers|They print books for others|="must keep signed paper copies for seven years".
+?|How many printers will be left after the change?|Two|Four|Six|None|=Bỏ 4 trong 6 máy.

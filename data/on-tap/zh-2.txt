@@ -1,7 +1,7 @@
 # Gia đình
 妈妈[māma] 让[ràng] 我[wǒ] 早点儿[zǎodiǎnr] 回家[huíjiā] 。|Mẹ bảo tôi về nhà sớm.
 爷爷[yéye] 每天[měitiān] 早上[zǎoshang] 跑步[pǎobù] 。|Ông chạy bộ mỗi sáng.
-我[wǒ] 和[hé] 妹妹[mèimei] 长[cháng] 得[de] 很[hěn] 像[xiàng] 。|Tôi và em gái trông rất giống nhau.
+我[wǒ] 和[hé] 妹妹[mèimei] 长[zhǎng] 得[de] 很[hěn] 像[xiàng] 。|Tôi và em gái trông rất giống nhau.
 他[tā] 的[de] 妻子[qīzi] 是[shì] 护士[hùshi] 。|Vợ anh ấy là y tá.
 爸爸[bàba] 正在[zhèngzài] 看[kàn] 报纸[bàozhǐ] 。|Bố đang đọc báo.
 我[wǒ] 给[gěi] 奶奶[nǎinai] 打[dǎ] 了[le] 电话[diànhuà] 。|Tôi đã gọi điện cho bà.
@@ -16,7 +16,7 @@
 这个[zhège] 问题[wèntí] 太[tài] 难[nán] 了[le] 。|Câu hỏi này khó quá.
 你[nǐ] 准备[zhǔnbèi] 好[hǎo] 考试[kǎoshì] 了[le] 吗[ma] ？|Bạn chuẩn bị xong cho kỳ thi chưa?
 我[wǒ] 听懂[tīngdǒng] 老师[lǎoshī] 的话[dehuà] 了[le] 。|Tôi nghe hiểu lời thầy rồi.
-我们[wǒmen] 班[bān] 有[yǒu] 三十多个[sānshíduōgè] 学生[xuéshēng] 。|Lớp chúng tôi có hơn ba mươi học sinh.
+我们[wǒmen] 班[bān] 有[yǒu] 三十多个[sānshíduōgè] 学生[xuésheng] 。|Lớp chúng tôi có hơn ba mươi học sinh.
 下课[xiàkè] 以后[yǐhòu] 我[wǒ] 去[qù] 踢足球[tīzúqiú] 。|Tan học xong tôi đi đá bóng.
 # Đi lại
 从[cóng] 这儿[zhèr] 到[dào] 机场[jīchǎng] 要[yào] 一个[yígè] 小时[xiǎoshí] 。|Từ đây đến sân bay mất một tiếng.
@@ -34,7 +34,7 @@
 我[wǒ] 最[zuì] 喜欢[xǐhuan] 吃[chī] 鱼[yú] 。|Tôi thích ăn cá nhất.
 服务员[fúwùyuán] ， 请[qǐng] 给[gěi] 我[wǒ] 菜单[càidān] 。|Phục vụ ơi, cho tôi xin thực đơn.
 羊肉[yángròu] 比[bǐ] 牛肉[niúròu] 贵[guì] 。|Thịt cừu đắt hơn thịt bò.
-我[wǒ] 吃[chī] 过[guò] 北京[běijīng] 的[de] 饺子[jiǎozi] 。|Tôi đã từng ăn sủi cảo Bắc Kinh.
+我[wǒ] 吃[chī] 过[guò] 北京[Běijīng] 的[de] 饺子[jiǎozi] 。|Tôi đã từng ăn sủi cảo Bắc Kinh.
 别[bié] 喝[hē] 太[tài] 多[duō] 咖啡[kāfēi] 。|Đừng uống quá nhiều cà phê.
 早饭[zǎofàn] 我[wǒ] 只[zhǐ] 吃[chī] 了[le] 一个[yígè] 鸡蛋[jīdàn] 。|Bữa sáng tôi chỉ ăn một quả trứng.
 面条儿[miàntiáor] 做好[zuòhǎo] 了[le] ， 快[kuài] 来[lái] 吃[chī] 吧[ba] 。|Mì nấu xong rồi, mau lại ăn đi.
@@ -46,7 +46,7 @@
 你[nǐ] 的[de] 眼睛[yǎnjing] 怎么[zěnme] 红[hóng] 了[le] ？|Sao mắt bạn đỏ thế?
 每天[měitiān] 走路[zǒulù] 对[duì] 身体[shēntǐ] 很[hěn] 好[hǎo] 。|Mỗi ngày đi bộ rất tốt cho sức khỏe.
 我[wǒ] 昨天[zuótiān] 睡[shuì] 得[de] 很[hěn] 晚[wǎn] 。|Hôm qua tôi ngủ rất muộn.
-他[tā] 身体[shēntǐ] 不太好[bùtàihǎo] 。|Sức khỏe anh ấy không tốt lắm.
+他[tā] 身体[shēntǐ] 不太好[bútàihǎo] 。|Sức khỏe anh ấy không tốt lắm.
 你[nǐ] 应该[yīnggāi] 去[qù] 医院[yīyuàn] 看看[kànkàn] 。|Bạn nên đến bệnh viện khám xem sao.
 # Thời tiết
 今天[jīntiān] 比[bǐ] 昨天[zuótiān] 冷[lěng] 多[duō] 了[le] 。|Hôm nay lạnh hơn hôm qua nhiều.
@@ -92,7 +92,7 @@
 都[dōu] 十一点[shíyìdiǎn] 了[le] ， 快[kuài] 睡觉[shuìjiào] 吧[ba] 。|Đã mười một giờ rồi, ngủ đi thôi.
 我[wǒ] 等[děng] 了[le] 你[nǐ] 半个[bàngè] 小时[xiǎoshí] 。|Tôi đã đợi bạn nửa tiếng.
 他[tā] 昨天晚上[zuótiānwǎnshàng] 十点[shídiǎn] 就[jiù] 睡[shuì] 了[le] 。|Tối qua mới mười giờ anh ấy đã ngủ.
-去年[qùnián] 我[wǒ] 去过[qùguò] 一次[yīcì] 上海[shànghǎi] 。|Năm ngoái tôi từng đến Thượng Hải một lần.
+去年[qùnián] 我[wǒ] 去过[qùguò] 一次[yícì] 上海[shànghǎi] 。|Năm ngoái tôi từng đến Thượng Hải một lần.
 生日[shēngrì] 是[shì] 几月[jǐyuè] 几号[jǐhào] ？|Sinh nhật là ngày mấy tháng mấy?
 现在[xiànzài] 差[chà] 十分[shífēn] 八点[bādiǎn] 。|Bây giờ là tám giờ kém mười.
 我[wǒ] 每天[měitiān] 早上[zǎoshang] 六点[liùdiǎn] 起床[qǐchuáng] 。|Mỗi ngày tôi dậy lúc sáu giờ sáng.
@@ -102,7 +102,7 @@
 房间[fángjiān] 里[lǐ] 开[kāi] 着[zhe] 灯[dēng] 。|Trong phòng đang bật đèn.
 请[qǐng] 把门[bǎmén] 关上[guānshàng] 。|Xin đóng cửa lại.
 我[wǒ] 的[de] 房间[fángjiān] 比[bǐ] 他[tā] 的[de] 大[dà] 。|Phòng tôi to hơn phòng anh ấy.
-桌子[zhuōzi] 上[shàng] 放[fàng] 着[zhe] 一杯[yībēi] 水[shuǐ] 。|Trên bàn có đặt một cốc nước.
+桌子[zhuōzi] 上[shàng] 放[fàng] 着[zhe] 一杯[yìbēi] 水[shuǐ] 。|Trên bàn có đặt một cốc nước.
 洗手间[xǐshǒujiān] 在[zài] 左边[zuǒbian] 。|Nhà vệ sinh ở bên trái.
 这个[zhège] 房子[fángzi] 又[yòu] 大[dà] 又[yòu] 漂亮[piàoliang] 。|Ngôi nhà này vừa to vừa đẹp.
 他[tā] 从[cóng] 房间[fángjiān] 里[lǐ] 走[zǒu] 出来[chūlái] 了[le] 。|Anh ấy từ trong phòng đi ra.
@@ -134,7 +134,7 @@
 他[tā] 是[shì] 一个[yígè] 很[hěn] 好[hǎo] 的[de] 医生[yīshēng] 。|Anh ấy là một bác sĩ rất giỏi.
 这个[zhège] 孩子[háizi] 今年[jīnnián] 八岁[bāsuì] 了[le] 。|Đứa bé này năm nay tám tuổi rồi.
 我[wǒ] 认识[rènshi] 他[tā] 很多年[hěnduōnián] 了[le] 。|Tôi quen anh ấy nhiều năm rồi.
-他[tā] 一个[yígè] 人[rén] 住[zhù] 在[zài] 北京[běijīng] 。|Anh ấy sống một mình ở Bắc Kinh.
+他[tā] 一个[yígè] 人[rén] 住[zhù] 在[zài] 北京[Běijīng] 。|Anh ấy sống một mình ở Bắc Kinh.
 她[tā] 对[duì] 每个[měigè] 人[rén] 都[dōu] 很[hěn] 好[hǎo] 。|Cô ấy tốt với tất cả mọi người.
 我[wǒ] 朋友[péngyou] 没有[méiyǒu] 我[wǒ] 高[gāo] 。|Bạn tôi không cao bằng tôi.
 他[tā] 是[shì] 去年[qùnián] 来[lái] 中国[Zhōngguó] 的[de] 。|Anh ấy đến Trung Quốc năm ngoái.
@@ -150,7 +150,7 @@
 进来[jìnlái] 吧[ba] ， 门[mén] 开[kāi] 着[zhe] 呢[ne] 。|Vào đi, cửa đang mở đấy.
 #4 Câu có ngữ pháp
 这个[zhège] 最[zuì] 便宜[piányi] 。|Cái này rẻ nhất.
-我[wǒ] 去过[qùguò] 北京[běijīng] 。|Tôi đã từng đến Bắc Kinh.
+我[wǒ] 去过[qùguò] 北京[Běijīng] 。|Tôi đã từng đến Bắc Kinh.
 你[nǐ] 看看[kànkàn] 这[zhè] 本书[běnshū] 。|Bạn xem thử quyển sách này đi.
 我们[wǒmen] 还是[háishi] 坐地铁[zuòdìtiě] 吧[ba] 。|Hay là mình đi tàu điện ngầm đi.
 今天[jīntiān] 比[bǐ] 昨天[zuótiān] 冷[lěng] 。|Hôm nay lạnh hơn hôm qua.
@@ -181,7 +181,7 @@
 门票[ménpiào] 多少[duōshao] 钱[qián] ？|Vé vào cửa bao nhiêu tiền?
 周末[zhōumò] 你[nǐ] 做[zuò] 什么[shénme] ？|Cuối tuần bạn làm gì?
 我[wǒ] 也[yě] 这么[zhème] 想[xiǎng] 。|Tôi cũng nghĩ vậy.
-请[qǐng] 给[gěi] 我[wǒ] 一杯[yībēi] 咖啡[kāfēi] 。|Cho tôi một ly cà phê.
+请[qǐng] 给[gěi] 我[wǒ] 一杯[yìbēi] 咖啡[kāfēi] 。|Cho tôi một ly cà phê.
 我[wǒ] 每天[měitiān] 学习[xuéxí] 汉语[Hànyǔ] 。|Ngày nào tôi cũng học tiếng Trung.
 不好意思[bùhǎoyìsi] ， 我[wǒ] 来[lái] 晚[wǎn] 了[le] 。|Ngại quá, tôi đến trễ.
 给[gěi] 我[wǒ] 打电话[dǎdiànhuà] 吧[ba] 。|Gọi điện cho tôi nhé.
@@ -209,7 +209,7 @@
 她[tā] 的[de] 眼睛[yǎnjing] 大大的[dàdàde] 。|Mắt cô ấy to to.
 #5 Câu với từ vựng
 我[wǒ] 马上[mǎshàng] 回来[huílái] 。|Tôi quay lại ngay.
-你[nǐ] 去[qù] 过[guò] 中国[Zhōngguó] 吗[ma] ？|Bạn từng đến Trung Quốc chưa?
+你[nǐ] 去[qù] 过[guo] 中国[Zhōngguó] 吗[ma] ？|Bạn từng đến Trung Quốc chưa?
 房间[fángjiān] 里面[lǐmiàn] 有[yǒu] 人[rén] 。|Trong phòng có người.
 你[nǐ] 能[néng] 帮[bāng] 我[wǒ] 一下[yíxià] 吗[ma] ？|Bạn giúp tôi một chút được không?
 这个[zhège] 词[cí] 是[shì] 什么[shénme] 意思[yìsi] ？|Từ này nghĩa là gì?
@@ -237,7 +237,7 @@
 药店[yàodiàn] 在[zài] 医院[yīyuàn] 旁边[pángbiān] 。|Hiệu thuốc ở cạnh bệnh viện.
 爸爸[bàba] 喜欢[xǐhuan] 喝[hē] 绿茶[lǜchá] 。|Bố thích uống trà xanh.
 车站[chēzhàn] 离[lí] 我[wǒ] 家[jiā] 很[hěn] 近[jìn] 。|Bến xe gần nhà tôi.
-我[wǒ] 要[yào] 一杯[yībēi] 奶茶[nǎichá] 。|Cho tôi một cốc trà sữa.
+我[wǒ] 要[yào] 一杯[yìbēi] 奶茶[nǎichá] 。|Cho tôi một cốc trà sữa.
 我[wǒ] 买[mǎi] 了[le] 两[liǎng] 张[zhāng] 机票[jīpiào] 。|Tôi đã mua hai vé máy bay.
 他[tā] 向[xiàng] 我[wǒ] 走[zǒu] 过来[guòlái] 。|Anh ấy đi về phía tôi.
 那[nà] 位[wèi] 律师[lǜshī] 非常[fēicháng] 有[yǒu] 经验[jīngyàn] 。|Vị luật sư đó rất có kinh nghiệm.
@@ -326,12 +326,12 @@
 他[tā] 灵机一动[língjīyídòng] ， 想[xiǎng] 出[chū] 了[le] 一[yī] 个[gè] 好[hǎo] 主意[zhǔyi] 。|Anh ấy chợt lóe lên, nghĩ ra một ý hay.
 他[tā] 宁可[nìngkě] 饿[è] 着[zhe] ， 也[yě] 不[bù] 吃[chī] 肉[ròu] 。|Anh ấy thà nhịn đói chứ không ăn thịt.
 网上[wǎngshang] 买[mǎi] 东西[dōngxi] 既[jì] 方便[fāngbiàn] 又[yòu] 便宜[piányi] 。|Mua đồ trên mạng vừa tiện vừa rẻ.
-飞[fēi] 往[wǎng] 北京[běijīng] 的[de] 飞机[fēijī] 就[jiù] 要[yào] 起飞[qǐfēi] 了[le] 。|Máy bay đến Bắc Kinh sắp cất cánh.
+飞[fēi] 往[wǎng] 北京[Běijīng] 的[de] 飞机[fēijī] 就[jiù] 要[yào] 起飞[qǐfēi] 了[le] 。|Máy bay đến Bắc Kinh sắp cất cánh.
 他[tā] 把[bǎ] 车[chē] 停[tíng] 在[zài] 楼[lóu] 下[xià] 了[le] 。|Anh ấy đỗ xe dưới lầu rồi.
 我[wǒ] 每[měi] 天[tiān] 练习[liànxí] 写[xiě] 汉字[Hànzì] 。|Mỗi ngày tôi luyện viết chữ Hán.
 景点[jǐngdiǎn] 门口[ménkǒu] 排[pái] 着[zhe] 很[hěn] 长[cháng] 的[de] 队[duì] 。|Trước cổng điểm tham quan xếp hàng rất dài.
 请[qǐng] 在[zài] 这里[zhèlǐ] 写[xiě] 你[nǐ] 的[de] 姓名[xìngmíng] 。|Hãy viết họ tên của bạn ở đây.
-孙子[sūnzi] 长[cháng] 得[de] 跟[gēn] 爷爷[yéye] 年轻[niánqīng] 时[shí] 一模一样[yìmúyíyàng] 。|Đứa cháu giống hệt ông hồi trẻ.
+孙子[sūnzi] 长[zhǎng] 得[de] 跟[gēn] 爷爷[yéye] 年轻[niánqīng] 时[shí] 一模一样[yìmúyíyàng] 。|Đứa cháu giống hệt ông hồi trẻ.
 他[tā] 踢[tī] 足球[zúqiú] 踢[tī] 得[de] 很[hěn] 好[hǎo] 。|Anh ấy đá bóng rất giỏi.
 我[wǒ] 上[shàng] 周[zhōu] 开始[kāishǐ] 学[xué] 中文[Zhōngwén] 了[le] 。|Tuần trước tôi mới bắt đầu học tiếng Trung quốc.
 树[shù] 上[shàng] 有[yǒu] 几[jǐ] 只[zhī] 小[xiǎo] 鸟[niǎo] 。|Trên cây có mấy con chim nhỏ.

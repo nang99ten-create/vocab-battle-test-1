@@ -36,7 +36,7 @@
 我们[wǒmen] 去[qù] 饭店[fàndiàn] 吃饭[chīfàn] 吧[ba] 。|Chúng ta đi nhà hàng ăn đi.
 我[wǒ] 不[bù] 爱[ài] 吃[chī] 鸡蛋[jīdàn] 。|Tôi không thích ăn trứng gà.
 他[tā] 买[mǎi] 了[le] 三个[sāngè] 苹果[píngguǒ] 。|Anh ấy đã mua ba quả táo.
-请[qǐng] 给[gěi] 我[wǒ] 一杯[yībēi] 水[shuǐ] 。|Cho tôi một cốc nước.
+请[qǐng] 给[gěi] 我[wǒ] 一杯[yìbēi] 水[shuǐ] 。|Cho tôi một cốc nước.
 晚饭[wǎnfàn] 吃饺子[chījiǎozi] 。|Bữa tối ăn sủi cảo.
 # Thời gian
 现在[xiànzài] 几点[jǐdiǎn] ？|Bây giờ là mấy giờ?
@@ -62,7 +62,7 @@
 你家[nǐjiā] 在[zài] 哪儿[nǎr] ？|Nhà bạn ở đâu?
 医院[yīyuàn] 在[zài] 学校[xuéxiào] 后边[hòubiān] 。|Bệnh viện ở phía sau trường.
 桌子[zhuōzi] 上[shàng] 有[yǒu] 两本书[liǎngběnshū] 。|Trên bàn có hai quyển sách.
-我[wǒ] 住[zhù] 在[zài] 北京[běijīng] 。|Tôi sống ở Bắc Kinh.
+我[wǒ] 住[zhù] 在[zài] 北京[Běijīng] 。|Tôi sống ở Bắc Kinh.
 书店[shūdiàn] 在[zài] 前边[qiánbiān] 。|Hiệu sách ở phía trước.
 猫[māo] 在[zài] 椅子[yǐzi] 下边[xiàbiān] 。|Con mèo ở dưới ghế.
 他[tā] 不[bù] 在家[zàijiā] 。|Anh ấy không ở nhà.
@@ -74,7 +74,7 @@
 我们[wǒmen] 坐飞机[zuòfēijī] 去[qù] 中国[Zhōngguó] 。|Chúng tôi đi Trung Quốc bằng máy bay.
 火车[huǒchē] 几点[jǐdiǎn] 开[kāi] ？|Mấy giờ tàu chạy?
 你[nǐ] 怎么[zěnme] 来[lái] 的[de] ？|Bạn đến bằng gì?
-我[wǒ] 明天[míngtiān] 去[qù] 北京[běijīng] 。|Ngày mai tôi đi Bắc Kinh.
+我[wǒ] 明天[míngtiān] 去[qù] 北京[Běijīng] 。|Ngày mai tôi đi Bắc Kinh.
 她[tā] 去[qù] 商店[shāngdiàn] 了[le] 。|Cô ấy đi cửa hàng rồi.
 我们[wǒmen] 坐火车[zuòhuǒchē] 去[qù] 吧[ba] 。|Chúng ta đi bằng tàu hỏa đi.
 他们[tāmen] 什么[shénme] 时候[shíhou] 到[dào] ？|Khi nào họ đến?
@@ -142,7 +142,7 @@
 这[zhè] 是[shì] 我[wǒ] 的[de] 电脑[diànnǎo] 。|Đây là máy tính của tôi.
 那个[nàge] 杯子[bēizi] 很大[hěndà] 。|Cái cốc kia rất to.
 我[wǒ] 的[de] 书[shū] 在[zài] 哪里[nǎlǐ] ？|Sách của tôi ở đâu?
-桌子[zhuōzi] 上[shàng] 有[yǒu] 一杯[yībēi] 茶[chá] 。|Trên bàn có một cốc trà.
+桌子[zhuōzi] 上[shàng] 有[yǒu] 一杯[yìbēi] 茶[chá] 。|Trên bàn có một cốc trà.
 这[zhè] 不是[búshì] 我[wǒ] 的[de] 东西[dōngxi] 。|Đây không phải đồ của tôi.
 他[tā] 有[yǒu] 两个[liǎnggè] 手机[shǒujī] 。|Anh ấy có hai chiếc điện thoại.
 这些[zhèxiē] 书[shū] 都[dōu] 是[shì] 新[xīn] 的[de] 。|Những quyển sách này đều mới.
@@ -152,7 +152,7 @@
 我[wǒ] 不[bù] 喝茶[hēchá] 。|Tôi không uống trà.
 学校[xuéxiào] 后边[hòubiān] 是[shì] 医院[yīyuàn] 。|Phía sau trường là bệnh viện.
 他[tā] 睡觉[shuìjiào] 呢[ne] 。|Anh ấy đang ngủ đấy.
-你[nǐ] 是[shì] 学生[xuéshēng] 吗[ma] ？|Bạn là học sinh à?
+你[nǐ] 是[shì] 学生[xuésheng] 吗[ma] ？|Bạn là học sinh à?
 你[nǐ] 喜欢[xǐhuan] 吃[chī] 什么[shénme] ？|Bạn thích ăn gì?
 那个[nàge] 人[rén] 是[shì] 谁[shuí] ？|Người kia là ai?
 他[tā] 是[shì] 我[wǒ] 的[de] 老师[lǎoshī] 。|Anh ấy là thầy giáo của tôi.
@@ -163,7 +163,7 @@
 #4 Câu với từ vựng
 我[wǒ] 很[hěn] 好[hǎo] 。|Tôi khỏe.
 我[wǒ] 叫[jiào] 阿南[Ānán] 。|Tôi tên là Nam.
-我[wǒ] 是[shì] 学生[xuéshēng] 。|Tôi là học sinh.
+我[wǒ] 是[shì] 学生[xuésheng] 。|Tôi là học sinh.
 他[tā] 是[shì] 谁[shuí] ？|Anh ấy là ai?
 你[nǐ] 今年[jīnnián] 多大[duōdà] ？|Bạn năm nay bao nhiêu tuổi?
 我[wǒ] 不[bù] 知道[zhīdào] 。|Tôi không biết.
@@ -184,7 +184,7 @@
 这个[zhège] 字[zì] 怎么[zěnme] 读[dú] ？|Chữ này đọc thế nào?
 你[nǐ] 想[xiǎng] 吃[chī] 什么[shénme] ？|Bạn muốn ăn gì?
 我[wǒ] 想[xiǎng] 喝[hē] 水[shuǐ] 。|Tôi muốn uống nước.
-我[wǒ] 要[yào] 一杯[yībēi] 茶[chá] 。|Cho tôi một ly trà.
+我[wǒ] 要[yào] 一杯[yìbēi] 茶[chá] 。|Cho tôi một ly trà.
 有没有[yǒuméiyǒu] 大[dà] 一点儿[yìdiǎnr] 的[de] ？|Có cái nào lớn hơn chút không?
 你[nǐ] 会[huì] 做饭[zuòfàn] 吗[ma] ？|Bạn biết nấu ăn không?
 有些[yǒuxiē] 书[shū] 很[hěn] 贵[guì] 。|Có một số quyển sách rất đắt.
@@ -196,7 +196,7 @@
 我[wǒ] 会[huì] 说[shuō] 一点儿[yìdiǎnr] 汉语[Hànyǔ] 。|Tôi biết nói một chút tiếng Trung.
 我[wǒ] 弟弟[dìdi] 上[shàng] 中学[zhōngxué] 。|Em trai tôi học trung học.
 #5 Câu có ngữ pháp
-我们[wǒmen] 都[dōu] 是[shì] 学生[xuéshēng] 。|Chúng tôi đều là học sinh.
+我们[wǒmen] 都[dōu] 是[shì] 学生[xuésheng] 。|Chúng tôi đều là học sinh.
 我[wǒ] 有[yǒu] 两个[liǎnggè] 姐姐[jiějie] 。|Tôi có hai chị gái.
 我[wǒ] 很[hěn] 好[hǎo] ， 你[nǐ] 呢[ne] ？|Tôi khỏe, còn bạn?
 我[wǒ] 昨天[zuótiān] 没[méi] 上班[shàngbān] 。|Hôm qua tôi không đi làm.
@@ -249,10 +249,10 @@
 我[wǒ] 在[zài] 学校[xuéxiào] 吃[chī] 午饭[wǔfàn] 。|Tôi ăn trưa ở trường.
 他们[tāmen] 正在[zhèngzài] 上课[shàngkè] 。|Họ đang học.
 我[wǒ] 想[xiǎng] 去[qù] 中国[Zhōngguó] 。|Tôi muốn đi Trung Quốc.
-你们[nǐmen] 学校[xuéxiào] 有[yǒu] 多少[duōshao] 学生[xuéshēng] ？|Trường các bạn có bao nhiêu học sinh?
+你们[nǐmen] 学校[xuéxiào] 有[yǒu] 多少[duōshao] 学生[xuésheng] ？|Trường các bạn có bao nhiêu học sinh?
 我们[wǒmen] 走[zǒu] 吧[ba] 。|Chúng ta đi thôi.
 老师[lǎoshī] 们[men] 都[dōu] 来[lái] 了[le] 。|Các thầy cô đều đến rồi.
-请[qǐng] 再说[zàishuō] 一次[yīcì] 。|Xin nói lại một lần nữa.
+请[qǐng] 再说[zàishuō] 一次[yícì] 。|Xin nói lại một lần nữa.
 这儿[zhèr] 可以[kěyǐ] 打电话[dǎdiànhuà] 吗[ma] ？|Ở đây gọi điện được không?
 #6 Câu với từ vựng
 今天[jīntiān] 天气[tiānqì] 怎么样[zěnmeyàng] ？|Hôm nay thời tiết thế nào?
@@ -276,7 +276,7 @@
 多[duō] 读书[dúshū] 有助于[yǒuzhùyú] 提高[tígāo] 写作[xiězuò] 水平[shuǐpíng] 。|Đọc nhiều giúp nâng cao khả năng viết.
 你[nǐ] 去[qù] 过[guò] 哪些[nǎxiē] 国家[guójiā] ？|Bạn đã đi những nước nào?
 您[nín] 叫[jiào] 什么[shénme] 名字[míngzi] ？|Ông tên là gì?
-我[wǒ] 前天[qiántiān] 见[jiàn] 过[guò] 他[tā] 。|Hôm kia tôi đã gặp anh ấy.
+我[wǒ] 前天[qiántiān] 见[jiàn] 过[guo] 他[tā] 。|Hôm kia tôi đã gặp anh ấy.
 那些[nàxiē] 书[shū] 是[shì] 我[wǒ] 的[de] 。|Những quyển sách kia là của tôi.
 医生[yīshēng] 在[zài] 看病[kànbìng] 人[rén] 。|Bác sĩ đang khám bệnh nhân.
 我[wǒ] 一[yī] 个[gè] 人[rén] 去[qù] 那边[nàbiān] 。|Tôi đi qua đó một mình.
