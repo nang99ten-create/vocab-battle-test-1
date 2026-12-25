@@ -50,7 +50,7 @@ const MAUTR = { 'en-t3': 'tr-vua', 'en-t4': 'tr-cao', 'zh-4': 'tr-vua', 'zh-5': 
       const tui = {}, sinh = (f, u = f) => { for (let t = 0; t < 400; t++) { if (!(tui[u] || []).length) { tui[u] = M[f].slice(); for (let i = tui[u].length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [tui[u][i], tui[u][j]] = [tui[u][j], tui[u][i]]; } } const m = tui[u].pop(); let o = null; for (let q = 0; q < 60; q++) { o = dien(m, l, rnd); const key = o && o.c.map(x => x[2]).join('\n'), ten = o && o.t + '|' + o.g; if (o && !co.has(key) && (q > 45 || !co.has(ten))) { co.add(key); co.add(ten); return o; } } } throw Error('hết mẫu ' + f + ' ở ' + k); };
       if (loai === 'tr' && MAUTR[k]) { const O = []; for (let i = 1; i < n; i += TH.KHOI) if (!A[i]) O.push(i); const m = M[MAUTR[k]].length * LAPTR(k), so = Math.min(m, O.length); for (let j = 0; j < so; j++) A[O[Math.floor((j + .5) * O.length / so)]] = sinh(MAUTR[k]); }
       for (const luot of [1, 0]) for (let i = 0; i < n; i++) if (!A[i] && (!(i % TH.KHOI) || !luot)) {               // hội thoại mà nhiệm vụ hằng ngày giao (bài đầu mỗi nhóm 3 bài) rút mẫu từ túi riêng, xếp trước, để ít lặp nhất
-        if (loai === 'tr') { A[i] = 0; continue; } const f = 'ht-' + NGUON[k].find(x => i < x[1] * n)[0]; A[i] = sinh(f, f + luot);
+        if (loai === 'tr') { A[i] = 0; continue; } const f = 'ht-' + (luot && /^en-t[56]$/.test(k) ? 'cao' : NGUON[k].find(x => i < x[1] * n)[0]); A[i] = sinh(f, f + luot);   // TOEIC 5, 6: nhiệm vụ hằng ngày không giao mẫu dễ
       }
       RA[loai + '-' + k] = [l, A]; if (l !== 'en') A.forEach(b => b && !b.san && b.c.forEach(x => het[l].add(x[1])));
     }
