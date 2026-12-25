@@ -1,0 +1,122 @@
+# n2@Gia đình và nhà ở|Căn phòng của người mẹ già|Nên sửa nhà cho mẹ hay để nguyên?
+N|八十歳になる母が一人で暮らす実家を、安全のために改築しようと提案したところ、きっぱり断られた。|Tôi đề nghị sửa nhà cho an toàn, nơi mẹ tám mươi tuổi sống một mình, thì bị từ chối thẳng.
+N|段差は多いし、台所は狭い。転んだらどうするのかと、つい強い口調になった。|Nhà nhiều bậc, bếp thì chật. Tôi lỡ nặng lời: ngã thì làm sao?
+N|すると母は、台所の柱を指さした。そこには、私と妹の背の高さを示す傷が、年ごとに刻まれている。|Mẹ bèn chỉ vào cây cột trong bếp. Ở đó khắc những vết đo chiều cao của tôi và em gái theo từng năm.
+N|「目をつぶっても歩ける家だから、転ばないのよ」と母は言う。|"Nhà này nhắm mắt mẹ cũng đi được, nên không ngã đâu," mẹ nói.
+N|専門家によれば、高齢者にとって、慣れた環境が急に変わることは、かえって事故や体調不良の原因になりかねないという。|Theo chuyên gia, với người cao tuổi, môi trường quen thuộc thay đổi đột ngột ngược lại có thể gây tai nạn hoặc suy giảm sức khỏe.
+N|結局、手すりを二か所に付け、照明を明るくするだけにとどめた。|Rốt cuộc, tôi chỉ lắp tay vịn ở hai chỗ và làm đèn sáng hơn.
+N|安全とは、危険なものを全て取り除くことだと思い込んでいたが、どうやらそうとも限らないようだ。|Tôi cứ đinh ninh an toàn là loại bỏ hết mọi thứ nguy hiểm, nhưng có vẻ không hẳn thế.
+?|Vì sao người mẹ từ chối sửa nhà?|Bà đã quen và gắn bó với ngôi nhà|Bà không có tiền|Bà muốn chuyển nhà|Bà giận con|="目をつぶっても歩ける家だから、転ばないのよ".
+?|Chuyên gia nói gì?|Thay đổi môi trường đột ngột có thể gây hại cho người già|Người già nên ở nhà mới|Tay vịn rất nguy hiểm|Nhà cũ luôn an toàn|="かえって事故や体調不良の原因になりかねない".
+?|Cuối cùng tác giả làm gì?|Chỉ lắp tay vịn và tăng ánh sáng|Xây lại bếp|Đưa mẹ về ở cùng|Bỏ cây cột|="手すりを二か所に付け、照明を明るくするだけにとどめた".
+?|Tác giả thay đổi suy nghĩ thế nào?|An toàn không chỉ là loại bỏ nguy hiểm|Nhà cũ nên phá đi|Mẹ luôn sai|Chuyên gia không đáng tin|=Câu cuối: "どうやらそうとも限らないようだ".
+# n2@Ăn mặc, mua sắm|Chính sách đổi trả|Thông báo đổi trả của một cửa hàng quần áo trên mạng.
+N|返品・交換についてのご案内|Hướng dẫn trả hàng và đổi hàng
+N|商品到着後十日以内にご連絡いただいた場合に限り、返品または交換を承ります。|Chúng tôi chỉ nhận trả hoặc đổi hàng nếu quý khách liên hệ trong vòng mười ngày kể từ khi nhận hàng.
+N|ただし、一度着用されたもの、値札を外されたもの、およびセール品は対象外とさせていただきます。|Tuy nhiên không áp dụng với hàng đã mặc, đã gỡ mác giá, và hàng giảm giá.
+N|お客様のご都合による返品の送料はお客様のご負担となりますが、サイズ交換に関しては、初回に限り当店が負担いたします。|Trả hàng vì lý do cá nhân thì khách chịu phí gửi, riêng đổi cỡ thì lần đầu cửa hàng chịu.
+N|商品に傷や汚れがあった場合は、セール品であっても、送料当店負担にて交換または返金いたします。|Nếu hàng có vết xước hoặc bẩn, dù là hàng giảm giá, chúng tôi vẫn đổi hoặc hoàn tiền và chịu phí gửi.
+N|ご返金は、商品の到着を確認した後、一週間以内にお支払い時と同じ方法で行います。|Tiền được hoàn trong một tuần sau khi chúng tôi xác nhận đã nhận hàng, theo đúng cách đã thanh toán.
+N|なお、事前のご連絡なしに返送された商品については、お受け取りできかねますので、ご了承ください。|Ngoài ra, hàng gửi trả mà không báo trước chúng tôi không thể nhận, mong quý khách thông cảm.
+?|Trường hợp nào được trả hàng?|Áo chưa mặc, còn mác, báo sau khi nhận năm ngày|Áo giảm giá mặc không vừa|Áo đã mặc một lần|Áo gửi trả mà không báo trước|=Trong 10 ngày, chưa mặc, chưa gỡ mác, không phải hàng giảm giá.
+?|Lần đầu đổi cỡ thì ai trả phí gửi?|Cửa hàng|Khách hàng|Mỗi bên một nửa|Hãng vận chuyển|="初回に限り当店が負担いたします".
+?|Hàng giảm giá bị bẩn thì sao?|Vẫn được đổi hoặc hoàn tiền|Không được đổi trả|Chỉ được giảm thêm|Khách phải tự giặt|="セール品であっても、送料当店負担にて交換または返金".
+?|Trước khi gửi trả hàng, khách phải làm gì?|Liên hệ với cửa hàng|Gỡ mác giá|Trả phí trước|Chờ mười ngày|="事前のご連絡なしに返送された商品については、お受け取りできかねます".
+# n2@Đi lại, chỉ đường|Vì sao không nên đi bộ trên thang cuốn|Bài báo về thói quen đứng một bên thang cuốn.
+N|東京では左、大阪では右に立ち、急ぐ人のために片側を空ける。これは長い間マナーだと考えられてきた。|Tokyo đứng bên trái, Osaka đứng bên phải, chừa một bên cho người vội. Lâu nay điều này được coi là phép lịch sự.
+N|ところが近年、鉄道会社はそろって「立ち止まって二列で」と呼びかけている。|Vậy mà gần đây, các công ty đường sắt đồng loạt kêu gọi "đứng yên, xếp hai hàng".
+N|理由の一つは安全である。歩く人とぶつかって転落する事故が後を絶たない。|Một lý do là an toàn. Tai nạn va phải người đi rồi ngã xuống xảy ra không dứt.
+N|また、片方の手が不自由で、反対側の手すりにつかまらざるを得ない人もいる。|Ngoài ra, có người một tay không cử động được, buộc phải vịn tay vịn phía bên kia.
+N|意外なのは輸送の効率だ。|Điều bất ngờ là hiệu quả vận chuyển.
+N|ロンドンの駅での実験によれば、全員が立って二列で乗ったほうが、一時間に運べる人数は約三割増えたという。|Theo thí nghiệm ở một nhà ga London, khi mọi người đều đứng hai hàng, số người chở được trong một giờ tăng khoảng ba mươi phần trăm.
+N|長いエスカレーターでは歩く人が少なく、片側がほとんど空いたままになるからだ。|Vì ở thang cuốn dài ít người đi bộ, một bên gần như để trống.
+N|急ぐ人のために空けたはずの列が、実は全員を遅らせていたというわけである。|Tức là hàng tưởng chừa cho người vội, thật ra lại làm mọi người chậm hơn.
+?|Các công ty đường sắt kêu gọi điều gì?|Đứng yên thành hai hàng|Chừa bên phải|Đi bộ thật nhanh|Dùng cầu thang bộ|="立ち止まって二列で".
+?|Lý do nào KHÔNG được nêu?|Thang cuốn tốn điện|Tai nạn do va chạm|Người chỉ dùng được một tay|Chở được nhiều người hơn|=Bài không nói gì về điện.
+?|Vì sao đứng hai hàng lại hiệu quả hơn?|Ở thang dài, bên dành cho người đi gần như bỏ trống|Thang chạy nhanh hơn|Ít người dùng hơn|Người ta đi bộ nhanh hơn|="片側がほとんど空いたままになるからだ".
+?|Câu cuối có ý gì?|Thói quen vì người vội thật ra làm mọi người chậm lại|Người vội nên đi sớm|London đông hơn Tokyo|Phép lịch sự phải giữ nguyên|="実は全員を遅らせていた".
+# n2@Học hành, thi cử|Học bằng cách dạy|Bài viết về phương pháp dạy lại cho người khác.
+N|試験の前になると、教科書に線を引き、何度も読み返す学生が多い。|Tới trước kỳ thi, nhiều sinh viên gạch chân sách giáo khoa và đọc đi đọc lại.
+N|しかし、読み返すだけの勉強は、分かったつもりになりやすいという落とし穴がある。|Nhưng chỉ đọc lại thì có cái bẫy là dễ tưởng mình đã hiểu.
+N|見覚えのある文章に出会うと、脳はそれを「理解している」と勘違いするからだ。|Vì khi gặp đoạn văn quen mắt, não nhầm tưởng đó là "đã hiểu".
+N|そこで勧めたいのが、学んだ内容を誰かに説明してみるという方法である。|Vì vậy tôi muốn khuyên cách thử giải thích điều đã học cho ai đó.
+N|相手は必ずしも人間でなくてもかまわない。ある大学院生は、机の上のぬいぐるみに向かって毎晩講義をしていたそうだ。|Đối phương không nhất thiết phải là người. Nghe nói có một học viên cao học tối nào cũng giảng bài cho con thú bông trên bàn.
+N|声に出して説明しようとすると、言葉に詰まるところが必ず出てくる。そこが、まだ理解していないところにほかならない。|Khi cố nói thành lời, thế nào cũng có chỗ bị nghẹn. Đó chính là chỗ ta chưa hiểu.
+N|間違いが見つかるのは恥ずかしいことではない。試験の当日に見つかるよりは、はるかにましである。|Phát hiện ra lỗi không có gì xấu hổ. Còn hơn nhiều so với phát hiện đúng hôm thi.
+?|Nhược điểm của việc chỉ đọc lại là gì?|Dễ lầm tưởng mình đã hiểu|Tốn tiền mua sách|Mỏi mắt|Mất nhiều thời gian hơn|="分かったつもりになりやすい".
+?|Tác giả khuyên làm gì?|Giải thích lại điều đã học thành lời|Gạch chân nhiều hơn|Học cùng thú bông|Đọc to sách giáo khoa|="学んだ内容を誰かに説明してみる".
+?|Chỗ nói bị nghẹn cho biết điều gì?|Đó là phần chưa hiểu|Đó là phần quan trọng nhất|Đó là phần sẽ thi|Giọng nói có vấn đề|="まだ理解していないところにほかならない".
+?|Vì sao nhắc tới con thú bông?|Để nói người nghe không cần là người thật|Để quảng cáo đồ chơi|Để chê học viên cao học|Để nói học một mình rất buồn|="相手は必ずしも人間でなくてもかまわない".
+# n2@Trao đổi, báo cáo|Biên bản họp: giờ làm tại nhà|Tóm tắt cuộc họp về làm việc từ xa.
+N|議題は、在宅勤務制度の見直しについて。出席者は、営業部、人事部、開発部の代表、合わせて八名。|Nội dung: Xem lại chế độ làm việc tại nhà. Tham dự: đại diện phòng kinh doanh, nhân sự, phát triển, tổng cộng tám người.
+N|人事部より、アンケートの結果が報告された。社員の七割が現行の週二日を支持し、二割が日数の増加を希望している。|Phòng nhân sự báo cáo kết quả khảo sát: bảy mươi phần trăm nhân viên ủng hộ mức hai ngày một tuần hiện nay, hai mươi phần trăm muốn tăng thêm ngày.
+N|営業部からは、顧客への対応が遅れる場合があるとの指摘があった。|Phòng kinh doanh nêu rằng có trường hợp phản hồi khách hàng bị chậm.
+N|これに対し開発部は、集中できる時間が増え、不具合の件数が前年に比べて四分の一減ったと述べた。|Đáp lại, phòng phát triển cho biết thời gian tập trung tăng, số lỗi giảm một phần tư so với năm trước.
+N|議論の結果、制度は一律に定めず、部署ごとに日数を決めることとした。|Kết quả thảo luận: không quy định đồng loạt mà mỗi phòng tự quyết số ngày.
+N|ただし、毎週水曜日は全員が出社し、対面での打ち合わせに充てる。|Tuy nhiên, thứ Tư hằng tuần mọi người đều tới công ty để họp trực tiếp.
+N|新しい制度は六月一日から三か月間試行し、九月に改めて評価を行う。|Chế độ mới thử nghiệm ba tháng từ ngày một tháng sáu, tháng chín đánh giá lại.
+?|Đa số nhân viên muốn gì?|Giữ nguyên hai ngày một tuần|Tăng số ngày ở nhà|Bỏ làm tại nhà|Làm ở nhà cả tuần|="社員の七割が現行の週二日を支持し".
+?|Phòng phát triển nêu lợi ích gì?|Số lỗi giảm|Khách hàng hài lòng hơn|Tiết kiệm tiền điện|Họp nhiều hơn|="不具合の件数が前年に比べて四分の一減った".
+?|Quyết định cuối cùng là gì?|Mỗi phòng tự quyết số ngày, thứ Tư tất cả tới công ty|Mọi phòng đều ba ngày|Chỉ phòng phát triển được ở nhà|Hoãn tới năm sau|="部署ごとに日数を決める……毎週水曜日は全員が出社".
+?|Khi nào sẽ đánh giá lại?|Tháng chín|Tháng sáu|Thứ Tư tới|Cuối năm|="九月に改めて評価を行う".
+# n2@Sức khỏe, bệnh viện|Bác sĩ hỏi về chuyến đi câu|Tùy bút của một bác sĩ về cách khám bệnh.
+N|新人のころ、私は患者の話を遮ってばかりいた。限られた時間で診断を下さなければという焦りがあったからだ。|Hồi mới vào nghề, tôi toàn ngắt lời bệnh nhân. Vì sốt ruột phải chẩn đoán trong thời gian ít ỏi.
+N|ある日、先輩の診察を見学した。|Một hôm, tôi dự buổi khám của đàn anh.
+N|先輩は検査の数値にはほとんど触れず、釣りの話を延々と聞いている。|Anh gần như không nhắc tới chỉ số xét nghiệm, cứ nghe mãi chuyện câu cá.
+N|内心あきれていると、患者がふと「最近は竿を持つと指がしびれてね」と漏らした。|Tôi đang ngán ngẩm trong lòng thì bệnh nhân buột miệng: "Dạo này cầm cần câu là ngón tay tê tê."
+N|先輩はすぐに首の検査を手配し、重い病気が早い段階で見つかった。|Anh lập tức cho kiểm tra cổ, và một bệnh nặng được phát hiện từ sớm.
+N|「症状を聞くと、患者さんは病人として答える。好きなことを聞くと、一人の人として答えてくれるんだ」と先輩は言った。|Anh nói: "Hỏi triệu chứng thì người ta trả lời như một bệnh nhân. Hỏi điều họ thích thì họ trả lời như một con người."
+N|それ以来、私は最初の一分間だけは、決して口を挟まないことにしている。|Từ đó, ít nhất trong một phút đầu tiên, tôi quyết không chen lời.
+?|Hồi mới vào nghề tác giả thế nào?|Hay ngắt lời bệnh nhân vì nóng vội|Rất kiên nhẫn|Thích câu cá|Sợ bệnh nhân|="患者の話を遮ってばかりいた".
+?|Nhờ đâu bệnh nặng được phát hiện?|Câu nói tình cờ về ngón tay tê|Kết quả xét nghiệm máu|Bệnh nhân tự kể ngay từ đầu|Tác giả hỏi kỹ|="最近は竿を持つと指がしびれてね".
+?|Đàn anh muốn nói điều gì?|Trò chuyện về điều họ thích giúp biết nhiều hơn|Không cần hỏi triệu chứng bao giờ|Bệnh nhân hay nói dối|Câu cá tốt cho sức khỏe|=Hỏi điều họ thích thì họ trả lời như một con người.
+?|Tác giả thay đổi thế nào?|Một phút đầu chỉ lắng nghe|Khám nhanh hơn|Đi câu cá cùng bệnh nhân|Không xét nghiệm nữa|="最初の一分間だけは、決して口を挟まない".
+# n2@Thiên nhiên, thời tiết|Con quạ nhớ mặt người|Bài khoa học về trí nhớ của loài quạ.
+N|カラスは賢い鳥だと言われるが、どこまで賢いのだろうか。|Người ta nói quạ là loài chim khôn, nhưng khôn tới mức nào?
+N|アメリカの研究チームは、特定の仮面をかぶって大学の構内のカラスを捕まえ、印を付けて放した。|Một nhóm nghiên cứu Mỹ đeo một loại mặt nạ nhất định, bắt quạ trong khuôn viên đại học, đánh dấu rồi thả ra.
+N|その後、同じ仮面で歩くと、カラスは激しく鳴いて騒いだ。別の仮面には反応しなかった。|Sau đó, khi đeo đúng mặt nạ ấy đi lại, quạ kêu ầm ĩ. Với mặt nạ khác thì chúng không phản ứng.
+N|驚いたことに、騒ぐカラスの数は年を追うごとに増えていった。|Đáng ngạc nhiên là số quạ kêu la tăng dần theo từng năm.
+N|捕まった経験のない若い鳥まで加わっていたのである。|Cả những con non chưa từng bị bắt cũng tham gia.
+N|親や仲間の様子から、「この顔は危険だ」と学んだとしか考えられない。|Chỉ có thể nghĩ rằng chúng học được "khuôn mặt này nguy hiểm" từ cha mẹ và đồng loại.
+N|研究の開始から十年以上たっても、その記憶は消えなかったという。|Nghe nói hơn mười năm sau khi bắt đầu nghiên cứu, ký ức ấy vẫn không mất.
+N|ごみを荒らされたからといって、むやみに石を投げないほうが身のためかもしれない。|Dù bị quạ bới rác, có lẽ đừng ném đá bừa bãi thì tốt cho mình hơn.
+?|Quạ phản ứng với cái gì?|Chiếc mặt nạ người bắt chúng đã đeo|Mọi loại mặt nạ|Người mặc áo đen|Tiếng động lớn|="同じ仮面で歩くと、カラスは激しく鳴いて騒いだ".
+?|Vì sao số quạ kêu tăng lên?|Quạ non học được từ cha mẹ và đồng loại|Nhiều con bị bắt hơn|Trường có nhiều rác hơn|Mặt nạ to hơn|="親や仲間の様子から……学んだ".
+?|Ký ức của quạ kéo dài bao lâu?|Hơn mười năm|Một năm|Vài ngày|Một mùa|="十年以上たっても".
+?|Câu cuối có ý gì?|Đừng gây thù với quạ vì chúng nhớ rất lâu|Nên ném đá để đuổi quạ|Nên cho quạ ăn|Quạ rất bẩn|=Lời khuyên nửa đùa nửa thật từ kết quả nghiên cứu.
+# n2@Lời khen, lời chê|Khen thế nào cho đúng|Nghiên cứu về cách khen trẻ.
+N|子供は褒めて育てよ、とよく言われる。だが、褒め方によっては逆効果になりかねない。|Người ta hay nói hãy nuôi con bằng lời khen. Nhưng tùy cách khen mà có thể phản tác dụng.
+N|ある心理学の実験では、簡単なパズルを解いた子供たちを二つの組に分け、一方には「頭がいいね」、もう一方には「よく頑張ったね」と声をかけた。|Trong một thí nghiệm tâm lý, trẻ giải câu đố dễ được chia hai nhóm: một nhóm nghe "Con thông minh quá", nhóm kia nghe "Con cố gắng lắm".
+N|次に難しい問題と易しい問題のどちらかを選ばせると、前者の多くは易しいほうを、後者の大半は難しいほうを選んだ。|Sau đó cho chọn bài khó hoặc bài dễ, phần lớn nhóm trước chọn bài dễ, đa số nhóm sau chọn bài khó.
+N|能力を褒められた子供は、失敗して「頭がよくない」と思われることを恐れたのだろう。|Có lẽ trẻ được khen năng lực sợ thất bại rồi bị nghĩ là "không thông minh".
+N|それに対し、努力を褒められた子供にとって、難問は頑張りを見せる機会だったわけである。|Ngược lại, với trẻ được khen nỗ lực, bài khó là cơ hội để thể hiện sự cố gắng.
+N|もっとも、結果が出ていないのに口先だけで努力を褒めても、子供はすぐに見抜く。|Tuy vậy, nếu chưa có kết quả mà chỉ khen nỗ lực đầu môi, trẻ sẽ nhận ra ngay.
+N|何をどう工夫したのかを、具体的に言葉にすることが大切だ。|Điều quan trọng là nói cụ thể con đã xoay xở điều gì, như thế nào.
+?|Nhóm được khen thông minh chọn bài nào?|Phần lớn chọn bài dễ|Phần lớn chọn bài khó|Không chọn bài nào|Chọn cả hai|="前者の多くは易しいほうを".
+?|Vì sao các em chọn như vậy?|Sợ thất bại thì bị coi là không thông minh|Không hiểu đề|Muốn được khen thêm lần nữa ngay|Vì đã mệt|="失敗して「頭がよくない」と思われることを恐れた".
+?|Từ "もっとも" ở đoạn cuối dùng để làm gì?|Thêm một điều cần lưu ý|Nêu kết luận cao nhất|Đổi sang chủ đề khác|Đưa ví dụ|=Ở đầu câu, "もっとも" nghĩa là "tuy vậy, có điều".
+?|Theo tác giả, nên khen thế nào?|Nói cụ thể trẻ đã làm gì|Khen thật nhiều lần|Chỉ khen kết quả|Khen trước mặt người khác|="具体的に言葉にすることが大切だ".
+# n2@Kỹ thuật và môi trường|Bóng đèn cháy hơn trăm năm|Chuyện về một bóng đèn cũ và cách làm đồ dùng ngày nay.
+N|アメリカのある消防署に、一九〇一年から百年以上ともり続けている電球がある。|Ở một trạm cứu hỏa tại Mỹ có một bóng đèn sáng liên tục hơn một trăm năm, từ năm 1901.
+N|光は弱々しいものの、いまだに切れていない。|Ánh sáng tuy yếu ớt nhưng tới giờ vẫn chưa cháy.
+N|では、なぜ私たちの家の電球はすぐに切れてしまうのだろうか。|Vậy sao bóng đèn nhà ta lại nhanh cháy?
+N|一九二〇年代、大手の電球会社が集まり、寿命を千時間に抑える取り決めを交わしたことが、後に明らかになった。|Về sau người ta phát hiện, vào thập niên 1920 các hãng bóng đèn lớn đã họp nhau, thỏa thuận giới hạn tuổi thọ ở một nghìn giờ.
+N|長持ちすれば、買い替える人が減ってしまうからだ。|Vì nếu bền lâu thì số người mua mới sẽ giảm.
+N|もちろん、明るさや電気代との兼ね合いもあり、寿命が短いことをすべて企業の悪意と決めつけるわけにはいかない。|Dĩ nhiên còn phải cân bằng với độ sáng và tiền điện, nên không thể quy hết việc đèn mau hỏng cho ác ý của doanh nghiệp.
+N|とはいえ、「直すより買ったほうが安い」という言葉に慣れきってしまった私たちにも、責任の一端はあるのではないだろうか。|Dẫu vậy, chẳng phải chính chúng ta, những người đã quá quen với câu "mua mới rẻ hơn sửa", cũng có một phần trách nhiệm sao?
+?|Bóng đèn ở trạm cứu hỏa có gì đặc biệt?|Sáng hơn một trăm năm chưa hỏng|Rất sáng|Dùng ít điện nhất|Được sửa nhiều lần|="百年以上ともり続けている".
+?|Các hãng thỏa thuận điều gì?|Giới hạn tuổi thọ ở một nghìn giờ|Giảm giá bán|Tăng độ sáng|Cùng dùng một nhãn hiệu|="寿命を千時間に抑える取り決め".
+?|Vì sao họ làm vậy?|Đèn bền thì ít người mua mới|Đèn bền thì nguy hiểm|Thiếu nguyên liệu|Luật yêu cầu|="長持ちすれば、買い替える人が減ってしまうからだ".
+?|Tác giả nghĩ gì về người tiêu dùng?|Cũng có một phần trách nhiệm|Hoàn toàn vô can|Nên mua đồ đắt|Không biết sửa đồ|="私たちにも、責任の一端はあるのではないだろうか".
+# n2@Bản tin, bài báo|Thư viện cho mượn người|Bản tin về "thư viện con người".
+N|本の代わりに人を貸し出す「人間図書館」が、市内の公民館で開かれた。|"Thư viện con người", nơi cho mượn người thay vì sách, vừa được tổ chức ở nhà văn hóa trong thành phố.
+N|「本」になるのは、難病を抱える人、元受刑者、外国から移住してきた人など、偏見にさらされやすい人々だ。|Những "cuốn sách" là người mang bệnh hiểm nghèo, người từng ngồi tù, người nhập cư... những người dễ bị định kiến.
+N|来場者は「読者」として一冊を選び、三十分間、一対一で話を聞く。|Người tới với vai "độc giả" chọn một cuốn, nghe chuyện riêng một-một trong ba mươi phút.
+N|どんな質問をしてもよいが、「本」には答えない自由もある。|Hỏi gì cũng được, nhưng "sách" cũng có quyền không trả lời.
+N|この催しは二〇〇〇年にデンマークで始まり、現在では世界八十か国以上に広まっている。|Hoạt động này bắt đầu ở Đan Mạch năm 2000, nay đã lan ra hơn tám mươi nước.
+N|参加した高校生は「ニュースで見て怖いと思っていた人が、自分の父親と同じ冗談を言って笑っていた」と驚いた様子だった。|Một học sinh cấp ba tham gia ngạc nhiên kể: "Người mà em thấy trên tin tức và sợ, lại cười vì đúng câu đùa của bố em."
+N|主催者は「理解し合えなくてもいい。ただ、知らないまま嫌うことだけは減らしたい」と語る。|Người tổ chức nói: "Không hiểu nhau cũng không sao. Chúng tôi chỉ muốn bớt đi việc ghét nhau mà không biết gì về nhau."
+?|"Sách" trong thư viện này là gì?|Người kể chuyện đời mình|Truyện tranh|Băng ghi âm|Báo cũ|="本の代わりに人を貸し出す".
+?|Quy tắc nào đúng?|"Sách" được từ chối trả lời|Chỉ được hỏi ba câu|Phải nghe theo nhóm|Phải trả phí|="「本」には答えない自由もある".
+?|Học sinh cấp ba nhận ra điều gì?|Người mình từng sợ cũng gần gũi như người thân|Tin tức luôn đúng|Bố mình rất đáng sợ|Thư viện quá ồn|="自分の父親と同じ冗談を言って笑っていた".
+?|Mục đích của người tổ chức là gì?|Giảm việc ghét nhau khi chưa biết nhau|Buộc mọi người hiểu nhau|Bán sách|Dạy tiếng nước ngoài|="知らないまま嫌うことだけは減らしたい".

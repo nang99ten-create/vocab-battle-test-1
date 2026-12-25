@@ -1820,3 +1820,260 @@ en|j||chữ J (tên viết tắt)
 en|g||chữ G (tên viết tắt)
 en|c||chữ C
 en|tony||Tony (tên riêng)
+ja|ほうれん草|ほうれんそう|rau chân vịt
+ja|カラフル|からふる|nhiều màu sắc
+ja|につき|につき|mỗi, cứ mỗi
+ja|決めつけない|きめつけない|không vội phán xét
+ja|決めつける|きめつける|quy chụp, vội kết luận
+ja|シフト|しふと|ca làm
+ja|お疲れ様です|おつかれさまです|lời chào nơi làm việc (anh/chị vất vả rồi)
+ja|グエン|ぐえん|Nguyễn (họ người)
+ja|代わって|かわって|làm thay
+ja|Re||trả lời (tiêu đề thư)
+ja|本当は|ほんとうは|thật ra thì
+ja|泊まり|とまり|ở lại qua đêm
+ja|手すり|てすり|tay vịn
+ja|二か所|にかしょ|hai chỗ
+ja|セール品|せーるひん|hàng giảm giá
+ja|にて|にて|ở, tại, bằng (trang trọng)
+ja|ご返金|ごへんきん|sự hoàn tiền (kính ngữ)
+ja|お支払い時|おしはらいじ|lúc thanh toán (kính ngữ)
+ja|お受け取り|おうけとり|sự nhận (kính ngữ)
+ja|マナー|まなー|phép lịch sự
+ja|読み返す|よみかえす|đọc lại
+ja|落とし穴|おとしあな|cái bẫy, hố bẫy
+ja|見覚え|みおぼえ|cảm giác từng thấy, quen mắt
+ja|ぬいぐるみ|ぬいぐるみ|thú nhồi bông
+ja|に対し|にたいし|đối với, trái lại
+ja|四分の|よんぶんの|(một) phần tư
+ja|充てる|あてる|dành cho, dùng vào
+ja|三か月間|さんかげつかん|trong ba tháng
+ja|延々と|えんえんと|mãi không dứt
+ja|カラス|からす|con quạ
+ja|その後|そのご|sau đó
+ja|むやみ|むやみ|bừa bãi, vô cớ
+ja|パズル|ぱずる|câu đố, trò ghép
+ja|褒められた|ほめられた|được khen
+ja|頑張り|がんばり|sự cố gắng
+ja|見抜く|みぬく|nhìn thấu
+ja|一九〇一年|せんきゅうひゃくいちねん|năm 1901
+ja|ともり続けている|ともりつづけている|vẫn sáng liên tục
+ja|弱々しい|よわよわしい|yếu ớt
+ja|一九二〇年代|せんきゅうひゃくにじゅうねんだい|thập niên 1920
+ja|取り決め|とりきめ|thỏa thuận
+ja|長持ち|ながもち|bền lâu
+ja|買い替える|かいかえる|mua cái mới thay cái cũ
+ja|兼ね合い|かねあい|sự cân bằng giữa hai bên
+ja|貸し出す|かしだす|cho mượn, cho thuê
+ja|さらされやすい|さらされやすい|dễ phải hứng chịu
+ja|二〇〇〇年|にせんねん|năm 2000
+ja|デンマーク|でんまーく|Đan Mạch
+ja|八十か国|はちじゅうかこく|tám mươi nước
+ja|理解し合えなくて|りかいしあえなくて|không hiểu được nhau
+ja|輪ゴム|わごむ|dây chun
+ja|割り箸|わりばし|đũa dùng một lần
+ja|といった|といった|như là
+ja|品々|しなじな|các món đồ
+ja|さりとて|さりとて|dẫu vậy, nhưng mà
+ja|逡巡|しゅんじゅん|do dự, lưỡng lự
+ja|挙げ句|あげく|rốt cuộc, sau khi đã
+ja|出掛け|でかけ|lúc ra khỏi nhà
+ja|ついぞ|ついぞ|chưa từng (đi với phủ định)
+ja|だからといって|だからといって|dù vậy không có nghĩa là
+ja|ゆえ|ゆえ|vì, bởi
+ja|話し手|はなして|người nói
+ja|委ねられている|ゆだねられている|được giao phó cho
+ja|深々|ふかぶか|thật sâu
+ja|お辞儀|おじぎ|cái cúi chào
+ja|につけ|につけ|mỗi khi
+ja|曖昧|あいまい|mơ hồ
+ja|ぼかす|ぼかす|làm mờ, nói lấp lửng
+ja|隠れみの|かくれみの|tấm bình phong, vỏ bọc
+ja|償い|つぐない|sự đền bù, chuộc lỗi
+ja|に当たって|にあたって|khi, nhân dịp
+ja|相次いだ|あいついだ|liên tiếp xảy ra
+ja|およそ四割|およそよんわり|khoảng bốn mươi phần trăm
+ja|見込んで|みこんで|dự tính, trông vào
+ja|奪い合い|うばいあい|sự giành giật
+ja|否めない|いなめない|không thể phủ nhận
+ja|間伐|かんばつ|tỉa thưa cây rừng
+ja|断ち切った|たちきった|cắt đứt
+ja|おく|おく|để, làm sẵn
+ja|漆|うるし|sơn ta
+ja|つなぎ|つなぎ|sự nối, chỗ nối
+ja|継ぎ|つぎ|sự nối, miếng vá
+ja|なぞる|なぞる|tô theo, đồ theo nét
+ja|息づいている|いきづいている|vẫn sống, vẫn hiện hữu
+ja|傷ついた|きずついた|bị tổn thương
+ja|比喩|ひゆ|phép ẩn dụ
+ja|もてはやされている|もてはやされている|đang được tung hô
+ja|何か月|なんかげつ|mấy tháng
+ja|放っておけば|ほうっておけば|nếu cứ để mặc
+ja|万引き|まんびき|trộm đồ trong cửa hàng
+ja|ティーン|てぃーん|tuổi teen
+ja|科される|かされる|bị áp hình phạt
+ja|層|そう|tầng lớp, lớp
+ja|ご清栄|ごせいえい|sự thịnh vượng (lời chào trong thư)
+ja|お慶び|およろこび|niềm vui (kính ngữ trong thư)
+ja|ご高配|ごこうはい|sự quan tâm (kính ngữ)
+ja|猶予|ゆうよ|sự gia hạn, hoãn
+ja|仕入れ先|しいれさき|nơi nhập hàng
+ja|来している|きたしている|đang gây ra
+ja|お急ぎ|おいそぎ|việc gấp (kính ngữ)
+ja|何とぞ|なにとぞ|kính mong
+ja|ご賢察|ごけんさつ|sự thấu hiểu (kính ngữ)
+ja|ご容赦|ごようしゃ|sự lượng thứ (kính ngữ)
+ja|とる|とる|lấy, dùng (bữa)
+ja|染みついてしまった|しみついてしまった|đã ngấm sâu
+ja|サイト|さいと|trang web
+ja|巡り合う|めぐりあう|tình cờ gặp được
+ja|三・八|さんてんはち|3,8
+ja|頼り|たより|chỗ dựa
+ja|見込まれている|みこまれている|được dự đoán
+ja|はた|はた|mặt khác, hay là (はたまた)
+ja|百万分の|ひゃくまんぶんの|(một) phần triệu
+ja|さる|さる|(もさることながら) đã đành là
+ja|向き合う|むきあう|đối diện
+ja|懸かっている|かかっている|tùy thuộc vào
+zh|小林|Xiǎo Lín|Tiểu Lâm (tên)
+zh|老张|Lǎo Zhāng|anh/ông Trương
+zh|布袋|bùdài|túi vải
+zh|愣|lèng|ngẩn ra, sững lại
+zh|钟|zhōng|đồng hồ, chuông
+zh|拨快|bōkuài|vặn nhanh lên
+zh|面馆|miànguǎn|quán mì
+zh|艾宾浩斯|Àibīnhàosī|Ebbinghaus (nhà tâm lý học Đức)
+zh|牢固|láogù|chắc chắn, bền vững
+zh|展览馆|zhǎnlǎnguǎn|phòng triển lãm
+zh|无人机|wúrénjī|máy bay không người lái
+zh|菠萝|bōluó|quả dứa
+zh|迪克森|Díkèsēn|Dickson (tên người)
+zh|纱布|shābù|vải gạc
+zh|胶布|jiāobù|băng dính
+zh|童子军|tóngzǐjūn|hướng đạo sinh
+zh|订购|dìnggòu|đặt mua
+zh|木屋|mùwū|nhà gỗ
+zh|陈老先生|Chén lǎoxiānsheng|cụ Trần
+zh|稳|wěn|vững, êm
+zh|感叹|gǎntàn|cảm thán
+zh|小赵|Xiǎo Zhào|Tiểu Triệu (tên)
+zh|老刘|Lǎo Liú|lão Lưu (tên)
+zh|报|bào|đăng ký, báo
+zh|守塔人|shǒutǎrén|người gác hải đăng
+zh|老周|Lǎo Zhōu|lão Chu (tên)
+zh|执意|zhíyì|khăng khăng, nhất quyết
+zh|泛黄|fànhuáng|ngả vàng
+zh|日志|rìzhì|nhật ký công việc
+zh|微不足道|wēibùzúdào|nhỏ nhặt không đáng kể
+zh|万无一失|wànwúyìshī|chắc chắn tuyệt đối, không sai sót
+zh|临别|línbié|lúc chia tay
+zh|招呼|zhāohu|lời chào
+zh|过世|guòshì|qua đời
+zh|待会儿|dāihuìr|lát nữa
+zh|有违|yǒuwéi|trái với
+zh|良心|liángxīn|lương tâm
+zh|若|ruò|nếu
+zh|无言以对|wúyányǐduì|không biết đáp lại sao
+zh|宣称|xuānchēng|tuyên bố
+zh|永久|yǒngjiǔ|vĩnh viễn
+zh|冗长|rǒngcháng|dài dòng
+zh|并非|bìngfēi|không phải là
+zh|平心而论|píngxīn'érlùn|công bằng mà nói
+zh|所谓|suǒwèi|cái gọi là
+zh|价签|jiàqiān|nhãn giá
+zh|呼吁|hūyù|kêu gọi
+zh|竹|zhú|tre, trúc
+zh|折叠伞|zhédiésǎn|ô gấp
+zh|抗衡|kànghéng|chống lại ngang sức
+zh|余师傅|Yú shīfu|thầy Dư
+zh|偏偏|piānpiān|lại cứ, trớ trêu thay
+zh|软磨硬泡|ruǎnmóyìngpào|nài nỉ bằng mọi cách
+zh|出师|chūshī|học xong nghề
+zh|伞骨|sǎngǔ|nan ô
+zh|满屋|mǎnwū|khắp phòng
+zh|柔和|róuhé|dịu dàng
+zh|琥珀色|hǔpòsè|màu hổ phách
+zh|纷至沓来|fēnzhìtàlái|ùn ùn kéo tới
+zh|糟蹋|zāota|làm hỏng, phí hoài
+zh|老祖宗|lǎozǔzong|tổ tiên
+zh|察觉|chájué|nhận ra, phát giác
+zh|奇特|qítè|kỳ lạ
+zh|警惕|jǐngtì|cảnh giác
+zh|天敌|tiāndí|kẻ thù tự nhiên
+zh|缺觉|quējiào|thiếu ngủ
+zh|短暂|duǎnzàn|ngắn ngủi
+zh|庄子|Zhuāngzǐ|Trang Tử
+zh|寓言|yùyán|ngụ ngôn
+zh|木匠|mùjiang|thợ mộc
+zh|栎树|lìshù|cây sồi
+zh|裂|liè|nứt
+zh|虫|chóng|sâu, mọt
+zh|果树|guǒshù|cây ăn quả
+zh|良木|liángmù|gỗ tốt, cây tốt
+zh|耐人寻味|nàirénxúnwèi|đáng ngẫm nghĩ
+zh|乃至|nǎizhì|thậm chí
+zh|一无是处|yìwúshìchù|chẳng có gì tốt
+zh|难熬|nán'áo|khó chịu đựng
+zh|石碑|shíbēi|bia đá
+zh|字迹|zìjì|nét chữ
+zh|斑驳|bānbó|loang lổ
+zh|桩|zhuāng|vụ, chuyện (lượng từ)
+zh|琐碎|suǒsuì|vụn vặt
+zh|碑文|bēiwén|văn bia
+zh|旱季|hànjì|mùa khô
+zh|违者|wéizhě|người vi phạm
+zh|而非|érfēi|chứ không phải
+zh|深谙|shēn'ān|hiểu thấu
+zh|贫富|pínfù|giàu nghèo
+zh|一视同仁|yíshìtóngrén|đối xử như nhau
+zh|况且|kuàngqiě|hơn nữa, vả lại
+zh|爱惜|àixī|quý trọng, giữ gìn
+zh|末尾|mòwěi|phần cuối
+zh|附有|fùyǒu|có kèm theo
+zh|产妇|chǎnfù|sản phụ
+zh|寥寥|liáoliáo|vỏn vẹn, thưa thớt
+zh|县志|xiànzhì|huyện chí, sách chép về huyện
+zh|所载|suǒzǎi|điều được ghi lại
+zh|百余年|bǎiyúnián|hơn trăm năm
+zh|邻村|líncūn|làng bên
+zh|屡屡|lǚlǚ|nhiều lần
+zh|械斗|xièdòu|đánh nhau bằng vũ khí
+zh|唯独|wéidú|chỉ riêng
+zh|相安无事|xiāng'ānwúshì|sống yên ổn với nhau
+zh|自私|zìsī|ích kỷ
+zh|秒钟|miǎozhōng|giây
+zh|话语|huàyǔ|lời nói
+zh|空隙|kòngxì|khe hở, khoảng trống
+zh|开价|kāijià|ra giá
+zh|一言不发|yìyánbùfā|không nói một lời
+zh|厂主|chǎngzhǔ|chủ xưởng
+zh|坦白|tǎnbái|thẳng thắn, thú thật
+zh|滥用|lànyòng|lạm dụng
+zh|猜疑|cāiyí|nghi ngờ
+zh|得益于|déyìyú|nhờ vào
+zh|荒唐|huāngtáng|hoang đường, ngông cuồng
+zh|失言|shīyán|lỡ lời
+zh|潮水|cháoshuǐ|thủy triều
+zh|一遍遍|yíbiànbiàn|hết lần này tới lần khác
+zh|抹平|mǒpíng|xóa phẳng
+zh|气话|qìhuà|lời nói lúc giận
+zh|被遗忘权|bèiyíwàngquán|quyền được lãng quên
+zh|有鉴于此|yǒujiànyúcǐ|vì lẽ đó
+zh|界线|jièxiàn|ranh giới
+zh|直觉|zhíjué|trực giác
+zh|获救|huòjiù|được cứu
+zh|目击者|mùjīzhě|người chứng kiến
+zh|骤降|zhòujiàng|giảm đột ngột
+zh|冷漠|lěngmò|lạnh nhạt
+zh|无情|wúqíng|vô tình
+zh|揣测|chuǎicè|phỏng đoán
+zh|分摊|fēntān|chia nhau gánh
+zh|笼统|lǒngtǒng|chung chung
+en|sam||Sam (tên riêng)
+en|payday|ˈpeɪdeɪ|ngày lĩnh lương
+en|farther|ˈfɑːrðər|xa hơn
+en|e-mails|ˈiːmeɪlz|các thư điện tử
+zh|小明|Xiǎo Míng|Tiểu Minh (tên)
+zh|安娜|Ānnà|Anna (tên)
+zh|这时候|zhèshíhou|lúc này
+ja|行かされました|いかされました|bị bắt phải đi

@@ -1,0 +1,89 @@
+# 4@Tình yêu giản dị|Tấm vé xem phim cũ|Vì sao bố giữ một tấm vé suốt ba mươi năm.
+N|整理房间的时候，我在爸爸的一本旧书里发现了一张电影票。|Lúc dọn phòng, tôi thấy một tấm vé xem phim trong quyển sách cũ của bố.
+N|票上的字已经看不清楚了，但是日期还在：三十年前的五月八号。|Chữ trên vé đã mờ, nhưng ngày vẫn còn: mùng tám tháng năm ba mươi năm trước.
+N|我问爸爸那天看了什么电影，他想了半天，说：“不记得了。”|Tôi hỏi bố hôm đó xem phim gì, bố nghĩ mãi rồi nói: "Không nhớ nữa."
+N|“那为什么还留着这张票？”我觉得很奇怪。|"Vậy sao bố còn giữ tấm vé này?" Tôi thấy lạ.
+N|爸爸笑着说：“因为那天外面下大雨，你妈妈等了我一个小时，却没有生气。”|Bố cười: "Vì hôm đó trời mưa to, mẹ con đợi bố một tiếng mà không giận."
+N|“电影的内容不重要，重要的是我当时就决定，以后不能再让她等我。”|"Nội dung phim không quan trọng, quan trọng là lúc đó bố đã quyết định sau này không để mẹ phải đợi nữa."
+N|怪不得爸爸每次和妈妈出门，都会提前十分钟站在门口。|Thảo nào mỗi lần đi đâu với mẹ, bố đều đứng ở cửa trước mười phút.
+?|Vì sao bố giữ tấm vé?|Nó nhắc bố về một điều đã tự hứa|Bộ phim rất hay|Tấm vé rất đắt|Mẹ bảo bố giữ|=Hôm đó mẹ đợi một tiếng mà không giận, bố tự hứa không để mẹ đợi nữa.
+?|Bố nói gì về bộ phim?|Không còn nhớ|Rất cảm động|Nói về mưa|Quá dài|="不记得了" nghĩa là không nhớ nữa.
+?|Thói quen nào của bố cho thấy bố giữ lời?|Đứng chờ ở cửa sớm mười phút|Luôn mang theo ô|Mua vé trước|Dọn phòng mỗi tuần|=Mỗi lần ra ngoài với mẹ bố đều đứng ở cửa trước mười phút.
+# 4@Bạn thật sự|Người bạn không khen|Người bạn nói thật khiến tôi giận, rồi biết ơn.
+N|我写完第一篇小说以后，请五个朋友帮我看看。|Viết xong truyện đầu tay, tôi nhờ năm người bạn đọc giúp.
+N|四个人都说写得非常好，只有小林说：“前面太长，我差点儿睡着了。”|Bốn người nói rất hay, chỉ có Tiểu Lâm bảo: "Đoạn đầu dài quá, tớ suýt ngủ gật."
+N|我听了很不高兴，一个星期没有给他打电话。|Nghe vậy tôi rất bực, cả tuần không gọi cho cậu ấy.
+N|后来我把小说寄给杂志社，不久就收到了回信。|Sau đó tôi gửi truyện cho tạp chí, không lâu thì nhận được thư trả lời.
+N|信上写着：“故事不错，但是开头不够精彩，请您改一改。”|Thư viết: "Truyện khá, nhưng mở đầu chưa đủ hấp dẫn, xin bạn sửa lại."
+N|我马上给小林发短信，向他道歉。|Tôi lập tức nhắn tin xin lỗi Tiểu Lâm.
+N|他回答：“没关系。说好听的话很容易，可是我希望你成功。”|Cậu ấy đáp: "Không sao. Nói lời dễ nghe thì dễ, nhưng tớ mong cậu thành công."
+?|Tiểu Lâm nhận xét gì về truyện?|Phần đầu quá dài|Rất hay|Kết thúc buồn|Chữ khó đọc|="前面太长".
+?|Vì sao tác giả xin lỗi Tiểu Lâm?|Tạp chí cũng nói giống cậu ấy|Tác giả làm mất bản thảo|Tiểu Lâm bị ốm|Truyện đã được đăng|=Tạp chí cũng chê mở đầu chưa hấp dẫn.
+?|Câu cuối của Tiểu Lâm có ý gì?|Bạn tốt thì nói thật để giúp mình tiến bộ|Khen ngợi rất khó|Thành công là do may mắn|Không nên cho bạn đọc truyện|=Nói lời dễ nghe thì dễ, nhưng cậu muốn bạn thành công.
+# 4@Gây ấn tượng với giám đốc|Câu hỏi cuối buổi phỏng vấn|Một câu hỏi đơn giản quyết định ai được nhận.
+N|那天一共有八个人参加面试，大家的条件都差不多。|Hôm đó có tám người phỏng vấn, điều kiện ai cũng gần như nhau.
+N|经理问了很多关于经验和专业的问题，最后突然问：“你们进来的时候，门口的植物是什么颜色的？”|Giám đốc hỏi nhiều về kinh nghiệm và chuyên môn, cuối cùng bất ngờ hỏi: "Lúc vào, cây ở cửa màu gì?"
+N|有人说绿色，有人说没注意。|Có người nói màu xanh, có người nói không để ý.
+N|只有一位姑娘回答：“叶子已经黄了，可能很久没有浇水，所以我刚才给它倒了一点儿水。”|Chỉ một cô gái đáp: "Lá đã vàng rồi, chắc lâu không được tưới, nên lúc nãy tôi đã rót cho nó chút nước."
+N|经理点点头，第二天就通知她来上班。|Giám đốc gật đầu, hôm sau báo cô đi làm ngay.
+N|他说：“知识可以慢慢学，但是关心身边的事情，是一种很难教的能力。”|Ông nói: "Kiến thức có thể học dần, nhưng quan tâm những việc quanh mình là một khả năng rất khó dạy."
+?|Cô gái đã làm gì trước khi phỏng vấn?|Tưới nước cho cây|Dọn phòng|Hỏi giám đốc về cây|Mua một chậu cây|="我刚才给它倒了一点儿水".
+?|Vì sao cô được nhận?|Cô biết quan tâm những việc xung quanh|Cô có nhiều kinh nghiệm nhất|Cô học đúng chuyên ngành|Cô đến sớm nhất|=Giám đốc coi trọng khả năng quan tâm việc quanh mình.
+?|Theo giám đốc, điều gì khó dạy?|Sự quan tâm|Kiến thức|Tiếng nước ngoài|Cách phỏng vấn|="关心身边的事情，是一种很难教的能力".
+# 4@Tiền nào của nấy|Đôi giày giá rẻ|Tính ra đồ rẻ lại thành đắt.
+N|去年冬天，商场打折，我花八十块钱买了一双皮鞋。|Mùa đông năm ngoái cửa hàng giảm giá, tôi mua một đôi giày da tám mươi tệ.
+N|售货员说质量没问题，可是我穿了两个月，鞋就破了。|Người bán nói chất lượng không vấn đề gì, nhưng tôi đi hai tháng thì rách.
+N|我只好又买了一双便宜的，结果春天还没到，又得去买鞋。|Tôi đành mua đôi rẻ khác, kết quả chưa tới mùa xuân lại phải đi mua giày.
+N|一年下来，我一共买了五双，花了四百多块。|Cả năm tôi mua năm đôi, hết hơn bốn trăm tệ.
+N|同事老张的鞋是三百块买的，已经穿了三年，看起来还很新。|Giày của anh Trương đồng nghiệp mua ba trăm, đi ba năm rồi trông vẫn mới.
+N|他对我说：“买东西不能只看价格，还要算一算能用多久。”|Anh bảo tôi: "Mua đồ không thể chỉ nhìn giá, còn phải tính xem dùng được bao lâu."
+N|我现在终于明白了，有时候便宜的东西反而更贵。|Giờ tôi mới hiểu, đôi khi đồ rẻ lại đắt hơn.
+?|Đôi giày đầu tiên đi được bao lâu?|Hai tháng|Ba năm|Một năm|Tám tháng|="我穿了两个月，鞋就破了".
+?|Người viết tốn khoảng bao nhiêu tiền giày trong một năm?|Hơn bốn trăm tệ|Ba trăm tệ|Tám mươi tệ|Năm trăm tệ|="花了四百多块".
+?|Bài này muốn nói điều gì?|Mua đồ nên tính cả thời gian dùng được|Đừng tin người bán hàng|Nên mua lúc giảm giá|Giày da không tốt|=Lời anh Trương: không chỉ nhìn giá mà còn tính dùng được bao lâu.
+# 4@Thế nào là hạnh phúc|Ông lái taxi|Người lái taxi kể vì sao ngày nào ông cũng vui.
+N|昨天晚上我加班到十一点，累得一句话也不想说。|Tối qua tôi tăng ca tới mười một giờ, mệt tới mức không muốn nói câu nào.
+N|出租车司机是一位六十岁左右的老人，一路上都在小声唱歌。|Tài xế taxi là một ông chừng sáu mươi tuổi, suốt đường cứ khe khẽ hát.
+N|我忍不住问他：“这么晚还工作，您怎么还这么高兴？”|Tôi không nhịn được hỏi: "Muộn thế này còn làm, sao bác vẫn vui vậy?"
+N|他说：“我以前是医生，每天见到的都是难过的人。现在我每天送人回家，还有比这更好的工作吗？”|Ông nói: "Trước tôi là bác sĩ, ngày nào cũng gặp người buồn. Giờ ngày nào tôi cũng đưa người ta về nhà, còn việc nào hay hơn?"
+N|下车的时候，他对我说：“早点儿休息，家里的灯还亮着呢。”|Lúc tôi xuống xe, ông nói: "Nghỉ sớm nhé, đèn nhà còn sáng kìa."
+N|我抬头一看，果然，妈妈还在等我。|Tôi ngẩng lên, quả nhiên mẹ vẫn đang đợi.
+N|那一刻，我觉得自己一点儿也不累了。|Khoảnh khắc ấy, tôi thấy mình chẳng còn mệt chút nào.
+?|Trước đây ông lái xe làm nghề gì?|Bác sĩ|Ca sĩ|Giáo viên|Cảnh sát|="我以前是医生".
+?|Vì sao ông thích việc hiện tại?|Vì được đưa mọi người về nhà|Vì được hát|Vì lương cao|Vì làm việc ban đêm|="我每天送人回家，还有比这更好的工作吗？"
+?|Vì sao cuối bài tác giả hết mệt?|Vì biết mẹ đang đợi mình|Vì đã ngủ trên xe|Vì được nghỉ hôm sau|Vì nghe hát|=Đèn còn sáng, mẹ vẫn đang đợi.
+# 4@Bảo vệ môi trường|Chiếc túi vải|Một thay đổi nhỏ ở siêu thị.
+N|我们小区的超市从这个月开始不再免费提供塑料袋。|Siêu thị khu tôi từ tháng này không phát túi ni lông miễn phí nữa.
+N|刚开始，很多顾客都有意见，觉得太不方便了。|Ban đầu nhiều khách phàn nàn, thấy quá bất tiện.
+N|经理想了一个办法：他在门口放了一个大箱子，里面都是旧布袋。|Quản lý nghĩ ra một cách: đặt một thùng to ở cửa, bên trong toàn túi vải cũ.
+N|谁忘了带袋子，就可以拿一个，下次来的时候再还回来。|Ai quên mang túi thì lấy một cái, lần sau tới trả lại.
+N|让他吃惊的是，箱子里的布袋不但没有减少，反而越来越多。|Điều làm ông ngạc nhiên là túi trong thùng không những không giảm mà còn nhiều lên.
+N|原来，大家把家里不用的布袋也都送来了。|Hóa ra mọi người mang cả túi vải không dùng ở nhà tới.
+N|三个月以后，超市用的塑料袋比以前少了百分之九十。|Ba tháng sau, túi ni lông siêu thị dùng ít hơn trước chín mươi phần trăm.
+?|Trong thùng ở cửa có gì?|Túi vải cũ|Túi ni lông|Rau quả|Tiền lẻ|="里面都是旧布袋".
+?|Điều gì khiến quản lý bất ngờ?|Số túi ngày càng nhiều|Túi bị lấy hết|Khách không tới nữa|Thùng bị mất|="不但没有减少，反而越来越多".
+?|Vì sao số túi tăng lên?|Mọi người mang túi thừa ở nhà tới|Siêu thị mua thêm|Quản lý tự may|Khách không lấy túi|="大家把家里不用的布袋也都送来了".
+# 4@Dạy con|Điểm sáu mươi|Bố phản ứng thế nào khi con được sáu mươi điểm.
+N|儿子放学回家，把数学试卷放在桌子上，低着头不说话。|Con trai tan học về, đặt bài kiểm tra toán lên bàn, cúi đầu không nói gì.
+N|我一看，六十分，刚刚及格。|Tôi nhìn, sáu mươi điểm, vừa đủ đạt.
+N|我本来想批评他，但是看到他紧张的样子，就换了一个问题。|Tôi định mắng, nhưng thấy con lo lắng, tôi đổi sang hỏi câu khác.
+N|“这六十分的题，你是怎么做对的？”|"Những câu đúng này, con làm thế nào mà đúng được?"
+N|他愣了一下，然后开始认真地给我讲，越讲越高兴。|Nó ngẩn ra một lúc, rồi nghiêm túc giảng cho tôi, càng giảng càng vui.
+N|讲到最后，他自己说：“爸爸，其实错的那几道题，方法是一样的，我再试试。”|Giảng tới cuối, nó tự nói: "Bố ơi, thật ra mấy câu sai cũng cùng một cách, để con thử lại."
+N|那天晚上，他没有看电视，把错的题全部重新做了一遍。|Tối đó nó không xem ti vi, làm lại hết những câu sai.
+N|有时候，鼓励比批评更有力量。|Có lúc, khích lệ mạnh hơn phê bình.
+?|Bố đã hỏi con điều gì?|Làm sao con làm đúng được những câu đó|Vì sao con sai nhiều thế|Bạn khác được mấy điểm|Bao giờ thi lại|="你是怎么做对的？"
+?|Con trai nhận ra điều gì khi giảng bài?|Các câu sai cũng dùng cùng một cách làm|Đề thi quá khó|Bố không biết toán|Mình bị chấm sai|="错的那几道题，方法是一样的".
+?|Ý chính của bài là gì?|Khích lệ có khi hiệu quả hơn phê bình|Trẻ con không nên xem ti vi|Sáu mươi điểm là đủ|Toán học rất thú vị|=Câu cuối: "鼓励比批评更有力量".
+# 4@Phong cảnh trên đường|Đi nhầm xe|Một lần lên nhầm xe buýt lại gặp chuyện hay.
+N|第一次去云南旅游的时候，我坐错了公共汽车。|Lần đầu đi du lịch Vân Nam, tôi lên nhầm xe buýt.
+N|等我发现的时候，车已经开到了山里，手机也没有信号。|Khi phát hiện ra thì xe đã vào tới trong núi, điện thoại cũng không có sóng.
+N|我着急极了，司机却安慰我说：“别担心，下午四点有车回去。”|Tôi cuống lên, bác tài lại an ủi: "Đừng lo, bốn giờ chiều có xe quay về."
+N|没办法，我只好在那个小村子里等。|Không còn cách nào, tôi đành đợi ở ngôi làng nhỏ ấy.
+N|一位老奶奶请我喝茶，还带我去看了她家后面的湖。|Một bà cụ mời tôi uống trà, còn dẫn tôi đi xem cái hồ sau nhà.
+N|湖水特别干净，山和云都在水里，我从来没见过这么美的风景。|Nước hồ trong vắt, núi và mây đều in trong nước, tôi chưa từng thấy cảnh nào đẹp như vậy.
+N|回来以后，朋友问我最喜欢云南哪个地方，我说不出那个村子的名字。|Về rồi, bạn hỏi tôi thích nơi nào ở Vân Nam nhất, tôi không nói được tên ngôi làng ấy.
+N|旅行就是这样，有时候走错路，也能遇到最好的风景。|Du lịch là thế, đôi khi đi nhầm đường cũng gặp được cảnh đẹp nhất.
+?|Vì sao tác giả phải ở lại ngôi làng?|Phải chờ xe về lúc bốn giờ|Muốn mua trà|Bị ốm|Hẹn gặp bà cụ|="下午四点有车回去".
+?|Bà cụ đã làm gì?|Mời trà và dẫn đi xem hồ|Gọi điện giúp|Bán đồ lưu niệm|Cho ngủ lại|="请我喝茶，还带我去看了她家后面的湖".
+?|Tác giả rút ra điều gì?|Đi nhầm đường cũng có thể gặp điều tuyệt vời|Phải mang điện thoại tốt|Không nên đi một mình|Vân Nam quá xa|=Câu cuối của bài.

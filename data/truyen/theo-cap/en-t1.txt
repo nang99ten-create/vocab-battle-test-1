@@ -1,0 +1,66 @@
+# t1@Gặp gỡ, giới thiệu|My New Friend|Một người bạn mới ở lớp học.
+N|My name is Lan. I am a student.|Tôi tên là Lan. Tôi là học sinh.
+N|This is my friend, Ben. He is from Canada.|Đây là bạn tôi, Ben. Bạn ấy đến từ Canada.
+N|Ben is ten years old, and I am eleven.|Ben mười tuổi, còn tôi mười một tuổi.
+N|His mother is a doctor. Her name is Mary.|Mẹ bạn ấy là bác sĩ. Bà tên là Mary.
+N|We are in the same class. We are very happy.|Chúng tôi học cùng lớp. Chúng tôi rất vui.
+?|Where is Ben from?|Canada|Vietnam|Japan|France|="He is from Canada."
+?|How old is Lan?|Eleven|Ten|Twelve|Nine|="I am eleven."
+?|What is Mary's job?|She is a doctor|She is a teacher|She is a student|She is a cook|="His mother is a doctor."
+# t1@Cái này, cái kia|My Room|Căn phòng nhỏ của tôi.
+N|This is my room. It is small, but I like it.|Đây là phòng của tôi. Phòng nhỏ, nhưng tôi thích.
+N|There is a bed, a desk, and a chair.|Có một cái giường, một cái bàn và một cái ghế.
+N|There are twenty books on the desk.|Có hai mươi quyển sách trên bàn.
+N|The door is white, and the walls are blue.|Cửa màu trắng, còn tường màu xanh dương.
+N|My cat is under the bed now. Her eyes are green.|Con mèo của tôi đang ở dưới giường. Mắt nó màu xanh lá.
+?|How many books are there?|Twenty|Two|Twelve|Ten|="There are twenty books on the desk."
+?|What color is the door?|White|Blue|Green|Red|="The door is white".
+?|Where is the cat?|Under the bed|On the desk|On the chair|At the door|="My cat is under the bed now."
+# t1@Số đếm và giờ giấc|A Busy Monday|Ngày thứ Hai bận rộn của Tom.
+N|Tom gets up at six on Monday.|Thứ Hai Tom dậy lúc sáu giờ.
+N|He has bread and milk at half past six.|Sáu giờ rưỡi anh ăn bánh mì và uống sữa.
+N|His first class is at eight, and his last class is at three.|Tiết đầu lúc tám giờ, tiết cuối lúc ba giờ.
+N|At four, he plays football with his friends.|Bốn giờ, anh đá bóng với bạn.
+N|He goes to bed at ten. He is very tired!|Mười giờ anh đi ngủ. Anh rất mệt!
+?|What time is Tom's first class?|At eight|At six|At three|At ten|="His first class is at eight".
+?|What does Tom do at four?|He plays football|He has breakfast|He goes to bed|He reads a book|="At four, he plays football".
+?|How is Tom at ten o'clock?|Tired|Hungry|Angry|Cold|="He is very tired!"
+# t1@Đi trong thành phố|Where Is the Bank?|Hỏi đường tới ngân hàng.
+N|Anna is new in the city. She can't find the bank.|Anna mới tới thành phố. Cô không tìm thấy ngân hàng.
+N|She asks a man, "Excuse me, where is the bank?"|Cô hỏi một người đàn ông: "Xin lỗi, ngân hàng ở đâu ạ?"
+N|"Go straight and turn left at the school," he says.|"Đi thẳng rồi rẽ trái ở trường học," ông nói.
+N|"The bank is next to the park. It is five minutes on foot."|"Ngân hàng ở cạnh công viên. Đi bộ năm phút."
+N|Anna says thank you and walks to the bank.|Anna cảm ơn rồi đi bộ tới ngân hàng.
+N|But today is Sunday, and the bank is closed!|Nhưng hôm nay là Chủ nhật, ngân hàng đóng cửa!
+?|Where must Anna turn left?|At the school|At the park|At the bank|At the station|="turn left at the school".
+?|What is next to the bank?|The park|The school|A shop|A river|="The bank is next to the park."
+?|Why can't Anna go into the bank?|It is closed on Sunday|It is too far|It is late at night|She has no money|="today is Sunday, and the bank is closed".
+# t1@Chuyện đã qua|A Bad Morning|Một buổi sáng xui xẻo.
+N|Yesterday was a bad day for Peter.|Hôm qua là một ngày tệ với Peter.
+N|He got up late and didn't eat breakfast.|Anh dậy muộn và không ăn sáng.
+N|He ran to the bus stop, but the bus was not there.|Anh chạy tới trạm xe buýt, nhưng xe không còn ở đó.
+N|Then it rained, and he had no umbrella.|Rồi trời mưa, mà anh không có ô.
+N|He came to the office at ten. It was very quiet.|Mười giờ anh tới văn phòng. Rất yên ắng.
+N|He looked at his phone. It was Saturday!|Anh nhìn điện thoại. Hôm đó là thứ Bảy!
+?|Why was the office quiet?|It was Saturday|It was raining|It was too early|Everyone was eating|="It was Saturday!"
+?|What did Peter NOT have?|An umbrella|A phone|An office|A bus stop|="he had no umbrella".
+?|What did Peter do first?|He got up late|He ran to the bus stop|He looked at his phone|He went to the office|=Đầu tiên anh dậy muộn, rồi mới chạy ra trạm.
+# t1@Kế hoạch|Plans for Summer|Kế hoạch mùa hè của gia đình Kim.
+N|Kim's family is going to visit the sea in July.|Tháng bảy, gia đình Kim sẽ đi biển.
+N|They will stay in a small house for seven days.|Họ sẽ ở trong một ngôi nhà nhỏ bảy ngày.
+N|Her father is going to cook fish every evening.|Bố cô sẽ nấu cá mỗi tối.
+N|Kim wants to swim, but her brother can't swim.|Kim muốn bơi, nhưng em trai cô không biết bơi.
+N|"I will teach you," Kim says. "Don't be afraid."|"Chị sẽ dạy em," Kim nói. "Đừng sợ."
+?|How long will they stay?|One week|One day|One month|Two weeks|=Bảy ngày là một tuần.
+?|Who will cook?|Kim's father|Kim's mother|Kim|Kim's brother|="Her father is going to cook fish".
+?|What will Kim do for her brother?|Teach him to swim|Cook for him|Buy him a house|Give him a fish|="I will teach you".
+# t1@Suy nghĩ của tôi|Two Jobs|Chọn việc lương cao hay việc mình thích?
+N|Sam has two jobs to choose from.|Sam có hai công việc để chọn.
+N|The first job pays more money, but the office is far from his house.|Việc đầu lương cao hơn, nhưng văn phòng xa nhà.
+N|The second job is near his home, and he likes the people there.|Việc thứ hai gần nhà, và anh thích những người ở đó.
+N|"What should I do?" he asks his wife.|"Anh nên làm gì?" anh hỏi vợ.
+N|"You must think about every day, not only about payday," she says.|"Anh phải nghĩ về mỗi ngày, không chỉ về ngày lĩnh lương," cô nói.
+N|Sam takes the second job. Now he eats dinner with his family every evening.|Sam chọn việc thứ hai. Giờ tối nào anh cũng ăn cơm với gia đình.
+?|What is good about the first job?|The money|The people|The place|The food|="pays more money".
+?|Why does Sam choose the second job?|He can have more time at home|It pays more|His wife works there|It is easier to learn|=Gần nhà nên tối nào cũng ăn cơm với gia đình.
+?|What does his wife mean?|His life every day is important|He needs more money|He should not work|Payday is on Friday|=Nghĩ về mỗi ngày chứ không chỉ ngày lĩnh lương.

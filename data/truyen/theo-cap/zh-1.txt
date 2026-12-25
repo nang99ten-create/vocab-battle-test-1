@@ -1,0 +1,45 @@
+# 1@Xin chào|Bạn học mới|Giới thiệu một bạn học người nước ngoài.
+N|你好！我是小明。|Xin chào! Mình là Tiểu Minh.
+N|这是我的同学，她叫安娜。|Đây là bạn học của mình, bạn ấy tên Anna.
+N|安娜不是中国人，她是法国人。|Anna không phải người Trung Quốc, bạn ấy là người Pháp.
+N|她会说汉语，也会说英语。|Bạn ấy biết nói tiếng Trung, cũng biết nói tiếng Anh.
+N|我们是好朋友。|Chúng mình là bạn tốt.
+?|Anna là người nước nào?|Pháp|Trung Quốc|Anh|Mỹ|="她是法国人".
+?|Anna biết nói những tiếng nào?|Tiếng Trung và tiếng Anh|Chỉ tiếng Pháp|Chỉ tiếng Trung|Tiếng Nhật|="她会说汉语，也会说英语".
+?|Tiểu Minh và Anna là gì của nhau?|Bạn tốt|Chị em|Thầy trò|Hàng xóm|="我们是好朋友".
+# 1@Bao nhiêu tuổi, nhà mấy người|Nhà em có năm người|Một bạn nhỏ kể về gia đình.
+N|我家有五口人：爸爸、妈妈、哥哥、妹妹和我。|Nhà tôi có năm người: bố, mẹ, anh trai, em gái và tôi.
+N|爸爸是医生，他很忙。|Bố là bác sĩ, bố rất bận.
+N|妈妈是老师，她在学校工作。|Mẹ là giáo viên, mẹ làm ở trường.
+N|哥哥二十岁，是大学生。|Anh trai hai mươi tuổi, là sinh viên.
+N|妹妹三岁，她很喜欢小猫。|Em gái ba tuổi, em rất thích mèo con.
+?|Bố làm nghề gì?|Bác sĩ|Giáo viên|Sinh viên|Lái xe|="爸爸是医生".
+?|Anh trai bao nhiêu tuổi?|Hai mươi|Mười hai|Ba|Mười|="哥哥二十岁".
+?|Em gái thích gì?|Mèo con|Đi học|Uống trà|Xem phim|="她很喜欢小猫".
+# 1@Tôi muốn uống trà|Ở quán ăn|Hai người gọi món ở quán.
+N|今天中午，我和朋友去饭店吃饭。|Trưa nay tôi và bạn đi ăn ở quán.
+N|朋友想吃米饭，我想吃面条。|Bạn tôi muốn ăn cơm, tôi muốn ăn mì.
+N|我们还要了两杯茶。|Chúng tôi còn gọi hai cốc trà.
+N|饭很好吃，也不贵，一共三十块钱。|Cơm rất ngon, cũng không đắt, tất cả ba mươi tệ.
+N|朋友说：“明天我们再来吧！”|Bạn tôi nói: "Mai mình lại tới nhé!"
+?|Tác giả ăn gì?|Mì|Cơm|Bánh mì|Trứng|="我想吃面条".
+?|Bữa ăn hết bao nhiêu tiền?|Ba mươi tệ|Mười ba tệ|Hai tệ|Ba tệ|="一共三十块钱".
+?|Người bạn thấy quán ăn thế nào?|Thích, muốn quay lại|Quá đắt|Không ngon|Quá xa|="明天我们再来吧！"
+# 1@Làm ở đâu, ở chỗ nào|Con mèo ở đâu|Cả nhà đi tìm con mèo.
+N|小猫不见了！它在哪儿？|Mèo con biến mất rồi! Nó ở đâu?
+N|椅子下面没有，桌子上也没有。|Dưới ghế không có, trên bàn cũng không có.
+N|妈妈说：“不在我的房间里。”|Mẹ nói: "Không ở trong phòng mẹ."
+N|爸爸在外面找，也没看见。|Bố tìm bên ngoài, cũng không thấy.
+N|我打开书包，小猫在里面睡觉呢！|Tôi mở cặp sách ra, mèo con đang ngủ ở trong!
+?|Con mèo ở đâu?|Trong cặp sách|Dưới ghế|Trên bàn|Ngoài sân|="我打开书包，小猫在里面睡觉呢！"
+?|Con mèo đang làm gì?|Ngủ|Ăn|Chơi|Uống nước|="在里面睡觉呢".
+?|Bố đi tìm ở đâu?|Bên ngoài|Trong phòng|Dưới bàn|Ở trường|="爸爸在外面找".
+# 1@Mấy giờ rồi|Một ngày của tôi|Lịch sinh hoạt của một học sinh.
+N|我每天早上六点半起床，七点吃早饭。|Mỗi sáng tôi dậy lúc sáu giờ rưỡi, bảy giờ ăn sáng.
+N|八点去学校上课，中午在学校吃饭。|Tám giờ tới trường học, trưa ăn ở trường.
+N|下午四点回家，我先做作业，再看电视。|Bốn giờ chiều về nhà, tôi làm bài tập trước rồi mới xem ti vi.
+N|晚上我和爸爸妈妈一起吃饭。|Buổi tối tôi ăn cơm cùng bố mẹ.
+N|十点我就睡觉了。|Mười giờ là tôi đi ngủ.
+?|Buổi trưa tác giả ăn ở đâu?|Ở trường|Ở nhà|Ở quán ăn|Ở công ty|="中午在学校吃饭".
+?|Về nhà tác giả làm gì trước?|Làm bài tập|Xem ti vi|Đi ngủ|Ăn cơm|="我先做作业，再看电视".
+?|Tác giả ngủ lúc mấy giờ?|Mười giờ|Bốn giờ|Tám giờ|Bảy giờ|="十点我就睡觉了".

@@ -1,0 +1,126 @@
+# 5@Quý thời gian|Cái đồng hồ chạy nhanh|Vì sao ông chủ hiệu sách để đồng hồ nhanh mười phút.
+N|街角有一家旧书店，墙上的钟永远比实际时间快十分钟。|Góc phố có tiệm sách cũ, đồng hồ trên tường lúc nào cũng nhanh mười phút.
+N|熟悉的顾客都知道这件事，但没有人提醒老板去调整。|Khách quen đều biết, nhưng không ai nhắc ông chủ chỉnh lại.
+N|有一次，我终于忍不住开口问他是不是钟坏了。|Có lần tôi rốt cuộc không nhịn được, hỏi có phải đồng hồ hỏng không.
+N|老板放下手里的书，说：“年轻的时候，我总是赶时间，连父亲最后一面都没见到，就差了十分钟。”|Ông chủ đặt sách xuống: "Hồi trẻ tôi lúc nào cũng chạy đua với thời gian, tới lần cuối gặp cha cũng không kịp, chỉ chậm có mười phút."
+N|“从那以后，我就把所有的钟都拨快了。并不是为了赶路，而是想告诉来这里的人：你还有十分钟，不妨再坐一会儿。”|"Từ đó tôi vặn nhanh mọi chiếc đồng hồ. Không phải để vội, mà để nói với người tới đây: bạn còn mười phút, cứ ngồi thêm chút nữa."
+N|我看了看墙上的钟，原本打算离开的脚步停了下来。|Tôi nhìn đồng hồ trên tường, bước chân định rời đi dừng lại.
+N|现代人习惯把时间安排得满满的，却忘了留一点儿空白给自己。|Người hiện đại quen xếp kín thời gian, mà quên chừa chút khoảng trống cho mình.
+N|那天，我在书店里多坐了十分钟，也许那是我一周里最安静的十分钟。|Hôm đó tôi ngồi thêm mười phút trong tiệm, có lẽ là mười phút yên tĩnh nhất tuần của tôi.
+?|Đồng hồ trong tiệm sách có gì đặc biệt?|Cố ý để nhanh mười phút|Bị hỏng lâu rồi|Chậm mười phút|Không có kim|="把所有的钟都拨快了".
+?|Chuyện gì khiến ông chủ làm vậy?|Ông đến muộn, không kịp gặp cha lần cuối|Ông từng lỡ tàu|Khách hay ở lại quá lâu|Con ông tặng đồng hồ|="连父亲最后一面都没见到，就差了十分钟".
+?|Ông muốn khách hiểu điều gì?|Vẫn còn thời gian, hãy ngồi thêm|Phải về đúng giờ|Tiệm sắp đóng cửa|Nên mua đồng hồ mới|="你还有十分钟，不妨再坐一会儿".
+?|Tác giả nhận xét gì về người hiện đại?|Xếp lịch quá kín, quên dành khoảng trống cho mình|Không đọc sách|Không biết xem giờ|Hay đến muộn|="忘了留一点儿空白给自己".
+# 5@Ăn uống|Bí quyết của quán mì|Quán mì đông khách không vì công thức bí mật.
+N|城南有一家面馆，只有六张桌子，每天却要排半个小时的队。|Phía nam thành phố có quán mì chỉ sáu bàn, mà ngày nào cũng phải xếp hàng nửa tiếng.
+N|许多同行怀疑老板在汤里加了什么特殊的材料，甚至有人偷偷派人来学习。|Nhiều người cùng nghề ngờ ông chủ cho nguyên liệu đặc biệt vào nước dùng, thậm chí có người lén cử người tới học.
+N|老板倒很大方，把厨房的门打开，让大家随便参观。|Ông chủ lại rất hào phóng, mở cửa bếp cho mọi người tha hồ xem.
+N|配方其实很普通，盐、骨头、几种常见的调料，没有一样是秘密。|Công thức thật ra rất bình thường: muối, xương, vài gia vị quen thuộc, chẳng thứ gì là bí mật.
+N|唯一的区别是，汤必须煮足八个小时，少一分钟他都不肯卖。|Khác biệt duy nhất là nước dùng phải ninh đủ tám tiếng, thiếu một phút ông cũng không chịu bán.
+N|有一天停电，火灭了两个小时，他就在门口贴了一张纸：“今天的汤不合格，明天请早。”|Có hôm mất điện, bếp tắt hai tiếng, ông dán giấy ở cửa: "Nước dùng hôm nay không đạt, mai mời tới sớm."
+N|来学习的人回去以后，照着配方做，坚持了不到一个月，就把时间缩短成了三个小时。|Những người tới học về làm theo công thức, kiên trì chưa đầy một tháng thì rút thời gian xuống còn ba tiếng.
+N|他们抱怨说，被老板骗了。|Họ than rằng đã bị ông chủ lừa.
+?|Vì sao người khác học mà không làm ngon được?|Họ không chịu ninh đủ thời gian|Ông chủ giấu công thức|Thiếu gia vị quý|Bếp quá nhỏ|=Họ rút từ tám tiếng xuống còn ba tiếng.
+?|Hôm mất điện ông chủ làm gì?|Không bán hàng|Bán giảm giá|Mượn bếp nơi khác|Bán món khác|="今天的汤不合格，明天请早".
+?|Câu cuối có giọng điệu thế nào?|Châm biếm những người đổ lỗi cho người khác|Thông cảm với người học|Tức giận với ông chủ|Buồn vì quán đóng cửa|=Họ tự bỏ dở mà lại bảo bị lừa.
+?|Bài muốn nói bí quyết thành công là gì?|Giữ đúng tiêu chuẩn đến cùng|Có công thức bí mật|Có vị trí đẹp|Bán giá rẻ|=Chỗ khác duy nhất là không bớt một phút nào.
+# 5@Học tập|Đường cong của sự quên|Bài khoa học ngắn về cách ôn tập.
+N|德国心理学家艾宾浩斯做过一个著名的实验：他背下一些没有意义的音节，然后记录自己忘记的速度。|Nhà tâm lý học người Đức Ebbinghaus từng làm một thí nghiệm nổi tiếng: học thuộc những âm tiết vô nghĩa rồi ghi lại tốc độ quên của mình.
+N|结果显示，遗忘在学习之后立刻开始，而且最初的速度最快，后来才逐渐变慢。|Kết quả cho thấy việc quên bắt đầu ngay sau khi học, lúc đầu nhanh nhất, về sau mới chậm dần.
+N|这说明，考试前一天通宵复习虽然可能有效，但大部分内容很快就会消失。|Điều này cho thấy thức trắng ôn bài trước hôm thi có thể có tác dụng, nhưng phần lớn nội dung sẽ mất rất nhanh.
+N|更合理的办法是把复习分成几次，在快要忘记的时候再看一遍。|Cách hợp lý hơn là chia việc ôn thành nhiều lần, xem lại lúc sắp quên.
+N|每复习一次，记忆就会更牢固，两次复习之间的时间也可以拉得更长。|Mỗi lần ôn, trí nhớ lại chắc hơn, khoảng cách giữa hai lần ôn cũng có thể kéo dài hơn.
+N|此外，理解了的知识比死记硬背的内容忘得慢得多。|Ngoài ra, kiến thức đã hiểu thì quên chậm hơn nhiều so với thứ học vẹt.
+N|因此，与其花三个小时一次背完，不如每天花二十分钟，连续学九天。|Vì vậy, thay vì bỏ ba tiếng học một lèo, chi bằng mỗi ngày hai mươi phút, học liền chín ngày.
+?|Việc quên diễn ra nhanh nhất khi nào?|Ngay sau khi học|Sau chín ngày|Trước khi thi|Khi đã ôn nhiều lần|="最初的速度最快".
+?|Nên ôn lại vào lúc nào?|Khi sắp quên|Ngay lập tức nhiều lần|Đêm trước hôm thi|Sau khi đã quên hẳn|="在快要忘记的时候再看一遍".
+?|Hai cách học ở câu cuối giống nhau ở điểm nào?|Tổng thời gian bằng nhau|Hiệu quả bằng nhau|Số ngày bằng nhau|Nội dung khác nhau|=3 giờ = 180 phút = 20 phút x 9 ngày.
+?|Kiến thức nào quên chậm hơn?|Kiến thức đã hiểu|Kiến thức học vẹt|Âm tiết vô nghĩa|Bài học ban đêm|="理解了的知识比死记硬背的内容忘得慢得多".
+# 5@Bạn và đồng nghiệp|Nhóm chat công ty|Bài bàn về tin nhắn công việc ngoài giờ.
+N|晚上十点，手机又响了，工作群里跳出一条新消息：“大家看一下这个方案，不急。”|Mười giờ tối, điện thoại lại kêu, nhóm công việc hiện tin mới: "Mọi người xem phương án này nhé, không gấp."
+N|“不急”两个字，反而让人更紧张。|Hai chữ "không gấp" lại càng khiến người ta căng thẳng.
+N|不回复，怕领导觉得自己不积极；回复了，又等于承认下班以后也可以工作。|Không trả lời thì sợ sếp nghĩ mình không tích cực; trả lời thì chẳng khác nào thừa nhận tan làm vẫn làm việc được.
+N|一项针对两千名职员的调查显示，超过六成的人下班后仍然会检查工作消息，其中一半的人因此睡眠变差。|Khảo sát hai nghìn nhân viên cho thấy hơn sáu mươi phần trăm vẫn kiểm tra tin công việc sau giờ làm, một nửa trong số đó ngủ kém đi vì vậy.
+N|有的公司开始想办法改变这种情况。|Một số công ty bắt đầu tìm cách thay đổi.
+N|例如，某公司规定晚上八点以后发出的消息，系统会自动保存，第二天早上九点再发送。|Ví dụ, có công ty quy định tin gửi sau tám giờ tối sẽ được hệ thống tự lưu, chín giờ sáng hôm sau mới gửi đi.
+N|实行半年后，员工的工作效率不但没有下降，还提高了百分之十二。|Thực hiện nửa năm, hiệu suất nhân viên không những không giảm mà còn tăng mười hai phần trăm.
+N|看来，真正的休息并不是工作的敌人。|Xem ra, nghỉ ngơi thật sự không phải kẻ thù của công việc.
+?|Vì sao chữ "không gấp" làm người ta căng thẳng hơn?|Trả lời hay không đều khó xử|Phương án quá khó|Sếp đang giận|Tin nhắn gửi nhầm|=Không trả lời sợ bị nghĩ không tích cực, trả lời thì coi như chấp nhận làm ngoài giờ.
+?|Trong 2.000 người, khoảng bao nhiêu phần trăm ngủ kém vì tin công việc?|Khoảng 30%|Khoảng 60%|Khoảng 12%|Khoảng 50%|=Một nửa của hơn 60% là khoảng 30%.
+?|Công ty nọ đã làm gì?|Hoãn gửi tin buổi tối sang sáng hôm sau|Cấm dùng điện thoại|Trả thêm lương|Xóa nhóm chat|="第二天早上九点再发送".
+?|Tác giả nghĩ thế nào về việc nghỉ ngơi?|Có lợi cho công việc|Làm giảm hiệu suất|Chỉ cần cho người ốm|Không cần thiết|="真正的休息并不是工作的敌人".
+# 5@Nghệ thuật|Bức tranh để trống|Vì sao họa sĩ để trống nửa bức tranh.
+N|展览馆里挂着一幅山水画，画面上半部分几乎全是空白。|Trong phòng triển lãm treo một bức tranh sơn thủy, nửa trên gần như trắng trơn.
+N|一位观众不满地说：“这么大一张纸，只画了一半，画家也太懒了吧。”|Một khán giả bất mãn: "Tờ giấy to thế mà chỉ vẽ một nửa, họa sĩ lười quá."
+N|旁边的讲解员微笑着请他后退几步，再看一遍。|Người thuyết minh bên cạnh mỉm cười, mời ông lùi vài bước rồi xem lại.
+N|距离拉开之后，那片空白忽然变成了雾，山好像在雾里慢慢移动。|Khi đứng xa ra, khoảng trắng bỗng thành sương mù, núi như chầm chậm trôi trong sương.
+N|“中国画把这种方法叫做‘留白’，”讲解员说，“不画出来的部分，要由看画的人来完成。”|"Tranh Trung Quốc gọi cách này là 'lưu bạch'," người thuyết minh nói, "phần không vẽ ra là để người xem hoàn thành."
+N|那位观众沉默了很久，然后问能不能再待一会儿。|Vị khán giả im lặng hồi lâu, rồi hỏi có thể ở lại thêm một lát không.
+N|据说，那天他是最后一个离开展览馆的人。|Nghe nói hôm đó ông là người cuối cùng rời phòng triển lãm.
+?|Lúc đầu khán giả nghĩ gì về bức tranh?|Họa sĩ lười, vẽ chưa xong|Rất đẹp|Quá đắt|Màu sắc quá đậm|="只画了一半，画家也太懒了吧".
+?|Khi lùi lại, khoảng trắng trông giống gì?|Sương mù|Tuyết|Dòng sông|Tờ giấy|="那片空白忽然变成了雾".
+?|"留白" nghĩa là gì trong bài?|Để trống cho người xem tự tưởng tượng|Dùng nhiều màu trắng|Vẽ tranh chưa xong rồi bỏ|Treo tranh ở xa|="不画出来的部分，要由看画的人来完成".
+?|Chi tiết cuối cho thấy điều gì?|Ông đã bị bức tranh cuốn hút|Ông đi lạc|Ông vẫn không hài lòng|Phòng triển lãm đóng cửa muộn|=Ông xin ở thêm và là người cuối cùng ra về.
+# 5@Phát minh|Phát minh ra băng dán vết thương|Tình yêu dẫn tới một phát minh nhỏ.
+N|二十世纪初，美国有一位名叫迪克森的职员，他的妻子刚刚开始学做饭。|Đầu thế kỷ hai mươi, ở Mỹ có một nhân viên tên Dickson, vợ ông mới bắt đầu học nấu ăn.
+N|她经常切到手或者烫伤自己，丈夫每天晚上都要帮她包扎。|Bà hay cắt vào tay hoặc bị bỏng, tối nào chồng cũng phải băng bó cho.
+N|可是迪克森白天要上班，妻子一个人没办法处理伤口。|Nhưng ban ngày Dickson phải đi làm, vợ một mình không xử lý được vết thương.
+N|于是，他把一小块干净的纱布固定在胶布中间，再剪成一段一段的，这样妻子一只手就能使用。|Thế là ông gắn miếng gạc sạch nhỏ vào giữa băng dính, cắt thành từng đoạn, như vậy vợ dùng một tay cũng được.
+N|公司的老板听说以后，认为这个主意很有商业价值，决定大量生产。|Ông chủ công ty nghe chuyện, cho rằng ý tưởng này có giá trị kinh doanh, quyết định sản xuất hàng loạt.
+N|刚上市的时候，销售情况并不理想，第一年只卖出三千美元。|Khi mới ra thị trường, bán không tốt, năm đầu chỉ được ba nghìn đô la.
+N|直到公司免费送给童子军和军队使用，人们才慢慢发现它的好处。|Mãi tới khi công ty tặng miễn phí cho hướng đạo sinh và quân đội, mọi người mới dần thấy cái hay của nó.
+N|如今，几乎每个家庭的抽屉里都能找到它。|Ngày nay, gần như ngăn kéo nhà nào cũng có nó.
+?|Dickson làm ra vật này để làm gì?|Giúp vợ tự băng vết thương|Bán kiếm tiền|Dùng trong quân đội|Tặng ông chủ|="这样妻子一只手就能使用".
+?|Năm đầu bán ra thế nào?|Không tốt|Rất chạy|Bị cấm|Hết hàng|="销售情况并不理想".
+?|Điều gì giúp sản phẩm được biết đến?|Phát miễn phí cho hướng đạo sinh và quân đội|Quảng cáo trên ti vi|Giảm giá|Đổi tên|="免费送给童子军和军队使用".
+?|Vật được nói tới là gì?|Băng dán vết thương|Kéo cắt giấy|Găng tay nấu ăn|Thuốc bỏng|=Gạc gắn giữa băng dính, cắt thành đoạn.
+# 5@Thiên nhiên|Đàn voi đi về phương bắc|Bài báo về một đàn voi rời rừng.
+N|2021年，十几头离开自然保护区的野生大象在云南一路向北，走了几百公里。|Năm 2021, hơn mười con voi hoang rời khu bảo tồn, đi mãi về phương bắc ở Vân Nam, được mấy trăm cây số.
+N|它们穿过农田、公路，甚至在城市附近的树林里躺下来睡觉。|Chúng băng qua ruộng, đường quốc lộ, thậm chí nằm ngủ trong rừng cây gần thành phố.
+N|政府没有强迫它们回头，而是派人用无人机观察，提前请居民离开，并在路上放好玉米和菠萝。|Chính quyền không ép chúng quay lại, mà cử người theo dõi bằng máy bay không người lái, mời dân sơ tán trước, và đặt sẵn ngô, dứa trên đường.
+N|几个月里，没有人受伤，大象也没有受到伤害。|Suốt mấy tháng, không ai bị thương, voi cũng không bị hại.
+N|至于它们为什么离开，专家的看法并不一致。|Còn vì sao chúng rời đi, ý kiến chuyên gia không thống nhất.
+N|有人认为是食物减少，也有人认为只是带头的大象迷了路。|Có người cho là thức ăn ít đi, có người cho rằng chỉ là con voi dẫn đầu bị lạc.
+N|可以确定的是，这次旅行让成千上万的人开始关心野生动物的生活环境。|Điều chắc chắn là chuyến đi này khiến hàng nghìn hàng vạn người bắt đầu quan tâm tới môi trường sống của động vật hoang dã.
+?|Chính quyền xử lý thế nào?|Theo dõi và nhẹ nhàng dẫn đường cho voi|Bắt voi nhốt lại|Bắn thuốc mê ngay|Mặc kệ voi|=Dùng máy bay không người lái, mời dân tránh, đặt thức ăn trên đường.
+?|Vì sao đàn voi rời đi?|Chưa có kết luận thống nhất|Vì cháy rừng|Vì bị săn bắt|Vì con người đuổi|="专家的看法并不一致".
+?|Kết quả của mấy tháng đó là gì?|Người và voi đều an toàn|Nhiều nhà bị phá|Vài người bị thương|Voi con bị lạc|="没有人受伤，大象也没有受到伤害".
+?|Ảnh hưởng tích cực của chuyến đi là gì?|Nhiều người quan tâm hơn tới động vật hoang dã|Du lịch Vân Nam tăng giá|Đường được sửa|Ngô bán chạy|=Câu cuối của bài.
+# 5@Kinh doanh|Thư gửi khách hàng bị giao trễ|Thư xin lỗi của một cửa hàng trên mạng.
+N|尊敬的李女士：您好！|Kính gửi chị Lý, xin chào chị!
+N|非常抱歉，您十二号订购的书架未能按时送到。|Vô cùng xin lỗi, kệ sách chị đặt ngày mười hai đã không được giao đúng hạn.
+N|由于上周连续下雪，部分高速公路关闭，运输时间比平时延长了三天左右。|Do tuần trước tuyết rơi liên tục, một số đường cao tốc đóng cửa, thời gian vận chuyển kéo dài hơn thường lệ khoảng ba ngày.
+N|目前，您的商品已经到达本市的仓库，预计后天上午送到，安装人员会提前半小时与您联系。|Hiện hàng của chị đã tới kho trong thành phố, dự kiến sáng ngày kia giao, nhân viên lắp đặt sẽ liên hệ trước nửa tiếng.
+N|为了表示歉意，我们将退还全部运费，并赠送您一张五十元的优惠券，半年内有效。|Để tỏ lòng xin lỗi, chúng tôi sẽ hoàn toàn bộ phí vận chuyển và tặng chị phiếu giảm giá năm mươi tệ, có hiệu lực trong nửa năm.
+N|如果您不愿意继续等待，也可以随时取消订单，货款将在三个工作日内退回。|Nếu chị không muốn chờ tiếp, chị có thể hủy đơn bất cứ lúc nào, tiền hàng sẽ được hoàn trong ba ngày làm việc.
+N|再次感谢您的理解和支持。木屋家具，客服部。|Một lần nữa cảm ơn sự thông cảm và ủng hộ của chị. Bộ phận chăm sóc khách hàng, Nội thất Mộc Ốc.
+?|Vì sao giao hàng trễ?|Tuyết rơi làm đường cao tốc đóng cửa|Kho hết hàng|Ghi sai địa chỉ|Thiếu nhân viên|="连续下雪，部分高速公路关闭".
+?|Khách được bồi thường gì?|Hoàn phí vận chuyển và một phiếu giảm giá|Một kệ sách nữa|Hoàn nửa tiền hàng|Lắp đặt miễn phí|="退还全部运费，并赠送您一张五十元的优惠券".
+?|Nếu hủy đơn, bao lâu nhận lại tiền?|Trong ba ngày làm việc|Nửa năm|Ngày kia|Nửa tiếng|="货款将在三个工作日内退回".
+?|Hiện kệ sách ở đâu?|Trong kho của thành phố|Trên đường cao tốc|Ở nhà khách|Tại nhà máy|="已经到达本市的仓库".
+# 5@Công nghệ mới|Xe không người lái và ông lão|Một ông lão lần đầu đi xe tự lái.
+N|七十二岁的陈老先生第一次坐无人驾驶出租车，是孙女替他叫的。|Ông Trần bảy mươi hai tuổi lần đầu đi taxi không người lái, là cháu gái gọi giúp.
+N|车门打开，驾驶座上空空的，他犹豫了一下，还是坐了进去。|Cửa xe mở, ghế lái trống không, ông do dự một chút rồi vẫn ngồi vào.
+N|车子起步很稳，遇到行人就停，转弯之前还会提醒他坐好。|Xe chạy rất êm, gặp người đi bộ thì dừng, trước khi rẽ còn nhắc ông ngồi vững.
+N|“技术真是先进啊。”他一边感叹，一边不自觉地对着前面说了声谢谢。|"Công nghệ đúng là tiên tiến." Ông vừa cảm thán, vừa buột miệng nói cảm ơn với phía trước.
+N|没有人回答。|Không ai trả lời.
+N|到家以后，孙女兴奋地问他感觉怎么样。|Về tới nhà, cháu gái hào hứng hỏi ông thấy thế nào.
+N|老人想了想，说：“又快又安全，什么都好。只是从前坐车，总能跟司机聊几句，知道哪里的菜新鲜，哪家的孩子考上了大学。”|Ông nghĩ một lát: "Vừa nhanh vừa an toàn, cái gì cũng tốt. Chỉ là trước kia đi xe, thế nào cũng tán gẫu được vài câu với tài xế, biết chỗ nào rau tươi, con nhà ai đỗ đại học."
+N|“这一路太安静了。”|"Chuyến này yên ắng quá."
+?|Ông cụ đánh giá chiếc xe thế nào?|Nhanh và an toàn nhưng thiếu người trò chuyện|Nguy hiểm|Chậm và đắt|Khó gọi xe|="又快又安全……这一路太安静了".
+?|Vì sao ông nói cảm ơn mà không ai đáp?|Trên xe không có tài xế|Tài xế không nghe thấy|Ông nói quá nhỏ|Cháu gái đang ngủ|="驾驶座上空空的".
+?|Ông nhớ điều gì ở taxi ngày trước?|Những câu chuyện với tài xế|Giá rẻ|Tốc độ|Âm nhạc|="总能跟司机聊几句".
+?|Bài muốn gợi lên suy nghĩ gì?|Công nghệ tiện lợi nhưng có thể làm mất sự gần gũi|Người già không nên đi xe tự lái|Taxi truyền thống an toàn hơn|Con cháu nên đưa ông bà đi|=Ông khen mọi thứ, chỉ tiếc chuyến đi quá yên ắng.
+# 5@Thái độ sống|Hai chậu hoa|Hai chậu hoa giống nhau mà kết quả khác nhau.
+N|公司搬家的时候，给每个人发了一盆一模一样的小花。|Lúc công ty chuyển chỗ, mỗi người được phát một chậu hoa nhỏ giống hệt nhau.
+N|小赵对它格外用心，每天浇两次水，还专门买了肥料。|Tiểu Triệu chăm chút đặc biệt, mỗi ngày tưới hai lần, còn mua riêng phân bón.
+N|老刘却好像忘了它的存在，一周才浇一次，多余的叶子也随手剪掉。|Lão Lưu thì như quên mất nó, một tuần mới tưới một lần, lá thừa cũng tiện tay cắt bỏ.
+N|一个月以后，小赵的花死了，老刘的却开得正好。|Một tháng sau, hoa của Tiểu Triệu chết, còn hoa của lão Lưu nở rộ.
+N|小赵觉得不公平，老刘说：“这种花怕水多。你给它的，是你想给的，不是它需要的。”|Tiểu Triệu thấy không công bằng, lão Lưu nói: "Loại hoa này sợ nhiều nước. Thứ cậu cho nó là thứ cậu muốn cho, không phải thứ nó cần."
+N|小赵听完，忽然想起昨晚跟女儿吵架的情景。|Nghe xong, Tiểu Triệu chợt nhớ cảnh cãi nhau với con gái tối qua.
+N|他给女儿报了四个补习班，却从来没问过她喜欢什么。|Anh đăng ký cho con bốn lớp học thêm, mà chưa từng hỏi con thích gì.
+N|下班以后，他没有直接回家，而是先去文具店买了一盒彩色铅笔。|Tan làm, anh không về thẳng nhà mà ghé tiệm văn phòng phẩm mua một hộp bút chì màu.
+?|Vì sao hoa của Tiểu Triệu chết?|Được tưới quá nhiều|Thiếu ánh sáng|Bị cắt lá|Bị bỏ quên|="这种花怕水多".
+?|Lời của lão Lưu có ý gì?|Yêu thương phải hợp với điều người kia cần|Không nên trồng hoa ở công ty|Càng chăm nhiều càng tốt|Hoa đắt tiền khó trồng|="是你想给的，不是它需要的".
+?|Vì sao Tiểu Triệu nhớ tới con gái?|Anh cũng ép con theo ý mình|Con gái thích hoa|Con gái làm chết hoa|Con gái sắp sinh nhật|=Đăng ký bốn lớp học thêm mà chưa từng hỏi con thích gì.
+?|Hộp bút chì màu cho thấy điều gì?|Anh bắt đầu để ý sở thích của con|Anh muốn học vẽ|Anh bị phạt|Anh mua cho công ty|=Anh thay đổi cách quan tâm con.

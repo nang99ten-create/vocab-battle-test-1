@@ -1,0 +1,121 @@
+# n1@Gia đình, đời sống|Dọn đồ của cha|Tùy bút về việc dọn đồ sau khi cha mất.
+N|父の遺品を整理していて、最も手を焼いたのは、価値のある物ではなく、価値のない物だった。|Khi dọn di vật của cha, thứ làm tôi vất vả nhất không phải đồ có giá trị, mà là đồ không có giá trị.
+N|骨董や時計は、欲しがる親戚に譲れば済む。|Đồ cổ hay đồng hồ thì chỉ cần nhường cho họ hàng nào muốn là xong.
+N|厄介なのは、輪ゴムで束ねた割り箸、裏の白いちらし、用途の分からない鍵の束といった、本人以外には何の意味も持たない品々である。|Phiền toái là những bó đũa dùng một lần buộc dây chun, tờ rơi trắng mặt sau, chùm chìa khóa không rõ để làm gì, những món chẳng có nghĩa gì với ai ngoài chính chủ.
+N|捨ててしまえば、父がなぜそれを取っておいたのかという問いごと、永久に葬ることになる。|Vứt đi thì cũng là chôn vĩnh viễn cả câu hỏi vì sao cha giữ chúng.
+N|さりとて、残したところで答えが見つかるわけでもない。|Nhưng có giữ lại cũng chẳng tìm ra câu trả lời.
+N|逡巡した挙げ句、私は鍵の束だけを持ち帰り、玄関に掛けた。|Do dự mãi, rốt cuộc tôi chỉ mang chùm chìa khóa về, treo ở cửa.
+N|開けるべき扉を持たない鍵は、日々の役には立たない。|Chìa khóa không có cánh cửa nào để mở thì chẳng giúp ích gì hằng ngày.
+N|それでも、出掛けに触れるたび、父という人の中に、私のついぞ知らなかった部屋がいくつもあったことを思うのである。|Thế nhưng mỗi lần chạm vào lúc ra khỏi nhà, tôi lại nghĩ rằng trong con người cha có biết bao căn phòng mà tôi chưa từng biết.
+?|Vì sao đồ không có giá trị lại khó xử lý hơn?|Vứt đi là mất luôn cơ hội hiểu vì sao cha giữ|Chúng quá nặng|Họ hàng tranh giành|Chúng rất đắt|="父がなぜそれを取っておいたのかという問いごと、永久に葬る".
+?|Tác giả giữ lại thứ gì?|Chùm chìa khóa|Đồng hồ|Bó đũa|Tờ rơi|="私は鍵の束だけを持ち帰り".
+?|"私のついぞ知らなかった部屋" ẩn dụ điều gì?|Những mặt của cha mà tác giả chưa từng biết|Phòng bí mật trong nhà|Căn nhà cũ|Phòng của họ hàng|=Phòng là hình ảnh cho đời sống nội tâm của cha.
+?|"さりとて" gần nghĩa nhất với|そうかといって|そのうえ|したがって|たとえば|="Nhưng mà, dẫu vậy": nối ý trái ngược.
+# n1@Lời ăn tiếng nói|Từ xin lỗi quá tiện lợi|Bài bàn về chữ "sumimasen".
+N|日本語の「すみません」ほど便利で、それゆえに厄介な言葉も珍しい。|Hiếm có từ nào tiện lợi, và vì thế cũng rắc rối, như "sumimasen" trong tiếng Nhật.
+N|謝罪にも、感謝にも、店員を呼ぶ際にも使われ、話し手がどの意味で口にしたのかは、文脈に委ねられている。|Nó dùng để xin lỗi, cảm ơn, cả khi gọi người bán hàng, còn người nói dùng theo nghĩa nào thì phó mặc cho ngữ cảnh.
+N|席を譲られて「すみません」と頭を下げる人は、感謝しているのみならず、相手に手間をかけたことを詫びてもいる。|Người được nhường ghế cúi đầu nói "sumimasen" không chỉ cảm ơn mà còn áy náy vì làm phiền người kia.
+N|他者への負担に敏感な文化のたまものと言えば聞こえはいい。|Nói đó là kết quả của một nền văn hóa nhạy cảm với gánh nặng của người khác thì nghe hay đấy.
+N|しかし、企業の不祥事のたびに繰り返される深々としたお辞儀を見るにつけ、この曖昧さが責任の所在をぼかす隠れみのになってはいまいかと疑わずにはいられない。|Nhưng mỗi lần thấy những cái cúi đầu thật sâu lặp lại sau bê bối của doanh nghiệp, tôi không khỏi ngờ rằng sự mơ hồ này đang thành tấm bình phong làm nhòe đi trách nhiệm.
+N|何を、誰に、なぜ謝るのか。それを欠いた謝罪は、礼儀ではあっても、償いではない。|Xin lỗi điều gì, với ai, vì sao? Lời xin lỗi thiếu những điều đó, dù là phép lịch sự, cũng không phải sự chuộc lỗi.
+?|Đặc điểm nào của "すみません" được nêu?|Có nhiều nghĩa tùy ngữ cảnh|Chỉ dùng khi xin lỗi|Rất khó phát âm|Chỉ dùng với người lớn tuổi|="文脈に委ねられている".
+?|"聞こえはいい" cho thấy thái độ gì?|Không hoàn toàn đồng tình|Khen ngợi hết lời|Không nghe rõ|Vui mừng|=Nghe thì hay, nhưng ngay sau đó tác giả nêu mặt trái.
+?|Tác giả phê phán điều gì?|Lời xin lỗi mơ hồ che giấu trách nhiệm|Việc nhường ghế|Người bán hàng|Cách cúi đầu không đúng|="責任の所在をぼかす隠れみの".
+?|Theo tác giả, lời xin lỗi thật sự cần gì?|Nói rõ lỗi gì, với ai và vì sao|Cúi đầu thật sâu|Bồi thường tiền|Nói nhiều lần|="何を、誰に、なぜ謝るのか".
+# n1@Giáo dục|Trường học không có chuông|Bài báo về một trường bỏ chuông báo giờ.
+N|都内のある公立中学校が、始業と終業を告げるチャイムを廃止して五年になる。|Một trường cấp hai công lập ở Tokyo đã bỏ chuông báo giờ học được năm năm.
+N|導入に当たっては、保護者から「だらしない子が増える」と懸念の声が相次いだ。|Khi áp dụng, phụ huynh liên tục bày tỏ lo ngại "sẽ có thêm nhiều trẻ cẩu thả".
+N|ところが、蓋を開けてみれば、遅刻はむしろ半減した。|Vậy mà kết quả thực tế là số lần đi muộn lại giảm một nửa.
+N|「鳴ったら動く」から「時計を見て動く」へと、生徒の意識が変わったためだと校長は見ている。|Hiệu trưởng cho rằng đó là vì ý thức học sinh đã chuyển từ "chuông reo mới động" sang "nhìn đồng hồ mà động".
+N|もっとも、思わぬ波紋も広がった。|Tuy vậy cũng có những xáo trộn ngoài dự tính.
+N|授業を延長しがちだった教員は、生徒の無言の視線に耐えかねて、時間内に収める工夫を迫られたのである。|Những giáo viên hay dạy lố giờ không chịu nổi ánh nhìn im lặng của học sinh, buộc phải tìm cách gói bài trong giờ.
+N|自律を求められていたのは、子供たちだけではなかったというわけだ。|Hóa ra đối tượng được đòi hỏi tính tự giác không chỉ có bọn trẻ.
+N|他校からの視察は後を絶たないが、校長は「チャイムをなくせば自律が育つと早合点しないでほしい。任せて待つ覚悟が先だ」とくぎを刺す。|Các trường khác không ngừng tới tham quan, nhưng hiệu trưởng nhắc: "Đừng vội kết luận cứ bỏ chuông là có tính tự giác. Trước hết phải sẵn lòng giao phó và chờ đợi."
+?|Kết quả thực tế sau khi bỏ chuông là gì?|Số lần đi muộn giảm một nửa|Học sinh cẩu thả hơn|Giờ học dài hơn|Phụ huynh chuyển trường cho con|="遅刻はむしろ半減した".
+?|Giáo viên chịu ảnh hưởng gì?|Phải dạy gọn trong giờ|Được về sớm|Phải đánh chuông tay|Bị giảm lương|="時間内に収める工夫を迫られた".
+?|"くぎを刺す" ở đây nghĩa là gì?|Nhắc nhở, cảnh báo trước|Đóng đinh|Phản đối gay gắt|Khen ngợi|=Thành ngữ: dặn trước để tránh hiểu lầm.
+?|Theo hiệu trưởng, điều gì quan trọng hơn việc bỏ chuông?|Người lớn dám tin và chờ đợi|Mua đồng hồ mới|Phạt học sinh đi muộn|Phụ huynh giám sát|="任せて待つ覚悟が先だ".
+# n1@Tự nhiên|Rừng không có người chăm|Bài bàn về rừng trồng ở Nhật.
+N|緑に覆われた山を見れば、人は自然が豊かだと感じる。|Nhìn núi phủ xanh, người ta cảm thấy thiên nhiên trù phú.
+N|しかし、日本の森林のおよそ四割は、戦後、木材需要を見込んで一斉に植えられた人工林であり、その多くが手入れされぬまま放置されている。|Nhưng khoảng bốn mươi phần trăm rừng Nhật là rừng trồng đồng loạt sau chiến tranh để đón nhu cầu gỗ, phần nhiều bị bỏ mặc không chăm sóc.
+N|密集した杉は互いに光を奪い合い、地面には日が差さず、下草も育たない。|Tuyết tùng mọc dày tranh nhau ánh sáng, mặt đất không có nắng, cỏ dưới tán cũng không mọc nổi.
+N|根を張る草を失った斜面は、大雨のたびにもろくも崩れる。|Sườn dốc mất lớp cỏ bám rễ, mỗi trận mưa lớn lại sạt lở dễ dàng.
+N|「木を切るな」という善意の声が、皮肉にも森を弱らせてきた面は否めない。|Không thể phủ nhận rằng tiếng nói thiện ý "đừng chặt cây", trớ trêu thay, đã góp phần làm rừng yếu đi.
+N|間伐によって適度に光を入れ、切った木を使い、また植える。その循環を断ち切ったのは、安い輸入材と、山への無関心であった。|Tỉa thưa để ánh sáng lọt vào vừa phải, dùng cây đã chặt, rồi lại trồng. Thứ cắt đứt vòng tuần hoàn ấy là gỗ nhập giá rẻ và sự thờ ơ với núi rừng.
+N|守るとは、触れずにおくことと同義ではない。|Bảo vệ không đồng nghĩa với không đụng tới.
+?|Vấn đề của rừng trồng ở Nhật là gì?|Bị bỏ mặc, không chăm sóc|Bị chặt quá nhiều|Quá ít cây|Có quá nhiều cỏ|="手入れされぬまま放置されている".
+?|Vì sao sườn núi dễ sạt lở?|Thiếu cỏ có rễ giữ đất|Có quá nhiều ánh sáng|Đường xây trên núi|Cây quá thấp|="根を張る草を失った斜面は".
+?|Vì sao tác giả dùng chữ "皮肉にも"?|Ý tốt "đừng chặt cây" lại gây hại cho rừng|Rừng tự nhiên rất đẹp|Gỗ nhập rất tốt|Núi không cần người|=Kết quả trái ngược với mong muốn.
+?|Luận điểm chính là gì?|Bảo vệ rừng cần có sự can thiệp hợp lý|Không nên đụng vào rừng|Nên nhập thêm gỗ|Nên trồng nhiều tuyết tùng hơn|="守るとは、触れずにおくことと同義ではない".
+# n1@Nghệ thuật, thể thao|Chiếc bát vỡ|Bài về nghệ thuật hàn gốm bằng vàng.
+N|割れた器を漆でつなぎ、継ぎ目に金を施す「金継ぎ」という技法がある。|Có một kỹ thuật tên "kintsugi": nối đồ gốm vỡ bằng sơn ta rồi phủ vàng lên đường nối.
+N|普通、修理とは、壊れた事実を限りなく消し去ることを理想とする。|Thông thường, lý tưởng của sửa chữa là xóa sạch hết mức sự thật rằng đồ đã vỡ.
+N|金継ぎはその逆を行く。傷を隠すどころか、最も目立つ色でなぞるのだ。|Kintsugi thì đi ngược lại. Không những không giấu vết thương mà còn tô nó bằng màu nổi bật nhất.
+N|そこには、壊れたこともまた器の歩んできた時間の一部にほかならない、という考えが息づいている。|Ở đó thấm đẫm suy nghĩ rằng việc từng vỡ cũng chính là một phần thời gian mà chiếc bát đã đi qua.
+N|昨今、この技法が「傷ついた自分を受け入れよう」といった自己啓発の比喩としてもてはやされている。|Gần đây, kỹ thuật này được tung hô như một ẩn dụ phát triển bản thân kiểu "hãy đón nhận bản thân đầy thương tích".
+N|励まされる人がいるのは結構なことだが、職人の一人は苦笑する。|Có người được an ủi thì cũng tốt, nhưng một người thợ cười gượng.
+N|「きれいに見えるまでに、漆が乾くのを何か月も待つ。傷は、放っておけば金になるわけじゃないんですよ」|"Để trông đẹp được, phải chờ sơn khô mấy tháng trời. Vết thương đâu phải cứ để đấy là hóa thành vàng."
+?|Kintsugi khác cách sửa thông thường ở điểm nào?|Làm nổi bật vết vỡ thay vì giấu đi|Rẻ hơn|Nhanh hơn|Không dùng keo|="傷を隠すどころか、最も目立つ色でなぞるのだ".
+?|Triết lý đằng sau kỹ thuật này là gì?|Việc từng vỡ là một phần lịch sử của đồ vật|Đồ mới luôn đẹp hơn|Vàng quý hơn gốm|Đồ vỡ nên vứt đi|="壊れたこともまた器の歩んできた時間の一部".
+?|Vì sao người thợ cười gượng?|Người ta quên công sức và thời gian phải bỏ ra|Anh không thích vàng|Khách trả ít tiền|Sơn quá đắt|=Phải chờ nhiều tháng, vết thương không tự hóa vàng.
+?|"もてはやされる" nghĩa là gì?|Được ca tụng rộng rãi|Bị chê trách|Bị lãng quên|Được giữ bí mật|=Được nhiều người khen ngợi, tung hô.
+# n1@Đàm phán|Công văn: xin gia hạn|Thư thương mại xin lùi thời hạn giao hàng.
+N|拝啓、時下ますますご清栄のこととお慶び申し上げます。平素は格別のご高配を賜り、厚く御礼申し上げます。|Kính gửi quý công ty, chúc quý công ty ngày càng phát đạt. Chúng tôi chân thành cảm ơn sự quan tâm đặc biệt bấy lâu.
+N|さて、去る三月五日付でご注文いただいた部品につきまして、納期を四月十日とお約束しておりましたが、二週間の猶予を賜りたく、お願い申し上げる次第です。|Về lô linh kiện quý công ty đặt ngày mùng năm tháng ba, chúng tôi đã hứa giao ngày mười tháng tư, nay kính xin được lùi thêm hai tuần.
+N|仕入れ先の工場が先般の地震で被災し、原材料の調達に支障を来しているためでございます。|Nguyên nhân là nhà máy cung cấp bị thiệt hại trong trận động đất vừa qua, gây trở ngại cho việc mua nguyên liệu.
+N|代替の仕入れ先は既に確保しており、これ以上の遅延が生じることはない見込みです。|Chúng tôi đã tìm được nguồn cung thay thế, dự kiến sẽ không chậm thêm nữa.
+N|なお、お急ぎの分がございましたら、在庫の三百個に限り、直ちに発送いたします。|Ngoài ra, nếu có phần cần gấp, chúng tôi có thể gửi ngay, giới hạn trong ba trăm chiếc tồn kho.
+N|貴社にはご迷惑をおかけし、誠に申し訳なく存じますが、何とぞ事情をご賢察の上、ご容赦くださいますようお願い申し上げます。敬具。|Chúng tôi vô cùng xin lỗi vì gây phiền phức, kính mong quý công ty hiểu cho hoàn cảnh và lượng thứ. Trân trọng.
+?|Mục đích chính của bức thư là gì?|Xin lùi ngày giao hàng|Hủy đơn hàng|Xin giảm giá|Thông báo động đất|="二週間の猶予を賜りたく".
+?|Ngày giao mới dự kiến là khi nào?|24 tháng 4|10 tháng 4|5 tháng 3|19 tháng 3|=10/4 cộng hai tuần là 24/4.
+?|Bên gửi đề xuất gì cho phần cần gấp?|Gửi ngay tối đa 300 chiếc có sẵn|Mua từ hãng khác|Giao miễn phí toàn bộ|Hoàn tiền|="在庫の三百個に限り、直ちに発送いたします".
+?|Vì sao bị chậm?|Nhà máy cung cấp bị động đất|Thiếu nhân công|Đặt nhầm hàng|Tàu bị trễ|="仕入れ先の工場が先般の地震で被災し".
+# n1@Phê bình, bình luận|Xếp hạng mọi thứ|Bình luận về thói quen xem điểm đánh giá.
+N|昼食をとる店一つ選ぶのにも、星の数を確かめずにはいられない。そんな習慣が、いつの間にか身に染みついてしまった。|Chọn một quán ăn trưa thôi cũng không thể không xem số sao. Thói quen ấy tự lúc nào đã ngấm vào người.
+N|確かに、評価サイトのおかげで、ひどい店に当たることは減った。|Đúng là nhờ các trang đánh giá mà ít khi gặp phải quán tệ.
+N|だが同時に、思いがけない一軒に巡り合う機会もまた、めっきり減ったのではあるまいか。|Nhưng đồng thời, cơ hội tình cờ gặp một quán bất ngờ chẳng phải cũng giảm hẳn sao?
+N|点数とは、大勢の好みをならしたものにすぎない。|Điểm số chẳng qua là sở thích của đám đông được san phẳng.
+N|三・八の店は、誰にとっても三・八なのではなく、ある人には五であり、別の人には二であった、その痕跡である。|Quán 3,8 không phải là 3,8 với mọi người, mà là dấu vết của việc nó là 5 với người này và 2 với người kia.
+N|平均を頼りに生きれば、大きく外れることはない。その代わり、自分の「五」がどこにあるのかを、ついに知らずに終わりかねない。|Sống dựa vào trung bình thì không bao giờ trật nhiều. Đổi lại, có thể tới cuối đời cũng không biết "điểm 5" của riêng mình nằm ở đâu.
+N|先日、電波の届かぬ山里で入った食堂の味を、私はいまだに誰にも勧められずにいる。まずかったからではない。点を付けたくないのだ。|Hôm nọ tôi vào một quán ăn ở làng núi không có sóng, tới giờ vẫn chưa giới thiệu cho ai. Không phải vì dở. Mà vì tôi không muốn chấm điểm.
+?|Tác giả thừa nhận lợi ích gì của trang đánh giá?|Ít gặp quán tệ hơn|Giá rẻ hơn|Quán phục vụ nhanh hơn|Gặp nhiều người hơn|="ひどい店に当たることは減った".
+?|Tác giả giải thích điểm 3,8 thế nào?|Là trung bình của những cảm nhận rất khác nhau|Ai cũng thấy tạm được|Là điểm rất cao|Là điểm giả|="ある人には五であり、別の人には二であった".
+?|Mặt trái của việc dựa vào trung bình là gì?|Không tìm ra điều mình thật sự thích|Tốn nhiều tiền|Hay chọn sai|Mất thời gian|="自分の「五」がどこにあるのかを、ついに知らずに終わりかねない".
+?|Vì sao tác giả không giới thiệu quán ở làng núi?|Muốn giữ trải nghiệm đó ngoài điểm số|Quán rất dở|Không nhớ tên quán|Quán đã đóng cửa|="まずかったからではない。点を付けたくないのだ".
+# n1@Công nghệ, phát triển|Lái xe tự động và lỗi của ai|Bài luận về trách nhiệm khi máy gây tai nạn.
+N|自動運転車が普及すれば、交通事故は大幅に減ると見込まれている。事故の九割以上は、人間の不注意や判断の誤りに起因するからだ。|Người ta dự đoán nếu xe tự lái phổ biến, tai nạn giao thông sẽ giảm mạnh. Vì hơn chín mươi phần trăm tai nạn bắt nguồn từ sự bất cẩn hoặc phán đoán sai của con người.
+N|それでも、ゼロにはならない。では、残る事故の責任は誰が負うべきなのか。|Dù vậy cũng không thể về không. Thế thì ai phải chịu trách nhiệm cho những tai nạn còn lại?
+N|所有者か、製造会社か、はたまたプログラムを書いた技術者か。|Chủ xe, hãng sản xuất, hay kỹ sư viết chương trình?
+N|法整備は各国で進みつつあるものの、感情の問題は法律だけでは片付かない。|Tuy các nước đang dần hoàn thiện luật, vấn đề tình cảm không thể giải quyết chỉ bằng luật.
+N|人間の運転手が起こした事故であれば、遺族は怒りをぶつける相手を持つ。|Nếu tai nạn do tài xế là người gây ra, gia đình nạn nhân còn có đối tượng để trút giận.
+N|ところが、百万分の一の確率で起きた計算の結果に向かって、いったい誰が謝り、誰が許せるというのだろう。|Nhưng trước kết quả của một phép tính xảy ra với xác suất một phần triệu, rốt cuộc ai sẽ xin lỗi, và ai có thể tha thứ?
+N|統計の上で救われた大勢の命は、ニュースにはならない。失われた一人の名前だけが報じられる。|Vô số mạng người được cứu trên thống kê thì không lên báo. Chỉ tên của một người đã mất được đưa tin.
+N|技術が社会に受け入れられるか否かは、事故の少なさもさることながら、この不均衡に私たちがどう向き合うかに懸かっている。|Công nghệ có được xã hội chấp nhận hay không, ngoài việc ít tai nạn, còn tùy vào cách ta đối diện với sự mất cân bằng này.
+?|Vì sao xe tự lái được kỳ vọng giảm tai nạn?|Đa số tai nạn do lỗi con người|Xe chạy chậm hơn|Đường được mở rộng|Luật nghiêm hơn|="事故の九割以上は、人間の不注意や判断の誤りに起因する".
+?|"感情の問題は法律だけでは片付かない" ý nói gì?|Gia đình nạn nhân khó nguôi ngoai khi không có ai để trách|Luật quá phức tạp|Tài xế hay nổi nóng|Kỹ sư không có cảm xúc|=Đoạn sau: không ai xin lỗi, không ai để tha thứ.
+?|"この不均衡" chỉ điều gì?|Người được cứu không ai biết, người mất thì được đưa tin|Xe đắt và xe rẻ|Nước giàu và nước nghèo|Tài xế và hành khách|=Câu ngay trước đó.
+?|"もさることながら" gần nghĩa với|はもちろんのこと|とは無関係に|にもかかわらず|を除いて|="Điều đó thì đã đành, nhưng ... cũng".
+# n1@Nội tâm|Nỗi sợ được chọn|Bài tâm lý về việc có quá nhiều lựa chọn.
+N|選択肢が多いほど人は自由になる、と私たちは素朴に信じている。|Ta ngây thơ tin rằng càng nhiều lựa chọn thì con người càng tự do.
+N|だが、進学、就職、結婚と、かつて家や慣習が決めていたことをことごとく自分で選ぶようになった今、若者の口から漏れるのは、解放感よりもむしろ疲労感である。|Nhưng nay, khi học lên, đi làm, kết hôn, mọi điều trước kia do gia đình hay tập tục quyết định đều phải tự chọn, thứ bật ra từ miệng người trẻ lại là mệt mỏi hơn là giải thoát.
+N|選んだ道がうまくいかなければ、責める相手は自分しかいない。|Nếu con đường đã chọn không suôn sẻ, chỉ còn chính mình để trách.
+N|しかも、選ばなかった道は、失敗を知らぬまま、いつまでも輝いて見える。|Hơn nữa, con đường không chọn, vì chưa từng biết thất bại, cứ mãi trông lấp lánh.
+N|だからといって、昔に戻ればよいというものでもない。|Nói vậy không có nghĩa là quay về ngày xưa thì tốt.
+N|求められているのは、正解を選ぶ力ではなく、選んだものを正解に育てていく力なのではないか。|Điều cần có chẳng phải khả năng chọn đáp án đúng, mà là khả năng vun đắp thứ mình đã chọn thành đáp án đúng sao?
+N|そう考えれば、迷った末の選択に、完璧さなど端から要らないのである。|Nghĩ vậy thì lựa chọn sau bao do dự vốn chẳng cần phải hoàn hảo.
+?|Vì sao người trẻ thấy mệt mỏi?|Phải tự chọn mọi thứ và tự chịu trách nhiệm|Có quá ít lựa chọn|Bị gia đình ép buộc|Làm việc quá nhiều|="責める相手は自分しかいない".
+?|Vì sao con đường không chọn trông đẹp hơn?|Vì ta chưa từng nếm thất bại trên con đường đó|Vì nó thật sự tốt hơn|Vì người khác khen|Vì nó dễ hơn|="失敗を知らぬまま、いつまでも輝いて見える".
+?|Theo tác giả, năng lực nào quan trọng?|Biến lựa chọn của mình thành đúng|Chọn đúng ngay từ đầu|Nghe lời cha mẹ|Tránh phải chọn|="選んだものを正解に育てていく力".
+?|"端から" ở câu cuối nghĩa là gì?|Ngay từ đầu|Từ mép bàn|Dần dần|Cuối cùng|=Cách nói nghĩa là "ngay từ đầu, vốn dĩ".
+# n1@Pháp luật|Quyền được sai của trẻ|Bài về bồi thẩm đoàn thiếu niên.
+N|万引きをした十四歳の少年を裁くのは、同じ年頃の少年少女たちである。|Người xét xử cậu bé mười bốn tuổi trộm đồ trong cửa hàng là những thiếu niên cùng lứa.
+N|アメリカの一部の州で行われている「ティーンコート」では、検察官も弁護人も陪審員も、訓練を受けた十代のボランティアが務める。|Ở "Teen Court" tại một số bang của Mỹ, công tố viên, người bào chữa lẫn bồi thẩm đều do tình nguyện viên tuổi teen đã qua đào tạo đảm nhận.
+N|対象となるのは、罪を認めた初犯の軽い事件に限られる。|Chỉ áp dụng cho vụ nhẹ, phạm lần đầu và đã nhận lỗi.
+N|科されるのは罰金や収容ではなく、地域での奉仕活動や謝罪文、そして次の裁判で陪審員を務めることである。|Hình thức xử lý không phải phạt tiền hay giam giữ, mà là lao động công ích, viết thư xin lỗi, và làm bồi thẩm ở phiên tòa sau.
+N|大人の説教には耳を貸さなかった少年が、同世代の「どうして友達に止めてと言えなかったの」という問いに言葉を失う。そんな場面は珍しくないという。|Cậu bé vốn bỏ ngoài tai lời người lớn, lại nghẹn lời trước câu hỏi của bạn cùng lứa "Sao cậu không bảo bạn dừng lại?". Nghe nói cảnh ấy không hiếm.
+N|再犯率が下がるとの報告もあるが、対象者がもともと更生しやすい層だとの指摘もあり、効果の評価は定まっていない。|Có báo cáo nói tỷ lệ tái phạm giảm, nhưng cũng có ý kiến rằng đối tượng vốn là nhóm dễ hoàn lương, nên hiệu quả chưa được kết luận.
+N|ただ、裁かれた側がいつか裁く側の席に座るという仕組みには、罰とは異なる種類の信頼が込められている。|Chỉ là, cơ chế để người từng bị xét xử một ngày nào đó ngồi vào ghế xét xử chứa đựng một kiểu tin tưởng khác hẳn sự trừng phạt.
+?|Vụ nào có thể đưa ra Teen Court?|Vụ nhẹ, phạm lần đầu, đã nhận lỗi|Mọi vụ của trẻ vị thành niên|Vụ nghiêm trọng|Vụ chưa rõ thủ phạm|="罪を認めた初犯の軽い事件に限られる".
+?|Người bị xét xử phải làm gì?|Lao động công ích, viết thư xin lỗi, làm bồi thẩm lần sau|Nộp phạt|Vào trại giam|Chuyển trường|="地域での奉仕活動や謝罪文、そして次の裁判で陪審員を務めること".
+?|Vì sao hiệu quả chưa thể kết luận?|Người tham gia có thể vốn đã dễ hoàn lương|Chưa có báo cáo nào|Tỷ lệ tái phạm tăng|Thiếu tình nguyện viên|="対象者がもともと更生しやすい層だとの指摘".
+?|Tác giả đánh giá cao điều gì?|Sự tin tưởng dành cho người từng phạm lỗi|Hình phạt nặng|Lời dạy của người lớn|Chi phí thấp|="罰とは異なる種類の信頼が込められている".

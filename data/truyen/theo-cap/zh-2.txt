@@ -1,0 +1,47 @@
+# 2@Sáng dậy lúc mấy giờ|Ông chạy bộ mỗi sáng|Vì sao ông vẫn khỏe ở tuổi bảy mươi.
+N|我爷爷今年七十岁了，身体非常好。|Ông tôi năm nay bảy mươi tuổi rồi, sức khỏe rất tốt.
+N|他每天早上五点半起床，然后去公园跑步。|Mỗi sáng năm rưỡi ông dậy, rồi ra công viên chạy bộ.
+N|下雨的时候，他就在家里做运动。|Khi trời mưa, ông tập thể dục trong nhà.
+N|有一天我和他一起跑，十分钟以后我就累了，可是他还在跑。|Có hôm tôi chạy cùng ông, mười phút sau tôi đã mệt, mà ông vẫn chạy.
+N|爷爷笑着说：“别着急，慢慢来，每天都跑就好了。”|Ông cười nói: "Đừng vội, từ từ thôi, ngày nào cũng chạy là được."
+?|Trời mưa thì ông làm gì?|Tập trong nhà|Vẫn chạy ngoài công viên|Ngủ thêm|Xem ti vi|="他就在家里做运动".
+?|Ai mệt trước?|Người cháu|Ông|Cả hai cùng lúc|Không ai mệt|="十分钟以后我就累了，可是他还在跑".
+?|Ông khuyên điều gì?|Tập từ từ nhưng đều mỗi ngày|Chạy thật nhanh|Chỉ chạy khi trời đẹp|Đừng chạy nữa|="慢慢来，每天都跑就好了".
+# 2@Vậy mua cái này đi|Chiếc áo màu đỏ|Hai mẹ con đi mua áo.
+N|昨天妈妈带我去商店买衣服。|Hôm qua mẹ dẫn tôi đi cửa hàng mua quần áo.
+N|我喜欢一件红色的，妈妈觉得白色的更好看。|Tôi thích chiếc màu đỏ, mẹ thấy chiếc màu trắng đẹp hơn.
+N|红色的两百块，白色的一百五十块。|Chiếc đỏ hai trăm tệ, chiếc trắng một trăm năm mươi tệ.
+N|我试了红色的，有点儿小，售货员说没有大的了。|Tôi thử chiếc đỏ, hơi nhỏ, người bán nói không còn cỡ lớn.
+N|所以我们买了白色的。|Vì vậy chúng tôi mua chiếc trắng.
+N|今天同学们都说：“你的新衣服真漂亮！”|Hôm nay các bạn đều nói: "Áo mới của cậu đẹp quá!"
+?|Vì sao không mua chiếc áo đỏ?|Nó hơi nhỏ mà hết cỡ lớn|Mẹ không cho|Nó quá rẻ|Nó bị bẩn|="有点儿小，售货员说没有大的了".
+?|Chiếc áo đã mua giá bao nhiêu?|150 tệ|200 tệ|100 tệ|350 tệ|=Mua chiếc trắng: 一百五十块.
+?|Các bạn nghĩ gì về chiếc áo?|Đẹp|Quá to|Đắt|Cũ|="你的新衣服真漂亮！"
+# 2@Vì sao, cho nên|Vì sao Tiểu Vương đến muộn|Một lý do dễ thương để đi học muộn.
+N|今天小王又来晚了，老师有点儿不高兴。|Hôm nay Tiểu Vương lại tới muộn, cô giáo hơi không vui.
+N|老师问他：“你为什么迟到？起床晚了吗？”|Cô hỏi: "Sao em đi muộn? Dậy muộn à?"
+N|小王说：“不是。因为路上有一只小狗，它找不到家了。”|Tiểu Vương nói: "Không ạ. Vì trên đường có một con chó nhỏ, nó không tìm được nhà."
+N|“我帮它找，找了半个小时。”|"Em giúp nó tìm, tìm mất nửa tiếng."
+N|老师听了，笑了：“那你找到了吗？”|Cô nghe xong bật cười: "Thế em tìm được chưa?"
+N|小王说：“找到了！它的家就在您家旁边。”|Tiểu Vương nói: "Tìm được rồi ạ! Nhà nó ở ngay cạnh nhà cô."
+?|Vì sao Tiểu Vương đi muộn?|Giúp chó con tìm nhà|Dậy muộn|Lỡ xe buýt|Bị ốm|="它找不到家了……我帮它找".
+?|Tìm mất bao lâu?|Nửa tiếng|Một tiếng|Mười phút|Cả buổi sáng|="找了半个小时".
+?|Nhà con chó ở đâu?|Cạnh nhà cô giáo|Trong trường|Cạnh nhà Tiểu Vương|Ở công viên|="它的家就在您家旁边".
+# 2@Nghĩ một chút đã|Món quà cho mẹ|Chọn quà sinh nhật cho mẹ.
+N|下个星期是妈妈的生日，我想送她一个礼物。|Tuần sau là sinh nhật mẹ, tôi muốn tặng mẹ một món quà.
+N|姐姐说买手表，可是手表太贵了，我没有那么多钱。|Chị bảo mua đồng hồ, nhưng đồng hồ đắt quá, tôi không có nhiều tiền thế.
+N|我想了想，决定自己做一个蛋糕。|Tôi nghĩ một chút, quyết định tự làm một chiếc bánh.
+N|第一次做，蛋糕有点儿黑，也不太甜。|Lần đầu làm, bánh hơi đen, cũng không ngọt lắm.
+N|妈妈吃了两块，说：“这是我吃过的最好吃的蛋糕。”|Mẹ ăn hai miếng, nói: "Đây là chiếc bánh ngon nhất mẹ từng ăn."
+?|Vì sao không mua đồng hồ?|Quá đắt|Mẹ có rồi|Không đẹp|Cửa hàng đóng cửa|="手表太贵了".
+?|Chiếc bánh thế nào?|Hơi đen và không ngọt lắm|Rất đẹp|Quá ngọt|Quá to|="有点儿黑，也不太甜".
+?|Vì sao mẹ nói bánh ngon nhất?|Vì con tự tay làm|Vì bánh rất đắt|Vì mẹ đang đói|Vì chị mua|=Mẹ quý tấm lòng của con.
+# 2@Cao hơn, nhanh hơn|Đi tàu hay đi máy bay|So sánh hai cách đi Bắc Kinh.
+N|从这儿去北京，可以坐飞机，也可以坐火车。|Từ đây đi Bắc Kinh, có thể đi máy bay, cũng có thể đi tàu.
+N|飞机比火车快，只要两个小时，但是机场离我家很远。|Máy bay nhanh hơn tàu, chỉ hai tiếng, nhưng sân bay xa nhà tôi.
+N|火车要五个小时，票比飞机便宜一半。|Tàu mất năm tiếng, vé rẻ hơn máy bay một nửa.
+N|坐火车的时候，我可以看书、睡觉，还能看外面的山和水。|Đi tàu tôi có thể đọc sách, ngủ, lại ngắm được núi sông bên ngoài.
+N|所以我更喜欢坐火车。你呢？|Vì vậy tôi thích đi tàu hơn. Còn bạn?
+?|Đi máy bay có điểm gì bất tiện?|Sân bay xa nhà|Rất chậm|Không có vé|Không được đọc sách|="机场离我家很远".
+?|Vé tàu so với vé máy bay thế nào?|Rẻ bằng một nửa|Đắt hơn|Bằng nhau|Rẻ hơn hai tệ|="票比飞机便宜一半".
+?|Vì sao tác giả thích đi tàu?|Được đọc sách, ngủ và ngắm cảnh|Nhanh hơn|Gần sân bay|Có bạn đi cùng|=Câu thứ tư của bài.

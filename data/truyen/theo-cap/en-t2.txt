@@ -1,0 +1,59 @@
+# t2@Thói quen|Grandma's Soup|Món súp ngày Chủ nhật của bà.
+N|Every Sunday, my grandmother makes soup for the whole family.|Chủ nhật nào bà cũng nấu súp cho cả nhà.
+N|She always gets up at five and goes to the market.|Bà luôn dậy lúc năm giờ và đi chợ.
+N|She never writes the recipe down. "It is in my hands," she says.|Bà không bao giờ viết công thức ra giấy. "Nó ở trong tay bà," bà nói.
+N|Last month she was ill, so I tried to cook the soup by myself.|Tháng trước bà ốm, nên tôi thử tự nấu món súp.
+N|There was too much salt, and the meat was still hard.|Quá nhiều muối, mà thịt thì còn dai.
+N|Grandma tasted it slowly and smiled. "Very good. Come next Sunday at five, and I will show you."|Bà nếm chậm rãi rồi mỉm cười. "Ngon lắm. Chủ nhật tới năm giờ con sang đây, bà chỉ cho."
+?|What does Grandma do before cooking?|She goes to the market|She reads a recipe|She calls the family|She tastes the salt|="gets up at five and goes to the market".
+?|What was wrong with the writer's soup?|It was too salty|It was too cold|It had no meat|It was too sweet|="There was too much salt".
+?|Why does Grandma say "Very good"?|She wants to be kind|The soup was perfect|She could not taste it|She was angry|=Súp dở nhưng bà vẫn khen và hẹn dạy lại.
+# t2@So sánh|Which Hotel Is Better?|So sánh hai khách sạn cho chuyến đi.
+N|We are looking for a hotel for our trip in May.|Chúng tôi đang tìm khách sạn cho chuyến đi tháng năm.
+N|The Star Hotel is cheaper, but it is farther from the beach.|Khách sạn Star rẻ hơn, nhưng xa bãi biển hơn.
+N|The Blue Hotel is the most expensive one in town, and its rooms are bigger.|Khách sạn Blue đắt nhất thị trấn, phòng rộng hơn.
+N|Both have free breakfast, but only the Star Hotel allows pets.|Cả hai có bữa sáng miễn phí, nhưng chỉ Star cho mang thú cưng.
+N|My wife likes the Blue Hotel, and my children like the Star.|Vợ tôi thích Blue, các con tôi thích Star.
+N|Our dog cannot stay at home alone, so the decision is easy.|Con chó nhà tôi không ở nhà một mình được, nên quyết định thật dễ.
+?|What is better about the Blue Hotel?|It has larger rooms|It is cheaper|It allows pets|It has free breakfast|="its rooms are bigger".
+?|Which hotel will the family probably choose?|The Star Hotel|The Blue Hotel|Both hotels|A hotel in another town|=Phải mang chó theo, chỉ Star cho mang thú cưng.
+?|What do both hotels offer?|Free breakfast|A swimming pool|Low prices|Big rooms|="Both have free breakfast".
+# t2@Bắt buộc và khả năng|Doctor's Advice|Lời khuyên của bác sĩ cho người hay thức khuya.
+N|Mr. Hill went to the doctor because he always had a headache.|Ông Hill đi khám vì lúc nào cũng đau đầu.
+N|"How many hours do you sleep?" the doctor asked.|"Ông ngủ mấy tiếng?" bác sĩ hỏi.
+N|"About five. I have to answer e-mails at night."|"Khoảng năm tiếng. Tôi phải trả lời e-mail ban đêm."
+N|"You don't have to take any medicine," the doctor said, "but you have to turn off your phone at ten."|"Ông không cần uống thuốc," bác sĩ nói, "nhưng ông phải tắt điện thoại lúc mười giờ."
+N|"What if my boss gets angry?"|"Nếu sếp tôi giận thì sao?"
+N|"He may be angry for one day. But he could lose you for a month if you become really ill."|"Ông ấy có thể giận một ngày. Nhưng ông ấy có thể mất ông cả tháng nếu ông ốm thật."
+?|Why does Mr. Hill have headaches?|He does not sleep enough|He takes too much medicine|His boss is angry|He reads too many books|=Mỗi đêm chỉ ngủ khoảng năm tiếng.
+?|What must Mr. Hill do?|Turn off his phone at ten|Take medicine|Change his job|Send more e-mails|="you have to turn off your phone at ten".
+?|What does the doctor mean at the end?|Rest is better for the boss, too|The boss is ill|Mr. Hill should leave his job|One month is a short time|=Nếu ốm thật, sếp mất người cả tháng.
+# t2@Trải nghiệm|Lost in Rome|Lạc đường ở Rome rồi gặp may.
+N|I have been to Italy only once, but I have never forgotten it.|Tôi mới tới Ý đúng một lần, nhưng chưa bao giờ quên.
+N|On the second day in Rome, I lost my map and my phone had no power.|Ngày thứ hai ở Rome, tôi mất bản đồ và điện thoại hết pin.
+N|I walked for two hours and got more and more nervous.|Tôi đi bộ hai tiếng, càng lúc càng lo.
+N|Then I smelled fresh bread and followed the smell to a tiny shop.|Rồi tôi ngửi thấy mùi bánh mì mới và đi theo mùi tới một tiệm bé xíu.
+N|The baker drew a map for me on a paper bag. He also gave me a warm roll.|Bác thợ bánh vẽ cho tôi bản đồ trên túi giấy. Bác còn cho tôi một ổ bánh nóng.
+N|I have kept that bag for eleven years.|Tôi đã giữ cái túi đó mười một năm.
+?|Why could the writer not use the phone?|The battery was empty|It was stolen|It was in the hotel|It was broken in the rain|="my phone had no power".
+?|How did the writer find the shop?|By its smell|With a map|By asking a policeman|By phone|="followed the smell to a tiny shop".
+?|What did the writer keep?|The paper bag|The bread|The old map|The phone|="I have kept that bag for eleven years."
+# t2@Nếu thì|If It Rains|Kế hoạch dự phòng cho buổi dã ngoại.
+N|Our company picnic is on Friday at Green Lake.|Buổi dã ngoại của công ty là thứ Sáu ở Green Lake.
+N|The bus will leave the office at nine. If you are late, you will have to take the train.|Xe buýt rời văn phòng lúc chín giờ. Nếu tới muộn, bạn phải đi tàu.
+N|Bring a hat and some water, but don't bring food. We have already ordered lunch.|Hãy mang mũ và nước, nhưng đừng mang đồ ăn. Chúng tôi đã đặt bữa trưa rồi.
+N|If it rains, we will meet in the big room on the third floor and play games there.|Nếu trời mưa, chúng ta gặp nhau ở phòng lớn tầng ba và chơi trò chơi ở đó.
+N|Please tell Rosa by Wednesday if you can't come.|Nếu không đi được, hãy báo Rosa trước thứ Tư.
+?|What should people NOT bring?|Food|Water|A hat|Games|="don't bring food".
+?|What will happen if it rains?|The party will be inside|The party will be on Saturday|Everyone will go home|The bus will be late|="we will meet in the big room on the third floor".
+?|Who should talk to Rosa?|People who can't come|People who are late|People who like games|People who order lunch|="tell Rosa by Wednesday if you can't come".
+# t2@Người mà, vật mà|The Man Who Fixes Clocks|Người thợ sửa đồng hồ và chiếc đồng hồ dừng.
+N|There is a shop near my office that sells and repairs old clocks.|Gần văn phòng tôi có một tiệm bán và sửa đồng hồ cũ.
+N|The man who owns it is almost eighty years old.|Người chủ tiệm gần tám mươi tuổi.
+N|One day a woman brought him a watch that had stopped at 4:15.|Một hôm, một phụ nữ mang tới chiếc đồng hồ đã dừng ở 4 giờ 15.
+N|"I can fix it in an hour," he said.|"Một tiếng là tôi sửa xong," ông nói.
+N|She was quiet for a moment. "It was my father's. It stopped on the day he died."|Cô im lặng một lúc. "Đồng hồ của bố tôi. Nó dừng đúng ngày ông mất."
+N|The old man cleaned the glass and gave it back to her. "Then it isn't broken," he said, and he took no money.|Ông cụ lau mặt kính rồi trả lại cô. "Vậy thì nó không hỏng," ông nói, và không lấy tiền.
+?|What does the shop do?|It sells and repairs clocks|It buys gold|It makes glasses|It sells phones|="sells and repairs old clocks".
+?|Why was the watch special to the woman?|It belonged to her father|It was very expensive|It was a wedding gift|She had made it|="It was my father's."
+?|Why did the old man say, "Then it isn't broken"?|He understood why she wanted to keep it that way|He could not repair it|The watch started to work|He wanted to buy it|=Chiếc đồng hồ dừng ở khoảnh khắc cô muốn giữ lại.

@@ -1,0 +1,56 @@
+# n5@Giới thiệu bản thân|Bạn mới trong lớp|Lời tự giới thiệu của Linh.
+N|はじめまして。リンです。ベトナムから来ました。|Rất vui được gặp mọi người. Mình là Linh. Mình đến từ Việt Nam.
+N|二十歳です。大学生です。|Mình hai mươi tuổi. Mình là sinh viên.
+N|日本の音楽が好きです。毎日聞きます。|Mình thích nhạc Nhật. Ngày nào mình cũng nghe.
+N|日本語は少し難しいですが、とても面白いです。|Tiếng Nhật hơi khó, nhưng rất thú vị.
+N|どうぞよろしくお願いします。|Rất mong được mọi người giúp đỡ.
+?|Linh đến từ đâu?|Việt Nam|Nhật Bản|Hàn Quốc|Mỹ|="ベトナムから来ました".
+?|Linh thích gì?|Nhạc Nhật|Món Nhật|Phim Nhật|Thể thao|="日本の音楽が好きです".
+?|Linh thấy tiếng Nhật thế nào?|Hơi khó nhưng thú vị|Rất dễ|Chán|Quá khó|="少し難しいですが、とても面白いです".
+# n5@Ở đâu, bao nhiêu tiền|Mua táo|Mua hoa quả ở cửa hàng nhỏ.
+N|駅の前に小さい店があります。|Trước ga có một cửa hàng nhỏ.
+N|店で果物を売っています。|Cửa hàng bán hoa quả.
+N|りんごは一つ百円です。みかんは五つで二百円です。|Táo một quả một trăm yên. Quýt năm quả hai trăm yên.
+N|私はりんごを三つとみかんを五つ買いました。|Tôi mua ba quả táo và năm quả quýt.
+N|店の人は「ありがとうございます」と言って、もう一つくれました。|Người bán nói "Cảm ơn" rồi cho thêm một quả nữa.
+?|Cửa hàng ở đâu?|Trước ga|Trong ga|Cạnh trường|Trước nhà|="駅の前に小さい店があります".
+?|Tác giả trả bao nhiêu tiền?|Năm trăm yên|Ba trăm yên|Hai trăm yên|Tám trăm yên|=Ba quả táo 300 yên + năm quả quýt 200 yên.
+?|Người bán đã làm gì?|Cho thêm một quả|Giảm giá|Cho túi|Không nói gì|="もう一つくれました".
+# n5@Giờ giấc và một ngày|Một ngày của Yamada|Lịch làm việc của anh Yamada.
+N|山田さんは毎朝六時に起きます。|Anh Yamada mỗi sáng dậy lúc sáu giờ.
+N|七時に家を出て、電車で会社へ行きます。|Bảy giờ ra khỏi nhà, đi tàu tới công ty.
+N|仕事は九時から五時までです。|Công việc từ chín giờ tới năm giờ.
+N|昼ごはんはいつも会社の近くの店で食べます。|Bữa trưa anh luôn ăn ở quán gần công ty.
+N|夜はテレビを見ません。本を読んで、十一時に寝ます。|Buổi tối anh không xem ti vi. Anh đọc sách rồi mười một giờ đi ngủ.
+?|Anh Yamada đi làm bằng gì?|Tàu điện|Xe buýt|Xe đạp|Đi bộ|="電車で会社へ行きます".
+?|Buổi tối anh làm gì?|Đọc sách|Xem ti vi|Nấu ăn|Đi chơi|="本を読んで、十一時に寝ます".
+?|Mỗi ngày anh làm từ mấy giờ?|Chín giờ|Bảy giờ|Năm giờ|Sáu giờ|="仕事は九時から五時までです".
+# n5@Ăn uống, rủ nhau|Cùng đi ăn ramen|Hai người bạn hẹn nhau đi ăn.
+N|昨日、友達のアンさんと昼ごはんを食べました。|Hôm qua tôi ăn trưa với bạn tên An.
+N|「何を食べましょうか」とアンさんが聞きました。|An hỏi: "Mình ăn gì nhỉ?"
+N|私は「ラーメンが食べたいです」と言いました。|Tôi nói: "Tớ muốn ăn ramen."
+N|店には人がたくさんいましたから、三十分待ちました。|Quán đông người nên chúng tôi đợi ba mươi phút.
+N|ラーメンは熱くて、とてもおいしかったです。|Ramen nóng và rất ngon.
+N|アンさんは二杯も食べました。|An ăn tận hai bát.
+?|Vì sao phải đợi?|Quán đông|Quán chưa mở|An tới muộn|Trời mưa|="人がたくさんいましたから".
+?|Ai muốn ăn ramen?|Tác giả|An|Chủ quán|Cả hai không ai|="私は「ラーメンが食べたいです」と言いました".
+?|An ăn mấy bát?|Hai bát|Một bát|Ba bát|Không ăn|="アンさんは二杯も食べました".
+# n5@Xin phép và cấm|Nội quy thư viện|Những điều được và không được làm ở thư viện.
+N|図書館で大きい声で話してはいけません。|Không được nói to trong thư viện.
+N|食べ物を食べてはいけませんが、水は飲んでもいいです。|Không được ăn, nhưng được uống nước.
+N|写真を撮ってもいいですか。いいえ、だめです。|Chụp ảnh được không? Không, không được.
+N|本は一人五冊まで借りることができます。|Mỗi người được mượn tối đa năm quyển.
+N|二週間で返してください。|Hãy trả trong vòng hai tuần.
+N|月曜日は休みです。|Thứ Hai nghỉ.
+?|Ở thư viện được làm gì?|Uống nước|Chụp ảnh|Ăn bánh|Nói to|="水は飲んでもいいです".
+?|Được mượn sách trong bao lâu?|Hai tuần|Năm ngày|Một tuần|Một tháng|="二週間で返してください".
+?|Thư viện nghỉ hôm nào?|Thứ Hai|Chủ nhật|Thứ Bảy|Thứ Sáu|="月曜日は休みです".
+# n5@Đã từng, thay đổi|Mùa đông đầu tiên|Lần đầu nhìn thấy tuyết.
+N|私の国は一年中暑いですから、雪を見たことがありませんでした。|Nước tôi nóng quanh năm nên tôi chưa từng thấy tuyết.
+N|去年の十二月に、日本で初めて雪を見ました。|Tháng mười hai năm ngoái, lần đầu tôi thấy tuyết ở Nhật.
+N|朝、窓を開けると、外が全部白くなっていました。|Buổi sáng mở cửa sổ ra, bên ngoài đã trắng xóa.
+N|とても寒かったですが、一時間ぐらい外で遊びました。|Rất lạnh, nhưng tôi chơi ngoài trời khoảng một tiếng.
+N|次の日、風邪を引きました。でも、楽しかったです。|Hôm sau tôi bị cảm. Nhưng rất vui.
+?|Vì sao trước đó tác giả chưa thấy tuyết?|Nước mình nóng quanh năm|Hay bị cảm|Không ra ngoài|Mới sinh ra|="私の国は一年中暑いですから".
+?|Tác giả thấy tuyết khi nào?|Tháng mười hai năm ngoái|Tháng này|Tháng hai|Hôm qua|="去年の十二月に".
+?|Hôm sau chuyện gì xảy ra?|Tác giả bị cảm|Tuyết tan hết|Tác giả về nước|Trời nóng lên|="次の日、風邪を引きました".

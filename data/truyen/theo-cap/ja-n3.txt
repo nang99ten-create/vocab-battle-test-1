@@ -1,0 +1,90 @@
+# n3@Trong nhà, trong gia đình|Chiếc hộp cơm của mẹ|Hộp cơm ngày nào cũng giống nhau và lý do của nó.
+N|高校生のとき、母が作る弁当はいつも同じだった。|Hồi cấp ba, hộp cơm mẹ làm lúc nào cũng giống nhau.
+N|卵焼きと、魚と、ほうれん草。友達の弁当はカラフルで、私は少し恥ずかしかった。|Trứng cuộn, cá và rau chân vịt. Hộp cơm của bạn bè nhiều màu, tôi hơi ngượng.
+N|ある日、「たまには違うものを入れてよ」と言ってしまった。|Một hôm, tôi lỡ nói: "Thỉnh thoảng mẹ cho món khác vào đi."
+N|母は「ごめんね」と笑っただけだった。|Mẹ chỉ cười: "Xin lỗi con nhé."
+N|大学に入って一人で暮らし始めてから、自分で弁当を作ってみた。|Vào đại học, sống một mình, tôi thử tự làm cơm hộp.
+N|朝五時に起きて、三十分もかかった。しかも、卵焼きは何度やってもうまくできなかった。|Dậy từ năm giờ sáng, mất tận ba mươi phút. Mà trứng cuộn làm mấy lần cũng không ngon.
+N|母は仕事をしながら、それを三年間、一日も休まずに続けていたのだ。|Mẹ vừa đi làm vừa làm việc đó suốt ba năm, không nghỉ ngày nào.
+N|その晩、私は母に電話をかけて、卵焼きの作り方を教えてほしいと頼んだ。|Tối đó, tôi gọi cho mẹ, nhờ mẹ dạy cách làm trứng cuộn.
+?|Hồi cấp ba tác giả nghĩ gì về hộp cơm?|Hơi ngượng vì ngày nào cũng giống nhau|Rất tự hào|Quá nhiều món|Quá mặn|="いつも同じだった……少し恥ずかしかった".
+?|Tác giả hiểu ra điều gì khi tự làm cơm?|Việc mẹ làm suốt ba năm vất vả thế nào|Mua cơm rẻ hơn|Trứng cuộn dễ làm|Dậy sớm rất vui|=Mất nửa tiếng từ năm giờ sáng mà vẫn làm không ngon.
+?|Cuối bài tác giả gọi cho mẹ để làm gì?|Hỏi cách làm trứng cuộn|Xin tiền|Nhờ gửi cơm hộp|Than phiền|="卵焼きの作り方を教えてほしいと頼んだ".
+# n3@Giặt giũ, ăn mặc, dọn dẹp|Quy định đổ rác|Thông báo cho người mới tới ở khu nhà.
+N|さくらマンションにお住まいの皆様へ|Kính gửi quý cư dân chung cư Sakura
+N|四月から、ごみの出し方が変わります。|Từ tháng tư, cách đổ rác sẽ thay đổi.
+N|燃えるごみは、これまでと同じで、火曜日と金曜日です。|Rác đốt được vẫn như trước, vào thứ Ba và thứ Sáu.
+N|プラスチックは水曜日から木曜日に変わりますので、ご注意ください。|Đồ nhựa đổi từ thứ Tư sang thứ Năm, xin lưu ý.
+N|ごみは必ず当日の朝八時までに出してください。前の日の夜に出すと、猫や鳥に袋を破られてしまいます。|Nhất định phải đổ rác trước tám giờ sáng đúng ngày. Nếu đổ từ tối hôm trước, mèo và chim sẽ xé rách túi.
+N|古い家具などの大きいごみは、市役所に電話で申し込む必要があります。一つにつき五百円かかります。|Rác to như đồ gỗ cũ phải gọi điện đăng ký với tòa thị chính. Mỗi món tốn năm trăm yên.
+N|分からないことがあれば、一階の管理人室までお越しください。|Nếu có gì không rõ, xin tới phòng quản lý ở tầng một.
+?|Từ tháng tư, đồ nhựa đổ vào ngày nào?|Thứ Năm|Thứ Tư|Thứ Ba|Thứ Sáu|="プラスチックは水曜日から木曜日に変わります".
+?|Vì sao không được đổ rác từ tối hôm trước?|Mèo và chim xé túi|Gây ồn ào|Bị phạt tiền|Xe rác tới ban đêm|="猫や鳥に袋を破られてしまいます".
+?|Muốn bỏ hai cái ghế cũ thì phải làm gì?|Gọi tòa thị chính và trả một nghìn yên|Để ở cửa vào thứ Ba|Mang tới phòng quản lý|Trả năm trăm yên cho quản lý|=Mỗi món 500 yên, hai món là 1.000 yên.
+# n3@Người thế nào|Người bạn đến muộn|Cậu bạn hay trễ giờ và lý do thật.
+N|田中さんは、約束の時間にいつも十分遅れてくる。|Tanaka hẹn lúc nào cũng tới muộn mười phút.
+N|みんなは「だらしない人だ」と言っていた。私もそう思っていた。|Ai cũng nói "cậu ấy cẩu thả". Tôi cũng nghĩ vậy.
+N|先週、駅の前で偶然田中さんを見かけた。|Tuần trước, tình cờ tôi thấy Tanaka trước ga.
+N|彼は目の不自由なおじいさんの腕を取って、ゆっくり横断歩道を渡っていた。|Cậu ấy đang dìu tay một ông cụ khiếm thị, chậm rãi qua đường.
+N|聞いてみると、そのおじいさんは毎日同じ時間に散歩をするので、会うたびに病院の前まで送っているのだという。|Hỏi ra mới biết, ông cụ ngày nào cũng đi dạo giờ đó, nên lần nào gặp cậu cũng đưa ông tới trước bệnh viện.
+N|「どうして言わなかったの」と聞くと、彼は「言い訳みたいだから」と頭をかいた。|Tôi hỏi "Sao cậu không nói?", cậu gãi đầu: "Vì nghe như viện cớ."
+N|それから私は、人を簡単に決めつけないようにしている。|Từ đó, tôi cố không vội phán xét người khác.
+?|Vì sao Tanaka hay tới muộn?|Cậu ấy giúp một ông cụ qua đường|Cậu ấy dậy muộn|Nhà cậu ấy xa|Cậu ấy quên giờ|="会うたびに病院の前まで送っている".
+?|Vì sao Tanaka không giải thích?|Sợ nghe như viện cớ|Vì giận bạn bè|Vì ông cụ nhờ giữ kín|Vì không ai hỏi giờ|="言い訳みたいだから".
+?|Tác giả rút ra bài học gì?|Không nên vội phán xét người khác|Nên đi sớm mười phút|Nên hỏi đường trước|Nên đi dạo mỗi ngày|="人を簡単に決めつけないようにしている".
+# n3@Phim, nhạc, sách|Hiệu sách không có tên sách|Hiệu sách bán sách bọc kín.
+N|駅の近くに、ちょっと変わった本屋がある。|Gần ga có một hiệu sách hơi lạ.
+N|本は全部茶色い紙で包まれていて、題名も作者も見えない。|Sách đều bọc giấy nâu, không thấy tên sách lẫn tác giả.
+N|その代わりに、紙の上に短い言葉が書いてある。|Thay vào đó, trên giấy có viết vài lời ngắn.
+N|例えば、「眠れない夜に」とか「けんかした後に読む本」などだ。|Ví dụ "Cho đêm mất ngủ" hay "Sách đọc sau khi cãi nhau".
+N|客は、その日の気分に合わせて一冊を選ぶ。|Khách chọn một cuốn hợp với tâm trạng hôm đó.
+N|店長は、「題名や人気だけで選ぶと、いつも同じような本ばかり読むことになります」と話す。|Chủ tiệm nói: "Nếu chỉ chọn theo tên sách hay độ nổi tiếng thì ta sẽ toàn đọc những cuốn na ná nhau."
+N|私が選んだのは「まだ謝っていない人へ」という本だった。|Cuốn tôi chọn là "Gửi người vẫn chưa xin lỗi".
+N|家に帰って読み終わると、私は久しぶりに弟に手紙を書いた。|Về nhà đọc xong, lần đầu sau rất lâu tôi viết thư cho em trai.
+?|Hiệu sách này có gì lạ?|Sách bị bọc, không thấy tên|Chỉ bán sách cũ|Không có người bán|Chỉ mở ban đêm|="題名も作者も見えない".
+?|Khách chọn sách dựa vào đâu?|Tâm trạng của mình hôm đó|Tên tác giả|Giá tiền|Độ dày của sách|="その日の気分に合わせて一冊を選ぶ".
+?|Có thể đoán điều gì về tác giả?|Có chuyện chưa làm lành với em trai|Rất ghét đọc sách|Là chủ hiệu sách|Đang mất ngủ|=Chọn cuốn "Gửi người vẫn chưa xin lỗi" rồi viết thư cho em.
+# n3@Nhờ vả và cảm ơn|E-mail nhờ đổi ca|Hai e-mail về việc đổi ca làm.
+N|件名：来週のシフトについて。山田さん、お疲れ様です。グエンです。|Tiêu đề: Về ca làm tuần sau. Chào chị Yamada, em là Nguyễn.
+N|急なお願いで申し訳ないのですが、来週の土曜日のアルバイトを代わっていただけないでしょうか。|Xin lỗi vì nhờ gấp, chị làm thay em ca thứ Bảy tuần sau được không ạ?
+N|日本語の試験の日が変わってしまったんです。|Ngày thi tiếng Nhật của em bị đổi mất rồi.
+N|その代わり、日曜日の山田さんの仕事は私がします。店長にはもう話してあります。|Đổi lại, ca Chủ nhật của chị em sẽ làm. Em đã nói với quản lý rồi.
+N|件名：Re：来週のシフトについて。グエンさん、メールありがとう。|Tiêu đề: Trả lời: Về ca làm tuần sau. Cảm ơn mail của em.
+N|土曜日は午後なら大丈夫ですが、午前中は子供を病院に連れて行かなければなりません。|Thứ Bảy buổi chiều thì chị làm được, nhưng buổi sáng chị phải đưa con đi bệnh viện.
+N|午前中だけ、鈴木さんに頼んでみてはどうですか。試験、頑張ってね。|Riêng buổi sáng em thử nhờ Suzuki xem sao. Thi tốt nhé.
+?|Vì sao Nguyễn cần đổi ca?|Ngày thi bị đổi|Bị ốm|Về nước|Có hẹn với bạn|="日本語の試験の日が変わってしまった".
+?|Chị Yamada trả lời thế nào?|Chỉ làm thay được buổi chiều|Làm thay cả ngày|Từ chối hẳn|Đổi sang Chủ nhật|="午後なら大丈夫ですが、午前中は……".
+?|Nguyễn cần làm gì tiếp theo?|Nhờ Suzuki làm buổi sáng|Xin nghỉ cả ngày|Báo với quản lý lần đầu|Đưa con đi viện|="午前中だけ、鈴木さんに頼んでみてはどうですか".
+# n3@Mệt mỏi, căng thẳng|Nghỉ bằng cách đi bộ|Vì sao đi bộ giúp nảy ý tưởng.
+N|仕事や勉強で疲れたとき、すぐにスマホを見る人が多い。|Khi mệt vì làm việc, học hành, nhiều người cầm điện thoại lên xem ngay.
+N|しかし、画面を見ている間も、脳は新しい情報を受け取り続けているので、本当は休んでいない。|Nhưng trong lúc nhìn màn hình, não vẫn liên tục nhận thông tin mới, nên thật ra không được nghỉ.
+N|専門家が勧めるのは、短い散歩である。|Điều chuyên gia khuyên là đi dạo ngắn.
+N|アメリカの大学の研究によると、歩いているときは、座っているときに比べて、新しいアイデアが約六割も多く出たそうだ。|Theo nghiên cứu của một đại học Mỹ, khi đi bộ người ta nảy ra ý tưởng mới nhiều hơn khoảng sáu mươi phần trăm so với khi ngồi.
+N|しかも、歩き終わって座った後も、しばらくその効果が続いたという。|Hơn nữa, sau khi đi xong và ngồi xuống, hiệu quả ấy vẫn kéo dài một lúc.
+N|外を歩く時間がなければ、廊下や部屋の中でもかまわない。|Nếu không có thời gian ra ngoài, đi trong hành lang hay trong phòng cũng được.
+N|大切なのは、スマホを机の上に置いていくことだ。|Điều quan trọng là để điện thoại lại trên bàn.
+?|Vì sao xem điện thoại không phải là nghỉ?|Não vẫn phải nhận thông tin mới|Mắt bị mỏi|Tốn thời gian|Pin hết|="脳は新しい情報を受け取り続けている".
+?|Nghiên cứu cho biết điều gì?|Đi bộ giúp nảy nhiều ý tưởng hơn|Ngồi giúp tập trung hơn|Đi bộ làm mệt hơn|Chỉ đi ngoài trời mới tốt|="新しいアイデアが約六割も多く出た".
+?|Theo tác giả, khi đi bộ nên làm gì?|Để điện thoại lại|Nghe nhạc|Đi thật nhanh|Đi cùng bạn|="スマホを机の上に置いていくことだ".
+# n3@Công ty và tiền nong|Cửa hàng không người bán|Quầy rau tự trả tiền ở làng quê.
+N|田舎の道を歩いていると、人のいない小さな店を見つけることがある。|Đi trên đường quê, có khi ta bắt gặp một cửa hàng nhỏ không có người.
+N|台の上に野菜が並んでいて、横に「一袋百円」と書かれた箱が置いてある。|Trên bệ bày rau, bên cạnh có cái hộp ghi "một túi một trăm yên".
+N|客は箱にお金を入れて、好きな野菜を持って帰る。|Khách bỏ tiền vào hộp rồi mang rau mình thích về.
+N|初めて見た外国人は、「お金を払わない人はいないのか」と驚く。|Người nước ngoài lần đầu thấy đều ngạc nhiên: "Không có ai quỵt tiền sao?"
+N|農家の人に聞くと、たまに足りない日もあるが、反対に多く入っている日もあるそうだ。|Hỏi người nông dân thì nghe nói đôi khi có hôm thiếu, nhưng ngược lại cũng có hôm dư.
+N|「店の人を雇えば、一日に何千円もかかる。それに比べれば、信じるほうがずっと安いよ」と笑っていた。|Ông cười: "Thuê người bán thì mỗi ngày tốn mấy nghìn yên. So với thế thì tin nhau rẻ hơn nhiều."
+N|最近は、カメラを付ける店も増えたらしい。便利だが、少し寂しい気もする。|Gần đây nghe nói nhiều nơi gắn camera hơn. Tiện thật, nhưng cũng thấy hơi buồn.
+?|Khách trả tiền bằng cách nào?|Bỏ tiền vào hộp|Trả cho người bán|Chuyển khoản|Trả sau|="箱にお金を入れて".
+?|Vì sao người nông dân không thuê người bán?|Tốn hơn nhiều so với tin khách|Không tìm được người|Khách không thích|Rau quá ít|="信じるほうがずっと安いよ".
+?|Tác giả cảm thấy thế nào về camera?|Tiện nhưng hơi buồn|Rất tức giận|Hoàn toàn ủng hộ|Không quan tâm|="便利だが、少し寂しい気もする".
+# n3@Tin tức|Trường học sắp đóng cửa|Tin về một ngôi trường chỉ còn bốn học sinh.
+N|山の中にある川上小学校が、来年の三月で閉校することになった。|Trường tiểu học Kawakami trong núi sẽ đóng cửa vào tháng ba năm sau.
+N|百二十年の歴史がある学校だが、今の児童は四人だけである。|Trường có lịch sử một trăm hai mươi năm, nhưng giờ chỉ còn bốn học sinh.
+N|町は、建物を壊さずに、宿泊施設として利用する計画を発表した。|Thị trấn công bố kế hoạch không phá mà dùng tòa nhà làm nơi lưu trú.
+N|教室は客室に、給食室はレストランに変わる予定だ。|Phòng học sẽ thành phòng khách, bếp ăn thành nhà hàng.
+N|卒業生の一人は、「なくなるのは残念だが、また黒板に字を書けるなら泊まりに行きたい」と話した。|Một cựu học sinh nói: "Trường mất đi thì tiếc, nhưng nếu lại được viết lên bảng đen thì tôi muốn tới ở."
+N|一方で、バスが一日に三本しかないため、客が来るかどうか心配する声もある。|Mặt khác, vì mỗi ngày chỉ có ba chuyến xe buýt, cũng có ý kiến lo không biết có khách tới không.
+N|町は来月、住民から意見を聞く会を開く。|Tháng sau thị trấn sẽ mở buổi lắng nghe ý kiến người dân.
+?|Sau khi đóng cửa, tòa nhà sẽ dùng làm gì?|Nơi lưu trú|Bảo tàng|Bãi đỗ xe|Tòa thị chính|="宿泊施設として利用する計画".
+?|Có người lo điều gì?|Giao thông bất tiện nên ít khách|Giá quá đắt|Tòa nhà quá cũ|Thiếu giáo viên|="バスが一日に三本しかないため".
+?|Tháng sau có việc gì?|Buổi nghe ý kiến người dân|Lễ tốt nghiệp|Khai trương nhà hàng|Phá tòa nhà|="住民から意見を聞く会を開く".

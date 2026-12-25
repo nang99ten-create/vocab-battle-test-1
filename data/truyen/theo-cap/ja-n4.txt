@@ -1,0 +1,51 @@
+# n4@Lỡ mất rồi|Quên ô trên tàu|Chiếc ô bị quên và người nhặt được.
+N|昨日、電車の中に傘を忘れてしまいました。|Hôm qua tôi lỡ để quên ô trên tàu.
+N|母にもらった大切な傘だったので、すぐに駅員さんに話しました。|Vì là chiếc ô quý mẹ tặng nên tôi nói ngay với nhân viên ga.
+N|「どんな傘ですか」と聞かれて、「青くて、花の絵があります」と答えました。|Được hỏi "Ô thế nào?", tôi đáp "Màu xanh, có hình hoa".
+N|駅員さんは次の駅に電話をかけてくれました。|Nhân viên ga gọi điện tới ga tiếp theo giúp tôi.
+N|一時間後、傘は見つかりました。|Một tiếng sau thì tìm thấy ô.
+N|傘には小さい紙がついていて、「きれいな傘ですね。雨が降る前に見つかりますように」と書いてありました。|Trên ô có gắn mẩu giấy nhỏ viết: "Chiếc ô đẹp quá. Mong bạn tìm thấy trước khi trời mưa."
+?|Vì sao chiếc ô quan trọng?|Mẹ tặng|Rất đắt|Mới mua|Mượn của bạn|="母にもらった大切な傘だった".
+?|Nhân viên ga đã làm gì?|Gọi điện tới ga tiếp theo|Cho mượn ô khác|Đi tìm trên tàu|Bảo đợi tới mai|="次の駅に電話をかけてくれました".
+?|Mẩu giấy cho thấy điều gì?|Người nhặt được rất tử tế|Chủ ô viết tên|Trời sắp mưa|Ô bị hỏng|=Người nhặt chúc chủ ô sớm tìm thấy.
+# n4@Dự định|Kế hoạch năm sau|Dự định của một thực tập sinh.
+N|私は来年の三月に専門学校を卒業します。|Tháng ba năm sau tôi tốt nghiệp trường nghề.
+N|卒業したら、国へ帰って、父の店を手伝うつもりでした。|Tôi từng định tốt nghiệp xong sẽ về nước phụ cửa hàng của bố.
+N|でも、先月アルバイトの店長に「うちで働かないか」と言われました。|Nhưng tháng trước quản lý chỗ làm thêm hỏi tôi: "Em làm ở đây luôn không?"
+N|父に電話で相談すると、「自分で決めなさい。店は大丈夫だから」と言ってくれました。|Tôi gọi điện hỏi ý bố, bố nói: "Con tự quyết đi. Cửa hàng không sao đâu."
+N|それで、もう二年日本で働くことにしました。|Vì vậy tôi quyết định làm ở Nhật thêm hai năm nữa.
+N|料理の作り方を覚えて、いつか父の店で出したいと思っています。|Tôi muốn học cách nấu, rồi một ngày nào đó bán ở cửa hàng của bố.
+?|Lúc đầu tác giả định làm gì sau tốt nghiệp?|Về nước giúp bố|Học lên đại học|Mở cửa hàng ở Nhật|Đi du lịch|="国へ帰って、父の店を手伝うつもりでした".
+?|Bố nói gì?|Con hãy tự quyết định|Con phải về ngay|Bố cần con giúp|Đừng làm ở đó|="自分で決めなさい".
+?|Tác giả quyết định thế nào?|Làm ở Nhật thêm hai năm|Về nước tháng ba|Nghỉ làm thêm|Học thêm hai năm|="もう二年日本で働くことにしました".
+# n4@Mệnh lệnh, biển báo|Biển báo khó hiểu|Lần nhầm biển báo khi mới tới Nhật.
+N|日本へ来たばかりのころ、漢字があまり読めませんでした。|Hồi mới tới Nhật, tôi không đọc được nhiều chữ Hán.
+N|ある日、公園で、赤い字が書いてある紙を見ました。|Một hôm ở công viên, tôi thấy tờ giấy có chữ đỏ.
+N|意味が分からなかったので、そのままベンチに座りました。|Không hiểu nghĩa nên tôi cứ thế ngồi xuống ghế.
+N|すると、おばあさんが「あっ」と大きな声を出しました。|Thế là một bà cụ kêu to "Á".
+N|紙には「ペンキぬりたて。座るな」と書いてあったのです。|Hóa ra trên giấy viết "Sơn còn ướt. Đừng ngồi".
+N|ズボンは白くなってしまいましたが、「座るな」の意味は一生忘れないと思います。|Quần tôi thành trắng mất, nhưng chắc cả đời tôi không quên nghĩa của "đừng ngồi".
+?|Vì sao tác giả ngồi xuống ghế?|Không hiểu chữ trên giấy|Quá mệt|Bà cụ mời ngồi|Trời mưa|="意味が分からなかったので".
+?|Trên giấy viết gì?|Sơn còn ướt, đừng ngồi|Cấm vào công viên|Cấm hút thuốc|Ghế hỏng|="ペンキぬりたて。座るな".
+?|Quần của tác giả bị sao?|Dính sơn trắng|Bị rách|Bị ướt mưa|Bị mất|="ズボンは白くなってしまいました".
+# n4@Bị, được|Con chó ăn mất giày|Chuyện bị chó cắn mất giày.
+N|先週、友達の犬を三日間預かりました。|Tuần trước tôi trông giúp con chó của bạn ba ngày.
+N|最初の日、新しい靴をかまれました。|Ngày đầu, tôi bị nó cắn đôi giày mới.
+N|次の日は、朝四時に起こされて、散歩に連れて行かされました。|Hôm sau, bốn giờ sáng tôi bị nó đánh thức, phải dắt đi dạo.
+N|「もう二度と預からない」と思いました。|Tôi nghĩ "Không bao giờ trông nữa".
+N|ところが、三日目に友達が迎えに来ると、犬は私の足のそばから離れませんでした。|Vậy mà ngày thứ ba, khi bạn tới đón, con chó không chịu rời chân tôi.
+N|今日、友達に「来月もお願いできる？」と聞かれて、「いいよ」と答えてしまいました。|Hôm nay bạn hỏi "Tháng sau lại nhờ được không?", tôi lỡ trả lời "Được chứ".
+?|Ngày đầu chuyện gì xảy ra?|Giày mới bị cắn|Chó bị ốm|Chó bỏ chạy|Bạn không tới|="新しい靴をかまれました".
+?|Vì sao tác giả đổi ý?|Con chó quấn quýt mình|Bạn trả tiền|Được tặng giày mới|Thích dậy sớm|="犬は私の足のそばから離れませんでした".
+?|Tháng sau tác giả sẽ làm gì?|Lại trông chó|Mua một con chó|Từ chối bạn|Chuyển nhà|="「いいよ」と答えてしまいました".
+# n4@Trông có vẻ, bắt đầu thay đổi|Cái cây sắp chết|Chăm một cái cây tưởng đã chết.
+N|会社の入り口に、小さい木が置いてあります。|Ở lối vào công ty có đặt một cái cây nhỏ.
+N|冬の間に葉が全部落ちて、もう死んでいるように見えました。|Trong mùa đông lá rụng hết, trông như đã chết.
+N|みんなが「捨てよう」と言いましたが、田中さんは「もう少し待ってください」と頼みました。|Ai cũng bảo "vứt đi", nhưng chị Tanaka xin "đợi thêm chút nữa".
+N|田中さんは毎朝早く来て、少しずつ水をやりました。|Sáng nào chị Tanaka cũng tới sớm, tưới từng chút nước.
+N|四月になると、枝に小さい緑の点が出てきました。|Tới tháng tư, trên cành nhú lên những chấm xanh nhỏ.
+N|今では葉が増えて、とても元気そうです。|Giờ lá đã nhiều lên, trông rất khỏe.
+N|それを見ると、私も何かを始めたくなります。|Nhìn nó, tôi cũng muốn bắt đầu làm điều gì đó.
+?|Vì sao mọi người muốn vứt cây?|Trông như đã chết|Quá to|Có sâu|Cây bị gãy|="もう死んでいるように見えました".
+?|Chị Tanaka làm gì?|Mỗi sáng tưới một ít nước|Mua cây mới|Mang cây về nhà|Cắt cành|="毎朝早く来て、少しずつ水をやりました".
+?|Bây giờ cây thế nào?|Nhiều lá và khỏe|Đã chết|Vẫn trụi lá|Đã bị vứt|="葉が増えて、とても元気そうです".

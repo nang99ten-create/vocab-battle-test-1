@@ -1,0 +1,43 @@
+# 3@Mấy giờ anh ấy về|Chìa khóa quên trong nhà|Bị khóa ngoài cửa rồi quen được hàng xóm.
+N|昨天下班回家，我站在门口找了很久，才发现钥匙忘在办公室了。|Hôm qua đi làm về, tôi đứng ở cửa tìm mãi mới phát hiện quên chìa khóa ở văn phòng.
+N|我给丈夫打电话，他说九点才能回来。|Tôi gọi cho chồng, anh bảo chín giờ mới về được.
+N|外面很冷，我只好坐在楼梯上等。|Bên ngoài rất lạnh, tôi đành ngồi ở cầu thang đợi.
+N|这时候，对面的门开了，邻居奶奶请我进去喝热茶。|Lúc này cửa đối diện mở, bà hàng xóm mời tôi vào uống trà nóng.
+N|我们住在这儿三年了，可是从来没说过话。|Chúng tôi ở đây ba năm rồi, nhưng chưa từng nói chuyện.
+N|那天晚上我们聊得特别高兴。|Tối đó chúng tôi trò chuyện vui lắm.
+N|现在，每个周末我都会去看看她。|Bây giờ cuối tuần nào tôi cũng sang thăm bà.
+?|Chìa khóa ở đâu?|Ở văn phòng|Trong túi|Ở nhà bà hàng xóm|Chồng cầm|="钥匙忘在办公室了".
+?|Trước hôm đó, hai người hàng xóm thế nào?|Chưa từng nói chuyện|Rất thân|Hay cãi nhau|Mới dọn tới|="从来没说过话".
+?|Chuyện gì thay đổi sau hôm đó?|Cuối tuần nào tác giả cũng thăm bà|Tác giả chuyển nhà|Chồng về sớm hơn|Bà dọn đi|="每个周末我都会去看看她".
+# 3@Dạo này béo lên rồi|Kế hoạch giảm cân|Kế hoạch giảm cân thất bại một cách vui vẻ.
+N|最近我胖了五公斤，去年的裤子都穿不上了。|Gần đây tôi béo lên năm cân, quần năm ngoái không mặc nổi nữa.
+N|我决定从星期一开始不吃晚饭，每天走一万步。|Tôi quyết định từ thứ Hai không ăn tối, mỗi ngày đi một vạn bước.
+N|星期一我做到了，星期二也还可以。|Thứ Hai tôi làm được, thứ Ba cũng tạm ổn.
+N|星期三，同事过生日，大家一起吃了蛋糕。|Thứ Tư, đồng nghiệp sinh nhật, mọi người cùng ăn bánh kem.
+N|星期四下大雨，我没有出门。|Thứ Năm mưa to, tôi không ra ngoài.
+N|星期五我很饿，一个人吃了两碗面条。|Thứ Sáu tôi đói quá, một mình ăn hai bát mì.
+N|朋友笑我：“你不用换计划，换一条大一点儿的裤子吧！”|Bạn trêu tôi: "Cậu không cần đổi kế hoạch, đổi cái quần to hơn đi!"
+?|Vì sao tác giả muốn giảm cân?|Quần cũ mặc không vừa|Bác sĩ bảo vậy|Sắp thi chạy|Muốn mua quần mới|="去年的裤子都穿不上了".
+?|Kế hoạch bị phá từ hôm nào?|Thứ Tư|Thứ Hai|Thứ Ba|Thứ Sáu|=Thứ Hai, thứ Ba vẫn làm được, thứ Tư ăn bánh.
+?|Lời người bạn là gì?|Một câu nói đùa|Lời phê bình nghiêm túc|Lời xin lỗi|Lời mời ăn cơm|=Bạn trêu: đổi quần to hơn đi.
+# 3@Đừng quên mang ví|Chiếc ví trên taxi|Người tài xế trả lại ví.
+N|上个月我坐出租车去机场，下车的时候太着急，把钱包忘在车上了。|Tháng trước tôi đi taxi ra sân bay, lúc xuống xe vội quá, để quên ví trên xe.
+N|钱包里有护照、银行卡和一张全家的照片。|Trong ví có hộ chiếu, thẻ ngân hàng và một tấm ảnh cả nhà.
+N|没有护照，我就不能上飞机。|Không có hộ chiếu thì tôi không lên máy bay được.
+N|我正着急的时候，听见有人在叫我的名字。|Đang lo thì tôi nghe có người gọi tên mình.
+N|是那位司机！他看了护照上的名字，跑进来找我。|Là bác tài ấy! Bác xem tên trên hộ chiếu rồi chạy vào tìm tôi.
+N|我想给他一些钱，他不要，只说：“快去吧，别让家里人等你。”|Tôi muốn biếu bác ít tiền, bác không nhận, chỉ nói: "Đi nhanh đi, đừng để người nhà đợi."
+?|Vì sao tác giả lo nhất?|Không có hộ chiếu thì không bay được|Mất nhiều tiền|Mất ảnh|Trễ taxi|="没有护照，我就不能上飞机".
+?|Làm sao bác tài biết tên tác giả?|Xem hộ chiếu|Hỏi sân bay|Hai người quen nhau|Xem điện thoại|="他看了护照上的名字".
+?|Bác tài nhận gì để trả ơn?|Không nhận gì|Một ít tiền|Tấm ảnh|Một bữa ăn|="我想给他一些钱，他不要".
+# 3@Ai cũng khen|Bức tranh của con gái|Con gái vẽ cả nhà nhưng thiếu một người.
+N|女儿在学校画了一张画，老师说画得非常好。|Con gái vẽ một bức tranh ở trường, cô giáo khen vẽ rất đẹp.
+N|画上有妈妈、爷爷、奶奶，还有我们家的小狗。|Trong tranh có mẹ, ông, bà, và cả con chó nhỏ nhà tôi.
+N|我看了半天，问她：“爸爸在哪儿？”|Tôi nhìn mãi rồi hỏi: "Bố ở đâu?"
+N|女儿想了想，说：“爸爸在公司加班呢。”|Con gái nghĩ rồi nói: "Bố đang tăng ca ở công ty ạ."
+N|我听了，心里很难过。|Nghe vậy, lòng tôi rất buồn.
+N|从那天起，我每天六点以前一定回家。|Từ hôm đó, ngày nào tôi cũng nhất định về nhà trước sáu giờ.
+N|上个星期，她又画了一张。这一次，我站在最中间。|Tuần trước, con lại vẽ một bức. Lần này, tôi đứng ở chính giữa.
+?|Trong bức tranh đầu thiếu ai?|Bố|Mẹ|Con chó|Bà|="爸爸在哪儿？"
+?|Vì sao tác giả buồn?|Nhận ra mình ít ở nhà với con|Tranh không đẹp|Cô giáo chê con|Con chó bị ốm|="爸爸在公司加班呢".
+?|Bức tranh thứ hai cho thấy điều gì?|Bố đã dành thời gian cho con|Con vẽ đẹp hơn|Nhà có thêm người|Bố đổi công ty|=Bố đứng ở chính giữa bức tranh.

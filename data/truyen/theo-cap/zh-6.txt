@@ -1,0 +1,127 @@
+# 6@Tấm gương|Người gác đèn biển|Người gác hải đăng ghi nhật ký suốt bốn mươi năm.
+N|海岛上的灯塔早已改为自动控制，按理说不再需要守塔人。|Hải đăng trên đảo từ lâu đã chuyển sang tự động, lẽ ra không cần người gác nữa.
+N|然而老周执意留了下来，每天傍晚依旧爬上一百四十七级台阶，检查灯是否亮起。|Thế nhưng lão Chu nhất quyết ở lại, chiều nào cũng vẫn leo một trăm bốn mươi bảy bậc, kiểm tra đèn có sáng không.
+N|有记者问他，明知机器不会出错，何必多此一举。|Có phóng viên hỏi ông, biết rõ máy móc không sai, cần gì phải làm việc thừa.
+N|他翻开一本泛黄的日志，指着其中一行：某年某月某日，台风，线路中断，手摇发电六小时，过往船只十一艘，平安。|Ông mở cuốn nhật ký đã ố vàng, chỉ vào một dòng: ngày tháng năm nọ, bão, đứt đường dây, quay tay phát điện sáu tiếng, mười một con tàu qua lại, bình an.
+N|“机器坏一次，对统计数字来说微不足道，”他说，“对船上的人来说，就是全部。”|"Máy hỏng một lần, với con số thống kê thì chẳng đáng gì," ông nói, "nhưng với người trên tàu, đó là tất cả."
+N|四十年来，这样的记录在日志里只出现过两次。|Bốn mươi năm qua, ghi chép như vậy chỉ xuất hiện hai lần trong nhật ký.
+N|也就是说，他用一万多个平静的夜晚，换取了那两个夜晚的万无一失。|Nghĩa là, ông đã dùng hơn một vạn đêm bình lặng để đổi lấy sự tuyệt đối an toàn của hai đêm ấy.
+N|临别时，记者问他是否觉得孤独。他望着海面，淡淡地说：“每一盏经过的船灯，都算是跟我打过招呼了。”|Lúc chia tay, phóng viên hỏi ông có thấy cô đơn không. Ông nhìn mặt biển, thản nhiên: "Mỗi ngọn đèn tàu đi qua, coi như đã chào tôi rồi."
+?|Vì sao về lý thuyết không cần người gác nữa?|Hải đăng đã tự động hóa|Tàu không đi qua đảo|Hải đăng sắp bị dỡ|Không ai chịu làm|="早已改为自动控制".
+?|Dòng nhật ký ông chỉ cho phóng viên chứng minh điều gì?|Người gác vẫn cần thiết khi máy hỏng|Ông viết chữ đẹp|Bão thường xuyên xảy ra|Tàu thuyền ngày càng ít|=Đêm bão đứt điện, ông quay tay phát điện suốt sáu tiếng.
+?|Câu "机器坏一次……就是全部" có ý gì?|Xác suất nhỏ nhưng hậu quả với người gặp nạn là tuyệt đối|Máy móc hay hỏng|Thống kê luôn sai|Thủy thủ không tin máy|=Với thống kê không đáng kể, với người trên tàu là cả mạng sống.
+?|Ông cảm thấy thế nào về cuộc sống trên đảo?|Bình thản, không thấy cô đơn|Hối hận|Chán nản|Muốn về đất liền|=Mỗi ngọn đèn tàu đi qua coi như một lời chào.
+# 6@Làm kinh tế|Giá của sự miễn phí|Bài bình luận: ứng dụng miễn phí lấy gì của bạn.
+N|当一款软件宣称永久免费时，我们不妨先问一句：它靠什么生存？|Khi một phần mềm tuyên bố miễn phí vĩnh viễn, ta nên hỏi trước: nó sống bằng gì?
+N|答案往往隐藏在冗长的用户协议里，而据统计，真正读完协议的人不足百分之三。|Câu trả lời thường giấu trong bản thỏa thuận người dùng dài dòng, mà theo thống kê, người thật sự đọc hết chưa tới ba phần trăm.
+N|用户付出的并非金钱，而是注意力与个人信息。|Thứ người dùng bỏ ra không phải tiền, mà là sự chú ý và thông tin cá nhân.
+N|前者被切割成一个个广告位，后者则被反复分析，用来预测我们下一步会买什么。|Cái trước bị cắt thành từng ô quảng cáo, cái sau bị phân tích đi phân tích lại để đoán xem ta sẽ mua gì tiếp.
+N|平心而论，这种交换未必不公平，许多人心甘情愿以此换取便利。|Công bằng mà nói, sự trao đổi này chưa chắc bất công, nhiều người cam lòng đổi lấy tiện lợi.
+N|问题在于，交换的前提是双方都清楚自己付出了什么。|Vấn đề là, điều kiện của trao đổi là hai bên đều biết rõ mình bỏ ra cái gì.
+N|如果一方始终蒙在鼓里，那么所谓“免费”，不过是把价签贴在了看不见的地方。|Nếu một bên cứ bị giấu, thì cái gọi là "miễn phí" chẳng qua là dán nhãn giá ở chỗ không nhìn thấy.
+N|因此，与其呼吁人们拒绝免费，不如要求企业用一页纸、一种小学生也能看懂的语言，把代价说清楚。|Vì vậy, thay vì kêu gọi mọi người từ chối đồ miễn phí, chi bằng yêu cầu doanh nghiệp nói rõ cái giá trong một trang giấy, bằng thứ ngôn ngữ học sinh tiểu học cũng hiểu.
+?|Theo bài, người dùng trả giá bằng gì?|Sự chú ý và thông tin cá nhân|Phí hằng tháng|Thời gian cài đặt|Công sức viết đánh giá|="而是注意力与个人信息".
+?|Tác giả cho rằng vấn đề cốt lõi là gì?|Người dùng không biết mình đang trả giá gì|Quảng cáo quá nhiều|Phần mềm kém chất lượng|Giá quá cao|="交换的前提是双方都清楚自己付出了什么".
+?|"蒙在鼓里" trong bài nghĩa là gì?|Bị giấu, không biết gì|Bị ồn ào quấy rầy|Rất vui vẻ|Bị ép buộc|=Thành ngữ chỉ người không hay biết sự thật.
+?|Tác giả đề nghị điều gì?|Doanh nghiệp phải giải thích cái giá thật dễ hiểu|Cấm phần mềm miễn phí|Mọi người trả tiền cho phần mềm|Học sinh tiểu học kiểm tra hợp đồng|=Câu cuối: một trang giấy, lời lẽ học sinh tiểu học cũng hiểu.
+# 6@Nghệ thuật nói chuyện|Lời nói dối trắng|Bài bàn về lời nói dối có thiện ý.
+N|外婆晚年记性很差，常常问起早已过世的外公去了哪里。|Bà ngoại lúc tuổi già trí nhớ rất kém, hay hỏi ông ngoại đã mất từ lâu đi đâu rồi.
+N|起初，母亲总是如实相告，结果外婆每一次都像第一次听到噩耗那样痛哭。|Ban đầu mẹ luôn nói thật, kết quả lần nào bà cũng khóc nức nở như lần đầu nghe tin dữ.
+N|后来母亲改口说：“他去买菜了，待会儿就回来。”外婆便安心地坐到窗边，等着等着就睡着了。|Về sau mẹ đổi lời: "Ông đi chợ rồi, lát nữa về." Bà liền yên tâm ngồi bên cửa sổ, chờ một lúc thì ngủ thiếp đi.
+N|舅舅为此大为不满，认为欺骗病人有违良心。|Cậu rất không hài lòng, cho rằng lừa người bệnh là trái lương tâm.
+N|母亲反问道：“真相若只能带来伤害，而她转眼又会忘记，那么这份诚实究竟是为了她，还是为了我们自己？”|Mẹ hỏi lại: "Nếu sự thật chỉ mang tới tổn thương, mà thoáng cái bà lại quên, thì sự trung thực ấy rốt cuộc là vì bà, hay vì chính chúng ta?"
+N|舅舅无言以对。|Cậu không đáp lại được.
+N|我至今无法断定谁对谁错，只记得最后那个秋天，外婆指着门口，笑着说：“你听，他回来了。”|Tới giờ tôi vẫn không thể phán ai đúng ai sai, chỉ nhớ mùa thu cuối cùng ấy, bà chỉ ra cửa, cười nói: "Nghe kìa, ông ấy về rồi."
+N|屋里很静，母亲应了一声：“嗯，回来了。”|Trong nhà rất yên, mẹ đáp khẽ: "Vâng, về rồi ạ."
+?|Vì sao mẹ không nói thật nữa?|Mỗi lần nghe sự thật bà lại đau như lần đầu|Bà không tin lời mẹ|Cậu yêu cầu như vậy|Bác sĩ cấm|="每一次都像第一次听到噩耗那样痛哭".
+?|Cậu phản đối vì lý do gì?|Cho rằng nói dối người bệnh là trái lương tâm|Muốn đưa bà đi viện|Sợ bà đi lạc|Ghen với mẹ|="欺骗病人有违良心".
+?|Câu hỏi của mẹ muốn nói gì?|Sự trung thực đôi khi chỉ để người nói nhẹ lòng|Bà không quan trọng|Sự thật luôn tốt nhất|Cậu nên tự chăm bà|=Trung thực ấy là vì bà hay vì chính chúng ta?
+?|Thái độ của tác giả về việc này là gì?|Không kết luận ai đúng ai sai|Hoàn toàn đồng ý với cậu|Trách mẹ|Cho rằng không quan trọng|="我至今无法断定谁对谁错".
+# 6@Khám phá khoa học|Giấc ngủ của cá heo|Bài khoa học về cách cá heo ngủ.
+N|人一旦睡熟，便对外界几乎毫无察觉；倘若海豚也如此，它早就淹死了。|Người ta hễ ngủ say thì gần như không hay biết gì bên ngoài; nếu cá heo cũng thế, nó đã chết đuối từ lâu.
+N|海豚用肺呼吸，每隔几分钟必须浮出水面换气，而换气是一种有意识的动作。|Cá heo thở bằng phổi, cứ vài phút phải nổi lên lấy hơi, mà lấy hơi là một động tác có ý thức.
+N|为了解决这一矛盾，它们演化出了一种奇特的本领：让大脑的两个半球轮流休息。|Để giải quyết mâu thuẫn này, chúng tiến hóa ra một bản lĩnh kỳ lạ: cho hai bán cầu não thay phiên nghỉ.
+N|左半球沉睡时，右半球保持清醒，负责游动、呼吸以及警惕天敌，大约两小时后再彼此交换。|Khi bán cầu trái ngủ say, bán cầu phải vẫn tỉnh, lo việc bơi, thở và cảnh giác kẻ thù, chừng hai tiếng sau lại đổi nhau.
+N|有趣的是，与沉睡的半球相对的那只眼睛会闭上，另一只则始终睁着。|Điều thú vị là con mắt đối diện với bán cầu đang ngủ sẽ nhắm lại, con mắt kia thì luôn mở.
+N|科研人员由此推测，睡眠并非“全有或全无”的状态，而可能在大脑的局部发生。|Từ đó, các nhà khoa học suy đoán giấc ngủ không phải trạng thái "có tất hoặc không có gì", mà có thể xảy ra ở từng phần của não.
+N|这一设想后来在人类身上得到了部分印证：长期缺觉的人，即便睁着眼睛，某些神经细胞也会短暂地“掉线”。|Giả thuyết này về sau phần nào được chứng thực ở người: người thiếu ngủ lâu ngày, dù mở mắt, một số tế bào thần kinh vẫn "mất kết nối" trong chốc lát.
+?|Vì sao cá heo không thể ngủ như người?|Chúng phải chủ động nổi lên thở|Biển quá ồn|Chúng không có não lớn|Nước quá lạnh|="换气是一种有意识的动作".
+?|Khi bán cầu trái ngủ, bên nào tỉnh?|Bán cầu phải|Cả hai|Không bên nào|Chỉ mắt trái|="左半球沉睡时，右半球保持清醒".
+?|Các nhà khoa học suy ra điều gì?|Giấc ngủ có thể chỉ xảy ra ở một phần não|Người cũng ngủ bằng nửa não|Cá heo không cần ngủ|Mắt không liên quan tới giấc ngủ|="可能在大脑的局部发生".
+?|Chữ "掉线" ở cuối bài chỉ điều gì?|Tế bào thần kinh tạm ngừng hoạt động|Mất mạng internet|Mắt nhắm lại|Quên việc cần làm|=Dùng cách nói "mất kết nối" để chỉ tế bào thần kinh ngừng trong chốc lát.
+# 6@Truyền thống|Học trò cuối cùng của nghề làm ô|Nghề ô giấy dầu và một người trẻ.
+N|做一把油纸伞，要经过七十多道工序，从选竹到上油，前后将近一个月。|Làm một chiếc ô giấy dầu phải qua hơn bảy mươi công đoạn, từ chọn tre tới quét dầu, trước sau gần một tháng.
+N|机器一天能生产上千把折叠伞，手艺人自然无力抗衡，镇上的伞铺先后关了门。|Máy một ngày làm cả nghìn chiếc ô gấp, thợ thủ công đương nhiên không chống nổi, các tiệm ô trong trấn lần lượt đóng cửa.
+N|余师傅本已打算封刀，偏偏来了个学设计的年轻人，软磨硬泡非要拜师。|Thầy Dư vốn định gác dao, ai ngờ có chàng trai học thiết kế tới, nài nỉ bằng được để bái sư.
+N|三年后，徒弟出师，做的第一件作品却让师傅大吃一惊：那不是伞，而是一盏灯。|Ba năm sau, trò xuất sư, tác phẩm đầu tiên lại khiến thầy sửng sốt: đó không phải ô, mà là một chiếc đèn.
+N|伞骨撑开，光线透过油纸洒下来，满屋都是柔和的琥珀色。|Nan ô xòe ra, ánh sáng xuyên qua giấy dầu rải xuống, cả phòng một màu hổ phách dịu dàng.
+N|订单纷至沓来，有人却指责他糟蹋了老祖宗的东西。|Đơn hàng ùn ùn kéo tới, lại có người trách anh làm hỏng di sản của tổ tiên.
+N|余师傅听了只是摆摆手：“伞是用来挡雨的，没有人需要它挡雨了，它就得学会做别的。手艺没丢，就不算丢人。”|Thầy Dư nghe xong chỉ xua tay: "Ô là để che mưa, không ai cần nó che mưa nữa thì nó phải học làm việc khác. Tay nghề chưa mất thì chẳng có gì xấu hổ."
+?|Vì sao các tiệm ô đóng cửa?|Không cạnh tranh được với ô làm bằng máy|Hết tre|Trời ít mưa|Thợ chuyển đi nơi khác|="机器一天能生产上千把折叠伞，手艺人自然无力抗衡".
+?|"封刀" trong bài nghĩa là gì?|Bỏ nghề, không làm nữa|Mài dao|Bán dụng cụ|Đóng gói hàng|=Thợ cất dao tức là nghỉ hẳn nghề.
+?|Tác phẩm đầu tiên của học trò là gì?|Một chiếc đèn|Một chiếc ô lớn|Một bức tranh|Một cái quạt|="那不是伞，而是一盏灯".
+?|Quan điểm của thầy Dư là gì?|Nghề phải biết đổi theo nhu cầu mà vẫn giữ tay nghề|Phải giữ nguyên mọi thứ như xưa|Học trò đã sai|Nên dùng máy móc|=Không ai cần che mưa nữa thì ô phải học làm việc khác.
+# 6@Tâm lý|Hiệu ứng người ngoài cuộc|Vì sao càng đông người càng ít ai giúp.
+N|假如你在街头突然晕倒，周围是一个人好，还是一百个人好？|Giả sử bạn bỗng ngất giữa phố, xung quanh có một người tốt hơn hay một trăm người tốt hơn?
+N|直觉告诉我们，人越多，获救的机会越大，实验却得出了相反的结论。|Trực giác bảo ta càng đông người thì cơ hội được cứu càng lớn, nhưng thí nghiệm lại cho kết luận ngược.
+N|心理学家安排一名演员假装发病，当现场只有一位目击者时，约有八成半的人会伸出援手；当目击者增至五人，这一比例骤降到三成左右。|Nhà tâm lý bố trí một diễn viên giả vờ phát bệnh: khi chỉ có một người chứng kiến, khoảng tám mươi lăm phần trăm ra tay giúp; khi tăng lên năm người, tỷ lệ tụt xuống còn khoảng ba mươi phần trăm.
+N|这并不意味着人群冷漠无情。|Điều này không có nghĩa đám đông lạnh lùng vô tình.
+N|每个人都在暗自揣测：别人似乎并不慌张，也许没那么严重；况且总会有人打电话吧。|Ai cũng thầm đoán: người khác có vẻ không hoảng, chắc không nghiêm trọng lắm; vả lại thế nào cũng có người gọi điện.
+N|责任一旦被分摊，便如同一杯水倒进大海，谁也感觉不到它的分量。|Trách nhiệm hễ bị chia nhỏ thì như cốc nước đổ xuống biển, chẳng ai thấy sức nặng của nó.
+N|明白了这个道理，求助时就不要笼统地喊“救命”，而应指着具体的人说：“穿蓝衣服的先生，请您帮我叫救护车。”|Hiểu điều này rồi, khi cầu cứu đừng hô chung chung "Cứu với", mà hãy chỉ vào một người cụ thể: "Anh áo xanh ơi, gọi giúp tôi xe cấp cứu."
+N|责任有了主人，人就很难再袖手旁观。|Trách nhiệm đã có chủ thì người ta khó mà khoanh tay đứng nhìn.
+?|Thí nghiệm cho thấy điều gì?|Càng đông người chứng kiến, tỷ lệ giúp càng thấp|Càng đông càng nhiều người giúp|Người ta không bao giờ giúp|Diễn viên bị phát hiện|=Một người: khoảng 85%, năm người: khoảng 30%.
+?|Vì sao mọi người không hành động?|Nghĩ rằng người khác sẽ lo|Họ vô cảm|Họ sợ bị phạt|Họ không có điện thoại|="况且总会有人打电话吧".
+?|Hình ảnh cốc nước đổ xuống biển nói về điều gì?|Trách nhiệm bị chia ra thì không ai thấy nặng|Tai nạn trên biển|Nước rất quý|Đám đông rất mạnh|="责任一旦被分摊……谁也感觉不到它的分量".
+?|Bài khuyên cầu cứu thế nào?|Chỉ đích danh một người và nói rõ việc cần làm|Hô thật to|Chờ người tới gần|Gọi nhiều người cùng lúc|="应指着具体的人说".
+# 6@Đàm phán|Người im lặng thắng|Mẹo đàm phán bằng sự im lặng.
+N|谈判桌上，最难掌握的技巧不是说服，而是沉默。|Trên bàn đàm phán, kỹ năng khó nắm nhất không phải thuyết phục, mà là im lặng.
+N|多数人无法忍受超过四秒钟的冷场，总会急于用话语把空隙填满，而人在着急时最容易露出底牌。|Đa số không chịu nổi quá bốn giây im ắng, thế nào cũng vội lấp chỗ trống bằng lời nói, mà lúc sốt ruột người ta dễ lộ bài tẩy nhất.
+N|某公司收购一家小工厂，对方开价八百万，代表听完后一言不发，只是低头看着文件。|Một công ty mua lại một xưởng nhỏ, bên kia ra giá tám triệu, người đại diện nghe xong không nói một lời, chỉ cúi nhìn hồ sơ.
+N|半分钟后，厂主自己开了口：“当然，设备旧了些，七百五十万也可以商量。”|Nửa phút sau, chủ xưởng tự lên tiếng: "Dĩ nhiên thiết bị hơi cũ, bảy triệu rưỡi cũng có thể thương lượng."
+N|事后有人称赞代表老练，他却坦白说，自己当时只是没算清楚账，正在心里默默重算。|Sau đó có người khen anh đại diện lão luyện, anh lại thú thật lúc ấy chỉ là chưa tính xong sổ, đang nhẩm lại trong đầu.
+N|可见，沉默本身并没有内容，内容是对方替你补上的。|Có thể thấy, bản thân sự im lặng không có nội dung, nội dung là do đối phương điền giúp bạn.
+N|当然，这一招不宜滥用。|Dĩ nhiên, chiêu này không nên lạm dụng.
+N|面对长期合作的伙伴，过久的沉默只会换来猜疑，坦诚才是最省力的策略。|Với đối tác lâu dài, im lặng quá lâu chỉ đổi lấy nghi ngờ, thẳng thắn mới là chiến lược đỡ tốn sức nhất.
+?|Vì sao im lặng có tác dụng khi đàm phán?|Đối phương sốt ruột rồi tự lộ điểm yếu|Tiết kiệm thời gian|Tỏ ra lịch sự|Đối phương sẽ bỏ đi|="人在着急时最容易露出底牌".
+?|Thật ra anh đại diện im lặng vì sao?|Anh đang tính lại sổ sách|Anh cố ý gây sức ép|Anh không đồng ý giá|Anh bị mệt|="正在心里默默重算".
+?|Chủ xưởng đã tự giảm bao nhiêu?|Năm trăm nghìn|Bảy triệu rưỡi|Tám triệu|Năm mươi nghìn|=Từ 800万 xuống 750万, giảm 50万 (năm trăm nghìn).
+?|Với đối tác lâu dài nên làm gì?|Nói thẳng thắn|Im lặng càng lâu càng tốt|Ra giá cao|Nhờ người khác nói|="坦诚才是最省力的策略".
+# 6@Tương lai|Thành phố biết quên|Bài suy ngẫm về dữ liệu và quyền được quên.
+N|在未来的智慧城市里，路灯知道你几点回家，冰箱知道你昨晚失眠。|Trong thành phố thông minh tương lai, đèn đường biết bạn về nhà lúc mấy giờ, tủ lạnh biết đêm qua bạn mất ngủ.
+N|城市什么都记得，这正是它高效的原因，也是令人不安的根源。|Thành phố nhớ mọi thứ, đó chính là lý do nó hiệu quả, cũng là gốc rễ của sự bất an.
+N|人之所以能够重新开始，很大程度上得益于遗忘。|Con người sở dĩ có thể làm lại từ đầu, phần lớn là nhờ sự lãng quên.
+N|邻居会淡忘你年少时的荒唐，朋友会原谅你酒后的失言，时间像潮水，一遍遍抹平沙滩上的脚印。|Hàng xóm sẽ quên dần chuyện ngông cuồng thời trẻ của bạn, bạn bè sẽ tha thứ lời lỡ miệng lúc say, thời gian như thủy triều, hết lần này tới lần khác xóa phẳng dấu chân trên cát.
+N|数据却没有潮水。十五岁时的一句气话，可能在三十五岁求职时被完整地翻出来。|Dữ liệu thì không có thủy triều. Một câu nói lẫy lúc mười lăm tuổi có thể bị lôi ra nguyên vẹn khi xin việc năm ba mươi lăm tuổi.
+N|有鉴于此，一些国家已立法赋予公民“被遗忘权”，允许他们要求删除过时或无关的信息。|Vì lẽ đó, một số nước đã ra luật trao cho công dân "quyền được lãng quên", cho phép họ yêu cầu xóa thông tin lỗi thời hoặc không liên quan.
+N|反对者担心，这会为掩盖丑闻提供借口。|Người phản đối lo rằng điều này tạo cớ để che giấu bê bối.
+N|如何在记住与遗忘之间划出界线，或许是比发明路灯更棘手的难题。|Vạch ranh giới giữa nhớ và quên thế nào, có lẽ là bài toán hóc búa hơn cả phát minh ra đèn đường.
+?|Theo bài, vì sao sự lãng quên có ích?|Giúp con người có thể làm lại từ đầu|Giúp thành phố hiệu quả|Giúp nhớ lâu hơn|Giúp tìm việc|="人之所以能够重新开始，很大程度上得益于遗忘".
+?|"数据却没有潮水" nghĩa là gì?|Dữ liệu không tự mất đi theo thời gian|Dữ liệu bị nước làm hỏng|Dữ liệu thay đổi liên tục|Biển không có dữ liệu|=Thủy triều là hình ảnh của thời gian xóa dấu vết.
+?|"被遗忘权" cho phép làm gì?|Yêu cầu xóa thông tin cũ hoặc không liên quan|Quên trách nhiệm pháp lý|Đổi tên|Xem dữ liệu người khác|="允许他们要求删除过时或无关的信息".
+?|Người phản đối lo điều gì?|Bê bối có thể bị che giấu|Tốn điện|Thành phố kém an toàn|Khó tìm việc|="为掩盖丑闻提供借口".
+# 6@Triết lý sống|Cái cây vô dụng|Kể lại chuyện cây sồi của Trang Tử.
+N|《庄子》里有一则寓言：一位木匠路过一棵巨大的栎树，看都不看一眼就走了。|Trong sách "Trang Tử" có một ngụ ngôn: một người thợ mộc đi ngang cây sồi khổng lồ, chẳng thèm liếc mắt mà đi luôn.
+N|徒弟十分不解，问师傅为何对这样的好材料视而不见。|Học trò rất khó hiểu, hỏi sao thầy làm ngơ trước loại gỗ tốt như vậy.
+N|木匠答道：“这种树做船会沉，做家具会裂，做柱子会生虫，毫无用处，所以才能活得这么久。”|Thợ mộc đáp: "Loại cây này đóng thuyền thì chìm, làm đồ thì nứt, làm cột thì mọt, chẳng dùng được gì, nên mới sống lâu như thế."
+N|当天夜里，栎树在梦中对他说：“你把我同什么相比呢？果树因为结果而被折断枝条，良木因为有用而被砍伐。我寻求无用已经很久了，这正是我的大用。”|Đêm đó, cây sồi nói với ông trong mơ: "Ông đem ta so với gì? Cây ăn quả vì có quả mà bị bẻ cành, cây tốt vì hữu dụng mà bị đốn. Ta tìm sự vô dụng đã lâu, đó chính là cái dụng lớn của ta."
+N|两千多年后读来，这个故事依然耐人寻味。|Hơn hai nghìn năm sau đọc lại, câu chuyện vẫn đáng ngẫm nghĩ.
+N|我们习惯用“有没有用”来衡量一门学问、一段经历乃至一个人，却很少追问：对谁有用，按谁的标准？|Ta quen dùng "có ích hay không" để đo một môn học, một trải nghiệm, thậm chí một con người, mà hiếm khi hỏi: có ích cho ai, theo tiêu chuẩn của ai?
+N|发呆、散步、读一首不会考的诗，在效率面前一无是处，却往往在某个难熬的夜晚，悄悄撑住了我们。|Ngẩn ngơ, đi dạo, đọc một bài thơ không thi, trước hiệu suất thì chẳng đáng gì, nhưng thường vào một đêm khó qua nào đó, lại lặng lẽ đỡ lấy ta.
+?|Vì sao thợ mộc không để ý cây sồi?|Gỗ của nó không dùng được việc gì|Cây quá nhỏ|Cây có chủ|Ông không mang dụng cụ|="毫无用处".
+?|Nhờ đâu cây sồi sống lâu?|Nhờ vô dụng nên không bị đốn|Nhờ được bảo vệ|Nhờ nhiều quả|Nhờ đất tốt|="毫无用处，所以才能活得这么久".
+?|Tác giả đặt câu hỏi gì về chữ "có ích"?|Có ích cho ai và theo tiêu chuẩn của ai|Làm sao để có ích hơn|Cây nào có ích nhất|Vì sao phải học|="对谁有用，按谁的标准？"
+?|Những việc như đi dạo, đọc thơ có giá trị gì?|Nâng đỡ tinh thần lúc khó khăn|Giúp thi tốt|Tăng hiệu suất|Kiếm được tiền|="悄悄撑住了我们".
+# 6@Luật và trật tự|Bia đá trước cổng làng|Quy định cổ về nước giếng.
+N|村口立着一块清代石碑，字迹斑驳，记载的却是一桩再琐碎不过的事：如何分配一口井的水。|Đầu làng dựng một tấm bia đời Thanh, chữ đã loang lổ, ghi lại một chuyện vụn vặt hết mức: chia nước một cái giếng thế nào.
+N|碑文规定，旱季每户每日限取两桶，违者罚修井一日，而非罚银。|Văn bia quy định, mùa hạn mỗi nhà mỗi ngày chỉ lấy hai thùng, ai vi phạm phạt sửa giếng một ngày, chứ không phạt bạc.
+N|起草者显然深谙人情。|Người soạn rõ ràng hiểu thấu lòng người.
+N|若罚银，富户便可花钱买水，穷人反倒吃亏；罚人出力，则贫富一视同仁，况且修过井的人，往后自会格外爱惜。|Nếu phạt bạc, nhà giàu có thể bỏ tiền mua nước, người nghèo lại thiệt; phạt góp sức thì giàu nghèo như nhau, vả lại người đã sửa giếng, về sau tự khắc sẽ quý nước hơn.
+N|碑文末尾还附有一句：“病家、产妇不在此限。”|Cuối bia còn thêm một câu: "Nhà có người bệnh, sản phụ không bị giới hạn này."
+N|寥寥数字，使冷硬的规矩有了温度。|Vỏn vẹn mấy chữ, khiến quy tắc lạnh cứng có hơi ấm.
+N|据县志所载，此后百余年间，邻村为争水屡屡械斗，唯独该村相安无事。|Theo huyện chí, hơn trăm năm sau đó, làng bên nhiều lần đánh nhau giành nước, chỉ riêng làng này yên ổn.
+N|一部好的法律，大概就该如此：考虑到人的自私，也相信人的善意。|Một bộ luật tốt có lẽ nên như vậy: tính tới lòng ích kỷ của con người, mà cũng tin vào thiện ý của họ.
+?|Người vi phạm bị phạt thế nào?|Sửa giếng một ngày|Nộp bạc|Bị đuổi khỏi làng|Không được lấy nước nữa|="违者罚修井一日，而非罚银".
+?|Vì sao không phạt tiền?|Nhà giàu sẽ bỏ tiền mua quyền vi phạm|Làng không dùng tiền|Quan không cho phép|Tiền khó thu|="富户便可花钱买水，穷人反倒吃亏".
+?|Câu cuối bia thể hiện điều gì?|Sự cảm thông với người khó khăn|Sự nghiêm khắc|Sự ưu tiên người giàu|Sự nhầm lẫn|=Nhà có người bệnh, sản phụ không bị giới hạn.
+?|Theo tác giả, luật tốt cần gì?|Vừa phòng lòng ích kỷ vừa tin thiện ý|Phạt thật nặng|Càng dài càng tốt|Khắc lên đá|="考虑到人的自私，也相信人的善意".
