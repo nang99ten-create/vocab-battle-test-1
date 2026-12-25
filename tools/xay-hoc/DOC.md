@@ -36,6 +36,7 @@ Thay câu ví dụ quá khó hoặc sai nghĩa: thêm dòng vào `data/vi-du/tha
 
 ## Bài đọc theo cấp và sửa cách đọc (25/12/2026)
 - Đoạn văn viết riêng cho từng cấp: `data/truyen/theo-cap/<cấp>.txt` (khuôn ghi ở đầu `bai-moi.cjs`). Sửa xong chạy `node tools/xay-hoc/bai-moi.cjs <cấp>`.
+- Hội thoại viết riêng cho từng cấp: `data/hoi-thoai/theo-cap/<cấp>.txt` (hiện có en-t5, en-t6). Giọng A trầm, giọng B cao, nên trong câu hỏi "the man" luôn là A, "the woman" luôn là B. Hội thoại rơi vào nhiệm vụ hằng ngày rút mẫu từ túi riêng để ít lặp nhất.
 - Đoạn văn chỉ nằm ở bài 2, 5, 8… (đúng bài mà nhiệm vụ hằng ngày giao đọc). Mẫu `tr-vua`, `tr-cao`, `tr-sau` mỗi mẫu chỉ thuộc một cấp của mỗi thứ tiếng, không dùng lại ở cấp khác.
 - Cách đọc bị máy gán sai (了 liǎo, 很长 zhǎng, 七時 ななじ…): thêm luật vào `tools/xay-hoc/sua-doc.cjs` rồi chạy nó, đừng sửa tay trong `public/hoc`.
 - Từ dễ nằm nhầm cấp cao: chuyển bằng dòng `<từ` trong `data/bo-sung/<cấp thấp>.txt`, rồi thêm mã từ vào `XUONG` ở `public/tu-hoc.js` để tiến độ cũ không bị kẹt mục ôn.

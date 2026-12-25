@@ -18,7 +18,7 @@ RIENG.update({'阿兰': 'Ālán', '阿明': 'Āmíng', '小花': 'Xiǎohuā', '�
 RIENG.update({'一杯': 'yìbēi', '一家': 'yìjiā', '一对': 'yíduì', '一次': 'yícì', '一家人': 'yìjiārén', '一轮': 'yìlún', '一部分': 'yíbùfèn', '一无所知': 'yìwúsuǒzhī', '不自在': 'búzìzài', '不太好': 'bútàihǎo', '不再': 'búzài'})
 TACH.update({'重五': 1, '在后': 1, '人中': 1, '就学': 1, '五六杯': 2, '喝一杯': 1, '我妈教': 2, '稿发': 1, '发声明': 1, '一枚': 1, '五箱': 1, '一箱': 1, '两箱': 1, '六箱': 1, '三箱': 1, '四箱': 1})
 RIENG.update({'小明': 'Xiǎo Míng', '安娜': 'Ānnà', '小林': 'Xiǎo Lín', '小赵': 'Xiǎo Zhào', '老刘': 'Lǎo Liú', '老周': 'Lǎo Zhōu', '老张': 'Lǎo Zhāng', '余师傅': 'Yú shīfu', '迪克森': 'Díkèsēn', '艾宾浩斯': 'Àibīnhàosī', '展览馆': 'zhǎnlǎnguǎn', '一遍遍': 'yíbiànbiàn', '抹平': 'mǒpíng', '庄子': 'Zhuāngzǐ', '栎树': 'lìshù', '守塔人': 'shǒutǎrén', '灯塔': 'dēngtǎ', '面馆': 'miànguǎn', '留白': 'liúbái', '童子军': 'tóngzǐjūn', '无人机': 'wúrénjī', '一言不发': 'yìyánbùfā', '一视同仁': 'yíshìtóngrén', '一无是处': 'yìwúshìchù', '微不足道': 'wēibùzúdào', '万无一失': 'wànwúyìshī', '被遗忘权': 'bèi yíwàng quán', '清清楚楚': 'qīngqīngchǔchǔ'})
-TACH.update({'过话': 1, '钟坏': 1, '会裂': 1, '若罚': 1, '而应': 1, '选竹': 1, '很稳': 1, '谈判桌上': 2, '四秒钟': 1, '坦白说': 2, '二十分钟': 2, '临别时': 2, '表示歉意': 2, '有违良心': 2, '一盏': 1, '一桩': 1, '木屋家具': 2, '百余年': 0})
+TACH.update({'本书': 1, '我去': 1, '去过': 1, '到手': 1, '谁错': 1, '没见': 1, '美的': 1, '过话': 1, '钟坏': 1, '会裂': 1, '若罚': 1, '而应': 1, '选竹': 1, '很稳': 1, '谈判桌上': 2, '四秒钟': 1, '坦白说': 2, '二十分钟': 2, '临别时': 2, '表示歉意': 2, '有违良心': 2, '一盏': 1, '一桩': 1, '木屋家具': 2, '百余年': 0})
 for w in RIENG: jieba.add_word(w, 900000)
 TU_DIEN = json.load(open(R + '../public/hoc/nghia-zh.json', encoding='utf8'))      # từ đã có nghĩa trong app thì coi là một từ
 CV = {x['s'] for x in json.load(open('/tmp/dl/xue-hanzi/public/data/dictionary.json', encoding='utf8')) if x.get('vi')}      # CVDICT

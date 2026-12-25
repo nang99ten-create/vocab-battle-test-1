@@ -1,0 +1,294 @@
+# t6@Tổ chức công ty|Who Reports to Whom|Hai đồng nghiệp bàn về sơ đồ tổ chức mới.
+A|Have you looked at the new organizational chart? Our two teams have been merged under one supervisor.|Bạn xem sơ đồ tổ chức mới chưa? Hai nhóm mình bị gộp dưới một người giám sát rồi.
+B|I have, and I'm still trying to work out where I fit. My name appears twice.|Xem rồi, mà tôi vẫn đang cố hiểu mình đứng ở đâu. Tên tôi xuất hiện hai lần.
+A|That's probably an oversight. Human resources put it together in a single afternoon.|Chắc là sơ suất thôi. Phòng nhân sự làm nó trong đúng một buổi chiều.
+B|I hope so. I can't very well report to two people with opposite priorities.|Mong là vậy. Tôi đâu thể báo cáo cho hai người có ưu tiên trái ngược nhau.
+A|Before you raise it, you should know that the chart is still a draft. Ms. Petrov wants comments by Thursday.|Trước khi bạn nêu ra thì nên biết sơ đồ này vẫn là bản nháp. Bà Petrov muốn nhận góp ý trước thứ Năm.
+B|In that case, I'd rather put my question in writing. It's easier to track than a chat in the hallway.|Vậy thì tôi thà hỏi bằng văn bản. Dễ theo dõi hơn là nói chuyện ngoài hành lang.
+A|Good idea. While you're at it, could you mention that nobody has been assigned to payroll?|Ý hay đấy. Tiện thể bạn nhắc giúp là chưa ai được giao phần bảng lương nhé?
+B|Nobody? Then the end of the month is going to be interesting.|Không ai à? Vậy thì cuối tháng này sẽ "thú vị" lắm đây.
+?|What problem does the woman have with the chart?|She is listed in two places|Her name is misspelled|She has lost her position|Her team is not shown|=Câu "My name appears twice".
+?|What does Ms. Petrov want by Thursday?|Feedback on a draft|A final version of the chart|A list of new employees|Payroll records|="the chart is still a draft. Ms. Petrov wants comments by Thursday".
+?|Why will the woman write instead of talking to someone?|A written question can be followed up more easily|She has never met Ms. Petrov|She will be away on Thursday|The matter is confidential|="It's easier to track than a chat in the hallway".
+?|What does the woman imply when she says the end of the month will be interesting?|Employees may not be paid on time|She is planning a surprise|The merger will be finished by then|She expects a pay raise|=Không ai lo bảng lương thì cuối tháng dễ trễ lương; ở đây "interesting" là nói mỉa.
+# t6@Tuyển dụng|A Gap in the Résumé|Người phỏng vấn hỏi về khoảng trống hai năm trong hồ sơ.
+A|Your credentials are impressive, Ms. Adeyemi, but I notice a two-year gap after your job at Lindqvist.|Bằng cấp của cô rất ấn tượng, cô Adeyemi, nhưng tôi thấy có khoảng trống hai năm sau công việc ở Lindqvist.
+B|Yes. My father became ill, and I went home to run the family workshop until it could be sold.|Vâng. Bố tôi bị ốm, tôi về quản lý xưởng của gia đình tới khi bán được.
+A|I see. Would you say the experience was relevant to this position?|Tôi hiểu. Cô có cho rằng trải nghiệm đó liên quan tới vị trí này không?
+B|More than I expected. I had nine employees, no accountant, and suppliers who wanted cash in advance.|Hơn cả tôi nghĩ. Tôi có chín nhân viên, không có kế toán, và nhà cung cấp thì đòi tiền mặt trước.
+A|How did you handle the suppliers?|Cô xử lý với nhà cung cấp thế nào?
+B|I showed them our order book and offered to pay half on delivery. Most of them agreed within a week.|Tôi cho họ xem sổ đơn hàng và đề nghị trả một nửa khi nhận hàng. Đa số đồng ý trong vòng một tuần.
+A|That tells me more than a certificate would. Why isn't any of it in your application?|Điều đó cho tôi biết nhiều hơn một tấm bằng. Sao cô không ghi gì trong hồ sơ?
+B|A recruiter advised me to leave it out. She thought it would look like a step backward.|Một người tuyển dụng khuyên tôi bỏ ra. Chị ấy nghĩ trông như một bước lùi.
+A|With all due respect to her, I'd put it on the first page.|Tôi tôn trọng ý chị ấy, nhưng là tôi thì tôi ghi ngay trang đầu.
+?|Why did Ms. Adeyemi leave Lindqvist?|To look after a family business|To study accounting|To start her own company|To recover from an illness|=Bố cô ốm nên cô về quản lý xưởng của gia đình; người ốm không phải là cô.
+?|How did she persuade the suppliers?|By sharing records and paying part of the price on delivery|By paying everything in advance|By finding cheaper competitors|By hiring an accountant|="I showed them our order book and offered to pay half on delivery".
+?|What does the interviewer think of the recruiter's advice?|It was mistaken|It was too expensive|It was very helpful|It was hard to follow|="With all due respect to her, I'd put it on the first page" là cách nói lịch sự để phản đối.
+?|What can be inferred about the interviewer?|He values practical experience|He used to work at Lindqvist|He prefers applicants with certificates|He has already chosen another person|="That tells me more than a certificate would".
+# t6@Tuyển dụng|Two Good Candidates|Hai quản lý chọn giữa hai ứng viên.
+A|We can't put this off any longer. Is it Ms. Farrow or Mr. Tanaka?|Ta không thể trì hoãn thêm nữa. Chọn cô Farrow hay anh Tanaka?
+B|On paper it's Farrow. She has twice the experience and speaks three languages.|Trên giấy tờ thì là Farrow. Cô ấy có gấp đôi kinh nghiệm và nói ba thứ tiếng.
+A|But you sound hesitant.|Nhưng nghe chị có vẻ do dự.
+B|I called her references. They praised her results, but nobody would say she was easy to work with.|Tôi đã gọi cho người giới thiệu. Họ khen kết quả của cô ấy, nhưng không ai chịu nói là cô ấy dễ làm việc cùng.
+A|That's quite a telling silence. And Tanaka?|Sự im lặng đó nói lên khá nhiều. Còn Tanaka?
+B|Less experienced, but his former boss tried to hire him back while we were on the phone.|Ít kinh nghiệm hơn, nhưng sếp cũ cố tuyển lại anh ấy ngay lúc đang nói chuyện điện thoại với tôi.
+A|Then the question is whether we need results next month or a team that still exists next year.|Vậy câu hỏi là ta cần kết quả vào tháng sau, hay cần một đội vẫn còn tồn tại vào năm sau.
+B|Put like that, I'd rather spend three months training someone than three years apologizing for someone.|Nói vậy thì tôi thà mất ba tháng đào tạo một người còn hơn ba năm xin lỗi thay cho một người.
+A|Agreed. Draft the offer, and let's be generous with the training budget.|Đồng ý. Chị soạn thư mời nhận việc đi, và ta nên rộng rãi với ngân sách đào tạo.
+?|What does the woman say about Ms. Farrow's references?|They avoided a certain subject|They refused to answer the phone|They gave false information|They recommended Mr. Tanaka|=Họ khen kết quả nhưng không ai nói cô dễ làm việc cùng, tức là lảng tránh chuyện đó.
+?|What does the woman suggest about Mr. Tanaka's former employer?|He was sorry to lose Mr. Tanaka|He had dismissed Mr. Tanaka|He could not remember Mr. Tanaka|He is applying for the same job|=Sếp cũ muốn tuyển lại anh, nên hẳn là tiếc khi mất anh.
+?|Who will most likely receive the job offer?|Mr. Tanaka|Ms. Farrow|Both candidates|Neither candidate|=Họ chọn "đào tạo một người" thay vì "xin lỗi thay cho một người" và tăng ngân sách đào tạo.
+# t6@Hội họp|The Agenda Nobody Read|Trước cuộc họp, hai người phát hiện chương trình họp có vấn đề.
+A|The meeting starts in twenty minutes, and the agenda lists eleven items. We'll never get through them.|Hai mươi phút nữa họp mà chương trình có mười một mục. Ta sẽ không bao giờ xong nổi.
+B|Seven of them are carried over from last time. I suspect some aren't even relevant anymore.|Bảy mục là chuyển từ lần trước sang. Tôi ngờ rằng vài mục còn chẳng liên quan nữa.
+A|Item four certainly isn't. The warehouse lease was signed in March.|Mục bốn thì chắc chắn rồi. Hợp đồng thuê kho đã ký hồi tháng 3.
+B|Then let's be ruthless. What truly has to be decided today?|Vậy thì mạnh tay đi. Hôm nay thật sự phải quyết cái gì?
+A|The budget cut and the date of the product launch. Everything else can be handled by e-mail.|Cắt ngân sách và ngày ra mắt sản phẩm. Còn lại xử lý qua e-mail được.
+B|The chairperson may object. She likes to give every department a chance to speak.|Chủ tọa có thể phản đối. Bà ấy thích phòng nào cũng được phát biểu.
+A|She also likes to leave by noon. I'll point that out if I have to.|Bà ấy cũng thích về trước mười hai giờ trưa. Cần thì tôi sẽ nhắc điều đó.
+B|Fine. I'll print a shorter version, and you can break the news to her.|Được. Tôi in bản ngắn hơn, còn anh báo tin cho bà ấy nhé.
+?|What is wrong with item four?|It has already been settled|It is not on the agenda|It will cost too much|It was added by mistake this morning|="The warehouse lease was signed in March", tức là đã xong.
+?|Which topic will probably remain on the agenda?|The timing of a product launch|A warehouse lease|A change of chairperson|Each department's report|=Hai việc phải quyết hôm nay là cắt ngân sách và ngày ra mắt sản phẩm.
+?|How does the man plan to persuade the chairperson?|By reminding her that she likes to finish early|By sending her an e-mail tonight|By asking every department to speak|By canceling the meeting|="She also likes to leave by noon. I'll point that out if I have to".
+# t6@Hội họp|Speaking through an Interpreter|Diễn giả và phiên dịch chuẩn bị trước giờ nói.
+A|Before we go on stage, may I ask you to avoid one joke in your speech?|Trước khi lên sân khấu, tôi xin chị bỏ một câu đùa trong bài nói được không ạ?
+B|Which one? I've used them all for years.|Câu nào? Tôi dùng hết mấy câu đó nhiều năm rồi.
+A|The one about the baseball umpire. Half the audience has never seen a game, and the pun can't be translated.|Câu về trọng tài bóng chày. Nửa khán giả chưa từng xem trận nào, mà trò chơi chữ đó không dịch được.
+B|What usually happens if a speaker tells it anyway?|Nếu diễn giả cứ kể thì thường chuyện gì xảy ra?
+A|I say, "The speaker has just told a joke. Please laugh." And they do, very politely.|Tôi sẽ nói: "Diễn giả vừa kể chuyện cười. Xin mời cười." Và họ cười, rất lịch sự.
+B|That is both terrifying and brilliant.|Vừa đáng sợ vừa tài tình.
+A|It works once. If you do it three times, they start watching me instead of you.|Hiệu quả một lần thôi. Làm ba lần thì họ bắt đầu nhìn tôi thay vì nhìn chị.
+B|Point taken. I'll replace it with the story about the missing suitcase.|Tôi hiểu rồi. Tôi sẽ thay bằng chuyện chiếc va li thất lạc.
+A|Perfect. Everyone in that room has lost a suitcase.|Tuyệt. Ai trong khán phòng đó cũng từng mất va li.
+?|Why does the man object to the joke?|It would not make sense in another language|It is offensive to athletes|It takes too long to tell|The audience has heard it before|="the pun can't be translated" và nửa khán giả chưa từng xem bóng chày.
+?|What does the man say he sometimes tells an audience?|When to laugh|When to leave|How to play baseball|How to ask questions|="The speaker has just told a joke. Please laugh."
+?|What does the man mean by "It works once"?|The trick loses its effect if it is repeated|The microphone is unreliable|The speech can be given only one time|He has translated the joke before|=Làm ba lần thì khán giả nhìn phiên dịch thay vì diễn giả.
+?|Why is the suitcase story a better choice?|The audience can relate to it|It is shorter than the joke|It is about the host city|It has never been told|="Everyone in that room has lost a suitcase".
+# t6@Tài chính, ngân hàng|An Invoice Paid Twice|Kế toán gọi cho nhà cung cấp vì đã trả tiền hai lần.
+A|I'm calling about invoice 3308. It appears that we paid it on the second and then again on the ninth.|Tôi gọi về hóa đơn 3308. Có vẻ chúng tôi đã trả ngày mùng hai rồi lại trả ngày mùng chín.
+B|Let me pull up your account. You're right, there's a credit of four thousand two hundred dollars.|Để tôi mở tài khoản của bên anh. Đúng vậy, đang có khoản dư bốn nghìn hai trăm đô la.
+A|How soon can we be reimbursed?|Bao giờ chúng tôi được hoàn lại?
+B|A refund takes up to thirty days. Alternatively, we could apply it to your next order immediately.|Hoàn tiền mất tối đa ba mươi ngày. Hoặc chúng tôi có thể trừ ngay vào đơn hàng tới của anh.
+A|Normally I'd accept that, but our fiscal year closes on the thirtieth, and the auditors want the books to balance.|Bình thường thì tôi nhận, nhưng năm tài chính của chúng tôi kết thúc ngày ba mươi, và kiểm toán muốn sổ sách phải khớp.
+B|Understood. If you send me a written request today, I can ask for it to be expedited.|Tôi hiểu. Nếu hôm nay anh gửi yêu cầu bằng văn bản, tôi có thể xin xử lý nhanh.
+A|You'll have it within the hour. Could you also confirm the balance in writing?|Trong vòng một tiếng chị sẽ có. Chị xác nhận số dư bằng văn bản luôn được không?
+B|Certainly. That way, even if the money is late, your auditors will have something to look at.|Được chứ ạ. Như vậy dù tiền về trễ thì kiểm toán của anh vẫn có cái để xem.
+?|What is the purpose of the call?|To recover an extra payment|To dispute the price of an order|To order more supplies|To change an account number|=Hóa đơn 3308 bị trả hai lần nên gọi để lấy lại tiền.
+?|Why does the man refuse the woman's first alternative?|His company's accounts must be settled soon|He does not plan to order again|The amount is too small|He does not trust the supplier|=Năm tài chính kết thúc ngày 30 và kiểm toán muốn sổ sách khớp.
+?|What will the man probably do next?|Send a written request|Call the auditors|Pay the invoice again|Visit the woman's office|="You'll have it within the hour" là nói về yêu cầu bằng văn bản.
+?|Why would the written confirmation be useful?|It would explain the accounts if the refund is delayed|It would lower the next invoice|It would replace the contract|It would prevent the audit|="even if the money is late, your auditors will have something to look at".
+# t6@Tài chính, ngân hàng|Fixed or Variable|Khách hỏi ngân hàng về khoản vay mở rộng tiệm.
+A|You've been approved for the loan. The only question is whether you want a fixed or a variable rate.|Khoản vay của chị được duyệt rồi. Chỉ còn hỏi chị muốn lãi suất cố định hay thả nổi.
+B|The variable one is lower. Why would anyone choose the other?|Thả nổi thấp hơn mà. Sao lại có người chọn loại kia?
+A|Because it's lower today. If rates climb, your payment could go up by a third.|Vì nó thấp hơn vào hôm nay. Nếu lãi suất tăng, tiền trả của chị có thể tăng một phần ba.
+B|How likely is that?|Khả năng đó cao không?
+A|If I could answer that, I wouldn't be sitting at this desk.|Nếu trả lời được câu đó thì tôi đã không ngồi ở bàn này.
+B|Fair enough. Our income is seasonal. We earn most of it between June and September.|Cũng phải. Thu nhập của chúng tôi theo mùa. Phần lớn kiếm được từ tháng 6 tới tháng 9.
+A|Then a sudden increase in January could hurt. Predictability may be worth the extra half percent.|Vậy nếu tháng 1 lãi tăng đột ngột thì sẽ khó khăn. Sự ổn định có lẽ đáng để trả thêm nửa phần trăm.
+B|Can I switch later if I change my mind?|Sau này đổi ý thì tôi chuyển được không?
+A|You can, but there's a penalty during the first two years. It's in clause six.|Được, nhưng trong hai năm đầu có phí phạt. Ở điều sáu ạ.
+B|Then let me take the papers home and read clause six before I sign anything.|Vậy cho tôi mang giấy tờ về đọc điều sáu trước khi ký bất cứ thứ gì.
+?|What does the man mean when he says, "I wouldn't be sitting at this desk"?|Nobody can predict interest rates|He would like a better office|He is not allowed to answer|He is about to retire|=Nếu đoán được lãi suất thì ông đã giàu, không cần ngồi làm ở đây.
+?|What is a disadvantage of the fixed rate?|It costs slightly more at first|It changes every January|It requires a larger deposit|It cannot be approved quickly|="Predictability may be worth the extra half percent".
+?|Why does the man mention January?|The woman's business earns little at that time|The loan must be repaid by then|Rates always increase in winter|The bank will be closed|=Tiệm kiếm tiền chủ yếu từ tháng 6 đến tháng 9.
+?|What will the woman do next?|Study the contract at home|Sign for a variable rate|Pay a penalty|Apply to another bank|="let me take the papers home and read clause six before I sign anything".
+# t6@Hợp đồng|One Word in the Contract|Hai bên tranh luận một chữ trong bản hợp đồng.
+A|We're happy with the contract except for one word. Clause nine says the supplier "may" replace defective goods.|Chúng tôi hài lòng với hợp đồng, trừ một chữ. Điều chín ghi bên cung cấp "có thể" thay hàng lỗi.
+B|That's our standard wording. We've never refused a replacement.|Đó là câu chữ chuẩn của chúng tôi. Chúng tôi chưa từng từ chối đổi hàng.
+A|I believe you. But if you never refuse, it shouldn't hurt to write "shall" instead.|Tôi tin chị. Nhưng nếu chưa từng từ chối thì viết "phải" cũng đâu có hại gì.
+B|Our lawyers worry about unreasonable claims, such as damage caused by the customer.|Luật sư bên tôi lo những đòi hỏi vô lý, chẳng hạn hư hỏng do khách gây ra.
+A|Then exclude those explicitly. We'd accept that in exchange for a firm obligation.|Vậy thì loại trừ rõ ràng những trường hợp đó. Chúng tôi chấp nhận, đổi lại là một nghĩa vụ chắc chắn.
+B|So "shall replace, unless the damage results from misuse." Would that satisfy you?|Vậy là "phải thay, trừ khi hư hỏng do dùng sai cách". Như thế anh ưng chưa?
+A|Yes, provided that you also state who decides what counts as misuse.|Được, miễn là chị cũng ghi rõ ai là người quyết định thế nào là dùng sai cách.
+B|You drive a hard bargain. An independent inspector, with the cost shared equally?|Anh mặc cả ghê thật. Một giám định viên độc lập, chi phí chia đôi nhé?
+A|Now we have a contract.|Giờ thì ta có hợp đồng rồi.
+?|Why does the man object to the word "may"?|It does not oblige the supplier to act|It is spelled incorrectly|It refers to a specific month|It makes the clause too long|="may" là có thể làm hoặc không; "shall" mới là bắt buộc.
+?|What concern does the woman express?|Customers may demand replacements unfairly|The goods may arrive late|The lawyers may charge too much|The inspector may be dishonest|="Our lawyers worry about unreasonable claims".
+?|Who will decide whether a product was misused?|An outside expert|The supplier's lawyer|The customer|A court|="An independent inspector, with the cost shared equally".
+?|What does the man mean by "Now we have a contract"?|He accepts the latest proposal|He has just received a document|He wants to begin again|He will call his lawyer|=Câu này cho biết ông đồng ý với đề nghị cuối cùng.
+# t6@Hợp đồng|Ending a Lease Early|Người thuê văn phòng muốn trả mặt bằng trước hạn.
+A|I understand you'd like to vacate the office eight months before the lease expires.|Tôi được biết chị muốn trả văn phòng sớm tám tháng trước khi hết hạn thuê.
+B|Yes. We've downsized, and half the desks are empty. What are our options?|Vâng. Chúng tôi vừa cắt giảm nhân sự, nửa số bàn đang trống. Tôi có những cách nào?
+A|Strictly speaking, you're liable for the remaining rent.|Nói đúng theo hợp đồng thì chị phải chịu tiền thuê phần còn lại.
+B|I expected that. What if we found someone to take our place?|Tôi cũng đoán vậy. Nếu chúng tôi tìm được người thế chỗ thì sao?
+A|The lease allows it, as long as the new tenant is creditworthy and the owner consents in writing.|Hợp đồng cho phép, miễn là người thuê mới có khả năng tài chính và chủ nhà đồng ý bằng văn bản.
+B|A design studio on the second floor keeps asking whether we have spare space.|Có một studio thiết kế ở tầng hai cứ hỏi chúng tôi còn chỗ trống không.
+A|The Marlow studio? They've never been late with a payment in six years.|Studio Marlow à? Sáu năm nay họ chưa trễ tiền lần nào.
+B|Then would the owner be likely to agree?|Vậy chủ nhà có dễ đồng ý không?
+A|Officially, I can't speak for him. Unofficially, I'd start packing.|Chính thức thì tôi không thể nói thay ông ấy. Còn không chính thức thì, là tôi, tôi bắt đầu đóng gói rồi.
+?|Why does the woman want to leave the office?|Her company now has fewer employees|The rent has been raised|She wants to be on a lower floor|The building needs repairs|="We've downsized, and half the desks are empty".
+?|What condition does the lease set for a new tenant?|The owner must approve in writing|The tenant must stay six years|The tenant must be a design company|The rent must be paid in advance|="as long as the new tenant is creditworthy and the owner consents in writing".
+?|What does the man imply when he says, "I'd start packing"?|The owner will almost certainly accept the plan|The woman must leave immediately|He is moving to another office|The studio is about to close|=Studio Marlow trả tiền đều sáu năm, nên chủ nhà gần như chắc chắn đồng ý.
+# t6@Sản xuất|Stop the Line|Kỹ sư và quản lý ca quyết định có dừng dây chuyền không.
+A|Three of the last forty units failed inspection. I recommend that we stop the line.|Ba trong bốn mươi sản phẩm vừa rồi không qua kiểm tra. Tôi đề nghị dừng dây chuyền.
+B|Three? Our contract tolerates two percent. If we stop now, we miss tonight's truck.|Ba à? Hợp đồng cho phép hai phần trăm. Dừng bây giờ thì lỡ chuyến xe tải tối nay.
+A|Three out of forty is over seven percent, and all three have the same crack.|Ba trên bốn mươi là hơn bảy phần trăm, mà cả ba đều nứt cùng một kiểu.
+B|The same crack? Then it isn't random.|Cùng một vết nứt? Vậy không phải ngẫu nhiên rồi.
+A|Exactly. My guess is that the mold is overheating. It'll only get worse as the shift goes on.|Đúng thế. Tôi đoán khuôn bị quá nhiệt. Càng về cuối ca càng tệ hơn.
+B|How long would you need?|Anh cần bao lâu?
+A|An hour to let it cool and replace the valve. Less if maintenance has the part in stock.|Một tiếng để nguội rồi thay van. Nhanh hơn nếu bên bảo trì có sẵn linh kiện.
+B|Do it. I'd rather explain a late truck than a recall.|Làm đi. Tôi thà giải thích vì sao xe trễ còn hơn giải thích vì sao phải thu hồi hàng.
+A|I'll set the last two hundred aside as well. They came out of the same mold.|Tôi cũng để riêng hai trăm cái cuối ra. Chúng cùng ra từ một khuôn.
+?|What convinces the woman that the problem is serious?|The defects are identical|The truck is already late|The customer has complained|The machine is old|=Ba sản phẩm nứt giống hệt nhau nên không thể là ngẫu nhiên.
+?|What does the man think is the cause?|Too much heat|Poor raw material|A careless worker|A power failure|="My guess is that the mold is overheating".
+?|What does the woman mean when she compares a late truck to a recall?|A short delay is the smaller problem|She has to write two reports|Recalls are no longer allowed|The truck contains recalled goods|=Giao trễ đỡ hại hơn nhiều so với thu hồi sản phẩm.
+?|Why will two hundred units be set aside?|They may have the same defect|They have been sold already|They are needed for training|They failed the inspection|="They came out of the same mold".
+# t6@Sản xuất|The Prototype|Hai người đánh giá mẫu thử một chiếc ấm điện.
+A|So this is the prototype. It's lighter than I expected.|Vậy đây là mẫu thử. Nhẹ hơn tôi tưởng.
+B|We replaced the steel base with a composite. It cuts the weight by a third and the cost by a tenth.|Chúng tôi thay đế thép bằng vật liệu tổng hợp. Giảm một phần ba trọng lượng và một phần mười chi phí.
+A|And the handle? It feels a bit loose.|Còn tay cầm? Hơi lỏng thì phải.
+B|You're the fourth person to say so. It passes every durability test, yet nobody trusts it.|Anh là người thứ tư nói vậy. Nó qua mọi bài kiểm tra độ bền, thế mà chẳng ai tin.
+A|Customers won't read your test results in the store. They'll pick it up and put it down again.|Khách đâu có đọc kết quả kiểm tra ở cửa hàng. Họ cầm lên rồi lại đặt xuống thôi.
+B|We could add a metal pin. It isn't necessary from an engineering standpoint.|Có thể thêm một chốt kim loại. Về mặt kỹ thuật thì không cần.
+A|But it would sound solid. How much?|Nhưng nghe sẽ chắc tay. Bao nhiêu tiền?
+B|Eleven cents per unit, and a two-week delay to modify the tooling.|Mười một xu mỗi chiếc, và trễ hai tuần để sửa khuôn.
+A|Eleven cents for peace of mind sounds like a bargain. I'll clear the delay with marketing.|Mười một xu để yên tâm thì quá hời. Tôi sẽ nói với bên tiếp thị về chuyện trễ.
+?|What do several people dislike about the prototype?|The handle does not feel secure|It is too heavy|It costs too much|It fails a durability test|=Nhiều người thấy tay cầm lỏng, dù nó vẫn qua bài kiểm tra độ bền.
+?|Why does the man mention test results?|To point out that shoppers never see them|To question whether they are accurate|To ask for a copy|To praise the engineers|="Customers won't read your test results in the store".
+?|What does the woman say about the metal pin?|It is not technically required|It would make the product unsafe|It is already in production|It would reduce the cost|="It isn't necessary from an engineering standpoint".
+?|What will the man most likely do?|Tell the marketing team about a new schedule|Cancel the product|Ask customers to test the handle|Return to the steel base|="I'll clear the delay with marketing".
+# t6@Vận chuyển, tồn kho|Held at Customs|Lô hàng bị giữ ở hải quan vì sai giấy tờ.
+A|The shipment from Busan is being held at customs. They say the paperwork is inconsistent.|Lô hàng từ Busan bị giữ ở hải quan. Họ nói giấy tờ không khớp.
+B|Inconsistent in what way?|Không khớp ở chỗ nào?
+A|The invoice says twelve hundred units, but the packing list says twelve hundred cartons.|Hóa đơn ghi một nghìn hai trăm chiếc, còn phiếu đóng gói ghi một nghìn hai trăm thùng.
+B|There are six in a carton, so one of those is off by a factor of six. Which is right?|Một thùng sáu chiếc, vậy một trong hai cái sai gấp sáu lần. Cái nào đúng?
+A|The invoice. If it were cartons, it wouldn't have fit in one container.|Hóa đơn. Nếu là thùng thì đã không nhét vừa một công-ten-nơ.
+B|Then ask the supplier for a corrected packing list, signed and dated today.|Vậy xin nhà cung cấp phiếu đóng gói đã sửa, ký và ghi ngày hôm nay.
+A|It's nine in the evening over there.|Bên đó đang chín giờ tối.
+B|Then we'll have it when we wake up. In the meantime, warn the stores that the promotion may start without stock.|Vậy sáng mai thức dậy là có. Trong lúc đó, báo trước cho các cửa hàng là đợt khuyến mãi có thể bắt đầu mà chưa có hàng.
+A|Or we could borrow some from the northern warehouse. They're overstocked.|Hoặc mượn một ít ở kho phía bắc. Họ đang thừa hàng.
+B|Even better. Call them first, and we may not have to warn anyone.|Càng hay. Gọi họ trước đi, có khi khỏi phải báo ai cả.
+?|What is the problem with the documents?|Two of them show different quantities|One of them has not been signed|The address is missing|They are in the wrong language|=Hóa đơn ghi số chiếc, phiếu đóng gói ghi số thùng.
+?|How does the man know which document is correct?|From the size of the container|From an earlier shipment|From a call to the supplier|From the customs officer|="If it were cartons, it wouldn't have fit in one container".
+?|Why will the corrected list not arrive right away?|The supplier's office is closed for the night|The printer is broken|Customs must approve it first|The supplier refuses to change it|="It's nine in the evening over there".
+?|What is the advantage of calling the northern warehouse?|The stores might have goods in time for the promotion|The customs fee would be lower|The supplier would be paid sooner|The promotion could be canceled|=Kho phía bắc thừa hàng, mượn được thì cửa hàng có hàng để bán khuyến mãi.
+# t6@Du lịch, khách sạn|Overbooked|Khách đến khách sạn thì hết phòng dù đã đặt.
+A|I'm terribly sorry, Ms. Laurent. We have your reservation, but we don't have your room.|Tôi vô cùng xin lỗi cô Laurent. Chúng tôi có đơn đặt phòng của cô, nhưng không còn phòng.
+B|I confirmed it twice. How is that possible?|Tôi xác nhận hai lần rồi. Sao lại có chuyện đó?
+A|A conference extended its stay by one night, and we were unable to move them.|Một đoàn hội nghị ở thêm một đêm và chúng tôi không dời họ được.
+B|So you moved me instead.|Vậy là các anh dời tôi.
+A|I'm afraid so. We've arranged a suite at the Alder, five minutes away, at our expense.|Rất tiếc là vậy. Chúng tôi đã đặt cho cô một phòng hạng sang ở khách sạn Alder, cách đây năm phút, do chúng tôi trả tiền.
+B|I have a breakfast meeting here at seven. That's precisely why I chose this hotel.|Bảy giờ sáng tôi có buổi họp ăn sáng ở đây. Chính vì vậy tôi mới chọn khách sạn này.
+A|A driver will bring you back at whatever time you like, and breakfast for your party will be complimentary.|Tài xế sẽ đưa cô quay lại vào giờ cô muốn, và bữa sáng cho cả nhóm của cô sẽ được miễn phí.
+B|There will be eight of us.|Chúng tôi có tám người đấy.
+A|Then it will be complimentary for eight.|Vậy thì miễn phí cho tám người ạ.
+B|Well, you handle bad news gracefully. I'll take the car at six thirty.|Ừm, anh báo tin xấu cũng khéo đấy. Tôi lấy xe lúc sáu giờ rưỡi.
+?|Why is there no room for Ms. Laurent?|Another group stayed longer than planned|She arrived too late|Her reservation was canceled|The room is being repaired|="A conference extended its stay by one night".
+?|Why is the location important to Ms. Laurent?|She is meeting people there in the morning|She does not like to walk|It is close to the airport|Her conference is there tonight|="I have a breakfast meeting here at seven".
+?|What does the hotel offer at no charge?|A room elsewhere, transportation, and a meal|A refund for two nights|A meeting room and a meal|A free stay on her next visit|=Phòng ở Alder, xe đưa về và bữa sáng cho tám người.
+?|How does Ms. Laurent seem to feel at the end?|Satisfied with the solution|Angry enough to complain|Worried about the cost|Confused about the time|="you handle bad news gracefully" là một lời khen.
+# t6@Sự kiện, tiệc|The Keynote Speaker Cancels|Diễn giả chính hủy trước hội nghị hai ngày.
+A|Dr. Osborne just called. She has lost her voice and can't give the keynote on Friday.|Tiến sĩ Osborne vừa gọi. Bà ấy mất giọng, không nói bài chính hôm thứ Sáu được.
+B|That's in two days. Four hundred people registered because of her.|Còn có hai ngày. Bốn trăm người đăng ký là vì bà ấy.
+A|I know. She offered to send her slides so that someone else could present them.|Tôi biết. Bà ấy đề nghị gửi bài trình chiếu để người khác nói thay.
+B|Reading another person's slides is never convincing. What about an interview instead?|Đọc bài của người khác thì chẳng bao giờ thuyết phục. Hay làm phỏng vấn?
+A|She can't speak, remember?|Bà ấy đâu nói được, nhớ không?
+B|She can type. We put her answers on the big screen while a host asks the questions.|Bà ấy gõ được mà. Ta chiếu câu trả lời lên màn hình lớn trong khi người dẫn đặt câu hỏi.
+A|That's either a disaster or the only part anyone will remember.|Cái đó hoặc là thảm họa, hoặc là phần duy nhất người ta nhớ.
+B|We'll rehearse tomorrow. If it drags, we go back to the slides.|Mai ta tập thử. Nếu lê thê quá thì quay lại phương án bài trình chiếu.
+A|I'll ask whether she's willing. She does have a wicked sense of humor in e-mails.|Tôi sẽ hỏi xem bà ấy có chịu không. Trong e-mail bà ấy hài hước lắm.
+?|Why can't Dr. Osborne give her speech?|She is unable to speak|She has another engagement|Her flight was canceled|She has not finished her slides|="She has lost her voice".
+?|What does the woman suggest?|Displaying typed answers to live questions|Postponing the conference|Refunding the registration fees|Playing a recorded speech|=Người dẫn hỏi, bà gõ câu trả lời hiện lên màn hình lớn.
+?|What will happen if the rehearsal goes badly?|Someone else will present the slides|The event will be canceled|The woman will give a speech|Another expert will be invited|="If it drags, we go back to the slides".
+?|Why does the man mention Dr. Osborne's e-mails?|To suggest that the idea could work|To complain about their length|To explain why she is late|To prove that she is ill|=Bà viết e-mail rất hài hước, nên trả lời bằng chữ có thể sẽ hay.
+# t6@Sức khỏe, phúc lợi|Using Up Vacation Days|Phòng nhân sự nhắc nhân viên lâu ngày chưa nghỉ phép.
+A|Ms. Brandt, our records show that you haven't taken a single day off in fourteen months.|Cô Brandt, hồ sơ cho thấy mười bốn tháng nay cô chưa nghỉ ngày nào.
+B|Is that a problem? I assumed the company would be pleased.|Có vấn đề gì sao? Tôi cứ tưởng công ty phải vui chứ.
+A|On the contrary. Unused leave counts as a debt on our books, and exhausted people make expensive mistakes.|Ngược lại. Ngày phép chưa dùng là một khoản nợ trên sổ sách, còn người kiệt sức thì gây ra lỗi tốn kém.
+B|If I leave for two weeks, nobody else knows how to run the monthly reports.|Nếu tôi nghỉ hai tuần thì không ai biết chạy báo cáo tháng.
+A|That worries me even more. What would we do if you were ill?|Điều đó còn khiến tôi lo hơn. Nếu cô ốm thì chúng tôi làm thế nào?
+B|I've never thought of it that way.|Tôi chưa từng nghĩ theo hướng đó.
+A|Then here's my proposal. Spend this month teaching Celia the reports, and take the first half of next month off.|Vậy tôi đề nghị thế này. Tháng này cô dạy Celia làm báo cáo, rồi nửa đầu tháng sau cô nghỉ.
+B|And if she runs into trouble?|Còn nếu Celia gặp trục trặc?
+A|She'll figure it out, or we'll have a late report. The company has survived worse.|Celia sẽ tự xoay xở, hoặc báo cáo trễ. Công ty từng qua chuyện tệ hơn rồi.
+?|Why is the man speaking to Ms. Brandt?|She has not used her vacation time|She has made an expensive mistake|She has been absent too often|She asked for two weeks off|="you haven't taken a single day off in fourteen months".
+?|What worries the man more than the unused leave?|Only one person can do a certain task|The monthly reports contain errors|Ms. Brandt has been ill|Celia wants to resign|=Không ai khác biết chạy báo cáo tháng.
+?|What should Ms. Brandt do this month?|Train a colleague|Take two weeks off|Prepare a budget|See a doctor|="Spend this month teaching Celia the reports".
+?|What does the man imply about a late report?|It would not be a serious matter|It would have to be explained to the board|It would be Ms. Brandt's fault|It has never happened before|="The company has survived worse".
+# t6@Truyền thông, quảng cáo|A Slogan That Backfired|Khẩu hiệu quảng cáo bị khách hiểu theo nghĩa khác.
+A|Have you seen the comments on our new slogan? "You'll never want another one."|Chị xem bình luận về khẩu hiệu mới chưa? "Bạn sẽ không bao giờ muốn cái thứ hai."
+B|I thought the client loved it.|Tôi tưởng khách hàng thích mê mà.
+A|They did, until people started posting photos of broken toasters with those exact words.|Có thích, tới khi người ta đăng ảnh máy nướng bánh hỏng kèm đúng câu đó.
+B|Ouch. So it reads as a warning.|Ui. Vậy đọc lên thành lời cảnh báo.
+A|Precisely. We tested it for clarity, but nobody tested it for sarcasm.|Chính xác. Ta thử xem nó có rõ nghĩa không, mà không ai thử xem nó có bị mỉa không.
+B|Do we pull the campaign?|Có gỡ chiến dịch không?
+A|The billboards are paid for until August. I'd rather play along with the joke.|Bảng quảng cáo đã trả tiền tới tháng 8. Tôi muốn hùa theo trò đùa thì hơn.
+B|How so?|Là sao?
+A|We answer each photo with a free replacement and the line, "All right, maybe one more."|Mỗi bức ảnh ta đáp lại bằng một máy mới miễn phí kèm câu: "Thôi được, có lẽ thêm một cái nữa."
+B|That could cost a fortune, but it's cheaper than the reputation damage. Let's see what the client says.|Cái đó có thể tốn cả đống tiền, nhưng rẻ hơn mất uy tín. Để xem khách hàng nói sao.
+?|What is wrong with the slogan?|It can be understood in a negative way|It is too long for a billboard|It was copied from a competitor|It is difficult to translate|=Đặt cạnh ảnh máy hỏng, câu đó thành "dùng một lần là sợ".
+?|What did the agency fail to do?|Check whether people might mock the phrase|Ask the client for approval|Pay for the billboards|Test whether the phrase was clear|="nobody tested it for sarcasm".
+?|What does the man suggest?|Responding with humor and free products|Removing every billboard|Suing the people who posted photos|Writing a new slogan|=Tặng máy mới kèm câu "All right, maybe one more".
+?|What does the woman think about the suggestion?|It is costly but probably worth it|It is certain to fail|It is illegal|It should have been tried in August|="That could cost a fortune, but it's cheaper than the reputation damage".
+# t6@Nghiên cứu thị trường|Reading the Survey|Hai người đọc kết quả khảo sát và nghi ngờ con số.
+A|Ninety-two percent of respondents say they're satisfied. We should put that on the homepage.|Chín mươi hai phần trăm người trả lời nói họ hài lòng. Ta nên đưa lên trang chủ.
+B|How many responded?|Bao nhiêu người trả lời?
+A|About three hundred, out of eleven thousand customers.|Khoảng ba trăm, trong mười một nghìn khách hàng.
+B|And where was the survey posted?|Khảo sát đăng ở đâu?
+A|In the loyalty app. Ah. I see what you're getting at.|Trong ứng dụng khách thân thiết. À. Tôi hiểu ý chị rồi.
+B|People who dislike us don't have the app. We asked our friends whether they like us.|Người không thích mình đâu có cài ứng dụng. Ta đang hỏi bạn bè xem họ có quý mình không.
+A|So the figure is worthless?|Vậy con số này vô giá trị à?
+B|Not worthless. The eight percent interest me. If even loyal customers complain about delivery, imagine the others.|Không vô giá trị. Tôi quan tâm tám phần trăm kia. Nếu cả khách trung thành còn than về giao hàng thì hãy tưởng tượng những người khác.
+A|Then forget the homepage. I'll contact people who stopped buying from us last year.|Vậy thôi khỏi trang chủ. Tôi sẽ liên hệ những người đã ngừng mua của mình năm ngoái.
+B|Now that is a survey I'd like to read.|Khảo sát đó thì tôi muốn đọc đấy.
+?|Why does the woman doubt the result?|Only loyal customers were likely to answer|The questions were unclear|The figures were added incorrectly|Too many people responded|=Khảo sát chỉ đăng trong ứng dụng khách thân thiết.
+?|What do the eight percent complain about?|Delivery|Prices|The app|The homepage|="If even loyal customers complain about delivery".
+?|Who will the man contact next?|Former customers|New customers|App developers|Delivery drivers|="people who stopped buying from us last year".
+# t6@Mở rộng kinh doanh|Is the Franchise Worth It?|Hai chị em bàn chuyện mua nhượng quyền quán cà phê.
+A|The franchise fee is sixty thousand, and they take six percent of our sales on top of that.|Phí nhượng quyền là sáu mươi nghìn, ngoài ra họ lấy sáu phần trăm doanh số của mình.
+B|Of sales, not of profit? So we'd owe them money even in a month when we lose some.|Doanh số chứ không phải lợi nhuận? Vậy tháng nào lỗ mình vẫn phải trả họ.
+A|Correct. In return we get the name, the training, and their suppliers.|Đúng. Đổi lại mình có tên tuổi, đào tạo và nhà cung cấp của họ.
+B|Are we free to add our own recipes?|Mình có được thêm món riêng không?
+A|Not without permission. Every shop has to serve the same menu.|Không, trừ khi xin phép. Tiệm nào cũng phải bán cùng thực đơn.
+B|Then Grandmother's almond cake is out, and that's the reason people come to us now.|Vậy là bỏ bánh hạnh nhân của bà, mà đó là lý do bây giờ khách tìm tới mình.
+A|I know. But our little shop has never earned enough for the two of us.|Em biết. Nhưng tiệm nhỏ của mình chưa bao giờ kiếm đủ cho cả hai.
+B|What if we sold the cake to their shops instead of joining them?|Nếu mình bán bánh cho các tiệm của họ thay vì gia nhập thì sao?
+A|I hadn't considered that. They have forty branches within driving distance.|Em chưa nghĩ tới. Họ có bốn mươi chi nhánh trong tầm lái xe tới được.
+B|Bring a cake to the meeting on Monday, and leave the checkbook at home.|Thứ Hai đi họp thì mang theo một cái bánh, còn sổ séc để ở nhà.
+?|What concerns the woman about the six percent?|It must be paid even when the shop loses money|It is higher than other franchises charge|It increases every year|It does not include training|=Tính trên doanh số chứ không trên lợi nhuận, nên lỗ vẫn phải trả.
+?|What would the family have to give up?|A family recipe|Their present suppliers' discount|Their training program|A second branch|=Thực đơn phải giống nhau nên phải bỏ bánh hạnh nhân của bà.
+?|What does the speaker mean by "leave the checkbook at home"?|They should not buy the franchise yet|They have run out of money|The meeting will be short|The cake is free|=Mang bánh đi chào hàng, chưa trả phí nhượng quyền.
+# t6@Cộng đồng, môi trường|The Bus Lane Debate|Chủ tiệm và người quy hoạch nói về làn xe buýt.
+A|If you turn that lane over to buses, my customers will have nowhere to park.|Nếu thành phố dành làn đó cho xe buýt thì khách của tôi không có chỗ đỗ.
+B|I understand the concern. May I ask how many of them come by car?|Tôi hiểu nỗi lo của anh. Cho tôi hỏi bao nhiêu khách đi ô tô tới?
+A|Most of them, I'd say. Seven out of ten.|Tôi nghĩ là đa số. Mười người thì bảy.
+B|We counted for two weeks in October. On your block, it was closer to two out of ten.|Hồi tháng 10 chúng tôi đếm trong hai tuần. Ở dãy phố của anh thì gần hai trên mười.
+A|That can't be right.|Không thể nào.
+B|Shop owners nearly always overestimate it, because drivers are the ones who complain about parking.|Chủ tiệm hầu như luôn đoán cao hơn, vì người lái xe mới là người than về chỗ đỗ.
+A|Even so, two out of ten is still a fifth of my income.|Dù vậy, hai trên mười vẫn là một phần năm thu nhập của tôi.
+B|Which is why we'd open the lot behind the library, free for the first hour.|Chính vì thế chúng tôi sẽ mở bãi xe sau thư viện, miễn phí giờ đầu.
+A|Put that in writing, with a date, and I'll stop collecting signatures.|Chị ghi điều đó bằng văn bản, có ngày cụ thể, thì tôi sẽ thôi thu thập chữ ký.
+?|What did the city's count show?|Few customers arrive by car|Most customers take the bus|The street is unsafe|Parking is too expensive|="it was closer to two out of ten".
+?|According to the woman, why do shop owners guess wrong?|They hear mainly from drivers|They do not live nearby|They use old figures|They are too busy to count|="drivers are the ones who complain about parking".
+?|What has the man most likely been doing?|Organizing a protest against the plan|Counting cars on the street|Building a parking lot|Working at the library|="I'll stop collecting signatures", tức là đang vận động phản đối.
+?|What does the man ask for?|A written promise with a date|A free parking permit|A copy of the survey|A payment for lost income|="Put that in writing, with a date".
+# t6@Báo cáo|The Missing Page|Báo cáo thường niên phát hiện sai trước giờ in.
+A|The annual report goes to the printer at five. Have you had a chance to proofread it?|Năm giờ là báo cáo thường niên đi in. Chị kịp đọc soát chưa?
+B|I have, and there's a discrepancy. Page six says revenue rose nine percent. The table on page thirty says six.|Rồi, và có chỗ lệch. Trang sáu ghi doanh thu tăng chín phần trăm. Bảng ở trang ba mươi ghi sáu.
+A|One of them must have been typed upside down. Which figure did the auditors approve?|Chắc một cái bị gõ ngược. Kiểm toán duyệt con số nào?
+B|Six. So the good news on page six is, unfortunately, wrong.|Sáu. Vậy nên tin vui ở trang sáu tiếc là sai.
+A|And the chairperson's letter quotes it in the very first line.|Mà thư của chủ tịch lại trích nó ngay dòng đầu.
+B|Then she has to approve the correction herself. We can't put words in her mouth.|Vậy bà ấy phải tự duyệt chỗ sửa. Ta không thể tự ý viết lời cho bà ấy.
+A|She's on a plane until four thirty.|Bốn giờ rưỡi bà ấy mới xuống máy bay.
+B|Can the printer wait until morning?|Nhà in chờ tới sáng được không?
+A|For a fee. I'll call them now. A late report is embarrassing, but a false one is a legal matter.|Được, nếu trả thêm phí. Tôi gọi ngay đây. Báo cáo trễ thì xấu hổ, còn báo cáo sai là chuyện pháp lý.
+B|And next year, let's ask someone who hates numbers to read it first. They notice everything.|Và sang năm, nhờ ai ghét con số đọc trước đi. Họ để ý hết mọi thứ.
+?|What is wrong with the report?|Two pages give different figures|A page was printed upside down|The auditors have not approved it|The letter is too long|=Trang 6 ghi 9%, bảng trang 30 ghi 6%.
+?|What was the actual increase in revenue?|Six percent|Nine percent|Three percent|Thirty percent|=Kiểm toán duyệt con số 6.
+?|Why can't the letter be corrected immediately?|The person who signed it cannot be reached|The printer has already started|The auditors are out of the office|The file has been lost|=Chủ tịch đang trên máy bay tới 4 giờ rưỡi và phải tự duyệt.
+?|What will the man ask the printing company to do?|Delay the job for an extra charge|Print the report in two parts|Correct the figure on page six|Return the money|="For a fee. I'll call them now".
+# t6@Báo cáo|Bad News, Good Slide|Nhân viên chuẩn bị báo kết quả thử nghiệm thất bại.
+A|The board meets tomorrow, and I have to tell them that the pilot program failed.|Mai hội đồng quản trị họp, và tôi phải báo là chương trình thử nghiệm thất bại.
+B|Did it fail, or did it give an answer you didn't want?|Thất bại, hay là cho ra câu trả lời bạn không muốn?
+A|Is there a difference?|Có khác gì nhau sao?
+B|A big one. We spent forty thousand to learn that customers won't pay for same-day delivery.|Khác nhiều. Ta tốn bốn mươi nghìn để biết khách không chịu trả tiền cho giao hàng trong ngày.
+A|That sounds like an excuse.|Nghe như bao biện.
+B|Not if you compare it with the full launch, which would have cost two million.|Không, nếu đem so với việc triển khai toàn bộ, vốn sẽ tốn hai triệu.
+A|So the first slide should show both numbers side by side.|Vậy trang đầu nên để hai con số cạnh nhau.
+B|Yes, and the second should say what you recommend. Boards forgive losses, but not surprises without a plan.|Đúng, và trang thứ hai ghi bạn đề xuất gì. Hội đồng tha thứ cho thua lỗ, chứ không tha cho chuyện bất ngờ mà không có kế hoạch.
+A|I recommend that we drop the idea and improve the two-day service.|Tôi đề xuất bỏ ý tưởng đó và cải thiện dịch vụ giao trong hai ngày.
+B|Then you're not bringing bad news. You're bringing a decision.|Vậy là bạn không mang tin xấu tới. Bạn mang tới một quyết định.
+?|What did the pilot program show?|Customers are unwilling to pay for faster delivery|Two-day delivery is too slow|The company needs more drivers|The board dislikes new ideas|="customers won't pay for same-day delivery".
+?|Why does the woman mention two million?|To show how much money the test saved|To suggest a larger budget|To estimate next year's sales|To criticize the board|=Thử nghiệm tốn 40 nghìn nhưng tránh được khoản triển khai 2 triệu.
+?|According to the woman, what do boards dislike most?|Unexpected problems with no proposed solution|Any financial loss|Long presentations|Numbers on the first slide|="Boards forgive losses, but not surprises without a plan".
+?|What will the man recommend?|Improving an existing service|Repeating the test next year|Launching same-day delivery|Reducing the delivery staff|="drop the idea and improve the two-day service".

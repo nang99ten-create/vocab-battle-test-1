@@ -1168,3 +1168,343 @@ en-t3|eastern||They live in the eastern part of the country.|Họ sống ở ph�
 en-t3|pupil||The teacher knows every pupil in the class.|Cô giáo biết từng học sinh trong lớp.
 en-t3|bite||The dog bit my leg.|Con chó đã cắn chân tôi.
 en-t3|shell||The children collected shells on the beach.|Bọn trẻ nhặt vỏ sò trên bãi biển.
+en-t6|morale||Staff morale improved after the manager began holding weekly meetings.|Tinh thần làm việc của nhân viên tốt lên sau khi quản lý bắt đầu họp hằng tuần.
+en-t6|chairperson||The chairperson asked everyone to keep their comments short.|Chủ tọa yêu cầu mọi người phát biểu ngắn gọn.
+en-t6|paralegal||The paralegal spent two days preparing documents for the trial.|Trợ lý luật sư mất hai ngày chuẩn bị giấy tờ cho phiên tòa.
+en-t6|dignitary||A foreign dignitary will visit our research center next month.|Một quan khách cấp cao nước ngoài sẽ thăm trung tâm nghiên cứu của chúng ta tháng tới.
+en-t6|reputable||Always buy electrical equipment from a reputable dealer.|Luôn mua thiết bị điện từ đại lý có uy tín.
+en-t6|refrain||Passengers are asked to refrain from using their phones during takeoff.|Hành khách được yêu cầu không dùng điện thoại khi máy bay cất cánh.
+en-t6|sue||The customer threatened to sue the company over the faulty heater.|Khách hàng dọa kiện công ty vì chiếc máy sưởi bị lỗi.
+en-t6|loyalty||We thank our clients for their loyalty over the past ten years.|Chúng tôi cảm ơn lòng trung thành của khách hàng suốt mười năm qua.
+en-t6|interfere||The noise from the street may interfere with the recording.|Tiếng ồn ngoài phố có thể gây nhiễu cho buổi thu âm.
+en-t6|disrupt||Heavy snow could disrupt deliveries for the rest of the week.|Tuyết dày có thể làm gián đoạn giao hàng tới hết tuần.
+en-t6|cooperative||The farmers formed a cooperative so that they could share equipment.|Nông dân lập hợp tác xã để dùng chung thiết bị.
+en-t6|empower||Good managers empower their teams to make decisions.|Quản lý giỏi trao quyền cho nhóm tự quyết định.
+en-t6|arbitration||Both sides agreed to settle the dispute through arbitration.|Hai bên đồng ý giải quyết tranh chấp qua trọng tài.
+en-t6|expedite||We can expedite your order for an additional fee of ten dollars.|Chúng tôi có thể đẩy nhanh đơn hàng của bạn với phí thêm mười đô la.
+en-t6|negotiator||An experienced negotiator listens more than she speaks.|Một người đàm phán giàu kinh nghiệm nghe nhiều hơn nói.
+en-t6|enforceable||A spoken agreement is not always legally enforceable.|Thỏa thuận miệng không phải lúc nào cũng có thể thi hành về mặt pháp lý.
+en-t6|underpin||Accurate figures underpin every recommendation in this report.|Số liệu chính xác là nền tảng cho mọi đề xuất trong báo cáo này.
+en-t6|competent||We need a competent accountant who can start immediately.|Chúng tôi cần một kế toán thạo việc có thể bắt đầu ngay.
+en-t6|credible||The witness gave a credible explanation of what had happened.|Nhân chứng đưa ra lời giải thích đáng tin về chuyện đã xảy ra.
+en-t6|outgoing||The outgoing director introduced her successor to the staff.|Giám đốc sắp mãn nhiệm giới thiệu người kế nhiệm với nhân viên.
+en-t6|unreliable||The old delivery van has become too unreliable for long trips.|Chiếc xe giao hàng cũ đã quá thất thường, không đi xa được.
+en-t6|embody||The founders embody the values that the company was built on.|Những người sáng lập là hiện thân của các giá trị làm nên công ty.
+en-t6|disposition||Her calm disposition makes her ideal for customer service.|Tính khí điềm tĩnh khiến cô rất hợp làm chăm sóc khách hàng.
+en-t6|dependable||He is the most dependable member of our night shift.|Anh ấy là người đáng tin cậy nhất ca đêm của chúng tôi.
+en-t6|convey||Please convey our thanks to everyone who helped with the move.|Xin chuyển lời cảm ơn của chúng tôi tới mọi người đã giúp dọn chỗ.
+en-t6|deed||The deed to the property is kept in a safe at the bank.|Chứng thư của bất động sản được giữ trong két ở ngân hàng.
+en-t6|transmit||The sensors transmit data to the control room every minute.|Các cảm biến truyền dữ liệu về phòng điều khiển mỗi phút.
+en-t6|fluent||Applicants must be fluent in both English and Vietnamese.|Ứng viên phải thạo cả tiếng Anh lẫn tiếng Việt.
+en-t6|accusation||The company denied the accusation that it had copied the design.|Công ty phủ nhận lời buộc tội đã sao chép thiết kế.
+en-t6|affirmative||We were relieved to receive an affirmative answer from the bank.|Chúng tôi nhẹ nhõm khi nhận câu trả lời đồng ý từ ngân hàng.
+en-t6|overstate||It would be hard to overstate the importance of this contract.|Khó mà nói quá về tầm quan trọng của hợp đồng này.
+en-t6|restate||Could you restate the question so that everyone can hear it?|Bạn nói lại câu hỏi để mọi người cùng nghe được không?
+en-t6|merchant||The merchant will receive payment within three working days.|Thương nhân sẽ nhận được tiền trong ba ngày làm việc.
+en-t6|unsecured||Banks charge higher interest on unsecured loans.|Ngân hàng tính lãi cao hơn với khoản vay không bảo đảm.
+en-t6|negotiable||The asking price is negotiable if you can pay in cash.|Giá rao có thể thương lượng nếu bạn trả tiền mặt.
+en-t6|reimbursement||Submit your receipts by Friday to receive reimbursement this month.|Nộp hóa đơn trước thứ Sáu để được hoàn chi phí trong tháng này.
+en-t6|marketable||She took a course to learn more marketable skills.|Cô học một khóa để có thêm kỹ năng dễ xin việc.
+en-t6|subsidize||The city will subsidize bus tickets for elderly residents.|Thành phố sẽ trợ giá vé xe buýt cho người cao tuổi.
+en-t6|devaluation||The devaluation of the currency made imported goods more expensive.|Việc phá giá tiền tệ khiến hàng nhập đắt hơn.
+en-t6|salespeople||Our salespeople receive a bonus when they meet their targets.|Đội ngũ bán hàng của chúng tôi được thưởng khi đạt chỉ tiêu.
+en-t6|refundable||The deposit is refundable if you cancel two weeks in advance.|Tiền cọc được hoàn lại nếu bạn hủy trước hai tuần.
+en-t6|overcharge||Check the bill carefully in case they overcharge you.|Hãy kiểm tra kỹ hóa đơn phòng khi họ tính dư tiền.
+en-t6|externality||Pollution is a classic example of a negative externality.|Ô nhiễm là ví dụ kinh điển của ngoại tác tiêu cực.
+en-t6|surpass||This year's profits are expected to surpass last year's record.|Lợi nhuận năm nay dự kiến vượt kỷ lục năm ngoái.
+en-t6|bookkeeping||A small shop can do its own bookkeeping with this program.|Một cửa hàng nhỏ có thể tự ghi sổ sách bằng chương trình này.
+en-t6|progressive||The firm is known for its progressive policies on parental leave.|Công ty nổi tiếng với chính sách tiến bộ về nghỉ chăm con.
+en-t6|pending||Your application is still pending and will be reviewed next week.|Đơn của bạn vẫn đang chờ xử lý và sẽ được xét vào tuần tới.
+en-t6|allegedly||The former clerk allegedly changed the figures in the report.|Nhân viên cũ bị cho là đã sửa số liệu trong báo cáo.
+en-t6|tactical||Lowering the price was a tactical move to attract new customers.|Hạ giá là nước đi chiến thuật để thu hút khách mới.
+en-t6|decree||The government issued a decree limiting the use of plastic bags.|Chính phủ ban hành sắc lệnh hạn chế dùng túi ni lông.
+en-t6|citizenship||She applied for citizenship after living there for eight years.|Cô xin quyền công dân sau tám năm sống ở đó.
+en-t6|surveillance||The parking garage is under video surveillance day and night.|Nhà để xe được giám sát bằng camera cả ngày lẫn đêm.
+en-t6|sovereignty||The two countries signed a treaty respecting each other's sovereignty.|Hai nước ký hiệp ước tôn trọng chủ quyền của nhau.
+en-t6|dismissal||Sharing passwords can lead to immediate dismissal.|Chia sẻ mật khẩu có thể dẫn tới bị sa thải ngay.
+en-t6|ideological||Their disagreement was practical rather than ideological.|Bất đồng của họ là về thực tế chứ không phải về hệ tư tưởng.
+en-t6|disastrous||Ignoring the warning could have disastrous consequences.|Bỏ qua lời cảnh báo có thể gây hậu quả thảm khốc.
+en-t6|electorate||The mayor promised the electorate that taxes would not rise.|Thị trưởng hứa với cử tri rằng thuế sẽ không tăng.
+en-t6|clout||Large buyers have enough clout to demand lower prices.|Người mua lớn có đủ sức nặng để đòi giá thấp hơn.
+en-t6|confrontation||He prefers to discuss problems early and avoid confrontation.|Anh thích bàn vấn đề từ sớm để tránh đối đầu.
+en-t6|unauthorized||No unauthorized person may enter the laboratory.|Người không được phép không được vào phòng thí nghiệm.
+en-t6|dissident||The book tells the story of a dissident who left the country.|Cuốn sách kể về một người bất đồng chính kiến rời đất nước.
+en-t6|paramilitary||The article describes how a paramilitary group was dissolved.|Bài báo mô tả cách một nhóm bán quân sự bị giải tán.
+en-t6|reformist||The reformist candidate promised to simplify the tax system.|Ứng viên theo phái cải cách hứa đơn giản hóa hệ thống thuế.
+en-t6|unanimous||The board's decision to approve the budget was unanimous.|Hội đồng quản trị nhất trí hoàn toàn thông qua ngân sách.
+en-t6|circuit||Too many heaters on one circuit can cut off the power.|Quá nhiều máy sưởi trên một mạch điện có thể làm mất điện.
+en-t6|mobility||The new wheelchair gives patients greater mobility.|Chiếc xe lăn mới giúp bệnh nhân đi lại dễ hơn.
+en-t6|hydrogen||The company is testing buses that run on hydrogen.|Công ty đang thử nghiệm xe buýt chạy bằng hy-đrô.
+en-t6|dioxide||Trees absorb carbon dioxide and release oxygen.|Cây hấp thụ khí các-bô-níc và thải ra ô-xy.
+en-t6|interactive||Visitors enjoyed the interactive displays at the science museum.|Khách thích các mô hình tương tác ở bảo tàng khoa học.
+en-t6|selective||The program is highly selective and accepts only twenty people.|Chương trình tuyển rất kỹ, chỉ nhận hai mươi người.
+en-t6|configuration||Changing the configuration of the network took all weekend.|Thay đổi cấu hình mạng mất cả cuối tuần.
+en-t6|reproduce||Engineers could not reproduce the error in the laboratory.|Các kỹ sư không tái tạo được lỗi trong phòng thí nghiệm.
+en-t6|sustainability||Investors now ask companies about sustainability as well as profit.|Nhà đầu tư giờ hỏi công ty về tính bền vững chứ không chỉ lợi nhuận.
+en-t6|analytic||The job requires strong analytic skills and attention to detail.|Công việc đòi hỏi kỹ năng phân tích tốt và sự tỉ mỉ.
+en-t6|reinforcement||The bridge needs reinforcement before heavy trucks can use it.|Cây cầu cần gia cố trước khi xe tải nặng đi qua.
+en-t6|environmentally||Customers are willing to pay more for environmentally friendly products.|Khách sẵn sàng trả thêm cho sản phẩm thân thiện với môi trường.
+en-t6|cordless||This cordless drill works for three hours on a single charge.|Chiếc khoan không dây này chạy được ba tiếng mỗi lần sạc.
+en-t6|telecommunication||The storm damaged telecommunication lines across the island.|Cơn bão làm hỏng đường dây viễn thông khắp đảo.
+en-t6|accuracy||Please check the accuracy of these figures before the meeting.|Hãy kiểm tra độ chính xác của các con số này trước cuộc họp.
+en-t6|approximate||The map shows the approximate location of the new warehouse.|Bản đồ cho thấy vị trí gần đúng của nhà kho mới.
+en-t6|rider||Every rider must wear a helmet, even on short trips.|Người lái xe nào cũng phải đội mũ bảo hiểm, kể cả đi gần.
+en-t6|incoming||The receptionist answers all incoming calls before nine o'clock.|Lễ tân trả lời mọi cuộc gọi đến trước chín giờ.
+en-t6|sedan||She rented a four-door sedan for the business trip.|Cô thuê một chiếc xe bốn cửa cho chuyến công tác.
+en-t6|getaway||The hotel offers a discount on weekend getaway packages.|Khách sạn giảm giá gói nghỉ ngắn cuối tuần.
+en-t6|exotic||The restaurant is famous for desserts made with exotic fruit.|Nhà hàng nổi tiếng với món tráng miệng làm từ trái cây ngoại lai.
+en-t6|healthful||The cafeteria now offers more healthful choices at lunch.|Nhà ăn giờ có nhiều món tốt cho sức khỏe hơn vào bữa trưa.
+en-t6|drain||Running several programs at once will drain the battery quickly.|Chạy nhiều chương trình cùng lúc sẽ làm pin cạn nhanh.
+en-t6|antique||The lobby is decorated with antique furniture from France.|Sảnh được trang trí bằng đồ gỗ cổ từ Pháp.
+en-t6|bulb||The maintenance team will replace the broken bulb this afternoon.|Đội bảo trì sẽ thay bóng đèn hỏng chiều nay.
+en-t6|hazard||Loose cables on the floor are a safety hazard.|Dây cáp lòng thòng trên sàn là mối nguy hiểm.
+en-t6|fatigue||Drivers must take regular breaks to prevent fatigue.|Tài xế phải nghỉ đều đặn để tránh mệt mỏi.
+en-t6|hygiene||Kitchen staff are trained in food safety and hygiene.|Nhân viên bếp được đào tạo về an toàn và vệ sinh thực phẩm.
+en-t6|deficiency||The inspection revealed a serious deficiency in the alarm system.|Đợt kiểm tra cho thấy thiếu sót nghiêm trọng ở hệ thống báo động.
+en-t6|corrective||The manager promised to take corrective action within a week.|Quản lý hứa sẽ có biện pháp khắc phục trong vòng một tuần.
+en-t6|thrill||It was a thrill to see our product in the store window.|Thật hồi hộp khi thấy sản phẩm của mình trong tủ kính cửa hàng.
+en-t6|frustration||Customers expressed their frustration at the long delays.|Khách hàng bày tỏ sự bực bội vì chờ quá lâu.
+en-t6|disgust||The dirty kitchen would disgust any health inspector.|Căn bếp bẩn đó khiến thanh tra y tế nào cũng ghê tởm.
+en-t6|perpetual||The city center seems to be in a state of perpetual construction.|Trung tâm thành phố dường như lúc nào cũng đang xây dựng.
+en-t6|fret||Do not fret about small mistakes in the first draft.|Đừng băn khoăn về những lỗi nhỏ trong bản nháp đầu.
+en-t6|hesitant||Many shoppers are hesitant to buy furniture online.|Nhiều người mua sắm còn do dự khi mua đồ gỗ qua mạng.
+en-t6|apprehensive||New employees often feel apprehensive on their first day.|Nhân viên mới thường e ngại trong ngày đầu tiên.
+en-t6|artistic||The poster won a prize for its artistic design.|Tấm áp phích đoạt giải nhờ thiết kế giàu tính nghệ thuật.
+en-t6|circus||The circus will perform in the city for only three nights.|Đoàn xiếc chỉ biểu diễn ở thành phố ba đêm.
+en-t6|rehearsal||All speakers must attend the rehearsal on Thursday morning.|Mọi diễn giả phải dự buổi diễn tập sáng thứ Năm.
+en-t6|intrigue||The strange advertisement was meant to intrigue young readers.|Quảng cáo lạ lùng đó nhằm gây tò mò cho độc giả trẻ.
+en-t6|acclaim||Her first novel received international acclaim.|Tiểu thuyết đầu tay của cô được quốc tế hoan nghênh.
+en-t6|athletic||The store sells athletic shoes at reasonable prices.|Cửa hàng bán giày thể thao giá phải chăng.
+en-t6|hurdle||Getting a permit was the biggest hurdle we had to overcome.|Xin giấy phép là rào cản lớn nhất chúng tôi phải vượt qua.
+en-t6|contestant||Each contestant has five minutes to present an idea.|Mỗi thí sinh có năm phút để trình bày ý tưởng.
+en-t6|merit||Promotions are based on merit, not on years of service.|Thăng chức dựa trên năng lực, không phải số năm làm việc.
+en-t6|inspiration||The designer finds inspiration in old photographs.|Nhà thiết kế tìm cảm hứng từ những bức ảnh cũ.
+en-t6|ideology||The two parties share the same ideology but differ on taxes.|Hai đảng chung hệ tư tưởng nhưng khác nhau về thuế.
+en-t6|probable||A power failure is the most probable cause of the delay.|Mất điện là nguyên nhân có khả năng nhất gây ra chậm trễ.
+en-t6|prejudice||The hiring process should be free from prejudice.|Quá trình tuyển dụng nên không có định kiến.
+en-t6|factual||The report should contain factual information, not opinions.|Báo cáo nên chứa thông tin thực tế, không phải ý kiến.
+en-t6|reconsider||We hope that you will reconsider your decision to resign.|Chúng tôi mong bạn xem xét lại quyết định nghỉ việc.
+en-t6|equate||It is a mistake to equate a high price with high quality.|Đánh đồng giá cao với chất lượng cao là sai lầm.
+en-t6|hypothetical||The trainer described a hypothetical emergency and asked for ideas.|Người huấn luyện mô tả một tình huống khẩn cấp giả định và xin ý kiến.
+en-t6|contradiction||There is a contradiction between the two versions of the contract.|Có mâu thuẫn giữa hai phiên bản hợp đồng.
+en-t6|differentiation||Product differentiation helps a small brand stand out.|Khác biệt hóa sản phẩm giúp thương hiệu nhỏ nổi bật.
+en-t6|misunderstand||Please write clearly so that no one will misunderstand the instructions.|Hãy viết rõ để không ai hiểu nhầm hướng dẫn.
+en-t6|generalization||One bad survey is not enough to support such a generalization.|Một khảo sát dở không đủ để khái quát hóa như vậy.
+en-t6|undervalue||Companies often undervalue the experience of older workers.|Các công ty thường đánh giá thấp kinh nghiệm của người lao động lớn tuổi.
+en-t6|psychology||A knowledge of psychology is useful in advertising.|Kiến thức tâm lý học rất hữu ích trong quảng cáo.
+en-t6|cognitive||Lack of sleep affects cognitive functions such as memory.|Thiếu ngủ ảnh hưởng tới chức năng nhận thức như trí nhớ.
+en-t6|handbook||The safety rules are explained on page ten of the handbook.|Quy định an toàn được giải thích ở trang mười của sổ tay.
+en-t6|specialization||Greater specialization allowed each worker to become faster.|Chuyên môn hóa cao hơn giúp mỗi công nhân làm nhanh hơn.
+en-t6|explode||The gas container could explode if it is left in the sun.|Bình ga có thể nổ nếu để ngoài nắng.
+en-t6|flexibility||Employees appreciate the flexibility of working from home.|Nhân viên thích sự linh hoạt khi làm việc tại nhà.
+en-t6|refresh||If the page does not load, refresh your browser and try again.|Nếu trang không hiện, hãy làm mới trình duyệt rồi thử lại.
+en-t6|disable||You must disable the alarm before opening the back door.|Bạn phải tắt chuông báo động trước khi mở cửa sau.
+en-t6|modification||The design was approved after a minor modification.|Thiết kế được duyệt sau một sửa đổi nhỏ.
+en-t6|elevate||Good service can elevate an ordinary meal into a special one.|Phục vụ tốt có thể nâng một bữa ăn thường thành đặc biệt.
+en-t6|enrich||Travel can enrich your understanding of other cultures.|Đi đây đó có thể làm giàu hiểu biết của bạn về các nền văn hóa khác.
+en-t6|dilute||Dilute the cleaning liquid with water before you use it.|Hãy pha loãng nước tẩy rửa trước khi dùng.
+en-t6|synergy||The merger created synergy between the design and sales teams.|Việc sáp nhập tạo sức mạnh tổng hợp giữa nhóm thiết kế và bán hàng.
+en-t6|enlarge||We plan to enlarge the parking area behind the store.|Chúng tôi dự định mở rộng bãi đỗ xe sau cửa hàng.
+en-t6|outweigh||The benefits of the new system clearly outweigh the costs.|Lợi ích của hệ thống mới rõ ràng vượt trội chi phí.
+en-t6|erode||Rising costs could erode the company's profits.|Chi phí tăng có thể bào mòn lợi nhuận công ty.
+en-t6|impair||This medicine may impair your ability to drive.|Thuốc này có thể làm giảm khả năng lái xe của bạn.
+en-t6|deteriorate||Paint will deteriorate quickly if it is stored in the heat.|Sơn sẽ nhanh hỏng nếu để ở nơi nóng.
+en-t6|fluctuate||Fuel prices fluctuate throughout the year.|Giá nhiên liệu dao động suốt năm.
+en-t6|downsize||The company was forced to downsize after losing its largest client.|Công ty buộc phải cắt giảm nhân sự sau khi mất khách hàng lớn nhất.
+en-t6|revolutionize||This battery could revolutionize the way we use electric cars.|Loại pin này có thể cách mạng hóa cách ta dùng xe điện.
+en-t6|swell||The crowd is expected to swell to ten thousand by evening.|Đám đông dự kiến tăng lên mười nghìn người vào buổi tối.
+en-t6|rainfall||Low rainfall this spring has reduced the coffee harvest.|Lượng mưa thấp mùa xuân này làm giảm vụ cà phê.
+en-t6|thunderstorm||The outdoor concert was canceled because of a thunderstorm.|Buổi hòa nhạc ngoài trời bị hủy vì bão có sấm sét.
+en-t6|forecaster||One forecaster predicts that house prices will fall next year.|Một nhà dự báo cho rằng giá nhà sẽ giảm năm sau.
+en-t6|bull||A bull escaped from the farm and blocked the main road.|Một con bò đực sổng khỏi trang trại và chặn đường chính.
+en-t6|cattle||The ranch raises cattle and sells milk to local shops.|Trang trại nuôi gia súc và bán sữa cho cửa hàng địa phương.
+en-t6|timber||The warehouse stores timber imported from Canada.|Nhà kho chứa gỗ xẻ nhập từ Canada.
+en-t6|tick||Tick the box if you would like to receive our newsletter.|Đánh dấu vào ô nếu bạn muốn nhận bản tin của chúng tôi.
+en-t6|lifestyle||The magazine gives advice on fashion, food, and lifestyle.|Tạp chí đưa lời khuyên về thời trang, ẩm thực và lối sống.
+en-t6|tribal||The museum displays tribal masks from three continents.|Bảo tàng trưng bày mặt nạ bộ lạc từ ba châu lục.
+en-t6|monument||Tourists gather around the monument in the main square.|Du khách tụ tập quanh đài tưởng niệm ở quảng trường chính.
+en-t6|nationalism||The lecture examined the rise of nationalism in the last century.|Bài giảng xem xét sự trỗi dậy của chủ nghĩa dân tộc thế kỷ trước.
+en-t6|precious||Water is becoming a precious resource in dry regions.|Nước đang trở thành tài nguyên quý giá ở vùng khô hạn.
+en-t6|brutal||The critics were brutal in their reviews of the new restaurant.|Giới phê bình rất nặng lời khi đánh giá nhà hàng mới.
+en-t6|lighter||Passengers may not pack a lighter in their checked luggage.|Hành khách không được để bật lửa trong hành lý ký gửi.
+en-t6|vague||The instructions were too vague to be of any use.|Hướng dẫn quá mơ hồ nên chẳng giúp được gì.
+en-t6|indirect||Indirect costs, such as electricity, are not included in the estimate.|Chi phí gián tiếp như tiền điện không nằm trong bản ước tính.
+en-t6|clarity||The editor praised the clarity of her writing.|Biên tập viên khen sự rõ ràng trong cách viết của cô.
+en-t6|rigid||A rigid schedule leaves no time for unexpected problems.|Lịch cứng nhắc không chừa thời gian cho việc bất ngờ.
+en-t6|tremendous||The team made a tremendous effort to finish on time.|Cả nhóm đã nỗ lực rất lớn để xong đúng hạn.
+en-t6|terrific||You did a terrific job organizing the conference.|Bạn tổ chức hội nghị tuyệt vời lắm.
+en-t6|arbitrary||The deadline seems arbitrary, since no one can explain it.|Hạn chót có vẻ tùy tiện, vì chẳng ai giải thích được.
+en-t6|persistent||A persistent caller finally reached the director.|Một người gọi kiên trì cuối cùng cũng gặp được giám đốc.
+en-t6|resemble||The new logo should not resemble that of any competitor.|Logo mới không nên giống logo của bất kỳ đối thủ nào.
+en-t6|unrelated||The two delays were caused by unrelated problems.|Hai lần chậm trễ do những vấn đề không liên quan nhau.
+en-t6|lightweight||Travelers prefer lightweight luggage with strong wheels.|Khách du lịch thích va li nhẹ có bánh xe chắc.
+en-t6|inconsistent||The quality of their work is inconsistent from month to month.|Chất lượng công việc của họ không đều giữa các tháng.
+en-t6|ineffective||The old advertising campaign proved to be ineffective.|Chiến dịch quảng cáo cũ tỏ ra không hiệu quả.
+en-t6|invaluable||Your advice was invaluable when we opened our first store.|Lời khuyên của bạn vô giá khi chúng tôi mở cửa hàng đầu tiên.
+en-t6|unpredictable||Travel times are unpredictable during the holiday season.|Thời gian đi lại rất khó đoán trong mùa lễ.
+en-t6|honestly||Please answer the survey questions as honestly as you can.|Hãy trả lời khảo sát trung thực hết mức có thể.
+en-t6|openly||Staff are encouraged to discuss their concerns openly.|Nhân viên được khuyến khích nói cởi mở về điều họ lo.
+en-t6|physically||Warehouse work is physically demanding but well paid.|Việc ở kho nặng về thể chất nhưng lương khá.
+en-t6|partially||The project was partially funded by the local government.|Dự án được chính quyền địa phương tài trợ một phần.
+en-t6|severely||The factory was severely damaged by the flood.|Nhà máy bị hư hại nghiêm trọng vì trận lụt.
+en-t6|reportedly||The two companies are reportedly discussing a merger.|Theo tin cho biết, hai công ty đang bàn chuyện sáp nhập.
+en-t6|randomly||Ten products are randomly selected and tested every day.|Mỗi ngày mười sản phẩm được chọn ngẫu nhiên để kiểm tra.
+en-t6|sharply||Sales rose sharply after the commercial was broadcast.|Doanh số tăng vọt sau khi quảng cáo được phát.
+en-t6|additionally||Additionally, members receive free delivery on all orders.|Ngoài ra, thành viên được giao hàng miễn phí mọi đơn.
+en-t6|permanently||The downtown branch will close permanently on June 30.|Chi nhánh trung tâm sẽ đóng cửa vĩnh viễn ngày 30 tháng 6.
+en-t6|globally||The brand is now sold globally in more than forty countries.|Thương hiệu này hiện bán trên toàn cầu, ở hơn bốn mươi nước.
+en-t6|hugely||The new model has been hugely popular with students.|Mẫu mới cực kỳ được sinh viên ưa chuộng.
+en-t6|wisely||The town spent the money wisely on roads and schools.|Thị trấn chi tiền khôn ngoan cho đường sá và trường học.
+en-t6|routinely||The machines are routinely inspected every three months.|Máy móc được kiểm tra định kỳ ba tháng một lần.
+en-t6|individually||Each cookie is individually wrapped to keep it fresh.|Mỗi chiếc bánh được gói riêng để giữ độ tươi.
+en-t6|internally||The position was advertised internally before it was made public.|Vị trí này được đăng trong nội bộ trước khi công khai.
+en-t6|swiftly||The company responded swiftly to the customer's complaint.|Công ty phản hồi nhanh chóng khiếu nại của khách.
+en-t6|collectively||The five stores collectively employ more than two hundred people.|Năm cửa hàng cộng lại có hơn hai trăm nhân viên.
+en-t6|internationally||Her research is internationally recognized.|Nghiên cứu của cô được quốc tế công nhận.
+en-t6|plainly||The contract plainly states that no refund will be given.|Hợp đồng ghi rõ ràng là không hoàn tiền.
+en-t6|unexpectedly||The guest speaker unexpectedly canceled an hour before the event.|Diễn giả khách mời bất ngờ hủy trước sự kiện một tiếng.
+en-t6|professionally||She handled the angry customer calmly and professionally.|Cô xử lý vị khách giận dữ một cách bình tĩnh và chuyên nghiệp.
+en-t6|statistically||The difference between the two groups is not statistically significant.|Khác biệt giữa hai nhóm không đáng kể về mặt thống kê.
+en-t6|hitherto||The letters reveal a hitherto unknown side of the artist.|Những lá thư hé lộ một mặt của họa sĩ mà tới nay chưa ai biết.
+en-t6|intently||The trainees listened intently to the safety instructions.|Các học viên chăm chú nghe hướng dẫn an toàn.
+en-t6|enthusiastically||The audience applauded enthusiastically at the end of the speech.|Khán giả vỗ tay nhiệt tình khi bài phát biểu kết thúc.
+en-t6|killer||The detective in the novel finds the killer in the last chapter.|Thám tử trong truyện tìm ra kẻ giết người ở chương cuối.
+en-t6|grave||The shortage of nurses is a matter of grave concern.|Thiếu y tá là vấn đề đáng lo ngại nghiêm trọng.
+en-t6|amateur||The photography contest is open to amateur photographers only.|Cuộc thi ảnh chỉ dành cho người chụp nghiệp dư.
+en-t6|bully||No employee should have to work with a bully.|Không nhân viên nào phải làm việc cùng kẻ bắt nạt.
+en-t6|messenger||A messenger will deliver the documents before noon.|Người đưa tin sẽ giao giấy tờ trước buổi trưa.
+en-t6|collector||A private collector bought the painting for two million dollars.|Một nhà sưu tầm tư nhân mua bức tranh với giá hai triệu đô la.
+en-t6|investigator||The insurance company sent an investigator to examine the damage.|Công ty bảo hiểm cử điều tra viên tới xem xét thiệt hại.
+en-t6|cleric||A local cleric spoke at the opening of the new hospital.|Một giáo sĩ địa phương phát biểu tại lễ khai trương bệnh viện mới.
+en-t6|correspondent||Our correspondent in Tokyo reports on business news in Asia.|Phóng viên thường trú của chúng tôi ở Tokyo đưa tin kinh doanh châu Á.
+en-t6|enthusiast||The shop is run by a cycling enthusiast.|Cửa hàng do một người đam mê đạp xe điều hành.
+en-t6|homeowner||Every homeowner on the street received a letter about the road work.|Mọi chủ nhà trên phố đều nhận thư về việc sửa đường.
+en-t6|reformer||He is remembered as a reformer who improved public schools.|Ông được nhớ tới như nhà cải cách đã làm trường công tốt hơn.
+en-t6|lifeguard||A lifeguard is on duty at the hotel pool until six.|Có nhân viên cứu hộ trực ở hồ bơi khách sạn tới sáu giờ.
+en-t6|absorb||These panels absorb sound and make the office quieter.|Những tấm này hút âm và giúp văn phòng yên tĩnh hơn.
+en-t6|prod||A friendly reminder may prod customers into paying on time.|Một lời nhắc thân thiện có thể thúc khách trả tiền đúng hạn.
+en-t6|coincide||The sale will coincide with the start of the school year.|Đợt giảm giá sẽ trùng với đầu năm học.
+en-t6|retreat||The managers met at a mountain retreat to plan the new year.|Các quản lý gặp nhau ở nơi nghỉ trên núi để lên kế hoạch năm mới.
+en-t6|await||We await your reply and hope to begin work soon.|Chúng tôi chờ hồi âm và mong sớm bắt đầu công việc.
+en-t5|planner||The city planner showed residents a map of the new park.|Người quy hoạch thành phố cho người dân xem bản đồ công viên mới.
+en-t5|electrician||An electrician will check the wiring on the third floor tomorrow.|Ngày mai thợ điện sẽ kiểm tra dây điện ở tầng ba.
+en-t5|businessperson||A successful businessperson knows when to take a risk.|Doanh nhân thành công biết khi nào nên mạo hiểm.
+en-t5|treasurer||The treasurer explained how the club spent its money this year.|Thủ quỹ giải thích câu lạc bộ đã chi tiền thế nào năm nay.
+en-t5|cutback||A cutback in the travel budget means fewer business trips.|Cắt giảm ngân sách đi lại nghĩa là ít chuyến công tác hơn.
+en-t5|punish||The new law will punish companies that pollute the river.|Luật mới sẽ phạt những công ty làm ô nhiễm sông.
+en-t5|interact||The best part of the job is the chance to interact with customers.|Phần hay nhất của công việc là được tiếp xúc với khách hàng.
+en-t5|confront||The manager had to confront an employee who was always late.|Quản lý phải nói thẳng với một nhân viên luôn đi muộn.
+en-t5|cooperate||The two departments must cooperate to finish the project on time.|Hai phòng phải hợp tác để hoàn thành dự án đúng hạn.
+en-t5|deter||Bright lights around the building help to deter thieves.|Đèn sáng quanh tòa nhà giúp ngăn kẻ trộm.
+en-t5|transparency||Investors expect transparency about how their money is used.|Nhà đầu tư mong sự minh bạch về cách dùng tiền của họ.
+en-t5|safeguard||We change our passwords every month to safeguard customer data.|Chúng tôi đổi mật khẩu mỗi tháng để bảo vệ dữ liệu khách hàng.
+en-t5|constrain||A small budget will constrain our choice of locations.|Ngân sách nhỏ sẽ hạn chế lựa chọn địa điểm của chúng tôi.
+en-t5|courteous||The hotel staff were courteous even when the lobby was crowded.|Nhân viên khách sạn vẫn lịch sự kể cả khi sảnh đông.
+en-t5|petty||The meeting was delayed by a petty argument about chairs.|Cuộc họp bị chậm vì cuộc cãi vã vụn vặt về mấy cái ghế.
+en-t5|courtesy||As a courtesy to others, please turn off your phone.|Để giữ phép lịch sự với người khác, xin hãy tắt điện thoại.
+en-t5|outright||The committee rejected the proposal outright.|Ủy ban bác bỏ thẳng đề xuất.
+en-t5|blank||Leave this space blank if you do not have a middle name.|Hãy để trống ô này nếu bạn không có tên đệm.
+en-t5|translation||The translation of the manual will be ready by Monday.|Bản dịch sổ tay hướng dẫn sẽ xong trước thứ Hai.
+en-t5|verbal||A verbal agreement is not enough; we need a signed contract.|Thỏa thuận miệng là chưa đủ; chúng tôi cần hợp đồng có chữ ký.
+en-t5|consultation||The first consultation with our lawyer is free of charge.|Buổi tư vấn đầu tiên với luật sư của chúng tôi miễn phí.
+en-t5|objection||If there is no objection, we will move on to the next item.|Nếu không ai phản đối, ta chuyển sang mục tiếp theo.
+en-t5|translator||The translator worked all night to finish the contract.|Biên dịch viên làm suốt đêm để xong bản hợp đồng.
+en-t5|hotline||Call our hotline if you need help with your new computer.|Hãy gọi đường dây nóng nếu cần trợ giúp về máy tính mới.
+en-t5|costly||Repairing the old machine would be more costly than replacing it.|Sửa máy cũ sẽ tốn kém hơn thay máy mới.
+en-t5|turnover||High staff turnover is a problem for many restaurants.|Tỷ lệ nhân viên nghỉ việc cao là vấn đề của nhiều nhà hàng.
+en-t5|promotional||We handed out promotional pens at the trade fair.|Chúng tôi phát bút quảng cáo ở hội chợ thương mại.
+en-t5|postage||The price includes postage to any address in Europe.|Giá đã gồm bưu phí tới mọi địa chỉ ở châu Âu.
+en-t5|lucrative||She turned down a lucrative job offer to start her own business.|Cô từ chối một lời mời làm việc lương cao để tự kinh doanh.
+en-t5|deductible||Business meals are only partly deductible from your taxes.|Bữa ăn công việc chỉ được khấu trừ thuế một phần.
+en-t5|airfare||The cost of the tour includes airfare and three nights in a hotel.|Giá tour gồm vé máy bay và ba đêm khách sạn.
+en-t5|economize||We can economize by printing on both sides of the paper.|Ta có thể tiết kiệm bằng cách in hai mặt giấy.
+en-t5|assault||A guard was injured in an assault outside the bank.|Một bảo vệ bị thương trong vụ hành hung ngoài ngân hàng.
+en-t5|invasion||Reading an employee's private e-mail is an invasion of privacy.|Đọc e-mail riêng của nhân viên là xâm phạm đời tư.
+en-t5|torture||International law does not allow torture under any circumstances.|Luật quốc tế không cho phép tra tấn trong bất cứ hoàn cảnh nào.
+en-t5|commissioner||The police commissioner answered questions from reporters.|Ủy viên cảnh sát trả lời câu hỏi của phóng viên.
+en-t5|socialist||The socialist party promised free medical care for everyone.|Đảng xã hội chủ nghĩa hứa chăm sóc y tế miễn phí cho mọi người.
+en-t5|legislative||The bill must go through a long legislative process.|Dự luật phải trải qua quy trình lập pháp dài.
+en-t5|conviction||She spoke with conviction about the need for change.|Cô nói đầy niềm tin về sự cần thiết phải thay đổi.
+en-t5|militia||The history book describes how a local militia defended the town.|Sách lịch sử mô tả cách dân quân địa phương bảo vệ thị trấn.
+en-t5|kidnap||In the film, two men plan to kidnap a rich banker.|Trong phim, hai người đàn ông định bắt cóc một chủ ngân hàng giàu có.
+en-t5|governmental||Several governmental agencies are working on the water problem.|Nhiều cơ quan chính phủ đang xử lý vấn đề nước.
+en-t5|accountability||The new rules increase accountability in public spending.|Quy định mới tăng trách nhiệm giải trình trong chi tiêu công.
+en-t5|unprecedented||The company is growing at an unprecedented rate.|Công ty đang tăng trưởng với tốc độ chưa từng có.
+en-t5|populist||The populist leader won votes by promising lower taxes.|Lãnh đạo dân túy giành phiếu bằng lời hứa giảm thuế.
+en-t5|insurgent||The road was closed after an insurgent attack in the north.|Con đường bị đóng sau một vụ tấn công của quân nổi dậy ở miền bắc.
+en-t5|liberalization||Trade liberalization has made imported goods cheaper.|Tự do hóa thương mại khiến hàng nhập rẻ hơn.
+en-t5|acid||Wear gloves, because the cleaning product contains acid.|Hãy đeo găng, vì sản phẩm tẩy rửa có axit.
+en-t5|automatic||The store has automatic doors and a ramp for wheelchairs.|Cửa hàng có cửa tự động và lối dốc cho xe lăn.
+en-t5|chemistry||She studied chemistry before joining the research team.|Cô học hóa học trước khi vào nhóm nghiên cứu.
+en-t5|fiber||This cereal is high in fiber and low in sugar.|Loại ngũ cốc này nhiều chất xơ và ít đường.
+en-t5|graphics||The graphics in your presentation are clear and attractive.|Đồ họa trong bài trình bày của bạn rõ ràng và bắt mắt.
+en-t5|static||Sales have remained static for the past six months.|Doanh số đứng yên suốt sáu tháng qua.
+en-t5|exploration||The company spent millions on oil exploration in the desert.|Công ty chi hàng triệu cho việc thăm dò dầu ở sa mạc.
+en-t5|reactor||Engineers shut down the reactor for its yearly inspection.|Kỹ sư tắt lò phản ứng để kiểm tra hằng năm.
+en-t5|gasoline||The delivery truck uses less gasoline than the old one.|Xe tải giao hàng này tốn ít xăng hơn xe cũ.
+en-t5|correction||The newspaper printed a correction on the second page.|Tờ báo in lời đính chính ở trang hai.
+en-t5|analytical||We are looking for someone with good analytical skills.|Chúng tôi tìm người có kỹ năng phân tích tốt.
+en-t5|proprietary||The recipe is proprietary and cannot be shared with visitors.|Công thức thuộc sở hữu riêng và không được chia sẻ với khách.
+en-t5|optimization||Route optimization saved the drivers an hour a day.|Tối ưu hóa tuyến đường giúp tài xế tiết kiệm một giờ mỗi ngày.
+en-t5|redundancy||Fifty workers were offered redundancy pay when the plant closed.|Năm mươi công nhân được trả tiền thôi việc khi nhà máy đóng cửa.
+en-t5|shield||A plastic shield protects the workers' eyes from dust.|Tấm chắn nhựa bảo vệ mắt công nhân khỏi bụi.
+en-t5|copper||The price of copper has doubled in the last two years.|Giá đồng đã tăng gấp đôi trong hai năm qua.
+en-t5|badge||Visitors must wear a badge at all times inside the building.|Khách phải luôn đeo thẻ trong tòa nhà.
+en-t5|peso||The peso has become stronger against the dollar this month.|Đồng peso mạnh lên so với đô la trong tháng này.
+en-t5|subtract||Subtract the discount before you add the tax.|Hãy trừ khoản giảm giá trước khi cộng thuế.
+en-t5|brake||The mechanic found a problem with the front brake.|Thợ máy phát hiện lỗi ở phanh trước.
+en-t5|mileage||Employees are paid for mileage when they use their own cars.|Nhân viên được trả tiền theo số dặm khi dùng xe riêng.
+en-t5|pedestrian||The bridge has a separate path for pedestrian traffic.|Cây cầu có lối riêng cho người đi bộ.
+en-t5|fry||Fry the onions for five minutes before you add the meat.|Chiên hành năm phút rồi mới cho thịt vào.
+en-t5|stapler||Someone has borrowed the stapler from the reception desk.|Có người đã mượn cái dập ghim ở bàn lễ tân.
+en-t5|prevention||The training course covers accident prevention and first aid.|Khóa đào tạo gồm phòng ngừa tai nạn và sơ cứu.
+en-t5|disability||The website is easy to use for people with a disability.|Trang web dễ dùng cho người khuyết tật.
+en-t5|vaccine||The clinic will offer the flu vaccine to staff in October.|Phòng khám sẽ tiêm vắc-xin cúm cho nhân viên vào tháng 10.
+en-t5|impairment||Guests with a hearing impairment may request a special telephone.|Khách khiếm thính có thể yêu cầu điện thoại đặc biệt.
+en-t5|endure||Travelers had to endure a six-hour delay at the airport.|Hành khách phải chịu đựng sáu tiếng chậm chuyến ở sân bay.
+en-t5|distract||Loud music can distract people who are trying to work.|Nhạc to có thể làm xao lãng người đang cố làm việc.
+en-t5|optimism||There is growing optimism that the economy will recover.|Ngày càng nhiều người lạc quan rằng kinh tế sẽ hồi phục.
+en-t5|preliminary||The preliminary results of the survey look very encouraging.|Kết quả sơ bộ của khảo sát trông rất đáng mừng.
+en-t5|subjective||Taste is subjective, so we asked two hundred people to judge.|Khẩu vị là chủ quan, nên chúng tôi nhờ hai trăm người đánh giá.
+en-t5|plausible||The supplier gave a plausible reason for the late delivery.|Nhà cung cấp đưa ra lý do nghe hợp lý cho việc giao trễ.
+en-t5|contemplate||The board will contemplate opening an office in Singapore.|Hội đồng quản trị sẽ cân nhắc mở văn phòng ở Singapore.
+en-t5|versatile||This versatile table can be used as a desk or for dining.|Chiếc bàn đa năng này dùng làm bàn làm việc hay bàn ăn đều được.
+en-t5|campus||A free bus connects the campus with the train station.|Xe buýt miễn phí nối khuôn viên trường với ga tàu.
+en-t5|competence||The test measures your competence in business English.|Bài thi đo năng lực tiếng Anh thương mại của bạn.
+en-t5|rehearse||You should rehearse your speech at least three times.|Bạn nên tập bài phát biểu ít nhất ba lần.
+en-t5|seasonal||The hotel hires seasonal workers every summer.|Mùa hè nào khách sạn cũng thuê lao động thời vụ.
+en-t5|ongoing||Because of ongoing repairs, the pool is closed this week.|Do đang sửa chữa, hồ bơi đóng cửa tuần này.
+en-t5|reinforce||The survey results reinforce our decision to lower the price.|Kết quả khảo sát củng cố quyết định giảm giá của chúng tôi.
+en-t5|simplify||The new form will simplify the application process.|Mẫu đơn mới sẽ đơn giản hóa việc nộp hồ sơ.
+en-t5|rearrange||We had to rearrange the furniture to make room for the guests.|Chúng tôi phải kê lại đồ đạc để có chỗ cho khách.
+en-t5|continent||The company has branches on every continent except Antarctica.|Công ty có chi nhánh ở mọi châu lục trừ Nam Cực.
+en-t5|super||The support team was super helpful when our system failed.|Đội hỗ trợ giúp đỡ tuyệt vời khi hệ thống của chúng tôi hỏng.
+en-t5|mild||The winter was so mild that few coats were sold.|Mùa đông ấm tới mức bán được rất ít áo khoác.
+en-t5|viable||We need a viable plan before we ask the bank for a loan.|Ta cần một kế hoạch khả thi trước khi xin vay ngân hàng.
+en-t5|excessive||Neighbors complained about the excessive noise from the factory.|Hàng xóm phàn nàn về tiếng ồn quá mức từ nhà máy.
+en-t5|unnecessary||Turn off unnecessary lights when you leave the office.|Hãy tắt đèn không cần thiết khi rời văn phòng.
+en-t5|consistency||Customers value the consistency of our service.|Khách hàng coi trọng sự nhất quán trong dịch vụ của chúng tôi.
+en-t5|irregular||Nurses often work long and irregular hours.|Y tá thường làm giờ dài và thất thường.
+en-t5|instability||Political instability has frightened foreign investors.|Bất ổn chính trị khiến nhà đầu tư nước ngoài sợ.
+en-t5|cyclical||Demand for construction materials is cyclical.|Nhu cầu vật liệu xây dựng có tính chu kỳ.
+en-t5|safely||All fifty passengers were safely moved to another train.|Cả năm mươi hành khách được chuyển an toàn sang tàu khác.
+en-t5|anytime||You can check your account online anytime, day or night.|Bạn có thể xem tài khoản qua mạng bất cứ lúc nào, ngày hay đêm.
+en-t5|freely||Information should move freely between the two teams.|Thông tin nên được trao đổi tự do giữa hai nhóm.
+en-t5|locally||The restaurant uses only vegetables that are grown locally.|Nhà hàng chỉ dùng rau trồng tại địa phương.
+en-t5|separately||Glass and paper must be collected separately.|Thủy tinh và giấy phải được thu gom riêng.
+en-t5|steadily||The number of visitors has risen steadily since March.|Số khách tăng đều đặn từ tháng 3.
+en-t5|supposedly||The repair was supposedly finished, but the roof still leaks.|Nghe nói đã sửa xong, vậy mà mái vẫn dột.
+en-t5|explicitly||The rules explicitly forbid smoking in the warehouse.|Quy định cấm rõ ràng việc hút thuốc trong kho.
+en-t5|financially||The museum is not financially independent from the city.|Bảo tàng chưa độc lập về tài chính với thành phố.
+en-t5|deliberately||He deliberately left the last question unanswered.|Anh cố ý bỏ trống câu hỏi cuối.
+en-t5|independently||Each branch is run independently by its own manager.|Mỗi chi nhánh do quản lý riêng điều hành độc lập.
+en-t5|continually||Our engineers continually look for ways to save energy.|Kỹ sư của chúng tôi liên tục tìm cách tiết kiệm năng lượng.
+en-t5|remarkably||The new employee learned the system remarkably quickly.|Nhân viên mới học hệ thống nhanh đáng kinh ngạc.
+en-t5|urgently||The hospital urgently needs people with type O blood.|Bệnh viện đang cần gấp người nhóm máu O.
+en-t5|loser||In a good negotiation, there is no winner or loser.|Trong một cuộc đàm phán tốt, không có kẻ thắng người thua.
+en-t5|inherit||She will inherit the family business when her father retires.|Cô sẽ thừa kế công việc kinh doanh của gia đình khi bố nghỉ hưu.
+en-t5|plug||The plug does not fit the outlets in this country.|Phích cắm này không vừa ổ điện ở nước này.
+en-t5|misplace||Keep the keys on this hook so that you do not misplace them.|Hãy treo chìa khóa ở móc này để khỏi để quên chỗ khác.
+en-t5|momentum||The campaign is gaining momentum as more people join.|Chiến dịch đang lấy đà khi có thêm nhiều người tham gia.
+en-t5|referee||The referee stopped the game because of heavy rain.|Trọng tài dừng trận đấu vì mưa to.
+en-t5|divert||Police had to divert traffic around the accident.|Cảnh sát phải chuyển hướng xe cộ vòng qua vụ tai nạn.

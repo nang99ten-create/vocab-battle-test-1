@@ -1,0 +1,146 @@
+# t5@Tổ chức công ty|Moving to the Fourth Floor|Hai đồng nghiệp bàn chuyện dời phòng.
+A|Did you hear that our department is moving to the fourth floor next month?|Bạn nghe tin tháng sau phòng mình dời lên tầng bốn chưa?
+B|I did. Will there be enough space for everyone?|Nghe rồi. Có đủ chỗ cho mọi người không?
+A|Barely. The new area is smaller, so some people will share desks.|Vừa đủ thôi. Chỗ mới nhỏ hơn nên vài người phải dùng chung bàn.
+B|Share desks? How is that supposed to work?|Dùng chung bàn? Làm thế nào được?
+A|Those who work from home twice a week won't have a permanent seat. They'll reserve one online.|Ai làm ở nhà hai ngày một tuần sẽ không có chỗ cố định. Họ đặt chỗ trên mạng.
+B|I work from home on Mondays only, so I suppose I'm safe.|Tôi chỉ làm ở nhà thứ Hai, vậy chắc tôi không sao.
+A|You are. But please pack your own files by the twentieth. The movers will only carry labeled boxes.|Đúng vậy. Nhưng bạn nhớ tự đóng gói hồ sơ trước ngày hai mươi. Bên chuyển đồ chỉ mang thùng có dán nhãn.
+B|Then I'd better throw away ten years of old brochures first.|Vậy tôi phải vứt đống tờ quảng cáo cũ mười năm nay trước đã.
+?|Why will some employees share desks?|The new office has less space|The company has hired more people|Some desks are broken|The fourth floor is not ready|="The new area is smaller, so some people will share desks".
+?|Who will need to reserve a seat?|People who work at home two days a week|People who work only on Mondays|New employees|The movers|="Those who work from home twice a week won't have a permanent seat".
+?|What must employees do by the twentieth?|Put their files into labeled boxes|Choose a new desk|Clean the fourth floor|Order new brochures|=Tự đóng gói hồ sơ; bên chuyển đồ chỉ mang thùng có nhãn.
+# t5@Tuyển dụng|A Phone Interview|Ứng viên hỏi thêm về công việc qua điện thoại.
+A|Thank you for your time, Ms. Reyes. Do you have any questions for me?|Cảm ơn cô đã dành thời gian, cô Reyes. Cô có câu hỏi nào cho tôi không?
+B|Yes. The advertisement mentions occasional travel. How often would that be?|Có ạ. Quảng cáo có nhắc thỉnh thoảng đi công tác. Khoảng bao lâu một lần ạ?
+A|About once a month, usually for two days. All expenses are covered.|Khoảng mỗi tháng một lần, thường hai ngày. Mọi chi phí được công ty trả.
+B|That's fine. And why is the position open, if you don't mind my asking?|Vậy thì được. Xin hỏi vì sao vị trí này đang trống ạ?
+A|The previous coordinator was promoted. You'd be reporting to her, actually.|Người điều phối trước được thăng chức. Thật ra cô sẽ làm dưới quyền cô ấy.
+B|That's encouraging. It means there's room to grow.|Nghe khích lệ thật. Nghĩa là có cơ hội phát triển.
+A|There is. We'll invite three people for a second interview next week.|Có chứ. Tuần sau chúng tôi sẽ mời ba người phỏng vấn vòng hai.
+B|I'm available any afternoon except Wednesday.|Chiều nào tôi cũng rảnh, trừ thứ Tư.
+A|I'll make a note of that. You'll hear from us either way by Friday.|Tôi sẽ ghi lại. Dù kết quả thế nào, thứ Sáu chúng tôi cũng sẽ báo.
+?|How often does the job require travel?|Once a month|Twice a month|Every Wednesday|Twice a year|="About once a month, usually for two days".
+?|Why is the position available?|Someone moved to a higher position|Someone was dismissed|The company opened a new branch|The job was just created|="The previous coordinator was promoted".
+?|What will happen by Friday?|Ms. Reyes will learn whether she passed|Ms. Reyes will start work|A second interview will be held|The advertisement will be removed|="You'll hear from us either way by Friday".
+# t5@Hội họp|A Meeting That Should Be an E-mail|Hai người bàn rút ngắn cuộc họp hằng tuần.
+A|Our Monday meeting lasted ninety minutes again, and I spoke for two of them.|Buổi họp thứ Hai lại kéo dài chín mươi phút, mà tôi chỉ nói có hai phút.
+B|Everyone feels the same way, but nobody wants to be the first to complain.|Ai cũng thấy vậy, nhưng chẳng ai muốn là người đầu tiên than.
+A|What if each team sent a short update on Friday instead?|Hay là thứ Sáu mỗi nhóm gửi một bản cập nhật ngắn?
+B|Then we could use Monday only for problems that need a discussion.|Vậy thứ Hai chỉ dành cho những vấn đề cần bàn.
+A|Exactly. Thirty minutes would be plenty.|Đúng thế. Ba mươi phút là dư sức.
+B|Mr. Holt likes long meetings, though. He says they build team spirit.|Nhưng ông Holt thích họp dài. Ông ấy nói họp giúp gắn kết nhóm.
+A|Let's suggest a trial for one month. He can hardly refuse a trial.|Mình đề nghị thử một tháng đi. Ông ấy khó mà từ chối thử.
+B|Good thinking. And we'll bring coffee, so there's still some spirit.|Hay đấy. Và mình mang cà phê, để vẫn còn chút gắn kết.
+?|What is the man's complaint?|The meeting is too long for what it achieves|He is not allowed to speak|The meeting starts too early|The coffee is terrible|=Họp 90 phút mà anh chỉ nói 2 phút.
+?|What do the speakers want to use Mondays for?|Issues that require discussion|Weekly updates from every team|Training new staff|Team lunches|="use Monday only for problems that need a discussion".
+?|Why does the man suggest a trial?|It will be easier for Mr. Holt to accept|It will save money|It was Mr. Holt's idea|It has worked before|="He can hardly refuse a trial".
+# t5@Tài chính, ngân hàng|Expense Report Returned|Phiếu chi phí bị trả lại vì thiếu hóa đơn.
+A|My expense report came back unpaid. Did I do something wrong?|Phiếu chi phí của tôi bị trả lại, chưa được thanh toán. Tôi làm sai gì à?
+B|Let me see. The hotel is fine, but there's no receipt for the taxi on the twelfth.|Để tôi xem. Khách sạn thì ổn, nhưng thiếu hóa đơn taxi ngày mười hai.
+A|The driver didn't have a printer. I paid thirty-five dollars in cash.|Tài xế không có máy in. Tôi trả ba mươi lăm đô la tiền mặt.
+B|Anything over twenty-five needs proof. Could you ask the taxi company for a copy?|Trên hai mươi lăm là phải có chứng từ. Bạn xin hãng taxi bản sao được không?
+A|I don't even remember which company it was.|Tôi còn chẳng nhớ hãng nào.
+B|Then fill out this form and have your manager sign it. We accept two of these a year.|Vậy bạn điền mẫu này và xin chữ ký quản lý. Mỗi năm chúng tôi nhận hai lần.
+A|That's a relief. If I hand it in today, when will I be paid?|Nhẹ cả người. Nếu nộp hôm nay thì bao giờ tôi nhận tiền?
+B|With this month's salary, as long as I have it before noon.|Cùng lương tháng này, miễn là tôi nhận trước mười hai giờ trưa.
+?|Why was the report returned?|A receipt was missing|The hotel was too expensive|The manager was away|The total was wrong|="there's no receipt for the taxi on the twelfth".
+?|What is the rule about expenses?|Those above twenty-five dollars need a receipt|Taxis are never paid for|Cash payments are not allowed|Only two trips a year are paid for|="Anything over twenty-five needs proof".
+?|What will the man probably do this morning?|Get his manager's signature|Call every taxi company|Pay the hotel again|Wait until next month|=Phải nộp mẫu có chữ ký quản lý trước 12 giờ trưa.
+# t5@Hợp đồng|Renewing the Cleaning Contract|Thương lượng gia hạn hợp đồng vệ sinh.
+A|Your contract with us ends on June thirtieth. We'd be glad to renew it for another year.|Hợp đồng của chị với chúng tôi hết hạn ngày ba mươi tháng sáu. Chúng tôi rất mong gia hạn thêm một năm.
+B|We're satisfied with the work, but not with the eight percent increase.|Chúng tôi hài lòng với công việc, nhưng không hài lòng với mức tăng tám phần trăm.
+A|Our costs have risen, especially wages. We haven't raised our prices in three years.|Chi phí của chúng tôi tăng, nhất là tiền lương. Ba năm nay chúng tôi chưa tăng giá.
+B|I appreciate that. Suppose we signed for two years. Would that change anything?|Tôi hiểu. Giả sử chúng tôi ký hai năm thì có khác gì không?
+A|In that case, I could offer four percent, fixed for the whole period.|Nếu vậy tôi có thể đưa mức bốn phần trăm, giữ nguyên suốt thời hạn.
+B|And the windows? They used to be included twice a year.|Còn cửa kính? Trước đây có gồm hai lần một năm.
+A|I'll include them once a year at no charge.|Tôi sẽ tính kèm miễn phí mỗi năm một lần.
+B|That sounds reasonable. Send me the revised contract, and I'll show it to our director.|Nghe hợp lý đấy. Anh gửi tôi hợp đồng đã sửa, tôi sẽ trình giám đốc.
+?|What does the woman dislike about the first offer?|The price increase|The quality of the cleaning|The length of the contract|The number of workers|="but not with the eight percent increase".
+?|What does the man offer if the contract is longer?|A smaller increase|A free month|More workers|A new manager|=Ký hai năm thì chỉ tăng 4% và giữ nguyên.
+?|What will happen next?|The woman's director will see a new version|The windows will be cleaned|The contract will end|The man will hire more staff|="Send me the revised contract, and I'll show it to our director".
+# t5@Sản xuất|Noise from Machine Three|Công nhân báo máy kêu lạ.
+A|Machine three has been making a strange noise since this morning.|Từ sáng tới giờ máy số ba cứ kêu lạ lắm.
+B|What kind of noise? Is it louder than usual?|Kêu kiểu gì? To hơn bình thường à?
+A|It's a clicking sound, about once every ten seconds. The output looks normal.|Tiếng lách cách, khoảng mười giây một lần. Sản phẩm ra trông vẫn bình thường.
+B|A loose belt can sound like that. When was it last serviced?|Dây đai lỏng có thể kêu như thế. Lần bảo trì gần nhất là khi nào?
+A|The tag says February, so it's two months overdue.|Thẻ ghi tháng 2, tức là quá hạn hai tháng rồi.
+B|Then don't wait for it to break. Shut it down at lunch, when we need it least.|Vậy đừng đợi nó hỏng. Tắt máy vào giờ trưa, lúc mình ít cần nhất.
+A|Should I call the technician or try to tighten it myself?|Tôi gọi kỹ thuật viên hay tự siết lại?
+B|Call him. If you open the cover yourself, the warranty is no longer valid.|Gọi anh ấy đi. Tự mở nắp là hết bảo hành.
+?|What does the man say about the machine?|Its products still look fine|It has stopped working|It is brand-new|It is quieter than usual|="The output looks normal".
+?|Why does the woman suggest turning it off at lunch?|It is not needed much at that time|The technician only works at noon|The noise bothers people who are eating|Electricity is cheaper then|="at lunch, when we need it least".
+?|Why shouldn't the man fix the machine himself?|The warranty would be lost|He might damage the belt|He has no tools|The technician is already there|="If you open the cover yourself, the warranty is no longer valid".
+# t5@Vận chuyển, tồn kho|The Wrong Color|Khách nhận sai màu ghế và gọi cho cửa hàng.
+A|I ordered twelve gray chairs, but twelve green ones were delivered this morning.|Tôi đặt mười hai ghế xám, nhưng sáng nay giao tới mười hai ghế xanh lá.
+B|I'm sorry about that. Could you read me the number on the label?|Xin lỗi anh về việc này. Anh đọc giúp tôi số trên nhãn được không?
+A|It's 4471. The box says gray, but the chairs are definitely green.|4471. Trên thùng ghi màu xám, nhưng ghế thì chắc chắn màu xanh.
+B|Then the mistake was made at the factory. I can send the correct ones on Tuesday.|Vậy lỗi là ở nhà máy. Thứ Ba tôi có thể gửi đúng màu tới.
+A|We're opening our café on Saturday, so Tuesday is too late.|Thứ Bảy quán cà phê chúng tôi khai trương rồi, thứ Ba thì muộn quá.
+B|Would you be willing to use the green ones for the opening? We'd exchange them afterward for free.|Anh có thể dùng tạm ghế xanh cho hôm khai trương không? Sau đó chúng tôi đổi miễn phí.
+A|I suppose so. Actually, they look rather cheerful next to the plants.|Chắc là được. Thật ra để cạnh mấy chậu cây trông cũng vui mắt.
+B|If you decide to keep them, I'll take fifteen percent off the price.|Nếu anh quyết định giữ luôn, tôi giảm mười lăm phần trăm.
+?|What is the problem?|The chairs are the wrong color|Some chairs are missing|The box was damaged|The delivery was late|=Đặt ghế xám mà nhận ghế xanh lá.
+?|Why can't the man wait until Tuesday?|His business opens before then|He will be on vacation|He has no place for the boxes|The price will go up|="We're opening our café on Saturday".
+?|What can be inferred about the green chairs?|The man may decide to keep them|They cost more than the gray ones|They are not sold anymore|The man has already returned them|=Anh thấy chúng trông vui mắt, lại được giảm 15% nếu giữ.
+# t5@Sự kiện, tiệc|Rain on the Picnic|Bàn kế hoạch dự phòng cho buổi dã ngoại công ty.
+A|The forecast says there's a sixty percent chance of rain on the day of the picnic.|Dự báo nói ngày dã ngoại có sáu mươi phần trăm khả năng mưa.
+B|Can we still change the date?|Mình còn đổi ngày được không?
+A|The caterer needs a week's notice, and we only have four days.|Bên đặt tiệc cần báo trước một tuần, mà mình chỉ còn bốn ngày.
+B|Then we need a place with a roof. What about the hall at the community center?|Vậy cần chỗ có mái che. Hội trường ở nhà văn hóa thì sao?
+A|It holds only eighty people, and a hundred and ten have signed up.|Chỗ đó chỉ chứa tám mươi người, mà một trăm mười người đăng ký rồi.
+B|We could rent a large tent and stay in the park. That way, we're covered in either case.|Mình thuê một cái lều lớn và vẫn ở công viên. Như vậy mưa nắng gì cũng ổn.
+A|It isn't cheap, but it costs less than canceling. I'll get two quotes this afternoon.|Không rẻ, nhưng ít tốn hơn hủy. Chiều nay tôi hỏi giá hai nơi.
+B|Ask if they set it up themselves. I'm not climbing a ladder in the rain.|Hỏi xem họ có tự dựng không nhé. Tôi không leo thang dưới mưa đâu.
+?|Why can't they change the date?|The caterer needs more notice|The park is reserved|Too many people have signed up|The hall is closed|="The caterer needs a week's notice, and we only have four days".
+?|What is the problem with the community center?|It is too small|It has no roof|It is too expensive|It is too far away|=Chứa 80 người trong khi 110 người đăng ký.
+?|What will the man do this afternoon?|Ask for prices for a tent|Cancel the picnic|Buy a ladder|Call all the guests|="I'll get two quotes this afternoon" là hỏi giá thuê lều.
+# t5@Sức khỏe, phúc lợi|Choosing a Health Plan|Nhân viên mới hỏi nên chọn gói bảo hiểm nào.
+A|I have to choose a health plan by Friday, and I can't tell the two of them apart.|Thứ Sáu là hạn chọn gói bảo hiểm sức khỏe, mà tôi không phân biệt được hai gói.
+B|The basic plan costs less each month, but you pay the first thousand dollars yourself.|Gói cơ bản mỗi tháng rẻ hơn, nhưng bạn tự trả một nghìn đô la đầu tiên.
+A|And the other one?|Còn gói kia?
+B|You pay more every month, but almost everything is covered from the first visit.|Mỗi tháng trả nhiều hơn, nhưng gần như mọi thứ được chi trả ngay từ lần khám đầu.
+A|I rarely see a doctor, but I play football every weekend.|Tôi ít khi đi bác sĩ, nhưng cuối tuần nào cũng đá bóng.
+B|Then ask yourself whether you could pay a thousand dollars after a bad Sunday.|Vậy bạn tự hỏi xem sau một Chủ nhật xui xẻo mình có trả nổi một nghìn đô la không.
+A|Not easily. Can I change plans later?|Khó đấy. Sau này đổi gói được không?
+B|Only in November, unless you get married or have a child.|Chỉ trong tháng 11, trừ khi bạn kết hôn hoặc có con.
+?|What is true about the basic plan?|The employee pays the first part of the costs|It covers everything from the first visit|It can be changed at any time|It is only for families|="you pay the first thousand dollars yourself".
+?|Why does the woman mention "a bad Sunday"?|The man could be injured while playing football|The clinic is closed on Sundays|The man works on weekends|The deadline is on Sunday|=Cuối tuần nào anh cũng đá bóng nên có thể bị chấn thương.
+?|When can most employees change their plan?|In November|On any Friday|After one year|At the end of each month|="Only in November, unless you get married or have a child".
+# t5@Nghiên cứu thị trường|Why Nobody Buys the Large Size|Hai người đoán vì sao cỡ lớn bán chậm.
+A|The large bottle is a better deal, yet it makes up only five percent of sales.|Chai lớn lợi hơn mà chỉ chiếm năm phần trăm doanh số.
+B|Have you ever tried to carry one home?|Bạn thử xách một chai về nhà bao giờ chưa?
+A|No. Why?|Chưa. Sao vậy?
+B|Most of our customers come by train. Three liters of detergent is heavy.|Đa số khách của mình đi tàu. Ba lít nước giặt nặng lắm.
+A|So the price isn't the issue. It's the weight.|Vậy không phải do giá. Là do nặng.
+B|That's my theory. The large size sells well in our two stores with parking lots.|Tôi đoán thế. Cỡ lớn bán chạy ở hai cửa hàng có bãi đỗ xe.
+A|Then we should offer free delivery on large bottles in the city stores and see what happens.|Vậy mình thử giao miễn phí chai lớn ở các cửa hàng trong phố xem sao.
+B|Try it in one store first. If I'm wrong, it'll be a cheap lesson.|Thử ở một cửa hàng trước. Nếu tôi sai thì bài học cũng rẻ.
+?|According to the woman, why do few people buy the large bottle?|It is hard to carry|It is too expensive|It is difficult to find|It is of poor quality|="Three liters of detergent is heavy" và đa số khách đi tàu.
+?|What supports the woman's theory?|Sales are better where customers can park|Customers wrote complaints|The small bottle was discontinued|Other companies have the same problem|=Cỡ lớn bán chạy ở hai cửa hàng có bãi đỗ xe.
+?|What does the woman recommend?|Testing the idea in a single store|Lowering the price everywhere|Making a heavier bottle|Closing the city stores|="Try it in one store first".
+# t5@Mở rộng kinh doanh|A Second Location|Chủ tiệm bánh hỏi ý bạn về mở tiệm thứ hai.
+A|A shop near the university has become available, and I'm tempted to take it.|Có mặt bằng gần trường đại học vừa trống, tôi đang muốn thuê quá.
+B|Is the bakery doing that well?|Tiệm bánh làm ăn tốt vậy sao?
+A|We sell out by ten every morning. I turn people away every day.|Sáng nào mười giờ cũng hết hàng. Ngày nào tôi cũng phải từ chối khách.
+B|Then why not bake more before you rent more?|Vậy sao không nướng thêm trước khi thuê thêm?
+A|My oven is already running at full capacity.|Lò của tôi chạy hết công suất rồi.
+B|A second oven costs a lot less than a second shop, and students disappear every summer.|Lò thứ hai rẻ hơn tiệm thứ hai nhiều, mà mùa hè nào sinh viên cũng biến mất.
+A|I hadn't thought about the summer.|Tôi chưa nghĩ tới mùa hè.
+B|See how the next six months go. If you still turn people away with two ovens, call the owner.|Xem sáu tháng tới thế nào đã. Có hai lò mà vẫn phải từ chối khách thì hãy gọi chủ nhà.
+?|What problem does the bakery have now?|It cannot make enough to meet demand|It has too few customers|Its rent is too high|Its oven is broken|="We sell out by ten every morning. I turn people away every day".
+?|Why does the woman mention summer?|There would be fewer customers near the university|Bread sells better then|The shop will be closed for repairs|The oven would be too hot|="students disappear every summer".
+?|What does the woman advise?|Buying another oven first|Renting the shop immediately|Raising prices|Hiring students|="A second oven costs a lot less than a second shop".
+# t5@Báo cáo|A Chart That Misleads|Đồng nghiệp chỉ ra biểu đồ dễ gây hiểu lầm.
+A|Could you look over my slides? I present the quarterly figures at three.|Bạn xem giúp bài trình chiếu của tôi được không? Ba giờ tôi trình bày số liệu quý.
+B|Sure. This chart is dramatic. Sales seem to have doubled.|Được. Biểu đồ này ấn tượng ghê. Doanh số như thể tăng gấp đôi.
+A|They went up four percent.|Tăng bốn phần trăm thôi.
+B|Then look at your scale. It starts at ninety-five, not at zero.|Vậy bạn nhìn thang đo xem. Nó bắt đầu từ chín mươi lăm chứ không phải từ không.
+A|The program did that automatically. I didn't even notice.|Phần mềm tự làm đấy. Tôi còn không để ý.
+B|The finance director will notice in about two seconds, and then she'll question everything else.|Giám đốc tài chính sẽ để ý trong khoảng hai giây, rồi bà ấy sẽ nghi ngờ mọi thứ còn lại.
+A|If I start at zero, the line looks almost flat.|Nếu bắt đầu từ không thì đường gần như nằm ngang.
+B|That's what four percent looks like. Say the number out loud and explain why it matters.|Bốn phần trăm trông như thế đấy. Cứ nói thẳng con số và giải thích vì sao nó quan trọng.
+A|You're right. Thanks for saving me from an awkward afternoon.|Bạn nói đúng. Cảm ơn đã cứu tôi khỏi một buổi chiều khó xử.
+?|What is wrong with the chart?|It makes a small change look large|It shows the wrong year|It has too many colors|It does not include sales|=Tăng 4% nhưng nhìn như gấp đôi vì thang đo bắt đầu từ 95.
+?|What does the woman warn the man about?|The director may doubt the rest of his report|The presentation is too long|The meeting has been moved|The program may stop working|="then she'll question everything else".
+?|What will the man most likely do before three?|Change the scale of the chart|Cancel his presentation|Remove the sales figures|Ask the director for help|=Anh đồng ý với góp ý, nên sẽ sửa thang đo bắt đầu từ 0.

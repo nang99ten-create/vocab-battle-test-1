@@ -2077,3 +2077,62 @@ zh|小明|Xiǎo Míng|Tiểu Minh (tên)
 zh|安娜|Ānnà|Anna (tên)
 zh|这时候|zhèshíhou|lúc này
 ja|行かされました|いかされました|bị bắt phải đi
+en|takeoff|ˈteɪkɔːf|sự cất cánh
+en|parental|pəˈrentl|thuộc cha mẹ
+en|lowering|ˈloʊərɪŋ|việc hạ xuống
+en|four-door|ˈfɔːr dɔːr|bốn cửa
+en|ranch|ræntʃ|trang trại chăn nuôi
+en|applauded|əˈplɔːdɪd|vỗ tay
+en|detective|dɪˈtektɪv|thám tử
+en|europe|ˈjʊrəp|châu Âu
+en|six-hour|ˌsɪks ˈaʊər|sáu tiếng
+en|antarctica|ænˈtɑːrktɪkə|châu Nam Cực
+en|unanswered|ʌnˈænsərd|chưa được trả lời
+en|o|oʊ|chữ O (nhóm máu O)
+en|twentieth|ˈtwentiəθ|thứ hai mươi, ngày 20
+en|movers|ˈmuːvərz|bên chuyển nhà
+en|holt|hoʊlt|Holt (tên riêng)
+en|twelfth|twelfθ|thứ mười hai, ngày 12
+en|thirty-five|ˌθɜːrti ˈfaɪv|ba mươi lăm
+en|thirtieth|ˈθɜːrtiəθ|thứ ba mươi, ngày 30
+en|detergent|dɪˈtɜːrdʒənt|nước giặt, chất tẩy
+en|ninety-five|ˌnaɪnti ˈfaɪv|chín mươi lăm
+en|she'll|ʃiːl|cô ấy sẽ (she will)
+en|adeyemi|ˌɑːdeɪˈjemi|Adeyemi (tên riêng)
+en|petrov|ˈpetrɔːf|Petrov (tên riêng)
+en|ruthless|ˈruːθləs|mạnh tay, không nương nhẹ
+en|umpire|ˈʌmpaɪər|trọng tài (bóng chày)
+en|pun|pʌn|trò chơi chữ
+en|terrifying|ˈterɪfaɪɪŋ|đáng sợ
+en|ninth|naɪnθ|thứ chín, ngày 9
+en|predictability|prɪˌdɪktəˈbɪləti|sự dễ đoán, ổn định
+en|unreasonable|ʌnˈriːznəbl|vô lý
+en|misuse|ˌmɪsˈjuːs|việc dùng sai cách
+en|creditworthy|ˈkredɪtwɜːrði|có khả năng trả tiền
+en|marlow|ˈmɑːrloʊ|Marlow (tên riêng)
+en|unofficially|ˌʌnəˈfɪʃəli|không chính thức
+en|overheating|ˌoʊvərˈhiːtɪŋ|quá nóng
+en|valve|vælv|van
+en|durability|ˌdʊrəˈbɪləti|độ bền
+en|standpoint|ˈstændpɔɪnt|góc nhìn
+en|two-week|ˈtuː wiːk|hai tuần
+en|busan|ˌbuːˈsɑːn|Busan (thành phố ở Hàn Quốc)
+en|overstocked|ˌoʊvərˈstɑːkt|thừa hàng trong kho
+en|gracefully|ˈɡreɪsfəli|khéo léo, nhã nhặn
+en|osborne|ˈɑːzbɔːrn|Osborne (tên riêng)
+en|wicked|ˈwɪkɪd|tinh quái
+en|celia|ˈsiːliə|Celia (tên riêng)
+en|toasters|ˈtoʊstərz|máy nướng bánh mì
+en|ouch|aʊtʃ|ui, đau thật
+en|sarcasm|ˈsɑːrkæzəm|sự mỉa mai
+en|ninety-two|ˌnaɪnti ˈtuː|chín mươi hai
+en|homepage|ˈhoʊmpeɪdʒ|trang chủ
+en|ah|ɑː|à
+en|worthless|ˈwɜːrθləs|vô giá trị
+en|almond|ˈɑːmənd|hạnh nhân
+en|checkbook|ˈtʃekbʊk|sổ séc
+en|overestimate|ˌoʊvərˈestɪmeɪt|đoán quá cao
+en|upside|ˈʌpsaɪd|mặt trên (upside down: lộn ngược)
+en|same-day|ˌseɪm ˈdeɪ|trong cùng ngày
+en|two-day|ˈtuː deɪ|hai ngày
+zh|首饰盒|shǒushìhé|hộp đựng trang sức
