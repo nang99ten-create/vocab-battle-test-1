@@ -152,11 +152,7 @@
   const manhCau = c => (H.lang === 'en' ? c.w.split(' ') : window.TV.catTu(c.f).map(x => x[0]).filter(x => !/^[。，！？、；：“”…]+$/.test(x))), xepDuoc = c => { const n = manhCau(c).length; return n > 2 && n < 12; };
   const kieuCo = m => { if (m[0] === 'c') return ['n', 'c', ...(coGiong() ? ['l'] : []), ...(xepDuoc(H.C.get(m)) ? ['x'] : [])]; if (m[0] === 'g') return ['m', 'v']; const w = H.W.get(m), o = ['n', 'c']; if (coGiong()) o.push('l'); if (H.lang !== 'en' && w.r && KJ.test(w.w)) o.push('d'); if (H.lang === 'en' || !doc('thbp', 0)) o.push('g'); if (khuyet(w) && !chuaBiet(w.vd.f, new Set([m, ...((lay().kh || {}).tu || [])])).length) o.push('k'); return o; };
   /* Câu ví dụ bỏ trống đúng chỗ của từ. Từ không có ví dụ, hoặc trong câu đã đổi dạng, thì trả null */
-  function khuyet(w) {
-    if (!w || !w.vd) return null; const f = w.vd.f;
-    if (H.lang === 'en') { const r = new RegExp('(^|[^\\w-])' + w.w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\w-])', 'gi'); return (f.match(r) || []).length === 1 ? f.replace(r, '$1_____') : null; }
-    const T9 = f.split(' ').filter(Boolean), co = T9.map((x, i) => (x.replace(/\[[^\]]*\]$/, '') === w.w ? i : -1)).filter(i => i >= 0); if (co.length !== 1 || T9.length < 3) return null; T9[co[0]] = '＿＿＿'; return T9.join(' ');
-  }
+  const khuyet = w => (w && w.vd ? window.TV.khuyet(H.lang, w.w, w.vd.f) : null);
   /* Nghĩa đi kèm câu điền: câu dịch chưa nói rõ từ cần điền ("chào" mà đáp án là "chào buổi tối") thì nói thêm */
   const nghiaKhuyet = w => w.vd.m + (window.TV.canGoi(w.n, w.vd.m) ? ' Từ cần điền: ' + w.n + '.' : '');
   const cauTron = f => window.TV.cauTron(f, H.lang);
@@ -285,7 +281,7 @@
       d.append(el('h2', '', 'Đấu với từ vừa học')); let ds = da; const v = () => { d.querySelectorAll('.x2').forEach(x => x.remove()); const o = el('div', 'x2'); if (ds.length < 4) { o.append(el('p', '', 'Bạn mới học xong ' + ds.length + ' từ, trận đấu cần ít nhất 4 từ. Còn thiếu ' + (4 - ds.length) + ' từ.')); const a = el('div', 'hang'); if (ds.length + them.length >= 4) a.append(nut('Thêm từ đã học trước đó', false, () => { ds = [...ds, ...them.slice(0, 20)]; v(); }, 'nut chinh')); a.append(nut('Học thêm đã', false, () => { $('#dTh').close(); ve('nay'); }, 'nut')); o.append(a); } else { o.append(el('p', '', 'Trận này chỉ hỏi ' + ds.length + ' từ: ' + ds.slice(0, 8).map(k => H.W.get(k).w).join(', ') + (ds.length > 8 ? '…' : '') + '.')); const x = { set, loai: 'tv', les: [], ds: ds.slice(0, 80).map(k => k.slice(1)).join(''), n: Math.min(20, Math.max(3, ds.length)) }, a = el('div', 'hang'); for (const [t, ban] of [['Đấu với máy', 0], ['Đấu với bạn', 1]]) a.append(nut(t, false, () => { $('#dTh').close(); $('#fn').value = x.n; N.dauVoi(x, ban); }, ban ? 'nut' : 'nut chinh')); o.append(a); } d.append(o); }; v(); });
   }
   /* Trận đấu gửi câu sai về sổ lỗi, không đụng tới lịch ôn */
-  function saiDau(k, r, toi) { if (!doc(kS(k), null) || !r.h) return; const kq = (r.kq || [])[toi], go = kq === 'saigo' || kq === 'chuago'; sk({ k: 'tl', m: 't' + r.h, s: go ? 'g' : 'n', src: 'dau', d: 0, l: kq === 'saigo' ? 'go' : kq === 'saichon' ? 'chon' : 'het' }, k); }
+  function saiDau(k, r, toi) { const m = r.mm || (r.h ? 't' + r.h : ''); if (!doc(kS(k), null) || !m) return; const kq = (r.kq || [])[toi], go = kq === 'saigo' || kq === 'chuago'; sk({ k: 'tl', m, s: r.ks || (go ? 'g' : 'n'), src: 'dau', d: 0, l: kq === 'saigo' ? 'go' : kq === 'saichon' ? 'chon' : 'het' }, k); }
 
   /* ---------- sổ từ, sổ lỗi, thống kê ---------- */
   const bo = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase(), ten = m => (H.W.get(m) || H.C.get(m) || {}).w || (H.G.get(m) || {}).ten || '', ngh = m => (H.W.get(m) || H.C.get(m) || {}).n || (H.G.get(m) ? H.G.get(m).c[0].d : '');

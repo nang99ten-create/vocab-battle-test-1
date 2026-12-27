@@ -178,4 +178,18 @@ const trungNghia = (a, b) => { const A = yNghia(a), B = yNghia(b); return !A.len
 /* Mã ngắn của 1 từ (không đổi khi thêm, bớt từ khác trong kho) */
 const CS64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
 function ma(w, m) { const cu = MACU.get(w + '|' + m); if (cu) return cu; let h = 2166136261; for (const c of w + '|' + m) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } h = (h ^ (h >>> 15)) >>> 0; let o = ''; for (let i = 0; i < 4; i++) { o += CS64[h & 63]; h >>>= 6; } return o; }
-module.exports = { doc, ma, canGoi, coY, ganTrung, cungY, dungDoc, gon, kho, chamCau, catTu, cauTron, dung, nhac, trungNghia, romaji, gapRomaji, gapPinyin };
+/* Câu ví dụ bỏ trống đúng chỗ của từ. Từ không có trong câu, có 2 lần, hoặc trong câu đã đổi dạng thì trả null */
+function khuyet(lang, w, f) {
+  if (!f) return null;
+  if (lang === 'en') { const r = new RegExp('(^|[^\\w-])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\w-])', 'gi'); return (f.match(r) || []).length === 1 ? f.replace(r, '$1_____') : null; }
+  const A = f.split(' ').filter(Boolean), co = A.map((x, i) => (x.replace(/\[[^\]]*\]$/, '') === w ? i : -1)).filter(i => i >= 0); if (co.length !== 1 || A.length < 3) return null; A[co[0]] = '＿＿＿'; return A.join(' ');
+}
+/* Tách câu thành các từ [chữ, cách đọc], bỏ dấu câu: dùng để xếp câu và chấm nói */
+const boDauCau = w => w.replace(/[\s.,!?;:"“”。、，！？：；（）()「」『』…]/g, '');
+const manhCau = (lang, f) => (lang === 'en' ? f.split(' ').map(x => [x.replace(/^["“(]+|[.,!?;:"”)]+$/g, ''), '']) : catTu(f)).filter(x => boDauCau(x[0]));
+/* Chấm nói: từ nào của câu mẫu có trong câu máy nghe được, theo đúng thứ tự. M: các từ từ manhCau. -> { o: [1/0 từng từ], tl: tỉ lệ đúng 0..1 } */
+function soNoi(lang, M, nghe) {
+  const en = lang === 'en', chuan9 = s => { let x = s.normalize('NFKC').toLowerCase().replace(/’/g, "'"); if (en) return ' ' + x.replace(/[^a-z0-9' ]/g, ' ').replace(/\s+/g, ' ').trim() + ' '; x = x.replace(/10/g, '十').replace(/[0-9]/g, c => SOHAN[c]); return hira(boDauCau(x)); };
+  const X = chuan9(nghe), so = X.length; let vt = 0, dai = 0, dung = 0; const o = M.map(([w, r]) => { const c = en ? [chuan9(w)] : [chuan9(w), r && lang === 'ja' ? chuan9(r) : ''].filter(Boolean), k = Math.max(1, boDauCau(w).length); dai += k; let tim = -1, n = 0; for (const y of c) { const i = X.indexOf(y, vt); if (i >= 0 && i - vt < Math.max(8, so * .5) && (tim < 0 || i < tim)) { tim = i; n = y.length; } } if (tim < 0) return 0; vt = tim + n - (en ? 1 : 0); dung += k; return 1; }); return { o, tl: dai ? dung / dai : 0 };
+}
+module.exports = { doc, ma, canGoi, coY, ganTrung, cungY, dungDoc, gon, kho, chamCau, catTu, cauTron, dung, nhac, trungNghia, romaji, gapRomaji, gapPinyin, khuyet, manhCau, soNoi };

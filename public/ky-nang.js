@@ -145,7 +145,7 @@ window.KyNang = (function () {
   }
 
   /* ==================== 2. LUYỆN CÂU ==================== */
-  const sach = w => w.replace(/[\s.,!?;:"“”。、，！？：；（）()「」『』…]/g, ''), manhCau = f => (lang() === 'en' ? f.split(' ').map(x => [x.replace(/^["“(]+|[.,!?;:"”)]+$/g, ''), '']) : window.TV.catTu(f)).filter(x => sach(x[0])), tron = f => window.TV.cauTron(f, lang());
+  const manhCau = f => window.TV.manhCau(lang(), f), tron = f => window.TV.cauTron(f, lang());
   /* Các câu dùng được: câu giao tiếp, câu mẫu ngữ pháp và câu ví dụ của những gì đã học, và MỌI từ trong câu đều đã học. Thêm tối đa 2 câu vượt cấp (la: các từ chưa học trong câu) */
   const loc = (A, f, n) => { const du = [], cao = []; for (const x of A) { const la = TH.chuaBiet(f(x)); if (!la.length) { if (du.length < n) du.push(x); } else if (la.length < 3 && cao.length < 40) cao.push([la.length, x]); } cao.sort((a, b) => a[0] - b[0]); return [...du.slice(0, n - 2), ...cao.slice(0, 2).map(x => x[1])]; };
   const SO = 12, hopCau = f => { const n = manhCau(f).length; return n > 2 && n < 11; };
@@ -177,12 +177,7 @@ window.KyNang = (function () {
 
   /* ---------- ô nói theo: máy nghe rồi tô màu từng từ. Trình duyệt không có thì thu lại để tự so ---------- */
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition; let mic = null; const dungMic = () => { const x = mic; mic = null; if (x) try { x(); } catch (_) { /* đã dừng */ } };
-  const hira = s => s.replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96)), SOH = ['〇', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
-  const chuan = s => { let x = s.normalize('NFKC').toLowerCase().replace(/’/g, "'"); if (lang() === 'en') return ' ' + x.replace(/[^a-z0-9' ]/g, ' ').replace(/\s+/g, ' ').trim() + ' '; x = x.replace(/10/g, '十').replace(/[0-9]/g, c => SOH[c]); return hira(sach(x)); };
-  /* Từ nào của câu mẫu có trong câu máy nghe được, theo đúng thứ tự */
-  function soNoi(M, nghe) {
-    const X = chuan(nghe), so = X.length; let vt = 0, dai = 0, dung = 0; const o = M.map(([w, r]) => { const c = lang() === 'en' ? [chuan(w)] : [chuan(w), r && lang() === 'ja' ? chuan(r) : ''].filter(Boolean), k = Math.max(1, sach(w).length); dai += k; let tim = -1, n = 0; for (const y of c) { const i = X.indexOf(y, vt); if (i >= 0 && i - vt < Math.max(8, so * .5) && (tim < 0 || i < tim)) { tim = i; n = y.length; } } if (tim < 0) return 0; vt = tim + n - (lang() === 'en' ? 1 : 0); dung += k; return 1; }); return { o, tl: dai ? dung / dai : 0 };
-  }
+  const soNoi = (M, nghe) => window.TV.soNoi(lang(), M, nghe);      // luật chấm nói nằm ở tu-vung.js, dùng chung với đấu từ vựng
   function oNoi(O, f, nghia, m, xong) {
     const s = tron(f), M = manhCau(f), c = el('div'), kq = el('p', 'knnghe'), h = el('div', 'hang giua'), d = el('div', 'hang'); let tot = -1; kq.setAttribute('role', 'status'); TR.cau(c, f, lang(), { hoi: TH.hoiKL }); O.append(c, el('p', 'nho', nghia), h, kq, el('p', 'loi', '')); O.lastChild.id = 'knbao'; setTimeout(() => { if (dang(m)) noi(s); }, 300);
     h.append(nut('Nghe mẫu', false, () => { dungMic(); noi(s); }, 'nut'), nut('Nghe chậm', false, () => { dungMic(); noi(s, { cham: .5 }); }, 'nut')); const b = nut('Bấm để nói', false, () => (mic ? dungMic() : SR ? nghe() : thu()), 'nut chinh knmic'), t = nut('Bỏ qua', false, () => { dungMic(); xong(tot < 0 ? null : tot >= .7); }, 'nut'); O.append(b); d.append(t); P.append(d);

@@ -88,7 +88,9 @@ export class Game {
     this.io = { to: t => toTarget(t) };
     this.pack = pack; this.send = send; this.toTarget = toTarget;
     const kho = khoSql(state.storage.sql);
-    this.game = makeGame(this.io, () => VOCAB, MAX_CHARS, HOC, kho.phong);
+    // kho câu cho trận đấu lấy từ file tĩnh khi cần, không gói vào máy chủ cho nhẹ (gói miễn phí giới hạn 3 MB)
+    const taiCau = async k => { const r = await env.ASSETS.fetch('https://trong/hoc/' + k + '.json'); if (!r.ok) throw new Error('hoc ' + r.status); return r.json(); };
+    this.game = makeGame(this.io, () => VOCAB, MAX_CHARS, HOC, kho.phong, taiCau);
     this.dau = makeDau(this.io);
     this.tk = makeTaiKhoan(kho, env);
     this.vd = makeVideo(kho, env);

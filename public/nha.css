@@ -403,3 +403,23 @@ body:is([data-man=home]:not(.danglam),[data-man=th]:not(.dangthi)) .klx{display:
 /* đăng nhập Google, Facebook */
 .ngoai,#tknoi{display:grid;gap:10px;justify-items:center;margin:0 0 14px}#tknoi{justify-items:start;margin:16px 0}#tknoi h3,#tknoi p{margin:0}.nutgg{min-height:44px;color-scheme:light}.nutfb{width:100%;max-width:360px;min-height:44px;border-color:#1877f2!important;background:#1877f2!important;color:#fff!important}.hoac{margin:0;color:var(--mo);font-size:14px}
 .phu a{align-self:center;color:var(--vang2);font:600 15px var(--chu);text-underline-offset:3px;padding:6px 0}
+
+/* ===== đấu từ vựng: phòng chờ chọn phần hỏi, dạng câu; các dạng câu trong trận (bai-dau.js) ===== */
+#nd{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);gap:2px;background:#7c6897}#nd button{border:0!important;min-height:48px}#nd button:first-child{grid-column:1/-1}
+#kieu{display:grid;grid-template-columns:1fr;gap:10px;background:none}#kieu button{min-height:44px;padding:6px 14px;border:2px solid #7c6897;border-radius:4px;background:#1b122a;color:var(--nga);font:600 15px/1.2 var(--chu);cursor:pointer}#kieu button:hover{border-color:var(--vang)}#kieu button[aria-pressed=true]{background:var(--vang);border-color:var(--vang);color:#221403}
+.knhom{display:flex;flex-wrap:wrap;gap:6px}.knhom>span{flex:1 0 100%;font-size:14px;color:var(--mo)}#kieu .ktron{width:100%;min-height:48px}
+#bai .cacap b{white-space:nowrap}#micg{margin:0 0 10px}#mickq:empty{display:none}
+#chuw:empty,#chug:empty,#chur:empty{display:none}#chug{font-size:15px;color:var(--mo)}#bien .cau #chur{font-size:17px;line-height:1.4;color:var(--nga)}
+#od{grid-column:1/-1;min-width:0;text-align:center}#od.xong{opacity:.6;pointer-events:none}#od .xep{gap:6px;margin:0 0 6px}#od .xep.tren{min-height:52px;padding:0 0 6px;align-items:center}#od .manh{min-height:44px;padding:4px 12px;font-size:17px;line-height:1.25}#od .chu{min-height:44px;color:var(--mo)}
+.odnut{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:center}#game .odnut .btn{min-width:150px}#game .btn:disabled{opacity:.45;cursor:default}
+#game .btn.mic{min-width:240px;min-height:56px;font-size:18px;background:var(--vang);color:#221403}#game .btn.mic.dang{background:#7d2436;border-color:#ff9c8c;color:#fff}#od .knnghe{min-height:32px;margin:0 0 6px}
+.odnoi{display:grid;gap:8px}.nt{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}#od .nt .manh{position:relative;display:grid;place-items:center;align-content:center;min-height:52px;padding:4px 8px;font-size:16px;overflow-wrap:anywhere}.nt small{font-weight:500;font-size:13px;color:var(--mo)}
+#od .manh.noi{border-color:var(--vang2);background:#46331c}#od .manh.chon{background:var(--vang);border-color:var(--vang);color:#221403}#od .manh.chon small{color:#4a3208}#od .manh.no{border-color:#ff9c8c;background:#7d2436}#od .manh.ok{border-color:#6fe0a4;background:#1d6a45;color:var(--nga);opacity:1}
+.nt .manh[data-so]:not([data-so=""])::after{content:attr(data-so);position:absolute;top:-6px;right:-4px;min-width:20px;height:20px;border-radius:3px;background:var(--vang2);color:#221403;font:700 13px/20px var(--chu)}
+#dap .capnt{margin:2px 0;font-size:16px}#dap.np .capnt b{display:inline;font-size:18px}#dap .diemnoi{width:100%;margin:4px 0 0;color:var(--vang2)}
+@media(max-width:640px){#nd{grid-template-columns:1fr 1fr}#kieu button{padding:6px 11px;font-size:14.500px}}
+@media(max-aspect-ratio:1/1){.odnoi{grid-template-columns:1fr 1fr}.nt{grid-template-columns:1fr;gap:6px}#od .nt .manh{min-height:46px}}
+@media(max-height:480px) and (min-aspect-ratio:1/1){#od .manh{min-height:38px;font-size:15px;padding:2px 9px}#od .xep{gap:4px;margin-bottom:3px}#od .xep.tren{min-height:42px}#od .nt .manh{min-height:40px;font-size:14px}.odnoi{gap:4px}.nt small{display:none}#od .manh[data-doc]::before{display:none}#od .chu{min-height:36px}}
+#dap.np>span:not(:empty)+i{margin-left:10px}
+@media(min-aspect-ratio:1/1){.dayt:has(#od:is(.od-xep,.od-mic)) .spk-row{grid-column:1}#od:is(.od-xep,.od-mic){grid-column:2}}
+@media(max-height:480px) and (min-aspect-ratio:1/1){#game .odnut .btn{min-height:38px;padding:4px 14px}.od-xep{display:grid;grid-template-columns:1fr auto;column-gap:10px}.od-xep .xep{grid-column:1}.od-xep .odnut{grid-column:2;grid-row:1/3;flex-direction:column}#game .odnut .btn{min-width:110px}#game .btn.mic{min-width:200px;min-height:44px;font-size:16px}.od-go .chu{min-height:32px}}
