@@ -1,11 +1,13 @@
-/* MỞ GAME BẮN SÚNG: chỉ khi bấm vào mới tải thư viện 3D và các tệp của game */
-window.moBanSung = (function () {
+/* MỞ CÁC GAME LỚN: chỉ khi bấm vào mới tải tệp của game đó. Nút có data-game="bansung" hoặc "nongtrai" */
+window.moGame = (function () {
   'use strict';
-  const v = f => '/' + f + ((window.__bv || {})[f] ? '?v=' + window.__bv[f] : ''), js = f => new Promise((ok, loi) => { const s = document.createElement('script'); s.src = v(f); s.onload = ok; s.onerror = () => { s.remove(); loi(new Error(f)); }; document.head.append(s); }); let dang = 0;
-  const css = () => { if (!document.querySelector('#bscss')) { const l = document.createElement('link'); l.id = 'bscss'; l.rel = 'stylesheet'; l.href = v('ban-sung.css'); document.head.append(l); return new Promise(ok => { l.onload = l.onerror = ok; }); } };
-  return async nut => {
-    if (dang) return; if (window.BanSung) return window.BanSung.mo(); dang = 1; const b = nut && nut.querySelector('b'), cu = b && b.textContent; if (b) b.textContent = 'Đang tải…';
-    try { if (!window.T3) await js('ban-sung-3d.js'); if (!window.BSHinh) await js('ban-sung-hinh.js'); await Promise.all([window.BSMau || js('ban-sung-mau.js'), window.BSAm || js('ban-sung-am.js'), css()]); await js('ban-sung.js'); if (b) b.textContent = cu; dang = 0; await window.BanSung.mo(); } catch (e) { console.error(e); dang = 0; if (b) { b.textContent = 'Chưa tải được, bấm lại'; setTimeout(() => { b.textContent = cu; }, 3000); } }
+  const G = { bansung: { css: 'ban-sung.css', js: [['ban-sung-3d.js'], ['ban-sung-hinh.js'], ['ban-sung-mau.js', 'ban-sung-am.js'], ['ban-sung.js']], ra: () => window.BanSung }, nongtrai: { css: 'nong-trai.css', js: [['nt-co.js'], ['nt-cay.js', 'nt-vat.js', 'nt-dat.js'], ['nong-trai.js']], ra: () => window.NongTrai } };
+  const v = f => '/' + f + ((window.__bv || {})[f] ? '?v=' + window.__bv[f] : ''), xong = {}, js = f => (xong[f] = xong[f] || new Promise((ok, loi) => { const s = document.createElement('script'); s.src = v(f); s.onload = ok; s.onerror = () => { s.remove(); delete xong[f]; loi(new Error(f)); }; document.head.append(s); }));
+  const css = f => new Promise(ok => { if (document.querySelector('link[data-g="' + f + '"]')) return ok(); const l = document.createElement('link'); l.dataset.g = f; l.rel = 'stylesheet'; l.href = v(f); l.onload = l.onerror = ok; document.head.append(l); }); let dang = 0;
+  return async (ten, nut) => {
+    if (dang) return; const g = G[ten]; if (g.ra()) return g.ra().mo(); dang = 1; const b = nut && nut.querySelector('b'), cu = b && b.textContent; if (b) b.textContent = 'Đang tải…';
+    try { const c = css(g.css); for (const L of g.js) await Promise.all(L.map(js)); await c; if (b) b.textContent = cu; dang = 0; await g.ra().mo(); } catch (e) { console.error(e); dang = 0; if (b) { b.textContent = 'Chưa tải được, bấm lại'; setTimeout(() => { b.textContent = cu; }, 3000); } }
   };
 })();
-document.addEventListener('click', e => { const n = e.target.closest('[data-bansung]'); if (n) window.moBanSung(n); });
+window.moBanSung = n => window.moGame('bansung', n); window.moNongTrai = n => window.moGame('nongtrai', n);
+document.addEventListener('click', e => { const n = e.target.closest('[data-game]'); if (n) window.moGame(n.dataset.game, n); });
