@@ -1,0 +1,120 @@
+# Góp ý bài luận về {cd}|Giáo viên góp ý cho sinh viên.
+A|Cô đọc xong bài luận về {cd} của em rồi.|{cd}についてのレポートを読み終わりました。||
+B|Dạ, cô thấy thế nào ạ?|ありがとうございます。いかがでしたか。||
+A|Nội dung thì hay, nhưng kết luận không rõ.|内容は面白いのですが、結論がはっきりしません。||
+B|Em viết nhiều quá nên thành ra khó hiểu ạ.|書きたいことが多すぎて、分かりにくくなってしまいました。||
+A|Em nên bớt ví dụ và đưa ý chính lên đầu.|例を減らして、一番言いたいことを最初に書くといいですよ。||
+B|Vâng, em sẽ sửa và nộp lại trước {thu}.|分かりました。{thu}までに書き直して提出します。||
+?|Bài luận có vấn đề gì?|Kết luận không rõ|Quá ngắn|Sai chính tả nhiều
+?|Cô giáo khuyên gì?|Bớt ví dụ, đưa ý chính lên đầu|Viết dài hơn|Đổi đề tài
+?|Khi nào nộp lại?|Trước {thu}|Trước {thu!}|Trước {thu!}
+# Hoạt động tình nguyện: {congt}|Rủ bạn tham gia hoạt động trong khu phố.
+A|Bạn có muốn tham gia hoạt động {congt} không?|{congt}の活動に参加してみませんか。||
+B|Mình quan tâm đấy, nhưng ngày thường khó thu xếp thời gian.|興味はありますが、平日はなかなか時間が取れないんです。||
+A|Mỗi tháng chỉ hai lần thôi, sáng {thu}.|月に二回、{thu}の午前中だけですよ。||
+B|Thế thì mình làm được. Có cần kinh nghiệm không?|それならできそうです。経験は必要ですか。||
+A|Không cần. Lúc đầu có người đi cùng hướng dẫn.|いいえ。慣れるまでは、ほかの人が一緒に回ります。||
+B|Vậy tuần này mình tới xem thử.|では、今週、一度見学に行かせてください。||
+?|Hai người nói về hoạt động gì?|{congt}|{congt!}|{congt!}
+?|Hoạt động diễn ra khi nào?|Sáng {thu}, hai lần một tháng|Mỗi tối trong tuần|Sáng {thu!} hằng tuần
+?|Người B định làm gì?|Tới xem thử|Từ chối|Rủ thêm bạn
+# Kế hoạch {dexuat}|Họp bàn cách tăng doanh số.
+A|Doanh số tháng này lại giảm rồi.|今月も売り上げが下がってしまいましたね。||
+B|Vâng. Hay là mình thử {dexuat} xem sao?|はい。{dexuat}というのはどうでしょうか。||
+A|Ý hay đấy, nhưng tôi lo là {lydoc}.|いい考えですが、{lydoc}のではないかと心配です。||
+B|Nếu bắt đầu từ quy mô nhỏ thì không vấn đề gì ạ.|小さい規模から始めれば、問題ないと思います。||
+A|Vậy cậu tóm tắt kế hoạch gửi tôi trước {thu} nhé.|では、{thu}までに計画をまとめてください。||
+B|Vâng, tôi sẽ chuẩn bị cả số liệu cụ thể.|分かりました。具体的な数字も用意しておきます。||
+?|Người B đề xuất gì?|{dexuat}|{dexuat!}|{dexuat!}
+?|Người A lo điều gì?|{lydoc}|{lydoc!}|{lydoc!}
+?|Phải nộp kế hoạch trước hôm nào?|{thu}|{thu!}|{thu!}
+# {hang} giao nhầm|Khách gọi điện phàn nàn.
+A|{hang} tôi nhận hôm qua không đúng với đơn đặt.|昨日届いた{hang}が、注文したものと違うんですが。||
+B|Thành thật xin lỗi quý khách. Cho tôi xin số đơn hàng ạ.|ご迷惑をおかけしました。注文番号を教えていただけますか。||
+A|Vâng. Với lại số lượng cũng thiếu.|はい。それに、数も足りませんでした。||
+B|Tôi kiểm tra ngay và gửi hàng đúng trong hôm nay ạ.|すぐに確認して、今日中に正しい商品をお送りします。||
+A|{thu} chúng tôi phải dùng rồi, có kịp không?|{thu}に使う予定なんですが、間に合いますか。||
+B|Kịp ạ, muộn nhất là một ngày trước đó sẽ tới nơi.|はい、遅くとも前の日には届くようにいたします。||
+?|Hàng gì bị giao nhầm?|{hang}|{hang!}|{hang!}
+?|Ngoài sai hàng còn vấn đề gì?|Thiếu số lượng|Hàng bị bẩn|Tính sai tiền
+?|Khi nào khách cần dùng?|{thu}|{thu!}|{thu!}
+# Bàn giao trước khi nghỉ việc|Người sắp nghỉ dặn {ban}.
+A|{ban}, cuối tháng này mình nghỉ rồi, cho mình giải thích công việc nhé.|{ban}さん、今月で辞めるので、仕事の説明をさせてください。||
+B|Vâng ạ. Em sẽ ghi lại.|はい、お願いします。メモを取ります。||
+A|Quan trọng nhất là {lam} vào {thu} hằng tuần.|一番大事なのは、毎週{thu}に{lam}ことです。||
+B|Nếu quên thì sao ạ?|もし忘れたら、どうなりますか。||
+A|Khách sẽ gọi điện phàn nàn ngay đấy.|お客様からすぐに苦情の電話が来ますよ。||
+B|Em sẽ cẩn thận. Có gì không hiểu em liên lạc được không ạ?|気をつけます。分からないことがあったら、連絡してもいいですか。||
+?|Vì sao người A giải thích công việc?|Vì sắp nghỉ việc|Vì đi du lịch|Vì {ban} hỏi
+?|Việc quan trọng nhất là gì?|{lam}|{lam!}|{lam!}
+?|Quên việc đó thì sao?|Khách sẽ phàn nàn|Bị trừ lương|Không sao
+# Làm nghề {nghecu}|Phóng viên hỏi chuyện người thợ.
+A|Vì sao ông bắt đầu làm nghề {nghecu} ạ?|どうして{nghecu}の仕事を始められたのですか。||
+B|Bố tôi cũng làm nghề này. Từ bé tôi đã được xem.|父も同じ仕事をしていて、子どものころから見ていたんです。||
+A|Ông thấy điều gì khó nhất?|一番難しいのはどんなところですか。||
+B|Tính cách con người thể hiện hết ra sản phẩm. Vội là hỏng.|作る人の性格が作品に表れるんです。急ぐと必ず失敗します。||
+A|Có người trẻ nào muốn học không ạ?|習いたいという若い人はいますか。||
+B|Năm nay có {ban} tới học. Tôi mừng lắm.|今年、{ban}さんが来てくれました。うれしいですね。||
+?|Người thợ làm nghề gì?|{nghecu}|{nghecu!}|{nghecu!}
+?|Vì sao ông ấy làm nghề này?|Bố cũng làm nghề này|Lương cao|Bạn rủ
+?|Theo ông ấy, nếu vội thì sao?|Sẽ hỏng|Sẽ nhanh xong|Sẽ bán được nhiều
+# Chuyện của thị trấn|Hai người dân nói chuyện về quê mình.
+A|Nghe nói chuyện {thanhpho} ở thị trấn mình đang thành vấn đề.|この町では{thanhpho}ことが問題になっているそうですね。||
+B|Đúng thế. Nguyên nhân chính là không có việc làm.|ええ。主な原因は、働く場所がないことです。||
+A|Thành phố đã làm gì chưa?|市は何か対策をしているんですか。||
+B|Nghe nói họ cho người chuyển tới thuê nhà giá rẻ.|引っ越してくる人に、安く家を貸しているそうです。||
+A|Có hiệu quả không?|効果はあるんでしょうか。||
+B|Có một chút. Năm nay {chuc} gia đình đã chuyển tới.|少しずつですね。今年は{chuc}家族が引っ越してきました。||
+?|Thị trấn gặp vấn đề gì?|{thanhpho}|{thanhpho!}|{thanhpho!}
+?|Nguyên nhân chính là gì?|Không có việc làm|Thời tiết xấu|Giao thông khó khăn
+?|Bao nhiêu gia đình đã chuyển tới?|{chuc}|{chuc!}|{chuc!}
+# Bàn về {tac} mới|Hai người có ý kiến khác nhau.
+A|{tac} đang được bàn tán ấy, bạn thấy thế nào?|話題になっているあの{tac}、どうでしたか。||
+B|Thật lòng thì không hay như mình mong đợi.|正直に言うと、期待したほどではありませんでした。||
+A|Thế à? Mình xúc động tới phát khóc.|そうですか。私は感動して泣いてしまいましたよ。||
+B|Nửa đầu thì hay, nhưng đoạn cuối đoán được ngay.|前半はよかったんですが、最後がすぐに想像できてしまって。||
+A|Nhưng nhân vật chính được miêu tả rất kỹ.|でも、主人公の気持ちがとても丁寧に描かれていましたよ。||
+B|Điểm đó thì đúng. Để mình nghĩ lại xem.|それは確かにそうですね。もう一度考えてみます。||
+?|Hai người nói về gì?|{tac}|{tac!}|{tac!}
+?|Người B chê điểm nào?|Đoạn cuối dễ đoán|Quá dài|Nhân vật nhạt
+?|Người A khen điều gì?|Nhân vật chính được miêu tả kỹ|Hình ảnh đẹp|Nhạc hay
+# Sau {tai}|Hỏi thăm người quen ở vùng bị nạn.
+A|Tôi thấy tin về {tai} trên tivi. Nhà bác có sao không?|{tai}のニュースを見ました。お宅は大丈夫でしたか。||
+B|Cảm ơn anh. Nhà thì không sao, nhưng mất điện {baoj}.|ありがとうございます。家は無事でしたが、{baoj}も停電しました。||
+A|Vất vả quá. Bác còn thiếu gì không ạ?|大変でしたね。何か足りない物はありませんか。||
+B|Nước và pin thì vẫn chưa đủ.|水と電池がまだ足りないんです。||
+A|Vậy hôm nay tôi gửi ngay. Đường đi được chưa ạ?|では、今日すぐに送ります。道路はもう通れますか。||
+B|Rồi, từ hôm qua xe đã chạy lại. Thật quý hóa quá.|ええ、昨日から車が通れるようになりました。本当に助かります。||
+?|Chuyện gì đã xảy ra?|{tai}|{tai!}|{tai!}
+?|Mất điện bao lâu?|{baoj}|{baoj!}|{baoj!}
+?|Nhà người B còn thiếu gì?|Nước và pin|Quần áo|Thuốc
+# Tham quan ngôi chùa cổ|Hướng dẫn viên giới thiệu với khách.
+A|Ngôi chùa này được xây cách đây khoảng {trnam}.|このお寺は、およそ{trnam}前に建てられました。||
+B|Giữ được tới giờ thật đáng nể.|よく今まで残っていましたね。||
+A|Thật ra nó từng bị cháy một lần và được xây lại.|実は一度火事で焼けて、建て直されたんです。||
+B|Vậy à? Có được chụp ảnh bên trong không ạ?|そうなんですか。中で写真を撮ってもいいですか。||
+A|Xin quý khách không chụp bên trong. Ngoài vườn thì được ạ.|中での撮影はご遠慮ください。庭ならかまいません。||
+B|Tôi hiểu rồi. Mùa thu chắc vườn đẹp lắm.|分かりました。秋には庭がきれいでしょうね。||
+?|Ngôi chùa được xây cách đây bao lâu?|{trnam}|{trnam!}|{trnam!}
+?|Chuyện gì đã xảy ra với ngôi chùa?|Bị cháy rồi xây lại|Bị bán đi|Bị dời chỗ khác
+?|Được chụp ảnh ở đâu?|Ngoài vườn|Bên trong|Không được chụp ở đâu cả
+# Tài liệu cho {bp}|Trao đổi trước buổi họp lớn.
+A|Bản tài liệu cho {bp} xong chưa?|{bp}に渡す資料はできましたか。||
+B|Xong rồi ạ, nhưng có một chỗ em chưa tự tin.|できましたが、一つ、自信のないところがあります。||
+A|Chỗ nào? Cho tôi xem.|どこですか。見せてください。||
+B|Biểu đồ này. Số liệu tăng {pt} so với năm ngoái.|このグラフです。去年に比べて{pt}も増えているんです。||
+A|Chênh quá nhỉ. Có thể là nhập nhầm đấy.|差が大きすぎますね。入力の間違いかもしれません。||
+B|Vậy em đối chiếu lại với tài liệu gốc ngay.|では、すぐに元の資料と比べてみます。||
+?|Tài liệu này đưa cho ai?|{bp}|{bp!}|{bp!}
+?|Số liệu tăng bao nhiêu?|{pt}|{pt!}|{pt!}
+?|Người A nghi ngờ điều gì?|Nhập nhầm số liệu|Thiếu giấy|Sai ngày họp
+# Bị phàn nàn vì ồn|Người quản lý chung cư nói chuyện với cư dân.
+A|Có người phàn nàn là đêm nghe tiếng ồn từ phòng anh.|夜、お宅から音が聞こえるという苦情がありまして。||
+B|Tôi xin lỗi. Chắc là tiếng {maygd}.|申し訳ありません。たぶん{maygd}の音だと思います。||
+A|Sau {giokh} tối mong anh hạn chế dùng ạ.|夜{giokh}以降は、使わないようにしていただけませんか。||
+B|Tôi đi làm về muộn nên lỡ dùng giờ đó.|仕事で帰りが遅いので、ついその時間に使ってしまって。||
+A|Tôi hiểu hoàn cảnh của anh, nhưng tường ở đây mỏng.|事情は分かりますが、ここは壁が薄いんです。||
+B|Vâng. Từ nay tôi sẽ dùng vào buổi sáng.|分かりました。これからは朝のうちに使うことにします。||
+?|Tiếng ồn từ đâu ra?|{maygd}|{maygd!}|Cây đàn piano
+?|Không nên dùng sau mấy giờ?|{giokh} tối|{giokh!} tối|{giokh!} tối
+?|Từ nay cư dân sẽ làm gì?|Dùng vào buổi sáng|Chuyển nhà|Mua máy mới

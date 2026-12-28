@@ -1,0 +1,160 @@
+# Nên {cda} hay {cdb}|Hai người bạn hỏi ý kiến nhau.
+A|Mình đang phân vân không biết nên {cda} hay {cdb}.|{cda}か、{cdb}か、迷っているんです。|我还没决定{cda}还是{cdb}。|
+B|Hiện giờ điều gì quan trọng nhất với bạn?|今、一番大切なのは何ですか。|现在对你来说什么最重要？|
+A|Mình muốn có thêm kinh nghiệm.|経験を増やしたいと思っています。|我想多积累一些经验。|
+B|Vậy theo mình bạn nên {cda}.|それなら、{cda}ほうがいいと思いますよ。|那我觉得你应该{cda}。|
+A|Nhưng nhà mình lại phản đối.|でも、家族が反対しているんです。|可是家里人反对。|
+B|Bạn giải thích rõ lý do thì mọi người sẽ hiểu thôi.|理由をきちんと説明すれば、分かってくれますよ。|你把原因解释清楚，他们会理解的。|
+?|Người A phân vân chuyện gì?|{cda} hay {cdb}|{cda!} hay {cdb}|{cda} hay {cdb!}
+?|Người A muốn có gì?|Thêm kinh nghiệm|Thêm tiền|Thêm thời gian
+?|Người B khuyên gì về gia đình?|Giải thích rõ lý do|Nghe theo gia đình|Giấu gia đình
+# Phỏng vấn xin việc|Công ty phỏng vấn {ban}.
+A|Mời bạn giới thiệu về mình.|自己紹介をお願いします。|请你先介绍一下自己。|
+B|Tôi là {ban}. Ở đại học tôi học {nganhh}.|{ban}と申します。大学では{nganhh}を勉強しました。|我叫{ban}，大学学的是{nganhh}。|
+A|Vì sao bạn muốn vào công ty chúng tôi?|どうしてこの会社に入りたいと思ったのですか。|你为什么想来我们公司？|
+B|Vì tôi muốn {muon}.|{muon}からです。|因为我想{muon}。|
+A|Điểm mạnh của bạn là gì?|あなたの長所は何ですか。|你的优点是什么？|
+B|Là {manh}.|{manh}ところです。|我的优点是{manh}。|
+?|{ban} học ngành gì?|{nganhh}|{nganhh!}|{nganhh!}
+?|Vì sao {ban} muốn vào công ty?|Muốn {muon}|Muốn {muon!}|Muốn {muon!}
+?|Điểm mạnh của {ban} là gì?|{manh}|{manh!}|{manh!}
+# Xin nghỉ phép|Nhân viên xin phép quản lý.
+A|Quản lý ơi, {thu} tuần sau em xin nghỉ được không ạ?|課長、来週の{thu}に休みを取ってもよろしいでしょうか。|经理，下{thu}我可以请假吗？|
+B|Có việc gì à?|何かあるんですか。|有什么事吗？|
+A|Vâng, {lydo} ạ.|はい、{lydo}んです。|是的，{lydo}。|
+B|Vậy à. Công việc hôm đó thì sao?|そうですか。その日の仕事はどうしますか。|这样啊。那天的工作怎么办？|
+A|Em đã nhờ {ban} rồi ạ.|{ban}さんに頼んであります。|我已经请{ban}帮忙了。|
+B|Vậy thì được. Nhớ điền đơn xin nghỉ nhé.|それなら大丈夫です。申込書を出しておいてください。|那没问题，别忘了填申请表。|
+?|Nhân viên muốn nghỉ hôm nào?|{thu} tuần sau|{thu!} tuần sau|{thu!} tuần sau
+?|Vì sao xin nghỉ?|{lydo}|{lydo!}|{lydo!}
+?|Ai làm giúp công việc?|{ban}|{ban!}|{ban!}
+# Sống ở {tp} thế nào|Hỏi bạn sống ở thành phố lớn.
+A|Bạn quen với cuộc sống ở {tp} chưa?|{tp}の生活にはもう慣れましたか。|你习惯{tp}的生活了吗？|
+B|Quen dần rồi. Lúc đầu mình thấy hơi cô đơn.|だんだん慣れてきました。最初は少し寂しかったです。|慢慢习惯了。刚开始觉得有点儿孤单。|
+A|Bạn thấy điều gì tiện nhất?|一番便利だと思うのは何ですか。|你觉得最方便的是什么？|
+B|Giao thông. Không có ô tô cũng đi đâu được hết.|交通です。車がなくても、どこへでも行けます。|交通。没有汽车也能去任何地方。|
+A|Thế còn điều không thích?|じゃあ、嫌なところは？|那不喜欢的呢？|
+B|{diemxau}.|{diemxau}ところですね。|{diemxau}。|
+?|Lúc đầu người B thấy thế nào?|Hơi cô đơn|Rất vui|Rất bực
+?|Người B thấy gì tiện nhất?|Giao thông|Ăn uống|Mua sắm
+?|Người B không thích điều gì?|{diemxau}|{diemxau!}|{diemxau!}
+# {moit} vì môi trường|Hai người nói về bảo vệ môi trường.
+A|Dạo này mình cố {moit}.|最近、{moit}ようにしています。|我最近尽量{moit}。|
+B|Vì sao thế?|どうしてですか。|为什么呢？|
+A|Mình xem một chương trình nói về môi trường.|環境についての番組を見たんです。|我看了一个关于环境的节目。|
+B|Một người làm thì có thay đổi được gì không?|一人だけで何か変わるでしょうか。|一个人做能改变什么吗？|
+A|Nếu ai cũng làm một chút thì kết quả sẽ khác.|みんなが少しずつやれば、結果は変わると思います。|如果每个人都做一点儿，结果就会不一样。|
+B|Đúng thế. Vậy mình cũng bắt đầu {moit2}.|そうですね。じゃあ、私も{moit2}ようにします。|你说得对，那我也开始{moit2}。|
+?|Người A đang cố làm gì?|{moit}|{moit2}|{moit!}
+?|Vì sao người A thay đổi?|Xem một chương trình|Đọc một cuốn sách|Nghe bạn khuyên
+?|Người B sẽ làm gì?|{moit2}|{moit}|{moit!}
+# Cãi nhau với {ban}|Kể với bạn chuyện giận nhau.
+A|Trông bạn không vui. Có chuyện gì thế?|元気がないですね。何かあったんですか。|你看起来不太高兴，怎么了？|
+B|Mình cãi nhau với {ban}.|{ban}さんとけんかしてしまったんです。|我和{ban}吵架了。|
+A|Vì chuyện gì?|何が原因ですか。|因为什么？|
+B|{caii}.|{caii}んです。|{caii}。|
+A|Bạn đã nghe {ban} giải thích chưa?|{ban}さんの説明を聞きましたか。|你听{ban}解释了吗？|
+B|Chưa. Có lẽ mình nóng tính quá. Để mình gọi xin lỗi.|まだです。怒りすぎたかもしれません。電話して謝ります。|还没有。也许我脾气太急了。我打电话道歉吧。|
+?|Người B cãi nhau với ai?|{ban}|{ban!}|{ban!}
+?|Vì sao hai người cãi nhau?|{caii}|{caii!}|{caii!}
+?|Người B định làm gì?|Gọi điện xin lỗi|Đợi {ban} gọi|Viết thư
+# Tour du lịch {tp}|Hỏi ở công ty du lịch.
+A|Tôi muốn hỏi về chuyến du lịch {tp}.|{tp}への旅行について聞きたいんですが。|我想了解一下去{tp}的旅行。|
+B|Vâng. Có chuyến {ngdi}, đi {bao}.|はい。{ngdi}に出発する{bao}の旅行がございます。|好的。有{ngdi}出发的，一共{bao}。|
+A|Giá đã gồm khách sạn và bữa sáng chưa ạ?|料金にはホテルと朝食が入っていますか。|价格包括酒店和早饭吗？|
+B|Rồi ạ, nhưng vé vào cửa phải trả riêng.|はい、ただし入場券は別になります。|包括，但是门票要另外买。|
+A|Nếu tôi phải hủy thì sao?|もしキャンセルしたらどうなりますか。|如果我不能去了怎么办？|
+B|Báo trước một tuần thì được trả lại toàn bộ tiền ạ.|一週間前までなら、全部お返しします。|提前一个星期说，可以把钱全部还给您。|
+?|Chuyến đi khởi hành khi nào?|{ngdi}|{ngdi!}|{ngdi!}
+?|Khoản nào phải trả riêng?|Vé vào cửa|Khách sạn|Bữa sáng
+?|Muốn được trả lại hết tiền thì phải làm gì?|Báo trước một tuần|Báo trước một ngày|Gửi thư xin lỗi
+# Học ngoại ngữ thế nào cho tốt|Hỏi kinh nghiệm của {ban}.
+A|{ban} ơi, sao bạn nói giỏi thế?|{ban}さんは、どうしてそんなに上手に話せるんですか。|{ban}，你怎么说得这么流利？|
+B|Có gì đặc biệt đâu. Mình chỉ {cachh} mỗi ngày thôi.|特別なことはしていません。毎日{cachh}だけです。|没什么特别的，我只是每天{cachh}。|
+A|Mình học trước quên sau mãi.|私は覚えても、すぐに忘れてしまいます。|我总是记住了又忘。|
+B|Bạn thử dùng từ mới viết câu của mình xem.|新しい言葉を使って、自分で文を書いてみてください。|你试试用新词写自己的句子。|
+A|Nếu viết sai thì sao?|間違えたらどうしますか。|写错了怎么办？|
+B|Sai cũng không sao. Điều quan trọng là kiên trì.|間違えても構いません。続けることが大事ですよ。|错了也没关系，重要的是坚持。|
+?|{ban} làm gì mỗi ngày?|{cachh}|{cachh!}|{cachh!}
+?|{ban} khuyên làm gì với từ mới?|Viết câu của mình|Chép mười lần|Dịch ra tiếng mẹ đẻ
+?|Theo {ban} điều gì quan trọng?|Kiên trì|Không bao giờ sai|Có thầy giỏi
+# Mua đồ trên mạng|Nói chuyện về một món hàng mới mua.
+A|Đó là {domang} bạn mua trên mạng à?|それはネットで買った{domang}ですか。|这是你在网上买的{domang}吗？|
+B|Ừ, nhưng {chethat}.|ええ。でも、{chethat}んです。|对，可是{chethat}。|
+A|Trước khi mua bạn có đọc nhận xét của khách không?|買う前に、ほかの人の感想を読みましたか。|买之前你看别人的评价了吗？|
+B|Không. Mình thấy giảm giá nên mua luôn.|いいえ。割引だったので、すぐに買ってしまいました。|没看。我看到打折就马上买了。|
+A|Bạn trả lại được mà, đúng không?|返すことはできるでしょう？|可以退吧？|
+B|Ừ, trong vòng một tuần. {thu} mình gửi trả.|ええ、一週間以内なら。{thu}に送り返します。|可以，一个星期以内。我{thu}寄回去。|
+?|Người B mua gì?|{domang}|{domang!}|{domang!}
+?|Món hàng có vấn đề gì?|{chethat}|{chethat!}|{chethat!}
+?|Vì sao người B mua ngay?|Vì đang giảm giá|Vì bạn khuyên|Vì đang cần gấp
+# Hàng xóm mới|Người mới chuyển tới chào hỏi.
+A|Chào chị, tôi mới chuyển tới tầng trên. Tôi tên là {ban}.|初めまして。上の階に引っ越してきた{ban}です。|您好，我刚搬到楼上，我叫{ban}。|
+B|Chào anh! Đã sắp xếp xong hết chưa?|初めまして。荷物はもう片付きましたか。|你好！东西都收拾好了吗？|
+A|Gần xong rồi ạ. Tôi muốn hỏi khu này bỏ rác vào hôm nào ạ?|ほとんど終わりました。ごみはいつ出せばいいですか。|差不多了。请问，垃圾哪天扔？|
+B|{thu} và {thu2}. Phải bỏ trước 8 giờ sáng.|{thu}と{thu2}です。朝八時までに出してください。|{thu}和{thu2}，早上八点以前。|
+A|Cảm ơn chị. Còn {noi} gần nhất ở đâu ạ?|ありがとうございます。一番近い{noi}はどこですか。|谢谢您。最近的{noi}在哪儿？|
+B|Ra cổng rẽ phải, đi bộ năm phút là tới.|門を出て右に曲がって、歩いて五分です。|出门往右走，五分钟就到。|
+?|{ban} là ai?|Hàng xóm mới|Người đưa thư|Chủ nhà
+?|Bỏ rác vào hôm nào?|{thu} và {thu2}|{thu} và {thu!}|{thu!} và {thu2}
+?|{ban} còn hỏi đường tới đâu?|{noi}|{noi!}|{noi!}
+# {ban} được nhận giải|Chúc mừng bạn.
+A|Chúc mừng bạn được giải nhất cuộc thi {thi}!|{thi}の大会で一位になったそうですね。おめでとうございます。|听说你在{thi}比赛中得了第一名，祝贺你！|
+B|Cảm ơn bạn. Chính mình cũng không ngờ.|ありがとうございます。自分でも驚いています。|谢谢！我自己也很吃惊。|
+A|Bạn tập bao lâu rồi?|どのくらい練習しましたか。|你练习了多长时间？|
+B|Khoảng {thlau}. Có lúc mình đã muốn bỏ cuộc.|{thlau}ぐらいです。やめたいと思ったこともありました。|大概{thlau}。有时候我也想过放弃。|
+A|Vì sao bạn vẫn tiếp tục được?|どうして続けられたんですか。|那你为什么坚持下来了？|
+B|Vì có {nha} luôn cổ vũ mình.|{nha}がいつも応援してくれたからです。|因为我{nha}一直鼓励我。|
+?|{ban} thắng cuộc thi gì?|{thi}|{thi!}|{thi!}
+?|{ban} đã tập bao lâu?|{thlau}|{thlau!}|{thlau!}
+?|Ai cổ vũ {ban}?|{nha}|{nha!}|{nha!}
+# Bị lỡ {ptien}|Khách hỏi nhân viên.
+A|Xin lỗi, tôi lỡ {ptien} rồi. Phải làm sao ạ?|すみません、{ptien}に乗り遅れてしまいました。どうすればいいですか。|对不起，我没赶上{ptien}，怎么办？|
+B|Anh cho tôi xem vé. Anh định đi {tp} ạ?|切符を見せてください。{tp}行きですね。|请给我看一下您的票。您要去{tp}？|
+A|Vâng. Đường tắc nên tôi tới muộn.|はい。道が渋滞していて、遅れてしまったんです。|对，路上堵车，我来晚了。|
+B|Chuyến tiếp theo lúc {gio}, vẫn còn chỗ.|次は{gio}です。まだ席があります。|下一班是{gio}，还有座位。|
+A|Tôi có phải trả thêm tiền không?|お金をもっと払わなければなりませんか。|我需要再付钱吗？|
+B|Không ạ. Đổi vé miễn phí, nhưng chỉ được một lần.|いいえ、変更は無料ですが、一回だけです。|不用，可以免费换，但是只能换一次。|
+?|Khách định đi đâu?|{tp}|{tp!}|{tp!}
+?|Vì sao khách tới muộn?|Tắc đường|Ngủ quên|Nhầm giờ
+?|Chuyến tiếp theo lúc mấy giờ?|{gio}|{gio!}|{gio!}
+# Dùng điện thoại quá nhiều|Bố mẹ nói chuyện về con.
+A|Con mình suốt ngày cầm điện thoại, em ạ.|うちの子は一日中、携帯電話を使っているね。|咱们孩子每天都在玩儿手机。|
+B|Em cũng lo. {hauqua}.|私も心配なの。{hauqua}し。|我也很担心，{hauqua}。|
+A|Hay là mình không cho dùng nữa?|もう使わせないほうがいいかな。|要不以后不让孩子用了？|
+B|Cấm hẳn thì con sẽ giận. Mình đặt thời gian thôi.|全部禁止したら怒るわよ。時間を決めましょう。|完全禁止的话孩子会生气的。我们规定时间吧。|
+A|Vậy mỗi tối chỉ dùng một tiếng nhé.|じゃあ、夜は一時間だけにしよう。|那每天晚上只能用一个小时。|
+B|Được. Vợ chồng mình cũng phải làm gương nữa.|そうね。私たちも同じようにしないとね。|好，我们自己也要做到。|
+?|Người mẹ lo điều gì?|{hauqua}|{hauqua!}|{hauqua!}
+?|Hai vợ chồng quyết định thế nào?|Mỗi tối dùng một tiếng|Không cho dùng nữa|Mua điện thoại mới
+?|Vì sao không cấm hẳn?|Con sẽ giận|Con cần để học|Điện thoại đắt
+# Chuẩn bị buổi họp|Hai đồng nghiệp chia việc.
+A|Buổi họp {thu} chuẩn bị tới đâu rồi?|{thu}の会議の準備は進んでいますか。|{thu}的会议准备得怎么样了？|
+B|Gần xong rồi, chỉ còn {vieccl}.|だいたい終わりました。あとは{vieccl}だけです。|差不多了，只剩下{vieccl}。|
+A|Việc đó để mình làm. Có bao nhiêu người tham gia?|それは私がやります。何人参加しますか。|这件事我来做吧。有多少人参加？|
+B|Khoảng {chuc} người. Có cả khách nước ngoài.|{chuc}人ぐらいです。外国のお客様もいます。|大概{chuc}个人，还有外国客人。|
+A|Vậy cần người phiên dịch nhỉ.|それなら、通訳が必要ですね。|那需要翻译吧。|
+B|Mình đã nhờ {ban} rồi. Bạn ấy có nhiều kinh nghiệm.|{ban}さんに頼みました。経験が豊富ですから。|我已经请了{ban}，经验很丰富。|
+?|Còn việc gì chưa xong?|{vieccl}|{vieccl!}|{vieccl!}
+?|Khoảng bao nhiêu người tham gia?|{chuc}|{chuc!}|{chuc!}
+?|Ai phiên dịch?|{ban}|{ban!}|{ban!}
+# Về hưu làm gì|Hỏi chuyện một bác lớn tuổi.
+A|Bác nghỉ hưu rồi thì làm gì mỗi ngày ạ?|お仕事を辞めてから、毎日何をしていますか。|您退休以后每天做什么？|
+B|Sáng bác {huusang}, chiều thì {huuchieu}.|朝は{huusang}、午後は{huuchieu}よ。|上午{huusang}，下午{huuchieu}。|
+A|Bác có thấy buồn chán không?|退屈ではありませんか。|您不觉得无聊吗？|
+B|Không đâu, còn bận hơn hồi đi làm.|いいえ、働いていたころより忙しいくらいよ。|不无聊，比上班的时候还忙呢。|
+A|Trông bác khỏe thật.|本当にお元気ですね。|您身体真好。|
+B|Cứ giữ tâm trạng vui vẻ thì già cũng không đáng sợ.|楽しい気持ちでいれば、年を取るのも怖くないわ。|只要心情愉快，老了也不可怕。|
+?|Buổi sáng bác ấy làm gì?|{huusang}|{huusang!}|{huusang!}
+?|Buổi chiều bác ấy làm gì?|{huuchieu}|{huuchieu!}|{huuchieu!}
+?|Bác ấy thấy cuộc sống bây giờ thế nào?|Bận hơn hồi đi làm|Buồn chán|Cô đơn
+# Tin về {suk}|Nói chuyện về tin trên báo.
+A|Bạn đọc tin về {suk} chưa?|{suk}のニュースを見ましたか。|你看到关于{suk}的新闻了吗？|
+B|Rồi, sáng nay mình đọc trên mạng.|ええ、今朝ネットで読みました。|看到了，今天早上在网上看的。|
+A|Nghe nói có rất nhiều người tới xem.|たくさんの人が見に来たそうですね。|听说有很多人去看。|
+B|Ừ, đông hơn năm ngoái gấp đôi.|ええ、去年の二倍だそうです。|是啊，比去年多了一倍。|
+A|Mình cũng muốn tới xem một lần.|私も一度、見に行きたいです。|我也想去看一次。|
+B|{thu} này vẫn còn đấy, mình cùng đi nhé.|今度の{thu}もやっていますから、一緒に行きましょう。|这个{thu}还有，我们一起去吧。|
+?|Hai người nói về tin gì?|{suk}|{suk!}|{suk!}
+?|Số người so với năm ngoái thế nào?|Gấp đôi|Bằng một nửa|Như nhau
+?|Hai người định đi hôm nào?|{thu}|{thu!}|{thu!}

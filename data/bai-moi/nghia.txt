@@ -2136,3 +2136,11 @@ en|upside|ˈʌpsaɪd|mặt trên (upside down: lộn ngược)
 en|same-day|ˌseɪm ˈdeɪ|trong cùng ngày
 en|two-day|ˈtuː deɪ|hai ngày
 zh|首饰盒|shǒushìhé|hộp đựng trang sức
+ja|ひいた|ひいた|bị (cảm), đã mắc
+ja|我慢強い|がまんづよい|kiên nhẫn, giỏi chịu đựng
+ja|ビニール袋|ビニールぶくろ|túi ni lông
+ja|送り返します|おくりかえします|gửi trả lại
+ja|バドミントン|バドミントン|cầu lông
+ja|一か所|いっかしょ|một chỗ
+ja|建て直された|たてなおされた|được xây lại
+ja|表れる|あらわれる|thể hiện ra, lộ ra

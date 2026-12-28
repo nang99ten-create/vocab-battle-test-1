@@ -1,0 +1,201 @@
+# Nhờ {ban} giúp việc|Nhờ bạn vì phải ra ngoài.
+A|{ban} ơi, giờ bạn có rảnh không?|{ban}さん、今、時間がありますか。||
+B|Có. Có chuyện gì thế?|はい、あります。どうしましたか。||
+A|{giob} mình phải ra ngoài. Bạn {vien} giúp mình được không?|{giob}に出かけなければなりません。{vien}もらえませんか。||
+B|Được chứ. Mấy giờ bạn về?|いいですよ。何時ごろ帰りますか。||
+A|Chắc khoảng {giob2} mình về.|{giob2}ごろ帰ると思います。||
+B|Mình biết rồi. Bạn đi cẩn thận nhé.|わかりました。気をつけて行ってください。||
+?|Vì sao người A nhờ giúp?|Phải ra ngoài|Bị ốm|Không biết làm
+?|Người A nhờ việc gì?|{vien}|{vien!}|{vien!}
+?|Khoảng mấy giờ người A về?|{giob2}|{giob}|{giob!}
+# {doh} bị hỏng|Mang đồ tới cửa hàng sửa.
+A|Tôi mới mua {doh} tuần trước mà nó không chạy nữa.|先週買った{doh}が動かなくなりました。||
+B|Vậy ạ? Cho tôi xem một chút.|そうですか。ちょっと見せてください。||
+A|Có sửa được không ạ?|直すことができますか。||
+B|Được ạ, nhưng mất khoảng {baod}.|はい、でも{baod}ぐらいかかります。||
+A|Hết bao nhiêu tiền ạ?|お金はいくらかかりますか。||
+B|Vì anh mới mua nên không mất tiền ạ.|買ったばかりですから、お金はいりません。||
+?|Món gì bị hỏng?|{doh}|{doh!}|{doh!}
+?|Sửa mất bao lâu?|{baod}|{baod!}|{baod!}
+?|Vì sao không mất tiền?|Vì mới mua|Vì là khách quen|Vì hỏng nhẹ
+# Đi học {hocth}|Hỏi thăm việc học thêm.
+A|{ban} ơi, nghe nói bạn bắt đầu học {hocth} à?|{ban}さん、{hocth}を習い始めたそうですね。||
+B|Ừ, tối {thu} nào mình cũng đi học.|ええ、毎週{thu}の夜に習っています。||
+A|Có khó không?|難しくないですか。||
+B|Lúc đầu khó, nhưng mình bắt đầu làm được một chút rồi.|初めは難しかったですが、少しできるようになりました。||
+A|Hay nhỉ. Mình cũng muốn thử.|いいですね。私もやってみたいです。||
+B|Vậy {thu} tuần sau đi cùng mình nhé.|じゃあ、来週の{thu}、一緒に行きませんか。||
+?|{ban} học gì?|{hocth}|{hocth!}|{hocth!}
+?|{ban} đi học hôm nào?|Tối {thu}|Tối {thu!}|Tối {thu!}
+?|Bây giờ {ban} học thế nào?|Bắt đầu làm được một chút|Vẫn chưa làm được gì|Đã nghỉ học
+# Chuyển nhà tới {tp}|Bạn báo tin chuyển nhà.
+A|{thangn} mình chuyển nhà tới {tp}.|{thangn}、{tp}に引っ越すことになりました。||
+B|Thế à? Vì công việc à?|そうですか。仕事のためですか。||
+A|Ừ, mình sẽ làm ở công ty mới.|はい、新しい会社で働くことになりました。||
+B|Bạn chuẩn bị xong chưa?|準備はもう終わりましたか。||
+A|Chưa. Còn nhiều đồ phải cho vào hộp lắm.|いいえ、まだです。箱に入れる物がたくさんあります。||
+B|Vậy {thu} mình tới giúp nhé.|じゃあ、{thu}に手伝いに行きますよ。||
+?|Người A chuyển nhà khi nào?|{thangn}|{thangn!}|{thangn!}
+?|Vì sao chuyển nhà?|Vì công việc mới|Vì đi học|Vì nhà cũ chật
+?|Người B giúp vào hôm nào?|{thu}|{thu!}|{thu!}
+# Quên cuộc hẹn|Xin lỗi bạn vì quên hẹn.
+A|{homa} mình đã đợi ở {noi} đấy.|{homa}、{noi}で待っていたんですよ。||
+B|A, mình quên mất cuộc hẹn. Thật sự xin lỗi bạn.|あっ、約束を忘れていました。本当にすみません。||
+A|Mình cũng gọi điện mà bạn không nghe máy.|電話もしましたが、出ませんでした。||
+B|Mình để điện thoại ở nhà rồi.|電話を家に忘れてしまったんです。||
+A|Không sao đâu. Lần sau bạn cẩn thận nhé.|大丈夫ですよ。今度は気をつけてくださいね。||
+B|Ừ. Lần sau mình mời bạn ăn {mon}.|はい。今度、{mon}をごちそうします。||
+?|Người A đã đợi ở đâu?|{noi}|{noi!}|{noi!}
+?|Vì sao người B không nghe máy?|Để điện thoại ở nhà|Điện thoại hỏng|Đang ngủ
+?|Người B sẽ mời món gì?|{mon}|{mon!}|{mon!}
+# Đặt phòng ở {tp}|Gọi điện cho khách sạn.
+A|A lô, tôi muốn đặt phòng vào {thu} tuần sau.|もしもし、来週の{thu}に部屋を予約したいんですが。||
+B|Vâng. Mấy người ạ?|はい。何人ですか。||
+A|{ngs}. Có phòng yên tĩnh không ạ?|{ngs}です。静かな部屋はありますか。||
+B|Có ạ. Phòng tầng {tang} rất yên tĩnh.|はい。{tang}の部屋はとても静かですよ。||
+A|Phòng đó có nhìn thấy {canhn} không ạ?|その部屋から{canhn}が見えますか。||
+B|Có ạ, nhìn rất rõ.|はい、よく見えます。||
+?|Khách đặt phòng hôm nào?|{thu} tuần sau|{thu!} tuần sau|{thu!} tuần sau
+?|Phòng ở tầng mấy?|Tầng {tang}|Tầng {tang!}|Tầng {tang!}
+?|Từ phòng nhìn thấy gì?|{canhn}|{canhn!}|{canhn!}
+# Kỳ nghỉ của {ban}|Hỏi thăm sau kỳ nghỉ.
+A|{ban} ơi, kỳ nghỉ của bạn thế nào?|{ban}さん、休みはどうでしたか。||
+B|Thật ra mình không đi du lịch được.|実は、旅行に行けなかったんです。||
+A|Ơ, có chuyện gì thế?|えっ、どうしたんですか。||
+B|Mình {xuin} nên ở nhà suốt.|{xuin}ので、ずっと家にいました。||
+A|Tiếc quá. Giờ bạn ổn chưa?|それは残念でしたね。もう大丈夫ですか。||
+B|Ừ, ổn rồi. {thangn} mình định đi {tp}.|ええ、もう大丈夫です。{thangn}、{tp}へ行くつもりです。||
+?|Vì sao {ban} không đi du lịch được?|{xuin}|{xuin!}|{xuin!}
+?|{ban} định đi đâu?|{tp}|{tp!}|{tp!}
+?|Trong kỳ nghỉ {ban} ở đâu?|Ở nhà|Ở {tp}|Ở công ty
+# Chọn quà cho {ban}|Hai bạn bàn mua quà sinh nhật.
+A|{thu} tuần sau là sinh nhật {ban} đấy.|来週の{thu}は{ban}さんの誕生日ですよ。||
+B|Vậy mình cùng tặng quà nhé.|じゃあ、一緒にプレゼントをあげましょう。||
+A|Tặng gì thì được nhỉ?|何がいいでしょうか。||
+B|{ban} nói là đang muốn có {quan}.|{ban}さんは{quan}がほしいと言っていました。||
+A|Vậy tặng cái đó đi. Mua ở đâu?|じゃあ、それにしましょう。どこで買いますか。||
+B|Ở cửa hàng gần {noi} bán rẻ lắm.|{noi}の近くの店で安く売っていますよ。||
+?|Sinh nhật {ban} là hôm nào?|{thu} tuần sau|{thu!} tuần sau|{thu!} tuần sau
+?|Hai người tặng gì?|{quan}|{quan!}|{quan!}
+?|Cửa hàng ở gần đâu?|{noi}|{noi!}|{noi!}
+# Bỏ thói quen xấu|Bàn chuyện giữ sức khỏe.
+A|Dạo này lúc nào mình cũng buồn ngủ.|このごろ、いつも眠いんです。||
+B|Bạn ngủ lúc mấy giờ?|何時ごろ寝ていますか。||
+A|Khoảng 2 giờ. Mình cứ xem điện thoại mãi.|二時ごろです。ずっと携帯電話を見てしまいます。||
+B|Thế không tốt đâu. Bạn nên ngủ sớm hơn.|それはよくないですよ。もっと早く寝たほうがいいです。||
+A|Đúng thế. Từ hôm nay mình sẽ ngủ trước 11 giờ.|そうですね。今日から十一時までに寝ることにします。||
+B|{ytk} cũng tốt đấy.|{ytk}のもいいですよ。||
+?|Vì sao người A hay buồn ngủ?|Ngủ muộn vì xem điện thoại|Làm việc ban đêm|Bị ốm
+?|Người A quyết định làm gì?|Ngủ trước 11 giờ|Bán điện thoại|Nghỉ làm
+?|Người B khuyên thêm điều gì?|{ytk}|{ytk!}|{ytk!}
+# Đường tới {noi} đông xe|Nói chuyện trong xe.
+A|Hôm nay đường đông nhỉ.|今日は道が込んでいますね。||
+B|Ừ. Chắc là có tai nạn.|ええ、事故があったようです。||
+A|Có kịp {giob} không nhỉ?|{giob}に間に合うでしょうか。||
+B|Đi thế này thì sẽ muộn đấy.|このままだと遅れますね。||
+A|Vậy mình xuống xe rồi đi {tau} nhé.|じゃあ、車を降りて{tau}で行きましょうか。||
+B|Ừ, đi thế tới {noi} nhanh hơn.|そうですね。{noi}まではそのほうが早いです。||
+?|Vì sao đường đông?|Hình như có tai nạn|Trời mưa|Có lễ hội
+?|Hai người phải tới lúc mấy giờ?|{giob}|{giob!}|{giob!}
+?|Hai người đổi sang đi gì?|{tau}|{tau!}|{tau!}
+# Con mèo của {ban}|Hỏi chuyện nuôi mèo.
+A|{ban} ơi, bạn nuôi mèo à?|{ban}さん、猫を飼っているんですか。||
+B|Ừ. Mình tìm thấy nó ở gần {noi}.|ええ。{noi}の近くで見つけたんです。||
+A|Ban ngày nó làm gì?|昼間は何をしていますか。||
+B|Nó ngủ suốt, tới tối thì chạy nhảy.|ずっと寝ていて、夜になると走ります。||
+A|Dễ thương nhỉ. Nó thích ăn gì?|かわいいですね。何を食べるのが好きですか。||
+B|Nó thích {monmeo} nhất.|{monmeo}がいちばん好きです。||
+?|{ban} tìm thấy con mèo ở đâu?|Gần {noi}|Gần {noi!}|Gần {noi!}
+?|Ban ngày con mèo làm gì?|Ngủ suốt|Chạy nhảy|Ăn suốt
+?|Con mèo thích ăn gì nhất?|{monmeo}|{monmeo!}|{monmeo!}
+# Đổi {quan}|Đổi món đồ đã mua.
+A|Xin lỗi, hôm qua tôi mua {quan} này.|すみません、昨日この{quan}を買ったんですが。||
+B|Vâng, có vấn đề gì không ạ?|はい、何か問題がありましたか。||
+A|Về nhà xem thì thấy có vết bẩn.|家で見たら、汚れていました。||
+B|Xin lỗi quý khách. Tôi đổi cái mới ngay ạ.|申し訳ありません。すぐに新しいのと取り替えます。||
+A|Có cái màu {mau} không ạ?|{mau}のはありますか。||
+B|Có ạ, xin đợi một chút.|はい、少々お待ちください。||
+?|Khách đổi món gì?|{quan}|{quan!}|{quan!}
+?|Vì sao khách đổi?|Bị bẩn|Quá to|Quá đắt
+?|Khách hỏi màu gì?|{mau}|{mau!}|{mau!}
+# Đi khám bệnh|Bác sĩ hỏi bệnh nhân.
+A|Anh bị sao ạ?|どうしましたか。||
+B|{homa} tôi bị {benhn}.|{homa}、{benhn}んです。||
+A|Có sốt không ạ?|熱はありますか。||
+B|Có một chút ạ.|少しあります。||
+A|Anh uống thuốc này sau bữa ăn, rồi nghỉ {baod} nhé.|この薬を食事の後に飲んで、{baod}休んでください。||
+B|Vâng. Tôi tắm được không ạ?|はい。お風呂に入ってもいいですか。||
+A|Hôm nay thì đừng tắm nhé.|今日は入らないでください。||
+?|Bệnh nhân bị sao?|{benhn}|{benhn!}|{benhn!}
+?|Uống thuốc khi nào?|Sau bữa ăn|Trước bữa ăn|Trước khi ngủ
+?|Hôm nay không được làm gì?|Tắm|Ăn cơm|Uống nước
+# Việc làm thêm ở {noil}|Giới thiệu việc làm thêm.
+A|Mình đang tìm việc làm thêm.|アルバイトを探しているんです。||
+B|{noil} gần nhà mình đang tìm người đấy.|家の近くの{noil}が人を探していますよ。||
+A|Làm mấy ngày một tuần?|一週間に何日ですか。||
+B|{songay} một tuần, từ {giob}.|週に{songay}、{giob}からだそうです。||
+A|Mình chưa làm bao giờ, có sao không nhỉ?|やったことがありませんが、大丈夫でしょうか。||
+B|Người ta dạy nhẹ nhàng lắm, không sao đâu.|親切に教えてくれますから、大丈夫ですよ。||
+?|Chỗ nào đang tìm người?|{noil}|{noil!}|{noil!}
+?|Một tuần làm mấy ngày?|{songay}|{songay!}|{songay!}
+?|Vì sao người A lo?|Chưa làm bao giờ|Nhà xa|Lương thấp
+# Cách nấu {monn}|Hỏi cách nấu món ăn.
+A|{monn} này ngon quá! {ban} nấu à?|この{monn}、おいしいですね。{ban}さんが作ったんですか。||
+B|Ừ, {nha} dạy mình đấy.|ええ、{nha}に教えてもらいました。||
+A|Làm sao để ngon thế?|どうすればおいしくできますか。||
+B|Cho {giavi} vào sau cùng là được.|最後に{giavi}を入れるといいですよ。||
+A|Có mất nhiều thời gian không?|時間がかかりますか。||
+B|Không, {phutn} là xong.|いいえ、{phutn}あればできます。||
+?|Ai dạy {ban} nấu món này?|{nha}|{nha!}|{nha!}
+?|Cho gì vào sau cùng?|{giavi}|{giavi!}|{giavi!}
+?|Nấu mất bao lâu?|{phutn}|{phutn!}|{phutn!}
+# Lần đầu đi {nuoc}|Hỏi người từng sống ở đó.
+A|{ban} ơi, bạn từng ở {nuoc} rồi đúng không?|{ban}さんは{nuoc}に住んだことがありますね。||
+B|Ừ, mình ở {nams}.|ええ、{nams}住んでいました。||
+A|{thangn} mình đi lần đầu. Nên mang theo gì?|{thangn}、初めて行くんです。何を持って行ったらいいですか。||
+B|Tối lạnh đấy, bạn mang {quann} đi.|夜は寒いですから、{quann}を持って行ったほうがいいですよ。||
+A|Mình lo vì không nói được tiếng.|言葉ができないので、心配です。||
+B|Người ở đó tốt lắm, không sao đâu.|町の人は親切ですから、大丈夫ですよ。||
+?|{ban} đã sống ở {nuoc} bao lâu?|{nams}|{nams!}|{nams!}
+?|{ban} khuyên mang gì?|{quann}|{quann!}|{quann!}
+?|Người A lo điều gì?|Không nói được tiếng|Không có tiền|Không có bạn
+# Nhà bên ồn quá|Nói chuyện với hàng xóm.
+A|Nhà bên hằng tối đều ồn, mình không ngủ được.|隣の部屋が毎晩うるさくて、眠れないんです。||
+B|Ồn thế nào?|どんな音ですか。||
+A|Tới khuya vẫn còn {onao}.|夜遅くまで{onao}んです。||
+B|Bạn đã nói với người ta chưa?|もうその人に言いましたか。||
+A|Chưa, mình chưa gặp bao giờ nên khó nói.|いいえ、会ったことがないので、言いにくいです。||
+B|Vậy mình nói với người quản lý nhé. {thu} mình gặp người ấy.|じゃあ、私が管理人さんに話しましょう。{thu}に会いますから。||
+?|Vì sao người A không ngủ được?|Nhà bên ồn|Trời nóng|Uống nhiều cà phê
+?|Nhà bên làm gì?|{onao}|{onao!}|{onao!}
+?|Hôm nào người B gặp người quản lý?|{thu}|{thu!}|{thu!}
+# Đi xem {xemn}|Rủ bạn đi chơi.
+A|{ban} ơi, {thu} mình đi xem {xemn} nhé?|{ban}さん、{thu}に{xemn}を見に行きませんか。||
+B|Hay quá. Vé thì sao?|いいですね。チケットはどうしますか。||
+A|Mình mua rồi.|もう買ってあります。||
+B|Cảm ơn bạn. Nếu trời mưa thì sao?|ありがとうございます。雨が降ったらどうしますか。||
+A|Mưa vẫn đi. Mình gặp nhau trước {noi} nhé.|雨が降っても行きますよ。{noi}の前で会いましょう。||
+B|Mình biết rồi. {giob} được không?|わかりました。{giob}でいいですか。||
+?|Hai người đi xem gì?|{xemn}|{xemn!}|{xemn!}
+?|Nếu trời mưa thì sao?|Vẫn đi|Không đi|Đi hôm khác
+?|Hai người gặp nhau ở đâu?|Trước {noi}|Trước {noi!}|Trước {noi!}
+# Để quên {do} trên tàu|Hỏi nhân viên nhà ga.
+A|Xin lỗi, tôi để quên {do} trên tàu.|すみません、電車に{do}を忘れてしまいました。||
+B|Anh đi chuyến mấy giờ ạ?|何時の電車に乗りましたか。||
+A|Chuyến {giob} đi {tp}.|{giob}の{tp}行きです。||
+B|{do} trông thế nào ạ?|どんな{do}ですか。||
+A|Nó màu {mau}, bên trong có viết tên tôi.|{mau}ので、中に名前が書いてあります。||
+B|Tôi biết rồi. Tìm thấy tôi sẽ gọi điện ạ.|わかりました。見つかったら、電話します。||
+?|Khách để quên gì?|{do}|{do!}|{do!}
+?|Khách đi chuyến mấy giờ?|{giob}|{giob!}|{giob!}
+?|Bên trong có gì?|Tên của khách|Tiền|Ảnh
+# Kỳ thi của {ban}|Động viên bạn trước kỳ thi.
+A|{ban} ơi, trông bạn không khỏe. Sao thế?|{ban}さん、元気がないですね。どうしましたか。||
+B|{thu} có bài thi {mont}, mà mình chưa hiểu gì.|{thu}に{mont}の試験がありますが、まだよくわからないんです。||
+A|Vậy tối nay mình cùng học nhé.|じゃあ、今晩一緒に勉強しましょう。||
+B|Thật à? Bạn giúp mình thế thì may quá.|本当ですか。とても助かります。||
+A|Mình tới nhà bạn lúc {giob} nhé.|{giob}にあなたの家へ行きますね。||
+B|Ừ. Mình sẽ nấu {monn} đợi bạn.|はい。{monn}を作って待っています。||
+?|{ban} lo về bài thi gì?|{mont}|{mont!}|{mont!}
+?|Hai bạn học ở đâu?|Nhà {ban}|Thư viện|Trường học
+?|{ban} sẽ làm gì cho bạn?|Nấu {monn}|Nấu {monn!}|Mua sách

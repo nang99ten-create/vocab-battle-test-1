@@ -5,7 +5,7 @@ blend	blend	pha trộn
 consumption	kənˈsʌmpʃən	sự tiêu thụ
 batch	bætʃ	lô, mẻ
 mineral	ˈmɪnərəl	khoáng chất
-fry	fraɪ	chiên rán
+capitalization	ˌkæpɪtəlaɪˈzeɪʃn	vốn hóa
 crunch	krʌntʃ	khủng hoảng, nhai rào rạo
 diner	ˈdaɪnər	thực khách, quán ăn
 culinary	ˈkjuːlɪˌneri	thuộc nấu ăn
@@ -26,11 +26,11 @@ elegant	ˈeləɡənt	thanh lịch
 fringe	frɪndʒ	rìa, mép
 vest	vest	áo ghi-lê, trao quyền
 textile	ˈtekstaɪl	dệt may
-colorful	ˈkʌlərfəl	nhiều màu sắc
+lessor	leˈsɔː(r)	bên cho thuê
 accessory	ækˈsesəri	phụ kiện
 loom	luːm	hiện ra lờ mờ, khung cửi
 # Bài 3: Nhà cửa và đồ dùng
-kit	kɪt	bộ dụng cụ
+macroeconomic	ˌmækroʊekəˈnɑːmɪk	thuộc kinh tế vĩ mô
 deck	dek	boong tàu, sàn gỗ
 booth	buːθ	gian hàng, buồng
 ceiling	ˈsiːlɪŋ	trần nhà
@@ -49,7 +49,7 @@ stapler	ˈsteɪpələr	cái dập ghim
 loser	ˈluːzə(r)	kẻ thua cuộc
 escort	eˈskɔːrt	hộ tống
 spouse	spaʊs	vợ hoặc chồng
-ruler	ˈruːlə(r)	nhà cai trị, cái thước
+methodology	ˌmeθəˈdɒlədʒi	phương pháp luận
 salesman	ˈseɪlzmən	nam nhân viên bán hàng
 teller	ˈtelər	giao dịch viên ngân hàng
 inherit	ɪnˈherɪt	thừa kế
@@ -87,7 +87,7 @@ nap	næp	giấc ngủ ngắn
 seasonal	ˈsiːzənəl	theo mùa
 quarterly	ˈkwɔːrtərli	hằng quý
 hourly	ˈaʊrli	hằng giờ
-timetable	ˈtaɪmˌteɪbəl	thời gian biểu
+intangible	ɪnˈtændʒəbl	vô hình
 expiration	ˌekspərˈeɪʃən	sự hết hạn
 # Bài 7: Đi lại và du lịch
 cargo	ˈkɑːrˌɡoʊ	hàng hóa chở đi
@@ -95,11 +95,11 @@ tunnel	ˈtʌnəl	đường hầm
 visa	ˈviːzə	thị thực
 hub	hʌb	trung tâm, đầu mối
 aboard	əˈbɔːrd	trên tàu, trên máy bay
-brake	breɪk	phanh
+arbitrage	ˈɑːbɪtrɑːʒ	mua bán chênh lệch giá
 rig	rɪɡ	giàn khoan, gian lận
 freight	freɪt	hàng hóa vận chuyển, cước phí
 bomber	ˈbɒmə(r)	máy bay ném bom
-leisure	ˈleʒər	thời gian nhàn rỗi
+amortization	əˌmɔːtaɪˈzeɪʃn	sự trả dần
 recreation	ˌrekriˈeɪʃən	giải trí tiêu khiển
 mileage	ˈmaɪlədʒ	số dặm đã đi
 pedestrian	pəˈdestriən	người đi bộ
@@ -117,7 +117,7 @@ premium	ˈpriːmiəm	phí bảo hiểm, cao cấp
 tier	tɪə(r)	bậc, tầng
 auction	ˈɑːkʃən	cuộc đấu giá
 toll	toʊl	phí cầu đường
-junk	dʒʌŋk	đồ bỏ đi
+proposition	ˌprɒpəˈzɪʃn	đề xuất, mệnh đề
 generic	dʒəˈnerɪk	chung, không có thương hiệu		AuYC
 portfolio	pɔːrtˈfoʊliˌoʊ	danh mục đầu tư, hồ sơ năng lực
 costly	ˈkɑːstli	tốn kém
@@ -135,7 +135,7 @@ scarce	skeəs	khan hiếm
 bankrupt	ˈbæŋkrəpt	phá sản
 # Bài 10: Thiên nhiên và thời tiết
 explosion	ɪkˈspləʊʒn	vụ nổ
-surf	sɜːrf	lướt sóng, lướt mạng
+elasticity	elæsˈtɪsɪri	độ co giãn
 drift	drɪft	trôi dạt
 continent	ˈkɑːnt(ə)nənt	lục địa
 drought	draʊt	hạn hán
@@ -145,7 +145,7 @@ humidity	hjuːˈmɪdəti	độ ẩm
 firework	ˈfaɪrˌwɜːrk	pháo hoa
 # Bài 11: Trường học và học tập
 institute	ˈɪnstəˌtuːt	viện, học viện		8EUu
-campus	ˈkæmpəs	khuôn viên trường
+diversification	daɪˌvɜːsɪfɪˈkeɪʃn	sự đa dạng hóa
 faculty	ˈfækəlti	khoa, đội ngũ giảng viên
 mentor	ˈmenˌtɔːr	người cố vấn
 tuition	tjuːˈɪʃən	học phí
@@ -186,7 +186,7 @@ supposedly	səˈpəʊzɪdli	được cho là
 script	skrɪpt	kịch bản phim, chữ viết
 consent	kənˈsent	ưng thuận
 ma'am	mæm	quý bà (xưng hô)
-blank	blæŋk	trống, để trắng
+conglomerate	kənˈɡlɒmərət	tập đoàn
 accent	əkˈsent	giọng, trọng âm
 echo	ˈekəʊ	tiếng vang, lặp lại
 translation	trænzˈleɪʃən	bản dịch
@@ -195,7 +195,7 @@ apology	əˈpɑːləˌdʒiː	lời xin lỗi
 verbal	ˈvɜːrbəl	bằng lời nói
 controversy	ˈkɑːntrəˌvɜːsi	cuộc tranh cãi
 editorial	ˌedəˈtɔːriəl	bài xã luận
-rumor	ˈruːmər	tin đồn
+citation	saɪˈteɪʃn	sự trích dẫn
 publicity	pəˈblɪsəti	sự quảng bá
 clarify	ˈklerəˌfaɪ	làm rõ
 refusal	rɪˈfjuːzl	sự từ chối
@@ -234,7 +234,7 @@ forthcoming	ˌfɔːθˈkʌmɪŋ	sắp tới
 reviewer	riˈvjuːər	người đánh giá, phê bình
 auditorium	ˌɔːdəˈtɔːriəm	khán phòng
 # Bài 16: Tính chất và trạng thái (1)
-super	ˈsuːpə(r)	siêu, tuyệt vời
+equilibrium	ˌiːkwəˈlɪbriəm	trạng thái cân bằng
 decent	diːsnt	tử tế, tươm tất
 nasty	ˈnæsti	khó chịu, tồi tệ
 harsh	hɑːʃ	khắc nghiệt
@@ -246,8 +246,8 @@ absent	ˈæbsənt	vắng mặt
 viable	ˈvaɪəbl	khả thi, có thể tồn tại
 excessive	ɪkˈsesɪv	quá mức
 accessible	ækˈsesəbəl	dễ tiếp cận
-harmful	ˈhɑːrmfəl	có hại
-unnecessary	ənˈnesəˌseri	không cần thiết
+residual	rɪˈzɪdjuːəl	còn dư lại
+correlation	ˌkɒrəˈleɪʃn	sự tương quan
 portable	ˈpɔːrtəbəl	dễ mang theo
 authentic	əˈθentɪk	đích thực
 lengthy	ˈleŋθi	dài dòng
@@ -261,11 +261,11 @@ acid	ˈæsɪd	axit
 assembly	əˈsembli	sự lắp ráp, cuộc họp		ZTnR
 superior	suːˈpɪriər	vượt trội, cấp trên		EhIG
 statistics	stəˈtɪstɪks	số liệu thống kê
-instant	ˈɪnstənt	tức thì
+subordinate	səˈbɔːdɪnət	cấp dưới
 patent	ˈpætənt	bằng sáng chế
 hardware	ˈhɑːrˌdwer	phần cứng
 setup	ˈsetʌp	sự thiết lập
-automatic	ˌɔːtəˈmætɪk	tự động
+contractual	kənˈtræktʃuːəl	theo hợp đồng
 chemistry	ˈkeməstri	hóa học
 fiber	ˈfaɪbə(r)	chất xơ, sợi
 spam	spæm	thư rác
@@ -347,7 +347,7 @@ postage	ˈpoʊstədʒ	bưu phí
 payable	ˈpeɪəbəl	phải trả, có thể trả
 lucrative	ˈluːkrətɪv	sinh lợi cao
 endowment	ɪnˈdaʊmənt	tiền hiến tặng
-inexpensive	ˌɪnɪkˈspensɪv	không đắt
+denote	dɪˈnəʊt	biểu thị
 payback	ˈpeɪbæk	hoàn vốn
 accumulate	əˈkjuːmjəˌleɪt	tích lũy
 allocate	ˈæləˌkeɪt	phân bổ
@@ -409,7 +409,7 @@ considerably	kənˈsɪdərəbli	một cách đáng kể, khá nhiều
 independently	ˌɪndəˈpendəntli	một cách độc lập
 continually	kənˈtɪnjuːəlli	liên miên
 continuously	kənˈtɪnjuːəsli	liên tục
-smoothly	ˈsmuːðli	một cách suôn sẻ
+credibility	ˌkredəˈbɪləti	sự tín nhiệm
 remarkably	rɪˈmɑːkəbli	đáng chú ý, phi thường
 substantially	səbˈstænʃəli	đáng kể, về căn bản
 silently	ˈsaɪləntli	một cách im lặng
@@ -462,7 +462,7 @@ desktop	ˈdeskˌtɑːp	máy tính để bàn
 controller	kənˈtrəʊlə(r)	bộ điều khiển
 separation	ˌsepəˈreɪʃn	sự chia cắt
 exploration	ˌekspləˈreɪʃn	sự thám hiểm
-invention	ˌɪnˈvenʃən	phát minh
+intermediary	ˌɪntəˈmiːdiəri	bên trung gian
 browser	ˈbraʊzə(r)	trình duyệt
 buffer	ˈbʌfə(r)	vùng đệm
 uranium	juːˈreɪniəm	urani

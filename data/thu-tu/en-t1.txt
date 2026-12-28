@@ -21,9 +21,9 @@ in on at to from down right near far behind under over between across inside out
 # Màu sắc và miêu tả
 white black red blue green color new small little long short high low hot cold easy difficult hard happy beautiful pretty nice bad great fast quickly clean dark light deep wide pink orange
 # Cơ thể và sức khỏe
-body head face eye hand arm foot heart hair health doctor patient drug
+body head face eye hand arm foot heart hair health doctor fruit vegetable
 # Thích, muốn, biết
-like love want need know think feel see hear look watch listen say tell speak talk ask answer call help give use find try remember forget understand believe hope enjoy laugh smile
+like love want need know think feel see hear look watch listen say tell speak talk ask breakfast call help give use find try lunch dinner coffee tea milk enjoy egg chicken
 # Trường học và nơi làm
 class student teacher college university test question word language letter page job office company worker manager business staff
 # Mua sắm

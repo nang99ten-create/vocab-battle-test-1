@@ -40,3 +40,10 @@ Thay câu ví dụ quá khó hoặc sai nghĩa: thêm dòng vào `data/vi-du/tha
 - Đoạn văn chỉ nằm ở bài 2, 5, 8… (đúng bài mà nhiệm vụ hằng ngày giao đọc). Mẫu `tr-vua`, `tr-cao`, `tr-sau` mỗi mẫu chỉ thuộc một cấp của mỗi thứ tiếng, không dùng lại ở cấp khác.
 - Cách đọc bị máy gán sai (了 liǎo, 很长 zhǎng, 七時 ななじ…): thêm luật vào `tools/xay-hoc/sua-doc.cjs` rồi chạy nó, đừng sửa tay trong `public/hoc`.
 - Từ dễ nằm nhầm cấp cao: chuyển bằng dòng `<từ` trong `data/bo-sung/<cấp thấp>.txt`, rồi thêm mã từ vào `XUONG` ở `public/tu-hoc.js` để tiến độ cũ không bị kẹt mục ôn.
+
+## Xếp từ đúng cấp TOEIC, hội thoại đúng cấp (28/12/2026)
+- `data/bai-moi/doi-cap.txt` (`cấp|từ đang đứng ở đó|từ đứng thay`) là bảng đã đổi chỗ 702 từ TOEIC theo độ khó CEFR. `node tools/xay-hoc/doi-cap.cjs` áp bảng này. **Đã áp rồi, không chạy lại.** Từ mới đứng đúng vị trí từ cũ nên số bài, số từ mỗi cấp không đổi.
+- Lần sau xếp nữa: ghi bảng mới, chạy `doi-cap.cjs`, `giao-trinh.cjs` (phải ra y như cũ), `hinh.cjs`, `tim.cjs`, rồi thêm mã trong `/tmp/chuyen.json` vào `CHUYEN`, `DOICHO` của `public/tu-hoc.js` và tăng `DOT`.
+- Tiến độ người học: từ đã thuộc đi theo sang cấp mới, giữ nguyên lịch ôn (`nhanTu`; tài khoản thì máy chủ làm, khách thì trình duyệt làm). Người học từ trước hôm đổi có `s.nv = 1`: bài đã xong vẫn tính là xong, từ mới chuyển tới học bù mỗi ngày 2 từ, học hết cấp rồi thì mỗi ngày 8 từ. Kiểm tra: `node tools/tests/xep-lai-tu-test.cjs`.
+- Mẫu hội thoại riêng: `ht-zh1` (HSK 1), `ht-n4` (N4), `ht-n2` (N2), `ht-trung` (HSK 4 và N3). Mẫu dùng chung bị bỏ khỏi cấp nào thì ghi trong `bo(...)` ở `bai-moi.cjs`.
+- Câu ví dụ của từ xuống TOEIC 1, 2 đã viết lại bằng từ cùng cấp (`data/vi-du/thay.txt`).

@@ -1,6 +1,6 @@
 /* Dựng hội thoại và bài đọc cho ĐỦ SỐ BÀI của từng cấp: public/hoc/ht-<cấp>.json, tr-<cấp>.json (mục thứ i là của bài học thứ i).
  * node tools/xay-hoc/bai-moi.cjs [cấp…]
- * Nguồn: bài viết riêng trong data/hoi-thoai, data/truyen (đứng trước), rồi tới mẫu trong data/bai-moi: ht-thap, ht-vua, ht-cao, ht-sau, tr-vua, tr-cao, tr-sau, thay chỗ trống {mon}, {noi}… bằng từ trong ds.txt.
+ * Nguồn: bài viết riêng trong data/hoi-thoai, data/truyen (đứng trước), rồi tới mẫu trong data/bai-moi: ht-thap, ht-vua, ht-cao, ht-sau, ht-zh1, ht-n4, ht-n2, ht-trung, tr-vua, tr-cao, tr-sau, thay chỗ trống {mon}, {noi}… bằng từ trong ds.txt.
  *   {x} lấy một từ trong nhóm @x, {x2} từ thứ hai khác {x}, {x!} từ khác hẳn (đáp án sai), {nha~} cách gọi người nhà của người khác (Nhật), {viec~} thể て (Nhật).
  * Cùng một mẫu lặp lại ở nhiều bài nhưng khác chi tiết, không bao giờ trùng hẳn nhau trong một cấp.
  * tr: 0 = bài đọc "câu lẻ", trang web tự ghép từ các câu ví dụ của chính bài đó. Đoạn văn chỉ đặt ở bài thứ 2 của mỗi nhóm 3 bài, đúng những bài mà nhiệm vụ hằng ngày giao đọc.
@@ -15,6 +15,14 @@
   const mau = f => { const A = []; for (const d of doc(f)) { const x = d.split('|'); if (d[0] === '#') A.push({ ten: x[0].slice(2), g: x[1], c: [], h: [], f }); else if (d[0] === '?') A[A.length - 1].h.push(x.slice(1)); else A[A.length - 1].c.push(x); } return A; };
   const M = Object.fromEntries(['ht-thap', 'ht-vua', 'ht-cao', 'tr-vua', 'tr-cao'].map(f => [f, mau(f)]));
   for (const x of ['ht', 'tr']) M[x + '-sau'] = [...M[x + '-cao'], ...mau(x + '-sau')];                  // N1 và HSK 6: mẫu cao cộng thêm mẫu riêng (chỉ có tiếng Nhật, tiếng Trung)
+  /* Mẫu viết riêng cho đúng trình độ (28/12/2026): ht-zh1 (HSK 1), ht-n4 (N4), ht-n2 (N2), ht-trung (HSK 4 và N3). Mẫu dùng chung nào quá khó với một cấp thì bỏ khỏi cấp đó (đo bằng tỉ lệ từ vượt cấp) */
+  for (const f of ['ht-zh1', 'ht-n4', 'ht-n2', 'ht-trung']) M[f] = mau(f);
+  const bo = (f, ...L) => { for (const x of L) if (!M[f].some(m => m.ten.startsWith(x))) throw Error('không có mẫu ' + x + ' trong ' + f); return M[f].filter(m => !L.some(x => m.ten.startsWith(x))); };
+  const KHO4 = ['Tranh cãi về', 'Khủng hoảng vì', 'Quyên góp cho', 'Đàm phán giá', 'Nói chuyện với', 'Xin tăng lương', 'Dự án chậm', 'Phỏng vấn chuyên gia', 'Người gìn giữ', 'Dây chuyền ở', 'Biên tập', 'Bàn giao công việc', 'Bỏ phố', 'Mua nhà cũ', 'Báo cáo khảo sát'];
+  M['ht-hsk4'] = [...M['ht-trung'], ...bo('ht-cao', ...KHO4)]; M['ht-hsk4v'] = bo('ht-vua', 'Nhà bên', 'Quên cuộc hẹn');
+  M['ht-n3'] = [...M['ht-trung'], ...bo('ht-cao', ...KHO4, 'Con đi du học', 'Hội nghị ở', 'Bác sĩ và')]; M['ht-n3v'] = [...bo('ht-vua', '{may} bị hỏng', 'Nhà bên', 'Sống khỏe', 'Trả lại', 'Tranh luận về', 'Sửa bài', 'Đi khám ở'), ...M['ht-trung'].slice(0, 6)];
+  M['ht-n2v'] = bo('ht-vua', '{may} bị hỏng', 'Sống khỏe', 'Nhà bên'); M['ht-n2c'] = [...M['ht-n2'], ...bo('ht-cao', 'Biên tập', 'Quyên góp cho', 'Phỏng vấn chuyên gia', 'Người gìn giữ', 'Khủng hoảng vì', 'Bàn giao công việc', 'Dự án chậm', 'Tranh cãi về', 'Con đi du học', 'Nói chuyện với')];
+  M['ht-n2s'] = bo('ht-sau', 'Biên tập', 'Quyên góp cho', 'Phỏng vấn chuyên gia', 'Người gìn giữ', 'Khủng hoảng vì', 'Bàn giao công việc', 'Dự án chậm', 'Tranh cãi về', 'Bắt tay với', 'Mua lại', 'Hướng dẫn viên', 'Cứu trợ sau', 'Dịch thơ', 'Cuộc họp không', 'Thử thách sống', 'Bình luận về', 'Con đi du học', 'Nói chuyện với', 'Thay đổi cách chấm', 'Thám tử', 'Tranh luận ở hội đồng', 'Bảo tồn');
   const ngau = s => () => { s = Math.imul(s ^ s >>> 15, 0x2c1b3c6d) + 0x9e3779b9 | 0; return ((s ^ s >>> 13) >>> 0) / 4294967296; };
   const enSua = s => s.replace(/\b([Aa]) (?=[aeiouAEIOU])(?!(?:uni|one|use|eu))/g, '$1n ').replace(/(^|[.!?]["”]? +|^["“])([a-z])/g, (_, a, b) => a + b.toUpperCase()).replace(/\b(the|The) the\b/g, '$1');
   function dien(m, l, rnd) {
@@ -30,8 +38,8 @@
   }
   const cu = (loai, l) => { const A = []; for (const b of fs.readFileSync(R + 'data/' + (loai === 'ht' ? 'hoi-thoai' : 'truyen') + '/' + l + '.txt', 'utf8').split(/^(?=# )/m).filter(x => x.trim())) A.push(b); return A; };
   const NGUON = {                                       // [mẫu, chiếm tới phần nào của cấp]: bài đầu cấp dùng mẫu dễ hơn
-    'ja-n5': [['thap', 1]], 'ja-n4': [['thap', .4], ['vua', 1]], 'ja-n3': [['thap', .25], ['vua', .65], ['cao', 1]], 'ja-n2': [['vua', .35], ['cao', .75], ['sau', 1]], 'ja-n1': [['vua', .15], ['sau', 1]],
-    'zh-1': [['thap', 1]], 'zh-2': [['thap', 1]], 'zh-3': [['thap', .5], ['vua', 1]], 'zh-4': [['thap', .25], ['vua', .6], ['cao', 1]], 'zh-5': [['vua', .3], ['cao', .65], ['sau', 1]], 'zh-6': [['vua', .15], ['sau', 1]],
+    'ja-n5': [['thap', 1]], 'ja-n4': [['thap', .4], ['n4', 1]], 'ja-n3': [['thap', .2], ['n4', .3], ['n3v', .65], ['n3', 1]], 'ja-n2': [['n2v', .3], ['n2c', .75], ['n2s', 1]], 'ja-n1': [['vua', .15], ['sau', 1]],
+    'zh-1': [['zh1', 1]], 'zh-2': [['thap', 1]], 'zh-3': [['thap', .5], ['vua', 1]], 'zh-4': [['thap', .25], ['hsk4v', .6], ['hsk4', 1]], 'zh-5': [['vua', .3], ['cao', .65], ['sau', 1]], 'zh-6': [['vua', .15], ['sau', 1]],
     'en-t1': [['thap', 1]], 'en-t2': [['thap', .5], ['vua', 1]], 'en-t3': [['thap', .25], ['vua', .8], ['cao', 1]], 'en-t4': [['vua', .55], ['cao', 1]], 'en-t5': [['vua', .4], ['cao', 1]], 'en-t6': [['vua', .3], ['cao', 1]] };
 const MAUTR = { 'en-t3': 'tr-vua', 'en-t4': 'tr-cao', 'zh-4': 'tr-vua', 'zh-5': 'tr-cao', 'zh-6': 'tr-sau', 'ja-n3': 'tr-vua', 'ja-n2': 'tr-cao', 'ja-n1': 'tr-sau' }, LAPTR = k => (k[0] === 'e' ? 1 : 2);
   const rieng = (k, loai) => { const f = R + 'data/' + (loai === 'ht' ? 'hoi-thoai' : 'truyen') + '/theo-cap/' + k + '.txt', A = []; if (!fs.existsSync(f)) return A; for (const d of fs.readFileSync(f, 'utf8').split('\n')) { if (!d.trim()) continue; const x = d.split('|').map(y => y.trim()), b = A[A.length - 1]; if (d[0] === '#') { const [c, ch] = x[0].slice(2).split('@'); if (k.slice(k[0] === 'j' ? 3 : 3) !== c) throw Error(f + ' sai cấp ' + d); A.push({ t: x[1], g: x[2], c: [], h: [], ...(k[0] === 'e' ? {} : { v: 1 }), ch }); } else if (d[0] === '?') { const gi = x[x.length - 1][0] === '=' ? x.pop().slice(1) : ''; b.h.push(x.slice(1)); if (gi) (b.e = b.e || [])[b.h.length - 1] = gi; } else { if (x.length !== 3) throw Error('dòng lỗi ' + d); b.c.push(x); } } return A; };

@@ -1,0 +1,260 @@
+# Bạn thích ăn gì|Hai bạn nói về món mình thích.
+A|{ban}, bạn thích ăn gì?||{ban}，你喜欢吃什么？|
+B|Mình thích ăn {monm}. Còn bạn?||我喜欢吃{monm}。你呢？|
+A|Mình thích ăn {monm2}.||我喜欢吃{monm2}。|
+B|{monm2} ở {noim} rất ngon.||{noim}的{monm2}很好吃。|
+A|Vậy à? Ngày mai chúng mình đi ăn nhé.||是吗？我们明天去吃吧。|
+B|Được, mai gặp nhé!||好，明天见！|
+?|{ban} thích ăn gì?|{monm}|{monm2}|{monm!}
+?|Ở đâu có {monm2} ngon?|{noim}|{noim!}|{noim!}
+?|Khi nào hai bạn đi ăn?|Ngày mai|Hôm nay|Chủ nhật
+# Mua {monm}|Khách mua đồ ăn ở cửa hàng.
+A|Xin chào! Bạn muốn mua gì?||你好！你想买什么？|
+B|Tôi muốn mua {monm}. Bao nhiêu tiền?||我想买{monm}。多少钱？|
+A|{gia}.||{gia}。|
+B|Ở đây có {uongm} không?||这里有{uongm}吗？|
+A|Có. {uongm} giá {gia2}.||有。{uongm}{gia2}。|
+B|Được, tôi mua cả hai. Cảm ơn!||好，我都要。谢谢！|
+?|{monm} bao nhiêu tiền?|{gia}|{gia2}|{gia!}
+?|Khách uống gì?|{uongm}|{uongm!}|{uongm!}
+?|Khách mua mấy thứ?|Hai thứ|Một thứ|Không mua gì
+# {noim} ở đâu|Hỏi chỗ trên đường.
+A|Xin hỏi, {noim} ở đâu ạ?||请问，{noim}在哪儿？|
+B|{noim} ở phía sau {noim2}.||{noim}在{noim2}后边。|
+A|{noim2} ở đâu ạ?||{noim2}在哪儿？|
+B|Bạn nhìn kìa, nó ở phía trước.||你看，在前边。|
+A|Tôi thấy rồi. Cảm ơn bạn!||我看见了。谢谢你！|
+B|Không có gì.||不客气。|
+?|Người A muốn đi đâu?|{noim}|{noim2}|{noim!}
+?|{noim} ở đâu?|Phía sau {noim2}|Phía trước {noim2}|Phía sau {noim!}
+?|Người A đã thấy {noim2} chưa?|Thấy rồi|Chưa thấy|Không hỏi
+# Gia đình của {ban}|Xem ảnh trong điện thoại và hỏi về gia đình.
+A|{ban}, nhà bạn có mấy người?||{ban}，你家有几口人？|
+B|Bốn người: bố, mẹ, {nhaem} và mình.||四口人：爸爸、妈妈、{nhaem}和我。|
+A|Bố bạn làm nghề gì?||你爸爸做什么工作？|
+B|Bố mình là {nghem}.||他是{nghem}。|
+A|Còn mẹ bạn?||你妈妈呢？|
+B|Mẹ mình làm việc ở {noim}.||她在{noim}工作。|
+?|Nhà {ban} có mấy người?|Bốn người|Ba người|Năm người
+?|Bố {ban} làm nghề gì?|{nghem}|{nghem!}|{nghem!}
+?|Mẹ {ban} làm việc ở đâu?|{noim}|{noim!}|{noim!}
+# {ban} mấy giờ dậy|Hỏi giờ giấc buổi sáng.
+A|{ban}, bạn mấy giờ dậy?||{ban}，你几点起床？|
+B|Mình {giod} dậy, rồi ăn sáng.||我{giod}起床，吃早饭。|
+A|Bữa sáng bạn ăn gì?||你早饭吃什么？|
+B|Mình ăn {monm}, uống {uongm}.||我吃{monm}，喝{uongm}。|
+A|Mấy giờ bạn đi học?||你几点上学？|
+B|{giom} mình đi học.||我{giom}去上学。|
+?|{ban} mấy giờ dậy?|{giod}|{giod!}|{giom}
+?|Bữa sáng {ban} ăn gì?|{monm}|{monm!}|{monm!}
+?|{ban} uống gì?|{uongm}|{uongm!}|{uongm!}
+# Thời tiết ở {tpm}|Gọi điện hỏi thời tiết.
+A|A lô, {ban}! Bạn đang ở đâu?||喂，{ban}！你在哪儿？|
+B|Mình đang ở {tpm}.||我在{tpm}。|
+A|Hôm nay thời tiết ở {tpm} thế nào?||今天{tpm}天气怎么样？|
+B|Hôm nay {troim}.||今天{troim}。|
+A|Ngày mai thì sao?||明天呢？|
+B|Ngày mai {troim2}.||明天{troim2}。|
+?|{ban} đang ở đâu?|{tpm}|{tpm!}|{tpm!}
+?|Hôm nay thời tiết thế nào?|{troim}|{troim2}|{troim!}
+?|Ngày mai thời tiết thế nào?|{troim2}|{troim}|{troim!}
+# Đi {tpm}|Hỏi bạn đi chơi bằng gì.
+A|{thu} mình đi {tpm}.||我{thu}去{tpm}。|
+B|Bạn đi thế nào?||你怎么去？|
+A|Mình đi {xem}.||我坐{xem}去。|
+B|Bạn đi với ai?||你和谁去？|
+A|Mình đi với {nha}.||我和{nha}去。|
+B|Tốt quá! Hẹn gặp lại nhé!||太好了！再见！|
+?|Người A đi đâu?|{tpm}|{tpm!}|{tpm!}
+?|Đi bằng gì?|{xem}|{xem!}|{xem!}
+?|Đi với ai?|{nha}|{nha!}|{nha!}
+# Mua {dom}|Khách hỏi giá ở cửa hàng.
+A|Bạn muốn mua gì?||你想买什么？|
+B|Tôi muốn mua {dom}.||我想买{dom}。|
+A|Bạn xem cái này thế nào?||你看这个怎么样？|
+B|Đẹp lắm. Bao nhiêu tiền?||很好看。多少钱？|
+A|{giaq}.||{giaq}。|
+B|Không đắt. Tôi mua.||不贵。我买。|
+?|Khách mua gì?|{dom}|{dom!}|{dom!}
+?|Bao nhiêu tiền?|{giaq}|{giaq!}|{giaq!}
+?|Khách thấy giá thế nào?|Không đắt|Đắt quá|Rẻ hơn tuần trước
+# Cái này đắt quá|Trả giá khi mua đồ.
+A|Xin hỏi, {dom} bao nhiêu tiền?||请问，{dom}多少钱？|
+B|{giad}.||{giad}。|
+A|Đắt quá! Rẻ một chút được không?||太贵了！便宜一点儿，可以吗？|
+B|Được, {giaq}.||可以，{giaq}。|
+A|Được, tôi mua.||好，我买。|
+B|Cảm ơn! Hẹn gặp lại!||谢谢！再见！|
+?|Khách mua gì?|{dom}|{dom!}|{dom!}
+?|Khách trả bao nhiêu?|{giaq}|{giad}|{giaq!}
+?|Lúc đầu khách thấy giá thế nào?|Đắt quá|Rất rẻ|Không hỏi giá
+# {ban} đang làm gì|Gọi điện rủ bạn đi chơi.
+A|A lô, {ban}, bạn đang làm gì đấy?||喂，{ban}，你在做什么呢？|
+B|Mình đang {lamm} ở nhà.||我正在家{lamm}。|
+A|Chiều nay bạn có thời gian không?||你下午有时间吗？|
+B|Có. Có việc gì thế?||有。什么事？|
+A|Chúng mình đi {noimua} nhé?||我们去{noimua}，好吗？|
+B|Được. {gioc} gặp nhé.||好。{gioc}见。|
+?|{ban} đang làm gì?|{lamm}|{lamm!}|{lamm!}
+?|Hai bạn đi đâu?|{noimua}|{noimua!}|{noimua!}
+?|Mấy giờ gặp?|{gioc}|{gioc!}|{gioc!}
+# Tên bạn là gì|Hai người gặp nhau lần đầu.
+A|Xin chào! Bạn tên là gì?||你好！你叫什么名字？|
+B|Mình tên là {ban}. Còn bạn?||我叫{ban}。你呢？|
+A|Mình tên là {ban2}. Bạn là học sinh à?||我叫{ban2}。你是学生吗？|
+B|Không, mình là {nghen}.||不是，我是{nghen}。|
+A|Quen bạn mình rất vui.||认识你很高兴。|
+B|Quen bạn mình cũng rất vui.||认识你，我也很高兴。|
+?|Người B tên là gì?|{ban}|{ban2}|{ban!}
+?|Người B làm nghề gì?|{nghen}|Học sinh|Nhân viên cửa hàng
+?|Hai người gặp nhau lần thứ mấy?|Lần đầu|Lần thứ hai|Gặp nhiều lần rồi
+# {ban} bị ốm|Hỏi thăm bạn không đi học.
+A|{ban}, hôm nay sao bạn không đi học?||{ban}，你今天怎么没来上课？|
+B|Mình ốm rồi.||我病了。|
+A|Bạn đi khám chưa?||你去看病了吗？|
+B|Rồi. Bác sĩ bảo mình nghỉ {ngaym}.||去了。医生说，我要休息{ngaym}。|
+A|Bạn uống nhiều nước, ngủ nhiều nhé.||你多喝水，多睡觉。|
+B|Được, cảm ơn bạn.||好，谢谢你。|
+?|Vì sao {ban} không đi học?|Bị ốm|Dậy muộn|Bận việc nhà
+?|{ban} nghỉ mấy ngày?|{ngaym}|{ngaym!}|{ngaym!}
+?|Bạn khuyên {ban} làm gì?|Uống nhiều nước|Ăn nhiều trái cây|Đi làm
+# {dod} ở đâu|Tìm đồ trong nhà.
+A|{ban}, {dod} của mình ở đâu?||{ban}，我的{dod}在哪儿？|
+B|Ở {chom} phải không?||在{chom}吗？|
+A|Không ở {chom}.||不在{chom}。|
+B|Bạn xem {chom2} đi.||你看看{chom2}。|
+A|Thấy rồi, ở đây!||看见了，在这儿！|
+B|Tốt quá!||太好了！|
+?|Người A tìm gì?|{dod}|{dod!}|{dod!}
+?|Đồ đó ở đâu?|{chom2}|{chom}|{chom!}
+?|Cuối cùng người A có tìm thấy không?|Có|Không|Không tìm nữa
+# Học tiếng Trung|Hỏi chuyện học tiếng.
+A|Bạn biết nói tiếng Trung không?||你会说汉语吗？|
+B|Biết một chút. Mình học ở {hoc}.||会一点儿。我在{hoc}学习。|
+A|Bạn có biết viết chữ Hán không?||你会写汉字吗？|
+B|Biết viết một ít.||会写一些。|
+A|Ai là thầy giáo của bạn?||你的老师是谁？|
+B|{nha} của {ban}.||是{ban}的{nha}。|
+?|Người B học ở đâu?|{hoc}|{hoc!}|{hoc!}
+?|Người B có biết viết chữ Hán không?|Biết một ít|Không biết|Viết rất giỏi
+?|Ai dạy người B?|{nha} của {ban}|{nha!} của {ban}|{ban}
+# Con của {ban}|Hỏi về con nhỏ.
+A|{ban}, bạn có con không?||{ban}，你有孩子吗？|
+B|Có, mình có một {conm}.||有，我有一个{conm}。|
+A|Cháu mấy tuổi rồi?||孩子几岁了？|
+B|{tuoi} rồi, đang học tiểu học.||{tuoi}了，是小学生。|
+A|Cháu thích làm gì?||孩子喜欢做什么？|
+B|Thích {lamm}.||喜欢{lamm}。|
+?|{ban} có con trai hay con gái?|{conm}|{conm!}|Không có con
+?|Cháu mấy tuổi?|{tuoi}|{tuoi!}|{tuoi!}
+?|Cháu thích làm gì?|{lamm}|{lamm!}|{lamm!}
+# Xem phim ở rạp|Rủ nhau đi xem phim.
+A|{thu} bạn có đi làm không?||你{thu}上班吗？|
+B|Không, mình nghỉ. Sao thế?||不上班，我休息。什么事？|
+A|Chúng mình đi xem phim nhé.||我们去看电影吧。|
+B|Hay quá! Mấy giờ xem?||太好了！几点看？|
+A|{gioc} chiều. {ban} cũng đi.||下午{gioc}。{ban}也去。|
+B|Được, gặp ở rạp phim nhé.||好，电影院见。|
+?|Hôm nào đi xem phim?|{thu}|{thu!}|{thu!}
+?|Mấy giờ xem?|{gioc}|{gioc!}|{gioc!}
+?|Ai cũng đi cùng?|{ban}|{ban!}|{ban!}
+# Ở nhà hàng|Gọi món ăn trưa.
+A|Xin chào! Các bạn ăn gì?||你们好！你们想吃什么？|
+B|Cho tôi {monm}. Ở đây có rau không?||我要{monm}。有菜吗？|
+A|Có. Bạn uống gì?||有。你喝什么？|
+B|Tôi uống {uongm}, bạn tôi uống {uongm2}.||我喝{uongm}，我朋友喝{uongm2}。|
+A|Được, mời ngồi.||好，请坐。|
+B|Cảm ơn!||谢谢！|
+?|Khách gọi món gì?|{monm}|{monm!}|{monm!}
+?|Người B uống gì?|{uongm}|{uongm2}|{uongm!}
+?|Bạn của người B uống gì?|{uongm2}|{uongm}|{uongm!}
+# Số điện thoại của {ban}|Hỏi số để gọi.
+A|Bạn có quen {ban} không?||你认识{ban}吗？|
+B|Quen, bạn ấy là bạn học của mình.||认识，是我的同学。|
+A|Số điện thoại của bạn ấy là bao nhiêu?||{ban}的电话是多少？|
+B|Bạn viết nhé, {sodt}.||你写一下，{sodt}。|
+A|Bây giờ mình gọi được không?||现在可以打电话吗？|
+B|{gioc} gọi nhé, bạn ấy đang đi học.||{gioc}打吧，现在在上课。|
+?|{ban} là gì của người B?|Bạn học|Em trai|Thầy giáo
+?|Số điện thoại là bao nhiêu?|{sodt}|{sodt!}|{sodt!}
+?|Nên gọi lúc mấy giờ?|{gioc}|{gioc!}|Bây giờ
+# Con {vatm} của {ban}|Tới nhà bạn chơi.
+A|Nhà bạn đẹp quá! {vatm} này của ai?||你的家真漂亮！这是谁的{vatm}？|
+B|Đây là {vatm} của mình.||这是我的{vatm}。|
+A|Nó mấy tuổi rồi?||它几岁了？|
+B|{tuoiv} rồi. Nó rất thích ăn {monv}.||{tuoiv}了。它很喜欢吃{monv}。|
+A|Nó tên là gì?||它叫什么名字？|
+B|Tên nó là {tenv}.||它叫{tenv}。|
+?|Nhà bạn ấy nuôi con gì?|{vatm}|{vatm!}|Không nuôi con gì
+?|Nó mấy tuổi?|{tuoiv}|{tuoiv!}|{tuoiv!}
+?|Nó thích ăn gì?|{monv}|{monv!}|{monv!}
+# Khách của {nha}|Mời bạn tới nhà ăn cơm.
+A|Hôm nay là ngày mấy tháng mấy?||今天几月几号？|
+B|Hôm nay là {ngayt}.||今天{ngayt}。|
+A|Ngày mai bạn của {nha} mình tới nhà ăn cơm.||明天{nha}的朋友来我家吃饭。|
+B|Bạn nấu món gì?||你做什么菜？|
+A|Mình nấu {monm}. Bạn cũng tới nhé!||我做{monm}。你也来吧！|
+B|Được, mấy giờ?||好，几点？|
+?|Hôm nay là ngày nào?|{ngayt}|{ngayt!}|{ngayt!}
+?|Ngày mai người A nấu gì?|{monm}|{monm!}|{monm!}
+?|Người B có tới không?|Có|Không|Chưa biết
+# Buổi tối của {ban}|Hỏi việc buổi tối.
+A|{ban}, tan làm rồi bạn làm gì?||{ban}，你下班做什么？|
+B|Mình về nhà nấu cơm.||我回家做饭。|
+A|Buổi tối bạn thích làm gì?||你晚上喜欢做什么？|
+B|Mình thích {lamt}.||我喜欢{lamt}。|
+A|Mấy giờ bạn đi ngủ?||你几点睡觉？|
+B|{giot}. Sáng mai mình phải đi làm.||{giot}。我明天早上要上班。|
+?|Tan làm {ban} làm gì?|Về nhà nấu cơm|Đi học|Đi mua sắm
+?|Buổi tối {ban} thích làm gì?|{lamt}|{lamt!}|{lamt!}
+?|{ban} đi ngủ lúc mấy giờ?|{giot}|{giot!}|{giot!}
+# Lớp học có bao nhiêu người|Hỏi về lớp học.
+A|Trường nhỏ của bạn có bao nhiêu học sinh?||你们学校有多少个学生？|
+B|Có {soh} học sinh.||有{soh}个学生。|
+A|Có mấy thầy cô?||有几个老师？|
+B|Hai. Một nam một nữ.||两个。一个男老师，一个女老师。|
+A|Bạn thích giờ học nào?||你喜欢上什么课？|
+B|Mình thích giờ {monh}.||我喜欢上{monh}课。|
+?|Có bao nhiêu học sinh?|{soh}|{soh!}|{soh!}
+?|Có mấy thầy cô?|Hai|Một|Ba
+?|Người B thích giờ gì?|{monh}|{monh!}|{monh!}
+# Uống {uongm} hay {uongm2}|Mời khách ở nhà.
+A|{ban} tới rồi! Mời ngồi!||{ban}来了！请坐！|
+B|Cảm ơn! Nhà bạn to thật.||谢谢！你家真大。|
+A|Bạn uống {uongm} không?||你喝{uongm}吗？|
+B|Mình không uống {uongm}, có {uongm2} không?||我不喝{uongm}，有{uongm2}吗？|
+A|Có. Bạn ăn thêm ít {anv} nhé.||有。你再吃点儿{anv}吧。|
+B|Được, cảm ơn bạn!||好，谢谢你！|
+?|Khách uống gì?|{uongm2}|{uongm}|{uongm!}
+?|Chủ nhà mời ăn gì?|{anv}|{anv!}|{anv!}
+?|Khách khen gì?|Nhà to|Nhà mới|Trà ngon
+# Đi làm bằng gì|Hỏi chuyện đi lại.
+A|Bạn làm việc ở đâu?||你在哪儿工作？|
+B|Mình làm việc ở {tpm}.||我在{tpm}工作。|
+A|Bạn đi làm thế nào?||你怎么去上班？|
+B|Mình {dilam}.||我{dilam}去。|
+A|Mất bao nhiêu phút?||要多少分钟？|
+B|{phut}.||{phut}。|
+?|Người B làm việc ở đâu?|{tpm}|{tpm!}|{tpm!}
+?|Người B đi làm thế nào?|{dilam}|{dilam!}|Đi bộ
+?|Mất bao lâu?|{phut}|{phut!}|{phut!}
+# Xin lỗi, mình tới muộn|Bạn tới muộn.
+A|Xin lỗi, mình tới muộn!||对不起，我来晚了！|
+B|Không sao. Bạn bận à?||没关系。你很忙吗？|
+A|Ừ, hôm nay công ty nhiều việc quá.||是，今天公司的事太多了。|
+B|Bạn ăn tối chưa?||你吃晚饭了吗？|
+A|Chưa. Chúng mình đi ăn {monm} nhé?||没有。我们去吃{monm}，好吗？|
+B|Được, {noian} có {monm} ngon lắm.||好，{noian}的{monm}很好吃。|
+?|Vì sao người A tới muộn?|Nhiều việc ở công ty|Dậy muộn|Trời mưa
+?|Hai người ăn gì?|{monm}|{monm!}|{monm!}
+?|Quán ăn ở đâu?|{noian}|{noian!}|{noian!}
+# Bộ quần áo mới|Khen đồ của bạn.
+A|Quần áo của bạn đẹp thật! Mới à?||你的衣服真漂亮！是新的吗？|
+B|Ừ, {thutr} mình mua.||是，{thutr}买的。|
+A|Mua ở đâu thế?||在哪儿买的？|
+B|Ở {noimd}. Quần áo ở đó rất rẻ.||在{noimd}。那里的衣服很便宜。|
+A|Bao nhiêu tiền?||多少钱？|
+B|{giaq}.||{giaq}。|
+?|Người B mua khi nào?|{thutr}|{thutr!}|{thutr!}
+?|Mua ở đâu?|{noimd}|{noimd!}|Nhà bạn bè
+?|Bao nhiêu tiền?|{giaq}|{giaq!}|{giaq!}

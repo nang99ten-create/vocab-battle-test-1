@@ -117,7 +117,7 @@ testify	ˈtestɪfaɪ	làm chứng
 incorrect	ˌɪnkəˈrekt	không đúng
 query	ˈkwiːri	thắc mắc, truy vấn
 plead	pliːd	cầu xin, biện hộ
-forbid	fərˈbɪd	cấm đoán
+jurisdiction	ˌdʒʊərɪsˈdɪkʃn	quyền tài phán
 compliment	ˈkɑːmpləment	lời khen
 vow	vaʊ	lời thề
 dispatch	dɪˈspætʃ	gửi đi, phái đi
@@ -246,7 +246,7 @@ confidentiality	ˌkɑːnfəˌdenʃiˈæləti	sự bảo mật
 convene	kənˈviːn	triệu tập, họp
 # Chương 6: Sản xuất (1)
 steam	stiːm	hơi nước
-audio	ˈɔːdiəʊ	âm thanh
+incumbent	ɪnˈkʌmbənt	người đương nhiệm
 circuit	ˈsɜːrkət	mạch điện, vòng
 dual	ˈdjuːəl	kép, đôi
 laser	ˈleɪzə(r)	tia laze
@@ -266,7 +266,7 @@ detection	dɪˈtekʃn	sự phát hiện
 hydrogen	ˈhaɪdrədʒən	hy-đrô
 isolation	ˌaɪsəˈleɪʃn	sự cô lập
 precision	prɪˈsɪʒn	độ chính xác
-atom	ˈætəm	nguyên tử
+privatization	ˌpraɪvətaɪˈzeɪʃn	tư nhân hóa
 injection	ɪnˈdʒekʃn	mũi tiêm, sự bơm vào
 diagram	ˈdaɪəˌɡræm	sơ đồ
 idle	aɪdl	nhàn rỗi, không hoạt động
@@ -326,7 +326,7 @@ videoconference	ˈviːdioʊˌkɑːnfrəns	họp qua video
 patch	pætʃ	miếng vá
 rubber	ˈrʌbər	cao su
 outfit	ˈaʊtˌfɪt	bộ trang phục
-slim	slɪm	thon, mỏng		7RI2
+secular	ˈsekjələ(r)	thế tục, lâu dài
 fabric	ˈfæbrɪk	vải
 sheer	ʃɪə(r)	tuyệt đối, thuần túy
 salon	səˈlɑːn	tiệm làm đẹp
@@ -380,7 +380,7 @@ mold	məʊld	khuôn đúc, nấm mốc
 antique	ænˈtiːk	đồ cổ
 tile	taɪl	gạch lát
 bracket	ˈbrækɪt	khung (thuế, giá), dấu ngoặc		98Av
-bulb	bʌlb	bóng đèn
+accrue	əˈkruː	dồn lại, tích lũy
 pottery	ˈpɑːtəri	đồ gốm
 fixture	ˈfɪkstʃər	thiết bị cố định
 saver	ˈseɪvə(r)	người tiết kiệm
@@ -435,7 +435,7 @@ dismal	ˈdɪzməl	ảm đạm, tồi tệ
 reassure	ˌriːəˈʃʊr	trấn an
 apprehensive	ˌæprɪˈhensɪv	e ngại, lo sợ
 # Chương 11: Truyền thông, quảng cáo (1)
-horror	ˈhɒrə(r)	sự kinh hoàng
+diversify	daɪˈvɜːsɪfaɪ	đa dạng hóa
 genre	ˈʒɑːnrə	thể loại
 sketch	sketʃ	bản phác thảo
 artistic	ɑːrˈtɪstɪk	thuộc nghệ thuật
@@ -451,7 +451,7 @@ ballroom	ˈbɔːlˌruːm	phòng khiêu vũ
 intrigue	ɪnˈtriːɡ	gây tò mò
 # Chương 11: Truyền thông, quảng cáo (2)
 acclaim	əˈkleɪm	sự hoan nghênh
-junior	ˈdʒuːnjər	cấp dưới, nhỏ tuổi hơn
+marginal	ˈmɑːdʒɪnl	cận biên, không đáng kể
 premier	ˈpremiə(r)	thủ tướng, hàng đầu
 offensive	əˈfensɪv	xúc phạm, tấn công
 defensive	dɪˈfensɪv	phòng thủ
@@ -467,7 +467,7 @@ entrant	ˈentrənt	người mới tham gia, người dự thi		jodp
 scorecard	ˈskɔːrˌkɑːrd	bảng điểm
 # Chương 12: Nghiên cứu thị trường (1)
 merit	ˈmerət	công lao, giá trị
-inspiration	ˌɪnspərˈeɪʃən	nguồn cảm hứng
+dominant	ˈdɒmɪnənt	chiếm ưu thế
 grasp	ɡrɑːsp	nắm chặt, hiểu rõ
 contrary	ˈkɑːntreri	trái ngược
 outlook	ˈaʊtˌlʊk	triển vọng
@@ -559,7 +559,7 @@ decentralize	diːˈsentrəlaɪz	phi tập trung hóa
 # Chương 15: Cộng đồng, môi trường (1)
 ray	reɪ	tia
 blast	blɑːst	vụ nổ, luồng gió
-globe	ɡləʊb	quả địa cầu
+beneficiary	ˌbenɪˈfɪʃəri	người thụ hưởng
 arc	ɑːrk	vòng cung
 dive	daɪv	lặn
 delta	ˈdeltə	vùng châu thổ
@@ -572,11 +572,11 @@ swell	swel	sưng, phồng lên
 rainfall	ˈreɪnˌfɔːl	lượng mưa
 continental	ˌkɑːntəˈnentəl	thuộc lục địa
 flotation	fləʊˈteɪʃn	sự phát hành cổ phiếu lần đầu
-thunderstorm	ˈθʌndərˌstɔːrm	bão có sấm sét
+respondent	rɪˈspɑːndənt	người trả lời khảo sát
 forecaster	ˈfɔːkɑːstə(r)	nhà dự báo
 bull	bʊl	bò đực
 pit	pɪt	hố, hầm mỏ
-bug	bʌɡ	con bọ, lỗi phần mềm
+predecessor	ˈpriːdɪsesə(r)	người tiền nhiệm
 cattle	kætl	gia súc
 bacteria	bækˈtɪriə	vi khuẩn
 # Chương 15: Cộng đồng, môi trường (2)
@@ -589,12 +589,12 @@ ethics	ˈeθɪks	đạo đức học, đạo đức
 tribe	traɪb	bộ lạc
 census	ˈsensəs	điều tra dân số
 myth	mɪθ	huyền thoại, chuyện hoang đường
-lifestyle	ˈlaɪfˌstaɪl	lối sống
+underwrite	ˌʌndəˈraɪt	bảo lãnh, bảo hiểm
 tribal	traɪbl	thuộc bộ lạc
 colonial	kəˈləʊniəl	thuộc địa
 conservation	ˌkɒnsəˈveɪʃn	sự bảo tồn
 mosque	mɒsk	nhà thờ Hồi giáo
-reunion	riˈuːnjən	cuộc đoàn tụ, họp mặt
+depreciate	dɪˈpriːʃieɪt	mất giá
 monument	ˈmɑːnjuːmənt	đài tưởng niệm
 communism	ˈkɒmjuːnɪzəm	chủ nghĩa cộng sản
 hospitality	ˌhɑːspəˈtæləti	lòng hiếu khách, ngành khách sạn
@@ -660,7 +660,7 @@ honestly	ˈɑːnəstli	một cách trung thực
 officially	əˈfɪʃəli	một cách chính thức
 openly	ˈoʊpənli	một cách cởi mở
 poorly	ˈpuːrli	một cách kém cỏi
-physically	ˈfɪzɪkəlli	về mặt thể chất
+surcharge	ˈsərˌtʃɑːrdʒ	phụ phí
 partially	ˈpɑːrʃəli	một phần, phần nào		Xtcr
 severely	səˈvɪrli	một cách nghiêm trọng
 likewise	ˈlaɪˌkwaɪz	tương tự, cũng vậy
@@ -706,7 +706,7 @@ hitherto	ˌhɪðəˈtuː	cho đến nay
 intently	ˌɪnˈtentli	một cách chăm chú
 enthusiastically	ɪnˌθuːziˈæstɪkli	một cách nhiệt tình
 # Chương 17: Ôn và bổ sung (1)
-killer	ˈkɪlə(r)	kẻ giết người
+gratuity	ɡrəˈtuːɪti	tiền boa
 teen	tiːn	thanh thiếu niên
 grave	ɡreɪv	nghiêm trọng, ngôi mộ
 baker	ˈbeɪkər	thợ làm bánh
@@ -748,7 +748,7 @@ prop	prɑːp	chống đỡ, đạo cụ
 absorb	əbˈzɔːrb	hấp thụ
 dent	dent	vết lõm
 peg	peɡ	neo giá, cái chốt
-sew	soʊ	may vá
+repurchase	rɪpˈɜːtʃɪs	mua lại
 maneuver	məˈnuːvɜː	thao tác khéo, diễn tập
 intercept	ˌɪntəˈsept	chặn lại
 prod	prɑːd	thúc, chọc

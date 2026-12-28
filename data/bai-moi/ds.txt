@@ -257,3 +257,443 @@ cò trắng|白鷺|白鹭|egrets
 chim én|ツバメ|燕子|swallows
 con cáo|キツネ|狐狸|foxes
 con rái cá|カワウソ|水獭|otters
+@monm
+cơm|ご飯|米饭|rice
+mì|ラーメン|面条儿|noodles
+bánh bao|肉まん|包子|steamed buns
+sủi cảo|餃子|饺子|dumplings
+bánh mì|パン|面包|bread
+trứng gà|卵|鸡蛋|eggs
+@uongm
+nước|水|水|water
+trà|お茶|茶|tea
+sữa|牛乳|牛奶|milk
+@noim
+trường học|学校|学校|the school
+bệnh viện|病院|医院|the hospital
+cửa hàng|店|商店|the store
+siêu thị|スーパー|超市|the supermarket
+hiệu sách|本屋|书店|the bookstore
+nhà hàng|レストラン|饭店|the restaurant
+rạp phim|映画館|电影院|the movie theater
+công ty|会社|公司|the company
+@xem
+taxi|タクシー|出租车|taxi
+tàu hỏa|電車|火车|train
+máy bay|飛行機|飞机|plane
+@dom
+quyển sách|本|一本书|a book
+cái cốc|コップ|一个杯子|a cup
+bộ quần áo|服|一件衣服|some clothes
+@lamm
+đọc sách|本を読む|看书|read
+xem ti vi|テレビを見る|看电视|watch TV
+hát|歌を歌う|唱歌|sing
+xem phim|映画を見る|看电影|watch a movie
+nấu ăn|料理をする|做饭|cook
+viết chữ Hán|漢字を書く|写汉字|write characters
+@nghem
+bác sĩ|医者|医生|a doctor
+giáo viên|先生|老师|a teacher
+sinh viên đại học|大学生|大学生|a college student
+@gia
+5 tệ|五元|五块|five yuan
+10 tệ|十元|十块|ten yuan
+20 tệ|二十元|二十块|twenty yuan
+35 tệ|三十五元|三十五块|thirty-five yuan
+60 tệ|六十元|六十块|sixty yuan
+90 tệ|九十元|九十块|ninety yuan
+@tpm
+Bắc Kinh|北京|北京|Beijing
+Thượng Hải|上海|上海|Shanghai
+Hà Nội|ハノイ|河内|Hanoi
+Quảng Châu|広州|广州|Guangzhou
+@tuoi
+6 tuổi|六歳|六岁|six
+7 tuổi|七歳|七岁|seven
+8 tuổi|八歳|八岁|eight
+9 tuổi|九歳|九岁|nine
+10 tuổi|十歳|十岁|ten
+@troim
+rất nóng|とても暑い|很热|very hot
+rất lạnh|とても寒い|很冷|very cold
+có mưa|雨|有雨|rainy
+có tuyết|雪|有雪|snowy
+@chom
+trên bàn|机の上|桌子上|on the desk
+trên ghế|いすの上|椅子上|on the chair
+trong phòng|部屋の中|房间里|in the room
+trong xe|車の中|车里|in the car
+@nhaem
+anh trai|兄|哥哥|brother
+chị gái|姉|姐姐|sister
+em trai|弟|弟弟|brother
+em gái|妹|妹妹|sister
+@giod
+6 giờ|六時|六点|six
+6 rưỡi|六時半|六点半|half past six
+@giom
+7 giờ|七時|七点|seven
+7 rưỡi|七時半|七点半|half past seven
+8 giờ|八時|八点|eight
+@gioc
+2 giờ|二時|两点|two
+2 rưỡi|二時半|两点半|half past two
+3 giờ|三時|三点|three
+4 giờ|四時|四点|four
+5 giờ|五時|五点|five
+@giot
+9 giờ tối|夜九時|晚上九点|nine
+10 giờ tối|夜十時|晚上十点|ten
+10 rưỡi tối|夜十時半|晚上十点半|half past ten
+@giad
+100 tệ|百元|一百块|a hundred yuan
+120 tệ|百二十元|一百二十块|a hundred and twenty yuan
+200 tệ|二百元|两百块|two hundred yuan
+@noimua
+siêu thị|スーパー|超市|the supermarket
+hiệu sách|本屋|书店|the bookstore
+rạp phim|映画館|电影院|the movie theater
+cửa hàng|店|商店|the store
+@nghen
+bác sĩ|医者|医生|a doctor
+giáo viên|先生|老师|a teacher
+@ngaym
+một ngày|一日|一天|one day
+hai ngày|二日|两天|two days
+ba ngày|三日|三天|three days
+năm ngày|五日|五天|five days
+@dod
+sách|本|书|book
+điện thoại|携帯電話|手机|phone
+cái cốc|コップ|杯子|cup
+quần áo|服|衣服|clothes
+máy tính|パソコン|电脑|computer
+@hoc
+trường|学校|学校|school
+đại học|大学|大学|college
+nhà|家|家里|home
+@conm
+con trai|息子|儿子|a son
+con gái|娘|女儿|a daughter
+@sodt
+một ba năm bảy tám|一三五七八|一三五七八|13578
+một năm hai sáu chín|一五二六九|一五二六九|15269
+sáu tám ba bốn hai|六八三四二|六八三四二|68342
+chín hai năm một bảy|九二五一七|九二五一七|92517
+@vatm
+mèo|猫|猫|cat
+chó|犬|狗|dog
+@tuoiv
+một tuổi|一歳|一岁|one
+hai tuổi|二歳|两岁|two
+ba tuổi|三歳|三岁|three
+bốn tuổi|四歳|四岁|four
+@monv
+cơm|ご飯|米饭|rice
+bánh bao|肉まん|包子|steamed buns
+trứng gà|卵|鸡蛋|eggs
+@tenv
+Tiểu Bạch|シロ|小白|Xiaobai
+Điểm Điểm|テンテン|点点|Diandian
+@ngayt
+ngày 5 tháng 3|三月五日|三月五号|March 5
+ngày 10 tháng 6|六月十日|六月十号|June 10
+ngày 8 tháng 9|九月八日|九月八号|September 8
+ngày 20 tháng 12|十二月二十日|十二月二十号|December 20
+@lamt
+đọc sách|本を読む|看书|read
+xem ti vi|テレビを見る|看电视|watch TV
+xem phim|映画を見る|看电影|watch a movie
+học tiếng Anh|英語を勉強する|学英语|study English
+@soh
+mười lăm|十五|十五|fifteen
+hai mươi|二十|二十|twenty
+hai mươi tám|二十八|二十八|twenty-eight
+ba mươi|三十|三十|thirty
+@monh
+tiếng Trung|中国語|汉语|Chinese
+tiếng Anh|英語|英语|English
+@anv
+táo|りんご|苹果|apples
+trái cây|果物|水果|fruit
+bánh mì|パン|面包|bread
+@dilam
+đi taxi|タクシーで行く|坐出租车|by taxi
+lái xe|車で行く|开车|by car
+@phut
+10 phút|十分|十分钟|ten minutes
+20 phút|二十分|二十分钟|twenty minutes
+30 phút|三十分|三十分钟|thirty minutes
+40 phút|四十分|四十分钟|forty minutes
+@noian
+quán trước công ty|会社の前の店|公司前边的饭店|the restaurant in front of the office
+quán sau bệnh viện|病院の後ろの店|医院后边的饭店|the restaurant behind the hospital
+quán tầng dưới|下の階の店|楼下的饭店|the restaurant downstairs
+@thutr
+hôm qua|昨日|昨天|yesterday
+Chủ nhật|日曜日|星期天|Sunday
+thứ Bảy|土曜日|星期六|Saturday
+@noimd
+siêu thị|スーパー|超市|the supermarket
+cửa hàng phía sau trường|学校の後ろの店|学校后边的商店|the store behind the school
+cửa hàng dưới nhà|下の階の店|楼下的商店|the store downstairs
+@giob
+1 giờ|一時|一点|one
+2 giờ|二時|两点|two
+3 giờ|三時|三点|three
+4 giờ|四時|四点|four
+5 giờ|五時|五点|five
+6 giờ|六時|六点|six
+@vien
+giữ hộ đồ|荷物を見ていて|看行李|watch the bags
+cho mèo ăn|猫にご飯をあげて|喂猫|feed the cat
+gửi thư|手紙を出して|寄信|mail a letter
+rửa bát|お皿を洗って|洗碗|wash the dishes
+mua sữa|牛乳を買って来て|买牛奶|buy some milk
+@doh
+máy ảnh|カメラ|照相机|camera
+đồng hồ|時計|手表|watch
+máy tính|パソコン|电脑|computer
+điện thoại|携帯電話|手机|phone
+@baod
+hai ngày|二日|两天|two days
+ba ngày|三日|三天|three days
+năm ngày|五日|五天|five days
+một tuần|一週間|一个星期|a week
+@hocth
+piano|ピアノ|钢琴|piano
+tennis|テニス|网球|tennis
+bơi|水泳|游泳|swimming
+judo|柔道|柔道|judo
+nấu ăn|料理|做饭|cooking
+@thangn
+tháng sau|来月|下个月|next month
+tuần sau|来週|下个星期|next week
+mùa hè năm nay|今年の夏|今年夏天|this summer
+mùa xuân năm sau|来年の春|明年春天|next spring
+@homa
+hôm qua|昨日|昨天|yesterday
+hôm kia|おととい|前天|the day before yesterday
+tối qua|ゆうべ|昨天晚上|last night
+@ngs
+hai người|二人|两个人|two people
+ba người|三人|三个人|three people
+bốn người|四人|四个人|four people
+năm người|五人|五个人|five people
+@tang
+3|三階|三层|third
+5|五階|五层|fifth
+7|七階|七层|seventh
+8|八階|八层|eighth
+@canhn
+biển|海|大海|the sea
+núi|山|山|the mountains
+hồ|湖|湖|the lake
+sông|川|河|the river
+@xuin
+bị cảm|風邪をひいた|感冒了|caught a cold
+bị thương ở chân|足をけがした|脚受伤了|hurt my leg
+bị mất ví|財布をなくした|丢了钱包|lost my wallet
+có nhiều việc quá|仕事がたくさんあった|工作太多|had too much work
+@quan
+áo len|セーター|毛衣|sweater
+giày|靴|鞋|shoes
+mũ|帽子|帽子|hat
+túi|かばん|包|bag
+cái ô|傘|雨伞|umbrella
+@ytk
+Đi bộ mỗi ngày|毎日歩く|每天走路|walking every day
+Đọc sách trước khi ngủ|寝る前に本を読む|睡觉前看书|reading before bed
+Uống sữa nóng|温かい牛乳を飲む|喝热牛奶|drinking warm milk
+Tắm nước ấm|ゆっくりお風呂に入る|洗热水澡|taking a warm bath
+@monmeo
+cá|魚|鱼|fish
+thịt gà|鶏肉|鸡肉|chicken
+trứng|卵|鸡蛋|eggs
+sữa|牛乳|牛奶|milk
+@benhn
+đau bụng|おなかが痛くなった|肚子疼|a stomachache
+đau đầu|頭が痛くなった|头疼|a headache
+đau họng|のどが痛くなった|嗓子疼|a sore throat
+khó chịu trong người|気分が悪くなった|不舒服|feeling sick
+@noil
+siêu thị|スーパー|超市|supermarket
+hiệu sách|本屋|书店|bookstore
+quán cà phê|喫茶店|咖啡馆|coffee shop
+tiệm bánh|パン屋|面包店|bakery
+tiệm hoa|花屋|花店|flower shop
+@songay
+Hai ngày|二日|两天|two days
+Ba ngày|三日|三天|three days
+Bốn ngày|四日|四天|four days
+@monn
+cà ri|カレー|咖喱饭|curry
+súp|スープ|汤|soup
+món trứng|卵料理|鸡蛋菜|egg dish
+món cá|魚料理|鱼|fish dish
+@giavi
+muối|塩|盐|salt
+nước tương|しょうゆ|酱油|soy sauce
+đường|砂糖|糖|sugar
+bơ|バター|黄油|butter
+@phutn
+hai mươi phút|二十分|二十分钟|twenty minutes
+ba mươi phút|三十分|三十分钟|thirty minutes
+bốn mươi phút|四十分|四十分钟|forty minutes
+@nams
+một năm|一年|一年|one year
+hai năm|二年間|两年|two years
+ba năm|三年間|三年|three years
+nửa năm|半年|半年|half a year
+@quann
+áo len|セーター|毛衣|a sweater
+áo khoác|コート|大衣|a coat
+quần áo ấm|温かい服|厚衣服|warm clothes
+@onao
+nghe nhạc to|大きい音で音楽を聞いている|大声放音乐|loud music
+chơi piano|ピアノを弾いている|弹钢琴|playing the piano
+nói chuyện to|大きい声で話している|大声说话|loud talking
+hát|歌を歌っている|唱歌|singing
+@xemn
+phim|映画|电影|a movie
+hoa|花|花|flowers
+trận bóng chày|野球の試合|棒球比赛|a baseball game
+trận bóng đá|サッカーの試合|足球比赛|a soccer game
+@mont
+toán|数学|数学|math
+lịch sử|歴史|历史|history
+tiếng Anh|英語|英语|English
+chữ Hán|漢字|汉字|kanji
+@cda
+đi du học|留学する|出国留学|study abroad
+đổi công việc|仕事を変える|换工作|change jobs
+học tiếp cao học|大学院に進む|读研究生|go to graduate school
+@cdb
+ở lại quê|田舎に残る|留在老家|stay in my hometown
+đi làm luôn|すぐに働く|直接工作|start working right away
+nghỉ một năm|一年休む|休息一年|take a year off
+@nganhh
+kinh tế|経済|经济|economics
+luật|法律|法律|law
+báo chí|新聞|新闻|journalism
+quản lý|経営|管理|management
+@muon
+dùng tiếng nước ngoài trong công việc|仕事で外国語を使いたい|在工作中用外语|use foreign languages at work
+học thêm kỹ thuật mới|新しい技術を学びたい|学习新技术|learn new technology
+làm việc với người nước ngoài|外国の人と働きたい|和外国人一起工作|work with people from abroad
+@manh
+làm việc cẩn thận|仕事が丁寧な|做事很仔细|careful work
+có trách nhiệm|責任感が強い|有责任心|being responsible
+kiên nhẫn|我慢強い|有耐心|being patient
+chủ động|積極的な|很积极|being proactive
+@lydo
+bạn em kết hôn|友達が結婚する|我朋友结婚|a friend is getting married
+em phải đưa mẹ đi bệnh viện|母を病院に連れて行く|我要陪妈妈去医院|I'm taking my mother to the hospital
+em chuyển nhà|引っ越しをする|我要搬家|I'm moving
+em đi đón bố mẹ ở sân bay|空港へ両親を迎えに行く|我要去机场接父母|I'm picking up my parents at the airport
+@diemxau
+Tiền thuê nhà đắt|家賃が高い|房租太贵了|High rent
+Lúc nào cũng đông người|いつも人が多い|到处都是人|Crowds everywhere
+Không khí không sạch|空気が汚い|空气不好|Dirty air
+Ban đêm vẫn ồn|夜もうるさい|晚上也很吵|Noise at night
+@moit
+mang theo cốc của mình|自分のコップを持って行く|自己带杯子|bring my own cup
+không dùng túi ni lông|ビニール袋を使わない|不用塑料袋|avoid plastic bags
+tiết kiệm điện|電気を節約する|节约用电|save electricity
+đi làm bằng xe đạp|自転車で会社に行く|骑自行车上班|bike to work
+tiết kiệm nước|水を節約する|节约用水|save water
+@caii
+Bạn ấy tới muộn một tiếng|一時間も遅れてきた|让我等了一个小时|He came an hour late
+Bạn ấy kể bí mật của mình cho người khác|私の秘密をほかの人に話した|把我的秘密告诉了别人|He told someone my secret
+Bạn ấy quên trả tiền|お金を返すのを忘れていた|忘了还我钱|He forgot to pay me back
+@ngdi
+ngày 5 tháng sau|来月五日|下个月五号|the 5th of next month
+ngày 12 tháng sau|来月十二日|下个月十二号|the 12th of next month
+ngày 20 tháng sau|来月二十日|下个月二十号|the 20th of next month
+@cachh
+nghe đài nửa tiếng|ラジオを三十分聞く|听半个小时广播|listen to the radio for half an hour
+viết nhật ký|日記を書く|写日记|keep a diary
+đọc to một bài|大きい声で読む|大声读一篇文章|read aloud
+nói chuyện với bạn nước ngoài|外国の友達と話す|跟外国朋友聊天|talk with friends from abroad
+@domang
+áo khoác|コート|大衣|coat
+đôi giày|靴|鞋|shoes
+cái váy|スカート|裙子|skirt
+cái quần|ズボン|裤子|trousers
+@chethat
+màu khác với ảnh|写真と色が違う|颜色跟照片不一样|the color is different from the photo
+cỡ không vừa|サイズが合わない|大小不合适|the size doesn't fit
+chất lượng không tốt|質がよくない|质量不好|the quality is poor
+@thi
+hát|歌|唱歌|singing
+bơi|水泳|游泳|swimming
+bóng bàn|卓球|乒乓球|table tennis
+cầu lông|バドミントン|羽毛球|badminton
+@thlau
+nửa năm|半年|半年|half a year
+một năm|一年|一年|a year
+hai năm|二年|两年|two years
+ba tháng|三か月|三个月|three months
+@ptien
+chuyến tàu|電車|火车|the train
+chuyến bay|飛行機|飞机|the flight
+@hauqua
+Mắt con ngày càng kém|目が悪くなっている|孩子的眼睛越来越不好|the eyesight is getting worse
+Kết quả học tập giảm|成績が下がった|成绩下降了|the grades have dropped
+Tối nào con cũng ngủ muộn|毎晩寝るのが遅い|孩子每天晚上睡得很晚|up late every night
+@vieccl
+in tài liệu|資料の印刷|打印材料|printing the documents
+đặt chỗ ăn trưa|昼食の予約|订午饭|ordering lunch
+kiểm tra máy tính|パソコンの確認|检查电脑|checking the computer
+liên hệ với khách|お客様への連絡|联系客人|contacting the guests
+@huusang
+tập thể dục ở công viên|公園で運動して|在公园锻炼身体|exercise in the park
+trồng hoa|花を育てて|种花|grow flowers
+đọc báo|新聞を読んで|看报纸|read the paper
+@huuchieu
+học vẽ|絵を習っている|学画画儿|learn to paint
+học tiếng Anh|英語を勉強している|学英语|study English
+chơi cờ với bạn|友達と将棋をしている|跟朋友下棋|play chess with friends
+@suk
+lễ hội mùa xuân|春の祭り|春天的节日活动|the spring festival
+cuộc thi chạy|マラソン大会|长跑比赛|the marathon
+triển lãm ảnh|写真の展覧会|照片展览|the photo exhibition
+@lydoc
+chi phí tăng|費用がかかりすぎる|费用太高|the cost is too high
+không đủ người làm|人が足りない|人手不够|not enough staff
+thời gian quá ngắn|期間が短すぎる|时间太短|too little time
+@dexuat
+bán qua mạng|インターネットで販売する|在网上销售|sell online
+đổi thiết kế|デザインを変更する|改变设计|change the design
+giảm giá cho sinh viên|学生向けに割引する|给学生打折|offer student discounts
+quảng cáo trên báo địa phương|地元の新聞に広告を出す|在当地报纸上登广告|advertise in the local paper
+@congt
+dọn rác bờ sông|川のごみ拾い|清理河边垃圾|cleaning up the river
+dạy học cho trẻ em|子どもの学習支援|辅导孩子学习|tutoring children
+thăm người già|お年寄りの訪問|探望老人|visiting the elderly
+@thanhpho
+thiếu bệnh viện|病院が足りない|医院不够|too few hospitals
+người trẻ bỏ đi|若い人が出ていく|年轻人离开|young people leaving
+nhà trống tăng lên|空き家が増えている|空房子增多|more empty houses
+@baoj
+hai ngày|二日|两天|two days
+ba ngày|三日|三天|three days
+một tuần|一週間|一个星期|a week
+@trnam
+ba trăm năm|三百年|三百年|three hundred years
+bốn trăm năm|四百年|四百年|four hundred years
+năm trăm năm|五百年|五百年|five hundred years
+@maygd
+máy giặt|洗濯機|洗衣机|the washing machine
+máy hút bụi|掃除機|吸尘器|the vacuum cleaner
+@giokh
+9 giờ|九時|九点|nine
+10 giờ|十時|十点|ten
+11 giờ|十一時|十一点|eleven
+@giaq
+20 tệ|二十元|二十块|twenty yuan
+35 tệ|三十五元|三十五块|thirty-five yuan
+50 tệ|五十元|五十块|fifty yuan
+60 tệ|六十元|六十块|sixty yuan
+80 tệ|八十元|八十块|eighty yuan

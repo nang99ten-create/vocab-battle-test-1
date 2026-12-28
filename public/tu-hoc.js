@@ -20,18 +20,21 @@
     return { tb, thang: tb * NHANH, ngay, tu, np, cau: soCau ? 1 : 0, can, phut: Math.round((tu * 40 + np * 110 + (tu + np) * 7 * 8) / 60) };   // khoảng 40 giây 1 từ mới, 110 giây 1 mẫu, ngày đều có chừng 7 lượt ôn cho mỗi mục mới, 8 giây 1 lượt
   }
   /* ---------- lộ trình theo giáo trình: B = [{ c: chương, w: [mã từ], g: [mã mẫu], s: [mã câu] }], mỗi phần tử là 1 bài ---------- */
-  const baiXong = (s, b) => [...b.w, ...b.g].every(k => s.m[k]), viTri = (s, B) => B.findIndex(b => !baiXong(s, b));
+  const thieu = (s, b) => [...b.w, ...b.g].filter(k => !s.m[k]), laVao = (s, k) => !!(VAO[s.set] && VAO[s.set][k]);
+  const baiXong = (s, b) => { const T = thieu(s, b); return !T.length || !!(s.nv && T.every(k => laVao(s, k)) && ((s.bt || {})[b.i] != null || quaKT(s, Math.floor(b.i / KHOI)) || [...b.w, ...b.g].some(k => !laVao(s, k)))); }, viTri = (s, B) => B.findIndex(b => !baiXong(s, b));
   const quaKT = (s, n) => (s.kt || {})[n] >= QUA;
   /* Bài kiểm tra đang chặn đường: 3 bài vừa xong mà chưa kiểm tra đạt. Trả về số thứ tự nhóm 3 bài, hoặc -1 */
   function canThi(s, B) { const i = viTri(s, B), n = i < 0 ? Math.ceil(B.length / KHOI) - 1 : Math.floor(i / KHOI) - 1; return n >= 0 && !quaKT(s, n) ? n : -1; }
   /* Bài cho hôm nay. Chuẩn: 1 bài. Nhanh: 3 bài trong 2 ngày. Nhẹ: 1 bài trong 2 ngày. Không bao giờ vượt qua mốc kiểm tra chưa đạt */
   function rutBai(s, B, phut) {
     const d = ngayVN(phut), nh = nhipNgay(s, d), i = viTri(s, B), e = { k: 'kh', d, v: 4, b: [], tu: [], np: [], cau: [], ct: [0, 0, 0] }, con = a => a.filter(k => !s.m[k]);
-    if (i < 0 || canThi(s, B) >= 0) return e;
+    const bu = s.nv ? B.slice(0, i < 0 ? B.length : i).flatMap(b => thieu(s, b)).filter(k => k[0] === 't') : [];      // từ mới chuyển tới nằm trong bài đã học: học bù dần
+    if (canThi(s, B) >= 0) return e; if (i < 0) { const tu = bu.slice(0, 8); return { ...e, tu, ct: [tu.length, 0, 0] }; }
     const het = Math.min(B.length, (Math.floor(i / KHOI) + 1) * KHOI), L = [i]; if (nh === 'nhanh' && i % KHOI < KHOI - 1 && i + 1 < het) L.push(i + 1);
     while (nh !== 'nhe' && L.flatMap(j => con(B[j].w)).length < L.flatMap(j => B[j].w).length * .4 && L[L.length - 1] + 1 < het) L.push(L[L.length - 1] + 1);        // phần lớn từ của bài đã biết rồi: ghép luôn bài sau
     let tu = L.flatMap(j => con(B[j].w)), np = L.flatMap(j => con(B[j].g)), cau = L.flatMap(j => con(B[j].s).slice(0, 1));
     if (nh === 'nhe' && tu.length > 2 && tu.length > B[i].w.length / 2) tu = tu.slice(0, Math.ceil(B[i].w.length / 2)); if (nh === 'nhanh' && cau.length < 2) cau = con(B[i].s).slice(0, 2);
+    tu = [...tu, ...bu.slice(0, nh === 'nhe' ? 1 : 2)];
     return { ...e, b: L, tu, np, cau: cau.slice(0, 2), ct: [tu.length, np.length, cau.slice(0, 2).length] };
   }
   /* Phần trăm hoàn thành cấp độ: 80% từ việc học bài mới, 20% từ bài tập. Học vượt được tính đủ cả hai */
@@ -44,15 +47,28 @@
   }
   const chiTieu = (L, nhip) => { const k = (NHIP[nhip] || NHIP.vua)[1]; return { tu: L.tu ? Math.max(1, Math.round(L.tu * k)) : 0, np: L.np ? Math.max(1, Math.round(L.np * k)) : 0, cau: L.cau ? (nhip === 'nhanh' ? 2 : 1) : 0 }; };   // câu giao tiếp: mỗi ngày 1 câu, nhịp Nhanh thì 2 câu
   const ngayVN = phut => new Date(phut * 6e4 + 7 * 36e5).toISOString().slice(0, 10);
-  const moi = set => ({ v: 1, set, rev: 0, ev: [], kh: null, cu: {}, m: {}, loi: {}, tk: {}, nh: 'vua', nhm: null });
+  const moi = set => ({ v: 1, xl: DOT, set, rev: 0, ev: [], kh: null, cu: {}, m: {}, loi: {}, tk: {}, nh: 'vua', nhm: null });
   /* Từ trùng đã gộp hoặc bỏ khỏi kho (mã cũ -> mã mới, 0 = bỏ hẳn): chuyển tiến độ sang từ còn lại để không kẹt bài hôm nay, không đếm mục ma */
   const DOI = { 'ja-n5': { tRrfx: 'tM2vL', tuDEq: 'tDCx9', tCq99: 't-UOo', t06YY: 'tix7w' }, 'ja-n4': { tjN1F: 0 }, 'ja-n2': { t74xl: 'tUmUI' }, 'ja-n1': { twV9H: 0, tUNKD: 0, tMG91: 0, thER1: 0 }, 'en-t4': { tjAVE: 0, tIkJH: 'trfOC' }, 'en-t5': {}, 'en-t6': { tXTra: 'tjnB8', 'tA-Of': 0, t4YI6: 0 } };
   /* từ đã chuyển xuống cấp dễ hơn (25/12/2026): bỏ khỏi tiến độ của cấp cũ, nếu không sẽ thành mục ôn không bao giờ xong */
   const XUONG = {'en-t4':'A2_1-tOaGBiTR1q2337DNZNUTY0uzqyEW4qzsYpvKtPFpo6ZSfc1mEIn7IcfnsdRLLTPgEJO_hBuHZ22W7GmC2gCf1iDeAWoD7rUBCyrcfMsj5x6KclxTDcDPM9-fw7flKqRZX6i-Tj0naIDfcaG7zkr5SRIqZvnXt8uTSf7rU-nrTkI6PjjIEmiiWtRxt7CLGvBLAuHLTpkdo5lkwXbW4jRxUpMiVN7VYHo_x3GLHQ7v4MMwc7V','en-t5':'YkIvJBIxceuHmQjpMYhS7tDswGV6dsHpnfOeaMvJmVstjxJGWgHHKEe_lBZJzEZuPNWLUNZy3HU1rrOrfZaxd4G8O91dfboFFHgnonzKfrqC--yOnQJlQj285mR7CgBfSLGf5qqaPwGxO_a2Pv0m00AigxWgjHd4nwTac_WGPjqIDoqnaKInUHyiEYnRJ2GgCdVXvlYz8wKWdDBU4_lArXzMv_KGJTiX-_lYPm8Kmlt-yVom5TAgv5TzdkOMfQ72ukh_bB9OBP2hEYXn_VxktBoRBg5zu65z5XfMMb7JQpdoYAlH6ZHM','en-t6':'DPIlsfqKc2c0klUDc_qW5q2ZaIjeX9nbiHMiGsHKdY9Mas1wJC74USmFlIQ3xVDZjrHxzBM_JpDxaHaSsPJL0mTwj0N-xl4Ndc7HObsVb6fn3ref7R3hubWr5KcOFxO_jr3ueDurvDEJDu9q60cdl8fphJgsTP89i-xXCAf7ldQPkW3njFaavNGu5ssrx0l1jP3a451dW5NkdGVnTQbNW7_IPw1HDWB_QKyV-G_R5PM7J6W6AmqsLaHPQK5uRLVen1EM15ivJ8fVUXmf7-uXAvRlTm1Q1t-gzQ1rSJ0N6Uk2toQryfOE0TFD_sg0TMspA4xiZ-_zHtqPDlik6Zjt9UewqemLI3ZQjWNFGZ8to29SDVtSiLvDy1TnGRFn'};
   for (const k in XUONG) for (const m of XUONG[k].match(/.{4}/g)) DOI[k]['t' + m] = 0;
+  /* Xếp lại từ TOEIC theo độ khó thật (28/12/2026, tools/xay-hoc/doi-cap.cjs). 'cũ>mới': mã các từ đổi cấp. DOICHO: từ vẫn ở cấp đó nhưng sang bài khác.
+   * Từ đã thuộc ở cấp cũ thì mang nguyên lịch ôn sang cấp mới (nhanTu). Người đã học trước hôm đổi thì không bị kéo về bài cũ vì mấy từ mới tới (baiXong), mỗi ngày học bù 2 từ (rutBai) */
+  const CHUYEN = {'en-t2>en-t1':'NPXwWlrnp457tPlyu9uoF5EKDqgstKeGyQ57MIKpyCsbQmXooRfkWxfX9pEoB2nFm8Gt1dVd0wUPv7szyGImcLEO6PjjaJViOUmiq6NHqQ9dzA0fEv59brwH6m37a3-8LnropiOCbrNEBXU1337DSDtoDtrQAqPFHvpWTxtynQJlfGi8ZyXq5n6xCstzyHzEIOocvr-UpvvXoH-ceAWoW4jRUDdwXYHJAXLPc46XD5pQwMXaNYzjp0oxT-uYtRxp-XXzIaws01lxReiOLGvBBKdffdEH0kqIC2gCTGnTFZqutKMdVjesjEAKKOaDijlAromJIT7RgaK2pA1iJ2Ggi1TD5XfMykGmXsX3rvlIxKS3MgyEh8ncWaLv4_bSCtTxyPeq1Gz3JuCD2zg-lDFmEYnRs84pCVrxF1Gbsa9BVHTBCOKtzgdKRtt2G2p0Cgw20N_RpGJMsPn9OxzlqPV0hb5jX5UJjp3-sRhKKqc3izxsQypboQvlAu5yN8NEc_WG6lH7Et47PTMEKuMc0nVyCq3Lo70tyRPA','en-t3>en-t2':'oAMdoSUHt7fkuWWE6r2mvNGux0l1f1iDfZaxUNZyGdTdXroxGnMwqxDQPwGxnRgFmqhM1KusJhclqk87OafX0wNW74wh2iOmPUFv0-O5MCeWC8-RdIMQljtDom90GnEZJC74ysyitpIjlWECoFuvR8EF_JIwqNUUcm2A3PbfYYwCTm1QlKqRVqK1931yZX6iJpDxH1BBphp1e0Q4R14FcBmabO6qW_aj7ky7JjBimR_yo0x37aPCbzBxBEGnTNb40SVt_hAAjbfeTUI2v1xPjWJyugyID7rUdCTfwB-EI_1Kbj5-36zzjHd43RQoRI4GCt4rwpWamknu-MYFiVN71uW6-_lYxiNpj3xJQ5QvJs-TM8GCu9iP3RzFHX19ToUOfd2d_Rcl7Z9piuHxDO_k8Z6H-DJo539U0tJfS-4grPut_BeGLTpkdo5lREOIDoqnTws2ODMFbpBB','en-t1>en-t2':'rYPPoQBOZUF2TuRwY3lbL6K0qXweDPdxmtCufvsoEBkwrjFZHL1H7aqYIjlvmioGj9nDr3luYO0IJdL4jlA7tx4kmU3Mq8DfFUjs3fJ-Oqw4OARkIKXe6xw7wofjweiaESM61R3pw6iHTvNkTxF9wzaV5tE3uwelQcV4kVi-C_lP_2yAGuOfSF2B6LVoSWxyXqsEhJi8arXah5lqQs80ZRQGPLnXZPnaofueu1Gy_-4y2t79IRTyb0KkclDskXk2U3lr-P4xq-nlz-vo2__rt8ZpN4ns1t46vZqAYdTjYZ05vLrcyMFcYC4YjTK61xpVdkOIB3HYTor9lUm9UVoogTTN_xBWD4I6FIiS92lB5U5RBKiTpZkEgAj5iCErn0NdTgf3ivt0Gurx_EhXXbwMrEIxgKe0seNC2ZWK5OpwdyoAj_ovwfpq-PoYcOGdDTpQ4PkxfNB-rQ9vV1MDbseWfGkNZUHYDFaLwyuCZ3n0jAl0XE7CwtLyERLjnFdpAjYYvLzt3oVjMtbLRfPLA-49Z9CDGOHAm5E6','en-t2>en-t3':'Io56ehqY4sJJ78ZerIOeJsvIusPwwwsdnOg7HgiA3HxFOXRD5SZYf65L07y_pZ8822Jy3wRv6NOYiOpUOXpVZkzuiavYDSyYz_qpTIWYRpv608poMwM-RANQqFg9NnwFQLVkrR9c2wWAj7aFvTQdfiL2UAadELSfLh1AUW52OV7s3Wc2ecYQAmjX9jkQfl2FoChLfiM3FAbJVUfK6z4fBMJAmrP44ib0Jd2KyEjCn_8GVlRQcnhxqgSNoJJJQTG1LKNPVeIk1TL22tjnynJTt-GVGzlhdIuvxUu8hC22va8-X8lPJO4MP39oB9fSWRg1tD6fYVS-mbho9CKtoKFpKB88uwVoAURQ2yJ2tRF0leCYtVymB7ada1xMzV_V-9AmtrrhGGWo9xP2G5xqfA6J-r6X0hMx6N5hv8yR6VFWnrCuXQmhBJmwetFm7EWNXkFEwGpF9esKRv8H','en-t4>en-t3':'qGxlgFO6BJl-JeQz2SghcCTgGiCysg6NzAIKXeh288ns7S2aAv0Sg8Z-MBYyVpzwHMgqojkQAwi55M_J89rHdKIUClEH3irEPRhh','en-t3>en-t4':'fl6k1p7VDeAVarq_nLf2r_D9gdhvqqhFBN1l41f80zc5hFopT5wWl_AxK1b_lN-gmkRbwLMMEIjwkGXis9neHikg2N4iO_4QhfpZ','en-t5>en-t4':'5-fXsjsMeMcIJuHiQHiVnkIWe91lHU454mAIdseMvdjyvHauwOJMDW-Gsx-2LeyFjuvCkLu2TQTaRmUV','en-t6>en-t4':'mT8prafS7n5u7RI2-Qe48VYBtRxnMkXEXsRqy1ml8wmsUODWjTkZzI1f_IOYmvuE','en-t4>en-t5':'UpNvSsyupQ5Az1e4ByAnczRrgHd9EvZ48AdCNu7NdXpyzCt3d_g8RXlc3OJROLvd4hSjexACqCPyjcpb','en-t4>en-t6':'wA6xWV3QwrQo62HXAX24a0dJ-tzqRpOTbgEFOIUdHXxh5jjNpI55WhCULYiuwM9V'};
+  const DOICHO = {'en-t1':'w9B_ZuIDr5_pGQ4mKZfmrE9lmGxnHZwzjKxvYV_a5orRTeDm0RW535djvImErVQav9ty','en-t2':'PFn84ZCgx6MJLc9v9t7iJBVJNsotIzBbnCWigpFX4J5JzJJe6Sl_l3H8dwK315iv8Ck77_IaLbeTFBcjNTcETrjkKwt77vtS5uN9vNtm','en-t3':'xUpMEYXnu65ztBoRMb7J5KcOjr3uv4MMFZWp4w9dqJu63zBbdDBUeXiNBP2hbVavEfOqeTWG5IhpUwoX8ddjobj2MHHhFuONKsZKy1TnQpdoz3xleR6F-EWAH45K7v3JEbQEwc7VsXqU'}, DOT = 2, DEN = {}, VAO = {};       // DOT: đợt xếp lại, lần sau xếp nữa thì tăng lên
+  for (const x in CHUYEN) { const [a, b] = x.split('>'); for (const m of CHUYEN[x].match(/.{4}/g)) { (DOI[a] = DOI[a] || {})['t' + m] = 0; (DEN[b] = DEN[b] || {})['t' + m] = a; (VAO[b] = VAO[b] || {})['t' + m] = 1; } }
+  for (const k in DOICHO) for (const m of DOICHO[k].match(/.{4}/g)) (VAO[k] = VAO[k] || {})['t' + m] = 1;
+  const sangCap = k => Object.keys(CHUYEN).filter(x => x.startsWith(k + '>')).map(x => x.split('>')[1]);
+  /* Lấy tiến độ của những từ vừa chuyển tới cấp này. layKhac(cấp) trả về tiến độ của cấp khác. Trả về số từ nhận được, -1 nếu đợt này đã nhận rồi */
+  function nhanTu(s, layKhac) {
+    const D = s && DEN[s.set]; if (!D || s.dot === DOT) return -1; const nguon = {}; let n = 0; s.dot = DOT;
+    for (const k in D) { const a = D[k], o = a in nguon ? nguon[a] : (nguon[a] = layKhac(a) || {}), x = (o.m || {})[k] || (o.di || {})[k]; if (x && !s.m[k]) { s.m[k] = x; delete s.cu[k]; n++; } }
+    if (n) s.rev++; return n;
+  }
   function chuyen(s) {
-    const D = s && DOI[s.set]; if (!D) return s;
-    for (const k in D) { const n = D[k]; for (const o of [s.m, s.loi, s.cu, s.kn]) if (o && k in o) { if (n && !(n in o) && !(o !== s.m && s.m[n])) o[n] = o[k]; delete o[k]; } if (n && s.m[n]) { delete s.cu[n]; if (s.kn) delete s.kn[n]; } const K = s.kh; if (K && K.tu.includes(k)) { K.tu = K.tu.includes(n) || !n ? K.tu.filter(x => x !== k) : K.tu.map(x => (x === k ? n : x)); if (k in K.x) { if (n) K.x[n] = K.x[k]; delete K.x[k]; } } }
+    const D = s && DOI[s.set]; if (!D) return s; if (!s.xl) { s.xl = DOT; if (VAO[s.set] && Object.keys(s.m).length) s.nv = 1; }      // nv: đã học từ trước hôm xếp lại từ
+    for (const k in D) { if (!D[k] && s.m[k]) (s.di = s.di || {})[k] = s.m[k]; const n = D[k]; for (const o of [s.m, s.loi, s.cu, s.kn]) if (o && k in o) { if (n && !(n in o) && !(o !== s.m && s.m[n])) o[n] = o[k]; delete o[k]; } if (n && s.m[n]) { delete s.cu[n]; if (s.kn) delete s.kn[n]; } const K = s.kh; if (K && K.tu.includes(k)) { K.tu = K.tu.includes(n) || !n ? K.tu.filter(x => x !== k) : K.tu.map(x => (x === k ? n : x)); if (k in K.x) { if (n) K.x[n] = K.x[k]; delete K.x[k]; } } }
     return s;
   }
   const DS = K => [...K.tu, ...K.np, ...(K.cau || [])];   // mọi mục mới của một ngày: t = từ, g = ngữ pháp, c = câu giao tiếp
@@ -205,7 +221,8 @@
     if (g.bo) s.bo = 1; if (Array.isArray(g.pa)) s.pa = [...new Set([...(s.pa || []), ...g.pa.slice(0, 40).map(x => nguyen(x, 0, 30))])];
     const H = O(g.kh); if (!s.kh && /^\d{4}-\d\d-\d\d$/.test(H.d)) { const e = sach({ id: 'gopgop', t: nay, k: 'kh', tu: H.tu, np: H.np, cau: H.cau, ct: H.ct, v: H.v, b: H.b }, nay); s.kh = { d: H.d, tu: e.tu, np: e.np, cau: e.cau, ct: e.ct, x: {}, ...(e.v ? { v: e.v } : {}), ...(e.b ? { b: e.b } : {}) }; for (const k of DS(e)) if (O(H.x)[k]) s.kh.x[k] = nguyen(H.x[k], 0, 7); }
     for (const k of Object.keys(O(g.cu)).slice(0, 500)) if (ID.test(k) && !s.m[k] && !(k in s.cu)) s.cu[k] = nguyen(g.cu[k], 0, 3);
-    s.rev++; s.gop = n; return s;
+    if (VAO[s.set] && (g.nv || !g.xl) && Object.keys(O(g.m)).length) s.nv = 1; for (const k of Object.keys(O(g.di)).slice(0, 2000)) { const x = g.di[k]; if (ID.test(k) && Array.isArray(x) && !(s.di || {})[k]) (s.di = s.di || {})[k] = [nguyen(x[0], 1, 7), nguyen(x[1], 0, nay + 129600), nguyen(x[2], 0, nay), KNs(x[3])]; }
+    chuyen(s); s.rev++; s.gop = n; return s;
   }
-  return { nhiemVu, MOI_NGAY, toiHan, TOI_ON, SOBAI, KHOI, QUA, baiXong, viTri, canThi, duBt, quaKT, rutBai, phanTram, demNguoc, soNgay, DAT, THANG, NHANH, NHIP, HEN, KN, loTrinh, chiTieu, ngayVN, moi, rut, ap, denHan, tiLe, kyNang, tienDo, sach, gop, trong, xepLai, dungNghia, chuyen };
+  return { nhiemVu, MOI_NGAY, toiHan, TOI_ON, SOBAI, KHOI, QUA, baiXong, viTri, canThi, duBt, quaKT, rutBai, phanTram, demNguoc, soNgay, DAT, THANG, NHANH, NHIP, HEN, KN, loTrinh, chiTieu, ngayVN, moi, rut, ap, denHan, tiLe, kyNang, tienDo, sach, gop, trong, xepLai, dungNghia, chuyen, nhanTu, sangCap, CHUYEN, DOICHO };
 });

@@ -583,32 +583,31 @@ en-t1|bar||They met at a bar.|Họ gặp nhau ở quán bar.
 en-t1|track||This is my favorite track.|Đây là bài nhạc tôi thích nhất.
 en-t1|field||The cows are in the field.|Mấy con bò ở ngoài cánh đồng.
 en-t1|base||The house has a strong base.|Ngôi nhà có nền móng chắc.
-en-t1|central||The hotel is in the central part of the city.|Khách sạn ở khu trung tâm thành phố.
-en-t1|access||I don't have access to this file.|Tôi không có quyền truy cập tệp này.
-en-t1|region||This region is very cold.|Vùng miền này rất lạnh.
+en-t2|central||The hotel is in the central part of the city.|Khách sạn ở khu trung tâm thành phố.
+en-t2|access||I don't have access to this file.|Tôi không có quyền truy cập tệp này.
+en-t2|region||This region is very cold.|Vùng miền này rất lạnh.
 en-t1|toward||She walked toward the door.|Cô ấy đi về phía cửa.
 en-t1|human||Every human needs food.|Con người ai cũng cần thức ăn.
-en-t1|disease||The disease is very serious.|Căn bệnh này rất nặng.
-en-t1|suffer||Many people suffer from the cold.|Nhiều người chịu khổ vì cái lạnh.
+en-t2|disease||The disease is very serious.|Căn bệnh này rất nặng.
+en-t2|suffer||Many people suffer from the cold.|Nhiều người chịu khổ vì cái lạnh.
 en-t1|deal||We made a deal with them.|Chúng tôi đã có một giao dịch với họ.
 en-t1|value||This old watch has great value.|Chiếc đồng hồ cũ này có giá trị lớn.
-en-t1|tax||The price includes tax.|Giá đã gồm thuế.
+en-t2|tax||The price includes tax.|Giá đã gồm thuế.
 en-t1|trade||Trade between the two countries is good.|Thương mại giữa hai nước rất tốt.
-en-t1|pattern||The shirt has a flower pattern.|Áo này có hoa văn bông hoa.
+en-t2|pattern||The shirt has a flower pattern.|Áo này có hoa văn bông hoa.
 en-t1|natural||She has natural black hair.|Cô ấy có tóc đen tự nhiên.
 en-t1|instead||I don't want tea. Can I have coffee instead?|Tôi không muốn trà. Thay vào đó cho tôi cà phê được không?
 en-t1|range||Our price range is ten to twenty dollars.|Phạm vi giá của chúng tôi là mười đến hai mươi đô.
 en-t1|couple||The couple has two children.|Cặp đôi này có hai con.
 en-t1|fear||She has a fear of dogs.|Cô ấy có nỗi sợ hãi loài chó.
 en-t1|level||What is your English level?|Trình độ tiếng Anh của bạn thế nào?
-en-t1|general||This is a general question.|Đây là câu hỏi chung.
+en-t2|general||This is a general question.|Đây là câu hỏi chung.
 en-t1|major||This is a major problem.|Đây là vấn đề chính.
 en-t1|main||This is the main road.|Đây là con đường chính.
 en-t1|lead||She will lead the team.|Cô ấy sẽ dẫn dắt đội.
 en-t1|turn||Turn right at the bank.|Rẽ phải ở chỗ ngân hàng.
-en-t1|press||Press this button.|Hãy nhấn nút này.
+en-t2|press||Press this button.|Hãy nhấn nút này.
 en-t1|step||The baby took her first step.|Em bé đã đi bước chân đầu tiên.
-en-t1|kill||This disease can kill people.|Bệnh này có thể giết người.
 en-t1|cover||Snow covers the ground.|Tuyết bao phủ mặt đất.
 en-t1|pick||Pick a number from one to ten.|Chọn lựa một số từ một đến mười.
 en-t1|touch||Don't touch the picture.|Đừng chạm vào bức tranh.
@@ -620,7 +619,7 @@ en-t1|attack||The dog may attack you.|Con chó có thể tấn công bạn.
 en-t1|though||Though it was raining, we went out.|Mặc dù trời mưa, chúng tôi vẫn ra ngoài.
 en-t1|anyone||Does anyone know the answer?|Có bất cứ ai biết câu trả lời không?
 en-t1|himself||He made the cake himself.|Chính anh ấy đã làm cái bánh.
-en-t1|despite||We went out despite the rain.|Chúng tôi vẫn ra ngoài bất chấp trời mưa.
+en-t2|despite||We went out despite the rain.|Chúng tôi vẫn ra ngoài bất chấp trời mưa.
 en-t1|part||This is the best part of the movie.|Đây là phần hay nhất của bộ phim.
 en-t1|point||That is a good point.|Đó là một ý chính rất hay.
 en-t1|view||The room has a nice view.|Căn phòng có quang cảnh đẹp.
@@ -628,7 +627,7 @@ en-t1|end||I like the end of the story.|Tôi thích phần kết của câu chuy
 en-t1|cause||What was the cause of the fire?|Nguyên nhân vụ cháy là gì?
 en-t1|focus||Please focus on your work.|Hãy tập trung vào công việc của bạn.
 en-t1|grow||Children grow very fast.|Trẻ con lớn lên rất nhanh.
-en-t1|development||Good food is important for a child's development.|Ăn tốt rất quan trọng cho sự phát triển của trẻ.
+en-t2|development||Good food is important for a child's development.|Ăn tốt rất quan trọng cho sự phát triển của trẻ.
 en-t1|return||She will return home tomorrow.|Ngày mai cô ấy sẽ trở về nhà.
 en-t1|follow||Please follow me.|Xin hãy đi theo tôi.
 en-t1|enter||Please enter the room.|Mời đi vào phòng.
@@ -636,123 +635,120 @@ en-t1|mark||Mark the right answer.|Hãy đánh dấu câu trả lời đúng.
 en-t1|figure||Look at this figure. It is too high.|Nhìn con số này đi. Nó cao quá.
 en-t1|speech||He gave a short speech.|Anh ấy đã đọc một bài phát biểu ngắn.
 en-t1|stage||The singer is on the stage.|Ca sĩ đang ở trên sân khấu.
-en-t1|movement||The cat saw a small movement.|Con mèo thấy một chuyển động nhỏ.
+en-t2|movement||The cat saw a small movement.|Con mèo thấy một chuyển động nhỏ.
 en-t1|performance||Her performance was great.|Màn trình diễn của cô ấy rất tuyệt.
-en-t1|property||My father sells property.|Bố tôi bán bất động sản.
-en-t1|economic||The country has economic problems.|Đất nước có vấn đề thuộc về kinh tế.
+en-t2|property||My father sells property.|Bố tôi bán bất động sản.
+en-t2|economic||The country has economic problems.|Đất nước có vấn đề thuộc về kinh tế.
 en-t1|capital||Hanoi is the capital of Vietnam.|Hà Nội là thủ đô của Việt Nam.
-en-t1|fund||The school has a fund for poor students.|Trường có một quỹ cho học sinh nghèo.
-en-t1|supply||They supply food to the hotel.|Họ cung ứng thực phẩm cho khách sạn.
-en-t1|economy||The economy is growing.|Nền kinh tế đang phát triển.
-en-t1|benefit||Walking has many benefits.|Đi bộ có nhiều lợi ích.
+en-t2|fund||The school has a fund for poor students.|Trường có một quỹ cho học sinh nghèo.
+en-t2|supply||They supply food to the hotel.|Họ cung ứng thực phẩm cho khách sạn.
+en-t2|benefit||Walking has many benefits.|Đi bộ có nhiều lợi ích.
 en-t1|own||They own a small shop.|Họ sở hữu một cửa hàng nhỏ.
 en-t1|allow||My mother doesn't allow me to go out.|Mẹ không cho phép tôi ra ngoài.
-en-t1|link||Click the link to open the page.|Bấm vào đường liên kết để mở trang.
-en-t1|demand||The workers demand more money.|Công nhân đòi hỏi thêm tiền.
+en-t2|link||Click the link to open the page.|Bấm vào đường liên kết để mở trang.
+en-t2|demand||The workers demand more money.|Công nhân đòi hỏi thêm tiền.
 en-t1|common||This is a very common name.|Đây là cái tên rất phổ biến.
 en-t1|style||I like the style of this house.|Tôi thích phong cách của ngôi nhà này.
 en-t1|similar||Our bags are similar.|Túi của chúng ta tương tự nhau.
 en-t1|huge||They live in a huge house.|Họ sống trong một ngôi nhà khổng lồ.
 en-t1|simple||The question is simple.|Câu hỏi này đơn giản.
-en-t1|available||The room is available today.|Phòng hôm nay có sẵn.
+en-t2|available||The room is available today.|Phòng hôm nay có sẵn.
 en-t1|fit||These shoes fit me well.|Đôi giày này vừa vặn với tôi.
 en-t1|lack||There is a lack of water.|Đang có sự thiếu hụt nước.
 en-t1|ahead||There is a gas station ahead.|Phía trước có trạm xăng.
 en-t1|except||Everyone came except Tom.|Mọi người đều đến, ngoại trừ Tom.
 en-t1|nearly||It is nearly ten o'clock.|Gần như đã mười giờ.
-en-t1|thus||He was sick, thus he stayed home.|Anh ấy ốm, do đó ở nhà.
+en-t2|thus||He was sick, thus he stayed home.|Anh ấy ốm, do đó ở nhà.
 en-t1|especially||I love fruit, especially apples.|Tôi thích hoa quả, đặc biệt là táo.
 en-t1|clearly||Please speak clearly.|Xin hãy nói rõ ràng.
-en-t1|throughout||It rained throughout the day.|Trời mưa xuyên suốt cả ngày.
-en-t1|obviously||You are obviously tired.|Hiển nhiên là bạn đang mệt.
+en-t2|throughout||It rained throughout the day.|Trời mưa xuyên suốt cả ngày.
+en-t2|obviously||You are obviously tired.|Hiển nhiên là bạn đang mệt.
 en-t1|action||We need action, not words.|Chúng ta cần hành động, không cần lời nói.
 en-t1|upon||The book is upon the table.|Quyển sách ở trên bàn.
 en-t1|review||I read a review of the movie.|Tôi đã đọc một bài đánh giá về bộ phim.
 en-t1|certain||Are you certain about that?|Bạn có chắc chắn về điều đó không?
 en-t1|sort||What sort of music do you like?|Bạn thích loại nhạc nào?
 en-t1|addition||The new room is an addition to the house.|Căn phòng mới là phần bổ sung cho ngôi nhà.
-en-t1|individual||Every individual is different.|Mỗi cá nhân đều khác nhau.
+en-t2|individual||Every individual is different.|Mỗi cá nhân đều khác nhau.
 en-t1|separate||Separate the white clothes from the black ones.|Hãy tách ra quần áo trắng và đen.
-en-t1|factor||Price is an important factor.|Giá là một nhân tố quan trọng.
-en-t1|pound||The book costs five pounds.|Quyển sách giá năm bảng Anh.
-en-t1|former||She is my former teacher.|Cô ấy là giáo viên trước đây của tôi.
-en-t1|industry||My city has a big car industry.|Thành phố tôi có ngành công nghiệp ô tô lớn.
+en-t2|factor||Price is an important factor.|Giá là một nhân tố quan trọng.
+en-t2|pound||The book costs five pounds.|Quyển sách giá năm bảng Anh.
+en-t2|former||She is my former teacher.|Cô ấy là giáo viên trước đây của tôi.
+en-t2|industry||My city has a big car industry.|Thành phố tôi có ngành công nghiệp ô tô lớn.
 en-t1|agent||I called the travel agent.|Tôi đã gọi cho đại lý du lịch.
 en-t1|agency||She works for a travel agency.|Cô ấy làm cho một đại lý du lịch.
 en-t1|task||This task is very easy.|Phần việc này rất dễ.
-en-t1|facility||The school has good sports facilities.|Trường có cơ sở vật chất thể thao tốt.
-en-t1|associate||People associate the color red with love.|Người ta liên kết màu đỏ với tình yêu.
-en-t1|character||He is the main character of the story.|Anh ấy là nhân vật chính của câu chuyện.
+en-t2|facility||The school has good sports facilities.|Trường có cơ sở vật chất thể thao tốt.
+en-t2|associate||People associate the color red with love.|Người ta liên kết màu đỏ với tình yêu.
 en-t1|effort||Thank you for your effort.|Cảm ơn sự cố gắng của bạn.
 en-t1|appear||The sun appeared in the sky.|Mặt trời xuất hiện trên bầu trời.
 en-t1|target||Our target is ten new students.|Mục tiêu của chúng tôi là mười học sinh mới.
-en-t1|approach||We need a new approach.|Chúng ta cần một cách tiếp cận mới.
+en-t2|approach||We need a new approach.|Chúng ta cần một cách tiếp cận mới.
 en-t1|develop||The city is developing fast.|Thành phố đang phát triển nhanh.
-en-t1|occur||The problem occurred last night.|Sự cố diễn ra tối qua.
+en-t2|occur||The problem occurred last night.|Sự cố diễn ra tối qua.
 en-t1|reflect||The water reflects the sky.|Mặt nước phản chiếu bầu trời.
 en-t1|set||Set your phone to English.|Hãy cài đặt điện thoại sang tiếng Anh.
 en-t1|public||This is a public park.|Đây là công viên công cộng.
 en-t1|society||We live in a modern society.|Chúng ta sống trong một xã hội hiện đại.
 en-t1|culture||I love Japanese culture.|Tôi thích văn hóa Nhật Bản.
-en-t1|conference||The conference is on Monday.|Hội nghị vào thứ hai.
+en-t2|conference||The conference is on Monday.|Hội nghị vào thứ hai.
 en-t1|generation||My parents are from a different generation.|Bố mẹ tôi thuộc một thế hệ khác.
 en-t1|traditional||This is a traditional Vietnamese dress.|Đây là áo truyền thống của Việt Nam.
-en-t1|basis||Trust is the basis of love.|Niềm tin là cơ sở của tình yêu.
-en-t1|nor||He doesn't smoke, nor does he drink.|Anh ấy không hút thuốc, cũng không uống rượu.
-en-t1|prove||Can you prove it?|Bạn có chứng minh được không?
+en-t2|basis||Trust is the basis of love.|Niềm tin là cơ sở của tình yêu.
+en-t2|nor||He doesn't smoke, nor does he drink.|Anh ấy không hút thuốc, cũng không uống rượu.
+en-t2|prove||Can you prove it?|Bạn có chứng minh được không?
 en-t1|purpose||What is the purpose of your visit?|Mục đích chuyến thăm của bạn là gì?
 en-t1|attempt||She passed on her second attempt.|Cô ấy đỗ ở lần nỗ lực thử thứ hai.
 en-t1|realize||I realized my mistake.|Tôi đã nhận ra lỗi của mình.
 en-t1|express||It is hard to express my feelings.|Thật khó diễn đạt cảm xúc của tôi.
-en-t1|reference||Use this book as a reference.|Hãy dùng sách này làm tài liệu tham khảo.
+en-t2|reference||Use this book as a reference.|Hãy dùng sách này làm tài liệu tham khảo.
 en-t1|newspaper||My father reads the newspaper every day.|Ngày nào bố tôi cũng đọc báo.
-en-t1|define||Can you define this word?|Bạn định nghĩa được từ này không?
+en-t2|define||Can you define this word?|Bạn định nghĩa được từ này không?
 en-t1|indicate||The sign indicates the way out.|Tấm biển chỉ ra lối ra.
-en-t1|previous||I met him the previous day.|Tôi đã gặp anh ấy ngày trước đó.
+en-t2|previous||I met him the previous day.|Tôi đã gặp anh ấy ngày trước đó.
 en-t1|feature||This phone has many new features.|Điện thoại này có nhiều đặc điểm mới.
 en-t1|useful||This book is very useful.|Quyển sách này rất có ích.
-en-t1|require||This job requires English.|Công việc này yêu cầu tiếng Anh.
+en-t2|require||This job requires English.|Công việc này yêu cầu tiếng Anh.
 en-t1|necessary||Water is necessary for life.|Nước cần thiết cho sự sống.
 en-t1|significant||There is a significant change in price.|Có thay đổi đáng kể về giá.
-en-t1|contain||This box contains books.|Cái hộp này chứa đựng sách.
-en-t1|involve||My job involves a lot of travel.|Việc của tôi liên quan đến đi lại nhiều.
+en-t2|contain||This box contains books.|Cái hộp này chứa đựng sách.
+en-t2|involve||My job involves a lot of travel.|Việc của tôi liên quan đến đi lại nhiều.
 en-t1|source||The sun is a source of light.|Mặt trời là nguồn ánh sáng.
-en-t1|cell||The body has many cells.|Cơ thể có nhiều tế bào.
+en-t2|cell||The body has many cells.|Cơ thể có nhiều tế bào.
 en-t1|computer||I use a computer at work.|Tôi dùng máy tính ở chỗ làm.
 en-t1|technology||Technology changes very fast.|Công nghệ thay đổi rất nhanh.
 en-t1|method||This is a good method to learn words.|Đây là phương pháp tốt để học từ.
-en-t1|analysis||His analysis of the problem was good.|Sự phân tích vấn đề của anh ấy rất tốt.
+en-t2|analysis||His analysis of the problem was good.|Sự phân tích vấn đề của anh ấy rất tốt.
 en-t1|function||What is the function of this button?|Chức năng của nút này là gì?
 en-t1|structure||The structure of the house is strong.|Cấu trúc của ngôi nhà rất chắc.
 en-t1|clock||There is a clock on the wall.|Có một cái đồng hồ treo tường.
 en-t1|seek||They seek a better life.|Họ tìm kiếm cuộc sống tốt hơn.
 en-t1|perform||The doctor will perform the test today.|Hôm nay bác sĩ sẽ thực hiện xét nghiệm.
-en-t1|advance||The soldiers advanced to the city.|Những người lính tiến lên thành phố.
-en-t1|attend||All students must attend the class.|Mọi học sinh phải tham dự lớp học.
+en-t2|advance||The soldiers advanced to the city.|Những người lính tiến lên thành phố.
+en-t2|attend||All students must attend the class.|Mọi học sinh phải tham dự lớp học.
 en-t1|represent||She will represent our school.|Cô ấy sẽ đại diện cho trường ta.
-en-t1|proposal||They like our proposal.|Họ thích đề án của chúng tôi.
+en-t2|proposal||They like our proposal.|Họ thích đề án của chúng tôi.
 en-t1|depend||It depends on the weather.|Cái đó phụ thuộc vào thời tiết.
 en-t1|strategy||We need a new strategy to win.|Chúng ta cần chiến lược mới để thắng.
-en-t1|concern||My main concern is money.|Mối lo ngại chính của tôi là tiền.
-en-t1|aim||My aim is to speak good English.|Mục tiêu của tôi là nói tiếng Anh giỏi.
-en-t1|identify||Can you identify this bird?|Bạn nhận dạng được con chim này không?
-en-t1|recognize||I didn't recognize her voice.|Tôi không nhận biết được giọng cô ấy.
-en-t1|possibility||There is a possibility of rain.|Có khả năng xảy ra mưa.
+en-t2|aim||My aim is to speak good English.|Mục tiêu của tôi là nói tiếng Anh giỏi.
+en-t2|identify||Can you identify this bird?|Bạn nhận dạng được con chim này không?
+en-t2|recognize||I didn't recognize her voice.|Tôi không nhận biết được giọng cô ấy.
+en-t2|possibility||There is a possibility of rain.|Có khả năng xảy ra mưa.
 en-t1|court||They went to court.|Họ đã ra tòa án.
 en-t1|vote||We count every vote.|Chúng tôi đếm từng phiếu bầu.
-en-t1|legal||Is it legal to park here?|Đỗ xe ở đây có hợp pháp không?
+en-t2|legal||Is it legal to park here?|Đỗ xe ở đây có hợp pháp không?
 en-t1|leader||She is a good leader.|Cô ấy là người lãnh đạo giỏi.
-en-t1|election||The election is next week.|Cuộc bầu cử vào tuần tới.
+en-t2|election||The election is next week.|Cuộc bầu cử vào tuần tới.
 en-t1|international||This is an international school.|Đây là trường quốc tế.
 en-t1|release||They will release the new game in June.|Họ sẽ phát hành trò chơi mới vào tháng sáu.
 en-t1|nation||Vietnam is a beautiful nation.|Việt Nam là một quốc gia đẹp.
 en-t1|sound||I heard a strange sound.|Tôi nghe thấy một âm thanh lạ.
 en-t1|market||She buys fish at the market.|Cô ấy mua cá ở chợ.
-en-t1|current||What is your current job?|Công việc hiện tại của bạn là gì?
+en-t2|current||What is your current job?|Công việc hiện tại của bạn là gì?
 en-t2|fresh||I buy fresh fish every morning.|Sáng nào tôi cũng mua cá tươi.
 en-t2|beef||I'd like the beef soup, please.|Cho tôi món súp thịt bò.
 en-t2|tiny||The baby has tiny hands.|Em bé có đôi tay tí hon.
-en-t2|index||Look for the word in the index.|Hãy tìm từ đó trong mục lục.
+en-t3|index||Look for the word in the index.|Hãy tìm từ đó trong mục lục.
 en-t2|proportion||A large proportion of students work part-time.|Một tỷ trọng lớn sinh viên đi làm thêm.
 en-t2|additional||We need additional time.|Chúng tôi cần bổ sung thêm thời gian.
 en-t2|capacity||The hall has a capacity of 500 people.|Hội trường có sức chứa 500 người.
@@ -778,8 +774,8 @@ en-t2|guide||The guide showed us the old town.|Hướng dẫn viên đưa chúng
 en-t2|north||The wind is blowing from the north.|Gió thổi từ phía bắc.
 en-t2|bottom||The key is at the bottom of my bag.|Chìa khóa ở đáy túi của tôi.
 en-t2|locate||The hotel is located near the airport.|Khách sạn đặt ở gần sân bay.
-en-t2|urban||Urban life is busy.|Đời sống thành thị bận rộn.
-en-t2|rural||My grandparents live in a rural area.|Ông bà tôi sống ở vùng nông thôn.
+en-t3|urban||Urban life is busy.|Đời sống thành thị bận rộn.
+en-t3|rural||My grandparents live in a rural area.|Ông bà tôi sống ở vùng nông thôn.
 en-t2|northern||Hanoi is in northern Vietnam.|Hà Nội ở phía bắc Việt Nam.
 en-t2|tip||We left a tip for the waiter.|Chúng tôi để lại tiền boa cho bồi bàn.
 en-t2|recommend||Can you recommend a good restaurant?|Bạn khuyên dùng nhà hàng nào ngon không?
@@ -793,7 +789,7 @@ en-t2|currently||She is currently working in Japan.|Hiện tại cô ấy đang 
 en-t2|partly||The delay was partly my fault.|Sự chậm trễ một phần là lỗi của tôi.
 en-t2|inform||Please inform me if you are late.|Hãy báo cho biết nếu bạn đến muộn.
 en-t2|shout||Don't shout at the children.|Đừng quát to với bọn trẻ.
-en-t2|illustrate||The teacher used a picture to illustrate the idea.|Cô giáo dùng tranh để minh họa ý tưởng.
+en-t3|illustrate||The teacher used a picture to illustrate the idea.|Cô giáo dùng tranh để minh họa ý tưởng.
 en-t2|shock||The news was a shock to everyone.|Tin đó là cú sốc với mọi người.
 en-t2|unusual||It is unusual to see snow here.|Thấy tuyết ở đây là chuyện khác thường.
 en-t2|proper||You need proper shoes for running.|Bạn cần đôi giày thích hợp để chạy.
@@ -805,12 +801,12 @@ en-t2|instrument||Can you play a musical instrument?|Bạn có chơi được nh
 en-t2|trend||Short hair is the new trend.|Tóc ngắn là trào lưu mới.
 en-t2|decline||She declined the job offer.|Cô ấy đã từ chối lời mời làm việc.
 en-t2|chief||He is the chief of our team.|Anh ấy là người đứng đầu đội chúng tôi.
-en-t2|troop||The troops returned home last month.|Quân lính đã về nước tháng trước.
+en-t3|troop||The troops returned home last month.|Quân lính đã về nước tháng trước.
 en-t2|victim||The victims were taken to the hospital.|Các nạn nhân được đưa đến bệnh viện.
 en-t2|prison||He spent two years in prison.|Anh ta ở nhà tù hai năm.
 en-t2|protein||Eggs contain a lot of protein.|Trứng chứa nhiều chất đạm.
 en-t2|severe||He has a severe headache.|Anh ấy đau đầu nghiêm trọng.
-en-t2|procedure||The procedure is very simple.|Thủ tục rất đơn giản.
+en-t3|procedure||The procedure is very simple.|Thủ tục rất đơn giản.
 en-t2|transport||Public transport is cheap in this city.|Vận tải công cộng ở thành phố này rẻ.
 en-t2|soul||She put her soul into the song.|Cô ấy đặt cả linh hồn vào bài hát.
 en-t2|spirit||The team has a good spirit.|Đội có tinh thần tốt.
@@ -821,12 +817,12 @@ en-t2|somehow||We will finish it somehow.|Bằng cách nào đó chúng tôi s�
 en-t2|closely||We work closely with our customers.|Chúng tôi làm việc chặt chẽ với khách hàng.
 en-t2|strength||He lifted the box with all his strength.|Anh ấy nâng cái hộp bằng hết sức mạnh.
 en-t2|manner||He spoke in a friendly manner.|Anh ấy nói theo cách thức thân thiện.
-en-t2|prime||Safety is our prime concern.|An toàn là mối quan tâm hàng đầu của chúng tôi.
+en-t3|prime||Safety is our prime concern.|An toàn là mối quan tâm hàng đầu của chúng tôi.
 en-t2|context||Guess the meaning from the context.|Hãy đoán nghĩa từ ngữ cảnh.
 en-t2|recall||I can't recall his name.|Tôi không hồi tưởng nổi tên anh ấy.
 en-t2|acknowledge||He acknowledged his mistake.|Anh ấy đã thừa nhận lỗi của mình.
 en-t2|strongly||I strongly agree with you.|Tôi đồng ý một cách mạnh mẽ với bạn.
-en-t2|plot||The plot of the movie is simple.|Cốt truyện của phim đơn giản.
+en-t3|plot||The plot of the movie is simple.|Cốt truyện của phim đơn giản.
 en-t2|latter||I like tea and coffee, but I prefer the latter.|Tôi thích trà và cà phê, nhưng thích cái sau hơn.
 en-t2|disappear||The cat disappeared last night.|Con mèo đã biến mất tối qua.
 en-t2|complicate||Don't complicate the problem.|Đừng làm phức tạp vấn đề.
@@ -835,20 +831,20 @@ en-t2|highlight||The beach was the highlight of our trip.|Bãi biển là điể
 en-t2|consist||The team consists of five people.|Đội gồm có năm người.
 en-t2|comfort||These shoes are made for comfort.|Đôi giày này làm ra cho sự thoải mái.
 en-t2|divide||Divide the cake into four pieces.|Hãy chia ra cái bánh thành bốn miếng.
-en-t2|elect||They elected a new president.|Họ đã bầu chọn tổng thống mới.
+en-t3|elect||They elected a new president.|Họ đã bầu chọn tổng thống mới.
 en-t2|ancient||We visited an ancient temple.|Chúng tôi đã thăm một ngôi đền cổ xưa.
 en-t2|household||Every household has a television.|Hộ gia đình nào cũng có tivi.
-en-t2|convention||The convention will be held in Tokyo.|Hội nghị sẽ tổ chức ở Tokyo.
+en-t3|convention||The convention will be held in Tokyo.|Hội nghị sẽ tổ chức ở Tokyo.
 en-t2|environmental||We must solve environmental problems.|Chúng ta phải giải quyết các vấn đề môi trường.
 en-t2|critic||The critic didn't like the film.|Nhà phê bình không thích bộ phim.
 en-t2|murder||The police solved the murder.|Cảnh sát đã phá vụ giết người.
 en-t2|examine||The doctor examined my eyes.|Bác sĩ đã kiểm tra kỹ mắt tôi.
 en-t2|insist||She insisted on paying.|Cô ấy khăng khăng đòi trả tiền.
 en-t2|requirement||English is a requirement for this job.|Tiếng Anh là yêu cầu bắt buộc của việc này.
-en-t2|expectation||The result was above my expectations.|Kết quả vượt kỳ vọng của tôi.
-en-t2|ban||There is a ban on smoking here.|Ở đây có lệnh cấm hút thuốc.
+en-t3|expectation||The result was above my expectations.|Kết quả vượt kỳ vọng của tôi.
+en-t3|ban||There is a ban on smoking here.|Ở đây có lệnh cấm hút thuốc.
 en-t2|criminal||The police caught the criminal.|Cảnh sát đã bắt được kẻ phạm tội.
-en-t2|domestic||I took a domestic flight to Da Nang.|Tôi đi chuyến bay nội địa đến Đà Nẵng.
+en-t3|domestic||I took a domestic flight to Da Nang.|Tôi đi chuyến bay nội địa đến Đà Nẵng.
 en-t1|male||My cat is male.|Con mèo của tôi là giống đực.
 en-t1|female||Our new teacher is female.|Giáo viên mới của chúng tôi là nữ.
 en-t1|beyond||The village is beyond the river.|Ngôi làng ở bên kia con sông.
@@ -1155,7 +1151,7 @@ ja-n2|当てはまる||この説明は私にも当てはまる。|Lời giải t
 ja-n2|言い出す||弟が急に留学したいと言い出した。|Em trai tôi đột nhiên nói ra là muốn du học.
 ja-n2|接近||台風が日本に接近している。|Bão đang tiếp cận Nhật Bản.
 ja-n2|重ねる||皿を重ねて棚に置く。|Chồng đĩa lên nhau rồi để lên kệ.
-en-t2|faith||I have faith in you.|Tôi có đức tin nơi bạn.
+en-t3|faith||I have faith in you.|Tôi có đức tin nơi bạn.
 en-t3|digital||I bought a new digital camera.|Tôi đã mua một máy ảnh kỹ thuật số mới.
 en-t3|fragment||We found fragments of an old pot.|Chúng tôi tìm thấy các mảnh vỡ của một cái bình cổ.
 en-t3|experimental||The new drug is still experimental.|Loại thuốc mới vẫn thuộc giai đoạn thí nghiệm.
@@ -1166,7 +1162,7 @@ en-t3|drag||He dragged the heavy box across the floor.|Anh ấy kéo lê cái h�
 en-t3|symbol||The dove is a symbol of peace.|Bồ câu là biểu tượng của hòa bình.
 en-t3|eastern||They live in the eastern part of the country.|Họ sống ở phía đông đất nước.
 en-t3|pupil||The teacher knows every pupil in the class.|Cô giáo biết từng học sinh trong lớp.
-en-t3|bite||The dog bit my leg.|Con chó đã cắn chân tôi.
+en-t2|bite||The dog bit my leg.|Con chó đã cắn chân tôi.
 en-t3|shell||The children collected shells on the beach.|Bọn trẻ nhặt vỏ sò trên bãi biển.
 en-t6|morale||Staff morale improved after the manager began holding weekly meetings.|Tinh thần làm việc của nhân viên tốt lên sau khi quản lý bắt đầu họp hằng tuần.
 en-t6|chairperson||The chairperson asked everyone to keep their comments short.|Chủ tọa yêu cầu mọi người phát biểu ngắn gọn.
@@ -1256,7 +1252,7 @@ en-t6|exotic||The restaurant is famous for desserts made with exotic fruit.|Nhà
 en-t6|healthful||The cafeteria now offers more healthful choices at lunch.|Nhà ăn giờ có nhiều món tốt cho sức khỏe hơn vào bữa trưa.
 en-t6|drain||Running several programs at once will drain the battery quickly.|Chạy nhiều chương trình cùng lúc sẽ làm pin cạn nhanh.
 en-t6|antique||The lobby is decorated with antique furniture from France.|Sảnh được trang trí bằng đồ gỗ cổ từ Pháp.
-en-t6|bulb||The maintenance team will replace the broken bulb this afternoon.|Đội bảo trì sẽ thay bóng đèn hỏng chiều nay.
+en-t4|bulb||The maintenance team will replace the broken bulb this afternoon.|Đội bảo trì sẽ thay bóng đèn hỏng chiều nay.
 en-t6|hazard||Loose cables on the floor are a safety hazard.|Dây cáp lòng thòng trên sàn là mối nguy hiểm.
 en-t6|fatigue||Drivers must take regular breaks to prevent fatigue.|Tài xế phải nghỉ đều đặn để tránh mệt mỏi.
 en-t6|hygiene||Kitchen staff are trained in food safety and hygiene.|Nhân viên bếp được đào tạo về an toàn và vệ sinh thực phẩm.
@@ -1278,7 +1274,7 @@ en-t6|athletic||The store sells athletic shoes at reasonable prices.|Cửa hàng
 en-t6|hurdle||Getting a permit was the biggest hurdle we had to overcome.|Xin giấy phép là rào cản lớn nhất chúng tôi phải vượt qua.
 en-t6|contestant||Each contestant has five minutes to present an idea.|Mỗi thí sinh có năm phút để trình bày ý tưởng.
 en-t6|merit||Promotions are based on merit, not on years of service.|Thăng chức dựa trên năng lực, không phải số năm làm việc.
-en-t6|inspiration||The designer finds inspiration in old photographs.|Nhà thiết kế tìm cảm hứng từ những bức ảnh cũ.
+en-t4|inspiration||The designer finds inspiration in old photographs.|Nhà thiết kế tìm cảm hứng từ những bức ảnh cũ.
 en-t6|ideology||The two parties share the same ideology but differ on taxes.|Hai đảng chung hệ tư tưởng nhưng khác nhau về thuế.
 en-t6|probable||A power failure is the most probable cause of the delay.|Mất điện là nguyên nhân có khả năng nhất gây ra chậm trễ.
 en-t6|prejudice||The hiring process should be free from prejudice.|Quá trình tuyển dụng nên không có định kiến.
@@ -1314,13 +1310,13 @@ en-t6|downsize||The company was forced to downsize after losing its largest clie
 en-t6|revolutionize||This battery could revolutionize the way we use electric cars.|Loại pin này có thể cách mạng hóa cách ta dùng xe điện.
 en-t6|swell||The crowd is expected to swell to ten thousand by evening.|Đám đông dự kiến tăng lên mười nghìn người vào buổi tối.
 en-t6|rainfall||Low rainfall this spring has reduced the coffee harvest.|Lượng mưa thấp mùa xuân này làm giảm vụ cà phê.
-en-t6|thunderstorm||The outdoor concert was canceled because of a thunderstorm.|Buổi hòa nhạc ngoài trời bị hủy vì bão có sấm sét.
+en-t4|thunderstorm||The outdoor concert was canceled because of a thunderstorm.|Buổi hòa nhạc ngoài trời bị hủy vì bão có sấm sét.
 en-t6|forecaster||One forecaster predicts that house prices will fall next year.|Một nhà dự báo cho rằng giá nhà sẽ giảm năm sau.
 en-t6|bull||A bull escaped from the farm and blocked the main road.|Một con bò đực sổng khỏi trang trại và chặn đường chính.
 en-t6|cattle||The ranch raises cattle and sells milk to local shops.|Trang trại nuôi gia súc và bán sữa cho cửa hàng địa phương.
 en-t6|timber||The warehouse stores timber imported from Canada.|Nhà kho chứa gỗ xẻ nhập từ Canada.
 en-t6|tick||Tick the box if you would like to receive our newsletter.|Đánh dấu vào ô nếu bạn muốn nhận bản tin của chúng tôi.
-en-t6|lifestyle||The magazine gives advice on fashion, food, and lifestyle.|Tạp chí đưa lời khuyên về thời trang, ẩm thực và lối sống.
+en-t4|lifestyle||The magazine gives advice on fashion, food, and lifestyle.|Tạp chí đưa lời khuyên về thời trang, ẩm thực và lối sống.
 en-t6|tribal||The museum displays tribal masks from three continents.|Bảo tàng trưng bày mặt nạ bộ lạc từ ba châu lục.
 en-t6|monument||Tourists gather around the monument in the main square.|Du khách tụ tập quanh đài tưởng niệm ở quảng trường chính.
 en-t6|nationalism||The lecture examined the rise of nationalism in the last century.|Bài giảng xem xét sự trỗi dậy của chủ nghĩa dân tộc thế kỷ trước.
@@ -1344,7 +1340,7 @@ en-t6|invaluable||Your advice was invaluable when we opened our first store.|L�
 en-t6|unpredictable||Travel times are unpredictable during the holiday season.|Thời gian đi lại rất khó đoán trong mùa lễ.
 en-t6|honestly||Please answer the survey questions as honestly as you can.|Hãy trả lời khảo sát trung thực hết mức có thể.
 en-t6|openly||Staff are encouraged to discuss their concerns openly.|Nhân viên được khuyến khích nói cởi mở về điều họ lo.
-en-t6|physically||Warehouse work is physically demanding but well paid.|Việc ở kho nặng về thể chất nhưng lương khá.
+en-t4|physically||Warehouse work is physically demanding but well paid.|Việc ở kho nặng về thể chất nhưng lương khá.
 en-t6|partially||The project was partially funded by the local government.|Dự án được chính quyền địa phương tài trợ một phần.
 en-t6|severely||The factory was severely damaged by the flood.|Nhà máy bị hư hại nghiêm trọng vì trận lụt.
 en-t6|reportedly||The two companies are reportedly discussing a merger.|Theo tin cho biết, hai công ty đang bàn chuyện sáp nhập.
@@ -1368,7 +1364,7 @@ en-t6|statistically||The difference between the two groups is not statistically 
 en-t6|hitherto||The letters reveal a hitherto unknown side of the artist.|Những lá thư hé lộ một mặt của họa sĩ mà tới nay chưa ai biết.
 en-t6|intently||The trainees listened intently to the safety instructions.|Các học viên chăm chú nghe hướng dẫn an toàn.
 en-t6|enthusiastically||The audience applauded enthusiastically at the end of the speech.|Khán giả vỗ tay nhiệt tình khi bài phát biểu kết thúc.
-en-t6|killer||The detective in the novel finds the killer in the last chapter.|Thám tử trong truyện tìm ra kẻ giết người ở chương cuối.
+en-t4|killer||The detective in the novel finds the killer in the last chapter.|Thám tử trong truyện tìm ra kẻ giết người ở chương cuối.
 en-t6|grave||The shortage of nurses is a matter of grave concern.|Thiếu y tá là vấn đề đáng lo ngại nghiêm trọng.
 en-t6|amateur||The photography contest is open to amateur photographers only.|Cuộc thi ảnh chỉ dành cho người chụp nghiệp dư.
 en-t6|bully||No employee should have to work with a bully.|Không nhân viên nào phải làm việc cùng kẻ bắt nạt.
@@ -1403,7 +1399,7 @@ en-t5|courteous||The hotel staff were courteous even when the lobby was crowded.
 en-t5|petty||The meeting was delayed by a petty argument about chairs.|Cuộc họp bị chậm vì cuộc cãi vã vụn vặt về mấy cái ghế.
 en-t5|courtesy||As a courtesy to others, please turn off your phone.|Để giữ phép lịch sự với người khác, xin hãy tắt điện thoại.
 en-t5|outright||The committee rejected the proposal outright.|Ủy ban bác bỏ thẳng đề xuất.
-en-t5|blank||Leave this space blank if you do not have a middle name.|Hãy để trống ô này nếu bạn không có tên đệm.
+en-t4|blank||Leave this space blank if you do not have a middle name.|Hãy để trống ô này nếu bạn không có tên đệm.
 en-t5|translation||The translation of the manual will be ready by Monday.|Bản dịch sổ tay hướng dẫn sẽ xong trước thứ Hai.
 en-t5|verbal||A verbal agreement is not enough; we need a signed contract.|Thỏa thuận miệng là chưa đủ; chúng tôi cần hợp đồng có chữ ký.
 en-t5|consultation||The first consultation with our lawyer is free of charge.|Buổi tư vấn đầu tiên với luật sư của chúng tôi miễn phí.
@@ -1434,7 +1430,7 @@ en-t5|populist||The populist leader won votes by promising lower taxes.|Lãnh đ
 en-t5|insurgent||The road was closed after an insurgent attack in the north.|Con đường bị đóng sau một vụ tấn công của quân nổi dậy ở miền bắc.
 en-t5|liberalization||Trade liberalization has made imported goods cheaper.|Tự do hóa thương mại khiến hàng nhập rẻ hơn.
 en-t5|acid||Wear gloves, because the cleaning product contains acid.|Hãy đeo găng, vì sản phẩm tẩy rửa có axit.
-en-t5|automatic||The store has automatic doors and a ramp for wheelchairs.|Cửa hàng có cửa tự động và lối dốc cho xe lăn.
+en-t4|automatic||The store has automatic doors and a ramp for wheelchairs.|Cửa hàng có cửa tự động và lối dốc cho xe lăn.
 en-t5|chemistry||She studied chemistry before joining the research team.|Cô học hóa học trước khi vào nhóm nghiên cứu.
 en-t5|fiber||This cereal is high in fiber and low in sugar.|Loại ngũ cốc này nhiều chất xơ và ít đường.
 en-t5|graphics||The graphics in your presentation are clear and attractive.|Đồ họa trong bài trình bày của bạn rõ ràng và bắt mắt.
@@ -1452,10 +1448,10 @@ en-t5|copper||The price of copper has doubled in the last two years.|Giá đồn
 en-t5|badge||Visitors must wear a badge at all times inside the building.|Khách phải luôn đeo thẻ trong tòa nhà.
 en-t5|peso||The peso has become stronger against the dollar this month.|Đồng peso mạnh lên so với đô la trong tháng này.
 en-t5|subtract||Subtract the discount before you add the tax.|Hãy trừ khoản giảm giá trước khi cộng thuế.
-en-t5|brake||The mechanic found a problem with the front brake.|Thợ máy phát hiện lỗi ở phanh trước.
+en-t4|brake||The mechanic found a problem with the front brake.|Thợ máy phát hiện lỗi ở phanh trước.
 en-t5|mileage||Employees are paid for mileage when they use their own cars.|Nhân viên được trả tiền theo số dặm khi dùng xe riêng.
 en-t5|pedestrian||The bridge has a separate path for pedestrian traffic.|Cây cầu có lối riêng cho người đi bộ.
-en-t5|fry||Fry the onions for five minutes before you add the meat.|Chiên hành năm phút rồi mới cho thịt vào.
+en-t4|fry||Fry the onions for five minutes before you add the meat.|Chiên hành năm phút rồi mới cho thịt vào.
 en-t5|stapler||Someone has borrowed the stapler from the reception desk.|Có người đã mượn cái dập ghim ở bàn lễ tân.
 en-t5|prevention||The training course covers accident prevention and first aid.|Khóa đào tạo gồm phòng ngừa tai nạn và sơ cứu.
 en-t5|disability||The website is easy to use for people with a disability.|Trang web dễ dùng cho người khuyết tật.
@@ -1469,7 +1465,7 @@ en-t5|subjective||Taste is subjective, so we asked two hundred people to judge.|
 en-t5|plausible||The supplier gave a plausible reason for the late delivery.|Nhà cung cấp đưa ra lý do nghe hợp lý cho việc giao trễ.
 en-t5|contemplate||The board will contemplate opening an office in Singapore.|Hội đồng quản trị sẽ cân nhắc mở văn phòng ở Singapore.
 en-t5|versatile||This versatile table can be used as a desk or for dining.|Chiếc bàn đa năng này dùng làm bàn làm việc hay bàn ăn đều được.
-en-t5|campus||A free bus connects the campus with the train station.|Xe buýt miễn phí nối khuôn viên trường với ga tàu.
+en-t4|campus||A free bus connects the campus with the train station.|Xe buýt miễn phí nối khuôn viên trường với ga tàu.
 en-t5|competence||The test measures your competence in business English.|Bài thi đo năng lực tiếng Anh thương mại của bạn.
 en-t5|rehearse||You should rehearse your speech at least three times.|Bạn nên tập bài phát biểu ít nhất ba lần.
 en-t5|seasonal||The hotel hires seasonal workers every summer.|Mùa hè nào khách sạn cũng thuê lao động thời vụ.
@@ -1478,11 +1474,11 @@ en-t5|reinforce||The survey results reinforce our decision to lower the price.|K
 en-t5|simplify||The new form will simplify the application process.|Mẫu đơn mới sẽ đơn giản hóa việc nộp hồ sơ.
 en-t5|rearrange||We had to rearrange the furniture to make room for the guests.|Chúng tôi phải kê lại đồ đạc để có chỗ cho khách.
 en-t5|continent||The company has branches on every continent except Antarctica.|Công ty có chi nhánh ở mọi châu lục trừ Nam Cực.
-en-t5|super||The support team was super helpful when our system failed.|Đội hỗ trợ giúp đỡ tuyệt vời khi hệ thống của chúng tôi hỏng.
+en-t4|super||The support team was super helpful when our system failed.|Đội hỗ trợ giúp đỡ tuyệt vời khi hệ thống của chúng tôi hỏng.
 en-t5|mild||The winter was so mild that few coats were sold.|Mùa đông ấm tới mức bán được rất ít áo khoác.
 en-t5|viable||We need a viable plan before we ask the bank for a loan.|Ta cần một kế hoạch khả thi trước khi xin vay ngân hàng.
 en-t5|excessive||Neighbors complained about the excessive noise from the factory.|Hàng xóm phàn nàn về tiếng ồn quá mức từ nhà máy.
-en-t5|unnecessary||Turn off unnecessary lights when you leave the office.|Hãy tắt đèn không cần thiết khi rời văn phòng.
+en-t4|unnecessary||Turn off unnecessary lights when you leave the office.|Hãy tắt đèn không cần thiết khi rời văn phòng.
 en-t5|consistency||Customers value the consistency of our service.|Khách hàng coi trọng sự nhất quán trong dịch vụ của chúng tôi.
 en-t5|irregular||Nurses often work long and irregular hours.|Y tá thường làm giờ dài và thất thường.
 en-t5|instability||Political instability has frightened foreign investors.|Bất ổn chính trị khiến nhà đầu tư nước ngoài sợ.
@@ -1508,3 +1504,169 @@ en-t5|misplace||Keep the keys on this hook so that you do not misplace them.|Hã
 en-t5|momentum||The campaign is gaining momentum as more people join.|Chiến dịch đang lấy đà khi có thêm nhiều người tham gia.
 en-t5|referee||The referee stopped the game because of heavy rain.|Trọng tài dừng trận đấu vì mưa to.
 en-t5|divert||Police had to divert traffic around the accident.|Cảnh sát phải chuyển hướng xe cộ vòng qua vụ tai nạn.
+en-t1|welcome||Welcome to our school!|Chào mừng bạn đến với trường chúng tôi!
+en-t1|water||I drink a lot of water every day.|Tôi uống nhiều nước mỗi ngày.
+en-t1|house||They live in a big house.|Họ sống trong một ngôi nhà lớn.
+en-t1|dog||My dog likes to run in the park.|Con chó của tôi thích chạy trong công viên.
+en-t1|man||The man is waiting for the bus.|Người đàn ông đang chờ xe buýt.
+en-t1|good||This is a good restaurant.|Đây là một nhà hàng ngon.
+en-t1|person||She is a very kind person.|Cô ấy là một người rất tốt bụng.
+en-t1|child||The child is playing with a toy.|Đứa trẻ đang chơi đồ chơi.
+en-t1|family||There are five people in my family.|Gia đình tôi có năm người.
+en-t1|old||My grandfather is very old.|Ông tôi rất già.
+en-t1|age||We are the same age.|Chúng tôi bằng tuổi nhau.
+en-t1|that||That is my brother's car.|Kia là xe của anh trai tôi.
+en-t1|home||He was sick, so he stayed home.|Anh ấy bị ốm nên ở nhà.
+en-t1|garden||There are many flowers in the garden.|Trong vườn có nhiều hoa.
+en-t1|new||I want to buy a new phone.|Tôi muốn mua một chiếc điện thoại mới.
+en-t1|long||The movie was good but too long.|Bộ phim hay nhưng quá dài.
+en-t1|fast||He runs very fast.|Anh ấy chạy rất nhanh.
+en-t1|second||This is my second visit to London.|Đây là lần thứ hai tôi đến London.
+en-t1|much||How much is this bag?|Cái túi này bao nhiêu tiền?
+en-t1|each||Each student has a book.|Mỗi học sinh có một quyển sách.
+en-t1|half||I ate half of the cake.|Tôi đã ăn một nửa cái bánh.
+en-t1|both||Both of my parents are teachers.|Cả bố và mẹ tôi đều là giáo viên.
+en-t1|month||We moved to this city last month.|Chúng tôi chuyển đến thành phố này tháng trước.
+en-t1|minute||Please wait a minute.|Xin chờ một phút.
+en-t1|have||I have two cats and a dog.|Tôi có hai con mèo và một con chó.
+en-t1|work||I work in a hospital.|Tôi làm việc ở bệnh viện.
+en-t1|road||The road to the airport is long.|Con đường tới sân bay rất dài.
+en-t1|hospital||She took her son to the hospital.|Cô ấy đưa con trai đến bệnh viện.
+en-t1|park||We often walk in the park.|Chúng tôi thường đi dạo trong công viên.
+en-t1|right||You are right.|Bạn nói đúng.
+en-t1|around||We walked around the city.|Chúng tôi đi dạo quanh thành phố.
+en-t1|watch||I watch TV after dinner.|Tôi xem ti vi sau bữa tối.
+en-t1|health||Fruit is good for your health.|Trái cây tốt cho sức khỏe của bạn.
+en-t1|doctor||You should see a doctor.|Bạn nên đi khám bác sĩ.
+en-t1|pay||Can I pay by card?|Tôi trả bằng thẻ được không?
+en-t1|money||I don't have any money with me.|Tôi không mang theo tiền.
+en-t1|dollar||This shirt is twenty dollars.|Cái áo sơ mi này giá hai mươi đô la.
+en-t1|check||Please check the answer again.|Hãy kiểm tra lại câu trả lời.
+en-t1|free||Are you free tomorrow evening?|Tối mai bạn rảnh không?
+en-t1|order||Are you ready to order?|Quý khách đã sẵn sàng gọi món chưa?
+en-t1|share||I share a room with my sister.|Tôi ở chung phòng với chị gái.
+en-t1|cloth||Clean the table with this cloth.|Lau bàn bằng miếng vải này đi.
+en-t1|gold||She has a gold ring.|Cô ấy có một chiếc nhẫn vàng.
+en-t1|language||English is not an easy language for me.|Với tôi, tiếng Anh không phải là ngôn ngữ dễ.
+en-t1|job||He is looking for a new job.|Anh ấy đang tìm việc mới.
+en-t1|business||She has a small business.|Cô ấy có một cơ sở kinh doanh nhỏ.
+en-t1|also||She speaks English and also French.|Cô ấy nói tiếng Anh và cả tiếng Pháp.
+en-t1|for||This book is for you.|Quyển sách này là dành cho bạn.
+en-t1|forward||Please take one step forward.|Xin bước lên phía trước một bước.
+en-t1|reach||I can't reach the top of the door.|Tôi không với tới đỉnh cửa.
+en-t1|arrive||What time did you arrive?|Bạn đến lúc mấy giờ?
+en-t1|cut||Please cut the bread for me.|Cắt bánh mì giúp tôi nhé.
+en-t1|kill||Cold weather can kill these plants.|Thời tiết lạnh có thể làm chết những cây này.
+en-t1|pull||Pull the door to open it.|Kéo cửa để mở.
+en-t1|draw||My son likes to draw animals.|Con trai tôi thích vẽ động vật.
+en-t1|strike||The clock will strike twelve soon.|Đồng hồ sắp điểm mười hai giờ.
+en-t1|area||There are many shops in this area.|Khu vực này có nhiều cửa hàng.
+en-t1|center||The hotel is in the center of the city.|Khách sạn ở trung tâm thành phố.
+en-t1|further||The station is further than the bank.|Nhà ga ở xa hơn ngân hàng.
+en-t1|apply||I want to apply for this job.|Tôi muốn nộp đơn xin việc này.
+en-t1|towel||I need a clean towel.|Tôi cần một chiếc khăn sạch.
+en-t1|encourage||My teachers always encourage me.|Thầy cô luôn khích lệ tôi.
+en-t1|accord||The two countries signed an accord.|Hai nước đã ký một hiệp định.
+en-t1|service||The service in this hotel is very good.|Dịch vụ ở khách sạn này rất tốt.
+en-t1|nurse||The nurse is very kind.|Cô y tá rất tốt bụng.
+en-t1|private||This is a private room.|Đây là phòng riêng.
+en-t1|director||The director of the company is a woman.|Giám đốc công ty là một phụ nữ.
+en-t1|officer||A police officer helped us.|Một sĩ quan cảnh sát đã giúp chúng tôi.
+en-t1|farmer||The farmer has twenty cows.|Người nông dân có hai mươi con bò.
+en-t1|factory||My father works in a car factory.|Bố tôi làm việc ở nhà máy ô tô.
+en-t1|research||She does research at a university.|Cô ấy làm nghiên cứu ở một trường đại học.
+en-t1|education||A good education is important for children.|Một nền giáo dục tốt rất quan trọng với trẻ em.
+en-t1|full||The bus is full.|Xe buýt đã đầy người.
+en-t1|partner||She is my business partner.|Cô ấy là đối tác làm ăn của tôi.
+en-t1|percent||Ten percent of the students are sick today.|Hôm nay mười phần trăm học sinh bị ốm.
+en-t1|scientist||My sister wants to be a scientist.|Chị tôi muốn làm nhà khoa học.
+en-t1|telephone||What is your telephone number?|Số điện thoại của bạn là gì?
+en-t1|owner||Who is the owner of this car?|Ai là chủ của chiếc xe này?
+en-t1|quarter||It is a quarter past seven.|Bây giờ là bảy giờ mười lăm.
+en-t1|coach||Our coach is very strong.|Huấn luyện viên của chúng tôi rất khỏe.
+en-t1|internet||I use the internet every day.|Tôi dùng internet mỗi ngày.
+en-t1|become||He wants to become a doctor.|Anh ấy muốn trở thành bác sĩ.
+en-t1|add||Please add some sugar to my tea.|Cho thêm chút đường vào trà giúp tôi.
+en-t1|success||The party was a big success.|Bữa tiệc rất thành công.
+en-t1|complete||Please complete this form.|Hãy điền đầy đủ mẫu đơn này.
+en-t1|continue||Please continue your story.|Bạn kể tiếp câu chuyện đi.
+en-t1|rain||I don't like the rain.|Tôi không thích mưa.
+en-t1|replace||I need to replace my old phone.|Tôi cần thay chiếc điện thoại cũ.
+en-t1|prepare||I have to prepare dinner now.|Bây giờ tôi phải chuẩn bị bữa tối.
+en-t1|information||You can find more information on this page.|Bạn có thể tìm thêm thông tin ở trang này.
+en-t1|article||I read an article about food.|Tôi đọc một bài báo về đồ ăn.
+en-t1|address||What is your address?|Địa chỉ của bạn là gì?
+en-t1|explain||Can you explain this word to me?|Bạn giải thích từ này cho tôi được không?
+en-t1|statement||The company made a short statement.|Công ty đưa ra một tuyên bố ngắn.
+en-t1|interview||I have a job interview tomorrow.|Ngày mai tôi có buổi phỏng vấn xin việc.
+en-t1|discussion||We had a long discussion about the plan.|Chúng tôi đã thảo luận lâu về kế hoạch.
+en-t1|communication||Good communication is important at work.|Giao tiếp tốt rất quan trọng trong công việc.
+en-t1|itself||The door closed by itself.|Cánh cửa tự đóng lại.
+en-t1|role||She has a big role in the movie.|Cô ấy có một vai lớn trong phim.
+en-t1|magazine||I bought a magazine at the station.|Tôi mua một quyển tạp chí ở nhà ga.
+en-t1|race||He won the race.|Anh ấy thắng cuộc đua.
+en-t1|form||Please write your name on this form.|Xin viết tên vào mẫu đơn này.
+en-t1|guitar||He plays the guitar every evening.|Tối nào anh ấy cũng chơi đàn ghi-ta.
+en-t1|quality||The quality of this shirt is good.|Chất lượng cái áo này tốt.
+en-t1|singer||She is my favorite singer.|Cô ấy là ca sĩ tôi thích nhất.
+en-t1|band||My brother plays in a band.|Anh trai tôi chơi trong một ban nhạc.
+en-t1|fix||Can you fix my computer?|Bạn sửa máy tính giúp tôi được không?
+en-t1|shape||The table has a round shape.|Cái bàn có hình tròn.
+en-t1|toy||The boy is playing with his new toy.|Cậu bé đang chơi món đồ chơi mới.
+en-t1|sure||Are you sure about that?|Bạn có chắc về điều đó không?
+en-t1|claim||They claim that this tea is good for your heart.|Họ khẳng định loại trà này tốt cho tim.
+en-t1|judge||The judge asked him two questions.|Thẩm phán hỏi anh ấy hai câu.
+en-t1|rule||This is an important rule in our school.|Đây là một quy định quan trọng ở trường tôi.
+en-t1|consider||We should consider a new plan.|Chúng ta nên cân nhắc một kế hoạch mới.
+en-t1|accept||Do you accept cards here?|Ở đây có nhận thẻ không?
+en-t1|strange||I heard a strange sound last night.|Tối qua tôi nghe thấy một âm thanh lạ.
+en-t1|concern||My first concern is the children.|Mối quan tâm đầu tiên của tôi là bọn trẻ.
+en-t1|skill||Cooking is a useful skill.|Nấu ăn là một kỹ năng hữu ích.
+en-t1|forget||Don't forget your umbrella.|Đừng quên ô của bạn.
+en-t1|patient||The doctor is talking to a patient.|Bác sĩ đang nói chuyện với một bệnh nhân.
+en-t1|likely||It is likely to rain this afternoon.|Chiều nay có khả năng mưa.
+en-t1|simply||I simply don't know the answer.|Đơn giản là tôi không biết câu trả lời.
+en-t1|perhaps||Perhaps she is at home now.|Có lẽ bây giờ cô ấy đang ở nhà.
+en-t1|recently||I started a new job recently.|Gần đây tôi bắt đầu công việc mới.
+en-t1|wonder||I wonder where he is now.|Tôi tự hỏi bây giờ anh ấy ở đâu.
+en-t1|worry||Don't worry about me.|Đừng lo cho tôi.
+en-t1|social||She likes social events.|Cô ấy thích các sự kiện xã hội.
+en-t1|modern||They live in a modern house.|Họ sống trong một ngôi nhà hiện đại.
+en-t1|flower||He gave me a red flower.|Anh ấy tặng tôi một bông hoa đỏ.
+en-t1|system||Our school has a new computer system.|Trường tôi có hệ thống máy tính mới.
+en-t1|bird||A small bird is singing in the tree.|Một con chim nhỏ đang hót trên cây.
+en-t1|design||I like the design of this chair.|Tôi thích thiết kế của cái ghế này.
+en-t1|search||The search for the lost dog took two days.|Cuộc tìm kiếm con chó lạc mất hai ngày.
+en-t1|sun||The sun is very hot today.|Hôm nay mặt trời nóng quá.
+en-t1|production||Car production is up this year.|Năm nay sản xuất ô tô tăng.
+en-t1|war||Many people died in the war.|Nhiều người chết trong chiến tranh.
+en-t1|president||The president will speak on TV tonight.|Tối nay tổng thống sẽ nói chuyện trên ti vi.
+en-t1|tooth||The child lost a tooth yesterday.|Hôm qua đứa trẻ rụng một cái răng.
+en-t1|official||This is the official website of the city.|Đây là trang web chính thức của thành phố.
+en-t1|event||The event starts at nine o'clock.|Sự kiện bắt đầu lúc chín giờ.
+en-t1|condition||The car is in good condition.|Chiếc xe ở trong tình trạng tốt.
+en-t1|character||Who is your favorite character in the story?|Bạn thích nhân vật nào nhất trong truyện?
+en-t1|behavior||The teacher is happy with his behavior.|Cô giáo hài lòng với hành vi của cậu bé.
+en-t2|raincoat||Wear a raincoat because it is raining.|Mặc áo mưa vào vì trời đang mưa.
+en-t2|pop||The balloon popped with a loud noise.|Quả bóng bay nổ một tiếng lớn.
+en-t2|gallery||We saw some old paintings at the gallery.|Chúng tôi xem vài bức tranh cổ ở phòng trưng bày.
+en-t2|desert||It almost never rains in the desert.|Ở sa mạc hầu như không bao giờ mưa.
+en-t2|climate||The climate here is warm and dry.|Khí hậu ở đây ấm và khô.
+en-t2|stone||He threw a stone into the river.|Nó ném hòn đá xuống sông.
+en-t2|grammar||English grammar is difficult for beginners.|Ngữ pháp tiếng Anh khó với người mới học.
+en-t2|income||Their monthly income is about two thousand dollars.|Thu nhập hằng tháng của họ khoảng hai nghìn đô la.
+en-t2|economy||The local economy depends on farming.|Nền kinh tế địa phương phụ thuộc vào nông nghiệp.
+en-t2|advertise||They advertise their products online.|Họ quảng cáo sản phẩm trên mạng.
+en-t2|damage||The storm caused serious damage.|Cơn bão gây thiệt hại nghiêm trọng.
+en-t2|measure||Measure the table before you buy a cloth.|Hãy đo cái bàn trước khi mua khăn trải.
+en-t2|tower||You can see the whole city from the tower.|Từ tòa tháp bạn có thể thấy cả thành phố.
+en-t2|entrance||Let's meet at the main entrance.|Ta gặp nhau ở lối vào chính nhé.
+en-t2|pack||Did you pack your suitcase?|Bạn đã xếp đồ vào vali chưa?
+en-t2|roof||There is a cat on the roof.|Có một con mèo trên mái nhà.
+en-t2|sink||The dishes are still in the sink.|Bát đĩa vẫn còn trong bồn rửa.
+en-t2|mirror||She looked at herself in the mirror.|Cô ấy nhìn mình trong gương.
+en-t2|admire||I admire your courage.|Tôi ngưỡng mộ lòng can đảm của bạn.
+en-t2|pill||Take one pill after each meal.|Uống một viên thuốc sau mỗi bữa ăn.
+en-t2|responsibility||Keeping the park clean is everyone's responsibility.|Giữ công viên sạch là trách nhiệm của mọi người.
+en-t2|protect||This cream will protect your skin from the sun.|Loại kem này bảo vệ da bạn khỏi nắng.
+en-t2|relationship||She has a good relationship with her mother.|Cô ấy có quan hệ tốt với mẹ.

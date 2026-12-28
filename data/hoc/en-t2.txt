@@ -1,7 +1,7 @@
 # Chương 1: Thói quen (1)
-dad	dæd	bố
-guest	ɡest	khách
-neighbor	ˈneɪbər	hàng xóm
+cheese	tʃiːz	phô mai
+beer	bɪr	bia
+menu	ˈmenjuː	thực đơn
 friendly	ˈfrendli	thân thiện
 king	kɪŋ	vua
 lady	ˈleɪdi	quý bà
@@ -19,23 +19,23 @@ hi	haɪ	xin chào (thân mật)
 dear	dɪr	thân mến
 everywhere	ˈevriˌwer	ở khắp nơi
 meal	miːl	bữa ăn
-breakfast	ˈbrekfəst	bữa sáng
-lunch	lʌntʃ	bữa trưa
+pour	pɔːr	rót
+slice	slaɪs	thái lát
 # Chương 1: Thói quen (2)
-dinner	ˈdɪnər	bữa tối
-cook	kʊk	nấu ăn, đầu bếp		qQ9d
+seafood	ˈsiːˌfuːd	hải sản
+barbecue	ˈbɑːrbɪˌkjuː	tiệc nướng ngoài trời
 taste	teɪst	hương vị
 sweet	swiːt	ngọt
 fresh	freʃ	tươi
 meat	miːt	thịt
-fruit	fruːt	trái cây
-egg	eɡ	trứng
-milk	mɪlk	sữa
-tea	tiː	trà
-coffee	ˈkɑːfi	cà phê
+dessert	dɪˈzɜːrt	món tráng miệng
+jam	dʒæm	mứt
+pan	pæn	cái chảo
+mom	mɑːm	mẹ
+wedding	ˈwedɪŋ	đám cưới
 wine	waɪn	rượu vang
 cup	kʌp	cái tách
-glass	ɡlæs	cái ly, thủy tinh		yHzE
+nephew	ˈnefjuː	cháu trai (của chú, cô)
 plate	pleɪt	cái đĩa
 bottle	ˈbɑːtəl	cái chai
 dish	dɪʃ	món ăn, cái đĩa		NyCg
@@ -45,10 +45,10 @@ fat	fæt	béo
 empty	ˈempti	trống rỗng
 feed	fiːd	cho ăn
 # Chương 1: Thói quen (3)
-chicken	ˈtʃɪkən	thịt gà
+niece	niːs	cháu gái (của chú, cô)
 beef	biːf	thịt bò
 juice	dʒuːs	nước ép
-vegetable	ˈvedʒtəbəl	rau củ
+grandson	ˈɡrændˌsən	cháu trai (của ông bà)
 potato	pəˈteɪˌtoʊ	khoai tây
 tomato	təˈmeɪˌtoʊ	cà chua
 sugar	ˈʃʊɡər	đường
@@ -81,69 +81,69 @@ tasty	ˈteɪsti	ngon
 hamburger	ˈhæmbərɡər	bánh hăm bơ gơ
 steak	steɪk	bít tết
 delicious	dɪˈlɪʃəs	ngon
-picnic	ˈpɪkˌnɪk	dã ngoại
+granddaughter	ˈɡrænˌdɔːtər	cháu gái (của ông bà)
 snack	snæk	đồ ăn vặt
 chef	ʃef	bếp trưởng
-waiter	ˈweɪtər	bồi bàn nam
-waitress	ˈweɪtrəs	bồi bàn nữ
+household	ˈhaʊsˌhoʊld	hộ gia đình
+occasion	əˈkeɪʒən	dịp
 apple	ˈæpəl	quả táo
 candy	ˈkændi	kẹo
 pasta	ˈpɑːstə	mì Ý
 bake	beɪk	nướng (lò)
 corn	kɔːn	ngô
 # Chương 2: Trong nhà (1)
-kitchen	ˈkɪtʃən	nhà bếp
-bedroom	ˈbeˌdruːm	phòng ngủ
-hall	hɔːl	hội trường
-yard	jɑːrd	cái sân
-chair	tʃer	cái ghế
-desk	desk	bàn làm việc
-bag	bæɡ	cái túi
+bath	bæθ	bồn tắm
+brush	brʌʃ	bàn chải
+shelf	ʃelf	cái kệ
+vase	veɪs	bình hoa
+roof	ruːf	mái nhà
+mirror	ˈmɪrər	gương
+apartment	əˈpɑːrtmənt	căn hộ
 tape	teɪp	băng dính
-wash	wɑːʃ	giặt
+alarm	əˈlɑːrm	báo động
 cheap	tʃiːp	rẻ
-expensive	ɪkˈspensɪv	đắt
+wooden	ˈwʊdən	bằng gỗ
 tool	tuːl	công cụ
 hole	hoʊl	cái lỗ
 wood	wʊd	gỗ
 plastic	ˈplæstɪk	nhựa
 metal	ˈmetəl	kim loại
 frame	freɪm	khung
-quiet	ˈkwaɪət	yên tĩnh
+sink	sɪŋk	bồn rửa
 fridge	frɪdʒ	tủ lạnh
 # Chương 2: Trong nhà (2)
 refrigerator	rəˈfrɪdʒərˌeɪtər	tủ lạnh		HaDg
-sofa	ˈsoʊfə	ghế sô pha
+fence	fens	hàng rào
 couch	kaʊtʃ	ghế dài, sô pha
 lamp	læmp	đèn bàn
 curtain	ˈkɜːrtən	rèm cửa
 shower	ˈʃaʊər	vòi sen
 pillow	ˈpɪloʊ	cái gối
 blanket	ˈblæŋkət	chăn
-bathroom	ˈbæˌθruːm	phòng tắm
+furniture	ˈfɜːrnɪtʃər	đồ nội thất
 garbage	ˈɡɑːrbɪdʒ	rác
 trash	træʃ	đồ bỏ đi
 oven	ˈʌvən	lò nướng
 microwave	ˈmaɪkrəˌweɪv	lò vi sóng
 soap	soʊp	xà phòng
 basket	ˈbæskət	cái giỏ
-towel	ˈtaʊəl	khăn tắm
+envelope	ˈenvəˌloʊp	phong bì
 pool	puːl	bể bơi
-panel	ˈpænəl	hội đồng, tấm bảng
+stair	ster	bậc cầu thang
 surround	sərˈaʊnd	bao quanh
 # Chương 3: So sánh (1)
-shirt	ʃɜːrt	áo sơ mi
-shoe	ʃuː	chiếc giày
-coat	koʊt	áo khoác dài
-hat	hæt	cái mũ
-pocket	ˈpɑːkət	túi áo quần
+jacket	ˈdʒækət	áo khoác
+skirt	skɜːrt	chân váy
+cap	kæp	mũ lưỡi trai
+button	ˈbʌtən	cái nút
+belt	belt	thắt lưng
 suit	suːt	bộ com lê
 chain	tʃeɪn	dây xích
-gold	ɡoʊld	vàng (kim loại)
+silver	ˈsɪlvər	bạc
 brown	braʊn	màu nâu
 yellow	ˈjeloʊ	màu vàng
 gray	ɡreɪ	màu xám
-pair	per	đôi, cặp
+golden	ˈɡoʊldən	bằng vàng
 label	ˈleɪbəl	nhãn		8XZB
 fashion	ˈfæʃən	thời trang
 beauty	ˈbjuːti	vẻ đẹp
@@ -155,16 +155,16 @@ thick	θɪk	dày
 soft	sɑːft	mềm
 # Chương 3: So sánh (2)
 purple	ˈpərpəl	màu tím
-pants	pænts	quần dài
+diamond	ˈdaɪmənd	kim cương
 shorts	ʃɔːrts	quần đùi
 socks	sɑːks	đôi tất
-jeans	dʒiːnz	quần bò
+leather	ˈleðər	da thuộc
 necklace	ˈnekləs	dây chuyền
 wool	wʊl	len
 cotton	kɒtn	bông, vải bông
 raincoat	ˈreɪnˌkoʊt	áo mưa
 sweater	ˈswetər	áo len
-cloth	klɔːθ	vải
+uniform	ˈjuːnəˌfɔːrm	đồng phục
 sock	sɑːk	tất ngắn
 glove	ɡlʌv	găng tay
 scarf	skɑːrf	khăn quàng
@@ -174,9 +174,9 @@ circle	ˈsɜːrkəl	hình tròn
 square	skwer	hình vuông, quảng trường
 column	ˈkɑːləm	cột
 row	roʊ	hàng, dãy
-index	ˈɪndeks	chỉ số, mục lục
+tight	taɪt	chặt, sít sao
 # Chương 3: So sánh (3)
-peak	piːk	đỉnh cao
+weigh	weɪ	cân
 tall	tɔːl	cao (người)
 broad	brɔːd	rộng rãi
 rank	ræŋk	thứ hạng
@@ -195,7 +195,7 @@ dozen	ˈdʌzən	một tá
 extra	ˈekstrə	thêm, bổ sung
 additional	əˈdɪʃənəl	bổ sung thêm
 double	ˈdʌbəl	nhân đôi
-multiple	ˈmʌltəpəl	nhiều, bội số
+inch	ɪntʃ	inch (2,54 cm)
 plus	plʌs	cộng, thêm vào
 # Chương 3: So sánh (4)
 minimum	ˈmɪnəməm	tối thiểu
@@ -221,14 +221,14 @@ kilogram	ˈkɪləˌɡræm	ki lô gam
 centimeter	ˈsentəˌmiːtər	xăng ti mét
 kilometer	kəˈlɑːmətər	ki lô mét
 # Chương 4: Rủ nhau, trước và sau (1)
-video	ˈvɪdioʊ	đoạn phim
-camera	ˈkæmərə	máy ảnh
-photo	ˈfoʊˌtoʊ	tấm ảnh
+album	ˈælbəm	album nhạc
+poem	ˈpoʊəm	bài thơ
+musician	mjuːˈzɪʃən	nhạc sĩ
 photograph	ˈfoʊtəˌɡræf	bức ảnh
-band	bænd	ban nhạc
-concert	ˈkɑːnsərt	buổi hòa nhạc
+festival	ˈfestəvəl	lễ hội
+celebration	ˌseləˈbreɪʃən	lễ ăn mừng
 theater	ˈθiːətər	nhà hát
-actor	ˈæktər	nam diễn viên
+violin	vaɪəˈlɪn	đàn vĩ cầm
 artist	ˈɑːrtəst	nghệ sĩ
 drama	ˈdrɑːmə	kịch
 studio	ˈstuːdiˌoʊ	phòng thu
@@ -236,30 +236,30 @@ musical	ˈmjuːzɪkəl	thuộc âm nhạc
 pop	pɑːp	nổ bốp, nhạc pop
 scene	siːn	khung cảnh
 fan	fæn	cái quạt, người hâm mộ
-theme	θiːm	chủ đề chính
+painter	ˈpeɪntər	thợ sơn, họa sĩ
 classic	ˈklæsɪk	kinh điển
 exhibition	ˌeksəˈbɪʃən	triển lãm
-exhibit	ɪɡˈzɪbɪt	trưng bày (động từ)
-cast	kæst	dàn diễn viên, ném
+golf	ɡɑːlf	môn gôn
+athlete	ˈæθˌliːt	vận động viên
 audience	ˈɑːdiəns	khán giả
-toy	tɔɪ	đồ chơi
-soccer	ˈsɑːkər	bóng đá
+stadium	ˈsteɪdiəm	sân vận động
+skate	skeɪt	trượt băng
 # Chương 4: Rủ nhau, trước và sau (2)
-basketball	ˈbæskətˌbɔːl	bóng rổ
-baseball	ˈbeɪsˈbɔːl	bóng chày
-guitar	ɡɪˈtɑːr	đàn ghi ta
-piano	piˈænoʊ	đàn piano
-singer	ˈsɪŋər	ca sĩ
+ski	skiː	trượt tuyết
+gallery	ˈɡæləri	phòng trưng bày
+adventure	ædˈventʃər	cuộc phiêu lưu
+entertainment	ˌentərˈteɪnmənt	giải trí
+rose	roʊz	hoa hồng
 balloon	bəˈluːn	bóng bay, khinh khí cầu
 drum	drʌm	cái trống
-hobby	ˈhɑːbi	sở thích
+grass	ɡræs	cỏ
 ball	bɔːl	quả bóng
-football	ˈfʊtˌbɔːl	bóng đá
-tennis	ˈtenəs	quần vợt
-coach	koʊtʃ	huấn luyện viên
+planet	ˈplænət	hành tinh
+valley	ˈvæli	thung lũng
+desert	ˈdezərt	sa mạc
 shoot	ʃuːt	bắn, quay phim
 beat	biːt	đánh bại, nhịp
-kick	kɪk	đá
+shadow	ˈʃæˌdoʊ	cái bóng
 compete	kəmˈpiːt	cạnh tranh
 competitive	kəmˈpetətɪv	cạnh tranh
 victory	ˈvɪktəri	chiến thắng
@@ -271,18 +271,18 @@ bet	bet	đặt cược
 # Chương 4: Rủ nhau, trước và sau (3)
 speed	spiːd	tốc độ
 volleyball	ˈvɑːliˌbɔːl	bóng chuyền
-weather	ˈweðər	thời tiết
-wind	waɪnd	gió
-warm	wɔːrm	ấm
+wet	wet	ướt
+dust	dʌst	bụi
+shine	ʃaɪn	chiếu sáng
 cool	kuːl	mát mẻ
 dry	draɪ	khô
 heat	hiːt	sức nóng
-rain	reɪn	mưa
-snow	snoʊ	tuyết
+flood	flʌd	lũ lụt
+pollution	pəˈluːʃən	ô nhiễm
 storm	stɔːrm	cơn bão
 ice	aɪs	nước đá
-sun	sʌn	mặt trời
-sky	skaɪ	bầu trời
+bell	bel	cái chuông
+invite	ˌɪnˈvaɪt	mời
 climate	ˈklaɪmət	khí hậu
 temperature	ˈtemprətʃər	nhiệt độ
 smoke	smoʊk	khói
@@ -297,29 +297,29 @@ cloudy	ˈklaʊdi	nhiều mây
 sunny	ˈsʌni	có nắng
 rainy	ˈreɪni	có mưa
 autumn	ˈɔːtəm	mùa thu
-umbrella	əmˈbrelə	cái ô
+gather	ˈɡæðər	tập hợp
 fog	fɑːɡ	sương mù
 snowy	ˈsnoʊi	có tuyết
 windy	ˈwɪndi	có gió
 sunshine	ˈsʌnˌʃaɪn	ánh nắng
-river	ˈrɪvər	dòng sông
+host	hoʊst	chủ nhà
 lake	leɪk	hồ
 hill	hɪl	ngọn đồi
-mountain	ˈmaʊntən	ngọn núi
+participate	pɑːrˈtɪsəˌpeɪt	tham dự vào
 forest	ˈfɔːrəst	khu rừng
 island	ˈaɪlənd	hòn đảo
-beach	biːtʃ	bãi biển
+participant	pɑːrˈtɪsəpənt	người tham gia
 coast	koʊst	bờ biển
 stone	stoʊn	hòn đá
 earth	ɜːrθ	trái đất
 farm	fɑːrm	trang trại
-farmer	ˈfɑːrmər	nông dân
-flower	ˈflaʊər	bông hoa
+volunteer	ˌvɑːlənˈtɪr	tình nguyện viên
+surface	ˈsɜːrfəs	bề mặt
 root	ruːt	rễ cây
 # Chương 4: Rủ nhau, trước và sau (5)
 seed	siːd	hạt giống
-bird	bɜːrd	con chim
-horse	hɔːrs	con ngựa
+atmosphere	ˈætməsˌfɪr	bầu không khí
+cheer	tʃɪr	cổ vũ
 cat	kæt	con mèo
 mouse	maʊs	con chuột
 wild	waɪld	hoang dã
@@ -334,27 +334,27 @@ rabbit	ˈræbɪt	con thỏ
 snake	sneɪk	con rắn
 elephant	ˈeləfənt	con voi
 sheep	ʃiːp	con cừu
-moon	muːn	mặt trăng
+relax	rɪˈlæks	thư giãn
 zoo	zuː	sở thú
 whale	weɪl	cá voi
 mosquito	məˈskiːtoʊ	con muỗi
 pet	pet	thú cưng
 countryside	ˈkʌntriˌsaɪd	vùng quê
 # Chương 5: Vì mục đích gì (1)
-gift	ɡɪft	món quà
+pen	pen	bút mực
 collect	kəˈlekt	thu thập
 sample	ˈsæmpəl	mẫu thử
 cash	kæʃ	tiền mặt
 exchange	ɪksˈtʃeɪndʒ	trao đổi
 discount	dɪˈskaʊnt	giảm giá
 brand	brænd	thương hiệu
-pack	pæk	đóng gói
-package	ˈpækədʒ	bưu kiện
-delivery	dɪˈlɪvəri	việc giao hàng
+grammar	ˈɡræmər	ngữ pháp
+paragraph	ˈpærəˌɡræf	đoạn văn
+essay	eˈseɪ	bài luận
 advertise	ˈædvərˌtaɪz	quảng cáo (động từ)
 advertisement	ædˈvɜːrtəzmənt	quảng cáo
 ad	æd	mẩu quảng cáo
-deliver	dɪˈlɪvər	giao hàng
+verb	vɜːrb	động từ
 selection	səˈlekʃən	sự tuyển chọn
 select	səˈlekt	chọn lọc, chọn
 sheet	ʃiːt	tờ, tấm
@@ -363,26 +363,26 @@ payment	ˈpeɪmənt	khoản thanh toán
 fee	fiː	học phí, lệ phí
 rent	rent	tiền thuê
 salary	ˈsæləri	lương
-wage	weɪdʒ	tiền công
+noun	naʊn	danh từ
 # Chương 5: Vì mục đích gì (2)
 borrow	ˈbɑːˌroʊ	vay
 debt	det	món nợ
-loan	loʊn	khoản vay
+bookstore	ˈbʊkˌstɔːr	hiệu sách
 budget	ˈbʌdʒɪt	ngân sách
 expense	ɪkˈspens	khoản chi
 insurance	ˌɪnˈʃʊrəns	bảo hiểm
 afford	əˈfɔːrd	có đủ khả năng chi trả
 asset	ˈæˌset	tài sản
-estate	ɪˈsteɪt	bất động sản		f65L
+coin	kɔɪn	đồng xu
 invest	ˌɪnˈvest	đầu tư
-investor	ˌɪnˈvestər	nhà đầu tư
+lend	lend	cho mượn
 finance	fəˈnæns	tài chính
 reward	rɪˈwɔːrd	phần thưởng
 reserve	rɪˈzɜːrv	đặt trước
 net	net	lưới
-lesson	ˈlesən	bài học
-library	ˈlaɪbreˌriː	thư viện
-grade	ɡreɪd	điểm số, lớp
+worth	wɜːrθ	đáng giá		rYPP
+tax	tæks	thuế
+charge	tʃɑːrdʒ	tính phí, phí		ZUF2
 graduate	ˈɡrædʒəwət	tốt nghiệp
 principal	ˈprɪnsəpəl	chính, hiệu trưởng
 professor	prəˈfesər	giáo sư
@@ -391,31 +391,31 @@ educational	ˌedʒəˈkeɪʃənəl	thuộc giáo dục
 educate	ˈedʒəˌkeɪt	giáo dục, dạy dỗ
 # Chương 5: Vì mục đích gì (3)
 instruction	ˌɪnˈstrʌkʃən	lời chỉ dẫn
-master	ˈmæstər	bậc thầy, thông thạo
+stock	stɑːk	cổ phiếu, hàng tồn
 mathematics	ˌmæθəˈmætɪks	toán học
 examination	ɪɡˌzæməˈneɪʃən	kỳ thi, sự kiểm tra		19Ab
-spell	spel	đánh vần
+income	ˈɪnˌkʌm	thu nhập
 phrase	freɪz	cụm từ
-sentence	ˈsentəns	câu
-topic	ˈtɑːpɪk	đề tài
+property	ˈprɑːpərti	bất động sản
+economic	ˌekəˈnɑːmɪk	thuộc về kinh tế
 title	ˈtaɪtəl	tiêu đề
 outline	ˈaʊtˌlaɪn	dàn ý
-homework	ˈhoʊmˌwɜːrk	bài tập về nhà
+fund	fʌnd	quỹ
 exam	ɪɡˈzæm	kỳ thi
-dictionary	ˈdɪkʃəˌneri	từ điển
+financial	fəˈnænʃəl	thuộc tài chính
 geography	dʒiˈɑːɡrəfi	địa lý
 biology	baɪˈɑːlədʒi	sinh học
 textbook	ˈtekstˌbʊk	sách giáo khoa
 semester	səˈmestər	học kỳ
-classroom	ˈklɑːsruːm	lớp học
-classmate	ˈklæˌsmeɪt	bạn cùng lớp
+supply	səˈplaɪ	cung ứng
+economy	ɪˈkɑːnəmi	nền kinh tế
 beginner	bɪˈɡɪnər	người mới bắt đầu
-primary	ˈpraɪˌmeri	chính, hàng đầu
+benefit	ˈbenəfɪt	lợi ích
 survey	sərˈveɪ	cuộc khảo sát
 expert	ˈekspərt	chuyên gia
-discipline	ˈdɪsəplən	kỷ luật
+profit	ˈprɑːfət	lợi nhuận
 # Chương 6: Bắt buộc và khả năng (1)
-sick	sɪk	ốm
+chest	tʃest	ngực
 ill	ɪl	đau ốm
 hurt	hɜːrt	làm đau
 pain	peɪn	cơn đau
@@ -425,14 +425,14 @@ leg	leɡ	chân
 finger	ˈfɪŋɡər	ngón tay
 shoulder	ˈʃoʊldər	vai
 neck	nek	cổ
-ear	iːr	tai
-mouth	maʊθ	miệng
+lip	lɪp	môi
+cheek	tʃiːk	má
 brain	breɪn	bộ não
 bone	boʊn	xương
 breath	breθ	hơi thở
 tear	ter	xé, nước mắt		WoDD
-nurse	nɜːrs	y tá
-medicine	ˈmedəsən	thuốc
+pill	pɪl	viên thuốc
+bite	baɪt	cắn
 medical	ˈmedəkəl	thuộc y tế
 healthy	ˈhelθi	khỏe mạnh
 illness	ˈɪlnəs	bệnh tật
@@ -443,17 +443,17 @@ alive	əˈlaɪv	còn sống
 safe	seɪf	an toàn
 knee	niː	đầu gối
 stomach	ˈstʌmək	dạ dày
-tooth	tuːθ	răng
-nose	noʊz	mũi
+disease	dɪˈziːz	căn bệnh
+treatment	ˈtriːtmənt	sự điều trị
 dentist	ˈdentəst	nha sĩ
 pharmacy	ˈfɑːrməsi	hiệu thuốc
 toe	toʊ	ngón chân
 elbow	ˈelˌboʊ	khuỷu tay
 thumb	θʌm	ngón tay cái
-headache	ˈheˌdeɪk	đau đầu
+suffer	ˈsʌfər	chịu khổ
 sleepy	ˈsliːpi	buồn ngủ
 asleep	əˈsliːp	đang ngủ
-writer	ˈraɪtər	nhà văn
+damage	ˈdæmədʒ	thiệt hại
 novel	ˈnɑːvəl	tiểu thuyết
 chapter	ˈtʃæptər	chương sách
 text	tekst	văn bản
@@ -461,10 +461,10 @@ reader	ˈriːdər	độc giả
 print	prɪnt	in
 literature	ˈlɪtərətʃər	văn học
 editor	ˈedətər	biên tập viên
-reporter	rɪˈpɔːrtər	phóng viên
+risk	rɪsk	rủi ro
 # Chương 6: Bắt buộc và khả năng (3)
 journalist	ˈdʒɜːrnələst	nhà báo
-quote	kwoʊt	lời trích dẫn
+cell	sel	tế bào
 brief	briːf	ngắn gọn
 introduction	ˌɪntrəˈdʌkʃən	sự giới thiệu
 description	dɪˈskrɪpʃən	bản mô tả
@@ -475,26 +475,26 @@ diary	ˈdaɪəri	nhật ký
 poster	ˈpoʊstər	áp phích
 cancer	ˈkænsər	ung thư
 mental	ˈmentəl	thuộc tinh thần
-sexual	ˈsekʃuːəl	thuộc giới tính
+limit	ˈlɪmət	giới hạn
 physical	ˈfɪzɪkəl	thuộc thể chất, vật lý
 stress	stres	căng thẳng
 accident	ˈæksədənt	tai nạn
 severe	səˈvɪr	nghiêm trọng
-relief	rɪˈliːf	sự nhẹ nhõm, cứu trợ
+measure	ˈmeʒər	đo, biện pháp		jlA7
 gene	dʒiːn	gen
 breast	brest	ngực
-procedure	prəˈsiːdʒər	thủ tục
+investment	ˌɪnˈvestmənt	khoản đầu tư
 recover	rɪˈkʌvər	bình phục
 lean	liːn	dựa vào
 breathe	briːð	hít thở
 # Chương 7: Trải nghiệm (1)
-ride	raɪd	cưỡi, đi xe
-driver	ˈdraɪvər	tài xế
-taxi	ˈtæksi	xe taxi
-bike	baɪk	xe đạp
-boat	boʊt	thuyền
-ship	ʃɪp	tàu thủy
-plane	pleɪn	máy bay
+tower	ˈtaʊər	tòa tháp
+castle	ˈkæsəl	lâu đài
+gate	ɡeɪt	cổng
+entrance	ˈentrəns	lối vào
+beside	bɪˈsaɪd	bên cạnh
+foreigner	ˈfɒrənə(r)	người nước ngoài
+overseas	ˈoʊvərˈsiːz	ở nước ngoài
 flight	flaɪt	chuyến bay
 traffic	ˈtræfɪk	giao thông
 wheel	wiːl	bánh xe
@@ -502,14 +502,14 @@ tire	ˈtaɪər	lốp xe, làm mệt
 vehicle	ˈviːhɪkəl	phương tiện
 passenger	ˈpæsəndʒər	hành khách
 crash	kræʃ	đâm sầm, tai nạn		hgNa
-jump	dʒʌmp	nhảy
-climb	klaɪm	leo trèo
+seaside	ˈsiːˌsaɪd	bờ biển
+region	ˈriːdʒən	vùng miền
 escape	ɪˈskeɪp	thoát khỏi
 rush	rʌʃ	lao đi
 path	pæθ	lối đi
-bridge	brɪdʒ	cây cầu
+access	ˈækˌses	quyền truy cập
 subway	ˈsʌbˌweɪ	tàu điện ngầm
-truck	trʌk	xe tải
+central	ˈsentrəl	trung tâm
 bicycle	ˈbaɪsɪkəl	xe đạp
 # Chương 7: Trải nghiệm (2)
 motorcycle	ˈmoʊtərˌsaɪkəl	xe mô tô
@@ -523,24 +523,24 @@ tour	tʊr	chuyến tham quan
 tourist	ˈtʊrəst	khách du lịch
 journey	ˈdʒɜːrni	hành trình
 visitor	ˈvɪzɪtər	khách tham quan
-ticket	ˈtɪkət	vé
+mile	maɪl	dặm
 guide	ɡaɪd	hướng dẫn viên
-map	mæp	bản đồ
+former	ˈfɔːrmər	trước đây, cựu
 abroad	əˈbrɔːd	ở nước ngoài
-camp	kæmp	trại
-swim	swɪm	bơi
+extend	ɪkˈstend	kéo dài, gia hạn		Oqw4
+delivery	dɪˈlɪvəri	việc giao hàng
 luggage	ˈlʌɡədʒ	hành lý		PM9-
-accommodation	əˌkɑːməˈdeɪʃən	chỗ ở
+deliver	dɪˈlɪvər	giao hàng
 pilot	ˈpaɪlət	phi công
-aircraft	ˈerˌkræft	máy bay
+package	ˈpækədʒ	bưu kiện
 launch	lɔːntʃ	ra mắt
 wake	weɪk	tỉnh giấc
 # Chương 7: Trải nghiệm (3)
-tonight	təˈnaɪt	tối nay
+pack	pæk	đóng gói
 twice	twaɪs	hai lần
 famous	ˈfeɪməs	nổi tiếng
 museum	mjuːˈziːəm	bảo tàng
-vacation	veɪˈkeɪʃən	kỳ nghỉ phép
+via	ˈvaɪə	thông qua, qua đường
 left	left	bên trái
 north	nɔːrθ	phía bắc
 south	saʊθ	phía nam
@@ -566,8 +566,8 @@ neighborhood	ˈneɪbərˌhʊd	khu phố
 district	ˈdɪstrɪkt	quận, huyện
 county	ˈkaʊnti	hạt, quận
 regional	ˈriːdʒənəl	thuộc khu vực
-urban	ˈɜːrbən	thuộc thành thị
-rural	ˈrʊrəl	thuộc nông thôn
+onto	ˈɑːntuː	lên trên
+till	tɪl	cho đến
 northern	ˈnɔːrðərn	phía bắc
 southern	ˈsʌðərn	phía nam
 border	ˈbɔːrdər	biên giới
@@ -577,7 +577,7 @@ citizen	ˈsɪtəzən	công dân
 passage	ˈpæsədʒ	đoạn trích, lối đi
 tip	tɪp	tiền boa, mẹo
 narrow	ˈneroʊ	hẹp
-supermarket	ˈsuːpərˌmɑːrkɪt	siêu thị
+apart	əˈpɑːrt	tách ra
 bakery	ˈbeɪkəri	tiệm bánh mì
 cinema	ˈsɪnəmə	rạp chiếu phim
 mall	mɔːl	trung tâm mua sắm
@@ -588,15 +588,15 @@ sex	seks	giới tính
 guard	ɡɑːrd	lính gác
 affair	əˈfer	vụ việc, công việc
 bore	bɔːr	làm buồn chán
-wedding	ˈwedɪŋ	đám cưới
-nephew	ˈnefjuː	cháu trai (của chú, cô)
-niece	niːs	cháu gái (của chú, cô)
-grandson	ˈɡrændˌsən	cháu trai (của ông bà)
-granddaughter	ˈɡrænˌdɔːtər	cháu gái (của ông bà)
+term	tɜːrm	kỳ hạn, thuật ngữ		OARk
+series	ˈsɪriz	loạt
+loss	lɔːs	mất mát
+individual	ˌɪndəˈvɪdʒəwəl	cá nhân
+standard	ˈstændərd	tiêu chuẩn
 annual	ˈænjuːəl	hằng năm
-prior	ˈpraɪər	trước, ưu tiên
+factor	ˈfæktər	nhân tố
 cycle	ˈsaɪkəl	chu kỳ
-decade	deˈkeɪd	thập kỷ
+pause	pɔːz	tạm dừng
 midnight	ˈmɪdˌnaɪt	nửa đêm
 noon	nuːn	buổi trưa
 crowd	kraʊd	đám đông
@@ -615,16 +615,16 @@ historical	hɪˈstɔːrɪkəl	thuộc lịch sử
 existence	eɡˈzɪstəns	sự tồn tại
 tradition	trəˈdɪʃən	truyền thống
 folk	foʊk	dân gian
-revolution	ˌrevəˈluːʃən	cách mạng
+press	pres	báo chí, nhấn
 minority	maɪˈnɔːrəti	thiểu số
-household	ˈhaʊsˌhoʊld	hộ gia đình
-occasion	əˈkeɪʒən	dịp
-convention	kənˈvenʃən	hội nghị, quy ước
-institution	ˌɪnstɪˈtuːʃən	tổ chức, thể chế
+immediately	ˌɪˈmiːˌdiːətli	ngay lập tức
+medium	ˈmiːdiəm	trung bình
+resource	ˈriːsɔːrs	tài nguyên
+amount	əˈmaʊnt	lượng
 # Chương 9: Nếu thì (1)
 suggestion	səˈdʒestʃən	lời gợi ý
 recommend	ˌrekəˈmend	khuyên dùng
-recommendation	ˌrekəmənˈdeɪʃən	lời đề xuất
+whether	ˈweðər	liệu, có hay không
 alternative	ɔːlˈtɜːrnətɪv	lựa chọn thay thế
 objective	əbˈdʒektɪv	mục tiêu cụ thể
 intend	ˌɪnˈtend	dự định
@@ -651,9 +651,9 @@ judgment	ˈdʒʌdʒmənt	sự phán xét
 consideration	kənˌsɪdərˈeɪʃən	sự cân nhắc
 notion	ˈnoʊʃən	quan niệm
 impression	ˌɪmˈpreʃən	ấn tượng
-perspective	pərˈspektɪv	góc nhìn
+despite	dɪˈspaɪt	bất chấp
 vision	ˈvɪʒən	tầm nhìn
-assumption	əˈsʌmpʃən	giả định
+thus	ðʌs	do đó
 convince	kənˈvɪns	thuyết phục
 admit	ədˈmɪt	thừa nhận
 absolutely	ˌæbsəˈluːtli	hoàn toàn, tuyệt đối
@@ -678,19 +678,19 @@ extremely	ekˈstriːmli	cực kỳ
 hardly	ˈhɑːrdli	hầu như không
 possibly	ˈpɑːsəbli	có thể là, khả dĩ
 unless	ənˈles	trừ khi
-whereas	weˈræz	trong khi, trái lại
+nor	nɔːr	cũng không
 nevertheless	ˌnevərðəˈles	tuy nhiên, dù vậy
 furthermore	ˈfɜːrðərˌmɔːr	hơn nữa, vả lại
 moreover	mɔːˈroʊvər	hơn nữa
 besides	bɪˈsaɪdz	ngoài ra
 meanwhile	ˈmiːnˌwaɪl	trong khi đó
-via	ˈvaɪə	thông qua, qua đường
-onto	ˈɑːntuː	lên trên
-till	tɪl	cho đến
+option	ˈɑːpʃən	lựa chọn
+throughout	θruːˈaʊt	xuyên suốt
+tend	tend	có xu hướng
 unlike	ənˈlaɪk	không giống như
-apart	əˈpɑːrt	tách ra
+require	ˌriːˈkwaɪər	yêu cầu
 forth	fɔːrθ	tiến ra, về phía trước
-aside	əˈsaɪd	sang một bên
+gain	ɡeɪn	đạt được, thu được		jAl0
 neither	ˈniːðər	không cái nào trong hai
 nobody	ˈnoʊˌbɑːˌdiː	không ai cả
 anybody	ˈenibədi	bất kỳ người nào
@@ -711,45 +711,45 @@ speaker	ˈspiːkər	người nói, loa
 shout	ʃaʊt	quát to
 secret	ˈsiːkrət	bí mật
 tone	toʊn	giọng điệu
-reaction	riˈækʃən	phản ứng
+smart	smɑːrt	thông minh
 complain	kəmˈpleɪn	phàn nàn
 complaint	kəmˈpleɪnt	lời phàn nàn
 excuse	ɪkˈskjuːs	lời bào chữa
 communicate	kəˈmjuːnəˌkeɪt	giao tiếp
 emphasize	ˈemfəˌsaɪz	nhấn mạnh
-illustrate	ˈɪləˌstreɪt	minh họa
-glad	ɡlæd	vui mừng
-sad	sæd	buồn
-afraid	əˈfreɪd	sợ
-angry	ˈæŋɡri	tức giận
-funny	ˈfʌni	buồn cười
+strict	strɪkt	nghiêm khắc
+crazy	ˈkreɪzi	điên rồ
+silly	ˈsɪli	ngớ ngẩn
+gentle	ˈdʒentəl	dịu dàng
+nervous	ˈnɜːrvəs	lo lắng, hồi hộp
+upset	əpˈset	làm buồn bực
 # Chương 10: Lựa chọn (2)
 wonderful	ˈwʌndərfəl	kỳ diệu
 excite	ɪkˈsaɪt	làm phấn khích
-cry	kraɪ	khóc
+joy	dʒɔɪ	niềm hân hoan
 kiss	kɪs	hôn
 hate	heɪt	ghét
 bother	ˈbɑːðər	làm phiền
-relax	rɪˈlæks	thư giãn
-lucky	ˈlʌki	gặp may
+confident	ˈkɑːnfədənt	tự tin
+romantic	roʊˈmæntɪk	lãng mạn
 luck	lʌk	vận may
 proud	praʊd	tự hào
-amaze	əˈmeɪz	làm kinh ngạc
+sir	sɜːr	ngài
 terrible	ˈterəbəl	tồi tệ
-strange	streɪndʒ	kỳ lạ
+hurry	ˈhɜːri	vội vàng
 shock	ʃɑːk	cú sốc
 grateful	ˈɡreɪtfəl	biết ơn
 calm	kɑːm	bình tĩnh
 emotion	ɪˈmoʊʃən	cảm xúc
 emotional	ɪˈmoʊʃənəl	thuộc cảm xúc
-tired	taɪərd	mệt
+happiness	ˈhæpinəs	hạnh phúc
 bored	bɔːrd	chán, buồn chán
 lonely	ˈloʊnli	cô đơn
-lazy	ˈleɪzi	lười biếng
+friendship	ˈfrendʃɪp	tình bạn
 thirsty	ˈθɜːrsti	khát
 uncomfortable	ənˈkʌmfərtəbəl	không thoải mái
 unhappy	ənˈhæpi	không vui
-cheer	tʃɪr	cổ vũ
+scream	skriːm	la hét
 # Chương 10: Lựa chọn (3)
 excellent	ˈeksələnt	xuất sắc
 perfect	pərˈfekt	hoàn hảo
@@ -765,7 +765,7 @@ ideal	aɪˈdiːl	lý tưởng
 reasonable	ˈriːzənəbəl	hợp lý
 essential	eˈsenʃəl	thiết yếu
 critical	ˈkrɪtɪkəl	quan trọng, mang tính phê bình		yMjR
-crucial	ˈkruːʃəl	then chốt
+admire	ædˈmaɪr	ngưỡng mộ
 valuable	ˈvæljəbəl	có giá trị
 effective	ɪˈfektɪv	hiệu quả
 efficient	ɪˈfɪʃənt	hiệu suất cao
@@ -778,20 +778,20 @@ clever	ˈklevə(r)	thông minh
 noisy	ˈnɔɪzi	ầm ĩ
 unfair	ˌʌnˈfeə(r)	không công bằng
 # Chương 11: Người mà, vật mà (1)
-corporate	ˈkɔːrpərət	thuộc công ty
-corporation	ˌkɔːrpərˈeɪʃən	tập đoàn
-executive	ɪɡˈzekjətɪv	giám đốc điều hành
+career	kərˈɪr	sự nghiệp
+industry	ˈɪndəstri	ngành công nghiệp
+department	dɪˈpɑːrtmənt	phòng ban
 administration	ædˌmɪnɪˈstreɪʃən	sự quản trị, hành chính
-division	dɪˈvɪʒən	sự phân chia
+firm	fɜːrm	hãng
 branch	bræntʃ	cành cây, chi nhánh
-sector	ˈsektər	khu vực kinh tế
-manufacturer	ˌmænjəˈfæktʃərər	nhà sản xuất
-manufacture	ˌmænjəˈfæktʃər	chế tạo
+management	ˈmænədʒmənt	sự quản lý, ban quản lý		hJi8
+contract	ˈkɑːnˌtrækt	hợp đồng
+facility	fəˈsɪlɪti	cơ sở vật chất
 producer	prəˈduːsər	nhà sản xuất		ITuM
-owner	ˈoʊnər	chủ sở hữu
+employee	emˈplɔɪi	nhân viên
 chairman	ˈtʃermən	chủ tịch
 representative	ˌreprəˈzentətɪv	người đại diện, tiêu biểu
-factory	ˈfæktəri	nhà máy
+associate	əˈsoʊsiət	cộng sự, liên kết		ZRQG
 license	ˈlaɪsəns	giấy phép
 appointment	əˈpɔɪntmənt	lịch hẹn
 appoint	əˈpɔɪnt	bổ nhiệm
@@ -805,8 +805,8 @@ online	ˈɔːnˌlaɪn	trực tuyến
 mobile	ˈmoʊbəl	di động
 code	koʊd	mã
 disk	dɪsk	đĩa
-chip	tʃɪp	con chip, mảnh vỡ
-output	ˈaʊtˌpʊt	đầu ra
+network	ˈneˌtwɜːrk	mạng lưới
+data	ˈdeɪtə	dữ liệu
 device	dɪˈvaɪs	thiết bị nhỏ
 signal	ˈsɪɡnəl	tín hiệu
 channel	ˈtʃænəl	kênh
@@ -818,7 +818,7 @@ radio	ˈreɪdiˌoʊ	đài radio
 user	ˈjuːzər	người dùng
 transfer	trænsˈfɜːr	chuyển, sự chuyển giao		YjwT
 repair	rɪˈper	sửa chữa		OoVS
-internet	ˈɪntərˌnet	mạng internet
+application	ˌæpləˈkeɪʃən	đơn xin, ứng dụng
 website	ˈwebˌsaɪt	trang web
 laptop	ˈlæpˌtɑːp	máy tính xách tay
 keyboard	ˈkiːˌbɔːrd	bàn phím
@@ -826,24 +826,24 @@ printer	ˈprɪntər	máy in
 # Chương 11: Người mà, vật mà (3)
 smartphone	ˈsmɑːrtˌfoʊn	điện thoại thông minh
 elevator	ˈeləˌveɪtər	thang máy
-scientist	ˈsaɪəntɪst	nhà khoa học
+organization	ˌɔːrɡənəˈzeɪʃən	tổ chức
 scientific	ˌsaɪənˈtɪfɪk	thuộc khoa học
 experiment	ɪkˈsperəmənt	thí nghiệm
 researcher	ˈriːsərtʃər	nhà nghiên cứu
 gas	ɡæs	khí đốt, xăng
 fuel	ˈfjuːəl	nhiên liệu
 engine	ˈendʒən	động cơ
-engineer	ˈendʒəˈnɪr	kỹ sư
+operation	ˌɑːpərˈeɪʃən	hoạt động, ca phẫu thuật		_-4y
 nuclear	ˈnuːkliər	hạt nhân
 chemical	ˈkeməkəl	hóa chất
-component	kəmˈpoʊnənt	bộ phận, thành phần
+version	ˈvɜːrʒən	phiên bản
 element	ˈeləmənt	yếu tố
-mechanism	ˈmekəˌnɪzəm	cơ chế
-core	kɔːr	cốt lõi
-motion	ˈmoʊʃən	chuyển động
+document	ˈdɑːkjəment	tài liệu
+pound	paʊnd	bảng Anh
+dislike	dɪˈslaɪk	không thích
 instrument	ˈɪnstrəmənt	nhạc cụ, dụng cụ
-surface	ˈsɜːrfəs	bề mặt
-atmosphere	ˈætməsˌfɪr	bầu không khí
+pretend	priˈtend	giả vờ
+magic	ˈmædʒɪk	phép thuật
 waste	weɪst	chất thải
 combine	ˈkɑːmbaɪn	kết hợp
 # Chương 11: Người mà, vật mà (4)
@@ -857,14 +857,14 @@ switch	swɪtʃ	công tắc, chuyển đổi
 lock	lɑːk	khóa, ổ khóa		fxQo
 shut	ʃʌt	đóng lại		oZHv
 tie	taɪ	buộc, cà vạt		RzIH
-bind	baɪnd	trói buộc
+trick	trɪk	mánh khóe
 attach	əˈtætʃ	đính kèm
 stick	stɪk	dán, cây gậy		LELl
 slip	slɪp	trượt, mẩu giấy		euFI
 knock	nɑːk	gõ cửa
 slide	slaɪd	trượt
 split	splɪt	chia tách
-swing	swɪŋ	đung đưa, xích đu		UAad
+treat	triːt	đối xử
 stretch	stretʃ	duỗi ra
 install	ˌɪnˈstɔːl	lắp đặt
 block	blɑːk	khối, chặn
@@ -881,15 +881,15 @@ shift	ʃɪft	ca làm việc, chuyển dịch		ym0y
 decline	dɪˈklaɪn	suy giảm, từ chối		dtME
 slow	sloʊ	chậm
 generate	ˈdʒenərˌeɪt	sản sinh
-creation	kriˈeɪʃən	sự sáng tạo
+process	ˈprɑːˌses	quá trình
 active	ˈæktɪv	năng động, hoạt động
 initial	ˌɪˈnɪʃəl	ban đầu
-initiative	ˌɪˈnɪʃətɪv	sáng kiến
+growth	ɡroʊθ	tăng trưởng
 delay	dɪˈleɪ	trì hoãn, làm chậm trễ		DlZZ
-constant	ˈkɑːnstənt	liên tục, không đổi
+development	dɪˈveləpmənt	sự phát triển
 global	ˈɡloʊbəl	toàn cầu
 content	ˈkɑːntent	nội dung
-phase	feɪz	giai đoạn
+current	ˈkɜːrənt	hiện tại		U3lr
 commercial	kəˈmɜːrʃəl	thương mại, quảng cáo trên tivi		O2yl
 noise	nɔɪz	tiếng ồn
 technical	ˈteknɪkəl	thuộc kỹ thuật
@@ -910,14 +910,14 @@ retain	rɪˈteɪn	giữ được
 preserve	prəˈzɜːrv	giữ gìn
 differ	ˈdɪfər	khác với
 arise	ərˈaɪz	nảy sinh
-implement	ˈɪmpləmənt	triển khai
-enhance	enˈhæns	nâng tầm
+approach	əˈproʊtʃ	cách tiếp cận
+reduce	rəˈduːs	giảm bớt
 emerge	ɪˈmɜːrdʒ	nổi lên
 disappear	ˌdɪsəˈpɪr	biến mất
 concentration	ˌkɑːnsənˈtreɪʃən	sự tập trung
 construct	kənˈstrʌkt	kiến thiết
 concentrate	ˈkɑːnsənˌtreɪt	tập trung
-integrate	ˈɪntəˌɡreɪt	tích hợp, hòa nhập		6VFW
+affect	əˈfekt	ảnh hưởng đến
 complicate	ˈkɑːmpləˌkeɪt	làm phức tạp
 # Chương 13: Lịch sự nơi công sở (1)
 boss	bɑːs	sếp
@@ -933,30 +933,30 @@ labor	ˈleɪbər	lao động
 duty	ˈduːti	nhiệm vụ
 schedule	ˈskedʒʊl	lịch trình, lên lịch		qWD_
 session	ˈseʃən	phiên, buổi
-copy	ˈkɑːpi	sao chép
-mail	meɪl	thư từ
-email	iˈmeɪl	thư điện tử
-telephone	ˈteləˌfoʊn	điện thoại
+agreement	əˈɡriːmənt	thỏa thuận
+attend	əˈtend	tham dự
+proposal	prəˈpoʊzəl	đề án
+responsibility	riˌspɑːnsəˈbɪləti	trách nhiệm
 reply	rɪˈplaɪ	trả lời
 request	rɪˈkwest	yêu cầu
 respond	rɪˈspɑːnd	phản hồi
-partner	ˈpɑːrtnər	đối tác
+conference	ˈkɑːnfərəns	hội nghị
 # Chương 13: Lịch sự nơi công sở (2)
 joint	dʒɔɪnt	chung, khớp nối
-participate	pɑːrˈtɪsəˌpeɪt	tham dự vào
-participant	pɑːrˈtɪsəpənt	người tham gia
+respect	rɪˈspekt	sự tôn trọng
+link	lɪŋk	đường liên kết
 contribute	kənˈtrɪbjuːt	đóng góp
 contribution	ˌkɑːntrəˈbjuːʃən	sự đóng góp
-volunteer	ˌvɑːlənˈtɪr	tình nguyện viên
+relation	riˈleɪʃən	mối liên hệ, quan hệ
 aid	eɪd	viện trợ
 favor	ˈfeɪvər	ủng hộ, ân huệ
 trust	trʌst	lòng tin
 responsible	riˈspɑːnsəbəl	có trách nhiệm
 deserve	dɪˈzɜːrv	xứng đáng
 appreciate	əˈpriːʃiˌeɪt	trân trọng
-invite	ˌɪnˈvaɪt	mời
-gather	ˈɡæðər	tập hợp
-host	hoʊst	chủ nhà
+demand	dɪˈmænd	đòi hỏi
+advance	ədˈvæns	tiến lên
+reference	ˈrefərəns	tài liệu tham khảo
 union	ˈjuːnjən	liên minh
 mission	ˈmɪʃən	sứ mệnh
 grant	ɡrænt	cấp, khoản trợ cấp		FlLW
@@ -976,7 +976,7 @@ refuse	rəˈfjuːz	từ chối
 belong	bɪˈlɔːŋ	thuộc về
 engage	enˈɡeɪdʒ	thu hút tham gia
 commit	kəˈmɪt	cam kết
-resolution	ˌrezəˈluːʃən	nghị quyết
+comment	ˈkɑːment	bình luận
 adopt	əˈdɑːpt	nhận nuôi, áp dụng
 pursue	pərˈsuː	theo đuổi
 guarantee	ˌɡerənˈtiː	đảm bảo
@@ -989,34 +989,34 @@ commitment	kəˈmɪtmənt	sự cam kết
 attract	əˈtrækt	thu hút
 qualify	ˈkwɑːləˌfaɪ	đủ tư cách
 divide	dɪˈvaɪd	chia ra
-cope	koʊp	đương đầu
-elect	ɪˈlekt	bầu chọn
+protect	prəˈtekt	bảo vệ
+relationship	riˈleɪʃənˌʃɪp	mối quan hệ
 expose	ɪkˈspoʊz	phơi bày
 oppose	əˈpoʊz	chống đối
-provision	prəˈvɪʒən	điều khoản, sự cung cấp
-impose	ˌɪmˈpoʊz	áp đặt
+involve	ˌɪnˈvɑːlv	liên quan đến
+contain	kənˈteɪn	chứa đựng
 satisfy	ˈsætəsˌfaɪ	làm thỏa mãn
 demonstrate	ˈdemənˌstreɪt	chứng minh, trình bày
-threaten	ˈθretən	đe dọa
-wed	wed	cưới
+balance	ˈbæləns	cân bằng
+unclear	ənˈklɪr	không rõ ràng
 negotiation	nɪˌɡoʊʃiˈeɪʃən	sự đàm phán
 purchase	ˈpɜːrtʃəs	mua, món hàng mua		5_vh
-revenue	ˈrevəˌnuː	doanh thu
+occur	əˈkɜːr	diễn ra
 steal	stiːl	ăn cắp
 consumer	kənˈsuːmər	người tiêu dùng
-export	ˈekspɔːrt	xuất khẩu
-import	ˌɪmˈpɔːrt	nhập khẩu
+maintain	meɪnˈteɪn	duy trì
+movement	ˈmuːvmənt	chuyển động
 acquire	əˈkwaɪər	có được, mua lại		P7ZY
 distribute	dɪˈstrɪbjuːt	phân phối
 # Chương 14: Ý kiến của bạn (1)
-faith	feɪθ	đức tin
+theory	ˈθɪri	lý thuyết
 fault	fɔːlt	lỗi, khuyết điểm		rWym
-draft	dræft	bản nháp, phác thảo		Io56
+basis	ˈbeɪsəs	cơ sở
 appeal	əˈpiːl	kêu gọi, sức hấp dẫn		rG1h
-plot	plɑːt	cốt truyện
+prove	pruːv	chứng minh
 talent	ˈtælənt	tài năng
 sight	saɪt	thị giác, cảnh đẹp
-scheme	skiːm	kế hoạch, đề án
+assume	əˈsuːm	giả định
 latter	ˈlætər	cái sau
 moral	ˈmɔːrəl	thuộc đạo đức
 impossible	ˌɪmˈpɑːsəbəl	không thể
@@ -1026,37 +1026,37 @@ ought	ɔːt	nên, phải
 poll	poʊl	cuộc thăm dò
 rely	rɪˈlaɪ	trông cậy
 appropriate	əˈproʊpriət	phù hợp
-outcome	ˈaʊtˌkʌm	kết cục
+suppose	səˈpoʊz	cho là, giả sử
 intelligence	ˌɪnˈtelədʒəns	trí thông minh, tình báo
 technique	tekˈniːk	kỹ thuật
 explore	ɪkˈsplɔːr	thám hiểm
 comparison	kəmˈperəsən	sự so sánh
-assessment	əˈsesmənt	sự đánh giá
+conclusion	kənˈkluːʒən	kết luận
 # Chương 14: Ý kiến của bạn (2)
-exception	ɪkˈsepʃən	ngoại lệ
+decision	dɪˈsɪʒən	quyết định (danh từ)
 principle	ˈprɪnsəpəl	nguyên tắc
 examine	ɪɡˈzæmɪn	kiểm tra kỹ
-assess	əˈses	đánh giá
-criteria	kraɪˈtɪriə	tiêu chí
+regard	rɪˈɡɑːrd	coi như
+recognize	ˈrekəɡˌnaɪz	nhận biết
 insist	ˌɪnˈsɪst	khăng khăng
 reject	rɪˈdʒekt	khước từ
-prospect	ˈprɑːspekt	triển vọng
+relate	rɪˈleɪt	liên hệ đến
 observe	əbˈzɜːrv	quan sát
-fundamental	ˌfʌndəˈmentəl	nền tảng, căn bản
+possibility	ˌpɑːsəˈbɪləˌtiː	khả năng xảy ra
 requirement	rɪˈkwaɪrmənt	yêu cầu bắt buộc
-intellectual	ˌɪntəˈlektʃuːəl	thuộc trí tuệ
+propose	prəˈpoʊz	đề nghị
 observation	ˌɑːbzərˈveɪʃən	sự quan sát
 analyze	ˈænəˌlaɪz	phân tích
-premise	ˈpremɪs	tiền đề
+aim	eɪm	mục tiêu, nhắm tới		pZkE
 consequence	ˈkɑːnsəkwəns	hậu quả
 calculate	ˈkælkjəˌleɪt	tính toán
-interpretation	ˌɪnˌtɜːrprɪˈteɪʃən	cách diễn giải
-expectation	ˌekspekˈteɪʃən	kỳ vọng
+instance	ˈɪnstəns	trường hợp
+identify	aɪˈdentəˌfaɪ	nhận dạng
 confuse	kənˈfjuːz	làm bối rối
 distinguish	dɪˈstɪŋɡwɪʃ	nhận ra khác biệt
 derive	dərˈaɪv	bắt nguồn
-circumstance	ˈsɜːrkəmˌstæns	hoàn cảnh
-implication	ˌɪmpləˈkeɪʃən	hàm ý
+object	ˈɑːbdʒekt	đồ vật
+determine	dəˈtɜːrmən	xác định
 # Chương 14: Ý kiến của bạn (3)
 entry	ˈentri	lối vào, mục nhập		P0Sw
 command	kəˈmænd	mệnh lệnh
@@ -1065,11 +1065,11 @@ context	ˈkɑːntekst	ngữ cảnh
 ignore	ˌɪɡˈnɔːr	phớt lờ
 register	ˈredʒɪstər	đăng ký
 recall	ˈriːˌkɔːl	hồi tưởng
-criticism	ˈkrɪtɪˌsɪzəm	lời phê bình
+define	dɪˈfaɪn	định nghĩa (động từ)
 predict	prɪˈdɪkt	tiên đoán
 declare	dɪˈkler	tuyên bố (động từ)
-investigate	ˌɪnˈvestəˌɡeɪt	điều tra
-imply	ˌɪmˈplaɪ	ngụ ý
+analysis	əˈnæləsəs	sự phân tích
+particular	pərˈtɪkjələr	cụ thể, đặc biệt
 presentation	ˌprezənˈteɪʃən	bài thuyết trình
 acknowledge	ækˈnɑːlɪdʒ	thừa nhận, ghi nhận		d4sk
 accuse	əˈkjuːz	buộc tội
@@ -1088,8 +1088,8 @@ familiar	fəˈmɪljər	quen thuộc
 somehow	ˈsʌmˌhaʊ	bằng cách nào đó
 closely	ˈkloʊsli	chặt chẽ, gần gũi
 basically	ˈbeɪsɪkli	về cơ bản
-originally	ərˈɪdʒənəli	vốn dĩ, ban đầu
-somewhat	ˈsʌmˈwʌt	phần nào, hơi
+particularly	ˌpɑːrˈtɪkjələrli	đặc biệt là
+generally	ˈdʒenərəli	nhìn chung
 perfectly	ˈpɜːrfəktli	một cách hoàn hảo
 sudden	ˈsʌdən	đột ngột
 relatively	ˈrelətɪvli	tương đối
@@ -1099,14 +1099,14 @@ personally	ˈpɜːrsənəli	về mặt cá nhân
 frequently	ˈfriːkwəntli	thường xuyên
 primarily	praɪˈmerəli	chủ yếu
 rapidly	ˈræpədli	nhanh chóng
-specifically	spəˈsɪfɪkli	một cách cụ thể
-effectively	ɪˈfektɪvli	một cách hiệu quả
-necessarily	ˌnesəˈserəli	nhất thiết
+obviously	ˈɑːbviəsli	hiển nhiên
+estimate	ˈestəmət	ước tính
+various	ˈveriəs	khác nhau, đa dạng
 difficulty	ˈdɪfəkəlti	khó khăn (danh từ)
-significantly	sɪɡˈnɪfɪkəntli	một cách đáng kể
+general	ˈdʒenərəl	chung, tổng quát
 encounter	ɪnˈkaʊntər	gặp phải		MRw2
 increasingly	ɪnˈkriːsɪŋli	ngày càng
-secondly	ˈsekəndli	thứ hai là
+aside	əˈsaɪd	sang một bên
 # Chương 15: Tin tức và đời sống (1)
 announce	əˈnaʊns	thông báo
 crime	kraɪm	tội phạm
@@ -1121,53 +1121,53 @@ gun	ɡʌn	khẩu súng
 bomb	bɑːm	quả bom
 soldier	ˈsoʊldʒər	người lính
 army	ˈɑːrmi	quân đội
-troop	truːp	quân lính
+dirty	ˈdɜːrti	bẩn
 threat	θret	mối đe dọa
 violence	ˈvaɪələns	bạo lực
 victim	ˈvɪktəm	nạn nhân
 witness	ˈwɪtnəs	nhân chứng
 prison	ˈprɪzən	nhà tù
 arrest	ərˈest	bắt giữ
-federal	ˈfedərəl	thuộc liên bang
+ugly	ˈʌɡli	xấu xí
 council	ˈkaʊnsəl	hội đồng
 civil	ˈsɪvəl	dân sự
 safety	ˈseɪfti	sự an toàn
-trial	ˈtraɪəl	phiên tòa, thử nghiệm
+false	fɔːls	sai sự thật
 # Chương 15: Tin tức và đời sống (2)
-minister	ˈmɪnəstər	bộ trưởng
+everyday	ˈevriˈdeɪ	thường ngày
 justice	ˈdʒʌstəs	công lý
 status	ˈstætəs	địa vị
 murder	ˈmɜːrdər	vụ giết người
 committee	kəˈmɪti	ủy ban
 enemy	ˈenəmi	kẻ thù
 politics	ˈpɑːləˌtɪks	chính trị
-abuse	əˈbjuːs	lạm dụng
+teenager	ˈtiːˌneɪdʒər	thiếu niên
 lawyer	ˈlɔːjər	luật sư
-commission	kəˈmɪʃən	hoa hồng, ủy ban
+calendar	ˈkæləndər	lịch
 crisis	ˈkraɪsəs	khủng hoảng
-ban	bæn	lệnh cấm
+weekday	ˈwiːkˌdeɪ	ngày trong tuần
 criminal	ˈkrɪmənəl	kẻ phạm tội
-liberal	ˈlɪˌbɜːrəl	tự do, phóng khoáng
-domestic	dəˈmestɪk	trong nước, nội địa
-reform	rəˈfɔːrm	cải cách
+weekly	ˈwiːkli	hằng tuần
+policy	ˈpɑːləsi	chính sách
+legal	ˈliːɡəl	hợp pháp
 incident	ˈɪnsədənt	vụ việc
 protest	ˈproʊˌtest	biểu tình, phản đối		DwRJ
 democracy	dɪˈmɑːkrəsi	nền dân chủ
 opposition	ˌɑːpəˈzɪʃən	sự phản đối
 investigation	ˌɪnˌvestəˈɡeɪʃən	cuộc điều tra
-legislation	ˌledʒəˈsleɪʃən	pháp luật, luật
+security	sɪˈkjʊrəti	an ninh
 conservative	kənˈsɜːrvətɪv	bảo thủ
-voter	ˈvoʊtər	cử tri
+election	ɪˈlekʃən	bầu cử
 regulation	ˌreɡjəˈleɪʃən	quy định
-presidential	ˌprezəˈdenʃəl	thuộc tổng thống
+campaign	kæmˈpeɪn	chiến dịch
 # Chương 15: Tin tức và đời sống (3)
 politician	ˌpɑːləˈtɪʃən	chính trị gia
 entire	ɪnˈtaɪər	toàn bộ, trọn vẹn
 quick	kwɪk	mau lẹ
-rich	rɪtʃ	giàu
+candidate	ˈkændədeɪt	ứng viên
 mass	mæs	khối lượng, số đông		PJw0
 actual	ˈæktʃəwəl	thực sự, thực tế
-busy	ˈbɪzi	bận rộn
+community	kəˈmjuːnəti	cộng đồng
 complex	ˈkɑːmpleks	phức tạp
 unique	juːˈniːk	độc nhất
 minor	ˈmaɪnər	nhỏ, thứ yếu
@@ -1182,9 +1182,9 @@ extreme	ekˈstriːm	cực độ
 internal	ˌɪnˈtɜːrnəl	nội bộ, bên trong
 careful	ˈkerfəl	cẩn thận (tính từ)
 plain	pleɪn	trơn, đơn giản
-odd	ɑːd	kỳ quặc, lẻ
+environment	ɪnˈvaɪrənmənt	môi trường
 stable	ˈsteɪbəl	ổn định
-relevant	ˈreləvənt	có liên quan
+variety	vərˈaɪəti	sự phong phú
 formal	ˈfɔːrməl	trang trọng, chính thức
 appearance	əˈpɪrəns	ngoại hình
 # Chương 15: Tin tức và đời sống (4)
@@ -1195,10 +1195,10 @@ comfortable	ˈkʌmfərtəbəl	thoải mái
 immediate	ˌɪˈmiːˌdiːət	ngay lập tức, tức thì
 importance	ˌɪmˈpɔːrtəns	tầm quan trọng
 absence	ˈæbsəns	sự vắng mặt
-priority	praɪˈɔːrəti	ưu tiên
+pattern	ˈpætərn	hoa văn, khuôn mẫu
 dramatic	drəˈmætɪk	gây ấn tượng mạnh, kịch tính
 attractive	əˈtræktɪv	hấp dẫn
-consistent	kənˈsɪstənt	nhất quán
+serious	ˈsɪriəs	nghiêm túc
 reputation	ˌrepjəˈteɪʃən	uy tín
 sufficient	səˈfɪʃənt	đủ, đầy đủ
 highlight	ˈhaɪˌlaɪt	điểm nổi bật
@@ -1211,7 +1211,7 @@ protein	ˈproʊˌtiːn	chất đạm
 accompany	əˈkʌmpəni	đi cùng
 spread	spred	lan truyền
 transport	trænˈspɔːrt	vận tải
-hell	hel	địa ngục
+positive	ˈpɑːzətɪv	tích cực
 soul	soʊl	linh hồn
 spirit	ˈspɪrət	tinh thần
 # Chương 15: Tin tức và đời sống (5)
@@ -1225,11 +1225,11 @@ confidence	ˈkɑːnfədəns	sự tự tin
 expression	ɪkˈspreʃən	biểu cảm
 delight	dɪˈlaɪt	làm thích thú
 disappoint	ˌdɪsəˈpɔɪnt	làm thất vọng
-prime	praɪm	chủ yếu, hàng đầu
-overall	ˈoʊvərˌɔːl	tổng thể
+potential	pəˈtenʃəl	tiềm năng
+previous	ˈpriːviəs	trước đó
 extent	ɪkˈstent	mức độ
 relative	ˈrelətɪv	họ hàng
-yield	jiːld	sinh lợi, nhượng
+available	əˈveɪləbəl	có sẵn
 approximately	əˈprɑːksəmətli	khoảng chừng
 substantial	səbˈstænʃəl	đáng kể về lượng
 construction	kənˈstrʌkʃən	việc xây dựng

@@ -20,7 +20,7 @@
     const them = (w, f, m) => { const x = vd.get(w); if (!x || x.f.length > f.length) vd.set(w, { f, m }); }; for (const x of [...K.on(k).flat(), ...K.np(k).flat().flatMap(g => g.c)]) { if (lang === 'en') for (const w of x.f.toLowerCase().match(/[a-z'-]+/g) || []) them(w, x.f, x.m); else for (const [w] of window.TV.catTu(x.f)) them(w, x.f, x.m); }
     // thứ tự học theo giáo trình và câu ví dụ riêng của từng từ (public/hoc). Thiếu file thì vẫn học được theo thứ tự cũ
     let w0 = [...W.keys()]; const D = await cho; if (lang !== 'en') TR.tai('han-viet').catch(() => { });
-    const B = []; if (D) { const o = [], tach = (s, c) => (s.match(/.{4}/g) || []).map(x => c + x); (D.gt || []).forEach(([t, L], c) => L.forEach(([a, b, d], j) => { const w = tach(a, 't').filter(m => W.has(m)); for (const m of w) { W.get(m).t = t; o.push(m); } B.push({ c, ten: t + (L.length > 1 ? ' (' + (j + 1) + ')' : ''), chuong: t, w, g: tach(b, 'g').filter(m => G.has(m)), s: tach(d, 'c') }); })); w0 = [...new Set([...o, ...w0])];
+    const B = []; if (D) { const o = [], tach = (s, c) => (s.match(/.{4}/g) || []).map(x => c + x); (D.gt || []).forEach(([t, L], c) => L.forEach(([a, b, d], j) => { const w = tach(a, 't').filter(m => W.has(m)); for (const m of w) { W.get(m).t = t; o.push(m); } B.push({ i: B.length, c, ten: t + (L.length > 1 ? ' (' + (j + 1) + ')' : ''), chuong: t, w, g: tach(b, 'g').filter(m => G.has(m)), s: tach(d, 'c') }); })); w0 = [...new Set([...o, ...w0])];
       for (const [h, chu] of [[D.hinh, 0], [D.hinhc, 1]]) for (const s in h || {}) for (const m of tach(h[s], 't')) { const w = W.get(m); if (w && !w.hinh) { w.hinh = s; w.hinhc = chu; } } for (const [t, f, m] of D.cau || []) { const w = window.TV.cauTron(f, lang), k2 = 'c' + window.TV.ma(w, m); C.set(k2, { m: k2, w, f, n: m, t, r: '', s: w }); } for (const c in D.vd) { const w = W.get('t' + c); if (w) w.vd = { f: D.vd[c][0], m: D.vd[c][1] }; } }
     if (B.length) catB(k, B);
     const g0 = [...new Set([...B.flatMap(b => b.g), ...G.keys()])], c0 = [...C.keys()], cr = Math.min(D.rieng || c0.length, c0.length), theoW = new Map(); for (const x of K.on(k).flat()) { const w = window.TV.cauTron(x.f, lang), m = 'c' + window.TV.ma(w, x.m); if (!C.has(m)) C.set(m, { m, w, f: x.f, n: x.m, t: 'Câu ôn tập', r: '', s: w, on: 1 }); }   // câu trong đề Ôn tập: chỉ để tra khi nằm trong sổ lỗi, không tính vào bài học (c0 đã chốt ở trên)
@@ -29,7 +29,7 @@
   }
 
   /* ---------- lưu và đồng bộ ---------- */
-  const lay = (k = set) => T.chuyen(doc(kS(k), null)) || T.moi(k), hang = (k = set) => doc(kQ(k), []);
+  const lay = (k = set) => { const s = T.chuyen(doc(kS(k), null)) || T.moi(k); if (!N.tk && T.nhanTu(s, q => doc(kS(q), null)) > 0) ghi(kS(k), s); return s; }, hang = (k = set) => doc(kQ(k), []);
   function bao(x) { const e = $('#thdb'); e.textContent = x || (N.tk ? (hang().length ? 'Đang chờ đồng bộ ' + hang().length + ' câu trả lời.' : '') : view === 'nay' && !p ? 'Bạn đang học chế độ khách: tiến độ chỉ lưu trên máy này. Đăng nhập để không bị mất.' : ''); }
   function sk(e, k = set) { const s = lay(k); e.id = ma8(); e.t = phut(); const x = T.ap(s, e); ghi(kS(k), s); if (N.tk) { ghi(kQ(k), [...hang(k), e]); gui(k); } return x; }
   function nhanBan(k, s) { const q = hang(k); s = s || T.moi(k); for (const e of q) T.ap(s, e); ghi(kS(k), s); }

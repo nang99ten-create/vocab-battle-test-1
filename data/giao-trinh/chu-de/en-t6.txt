@@ -1,5 +1,5 @@
 # Bài 1: Con người và gia đình (1)
-killer	ˈkɪlə(r)	kẻ giết người
+gratuity	ɡrəˈtuːɪti	tiền boa
 teen	tiːn	thanh thiếu niên
 grave	ɡreɪv	nghiêm trọng, ngôi mộ
 baker	ˈbeɪkər	thợ làm bánh
@@ -25,7 +25,7 @@ mold	məʊld	khuôn đúc, nấm mốc
 antique	ænˈtiːk	đồ cổ
 tile	taɪl	gạch lát
 bracket	ˈbrækɪt	khung (thuế, giá), dấu ngoặc		98Av
-bulb	bʌlb	bóng đèn
+accrue	əˈkruː	dồn lại, tích lũy
 # Bài 3: Ăn uống
 exotic	ɪɡˈzɑːtɪk	ngoại lai
 nutrition	nuːˈtrɪʃən	dinh dưỡng
@@ -36,7 +36,7 @@ healthful	ˈhelθfəl	tốt cho sức khỏe
 patch	pætʃ	miếng vá
 rubber	ˈrʌbər	cao su
 outfit	ˈaʊtˌfɪt	bộ trang phục
-slim	slɪm	thon, mỏng		7RI2
+secular	ˈsekjələ(r)	thế tục, lâu dài
 fabric	ˈfæbrɪk	vải
 sheer	ʃɪə(r)	tuyệt đối, thuần túy
 salon	səˈlɑːn	tiệm làm đẹp
@@ -61,7 +61,7 @@ amenity	əˈmenəti	tiện nghi
 # Bài 6: Thiên nhiên và thời tiết
 ray	reɪ	tia
 blast	blɑːst	vụ nổ, luồng gió
-globe	ɡləʊb	quả địa cầu
+beneficiary	ˌbenɪˈfɪʃəri	người thụ hưởng
 arc	ɑːrk	vòng cung
 dive	daɪv	lặn
 delta	ˈdeltə	vùng châu thổ
@@ -74,7 +74,7 @@ swell	swel	sưng, phồng lên
 rainfall	ˈreɪnˌfɔːl	lượng mưa
 continental	ˌkɑːntəˈnentəl	thuộc lục địa
 flotation	fləʊˈteɪʃn	sự phát hành cổ phiếu lần đầu
-thunderstorm	ˈθʌndərˌstɔːrm	bão có sấm sét
+respondent	rɪˈspɑːndənt	người trả lời khảo sát
 forecaster	ˈfɔːkɑːstə(r)	nhà dự báo
 # Bài 7: Cơ thể và sức khỏe
 dose	doʊs	liều lượng
@@ -100,7 +100,7 @@ complication	ˌkɑːmpləˈkeɪʃən	sự rắc rối, biến chứng
 # Bài 8: Động vật và cây cối
 bull	bʊl	bò đực
 pit	pɪt	hố, hầm mỏ
-bug	bʌɡ	con bọ, lỗi phần mềm
+predecessor	ˈpriːdɪsesə(r)	người tiền nhiệm
 cattle	kætl	gia súc
 bacteria	bækˈtɪriə	vi khuẩn
 timber	ˈtɪmbə(r)	gỗ xẻ
@@ -112,7 +112,7 @@ honestly	ˈɑːnəstli	một cách trung thực
 officially	əˈfɪʃəli	một cách chính thức
 openly	ˈoʊpənli	một cách cởi mở
 poorly	ˈpuːrli	một cách kém cỏi
-physically	ˈfɪzɪkəlli	về mặt thể chất
+surcharge	ˈsərˌtʃɑːrdʒ	phụ phí
 partially	ˈpɑːrʃəli	một phần, phần nào		Xtcr
 severely	səˈvɪrli	một cách nghiêm trọng
 likewise	ˈlaɪˌkwaɪz	tương tự, cũng vậy
@@ -225,7 +225,7 @@ testify	ˈtestɪfaɪ	làm chứng
 incorrect	ˌɪnkəˈrekt	không đúng
 query	ˈkwiːri	thắc mắc, truy vấn
 plead	pliːd	cầu xin, biện hộ
-forbid	fərˈbɪd	cấm đoán
+jurisdiction	ˌdʒʊərɪsˈdɪkʃn	quyền tài phán
 compliment	ˈkɑːmpləment	lời khen
 vow	vaʊ	lời thề
 dispatch	dɪˈspætʃ	gửi đi, phái đi
@@ -266,7 +266,7 @@ speculator	ˈspekjuːleɪtə(r)	nhà đầu cơ
 policyholder	ˈpɑːləsiˌhoʊldər	người giữ hợp đồng bảo hiểm
 monopolist	məˈnɒpəlɪst	nhà độc quyền
 # Bài 19: Nghệ thuật và giải trí
-horror	ˈhɒrə(r)	sự kinh hoàng
+diversify	daɪˈvɜːsɪfaɪ	đa dạng hóa
 genre	ˈʒɑːnrə	thể loại
 sketch	sketʃ	bản phác thảo
 artistic	ɑːrˈtɪstɪk	thuộc nghệ thuật
@@ -282,7 +282,7 @@ ballroom	ˈbɔːlˌruːm	phòng khiêu vũ
 intrigue	ɪnˈtriːɡ	gây tò mò
 acclaim	əˈkleɪm	sự hoan nghênh
 # Bài 20: Thể thao và thi đấu
-junior	ˈdʒuːnjər	cấp dưới, nhỏ tuổi hơn
+marginal	ˈmɑːdʒɪnl	cận biên, không đáng kể
 premier	ˈpremiə(r)	thủ tướng, hàng đầu
 offensive	əˈfensɪv	xúc phạm, tấn công
 defensive	dɪˈfensɪv	phòng thủ
@@ -314,7 +314,7 @@ anyhow	ˈeniˌhaʊ	dù sao đi nữa
 individually	ˌɪndɪˈvɪdʒuːəli	từng người một, riêng lẻ
 # Bài 22: Khoa học và công nghệ (1)
 steam	stiːm	hơi nước
-audio	ˈɔːdiəʊ	âm thanh
+incumbent	ɪnˈkʌmbənt	người đương nhiệm
 circuit	ˈsɜːrkət	mạch điện, vòng
 dual	ˈdjuːəl	kép, đôi
 laser	ˈleɪzə(r)	tia laze
@@ -341,7 +341,7 @@ prop	prɑːp	chống đỡ, đạo cụ
 absorb	əbˈzɔːrb	hấp thụ
 dent	dent	vết lõm
 peg	peɡ	neo giá, cái chốt
-sew	soʊ	may vá
+repurchase	rɪpˈɜːtʃɪs	mua lại
 maneuver	məˈnuːvɜː	thao tác khéo, diễn tập
 intercept	ˌɪntəˈsept	chặn lại
 prod	prɑːd	thúc, chọc
@@ -416,7 +416,7 @@ considerate	kənˈsɪdərət	ân cần
 cleanliness	ˈklenlinɪs	sự sạch sẽ
 # Bài 28: Suy nghĩ và ý kiến (1)
 merit	ˈmerət	công lao, giá trị
-inspiration	ˌɪnspərˈeɪʃən	nguồn cảm hứng
+dominant	ˈdɒmɪnənt	chiếm ưu thế
 grasp	ɡrɑːsp	nắm chặt, hiểu rõ
 contrary	ˈkɑːntreri	trái ngược
 outlook	ˈaʊtˌlʊk	triển vọng
@@ -457,12 +457,12 @@ ethics	ˈeθɪks	đạo đức học, đạo đức
 tribe	traɪb	bộ lạc
 census	ˈsensəs	điều tra dân số
 myth	mɪθ	huyền thoại, chuyện hoang đường
-lifestyle	ˈlaɪfˌstaɪl	lối sống
+underwrite	ˌʌndəˈraɪt	bảo lãnh, bảo hiểm
 tribal	traɪbl	thuộc bộ lạc
 colonial	kəˈləʊniəl	thuộc địa
 conservation	ˌkɒnsəˈveɪʃn	sự bảo tồn
 mosque	mɒsk	nhà thờ Hồi giáo
-reunion	riˈuːnjən	cuộc đoàn tụ, họp mặt
+depreciate	dɪˈpriːʃieɪt	mất giá
 monument	ˈmɑːnjuːmənt	đài tưởng niệm
 communism	ˈkɒmjuːnɪzəm	chủ nghĩa cộng sản
 hospitality	ˌhɑːspəˈtæləti	lòng hiếu khách, ngành khách sạn
@@ -533,7 +533,7 @@ enthusiastically	ɪnˌθuːziˈæstɪkli	một cách nhiệt tình
 hydrogen	ˈhaɪdrədʒən	hy-đrô
 isolation	ˌaɪsəˈleɪʃn	sự cô lập
 precision	prɪˈsɪʒn	độ chính xác
-atom	ˈætəm	nguyên tử
+privatization	ˌpraɪvətaɪˈzeɪʃn	tư nhân hóa
 injection	ɪnˈdʒekʃn	mũi tiêm, sự bơm vào
 diagram	ˈdaɪəˌɡræm	sơ đồ
 idle	aɪdl	nhàn rỗi, không hoạt động
