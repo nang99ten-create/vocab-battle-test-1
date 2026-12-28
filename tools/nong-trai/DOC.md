@@ -16,3 +16,10 @@ Kiểu vẽ: pixel 16×16, nhìn từ trên xuống, tự vẽ bằng code (`co.
 - Máy tưới tự động 3 cỡ. Bản đồ rộng, vườn mở rộng được. Nhà 8 nấc. Câu cá. Cấp trồng trọt. Cây đột biến.
 - Khoảng 30 nhân vật nữ và vài nam, đều là người lớn (20 tuổi trở lên). Tặng nông sản, hẹn hò, kết hôn. Lời lẽ lịch sự.
 - Nhiệm vụ, thành tựu. Chạy mượt trên điện thoại.
+
+# Đã làm (29/12/2026)
+- `public/nt-co.js` bộ cọ pixel; `nt-cay.js` 200 nông sản; `nt-vat.js` nhà, cây, hàng rào, nhân vật chính, đồ dùng; `nt-dat.js` bản đồ 128×96 ô và nền theo mùa; `nt-them.js` 30 loài vật, 24 loài cá, 50 cây to, 150 đồ trang trí, 8 nấc nhà; `nt-nguoi.js` 38 dân làng; `nong-trai.js` luật chơi, màn hình, lưu. Mở bằng nút `data-game="nongtrai"` (`ban-sung-mo.js`).
+- Bản lưu `S` nằm ở `vbnt:<tài khoản>` trên máy và khóa `nt` trong bảng `hoc` trên máy chủ (sự kiện `nt:lay`, `nt:luu`, có số bản để máy cũ không chép đè máy mới).
+- Thêm loại mới: thêm một dòng vào bảng (`BANG`, `VAT`, `CA`, `TO`, `KIEU`, `NG`). Mã món = vị trí trong bảng, nên chỉ được THÊM VÀO CUỐI, không chèn giữa, nếu không túi đồ của người chơi bị đổi món.
+- Bài thử: `tools/tests/nong-trai-test.cjs`, `tools/tests/nong-trai-browser-test.cjs`.
+- Chưa làm: vào trong nhà, nhạc riêng từng khu, lễ hội theo mùa.
