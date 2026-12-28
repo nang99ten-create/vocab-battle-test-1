@@ -20,6 +20,8 @@
     return { tb, thang: tb * NHANH, ngay, tu, np, cau: soCau ? 1 : 0, can, phut: Math.round((tu * 40 + np * 110 + (tu + np) * 7 * 8) / 60) };   // khoảng 40 giây 1 từ mới, 110 giây 1 mẫu, ngày đều có chừng 7 lượt ôn cho mỗi mục mới, 8 giây 1 lượt
   }
   /* ---------- lộ trình theo giáo trình: B = [{ c: chương, w: [mã từ], g: [mã mẫu], s: [mã câu] }], mỗi phần tử là 1 bài ---------- */
+  /* Mẫu ngữ pháp nằm trong giáo trình cấp này nhưng đề cương chính thức xếp vào cấp cao hơn: chỉ gắn nhãn, không đổi thứ tự bài. Mã = V.ma(tên mẫu, 'np') */
+  const NANGCAO = { 'zh-6': ['HSK 7 đến 9', 'Sk-hoxrr8mSrY8itMetQUSQabns-G-VHP7YL6JDqg7QZST33vbM0irt0NtgQzF7u3mUOoz99'] }, nangCao = (set, m) => { const x = NANGCAO[set]; return x && m[0] === 'g' && x[1].match(/.{4}/g).includes(m.slice(1)) ? x[0] : ''; };
   const thieu = (s, b) => [...b.w, ...b.g].filter(k => !s.m[k]), laVao = (s, k) => !!(VAO[s.set] && VAO[s.set][k]);
   const baiXong = (s, b) => { const T = thieu(s, b); return !T.length || !!(s.nv && T.every(k => laVao(s, k)) && ((s.bt || {})[b.i] != null || quaKT(s, Math.floor(b.i / KHOI)) || [...b.w, ...b.g].some(k => !laVao(s, k)))); }, viTri = (s, B) => B.findIndex(b => !baiXong(s, b));
   const quaKT = (s, n) => (s.kt || {})[n] >= QUA;
@@ -224,5 +226,5 @@
     if (VAO[s.set] && (g.nv || !g.xl) && Object.keys(O(g.m)).length) s.nv = 1; for (const k of Object.keys(O(g.di)).slice(0, 2000)) { const x = g.di[k]; if (ID.test(k) && Array.isArray(x) && !(s.di || {})[k]) (s.di = s.di || {})[k] = [nguyen(x[0], 1, 7), nguyen(x[1], 0, nay + 129600), nguyen(x[2], 0, nay), KNs(x[3])]; }
     chuyen(s); s.rev++; s.gop = n; return s;
   }
-  return { nhiemVu, MOI_NGAY, toiHan, TOI_ON, SOBAI, KHOI, QUA, baiXong, viTri, canThi, duBt, quaKT, rutBai, phanTram, demNguoc, soNgay, DAT, THANG, NHANH, NHIP, HEN, KN, loTrinh, chiTieu, ngayVN, moi, rut, ap, denHan, tiLe, kyNang, tienDo, sach, gop, trong, xepLai, dungNghia, chuyen, nhanTu, sangCap, CHUYEN, DOICHO };
+  return { nhiemVu, MOI_NGAY, toiHan, TOI_ON, SOBAI, KHOI, QUA, baiXong, viTri, canThi, duBt, quaKT, rutBai, phanTram, demNguoc, soNgay, DAT, THANG, NHANH, NHIP, HEN, KN, loTrinh, chiTieu, ngayVN, moi, rut, ap, denHan, tiLe, kyNang, tienDo, sach, gop, trong, xepLai, dungNghia, chuyen, nhanTu, sangCap, CHUYEN, DOICHO, NANGCAO, nangCao };
 });

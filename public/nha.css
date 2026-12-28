@@ -423,3 +423,5 @@ body:is([data-man=home]:not(.danglam),[data-man=th]:not(.dangthi)) .klx{display:
 #dap.np>span:not(:empty)+i{margin-left:10px}
 @media(min-aspect-ratio:1/1){.dayt:has(#od:is(.od-xep,.od-mic)) .spk-row{grid-column:1}#od:is(.od-xep,.od-mic){grid-column:2}}
 @media(max-height:480px) and (min-aspect-ratio:1/1){#game .odnut .btn{min-height:38px;padding:4px 14px}.od-xep{display:grid;grid-template-columns:1fr auto;column-gap:10px}.od-xep .xep{grid-column:1}.od-xep .odnut{grid-column:2;grid-row:1/3;flex-direction:column}#game .odnut .btn{min-width:110px}#game .btn.mic{min-width:200px;min-height:44px;font-size:16px}.od-go .chu{min-height:32px}}
+/* nhãn mẫu ngữ pháp vượt cấp */
+.nhannc,.thethe small.nhannc,#dThn small.nhannc{display:inline-block;margin:0 6px 0 0;padding:2px 8px;border:1px solid #c79a3a;border-radius:3px;font:600 12px/1.4 var(--chu);color:var(--vang2);vertical-align:middle}.dg span .nhannc{margin:0 6px 0 0}.thethe .ncao,#dThn .ncao{margin:0 0 12px}

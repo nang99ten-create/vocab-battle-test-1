@@ -7,3 +7,8 @@
 - `chung.cjs`: bộ chọn ngẫu nhiên, hàng chờ để hết một vòng mới lặp lại.
 - Cần kuromoji (`/tmp/unrar`), unicode-kanji-readings và compromise (`/tmp/kj`), fluent-emoji-flat (`/tmp/hinh`), jieba. Chỉ dùng lúc soạn, không chạy lúc deploy.
 - Kiểm tra: `node tools/tests/de-thi-test.cjs`. Trang làm bài: `public/de-thi.js`.
+
+## Đề TOEIC rút gọn cho cấp 1 và 2 (29/12/2026)
+- TOEIC 1: 60 câu, 40 phút. TOEIC 2: 100 câu, 65 phút. Có `gon: 1` trong file đề, chấm trên 200 điểm, không quy ra thang 990 (`cham` trong `public/de-thi.js`).
+- Số câu mỗi phần, khuôn nào dùng cho cấp nào: hằng `GON` trong `toeic.cjs`. Khuôn dễ (từ A1, A2): `en-khuon-de.cjs`.
+- Đo ngày 29/12: từ trên A2 trong đề TOEIC 1 giảm từ 8,3% còn 0,3%; từ trên B1 trong đề TOEIC 2 giảm từ 3,1% còn dưới 2%.

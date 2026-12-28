@@ -3,7 +3,7 @@
  * máy chủ băm thêm lần nữa với muối ngẫu nhiên rồi mới lưu. Phiên đăng nhập là mã ngẫu nhiên, máy chủ chỉ giữ bản băm.
  * kho: { lay(u), luu(u, dòng), phien(h), themPhien(h, u, hết hạn), xoaPhien(h) } -> xem khoFile() dưới đây và khoSql() trong worker. */
 'use strict';
-const TH = require('./public/tu-hoc'), { xacGoogle } = require('./dang-nhap');
+const GH = require('./public/gop-hs'), TH = require('./public/tu-hoc'), { xacGoogle } = require('./dang-nhap');
 const C = globalThis.crypto || require('node:crypto').webcrypto, NGAY = 864e5, HAN = 90 * NGAY;
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
 const ngau = n => hex(C.getRandomValues(new Uint8Array(n)));
@@ -41,7 +41,7 @@ function makeTaiKhoan(kho, env = {}) {
   const xepHang = u => { const w = dauTuan(), L = bangHang(kho.xhTuan(w, 500), u), t = L.find(x => x.toi), ma = kho.nhomCua(u); return { ok: 1, tuan: w, ds: L.slice(0, 20), toi: t || null, an: (kho.lay(u).d || {}).an ? 1 : 0, nhom: ma ? { ma, ds: bangHang(kho.nhomDs(ma).map(v => ({ u: v, n: kho.xhNguoi(w, v) })).sort((a, b) => b.n - a.n), u, true) } : null }; };
   const thu = new Map();                             // chống dò mật khẩu: đếm số lần thử trong 10 phút
   const chan = (k, max) => { const n = Date.now(), v = (thu.get(k) || []).filter(t => n - t < 6e5); if (thu.size > 5000) thu.clear(); v.push(n); thu.set(k, v); return v.length > max; };
-  const ra = (u, d, r) => ({ ok: 1, u, dp: (r || kho.lay(u) || {}).h2 || !(r || kho.lay(u) || {}).h ? 1 : 0, mk: (r || kho.lay(u) || {}).h ? 1 : 0, lk: kho.lkCua(u), d: { ...d, chuoi: chuoi(d.ngay), nay: homNay(), diemDanh: d.ngay.includes(homNay()) } });
+  const ra = (u, d, r) => ({ ok: 1, u, dp: (r || kho.lay(u) || {}).h2 || !(r || kho.lay(u) || {}).h ? 1 : 0, mk: (r || kho.lay(u) || {}).h ? 1 : 0, lk: kho.lkCua(u), nh: (r || kho.lay(u) || {}).nh || [], d: { ...d, chuoi: chuoi(d.ngay), nay: homNay(), diemDanh: d.ngay.includes(homNay()) } });
   async function phien(u) { const t = ngau(32); kho.themPhien(await bam(t), u, Date.now() + HAN); return t; }
   /* Vào bằng Google (g) hoặc Facebook (f). noi: đang đăng nhập và muốn nối thêm cách vào; chưa từng vào thì tạo tài khoản mới, mang theo tiến độ khách */
   const fbCho = new Map(), fbXong = (h, id, ten) => { for (const [k, v] of fbCho) if (v.han < Date.now()) fbCho.delete(k); if (fbCho.size < 2000) fbCho.set(h, { id, ten, han: Date.now() + 5 * 6e4 }); };
@@ -86,8 +86,10 @@ function makeTaiKhoan(kho, env = {}) {
     });
     on('tk:tiep', async d => { if (!/^[0-9a-f]{64}$/.test(d.tok || '')) return { het: 1 }; const p = kho.phien(await bam(d.tok)); if (!p || p.han < Date.now()) return { het: 1 }; const r = kho.lay(p.u); if (!r) return { het: 1 }; s.tk = p.u; return ra(p.u, loc(r.d, r.d.ngay)); });
     on('tk:ra', async d => { if (d.tok) kho.xoaPhien(await bam(String(d.tok))); s.tk = null; return { ok: 1 }; });
-    // lưu tiến độ. Ngày điểm danh do máy chủ giữ, máy người chơi không tự sửa được
-    on('tk:luu', async d => { const r = s.tk && kho.lay(s.tk); if (!r) return { het: 1 }; r.d = loc(d.d, r.d.ngay); kho.luu(s.tk, r); return ra(s.tk, r.d); });
+    // lưu tiến độ: cộng phần thay đổi của từng máy vào hồ sơ, không chép đè (xem public/gop-hs.js). Ngày điểm danh do máy chủ giữ, máy người chơi không tự sửa được
+    on('tk:luu', async d => { const r = s.tk && kho.lay(s.tk); if (!r) return { het: 1 }; const D = loc(r.d, r.d.ngay);
+      if (/^[\w-]{8,24}$/.test(d.id || '') && d.l) { if (!(r.nh || []).includes(d.id)) { r.d = loc(GH.ap(D, d.l), r.d.ngay); r.nh = [...(r.nh || []), d.id].slice(-40); kho.luu(s.tk, r); } return ra(s.tk, loc(r.d, r.d.ngay), r); }      // d.l: chỉ phần vừa thay đổi, d.id: gửi lại thì không cộng hai lần
+      if (d.d) { r.d = loc(GH.lon(D, loc(d.d, r.d.ngay)), r.d.ngay); kho.luu(s.tk, r); } return ra(s.tk, loc(r.d, r.d.ngay), r); });
     on('tk:diemdanh', async () => { const r = s.tk && kho.lay(s.tk); if (!r) return { het: 1 }; const x = loc(r.d, [...r.d.ngay, homNay()]); x.ky = Math.max(x.ky, chuoi(x.ngay)); r.d = x; kho.luu(s.tk, r); return ra(s.tk, x); });
     // tự học: mỗi tài khoản, mỗi cấp độ một bản tiến độ. Người chơi chỉ gửi sự kiện, máy chủ tự tính lịch ôn; sự kiện gửi trùng chỉ tính một lần
     const bo = d => (/^(en|zh|ja)-[a-z0-9]{1,3}$/.test(d.set) && TH.THANG[d.set] ? d.set : null), phut = () => Math.floor(Date.now() / 6e4);
