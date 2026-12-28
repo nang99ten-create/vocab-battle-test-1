@@ -200,7 +200,7 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
   <div class="trang">
   <section class="the homnay" aria-label="Nhiệm vụ hôm nay"><div class="thk"><h2>Nhiệm vụ hôm nay</h2><button type="button" class="chu" id="ngdoi">Chọn ngôn ngữ</button></div><div id="hnds"></div></section>
   <section class="the vdnha" id="vdnha" aria-label="Học qua video"></section>
-  <div class="loi2t"><button type="button" class="oto tv" id="qua"><img src="/sprites/nha/tu-vung-nho.webp" alt="" width="520" height="588"><span><b>Đấu từ vựng</b>Với máy hoặc với bạn</span></button><a class="oto dk" href="/doi-khang.html"><img src="/sprites/dau/dung-levi.webp" alt="" class="a" width="320" height="496"><img src="/sprites/dau/dung-vexor.webp" alt="" class="b" width="349" height="640"><span><b>Đối kháng</b>14 nhân vật, máy hoặc online</span></a></div>
+  <div class="loi2t"><button type="button" class="oto tv" id="qua"><img src="/sprites/nha/tu-vung-nho.webp" alt="" width="520" height="588"><span><b>Đấu từ vựng</b>Với máy hoặc với bạn</span></button><a class="oto dk" href="/doi-khang.html"><img src="/sprites/dau/dung-levi.webp" alt="" class="a" width="320" height="496"><img src="/sprites/dau/dung-vexor.webp" alt="" class="b" width="349" height="640"><span><b>Đối kháng</b>14 nhân vật, máy hoặc online</span></a><button type="button" class="oto bs" data-bansung><img src="/sprites/nha/ban-sung.webp" alt="" width="960" height="540"><span><b>Đêm Săn Quỷ</b>Bắn súng góc nhìn thứ nhất, bắn đúng con mang từ</span></button></div>
   <div class="hai">
    <section class="the thuongn" aria-label="Điểm thưởng"><h2>Điểm thưởng hôm nay</h2><ul id="nv"></ul></section>
    <section class="the diem" aria-label="Điểm danh"><div class="lua"><b id="chuoi">0</b><span>ngày học<br>liên tiếp</span></div><ol id="tuan"></ol><button class="nut" id="ddanh">Điểm danh hôm nay</button><p id="ddghi"></p></section>
@@ -214,6 +214,8 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
     <div class="hang"><button class="nut chinh" id="solo">Chơi với máy</button><button class="nut" id="create">Đấu với bạn</button></div></div></article>
    <article class="cuaso dk"><img src="/sprites/dau/dung-levi.webp" alt="" loading="lazy" class="a" width="320" height="496"><img src="/sprites/dau/dung-vexor.webp" alt="" loading="lazy" class="b" width="349" height="640"><div><h2>Đối kháng</h2><p>Đội 1 đến 3 nhân vật, đổi người giữa trận để nối combo. Với máy hoặc online.</p>
     <div class="hang"><a class="nut chinh" href="/doi-khang.html">Vào sân đấu</a></div></div></article>
+   <article class="cuaso bs"><img src="/sprites/nha/ban-sung.webp" alt="" loading="lazy" width="960" height="540"><div><h2>Đêm Săn Quỷ</h2><p>Bắn súng góc nhìn thứ nhất, 8 khẩu súng. Bắn đúng con quái mang từ, hết đạn thì trả lời để nạp.</p>
+    <div class="hang"><button type="button" class="nut chinh" data-bansung><b>Vào đền</b></button></div></div></article>
   </div>
   <section class="the ontap" id="trum"></section>
   <form id="vaoma"><label for="mavao">Có mã phòng bạn gửi?</label><div><input id="mavao" maxlength="6" placeholder="Ví dụ k3x9a" autocomplete="off" autocapitalize="off"><button class="nut">Vào</button></div></form>
@@ -1784,7 +1786,7 @@ NHAN_VAT_MOI.forEach(n=>{
 });
 </script>
 <!-- Phần trang chủ và tự học đứng TRƯỚC code nhân vật (1,5 MB) để vào học được ngay, không phải đợi tải nhân vật -->
-<script src="/tu-vung-web.js"></script><script src="/bai-dau.js"></script><script src="/gop-hs.js"></script><script src="/nha.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-video.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/bai-tap.js"></script><script src="/luyen-am.js"></script><script src="/danh-trum.js"></script><script src="/hoc-vuot.js"></script><script src="/tro-chuyen.js"></script><script src="/xep-hang.js"></script><script src="/thi-thu.js"></script><script src="/de-thi.js"></script><script src="/on-tap.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script><script src="/hoc-video.js"></script>
+<script src="/tu-vung-web.js"></script><script src="/bai-dau.js"></script><script src="/gop-hs.js"></script><script src="/nha.js"></script><script src="/tra-tu.js"></script><script src="/ve-chu.js"></script><script src="/tu-hoc.js"></script><script src="/tu-video.js"></script><script src="/tu-hoc-ui.js"></script><script src="/on-tay.js"></script><script src="/phat-am.js"></script><script src="/ky-nang.js"></script><script src="/bai-tap.js"></script><script src="/luyen-am.js"></script><script src="/danh-trum.js"></script><script src="/hoc-vuot.js"></script><script src="/tro-chuyen.js"></script><script src="/xep-hang.js"></script><script src="/thi-thu.js"></script><script src="/de-thi.js"></script><script src="/on-tap.js"></script><script src="/tieu-kho-lau.js"></script><script src="/tien-do.js"></script><script src="/hoc-video.js"></script><script src="/ban-sung-mo.js"></script>
 <!-- code nhân vật (đừng xóa dòng này: nó giữ cho phần nhân vật thành file riêng, tải sau) -->
 <script src="/lux-data.js"></script><script src="/lux.js"></script>
 <script src="/tieng.js"></script>

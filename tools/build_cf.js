@@ -68,7 +68,7 @@ fs.writeFileSync(path.join(DIST, 'tu-vung-web.js'), LUAT);
 fs.writeFileSync(path.join(ROOT, 'worker', 'vocab-data.js'), '// Tạo tự động bởi tools/build_cf.js từ thư mục data/. Không sửa tay.\nexport default ' + JSON.stringify(vocab) + ';\nexport const HOC = ' + JSON.stringify(hoc) + ';\n');
 
 // mã nội dung của từng file dữ liệu học: sửa file nào thì chỉ file đó phải tải lại, còn lại lấy ngay trong máy
-const bv = { 'tu-vung-web': ver('tu-vung-web.js') };
+const bv = { 'tu-vung-web': ver('tu-vung-web.js') }; for (const f of ['ban-sung-3d.js', 'ban-sung-hinh.js', 'ban-sung-mau.js', 'ban-sung-am.js', 'ban-sung.js', 'ban-sung.css']) bv[f] = ver(f);   // game bắn súng: tải khi bấm vào
 for (const d of ['kho', 'hoc']) for (const f of fs.readdirSync(path.join(DIST, d)).sort()) if (f.endsWith('.json')) bv[d + '/' + f.slice(0, -5)] = crypto.createHash('md5').update(fs.readFileSync(path.join(DIST, d, f))).digest('hex').slice(0, 8);
 { const f = path.join(DIST, 'index.html'), h = fs.readFileSync(f, 'utf8'); if (!h.includes('</head>')) throw new Error('index.html thiếu </head>'); 
   // Đầu trang: gọi trước file code chính, và bài của cấp đang học (vbcap), để tải song song với trang thay vì nối đuôi nhau. Tải bằng fetch cùng địa chỉ nên trang dùng lại ngay
