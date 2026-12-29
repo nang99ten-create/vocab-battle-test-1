@@ -138,5 +138,5 @@ window.BSQuai = (function () {
     soi: S => { S.them('thep', new T.TorusGeometry(.15, .028, 10, 32), { y: .36, mau: '#e0ac48' }); S.them('kinh', bong(.14, 22, 14), { y: .36, sz: .3, mau: '#bfe8ff' }); S.them('sang', bong(.05, 12, 9), { y: .36, z: .02, sz: .5, mau: '#ffe27a' }); S.them('than', new T.CylinderGeometry(.025, .032, .26, 12), { y: .1, mau: '#6b3a22' }); },
     hoisinh: S => { S.them('sang', ong([[0, .06, 0], [0, .3, 0]], .02, .02, 4, 6), { mau: '#ffe27a' }); for (const s of [-1, 1]) for (let i = 0; i < 5; i++) S.them('sang', ong([[s * .03, .34 - i * .03, 0], [s * (.16 - i * .012), .46 - i * .07, 0], [s * (.3 - i * .035), .42 - i * .09, 0]], .03, .006, 8, 6), { mau: i % 2 ? '#fff6d8' : '#ffd23f' }); S.them('thep', new T.TorusGeometry(.09, .016, 8, 26), { y: .56, rx: PI / 2.3, mau: '#e0ac48' }); }
   };
-  return { dung, mon, vuong, tayVuong };
+  return { dung, mon, vuong, tayVuong, bo: { bong, vanh, xu, nhon, gai, khuc, mat, rang, lua, vuot, xuongSo } };
 })();

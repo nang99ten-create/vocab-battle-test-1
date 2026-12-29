@@ -21,7 +21,7 @@ Máy yếu: tự giảm độ nét, rồi bỏ lớp sáng loe nếu vẫn chậ
 - `G.ch`: chưởng (`cau`, bắn nổ giữa đường được), sóng kiếm (`song`, nhảy hoặc lướt để né), vòng dậm (`vong`, nhảy để né). Trùm có thêm tia lửa quét (`buocTia`).
 - Máu: `phunMau` (giọt văng, sương đỏ), `banMan` (giọt trên màn hình).
 - Đồ rơi: `roiDo`, `datDo`, `nhat`. Túi `G.tui`, 5 ô nhanh `G.nhanh` (phím 4 tới 8), phím E mở `moTui`. Dùng Kính soi chữ thì câu đó không ghi là thuộc và sẽ hỏi lại.
-- Đo độ khó: cho máy tự chơi 18 ván, chơi kém tới đợt 5 đến 11, chơi giỏi tới đợt 6 đến 11 hoặc sống quá 14 phút.
+- Đo độ khó: cho máy tự chơi 18 ván, chơi kém tới màn 5 đến 11, chơi giỏi tới màn 6 đến 11 hoặc sống quá 14 phút.
 
 # Chơi chung (29/12/2026)
 - `public/ban-sung-chung.js`, đường truyền `public/chung-mang.js`, máy chủ `choi-chung.js`. Phòng tới 4 người, link mời `/?choi=bs-<mã>`.
@@ -29,3 +29,13 @@ Máy yếu: tự giảm độ nét, rồi bỏ lớp sáng loe nếu vẫn chậ
 - Máu của mỗi người do máy người đó tính. Quái nhắm người gần nhất còn đứng. Máu quái nhân thêm 0,6 cho mỗi bạn.
 - Gục thì đồng đội đứng cạnh khoảng 2,4 giây là cứu được; cả đội gục mới hết ván. Từ chỉ ghi vào sổ của người bắn.
 - Bài thử: `tools/tests/ban-sung-chung-browser-test.cjs`.
+
+# Trùm, dao, nước sơn (29/12/2026, theo yêu cầu của người dùng)
+- `G.dot` đếm cả trận trùm: cứ 6 lượt thì 5 màn thường và 1 trận trùm. `soMan(d)` là số màn người chơi nhìn thấy, `laTrum(d)`, `soTrum(d)`. Chữ trên màn hình luôn là "Màn", không dùng "Đợt".
+- Độ khó: màn 1 đến 5 rất nhẹ (`hs`, `hd()`, `mucCon`, `soGiu`), sau đó tăng nhanh. Máy tự chơi (`z2.cjs`): chơi kém tới màn 8 đến 10, chơi khá tới 11 đến 16. Người dùng đã nói màn 3 của bản cũ quá khó, đừng tăng lại 5 màn đầu.
+- Trùm nằm ở `ban-sung-trum.js`: 6 con thay nhau (`THU`), máu `15000 * (1 + (lần - 1) * .7)`. Vệt đỏ dưới đất (`dau`) phải có trước mọi đòn. `hdT()` chặn sát thương để không đòn nào giết ngay. `MOC` là mốc máu: `bia` (bắn tấm bia đúng nghĩa) và `noi` (đọc to từ, trùm hồi máu). Quỷ Vương vẫn dùng luật cũ ở `ban-sung.js`.
+- Trong `sau(...)` của một chiêu, giữ `B.d9` vào biến riêng trước: lúc chạy thì `B.d9` có thể đã là null.
+- Đọc to: dùng SpeechRecognition của trình duyệt, chấm bằng `TV.soNoi`. Không có mic, bị chặn mic hoặc bấm phím 0 thì chuyển sang nghe rồi chọn nghĩa. Không gửi âm thanh lên máy chủ của mình.
+- Thân rồng là InstancedMesh (30 đốt): đừng đổi lại thành mesh riêng, tốn hơn 800 lệnh vẽ.
+- `ban-sung-dao.js`: 20 con dao `DAO`, 18 nước sơn `SON` (vẽ bằng công thức, không dùng ảnh của game khác). Dao là vũ khí ở chỉ số `G.sung.length`, `ID()` trả về 'dao'. Phím V rút dao, Y múa. Kho lưu ở khoá `vbbsdo`: ngọc, dao, nước sơn. Ngọc chỉ kiếm bằng cách chơi; không có mua bằng tiền thật, không có hòm quay ngẫu nhiên.
+- Cẳng tay tách khỏi bàn tay (`BSMau.banTay`, `khuyu`): khuỷu luôn quay về góc dưới màn hình, nên dao và súng xoay kiểu gì cánh tay cũng không che mắt.

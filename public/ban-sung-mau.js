@@ -1,7 +1,7 @@
 /* MẪU 3D CỦA GAME BẮN SÚNG: 8 khẩu súng có tay cầm, các loại quái và trùm. Cần T3 và BSHinh. */
 window.BSMau = (function () {
   'use strict';
-  const T = window.T3, B = window.BSHinh, { Mesh, Group, Color, MathUtils: MU } = T, { Gom, ong, anhVe } = B, PI = Math.PI;
+  const T = window.T3, B = window.BSHinh, { Mesh, Group, Color, MathUtils: MU, Vector3: V3 } = T, { Gom, ong, anhVe } = B, PI = Math.PI;
   /* tấm có vát cạnh: điểm (tới trước, lên trên), dày w theo chiều ngang */
   function tam(P, w, v = .004, lo) { const s = new T.Shape(); P.forEach(([a, b], i) => i ? s.lineTo(a, b) : s.moveTo(a, b)); s.closePath(); for (const [x, y, r] of lo || []) { const h = new T.Path(); h.absarc(x, y, r, 0, PI * 2, true); s.holes.push(h); } const g = new T.ExtrudeGeometry(s, { depth: Math.max(.001, w - v * 2), bevelEnabled: true, bevelThickness: v, bevelSize: v * .8, bevelOffset: -v * .8, bevelSegments: 2, curveSegments: 10 }); g.translate(0, 0, -(w - v * 2) / 2); g.rotateY(PI / 2); return g; }
   const tron = (r, L, n = 18, r2) => new T.CylinderGeometry(r2 ?? r, r, L, n).rotateX(-PI / 2), hop = (w, h, d, r = .006) => new T.RoundedBoxGeometry(w, h, d, 2, Math.min(r, w / 2.1, h / 2.1, d / 2.1)), vanh = (r, d, n = 24) => new T.TorusGeometry(r, d, 8, n), nang = (r, L) => new T.CapsuleGeometry(r, L, 4, 8);
@@ -10,10 +10,18 @@ window.BSMau = (function () {
 
   /* ---------- tay của Tiểu Khô Lâu: găng quấn vải, tay áo choàng tối ---------- */
   function tay(S, x, y, z, o = {}) {
-    const d = new T.Object3D(), M = new T.Matrix4(); d.position.set(x, y, z); d.rotation.set(o.rx || 0, o.ry || 0, o.rz || 0, 'YXZ'); d.scale.set(o.lat ? -1 : 1, 1, 1); d.updateMatrix(); M.copy(d.matrix); const t = (g, p, vl = 'vai') => { S.them(vl, g, { ...p, sau: M }); if (o.lat) { const L = S.L[vl], q = L[L.length - 1]; for (const k of ['position', 'normal', 'color', 'uv']) { const a = q.attributes[k], n = a.itemSize; for (let i = 0; i < a.count; i += 3) for (let j = 0; j < n; j++) { const u = a.array[(i + 1) * n + j]; a.array[(i + 1) * n + j] = a.array[(i + 2) * n + j]; a.array[(i + 2) * n + j] = u; } } } };
+    const d = new T.Object3D(), M = new T.Matrix4(); d.position.set(x, y, z); d.rotation.set(o.rx || 0, o.ry || 0, o.rz || 0, 'YXZ'); d.scale.set(o.lat ? -1 : 1, 1, 1); d.updateMatrix(); M.copy(d.matrix); let SX = S; const t = (g, p, vl = 'vai') => { const S = SX; S.them(vl, g, { ...p, sau: M }); if (o.lat) { const L = S.L[vl], q = L[L.length - 1]; for (const k of ['position', 'normal', 'color', 'uv']) { const a = q.attributes[k], n = a.itemSize; for (let i = 0; i < a.count; i += 3) for (let j = 0; j < n; j++) { const u = a.array[(i + 1) * n + j]; a.array[(i + 1) * n + j] = a.array[(i + 2) * n + j]; a.array[(i + 2) * n + j] = u; } } } };
     t(hop(.038, .078, .07, .018), { x: .03, y: -.004, z: .012, mau: KHAN }); for (let i = 0; i < 4; i++) { const yy = .03 - i * .021; t(nang(.0108, .034), { x: .022, y: yy, z: -.034, rz: PI / 2, ry: .5, mau: i % 2 ? KHAN : KHAN2 }); t(nang(.0098, .024), { x: -.012, y: yy, z: -.036, rz: PI / 2, ry: -.55, mau: i % 2 ? KHAN2 : KHAN }); } if (o.co) { S.L.vai.splice(-8, 2); t(nang(.0105, .05), { x: .024, y: .03, z: -.05, rx: PI / 2, ry: .18, mau: KHAN }); }
-    t(nang(.012, .032), { x: .002, y: .042, z: .012, rx: 1.2, rz: .5, mau: KHAN }); for (let i = 0; i < 4; i++) t(vanh(.0375 + i * .002, .0052, 14), { x: .034, y: -.018 - i * .008, z: .052 + i * .016, rx: .35, sx: .82, mau: i % 2 ? KHAN2 : KHAN }); t(new T.CylinderGeometry(.036, .046, .1, 14), { x: .036, y: -.03, z: .1, rx: PI / 2 + .35, mau: KHAN2 }); t(new T.CylinderGeometry(.049, .066, .34, 18), { x: .046, y: -.122, z: .262, rx: PI / 2 + .55, mau: AO }); t(vanh(.057, .009, 18), { x: .038, y: -.044, z: .125, rx: .42, mau: '#3a3050' }); t(vanh(.0585, .0035, 18), { x: .038, y: -.041, z: .117, rx: .42, mau: VANG });
+    t(nang(.012, .032), { x: .002, y: .042, z: .012, rx: 1.2, rz: .5, mau: KHAN }); if (o.tach) { SX = o.tach; t(new T.SphereGeometry(.036, 14, 10), { x: .034, y: -.014, z: .042, sx: .85, mau: KHAN2 }); } for (let i = 0; i < 4; i++) t(vanh(.0375 + i * .002, .0052, 14), { x: .034, y: -.018 - i * .008, z: .052 + i * .016, rx: .35, sx: .82, mau: i % 2 ? KHAN2 : KHAN }); t(new T.CylinderGeometry(.036, .046, .1, 14), { x: .036, y: -.03, z: .1, rx: PI / 2 + .35, mau: KHAN2 }); t(new T.CylinderGeometry(.049, .066, .34, 18), { x: .046, y: -.122, z: .262, rx: PI / 2 + .55, mau: AO }); if (o.tach) t(new T.CylinderGeometry(.066, .074, .4, 18), { x: .056, y: -.31, z: .573, rx: PI / 2 + .55, mau: AO }); t(vanh(.057, .009, 18), { x: .038, y: -.044, z: .125, rx: .42, mau: '#3a3050' }); t(vanh(.0585, .0035, 18), { x: .038, y: -.041, z: .117, rx: .42, mau: VANG }); return { co: new V3(.034, -.016, .048).applyMatrix4(M), truc: new V3(.012, -.104, .21).transformDirection(M) };
   }
+
+  /* cánh tay rời bàn tay ở cổ tay, để khi múa hay chém khuỷu tay vẫn ở dưới màn */
+  function banTay(cha, VL, x, y, z, o = {}) {
+    const n = new Group(), c = new Group(), H = Gom(), C = Gom(), w = tay(H, x, y, z, { ...o, tach: C }); H.ra(VL, n); C.ra(VL, c); c.children.forEach(m => m.position.sub(w.co)); c.position.copy(w.co); n.add(c); cha.add(n); return { n, c, co: w.co, truc: w.truc, trai: o.lat ? 1 : 0 };
+  }
+  const q8 = new T.Quaternion(), q9 = new T.Quaternion(), w9 = new V3(), IDQ = new T.Quaternion();
+  /* quay cánh tay về phía khuỷu tay. H: từ banTay, cha: nhóm đang mang bàn tay (toạ độ máy quay), k: 0 giữ dáng cũ, 1 quay hẳn */
+  function khuyu(H, cha, k = 1, ex = .34, ey = -.5, ez = .02) { if (k <= 0) { H.c.quaternion.copy(IDQ); return; } q8.copy(cha.quaternion); if (H.n !== cha) q8.multiply(H.n.quaternion); w9.copy(H.co); if (H.n !== cha) w9.applyQuaternion(H.n.quaternion).add(H.n.position); w9.applyQuaternion(cha.quaternion).add(cha.position); w9.set((H.trai ? -ex : ex) - w9.x, ey - w9.y, ez - w9.z).normalize().applyQuaternion(q8.invert()); q9.setFromUnitVectors(H.truc, w9); H.c.quaternion.slerpQuaternions(IDQ, q9, k); }
 
   /* ---------- 8 khẩu súng. Nòng hướng -z, tay cầm ở gốc toạ độ ---------- */
   const SUNG = {
@@ -46,9 +54,9 @@ window.BSMau = (function () {
   /* dựng một khẩu: trả về nhóm + các phần cử động */
   function sung(id, sang) {
     const g = new Group(), VL = chat(sang), S = Gom(), P = {}, q = { nong: [0, 0, -.4], phan: (ten, x, y, z) => (P[ten] = { S: Gom(), x, y, z }) }; SUNG[id](S, q);
-    tay(S, .0, -.036, .024, { co: 1 }); const t2 = q.tay2, L = id === 'nanh' ? S : (P.tay2 = { S: Gom(), x: 0, y: 0, z: 0 }).S; if (id === 'nanh') tay(S, -.012, -.05, .02, { lat: 1, ry: -.35, rz: .12 }); else tay(L, t2[0] - .002, t2[1] - .008, t2[2] + .02, { lat: 1, ry: -.62, rz: .95, rx: .1 });
-    S.ra(VL, g); const phan = {}; for (const k in P) { const n = new Group(), p = P[k]; n.position.set(p.x, p.y, p.z); p.S.ra(VL, n); n.userData = { x: p.x, y: p.y, z: p.z }; g.add(n); phan[k] = n; }
-    g.traverse(o => { o.frustumCulled = false; }); return { g, phan, nong: q.nong, xoay: q.xoay, quay: q.quay, lui: q.lui, dai: q.dai || .035, bom: q.bom, VL };
+    const than = new Group(); g.add(than); const t2 = q.tay2, tp = banTay(g, VL, .0, -.036, .024, { co: 1 }), tt = id === 'nanh' ? banTay(g, VL, -.012, -.05, .02, { lat: 1, ry: -.35, rz: .12 }) : banTay(g, VL, t2[0] - .002, t2[1] - .008, t2[2] + .02, { lat: 1, ry: -.62, rz: .95, rx: .1 }); tt.n.userData = { x: 0, y: 0, z: 0 };
+    S.ra(VL, than); const phan = {}; for (const k in P) { const n = new Group(), p = P[k]; n.position.set(p.x, p.y, p.z); p.S.ra(VL, n); n.userData = { x: p.x, y: p.y, z: p.z }; than.add(n); phan[k] = n; } phan.tay2 = tt.n;
+    g.traverse(o => { o.frustumCulled = false; }); return { g, than, tp, tt, phan, nong: q.nong, xoay: q.xoay, quay: q.quay, lui: q.lui, dai: q.dai || .035, bom: q.bom, VL };
   }
 
   /* ---------- quái ---------- */
@@ -74,9 +82,9 @@ window.BSMau = (function () {
   function mon(ma) { let L = NHOM[ma]; if (!L) { const S = Gom(), n = new Group(); MON[ma](S); S.ra(vlM, n); L = NHOM[ma] = n.children.map(m => [m.name, m.geometry]); } const g = new Group(); for (const [ten, geo] of L) { const m = new Mesh(geo, vlM[ten]); m.name = ten; if (ten === 'kinh') m.renderOrder = 2; g.add(m); } return g; }
   /* trùm: mặt nạ khổng lồ, hai bàn tay, vòng sáng sau đầu */
   function trum() {
-    const S = Gom(), g = new Group(), body = vlQ({ roughness: .42 }), VL = { than: body, sang: new T.MeshBasicMaterial({ vertexColors: true, toneMapped: false }), nga: vlQ({ roughness: .3 }), thep: vlQ({ roughness: .26, metalness: .85, envMapIntensity: 1.6 }) }, dau = new Group(); window.BSQuai.vuong(S); S.ra(VL, dau); dau.scale.setScalar(3.35); g.add(dau);
-    const tay9 = [-1, 1].map(s => { const H = Gom(), n = new Group(); window.BSQuai.tayVuong(H, s); H.ra(VL, n); g.add(n); return n; });
-    const vs = new Mesh(new T.RingGeometry(3.1, 3.5, 64), new T.MeshBasicMaterial({ color: '#ff5a2e', transparent: true, opacity: .55, side: T.DoubleSide, blending: T.AdditiveBlending, depthWrite: false, toneMapped: false })); vs.position.set(0, 2.6, -.9); g.add(vs); return { g, dau, tay: tay9, vong: vs, VL };
+    const S = Gom(), g = new Group(), body = vlQ({ roughness: .42 }), VL = { than: body, sang: new T.MeshBasicMaterial({ vertexColors: true, toneMapped: false }), nga: vlQ({ roughness: .3 }), thep: vlQ({ roughness: .26, metalness: .85, envMapIntensity: 1.6 }) }, dau = new Group(); window.BSQuai.vuong(S); S.ra(VL, dau); dau.scale.setScalar(4.5); g.add(dau);
+    const tay9 = [-1, 1].map(s => { const H = Gom(), n = new Group(); window.BSQuai.tayVuong(H, s); H.ra(VL, n); n.scale.setScalar(1.35); g.add(n); return n; });
+    const vs = new Mesh(new T.RingGeometry(4.2, 4.8, 64), new T.MeshBasicMaterial({ color: '#ff5a2e', transparent: true, opacity: .55, side: T.DoubleSide, blending: T.AdditiveBlending, depthWrite: false, toneMapped: false })); vs.position.set(0, 3.5, -1.2); g.add(vs); return { g, dau, tay: tay9, vong: vs, VL };
   }
-  return { sung, quai, trum, mon, MON: Object.keys(MON), LOAI: Object.keys(DUNG), SUNG: Object.keys(SUNG) };
+  return { banTay, khuyu, khuon: { tam, tron, hop, vanh, nang, tay, chat }, sung, quai, trum, mon, MON: Object.keys(MON), LOAI: Object.keys(DUNG), SUNG: Object.keys(SUNG) };
 })();
