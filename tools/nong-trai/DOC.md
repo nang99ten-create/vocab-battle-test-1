@@ -46,3 +46,13 @@ Kiểu vẽ ban đầu: pixel 16×16, nhìn từ trên xuống, nay là kiểu m
 - `public/nt-chung.js`: nông trại của chủ phòng là thế giới chung. Mỗi 0,3 giây so với bản nhớ rồi gửi chỗ đã đổi: ô ruộng, đồ đặt gửi giá trị mới; tiền, kinh nghiệm, túi đồ gửi phần cộng thêm nên hai người cùng kiếm không mất. Khoá mới trong `S` muốn dùng chung thì thêm vào `KHOAO`, `DEM`, `CO` hoặc `LE`; của riêng thì thêm vào `RIENG`.
 - Khách: nông trại của khách giữ nguyên (`S0`), từ học và độ thân của khách nằm trong `S.khach[mã]` của chủ phòng. Đủ mọi người ngủ mới sang ngày.
 - Bài thử: `tools/tests/nong-trai-chung-browser-test.cjs`.
+
+# Đợt mở rộng lớn (29/12/2026, theo yêu cầu 20:47 của người dùng)
+- Lưới chung nay cao 392 hàng. Vùng mới (`nt-vung.js`, số 3, 4, 5 nối sau ba đảo): `tl` Thung lũng (đi bộ từ đường nhỏ x = 33 lên phía bắc), `bk` Biển khơi (tự lái thuyền), `hd` Đảo hoang. Phòng mới: 5 tiệm (`bep`, `ao`, `kiem`, `pet`, `thuoc`), nhà kính `nk`, chuồng 4 tới 7, tầng mỏ `mo<n>` (một phòng dùng lại, `P9` trong `nt-mo.js`).
+- Tệp mới: `nt-canh.js` (hình: đồ bày, cây nhiều ô, thú cưng, quái, vũ khí, khoáng sản, thuốc, món ăn, mũ áo), `nt-mon.js` (104 món), `nt-cau.js` (câu cá giữ dây, 16 cá vua, ao, thuyền, kho báu), `nt-song.js` (cấp kỹ năng, tác dụng món ăn, thời tiết, sâu và quạ, thú cưng, vợ chồng, em bé, 24 sự kiện, lò nung, tiệm mới, đồ cầm trên tay), `nt-mo.js` (mỏ 40 tầng, quái, 4 trùm), `nt-truyen.js` (10 chương truyện, cảnh thoại, kịch lễ hội, biển hiệu trên bản đồ, hướng dẫn). Các tệp này nhận `G` từ `nong-trai.js`.
+- Cây nhiều ô: `CAY[id].r = [rộng, sâu]`. Ô gốc giữ `{u, c, t, h}`, các ô còn lại giữ `{u, g: ô gốc}`. Dùng `oG(i)`, `iG(i)` để về ô gốc. `lai` là số ngày ra lứa mới.
+- Đất mới trong `DA.VUNG`: cờ `tl` (thung lũng), `qua` (vườn cây ăn quả, cây ra quả nhanh hơn), `kinh` (nhà kính, `trongKinh(i)`).
+- Khoá mới trong bản lưu: `kn, an, mau, cup, vk, vkd, tp, mac, pet, petdi, con, vcv, ao, thuyen, vuan, troi, troim, tang, hatrum, ct, ...`. `troi`: 0 nắng, 1 mưa, 2 bão, 3 gió, 4 sương, 5 tuyết, 6 nắng gắt, 7 cầu vồng; `mua` vẫn là cờ có mưa hoặc tuyết.
+- Mã món mới: `mn` món ăn, `qg` khoáng sản và quà quái, `th` thuốc và mồi, `vk` vũ khí, `bn` bù nhìn, `ln` lò nung, `cup` cuốc chim.
+- Hỏi từ trong trò mới: `G.boDe(n)` lấy mục đang học hoặc đã học, `G.hoiNhanh(tên, L, xong)`.
+- Bài thử: `tools/tests/nong-trai-moi-browser-test.cjs`.
