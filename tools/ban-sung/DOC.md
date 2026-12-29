@@ -22,3 +22,10 @@ Máy yếu: tự giảm độ nét, rồi bỏ lớp sáng loe nếu vẫn chậ
 - Máu: `phunMau` (giọt văng, sương đỏ), `banMan` (giọt trên màn hình).
 - Đồ rơi: `roiDo`, `datDo`, `nhat`. Túi `G.tui`, 5 ô nhanh `G.nhanh` (phím 4 tới 8), phím E mở `moTui`. Dùng Kính soi chữ thì câu đó không ghi là thuộc và sẽ hỏi lại.
 - Đo độ khó: cho máy tự chơi 18 ván, chơi kém tới đợt 5 đến 11, chơi giỏi tới đợt 6 đến 11 hoặc sống quá 14 phút.
+
+# Chơi chung (29/12/2026)
+- `public/ban-sung-chung.js`, đường truyền `public/chung-mang.js`, máy chủ `choi-chung.js`. Phòng tới 4 người, link mời `/?choi=bs-<mã>`.
+- Chủ phòng tính quái, câu hỏi, đợt. Trong `ban-sung.js`, `G.ban9` là các bạn trong ván (null khi chơi một mình), `G.khach` là máy khách, `ev(tên, ...)` gửi một việc cho cả phòng. Luật mới chỉ chủ phòng được chạy thì chặn bằng `G.khach`; phần ai cũng thấy thì tách ra hàm riêng rồi thêm một nhánh trong `viec` (ví dụ `khiDung`, `khiSai`, `khiXong`).
+- Máu của mỗi người do máy người đó tính. Quái nhắm người gần nhất còn đứng. Máu quái nhân thêm 0,6 cho mỗi bạn.
+- Gục thì đồng đội đứng cạnh khoảng 2,4 giây là cứu được; cả đội gục mới hết ván. Từ chỉ ghi vào sổ của người bắn.
+- Bài thử: `tools/tests/ban-sung-chung-browser-test.cjs`.
