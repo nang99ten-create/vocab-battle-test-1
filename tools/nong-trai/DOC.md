@@ -5,7 +5,7 @@ Kiểu vẽ: pixel 16×16, nhìn từ trên xuống, tự vẽ bằng code (`co.
 ## Từ và ngữ pháp
 - Mua hạt ở cửa hàng, trồng xuống thì mục học mới hiện ra. Mỗi mục chỉ gắn với MỘT cây trong cả game.
 - Lấy từ mọi tiếng đang học, trộn ngẫu nhiên, đúng cấp của từng tiếng. Gồm từ, NGỮ PHÁP và bài luyện tập (nhiều kiểu câu hỏi).
-- Thứ tự: (1) đang trong sổ lỗi, sai nhiều lên trước; (2) từng trong sổ lỗi rồi bỏ ra; (3) chưa học ở cấp đó, rồi cấp trên, ưu tiên khó, bỏ qua dễ. Hết mục thì cây để trống (không hỏi).
+- Thứ tự: (1) đang trong sổ lỗi, sai nhiều lên trước; (2) từng trong sổ lỗi rồi bỏ ra; (3) chưa học ở cấp đó, rồi cấp trên, ưu tiên khó, bỏ qua dễ. Hết mục thì cây để trống (không hỏi). Học nhiều tiếng thì mục sai của MỌI tiếng ra hết trước, rồi mới tới từ chưa học. Câu luyện tập (mã `c…`) chỉ lấy từ sổ lỗi.
 - Hòm thư: mỗi NGÀY TRONG GAME (khoảng 12 phút) gom câu hỏi của mọi cây thành một lượt. Mỗi mục hỏi 1 lần/ngày, đúng 3 lần liên tiếp thì qua và vào sổ từ (lịch ôn của web lo tiếp), sai thì đếm lại từ 0.
 - Trỏ/chạm vào cây: hiện từ/ngữ pháp, cách đọc, nghĩa, ví dụ, số lần đúng. Chỉ để nhớ lại, không tính điểm.
 - Đúng thì cây lớn nhanh hơn, dễ đột biến hơn. Bỏ thư cây vẫn lớn.
