@@ -4,7 +4,7 @@
 :root{--ink:#140d1f;--or:#e3b75e}
 body{font:16px/1.5 var(--chu);color:var(--nga);background:#140d1f radial-gradient(900px 460px at 50% -80px,#3b2355,transparent) no-repeat!important;padding-bottom:env(safe-area-inset-bottom)}
 .wrap{padding:10px max(14px,env(safe-area-inset-right)) 24px max(14px,env(safe-area-inset-left))}
-body.onha #stage,body.onha #aud{display:none}
+body.onha #stage,body.onha #aud,body.onha #ko{display:none}
 #stage{border:2px solid var(--vang);border-radius:4px;box-shadow:0 14px 40px #0009}
 .card,.infod{background:linear-gradient(#261b39,#181025);border:2px solid var(--vang);border-radius:4px;box-shadow:0 18px 50px #000a,inset 0 0 0 4px #181025,inset 0 0 0 5px #e3b75e55;color:var(--nga);padding:20px 22px}
 #lobby,#tpick,#train,#end{max-width:760px;margin:14px auto 0;padding:20px 22px}
@@ -426,4 +426,6 @@ body:is([data-man=home]:not(.danglam),[data-man=th]:not(.dangthi)) .klx{display:
 /* nhãn mẫu ngữ pháp vượt cấp */
 .nhannc,.thethe small.nhannc,#dThn small.nhannc{display:inline-block;margin:0 6px 0 0;padding:2px 8px;border:1px solid #c79a3a;border-radius:3px;font:600 12px/1.4 var(--chu);color:var(--vang2);vertical-align:middle}.dg span .nhannc{margin:0 6px 0 0}.thethe .ncao,#dThn .ncao{margin:0 0 12px}
 /* thẻ mở game bắn súng */
-.oto.bs{grid-column:1/-1;min-height:210px}.oto.bs img,.cuaso.bs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}.cuaso.bs{grid-column:1/-1;min-height:330px}.cuaso.bs .nut b{font:inherit}@media(max-width:640px){.oto.bs{min-height:180px}}
+.oto.bs{grid-column:1/-1;min-height:210px;background:#1b1229}.oto.bs img,.cuaso.bs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}.cuaso.bs{grid-column:1/-1;min-height:330px}.cuaso.bs .nut b{font:inherit}@media(max-width:640px){.oto.bs{min-height:180px}}
+/* chờ tải: chừa sẵn dòng cấp độ, ảnh nền nhỏ cho điện thoại */
+#capn{min-height:21px}#xpt{min-height:18px}@media(max-width:700px){.san{background-image:url(/sprites/nha/vuon-nho.webp)}}

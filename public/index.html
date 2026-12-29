@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Đấu trí từ vựng - Quyết đấu</title>
-<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="manifest" href="/manifest.webmanifest"><link rel="preload" as="image" href="/sprites/nha/vuon.webp"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="image" href="/sprites/nha/vuon-nho.webp" media="(max-width:700px)"><link rel="preload" as="image" href="/sprites/nha/vuon.webp" media="(min-width:700.1px)">
 <meta name="theme-color" content="#140d1f">
 <style>
 :root{--ink:#0e1230;--or:#ff9d00;--gy:340px;--k:.56}
@@ -176,7 +176,7 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
 #picks .bi,#tpicks .bi{top:3px;right:3px;width:16px;height:16px;font-size:10px}
 @media(max-width:640px){#picks,#tpicks{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}}
 @media(max-width:480px){#picks,#tpicks{grid-template-columns:repeat(3,minmax(0,1fr))}#picks .pi,#tpicks .pi{height:76px}}
-</style><link rel="stylesheet" href="/giao-dien.css"><link rel="stylesheet" href="/nha.css"></head><body>
+</style><link rel="stylesheet" href="/giao-dien.css"><link rel="stylesheet" href="/nha.css"></head><body class="onha" data-man="home">
 <div id="bg"></div>
 <div id="aud"><button id="mute"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="so" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="cheo" d="m15.500 9.500 5 5m0-5-5 5"/></svg><span>Tắt tiếng</span></button><input id="vol" type="range" aria-label="Âm lượng" min="0" max="100" value="70"></div>
 <div id="lines"></div><div id="flash"></div><div id="vig"></div><div id="ko">K.O.!</div><div id="big"></div>
@@ -196,27 +196,29 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
    <div class="hoso"><div class="tenn"><span class="mat" id="mat"></span><input id="nm" maxlength="14" placeholder="Nhập tên của bạn" autocomplete="nickname" aria-label="Tên trong trận"></div>
     <p id="capn"></p><div class="xp"><i id="xpb"></i></div><p id="xpt"></p></div>
    <dl class="so3"><div><dt>Từ đã học</dt><dd id="stu">0</dd></div><div id="sngon"></div><div><dt>Sao</dt><dd id="ssao">0</dd></div><div><dt>Trận thắng</dt><dd id="swin">0/0</dd></div><div><dt>Tỉ lệ thắng</dt><dd id="srate">0%</dd></div></dl></section>
-  <button class="nut chinh" id="join">Vào phòng</button>
+  <button class="nut chinh hidden" id="join">Vào phòng</button>
   <div class="trang">
   <section class="the homnay" aria-label="Nhiệm vụ hôm nay"><div class="thk"><h2>Nhiệm vụ hôm nay</h2><button type="button" class="chu" id="ngdoi">Chọn ngôn ngữ</button></div><div id="hnds"></div></section>
   <section class="the vdnha" id="vdnha" aria-label="Học qua video"></section>
-  <div class="loi2t"><button type="button" class="oto tv" id="qua"><img src="/sprites/nha/tu-vung-nho.webp" alt="" width="520" height="588"><span><b>Đấu từ vựng</b>Với máy hoặc với bạn</span></button><a class="oto dk" href="/doi-khang.html"><img src="/sprites/dau/dung-levi.webp" alt="" class="a" width="320" height="496"><img src="/sprites/dau/dung-vexor.webp" alt="" class="b" width="349" height="640"><span><b>Đối kháng</b>14 nhân vật, máy hoặc online</span></a><button type="button" class="oto bs" data-game="bansung"><img src="/sprites/nha/ban-sung.webp" alt="" width="960" height="540"><span><b>Đêm Săn Quỷ</b>Bắn súng góc nhìn thứ nhất, bắn đúng con mang từ</span></button><button type="button" class="oto bs the-nt" data-game="nongtrai"><img src="/sprites/nha/nong-trai.webp" alt="" width="960" height="540"><span><b>Nông trại Khô Lâu</b>Trồng cây ra từ mới, từ hay sai thành hạt giống</span></button></div>
+  <div class="loi2t"><button type="button" class="oto tv" id="qua"><img fetchpriority="low" src="/sprites/nha/tu-vung-nho.webp" srcset="/sprites/nha/tu-vung-be.webp 340w, /sprites/nha/tu-vung-nho.webp 520w" sizes="(max-width:700px) 100px, 260px" alt="" width="520" height="588"><span><b>Đấu từ vựng</b>Với máy hoặc với bạn</span></button><a class="oto dk" href="/doi-khang.html"><img src="/sprites/dau/dung-levi.webp" srcset="/sprites/dau/dung-levi-be.webp 200w, /sprites/dau/dung-levi.webp 320w" sizes="(max-width:700px) 66px, 160px" alt="" class="a" width="320" height="496"><img src="/sprites/dau/dung-vexor.webp" srcset="/sprites/dau/dung-vexor-be.webp 200w, /sprites/dau/dung-vexor.webp 349w" sizes="(max-width:700px) 66px, 160px" alt="" class="b" width="349" height="640"><span><b>Đối kháng</b>14 nhân vật, máy hoặc online</span></a><button type="button" class="oto bs" data-game="bansung"><img loading="lazy" fetchpriority="low" src="/sprites/nha/ban-sung.webp" srcset="/sprites/nha/ban-sung-nho.webp 640w, /sprites/nha/ban-sung.webp 960w" sizes="(max-width:700px) 45vw, 600px" alt="" width="960" height="540"><span><b>Đêm Săn Quỷ</b>Bắn súng góc nhìn thứ nhất, bắn đúng con mang từ</span></button><button type="button" class="oto bs the-nt" data-game="nongtrai"><img loading="lazy" fetchpriority="low" src="/sprites/nha/nong-trai.webp" srcset="/sprites/nha/nong-trai-nho.webp 640w, /sprites/nha/nong-trai.webp 960w" sizes="(max-width:700px) 45vw, 600px" alt="" width="960" height="540"><span><b>Nông trại Khô Lâu</b>Trồng cây ra từ mới, từ hay sai thành hạt giống</span></button></div>
   <div class="hai">
    <section class="the thuongn" aria-label="Điểm thưởng"><h2>Điểm thưởng hôm nay</h2><ul id="nv"></ul></section>
    <section class="the diem" aria-label="Điểm danh"><div class="lua"><b id="chuoi">0</b><span>ngày học<br>liên tiếp</span></div><ol id="tuan"></ol><button class="nut" id="ddanh">Điểm danh hôm nay</button><p id="ddghi"></p></section>
   </div>
   </div>
+  <script>/* giữ chỗ cho các mục chờ code điền, để trang không nhảy. Chiều cao thật của lần trước được nhớ lại */
+(function(){var I=['hnds','vdnha','nv','tuan'],w=innerWidth,m=0,E=function(i){return document.getElementById(i)};try{m=JSON.parse(localStorage.vbcao||'0')}catch(e){}var h=m&&m.w===w?m.h:w<380?[136,249,73,48]:w<=600?[136,227,73,52]:w<=800?[112,205,73,44]:[112,0,73,55],nho=function(){var H=I.map(function(i){return Math.round(E(i).getBoundingClientRect().height)});if(H[0]>20)try{localStorage.vbcao=JSON.stringify({w:innerWidth,h:H})}catch(e){}};I.forEach(function(i,k){if(h[k])E(i).style.minHeight=h[k]+'px'});addEventListener('load',function(){setTimeout(function(){I.forEach(function(i){E(i).style.minHeight=''});nho()},2500)});addEventListener('pagehide',nho)})()</script>
   <nav class="phu"><button data-d="dStory">Chuyện gì đã xảy ra?</button><button data-d="dAbout">Về chúng tôi</button><a href="/rieng-tu.html">Quyền riêng tư</a><p class="nguoilam">Founder <b>Nguyễn Quốc Hùng</b><span>CEO <b>Nguyễn Đức Duy</b></span></p></nav>
  </div>
  <div id="tdau" class="hidden">
   <div class="cua">
-   <article class="cuaso tv"><img src="/sprites/nha/tu-vung-nho.webp" alt="" loading="lazy" width="520" height="588"><div><h2>Đấu từ vựng</h2><p>Trả lời đúng và nhanh hơn thì được ra chiêu.</p>
+   <article class="cuaso tv"><img src="/sprites/nha/tu-vung-nho.webp" srcset="/sprites/nha/tu-vung-be.webp 340w, /sprites/nha/tu-vung-nho.webp 520w" sizes="(max-width:700px) 100px, 260px" alt="" loading="lazy" width="520" height="588"><div><h2>Đấu từ vựng</h2><p>Trả lời đúng và nhanh hơn thì được ra chiêu.</p>
     <div class="hang"><button class="nut chinh" id="solo">Chơi với máy</button><button class="nut" id="create">Đấu với bạn</button></div></div></article>
-   <article class="cuaso dk"><img src="/sprites/dau/dung-levi.webp" alt="" loading="lazy" class="a" width="320" height="496"><img src="/sprites/dau/dung-vexor.webp" alt="" loading="lazy" class="b" width="349" height="640"><div><h2>Đối kháng</h2><p>Đội 1 đến 3 nhân vật, đổi người giữa trận để nối combo. Với máy hoặc online.</p>
+   <article class="cuaso dk"><img src="/sprites/dau/dung-levi.webp" srcset="/sprites/dau/dung-levi-be.webp 200w, /sprites/dau/dung-levi.webp 320w" sizes="(max-width:700px) 66px, 160px" alt="" loading="lazy" class="a" width="320" height="496"><img src="/sprites/dau/dung-vexor.webp" srcset="/sprites/dau/dung-vexor-be.webp 200w, /sprites/dau/dung-vexor.webp 349w" sizes="(max-width:700px) 66px, 160px" alt="" loading="lazy" class="b" width="349" height="640"><div><h2>Đối kháng</h2><p>Đội 1 đến 3 nhân vật, đổi người giữa trận để nối combo. Với máy hoặc online.</p>
     <div class="hang"><a class="nut chinh" href="/doi-khang.html">Vào sân đấu</a></div></div></article>
-   <article class="cuaso bs"><img src="/sprites/nha/ban-sung.webp" alt="" loading="lazy" width="960" height="540"><div><h2>Đêm Săn Quỷ</h2><p>Bắn súng góc nhìn thứ nhất, 8 khẩu súng. Bắn đúng con quái mang từ, hết đạn thì trả lời để nạp.</p>
+   <article class="cuaso bs"><img src="/sprites/nha/ban-sung.webp" srcset="/sprites/nha/ban-sung-nho.webp 640w, /sprites/nha/ban-sung.webp 960w" sizes="(max-width:700px) 45vw, 600px" alt="" loading="lazy" width="960" height="540"><div><h2>Đêm Săn Quỷ</h2><p>Bắn súng góc nhìn thứ nhất: 8 khẩu súng, 20 con dao, cứ 5 màn gặp một trùm khổng lồ. Bắn đúng con quái mang từ, hết đạn thì trả lời để nạp.</p>
     <div class="hang"><button type="button" class="nut chinh" data-game="bansung"><b>Vào đền</b></button></div></div></article>
-   <article class="cuaso bs the-nt"><img src="/sprites/nha/nong-trai.webp" alt="" loading="lazy" width="960" height="540"><div><h2>Nông trại Khô Lâu</h2><p>346 loại cây và hoa, một ngôi làng 38 người, ba hòn đảo. Mỗi cây mang một từ hoặc mẫu ngữ pháp.</p>
+   <article class="cuaso bs the-nt"><img src="/sprites/nha/nong-trai.webp" srcset="/sprites/nha/nong-trai-nho.webp 640w, /sprites/nha/nong-trai.webp 960w" sizes="(max-width:700px) 45vw, 600px" alt="" loading="lazy" width="960" height="540"><div><h2>Nông trại Khô Lâu</h2><p>361 loại cây và hoa, một ngôi làng 38 người, hầm mỏ, biển khơi và đảo hoang. Mỗi cây mang một từ hoặc mẫu ngữ pháp.</p>
     <div class="hang"><button type="button" class="nut chinh" data-game="nongtrai"><b>Ra vườn</b></button></div></div></article>
   </div>
   <section class="the ontap" id="trum"></section>
@@ -446,7 +448,7 @@ function speak(w){try{if(muted)return;speechSynthesis.cancel();const u=new Speec
 let room=null,me=0,cur=null,tmr=null,locked=false,stage=1,endT=0,typed='',SL=1;
 const want=new URLSearchParams(location.search).get('room');
 $('#nm').value=localStorage.nm||'';
-if(!want)$('#join').classList.add('hidden');else $('#join').textContent='Vào phòng '+want.toUpperCase()+' của bạn bè';
+if(!want)$('#join').classList.add('hidden');else{$('#join').classList.remove('hidden');$('#join').textContent='Vào phòng '+want.toUpperCase()+' của bạn bè'}
 const nm=()=>(localStorage.nm=$('#nm').value.trim().slice(0,14)||'Chiến binh');
 // mã bí mật của tab này: mất mạng / tải lại trang giữa trận thì quay lại đúng chỗ cũ
 const TOK=sessionStorage.vbtok||(sessionStorage.vbtok=Math.random().toString(36).slice(2)+Date.now().toString(36));
