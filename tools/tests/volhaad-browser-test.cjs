@@ -11,7 +11,7 @@ const SHOTS = process.env.VH_SHOTS || '/tmp';
     p.on('pageerror', e => { errors.push(String(e)); console.error(e); });
     p.on('console', m => { if (m.type() === 'error') { errors.push(m.text()); console.error(m.text()); } });
     p.on('response', r => { if (r.status() >= 400 && /volhaad/.test(r.url())) failed.push(r.url() + ' ' + r.status()); });
-    await p.goto('http://127.0.0.1:3000'); await p.click('#tbtn');
+    await p.goto('http://127.0.0.1:3000'); await p.click('#dh [data-m=tdau]'); await p.click('#tbtn');
     await p.locator('#tpicks .tk').filter({ hasText: 'Volhaad' }).click();
     await p.evaluate(() => {
       const fx = document.querySelector('#fx');

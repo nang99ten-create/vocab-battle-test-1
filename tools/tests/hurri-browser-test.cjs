@@ -16,7 +16,7 @@ const SHOTS = process.env.SHOTS;
       p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errors.push(m.text()); });
       p.on('response', r => { if (r.status() >= 400 && /hurri/.test(r.url())) failed.push(r.url() + ' ' + r.status()); });
       await p.goto('http://127.0.0.1:3000');
-      await p.click('#tbtn');
+      await p.click('#dh [data-m=tdau]'); await p.click('#tbtn');
       await p.locator('#tpicks .tk').filter({ hasText: 'Hurri' }).click();
       await p.waitForTimeout(5000);
       const idleKnives = await p.evaluate(() => document.querySelectorAll('#cam .hk-kn').length);

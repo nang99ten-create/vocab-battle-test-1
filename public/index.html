@@ -2,6 +2,8 @@
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="image" href="/sprites/nha/vuon-nho.webp" media="(max-width:700px)"><link rel="preload" as="image" href="/sprites/nha/vuon.webp" media="(min-width:700.1px)">
 <meta name="theme-color" content="#140d1f">
+<script>/* giữ chỗ cho các mục chờ code điền, để trang không nhảy. Chiều cao thật của lần trước được nhớ lại */
+(function(){var I=['hnds','vdnha','nv','tuan','so3'],w=innerWidth,m=0,E=function(i){return document.getElementById(i)};try{m=JSON.parse(localStorage.vbcao||'0')}catch(e){}var h=m&&m.w===w?m.h:w<380?[136,249,73,48,0]:w<=600?[136,227,73,52,0]:w<=800?[112,205,73,44,0]:[112,0,73,55,0],s=document.createElement('style'),nho=function(){var H=I.map(function(i){var e=E(i);return e?Math.round(e.getBoundingClientRect().height):0});if(H[0]>20)try{localStorage.vbcao=JSON.stringify({w:innerWidth,h:H})}catch(e){}};s.textContent=I.map(function(i,k){return h[k]?'#'+i+'{min-height:'+h[k]+'px}':''}).join('');document.head.appendChild(s);addEventListener('load',function(){setTimeout(function(){s.remove();nho()},2500)});addEventListener('pagehide',nho)})()</script>
 <style>
 :root{--ink:#0e1230;--or:#ff9d00;--gy:340px;--k:.56}
 *{box-sizing:border-box}
@@ -195,7 +197,7 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
    <button type="button" id="nvbtn" aria-label="Đổi ảnh đại diện"><img id="nvimg" alt=""></button>
    <div class="hoso"><div class="tenn"><span class="mat" id="mat"></span><input id="nm" maxlength="14" placeholder="Nhập tên của bạn" autocomplete="nickname" aria-label="Tên trong trận"></div>
     <p id="capn"></p><div class="xp"><i id="xpb"></i></div><p id="xpt"></p></div>
-   <dl class="so3"><div><dt>Từ đã học</dt><dd id="stu">0</dd></div><div id="sngon"></div><div><dt>Sao</dt><dd id="ssao">0</dd></div><div><dt>Trận thắng</dt><dd id="swin">0/0</dd></div><div><dt>Tỉ lệ thắng</dt><dd id="srate">0%</dd></div></dl></section>
+   <dl class="so3" id="so3"><div><dt>Từ đã học</dt><dd id="stu">0</dd></div><div id="sngon"></div><div><dt>Sao</dt><dd id="ssao">0</dd></div><div><dt>Trận thắng</dt><dd id="swin">0/0</dd></div><div><dt>Tỉ lệ thắng</dt><dd id="srate">0%</dd></div></dl></section>
   <button class="nut chinh hidden" id="join">Vào phòng</button>
   <div class="trang">
   <section class="the homnay" aria-label="Nhiệm vụ hôm nay"><div class="thk"><h2>Nhiệm vụ hôm nay</h2><button type="button" class="chu" id="ngdoi">Chọn ngôn ngữ</button></div><div id="hnds"></div></section>
@@ -206,8 +208,6 @@ input,select{background:rgba(6,8,28,.75);border:2px solid #4a58c8;border-radius:
    <section class="the diem" aria-label="Điểm danh"><div class="lua"><b id="chuoi">0</b><span>ngày học<br>liên tiếp</span></div><ol id="tuan"></ol><button class="nut" id="ddanh">Điểm danh hôm nay</button><p id="ddghi"></p></section>
   </div>
   </div>
-  <script>/* giữ chỗ cho các mục chờ code điền, để trang không nhảy. Chiều cao thật của lần trước được nhớ lại */
-(function(){var I=['hnds','vdnha','nv','tuan'],w=innerWidth,m=0,E=function(i){return document.getElementById(i)};try{m=JSON.parse(localStorage.vbcao||'0')}catch(e){}var h=m&&m.w===w?m.h:w<380?[136,249,73,48]:w<=600?[136,227,73,52]:w<=800?[112,205,73,44]:[112,0,73,55],nho=function(){var H=I.map(function(i){return Math.round(E(i).getBoundingClientRect().height)});if(H[0]>20)try{localStorage.vbcao=JSON.stringify({w:innerWidth,h:H})}catch(e){}};I.forEach(function(i,k){if(h[k])E(i).style.minHeight=h[k]+'px'});addEventListener('load',function(){setTimeout(function(){I.forEach(function(i){E(i).style.minHeight=''});nho()},2500)});addEventListener('pagehide',nho)})()</script>
   <nav class="phu"><button data-d="dStory">Chuyện gì đã xảy ra?</button><button data-d="dAbout">Về chúng tôi</button><a href="/rieng-tu.html">Quyền riêng tư</a><p class="nguoilam">Founder <b>Nguyễn Quốc Hùng</b><span>CEO <b>Nguyễn Đức Duy</b></span></p></nav>
  </div>
  <div id="tdau" class="hidden">

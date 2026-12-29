@@ -22,7 +22,7 @@ const PLAN = {
       p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errors.push(m.text()); });
       p.on('response', r => { if (r.status() >= 400 && /cinder/.test(r.url())) failed.push(r.url() + ' ' + r.status()); });
       await p.goto(process.env.URL || 'http://127.0.0.1:3000');
-      await p.click('#tbtn');
+      await p.click('#dh [data-m=tdau]'); await p.click('#tbtn');
       await p.locator('#tpicks .tk').filter({ hasText: 'Cinder Magma' }).click();
       await p.waitForTimeout(2500);
       for (const foe of env('FOES', ['nom', 'Richter', 'Ariael'])) for (const side of env('SIDES', ['0', '1']).map(Number)) {
