@@ -40,3 +40,9 @@ Kiểu vẽ ban đầu: pixel 16×16, nhìn từ trên xuống, nay là kiểu m
 - Cây dại ngoài làng: `nt-dat.js` gán `l` (mã cây to) theo toạ độ, không đụng thứ tự số ngẫu nhiên nên bản lưu cũ không lệch.
 - Tầm nhìn: `MUCZ`, `mucZ`, lưu ở `ntzoom`. Máy chậm thì `doMay` tự hạ độ nét.
 - `nt-loi.js`: 558 câu thoại (riêng từng người, theo giờ, theo mức thân, khen, chuyện hàng xóm, lễ hội) và câu hỏi có 3 cách trả lời.
+
+# Chơi chung (29/12/2026)
+- Máy chủ: `choi-chung.js` (dùng chung cho `server.js` và `worker/index.js`): phòng tới 4 người, mã 5 ký tự, chỉ chuyển tin. Rớt mạng giữ ghế 60 giây. Đường truyền phía trang: `public/chung-mang.js`. Link mời `/?choi=nt-<mã>` do `ban-sung-mo.js` xử lý.
+- `public/nt-chung.js`: nông trại của chủ phòng là thế giới chung. Mỗi 0,3 giây so với bản nhớ rồi gửi chỗ đã đổi: ô ruộng, đồ đặt gửi giá trị mới; tiền, kinh nghiệm, túi đồ gửi phần cộng thêm nên hai người cùng kiếm không mất. Khoá mới trong `S` muốn dùng chung thì thêm vào `KHOAO`, `DEM`, `CO` hoặc `LE`; của riêng thì thêm vào `RIENG`.
+- Khách: nông trại của khách giữ nguyên (`S0`), từ học và độ thân của khách nằm trong `S.khach[mã]` của chủ phòng. Đủ mọi người ngủ mới sang ngày.
+- Bài thử: `tools/tests/nong-trai-chung-browser-test.cjs`.

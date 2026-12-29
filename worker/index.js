@@ -6,6 +6,7 @@
  */
 import { makeGame } from '../game.js';
 import { makeDau } from '../dau-phong.js';
+import { makeChung } from '../choi-chung.js';
 import { makeTaiKhoan } from '../tai-khoan.js';
 import { makeVideo } from '../hoc-video.js';
 import { duong } from '../dang-nhap.js';
@@ -92,6 +93,7 @@ export class Game {
     const taiCau = async k => { const r = await env.ASSETS.fetch('https://trong/hoc/' + k + '.json'); if (!r.ok) throw new Error('hoc ' + r.status); return r.json(); };
     this.game = makeGame(this.io, () => VOCAB, MAX_CHARS, HOC, kho.phong, taiCau);
     this.dau = makeDau(this.io);
+    this.chung = makeChung(this.io);
     this.tk = makeTaiKhoan(kho, env);
     this.vd = makeVideo(kho, env);
     this.timer = null;
@@ -118,7 +120,7 @@ export class Game {
     };
     s.rooms.add(id);
     this.socks.set(id, s);
-    this.game.onConnection(s); this.dau.onConnection(s); this.tk.onConnection(s); this.vd.onConnection(s);
+    this.game.onConnection(s); this.dau.onConnection(s); this.tk.onConnection(s); this.vd.onConnection(s); this.chung.onConnection(s);
     this.send(s, JSON.stringify({ e: '__id', d: id }));
     ws.addEventListener('message', ev => {
       let m;
