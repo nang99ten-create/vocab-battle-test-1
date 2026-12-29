@@ -1,6 +1,6 @@
 # Nông trại Tiểu Khô Lâu: thiết kế đã được người dùng duyệt (29/12/2026)
 
-Kiểu vẽ: pixel 16×16, nhìn từ trên xuống, tự vẽ bằng code (`co.js` bộ cọ, `vat.js` các vật, `canh.js` cảnh mẫu đã duyệt). Không chép hình game khác.
+Kiểu vẽ ban đầu: pixel 16×16, nhìn từ trên xuống, nay là kiểu mịn (xem cuối tài liệu), tự vẽ bằng code (`co.js` bộ cọ, `vat.js` các vật, `canh.js` cảnh mẫu đã duyệt). Không chép hình game khác.
 
 ## Từ và ngữ pháp
 - Mua hạt ở cửa hàng, trồng xuống thì mục học mới hiện ra. Mỗi mục chỉ gắn với MỘT cây trong cả game.
@@ -22,4 +22,21 @@ Kiểu vẽ: pixel 16×16, nhìn từ trên xuống, tự vẽ bằng code (`co.
 - Bản lưu `S` nằm ở `vbnt:<tài khoản>` trên máy và khóa `nt` trong bảng `hoc` trên máy chủ (sự kiện `nt:lay`, `nt:luu`, có số bản để máy cũ không chép đè máy mới).
 - Thêm loại mới: thêm một dòng vào bảng (`BANG`, `VAT`, `CA`, `TO`, `KIEU`, `NG`). Mã món = vị trí trong bảng, nên chỉ được THÊM VÀO CUỐI, không chèn giữa, nếu không túi đồ của người chơi bị đổi món.
 - Bài thử: `tools/tests/nong-trai-test.cjs`, `tools/tests/nong-trai-browser-test.cjs`.
-- Chưa làm: vào trong nhà, nhạc riêng từng khu, lễ hội theo mùa.
+
+# Đợt làng lớn (29/12/2026, theo yêu cầu của người dùng)
+- Bản đồ ngoài trời 192×96 ô, lưới chung 192×186: hàng 96 trở xuống là các phòng trong nhà (`nt-phong.js`) và ba đảo (`nt-dao.js`). `nt-dat.js` có bảng `NHA` (19 nhà dân, mỗi nhà 2 người), `TIEM` (8 tiệm), `CHO` (chỗ có tên trên bản đồ), `CHUONG` (chỗ xây chuồng).
+- Bản lưu `v: 2`. `doiMap()` đổi bản cũ (rộng 128 ô) sang bản mới. Mã món vẫn là vị trí trong bảng: chỉ thêm vào CUỐI.
+- Tệp mới: `nt-ve-nguoi.js` (chân dung, người đi bộ, 4 bộ đồ theo mùa), `nt-ca.js` (204 cá, 59 đồ lượm), `nt-nha.js` (nhà làng, tiệm, đồ ngoài phố), `nt-doi.js` (chuyện đời theo năm, lời theo mùa, sinh nhật, 8 lễ hội, giờ giấc), `nt-hoi.js` (sân hội, 4 trò chơi, pháo hoa, lịch), `nt-bando.js` (bản đồ nhỏ và to), `nt-net.js` (nền đất và luồng vẽ riêng).
+- Độ nét: xem mục "Kiểu vẽ mịn" ở dưới.
+- Bóng đổ theo giờ (`bongDo`), cây đung đưa (`veDua`), nắng sớm và viền tối (`nangVien`).
+- Điều khiển: chuột phải để thu hoạch, rung cây, nhặt đồ, vào cửa, nói chuyện. Chuột trái để đi và dùng đồ đang cầm. Chạm thì làm được cả hai. E túi, M bản đồ, N nhiệm vụ, L lịch, T thư, F dùng, Shift chạy.
+- Mua bán phải tới đúng tiệm: hạt (`hat`), lò rèn (`ren`), trang trí (`tri`), hoa và quà (`hoa`), cây giống (`cay`), con giống (`thu`), thư viện (`sach`), cá (`ca`).
+
+# Kiểu vẽ mịn (29/12/2026, người dùng chọn mẫu A, cây to hơn, có nút phóng to thu nhỏ)
+- Hình vẽ bằng toạ độ gốc (16 đơn vị một ô) nhưng có hệ số `Z` của `nt-co.js`: `CO.datZ(8)` thì mỗi đơn vị có 8 điểm. Trang chính vẽ nháp ở Z = 1 (biểu tượng, chân dung Z = 2), luồng riêng vẽ ở Z = 8 rồi làm mượt mép còn K = 4 điểm mỗi đơn vị (máy ít bộ nhớ K = 3) và thay vào.
+- `nt-hinh.js`: mỗi hình có một công thức `H[tên](...số)`. Trong game gọi `hinh(khoá, tên, ...số)`. Thêm hình mới thì thêm công thức ở đây, đừng vẽ thẳng trong `nong-trai.js`.
+- `nt-net.js`: `mangMin` vẽ nền theo mảng 256×256 đơn vị; cũng là tệp chạy trong Worker (danh sách tệp Worker cần nạp là `TEPVE` trong `nong-trai.js`). Trên web thật, hình vẽ xong cất ở IndexedDB `nt-hinh-<bản>` nên lần sau mở là có ngay.
+- Bộ cọ: `mem` pha giữa hai nấc màu, `gach`, `go`, `thanCay`, `bong`, `laN`, `phongTo` (vẽ to hơn mà lá vẫn mịn), `doiMau` (đổi dải màu, dùng cho con vật cùng dáng khác màu).
+- Cây dại ngoài làng: `nt-dat.js` gán `l` (mã cây to) theo toạ độ, không đụng thứ tự số ngẫu nhiên nên bản lưu cũ không lệch.
+- Tầm nhìn: `MUCZ`, `mucZ`, lưu ở `ntzoom`. Máy chậm thì `doMay` tự hạ độ nét.
+- `nt-loi.js`: 558 câu thoại (riêng từng người, theo giờ, theo mức thân, khen, chuyện hàng xóm, lễ hội) và câu hỏi có 3 cách trả lời.
