@@ -48,6 +48,11 @@
 
   /* biển hiệu của các tiệm */
   const BIEN = {
+    bep: (p, x, y) => { p.khoi(x, y + 1.6, 7, 4.6, R.do, { tu: 1 }).r(x - 7.4, y - 1.4, 14.8, 2, R.tra[4]); for (const q of [-3, 1, 4]) p.duong(x + q, y - 3, x + q + 1, y - 6.4, R.da[3], .9); },
+    ao: (p, x, y) => { p.r(x - 4, y - 5, 8, 11, R.lam[3]).r(x - 8, y - 5, 4, 4, R.lam[3]).r(x + 4, y - 5, 4, 4, R.lam[2]).r(x - 2, y - 5, 4, 1.6, R.tra[5]).r(x - 4, y + 2, 8, 1.4, R.vang[4]); },
+    kiem: (p, x, y) => { for (const k of [-1, 1]) p.duong(x - k * 7, y + 5, x + k * 6, y - 6, R.da[4], 2.2).duong(x - k * 6.6, y + 1.4, x - k * 3, y + 4.6, R.vang[3], 1.8); },
+    pet: (p, x, y) => { p.khoi(x, y + 1, 6, 5, R.cam, { tu: 2 }); for (const k of [-1, 1]) p.khoi(x + k * 5, y - 4, 2.2, 3, R.cam, { tu: 1 }).tron(x + k * 2.2, y, 1, 1.2, DEN); p.tron(x, y + 2.6, 1.3, 1, DEN); },
+    thuoc: (p, x, y) => { p.khoi(x, y + 1.6, 5.4, 4.6, R.hon, { tu: 1 }).r(x - 1.8, y - 6, 3.6, 5, R.tra[4]).r(x - 2.6, y - 7, 5.2, 1.8, G[3]).r(x - .8, y - .4, 1.6, 4.4, 0xffffff).r(x - 2.2, y + 1, 4.4, 1.6, 0xffffff); },
     hat: (p, x, y) => { p.duong(x, y + 5, x, y - 2, R.la[2], 2).la(x, y, x - 8, y - 5, 3, R.la).la(x, y, x + 8, y - 5, 3, R.la); },
     ren: (p, x, y) => { p.duong(x - 7, y + 5, x + 3, y - 3, G[3], 3).r(x - 1, y - 7, 9, 5, R.da[3]).r(x - 1, y - 7, 9, 1, R.da[5]); },
     tri: (p, x, y) => { go(p, x - 14, y - 1, 13, 2, R.go, 0, 1, 3.4); for (const a of [-13, -4]) go(p, x + a, y + 1, 1.8, 5.4, R.go, 1, a, 2.6); bong(p, x - 7.6, y - 3.4, 2, R.hog); go(p, x + 3, y - 6, 2, 12.4, R.do, 1, 3, 3.4); go(p, x + 3, y, 9, 2, R.do, 0, 4, 3.6); go(p, x + 10.2, y + 1.4, 1.8, 5, R.do, 1, 5, 2.8); },
@@ -56,7 +61,7 @@
     hoa: (p, x, y) => hoa9(p, x, y, R.hog, 1.6), ca: (p, x, y) => { p.khoi(x + 1, y, 7, 4, R.xanh, { tu: 2 }); for (let i = 0; i < 5; i++) p.r(x - 11 + i, y - 4 + i, 1, 9 - i * 2, R.xanh[3]); p.s(x + 5, y - 1, DEN); },
     sach: (p, x, y) => { p.r(x - 9, y - 5, 9, 10, R.tra[5]).r(x + 1, y - 5, 9, 10, R.tra[4]).r(x, y - 5, 1, 11, R.do[2]); for (let i = 0; i < 3; i++) p.r(x - 7, y - 3 + i * 3, 5, 1, R.da[2]).r(x + 3, y - 3 + i * 3, 5, 1, R.da[2]); }, chuong: (p, x, y) => p.r(x - 5, y - 4, 10, 8, R.long[4]).r(x - 4, y - 2, 2, 2, DEN).r(x + 2, y - 2, 2, 2, DEN).r(x - 3, y + 2, 6, 3, R.heo[3])
   };
-  V.tiem = (ma, mua) => V.nha({ kieu: { tri: 1, hoa: 1, sach: 1 }[ma] || 0, tiem: 1, rong: 108, mua, s: ma.length + ma.charCodeAt(0), bien: BIEN[ma], ...{ hat: { mai: R.la, tuong: R.kem, cua: R.cam, bat: R.la }, ren: { mai: R.da, tuong: R.bo, cua: R.do9, bat: R.do, phu: R.nau }, tri: { mai: R.tim, tuong: R.kem, cua: R.vang, bat: R.tim }, cay: { mai: R.thong, tuong: R.tra, cua: R.la, bat: R.co }, thu: { mai: R.do9, tuong: R.kem, cua: R.nau, bat: R.cam }, hoa: { mai: R.hog, tuong: R.tra, cua: R.hon, bat: R.hog }, ca: { mai: R.lam, tuong: R.bang9, cua: R.xanh, bat: R.lam }, sach: { mai: R.ngoi, tuong: R.kem, cua: R.bo, bat: R.ngoi } }[ma] });
+  V.tiem = (ma, mua) => V.nha({ kieu: { tri: 1, hoa: 1, sach: 1, ao: 1, thuoc: 1 }[ma] || 0, tiem: 1, rong: 108, mua, s: ma.length + ma.charCodeAt(0), bien: BIEN[ma], ...{ hat: { mai: R.la, tuong: R.kem, cua: R.cam, bat: R.la }, ren: { mai: R.da, tuong: R.bo, cua: R.do9, bat: R.do, phu: R.nau }, tri: { mai: R.tim, tuong: R.kem, cua: R.vang, bat: R.tim }, cay: { mai: R.thong, tuong: R.tra, cua: R.la, bat: R.co }, thu: { mai: R.do9, tuong: R.kem, cua: R.nau, bat: R.cam }, hoa: { mai: R.hog, tuong: R.tra, cua: R.hon, bat: R.hog }, ca: { mai: R.lam, tuong: R.bang9, cua: R.xanh, bat: R.lam }, sach: { mai: R.ngoi, tuong: R.kem, cua: R.bo, bat: R.ngoi }, bep: { mai: R.do, tuong: R.kem, cua: R.la, bat: R.vag }, ao: { mai: R.dao, tuong: R.tra, cua: R.lam, bat: R.lam }, kiem: { mai: R.den9, tuong: R.da, cua: R.do9, bat: R.den, phu: R.nau }, pet: { mai: R.cam, tuong: R.kem, cua: R.hon, bat: R.cam }, thuoc: { mai: R.hon, tuong: R.tra, cua: R.la, bat: R.hon } }[ma] });
 
   /* ================= CẢNH ================= */
   const O9 = (w, h, cx, cy, f, b, vien = .75) => { const p = new P(w, h); f(p); if (vien) p.vien(vien); return { p, cx, cy, bong: b }; };
