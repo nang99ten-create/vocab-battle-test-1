@@ -1,0 +1,151 @@
+# nghe lỏm hai người nói chuyện: @điều kiện, tiêu đề. A, B là hai người; ! câu hỏi hiểu bài
+@moi Hẹn đi xem phim
+A 明日の映画、何時だっけ？ = Phim ngày mai mấy giờ nhỉ?
+B 二時半。駅の前に二時ね。 = Hai rưỡi. Trước ga lúc hai giờ nhé.
+A 了解。ポップコーンは塩とキャラメル、どっち？ = Ok. Bắp rang vị muối hay caramel?
+B 半分ずつ！ = Mỗi thứ một nửa! ~cuoi
+! Họ hẹn gặp nhau lúc mấy giờ? = 2 giờ = 2 giờ rưỡi = 1 giờ rưỡi
+t 映画 えいが phim
+
+@moi Đồng nghiệp mới
+A 新しい人、どう？ = Người mới thế nào?
+B 静かだけど、仕事は早いよ。 = Ít nói, nhưng làm việc nhanh lắm.
+A へえ。昼ご飯、誘ってみようか。 = Vậy à. Rủ đi ăn trưa thử nhỉ.
+B さっき、一人で牛丼三つ食べてた。 = Lúc nãy một mình ăn ba tô cơm bò. ~ngac
+! Người mới vào làm thế nào? = Ít nói nhưng làm nhanh = Nói nhiều nhưng làm chậm = Hay đi muộn
+t 誘う さそう rủ
+
+@moi Cuộc thi nấu ăn trong nhà
+A うちの夫、カレーに納豆を入れたのよ。 = Ông nhà tôi cho natto vào cà ri đấy.
+B あら、うちはチョコレートよ。 = Ôi, nhà tôi thì sô cô la.
+A で、おいしかった？ = Thế có ngon không?
+B くやしいけど、おいしかった。 = Tức cái là ngon. ~cuoi
+! Chồng ai đó đã cho gì vào cà ri? = Natto và sô cô la = Sữa và trứng = Cá và táo
+t 夫 おっと chồng (của mình)
+
+@moi Chuẩn bị thi
+A ねえ、テスト勉強した？ = Này, học thi chưa?
+B 全然！昨日、部屋の掃除しちゃった。 = Chưa gì! Hôm qua đi dọn phòng mất.
+A わかる。テストの前って、掃除したくなるよね。 = Hiểu luôn. Trước khi thi tự nhiên muốn dọn dẹp.
+B 部屋はきれい、頭は空っぽ。 = Phòng thì sạch, đầu thì rỗng. ~cuoi
+! Hôm qua người kia đã làm gì? = Dọn phòng = Học bài = Đi chơi
+t 掃除 そうじ dọn dẹp
+
+@toi Tiệc cuối năm
+A 部長、また歌ってたね。 = Trưởng phòng lại hát nhỉ.
+B 同じ歌を三回もね。 = Hát tận ba lần một bài.
+A でも、払ってくれたのも部長だよ。 = Nhưng người trả tiền cũng là trưởng phòng.
+B …いい歌だったな。 = …Bài hát hay thật. ~cuoi
+! Ai đã trả tiền bữa tiệc? = Trưởng phòng = Mỗi người tự trả = Nhân viên mới
+t 部長 ぶちょう trưởng phòng
+t 歌う うたう hát
+
+@moi Chọn quà
+A 母の日、何あげる？ = Ngày của mẹ tặng gì?
+B 去年は花。今年は、一緒に温泉に行く。 = Năm ngoái tặng hoa. Năm nay đi suối nước nóng cùng mẹ.
+A いいなあ。うちは「物より電話して」だって。 = Hay quá. Mẹ mình thì bảo "gọi điện hơn là tặng quà".
+B それ、一番簡単で、一番難しいやつ。 = Cái đó dễ nhất mà cũng khó nhất. ~cuoi
+! Năm nay người kia sẽ làm gì cho mẹ? = Đi suối nước nóng cùng mẹ = Tặng hoa = Gọi điện thoại
+t 温泉 おんせん suối nước nóng
+
+@sang Trên đường đi làm
+A 今日、暑くなるらしいよ。 = Nghe nói hôm nay nóng lên đấy.
+B えっ、コート着てきちゃった。 = Hả, mình mặc áo khoác dày rồi.
+A 会社に置いとけば？明日また寒いって。 = Để ở công ty đi? Mai lại lạnh mà.
+B この季節、服がわからない… = Mùa này chẳng biết mặc gì… ~buon
+! Thời tiết ngày mai thế nào? = Lại lạnh = Nóng hơn = Có mưa
+t 着る きる mặc
+
+@moi Tìm nhà
+A 部屋、決まった？ = Tìm được phòng chưa?
+B 駅から二十分だけど、家賃が安いの。 = Cách ga hai mươi phút, nhưng tiền nhà rẻ.
+A 毎日二十分？いい運動だね。 = Ngày nào cũng hai mươi phút? Vận động tốt đấy.
+B 雨の日のことは、考えないようにしてる。 = Mình cố không nghĩ đến ngày mưa. ~cuoi
+! Phòng mới có ưu điểm gì? = Tiền nhà rẻ = Gần ga = Rộng rãi
+t 家賃 やちん tiền thuê nhà
+
+@moi Ăn kiêng
+A 今日から甘い物、やめる。 = Từ hôm nay mình bỏ đồ ngọt.
+B 昨日もそう言ってたよ。 = Hôm qua cậu cũng nói vậy.
+A 昨日は…練習。 = Hôm qua là… tập dượt.
+B あ、あそこ、ケーキ半額だって。 = A, đằng kia bánh kem giảm nửa giá kìa.
+A …明日から！ = …Bắt đầu từ mai! ~cuoi
+! Vì sao kế hoạch bỏ đồ ngọt lại dời? = Thấy bánh kem giảm nửa giá = Vì trời mưa = Vì bạn rủ đi ăn mì
+t 甘い物 あまいもの đồ ngọt
+
+@nang Ra công viên
+A お弁当、忘れてないよね？ = Không quên cơm hộp đó chứ?
+B 持ったよ。水筒も、シートも。 = Mang rồi. Bình nước, tấm trải nữa.
+A で、子供は？ = Thế còn con đâu?
+B …あ、まだ玄関！ = …A, vẫn ở cửa! ~ngac
+! Họ quên cái gì (ai)? = Đứa con = Cơm hộp = Bình nước
+t 水筒 すいとう bình nước
+
+@moi Đi khám răng
+A 歯医者、行った？ = Đi nha sĩ chưa?
+B 行ったよ。虫歯が三本も。 = Đi rồi. Sâu tận ba cái.
+A 痛かった？ = Đau không?
+B 治療より、値段が痛かった。 = Đau vì giá tiền hơn là chữa răng. ~cuoi
+! Có mấy cái răng sâu? = Ba cái = Hai cái = Một cái
+t 虫歯 むしば răng sâu
+t 値段 ねだん giá tiền
+
+@moi Mèo hoang
+A またあの黒猫、うちの庭で寝てた。 = Con mèo đen đó lại ngủ trong vườn nhà tôi.
+B うちでは「クロ」って呼んでるよ。 = Nhà tôi gọi nó là "Kuro".
+A え、うちは「社長」。 = Ơ, nhà tôi gọi là "Giám đốc".
+B 三軒目では何だろうね。 = Không biết nhà thứ ba gọi là gì nhỉ. ~cuoi
+! Con mèo đen có mấy cái tên trong câu chuyện? = Hai tên = Một tên = Ba tên
+t 庭 にわ khu vườn
+
+@toi Lỡ tàu
+A 終電、何時？ = Chuyến cuối mấy giờ?
+B 十一時五十二分。今、五十分。 = Mười một giờ năm hai. Giờ là năm mươi.
+A 走る？ = Chạy không?
+B 走る！！ = Chạy!! ~ngac
+! Còn bao nhiêu phút nữa tàu chạy? = 2 phút = 12 phút = 50 phút
+t 終電 しゅうでん chuyến tàu cuối
+
+@moi Hỏi về Việt Nam
+A 来月、ベトナムに行くんだ。 = Tháng sau mình đi Việt Nam.
+B いいなあ！何を食べるの？ = Thích thế! Ăn gì?
+A フォーとバインミー。コーヒーも甘くて濃いんだって。 = Phở với bánh mì. Cà phê cũng ngọt và đậm nữa.
+B 観光は？ = Còn tham quan?
+A …それも食べた後で。 = …Ăn xong rồi tính. ~cuoi
+! Tháng sau người này đi đâu? = Việt Nam = Thái Lan = Hàn Quốc
+t 観光 かんこう tham quan
+t 濃い こい đậm, đặc
+
+@moi Khu phố có quán mới
+A 角の店、また変わったね。 = Cái tiệm ở góc lại đổi rồi.
+B 前はタピオカ、その前はからあげ。 = Trước là trà sữa, trước nữa là gà rán.
+A 次は何？ = Giờ là gì?
+B 餃子の無人販売だって。 = Nghe nói bán há cảo không người bán. ~cuoi
+! Bây giờ tiệm đó bán gì? = Há cảo = Trà sữa = Gà rán
+t 角 かど góc đường
+
+@mua Quên ô
+A 傘、置き忘れたの今月何本目？ = Tháng này cậu quên cái ô thứ mấy rồi?
+B 四本目。もう百円ショップのしか買わない。 = Cái thứ tư. Giờ mình chỉ mua ô tiệm trăm yên.
+A 名前を書いたら？ = Viết tên vào đi?
+B 書いたら、恥ずかしくて取りに行けない。 = Viết rồi thì ngại không dám đi lấy. ~cuoi
+! Tháng này người đó quên mấy cái ô? = Bốn cái = Ba cái = Một cái
+t 恥ずかしい はずかしい xấu hổ, ngại
+
+@moi Học bơi
+A 四十歳で水泳を始めたんですよ。 = Bốn mươi tuổi tôi mới bắt đầu học bơi đấy.
+B すごいですね！何メートル泳げますか？ = Giỏi quá! Bơi được mấy mét rồi?
+A 五メートル。でも、先月はゼロでした。 = Năm mét. Nhưng tháng trước là số không.
+B 来年は海ですね。 = Sang năm là ra biển nhỉ. ~cuoi
+! Bây giờ người đó bơi được bao xa? = 5 mét = 50 mét = Chưa bơi được
+t 始める はじめる bắt đầu
+t 泳ぐ およぐ bơi
+
+@ngay Trả hàng
+A これ、サイズが合わなくて。返品できるかな。 = Cái này không vừa cỡ. Trả lại được không nhỉ.
+B レシートある？ = Có hóa đơn không?
+A 財布の中に…あれ、これ全部レシートだ。 = Trong ví… Ủa, toàn là hóa đơn.
+B お金は？ = Tiền đâu? ~ngac
+! Trong ví có gì? = Toàn hóa đơn = Nhiều tiền = Vé tàu
+t 返品 へんぴん trả hàng
+t 財布 さいふ cái ví

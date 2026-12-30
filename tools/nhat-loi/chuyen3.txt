@@ -1,0 +1,183 @@
+@uo 0 Cá hôm nay
+らっしゃい！今日はアジがいいよ！ = Mời vào! Hôm nay cá nục ngon lắm! ~cuoi
+* どうやって食べますか？ = Ăn thế nào ạ? >> 新鮮だから刺身！塩焼きもおいしいよ。 = Tươi nên ăn sống! Nướng muối cũng ngon.
+* 骨が苦手なんです。 = Cháu ngại xương ạ. >> じゃあ、おじさんが取ってやる！ = Vậy để chú gỡ cho! ~cuoi
+* 見ているだけです。 = Cháu xem thôi ạ. >> 見るだけならタダだよ！ = Xem thì miễn phí! ~cuoi
+t 新鮮 しんせん tươi
+t 骨 ほね xương
+
+@uo 0 Làm cá giúp
+丸ごと一匹、どうする？ = Nguyên con này làm sao đây?
+? Nhờ: cắt thành ba lát giúp cháu
++ 三枚におろしてください。 = Lọc giúp cháu thành ba miếng ạ.
+- 三枚におこしてください。 = Đánh thức ba tờ giúp cháu ạ. = 起こす là đánh thức, lọc cá là おろす
+- 三枚に遅れてください。 = Trễ ba tờ giúp cháu ạ. = 遅れる là trễ
+あいよ！頭はスープにしな。いい味が出るよ。 = Có ngay! Đầu thì nấu canh. Ngọt nước lắm. ~cuoi
+t 一匹 いっぴき một con
+t 味 あじ vị
+
+@uo 1 Chợ cá sáng sớm
+三時に起きて、海まで行ってきたんだ。 = Ba giờ chú dậy ra tận biển đấy.
+* 眠くないですか？ = Chú không buồn ngủ ạ? >> 魚の顔を見たら、目が覚めるよ。 = Thấy mặt con cá là tỉnh luôn. ~cuoi
+* 船にも乗りますか？ = Chú có đi thuyền không ạ? >> 乗らない！おじさん、船に弱いんだ。 = Không! Chú say sóng. ~cuoi
+t 起きる おきる thức dậy
+
+@uo 2 Mèo trộm cá
+また黒猫にやられた！今月三回目だ！ = Lại bị con mèo đen trộm! Tháng này lần thứ ba! ~ngac
+* 怒ってますか？ = Chú giận ạ? >> …いや、実は小さいのを一匹、わざと置いとくんだ。 = …Không, thật ra chú cố ý để sẵn một con nhỏ. ~cuoi
+* 頭のいい猫ですね。 = Con mèo khôn ghê. >> 一番高いのを選ぶんだよ！ = Nó chọn đúng con đắt nhất ấy! ~buon
+t 盗む ぬすむ ăn trộm
+t 怒る おこる giận
+
+@emi 0 Bánh mới ra lò
+ちょうど今、焼けました！ = Vừa ra lò xong!
+* いい匂い！ = Thơm quá! >> この匂いで、隣の人も起きるんですって。 = Nghe nói hàng xóm cũng dậy vì mùi này. ~cuoi
+* 一番人気は？ = Loại nào bán chạy nhất ạ? >> カレーパンです。十分でなくなりますよ。 = Bánh mì cà ri. Mười phút là hết. ~cuoi
+t ちょうど ちょうど vừa đúng lúc
+t 焼ける やける nướng chín
+
+@emi 0 Cắt bánh mì
+食パンは、何枚切りにしますか？ = Bánh mì gối cắt mấy lát ạ?
+* 六枚切りで。 = Cắt sáu lát ạ. >> 朝ごはんにちょうどいいですね。 = Vừa cho bữa sáng nhỉ. ~cuoi
+* 四枚切りで！ = Cắt bốn lát ạ! >> 厚いのがお好きなんですね。 = Bạn thích loại dày nhỉ. ~cuoi
+* 切らないでください。 = Đừng cắt ạ. >> 今日中に食べてくださいね。 = Ăn trong hôm nay nhé.
+t 厚い あつい dày
+
+@emi 1 Nướng hỏng
+今日、塩と砂糖を間違えちゃって… = Hôm nay chị nhầm muối với đường… ~buon
+* 食べたんですか？ = Chị ăn rồi ạ? >> 主人が一口食べて、黙って水を飲みました。 = Ông xã cắn một miếng rồi lặng lẽ uống nước. ~cuoi
+* 誰でもありますよ。 = Ai chẳng có lúc vậy. >> 十年やってて初めてです… = Mười năm nay mới bị lần đầu… ~buon
+t 塩 しお muối
+t 砂糖 さとう đường
+t 主人 しゅじん chồng (của mình)
+
+@emi 2 Học làm bánh ở Pháp
+昔、フランスで二年修業したんです。 = Hồi xưa chị học nghề hai năm bên Pháp.
+* 言葉はどうしましたか？ = Tiếng thì sao ạ? >> 最初は「はい」と「これ」だけ！あなたと同じですね。 = Lúc đầu chỉ biết "vâng" với "cái này"! Giống em nhỉ. ~cuoi
+* 帰りたくなりましたか？ = Có muốn về không ạ? >> 毎晩です。でも、パンの匂いは世界中同じでした。 = Đêm nào cũng muốn. Nhưng mùi bánh mì thì khắp nơi giống nhau. ~cuoi
+t 修業 しゅぎょう học nghề
+t 言葉 ことば lời nói, ngôn ngữ
+
+@rina 0 Thử đồ
+それ、かわいいですよね！試着できますよ。 = Cái đó dễ thương nhỉ! Thử được đó ạ. ~cuoi
+? Hỏi: có cỡ to hơn không?
++ もう少し大きいサイズはありますか？ = Có cỡ lớn hơn một chút không ạ?
+- もう少し大きい魚はありますか？ = Có con cá lớn hơn một chút không ạ? = 魚 là cá, tiệm cá ở bên kia cơ
+- もう少し大きい声はありますか？ = Có giọng to hơn một chút không ạ? = 声 là giọng nói
+Lですね。はい、どうぞ。鏡はあちらです。 = Cỡ L nhỉ. Đây ạ. Gương ở đằng kia.
+t 試着 しちゃく mặc thử
+t 鏡 かがみ cái gương
+
+@rina 0 Hợp hay không
+どっちの色がいいと思う？ = Bạn thấy màu nào đẹp?
+* 青が似合うと思います。 = Mình thấy màu xanh hợp. >> 私もそう思ってた！センスいいね。 = Mình cũng nghĩ vậy! Có gu ghê. ~cuoi
+* 赤が好きです。 = Mình thích màu đỏ. >> 元気な色だよね！パーカーもあるよ。 = Màu tràn sức sống! Có cả áo hoodie nữa. ~cuoi
+* どっちも同じかな。 = Mình thấy như nhau. >> えー！全然違うよ！ = Ơ! Khác hẳn mà! ~ngac
+t 似合う にあう hợp (với người)
+t 色 いろ màu sắc
+
+@rina 1 Đồ giảm giá
+来週からセール！でも、いい物は先になくなるよ。 = Tuần sau bắt đầu giảm giá! Nhưng đồ đẹp hết trước đó.
+* 今買うか、待つか… = Mua luôn hay chờ đây… >> わかる、その悩み！私も客の時は同じ。 = Hiểu nỗi khổ đó! Lúc làm khách mình cũng vậy. ~cuoi
+* 何割引ですか？ = Giảm bao nhiêu phần trăm ạ? >> 三割引。コートは半額！ = Giảm ba mươi phần trăm. Áo khoác thì nửa giá! ~cuoi
+! Áo khoác giảm bao nhiêu? = Một nửa = 30% = 20%
+t 割引 わりびき giảm giá
+
+@rina 2 Tóc hồng
+この髪？店長に怒られたけど、もう慣れたみたい。 = Tóc này hả? Bị sếp mắng, mà giờ sếp quen rồi.
+* 似合ってます！ = Hợp với chị lắm! >> ありがと！次は緑にしよっかな。 = Cảm ơn! Lần sau nhuộm xanh lá nhỉ. ~cuoi
+* 痛くなかったですか？ = Có bị rát không ạ? >> ちょっとだけ。おしゃれは我慢！ = Chút xíu. Muốn đẹp phải chịu đau! ~cuoi
+t 我慢 がまん chịu đựng
+t 店長 てんちょう cửa hàng trưởng
+
+@pokke 0 Cái gì cũng 100 yên
+何でも百円です！…税金は別ですけど。 = Cái gì cũng một trăm yên! …Chưa tính thuế.
+* これも百円？ = Cái này cũng một trăm yên? >> あ、それは三百円です。すみません… = À, cái đó ba trăm yên. Xin lỗi ạ… ~buon
+* すごい、安い！ = Rẻ quá trời! >> 気づいたら二千円買ってるんですよ、みんな。 = Mọi người toàn mua đến hai nghìn yên lúc nào không hay. ~cuoi
+t 税金 ぜいきん thuế
+t 別 べつ riêng, khác
+
+@pokke 0 Tìm đồ trong tiệm
+何かお探しですか？ = Bạn tìm gì ạ?
+? Hỏi: móc phơi quần áo ở đâu?
++ ハンガーはどこですか？ = Móc áo ở đâu ạ?
+- ハンバーガーはどこですか？ = Bánh hamburger ở đâu ạ? = ハンバーガー là bánh mì kẹp, móc áo là ハンガー
+- ハンサムはどこですか？ = Đẹp trai ở đâu ạ? = ハンサム là đẹp trai
+三番の棚の、下のほうです。 = Ở kệ số ba, phía dưới ạ.
+! Móc áo ở kệ nào? = Kệ số 3, phía dưới = Kệ số 3, phía trên = Kệ số 2, phía dưới
+t 下 した dưới
+
+@pokke 1 Sinh viên làm thêm
+僕、大学生なんです。昼は授業、夜はここ。 = Mình là sinh viên. Ngày đi học, tối làm ở đây.
+* 何を勉強していますか？ = Bạn học gì vậy? >> 宇宙です。…百円ショップとは関係ないですね。 = Vũ trụ. …Chẳng liên quan gì tiệm trăm yên nhỉ. ~cuoi
+* 忙しいですね。 = Bận nhỉ. >> 寝る時間も百円で売ってたらなあ。 = Ước gì thời gian ngủ cũng bán giá trăm yên. ~cuoi
+t 大学生 だいがくせい sinh viên
+t 関係 かんけい liên quan, quan hệ
+
+@pokke 2 Khách đặc biệt
+昨日、かごを五つ使ったお客さんがいました。 = Hôm qua có khách dùng tận năm cái giỏ.
+* パーティーですか？ = Mở tiệc ạ? >> 幼稚園の先生でした。折り紙を三百枚！ = Là cô giáo mẫu giáo. Ba trăm tờ giấy xếp! ~cuoi
+* レジが大変ですね。 = Tính tiền mệt nhỉ. >> 手がまだピッピッって動いてます。 = Tay mình vẫn còn giật kiểu tít tít. ~cuoi
+t 幼稚園 ようちえん trường mẫu giáo
+t 折り紙 おりがみ giấy xếp origami
+
+@midori 0 Uống thuốc
+このお薬は、一日三回、食後に飲んでください。 = Thuốc này uống ngày ba lần, sau khi ăn nhé.
+! Uống thuốc khi nào? = Sau khi ăn = Trước khi ăn = Trước khi ngủ
+? Hỏi: uống có buồn ngủ không?
++ 飲んだら、眠くなりますか？ = Uống vào có buồn ngủ không ạ?
+- 飲んだら、高くなりますか？ = Uống vào có đắt lên không ạ? = 高い là đắt, buồn ngủ là 眠い
+- 飲んだら、上手になりますか？ = Uống vào có giỏi lên không ạ? = 上手 là giỏi
+少し眠くなります。運転はしないでくださいね。 = Có hơi buồn ngủ. Đừng lái xe nhé.
+t 食後 しょくご sau bữa ăn
+t 眠い ねむい buồn ngủ
+
+@midori 0 Dị ứng phấn hoa
+花粉症の季節ですね。目がかゆくないですか？ = Mùa dị ứng phấn hoa rồi. Mắt có ngứa không?
+* かゆいです！鼻水も止まりません。 = Ngứa lắm ạ! Mũi cũng chảy suốt. >> 目薬とマスクをおすすめします。 = Tôi khuyên dùng thuốc nhỏ mắt và khẩu trang.
+* 私は平気です。 = Tôi không sao ạ. >> うらやましい。私は薬剤師なのに、毎年泣いています。 = Ghen tị quá. Tôi là dược sĩ mà năm nào cũng chảy nước mắt. ~cuoi
+t 花粉症 かふんしょう dị ứng phấn hoa
+t かゆい かゆい ngứa
+
+@midori 1 Mất ngủ
+よく眠れていますか？ = Bạn ngủ ngon không?
+* スマホを見ちゃいます… = Tôi toàn xem điện thoại… >> 寝る一時間前は、画面をお休みさせましょう。 = Trước khi ngủ một tiếng, cho màn hình nghỉ nhé.
+* ぐっすりです！ = Ngủ say luôn! >> 一番いいお薬は、睡眠ですからね。 = Giấc ngủ là liều thuốc tốt nhất mà. ~cuoi
+t 睡眠 すいみん giấc ngủ
+t 画面 がめん màn hình
+
+@midori 2 Hỏi thật nhỏ
+あの…小さい声で聞きますね。 = Này… tôi hỏi nhỏ thôi nhé.
+* 何ですか？ = Gì vậy ạ? >> 奥のゲームセンター、一人で行っても変じゃない？ = Tiệm game bên trong ấy, đi một mình có kỳ không? ~cuoi
+* どきどきします… = Hồi hộp quá… >> ふふ、病気の話じゃないですよ。 = Hì hì, không phải chuyện bệnh đâu. ~cuoi
+* はい、どうぞ。 = Vâng, chị nói đi ạ. >> ぬいぐるみが欲しいんです。どうしても取れなくて。 = Tôi muốn con thú bông. Mà gắp mãi không được. ~buon
+t 病気 びょうき bệnh
+t 変 へん lạ, kỳ
+
+@hotaru 0 Uống gì
+まず、何を飲む？ = Trước tiên uống gì?
+* ウーロン茶をください。 = Cho cháu trà ô long. >> はいよ。飲めない人も大歓迎！ = Có ngay. Không uống được rượu cũng hoan nghênh! ~cuoi
+* とりあえず、ジンジャーエール！ = Trước mắt cho cháu nước gừng ạ! >> おっ、言い方が日本人だね！ = Ồ, nói y như người Nhật! ~cuoi
+t 飲み物 のみもの đồ uống
+t とりあえず とりあえず trước mắt, cứ
+
+@hotaru 0 Món đưa ra trước
+これ、お通し。席に座ると出るんだ。 = Đây là món khai vị. Ngồi vào là có.
+* 頼んでいませんが… = Cháu đâu có gọi ạ… >> 席の料金みたいなもんさ。三百円。 = Kiểu như tiền chỗ ngồi. Ba trăm yên.
+* おいしそう！ = Trông ngon quá! >> 今日はひじきだ。体にいいぞ。 = Hôm nay là rong hijiki. Tốt cho người lắm. ~cuoi
+t 頼む たのむ gọi (món), nhờ
+t 料金 りょうきん phí
+
+@hotaru 1 Chia tiền
+お会計、別々にする？ = Tính tiền riêng từng người nhé?
+* 別々でお願いします。 = Tính riêng giúp cháu ạ. >> あいよ。割り算は苦手だけどな！ = Được. Mà chú dở phép chia lắm! ~cuoi
+* 一緒でお願いします。 = Tính chung ạ. >> お、太っ腹！ = Ồ, hào phóng ghê! ~cuoi
+t 会計 かいけい tính tiền
+t 別々 べつべつ riêng từng người
+
+@hotaru 2 Chuyện khách say
+昨日の客、うちの看板と話してたよ。一時間も。 = Khách hôm qua nói chuyện với cái biển hiệu quán chú. Cả tiếng luôn.
+* 看板は何て？ = Biển hiệu nói gì ạ? >> 「もう帰れ」だろうな。 = Chắc là "về đi". ~cuoi
+* 無事に帰りましたか？ = Có về an toàn không ạ? >> 鈴木さんが送ってくれたよ。 = Anh Suzuki đưa về rồi. ~cuoi
+t 看板 かんばん biển hiệu
+t 酔う よう say

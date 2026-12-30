@@ -1,0 +1,172 @@
+# người qua đường: @loại (nu, nam, gia, be, ai cũng được) điều kiện (moi, nang, mua, sang, ngay, toi, xuan, ha, thu, dong) tên gọi
+@ai moi 通行人 Người qua đường
+すみません、この近くにトイレはありますか？ = Xin lỗi, gần đây có nhà vệ sinh không ạ?
+? Chỉ: có ở nhà ga
++ 駅にありますよ。 = Ở nhà ga có đấy ạ.
+- 駅に寝ますよ。 = Ngủ ở nhà ga đấy ạ. = 寝る là ngủ
+- 駅が好きですよ。 = Thích nhà ga đấy ạ. = 好き là thích
+助かりました！ありがとうございます！ = May quá! Cảm ơn bạn! ~cuoi
+
+@nu nang 買い物の人 Chị đi chợ
+あら、その服、どこで買ったの？ = Ô, bộ đồ đó mua ở đâu vậy?
+* 商店街の洋服屋です。 = Ở tiệm quần áo trong phố ạ. >> 私も見てこようかしら。 = Chắc chị cũng ghé xem. ~cuoi
+* もらいました。 = Người ta cho ạ. >> いいお友達がいるのね。 = Bạn tốt nhỉ. ~cuoi
+t 服 ふく quần áo
+
+@gia sang 散歩の人 Người đi dạo
+おはよう。毎朝この時間に会うねえ。 = Chào cháu. Sáng nào cũng gặp giờ này nhỉ.
+* おはようございます！お元気ですね。 = Chào buổi sáng ạ! Trông khỏe ghê. >> 一万歩が目標だからね。 = Mục tiêu một vạn bước mà. ~cuoi
+* 今日は寒いですね。 = Hôm nay lạnh nhỉ. >> 歩けば暖かくなるよ。 = Đi là ấm lên thôi. ~cuoi
+t 散歩 さんぽ đi dạo
+
+@nam sang 会社員 Nhân viên công ty
+やばい、電車に間に合うかな… = Chết, có kịp tàu không đây…
+* 走れば間に合いますよ！ = Chạy là kịp đó! >> よし、行ってきます！ = Được, đi đây! ~cuoi
+* 次の電車がありますよ。 = Có chuyến sau mà. >> 部長が時計を見て待ってるんです… = Trưởng phòng đang nhìn đồng hồ chờ… ~buon
+t 間に合う まにあう kịp giờ
+
+@nam toi 会社員 Nhân viên công ty
+はあ…やっと終わった。 = Haizz… cuối cùng cũng xong.
+* お疲れさまです。 = Anh vất vả rồi. >> ありがとう。その言葉、しみるなあ。 = Cảm ơn. Nghe câu đó thấm ghê. ~cuoi
+* 毎日遅いんですか？ = Ngày nào cũng về muộn ạ? >> 今週はね。来週は旅行だから！ = Tuần này thôi. Tuần sau tôi đi chơi rồi! ~cuoi
+t 終わる おわる kết thúc
+
+@be moi 小学生 Học sinh tiểu học
+ねえ、どこの国の人？ = Này, anh chị là người nước nào?
+* ベトナムだよ。 = Việt Nam đó. >> 知ってる！フォーの国！ = Em biết! Đất nước của phở! ~cuoi
+* どこだと思う？ = Đoán xem? >> うーん…宇宙！ = Ừm… vũ trụ! ~cuoi
+t 国 くに đất nước
+
+@be moi 小学生 Học sinh tiểu học
+じゃんけんしよう！最初はグー！ = Oẳn tù tì đi! Đầu tiên ra búa!
+* グー！ = Búa! >> パー！ぼくの勝ち！ = Bao! Em thắng! ~cuoi
+* チョキ！ = Kéo! >> えー、パー出しちゃった！負けた！ = Ơ, em ra bao mất rồi! Thua rồi! ~ngac
+* パー！ = Bao! >> あいこだ！もう一回…あ、塾の時間！ = Hòa! Thêm ván nữa… a, tới giờ học thêm! ~ngac
+t 勝つ かつ thắng
+t 負ける まける thua
+
+@nu moi 子連れのお母さん Mẹ dắt con nhỏ
+すみません、ベビーカーを上げるの、手伝ってもらえますか？ = Xin lỗi, bạn nâng giúp xe đẩy được không ạ?
+? Đồng ý ngay
++ もちろんです！いきますよ、せーの！ = Tất nhiên ạ! Nào, hai ba! 
+- もちろんです！さようなら！ = Tất nhiên ạ! Tạm biệt! = Đồng ý rồi lại bỏ đi thì kỳ lắm
+- もちろんです！いただきます！ = Tất nhiên ạ! Mời ăn! = Câu này nói trước khi ăn
+本当に助かりました。 = Thật sự cảm ơn bạn. ~cuoi
+t 手伝う てつだう giúp một tay
+
+@nu moi 大学生 Nữ sinh viên
+あの、アンケートに答えてもらえませんか？一分だけ！ = Bạn trả lời giúp khảo sát được không? Một phút thôi!
+* いいですよ。 = Được ạ. >> 好きな季節はいつですか？ = Bạn thích mùa nào? >> …はい、ありがとうございます！ = …Vâng, cảm ơn bạn! ~cuoi
+* 急いでいるので、すみません。 = Tôi đang vội, xin lỗi. >> いえいえ、お気をつけて！ = Không sao, bạn đi cẩn thận nhé! ~cuoi
+t 季節 きせつ mùa
+t 答える こたえる trả lời
+
+@ai mua 雨宿りの人 Người trú mưa
+天気予報、晴れって言ってたのに。 = Dự báo bảo nắng mà.
+* 夕方にはやむそうですよ。 = Nghe nói chiều là tạnh đấy ạ. >> じゃあ、コーヒーでも飲んで待ちます。 = Vậy tôi uống cà phê đợi vậy. ~cuoi
+* 傘、入りますか？ = Vào chung ô không ạ? >> え、いいんですか？優しいですね。 = Ơ, được ạ? Bạn tốt bụng quá. ~cuoi
+t 雨がやむ あめがやむ mưa tạnh
+
+@ai xuan 花見の人 Người ngắm hoa
+桜、来週には散ってしまうかもね。 = Hoa anh đào chắc tuần sau rụng mất.
+* 今日見られてよかったです。 = May mà hôm nay được ngắm. >> ほんとにそうですね。 = Đúng vậy thật. ~cuoi
+* お花見はしましたか？ = Bạn đi ngắm hoa chưa ạ? >> これから！お弁当もあります。 = Giờ đi đây! Có cả cơm hộp. ~cuoi
+t 散る ちる (hoa) rụng
+
+@gia ha 暑がりの人 Người sợ nóng
+今日は三十六度ですって。溶けちゃうわ。 = Nghe nói hôm nay ba mươi sáu độ. Chảy mất thôi.
+* 水を飲んでくださいね。 = Bác nhớ uống nước nhé. >> ありがとう。あなたも帽子をかぶりなさい。 = Cảm ơn cháu. Cháu cũng đội mũ vào nhé.
+* アイスが食べたいです！ = Cháu thèm kem ạ! >> ふふ、私もう二本食べたの。 = Hì hì, bác ăn hai que rồi. ~cuoi
+t 帽子 ぼうし cái mũ
+
+@ai thu 食いしん坊 Người ham ăn
+焼き芋の匂いがする…どこだ？ = Có mùi khoai nướng… ở đâu nhỉ?
+* 駅の前ですよ。 = Trước nhà ga đấy ạ. >> 走ります！ = Tôi chạy đây! ~cuoi
+* 私も探しています。 = Tôi cũng đang tìm. >> じゃあ、見つけた人が電話しましょう！…番号、知らないか。 = Vậy ai thấy thì gọi điện! …À, đâu có số nhau. ~cuoi
+t 焼き芋 やきいも khoai lang nướng
+
+@ai dong 寒がりの人 Người sợ lạnh
+手袋、片方落としちゃったみたい… = Hình như tôi rơi mất một chiếc găng tay… ~buon
+* どんな手袋ですか？ = Găng tay thế nào ạ? >> 赤い毛糸の…あ、ポケットにありました！ = Len màu đỏ… A, ở trong túi đây! ~cuoi
+* 交番で聞いてみては？ = Bạn hỏi thử ở đồn cảnh sát xem? >> そうですね、行ってみます。 = Ừ nhỉ, tôi đi thử. ~cuoi
+t 手袋 てぶくろ găng tay
+t 片方 かたほう một bên, một chiếc
+
+@nam ngay 観光客 Khách du lịch
+この町で一番おいしい店はどこですか？ = Quán ngon nhất khu này là quán nào ạ?
+* ラーメン屋がおすすめです。 = Tôi gợi ý quán ramen ạ. >> 並びますか？ = Có phải xếp hàng không? >> よし、早めに行こう！ = Được, đi sớm vậy! ~cuoi
+* 魚が新鮮ですよ。 = Cá tươi lắm ạ. >> じゃあ、すしですね！ = Vậy là sushi rồi! ~cuoi
+t 店 みせ cửa tiệm, quán
+
+@nu toi 帰り道の人 Người trên đường về
+月がきれい… = Trăng đẹp quá…
+* 本当ですね。 = Đúng thật nhỉ. >> 写真に撮ると、なぜか小さいんですよね。 = Mà chụp hình lại nhỏ xíu, lạ ghê. ~cuoi
+* 今日は満月ですか？ = Hôm nay trăng tròn ạ? >> 明日だそうですよ。 = Nghe nói là ngày mai. ~cuoi
+t 満月 まんげつ trăng tròn
+
+@ai moi 犬好きの人 Người mê chó
+あ、うちの犬、見ませんでした？白くて、太ってて、名前は「おもち」。 = Ơ, bạn có thấy chó nhà tôi không? Trắng, mập, tên là "Omochi".
+* 見ていません。一緒に呼びましょうか？ = Tôi không thấy. Mình cùng gọi nhé? >> おもちー！…あ、足元にいた。 = Omochi ơi! …À, nó ngay dưới chân. ~cuoi
+* かわいい名前ですね。 = Tên dễ thương ghê. >> 餅みたいに伸びるんですよ。 = Nó dãn ra như bánh mochi ấy. ~cuoi
+t 太る ふとる mập lên
+
+@gia moi 近所の人 Hàng xóm
+この荷物、二階まで上げてくれないかい。 = Cháu bê giúp bác món này lên tầng hai được không?
+? Nhận lời
++ はい、任せてください。 = Vâng, để cháu lo.
+- はい、忘れてください。 = Vâng, bác quên đi. = 忘れる là quên, giao cho mình là 任せる
+- はい、負けてください。 = Vâng, bác bớt giá đi. = 負ける là thua, bớt giá
+若い人は力があるねえ。 = Người trẻ khỏe thật. ~cuoi
+t 任せる まかせる giao phó, để cho lo
+
+@nam moi 工事の人 Chú công nhân
+すみません、この先は工事中なんです。 = Xin lỗi, phía trước đang thi công.
+* どこを通ればいいですか？ = Tôi đi đường nào ạ? >> 左の道からお願いします。足元に気をつけて！ = Mời đi lối bên trái. Cẩn thận dưới chân nhé! ~cuoi
+* いつ終わりますか？ = Khi nào xong ạ? >> 今週の金曜日です。ご迷惑をおかけします。 = Thứ sáu tuần này. Xin lỗi đã làm phiền.
+t 工事 こうじ thi công
+t 左 ひだり bên trái
+
+@nu ngay 店員さん Cô phát khăn giấy
+ティッシュどうぞー！ = Mời lấy khăn giấy!
+* ありがとうございます。 = Cảm ơn ạ. >> 新しい歯医者さんです。よろしくお願いします！ = Phòng nha mới mở ạ. Mong được ủng hộ! ~cuoi
+* 大丈夫です。 = Tôi không cần ạ. >> はーい！ = Vâng! ~cuoi
+t 歯医者 はいしゃ nha sĩ
+
+@nam moi 道に迷った人 Người lạc đường
+地図を見てるのに、また同じ場所だ… = Xem bản đồ mà lại về chỗ cũ… ~buon
+* どこへ行きますか？ = Bạn đi đâu ạ? >> 日本語学校です。 = Trường tiếng Nhật ạ. >> え、反対？ありがとうございます！ = Hả, ngược hướng? Cảm ơn bạn! ~ngac
+* 地図が逆さまですよ。 = Bản đồ bị ngược kìa ạ. >> …本当だ。 = …Đúng thật. ~ngac
+t 地図 ちず bản đồ
+t 反対 はんたい ngược lại
+
+@be ngay 小学生 Học sinh tiểu học
+「はし」って三つあるの、知ってる？ = Anh chị biết "hashi" có ba nghĩa không?
+* 食べる箸と、川の橋と…？ = Đũa để ăn, cầu qua sông, và…? >> 机の端！正解は「はし」っこ！ = Mép bàn! Đáp án là cái "rìa"! ~cuoi
+* 教えて！ = Dạy đi! >> 箸と橋と端！先生に言っていいよ。 = Đũa, cầu và rìa! Kể với cô giáo được đó. ~cuoi
+t 橋 はし cây cầu
+t 端 はし rìa, mép
+
+@nu moi 友達を待つ人 Người đợi bạn
+もう三十分待ってるんです。 = Tôi đợi ba mươi phút rồi.
+* 電話してみましたか？ = Bạn gọi thử chưa? >> 「今起きた」って！信じられます？ = Bảo "vừa mới dậy"! Tin nổi không? ~ngac
+* 私の友達も同じです。 = Bạn tôi cũng vậy. >> どこの国も一緒ですね。 = Nước nào cũng như nhau nhỉ. ~cuoi
+t 信じる しんじる tin
+
+@gia ngay 将棋の人 Ông mê cờ
+君、将棋は指せるかい？ = Cháu biết chơi cờ shogi không?
+* 少しだけ。 = Một chút ạ. >> じゃあ今度、公園で勝負だ！ = Vậy hôm nào đấu ở công viên nhé! ~cuoi
+* オセロならできます！ = Cờ lật thì cháu biết ạ! >> オセロか。孫にいつも負けるんだ。 = Cờ lật à. Ông toàn thua cháu nội. ~cuoi
+t 孫 まご cháu (nội, ngoại)
+
+@nam toi 走る人 Người chạy bộ
+はっ、はっ…あと二キロ！ = Hộc, hộc… còn hai cây nữa!
+* 頑張ってください！ = Cố lên ạ! >> ありがとう！来月マラソンなんだ！ = Cảm ơn! Tháng sau tôi chạy marathon! ~cuoi
+* 夜は危ないですよ。 = Ban đêm nguy hiểm đó ạ. >> 大丈夫、光るシャツだから！ = Không sao, áo tôi phát sáng mà! ~cuoi
+t 頑張る がんばる cố gắng
+t 光る ひかる phát sáng
+
+@ai moi カメラの人 Người chụp ảnh
+動かないで…はい、撮れた！鳥がいたんです。 = Đừng cử động… Rồi, chụp được rồi! Có con chim.
+* 見せてください。 = Cho tôi xem với. >> …あれ、あなたの頭しか写ってない。 = …Ủa, chỉ dính mỗi đầu bạn. ~cuoi
+* どんな鳥ですか？ = Chim gì vậy ạ? >> メジロです。目の周りが白いんですよ。 = Chim vành khuyên. Quanh mắt màu trắng. ~cuoi
+t 鳥 とり con chim

@@ -119,7 +119,142 @@ const CUM = `袋はいりません|không cần túi
 参ります|đi, đến (rất khiêm nhường)
 ツナ|cá ngừ hộp
 ドリンク|đồ uống
-くず|vụn, mẩu thừa`.split('\n').map(d => d.split('|'));
+くず|vụn, mẩu thừa
+レシート|hóa đơn
+フランス|nước Pháp
+からあげ|gà rán
+たまには|thỉnh thoảng cũng
+だし|vì… với lại
+早いし|sớm, với lại
+寒いし|lạnh, với lại
+あの人ったら|cái ông này thật là
+つけっぱなし|bật suốt không tắt
+なんだって|nghe nói là
+ひみつだよ|bí mật đó
+りなさん|chị Rina
+じゃんけん|oẳn tù tì
+おしぼり|khăn ướt lau tay
+おつり|tiền thối lại
+ぬか漬け|dưa muối cám gạo
+ぬか|cám gạo
+ふふ|hì hì
+はは|ha ha
+もしもし|a lô
+だいすき|rất thích, rất mến
+かもしれません|có lẽ, có thể là
+かもしれん|có lẽ, có thể là
+かもね|có lẽ vậy nhỉ
+くしゅん|hắt xì!
+こほん|e hèm (tiếng hắng giọng)
+ジンジャーエール|nước gừng có ga
+ウーロン茶|trà ô long
+ビタミンC|vitamin C
+そっか|ra vậy, thế à
+あいよ|có ngay! (thân mật)
+はいよ|đây, có ngay!
+おもち|Omochi (tên con chó)
+もう一回|một lần nữa
+もう一度|một lần nữa
+もう少し|thêm một chút
+もう一軒|thêm một quán nữa
+けんくん|bạn Ken
+おかわり|ăn thêm phần nữa
+ごまかした|đánh trống lảng, nói lảng
+お決まりですか|đã chọn xong chưa ạ
+かしこまりました|vâng, tôi đã rõ (rất lịch sự)
+お使いですか|có dùng không ạ
+お一人様|quý khách đi một mình
+お待たせ|xin lỗi để bạn đợi
+ご迷惑をおかけします|xin lỗi vì làm phiền
+ご協力|sự hợp tác của bạn
+ごゆっくり|xin cứ thong thả
+お先に失礼します|tôi xin phép về trước
+お気をつけて|đi cẩn thận nhé (lịch sự)
+行ってきます|tôi đi đây
+ただいま|tôi về rồi đây
+おかげ|nhờ có
+おはよう|chào buổi sáng (thân mật)
+おめでとう|chúc mừng
+おいで|lại đây
+だって|nghe nói là; vì
+くださっています|(đang làm giúp mình, rất lịch sự)
+置いとけば|cứ để đó đi
+置いとくんだ|cứ để sẵn đó
+つけとくね|để tôi kèm thêm nhé
+入れとくね|để tôi bỏ vào nhé
+増やしとく|để tôi thêm vào
+っこ|(đuôi thân mật)
+うまい|ngon; giỏi
+ついてる|có gắn, có dính
+呼んでる|đang gọi
+しれない|có thể
+さわってみて|sờ thử đi
+どうしても|bằng mọi giá; mãi mà không
+すごい人|đông người khủng khiếp
+お見舞い|thăm người ốm
+お供え|đồ cúng
+お辞儀|cúi chào
+お通し|món khai vị ở quán nhậu
+お花見|ngắm hoa anh đào
+お正月|năm mới, Tết
+お客様|quý khách
+お天気|thời tiết
+お小遣い|tiền tiêu vặt
+お遣い|việc sai vặt
+火の用心|cẩn thận củi lửa!
+商店街|phố mua sắm
+気持ちいい|dễ chịu
+太っ腹|hào phóng
+食いしん坊|người ham ăn
+同い年|bằng tuổi
+日だまり|chỗ có nắng ấm
+空っぽ|trống rỗng
+言い方|cách nói
+断り方|cách từ chối
+答え方|cách trả lời
+帰り道|đường về
+忘れ物|đồ bỏ quên
+落とし物|đồ đánh rơi
+置き忘れた|để quên ở đâu đó
+焼き芋|khoai lang nướng
+塩焼き|nướng muối
+かき氷|đá bào
+折り紙|giấy xếp origami
+割り算|phép chia
+大盛り|suất lớn
+食パン|bánh mì gối
+早起き|dậy sớm
+手書き|viết tay
+雨宿り|trú mưa
+子連れ|có dắt con nhỏ
+暑がり|người sợ nóng
+寒がり|người sợ lạnh
+売り切れ|hết hàng
+夏祭り|lễ hội mùa hè
+世界中|khắp thế giới
+今日中|trong hôm nay
+工事中|đang thi công
+考え中|đang nghĩ
+何枚切り|cắt thành mấy lát
+六枚切り|cắt sáu lát
+四枚切り|cắt bốn lát
+一枚きり|chỉ có một cái duy nhất
+二度と|không bao giờ… nữa
+第一号|số một, đầu tiên
+先生宛て|gửi cho thầy cô
+八分後|tám phút nữa
+三軒先|cách ba nhà
+三軒目|nhà thứ ba
+一日三回|ngày ba lần
+五十二分|năm mươi hai phút
+七たす八|bảy cộng tám
+行きすぎ|quá đà, đi quá rồi
+まだまだ|còn lâu mới, còn kém
+ンゴン|"ngon" (đọc kiểu Nhật)
+クワ|"quá" (đọc kiểu Nhật)
+んごーん|"ngon" (đọc kiểu Nhật)
+バインミー|bánh mì Việt Nam
+シート|tấm trải`.split('\n').map(d => d.split('|'));
 const THEM = `男|nam, đàn ông
 持てる|cầm nổi, xách nổi
 上げる|giơ lên, nâng lên
@@ -609,7 +744,249 @@ const THEM = `男|nam, đàn ông
 まもなく|sắp, trong ít phút nữa
 大人|người lớn
 子供|trẻ em
-一枚|một tờ, một tấm`.split('\n').map(d => d.split('|'));
+一枚|một tờ, một tấm
+通行人|người qua đường
+洋服屋|tiệm quần áo
+かしら|không biết là… nhỉ (nữ hay dùng)
+一万歩|mười nghìn bước
+やばい|chết rồi; đỉnh quá (nói suồng sã)
+しみる|thấm (vào lòng)
+うーん|ừm… (đang nghĩ)
+グー|búa (oẳn tù tì)
+パー|bao (oẳn tù tì)
+チョキ|kéo (oẳn tù tì)
+あいこ|hòa
+ベビーカー|xe đẩy em bé
+一分|một phút
+ので|vì, nên
+え|ơ, hả?
+えっ|hả?!
+かも|có lẽ
+ほんとに|thật sự
+ほんと|thật
+アイス|kem
+二本|hai cái, hai que
+匂い|mùi
+片方|một bên, một chiếc
+かい|không? (người lớn hỏi thân mật)
+ティッシュ|khăn giấy
+はーい|vâng!
+箸|đũa
+三十分|ba mươi phút
+指せる|biết đánh (cờ)
+オセロ|cờ lật Othello
+はっ|hộc (tiếng thở)
+頑張る|cố gắng
+撮れる|chụp được
+しか|chỉ (đi với phủ định)
+メジロ|chim vành khuyên
+時半|giờ rưỡi
+ポップコーン|bắp rang
+キャラメル|caramel
+へえ|ồ, vậy à
+牛丼|cơm bò
+納豆|natto, đậu nành lên men
+くやしい|tức, cay cú
+やつ|cái, thứ; gã
+とく|làm sẵn, để sẵn
+二十分|hai mươi phút
+三本|ba cái (vật dài)
+黒猫|mèo đen
+クロ|Kuro (tên mèo)
+三軒|ba căn nhà
+五十分|năm mươi phút
+タピオカ|trân châu, trà sữa trân châu
+餃子|bánh xếp, há cảo
+無人|không có người
+何本目|cái thứ mấy
+四本目|cái thứ tư
+四十歳|bốn mươi tuổi
+泳げる|bơi được
+返品|trả hàng
+レシート|hóa đơn
+町内|khu phố
+つく|dính, gắn vào
+ひも|sợi dây
+っていう|gọi là
+という|gọi là, rằng
+ちゃっかり|khôn lỏi
+さくら|Sakura (tên người)
+おお|ồ!
+おっ|ồ!
+まかない|cơm quán nấu cho nhân viên
+まかなう|lo liệu; nấu cơm cho nhân viên
+何円|mấy yên
+うるさい|ồn ào
+タンポポ|bồ công anh
+だす|đưa ra, lấy ra
+えみ|Emi (tên người)
+りな|Rina (tên người)
+けん|Ken (tên người)
+十年間|trong mười năm
+代々|đời đời, nhiều đời
+読める|đọc được
+三百円|ba trăm yên
+すき|thích
+居酒屋|quán nhậu
+ドラム|trống
+おごり|sự khao, mời
+なんて|đùa thôi; những thứ như
+芋|khoai
+ゲームセンター|tiệm game
+ぬいぐるみ|thú nhồi bông
+三千円|ba nghìn yên
+軍資金|quân phí, tiền để dùng cho việc gì
+五百円|năm trăm yên
+濡れる|bị ướt
+白熊|gấu trắng
+抱きしめる|ôm chặt
+何階|tầng mấy
+世論調査|khảo sát dư luận
+嘘|lời nói dối
+もぐもぐ|nhồm nhoàm
+ピーマン|ớt chuông
+いや|không; ghét
+ぐちゃぐちゃ|rối bù
+満開|nở rộ
+朝晩|sáng và tối
+ひく|bị (cảm); kéo
+おや|ồ, ơ kìa
+麦茶|trà lúa mạch
+もん|vì… mà (thân mật)
+一時間|một tiếng đồng hồ
+つながる|kết nối được
+パスワード|mật khẩu
+パスポート|hộ chiếu
+オー|chữ O
+ゼロ|số không
+一万二千円|mười hai nghìn yên
+つける|bật; gắn vào
+気づく|nhận ra
+ごまかす|đánh trống lảng
+しょっぱい|mặn
+漬ける|muối, ngâm
+こよみ|lịch
+オッケー|OK
+九回|chín lần, hiệp chín
+球場|sân bóng chày
+支払い|việc trả tiền
+タッチ|chạm
+払える|trả được
+明け|vừa xong (ca đêm)
+朝日|nắng sớm
+頑張れる|cố được
+弁当屋|tiệm cơm hộp
+アレルギー|dị ứng
+アルバイト|việc làm thêm
+本当は|thật ra
+真面目|chăm chỉ, nghiêm túc
+まね|bắt chước
+カフェ|quán cà phê
+飼える|nuôi được
+うらやましい|ghen tị
+ブレンド|cà phê pha trộn
+五十年|năm mươi năm
+結婚式|đám cưới
+色々|nhiều thứ
+なくす|làm mất
+乗り|việc đi (xe)
+二人乗り|đèo nhau
+ライト|đèn
+さす|che (ô)
+あめ|kẹo
+照れる|ngại, ngượng
+チャージ|nạp tiền
+各駅|từng ga
+座れる|ngồi được
+二十本|hai mươi cái (vật dài)
+じゃがいも|khoai tây
+人参|cà rốt
+キャベツ|bắp cải
+立派|tuyệt vời, đàng hoàng
+大根|củ cải trắng
+葉っぱ|cái lá
+味噌汁|súp miso
+ありがと|cảm ơn (thân mật)
+喉|cổ họng
+はちみつ|mật ong
+小吉|tiểu cát (quẻ khá tốt)
+二回|hai lần
+絵馬|thẻ gỗ ghi điều ước
+つらい|cực, khổ
+一万五千歩|mười lăm nghìn bước
+一足|một đôi (giày)
+つぶす|làm hỏng, giẫm bẹp
+たまに|thỉnh thoảng
+たす|cộng
+おわる|kết thúc
+おわり|hết, xong
+ひみつ|bí mật
+さわる|sờ, chạm
+何回|mấy lần
+八歳|tám tuổi
+長老|trưởng lão
+駒|quân cờ
+奥様|vợ (của người khác, rất lịch sự)
+アジ|cá nục
+タダ|miễn phí
+おろす|lọc (cá); rút (tiền)
+おこす|đánh thức
+三回目|lần thứ ba
+一口|một miếng
+十年|mười năm
+フランス|nước Pháp
+試着|mặc thử
+パーカー|áo hoodie
+何割引|giảm mấy phần
+三割引|giảm ba mươi phần trăm
+二千円|hai nghìn yên
+三番|số ba
+ほう|phía
+かご|cái giỏ
+三百枚|ba trăm tờ
+ピッ|tít (tiếng máy quét)
+鼻水|nước mũi
+目薬|thuốc nhỏ mắt
+飲める|uống được
+とりあえず|trước mắt, cứ
+ひじき|rong biển hijiki
+セミ|con ve
+さんま|cá thu đao
+栗|hạt dẻ
+おでん|món hầm oden
+ラッキー|may mắn
+カラー|màu
+ラッキーカラー|màu may mắn
+伺う|đến, hỏi (khiêm nhường)
+一軒|một căn, một quán
+ハンバーガー|bánh hamburger
+ハンガー|móc áo
+ハンサム|đẹp trai
+ばかり|toàn là, chỉ
+ビタミン|vitamin
+一人様|một người (lịch sự)
+行ける|đi được
+笑う|cười
+取れる|lấy được, gắp được
+見られる|xem được
+やめられる|bỏ được
+マラソン|chạy marathon
+インタビュー|phỏng vấn
+グラス|cái ly
+ポスト|hộp thư
+サービス|tặng thêm, phục vụ
+ケース|hộp đựng
+センス|gu thẩm mỹ
+チョコレート|sô cô la
+わざと|cố ý
+ぐっすり|(ngủ) say
+どきどき|hồi hộp
+ぜひ|nhất định
+ずっと|suốt, mãi
+きっと|chắc chắn
+やっと|cuối cùng cũng
+ずつ|mỗi thứ, từng
+さっき|lúc nãy`.split('\n').map(d => d.split('|'));
 /* câu ghép lúc chơi (việc làm thêm, lớp học) để từ trong đó cũng tra được */
 const EXTRA = ['{毎日|まいにち}{学校|がっこう}へ{行|い}きます。', '{朝|あさ}ごはんを{食|た}べます。', '{図書館|としょかん}で{本|ほん}を{読|よ}みます。', '{部屋|へや}に{猫|ねこ}がいます。', '{友達|ともだち}と{映画|えいが}を{見|み}ました。', '{七時|しちじ}に{起|お}きます。', 'バスで{来|き}ました。', '{私|わたし}は{学生|がくせい}です。', '{日本語|にほんご}が{好|す}きです。', '{九時|くじ}から{五時|ごじ}まで{働|はたら}きます。', 'これは{私|わたし}の{傘|かさ}です。', '{電車|でんしゃ}に{乗|の}ります。', '{公園|こうえん}を{散歩|さんぽ}します。', '{母|はは}に{電話|でんわ}をかけます。', '{雨|あめ}が{降|ふ}っています。', 'おにぎりは{温|あたた}めてください。', '{袋|ふくろ}はいりません。', '{袋|ふくろ}もお{願|ねが}いします。', '{醤油|しょうゆ}ラーメン、{麺|めん}は{硬|かた}め、{卵|たまご}とチャーシューのせ、のり{抜|ぬ}き！', '{麺|めん}は{普通|ふつう}！', 'まもなく、{二番線|にばんせん}に、{海|うみ}の{浜|はま}{行|い}きの{電車|でんしゃ}がまいります。', '{燃|も}えるゴミの{日|ひ}です。', '{大人|おとな}{二枚|にまい}と{子供|こども}{一枚|いちまい}お{願|ねが}いします。'];
 module.exports = { CUM, THEM, EXTRA };

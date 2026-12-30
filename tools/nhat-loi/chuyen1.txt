@@ -1,0 +1,273 @@
+@linh 0 Cuối tuần
+週末、何する？ = Cuối tuần bạn làm gì?
+* 家でゆっくりする。 = Ở nhà thư giãn thôi. >> いいね。最近ずっと忙しかったもんね。 = Hay đó. Dạo này bạn bận suốt mà. ~cuoi
+* どこか行きたいな。 = Muốn đi đâu đó quá. >> じゃあ、海に行こうよ！電車で一時間だよ。 = Vậy đi biển đi! Đi tàu một tiếng thôi. ~cuoi
+* まだ決めてない。 = Vẫn chưa quyết. >> 決まったら教えてね。 = Quyết xong thì báo mình nhé.
+t 週末 しゅうまつ cuối tuần
+t 決める きめる quyết định
+
+@linh 0 Sim điện thoại
+やっと新しいスマホ買ったの。でもWi-Fiがつながらない… = Mãi mới mua được điện thoại mới. Mà không kết nối được Wi-Fi… ~buon
+? Hỏi: bạn nhập mật khẩu chưa?
++ パスワード、入れた？ = Nhập mật khẩu chưa?
+- パスポート、入れた？ = Bỏ hộ chiếu vào chưa? = パスポート là hộ chiếu, mật khẩu là パスワード
+- パスワード、食べた？ = Ăn mật khẩu chưa? = 食べる là ăn
+あ、ゼロとオーを間違えてた！ = A, mình nhầm số 0 với chữ O! ~cuoi
+t 間違える まちがえる nhầm
+t つながる つながる kết nối được
+
+@linh 1 Tiền điện
+今月の電気代、見て。一万二千円だよ！ = Xem tiền điện tháng này này. Mười hai nghìn yên! ~ngac
+! Tiền điện tháng này là bao nhiêu? = 12.000 yên = 1.200 yên = 20.000 yên
+* エアコン、つけっぱなしだった？ = Bật điều hòa suốt à? >> うん…寝る時も消さなかった。 = Ừ… lúc ngủ cũng không tắt. ~buon
+* 私もびっくりしたよ。 = Mình cũng từng giật mình. >> だよね！日本の冬は高いよ。 = Đúng không! Mùa đông ở Nhật tốn lắm.
+t 電気代 でんきだい tiền điện
+t 消す けす tắt
+
+@linh 1 Gọi về nhà
+昨日、母に電話したら、泣いちゃった。 = Hôm qua gọi điện cho mẹ, mình khóc mất tiêu. ~buon
+* 会いたいよね。 = Nhớ mẹ quá nhỉ. >> うん。でも、声を聞いたら元気が出たよ。 = Ừ. Nhưng nghe giọng mẹ là có sức lại. ~cuoi
+* お母さん、何て言ってた？ = Mẹ nói gì? >> 「ちゃんと食べてる？」って。いつも同じ。 = "Có ăn uống tử tế không?" Lúc nào cũng câu đó. ~cuoi
+t 声 こえ giọng nói
+
+@linh 2 Tóc mới
+ねえ、何か気づかない？ = Này, bạn có nhận ra gì không?
+* 髪、切った？ = Cắt tóc à? >> 正解！五センチだけどね。 = Chính xác! Có năm phân thôi. ~cuoi
+* 新しい服？ = Đồ mới à? >> 違うよ、髪！もう、ちゃんと見てよ。 = Không phải, tóc! Trời ơi, nhìn kỹ đi chứ.
+* えっと…元気そう？ = Ờ… trông khỏe? >> ごまかしたでしょ！ = Đánh trống lảng đúng không! ~cuoi
+t 気づく きづく nhận ra
+t 髪を切る かみをきる cắt tóc
+
+@linh 3 Dự định sau này
+ねえ、卒業したらどうする？ = Này, tốt nghiệp xong bạn tính sao?
+* 日本で働きたい。 = Mình muốn làm việc ở Nhật. >> じゃあ、一緒に頑張ろう。面接の練習もしようね。 = Vậy cùng cố nhé. Tập phỏng vấn cùng nhau nữa. ~cuoi
+* ベトナムに帰りたい。 = Mình muốn về Việt Nam. >> そっか。帰っても、ずっと友達だよ。 = Vậy à. Có về thì vẫn là bạn nhé. ~cuoi
+* まだわからない。 = Mình chưa biết. >> 大丈夫。私も毎日変わるもん。 = Không sao. Mình cũng mỗi ngày mỗi khác.
+t 卒業 そつぎょう tốt nghiệp
+t 面接 めんせつ phỏng vấn
+
+@tanaka 0 Ồn ào ban đêm
+あのね、昨日の夜、上の部屋がちょっとうるさかったの。 = Này cháu, tối qua phòng trên hơi ồn.
+? Xin lỗi và hứa sẽ để ý
++ すみません、気をつけます。 = Cháu xin lỗi, cháu sẽ để ý ạ.
+- すみません、気に入ります。 = Xin lỗi, cháu thích ạ. = 気に入る là thích, để ý là 気をつける
+- すみません、また来ます。 = Xin lỗi, cháu lại đến ạ. = Câu này nói khi ra khỏi cửa tiệm
+いいのよ。十時を過ぎたら、静かにしてね。 = Không sao. Qua mười giờ thì giữ yên lặng nhé.
+! Sau mấy giờ phải giữ yên lặng? = 10 giờ = 9 giờ = 12 giờ
+t 静か しずか yên lặng
+
+@tanaka 0 Vòi nước hỏng
+部屋で困ってること、ない？ = Trong phòng có gì bất tiện không cháu?
+? Nói: vòi nước bị rò
++ 水道から水が漏れるんです。 = Vòi nước bị rò ạ.
+- 水道から水が流れないんです。 = Vòi nước không chảy ạ. = 流れない là không chảy, bị rò là 漏れる
+- 水道から水が好きなんです。 = (câu không có nghĩa) = 好き là thích
+あら大変。明日、直す人を呼ぶわね。 = Ôi chết. Mai bác gọi người tới sửa nhé.
+t 水道 すいどう vòi nước, nước máy
+t 漏れる もれる rò rỉ
+t 直す なおす sửa
+
+@tanaka 1 Dưa muối
+ぬか漬け、作ったの。食べてみる？ = Bác làm dưa muối cám. Ăn thử không?
+* いただきます！ = Cháu xin ạ! >> どう？ちょっとしょっぱいかしら。 = Sao? Có hơi mặn không? ~cuoi
+* ぬか漬けって何ですか？ = Nukazuke là gì ạ? >> 野菜をぬかに入れて漬けるの。毎日混ぜるのよ。 = Cho rau vào cám gạo để muối. Ngày nào cũng phải đảo. ~cuoi
+* においが少し苦手です… = Mùi hơi khó với cháu… >> ふふ、最初はみんなそう言うのよ。 = Hì hì, lúc đầu ai cũng nói vậy. ~cuoi
+t 漬物 つけもの dưa muối
+t 苦手 にがて không giỏi, không thích lắm
+
+@tanaka 1 Đồ thất lạc
+この傘、誰のかしら。玄関にずっとあるのよ。 = Cái ô này của ai nhỉ. Nằm ở cửa suốt. 
+* 私のじゃないです。 = Không phải của cháu ạ. >> そう。じゃあ、張り紙をしておくわね。 = Vậy à. Để bác dán giấy hỏi.
+* リンさんのかもしれません。 = Có khi là của Linh ạ. >> あの子、よく忘れるものね。 = Con bé đó hay quên lắm. ~cuoi
+t 玄関 げんかん cửa ra vào, chỗ để giày
+
+@tanaka 2 Hồi trẻ
+私ね、若い頃、バスの運転手だったの。 = Bác hồi trẻ là tài xế xe buýt đấy.
+! Hồi trẻ bà Tanaka làm nghề gì? = Lái xe buýt = Bán vé tàu = Dạy học
+* すごい！かっこいいです！ = Giỏi quá! Ngầu ghê! >> この町の道は全部覚えてるわよ。 = Đường trong khu này bác thuộc hết. ~cuoi
+* 大変でしたか？ = Có vất vả không ạ? >> 朝は早いし、冬は寒いし。でも楽しかったわ。 = Sáng thì sớm, đông thì lạnh. Nhưng vui lắm. ~cuoi
+t 運転手 うんてんしゅ tài xế
+t 若い わかい trẻ
+
+@tanaka 3 Tết và khoai
+ベトナムのお正月は、いつなの？ = Tết Việt Nam là khi nào hả cháu?
+* 一月か二月です。毎年変わります。 = Tháng một hoặc tháng hai ạ. Mỗi năm mỗi khác. >> まあ、月のこよみで決まるのね。 = À, tính theo lịch trăng nhỉ.
+* 家族みんなで集まります。 = Cả nhà tụ họp ạ. >> いいわねえ。ここでも一緒にお祝いしましょう。 = Hay quá. Ở đây mình cũng cùng mừng nhé. ~cuoi
+t お正月 おしょうがつ năm mới, Tết
+t 集まる あつまる tụ họp
+
+@kenta 0 Lần đầu tới quán
+お箸とスプーン、どっちつける？ = Lấy đũa hay thìa?
+* お箸で。 = Đũa nhé. >> オッケー！おしぼりも入れとくね。 = Ok! Mình bỏ thêm khăn ướt nhé. ~cuoi
+* スプーンください。 = Cho mình thìa. >> はいよ！ = Có ngay! ~cuoi
+* どっちもいらないよ。 = Không cần cái nào. >> エコだね！ = Bảo vệ môi trường ghê! ~cuoi
+t お箸 おはし đũa
+
+@kenta 0 Hâm nóng
+お弁当、温めますか？ = Có hâm nóng cơm hộp không ạ?
+? Nhờ hâm nóng
++ お願いします。 = Vâng, nhờ bạn.
+- お邪魔します。 = Xin phép vào nhà. = Câu này nói khi vào nhà người khác
+- お休みなさい。 = Chúc ngủ ngon. = Câu này nói trước khi đi ngủ
+はい、熱いから気をつけて。 = Đây, nóng nên cẩn thận nhé.
+t 温める あたためる hâm nóng
+t 熱い あつい nóng (khi chạm)
+
+@kenta 1 Bóng chày
+昨日の試合、見た？九回でホームランだよ！ = Trận hôm qua xem không? Home run ở hiệp chín! ~cuoi
+* 見た見た！最高だった！ = Xem rồi! Đỉnh luôn! >> だろ？声が枯れるまで叫んだよ。 = Đúng không? Mình hét tới khản giọng. ~cuoi
+* 野球のルール、よくわからない。 = Mình không rành luật bóng chày. >> じゃあ今度、球場で教えてあげる！ = Vậy hôm nào ra sân mình chỉ cho! ~cuoi
+* 寝てた… = Mình ngủ mất… >> えー！もったいない！ = Ơ! Phí quá! ~ngac
+t 試合 しあい trận đấu
+t もったいない もったいない phí, đáng tiếc
+
+@kenta 1 Trả tiền
+お支払いは現金ですか、カードですか？ = Bạn trả tiền mặt hay thẻ?
+* カードで。 = Bằng thẻ. >> じゃあ、ここにタッチしてね。 = Vậy chạm vào đây nhé.
+* 現金で。 = Tiền mặt. >> 細かいの、ある？おつりが足りなくてさ。 = Có tiền lẻ không? Mình đang thiếu tiền thối.
+* スマホで払えますか？ = Trả bằng điện thoại được không? >> もちろん！画面を見せて。 = Được chứ! Đưa màn hình mình xem.
+t 現金 げんきん tiền mặt
+t 払う はらう trả tiền
+
+@kenta 2 Ca đêm
+夜勤明けって、朝日がまぶしいんだよね… = Làm ca đêm xong, nắng sáng chói ghê…
+* ちゃんと寝てる？ = Có ngủ đủ không đó? >> 三時間だけ。コーヒーが友達だよ。 = Có ba tiếng. Cà phê là bạn thân. ~buon
+* お疲れさま！ = Vất vả rồi! >> その一言で頑張れる！ = Nghe câu đó là cố được tiếp! ~cuoi
+t 夜勤 やきん ca đêm
+
+@kenta 3 Mở quán riêng
+実はさ、いつか自分の店を持ちたいんだ。 = Thật ra, một ngày nào đó mình muốn có tiệm riêng.
+* どんな店？ = Tiệm kiểu gì? >> 野球が見られる弁当屋！変かな？ = Tiệm cơm hộp xem được bóng chày! Kỳ không? ~cuoi
+* 絶対できるよ！ = Chắc chắn làm được! >> ありがとう。最初のお客さんは君ね。 = Cảm ơn. Khách đầu tiên là bạn nhé. ~cuoi
+t 実は じつは thật ra
+t 絶対 ぜったい tuyệt đối, chắc chắn
+
+@gen 0 Mì cứng hay mềm
+麺の硬さは、どうする？ = Mì ăn độ cứng nào?
+* 普通で。 = Bình thường ạ. >> あいよ！ = Có ngay! ~cuoi
+* 硬めで。 = Cứng một chút ạ. >> お、わかってるね！ = Ồ, sành đấy! ~cuoi
+* 柔らかめで。 = Mềm một chút ạ. >> よし、一分長く茹でるぞ。 = Được, bác luộc thêm một phút.
+t 麺 めん sợi mì
+t 硬い かたい cứng
+t 柔らかい やわらかい mềm
+
+@gen 0 Đồ kiêng
+食べられないもの、あるか？ = Có món gì không ăn được không?
+? Nói: cháu bị dị ứng trứng
++ 卵アレルギーなんです。 = Cháu bị dị ứng trứng ạ.
+- 卵アルバイトなんです。 = Cháu làm thêm trứng ạ. = アルバイト là làm thêm, dị ứng là アレルギー
+- 卵が大好きなんです。 = Cháu mê trứng ạ. = 大好き là rất thích
+わかった。チャーシューを一枚増やしとく！ = Hiểu rồi. Bác cho thêm một miếng thịt! ~cuoi
+t 増やす ふやす tăng thêm
+
+@gen 1 Xếp hàng dài
+今日は並んだだろ？昼は戦争だよ。 = Hôm nay xếp hàng lâu hả? Buổi trưa như đánh trận.
+* 三十分待ちました。 = Cháu đợi ba mươi phút ạ. >> 悪いな！餃子をサービスするよ。 = Xin lỗi nhé! Tặng cháu đĩa bánh xếp. ~cuoi
+* おいしいから平気です。 = Ngon nên không sao ạ. >> うれしいこと言うねえ！ = Nói nghe mát lòng ghê! ~cuoi
+t 並ぶ ならぶ xếp hàng
+t 餃子 ギョーザ bánh xếp, sủi cảo
+
+@gen 2 Con trai bác Gen
+うちの息子、東京で会社員やってるんだ。 = Thằng con bác làm nhân viên công ty ở Tokyo.
+* よく帰ってきますか？ = Có hay về không ạ? >> 正月だけだな。電話くらいしろっての。 = Chỉ Tết thôi. Ít ra cũng gọi điện chứ. ~buon
+* 店を継がないんですか？ = Không nối nghiệp quán ạ? >> 好きにすればいいさ。…本当は、ちょっと寂しいけどな。 = Nó thích sao thì tùy. …Thật ra cũng hơi buồn. ~buon
+t 息子 むすこ con trai
+t 継ぐ つぐ nối nghiệp
+t 寂しい さびしい buồn, cô đơn
+
+@gen 3 Bí quyết nước dùng
+スープの秘密、知りたいか？ = Muốn biết bí mật nước dùng không?
+* 知りたいです！ = Muốn ạ! >> 朝四時に起きて、火を見ること。それだけだ。 = Bốn giờ sáng dậy canh lửa. Có thế thôi. ~cuoi
+* 企業秘密でしょう？ = Bí mật kinh doanh mà? >> はは、真面目に働くのが秘密さ。 = Ha ha, bí mật là làm ăn chăm chỉ. ~cuoi
+! Bác Gen dậy lúc mấy giờ? = 4 giờ sáng = 6 giờ sáng = 2 giờ sáng = 
+t 秘密 ひみつ bí mật
+
+@yuki 0 Tự giới thiệu
+新しい学生が来ますから、自己紹介の練習をしましょう。 = Sắp có học viên mới, mình tập tự giới thiệu nhé.
+? Nói: em đến từ Việt Nam
++ ベトナムから来ました。 = Em đến từ Việt Nam ạ.
+- ベトナムまで来ました。 = Em đến tận Việt Nam ạ. = まで là đến nơi nào, từ đâu là から
+- ベトナムを食べました。 = Em ăn Việt Nam ạ. = 食べる là ăn
+いいですね。趣味も言ってみましょう。 = Tốt lắm. Nói thêm sở thích nào.
+* 趣味は音楽を聞くことです。 = Sở thích của em là nghe nhạc ạ. >> すてきですね。どんな音楽ですか。 = Hay quá. Nhạc gì vậy em? ~cuoi
+* 趣味は寝ることです。 = Sở thích của em là ngủ ạ. >> ふふ、正直でいいですね。 = Hì hì, thật thà là tốt. ~cuoi
+t 自己紹介 じこしょうかい tự giới thiệu
+t 趣味 しゅみ sở thích
+
+@yuki 0 Xin nghỉ học
+休む時は、必ず電話してくださいね。 = Khi nghỉ học, nhớ gọi điện báo nhé.
+? Tập nói: em bị sốt nên hôm nay xin nghỉ
++ 熱があるので、今日は休ませてください。 = Em bị sốt nên hôm nay cho em xin nghỉ ạ.
+- 熱があるので、今日は遊ばせてください。 = Em bị sốt nên hôm nay cho em đi chơi ạ. = 遊ぶ là chơi. Cô sẽ không tin đâu
+- 夢があるので、今日は休ませてください。 = Em có ước mơ nên hôm nay cho em nghỉ ạ. = 夢 là giấc mơ, sốt là 熱
+はい、完璧です。お大事に、と答えますよ。 = Rồi, hoàn hảo. Cô sẽ đáp là: giữ gìn sức khỏe. ~cuoi
+t 必ず かならず nhất định
+
+@yuki 1 Kính ngữ
+敬語は難しいですか？ = Kính ngữ có khó không em?
+* とても難しいです… = Khó lắm ạ… >> 日本人も間違えますよ。まず「です・ます」で大丈夫。 = Người Nhật cũng nhầm mà. Trước mắt dùng desu, masu là được. ~cuoi
+* 少し慣れました。 = Em quen hơn rồi ạ. >> それはすごい！店員さんの言葉をまねするといいですよ。 = Giỏi quá! Bắt chước lời nhân viên bán hàng là tốt đó. ~cuoi
+t 敬語 けいご kính ngữ
+t 難しい むずかしい khó
+
+@yuki 2 Mèo của cô Yuki
+実は、授業の後、猫カフェに行くんです。 = Thật ra, sau giờ dạy cô hay đi quán cà phê mèo.
+* 私も連れて行ってください！ = Cho em đi với ạ! >> じゃあ、宿題を出したらね。 = Vậy nộp bài tập xong đã nhé. ~cuoi
+* 先生、猫が好きなんですか？ = Cô thích mèo ạ? >> ええ。でも、アパートでは飼えなくて。 = Ừ. Mà căn hộ cô không cho nuôi. ~buon
+t 授業 じゅぎょう giờ học
+t 飼う かう nuôi (con vật)
+
+@yuki 3 Lời khen
+%tさん、最近、発音がきれいになりましたね。 = Dạo này em phát âm hay hơn rồi đấy. ~cuoi
+* 先生のおかげです。 = Nhờ cô ạ. >> いいえ、あなたが毎日話したからですよ。 = Không, vì ngày nào em cũng nói đấy chứ. ~cuoi
+* まだまだです。 = Em còn kém lắm ạ. >> その答え方、もう日本人みたいですね。 = Trả lời vậy là giống người Nhật rồi đó. ~cuoi
+t 発音 はつおん phát âm
+t おかげ おかげ nhờ có
+
+@sakura 0 Tìm sách
+何かお探しですか？ = Anh chị tìm gì ạ?
+* 日本語の本を探しています。 = Tôi đang tìm sách tiếng Nhật. >> こちらの棚です。絵が多くて読みやすいですよ。 = Ở kệ này ạ. Nhiều hình, dễ đọc lắm. ~cuoi
+* 見ているだけです。 = Tôi chỉ xem thôi. >> どうぞ、ごゆっくり。 = Vâng, bạn cứ thong thả.
+* 人気の漫画は？ = Truyện tranh nào đang hot? >> 「星の猫」です！私、三回泣きました。 = "Mèo ngôi sao"! Mình khóc ba lần. ~cuoi
+t 探す さがす tìm
+t 棚 たな kệ
+t 人気 にんき được ưa thích
+
+@sakura 0 Đặt sách
+その本は売り切れなんです。ごめんなさい。 = Cuốn đó hết hàng rồi. Xin lỗi nhé. ~buon
+? Hỏi: đặt trước được không?
++ 予約できますか？ = Đặt trước được không ạ?
+- 料理できますか？ = Nấu ăn được không ạ? = 料理 là nấu ăn, đặt trước là 予約
+- 運転できますか？ = Lái xe được không ạ? = 運転 là lái xe
+できますよ。来週の木曜日に届きます。 = Được chứ. Thứ năm tuần sau sách về.
+! Khi nào sách về? = Thứ năm tuần sau = Thứ sáu tuần sau = Thứ năm tuần này
+t 売り切れ うりきれ hết hàng
+t 予約 よやく đặt trước
+
+@sakura 1 Đọc sách buổi tối
+寝る前に読み始めると、止まらないんですよね。 = Đọc truyện trước khi ngủ là không dừng được nhỉ.
+* わかります！もう三時、みたいな。 = Hiểu luôn! Kiểu nhìn lại đã ba giờ. >> そうそう！次の日、目が赤いの。 = Đúng rồi! Hôm sau mắt đỏ hoe. ~cuoi
+* 私はすぐ寝ちゃいます。 = Mình thì ngủ ngay. >> うらやましい！本が枕ですね。 = Ghen tị ghê! Sách là gối nhỉ. ~cuoi
+t 止まる とまる dừng lại
+t 枕 まくら cái gối
+
+@sakura 1 Nói thân mật
+ねえ、同い年だし、もう敬語やめない？ = Này, bằng tuổi nhau, thôi đừng nói kính ngữ nữa nhé?
+* うん、いいよ！ = Ừ, được! >> やった！じゃあ、さくらって呼んで。 = Hay quá! Vậy gọi mình là Sakura thôi. ~cuoi
+* え、いいんですか？ = Ơ, được ạ? >> ほら、また「ですか」って！ = Đó, lại "desu ka" rồi! ~cuoi
+t 呼ぶ よぶ gọi
+
+@sakura 2 Vẽ truyện
+誰にも言わないでね。私、漫画を描いてるの。 = Đừng nói ai nhé. Mình đang vẽ truyện tranh.
+* すごい！見せて！ = Giỏi quá! Cho xem đi! >> まだ下手だよ…一ページだけね。 = Còn vụng lắm… một trang thôi nhé. ~cuoi
+* どんな話？ = Truyện gì vậy? >> 外国から来た人と、猫が町を守る話。 = Chuyện một người từ nước ngoài đến cùng con mèo bảo vệ khu phố. ~cuoi
+! Truyện của Sakura kể về gì? = Người nước ngoài và con mèo bảo vệ khu phố = Con mèo đi du lịch nước ngoài = Người lính bảo vệ lâu đài
+t 描く かく vẽ
+t 守る まもる bảo vệ
+
+@sakura 3 Bản thảo bị loại
+漫画の賞、落ちちゃった。 = Mình rớt giải truyện tranh rồi. ~buon
+* また描けばいいよ。 = Vẽ lại là được mà. >> …うん。次はもっといいのを描く！ = …Ừ. Lần sau mình vẽ hay hơn! ~cuoi
+* 私はあの話、好きだよ。 = Mình thích truyện đó mà. >> 本当？じゃあ、読者第一号だね。 = Thật à? Vậy bạn là độc giả số một. ~cuoi
+t 賞 しょう giải thưởng
+t 落ちる おちる rơi, trượt

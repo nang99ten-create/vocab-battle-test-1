@@ -1,0 +1,343 @@
+@p1 tanaka 0 Nhắn lời giúp bà Tanaka | yen 400 quen 18 tim tanaka
+# noi tanaka Bà Tanaka có việc nhờ
+町内会の集まりが変わったの。丸山さんに伝えてくれる？ = Buổi họp khu phố đổi giờ rồi. Cháu nhắn cô Maruyama giúp bác nhé?
+土曜日の夜七時、公園の集会所よ。 = Bảy giờ tối thứ bảy, ở nhà họp trong công viên.
+! Họp khi nào, ở đâu? = 7 giờ tối thứ bảy, ở công viên = 7 giờ sáng thứ bảy, ở nhà ga = 7 giờ tối thứ ba, ở công viên
+t 伝える つたえる nhắn lại, truyền đạt
+t 集まり あつまり buổi họp mặt
+# noi maruyama Nhắn lại cho cô Maruyama ở tiệm rau
+? Nhắn: họp lúc bảy giờ tối thứ bảy
++ 集まりは土曜日の夜七時だそうです。 = Nghe nói buổi họp là bảy giờ tối thứ bảy ạ.
+- 集まりは日曜日の夜七時だそうです。 = Nghe nói buổi họp là bảy giờ tối chủ nhật ạ. = 日曜日 là chủ nhật, thứ bảy là 土曜日
+- 集まりは土曜日の朝七時だそうです。 = Nghe nói buổi họp là bảy giờ sáng thứ bảy ạ. = 朝 là buổi sáng, buổi tối là 夜
+七時ね！店を早く閉めなきゃ。ありがとう！ = Bảy giờ hả! Cô phải đóng cửa sớm thôi. Cảm ơn cháu! ~cuoi
+t 閉める しめる đóng
+
+@p2 kenta 0 Chiếc mũ của Kenta | yen 500 quen 18 tim kenta
+# noi kenta Kenta đang tìm gì đó
+やばい、野球の帽子がない！昨日、駅まで持ってたのに。 = Chết, mất mũ bóng chày rồi! Hôm qua còn cầm đến tận ga mà. ~buon
+? Hỏi: mũ màu gì?
++ どんな色の帽子？ = Mũ màu gì?
+- どんな味の帽子？ = Mũ vị gì? = 味 là mùi vị
+- どんな声の帽子？ = Mũ giọng gì? = 声 là giọng nói
+青くて、白い「H」って字がついてる。 = Màu xanh, có chữ "H" màu trắng.
+! Mũ của Kenta thế nào? = Xanh, chữ H trắng = Trắng, chữ H xanh = Đỏ, chữ K trắng
+# noi suzuki Hỏi anh Suzuki ở đồn cảnh sát
+落とし物ですか。どんな物でしょう？ = Đồ đánh rơi ạ? Đồ thế nào vậy?
+? Tả chiếc mũ
++ 青い帽子で、白い字がついています。 = Mũ màu xanh, có chữ màu trắng ạ.
+- 赤い帽子で、黒い字がついています。 = Mũ màu đỏ, có chữ màu đen ạ. = Mũ của Kenta màu xanh cơ mà
+- 青い靴で、白いひもがついています。 = Giày màu xanh, có dây trắng ạ. = 靴 là giày, mũ là 帽子
+これですね。猫が中で寝ていたので、少し毛がついています。 = Cái này phải không. Có con mèo ngủ trong đó nên dính ít lông. ~cuoi
+t 落とし物 おとしもの đồ đánh rơi
+# noi kenta Mang mũ trả cho Kenta
+あった！ありがとう！…なんか、猫の匂いがする。 = Đây rồi! Cảm ơn nhé! …Sao có mùi mèo vậy ta. ~cuoi
+t 匂いがする においがする có mùi
+
+@p3 sakura 1 Cuốn sách của chú Kimura | yen 400 quen 18 tim sakura
+# noi sakura Sakura có việc nhờ
+注文の本が届いたんだけど、店を離れられなくて。喫茶店に届けてくれる？ = Sách đặt về rồi mà mình không rời tiệm được. Bạn mang sang quán cà phê giúp nhé?
+* いいよ、任せて！ = Được, để mình! >> 助かる！「世界の豆」っていう本。重いよ。 = May quá! Cuốn "Các loại hạt trên thế giới". Nặng đó. ~cuoi
+* コーヒー代は？ = Còn tiền cà phê? >> もう、ちゃっかりしてる！ = Trời, khôn ghê ta! ~cuoi
+t 届く とどく được giao tới
+# noi kimura Mang sách cho chú Kimura ở quán cà phê
+? Nói: cháu mang sách từ tiệm Sakura tới
++ さくら書店から、本を届けに来ました。 = Cháu mang sách từ hiệu sách Sakura đến ạ.
+- さくら書店から、本を盗みに来ました。 = Cháu từ hiệu sách Sakura đến để trộm sách ạ. = 盗む là ăn trộm
+- さくら書店から、本を忘れに来ました。 = Cháu đến để quên sách ạ. = 忘れる là quên
+おお、待っていました。さくらさんに、これを。新しい豆です。 = Ồ, chú đợi mãi. Gửi Sakura cái này nhé. Hạt cà phê mới. ~cuoi
+t 豆 まめ hạt, đậu
+# noi sakura Mang hạt cà phê về cho Sakura
+わあ、いい香り！二人で飲まない？ = Oa, thơm quá! Mình cùng uống nhé? ~cuoi
+t 香り かおり hương thơm
+
+@p4 gen 1 Bác Gen hết nguyên liệu | yen 900 quen 20 tim gen
+# noi gen Bác Gen đang luống cuống
+しまった！玉ねぎと卵が切れた！買ってきてくれないか？ = Hỏng rồi! Hết hành tây với trứng! Cháu đi mua giúp bác được không? ~ngac
+! Bác Gen cần gì? = Hành tây và trứng = Hành tây và cá = Khoai tây và trứng
+? Nói: cháu đi ngay đây
++ すぐ行ってきます！ = Cháu đi ngay đây!
+- すぐ寝てきます！ = Cháu đi ngủ ngay đây! = 寝る là ngủ
+- すぐ忘れてきます！ = Cháu quên ngay đây! = 忘れる là quên
+t 切れる きれる hết (hàng)
+# mua tamanegi,tamago rau Mua 玉ねぎ ở tiệm rau và 卵 ở cửa hàng tiện lợi
+# dua gen tamanegi,tamago Mang đồ về cho bác Gen
+早い！お前、うちで働かないか？ = Nhanh thế! Cháu về làm quán bác luôn không? ~cuoi
+* 考えておきます。 = Để cháu suy nghĩ ạ. >> はは、うまい断り方だ。日本語が上手になったな。 = Ha ha, từ chối khéo đấy. Tiếng Nhật giỏi lên rồi. ~cuoi
+* まかないは出ますか？ = Có cơm nhân viên không ạ? >> 大盛りだ！ = Suất lớn luôn! ~cuoi
+t 断る ことわる từ chối
+
+@p5 yuki 1 Bài tập phỏng vấn | yen 1000 quen 25 tim yuki
+# noi yuki Cô Yuki giao bài tập đặc biệt
+今週の宿題は、インタビューです。町の人に「好きなこと」を聞いてください。 = Bài tập tuần này là phỏng vấn. Em hãy hỏi người trong phố về điều họ thích.
+? Hỏi lại: phỏng vấn mấy người ạ?
++ 何人に聞けばいいですか？ = Em hỏi mấy người thì được ạ?
+- 何時に聞けばいいですか？ = Em hỏi lúc mấy giờ thì được ạ? = 何時 là mấy giờ, mấy người là 何人
+- 何円に聞けばいいですか？ = Em hỏi mấy yên thì được ạ? = 円 là tiền yên
+駅の山田さんと、花屋のひまりさん。二人でいいですよ。 = Chú Yamada ở ga và cô Himari tiệm hoa. Hai người là được.
+t 宿題 しゅくだい bài tập về nhà
+# noi yamada Phỏng vấn chú Yamada ở nhà ga
+? Hỏi: ngày nghỉ chú làm gì?
++ 休みの日は、何をしますか？ = Ngày nghỉ chú làm gì ạ?
+- 休みの日は、何を壊しますか？ = Ngày nghỉ chú phá gì ạ? = 壊す là làm hỏng
+- 休みの日は、何を泣きますか？ = Ngày nghỉ chú khóc gì ạ? = 泣く là khóc
+電車に乗ります。仕事と同じだと、妻に笑われますよ。 = Chú đi tàu. Vợ chú cười bảo y như đi làm. ~cuoi
+! Ngày nghỉ chú Yamada làm gì? = Đi tàu = Sửa tàu = Ngủ ở nhà
+# noi himari Phỏng vấn cô Himari ở tiệm hoa
+? Hỏi: cô thích hoa nào nhất?
++ どの花が一番好きですか？ = Cô thích hoa nào nhất ạ?
+- どの花が一番うるさいですか？ = Hoa nào ồn nhất ạ? = うるさい là ồn ào
+- どの花が一番眠いですか？ = Hoa nào buồn ngủ nhất ạ? = 眠い là buồn ngủ
+タンポポです。踏まれても、また咲くでしょう？ = Bồ công anh. Bị giẫm lên vẫn nở lại, đúng không? ~cuoi
+! Cô Himari thích hoa nào nhất? = Bồ công anh = Hoa hồng = Hoa hướng dương
+t 咲く さく nở
+# noi yuki Báo cáo với cô Yuki ở lớp
+では、発表してください。山田さんは、何が好きですか？ = Vậy em trình bày đi. Chú Yamada thích gì?
+? Báo cáo về chú Yamada
++ 休みの日も電車に乗るのが好きだそうです。 = Nghe nói ngày nghỉ chú cũng thích đi tàu ạ.
+- 休みの日も電車を食べるのが好きだそうです。 = Nghe nói ngày nghỉ chú cũng thích ăn tàu ạ. = 食べる là ăn
+- 休みの日は花を売るのが好きだそうです。 = Nghe nói ngày nghỉ chú thích bán hoa ạ. = Đó là việc của cô Himari
+よくできました。「〜だそうです」が自然ですね。 = Giỏi lắm. Em dùng "nghe nói là" rất tự nhiên. ~cuoi
+t 発表 はっぴょう trình bày
+t 自然 しぜん tự nhiên
+
+@p6 himari 0 Bó hoa bí mật | yen 500 quen 18 tim himari
+# noi himari Himari nhờ giao hoa
+お花を届けてほしいんです。パン屋のえみさんに。 = Mình muốn nhờ giao hoa. Cho chị Emi tiệm bánh.
+誰からか聞かれても、「秘密です」と言ってくださいね。 = Chị ấy hỏi của ai thì bạn nói "bí mật" nhé. ~cuoi
+! Nếu bị hỏi hoa của ai thì trả lời thế nào? = Bí mật = Của Himari = Không biết
+t 秘密 ひみつ bí mật
+# noi emi Giao hoa cho chị Emi ở tiệm bánh
+わあ、お花！誰からですか？ = Oa, hoa! Của ai vậy? ~ngac
+? Giữ lời hứa với Himari
++ それは秘密です。 = Cái đó là bí mật ạ.
+- それは切符です。 = Cái đó là vé tàu ạ. = 切符 là vé tàu
+- それは失敗です。 = Cái đó là thất bại ạ. = 失敗 là thất bại
+あ、カードがある。「十年間ありがとう。夫より」…もう、あの人ったら。 = A, có tấm thiệp. "Cảm ơn mười năm qua. Chồng em"… Trời ạ, cái ông này. ~cuoi
+t 夫 おっと chồng
+# noi himari Kể lại cho Himari
+? Kể: chị ấy vừa cười vừa khóc
++ 笑いながら、泣いていました。 = Chị ấy vừa cười vừa khóc ạ.
+- 走りながら、寝ていました。 = Chị ấy vừa chạy vừa ngủ ạ. = 走る là chạy, 寝る là ngủ
+- 食べながら、飛んでいました。 = Chị ấy vừa ăn vừa bay ạ. = 飛ぶ là bay
+この仕事をしていて、一番うれしい時です。 = Đó là lúc vui nhất khi làm nghề này. ~cuoi
+t ながら ながら vừa… vừa…
+
+@p7 mio 1 Đồ cúng cho đền | yen 700 quen 20 tim mio
+# noi mio Mio đang chuẩn bị lễ
+明日の朝のお供えが足りないんです。お餅とみかんを買ってきてもらえますか？ = Đồ cúng sáng mai bị thiếu. Bạn mua giúp mình bánh mochi và quýt được không?
+! Cần mua gì? = Bánh mochi và quýt = Bánh kem và táo = Mochi và chuối
+t お供え おそなえ đồ cúng
+# mua mochi,mikan banh Mua 餅 ở tiệm bánh và みかん ở tiệm rau
+# dua mio mochi,mikan Mang đồ cúng lên đền cho Mio
+ありがとうございます。みかんは、お餅の上に置くんですよ。 = Cảm ơn bạn. Quýt thì đặt lên trên bánh mochi đó. ~cuoi
+* どうしてですか？ = Tại sao vậy? >> 「代々」栄えるように、という意味です。…半分は、かわいいから。 = Nghĩa là mong đời đời thịnh vượng. …Một nửa là vì dễ thương. ~cuoi
+* ミケが見てますよ。 = Mike đang nhìn kìa. >> だめ！これは神様の！ = Không được! Cái này của thần linh! ~ngac
+t 意味 いみ ý nghĩa
+
+@p8 takahashi 1 Lá thư không rõ địa chỉ | yen 800 quen 22 tim takahashi
+# noi takahashi Anh Takahashi đang bối rối
+この手紙、住所が雨で消えてしまって…「先生へ」としか読めません。 = Lá thư này địa chỉ bị mưa làm nhòe… chỉ đọc được "Gửi thầy cô". ~buon
+? Đề nghị: để tôi hỏi thử mọi người
++ 町の人に聞いてみましょうか？ = Để tôi hỏi thử người trong phố nhé?
+- 町の人に売ってみましょうか？ = Để tôi bán thử cho người trong phố nhé? = 売る là bán
+- 町の人に怒ってみましょうか？ = Để tôi giận thử người trong phố nhé? = 怒る là giận
+お願いします！「池の魚は元気ですか」とも書いてあります。 = Nhờ bạn! Còn có câu "Cá trong ao có khỏe không ạ".
+! Trong thư nhắc đến gì? = Cá trong ao = Mèo ở đền = Hoa trong vườn
+t 住所 じゅうしょ địa chỉ
+# noi yuki Hỏi cô Yuki ở lớp học
+先生は先生ですが、私は魚は飼っていませんよ。 = Cô là giáo viên thật, nhưng cô đâu có nuôi cá.
+ああ、昔、小学校の先生だった渡辺さんでは？ = À, hay là ông Watanabe, ngày xưa dạy tiểu học?
+t 昔 むかし ngày xưa
+# noi watanabe Mang thư cho ông Watanabe bên hồ
+? Hỏi: thư này có phải của ông không?
++ この手紙、先生宛てではありませんか？ = Lá thư này có phải gửi cho thầy không ạ?
+- この手紙、先生より重いですか？ = Lá thư này nặng hơn thầy ạ? = 重い là nặng
+- この手紙、先生が破りましたか？ = Lá thư này thầy xé ạ? = 破る là xé
+…三十年前の生徒だ。「先生のおかげで、魚の博士になりました」と。 = …Học trò ba mươi năm trước. Viết là "Nhờ thầy mà em thành tiến sĩ về cá". ~cuoi
+t 博士 はかせ tiến sĩ
+# noi takahashi Báo tin cho anh Takahashi
+見つかりましたか！よかったあ。これだから、この仕事はやめられません。 = Tìm được rồi à! May quá. Thế này nên tôi không bỏ nghề được. ~cuoi
+t 見つかる みつかる được tìm thấy
+
+@p9 haruto 1 Quà cho mẹ của Haruto | yen 300 quen 20 tim haruto
+# noi haruto Haruto thì thầm với bạn
+あのね、明日、ママの誕生日なの。黄色い花が好きなんだって。 = Này nhé, mai là sinh nhật mẹ em. Mẹ thích hoa màu vàng.
+でも、お小遣いは三百円しかない… = Mà tiền tiêu vặt chỉ có ba trăm yên… ~buon
+! Haruto có bao nhiêu tiền? = 300 yên = 3.000 yên = 30 yên
+* 一緒に選ぼう！ = Mình cùng chọn nhé! >> やった！でも、ぼく、宿題があるから…買ってきて！ = Hay quá! Nhưng em phải làm bài tập… mua giúp em nha! ~cuoi
+* ママ、喜ぶよ。 = Mẹ sẽ vui lắm đó. >> でしょ！でも、ぼく、宿題があるから…買ってきて！ = Đúng không! Nhưng em phải làm bài tập… mua giúp em nha! ~cuoi
+t お小遣い おこづかい tiền tiêu vặt
+# mua himawari hoa Mua một bông hoa màu vàng (ひまわり) ở tiệm hoa
+# dua haruto himawari Mang hoa cho Haruto
+わあ、太陽みたい！はい、三百円！ = Oa, như mặt trời! Đây, ba trăm yên! ~cuoi
+? Bảo em: tiền thì để mua kẹo đi
++ お金はいいよ。お菓子を買ってね。 = Không cần tiền đâu. Để mua kẹo đi nhé.
+- お金はもっと。早く出してね。 = Thêm tiền nữa. Đưa nhanh lên. = Đòi thêm tiền của em bé tám tuổi sao
+- お金は食べて。おいしいよね。 = Ăn tiền đi. Ngon nhỉ. = 食べる là ăn
+ほんと？だいすき！ = Thật hả? Em thích anh chị nhất! ~cuoi
+t 太陽 たいよう mặt trời
+
+@p10 watanabe 1 Cặp kính của ông Watanabe | yen 500 quen 20 tim watanabe
+# noi watanabe Ông Watanabe đang tìm gì đó
+眼鏡がないんだ。昨日、電車に乗ったから、駅かもしれん。 = Ông mất kính rồi. Hôm qua đi tàu nên chắc ở ga. ~buon
+? Hỏi: kính thế nào ạ?
++ どんな眼鏡ですか？ = Kính như thế nào ạ?
+- どんな天気ですか？ = Thời tiết như thế nào ạ? = 天気 là thời tiết
+- どんな病気ですか？ = Bệnh như thế nào ạ? = 病気 là bệnh
+丸くて、黒いケースに入っている。 = Kính tròn, để trong hộp màu đen.
+t 眼鏡 めがね kính mắt
+t 丸い まるい tròn
+# noi yamada Hỏi chú Yamada ở nhà ga
+眼鏡なら三つ届いています。どれでしょう？ = Kính thì có ba cái được gửi lại. Là cái nào?
+? Tả đúng cặp kính
++ 丸い眼鏡で、黒いケースです。 = Kính tròn, hộp đen ạ.
+- 四角い眼鏡で、黒いケースです。 = Kính vuông, hộp đen ạ. = 四角い là vuông, tròn là 丸い
+- 丸い眼鏡で、白いケースです。 = Kính tròn, hộp trắng ạ. = 白い là trắng, đen là 黒い
+はい、これですね。サインをお願いします。 = Vâng, cái này rồi. Bạn ký nhận giúp. ~cuoi
+t 四角い しかくい vuông
+# noi watanabe Trả kính cho ông Watanabe
+おお、よく見える！…君、こんな顔だったのか。 = Ồ, nhìn rõ quá! …Hóa ra mặt cháu thế này à. ~cuoi
+* 今まで見えてなかったんですか？ = Từ trước tới giờ ông không thấy ạ? >> 声で覚えていたんだよ。いい声だからね。 = Ông nhớ cháu bằng giọng nói. Giọng cháu hay mà. ~cuoi
+* どんな顔だと思っていましたか？ = Ông nghĩ mặt cháu thế nào? >> もう少し、魚に似ていると思っていた。 = Ông cứ tưởng giống cá hơn một chút. ~cuoi
+t 似る にる giống
+
+@p11 kimura 2 Bản nhạc năm xưa | yen 800 quen 22 tim kimura
+# noi kimura Chú Kimura nhìn tấm ảnh cũ
+このレコードを、ずっと探しているんです。昔のバンドの一枚きりの…。 = Chú tìm đĩa này mãi. Đĩa duy nhất của ban nhạc ngày xưa…
+居酒屋の大将が、ドラムだったんですよ。 = Ông chủ quán nhậu ngày đó là tay trống đấy.
+! Chủ quán nhậu ngày xưa chơi gì trong ban nhạc? = Trống = Đàn ghi ta = Hát
+t 探す さがす tìm
+# noi hotaru Hỏi chủ quán Hotaru
+? Hỏi: chú có đĩa nhạc của ban nhạc không ạ?
++ バンドのレコードを、まだ持っていますか？ = Chú còn giữ đĩa của ban nhạc không ạ?
+- バンドのレコードを、もう食べましたか？ = Chú ăn đĩa của ban nhạc rồi ạ? = 食べる là ăn
+- バンドのレコードを、まだ飼っていますか？ = Chú còn nuôi đĩa của ban nhạc không ạ? = 飼う là nuôi con vật
+木村のやつ、まだ覚えてたのか…。ほら、持っていけ。鍋の下に敷いてたけどな。 = Cái tay Kimura vẫn còn nhớ à… Này, mang đi. Mà chú toàn lót nồi đấy. ~cuoi
+t 覚える おぼえる nhớ
+# noi kimura Mang đĩa về cho chú Kimura
+…少し焦げていますね。でも、音は出る。 = …Cháy sém một chút. Nhưng vẫn ra tiếng. ~cuoi
+* いい音ですね。 = Âm thanh hay quá ạ. >> あの頃の音です。ありがとう。今日のコーヒーは、店のおごりです。 = Âm thanh ngày đó. Cảm ơn cháu. Cà phê hôm nay quán mời. ~cuoi
+* もう一度、バンドをやりませんか？ = Chú lập lại ban nhạc đi ạ? >> …大将の店で、夏祭りに、なんてね。 = …Ở quán ông ấy, dịp hội hè, biết đâu được. ~cuoi
+t おごり おごり sự khao, mời
+
+@p12 suzuki 1 Đi tuần phòng cháy | yen 900 quen 25 tim suzuki
+# noi suzuki Anh Suzuki rủ đi tuần
+空気が乾燥しているので、火事が心配です。一緒に町を回りませんか？ = Không khí khô nên tôi lo hỏa hoạn. Bạn đi một vòng phố cùng tôi không?
+「火の用心」と声を出しながら歩きます。 = Vừa đi vừa hô "cẩn thận lửa".
+! Vừa đi vừa hô câu gì? = Cẩn thận lửa = Chào buổi sáng = Chúc mừng năm mới
+t 火事 かじ hỏa hoạn
+t 火の用心 ひのようじん cẩn thận củi lửa
+# toi ga Đi tuần tới trước nhà ga và hô to
+? Hô to câu phòng cháy
++ 火の用心！ = Cẩn thận lửa!
+- 火のごちそう！ = Bữa tiệc lửa! = ごちそう là bữa ăn thịnh soạn
+- 火の誕生日！ = Sinh nhật lửa! = 誕生日 là sinh nhật
+v Mấy người đợi tàu gật đầu. Một bé gái hô theo bạn.
+# toi congvien Đi tuần tới công viên
+? Có người đang đốt lá khô. Nhắc nhẹ nhàng
++ すみません、ここで火を使わないでください。 = Xin lỗi, xin đừng dùng lửa ở đây ạ.
+- すみません、ここで火を増やしてください。 = Xin lỗi, xin hãy thêm lửa ở đây ạ. = 増やす là tăng thêm
+- すみません、ここで火を買ってください。 = Xin lỗi, xin hãy mua lửa ở đây ạ. = 買う là mua
+v Ông cụ vội dội nước, rồi cho bạn một củ khoai nướng.
+t 使う つかう dùng
+# noi suzuki Báo cáo với anh Suzuki ở đồn
+? Báo cáo: không có gì bất thường
++ 異常ありませんでした！ = Không có gì bất thường ạ!
+- 食欲ありませんでした！ = Tôi không thèm ăn ạ! = 食欲 là sự thèm ăn
+- 予約ありませんでした！ = Không có đặt chỗ ạ! = 予約 là đặt trước
+ご協力、ありがとうございます！…その芋、半分もらえますか？ = Cảm ơn bạn đã hợp tác! …Củ khoai đó, cho tôi một nửa được không? ~cuoi
+t 協力 きょうりょく hợp tác
+
+@p13 midori 1 Con thú bông trong tủ kính | yen 600 quen 20 tim midori
+# noi midori Dược sĩ Midori có chuyện khó nói
+ゲームセンターの、白い熊のぬいぐるみ…三千円使っても取れないんです。 = Con gấu bông trắng ở tiệm game… tôi tốn ba nghìn yên vẫn không gắp được. ~buon
+! Cô Midori muốn con thú nào? = Gấu trắng = Mèo trắng = Gấu nâu
+* 私がやってみます！ = Để tôi thử! >> お願いします！これ、軍資金の五百円です。 = Nhờ bạn! Đây là năm trăm yên quân phí. ~cuoi
+* 三千円も！ = Tận ba nghìn yên! >> 誰にも言わないでください…。あなたなら取れますか？ = Đừng nói với ai nhé… Bạn thì có gắp được không? ~buon
+t 熊 くま con gấu
+t 取る とる lấy, gắp
+# toi game Tới tiệm game Popo gắp gấu bông
+v Bên cạnh có một cậu học sinh mách nước cho bạn.
+もう少し右！…行きすぎ！ちょっと左！ = Sang phải chút nữa! …Quá rồi! Sang trái một chút!
+! Bây giờ phải đưa càng gắp sang đâu? = Sang trái một chút = Sang phải một chút = Hạ xuống luôn
+そこ！そこで止めて！ = Chỗ đó! Dừng ở đó!
+? Gắp được rồi! Reo lên nào
++ やった！取れた！ = Hay quá! Gắp được rồi!
+- 困った！枯れた！ = Gay quá! Héo rồi! = 枯れる là héo
+- 寒い！濡れた！ = Lạnh quá! Ướt rồi! = 濡れる là ướt
+t 右 みぎ bên phải
+t 止める とめる dừng lại
+# noi midori Mang gấu bông cho cô Midori
+白熊ちゃん！…あ、こほん。ありがとうございます。待合室に…飾ります。 = Bé gấu trắng! …À, e hèm. Cảm ơn bạn. Tôi sẽ… bày ở phòng chờ. ~cuoi
+* 毎日抱きしめてくださいね。 = Chị nhớ ôm mỗi ngày nhé. >> …はい。 = …Vâng. ~cuoi
+* 名前は決めましたか？ = Chị đặt tên chưa? >> 「ビタミンC」です。 = Tên là "Vitamin C". ~cuoi
+t 飾る かざる trang trí, trưng bày
+
+@p14 rina 0 Quần áo cho buổi hẹn | yen 600 quen 20 tim rina
+# noi rina Chị Rina ở tiệm quần áo rủ rê
+ねえ、内緒だよ？鈴木さん、今度デートなんだって！ = Này, bí mật nha? Nghe nói anh Suzuki sắp có hẹn hò đó! ~cuoi
+服を選んであげたいの。好きな色とサイズ、聞いてきて！ = Chị muốn chọn đồ giúp. Em hỏi màu thích và cỡ áo về cho chị!
+! Cần hỏi anh Suzuki điều gì? = Màu thích và cỡ áo = Món thích và số giày = Tên người yêu
+t 選ぶ えらぶ chọn
+# noi suzuki Hỏi khéo anh Suzuki ở đồn
+? Hỏi: anh thích màu gì?
++ 何色が好きですか？ = Anh thích màu gì ạ?
+- 何人が好きですか？ = Anh thích mấy người ạ? = 何人 là mấy người, màu gì là 何色
+- 何階が好きですか？ = Anh thích tầng mấy ạ? = 何階 là tầng mấy
+え？緑ですが…。サイズ？Lです。…これは、何の調査ですか？ = Hả? Màu xanh lá… Cỡ? Cỡ L. …Đây là điều tra gì vậy? ~ngac
+* 秘密です！ = Bí mật ạ! >> …りなさんですね。顔が赤くなるので、やめてください。 = …Là chị Rina phải không. Đừng làm tôi đỏ mặt. ~cuoi
+* 世論調査です。 = Khảo sát dân ý ạ. >> 警察官に嘘はいけませんよ？ = Không được nói dối cảnh sát đâu nhé? ~cuoi
+t 緑 みどり màu xanh lá
+# noi rina Báo lại cho chị Rina
+? Báo: màu xanh lá, cỡ L
++ 緑が好きで、サイズはLです。 = Anh ấy thích xanh lá, cỡ L ạ.
+- 青が好きで、サイズはMです。 = Anh ấy thích xanh dương, cỡ M ạ. = 青 là xanh dương, xanh lá là 緑
+- 緑が嫌いで、サイズはLです。 = Anh ấy ghét xanh lá, cỡ L ạ. = 嫌い là ghét
+完璧！このシャツで、絶対うまくいく！ = Hoàn hảo! Mặc áo này là chắc chắn thành công! ~cuoi
+t うまくいく うまくいく suôn sẻ, thành công
+
+@p15 emi 1 Hội nếm bánh mới | yen 800 quen 25 tim emi
+# noi emi Chị Emi vừa nướng bánh mới
+新しいパンを作ったんですが、正直な感想が欲しいんです。 = Chị làm bánh mới, mà muốn nghe nhận xét thật lòng.
+源さんと、はるとくんに食べてもらってください。 = Em cho bác Gen với bé Haruto ăn thử nhé.
+! Ai sẽ nếm bánh? = Bác Gen và Haruto = Bác Gen và cô Maruyama = Haruto và Linh
+t 感想 かんそう cảm nhận
+t 正直 しょうじき thật thà
+# noi gen Mời bác Gen nếm bánh
+? Mời bác ăn thử
++ よかったら、味見してください。 = Nếu được, bác nếm thử giúp cháu ạ.
+- よかったら、片付けてください。 = Nếu được, bác dọn giúp cháu ạ. = 片付ける là dọn dẹp
+- よかったら、許してください。 = Nếu được, bác tha cho cháu ạ. = 許す là tha thứ
+うーん、うまい！だが、もう少し塩だな。 = Ừm, ngon! Nhưng thêm chút muối nữa.
+! Bác Gen góp ý gì? = Thêm chút muối = Bớt muối = Thêm đường
+# noi haruto Mời bé Haruto nếm bánh
+もぐもぐ…おいしい！でも、ピーマン入ってない？ = Nhồm nhoàm… ngon! Mà có ớt chuông không vậy? ~ngac
+* 入ってないよ。 = Không có đâu. >> じゃあ百点！ = Vậy một trăm điểm! ~cuoi
+* 入ってるよ。 = Có đó. >> えっ！…でも、おいしい。八十点！ = Hả! …Nhưng vẫn ngon. Tám mươi điểm! ~ngac
+# noi emi Kể lại nhận xét cho chị Emi
+? Kể: bác Gen bảo thêm chút muối
++ 源さんは、もう少し塩が欲しいと言っていました。 = Bác Gen bảo muốn thêm chút muối ạ.
+- 源さんは、もう少し砂糖が欲しいと言っていました。 = Bác Gen bảo muốn thêm chút đường ạ. = 砂糖 là đường, muối là 塩
+- 源さんは、もう二度と食べないと言っていました。 = Bác Gen bảo không bao giờ ăn nữa ạ. = Bác khen ngon cơ mà
+なるほど！…今度は、砂糖と間違えないようにします。 = Ra vậy! …Lần này chị sẽ không nhầm với đường nữa. ~cuoi
+
+@p16 linh 1 Sakura học tiếng Việt | yen 500 quen 22 tim sakura
+# noi linh Linh kể chuyện vui
+さくらちゃんがね、ベトナム語を勉強したいんだって！ = Sakura bảo muốn học tiếng Việt đó! ~cuoi
+「おいしい」の言い方を教えてあげて。 = Bạn dạy bạn ấy cách nói "ngon" đi.
+t 言い方 いいかた cách nói
+# noi sakura Dạy Sakura một câu tiếng Việt
+「おいしい」はベトナム語で何て言うの？ = "Oishii" tiếng Việt nói thế nào?
+* 「ngon」だよ。 = Là "ngon" đó. >> んごーん！…あれ、鐘の音みたい？ = Ngoooon! …Ủa, nghe như tiếng chuông? ~cuoi
+* 「ngon quá」だよ。 = Là "ngon quá" đó. >> ンゴン、クワ！難しいけど、かわいい！ = Ngon, qoa! Khó mà dễ thương ghê! ~cuoi
+ベトナム語って、歌みたいだね。 = Tiếng Việt nghe như hát ấy nhỉ. ~cuoi
+! Sakura thấy tiếng Việt thế nào? = Nghe như hát = Nghe như giận nhau = Dễ ợt
+t 歌 うた bài hát
+# noi linh Kể lại cho Linh
+? Kể: Sakura phát âm dễ thương lắm
++ さくらちゃんの発音、かわいかったよ。 = Sakura phát âm dễ thương lắm.
+- さくらちゃんの帽子、重かったよ。 = Mũ của Sakura nặng lắm. = 帽子 là cái mũ
+- さくらちゃんの部屋、暗かったよ。 = Phòng của Sakura tối lắm. = 部屋 là căn phòng
+私たちの最初の頃と同じだね。今度、三人でフォー作ろう！ = Giống tụi mình hồi đầu nhỉ. Hôm nào ba đứa nấu phở đi! ~cuoi
+t 発音 はつおん phát âm

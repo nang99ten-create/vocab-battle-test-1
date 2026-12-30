@@ -1,0 +1,79 @@
+# câu mở đầu mỗi khi gặp người quen lần đầu trong ngày. @nhóm điều kiện: than (bạn bè), lich (lịch sự), gia (người lớn tuổi)
+@than sang
+おはよう！早いね。 = Chào buổi sáng! Sớm ghê. ~cuoi
+おはよう…まだ眠い。 = Chào… vẫn còn buồn ngủ.
+朝ご飯、食べた？ = Ăn sáng chưa?
+@than ngay
+やっほー！ = Chào! ~cuoi
+あ、ちょうどいいところに！ = A, đến đúng lúc quá! ~cuoi
+お昼、何食べた？ = Trưa ăn gì vậy?
+今日も元気だね。 = Hôm nay cũng khỏe nhỉ. ~cuoi
+@than toi
+こんばんは。遅くまでお疲れ。 = Chào buổi tối. Muộn rồi vất vả nhỉ.
+もう暗いね。気をつけて。 = Tối rồi nhỉ. Cẩn thận nhé.
+今日はどんな一日だった？ = Hôm nay của bạn thế nào?
+@than mua
+雨、いやだね。髪がぐちゃぐちゃ。 = Mưa ghét ghê. Tóc rối hết.
+傘、持ってる？ = Có mang ô không?
+@than xuan
+花粉がすごいね…くしゅん！ = Phấn hoa ghê quá… hắt xì!
+@than ha
+暑い！アイス食べたい！ = Nóng! Thèm kem quá!
+@than thu
+食欲の秋だね。お腹すいた。 = Mùa thu ăn gì cũng ngon. Đói rồi.
+@than dong
+寒い！手が氷みたい。 = Lạnh! Tay như đá.
+@lich sang
+おはようございます。今日もよろしくお願いします。 = Chào buổi sáng. Hôm nay cũng mong được giúp đỡ. ~cuoi
+おはようございます。よく眠れましたか？ = Chào buổi sáng. Bạn ngủ ngon không?
+@lich ngay
+こんにちは。いいお天気ですね。 = Xin chào. Trời đẹp nhỉ. ~cuoi
+こんにちは。いつもありがとうございます。 = Xin chào. Luôn cảm ơn bạn. ~cuoi
+あ、%tさん。お元気そうですね。 = A, chào bạn. Trông bạn khỏe nhỉ. ~cuoi
+@lich toi
+こんばんは。今日もお疲れさまでした。 = Chào buổi tối. Hôm nay bạn vất vả rồi.
+こんばんは。冷えてきましたね。 = Chào buổi tối. Trời lạnh dần rồi nhỉ.
+@lich mua
+足元が滑りますから、気をつけてくださいね。 = Đường trơn đấy, bạn cẩn thận nhé.
+あいにくの雨ですね。 = Mưa thật không đúng lúc nhỉ.
+@lich xuan
+桜、もうすぐ満開ですね。 = Hoa anh đào sắp nở rộ nhỉ. ~cuoi
+@lich ha
+暑い日が続きますね。 = Nóng kéo dài nhỉ.
+@lich thu
+朝晩、涼しくなりましたね。 = Sáng tối mát hơn rồi nhỉ.
+@lich dong
+風邪などひいていませんか？ = Bạn không bị cảm đấy chứ?
+@gia sang
+おや、早起きだね。感心、感心。 = Ồ, dậy sớm nhỉ. Giỏi lắm. ~cuoi
+おはよう。朝ご飯はちゃんと食べなさいよ。 = Chào cháu. Ăn sáng cho tử tế nhé.
+@gia ngay
+おや、いい顔してるね。 = Ồ, sắc mặt tốt đấy. ~cuoi
+ちょっと座っていきなさい。 = Ngồi chơi một lát đi.
+ご飯は食べたかい？ = Ăn cơm chưa cháu?
+@gia toi
+もう遅いから、早く帰りなさいよ。 = Muộn rồi, về sớm đi nhé.
+今日も一日、よく働いたね。 = Hôm nay cũng chăm chỉ cả ngày nhỉ. ~cuoi
+@gia mua
+濡れるよ、こっちにおいで。 = Ướt đấy, lại đây.
+@gia xuan
+暖かくなって、うれしいねえ。 = Trời ấm lên rồi, vui quá. ~cuoi
+@gia ha
+麦茶、飲むかい？ = Uống trà lúa mạch không cháu? ~cuoi
+@gia thu
+日が短くなったねえ。 = Ngày ngắn lại rồi nhỉ.
+@gia dong
+こたつが恋しい季節だねえ。 = Mùa này nhớ cái bàn sưởi quá.
+# câu chào khi chia tay
+@than ve
+じゃあね！ = Đi nhé! ~cuoi
+またね！ = Gặp lại nhé! ~cuoi
+あとで連絡するね。 = Lát mình nhắn nhé.
+@lich ve
+では、お気をつけて。 = Vậy bạn đi cẩn thận nhé.
+また来てくださいね。 = Lại ghé nhé. ~cuoi
+よい一日を。 = Chúc một ngày tốt lành. ~cuoi
+@gia ve
+気をつけてお帰り。 = Về cẩn thận nhé.
+またおいで。 = Lại đến nhé. ~cuoi
+無理しないようにね。 = Đừng làm quá sức nhé.

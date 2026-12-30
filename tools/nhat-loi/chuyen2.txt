@@ -1,0 +1,348 @@
+@kimura 0 Gọi cà phê
+ご注文は、お決まりですか。 = Quý khách chọn món chưa ạ?
+* ブレンドをお願いします。 = Cho cháu cà phê pha trộn ạ. >> かしこまりました。ミルクはお使いですか。 = Vâng ạ. Có dùng sữa không ạ?
+* おすすめは何ですか？ = Chú gợi ý món gì ạ? >> 今日は深煎りです。少し苦いですよ。 = Hôm nay có loại rang đậm. Hơi đắng đấy.
+* もう少し待ってください。 = Cho cháu thêm chút nữa ạ. >> どうぞ、ごゆっくり。 = Vâng, cứ thong thả.
+t 注文 ちゅうもん gọi món, đặt hàng
+t おすすめ おすすめ món gợi ý
+
+@kimura 0 Chỗ ngồi
+お一人様ですか。 = Quý khách đi một mình ạ?
+? Nói: cháu muốn ngồi gần cửa sổ
++ 窓の近くに座りたいんですが。 = Cháu muốn ngồi gần cửa sổ ạ.
+- 窓の近くで泳ぎたいんですが。 = Cháu muốn bơi gần cửa sổ ạ. = 泳ぐ là bơi, ngồi là 座る
+- 窓の近くを壊したいんですが。 = Cháu muốn đập chỗ gần cửa sổ ạ. = 壊す là làm hỏng
+どうぞ。日がよく当たる席です。 = Mời cháu. Chỗ đó có nắng đẹp. ~cuoi
+t 窓 まど cửa sổ
+t 席 せき chỗ ngồi
+
+@kimura 1 Đĩa than
+この曲ですか。五十年前のジャズです。 = Bài này à? Nhạc jazz năm mươi năm trước.
+* 落ち着きますね。 = Nghe dễ chịu ghê. >> ええ。雨の日に、よく合います。 = Ừ. Hợp với ngày mưa lắm. ~cuoi
+* 古い曲が好きなんですか？ = Chú thích nhạc cũ ạ? >> 若い頃、バンドをやっていまして。…内緒ですよ。 = Hồi trẻ chú chơi trong ban nhạc. …Bí mật nhé. ~cuoi
+t 曲 きょく bài hát, bản nhạc
+t 内緒 ないしょ bí mật, đừng nói ai
+
+@kimura 2 Khách quen
+あの席のお客様は、三十年通ってくださっています。 = Vị khách ngồi ghế đó đã đến đây ba mươi năm rồi.
+* 三十年も！ = Tận ba mươi năm! >> 毎朝、同じ時間、同じコーヒーです。 = Mỗi sáng, cùng một giờ, cùng một loại cà phê. ~cuoi
+* 今日はいませんね。 = Hôm nay không thấy ạ. >> 娘さんの結婚式だそうです。 = Nghe nói là đám cưới con gái ông ấy. ~cuoi
+! Vì sao hôm nay khách quen không đến? = Đi dự đám cưới con gái = Bị ốm = Đi du lịch
+t 通う かよう lui tới thường xuyên
+t 結婚式 けっこんしき đám cưới
+
+@kimura 3 Lời khuyên
+疲れた顔をしていますね。 = Trông cháu mệt đấy.
+* ちょっと色々あって… = Dạo này có hơi nhiều chuyện ạ… >> 無理に話さなくていい。温かいものを出しましょう。 = Không cần cố kể. Để chú pha gì đó ấm. 
+* 大丈夫です。 = Cháu ổn ạ. >> 大丈夫な人は、そんなに急いで飲みませんよ。 = Người ổn thì không uống vội thế đâu. ~cuoi
+t 疲れる つかれる mệt
+t 無理 むり quá sức, cố quá
+
+@suzuki 0 Chìa khóa
+どうしました？何か落としましたか？ = Có chuyện gì vậy? Bạn đánh rơi gì à?
+? Nói: tôi làm mất chìa khóa
++ 鍵をなくしてしまいました。 = Tôi làm mất chìa khóa rồi ạ.
+- 鍵を作ってしまいました。 = Tôi lỡ làm chìa khóa rồi ạ. = 作る là làm ra, đánh mất là なくす
+- 傘をなくしてしまいました。 = Tôi làm mất ô rồi ạ. = 傘 là cái ô, chìa khóa là 鍵
+この紙に、名前と電話番号を書いてください。 = Bạn ghi tên và số điện thoại vào giấy này nhé.
+t 鍵 かぎ chìa khóa
+t なくす なくす làm mất
+
+@suzuki 0 Xe đạp
+自転車の二人乗りは、だめですよ。 = Không được đèo nhau bằng xe đạp đâu nhé.
+* 知りませんでした。すみません。 = Tôi không biết. Xin lỗi ạ. >> 夜はライトもつけてくださいね。 = Buổi tối nhớ bật đèn nữa nhé.
+* 傘をさすのは？ = Thế che ô khi đi thì sao ạ? >> それもだめです。危ないですから。 = Cũng không được. Nguy hiểm lắm.
+! Đi xe đạp ở Nhật, việc nào không được làm? = Đèo nhau và che ô = Bật đèn ban đêm = Đội mũ bảo hiểm
+t 危ない あぶない nguy hiểm
+
+@suzuki 1 Cuộc gọi lừa đảo
+最近、「お金を送って」という電話が多いんです。 = Dạo này có nhiều cuộc gọi bảo "gửi tiền đi".
+* 詐欺ですか？ = Lừa đảo ạ? >> そうです。変だと思ったら、すぐ切ってください。 = Đúng vậy. Thấy lạ là cúp máy ngay nhé.
+* 私にも来ました！ = Tôi cũng bị gọi! >> 番号を教えてください。調べます。 = Cho tôi xin số. Tôi sẽ kiểm tra. ~ngac
+t 詐欺 さぎ lừa đảo
+t 調べる しらべる điều tra, tìm hiểu
+
+@suzuki 2 Ngày nghỉ của cảnh sát
+休みの日は、何をしていると思います？ = Bạn đoán xem ngày nghỉ tôi làm gì?
+* 柔道ですか？ = Tập judo ạ? >> 実は…ケーキを焼いています。 = Thật ra… tôi nướng bánh. ~cuoi
+* 寝ていますか？ = Ngủ ạ? >> はは、それも半分正解です。 = Ha ha, đúng một nửa. ~cuoi
+t 焼く やく nướng
+
+@suzuki 3 Lý do làm cảnh sát
+子供の頃、迷子になったんです。 = Hồi bé tôi từng bị lạc.
+その時、おまわりさんが、あめをくれてね。 = Lúc đó chú cảnh sát cho tôi viên kẹo. ~cuoi
+* それで、警察官に？ = Nên anh làm cảnh sát? >> ええ。だから今も、ポケットにあめが入っています。 = Ừ. Nên giờ trong túi tôi vẫn có kẹo. ~cuoi
+* いい話ですね。 = Chuyện hay quá ạ. >> 照れますね。はい、一つどうぞ。 = Ngại quá. Đây, mời bạn một viên. ~cuoi
+t 迷子 まいご lạc đường (trẻ lạc)
+t 警察官 けいさつかん cảnh sát
+
+@yamada 0 Đi nhầm tàu
+改札で音が鳴りました？ = Cổng soát vé kêu à?
+? Nói: thẻ hết tiền rồi
++ カードのお金が足りないみたいです。 = Hình như thẻ không đủ tiền ạ.
+- カードのお茶が足りないみたいです。 = Hình như thẻ không đủ trà ạ. = お茶 là trà, tiền là お金
+- カードのお金が多いみたいです。 = Hình như thẻ nhiều tiền ạ. = 多い là nhiều, thiếu là 足りない
+あの機械でチャージできますよ。 = Nạp ở máy kia được nhé.
+t 改札 かいさつ cổng soát vé
+t 足りない たりない không đủ
+
+@yamada 0 Tàu nhanh tàu chậm
+急行は、この駅に止まりませんよ。 = Tàu nhanh không dừng ở ga này đâu.
+* じゃあ、どれに乗ればいいですか？ = Vậy đi tàu nào ạ? >> 緑の普通電車です。各駅に止まります。 = Tàu thường màu xanh lá. Ga nào cũng dừng.
+* 次は何分ですか？ = Chuyến sau mấy phút nữa ạ? >> 八分後、一番線です。 = Tám phút nữa, đường ray số một.
+! Tàu nào không dừng ở ga Hinata? = Tàu nhanh = Tàu thường = Tàu màu xanh lá
+t 急行 きゅうこう tàu nhanh
+t 普通 ふつう bình thường, tàu thường
+
+@yamada 1 Giờ cao điểm
+朝の八時は、すごい人ですよ。 = Tám giờ sáng đông khủng khiếp.
+* 毎朝大変です。 = Sáng nào cũng khổ ạ. >> 三十分早い電車なら、座れますよ。 = Đi sớm hơn ba mươi phút là có chỗ ngồi đấy. ~cuoi
+* 降りられなかったことがあります。 = Có lần tôi không xuống được. >> 「降ります！」と大きい声で言うんです。 = Phải nói to: "Tôi xuống!" ~cuoi
+t 降りる おりる xuống (xe, tàu)
+t 座る すわる ngồi
+
+@yamada 2 Đồ bỏ quên trên tàu
+昨日の忘れ物、何だと思います？ = Đồ bỏ quên hôm qua, cháu đoán là gì?
+* 傘ですか？ = Ô ạ? >> 傘は毎日二十本。昨日はね…ギターです。 = Ô thì mỗi ngày hai mươi cái. Hôm qua là… đàn ghi ta. ~cuoi
+* 犬ですか？ = Chó ạ? >> それは去年です。 = Cái đó là năm ngoái. ~cuoi
+! Hôm qua có gì bị bỏ quên? = Đàn ghi ta = Hai mươi cái ô = Con chó
+t 忘れ物 わすれもの đồ bỏ quên
+
+@yamada 3 Chuyến tàu cuối
+最後の電車を送る時、いつも手を振るんです。 = Khi tiễn chuyến tàu cuối, chú luôn vẫy tay.
+* どうしてですか？ = Tại sao ạ? >> 「今日もお疲れさま」という気持ちです。 = Là để nói: hôm nay cũng vất vả rồi. ~cuoi
+* 誰か見ていますか？ = Có ai thấy không ạ? >> 時々、子供が振り返してくれます。 = Thỉnh thoảng có đứa trẻ vẫy lại. ~cuoi
+t 手を振る てをふる vẫy tay
+
+@maruyama 0 Hôm nay ăn gì
+今夜は何を作るの？ = Tối nay cháu nấu gì?
+* カレーです。 = Cà ri ạ. >> じゃあ、じゃがいもと玉ねぎと人参ね！ = Vậy là khoai tây, hành tây với cà rốt! ~cuoi
+* まだ考え中です。 = Cháu còn đang nghĩ ạ. >> 今日はキャベツが安いよ！炒めるだけでごちそう。 = Hôm nay bắp cải rẻ lắm! Xào lên là ngon. ~cuoi
+* 何も作りたくない… = Chẳng muốn nấu gì… >> トマトに塩！それで立派な料理よ。 = Cà chua chấm muối! Thế cũng là một món. ~cuoi
+t 炒める いためる xào
+
+@maruyama 0 Chọn dưa
+この大根、どう？太いでしょ！ = Củ cải này sao? To không!
+? Hỏi: có thể bán nửa củ không?
++ 半分だけ買えますか？ = Cháu mua nửa củ được không ạ?
+- 全部捨てますか？ = Vứt hết ạ? = 捨てる là vứt
+- 半分だけ寝ますか？ = Ngủ một nửa ạ? = 寝る là ngủ
+いいよ！葉っぱもつけとくね。味噌汁に入れて。 = Được! Cô cho cả lá. Bỏ vào súp miso nhé. ~cuoi
+t 大根 だいこん củ cải trắng
+t 半分 はんぶん một nửa
+
+@maruyama 1 Trời và giá rau
+雨が続くと、野菜が高くなるの。 = Mưa liên tục là rau lên giá.
+* 困りますね。 = Phiền nhỉ. >> そう。でも畑の人はもっと大変なのよ。 = Ừ. Mà người trồng còn khổ hơn. ~buon
+* もやしは安いままですね。 = Giá đỗ vẫn rẻ nhỉ. >> もやしは裏切らない！ = Giá đỗ không bao giờ phụ ta! ~cuoi
+t 畑 はたけ ruộng rau
+t 続く つづく kéo dài, tiếp tục
+
+@maruyama 2 Giọng rao
+声、大きいでしょ。三軒先まで聞こえるって。 = Giọng cô to lắm hả. Nghe nói cách ba nhà còn nghe thấy.
+* 元気が出ます！ = Nghe là có sức ạ! >> ありがと！はい、みかん一個おまけ。 = Cảm ơn! Nè, tặng quả quýt. ~cuoi
+* 喉は痛くないですか？ = Có đau họng không ạ? >> はちみつ大根が一番よ。 = Củ cải ngâm mật ong là nhất. ~cuoi
+t 喉 のど cổ họng
+t おまけ おまけ quà tặng thêm
+
+@maruyama 3 Con gái cô
+娘がね、来年結婚するの。 = Con gái cô năm sau cưới.
+* おめでとうございます！ = Chúc mừng cô! >> ありがとう。…お父さんは、トイレで泣いてたけど。 = Cảm ơn cháu. …Bố nó thì khóc trong nhà vệ sinh. ~cuoi
+* 寂しくなりますね。 = Sẽ buồn lắm nhỉ. >> 隣の駅よ！毎日野菜を取りに来るわ、きっと。 = Có ở ga bên cạnh thôi! Thế nào ngày nào chả về lấy rau. ~cuoi
+t 結婚 けっこん kết hôn
+
+@mio 0 Rút quẻ
+おみくじ、引いてみませんか？ = Bạn rút thử một quẻ không?
+* 引きます！ = Rút chứ! >> 「小吉。忘れ物に注意」…鍵、持ってます？ = "Tiểu cát. Coi chừng quên đồ"… Bạn có mang chìa khóa không? ~cuoi
+* 悪いのが出たら怖いです。 = Lỡ ra quẻ xấu thì sợ lắm. >> 木に結べば大丈夫ですよ。 = Buộc lên cành cây là ổn thôi. ~cuoi
+t おみくじ おみくじ quẻ bói
+t 結ぶ むすぶ buộc
+
+@mio 0 Cách cúng ở đền
+お参りの仕方、わかりますか？ = Bạn biết cách lễ đền chưa?
+二回お辞儀、二回拍手、最後にもう一回お辞儀です。 = Cúi hai lần, vỗ tay hai lần, cuối cùng cúi một lần nữa.
+! Phải vỗ tay mấy lần? = Hai lần = Ba lần = Một lần
+? Hỏi: ném bao nhiêu tiền thì tốt?
++ いくら入れればいいですか？ = Bỏ bao nhiêu thì được ạ?
+- いくつ食べればいいですか？ = Ăn mấy cái thì được ạ? = 食べる là ăn
+- いつ帰ればいいですか？ = Khi nào về thì được ạ? = いつ là khi nào
+五円がいいですよ。「ご縁」と同じ音ですから。 = Năm yên là tốt. Vì đọc giống chữ "duyên". ~cuoi
+t お辞儀 おじぎ cúi chào
+t ご縁 ごえん duyên
+
+@mio 1 Quét lá
+掃いても掃いても、葉っぱが落ちてくるんです。 = Quét mãi quét mãi lá vẫn rụng.
+* 手伝いましょうか？ = Để mình giúp nhé? >> 神様がきっと見ていますよ！ = Thần linh chắc chắn thấy đấy! ~cuoi
+* 終わりがないですね。 = Không có điểm dừng nhỉ. >> 修行だと思えば…やっぱり腰が痛いです。 = Coi như tu hành… mà vẫn đau lưng. ~buon
+t 掃く はく quét
+t 腰 こし thắt lưng
+
+@mio 2 Sợ ma
+神社に住んでいるのに、お化けが苦手なんです。 = Sống ở đền mà mình lại sợ ma.
+* 意外ですね！ = Bất ngờ ghê! >> 夜のトイレは、ミケと一緒に行きます。 = Đi vệ sinh ban đêm mình phải đi cùng Mike. ~cuoi
+* 私もです。 = Mình cũng vậy. >> 仲間ですね！ = Đồng minh rồi! ~cuoi
+t 意外 いがい bất ngờ, không ngờ
+t 仲間 なかま đồng bọn, bạn cùng nhóm
+
+@mio 3 Điều ước
+絵馬に、何を書きますか？ = Bạn sẽ viết gì lên thẻ ước?
+* 日本語が上手になりますように。 = Mong giỏi tiếng Nhật. >> もう半分、叶っていますよ。 = Thành hiện thực một nửa rồi đó. ~cuoi
+* みんなが元気でいますように。 = Mong mọi người đều khỏe. >> …私も、同じことを書きました。 = …Mình cũng viết y như vậy. ~cuoi
+* お金持ちになりますように！ = Mong được giàu! >> 正直ですね。神様、笑ってますよ。 = Thật thà ghê. Thần linh đang cười đó. ~cuoi
+t 願いが叶う ねがいがかなう điều ước thành hiện thực
+
+@himari 0 Hoa cho dịp gì
+お花は、どなたに差し上げますか？ = Hoa này tặng ai ạ?
+* 友達の誕生日です。 = Sinh nhật bạn ạ. >> 明るい色がいいですね。黄色はどうですか？ = Màu tươi là hợp. Màu vàng nhé? ~cuoi
+* 自分の部屋に飾ります。 = Để trang trí phòng mình ạ. >> すてき！長く咲くお花を選びますね。 = Tuyệt! Mình chọn hoa lâu tàn nhé. ~cuoi
+* お見舞いです。 = Đi thăm người ốm ạ. >> じゃあ、香りが弱いお花にしましょう。 = Vậy chọn hoa ít mùi nhé.
+t 飾る かざる trang trí
+t お見舞い おみまい thăm người ốm
+
+@himari 0 Hoa bị héo
+買ったお花、元気ですか？ = Hoa bạn mua có tươi không?
+? Nói: hoa bị héo mất rồi
++ 枯れてしまいました… = Hoa héo mất rồi ạ…
+- 晴れてしまいました… = Trời nắng mất rồi ạ… = 晴れる là trời nắng, héo là 枯れる
+- 売れてしまいました… = Bán mất rồi ạ… = 売れる là bán được
+水は毎日替えて、茎を少し切ってくださいね。 = Bạn thay nước mỗi ngày, cắt bớt cuống nhé.
+t 枯れる かれる héo
+t 替える かえる thay
+
+@himari 1 Dậy sớm
+花の市場は、朝四時に始まるんです。 = Chợ hoa bắt đầu từ bốn giờ sáng.
+* 早いですね！ = Sớm quá! >> だから夜は九時に寝ます。子供みたいでしょう？ = Nên chín giờ tối là mình ngủ. Như trẻ con nhỉ? ~cuoi
+* 冬はつらいでしょう。 = Mùa đông chắc cực lắm. >> 手が冷たくて…でも、春の匂いがするんですよ。 = Tay cóng luôn… mà vẫn ngửi thấy mùi xuân đấy. ~cuoi
+t 市場 いちば chợ
+t 匂い におい mùi
+
+@himari 2 Khách bí ẩn
+毎週金曜日に、バラを一本買う人がいるんです。 = Thứ sáu nào cũng có người mua một bông hồng.
+* 恋人にですか？ = Tặng người yêu ạ? >> 奥さんにですって。結婚して四十年！ = Nghe nói tặng vợ. Cưới bốn mươi năm rồi! ~cuoi
+* 誰ですか？ = Ai vậy ạ? >> ふふ、それは花屋の秘密です。 = Hì hì, đó là bí mật của tiệm hoa. ~cuoi
+t 恋人 こいびと người yêu
+t 奥さん おくさん vợ (của người khác)
+
+@himari 3 Tên của tôi
+「ひまり」は、「日だまり」みたいでしょう？ = "Himari" nghe giống "vệt nắng ấm" nhỉ?
+* かわいい名前です。 = Tên dễ thương ạ. >> 祖母がつけてくれたんです。花屋も祖母の店でした。 = Bà mình đặt đấy. Tiệm hoa cũng là của bà. ~cuoi
+* 日だまりって何ですか？ = Hidamari là gì ạ? >> 冬でも、そこだけ暖かい場所ですよ。 = Là chỗ có nắng, mùa đông vẫn ấm riêng một góc. ~cuoi
+t 祖母 そぼ bà (của mình)
+t 暖かい あたたかい ấm áp
+
+@takahashi 0 Gửi đồ về nước
+海外へ荷物ですか？中身は何でしょう？ = Gửi đồ ra nước ngoài ạ? Bên trong là gì ạ?
+* 服とお菓子です。 = Quần áo và bánh kẹo ạ. >> では、この紙に英語で書いてください。 = Vậy anh chị ghi vào giấy này bằng tiếng Anh nhé.
+* プレゼントです。 = Quà ạ. >> もう少し詳しくお願いします。 = Nhờ bạn ghi rõ hơn chút ạ.
+船便なら二か月、航空便なら一週間です。 = Đường biển thì hai tháng, đường hàng không thì một tuần.
+! Gửi đường hàng không mất bao lâu? = Một tuần = Hai tháng = Hai tuần
+t 荷物 にもつ hành lý, bưu kiện
+t 中身 なかみ thứ bên trong
+
+@takahashi 0 Giấy báo vắng nhà
+v Bạn đưa ra tờ giấy thấy trong hộp thư sáng nay.
+? Hỏi: tờ giấy này là gì ạ?
++ この紙は何ですか？ = Tờ giấy này là gì ạ?
+- この紙は誰ですか？ = Tờ giấy này là ai ạ? = 誰 dùng hỏi người
+- この紙はおいしいですか？ = Tờ giấy này ngon không ạ? = おいしい là ngon
+不在票ですね。お留守の間に届けたんです。 = Là giấy báo vắng nhà. Chúng tôi giao lúc bạn đi vắng.
+今夜七時から九時に、もう一度行きますね。 = Tối nay từ bảy đến chín giờ tôi đến lại nhé.
+! Bưu điện giao lại lúc nào? = Tối nay từ 7 đến 9 giờ = Sáng mai lúc 9 giờ = Chiều nay lúc 5 giờ
+t 留守 るす vắng nhà
+t 届ける とどける giao tới
+
+@takahashi 1 Chạy cả ngày
+今日はもう一万五千歩ですよ。 = Hôm nay tôi đi mười lăm nghìn bước rồi.
+* すごい運動ですね！ = Vận động ghê thật! >> でもビールで元に戻ります。 = Nhưng uống bia vào là huề. ~cuoi
+* 足は大丈夫ですか？ = Chân có sao không? >> 靴を三か月で一足、つぶします。 = Ba tháng là mòn hỏng một đôi giày. ~buon
+t 運動 うんどう vận động
+t 靴 くつ giày
+
+@takahashi 2 Lá thư tay
+手書きの手紙が減りましたねえ。 = Thư viết tay ít đi nhiều quá.
+* 最近はメールばかりです。 = Giờ toàn email thôi ạ. >> だから、手紙を配る時は特別な気持ちです。 = Nên khi giao thư tay tôi thấy đặc biệt lắm. ~cuoi
+* 私、書いてみます。 = Để mình viết thử. >> ぜひ！切手はかわいいのがありますよ。 = Nhất định nhé! Có tem dễ thương lắm. ~cuoi
+t 手紙 てがみ lá thư
+t 切手 きって con tem
+
+@takahashi 3 Vội vàng
+どうしていつも走ってるのかって？ = Hỏi sao lúc nào tôi cũng chạy à?
+* 気になってました。 = Mình tò mò lâu rồi. >> 待っている人の顔を見たいんですよ。早くね。 = Vì tôi muốn thấy mặt người đang chờ. Càng sớm càng tốt. ~cuoi
+* たまには休んでください。 = Thỉnh thoảng nghỉ đi chứ. >> はい。…五分だけ。 = Vâng. …Năm phút thôi. ~cuoi
+t 気になる きになる để tâm, tò mò
+
+@haruto 0 Bài tập về nhà
+ねえねえ、「七たす八」って何？ = Này này, bảy cộng tám là mấy?
+? Trả lời: mười lăm
++ 十五だよ。 = Mười lăm đó.
+- 十三だよ。 = Mười ba đó. = 7 + 8 không phải 13
+- 五十だよ。 = Năm mươi đó. = 五十 là 50, mười lăm là 十五
+やった！宿題おわり！遊ぼう！ = Hay quá! Xong bài tập! Đi chơi thôi! ~cuoi
+t 宿題 しゅくだい bài tập về nhà
+t 遊ぶ あそぶ chơi
+
+@haruto 0 Bọ cánh cứng
+見て！カブトムシ！かっこいいでしょ！ = Nhìn nè! Bọ cánh cứng! Ngầu không! ~cuoi
+* かっこいい！どこで見つけたの？ = Ngầu ghê! Tìm thấy ở đâu vậy? >> 神社の大きい木！ひみつだよ。 = Cây to ở đền! Bí mật đó nha.
+* ちょっと怖いな… = Hơi sợ… >> えー、かわいいよ？さわってみて！ = Ơ, dễ thương mà? Sờ thử đi! ~cuoi
+t 虫 むし côn trùng
+t 怖い こわい đáng sợ
+
+@haruto 1 Tan học
+学校で、給食のカレーをおかわりしたよ！ = Ở trường em ăn thêm một phần cà ri nữa đó!
+* 何回？ = Mấy lần? >> 三回！先生が笑ってた。 = Ba lần! Cô giáo cười luôn. ~cuoi
+* 野菜も食べた？ = Có ăn rau không? >> …ピーマンは、友達にあげた。 = …Ớt chuông em cho bạn rồi. ~buon
+! Haruto ăn thêm mấy lần? = Ba lần = Hai lần = Bốn lần
+t 給食 きゅうしょく bữa trưa ở trường
+t おかわり おかわり ăn thêm phần nữa
+
+@haruto 2 Ước mơ
+大きくなったら、サッカー選手になる！ = Lớn lên em sẽ làm cầu thủ bóng đá!
+* 応援するよ！ = Anh chị sẽ cổ vũ! >> じゃあ、サインあげるね！今、書く！ = Vậy em cho chữ ký! Viết luôn bây giờ! ~cuoi
+* 虫の先生じゃないの？ = Không phải thầy dạy côn trùng à? >> 両方！朝は虫、夜はサッカー！ = Cả hai! Sáng côn trùng, tối bóng đá! ~cuoi
+t 選手 せんしゅ cầu thủ, vận động viên
+t 応援 おうえん cổ vũ
+
+@haruto 3 Bạn chuyển trường
+友達のけんくんが、転校するんだ… = Bạn Ken của em sắp chuyển trường… ~buon
+* 手紙を書いたらどう？ = Viết thư cho bạn thì sao? >> そっか！切手、買いに行く！ = Đúng ha! Em đi mua tem! ~cuoi
+* 寂しいね。 = Buồn nhỉ. >> うん…でも、泣かないよ。もう八歳だもん。 = Dạ… nhưng em không khóc đâu. Tám tuổi rồi mà.
+t 転校 てんこう chuyển trường
+
+@watanabe 0 Cho cá ăn
+この赤い鯉、もう二十歳なんだよ。 = Con cá chép đỏ này hai mươi tuổi rồi đấy.
+* 私より若いですね。 = Trẻ hơn cháu nhỉ. >> はは、でも池では一番の長老だ。 = Ha ha, nhưng trong ao nó là trưởng lão. ~cuoi
+* 名前はありますか？ = Có tên không ạ? >> 「社長」だよ。偉そうに泳ぐからね。 = Tên là "Giám đốc". Vì nó bơi ra vẻ lắm. ~cuoi
+t 鯉 こい cá chép
+t 池 いけ cái ao
+
+@watanabe 0 Trò chuyện thời tiết
+膝が痛い。明日は雨だな。 = Đầu gối đau. Mai mưa rồi.
+? Hỏi: ông biết được ạ?
++ 膝でわかるんですか？ = Ông biết nhờ đầu gối ạ?
+- 膝で歩くんですか？ = Ông đi bằng đầu gối ạ? = 歩く là đi bộ, biết là わかる
+- 膝で食べるんですか？ = Ông ăn bằng đầu gối ạ? = 食べる là ăn
+天気予報より当たるよ。傘を持っていきなさい。 = Đúng hơn dự báo thời tiết. Mang ô theo nhé. ~cuoi
+t 膝 ひざ đầu gối
+t 天気予報 てんきよほう dự báo thời tiết
+
+@watanabe 1 Thầy giáo về hưu
+四十年、小学校で教えていたんだ。 = Ông dạy tiểu học bốn mươi năm.
+* 何の先生でしたか？ = Ông dạy môn gì ạ? >> 理科だよ。だから虫も魚も友達さ。 = Môn khoa học. Nên côn trùng với cá đều là bạn. ~cuoi
+* 生徒は覚えていますか？ = Ông có nhớ học trò không ạ? >> 顔は全部。名前は…半分かな。 = Mặt thì nhớ hết. Tên thì… chắc một nửa. ~cuoi
+t 教える おしえる dạy
+t 生徒 せいと học sinh
+
+@watanabe 2 Cờ shogi
+将棋を知ってるかい？相手がいなくてね。 = Cháu biết cờ shogi không? Ông thiếu bạn chơi.
+* 教えてください！ = Ông dạy cháu với! >> よし。まず駒の名前からだ。…目が疲れたら言いなさい。 = Được. Bắt đầu từ tên quân cờ. …Mỏi mắt thì nói nhé. ~cuoi
+* 難しそうです。 = Trông khó quá ạ. >> 難しいから、五十年も楽しいんだよ。 = Khó nên mới vui được năm mươi năm. ~cuoi
+t 将棋 しょうぎ cờ shogi
+t 相手 あいて đối thủ, người cùng làm
+
+@watanabe 3 Bà nhà
+この池は、妻が好きだった場所でね。 = Cái ao này là nơi bà nhà ông thích.
+* …そうだったんですね。 = …Ra là vậy ạ. >> 毎日来るのは、餌のためだけじゃないんだよ。 = Ngày nào ông cũng ra, không chỉ để cho cá ăn đâu.
+* 奥様はどんな方でしたか？ = Bà là người thế nào ạ? >> よく笑う人だった。君と気が合ったと思うよ。 = Người hay cười lắm. Chắc là hợp với cháu đấy. ~cuoi
+t 妻 つま vợ (của mình)
+t 場所 ばしょ nơi, chỗ
