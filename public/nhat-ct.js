@@ -169,5 +169,5 @@ window.NhatCT = (function () {
     h9.ra(g); if (L.length) { const m = new Mesh(T.mergeGeometries(L), vlPhong()); m.receiveShadow = true; m.userData.chung = 1; g.add(m); }
   }
   let VP = null; const vlPhong = () => VP || (VP = new T.MeshStandardMaterial({ map: bang().t, roughness: .8, side: T.DoubleSide, alphaTest: .5, emissive: '#ffffff', emissiveMap: bang().t, emissiveIntensity: .22 }));
-  return { Hang, ca, bang, anhHang, vlBang, vlKinh, vlHang, gian, tiemNgoai, hong, pho, nhaNgoai, phong, hang(x) { if (VH) VH.userData.u.nen9.value = x; }, KIEU };
+  return { vua, doc, Hang, ca, bang, anhHang, vlBang, vlKinh, vlHang, gian, tiemNgoai, hong, pho, nhaNgoai, phong, hang(x) { if (VH) VH.userData.u.nen9.value = x; }, KIEU };
 })();
