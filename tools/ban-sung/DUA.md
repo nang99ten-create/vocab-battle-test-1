@@ -2,8 +2,17 @@
 
 Mở bằng `window.moGame('duamoto')`, link mời `/?choi=dx-<mã phòng>`. Khóa lưu: `vbdua`.
 
-Cách chơi: đường chạy một mạch từ đầu tới đích, có dốc bay, vòng lộn, đường xoắn, chướng ngại vật. Câu hỏi chỉ hiện lúc xe đang bay (phím 1 2 3 hoặc chạm), nên không phải vừa nhìn đường vừa đọc. Từ trả lời sai được hỏi lại ở dốc sau.
+Có hai loại đường:
 
+1. **3 bản đồ có ngã rẽ** (`saigon`, `que`, `nui`, xếp đầu danh sách): đường phố, đường quê, đường đèo thật, mỗi cuộc khoảng 4 phút, 7 tới 8 ngã rẽ, chạy chừng 80 tới 100 km/h. Trước ngã rẽ khoảng 7 giây một từ hiện ra và được đọc lên, mỗi làn trên biển xanh là một nghĩa. Người chơi chạy vào làn đúng nghĩa (hoặc bấm 1 2 3, chạm, xe tự sang làn), không phải dừng. Đoạn trước ngã rẽ không có chướng ngại vật. Đúng: vọt lên 1,9 giây và nạp nitro. Sai: vào nhánh có đoạn chậm (kẹt xe, ngập nước, đào đường, đàn trâu, bùn, sạt lở, sương mù), mất chừng 6 giây, từ đó hỏi lại ở ngã rẽ sau.
+2. **6 đường đua đêm cũ**: dốc bay, vòng lộn, đường xoắn; câu hỏi hiện lúc xe đang bay (phím 1 2 3 hoặc chạm).
+
+Tốc độ cả hai loại đã hạ (`VMAX` 58 xuống 42), bớt chói (đường bớt ướt, đèn bớt lóe), bỏ vệt đỏ, lan can đỏ, nón đỏ bay và mũi tên sáng.
+
+- `dua-mang.js`: dữ liệu 3 bản đồ (trục chính, các nhánh, ngã rẽ, vùng cảnh) và phép tính đường. Xe nào đang ở nhánh nào nằm ở `b.R`; `R9.tienDo(b)` là quãng đã đi để so hơn thua.
+- `dua-canh.js` (đồ dùng chung để dựng cảnh), `dua-do.js` (cầu, hầm, lan can, biển chỉ đường, mặt đất), `dua-dat.js` (đất theo đường, nước, núi xa, con vật, đồ vật). `C.truocBien` chừa cây trước biển chỉ đường.
+- `dua-sg.js`, `dua-sg2.js`: Sài Gòn. `dua-que.js`: đồng quê. `dua-nui.js`: đèo núi.
+- `dua-re.js`: câu hỏi ở ngã rẽ, chướng ngại vật và xe cộ của 3 bản đồ, các đoạn chậm.
 - `dua-moto.js`: nhà xe, vòng chơi, câu hỏi khi bay, máy đua, đấu với bạn (phòng loại `dx`, tối đa 2 người), kết quả.
 - `dua-tuyen.js`: dựng đường 3D từ chuỗi khúc (T thẳng, P và Z cua, D dốc bay, L vòng lộn, X xoắn). `dua-duong.js`: 6 tuyến, mặt đường, cầu, cảnh Phố Neon và Phố Đêm Việt Nam. `dua-thien.js`: bờ biển, sa mạc, núi tuyết, thung lũng anh đào.
 - `dua-lai.js`: cách xe chạy (bẻ lái, trượt, nitro, bay, máy lái). `dua-cong.js`: 19 kiểu chướng ngại vật, vệt tăng tốc, xu, lửa nitro. `dua-am.js`: tiếng máy, gió, lốp, nhạc. `viet-3d.js`: nhà ống, biển hiệu, dây điện, quán cóc.
