@@ -7,7 +7,8 @@ Mở bằng nút có `data-game="bansung"` (trang chủ, trang Thi đấu). `pub
 - `ban-sung-mau.js`: 8 khẩu súng có tay cầm, ghép quái, trùm và đồ nhặt từ khối hình.
 - `ban-sung-quai.js`: hình 9 loại quái, Quỷ Vương và 11 món đồ nhặt. Thêm loại mới thì thêm một hàm trong `dung` (quái) hoặc `mon` (đồ).
 - `ban-sung-am.js`: tiếng súng, tiếng quái, nhạc, tạo bằng Web Audio.
-- `ban-sung.js`: luật chơi, phần học, điều khiển, bảng chọn. Chỉ số súng ở `SUNG`, quái ở `QUAI`, nâng cấp ở `NC`, đồ nhặt ở `MON`.
+- `ban-sung.js`: luật chơi, phần học, điều khiển, bảng chọn. Chỉ số súng ở `SUNG`, quái ở `QUAI`, đồ nhặt ở `MON`.
+- Các tệp thêm ngày 30/12/2026 (xem phần cuối): `ban-sung-sung.js`, `ban-sung-tu.js`, `ban-sung-nc.js`, `ban-sung-quai2.js`, `ban-sung-chieu.js`, `ban-sung-canh.js`, `ban-sung-hieu.js`, `ban-sung-tro.js`. Thêm tệp mới thì ghi tên vào `ban-sung-mo.js` và danh sách `bv` trong `tools/build_cf.js`.
 
 Phần học: hàng từ lấy từ sổ lỗi, từ tới hạn ôn, từ học gần đây, thiếu thì thêm từ sắp học. Bắn đúng/sai và câu nạp đạn ghi bằng `__th.sk` (`on` nếu tới hạn, còn lại `luyen`), ấn của trùm ghi `boss` nên từ ra khỏi sổ lỗi.
 
@@ -39,3 +40,16 @@ Máy yếu: tự giảm độ nét, rồi bỏ lớp sáng loe nếu vẫn chậ
 - Thân rồng là InstancedMesh (30 đốt): đừng đổi lại thành mesh riêng, tốn hơn 800 lệnh vẽ.
 - `ban-sung-dao.js`: 20 con dao `DAO`, 18 nước sơn `SON` (vẽ bằng công thức, không dùng ảnh của game khác). Dao là vũ khí ở chỉ số `G.sung.length`, `ID()` trả về 'dao'. Phím V rút dao, Y múa. Kho lưu ở khoá `vbbsdo`: ngọc, dao, nước sơn. Ngọc chỉ kiếm bằng cách chơi; không có mua bằng tiền thật, không có hòm quay ngẫu nhiên.
 - Cẳng tay tách khỏi bàn tay (`BSMau.banTay`, `khuyu`): khuỷu luôn quay về góc dưới màn hình, nên dao và súng xoay kiểu gì cánh tay cũng không che mắt.
+
+# Sáu cảnh, quái mới, nâng cấp, trò xen kẽ (30/12/2026, theo yêu cầu của người dùng)
+Người dùng nói: đổi bản đồ sau mỗi 5 màn, bắn phê hơn, nhiều nâng cấp mạnh hơn vì người chơi đang yếu, mở hết súng và dao, quái đa dạng và có kỹ năng, súng tinh xảo hơn, từ bị lặp, thêm trò xen kẽ.
+- `ban-sung-tu.js` (`BSTu`): chọn từ. Trộn sổ lỗi, từ tới hạn, từ đang học, từ mới rải cả cấp độ; nhớ từ gặp ở các ván trước (khóa `vbbstu`) để đẩy xuống cuối hàng. `lay(n)` câu hỏi, `nap()` câu nạp đạn (túi riêng), `trum(n)` từ cho trùm, `nhieu()` đáp án sai ít hiện nhất.
+- `ban-sung-nc.js` (`BSNc`): 38 nâng cấp, bốn bậc, bảng chọn, luyện công (`vbbsdo.lc`, mua bằng ngọc). Mọi phát bắn của người chơi phải đi qua `NCM.trung` để có chí mạng, độc, băng, nổ, sét. Sát thương nhân bằng `satM`. Đồ tự đánh dùng `lan()`: luôn chừa con đang mang từ, vì tự hạ hộ thì người chơi không phải nhớ từ nữa.
+- Dao, nước sơn, súng mở hết, mang tối đa 3 khẩu, đổi được trước mỗi màn (`hangSung`). Ngọc từng dùng mua dao và sơn được trả lại một lần (`K.tra`).
+- `ban-sung-quai2.js` (`BSQuai2`): 12 loại quái mới, chỉ số `CHI`, cách nghĩ `NGHI`, chiêu `TUNG`, tính của quái tinh nhuệ `TINH`. Quái theo cảnh ở `BAY` trong `ban-sung.js`. Hình có hàm `dang(q, t, k, v, e)` thì tự cử động (rồng con của người chơi cũng dùng hàm này). Thứ tự `TUNG` và `LOAI` là mã gửi cho máy khách, chỉ thêm vào cuối.
+- `ban-sung-chieu.js` (`BSChieu`): vũng trên đất, gai băng, tia, ném, kéo và đẩy người chơi. Mỗi việc gửi khách bằng `ev`, khách dựng lại ở `nhan(a)`.
+- `ban-sung-canh.js` (`BSCanh`): sáu cảnh trong `CANH`. `doiCanh(i)` đổi trời, đèn, sương, phản chiếu, vật cản; giữ hai cảnh gần nhất, cảnh cũ thì `bo()`. `canhCua(dot)` cho biết màn nào ở cảnh nào. Cảnh mới dựng lúc đang mở bảng trước màn. Cảnh sáng (sa mạc, băng) có `loa` để giảm loé lúc bắn.
+- `ban-sung-sung.js` (`BSSung`): hình 8 khẩu. Tên các phần cử động (`bang`, `khoa`, `o`, `nong`, `bom`, `bua`) phải giữ. Chất `thep` và `mo` là phần được sơn. Tay là `vai` và `vai2`, ẩn tay thì ẩn cả hai.
+- `ban-sung-hieu.js` (`BSHieu`): chớp nòng, vệt đạn, tia lửa, sóng nổ, chuỗi hạ quái. Kiểu từng khẩu ở `KIEU`.
+- `ban-sung-tro.js` (`BSTro`): năm trò, chen sau màn 2 và màn 4 của mỗi cảnh. Lúc chơi trò thì `G.tro` khác null, `G.nghiDot = 2`. Mục tiêu là thực thể `an: 1, tro: 1`. Chơi chung thì máy nào chơi trò của máy đó, chủ phòng vào màn thì `huy()`. Thử máy: `window.__bskhongtro = 1` để bỏ qua.
+- Độ khó đo bằng máy tự chơi 20 phút: chơi rất kém tới màn 13, chơi kém tới màn 16 đến 20, chơi giỏi tới màn 19 trở lên. Máu quái nhân 1,15 mỗi màn từ màn 6, sát thương nhân 1,095. Máu trùm `20000 * 2,05^(lần - 1)`. Năm màn đầu vẫn giữ nhẹ.

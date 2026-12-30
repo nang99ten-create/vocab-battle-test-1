@@ -6,10 +6,10 @@ window.BSAm = (function () {
   function mo() {
     if (window.__bskhongam) return; A = ac(); if (A.state === 'suspended') A.resume(); if (ra) { capMuc(); return; } ra = A.createGain(); const nenLai = A.createDynamicsCompressor(); nenLai.threshold.value = -14; nenLai.ratio.value = 6; nenLai.attack.value = .002; nenLai.release.value = .16; ra.connect(nenLai).connect(A.destination);
     const n = A.sampleRate * 1.6 | 0, b = A.createBuffer(2, n, A.sampleRate); for (let k = 0; k < 2; k++) { const d = b.getChannelData(k); for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 3.4) * (i < 900 ? i / 900 : 1); } vang = A.createConvolver(); vang.buffer = b; const g = A.createGain(); g.gain.value = .32; vang.connect(g).connect(ra);
-    const m = A.sampleRate * 1; nen = A.createBuffer(1, m, A.sampleRate); const e = nen.getChannelData(0); for (let i = 0; i < m; i++) e[i] = Math.random() * 2 - 1; nhac = A.createGain(); nhac.gain.value = .0; nhac.connect(ra); capMuc();
+    const m = A.sampleRate * 1; nen = A.createBuffer(1, m, A.sampleRate); const e = nen.getChannelData(0); for (let i = 0; i < m; i++) e[i] = Math.random() * 2 - 1; nhac = A.createGain(); nhac.gain.value = .0; nhac.connect(ra); capMuc(); if (soC >= 0) R9 && R9();
   }
   function capMuc() { if (ra) ra.gain.setTargetAtTime(muc() * .9, A.currentTime, .02); }
-  const CONG = {}, huong = p => { if (!p) return null; const n = A.createStereoPanner ? A.createStereoPanner() : null; if (n) n.pan.value = Math.max(-1, Math.min(1, p)); return n; };
+  let CN = null, soC = -1; const CONG = {}, huong = p => { if (!p) return null; const n = A.createStereoPanner ? A.createStereoPanner() : null; if (n) n.pan.value = Math.max(-1, Math.min(1, p)); return n; };
   /* o: f0->f1 trong d giây; q lọc; r: gửi sang tiếng vang */
   function am(o) { if (!ra) return; const t = A.currentTime + (o.sau || 0), g = A.createGain(); let s; if (o.on) { s = A.createBufferSource(); s.buffer = nen; s.loop = true; s.playbackRate.value = o.toc || 1; } else { s = A.createOscillator(); s.type = o.k || 'sine'; s.frequency.setValueAtTime(o.f0, t); if (o.f1) s.frequency.exponentialRampToValueAtTime(Math.max(1, o.f1), t + (o.dt || o.d)); } let x = s; if (o.lo || o.hi) { const f = A.createBiquadFilter(); f.type = o.bp ? 'bandpass' : o.hi ? 'highpass' : 'lowpass'; const c = o.hi || o.lo; f.frequency.setValueAtTime(c, t); if (o.lo1) f.frequency.exponentialRampToValueAtTime(o.lo1, t + o.d); f.Q.value = o.q || .7; x.connect(f); x = f; }
     if (o.meo) { const w = A.createWaveShaper(); let c = CONG[o.meo]; if (!c) { c = CONG[o.meo] = new Float32Array(257); for (let i = 0; i < 257; i++) { const v = i / 128 - 1; c[i] = Math.tanh(v * o.meo); } } w.curve = c; x.connect(w); x = w; } g.gain.setValueAtTime(1e-4, t); g.gain.exponentialRampToValueAtTime(Math.max(1e-4, o.v), t + (o.a || .001)); g.gain.exponentialRampToValueAtTime(1e-4, t + o.d); x.connect(g); const p = huong(o.p), c = p ? g.connect(p) : g; c.connect(o.ra || ra); if (o.r) { const e = A.createGain(); e.gain.value = o.r; c.connect(e).connect(vang); } s.start(t, o.on ? Math.random() * .8 : 0); s.stop(t + o.d + .03); }
@@ -17,6 +17,7 @@ window.BSAm = (function () {
   /* mỗi khẩu: tiếng nổ + tiếng trầm + tiếng cơ khí + đuôi vang */
   /* mỗi phát có bốn lớp: tiếng nứt (cao, rất ngắn), thân nổ, tiếng dội ở ngực, đuôi vang. Cao độ xê dịch mỗi phát cho khỏi đều đều */
   const nut9 = (v, f = 5200) => { am({ on: 1, d: .016, v: v * 1.1, hi: f, a: .0004 }); am({ k: 'square', f0: f * .52, f1: f * .12, d: .018, v: v * .3 }); }, nguc = (f0, d, v, meo = 2.4) => am({ k: 'sine', f0: f0 * R(.95, 1.05), f1: 28, d, v, meo }), duoi = (d, v, lo = 1500) => am({ on: 1, d, v, lo, lo1: 110, r: 1, a: .01 });
+  let R9 = null;
   const BAN = {
     nanh() { nut9(.8); am({ on: 1, d: .1, v: 1.15, lo: 7600 * R(.94, 1.06), lo1: 700, r: .9, meo: 2.4 }); nguc(190, .24, 1.45); duoi(.55, .34, 1900); am({ k: 'sine', f0: 2900, f1: 2700, d: .3, v: .05, r: 1 }); am({ k: 'square', f0: 2400, f1: 1500, d: .03, v: .12, sau: .1 }); },
     ong() { nut9(.42, 6000); am({ on: 1, d: .05, v: .66, lo: 6400 * R(.9, 1.1), lo1: 1300, r: .4, meo: 2 }); nguc(230, .08, .85); am({ k: 'square', f0: 1900, f1: 900, d: .018, v: .08, sau: .03 }); },
@@ -27,7 +28,7 @@ window.BSAm = (function () {
     xa() { am({ on: 1, d: .07, v: .55, hi: 2600, r: .45 }); am({ k: 'sawtooth', f0: R(700, 1600), f1: R(80, 160), d: .09, v: .38, lo: 5200, meo: 3 }); am({ k: 'square', f0: R(90, 130), f1: 60, d: .08, v: .3, lo: 1200 }); nguc(120, .07, .5); },
     phong() { nut9(.36, 5400); am({ on: 1, d: .044, v: .68, lo: 5200 * R(.9, 1.1), lo1: 1000, r: .25, meo: 2.4 }); nguc(185, .066, .9); }
   };
-  return {
+  const API = {
     mo, capMuc, am, get co() { return !!ra; },
     ban(id) { if (ra) BAN[id](); },
     trung(p) { am({ on: 1, d: .045, v: .34, hi: 1500, bp: 1, q: 1.2, p }); am({ k: 'triangle', f0: 420, f1: 160, d: .05, v: .2, p }); },
@@ -61,7 +62,11 @@ window.BSAm = (function () {
     /* nhạc nền: trống, đàn dây gảy; càng căng thì càng dày. m: 0 tắt, 1 nhẹ, 2 đánh, 3 trùm */
     nhac(m) { cang = m; if (!ra) return; nhac.gain.setTargetAtTime(m ? .3 : 0, A.currentTime, .4); if (m && !on) { on = 1; hen = A.currentTime + .1; chay(); } },
     nho(k) { if (ra && cang) nhac.gain.setTargetAtTime(k ? .09 : .3, A.currentTime, .1); },
-    tat() { on = 0; cang = 0; if (ra) nhac.gain.setTargetAtTime(0, A.currentTime, .1); }
+    /* tiếng nền của cảnh: gió, mưa, lửa, dế. Chỉ là tiếng rì rào qua bộ lọc, rất nhỏ */
+    canh(i) { soC = i; if (!ra) return; if (CN) { const g = CN.g; g.gain.setTargetAtTime(0, A.currentTime, .4); const cu = CN; setTimeout(() => { try { cu.s.stop(); cu.o.stop(); g.disconnect(); } catch (e) { } }, 1800); CN = null; } const [v, loai, f, q, sau9, nhip9] = [[.022, 'bandpass', 420, .6, .5, .11], [.05, 'highpass', 5200, .8, .35, .3], [.075, 'bandpass', 620, .9, .7, .13], [.085, 'bandpass', 480, 1.4, .75, .09], [.1, 'lowpass', 170, .8, .4, .4], [.075, 'highpass', 2100, .5, .12, .2]][i]; const s = A.createBufferSource(), b = A.createBiquadFilter(), g = A.createGain(), o = A.createOscillator(), k = A.createGain(); s.buffer = nen; s.loop = true; b.type = loai; b.frequency.value = f; b.Q.value = q; g.gain.value = 0; g.gain.setTargetAtTime(v, A.currentTime, .8); o.frequency.value = nhip9; k.gain.value = v * sau9; o.connect(k).connect(g.gain); s.connect(b).connect(g).connect(ra); s.start(); o.start(); CN = { s, o, g }; },
+    tat() { if (CN) { const c = CN; CN = null; try { c.s.stop(); c.o.stop(); c.g.disconnect(); } catch (e) { } } on = 0; cang = 0; if (ra) nhac.gain.setTargetAtTime(0, A.currentTime, .1); }
   };
+  R9 = () => API.canh(soC);
   function chay() { if (!on) return; const G = [220, 261.6, 293.7, 329.6, 392, 440, 523.3, 587.3], b = () => 60 / (cang === 3 ? 126 : 104) / 4; while (hen < A.currentTime + .3) { const s = hen - A.currentTime, i = nhip % 32, o = (f, d, v, k = 'triangle') => am({ k, f0: f, f1: f * .997, d, v, sau: s, ra: nhac, r: .5, lo: 3200 }); if (cang) { if ([0, 6, 8, 16, 22, 24].includes(i)) { am({ k: 'sine', f0: 118, f1: 44, d: .34, v: 1.3, sau: s, ra: nhac }); am({ on: 1, d: .06, v: .3, lo: 500, sau: s, ra: nhac }); } if (cang > 1 && i % 4 === 2) am({ on: 1, d: .035, v: .28, hi: 5200, sau: s, ra: nhac }); if (cang > 1 && (i % 16 === 4 || i % 16 === 12)) am({ on: 1, d: .13, v: .5, hi: 900, bp: 1, sau: s, ra: nhac }); if (i % 8 === 0) o([55, 55, 65.4, 49][(nhip / 32 | 0) % 4], .55, .8, 'sawtooth'); const c = [0, 3, 6, 10, 13, 16, 19, 22, 26, 28], h = c.indexOf(i); if (h >= 0) o(G[[5, 4, 3, 1, 3, 0, 2, 3, 4, 1][(h + (nhip / 32 | 0) * 3) % 10]] * (cang === 3 ? 2 : 1), .5, .3); if (cang === 3 && i % 2 === 0) o(110 * (i % 16 < 8 ? 1 : 1.19), .1, .26, 'sawtooth'); } nhip++; hen += b(); } setTimeout(chay, 90); }
+  return API;
 })();
