@@ -19,8 +19,7 @@ const CUM = `袋はいりません|không cần túi
 ご縁|duyên, cơ duyên
 やったー|hoan hô!
 やった！|hoan hô!
-ミン|Minh (tên bạn)
-ラン|Lan (tên bạn)
+フン|Hùng (tên bạn)
 ドン|"tùng" (đánh vào mặt trống)
 カッ|"cắc" (gõ vào vành trống)
 足りません|không đủ|足りる
@@ -148,7 +147,7 @@ const CUM = `袋はいりません|không cần túi
 こほん|e hèm (tiếng hắng giọng)
 ジンジャーエール|nước gừng có ga
 ウーロン茶|trà ô long
-ビタミンC|vitamin C
+ビタフンC|vitamin C
 そっか|ra vậy, thế à
 あいよ|có ngay! (thân mật)
 はいよ|đây, có ngay!
@@ -963,7 +962,7 @@ const THEM = `男|nam, đàn ông
 ハンガー|móc áo
 ハンサム|đẹp trai
 ばかり|toàn là, chỉ
-ビタミン|vitamin
+ビタフン|vitamin
 一人様|một người (lịch sự)
 行ける|đi được
 笑う|cười
