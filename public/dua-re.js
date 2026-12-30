@@ -46,10 +46,10 @@ window.DuaRe = (function () {
     }
     function traLoi(i, j) {
       const c = cau(i), g = NGA[i], ok = j === c.dung; if (!c.mo) mo(i); c.xong = 1; c.chon = j; ui.ketQua(c, j); C.datBien(i, c.dung, c.chu[c.dung], 'dung'); if (!ok) C.datBien(i, j, c.chu[j], 'sai'); const b = G.p; hoc.ghi(c, ok, j);
-      if (ok) { b.day = max(b.day, 1.9); b.dayM = 3; b.nitro = min(1, b.nitro + .26); } else { const z = vung(i, j); ui.bao(z.ten); chamN++; } K.sau(ok ? .8 : 1.3, () => { if (q === c) { q = null; ui.tat(); } }); ke = i + 1;
+      if (ok) { b.day = max(b.day, b.dap ? 3.4 : 1.9); b.dayM = 3; b.nitro = min(1, b.nitro + .26); } else { const z = vung(i, j); ui.bao(z.ten); chamN++; } K.sau(ok ? .8 : 1.3, () => { if (q === c) { q = null; ui.tat(); } }); ke = i + 1;
     }
     /* ---- máy đua ---- */
-    function mayRe(i, j) { const c = cau(i), e = G.e; if (j === c.dung) { e.day = max(e.day, 1.5); e.dayM = 2; e.nitro = min(1, e.nitro + .2); } else vung(i, j); }
+    function mayRe(i, j) { const c = cau(i), e = G.e; if (j === c.dung) { e.day = max(e.day, e.dap ? 2.8 : 1.5); e.dayM = 2; e.nitro = min(1, e.nitro + .2); } else vung(i, j); }
     function mayLan(bo) { const e = G.e; if (duongCua(e) !== M) return 0; const i = e.ngaT || 0, g = NGA[i]; if (!g || g.a - e.s > 120 || g.a < e.s) return 0; const c = cau(i); if (c.may == null) c.may = Math.random() < G.D.dung ? c.dung : (c.dung + 1 + (Math.random() * (c.n - 1) | 0)) % c.n; bo.lan = lanD(M, e.s, c.n, c.may); return 1; }
     /* ---- chỗ đi chậm ---- */
     function vung(i, j) {

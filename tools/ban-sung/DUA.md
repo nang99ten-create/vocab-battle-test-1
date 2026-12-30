@@ -9,6 +9,8 @@ Có hai loại đường:
 
 Tốc độ cả hai loại đã hạ (`VMAX` 58 xuống 42), bớt chói (đường bớt ướt, đèn bớt lóe), bỏ vệt đỏ, lan can đỏ, nón đỏ bay và mũi tên sáng.
 
+Xe đạp (`dap` trong `moto-3d.js`, cờ `dap: 1`, chọn bằng nút Mô tô / Xe đạp ở nhà xe): không nằm trong `IDM` (6 xe máy). Chậm hơn mô tô khoảng 12%, bù lại qua đoạn chậm nhanh gấp rưỡi, vấp đỡ mất đà hơn, rẽ đúng thì vọt 3,4 giây. Đua với máy thì máy cũng đi xe đạp; đấu với bạn đi mô tô thì xe đạp được chấp thêm 7% tốc độ. Kỷ lục lưu riêng (`kl2['<đường>_dap']`), tốc độ trên màn hình hiện bằng nửa mô tô cho giống xe đạp. Tiếng líp thay tiếng máy, có chuông lúc xuất phát, nitro là hai chai nước ngọt phụt gas.
+
 - `dua-mang.js`: dữ liệu 3 bản đồ (trục chính, các nhánh, ngã rẽ, vùng cảnh) và phép tính đường. Xe nào đang ở nhánh nào nằm ở `b.R`; `R9.tienDo(b)` là quãng đã đi để so hơn thua.
 - `dua-canh.js` (đồ dùng chung để dựng cảnh), `dua-do.js` (cầu, hầm, lan can, biển chỉ đường, mặt đất), `dua-dat.js` (đất theo đường, nước, núi xa, con vật, đồ vật). `C.truocBien` chừa cây trước biển chỉ đường.
 - `dua-sg.js`, `dua-sg2.js`: Sài Gòn. `dua-que.js`: đồng quê. `dua-nui.js`: đèo núi.
