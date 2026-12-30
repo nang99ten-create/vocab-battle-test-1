@@ -71,3 +71,11 @@ window.NhatVL = function (X) {
   /* sáng hôm sau người ta dựng lại chỗ cũ */ function donDo() { for (const o of DO) { o.x = o.x0; o.z = o.z0; o.vx = o.vz = o.vy = 0; o.y = X.W().cao(o.x, o.z); o.nga = 0; o.tinh = 0; o.q.setFromAxisAngle(tr.set(0, 1, 0), o.ry); dat(o); } }
   return { day, tim, theo, di, moiKhung, themDo, buocDo, donDo, DO, luoi, boLuoi() { G = null; } };
 };
+/* GIỮ HÌNH NÉT cho Sống ở Nhật: chữ trên biển phải đọc được nên không hạ độ nét quá sàn. Máy chậm thì bớt hiệu ứng trước: 1 bớt bóng đổ, 2 vẽ thẳng không qua chói sáng, 3 rút ngắn tầm nhìn.
+ * Trả cùng kiểu với BSHinh.giuNet để màn Cài đặt dùng chung. */
+window.NhatNet = function (o) {
+  'use strict'; const HI = window.BSHinh, { NET, docNet, kep } = HI, dpr = window.devicePixelRatio || 1, tay = window.matchMedia && matchMedia('(pointer:coarse)').matches, D = Math.min(dpr, 2), san = Math.min(D, tay ? 1.35 : 1), giua = Math.max(san, Math.min(D, D * .82)), B = [[D, 0], [giua, 0], [giua, 1], [D, 2], [giua, 2], [giua, 3], [san, 3]].filter((b, i, A) => !i || b[0] !== A[i - 1][0] || b[1] !== A[i - 1][1]);
+  let kieu = docNet(), i = 0, L = [], bo = 80, tot = 0; const cam = new Set(), dat = k => { i = kep(k, 0, B.length - 1); L = []; bo = 14; o.dat(B[i][0], Math.min(2, B[i][1])); }, dau = () => { cam.clear(); tot = 0; dat(kieu === 'muot' ? B.length - 1 : 0); bo = 80; };
+  const khung = ms => { if (kieu !== 'tu' || document.hidden || ms > 250) return; if (bo > 0) { bo--; return; } L.push(ms); if (L.length < 40) return; const m = L.slice().sort((a, b) => a - b)[20]; L = []; if (m > 25 && i < B.length - 1) { tot = 0; dat(i + (m > 45 ? 2 : 1)); } else if (m < 18.6 && i > 0 && !cam.has(i - 1)) { if (++tot > 9) { tot = 0; cam.add(i - 1); dat(i - 1); } } else tot = 0; };
+  return { khung, dau, dat, B, get bac() { return i; }, get nhe() { return B[i][1]; }, get net() { return B[i][0]; }, get kieu() { return kieu; }, doi(k) { kieu = NET[k] ? k : 'tu'; try { localStorage.setItem('vbnet', kieu); } catch (e) { } dau(); } };
+};
