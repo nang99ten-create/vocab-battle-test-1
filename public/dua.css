@@ -24,3 +24,27 @@
 #dx .dxvao{position:sticky;bottom:0;z-index:2;box-shadow:0 0 0 6px #07060fcc}
 @media(max-height:520px){#dx .dxnha{gap:8px 12px}#dx .dxds{grid-template-columns:repeat(3,1fr);gap:6px}#dx .dxduong{min-height:50px}#dx .dxduong b{font-size:13.5px}#dx .dxtrai{align-self:start;gap:8px}#dx .dxphai{align-self:start;gap:8px}}
 @media(max-width:620px){#dx .dxds{grid-template-columns:1fr 1fr}#dx .dxhoi,#dx.dxcham .dxhoi{top:calc(max(12px,env(safe-area-inset-top)) + 96px);width:95vw;padding:10px 12px 14px}#dx .dxhoi b{font-size:36px}#dx .dxg{grid-template-columns:1fr;gap:8px}#dx .dxg button{min-height:56px;font-size:17px}#dx.dxcham .dxl,#dx.dxcham .dxr{width:82px;height:82px;font-size:28px;bottom:30px;left:max(12px,env(safe-area-inset-left))}#dx.dxcham .dxr{left:calc(max(12px,env(safe-area-inset-left)) + 92px)}#dx.dxcham .dxni{right:12px;bottom:112px;width:84px;height:84px}#dx.dxcham .dxtr{right:14px;bottom:26px;width:78px;height:78px}#dx.dxcham .dxph{right:104px;bottom:58px}#dx.dxcham .dxt{bottom:206px;left:auto;right:12px;transform:none;text-align:right;width:130px}#dx.dxcham .dxt b{font-size:38px}#dx.dxcham .dxcb{bottom:290px}#dx.dxcham .dxthe{bottom:300px}}
+
+/* Việt Nam */
+#dx .dxd-hanoi{background:linear-gradient(135deg,#943925,#3a1830)}
+#dx .dxd-que{background:linear-gradient(135deg,#5c781d,#144039)}
+#dx .dxd-nui{background:linear-gradient(135deg,#23638a,#212e48)}
+#dx .dxskills{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:grid;grid-template-columns:repeat(6,1fr);gap:4px;width:min(52vw,556px);text-align:center;pointer-events:auto}
+#dx .dxskills strong{grid-column:1/-1;background:#091b2cde;color:#ffe49a;padding:4px 10px;border-radius:14px;justify-self:center;font:700 14px sans-serif;white-space:pre}
+#dx .dxskills button{background:#103549ed;color:white;border:1px solid #64dbcc;border-radius:10px;min-height:47px;touch-action:manipulation;padding:2px;font:700 clamp(10px,1.18vw,14px) sans-serif}
+#dx .dxskills small{display:block;color:#ffdc81;font-size:11px;margin-top:3px}
+#dx .dxskills button:disabled{opacity:1;background:#132034da;border-color:#576072;color:#adb6c1}
+#dx .dxskills button.active{background:#00695b;color:white;border-color:#79ffee}
+#dx.dxbay .dxskills{visibility:hidden;pointer-events:none}
+#dx.dxcham .dxskills{bottom:auto;top:max(6px,env(safe-area-inset-top));width:min(52vw,500px)}
+@media(max-width:700px){
+ #dx .dxskills,#dx.dxcham .dxskills{width:min(97vw,408px);top:106px;bottom:auto}
+ #dx .dxskills button{font-size:11px}
+ #dx .dxskills strong{font-size:12px}
+}
+@media(max-height:480px){
+ #dx .dxskills,#dx.dxcham .dxskills{top:5px;bottom:auto;width:52vw}
+ #dx .dxskills button{font-size:10px;min-height:39px}
+ #dx .dxskills strong{font-size:11px}
+ #dx.dxcham .dxbd{display:none}
+}
