@@ -70,16 +70,16 @@ window.BSHinh = (function () {
   /* ---------- bầu trời, trăng, núi ---------- */
   const HUONG = new V3(-.46, .52, -.72).normalize();    // hướng trăng
   function troi() {
-    const m = new T.ShaderMaterial({ side: T.BackSide, depthWrite: false, fog: false, uniforms: { t: { value: 0 }, trang: { value: HUONG }, tren: { value: mau('#0b0a24') }, giua: { value: mau('#2b1b52') }, duoi: { value: mau('#6b3566') }, mt: { value: mau('#ffe9c4') } },
+    const m = new T.ShaderMaterial({ side: T.BackSide, depthWrite: false, fog: false, uniforms: { t: { value: 0 }, trang: { value: HUONG }, tren: { value: mau('#0b0a24') }, giua: { value: mau('#2b1b52') }, duoi: { value: mau('#6b3566') }, mt: { value: mau('#ffe9c4') }, sao: { value: 1 }, cq: { value: 0 }, ho9: { value: 1 }, m1: { value: mau('#655589') }, m2: { value: mau('#cfb5cc') } },
       vertexShader: 'varying vec3 d;void main(){d=position;vec4 p=projectionMatrix*mat4(mat3(viewMatrix))*vec4(position,1.);gl_Position=p.xyww;}',
-      fragmentShader: `varying vec3 d;uniform float t;uniform vec3 trang,tren,giua,duoi,mt;
+      fragmentShader: `varying vec3 d;uniform float t;uniform vec3 trang,tren,giua,duoi,mt,m1,m2;uniform float sao,cq,ho9;
         float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
         float fb(vec2 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*n(p);p=p*2.03+7.1;a*=.5;}return s;}
         void main(){vec3 v=normalize(d);float y=v.y;vec3 c=mix(duoi,giua,smoothstep(-.02,.24,y));c=mix(c,tren,smoothstep(.16,.75,y));
-          vec2 q=v.xz/(abs(y)+.25);vec2 g=floor(q*70.);float r=h(g);vec2 f=fract(q*70.)-.5-.6*(vec2(h(g+3.),h(g+7.))-.5);float s=step(.972,r)*smoothstep(.13,.0,length(f))*(.55+.45*sin(t*2.+r*90.));c+=s*smoothstep(.04,.3,y)*vec3(.9,.92,1.);
-          float m=dot(v,trang);vec3 a=normalize(cross(trang,vec3(0,1,0))),b=cross(a,trang);vec2 e=vec2(dot(v,a),dot(v,b))/.115;float R=length(e);float vien=smoothstep(1.02,.97,R)*step(0.,m);float ho=fb(e*2.2+4.)*.55+fb(e*6.)*.2;vec3 mat=mt*(1.12-.55*smoothstep(.34,.56,ho))*(1.-.18*R*R);
+          vec2 q=v.xz/(abs(y)+.25);vec2 g=floor(q*70.);float r=h(g);vec2 f=fract(q*70.)-.5-.6*(vec2(h(g+3.),h(g+7.))-.5);float s=step(.972,r)*smoothstep(.13,.0,length(f))*(.55+.45*sin(t*2.+r*90.));c+=sao*s*smoothstep(.04,.3,y)*vec3(.9,.92,1.);if(cq>0.){vec2 w=v.xz/(abs(y)+.35);float k=fb(vec2(w.x*1.1+sin(w.y*1.3+t*.05)*.8,t*.03));float b9=pow(1.-abs(sin(w.y*1.6+k*4.2+w.x*.7+t*.04)),4.);c+=cq*smoothstep(.06,.26,y)*smoothstep(1.,.5,y)*b9*mix(vec3(.04,.75,.42),vec3(.38,.16,.85),smoothstep(.22,.72,y))*(.35+.9*fb(w*vec2(7.,.7)+vec2(t*.09,0.)));}
+          float m=dot(v,trang);vec3 a=normalize(cross(trang,vec3(0,1,0))),b=cross(a,trang);vec2 e=vec2(dot(v,a),dot(v,b))/.115;float R=length(e);float vien=smoothstep(1.02,.97,R)*step(0.,m);float ho=fb(e*2.2+4.)*.55+fb(e*6.)*.2;vec3 mat=mt*(1.12-.55*ho9*smoothstep(.34,.56,ho))*(1.-.18*R*R)*(1.6-.6*ho9);
           c+=mt*(pow(max(m,0.),900.)*.18+pow(max(m,0.),60.)*.13+pow(max(m,0.),9.)*.08);
-          float may=smoothstep(.5,.86,fb(q*1.15+vec2(t*.012,t*.004)))*smoothstep(.02,.22,y);vec3 mm=mix(vec3(.13,.09,.25),vec3(.62,.46,.6),pow(max(m,0.),5.));c=mix(c,mat*.62,vien);c=mix(c,mm,may*(.55-.25*vien));gl_FragColor=vec4(c,1.);
+          float may=smoothstep(.5,.86,fb(q*1.15+vec2(t*.012,t*.004)))*smoothstep(.02,.22,y);vec3 mm=mix(m1,m2,pow(max(m,0.),5.));c=mix(c,mat*.62,vien);c=mix(c,mm,may*(.55-.25*vien));gl_FragColor=vec4(c,1.);
 #include <tonemapping_fragment>
 #include <colorspace_fragment>
 }` });
@@ -165,5 +165,5 @@ window.BSHinh = (function () {
     return { them(o) { L[vt] = { t: 0, song: .1, day: .06, rung: 0, r: 1, g: 1, b: 1, hat: Math.random() * 99, ...o }; vt = (vt + 1) % n; }, buoc(dt, mat) { for (let k = 0; k < n; k++) { const h = L[k]; let w = 0; if (h) { h.t += dt; if (h.t >= h.song) L[k] = null; else w = h.day * (1 - h.t / h.song); } for (let i = 0; i < d; i++) { const j = (k * d + i) * 6; if (!w) { P.fill(0, j, j + 6); continue; } const u = i / (d - 1); a.copy(h.tu).lerp(h.den, u); if (h.rung) { const f = Math.sin(u * PI) * h.rung, q = h.hat + i * 12.9 + Math.floor(h.t * 60) * 7.7; a.x += (Math.sin(q * 78.2) * 43758.5 % 1) * f; a.y += (Math.sin(q * 39.4) * 43758.5 % 1) * f; a.z += (Math.sin(q * 11.1) * 43758.5 % 1) * f; } b.copy(h.den).sub(h.tu); e.copy(mat).sub(a); s.crossVectors(b, e).normalize().multiplyScalar(w * (h.nhon ? 1 - u * .6 : 1)); P[j] = a.x + s.x; P[j + 1] = a.y + s.y; P[j + 2] = a.z + s.z; P[j + 3] = a.x - s.x; P[j + 4] = a.y - s.y; P[j + 5] = a.z - s.z; const f = 1 - h.t / h.song; for (const z of [0, 3]) { C[j + z] = h.r * f; C[j + z + 1] = h.g * f; C[j + z + 2] = h.b * f; } } } g.attributes.position.needsUpdate = g.attributes.color.needsUpdate = true; } };
   }
 
-  return { T, giong, mau, kep, muot, anhVe, hoaVan, Gom, hop, tru, mai, ong, troi, nui, dungSan, Hat, Manh, Vet, Tia, HUONG, RONG, doc };
+  return { T, chatLieu, tang, bon, giong, mau, kep, muot, anhVe, hoaVan, Gom, hop, tru, mai, ong, troi, nui, dungSan, Hat, Manh, Vet, Tia, HUONG, RONG, doc };
 })();

@@ -118,7 +118,7 @@ float f9=pow(1.-abs(dot(normalize(vViewPosition),normal)),2.5);diffuseColor.rgb=
   }
 
   /* ================= KHO ================= */
-  const N = window.__nha, KHOA = 'vbbsdo'; let K = null; const kho = () => { if (!K) { const x = N.doc(KHOA, null) || {}; K = { ngoc: 600, dao: ['xuong'], son: [], d: 'xuong', sd: {}, ss: {}, ...x }; K.dao = K.dao.filter(i => DAO[i]); if (!K.dao.includes('xuong')) K.dao.unshift('xuong'); K.son = K.son.filter(i => SON[i]); if (!DAO[K.d] || !K.dao.includes(K.d)) K.d = 'xuong'; } return K; }, luu = () => N.ghi(KHOA, kho());
+  const N = window.__nha, KHOA = 'vbbsdo'; let K = null; const kho = () => { if (!K) { const x = N.doc(KHOA, null) || {}; K = { ngoc: 600, dao: [], son: [], d: 'xuong', sd: {}, ss: {}, lc: {}, ...x }; /* dao và nước sơn đã mở hết: ngọc từng dùng để mua được trả lại, một lần */ if (!K.tra) { K.tra = 1; for (const i of K.dao) if (DAO[i]) K.ngoc += DAO[i].gia || 0; for (const i of K.son) if (SON[i]) K.ngoc += SON[i].gia || 0; K.dao = []; K.son = []; if (x.ngoc != null) N.ghi(KHOA, K); } if (!DAO[K.d]) K.d = 'xuong'; if (!K.lc || typeof K.lc !== 'object') K.lc = {}; } return K; }, luu = () => N.ghi(KHOA, kho());
   const sonDao = id => { const s = kho().sd[id]; return SON[s] ? s : DAO[id].son; }, sonS = id => (SON[kho().ss[id]] ? kho().ss[id] : '');
   function thuongNgoc(diem, trum) { const n = floor(diem / 55) + trum * 150; if (n > 0) { kho().ngoc += n; luu(); } return n; }
   const MAUV = { lamngoc: '#4a9cff', toi: '#ffd06a', hoanghon: '#ff7ab0', cucquang: '#5affc0', ho: '#ffa03a', nganha: '#c07aff', dungnham: '#ff7a2a', bang: '#bff0ff', vang: '#ffe07a', anhdao: '#ff9ac4', rong: '#5affa0', doc: '#9aff4a', cau: '#ff9af0', huyet: '#ff4a5a', neon: '#6af4ff', sao: '#ffe48a' };
