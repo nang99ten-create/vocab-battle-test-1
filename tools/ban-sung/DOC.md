@@ -53,3 +53,11 @@ Người dùng nói: đổi bản đồ sau mỗi 5 màn, bắn phê hơn, nhi�
 - `ban-sung-hieu.js` (`BSHieu`): chớp nòng, vệt đạn, tia lửa, sóng nổ, chuỗi hạ quái. Kiểu từng khẩu ở `KIEU`.
 - `ban-sung-tro.js` (`BSTro`): năm trò, chen sau màn 2 và màn 4 của mỗi cảnh. Lúc chơi trò thì `G.tro` khác null, `G.nghiDot = 2`. Mục tiêu là thực thể `an: 1, tro: 1`. Chơi chung thì máy nào chơi trò của máy đó, chủ phòng vào màn thì `huy()`. Thử máy: `window.__bskhongtro = 1` để bỏ qua.
 - Độ khó đo bằng máy tự chơi 20 phút: chơi rất kém tới màn 13, chơi kém tới màn 16 đến 20, chơi giỏi tới màn 19 trở lên. Máu quái nhân 1,15 mỗi màn từ màn 6, sát thương nhân 1,095. Máu trùm `20000 * 2,05^(lần - 1)`. Năm màn đầu vẫn giữ nhẹ.
+
+# Tuyệt kỹ dao (30/12/2026, theo yêu cầu của người dùng: đòn chuột phải phải ngầu hơn)
+- `ban-sung-chem.js` (`BSChem`): bảy chiêu trong `CHIEU`, chọn theo `DAO[id].mua` (`chieuCua`). `moc` là việc xảy ra ở từng giây, `vung` là nhịp tay cho `dang`. `G.d9.k === 2` là đang ra chiêu. Muốn thêm chiêu thì thêm một mục vào `CHIEU`, đừng viết riêng trong `ban-sung.js`.
+- Vệt chém vẽ bằng `ShaderMaterial` riêng (`CUNG`, `CAT`), kho dùng lại: `VT` trước mặt, `VS` trong sân.
+- Luật học từ giữ nguyên: con ở tâm ngắm tính như một lần chọn; con mang từ sai bị trúng lần đầu thì chỉ nhắc, các nhát sau của cùng chiêu không tính. Đòn lan đi qua `NCM.lan` nên chừa con mang từ.
+- Lúc lao tới thì `G.batTu` bật một chút. Trong trò xen kẽ và khi nhắm tấm bảng thì không lao.
+- Chơi chung: `ev('dk', ...)` gửi chiêu, máy bạn dựng lại phần nhìn ở `banRa`.
+- Kho vũ khí có nút "Thử tuyệt kỹ" (`thuKho`, `buocKho`), chỉ chạy phần tay và vệt.

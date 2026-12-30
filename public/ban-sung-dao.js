@@ -1,6 +1,6 @@
 /* DAO, NƯỚC SƠN, MÚA SÚNG VÀ KHO VŨ KHÍ của Đêm Săn Quỷ. Tên và hoa văn tự đặt, hình tự dựng bằng code, không tải ảnh.
  * SON: nước sơn (vẽ bằng nhiễu màu lên một tấm 256×256, chiếu phẳng lên súng và dao). DAO: 20 con dao. Mua bằng ngọc kiếm được khi chơi, không dùng tiền thật.
- * Dao: chuột trái chém nhanh, chuột phải đâm mạnh. Phím Y múa vũ khí đang cầm. */
+ * Dao: chuột trái chém nhanh, chuột phải ra tuyệt kỹ (ban-sung-chem.js). Phím Y múa vũ khí đang cầm. */
 window.BSDao = (function () {
   'use strict'; const T = window.T3, HI = window.BSHinh, MA = window.BSMau, { Group, Mesh, Color, MathUtils: MU } = T, { Gom, ong } = HI, { tam, tron, hop, vanh, nang, tay, chat } = MA.khuon, PI = Math.PI, { sin, cos, abs, min, max, floor, sqrt } = Math, kep = (x, a, b) => (x < a ? a : x > b ? b : x);
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
@@ -87,11 +87,11 @@ float f9=pow(1.-abs(dot(normalize(vViewPosition),normal)),2.5);diffuseColor.rgb=
   const em = t => t * t * (3 - 2 * t), em3 = t => 1 - Math.pow(1 - t, 3), doan = (t, a, b) => kep((t - a) / (b - a), 0, 1), nhun = (t, a, b) => sin(doan(t, a, b) * PI);
   /* thời gian múa của từng loại */
   const TG = { buom: 3.5, vuot: 2.9, vuot9: 2.8, gap: 2.8, nem: 2.9, xoay: 3, doi: 2.8 };
-  /* G.d9: { k: 0 1 chém qua lại, 2 đâm mạnh, t, T }. G.mua: { t, T } */
+  /* G.d9: { k: 0 1 chém qua lại, 2 tuyệt kỹ, t, T }. G.mua: { t, T } */
   function ve(q, G, dt, bb) {
-    const { A, B, D } = q, v = D.mua === 'vuot' || q.A.luoi.vuot, k = G.buocT * PI * 2, lac = [sin(k) * .013 * bb + G.sX * .4, -abs(cos(k)) * .014 * bb + G.sY * .34 - G.cui * .25 + sin(G.t * 1.7) * .003]; let p = v ? [.155, -.12, -.42] : D.doi ? [.17, -.13, -.42] : [.165, -.165, -.4], r = v ? [.9, .9, -1.2] : D.doi ? [.3, .35, .35] : [-.95, .25, .32]; const tr = [0, 0, 0], a9 = G.d9, m = G.mua; A.luoi.rotation.set(0, 0, 0); A.c2.rotation.set(0, 0, 0); A.tr.position.x = A.tr.position.z = 0; A.tr.position.y = v ? .062 : D.mua === 'vuot9' ? -.069 : 0; const cao0 = A.tr.position.y;
+    const { A, B, D } = q, v = D.mua === 'vuot' || q.A.luoi.vuot, k = G.buocT * PI * 2, lac = [sin(k) * .013 * bb + G.sX * .4, -abs(cos(k)) * .014 * bb + G.sY * .34 - G.cui * .25 + sin(G.t * 1.7) * .003]; let p = v ? [.155, -.12, -.42] : D.doi ? [.17, -.13, -.42] : [.165, -.165, -.4], r = v ? [.9, .9, -1.2] : D.doi ? [.3, .35, .35] : [-.95, .25, .32]; const tr = [0, 0, 0], a9 = G.d9, m = G.mua; A.luoi.rotation.set(0, 0, 0); A.c2.rotation.set(0, 0, 0); A.tr.position.x = A.tr.position.z = 0; A.tr.position.y = v ? .062 : D.mua === 'vuot9' ? -.069 : 0; const cao0 = A.tr.position.y; let hai = null; A.tr.visible = true;
     if (a9) {
-      const t = a9.t / a9.T; if (a9.k === 2) { const lui = em(doan(t, 0, .3)), toi = em3(doan(t, .3, .46)), ve9 = em(doan(t, .55, 1)); const z = lui * .1 - toi * .42 + ve9 * .32; p[2] += z; p[0] -= (lui * -.03 + toi * .13) * (1 - ve9); p[1] += (lui * .03 + toi * .07) * (1 - ve9); r[0] += (v ? -.9 : -.45) * toi * (1 - ve9) + lui * .3 * (1 - toi); r[1] += .3 * lui * (1 - toi); r[2] -= .4 * toi * (1 - ve9); }
+      const t = a9.t / a9.T; if (a9.k === 2) hai = window.BSChem.dang(a9, q, p, r, tr);
       else { const s = a9.k ? -1 : 1, lay = em(doan(t, 0, .16)), qua = em3(doan(t, .16, .46)), ve9 = em(doan(t, .52, 1)), w = lay * (1 - ve9); p[0] += s * (lay * .1 - qua * .42) * (1 - ve9) + (s < 0 ? -.1 * w : 0); p[1] += (.1 * lay - .12 * qua * (s > 0 ? 1 : .2)) * (1 - ve9) + .04 * w; p[2] -= .16 * nhun(t, .1, .7); r[2] += s * (-.5 * lay + 1.9 * qua) * (1 - ve9); r[1] += s * (.5 * lay - 1.5 * qua) * (1 - ve9); r[0] += -.35 * w; }
     } else if (m) {
       const t = m.t, T9 = m.T, vao = em(doan(t, 0, .25)) * (1 - em(doan(t, T9 - .35, T9))); p[0] -= .12 * vao; p[1] += .075 * vao; p[2] += .02 * vao;
@@ -104,7 +104,7 @@ float f9=pow(1.-abs(dot(normalize(vViewPosition),normal)),2.5);diffuseColor.rgb=
     }
     if (G.lay > 0) { const t = G.lay / .32; p[1] -= t * t * .34; r[0] -= t * 1.2; if (D.mua === 'buom') { A.luoi.rotation.x = -t * PI; A.c2.rotation.x = -t * PI * 2; } else if (D.mua === 'gap') A.luoi.rotation.x = t * PI * .98; else if (v) tr[0] -= t * PI * 2; } if (G.luot > 0) { r[2] += .3; p[1] -= .03; }
     A.tr.rotation.set(tr[0], tr[1], tr[2]); A.n.position.set(p[0] + lac[0], p[1] + lac[1], p[2]); A.n.rotation.set(r[0] + G.sY * .8, r[1] + G.sX * 1.3, r[2] + G.sX * 1.4, 'YXZ');
-    if (B) { const s = a9 && !m ? (a9.k === 2 ? 1 : a9.k ? 1 : 0) : 1; B.tr.rotation.set(tr[0], -tr[1], tr[2]); B.n.position.set(-p[0] * (s ? 1 : .95) + lac[0], (s ? p[1] : -.165) + lac[1], s ? p[2] : -.4); B.n.rotation.set(r[0], -r[1] + G.sX, -r[2], 'YXZ'); if (a9 && a9.k === 0) { B.n.rotation.set(.3, -.35, -.35, 'YXZ'); } }
+    if (B && hai) { B.tr.rotation.set(tr[0], -tr[1], tr[2]); B.n.position.set(hai.p[0] + lac[0], hai.p[1] + lac[1], hai.p[2]); B.n.rotation.set(hai.r[0], hai.r[1] + G.sX, hai.r[2], 'YXZ'); } else if (B) { const s = a9 && !m ? (a9.k === 2 ? 1 : a9.k ? 1 : 0) : 1; B.tr.rotation.set(tr[0], -tr[1], tr[2]); B.n.position.set(-p[0] * (s ? 1 : .95) + lac[0], (s ? p[1] : -.165) + lac[1], s ? p[2] : -.4); B.n.rotation.set(r[0], -r[1] + G.sX, -r[2], 'YXZ'); if (a9 && a9.k === 0) { B.n.rotation.set(.3, -.35, -.35, 'YXZ'); } }
     q.g.position.set(0, 0, 0); q.g.rotation.set(0, 0, 0); const K9 = window.BSMau.khuyu; K9(A.H, A.n, 1); if (B) K9(B.H, B.n, 1);
   }
   /* múa súng: thêm vào vị trí và góc của súng. Trả thời gian */
