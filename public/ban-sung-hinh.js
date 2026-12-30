@@ -31,14 +31,14 @@ window.BSHinh = (function () {
   const NET = { tu: 'Tự động', net: 'Nét nhất', muot: 'Nhẹ máy' }, docNet = () => { try { const v = localStorage.getItem('vbnet'); return NET[v] ? v : 'tu'; } catch (e) { return 'tu'; } };
   function giuNet(o) {
     const D = Math.min(window.devicePixelRatio || 1, o.muc ? 2 : 1.75), n = [D, ...[1.6, 1.3, 1].filter(x => x < D - .08)], B = [[D, 0]]; let j = 0; if (n.length > 2) B.push([n[++j], 0]); B.push([n[j], 1]); if (n[j + 1]) B.push([n[++j], 1]); B.push([n[j], 2]); while (n[j + 1]) B.push([n[++j], 2]); B.push([n[j] * .86, 2], [n[j] * .74, 2]);
-    let kieu = docNet(), i = 0, L = [], bo = 80, cu = 0, tot = 0, tu = 0, san = 0; const cam = new Set(), net = k => Math.max(B[k][0], san), dat = k => { i = kep(k, 0, B.length - 1); L = []; bo = 14; o.dat(net(i), B[i][1]); }, dau = () => { cam.clear(); cu = tot = san = tu = 0; dat(kieu === 'muot' ? B.length - 3 : 0); bo = 80; };
+    let kieu = docNet(), i = 0, L = [], bo = 80, cu = 0, tot = 0, tu = 0, san = 0, day = 0; /* day: game nào cần thì đặt mức nét thấp nhất, mặc định không có */ const cam = new Set(), net = k => Math.max(B[k][0], san, day), dat = k => { i = kep(k, 0, B.length - 1); L = []; bo = 14; o.dat(net(i), B[i][1]); }, dau = () => { cam.clear(); cu = tot = san = tu = 0; dat(kieu === 'muot' ? B.length - 3 : 0); bo = 80; };
     const khung = ms => {
       if (kieu !== 'tu' || document.hidden || ms > 250) return; if (bo > 0) { bo--; return; } L.push(ms); if (L.length < 48) return; const m = L.slice().sort((a, b) => a - b)[24]; L = [];
       if (tu && m < cu * .94) tu = 0; /* bớt điểm ảnh có tác dụng */
       if (m > 23.5) { tot = 0; let k = i + 1; while (k < B.length && net(k) >= net(i) - .01 && B[k][1] === B[i][1]) k++; if (k >= B.length) { /* hết bậc mà hạ nét chẳng nhanh hơn: máy không nghẽn ở hình, trả lại độ nét và thôi hạ */ if (tu) { san = tu; tu = 0; dat(i); } return; } if (!tu && net(k) < net(i) - .01) { tu = net(i); cu = m; } dat(k); }
       else if (m < 18.6 && i > 0 && !cam.has(i - 1)) { if (++tot > 9) { tot = tu = 0; cam.add(i - 1); dat(i - 1); } } else tot = 0;
     };
-    return { khung, dau, dat, B, get bac() { return i; }, get net() { return net(i); }, get kieu() { return kieu; }, doi(k) { kieu = NET[k] ? k : 'tu'; try { localStorage.setItem('vbnet', kieu); } catch (e) { } dau(); } };
+    return { khung, dau, dat, B, thapNhat(v) { v = Math.min(v || 0, D); if (v !== day) { day = v; dat(i); } }, get bac() { return i; }, get net() { return net(i); }, get kieu() { return kieu; }, doi(k) { kieu = NET[k] ? k : 'tu'; try { localStorage.setItem('vbnet', kieu); } catch (e) { } dau(); } };
   }
   /* đoạn mã làm nét cho lớp vẽ cuối: kéo rõ mép mà không tạo viền trắng. Cần uniform sampler2D tDiffuse; uniform vec2 px; varying vec2 u; */
   const NETGL = 'vec3 lamNet(vec3 c,float k){vec3 a=texture2D(tDiffuse,u+vec2(0.,px.y)).rgb,b=texture2D(tDiffuse,u-vec2(0.,px.y)).rgb,d=texture2D(tDiffuse,u+vec2(px.x,0.)).rgb,e=texture2D(tDiffuse,u-vec2(px.x,0.)).rgb;vec3 n=min(c,min(min(a,b),min(d,e))),x=max(c,max(max(a,b),max(d,e)));return clamp(c+(c*4.-a-b-d-e)*k,n*.94,x*1.05);}\n';
