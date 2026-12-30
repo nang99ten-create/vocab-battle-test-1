@@ -48,7 +48,7 @@ window.DuaCanh = (function () {
       const a = o.a ?? 0, b = min(o.b ?? R.N - 1, R.N - 1), so = R9.tat.indexOf(R), uv = o.uv || 5, gocY = o.goc || (i => R.y[i]); let tr = null;
       for (let i = a; i <= b; i++) {
         const ct = o.loc && !o.loc(i) ? null : o.cat(i); if (!ct) { tr = null; continue; }
-        const k = R.k[i], y0 = gocY(i), V9 = ct.map(([d, h], j) => { const e = k * d > .82 ? .82 / k : d, x = R.x[i] + R.rx[i] * e, z = R.z[i] + R.rz[i] * e, y = typeof h === 'function' ? h(x, z) : y0 + h; return { p: [x, y, z], d: e, h: y - y0, t: o.tranh != null && R9.mep(x, z, so, o.locM) < -o.tranh, m: typeof o.mau === 'function' ? o.mau(i, j) : o.mau || '#ffffff' }; });
+        const k = R.k[i], y0 = gocY(i), V9 = ct.map(([d, h], j) => { const e = k * d > .82 ? .82 / k : d, x = R.x[i] + R.rx[i] * e, z = R.z[i] + R.rz[i] * e, y = typeof h === 'function' ? h(x, z) : y0 + h + R.ngang[i] * e; return { p: [x, y, z], d: e, h: y - y0, t: o.tranh != null && R9.mep(x, z, so, o.locM) < -o.tranh, m: typeof o.mau === 'function' ? o.mau(i, j) : o.mau || '#ffffff' }; });
         if (tr) { const B = C.L(o.mat, R.x[i], R.z[i]); for (let j = 0; j < V9.length - 1; j++) { const p = tr[j], q = tr[j + 1], s = V9[j + 1], t = V9[j]; if (p.t || q.t || s.t || t.t) continue; let U; if (o.dung) { const l0 = o.dai ? o.dai[j] : hypot(p.d - 0, p.h), l1 = o.dai ? o.dai[j + 1] : l0 + hypot(q.d - p.d, q.h - p.h); U = [[(i - 1) * 2 / uv, l0 / uv], [(i - 1) * 2 / uv, l1 / uv], [i * 2 / uv, l1 / uv], [i * 2 / uv, l0 / uv]]; } else U = [p, q, s, t].map(e => [e.p[0] / uv, e.p[2] / uv]); tu(B, p.p, q.p, s.p, t.p, U, [p.m, q.m, s.m, t.m]); } }
         tr = V9;
       }
