@@ -2,7 +2,7 @@
  * máy của chủ phòng tính quái, nông trại rồi gửi cho các bạn. Dùng chung cho server.js và worker/index.js.
  * Người rớt mạng giữ chỗ 60 giây: vào lại bằng mã phòng và khóa riêng thì về đúng số ghế cũ. */
 'use strict';
-const GAME = { bs: 4, nt: 4 }, CHU = '23456789abcdefghjkmnpqrstuvwxyz', GIU = 60000, TO = 90000, NHIP = 60;
+const GAME = { bs: 4, nt: 4, dx: 2 }, TENG = { bs: 'Đêm Săn Quỷ', nt: 'Nông trại', dx: 'Đua Phố Đêm' }, CHU = '23456789abcdefghjkmnpqrstuvwxyz', GIU = 60000, TO = 90000, NHIP = 60;
 function makeChung(io, getName, gio = Date.now) {
   const R = {}, ngau = n => { let s = ''; while (s.length < n) s += CHU[Math.floor(Math.random() * CHU.length)]; return s; };
   const ten = (s, n) => (getName && getName(s)) || String(n || '').replace(/[<>]/g, '').trim().slice(0, 14) || 'Bạn chơi';
@@ -19,7 +19,7 @@ function makeChung(io, getName, gio = Date.now) {
     let xo = NHIP, luc = gio();
     s.on('cc:tao', (d = {}) => { if (!GAME[d.g]) return; don(); roi(s, 1); if (Object.keys(R).length > 400) return s.emit('cc:loi', 'Đang có quá nhiều phòng, bạn thử lại sau nhé.'); let ma; do ma = ngau(5); while (R[ma]); const r = R[ma] = { ma, g: d.g, p: [] }, x = { so: 0, ten: ten(s, d.ten), khoa: ngau(16) }; r.p.push(x); vao(s, r, x); });
     s.on('cc:vao', (d = {}) => {
-      don(); const r = R[String(d.ma || '').toLowerCase().trim()]; if (!r) return s.emit('cc:loi', 'Không tìm thấy phòng này. Kiểm tra lại mã nhé.'); if (d.g && d.g !== r.g) return s.emit('cc:loi', r.g === 'bs' ? 'Mã này là phòng Đêm Săn Quỷ.' : 'Mã này là phòng Nông trại.');
+      don(); const r = R[String(d.ma || '').toLowerCase().trim()]; if (!r) return s.emit('cc:loi', 'Không tìm thấy phòng này. Kiểm tra lại mã nhé.'); if (d.g && d.g !== r.g) return s.emit('cc:loi', 'Mã này là phòng ' + TENG[r.g] + '.');
       const cu = d.khoa && r.p.find(x => x.khoa === d.khoa); if (cu) { if (cu.id && cu.id !== s.id) io.to(cu.id).emit('cc:het', 'Bạn vừa vào phòng này ở chỗ khác.'); return vao(s, r, cu); } if (s.cc === r.ma) return; if (r.p.length >= GAME[r.g]) return s.emit('cc:loi', 'Phòng đã đủ ' + GAME[r.g] + ' người.');
       roi(s, 1); let so = 1; while (r.p.some(x => x.so === so)) so++; const x = { so, ten: ten(s, d.ten), khoa: ngau(16) }; r.p.push(x); vao(s, r, x);
     });
