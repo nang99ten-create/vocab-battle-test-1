@@ -23,7 +23,25 @@ window.BSHinh = (function () {
     return { map: t(c, 1), normalMap: t(nm), roughnessMap: t(rm) };
   }
   const kep = (x, a, b) => (x < a ? a : x > b ? b : x), muot = (a, b, x) => { x = kep((x - a) / (b - a), 0, 1); return x * x * (3 - 2 * x); };
-  function anhVe(w, h, ve, srgb = true) { const c = document.createElement('canvas'); c.width = w; c.height = h; ve(c.getContext('2d'), w, h); const t = new T.CanvasTexture(c); if (srgb) t.colorSpace = T.SRGBColorSpace; t.anisotropy = 4; return t; }
+  function anhVe(w, h, ve, srgb = true) { const c = document.createElement('canvas'); c.width = w; c.height = h; ve(c.getContext('2d'), w, h); const t = new T.CanvasTexture(c); if (srgb) t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8; return t; }
+
+  /* ---------- GIỮ NÉT: chọn độ nét và mức hiệu ứng hợp với máy ----------
+   * Máy chậm thì bớt hiệu ứng trước (gương nước, bóng đổ, khử răng cưa), chỉ hạ độ nét khi đã hết cách. Hạ nét mà không nhanh hơn thì trả lại như cũ. Máy khỏe lại thì nâng dần lên.
+   * o: { muc, dat(net, hieu) }. net: số điểm ảnh thật trên một điểm màn hình. hieu: 0 đủ, 1 bớt, 2 tối thiểu. Người chơi chọn được ở phần Độ nét: tu, net, muot (nhớ chung cho mọi game). */
+  const NET = { tu: 'Tự động', net: 'Nét nhất', muot: 'Nhẹ máy' }, docNet = () => { try { const v = localStorage.getItem('vbnet'); return NET[v] ? v : 'tu'; } catch (e) { return 'tu'; } };
+  function giuNet(o) {
+    const D = Math.min(window.devicePixelRatio || 1, o.muc ? 2 : 1.75), n = [D, ...[1.6, 1.3, 1].filter(x => x < D - .08)], B = [[D, 0]]; let j = 0; if (n.length > 2) B.push([n[++j], 0]); B.push([n[j], 1]); if (n[j + 1]) B.push([n[++j], 1]); B.push([n[j], 2]); while (n[j + 1]) B.push([n[++j], 2]); B.push([n[j] * .86, 2], [n[j] * .74, 2]);
+    let kieu = docNet(), i = 0, L = [], bo = 80, cu = 0, tot = 0, tu = 0, san = 0; const cam = new Set(), net = k => Math.max(B[k][0], san), dat = k => { i = kep(k, 0, B.length - 1); L = []; bo = 14; o.dat(net(i), B[i][1]); }, dau = () => { cam.clear(); cu = tot = san = tu = 0; dat(kieu === 'muot' ? B.length - 3 : 0); bo = 80; };
+    const khung = ms => {
+      if (kieu !== 'tu' || document.hidden || ms > 250) return; if (bo > 0) { bo--; return; } L.push(ms); if (L.length < 48) return; const m = L.slice().sort((a, b) => a - b)[24]; L = [];
+      if (tu && m < cu * .94) tu = 0; /* bớt điểm ảnh có tác dụng */
+      if (m > 23.5) { tot = 0; let k = i + 1; while (k < B.length && net(k) >= net(i) - .01 && B[k][1] === B[i][1]) k++; if (k >= B.length) { /* hết bậc mà hạ nét chẳng nhanh hơn: máy không nghẽn ở hình, trả lại độ nét và thôi hạ */ if (tu) { san = tu; tu = 0; dat(i); } return; } if (!tu && net(k) < net(i) - .01) { tu = net(i); cu = m; } dat(k); }
+      else if (m < 18.6 && i > 0 && !cam.has(i - 1)) { if (++tot > 9) { tot = tu = 0; cam.add(i - 1); dat(i - 1); } } else tot = 0;
+    };
+    return { khung, dau, dat, B, get bac() { return i; }, get net() { return net(i); }, get kieu() { return kieu; }, doi(k) { kieu = NET[k] ? k : 'tu'; try { localStorage.setItem('vbnet', kieu); } catch (e) { } dau(); } };
+  }
+  /* đoạn mã làm nét cho lớp vẽ cuối: kéo rõ mép mà không tạo viền trắng. Cần uniform sampler2D tDiffuse; uniform vec2 px; varying vec2 u; */
+  const NETGL = 'vec3 lamNet(vec3 c,float k){vec3 a=texture2D(tDiffuse,u+vec2(0.,px.y)).rgb,b=texture2D(tDiffuse,u-vec2(0.,px.y)).rgb,d=texture2D(tDiffuse,u+vec2(px.x,0.)).rgb,e=texture2D(tDiffuse,u-vec2(px.x,0.)).rgb;vec3 n=min(c,min(min(a,b),min(d,e))),x=max(c,max(max(a,b),max(d,e)));return clamp(c+(c*4.-a-b-d-e)*k,n*.94,x*1.05);}\n';
 
   function hoaVan(muc) {
     const n = muc ? 512 : 256, A = bon(11), B = bon(57), C = bon(203), r0 = giong(5), da = Array.from({ length: 64 }, () => [r0(), r0(), r0()]);
@@ -165,5 +183,5 @@ window.BSHinh = (function () {
     return { them(o) { L[vt] = { t: 0, song: .1, day: .06, rung: 0, r: 1, g: 1, b: 1, hat: Math.random() * 99, ...o }; vt = (vt + 1) % n; }, buoc(dt, mat) { for (let k = 0; k < n; k++) { const h = L[k]; let w = 0; if (h) { h.t += dt; if (h.t >= h.song) L[k] = null; else w = h.day * (1 - h.t / h.song); } for (let i = 0; i < d; i++) { const j = (k * d + i) * 6; if (!w) { P.fill(0, j, j + 6); continue; } const u = i / (d - 1); a.copy(h.tu).lerp(h.den, u); if (h.rung) { const f = Math.sin(u * PI) * h.rung, q = h.hat + i * 12.9 + Math.floor(h.t * 60) * 7.7; a.x += (Math.sin(q * 78.2) * 43758.5 % 1) * f; a.y += (Math.sin(q * 39.4) * 43758.5 % 1) * f; a.z += (Math.sin(q * 11.1) * 43758.5 % 1) * f; } b.copy(h.den).sub(h.tu); e.copy(mat).sub(a); s.crossVectors(b, e).normalize().multiplyScalar(w * (h.nhon ? 1 - u * .6 : 1)); P[j] = a.x + s.x; P[j + 1] = a.y + s.y; P[j + 2] = a.z + s.z; P[j + 3] = a.x - s.x; P[j + 4] = a.y - s.y; P[j + 5] = a.z - s.z; const f = 1 - h.t / h.song; for (const z of [0, 3]) { C[j + z] = h.r * f; C[j + z + 1] = h.g * f; C[j + z + 2] = h.b * f; } } } g.attributes.position.needsUpdate = g.attributes.color.needsUpdate = true; } };
   }
 
-  return { T, chatLieu, tang, bon, giong, mau, kep, muot, anhVe, hoaVan, Gom, hop, tru, mai, ong, troi, nui, dungSan, Hat, Manh, Vet, Tia, HUONG, RONG, doc };
+  return { T, giuNet, NET, docNet, NETGL, chatLieu, tang, bon, giong, mau, kep, muot, anhVe, hoaVan, Gom, hop, tru, mai, ong, troi, nui, dungSan, Hat, Manh, Vet, Tia, HUONG, RONG, doc };
 })();
