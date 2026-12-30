@@ -2,7 +2,7 @@
  * máy của chủ phòng tính quái, nông trại rồi gửi cho các bạn. Dùng chung cho server.js và worker/index.js.
  * Người rớt mạng giữ chỗ 60 giây: vào lại bằng mã phòng và khóa riêng thì về đúng số ghế cũ. */
 'use strict';
-const GAME = { bs: 4, nt: 4, dx: 2 }, TENG = { bs: 'Đêm Săn Quỷ', nt: 'Nông trại', dx: 'Đua Việt Nam' }, CHU = '23456789abcdefghjkmnpqrstuvwxyz', GIU = 60000, TO = 90000, NHIP = 60;
+const GAME = { bs: 4, nt: 4, dx: 2 }, TENG = { bs: 'Đêm Săn Quỷ', nt: 'Nông trại', dx: 'Đua Phố Đêm' }, CHU = '23456789abcdefghjkmnpqrstuvwxyz', GIU = 60000, TO = 90000, NHIP = 60;
 function makeChung(io, getName, gio = Date.now) {
   const R = {}, ngau = n => { let s = ''; while (s.length < n) s += CHU[Math.floor(Math.random() * CHU.length)]; return s; };
   const ten = (s, n) => (getName && getName(s)) || String(n || '').replace(/[<>]/g, '').trim().slice(0, 14) || 'Bạn chơi';

@@ -748,7 +748,7 @@
 眠れる|ねむれる|ngủ được
 こんにちは|xin chào
 お天気|おてんき|thời tiết
-フン|Hùng (tên bạn)
+ミン|Minh (tên bạn)
 お疲れさま|おつかれさま|bạn vất vả rồi
 冷える|ひえる|lạnh đi
 滑る|すべる|trơn trượt
@@ -883,7 +883,7 @@
 熱い|あつい|nóng (khi chạm vào)
 九回|きゅうかい|chín lần, hiệp chín
 ホーム|sân ga
-ラン|phong lan
+ラン|Lan (tên bạn)
 最高|さいこう|tuyệt nhất
 叫ぶ|さけぶ|hét lên
 ルール|luật, quy tắc

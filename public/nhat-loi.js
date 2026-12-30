@@ -1,5 +1,5 @@
 /* NHÂN VẬT, ĐỒ ĐẠC, CHUYỆN PHIẾM của Sống ở Nhật. Chỉ có dữ liệu, sửa chữ thì sửa ở đây. Nhiệm vụ và sự kiện nằm ở nhat-truyen.js.
- * {漢字|かな} là chữ Hán kèm cách đọc. %t là tên người chơi (フン), %v là tên viết kiểu Việt.
+ * {漢字|かな} là chữ Hán kèm cách đọc. %t là tên người chơi (ミン hoặc ラン), %v là tên viết kiểu Việt.
  * Mỗi lời thoại là một dãy bước:
  *  ['n', câu Nhật, nghĩa, nét mặt]            người kia nói
  *  ['h', bạn muốn nói gì, [câu đúng, nghĩa], [câu sai, nghĩa, vì sao sai], [câu sai, nghĩa, vì sao sai]]
