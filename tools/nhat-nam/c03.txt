@@ -1,0 +1,144 @@
+@c3_1 15 Tháng 6: Mùa mưa và chiếc ô | yen 500 quen 20 tim yamada
+> 梅雨に入ったね。毎日雨…傘、持ってる？ = Vào mùa mưa rồi. Ngày nào cũng mưa… bạn có ô không?
+> 昨日、電車に忘れたって言ってたよね。駅で聞いてみなよ。 = Hôm qua bạn nói để quên trên tàu mà. Ra ga hỏi thử đi.
+# noi yamada Ra ga hỏi chú Yamada về chiếc ô để quên
+お忘れ物ですか。どちらの電車に乗られましたか。 = Quý khách để quên đồ ạ? Đi chuyến tàu nào vậy?
+? Trả lời: chuyến 7 giờ tối hôm qua, đi về hướng này
++ 昨日の夜七時ごろ、海浜駅から乗りました。 = Khoảng bảy giờ tối hôm qua, cháu lên từ ga Kaihin ạ.
+- 昨日の夜七時ごろ、海で泳ぎました。 = Khoảng bảy giờ tối hôm qua, cháu bơi ngoài biển ạ. = Chú hỏi chuyến tàu cơ mà
+- 明日の夜七時ごろ、海浜駅から乗りました。 = Khoảng bảy giờ tối mai, cháu đã lên từ ga Kaihin ạ. = 明日 là ngày mai, sao mà đã lên được
+何両目か、覚えていらっしゃいますか。 = Quý khách có nhớ toa thứ mấy không?
+! Chú Yamada hỏi gì? = Toa tàu thứ mấy = Ngồi cùng mấy người = Vé bao nhiêu tiền
+? Tả chiếc ô
++ 透明のビニール傘で、持ち手に赤いテープが貼ってあります。 = Ô nhựa trong suốt, ở tay cầm có dán băng dính đỏ ạ.
+- 透明の人間で、持ち手に赤いテープが貼ってあります。 = Là người vô hình, ở tay cầm có dán băng dính đỏ ạ. = 透明人間 là người vô hình
+- 普通の傘で、傘の形をしています。 = Ô bình thường, có hình cái ô ạ. = Tả vậy thì ai biết là cái nào
+赤いテープ！それは探しやすい。ビニール傘は毎日三十本も届くんですよ。 = Băng dính đỏ! Vậy thì dễ tìm. Ô nhựa ngày nào cũng có tới ba mươi cái được đem tới đấy. ~cuoi
+ありました。こちらにお名前と電話番号をお願いします。 = Có rồi đây. Xin ghi tên và số điện thoại vào đây ạ.
+t 梅雨 つゆ mùa mưa
+t 忘れ物 わすれもの đồ để quên
+t 持ち手 もちて tay cầm
+t 透明 とうめい trong suốt
+
+@c3_2 16 Sốt 38 độ rưỡi | yen 1200 quen 30 tim nagai
+> 声が変だよ？熱があるんじゃない？ = Giọng bạn lạ lắm? Có khi sốt đó?
+> 今日は薬局じゃなくて、病院に行って。保険証を忘れないで！ = Hôm nay đừng ra hiệu thuốc, đi bệnh viện đi. Đừng quên thẻ bảo hiểm!
+# noi nagai Tới bệnh viện Hinata ở Shinmachi, gặp y tá Nagai ở quầy tiếp nhận
+おはようございます。初診の方ですか。 = Chào buổi sáng. Anh khám lần đầu ạ?
+? Trả lời: vâng, lần đầu
++ はい、初めてです。保険証はこれです。 = Vâng, lần đầu ạ. Thẻ bảo hiểm của tôi đây.
+- はい、初恋です。保険証はこれです。 = Vâng, là mối tình đầu ạ. Thẻ bảo hiểm của tôi đây. = 初恋 là mối tình đầu, khám lần đầu là 初診
+- はい、初雪です。保険証はこれです。 = Vâng, là tuyết đầu mùa ạ. Thẻ bảo hiểm của tôi đây. = 初雪 là tuyết đầu mùa
+では、問診票を書いてお待ちください。 = Vậy anh viết phiếu hỏi bệnh rồi đợi ạ.
+g monshin
+! 症状 trong phiếu nghĩa là gì? = Triệu chứng = Nghề nghiệp = Người liên lạc khẩn cấp
+お薬やお食事のアレルギーはありますか。 = Anh có dị ứng thuốc hay đồ ăn không?
+* いいえ、特にありません。 = Không, không có gì đặc biệt ạ. >> 分かりました。体温を測ってくださいね。 = Vâng. Anh đo nhiệt độ giúp ạ.
+* 薬は分かりません。飲んで困ったことはないです。 = Thuốc thì tôi không rõ. Uống chưa bao giờ bị sao cả. >> 大丈夫ですよ。体温を測ってくださいね。 = Không sao ạ. Anh đo nhiệt độ nhé.
+t 初診 しょしん khám lần đầu
+t 問診票 もんしんひょう phiếu hỏi bệnh
+t 症状 しょうじょう triệu chứng
+# noi mori Vào phòng khám gặp bác sĩ Mori
+どうぞ、お掛けください。今日はどうされましたか。 = Mời ngồi. Hôm nay cậu bị sao?
+? Nói: từ hôm qua đau họng và sốt
++ 昨日から喉が痛くて、熱があるんです。 = Từ hôm qua cháu đau họng và bị sốt ạ.
+- 昨日から喉が渇いて、夢があるんです。 = Từ hôm qua cháu khát nước và có ước mơ ạ. = 喉が渇く là khát, 夢 là ước mơ
+- 昨日から心が痛くて、恋をしたんです。 = Từ hôm qua cháu đau lòng, cháu yêu rồi ạ. = Bác sĩ nội khoa không chữa được cái đó
+八度五分か。口を大きく開けて。…赤いですね。 = Ba mươi tám độ rưỡi à. Há to miệng nào. …Đỏ thật.
+! 八度五分 là bao nhiêu độ? = 38,5 độ = 8,5 độ = 35,8 độ
+息を吸って…止めて…はい、吐いて。 = Hít vào… nín thở… rồi, thở ra.
+ただの風邪でしょう。三日分の薬を出しておきます。水分をしっかり取って、ゆっくり休むこと。 = Chắc là cảm thường thôi. Tôi kê thuốc ba ngày. Uống nhiều nước và nghỉ ngơi cho kỹ.
+? Hỏi: có được đi tắm không?
++ お風呂に入ってもいいですか。 = Cháu tắm được không ạ?
+- お風呂に帰ってもいいですか。 = Cháu về bồn tắm được không ạ? = 帰る là về nhà
+- お風呂を食べてもいいですか。 = Cháu ăn bồn tắm được không ạ? = 食べる là ăn
+今夜はやめて、明日からにしなさい。お大事に。 = Tối nay thì thôi, từ mai hãy tắm. Giữ sức khỏe nhé.
+t 喉 のど cổ họng
+t 水分 すいぶん nước (cho cơ thể)
+t お大事に おだいじに chúc mau khỏe
+# noi aoki Đem đơn thuốc sang nhà thuốc gặp dược sĩ Aoki
+処方せんをお預かりします。お薬手帳はお持ちですか。 = Cho tôi xin đơn thuốc. Anh có mang sổ thuốc không ạ?
+? Nói: tôi chưa có
++ まだ持っていないので、作ってください。 = Tôi chưa có nên làm giúp tôi ạ.
+- もう持っていたので、捨ててください。 = Tôi có rồi nên vứt giúp tôi ạ. = 捨てる là vứt đi
+- まだ読んでいないので、貸してください。 = Tôi chưa đọc nên cho tôi mượn ạ. = 貸す là cho mượn
+こちらは一日三回、食後に。こちらは熱が高い時だけ飲んでください。 = Loại này ngày ba lần, sau khi ăn. Loại này chỉ uống khi sốt cao ạ.
+g kusuri
+! Thuốc hạ sốt uống khi nào? = Chỉ khi sốt cao = Ngày ba lần = Trước khi ngủ mỗi tối
+六時間は間を空けてくださいね。 = Nhớ cách nhau ít nhất sáu tiếng nhé.
+t 処方せん しょほうせん đơn thuốc
+t 食後 しょくご sau bữa ăn
+t 間を空ける あいだをあける để cách ra
+# ngu Uống thuốc rồi về phòng trọ ngủ một giấc
+
+@c3_3 17 Gói hàng của mẹ | yen 600 quen 20 tim takahashi
+> 元気になった？よかった！ポストに不在票が入ってたって、田中さんが言ってたよ。 = Khỏe chưa? May quá! Bà Tanaka bảo trong hộp thư có giấy báo vắng nhà đó.
+# toi tro Về nhà trọ xem hộp thư
+v Trong hộp thư có một tờ giấy nhỏ của người giao hàng.
+g fuzai
+! Tờ giấy báo gì? = Có hàng tới lúc bạn vắng nhà = Bạn phải nộp phạt = Bạn trúng thưởng
+v Người gửi: mẹ. Phải hẹn giao lại hoặc tới bưu điện lấy.
+t 不在票 ふざいひょう giấy báo vắng nhà
+t 再配達 さいはいたつ giao lại lần nữa
+# noi takahashi Tới bưu điện gặp anh Takahashi lấy gói hàng
+やあ！昨日行ったけど、いなかったね。病院だった？ = Chào! Hôm qua anh tới mà em không có nhà. Đi bệnh viện hả?
+? Đưa giấy và xin nhận hàng
++ 不在票を持ってきました。荷物を受け取りたいです。 = Em mang giấy báo tới rồi. Em muốn nhận gói hàng ạ.
+- 不在票を食べてきました。荷物を投げたいです。 = Em ăn giấy báo rồi mới tới. Em muốn ném gói hàng ạ. = 投げる là ném
+- 不在票を書いてきました。荷物を忘れたいです。 = Em viết giấy báo rồi mới tới. Em muốn quên gói hàng ạ. = 忘れる là quên
+はいよ。身分証明書を見せて、ここにサインか、はんこ。 = Có ngay. Cho anh xem giấy tờ tùy thân, rồi ký hoặc đóng dấu vào đây.
+? Lấy con dấu ra
++ では、はんこを押します。 = Vậy em đóng dấu ạ.
+- では、はんこを引きます。 = Vậy em kéo con dấu ạ. = 引く là kéo, đóng dấu là 押す
+- では、はんこを回します。 = Vậy em xoay con dấu ạ. = 回す là xoay
+重いね！中身は何だろう。 = Nặng ghê! Bên trong là gì nhỉ.
+v Cà phê phin, mì gói, một hũ ruốc của mẹ, và một tờ giấy: "Ăn uống cho đàng hoàng nghe con."
+* 母の味です。一つどうぞ。 = Vị của mẹ em đó. Mời anh một cái. >> いいの？うれしいなあ。お母さんによろしく！ = Được hả? Vui quá. Cho anh gửi lời hỏi thăm mẹ em! ~cuoi
+* ちょっと泣きそうです。 = Em hơi muốn khóc. >> 分かるよ。電話してあげな。きっと喜ぶ。 = Anh hiểu. Gọi điện cho mẹ đi. Chắc chắn mẹ vui lắm.
+t 身分証明書 みぶんしょうめいしょ giấy tờ tùy thân
+t 中身 なかみ thứ bên trong
+
+@c3_4 18 Bibek và vị khách nổi giận | yen 1500 quen 25 tim bibek
+> クラスのビベックさん、シンマチのコンビニで困ってるみたい。電話がきたの。 = Bibek cùng lớp hình như đang gặp chuyện ở cửa hàng tiện lợi Shinmachi. Bạn ấy gọi cho mình.
+> 近くにいたら助けてあげて！ = Nếu ở gần thì giúp bạn ấy với!
+# noi bibek Tới cửa hàng tiện lợi ở Shinmachi gặp Bibek
+%tさん！よかった。さっきお客さんに「けっこうです」と言われて、袋を渡したら怒られた。 = %v! May quá. Lúc nãy khách nói "kekko desu", mình đưa túi thì bị mắng. ~buon
+? Giải thích: けっこうです ở đây là không cần
++ 「けっこうです」は、ここでは「いりません」の意味だよ。 = "Kekko desu" ở đây nghĩa là "không cần" đó.
+- 「けっこうです」は、ここでは「結婚です」の意味だよ。 = "Kekko desu" ở đây nghĩa là "kết hôn" đó. = 結婚 là kết hôn, nghe gần giống thôi
+- 「けっこうです」は、ここでは「もっとください」の意味だよ。 = "Kekko desu" ở đây nghĩa là "cho thêm nữa" đó. = Ngược lại rồi
+えっ！「いいです」も「けっこうです」も、両方の意味がある？日本語、ずるい！ = Hả! Cả "ii desu" lẫn "kekko desu" đều có hai nghĩa? Tiếng Nhật ăn gian quá! ~ngac
+! Khách xua tay và nói 袋はいいです thì làm gì? = Không đưa túi = Đưa một cái túi = Khen cái túi đẹp
+あ、また来た…。一緒にいて！ = A, người đó lại tới… Đứng cạnh mình nhé!
+? Chỉ Bibek câu xin lỗi khách
++ 先ほどは失礼いたしました。袋はご利用になりますか。 = Lúc nãy tôi thất lễ quá. Quý khách có dùng túi không ạ?
+- 先ほどは楽しかったです。袋はお好きですか。 = Lúc nãy vui ghê. Quý khách có thích túi không ạ? = Khách đang giận mà nói vậy thì gay
+- 先ほどは誰ですか。袋は私のです。 = Lúc nãy là ai vậy? Túi là của tôi. = Nghe như cãi nhau
+v Người khách ngạc nhiên, rồi gật đầu: "Không, tôi mới phải xin lỗi. Lúc nãy tôi cũng nóng quá."
+助かった！フンさんは命の恩人だ。今度カレーをごちそうするよ。 = Cứu được mình rồi! Hùng là ân nhân cứu mạng. Bữa nào mình đãi cà ri nhé. ~cuoi
+t けっこうです けっこうです thôi khỏi, không cần
+t 先ほど さきほど lúc nãy (lịch sự)
+t 恩人 おんじん ân nhân
+
+@c3_5 19 Tiệm sách của chú mèo | yen 600 quen 25 tim furu
+> 写真のこと、古本屋の古川さんに聞いてみた？商店街の、猫がいるお店。 = Chuyện tấm ảnh, bạn hỏi chú Furukawa tiệm sách cũ chưa? Tiệm có con mèo trong phố có mái ấy.
+# noi furu Tới tiệm sách cũ Neko no te gặp chú Furukawa
+いらっしゃい。猫は起こさないでくださいね。 = Chào cháu. Đừng đánh thức con mèo nhé.
+? Nói: cháu đang tìm sách về phố này ngày xưa
++ この町の昔のことが載っている本を探しています。 = Cháu đang tìm cuốn sách có viết về phố này ngày xưa ạ.
+- この町の昔の猫が載っている皿を探しています。 = Cháu đang tìm cái đĩa có con mèo ngày xưa của phố này ạ. = 皿 là cái đĩa
+- この町の未来が見える本を探しています。 = Cháu đang tìm cuốn sách nhìn thấy tương lai của phố này ạ. = 未来 là tương lai, bạn cần chuyện ngày xưa
+昔のこと、ね。それなら、この『日向町写真集』。昭和五十年の本です。 = Chuyện ngày xưa à. Vậy thì cuốn này, "Tập ảnh phố Hinata". Sách năm Showa năm mươi.
+v Bạn lật từng trang. Cổng đền cột nhỏ, bậc đá, một mái nhà gỗ phía sau…
+あっ、これじゃないですか。細い鳥居。後ろに旅館の看板が見えますよ。 = A, có phải cái này không? Cổng đền cột nhỏ. Phía sau thấy cả biển nhà trọ.
+! Phía sau cổng đền là gì? = Biển của một nhà trọ = Một ngôi trường = Một chiếc tàu
+看板の字は…「湯けむり」。東の田んぼのほうにある温泉旅館ですね。今もやっていますよ。 = Chữ trên biển là… "Yukemuri". Nhà trọ suối nóng ở phía ruộng lúa đằng đông. Bây giờ vẫn còn mở đấy.
+? Hỏi giá cuốn sách
++ この本、おいくらですか。 = Cuốn này bao nhiêu tiền ạ?
+- この本、おいくつですか。 = Cuốn này bao nhiêu tuổi ạ? = おいくつ hỏi tuổi, おいくら hỏi giá
+- この本、どなたですか。 = Cuốn này là vị nào ạ? = どなた là ai
+売り物じゃないんです。でも、貸してあげます。返す時に、続きを聞かせてください。 = Sách này không bán. Nhưng chú cho mượn. Khi trả thì kể chú nghe chuyện sau đó nhé. ~cuoi
+v Nhà trọ suối nóng Yukemuri. Tên đó đi vào trang thứ hai của cuốn sổ tay.
+t 載る のる được đăng, được in
+t 旅館 りょかん nhà trọ kiểu Nhật
+t 売り物 うりもの đồ để bán

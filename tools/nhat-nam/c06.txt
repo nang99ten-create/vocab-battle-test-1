@@ -1,0 +1,140 @@
+@c6_1 36 Tháng 9: Khi mặt đất rung | yen 600 quen 25 tim suzuki
+> 九月一日は防災の日。町内会で避難訓練があるよ。 = Ngày 1 tháng 9 là ngày phòng chống thiên tai. Tổ dân phố có buổi tập sơ tán đó.
+> 地震、ベトナムではあまりないでしょ？ちゃんと覚えておいてね。 = Ở Việt Nam ít động đất phải không? Nhớ học cho kỹ nhé.
+# noi umeda Tới chỗ bà Umeda điểm danh cho buổi tập
+来ましたね。感心、感心。まず問題。家で揺れたら、最初に何をする？ = Cháu tới rồi. Ngoan lắm. Trước hết đố cháu. Đang ở nhà mà rung thì làm gì đầu tiên?
+? Trả lời: chui xuống bàn che đầu
++ 机の下に入って、頭を守ります。 = Cháu chui xuống gầm bàn và che đầu ạ.
+- 机の上に立って、写真を撮ります。 = Cháu đứng lên bàn và chụp ảnh ạ. = Nguy hiểm lắm
+- エレベーターに乗って、外へ出ます。 = Cháu đi thang máy ra ngoài ạ. = Động đất thì tuyệt đối không dùng thang máy
+正解。揺れが収まったら、火を消して、ドアを開けて、逃げ道を作る。 = Đúng. Hết rung thì tắt lửa, mở cửa ra để có lối thoát.
+! Hết rung thì làm gì? = Tắt lửa và mở cửa = Đi tắm = Khóa cửa lại
+t 揺れ ゆれ rung lắc
+t 避難訓練 ひなんくんれん tập sơ tán
+t 逃げ道 にげみち lối thoát
+# noi suzuki Tới bốt cảnh sát tập gọi điện khẩn cấp với anh Suzuki
+では、電話の練習です。火事と救急は119番、警察は110番です。 = Nào, tập gọi điện. Cháy và cấp cứu gọi 119, cảnh sát gọi 110.
+! Thấy cháy thì gọi số nào? = 119 = 110 = 911
+tongdai: はい、119番です。火事ですか、救急ですか。 = Vâng, 119 đây. Cháy hay cấp cứu ạ?
+? Trả lời: cấp cứu
++ 救急です。人が倒れています。 = Cấp cứu ạ. Có người ngã gục.
+- 休憩です。人が座っています。 = Nghỉ giải lao ạ. Có người đang ngồi. = 休憩 là nghỉ giải lao, nghe gần giống 救急 nên phải nói rõ
+- 給料です。人が並んでいます。 = Tiền lương ạ. Mọi người đang xếp hàng. = 給料 là tiền lương
+tongdai: 場所はどこですか。近くに目印はありますか。 = Ở đâu ạ? Gần đó có gì dễ nhận ra không?
+? Nói vị trí
++ シンマチ二丁目、市役所の向かいです。 = Ở khu 2 Shinmachi, đối diện tòa thị chính ạ.
+- 日本の、道の上です。 = Ở Nhật, trên đường ạ. = Rộng quá, xe cấp cứu không tìm ra
+- 私の心の中です。 = Ở trong tim tôi ạ. = Không phải lúc làm thơ
+完璧です。慌てず、場所をはっきり。それが一番大事です。 = Hoàn hảo. Đừng cuống, nói rõ chỗ. Đó là điều quan trọng nhất. ~cuoi
+t 救急 きゅうきゅう cấp cứu
+t 目印 めじるし dấu dễ nhận ra
+t 慌てる あわてる cuống lên
+
+@c6_2 37 Mùa gặt ở ruộng ông Ishikawa | yen 3000 quen 30 tim ishikawa
+> 東の田んぼ、金色になってるよ！石川さんが稲刈りの手伝いを探してるって。 = Ruộng phía đông vàng rực rồi! Ông Ishikawa đang tìm người giúp gặt lúa đó.
+# noi ishikawa Tới ruộng lúa phía đông gặp ông Ishikawa
+よう来た。鎌を使ったことはあるかね。 = Tới rồi à. Cháu dùng liềm bao giờ chưa?
+* 祖父の家でやったことがあります。 = Cháu làm ở nhà ông nội rồi ạ. >> ほう！ベトナムも米の国だもんなあ。 = Ồ! Việt Nam cũng là xứ lúa gạo mà nhỉ. ~cuoi
+* 初めてです。教えてください。 = Lần đầu ạ. Ông chỉ cháu với. >> 正直でいい。ゆっくりやろう。 = Thật thà, tốt. Cứ từ từ mà làm.
+稲の根元を握って、手前に引く。力はいらん。 = Nắm gốc lúa, kéo về phía mình. Không cần sức đâu.
+! Cách gặt đúng là gì? = Nắm gốc, kéo về phía mình = Nắm ngọn, đẩy ra xa = Nhổ cả rễ lên
+v Lưng mỏi nhừ, tay rát, nhưng mùi rơm thơm giống hệt quê nhà.
+? Nói với ông: đau lưng mà vui
++ 腰が痛いけど、楽しいです！ = Đau lưng nhưng mà vui ạ!
+- 腰が楽しいけど、痛いです！ = Cái lưng vui nhưng mà đau ạ! = Đảo từ rồi, cái lưng không biết vui
+- 腰が高いけど、安いです！ = Lưng cao nhưng mà rẻ ạ! = 腰が高い là kiêu, 安い là rẻ
+はっはっは！腰を伸ばして、休憩だ。ほれ、新米のおにぎり。 = Ha ha ha! Duỗi lưng ra nghỉ đi. Đây, cơm nắm gạo mới. ~cuoi
+田んぼの向こうの旅館なあ、昔は娘が二人おってな。上の子は歌がうまかった。異国の歌をよく歌っとった。 = Cái nhà trọ bên kia ruộng ấy, ngày xưa có hai cô con gái. Cô chị hát hay lắm. Hay hát bài hát xứ lạ.
+? Hỏi: bài hát xứ lạ?
++ 異国の歌、ですか。どんな歌でしたか。 = Bài hát xứ lạ ạ? Bài thế nào ạ?
+- 天国の歌、ですか。誰が死にましたか。 = Bài hát thiên đường ạ? Ai chết ạ? = 天国 là thiên đường, xứ lạ là 異国
+- 王国の歌、ですか。王様はどこですか。 = Bài hát vương quốc ạ? Vua đâu ạ? = 王国 là vương quốc
+子守唄みたいな、優しい歌よ。町の男に嫁いでからは、とんと聞かんなあ。 = Như bài hát ru, dịu dàng lắm. Từ ngày cô ấy lấy chồng ngoài phố thì chẳng nghe nữa.
+v Chiyo lấy chồng ngoài phố. Vậy bà ấy từng sống, hoặc vẫn đang sống, ở ngay đây. Bạn ghi lại vào sổ tay.
+t 稲刈り いねかり gặt lúa
+t 新米 しんまい gạo mới, cũng là người mới vào nghề
+t 子守唄 こもりうた hát ru
+t 嫁ぐ とつぐ đi lấy chồng
+
+@c6_3 38 Ngày kính lão | yen 600 quen 25 tim watanabe
+> 今日は敬老の日。渡辺さん、一人でお祝いかな？ = Hôm nay là ngày kính lão. Ông Watanabe chắc ăn mừng một mình nhỉ?
+> つきのさんの和菓子、好きだって言ってたよ。 = Ông từng nói thích bánh ở tiệm Tsukino đó.
+# noi kiku Tới tiệm bánh Tsukino hỏi bà Kiku nên mua gì
+いらっしゃいませ。どなたかへの贈り物ですか。 = Chào cháu. Mua tặng ai à?
+? Nói: cháu tặng một người thầy đã về hưu
++ 退職した先生に差し上げたいんです。 = Cháu muốn biếu một thầy giáo đã về hưu ạ.
+- 退職した先生にくれたいんです。 = Cháu muốn thầy giáo đã về hưu cho ạ. = くれる là người ta cho mình, biếu người trên là 差し上げる
+- 退屈した先生に食べられたいんです。 = Cháu muốn bị thầy giáo đang chán ăn thịt ạ. = 退屈 là chán, 退職 mới là về hưu
+それなら、お饅頭とお団子がいいわ。やわらかいし、日持ちもするし。 = Vậy thì bánh manju với dango. Mềm, lại để được lâu.
+! 日持ちする nghĩa là gì? = Để được lâu = Phải ăn dưới nắng = Bán theo ngày
+包み方も大事。お祝いは、こう包むのよ。 = Cách gói cũng quan trọng. Quà mừng thì gói thế này.
+t 贈り物 おくりもの quà tặng
+t 差し上げる さしあげる biếu (khiêm nhường)
+t 退職 たいしょく nghỉ hưu, thôi việc
+# mua manju,dango wagashi Mua 饅頭 và お団子 ở tiệm bánh Tsukino
+# dua watanabe manju,dango Đem bánh tới cho ông Watanabe bên hồ
+? Chúc ông
++ 先生、いつまでもお元気でいてください。 = Thưa thầy, mong thầy mãi mạnh khỏe ạ.
+- 先生、いつまでも起きていてください。 = Thưa thầy, mong thầy thức mãi ạ. = 起きている là thức, ông phải ngủ chứ
+- 先生、いつまでここにいるんですか。 = Thưa thầy, thầy ở đây tới bao giờ ạ? = Nghe như đuổi ông đi
+…先生と呼ばれたのは、何年ぶりかな。 = …Bao nhiêu năm rồi mới lại có người gọi là thầy. ~buon
+私はね、ベトナムの学生も一人教えたことがあるんだよ。まじめで、よく笑う子だった。 = Ông ấy, từng dạy một cô học trò người Việt đấy. Chăm chỉ, hay cười.
+? Hỏi: có phải bà cháu không?
++ もしかして、それは私の祖母でしょうか。 = Có khi nào đó là bà cháu không ạ?
+- もしかして、それは私の宿題でしょうか。 = Có khi nào đó là bài tập của cháu không ạ? = 宿題 là bài tập
+- もしかして、それは私の昼食でしょうか。 = Có khi nào đó là bữa trưa của cháu không ạ? = 昼食 là bữa trưa
+名前は…ホアさん。花という意味だと教えてくれた。…そうか、君のおばあさんか！ = Tên là… Hoa. Cô ấy bảo nghĩa là bông hoa. …Vậy à, là bà của cháu! ~cuoi
+v Bà ngoại bạn tên là Hoa. Ông Watanabe lau kính rất lâu.
+t もしかして もしかして có khi nào, biết đâu
+t 何年ぶり なんねんぶり sau bao nhiêu năm
+
+@c6_4 39 Tiếng ồn lúc nửa đêm | yen 500 quen 25 tim mari
+> 田中さんから聞いたよ。昨日の夜、ビベックさんと部屋で歌ってたでしょ…。 = Mình nghe bà Tanaka nói rồi. Đêm qua bạn với Bibek hát trong phòng đúng không…
+> 近所のまりさん、赤ちゃんが起きちゃったって。謝りに行こう。 = Chị Mari gần đó bảo em bé bị thức giấc. Đi xin lỗi đi.
+# noi tanaka Hỏi bà Tanaka cách xin lỗi hàng xóm
+謝りに行くなら、手ぶらはだめよ。小さいお菓子でいいの。 = Đi xin lỗi thì đừng đi tay không. Bánh kẹo nhỏ là được.
+! 手ぶら nghĩa là gì? = Tay không, không mang gì = Tay bẩn = Đi một mình
+言い訳はしないこと。まず謝って、それから、これからどうするか言うの。 = Đừng thanh minh. Trước hết xin lỗi, rồi nói từ giờ sẽ thế nào.
+! Nên nói theo thứ tự nào? = Xin lỗi, rồi nói từ giờ sẽ làm gì = Giải thích lý do, rồi về = Tặng quà, rồi hỏi giá
+t 手ぶら てぶら tay không
+t 言い訳 いいわけ lời thanh minh
+# mua keki banh Mua ケーキ ở tiệm bánh làm quà xin lỗi
+# dua mari keki Tới trước nhà trẻ gặp chị Mari xin lỗi
+あ、田中さんのところの…。 = A, cậu ở nhà bà Tanaka…
+? Xin lỗi chuyện đêm qua
++ 昨夜はうるさくして、本当に申し訳ありませんでした。 = Đêm qua em làm ồn, em thành thật xin lỗi chị ạ.
+- 昨夜はうるさかったですね。眠れましたか。 = Đêm qua ồn quá chị nhỉ. Chị ngủ được không? = Người làm ồn là mình mà
+- 昨夜はうるさい赤ちゃんでしたね。 = Đêm qua em bé ồn quá chị nhỉ. = Chị ấy giận thật đấy
+? Hứa từ giờ thế nào
++ これからは、夜九時を過ぎたら静かにします。 = Từ giờ quá chín giờ tối là em giữ yên lặng ạ.
+- これからは、夜九時を過ぎたら始めます。 = Từ giờ quá chín giờ tối là em bắt đầu ạ. = Bắt đầu gì cơ, chị ấy sợ đó
+- これからは、赤ちゃんを静かにさせてください。 = Từ giờ chị làm em bé im đi ạ. = Hỏng hết rồi
+わざわざありがとう。実はね、いい歌だなって思って聞いてたの。昼間にまた歌って。 = Cảm ơn em đã tới tận nơi. Thật ra chị nghe thấy bài hay ghê. Ban ngày lại hát nhé. ~cuoi
+この子もね、その歌でまた寝たのよ。 = Đứa nhỏ này cũng nhờ bài đó mà ngủ lại đấy.
+t わざわざ わざわざ cất công
+t 昼間 ひるま ban ngày
+
+@c6_5 40 Chiếc xe đạp biến mất | yen 800 quen 25 tim suzuki
+> えっ、自転車がない？駅前に止めた？…それ、撤去されたかも。 = Hả, mất xe đạp? Bạn để trước ga hả? …Có khi bị kéo đi rồi.
+> 交番で聞いてみて！ = Ra bốt cảnh sát hỏi đi!
+# noi suzuki Tới bốt cảnh sát hỏi anh Suzuki
+どうしました？顔が真っ青ですよ。 = Sao vậy? Mặt em tái mét kìa.
+? Kể: xe để trước ga biến mất
++ 駅前に止めた自転車が、なくなったんです。 = Xe đạp em để trước ga bị mất rồi ạ.
+- 駅前に止めた電車が、なくなったんです。 = Đoàn tàu em để trước ga bị mất rồi ạ. = 電車 là tàu điện, ai mà để tàu trước ga
+- 駅前で食べた自転車が、おいしかったんです。 = Xe đạp em ăn trước ga ngon lắm ạ. = Nghe là biết sai rồi
+防犯登録はしてありますか。番号は？ = Em có đăng ký chống trộm chưa? Số bao nhiêu?
+v Trên khung xe có dán tem màu cam. May mà bạn đã chụp lại.
+g jitensha
+! Xe bị làm sao? = Bị kéo về bãi vì để chỗ cấm = Bị trộm = Bị hỏng
+盗まれたんじゃなくて、撤去ですね。点字ブロックの上は絶対にだめ。目の見えない方の道ですから。 = Không phải bị trộm mà là bị kéo đi. Tuyệt đối không để trên hàng gạch vàng nổi. Đó là đường của người khiếm thị.
+! Hàng gạch vàng nổi để làm gì? = Dẫn đường cho người khiếm thị = Trang trí = Chỗ để xe đạp
+? Hứa sẽ để xe đúng chỗ
++ これからは必ず駐輪場に止めます。 = Từ giờ em nhất định để ở bãi xe đạp ạ.
+- これからは必ず駐車場で寝ます。 = Từ giờ em nhất định ngủ ở bãi đỗ xe ạ. = 寝る là ngủ
+- これからはたぶん駐輪場に止めます。 = Từ giờ chắc em để ở bãi xe đạp ạ. = たぶん là có lẽ, hứa kiểu đó không chắc chắn
+お願いします。保管料は二千円ですが、町内の清掃に参加すれば半額ですよ。 = Nhờ em nhé. Phí giữ xe hai nghìn yên, nhưng tham gia dọn vệ sinh khu phố thì giảm nửa.
+lam yen -1000
+t 撤去 てっきょ dỡ bỏ, kéo đi
+t 防犯登録 ぼうはんとうろく đăng ký chống trộm
+t 駐輪場 ちゅうりんじょう bãi để xe đạp

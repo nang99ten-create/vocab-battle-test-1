@@ -2,9 +2,8 @@
  * ja(câu): thêm cách đọc {chữ|かな}. buoc(các dòng, tên): đổi các dòng thành bước hội thoại. Kiểu dòng xem ở sinh.cjs. */
 const path = require('path'), k = require('kuromoji');
 const HIRA = s => (s || '').replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96)), KAN = /[一-龠々〆]/;
-const SUA = require('./sua.cjs').sort((a, b) => b[0].length - a[0].length), RS = new RegExp('(\\{[^{}]+\\}|' + SUA.map(s => s[0]).join('|') + ')'), MS = new Map(SUA);
-module.exports = lam => k.builder({ dicPath: path.join(require.resolve('kuromoji'), '../../dict') }).build((e, t) => {
-  if (e) throw e; const LOI = [], CAP = new Map();
+module.exports = (lam, them = []) => k.builder({ dicPath: path.join(require.resolve('kuromoji'), '../../dict') }).build((e, t) => {
+  if (e) throw e; const LOI = [], CAP = new Map(), SUA = [...require('./sua.cjs'), ...require('./sua.cjs').doi(them)].sort((a, b) => b[0].length - a[0].length), RS = new RegExp('(\\{[^{}]+\\}|' + SUA.map(s => s[0]).join('|') + ')'), MS = new Map(SUA);
   /* thêm cách đọc cho từng chữ Hán, chừa lại phần đuôi viết bằng kana */
   const doc = (s, r) => { const P = s.split(/([一-龠々〆]+)/).filter(Boolean), R = new RegExp('^' + P.map(p => (KAN.test(p) ? '(.+?)' : HIRA(p))).join('') + '$'), m = R.exec(HIRA(r)); if (!m) { LOI.push('không chia được cách đọc: ' + s + ' / ' + r); return s; } let i = 1; return P.map(p => { if (!KAN.test(p)) return p; const y = m[i++], c = p + ' ' + y; if (!CAP.has(c)) CAP.set(c, []); CAP.get(c).push(s); return `{${p}|${y}}`; }).join(''); };
   const ja = s => s.split(RS).map(p => { if (!p) return ''; if (p[0] === '{') return p; if (MS.has(p)) return MS.get(p); return p.split(/(%[tv])/).map(q => (/^%/.test(q) ? q : t.tokenize(q).map(w => (KAN.test(w.surface_form) ? (w.reading ? doc(w.surface_form, w.reading) : (LOI.push('không biết đọc: ' + w.surface_form + ' trong ' + q), w.surface_form)) : w.surface_form)).join(''))).join(''); }).join('');

@@ -1,0 +1,118 @@
+@c11_1 71 Tháng 2: Lá thư từ công ty | yen 500 quen 30 tim tanaka
+> 郵便、来てたよ！日向商事から！早く開けて！ = Có thư tới đó! Từ công ty Hinata! Mở mau lên!
+# toi tro Về nhà trọ mở lá thư của công ty
+g saiyo
+! Lá thư báo gì? = Được nhận vào làm = Bị từ chối = Phải phỏng vấn lại
+v Bạn đọc lại ba lần cho chắc. 採用. Được nhận rồi!
+t 採用 さいよう tuyển dụng, nhận vào làm
+# noi tanaka Khoe với bà Tanaka
+まあ！まあまあ！今夜はお赤飯ね！ = Ôi! Ôi trời ơi! Tối nay phải nấu xôi đậu đỏ! ~cuoi
+! 赤飯 thường nấu khi nào? = Khi có chuyện vui = Khi bị ốm = Khi có người mất
+? Nhờ bà làm người liên lạc khẩn cấp
++ 緊急連絡先を、田中さんにお願いしてもいいですか。 = Cháu nhờ bác làm người liên lạc khẩn cấp được không ạ?
+- 緊急連絡先を、田中さんに売ってもいいですか。 = Cháu bán người liên lạc khẩn cấp cho bác được không ạ? = 売る là bán
+- 緊急連絡先は、田中さんの冷蔵庫でいいですか。 = Người liên lạc khẩn cấp là tủ lạnh của bác được không ạ? = 冷蔵庫 là tủ lạnh
+もちろんよ。あなたはもう、うちの孫みたいなものだもの。 = Tất nhiên rồi. Cháu giờ như cháu ruột của bác mà. ~cuoi
+t 赤飯 せきはん xôi đậu đỏ
+t 緊急 きんきゅう khẩn cấp
+t 孫 まご cháu (của ông bà)
+
+@c11_2 72 Ngày đi làm đầu tiên | yen 2000 quen 35 tim nishi
+> 今日から研修だね！名刺の渡し方、覚えてる？両手だよ、両手！ = Hôm nay bắt đầu thực tập rồi! Nhớ cách đưa danh thiếp chưa? Hai tay đó, hai tay!
+# noi nishi Tới công ty gặp anh Nishikawa
+おはようございます！今日からよろしく。まず、契約書にサインね。 = Chào buổi sáng! Từ hôm nay giúp đỡ nhau nhé. Trước hết ký hợp đồng.
+g koyou
+! Thử việc trong bao lâu? = Ba tháng = Một năm = Không có thử việc
+? Chào cả phòng
++ 本日からお世話になります、%tです。ご指導のほど、よろしくお願いいたします。 = Từ hôm nay xin nhờ mọi người, tôi là %v. Mong được mọi người chỉ bảo ạ.
+- 本日からお世話します、%tです。皆さん、頑張ってください。 = Từ hôm nay tôi sẽ chăm sóc mọi người, tôi là %v. Mọi người cố lên. = Người mới mà nói như sếp
+- 本日でお世話になりました、%tです。さようなら。 = Tới hôm nay cảm ơn mọi người, tôi là %v. Tạm biệt. = Đây là lời chào nghỉ việc
+次は名刺交換。相手より少し低く出すのがコツ。 = Tiếp theo là trao danh thiếp. Bí quyết là đưa thấp hơn đối phương một chút.
+? Nhận danh thiếp của khách, nói gì?
++ 頂戴いたします。 = Tôi xin nhận ạ.
+- もらってあげます。 = Tôi nhận giùm cho. = Nghe như ban ơn
+- 要りません。 = Tôi không cần. = Khách bỏ về mất
+席に着いても、すぐしまわないで机の上に置いておく。覚えといて。 = Ngồi xuống rồi cũng đừng cất ngay, để trên bàn. Nhớ nhé.
+! Danh thiếp vừa nhận thì để đâu? = Trên bàn trước mặt = Nhét túi quần sau = Trả lại khách
+t 名刺 めいし danh thiếp
+t 研修 けんしゅう đào tạo, thực tập
+t 頂戴する ちょうだいする xin nhận (khiêm nhường)
+# viec kaisha Làm một ca ở công ty (nói với anh Nishikawa)
+
+@c11_3 73 Lỗi đầu tiên | yen 1000 quen 30 tim yamamoto
+> 声が暗いね…。会社で何かあった？ = Giọng bạn buồn thế… Ở công ty có chuyện gì hả?
+> 失敗は早く報告！「ほうれんそう」だよ。 = Làm sai thì báo sớm! "Hourensou" đó.
+# noi nishi Hỏi anh Nishikawa phải làm sao
+見積書の数字、一桁間違えて送っちゃったか…。あるある。おれも一年目にやった。 = Gửi báo giá mà sai một chữ số à… Chuyện thường. Năm đầu anh cũng dính.
+g mitsumori
+! Trong báo giá, sai ở đâu? = 12.000 bị ghi thành 120.000 = Tên công ty = Ngày tháng
+「ほうれんそう」って知ってる？報告、連絡、相談。悪いことほど早く。 = Biết "hourensou" không? Báo cáo, liên lạc, bàn bạc. Chuyện xấu thì càng phải nhanh.
+! ほうれんそう ở công ty là gì? = Báo cáo, liên lạc, bàn bạc = Rau chân vịt = Ăn trưa, nghỉ, về nhà
+t 見積書 みつもりしょ bảng báo giá
+t 報告 ほうこく báo cáo
+t 桁 けた chữ số (hàng)
+# noi yamamoto Tới bàn trưởng phòng Yamamoto báo lỗi
+どうしました。 = Có chuyện gì?
+? Báo cáo thẳng, kết luận trước
++ 申し訳ございません。見積書の金額を間違えて送ってしまいました。 = Tôi xin lỗi ạ. Tôi đã gửi nhầm số tiền trong bảng báo giá.
+- えっと、今日はいい天気ですね。昨日も…。 = À, hôm nay trời đẹp nhỉ. Hôm qua cũng… = Vòng vo làm sếp sốt ruột
+- 見積書が勝手に間違えました。 = Bảng báo giá tự nó sai. = Đừng đổ cho tờ giấy
+? Nói cách xử lý
++ 先方にはすぐお詫びの電話をして、正しいものを送り直します。 = Tôi sẽ gọi xin lỗi bên kia ngay và gửi lại bản đúng.
+- 先方が気づくまで、黙っておきます。 = Tôi sẽ im lặng tới khi bên kia nhận ra. = Đây là điều tệ nhất
+- 先方に間違いを直してもらいます。 = Tôi sẽ nhờ bên kia sửa lỗi giùm. = Lỗi của mình mà
+…よろしい。報告が早かった。それが一番大事です。電話の時は、私も隣にいます。 = …Được. Cậu báo sớm. Đó là điều quan trọng nhất. Lúc gọi điện, tôi sẽ ở bên cạnh.
+v Bạn đã nghĩ sẽ bị mắng. Nhưng trưởng phòng kéo ghế lại, ngồi xuống cạnh bạn.
+t 先方 せんぽう phía bên kia, đối tác
+t お詫び おわび lời xin lỗi
+t 送り直す おくりなおす gửi lại
+
+@c11_4 74 Đậu trừ quỷ và sô cô la | yen 500 quen 25 tim tanaka
+> 二月は節分とバレンタイン！鬼は外、福は内！ = Tháng hai có Setsubun với Valentine! Quỷ ra ngoài, phúc vào nhà!
+# noi tanaka Ném đậu trừ quỷ cùng bà Tanaka
+さあ、豆まきよ。鬼の役は…トゥアンさん！ = Nào, ném đậu thôi. Vai quỷ là… Tuấn! ~cuoi
+tuan: えっ、ぼくですか？！ = Hả, em á?! ~ngac
+? Vừa ném vừa hô
++ 鬼は外！福は内！ = Quỷ ra ngoài! Phúc vào nhà!
+- 鬼は内！福は外！ = Quỷ vào nhà! Phúc ra ngoài! = Ngược rồi, nhà gặp nạn mất
+- 豆は外！箸は内！ = Đậu ra ngoài! Đũa vào nhà! = 箸 là đũa
+終わったら、年の数だけ豆を食べるの。私は…七十五個も！ = Xong thì ăn số đậu bằng số tuổi. Bác thì… tận bảy mươi lăm hạt!
+! Phải ăn bao nhiêu hạt đậu? = Bằng số tuổi của mình = Đúng mười hạt = Càng nhiều càng tốt
+t 節分 せつぶん ngày tiễn mùa đông
+t 福 ふく phúc
+t 鬼 おに quỷ
+# mua choko supa Mua チョコレート ở siêu thị để cảm ơn mọi người
+# dua umeda choko Tặng sô cô la cho bà Umeda
+え？私に？…バレンタインは女の人があげるものですよ。 = Hả? Cho bác? …Valentine ở đây là phụ nữ tặng cơ mà. ~ngac
+? Giải thích lý do tặng
++ ベトナムでは、お世話になった人にあげてもいいんです。 = Ở Việt Nam thì tặng người mình mang ơn cũng được ạ.
+- ベトナムでは、怖い人にあげるんです。 = Ở Việt Nam thì tặng người đáng sợ ạ. = Bà Umeda nghe là hiểu ngay đó
+- 賞味期限が今日までなんです。 = Vì hôm nay hết hạn ạ. = Thật thà không đúng lúc
+…ふん。甘いものは、嫌いじゃないですよ。…ホワイトデー、覚えてなさい。三倍返しです。 = …Hừm. Đồ ngọt thì bác cũng không ghét. …Nhớ ngày White Day đó. Bác trả lại gấp ba. ~cuoi
+! 三倍返し nghĩa là gì? = Đáp lễ gấp ba lần = Trả lại món quà = Trả góp ba tháng
+t 三倍返し さんばいがえし đáp lễ gấp ba
+
+@c11_5 75 Bí mật của bà Tanaka | yen 500 quen 30 tim okami
+> 田中さん、最近よく東の空を見てるよね…。妹さんのこと、考えてるのかな。 = Dạo này bà Tanaka hay nhìn về phía đông nhỉ… Chắc bà nghĩ tới em gái.
+# noi tanaka Hỏi chuyện bà Tanaka
+…行けないのよ。どんな顔をして会えばいいの。父のお葬式にも、行かなかったのに。 = …Bác không đi được. Biết gặp với vẻ mặt nào đây. Đám tang bố bác cũng không về. ~buon
+? Nói điều em gái bà đã nói
++ 女将さんも、「意地を張ってしまった」とおっしゃっていました。 = Bà chủ nhà trọ cũng nói "tôi cũng bướng không chịu xuống nước" ạ.
+- 女将さんも、「顔を洗ってしまった」とおっしゃっていました。 = Bà chủ nhà trọ cũng nói "tôi lỡ rửa mặt rồi" ạ. = 顔を洗う là rửa mặt
+- 女将さんは、「知らない人だ」とおっしゃっていました。 = Bà chủ nhà trọ nói "không quen người này" ạ. = Bà ấy không hề nói vậy
+あの子が…そんなことを？ = Con bé… nói vậy sao? ~ngac
+…これを、渡してくれる？うちの漬物。あの子、小さい頃から好きだったの。 = …Cháu đưa cái này giúp bác được không? Dưa muối nhà bác. Hồi nhỏ con bé thích lắm.
+lam cho tsukemono
+t 葬式 そうしき đám tang
+t 漬物 つけもの dưa muối
+# dua okami tsukemono Đem dưa muối tới nhà trọ Yukemuri
+まあ、%tさん。…この匂い。 = Ôi, cháu %v. …Mùi này. ~ngac
+? Nói: bà Chiyo nhờ cháu đưa
++ 千代さんから、お預かりしてきました。 = Bà Chiyo gửi cháu mang tới ạ.
+- 千代さんから、奪ってきました。 = Cháu cướp của bà Chiyo mang tới ạ. = 奪う là cướp
+- 千代さんから、逃げてきました。 = Cháu chạy trốn bà Chiyo tới đây ạ. = 逃げる là chạy trốn
+…お母さんの味。お姉ちゃん、ずっと漬けてたのね。 = …Đúng vị của mẹ. Chị vẫn muối suốt bấy lâu nay. ~buon
+桜が咲いたら、裏のお稲荷さんで待っている、と。そう伝えてくださいますか。 = Khi hoa anh đào nở, tôi đợi ở đền Inari sau nhà. Cháu nhắn giúp như vậy được không?
+! Bà chủ nhà trọ hẹn ở đâu? = Đền Inari phía sau nhà trọ = Trước ga Hinata = Tòa thị chính
+t 預かる あずかる nhận giữ hộ
+t 匂い におい mùi

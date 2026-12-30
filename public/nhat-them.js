@@ -275,3 +275,17 @@ ATM お引き出し・お預け入れ|エーティーエム おひきだし・�
   /* khóa trong tấm hình biển nhỏ -> chữ. Tấm hình không giữ chữ nên phải ghi ở đây */
   L.KHOABIEN = { r_ramen: 'らーめん', r_nhau: '居酒屋', r_sushi: 'すし処', r_tam: '男湯女湯', r_ho: 'ようこそ', r_ca: '鮮魚直送', bando: '地図', m_0: 'ひなたドリンク', m_1: 'ひなたドリンク', m_2: 'ひなたドリンク', s_30: '30', s_do: '駐車禁止', s_hoc: '学校あり', s_qua: '横断歩道', s_mot: '一方通行', d_dung: '止まれ', d_hoc: '通学路', d_30: '30', k_mo: '営業中', k_cua: '自動ドア', q_cuon: '一期一会', ...Object.fromEntries(['冷奴 300円', '枝豆 250円', '焼き鳥 120円', '刺身 900円', '餃子 300円', 'ライス 150円', '味玉 100円', '生ビール 500円'].map((t, i) => ['w_' + i, t])), ...Object.fromEntries(['1こ 100円', '3こ 250円', '一山 300円', '本日 198円', '特価 480円', '1本 80円', '新入荷！', '100g 298円'].map((t, i) => ['p_' + i, t])) };
 })();
+(() => {
+  'use strict'; const L = window.NhatLoi;
+  Object.assign(L.DO, { tsukemono: ['{漬物|つけもの}', 'dưa muối của bà Tanaka', 0, 0, '-', '🥒', 'do'], yakiimo: ['{焼|や}き{芋|いも}', 'khoai lang nướng', 0, 30, '-', '🍠'], omiyage: ['{八|や}つ{橋|はし}', 'bánh yatsuhashi Kyoto', 0, 14, '-', '🍘'] });
+  /* người lạ mới của các tình huống trong ngày */
+  Object.assign(L.LA, {
+    ongLao: { gia: 1, toc: 'hoi', mauToc: '#d0ccc8', ao: 'khoac', mauAo: '#6a5a4a', mauAo2: '#e8e0d0', mauQuan: '#4a4a44', mu: 'len', mauMu: '#3a4a5a', cao: .95 },
+    tho: { toc: 'ngan', mauToc: '#2a2220', ao: 'somi', mauAo: '#4a7a9a', mauQuan: '#3a4a5a', mu: 'luoitrai', mauMu: '#2a5a8a', giay: '#2a2420', cao: 1.03 },
+    nuSinh: { nu: 1, toc: 'duoi', mauToc: '#3a241c', mat: '#5a4030', ao: 'phong', mauAo: '#8ac8b8', mauQuan: '#4a5a8a', balo: '#f0c8a0', giay: '#f4f4f4', cao: .97 },
+    phongvien: { nu: 1, toc: 'bob', mauToc: '#2a1c1a', mat: '#3a4a6a', ao: 'vest', mauAo: '#c83a5a', mauAo2: '#ffffff', vay: 'vua', mauVay: '#2a2a34', giay: '#1c1c24', cao: 1 }
+  });
+  L.TENLA = { ongLao: ['おじいさん', .75, 0], tho: ['{修理|しゅうり}の{人|ひと}', .85, 0], nuSinh: ['{森田|もりた}さん', 1.2, 1], phongvien: ['{記者|きしゃ}', 1.12, 1], khach: ['{旅行者|りょこうしゃ}', .95, 0], baLao: ['おばあさん', .95, 1], chi: ['{女|おんな}の{人|ひと}', 1.12, 1], anhVP: ['{会社員|かいしゃいん}', .85, 0], giaoHang: ['{店員|てんいん}', 1, 0], be: ['{子供|こども}', 1.4, 1], nhacsi: ['{歌手|かしゅ}', .95, 0] };
+  /* người chỉ nghe tiếng hoặc chỉ nói vài câu, không đứng trong phố */
+  L.PHUVAI = { tongdai: { ten: '{電話|でんわ}の{声|こえ}', vn: 'Tiếng trong điện thoại', giong: [1.05, 1, 1] }, khachgoi: { ten: '{電話|でんわ}の{客|きゃく}', vn: 'Khách gọi điện', giong: [.85, 1, 0] }, khachdt: { ten: '{田村|たむら}さん', vn: 'Khách gọi điện', giong: [.85, 1, 0] }, ba: { ten: 'ホアさん', vn: 'Bà ngoại', giong: [.95, .8, 1] }, taixe: { ten: '{運転手|うんてんしゅ}さん', vn: 'Tài xế xe buýt', giong: [.75, .95, 0] }, chigiat: { ten: '{女|おんな}の{人|ひと}', vn: 'Người chờ giặt đồ', giong: [1.12, 1, 1] }, ongtam: { ten: 'おじさん', vn: 'Ông khách trong bồn tắm', giong: [.7, .9, 0] }, nvxang: { ten: 'スタンドの{人|ひと}', vn: 'Nhân viên trạm xăng', giong: [1, 1.08, 0] }, cogiao: { ten: '{保育士|ほいくし}さん', vn: 'Cô giáo nhà trẻ', giong: [1.25, 1, 1] }, hocsinh: { ten: '{中学生|ちゅうがくせい}', vn: 'Học sinh cấp hai', giong: [1.2, 1.05, 0] } };
+})();
