@@ -9,8 +9,8 @@ tao().then(t => {
   const di = g => { if (!DI.has(g)) { const n = NG.get(g); if (!n || !n[2]) { thieu.add(g); return -1; } DI.set(g, D.length); D.push([g, docG(g), n[2]]); } return DI.get(g); };
   const fi = f => { let g = f.filter((x, i) => !(x === 'nối câu, nhờ vả' && f.slice(i + 1).some(y => !/^(lịch sự|quá khứ|phủ định)$/.test(y)))); if (g.includes('phủ định') && g.includes('xin hãy')) g = ['xin đừng']; const s = g.join(' + '); if (!s) return -1; if (!FI.has(s)) { FI.set(s, F.length); F.push(s); } return FI.get(s); };
   for (const c in RA) { const K = RA[c].map(q => { if (/記号/.test(q.pos) || /^[♪ー！？。、…「」・（）\s0-9A-Za-z：〜]+$/.test(q.s)) return [...q.s].length + ''; const a = di(q.g), b = fi(q.f); return [...q.s].length + (a < 0 ? '' : '.' + a.toString(36) + (b < 0 ? '' : '.' + b.toString(36))); }); C.push(c + '\t' + K.join(' ')); }
-  for (const [a] of [...CUM, ...THEM]) if (a.length > 1 && !/^(ミン|ラン)$/.test(a)) di(a);
-  for (const a of ['ミン', 'ラン']) di(a);
+  for (const [a] of [...CUM, ...THEM]) if (a.length > 1 && !/^(フン|ラン)$/.test(a)) di(a);
+  for (const a of ['フン', 'ラン']) di(a);
   const L = global.window.NhatLoi, chu = s => s.replace(/\{([^|]+)\|[^}]+\}/g, '$1'), kana = s => s.replace(/\{[^|]+\|([^}]+)\}/g, '$1'), them = (ja, vi, ten) => { const w = chu(ja); if (w.length < 2 || /[%＿？?！!。]/.test(w)) return; if (DI.has(w)) return; DI.set(w, D.length); const r = kana(ja); D.push([w, /[一-龠々]/.test(w) ? r : w, ten ? vi : vi.replace(/^./, c => c.toLowerCase())]); };
   for (const k in L.DO) them(L.DO[k][0], L.DO[k][1]); for (const k in L.AO) them(L.AO[k][0], L.AO[k][1]); for (const k in L.TRANG) them(L.TRANG[k][0], L.TRANG[k][1]); for (const r of L.RAC) typeof r[1] === 'string' && them(r[0], r[1]); for (const k in L.NGUOI) if (L.NGUOI[k].ten) them(L.NGUOI[k].ten, L.NGUOI[k].vn, 1);
 

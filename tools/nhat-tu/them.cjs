@@ -19,8 +19,8 @@ const CUM = `袋はいりません|không cần túi
 ご縁|duyên, cơ duyên
 やったー|hoan hô!
 やった！|hoan hô!
-ミン|Minh (tên bạn)
-ラン|Lan (tên bạn)
+フン|Hùng (tên bạn)
+ラン|phong lan
 ドン|"tùng" (đánh vào mặt trống)
 カッ|"cắc" (gõ vào vành trống)
 足りません|không đủ|足りる
