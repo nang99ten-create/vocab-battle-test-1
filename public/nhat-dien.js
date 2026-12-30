@@ -55,6 +55,13 @@ window.NhatDien = (() => {
     ['金曜日','きんようび','thứ Sáu'],['明日','あした','ngày mai'],['前','まえ','phía trước'],['なし','なし','không có'],['あり','あり','có']
   ]).concat(Object.values(chuBien)).sort((a,b)=>b[0].length-a[0].length);
   function gan(T) {
+    const nam=window.NhatNam;
+    if(nam){
+      nam.diem.forEach(([id,,,,,title,r,n],i)=>{bien[id]=title;chuBien[id]=[nam.tu[i],r,n];tu.push(chuBien[id]);});
+      tu.push(...nam.cum);
+      for(const q of nam.tuan) tu.push(q.slice(1,4));
+      tu.sort((a,b)=>b[0].length-a[0].length);
+    }
     const old = T.cat, map = new Map();
     for (const [w,r,n] of tu) {
       let i = T.T.findIndex(t=>t.w===w && t.r===r && t.n===n);
@@ -63,6 +70,7 @@ window.NhatDien = (() => {
     }
     // Chỉ thay cách tách từ cho câu nghề nghiệp. Giữ nguyên dữ liệu sinh sẵn.
     const cau = new Set(ca.flatMap(a=>[a[3],a[4],a[6],a[8]]));
+    if(nam)for(const q of nam.tuan){cau.add(q[5]);cau.add(q[7]);}
     T.cat = (s,ranh,ten) => {
       if(!cau.has(s)) return old(s,ranh,ten);
       let i=0, start=0, out=[];

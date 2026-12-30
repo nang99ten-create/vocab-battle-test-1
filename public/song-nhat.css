@@ -56,3 +56,9 @@
 #sn .sndien{border-left:4px solid #217872;background:#f4faf6}
 #sn .sndien small{display:block;margin-bottom:6px}
 #sn .snsoibien small{display:block;margin-top:6px;font:14px sans-serif;color:#e3edf6}
+#sn .snnam{background:#f9f6ed;border-left:4px solid #975532}
+#sn .snnam small{display:block;color:#795039;margin-bottom:6px}
+#sn .snnam .snphu{display:inline-block;margin-right:8px}
+#sn .snbandoto{width:min(100%,96vh)}
+#sn .snmapwrap{width:100%;overflow:auto;margin-top:8px;touch-action:pan-x pan-y}
+#sn .snmapwrap.zoom .snbandoto{width:1400px;max-width:none}
