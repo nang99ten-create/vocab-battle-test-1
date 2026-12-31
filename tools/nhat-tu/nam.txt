@@ -1,4 +1,9 @@
 CUM
+すみませーん|xin lỗi, cho hỏi (gọi to)
+きかない|không ăn, không có tác dụng|きく
+たーまやー|Tamaya! (tiếng hô khi xem pháo hoa)
+うう…|hu hu
+五さい|năm tuổi
 だれですか|là ai ạ
 はんこ|con dấu
 はんこ屋さん|tiệm khắc dấu
@@ -1134,3 +1139,22 @@ THEM
 何年|mấy năm
 二十四時間|hai mươi bốn tiếng
 九月一日|ngày 1 tháng 9
+ホラー映画|phim kinh dị
+ホラー|kinh dị
+押せる|bấm được
+押せない|không bấm được
+わたし|tôi
+すこし|một chút
+すむ|xong, ổn thỏa
+みなさん|mọi người
+のう|nhỉ (người già nói)
+同時に|cùng lúc
+片手|một tay
+両足|hai chân
+さよなら|tạm biệt
+ジム|phòng tập gym
+お孫さん|cháu (của người khác)
+きく|có tác dụng
+枝豆|đậu nành luộc
+向かい側|phía đối diện
+さい|tuổi

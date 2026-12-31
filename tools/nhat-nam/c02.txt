@@ -49,6 +49,7 @@ t 減額 げんがく giảm số tiền
 @c2_2 9 Con dấu và tài khoản ngân hàng | yen 1500 quen 20 tim ono
 > 学校の奨学金、銀行の口座がないともらえないよ。 = Học bổng của trường, không có tài khoản ngân hàng là không nhận được đâu.
 > 口座を作る前に、はんこを作っておいて。商店街のはんこ屋さん、安いよ。 = Trước khi mở tài khoản thì làm sẵn con dấu nhé. Tiệm con dấu trong phố có mái, rẻ lắm.
+> 橋を渡った？川の向こうに、湖の公園やデパートや海があるよ！ = Qua cầu chưa? Bên kia sông có công viên hồ, trung tâm mua sắm, có cả biển nữa đó!
 # mua hanko hanko Làm con dấu ở tiệm はんこ trong phố có mái
 # noi ono Đem con dấu tới ngân hàng Hinata, gặp chị Ono
 お待たせいたしました。二十三番のお客様。 = Xin lỗi để anh đợi. Mời khách số hai mươi ba.
