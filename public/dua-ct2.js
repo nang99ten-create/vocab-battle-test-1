@@ -59,4 +59,5 @@
       xuongcua: [34, 20, () => { san(34, 20, '#b0946a', 0, 'dat'); for (let i = 0; i < 4; i++) for (const b of [-6, -14]) s('go', tru(.14, .16, 4, 6), -12 + i * 6, b, 2, '#6a4a30'); mai2(21, 11, 2, -3, -10, 4, '#8a9298'); for (let k = 0; k < 4; k++) for (let i = 0; i < 5 - k; i++) s('go', tru(.42, .42, 7, 9).rotateZ(PI / 2), 11, -5 - i * .88 - k * .44, .44 + k * .74, chon(['#8a5f3c', '#a07048'])); for (let i = 0; i < 8; i++) o(-8 + (i % 2) * 5, -9, .2 + (i / 2 | 0) * .3, 4, .24, 1.6, '#d8b078'); s('mo', new T.ConeGeometry(1.8, 1.3, 12), 3, -4, .6, '#e0c090'); chu('XƯỞNG MỘC', -3, -4.6, 4.6, 8, 1, { nen: '#6a4a30', mau: '#fff0c8' }); nguoi(5, 22, -3); }]
     };
   };
+  /* bề ngang, chiều sâu từng công trình, dùng lúc chọn chỗ và san nền */ let CO9 = null; DC.coCT = k => (CO9 = CO9 || DC.CT2({}))[k];
 })();
