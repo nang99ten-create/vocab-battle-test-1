@@ -23,3 +23,13 @@ Sửa hay thêm câu tiếng Nhật thì chạy lại, theo thứ tự:
 1. `npm i --no-save kuromoji`. Sửa trong `tools/nhat-loi/` thì chạy `node tools/nhat-loi/sinh.cjs` trước (thêm chữ `soat` để in cách đọc ra soát, chỗ đọc sai thêm vào `sua.cjs`). Sửa trong `tools/nhat-nam/` thì chạy `node tools/nhat-nam/sinh.cjs`. Rồi `node tools/nhat-tu/sinh.cjs` (nghĩa mới thêm vào `tools/nhat-tu/nam.txt`). Từ nào in ra ở dòng "thiếu nghĩa" thì thêm vào `tools/nhat-tu/them.cjs`.
 2. `node tools/kiem-loi-nhat.cjs`: kiểm dữ liệu và kiểm mọi chữ đều tra được.
 3. `tools/tests/song-nhat-browser-test.cjs`: chơi hết game bằng kịch bản. Cờ cho bài thử: `__sndung` (không tự chạy vòng hình), `__snmuc` (ép mức đồ họa), `__bskhongam` (tắt tiếng), biến `NOI=1` in từng bước.
+
+
+## Người, tiệm và cây không trùng nhau (31/12)
+
+- `nhat-qua.js` (`NhatQua`): 34 kiểu người đi đường (`KIEU`), 20 việc đứng làm (`VIEC`), đồ mang theo (`DO`). `ngay(r, mua, n)` và `viec(r, mua, n)` bốc theo hạt `hat('dan' + ngày)`, nên mỗi ngày trong game là một nhóm khác, chơi lại cùng ngày thì vẫn vậy. Thêm kiểu mới: viết một hàm vào `KIEU` hoặc `VIEC`.
+- `nhat-nguoi.js`: thêm tóc (troc, caongan, vuot, nam, xoan, lech, chom, bui2, thang, song), mũ (beret, len, xo, phot, hoc, baoho, che, khan9), áo (phao, mangto, phanquang), `ngang` bề ngang, `gu` lưng còng, `bung`, `dauTo` cho trẻ em, `cap9` cặp học sinh. Dáng tay cầm đồ nằm ở `CAM9`, gọi qua `st.cam`. `m.xa(d)` đổi sang lưới thưa khi đứng xa.
+- `song-nhat.js`: `dungQua()` dựng lại người mỗi sáng (gọi từ `batNgay`), `doiCho(q)` đưa người ở phố khuất về phố đang đứng, `datViec(q)` tìm chỗ cho người đứng làm việc, `q.hien` là có mặt ngoài phố (còn `m.g.visible` chỉ là có vẽ hay không).
+- `nhat-quan.js` (`NhatQuan`): dáng nhà và kiểu biển của từng tiệm, bảng `DANG`. Tiệm mới không ghi vào bảng thì được chia lần lượt nên hai tiệm cạnh nhau không trùng. Hàng bày trong tiệm giữ nguyên, không đổi theo ngày.
+- `nhat-nha.js`: kiểu nhà 6 tới 9 (đầu hồi cao, chữ L, hai khối lệch, mái đỏ dài), loài cây mới keyaki, tron, bongbong, long, hoa, cocchau, rudao. Cây dọc phố (y = .13) tự bốc loài khác hai gốc trước.
+- Nhẹ máy: các khối gỗ, sơn, gốm, kim loại trong một ô gộp chung một lưới (`gop9` trong nhat-pho.js), món đồ nhỏ xa quá thì khỏi vẽ, người ngoài khung nhìn khỏi vẽ.
