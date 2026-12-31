@@ -1,0 +1,144 @@
+@c4_1 22 Tháng 7: Cái răng đau | yen 600 quen 20 tim hara
+> かき氷、おいしかったね！…え、歯が痛いの？ = Đá bào ngon nhỉ! …Hả, đau răng à?
+> 歯医者さんは予約が必要だよ。シンマチの歯科、優しい先生だから大丈夫。 = Nha sĩ thì phải hẹn trước đó. Nha khoa ở Shinmachi, cô nha sĩ hiền lắm, đừng lo.
+# noi hara Tới nha khoa ở Shinmachi gặp nha sĩ Hara
+こんにちは。二時にご予約の%tさんですね。どこが痛みますか。 = Chào cậu. Cậu %v hẹn lúc hai giờ đúng không? Đau ở đâu nào?
+? Chỉ chỗ đau: răng hàm trên bên phải
++ 右上の奥歯がズキズキします。 = Răng hàm trên bên phải của cháu cứ nhức giật giật ạ.
+- 右上の奥歯がワクワクします。 = Răng hàm trên bên phải của cháu cứ háo hức ạ. = ワクワク là háo hức, nhức giật là ズキズキ
+- 右上の奥歯がペコペコです。 = Răng hàm trên bên phải của cháu đói meo ạ. = ペコペコ là đói bụng
+冷たい物はしみますか。 = Đồ lạnh có buốt không?
+! しみますか hỏi gì? = Có thấy buốt không = Có thích không = Có đắt không
+* はい、かき氷でしみました。 = Có ạ, ăn đá bào thì buốt. >> 夏はみんなそれで来ますよ。 = Mùa hè ai cũng vì cái đó mà tới đây. ~cuoi
+* 少しだけしみます。 = Chỉ hơi buốt ạ. >> では、まだ浅い虫歯かもしれませんね。 = Vậy chắc sâu răng còn nhẹ thôi.
+小さい虫歯ですね。今日、削って詰めてしまいましょう。痛かったら左手を上げてください。 = Sâu răng nhỏ thôi. Hôm nay mài rồi trám luôn nhé. Đau thì giơ tay trái lên.
+! Đau thì làm gì? = Giơ tay trái = Nói to lên = Đứng dậy
+はい、終わり。三十分は食べないでくださいね。 = Xong rồi. Trong ba mươi phút đừng ăn gì nhé.
+? Hỏi: có cần đến nữa không?
++ また来なければなりませんか。 = Cháu có phải đến nữa không ạ?
+- もう来てはいけませんか。 = Cháu không được đến nữa ạ? = Nghe như bị cấm cửa
+- なぜ来たのですか。 = Tại sao tới vậy ạ? = Câu này hỏi người khác lý do tới
+半年に一回、検診に来てください。歯は一生の友達ですから。 = Nửa năm một lần nhớ tới khám định kỳ. Răng là bạn cả đời mà. ~cuoi
+t 奥歯 おくば răng hàm
+t 虫歯 むしば răng sâu
+t 詰める つめる nhét, trám
+t 検診 けんしん khám định kỳ
+
+@c4_2 23 Điều ước ngày Tanabata | yen 500 quen 20 tim himari
+> もうすぐ七夕！一年に一回だけ、織姫と彦星が会える日。 = Sắp tới Tanabata rồi! Ngày duy nhất trong năm Orihime và Hikoboshi được gặp nhau, giống Ngưu Lang Chức Nữ.
+> ひまりさんが竹を用意してくれたって。短冊を書きに行こう。 = Himari chuẩn bị tre rồi đó. Đi viết giấy điều ước đi.
+# noi himari Tới tiệm hoa gặp Himari lấy giấy điều ước
+見て、立派な竹でしょう！短冊、何色がいい？ = Nhìn nè, cây tre đẹp chưa! Giấy điều ước, bạn thích màu gì?
+* 赤にします。 = Mình chọn màu đỏ. >> 赤は感謝の色。ご両親や先生への気持ちね。 = Đỏ là màu biết ơn. Tình cảm với cha mẹ, thầy cô đó. ~cuoi
+* 黄色にします。 = Mình chọn màu vàng. >> 黄色は友情の色。友達を大切にする人だね。 = Vàng là màu tình bạn. Bạn là người quý bạn bè. ~cuoi
+* 青にします。 = Mình chọn màu xanh. >> 青は成長の色。勉強がうまくいきますように。 = Xanh là màu trưởng thành. Mong bạn học hành suôn sẻ. ~cuoi
+? Viết điều ước: mong tiếng Nhật giỏi lên
++ 日本語が上手になりますように。 = Mong cho tiếng Nhật của mình giỏi lên.
+- 日本語が上手になりましたから。 = Vì tiếng Nhật của mình đã giỏi lên rồi. = Đây là lý do, chưa phải điều ước
+- 日本語が上手になりませんか。 = Bạn không giỏi tiếng Nhật lên sao? = Nghe như trách người khác
+「〜ますように」は、お願いの形。覚えやすいでしょ。 = "...masu you ni" là mẫu câu để ước. Dễ nhớ nhỉ.
+t 七夕 たなばた lễ Tanabata, mùng 7 tháng 7
+t 短冊 たんざく giấy viết điều ước
+t 感謝 かんしゃ biết ơn
+# noi mio Đem giấy lên đền, nhờ Mio treo
+%tさん、短冊ね。どれどれ…ふふ、まじめ！ = %v, giấy điều ước hả. Xem nào… hì hì, nghiêm túc ghê! ~cuoi
+昔、うちの神社の竹に、変わった短冊があったんだって。おばあちゃんから聞いた話。 = Nghe nói ngày xưa trên cây tre của đền nhà mình có một tấm giấy lạ lắm. Bà mình kể đó.
+? Hỏi: tấm giấy thế nào?
++ どんな短冊だったの？ = Tấm giấy thế nào vậy?
+- どんな短気だったの？ = Nóng tính thế nào vậy? = 短気 là nóng tính, chữ gần giống thôi
+- どんな宿題だったの？ = Bài tập về nhà thế nào vậy? = 宿題 là bài tập
+知らない国の言葉で書いてあって、下に日本語で「千代と来年も会えますように」って。 = Viết bằng tiếng nước nào không biết, bên dưới có tiếng Nhật: "Mong năm sau cũng được gặp Chiyo". ~ngac
+v Chữ của bà ngoại. Bạn chắc chắn như vậy.
+! Điều ước đó là gì? = Năm sau lại được gặp Chiyo = Được về Việt Nam sớm = Chiyo mau khỏi bệnh
+t 来年 らいねん năm sau
+
+@c4_3 24 Bữa tối ở nhà hàng gia đình | yen 1000 quen 20 tim nana
+> 今日はみんなでファミレスに行こう！健太くんとさくらちゃんも来るよ。 = Hôm nay cả bọn đi nhà hàng gia đình nha! Kenta với Sakura cũng tới.
+# noi nana Tới nhà hàng Poplar ở Shinmachi gặp Nana
+いらっしゃいませ！何名様ですか。 = Kính chào quý khách! Mình đi mấy người ạ?
+? Trả lời: bốn người
++ 四人です。後から三人来ます。 = Bốn người ạ. Lát nữa ba người kia tới.
+- 四本です。後から三本来ます。 = Bốn cây ạ. Lát nữa ba cây kia tới. = 本 đếm vật dài, người thì đếm bằng 人
+- 四匹です。後から三匹来ます。 = Bốn con ạ. Lát nữa ba con kia tới. = 匹 đếm con vật nhỏ
+お煙草は吸われませんね。では、奥のお席へどうぞ。 = Quý khách không hút thuốc đúng không ạ. Vậy mời vào bàn phía trong.
+kenta: 腹減ったー！おれ、ハンバーグ大盛り！ = Đói quá! Tớ thịt viên suất lớn!
+sakura: 私、エビが食べられないの。聞いてくれる？ = Mình không ăn được tôm. Bạn hỏi giúp mình nhé?
+? Hỏi Nana: món này có tôm không?
++ すみません、これにエビは入っていますか。 = Xin lỗi, món này có tôm không ạ?
+- すみません、これにエビは座っていますか。 = Xin lỗi, tôm có ngồi trên món này không ạ? = 座る là ngồi, "có trong món" là 入っている
+- すみません、これにエビは似ていますか。 = Xin lỗi, tôm có giống món này không ạ? = 似ている là giống
+はい、入っております。抜くこともできますが、いかがなさいますか。 = Vâng, có ạ. Có thể bỏ ra được, quý khách thấy sao ạ?
+! 抜く ở đây nghĩa là gì? = Bỏ tôm ra = Thêm tôm vào = Đổi sang cá
+? Gọi món cho cả bọn
++ じゃあ、エビ抜きでお願いします。それと、ドリンクバーを四つ。 = Vậy bỏ tôm giúp ạ. Với cả bốn suất nước uống thoải mái.
+- じゃあ、息抜きでお願いします。それと、カラオケを四つ。 = Vậy cho nghỉ xả hơi ạ. Với cả bốn suất karaoke. = 息抜き là nghỉ xả hơi
+- じゃあ、エビ増しでお願いします。それと、お水を四十。 = Vậy thêm tôm ạ. Với cả bốn mươi ly nước. = Sakura không ăn được tôm mà
+v Ăn xong, tờ hóa đơn được đặt trên bàn.
+g famiresu
+kenta: 四人で割ると…一人いくら？ = Chia bốn thì… mỗi người bao nhiêu?
+! 3.960 yên chia bốn là bao nhiêu? = 990 yên = 890 yên = 1.090 yên
+? Đề nghị chia đều
++ 割り勘にしよう。一人九百九十円ね。 = Chia đều đi. Mỗi người chín trăm chín mươi yên nha.
+- 割り箸にしよう。一人九百九十円ね。 = Dùng đũa gỗ đi. Mỗi người chín trăm chín mươi yên nha. = 割り箸 là đũa dùng một lần, chia tiền là 割り勘
+- 割引にしよう。みんな無料ね。 = Giảm giá đi. Ai cũng miễn phí nha. = 割引 là giảm giá, đâu tự quyết được
+linh: %tさん、注文するの、もう完璧だね。 = %v gọi món giờ thì hoàn hảo rồi đó. ~cuoi
+t 割り勘 わりかん chia đều tiền
+t 抜き ぬき bỏ ra, không có
+t 注文 ちゅうもん gọi món, đặt hàng
+
+@c4_4 25 Thẻ thư viện và kỳ thi giữa năm | yen 800 quen 25 tim sugi
+> 来週、期末テストだよ…。図書館で一緒に勉強しない？ = Tuần sau thi cuối kỳ rồi… Mình ra thư viện học chung không?
+> 先に行って、カードを作っておいてね。 = Bạn tới trước làm thẻ đi nhé.
+# noi sugi Tới thư viện thành phố, nói khẽ với cô Sugi
+（小さい声で）こんにちは。何かお探しですか。 = (Nói khẽ) Chào cháu. Cháu tìm gì à?
+? Nói khẽ: cháu muốn làm thẻ mượn sách
++ 図書カードを作りたいんですが。 = Cháu muốn làm thẻ thư viện ạ.
+- 図書館を作りたいんですが。 = Cháu muốn xây thư viện ạ. = To tát quá, bạn chỉ cần cái thẻ
+- 名刺を作りたいんですが。 = Cháu muốn làm danh thiếp ạ. = 名刺 là danh thiếp
+住所が分かるものを見せてください。…はい、できました。 = Cho cô xem giấy tờ có địa chỉ. …Đây, xong rồi.
+g toshokan
+! Mỗi lần mượn được mấy cuốn, trong bao lâu? = 10 cuốn trong hai tuần = 2 cuốn trong mười ngày = Bao nhiêu cũng được
+? Hỏi về báo cũ
++ 昔の新聞を読むことはできますか。 = Cháu có đọc báo ngày xưa được không ạ?
+- 昔の新聞で遊ぶことはできますか。 = Cháu có chơi với báo ngày xưa được không ạ? = 遊ぶ là chơi
+- 明日の新聞を読むことはできますか。 = Cháu có đọc báo ngày mai được không ạ? = Báo ngày mai thì cô Sugi cũng chịu
+縮刷版がありますよ。テストが終わったら、またいらっしゃい。探しておきます。 = Có bản in thu nhỏ đó. Thi xong thì cháu lại tới nhé. Cô tìm sẵn cho.
+t 貸出 かしだし cho mượn
+t 期限 きげん thời hạn
+# noi yuki Tới trường làm bài thi nói với cô Yuki
+では、口頭試験を始めます。最近、困ったことは何ですか。 = Nào, bắt đầu thi nói nhé. Gần đây em gặp khó khăn gì?
+? Kể: đổ rác sai ngày nên bị mắng
++ ゴミの日を間違えて、近所の人に叱られました。 = Em nhầm ngày đổ rác nên bị hàng xóm mắng ạ.
+- ゴミの日を間違えて、近所の人を叱りました。 = Em nhầm ngày đổ rác nên em mắng hàng xóm ạ. = Bị mắng là 叱られる, 叱る là mình mắng người ta
+- ゴミの日を間違えて、近所の人が食べられました。 = Em nhầm ngày đổ rác nên hàng xóm bị ăn thịt ạ. = 食べられる là bị ăn
+受身形、正しく使えましたね。それで、どうしましたか。 = Dùng đúng thể bị động rồi. Thế rồi em làm sao? ~cuoi
+? Kể tiếp: em xin lỗi và phân loại lại
++ すぐに謝って、もう一度{分別|ぶんべつ}し直しました。 = Em xin lỗi ngay và phân loại lại từ đầu ạ.
+- すぐに逃げて、もう二度と帰りませんでした。 = Em bỏ chạy ngay và không bao giờ quay lại ạ. = Đâu có chuyện đó
+- すぐに笑って、もう一度間違えました。 = Em cười ngay và lại nhầm lần nữa ạ. = Kể vậy là mất điểm
+よろしい。生活の中で覚えた言葉は、忘れませんよ。八十八点です！ = Tốt lắm. Từ học được trong cuộc sống thì không quên đâu. Tám mươi tám điểm! ~cuoi
+t 口頭試験 こうとうしけん thi vấn đáp
+t 受身形 うけみけい thể bị động
+t 謝る あやまる xin lỗi
+
+@c4_5 26 Trang báo năm Showa 46 | yen 600 quen 30 tim sugi
+> 杉さんから電話！「見つかりました」だって。早く早く！ = Cô Sugi gọi điện! Cô nói "tìm thấy rồi". Nhanh lên nhanh lên!
+# noi sugi Tới thư viện xem tờ báo cũ cô Sugi tìm được
+お待ちしていました。昭和四十六年四月の、日向新聞です。 = Cô đợi cháu mãi. Đây là báo Hinata tháng tư năm Showa bốn mươi sáu.
+g shinbun
+! Bài báo viết về ai? = Cô du học sinh Việt Nam trọ ở nhà trọ Yukemuri = Trận động đất ở Hinata = Một cuộc thi nấu ăn
+? Đọc lại câu quan trọng
++ 「旅館の長女、千代さん（二十）と姉妹のように暮らしている」 = "Đang sống như chị em với cô Chiyo, hai mươi tuổi, con gái cả của nhà trọ"
+- 「旅館の長男、千代さん（二十）と戦っている」 = "Đang chiến đấu với cậu Chiyo, hai mươi tuổi, con trai cả của nhà trọ" = 長男 là con trai cả, 戦う là chiến đấu
+- 「旅館の料理長、千代さん（六十）に叱られている」 = "Đang bị bếp trưởng Chiyo, sáu mươi tuổi, của nhà trọ mắng" = Trong báo ghi 長女, là con gái cả
+v Chiyo là con gái cả của nhà trọ suối nóng Yukemuri. Bà ngoại đã sống ở đó suốt một năm.
+千代さん…湯けむりの女将さんは、たしか妹さんのほうです。お姉さんは若い頃に家を出たと聞きました。 = Chiyo à… Bà chủ Yukemuri bây giờ, hình như là cô em. Còn cô chị thì cô nghe nói đã bỏ nhà đi từ hồi trẻ. ~buon
+? Hỏi: có biết bà ấy đang ở đâu không?
++ 今、どこにいらっしゃるか、ご存じですか。 = Bây giờ bà ấy ở đâu, cô có biết không ạ?
+- 今、どこで落とされたか、ご存じですか。 = Bây giờ bà ấy bị đánh rơi ở đâu, cô có biết không ạ? = 落とす là đánh rơi đồ
+- 今、何時に開くか、ご存じですか。 = Bây giờ mấy giờ thì mở, cô có biết không ạ? = 開く là mở cửa
+そこまでは…。でも、人の縁は不思議なものですよ。案外、近くにいるかもしれません。 = Tới mức đó thì cô không biết… Nhưng duyên giữa người với người lạ lắm. Biết đâu lại ở rất gần.
+t 長女 ちょうじょ con gái cả
+t 姉妹 しまい chị em gái
+t 縁 えん duyên
+t 案外 あんがい không ngờ, hóa ra

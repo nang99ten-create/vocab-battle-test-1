@@ -1,0 +1,26 @@
+@n2
+今日の夜ごはん、どうする？田中さんにお店を聞いてみて。 = Tối nay ăn gì? Thử hỏi bà Tanaka chỗ mua đồ ăn đi.
+@n3
+お金、大丈夫？アルバイトを探そう。駅前で会おうね！ = Tiền còn ổn không? Mình tìm việc làm thêm đi. Gặp ở trước ga nhé!
+@n4
+今日から学校だね。ゆき先生は優しいよ。がんばって！ = Hôm nay bắt đầu đi học rồi. Cô Yuki hiền lắm. Cố lên!
+@n5
+ラーメン屋の源さんが、人を探してるって。行ってみて！ = Bác Gen tiệm ramen đang tìm người đó. Tới thử đi!
+@n6
+駅前の広場、何か落ちてたよ。見てみて。 = Ở quảng trường trước ga có rơi cái gì đó. Bạn xem thử đi.
+@n7
+郵便局の高橋さんが困ってるみたい。自転車、乗れる？ = Anh Takahashi ở bưu điện hình như đang kẹt việc. Bạn đi xe đạp được không?
+@n8
+神社の猫がいなくなったんだって！みおちゃんを助けてあげて。 = Con mèo ở đền đi lạc rồi! Bạn giúp Mio với.
+@n9
+内緒の話があるの。駅前に来て！ = Có chuyện bí mật này. Ra trước ga đi!
+@n10
+顔が赤いよ？薬局に行ったほうがいいよ。 = Mặt bạn đỏ kìa? Nên ra hiệu thuốc đi.
+@n11
+はるとくんが公園で待ってるよ。遊んであげて！ = Bé Haruto đợi ở công viên đó. Chơi với em đi!
+@n12
+海、見たくない？駅の山田さんに電車を聞いてみて。 = Muốn ngắm biển không? Hỏi chú Yamada ở ga về chuyến tàu đi.
+@n13
+健太くんのお店、今日すごく混んでる！手伝ってあげて。 = Tiệm của Kenta hôm nay đông kinh khủng! Giúp cậu ấy với.
+@n14
+今夜はお祭り！みおちゃんが%tさんを探してたよ。 = Tối nay có lễ hội! Mio đang tìm %v đó.

@@ -1,0 +1,132 @@
+@c7_1 43 Tháng 10: Người đứng đợi ở ga | yen 800 quen 30 tim tuan
+> ねえ、お願いがあるの。今日、ベトナムから新しい学生が来るんだけど、私、面接があって。 = Này, mình nhờ chút. Hôm nay có học sinh mới từ Việt Nam sang, mà mình lại có buổi phỏng vấn.
+> 駅に迎えに行ってくれる？今度は、%tさんの番だよ。 = Bạn ra ga đón giúp mình được không? Lần này tới lượt %v đó.
+# noi tuan Ra trước ga đón Tuấn
+v Một cậu con trai kéo hai vali to, nhìn quanh như sắp khóc. Bạn chợt nhớ mình của nửa năm trước.
+? Chào bằng tiếng Nhật, đúng như Linh đã chào bạn
++ こんにちは。トゥアンさんですか。 = Xin chào. Bạn là Tuấn phải không?
+- さようなら。トゥアンさんですか。 = Tạm biệt. Bạn là Tuấn phải không? = Mới gặp mà
+- ただいま。トゥアンさんですか。 = Anh về rồi đây. Bạn là Tuấn phải không? = ただいま nói khi về nhà
+は、はい！トゥアンです！よ、よろしくお願いします！ = Dạ, dạ! Em là Tuấn! Mong anh giúp đỡ ạ! ~ngac
+日本語、全然聞き取れなくて…。電車で三回も乗り間違えました。 = Tiếng Nhật em nghe không ra gì hết… Em lên nhầm tàu tới ba lần. ~buon
+? Động viên cậu ấy
++ 大丈夫。私も最初は同じだったよ。 = Không sao. Anh hồi đầu cũng y vậy.
+- 大変だ。もう帰ったほうがいいよ。 = Gay rồi. Em về nước thì hơn. = Cậu ấy khóc bây giờ
+- 大丈夫。私は最初から完璧だったよ。 = Không sao. Anh thì hoàn hảo ngay từ đầu. = Khoe vậy sao mà động viên
+本当ですか？信じられません。先輩、ぺらぺらですね！ = Thật ạ? Em không tin nổi. Anh nói như gió! ~cuoi
+v Ai đó vừa gọi bạn là 先輩, đàn anh. Lần đầu tiên.
+t 先輩 せんぱい đàn anh, người đi trước
+t 後輩 こうはい đàn em, người đi sau
+t 聞き取る ききとる nghe ra được
+# noi tanaka Đưa Tuấn về chào bà Tanaka
+あらあら、もう一人！にぎやかになるわねえ。 = Ôi chà, thêm một đứa nữa! Vui cửa vui nhà rồi. ~cuoi
+tuan: は、はじめまして…。先輩、次は何でしたっけ？ = Rất, rất vui được gặp… Anh ơi, tiếp theo là gì ấy nhỉ?
+? Nhắc Tuấn câu tiếp theo
++ 「これからお世話になります」だよ。 = Là "từ giờ mong được bác giúp đỡ" đó.
+- 「これからお邪魔します」だよ。 = Là "từ giờ cháu xin phép làm phiền" đó. = お邪魔します nói khi bước vào nhà người khác
+- 「これからお先に失礼します」だよ。 = Là "từ giờ cháu xin về trước" đó. = Câu này nói khi tan làm
+tuan: これからお世話になります！ = Từ giờ mong được bác giúp đỡ ạ!
+でも困ったわ。部屋が一杯なの。しばらく%tさんの部屋に泊まって、部屋を探してくれる？ = Mà gay quá. Hết phòng rồi. Cho ở tạm phòng %v rồi đi tìm phòng nhé?
+t お世話になる おせわになる được giúp đỡ, chăm sóc
+
+@c7_2 44 Đi thị chính lần hai, lần này là thông dịch | yen 600 quen 25 tim okada
+> トゥアンさんの転入届、手伝ってあげてね。もう一人でできるでしょ？ = Bạn giúp Tuấn làm giấy chuyển đến nhé. Giờ bạn tự làm được rồi mà nhỉ?
+# noi okada Đưa Tuấn tới tòa thị chính, gặp chị Okada
+あら、%tさん。今日は付き添いですか。 = Ơ, anh %v. Hôm nay anh đi cùng người khác ạ?
+? Nói: vâng, tôi đi phiên dịch cho đàn em
++ はい、後輩の通訳として来ました。 = Vâng, tôi tới làm phiên dịch cho đàn em ạ.
+- はい、後輩の荷物として来ました。 = Vâng, tôi tới làm hành lý cho đàn em ạ. = 荷物 là hành lý
+- はい、後輩の先生に怒られました。 = Vâng, tôi bị thầy của đàn em mắng ạ. = Chị ấy hỏi hôm nay tới làm gì mà
+頼もしいですね。では、こちらを訳していただけますか。「在留期間の満了日」はどこか、と。 = Đáng tin cậy quá. Vậy anh dịch giúp tôi nhé: "ngày hết hạn lưu trú" ở chỗ nào ạ.
+! 満了日 là gì? = Ngày hết hạn = Ngày sinh = Ngày nhập cảnh
+tuan: えっと…これですか？ = Ờ… cái này ạ?
+はい、結構です。マイナンバーの通知は二週間後に届きます。 = Vâng, được rồi ạ. Thông báo mã số cá nhân hai tuần nữa sẽ tới.
+? Dịch lại cho Tuấn bằng tiếng Nhật dễ hiểu
++ 二週間後に、大事な番号の紙が来るよ。捨てないでね。 = Hai tuần nữa có tờ giấy ghi số quan trọng tới đó. Đừng vứt nha.
+- 二時間後に、大事な番組が始まるよ。見てね。 = Hai tiếng nữa có chương trình quan trọng bắt đầu đó. Xem nha. = 番組 là chương trình ti vi, 番号 mới là số
+- 二週間後に、大事な人が来るよ。捨ててね。 = Hai tuần nữa có người quan trọng tới đó. Vứt đi nha. = Ai lại vứt người
+「やさしい日本語」ですね。市役所でも今、勉強しているんですよ。すばらしいです。 = Đó là "tiếng Nhật dễ hiểu". Tòa thị chính chúng tôi bây giờ cũng đang học đấy. Tuyệt lắm. ~cuoi
+t 通訳 つうやく phiên dịch
+t 付き添い つきそい đi kèm
+t 満了 まんりょう hết hạn
+
+@c7_3 45 Tìm phòng cho Tuấn | yen 800 quen 25 tim minami
+> 部屋探しは、みなみ不動産がいいよ。外国人にも親切だって。 = Tìm phòng thì tới nhà đất Minami. Nghe nói tử tế với cả người nước ngoài.
+# noi minami Tới văn phòng nhà đất ở Shinmachi gặp chị Minami
+いらっしゃいませ。どんなお部屋をお探しですか。 = Kính chào. Quý khách tìm phòng thế nào ạ?
+? Nói điều kiện: dưới 40 nghìn yên, gần ga
++ 家賃は四万円以下で、駅に近い部屋がいいです。 = Tiền nhà dưới bốn mươi nghìn yên, phòng gần ga thì tốt ạ.
+- 家賃は四万円以上で、駅から遠い部屋がいいです。 = Tiền nhà trên bốn mươi nghìn yên, phòng xa ga thì tốt ạ. = 以上 là trở lên, ngược với mong muốn rồi
+- 家族は四万人以下で、駅に住みたいです。 = Gia đình dưới bốn mươi nghìn người, muốn ở trong ga ạ. = 家族 là gia đình, 家賃 mới là tiền nhà
+でしたら、二つございます。 = Vậy thì có hai phòng ạ.
+g heya
+! Phòng B rẻ hơn, nhưng có điểm gì? = Cách ga 15 phút đi bộ = Không có nhà vệ sinh = Phải ở chung
+tuan: 先輩、「敷金」とか「礼金」って何ですか。 = Anh ơi, "shikikin" với "reikin" là gì ạ?
+? Giải thích cho Tuấn
++ 敷金は後で返ってくるお金、礼金は返ってこないお金だよ。 = Shikikin là tiền sau này được trả lại, reikin là tiền không được trả lại.
+- 敷金は毎日払うお金、礼金は大家さんがくれるお金だよ。 = Shikikin là tiền trả mỗi ngày, reikin là tiền chủ nhà cho mình. = Chủ nhà nào mà cho tiền
+- 敷金は床の上のお金、礼金は冷たいお金だよ。 = Shikikin là tiền trên sàn, reikin là tiền lạnh. = Đoán theo mặt chữ là trật
+おっしゃる通りです。A号室は礼金なしですが、保証人が必要です。 = Đúng như anh nói. Phòng A không cần tiền lễ, nhưng cần người bảo lãnh ạ.
+? Hỏi về người bảo lãnh
++ 保証会社を使うことはできますか。 = Dùng công ty bảo lãnh được không ạ?
+- 保険会社に泊まることはできますか。 = Ngủ lại ở công ty bảo hiểm được không ạ? = 保険 là bảo hiểm, 保証 là bảo lãnh
+- 保育園を使うことはできますか。 = Dùng nhà trẻ được không ạ? = 保育園 là nhà trẻ
+はい、できますよ。では、内見に行きましょう。日当たり、ご覧になってください。 = Được ạ. Vậy mình đi xem phòng nhé. Mời xem nắng vào thế nào.
+v Phòng nhỏ, cửa sổ nhìn ra đường tàu. Tuấn đứng giữa phòng, cười toe: "Em lấy phòng này!"
+t 家賃 やちん tiền thuê nhà
+t 敷金 しききん tiền đặt cọc
+t 礼金 れいきん tiền lễ cho chủ nhà
+t 保証人 ほしょうにん người bảo lãnh
+t 日当たり ひあたり nắng chiếu vào
+
+@c7_4 46 Nồi lẩu đầu tiên của Tuấn | yen 500 quen 30 tim ueda
+> トゥアンさんの引っ越し祝い、鍋パーティーしようよ！材料、スーパーでお願い！ = Mừng nhà mới của Tuấn, mình làm tiệc lẩu đi! Bạn ra siêu thị mua đồ nhé!
+# noi ueda Tới siêu thị Marutoku hỏi cô Ueda
+あらいらっしゃい。今日は何にするの？ = Ơ chào cháu. Hôm nay nấu gì?
+? Nói: cháu làm lẩu cho sáu người
++ 六人で鍋をするんですが、お肉はどれくらい要りますか。 = Cháu làm lẩu sáu người, cần khoảng bao nhiêu thịt ạ?
+- 六人を鍋にするんですが、塩はどれくらい要りますか。 = Cháu nấu sáu người thành lẩu, cần khoảng bao nhiêu muối ạ? = Sai mỗi trợ từ を mà thành chuyện kinh dị
+- 六時に鍋を売るんですが、店はどれくらい要りますか。 = Sáu giờ cháu bán nồi, cần khoảng bao nhiêu cửa tiệm ạ? = 売る là bán
+一人二百グラムかな。豚肉がお買い得よ。五時からタイムセールだから、ちょっと待ちなさい。 = Mỗi người chừng hai trăm gam. Thịt lợn đang hời. Từ năm giờ có giảm giá, cháu đợi chút đi.
+! Sáu người thì cần bao nhiêu thịt? = 1.200 gam = 200 gam = 600 gam
+レジ袋は要る？ポイントカードは？ = Có lấy túi ni lông không? Có thẻ tích điểm không?
+* 袋は持っています。カードは作りたいです。 = Cháu có túi rồi ạ. Cháu muốn làm thẻ. >> えらい！じゃあ、カードはすぐできるわ。 = Giỏi! Thẻ thì làm được ngay. ~cuoi
+* 袋を一枚お願いします。カードはないです。 = Cho cháu một túi ạ. Cháu không có thẻ. >> 三円ね。次は持ってくると得よ。 = Ba yên nhé. Lần sau mang theo thì lợi hơn.
+t お買い得 おかいどく hời, đáng mua
+t 要る いる cần
+# mua nabe,butaniku,negi supa Mua 鍋セット, 豚肉 và ねぎ ở siêu thị
+# dua tuan nabe,butaniku,negi Đem đồ tới cho Tuấn, cùng nấu lẩu
+tuan: わあ、すごい量！何から入れるんですか。 = Oa, nhiều ghê! Bỏ cái gì vào trước ạ?
+? Chỉ Tuấn: rau cứng trước, thịt sau
++ 固い野菜から入れて、お肉は後だよ。 = Bỏ rau cứng trước, thịt thì sau.
+- 固い鍋から食べて、お肉は明日だよ。 = Ăn cái nồi cứng trước, thịt thì mai. = Đừng ăn cái nồi
+- 固い話から始めて、お肉は前だよ。 = Bắt đầu từ chuyện nghiêm túc, thịt thì phía trước. = 固い話 là chuyện khô khan
+linh: それでは、トゥアンさんの新しい生活に…乾杯！ = Vậy, chúc mừng cuộc sống mới của Tuấn… cạn ly! ~cuoi
+bibek: かんぱーい！カレー粉、入れてもいい？ = Cạn ly! Mình bỏ bột cà ri vào được không?
+kenta: それはもうカレーだろ！ = Thế thì thành cà ri luôn rồi!
+v Khói lẩu bay mờ cửa kính. Bốn thứ tiếng cùng cười trong căn phòng sáu chiếu.
+t 乾杯 かんぱい cạn ly
+t 引っ越し祝い ひっこしいわい quà mừng nhà mới
+
+@c7_5 47 Hội thao của Haruto | yen 800 quen 25 tim haruto
+> 今日は小学校の運動会。はるとくん、応援に来てほしいんだって！ = Hôm nay là hội thao trường tiểu học. Bé Haruto muốn bạn tới cổ vũ đó!
+# noi haruto Tới công viên gặp Haruto
+お兄ちゃん、来てくれたの！ぼく、リレーの最後なんだ。…負けたらどうしよう。 = Anh tới hả! Em chạy cuối đội tiếp sức. …Lỡ thua thì sao. ~buon
+? Động viên Haruto
++ 負けてもいいから、最後まで走ろう！ = Thua cũng được, cứ chạy tới cùng nhé!
+- 負けたら、もう遊ばないよ。 = Thua thì anh không chơi với nữa đâu. = Tội nghiệp thằng bé
+- 負けるから、早く帰ろう。 = Đằng nào cũng thua, về sớm đi. = Nói vậy thì ai còn chạy
+うん！見ててね！ = Dạ! Anh nhìn em nha! ~cuoi
+v "Vào vị trí… sẵn sàng… chạy!" Haruto nhận gậy lúc đang xếp thứ ba.
+? Hô thật to
++ がんばれー！あと少し！ = Cố lên! Còn chút nữa thôi!
+- おやすみー！また明日！ = Ngủ ngon nha! Mai gặp lại! = Đang chạy mà chúc ngủ
+- おめでとう！もう終わり！ = Chúc mừng! Hết rồi! = Chưa tới đích mà
+二位だった！一位じゃないけど、一人抜いたよ！ = Em về nhì! Không phải nhất nhưng em vượt được một bạn! ~cuoi
+! Haruto về thứ mấy? = Thứ hai = Thứ nhất = Thứ ba
+お兄ちゃん、来年も来てくれる？ = Năm sau anh lại tới nữa không?
+* 約束するよ。指切り！ = Anh hứa. Ngoéo tay nào! >> 指切りげんまん！うそついたら針千本のーます！ = Ngoéo tay thề nhé! Nói dối là nuốt nghìn cây kim! ~cuoi
+* 来年も町にいたら、必ず行くよ。 = Năm sau còn ở phố này thì anh nhất định tới. >> ずっといてよ！ = Anh ở đây mãi đi!
+t 運動会 うんどうかい hội thao
+t 抜く ぬく vượt qua
+t 指切り ゆびきり ngoéo tay hứa

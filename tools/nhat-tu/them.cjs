@@ -19,8 +19,7 @@ const CUM = `袋はいりません|không cần túi
 ご縁|duyên, cơ duyên
 やったー|hoan hô!
 やった！|hoan hô!
-ミン|Minh (tên bạn)
-ラン|Lan (tên bạn)
+フン|Hùng (tên bạn)
 ドン|"tùng" (đánh vào mặt trống)
 カッ|"cắc" (gõ vào vành trống)
 足りません|không đủ|足りる
@@ -148,7 +147,7 @@ const CUM = `袋はいりません|không cần túi
 こほん|e hèm (tiếng hắng giọng)
 ジンジャーエール|nước gừng có ga
 ウーロン茶|trà ô long
-ビタミンC|vitamin C
+ビタフンC|vitamin C
 そっか|ra vậy, thế à
 あいよ|có ngay! (thân mật)
 はいよ|đây, có ngay!
@@ -963,7 +962,7 @@ const THEM = `男|nam, đàn ông
 ハンガー|móc áo
 ハンサム|đẹp trai
 ばかり|toàn là, chỉ
-ビタミン|vitamin
+ビタフン|vitamin
 一人様|một người (lịch sự)
 行ける|đi được
 笑う|cười
@@ -989,4 +988,5 @@ const THEM = `男|nam, đàn ông
 さっき|lúc nãy`.split('\n').map(d => d.split('|'));
 /* câu ghép lúc chơi (việc làm thêm, lớp học) để từ trong đó cũng tra được */
 const EXTRA = ['{毎日|まいにち}{学校|がっこう}へ{行|い}きます。', '{朝|あさ}ごはんを{食|た}べます。', '{図書館|としょかん}で{本|ほん}を{読|よ}みます。', '{部屋|へや}に{猫|ねこ}がいます。', '{友達|ともだち}と{映画|えいが}を{見|み}ました。', '{七時|しちじ}に{起|お}きます。', 'バスで{来|き}ました。', '{私|わたし}は{学生|がくせい}です。', '{日本語|にほんご}が{好|す}きです。', '{九時|くじ}から{五時|ごじ}まで{働|はたら}きます。', 'これは{私|わたし}の{傘|かさ}です。', '{電車|でんしゃ}に{乗|の}ります。', '{公園|こうえん}を{散歩|さんぽ}します。', '{母|はは}に{電話|でんわ}をかけます。', '{雨|あめ}が{降|ふ}っています。', 'おにぎりは{温|あたた}めてください。', '{袋|ふくろ}はいりません。', '{袋|ふくろ}もお{願|ねが}いします。', '{醤油|しょうゆ}ラーメン、{麺|めん}は{硬|かた}め、{卵|たまご}とチャーシューのせ、のり{抜|ぬ}き！', '{麺|めん}は{普通|ふつう}！', 'まもなく、{二番線|にばんせん}に、{海|うみ}の{浜|はま}{行|い}きの{電車|でんしゃ}がまいります。', '{燃|も}えるゴミの{日|ひ}です。', '{大人|おとな}{二枚|にまい}と{子供|こども}{一枚|いちまい}お{願|ねが}いします。'];
+/* từ của cốt truyện một năm: nam.txt, phần CUM là cụm để nguyên, phần THEM là nghĩa thêm */ { const [c, t] = require('fs').readFileSync(__dirname + '/nam.txt', 'utf8').split('\nTHEM\n').map(x => x.replace(/^CUM\n/, '').split('\n').filter(Boolean).map(d => d.split('|'))); CUM.push(...c.filter(d => !CUM.some(q => q[0] === d[0]))); THEM.push(...t.filter(d => !THEM.some(q => q[0] === d[0]))); }
 module.exports = { CUM, THEM, EXTRA };

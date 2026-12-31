@@ -1,0 +1,219 @@
+@bus
+v Xe buýt mở cửa sau. Lên xe, bạn rút một tờ phiếu nhỏ ghi số.
+taixe: 発車します。おつかまりください。 = Xe chạy đây. Xin quý khách bám chắc.
+! おつかまりください nghĩa là gì? = Xin bám chắc = Xin xuống xe = Xin trả tiền
+t 整理券 せいりけん phiếu ghi số bến lên
+@bus
+taixe: 次は、市役所前。市役所前です。お降りの方はボタンを押してください。 = Bến tới là Trước tòa thị chính. Quý khách xuống xin bấm nút.
+? Muốn xuống thì làm gì?
++ ボタンを押します。 = Bấm nút.
+- ボタンを付けます。 = Đính cúc áo. = ボタン cũng là cúc áo, nhưng bấm nút là 押す
+- ボタンを食べます。 = Ăn cái nút. = 食べる là ăn
+t 押す おす bấm, đẩy
+@bus
+v Bạn ngồi xuống, chợt thấy tấm dán màu bạc: 優先席.
+! 優先席 là ghế gì? = Ghế ưu tiên cho người già, bà bầu, người bệnh = Ghế đắt tiền = Ghế của tài xế
+v Bạn đứng dậy nhường chỗ. Một bà cụ gật đầu cảm ơn.
+t 優先席 ゆうせんせき ghế ưu tiên
+@bus
+? Hỏi tài xế: xe có tới bến này không?
++ すみません、駅前まで行きますか。 = Xin lỗi, xe có tới trước ga không ạ?
+- すみません、駅前まで生きますか。 = Xin lỗi, xe có sống tới trước ga không ạ? = 生きる là sống, đọc cũng là いきます
+- すみません、駅前まで泳ぎますか。 = Xin lỗi, xe có bơi tới trước ga không ạ? = 泳ぐ là bơi
+taixe: はい、参りますよ。運賃は降りる時にお願いします。 = Có ạ. Tiền xe xin trả lúc xuống.
+t 運賃 うんちん tiền xe
+@giat
+v Máy giặt tự động. Trên máy có ba nút: 標準, 毛布, 念入り.
+! Giặt quần áo bình thường thì chọn nút nào? = 標準 (tiêu chuẩn) = 毛布 (chăn) = 念入り (giặt thật kỹ)
+t 標準 ひょうじゅん tiêu chuẩn
+t 毛布 もうふ chăn
+@giat
+v Có người quên quần áo trong máy. Một chị đang chờ, vẻ khó xử.
+chigiat: これ、出してもいいのかしら…。 = Cái này lấy ra được không nhỉ…
+? Trả lời
++ そこのかごに入れておけば、大丈夫だと思いますよ。 = Tôi nghĩ để vào giỏ đằng kia là được ạ.
+- そこの川に入れておけば、大丈夫だと思いますよ。 = Tôi nghĩ thả xuống sông đằng kia là được ạ. = 川 là sông
+- もう一度洗えば、大丈夫だと思いますよ。 = Tôi nghĩ giặt lại lần nữa là được ạ. = Tốn tiền của chị ấy quá
+t かご かご cái giỏ
+@atm
+v Màn hình ATM hiện các nút: お引き出し, お預け入れ, 残高照会, お振り込み.
+! Muốn rút tiền thì bấm nút nào? = お引き出し = お預け入れ = 残高照会
+! Muốn xem còn bao nhiêu tiền thì bấm nút nào? = 残高照会 = お振り込み = お引き出し
+t 引き出し ひきだし rút tiền
+t 残高 ざんだか số dư
+@atm
+v Máy hỏi: 暗証番号を入力してください.
+! Máy bảo làm gì? = Nhập mã số bí mật = Nhập số điện thoại = Đút thẻ vào
+v Có người đứng sát sau lưng. Bạn lấy tay che bàn phím.
+t 入力 にゅうりょく nhập vào
+@atm
+v Máy báo: カードのお取り忘れにご注意ください.
+! Máy nhắc điều gì? = Đừng quên lấy thẻ = Thẻ đã hết hạn = Hết tiền trong máy
+t 取り忘れ とりわすれ quên lấy
+@hat
+ren: 飲み物は、内線電話で注文してね。 = Nước uống thì gọi bằng điện thoại nội bộ nhé.
+? Gọi điện đặt nước
++ 二番の部屋です。ウーロン茶を二つお願いします。 = Phòng số hai ạ. Cho tôi hai ly trà ô long.
+- 二番の部屋です。ウーロン茶に二回お願いします。 = Phòng số hai ạ. Tôi xin trà ô long hai lần. = Đếm ly nước thì dùng 二つ
+- 二番の部屋です。二人とも歌えません。 = Phòng số hai ạ. Cả hai đều không hát được. = Người ta hỏi nước uống
+t 内線 ないせん đường dây nội bộ
+@hat
+ren: 終了十分前です。延長しますか？ = Còn mười phút là hết giờ. Có gia hạn không?
+* 三十分だけ延長でお願いします。 = Cho gia hạn ba mươi phút thôi. >> りょうかーい。喉、大事にね。 = Rõ. Giữ cổ họng nhé. ~cuoi
+* いえ、もう出ます。 = Không, bọn mình ra đây. >> じゃあ、最後の一曲、全力で！ = Vậy bài cuối, hết sức mình nhé! ~cuoi
+t 延長 えんちょう gia hạn
+@hat
+ren: 今日はマイクの調子が悪くて…。変な音がしたら言って。 = Hôm nay micro hơi trục trặc… Có tiếng lạ thì báo mình.
+! 調子が悪い nghĩa là gì? = Trục trặc, không ổn = Giọng hay = Hết pin
+t 調子 ちょうし tình trạng
+@onsen
+v Trước hai tấm rèm: 男 màu xanh, 女 màu đỏ.
+! Hùng vào cửa nào? = 男 = 女 = 非常口
+v Bạn dội nước ấm lên người rồi mới bước vào bồn. Hơi nước tỏa lên, ngoài cửa sổ là ruộng lúa.
+ongtam: ふう…極楽、極楽。 = Phù… sướng như tiên. ~cuoi
+t 極楽 ごくらく cõi cực lạc, sướng quá
+@onsen
+ongtam: 兄ちゃん、初めてかい？長く入りすぎると、のぼせるぞ。 = Cậu mới tới lần đầu hả? Ngâm lâu quá là choáng đấy.
+! のぼせる nghĩa là gì? = Choáng váng vì ngâm nước nóng lâu = Leo núi = Buồn ngủ
+* じゃあ、そろそろ出ます。 = Vậy cháu ra đây ạ. >> 出たら牛乳だ。腰に手を当ててな！ = Ra rồi thì uống sữa. Chống tay lên hông mà uống! ~cuoi
+* もう少しだけ入ります。 = Cháu ngâm thêm chút nữa ạ. >> 若いねえ。わしは先に上がるよ。 = Trẻ khỏe ghê. Tôi lên trước đây.
+t のぼせる のぼせる choáng vì nóng
+@onsen
+v Bồn ngoài trời. Trên bảng ghi: 露天風呂 38度.
+! 露天風呂 là gì? = Bồn tắm ngoài trời = Bồn nước lạnh = Phòng thay đồ
+v Tuyết, hoa, hay trăng: mỗi mùa ngâm mình ở đây lại thấy một thứ khác.
+t 露天風呂 ろてんぶろ bồn tắm ngoài trời
+@kaisha
+v Điện thoại reo. Anh Nishikawa ra hiệu: "Em nghe đi."
+khachdt: 田村と申しますが、山本課長はいらっしゃいますか。 = Tôi tên là Tamura, trưởng phòng Yamamoto có đó không ạ?
+? Trưởng phòng đang đi vắng, trả lời thế nào?
++ 申し訳ございません。山本はただいま席を外しております。 = Xin lỗi ạ. Yamamoto hiện không có ở chỗ ngồi.
+- 山本課長様は、いらっしゃいません。 = Ngài trưởng phòng Yamamoto không có ở đây ạ. = Nói với người ngoài thì không gọi sếp mình bằng 様
+- 山本？知りません。 = Yamamoto? Không biết. = Mất hợp đồng luôn
+t 席を外す せきをはずす rời chỗ ngồi
+@kaisha
+khachdt: では、お戻りになりましたら、お電話をいただけますか。 = Vậy khi ông ấy về, gọi lại cho tôi được không ạ?
+? Ghi lại lời nhắn
++ かしこまりました。念のため、お電話番号をお願いいたします。 = Vâng ạ. Cho chắc, xin quý khách cho số điện thoại ạ.
+- かしこまりました。念のため、お誕生日をお願いいたします。 = Vâng ạ. Cho chắc, xin quý khách cho ngày sinh ạ. = 誕生日 là ngày sinh
+- わかった。後でね。 = Biết rồi. Lát nha. = Suồng sã quá
+! 念のため nghĩa là gì? = Cho chắc = Vì tức giận = Hằng năm
+t 念のため ねんのため cho chắc
+@kaisha
+nishi: コピー、二十部。両面で、左上をホチキス留めね。 = Photo hai mươi bản. In hai mặt, bấm ghim góc trên trái nhé.
+! Phải làm gì? = 20 bản, hai mặt, ghim góc trên trái = 12 bản, một mặt, không ghim = 20 bản, một mặt, ghim góc phải
+? Xác nhận lại
++ 両面で二十部、左上留めですね。 = Hai mặt, hai mươi bản, ghim góc trên trái đúng không ạ.
+- 両手で二十部、左足留めですね。 = Hai tay, hai mươi bản, ghim chân trái đúng không ạ. = 両手 là hai tay, 左足 là chân trái
+- 両親で二十部、左利きですね。 = Bố mẹ, hai mươi bản, thuận tay trái đúng không ạ. = 両親 là bố mẹ
+t 両面 りょうめん hai mặt
+@kaisha
+yamamoto: この資料、明日の朝までに要点を三つにまとめてください。 = Tài liệu này, trước sáng mai tóm lại thành ba ý chính giúp tôi.
+? Nhận việc
++ 承知しました。夕方までに一度お見せします。 = Vâng ạ. Trước chiều tôi sẽ đưa anh xem một lượt.
+- 了解っす。 = Ô kê. = Với sếp thì không được
+- 三つは多いです。一つにします。 = Ba ý nhiều quá. Tôi làm một thôi. = Đừng mặc cả với việc
+! 要点 nghĩa là gì? = Ý chính = Điểm thi = Điểm hẹn
+t 要点 ようてん ý chính
+t まとめる まとめる tóm lại
+@kaisha
+v Email từ Việt Nam: chuyến hàng cà phê tới trễ hai ngày. Phải báo cho khách Nhật.
+? Viết câu xin lỗi trong email
++ 納品が二日遅れる見込みです。ご迷惑をおかけし、申し訳ございません。 = Dự kiến giao hàng trễ hai ngày. Xin lỗi vì đã gây phiền cho quý công ty.
+- 納品が二日遅れます。仕方ないです。 = Giao hàng trễ hai ngày. Đành chịu. = Thiếu lời xin lỗi
+- 納豆が二日遅れる見込みです。 = Dự kiến món natto trễ hai ngày. = 納豆 là đậu lên men, giao hàng là 納品
+t 納品 のうひん giao hàng
+t 迷惑 めいわく phiền phức
+@kaisha
+nishi: お客様から苦情の電話だ。「注文と違う豆が届いた」って。 = Khách gọi phàn nàn. "Hạt cà phê giao tới khác với đơn đặt".
+? Bước đầu tiên khi khách phàn nàn
++ ご不便をおかけして申し訳ございません。詳しくお聞かせください。 = Xin lỗi vì sự bất tiện ạ. Xin quý khách cho biết cụ thể.
+- それは本当ですか。証拠はありますか。 = Có thật không? Có bằng chứng không? = Nghi ngờ khách ngay thì hỏng
+- 私の担当ではありません。 = Không phải phần việc của tôi. = Đẩy qua đẩy lại càng giận
+nishi: うん、まず聞く。直すのはその後。 = Đúng rồi, nghe trước đã. Sửa là chuyện sau. ~cuoi
+t 苦情 くじょう lời phàn nàn
+@kaisha
+v Có khách người Việt tới. Trưởng phòng nhờ bạn phiên dịch.
+yamamoto: 「長い目で見て、お互いに利益のある関係を築きたい」と伝えてください。 = Cậu dịch giúp: "Chúng tôi muốn xây dựng quan hệ có lợi cho cả hai về lâu dài".
+! 長い目で見る nghĩa là gì? = Nhìn về lâu dài = Có mắt dài = Nhìn chằm chằm
+? Dịch lại lời khách: "Chúng tôi cũng nghĩ vậy"
++ 「私どもも同じ考えです」とおっしゃっています。 = Khách nói "chúng tôi cũng nghĩ như vậy" ạ.
+- 「私どもは子供です」とおっしゃっています。 = Khách nói "chúng tôi là trẻ con" ạ. = 子供 là trẻ con, 私ども là chúng tôi (khiêm nhường)
+- 「もう帰りたい」とおっしゃっています。 = Khách nói "muốn về rồi" ạ. = Khách đâu có nói thế
+t 利益 りえき lợi ích
+t 築く きずく xây dựng
+@kaisha
+nishi: 有休、取ったことある？遠慮しないで申請しなよ。 = Em nghỉ phép có lương lần nào chưa? Đừng ngại, cứ xin đi.
+? Xin nghỉ phép
++ 来週の金曜日、有給休暇をいただきたいのですが。 = Thứ sáu tuần sau tôi muốn xin nghỉ phép có lương ạ.
+- 来週の金曜日、会社を休みにしてください。 = Thứ sáu tuần sau cho cả công ty nghỉ đi ạ. = Xin cho mình thôi
+- 明日から来ません。よろしく。 = Từ mai tôi không tới. Nhờ nhé. = Đó là bỏ việc
+t 有給休暇 ゆうきゅうきゅうか nghỉ phép có lương
+@kaisha
+v Sáu giờ chiều. Mọi người vẫn ngồi làm. Bạn đã xong việc.
+? Về trước, nói gì?
++ お先に失礼します。 = Tôi xin phép về trước ạ.
+- お先に疲れました。 = Tôi mệt trước rồi ạ. = Câu quen thuộc là お先に失礼します
+- 皆さん、まだいるんですか。 = Mọi người vẫn còn đây à? = Nghe như chế giễu
+nishi: お疲れさまでした！ = Em vất vả rồi! ~cuoi
+t お先に おさきに trước (người khác)
+@inari
+v Hàng cổng đỏ nhỏ xếp nối nhau. Hai con cáo đá quàng yếm đỏ nhìn bạn.
+! Đền Inari thờ thần gì? = Thần lúa gạo, buôn bán may mắn = Thần biển = Thần tình yêu
+v Có người đã đặt một miếng đậu rán. Nghe nói cáo rất thích món này.
+t 狐 きつね con cáo
+@inari
+v Trên tấm thẻ gỗ ai đó viết: 家族みんなが健康でありますように.
+! Người đó ước gì? = Cả nhà mạnh khỏe = Trúng số = Thi đỗ
+t 健康 けんこう sức khỏe
+t 絵馬 えま thẻ gỗ viết điều ước
+@gasu
+nvxang: いらっしゃいませー！レギュラー満タンですか？…あっ、お客様、自転車ですね。 = Mời vào ạ! Đổ đầy xăng thường không ạ? …A, quý khách đi xe đạp ạ. ~ngac
+? Nói lý do ghé
++ タイヤの空気を入れたいんですが。 = Tôi muốn bơm lốp xe ạ.
+- タイヤの空を入れたいんですが。 = Tôi muốn bỏ bầu trời của lốp xe vào ạ. = 空 là bầu trời, không khí là 空気
+- タイヤにガソリンを入れたいんですが。 = Tôi muốn đổ xăng vào lốp xe ạ. = Xe đạp mà
+nvxang: どうぞどうぞ、無料ですよ！ = Mời anh, miễn phí mà! ~cuoi
+t 満タン まんタン đầy bình
+t 空気 くうき không khí
+@gasu
+v Trên bảng: レギュラー 172, ハイオク 183, 軽油 151.
+! 軽油 là gì? = Dầu diesel = Dầu ăn = Xăng rẻ nhất cho mọi xe
+v Nghe tên tưởng là "dầu nhẹ" cho xe nhỏ, nhưng đổ nhầm là hỏng máy.
+t 軽油 けいゆ dầu diesel
+@hoikuen
+v Bên trong, bọn trẻ đang hát. Cô giáo vẫy tay với bạn.
+cogiao: 「さようなら」のご挨拶、できるかな？せーの！ = Các con chào tạm biệt được không nào? Hai, ba! ~cuoi
+v "せんせい、さようなら! みなさん、さようなら!"
+! せーの dùng khi nào? = Khi mọi người cùng làm một lúc = Khi xin lỗi = Khi ăn xong
+t せーの せーの hai ba nào
+@hoikuen
+v Trước cổng dán tờ giấy: 本日、水ぼうそうが出ています.
+! Tờ giấy báo gì? = Hôm nay có bé bị thủy đậu = Hôm nay có bán súng nước = Hôm nay cúp nước
+t 水ぼうそう みずぼうそう thủy đậu
+@manshon
+v Bảng tin: 〇月〇日 9時から12時 断水します.
+! 断水 nghĩa là gì? = Cắt nước = Cắt điện = Sửa thang máy
+v Phải trữ nước trước chín giờ.
+t 断水 だんすい cắt nước
+@manshon
+v Bảng tin: 上の階の足音について、苦情が寄せられています.
+! Tờ giấy nói về chuyện gì? = Tiếng bước chân ở tầng trên = Đôi giày bị mất = Thi chạy bộ
+t 足音 あしおと tiếng bước chân
+@manshon
+v Bảng tin: 不審者にご注意ください. 戸締まりを忘れずに.
+! 戸締まり nghĩa là gì? = Khóa cửa cẩn thận = Mở cửa sổ = Dọn nhà
+t 不審者 ふしんしゃ người khả nghi
+t 戸締まり とじまり khóa cửa nẻo
+@juku
+v Học sinh cấp hai ngồi kín lớp dù đã tối. Trên tường dán: 目指せ！第一志望.
+! 目指せ！第一志望 nghĩa là gì? = Hãy nhắm tới nguyện vọng một = Đừng ngủ trong lớp = Giảm học phí
+hocsinh: お兄さん、「頑張る」ってベトナム語で何て言うの？ = Anh ơi, "ganbaru" tiếng Việt nói thế nào?
+* 「Cố lên」だよ。 = Là "Cố lên" đó. >> コーレン！かっこいい！ = Kōren! Ngầu quá! ~cuoi
+* 一言では言えないなあ。 = Một từ thì khó nói lắm. >> えー、国語の先生みたい。 = Ơ, y như thầy dạy văn. ~cuoi
+t 第一志望 だいいちしぼう nguyện vọng một
+@juku
+v Trên bảng còn dòng chữ: 塵も積もれば山となる.
+! Câu tục ngữ này gần với câu nào? = Góp gió thành bão = Nước chảy đá mòn = Chó treo mèo đậy
+v Mỗi ngày vài từ thôi, một năm sau sẽ thành núi.
+t 塵 ちり bụi

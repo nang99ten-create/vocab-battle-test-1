@@ -1,0 +1,164 @@
+@c2_1 8 Tháng 5: Thành người của phố | yen 500 quen 20 tim okada
+> 今日は市役所に行く日だよ。引っ越したら、14日以内に届けを出さないといけないの。 = Hôm nay là ngày đi tòa thị chính đó. Chuyển nhà thì trong vòng 14 ngày phải nộp giấy khai báo.
+> 駅前で待ってるね！ = Mình đợi ở trước ga nhé!
+# noi linh Gặp Linh ở trước ga
+おはよう！在留カードとパスポート、持ってきた？ = Chào buổi sáng! Thẻ cư trú với hộ chiếu, mang theo chưa? ~cuoi
+? Trả lời: có mang rồi
++ うん、両方持ってきたよ。 = Ừ, mang cả hai rồi.
+- うん、両方忘れてきたよ。 = Ừ, quên cả hai rồi. = 忘れる là quên, trái nghĩa rồi
+- うん、両方食べてきたよ。 = Ừ, ăn cả hai rồi. = 食べる là ăn
+よし。市役所は新しい町、シンマチにあるの。東へまっすぐ。一緒に行こう！ = Tốt. Tòa thị chính ở khu mới Shinmachi, cứ thẳng hướng đông. Đi cùng nhau nào! ~cuoi
+t 市役所 しやくしょ tòa thị chính
+t 在留カード ざいりゅうカード thẻ cư trú
+# noi okada+dan Theo Linh sang tòa thị chính, gặp chị Okada ở quầy số 1
+いらっしゃいませ。本日はどのようなご用件でしょうか。 = Kính chào quý khách. Hôm nay quý khách cần việc gì ạ?
+? Nói: tôi muốn nộp giấy khai báo chuyển đến
++ 転入届を出したいんですが。 = Tôi muốn nộp giấy khai báo chuyển đến ạ.
+- 婚姻届を出したいんですが。 = Tôi muốn nộp giấy đăng ký kết hôn ạ. = 婚姻届 là giấy kết hôn, bạn cưới ai đâu
+- 落とし物を出したいんですが。 = Tôi muốn nộp đồ nhặt được ạ. = 落とし物 là đồ đánh rơi, nộp ở đồn cảnh sát
+かしこまりました。では、こちらの用紙にご記入ください。 = Tôi hiểu rồi ạ. Vậy mời anh điền vào tờ này.
+g tennyu
+! Trong tờ giấy, 旧住所 là gì? = Địa chỉ cũ = Địa chỉ mới = Số điện thoại
+t 転入届 てんにゅうとどけ giấy khai báo chuyển đến
+t 記入 きにゅう điền vào
+お書きいただけましたか。世帯主はご本人ですね。 = Anh viết xong chưa ạ? Chủ hộ là chính anh đúng không ạ?
+? Xác nhận: vâng, tôi sống một mình
++ はい、一人暮らしです。 = Vâng, tôi sống một mình.
+- はい、一人っ子です。 = Vâng, tôi là con một. = 一人っ子 là con một trong nhà
+- はい、一人前です。 = Vâng, một suất ạ. = 一人前 là một suất ăn
+国民健康保険の手続きも、このままご案内しますね。 = Thủ tục bảo hiểm y tế quốc dân, tôi hướng dẫn luôn nhé.
+t 世帯主 せたいぬし chủ hộ
+t 手続き てつづき thủ tục
+# noi okada Làm thẻ bảo hiểm y tế với chị Okada
+保険に入ると、病院の支払いが三割で済みます。 = Vào bảo hiểm thì tiền bệnh viện chỉ phải trả ba phần mười thôi ạ.
+! Có bảo hiểm thì tự trả bao nhiêu? = 30 phần trăm = 70 phần trăm = 3.000 yên mỗi lần
+? Hỏi: khi nào phải đóng tiền?
++ 保険料はいつ払えばいいですか。 = Tiền bảo hiểm thì khi nào phải đóng ạ?
+- 保険料はどこで食べればいいですか。 = Tiền bảo hiểm thì ăn ở đâu ạ? = 食べる là ăn, 払う mới là trả tiền
+- 保険料は誰に怒ればいいですか。 = Tiền bảo hiểm thì nên giận ai ạ? = 怒る là nổi giận
+納付書をお送りしますので、毎月の月末までにお願いします。学生さんは減額もできますよ。 = Chúng tôi sẽ gửi phiếu đóng tiền, xin đóng trước cuối mỗi tháng. Sinh viên còn được giảm nữa ạ. ~cuoi
+? Hỏi thêm: giảm thì làm thế nào?
++ 減額の申請もここでできますか。 = Xin giảm cũng làm ở đây được ạ?
+- 減量の相談もここでできますか。 = Tư vấn giảm cân cũng làm ở đây được ạ? = 減量 là giảm cân, 減額 mới là giảm tiền
+- 減点の理由もここで聞けますか。 = Hỏi lý do bị trừ điểm cũng ở đây ạ? = 減点 là trừ điểm
+はい、この紙一枚で大丈夫です。お疲れさまでした。 = Vâng, chỉ cần một tờ này là được. Anh vất vả rồi.
+g hoken
+t 納付書 のうふしょ phiếu đóng tiền
+t 減額 げんがく giảm số tiền
+
+@c2_2 9 Con dấu và tài khoản ngân hàng | yen 1500 quen 20 tim ono
+> 学校の奨学金、銀行の口座がないともらえないよ。 = Học bổng của trường, không có tài khoản ngân hàng là không nhận được đâu.
+> 口座を作る前に、はんこを作っておいて。商店街のはんこ屋さん、安いよ。 = Trước khi mở tài khoản thì làm sẵn con dấu nhé. Tiệm con dấu trong phố có mái, rẻ lắm.
+# mua hanko hanko Làm con dấu ở tiệm はんこ trong phố có mái
+# noi ono Đem con dấu tới ngân hàng Hinata, gặp chị Ono
+お待たせいたしました。二十三番のお客様。 = Xin lỗi để anh đợi. Mời khách số hai mươi ba.
+? Nói: tôi muốn mở tài khoản
++ 口座を開きたいのですが。 = Tôi muốn mở tài khoản ạ.
+- 窓を開けたいのですが。 = Tôi muốn mở cửa sổ ạ. = 窓 là cửa sổ
+- 会議を開きたいのですが。 = Tôi muốn mở cuộc họp ạ. = 会議 là cuộc họp
+ありがとうございます。普通預金でよろしいですか。 = Cảm ơn anh. Tài khoản tiền gửi thường đúng không ạ?
+t 口座 こうざ tài khoản
+t 普通預金 ふつうよきん tiền gửi không kỳ hạn
+では、ご本人確認書類とご印鑑をお願いします。 = Vậy cho tôi xin giấy tờ tùy thân và con dấu ạ.
+v Bạn đưa thẻ cư trú và con dấu mới làm.
+暗証番号は四桁です。お誕生日など、分かりやすい番号は避けてください。 = Mã số bí mật gồm bốn chữ số. Xin tránh những số dễ đoán như ngày sinh ạ.
+! Chị Ono dặn gì về mã số? = Đừng dùng ngày sinh = Phải dùng ngày sinh = Phải đọc to cho chị nghe
+? Hỏi: thẻ thì khi nào có?
++ キャッシュカードはいつ届きますか。 = Thẻ ngân hàng thì khi nào tới ạ?
+- キャッシュカードはいつ踊りますか。 = Thẻ ngân hàng thì khi nào nhảy múa ạ? = 踊る là múa, 届く mới là được giao tới
+- キャッシュカードはいつ生まれますか。 = Thẻ ngân hàng thì khi nào sinh ra ạ? = 生まれる là sinh ra
+一週間ほどで、書留でお送りします。通帳は今お渡しします。 = Khoảng một tuần, chúng tôi gửi thư bảo đảm. Còn sổ thì tôi đưa luôn bây giờ.
+g tsucho
+t 暗証番号 あんしょうばんごう mã số bí mật
+t 書留 かきとめ thư bảo đảm
+
+@c2_3 10 Điện thoại nói nhanh như gió | yen 500 quen 20 tim fujita
+> そろそろ日本の電話番号がいるね。シンマチのスマホショップ、店員さんの話がすごく速いから気をつけて！ = Đến lúc cần số điện thoại Nhật rồi. Tiệm điện thoại ở Shinmachi, nhân viên nói nhanh kinh khủng, cẩn thận nhé!
+# noi fujita Tới tiệm điện thoại Tsunagaru gặp anh Fujita
+いらっしゃいませ！ただいまですと基本料が半年間半額でデータは繰り越し可能でして… = Kính chào quý khách! Hiện tại thì phí cơ bản giảm nửa trong nửa năm, còn dung lượng thì chuyển sang tháng sau được ạ…
+? Nhờ anh ấy nói chậm lại
++ すみません、もう少しゆっくり話していただけますか。 = Xin lỗi, anh nói chậm lại một chút được không ạ?
+- すみません、もう少し速く走っていただけますか。 = Xin lỗi, anh chạy nhanh hơn một chút được không ạ? = 走る là chạy
+- すみません、もう少し高くしていただけますか。 = Xin lỗi, anh làm cho đắt hơn chút được không ạ? = 高い là đắt, bạn không muốn vậy đâu
+あっ、失礼しました！ゆっくり、ですね。 = A, tôi xin lỗi! Chậm lại, đúng không ạ. ~cuoi
+月に何ギガぐらい使いますか。 = Mỗi tháng anh dùng khoảng bao nhiêu GB?
+* 動画をよく見るので、多めがいいです。 = Tôi hay xem video nên muốn nhiều một chút. >> でしたら、20ギガのプランですね。 = Vậy thì gói 20 GB ạ.
+* あまり使わないので、一番安いのでお願いします。 = Tôi không dùng mấy nên cho tôi gói rẻ nhất. >> でしたら、3ギガのプランで十分です。 = Vậy thì gói 3 GB là đủ ạ.
+* よく分からないので、おすすめを教えてください。 = Tôi không rõ lắm, anh gợi ý giúp tôi. >> 学生さんなら、学割の10ギガが人気です。 = Sinh viên thì gói 10 GB giá học sinh được chọn nhiều ạ.
+こちらが契約の内容です。お確かめください。 = Đây là nội dung hợp đồng. Anh kiểm tra giúp ạ.
+g keitai
+! Hủy hợp đồng thì sao? = Không mất phí = Mất 10.000 yên = Không được hủy
+? Hỏi lại cho chắc: hủy lúc nào cũng được chứ?
++ いつ解約しても、お金はかかりませんね？ = Hủy lúc nào cũng không mất tiền đúng không ạ?
+- いつ解答しても、点数は同じですね？ = Trả lời lúc nào thì điểm cũng như nhau đúng không ạ? = 解答 là trả lời bài thi
+- いつ解散しても、みんな帰りますね？ = Giải tán lúc nào thì mọi người cũng về đúng không ạ? = 解散 là giải tán
+はい、違約金はございません。ご契約ありがとうございます！ = Vâng, không có tiền phạt. Cảm ơn anh đã ký hợp đồng! ~cuoi
+t 契約 けいやく hợp đồng
+t 解約 かいやく hủy hợp đồng
+t 違約金 いやくきん tiền phạt vi phạm
+# noi linh Báo số điện thoại mới cho Linh
+どうだった？速かったでしょ。 = Sao rồi? Nhanh lắm đúng không? ~cuoi
+? Kể: nhờ nói chậm lại nên hiểu được
++ ゆっくり話してもらったから、分かったよ。 = Được nói chậm cho nên mình hiểu.
+- ゆっくり寝てもらったから、分かったよ。 = Được ngủ từ từ cho nên mình hiểu. = 寝る là ngủ
+- ゆっくり食べてもらったから、分かったよ。 = Được ăn từ từ cho nên mình hiểu. = 食べる là ăn
+すごい！聞き返せる人が、一番早く上手になるんだよ。 = Giỏi quá! Người dám hỏi lại là người giỏi lên nhanh nhất đó. ~cuoi
+t 聞き返す ききかえす hỏi lại
+
+@c2_4 11 Bà Umeda và bãi rác | yen 700 quen 25 tim umeda
+> 大変！朝、ゴミ置き場で梅田さんがあなたの袋を持って立ってる… = Gay rồi! Sáng nay bà Umeda cầm túi rác của bạn đứng ở chỗ đổ rác kìa…
+> 早く行って謝ったほうがいいよ。 = Bạn nên ra xin lỗi sớm đi.
+# noi umeda Tới chỗ đổ rác gần nhà trọ gặp bà Umeda
+ちょっと、あなた！このゴミ、あなたのでしょう。 = Này, cậu kia! Rác này của cậu đúng không? ~ngac
+今日は燃えるゴミの日ですよ。ペットボトルが入ってます。それに袋も違う！ = Hôm nay là ngày rác cháy được. Trong này có chai nhựa. Mà túi cũng sai nữa!
+? Xin lỗi cho đàng hoàng
++ 申し訳ありません。よく分かっていませんでした。 = Cháu xin lỗi ạ. Cháu chưa hiểu rõ.
+- しょうがないですね。誰でも間違えますよ。 = Đành chịu thôi. Ai mà chẳng nhầm. = Câu này để người bị hại nói, mình nói là vô lễ
+- お疲れさまでした。お先に失礼します。 = Bác vất vả rồi. Cháu xin về trước. = Nói vậy là bỏ đi giữa chừng
+…まあ、来たばかりなら仕方ないわね。これを見なさい。 = …Thôi, mới tới thì cũng khó trách. Xem cái này đi.
+g gomi
+! Chai nhựa đổ ngày nào? = Thứ tư = Thứ hai = Thứ bảy
+袋は市の指定のものを使うこと。スーパーで売ってます。朝八時までに出すこと。いいですね？ = Túi thì phải dùng loại thành phố quy định, siêu thị có bán. Phải đem ra trước tám giờ sáng. Rõ chưa?
+t 燃えるゴミ もえるゴミ rác cháy được
+t 指定 してい quy định, chỉ định
+t 分別 ぶんべつ phân loại rác
+# mua gomibukuro supa Mua ゴミ袋 quy định ở siêu thị Marutoku
+# dua umeda gomibukuro Phân loại lại rác rồi cho bà Umeda xem
+あら、ちゃんと指定の袋ね。分け方も合ってる。 = Ồ, đúng túi quy định rồi. Phân loại cũng đúng.
+? Nói: từ giờ cháu sẽ chú ý
++ これからは気をつけます。教えてくださってありがとうございました。 = Từ giờ cháu sẽ chú ý. Cảm ơn bác đã chỉ cho cháu ạ.
+- これからは気にしません。放っておいてください。 = Từ giờ cháu không bận tâm nữa. Xin để cháu yên. = Nghe rất bướng, 気をつける mới là chú ý
+- これからは気が重いです。教えてくれなければよかった。 = Từ giờ cháu thấy nặng nề. Giá bác đừng chỉ. = Nghe như trách ngược lại
+素直でよろしい。…あなた、名前は？ = Ngoan ngoãn thế là tốt. …Cháu tên gì? ~cuoi
+%tです。ベトナムから来ました、でしょう？知ってるわよ。大家の田中さんがいつも自慢してるもの。 = "Cháu là %v, đến từ Việt Nam" phải không? Bác biết chứ. Bà chủ nhà Tanaka lúc nào cũng khoe mà. ~cuoi
+v Người khó tính nhất phố vừa mỉm cười. Hình như bà không ghét bạn.
+t 素直 すなお ngoan ngoãn, thật thà
+t 自慢 じまん khoe, tự hào
+
+@c2_5 12 Tấm ảnh trong vali | yen 500 quen 25 tim watanabe
+> 荷物の整理は終わった？さっき言ってた古い写真、公園の渡辺さんに見せてみたら？ = Dọn hành lý xong chưa? Tấm ảnh cũ bạn vừa kể, thử đưa ông Watanabe ở công viên xem sao?
+> この町のことなら何でも知ってる人だよ。 = Chuyện của phố này thì cái gì ông cũng biết.
+# toi tro Về nhà trọ, mở vali lấy tấm ảnh cũ của bà ngoại
+v Dưới đáy vali là phong bì bà ngoại đưa ở sân bay. Bên trong có một tấm ảnh đã ngả vàng.
+v Hai cô gái chừng hai mươi tuổi đứng trước cổng đền. Một người là bà ngoại hồi trẻ. Người kia mặc kimono, cười rất tươi.
+g anh
+! Mặt sau tấm ảnh viết gì? = Cùng Chiyo ở Hinata, mùa xuân = Cùng Chiyo ở Tokyo, mùa đông = Chúc mừng sinh nhật Chiyo
+v Bà ngoại từng du học ở Hinata một năm. Bà chỉ dặn: "Nếu còn gặp được Chiyo, nói với bạn ấy là bà chưa bao giờ quên."
+t 千代 ちよ Chiyo (tên người)
+t 昭和 しょうわ thời Showa (1926 đến 1989)
+# noi watanabe Đưa ông Watanabe bên hồ xem ảnh
+ほう、ずいぶん古い写真だね。どれどれ、眼鏡を… = Ồ, ảnh cũ quá nhỉ. Đâu đâu, để ông lấy kính…
+? Nói: người bên trái là bà cháu
++ 左の人は、私の祖母なんです。 = Người bên trái là bà cháu ạ.
+- 左の人は、私の荷物なんです。 = Người bên trái là hành lý của cháu ạ. = 荷物 là hành lý
+- 左の人は、私の子供なんです。 = Người bên trái là con cháu ạ. = 子供 là con, bà là 祖母
+そうか…昭和四十六年か。あの頃、ベトナムから来た娘さんが一人いたなあ。 = Vậy à… năm Showa bốn mươi sáu. Hồi đó có một cô gái từ Việt Nam sang thật.
+? Hỏi về cô Chiyo
++ この千代さんという方を、ご存じですか。 = Ông có biết vị tên Chiyo này không ạ?
+- この千代さんという方を、召し上がりますか。 = Ông có dùng bữa vị tên Chiyo này không ạ? = 召し上がる là ăn, cách nói kính trọng
+- この千代さんという方を、お買いになりますか。 = Ông có mua vị tên Chiyo này không ạ? = お買いになる là mua
+千代…聞いたことがあるような、ないような。年を取ると、名前が出てこなくてね。 = Chiyo… nghe quen quen mà cũng không chắc. Già rồi, tên người cứ không nhớ ra. ~buon
+だが、この鳥居はうちの町の神社じゃないぞ。柱が細い。もっと古い本を調べてごらん。 = Nhưng cổng đền này không phải đền của phố mình đâu. Cột nhỏ hơn. Cháu thử tra sách cũ hơn xem.
+v Bà ngoại đã đứng ở đâu? Chiyo là ai? Hùng ghi câu hỏi này vào trang đầu sổ tay.
+t ご存じ ごぞんじ biết (kính trọng)
+t 鳥居 とりい cổng đền Thần đạo

@@ -1,0 +1,151 @@
+@c8_1 50 Tháng 11: Bài diễn thuyết | yen 800 quen 25 tim yuki
+> 文化祭でスピーチ大会があるって！優勝したら旅館の宿泊券だよ。 = Lễ hội văn hóa có thi diễn thuyết đó! Giải nhất được phiếu nghỉ ở nhà trọ suối nóng.
+> 旅館って…湯けむりだって！出るしかないでしょ。 = Mà nhà trọ đó là… Yukemuri! Bạn phải thi thôi.
+# noi yuki Tới trường nhờ cô Yuki xem bài diễn thuyết
+スピーチのテーマは決まりましたか。 = Em chọn được chủ đề chưa?
+* 「大家さんのおにぎり」です。 = Là "Nắm cơm của bà chủ nhà" ạ. >> まあ、あたたかい題ですね。 = Ôi, đề bài ấm áp quá. ~cuoi
+* 「ゴミの日に学んだこと」です。 = Là "Điều em học được vào ngày đổ rác" ạ. >> ふふ、みんな聞きたくなりますよ。 = Hì hì, ai cũng muốn nghe đó. ~cuoi
+* 「聞き返す勇気」です。 = Là "Can đảm để hỏi lại" ạ. >> とてもいいです。留学生にも日本人にも届く話です。 = Hay lắm. Chuyện này chạm tới cả du học sinh lẫn người Nhật.
+では、出だしを直しましょう。「私は思います」ばかりでは、眠くなります。 = Vậy mình sửa phần mở đầu. Toàn "tôi nghĩ là" thì người nghe buồn ngủ.
+? Chọn câu mở đầu gây chú ý
++ 皆さんは、近所の人に叱られたことがありますか。 = Quý vị đã bao giờ bị hàng xóm mắng chưa ạ?
+- 皆さん、私は今から話そうと思うと思います。 = Thưa quý vị, tôi nghĩ là tôi nghĩ sẽ nói từ bây giờ. = Lặp と思う hai lần, nghe rối
+- 皆さん、特に言うことはありません。 = Thưa quý vị, tôi không có gì đặc biệt để nói. = Thế thì lên sân khấu làm gì
+いいですね。質問で始めると、聞く人が考え始めます。 = Hay đó. Mở đầu bằng câu hỏi thì người nghe bắt đầu suy nghĩ.
+! Vì sao nên mở đầu bằng câu hỏi? = Để người nghe bắt đầu suy nghĩ = Để hết giờ cho nhanh = Để đỡ phải học thuộc
+t 出だし でだし phần mở đầu
+t 優勝 ゆうしょう vô địch, giải nhất
+t 勇気 ゆうき lòng can đảm
+# noi linh Tập nói trước mặt Linh ở trước ga
+じゃ、私がお客さんね。どうぞ！ = Rồi, mình làm khán giả nhé. Mời bạn!
+? Nói đoạn giữa: lời trách là lời quan tâm
++ 叱ってくれる人がいるのは、幸せなことだと気づきました。 = Tôi nhận ra rằng có người chịu mắng mình là một điều hạnh phúc.
+- 叱ってくれる人がいるのは、迷惑なことだと気づきました。 = Tôi nhận ra rằng có người mắng mình là một điều phiền phức. = 迷惑 là phiền, ngược với ý bạn
+- 叱ってくれる人がいたので、引っ越しました。 = Vì có người mắng nên tôi đã chuyển nhà. = Bà Umeda nghe được sẽ sốc
+…うん。梅田さんに聞かせたいね。 = …Ừ. Muốn cho bà Umeda nghe quá.
+最後はゆっくり。間を取って、お辞儀。 = Cuối bài thì chậm lại. Ngừng một nhịp rồi cúi chào.
+t 気づく きづく nhận ra
+t お辞儀 おじぎ cúi chào
+# noi yuki Lên sân khấu của trường (nói với cô Yuki)
+v Đèn sáng. Hàng ghế đầu có Linh, Tuấn, Bibek, bà Tanaka. Và bà Umeda, ngồi thẳng lưng.
+? Câu kết bài
++ この町は、私のもう一つのふるさとです。ご清聴ありがとうございました。 = Phố này là quê hương thứ hai của tôi. Xin cảm ơn quý vị đã lắng nghe.
+- この町は、私のもう一つの部屋です。お静かにお願いします。 = Phố này là căn phòng thứ hai của tôi. Xin giữ yên lặng. = ふるさと mới là quê hương
+- この町は、もう結構です。ごちそうさまでした。 = Phố này thôi đủ rồi. Cảm ơn vì bữa ăn. = Nghe như chán ngấy
+v Im lặng một giây. Rồi bà Umeda đứng dậy vỗ tay đầu tiên, mắt đỏ hoe.
+umeda: …声が小さい！でも、よかった。 = …Nói nhỏ quá! Nhưng mà, hay lắm. ~buon
+優勝は…%tさん！おめでとうございます！ = Giải nhất là… em %v! Chúc mừng em! ~cuoi
+g shukuhaku
+t ふるさと ふるさと quê hương
+t ご清聴 ごせいちょう lắng nghe (lời cảm ơn trang trọng)
+
+@c8_2 51 Nhà trọ suối nóng Yukemuri | yen 500 quen 35 tim okami
+> いよいよ湯けむりだね。写真、忘れないで。 = Cuối cùng cũng tới Yukemuri rồi. Đừng quên tấm ảnh.
+> 東の田んぼのほう。バスで新町まで行くと近いよ。 = Ở phía ruộng lúa đằng đông. Đi xe buýt tới Shinmachi thì gần.
+# noi okami Tới nhà trọ Yukemuri gặp bà chủ
+ようこそお越しくださいました。湯けむりの女将でございます。 = Kính chào quý khách đã tới. Tôi là bà chủ của Yukemuri ạ.
+? Đưa phiếu nghỉ
++ お世話になります。宿泊券でお願いします。 = Xin nhờ bà ạ. Cháu dùng phiếu nghỉ này.
+- お疲れさまでした。先に帰ります。 = Bà vất vả rồi. Cháu về trước. = Vừa tới đã về
+- いただきます。宿泊券でお願いします。 = Cháu xin phép ăn ạ. Cháu dùng phiếu nghỉ này. = いただきます nói trước khi ăn
+お部屋は「桜の間」です。お風呂は夜十一時まで。タオルは湯船に入れないでくださいませ。 = Phòng của quý khách là "phòng Hoa anh đào". Nhà tắm tới mười một giờ đêm. Xin đừng nhúng khăn vào bồn tắm ạ.
+! Trong nhà tắm không được làm gì? = Nhúng khăn vào bồn = Gội đầu trước khi vào bồn = Tắm sau 10 giờ
+? Lấy tấm ảnh ra
++ 実は、見ていただきたい写真があるんです。 = Thật ra cháu có tấm ảnh muốn nhờ bà xem ạ.
+- 実は、撮っていただきたい写真があるんです。 = Thật ra cháu có tấm ảnh muốn nhờ bà chụp ạ. = 撮る là chụp, 見る là xem
+- 実は、売っていただきたい写真があるんです。 = Thật ra cháu có tấm ảnh muốn nhờ bà bán ạ. = 売る là bán
+…これは、うちの裏のお稲荷さん。それに…お姉ちゃん！ = …Đây là đền Inari sau nhà tôi. Với lại… chị tôi! ~ngac
+v Bà chủ đưa tay che miệng. Lần đầu tiên giọng bà không còn là giọng của một bà chủ nhà trọ.
+この人は、ホアさん。一年間、うちに下宿していたの。姉と、いつも一緒だった。 = Người này là Hoa. Cô ấy trọ ở nhà tôi một năm. Lúc nào cũng ở bên chị tôi.
+? Nói: đó là bà ngoại cháu
++ ホアは、私の祖母です。千代さんを探しています。 = Hoa là bà ngoại cháu ạ. Cháu đang tìm bà Chiyo.
+- ホアは、私の旅館です。千代さんを予約しています。 = Hoa là nhà trọ của cháu ạ. Cháu đang đặt chỗ bà Chiyo. = 予約 là đặt chỗ, sao đặt người được
+- ホアは、私の写真です。千代さんを撮っています。 = Hoa là tấm ảnh của cháu ạ. Cháu đang chụp bà Chiyo. = Lẫn lộn hết rồi
+姉は二十三の時、父と大げんかをして、家を出ました。それから一度も…。私も意地を張ってしまって。 = Chị tôi năm hai mươi ba tuổi cãi nhau to với bố rồi bỏ nhà đi. Từ đó chưa một lần… Tôi cũng bướng, không chịu xuống nước. ~buon
+待っていて。見せたいものがあります。 = Chờ chút. Có cái này tôi muốn cho cháu xem.
+v Bà mang ra một chiếc hộp thiếc cũ. Bên trong là mười hai lá thư, tem Việt Nam, chưa bóc.
+姉が家を出た後、ベトナムから届いた手紙です。父が隠していたの。亡くなってから見つけて…渡せないまま、三十年。 = Đây là thư từ Việt Nam gửi tới sau khi chị tôi đi. Bố tôi giấu. Ông mất rồi tôi mới tìm thấy… rồi cứ thế không đưa được, ba mươi năm.
+! Vì sao Chiyo không nhận được thư? = Người cha giấu đi = Thư bị thất lạc trên đường = Chiyo không muốn đọc
+? Nhận lời đưa thư
++ 私が必ず届けます。 = Cháu nhất định sẽ đưa tới nơi.
+- 私が必ず片付けます。 = Cháu nhất định sẽ dọn dẹp. = 片付ける là dọn dẹp
+- 私が必ず忘れます。 = Cháu nhất định sẽ quên. = 忘れる là quên
+姉の今の名字は…田中。田中千代です。町のどこかで、元気でいてくれたら…。 = Họ bây giờ của chị tôi là… Tanaka. Tanaka Chiyo. Chỉ mong chị ấy vẫn khỏe ở đâu đó trong phố…
+t 女将 おかみ bà chủ nhà trọ
+t 下宿 げしゅく ở trọ
+t 意地を張る いじをはる bướng, cố chấp
+t 名字 みょうじ họ
+
+@c8_3 52 Cái tên trên hợp đồng | yen 500 quen 35 tim tanaka
+> 田中千代さん…田中…。待って。もしかして…！ = Tanaka Chiyo… Tanaka… Khoan đã. Không lẽ là…!
+> 部屋の契約書、大家さんの名前、見たことある？ = Hợp đồng thuê phòng của bạn, bạn xem tên chủ nhà bao giờ chưa?
+# toi tro Về phòng trọ, lấy hợp đồng thuê phòng ra xem
+v Bạn kéo ngăn bàn. Tờ hợp đồng ký hôm đầu tiên vẫn nằm đó. Hồi ấy bạn chưa đọc được chữ nào.
+g keiyaku
+! Tên người cho thuê là gì? = 田中千代 (Tanaka Chiyo) = 田中正 (Tanaka Tadashi) = 梅田千代 (Umeda Chiyo)
+v Suốt bảy tháng, người bạn thân nhất của bà ngoại đã nấu cơm nắm cho bạn mỗi sáng.
+v Bà quét sân, bà ngân nga bài hát ru trong đêm bão, bà nhắc tới "người bạn ở xứ xa". Tất cả đều ở ngay đây.
+t 貸主 かしぬし người cho thuê
+t 契約書 けいやくしょ bản hợp đồng
+# noi linh Kể cho Linh nghe ở trước ga
+うそ…田中さんが、千代さん？！ = Không thể tin được… Bà Tanaka là Chiyo?! ~ngac
+? Nói: mình không biết phải nói với bà thế nào
++ どう伝えたらいいか、分からないんだ。 = Mình không biết phải nói thế nào cho phải.
+- どう料理したらいいか、分からないんだ。 = Mình không biết phải nấu thế nào cho phải. = 料理する là nấu ăn
+- どう断ったらいいか、分からないんだ。 = Mình không biết phải từ chối thế nào cho phải. = 断る là từ chối
+五十年だもんね。急に言ったら、びっくりしちゃう。…大晦日はどう？一年の終わりに、大事な話をするの。 = Năm mươi năm mà. Nói đột ngột thì bà sốc mất. …Đêm giao thừa thì sao? Cuối năm mới nói chuyện quan trọng.
+! Linh khuyên nói lúc nào? = Đêm giao thừa = Ngay bây giờ = Sang năm, vào mùa hè
+それまでに、おばあさんにも電話しておいたら？ = Từ giờ tới đó, bạn cũng gọi cho bà ngoại trước đi?
+v Tối đó bạn gọi về. Đầu dây bên kia im lặng rất lâu. Rồi bà ngoại chỉ hỏi: "Bạn ấy… có khỏe không con?"
+t 大晦日 おおみそか đêm giao thừa
+t 急に きゅうに đột ngột
+
+@c8_4 53 Cuộc gọi lừa đảo | yen 1000 quen 25 tim suzuki
+> トゥアンさんから電話！「お金を払わないと逮捕される」って泣いてる！ = Tuấn gọi! Khóc bảo "không trả tiền là bị bắt"!
+> それ絶対詐欺だよ！早く行ってあげて！ = Chắc chắn là lừa đảo! Tới với cậu ấy mau!
+# noi tuan Tới chỗ Tuấn trước nhà trọ
+先輩！「市役所です。未払いの料金があります。今日中に電子マネーで払ってください」って…！ = Anh ơi! Người ta bảo "tòa thị chính đây, có khoản phí chưa trả, hôm nay phải trả bằng tiền điện tử"…! ~buon
+! Điểm nào cho thấy là lừa đảo? = Đòi trả gấp bằng tiền điện tử = Gọi vào buổi sáng = Nói tiếng Nhật lịch sự
+? Trấn an Tuấn
++ 市役所は電話で電子マネーを頼まないよ。詐欺だ。 = Tòa thị chính không đòi tiền điện tử qua điện thoại đâu. Lừa đảo đó.
+- 市役所は電話で電子マネーをくれるよ。得だ。 = Tòa thị chính cho tiền điện tử qua điện thoại đó. Hời quá. = Hời đâu mà hời
+- 市役所はいつも詐欺をするよ。払おう。 = Tòa thị chính lúc nào cũng lừa đảo đó. Trả đi. = Oan cho chị Okada quá
+カードを買いに行くところでした…。危なかった。 = Em đang định đi mua thẻ… Suýt nữa.
+t 詐欺 さぎ lừa đảo
+t 未払い みはらい chưa trả
+# noi suzuki Cùng Tuấn tới bốt cảnh sát báo cho anh Suzuki
+よく来てくれました。番号と、言われたことを教えてください。 = Hai em tới là đúng rồi. Cho anh biết số điện thoại và người ta nói gì.
+? Kể lại lời kẻ lừa đảo
++ 今日中に払わないと逮捕すると言われました。 = Bị bảo là không trả trong hôm nay thì sẽ bắt ạ.
+- 今日中に払わないと結婚すると言われました。 = Bị bảo là không trả trong hôm nay thì sẽ cưới ạ. = 結婚 là kết hôn, bị bắt là 逮捕
+- 今日中に払うと褒めると言われました。 = Bị bảo là trả trong hôm nay thì sẽ khen ạ. = 褒める là khen
+典型的な手口です。迷ったら「#9110」か、近くの人に相談してください。一人で決めないこと。 = Chiêu quen thuộc đấy. Phân vân thì gọi #9110 hoặc hỏi người gần đó. Đừng quyết định một mình.
+! Khi phân vân thì nên làm gì? = Hỏi người khác trước khi trả = Trả ngay cho xong = Tắt điện thoại mãi mãi
+g sagi
+tuan: 先輩がいて、本当によかったです。 = May mà có anh ạ. ~cuoi
+t 逮捕 たいほ bắt giữ
+t 手口 てぐち chiêu trò
+t 相談 そうだん hỏi ý kiến, bàn bạc
+
+@c8_5 54 Mái tóc mới | yen 500 quen 20 tim sae
+> 髪、伸びたね！美容室に行ってみない？さえさん、上手だよ。 = Tóc bạn dài rồi đó! Thử tới tiệm làm tóc đi? Chị Sae khéo lắm.
+# noi sae Tới tiệm làm tóc Leaf ở Shinmachi gặp chị Sae
+いらっしゃいませ。今日はどんな感じにしますか。 = Chào em. Hôm nay em muốn kiểu thế nào?
+? Mô tả: hai bên cắt ngắn, phía trước để lại
++ 横は短く、前髪は残してください。 = Hai bên cắt ngắn, tóc mái để lại giúp em ạ.
+- 横は長く、頭は残してください。 = Hai bên để dài, cái đầu thì để lại giúp em ạ. = Đầu thì tất nhiên phải để lại
+- 横に座って、前を見てください。 = Ngồi sang bên và nhìn phía trước giúp em ạ. = Đây là chị Sae nói với khách chứ
+長さは何センチくらい切りますか。 = Cắt chừng mấy phân?
+* 三センチくらいお願いします。 = Khoảng ba phân ạ. >> はーい、さっぱりしますよ。 = Vâng, gọn gàng ngay.
+* 揃えるだけでいいです。 = Chỉ tỉa cho đều thôi ạ. >> じゃあ、少しだけ整えますね。 = Vậy chị chỉ sửa lại một chút nhé.
+* お任せします。 = Tùy chị ạ. >> お任せ、いただきました！腕が鳴る！ = Được giao toàn quyền! Ngứa nghề quá! ~cuoi
+かゆいところはありませんか。 = Có chỗ nào ngứa không em? (lúc gội đầu)
+! Câu "かゆいところはありませんか" nghe thấy khi nào? = Khi đang được gội đầu = Khi trả tiền = Khi đi khám da liễu
+? Trả lời lịch sự
++ 大丈夫です。気持ちいいです。 = Dạ không sao. Dễ chịu lắm ạ.
+- 大丈夫です。気持ち悪いです。 = Dạ không sao. Buồn nôn lắm ạ. = 気持ち悪い là khó chịu, buồn nôn
+- 大変です。髪がありません。 = Gay rồi. Tóc mất hết rồi. = Chị Sae đứng tim
+はい、完成！男前になりましたよ。 = Xong rồi! Đẹp trai hẳn ra. ~cuoi
+t 前髪 まえがみ tóc mái
+t 揃える そろえる làm cho đều
+t お任せ おまかせ giao cho người ta quyết

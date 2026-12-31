@@ -1,0 +1,16 @@
+mart ここはコンビニ。二十四時間開いてるよ。 = Đây là cửa hàng tiện lợi. Mở suốt hai mươi bốn giờ đó.
+cafe この喫茶店、ケーキがおいしいの。 = Quán cà phê này bánh ngon lắm.
+buu 赤い看板は郵便局。荷物も送れるよ。 = Biển đỏ là bưu điện. Gửi hàng cũng được.
+thuoc 風邪をひいたら、この薬局ね。 = Bị cảm thì tới hiệu thuốc này nhé.
+nganhang ここが銀行。三時に閉まるから気をつけて。 = Đây là ngân hàng. Ba giờ là đóng cửa đó, nhớ nhé.
+koban 困ったら、すぐ交番に行ってね。 = Có chuyện gì thì tới ngay bốt cảnh sát nhé.
+gasu ここから先が、新しい町。 = Từ đây trở đi là khu phố mới.
+doraggu 薬も洗剤も、ここが一番安い！ = Thuốc hay nước giặt, ở đây rẻ nhất!
+gyudon 牛丼は早い、安い、おいしい！ = Cơm bò thì nhanh, rẻ, ngon!
+shotengai あっちは商店街。屋根があるから雨でも平気。 = Đằng kia là phố có mái. Có mái nên mưa cũng không sao.
+fudosan 部屋を借りる時は、不動産屋さんに行くの。 = Khi thuê phòng thì tới văn phòng nhà đất.
+karaoke カラオケ！テストが終わったら行こうね。 = Karaoke! Thi xong mình đi nha.
+shika 歯が痛くなったら、ここだよ。 = Đau răng thì tới đây.
+yakusho 見えた！あれが市役所。 = Thấy rồi! Kia là tòa thị chính.
+bus3 足が疲れたら、バスに乗ろう。二百二十円だよ。 = Mỏi chân thì đi xe buýt. Hai trăm hai mươi yên thôi.
+truong 学校はこの先。桜がきれいだよ。 = Trường ở phía trước. Hoa anh đào đẹp lắm.

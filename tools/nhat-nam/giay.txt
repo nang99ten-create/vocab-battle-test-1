@@ -1,0 +1,220 @@
+@tennyu 転入届 = giấy khai báo chuyển đến | ひなた市役所
+届出日 || 5月8日 = Ngày nộp: 8 tháng 5
+異動日 || 4月1日 = Ngày chuyển chỗ ở: 1 tháng 4
+---
+氏名 || フン = Họ tên: Hùng
+生年月日 || 年 月 日 = Ngày tháng năm sinh
+国籍 || ベトナム = Quốc tịch: Việt Nam
+旧住所 || 海外 = Địa chỉ cũ: nước ngoài
+新住所 || ひなた市日の出町1-5 ひなた荘201 = Địa chỉ mới: phòng 201 nhà trọ Hinata, số 1-5 phố Hinode, thành phố Hinata
+世帯主 || 本人 = Chủ hộ: chính mình
+---
+太枠の中だけご記入ください。 = Xin chỉ điền trong khung viền đậm. ~nho
+@hoken 国民健康保険 資格確認書 = giấy xác nhận bảo hiểm y tế quốc dân | ひなた市
+氏名 || フン = Họ tên: Hùng
+自己負担割合 || 3割 = Phần tự trả: ba phần mười (30%) ~dam
+有効期限 || 来年7月31日 = Hạn dùng: 31 tháng 7 năm sau
+---
+病院へ行く時は、必ずお持ちください。 = Khi đi bệnh viện nhất định phải mang theo. ~nho
+@tsucho 普通預金通帳 = sổ tiền gửi thường | ひなた銀行
+店番号 || 012 = Mã chi nhánh
+名義人 || フン 様 = Tên chủ tài khoản: Hùng
+---
+日付 || 残高 = Ngày, số dư
+新規 || 1,000円 = Mở mới, gửi 1.000 yên
+利息は年二回つきます。 = Tiền lãi được cộng một năm hai lần. ~nho
+暗証番号は誰にも教えないでください。 = Đừng cho ai biết mã số bí mật. ~nho
+@keitai ご契約内容 = nội dung hợp đồng | スマホショップ つながる
+基本料 || 月々 1,980円 = Phí cơ bản: mỗi tháng 1.980 yên
+データ容量 || 10GB = Dung lượng dữ liệu
+通話料 || 30秒 22円 = Cước gọi: 30 giây 22 yên
+学割 || −500円 = Giảm giá học sinh, sinh viên
+お支払い合計 || 月々 1,480円 = Tổng phải trả: mỗi tháng 1.480 yên ~dam
+---
+契約期間 || なし = Thời hạn hợp đồng: không có
+解約金 || 0円 = Phí hủy hợp đồng: 0 yên
+お支払い日 || 毎月27日 = Ngày trả tiền: 27 hằng tháng
+@gomi ゴミの出し方 = cách đổ rác | 日の出町 町内会
+燃えるゴミ || {月|げつ}・{木|もく} = Rác cháy được: thứ hai, thứ năm
+ペットボトル・缶・びん || {水|すい} = Chai nhựa, lon, chai thủy tinh: thứ tư
+燃えないゴミ || {第二|だいに}・{第四|だいよん}{金|きん} = Rác không cháy: thứ sáu tuần thứ hai và thứ tư trong tháng
+粗大ゴミ || 要予約 = Rác cồng kềnh: phải hẹn trước
+---
+朝8時までに出してください。 = Xin đem ra trước 8 giờ sáng. ~dam
+前の日の夜に出さないでください。 = Xin đừng đem ra từ tối hôm trước.
+カラスよけのネットをかけてください。 = Xin phủ lưới chống quạ.
+指定の袋を使ってください。 = Xin dùng túi quy định.
+@anh 写真のうら = mặt sau tấm ảnh
+千代と、日向にて。 = Cùng Chiyo, ở Hinata. ~giua
+昭和四十六年 春 = Mùa xuân năm Showa 46, tức năm 1971 ~giua
+@monshin 問診票 = phiếu hỏi bệnh | ひなた総合病院
+氏名 || フン = Họ tên: Hùng
+今日はどうされましたか = Hôm nay bạn bị sao?
+症状 || 熱・のどの痛み = Triệu chứng: sốt, đau họng ~dam
+いつからですか || 昨日から = Từ khi nào? Từ hôm qua
+薬のアレルギー || ない = Dị ứng thuốc: không
+食べ物のアレルギー || ない = Dị ứng đồ ăn: không
+今飲んでいる薬 || ない = Thuốc đang uống: không
+たばこ || 吸わない = Thuốc lá: không hút
+@kusuri 薬の説明書 = giấy hướng dẫn dùng thuốc | 調剤薬局 すこやか
+のどの薬 || 1回1錠 = Thuốc họng: mỗi lần một viên
+飲み方 || 1日3回 毎食後 = Cách uống: ngày ba lần, sau mỗi bữa ăn
+---
+熱を下げる薬 || 1回1錠 = Thuốc hạ sốt: mỗi lần một viên
+飲み方 || 38度以上の時だけ = Cách uống: chỉ khi sốt từ 38 độ trở lên
+間隔 || 6時間以上あける = Khoảng cách: để cách ít nhất 6 tiếng ~dam
+---
+眠くなることがあります。運転はお控えください。 = Có thể gây buồn ngủ. Xin tránh lái xe. ~nho
+@fuzai ご不在連絡票 = giấy báo vắng nhà | ひなた郵便局
+お届け先 || フン 様 = Người nhận: anh Hùng
+ご依頼主 || ベトナム 母 様 = Người gửi: mẹ, Việt Nam
+お伺いした日時 || 6月17日 14時 = Thời điểm chúng tôi tới: 14 giờ ngày 17 tháng 6
+お荷物の種類 || 国際小包 = Loại hàng: bưu kiện quốc tế
+---
+郵便受けに入りませんでした。 = Hàng không vừa hộp thư.
+お預かりしています。再配達をご希望の方はご連絡ください。 = Chúng tôi đang giữ hàng. Quý khách muốn giao lại xin liên hệ. ~dam
+保管期限 || 6月24日 = Hạn giữ hàng: 24 tháng 6
+@famiresu お会計票 = phiếu tính tiền | ファミリーレストラン ポプラ
+テーブル || 7番 = Bàn số 7
+人数 || 4名様 = Số người: 4
+---
+ハンバーグ 大盛り || 1,080円 = Thịt viên suất lớn: 1.080 yên
+グラタン エビ抜き || 820円 = Mì nướng phô mai, bỏ tôm: 820 yên
+日替わりランチ 2つ || 1,340円 = Hai suất ăn thay đổi theo ngày: 1.340 yên
+ドリンクバー 4つ || 720円 = Bốn suất nước uống thoải mái: 720 yên
+---
+合計 || 3,960円 = Tổng cộng: 3.960 yên ~dam
+内消費税 || 360円 = Trong đó thuế tiêu dùng: 360 yên ~nho
+お会計はレジでお願いします。 = Xin tính tiền ở quầy. ~nho
+@toshokan 図書館利用カード = thẻ thư viện | ひなた市立図書館
+貸出冊数 || 10冊まで = Số cuốn được mượn: tối đa 10 cuốn
+貸出期間 || 2週間 = Thời gian mượn: 2 tuần
+延長 || 1回だけ = Gia hạn: chỉ một lần
+休館日 || 月曜日 = Ngày nghỉ: thứ hai
+---
+本を汚したり、なくしたりした時は、すぐお知らせください。 = Khi làm bẩn hoặc làm mất sách, xin báo ngay. ~nho
+@shinbun 日向新聞 = báo Hinata | 昭和四十六年四月十日
+ベトナムから留学生 = Du học sinh từ Việt Nam ~dam
+温泉旅館「湯けむり」に下宿 = Trọ tại nhà trọ suối nóng "Yukemuri"
+ホアさん（十九）は、日本語を学ぶため、この春、日向町に来た。 = Cô Hoa, 19 tuổi, tới phố Hinata mùa xuân này để học tiếng Nhật.
+旅館の長女、千代さん（二十）と姉妹のように暮らしている。 = Cô đang sống như chị em với cô Chiyo, 20 tuổi, con gái cả của nhà trọ.
+「桜がきれいです。千代ちゃんの歌もきれいです」と話す。 = Cô nói: "Hoa anh đào đẹp lắm. Bài hát của Chiyo cũng đẹp nữa."
+@hinan 緊急速報 = tin khẩn cấp | ひなた市
+警戒レベル3 高齢者等避難 = Cấp cảnh báo 3: người già và người cần giúp đỡ hãy đi lánh nạn ~dam
+対象地域 || 川沿いの地区 = Khu vực: các khu ven sông
+避難所 || ひなた小学校 体育館 = Nơi lánh nạn: nhà thể dục trường tiểu học Hinata
+---
+危険な場所には近づかないでください。 = Đừng tới gần nơi nguy hiểm.
+最新の情報を確認してください。 = Hãy kiểm tra tin mới nhất.
+@jitensha 自転車撤去のお知らせ = thông báo đã kéo xe đạp đi | ひなた市 道路課
+撤去日時 || 9月9日 10時 = Thời điểm kéo xe: 10 giờ ngày 9 tháng 9
+撤去場所 || ひなた駅前 = Nơi kéo xe: trước ga Hinata
+理由 || 駐輪禁止区域のため = Lý do: khu vực cấm để xe đạp ~dam
+保管場所 || 市役所うら 保管所 = Nơi giữ xe: bãi giữ phía sau tòa thị chính
+保管料 || 2,000円 = Phí giữ xe: 2.000 yên
+受け取りに必要な物 || 鍵・身分証明書 = Cần mang theo: chìa khóa, giấy tờ tùy thân
+@heya お部屋のご案内 = giới thiệu phòng | みなみ不動産
+A号室 || 家賃 38,000円 = Phòng A: tiền nhà 38.000 yên ~dam
+駅から || 徒歩4分 = Từ ga: đi bộ 4 phút
+敷金 / 礼金 || {1か月|いっかげつ} / なし = Tiền cọc một tháng, không có tiền lễ
+条件 || 保証人が必要 = Điều kiện: cần người bảo lãnh
+---
+B号室 || 家賃 32,000円 = Phòng B: tiền nhà 32.000 yên ~dam
+駅から || 徒歩15分 = Từ ga: đi bộ 15 phút
+敷金 / 礼金 || {1か月|いっかげつ} / {1か月|いっかげつ} = Tiền cọc một tháng, tiền lễ một tháng
+管理費 || 月々 3,000円 = Phí quản lý: mỗi tháng 3.000 yên
+@shukuhaku ペア宿泊券 = phiếu nghỉ cho hai người | 温泉旅館 湯けむり
+一泊二食付き = Một đêm, kèm hai bữa ăn ~dam giua
+有効期限 || 12月20日 = Hạn dùng: 20 tháng 12
+チェックイン || 15時から = Nhận phòng: từ 15 giờ
+チェックアウト || 10時まで = Trả phòng: trước 10 giờ
+土曜日と祝日の前の日は使えません。 = Không dùng được vào thứ bảy và ngày trước ngày lễ. ~nho
+@keiyaku 賃貸借契約書 = hợp đồng thuê nhà | ひなた荘
+物件名 || ひなた荘 201号室 = Tên nhà: phòng 201 nhà trọ Hinata
+契約期間 || 4月1日から{1年間|いちねんかん} = Thời hạn: 1 năm kể từ ngày 1 tháng 4
+家賃 || 月々 16,000円 = Tiền nhà: mỗi tháng 16.000 yên
+敷金 || なし = Tiền cọc: không có
+禁止事項 || 夜九時以降の楽器 = Điều cấm: chơi nhạc cụ sau 9 giờ tối
+---
+借主 || フン = Người thuê: Hùng
+貸主 || 田中 千代 = Người cho thuê: Tanaka Chiyo ~dam
+@sagi 詐欺に注意！ = coi chừng lừa đảo! | ひなた警察署
+こんな電話は詐欺です = Những cuộc gọi như thế này là lừa đảo ~dam
+「今日中に払ってください」 = "Hãy trả trong hôm nay"
+「電子マネーで払ってください」 = "Hãy trả bằng tiền điện tử"
+「誰にも言わないでください」 = "Đừng nói với ai"
+---
+お金の話が出たら、一度電話を切りましょう。 = Hễ nhắc tới tiền thì hãy cúp máy trước đã.
+相談電話 || #9110 = Điện thoại tư vấn của cảnh sát
+@juken 日本語能力試験 受験票 = phiếu dự thi năng lực tiếng Nhật
+受験番号 || 20-1138 = Số báo danh
+試験会場 || ひなた大学 3号館 = Địa điểm thi: tòa nhà số 3, đại học Hinata
+集合時間 || 12時 = Giờ có mặt: 12 giờ
+---
+持ち物 || 鉛筆・消しゴム・時計 = Đồ mang theo: bút chì, tẩy, đồng hồ
+携帯電話の電源は必ず切ってください。 = Nhất định phải tắt nguồn điện thoại. ~dam
+遅刻した場合は、受験できません。 = Nếu đến muộn thì không được dự thi.
+@nenga 年賀状 = thiệp năm mới
+あけましておめでとうございます = Chúc mừng năm mới ~dam giua
+昨年は大変お世話になりました。 = Năm qua cháu được bác giúp đỡ nhiều. ~giua
+今年もよろしくお願いします。 = Năm nay cũng xin nhờ bác ạ. ~giua
+元旦 = Sáng mùng một ~giua
+@tegami 一通目の手紙 = lá thư đầu tiên | 昭和四十七年五月
+千代ちゃんへ = Gửi Chiyo
+お元気ですか。私は元気です。 = Bạn có khỏe không? Mình khỏe.
+日本の桜を、毎日思い出します。 = Ngày nào mình cũng nhớ hoa anh đào Nhật Bản.
+千代ちゃんが教えてくれた歌を、妹に歌っています。 = Mình đang hát cho em gái nghe bài hát Chiyo dạy.
+桜の頃に、また行きます。待っていてください。 = Khi nào hoa anh đào nở, mình sẽ lại sang. Hãy đợi mình nhé. ~dam
+ホアより = Hoa
+@goukaku 合否結果通知書 = giấy báo kết quả thi | 日本語能力試験
+文字・語彙・文法 || 52 / 60 = Chữ, từ vựng, ngữ pháp
+読解 || 41 / 60 = Đọc hiểu
+聴解 || 55 / 60 = Nghe hiểu
+総合得点 || 148 / 180 = Tổng điểm
+---
+合格 = Đỗ ~dam giua
+@rireki 履歴書 = sơ yếu lý lịch
+氏名 || フン = Họ tên: Hùng
+現住所 || ひなた市日の出町1-5 = Địa chỉ hiện tại
+学歴 || ひなた日本語学校 卒業見込み = Học vấn: sắp tốt nghiệp trường tiếng Nhật Hinata
+職歴 || アルバイト（接客・配達） = Kinh nghiệm: làm thêm (tiếp khách, giao hàng)
+資格 || 日本語能力試験 合格 = Chứng chỉ: đỗ kỳ thi năng lực tiếng Nhật
+---
+志望動機 = Lý do ứng tuyển ~dam
+日本とベトナムをつなぐ仕事がしたいからです。 = Vì tôi muốn làm công việc kết nối Nhật Bản và Việt Nam.
+本人希望 || 特になし = Nguyện vọng cá nhân: không có gì đặc biệt
+@saiyo 採用通知書 = thư báo trúng tuyển | 日向商事株式会社
+フン 様 = Kính gửi anh Hùng
+厳正な選考の結果、採用を決定いたしました。 = Sau khi xét tuyển nghiêm túc, chúng tôi quyết định tuyển dụng anh. ~dam
+入社日 || 4月1日 = Ngày vào công ty: 1 tháng 4
+研修 || 2月から週二日 = Thực tập: từ tháng 2, mỗi tuần hai ngày
+---
+同封の書類をご返送ください。 = Xin gửi lại giấy tờ kèm theo.
+@koyou 雇用契約書 = hợp đồng lao động | 日向商事株式会社
+職種 || 営業事務・通訳 = Công việc: hành chính kinh doanh, phiên dịch
+勤務時間 || 9:00〜18:00 = Giờ làm: 9 giờ đến 18 giờ
+休憩 || 60分 = Nghỉ giữa giờ: 60 phút
+休日 || 土・日・祝日 = Ngày nghỉ: thứ bảy, chủ nhật, ngày lễ
+試用期間 || {3か月|さんかげつ} = Thử việc: 3 tháng ~dam
+給与 || 月給 215,000円 = Lương: 215.000 yên một tháng
+交通費 || 全額支給 = Tiền đi lại: công ty trả toàn bộ
+有給休暇 || 半年後に10日 = Nghỉ phép có lương: 10 ngày sau nửa năm
+@mitsumori 御見積書 = bảng báo giá | 日向商事株式会社
+コーヒー豆 10kg || 12,000円 = Cà phê hạt 10 kg: 12.000 yên
+送料 || 1,500円 = Phí gửi hàng: 1.500 yên
+---
+合計金額 || 120,000円 = Tổng số tiền ghi trên giấy: 120.000 yên. Đúng ra là 13.500 yên! ~dam
+有効期限 || 発行から30日 = Hiệu lực: 30 ngày kể từ ngày lập
+@sotsugyo 卒業証書 = bằng tốt nghiệp | ひなた日本語学校
+フン 殿 = Gửi em Hùng ~giua
+本校の課程を修了したことを証します。 = Chứng nhận đã hoàn thành chương trình của trường. ~giua
+校長 {印|いん} = Hiệu trưởng, đóng dấu ~giua
+@techo リンの手帳 = sổ tay của Linh
+次の案内人へ = Gửi người dẫn đường tiếp theo ~dam
+一、笑って手を振ること。 = Một: hãy cười và vẫy tay.
+二、答えを言いすぎないこと。 = Hai: đừng nói hộ hết câu trả lời.
+三、困った時は、一緒に困ること。 = Ba: khi người ta khó khăn thì cùng khó khăn với họ.
+%tさん、あとはよろしくね。 = %v ơi, phần còn lại nhờ bạn nhé.
+@anh2 二枚目の写真 = tấm ảnh thứ hai
+千代とホア、日向にて。 = Chiyo và Hoa, ở Hinata. ~giua
+令和九年 春 = Mùa xuân năm Reiwa 9, tức năm 2027 ~giua

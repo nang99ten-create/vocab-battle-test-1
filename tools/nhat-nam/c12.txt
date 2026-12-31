@@ -1,0 +1,126 @@
+@c12_1 78 Tháng 3: Lễ tốt nghiệp | yen 1000 quen 30 tim yuki
+> 今日で学校も最後だね。…スーツ、似合ってるよ。 = Hôm nay là buổi cuối ở trường rồi. …Bạn mặc vest hợp lắm.
+# noi yuki Tới trường dự lễ tốt nghiệp
+卒業証書。%t殿。あなたは本校の課程を修了したことを証します。…おめでとう。 = Bằng tốt nghiệp. Gửi em %v. Chứng nhận em đã hoàn thành chương trình của trường. …Chúc mừng em. ~cuoi
+g sotsugyo
+? Nhận bằng, nói gì?
++ 一年間、ありがとうございました。先生の授業は一生忘れません。 = Một năm qua em cảm ơn cô ạ. Cả đời em không quên giờ học của cô.
+- 一年間、お疲れさまでした。先生はよくできました。 = Một năm qua cô vất vả rồi. Cô làm tốt lắm. = Học trò không chấm điểm cô giáo
+- 一年間、ごちそうさまでした。先生はおいしかったです。 = Một năm qua cảm ơn vì bữa ăn. Cô ngon lắm ạ. = Thôi rồi
+初めて会った日、あなたは「はい」しか言えませんでしたね。 = Ngày đầu gặp, em chỉ nói được mỗi chữ "vâng" thôi nhỉ. ~buon
+言葉は、使う人のところに住み着きます。これからも、たくさん話してくださいね。 = Từ ngữ sẽ ở lại với người chịu dùng nó. Từ giờ em cũng hãy nói thật nhiều nhé.
+! Lời dặn cuối của cô Yuki là gì? = Hãy nói thật nhiều = Hãy đọc thật nhiều = Hãy ngủ thật nhiều
+t 卒業 そつぎょう tốt nghiệp
+t 修了 しゅうりょう hoàn thành (khóa học)
+t 住み着く すみつく định cư, ở lại
+
+@c12_2 79 Tờ giấy chữ ký bí mật | yen 800 quen 35 tim kenta
+# noi kenta Kenta có chuyện bí mật, tới Hinata Mart
+しーっ。リンちゃんの送別会、内緒でやろうぜ。色紙に、みんなの一言を集めてくれない？ = Suỵt. Mình làm tiệc chia tay bí mật cho Linh đi. Cậu gom lời nhắn của mọi người lên tờ giấy này được không?
+! Kenta muốn làm gì? = Tiệc chia tay bí mật cho Linh = Sinh nhật Linh = Đóng cửa tiệm
+? Nhận lời
++ 任せて！リンには絶対に言わないよ。 = Cứ để mình! Mình nhất định không nói với Linh.
+- 任せて！今すぐリンに言うよ。 = Cứ để mình! Mình nói với Linh ngay. = Thế thì còn gì là bí mật
+- 任せた！おれは寝るよ。 = Giao cho cậu đó! Tớ đi ngủ. = Đẩy việc lại cho Kenta
+t 送別会 そうべつかい tiệc chia tay
+t 色紙 しきし tấm bìa viết lời nhắn
+t 内緒 ないしょ bí mật
+# noi sakura Xin lời nhắn của Sakura ở hiệu sách
+うん、書く書く。「大阪でも本を読んでね。泣きそう。さくら」…っと。 = Ừ, mình viết mình viết. "Ở Osaka cũng nhớ đọc sách nha. Sắp khóc rồi. Sakura"… xong. ~buon
+t 一言 ひとこと một lời, một câu
+# noi gen Xin lời nhắn của bác Gen
+おう！「腹が減ったら帰ってこい。源」。これでいい。長いのは苦手だ。 = Ồ! "Đói bụng thì về đây. Gen". Vậy được rồi. Bác dở viết dài.
+? Nói với bác
++ 短いけど、一番心に響きます。 = Ngắn mà chạm tới lòng nhất ạ.
+- 短いから、もっとラーメンを入れてください。 = Ngắn quá, cho thêm ramen vào đi ạ. = Đang nói về lời nhắn
+- 短いので、やり直してください。 = Ngắn quá nên viết lại đi ạ. = Bác Gen giận đấy
+t 心に響く こころにひびく chạm tới lòng
+# noi umeda Xin lời nhắn của bà Umeda
+…「ゴミの{分別|ぶんべつ}を忘れずに。体に気をつけて。梅田」。何ですか、その顔は。 = …"Đừng quên phân loại rác. Giữ gìn sức khỏe. Umeda". Gì vậy, cái mặt đó là sao. ~cuoi
+v Tờ giấy kín chữ. Chỉ còn một góc nhỏ, dành cho bạn.
+? Bạn viết gì cho Linh?
+* 最初の日に手を振ってくれて、ありがとう。 = Cảm ơn bạn đã vẫy tay với mình vào ngày đầu tiên. >> …書けましたね。いい字です。 = …Viết xong rồi nhỉ. Chữ đẹp đấy.
+* 今度は、私が誰かに手を振ります。 = Lần này tới lượt mình vẫy tay với ai đó. >> …それが一番の恩返しですよ。 = …Đó là cách trả ơn tốt nhất đấy.
+t 恩返し おんがえし trả ơn
+
+@c12_3 80 Đêm chia tay | yen 500 quen 40 tim linh
+# noi kondo Kiểm tra lại với anh Kondo ở quán Torimasa
+準備万端！リンちゃん、もうすぐ来るぜ。電気消すぞ！ = Chuẩn bị xong hết! Linh sắp tới rồi. Tắt đèn đây!
+! 準備万端 nghĩa là gì? = Đã chuẩn bị đầy đủ = Chưa chuẩn bị gì = Hết tiền
+t 準備万端 じゅんびばんたん chuẩn bị đâu vào đấy
+# noi linh Ra trước ga đón Linh, giả vờ rủ đi ăn
+どうしたの、急に「焼き鳥食べたい」なんて。 = Sao vậy, tự nhiên đòi ăn gà nướng.
+? Giả vờ tự nhiên
++ 今日、給料日だから、おごるよ。 = Hôm nay lãnh lương nên mình khao.
+- 今日、送別会だから、泣かないでね。 = Hôm nay là tiệc chia tay nên đừng khóc nha. = Lộ hết bí mật rồi
+- 今日、停電だから、帰ろう。 = Hôm nay mất điện nên về thôi. = Mọi người đang đợi mà
+v Cửa quán mở ra. Tối om. Rồi đèn bật sáng.
+kenta: リンちゃん、就職おめでとうー！ = Linh ơi, chúc mừng có việc làm!
+bibek: カレー味のケーキ、作ったよ！ = Mình làm bánh kem vị cà ri nè! ~cuoi
+umeda: 静かに！近所迷惑です！…今日だけ、いいでしょう。 = Yên lặng! Phiền hàng xóm! …Riêng hôm nay thì được. ~cuoi
+みんな…ずるいよ…。 = Mọi người… chơi ăn gian… ~buon
+v Linh đọc từng chữ trên tờ giấy, rồi dừng lại rất lâu ở góc nhỏ của bạn.
+最初の日、私も不安だったんだ。ちゃんと案内できるかなって。でも、%tさんが来てくれて、この町がもっと好きになった。 = Ngày đầu tiên, mình cũng lo lắm. Không biết có dẫn đường tử tế được không. Nhưng từ khi %v tới, mình yêu phố này hơn. ~cuoi
+t 給料日 きゅうりょうび ngày lãnh lương
+t おごる おごる khao, đãi
+t 不安 ふあん lo lắng
+
+@c12_4 81 Chuyến tàu buổi sáng | yen 500 quen 40 tim linh
+> 八時の電車。…見送り、いいからね。泣いちゃうから。 = Chuyến tàu tám giờ. …Đừng ra tiễn nhé. Mình khóc mất.
+# noi linh Ra ga tiễn Linh
+来ないでって言ったのに。 = Đã bảo đừng tới mà. ~buon
+? Đưa hộp cơm và nói câu tiễn
++ 気をつけてね。いってらっしゃい。 = Đi cẩn thận nhé. Đi rồi về nha.
+- 気をつけてね。さようなら。 = Đi cẩn thận nhé. Vĩnh biệt. = さようなら nghe như không gặp lại nữa, いってらっしゃい là mong người ta trở về
+- 気にしないでね。お大事に。 = Đừng bận tâm nha. Chúc mau khỏe. = お大事に nói với người ốm
+「いってらっしゃい」か。…うん。いってきます！ = "Itterasshai" à. …Ừ. Mình đi đây! ~cuoi
+! Vì sao Linh vui khi nghe いってらっしゃい? = Vì câu đó nghĩa là hãy trở về = Vì đó là tên chuyến tàu = Vì câu đó khen cô ấy
+yamada: 一番線、ドアが閉まります。ご注意ください。 = Đường tàu số một, cửa sắp đóng. Xin quý khách chú ý.
+v Tàu chuyển bánh. Linh vẫy tay tới khi chỉ còn một chấm nhỏ. Trên ghế đá, cô ấy để quên… không, để lại một cuốn sổ tay.
+v Trang đầu ghi: "Cho người dẫn đường tiếp theo của Hinata."
+g techo
+t 見送り みおくり tiễn đưa
+t 案内 あんない hướng dẫn, dẫn đường
+
+@c12_5 82 Mùa hoa anh đào, năm mươi lăm năm sau | yen 2000 quen 60 tim tanaka
+> 大阪に着いたよ！…おばあさん、今日来るんだよね？写真、絶対送ってね！ = Mình tới Osaka rồi! …Bà ngoại hôm nay sang đúng không? Nhất định gửi ảnh cho mình nha!
+# noi yamada Ra ga hỏi chú Yamada giờ tàu của bà ngoại
+空港からの快速は、あと五分で参ります。…今日はお迎えですか。 = Tàu nhanh từ sân bay còn năm phút nữa tới. …Hôm nay cháu đi đón người à?
+? Trả lời
++ はい。五十五年ぶりに、祖母が帰ってくるんです。 = Vâng. Sau năm mươi lăm năm, bà cháu trở lại ạ.
+- はい。五分ぶりに、電車が帰ってくるんです。 = Vâng. Sau năm phút, tàu trở lại ạ. = Chuyện này lớn hơn chuyện con tàu nhiều
+- いいえ。五十五円を探しているんです。 = Không ạ. Cháu đang tìm năm mươi lăm yên. = 円 là tiền yên
+それは…駅員の私まで、緊張してきました。 = Vậy thì… tới nhân viên nhà ga như tôi cũng hồi hộp theo. ~cuoi
+v Cửa tàu mở. Bà ngoại bước xuống, tay cầm chiếc nón lá, nhìn quanh. Hệt như bạn một năm trước.
+v Bạn giơ tay lên thật cao và vẫy.
+t 迎え むかえ đi đón
+t 快速 かいそく tàu nhanh
+# noi tanaka Đưa bà ngoại về nhà trọ Hinata
+v Bà Tanaka đứng trước cửa, cây chổi còn trên tay. Hai người cách nhau mười bước. Không ai nhúc nhích.
+ba: ちよちゃん。桜の頃に、来ました。遅くなって、ごめんなさい。 = Chiyo. Tôi tới rồi đây, mùa hoa anh đào. Xin lỗi, tôi tới trễ quá.
+おかえり、ホアちゃん。 = Mừng bạn đã về, Hoa. ~buon
+! Bà Tanaka nói おかえり, câu này nói với ai? = Người trở về nhà mình = Khách lần đầu tới = Người bán hàng
+v Cây chổi rơi xuống đất. Không ai nhặt lên.
+さあ、行きましょう。三人で。…いいえ、四人ね。妹が待ってるの。 = Nào, đi thôi. Ba người chúng ta. …Không, bốn người chứ. Em gái tôi đang đợi. ~cuoi
+# noi okami Cùng hai bà tới nhà trọ Yukemuri
+…お姉ちゃん。遅いわよ。五十年も。 = …Chị. Trễ quá đó. Tận năm mươi năm. ~buon
+tanaka: ごめんね。…漬物、しょっぱくなかった？ = Xin lỗi em. …Dưa muối có mặn quá không? ~buon
+…ちょうどよかった。ちょうど、お母さんの味だった。 = …Vừa lắm. Vừa đúng vị của mẹ. ~cuoi
+v Trước cổng đền Inari nhỏ phía sau nhà trọ, hoa anh đào đang nở rộ.
+? Bạn cầm máy ảnh, nói gì?
++ はい、撮りますよ。笑ってください！ = Nào, cháu chụp đây. Mọi người cười lên ạ!
+- はい、切りますよ。泣いてください！ = Nào, cháu cắt đây. Mọi người khóc đi ạ! = 切る là cắt, chụp là 撮る
+- はい、帰りますよ。急いでください！ = Nào, cháu về đây. Mọi người nhanh lên ạ! = Khoan hãy về
+g anh2
+v Tấm ảnh thứ hai. Cùng một chỗ đứng, cùng hai người bạn, cách nhau năm mươi lăm mùa hoa.
+t 満開 まんかい nở rộ
+t おかえり おかえり mừng bạn đã về
+# toi ga Tối đó, một mình ra quảng trường trước ga
+v Chuyến tàu cuối vừa vào ga. Một cô gái kéo vali bước ra, nhìn quanh, tay nắm chặt tờ bản đồ.
+v Bạn mở cuốn sổ của Linh, rồi mỉm cười bước tới.
+? Câu đầu tiên của người dẫn đường mới
++ こんにちは！ひなたへようこそ。 = Xin chào! Chào mừng bạn tới Hinata.
+- こんにちは！どこかへ行ってください。 = Xin chào! Mời bạn đi chỗ khác. = Ôi không
+- こんにちは！私も迷子です。 = Xin chào! Mình cũng đi lạc. = Giờ bạn thuộc phố này rồi mà
+v Câu chuyện một năm của Hùng khép lại ở đây. Phố Hinata thì vẫn sống tiếp: mỗi ngày vẫn có chuyện mới, việc mới và người đang chờ bạn chào một tiếng.
+t ようこそ ようこそ chào mừng
