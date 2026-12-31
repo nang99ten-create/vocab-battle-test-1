@@ -77,11 +77,12 @@ window.BSHinh = (function () {
   function hop(w, h, d, m = 1) { const g = new T.BoxGeometry(w, h, d), u = g.attributes.uv, S = [[d, h], [d, h], [w, d], [w, d], [w, h], [w, h]]; for (let f = 0; f < 6; f++) for (let i = 0; i < 4; i++) { const j = f * 4 + i; u.setXY(j, u.getX(j) * S[f][0] * m, u.getY(j) * S[f][1] * m); } return g; }
   const tru = (a, b, h, n = 16, m = 1) => { const g = new T.CylinderGeometry(a, b, h, n), u = g.attributes.uv; for (let i = 0; i < u.count; i++) u.setXY(i, u.getX(i) * Math.max(1, Math.round(b * 6)) * m, u.getY(i) * h * m); return g; };
   /* mái cong kiểu đền: bốn dốc, lõm ở giữa, góc hất lên */
-  function mai(w, d, h, song = .5, hat = .7) {
-    const n = 14, P = [], U = [], I = [], c = Math.max(0, w - d) / w * .82; let k = 0;
+  function mai(w, d, h, song = .5, hat = .7, n = 14) {
+    const P = [], U = [], I = [], c = Math.max(0, w - d) / w * .82; let k = 0;
     for (const [ax, dau] of [['z', 1], ['z', -1], ['x', 1], ['x', -1]]) { const r = ax === 'z' ? w : d; for (let j = 0; j <= n; j++) for (let i = 0; i <= n; i++) { const t = j / n, q = i / n * 2 - 1, trong9 = ax === 'z' ? MU.lerp(c, 1, t) : t, s = q * trong9, cao = h * Math.pow(1 - t, 1.55) + Math.pow(Math.abs(q), 6) * t * t * hat; let x = s * w / 2, z = dau * t * d / 2; if (ax === 'x') { z = q * t * d / 2; x = dau * MU.lerp(c, 1, t) * w / 2; } P.push(x, cao, z); U.push(q * trong9 * r / 2 * song, t * d / 2 * song); } for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const a = k + j * (n + 1) + i, b = a + 1, e = a + n + 1, f = e + 1; const lat = (ax === 'z') === (dau > 0); if (lat) I.push(a, e, b, b, e, f); else I.push(a, b, e, b, f, e); } k += (n + 1) * (n + 1); }
     const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(P, 3)); g.setAttribute('uv', new T.Float32BufferAttribute(U, 2)); g.setIndex(I); g.computeVertexNormals(); return g;
   }
+  /* bản ít mặt cho cảnh có hàng trăm mái nhà */ const maiNhe = (w, d, h, song = .5, hat = .7) => mai(w, d, h, song, hat, hat > .4 && w > 9 ? 8 : 4);
   /* ống theo đường cong, nhỏ dần về cuối */
   function ong(D, r0, r1, n = 10, v = 7) { const c = new T.CatmullRomCurve3(D.map(p => new V3(...p))), g = new T.TubeGeometry(c, n, 1, v, false), p = g.attributes.position, q = new V3(); for (let i = 0; i <= n; i++) { c.getPointAt(i / n, q); const r = MU.lerp(r0, r1, i / n); for (let j = 0; j <= v; j++) { const k = i * (v + 1) + j; p.setXYZ(k, q.x + (p.getX(k) - q.x) * r, q.y + (p.getY(k) - q.y) * r, q.z + (p.getZ(k) - q.z) * r); } } const u = g.attributes.uv; for (let i = 0; i < u.count; i++) u.setXY(i, u.getX(i) * 4, u.getY(i)); return g; }
 
@@ -183,5 +184,5 @@ window.BSHinh = (function () {
     return { them(o) { L[vt] = { t: 0, song: .1, day: .06, rung: 0, r: 1, g: 1, b: 1, hat: Math.random() * 99, ...o }; vt = (vt + 1) % n; }, buoc(dt, mat) { for (let k = 0; k < n; k++) { const h = L[k]; let w = 0; if (h) { h.t += dt; if (h.t >= h.song) L[k] = null; else w = h.day * (1 - h.t / h.song); } for (let i = 0; i < d; i++) { const j = (k * d + i) * 6; if (!w) { P.fill(0, j, j + 6); continue; } const u = i / (d - 1); a.copy(h.tu).lerp(h.den, u); if (h.rung) { const f = Math.sin(u * PI) * h.rung, q = h.hat + i * 12.9 + Math.floor(h.t * 60) * 7.7; a.x += (Math.sin(q * 78.2) * 43758.5 % 1) * f; a.y += (Math.sin(q * 39.4) * 43758.5 % 1) * f; a.z += (Math.sin(q * 11.1) * 43758.5 % 1) * f; } b.copy(h.den).sub(h.tu); e.copy(mat).sub(a); s.crossVectors(b, e).normalize().multiplyScalar(w * (h.nhon ? 1 - u * .6 : 1)); P[j] = a.x + s.x; P[j + 1] = a.y + s.y; P[j + 2] = a.z + s.z; P[j + 3] = a.x - s.x; P[j + 4] = a.y - s.y; P[j + 5] = a.z - s.z; const f = 1 - h.t / h.song; for (const z of [0, 3]) { C[j + z] = h.r * f; C[j + z + 1] = h.g * f; C[j + z + 2] = h.b * f; } } } g.attributes.position.needsUpdate = g.attributes.color.needsUpdate = true; } };
   }
 
-  return { T, giuNet, NET, docNet, NETGL, chatLieu, tang, bon, giong, mau, kep, muot, anhVe, hoaVan, Gom, hop, tru, mai, ong, troi, nui, dungSan, Hat, Manh, Vet, Tia, HUONG, RONG, doc };
+  return { T, giuNet, NET, docNet, NETGL, chatLieu, tang, bon, giong, mau, kep, muot, anhVe, hoaVan, Gom, hop, tru, mai, maiNhe, ong, troi, nui, dungSan, Hat, Manh, Vet, Tia, HUONG, RONG, doc };
 })();

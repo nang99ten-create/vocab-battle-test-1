@@ -1,13 +1,13 @@
 /* BẢN ĐỒ LEO NÚI của Đua Phố Đêm: thung lũng, bản nhà sàn, ruộng bậc thang, rừng thông, vách đá, hầm xuyên núi, cua tay áo, vực sâu, cầu treo, đoạn sạt lở, rừng sương, biển mây, cao nguyên, đường ven sông, cổng trời.
  * Leo từ chân đèo (0 mét) lên trên tầng mây (hơn 300 mét), càng lên trời càng trong. */
 (function () {
-  'use strict'; const T = window.T3, HI = window.BSHinh, PH = window.Pho3D, V3D = window.Viet3D, DC = window.DuaCanh, { hop, tru, ong, mai, muot } = HI, { Mesh, Color } = T, PI = Math.PI, { sin, cos, abs, min, max, hypot, floor, atan2, sqrt } = Math, { trong, bui, raiXe, bam, nhieu, nui9, SONM, AO, toMau, chuan, tu } = DC, cau9 = (r, a = 9, b = 6) => new T.SphereGeometry(r, a, b);
+  'use strict'; const T = window.T3, HI = window.BSHinh, PH = window.Pho3D, V3D = window.Viet3D, DC = window.DuaCanh, { hop, tru, ong, muot } = HI, mai = HI.maiNhe, { Mesh, Color } = T, PI = Math.PI, { sin, cos, abs, min, max, hypot, floor, atan2, sqrt } = Math, { trong, bui, raiXe, bam, nhieu, nui9, SONM, AO, toMau, chuan, tu } = DC, cau9 = (r, a = 9, b = 6) => new T.SphereGeometry(r, a, b);
   const MAY = 204; /* độ cao mặt biển mây */
   const THOANG = /^(vuc|doquyen|taimeo|may|khe|satlo|vachda|congtroi)$/;
   const RAO = /^(vuc|doquyen|taimeo|cuatay|may|khe|satlo|songnui|rungmay|congtroi)$/;
 
   DC.MAP.nui = C => {
-    const { R9, r, muc, S, VL } = C; C.xa = 900; C.xaS = 420; const chon = L => L[r() * L.length | 0];
+    const { R9, r, muc, S, VL } = C; C.xa = muc > 1 ? 900 : 760; C.xaS = muc > 1 ? 420 : 280; const chon = L => L[r() * L.length | 0];
     /* ================= PHÍA NÚI, PHÍA VỰC =================
      * nhìn các đoạn đường khác quanh đó: bên nào có đường cao hơn thì là phía núi */
     const MAU9 = []; for (const R of R9.duongs) for (let i = 0; i < R.N; i += 10) MAU9.push([R.x[i], R.z[i], R.nen[i], R, i]); for (const R of R9.tat) { const P = new Float32Array(R.N); for (let i = 0; i < R.N; i += 5) { let a = 0; for (const [x, z, y, R2, j] of MAU9) { if (R2 === R && abs(j - i) < 26) continue; const dx = x - R.x[i], dz = z - R.z[i], D = hypot(dx, dz); if (D > 330 || D < 14) continue; const l = dx * R.rx[i] + dz * R.rz[i]; a += (y - R.nen[i]) * l / D / (D + 30); } for (let q = i; q < min(R.N, i + 5); q++) P[q] = a; } const Q = new Int8Array(R.N); for (let i = 0; i < R.N; i++) { let s = 0; for (let q = -16; q <= 16; q++) s += P[max(0, min(R.N - 1, i + q))]; Q[i] = s >= 0 ? 1 : -1; } R.nui = Q; }

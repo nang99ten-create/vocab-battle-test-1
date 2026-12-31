@@ -1,6 +1,6 @@
 /* ĐẤT ĐAI cho hai bản đồ có ruộng đồng và núi: mặt đất cao thấp tự ôm theo mọi con đường, mặt nước, núi ở chân trời, vài con vật và đồ quê dùng chung. Gắn thêm vào DuaCanh. */
 (function () {
-  'use strict'; const T = window.T3, HI = window.BSHinh, PH = window.Pho3D, DC = window.DuaCanh, { hop, tru, ong, mai, muot, giong } = HI, { Mesh, Group, Color } = T, PI = Math.PI, { sin, cos, abs, min, max, hypot, floor, atan2, exp } = Math, kep = PH.kep, { tu, toMau, chuan } = DC;
+  'use strict'; const T = window.T3, HI = window.BSHinh, PH = window.Pho3D, DC = window.DuaCanh, { hop, tru, ong, muot, giong } = HI, mai = HI.maiNhe, { Mesh, Group, Color } = T, PI = Math.PI, { sin, cos, abs, min, max, hypot, floor, atan2, exp } = Math, kep = PH.kep, { tu, toMau, chuan } = DC;
   /* số ngẫu nhiên theo ô và nhiễu mịn theo tọa độ thật */
   const bam = (a, b) => { let h = Math.imul(a | 0, 374761393) + Math.imul(b | 0, 668265263) | 0; h = Math.imul(h ^ h >>> 13, 1274126177); return ((h ^ h >>> 16) >>> 0) / 4294967296; }, nhieu = (x, z) => { const a = floor(x), b = floor(z), f = x - a, g = z - b, u = f * f * (3 - 2 * f), v = g * g * (3 - 2 * g), p = bam(a, b), q = bam(a + 1, b), r = bam(a, b + 1), s = bam(a + 1, b + 1); return p + (q - p) * u + (r - p) * v + (p - q - r + s) * u * v; }, nui9 = (x, z) => nhieu(x, z) * .55 + nhieu(x * 2.1 + 7, z * 2.1 + 3) * .28 + nhieu(x * 4.3 + 1, z * 4.3 + 9) * .17;
   Object.assign(DC, { bam, nhieu, nui9 });

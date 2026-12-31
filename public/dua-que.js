@@ -1,14 +1,14 @@
 /* BẢN ĐỒ ĐỒNG QUÊ của Đua Phố Đêm: tỉnh lộ, bờ ruộng đất, lũy tre, chợ quê, làng gạch, đê sông, cầu khỉ kênh, ngầm tràn, đầm sen, rừng tràm, lò gạch, vườn cây, đường phơi lúa, đồi chè, đình làng.
  * Sáng sớm mùa gặt, trời trong, nắng dịu. */
 (function () {
-  'use strict'; const T = window.T3, HI = window.BSHinh, PH = window.Pho3D, V3D = window.Viet3D, DC = window.DuaCanh, { hop, tru, ong, mai, muot } = HI, { Mesh, Color } = T, PI = Math.PI, { sin, cos, abs, min, max, hypot, floor, atan2 } = Math, { trong, bui, raiXe, bam, nhieu, nui9, SONM, SONX, AO, toMau, chuan } = DC, cau9 = (r, a = 9, b = 6) => new T.SphereGeometry(r, a, b);
+  'use strict'; const T = window.T3, HI = window.BSHinh, PH = window.Pho3D, V3D = window.Viet3D, DC = window.DuaCanh, { hop, tru, ong, muot } = HI, mai = HI.maiNhe, { Mesh, Color } = T, PI = Math.PI, { sin, cos, abs, min, max, hypot, floor, atan2 } = Math, { trong, bui, raiXe, bam, nhieu, nui9, SONM, SONX, AO, toMau, chuan } = DC, cau9 = (r, a = 9, b = 6) => new T.SphereGeometry(r, a, b);
   const RUONG = /^(ruong|boruong|phoithoc|de|tinhlo|duongsat|diengio|hangcay|dinh|ngam|logach)$/, NUOC2 = /^(dongsen|aosen|rungtram)$/, GOI = /^(doiche|diengio)$/;
   /* thửa ruộng: ô nghiêng 46 x 27 mét, mỗi ô một độ chín */
   const thua = (x, z) => { const a = x * .985 + z * .17, b = -x * .17 + z * .985, p = floor(a / 46), q = floor(b / 27), h = bam(p + 91, q + 17), fa = a - p * 46, fb = b - q * 27; return { k: h < .42 ? 0 : h < .7 ? 1 : h < .84 ? 2 : h < .92 ? 3 : 4, bo: min(fa, 46 - fa, fb, 27 - fb), h }; };
   const MT = ['#c79f45', '#86a544', '#6b9440', '#8b9a72', '#b39a62'];
 
   DC.MAP.que = C => {
-    const { R9, r, muc, S, VL } = C; C.xa = 620; C.xaS = 380; const chon = L => L[r() * L.length | 0], c = new Color();
+    const { R9, r, muc, S, VL } = C; C.xa = muc > 1 ? 620 : 520; C.xaS = muc > 1 ? 380 : 260; const chon = L => L[r() * L.length | 0], c = new Color();
     /* ================= MẶT ĐẤT ================= */
     const NENR = .38, go = R9.D.go || (() => 0), SAN = DC.chonSan(C), /* sông lớn chảy ngang dưới cầu */ song = z => muot(1296, 1312, -z) * (1 - muot(1486, 1502, -z)), h0 = DC.dia(C, { B: 4, tam: 105, xa: (x, z) => (NENR + nui9(x * .012, z * .012) * .5 + go(x, z)) * (1 - song(z)) - 2.6 * song(z), cao: (R, i, s, d, x, z) => {
       const k = R.canh(i), n = R.nen[i], NENG = NENR + go(x, z); if (k === 'songque') return R.kc[i] === 1 ? -2.6 : n - .2; if (R.kc[i] === 1) return R.nen[i] - 3.1; if (k === 'de') return s < 0 && R === R9 ? n + (-1.9 - n) * muot(1.5, 19, d) : n + (NENG - n) * muot(1, 13, d); if (NUOC2.test(k)) return n + (-1.1 - n) * muot(.8, k === 'rungtram' ? 3.4 : 5.5, d); if (k === 'kenhque' && s < 0) return d < 17 ? n + (-1.5 - n) * (muot(1.6, 5, d) - muot(11, 15.5, d)) : NENG + .3; if (k === 'ngam') return n + (-1.9 - n) * muot(1, 6, d) * .9; if (GOI.test(k)) { const g = k === 'doiche' ? 8.5 : 6; return n + muot(5, 34, d) * (nhieu(x * .026, z * .026) - .28) * g * 1.5; } if (/^(lang|choque|langgom|vuoncay|tre|datdo|dinh|hangcay|dua)$/.test(k)) return n - .22 + (NENG + .35 - n) * muot(26, 60, d); return n + (NENG - n) * muot(.4, 4 + max(0, n - 1) * 2.4, d); } });

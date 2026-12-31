@@ -4,7 +4,7 @@
   'use strict'; const T = window.T3, HI = window.BSHinh, PH = window.Pho3D, V3D = window.Viet3D, DC = window.DuaCanh, { hop, tru, ong } = HI, { Mesh } = T, PI = Math.PI, { sin, cos, abs, min, max, hypot, floor, atan2 } = Math, { tu, trong, raiXe, SONX, SONM, AO } = DC;
   /* nước: [x0, x1, z0, z1, mặt nước, đáy] */ const NUOC = DC.NUOCSG = [[560, 1220, 121, 159, -1.5, -3.4], [1500, 2940, 1062, 1190, -2.3, -5], [2964, 3118, 1400, 2800, -2.3, -5], [2391, 2417, 1512, 1646, -.9, -2.6]];
   DC.MAP.saigon = C => {
-    const { R9, g, r, muc, S, VL } = C, D9 = R9.D, dia = D9.dia, tat = R9.tat, KHU = DC.KHU; C.xa = 560; C.xaS = 400; const chon = L => L[r() * L.length | 0], nuoc9 = (x, z, le = 0) => NUOC.find(n => x > n[0] - le && x < n[1] + le && z > n[2] - le && z < n[3] + le);
+    const { R9, g, r, muc, S, VL } = C, D9 = R9.D, dia = D9.dia, tat = R9.tat, KHU = DC.KHU; C.xa = muc > 1 ? 560 : 440; C.xaS = muc > 1 ? 400 : 250; const chon = L => L[r() * L.length | 0], nuoc9 = (x, z, le = 0) => NUOC.find(n => x > n[0] - le && x < n[1] + le && z > n[2] - le && z < n[3] + le);
     const khu = (R, i) => KHU[R.canh(i)] || KHU.phu, veC = (R, i, s) => (R.kc[i] || (s < 0 && (R.pc[i] || R.doi)) ? 0 : khu(R, i).ve[s > 0 ? 1 : 0]), nen = (x, z) => dia(x, z) + .12; C.nen9 = nen; C.veC = veC; C.khu9 = khu;
     /* ================= NỀN ĐẤT CÓ DỐC, SÔNG, HÀO DẪN XUỐNG HẦM ================= */
     const HO = []; for (let i = 0; i < R9.N; i++) if (R9.kc[i] === 3) HO.push([R9.x[i], R9.z[i], R9.w[i] + 1.2]); const trenHo = (x, z, le) => HO.some(h => abs(x - h[0]) < h[2] + le && abs(z - h[1]) < h[2] + le);
