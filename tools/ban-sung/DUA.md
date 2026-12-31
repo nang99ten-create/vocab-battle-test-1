@@ -14,6 +14,12 @@ Xe đạp (`dap` trong `moto-3d.js`, cờ `dap: 1`, chọn bằng nút Mô tô /
 - `dua-mang.js`: dữ liệu 3 bản đồ (trục chính, các nhánh, ngã rẽ, vùng cảnh) và phép tính đường. Xe nào đang ở nhánh nào nằm ở `b.R`; `R9.tienDo(b)` là quãng đã đi để so hơn thua.
 - `dua-canh.js` (đồ dùng chung để dựng cảnh), `dua-do.js` (cầu, hầm, lan can, biển chỉ đường, mặt đất), `dua-dat.js` (đất theo đường, nước, núi xa, con vật, đồ vật). `C.truocBien` chừa cây trước biển chỉ đường.
 - `dua-sg.js`, `dua-sg2.js`: Sài Gòn. `dua-que.js`: đồng quê. `dua-nui.js`: đèo núi.
+- `dua-khu.js`: 35 khu phố (`DC.KHU`: vỉa hè, kiểu nhà, cây, đèn, đồ vỉa hè), biển hiệu, tiệm, mặt tiền. `dua-nha.js`: 12 kiểu nhà (`DC.nhaPho`). `dua-via.js`: đồ vỉa hè (ghế đá, xe bánh, lồng đèn, kệ sách...).
+- `dua-ct.js`, `dua-ct2.js`: 70 kiểu công trình (bệnh viện, ủy ban, đại học, chợ quê, đình, nhà rông...). Thêm công trình: viết hàm dựng trong `CT2`, thêm tên vào `DC.TENCT`, rồi khai vị trí ở `cong` trong `dua-mang.js` (Sài Gòn: `[loại, đông, bắc, hướng mặt]`; đồng quê và núi: `[loại, đông, bắc]`, tự tìm chỗ sát đường và san nền).
+- `dua-lang.js`: chọn chỗ, san nền, dựng thị tứ, làng mới, xóm chài cho đồng quê và núi.
+- `dua-den.js`: đèn đỏ (xanh 9 giây, vàng 2, đỏ 8, tính theo giờ cuộc đua nên hai máy giống nhau), chỗ tàu hỏa chạy qua, rào chắn miệng đường không lái vào được. Vị trí đèn: `den` trong `dua-mang.js`.
+- `dua-ban.js`: bản đồ chỉ đường ở góc.
+- Trong `dua-mang.js`: `phu` là đường phụ có rào (Sài Gòn), `phuTu` tự rải đường làng có rào (đồng quê, núi), `dia` hoặc `go` là đất cao thấp. Mọi nhánh rẽ đều nhập lại đường chính.
 - `dua-re.js`: câu hỏi ở ngã rẽ, chướng ngại vật và xe cộ của 3 bản đồ, các đoạn chậm.
 - `dua-moto.js`: nhà xe, vòng chơi, câu hỏi khi bay, máy đua, đấu với bạn (phòng loại `dx`, tối đa 2 người), kết quả.
 - `dua-tuyen.js`: dựng đường 3D từ chuỗi khúc (T thẳng, P và Z cua, D dốc bay, L vòng lộn, X xoắn). `dua-duong.js`: 6 tuyến, mặt đường, cầu, cảnh Phố Neon và Phố Đêm Việt Nam. `dua-thien.js`: bờ biển, sa mạc, núi tuyết, thung lũng anh đào.
