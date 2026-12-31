@@ -149,3 +149,91 @@ B お金は？ = Tiền đâu? ~ngac
 ! Trong ví có gì? = Toàn hóa đơn = Nhiều tiền = Vé tàu
 t 返品 へんぴん trả hàng
 t 財布 さいふ cái ví
+
+@moi Cô vợ và ông chồng quên
+A 頼んだ物、買ってきた？ = Đồ em nhờ anh mua chưa?
+B もちろん。豆腐と、ネギと…えーと。 = Tất nhiên. Đậu phụ, hành… ờ…
+A 味噌は？ = Còn miso?
+B …今から行ってきます。 = …Anh đi mua liền đây. ~cuoi
+! Người chồng quên mua gì? = Miso = Đậu phụ = Hành
+t 味噌 みそ tương miso
+
+@moi Hai bạn nói về sếp mới
+A 新しい課長、どんな人？ = Trưởng phòng mới là người thế nào?
+B 声は大きいけど、話はちゃんと聞いてくれるよ。 = Nói to nhưng biết lắng nghe.
+A 前の人と逆だね。 = Ngược với người trước nhỉ.
+! Sếp mới thế nào? = Nói to nhưng biết nghe = Nói nhỏ và khó tính = Hay đi trễ
+t 課長 かちょう trưởng phòng
+
+@moi Chuyện thuê nhà
+A 引っ越し先、決まった？ = Chỗ ở mới quyết chưa?
+B 坂の上。家賃は安いけど、毎日が登山。 = Trên dốc. Tiền nhà rẻ nhưng ngày nào cũng leo núi.
+A 足、太くなりそう。 = Chân chắc to lên đấy.
+B 健康って言って！ = Nói là khỏe mạnh đi! ~cuoi
+! Vì sao nhà rẻ? = Vì ở trên dốc = Vì nhỏ = Vì cũ
+t 家賃 やちん tiền thuê nhà
+
+@moi Hai mẹ nói chuyện con
+A うちの子、野菜を全然食べなくて。 = Con em chẳng chịu ăn rau gì cả.
+B カレーに入れると、気づかないわよ。 = Cho vào cà ri là nó không biết đâu.
+A その手があったか！ = Còn có cách đó nữa!
+! Mẹo cho trẻ ăn rau? = Giấu trong cà ri = Cho kẹo = Kể chuyện
+t 野菜 やさい rau
+
+@toi Rủ đi nhậu
+A 一杯どう？ = Làm một ly không?
+B 今日は休肝日なんだ。 = Hôm nay là ngày cho gan nghỉ.
+A 昨日もそう言って飲んでたよ。 = Hôm qua ông cũng nói vậy rồi uống đấy thôi.
+B …一杯だけな。 = …Một ly thôi nhé. ~cuoi
+! Cuối cùng họ làm gì? = Đi uống = Về nhà = Đi khám gan
+t 肝臓 かんぞう gan
+
+@sang Tàu bị trễ
+A 電車、止まってるって。 = Nghe nói tàu dừng rồi.
+B えっ、どのくらい？ = Hả, bao lâu?
+A 二十分遅れ。遅延証明書もらおう。 = Trễ hai mươi phút. Mình xin giấy xác nhận tàu trễ đi.
+! Họ xin giấy gì? = Giấy xác nhận tàu trễ = Vé tháng = Hóa đơn
+t 遅延 ちえん sự chậm trễ
+
+@moi Đôi bạn đi biển
+A 水着、持ってきた？ = Mang đồ bơi chưa?
+B 持ってきたけど、まだ寒くない？ = Mang rồi, mà trời còn lạnh mà?
+A 足だけ、足だけ！ = Nhúng chân thôi, chân thôi!
+! Họ định làm gì? = Nhúng chân xuống nước = Bơi ra xa = Về nhà
+t 水着 みずぎ đồ bơi
+
+@moi Bác hàng xóm mất chìa khóa
+A 鍵、鍵、鍵…ない！ = Chìa khóa, chìa khóa… mất rồi!
+B 手に持ってるのは？ = Cái cầm trên tay là gì?
+A …あら。 = …Ủa. ~cuoi
+! Chìa khóa ở đâu? = Trên tay = Trong túi = Ở nhà
+t 鍵 かぎ chìa khóa
+
+@moi Chuẩn bị phỏng vấn
+A 面接、緊張する… = Phỏng vấn, hồi hộp quá…
+B まず、笑顔。次に、ゆっくり。 = Trước hết cười. Rồi nói chậm.
+A 分からない質問が来たら？ = Gặp câu không biết thì sao?
+B 「少し考えてもよろしいですか」って言えばいい。 = Cứ nói "cho tôi suy nghĩ một chút được không ạ".
+! Gặp câu khó thì nói gì? = Xin suy nghĩ một chút = Im lặng = Xin về
+t 面接 めんせつ phỏng vấn
+
+@ha Hẹn đi xem pháo hoa
+A 花火大会、場所取り何時から？ = Hội pháo hoa, mấy giờ đi giữ chỗ?
+B 部長は朝六時って言ってた。 = Sếp bảo sáu giờ sáng.
+A 花火は夜八時だよ！？ = Pháo hoa tám giờ tối mà!?
+! Pháo hoa bắn lúc mấy giờ? = 8 giờ tối = 6 giờ sáng = 6 giờ tối
+t 花火 はなび pháo hoa
+
+@dong Quà Giáng sinh
+A 今年のプレゼント、何にする？ = Quà năm nay tặng gì đây?
+B 去年マフラーで、おととし手袋。 = Năm ngoái khăn, năm kia găng tay.
+A じゃあ今年は、耳だね。 = Vậy năm nay tới cái tai. ~cuoi
+! Năm ngoái tặng gì? = Khăn quàng = Găng tay = Mũ
+t 手袋 てぶくろ găng tay
+
+@moi Hai cụ nói chuyện sức khỏe
+A 病院で久しぶりに山田さんに会ったよ。 = Lâu rồi mới gặp ông Yamada ở bệnh viện.
+B 元気だった？ = Ổng khỏe không?
+A 元気じゃないから病院にいるんだよ。 = Không khỏe mới ở bệnh viện chứ. ~cuoi
+! Họ gặp ông Yamada ở đâu? = Bệnh viện = Công viên = Siêu thị
+t 久しぶり ひさしぶり lâu rồi mới gặp
