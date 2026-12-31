@@ -1,5 +1,5 @@
 /* ĐỒ NGHỀ DỰNG CẢNH cho ba bản đồ có ngã rẽ (dua-mang.js tính đường, tệp này dựng hình chung). Mỗi bản đồ có tệp riêng: dua-sg.js, dua-que.js, dua-nui.js.
- * DuaCanh.dung(id, M, muc) trả về cùng kiểu với DuaDuong.dung: { R9, g, buoc(t, dt, p), bo(), ... }.
+ * DuaCanh.dung(id, M, muc) trả về { R9, g, buoc(t, dt, p), bo(), ... }.
  * Mọi thứ đứng yên được gom theo ô 96 mét và theo chất liệu, ô ở xa thì khỏi vẽ. */
 window.DuaCanh = (function () {
   'use strict'; const DC9 = () => window.DuaCanh, T = window.T3, HI = window.BSHinh, PH = window.Pho3D, DM = window.DuaMang, { Gom, hop, tru, ong, anhVe, giong, chatLieu, tang, bon, muot } = HI, { Mesh, Group, Color, Vector3: V3 } = T, PI = Math.PI, { sin, cos, abs, min, max, hypot, floor, sqrt, pow, atan2, ceil } = Math, kep = PH.kep, MAP = {}, O9 = 96;

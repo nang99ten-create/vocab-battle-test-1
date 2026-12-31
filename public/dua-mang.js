@@ -121,7 +121,7 @@ window.DuaMang = (function () {
   /* ================= CẢ BẢN ĐỒ ================= */
   const THU = { trai: 0, thang: 1, phai: 2 };
   function mang(id) {
-    const hat = HAT.v, cu = KHO[id]; if (cu && cu.hat === hat) return cu; const D = (hat && window.DuaTao && window.DuaTao.tao(id, hat, BANDO[id], { vong })) || BANDO[id], M = dung(D.chinh, D), nut = t => D.chinh.findIndex(p => p.t === t), duongs = [M]; M.id = id; M.hat = hat; M.moi = 1; M.so = 0; M.XP = 34; M.DICH = M.L - 72; M.nga = [];
+    const hat = HAT.v, cu = KHO[id]; if (cu && cu.hat === hat) return cu; const D = (hat && window.DuaTao && window.DuaTao.tao(id, hat, BANDO[id], { vong, lan: HAT.lan })) || BANDO[id], M = dung(D.chinh, D), nut = t => D.chinh.findIndex(p => p.t === t), duongs = [M]; M.id = id; M.hat = hat; M.moi = 1; M.so = 0; M.XP = 34; M.DICH = M.L - 72; M.nga = [];
     D.nga.forEach((g, gi) => {
       const j = nut(g.j), m = nut(g.m), pj = D.chinh[j], pm = D.chinh[m], uJ = (() => { const p = D.chinh[j - 1], l = hypot(pj.x - p.x, pj.z - p.z); return [(pj.x - p.x) / l, (pj.z - p.z) / l]; })(), uM = (() => { const p = D.chinh[m + 1], l = hypot(p.x - pm.x, p.z - pm.z); return [(p.x - pm.x) / l, (p.z - pm.z) / l]; })();
       const goc = (u, v, r) => { const a = abs(atan2(u[0] * v[1] - u[1] * v[0], u[0] * v[0] + u[1] * v[1])); return a < .004 ? 0 : r * tan(a / 2); }, h = (a, b) => { const l = hypot(b.x - a.x, b.z - a.z); return [(b.x - a.x) / l, (b.z - a.z) / l]; };
@@ -138,5 +138,5 @@ window.DuaMang = (function () {
     /* chỗ (x, z) cách mép đường gần nhất mấy mét (âm là nằm trong lòng đường). bo: số đường bỏ qua; loc(R, i): chỉ tính mốc này */ M.mep = (X, Z, bo = -1, loc = null, ra = null) => { let b = 99, bR = null, bi = 0; const a = floor(X / 16), c = floor(Z / 16); for (let p = a - 1; p <= a + 1; p++) for (let q = c - 1; q <= c + 1; q++) { const L = O.get((p + 2048) * 4096 + q + 2048); if (!L) continue; for (let e = 0; e < L.length; e += 2) { if (L[e] === bo) continue; const R = TAT[L[e]], i = L[e + 1]; if (loc && !loc(R, i)) continue; const d = hypot(R.x[i] - X, R.z[i] - Z) - R.w[i]; if (d < b) { b = d; bR = R; bi = i; } } } if (ra) { ra.R = bR; ra.i = bi; ra.d = b; } return b; };
     return KHO[id] = M;
   }
-  return { BANDO, IDM, datHat(h) { HAT.v = h >>> 0; }, get hat() { return HAT.v; }, mang, MAT, IDMAT, DS, muot, kep, n, vong };
+  return { BANDO, IDM, datHat(h, lan) { HAT.v = h >>> 0; HAT.lan = lan; }, get hat() { return HAT.v; }, mang, MAT, IDMAT, DS, muot, kep, n, vong };
 })();

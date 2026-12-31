@@ -129,6 +129,6 @@ window.DuaTao = (function () {
   }
   const LAM = { que, nui, saigon };
   /* thử vài lần với hạt con cho tới khi ra đường không đụng nhau; không được thì trả null (dùng bản đồ vẽ tay) */
-  const tao = (id, hat, D0, X) => { for (let k = 0; k < 60; k++) { const D = LAM[id](giong((hat ^ id.length * 7919) + k * 104729 | 0), { ...D0 }, X); if (D) { D.lan = k; D.hat = hat; return D; } } return null; };
+  const tao = (id, hat, D0, X) => { for (let k = X && X.lan > 0 ? X.lan : 0; k < 60; k++) { const D = LAM[id](giong((hat ^ id.length * 7919) + k * 104729 | 0), { ...D0 }, X); if (D) { D.lan = k; D.hat = hat; return D; } } return null; };
   return { tao, giong, bo9 };
 })();
