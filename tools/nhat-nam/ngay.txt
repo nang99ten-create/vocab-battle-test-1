@@ -605,3 +605,131 @@ t 訛り なまり giọng địa phương
 - 長いね。寝ちゃった。 = Dài ghê. Mình ngủ mất. = Ren buồn đấy
 よし、二番も書く！今夜は寝ない！ = Được, viết luôn lời hai! Đêm nay không ngủ! ~cuoi
 t 歌詞 かし lời bài hát
+@kawaeiga Vé phim cho hai người | 10-21 | nguoi anhVP 152 199.8 | tu n8 | yen 200 quen 12
+すみません、機械の使い方が分からなくて…席の予約って、どうやるんですか。 = Xin lỗi, tôi không biết dùng máy… Đặt chỗ thì làm sao ạ?
+? Chỉ: chọn phim trước, rồi chọn chỗ
++ 先に映画を選んで、それから席を選びます。 = Chọn phim trước, rồi chọn chỗ ngồi.
+- 先に映画を食べて、それから席を選びます。 = Ăn phim trước, rồi chọn chỗ ngồi. = 食べて là ăn
+- 先に映画を売って、それから席を借ります。 = Bán phim trước, rồi mượn chỗ ngồi. = 売る là bán, 借りる là mượn
+ありがとう！実は、今日が初めてのデートなんです。 = Cảm ơn! Thật ra hôm nay là buổi hẹn đầu tiên của tôi.
+* がんばってください！ = Cố lên nhé! >> はい！ホラー映画しか空いてませんけど！ = Vâng! Tuy chỉ còn phim kinh dị trống chỗ! ~cuoi
+* 緊張しますね。 = Hồi hộp nhỉ. >> 手が震えて、ボタンが押せないんです。 = Tay run quá, bấm nút không nổi.
+t 予約 よやく đặt trước
+@kawamaigo Bé lạc ở trung tâm mua sắm | 11-19 | nguoi be 128 199.6 buon | tu n8 | yen 300 quen 18
+うう…ママが、いなくなっちゃった… = Hu hu… mẹ em đâu mất rồi…
+? Hỏi tên em bé cho dịu dàng
++ 大丈夫だよ。お名前は？ = Không sao đâu. Em tên gì?
+- 大丈夫だよ。お値段は？ = Không sao đâu. Em giá bao nhiêu? = お値段 là giá tiền
+- 大丈夫だよ。お天気は？ = Không sao đâu. Thời tiết sao? = お天気 là thời tiết
+みお…五さい。ママは、赤いかばん。 = Mio… năm tuổi. Mẹ đeo túi đỏ.
+? Rủ em tới quầy hướng dẫn
++ 一緒に受付に行こう。放送してもらえるよ。 = Mình cùng tới quầy hướng dẫn nha. Ở đó họ phát loa cho.
+- 一緒に放送に行こう。受付してもらえるよ。 = Mình cùng tới cái loa nha. Ở đó họ tiếp nhận cho. = Hai từ bị đổi chỗ: 受付 là quầy, 放送 là phát loa
+- 一人で出口に行ってね。さようなら。 = Em tự ra cửa nha. Tạm biệt. = Không ai bỏ em bé một mình cả
+v Loa vang lên, và một người đeo túi đỏ chạy tới.
+お兄ちゃん、ありがとう！ママ、迷子になっちゃだめだよ！ = Cảm ơn anh! Mẹ ơi, mẹ không được đi lạc nữa đó! ~cuoi
+t 迷子 まいご trẻ lạc
+t 放送 ほうそう phát loa
+@kawahotel Khách tìm khách sạn | 14-21 | nguoi khach 218 199.6 | tu n8 | yen 300 quen 14
+こんにちは。わたし、日本語、すこし。ホテル、どこ？ = Xin chào. Tôi, tiếng Nhật, ít. Khách sạn, đâu?
+v Người ấy nói chậm. Bạn nhớ mình ngày đầu.
+? Chỉ đường bằng câu thật dễ
++ あの高いビルです。まっすぐ、歩いて三分です。 = Tòa nhà cao kia. Đi thẳng, đi bộ ba phút.
+- あちらの高層建築物でございます。 = Là kiến trúc cao tầng đằng kia ạ. = Đúng nhưng quá khó với người mới học
+- あの低いビルです。まっすぐ、泳いで三分です。 = Tòa nhà thấp kia. Đi thẳng, bơi ba phút. = 泳いで là bơi
+わかりました！あなた、やさしい先生！ = Hiểu rồi! Bạn là thầy giáo tốt!
+! Nói với người mới học thì nên thế nào? = Câu ngắn, từ dễ = Nói thật to = Dùng kính ngữ
+t まっすぐ まっすぐ thẳng
+@kawabaru Quả bóng chày bay ra ngoài | 10-18 | nguoi nuSinh 146 219.6 | tu n8 | yen 200 quen 12
+すみませーん！そっちに、ボール、行きませんでしたか！？ = Anh ơi! Bóng có bay sang phía đó không ạ!?
+? Nói: bóng ở dưới gầm xe
++ 車の下にありますよ。 = Ở dưới gầm xe đó.
+- 車の中に住んでいますよ。 = Nó sống trong xe đó. = 住む là sinh sống
+- 車の上で寝ていますよ。 = Nó đang ngủ trên nóc xe đó. = 寝る là ngủ
+あった！ありがとうございます！今の、ホームランだったんです！ = Có rồi! Cảm ơn anh! Quả vừa rồi là home run đó!
+* おめでとう！ = Chúc mừng! >> でも、車の持ち主に謝りに行かなきゃ…。 = Nhưng em phải đi xin lỗi chủ xe đã…
+* すごい力ですね。 = Khỏe ghê. >> 毎日、牛乳を一リットル飲んでます！ = Ngày nào em cũng uống một lít sữa!
+t ホームラン ホームラン cú đánh ăn điểm trọn vòng
+@kawatera Cách vào chùa | 8-17 | nguoi khach -20 240 | tu n8 | yen 200 quen 14
+お寺は初めてです。神社と同じで、手をたたきますか？ = Tôi lần đầu tới chùa. Giống đền, có vỗ tay không?
+? Giải thích: ở chùa thì chỉ chắp tay
++ お寺では、静かに手を合わせます。 = Ở chùa thì lặng lẽ chắp tay.
+- お寺では、大きく手をたたきます。 = Ở chùa thì vỗ tay thật to. = Vỗ tay là ở đền 神社
+- お寺では、静かに手を洗濯します。 = Ở chùa thì lặng lẽ giặt tay. = 洗濯 là giặt quần áo
+なるほど！それで、みなさん静かだったんですね。さっき、一人で大きく…。 = Ra vậy! Hèn gì mọi người im lặng thế. Lúc nãy một mình tôi vỗ rõ to… ~cuoi
+! Chỗ nào thì vỗ tay khi khấn? = Đền thần đạo 神社 = Chùa お寺 = Cả hai
+t 手を合わせる てをあわせる chắp tay
+@kawaboto Chèo thuyền ngược | 10-17 | nguoi ongLao 70 196 | tu n8 | yen 200 quen 12
+若いの、ボートの漕ぎ方を知っとるか。孫と乗ったら、回ってばかりでのう。 = Cậu trẻ, biết cách chèo thuyền không? Ta đi với cháu mà nó cứ quay vòng vòng.
+? Nói: chèo hai tay cùng lúc
++ 両手で、同時に漕いでください。 = Bác chèo hai tay cùng lúc nhé.
+- 片手で、昼に漕いでください。 = Bác chèo một tay, vào buổi trưa nhé. = 片手 là một tay
+- 両足で、同時に走ってください。 = Bác chạy hai chân cùng lúc nhé. = 走る là chạy
+同時か！わしは右、孫は左、別々に漕いどったわ。 = Cùng lúc hả! Ta bên phải, cháu bên trái, chèo mỗi người một kiểu. ~cuoi
+t 漕ぐ こぐ chèo
+t 同時に どうじに cùng lúc
+@kawadenki Mua nồi cơm điện mang về nước | 10-20 | nguoi chi 196 199.8 | tu n8 | yen 300 quen 14
+あの、ちょっと聞いてもいいですか。海外で使える炊飯器って、どれでしょう。友達に送りたくて。 = Cho mình hỏi chút. Nồi cơm dùng được ở nước ngoài là cái nào nhỉ? Mình muốn gửi cho bạn.
+? Nói: xem ghi chú điện áp
++ 「海外対応」と書いてある物を選んでください。 = Bạn chọn cái có ghi "dùng được ở nước ngoài".
+- 「海外旅行」と書いてある物を選んでください。 = Bạn chọn cái có ghi "du lịch nước ngoài". = 旅行 là du lịch
+- 「海水浴」と書いてある物を選んでください。 = Bạn chọn cái có ghi "tắm biển". = 海水浴 là tắm biển
+あ、これだ！二百四十ボルトまで大丈夫って書いてある。助かった！ = A, cái này! Ghi là tới 240 vôn vẫn ổn. May quá!
+! 日本の電気は何ボルト？ = 100 vôn = 220 vôn = 12 vôn
+t 海外対応 かいがいたいおう dùng được ở nước ngoài
+t 電圧 でんあつ điện áp
+@kawahikkoshi Khiêng tủ lên tầng ba | 9-17 | nguoi anhVP 258 199.6 | tu n8 | yen 500 quen 16
+すみません、手を貸してもらえませんか。友達が来なくて、冷蔵庫が動かせないんです。 = Xin lỗi, anh giúp tôi một tay được không? Bạn tôi không tới, tủ lạnh không nhích được.
+! 手を貸す nghĩa là gì? = Giúp một tay = Cho mượn găng tay = Bắt tay
+? Đồng ý và đếm nhịp
++ いいですよ。せーの、で持ちましょう。 = Được chứ. Hai ba, rồi nhấc nhé.
+- いいですよ。さよなら、で持ちましょう。 = Được chứ. Tạm biệt, rồi nhấc nhé. = せーの mới là tiếng hô cùng làm
+- いいですよ。冷蔵庫、で寝ましょう。 = Được chứ. Mình ngủ ở tủ lạnh nhé. = 寝る là ngủ
+せーの！…よいしょ、よいしょ…三階、遠いなあ！ = Hai ba! …Dô ta, dô ta… tầng ba xa quá!
+助かりました！これ、引っ越しそばです。一緒にどうぞ。 = Cứu tôi rồi! Đây là mì soba ăn mừng nhà mới. Mời anh ăn cùng. ~cuoi
+t 手を貸す てをかす giúp một tay
+t 引っ越しそば ひっこしそば mì soba ăn khi chuyển nhà
+@kawajimu Ngày đầu đi tập | 8-21 | nguoi baLao 200 219.6 | tu n8 | yen 200 quen 12
+私ね、七十二歳。今日からジムなの。でも、入るのが恥ずかしくて。 = Bà bảy mươi hai tuổi. Hôm nay bắt đầu đi tập gym. Mà ngại vào quá.
+? Động viên bà
++ 始めるのに遅すぎることはありませんよ。 = Bắt đầu thì không bao giờ là quá muộn ạ.
+- 始めるのに早すぎますよ。 = Bà bắt đầu sớm quá. = 早すぎる là quá sớm
+- 終わるのに遅すぎますよ。 = Bà kết thúc muộn quá. = 終わる là kết thúc
+まあ、いいこと言うわね。よし、行ってくる。目標は、孫をおんぶ！ = Ôi, cháu nói hay quá. Được, bà vào đây. Mục tiêu là cõng được đứa cháu!
+* お孫さんは何歳ですか。 = Cháu bà mấy tuổi ạ? >> 二十五歳。 = Hai mươi lăm. ~cuoi
+* 応援しています！ = Cháu cổ vũ bà! >> ありがとう。筋肉がついたら、見せてあげる。 = Cảm ơn cháu. Có cơ bắp rồi bà cho xem.
+t 遅すぎる おそすぎる quá muộn
+@kawasaka Xe đạp hỏng phanh giữa dốc | 9-18 | nguoi nuSinh -104 203.4 | tu n8 | yen 300 quen 14
+ブレーキが、きかないんです！坂の上に住んでるのに… = Phanh em không ăn nữa! Mà nhà em trên đỉnh dốc…
+? Khuyên: đừng đạp, dắt bộ xuống tiệm xe
++ 乗らないで、押して自転車屋に行きましょう。 = Đừng cưỡi, dắt bộ tới tiệm xe đạp đi.
+- 乗って、飛んで自転車屋に行きましょう。 = Cưỡi rồi bay tới tiệm xe đạp đi. = 飛ぶ là bay
+- 押さないで、目を閉じて下りましょう。 = Đừng dắt, nhắm mắt lao xuống đi. = Nguy hiểm lắm
+そうですよね。…ここから店まで、三キロ。いい運動だと思うことにします。 = Phải ha. …Từ đây tới tiệm ba cây số. Em coi như tập thể dục vậy.
+! ブレーキがきかない nghĩa là gì? = Phanh không ăn = Không nghe thấy phanh = Phanh không có
+t ブレーキ ブレーキ phanh
+t きく きく có tác dụng, ăn (phanh)
+@kawahanabi Giữ chỗ xem pháo hoa | 16-22 | nguoi chi 60 276 | tu n8 | mua9 ha | yen 200 quen 14
+花火、七時半からですよね？場所取り、三時間前から頑張ってます！ = Pháo hoa từ bảy rưỡi phải không? Mình giữ chỗ từ ba tiếng trước rồi!
+? Hỏi xin ngồi cạnh
++ 隣に座ってもいいですか。 = Mình ngồi cạnh được không?
+- 隣に住んでもいいですか。 = Mình sống bên cạnh được không? = 住む là sinh sống
+- 隣で立ってはいけませんか。 = Không được đứng bên cạnh à? = Không phải câu xin ngồi
+どうぞどうぞ！シート、広いんです。枝豆もありますよ。 = Mời bạn! Tấm bạt rộng lắm. Có cả đậu nành luộc nữa.
+v Tiếng nổ đầu tiên vang lên, mặt biển sáng rực.
+たーまやー！…って叫ぶんですよ。はい、一緒に！ = Hô "Tamaya!" đó. Nào, cùng hô! ~cuoi
+t 場所取り ばしょとり giữ chỗ
+t 枝豆 えだまめ đậu nành luộc
+@kawachikatetsu Đi nhầm hướng tàu điện ngầm | 7-22 | nguoi baLao 206 164 | tu n8 | yen 200 quen 12
+あら、また同じ駅。三回も戻ってきちゃった。 = Ôi, lại về ga này. Bà quay lại đây ba lần rồi.
+? Giải thích: bà đi nhầm hướng
++ 反対の方向の電車に乗りましたね。 = Bà lên nhầm tàu hướng ngược lại rồi.
+- 反対の季節の電車に乗りましたね。 = Bà lên nhầm tàu mùa ngược lại rồi. = 季節 là mùa
+- 反対の年齢の電車に乗りましたね。 = Bà lên nhầm tàu tuổi ngược lại rồi. = 年齢 là tuổi
+? Chỉ đúng đường tàu
++ 向かい側の二番線です。 = Đường tàu số hai ở phía đối diện ạ.
+- 向かい側の二番目の夫です。 = Người chồng thứ hai ở phía đối diện ạ. = 夫 là chồng
+- 向かい側の自動販売機です。 = Máy bán hàng ở phía đối diện ạ. = 自動販売機 là máy bán hàng tự động
+なるほどね。でも、三回とも座れたから、いい休憩だったわ。 = Ra thế. Mà ba lần đều có chỗ ngồi, coi như nghỉ ngơi. ~cuoi
+t 反対 はんたい ngược lại
+t 方向 ほうこう hướng

@@ -12,6 +12,9 @@ Mở bằng `window.moGame('songnhat')`. Khóa lưu: `vbnhat`.
 
 - `nhat-nam.js` (do máy sinh từ `tools/nhat-nam/*.txt`): 55 nhiệm vụ từ tháng 5 tới tháng 3 nối sau 14 nhiệm vụ đầu, giấy tờ, tin nhắn của Linh, chuyện trong ngày, ca làm. Một tháng trong truyện là 7 ngày chơi. Cách viết ghi ở đầu `tools/nhat-nam/sinh.cjs`, chỗ đọc sai thêm vào `sua.txt`.
 - `nhat-them.js`: người, đồ, cửa, nghĩa biển hiệu của phần mở rộng. `nhat-pho2.js` khu Shinmachi, `nhat-phong2.js` 15 phòng mới.
+- `nhat-nha.js`: 6 kiểu nhà dân, hàng rào, 8 loài cây đổi màu theo mùa. `nhat-pho3.js`: khu Kawaminami bên kia sông (13 mảng, chỉ dựng khi lại gần), `noi(x, z)` cho biết đang ở khu nào.
+- `nhat-phong3.js`: 73 phòng của các cửa hàng còn lại. Thêm phòng: thêm một dòng trong `R` (mã cửa, chữ trên nút, cỡ phòng, người trông tiệm, hàm `ve`), rồi viết lời trong `tools/nhat-nam/trong1.txt` hoặc `trong2.txt` (`@mã` là lời, `@mã:xem Tên` là thứ để xem). `NGOAI`: người đứng ở sân, bến, chùa.
+- Người đi đường: `tools/nhat-loi/duong.txt`, `qua.txt`, `nghe.txt`; điều kiện sau `@kiểu` có thể là buổi, trời, mùa hoặc khu (bien ho chua san truong doc phoco trungtam danchi).
 - `nhat-vl.js`: va chạm người, xe, đồ vật. `nhat-quet.js`: giữ nút Quét hoặc phím Q để giơ điện thoại đọc biển. `nhat-giay.js`: giấy tờ và hóa đơn, chạm từng dòng ra nghĩa. `nhat-dan.js`: Linh nhắn tin, mũi tên trên đường, bảng Đi đâu (phím G). `nhat-lam.js`: xe buýt, ATM, giặt đồ, karaoke, suối nóng, ca ở công ty.
 - Tệp mới phải có trong `ban-sung-mo.js` và `tools/build_cf.js`.
 
