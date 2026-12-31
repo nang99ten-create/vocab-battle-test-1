@@ -23,7 +23,7 @@ window.NhatDoi = function (X) {
     try { await thoai(d.loi, ai); } finally { q.tc = 0; q.st = st; } cong({ quen: 3 }); const k = 'd' + i; if (!S.hom.noi.includes(k)) S.hom.noi.push(k); S.hom.duong++; X.xetNgay(); luu(); return 1;
   }
   /* người đi đường tự lẩm bẩm khi mình đi ngang */
-  let cho = 6; function tuNoi(dt) { cho -= dt; if (cho > 0) return; cho = 6 + random() * 8; const D = X.QD.filter(q => q.m.g.visible && !q.bong9 && !q.tc && !q.noi && (d => d > 2.4 && d < 13)(hypot(X.P.x - q.x, X.P.z - q.z))); if (!D.length) return; const q = boc(D), c = boc(L.QUA.filter(c => luc(c[2]))); bong(q, c[0], c[1]); }
+  let cho = 6; function tuNoi(dt) { cho -= dt; if (cho > 0) return; cho = 6 + random() * 8; const D = X.QD.filter(q => q.hien && q.m.g.visible && !q.bong9 && !q.tc && !q.noi && (d => d > 2.4 && d < 13)(hypot(X.P.x - q.x, X.P.z - q.z))); if (!D.length) return; const q = boc(D), c = boc(L.QUA.filter(c => luc(c[2]))); bong(q, c[0], c[1]); }
 
   /* ---------- hai người đứng nói chuyện: lại gần thì thấy bong bóng, bấm E để nghe kỹ ---------- */
   const CHO2 = [[-9.6, -67.5, .4], [11.4, -56, 1.2], [-39.5, 71.4, 0], [-53, 68.7, .3], [6.1, 21.8, 1.57], [-21.2, 6.1, 0], [23.4, -6, 0], [48.6, 6.1, 0], [55, 48.6, .5], [-31, 45.4, 0], [43.6, -6, 0], [-6.1, 52, 1.57], [30, 58, .8], [-79.5, -46, .2]], CHO3 = [[-20, 174.6, 0], [-40, 176.6, .4], [30, 199.6, 0], [84, 199.6, .3], [140, 199.6, 0], [160, 199.6, .2], [214, 199.6, 0], [262, 199.6, .4], [-14, 236, .8], [36, 218.4, 0], [80, 218.4, .2], [150, 218.4, 0], [204, 218.4, .3], [252, 218.4, 0], [40, 276, .3], [110, 276, 0], [180, 276, .5]]; let CAP2 = [], NG2 = [], bu9 = '';
