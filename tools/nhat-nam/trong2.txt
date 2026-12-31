@@ -586,3 +586,58 @@ t 一周 いっしゅう một vòng
 風が強い日は、止まります。昨日も二時間、休みました。 = Ngày gió mạnh thì dừng ạ. Hôm qua cũng nghỉ hai tiếng.
 ! Khi nào vòng quay ngừng chạy? = Khi gió mạnh = Khi đông khách = Khi trời nắng
 t 風 かぜ gió
+@boto:xem Xem bảng giá thuyền
+v Bảng gỗ ghi: 手こぎボート 三十分 六百円. Bên dưới: 強風の日は休みます.
+! 強風の日は休みます nghĩa là gì? = Ngày gió mạnh thì nghỉ = Ngày gió mạnh giảm giá = Ngày nghỉ có gió mạnh
+t 手こぎ てこぎ chèo bằng tay
+t 強風 きょうふう gió mạnh
+@sakka:xem Xem bảng thông báo sân bóng
+v Tờ giấy dán: 部員募集中！初心者歓迎. Có ai vẽ thêm một quả bóng đang cười.
+! 初心者歓迎 nghĩa là gì? = Hoan nghênh người mới bắt đầu = Chỉ nhận người giỏi = Hết chỗ rồi
+t 部員 ぶいん thành viên câu lạc bộ
+t 初心者 しょしんしゃ người mới bắt đầu
+@yakyu:xem Xem bảng điểm
+v Bảng điểm còn ghi trận hôm qua: 三対二. Đội nhà thắng ở hiệp cuối.
+! 三対二 đọc và hiểu thế nào? = さんたいに, tỉ số 3-2 = みたいに, giống như = さんついに, cuối cùng là 3
+t 得点 とくてん điểm ghi được
+t 逆転勝ち ぎゃくてんがち thắng ngược
+@tenisu:xem Xem nội quy sân
+v Bảng nội quy có ba dòng: 予約制、一時間千円、運動靴でお入りください.
+! 予約制 nghĩa là gì? = Phải đặt trước = Miễn phí = Chỉ dành cho học sinh
+t 予約制 よやくせい chế độ đặt trước
+t 運動靴 うんどうぐつ giày thể thao
+@puru:xem Xem bảng ở hồ bơi
+v Bảng xanh: 飛び込み禁止. Bên cạnh là giờ mở cửa: 十時から十八時.
+! 飛び込み禁止 nghĩa là gì? = Cấm nhảy cắm đầu xuống nước = Cấm bơi = Cấm mang đồ ăn
+t 飛び込み とびこみ nhảy cắm đầu
+t 禁止 きんし cấm
+@toba:xem Ngẩng nhìn tòa tháp
+v Năm tầng mái chồng lên nhau, càng lên cao càng nhỏ lại. Cột giữa không chạm vào các tầng, nên khi động đất cả tháp đung đưa mà không đổ.
+! 五重塔 là gì? = Tháp năm tầng = Năm ngôi chùa = Tháp chuông
+t 五重塔 ごじゅうのとう tháp năm tầng
+t 屋根 やね mái nhà
+@kane:xem Xem quả chuông
+v Chuông đồng to bằng một người. Cuối năm, chùa đánh 108 tiếng, gọi là 除夜の鐘.
+! Chuông 除夜の鐘 đánh vào lúc nào? = Đêm giao thừa = Buổi sáng mùng một = Ngày hè nóng nhất
+t 鐘 かね cái chuông
+t 除夜 じょや đêm giao thừa
+@tenbo:xem Ngắm cảnh từ trên cao
+v Mái ngói, dòng sông, xa hơn là biển. Tấm bảng chỉ hướng ghi: 晴れた日は富士山が見えます.
+! Hôm nào thì thấy núi Phú Sĩ? = Hôm trời quang = Hôm có mưa = Hôm nào cũng thấy
+t 展望台 てんぼうだい đài ngắm cảnh
+t 夜景 やけい cảnh đêm
+@uoichiba:xem Xem bảng giá cá
+v Phấn trắng trên bảng đen: 本日の目玉 あじ 一山 五百円. Mùi biển mặn cả con phố.
+! 本日の目玉 ở đây nghĩa là gì? = Món hời nhất hôm nay = Mắt cá hôm nay = Cá hết hôm nay
+t 目玉 めだま món hời nổi bật; con mắt
+t 一山 ひとやま một đống, một mớ
+@umi:xem Xem cờ trên bãi biển
+v Hôm nay treo cờ xanh. Tấm bảng giải thích: 赤い旗は遊泳禁止です.
+! Khi treo cờ đỏ thì sao? = Cấm bơi = Được bơi = Có bán đá bào
+t 旗 はた lá cờ
+t 遊泳 ゆうえい bơi lội
+@kanran:xem Xem bảng ở vòng quay
+v Bảng vé: 大人 七百円、小学生以下 四百円. Dòng nhỏ: 定員四名.
+! 定員四名 nghĩa là gì? = Tối đa bốn người = Phải đủ bốn người = Bốn người một vé
+t 小学生以下 しょうがくせいいか từ học sinh tiểu học trở xuống
+t 定員 ていいん số người tối đa

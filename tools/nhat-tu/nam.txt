@@ -1,4 +1,5 @@
 CUM
+だれですか|là ai ạ
 はんこ|con dấu
 はんこ屋さん|tiệm khắc dấu
 満タン|đầy bình
@@ -48,6 +49,61 @@ CUM
 学割|giảm giá cho sinh viên
 お金|tiền
 火災報知器|chuông báo cháy
+あがったばっかり|vừa mới lên xong|あがる
+おりてもらえますか|xuống giúp được không|おりる
+焼きたて|vừa nướng xong
+洗濯ばさみ|kẹp phơi đồ
+脂がのってる|béo ngậy đúng độ
+もみあげ|tóc mai
+ころんって|lăn tròn một cái
+お付けしますか|có kèm theo không ạ|付ける
+お願いしまーす|làm ơn nhé (nói kéo dài)
+なりまーす|sẽ thành (nói kéo dài)|なる
+ありまーす|có đấy ạ (nói kéo dài)|ある
+歩きまーす|đi bộ ạ (nói kéo dài)|歩く
+くださーい|xin hãy (nói kéo dài)|くださる
+つゆだくー|nhiều nước sốt nhé
+つゆだく|nhiều nước sốt
+気ぃつけて|cẩn thận nhé
+焼いてもうまい|nướng cũng ngon
+熱っ|nóng quá!
+おもちゃの国|xứ sở đồ chơi
+おもちゃ|đồ chơi
+ふぁ|(tiếng ngáp)
+たたくんじゃなくて|không phải là đập|たたく
+オーライ|được rồi, lùi tiếp đi (all right)
+ばいばい|tạm biệt
+あいつら|bọn nó
+うちら|bọn tôi
+ピンからキリまで|từ đắt nhất tới rẻ nhất
+着方|cách mặc
+パチパチ|tách tách (tiếng nổ lách tách)
+デパ地下|tầng hầm bán đồ ăn của trung tâm thương mại
+吹き替え|lồng tiếng
+細かめ|hơi nhỏ, hơi mịn
+今川焼き|bánh nướng nhân đậu
+大判焼き|bánh nướng nhân đậu
+回転焼き|bánh nướng nhân đậu
+ふわっふわ|mềm xốp
+じゅわっと|tứa ra, thấm ra
+ナイスー|hay lắm!
+筋肉痛|đau cơ
+カップル|cặp đôi
+おさがり|đồ anh chị để lại
+足がつります|bị chuột rút
+通るよー|đi qua đây!|通る
+あざっす|cảm ơn ạ (nói tắt)
+脱いじゃう|cởi luôn|脱ぐ
+お立ちしましょうか|để tôi đứng cho nhé (câu sai)|立つ
+引っこめた|rụt vào rồi
+ほれ|này, nè
+お気をつけ|cẩn thận
+入浴剤|muối tắm
+ぶー|sai rồi! (tiếng còi)
+こん道ば|con đường này (tiếng Kyushu)
+助かったばい|đỡ quá, cảm ơn (tiếng Kyushu)|助かる
+人ばい|là người... đấy (tiếng Kyushu)
+休肝日|ngày cho gan nghỉ, không uống rượu
 THEM
 ホームラン|cú đánh bóng ra ngoài sân, home run
 それだけ|chỉ vậy thôi
@@ -683,3 +739,398 @@ THEM
 3か月|ba tháng
 1年間|trong một năm
 ど|(nói lắp)
+
+旬の物|đồ đúng mùa
+旬|đúng mùa
+ごま油|dầu mè
+あがったばっかり|vừa mới lên xong|あがる
+ばっかり|toàn là, vừa mới
+みそ汁|canh miso
+みそ|tương miso
+見習い|người học việc
+焼きたて|vừa nướng xong
+炊きたて|vừa nấu chín (cơm)
+揚げたて|vừa chiên xong
+焼き|nướng
+クロワッサン|bánh sừng bò
+一輪|một bông hoa
+接着|dán, kết dính
+接客|tiếp khách
+大きめ|hơi to
+高め|hơi cao
+細かめ|hơi nhỏ, hơi chi tiết
+厚め|hơi dày
+洗濯ばさみ|kẹp phơi đồ
+黄色い札のとこ|chỗ có thẻ màu vàng
+とこ|chỗ (nói tắt của ところ)
+読みふけってました|mải mê đọc|読みふける
+読みふける|mải mê đọc
+執事|quản gia
+絵本|truyện tranh thiếu nhi
+立ち読み|đứng đọc (ở hiệu sách)
+仕込み|chuẩn bị nguyên liệu
+むいてるよりゃ|còn hơn là gọt|むく
+むく|gọt, bóc vỏ
+ましだ|còn hơn
+まし|còn hơn
+飲めねえなら|nếu không uống được|飲む
+なら|nếu
+付き合える|có thể giao thiệp, gắn bó|付き合う
+付き合う|giao thiệp, đi cùng
+鰤|cá cam Nhật
+脂がのってる|béo ngậy đúng độ|のる
+さび抜き|không wasabi
+さび|wasabi (nói tắt); gỉ sét
+湯のみ|chén uống trà
+びっしり|kín đặc
+鮭|cá hồi
+鮪|cá ngừ
+鯛|cá tráp
+たい|cá tráp
+前歯|răng cửa
+もみあげ|tóc mai
+石けん|xà phòng
+子ども|trẻ con
+疲れがとれます|hết mệt|とれる
+とれます|được gỡ ra, hết đi|とれる
+とれる|rơi ra, hết
+ぬるい|âm ấm, nguội
+重心|trọng tâm
+ころん|lăn tròn (tiếng vật nhỏ lăn)
+遺失届|đơn báo mất đồ
+遺失|đánh mất
+罰金|tiền phạt
+模試|thi thử
+本番|lần thật, lúc vào việc thật
+スニタ|Sunita (tên người)
+お付けしますか|có kèm theo không ạ|付ける
+食券|phiếu gọi món
+並一丁|một phần cỡ thường
+並|cỡ thường
+つゆだく|nhiều nước sốt
+つゆ|nước dùng; mùa mưa
+紅しょうが|gừng đỏ ngâm
+酸っぱい|chua
+店内|trong quán
+お持ち帰り|mang về
+持ち帰り|mang về
+繰り返し|lặp lại
+ポテト|khoai tây chiên
+揚がる|chiên chín
+タッチパネル|màn hình cảm ứng
+コロッケ|khoai tây chiên bột
+気ぃつけて|cẩn thận nhé|気をつける
+薄切り|thái mỏng
+生姜焼き|thịt xào gừng
+生姜|gừng
+三代目|đời thứ ba
+代目|đời thứ
+じいさん|ông (nói thân)
+うまい|ngon, giỏi
+目覚まし時計|đồng hồ báo thức
+目覚まし|báo thức
+絹ごし|đậu phụ non
+お茶席|tiệc trà
+先取り|đón trước
+生菓子|bánh tươi
+裏表紙|bìa sau
+裏表|mặt trong mặt ngoài
+書き込み|chữ ghi thêm
+持ち主|người chủ (đồ vật)
+視力|thị lực
+両目|hai mắt
+一・〇|1.0 (thị lực mười phần mười)
+〇|số không
+人によって|tùy từng người
+によって|tùy theo, bởi
+つま先|mũi chân
+さば|cá thu
+シール|miếng dán, tem
+めっちゃ|cực kỳ (nói thân)
+熱っ|nóng quá!|熱い
+水飲み|uống nước đi (giọng Osaka)
+いれちゃだめ|không được pha|いれる
+いれる|pha (trà); bỏ vào
+新茶|trà mới đầu mùa
+苦み|vị đắng
+おもちゃの国|xứ sở đồ chơi
+おもちゃ|đồ chơi
+こま|con quay
+段ボール|thùng các tông
+けん玉|trò tung hứng kendama
+大皿|đĩa to
+ひざ|đầu gối
+ふぁ|(tiếng ngáp)
+良い|tốt
+考えごと|suy nghĩ vẩn vơ
+たたく|đập, gõ
+たたくんじゃなくて|không phải là đập|たたく
+なでる|xoa, vuốt
+急ぎ|gấp
+お急ぎ|đang gấp
+伝票|phiếu
+ちびちゃん|bé tí
+ちび|bé tí
+オーライ|được rồi, lùi tiếp đi (all right)
+歩き|đi bộ
+ばいばい|tạm biệt
+バイバイ|tạm biệt
+あいつら|bọn nó
+あいつ|thằng đó, con đó
+反物|cuộn vải may kimono
+ピンからキリまで|từ đắt nhất tới rẻ nhất
+お座りになって|xin mời ngồi|座る
+座り|ngồi
+左前|vạt trái ở trong (chỉ mặc cho người mất)
+着方|cách mặc
+樽|thùng gỗ
+ふつふつ|sủi lăn tăn
+お茶碗|chén trà, bát cơm
+茶碗|chén trà, bát cơm
+柳|cây liễu
+パチパチ|tách tách (tiếng nổ lách tách)
+べ|nhỉ, mà (tiếng địa phương phía bắc)
+銭|tiền (nói cũ)
+楮|cây dướng (làm giấy)
+にじみ方|cách loang mực
+にじむ|loang, nhòe
+だからこそ|chính vì vậy
+嬉しい|vui
+お泊まり|ngủ lại
+泊まり|ngủ lại
+きしむ|kêu cót két
+かき混ぜてやらんと|không trộn cho nó thì|かき混ぜる
+かき混ぜる|khuấy, trộn
+すねる|dỗi
+待てる|chờ được|待つ
+ご来店|ghé tiệm
+来店|ghé tiệm
+誠に|thật sự, vô cùng
+催事場|khu bán hàng theo đợt
+催事|sự kiện, hội bán hàng
+デパ地下|tầng hầm bán đồ ăn của trung tâm thương mại
+上映中|đang chiếu
+上映|chiếu phim
+字幕|phụ đề
+吹き替え|lồng tiếng
+プリクラ|máy chụp ảnh dán
+セルフレジ|quầy tự tính tiền
+セルフ|tự phục vụ
+バーコード|mã vạch
+はずれ|trượt, không trúng
+炊飯器|nồi cơm điện
+炊飯|nấu cơm
+三合炊き|nồi nấu ba phần gạo
+合|đơn vị đong gạo (180 ml)
+延ばせます|kéo dài được|延ばす
+延ばせる|kéo dài được|延ばす
+シングル|phòng đơn
+朝食|bữa sáng
+閉店|đóng cửa tiệm
+窓際|cạnh cửa sổ
+薦めたい|muốn giới thiệu|薦める
+薦める|giới thiệu, khuyên dùng
+カスタード|kem trứng
+今川焼き|bánh nướng nhân đậu
+大判焼き|bánh nướng nhân đậu
+回転焼き|bánh nướng nhân đậu
+大判|khổ lớn
+ウス|chào! (dân thể thao)
+ダンベル|tạ tay
+クッション|đệm, độ êm
+ふわっふわ|mềm xốp
+白米|gạo trắng
+玄米|gạo lứt
+精米|xát gạo
+トング|cái kẹp gắp
+トレー|cái khay
+カリッと|giòn rụm
+カリッ|giòn rụm
+じゅわっと|tứa ra, thấm ra
+使い方|cách dùng
+こら|này! (la mắng)
+来客用|dành cho khách
+来客|khách tới
+放課後|sau giờ học
+ナイスー|hay lắm!
+ナイス|hay lắm
+サンキュ|cảm ơn (thank you)
+バレー|bóng chuyền
+悔いのないよう|để khỏi hối tiếc
+悔い|sự hối tiếc
+杭|cái cọc
+マナー|phép lịch sự
+筋肉痛|đau cơ
+更新|gia hạn, cập nhật
+オレオレ|"con đây, con đây" (câu lừa đảo qua điện thoại)
+館内|trong tòa nhà
+フラッシュ|đèn flash
+雨上がり|lúc vừa tạnh mưa
+話しかけられる|được bắt chuyện|話しかける
+話しかける|bắt chuyện
+なんだか|sao đó, không hiểu sao
+ペンギン|chim cánh cụt
+意外と|không ngờ là
+くちばし|cái mỏ
+クラゲ|con sứa
+くらげ|con sứa
+ハロー|xin chào (hello)
+シンチャオ|xin chào (tiếng Việt)
+よっしゃ|được rồi!
+あいさつ|lời chào
+お線香|nén nhang
+線香|nhang
+和尚さん|sư thầy
+和尚|sư thầy
+お返し|trả lại, quà đáp lễ
+肉じゃが|thịt hầm khoai tây
+草むしり|nhổ cỏ
+軍手|găng tay lao động
+救命胴衣|áo phao
+白鳥|thiên nga
+カップル|cặp đôi
+ぐるぐる|xoay vòng vòng
+鏡池|hồ gương
+鏡|gương
+サイド|cánh, bên
+シュート|cú sút
+兄貴|anh trai (nói thân)
+おさがり|đồ anh chị để lại
+母さん|mẹ
+打てりゃ|nếu đánh trúng được|打つ
+打てる|đánh được|打つ
+一時間ごと|mỗi một tiếng
+ごと|cứ mỗi
+シューズ|giày thể thao
+おじいちゃん|ông
+足がつりますよ|chuột rút đấy|つる
+足がつる|bị chuột rút
+一段ごと|từng bậc một
+一段|một bậc
+船長さん|thuyền trưởng
+船長|thuyền trưởng
+どいたどいた|tránh ra, tránh ra|どく
+どく|tránh ra
+台車|xe đẩy hàng
+競り|đấu giá
+メロン|dưa lưới
+ブルーハワイ|vị Blue Hawaii (si rô xanh)
+ハワイ|Hawaii
+キーン|buốt óc
+練乳|sữa đặc
+ひとつ|một cái
+一周|một vòng
+右側|bên phải
+えさ|đồ ăn cho con vật
+リフティング|tâng bóng
+だいじょうぶ|không sao
+何時すか|mấy giờ vậy ạ
+すか|à, hả (nói tắt của ですか)
+あざっす|cảm ơn ạ (nói tắt)
+後ろ姿|dáng nhìn từ sau lưng
+ジャケット|áo khoác
+脱いじゃう|cởi luôn|脱ぐ
+釣り|câu cá
+釣れますか|có câu được không|釣れる
+釣れます|câu được|釣れる
+釣れた|câu được|釣れる
+釣れる|câu được
+釣る|câu cá
+あじ|cá nục
+長靴|ủng
+話し相手|người nói chuyện cùng
+カニ|con cua
+がまん|chịu đựng, nhịn
+お立ちしましょうか|để tôi đứng cho nhé (câu sai)|立つ
+ネギ|hành lá
+なったわい|thành ra thế đấy|なる
+わい|đấy (người già nói)
+いつの間に|từ lúc nào vậy
+見守りましょう|hãy trông chừng|見守る
+見守る|trông chừng, dõi theo
+起き上がればいい|đứng dậy là được|起き上がる
+起き上がる|ngồi dậy, đứng dậy
+引っこめた|rụt vào rồi|引っこめる
+引っこめる|rụt vào
+格子|song cửa gỗ
+青森|Aomori (tỉnh phía bắc)
+ほれ|này, nè
+お気をつけください|xin cẩn thận
+お気をつけ|cẩn thận
+段差|bậc, chỗ cao thấp
+掘れます|đào được|掘る
+掘れる|đào được|掘る
+掘る|đào
+定時|đúng giờ tan làm
+入浴剤|muối tắm
+王将|quân tướng (cờ shogi)
+ぶー|sai rồi! (tiếng còi)
+将棋盤|bàn cờ shogi
+盤|bàn cờ
+こん道ば|con đường này (tiếng Kyushu)
+折りたたみ傘|ô gấp
+折りたたみ|gấp lại được
+ランドセル|cặp học sinh tiểu học
+アスファルト|nhựa đường
+目玉焼き|trứng ốp la
+思い出せる|nhớ ra được|思い出す
+手作り|tự làm bằng tay
+バーゲン|đợt giảm giá
+投手|người ném bóng
+しとる|đang có, đang làm (người già nói)|する
+エース|át chủ bài
+補欠|cầu thủ dự bị
+つい|lỡ, buột
+アヒル|con vịt
+けんか|cãi nhau
+ママー|mẹ ơi
+ママ|mẹ
+電動自転車|xe đạp điện
+電動|chạy điện
+壁紙|hình nền; giấy dán tường
+月明かり|ánh trăng
+休肝日|ngày cho gan nghỉ, không uống rượu
+おととし|năm kia
+百貨店|trung tâm thương mại
+常連|khách quen
+寺参り|đi chùa
+お寺参り|đi chùa
+砂遊び|nghịch cát
+住人|người ở
+東北|vùng đông bắc nước Nhật
+九州|Kyushu
+汗だく|đầm đìa mồ hôi
+カモメ|chim hải âu
+きらきら|lấp lánh
+部活|hoạt động câu lạc bộ
+せんべい|bánh gạo nướng
+取り込む|lấy vào (đồ phơi)
+つぶれる|bị bẹp, phá sản
+宝くじ|vé số
+ほどける|bị tuột (dây)
+金木犀|hoa mộc
+水たまり|vũng nước
+あがる|lên; xong
+おりる|xuống
+おじいさん|ông cụ
+八匹|tám con
+番号札|thẻ số thứ tự
+五分前|năm phút trước
+五十歳|năm mươi tuổi
+八十歳|tám mươi tuổi
+本日中|trong hôm nay
+一皿|một đĩa
+一着|một bộ (đồ)
+一歳|một tuổi
+二〇三|phòng 203
+川魚|cá sông
+何台|mấy chiếc (máy, xe)
+一袋|một túi
+一一九|số 119, gọi cứu hỏa và cấp cứu
+五十個|năm mươi cái
+十四時台|trong khoảng 14 giờ
+何番線|đường tàu số mấy
+何番目|thứ mấy
+何年|mấy năm
+二十四時間|hai mươi bốn tiếng
+九月一日|ngày 1 tháng 9

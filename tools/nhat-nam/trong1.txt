@@ -152,7 +152,7 @@ t 枝豆 えだまめ đậu nành luộc
 t さび抜き さびぬき không cho wasabi
 @sushi
 この湯のみ、魚の漢字がびっしりだろ。いくつ読める？ = Cái chén trà này kín chữ Hán tên cá. Đọc được mấy chữ?
-* 「鮭」が読めます！ = Cháu đọc được chữ 鮭! >> お、やるねえ。「鮪」はまぐろ、「鯛」はたいだ。 = Ồ, khá đấy. 鮪 là maguro, 鯛 là tai. ~cuoi
+* 「鮭」が読めます！ = Cháu đọc được chữ 鮭! >> お、やるねえ。「鮪」はまぐろ、「鯛」は「たい」だ。 = Ồ, khá đấy. 鮪 là maguro, 鯛 là tai. ~cuoi
 * 全然読めません… = Cháu chẳng đọc được chữ nào… >> 日本人だって半分も読めねえよ。 = Người Nhật còn chưa đọc nổi một nửa. ~cuoi
 t 鮭 さけ cá hồi
 @sushi:xem Xem tủ kính cá
