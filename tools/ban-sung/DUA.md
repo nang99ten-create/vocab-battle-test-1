@@ -2,12 +2,9 @@
 
 Mở bằng `window.moGame('duamoto')`, link mời `/?choi=dx-<mã phòng>`. Khóa lưu: `vbdua`.
 
-Có hai loại đường:
+**3 bản đồ có ngã rẽ** (`saigon`, `que`, `nui`): đường phố, đường quê, đường đèo thật, mỗi cuộc khoảng 4 phút, 7 tới 8 ngã rẽ, chạy chừng 80 tới 100 km/h. Trước ngã rẽ khoảng 7 giây một từ hiện ra và được đọc lên, mỗi làn trên biển xanh là một nghĩa. Người chơi chạy vào làn đúng nghĩa (hoặc bấm 1 2 3, chạm, xe tự sang làn), không phải dừng. Đoạn trước ngã rẽ không có chướng ngại vật. Đúng: vọt lên 1,9 giây và nạp nitro. Sai: vào nhánh có đoạn chậm (kẹt xe, ngập nước, đào đường, đàn trâu, bùn, sạt lở, sương mù), mất chừng 6 giây, từ đó hỏi lại ở ngã rẽ sau.
 
-1. **3 bản đồ có ngã rẽ** (`saigon`, `que`, `nui`, xếp đầu danh sách): đường phố, đường quê, đường đèo thật, mỗi cuộc khoảng 4 phút, 7 tới 8 ngã rẽ, chạy chừng 80 tới 100 km/h. Trước ngã rẽ khoảng 7 giây một từ hiện ra và được đọc lên, mỗi làn trên biển xanh là một nghĩa. Người chơi chạy vào làn đúng nghĩa (hoặc bấm 1 2 3, chạm, xe tự sang làn), không phải dừng. Đoạn trước ngã rẽ không có chướng ngại vật. Đúng: vọt lên 1,9 giây và nạp nitro. Sai: vào nhánh có đoạn chậm (kẹt xe, ngập nước, đào đường, đàn trâu, bùn, sạt lở, sương mù), mất chừng 6 giây, từ đó hỏi lại ở ngã rẽ sau.
-2. **6 đường đua đêm cũ**: dốc bay, vòng lộn, đường xoắn; câu hỏi hiện lúc xe đang bay (phím 1 2 3 hoặc chạm).
-
-Tốc độ cả hai loại đã hạ (`VMAX` 58 xuống 42), bớt chói (đường bớt ướt, đèn bớt lóe), bỏ vệt đỏ, lan can đỏ, nón đỏ bay và mũi tên sáng.
+Tốc độ đã hạ (`VMAX` 58 xuống 42), bớt chói (đường bớt ướt, đèn bớt lóe), bỏ vệt đỏ, lan can đỏ, nón đỏ bay và mũi tên sáng.
 
 Xe đạp (`dap` trong `moto-3d.js`, cờ `dap: 1`, chọn bằng nút Mô tô / Xe đạp ở nhà xe): không nằm trong `IDM` (6 xe máy). Chậm hơn mô tô khoảng 12%, bù lại qua đoạn chậm nhanh gấp rưỡi, vấp đỡ mất đà hơn, rẽ đúng thì vọt 3,4 giây. Đua với máy thì máy cũng đi xe đạp; đấu với bạn đi mô tô thì xe đạp được chấp thêm 7% tốc độ. Kỷ lục lưu riêng (`kl2['<đường>_dap']`), tốc độ trên màn hình hiện bằng nửa mô tô cho giống xe đạp. Tiếng líp thay tiếng máy, có chuông lúc xuất phát, nitro là hai chai nước ngọt phụt gas.
 
@@ -21,9 +18,12 @@ Xe đạp (`dap` trong `moto-3d.js`, cờ `dap: 1`, chọn bằng nút Mô tô /
 - `dua-ban.js`: bản đồ chỉ đường ở góc.
 - Trong `dua-mang.js`: `phu` là đường phụ có rào (Sài Gòn), `phuTu` tự rải đường làng có rào (đồng quê, núi), `dia` hoặc `go` là đất cao thấp. Mọi nhánh rẽ đều nhập lại đường chính.
 - `dua-re.js`: câu hỏi ở ngã rẽ, chướng ngại vật và xe cộ của 3 bản đồ, các đoạn chậm.
-- `dua-moto.js`: nhà xe, vòng chơi, câu hỏi khi bay, máy đua, đấu với bạn (phòng loại `dx`, tối đa 2 người), kết quả.
-- `dua-tuyen.js`: dựng đường 3D từ chuỗi khúc (T thẳng, P và Z cua, D dốc bay, L vòng lộn, X xoắn). `dua-duong.js`: 6 tuyến, mặt đường, cầu, cảnh Phố Neon và Phố Đêm Việt Nam. `dua-thien.js`: bờ biển, sa mạc, núi tuyết, thung lũng anh đào.
-- `dua-lai.js`: cách xe chạy (bẻ lái, trượt, nitro, bay, máy lái). `dua-cong.js`: 19 kiểu chướng ngại vật, vệt tăng tốc, xu, lửa nitro. `dua-am.js`: tiếng máy, gió, lốp, nhạc. `viet-3d.js`: nhà ống, biển hiệu, dây điện, quán cóc.
+- `dua-moto.js`: nhà xe, vòng chơi, máy đua, đấu với bạn (phòng loại `dx`, tối đa 2 người), kết quả.
+- `dua-tao.js`: sinh đường ngẫu nhiên. `DuaTao.tao(map, hạt giống, bản vẽ tay)`; mỗi cuộc đua một hạt giống mới, hai người đua nhận cùng hạt giống qua tin `bd` nên chung một đường. Hạt 0 là bản vẽ tay trong `dua-mang.js`.
+- `dua-gop.js`: gộp cây, quán, người thành từng ô 56 m (`C.gop.them`), xa vẽ đơn giản, gần vẽ đủ, dựng dần trong lúc chạy để không khựng.
+- `dua-cay.js`: khoảng 40 loài cây (`DC.LOAI`). `dua-nguoi.js`: 22 kiểu người (`DC.VAI`). `dua-quan.js`: 22 kiểu quán vỉa hè (`DC.QUAN`), biển quán, đồ bày trước nhà.
+- `C.bo` gọi `DC.donNhom` để trả hết bộ nhớ hình khi xong một cuộc đua.
+- `dua-lai.js`: cách xe chạy (bẻ lái, trượt, nitro, bay, máy lái). `dua-cong.js`: xu, lửa nitro, chướng ngại vật. `dua-am.js`: tiếng máy, gió, lốp, nhạc. `viet-3d.js`: nhà ống, biển hiệu, dây điện, quán cóc.
 - `pho-3d.js`: đồ dùng chung để dựng phố (nhà, biển đèn, đường ướt, trời, mưa, tuyết). `moto-3d.js`: 6 xe và người lái. `xe-3d.js`: ô tô đỗ ven đường.
 - Đồ họa 3 mức `muc` 0, 1, 2. Độ nét do `giuNet` trong `ban-sung-hinh.js` giữ: máy chậm thì bỏ hiệu ứng trước, hạ nét sau, khỏe lại thì nâng lên. Người chơi chọn được Tự động, Nét nhất, Nhẹ máy (khóa `vbnet`, dùng chung cho mọi game 3D).
 - Thử: `tools/tests/dua-moto-browser-test.cjs`. Cờ cho bài thử: `__dxdung` (không tự chạy vòng hình), `__dxmuc` (ép mức đồ họa), `__bskhongam` (tắt tiếng).

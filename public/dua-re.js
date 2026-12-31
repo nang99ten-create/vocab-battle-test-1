@@ -75,7 +75,7 @@ window.DuaRe = (function () {
       /* tên khúc đường */ const R = duongCua(p), k = R.canh(R.moc(p.s)); if (k !== canh) { tCanh += h; if (tCanh > .5) { canh = k; tCanh = 0; const t = (TEN[M.id] || {})[k]; if (t && !q) ui.noi(t); } } else tCanh = 0;
       /* sương mù */ const F = M9.canh.fog; if (F) { const z = p.z9 && p.z9.kieu === 'suong' ? 1 : 0; O9.suong += (z - O9.suong) * min(1, h * 1.2); if (O9.suong > .004) O9.them = O9.suong * .042; else O9.them = 0; }
     }
-    function bo() { for (const z of VUNG) { M9.canh.remove(z.g); z.g.traverse(o => { if (o.isInstancedMesh && o.dispose) o.dispose(); }); } }
+    function bo() { for (const z of VUNG) { M9.canh.remove(z.g); DC.donNhom(z.g); } }
     const O9 = { buoc, qua, lai, chon, mayLan, bo, vung, cau, suong: 0, them: 0, get q() { return q; }, get VUNG() { return VUNG; }, get ke() { return ke; }, duongCua, CAU }; return O9;
   }
   return { tao, xepVat, TEN, CHAM, HOI };

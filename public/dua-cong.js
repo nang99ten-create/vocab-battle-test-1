@@ -33,6 +33,6 @@ window.DuaCong = function (K) {
   function vatLai() { for (const v of VAT) { v.van = null; v.qua = 0; if (v.o.quaternion) xep(v.o, v); } }
   function buoc(t, dt, dtG) { if (mXu) { let n = 0; for (const x of XU) { if (x.an) { D.scale.setScalar(.0001); D.position.set(0, -50, 0); } else { D.scale.setScalar(1); D.position.set(x.x, x.y + sin(t * 3 + x.s) * .08, x.z); D.rotation.y = t * 3 + x.s * .3; } D.updateMatrix(); mXu.setMatrixAt(n++, D.matrix); } mXu.count = n; mXu.instanceMatrix.needsUpdate = true; } HL.buoc(dtG); HK.buoc(dtG); TIA.buoc(dtG, M.cam.position); }
   function song(a, b) { for (const [d, m, k] of [[.16, '#b07aff', 1.4], [.05, '#ffffff', 2]]) for (let i = 0; i < 2; i++) TIA.them({ tu: new V3(a.x, a.y + 1, a.z), den: new V3(b.x, b.y + .9, b.z), song: .45 - i * .15, day: d, rung: 1.6, ...(c => ({ r: c.r * k, g: c.g * k, b: c.b * k }))(new Color(m)) }); }
-  function bo() { M.canh.remove(g); for (const h of [HL, HK]) h.xoa && h.xoa(); }
+  function bo() { M.canh.remove(g); for (const h of [HL, HK]) h.xoa && h.xoa(); window.DuaCanh.donNhom(g); }
   return { g, xep, datDo, datVat, vatBuoc, vatVan, vatLai, buoc, lua, luaBuoc, vetDen, song, HL, HK, TIA, bo, get XU() { return XU; }, get VAT() { return VAT; } };
 };
