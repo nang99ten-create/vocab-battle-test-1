@@ -39,3 +39,12 @@ Sửa hay thêm câu tiếng Nhật thì chạy lại, theo thứ tự:
 - `nhat-dilai.js` (`NhatDiLai`): trạm thuê xe đạp (50 yên, dùng hết ngày, `S.thue` là ngày thuê, `S.thueGui` là đã gửi lại vì lên xe buýt hay tàu), xe buýt 220 yên 6 bến, tàu điện 180 yên 5 ga, cảnh ngồi trên xe, gợi ý trong bảng Đi đâu, dấu X, B, T trên bản đồ. Xe riêng (`S.xe`) vẫn là phần thưởng của nhiệm vụ n7.
 - Chỗ đặt trạm xe và lối xuống ga: `TRAM`, `GATAU` trong `nhat-pho3.js`. Thêm chỗ mới thì thêm tên vào `TRAM` hoặc `TUYEN` trong `nhat-dilai.js`, nút bấm trong `L.CUA2` (nhat-them.js) và mã trong `nhat-lam.js`.
 - Lời lúc thuê xe và đi tàu: `@thuexe`, `@densha` trong `tools/nhat-nam/lam.txt`, mỗi ngày chỉ hiện ở lượt đi đầu tiên.
+
+## Hùng là kỹ sư điện (1/1/2027)
+Hùng từng làm kỹ sư điện hai năm ở Hải Phòng. Sáng học tiếng Nhật, chiều làm ở công ty điện ひなた電設 (Hinata Densetsu, Shinmachi), tháng 2 thành nhân viên chính thức. Chưa có bằng 電気工事士 thì chỉ thiết kế, phụ đo, làm tủ điều khiển, ghi chép; thi lý thuyết tháng 10, thực hành tháng 12, đậu tháng 1.
+- Có hai đường nhiệm vụ chạy song song: `L.NHIEM` (truyện phố Hinata) và `L.DIEN` (nghề điện, k1 tới k38). Trong save: `S.nv` và `S.dien`, `S.tuyen` là đường đang theo. Người chơi đổi bằng nút trên thẻ nhiệm vụ hoặc trong Sổ tay; nói chuyện đúng người thì tự chuyển. Save cũ không có `dien` thì bắt đầu từ k1.
+- Viết thêm: `tools/nhat-nam/dien1.txt` tới `dien3.txt` (`@mã phần ngày Tên | thưởng | người nhắn tin | sau mã_phải_xong_trước`), chuyện trong ngày ở `ngay2.txt`, chuyện của người quen ở `chuyen2.txt`, giấy tờ ở `giay2.txt`. Đặt tên tệp có số thì `sinh.cjs` tự gom.
+- `kieu dt|bd|chat|mail|hop|loa|giay|video|thuong` trong lời thoại đổi cách giao tiếp: điện thoại, bộ đàm, nhóm chat, email, họp, loa, giấy nhắn, gọi video, nói thường (`KIEUNOI` trong `song-nhat.js`).
+- `nhat-dien.js` (`NhatDien`): năm trò `khoa` (trình tự cắt điện), `mach` (dò lỗi mạch), `do` (đo kiểm), `kyhieu` (ký hiệu và đồ điện), `tai` (tính tải). Mở sau nhiệm vụ ghi trong `MODIEN`.
+- Người mới: Kuroki và Hoshino (trong công ty), Matsuo (quầy vật tư cạnh siêu thị điện máy), Ogawa (kho lạnh gần chợ cá), Mizuno (trạm điện ở bãi xe siêu thị).
+- Nội dung an toàn điện theo quy định của Nhật (cắt điện, khóa và treo thẻ, xả điện tích, thử điện, nối đất ngắn mạch; cách điện tối thiểu 0,1 / 0,2 / 0,4 MΩ). Câu sai phải nói rõ vì sao nguy hiểm, không bao giờ để việc làm ẩu thành câu đúng.

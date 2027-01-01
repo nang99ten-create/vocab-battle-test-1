@@ -1,0 +1,321 @@
+@k1 1 2 Kỹ sư mới của Hinata Densetsu | yen 1500 quen 25 tim nishi | nishi
+> ひなた電設の西川です。今日の午後、会社に来られますか。新町です。 = Mình là Nishikawa bên Hinata Densetsu. Chiều nay bạn tới công ty được không? Ở khu Shinmachi.
+> 遠いので、駅から電車かバスが楽ですよ。 = Hơi xa nên đi tàu hoặc xe buýt từ ga cho khỏe nhé.
+# noi nishi Tới công ty điện Hinata Densetsu ở Shinmachi, chào anh Nishikawa
+おっ、ベトナムから来たエンジニアだね！待ってたよ。 = Ồ, kỹ sư từ Việt Nam sang đây rồi! Anh đợi mãi. ~cuoi
+? Tự giới thiệu: kỹ sư điện, hai năm ở nhà máy
++ %tです。ハイフォンの工場で二年間、電気のエンジニアをしていました。 = Em là %v. Em làm kỹ sư điện hai năm ở nhà máy tại Hải Phòng.
+- %tです。ハイフォンの工場で二年間、天気のエンジニアをしていました。 = Em là %v. Em làm kỹ sư thời tiết hai năm ở nhà máy tại Hải Phòng. = 天気 là thời tiết, điện là 電気
+- %tです。ハイフォンの工場で二年間、電車のお客さんをしていました。 = Em là %v. Em làm khách đi tàu hai năm ở nhà máy tại Hải Phòng. = 電車 là tàu điện
+頼もしい！午前は日本語学校、午後はうち。しばらくはそれでいこう。 = Đáng tin ghê! Sáng học tiếng Nhật, chiều làm ở đây. Thời gian đầu cứ thế nhé.
+! Lịch của Hùng thế nào? = Sáng đi học, chiều đi làm = Sáng đi làm, chiều đi học = Làm cả ngày
+一つだけ約束。日本では、資格がないと壁の中の配線工事はできない。設計、測定の手伝い、制御盤、記録から始めよう。 = Hứa với anh một điều. Ở Nhật, chưa có bằng thì không được đi dây trong tường. Mình bắt đầu từ thiết kế, phụ đo, tủ điều khiển và ghi chép.
+? Đáp: em hiểu, em sẽ thi lấy bằng
++ 分かりました。資格も必ず取ります。 = Em hiểu rồi ạ. Em nhất định sẽ lấy cả bằng.
+- 分かりました。資格も必ず捨てます。 = Em hiểu rồi ạ. Em nhất định sẽ vứt cả bằng. = 捨てる là vứt, lấy bằng là 取る
+- 分かりました。四角も必ず描きます。 = Em hiểu rồi ạ. Em nhất định sẽ vẽ cả hình vuông. = 四角 là hình vuông, đọc gần giống 資格
+t 電気 でんき điện
+t 資格 しかく bằng cấp, chứng chỉ
+t 制御盤 せいぎょばん tủ điều khiển
+t 配線 はいせん đi dây
+# noi yamamoto Vào chào trưởng phòng Yamamoto
+山本です。うちは十五人の小さな会社ですが、町の明かりは、だいたいうちが守っています。 = Tôi là Yamamoto. Công ty có mười lăm người thôi, nhưng ánh đèn của phố này phần lớn do chúng tôi giữ.
+? Chào sếp cho lễ phép
++ お世話になります。一日も早くお役に立てるよう頑張ります。 = Mong được giúp đỡ ạ. Em sẽ cố để sớm có ích cho công ty.
+- お世話します。一日でお役に立てるよう頑張ってください。 = Em sẽ chăm sóc sếp. Sếp cố có ích trong một ngày nhé. = Đổi vai mất rồi
+- お邪魔しました。一日も早く帰れるよう頑張ります。 = Em làm phiền rồi. Em sẽ cố để sớm được về. = Câu này nghe như muốn về nhà
+最初に覚える言葉は「ご安全に」。現場の「こんにちは」です。 = Từ đầu tiên cần nhớ là "go-anzen ni". Đó là lời chào ở công trường. ~cuoi
+! ご安全に dùng khi nào? = Chào nhau ở công trường = Lúc ăn cơm = Khi nghe điện thoại
+g shain
+t ご安全に ごあんぜんに làm việc an toàn nhé (lời chào công trường)
+t 現場 げんば công trường, hiện trường
+
+@k2 1 3 Họp đầu giờ: hôm nay nguy hiểm ở đâu? | yen 1200 quen 25 tim kuroki | nishi
+> 明日から朝礼に出てみよう。黒木さんは口は悪いけど、いい人だよ。 = Từ mai em thử dự họp đầu giờ nhé. Anh Kuroki nói năng hơi cộc nhưng tốt lắm.
+# noi kuroki Dự họp đầu giờ ở công ty với thợ cả Kuroki
+kieu hop
+おう、新入り。俺は黒木たい。博多の生まれやけん、言葉が荒いとは許してくれ。 = Ờ, lính mới. Tôi là Kuroki. Dân Hakata nên ăn nói hơi cộc, bỏ qua cho nhé.
+v Kuroki nói giọng Hakata: たい là "đấy", けん là "vì thế", よか là "tốt, được".
+今日の作業は、脚立に上って照明の交換。さあ、どげな危険があるとや？ = Việc hôm nay: trèo thang chữ A thay đèn. Nào, có nguy hiểm gì đây?
+g ky
+? Nêu một nguy hiểm theo đúng mẫu "vì... nên..."
++ 脚立が傾いて、落ちる危険があります。 = Thang nghiêng, có nguy cơ bị ngã ạ.
+- 脚立が歌って、落ち着く危険があります。 = Thang hát, có nguy cơ bình tĩnh lại ạ. = 落ち着く là bình tĩnh, ngã là 落ちる
+- 脚立が高くて、買えない危険があります。 = Thang đắt, có nguy cơ không mua nổi ạ. = Đây là buổi họp an toàn mà
+よか！じゃあ、どげんする？ = Được! Vậy làm sao?
+* 二人で作業して、一人が脚立を押さえます。 = Làm hai người, một người giữ thang ạ. >> それが一番たい。声も掛け合えるけんね。 = Cách đó là nhất. Còn gọi nhau được nữa.
+* 脚立の足元を確認して、天板には乗りません。 = Kiểm tra chân thang và không đứng lên nấc trên cùng ạ. >> よう知っとる！天板に乗るやつが、一番落ちるったい。 = Biết rõ đấy! Mấy thằng đứng lên nấc trên cùng là hay ngã nhất.
+最後は全員で指差し。「足元よし！ヘルメットよし！今日も一日、ご安全に！」 = Cuối cùng cả đội chỉ tay. "Chân thang, tốt! Mũ bảo hộ, tốt! Hôm nay cũng an toàn nhé!"
+? Hô theo
++ 足元よし！ヘルメットよし！ご安全に！ = Chân thang, tốt! Mũ bảo hộ, tốt! An toàn nhé!
+- 足元だめ！ヘルメットなし！ご自由に！ = Chân thang, hỏng! Không mũ! Cứ tự nhiên! = ご自由に là cứ tự nhiên
+- お足元が悪い中、ありがとうございます。 = Cảm ơn quý vị đã tới trong lúc đường sá khó đi. = Câu này để cảm ơn khách ngày mưa
+声がちっさか！…ま、初日にしては上出来たい。 = Giọng bé quá! …Thôi, ngày đầu thế là khá. ~cuoi
+! Vì sao phải chỉ tay và hô to? = Để mắt, tay, miệng cùng kiểm tra, khó bỏ sót = Để khởi động cổ họng = Để gọi khách
+t 朝礼 ちょうれい họp đầu giờ
+t 危険 きけん nguy hiểm
+t 脚立 きゃたつ thang chữ A
+t 指差し呼称 ゆびさしこしょう chỉ tay và hô to để kiểm tra
+
+@k3 1 4 Cuộc gọi tới tiệm đồ điện | yen 1000 quen 25 tim matsuo | nishi
+> 部品が足りない。電材屋の松尾さんに電話して、取りに行ってくれる？ = Thiếu linh kiện rồi. Em gọi cho anh Matsuo tiệm đồ điện rồi qua lấy giúp nhé?
+> お店は川の向こう、電器店の隣だよ。 = Tiệm ở bên kia sông, ngay cạnh siêu thị điện máy.
+# noi nishi Gọi điện đặt hàng trước mặt anh Nishikawa
+kieu dt
+matsuo: まいど！松尾電材でっせ。 = Xin chào! Tiệm đồ điện Matsuo đây.
+v Anh Matsuo nói giọng Osaka: まいど là lời chào của dân buôn, でっせ là です.
+? Xưng tên công ty và nói việc cần
++ ひなた電設の%tです。部品の注文をお願いします。 = Tôi là %v bên Hinata Densetsu. Cho tôi đặt linh kiện ạ.
+- ひなた電設の%tです。部屋の注文をお願いします。 = Tôi là %v bên Hinata Densetsu. Cho tôi đặt phòng ạ. = 部屋 là phòng, linh kiện là 部品
+- もしもし、部品。早く。 = Alô, linh kiện. Nhanh lên. = Cúp máy liền đó
+matsuo: おっ、噂のベトナムの兄ちゃんやな！何がいるんや？ = Ồ, chú em Việt Nam đang được đồn đây hả! Cần gì nào?
+? Đọc danh sách: 2 cuộn dây, 1 hộp đầu cốt
++ 電線を二巻きと、圧着端子を一箱お願いします。 = Cho tôi hai cuộn dây điện và một hộp đầu cốt ạ.
+- 電線を二匹と、圧着端子を一杯お願いします。 = Cho tôi hai con dây điện và một ly đầu cốt ạ. = 匹 đếm con vật, 杯 đếm ly; cuộn đếm bằng 巻き
+- 電車を二両と、圧力鍋を一つお願いします。 = Cho tôi hai toa tàu và một nồi áp suất ạ. = Nghe na ná nhưng khác hẳn
+matsuo: 電線二巻き、端子一箱。復唱、ばっちりや！ = Hai cuộn dây, một hộp đầu cốt. Nhắc lại rồi, chuẩn! ~cuoi
+t 部品 ぶひん linh kiện
+t 電線 でんせん dây điện
+t 圧着端子 あっちゃくたんし đầu cốt ép
+t 復唱 ふくしょう nhắc lại để xác nhận
+# noi matsuo Qua sông tới gặp anh Matsuo cạnh siêu thị điện máy
+よう来たな！日本の線の色、知っとるか？家の配線は、白が接地側、緑はアースや。黒は触ったらあかんで、電気が来とる。 = Tới rồi hả! Biết màu dây của Nhật chưa? Dây trong nhà thì trắng là phía nối đất, xanh lá là dây tiếp địa. Đen thì cấm sờ, có điện đấy.
+! Dây xanh lá trong nhà ở Nhật là dây gì? = Dây tiếp địa = Dây có điện = Dây điện thoại
+? Hỏi cho chắc: vậy màu có thể sai không?
++ 色だけで信じないで、必ず測ったほうがいいですか。 = Đừng chỉ tin vào màu, nên đo cho chắc đúng không ạ?
+- 色だけで信じて、必ず触ったほうがいいですか。 = Chỉ tin vào màu, nên sờ cho chắc đúng không ạ? = 触る là sờ. Nguy hiểm lắm!
+- 色がきれいなら、全部同じでいいですか。 = Màu đẹp thì giống nhau hết cũng được ạ? = Không được đâu
+ええこと言うわ！色は人が決めたもん、電気は嘘つかへん。 = Nói hay đấy! Màu là do người đặt, còn điện thì không biết nói dối. ~cuoi
+t 接地 せっち nối đất
+t アース アース dây tiếp địa
+# viec kyhieu Nhận diện ký hiệu và đồ điện trong kho của anh Matsuo
+
+@k4 1 5 Cái khóa và tấm thẻ đỏ | yen 1200 quen 30 tim kuroki | nishi
+> 今日は停電作業の練習。一番大事な授業だから、遅れないで！ = Hôm nay tập làm việc khi cắt điện. Bài quan trọng nhất đó, đừng trễ!
+# noi kuroki Gặp thợ cả Kuroki ở công ty học khóa và treo thẻ
+ブレーカーを切った。はい、作業開始。…これで、よかと思うか？ = Ngắt aptomat rồi. Bắt đầu làm. …Cậu thấy vậy được chưa?
+? Trả lời: chưa, có thể ai đó bật lại
++ いいえ、誰かが入れるかもしれません。 = Chưa ạ, có thể ai đó sẽ bật lại.
+- はい、誰も来ないと思います。 = Được ạ, chắc không ai tới đâu. = Câu "chắc không ai tới" đã gây bao nhiêu tai nạn rồi
+- いいえ、お腹が空くかもしれません。 = Chưa ạ, có thể sẽ đói bụng. = Giờ không phải lúc nghĩ tới cơm
+その通り。だけん、鍵ばかけて、この札ば掛ける。鍵は自分で持っとく。 = Đúng vậy. Vì thế phải khóa lại rồi treo thẻ này. Chìa thì tự mình giữ.
+g fuda
+! Trên thẻ đỏ viết 投入禁止. Nghĩa là gì? = Cấm đóng điện = Cấm ném bóng = Cấm vào cửa
+次は検電。検電器が鳴らん。電気はなか。…本当や？ = Tiếp theo là thử điện. Bút không kêu. Không có điện. …Thật không?
+? Nghĩ tới trường hợp bút bị hỏng
++ 検電器が壊れているかもしれません。先に試します。 = Có thể bút hỏng ạ. Phải thử bút trước.
+- 検電器が寝ているかもしれません。起こします。 = Có thể bút đang ngủ ạ. Để em gọi dậy. = 寝る là ngủ
+- 検電器が怒っているかもしれません。謝ります。 = Có thể bút đang giận ạ. Để em xin lỗi. = 怒る là giận
+よう分かっとる。電気が来とる所で試して、測って、もう一回試す。三回で一組たい。 = Hiểu rõ đấy. Thử ở chỗ có điện, đo, rồi thử lại lần nữa. Ba lần là một bộ.
+死んだ線はなか。「死んどる」と自分で確かめるまでは、全部生きとると思え。 = Không có dây chết. Chừng nào chưa tự tay xác nhận thì cứ coi như dây nào cũng sống. ~buon
+t 停電作業 ていでんさぎょう làm việc khi đã cắt điện
+t 投入禁止 とうにゅうきんし cấm đóng điện
+t 検電器 けんでんき bút thử điện
+t 札 ふだ tấm thẻ
+# viec khoa Tập xếp đúng trình tự an toàn (nói với anh Kuroki)
+
+@k5 1 6 Cửa hàng của Kenta tối om | yen 1500 quen 30 tim kenta | kenta
+> 助けて！店の冷蔵ケースの電気が落ちた！アイスが溶ける！ = Cứu với! Tủ lạnh trong tiệm mất điện rồi! Kem chảy mất!
+> ひなた電設に電話したら、%tさんが一番近いって！ = Gọi cho Hinata Densetsu thì họ bảo %v đang ở gần nhất!
+# noi kenta Chạy tới Hinata Mart xem giúp Kenta
+来てくれた！何回入れ直しても、すぐ「バチン」って落ちるんだ。 = Cậu tới rồi! Bật lại mấy lần nó cũng "tách" một cái rồi nhảy ngay. ~buon
+? Bảo cậu ấy đừng bật nữa
++ もう入れないでください。原因を調べてからです。 = Đừng bật nữa ạ. Phải tìm nguyên nhân đã.
+- もっと入れてください。百回ぐらい。 = Bật thêm đi ạ. Chừng trăm lần. = Bật đi bật lại khi đang rò điện rất nguy hiểm
+- もう食べないでください。アイスは私のです。 = Đừng ăn nữa ạ. Kem là của tôi. = Cứu kem chứ không phải giành kem
+v Aptomat chính có chữ 漏電遮断器, aptomat chống rò. Bạn gọi anh Nishikawa.
+kieu dt
+nishi: 漏電だな。落ち着いて、俺の言う通りに。まず、小さいブレーカーを全部切って。 = Rò điện rồi. Bình tĩnh, làm theo lời anh. Trước hết tắt hết các aptomat nhỏ.
+nishi: 次に漏電ブレーカーを入れる。それから、小さいのを一つずつ入れていって。 = Tiếp theo bật aptomat chống rò. Rồi bật từng cái nhỏ một.
+! Sau khi bật aptomat chống rò thì làm gì? = Bật từng aptomat nhỏ một = Bật tất cả cùng lúc = Rút điện thoại ra
+v Một, hai, ba… tới cái thứ tư ghi 冷蔵ケース: "tách".
+? Báo cho anh Nishikawa
++ 四番目の、冷蔵ケースの回路で落ちました。 = Nhảy ở mạch thứ tư, mạch tủ lạnh ạ.
+- 四番目の、冷蔵ケースの階段で落ちました。 = Ngã ở cầu thang thứ tư, cầu thang tủ lạnh ạ. = 階段 là cầu thang, mạch điện là 回路
+- 四日前に、冷蔵ケースで寝ました。 = Bốn ngày trước em ngủ trong tủ lạnh ạ. = Lạnh lắm đó
+nishi: よく見つけた！そこだけ切っておいて。直すのは、資格のある俺が行く。 = Tìm giỏi lắm! Ngắt riêng mạch đó đi. Còn sửa thì để anh, người có bằng, tới làm.
+kieu thuong
+レジもコーヒーも動いた！アイスは隣の冷凍庫に避難させたよ。命の恩人だ！ = Quầy tính tiền với máy cà phê chạy rồi! Kem thì sơ tán sang tủ đông bên cạnh. Ân nhân cứu mạng! ~cuoi
+v Một tiếng sau anh Nishikawa tới. Nước đọng đã chui vào phích cắm của tủ. Bạn đứng cạnh ghi chép từng bước.
+t 漏電 ろうでん rò điện
+t 回路 かいろ mạch điện
+t 原因 げんいん nguyên nhân
+t 溶ける とける tan chảy
+
+@k6 1 7 Bản vẽ biết nói | yen 1200 quen 30 tim hoshino | hoshino
+> はじめまして、制御担当の星野です。図面、読めますか？ = Chào bạn, mình là Hoshino phụ trách điều khiển. Bạn đọc được bản vẽ không?
+> 読めなくても大丈夫。読めるようにします（{笑|わらい}） = Không đọc được cũng không sao. Mình sẽ làm cho bạn đọc được (cười).
+# noi hoshino Tới công ty gặp chị Hoshino xem bản vẽ
+これが単線結線図。三本の線を一本で書く、電気の地図。 = Đây là sơ đồ một sợi. Ba dây vẽ thành một, như bản đồ của điện.
+g tansen
+? Hỏi nghĩa một ký hiệu
++ この記号は何を表していますか。 = Ký hiệu này biểu thị cái gì ạ?
+- この番号は誰を愛していますか。 = Con số này yêu ai vậy ạ? = 愛する là yêu, biểu thị là 表す
+- この記事は何を食べていますか。 = Bài báo này đang ăn gì ạ? = 記事 là bài báo, ký hiệu là 記号
+これは変圧器。六千六百ボルトを、二百と百に下げるの。上から順に、電気の気持ちになって読むといいよ。 = Cái này là máy biến áp. Hạ 6.600 V xuống 200 và 100. Cứ đọc từ trên xuống, tưởng tượng mình là dòng điện.
+! Máy biến áp trong bản vẽ làm gì? = Hạ 6.600 V xuống 200 V và 100 V = Đổi điện thành nước = Tăng 100 V lên 6.600 V
+? Nêu một chỗ bạn thấy lạ trên bản vẽ
+* ここのブレーカー、後ろのより小さくないですか。 = Aptomat chỗ này có nhỏ hơn cái phía sau không ạ? >> …本当だ！小さいほうが先に落ちる。よく気づいたね。 = …Thật này! Cái nhỏ sẽ nhảy trước. Để ý giỏi đấy. ~ngac
+* ベトナムは二百二十ボルトなので、二百が家にあるのが不思議です。 = Việt Nam dùng 220 V nên em thấy lạ là nhà ở đây có cả 200. >> 日本は百と二百の両方。エアコンやIHは二百が多いよ。 = Nhật có cả 100 và 200. Máy lạnh với bếp từ hay dùng 200.
+図面は会話だよ。描いた人が、未来の誰かに話しかけてるの。 = Bản vẽ là một cuộc trò chuyện. Người vẽ đang nói với ai đó trong tương lai. ~cuoi
+t 図面 ずめん bản vẽ
+t 単線結線図 たんせんけっせんず sơ đồ một sợi
+t 変圧器 へんあつき máy biến áp
+t 記号 きごう ký hiệu
+
+@k7 2 9 Mạch điện của nồi nước dùng | yen 1200 quen 25 tim gen | nishi
+> 源さんのラーメン屋、昼になると電気が落ちるって。話を聞いてきてくれる？ = Quán ramen bác Gen cứ tới trưa là mất điện. Em qua hỏi chuyện giúp anh nhé?
+# noi gen Tới quán ramen hỏi bác Gen
+昼の一番忙しい時に、全部消えるんだよ！お客さんは真っ暗な中でラーメンだ。 = Đúng lúc trưa đông nhất thì tắt hết! Khách phải ăn ramen trong bóng tối. ~buon
+? Hỏi: lúc mất điện đang dùng những máy nào?
++ 落ちる時、何を一緒に使っていますか。 = Lúc mất điện, bác đang dùng chung những gì ạ?
+- 落ちる時、誰と一緒に泣いていますか。 = Lúc mất điện, bác đang khóc cùng ai ạ? = 泣く là khóc
+- 落ちる時、何色の服を着ていますか。 = Lúc mất điện, bác mặc áo màu gì ạ? = Không liên quan tới điện
+炊飯器と、製氷機と、電子レンジ。同じコンセントにタコ足でな。 = Nồi cơm, máy làm đá, lò vi sóng. Cắm chung một ổ, chia như bạch tuộc.
+v タコ足, "chân bạch tuộc", là cắm quá nhiều máy vào một ổ. Nồi 1.300 W, máy đá 500 W, lò vi sóng 1.400 W. Aptomat của mạch là 20 A, điện 100 V.
+! Cộng lại là bao nhiêu ampe? = 32 A = 20 A = 3,2 A
+? Giải thích cho bác dễ hiểu
++ この線は二十アンペアまでなのに、三十二アンペア使っています。 = Đường dây này chỉ chịu 20 ampe mà bác đang dùng tới 32 ampe ạ.
+- この線は二十歳までなのに、三十二歳です。 = Đường dây này chỉ tới 20 tuổi mà đã 32 tuổi ạ. = 歳 là tuổi
+- この線は元気がないので、ラーメンを食べさせてください。 = Đường dây này mệt rồi, bác cho nó ăn ramen đi ạ. = Dễ thương nhưng không đúng kỹ thuật
+なるほど、食わせすぎか！じゃあ、どうすりゃいい？ = Ra vậy, cho nó ăn nhiều quá! Vậy làm sao?
+* 電子レンジだけ、別の回路に分けましょう。 = Mình tách riêng lò vi sóng sang mạch khác ạ. >> 見積もり、頼むわ。ラーメン付きでな！ = Báo giá đi cháu. Kèm ramen nhé! ~cuoi
+* 今日は、昼だけ製氷機を止めてください。工事は後で考えましょう。 = Hôm nay buổi trưa bác tạm tắt máy đá ạ. Việc thi công tính sau. >> 氷は朝のうちに作っとくか。それなら今日からできるな。 = Đá thì làm từ sáng vậy. Thế là hôm nay làm được luôn.
+t タコ足配線 たこあしはいせん cắm nhiều máy vào một ổ
+t 容量 ようりょう công suất chịu được, dung lượng
+t 見積もり みつもり báo giá
+
+@k8 2 11 Cô Mizuno không bao giờ cười | yen 1500 quen 30 tim mizuno | nishi
+> 月次点検のお供、行ってみる？電気主任技術者の水野さん、時間に厳しいから五分前にね。 = Em đi theo buổi kiểm tra hằng tháng không? Kỹ sư điện trưởng Mizuno nghiêm về giờ giấc lắm, tới sớm năm phút nhé.
+# noi mizuno Tới trạm điện cạnh bãi xe siêu thị Marutoku gặp cô Mizuno
+五分前ですね。よろしい。私は水野、この建物の電気主任技術者です。 = Sớm năm phút. Tốt. Tôi là Mizuno, kỹ sư điện trưởng của tòa nhà này.
+この箱がキュービクル。中は六千六百ボルトです。近づくだけで感電することもあります。 = Cái hộp này là trạm điện trọn bộ. Bên trong là 6.600 V. Chỉ cần lại gần cũng có thể bị điện giật.
+! Vì sao không được lại gần phần cao thế? = Chưa chạm vào vẫn có thể bị điện giật = Vì có chó dữ = Vì đang sơn
+? Xin phép trước khi bước vào vùng làm việc
++ 立ち入ってもよろしいでしょうか。 = Em vào trong được không ạ?
+- 立ち読みしてもよろしいでしょうか。 = Em đứng đọc ké được không ạ? = 立ち読み là đứng đọc sách ở tiệm
+- もう入っちゃいました。 = Em lỡ vào rồi. = Cô Mizuno sẽ đuổi ra ngay
+許可します。柵の線は越えないこと。では、記録をお願いします。電圧、電流、温度、音、におい。 = Tôi cho phép. Không vượt qua vạch rào. Vậy nhờ cậu ghi chép. Điện áp, dòng điện, nhiệt độ, tiếng, mùi.
+g tenken
+! Trong phiếu kiểm tra, chỗ nào đáng lo? = Nhiệt độ máy biến áp số 2 = Điện áp = Dòng điện pha R
+? Báo cáo điều bất thường
++ 二号の変圧器の温度が、先月より十二度高いです。 = Nhiệt độ máy biến áp số 2 cao hơn tháng trước 12 độ ạ.
+- 二号の変圧器の気分が、先月より悪いです。 = Tâm trạng máy biến áp số 2 tệ hơn tháng trước ạ. = 気分 là tâm trạng
+- たぶん大丈夫です。暑いですから。 = Chắc không sao ạ. Tại trời nóng. = Trong kiểm tra không có chữ "chắc"
+…よく比べましたね。数字は一つでは何も言いません。並べると、話し始めます。 = …Biết so sánh đấy. Một con số đứng riêng chẳng nói gì. Xếp cạnh nhau thì nó mới bắt đầu kể chuyện.
+v Hình như khóe miệng cô Mizuno vừa nhích lên một milimét.
+t 点検 てんけん kiểm tra định kỳ
+t 感電 かんでん bị điện giật
+t 電気主任技術者 でんきしゅにんぎじゅつしゃ kỹ sư điện trưởng (có chứng chỉ quốc gia)
+t 異常 いじょう bất thường
+# viec tai Tập tính tải cho từng mạch (nói với cô Mizuno)
+
+@k9 2 13 Bộ đàm: "Nghe rõ, mời nói" | yen 1200 quen 25 tim nishi | nishi
+> 今日は無線の練習！声だけで仕事をするのは、日本語の良い訓練だよ。 = Hôm nay tập bộ đàm! Làm việc chỉ bằng giọng nói là bài luyện tiếng Nhật rất tốt đó.
+# noi nishi Nhận bộ đàm từ anh Nishikawa ở công ty
+俺は地下の電気室、君は三階の盤の前。無線の言葉は短く、最後に「どうぞ」。 = Anh ở phòng điện dưới hầm, em đứng trước tủ tầng ba. Nói bộ đàm thì ngắn, cuối câu thêm "douzo".
+kieu bd
+こちら西川。%tさん、感度いかがですか。どうぞ。 = Nishikawa đây. %v, nghe rõ không? Mời nói.
+? Trả lời: nghe rõ
++ こちら%t。感度良好です。どうぞ。 = %v đây. Nghe rất rõ. Mời nói.
+- こちら%t。角度良好です。どうぞ。 = %v đây. Góc độ rất tốt. Mời nói. = 角度 là góc độ, độ nghe rõ là 感度
+- はいはい、聞こえてるよー。 = Rồi rồi, nghe mà. = Nói vậy thì bên kia không biết ai đang nói, và khi nào xong
+三階照明、三番ブレーカー、切ってください。どうぞ。 = Đèn tầng ba, aptomat số 3, ngắt đi. Mời nói.
+? Nhắc lại rồi mới làm
++ 三番ブレーカー、切ります。…切りました。どうぞ。 = Aptomat số 3, tôi ngắt. …Đã ngắt. Mời nói.
+- 何番か忘れましたが、切りました。どうぞ。 = Quên mất số mấy nhưng tôi ngắt rồi. Mời nói. = Ngắt nhầm là có người bị điện giật
+- 三番ブレーカー、着ます。…着ました。どうぞ。 = Aptomat số 3, tôi mặc. …Đã mặc. Mời nói. = 着る là mặc, ngắt là 切る, cùng đọc là きる nhưng 切ります khác 着ます
+! Vì sao phải nhắc lại lệnh? = Để bên kia biết mình nghe đúng = Để luyện giọng = Để tốn pin
+…ザザッ…番…入れて…ザッ… = …Rè rè… số… đóng… rè…
+? Không nghe rõ thì nói gì?
++ 聞き取れません。もう一度お願いします。どうぞ。 = Tôi không nghe rõ. Xin nói lại. Mời nói.
+- たぶん、全部入れました。どうぞ。 = Chắc là tôi đóng hết rồi. Mời nói. = Đoán mò lệnh là điều cấm kỵ nhất
+- 了解です。よく分かりません。どうぞ。 = Rõ rồi. Tôi không hiểu. Mời nói. = Đã hiểu hay chưa hiểu?
+kieu thuong
+合格！わざと雑音を入れたんだ。「分からない」と言えるのが、一番安全な人だよ。 = Đạt! Anh cố tình làm nhiễu đấy. Người dám nói "không hiểu" là người an toàn nhất. ~cuoi
+t 無線 むせん bộ đàm, vô tuyến
+t 感度良好 かんどりょうこう nghe rất rõ
+t どうぞ どうぞ mời nói (bộ đàm)
+t 聞き取る ききとる nghe ra, nghe rõ
+
+@k10 3 16 Biển hiệu dưới mưa | yen 1300 quen 25 tim emi | hoshino
+> 雨の日だけ、恵美さんのパン屋の看板が消えるらしい。不思議でしょ？ = Nghe nói cứ hôm mưa là biển hiệu tiệm bánh chị Emi tắt. Lạ không?
+> 絶縁抵抗を測ってきて。メガーの使い方、覚えてる？ = Bạn qua đo điện trở cách điện nhé. Còn nhớ dùng đồng hồ mê ga không?
+# noi emi Tới tiệm bánh của chị Emi
+雨が降ると消えて、晴れると直るの。お化けかしら… = Trời mưa thì tắt, trời nắng lại tự khỏi. Hay là ma nhỉ… ~buon
+? Trấn an chị ấy bằng suy đoán có cơ sở
++ 水が入って、漏電しているのかもしれません。 = Có thể nước vào nên bị rò điện ạ.
+- お化けが入って、雨宿りしているのかもしれません。 = Có thể ma vào trú mưa ạ. = 雨宿り là trú mưa. Chị Emi sẽ sợ thêm
+- 看板が古くて、雨が嫌いなのかもしれません。 = Có thể biển già rồi nên ghét mưa ạ. = Cần nguyên nhân chứ không phải tính cách
+測る前に、何をすればいい？ = Trước khi đo thì chị cần làm gì?
+? Nói điều bắt buộc trước khi đo cách điện
++ 看板の電源を切って、コンセントを抜いてください。 = Chị ngắt điện biển hiệu và rút phích cắm giúp em ạ.
+- 看板の電源を入れて、手を濡らしてください。 = Chị bật điện biển hiệu và làm ướt tay giúp em ạ. = Cực kỳ nguy hiểm
+- 看板の電源を見て、写真を撮ってください。 = Chị nhìn nguồn điện biển hiệu rồi chụp ảnh giúp em ạ. = Chụp ảnh thì được, nhưng chưa cắt điện thì không đo được
+v Kim chỉ 0,04 MΩ. Mạch 100 V so với đất thì phải từ 0,1 MΩ trở lên.
+! Kết quả đo nói lên điều gì? = Cách điện không đạt, đang rò điện = Mọi thứ đều tốt = Biển hiệu hết pin
+? Dặn chị ấy
++ 直すまで、看板の電源は入れないでください。 = Trước khi sửa xong, chị đừng bật điện biển hiệu ạ.
+- 直すまで、看板の下で待っていてください。 = Trước khi sửa xong, chị cứ đứng đợi dưới biển hiệu ạ. = Đứng đó làm gì
+- 直すまで、毎日お祈りしてください。 = Trước khi sửa xong, chị cầu nguyện mỗi ngày ạ. = Cần sửa chứ không cần khấn
+お化けじゃなくて安心したわ。はい、あんパン。看板のお見舞いにね。 = Không phải ma là yên tâm rồi. Đây, bánh đậu đỏ. Coi như quà thăm bệnh cho biển hiệu. ~cuoi
+t 絶縁抵抗 ぜつえんていこう điện trở cách điện
+t 看板 かんばん biển hiệu
+t 抜く ぬく rút ra
+t 濡れる ぬれる bị ướt
+
+@k11 3 18 Kho lạnh kêu cứu lúc nửa đêm | yen 2500 quen 35 tim ogawa | ogawa
+> 夜分にすみません。川南冷蔵の小川です。冷凍機が止まりました。 = Xin lỗi vì nhắn lúc khuya. Tôi là Ogawa bên kho lạnh Kawaminami. Máy làm lạnh dừng rồi.
+> 中にマグロが二トンあります。朝までもちません。 = Bên trong có hai tấn cá ngừ. Không trụ nổi tới sáng đâu.
+# noi ogawa Tới kho lạnh gần chợ cá Kawaminami gặp anh Ogawa
+来てくれたか！西川さんは今、向かってる。君、先に状況を聞いてくれ。 = Cậu tới rồi! Anh Nishikawa đang trên đường. Cậu nghe tình hình trước đi.
+? Hỏi: dừng từ khi nào, lúc dừng có dấu hiệu gì?
++ いつ止まりましたか。その時、音やにおいはありましたか。 = Máy dừng từ lúc nào ạ? Lúc đó có tiếng hay mùi gì không ạ?
+- いつ泊まりましたか。朝ごはんは付いていましたか。 = Anh trọ từ lúc nào ạ? Có kèm bữa sáng không ạ? = 泊まる là trọ lại, cùng đọc là とまる
+- 誰が止めましたか。怒らないので言ってください。 = Ai đã tắt ạ? Em không giận đâu, nói đi ạ. = Đi tìm thủ phạm trước là sai hướng
+十一時ごろだ。「ウーン」と唸って、回らなくなった。盤では、サーマルが飛んでる。 = Khoảng mười một giờ. Nó kêu "ù ù" rồi không quay nữa. Trong tủ thì rơ le nhiệt đã nhảy.
+v Kêu ù mà không quay, rồi rơ le nhiệt nhảy. Bạn nhớ giáo trình: động cơ ba pha mất một pha.
+! Hiện tượng mất một trong ba pha gọi là gì? = 欠相 = 欠席 = 結婚
+? Ngăn anh ấy bấm Reset ngay
++ リセットを押さないでください。モーターが焼けます。 = Đừng bấm Reset ạ. Động cơ sẽ cháy mất.
+- リセットを早く押してください。十回お願いします。 = Bấm Reset nhanh lên ạ. Mười lần ạ. = Mất pha mà cố chạy thì cháy cuộn dây
+- リセットって何ですか。おいしいですか。 = Reset là gì ạ? Có ngon không ạ? = Kho cá đang nguy, đừng đùa
+v Anh Nishikawa tới. Đo ba cặp dây: 201 V, 3 V, 198 V. Một cầu chì đã đứt.
+nishi: 正解。R{相|そう}のヒューズが切れてる。なぜ切れたかを見てから、交換だ。 = Chính xác. Cầu chì pha R đứt. Phải xem vì sao đứt rồi mới thay.
+v Ba giờ sáng, máy quay trở lại. Hai tấn cá ngừ bình an.
+君、よくリセットを止めてくれたな。危うく、モーターまで失うところだった。 = Cậu cản tôi bấm Reset đúng lúc lắm. Suýt nữa mất luôn cả động cơ. ~cuoi
+t 冷凍機 れいとうき máy làm lạnh
+t 欠相 けっそう mất một pha
+t 唸る うなる kêu ù ù, rên
+t 交換 こうかん thay thế
+# viec do Tập đo kiểm thiết bị kho lạnh (nói với anh Ogawa)
+
+@k12 3 20 Viết báo cáo sự cố | yen 1300 quen 30 tim yamamoto | nishi
+> 昨日はお疲れ！でも現場は、報告書を出すまでが仕事です。 = Hôm qua vất vả rồi! Nhưng ở công trường, nộp báo cáo xong mới là xong việc.
+# noi nishi Nhờ anh Nishikawa chỉ cách viết báo cáo
+型があるんだ。「いつ、どこで、何が、なぜ、どうした、これからどうする」。 = Có khuôn cả. "Khi nào, ở đâu, cái gì, vì sao, đã làm gì, từ nay làm gì".
+g hokoku
+! Trong báo cáo, dòng 再発防止 viết gì? = Cách để không xảy ra lần nữa = Tên người có lỗi = Giá tiền cá ngừ
+? Chọn câu văn cho dòng nguyên nhân
++ 端子の緩みによる発熱で、ヒューズが溶断した。 = Do đầu nối lỏng sinh nhiệt nên cầu chì bị chảy đứt.
+- なんか、ヒューズが切れちゃったみたい。 = Hình như cầu chì nó đứt mất rồi á. = Văn nói, không dùng trong báo cáo
+- ヒューズさんが、疲れていたと思われる。 = Có lẽ anh Cầu Chì đã mệt. = Cầu chì không có cảm xúc
+「だと思う」は感想、「だった」は事実。分けて書くと、信用される。 = "Tôi nghĩ là" là cảm tưởng, "đã là" là sự thật. Viết tách ra thì người ta tin.
+t 報告書 ほうこくしょ bản báo cáo
+t 再発防止 さいはつぼうし ngăn tái diễn
+t 緩み ゆるみ sự lỏng ra
+# noi yamamoto Gửi email kèm báo cáo cho trưởng phòng Yamamoto
+kieu mail
+? Viết tiêu đề email
++ 件名：川南冷蔵 冷凍機停止の報告 = Tiêu đề: Báo cáo máy lạnh dừng ở kho lạnh Kawaminami
+- 件名：こんにちは！ = Tiêu đề: Xin chào! = Sếp không biết đây là việc gì
+- 件名：（なし） = Tiêu đề: (trống) = Dễ bị bỏ qua nhất
+? Câu mở đầu thân email
++ お疲れ様です。昨夜の件、報告書を添付いたします。ご確認ください。 = Chào sếp. Em gửi kèm báo cáo về việc đêm qua. Nhờ sếp xem ạ.
+- お久しぶりです。昨夜は楽しかったですね。 = Lâu quá không gặp. Đêm qua vui ghê nhỉ. = Nghe như đi nhậu về
+- 報告書です。見て。 = Báo cáo đây. Xem đi. = Cụt lủn
+受け取りました。事実と推測が分かれていて、読みやすい。写真に日付を入れると、なお良いです。 = Tôi nhận được rồi. Sự thật và phỏng đoán tách bạch, dễ đọc. Ảnh mà có ngày thì càng tốt.
+! Sếp góp ý điều gì? = Thêm ngày vào ảnh = Viết dài hơn = Bỏ ảnh đi
+t 添付 てんぷ đính kèm
+t 件名 けんめい tiêu đề (email)
+t 推測 すいそく phỏng đoán

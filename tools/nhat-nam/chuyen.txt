@@ -146,8 +146,8 @@ t 用件 ようけん việc cần nói
 - 捨てたほうがいいですね。 = Nên vứt đi ạ. = Trời ơi
 …そうですね。残さず食べます。 = …Đúng vậy. Tôi sẽ ăn không chừa một hạt. ~cuoi
 t 焦げる こげる cháy khét
-@yamamoto 2 Vì sao công ty bán cà phê Việt Nam
-若い頃、ハノイで三年働きました。朝のコーヒーと、バイクの音。今でも恋しくなります。 = Hồi trẻ tôi làm ở Hà Nội ba năm. Cà phê buổi sáng và tiếng xe máy. Giờ vẫn nhớ. ~cuoi
+@yamamoto 2 Vì sao sếp thích cà phê Việt Nam
+若い頃、ハノイの工場で三年、配電の仕事をしました。朝のコーヒーと、バイクの音。今でも恋しくなります。 = Hồi trẻ tôi làm về phân phối điện ở một nhà máy tại Hà Nội ba năm. Cà phê buổi sáng và tiếng xe máy. Giờ vẫn nhớ. ~cuoi
 ! Trưởng phòng từng làm việc ở đâu? = Hà Nội = Đà Nẵng = Osaka
 だから、君の志望動機を読んだ時、少し驚いたんですよ。 = Nên lúc đọc lý do ứng tuyển của cậu, tôi hơi bất ngờ đấy.
 t 驚く おどろく ngạc nhiên

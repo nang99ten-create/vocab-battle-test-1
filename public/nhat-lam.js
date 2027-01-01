@@ -7,7 +7,7 @@ window.NhatLam = function (X) {
     async atm() { await noi('atm'); if (mot('atm')) X.cong({ quen: 5 }); },
     async hat() { if (!du(400)) return; await noi('hat'); X.cong({ yen: -400 }); const r = await X.choi('trong', { n: 16 }); if (r && !r.bo) { X.hopMung('Karaoke', `${Math.min(100, 62 + r.dung * 2)} điểm`, [`Bắt nhịp đúng ${r.dung}, sai ${r.sai}`], r.sao); X.cong({ khoe: 18, quen: 3 + r.sao }); } X.S.gio = Math.min(23.8, X.S.gio + 1); },
     async onsen() { if (!du(600)) return; await noi('onsen'); X.cong({ yen: -600, khoe: 100, quen: mot('onsen') ? 6 : 0 }); X.S.gio = Math.min(23.8, X.S.gio + 1); },
-    async kaisha() { if (!X.daQua('c11_2')) return X.thoai([['v', 'Đây là bàn làm việc của nhân viên công ty. Khi nào được nhận vào làm thì bạn sẽ ngồi ở đây.']], null); return X.lamViec('kaisha', X.NG.nishi); },
+    async kaisha() { if (!X.daQua('k1')) return X.thoai([['v', 'Đây là bàn làm việc ở công ty điện Hinata Densetsu. Chào anh Nishikawa trước rồi bạn sẽ ngồi ở đây.']], null); return X.lamViec('kaisha', X.NG.nishi); },
     async inari() { if (!mot('inari')) return X.thoai([['v', 'Hôm nay bạn đã khấn ở đây rồi.']], null); await noi('inari'); X.cong({ quen: 6, khoe: 8 }); }
   }; for (const id of ['gasu', 'hoikuen', 'manshon', 'juku']) DAT[id] = async () => { await noi(id); if (mot(id)) X.cong({ quen: 5 }); };
   /* xe buýt, tàu điện, thuê xe đạp: nhat-dilai.js */ for (const id of ['bus', 'bus2', 'bus3', 'bus4', 'bus5', 'bus6']) DAT[id] = () => X.DILAI.di('bus', id); for (const id of ['tau2', 'tau4', 'tau5']) DAT[id] = () => X.DILAI.di('tau', id); for (let i = 1; i < 10; i++) DAT['thue' + i] = () => X.DILAI.thue();

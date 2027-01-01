@@ -43,11 +43,11 @@ g goukaku
 * 日本で就職したいです。 = Em muốn đi làm ở Nhật ạ. >> では、履歴書から始めましょう。 = Vậy bắt đầu từ sơ yếu lý lịch nhé.
 * この町に残りたいです。 = Em muốn ở lại phố này ạ. >> すてきですね。では、この町の会社を探しましょう。 = Tuyệt quá. Vậy tìm công ty ở phố này nhé. ~cuoi
 * まだ迷っています。 = Em vẫn còn phân vân ạ. >> 迷って当然です。まず、一社受けてみませんか。 = Phân vân là đương nhiên. Hay cứ thử nộp một công ty xem?
-シンマチの日向商事が、ベトナム語のできる人を探しています。書類はこれです。 = Công ty thương mại Hinata ở Shinmachi đang tìm người biết tiếng Việt. Giấy tờ đây.
+新町のひなた電設が、正社員の電気技術者を募集しています。午後に手伝っている会社ですよね？書類はこれです。 = Hinata Densetsu ở Shinmachi đang tuyển kỹ sư điện chính thức. Là công ty em phụ việc buổi chiều đúng không? Giấy tờ đây.
 g rireki
 ! 志望動機 nghĩa là gì? = Lý do muốn vào công ty = Lương mong muốn = Sở thích
 ? Viết lý do ứng tuyển
-+ 日本とベトナムをつなぐ仕事がしたいと考え、志望しました。 = Tôi ứng tuyển vì muốn làm công việc kết nối Nhật Bản và Việt Nam.
++ 電気の技術で、この町の安全を守りたいと考え、志望しました。 = Tôi ứng tuyển vì muốn dùng kỹ thuật điện để giữ an toàn cho phố này.
 - 家から近くて楽そうなので、志望しました。 = Tôi ứng tuyển vì gần nhà và có vẻ nhàn. = Thật thà quá mức
 - 先生に言われたので、仕方なく志望しました。 = Tôi ứng tuyển vì cô giáo bảo, đành chịu. = Ai mà nhận nữa
 t 合格 ごうかく đỗ
@@ -79,11 +79,11 @@ t 社会人 しゃかいじん người đã đi làm
 ! Vào phòng phỏng vấn thì gõ cửa mấy lần? = Ba lần = Một lần = Mười lần
 t 着慣れる きなれる quen mặc
 
-@c10_4 67 Cuộc điện thoại đầu tiên với công ty | yen 500 quen 25 tim linh
-> 日向商事から着信があったんでしょ？かけ直さないと！ = Có cuộc gọi nhỡ từ công ty Hinata đúng không? Phải gọi lại chứ!
+@c10_4 67 Cuộc gọi hẹn ngày phỏng vấn | yen 500 quen 25 tim linh
+> 人事の件で、ひなた電設から着信があったんでしょ？かけ直さないと！ = Có cuộc gọi nhỡ từ Hinata Densetsu về chuyện tuyển dụng đúng không? Phải gọi lại chứ!
 > 私が会社の人の役をやるから、先に練習しよう。 = Mình đóng vai người công ty, tập trước nhé.
 # noi linh Tập gọi điện với Linh ở trước ga
-はい、日向商事でございます。 = Vâng, công ty thương mại Hinata xin nghe.
+はい、ひなた電設でございます。 = Vâng, Hinata Densetsu xin nghe.
 ? Xưng tên cho đúng
 + お世話になっております。面接の件でお電話をいただいた%tと申します。 = Xin chào quý công ty. Tôi là %v, người nhận được cuộc gọi về buổi phỏng vấn ạ.
 - もしもし、%tだけど、誰？ = Alô, %v đây, ai đó? = Nói với bạn thì được, với công ty thì không
@@ -92,7 +92,7 @@ t 着慣れる きなれる quen mặc
 t 〜と申します ともうします tôi tên là (khiêm nhường)
 t かけ直す かけなおす gọi lại
 # noi linh Gọi thật (vẫn đứng cạnh Linh)
-nishi: はい、日向商事、西川です。 = Vâng, công ty Hinata, Nishikawa nghe đây ạ.
+nishi: はい、ひなた電設、西川です。…今日は本番だから、知らないふりをするよ。 = Vâng, Hinata Densetsu, Nishikawa nghe đây ạ. …Hôm nay là thật nên anh sẽ làm như không quen em đấy.
 ? Xin gặp người phụ trách tuyển dụng
 + 採用ご担当の方をお願いできますでしょうか。 = Cho tôi gặp người phụ trách tuyển dụng được không ạ?
 - 採用ご担当の方を食べてもよろしいでしょうか。 = Tôi ăn người phụ trách tuyển dụng được không ạ? = 食べる là ăn
@@ -110,7 +110,7 @@ t 都合 つごう sự thuận tiện
 
 @c10_5 68 Phỏng vấn | yen 1000 quen 40 tim yamamoto
 > 今日だ！深呼吸して。%tさんなら大丈夫。 = Hôm nay rồi! Hít thở sâu nào. %v thì ổn thôi.
-# noi yamamoto Tới công ty thương mại Hinata ở Shinmachi gặp trưởng phòng Yamamoto
+# noi yamamoto Tới công ty điện Hinata Densetsu, phỏng vấn với trưởng phòng Yamamoto
 v Cốc, cốc, cốc. "どうぞ." Bạn mở cửa, cúi chào.
 ? Chào khi bước vào
 + 失礼いたします。%tと申します。本日はよろしくお願いいたします。 = Tôi xin phép ạ. Tôi tên là %v. Hôm nay xin nhờ quý công ty.
@@ -118,12 +118,17 @@ v Cốc, cốc, cốc. "どうぞ." Bạn mở cửa, cúi chào.
 - 失礼ですね。%tです。よろしくお願いいたします。 = Vô lễ thật. Tôi là %v. Xin nhờ quý công ty. = 失礼ですね là mắng người ta vô lễ
 どうぞ、お掛けください。まず、一分で自己紹介を。 = Mời ngồi. Trước hết, tự giới thiệu trong một phút.
 ? Tự giới thiệu có trọng tâm
-+ この町で一年近く暮らし、市役所での通訳や店の手伝いをしてきました。 = Tôi sống ở phố này gần một năm, từng phiên dịch ở tòa thị chính và phụ giúp các cửa tiệm.
++ ベトナムで二年、電気のエンジニアをしていました。この町でも、市役所の通訳や店の手伝いをしてきました。 = Tôi làm kỹ sư điện hai năm ở Việt Nam. Ở phố này tôi cũng từng phiên dịch ở tòa thị chính và phụ giúp các cửa tiệm.
 - 好きな食べ物はラーメンで、嫌いな食べ物は特にありません。 = Món tôi thích là ramen, còn món ghét thì không có gì đặc biệt. = Người ta muốn nghe về công việc
 - えっと、特に何もしてきませんでした。 = À thì, tôi chẳng làm gì đặc biệt cả. = Tiếc quá, bạn làm được bao nhiêu việc mà
 困難だったことと、それをどう乗り越えたか、教えてください。 = Hãy kể một khó khăn và cách bạn vượt qua.
 * 言葉が通じず、ゴミ出しで叱られました。すぐ謝り、決まりを覚え、今は後輩に教えています。 = Bất đồng ngôn ngữ, tôi bị mắng vì đổ rác. Tôi xin lỗi ngay, học quy định, giờ tôi dạy lại đàn em. >> 失敗を人の役に立てているんですね。 = Biến thất bại thành việc giúp người khác nhỉ.
 * 五十年前の人を探していました。町の人に一人ずつ聞いて、見つけました。 = Tôi đi tìm một người của năm mươi năm trước. Hỏi từng người trong phố và đã tìm được. >> …それは、すごい。粘り強いですね。 = …Giỏi thật. Cậu kiên trì đấy. ~ngac
+では、技術の質問です。現場で時間が足りない時、あなたは検電を省きますか。 = Vậy tôi hỏi về kỹ thuật. Ở công trường, lúc thiếu thời gian, cậu có bỏ bước thử điện không?
+? Trả lời câu hỏi bẫy
++ いいえ、省きません。工期より、命が先です。 = Không, tôi không bỏ ạ. Mạng người đi trước tiến độ.
+- はい、急いでいる時だけ省きます。 = Có, chỉ bỏ những lúc gấp thôi ạ. = Đây chính là câu trả lời làm trượt phỏng vấn
+- はい、黒木さんが見ていない時に省きます。 = Có, tôi bỏ lúc anh Kuroki không nhìn ạ. = Trời ơi
 最後に、何か質問はありますか。 = Cuối cùng, cậu có câu hỏi gì không?
 ? Hỏi một câu cho thấy mình muốn làm việc
 + 入社までに、勉強しておくべきことはありますか。 = Trước khi vào công ty, có điều gì tôi nên học sẵn không ạ?
@@ -134,5 +139,6 @@ v Cốc, cốc, cốc. "どうぞ." Bạn mở cửa, cúi chào.
 t 自己紹介 じこしょうかい tự giới thiệu
 t 乗り越える のりこえる vượt qua
 t 粘り強い ねばりづよい kiên trì
+t 省く はぶく bỏ bớt
 # noi nishi Nói chuyện với anh Nishikawa lúc ra về
 お疲れさま！課長が「いい質問」って言うの、三年ぶりに聞いたよ。 = Vất vả rồi! Ba năm rồi anh mới nghe trưởng phòng nói "câu hỏi hay" đấy. ~cuoi

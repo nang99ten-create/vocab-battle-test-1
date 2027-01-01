@@ -162,15 +162,15 @@ yamamoto: この資料、明日の朝までに要点を三つにまとめてく�
 t 要点 ようてん ý chính
 t まとめる まとめる tóm lại
 @kaisha
-v Email từ Việt Nam: chuyến hàng cà phê tới trễ hai ngày. Phải báo cho khách Nhật.
+v Email từ kho: thiết bị điện tới trễ hai ngày. Phải báo cho khách.
 ? Viết câu xin lỗi trong email
-+ 納品が二日遅れる見込みです。ご迷惑をおかけし、申し訳ございません。 = Dự kiến giao hàng trễ hai ngày. Xin lỗi vì đã gây phiền cho quý công ty.
-- 納品が二日遅れます。仕方ないです。 = Giao hàng trễ hai ngày. Đành chịu. = Thiếu lời xin lỗi
++ 器具の納品が二日遅れる見込みです。ご迷惑をおかけし、申し訳ございません。 = Dự kiến giao thiết bị trễ hai ngày. Xin lỗi vì đã gây phiền cho quý công ty.
+- 器具の納品が二日遅れます。仕方ないです。 = Giao thiết bị trễ hai ngày. Đành chịu. = Thiếu lời xin lỗi
 - 納豆が二日遅れる見込みです。 = Dự kiến món natto trễ hai ngày. = 納豆 là đậu lên men, giao hàng là 納品
 t 納品 のうひん giao hàng
 t 迷惑 めいわく phiền phức
 @kaisha
-nishi: お客様から苦情の電話だ。「注文と違う豆が届いた」って。 = Khách gọi phàn nàn. "Hạt cà phê giao tới khác với đơn đặt".
+nishi: お客様から苦情の電話だ。「付けたばかりの照明がつかない」って。 = Khách gọi phàn nàn. "Đèn vừa lắp xong mà không sáng".
 ? Bước đầu tiên khi khách phàn nàn
 + ご不便をおかけして申し訳ございません。詳しくお聞かせください。 = Xin lỗi vì sự bất tiện ạ. Xin quý khách cho biết cụ thể.
 - それは本当ですか。証拠はありますか。 = Có thật không? Có bằng chứng không? = Nghi ngờ khách ngay thì hỏng
@@ -178,7 +178,7 @@ nishi: お客様から苦情の電話だ。「注文と違う豆が届いた」�
 nishi: うん、まず聞く。直すのはその後。 = Đúng rồi, nghe trước đã. Sửa là chuyện sau. ~cuoi
 t 苦情 くじょう lời phàn nàn
 @kaisha
-v Có khách người Việt tới. Trưởng phòng nhờ bạn phiên dịch.
+v Có khách người Việt tới hỏi mua tủ điều khiển. Trưởng phòng nhờ bạn phiên dịch.
 yamamoto: 「長い目で見て、お互いに利益のある関係を築きたい」と伝えてください。 = Cậu dịch giúp: "Chúng tôi muốn xây dựng quan hệ có lợi cho cả hai về lâu dài".
 ! 長い目で見る nghĩa là gì? = Nhìn về lâu dài = Có mắt dài = Nhìn chằm chằm
 ? Dịch lại lời khách: "Chúng tôi cũng nghĩ vậy"
@@ -187,6 +187,113 @@ yamamoto: 「長い目で見て、お互いに利益のある関係を築きた�
 - 「もう帰りたい」とおっしゃっています。 = Khách nói "muốn về rồi" ạ. = Khách đâu có nói thế
 t 利益 りえき lợi ích
 t 築く きずく xây dựng
+@kaisha
+kieu dt
+khachgoi: コンセントから、焦げたにおいがするんですが…。 = Ổ cắm nhà tôi có mùi khét…
+? Dặn khách việc phải làm ngay
++ すぐに使うのをやめて、その回路のブレーカーを切ってください。 = Chị ngừng dùng ngay và ngắt aptomat của mạch đó giúp tôi ạ.
+- 水をかけて、冷やしてください。 = Chị tạt nước cho nguội ạ. = Tạt nước vào điện là bị giật
+- 窓を開けて、様子を見てください。 = Chị mở cửa sổ rồi theo dõi thêm ạ. = Mùi khét là dấu hiệu sắp cháy, không chờ được
+khachgoi: 切りました。…少し怖かったので、安心しました。 = Tôi ngắt rồi. …Nãy hơi sợ, giờ yên tâm hơn.
+? Hẹn người có bằng tới xem
++ 本日中に、資格のある者が伺います。 = Trong hôm nay, người có bằng của công ty sẽ tới ạ.
+- 本日中に、におい好きな者が伺います。 = Trong hôm nay, người thích mùi sẽ tới ạ. = Khách cần thợ điện
+- 来年中に、誰かが伺います。 = Trong năm sau sẽ có ai đó tới ạ. = Nhà cháy mất
+t 焦げる こげる cháy khét
+t 伺う うかがう đến, hỏi (khiêm nhường)
+@kaisha
+kieu chat
+hoshino: シーケンス図、三ページ目。押しボタンの記号、aとb逆じゃない？ = Sơ đồ điều khiển trang 3. Ký hiệu nút nhấn, a với b bị ngược phải không?
+? Trả lời trong nhóm chat
++ 確認しました。逆でした。すぐ直して、差し替えます。 = Em kiểm tra rồi. Ngược thật ạ. Em sửa và thay bản mới ngay.
+- 逆立ちしました。すぐ直して、着替えます。 = Em trồng cây chuối rồi. Em sửa và thay đồ ngay. = 逆立ち là trồng chuối, 着替える là thay đồ
+- （{既読|きどく}だけ付けて、返事しない） = (chỉ xem rồi không trả lời) = Người ta không biết bạn có sửa hay không
+! Tiếp điểm b lúc chưa tác động thì thế nào? = Đang đóng, có điện đi qua = Đang mở, không có điện đi qua = Đang xoay
+t 差し替える さしかえる thay bằng cái mới
+t 既読 きどく đã xem
+@kaisha
+v Trên bàn có máy đo cách điện. Anh Nishikawa hỏi đố.
+nishi: 絶縁抵抗計は、電気が来ている回路で使っていい？ = Máy đo cách điện dùng trên mạch đang có điện được không?
+? Trả lời
++ だめです。必ず電源を切って、機器も外してから測ります。 = Không được ạ. Phải cắt nguồn, tháo cả thiết bị ra rồi mới đo.
+- いいです。電気がないと、針が動きません。 = Được ạ. Không có điện thì kim không nhúc nhích. = Máy này tự phát ra điện áp thử
+- いいです。ただし、目をつぶって測ります。 = Được ạ. Nhưng phải nhắm mắt mà đo. = Nhắm mắt thì điện vẫn còn đó
+nishi: 正解。メガーは自分で高い電圧を出すからね。パソコンをつないだままだと、壊れる。 = Đúng. Vì mê gôm tự phát điện áp cao. Còn cắm máy tính mà đo là hỏng máy.
+t 測る はかる đo
+t 針 はり kim
+@kaisha
+nishi: 階段の照明、上でも下でも消したい。何スイッチ？ = Đèn cầu thang, muốn tắt được cả trên lẫn dưới. Dùng công tắc gì?
+! Dùng công tắc gì? = 三路スイッチ = 非常停止ボタン = タイムスイッチ
+nishi: そう。じゃあ、三か所で消したい時は？ = Đúng. Vậy muốn tắt từ ba chỗ?
+! Ba chỗ thì cần thêm gì? = Một công tắc 四路 ở giữa = Ba bóng đèn = Một cái điều khiển tivi
+v 三路 là công tắc ba cực, 四路 là bốn cực. Hai đầu dùng 三路, chỗ ở giữa dùng 四路.
+t 照明 しょうめい đèn chiếu sáng
+@kaisha
+yamamoto: 電気代を下げたいというお客様です。月のデータを見て、気づいたことを。 = Khách muốn giảm tiền điện. Xem số liệu tháng rồi nói điều cậu nhận ra.
+v Ban ngày 180 kW. Nhưng hai giờ sáng, lúc không có ai, vẫn 60 kW.
+? Nêu điều bất thường
++ 夜中、誰もいないのに、昼の三分の一も使っています。 = Giữa đêm không có ai mà vẫn dùng bằng một phần ba ban ngày ạ.
+- 夜中、誰かが隠れて、電気を食べています。 = Giữa đêm có ai đó trốn và ăn điện ạ. = 食べる là ăn
+- 特にありません。電気は高いものです。 = Không có gì ạ. Điện thì vốn đắt. = Con số đang nói mà bạn không nghe
+yamamoto: 待機電力と、つけっぱなしの換気扇ですね。ここから提案を作りましょう。 = Là điện chờ và quạt thông gió để bật suốt. Mình làm đề xuất từ chỗ này.
+t 待機電力 たいきでんりょく điện tiêu thụ khi chờ
+t 提案 ていあん đề xuất
+t つけっぱなし つけっぱなし bật rồi để nguyên
+@kaisha
+kuroki: おい、端子のねじ、どげんやって確かめる？ = Này, ốc đầu nối thì kiểm tra thế nào?
+? Trả lời
++ トルクドライバーで決められた力で締めて、印を付けます。 = Siết bằng tua vít lực đúng mức quy định rồi đánh dấu ạ.
+- 指で触って、気持ちよければ大丈夫です。 = Sờ bằng tay, thấy dễ chịu là được ạ. = Cảm giác không đo được lực siết
+- 力いっぱい、ねじが折れるまで締めます。 = Siết hết sức tới khi gãy ốc ạ. = Siết quá cũng hỏng
+kuroki: よか。緩くてもだめ、締めすぎてもだめ。人付き合いと同じたい。 = Tốt. Lỏng cũng không được, siết quá cũng không được. Y như chuyện kết giao. ~cuoi
+t 印を付ける しるしをつける đánh dấu
+t 締める しめる siết
+@kaisha
+kieu mail
+v Khách hỏi qua email: "Aptomat hay nhảy vì sao?" Bạn soạn câu trả lời.
+? Chọn câu giải thích dễ hiểu và đúng
++ 原因は主に三つです。使いすぎ、ショート、漏電です。 = Có ba nguyên nhân chính: dùng quá tải, chập mạch, rò điện.
+- 原因は主に三つです。{月|げつ}、{火|か}、{水|すい}です。 = Có ba nguyên nhân chính: thứ hai, thứ ba, thứ tư. = Đó là tên ngày trong tuần
+- 原因は不明です。気にしないでください。 = Nguyên nhân không rõ. Xin đừng để ý. = Aptomat nhảy là lời cảnh báo, không được bỏ qua
+! 漏電 là gì? = Rò điện = Chập mạch = Quá tải
+t 短絡 たんらく chập mạch
+t 過負荷 かふか quá tải
+@kaisha
+v Kho gọi: có ba cuộn dây giống nhau, chỉ khác chữ in trên vỏ. Anh Nishikawa đọc cho bạn nghe.
+nishi: VVF 2.0の3心。二十アンペアの回路に使うから、1.6じゃなくて2.0ね。 = VVF 2.0, ba lõi. Dùng cho mạch 20 ampe nên lấy loại 2.0 chứ không phải 1.6.
+! Phải lấy cuộn nào? = 2.0 mm, 3 lõi = 1.6 mm, 3 lõi = 2.0 mm, 2 lõi
+? Nhắc lại cho chắc
++ VVFの2.0、3心を一巻きですね。 = VVF 2.0, ba lõi, một cuộn đúng không ạ.
+- VVFの2.0、三人前ですね。 = VVF 2.0, ba suất ăn đúng không ạ. = 人前 đếm suất ăn
+- 二時に、三人で巻き寿司ですね。 = Hai giờ, ba người ăn sushi cuộn đúng không ạ. = 巻き寿司 là sushi cuộn
+t 心線 しんせん lõi dây
+@kaisha
+kieu giay
+v Trên bàn có tờ giấy nhắn: 星野さんへ。14時に旅館から電話あり。折り返し希望。西川
+! Tờ giấy nhắn điều gì? = Nhà trọ gọi lúc 14 giờ, muốn chị Hoshino gọi lại = Chị Hoshino phải tới nhà trọ lúc 14 giờ = Nhà trọ hủy hợp đồng
+? Chị Hoshino về, bạn nói gì?
++ 旅館から電話がありました。折り返しをお願いします。 = Nhà trọ có gọi ạ. Nhờ chị gọi lại.
+- 旅館から電話が逃げました。折り紙をお願いします。 = Điện thoại chạy trốn khỏi nhà trọ ạ. Nhờ chị gấp giấy. = 折り紙 là gấp giấy
+- 何かありましたが、忘れました。 = Có gì đó nhưng em quên rồi ạ. = Tờ giấy ngay trên bàn mà
+t 折り返し おりかえし gọi lại, hồi đáp
+@kaisha
+hoshino: ねえ、照度計の数字、読んで。事務机の上。 = Này, đọc giúp số trên máy đo độ sáng. Trên mặt bàn làm việc ấy.
+v Kim chỉ 320 lux. Chị Hoshino muốn bàn làm việc sáng cỡ 750 lux.
+? Báo và đề nghị
++ 三百二十ルクスです。かなり暗いので、器具を増やしましょう。 = 320 lux ạ. Khá tối nên mình thêm đèn đi ạ.
+- 三百二十ルクスです。明るすぎるので、帰りましょう。 = 320 lux ạ. Sáng quá nên mình về đi ạ. = Còn chưa tới một nửa mức cần
+- 三百二十円です。安いので、買いましょう。 = 320 yên ạ. Rẻ nên mình mua đi ạ. = Lux đâu phải tiền
+t 照度 しょうど độ rọi, độ sáng
+t 増やす ふやす tăng thêm
+@kaisha
+yamamoto: 現場の写真です。危ない所を一つ、見つけてください。 = Ảnh công trường đây. Tìm giúp tôi một chỗ nguy hiểm.
+v Trong ảnh: dây kéo dài vắt ngang lối đi, bên cạnh vũng nước.
+? Nói nguy hiểm và cách xử lý
++ つまずく危険と感電の危険があります。線を上に通しましょう。 = Có nguy cơ vấp ngã và điện giật ạ. Mình cho dây đi trên cao đi ạ.
+- きれいな写真ですね。壁に飾りましょう。 = Ảnh đẹp ạ. Mình treo lên tường đi. = Đây là bài kiểm tra an toàn
+- 水がもったいないです。飲みましょう。 = Phí nước ạ. Mình uống đi. = Vũng nước ở công trường đó
+yamamoto: よく見ています。写真は、撮る人より、見る人の力です。 = Cậu nhìn kỹ đấy. Ảnh thì sức của người xem quan trọng hơn người chụp.
+t つまずく つまずく vấp
 @kaisha
 nishi: 有休、取ったことある？遠慮しないで申請しなよ。 = Em nghỉ phép có lương lần nào chưa? Đừng ngại, cứ xin đi.
 ? Xin nghỉ phép

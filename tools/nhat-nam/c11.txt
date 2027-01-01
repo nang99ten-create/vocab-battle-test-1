@@ -1,9 +1,9 @@
 @c11_1 71 Tháng 2: Lá thư từ công ty | yen 500 quen 30 tim tanaka
-> 郵便、来てたよ！日向商事から！早く開けて！ = Có thư tới đó! Từ công ty Hinata! Mở mau lên!
+> 郵便、来てたよ！ひなた電設から！早く開けて！ = Có thư tới đó! Từ Hinata Densetsu! Mở mau lên!
 # toi tro Về nhà trọ mở lá thư của công ty
 g saiyo
 ! Lá thư báo gì? = Được nhận vào làm = Bị từ chối = Phải phỏng vấn lại
-v Bạn đọc lại ba lần cho chắc. 採用. Được nhận rồi!
+v Bạn đọc lại ba lần cho chắc. 採用. Từ nay bạn là kỹ sư điện chính thức!
 t 採用 さいよう tuyển dụng, nhận vào làm
 # noi tanaka Khoe với bà Tanaka
 まあ！まあまあ！今夜はお赤飯ね！ = Ôi! Ôi trời ơi! Tối nay phải nấu xôi đậu đỏ! ~cuoi
@@ -17,17 +17,17 @@ t 赤飯 せきはん xôi đậu đỏ
 t 緊急 きんきゅう khẩn cấp
 t 孫 まご cháu (của ông bà)
 
-@c11_2 72 Ngày đi làm đầu tiên | yen 2000 quen 35 tim nishi
-> 今日から研修だね！名刺の渡し方、覚えてる？両手だよ、両手！ = Hôm nay bắt đầu thực tập rồi! Nhớ cách đưa danh thiếp chưa? Hai tay đó, hai tay!
+@c11_2 72 Kỹ sư chính thức, ngày đầu tiên | yen 2000 quen 35 tim nishi
+> 今日から正社員の研修だね！初めての名刺、渡し方は両手だよ、両手！ = Hôm nay bắt đầu tập sự nhân viên chính thức rồi! Danh thiếp đầu tiên thì đưa hai tay đó, hai tay!
 # noi nishi Tới công ty gặp anh Nishikawa
-おはようございます！今日からよろしく。まず、契約書にサインね。 = Chào buổi sáng! Từ hôm nay giúp đỡ nhau nhé. Trước hết ký hợp đồng.
+おはよう！今日からは正式に仲間だ。まず、契約書をよく読んで、サインね。 = Chào buổi sáng! Từ hôm nay em chính thức là đồng đội. Trước hết đọc kỹ hợp đồng rồi ký nhé. ~cuoi
 g koyou
 ! Thử việc trong bao lâu? = Ba tháng = Một năm = Không có thử việc
 ? Chào cả phòng
 + 本日からお世話になります、%tです。ご指導のほど、よろしくお願いいたします。 = Từ hôm nay xin nhờ mọi người, tôi là %v. Mong được mọi người chỉ bảo ạ.
 - 本日からお世話します、%tです。皆さん、頑張ってください。 = Từ hôm nay tôi sẽ chăm sóc mọi người, tôi là %v. Mọi người cố lên. = Người mới mà nói như sếp
 - 本日でお世話になりました、%tです。さようなら。 = Tới hôm nay cảm ơn mọi người, tôi là %v. Tạm biệt. = Đây là lời chào nghỉ việc
-次は名刺交換。相手より少し低く出すのがコツ。 = Tiếp theo là trao danh thiếp. Bí quyết là đưa thấp hơn đối phương một chút.
+これが君の名刺。「技術部」って書いてあるだろ？次は名刺交換。相手より少し低く出すのがコツ。 = Danh thiếp của em đây. Có ghi "phòng kỹ thuật" đúng không? Tiếp theo là trao danh thiếp. Bí quyết là đưa thấp hơn đối phương một chút.
 ? Nhận danh thiếp của khách, nói gì?
 + 頂戴いたします。 = Tôi xin nhận ạ.
 - もらってあげます。 = Tôi nhận giùm cho. = Nghe như ban ơn

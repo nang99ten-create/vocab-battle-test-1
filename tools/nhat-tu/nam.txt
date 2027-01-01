@@ -109,6 +109,194 @@ CUM
 助かったばい|đỡ quá, cảm ơn (tiếng Kyushu)|助かる
 人ばい|là người... đấy (tiếng Kyushu)
 休肝日|ngày cho gan nghỉ, không uống rượu
+黒木たい|là Kuroki đấy (giọng Hakata)
+一番たい|là nhất đấy (giọng Hakata)
+落ちるったい|là ngã đấy (giọng Hakata)|落ちる
+上出来たい|thế là khá đấy (giọng Hakata)
+一組たい|là một bộ đấy (giọng Hakata)
+六度たい|sáu độ đấy (giọng Hakata)
+入院たい|nằm viện đấy (giọng Hakata)
+立つたい|có ích đấy (giọng Hakata)
+ペンチたい|là cái kìm đấy (giọng Hakata)
+そうたい|đúng đấy (giọng Hakata)
+ならんためたい|là để khỏi... đấy (giọng Hakata)
+不合格たい|là trượt đấy (giọng Hakata)
+お前たい|là cậu đấy (giọng Hakata)
+おかげたい|là nhờ... đấy (giọng Hakata)
+基本たい|là cơ bản đấy (giọng Hakata)
+もんたい|là thứ... đấy (giọng Hakata)
+追うことたい|là lần theo đấy (giọng Hakata)|追う
+嘘たい|là nói dối đấy (giọng Hakata)
+同じたい|y như vậy đấy (giọng Hakata)
+やられるばい|bị hạ gục đấy (giọng Hakata)|やられる
+助けられたばい|được cứu rồi đấy (giọng Hakata)|助ける
+言葉ばい|là câu nói đấy (giọng Hakata)
+食うばい|ăn đấy (giọng Hakata)|食う
+特訓ばい|đặc huấn đấy (giọng Hakata)
+怒らんばい|không mắng đâu (giọng Hakata)|怒る
+覚えたばい|nhớ rồi đấy (giọng Hakata)|覚える
+生まれやけん|vì sinh ra ở... (giọng Hakata)|生まれる
+だけん|vì thế (giọng Hakata)
+終わるけん|vì sắp xong mà (giọng Hakata)|終わる
+生きるけん|vì sẽ sống (giọng Hakata)|生きる
+掛け合えるけんね|vì gọi nhau được mà (giọng Hakata)|掛け合う
+どげな|thế nào, loại nào (giọng Hakata)
+こげな|như thế này (giọng Hakata)
+どげんする|làm sao (giọng Hakata)
+どげんやって|làm cách nào (giọng Hakata)
+危険があるとや|có nguy hiểm gì hả (giọng Hakata)
+どうやったとや|sao rồi hả (giọng Hakata)
+うまかとや|ngon hơn hả (giọng Hakata)
+選べるとよ|chọn được đấy (giọng Hakata)|選べる
+よかとか|được hả (giọng Hakata)
+よかと思うか|thấy được chưa (giọng Hakata)
+よかよか|được, được (giọng Hakata)
+よかよ|được đấy (giọng Hakata)
+よかぞ|được đấy (giọng Hakata)
+よか！|tốt, được! (giọng Hakata)
+よか。|tốt, được (giọng Hakata)
+電気はなか。|không có điện (giọng Hakata)
+線はなか。|không có dây nào như vậy (giọng Hakata)
+ためやなか|không phải vì... (giọng Hakata)
+もんやなか|không phải thứ để... (giọng Hakata)
+ちっさか|bé, nhỏ (giọng Hakata)
+ずっと怖か|đáng sợ hơn nhiều (giọng Hakata)
+頭が痛か|đau đầu (giọng Hakata)
+っち言う|nói là (giọng Hakata)
+分かっとる|biết rồi, hiểu rồi|分かる
+知っとる|biết|知る
+来とる|đang có, đang tới|来る
+生きとる|còn sống|生きる
+生きとるんじゃ|còn sống đấy (giọng người già)|生きる
+死んどる|đã chết|死ぬ
+寝とる|đang ngủ|寝る
+黙っとる|im lặng|黙る
+持っとく|giữ sẵn|持つ
+待っとけ|đợi đi|待つ
+聞いとく|ngồi nghe|聞く
+出とる|đang phát ra|出る
+緩んどる|đang bị lỏng|緩む
+なっとる|đang thành|なる
+つながっとる|đang nối với|つながる
+暮らしとる|đang sống|暮らす
+覚えとけ|nhớ lấy|覚える
+見とけ|nhìn cho kỹ|見る
+覚えといて|nhớ nhé|覚える
+鳴らん|không kêu|鳴る
+切らんかった|đã không ngắt|切る
+触らんかった|đã không chạm|触る
+電話せんかった|đã không gọi điện
+話さんか|nói chuyện không|話す
+忘れんなら|nếu không quên|忘れる
+行けんな|không đi được rồi|行ける
+行かんといかん|phải đi thôi|行く
+知らんと|mà không biết|知る
+若いもん|lính trẻ, người trẻ
+かっこいいやん|ngầu ghê (giọng Fukuoka)
+かっこいいやん」げな|..., nó viết vậy đấy (giọng Hakata)
+看護師ばしよる|đang làm y tá (giọng Hakata)
+奢っちゃる|bao cho, khao cho (giọng Hakata)
+淹れちゃる|pha cho (giọng Hakata)
+鍵ばかけて|khóa lại (giọng Hakata)
+札ば掛ける|treo thẻ (giọng Hakata)
+ねじば締める|siết ốc (giọng Hakata)
+ひもば付けろ|buộc dây vào (giọng Hakata)
+電源ば切った|đã ngắt nguồn điện (giọng Hakata)
+電源ば切らんかった|đã không ngắt nguồn điện (giọng Hakata)
+手ば挙げろ|giơ tay lên (giọng Hakata)
+時計ば|đồng hồ (giọng Hakata)
+硬さば|độ cứng (giọng Hakata)
+コーヒーば|cà phê (giọng Hakata)
+父ちゃん|bố
+見てみい|xem thử này
+でっせ|là... đây (giọng Osaka)
+まいどあり|cảm ơn quý khách (giọng Osaka)
+まいど|xin chào, cảm ơn (dân buôn Osaka)
+いるんや|cần gì (giọng Osaka)
+ばっちりや|chuẩn luôn (giọng Osaka)
+アースや|là dây tiếp địa (giọng Osaka)
+あかんで|không được đâu (giọng Osaka)
+ええこと|điều hay (giọng Osaka)
+嘘つかへん|không nói dối (giọng Osaka)
+いろいろあるで|có nhiều loại lắm (giọng Osaka)
+電気屋や|là dân điện (giọng Osaka)
+くつろぎ、や|là nghỉ ngơi (giọng Osaka)
+一輪車のことや|là xe một bánh đấy (giọng Osaka)
+動物だらけやで|toàn con vật thôi (giọng Osaka)
+作業台や|là giá kê làm việc (giọng Osaka)
+ええか|được không (giọng Osaka)
+ええと思う|thấy tốt|思う
+出るんやけど|sắp ra... mà (giọng Osaka)|出る
+向けるんやな|quay về phía... nhỉ (giọng Osaka)|向ける
+「ありがとう」やで|là "cảm ơn" đấy (giọng Osaka)
+ええ発音や|phát âm chuẩn đấy (giọng Osaka)
+大阪の子やな|là dân Osaka rồi nhỉ (giọng Osaka)
+言うんや|nói là (giọng Osaka)|言う
+ってことや|nghĩa là vậy (giọng Osaka)
+しゃあないなあ|chịu thua luôn, đành vậy (giọng Osaka)
+おまけや|tặng kèm đấy (giọng Osaka)
+長いやろ|dài hơn đúng không (giọng Osaka)
+接地側や|là phía nối đất (giọng Osaka)
+終わりやと|là hết rồi (giọng Osaka)
+うちだけや|chỉ có tiệm này thôi (giọng Osaka)
+歴史や|là lịch sử đấy (giọng Osaka)
+歴史の中や|ở trong lịch sử rồi (giọng Osaka)
+五円や|năm yên đây (giọng Osaka)
+書こかな|hay viết nhỉ (giọng Osaka)
+「バチン」|tách! (tiếng aptomat nhảy)
+ザザッ|rè rè (tiếng nhiễu)
+ザッ|rè (tiếng nhiễu)
+カラカラ|lạch cạch
+キーキー|kin kít
+ゴロゴロ|ầm ì, rột rột
+ベアリング|vòng bi
+サーマル|rơ le nhiệt
+ハウリング|tiếng hú do micro gần loa
+インバーター|biến tần
+モバイルバッテリー|pin sạc dự phòng
+ヒヤリハット|chuyện suýt thành tai nạn
+「ヒヤリ」|lạnh người, giật mình
+「ハッ」|giật mình
+非常用発電機|máy phát điện dự phòng
+人工呼吸器|máy thở
+議事録係|người ghi biên bản
+議事録|biên bản họp
+漏電遮断器|aptomat chống rò
+変圧器|máy biến áp
+検電器|bút thử điện
+検電|thử điện
+製氷機|máy làm đá
+圧着端子|đầu cốt ép
+端子|đầu nối, cực nối
+単線結線図|sơ đồ một sợi
+電気工事士|thợ điện có bằng
+送配電|truyền tải và phân phối điện
+短絡接地|nối đất ngắn mạch
+高圧開閉器|cầu dao cao thế
+自己保持|mạch tự giữ
+天板|mặt trên cùng của thang
+指差し|chỉ tay
+復電|đóng điện trở lại
+更衣室|phòng thay đồ
+掃除ロボット|robot hút bụi
+あんパン|bánh mì nhân đậu đỏ
+食わせすぎ|cho ăn quá nhiều|食う
+使いすぎ|dùng quá nhiều|使う
+ゆけむり|Yukemuri (tên nhà trọ)
+ひなた電設|Hinata Densetsu (tên công ty)
+町じゅう|khắp phố
+命令どおり|đúng theo lệnh
+拭けばいいんだね|lau là được nhỉ|拭く
+きゃっ|á!
+リスケ|dời lịch (nói tắt)
+おらん方|phía không có người
+汚れた|bị bẩn|汚れる
+（笑）|(cười)
+聞こえてるよー|nghe rõ mà|聞こえる
+猫あり|có mèo
+負かせてください|cho em đánh bại ạ (cố tình sai)|負かす
+予定どおり|đúng kế hoạch
+指も出せ|giơ cả ngón tay ra
 THEM
 ホームラン|cú đánh bóng ra ngoài sân, home run
 それだけ|chỉ vậy thôi
@@ -1161,3 +1349,245 @@ THEM
 駆け込み|かけこみ|chạy vội vào
 左側|ひだりがわ|phía bên trái
 五十円|ごじゅうえん|năm mươi yên
+配電|phân phối điện
+博多|Hakata (ở Fukuoka)
+選べる|chọn được
+バリカタ|mì rất cứng
+替え玉|phần mì thêm
+福岡|Fukuoka
+アジェンダ|chương trình họp
+チャット|nhóm chat, trò chuyện
+黒木|Kuroki (họ)
+接地|nối đất
+電器|đồ điện
+帳面|cuốn sổ
+水揚げ|cá lên bờ
+途切れる|bị đứt đoạn
+寿司|sushi
+かく|toát ra, làm
+キーホルダー|móc khóa
+水野|Mizuno (họ)
+恐竜|khủng long
+二年間|hai năm
+電設|thi công điện
+正社員|nhân viên chính thức
+工期|thời gian thi công
+ハイフォン|Hải Phòng
+配線|đi dây
+制御|điều khiển
+新入り|lính mới
+脚立|thang chữ A
+掛け合う|gọi nhau
+ヘルメット|mũ bảo hộ
+ま|thôi, mà
+初日|ngày đầu
+上出来|làm tốt
+松尾|Matsuo (họ)
+電材|vật tư điện
+二巻き|hai cuộn
+一巻き|một cuộn
+圧着|ép chặt
+一箱|một hộp, một thùng
+両|toa (đếm toa tàu)
+復唱|nhắc lại để xác nhận
+アース|dây tiếp địa
+ブレーカー|aptomat
+一組|một bộ
+入れ直す|bật lại, cho vào lại
+漏電|rò điện
+四日前|bốn ngày trước
+冷凍庫|tủ đông
+愛す|yêu
+順に|lần lượt
+図面|bản vẽ
+アンペア|ampe
+見積もり|báo giá
+見積もる|ước tính, báo giá
+キュービクル|trạm điện trọn bộ
+感電|bị điện giật
+立ち入る|bước vào
+電圧|điện áp
+お祈り|cầu nguyện
+ウーン|ù ù
+唸る|kêu ù ù
+リセット|nút đặt lại, reset
+ヒューズ|cầu chì
+緩み|sự lỏng ra
+による|do, bởi
+により|do, bởi
+発熱|sinh nhiệt
+溶断|chảy đứt
+件名|tiêu đề
+川南|Kawaminami (tên khu)
+なし|không có
+お疲れ様|vất vả rồi
+添付|đính kèm
+接点|tiếp điểm
+保持|giữ
+フェイルセーフ|hỏng về phía an toàn
+考え方|cách nghĩ
+さぼる|trốn việc
+めがね|kính mắt
+なに|gì
+木の下|dưới gốc cây
+持ち帰る|mang về
+試運転|chạy thử
+病室|phòng bệnh
+ろうそく|nến
+十四時|14 giờ
+常用|dùng thường xuyên
+七色|bảy màu
+片づける|dọn
+士|người có chứng chỉ
+四十分|bốn mươi phút
+40分|40 phút
+過去問|đề thi cũ
+見てくれ|xem giúp này
+入れ替える|đổi chỗ
+配管|đi ống
+小声|giọng nói khẽ
+大声|giọng to
+コンデンサー|tụ điện
+減速|giảm tốc
+過熱|quá nhiệt
+世界一|nhất thế giới
+全館|toàn bộ tòa nhà
+高圧|cao thế
+開閉|đóng mở
+多分|có lẽ
+短絡|chập mạch, ngắn mạch
+取り付け|gắn, lắp đặt
+一件|một vụ
+工具|dụng cụ
+左巻き|cuộn ngược chiều kim đồng hồ
+巻き|cuộn, vòng quấn
+どうにも|chẳng sao, không cách nào
+十年後|mười năm sau
+八分|tám phút
+リモコン|điều khiển từ xa
+点滅|nhấp nháy
+お代|tiền phải trả
+引き継ぎ|bàn giao
+引き継ぐ|bàn giao, tiếp nhận
+チカチカ|chớp chớp
+真っ最中|đúng giữa lúc
+か所|chỗ (đếm nơi)
+免状|bằng, giấy chứng nhận
+防水|chống nước
+ばれる|bị lộ
+三分の|một phần ba (của)
+オーム|ôm (đơn vị điện trở)
+右下|góc dưới bên phải
+リーダー|tổ trưởng, người dẫn đầu
+体調|tình trạng sức khỏe
+高所|chỗ cao
+資材|vật tư
+うちの人|chồng tôi
+出荷|xuất hàng
+だり|lúc thì... lúc thì
+入力|ngõ vào, nhập
+センサー|cảm biến
+絶縁|cách điện
+門灯|đèn cổng
+前日|hôm trước
+〇・一|0,1
+メガ|mê ga (một triệu)
+点灯|bật đèn
+そら|thì, vậy thì
+うま|ngựa
+朝礼|họp đầu giờ
+負かす|đánh bại
+ドライヤー|máy sấy tóc
+プラグ|phích cắm
+拭ける|lau được
+ロボット|robot
+買い替える|mua thay mới
+水没|rơi xuống nước
+寝室|phòng ngủ
+昼光色|ánh sáng trắng ban ngày
+くつろぐ|thư giãn
+くつろぎ|sự thư giãn
+ねこ|con mèo; xe một bánh (từ của thợ)
+一輪車|xe một bánh
+とら|con hổ; dây quây vàng đen (từ của thợ)
+仮設|dựng tạm
+あご|cằm
+ファッション|thời trang
+警報|cảnh báo
+何度|mấy độ, mấy lần
+出ろ|ra đi
+マグロ|cá ngừ
+電荷|điện tích
+電位差|hiệu điện thế
+ビリビリ|tê tê (điện giật)
+街灯|đèn đường
+直せる|sửa được
+はしご|cái thang
+設|chữ "thiết" trong thiết kế
+電|chữ "điện"
+上様|quý khách (ghi trên biên lai)
+イベント|sự kiện
+排気|khí thải
+関わる|liên quan tới
+怖がる|sợ
+ふさぐ|bịt, che
+露天風呂|hồ tắm ngoài trời
+ピリッ|tê nhẹ
+近づける|đưa lại gần
+耳元|bên tai
+り|"ri", viết tắt của 了解
+一文字|một chữ
+省エネ|tiết kiệm năng lượng
+長持ち|bền, dùng lâu
+三相|ba pha
+シーケンス|trình tự điều khiển
+差し替える|thay bằng cái mới
+既読|đã xem
+機器|thiết bị
+つぶる|nhắm (mắt)
+メガー|máy đo cách điện
+待機|chờ
+トルクドライバー|tua vít chỉnh lực
+気持ちよい|dễ chịu
+力いっぱい|hết sức
+人付き合い|giao tiếp với người khác
+ショート|chập mạch
+三人前|ba suất ăn
+折り返し|gọi lại, hồi đáp
+照度|độ rọi
+ルクス|lux (đơn vị độ sáng)
+つまずく|vấp
+星野|Hoshino (họ)
+月次|hằng tháng
+恵美|Emi (tên người)
+夜分|đêm khuya
+小川|Ogawa (họ)
+魔法|phép thuật
+指数|chỉ số
+打ち合わせ|buổi bàn việc
+同行|đi cùng
+遠ざける|cho tránh xa
+コンベヤー|băng chuyền
+工程|tiến độ, công đoạn
+年次|hằng năm
+特訓|luyện cấp tốc
+年末年始|cuối năm và đầu năm
+ライン|dây chuyền
+竣工|hoàn thành công trình
+健闘|chiến đấu tốt
+電卓|máy tính bỏ túi
+社員|nhân viên
+予知|biết trước
+南町|Minamimachi (tên khu)
+受電|nhận điện
+異音|tiếng lạ
+異臭|mùi lạ
+欠相|mất một pha
+締め|siết
+庭園|khu vườn
+号機|máy số
+遮断|ngắt
+復|trở lại
+やられる|bị hạ gục
+思|nghĩ
+思う|nghĩ
