@@ -51,7 +51,7 @@ Người dùng nói: đổi bản đồ sau mỗi 5 màn, bắn phê hơn, nhi�
 - `ban-sung-canh.js` (`BSCanh`): sáu cảnh trong `CANH`. `doiCanh(i)` đổi trời, đèn, sương, phản chiếu, vật cản; giữ hai cảnh gần nhất, cảnh cũ thì `bo()`. `canhCua(dot)` cho biết màn nào ở cảnh nào. Cảnh mới dựng lúc đang mở bảng trước màn. Cảnh sáng (sa mạc, băng) có `loa` để giảm loé lúc bắn.
 - `ban-sung-sung.js` (`BSSung`): hình 8 khẩu. Tên các phần cử động (`bang`, `khoa`, `o`, `nong`, `bom`, `bua`) phải giữ. Chất `thep` và `mo` là phần được sơn. Tay là `vai` và `vai2`, ẩn tay thì ẩn cả hai.
 - `ban-sung-hieu.js` (`BSHieu`): chớp nòng, vệt đạn, tia lửa, sóng nổ, chuỗi hạ quái. Kiểu từng khẩu ở `KIEU`.
-- `ban-sung-tro.js` (`BSTro`): năm trò, chen sau màn 2 và màn 4 của mỗi cảnh. Lúc chơi trò thì `G.tro` khác null, `G.nghiDot = 2`. Mục tiêu là thực thể `an: 1, tro: 1`. Chơi chung thì máy nào chơi trò của máy đó, chủ phòng vào màn thì `huy()`. Thử máy: `window.__bskhongtro = 1` để bỏ qua.
+- `ban-sung-tro.js` (`BSTro`): năm trò, chen sau màn 2 và màn 4 của mỗi cảnh. Lúc chơi trò thì `G.tro` khác null, `G.nghiDot = 2`. Mục tiêu là thực thể `an: 1, tro: 1`. Chơi chung thì cả phòng chơi cùng một trò (xem phần cuối), vào màn thì `huy()`. Thử máy: `window.__bskhongtro = 1` để bỏ qua.
 - Độ khó đo bằng máy tự chơi 20 phút: chơi rất kém tới màn 13, chơi kém tới màn 16 đến 20, chơi giỏi tới màn 19 trở lên. Máu quái nhân 1,15 mỗi màn từ màn 6, sát thương nhân 1,095. Máu trùm `20000 * 2,05^(lần - 1)`. Năm màn đầu vẫn giữ nhẹ.
 
 # Tuyệt kỹ dao (30/12/2026, theo yêu cầu của người dùng: đòn chuột phải phải ngầu hơn)
@@ -61,3 +61,11 @@ Người dùng nói: đổi bản đồ sau mỗi 5 màn, bắn phê hơn, nhi�
 - Lúc lao tới thì `G.batTu` bật một chút. Trong trò xen kẽ và khi nhắm tấm bảng thì không lao.
 - Chơi chung: `ev('dk', ...)` gửi chiêu, máy bạn dựng lại phần nhìn ở `banRa`.
 - Kho vũ khí có nút "Thử tuyệt kỹ" (`thuKho`, `buocKho`), chỉ chạy phần tay và vệt.
+
+# Chơi chung một trò xen kẽ (1/1/2027, theo yêu cầu của người dùng)
+Người dùng nói: hai người phải chơi cùng một mini game, không được mỗi người một trò. Bản cũ để mỗi máy tự bốc trò và tự ra đề.
+- Xong màn thì chủ phòng bốc trò (`TROC.chonTro`) và gửi kèm tin `xong` (`hen`). Hai bên chọn nâng cấp xong thì gặp nhau ở bảng giới thiệu, đủ người bấm "Chơi cùng nhau" thì đếm ngược cùng lúc. Chỉ khi cả phòng xin bỏ qua mới bỏ. Chờ quá 40 giây thì vào luôn, ai còn dở bảng nâng cấp được chọn hộ (`chonHo`).
+- Máy chủ phòng cầm luật (`S.luat`): ra đề, tính trúng, đồng hồ, điểm chung. Khách bắn trúng thì báo `trt` (vòng, ô). Chủ phòng gửi cả tình trạng trò trong `o.tr` (`chup`), khách dựng lại bằng `nhan`. Không gửi từng thay đổi lẻ, nên rớt tin, vào trễ, mất mạng đều tự khớp lại.
+- Đĩa bay và cửa tính vị trí thẳng từ đồng hồ của vòng `S.g`, có bù độ trễ mạng (`P.tre`). Đừng cộng dồn từng khung, máy chậm sẽ lệch.
+- Mốc sao khi chơi chung ở `can9`, giờ ở `T9`. Quà mỗi người một phần.
+- Bài thử hai máy chạy bằng Node, không cần trình duyệt: `tools/ban-sung/thu/` (xem `DOC.md` trong đó).
