@@ -5,3 +5,4 @@ Trong thư mục này: `npm i --no-save gl jsdom @napi-rs/canvas`, `mkdir -p ra`
 - `node canh.cjs <bo|motbo|ep|vaogiua|roigiua|chuve|roicho|ba|menu>`: các tình huống khó.
 - `node mot.cjs <trò>`: chơi một mình.
 - `node tien.cjs`, `node nc.cjs`, `node cu.cjs` (tập tin lưu cũ), `BAC=3 node doi.cjs <thuong|lech|chu> <giây> <màn>`, `node hinh.cjs rong,dao:vuot [ban]`, `node choi.cjs <kem|vua|gioi> <phút> [súng]`.
+- Quái và trùm: `node don9.cjs <màn> <tên,...>` (từng con ra đòn, trúng, chết), `node ne.cjs <trùm> <lần> [gian]` (từng chiêu né được không), `node doitrum.cjs <thuong|lech|chu> <giây> <trùm,...>` (hai máy khớp bẫy), `node nang.cjs <trum|quai> <tên...>` và `node dem.cjs` (lệnh vẽ, số mặt), `CANH=3 CACH=9 node quai.cjs <tên,...|trum:tên,...> [chiêu] [ms]` (chụp hình), `node luoi.cjs <ra> <cột> <tên...>` (ghép lưới).
