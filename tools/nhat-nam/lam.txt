@@ -1,3 +1,48 @@
+@thuexe
+v Trên máy ghi: 一日 50円. Bạn bỏ đồng năm mươi yên vào khe.
+貸し出しボタンを押してください。鍵が{開|あ}きます。 = Xin bấm nút cho thuê. Khóa sẽ mở.
+! 貸し出し nghĩa là gì? = Cho mượn, cho thuê = Trả lại = Bán đứt
+t 貸し出し かしだし cho mượn, cho thuê
+@thuexe
+v Trước khi lên xe, bạn bóp thử phanh và bấm chuông.
+! ブレーキ trên xe đạp là gì? = Cái phanh = Cái chuông = Cái yên
+v Ở Nhật, xe đạp đi bên trái đường. Trên vỉa hè thì nhường người đi bộ.
+t 左側通行 ひだりがわつうこう đi bên trái
+@thuexe
+v Trên tấm bảng ghi: 二人乗り禁止.
+! Tấm bảng cấm điều gì? = Chở hai người trên một xe = Đi hai vòng = Thuê hai ngày
+t 二人乗り ふたりのり chở hai người
+@thuexe
+v Tờ giấy dán ở trạm: 返却はどのポートでもできます.
+! Trả xe ở đâu? = Trạm nào cũng được = Chỉ ở trạm đã thuê = Ở bốt cảnh sát
+t 返却 へんきゃく trả lại (đồ thuê, mượn)
+@densha
+loatau: まもなく、一番線に電車がまいります。黄色い線の内側までお下がりください。 = Tàu sắp vào đường số một. Xin quý khách lùi vào phía trong vạch vàng.
+! Loa nhắc điều gì? = Lùi vào trong vạch vàng = Mua vé ở quầy vàng = Lên toa màu vàng
+t 内側 うちがわ phía trong
+@densha
+loatau: ドアが閉まります。駆け込み乗車はおやめください。 = Cửa sắp đóng. Xin đừng chạy vội lên tàu.
+! 駆け込み乗車 là gì? = Chạy vội lên tàu lúc cửa sắp đóng = Đi tàu không vé = Ăn trên tàu
+t 駆け込み乗車 かけこみじょうしゃ chạy vội lên tàu
+@densha
+v Trong toa, điện thoại của bạn rung lên.
+? Nghĩ xem nên làm gì
++ 電車を降りてから、かけ直そう。 = Xuống tàu rồi gọi lại.
+- 大きい声で、今話そう。 = Nói luôn bây giờ, thật to. = Trên tàu Nhật người ta tránh nói chuyện điện thoại
+- 電話を、窓から投げよう。 = Ném điện thoại qua cửa sổ. = 投げる là ném
+t マナーモード マナーモード chế độ im lặng (điện thoại)
+@densha
+loatau: この電車は、各駅停車です。お出口は、左側です。 = Tàu này dừng ở mọi ga. Cửa ra ở bên trái.
+! Xuống tàu ở phía nào? = Bên trái = Bên phải = Phía sau
+t 各駅停車 かくえきていしゃ tàu dừng mọi ga
+@densha
+v Một người đứng ở cửa hỏi bạn.
+khachtau: すみません、ここは新町駅ですか。 = Xin lỗi, đây là ga Shinmachi ạ?
+? Trả lời: không, ga kế tiếp
++ いいえ、次の駅ですよ。 = Không, ga kế tiếp ạ.
+- いいえ、前の席ですよ。 = Không, ghế phía trước ạ. = 席 là ghế, ga là 駅
+- いいえ、次の月ですよ。 = Không, tháng sau ạ. = 月 là tháng
+t 次 つぎ kế tiếp
 @bus
 v Xe buýt mở cửa sau. Lên xe, bạn rút một tờ phiếu nhỏ ghi số.
 taixe: 発車します。おつかまりください。 = Xe chạy đây. Xin quý khách bám chắc.
