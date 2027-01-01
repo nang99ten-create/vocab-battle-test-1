@@ -48,3 +48,11 @@ Hùng từng làm kỹ sư điện hai năm ở Hải Phòng. Sáng học tiến
 - `nhat-dien.js` (`NhatDien`): năm trò `khoa` (trình tự cắt điện), `mach` (dò lỗi mạch), `do` (đo kiểm), `kyhieu` (ký hiệu và đồ điện), `tai` (tính tải). Mở sau nhiệm vụ ghi trong `MODIEN`.
 - Người mới: Kuroki và Hoshino (trong công ty), Matsuo (quầy vật tư cạnh siêu thị điện máy), Ogawa (kho lạnh gần chợ cá), Mizuno (trạm điện ở bãi xe siêu thị).
 - Nội dung an toàn điện theo quy định của Nhật (cắt điện, khóa và treo thẻ, xả điện tích, thử điện, nối đất ngắn mạch; cách điện tối thiểu 0,1 / 0,2 / 0,4 MΩ). Câu sai phải nói rõ vì sao nguy hiểm, không bao giờ để việc làm ẩu thành câu đúng.
+
+## Cuộc sống: xe, nhà, tiệm, nghề (1/2027)
+
+- `public/nhat-song.js` (`NhatSong`): đường nhiệm vụ thứ ba `S.song`, 23 chặng s1..s23. Hệ thống nào cũng khóa bằng `mo('sN')`, tới chặng mới mở và chỉ hiện đúng một thẻ mẹo. Trạng thái: `S.bung` no đói, `S.bang` bằng lái, `S.nghe` nghề chính, `S.ngh` điểm từng nghề, `S.nha` tro|thue|mua, `S.dodac`, `S.tiem` (cap 0..3), `S.hdon` hóa đơn (khác `S.hd` là biên lai), `S.vay`, `S.xang`. Giá tiền nằm đầu tệp.
+- `public/nhat-sdung.js` (`NhatSDung`): dựng Hello Work, trung tâm bằng lái, bãi xe cũ, quầy chợ sáng, tiệm (4 dáng theo cấp), nhà cũ (cũ, đã mua, đã sửa) và các phòng trong. Biển chữ ở đây dùng bảng `BN` riêng, đừng thêm vào `NhatPho2.BN`.
+- `public/nhat-bep.js` (`NhatBep`): trò thi lý thuyết, rửa bát, cắt thái, nhận món, canh chảo, bán bánh mì, pha cà phê. Câu hỏi ở `tools/nhat-nam/bo1.txt`.
+- Lời: `song1.txt` (chặng), `lam2.txt`, `lam3.txt` (cảnh làm việc, mua bán), `trong3.txt`, `giay3.txt`, `dien4.txt` (k39..k52, mở sau k38).
+- Thêm chữ mới: chạy theo thứ tự `nhat-nam/sinh.cjs`, `nhat-tu/sinh.cjs`, `kiem-loi-nhat.cjs`. Từ thiếu nghĩa thì thêm vào `tools/nhat-tu/nam.txt`, chữ đọc sai thì viết `{漢字|かな}`.

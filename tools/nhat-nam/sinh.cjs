@@ -3,7 +3,7 @@
  *    # noi ai Việc phải làm (noi ai+dan: Linh đi trước dẫn đường) | # mua a,b tiệm ... | # dua ai a,b ... | # toi điểm ... | # viec kaisha ... | # ngu ...
  * giay.txt: giấy tờ. @mã 日本語 = nghĩa | nơi phát.  trái || phải = nghĩa ~dam nho giua.  --- là đường kẻ
  * tin.txt: tin nhắn cho 14 nhiệm vụ cũ. dan.txt: Linh giới thiệu phố lúc dẫn đường. chuyen.txt: chuyện của người mới (@ai độ_thân Tên). lam.txt: xe buýt, ATM, ca làm...
- * dien1..3.txt: 38 nhiệm vụ nghề điện (L.DIEN), chạy song song với truyện. kieu dt|bd|chat|mail|hop|loa|giay|video|thuong: đổi cách giao tiếp (khung lời thoại đổi dáng)
+ * dien1..4.txt: 52 nhiệm vụ nghề điện (L.DIEN), chạy song song với truyện. kieu dt|bd|chat|mail|hop|loa|giay|video|thuong: đổi cách giao tiếp (khung lời thoại đổi dáng)
  * song1.txt: đường nhiệm vụ thứ ba (L.SONG), dẫn người chơi lớn dần: bản đồ, nấu ăn, xe, bằng lái, nghề mới, nhà, tiệm. # dat mã nơi Việc: việc do nhat-song.js xét (- là không có nơi)
  * bo1.txt: câu hỏi thi bằng lái, đồ bếp, món ăn (L.BO9) cho các trò nhỏ
  * ngay.txt: chuyện trong ngày. @mã Tên | giờ-giờ | ai X hoặc nguoi KIỂU x z [buon] | troi mua | mua9 ha,thu | tu mã_nhiệm_vụ | yen.. quen.. cho..
