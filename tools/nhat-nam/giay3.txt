@@ -1,0 +1,72 @@
+@denkidai 電気料金請求書 = Hóa đơn tiền điện | ひなた電力
+四月分 || 3,200円 = Phần tháng 4, 3.200 yên ~dam
+---
+使用量 || 98 kWh = Lượng điện đã dùng
+基本料金 || 860円 = Phí cơ bản
+支払期限 || 5月20日 = Hạn thanh toán: 20 tháng 5 ~dam
+---
+期限を過ぎると、送電を止めることがあります。 = Quá hạn thì có thể bị ngừng cấp điện.
+コンビニ、銀行、郵便局で払えます。 = Trả được ở cửa hàng tiện lợi, ngân hàng, bưu điện. ~nho
+@madori 間取り図と初期費用 = Sơ đồ phòng và chi phí ban đầu | 南不動産
+マンションひなた三〇三号室 || 1LDK 38平米 = Chung cư Hinata, phòng 303. Một phòng ngủ, 38 mét vuông ~dam
+洋室 || 6畳 = Phòng ngủ kiểu Tây, 6 chiếu
+居間と台所 || 10畳 = Phòng khách liền bếp, 10 chiếu
+---
+家賃 || 7,000円 = Tiền nhà mỗi tháng
+敷金 || 7,000円 = Tiền cọc, trừ tiền sửa chữa rồi trả lại khi dọn đi
+礼金 || 7,000円 = Tiền lễ cho chủ nhà, không trả lại
+仲介手数料 || 3,500円 = Phí môi giới
+合計 || 24,500円 = Tổng cộng ~dam
+---
+楽器、ペット不可。 = Không được chơi nhạc cụ, nuôi thú. ~nho
+@tenkyo 転居届 = Đơn báo chuyển chỗ ở | ひなた市役所
+氏名 || グエン・フン = Họ tên: Nguyễn Hùng
+新しい住所 || マンションひなた三〇三 = Địa chỉ mới
+今までの住所 || ひなた荘二〇一 = Địa chỉ cũ
+引っ越した日から{十四日|じゅうよっか}以内に届けてください。 = Xin nộp trong vòng 14 ngày kể từ ngày chuyển. ~dam
+---
+持ち物 || 在留カード、印鑑 = Đồ mang theo: thẻ cư trú, con dấu
+@bukken 中古一戸建て = Nhà riêng đã qua sử dụng | 南不動産
+価格 || 240万円 = Giá: 2.400.000 yên ~dam
+築年数 || 52年 = Số năm từ khi xây: 52 năm
+構造 || 木造二階建て = Kết cấu: nhà gỗ hai tầng
+土地 || 132平米 = Đất: 132 mét vuông
+---
+庭に柿の木あり。井戸あり。 = Trong vườn có cây hồng. Có giếng.
+要修理：床、配線、壁。 = Cần sửa: sàn, dây điện, tường. ~dam
+大事に住んでくださる方を探しています。 = Tìm người chịu ở và giữ gìn ngôi nhà. ~nho
+@shiyou 制御盤仕様書 = Bản yêu cầu kỹ thuật của tủ điều khiển | ハイフォン工場
+用途 || コンベヤー二台 = Dùng cho: hai băng chuyền
+電源 || 三相 380V 50Hz = Nguồn: ba pha 380 vôn, 50 héc ~dam
+モーター || 3.7kW 二台 = Động cơ: 3,7 kW, hai cái
+制御電圧 || 直流 24V = Điện áp điều khiển: một chiều 24 vôn
+非常停止 || 三か所 = Nút dừng khẩn: ba chỗ
+---
+設置場所 || 未記入 = Chỗ đặt: chưa ghi ~dam
+周囲温度 || 未記入 = Nhiệt độ xung quanh: chưa ghi ~dam
+線の色 || 未記入 = Màu dây: chưa ghi ~dam
+@konpou 梱包明細書 = Bảng kê đóng gói | ひなた電設
+品名 || 制御盤 一台 = Tên hàng: tủ điều khiển, 1 cái
+箱の大きさ || 120×80×190cm = Cỡ thùng
+重さ || 180kg = Nặng: 180 cân ~dam
+乾燥剤 || 二十袋 = Gói hút ẩm: 20 gói
+---
+上に物を載せないこと。 = Không chất đồ lên trên. ~dam
+濡らさないこと。 = Không để ướt.
+倒さないこと。 = Không để đổ.
+---
+開梱後、すぐに乾燥剤を取り出してください。 = Mở thùng xong lấy gói hút ẩm ra ngay. ~nho
+@atsusa 熱中症を防ぐために = Để phòng say nắng | ひなた電設 安全係
+暑さ指数 || すること = Chỉ số nóng và việc cần làm ~dam
+二十五未満 || こまめに水を飲む = Dưới 25: uống nước thường xuyên
+二十五から二十八 || 一時間ごとに休む = Từ 25 tới 28: cứ một giờ nghỉ một lần
+二十八以上 || 三十分ごとに日陰で休み、塩と水を取る = Từ 28 trở lên: cứ 30 phút nghỉ trong bóng mát, uống nước có muối ~dam
+三十一以上 || 屋外作業は中止 = Từ 31 trở lên: ngừng việc ngoài trời ~dam
+---
+返事がおかしい時は、すぐ百十九番。一人にしない。 = Thấy trả lời lạ thì gọi 119 ngay. Không để người đó một mình. ~dam
+@meishi9 名刺 = Danh thiếp | ひなた電設
+海外技術係 係長 = Tổ trưởng tổ kỹ thuật nước ngoài ~dam giua
+グエン・フン = Nguyễn Hùng ~dam giua
+---
+第二種電気工事士 = Thợ điện có chứng chỉ bậc hai
+ベトナム語、日本語 = Tiếng Việt, tiếng Nhật

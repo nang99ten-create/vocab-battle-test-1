@@ -1,0 +1,44 @@
+@hello
+こんにちは。番号札を取って、お待ちください。 = Xin chào. Anh lấy số rồi chờ nhé.
+t 番号札 ばんごうふだ thẻ số thứ tự
+@hello
+履歴書の書き方なら、水曜日に講座がありますよ。 = Cách viết sơ yếu lý lịch thì thứ tư có lớp đấy.
+? Hỏi thêm
+* 写真は、スーツでないといけませんか。 = Ảnh thì phải mặc vest ạ? >> そのほうが安心です。笑いすぎない笑顔でね。 = Vậy cho chắc. Cười nhưng đừng cười quá nhé. ~cuoi
+* 手書きですか、パソコンですか。 = Viết tay hay đánh máy ạ? >> 今はどちらでも大丈夫です。字が苦手ならパソコンで。 = Giờ cách nào cũng được. Chữ xấu thì đánh máy.
+t 履歴書 りれきしょ sơ yếu lý lịch
+@hello
+焦らなくていいんですよ。仕事は、合うまで探していいんです。 = Không cần vội đâu. Việc thì cứ tìm tới khi hợp.
+t 焦る あせる nóng vội
+@menkyo
+試験の前は、みんな顔が固いんですよ。 = Trước giờ thi ai cũng căng mặt hết. ~cuoi
+@menkyo
+写真は、何年も使いますからね。本当に、その髪型でいいですか。 = Ảnh này dùng mấy năm liền đấy. Anh chắc để kiểu tóc đó chứ?
+? Trả lời
+* …もう一度、直してきます。 = …Để tôi đi chỉnh lại ạ. >> 鏡は、あちらです。皆さんそう言います。 = Gương ở đằng kia. Ai cũng nói vậy. ~cuoi
+* はい、これが私です。 = Vâng, tôi là thế này. >> 堂々としていて、いいですね。 = Đường hoàng, hay đấy.
+t 髪型 かみがた kiểu tóc
+@mise
+いらっしゃいませ！…あ、店長。お疲れ様です！ = Kính chào quý khách! …À, quản lý. Anh vất vả rồi! ~cuoi
+t 店長 てんちょう quản lý cửa hàng
+@mise
+常連さんが、「パクチー多め」を覚えてくれって言ってました。 = Khách quen dặn mình nhớ giúp "nhiều rau mùi" đấy.
+t 常連 じょうれん khách quen
+@hello:xem Xem bảng tuyển người
+v Hàng chục tờ giấy dán kín tường, tờ nào cũng có lương giờ, giờ làm và yêu cầu.
+「未経験歓迎」「週二日から」「まかない付き」 = "Chưa có kinh nghiệm cũng nhận", "từ hai buổi một tuần", "có bao cơm".
+! まかない付き nghĩa là gì? = Chỗ làm lo bữa ăn = Phải tự mang cơm = Được về sớm
+t 未経験 みけいけん chưa có kinh nghiệm
+t 歓迎 かんげい hoan nghênh
+t まかない まかない bữa ăn cho nhân viên
+@menkyo:xem Xem các biển báo trên tường
+v Bốn tấm biển mẫu treo thành hàng. Dưới mỗi tấm có một dòng chữ nhỏ.
+赤い逆三角は「止まれ」。必ず一度、完全に止まること。 = Tam giác đỏ ngược là "dừng lại". Nhất định phải dừng hẳn một lần.
+! Gặp biển tam giác đỏ ngược thì làm gì? = Dừng hẳn lại rồi mới đi tiếp = Chạy chậm qua = Bấm còi
+t 逆三角 ぎゃくさんかく tam giác ngược
+t 完全に かんぜんに hoàn toàn, hẳn
+@mise:xem Xem sổ góp ý của khách
+「辛いけど、やめられない。」「次は、友達を連れて来ます。」 = "Cay mà không dừng được." "Lần sau tôi dẫn bạn tới."
+v Trang cuối là nét chữ trẻ con, kèm hình ổ bánh mì có tay có chân.
+「パンのおにいさん、ありがとう。」 = "Cảm ơn anh bánh mì ạ." ~cuoi
+t やめられない やめられない không dừng được

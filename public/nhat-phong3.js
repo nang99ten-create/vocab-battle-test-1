@@ -127,10 +127,11 @@ window.NhatPhong3 = (function () {
     const o = PH[id], U = Bo(A), { K } = A, san = o.san[0] === 'go' ? A.sanGo(o.san[1], o.san[2]) : o.san[0] === 'tatami' ? A.tatami() : A.gach(o.san[1], o.san[2]), h = id.length * 7 + id.charCodeAt(2);
     A.khung(o.w, o.d, san, o.tuong, { vien: o.vien, cua: o.cua ?? [0, .8, -.8, 1.4][h % 4], lap: o.san[0] === 'tatami' ? 1.8 : 2.6 }); K.cam = o.cam || [4.5, 5.2, .85]; o.ve(U);
     const vao = K.vao, tim = (x, z) => { /* chỗ trống gần nhất */ for (let R9 = 0; R9 < 4; R9 += .25) for (let i = 0; i < 12; i++) { const a = i * .5236, X = x + cos(a) * R9, Z = z + sin(a) * R9; if (abs(X) < K.w / 2 - .4 && abs(Z) < K.d / 2 - .4 && !A.VC9.some(q => X > q[0] - .3 && X < q[1] + .3 && Z > q[2] - .3 && Z < q[3] + .3)) return [X, Z]; } return [x, z]; };
+    /* nhà riêng thì không có ai */ if (o.o9) return o.den || ['#fff4e4', 1.5];
     /* người trong tiệm: đứng sau quầy nếu có quầy, không thì ở chỗ trống giữa phòng */ let P = o.dung; if (!P) { const q = A.QUAY9; P = q ? [q[0] - q[2] * .15, q[1] - .75] : tim(K.w * .12, -.2); if (q && A.VC9.some(v => P[0] > v[0] - .2 && P[0] < v[1] + .2 && P[1] > v[2] - .2 && P[1] < v[3] + .2)) P = q[1] + .9 < K.d / 2 - .6 ? tim(q[0] - q[2] * .3, q[1] + 1.1) : tim(0, 0); }
     K.nguoi9 = { ...o.ng, x: P[0], z: P[1], ry: 0 }; A.VA(P[0], P[1], .5, .5); const q = A.QUAY9, gan = q && P[1] < q[1] ? [P[0], q[1] + .75] : P; K.cho.push({ id: 'ng9', x: gan[0], z: gan[1], r: q ? 1.15 : 1.5, dan9: 1 }); void vao;
     if (o.tiem) { const [x, z] = o.mua || (q ? [q[0] + q[2] * .32, q[1] + .8] : tim(-1, .6)); K.cho.push({ id: 'mua', x, z, r: .9, tiem: o.tiem }); } if (o.x) { const [x, z] = tim(...o.x); K.cho.push({ id: 'xem9', x, z, r: 1 }); } if (o.lam) { const [x, z] = tim(o.lam[2] ?? 0, o.lam[3] ?? .4); K.cho.push({ id: 'lam9', ten: o.lam[0], lam9: o.lam[1], x, z, r: 1.1 }); }
     return o.den || ['#fff4e4', 1.5];
   }
-  return { PH, R, BIEN, NGOAI, dung };
+  return { PH, R, BIEN, NGOAI, BI, dung };
 })();

@@ -297,6 +297,60 @@ CUM
 負かせてください|cho em đánh bại ạ (cố tình sai)|負かす
 予定どおり|đúng kế hoạch
 指も出せ|giơ cả ngón tay ra
+してきいや|làm cho tốt rồi về nhé (giọng Osaka)|する
+こわっ|sợ quá|怖い
+げな|nghe nói là (giọng Hakata)
+ばってん|nhưng mà (giọng Hakata)
+行ってこい|đi đi rồi về|行く
+ご、あん|go, an (nhắc hai tiếng đầu)
+脇の下|nách
+何だ、こりゃ|cái gì thế này
+というわけ|tức là, có nghĩa là
+係長|tổ trưởng, trưởng nhóm
+天の川|dải Ngân Hà
+空気を読んで|để ý bầu không khí|読む
+母ちゃん|mẹ (gọi thân)
+ご苦労さま|vất vả rồi, cảm ơn
+仕様書|bản yêu cầu kỹ thuật
+避雷器|bộ chống sét
+主電源|nguồn điện chính
+蛍光灯|đèn huỳnh quang
+焦げくさい|có mùi khét
+取扱注意|cẩn thận khi bốc dỡ
+梱包明細書|bảng kê đóng gói
+開梱後|sau khi mở thùng
+キックボード|xe trượt
+源泉徴収票|phiếu lương và thuế cả năm
+自賠責|bảo hiểm xe bắt buộc
+軽自動車|ô tô nhỏ dưới 660cc
+セルフサービス|tự phục vụ
+鉄筋コンクリート|bê tông cốt thép
+チャイルドシート|ghế ô tô cho trẻ em
+しゃもじ|muôi xới cơm
+おろし金|bàn mài củ
+唐揚げ|gà rán kiểu Nhật
+冷や奴|đậu phụ lạnh
+盛り合わせ|đĩa tổng hợp
+親子丼|cơm gà trứng
+カフェラテ|cà phê sữa
+四時半|bốn giờ rưỡi
+五分の一|một phần năm
+18日|ngày 18
+23時|23 giờ
+十四日|mười bốn ngày
+アリの木|cây bị mối ăn
+点けてみい|bật thử xem (giọng Hakata)|点ける
+五分の所|chỗ cách năm phút
+だいじょ…|không sa... (nói dở)|大丈夫
+わけじゃない|không phải là
+わけなかろう|làm gì có chuyện (giọng Hakata)
+見とらんかったら|nếu không trông thấy (giọng Hakata)|見る
+逃げないで|đừng trốn nhé|逃げる
+どうだい|sao, được không nào
+手を洗って|rửa tay|洗う
+うがいをします|súc miệng ạ|する
+光るったい|sáng lên đấy (giọng Hakata)|光る
+たれで|cho nước xốt nhé
 THEM
 ホームラン|cú đánh bóng ra ngoài sân, home run
 それだけ|chỉ vậy thôi
@@ -1591,3 +1645,225 @@ THEM
 やられる|bị hạ gục
 思|nghĩ
 思う|nghĩ
+ナム|Nam (tên người)
+ハー|Hà (tên người)
+周波数|tần số
+ヘルツ|héc (Hz)
+ヒーター|bộ sưởi
+椅子|ghế
+室内|trong nhà
+両端|hai đầu
+トラッキング|hiện tượng bụi và ẩm gây phóng điện ở phích cắm
+ゆるい|lỏng
+動き出す|bắt đầu chạy
+復帰|trở lại trạng thái ban đầu
+始動|khởi động
+剤|chất, thuốc
+ほんで|rồi thì (giọng Osaka)
+取扱|cách xử lý, cầm nắm
+四面|bốn mặt
+品名|tên hàng
+三枚目|tờ thứ ba
+点滴|truyền dịch
+施錠|khóa lại
+水銀|thủy ngân
+実務|việc thực tế
+当たり前|đương nhiên
+即答|trả lời ngay
+提灯|lồng đèn giấy
+動ける|cử động được
+最|nhất
+皆様|thưa quý vị, mọi người (lịch sự)
+だいぶ|khá nhiều
+引き締まる|siết lại, nghiêm lại
+思い|cảm giác, nỗi lòng
+精一杯|hết sức mình
+現在地|vị trí hiện tại
+自炊|tự nấu ăn
+車道|lòng đường
+転職|đổi việc
+入管|cục xuất nhập cảnh
+届け出る|khai báo
+まずは|trước hết
+皿洗い|rửa bát
+食材|nguyên liệu nấu ăn
+原付|xe máy dưới 50cc
+時給|lương theo giờ
+右折|rẽ phải
+一間|một gian
+間取り|cách bố trí phòng
+仲介|môi giới
+引っかかる|vướng vào
+みじん切り|băm nhỏ
+研く|mài
+師匠|sư phụ
+ぱりっと|giòn rụm
+ぱりぱり|giòn tan
+べたべた|dính nhớp
+かちかち|cứng ngắc
+副業|nghề phụ
+本業|nghề chính
+開店|khai trương, mở cửa tiệm
+開業|mở việc kinh doanh
+免|miễn
+不要|không cần
+止まれる|dừng được
+空き家|nhà bỏ trống
+築|xây được (số năm)
+木造|nhà gỗ
+建て|xây kiểu, số tầng
+雨漏り|dột
+アリ|kiến, mối
+永住|ở lâu dài
+頭金|tiền trả trước
+もたせる|cho mang theo, giữ cho bền
+西瓜|dưa hấu
+泣かせる|làm cho khóc
+完敗|thua hoàn toàn
+乾物|đồ khô
+ハローワーク|văn phòng giới thiệu việc làm của nhà nước
+求人|tuyển người
+近藤|Kondo (họ)
+料理人|đầu bếp
+働かせる|cho làm việc, bắt làm việc
+作り方|cách làm
+淹れる|pha (trà, cà phê)
+サドル|yên xe
+アシスト|trợ lực
+走れる|chạy được
+キック|đá, đạp
+ボード|tấm ván
+プレート|biển số, tấm bảng
+軽|xe cỡ nhỏ
+車検|đăng kiểm xe
+ハイオク|xăng loại tốt
+満腹|no căng
+軽油|dầu diesel
+静電気|tĩnh điện
+給油|đổ xăng
+ノズル|vòi bơm
+空気圧|áp suất hơi
+燃費|mức tiêu hao xăng
+長袖|áo dài tay
+半袖|áo ngắn tay
+ゆずる|nhường
+角部屋|phòng góc
+採光|ánh sáng vào nhà
+足音|tiếng bước chân
+鉄筋|cốt thép
+コンクリート|bê tông
+退去|dọn đi, trả phòng
+柿の木|cây hồng
+床下|gầm sàn
+手付|tiền đặt cọc mua nhà
+そろう|đủ cả, có mặt đủ
+ローン|khoản vay
+特約|điều khoản thêm
+無い|không có
+読み取る|đọc ra, quét đọc
+引き落とす|trừ thẳng vào tài khoản
+引き落とし|trừ tiền tự động
+食中毒|ngộ độc thức ăn
+保健所|trung tâm y tế dự phòng
+つかる|ngâm trong nước
+張り|dán, căng
+目利き|con mắt tinh đời
+食い|ăn
+働ける|làm việc được
+カウンター|quầy
+佐々木|Sasaki (họ)
+お断り|xin từ chối
+夕食|bữa tối
+板前|đầu bếp món Nhật
+申し伝える|chuyển lời (khiêm nhường)
+美味しい|ngon
+何者|người thế nào, ai
+シャンプー|dầu gội
+貸切|bao trọn
+二名|hai người
+送迎|đưa đón
+出前|giao đồ ăn tận nơi
+氷枕|gối chườm đá
+くつ|giày
+ぬぐ|cởi ra
+たべる|ăn
+おもてなし|lòng hiếu khách
+手のひら|lòng bàn tay
+へた|cuống quả
+雀|chim sẻ
+直売|bán tận gốc
+採れる|hái được, thu hoạch được
+耕うん|xới đất
+カタカタ|lạch cạch
+引換|đổi lấy
+中村|Nakamura (họ)
+サイ|cỡ
+書き方|cách viết
+講座|khóa học
+髪型|kiểu tóc
+パクチー|rau mùi
+車線|làn xe
+ふつう|bình thường
+青信号|đèn xanh
+チャイルド|trẻ em
+けが人|người bị thương
+さらに|hơn nữa
+歩行|đi bộ
+どんぶり|tô cơm, bát to
+小皿|đĩa nhỏ
+菜箸|đũa nấu ăn
+計量|đong, cân
+こしょう|hạt tiêu
+調味|nêm nếm
+千切り|thái sợi
+輪切り|cắt khoanh
+くし|xiên, lược
+斜め切り|cắt vát
+半月|nửa vầng trăng
+なす|cà tím
+唐|(trong món rán) kiểu Trung Hoa
+揚げ|rán
+冷や|lạnh
+漬け|muối, ngâm
+わさび|mù tạt xanh
+少なめ|ít thôi
+ふた|nắp
+親子|cha mẹ và con
+焼き魚|cá nướng
+強火|lửa to
+弱火|lửa nhỏ
+衣|lớp bột áo
+唐辛子|ớt
+マヨネーズ|sốt mayonnaise
+ココア|ca cao
+ラテ|cà phê sữa
+蛍光|huỳnh quang
+鳥政|Torimasa (tên quán)
+朝市|chợ sáng
+うわさ|tin đồn
+やる気|quyết tâm, hứng làm
+運べる|chở được, bê được
+トラ|hổ
+新居|nhà mới
+欲張る|tham
+送電|truyền điện
+初期|ban đầu
+平米|mét vuông
+洋室|phòng kiểu Tây
+グエン|Nguyễn (họ)
+一戸建て|nhà riêng
+年数|số năm
+あり|có
+梱包|đóng gói
+明細|bảng kê chi tiết
+こまめ|chăm, đều tay
+うがい|súc miệng
+おにいさん|anh trai (gọi thân)
+にいさん|anh trai
+ば|(giọng Hakata) tiếng đánh dấu cái bị tác động, như を
+ばい|(giọng Hakata) đấy, nhé
+なので|vì là, nên
+たれ|nước xốt
+淹|pha
+わけ|lẽ, lý do
+ったい|(giọng Hakata) đấy

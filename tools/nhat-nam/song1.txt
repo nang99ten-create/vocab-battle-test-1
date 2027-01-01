@@ -1,0 +1,363 @@
+@s1 1 3 Cầm bản đồ cho khỏi lạc | yen 300 quen 10 tim linh | linh
+> 町、広いでしょ？地図の見方、教えるね。駅前に来て！ = Phố rộng ghê ha? Để mình chỉ cách xem bản đồ. Ra trước ga nha!
+# noi linh Gặp Linh trước ga, học cách xem bản đồ
+迷子になってない？私も最初の一週間、毎日迷子だったよ。 = Có lạc đường không đó? Tuần đầu mình cũng ngày nào cũng lạc. ~cuoi
+地図を開いて、行きたい所を押すと、道が光るからね。 = Mở bản đồ ra, bấm vào chỗ muốn đến là đường sẽ sáng lên.
+! Muốn biết đường tới một chỗ thì làm gì? = Bấm vào chỗ đó trên bản đồ = Hỏi con mèo = Đi thật nhanh
+今いる所は「現在地」、行く所は「目的地」。覚えておいてね。 = Chỗ mình đang đứng gọi là "genzaichi", chỗ muốn đến là "mokutekichi". Nhớ nha.
+t 現在地 げんざいち vị trí hiện tại
+t 目的地 もくてきち điểm đến
+t 迷子 まいご lạc đường, trẻ lạc
+# dat bando - Mở Bản đồ trong Sổ tay (phím M)
+# dat chiduong - Bấm vào một chỗ trên bản đồ rồi chọn Chỉ đường
+
+@s2 1 5 Cái tủ lạnh trống trơn | yen 400 quen 15 tim tanaka | tanaka
+> フンさん、毎日コンビニ弁当じゃ、体に悪いわよ。 = Hùng này, ngày nào cũng cơm hộp tiện lợi là hại người đấy.
+# noi tanaka Về nhà trọ gặp bà Tanaka
+あら、冷蔵庫、お水しか入ってないじゃない。 = Ôi, tủ lạnh có mỗi chai nước vậy cháu.
+自炊すれば、お金も半分、元気も倍よ。簡単なのから始めましょ。 = Tự nấu thì tiền tốn một nửa, sức khỏe gấp đôi. Bắt đầu từ món dễ thôi.
+? Hỏi bà mua gì
++ 何を買えばいいですか。 = Cháu nên mua gì ạ?
+- 何を捨てればいいですか。 = Cháu nên vứt gì ạ? = 捨てる là vứt
+- 誰を買えばいいですか。 = Cháu nên mua ai ạ? = 誰 là ai
+お肉と、お野菜を一つずつ。カレーでも野菜炒めでも作れるわ。 = Một phần thịt, một phần rau. Cà ri hay rau xào đều nấu được.
+! Tự nấu ăn tiếng Nhật là gì? = 自炊 = 自転車 = 自由
+t 自炊 じすい tự nấu ăn
+t 冷蔵庫 れいぞうこ tủ lạnh
+t 野菜炒め やさいいため rau xào
+# mua butaniku supa Mua thịt lợn ở siêu thị
+# mua tamanegi rau Mua hành tây ở tiệm rau
+# dat nau tro Vào phòng, tới bếp và nấu một bữa
+
+@s3 1 7 Chiếc xe của riêng mình | yen 500 quen 15 | linh
+> 毎日借りるより、自転車買ったら？中古なら安いよ。 = Thay vì ngày nào cũng thuê thì mua xe đi? Xe cũ rẻ lắm.
+# dat xedap jitensha Mua một chiếc xe đạp ở tiệm xe đạp khu Shinmachi
+# noi suzuki Tới bốt gác, hỏi anh Suzuki về đăng ký chống trộm
+自転車を買ったんですね。防犯登録はしましたか。 = Mua xe đạp rồi à. Đã đăng ký chống trộm chưa?
+? Hỏi đăng ký chống trộm là gì
++ 防犯登録とは、何ですか。 = Đăng ký chống trộm là gì ạ?
+- 防犯登録とは、食べ物ですか。 = Đăng ký chống trộm là đồ ăn ạ? = 食べ物 là đồ ăn
+- 泥棒の登録ですか。 = Là đăng ký làm trộm ạ? = 泥棒 là kẻ trộm
+持ち主の名前を番号で登録します。盗まれた時、見つけやすくなりますよ。 = Là đăng ký tên chủ xe theo số. Lúc mất thì dễ tìm lại hơn.
+それから、車道の左側を走ること。夜はライト。二人乗りは禁止です。 = Còn nữa, đi bên trái lòng đường. Ban đêm bật đèn. Cấm chở hai.
+! Xe đạp đi bên nào đường? = Bên trái = Bên phải = Giữa đường
+ヘルメットも、できるだけかぶってください。頭は一つしかありませんから。 = Cố gắng đội cả mũ bảo hiểm nhé. Đầu thì chỉ có một cái thôi. ~cuoi
+t 防犯登録 ぼうはんとうろく đăng ký chống trộm (xe đạp)
+t 持ち主 もちぬし chủ sở hữu
+t 車道 しゃどう lòng đường cho xe
+
+@s4 1 10 Ở đây còn nghề gì nữa? | yen 600 quen 20 tim tuan | linh
+> 電気の仕事もいいけど、週末だけ別の仕事を試す人も多いよ。ハローワークって知ってる？ = Nghề điện cũng hay, nhưng nhiều người cuối tuần thử thêm việc khác. Cậu biết Hello Work chưa?
+# dat hello hello Tới Hello Work, trung tâm giới thiệu việc làm ở Shinmachi
+# noi okada Hỏi cô Okada ở tòa thị chính về việc đổi nghề
+転職ですか。外国の方は、在留資格に合う仕事かどうか、先に確認が必要です。 = Anh đổi nghề ạ? Người nước ngoài thì cần kiểm tra trước xem việc đó có hợp với tư cách lưu trú không.
+! Phải kiểm tra điều gì trước? = Việc có hợp với tư cách lưu trú không = Việc có gần nhà không = Việc có đồng phục không
+会社が変わったら、{十四日|じゅうよっか}以内に入管へ届け出てください。 = Nếu đổi công ty, xin báo cho Cục xuất nhập cảnh trong vòng mười bốn ngày.
+? Nhắc lại cho chắc
++ {十四日|じゅうよっか}以内に、入管に届けるんですね。 = Trong mười bốn ngày, báo cho Cục xuất nhập cảnh đúng không ạ.
+- 四十日以内に、交番に届けるんですね。 = Trong bốn mươi ngày, báo cho bốt cảnh sát đúng không ạ. = 十四 là mười bốn, nơi báo là 入管
+- {十四日|じゅうよっか}以内に、荷物を届けるんですね。 = Trong mười bốn ngày, giao hành lý đúng không ạ. = 荷物 là hành lý
+v Trong trò chơi, thủ tục này được làm gọn để bạn thử được nhiều nghề. Ngoài đời, nhớ hỏi kỹ trước khi đổi việc.
+t 転職 てんしょく đổi nghề, chuyển việc
+t 在留資格 ざいりゅうしかく tư cách lưu trú
+t 届け出る とどけでる khai báo, trình báo
+
+@s5 2 13 Ca đầu tiên trong bếp | yen 800 quen 20 tim kondo | kondo
+> {鳥政|とりまさ}の近藤だ。皿洗いからでよければ、うちの厨房に来い。 = Kondo quán Torimasa đây. Chịu bắt đầu từ rửa bát thì vào bếp quán tôi.
+# noi kondo Tới quán Torimasa gặp bác Kondo
+包丁は三年早い。まずは皿洗いと、食材の置き場所だ。 = Dao thì còn sớm ba năm. Trước hết rửa bát và học chỗ cất nguyên liệu.
+? Đáp cho ra dáng người học việc
++ はい！よろしくお願いします。 = Vâng! Mong bác chỉ bảo ạ.
+- いいえ、包丁だけ貸してください。 = Không, cho cháu mượn mỗi con dao thôi. = Bác vừa bảo còn sớm mà
+- はい、三年寝ます。 = Vâng, cháu ngủ ba năm ạ. = 寝る là ngủ
+厨房では返事が命だ。「はい」じゃない、「はいよ！」だ。 = Trong bếp, tiếng đáp là mạng sống. Không phải "hai" mà là "haiyo!". ~cuoi
+包丁や熱い鍋を持って通る時は、必ず「後ろ通ります！」と言え。 = Cầm dao hay nồi nóng đi qua thì nhất định phải hô "Đi qua phía sau!".
+! 後ろ通ります！ dùng khi nào? = Khi đi qua sau lưng người khác trong bếp = Khi đi ngủ = Khi tính tiền
+t 厨房 ちゅうぼう nhà bếp (của quán)
+t 包丁 ほうちょう dao bếp
+t 皿洗い さらあらい rửa bát
+# dat bep1 kissa2 Làm một ca bếp ở quán Torimasa
+
+@s6 2 16 Hóa đơn đầu tiên | yen 500 quen 15 tim ono | tanaka
+> 郵便受けに、何か来てるわよ。電気代じゃないかしら。 = Hòm thư có gì gửi tới đấy. Chắc là tiền điện.
+# noi tanaka Hỏi bà Tanaka về tờ hóa đơn
+これは「請求書」。電気、ガス、水道、毎月来るの。 = Đây là "seikyuusho". Điện, ga, nước, tháng nào cũng có.
+g denkidai
+! Tờ giấy này yêu cầu gì? = Trả tiền điện trước hạn = Nhận tiền thưởng = Đổi bóng đèn
+支払期限を過ぎると、電気を止められちゃうこともあるのよ。コンビニで払えるわ。 = Quá hạn là có khi bị cắt điện đấy. Trả ở cửa hàng tiện lợi được.
+t 請求書 せいきゅうしょ hóa đơn yêu cầu thanh toán
+t 支払期限 しはらいきげん hạn thanh toán
+t 水道代 すいどうだい tiền nước
+# dat hoadon mart Tới Hinata Mart, nhờ Kenta cho đóng hóa đơn
+
+@s7 2 20 Ba chữ 原付 | yen 800 quen 20 tim takahashi | takahashi
+> 急ぎです！バイクに乗れる人を探してます。原付免許、取りませんか。 = Gấp lắm! Mình đang tìm người đi được xe máy. Bạn thi bằng gentsuki không?
+# noi takahashi Tới bưu điện gặp anh Takahashi
+自転車だと一日二十軒、原付なら六十軒。時給も上がりますよ！ = Xe đạp một ngày hai mươi nhà, xe máy thì sáu mươi. Lương giờ cũng tăng!
+原付は五十ccまで。最高速度は三十キロ、大きい交差点は二段階右折です。 = Gentsuki là xe tới 50cc. Tốc độ tối đa ba mươi cây số, ngã tư lớn phải rẽ phải hai bước.
+! Xe gentsuki chạy tối đa bao nhiêu? = 30 km/h = 50 km/h = 60 km/h
+? Hỏi chỗ thi
++ 試験は、どこで受けられますか。 = Thi ở đâu được ạ?
+- 試験は、どこで食べられますか。 = Kỳ thi ăn ở đâu được ạ? = 食べる là ăn, đi thi là 受ける
+- 試験は、いくらで売れますか。 = Kỳ thi bán được bao nhiêu ạ? = 売る là bán
+免許センターです。学科試験は九割できれば合格。標識を覚えてくださいね。 = Trung tâm bằng lái. Thi lý thuyết đúng chín mươi phần trăm là đỗ. Nhớ thuộc biển báo nhé.
+t 原付 げんつき xe máy nhỏ, tới 50cc
+t 二段階右折 にだんかいうせつ rẽ phải hai bước
+t 標識 ひょうしき biển báo
+t 合格 ごうかく đỗ, đạt
+# dat bangmay menkyo Thi lấy bằng 原付 ở Trung tâm bằng lái
+
+@s8 2 23 Người bán xe cũ thật thà | yen 800 quen 20 | takahashi
+> 合格おめでとうございます！中古なら、ガソリンスタンドの隣の店が正直です。 = Chúc mừng bạn đỗ! Mua xe cũ thì cửa hàng cạnh trạm xăng thật thà lắm.
+# dat xemay chuko Mua một chiếc xe máy ở bãi xe cũ cạnh trạm xăng
+# dat giao1 buu Làm một ca giao hàng ở bưu điện
+
+@s9 3 26 Căn phòng có cửa sổ hướng nam | yen 1000 quen 25 tim minami | minami
+> 不動産の南です。フンさんに合いそうなお部屋が、二つ出ました。 = Minami bên nhà đất đây. Vừa có hai căn có vẻ hợp với Hùng.
+# noi minami Tới văn phòng nhà đất gặp cô Minami
+今のお部屋は六畳{一間|ひとま}ですよね。ご希望の条件を教えてください。 = Phòng hiện giờ của anh là một gian sáu chiếu nhỉ. Anh cho biết điều kiện mong muốn nhé.
+? Nêu điều kiện của bạn
+* 駅から近い部屋がいいです。 = Em thích phòng gần ga. >> 徒歩十分以内ですね。その分、家賃は少し上がります。 = Đi bộ trong mười phút nhé. Bù lại tiền nhà hơi cao hơn.
+* 静かで、日当たりのいい部屋がいいです。 = Em thích phòng yên tĩnh, nhiều nắng. >> 南向きですね。洗濯物もよく乾きますよ。 = Hướng nam nhé. Quần áo cũng mau khô.
+間取り図の「1LDK」は、寝室一つと、居間、食堂、台所のことです。 = "1LDK" trên sơ đồ nhà nghĩa là một phòng ngủ, cùng phòng khách, chỗ ăn và bếp.
+! 1LDK có mấy phòng ngủ? = Một = Ba = Không có
+契約の時は、敷金、礼金、仲介手数料、最初の家賃が要ります。 = Lúc ký hợp đồng cần tiền cọc, tiền lễ, phí môi giới và tháng tiền nhà đầu.
+g madori
+! Khoản nào thường được trả lại khi dọn đi? = 敷金, trừ tiền sửa chữa = 礼金 = 仲介手数料
+t 間取り まどり cách chia phòng của căn nhà
+t 敷金 しききん tiền đặt cọc nhà
+t 礼金 れいきん tiền lễ cho chủ nhà
+t 日当たり ひあたり độ nắng của phòng
+# dat nhake fudosan Xem phòng và ký hợp đồng thuê nhà với cô Minami
+
+@s10 3 28 Chào hàng xóm tầng ba | yen 800 quen 25 | okada
+> 引っ越したら、{十四日|じゅうよっか}以内に転居届を出してください。在留カードも忘れずに。 = Chuyển nhà xong, xin nộp đơn chuyển chỗ ở trong mười bốn ngày. Đừng quên thẻ cư trú.
+# noi okada Tới tòa thị chính báo địa chỉ mới
+転居届ですね。在留カードの裏に、新しい住所を書きます。 = Đơn chuyển chỗ ở nhỉ. Tôi sẽ ghi địa chỉ mới vào mặt sau thẻ cư trú.
+g tenkyo
+? Nói ngày bạn chuyển nhà
++ 昨日、引っ越しました。 = Em chuyển nhà hôm qua ạ.
+- 昨日、引っかかりました。 = Hôm qua em bị mắc lừa ạ. = 引っかかる là bị mắc vào
+- 明日、引っ張りました。 = Ngày mai em đã kéo ạ. = 引っ張る là kéo
+はい、確かに。新しい生活、楽しんでくださいね。 = Vâng, đã nhận. Chúc anh sống vui ở nhà mới. ~cuoi
+t 転居届 てんきょとどけ đơn báo chuyển chỗ ở
+t 裏 うら mặt sau
+# dat dodac denki Mua ba món đồ cho nhà mới ở tiệm điện máy khu Kawaminami
+
+@s11 3 31 Từ rửa bát tới cầm dao | yen 1500 quen 25 tim kondo | kondo
+> 皿がきれいなやつは、仕事もきれいだ。そろそろ次を教える。 = Ai rửa bát sạch thì làm việc cũng sạch. Sắp tới tôi dạy bước tiếp.
+# dat bep2 kissa2 Làm các ca bếp cho tới khi lên bậc 仕込み (sơ chế)
+# noi kondo Nói chuyện với bác Kondo
+玉ねぎのみじん切り、泣かずにできたか。 = Băm hành tây, làm mà không khóc được chưa?
+? Trả lời
+* 泣きましたが、切れました。 = Cháu có khóc, nhưng cắt được ạ. >> 正直でいい。俺は今でも泣く。 = Thật thà, tốt. Tới giờ tôi vẫn khóc. ~cuoi
+* 包丁をよく研いだら、泣きませんでした。 = Mài dao kỹ thì không khóc ạ. >> 分かってるじゃねえか！切れる包丁は、涙も切る。 = Hiểu rồi đấy! Dao sắc thì cắt được cả nước mắt.
+俺の師匠は言った。「料理は、相手の一日を想像する仕事だ」と。 = Thầy tôi từng nói: "Nấu ăn là nghề tưởng tượng ra một ngày của người ăn."
+! Thầy của bác Kondo nghĩ nấu ăn là gì? = Nghĩ tới một ngày của người ăn = Cắt thật nhanh = Kiếm thật nhiều tiền
+t 仕込み しこみ sơ chế, chuẩn bị trước
+t 師匠 ししょう người thầy dạy nghề
+t 想像 そうぞう tưởng tượng
+
+@s12 4 34 Mùi bánh mì Hải Phòng | yen 1000 quen 30 tim linh | linh
+> ねえ、朝市でバインミー売ってみない？材料は私も手伝う！ = Nè, thử bán bánh mì ở chợ sáng không? Nguyên liệu để mình phụ!
+# noi emi Tới tiệm bánh hỏi chị Emi về loại bánh mì giòn
+バインミー？ベトナムのサンドイッチね！皮が薄くて、ぱりっとしたパンがいい？ = Bánh mì à? Bánh kẹp của Việt Nam nhỉ! Em muốn loại vỏ mỏng, giòn rụm đúng không?
+? Tả loại bánh bạn cần
++ はい、外はぱりぱり、中はふわふわのパンです。 = Vâng, loại ngoài giòn rụm, trong mềm xốp ạ.
+- はい、外はべたべた、中はかちかちのパンです。 = Vâng, loại ngoài dính nhớp, trong cứng ngắc ạ. = べたべた là dính, かちかち là cứng
+- はい、外は犬、中は猫のパンです。 = Vâng, loại ngoài là chó, trong là mèo ạ. = Bánh gì lạ vậy
+フランスで習った通りに焼けば、きっと合うわ。一本八十円でどう？ = Nướng đúng kiểu chị học ở Pháp thì chắc hợp. Một ổ tám mươi yên được không?
+? Thỏa thuận
++ ありがとうございます。まず三十本、お願いします。 = Cảm ơn chị. Trước mắt cho em ba mươi ổ ạ.
+- ありがとうございます。まず三十人、お願いします。 = Cảm ơn chị. Trước mắt cho em ba mươi người ạ. = 人 đếm người, 本 đếm vật dài
+- 高いです。八百円にしてください。 = Đắt quá. Cho em tám trăm yên đi. = Tám trăm còn đắt hơn
+! Một ổ bánh giá bao nhiêu? = 80 yên = 30 yên = 800 yên
+t ぱりぱり ぱりぱり giòn rụm
+t ふわふわ ふわふわ mềm xốp
+t 一本 いっぽん một chiếc (vật dài)
+# dat banthu chotam Bán thử bánh mì ở quầy chợ sáng gần ngã tư ga
+
+@s13 4 38 Giấy phép và người đứng tên | yen 1000 quen 30 tim gen | gen
+> うわさの「ばいんみー」、食ったぞ！店をやる気なら、話がある。 = Ăn thử "bánh mì" đồn đại rồi! Nếu cháu định mở quán thì bác có chuyện muốn nói.
+# noi gen Tới quán ramen gặp bác Gen
+お前の在留資格じゃ、一人で店は持てねえ。知ってたか。 = Tư cách lưu trú của cháu không mở quán một mình được đâu. Biết chưa?
+v Ở Nhật, người nước ngoài muốn tự làm chủ thường cần tư cách 経営・管理. Từ tháng 10 năm 2025 điều kiện rất khó: vốn từ ba mươi triệu yên và phải có nhân viên toàn thời gian.
+だから、店の名義は俺だ。お前は会社の許可を取って、手伝いに来い。 = Vì vậy quán đứng tên bác. Cháu xin phép công ty rồi sang phụ. ~cuoi
+! Ai đứng tên quán? = Bác Gen = Hùng = Linh
+? Cảm ơn bác
++ そこまでしていただいて、本当にありがとうございます。 = Bác lo cho cháu tới mức đó, cháu thật sự cảm ơn ạ.
+- そこまで歩いていただいて、本当にご苦労さま。 = Bác đi bộ tới tận đó, vất vả ghê. = ご苦労さま là câu người trên nói với người dưới
+- そこにいていただいて、本当に邪魔です。 = Bác đứng đó thật là vướng ạ. = 邪魔 là vướng
+礼はいい。毎朝一本、店の前に置いとけ。 = Khỏi cảm ơn. Mỗi sáng để một ổ trước quán bác là được.
+t 名義 めいぎ tên đứng (trên giấy tờ)
+t 経営 けいえい kinh doanh, điều hành
+t 許可 きょか giấy phép, cho phép
+# noi yamamoto Xin phép trưởng phòng Yamamoto cho làm thêm
+副業ですか。本業に影響がなければ、認めます。ただし、条件が一つ。 = Làm thêm nghề phụ à. Nếu không ảnh hưởng việc chính thì tôi đồng ý. Nhưng có một điều kiện.
+? Hỏi điều kiện
++ 条件とは、何でしょうか。 = Điều kiện là gì ạ?
+- 条件とは、いくらでしょうか。 = Điều kiện giá bao nhiêu ạ? = いくら là bao nhiêu tiền
+- 条件とは、どなたでしょうか。 = Điều kiện là vị nào ạ? = どなた là vị nào
+開店の日は、社員全員を呼ぶこと。黒木さんは、三本食べるそうです。 = Ngày khai trương phải mời cả công ty. Nghe nói anh Kuroki ăn ba ổ. ~cuoi
+t 副業 ふくぎょう nghề phụ
+t 本業 ほんぎょう nghề chính
+t 影響 えいきょう ảnh hưởng
+# dat vesinh yakusho Học khóa 食品衛生責任者 (phụ trách vệ sinh) ở tòa thị chính
+
+@s14 4 42 Mở tiệm | yen 2000 quen 40 tim gen | gen
+> 駅の南に、空いてる屋台がある。保健所の検査が通れば、開けるぞ！ = Phía nam ga có cái quầy bỏ trống. Qua được kiểm tra của trung tâm y tế là mở!
+# dat tiem mise Thuê quầy, sắm đồ và qua buổi kiểm tra của 保健所
+# dat nhaphang mise Gọi điện nhập hàng cho quầy
+# dat tiemca mise Mở cửa bán ca đầu tiên
+# noi ono Ra ngân hàng, hỏi chị Ono về sổ của quán
+開店おめでとうございます。お店のお金と、ご自分のお金は、口座を分けてくださいね。 = Chúc mừng khai trương. Tiền quán với tiền của mình thì anh tách tài khoản nhé.
+開業届は、一か月以内に税務署へ。売上と経費は、毎日つけてください。 = Giấy báo mở kinh doanh nộp cho sở thuế trong một tháng. Doanh thu và chi phí thì ghi mỗi ngày.
+! 経費 là gì? = Chi phí bỏ ra để buôn bán = Tiền lời = Tiền tip
+? Hỏi cách tính lời
++ 利益は、売上から経費を引けばいいんですね。 = Tiền lời là lấy doanh thu trừ chi phí đúng không ạ.
+- 利益は、売上に経費を足せばいいんですね。 = Tiền lời là lấy doanh thu cộng chi phí đúng không ạ. = 足す là cộng, trừ là 引く
+- 利益は、お客さんを引けばいいんですね。 = Tiền lời là trừ khách đi đúng không ạ. = Trừ khách thì lấy gì mà bán
+t 開業届 かいぎょうとどけ giấy báo bắt đầu kinh doanh
+t 売上 うりあげ doanh thu
+t 経費 けいひ chi phí
+t 利益 りえき lợi nhuận
+
+@s15 5 47 Năm mươi câu hỏi | yen 1200 quen 30 tim suzuki | kondo
+> 市場で仕入れると二割安い。だが、車がないと運べねえぞ。 = Nhập hàng ở chợ đầu mối rẻ hơn hai mươi phần trăm. Nhưng không có ô tô thì không chở nổi.
+# noi suzuki Hỏi anh Suzuki cách đổi bằng lái Việt Nam
+ベトナムの免許をお持ちなら、「外免切替」ができます。 = Nếu anh có bằng lái Việt Nam thì làm được thủ tục "gaimen kirikae" (đổi bằng nước ngoài).
+前は十問でしたが、今は五十問。九割できないと落ちます。 = Trước có mười câu, giờ là năm mươi câu. Không đúng chín mươi phần trăm là trượt.
+! Bây giờ thi bao nhiêu câu? = 50 câu = 10 câu = 90 câu
+? Hỏi cần giấy tờ gì
++ 必要な書類を教えてください。 = Cho em hỏi các giấy tờ cần thiết ạ.
+- 必要な{親類|しんるい}を教えてください。 = Cho em hỏi họ hàng cần thiết ạ. = 親類 là họ hàng
+- 不要な書類を教えてください。 = Cho em hỏi các giấy tờ không cần ạ. = 不要 là không cần
+住民票、免許証の翻訳、写真。技能試験では、止まれの標識で必ず止まること！ = Giấy cư trú, bản dịch bằng lái, ảnh. Thi lái thì gặp biển "dừng lại" nhất định phải dừng!
+t 住民票 じゅうみんひょう giấy chứng nhận cư trú
+t 翻訳 ほんやく bản dịch, dịch
+t 技能試験 ぎのうしけん thi thực hành
+# dat bangoto menkyo Thi đổi bằng ô tô ở Trung tâm bằng lái
+
+@s16 5 51 Chiếc xe tải nhẹ màu trắng | yen 1500 quen 25 | maruyama
+> 軽トラ買うなら、うちの駐車場を使いな！その代わり、大根運ぶの手伝って！ = Mua xe tải nhẹ thì dùng chỗ đậu nhà tôi đi! Đổi lại, chở giúp củ cải nhé!
+# noi maruyama Cảm ơn bác Maruyama cho mượn chỗ đậu xe
+車を持つには、置き場所が要るんだよ。道に止めたら、駐車違反！ = Muốn có ô tô thì phải có chỗ để. Đậu ngoài đường là phạm luật đỗ xe!
+? Cảm ơn và nhận lời chở củ cải
++ 助かります！大根、何本でも運びます。 = Đỡ cho cháu quá! Củ cải bao nhiêu cây cháu cũng chở.
+- 助けます！大根、何本でも食べます。 = Cháu cứu bác! Củ cải bao nhiêu cây cháu cũng ăn. = 助かる là được đỡ, 助ける là cứu người khác
+- 助かります！大根、何歳でも運びます。 = Đỡ cho cháu quá! Củ cải mấy tuổi cháu cũng chở. = 歳 để đếm tuổi
+よし、決まり！明日は二十本、朝五時だよ！ = Được, chốt! Mai hai mươi cây, năm giờ sáng đấy! ~cuoi
+! Sáng mai phải tới lúc mấy giờ? = 5 giờ = 8 giờ = 10 giờ
+t 駐車場 ちゅうしゃじょう bãi đậu xe
+t 駐車違反 ちゅうしゃいはん lỗi đỗ xe trái phép
+t 大根 だいこん củ cải trắng
+# dat xetai chuko Mua một chiếc ô tô hoặc xe tải nhẹ ở bãi xe cũ
+
+@s17 5 55 Người làm thuê đầu tiên | yen 1500 quen 35 tim tuan | linh
+> 一人じゃもう回らないでしょ？アルバイト、募集しようよ。 = Một mình hết xoay nổi rồi đúng không? Tuyển người làm thêm đi.
+# noi linh Cùng Linh viết tờ tuyển người
+募集の紙には、時給と時間、あと「未経験歓迎」って書くといいよ。 = Trong tờ tuyển nên ghi lương giờ, giờ làm, và "chào đón người chưa có kinh nghiệm".
+! 未経験歓迎 nghĩa là gì? = Chưa có kinh nghiệm vẫn nhận = Cần mười năm kinh nghiệm = Không nhận người mới
+? Viết câu mở đầu
++ 一緒に働く仲間を募集しています。 = Chúng tôi đang tìm bạn đồng hành cùng làm việc.
+- 一緒に眠る仲間を募集しています。 = Chúng tôi đang tìm bạn cùng ngủ. = 眠る là ngủ
+- 一人で働く店長を捜査しています。 = Chúng tôi đang điều tra quản lý làm một mình. = 捜査 là điều tra
+t 募集 ぼしゅう tuyển, chiêu mộ
+t 時給 じきゅう lương theo giờ
+t 未経験 みけいけん chưa có kinh nghiệm
+# dat nhanvien mise Phỏng vấn và nhận một người làm ở quán
+
+@s18 6 60 Quầy nhỏ thành quán | yen 3000 quen 40 | gen
+> 行列が、うちの店の前まで来てるぞ。もう屋台じゃ狭いだろ！ = Hàng người xếp tới tận trước quán bác rồi. Cái quầy chật rồi chứ gì!
+# dat tiem2 mise Mở rộng quầy thành quán có chỗ ngồi
+# noi himari Đặt hoa khai trương ở tiệm hoa
+開店のお花ですね！日本では、お店の前に大きいスタンド花を飾るんですよ。 = Hoa khai trương nhỉ! Ở Nhật người ta bày lẵng hoa đứng thật to trước quán.
+? Chọn màu hoa
+* 黄色と赤でお願いします。ベトナムの色なんです。 = Cho em màu vàng và đỏ ạ. Màu của Việt Nam. >> 素敵！お客さんにも、きっと伝わりますよ。 = Đẹp quá! Khách chắc cũng cảm nhận được. ~cuoi
+* 店に合う、優しい色にしてください。 = Chị chọn màu dịu, hợp với quán giúp em. >> では、白とオレンジで。お店の看板の色ですね。 = Vậy trắng và cam. Màu biển hiệu của quán đấy.
+! Người Nhật bày gì trước quán mới mở? = Lẵng hoa đứng = Xe đạp = Cái chổi
+t 行列 ぎょうれつ hàng người xếp dài
+t 看板 かんばん biển hiệu
+t 飾る かざる trang trí, bày
+
+@s19 6 64 Ngôi nhà trống có giếng | yen 1500 quen 30 tim minami | minami
+> 古い家ですが、一度見てほしい物件があります。神社の近くです。 = Nhà cũ thôi, nhưng có một căn tôi muốn anh xem thử. Gần đền.
+# noi minami Hỏi cô Minami về ngôi nhà cũ
+「空き家」です。持ち主のおばあさんが、大事に住んでくれる人を探しています。 = Là "nhà bỏ trống". Bà chủ nhà đang tìm người chịu ở và giữ gìn nó.
+g bukken
+築五十二年、木造二階建て。お値段は二百四十万円です。 = Xây năm mươi hai năm, nhà gỗ hai tầng. Giá hai triệu bốn trăm nghìn yên.
+! Nhà xây bằng gì? = Gỗ = Bê tông = Gạch
+? Hỏi điều đáng hỏi nhất
++ 雨漏りや白アリは、大丈夫ですか。 = Có bị dột hay mối mọt không ạ?
+- 雨上がりや白鳥は、大丈夫ですか。 = Trời tạnh mưa với thiên nga có ổn không ạ? = 白鳥 là thiên nga, mối là 白アリ
+- 飴玉や砂糖は、大丈夫ですか。 = Kẹo với đường có ổn không ạ? = 飴 là kẹo, đọc gần giống 雨
+いい質問です。屋根は直しました。ただ、電気の配線が昔のままで…あ、専門家でしたね！ = Câu hỏi hay. Mái đã sửa. Chỉ là dây điện vẫn như xưa… À, anh là dân chuyên mà! ~cuoi
+t 空き家 あきや nhà bỏ trống
+t 築 ちく số năm kể từ khi xây
+t 雨漏り あまもり dột mưa
+t 木造 もくぞう làm bằng gỗ
+# dat xemnha ie Tới xem ngôi nhà cũ gần đền
+
+@s20 6 68 Con dấu nặng nhất | yen 2000 quen 40 tim ono | ono
+> 住宅ローンのご相談ですね。{源泉徴収票|げんせんちょうしゅうひょう}と、頭金のご準備をお願いします。 = Anh muốn hỏi vay mua nhà ạ. Xin chuẩn bị phiếu khấu trừ thuế và tiền trả trước.
+# noi ono Ra ngân hàng hỏi chị Ono về khoản vay
+永住権をお持ちでない方は、頭金を二割お願いしております。 = Khách chưa có vĩnh trú thì chúng tôi xin trả trước hai mươi phần trăm ạ.
+! Giá 2.400.000 yên thì trả trước bao nhiêu? = 480.000 yên = 240.000 yên = 2.000.000 yên
+? Hỏi tiền trả hằng tháng
++ 毎月の返済は、いくらになりますか。 = Mỗi tháng phải trả bao nhiêu ạ?
+- 毎月の返事は、いくらになりますか。 = Mỗi tháng câu trả lời bao nhiêu tiền ạ? = 返事 là câu trả lời, trả nợ là 返済
+- 毎日の洗剤は、いくらになりますか。 = Mỗi ngày bột giặt bao nhiêu ạ? = 洗剤 là bột giặt
+一万二千円です。余裕のある月は、多めに返すこともできますよ。 = Mười hai nghìn yên ạ. Tháng nào dư dả thì trả thêm cũng được.
+t 住宅ローン じゅうたくローン khoản vay mua nhà
+t 頭金 あたまきん tiền trả trước
+t 返済 へんさい trả nợ
+t 永住権 えいじゅうけん quyền vĩnh trú
+# dat nhamua fudosan Ký hợp đồng mua nhà với cô Minami
+
+@s21 7 73 Đi lại dây điện nhà mình | yen 2500 quen 40 tim kuroki | kuroki
+> 自分の家の配線ば、他人にやらせる電気屋がおるか。材料持って行くけん。 = Thợ điện nào lại để người khác đi dây nhà mình. Tôi mang đồ nghề tới.
+# dat suanha ie Sửa nhà: đi lại dây điện, thay sàn, sơn tường
+# noi kuroki Cảm ơn anh Kuroki
+ほれ、点けてみい。お前が引いた線で、お前の家が光るったい。 = Này, bật thử đi. Dây chú kéo, nhà chú sáng.
+v Hùng gạt công tắc. Căn phòng năm mươi hai tuổi sáng lên một màu vàng ấm.
+? Nói với Kuroki
+* 黒木さんのおかげです。一杯、飲んでいきませんか。 = Nhờ anh Kuroki cả. Ở lại uống một ly không ạ? >> 待っとったぞ、その言葉ば！ = Chờ mãi câu đó đấy! ~cuoi
+* この線は、五十年もちますか。 = Dây này chạy được năm mươi năm không anh? >> もたせるのが、俺たちの仕事たい。 = Giữ cho nó chạy được là việc của tụi mình.
+! Ai đi dây cho ngôi nhà? = Hùng và Kuroki = Cô Minami = Bà chủ cũ
+t 点ける つける bật (đèn)
+t おかげ おかげ nhờ có (ai, điều gì)
+
+@s22 7 77 Tiệc mừng nhà mới | yen 3000 quen 50 tim linh | linh
+> 新築祝い、じゃなくて新居祝いしよう！みんなもう来る気だよ。 = Mình làm tiệc mừng nhà mới đi! Ai cũng định tới hết rồi đó.
+# mua nabe supa Mua bộ nguyên liệu lẩu ở siêu thị
+# mua hanataba hoa Mua một bó hoa để bàn
+# noi linh Đón Linh và mọi người
+わあ、縁側がある！ここで西瓜食べるの、夢だったんだ。 = Woa, có hiên nhà nè! Ngồi đây ăn dưa hấu là giấc mơ của mình luôn. ~cuoi
+tanaka: フンさんが最初に来た日、荷物は鞄一つだったのにねえ。 = Cái hôm Hùng mới tới, hành lý có mỗi một cái túi thôi ấy.
+? Đáp lời bà Tanaka
+* おばあさんの家が、日本での最初の家でした。 = Nhà của bà là ngôi nhà đầu tiên của cháu ở Nhật. >> …もう、泣かせないでちょうだい。 = …Thôi nào, đừng làm bà khóc. ~buon
+* 今度は、うちに泊まりに来てください。 = Lần tới bà qua nhà cháu ngủ lại nhé. >> あら、家賃は取らないでしょうね？ = Ôi, không thu tiền phòng của bà chứ? ~cuoi
+gen: おう、乾杯だ！空き家に明かりがついた日に！ = Nào, nâng ly! Mừng ngày căn nhà trống có ánh đèn!
+? Nâng ly
++ 乾杯！皆さん、ありがとうございます。 = Cạn ly! Cảm ơn mọi người.
+- 完敗！皆さん、ありがとうございます。 = Thua trắng! Cảm ơn mọi người. = 完敗 đọc cũng là かんぱい nhưng nghĩa là thua hoàn toàn
+- 乾物！皆さん、ありがとうございます。 = Đồ khô! Cảm ơn mọi người. = 乾物 là đồ khô
+t 新居 しんきょ nhà mới
+t 縁側 えんがわ hiên gỗ của nhà Nhật
+t 乾杯 かんぱい cạn ly
+
+@s23 7 81 Quán có tầng hai | yen 5000 quen 60 tim gen | gen
+> 二号店の話が来てるらしいな。欲張るな、まず一号店を本物にしろ。 = Nghe nói có người rủ mở quán thứ hai hả. Đừng tham, trước hết làm quán đầu cho ra quán đã.
+# dat tiem3 mise Xây tầng hai cho quán
+# noi gen Nói chuyện với bác Gen
+俺の店は四十年だ。続けるコツ、知りたいか。 = Quán bác bốn mươi năm rồi. Muốn biết bí quyết giữ quán không?
+? Hỏi bí quyết
++ はい、ぜひ教えてください。 = Vâng, bác dạy cháu với ạ.
+- いいえ、もう閉店します。 = Không, cháu đóng cửa quán rồi. = 閉店 là đóng cửa quán
+- はい、ぜひ払ってください。 = Vâng, bác trả tiền giúp cháu. = 払う là trả tiền
+昨日と同じ味を、今日も出す。それだけだ。それが一番、難しい。 = Hôm qua vị thế nào thì hôm nay vị thế ấy. Chỉ vậy thôi. Mà đó là điều khó nhất.
+! Điều khó nhất khi giữ quán là gì? = Giữ vị y như hôm qua = Đổi món mỗi ngày = Bán thật rẻ
+フン。お前はもう、この町の人間だ。 = Hùng này. Cháu giờ là người của phố này rồi. ~cuoi
+v Từ một cái túi xách ở sân ga, Hùng đã có nghề, có nhà, có quán. Phố Hinata vẫn còn nhiều đèn chưa thắp, và ngày mai vẫn còn khách chờ.
+t コツ こつ bí quyết, mẹo
+t 続ける つづける tiếp tục, giữ lâu dài

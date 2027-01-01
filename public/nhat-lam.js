@@ -13,5 +13,6 @@ window.NhatLam = function (X) {
   /* xe buýt, tàu điện, thuê xe đạp: nhat-dilai.js */ for (const id of ['bus', 'bus2', 'bus3', 'bus4', 'bus5', 'bus6']) DAT[id] = () => X.DILAI.di('bus', id); for (const id of ['tau2', 'tau4', 'tau5']) DAT[id] = () => X.DILAI.di('tau', id); for (let i = 1; i < 10; i++) DAT['thue' + i] = () => X.DILAI.thue();
   /* một ca ở công ty: bốn tình huống nối nhau, tính sao theo số câu nói đúng ngay lần đầu */
   async function ca(n) { let d = 0, t = 0; for (let i = 0; i < 4; i++) { const b = bai('kaisha'); t += b.filter(s => s[0] === 'h' || s[0] === 'q').length; d += await X.thoai(b, n, { quen: 0 }); } const k = t ? d / t : 1; return { sao: k > .88 ? 3 : k > .6 ? 2 : k > .3 ? 1 : 0, dung: d, sai: Math.max(0, t - d) }; }
-  return { lam: id => (DAT[id] ? DAT[id]() : null), ca, bai: noi };
+  /* một bài bất kỳ, trả [số câu đúng ngay, tổng số câu] */ async function dien9(id, n) { const b = bai(id), t = b.filter(s => s[0] === 'h' || s[0] === 'q').length; return [await X.thoai(b, n, { quen: 0 }), t]; }
+  return { dien9, lam: id => (DAT[id] ? DAT[id]() : null), ca, bai: noi };
 };

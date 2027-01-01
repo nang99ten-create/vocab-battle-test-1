@@ -81,5 +81,5 @@ window.NhatXe = (function () {
   };
   /* mũ bảo hiểm gắn vào đầu Hùng */
   function mu(mau = '#f4f4f0') { const g = new Group(), S = Gom(), v = new T.SphereGeometry(.182, 24, 16, 0, PI * 2, 0, PI * .6); v.scale(1, 1.08, 1.08); S.them('son', v, mau, 0, .168, -.008); { const d = new T.TorusGeometry(.174, .011, 6, 28); d.scale(1, 1.08, 1); S.them('mo', d, '#26282e', 0, .108, -.008, PI / 2); } S.cat([[.13, .2], [.215, .19, .235, .155], [.225, .15], [.13, .175]], .24, '#26282e', 'mo', .006); for (const s of [-1, 1]) S.cong([[s * .155, .1, .01], [s * .12, .02, .03], [0, -.005, .075]], .006, '#26282e', 'mo', 8, 5); { const d = new T.TorusGeometry(.19, .012, 5, 20, PI); S.them('son', d, '#e8502a', 0, .172, -.008, 0, PI / 2, 0); } return S.ra(g); }
-  return { KIEU, mu, dung(k, mau) { const q = KIEU[k] || KIEU.dap, x = q.dung(mau || q.mau); x.kieu = k; x.q = q; return x; } };
+  return { KIEU, mu, Gom, dung(k, mau) { const q = KIEU[k] || KIEU.dap, x = q.dung(mau || q.mau); x.kieu = k; x.q = q; return x; } };
 })();

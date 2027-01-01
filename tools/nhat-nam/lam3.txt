@@ -1,0 +1,214 @@
+@ryokan9
+khachtau: 予約した佐々木です。少し早く着いてしまって。 = Tôi là Sasaki đã đặt phòng. Tôi lỡ tới hơi sớm.
+? Tiếp khách bằng kính ngữ
++ 佐々木様ですね。お待ちしておりました。 = Ngài Sasaki phải không ạ. Chúng tôi đang chờ ngài.
+- 佐々木だね。待ってたよ。 = Sasaki hả. Chờ mãi đấy. = Với khách phải dùng 様 và お待ちしておりました
+- 佐々木様ですね。お待ちください、三日。 = Ngài Sasaki ạ. Xin chờ cho, ba ngày. = Ba ngày thì quá lâu
+khachtau: 荷物だけ、先に預かってもらえますか。 = Nhờ giữ hành lý trước được không?
+? Nhận hành lý
++ はい、お預かりいたします。 = Vâng, chúng tôi xin nhận giữ ạ.
+- はい、お断りいたします。 = Vâng, chúng tôi xin từ chối ạ. = 断る là từ chối
+- はい、いただきます。 = Vâng, tôi xin luôn ạ. = いただく là nhận về cho mình
+t 預かる あずかる giữ hộ
+t 予約 よやく đặt trước
+@ryokan9
+khachtau: 夕食は、何時からですか。 = Bữa tối từ mấy giờ vậy?
+? Trả lời lịch sự
++ 六時からでございます。お部屋にお持ちいたします。 = Từ sáu giờ ạ. Chúng tôi sẽ mang tới phòng.
+- 六時から。自分で取りに来て。 = Từ sáu giờ. Tự ra lấy đi. = Nói trống không với khách
+- 六時からでございます。お部屋をお持ちいたします。 = Từ sáu giờ ạ. Chúng tôi sẽ bê cái phòng tới. = お部屋に (tới phòng), không phải お部屋を
+khachtau: 実は、えびのアレルギーがあるんです。 = Thật ra tôi bị dị ứng tôm.
+? Xử lý
++ かしこまりました。板前に申し伝えます。 = Vâng ạ. Tôi sẽ báo lại với đầu bếp.
+- そうですか。えびは美味しいのに。 = Vậy à. Tôm ngon thế mà. = Dị ứng là chuyện nguy hiểm
+- かしこまりました。えびを二倍にします。 = Vâng ạ. Tôi cho tôm gấp đôi. = 二倍 là gấp đôi
+t 申し伝える もうしつたえる truyền đạt lại (khiêm nhường)
+t 板前 いたまえ đầu bếp món Nhật
+t アレルギー アレルギー dị ứng
+@ryokan9
+khachtau: すみません、部屋のエアコンが動かないんですが。 = Xin lỗi, điều hòa trong phòng không chạy.
+? Xin lỗi trước, xử lý sau
++ 大変申し訳ございません。すぐに確認いたします。 = Vô cùng xin lỗi quý khách. Tôi kiểm tra ngay ạ.
+- 私のせいじゃありません。 = Không phải lỗi của tôi. = Khách chỉ cần được giúp
+- 大変申し訳ございません。来年確認いたします。 = Vô cùng xin lỗi quý khách. Sang năm tôi kiểm tra ạ. = 来年 là năm sau
+v Là kỹ sư điện, bạn liếc qua là biết. Cái cầu dao nhỏ sau cửa bị nhảy.
+khachtau: あ、動いた！お兄さん、何者ですか。 = A, chạy rồi! Cậu là ai thế? ~cuoi
+t 申し訳ございません もうしわけございません vô cùng xin lỗi
+@ryokan9
+khachtau: 露天風呂は、どちらですか。 = Bồn tắm ngoài trời ở phía nào?
+? Chỉ đường
++ 廊下をまっすぐ行って、左手でございます。 = Đi thẳng hành lang, ở phía tay trái ạ.
+- 廊下をまっすぐ行って、左足でございます。 = Đi thẳng hành lang, là chân trái ạ. = 左足 là chân trái, phía tay trái là 左手
+- 廊下をまっすぐ寝て、左でございます。 = Nằm thẳng hành lang, bên trái ạ. = 寝る là ngủ
+khachtau: タオルは湯船に入れてもいいですか。 = Cho khăn vào bồn được không?
+? Nhắc nhẹ nhàng
++ 恐れ入りますが、湯船の外にお置きください。 = Xin thứ lỗi, quý khách để khăn ngoài bồn giúp ạ.
+- だめです。見て分かりませんか。 = Không được. Nhìn mà không biết à. = Nhắc khách thì mở đầu bằng 恐れ入りますが
+- はい、シャンプーもどうぞ。 = Vâng, cả dầu gội cũng cứ tự nhiên. = Không ai gội đầu trong bồn
+t 露天風呂 ろてんぶろ bồn tắm ngoài trời
+t 湯船 ゆぶね bồn tắm
+t 恐れ入りますが おそれいりますが xin thứ lỗi, nhưng
+@ryokan9
+kieu dt
+khachgoi: 来月の三連休、二名で空いていますか。 = Ba ngày nghỉ liền tháng sau, còn phòng cho hai người không?
+? Nghe điện thoại
++ お調べいたしますので、少々お待ちください。 = Để tôi kiểm tra, xin quý khách chờ một chút ạ.
+- ちょっと待ってて。 = Chờ tí. = Điện thoại khách mà nói vậy thì gay
+- お調べいたしますので、三年お待ちください。 = Để tôi kiểm tra, xin chờ ba năm ạ. = 少々 là một chút
+khachgoi: 貸切風呂も、お願いできますか。 = Nhờ đặt cả bồn tắm riêng được không?
+? Xác nhận lại
++ 二名様、貸切風呂付きでございますね。 = Hai khách, kèm bồn tắm riêng đúng không ạ.
+- 二名様、貸し自転車付きでございますね。 = Hai khách, kèm xe đạp thuê đúng không ạ. = Khách nói 貸切風呂
+- 十二名様、風邪付きでございますね。 = Mười hai khách, kèm cảm cúm đúng không ạ. = 風邪 là cảm, bồn tắm là 風呂
+t 三連休 さんれんきゅう ba ngày nghỉ liền nhau
+t 貸切 かしきり thuê riêng trọn chỗ
+@ryokan9
+khachtau: チェックアウトをお願いします。とても良かったです。 = Cho tôi trả phòng. Ở rất tuyệt.
+? Đáp lại
++ ありがとうございます。またのお越しをお待ちしております。 = Cảm ơn quý khách. Chúng tôi mong được đón quý khách lần nữa.
+- ありがとうございます。もう来ないでください。 = Cảm ơn quý khách. Xin đừng tới nữa. = Ngược hết ý
+- ありがとうございます。またの腰をお待ちしております。 = Cảm ơn quý khách. Chúng tôi chờ cái lưng của quý khách. = お越し là việc tới, 腰 là lưng
+khachtau: 駅まで歩くと、どのくらいですか。 = Đi bộ ra ga mất bao lâu?
+? Gợi ý cho khách
++ 二十分ほどです。よろしければ、送迎いたします。 = Khoảng hai mươi phút. Nếu tiện, chúng tôi xin đưa quý khách ra.
+- 二十分ほどです。よろしければ、走ってください。 = Khoảng hai mươi phút. Nếu tiện, xin chạy đi ạ. = 走る là chạy
+- 知りません。 = Không biết. = Ít nhất cũng nên hỏi giúp khách
+t お越し おこし việc tới (kính ngữ)
+t 送迎 そうげい đưa đón
+@ryokan9
+khachtau: 子供が熱を出したみたいで…近くに病院はありますか。 = Con tôi hình như bị sốt… Gần đây có bệnh viện không?
+? Việc gấp, nói rõ ràng
++ 車で五分の所にございます。すぐタクシーをお呼びします。 = Cách năm phút đi xe ạ. Tôi gọi taxi ngay.
+- 明日まで我慢してください。 = Xin ráng chịu tới mai. = Trẻ sốt thì không chờ được
+- 車で五分の所にございます。すぐ出前をお呼びします。 = Cách năm phút đi xe ạ. Tôi gọi đồ ăn ngay. = 出前 là gọi đồ ăn về
+okami: 氷枕と体温計も、お部屋へ。早いわね、よく気がつきました。 = Mang cả gối đá với nhiệt kế lên phòng. Nhanh đấy, cậu để ý giỏi lắm. ~cuoi
+t 体温計 たいおんけい nhiệt kế
+t 我慢 がまん chịu đựng
+@ryokan9
+okami: 今夜は外国のお客様です。館内の案内を、やさしい日本語でお願いね。 = Tối nay có khách nước ngoài. Cậu hướng dẫn trong nhà trọ bằng tiếng Nhật dễ hiểu nhé.
+? Đổi câu khó 「館内では履物をお脱ぎください」 sang câu dễ
++ ここで、くつをぬいでください。 = Xin cởi giày ở đây.
+- ここで、くつをたべてください。 = Xin ăn giày ở đây. = たべる là ăn
+- ここで、くつをはいてください。 = Xin đi giày vào ở đây. = Ngược lại, はく là đi vào
+okami: ええ、それが一番いいおもてなしね。 = Ừ, vậy mới là tiếp khách tốt nhất.
+! やさしい日本語 là gì? = Tiếng Nhật nói đơn giản cho ai cũng hiểu = Tiếng Nhật của trẻ con = Tiếng địa phương
+t 履物 はきもの giày dép
+t おもてなし おもてなし lòng hiếu khách
+@nong9
+ishikawa: 今日は田植えだ。苗は三本ずつ、まっすぐ植えろ。 = Hôm nay cấy lúa. Mạ ba cây một, cấy cho thẳng hàng.
+? Hỏi khoảng cách
++ 苗と苗の{間|あいだ}は、どのくらい空けますか。 = Giữa các khóm mạ để cách bao nhiêu ạ?
+- 苗と苗の{間|あいだ}は、何時に開けますか。 = Giữa các khóm mạ mấy giờ thì mở ạ? = 開ける là mở cửa, để cách là 空ける
+- 苗の名前は、何ですか。 = Cây mạ tên là gì ạ? = Hỏi vậy bác cười đấy
+ishikawa: 手のひら一つ分だ。腰が痛くなったら、遠くの山を見ろ。 = Một gang bàn tay. Đau lưng thì ngẩng lên nhìn núi.
+t 田植え たうえ cấy lúa
+t 苗 なえ cây mạ, cây giống
+@nong9
+ishikawa: 草むしりは、朝のうちに済ませるもんだ。 = Nhổ cỏ thì phải xong trong buổi sáng.
+? Hỏi lý do
++ どうして朝のうちがいいんですか。 = Sao làm buổi sáng thì tốt hơn ạ?
+- どうして朝の家がいいんですか。 = Sao nhà buổi sáng thì tốt hơn ạ? = うち ở đây là "trong lúc", không phải nhà
+- どうして草は怒るんですか。 = Sao cỏ lại giận ạ? = 怒る là giận
+ishikawa: {土|つち}が湿ってて、根っこごと抜ける。昼は暑さで倒れるぞ。 = Đất còn ẩm, nhổ được cả rễ. Trưa thì nóng lăn ra đấy.
+! Vì sao nhổ cỏ buổi sáng? = Đất ẩm, rễ dễ lên và đỡ nóng = Cỏ ngủ dậy muộn = Chợ mở buổi chiều
+t 草むしり くさむしり nhổ cỏ
+t 根っこ ねっこ rễ cây
+@nong9
+ishikawa: トマトは、へたまで真っ赤になったのから採れ。 = Cà chua thì hái quả đỏ tới tận cuống trước.
+? Nhắc lại cho chắc
++ 青いのは、残しておくんですね。 = Quả còn xanh thì để lại đúng không ạ.
+- 青いのは、全部食べるんですね。 = Quả còn xanh thì ăn hết đúng không ạ. = Bác bảo để lại mà
+- 青い空は、残しておくんですね。 = Trời xanh thì để lại đúng không ạ. = 空 là bầu trời
+ishikawa: そうだ。傷がついたのは、売らずに持って帰れ。味は同じだ。 = Đúng. Quả bị dập thì đừng bán, mang về mà ăn. Vị y như nhau. ~cuoi
+t 収穫 しゅうかく thu hoạch
+t 傷 きず vết dập, vết thương
+@nong9
+ishikawa: 鳥よけの網を張る。そっちの端を引っ張ってくれ。 = Giăng lưới chống chim. Kéo đầu bên kia giúp bác.
+? Báo đã kéo xong
++ これでいいですか。もう少し強く引きますか。 = Vậy được chưa ạ? Kéo mạnh thêm chút nữa không ạ?
+- これでいいですか。もう少し強く{弾|ひ}きますか。 = Vậy được chưa ạ? Chơi đàn mạnh hơn chút không ạ? = 弾く là chơi đàn, kéo là 引く
+- 網は美味しいですか。 = Lưới có ngon không ạ? = Lưới không ăn được
+ishikawa: それでいい。雀との戦いは、父の代からだ。 = Được rồi. Cuộc chiến với chim sẻ có từ đời cha bác.
+t 網 あみ lưới
+t 雀 すずめ chim sẻ
+@nong9
+ishikawa: 直売所に出す野菜に、値札を書いてくれ。 = Viết bảng giá cho rau đem ra quầy bán giúp bác.
+? Viết câu mời mua
++ 今朝採れました。一袋百円です。 = Mới hái sáng nay. Một túi 100 yên.
+- 今朝疲れました。一袋百円です。 = Sáng nay mệt rồi. Một túi 100 yên. = 疲れる là mệt, được hái là 採れる
+- 去年採れました。一袋百円です。 = Hái từ năm ngoái. Một túi 100 yên. = 去年 là năm ngoái
+ishikawa: 「生産者、石川とフン」と書いとけ。逃げられんぞ。 = Ghi thêm "người trồng: Ishikawa và Hùng". Hết trốn nhé. ~cuoi
+t 直売所 ちょくばいじょ quầy bán thẳng của nông dân
+t 値札 ねふだ bảng giá
+t 生産者 せいさんしゃ người sản xuất
+@nong9
+ishikawa: 耕うん機の調子が悪い。電気屋、見てくれるか。 = Máy xới đất trục trặc. Thợ điện xem giúp bác được không?
+? Hỏi triệu chứng
++ いつから、どんな音がしますか。 = Từ khi nào, kêu như thế nào ạ?
+- いつから、どんな歌が好きですか。 = Từ khi nào, bác thích bài hát nào ạ? = 歌 là bài hát
+- いつから、眠っていますか。 = Nó ngủ từ khi nào ạ? = 眠る là ngủ
+ishikawa: 昨日から、カタカタと。…直った？礼は米でいいか。 = Từ hôm qua, cứ lạch cạch. …Chạy rồi à? Trả công bằng gạo được không? ~cuoi
+t 耕うん機 こううんき máy xới đất
+t 調子 ちょうし tình trạng
+@giaocua
+khachgoi: はーい、どちら様ですか。 = Vâng, ai đấy ạ?
+? Trả lời qua chuông cửa
++ 郵便局です。お荷物をお届けに参りました。 = Bưu điện ạ. Tôi mang hàng tới giao.
+- 泥棒です。お荷物をもらいに参りました。 = Trộm đây ạ. Tôi tới lấy hàng. = 泥棒 là kẻ trộm
+- 郵便局です。お荷物を忘れました。 = Bưu điện ạ. Tôi quên hàng rồi. = 忘れる là quên
+t お届け おとどけ giao tới
+@giaocua
+khachgoi: 今、手が離せないんです。玄関の前に置いてもらえますか。 = Giờ tôi đang dở tay. Để trước cửa giúp được không?
+? Trả lời
++ かしこまりました。玄関の前に置いておきます。 = Vâng ạ. Tôi để trước cửa.
+- かしこまりました。冷蔵庫の中に置いておきます。 = Vâng ạ. Tôi để trong tủ lạnh. = 冷蔵庫 là tủ lạnh
+- かしこまりました。手を離してください。 = Vâng ạ. Xin buông tay ra. = 手が離せない là đang bận dở tay
+t 手が離せない てがはなせない đang dở tay
+t 玄関 げんかん cửa ra vào, lối vào
+@giaocua
+khachgoi: 代金引換ですよね。いくらですか。 = Hàng này trả tiền khi nhận nhỉ. Bao nhiêu vậy?
+? Trả lời
++ 三千五百円です。お釣りはございます。 = Ba nghìn năm trăm yên ạ. Tôi có tiền thối.
+- 三千五百円です。お釣りは魚です。 = Ba nghìn năm trăm yên ạ. Tiền thối là cá. = 釣り là câu cá, お釣り là tiền thối
+- 無料です。全部食べてください。 = Miễn phí ạ. Mời ăn hết. = Hàng này phải thu tiền
+t 代金引換 だいきんひきかえ trả tiền khi nhận hàng
+t お釣り おつり tiền thối
+@giaocua
+v Bấm chuông hai lần, không ai trả lời.
+? Chọn việc nên làm
++ 不在票をポストに入れます。 = Bỏ giấy báo vắng nhà vào hòm thư.
+- 窓から荷物を投げます。 = Ném hàng qua cửa sổ. = 投げる là ném
+- 荷物を開けて食べます。 = Mở hàng ra ăn. = Mất việc ngay
+t 不在票 ふざいひょう giấy báo đã tới mà vắng nhà
+t 再配達 さいはいたつ giao lại
+@giaocua
+khachgoi: これ、うちの荷物じゃないです。お隣の中村さんですよ。 = Cái này không phải của nhà tôi. Của nhà Nakamura bên cạnh đấy.
+? Xin lỗi
++ 大変失礼いたしました。お隣に届けます。 = Tôi vô cùng xin lỗi. Tôi sẽ giao sang nhà bên.
+- じゃあ、あげます。 = Vậy cho chị luôn. = Không được cho hàng của người khác
+- お隣は、誰もいませんよ。 = Nhà bên không có ai đâu. = Chưa thử mà
+t お隣 おとなり nhà bên cạnh
+@giaocua
+khachgoi: 時間指定、十四時から十六時でしたよね。ぴったり！ = Tôi hẹn giờ từ mười bốn tới mười sáu giờ nhỉ. Đúng phóc!
+? Xin chữ ký
++ こちらに、サインをお願いします。 = Xin ký vào đây giúp tôi ạ.
+- こちらに、ワインをお願いします。 = Cho tôi rượu vang vào đây ạ. = ワイン là rượu vang
+- こちらに、サイを連れてきてください。 = Xin dắt con tê giác tới đây ạ. = サイ là con tê giác
+t 時間指定 じかんしてい hẹn giờ nhận hàng
+t ぴったり ぴったり vừa khít
+@giaocua
+khachgoi: 重い！水が二十四本です。中まで運んでもらえると助かります。 = Nặng quá! Hai mươi tư chai nước. Bê vào trong giúp thì tốt quá.
+? Trả lời
++ はい、台所まで運びましょうか。 = Vâng, tôi bê vào tận bếp nhé?
+- はい、海まで運びましょうか。 = Vâng, tôi bê ra tận biển nhé? = 海 là biển
+- いいえ、全部飲んでください。 = Không, mời uống hết đi ạ. = 飲む là uống
+t 運ぶ はこぶ bê, chở
+t 台所 だいどころ bếp
+@giaocua
+khachgoi: あの、箱がつぶれてるんですけど…。 = Này, cái hộp bị bẹp rồi…
+? Xử lý
++ 申し訳ございません。中身を一緒に確認させてください。 = Xin lỗi quý khách. Cho tôi cùng kiểm tra bên trong ạ.
+- 前からつぶれていました。 = Nó bẹp sẵn từ trước. = Đổ lỗi thì khách càng giận
+- 中身は空気です。 = Bên trong là không khí. = Sao biết được
+t つぶれる つぶれる bị bẹp
+t 中身 なかみ thứ bên trong

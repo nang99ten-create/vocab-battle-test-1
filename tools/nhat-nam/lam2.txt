@@ -1,0 +1,475 @@
+@hello
+hello: ハローワークへようこそ。お仕事をお探しですか。 = Chào mừng tới Hello Work. Anh tìm việc ạ?
+? Nói lý do tới
++ はい。今の仕事のほかに、できる仕事を見たいです。 = Vâng. Ngoài việc hiện tại, tôi muốn xem việc nào mình làm được.
+- はい。今の仕事のほかに、できる上司を見たいです。 = Vâng. Ngoài việc hiện tại, tôi muốn xem sếp nào làm được. = 上司 là sếp
+- いいえ。今日の天気を見たいです。 = Không. Tôi muốn xem thời tiết hôm nay. = Đây là nơi tìm việc mà
+hello: こちらが「求人票」です。時給、時間、場所をよく見てくださいね。 = Đây là "phiếu tuyển người". Anh xem kỹ lương giờ, giờ làm và địa điểm nhé.
+! 求人票 là gì? = Phiếu ghi thông tin tuyển người = Phiếu lương = Vé tàu
+hello: 気になる仕事があれば、私が電話で面接をお願いします。 = Có việc nào vừa ý, tôi sẽ gọi điện xin phỏng vấn giúp anh.
+t 求人票 きゅうじんひょう phiếu thông tin tuyển dụng
+t 面接 めんせつ phỏng vấn
+t 勤務時間 きんむじかん giờ làm việc
+@pv_dien
+kieu dt
+yamamoto: 山本です。うちに戻って、腰を据えてやってくれるんですね。 = Yamamoto đây. Cậu muốn quay về làm nghiêm túc ở chỗ chúng tôi à.
+? Trả lời
++ はい。電気の仕事を、もっと深く学びたいです。 = Vâng. Em muốn học sâu hơn về nghề điện ạ.
+- はい。電気の仕事を、もっと安く売りたいです。 = Vâng. Em muốn bán nghề điện rẻ hơn ạ. = 売る là bán
+- はい。電気の仕事を、もう忘れたいです。 = Vâng. Em muốn quên nghề điện rồi ạ. = 忘れる là quên
+yamamoto: 分かりました。明日から、あなたを主担当にします。 = Tôi hiểu rồi. Từ mai cậu là người phụ trách chính. ~cuoi
+t 主担当 しゅたんとう người phụ trách chính
+@pv_bep
+kieu dt
+kondo: 近藤だ。本気で{料理人|りょうりにん}になりてえのか。 = Kondo đây. Cháu muốn làm đầu bếp thật à?
+? Trả lời thật lòng
+* はい。食べた人の顔が見える仕事がしたいです。 = Vâng. Cháu muốn làm nghề thấy được khuôn mặt người ăn. >> いい答えだ。うちの厨房は、客席がよく見える。 = Câu trả lời hay. Bếp quán tôi nhìn rõ chỗ khách ngồi. ~cuoi
+* はい。いつか自分の店の味を作りたいです。 = Vâng. Một ngày nào đó cháu muốn tạo ra vị của quán mình. >> なら盗め。教えるより早い。 = Vậy thì học lỏm đi. Nhanh hơn chờ dạy.
+kondo: 朝は九時、まかない付き。爪は短く切って来い。 = Sáng chín giờ, có cơm nhân viên. Cắt móng tay ngắn rồi tới.
+! まかない là gì? = Bữa ăn quán nấu cho nhân viên = Tiền thưởng = Đồng phục
+t 料理人 りょうりにん đầu bếp
+t まかない まかない bữa ăn quán nấu cho nhân viên
+@pv_giao
+kieu dt
+takahashi: 高橋です！配達の仕事ですね。道は得意ですか。 = Takahashi đây! Bạn xin việc giao hàng nhỉ. Bạn có rành đường không?
+? Trả lời
++ はい。地図を読むのは得意です。 = Vâng. Tôi đọc bản đồ giỏi.
+- はい。地図を食べるのは得意です。 = Vâng. Tôi ăn bản đồ giỏi. = 読む là đọc
+- いいえ。いつも反対に行きます。 = Không. Tôi toàn đi ngược đường. = Vậy khó nhận lắm
+takahashi: 一番大事なのは、速さより安全です。荷物より、あなたが大事ですから。 = Quan trọng nhất là an toàn hơn tốc độ. Vì bạn quan trọng hơn kiện hàng.
+! Điều quan trọng nhất là gì? = An toàn = Tốc độ = Kiện hàng to
+t 配達 はいたつ giao hàng
+t 得意 とくい giỏi, sở trường
+@pv_ryokan
+kieu dt
+okami: 湯けむり荘でございます。フロントのお仕事をご希望ですね。 = Nhà trọ Yukemuri xin nghe. Cậu muốn làm ở quầy lễ tân nhỉ.
+? Trả lời lịch sự
++ はい。敬語を勉強しながら、働かせていただきたいです。 = Vâng. Tôi xin được vừa học kính ngữ vừa làm ạ.
+- うん。敬語とか、よく分かんないけど。 = Ừ. Kính ngữ thì cũng chả rõ lắm. = Nói trống không với bà chủ
+- はい。温泉に入りながら、寝かせていただきたいです。 = Vâng. Tôi xin được vừa tắm vừa ngủ ạ. = 寝る là ngủ
+okami: まあ、頼もしい。お客様の前では「ございます」を忘れずに。 = Ồ, đáng tin thật. Trước mặt khách đừng quên "gozaimasu". ~cuoi
+t 敬語 けいご kính ngữ
+t フロント フロント quầy lễ tân
+@pv_cafe
+kieu dt
+kimura: 木村です。…コーヒーは、好きですか。 = Kimura đây. …Anh có thích cà phê không?
+? Trả lời
+* はい。ベトナムでは、練乳を入れて飲みます。 = Có ạ. Ở Việt Nam thì uống với sữa đặc. >> …今度、作り方を教えてください。うちの新しい品にしたい。 = …Lần tới chỉ tôi cách pha nhé. Tôi muốn đưa vào thực đơn. ~cuoi
+* 苦いのはまだ苦手ですが、香りが好きです。 = Vị đắng thì chưa quen, nhưng em thích mùi thơm ạ. >> …正直ですね。香りが分かれば、{淹|い}れられます。 = …Thật thà đấy. Nhận ra mùi thơm là pha được.
+t 練乳 れんにゅう sữa đặc
+t 淹れる いれる pha (trà, cà phê)
+t 香り かおり mùi thơm
+@pv_nong
+kieu dt
+ishikawa: 石川だ。朝は早いぞ。四時半だ。起きられるか。 = Ishikawa đây. Sáng sớm đấy. Bốn rưỡi. Dậy nổi không?
+? Trả lời
++ はい。早起きは慣れています。 = Vâng. Cháu quen dậy sớm rồi ạ.
+- はい。四時半に寝ます。 = Vâng. Bốn rưỡi cháu đi ngủ ạ. = 寝る là ngủ, dậy là 起きる
+- はい。夕方の四時半ですね。 = Vâng. Bốn rưỡi chiều nhỉ. = Bác nói buổi sáng mà
+ishikawa: 長靴と帽子は貸してやる。腰だけは、自分のを大事にしろ。 = Ủng với mũ thì cho mượn. Chỉ cái lưng là phải tự giữ. ~cuoi
+t 早起き はやおき dậy sớm
+t 長靴 ながぐつ ủng
+@muaxe
+jitensha: いらっしゃい。どんな自転車をお探しですか。 = Mời vào. Anh tìm xe đạp kiểu nào?
+? Nói nhu cầu
++ 通勤に使う、丈夫なのがいいです。 = Tôi muốn loại bền, dùng để đi làm.
+- 通勤に使う、上手なのがいいです。 = Tôi muốn loại giỏi, dùng để đi làm. = 上手 là giỏi, bền là {丈夫|じょうぶ}
+- 通勤に使う、静かな人がいいです。 = Tôi muốn người yên tĩnh, dùng để đi làm. = Đang mua xe mà
+jitensha: サドルの高さを合わせますね。足の先が地面に着くくらいが安全です。 = Để tôi chỉnh độ cao yên. Mũi chân chạm đất là an toàn.
+! Chỉnh yên tới mức nào là an toàn? = Mũi chân chạm đất = Chân không chạm đất = Cao nhất
+jitensha: 鍵は二つ掛けてくださいね。それと、ブレーキは月に一度見せに来てください。 = Khóa hai khóa nhé. Với lại mỗi tháng ghé cho tôi xem phanh một lần.
+t 通勤 つうきん đi làm
+t 丈夫 じょうぶ bền, chắc
+t 鍵を掛ける かぎをかける khóa lại
+@muaxe
+jitensha: 電動アシストは、坂でも楽ですよ。電池は夜、家で充電してください。 = Xe trợ lực điện thì lên dốc cũng nhàn. Pin thì tối sạc ở nhà.
+? Hỏi một lần sạc đi được bao xa
++ 一回の充電で、何キロ走れますか。 = Sạc một lần đi được bao nhiêu cây số?
+- 一回の授業で、何キロ走れますか。 = Một tiết học đi được bao nhiêu cây số? = 授業 là tiết học
+- 一回の充電で、何歳になりますか。 = Sạc một lần thì mấy tuổi? = 何歳 là mấy tuổi
+jitensha: 五十キロくらいです。冬は少し短くなります。 = Khoảng năm mươi cây số. Mùa đông thì ngắn hơn chút.
+! Khi nào pin đi được ngắn hơn? = Mùa đông = Mùa xuân = Ban đêm
+t 充電 じゅうでん sạc pin
+t 電池 でんち pin
+t 坂 さか con dốc
+@muatruot
+jitensha: 電動キックボードは、十六歳から乗れます。免許は要りませんが、法律は守ってくださいね。 = Xe trượt điện thì từ mười sáu tuổi đi được. Không cần bằng, nhưng phải giữ đúng luật nhé.
+jitensha: 車道の左を、時速二十キロまで。ナンバープレートと保険が必要です。 = Đi bên trái lòng đường, tối đa hai mươi cây số một giờ. Cần biển số và bảo hiểm.
+! Xe này chạy tối đa bao nhiêu? = 20 km/h = 30 km/h = 60 km/h
+? Hỏi về mũ
++ ヘルメットは、かぶったほうがいいですか。 = Tôi có nên đội mũ bảo hiểm không?
+- ヘルメットは、食べたほうがいいですか。 = Tôi có nên ăn mũ bảo hiểm không? = 食べる là ăn, đội là かぶる
+- ヘルメットは、脱いだほうがいいですか。 = Tôi có nên cởi mũ bảo hiểm ra không? = 脱ぐ là cởi
+jitensha: 努力義務ですが、ぜひかぶってください。お酒を飲んだら、絶対に乗らないこと！ = Luật chỉ khuyến khích, nhưng xin anh hãy đội. Đã uống rượu thì tuyệt đối không được đi!
+t 法律 ほうりつ pháp luật
+t 保険 ほけん bảo hiểm
+t 時速 じそく tốc độ mỗi giờ
+@muamay
+chuko: いらっしゃい！原付かい？うちのは全部、自分で直した車だ。 = Mời vào! Xe máy nhỏ à? Xe ở đây toàn do tự tay tôi sửa.
+? Hỏi xe đã đi bao nhiêu
++ 走行距離は、どのくらいですか。 = Xe đã chạy bao nhiêu cây số rồi ạ?
+- 走行距離は、何時ですか。 = Số cây số là mấy giờ ạ? = 何時 là mấy giờ
+- 徒歩距離は、どのくらいですか。 = Đi bộ mất bao xa ạ? = 徒歩 là đi bộ
+chuko: {八千|はっせん}キロ。タイヤとオイルは新しくしといた。 = Tám nghìn cây. Lốp với dầu nhớt tôi thay mới rồi.
+! Cái gì đã được thay mới? = Lốp và dầu nhớt = Động cơ = Yên xe
+chuko: 自賠責保険は義務だ。これがないと、道を走れないぞ。 = Bảo hiểm trách nhiệm là bắt buộc. Không có thì không được chạy ngoài đường đâu.
+t 走行距離 そうこうきょり số cây số đã chạy
+t 中古 ちゅうこ đồ cũ, xe cũ
+t 義務 ぎむ nghĩa vụ, bắt buộc
+@muaoto
+chuko: 軽を探してるんだって？小さいけど、税金も燃料代も安いぞ。 = Nghe nói tìm xe hạng nhẹ hả? Nhỏ thôi nhưng thuế với tiền xăng đều rẻ.
+? Hỏi về đăng kiểm
++ 車検は、いつまで残っていますか。 = Đăng kiểm còn hạn tới khi nào ạ?
+- 車検は、いつまで眠っていますか。 = Đăng kiểm còn ngủ tới khi nào ạ? = 眠る là ngủ
+- 試験は、いつまで残っていますか。 = Kỳ thi còn tới khi nào ạ? = 試験 là kỳ thi, đăng kiểm là 車検
+chuko: 一年半ある。住民票と印鑑を持ってきてくれれば、手続きはうちでやる。 = Còn một năm rưỡi. Mang giấy cư trú với con dấu tới là thủ tục bên tôi lo.
+! Cần mang gì để làm thủ tục? = Giấy cư trú và con dấu = Bằng đại học = Ảnh cưới
+chuko: 駐車場は決まってるか？よし。じゃ、鍵だ。大事に乗ってやってくれ。 = Có chỗ đậu xe chưa? Tốt. Vậy chìa khóa đây. Đi giữ gìn nhé. ~cuoi
+t 車検 しゃけん đăng kiểm xe
+t 税金 ぜいきん tiền thuế
+t 手続き てつづき thủ tục
+@doxang
+nvxang: いらっしゃいませ！レギュラーですか、ハイオクですか。 = Kính chào quý khách! Xăng thường hay xăng cao cấp ạ?
+? Gọi đổ xăng
++ レギュラー、満タンでお願いします。 = Xăng thường, đổ đầy giúp tôi.
+- レギュラー、満腹でお願いします。 = Xăng thường, cho no bụng giúp tôi. = 満腹 là no bụng, đầy bình là 満タン
+- 軽油、満タンでお願いします。 = Dầu diesel, đổ đầy giúp tôi. = 軽油 là dầu diesel, đổ nhầm là hỏng máy
+nvxang: かしこまりました。窓をお拭きしますね。 = Vâng ạ. Để tôi lau kính nhé.
+t 満タン まんタン đầy bình
+t 軽油 けいゆ dầu diesel
+@doxang
+nvxang: セルフサービスです。静電気を取ってから、給油してください。 = Trạm tự phục vụ ạ. Anh khử tĩnh điện rồi hãy bơm xăng.
+! Trước khi bơm xăng phải làm gì? = Khử tĩnh điện = Bật nhạc = Nổ máy
+nvxang: 赤いノズルがレギュラー、緑が軽油です。間違えないでくださいね。 = Vòi đỏ là xăng thường, xanh lá là diesel. Đừng nhầm nhé.
+? Xác nhận
++ 赤いノズルですね。分かりました。 = Vòi đỏ nhỉ. Tôi hiểu rồi.
+- 緑のノズルですね。分かりました。 = Vòi xanh lá nhỉ. Tôi hiểu rồi. = Xanh lá là diesel
+- 青い空ですね。分かりました。 = Trời xanh nhỉ. Tôi hiểu rồi. = 空 là bầu trời
+t 静電気 せいでんき tĩnh điện
+t 給油 きゅうゆ bơm xăng
+@doxang
+nvxang: タイヤの空気、少し減ってますね。入れておきましょうか。 = Lốp hơi non rồi. Để tôi bơm thêm nhé?
+? Trả lời
++ はい、お願いします。助かります。 = Vâng, nhờ anh. Đỡ cho tôi quá.
+- いいえ、空気を読んでください。 = Không, anh hãy đọc không khí đi. = 空気を読む là tinh ý, hiểu tình thế
+- はい、タイヤを食べてください。 = Vâng, mời anh ăn lốp xe. = 食べる là ăn
+nvxang: 空気圧は、月に一回見るといいですよ。燃費も良くなります。 = Áp suất lốp mỗi tháng nên xem một lần. Xe cũng đỡ hao xăng.
+t 空気圧 くうきあつ áp suất lốp
+t 燃費 ねんぴ mức hao xăng
+@thimay
+menkyo: 受付です。原付の学科試験ですね。まず視力検査をします。 = Quầy tiếp nhận đây. Anh thi lý thuyết xe máy nhỏ nhỉ. Trước hết kiểm tra mắt.
+menkyo: この輪の、切れている所はどこですか。 = Vòng tròn này hở ở chỗ nào?
+? Vòng hở về bên phải. Trả lời
++ 右です。 = Bên phải ạ.
+- 左です。 = Bên trái ạ. = Chỗ hở ở bên phải mà
+- 輪です。 = Là cái vòng ạ. = Người ta hỏi chỗ hở
+menkyo: 結構です。問題は○か×で答えてください。九割以上で合格です。 = Được rồi. Câu hỏi trả lời bằng đúng hoặc sai. Từ chín mươi phần trăm là đỗ.
+t 視力検査 しりょくけんさ kiểm tra thị lực
+t 学科試験 がっかしけん thi lý thuyết
+t 九割 きゅうわり chín mươi phần trăm
+@daumay
+menkyo: 合格です。この後、原付講習を受けてください。実際に乗る練習です。 = Anh đỗ rồi. Sau đây xin học buổi thực hành xe máy nhỏ. Là tập chạy thật.
+? Hỏi phải mang gì
++ 長袖と手袋は、必要ですか。 = Có cần áo dài tay với găng tay không ạ?
+- 長袖と手紙は、必要ですか。 = Có cần áo dài tay với lá thư không ạ? = 手紙 là lá thư, găng tay là 手袋
+- 半袖とサンダルでいいですか。 = Áo cộc tay với dép lê được không ạ? = Ngã là trầy hết
+menkyo: はい。転んだ時に体を守ります。…よくできました。免許証です。 = Có chứ. Nó bảo vệ người lúc ngã. …Tốt lắm. Bằng lái của anh đây. ~cuoi
+v Trên tấm bằng có ảnh Hùng, hơi cứng mặt. Chữ 原付 nằm gọn trong một ô nhỏ.
+t 講習 こうしゅう khóa học ngắn
+t 長袖 ながそで áo dài tay
+t 免許証 めんきょしょう bằng lái (tấm thẻ)
+@thioto
+menkyo: 外免切替ですね。ベトナムで免許を取ってから、三か月以上住んでいましたか。 = Anh đổi bằng nước ngoài nhỉ. Sau khi lấy bằng ở Việt Nam, anh có ở đó từ ba tháng trở lên không?
+? Trả lời
++ はい。免許を取ってから、二年ベトナムにいました。 = Vâng. Lấy bằng xong tôi ở Việt Nam hai năm.
+- はい。免許を取ってから、二分ベトナムにいました。 = Vâng. Lấy bằng xong tôi ở Việt Nam hai phút. = 二分 là hai phút
+- いいえ。免許は友達のです。 = Không. Bằng là của bạn tôi. = Dùng bằng người khác là phạm pháp
+menkyo: では、知識確認です。五十問のうち、四十五問正解で合格です。今日は練習用に短くしてあります。 = Vậy tới phần kiểm tra kiến thức. Đúng bốn mươi lăm trong năm mươi câu là đỗ. Hôm nay rút ngắn để luyện.
+! Đúng bao nhiêu câu thì đỗ? = 45 trong 50 = 30 trong 50 = 50 trong 50
+t 知識 ちしき kiến thức
+t 正解 せいかい câu trả lời đúng
+@lailai
+menkyo: 次は技能です。コースを走ります。止まれの標識では、必ず完全に止まってください。 = Tiếp theo là thực hành. Chạy một vòng. Gặp biển "dừng lại" thì nhất định phải dừng hẳn.
+? Trước khi lên xe thì nói gì
++ 車の前と後ろを確認します。 = Tôi kiểm tra phía trước và sau xe.
+- 車の前と後ろを洗濯します。 = Tôi giặt phía trước và sau xe. = 洗濯 là giặt
+- すぐ出発します。 = Tôi xuất phát luôn. = Không kiểm tra là bị trừ điểm
+menkyo: はい、どうぞ。左側通行ですよ。速度は四十キロまで。 = Vâng, mời anh. Đi bên trái nhé. Tốc độ tới bốn mươi cây.
+t 完全に止まる かんぜんにとまる dừng hẳn
+t 左側通行 ひだりがわつうこう lưu thông bên trái
+t 確認 かくにん kiểm tra, xác nhận
+@dauoto
+menkyo: お疲れ様でした。確認が丁寧で、とてもよかったです。合格です。 = Anh vất vả rồi. Quan sát kỹ, rất tốt. Anh đỗ. ~cuoi
+v Cô phụ trách đưa tấm bằng mới. Giờ nó có thêm chữ 普通, được lái ô tô thường và cả xe máy nhỏ.
+menkyo: 初心者と同じ気持ちで、ゆずり合って走ってくださいね。 = Anh cứ giữ tâm thế như người mới, nhường nhau mà chạy nhé.
+! Bằng mới lái được gì? = Ô tô thường và xe máy nhỏ = Chỉ xe đạp = Xe buýt
+t 普通免許 ふつうめんきょ bằng lái xe ô tô thường
+t 初心者 しょしんしゃ người mới
+t ゆずり合う ゆずりあう nhường nhau
+@nhake
+minami: こちらの部屋、{角部屋|かどべや}で二面採光です。風もよく通ります。 = Căn này là căn góc, lấy sáng hai mặt. Gió cũng thoáng.
+? Hỏi chuyện tiếng ồn
++ 上の階の足音は、聞こえますか。 = Có nghe tiếng chân tầng trên không ạ?
+- 上の階の足跡は、食べられますか。 = Dấu chân tầng trên ăn được không ạ? = 足跡 là dấu chân
+- 上の階の歌手は、誰ですか。 = Ca sĩ tầng trên là ai ạ? = 歌手 là ca sĩ
+minami: 鉄筋コンクリートなので、ほとんど聞こえません。 = Nhà bê tông cốt thép nên hầu như không nghe.
+minami: では、契約の前に「重要事項説明」をします。大事なので、ゆっくり読みますね。 = Vậy trước khi ký, tôi đọc phần "giải thích điều quan trọng". Quan trọng lắm nên tôi đọc chậm nhé.
+minami: 楽器とペットは禁止。退去は一か月前に連絡。更新は二年ごとです。 = Cấm nhạc cụ và thú nuôi. Dọn đi thì báo trước một tháng. Hai năm gia hạn một lần.
+! Muốn dọn đi phải báo trước bao lâu? = Một tháng = Một ngày = Hai năm
+? Hỏi chỗ chưa hiểu
++ 「更新」とは、どういう意味ですか。 = "Koushin" nghĩa là gì ạ?
+- 「更新」とは、どういう味ですか。 = "Koushin" có vị gì ạ? = 味 là vị, nghĩa là 意味
+- 「更新」とは、どういう犬ですか。 = "Koushin" là giống chó gì ạ? = 犬 là chó
+minami: 契約を延ばすことです。よく聞いてくれました。ここに署名と印鑑をお願いします。 = Là kéo dài hợp đồng. Anh hỏi đúng lắm. Xin ký tên và đóng dấu ở đây.
+t 重要事項 じゅうようじこう điều quan trọng (trong hợp đồng)
+t 更新 こうしん gia hạn
+t 退去 たいきょ dọn đi
+t 署名 しょめい chữ ký
+@xemnha
+minami: ここです。庭の柿の木、まだ実がなるんですよ。 = Đây rồi. Cây hồng trong vườn vẫn còn ra quả đấy.
+v Cửa kéo kêu cọt kẹt. Trong nhà có mùi chiếu cũ và ánh nắng nằm dài trên sàn gỗ.
+minami: 柱のこの線、見てください。お子さんの背の高さです。 = Anh nhìn mấy vạch trên cột này. Là chiều cao của bọn trẻ.
+? Nói cảm nghĩ
+* この柱は、残したいです。 = Em muốn giữ lại cây cột này. >> …持ち主の方が、一番喜ぶ言葉です。 = …Đó là câu chủ nhà vui nhất khi nghe được. ~cuoi
+* 床は直したほうがいいですね。 = Sàn thì nên sửa anh nhỉ. >> ええ。歩くと、歌いますから。 = Vâng. Đi lên là nó hát mà. ~cuoi
+minami: 床下も見ますか。湿気がないか、確認しましょう。 = Anh xem cả gầm sàn không? Mình kiểm tra xem có ẩm không.
+! Xem gầm sàn để làm gì? = Kiểm tra có bị ẩm không = Tìm kho báu = Cất xe đạp
+t 柱 はしら cây cột
+t 床下 ゆかした gầm sàn
+t 湿気 しっけ hơi ẩm
+t 柿 かき quả hồng
+@nhamua
+minami: いよいよ売買契約です。手付金と、契約書、印鑑。全部そろいましたね。 = Cuối cùng cũng tới lúc ký mua bán. Tiền đặt cọc, hợp đồng, con dấu. Đủ cả rồi nhỉ.
+minami: 「ローン特約」があるので、もし審査に落ちたら、契約は無かったことになります。 = Có "điều khoản vay vốn", nên nếu ngân hàng không duyệt thì hợp đồng coi như không có.
+! Ngân hàng không duyệt vay thì sao? = Hợp đồng coi như không có = Mất nhà lẫn tiền = Phải trả gấp đôi
+? Xác nhận
++ その場合、手付金は戻ってきますか。 = Trường hợp đó, tiền cọc có được trả lại không ạ?
+- その場合、手付金は走ってきますか。 = Trường hợp đó, tiền cọc có chạy tới không ạ? = 走る là chạy
+- その場合、手袋は戻ってきますか。 = Trường hợp đó, găng tay có được trả lại không ạ? = 手袋 là găng tay
+minami: はい、全額戻ります。…審査は、無事に通りました！ = Vâng, trả đủ. …Và hồ sơ vay đã được duyệt! ~cuoi
+v Hùng ấn con dấu xuống. Vết mực đỏ hơi lệch, nhưng rõ từng nét.
+minami: おめでとうございます。今日から、あの家の主はフンさんです。 = Chúc mừng anh. Từ hôm nay chủ ngôi nhà đó là anh Hùng.
+t 売買契約 ばいばいけいやく hợp đồng mua bán
+t 手付金 てつけきん tiền đặt cọc mua
+t 審査 しんさ xét duyệt
+t 全額 ぜんがく toàn bộ số tiền
+@suanha
+kuroki: まずブレーカーば落とす。自分の家でも、手順は同じばい。 = Trước hết ngắt cầu dao. Nhà mình thì trình tự vẫn y vậy.
+? Nhắc lại bước kiểm tra
++ {検電器|けんでんき}で、電気が来ていないことを確認します。 = Em dùng bút thử điện kiểm tra không còn điện ạ.
+- {検電器|けんでんき}で、電気を食べていることを確認します。 = Em dùng bút thử điện kiểm tra đang ăn điện ạ. = 食べる là ăn
+- 指で、電気が来ているか確認します。 = Em lấy ngón tay kiểm tra có điện không ạ. = Điện giật đấy
+kuroki: よか。古い線は全部抜いて、新しいのば通す。アースも忘れるな。 = Được. Rút hết dây cũ, luồn dây mới. Đừng quên dây tiếp đất.
+! Không được quên cái gì? = Dây tiếp đất = Cái ô = Bữa trưa
+v Hai người luồn dây từ trưa tới chiều. Bụi năm mươi năm bay vàng trong nắng.
+t 検電器 けんでんき bút thử điện
+t アース アース dây tiếp đất
+t 床を張る ゆかをはる lát sàn
+@hoadon
+kenta: お支払いですね。バーコードを読み取ります。 = Bạn đóng tiền nhỉ. Mình quét mã vạch nhé.
+? Kenta hỏi 「現金ですか」. Trả lời
++ はい、現金でお願いします。 = Vâng, tôi trả tiền mặt.
+- はい、元気でお願いします。 = Vâng, tôi khỏe ạ. = 元気 là khỏe, tiền mặt là 現金
+- はい、現場でお願いします。 = Vâng, ở công trường ạ. = 現場 là hiện trường
+kenta: 画面の「確認」を押してください。…はい、こちらが領収書です。無くさないでね！ = Bạn bấm "xác nhận" trên màn hình. …Đây là biên lai. Đừng làm mất nhé!
+! 領収書 dùng để làm gì? = Chứng minh đã trả tiền = Mua vé tàu = Đổi quà
+t 現金 げんきん tiền mặt
+t 領収書 りょうしゅうしょ biên lai
+@hoadon
+kenta: 今月の電気代、先月より高いね。エアコン、つけっぱなしでしょ？ = Tiền điện tháng này cao hơn tháng trước nhỉ. Bật điều hòa suốt đúng không?
+? Trả lời
+* ばれましたか。暑くて眠れなくて…。 = Bị lộ rồi à. Nóng quá không ngủ được… >> 扇風機と一緒に使うと、半分で済むよ。 = Dùng kèm quạt thì chỉ tốn một nửa thôi.
+* いいえ、夜は消しています。 = Không, tối mình tắt mà. >> えらい！じゃあ冷蔵庫が犯人だ。 = Giỏi! Vậy thủ phạm là cái tủ lạnh. ~cuoi
+t つけっぱなし つけっぱなし để bật suốt
+t 扇風機 せんぷうき quạt máy
+@khautru
+ono: 口座振替のお申し込みですね。毎月、自動で引き落とされます。 = Anh đăng ký trừ tiền tự động nhỉ. Mỗi tháng sẽ tự trừ vào tài khoản.
+? Hỏi ngày trừ
++ 引き落としは、毎月何日ですか。 = Mỗi tháng trừ vào ngày mấy ạ?
+- 落とし物は、毎月何日ですか。 = Đồ đánh rơi mỗi tháng ngày mấy ạ? = 落とし物 là đồ đánh rơi
+- 引っ越しは、毎月何日ですか。 = Mỗi tháng chuyển nhà ngày mấy ạ? = 引っ越し là chuyển nhà
+ono: 二十七日です。その前に、残高をご確認くださいね。 = Ngày hai mươi bảy ạ. Trước ngày đó anh nhớ kiểm tra số dư nhé.
+t 口座振替 こうざふりかえ trừ tiền tự động qua tài khoản
+t 引き落とし ひきおとし khoản trừ vào tài khoản
+t 残高 ざんだか số dư
+@vesinh
+okada: 食品衛生責任者の講習です。お店に一人、必ず置かなければなりません。 = Đây là khóa phụ trách vệ sinh thực phẩm. Mỗi quán bắt buộc phải có một người.
+v Cả phòng có mười hai người. Trên bảng viết ba chữ thật to: つけない, ふやさない, やっつける.
+okada: 食中毒を防ぐ三つの原則です。菌を「付けない、増やさない、やっつける」。 = Ba nguyên tắc phòng ngộ độc. Với vi khuẩn: "không để dính, không để sinh sôi, diệt sạch".
+! Làm sao để vi khuẩn không sinh sôi? = Giữ lạnh, không để lâu = Để ngoài nắng = Hát cho nghe
+? Trả lời câu kiểm tra
++ 肉は中心まで、しっかり火を通します。 = Thịt phải nấu chín kỹ tới tận giữa.
+- 肉は中心まで、しっかり冷やします。 = Thịt phải làm lạnh tới tận giữa. = 冷やす là làm lạnh
+- 肉は中心まで、しっかり褒めます。 = Thịt phải khen kỹ tới tận giữa. = 褒める là khen
+okada: はい、合格です。修了証は、お店の見える所に貼ってください。 = Vâng, anh đạt. Giấy chứng nhận thì dán ở chỗ dễ thấy trong quán. ~cuoi
+t 食中毒 しょくちゅうどく ngộ độc thực phẩm
+t 火を通す ひをとおす nấu chín
+t 修了証 しゅうりょうしょう giấy chứng nhận hoàn thành khóa học
+@kiemtra
+hokensho: 保健所の者です。手洗い場と冷蔵庫の温度を見せてください。 = Tôi bên trung tâm y tế. Cho tôi xem chỗ rửa tay và nhiệt độ tủ lạnh.
+? Chỉ cho người kiểm tra
++ こちらです。冷蔵庫は十度以下にしてあります。 = Ở đây ạ. Tủ lạnh để dưới mười độ.
+- こちらです。冷蔵庫は百度以上にしてあります。 = Ở đây ạ. Tủ lạnh để trên một trăm độ. = Trăm độ là nước sôi rồi
+- どちらです。冷蔵庫は昨日です。 = Ở đâu ạ. Tủ lạnh là hôm qua. = Câu không có nghĩa
+hokensho: 手洗いの蛇口は、手を使わずに止められますね。結構です。 = Vòi rửa tay tắt được mà không cần dùng tay nhỉ. Được rồi.
+! Vòi nước ở quán ăn nên thế nào? = Tắt được không cần dùng tay = Có màu vàng = Chảy suốt ngày
+hokensho: 営業許可証は、三日後にお渡しします。おめでとうございます。 = Giấy phép kinh doanh ba ngày nữa tôi đưa. Chúc mừng quán.
+gen: よっしゃあ！名前は決めたか？ = Được rồi! Đặt tên quán chưa? ~cuoi
+t 保健所 ほけんじょ trung tâm y tế công cộng
+t 営業許可 えいぎょうきょか giấy phép kinh doanh
+t 蛇口 じゃぐち vòi nước
+@nhaphang
+kieu dt
+mise2: 毎度ありがとうございます。山田食材です。ご注文ですか。 = Cảm ơn quý khách đã luôn ủng hộ. Yamada Shokuzai nghe ạ. Anh đặt hàng ạ?
+? Đặt hàng
++ はい。豚肉と野菜を、いつもの量でお願いします。 = Vâng. Cho tôi thịt lợn và rau, lượng như mọi khi.
+- はい。豚肉と野菜を、いつもの場所に忘れました。 = Vâng. Tôi để quên thịt lợn và rau ở chỗ mọi khi. = 忘れる là quên
+- はい。豚肉と野球を、いつもの量でお願いします。 = Vâng. Cho tôi thịt lợn và bóng chày, lượng như mọi khi. = 野球 là bóng chày
+mise2: 明日の朝七時に、お届けします。 = Bảy giờ sáng mai tôi giao ạ.
+t 注文 ちゅうもん đặt hàng, gọi món
+t 食材 しょくざい nguyên liệu nấu ăn
+@nhaphang
+kieu dt
+mise2: 山田食材です。実は、大根が値上がりしまして…。 = Yamada Shokuzai đây ạ. Thật ra củ cải đang lên giá…
+? Hỏi lý do
++ どうして値上がりしたんですか。 = Sao lại lên giá ạ?
+- どうして寝上がりしたんですか。 = Sao lại ngủ dậy ạ? = 値上がり là lên giá, không phải 寝る
+- どうして大根がしゃべるんですか。 = Sao củ cải lại biết nói ạ? = しゃべる là nói
+mise2: 先週の台風で、畑が水につかりまして。来週には落ち着くと思います。 = Cơn bão tuần trước làm ruộng ngập nước. Tuần sau chắc sẽ ổn.
+! Vì sao củ cải lên giá? = Ruộng ngập vì bão = Có lễ hội = Người ta ăn nhiều quá
+t 値上がり ねあがり lên giá
+t 台風 たいふう bão
+@nhaphang
+kieu dt
+mise2: 山田食材です。昨日の納品、数は合っていましたか。 = Yamada Shokuzai đây. Hàng giao hôm qua có đủ số không ạ?
+? Báo thiếu một cách lịch sự
++ 申し訳ないのですが、きゅうりが一箱足りませんでした。 = Xin lỗi, dưa chuột bị thiếu một thùng ạ.
+- お前が悪い。きゅうりを返せ。 = Lỗi của mày. Trả dưa chuột đây. = Quá thô lỗ với người bán
+- 申し訳ないのですが、きゅうりが一箱笑いました。 = Xin lỗi, một thùng dưa chuột đã cười ạ. = 笑う là cười
+mise2: 大変失礼いたしました。すぐにお持ちします。 = Chúng tôi vô cùng xin lỗi. Tôi mang tới ngay ạ.
+t 納品 のうひん giao hàng (cho quán)
+t 足りない たりない thiếu
+@choca
+uoichiba: さあさあ、安いよ安いよ！兄ちゃん、豚バラ五キロ、どうだい！ = Nào nào, rẻ đây rẻ đây! Chú em, năm ký ba chỉ, lấy không!
+? Mặc cả
++ 十キロ買うので、少しまけてください。 = Cháu mua mười ký, bớt cho cháu chút ạ.
+- 十キロ走るので、少し負けてください。 = Cháu chạy mười cây, thua cháu chút ạ. = 走る là chạy
+- 高くしてください。 = Bác tăng giá lên đi ạ. = Ngược rồi
+uoichiba: うまいねえ！よし、氷もつけてやる！ = Khéo ghê! Được, tặng thêm đá luôn! ~cuoi
+t まける まける bớt giá; thua
+t 豚バラ ぶたバラ thịt ba chỉ
+@choca
+uoichiba: 今朝のトマトは、畑から直だよ。触ってみな。 = Cà chua sáng nay từ ruộng về thẳng đấy. Sờ thử đi.
+? Khen cho đúng
++ 張りがあって、重いですね。二箱ください。 = Căng mà nặng tay nhỉ. Cho cháu hai thùng.
+- 針があって、痛いですね。二箱ください。 = Có kim, đau nhỉ. Cho cháu hai thùng. = 針 (kim) và 張り (độ căng) đọc giống nhau
+- 軽くて、古いですね。二箱ください。 = Nhẹ mà cũ nhỉ. Cho cháu hai thùng. = Chê mà vẫn mua à
+uoichiba: 目利きだねえ。店やってるのかい？今度食いに行くよ。 = Có mắt nhìn đấy. Mở quán hả? Hôm nào tôi qua ăn.
+t 張り はり độ căng
+t 目利き めきき có mắt chọn đồ
+@tuyen_tuan
+tuan: あの、面接に来ました。トゥアンです。…知ってますよね。 = Dạ, em tới phỏng vấn. Em là Tuấn. …Anh biết rồi mà. ~cuoi
+? Hỏi như một người chủ quán
++ 週に何日、働けますか。 = Một tuần em làm được mấy ngày?
+- 週に何回、泣けますか。 = Một tuần em khóc được mấy lần? = 泣く là khóc
+- 週に何人、食べますか。 = Một tuần em ăn mấy người? = 何人 là mấy người
+tuan: 留学生なので、週二十八時間までです。火曜と土曜は一日できます。 = Em là du học sinh nên tối đa hai mươi tám tiếng một tuần. Thứ ba với thứ bảy làm được cả ngày.
+! Du học sinh được làm tối đa bao nhiêu? = 28 giờ một tuần = 28 ngày một tuần = Bao nhiêu cũng được
+? Nhận người
++ 分かりました。来週から、よろしくお願いします。 = Anh hiểu rồi. Tuần sau bắt đầu nhé, nhờ em.
+- 分かりました。来年まで、そこで待ってください。 = Anh hiểu rồi. Em đứng đó đợi tới sang năm nhé. = 来年 là năm sau
+- 分かりません。さようなら。 = Anh không hiểu. Tạm biệt. = Nỡ lòng nào
+t 留学生 りゅうがくせい du học sinh
+t 週二十八時間 しゅうにじゅうはちじかん 28 giờ một tuần
+@tuyen_bibek
+bibek: こんにちは！コンビニで二年、レジは目をつぶってもできます！ = Xin chào! Mình làm cửa hàng tiện lợi hai năm, tính tiền nhắm mắt cũng được!
+? Hỏi điểm mạnh khác
++ レジのほかに、得意なことは何ですか。 = Ngoài tính tiền, bạn giỏi việc gì nữa?
+- レジのほかに、苦手な人は誰ですか。 = Ngoài tính tiền, bạn ngại ai nữa? = 苦手 là ngại, kém
+- レジの中に、何が入っていますか。 = Trong máy tính tiền có gì vậy? = Nghe như định lấy tiền
+bibek: {辛|から}いソース作り！ネパールの味、少し貸しますよ。 = Làm sốt cay! Vị Nepal, mình cho mượn một chút. ~cuoi
+! Bibek giỏi làm gì? = Sốt cay = Bánh kem = Sushi
+t レジ レジ quầy tính tiền
+t 得意 とくい giỏi, sở trường
+@tuyen_nana
+nana: ななです。ファミレスで、笑顔だけは褒められます！ = Nana đây ạ. Ở nhà hàng em chỉ được khen mỗi nụ cười thôi! ~cuoi
+? Hỏi tình huống
++ お客様が怒ったら、どうしますか。 = Nếu khách nổi giận thì em làm sao?
+- お客様が踊ったら、どうしますか。 = Nếu khách nhảy múa thì em làm sao? = 踊る là nhảy múa, giận là 怒る
+- お客様が寝たら、どうしますか。 = Nếu khách ngủ thì em làm sao? = 寝る là ngủ
+nana: まず最後まで話を聞いて、それから謝ります。言い訳は、しません。 = Trước hết em nghe hết câu chuyện, rồi xin lỗi. Em không thanh minh.
+! Nana làm gì trước tiên? = Nghe khách nói hết = Gọi chủ quán = Chạy vào bếp
+t 笑顔 えがお khuôn mặt tươi cười
+t 謝る あやまる xin lỗi
+t 言い訳 いいわけ lời thanh minh
+@morong
+gen: 大工の友達を連れてきた。カウンター八席、どうだ！ = Bác dẫn ông bạn thợ mộc tới đây. Quầy tám chỗ, được chưa!
+? Hỏi tiền và thời gian
++ 見積もりと、工事の期間を教えてください。 = Cho cháu xin báo giá và thời gian thi công ạ.
+- 見積もりと、王子の期間を教えてください。 = Cho cháu xin báo giá và thời gian của hoàng tử ạ. = 王子 là hoàng tử, thi công là 工事
+- 見舞いと、工事の機械を教えてください。 = Cho cháu xin lời thăm bệnh và máy thi công ạ. = 見舞い là thăm bệnh
+gen: 一晩でやる。昔、祭りの舞台も一晩で建てたからな。 = Làm trong một đêm. Hồi xưa sân khấu lễ hội bọn bác cũng dựng một đêm mà.
+! Quán mới có mấy chỗ ngồi? = Tám = Hai mươi = Ba
+t 見積もり みつもり báo giá
+t 工事 こうじ thi công
+t カウンター カウンター quầy, chỗ ngồi sát quầy
+@morong
+gen: 二階は座敷にしよう。窓から駅が見えるぞ。 = Tầng hai làm phòng chiếu đi. Từ cửa sổ nhìn thấy ga đấy.
+? Góp ý
+* 子供連れのお客さんも、ゆっくりできますね。 = Khách có con nhỏ cũng ngồi thong thả được bác nhỉ. >> そうだ。泣いても笑っても、畳が吸ってくれる。 = Đúng. Khóc hay cười thì chiếu cũng thấm hết.
+* 壁に、ベトナムの写真を飾りたいです。 = Cháu muốn treo ảnh Việt Nam trên tường. >> いいな。客が旅行した気になる。 = Hay đấy. Khách thấy như được đi du lịch.
+t 座敷 ざしき phòng trải chiếu trong quán
+t 子供連れ こどもづれ có dẫn theo trẻ con
+@ngat
+kieu thuong
+v Mắt bạn tối sầm lại. Lúc mở mắt ra, trần nhà màu trắng, có mùi thuốc.
+nagai: 気がつきましたか。道で倒れたんですよ。 = Anh tỉnh rồi à. Anh ngất ngoài đường đấy.
+? Kể lại cho y tá
++ 朝から何も食べていませんでした。 = Từ sáng tôi chưa ăn gì.
+- 朝から何でも食べていました。 = Từ sáng tôi ăn đủ thứ. = Ngược lại mới ngất chứ
+- 朝から何も聞いていませんでした。 = Từ sáng tôi chưa nghe gì. = 聞く là nghe
+nagai: 仕事も大事ですが、ご飯はもっと大事です。点滴が終わるまで、休んでください。 = Việc quan trọng thật, nhưng ăn còn quan trọng hơn. Anh nghỉ tới khi truyền xong nhé.
+t 倒れる たおれる ngã xuống, ngất
+t 点滴 てんてき truyền dịch
+@nau
+v Bạn cho thịt vào chảo nóng. Dầu reo lách tách.
+! Sách dạy nấu ăn viết 「中火で五分炒める」. Phải làm gì? = Xào lửa vừa năm phút = Luộc lửa to năm phút = Để tủ lạnh năm phút
+v Thơm rồi. Nêm xì dầu, tắt bếp.
+いただきます。 = Mời cả nhà ăn cơm.
+t 中火 ちゅうび lửa vừa
+t 炒める いためる xào
+@nau
+v Nồi nước bắt đầu sôi. Bạn mở gói gia vị cà ri.
+! 「野菜が柔らかくなるまで煮る」 nghĩa là? = Ninh tới khi rau mềm = Rán tới khi rau cháy = Rửa rau thật sạch
+v Mùi cà ri bay khắp phòng. Hàng xóm chắc cũng đói theo.
+いただきます。 = Mời cả nhà ăn cơm.
+t 煮る にる ninh, kho
+t 柔らかい やわらかい mềm
+@nau
+v Bạn vo gạo, nước đục như sữa rồi trong dần.
+! 「米を研ぐ」 là làm gì? = Vo gạo = Mài dao = Rang gạo
+v Nồi cơm kêu tít một tiếng. Hơi nóng bốc lên trắng xóa.
+いただきます。 = Mời cả nhà ăn cơm.
+t 米を研ぐ こめをとぐ vo gạo
+t 炊く たく nấu (cơm)
+@nau
+v Bạn đập trứng vào bát, đánh đều tay.
+! 「弱火でじっくり焼く」 nghĩa là? = Nướng, rán từ từ bằng lửa nhỏ = Luộc nhanh bằng lửa to = Trộn cho thật đều
+v Miếng trứng cuộn hơi méo nhưng vàng đẹp.
+いただきます。 = Mời cả nhà ăn cơm.
+t 弱火 よわび lửa nhỏ
+t 焼く やく nướng, rán
+@nau
+v Bạn lấy thịt khỏi tủ lạnh, rắc muối tiêu.
+! 「塩こしょうを少々」 là bao nhiêu? = Một nhúm nhỏ muối tiêu = Cả gói muối tiêu = Không cho muối tiêu
+v Chảo nóng, thịt vàng hai mặt. Bữa tối ngon lành.
+いただきます。 = Mời cả nhà ăn cơm.
+t 塩こしょう しおこしょう muối tiêu
+t 少々 しょうしょう một chút, một nhúm
+@nau
+v Mẹ gọi video đúng lúc bạn đang thái rau.
+! Công thức ghi 「皮をむいて、薄切りにする」. Phải làm gì? = Gọt vỏ rồi thái lát mỏng = Để nguyên vỏ rồi băm nhỏ = Giã nát
+v Mẹ cười: cái nồi này nhỏ hơn nồi nhà mình nhỉ. Ăn nhiều vào con.
+いただきます。 = Mời cả nhà ăn cơm.
+t 皮をむく かわをむく gọt vỏ, bóc vỏ
+t 薄切り うすぎり thái lát mỏng

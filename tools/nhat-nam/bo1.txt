@@ -1,0 +1,151 @@
+@thimay
+tomare || この標識がある所では、必ず一度止まらなければならない。 = Ở chỗ có biển này, nhất định phải dừng lại một lần. || o || 止まれ: dừng hẳn, nhìn hai bên rồi mới đi
+ || 原付の最高速度は、時速三十キロである。 = Tốc độ tối đa của xe máy nhỏ là 30 km/h. || o || Dù biển ghi 40 thì xe 原付 vẫn chỉ được 30
+ || 原付は、二人で乗ってもよい。 = Xe máy nhỏ được chở hai. || x || Xe 原付 chỉ một người, không có ngoại lệ
+ || 近所へ行くだけなら、ヘルメットをかぶらなくてもよい。 = Chỉ đi gần nhà thì không cần đội mũ bảo hiểm. || x || Lúc nào cũng phải đội
+niko || 信号があり、車線が三つ以上ある交差点では、原付はふつう二段階右折をする。 = Ở ngã tư có đèn và từ ba làn trở lên, xe máy nhỏ thường phải rẽ phải hai bước. || o || Đi thẳng qua bên kia, quay đầu xe, chờ đèn rồi mới đi tiếp
+vang || 黄色の信号は、「急いで進め」という意味である。 = Đèn vàng nghĩa là "nhanh lên mà đi". || x || Đèn vàng là phải dừng, trừ khi dừng gấp thì nguy hiểm
+xanh || 青信号は、「進むことができる」という意味である。 = Đèn xanh nghĩa là "được phép đi". || o || Được phép đi chứ không phải bắt buộc đi, vẫn phải nhìn
+duoi || 横断歩道を渡ろうとする人がいたら、止まって{道|みち}をゆずる。 = Có người định qua vạch sang đường thì dừng lại nhường. || o || Người đi bộ được ưu tiên
+ || ビール一杯だけなら、運転してもよい。 = Chỉ một cốc bia thì vẫn được lái xe. || x || Uống rượu bia là tuyệt đối không lái
+ || 道が混んでいる時は、原付で歩道を走ってもよい。 = Đường đông thì xe máy nhỏ được chạy trên vỉa hè. || x || Vỉa hè của người đi bộ. Muốn đi qua thì tắt máy, dắt bộ
+ || 運転しながら、携帯電話を見てはいけない。 = Không được vừa lái vừa nhìn điện thoại. || o || Gọi là ながら運転, phạt rất nặng
+cam || この標識の道には、車は入ってはいけない。 = Xe không được vào con đường có biển này. || o || 車両進入禁止: cấm đi vào từ phía này
+motc || この標識の道では、矢印と反対の方向へ進んではいけない。 = Ở đường có biển này, không được đi ngược chiều mũi tên. || o || 一方通行: đường một chiều
+do || この標識の所では、駐車してもよい。 = Ở chỗ có biển này được đỗ xe. || x || Đây là 駐車禁止, cấm đỗ xe
+toc30 || この標識は、時速三十キロより速く走れという意味である。 = Biển này nghĩa là hãy chạy nhanh hơn 30 km/h. || x || Là tốc độ tối đa 30 km/h
+chamr || 「徐行」とは、すぐ止まれる速さで進むことである。 = "Jokou" là đi với tốc độ có thể dừng ngay. || o || Khoảng 10 km/h trở xuống
+ || 雨の日は、前の車との{間|あいだ}を短くする。 = Trời mưa thì đi sát xe trước hơn. || x || Đường trơn, phải cách xa hơn
+ || 自賠責保険に入らないで、原付に乗ってはいけない。 = Không được đi xe máy nhỏ khi chưa có bảo hiểm bắt buộc. || o || 自賠責 là bảo hiểm bắt buộc cho mọi xe máy, ô tô
+ || 救急車が近づいてきたら、{道|みち}をゆずる。 = Xe cứu thương tới gần thì nhường đường. || o || Tấp vào bên trái nhường đường
+tau || 踏切の前では、止まって左右を確かめる。 = Trước đường tàu thì dừng lại nhìn hai bên. || o || Dừng, nhìn và nghe rồi mới qua
+ || 右や左に曲がる時は、三十メートル手前で合図を出す。 = Khi rẽ thì bật đèn báo trước 30 mét. || o || 合図 là đèn báo rẽ
+ || 原付で、高速道路を走ることができる。 = Xe máy nhỏ chạy được trên đường cao tốc. || x || 原付 không được lên cao tốc
+@thioto
+ || 日本では、車は道の左側を走る。 = Ở Nhật, xe chạy bên trái đường. || o || Ngược với Việt Nam, nhớ nhất là lúc mới ra khỏi bãi
+ || シートベルトは、運転席だけすればよい。 = Dây an toàn chỉ cần thắt ở ghế lái. || x || Tất cả các ghế đều phải thắt
+tomare || 誰もいなければ、この標識の所で止まらなくてもよい。 = Nếu không có ai thì không cần dừng ở chỗ có biển này. || x || Không có ai cũng phải dừng hẳn. Nhiều người trượt vì câu này
+ || 車線を変える時は、三秒前に合図を出す。 = Khi đổi làn thì bật đèn báo trước ba giây. || o || Rẽ thì 30 mét, đổi làn thì 3 giây
+ || 六歳になっていない子供は、チャイルドシートに乗せる。 = Trẻ chưa đủ sáu tuổi thì cho ngồi ghế trẻ em. || o || Bắt buộc theo luật
+ || 交差点から五メートル以内には、駐車してはいけない。 = Không được đỗ xe trong vòng 5 mét từ ngã tư. || o || Trong 5 mét quanh ngã tư cấm cả dừng lẫn đỗ
+dung || この標識の所では、駐車も停車もできない。 = Ở chỗ có biển này không được đỗ cũng không được dừng. || o || Hai vạch chéo là 駐停車禁止, một vạch là 駐車禁止
+do || この標識の所では、五分だけ人を待ってもよい。 = Ở chỗ có biển này, được đỗ chờ người đúng năm phút. || x || Đỗ chờ người cũng tính là 駐車
+ || 事故を起こしたら、けが人を助けてから、警察に連絡する。 = Gây tai nạn thì cứu người bị thương, rồi báo cảnh sát. || o || Bỏ đi là tội ひき逃げ
+ || 眠くなっても、窓を開ければ運転を続けてよい。 = Buồn ngủ thì mở cửa sổ là cứ lái tiếp được. || x || Buồn ngủ là phải dừng nghỉ
+moi || 免許を取って一年たっていない人は、このマークを車につける。 = Người có bằng chưa tới một năm thì gắn dấu này lên xe. || o || 初心者マーク, hình lá xanh vàng
+ || 歩道を横切って店に入る時は、歩道の手前で止まる。 = Khi cắt qua vỉa hè để vào cửa hàng thì dừng trước vỉa hè. || o || Dừng dù không thấy ai
+ || バスが動こうとしている時は、ふつう{道|みち}をゆずる。 = Khi xe buýt sắp chạy thì thường phải nhường đường. || o || Xe buýt báo đèn là nhường
+ || 前の車が別の車を追い越している時、その車をさらに追い越してもよい。 = Khi xe trước đang vượt xe khác, được vượt luôn xe đó. || x || Gọi là 二重追い越し, bị cấm
+ || 高速道路で車が止まったら、三角の表示板を後ろに置く。 = Xe hỏng trên cao tốc thì đặt biển tam giác phía sau. || o || Rồi ra ngoài lan can, gọi cứu hộ
+xanh || 青信号なら、歩行者がいても進んでよい。 = Đèn xanh thì có người đi bộ cũng cứ đi. || x || Luôn nhường người đi bộ
+ || 免許証は、家に置いておけばよい。 = Bằng lái cứ để ở nhà là được. || x || Lái xe là phải mang theo
+toc30 || この標識の道を、時速四十キロで走ってはいけない。 = Không được chạy 40 km/h ở đường có biển này. || o || Tối đa 30 km/h
+motc || この標識は、「左へ曲がれ」という意味である。 = Biển này nghĩa là "rẽ trái". || x || Mũi tên trắng trên nền xanh dài là 一方通行, đường một chiều
+ || 軽自動車も、二年ごとに車検を受ける。 = Xe hạng nhẹ cũng phải đăng kiểm hai năm một lần. || o || Xe mới mua lần đầu là ba năm, sau đó hai năm
+@bepdo
+皿 = đĩa || kebat
+茶碗 = bát cơm || kebat
+どんぶり = tô to || kebat
+湯のみ = chén uống trà || kebat
+小皿 = đĩa nhỏ || kebat
+包丁 = dao || ngan
+おたま = cái vá múc canh || ngan
+しゃもじ = muôi xới cơm || ngan
+{菜箸|さいばし} = đũa nấu || ngan
+計量スプーン = thìa đong || ngan
+おろし金 = cái nạo || ngan
+{鶏肉|とりにく} = thịt gà || lanh
+豆腐 = đậu phụ || lanh
+牛乳 = sữa bò || lanh
+卵 = trứng || lanh
+刺身 = cá sống || lanh
+氷 = đá viên || dong
+冷凍えび = tôm đông lạnh || dong
+アイス = kem || dong
+冷凍うどん = mì udon đông lạnh || dong
+醤油 = xì dầu || giavi
+塩 = muối || giavi
+砂糖 = đường || giavi
+酢 = giấm || giavi
+みりん = rượu ngọt nấu ăn || giavi
+こしょう = hạt tiêu || giavi
+ごま油 = dầu mè || giavi
+@bepcho
+食器棚 = tủ bát đĩa || kebat
+引き出し = ngăn kéo || ngan
+冷蔵庫 = tủ lạnh || lanh
+冷凍庫 = tủ đông || dong
+調味料の棚 = kệ gia vị || giavi
+@bepcat
+みじん切り = băm nhỏ || bam
+千切り = thái sợi || soi
+輪切り = cắt khoanh tròn || khoanh
+薄切り = thái lát mỏng || mong
+角切り = cắt hạt lựu, khối vuông || vuong
+くし形切り = bổ múi cau || cau
+斜め切り = cắt chéo || cheo
+半月切り = cắt nửa vầng trăng || nua
+@beprau
+玉ねぎ = hành tây || #e8c890
+人参 = cà rốt || #ee7a2a
+大根 = củ cải || #f4f4ec
+きゅうり = dưa chuột || #5aa04a
+じゃがいも = khoai tây || #d8b070
+{長|なが}ねぎ = hành paro || #a8d088
+トマト = cà chua || #e03a2a
+なす = cà tím || #6a3a8a
+@bepmon
+焼き鳥 = gà xiên nướng || 🍢
+枝豆 = đậu nành luộc || 🫛
+唐揚げ = gà rán || 🍗
+冷ややっこ = đậu phụ lạnh || ⬜
+だし巻き卵 = trứng cuộn || 🍳
+お茶漬け = cơm chan trà || 🍚
+ポテトサラダ = salad khoai tây || 🥔
+刺身の盛り合わせ = đĩa cá sống tổng hợp || 🍣
+味噌汁 = canh miso || 🥣
+おにぎり = cơm nắm || 🍙
+@bepsua
+ねぎ抜き = không hành || negi
+わさび抜き = không mù tạt || wasabi
+大盛り = phần lớn || oomori
+少なめ = ít thôi || sukuname
+塩で = ướp muối || shio
+たれで = ướp sốt || tare
+@bepnau
+{鶏|とり}の唐揚げ = gà rán || 油を熱くする = làm nóng dầu @4 || {鶏肉|とりにく}を入れる = cho thịt gà vào @5 || 裏返す = lật mặt @5 || 取り出す = vớt ra @4
+肉じゃが = thịt hầm khoai tây || 肉を炒める = xào thịt @4 || 水を入れる = đổ nước vào @5 || ふたをする = đậy vung @6 || 火を止める = tắt bếp @4
+親子丼 = cơm gà trứng || だしを温める = làm nóng nước dùng @4 || {鶏肉|とりにく}を入れる = cho thịt gà vào @5 || 卵を回しかける = rưới trứng quanh chảo @4 || 火を止める = tắt bếp @3
+焼き魚 = cá nướng || 塩を振る = rắc muối @3 || 強火にする = vặn lửa to @5 || 裏返す = lật mặt @5 || 皿に盛る = bày ra đĩa @4
+味噌汁 = canh miso || だしを温める = làm nóng nước dùng @4 || 豆腐を入れる = cho đậu phụ vào @4 || 弱火にする = vặn lửa nhỏ @4 || 味噌を溶く = hòa miso @4
+天ぷら = tempura || 衣をつける = nhúng bột @3 || 油に入れる = thả vào dầu @5 || 裏返す = lật mặt @4 || 油を切る = để ráo dầu @4
+野菜炒め = rau xào || 強火にする = vặn lửa to @3 || 野菜を入れる = cho rau vào @4 || かき混ぜる = đảo đều @4 || 塩こしょうを振る = rắc muối tiêu @3
+@quannhan
+豚肉 = thịt lợn || 🥩
+{鶏肉|とりにく} = thịt gà || 🍗
+卵 = trứng || 🍳
+豆腐 = đậu phụ || ⬜
+@quanthem
+パクチー = rau mùi || 🌿
+唐辛子 = ớt || 🌶️
+きゅうり = dưa chuột || 🥒
+なます = củ cải cà rốt ngâm chua || 🥕
+マヨネーズ = sốt mayonnaise || 🥛
+@cafeloai
+コーヒー = cà phê || ☕
+カフェラテ = cà phê sữa || 🥛
+紅茶 = trà đen || 🫖
+ココア = ca cao || 🍫
+抹茶ラテ = sữa matcha || 🍵
+練乳コーヒー = cà phê sữa đặc || 🇻🇳
+@dodac
+冷蔵庫 = tủ lạnh || tulanh || 24000
+洗濯機 = máy giặt || maygiat || 26000
+電子レンジ = lò vi sóng || lovisong || 9000
+炊飯器 = nồi cơm điện || noicom || 8000
+掃除機 = máy hút bụi || hutbui || 12000
+ベッド = giường || giuong || 18000
+こたつ = bàn sưởi || kotatsu || 14000
+扇風機 = quạt máy || quat || 4000
+テレビ = ti vi || tivi || 30000
+本棚 = giá sách || giasach || 7000
