@@ -103,6 +103,8 @@
     nganhang: { ve: [5, 5], nha: [[1, 'toa', { cao: [40, 96], de: 1, m: ['#9fb2c0', '#7f98aa', '#c3ccd2', '#8f9aa0'], bien: 'sang' }]], cay: [['cam', 'la', 6]], den: 2, do: [['bon', .1], ['tru', .14], ['nguoi', .08]] },
     bensong: { ve: [5, 5], nha: [[1, 'toa', { cao: [40, 80], lui: 6 }]], cay: [['dua', 'dua', 5]], den: 5, do: [['ghe', .1], ['nguoi', .12]] },
     thuthiem: { ve: [5, 6], nha: [[1, 'toa', { cao: [50, 120], lui: 9, m: ['#b8c8d2', '#8fa8b8', '#d2dadd'], k: [1, 3, 4] }]], cay: [['cau', 'dua', 6], ['bui', 'laSang', 3]], den: 2, do: [['bon', .1]] },
+    chongcau: { ve: [3.6, 3.6], nha: [[.8, 'ong', o('chung', 'hoa', [6, 31, 10, 13, 3], [27, 23, 4, 6, 15], [3, 6])], [.1, 'chungcu', {}], [.1, 'khachsan', {}]], cay: [], den: 0, do: [['xe', .2], ['xebanh', .05]] },
+    noc: { ve: [3.6, 3.6], nha: [[1, 'ong', o('an', 'hong', [6, 31, 5, 20], [26, 0, 2, 9], [3, 6])]], cay: [], den: 0, do: [['xe', .16]] },
     hamchui: { ve: [0, 0], nha: [], cay: [], den: 3, do: [] },
     congtruong: { ve: [3, 3], nha: [[1, 'congtruong', {}]], cay: [], den: 0, do: [['vatlieu', .16], ['rao', .3], ['congnhan', .12]] },
     dualuoc: { ve: [0, 0], nha: [], cay: [], den: 3, do: [] },
