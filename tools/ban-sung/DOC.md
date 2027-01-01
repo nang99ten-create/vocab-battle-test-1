@@ -77,3 +77,14 @@ Người dùng nói: hai người phải chơi cùng một mini game, không đ�
 - Chơi chung: đạn phụ do máy người bắn tính trúng rồi báo chủ phòng như đạn thường. Hút và đóng băng quái chỉ chủ phòng làm (`kq`, `dq`). Hình gửi bằng `hn`, máy bạn chỉ vẽ. Bậc của món đang cầm là số thứ 13 trong `o.v`. Tin `chet` mang số ghế người hạ và phải xử lý trước ảnh chụp `s`, nếu không máy khách mất cảnh chết và mất hồn.
 - Cân lại: máu quái thường nhân 1,165 mỗi màn từ màn 6 (cũ 1,15). Máy tự chơi 12 phút: kém tới màn 11, khá 11 tới 13, giỏi 15; bản trước chơi 16 phút tới 9, 12, 17. Không máy nào gục ở cả hai bản.
 - Thử: `thu/tien.cjs` (sát thương từng bậc), `thu/nc.cjs` (từng nâng cấp và số viên để hạ quái nhỏ), `thu/doi.cjs` (hai người), `thu/hinh.cjs` (chụp hình từng bậc), `thu/choi.cjs` (độ khó).
+
+# Mười sáu loại quái nữa và trùm hoành tráng (1/1/2027, theo yêu cầu của người dùng)
+Người dùng nói: "thêm cho tao nhiều loại quái lên", "mấy con boss thì mày cho nó nhiều skill sáng tạo lên", "mấy con boss thiết kế phải hoành tráng vào".
+- `ban-sung-quai3.js`: nạp sau `quai2`, trước `mau`. Dáng thêm vào `BSQuai.dung`, chỉ số vào `BSQuai2.CHI`, tên, lời dặn, rồi bọc `BSQuai2.lap` để nối `TUNG` và `NGHI`. Đền: cao, chuongma. Rừng tre: khi, ran. Sa mạc: bohung, giun. Băng: soi, cu. Núi lửa: rua, chim. Neon: robot, tivi. Nhỏ: hinh, chuot (chuột vàng chỉ chạy trốn, hạ được rơi hai món). To: nhanma, voi.
+- Chia cảnh ở `BAY` trong `ban-sung.js`. Số con ra cùng lúc giữ nguyên, chỉ thêm loại. Quái nhỏ mới phải có tên trong `NHO`.
+- `vong(c, e, a, b)` cho con quái đi vòng ở khoảng `b`, nên tầm ra đòn trong `ra(...)` phải lớn hơn `b`, nếu không nó không bao giờ đánh.
+- Cờ riêng: `e.thu` (rùa rụt đầu, trúng đạn còn 15%) gửi ở bit 256 của ảnh chụp; `e.chon` (sâu cát chui xuống) chỉ là độ cao, khách nhận qua `y`.
+- `ban-sung-trum2.js` bọc ngoài `BSTrum`. `TR.dat([...])` là máy đặt bẫy: danh sách việc gửi cho khách một lần bằng `ev('dat')`, máy nào tự chạy và tự xét người chơi của máy đó. Loại: `vung`, `chay`, `quay`, `khep`, `hut`, `toi`, `ten`. Mọi bẫy đều báo trước bằng vệt đỏ. Chỗ an toàn vẽ xanh: khe hở của vòng khép, quanh trục của cánh quay (`TRUC`).
+- Chiêu mới viết bằng `moi(khóa, tên, { tu: dáng, cho: hồi, nghi: nghỉ thêm }, f)` rồi thêm khóa vào `BO`. Quỷ Vương có bảng riêng `CV`, gọi qua `chieuVuong` trong `buocTrum`. Dáng người mới (`gio`, `dan`, `xoay`, `chi`) thêm ở cuối `DANG`, đừng chen giữa vì gửi bằng số thứ tự.
+- Dáng mặc thêm ở `KHOAC[trùm](q)`: `gan9` gắn cụm hình vào khớp, `dan9` là nhiều bản bay quanh, `q.dong(B, dt, k)` chạy mỗi khung. Cỡ ở `CO9`. Đầu lâu thường (`xuongSo`) nặng 3.300 mặt, thứ có nhiều bản thì dùng `soNhe`.
+- Thử trong `thu/`: `don9.cjs` (từng con quái ra đòn, trúng, chết), `ne.cjs` (từng chiêu trùm: đứng yên trúng mấy, biết né trúng mấy), `doitrum.cjs` (hai máy có cùng bẫy, cùng dáng), `nang.cjs`, `dem.cjs` (lệnh vẽ, số mặt), `quai.cjs` (chụp hình quái và trùm).

@@ -1,0 +1,2 @@
+/* ghép nhiều ảnh thành lưới: node luoi.cjs <ra> <cột> <tên...> */
+const NC=require('@napi-rs/canvas'),fs=require('fs'); (async()=>{ const [,,ra,c,...L]=process.argv,A=[]; for(const f of L) A.push(await NC.loadImage('ra/'+f+'.jpg')); const w=A[0].width,h=A[0].height,r=Math.ceil(A.length/c),k=Math.min(1,1600/(w*c)),C=NC.createCanvas(w*c*k,h*r*k),x=C.getContext('2d'); A.forEach((a,i)=>x.drawImage(a,(i%c)*w*k,(i/c|0)*h*k,w*k,h*k)); fs.writeFileSync('ra/'+ra+'.jpg',C.toBuffer('image/jpeg',86)); })();

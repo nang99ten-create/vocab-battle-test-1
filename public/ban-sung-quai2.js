@@ -151,7 +151,7 @@ window.BSQuai2 = (function () {
     /* tinh nhuệ: tỷ lệ tăng dần */
     const chonTinh = () => { const m = K.MN(); return m < 3 || Math.random() > min(.34, .08 + (m - 3) * .025) ? '' : chon(IDT); };
     function buocTinh(e, dt) { if (e.ta === 'hoi' && e.mau < e.mauTD) { e.mau = min(e.mauTD, e.mau + e.mauTD * .035 * dt); } else if (e.ta === 'set' && (e.tinhT = (e.tinhT ?? R(2, 4)) - dt) <= 0) { e.tinhT = R(5, 7); K.themCh({ k: 'vong', x: e.x, z: e.z, r: 1, xa: 7, sat: S9(e, .5), tr: 0 }); AM.set(0); } if (Math.random() < .22) { const m = TINH[e.ta][2]; K.HL.them({ x: e.x + R(-.5, .5), y: e.y + R(.1, e.q.cao * .8), z: e.z + R(-.5, .5), vy: R(.5, 1.6), to: R(.06, .15), r: .3 + m[0] * 5, g: .3 + m[1] * 5, b: .3 + m[2] * 5, song: .5 }); } }
-    return { TUNG, NGHI, THEM, buocLao, noBom, chonTinh, buocTinh };
+    return { TUNG, NGHI, THEM, buocLao, noBom, chonTinh, buocTinh, DO: { lao, bao, vong, ra, danhVung, S9, vao, kc } };
   }
   return { CHI, TEN9, DAN, TINH, IDT, lap };
 })();
