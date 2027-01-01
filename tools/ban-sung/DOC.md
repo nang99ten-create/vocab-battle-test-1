@@ -48,7 +48,7 @@ Người dùng nói: đổi bản đồ sau mỗi 5 màn, bắn phê hơn, nhi�
 - Dao, nước sơn, súng mở hết, mang tối đa 3 khẩu, đổi được trước mỗi màn (`hangSung`). Ngọc từng dùng mua dao và sơn được trả lại một lần (`K.tra`).
 - `ban-sung-quai2.js` (`BSQuai2`): 12 loại quái mới, chỉ số `CHI`, cách nghĩ `NGHI`, chiêu `TUNG`, tính của quái tinh nhuệ `TINH`. Quái theo cảnh ở `BAY` trong `ban-sung.js`. Hình có hàm `dang(q, t, k, v, e)` thì tự cử động (rồng con của người chơi cũng dùng hàm này). Thứ tự `TUNG` và `LOAI` là mã gửi cho máy khách, chỉ thêm vào cuối.
 - `ban-sung-chieu.js` (`BSChieu`): vũng trên đất, gai băng, tia, ném, kéo và đẩy người chơi. Mỗi việc gửi khách bằng `ev`, khách dựng lại ở `nhan(a)`.
-- `ban-sung-canh.js` (`BSCanh`): sáu cảnh trong `CANH`. `doiCanh(i)` đổi trời, đèn, sương, phản chiếu, vật cản; giữ hai cảnh gần nhất, cảnh cũ thì `bo()`. `canhCua(dot)` cho biết màn nào ở cảnh nào. Cảnh mới dựng lúc đang mở bảng trước màn. Cảnh sáng (sa mạc, băng) có `loa` để giảm loé lúc bắn.
+- `ban-sung-canh.js` (`BSCanh`): bảng sáu cảnh `CANH` (màu trời, đèn, sương), hình dựng ở `ban-sung-canh-1.js`, `-2.js` (xem phần cuối). `doiCanh(i)` đổi trời, đèn, sương, phản chiếu, vật cản; giữ hai cảnh gần nhất, cảnh cũ thì `bo()`. `canhCua(dot)` cho biết màn nào ở cảnh nào. Cảnh mới dựng lúc đang mở bảng trước màn. Cảnh sáng (sa mạc, băng) có `loa` để giảm loé lúc bắn.
 - `ban-sung-sung.js` (`BSSung`): hình 8 khẩu. Tên các phần cử động (`bang`, `khoa`, `o`, `nong`, `bom`, `bua`) phải giữ. Chất `thep` và `mo` là phần được sơn. Tay là `vai` và `vai2`, ẩn tay thì ẩn cả hai.
 - `ban-sung-hieu.js` (`BSHieu`): chớp nòng, vệt đạn, tia lửa, sóng nổ, chuỗi hạ quái. Kiểu từng khẩu ở `KIEU`.
 - `ban-sung-tro.js` (`BSTro`): năm trò, chen sau màn 2 và màn 4 của mỗi cảnh. Lúc chơi trò thì `G.tro` khác null, `G.nghiDot = 2`. Mục tiêu là thực thể `an: 1, tro: 1`. Chơi chung thì cả phòng chơi cùng một trò (xem phần cuối), vào màn thì `huy()`. Thử máy: `window.__bskhongtro = 1` để bỏ qua.
@@ -88,3 +88,16 @@ Người dùng nói: "thêm cho tao nhiều loại quái lên", "mấy con boss 
 - Chiêu mới viết bằng `moi(khóa, tên, { tu: dáng, cho: hồi, nghi: nghỉ thêm }, f)` rồi thêm khóa vào `BO`. Quỷ Vương có bảng riêng `CV`, gọi qua `chieuVuong` trong `buocTrum`. Dáng người mới (`gio`, `dan`, `xoay`, `chi`) thêm ở cuối `DANG`, đừng chen giữa vì gửi bằng số thứ tự.
 - Dáng mặc thêm ở `KHOAC[trùm](q)`: `gan9` gắn cụm hình vào khớp, `dan9` là nhiều bản bay quanh, `q.dong(B, dt, k)` chạy mỗi khung. Cỡ ở `CO9`. Đầu lâu thường (`xuongSo`) nặng 3.300 mặt, thứ có nhiều bản thì dùng `soNhe`.
 - Thử trong `thu/`: `don9.cjs` (từng con quái ra đòn, trúng, chết), `ne.cjs` (từng chiêu trùm: đứng yên trúng mấy, biết né trúng mấy), `doitrum.cjs` (hai máy có cùng bẫy, cùng dáng), `nang.cjs`, `dem.cjs` (lệnh vẽ, số mặt), `quai.cjs` (chụp hình quái và trùm).
+
+# Vẽ lại sáu cảnh (1/1/2027, theo yêu cầu của người dùng)
+Người dùng nói: map trông lỗi, "có thể nhìn xuyên tường được", không đẹp mắt, "thêm nhiều đồ vật trang trí lên", "nhiều cái kiểu bối cảnh lên". Và: tiếng rừng tre ồn, bỏ "cái tiếng xì xì ấy".
+- Vì sao nhìn xuyên được: đá, ụ tuyết, tượng phình ra ngoài vật cản của chính nó, nên mắt người chơi chui vào trong khối. Khối chỉ vẽ mặt ngoài nên đứng trong thì thấy xuyên qua. Cách chữa: vật cản phải trùm hết phần phình từ 0 tới khoảng 2,6 m.
+- `ban-sung-do.js` (`BSDo`): đồ nghề chung, `moC()` trả về `C`. Khối thường `C.them` (gom theo chất liệu, mỗi chất liệu một lệnh vẽ), cả món theo gốc riêng `C.mon`, thứ lặp nhiều `C.rai`, `C.la`, `C.co`. Ánh đèn giả: `C.sang` (vũng sáng dưới đất), `C.quang` (quầng), `C.bong` (bóng dưới chân), rẻ hơn đèn thật rất nhiều. `C.khiDong(f)` chạy mỗi khung.
+- `ban-sung-canh-1.js`: Đền Trăng, Rừng Tre, Sa Mạc. `ban-sung-canh-2.js`: Đỉnh Băng, Núi Lửa, Phố Neon. Mỗi cảnh một hàm nhận `C`.
+- Luật vật cản: không được phụ thuộc mức đồ họa (dùng `C.r`; đồ có số lượng theo mức thì dùng `C.r2`), nếu không hai máy chơi chung sẽ khác sân. `do6.cjs` in mã vật cản của ba mức, phải bằng nhau.
+- Để trống: |x| < 9 với z từ 5 tới 11 (trò cửa chạy), quanh (0, 9) và quanh (0, -12,5) ít nhất 3 m. Chỗ nấp giữa sân thấp hơn 1,3 m. Vải, biển, cành, đèn treo trong sân phải cao hơn 3 m. `cho.cjs` kiểm việc này.
+- Máy chỉ thắp 4 tới 6 đèn thật. `C.xong()` tự xếp `den` cho các đèn đầu cách xa nhau.
+- Phố Neon: mọi biển chữ chung một tờ (`DS`), cửa hàng và cửa sổ chung một tờ (`O`). Thêm biển thì thêm vào `DS`, đừng tạo tờ mới.
+- Lệnh vẽ trước và sau (mức vừa): 15, 20, 13, 9, 22, 44 thành 28, 28, 24, 22, 19, 30. Tam giác 45 tới 97 nghìn thành 63 tới 129 nghìn. Chưa đo trên điện thoại thật.
+- Nền tiếng rừng tre giờ là gió trầm (`lowpass` 320) thay cho tiếng xì (`highpass` 5200) trong `ban-sung-am.js`.
+- Thử trong `thu/`: `xuyen.cjs` (dò nhìn xuyên), `canh6.cjs` (chụp cảnh), `do6.cjs` (nặng nhẹ, mã vật cản), `ket.cjs` (quái có mắc vào đồ không), `cho.cjs`, `quaicanh.cjs` (chụp lúc đang đánh).
