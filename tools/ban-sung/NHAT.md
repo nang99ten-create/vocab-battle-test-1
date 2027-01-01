@@ -33,3 +33,9 @@ Sửa hay thêm câu tiếng Nhật thì chạy lại, theo thứ tự:
 - `nhat-quan.js` (`NhatQuan`): dáng nhà và kiểu biển của từng tiệm, bảng `DANG`. Tiệm mới không ghi vào bảng thì được chia lần lượt nên hai tiệm cạnh nhau không trùng. Hàng bày trong tiệm giữ nguyên, không đổi theo ngày.
 - `nhat-nha.js`: kiểu nhà 6 tới 9 (đầu hồi cao, chữ L, hai khối lệch, mái đỏ dài), loài cây mới keyaki, tron, bongbong, long, hoa, cocchau, rudao. Cây dọc phố (y = .13) tự bốc loài khác hai gốc trước.
 - Nhẹ máy: các khối gỗ, sơn, gốm, kim loại trong một ô gộp chung một lưới (`gop9` trong nhat-pho.js), món đồ nhỏ xa quá thì khỏi vẽ, người ngoài khung nhìn khỏi vẽ.
+
+## Đi lại cho nhanh (1/1/2027)
+
+- `nhat-dilai.js` (`NhatDiLai`): trạm thuê xe đạp (50 yên, dùng hết ngày, `S.thue` là ngày thuê, `S.thueGui` là đã gửi lại vì lên xe buýt hay tàu), xe buýt 220 yên 6 bến, tàu điện 180 yên 5 ga, cảnh ngồi trên xe, gợi ý trong bảng Đi đâu, dấu X, B, T trên bản đồ. Xe riêng (`S.xe`) vẫn là phần thưởng của nhiệm vụ n7.
+- Chỗ đặt trạm xe và lối xuống ga: `TRAM`, `GATAU` trong `nhat-pho3.js`. Thêm chỗ mới thì thêm tên vào `TRAM` hoặc `TUYEN` trong `nhat-dilai.js`, nút bấm trong `L.CUA2` (nhat-them.js) và mã trong `nhat-lam.js`.
+- Lời lúc thuê xe và đi tàu: `@thuexe`, `@densha` trong `tools/nhat-nam/lam.txt`, mỗi ngày chỉ hiện ở lượt đi đầu tiên.

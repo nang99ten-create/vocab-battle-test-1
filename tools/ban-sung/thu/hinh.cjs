@@ -1,0 +1,10 @@
+/* chụp súng, dao ở từng bậc: node hinh.cjs <danh sách> [ban] -> ra/h_*.jpg */
+const {T,MAY,may,chay,bam}=require('./bs.cjs'); const IDS=process.argv[2].split(','),ban=process.argv[3]==='ban'; 
+(async()=>{ const A=await may({ten:'An',fps:60,W:480,H:270,muc:1,luu:{vbbss:['rong'],vbbsc:'en-t1'}}); MAY.push(A); const t=A.t; bam(A,'Vào đền'); await chay(1500); bam(A,'Vào màn'); await chay(1500); const G=t.G;
+ const dao={xoay:'rangsoi',nem:'khuc',vuot9:'phitieu',gap:'gapsam',doi:'songchao'}; for(const k of Object.keys(t.DAO.DAO)){ const D=t.DAO.DAO[k].mua; if(!dao[D]) dao[D]=k; }
+ const NC=require('@napi-rs/canvas'); const fs=require('fs');
+ for(const id of IDS){ const [s,kd]=id.split(':'); const c=NC.createCanvas(480*3,270),x=c.getContext('2d'); for(const b of [1,2,3]){ for(const e of G.Q.slice()) if(!e.trum){ e.q.g.visible=false; (t.may[e.loai]=t.may[e.loai]||[]).push(e.q); } G.Q.length=0; t.TIEN.don(); if(kd){ t.DAO.kho().d=dao[kd]; t.datDao(); G.i=G.sung.length; } else { G.sung=[s]; G.i=0; G.dan[s]=t.bangCua(s); } G.th={[s]:{h:0,b,c:0}}; t.capSung(); t.TIEN.mac(t.S3[s],s,b); G.lay=0;G.cho=0;
+   for(let i=0;i<5;i++){ const e=t.sinh('den',null,{x:(i-2)*1.3,z:(kd?6.2:2)-(i%2)*1.6,ta:''}); e.x9=e.x; e.z9=e.z; e.mau=e.mauTD=1e7; e.hien=0; } const E=G.Q.slice();
+   const giu=()=>{ G.mucCon=0; G.hoi=null; G.p.x=0;G.p.z=9;G.v.x=G.v.z=0; G.mau=G.mauTD=1e6; G.batTu=9; G.Q.forEach(e=>{ if(e.x9!=null){ e.x=e.x9; e.z=e.z9; e.choang=5; } }); const e=E[2]; if(ban){ const o=t.cam.position; G.yaw=Math.atan2(-(e.x-o.x),-(e.z-o.z)); G.pit=Math.atan2(e.y+e.cau[0][1]-o.y,Math.hypot(e.x-o.x,e.z-o.z))+(s==='phao'?.03:0); if(s!=='dao'&&G.dan[s]<2) G.dan[s]=t.bangCua(s); t.chuot.ban=1; t.chuot.cu=0; } else { G.yaw=0; G.pit=0; } }; await chay(ban?(s==='nguyet'?2450:s==='phao'?2300:2600):500,giu); t.chuot.ban=0; t.ve(); const p=A.chup('tam'+process.pid+'.jpg'); x.drawImage(await NC.loadImage(p),(b-1)*480,0); fs.unlinkSync(p); }
+  fs.writeFileSync('ra/h_'+s+(kd||'')+(ban?'_ban':'')+'.jpg',c.toBuffer('image/jpeg',88)); console.log(id,A.loi.length,A.loi[0]||''); }
+ process.exit(0) })().catch(e=>{console.error(e.stack||e);process.exit(1)});

@@ -1,0 +1,12 @@
+/* thử từng khẩu súng, từng kiểu dao ở bậc 1, 2, 3: node tien.cjs . In sát thương mỗi giây vào con đang nhắm và vào đám đứng quanh, số phát để hạ quái nhỏ, và lỗi */
+const {T,MAY,may,chay,bam}=require('./bs.cjs'); const MON9=process.argv[2]?process.argv[2].split(','):null;
+(async()=>{ const A=await may({ten:'An',fps:60,luu:{vbbss:['rong'],vbbsc:'en-t1'}}); MAY.push(A); const t=A.t; bam(A,'Vào đền'); await chay(1500); bam(A,'Vào màn'); await chay(1500);
+ const G=t.G; const dao={xoay:'rangsoi',nem:'khuc',vuot9:'phitieu',gap:'gapsam',doi:'songchao'}; for(const k of Object.keys(t.DAO.DAO)){ const D=t.DAO.DAO[k].mua; if(!dao[D]) dao[D]=k; }
+ const sach=()=>{ for(const e of G.Q.slice()) if(!e.trum){ e.q.g.visible=false; (t.may[e.loai]=t.may[e.loai]||[]).push(e.q); } G.Q.length=0; G.lua.length=0; G.phao.length=0; t.TIEN.don(); t.NCM.N2.don(); };
+ G.hoi=null; const IDS=MON9||['nanh','ong','sam','rong','nguyet','phao','xa','phong',...Object.keys(dao).map(k=>'dao:'+k)];
+ for(const id of IDS){ const [s,kd]=id.split(':'); let ra=id.padEnd(11); for(const b of [1,2,3]){ sach(); if(kd){ t.DAO.kho().d=dao[kd]; t.datDao(); G.i=G.sung.length; } else { G.sung=[s]; G.i=0; G.dan[s]=t.bangCua(s); } G.th={[s]:{h:0,b,c:0}}; t.capSung(); t.TIEN.mac(t.S3[s],s,b); G.lay=0;G.cho=0;
+   const dat=(n,xa)=>{ for(let i=0;i<n;i++){ const e=t.sinh('den',null,{x:0,z:0,ta:''}); e.x9=i?Math.cos(i*1.05)*2.1:0; e.z9=(i?Math.sin(i*1.05)*2.1:0)+9-xa; e.mau=e.mauTD=1e7; e.hien=0; } }; dat(7,kd?2.1:8); const E=G.Q.slice(); let bt=0; const t0=T.t;
+   const giu=m=>{ G.nghiDot=0; G.mucCon=0; G.toCon=0; G.hoi=null; G.p.x=0;G.p.z=9;G.p.y=0; G.v.x=G.v.z=0; G.mau=G.mauTD=1e6; G.batTu=9; G.chamN=0; G.nc.chi=0; G.Q.forEach(e=>{ if(e.x9!=null){ e.x=e.x9; e.z=e.z9; e.choang=5; } }); const e=E[0],o=t.cam.position; G.yaw=Math.atan2(-(e.x-o.x),-(e.z-o.z)); G.pit=Math.atan2(e.y+e.cau[0][1]-o.y,Math.hypot(e.x-o.x,e.z-o.z))+(s==='phao'?.02:0); if(s!=='dao'&&G.dan[s]<2) G.dan[s]=t.bangCua(s); t.chuot.ban=1; t.chuot.cu=0; }; await chay(8000,giu); t.chuot.ban=0; const d0=1e7-E[0].mau, d1=E.slice(1).reduce((a,e)=>a+1e7-e.mau,0);
+   ra+=` | b${b} ${String(Math.round(d0/8)).padStart(5)} +${String(Math.round(d1/8)).padStart(5)}`; if(process.env.HINH&&b>1){ t.ve(); require('fs').writeFileSync(`ra/${s}${kd||''}${b}.png`,A.anh()); } }
+  console.log(ra,'loi',A.loi.length,A.loi[0]||''); }
+ process.exit(0) })().catch(e=>{console.error(e.stack||e);process.exit(1)});
