@@ -2,7 +2,7 @@
 
 Mở bằng `window.moGame('duamoto')`, link mời `/?choi=dx-<mã phòng>`. Khóa lưu: `vbdua`.
 
-**3 bản đồ có ngã rẽ** (`saigon`, `que`, `nui`): đường phố, đường quê, đường đèo thật, mỗi cuộc khoảng 4 phút, 7 tới 8 ngã rẽ, chạy chừng 80 tới 100 km/h. Trước ngã rẽ khoảng 7 giây một từ hiện ra và được đọc lên, mỗi làn trên biển xanh là một nghĩa. Người chơi chạy vào làn đúng nghĩa (hoặc bấm 1 2 3, chạm, xe tự sang làn), không phải dừng. Đoạn trước ngã rẽ không có chướng ngại vật. Đúng: vọt lên 1,9 giây và nạp nitro. Sai: vào nhánh có đoạn chậm (kẹt xe, ngập nước, đào đường, đàn trâu, bùn, sạt lở, sương mù), mất chừng 6 giây, từ đó hỏi lại ở ngã rẽ sau.
+**3 bản đồ có ngã rẽ** (`saigon`, `que`, `nui`): đường phố, đường quê, đường đèo thật, mỗi cuộc khoảng 4 phút, 7 tới 8 ngã rẽ, chạy chừng 80 tới 100 km/h. Trước ngã rẽ khoảng 7 giây một từ hiện ra và được đọc lên, mỗi làn trên biển xanh là một nghĩa. Người chơi tự lái vào làn đúng nghĩa rồi tự bẻ lái qua khúc quanh (không có nút tự rẽ; thả tay ở khúc quanh thì văng ra mép ngoài, xe ì lại), không phải dừng. Đoạn trước ngã rẽ không có chướng ngại vật. Đúng: vọt lên 1,9 giây và nạp nitro. Sai: vào nhánh có đoạn chậm (kẹt xe, ngập nước, đào đường, đàn trâu, bùn, sạt lở, sương mù), mất chừng 6 giây, từ đó hỏi lại ở ngã rẽ sau.
 
 Tốc độ đã hạ (`VMAX` 58 xuống 42), bớt chói (đường bớt ướt, đèn bớt lóe), bỏ vệt đỏ, lan can đỏ, nón đỏ bay và mũi tên sáng.
 
@@ -19,6 +19,7 @@ Xe đạp (`dap` trong `moto-3d.js`, cờ `dap: 1`, chọn bằng nút Mô tô /
 - Trong `dua-mang.js`: `phu` là đường phụ có rào (Sài Gòn), `phuTu` tự rải đường làng có rào (đồng quê, núi), `dia` hoặc `go` là đất cao thấp. Mọi nhánh rẽ đều nhập lại đường chính.
 - `dua-re.js`: câu hỏi ở ngã rẽ, chướng ngại vật và xe cộ của 3 bản đồ, các đoạn chậm.
 - `dua-moto.js`: nhà xe, vòng chơi, máy đua, đấu với bạn (phòng loại `dx`, tối đa 2 người), kết quả.
+- **Đấu hai người** (`CH` trong `dua-moto.js`): chủ phòng soạn sẵn mọi câu hỏi của cuộc đua (`soanCau`: từ, kiểu hỏi, chỗ của nghĩa đúng, nghĩa sai) và gửi trong tin `bd`, nên hai máy có cùng một đường đúng. Giờ cuộc đua là giờ chung (`CH.gio`, khách hỏi giờ chủ phòng bằng tin `ph`/`pl`), xe cộ chạy theo giờ đó (tin `x`), đèn đỏ và tàu hỏa mở lượt khi có xe tới gần (tin `den`, luật ở `DuaDen.chung/toiGan/themLuot`), chỗ kẹt đường khi rẽ sai hiện ở cả hai máy (tin `cg`), vật bị húc văng (tin `vv`). `PB` là số bản luật: đổi tin nhắn thì tăng lên, máy mở bản cũ sẽ được mời tải lại trang. Đừng dùng `Math.random` cho thứ gì cả hai cùng thấy.
 - `dua-tao.js`: sinh đường ngẫu nhiên. `DuaTao.tao(map, hạt giống, bản vẽ tay)`; mỗi cuộc đua một hạt giống mới, hai người đua nhận cùng hạt giống qua tin `bd` nên chung một đường. Hạt 0 là bản vẽ tay trong `dua-mang.js`.
 - `dua-gop.js`: gộp cây, quán, người thành từng ô 56 m (`C.gop.them`), xa vẽ đơn giản, gần vẽ đủ, dựng dần trong lúc chạy để không khựng.
 - `dua-cay.js`: khoảng 40 loài cây (`DC.LOAI`). `dua-nguoi.js`: 22 kiểu người (`DC.VAI`). `dua-quan.js`: 22 kiểu quán vỉa hè (`DC.QUAN`), biển quán, đồ bày trước nhà.
