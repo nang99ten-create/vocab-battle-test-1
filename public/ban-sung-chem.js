@@ -137,7 +137,7 @@ float s=mix(.18,1.,smoothstep(b9(floor(u9.y*26.))*.85-.2,b9(floor(u9.y*26.))*.85
         function khoiBong(P, m) { const C9 = mau(m); K.HU.songTron(P.x, P.y + .12, P.z, .3, 2.2, m, .3); for (let i = 0; i < 14; i++) { const a = R(0, 6.3); HK({ x: P.x + cos(a) * .35, y: P.y + R(.1, 1.8), z: P.z + sin(a) * .35, vx: cos(a) * R(.5, 2), vy: R(.2, 1.4), vz: sin(a) * R(.5, 2), to: .5, to2: 1.5, r: .05 + C9.r * .1, g: .03 + C9.g * .1, b: .1 + C9.b * .14, a: .6, song: R(.35, .7) }); HL({ x: P.x + cos(a) * .4, y: P.y + R(.1, 1.8), z: P.z + sin(a) * .4, vx: cos(a) * 2, vy: R(.5, 3), vz: sin(a) * 2, to: R(.04, .11), r: C9.r * 1.6 + .1, g: C9.g * 1.6 + .1, b: C9.b * 1.6 + .1, song: R(.3, .6) }); } }
 
     /* ---------- bắt đầu, từng khung hình ---------- */
-    function ra() { const G = g9(), S = K.S3.dao, C = chieuCua(S.D), v = kep(K.NCM.nhipM(), 1, 1.6); G.d9 = { k: 2, t: 0, T: CHIEU[C].T, C, i: 0, m: K.DAO.MAUV[S.son] || '#cfe6ff', v, G, e: null, ten: 1 }; G.cho = CHIEU[C].T / v + .04; }
+    function ra() { const G = g9(), S = K.S3.dao, C = chieuCua(S.D), v = kep(K.NCM.nhipM(), 1, 1.6); G.d9 = { k: 2, t: 0, T: CHIEU[C].T, C, i: 0, m: K.TIEN.mau('dao') || K.DAO.MAUV[S.son] || '#cfe6ff', v, G, e: null, ten: 1 }; G.cho = CHIEU[C].T / v + .04; }
     function chay(c) { const M = CHIEU[c.C].moc; while (c.i < M.length && c.t >= M[c.i][0]) { M[c.i++][1](c); if (!c.kho && (!con(c) || c.G.d9 !== c)) return 0; } return 1; }
     /* gọi trong lúc cầm dao, dt là giờ thật; lúc khựng hình thì dao cũng khựng theo */
     function buocTay(dt) { const G = g9(), c = G.d9; if (G.p.guc) { G.d9 = null; return; } const d = dt * c.v * (G.dung9 > 0 ? .15 : 1); c.t += d; for (const k of ['fov', 'gom', 'ngang', 'nhay', 'lo9']) if (c[k] > 0) c[k] = max(0, c[k] - d * (k === 'nhay' ? 6 : 1)); if (c.dangLao && G.xungT <= dt * 1.5) { c.dangLao = 0; G.xungT = 0; G.v.x *= .12; G.v.z *= .12; } if (!chay(c)) return; if (c.gom > 0 && random() < .8) { const o = K.cam().position, a = R(0, 6.3), r = R(.7, 1.3), C9 = mau(c.m), x = o.x + truoc.x * 1.4 + phai.x * cos(a) * r, y = o.y + truoc.y * 1.4 + sin(a) * r - .2, z = o.z + truoc.z * 1.4 + phai.z * cos(a) * r; HL({ x, y, z, vx: -phai.x * cos(a) * r * 4, vy: -sin(a) * r * 4, vz: -phai.z * cos(a) * r * 4, to: .05, r: C9.r * 1.8, g: C9.g * 1.8, b: C9.b * 1.8, song: .22, keo: .05 }); } if (c.t >= c.T) G.d9 = null; }
@@ -163,7 +163,7 @@ float s=mix(.18,1.,smoothstep(b9(floor(u9.y*26.))*.85-.2,b9(floor(u9.y*26.))*.85
       x.restore();
     }
     function don() { if (VT) VT.don(); if (VS) VS.don(); if (BUOM) { BUOM.L.length = 0; for (const M of BUOM.M) M.count = 0; } for (const k in DAO2) DAO2[k].v.visible = false; bay = null; san.k = san.cho = null; }
-    return { ra, buocTay, buoc, buocKho, thuKho, ve2, banRa, san, don, get bay() { return bay; }, get VT() { return VT; }, get VS() { return VS; } };
+    return { trangBay, vetCat, ra, buocTay, buoc, buocKho, thuKho, ve2, banRa, san, don, get bay() { return bay; }, get VT() { return VT; }, get VS() { return VS; } };
   }
   return { CHIEU, IDC, chieuCua, dang, lap };
 })();

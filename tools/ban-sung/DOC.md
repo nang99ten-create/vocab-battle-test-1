@@ -69,3 +69,11 @@ Người dùng nói: hai người phải chơi cùng một mini game, không đ�
 - Đĩa bay và cửa tính vị trí thẳng từ đồng hồ của vòng `S.g`, có bù độ trễ mạng (`P.tre`). Đừng cộng dồn từng khung, máy chậm sẽ lệch.
 - Mốc sao khi chơi chung ở `can9`, giờ ở `T9`. Quà mỗi người một phần.
 - Bài thử hai máy chạy bằng Node, không cần trình duyệt: `tools/ban-sung/thu/` (xem `DOC.md` trong đó).
+
+# Quái nhỏ máu giấy, nâng cấp thêm, tiến hóa súng và dao (1/1/2027, theo yêu cầu của người dùng)
+- Quái nhỏ là `NHO` trong `ban-sung.js` (muc, doi, nhen, bom) và mảnh thạch tách đôi (`e.co`): máu cố định 20 (nhện và mảnh thạch 34), không nhân theo màn, số người hay tính tinh nhuệ. Súng yếu nhất (Ong Vàng) gây khoảng 20 mỗi viên nên 1 tới 2 viên là chết ở mọi màn. Giảm sức súng thì phải giảm theo. Số con bớt khoảng một phần ba (`mucCon`, `mucT`). Người dùng thấy chúng khó chịu, đừng tăng lại.
+- `ban-sung-nc2.js` (`BSNc2`): 28 nâng cấp nữa, trộn vào `NC`. `ban: 1` là chỉ hiện khi chơi chung. Móc vào: `satM`, `danM`, `trung`, `truot` (đạn trượt), `khiNap`, `khiDung`, `neDon`, `chua`, `biDau`, `buoc`.
+- `ban-sung-tien.js` (`BSTien`): hạ quái bằng món nào thì món đó được hồn (`khiHa`), đủ `CAN` thì lên bậc 2, bậc 3 ngay giữa trận. Tên, lời tả, màu ở `SUNG9` và `DAO9` (dao theo kiểu múa). Chiêu ở `khiBan`, `khiTrung`, `khiChem`, `khiNo`. Dáng ở `mac`, dùng chung cho súng trên tay bạn. Hết ván thì về bậc 1, không lưu gì thêm.
+- Chơi chung: đạn phụ do máy người bắn tính trúng rồi báo chủ phòng như đạn thường. Hút và đóng băng quái chỉ chủ phòng làm (`kq`, `dq`). Hình gửi bằng `hn`, máy bạn chỉ vẽ. Bậc của món đang cầm là số thứ 13 trong `o.v`. Tin `chet` mang số ghế người hạ và phải xử lý trước ảnh chụp `s`, nếu không máy khách mất cảnh chết và mất hồn.
+- Cân lại: máu quái thường nhân 1,165 mỗi màn từ màn 6 (cũ 1,15). Máy tự chơi 12 phút: kém tới màn 11, khá 11 tới 13, giỏi 15; bản trước chơi 16 phút tới 9, 12, 17. Không máy nào gục ở cả hai bản.
+- Thử: `thu/tien.cjs` (sát thương từng bậc), `thu/nc.cjs` (từng nâng cấp và số viên để hạ quái nhỏ), `thu/doi.cjs` (hai người), `thu/hinh.cjs` (chụp hình từng bậc), `thu/choi.cjs` (độ khó).
