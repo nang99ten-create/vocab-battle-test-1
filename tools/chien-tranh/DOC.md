@@ -23,3 +23,9 @@ Mở bằng `moChienTranh()` (nút `data-game="chientranh"`). Chỉ tải khi b�
 - Đồ họa 3 mức `CT.muc` 0, 1, 2 tự chọn theo máy; nét tự hạ theo tốc độ khung (BSHinh.giuNet).
 - Lưu ở khóa `vbct`. Thêm tệp mới thì khai ở `ban-sung-mo.js` và danh sách trong `tools/build_cf.js`.
 - Thử: `tools/tests/chien-tranh-browser-test.cjs`. Xem mô hình: `tools/chien-tranh/thu/xem.cjs`. Cờ thử: `__ctdung` (tắt vòng lặp), `__ctmuc`, `__ctcham`, `__cttrum`; tay cầm thử `ChienTranh._thu`.
+
+## Mặt đất ướt và soi bóng
+
+- `ct-dat.js`: `uot` (0 tới 1, truyền vào `CT.taoDat`) là độ ẩm sau mưa. Đất và nước ghi độ ướt vào kênh a của khung hình: 1 là khô, càng nhỏ càng ướt.
+- `ct-anh.js`: `pSoi` đọc kênh a đó rồi dò bóng ngay trên khung hình, không vẽ cảnh lần hai. Chỉ chạy ở `muc` 2, máy chậm (`hieu` từ 1) thì tắt.
+- `A.dong`, `A.tuLuc`: nhòe phần xa khi bay nhanh, máy bay của mình giữ nét. Đi bộ và lái xe không nhòe.
