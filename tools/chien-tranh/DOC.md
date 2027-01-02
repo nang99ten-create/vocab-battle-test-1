@@ -8,6 +8,8 @@ Mở bằng `moChienTranh()` (nút `data-game="chientranh"`). Chỉ tải khi b�
 | ct-quan.js, ct-trum.js | trí khôn lính, xe, máy bay, chỉ huy phe; 5 trùm |
 | ct-dan.js | đường đạn, tên lửa, nổ, sát thương, pháo kích |
 | ct-linh.js, ct-xe.js, ct-bay.js | súng (`SUNG`), xe và pháo (`XE`), máy bay và UAV (`BAY`). Thông số nằm ngay trong bảng |
+| ct-tac.js, ct-sung.js | nặn hình mềm (`CT.tac`) và khối cứng vát cạnh (`CT.Gom`); 14 khẩu súng chi tiết `CT.DUNG`, tay người chơi |
+| ct-chi.js | đồ gắn lên xe và máy bay (`CT.MON`, `CT.DAP`, `CT.DAPB`), buồng lái xe tải, kính trực thăng, phi công, số hiệu |
 | ct-map.js, ct-hp.js, ct-nha.js, ct-them.js, ct-dat.js | hai bản đồ, công trình Hải Phòng, nhà cửa, địa hình, cây cỏ, trời |
 | ct-goc.js, ct-anh.js, ct-hat.js, ct-am.js | dựng khối và sơn, xử lý ảnh, khói lửa, âm thanh |
 
