@@ -50,7 +50,7 @@
     /* ================= TỪNG ĐOẠN ================= */
     chiTiet(C, { h, gan, r, chon, datCay, cho, gom, NHA, CAY }); PL.xong(); window.DuaDen.rao(C); window.DuaDen.dung(C); trong(C, 'da', 'la', CAY.da, { xa: 340 }); DC.xongCoc(C); VL.ngoi = new T.MeshStandardMaterial({ vertexColors: true, ...HI.ngoiTex, roughness: .85, side: T.DoubleSide });
 
-    C.troi = { tren: '#3f86c8', giua: '#a5cbe0', chan: '#f3e6c8', sang: '#c08a4a', huong: [.55, .5, -.45], dia: .035, sao: 0, may: .62, mauMay: '#fbf4e8', trang: 0 }; C.suong = ['#d5dcd0', .0021]; C.hemi = ['#dbe4e2', '#8f8a58', 1.3]; C.mt = ['#ffedc8', 2.5, [55, 62, -46]]; C.envK = .42; C.choi = [.05, 1.5]; C.denPha = 0; C.buiD = [.74, .62, .44]; DC.nuiXa(C, [[1180, 140, 6, '#a9bcc0', 3], [1080, 74, 6, '#9db2a8', 8]]);
+    /* sáng sớm: nắng vàng, sương nằm là là trên ruộng, đường còn ẩm */ C.troi = { tren: '#2f74bc', giua: '#8fbcd8', chan: '#e6dcc4', sang: '#a8743a', huong: [.66, .42, -.6], dia: .035, sao: 0, may: .55, mauMay: '#fff2dc', trang: 0 }; C.suong = ['#b9ccd2', .0014]; C.hemi = ['#cfdfe8', '#8f8a50', 1.12]; C.mt = ['#ffdca8', 2.8, [66, 46, -60]]; C.envK = .46; C.choi = [.12, 1.3]; C.uotD = .42; C.phim9 = { tia: .09, suong: .0004, phim: .75, mu: .0042, muCao: 2, muMau: new T.Color('#e9e6d6') }; C.denPha = 0; C.buiD = [.74, .62, .44]; DC.nuiXa(C, [[1180, 140, 6, '#a9bcc0', 3], [1080, 74, 6, '#9db2a8', 8]]);
   };
 
   /* ---- nhà quê ba gian: tường vôi hoặc gạch, mái ngói đỏ, sân gạch, hàng rào ---- */
