@@ -394,6 +394,28 @@ CUM
 ひらがなの順|thứ tự Hiragana
 お手つきしたら|nếu chạm nhầm
 書き込み|chữ viết thêm
+開き止め|chốt giữ thang
+二回路|hai mạch
+十二回路|mười hai mạch
+一回路|một mạch
+三路スイッチ|công tắc ba chấu
+直入れ|khởi động trực tiếp
+高調波|sóng hài
+進相コンデンサー|tụ bù
+自動力率調整器|bộ điều khiển bù tự động
+定休日|ngày nghỉ cố định
+終礼|họp cuối ngày
+過負荷|quá tải
+お伝えします|xin báo lại
+つなぎ間違い|đấu nhầm
+曲げなければ|nếu không uốn
+昭明|(chữ viết sai của 照明)
+「引け」|kéo!
+「止め」|dừng!
+活線|dây đang có điện
+配光|phân bố ánh sáng
+跳ね上がり|vọt lên
+系統連系|đấu nối lưới điện
 THEM
 ホームラン|cú đánh bóng ra ngoài sân, home run
 それだけ|chỉ vậy thôi
@@ -2158,3 +2180,143 @@ THEM
 五弱|5 yếu (cường độ động đất)
 三巻|tập ba
 一巻|tập một
+呼称|hô to
+ヨシ|tốt (hô khi kiểm tra)
+防げる|phòng được
+吊るす|treo
+吊るし|kiểu treo
+ふらつく|lảo đảo
+職長|tổ trưởng thi công
+持ち込む|mang vào
+に対して|so với, đối với
+ケーブル|cáp điện
+ラック|máng, giá
+追いつける|đuổi kịp được
+空調|điều hòa không khí
+ダクト|ống gió
+直し|việc sửa
+共有|dùng chung, chia sẻ
+フォルダ|thư mục
+納期|hạn giao hàng
+当番制|chế độ trực phiên
+キロワット|kilowatt
+流量|lưu lượng
+ノイズ|nhiễu
+リアクトル|cuộn kháng
+進相|bù pha
+負荷|tải
+自動|tự động
+梁|cái dầm
+通せる|cho đi qua được
+すき間|khe hở
+電磁|điện từ
+直列|nối tiếp
+改装|sửa sang
+他社|công ty khác
+前向き|tích cực
+太陽光|ánh sáng mặt trời
+パネル|tấm pin, tấm
+家中|cả nhà
+蓄電池|pin lưu trữ
+口約束|hứa miệng
+メイン|chính, tổng
+見分ける|phân biệt
+分岐|nhánh
+切り離す|tách ra
+トルクレンチ|cờ lê lực
+マーキング|đánh dấu
+焦げ臭い|mùi khét
+主幹|aptomat tổng
+サーモカメラ|camera nhiệt
+サーモ|nhiệt
+発注|đặt hàng
+入線|luồn dây
+コネクター|đầu nối
+火の元|nguồn lửa
+戸締まり|khóa cửa
+日報|nhật ký công việc
+追記|ghi thêm
+送信|gửi đi
+面談|trao đổi riêng
+幹事|người tổ chức
+非常口|lối thoát hiểm
+けが|vết thương
+総務|phòng hành chính
+山下|Yamashita (họ)
+検算|tính kiểm lại
+来年度|năm tài chính tới
+若手|người trẻ
+足場|giàn giáo
+スリーブ|ống nối
+家電|đồ điện gia dụng
+クランプ|kẹp dòng
+給湯器|bình nước nóng
+給湯|cấp nước nóng
+レーザー|tia laser
+三脚|chân máy
+養生|che lót bảo vệ
+コーン|cọc tiêu
+トルク|lực siết
+ニュートンメートル|niu tơn mét
+ニュートン|niu tơn
+プルボックス|hộp kéo dây
+単価|đơn giá
+立ち会い|có mặt chứng kiến
+元請け|tổng thầu
+パトロール|đi kiểm tra
+トランス|máy biến áp
+唸り|tiếng ù
+蜂|con ong
+くわえる|ngậm
+段取り|sắp xếp công việc
+見た目|vẻ ngoài
+命綱|dây cứu mạng
+行き先|nơi tới
+バージョン|phiên bản
+シンボル|ký hiệu
+降下|giảm, hạ
+スナバ|mạch snubber
+抑える|kìm, giảm
+もれる|rò
+案件|dự án, vụ việc
+在宅|ở nhà
+一覧|danh sách
+新築|mới xây
+機器|thiết bị
+逆さま|lộn ngược
+逆回転|quay ngược
+サーマル|rơ le nhiệt
+リセット|đặt lại
+銘板|nhãn máy
+サーバー|máy chủ
+水槽|bể cá
+同席|ngồi cùng
+付き合う|làm việc, qua lại với nhau
+手戻り|phải làm lại
+相づち|lời đệm khi nghe
+仕組み|cơ chế
+低圧|hạ áp
+素手|tay không
+一手間|thêm một bước
+ボード|tấm ván
+刃|lưỡi dao
+頼られる|được tin cậy
+照度|độ rọi
+ルクス|lux
+データ|dữ liệu
+インピーダンス|tổng trở
+マーク|dấu
+マイコン|vi điều khiển
+センサー|cảm biến
+リレー|rơ le
+試作|bản mẫu
+校正|hiệu chuẩn
+講習|khóa học ngắn
+フルハーネス|dây an toàn toàn thân
+ハンバーガー|hamburger
+取引先|khách hàng, đối tác
+折り返し|gọi lại
+折り紙|gấp giấy
+以降|từ sau
+体操|thể dục
+お手本|làm mẫu

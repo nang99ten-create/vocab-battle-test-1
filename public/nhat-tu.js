@@ -483,7 +483,7 @@
 おい|này
 自転車|じてんしゃ|xe đạp
 練習|れんしゅう|luyện tập
-付き合う|つきあう|giao thiệp, đi cùng
+付き合う|つきあう|làm việc, qua lại với nhau
 手|て|bàn tay
 離す|はなす|tách ra, rời ra
 タイミング|thời điểm
@@ -1724,7 +1724,7 @@
 ダイニング|phòng ăn
 キッチン|bếp
 三分|さんぷん|ba phút
-新築|しんちく|xây mới
+新築|しんちく|mới xây
 万|まん|mười nghìn
 理由|りゆう|lý do
 いりません|không cần
@@ -2393,7 +2393,7 @@
 乾杯|かんぱい|cạn ly
 かんぱ|cạn ly
 粉|こ|bột
-リレー|chạy tiếp sức
+リレー|rơ le
 おやすみ|chúc ngủ ngon
 位|い|khoảng, địa vị
 指切り|ゆびきり|móc ngoéo
@@ -2748,7 +2748,7 @@
 唸る|うなる|kêu ù ù
 サーマル|rơ le nhiệt
 でる|ra
-リセット|nút đặt lại, reset
+リセット|đặt lại
 モーター|động cơ điện
 相|そう|cùng nhau, lẫn nhau
 ヒューズ|cầu chì
@@ -3740,10 +3740,10 @@
 一巻き|ひとまき|một cuộn
 三人前|さんにんまえ|ba suất ăn
 巻く|まく|cuốn, quấn
-折り返し|おりかえし|gọi lại, hồi đáp
+折り返し|おりかえし|gọi lại
 照度|しょうど|độ rọi
 事務|じむ|công việc văn phòng
-ルクス|lux (đơn vị độ sáng)
+ルクス|lux
 かなり|khá, tương đối
 つまずく|vấp
 通す|とおす|cho đi qua
@@ -4092,10 +4092,155 @@
 済み|ずみ|đã xong (hậu tố)
 タブレット|máy tính bảng
 上着|うわぎ|áo khoác
+バランス|cân bằng
+崩す|くずす|phá, làm sụp
+対策|たいさく|đối sách
+開き止め|ひらきとめ|chốt giữ thang
+一組|ひとくみ|một bộ
+呼称|こしょう|hô to
+ヨシ|tốt (hô khi kiểm tra)
+投入|とうにゅう|đưa vào, đầu tư
+通路|つうろ|lối đi
+防げる|ふせげる|phòng được
+天井|てんじょう|trần nhà
+吊る|つる|treo, móc
+カバー|tấm bọc, vỏ bọc
+吊るす|つるす|treo
+顔色|かおいろ|sắc mặt
+ふらつく|lảo đảo
+職長|しょくちょう|tổ trưởng thi công
+知らせる|しらせる|thông báo
+協力|きょうりょく|hợp tác, cộng tác
+新規|しんき|mới
+入場|にゅうじょう|vào cửa
+持ち込む|もちこむ|mang vào
+シール|miếng dán, tem
+血液|けつえき|máu, huyết dịch
+工程|こうてい|tiến độ, công đoạn
+に対して|にたいして|so với, đối với
+実績|じっせき|thành tích thực tế
+大体|だいたい|đại khái
+ケーブル|cáp điện
+ラック|máng, giá
+納入|のうにゅう|nộp, giao hàng
+怠ける|なまける|lười biếng
+取り戻す|とりもどす|lấy lại
+追いつける|おいつける|đuổi kịp được
+祈る|いのる|cầu nguyện
+手配|てはい|sắp xếp, truy nã
+空調|くうちょう|điều hòa không khí
+重なる|かさなる|chồng lên nhau, trùng
+ダクト|ống gió
+幹線|かんせん|tuyến chính
+間違う|まちがう|sai, nhầm
+竣工|しゅんこう|hoàn thành công trình
+いろいろ|nhiều loại, đa dạng
+直し|なおし|việc sửa
+仕上げる|しあげる|hoàn thiện, làm xong
+ペン|cây bút
+共有|きょうゆう|dùng chung, chia sẻ
+フォルダ|thư mục
+納期|のうき|hạn giao hàng
+受電|じゅでん|nhận điện
+レンタル|cho thuê, thuê
+超える|こえる|vượt (mức)
+見直す|みなおす|xem lại
+片付け|かたづけ|việc dọn dẹp
+当番制|とうばんせい|chế độ trực phiên
+整理|せいり|sắp xếp, chỉnh lý
+黒板|こくばん|bảng đen
+二回路|にかいみち|hai mạch
+合計|ごうけい|tổng cộng
+ミリ|mi li
+許容|きょよう|dung thứ, cho phép
+キロワット|kilowatt
+方式|ほうしき|phương thức
+直入れ|じかいれ|khởi động trực tiếp
+インバーター|biến tần
+流量|りゅうりょう|lưu lượng
+高調波|こうちょうは|sóng hài
+ノイズ|nhiễu
+リアクトル|cuộn kháng
+科|か|khoa, họ (sinh học)
+率|りつ|tỷ lệ, tỷ suất
+わけ|lẽ, lý do
+進相コンデンサー|すすむしょうこんでんさー|tụ bù
+容量|ようりょう|dung lượng
+有効|ゆうこう|có hiệu lực
+負荷|ふか|tải
+すぎ|quá mức
+自動力率調整器|じどうりょくりつちょうせいき|bộ điều khiển bù tự động
+梁|やな|cái dầm
+通せる|とおせる|cho đi qua được
+すき間|すきま|khe hở
+並列|へいれつ|xếp song song
+電磁|でんじ|điện từ
+接触|せっしょく|tiếp xúc, va chạm
+直列|ちょくれつ|nối tiếp
+修正|しゅうせい|chỉnh sửa
+改装|かいそう|sửa sang
+それぞれ|từng cái, mỗi
+回り|まわり|vòng quanh
+定休日|ていきゅうひ|ngày nghỉ cố định
+突然|とつぜん|đột nhiên, bất ngờ
+他社|たしゃ|công ty khác
+内訳|うちわけ|bản chi tiết các khoản
+夜間|やかん|ban đêm
+何とか|なんとか|bằng cách nào đó
+前向き|まえむき|tích cực
+太陽光|たいようこう|ánh sáng mặt trời
+パネル|tấm pin, tấm
+自立|じりつ|tự lập
+切り替える|きりかえる|chuyển sang, đổi
+家中|いえじゅう|cả nhà
+蓄電池|ちくでんち|pin lưu trữ
+組み合わせ|くみあわせ|sự kết hợp
+追加|ついか|bổ sung thêm
+口約束|くちやくそく|hứa miệng
+違い|ちがい|sự khác biệt
+一通|いっつう|một lá thư
+メイン|chính, tổng
+けが人|けがにん|người bị thương
+短絡|たんらく|chập mạch, ngắn mạch
+見分ける|みわける|phân biệt
+分岐|ぶんき|nhánh
+切り離す|きりはなす|tách ra
+復旧|ふっきゅう|khôi phục
+トラブル|rắc rối (từ mượn)
+運|うん|vận may
+再発|さいはつ|tái phát
+トルクレンチ|cờ lê lực
+マーキング|đánh dấu
+反省|はんせい|tự kiểm điểm
+改訂|かいてい|hiệu đính, tái bản
+焦げ臭い|こげくさい|mùi khét
+主幹|しゅかん|aptomat tổng
+サーモ|nhiệt
+ゲーム|trò chơi điện tử
+奴|やつ|gã, thằng, tên
+呼吸|こきゅう|hô hấp
+発注|はっちゅう|đặt hàng
+問屋|とんや|cửa hàng bán sỉ
+終礼|おわりれい|họp cuối ngày
+入線|にゅうせん|luồn dây
+材料|ざいりょう|nguyên liệu
+コネクター|đầu nối
+火の元|ひのもと|nguồn lửa
+戸締まり|とじまり|khóa cửa
+日報|にっぽう|nhật ký công việc
+十二回路|じゅうにかいみち|mười hai mạch
+一回路|いっかいみち|một mạch
+値|ね|giá trị, trị số
+再|さい|tái, lại
+追記|ついき|ghi thêm
+送信|そうしん|gửi đi
+面談|めんだん|trao đổi riêng
+幹事|かんじ|người tổ chức
+宿|やど|chỗ trọ
+教育|きょういく|giáo dục
 届け出|とどけで|việc khai báo, đăng ký
 苦労|くろう|sự vất vả
 子ども|こども|trẻ con
-ペン|cây bút
 お返し|おかえし|trả lại, quà đáp lễ
 申し込む|もうしこむ|đăng ký
 ごみ箱|ごみばこ|thùng rác
@@ -4151,11 +4296,9 @@
 蚊|か|con muỗi
 塗り薬|ぬりぐすり|thuốc bôi
 サプリ|thực phẩm bổ sung
-組み合わせ|くみあわせ|sự kết hợp
 葉|は|lá cây
 親知らず|おやしらず|răng khôn
 麻酔|ますい|gây mê
-シール|miếng dán, tem
 詰め物|つめぶつ|miếng trám
 煮物|にもの|món kho
 自習|じしゅう|tự học
@@ -4171,6 +4314,180 @@
 聴解|ちょうかい|nghe hiểu
 保存|ほぞん|bảo quản, lưu
 レポーター|phóng viên
+ポンプ|máy bơm
+過負荷|かふか|quá tải
+設定|せってい|cài đặt, thiết lập
+銘板|めいばん|nhãn máy
+お伝えします|おつたえします|xin báo lại
+爆発|ばくはつ|nổ, bùng nổ
+サーバー|máy chủ
+水槽|すいそう|bể cá
+圧着|あっちゃく|ép chặt
+スリーブ|ống nối
+疑う|うたがう|nghi ngờ
+単|たん|một lớp
+つなぎ間違い|つなぎまちがい|đấu nhầm
+欠相|けっそう|mất một pha
+家電|かでん|đồ điện gia dụng
+クランプ|kẹp dòng
+絞る|しぼる|vắt, siết
+給湯|きゅうとう|cấp nước nóng
+怪しい|あやしい|đáng ngờ
+集合|しゅうごう|tập hợp
+レーザー|tia laser
+三脚|さんきゃく|chân máy
+押して|おして|ấn, đẩy
+養生|ようじょう|che lót bảo vệ
+コーン|cọc tiêu
+囲む|かこむ|bao quanh
+真ん中|まんなか|chính giữa
+トルク|lực siết
+ニュートン|niu tơn
+昼寝|ひるね|ngủ trưa
+プルボックス|hộp kéo dây
+曲げなければ|まげなければ|nếu không uốn
+昭明|しょうめい|(chữ viết sai của 照明)
+単価|たんか|đơn giá
+交渉|こうしょう|đàm phán
+同席|どうせき|ngồi cùng
+赤字|あかじ|thâm hụt, lỗ
+相づち|あいづち|lời đệm khi nghe
+雰囲気|ふんいき|bầu không khí
+社|しゃ|đền thờ
+動き|うごき|chuyển động, động thái
+そのうち|chẳng bao lâu
+銅|どう|đồng (kim loại)
+手伝える|てつだえる|giúp được
+立ち会い|たちあい|có mặt chứng kiến
+嫌|いや|ghét, khó chịu
+打ち合わせ|うちあわせ|buổi bàn việc
+議事録|ぎじろく|biên bản họp
+元請け|もとうけ|tổng thầu
+縮める|ちぢめる|rút ngắn, thu nhỏ
+班|はん|nhóm, tổ
+パトロール|đi kiểm tra
+指摘|してき|chỉ ra, vạch ra
+問い合わせ|といあわせ|hỏi thông tin
+心強い|こころづよい|vững lòng, yên tâm
+オンライン|trực tuyến
+軍手|ぐんて|găng tay lao động
+低圧|ていあつ|hạ áp
+素手|すで|tay không
+手間|てま|công sức, thời gian
+ボード|tấm ván
+刃|は|lưỡi dao
+監督|かんとく|đạo diễn, huấn luyện viên
+あご|cằm
+紐|ひも|sợi dây
+ドライバー|tài xế, tua vít
+潰す|つぶす|nghiền nát
+トランス|máy biến áp
+唸り|うなり|tiếng ù
+蜂|はち|con ong
+くわえる|ngậm
+合図|あいず|tín hiệu, ra hiệu
+先頭|せんとう|đi đầu
+「引け」|「ひけ」|kéo!
+「止め」|「とめ」|dừng!
+ばらばら|rải rác, lung tung
+活線|かつせん|dây đang có điện
+段取り|だんどり|sắp xếp công việc
+下書き|したがき|bản nháp
+缶|かん|lon, hộp thiếc
+覚ます|さます|đánh thức, làm tỉnh
+抱える|かかえる|ôm
+見た目|みため|vẻ ngoài
+命綱|いのちづな|dây cứu mạng
+行き先|ゆきさき|nơi tới
+重|じゅう|lớp, tầng
+台車|だいしゃ|xe đẩy hàng
+配置|はいち|bố trí
+配光|はいこう|phân bố ánh sáng
+インピーダンス|tổng trở
+雲|くも|đám mây
+マーク|dấu
+マイコン|vi điều khiển
+見張る|みはる|canh chừng
+試作|しさく|bản mẫu
+バージョン|phiên bản
+シンボル|ký hiệu
+需要|じゅよう|nhu cầu
+事務所|じむしょ|văn phòng
+勘|かん|trực giác
+根拠|こんきょ|căn cứ, cơ sở
+降下|こうか|giảm, hạ
+ファイル|tập tin, bìa hồ sơ
+最新|さいしん|mới nhất
+賛成|さんせい|tán thành
+換気|かんき|thông gió
+クーラー|máy lạnh
+スナバ|mạch snubber
+瞬間|しゅんかん|chốc lát, tích tắc
+跳ね上がり|はねあがり|vọt lên
+抑える|おさえる|kìm, giảm
+メーカー|nhà sản xuất
+もれる|rò
+締め切り|しめきり|hạn chót
+真似|まね|bắt chước
+再生|さいせい|tái sinh, phát lại
+エネルギー|năng lượng
+案件|あんけん|dự án, vụ việc
+系統連系|けいとうれんけい|đấu nối lưới điện
+吹く|ふく|thổi
+様式|さましき|kiểu cách, hình thức
+在宅|ざいたく|ở nhà
+始め|はじめ|khởi đầu
+産休|さんきゅう|nghỉ thai sản
+一覧|いちらん|danh sách
+校正|こうせい|hiệu chuẩn
+フルハーネス|dây an toàn toàn thân
+以降|いこう|từ sau
+痛める|いためる|làm đau, làm tổn thương
+お手本|おてほん|làm mẫu
+習慣|しゅうかん|thói quen, tập quán
+ご苦労さん|ごくろうさん|vất vả rồi (nói với cấp dưới)
+チーム|đội
+調整|ちょうせい|điều chỉnh
+ランチ|bữa trưa (nhẹ)
+定食|ていしょく|suất ăn cố định
+日替わり|ひがわり|món đổi theo ngày
+切らす|きらす|để hết
+プリンター|máy in
+紙詰まり|かみつまり|kẹt giấy
+ふた|nắp
+出張|しゅっちょう|đi công tác
+日帰り|ひがえり|đi về trong ngày
+豚まん|ぶたまん|bánh bao thịt
+判子|はんこ|con dấu
+やり方|やりかた|cách làm
+ロッカー|tủ khóa
+神人|しんじん|người thần
+突き当たる|つきあたる|đâm vào, đụng
+ギャグ|trò đùa
+リモート|từ xa, trực tuyến
+ミュート|tắt tiếng
+閉め切る|しめきる|đóng kín
+差し入れ|さしいれ|quà mang tới động viên
+ドーナツ|bánh rán vòng
+ノート|quyển vở
+三路スイッチ|さんろすいっち|công tắc ba chấu
+ぎりぎり|sát nút
+永遠|えいえん|vĩnh viễn, đời đời
+非常口|ひじょうぐち|lối thoát hiểm
+重ねる|かさねる|chồng lên, xếp lớp
+精算|せいさん|tính tiền bù
+ぶつける|ném trúng, đập vào
+けが|vết thương
+総務|そうむ|phòng hành chính
+診断|しんだん|chẩn đoán
+夕飯|ゆうはん|bữa cơm tối
+溶かす|とかす|làm tan, nung chảy
+山下|やました|Yamashita (họ)
+検算|けんざん|tính kiểm lại
+来年度|らいねんど|năm tài chính tới
+若手|わかて|người trẻ
+足場|あしば|giàn giáo
+畳む|たたむ|gấp (quần áo)
 ぎっしり|chật ních
 詰まる|つまる|nghẹt
 種類|しゅるい|chủng loại
@@ -4201,7 +4518,6 @@
 カエル|con ếch
 意外と|いがいと|không ngờ là
 お子様|おこさま|trẻ em (lịch sự)
-ランチ|bữa trưa (nhẹ)
 頼める|たのめる|nhờ được, gọi được
 旗|はた|lá cờ
 よけてあげないと|phải tránh cho
@@ -4226,7 +4542,6 @@
 違法|いほう|trái pháp luật
 派|は|phái, nhóm
 塩分|えんぶん|lượng muối
-運|うん|vận may
 味わう|あじわう|nếm, thưởng thức
 窓側|まどがわ|phía cửa sổ
 コンサート|buổi hòa nhạc
@@ -4242,7 +4557,6 @@
 どける|dẹp ra
 ブラック|cà phê đen, màu đen
 佐藤|さとう|Sato (họ của người Nhật)
-勘|かん|trực giác
 月見|つきみ|ngắm trăng
 黄身|きみ|lòng đỏ
 ラストオーダー|lượt gọi món cuối
@@ -4262,9 +4576,7 @@
 ソーダ|soda
 制服|せいふく|đồng phục
 定番|ていばん|món quen thuộc, kinh điển
-溶かす|とかす|làm tan, nung chảy
 縁起|えんぎ|điềm
-絞る|しぼる|vắt, siết
 石けん|せっけん|xà phòng
 仲居|なかい|cô phục vụ nhà trọ
 チップ|tiền boa, thẻ
@@ -4288,14 +4600,12 @@
 美容|びよう|làm đẹp
 いくらか|bao nhiêu
 ルームメイト|bạn cùng phòng
-設定|せってい|cài đặt, thiết lập
 取り直す|とりなおす|đặt lại, lấy lại
 家主|やぬし|chủ nhà
 食費|しょくひ|tiền ăn
 可|か|được, đạt
 なかなか|mãi mà, khá là
 あきらめる|bỏ cuộc
-真ん中|まんなか|chính giữa
 建つ|たつ|được xây lên
 やってくる|tới, đi tới
 例文|れいぶん|câu mẫu
@@ -4310,32 +4620,6 @@
 作文|さくぶん|bài tập làm văn
 カンニング|quay cóp
 書き取る|かきとる|ghi chép lại
-習慣|しゅうかん|thói quen, tập quán
-ご苦労さん|ごくろうさん|vất vả rồi (nói với cấp dưới)
-チーム|đội
-調整|ちょうせい|điều chỉnh
-定食|ていしょく|suất ăn cố định
-日替わり|ひがわり|món đổi theo ngày
-切らす|きらす|để hết
-プリンター|máy in
-紙詰まり|かみつまり|kẹt giấy
-ふた|nắp
-出張|しゅっちょう|đi công tác
-日帰り|ひがえり|đi về trong ngày
-豚まん|ぶたまん|bánh bao thịt
-判子|はんこ|con dấu
-やり方|やりかた|cách làm
-手伝える|てつだえる|giúp được
-ロッカー|tủ khóa
-神人|しんじん|người thần
-突き当たる|つきあたる|đâm vào, đụng
-ギャグ|trò đùa
-リモート|từ xa, trực tuyến
-ミュート|tắt tiếng
-締め切り|しめきり|hạn chót
-閉め切る|しめきる|đóng kín
-差し入れ|さしいれ|quà mang tới động viên
-ドーナツ|bánh rán vòng
 税込み|ぜいこみ|đã gồm thuế
 税|ぜい|thuế
 込む|こむ|đông đúc
@@ -4362,10 +4646,8 @@
 斜め|ななめ|nghiêng, chéo
 書き込み|かきこみ|chữ viết thêm
 和菓子|わがし|bánh kẹo Nhật
-ゲーム|trò chơi điện tử
 手加減|てかげん|nương tay
 ジュース|nước ép
-見張る|みはる|canh chừng
 狙う|ねらう|nhắm vào
 ハンカチ|khăn tay
 半々|はんはん|nửa nửa
@@ -4411,12 +4693,10 @@
 ピン|ghim, chốt
 歯磨き|はみがき|kem đánh răng, sự đánh răng
 九月|くがつ|tháng chín
-回り|まわり|vòng quanh
 乗り換える|のりかえる|chuyển tàu, đổi xe
 飛び越える|とびこえる|nhảy qua
 線路|せんろ|đường ray
 譲る|ゆずる|nhường
-精算|せいさん|tính tiền bù
 女性|じょせい|nữ giới
 駅弁|えきべん|cơm hộp bán ở ga
 限定|げんてい|hạn định
@@ -4425,7 +4705,6 @@
 ラッシー|Lassi (sữa chua Ấn Độ)
 バス停|ばすてい|bến xe buýt
 渡る|わたる|băng qua
-賛成|さんせい|tán thành
 局長|きょくちょう|trưởng bưu điện
 しっぽ|cái đuôi
 通れる|とおれる|đi qua được
@@ -4459,10 +4738,8 @@
 アイドル|thần tượng
 機会|きかい|cơ hội
 草取り|くさとり|nhổ cỏ
-軍手|ぐんて|găng tay lao động
 椀|わん|bát canh gỗ
 町中|まちなか|cả phố
-すぎ|quá mức
 干せる|ほせる|phơi được
 その間|そのかん|trong lúc đó
 園|えん|vườn
@@ -4487,7 +4764,6 @@
 なんと|thật không ngờ
 サヨナラ|tạm biệt, cú đánh kết thúc trận
 総立ち|そうだち|cả khán đài đứng dậy
-値|ね|giá trị, trị số
 一般|いっぱん|nói chung, thông thường
 家庭|かてい|gia đình, tổ ấm
 負担増|ふたんぞう|tốn thêm
@@ -4501,9 +4777,7 @@
 きりきり|đau quặn
 ぴかぴか|lấp lánh, bóng loáng
 いつからか|từ lúc nào
-顔色|かおいろ|sắc mặt
 寄る|よる|ghé vào
-ばらばら|rải rác, lung tung
 寄り道|よりみち|ghé dọc đường
 ピース|giơ hai ngón tay
 甘える|あまえる|làm nũng
@@ -4532,7 +4806,6 @@
 祈願|きがん|cầu nguyện
 弟|おとうと|em trai
 願い|ねがい|nguyện vọng
-整理|せいり|sắp xếp, chỉnh lý
 ピンポン|kính coong
 替わる|かわる|thay, đổi
 あわてる|hoảng hốt
@@ -4542,7 +4815,6 @@
 応募|おうぼ|ứng tuyển
 経つ|たつ|trôi qua (thời gian)
 交通|こうつう|giao thông
-ぎりぎり|sát nút
 大嫌い|だいきらい|rất ghét
 母子|ははこ|mẹ và con
 レシピ|công thức nấu ăn
@@ -4677,12 +4949,10 @@
 ストップ|ngừng
 歩き|あるき|đi bộ
 灯油|とうゆ|dầu hỏa
-昼寝|ひるね|ngủ trưa
 嵐|あらし|cơn bão tố
 一歳|いっさい|một tuổi
 ばいばい|tạm biệt
 資源|しげん|tài nguyên
-缶|かん|lon, hộp thiếc
 あいつら|bọn nó
 ピアノ|đàn piano
 反物|たんもの|cuộn vải may kimono
@@ -4705,7 +4975,6 @@
 にじむ|loang, nhòe
 だからこそ|chính vì vậy
 嬉しい|うれしい|vui
-夕飯|ゆうはん|bữa cơm tối
 川魚|かわざかな|cá sông
 きしむ|kêu cót két
 かき混ぜる|かきまぜる|khuấy, trộn
@@ -4784,7 +5053,6 @@
 作者|さくしゃ|tác giả (tác phẩm)
 なんだか|sao đó, không hiểu sao
 くちばし|cái mỏ
-先頭|せんとう|đi đầu
 クラゲ|con sứa
 励ます|はげます|động viên
 ハロー|xin chào (hello)
@@ -4829,7 +5097,6 @@
 夕日|ゆうひ|mặt trời chiều
 船長|せんちょう|thuyền trưởng
 どく|tránh ra
-台車|だいしゃ|xe đẩy hàng
 競り|せり|đấu giá
 素人|しろうと|người nghiệp dư
 ブルー|xanh dương (từ mượn)
@@ -4853,10 +5120,7 @@
 徐行|じょこう|đi chậm
 踏切|ふみきり|chỗ chắn tàu
 左右|さゆう|trái phải
-合図|あいず|tín hiệu, ra hiệu
 チャイルドシート|ghế ô tô cho trẻ em
-けが人|けがにん|người bị thương
-マーク|ký hiệu, nhãn
 横切る|よこぎる|băng qua, cắt ngang
 追い越す|おいこす|vượt lên
 さらに|hơn nữa
@@ -4931,7 +5195,6 @@
 たって|dù có
 みなみ|Minami; phía nam
 祝い|いわい|sự chúc mừng
-材料|ざいりょう|nguyên liệu
 さえ|Sae; ngay cả
 十二月|じゅうにがつ|tháng mười hai
 師走|しわす|tháng chạp
@@ -4958,14 +5221,10 @@
 トン|tấn
 指数|しすう|chỉ số
 ゆけむり|Yukemuri (tên nhà trọ)
-打ち合わせ|うちあわせ|buổi bàn việc
 同行|どうこう|đi cùng
 議事録係|ぎじろくがかり|người ghi biên bản
 遠ざける|とおざける|cho tránh xa
 コンベヤー|băng chuyền
-工程|こうてい|tiến độ, công đoạn
-換気|かんき|thông gió
-インバーター|biến tần
 二十日|はつか|ngày 20, hai mươi ngày
 年次|ねんじ|hằng năm
 特訓ばい|とっくんばい|đặc huấn đấy (giọng Hakata)
@@ -4973,14 +5232,11 @@
 年末年始|ねんまつねんし|cuối năm và đầu năm
 引き継ぐ|ひきつぐ|bàn giao, tiếp nhận
 ライン|dây chuyền
-竣工|しゅんこう|hoàn thành công trình
 員|いん|nhân viên, thành viên (hậu tố)
 健闘|けんとう|chiến đấu tốt
-祈る|いのる|cầu nguyện
 焦げくさい|こげくさい|có mùi khét
 臭い|におい|hôi, thối
 仕様|つかまつさま|thông số, cách làm
-対策|たいさく|đối sách
 現地|げんち|tại chỗ, thực địa
 指示|しじ|chỉ thị
 蛍光灯|けいこうとう|đèn huỳnh quang
@@ -5012,15 +5268,11 @@
 太枠|ふとわく|khung viền đậm
 負担|ふたん|gánh nặng, chịu (phí)
 割合|わりあい|tỷ lệ
-有効|ゆうこう|có hiệu lực
 7月|しちがつ|tháng 7
 31日|さんじゅういちにち|ngày 31
 店番号|てんばんごう|mã chi nhánh
-新規|しんき|mới
 利息|りそく|lợi tức
 月々|つきづき|mỗi tháng
-容量|ようりょう|dung lượng
-合計|ごうけい|tổng cộng
 びん|chai, lọ
 燃えないゴミ|もえないごみ|rác không cháy
 第二|だいに|thứ hai (số thứ tự)
@@ -5044,7 +5296,6 @@
 17日|じゅうななにち|ngày 17
 14時|じゅうよじ|14 giờ
 小包|こづつみ|bưu kiện
-再|さい|tái, lại
 24日|にじゅうよっか|ngày 24
 ファミリーレストラン|nhà hàng gia đình
 ポプラ|Poplar (tên quán)
@@ -5061,7 +5312,6 @@
 対象|たいしょう|đối tượng
 沿い|ぞい|men theo, dọc theo
 地区|ちく|quận, khu
-最新|さいしん|mới nhất
 9月|くがつ|tháng 9
 9日|ここのか|ngày 9
 10時|じゅうじ|10 giờ
@@ -5079,7 +5329,6 @@
 祝日|しゅくひ|ngày lễ quốc gia
 賃貸借|ちんたいしゃく|thuê và cho thuê
 1年間|いちねんかん|trong một năm
-以降|いこう|từ sau (mốc đó)
 借主|かりぬし|người thuê
 貸主|かしぬし|người cho thuê
 署|しょ|sở, đồn
@@ -5089,7 +5338,6 @@
 各自|かくじ|mỗi người tự
 昨年|さくねん|năm ngoái
 元旦|がんたん|sáng mùng một Tết
-一通|いっつう|một lá thư
 合否|ごうひ|đỗ hay trượt
 語彙|ごい|từ vựng
 文法|ぶんぽう|ngữ pháp
@@ -5129,18 +5377,13 @@
 予知|よち|biết trước
 活動|かつどう|hoạt động
 支える|ささえる|nâng đỡ, ủng hộ
-投入|とうにゅう|đưa vào, đầu tư
 南町|みなみまち|Minamimachi (tên khu)
-受電|じゅでん|nhận điện
 異音|いおん|tiếng lạ
 異臭|いしゅう|mùi lạ
 18日|じゅうはちにち|ngày 18
 23時|にじゅうさんじ|23 giờ
-欠相|けっそう|mất một pha
 により|do, bởi
 処置|しょち|xử trí
-再発|さいはつ|tái phát
-議事録|ぎじろく|biên bản họp
 庭園|ていえん|khu vườn
 前もって|まえもって|trước, sớm
 全|ぜん|toàn, tất cả
@@ -5332,7 +5575,6 @@
 一人様|いちにんさま|một người (lịch sự)
 見られる|みられる|xem được
 やめられる|bỏ được
-押して|おして|ấn, đẩy
 はん|con dấu; anh, chị (tiếng Kansai)
 とぶ|bay, nhảy
 違約|いやく|vi phạm hợp đồng
@@ -5430,22 +5672,17 @@
 すむ|xong, ổn thỏa
 電設|でんせつ|thi công điện
 上出来|じょうでき|làm tốt
-圧着|あっちゃく|ép chặt
-一組|いちくみ|một bộ
 保持|ほじ|giữ
 常用|じょうよう|dùng thường xuyên
 開閉|かいへい|đóng mở
-短絡|たんらく|chập mạch, ngắn mạch
 拭ける|ふける|lau được
 くつろぐ|thư giãn
 くつろぎ|sự thư giãn
 一輪車|いちりんしゃ|xe một bánh
-あご|cằm
 特訓|とっくん|luyện cấp tốc
 取扱|とりあつかい|cách xử lý, cầm nắm
 淹れる|pha (trà, cà phê)
 キック|đá, đạp
-ボード|tấm ván
 鉄筋|てっきん|cốt thép
 コンクリート|bê tông
 チャイルド|trẻ em
@@ -5457,10 +5694,19 @@
 うがい|súc miệng
 おにいさん|anh trai (gọi thân)
 たれ|nước xốt
-わけ|lẽ, lý do
 ったい|(giọng Hakata) đấy
 指名|しめい|chỉ đích danh
 税込|ぜいこみ|đã gồm thuế
+吊るし|つるし|kiểu treo
+進相|すすむしょう|bù pha
+サーモカメラ|camera nhiệt
+給湯器|きゅうとうき|bình nước nóng
+ニュートンメートル|niu tơn mét
+逆回転|ぎゃくかいてん|quay ngược
+手戻り|てもどり|phải làm lại
+一手間|いちてま|thêm một bước
+頼られる|たよられる|được tin cậy
+取引先|とりひきさき|khách hàng, đối tác
 お弁当|おべんとう|cơm hộp
 肉まん|にくまん|bánh bao thịt
 バナナ|chuối
@@ -5470,7 +5716,6 @@
 メロンパン|bánh mì dưa lưới
 カレーパン|bánh mì cà ri
 花束|はなたば|bó hoa
-ノート|quyển vở
 風邪薬|かぜぐすり|thuốc cảm
 ばんそうこう|băng cá nhân
 栄養ドリンク|えいようドリンク|nước tăng lực
@@ -5586,7 +5831,7 @@
 橋本|はしもと|Hashimoto (họ của người Nhật)
 石井|いしい|Ishii (họ của người Nhật)
 前田|まえだ|Maeda (họ của người Nhật)`;
-  const F = ["lịch sự","lịch sự + quá khứ","quá khứ","rủ rê, ý định","nếu","nối câu, nhờ vả","đang","lỡ, mất rồi + quá khứ","nhờ làm giúp + lịch sự","nhờ làm giúp + lịch sự + phủ định","đang + quá khứ","lỡ, mất rồi","bị động, khả năng + nối câu, nhờ vả + quá khứ + lịch sự","xin hãy","hãy, bảo làm","muốn + lịch sự","đang + lịch sự","lịch sự + rủ rê, ý định","phủ định","làm thử","làm thử + lịch sự","lịch sự + phủ định + quá khứ","đang + nối câu, nhờ vả","đang + lịch sự + phủ định","làm giúp mình + phủ định","nếu + lịch sự","làm thử + lịch sự + quá khứ","bị động, khả năng + lịch sự","phủ định + nối câu, nhờ vả","đang + phủ định","nối câu, nhờ vả + lịch sự","phủ định + quá khứ","nối câu, nhờ vả + quá khứ","làm giúp mình","phủ định + lịch sự","bị động, khả năng + quá khứ","nối câu, nhờ vả + lịch sự + quá khứ","lịch sự + phủ định","làm giúp mình + quá khứ","muốn + quá khứ","làm thử + rủ rê, ý định","muốn","bị động, khả năng + phủ định + nối câu, nhờ vả","đang + lịch sự + quá khứ","làm sẵn + lịch sự","bị động, khả năng + nối câu, nhờ vả","lịch sự + chắc là, phải không","rủ rê, ý định + lịch sự","vừa làm","làm thử + lịch sự + rủ rê, ý định","bị động, khả năng + lịch sự + phủ định","đang + phủ định + quá khứ","xin đừng","làm cho ai + muốn","nhờ làm giúp + xin hãy","làm cho ai","dễ","quá mức + lỡ, mất rồi + quá khứ","làm sẵn","bị động, khả năng","bị động, khả năng + phủ định","cho phép, bắt làm + xin hãy","dễ + lịch sự","làm sẵn + xin hãy","lỡ, mất rồi + lịch sự + quá khứ","bị động, khả năng + phủ định + quá khứ","làm giúp mình + lịch sự","muốn + phủ định","làm thử + lịch sự + phủ định","quá mức","lỡ, mất rồi + lịch sự","quá khứ + chắc là, phải không","lỡ, mất rồi + nối câu, nhờ vả","phủ định + quá khứ + lịch sự","cho phép, bắt làm + lịch sự + rủ rê, ý định","bị động, khả năng + lỡ, mất rồi + quá khứ","nhờ làm giúp + quá khứ","quá mức + lịch sự + quá khứ","phủ định + nối câu, nhờ vả + lịch sự","quá khứ + lịch sự","cho phép, bắt làm + làm giúp mình","làm thử + quá khứ","làm giúp mình + lịch sự + phủ định","cho phép, bắt làm + bị động, khả năng + phủ định","được nhận + quá khứ","đang + lịch sự + phủ định + quá khứ","làm giúp mình + phủ định + nếu + quá khứ","nối câu, nhờ vả + phủ định","bị động, khả năng + lịch sự + quá khứ","làm cho ai + lịch sự","lỡ, mất rồi + lịch sự + rủ rê, ý định","phủ định + nếu + lịch sự","bị động, khả năng + đang","cho phép, bắt làm + nối câu, nhờ vả","bị động, khả năng + muốn","đang + xin hãy","cho phép, bắt làm + quá khứ","được nhận + muốn","làm sẵn + quá khứ","làm giúp mình + lịch sự + quá khứ","nối câu, nhờ vả + lịch sự + phủ định + quá khứ","xin hãy + lịch sự","nhờ làm giúp + lịch sự + quá khứ","làm sẵn + rủ rê, ý định","làm thử + xin hãy","phủ định + nếu","phủ định + nối câu, nhờ vả + quá khứ","đang + rủ rê, ý định","cho phép, bắt làm","làm sẵn + lịch sự + rủ rê, ý định","bị động, khả năng + đang + phủ định","nhờ làm giúp + lịch sự + rủ rê, ý định","làm giúp mình + phủ định + quá khứ","nhờ làm giúp","bị động, khả năng + lỡ, mất rồi","được nhận","nối câu, nhờ vả + lịch sự + phủ định","phủ định + lịch sự + chắc là, phải không","quá mức + lỡ, mất rồi + nối câu, nhờ vả","đang + nếu","lịch sự + nối câu, nhờ vả","cho phép, bắt làm + nhờ làm giúp","quá khứ + phủ định","quá mức + lịch sự","đang + làm giúp mình","phủ định + đang","muốn + nối câu, nhờ vả","cho phép, bắt làm + phủ định","làm cho ai + lịch sự + rủ rê, ý định","cho phép, bắt làm + lịch sự + phủ định","dễ + quá khứ + lịch sự","rất lịch sự + lịch sự","quá mức + nối câu, nhờ vả","nếu + quá khứ","quá mức + quá khứ","làm sẵn + nếu","được nhận + muốn + lịch sự","làm giúp mình + nếu","nối câu, nhờ vả + quá khứ + lịch sự","cho phép, bắt làm + nhờ làm giúp + lịch sự + quá khứ","vừa làm + lịch sự","cho phép, bắt làm + muốn + nối câu, nhờ vả","nhờ làm giúp + rủ rê, ý định","cho phép, bắt làm + lịch sự","nhờ làm giúp + nếu","làm sẵn + phủ định","nếu + lịch sự + chắc là, phải không","bị động, khả năng + lịch sự + phủ định + quá khứ","nếu + quá khứ + lịch sự","đang + nhờ làm giúp + lịch sự + phủ định","muốn + phủ định + quá khứ","đang + nối câu, nhờ vả + quá khứ","đang + bị động, khả năng","lỡ, mất rồi + rủ rê, ý định","làm cho ai + lịch sự + quá khứ","bị động, khả năng + đang + lịch sự + quá khứ","làm sẵn + lịch sự + quá khứ","làm thử + muốn","nhờ làm giúp + đang","cho phép, bắt làm + nếu","muốn + phủ định + lịch sự","cho phép, bắt làm + rủ rê, ý định","làm cho ai + xin hãy","bị động, khả năng + nối câu, nhờ vả + lịch sự","phủ định + không được","làm thử + xin hãy + lịch sự","bị động, khả năng + đang + lịch sự","đang + quá khứ + lịch sự","làm sẵn + muốn","quá mức + phủ định","làm thử + phủ định","quá khứ + nối câu, nhờ vả"];
+  const F = ["lịch sự","lịch sự + quá khứ","quá khứ","rủ rê, ý định","nếu","nối câu, nhờ vả","đang","lỡ, mất rồi + quá khứ","nhờ làm giúp + lịch sự","nhờ làm giúp + lịch sự + phủ định","đang + quá khứ","lỡ, mất rồi","bị động, khả năng + nối câu, nhờ vả + quá khứ + lịch sự","xin hãy","hãy, bảo làm","muốn + lịch sự","đang + lịch sự","lịch sự + rủ rê, ý định","phủ định","làm thử","làm thử + lịch sự","lịch sự + phủ định + quá khứ","đang + nối câu, nhờ vả","đang + lịch sự + phủ định","làm giúp mình + phủ định","nếu + lịch sự","làm thử + lịch sự + quá khứ","bị động, khả năng + lịch sự","phủ định + nối câu, nhờ vả","đang + phủ định","nối câu, nhờ vả + lịch sự","phủ định + quá khứ","nối câu, nhờ vả + quá khứ","làm giúp mình","phủ định + lịch sự","bị động, khả năng + quá khứ","nối câu, nhờ vả + lịch sự + quá khứ","lịch sự + phủ định","làm giúp mình + quá khứ","muốn + quá khứ","làm thử + rủ rê, ý định","muốn","bị động, khả năng + phủ định + nối câu, nhờ vả","đang + lịch sự + quá khứ","làm sẵn + lịch sự","bị động, khả năng + nối câu, nhờ vả","lịch sự + chắc là, phải không","rủ rê, ý định + lịch sự","vừa làm","làm thử + lịch sự + rủ rê, ý định","bị động, khả năng + lịch sự + phủ định","đang + phủ định + quá khứ","xin đừng","làm cho ai + muốn","nhờ làm giúp + xin hãy","làm cho ai","dễ","quá mức + lỡ, mất rồi + quá khứ","làm sẵn","bị động, khả năng","bị động, khả năng + phủ định","cho phép, bắt làm + xin hãy","dễ + lịch sự","làm sẵn + xin hãy","lỡ, mất rồi + lịch sự + quá khứ","bị động, khả năng + phủ định + quá khứ","làm giúp mình + lịch sự","muốn + phủ định","làm thử + lịch sự + phủ định","quá mức","lỡ, mất rồi + lịch sự","quá khứ + chắc là, phải không","lỡ, mất rồi + nối câu, nhờ vả","phủ định + quá khứ + lịch sự","cho phép, bắt làm + lịch sự + rủ rê, ý định","bị động, khả năng + lỡ, mất rồi + quá khứ","nhờ làm giúp + quá khứ","quá mức + lịch sự + quá khứ","phủ định + nối câu, nhờ vả + lịch sự","quá khứ + lịch sự","cho phép, bắt làm + làm giúp mình","làm thử + quá khứ","làm giúp mình + lịch sự + phủ định","cho phép, bắt làm + bị động, khả năng + phủ định","được nhận + quá khứ","đang + lịch sự + phủ định + quá khứ","làm giúp mình + phủ định + nếu + quá khứ","nối câu, nhờ vả + phủ định","bị động, khả năng + lịch sự + quá khứ","làm cho ai + lịch sự","lỡ, mất rồi + lịch sự + rủ rê, ý định","phủ định + nếu + lịch sự","bị động, khả năng + đang","cho phép, bắt làm + nối câu, nhờ vả","bị động, khả năng + muốn","đang + xin hãy","cho phép, bắt làm + quá khứ","được nhận + muốn","làm sẵn + quá khứ","làm giúp mình + lịch sự + quá khứ","nối câu, nhờ vả + lịch sự + phủ định + quá khứ","xin hãy + lịch sự","nhờ làm giúp + lịch sự + quá khứ","làm sẵn + rủ rê, ý định","làm thử + xin hãy","phủ định + nếu","phủ định + nối câu, nhờ vả + quá khứ","đang + rủ rê, ý định","cho phép, bắt làm","làm sẵn + lịch sự + rủ rê, ý định","bị động, khả năng + đang + phủ định","nhờ làm giúp + lịch sự + rủ rê, ý định","làm giúp mình + phủ định + quá khứ","nhờ làm giúp","bị động, khả năng + lỡ, mất rồi","được nhận","nối câu, nhờ vả + lịch sự + phủ định","phủ định + lịch sự + chắc là, phải không","quá mức + lỡ, mất rồi + nối câu, nhờ vả","đang + nếu","lịch sự + nối câu, nhờ vả","cho phép, bắt làm + nhờ làm giúp","quá khứ + phủ định","quá mức + lịch sự","đang + làm giúp mình","phủ định + đang","muốn + nối câu, nhờ vả","cho phép, bắt làm + phủ định","làm cho ai + lịch sự + rủ rê, ý định","cho phép, bắt làm + lịch sự + phủ định","dễ + quá khứ + lịch sự","rất lịch sự + lịch sự","quá mức + nối câu, nhờ vả","nếu + quá khứ","quá mức + quá khứ","làm sẵn + nếu","được nhận + muốn + lịch sự","làm giúp mình + nếu","nối câu, nhờ vả + quá khứ + lịch sự","cho phép, bắt làm + nhờ làm giúp + lịch sự + quá khứ","vừa làm + lịch sự","cho phép, bắt làm + muốn + nối câu, nhờ vả","nhờ làm giúp + rủ rê, ý định","cho phép, bắt làm + lịch sự","nhờ làm giúp + nếu","phủ định + làm sẵn + lịch sự","muốn + phủ định + lịch sự","làm sẵn + phủ định","nếu + lịch sự + chắc là, phải không","bị động, khả năng + lịch sự + phủ định + quá khứ","lỡ, mất rồi + nếu","bị động, khả năng + đang + lịch sự + phủ định","phủ định + nếu + quá khứ + lịch sự","nếu + quá khứ + lịch sự","đang + nhờ làm giúp + lịch sự + phủ định","muốn + phủ định + quá khứ","đang + nối câu, nhờ vả + quá khứ","đang + bị động, khả năng","lỡ, mất rồi + rủ rê, ý định","làm cho ai + lịch sự + quá khứ","bị động, khả năng + đang + lịch sự + quá khứ","làm sẵn + lịch sự + quá khứ","làm thử + muốn","nhờ làm giúp + đang","cho phép, bắt làm + nếu","cho phép, bắt làm + rủ rê, ý định","làm cho ai + xin hãy","bị động, khả năng + nối câu, nhờ vả + lịch sự","phủ định + không được","làm thử + xin hãy + lịch sự","bị động, khả năng + đang + lịch sự","đang + quá khứ + lịch sự","làm sẵn + muốn","quá mức + phủ định","làm thử + phủ định","quá khứ + nối câu, nhờ vả"];
   const C = `すみません、この近くにトイレはありますか？	5.0 1 2.1 2.2 1.3 3.4 1.5 4.6.0 1.7 1
 駅にありますよ。	1.8 1.3 4.6.0 1.9 1
 駅に寝ますよ。	1.8 1.3 3.a.0 1.9 1
@@ -10805,12 +11050,298 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 横になって、少し寝てください。	1.1vn 1.3 3.1h.5 1 2.7w 6.a.d 1
 全部残してください。	2.d9 7.1as.d 1
 はい。かゆい所があったら、言ってくださいね。	2.3e 1 1.7 2.17m 1.nf 1.b 4.6.2 1 7.3o.d 1.z 1
+おはようございます。朝礼を始めます。今日の作業は、三階の配線と分電盤の取り付け。	9.17 1 2.2bq 1.1t 4.lt.0 1 2.1d 1.n 2.20w 1.5 1 2.1jk 1.n 2.20m 1.2e 1.26z 1.2bi 1.fx 1.n 4.28f 1
+KYをやるぞ。%t、脚立作業の危険は何だ。	2 1.1t 2.9n 1.9p 1 2.tj 1 2.20x 2.20w 1.n 2.10d 1.5 1.aa 1.1b 1
+天板に立って、バランスを崩して落ちることです。	2.217 1.3 3.cw.5 1 4.35m 1.1t 3.35n.5 3.zb 2.9a 2.d 1
+脚立が高くて、景色がきれいなことです。	2.20x 1.b 3.uo.5 1 2.bn 1.b 3.5q 1.1b 2.9a 2.d 1
+危険はありません。大丈夫です。	2.10d 1.5 5.6.11 1 3.71 2.d 1
+よし。対策は。	2.1o 1 2.35o 1.5 1
+天板に乗らず、開き止めをかけて、二人一組で作業します。	2.217 1.3 3.oq.i 1 4.35p 1.1t 3.1qe.5 1 2.o7 2.35q 1.l 2.20w 3.2k.0 1
+急いで登って、急いで降ります。	3.3f.5 3.1ds.5 1 3.3f.5 4.11e.0 1
+気をつけます。	1.c2 1.1t 4.v4.0 1
+では、指差し呼称。「脚立の開き止め、ヨシ！」	2.l7 1 3.219 2.35r 1 1 2.20x 1.n 4.35p 1 2.35s 1 1
+今日は停電作業がある。手順を確認する。まず何をする。	2.1d 1.5 2.1r5 2.20w 1.b 2.6 1 2.1io 1.1t 2.1lg 2.2k 1 2.mt 1.aa 1.1t 2.2k 1
+ブレーカーを切って、「投入禁止」の札をかけます。	5.221 1.1t 3.e3.5 1 1 2.35t 2.2g7 1 1.n 1.26d 1.1t 4.1qe.0 1
+すぐに電線を触って、確かめます。	2.am 1.3 2.21n 1.1t 3.21y.5 1 5.1m6.0 1
+電気がついたまま、手袋で作業します。	2.uj 1.b 3.nn.2 2.12a 1 2.4y 1.l 2.20w 3.2k.0 1
+次は。	1.1q 1.5 1
+検電器で、三相とも電気が来ていないことを確かめます。	3.228 1.l 1 2.2cc 2.1x2 2.uj 1.b 5.9k.t 2.9a 1.1t 5.1m6.0 1
+一相だけ確かめます。	1.b9 1.24c 2.3c 5.1m6.0 1
+水をかけてみます。	1.4g 1.1t 6.1qe.k 1
+検電器も、使う前に動くか確かめろ。最後に短絡接地だ。	3.228 1.r 1 2.r9 1.4s 1.3 2.8f 1.7 4.1m6 1 2.11i 1.3 4.28e 1.1b 1
+昨日、ヒヤリハットが一件あった。%t、報告してくれ。	2.k1 1 6.28o 1.b 2.28p 3.6.2 1 2.tj 1 2.1z9 4.2k.x 1
+通路に延長コードがあって、つまずきそうになりました。	2.35u 1.3 2.2cw 3.2cx 1.b 3.6.5 1 4.2vz 2.3s 1.3 5.1h.1 1
+コードが悪いです。私は悪くないです。	3.2cx 1.b 4.g9.0 1 1.q 1.5 6.g9.y 1
+言わない方がいいと思って、黙っていました。	4.3o.i 1.93 1.b 2.v 1.2e 3.2f.5 1 7.16g.17 1
+よく言ってくれた。どうすれば防げる。	2.hg 6.3o.12 1 2.b5 3.2k.4 3.35v 1
+コードは天井側に吊るか、カバーを付けたらどうでしょうか。	3.2cx 1.5 2.35w 1.21w 1.3 2.35x 1.7 1 3.35y 1.1t 4.27e.2 2.b5 3.d 1.bk 1.7 1
+みんな下を見て歩けばいいです。	3.vh 1.qt 1.1t 2.s.5 7.1f.p 1
+コードを全部捨てます。	3.2cx 1.1t 2.d9 4.ac.0 1
+それでいこう。今日から吊るし配線だ。報告した人に拍手。	3.10r 3.32.3 1 2.1d 2.1c 3.35z 2.20m 1.1b 1 2.1z9 2.2k.2 1.11 1.3 2.12z 1
+今日は三十五度まで上がる。熱中症の対策を言ってみろ。	2.1d 1.5 1.4a 1.4b 1.d3 1.4d 2.6d 3.1w0 1 2.2dv 1.17k 1.n 2.35o 1.1t 5.3o.j 1
+一時間に一回休んで、水と塩飴を取ります。	3.ue 1.3 2.1gm 3.gq.5 1 1.4g 1.2e 1.gm 1.gn 1.1t 4.e2.0 1
+喉が渇くまで我慢します。	1.12f 1.b 2.1ne 2.6d 2.16z 3.2k.0 1
+ヘルメットを脱いで作業します。	5.21a 1.1t 3.bv.5 2.20w 3.2k.0 1
+隣の人の顔色も見ろ。ふらついていたら、どうする。	1.12j 1.n 1.11 1.n 2.360 1.r 2.s 1 8.361.a 1 2.b5 2.2k 1
+作業を止めて、日陰で体を冷やし、すぐ職長に知らせます。	2.20w 1.1t 3.rp.5 1 2.gp 1.l 1.185 1.1t 3.1ij 1 2.am 2.362 1.3 5.363.0 1
+終わるまで頑張ってもらいます。	3.1z 2.6d 9.88.8 1
+写真を撮って、あとで報告します。	2.5s 1.1t 3.5t.5 1 2.85 1.l 2.1z9 3.2k.0 1
+その通り。無理は手柄じゃない。	4.224 1 2.u3 1.5 2.345 2.9j 2.au 1
+新しい協力会社の人が二名、今日から入る。%t、新規入場者の説明を頼む。	3.6x 2.364 2.kh 1.n 1.11 1.b 1.86 1.27n 1 2.1d 2.1c 2.3y 1 2.tj 1 2.365 2.366 1.1xn 1.n 2.277 1.1t 2.m3 1
+本日担当の%tです。まず、現場のルールと避難場所をご説明します。	2.1ko 2.1yb 1.n 2.tj 2.d 1 2.mt 1 2.1go 1.n 3.i2 1.2e 2.1r7 2.77 1.1t 1.b3 2.277 3.2k.0 1
+よう。適当にやって。	2.h0 1 2.2be 1.3 3.9n.5 1
+ルールは見れば分かります。	3.i2 1.5 3.s.4 5.dh.0 1
+工具はどこに置けばいいですか。	2.28s 1.5 2.k 1.3 7.pe.p 1.7 1
+持ち込んだ工具は点検シールを貼って、この棚にお願いします。	5.367.2 2.28s 1.5 2.2bh 3.368 1.1t 3.1n2.5 1 2.1 1.yx 1.3 6.6p 1
+床のどこでもいいです。	1.1tv 1.n 2.k 2.3v 4.yg.0 1
+私にください。	1.q 1.3 4.f1 1
+血液型と緊急連絡先も書いてもらえよ。	2.369 1.24g 1.2e 2.1yw 2.tf 1.6k 1.r 6.9r.35 1.9 1
+では、工程会議を始めます。%tさん、二階の進み具合はどうですか。	2.l7 1 2.36a 2.1le 1.1t 4.lt.0 1 2.tj 2.6z 1 2.6c 1.n 2.av 2.1do 1.5 2.b5 2.d 1.7 1
+予定八十パーセントに対して、実績は七十パーセントです。二日ほど遅れています。	2.1h5 1.an 1.4b 5.2ts 4.36b 1 2.36c 1.5 1.1vy 1.4b 5.2ts 2.d 1 2.2v0 2.1lp 6.160.g 1
+大体大丈夫です。たぶん。	2.36d 3.71 2.d 1 3.1t2 1
+遅れていません。遅いだけです。	7.160.n 1 2.26 2.3c 2.d 1
+原因は何ですか。	2.22f 1.5 1.aa 2.d 1.7 1
+ケーブルラックの納入が三日遅れたためです。	4.36e 3.36f 1.n 2.36g 1.b 2.ev 3.160.2 2.d6 2.d 1
+みんなが怠けたからです。	3.vh 1.b 3.36h.2 2.1c 2.d 1
+天気が好きではないからです。	2.3k 1.b 2.c 1.1b 1.5 2.au 2.1c 2.d 1
+どうやって取り戻しますか。	2.b5 3.9n.5 6.36i.0 1.7 1
+来週だけ応援を二名入れれば、水曜日に追いつけます。	2.28 2.3c 2.ic 1.1t 1.86 1.27n 4.e0.4 1 3.18g 1.3 6.36j.0 1
+検査を省けば追いつけます。	2.2bc 1.1t 3.1yq.4 6.36j.0 1
+祈ります。	4.36k.0 1
+分かりました。応援は私が手配します。	6.dh.1 1 2.ic 1.5 1.q 1.b 2.36l 3.2k.0 1
+空調屋さんと作業が重なっています。天井裏を、どちらが先に入りますか。	2.36m 1.5g 2.6z 1.2e 2.20w 1.b 7.36n.g 1 2.35w 1.1an 1.1t 1 3.97 1.b 1.6k 1.3 4.3y.0 1.7 1
+ダクトが大きいので、空調さんが先で、電気はその後がいいと思います。	3.36o 1.b 3.9l 2.3g 1 2.36m 2.6z 1.b 1.6k 1.l 1 2.uj 1.5 3.2by 1.b 2.v 1.2e 4.2f.0 1
+早い者勝ちにしましょう。	2.jn 1.1xn 2.2p 1.3 5.2k.h 1
+天井は要りません。	2.35w 1.5 5.1u3.11 1
+ただ、照明の配線だけは先に通さないと、ダクトの上に手が入らなくなるよ。	2.1nk 1 2.20z 1.n 2.20m 2.3c 1.5 1.6k 1.3 4.2w0.i 1.2e 1 3.36o 1.n 1.ma 1.3 1.de 1.b 4.3y.i 2.1h 1.9 1
+では、照明の幹線だけ今日通して、明日から空調さんにお渡しします。	2.l7 1 2.20z 1.n 2.36p 2.3c 2.1d 3.2w0.5 1 2.5x 2.1c 2.36m 2.6z 1.3 1.w 2.1ls 3.2k.0 1
+では、両方やめます。	2.l7 1 2.153 4.kp.0 1
+西川さんは間違っています。	2.1y8 2.6z 1.5 7.36q.g 1
+それでいきましょう。空調さんには、私から話しておきます。	3.10r 6.32.h 1 2.36m 2.6z 1.3 1.5 1 1.q 2.1c 7.ub.18 1
+来週の竣工検査ですが、残っている作業を教えてください。	2.28 1.n 2.36r 2.2bc 2.d 1.b 1 5.141.6 2.20w 1.1t 7.7n.d 1
+絶縁抵抗の測定と、盤の表示ラベルと、清掃の三つです。	2.2b4 2.2b5 1.n 2.20o 1.2e 1 1.fx 1.n 2.27p 3.357 1.2e 1 2.1t4 1.n 2.7f 2.d 1
+いろいろあります。	4.36s 4.6.0 1
+全部終わりました。まだですが。	2.d9 6.1z.1 1 2.aq 2.d 1.b 1
+絶縁抵抗の基準は、二百ボルトの回路で何メガオームですか。	2.2b4 2.2b5 1.n 2.2b8 1.5 1 1.86 1.a1 3.22u 1.n 2.22j 1.l 1.aa 2.2ba 3.2ab 2.d 1.7 1
+竣工図の直しは、私が木曜までに仕上げます。赤ペンの写真をください。	2.36r 1.2gz 1.n 2.36t 1.5 1 1.q 1.b 2.2lw 2.6d 1.3 5.36u.0 1 1.16p 2.36v 1.n 2.5s 1.1t 4.f1 1
+はい、今日中に写真を撮って、共有フォルダに入れます。	2.3e 1 3.16e 1.3 2.5s 1.1t 3.5t.5 1 2.36w 4.36x 1.3 4.e0.0 1
+赤ペンは私が持っています。返しません。	1.16p 2.36v 1.5 1.q 1.b 6.b0.g 1 5.11m.11 1
+木曜に考えます。	2.2lw 1.3 4.kn.0 1
+変圧器の納期が、二か月延びると連絡がありました。	3.22s 1.n 2.36y 1.b 1 1.86 2.148 3.2m4 1.2e 2.tf 1.b 5.6.1 1
+それじゃ、受電日に間に合わないですよ。	2.aw 2.9j 1 2.36z 1.fp 1.3 8.1l.y 1.9 1
+仮設の変圧器を借りて、先に受電するのはどうでしょうか。	2.2qb 1.n 3.22s 1.1t 3.1cu.5 1 1.6k 1.3 2.36z 2.2k 1.n 1.5 2.b5 3.d 1.bk 1.7 1
+変圧器なしで、つないでみましょう。	3.22s 3.au.2 1 9.27f.1d 1
+二か月、休みましょう。	1.86 2.148 1 6.gq.h 1
+レンタルの費用は、どのくらいかかりそうですか。	4.370 1.n 2.2ae 1.5 1 5.mk 3.142 2.3s 2.d 1.7 1
+今は分かりませんので、今日の三時までに見積もりを取ります。	1.7q 1.5 6.dh.11 2.3g 1 2.1d 1.n 1.4a 1.b7 2.6d 1.3 4.2zm 1.1t 4.e2.0 1
+たぶん千円です。	3.1t2 1.1uk 1.19h 2.d 1
+知りません。西川さんに聞いてください。	5.2c.11 1 2.1y8 2.6z 1.3 7.57.d 1
+お願いします。お客様への説明は、その数字が出てからにします。	6.6p 1 3.zz 1.78 1.n 2.277 1.5 1 2.i 2.1z6 1.b 2.dx.5 2.1c 1.3 3.2k.0 1
+今月の残業が四十五時間を超えそうな人が三人います。見直しましょう。	2.lk 1.n 2.253 1.b 1.1lk 1.4b 1.d3 2.14 1.1t 2.371 2.3s 1.1b 1.11 1.b 2.t2 3.y.0 1 7.372.h 1
+夜の片付けを当番制にすれば、一人三十分は減らせます。	1.8b 1.n 3.373 1.1t 3.374 1.3 3.2k.4 1 2.js 3.7p 1.5 5.x0.3z 1
+書かなければ、残業はゼロです。	6.9r.2x 1 2.253 1.5 2.lx 2.d 1
+寝なければいいと思います。	7.a.2x 1.2e 4.2f.0 1
+写真整理も時間がかかってるんだよな。現場でアプリに入れたらどう？	2.5s 2.375 1.r 2.14 1.b 5.142.6 1.1v 1.1b 1.9 1.1m 1 2.1go 1.l 3.1bc 1.3 4.e0.2 2.b5 1
+いいですね。黒板もアプリなら、手書きが要りません。	4.v.0 1.z 1 2.376 1.r 3.1bc 2.1b 1 3.14j 1.b 5.1u3.11 1
+写真はもう撮りません。	2.5s 1.5 2.4n 5.5t.11 1
+アプリは食べられません。	3.1bc 1.5 7.4l.1e 1
+来週から試しましょう。%tさん、使い方をまとめてくれますか。	2.28 2.1c 6.22a.h 1 2.tj 2.6z 1 3.2od 1.1t 8.2cu.1u 1.7 1
+この図面、二回路を一つのブレーカーにまとめたいって言われたんだけど、どう思う？	2.1 2.22w 1 3.377 1.1t 2.zg 1.n 5.221 1.3 5.2cu.15 2.3n 4.3o.z 1.1v 1.1b 2.bb 1 2.b5 2.2f 1
+合計で二十四アンペアになるので、二十アンペアでは足りません。	2.378 1.l 1.86 1.4b 1.1lk 4.235 1.3 2.1h 2.3g 1 1.86 1.4b 4.235 1.1b 1.5 5.pc 1
+一つの方が安いので、いいと思います。	2.zg 1.n 1.93 1.b 2.km 2.3g 1 2.v 1.2e 4.2f.0 1
+色がきれいなら大丈夫です。	1.90 1.b 3.5q 2.1b 3.71 2.d 1
+じゃあ、三十アンペアにしたら？	3.3t 1 1.4a 1.4b 4.235 1.3 3.2k.2 1
+電線が二ミリのままだと許容電流を超えます。電線も太くしないと。	2.21n 1.b 1.86 2.379 1.n 2.12a 1.1b 1.2e 2.37a 2.23m 1.1t 4.371.0 1 2.21n 1.r 2.mc 3.2k.i 1.2e 1
+ブレーカーが大きければ、電線は細くていいです。	5.221 1.b 5.9l.4 1 2.21n 1.5 7.1mw.u 1
+電線は要りません。	2.21n 1.5 5.1u3.11 1
+だよね。回路を分けたままにするって、返事しておく。	1.1b 1.9 1.z 1 2.22j 1.1t 3.1mk.2 2.12a 1.3 2.2k 2.3n 1 2.i9 4.2k.1m 1
+このモーター、十五キロワットなんだけど、始動方式はどうする？	2.1 4.24b 1 1.4b 1.d3 5.37b 1.1b 1.1v 1.1b 2.bb 1 2.2df 2.37c 1.5 2.b5 2.2k 1
+直入れだと始動電流が大きいので、インバーターがいいと思います。	3.37d 1.1b 1.2e 2.2df 2.23m 1.b 3.9l 2.3g 1 6.37e 1.b 2.v 1.2e 4.2f.0 1
+手で回します。	1.de 1.l 4.1nt.0 1
+何でも直入れでいいです。	1.aa 1.l 1.r 3.37d 1.1b 4.v.0 1
+流量も変えたいって言ってたから、ちょうどいいね。注意することは？	2.37f 1.r 4.1it.15 2.3n 4.3o.a 2.1c 1 4.bf 2.v 1.z 1 2.12v 2.2k 2.9a 1.5 1
+高調波とノイズが出るので、リアクトルと接地を検討します。	3.37g 1.2e 3.37h 1.b 2.dx 2.3g 1 5.37i 1.2e 2.21v 1.1t 2.2si 3.2k.0 1
+音楽が流れるので、静かにします。	2.y8 1.b 3.v8 2.3g 1 2.c0 1.3 3.2k.0 1
+何もありません。	1.aa 1.r 5.6.11 1
+さすが電気科。仕様書に入れておくね。	3.2fa 2.uj 1.37j 1 3.2c4 1.3 5.e0.1m 1.z 1
+お客さんの工場、力率が〇・七しかないんだって。電気代が高いわけだ。	4.wx 1.n 2.1au 1 1.6i 1.37k 1.b 1.31h 1 1.1vy 2.8l 2.au 1.1v 3.co 1 2.uj 1.nz 1.b 2.uo 2.37l 1.1b 1
+進相コンデンサーを入れれば、〇・九五まで上げられると思います。	8.37m 1.1t 4.e0.4 1 1.31h 1 1.c6 1.d3 2.6d 5.2z.1n 1.2e 4.2f.0 1
+電球を全部外せば上がります。	2.1i8 1.1t 2.d9 3.2av.4 5.1w0.0 1
+電力会社に怒ります。	2.265 2.kh 1.3 4.g8.0 1
+容量の計算、できる？有効電力は百キロワット。	2.37n 1.n 2.2ef 1 3.81 1 2.37o 2.265 1.5 1.a1 5.37b 1
+うん、合ってる。軽負荷のときの進みすぎにも注意ね。	2.gd 1 4.lz.6 1 1.2x9 2.37p 1.n 2.324 1.n 2.av 2.37q 1.3 1.r 2.12v 1.z 1
+はい。自動力率調整器を付けて、段階的に入れます。	2.3e 1 7.37r 1.1t 3.27e.5 1 2.2gm 1.1vk 1.3 4.e0.0 1
+はい。早く進むのはいいことです。	2.3e 1 2.jn 2.av 1.n 1.5 2.v 2.9a 2.d 1
+軽いなら、持てます。	4.cy.2 1 4.11t.0 1
+現場から、梁が邪魔でラックが通らないって電話が来たの。	2.1go 2.1c 1 1.37s 1.b 2.20s 1.1b 3.36f 1.b 4.6m.i 2.3n 2.4v 1.b 2.9k.2 1.n 1
+梁の下から天井まで、何ミリ空いていますか。	1.37s 1.n 1.qt 2.1c 2.35w 2.6d 1 1.aa 2.379 6.1is.g 1.7 1
+梁を切りましょう。	1.37s 1.1t 6.e3.h 1
+電話番号は何番ですか。	2.4v 2.4w 1.5 1.aa 1.18e 2.d 1.7 1
+百八十ミリだって。ラックの高さは百。	1.a1 1.an 1.4b 2.379 3.co 1 3.36f 1.n 1.uo 1.wm 1.5 1.a1 1
+それなら下を通せます。点検のすき間も残ります。	4.1o2 1.qt 1.1t 4.37t.0 1 2.2bh 1.n 3.37u 1.r 4.141.0 1
+百八十は百より小さいので、無理です。	1.a1 1.an 1.4b 1.5 1.a1 2.9g 3.5v 2.3g 1 2.u3 2.d 1
+ラックを半分に切ります。	3.36f 1.1t 2.by 1.3 4.e3.0 1
+じゃあ、図面を直して今日中に送るね。現場に一言お願い。	3.3t 1 2.22w 1.1t 3.v9.5 3.16e 1.3 2.10j 1.z 1 2.1go 1.3 2.f3 3.a6 1
+シーケンス図のチェック、手伝って。自己保持がかからないの。	5.2v7 1.2gz 1.n 4.30a 1 4.30.5 1 4.250 1.b 5.142.i 1.n 1
+押しボタンと並列に、電磁接触器のa接点を入れる必要があります。	2.hr 3.24y 1.2e 2.37v 1.3 1 2.37w 2.37x 1.232 1.n 1 2.24z 1.1t 3.e0 2.hn 1.b 4.6.0 1
+押しボタンを、ずっと指で押せばいいです。	2.hr 3.24y 1.1t 1 3.ql 1.29c 1.l 7.hr.p 1
+b接点を直列に二つ入れます。	1 2.24z 1.1t 2.37y 1.3 2.go 4.e0.0 1
+あ、ほんとだ。直列に描いてた。じゃあ、止めるときは？	1.2w 1 3.q5 1.1b 1 2.37y 1.3 4.ip.a 1 3.3t 1 3.rp 2.324 1.5 1
+停止ボタンはb接点で、自己保持回路と直列にします。	2.24q 3.24y 1.5 1 2.24z 1.l 1 4.250 2.22j 1.2e 2.37y 1.3 3.2k.0 1
+停止ボタンは要りません。	2.24q 3.24y 1.5 5.1u3.11 1
+電源の線を抜きます。	2.240 1.n 1.10u 1.1t 2.1p3 2.dz 1
+助かった！サーマルも直列ね。修正しておく。	4.e.2 1 4.248 1.r 2.37y 1.z 1 2.37z 4.2k.1m 1
+店の改装で、コンセントを増やしたいんですが。	1.5e 1.n 2.380 1.l 1 5.1hl 1.1t 5.ra.15 1.1v 2.d 1.b 1
+どこに、どんな機械を使うご予定ですか。	2.k 1.3 1 3.52 2.115 1.1t 2.r9 1.b3 2.1h5 2.d 1.7 1
+好きなだけ付けます。	2.c 1.1b 2.3c 4.27e.0 1
+コンセントは食べられますか。	5.1hl 1.5 6.4l.r 1.7 1
+厨房に電子レンジと、冷蔵庫をもう一台。	2.1jt 1.3 2.1vf 3.234 1.2e 1 3.1yx 1.1t 2.4n 1.b9 1.2ct 1
+それぞれ専用回路にして、水回りなので漏電遮断器も付けましょう。	4.381 2.2cz 2.22j 1.3 2.2k.5 1 1.4g 2.382 1.1b 2.3g 5.2d0 1.r 6.27e.h 1
+延長コードでつなげば大丈夫です。	2.2cw 3.2cx 1.l 4.27f.4 3.71 2.d 1
+水をかけて冷やしましょう。	1.4g 1.1t 3.1qe.5 7.1ij.h 1
+営業しながら工事できますか。	2.99 4.2k.1c 2.6u 4.81.0 1.7 1
+停電は二時間ほどですので、定休日の午前中はいかがですか。	2.1r5 1.5 1.86 2.14 2.1lp 2.d 2.3g 1 3.383 1.n 2.20j 1.bo 1.5 3.138 2.d 1.7 1
+営業中に突然切ります。	2.99 1.bo 1.3 2.384 4.e3.0 1
+店を閉めてください。一か月。	1.5e 1.1t 7.nh.d 1 1.b9 2.148 1
+助かります。見積もりをお願いします。	5.e.0 1 4.2zm 1.1t 6.6p 1
+見積もり、他社より二十万円高いんですよね。	4.237 1 2.385 2.9g 1.86 1.4b 1.1bv 1.19h 2.uo 1.1v 2.d 1.9 1.z 1
+内訳をご説明します。うちは、夜間工事と五年保証が入っております。	2.386 1.1t 1.b3 2.277 3.2k.0 1 2.5z 1.5 1 2.387 2.6u 1.2e 1.d3 1.j7 2.1tz 1.b 7.3y.u 1
+じゃあ、他社にしてください。	3.3t 1 2.385 1.3 6.2k.d 1
+他社は悪い会社です。	2.385 1.5 2.g9 2.kh 2.d 1
+なるほど。もう少し何とかなりませんか。	4.sq 1 4.qi 3.388 5.1h.11 1.7 1
+私だけでは決められませんので、持ち帰って、明日までにお返事します。	1.q 2.3c 1.1b 1.5 7.ry.1e 2.3g 1 5.25n.5 1 2.5x 2.6d 1.3 1.w 2.i9 3.2k.0 1
+はい、半額にします。	2.3e 1 2.ks 1.3 3.2k.0 1
+無理です。終わり。	2.u3 2.d 1 3.1z 1
+分かりました。前向きに考えています。	6.dh.1 1 3.389 1.3 6.kn.g 1
+昨日工事してもらったところの照明が、つかないんです！	2.k1 2.6u 6.2k.24 3.t4 1.n 2.20z 1.b 1 4.nn.i 1.1v 2.d 1
+ご迷惑をおかけして、申し訳ございません。すぐに状況を確認いたします。	1.b3 2.1us 1.1t 3.2at 2.2k.5 1 3.1me 3.1dk 2.dz 1.1v 1 2.am 1.3 2.244 1.1t 2.1lg 5.1lc.0 1
+私がやったんじゃありません。	1.q 1.b 3.9n.2 1.1v 2.9j 2.6 2.dz 1.1v 1
+昨日はついていました。	2.k1 1.5 7.nn.17 1
+つかないのは一か所だけですか。ブレーカーは落ちていませんか。	4.nn.i 1.n 1.5 1.b9 2.29s 2.3c 2.d 1.7 1 5.221 1.5 7.zb.n 1.7 1
+電気は好きですか。	2.uj 1.5 2.c 2.d 1.7 1
+電球に話しかけましたか。	2.1i8 1.3 7.22z.1 1.7 1
+一か所だけです。ほかは普通です。	1.b9 2.29s 2.3c 2.d 1 2.2wb 1.5 2.xa 2.d 1
+一時間以内に伺います。それまで、スイッチは触らないでください。	3.ue 2.1ib 1.3 4.1wm.0 1 2.aw 2.6d 1 4.2b1 1.5 9.21y.1g 1
+来週行きます。	2.28 4.59.0 1
+自分で直してください。	2.w3 1.l 7.v9.d 1
+太陽光パネル、うちの屋根でも元が取れますか。	3.38a 3.38b 1 2.5z 1.n 2.2c5 1.l 1.r 1.14f 1.b 4.rk.0 1.7 1
+屋根の向きと、昼間の使用量によります。まず調べさせてください。	2.2c5 1.n 2.2ej 1.2e 1 2.1st 1.n 2.2qj 1.1u9 1.3 4.16x.0 1 2.mt 9.10l.d 1
+絶対に一年で取れます。	2.sb 1.3 1.b9 1.j7 1.l 4.rk.0 1
+太陽に聞いてください。	2.q2 1.3 7.57.d 1
+停電のときも使えますか。	2.1r5 1.n 2.324 1.r 4.199.0 1.7 1
+自立運転に切り替えると、専用コンセントで千五百ワットまで使えます。	2.38c 2.vm 1.3 5.38d 1.2e 1 2.2cz 5.1hl 1.l 1.1uk 1.d3 1.a1 3.2d3 2.6d 4.199.0 1
+停電のときは太陽も消えます。	2.1r5 1.n 2.324 1.5 2.q2 1.r 4.pl.0 1
+家中、全部使えます。エアコン五台も。	2.38e 1 2.d9 4.199.0 1 4.ul 1.d3 1.2ct 1.r 1
+夜も使いたいなあ。	1.8b 1.r 4.r9.15 2.24 1
+それでしたら、蓄電池との組み合わせをご提案します。	2.aw 2.d 2.a0 1 3.38f 1.2e 1.n 5.38g 1.1t 1.b3 2.2s6 3.2k.0 1
+夜は寝てください。	1.8b 1.5 6.a.d 1
+月の光で発電します。	1.5p 1.n 1.25k 1.l 2.25r 3.2k.0 1
+図面には無かったんですが、看板の照明も足してもらえますか。	2.22w 1.3 1.5 4.2ym.2 1.1v 2.d 1.b 1 2.9q 1.n 2.20z 1.r 8.2a7.8 1.7 1
+可能です。追加工事になりますので、先に金額をお出しします。	2.1ly 2.d 1 2.38h 2.6u 1.3 4.1h.0 2.3g 1 1.6k 1.3 2.1za 1.1t 1.w 2.1yk 3.2k.0 1
+無料でやっておきます。内緒で。	2.18z 1.l 7.9n.18 1 2.dr 1.l 1
+図面に無い物は見えません。	2.22w 1.3 2.2ym 1.hl 1.5 5.91.11 1
+口約束でいいですよ、急いでるんで。	3.38i 1.1b 4.v.0 1.9 1 2.3f 2.249 2.1fp 1
+後で行き違いにならないよう、メールで一通だけいただけますか。	2.1tt 2.59 2.38j 1.3 4.1h.i 2.h0 1 3.bx 1.l 2.38k 2.3c 6.1dm.0 1.7 1
+はい、口で約束します。指切り。	2.3e 1 1.1g8 1.l 2.18n 3.2k.0 1 3.1ui 1
+契約しないなら、帰ります。	2.1by 5.2k.v 1 4.d4.0 1
+確かに。今送りますね。	2.2h7 1.3 1 1.7q 4.10j.0 1.z 1
+%t！三階が全部停電した。メインが落ちてる。	2.tj 1 2.1jk 1.b 2.d9 2.1r5 2.2k.2 1 3.38l 1.b 4.zb.6 1
+けが人はいませんか。いなければ、原因を調べるまで入れないでおきます。	3.38m 1.5 4.y.11 1.7 1 5.y.2x 1 2.22f 1.1t 3.10l 2.6d 9.e0.41 1
+すぐもう一回入れます。	2.am 4.2v 4.e0.0 1
+帰ります。	4.d4.0 1
+けが人はなし。漏電か短絡か、どう見分ける？	3.38m 1.5 2.au 1 2.22g 1.7 2.38n 1.7 1 2.b5 4.38o 1
+分岐を全部切って、一つずつ入れて、落ちる回路を探します。	2.38p 1.1t 2.d9 3.e3.5 1 2.zg 2.bz 3.e0.5 1 3.zb 2.22j 1.1t 4.4t.0 1
+匂いだけで分かります。	2.4r 2.3c 1.l 5.dh.0 1
+全部一度に入れます。	2.d9 1.b9 1.4d 1.3 4.e0.0 1
+七番の屋外コンセントで漏電です。切り離して、ほかは復旧しました。	1.1vy 1.18e 1.n 2.2a4 5.1hl 1.l 2.22g 2.d 1 5.38q.5 1 2.2wb 1.5 2.38r 4.2k.1 1
+直りました。理由は知りません。	5.23z.1 1 2.1bw 1.5 5.2c.11 1
+雨が悪いです。	1.fo 1.b 4.g9.0 1
+昨日のトラブルの報告書ですが、「なぜ」を五回、考えましたか。	2.k1 1.n 4.38s 1.n 2.1z9 1.mo 2.d 1.b 1 1 2.5u 1 1.1t 1.d3 1.a2 1 5.kn.1 1.7 1
+端子の緩みが原因です。締めた後の確認印が、手順書にありませんでした。	2.1hj 1.n 2.24h 1.b 2.22f 2.d 1 3.2d7.2 1.cs 1.n 2.1lg 1.12s 1.b 1 2.1io 1.mo 1.3 8.6.l 1
+田中さんが忘れたからです。	2.1i7 2.6z 1.b 3.6g.2 2.1c 2.d 1
+運が悪かったからです。	1.38t 1.b 4.g9.2 2.1c 2.d 1
+再発防止は、どうしますか。	2.38u 2.28u 1.5 1 2.b5 3.2k.0 1.7 1
+トルクレンチで締めて、マーキングをし、二人目が写真を撮ります。	6.38v 1.l 3.2d7.5 1 5.38w 1.1t 1.2k 1 2.o7 1.8o 1.b 2.5s 1.1t 4.5t.0 1
+みんなで反省します。	3.vh 1.l 2.38x 3.2k.0 1
+端子を使いません。	2.1hj 1.1t 5.r9.11 1
+いいですね。手順書の改訂版を、金曜までに回覧してください。	4.v.0 1.z 1 2.1io 1.mo 1.n 2.38y 1.1pi 1.1t 1 2.1b9 2.6d 1.3 2.2tp 6.2k.d 1
+盤から焦げ臭いにおいがするって、お客様から電話だ。	1.fx 2.1c 4.38z 3.vf 1.b 2.2k 2.3n 1 3.zz 2.1c 2.4v 1.1b 1
+近づかずに、可能なら主幹を切っていただくよう伝えてください。	4.23e.i 1.3 1 2.1ly 2.1b 2.390 1.1t 7.e3.37 2.h0 7.nb.d 1
+開けて、中を触ってもらいます。	3.1hx.5 1 1.bo 1.1t 8.21y.8 1
+いい匂いですか。	2.v 2.4r 2.d 1.7 1
+切ってもらった。現場に何を持って行く？	7.e3.24 1 2.1go 1.3 1.aa 1.1t 5.b0.5 1
+検電器、絶縁抵抗計、サーモカメラと、予備のブレーカーです。	3.228 1 2.2b4 2.2b5 1.2qw 1 3.391 3.8q 1.2e 1 2.2fh 1.n 5.221 2.d 1
+お弁当とゲームです。	1.w 2.48 1.2e 3.392 2.d 1
+何も要りません。手で分かります。	1.aa 1.r 5.1u3.11 1 1.de 1.l 5.dh.0 1
+感電した奴がいる！%t、どうする！	2.23f 2.2k.2 1.393 1.b 2.y 1 2.tj 1 2.b5 2.2k 1
+触らずに、まず電源を切ります！	3.21y.i 1.3 1 2.mt 2.240 1.1t 4.e3.0 1
+すぐ手で引っ張ります！	2.am 1.de 1.l 6.26k.0 1
+水をかけます！	1.4g 1.1t 4.1qe.0 1
+切れた！次！	3.j1.2 1 1.1q 1
+意識と呼吸を確認して、119番とAEDをお願いします！	2.32y 1.2e 2.394 1.1t 2.1lg 2.2k.5 1 3 1.18e 1.2e 3 1.1t 6.6p 1
+元気そうなら、仕事に戻します。	2.18 2.3s 2.1b 1 2.bw 1.3 4.2db.0 1
+写真を撮ります。	2.5s 1.1t 4.5t.0 1
+落ち着いてたな。訓練しておいてよかった。	6.zy.a 1.1m 1 2.2j9 9.2k.2q 1
+発注した電線、一桁間違えてた…。百メートルのつもりが千メートル。	2.395 2.2k.2 2.21n 1 2.1z7 5.sr.a 1 1 1.a1 4.lu 1.n 3.1iv 1.b 1.1uk 4.lu 1
+まだ出荷前かもしれません。すぐ問屋さんに電話しましょう。	2.aq 2.2aw 1.4s 7.vk 1 2.am 2.396 2.6z 1.3 2.4v 5.2k.h 1
+課長には黙っておきましょう。	2.m6 1.3 1.5 9.16g.31 1
+九百メートル、家で使ってください。	1.c6 1.a1 4.lu 1 1.d2 1.l 7.r9.d 1
+課長に報告して、発注書は二人で確認する決まりにしましょう。	2.m6 1.3 2.1z9 2.2k.5 1 2.395 1.mo 1.5 2.o7 1.l 2.1lg 2.2k 3.1yl 1.3 5.2k.h 1
+忘れましょう。	6.6g.h 1
+もう一回、千メートル頼みましょう。	4.2v 1 1.1uk 4.lu 6.m3.h 1
+悪い報告ほど早く、だね。ありがとう、行ってくる。	2.g9 2.1z9 2.1lp 2.jn 1 1.1b 1.z 1 5.21 1 5.59.5 1
+終礼だ。今日やったこと、明日やること、一人ずつ。	2.397 1.1b 1 2.1d 3.9n.2 2.9a 1 2.5x 2.9n 2.9a 1 2.js 2.bz 1
+今日は三階の配管が終わりました。明日は入線に入ります。	2.1d 1.5 2.1jk 1.n 2.27b 1.b 6.1z.1 1 2.5x 1.5 2.398 1.3 4.3y.0 1
+今日は疲れました。明日も疲れます。	2.1d 1.5 5.104.1 1 2.5x 1.r 4.104.0 1
+明日は三階の配管が終わりました。	2.5x 1.5 2.1jk 1.n 2.27b 1.b 6.1z.1 1
+足りない材料は。	4.pc.i 2.399 1.5 1
+二十二ミリのコネクターが、あと十五個要ります。	1.86 1.4b 1.86 2.379 1.n 5.39a 1.b 1 2.85 1.4b 1.d3 1.fn 4.1u3.0 1
+分かりません。明日、無かったら言います。	6.dh.11 1 2.5x 1 5.2ym.2 4.3o.0 1
+お金が足りません。	2.m2 1.b 5.pc 1
+今日中に頼んでおけ。火の元と戸締まり、確認して解散！	3.16e 1.3 5.m3.1m 1 3.39b 1.2e 4.39c 1 2.1lg 2.2k.5 2.1m9 1
+日報、書けた？見せてみて。	2.39d 1 3.207.2 1 5.8i.j 1
+「二階の測定を十二回路完了。一回路は値が低く、明日再測定」と書きました。	1 2.6c 1.n 2.20o 1.1t 4.39e 2.28g 1 3.39f 1.5 1.39g 1.b 2.1ev 1 2.5x 1.39h 2.20o 1 1.2e 5.9r.1 1
+「がんばった」と書きました。	1 5.fl.2 1 1.2e 5.9r.1 1
+「昨日と同じ」と書きました。	1 2.k1 1.2e 2.76 1 1.2e 5.9r.1 1
+いいね。低かった値も書いておくと、明日比べられるよ。	2.v 1.z 1 4.1ev.2 1.39g 1.r 5.9r.1m 1.2e 1 2.5x 5.23o.1n 1.9 1
+〇・一五メガオームでした。追記します。	1.31h 1 1.b9 1.d3 2.2ba 3.2ab 2.d 1.a0 1 2.39i 3.2k.0 1
+忘れました。適当に書きます。	5.6g.1 1 2.2be 1.3 4.9r.0 1
+低いので書きたくないです。	2.1ev 2.3g 8.9r.42 1
+よし、送信。お疲れ！	2.1o 1 2.39j 1 1.w 2.t6 1
+%tさん、少しいいですか。半年の面談です。自分でどう思いますか。	2.tj 2.6z 1 2.7w 4.yg.0 1.7 1 2.1f9 1.n 2.39k 2.d 1 2.w3 1.l 2.b5 4.2f.0 1.7 1
+測定と写真は一人でできるようになりました。見積もりはまだ弱いです。	2.20o 1.2e 2.5s 1.5 2.js 1.l 3.81 2.h0 1.3 5.1h.1 1 4.2zm 1.5 2.aq 4.13j.0 1
+全部完璧です。	2.d9 2.sa 2.d 1
+何もできません。	1.aa 1.r 5.81.11 1
+次の半年の目標は。	1.1q 1.n 2.1f9 1.n 2.1a 1.5 1
+第二種電気工事士に合格して、小さい現場を一つ任せていただきたいです。	1.26m 1.86 1.26n 5.26o 1.3 2.1xa 2.2k.5 1 3.5v 2.1go 1.1t 2.zg 11.6f.3s 1
+給料が三倍になることです。	2.1rp 1.b 1.4a 1.1di 1.3 2.1h 2.9a 2.d 1
+特にありません。	2.1nb 5.6.11 1
+いいですね。受験料は会社が出します。応援していますよ。	4.v.0 1.z 1 2.1vv 1.1l2 1.5 2.kh 1.b 4.i5.0 1 2.ic 5.2k.g 1.9 1
+来月の社員旅行、幹事が%tと俺になった。	2.89 1.n 2.2hs 2.29 1 2.39l 1.b 2.tj 1.2e 1.1gf 1.3 3.1h.2 1
+まず、みんなの都合をアンケートで聞きましょう。	2.mt 1 3.vh 1.n 2.1ye 1.1t 5.39 1.l 6.57.h 1
+二人だけで行きましょう。	2.o7 2.3c 1.l 6.59.h 1
+幹事は火事の仲間ですか。	2.39l 1.5 2.r3 1.n 2.135 2.d 1.7 1
+予算は一人一万五千円。温泉か海だな。	2.25m 1.5 2.js 1.b9 1.1bv 1.d3 1.1uk 1.19h 1 2.kc 1.7 1.bq 1.1b 1.1m 1
+黒木さんは腰が悪いので、バスが短い温泉の方がいいと思います。	2.1hb 2.6z 1.5 1.h8 1.b 2.g9 2.3g 1 2.vl 1.b 2.u0 2.kc 1.n 1.93 1.b 2.v 1.2e 4.2f.0 1
+私が海に行きたいので、海です。	1.q 1.b 1.bq 1.3 4.59.15 2.3g 1 1.bq 2.d 1
+一万五千円で宇宙に行きましょう。	1.b9 1.1bv 1.d3 1.1uk 1.19h 1.l 2.2h 1.3 6.59.h 1
+気が利くなあ。じゃ、宿は俺、バスは%tな。	1.c2 1.b 2.2ki 2.24 1 2.9j 1 1.39m 1.5 1.1gf 1 2.vl 1.5 2.tj 1.1m 1
+明日から、%tさんが新人のナムくんの教育係です。	2.5x 2.1c 1 2.tj 2.6z 1.b 2.1w7 1.n 2.2bt 2.sg 1.n 2.39n 1.2fp 2.d 1
+よ、よろしくお願いします！怒られませんか…？	1.9 1 10.70 1 6.g8.1e 1.7 1 1
+大丈夫。分からないときに聞けば、怒らないよ。黙ってやるのが一番危ない。	3.71 1 5.dh.i 2.324 1.3 3.57.4 1 4.g8.i 1.9 1 5.16g.5 1.n 1.b 2.5c 3.8c 1
+毎日怒ります。覚悟して。	2.25 4.g8.0 1 2.1f2 2.2k.5 1
+私も新人なので、知りません。	1.q 1.r 2.1w7 1.1b 2.3g 1 5.2c.11 1
+あの、メモを取ってもいいですか。	2.38 1 2.29m 1.1t 3.e2.5 1.r 4.v.0 1.7 1
+もちろん。図を描いておくと、あとで見て分かりやすいよ。	4.31 1 1.2gz 1.1t 5.ip.1m 1.2e 1 2.85 1.l 2.s.5 6.dh.1k 1.9 1
+頭で覚えて。紙はもったいない。	1.8k 1.l 3.qh.5 1 1.10f 1.5 6.wg 1
+メモは食べないでね。	2.29m 1.5 5.4l.s 1.z 1
+はい！先輩、明日もお願いします！	2.3e 1 2.1a3 1 2.5x 1.r 6.6p 1
 番号札、何番ですか。	3.18o 1 1.aa 1.18e 2.d 1.7 1
 五十三番です。	1.d3 1.4b 2.175 2.d 1
 五十三歳です。	1.d3 1.4b 1.4a 1.236 2.d 1
 五十三円です。	1.d3 1.4b 1.4a 1.19h 2.d 1
 じゃあ、私の次ですね。	3.3t 1 1.q 1.n 1.1q 2.d 1.z 1
-引っ越しの届け出は、どの窓口ですか。	4.m9 1.n 3.35m 1.5 1 2.os 2.198 2.d 1.7 1
+引っ越しの届け出は、どの窓口ですか。	4.m9 1.n 3.39o 1.5 1 2.os 2.198 2.d 1.7 1
 一番の窓口だと思います。	2.5c 1.n 2.198 1.1b 1.2e 4.2f.0 1
 一番おいしい窓口です。	2.5c 4.5d 2.198 2.d 1
 窓を開けてください。	1.zt 1.1t 7.1hx.d 1
@@ -10821,7 +11352,7 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 もう帰らないでください。	2.4n 9.d4.1g 1
 なるほど、聞いてみます！	4.sq 1 6.57.k 1
 この書類、漢字が多くて読みにくいですよね。	2.1 2.1lh 1 2.xy 1.b 3.9h.5 7.je.0 1.9 1.z 1
-はい、私も苦労しています。	2.3e 1 1.q 1.r 2.35n 5.2k.g 1
+はい、私も苦労しています。	2.3e 1 1.q 1.r 2.39p 5.2k.g 1
 はい、私も苦いです。	2.3e 1 1.q 1.r 4.zr.0 1
 いいえ、漢字は飲みません。	3.u4 1 2.xy 1.5 5.3w.11 1
 お互いがんばりましょう。	3.2li 8.fl.h 1
@@ -10830,18 +11361,18 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 ええ、眠りましょう。	2.yk 1 6.g7.h 1
 ええ、閉まっています。	2.yk 1 7.1wd.g 1
 会社を休まなくて済みます。	2.kh 1.1t 5.gq.s 4.1l1.0 1
-子どもの保険証、明日までに要るのに。	3.35o 1.n 2.1ky 1.1n7 1 2.5x 2.6d 1.3 2.1u3 2.3p 1
+子どもの保険証、明日までに要るのに。	3.39q 1.n 2.1ky 1.1n7 1 2.5x 2.6d 1.3 2.1u3 2.3p 1
 急ぎだと伝えてみてはどうでしょう。	2.32k 1.1b 1.2e 5.nb.j 1.5 2.b5 3.d 1.bk 1
 明日は来ないと思います。	2.5x 1.5 3.9k.i 1.2e 4.2f.0 1
-子どもは保険が要りません。	3.35o 1.5 2.1ky 1.b 5.1u3.11 1
+子どもは保険が要りません。	3.39q 1.5 2.1ky 1.b 5.1u3.11 1
 そうですね、言ってみます。	5.58 1 6.3o.k 1
-あの、ペンを貸していただけませんか。	2.38 1 2.35p 1.1t 5.gf.a 2.3c 2.dz 1.1v 1.7 1
+あの、ペンを貸していただけませんか。	2.38 1 2.36v 1.1t 5.gf.a 2.3c 2.dz 1.1v 1.7 1
 どうぞ、使ってください。	3.6w 1 7.r9.d 1
 どうぞ、借りてください。返しません。	3.6w 1 7.1cu.d 1 5.11m.11 1
 どうぞ、食べてください。	3.6w 1 7.4l.d 1
-すぐお返しします。	2.am 3.35q 3.2k.0 1
+すぐお返しします。	2.am 3.39r 3.2k.0 1
 マイナンバーカード、もう作りました？	6.1tl 3.p7 1 2.4n 5.f6.1 1
-いいえ、今日申し込むつもりです。	3.u4 1 2.1d 4.35r 3.1iv 2.d 1
+いいえ、今日申し込むつもりです。	3.u4 1 2.1d 4.39s 3.1iv 2.d 1
 はい、昨日作る予定です。	2.3e 1 2.k1 2.f6 2.1h5 2.d 1
 いいえ、番号は嫌いです。	3.u4 1 2.4w 1.5 2.s9 2.d 1
 写真が要りますよ。外の機械で撮れます。	2.5s 1.b 4.1u3.0 1.9 1 1.ea 1.n 2.115 1.l 4.8g.0 1
@@ -10853,23 +11384,23 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 ごみの分け方の紙、どこでもらえるか知ってる？	2.33t 1.n 2.1mk 1.93 1.n 1.10f 1 2.k 1.l 4.rg 1.7 4.2c.6 1
 入口の横の棚にありましたよ。	2.2fc 1.n 1.1vn 1.n 1.yx 1.3 5.6.1 1.9 1
 入口の横の犬にありましたよ。	2.2fc 1.n 1.1vn 1.n 1.60 1.3 5.6.1 1.9 1
-ごみ箱の中にあります。	3.35s 1.n 1.bo 1.3 4.6.0 1
+ごみ箱の中にあります。	3.39t 1.n 1.bo 1.3 4.6.0 1
 あ、本当だ。英語のもある。	1.2w 1 2.5r 1.1b 1 2.145 1.n 1.r 2.6 1
 結婚届を出しに来たんです。緊張するなあ。	2.12h 1.1kq 1.1t 2.i5 1.3 2.9k.2 1.1v 2.d 1 2.ms 2.2k 2.24 1
-おめでとうございます！お幸せに。	10.12i 1 4.35t 1
+おめでとうございます！お幸せに。	10.12i 1 4.39u 1
 ご愁傷さまです。	5.33p 2.d 1
-おだいじに。	5.35u 1
+おだいじに。	5.39v 1
 ありがとうございます！	10.f 1
-字が小さくて見えん。これは何と書いてある？	1.nk 1.b 4.5v.5 3.91.i 1 2.gk 1.5 2.35v 5.9r.5 1
+字が小さくて見えん。これは何と書いてある？	1.nk 1.b 4.5v.5 3.91.i 1 2.gk 1.5 2.39w 5.9r.5 1
 「ここに名前を書いてください」です。	1 2.cg 1.3 2.63 1.1t 7.9r.d 1 2.d 1
 「ここで寝てください」です。	1 2.cg 1.l 6.a.d 1 2.d 1
 字は書いてありません。	1.nk 1.5 8.9r.38 1
 おお、そうか。ありがとう。	2.hb 1 2.3s 1.7 1 5.21 1
 駐車場、二時間まで無料でしたっけ。	2.1t0 1.1t1 1 1.86 2.14 2.6d 2.18z 2.d 1.a0 2.jj 1
-はい、窓口で券に判を押してもらえます。	2.3e 1 2.198 1.l 1.1uz 1.3 1.35w 1.1t 8.hr.8 1
+はい、窓口で券に判を押してもらえます。	2.3e 1 2.198 1.l 1.1uz 1.3 1.39x 1.1t 8.hr.8 1
 はい、二年間無料です。	2.3e 1 1.86 2.1v3 2.18z 2.d 1
 いいえ、車は無料ではもらえません。	3.u4 1 1.2fb 1.5 2.18z 1.l 1.5 6.rg.11 1
-あぶない、忘れるところでした。	4.35x 1 3.6g 3.t4 2.d 1.a0 1
+あぶない、忘れるところでした。	4.39y 1 3.6g 3.t4 2.d 1.a0 1
 ここのパソコン、予約が要りますか。	2.cg 1.n 4.1be 1 2.rd 1.b 4.1u3.0 1.7 1
 空いていれば、すぐ使えますよ。	6.1is.3b 1 2.am 4.199.0 1.9 1
 空いていれば、すぐ食べられますよ。	6.1is.3b 1 2.am 6.4l.r 1.9 1
@@ -10880,14 +11411,14 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 いいえ、日本は短いです。	3.u4 1 2.u6 1.5 4.u0.0 1
 はい、昨日からずっと昔です。	2.3e 1 2.k1 2.1c 3.ql 1.eb 2.d 1
 日本語、お上手ですね。	3.79 1 1.w 2.of 2.d 1.z 1
-災害用の地図って、ここでもらえますか。	2.35y 1.1eo 1.n 2.74 2.3n 1 2.cg 1.l 5.rg.0 1.7 1
-二階の防災課でもらえるそうです。	2.6c 1.n 2.35z 1.360 1.l 4.rg 2.3s 2.d 1
+災害用の地図って、ここでもらえますか。	2.39z 1.1eo 1.n 2.74 2.3n 1 2.cg 1.l 5.rg.0 1.7 1
+二階の防災課でもらえるそうです。	2.6c 1.n 2.3a0 1.3a1 1.l 4.rg 2.3s 2.d 1
 二階の台所でもらえるそうです。	2.6c 1.n 2.2h3 1.l 4.rg 2.3s 2.d 1
-災害はもらえません。	2.35y 1.5 6.rg.11 1
-備えておかないとね。	7.361.41 1.2e 1.z 1
-市の広報、読んでます？無料の教室がいっぱいですよ。	1.1mh 1.n 2.362 1 5.je.u 1 2.18z 1.n 2.363 1.b 4.1wt 2.d 1.9 1
-知りませんでした。日本語の教室もありますか。	8.2c.l 1 3.79 1.n 2.363 1.r 4.6.0 1.7 1
-知りませんでした。教室は重いですか。	8.2c.l 1 2.363 1.5 4.gc.0 1.7 1
+災害はもらえません。	2.39z 1.5 6.rg.11 1
+備えておかないとね。	7.3a2.43 1.2e 1.z 1
+市の広報、読んでます？無料の教室がいっぱいですよ。	1.1mh 1.n 2.3a3 1 5.je.u 1 2.18z 1.n 2.3a4 1.b 4.1wt 2.d 1.9 1
+知りませんでした。日本語の教室もありますか。	8.2c.l 1 3.79 1.n 2.3a4 1.r 4.6.0 1.7 1
+知りませんでした。教室は重いですか。	8.2c.l 1 2.3a4 1.5 4.gc.0 1.7 1
 無料なら、全部持って帰ります。	2.18z 2.1b 1 2.d9 3.b0.5 4.d4.0 1
 水曜の夜にありますよ。ここに。	2.1yd 1.n 1.8b 1.3 4.6.0 1.9 1 2.cg 1.3 1
 わあ、いっぱい出るよ！	2.e4 1 4.1wt 2.dx 1.9 1
@@ -10909,14 +11440,14 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 あ、忘れました。次は持ってきます。	1.2w 1 5.6g.1 1 1.1q 1.5 6.b0.u 1
 はい、薬を全部飲みました。	2.3e 1 1.17h 1.1t 2.d9 5.3w.1 1
 手帳は要りません、元気です。	2.19r 1.5 5.1u3.11 1 2.18 2.d 1
-飲み合わせを見るのに要るんですよ。	2.3w 3.364 1.1t 2.s 1.n 1.3 2.1u3 1.1v 2.d 1.9 1
-注射、苦手なんだよね…。	2.365 1 2.vg 1.1b 1.1v 1.1b 1.9 1.z 1 1
+飲み合わせを見るのに要るんですよ。	2.3w 3.3a5 1.1t 2.s 1.n 1.3 2.1u3 1.1v 2.d 1.9 1
+注射、苦手なんだよね…。	2.3a6 1 2.vg 1.1b 1.1v 1.1b 1.9 1.z 1 1
 私もです。見ないようにしています。	1.q 1.r 2.d 1 3.s.i 2.h0 1.3 5.2k.g 1
 私も好きです。毎日したいです。	1.q 1.r 2.c 2.d 1 2.25 5.2k.f 1
-注射は止まれません。	2.365 1.5 6.2i5.11 1
+注射は止まれません。	2.3a6 1.5 6.2i5.11 1
 そうだね、外を見てよう。	2.3s 1.1b 1.z 1 1.ea 1.1t 4.s.2z 1
 ママ、もう帰りたい。	2.it 1 2.4n 4.d4.15 1
-もうすぐだよ。一緒に絵本を見ようか。	2.4n 2.am 1.1b 1.9 1 2.65 1.3 2.366 1.1t 3.s.3 1.7 1
+もうすぐだよ。一緒に絵本を見ようか。	2.4n 2.am 1.1b 1.9 1 2.65 1.3 2.3a7 1.1t 3.s.3 1.7 1
 帰れません、ずっと。	5.1yt.11 1 3.ql 1
 静かにしろ！	2.c0 1.3 2.2k 1
 うん！	2.gd 1
@@ -10934,7 +11465,7 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 番号です。あの画面に出ますよ。	2.4w 2.d 1 2.38 2.wo 1.3 3.dx.0 1.9 1
 名前です。私の名前で呼ばれます。	2.63 2.d 1 1.q 1.n 2.63 1.l 5.66.r 1
 会計は食べ物です。	2.186 1.5 3.uy 2.d 1
-あ、あれか。見逃すところだった。	1.2w 1 2.8j 1.7 1 3.367 3.t4 2.1b 1.a0 1
+あ、あれか。見逃すところだった。	1.2w 1 2.8j 1.7 1 3.3a8 3.t4 2.1b 1.a0 1
 うちの子、昨日から何も食べなくて。	2.5z 1.n 1.cr 1 2.k1 2.1c 1.aa 1.r 5.4l.s 1
 それは心配ですね。水は飲めていますか。	2.aw 1.5 2.r4 2.d 1.z 1 1.4g 1.5 6.17y.g 1.7 1
 それは安いですね。	2.aw 1.5 4.km.0 1.z 1
@@ -10949,33 +11480,33 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 終わったら、何を食べますか。	5.1z.2 1 1.aa 1.1t 4.4l.0 1.7 1
 このパン、どうぞ。	2.1 2.fm 1 3.6w 1
 検査は甘いですか。	2.2bc 1.5 4.ko.0 1.7 1
-絶対、うどん！	2.sb 1 3.368 1
+絶対、うどん！	2.sb 1 3.3a9 1
 ここは携帯、だめだよ。	2.cg 1.5 2.33q 1 2.dq 1.1b 1.9 1
 すみません、外で話します。	5.0 1 1.ea 1.l 4.ub.0 1
 大丈夫です、気にしません。	3.71 2.d 1 1.c2 1.3 4.2k.11 1
 もっと大きい声で話します。	3.q4 3.9l 1.i4 1.l 4.ub.0 1
 うん、廊下ならいいよ。	2.gd 1 2.301 2.1b 2.v 1.9 1
-先生、優しいって評判ですよ。	2.7o 1 3.40 2.3n 2.369 2.d 1.9 1
+先生、優しいって評判ですよ。	2.7o 1 3.40 2.3n 2.3aa 2.d 1.9 1
 それを聞いて、安心しました。	2.aw 1.1t 3.57.5 1 2.yu 4.2k.1 1
 それを聞いて、怒りました。	2.aw 1.1t 3.57.5 1 5.g8.1 1
-先生は易しいです。	2.7o 1.5 5.36a.0 1
+先生は易しいです。	2.7o 1.5 5.3ab.0 1
 ちゃんと話を聞いてくれますから。	4.e7 1.m7 1.1t 7.57.1u 2.1c 1
-足、どうしたの？包帯なんか巻いて。	1.dw 1 2.b5 2.2k.2 1.n 1 2.36b 3.nr 3.2vt.5 1
-サッカーでくじいてしまって。	4.a4 1.l 8.36c.b 1
-サッカーでくじを引いてしまって。	4.a4 1.l 2.36d 1.1t 7.c1.b 1
-包帯がおしゃれなので。	2.36b 1.b 4.16y 1.1b 2.3g 1
-若いからすぐ治るよ。	2.6h 2.1c 2.am 2.36e 1.9 1
+足、どうしたの？包帯なんか巻いて。	1.dw 1 2.b5 2.2k.2 1.n 1 2.3ac 3.nr 3.2vt.5 1
+サッカーでくじいてしまって。	4.a4 1.l 8.3ad.b 1
+サッカーでくじを引いてしまって。	4.a4 1.l 2.3ae 1.1t 7.c1.b 1
+包帯がおしゃれなので。	2.3ac 1.b 4.16y 1.1b 2.3g 1
+若いからすぐ治るよ。	2.6h 2.1c 2.am 2.3af 1.9 1
 初めての方は、先に紙を書くみたいですよ。	3.fd 1.n 1.93 1.5 1 1.6k 1.3 1.10f 1.1t 2.9r 3.51 2.d 1.9 1
 あ、そうなんですか。ありがとうございます。	1.2w 1 2.3s 1.1b 1.1v 2.d 1.7 1 10.f 1
 私は紙ではありません。	1.q 1.5 1.10f 1.l 1.5 5.6.11 1
 初めまして、紙です。	5.11y 1 1.10f 2.d 1
 受付に置いてあります。	2.267 1.3 7.pe.u 1
-マスク、一枚余ってるけど使う？	3.17p 1 2.h2 4.36f.6 2.bb 2.r9 1
+マスク、一枚余ってるけど使う？	3.17p 1 2.h2 4.3ag.6 2.bb 2.r9 1
 いいんですか。ありがとうございます。	2.v 1.1v 2.d 1.7 1 10.f 1
 一枚では足りません。全部ください。	2.h2 1.1b 1.5 5.pc 1 2.d9 4.f1 1
 マスクは食べません。	3.17p 1.5 5.4l.11 1
 病院では、つけた方がいいからね。	2.n4 1.l 1.5 1 3.v4.2 1.93 1.b 2.v 2.1c 1.z 1
-窓口、三時で閉まるんですよね？	2.198 1 2.36g 1.l 3.1wd 1.1v 2.d 1.9 1.z 1
+窓口、三時で閉まるんですよね？	2.198 1 2.3ah 1.l 3.1wd 1.1v 2.d 1.9 1.z 1
 はい。機械なら夜まで使えますよ。	2.3e 1 2.115 2.1b 1.8b 2.6d 4.199.0 1.9 1
 はい。朝の三時まで開いています。	2.3e 1 1.mz 1.n 1.4a 1.b7 2.6d 6.gy.g 1
 いいえ、三人で閉まります。	3.u4 1 2.t2 1.l 5.1wd.0 1
@@ -10989,20 +11520,20 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 三回間違える前に、窓口で相談した方がいいですよ。	2.9x 4.sr 1.4s 1.3 1 2.198 1.l 2.1l9 2.2k.2 1.93 1.b 4.v.0 1.9 1
 大きい声で言ってみてください。	3.9l 1.i4 1.l 9.3o.2w 1
 私の番号を使ってください。	1.q 1.n 2.4w 1.1t 7.r9.d 1
-そうね、止まったら大変だもの。	3.36h 1 5.mj.2 2.ei 1.1b 2.bp 1
-息子が事故で、今すぐお金を振り込めって…。	2.xo 1.b 2.10a 1.l 1 1.7q 2.am 2.m2 1.1t 4.36i 2.3n 1 1
+そうね、止まったら大変だもの。	3.3ai 1 5.mj.2 2.ei 1.1b 2.bp 1
+息子が事故で、今すぐお金を振り込めって…。	2.xo 1.b 2.10a 1.l 1 1.7q 2.am 2.m2 1.1t 4.3aj 2.3n 1 1
 待ってください、詐欺かもしれません。	7.1u.d 1 2.10k 7.vk 1
-急いで振り込みましょう。	3.3f.5 8.36j.h 1
+急いで振り込みましょう。	3.3f.5 8.3ak.h 1
 息子さんは何歳ですか。	2.xo 2.6z 1.5 2.1ef 2.d 1.7 1
 え…。息子に電話してみるわ。	1.3z 1 1 2.xo 1.3 2.4v 4.2k.j 1.4f 1
 両替は、どこでできますか。	2.2ka 1.5 1 2.k 1.l 4.81.0 1.7 1
 あの機械でできると思います。	2.38 2.115 1.l 3.81 1.2e 4.2f.0 1
-着替えは、家でしてください。	3.36k 1.5 1 1.d2 2.d 1.su 4.f1 1
+着替えは、家でしてください。	3.3al 1.5 1 1.d2 2.d 1.su 4.f1 1
 お金は変わりません。	2.m2 1.5 6.hh.11 1
 五百円玉がたくさん要るんです。	3.rm 1.o9 1.b 4.201 2.1u3 1.1v 2.d 1
-通帳、全部使い切っちゃった。	2.1lr 1 2.d9 8.36l.7 1
+通帳、全部使い切っちゃった。	2.1lr 1 2.d9 8.3am.7 1
 新しいのに替えてもらえますよ。	3.6x 1.n 1.3 8.fb.8 1.9 1
-お金も全部使い切りましたか。	2.m2 1.r 2.d9 7.36l.1 1.7 1
+お金も全部使い切りましたか。	2.m2 1.r 2.d9 7.3am.1 1.7 1
 通帳を洗ってください。	2.1lr 1.1t 7.1jv.d 1
 この機械でできるのね。便利。	2.1 2.115 1.l 3.81 1.n 1.z 1 2.18r 1
 若いうちから貯金、偉いねえ。	2.6h 2.5z 2.1c 2.31x 1 2.15i 2.16 1
@@ -11016,21 +11547,21 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 ローンは食べ放題です。	3.2yj 1.5 2.4l 2.1f1 2.d 1
 じゃあ、電話番号を控えておこう。	3.3t 1 2.4v 2.4w 1.1t 6.325.2v 1
 キャッシュカードが機械から出てこない！	8.1ln 1.b 2.115 2.1c 5.dx.2f 1
-その電話で係の人を呼べますよ。	2.i 2.4v 1.l 1.2fp 1.n 1.11 1.1t 4.36m.0 1.9 1
+その電話で係の人を呼べますよ。	2.i 2.4v 1.l 1.2fp 1.n 1.11 1.1t 4.3an.0 1.9 1
 機械をたたいてください。	2.115 1.1t 8.2os.d 1
-カードは出かけました。	3.p7 1.5 6.36n.1 1
+カードは出かけました。	3.p7 1.5 6.3ao.1 1
 あ、これね。落ち着かなきゃ。	1.2w 1 2.gk 1.z 1 7.zy.i 1
 この列、ATMに並んでますか。	2.1 1.1qh 1 3 1.3 5.5i.u 1.7 1
 はい、最後はあちらです。	2.3e 1 2.11i 1.5 3.10x 2.d 1
 はい、あなたが最初です。	2.3e 1 3.4h 1.b 2.2l 2.d 1
 いいえ、私は木です。	3.u4 1 1.q 1.5 1.12w 2.d 1
 失礼しました。後ろに並びます。	2.bm 4.2k.1 1 2.dj 1.3 4.5i.0 1
-新しいお札、もう見た？	3.6x 2.36o 1 2.4n 2.s.2 1
+新しいお札、もう見た？	3.6x 2.3ap 1 2.4n 2.s.2 1
 まだです。見せてもらえますか。	2.aq 2.d 1 8.8i.8 1.7 1
 まだです。それをください。	2.aq 2.d 1 2.aw 1.1t 4.f1 1
-はい、お札は古いです。	2.3e 1 2.36o 1.5 4.fa.0 1
+はい、お札は古いです。	2.3e 1 2.3ap 1.5 4.fa.0 1
 ほら、顔が動いて見えるでしょ。	2.ix 1 1.qg 1.b 3.8f.5 6.91.0 1
-年金って、外国の人も払うの？	2.36p 2.3n 1 2.j5 1.n 1.11 1.r 2.k8 1.n 1
+年金って、外国の人も払うの？	2.3aq 2.3n 1 2.j5 1.n 1.11 1.r 2.k8 1.n 1
 はい、二十歳以上は払う決まりです。	2.3e 1 3.15g 2.1tr 1.5 2.k8 3.1yl 2.d 1
 はい、二十円払います。	2.3e 1 1.86 1.4b 1.19h 4.k8.0 1
 いいえ、年は取りません。	3.u4 1 1.j7 1.5 5.e2.11 1
@@ -11041,7 +11572,7 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 手を中に入れて、待つんです。	1.de 1.1t 1.bo 1.3 3.e0.5 1 2.1u 1.1v 2.d 1
 進んでるねえ、今の機械は。	2.av 2.249 2.16 1 1.7q 1.n 2.115 1.5 1
 この大きさだと、いくらぐらいですかね。	2.1 2.9l 1.wm 1.1b 1.2e 1 3.11o 3.y1 2.d 1.7 1.z 1
-重さと送り先で変わりますよ。	1.gc 1.wm 1.2e 3.36q 1.l 5.hh.0 1.9 1
+重さと送り先で変わりますよ。	1.gc 1.wm 1.2e 3.3ar 1.l 5.hh.0 1.9 1
 色で変わりますよ。	1.90 1.l 5.hh.0 1.9 1
 大きさは甘いです。	2.9l 1.wm 1.5 4.ko.0 1
 じゃあ、量ってもらおう。	3.3t 1 7.354.3y 1
@@ -11055,8 +11586,8 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 普通の手紙なら、百十枚ですよ。	2.xa 1.n 2.pk 2.1b 1 1.a1 1.4b 1.1wg 2.d 1.9 1
 切符は駅で買えますよ。	2.p5 1.5 1.8 1.l 4.10w.0 1.9 1
 ありがとう。一枚ください。	5.21 1 2.h2 4.f1 1
-割れ物なんですが、どう包めばいいでしょう。	3.36r 1.1b 1.1v 2.d 1.b 1 2.b5 9.1sk.42 1
-新聞紙をたくさん詰めるといいですよ。	3.36s 1.1t 4.201 3.1oh 1.2e 4.yg.0 1.9 1
+割れ物なんですが、どう包めばいいでしょう。	3.3as 1.1b 1.1v 2.d 1.b 1 2.b5 9.1sk.44 1
+新聞紙をたくさん詰めるといいですよ。	3.3at 1.1t 4.201 3.1oh 1.2e 4.yg.0 1.9 1
 石をたくさん詰めるといいですよ。	1.31v 1.1t 4.201 3.1oh 1.2e 4.yg.0 1.9 1
 先に割っておきましょう。	1.6k 1.3 9.1pb.31 1
 なるほど、あの箱の横の紙ですね。	4.sq 1 2.38 1.23c 1.n 1.1vn 1.n 1.10f 2.d 1.z 1
@@ -11070,27 +11601,27 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 中身は秘密です。	2.144 1.5 2.p4 2.d 1
 海外は近いですね。	2.143 1.5 4.1tq.0 1.z 1
 そう、値段もね。	2.3s 1 2.l1 1.r 1.z 1
-急ぎなら速達がいいよ。	2.32k 2.1b 2.36t 1.b 2.v 1.9 1
+急ぎなら速達がいいよ。	2.32k 2.1b 2.3au 1.b 2.v 1.9 1
 いくら高くなりますか。	3.11o 2.uo 4.1h.0 1.7 1
 何歳高くなりますか。	2.1ef 2.uo 4.1h.0 1.7 1
 遅い方が好きです。急いでいます。	2.26 1.93 1.b 2.c 2.d 1 6.3f.g 1
 三百円くらいかな。	3.py 3.xr 1.7 1.1m 1
-ゆうパックの箱、ここで買えるんですね。	5.36u 1.n 1.23c 1 2.cg 1.l 3.10w 1.1v 2.d 1.z 1
+ゆうパックの箱、ここで買えるんですね。	5.3av 1.n 1.23c 1 2.cg 1.l 3.10w 1.1v 2.d 1.z 1
 小さいのは百円ぐらいでした。	3.5v 1.n 1.5 2.ln 3.y1 2.d 1.a0 1
 小さいのは百人ぐらいでした。	3.5v 1.n 1.5 1.a1 1.11 3.y1 2.d 1.a0 1
-箱は住めませんよ。	1.23c 1.5 5.36v.11 1.9 1
+箱は住めませんよ。	1.23c 1.5 5.3aw.11 1.9 1
 じゃあ、中くらいのにします。	3.3t 1 1.bo 3.xr 1.n 1.3 3.2k.0 1
 孫に手紙を書いたの。字が読めるといいけど。	1.82 1.3 2.pk 1.1t 3.9r.2 1.n 1 1.nk 1.b 3.h6 1.2e 2.yg 2.bb 1
 きっと喜びますよ。	3.b1 4.q1.0 1.9 1
 きっと読めませんよ。	3.b1 5.h6.11 1.9 1
-孫はまごまごしますよ。	1.82 1.5 4.36w 3.2k.0 1.9 1
+孫はまごまごしますよ。	1.82 1.5 4.3ax 3.2k.0 1.9 1
 返事が楽しみだわ。	2.i9 1.b 3.2ds 1.1b 1.4f 1
 ここに住所を書くんですか、裏ですか。	2.cg 1.3 2.hd 1.1t 2.9r 1.1v 2.d 1.7 1 1.1an 2.d 1.7 1
 相手の住所は表、自分のは裏です。	2.15l 1.n 2.hd 1.5 1.2ck 1 2.w3 1.n 1.5 1.1an 2.d 1
 両方とも空に書きます。	2.153 2.1x2 1.ij 1.3 4.9r.0 1
 自分の住所だけ書きます。	2.w3 1.n 2.hd 2.3c 4.9r.0 1
 表と裏ね。覚えました。	1.2ck 1.2e 1.1an 1.z 1 5.qh.1 1
-記念切手、今日発売なんですよ。	2.36x 2.13y 1 2.1d 2.36y 1.1b 1.1v 2.d 1.9 1
+記念切手、今日発売なんですよ。	2.3ay 2.13y 1 2.1d 2.3az 1.1b 1.1v 2.d 1.9 1
 集めていらっしゃるんですか。	9.204.5 1.1v 2.d 1.7 1
 食べていらっしゃるんですか。	9.4l.5 1.1v 2.d 1.7 1
 集まってください。	8.vw.d 1
@@ -11110,18 +11641,18 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 もう死んでいます。	2.4n 6.1s5.g 1
 カードは重いので。	3.p7 1.5 2.gc 2.3g 1
 アプリですぐ作れますよ。	3.1bc 1.l 2.am 4.2g3.0 1.9 1
-ジェネリックの方が安いらしいね。	6.36z 1.n 1.93 1.b 5.km 1.z 1
-成分は同じだそうですよ。	2.370 1.5 2.76 1.1b 2.3s 2.d 1.9 1
+ジェネリックの方が安いらしいね。	6.3b0 1.n 1.93 1.b 5.km 1.z 1
+成分は同じだそうですよ。	2.3b1 1.5 2.76 1.1b 2.3s 2.d 1.9 1
 味は同じだそうですよ。	1.ni 1.5 2.76 1.1b 2.3s 2.d 1.9 1
 高い方が安いです。	2.uo 1.93 1.b 4.km.0 1
 なら、そっちにしようかな。	2.2q7 1 3.1ho 1.3 3.2k.3 1.7 1.1m 1
-子ども用のシロップ、どの棚でしょう。	3.35o 1.1eo 1.n 4.371 1 2.os 1.yx 3.d 1.bk 1
-赤ちゃん用品の隣で見ました。	4.1sr 2.372 1.n 1.12j 1.l 4.s.1 1
+子ども用のシロップ、どの棚でしょう。	3.39q 1.1eo 1.n 4.3b2 1 2.os 1.yx 3.d 1.bk 1
+赤ちゃん用品の隣で見ました。	4.1sr 2.3b3 1.n 1.12j 1.l 4.s.1 1
 赤ちゃんの中で見ました。	4.1sr 1.n 1.bo 1.l 4.s.1 1
-シロップは犬用です。	4.371 1.5 1.60 1.1eo 2.d 1
+シロップは犬用です。	4.3b2 1.5 1.60 1.1eo 2.d 1
 ああ、あった。いちご味。	2.pn 1 3.6.2 1 3.2jc 1.ni 1
 目薬、さすの下手なんだよね。	2.17o 1 2.10i 1.n 2.z8 1.1b 1.1v 1.1b 1.9 1.z 1
-上を向いて、下まぶたを引くといいですよ。	1.ma 1.1t 3.274.5 1 1.qt 3.373 1.1t 2.c1 1.2e 4.yg.0 1.9 1
+上を向いて、下まぶたを引くといいですよ。	1.ma 1.1t 3.274.5 1 1.qt 3.3b4 1.1t 2.c1 1.2e 4.yg.0 1.9 1
 目を閉じて、飲むといいですよ。	1.8o 1.1t 3.1bd.5 1 2.3w 1.2e 4.yg.0 1.9 1
 傘をさしてください。	5.2pz 4.f1 1
 やってみる。…あ、入った！	5.9n.j 1 1 1.2w 1 3.3y.2 1
@@ -11130,23 +11661,23 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 一枚十人もいませんね。	2.h2 1.4b 1.11 1.r 4.y.11 1.z 1
 箱をつけるんですか。	1.23c 1.1t 3.v4 1.1v 2.d 1.7 1
 二箱買っておこう。	1.86 1.23c 6.m.2v 1
-この湿布、どのくらい貼っておくんだろう。	2.1 2.374 1 5.mk 5.1n2.1m 1.1v 2.1b 1.bk 1
+この湿布、どのくらい貼っておくんだろう。	2.1 2.3b5 1 5.mk 5.1n2.1m 1.1v 2.1b 1.bk 1
 八時間までと書いてあります。	1.an 2.14 2.6d 1.2e 7.9r.u 1
 八年までと書いてあります。	1.an 1.j7 2.6d 1.2e 7.9r.u 1
 食べるまでです。	3.4l 2.6d 2.d 1
-かぶれるといけないからね。	4.375 1.2e 4.ar.i 2.1c 1.z 1
+かぶれるといけないからね。	4.3b6 1.2e 4.ar.i 2.1c 1.z 1
 薬剤師さん、今お昼休みかな。	3.17q 2.6z 1 1.7q 1.w 3.en 1.7 1.1m 1
 あと十分で戻ると札に書いてあります。	2.85 2.167 1.l 2.14g 1.2e 1.26d 1.3 7.9r.u 1
 あと十年で戻ると書いてあります。	2.85 2.br 1.l 2.14g 1.2e 7.9r.u 1
 休みは明日も昨日です。	2.oo 1.5 2.5x 1.r 2.k1 2.d 1
 じゃあ、待ってよう。	3.3t 1 5.1u.2z 1
-蚊に刺されて、かゆくてかゆくて。	1.376 1.3 4.18x.19 1 4.17l.5 4.17l.5 1
-塗り薬なら、あちらにありますよ。	3.377 2.1b 1 3.10x 1.3 4.6.0 1.9 1
-蚊を買うなら、あちらですよ。	1.376 1.1t 4.m.2 1 3.10x 2.d 1.9 1
+蚊に刺されて、かゆくてかゆくて。	1.3b7 1.3 4.18x.19 1 4.17l.5 4.17l.5 1
+塗り薬なら、あちらにありますよ。	3.3b8 2.1b 1 3.10x 1.3 4.6.0 1.9 1
+蚊を買うなら、あちらですよ。	1.3b7 1.1t 4.m.2 1 3.10x 2.d 1.9 1
 かゆいなら、走ってください。	1.7 2.17m 2.2q7 1 7.1n.d 1
 ありがとう。虫よけも買おう。	5.21 1 1.152 1.9 1.eo 1.r 3.m.3 1
-サプリって、薬と一緒に飲んでもいいのかな。	3.378 2.3n 1 1.17h 1.2e 2.65 1.3 3.3w.5 1.r 2.v 1.n 1.7 1.1m 1
-だめな組み合わせもあるので、聞いた方がいいです。	2.dq 1.1b 5.379 1.r 2.6 2.3g 1 3.57.2 1.93 1.b 4.v.0 1
+サプリって、薬と一緒に飲んでもいいのかな。	3.3b9 2.3n 1 1.17h 1.2e 2.65 1.3 3.3w.5 1.r 2.v 1.n 1.7 1.1m 1
+だめな組み合わせもあるので、聞いた方がいいです。	2.dq 1.1b 5.38g 1.r 2.6 2.3g 1 3.57.2 1.93 1.b 4.v.0 1
 多ければ多いほどいいです。	4.9h.4 2.9h 2.1lp 4.v.0 1
 一緒に踊ってもいいです。	2.65 1.3 3.19u.5 1.r 4.v.0 1
 そうだよね。聞いてくる。	2.3s 1.1b 1.9 1.z 1 5.57.5 1
@@ -11158,15 +11689,15 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 ああ、あの音、怖いですよね。	2.pn 1 2.38 1.qw 1 4.yr.0 1.9 1.z 1
 聞くだけで歯が痛くなります。	2.57 2.3c 1.l 1.1ok 1.b 2.kz 4.1h.0 1
 いい音楽ですね。	2.v 2.y8 2.d 1.z 1
-葉が痛くなります。	1.37a 1.b 2.kz 4.1h.0 1
+葉が痛くなります。	1.3ba 1.b 2.kz 4.1h.0 1
 音楽を聞きながらなら、平気かも。	2.y8 1.1t 5.57.1c 2.2q7 1 2.xn 2.28i 1
 半年に一回、検診に来てるんです。	2.1f9 1.3 2.1gm 1 2.1oj 1.3 3.9k.6 1.1v 2.d 1
 偉いですね。私は三年ぶりです。	4.15i.0 1.z 1 1.q 1.5 1.4a 1.j7 2.bs 2.d 1
 偉いですね。私は三年後です。	4.15i.0 1.z 1 1.q 1.5 1.4a 1.j7 1.cs 2.d 1
 半年は長くないですか、毎日来てください。	2.1f9 1.5 6.xe.y 1.7 1 2.25 6.9k.d 1
 早く見つけると、安く済みますから。	2.jn 4.4u 1.2e 1 2.km 4.1l1.0 2.1c 1
-親知らず、抜いたことあります？	4.37b 1 3.1p1.2 2.9a 4.6.0 1
-一本だけ。その日は何も食べられませんでした。	2.13s 2.3c 1 2.i 1.fp 1.5 1.aa 1.r 10.4l.43 1
+親知らず、抜いたことあります？	4.3bb 1 3.1p1.2 2.9a 4.6.0 1
+一本だけ。その日は何も食べられませんでした。	2.13s 2.3c 1 2.i 1.fp 1.5 1.aa 1.r 10.4l.45 1
 両親はベトナムにいます。	2.1oo 1.5 4.2b 1.3 3.y.0 1
 知らない人は抜きません。	4.2c.i 1.11 1.5 2.1p3 2.dz 1.1v 1
 うわあ、今日なんです、私。	1.bk 2.e4 1 2.1d 1.1b 1.1v 2.d 1 1.q 1
@@ -11174,8 +11705,8 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 食べたらすぐ磨けば大丈夫ですよ。	4.4l.2 2.am 3.1cg.4 3.71 2.d 1.9 1
 虫を食べたんですか。	1.152 1.1t 3.4l.2 1.1v 2.d 1.7 1
 歯を捨てましょう。	1.1ok 1.1t 6.ac.h 1
-そうね、歯ブラシ持ち歩こう。	3.36h 1 4.1c7 5.2ly.3 1
-麻酔、効いてて口が変な感じ。	2.37c 1 4.197.m 1.1g8 1.b 1.ww 1.1b 2.1vm 1
+そうね、歯ブラシ持ち歩こう。	3.3ai 1 4.1c7 5.2ly.3 1
+麻酔、効いてて口が変な感じ。	2.3bc 1 4.197.m 1.1g8 1.b 1.ww 1.1b 2.1vm 1
 熱い物は、まだ飲まない方がいいですよ。	2.wb 1.hl 1.5 1 2.aq 4.3w.i 1.93 1.b 4.v.0 1.9 1
 熱いお茶をどうぞ。	2.wb 2.114 1.1t 3.6w 1
 口を閉めて帰ってください。	1.1g8 1.1t 3.nh.5 7.d4.d 1
@@ -11184,8 +11715,8 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 すごい！強いね。	3.ci 1 2.1c9 1.z 1
 泣いてください。	7.ht.d 1
 うそだ、泣いていた。	2.a3 1.1b 1 5.ht.a 1
-シール、もらったんだ。	3.37d 1 4.u.2 1.1v 1.1b 1
-白い詰め物は、保険がきかないって。	2.61 3.37e 1.5 1 2.1ky 1.b 4.2p9 2.3n 1
+シール、もらったんだ。	3.368 1 4.u.2 1.1v 1.1b 1
+白い詰め物は、保険がきかないって。	2.61 3.3bd 1.5 1 2.1ky 1.b 4.2p9 2.3n 1
 値段を先に聞いておくと安心ですね。	2.l1 1.1t 1.6k 1.3 5.57.1m 1.2e 2.yu 2.d 1.z 1
 保険が聞こえませんか。	2.1ky 1.b 6.12d.11 1.7 1
 白いご飯の方が安いです。	2.61 2.jq 1.n 1.93 1.b 4.km.0 1
@@ -11194,10 +11725,10 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 でも、料理のページは今でも使えますね。	2.3v 1 2.x5 1.n 3.h5 1.5 1.7q 2.3v 4.199.0 1.z 1
 でも、三年後に新しくなりますね。	2.3v 1 1.4a 1.j7 1.cs 1.3 3.6x 4.1h.0 1.z 1
 雑誌は歯がありません。	2.326 1.5 1.1ok 1.b 5.6.11 1
-ほんとだ、この煮物おいしそう。	3.q5 1.1b 1 2.1 2.37f 3.5d 2.3s 1
-しーっ。ここは自習室ですよ。	3.ds 1 2.cg 1.5 2.37g 1.1ty 2.d 1.9 1
+ほんとだ、この煮物おいしそう。	3.q5 1.1b 1 2.1 2.3be 3.5d 2.3s 1
+しーっ。ここは自習室ですよ。	3.ds 1 2.cg 1.5 2.3bf 1.1ty 2.d 1.9 1
 すみません、もっと歌います。	5.0 1 3.q4 4.k6.0 1
-自習って何曜日ですか！	2.37g 2.3n 1.aa 2.37h 2.d 1.7 1
+自習って何曜日ですか！	2.3bf 2.3n 1.aa 2.3bg 2.d 1.7 1
 いえ、分かってもらえれば。	2.2km 1 9.dh.40 1
 この席、空いてますか。	2.1 1.zv 1 5.1is.u 1.7 1
 はい、お腹が空いています。	2.3e 1 2.tc 1.b 6.1is.g 1
@@ -11213,12 +11744,12 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 絶対に警察が来ます。	2.sb 1.3 2.109 1.b 3.9k.0 1
 本を隠しましょう。	1.gv 1.1t 6.1v8.h 1
 次から気をつけよう。	1.1q 2.1c 1.c2 1.1t 4.v4.3 1
-子ども向けの本で勉強すると、漢字に全部ふりがながあっていいよ。	3.35o 2.37i 1.n 1.gv 1.l 2.j9 2.2k 1.2e 1 2.xy 1.3 2.d9 4.328 1.b 5.6.5 1.9 1
+子ども向けの本で勉強すると、漢字に全部ふりがながあっていいよ。	3.39q 2.3bh 1.n 1.gv 1.l 2.j9 2.2k 1.2e 1 2.xy 1.3 2.d9 4.328 1.b 5.6.5 1.9 1
 いいことを聞きました。探してみます。	2.v 2.9a 1.1t 5.57.1 1 6.4t.k 1
-私は子どもではありません！	1.q 1.5 3.35o 1.l 1.5 5.6.11 1
+私は子どもではありません！	1.q 1.5 3.39q 1.l 1.5 5.6.11 1
 ふりがなは食べられますか。	4.328 1.5 6.4l.r 1.7 1
 あの低い棚だよ。	2.38 2.1ev 1.yx 1.1b 1.9 1
-検索の機械、使い方分かる？	2.37j 1.n 2.115 1 3.2od 3.dh 1
+検索の機械、使い方分かる？	2.3bi 1.n 2.115 1 3.2od 3.dh 1
 題名を入れて、ここを押すんです。	2.2mz 1.1t 3.e0.5 1 2.cg 1.1t 2.hr 1.1v 2.d 1
 お金を入れて、ここを押すんです。	2.m2 1.1t 3.e0.5 1 2.cg 1.1t 2.hr 1.1v 2.d 1
 機械は勉強しません。	2.115 1.5 2.j9 4.2k.11 1
@@ -11227,9 +11758,9 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 もう終わりました。どうぞ。	2.4n 6.1z.1 1 3.6w 1
 もう始まりました。どうぞ。	2.4n 6.xx.1 1 3.6w 1
 新聞は明日読んでください。	2.1pg 1.5 2.5x 7.je.d 1
-ありがとう。スポーツ欄だけね。	5.21 1 4.37k 1.2aj 2.3c 1.z 1
-このシリーズ、面白いよ。三巻からが特に。	2.1 4.37l 1 3.1g5 1.9 1 2.37m 2.1c 1.b 2.1nb 1
-一巻から読んでみます。	2.37n 2.1c 6.je.k 1
+ありがとう。スポーツ欄だけね。	5.21 1 4.3bj 1.2aj 2.3c 1.z 1
+このシリーズ、面白いよ。三巻からが特に。	2.1 4.3bk 1 3.1g5 1.9 1 2.3bl 2.1c 1.b 2.1nb 1
+一巻から読んでみます。	2.3bm 2.1c 6.je.k 1
 一回から読んでみます。	2.1gm 2.1c 6.je.k 1
 面白くないです。	7.1g5.y 1
 感想、聞かせてね。	2.sc 1 4.57.2l 1.z 1
@@ -11244,43 +11775,624 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 百円は十円より小さいです。	2.ln 1.5 1.4b 1.19h 2.9g 5.5v.0 1
 ほんと？助かる！	3.q5 1 3.e 1
 お話会、二時からですって。	2.331 1.n8 1 1.86 1.b7 2.1c 2.d 2.3n 1
-子どもたち、楽しみにしていますね。	3.35o 2.t1 1 3.2ds 1.3 5.2k.g 1.z 1
+子どもたち、楽しみにしていますね。	3.39q 2.t1 1 3.2ds 1.3 5.2k.g 1.z 1
 二時から寝ますね。	1.86 1.b7 2.1c 3.a.0 1.z 1
 お話は禁止です。	2.331 1.5 2.2g7 2.d 1
-私、今日の読み手なんです。	1.q 1 2.1d 1.n 3.37o 1.1b 1.1v 2.d 1
+私、今日の読み手なんです。	1.q 1 2.1d 1.n 3.3bn 1.1b 1.1v 2.d 1
 試験勉強？何の試験？	2.1pk 2.j9 1 1.aa 1.n 2.1pk 1
-日本語能力試験のN3を受けます。	3.79 2.37p 2.1pk 1.n 1 1 1.1t 4.1xj.0 1
-日本語能力試験のN3を食べます。	3.79 2.37p 2.1pk 1.n 1 1 1.1t 4.4l.0 1
+日本語能力試験のN3を受けます。	3.79 2.3bo 2.1pk 1.n 1 1 1.1t 4.1xj.0 1
+日本語能力試験のN3を食べます。	3.79 2.3bo 2.1pk 1.n 1 1 1.1t 4.4l.0 1
 試験官です。	2.1pk 1.1y2 2.d 1
-がんばって。聴解は毎日少しずつだよ。	5.fl.5 1 2.37q 1.5 2.25 2.7w 2.bz 1.1b 1.9 1
+がんばって。聴解は毎日少しずつだよ。	5.fl.5 1 2.3bp 1.5 2.25 2.7w 2.bz 1.1b 1.9 1
 充電器、貸してもらえませんか。レポートが消えそうで。	2.2cv 1.232 1 9.gf.9 1.7 1 4.1a7 1.b 2.pl 2.3s 1.1b 1
-どうぞ。先に保存した方がいいですよ。	3.6w 1 1.6k 1.3 2.37r 2.2k.2 1.93 1.b 4.v.0 1.9 1
+どうぞ。先に保存した方がいいですよ。	3.6w 1 1.6k 1.3 2.3bq 2.2k.2 1.93 1.b 4.v.0 1.9 1
 どうぞ。先に消した方がいいですよ。	3.6w 1 1.6k 1.3 3.ab.2 1.93 1.b 4.v.0 1.9 1
-レポーターは消えません。	5.37s 1.5 5.pl.11 1
+レポーターは消えません。	5.3br 1.5 5.pl.11 1
 命の恩人です！	1.1k6 1.n 2.1k7 2.d 1
+絶縁抵抗、〇・三メガオームだった。合格かな？	2.2b4 2.2b5 1 1.31h 1 1.4a 2.2ba 3.2ab 2.1b 1.a0 1 2.1xa 1.7 1.1m 1
+基準は超えていますが、新築なら低すぎます。原因を調べます。	2.2b8 1.5 6.371.g 1.b 1 2.1bu 2.1b 5.1ev.3f 1 2.22f 1.1t 4.10l.0 1
+合格なので、忘れましょう。	2.1xa 1.1b 2.3g 1 6.6g.h 1
+低い方がよく流れるので、いいです。	2.1ev 1.93 1.b 2.hg 3.v8 2.3g 1 4.v.0 1
+そうだな。一度、機器を外して測ってみよう。	2.3s 1.1b 1.1m 1 2.x7 1 2.2vb 1.1t 3.2av.5 6.18p.14 1
+三相モーターが逆に回ってる。どう直す？	2.2cc 4.24b 1.b 1.m8 1.3 4.r5.6 1 2.b5 2.v9 1
+電源を切って、三本のうち二本を入れ替えます。	2.240 1.1t 3.e3.5 1 2.ky 1.n 2.5z 2.4o 1.1t 6.273.0 1
+三本とも入れ替えます。	2.ky 1.2e 1.r 6.273.0 1
+モーターを逆さまに置きます。	4.24b 1.1t 3.7c 1.3 4.pe.0 1
+正解。ポンプは逆回転だと水が上がらないからな。	2.7l 1 3.3bs 1.5 1.m8 2.27k 1.1b 1.2e 1.4g 1.b 5.1w0.i 2.1c 1.1m 1
+サーマルが何回も落ちる。リセットだけでいい？	4.248 1.b 2.9v 1.r 3.zb 1 4.24a 2.3c 1.1b 2.v 1
+いいえ、電流を測ります。過負荷か、一相抜けているかもしれません。	3.u4 1 2.23m 1.1t 4.18p.0 1 3.3bt 1.7 1 1.b9 1.24c 5.2e9.6 7.vk 1
+はい、落ちなくなるまで押します。	2.3e 1 4.zb.i 2.1h 2.6d 4.hr.0 1
+外してしまえば落ちません。	7.2av.46 5.zb.11 1
+うん。設定値も銘板と比べてみて。	2.gd 1 2.3bu 1.39g 1.r 2.3bv 1.2e 5.23o.j 1
+お客さんに「これ、まだ使える？」って聞かれたら？	4.wx 1.3 1 2.gk 1 2.aq 3.199 1 1 2.3n 5.57.z 1
+製造年を見て、交換の目安と一緒にお伝えします。	2.27o 1.j7 1.1t 2.s.5 1 2.1z1 1.n 2.26u 1.2e 2.65 1.3 6.3bw 1
+「爆発するまで使えます」と言います。	1 2.3bx 2.2k 2.6d 4.199.0 1 1.2e 4.3o.0 1
+「知りません」と言います。	1 5.2c.11 1 1.2e 4.3o.0 1
+ブレーカーは十五年が目安な。	5.221 1.5 1.4b 1.d3 1.j7 1.b 2.26u 1.1m 1
+作業を始める前に、お客さんに言うことは？	2.20w 1.1t 3.lt 1.4s 1.3 1 4.wx 1.3 2.3o 2.9a 1.5 1
+停電する範囲と時間を、もう一度確認します。	2.1r5 2.2k 2.2th 1.2e 2.14 1.1t 1 4.qz 2.1lg 3.2k.0 1
+何も言わずに切ります。	1.aa 1.r 3.3o.i 1.3 4.e3.0 1
+「頑張って」と言います。	1 4.88.5 1 1.2e 4.3o.0 1
+そう。サーバーと水槽は必ず聞けよ。	2.3s 1 4.3by 1.2e 2.3bz 1.5 2.ya 2.57 1.9 1
+検電器の電池、昨日替えた？	3.228 1.n 2.j0 1 2.k1 3.fb.2 1
+はい。替えた後、動くかどうかも確かめました。	2.3e 1 3.fb.2 1.cs 1 2.8f 1.7 2.b5 1.7 1.r 6.1m6.1 1
+はい。電池を昨日に替えました。	2.3e 1 2.j0 1.1t 2.k1 1.3 5.fb.1 1
+光らないので、電気は来ていないと思います。	4.8d.i 2.3g 1 2.uj 1.5 5.9k.t 1.2e 4.2f.0 1
+よし。検電器を信じすぎるのが一番怖いからな。	2.1o 1 3.228 1.1t 5.7s.1x 1.n 1.b 2.5c 2.yr 2.1c 1.1m 1
+圧着、ちょっと見せて。…これ、歯の色が違うぞ。	2.3c0 1 4.8r 3.8i.5 1 1 2.gk 1 1.1ok 1.n 1.90 1.b 2.uc 1.9p 1
+すみません、スリーブの大きさをもう一度確認して、やり直します。	5.0 1 4.3c1 1.n 2.9l 1.wm 1.1t 4.qz 2.1lg 2.2k.5 1 6.206.0 1
+引っ張っても抜けないので、いいと思います。	5.26k.5 1.r 4.2e9.i 2.3g 1 2.v 1.2e 4.2f.0 1
+色は黒が好きです。	1.90 1.5 1.1k1 1.b 2.c 2.d 1
+うん。切って、新しいスリーブでな。	2.gd 1 3.e3.5 1 3.6x 4.3c1 1.1b 1.1m 1
+電線の色、接地側はどっちだっけ？	2.21n 1.n 1.90 1 2.21v 1.21w 1.5 3.8t 1.1b 2.jj 1
+白です。接地線は緑です。	1.1k0 2.d 1 2.21v 1.10u 1.5 1.s3 2.d 1
+黒です。全部黒で大丈夫です。	1.1k1 2.d 1 2.d9 1.1k1 1.l 3.71 2.d 1
+赤です。きれいなので。	1.16p 2.d 1 3.5q 1.1b 2.3g 1
+正解。コンセントは長い穴が白な。	2.7l 1 5.1hl 1.5 2.xe 1.1hm 1.b 1.1k0 1.1m 1
+コンセント、二百ボルトが来てるって言われた。何を疑う？	5.1hl 1 1.86 1.a1 3.22u 1.b 3.9k.6 2.3n 4.3o.z 1 1.aa 1.1t 2.3c2 1
+単相三線の中性線が切れているか、つなぎ間違いだと思います。	1.3c3 1.24c 1.4a 1.10u 1.n 2.2cf 1.10u 1.b 5.j1.6 1.7 1 6.3c4 1.1b 1.2e 4.2f.0 1
+コンセントが元気すぎると思います。	5.1hl 1.b 2.18 3.1qt 1.2e 4.2f.0 1
+二百の方が明るいので、いいと思います。	1.86 1.a1 1.n 1.93 1.b 3.94 2.3g 1 2.v 1.2e 4.2f.0 1
+そう。中性線の欠相は家電を壊すから、すぐ切ってもらう。	2.3s 1 2.2cf 1.10u 1.n 2.3c5 1.5 2.3c6 1.1t 2.op 2.1c 1 2.am 6.e3.35 1
+写真、撮り忘れた所がある。天井、もう閉めちゃったよ。	2.5s 1 2.5t 3.6g.2 1.nf 1.b 2.6 1 2.35w 1 2.4n 6.nh.7 1.9 1
+点検口から撮れないか見てきます。だめなら課長に相談します。	2.2bh 1.1g8 2.1c 4.8g.i 1.7 5.s.u 1 2.dq 2.1b 2.m6 1.3 2.1l9 3.2k.0 1
+似た写真を使えば、分かりません。	2.qj.2 2.5s 1.1t 3.r9.4 1 6.dh.11 1
+天井を壊しましょう。	2.35w 1.1t 6.op.h 1
+そうしよう。次から、閉める前に二人で確認な。	2.3s 3.2k.3 1 1.1q 2.1c 1 3.nh 1.4s 1.3 2.o7 1.l 2.1lg 1.1m 1
+クランプで測ったら、ゼロ・八アンペア漏れてる。	4.3c7 1.l 4.18p.2 1 2.lx 1 1.an 4.235 4.v7.6 1
+大きいですね。分岐ごとに測って、場所を絞ります。	5.9l.0 1.z 1 2.38p 2.2e1 1.3 3.18p.5 1 2.77 1.1t 4.3c8.0 1
+少しなので、気にしなくていいです。	2.7w 1.1b 2.3g 1 1.c2 1.3 8.2k.26 1
+クランプが漏れています。	4.3c7 1.b 6.v7.g 1
+うん。古い給湯器が怪しいな。	2.gd 1 2.fa 2.3c9 1.232 1.b 3.3ca 1.1m 1
+昼、弁当？それとも食べに行く？	1.jp 1 2.48 1 4.29r 2.4l 1.3 2.59 1
+今日は弁当です。現場の休憩室で食べます。	2.1d 1.5 2.48 2.d 1 2.1go 1.n 2.1ro 1.1ty 1.l 4.4l.0 1
+昼は夜に食べます。	1.jp 1.5 1.8b 1.3 4.4l.0 1
+西川さんを食べます。	2.1y8 2.6z 1.1t 4.4l.0 1
+じゃ、俺はラーメン。一時集合な。	2.9j 1 1.1gf 1.5 4.5f 1 2.35h 2.3cb 1.1m 1
+レーザーの線、ずれてないか？	4.3cc 1.n 1.10u 1 5.2d8.t 1.7 1
+基準の墨と二ミリ違います。三脚を置き直します。	2.2b8 1.n 1.1ae 1.2e 1.86 2.379 4.uc.0 1 2.3cd 1.1t 2.pe 4.v9.0 1
+二ミリなら、二メートルです。	1.86 2.379 2.1b 1 1.86 4.lu 2.d 1
+目をつぶれば、まっすぐです。	1.8o 1.1t 4.2vc.4 1 4.8v 2.d 1
+頼む。廊下の端で二センチになるからな。	2.m3 1 2.301 1.n 1.7k 1.l 1.86 3.up 1.3 2.1h 2.1c 1.1m 1
+車、ガソリン半分切ってる。どうする？	1.2fb 1 4.2w7 2.by 4.e3.6 1 2.b5 2.2k 1
+帰りに入れます。領収書は会社名でもらいますね。	2.fj 1.3 4.e0.0 1 2.2rl 1.mo 1.5 2.kh 1.27n 1.l 5.u.0 1.z 1
+押して帰ります。	3.3ce 4.d4.0 1
+領収書は捨てておきます。	2.2rl 1.mo 1.5 7.ac.18 1
+ありがとう。明日は遠いから満タンで。	5.21 1 2.5x 1.5 2.11u 2.1c 3.25z 1.l 1
+お客さんがいる廊下で工具を置くときは？	4.wx 1.b 2.y 2.301 1.l 2.28s 1.1t 2.pe 2.324 1.5 1
+養生シートを敷いて、コーンで囲みます。	2.3cf 3.ku 1.1t 3.qu.5 1 3.3cg 1.l 4.3ch.0 1
+廊下の真ん中に並べます。	2.301 1.n 3.3ci 1.3 4.23p.0 1
+お客さんに持ってもらいます。	4.wx 1.3 8.b0.8 1
+そう。通路は一メートル以上空けてな。	2.3s 1 2.35u 1.5 1.b9 4.lu 2.1tr 3.1np.5 1.1m 1
+このボルト、トルクいくつで締めた？	2.1 3.22u 1 3.3cj 3.11p 1.l 3.2d7.2 1
+表の通り、十二・五ニュートンメートルです。印も付けました。	1.2ck 1.n 2.1tx 1 1.4b 1.86 1 1.d3 5.3ck 4.lu 2.d 1 1.12s 1.r 5.27e.1 1
+力いっぱいです。	5.2vi 2.d 1
+手で軽くです。	1.de 1.l 4.cy.0 1
+完璧。写真も頼む。	2.sa 1 2.5s 1.r 2.m3 1
+夜間工事、眠くならないコツある？	2.387 2.6u 1 2.ou 4.1h.i 2.1z2 2.6 1
+前の日に昼寝をして、夜中は温かい物を食べます。	1.4s 1.n 1.fp 1.3 2.3cl 1.1t 2.2k.5 1 2.1hw 1.5 3.106 1.hl 1.1t 4.4l.0 1
+寝ながら作業します。	4.a.1c 2.20w 3.2k.0 1
+三日寝ません。	2.ev 4.a.11 1
+なるほど。終わったら、運転は代わろうな。	4.sq 1 5.1z.2 1 2.vm 1.5 4.19x.3 1.1m 1
+この配管、曲げが四つある。どう思う？	2.1 2.27b 1 2.2pw 1.b 2.1p7 2.6 1 2.b5 2.2f 1
+三つまでなので、途中にプルボックスを入れます。	2.7f 2.6d 1.1b 2.3g 1 2.2c2 1.3 6.3cm 1.1t 4.e0.0 1
+五つにすれば、もっと面白いです。	2.17a 1.3 3.2k.4 1 3.q4 5.1g5.0 1
+電線を曲げなければいいです。	2.21n 1.1t 6.3cn 4.v.0 1
+正解。入線のとき泣くからな。	2.7l 1 2.398 1.n 2.324 2.ht 2.1c 1.1m 1
+電気屋が一番大事にすること、何だと思う？	2.uj 1.5g 1.b 2.5c 2.cn 1.3 2.2k 2.9a 1 1.aa 1.1b 1.2e 2.2f 1
+誰も感電させないことだと思います。	1.i7 1.r 2.23f 4.2k.3j 2.9a 1.1b 1.2e 4.2f.0 1
+早く帰ることだと思います。	2.jn 2.d4 2.9a 1.1b 1.2e 4.2f.0 1
+高い工具を買うことだと思います。	2.uo 2.28s 1.1t 2.m 2.9a 1.1b 1.2e 4.2f.0 1
+うん。俺も先輩にそう教わった。	2.gd 1 1.1gf 1.r 2.1a3 1.3 2.3s 4.1ip.2 1
+ラベル、漢字を間違えてるよ。「昭明」じゃなくて。	3.357 1 2.xy 1.1t 5.sr.6 1.9 1 1 2.3co 1 2.9j 2.au 1.su 1
+あ、「照明」ですね。全部見直して貼り替えます。	1.2w 1 1 2.20z 1 2.d 1.z 1 2.d9 4.372.5 2.1n2 4.fb.0 1
+読めれば大丈夫です。	4.h6.4 3.71 2.d 1
+日本語が間違っています。	3.79 1.b 7.36q.g 1
+検査で一番見られる所だからな。	2.2bc 1.l 2.5c 4.s.1n 1.nf 1.1b 2.1c 1.1m 1
+休みの日、何してる？	2.oo 1.n 1.fp 1 1.aa 3.2k.6 1
+洗濯して、試験の勉強を二時間します。西川さんは？	2.14r 2.2k.5 1 2.1pk 1.n 2.j9 1.1t 1.86 2.14 3.2k.0 1 2.1y8 2.6z 1.5 1
+休みません。ずっと働きます。	5.gq.11 1 3.ql 4.od.0 1
+教えません。	5.7n.11 1
+俺は釣り。今度一緒に行くか。	1.1gf 1.5 2.c5 1 2.7x 2.65 1.3 2.59 1.7 1
+協力会社さんの単価交渉、同席してみますか。	2.364 2.kh 2.6z 1.n 2.3cp 2.3cq 1 2.3cr 5.2k.k 1.7 1
+はい。相手にも利益が残る形で話すのを、勉強したいです。	2.3e 1 2.15l 1.3 1.r 2.2hy 1.b 2.141 1.1n3 1.l 2.ub 1.n 1.1t 1 2.j9 5.2k.f 1
+はい。半額になるまで怒ります。	2.3e 1 2.ks 1.3 2.1h 2.6d 4.g8.0 1
+単価は食べ物ですか。	2.3cp 1.5 3.uy 2.d 1.7 1
+その考え方です。長く付き合う相手ですから。	2.i 3.254 2.d 1 2.xe 4.dd 2.15l 2.d 2.1c 1
+赤字の現場が一つあります。何が起きたと思いますか。	2.3cs 1.n 2.1go 1.b 2.zg 4.6.0 1 1.aa 1.b 3.7r.2 1.2e 4.2f.0 1.7 1
+手戻りが多くて、人の時間が増えたのではないでしょうか。	1.de 2.2uo 1.b 3.9h.5 1 1.11 1.n 2.14 1.b 3.2bs.2 1.n 1.1b 1.5 2.au 3.d 1.bk 1.7 1
+赤いペンで書いたからです。	2.53 2.36v 1.l 3.9r.2 2.1c 2.d 1
+運です。	1.38t 2.d 1
+その通り。図面の確認が一日遅れただけで、そうなります。	4.224 1 2.22w 1.n 2.1lg 1.b 2.t7 3.160.2 2.3c 1.1b 1 2.3s 4.1h.0 1
+電話でお客様がかなり怒っています。代わりましょうか。	2.4v 1.l 3.zz 1.b 3.2vy 6.g8.g 1 7.19x.h 1.7 1
+まず最後まで聞いてみます。難しければ、お願いします。	2.mt 2.11i 2.6d 6.57.k 1 5.im.4 1 6.6p 1
+こちらも怒ります。	3.ez 1.r 4.g8.0 1
+切ります。	4.e3.0 1
+いいですね。メモを取りながら、相づちを忘れずに。	4.v.0 1.z 1 2.29m 1.1t 5.e2.1c 1 3.3ct 1.1t 3.6g.i 1.3 1
+若い人が辞めない会社にしたいんです。何が必要ですか。	2.6h 1.11 1.b 4.1iu.i 2.kh 1.3 3.2k.15 1.1v 2.d 1 1.aa 1.b 2.hn 2.d 1.7 1
+質問しやすい雰囲気と、成長が見える仕組みだと思います。	2.ho 4.2k.1k 3.3cu 1.2e 1 2.1op 1.b 3.91 3.252 1.1b 1.2e 4.2f.0 1
+鍵をかければ辞めません。	1.mq 1.1t 4.1qe.4 5.1iu.11 1
+若い人は要りません。	2.6h 1.11 1.5 5.1u3.11 1
+月に一回、十五分だけ話す時間を作りましょうか。	1.5p 1.3 2.1gm 1 1.4b 2.14p 2.3c 2.ub 2.14 1.1t 6.f6.h 1.7 1
+%tさん、A社の件、その後どうなりましたか。	2.tj 2.6z 1 1 1.3cv 1.n 1.1y4 1 3.2by 2.b5 5.1h.1 1.7 1
+昨日見積もりを送りました。明日、お電話で確認します。	2.k1 4.2zm 1.1t 5.10j.1 1 2.5x 1 1.w 2.4v 1.l 2.1lg 3.2k.0 1
+どうにもなっていません。	4.295 7.1h.n 1
+A社は会社です。	1 1.3cv 1.5 2.kh 2.d 1
+了解です。動きがあれば、すぐ教えてください。	2.jk 2.d 1 2.3cw 1.b 3.6.4 1 2.am 7.7n.d 1
+報告は、結論から話すと伝わりやすいですよ。	2.1z9 1.5 1 2.278 2.1c 2.ub 1.2e 8.2e8.1q 1.9 1
+はい。結論は「明日までに終わります」です。理由は二つあります。	2.3e 1 2.278 1.5 1 2.5x 2.6d 1.3 5.1z.0 1 2.d 1 2.1bw 1.5 2.go 4.6.0 1
+はい。まず、朝起きて、顔を洗って…。	2.3e 1 2.mt 1 1.mz 3.7r.5 1 1.qg 1.1t 3.1jv.5 1 1
+結論はありません。	2.278 1.5 5.6.11 1
+そう、とても分かりやすいです。	2.3s 1 3.v1 8.dh.1q 1
+この仕事、いつまでにできますか。	2.1 2.bw 1 2.6r 2.6d 1.3 4.81.0 1.7 1
+木曜の夕方までにできます。遅れそうなら水曜に言います。	2.2lw 1.n 2.3q 2.6d 1.3 4.81.0 1 2.160 2.3s 2.1b 2.1yd 1.3 4.3o.0 1
+そのうちできます。	4.3cx 4.81.0 1
+昨日までにできます。	2.k1 2.6d 1.3 4.81.0 1
+いいですね。その「遅れそうなら」が大事です。	4.v.0 1.z 1 2.i 1 2.160 2.3s 2.1b 1 1.b 2.cn 2.d 1
+材料費が上がっているので、この見積もりを見直してください。	2.399 1.2kq 1.b 6.1w0.6 2.3g 1 2.1 4.2zm 1.1t 8.372.d 1
+銅の値段が上がったので、電線の単価を直します。	1.3cy 1.n 2.l1 1.b 4.1w0.2 2.3g 1 2.21n 1.n 2.3cp 1.1t 4.v9.0 1
+全部二倍にしておきます。	2.d9 1.86 1.1di 1.3 6.2k.18 1
+下がるまで待ちます。	3.1cc 2.6d 4.1u.0 1
+お願いします。有効期限も一か月にしてください。	6.6p 1 2.37o 2.1zn 1.r 1.b9 2.148 1.3 6.2k.d 1
+急で悪いんですが、明日、別の現場を手伝えますか。	1.1vc 1.1b 2.g9 1.1v 2.d 1.b 1 2.5x 1 1.g5 1.n 2.1go 1.1t 5.3cz.0 1.7 1
+明日は検査の立ち会いがあります。午後からなら行けます。	2.5x 1.5 2.2bc 1.n 4.3d0 1.b 4.6.0 1 2.f4 2.1c 2.1b 4.lq.0 1
+嫌です。	1.3d1 2.d 1
+はい、両方同時に行きます。	2.3e 1 2.153 3.2ox 4.59.0 1
+助かります。一時半にお願いします。	5.e.0 1 1.b9 2.ao 1.3 6.6p 1
+お客様からお褒めの電話がありましたよ。	3.zz 2.1c 1.w 2.1vi 1.n 2.4v 1.b 5.6.1 1.9 1
+ありがとうございます。黒木さんに教えていただいたおかげです。	10.f 1 2.1hb 2.6z 1.3 8.7n.2c 3.ps 2.d 1
+当然です。	2.1xh 2.d 1
+苦情じゃないんですか。嘘でしょう。	2.2v1 2.9j 2.au 1.1v 2.d 1.7 1 1.s8 3.d 1.bk 1
+そう言えるところが、いいところです。	2.3s 3.1f4 3.t4 1.b 1 2.v 3.t4 2.d 1
+現場に行く前に、何を持ったか確認しましたか。	2.1go 1.3 2.59 1.4s 1.3 1 1.aa 1.1t 3.b0.2 1.7 2.1lg 4.2k.1 1.7 1
+はい。図面、名札、免状、工具の四つです。	2.3e 1 2.22w 1 2.2fy 1 2.2a1 1 2.28s 1.n 2.1p7 2.d 1
+はい。気持ちだけ持ちました。	2.3e 1 3.11k 2.3c 5.b0.1 1
+着いてから確認します。	3.1z4.5 2.1c 2.1lg 3.2k.0 1
+免状は必ず携帯です。いいですね。	2.2a1 1.5 2.ya 2.33q 2.d 1 4.v.0 1.z 1
+体調はどうですか。昨日は夜間でしたよね。	2.2am 1.5 2.b5 2.d 1.7 1 2.k1 1.5 2.387 2.d 1.a0 1.9 1.z 1
+少し眠いので、今日は運転を控えて、書類をやります。	2.7w 2.ou 2.3g 1 2.1d 1.5 2.vm 1.1t 3.325.5 1 2.1lh 1.1t 4.9n.0 1
+元気です。三日寝ていません。	2.18 2.d 1 2.ev 6.a.n 1
+体調は会社にいません。	2.2am 1.5 2.kh 1.3 4.y.11 1
+そうしてください。正直に言ってくれて助かります。	2.3s 6.2k.d 1 2.95 1.3 6.3o.x 5.e.0 1
+打ち合わせの議事録、お願いできますか。	5.3d2 1.n 3.3d3 1 3.a6 4.81.0 1.7 1
+はい。決まったこと、担当、期限の三つを書きます。	2.3e 1 4.kj.2 2.9a 1 2.1yb 1 2.1zn 1.n 2.7f 1.1t 4.9r.0 1
+はい。みんなの顔を描きます。	2.3e 1 3.vh 1.n 1.qg 1.1t 4.ip.0 1
+覚えているので、書きません。	5.qh.6 2.3g 1 5.9r.11 1
+分かっていますね。今日中に回してください。	7.dh.g 1.z 1 3.16e 1.3 7.1nt.d 1
+元請けさんから、工期を一週間縮められないかと言われました。	3.3d4 2.6z 2.1c 1 2.1yr 1.1t 3.140 6.3d5.1o 1.7 1.2e 6.3o.2g 1
+二班に分ければ四日は縮みます。一週間は安全上、厳しいです。	1.86 1.3d6 1.3 4.1mk.4 1.1lk 1.fp 1.5 4.33a.0 1 3.140 1.5 2.1xp 1.ma 1 5.270.0 1
+寝ないで頑張ればできます。	4.a.s 4.88.4 4.81.0 1
+いい答えです。その案で返事をします。	2.v 2.2ko 2.d 1 2.i 1.27g 1.l 2.i9 1.1t 3.2k.0 1
+安全パトロールで、指摘が二つありました。	2.1xp 5.3d7 1.l 1 2.3d8 1.b 2.go 5.6.1 1
+今日中に直して、直した後の写真を送ります。	3.16e 1.3 3.v9.5 1 3.v9.2 1.cs 1.n 2.5s 1.1t 4.10j.0 1
+見つからないように隠します。	6.du.i 2.h0 1.3 4.1v8.0 1
+二つだけなら勝ちですね。	2.go 2.3c 2.1b 2.2p 2.d 1.z 1
+早いですね。朝礼でも共有してください。	4.jn.0 1.z 1 2.2bq 1.l 1.r 2.36w 6.2k.d 1
+ベトナムの工場から問い合わせがありました。通訳をお願いできますか。	4.2b 1.n 2.1au 2.1c 5.3d9 1.b 5.6.1 1 2.1te 1.1t 3.a6 4.81.0 1.7 1
+はい。専門用語を先に確認しておきます。	2.3e 1 2.27y 2.27z 1.1t 1.6k 1.3 2.1lg 6.2k.18 1
+はい。適当に訳します。	2.3e 1 2.2be 1.3 4.1th.0 1
+ベトナム語は忘れました。	5.ss 1.5 5.6g.1 1
+心強いです。三時からオンラインです。	5.3da.0 1 1.4a 1.b7 2.1c 5.3db 2.d 1
+名刺は、両手で、相手より低く出しましょう。	2.1pf 1.5 1 2.2ow 1.l 1 2.15l 2.9g 2.1ev 6.i5.h 1
+はい。いただいたら、すぐしまわずに机に置きます。	2.3e 1 6.1y5.2 1 2.am 4.1wc.i 1.3 1.7j 1.3 4.pe.0 1
+はい。もらったら、すぐポケットに入れます。	2.3e 1 5.u.2 1 2.am 4.55 1.3 4.e0.0 1
+片手で投げます。	2.2oy 1.l 4.1nr.0 1
+完璧です。明日、一緒に行きましょう。	2.sa 2.d 1 2.5x 1 2.65 1.3 6.59.h 1
+失敗したとき、隠す人と、すぐ言う人。どちらと働きたいですか。	2.p6 2.2k.2 2.324 1 2.1v8 1.11 1.2e 1 2.am 2.3o 1.11 1 3.97 1.2e 6.od.f 1.7 1
+すぐ言う人です。早ければ、まだ直せますから。	2.am 2.3o 1.11 2.d 1 4.jn.4 1 2.aq 4.2ri.0 2.1c 1
+隠す人です。静かですから。	2.1v8 1.11 2.d 1 2.c0 2.d 2.1c 1
+失敗しない人です。	2.p6 3.2k.i 1.11 2.d 1
+私もです。だから、いつでも言ってください。	1.q 1.r 2.d 1 3.il 1 2.6r 2.3v 7.3o.d 1
+今週の予定表、更新されていませんよ。	2.27 1.n 2.1h5 1.2ck 1 2.2ya 7.2k.47 1.9 1
+申し訳ありません。十時までに入力します。	3.1me 5.6.11 1 1.4b 1.b7 2.6d 1.3 2.2ay 3.2k.0 1
+予定は心の中にあります。	2.1h5 1.5 1.1da 1.n 1.bo 1.3 4.6.0 1
+更新は来年です。	2.2ya 1.5 2.gx 2.d 1
+お願いします。車の手配に使うので。	6.6p 1 1.2fb 1.n 2.36l 1.3 2.r9 2.3g 1
+軍手とゴム手袋、盤の中ではどっちだ。	2.3dc 1.2e 2.2rg 2.4y 1 1.fx 1.n 1.bo 1.l 1.5 3.8t 1.1b 1
+低圧用のゴム手袋です。使う前に穴がないか空気を入れて見ます。	2.3dd 1.1eo 1.n 2.2rg 2.4y 2.d 1 2.r9 1.4s 1.3 1.1hm 1.b 2.au 1.7 2.r1 1.1t 3.e0.5 3.s.0 1
+軍手です。暖かいので。	2.3dc 2.d 1 3.1g 2.3g 1
+素手です。分かりやすいので。	2.3de 2.d 1 6.dh.1k 2.3g 1
+よし。その一手間で生きて帰れる。	2.1o 1 2.i 1.b9 2.3df 1.l 3.b6.5 3.1yt 1
+材料が雨に濡れた。使うか。	2.399 1.b 1.fo 1.3 3.rr.2 1 2.r9 1.7 1
+電線は乾かして抵抗を測ります。ボードは替えます。	2.21n 1.5 4.2pk.5 2.2b5 1.1t 4.18p.0 1 3.3dg 1.5 4.fb.0 1
+見えない所に使います。	4.91.i 1.nf 1.3 4.r9.0 1
+飲めば乾きます。	3.3w.4 4.2ca.0 1
+うん。見えない所ほど、ちゃんとやれ。	2.gd 1 4.91.i 1.nf 2.1lp 1 4.e7 2.9n 1
+道具の刃、いつ替える。	2.2a2 1.n 1.3dh 1 2.6r 3.fb 1
+切れなくなる前に替えます。力を入れると危ないので。	4.j1.i 2.1h 1.4s 1.3 4.fb.0 1 1.6i 1.1t 3.e0 1.2e 3.8c 2.3g 1
+折れたら替えます。	4.2vj.2 4.fb.0 1
+一生替えません。	2.1b2 5.fb.11 1
+分かってる。切れない刃が一番切る、自分の手をな。	5.dh.6 1 4.j1.i 1.3dh 1.b 2.5c 2.e3 1 2.w3 1.n 1.de 1.1t 1.1m 1
+元請けの監督に、無理なことを言われたら。	3.3d4 1.n 2.3di 1.3 1 2.u3 1.1b 2.9a 1.1t 5.3o.z 1
+その場で断らずに、職長に相談しますと言います。	2.i 1.1t1 1.l 3.1vb.i 1.3 1 2.362 1.3 2.1l9 3.2k.0 1.2e 4.3o.0 1
+けんかします。	3.iu 3.2k.0 1
+言われた通り、危なくてもやります。	4.3o.z 2.1tx 1 4.8c.5 1.r 4.9n.0 1
+それでいい。俺が出る。	3.10r 2.v 1 1.1gf 1.b 2.dx 1
+二十年後、どんな電気屋になりたい。	1.86 3.298 1 3.52 2.uj 1.5g 1.3 4.yw 1
+黒木さんみたいに、若い人に頼られる職人になりたいです。	2.1hb 2.6z 3.51 1.3 1 2.6h 1.11 1.3 4.2ch.1n 2.2sp 1.3 4.yw 2.d 1
+電気を使わない人になりたいです。	2.uj 1.1t 4.r9.i 1.11 1.3 4.yw 2.d 1
+考えたことがありません。	3.kn.2 2.9a 1.b 5.6.11 1
+…ばか言え。ほら、次の盤行くぞ。	1 2.1x1 2.1f4 1 2.ix 1 1.1q 1.n 1.fx 2.59 1.9p 1
+おい、ヘルメットのあご紐。	2.da 1 5.21a 1.n 2.3dj 1.3dk 1
+あ、すみません。すぐ締めます。	1.2w 1 5.0 1 2.am 4.2d7.0 1
+暑いので、外しています。	2.gh 2.3g 1 6.2av.g 1
+紐は嫌いです。	1.3dk 1.5 2.s9 2.d 1
+落ちた時、頭を守るのはその一本だ。	3.zb.2 1.b7 1 1.8k 1.1t 2.z9 1.n 1.5 2.i 2.13s 1.1b 1
+ドライバー、回すより何が大事だ。	5.3dl 1 2.1nt 2.9g 1.aa 1.b 2.cn 1.1b 1
+押すことです。七割の力で押して、三割で回します。	2.hr 2.9a 2.d 1 1.1vy 1.c7 1.n 1.6i 1.l 3.hr.5 1 2.1l0 1.l 4.1nt.0 1
+引くことです。	2.c1 2.9a 2.d 1
+投げることです。	3.1nr 2.9a 2.d 1
+分かってるな。ねじ山を潰すなよ。	5.dh.6 1.1m 1 2.1hu 1.1eh 1.1t 2.3dm 1.1m 1.9 1
+片付けが遅い奴は、仕事も遅い。なぜか分かるか。	3.373 1.b 2.26 1.393 1.5 1 2.bw 1.r 2.26 1 2.5u 1.7 3.dh 1.7 1
+探す時間が増えるからだと思います。	2.4t 2.14 1.b 3.2bs 2.1c 1.1b 1.2e 4.2f.0 1
+足が短いからです。	1.dw 1.b 2.u0 2.1c 2.d 1
+分かりません。片付けません。	6.dh.11 1 6.si.11 1
+そうだ。使ったら元の場所。それだけでいい。	2.3s 1.1b 1 4.r9.2 1.14f 1.n 2.77 1 2.aw 2.3c 1.1b 2.v 1
+この音、聞こえるか。トランスの唸りだ。	2.1 1.qw 1 4.12d 1.7 1 4.3dn 1.n 2.3do 1.1b 1
+いつもより大きい気がします。ボルトの緩みでしょうか。	3.83 2.9g 3.9l 1.c2 1.b 3.2k.0 1 3.22u 1.n 2.24h 3.d 1.bk 1.7 1
+蜂がいますね。逃げましょう。	1.3dp 1.b 3.y.0 1.z 1 6.fv.h 1
+音楽ですね。	2.y8 2.d 1.z 1
+いい耳だ。過負荷のときも変わる。覚えとけ。	2.v 1.n3 1.1b 1 3.3bt 1.n 2.324 1.r 3.hh 1 4.qh 1
+高い所で工具を使う時は？	2.uo 1.nf 1.l 2.28s 1.1t 2.r9 1.b7 1.5 1
+落下防止の紐を付けて、下に人を入れません。	2.28t 2.28u 1.n 1.3dk 1.1t 3.27e.5 1 1.qt 1.3 1.11 1.1t 5.e0.11 1
+口にくわえます。	1.1g8 1.3 5.3dq.0 1
+下の人に「気をつけて」と言います。	1.qt 1.n 1.11 1.3 1 5.6q 1 1.2e 4.3o.0 1
+よし。ペンチ一本でも、十メートルなら人が死ぬ。	2.1o 1 3.28h 2.13s 2.3v 1 1.4b 4.lu 2.1b 1.11 1.b 2.1s5 1
+ケーブルを引っ張る時、誰が合図を出す。	4.36e 1.1t 4.26k 1.b7 1 1.i7 1.b 2.3dr 1.1t 2.i5 1
+先頭の一人だけです。「引け」「止め」をはっきり言います。	2.3ds 1.n 2.js 2.3c 2.d 1 4.3dt 4.3du 1.1t 4.1rt 4.3o.0 1
+全員で叫びます。	2.218 1.l 4.we.0 1
+合図は要りません。心で分かります。	2.3dr 1.5 5.1u3.11 1 1.1da 1.l 5.dh.0 1
+そうだ。指を挟むのは、合図がばらばらな時だ。	2.3s 1.1b 1 1.29c 1.1t 2.gw 1.n 1.5 1 2.3dr 1.b 4.3dv 1.1b 1.b7 1.1b 1
+若い頃、俺も一度やられた。左手、見るか。	2.6h 1.qx 1 1.1gf 1.r 2.x7 4.9n.z 1 2.1oi 1 2.s 1.7 1
+…活線だったんですか。教えてください。	1 2.3dw 2.1b 1.a0 1.1v 2.d 1.7 1 7.7n.d 1
+見たくないです。気持ち悪いです。	7.s.42 1 3.11k 4.g9.0 1
+強そうでいいですね。	1.1c9 2.3s 1.1b 4.v.0 1.z 1
+「切ってあるはず」が一番怖い。自分で検電しろ。	1 5.e3.5 2.1d5 1 1.b 2.5c 2.yr 1 2.w3 1.l 2.1yp 2.2k 1
+雨の日の屋外作業、どうする。	1.fo 1.n 1.fp 1.n 2.2a4 2.20w 1 2.b5 2.2k 1
+中の作業に替えて、外は明日に回します。	1.bo 1.n 2.20w 1.3 3.fb.5 1 1.ea 1.5 2.5x 1.3 4.1nt.0 1
+濡れた手でやります。	3.rr.2 1.de 1.l 4.9n.0 1
+傘をさして、脚立に乗ります。	5.2pz 1 2.20x 1.3 4.oq.0 1
+段取りが分かってきたな。	3.3dx 1.b 6.dh.w 1.1m 1
+お前、字が丁寧だな。盤の表示、任せる。	2.oc 1 1.nk 1.b 2.2bx 1.1b 1.1m 1 1.fx 1.n 2.27p 1 3.6f 1
+ありがとうございます。下書きを見ていただけますか。	10.f 1 3.3dy 1.1t 2.s.5 6.1dm.0 1.7 1
+字はもう書きません。	1.nk 1.5 2.4n 5.9r.11 1
+適当に書いておきます。	2.2be 1.3 7.9r.18 1
+分かってるじゃないか。持って来い。	5.dh.6 2.9j 2.au 1.7 1 5.b0.5 1
+昼の缶コーヒー、どれがいい。	1.jp 1.n 1.3dz 4.3u 1 2.qc 1.b 2.v 1
+いただきます。甘くないのがいいです。	6.34 1 4.ko.i 1.n 1.b 4.v.0 1
+五本ください。	1.d3 1.gv 4.f1 1
+自分で買います。放っておいてください。	2.w3 1.l 4.m.0 1 10.1ml.1r 1
+ほら。午後は盤だ、目を覚ましとけ。	2.ix 1 2.f4 1.5 1.fx 1.1b 1 1.8o 1.1t 3.3e0 2.239 1
+無理そうな時は、どうする。	2.u3 2.3s 1.1b 1.b7 1.5 1 2.b5 2.2k 1
+一人で抱えないで、早めに言います。	2.js 1.l 5.3e1.s 1 2.5j 1.3 4.3o.0 1
+黙って逃げます。	3.16g.5 4.fv.0 1
+無理でも一人でやります。	2.u3 2.3v 2.js 1.l 4.9n.0 1
+そうだ。「手伝って」は恥じゃない。	2.3s 1.1b 1 1 4.30.5 1 1.5 1.1im 2.9j 2.au 1
+接地を忘れたら、どうなる。	2.21v 1.1t 4.6g.2 1 2.b5 2.1h 1
+漏電した時、触った人に電気が流れます。	2.22g 2.2k.2 1.b7 1 3.21y.2 1.11 1.3 2.uj 1.b 4.v8.0 1
+電気が速くなります。	2.uj 1.b 2.13a 4.1h.0 1
+見た目がきれいになります。	3.3e2 1.b 3.5q 1.3 4.1h.0 1
+命綱だ。最初に付けて、最後に外せ。	2.3e3 1.1b 1 2.2l 1.3 3.27e.5 1 2.11i 1.3 2.2av 1
+電線を切る前に、必ずやることは。	2.21n 1.1t 2.e3 1.4s 1.3 1 2.ya 2.9n 2.9a 1.5 1
+行き先を確かめて、検電して、もう一人に見てもらいます。	3.3e4 1.1t 4.1m6.5 1 2.1yp 2.2k.5 1 2.4n 2.js 1.3 7.s.8 1
+目をつぶります。	1.8o 1.1t 5.2vc.0 1
+長さをきれいに揃えます。	1.xe 1.wm 1.1t 3.5q 1.3 4.1vq.0 1
+間違えて切った線は、元に戻らんからな。	7.sr.w 1.10u 1.5 1 1.14f 1.3 3.14g.i 2.1c 1.1m 1
+日本に来て、何が一番つらい。	2.u6 1.3 2.9k.5 1 1.aa 1.b 2.5c 3.13o 1
+冬の現場の寒さです。でも、皆さんが優しいので頑張れます。	1.un 1.n 2.1go 1.n 1.1e 1.wm 2.d 1 2.3v 1 3.1ur 1.b 3.40 2.3g 5.ws.0 1
+黒木さんです。	2.1hb 2.6z 2.d 1
+何も。全部楽です。	1.aa 1.r 1 2.d9 1.1ey 2.d 1
+…手袋、二重にしろ。中は薄いのだ。	1 2.4y 1 1.86 1.3e5 1.3 2.2k 1 1.bo 1.5 2.2hf 1.n 1.1b 1
+今日の現場、どこが良くて、どこが悪かった。	2.1d 1.n 2.1go 1 2.k 1.b 3.bg.5 1 2.k 1.b 4.g9.2 1
+合図は良かったです。材料の置き場が遠くて、時間を使いました。	2.3dr 1.5 6.bg.27 1 2.399 1.n 3.268 1.b 3.11u.5 1 2.14 1.1t 5.r9.1 1
+全部良かったです。	2.d9 6.bg.27 1
+全部悪かったです。	2.d9 6.g9.27 1
+明日は台車を借りろ。そうやって一つずつだ。	2.5x 1.5 2.3e6 1.1t 3.1cu 1 2.3s 3.9n.5 2.zg 2.bz 1.1b 1
+この部屋、照度が足りないって言われた。七百五十ルクス要るんだって。	2.1 2.k2 1 2.2vv 1.b 4.pc.i 2.3n 4.3o.z 1 1.1vy 1.a1 1.d3 1.4b 3.2vx 3.1u3.i 3.co 1
+今の配置で計算し直します。二台足せば届きそうです。	1.7q 1.n 2.3e7 1.l 2.2ef 1.2k 4.v9.0 1 1.86 1.2ct 3.2a7.4 2.nt 2.3s 2.d 1
+窓を大きくしましょう。	1.zt 1.1t 3.9l 5.2k.h 1
+目を大きく開けてもらいます。	1.8o 1.1t 3.9l 8.1hx.8 1
+じゃあ、配光データを送るね。	3.3t 1 2.3e8 3.1lw 1.1t 2.10j 1.z 1
+短絡電流の計算、合ってるか見てほしいな。	2.38n 2.23m 1.n 2.2ef 1 4.lz.6 1.7 5.s.5 1.1m 1
+変圧器のインピーダンスが抜けていませんか。	3.22s 1.n 7.3e9 1.b 7.2e9.n 1.7 1
+大きい数字なので、合っています。	3.9l 2.1z6 1.1b 2.3g 1 6.lz.g 1
+電流は計算できません。	2.23m 1.5 2.2ef 5.81.11 1
+本当だ！遮断容量が足りなくなるところだった。	2.5r 1.1b 1 2.2el 2.37n 1.b 4.pc.i 2.1h 3.t4 2.1b 1.a0 1
+図面の変更、現場に伝わってなかったみたい。	2.22w 1.n 2.1h6 1 2.1go 1.3 8.2e8.1f 3.51 1
+変えた所に雲マークを付けて、電話でも一言伝えましょう。	3.1it.2 1.nf 1.3 1.3ea 3.3eb 1.1t 3.27e.5 1 2.4v 1.l 1.r 2.f3 6.nb.h 1
+現場が気づくまで待ちましょう。	2.1go 1.b 3.mf 2.6d 6.1u.h 1
+図面を変えなければよかったですね。	2.22w 1.1t 12.1it.48 1.z 1
+そうする。受け取ったら返事をもらう決まりにするね。	2.3s 2.2k 1 6.1nq.2 2.i9 1.1t 3.u 3.1yl 1.3 2.2k 1.z 1
+マイコンで温度を見張る箱を作りたいんだけど、できる？	4.3ec 1.l 2.23n 1.1t 3.3ed 1.23c 1.1t 4.f6.15 1.1v 1.1b 2.bb 1 3.81 1
+できます。センサーとリレーは絶縁して、電源も別にしますね。	4.81.0 1 4.2b0 1.2e 3.1uf 1.5 2.2b4 2.2k.5 1 2.240 1.r 1.g5 1.3 3.2k.0 1.z 1
+できます。二百ボルトを直接つなぎます。	4.81.0 1 1.86 1.a1 3.22u 1.1t 2.1cv 5.27f.0 1
+マイコンは私の友だちです。	4.3ec 1.5 1.q 1.n 3.34h 2.d 1
+頼もしい！試作、来週見せて。	4.1tg 1 2.3ee 1 2.28 3.8i.5 1
+PDFじゃなくてCADのデータ、もらえないか聞いてくれる？	3 2.9j 2.au 1.su 3 1.n 3.1lw 1 5.rg.i 1.7 6.57.x 1
+はい。バージョンも確認しておきますね。	2.3e 1 5.3ef 1.r 2.1lg 6.2k.18 1.z 1
+はい。写真を撮って送ります。	2.3e 1 2.5s 1.1t 3.5t.5 4.10j.0 1
+CADはカードですか。	3 1.5 3.p7 2.d 1.7 1
+助かる。古い版だと開けない人がいるから。	3.e 1 2.fa 1.1pi 1.1b 1.2e 4.1hx.i 1.11 1.b 2.y 2.1c 1
+このシンボル、コンセント？スイッチ？見分けられる？	2.1 4.3eg 1 5.1hl 1 4.2b1 1 6.38o.1n 1
+丸に黒い点はスイッチです。コンセントは壁側が黒いです。	1.31t 1.3 2.no 1.sn 1.5 4.2b1 2.d 1 5.1hl 1.5 1.20l 1.21w 1.b 4.no.0 1
+どちらも丸なので、同じです。	3.97 1.r 1.31t 1.1b 2.3g 1 2.76 2.d 1
+絵が下手です。	1.io 1.b 2.z8 2.d 1
+さすが。新人さんにも教えてあげて。	3.2fa 1 2.1w7 2.6z 1.3 1.r 6.7n.1j 1
+負荷の計算、需要率はいくつで見た？	2.37p 1.n 2.2ef 1 2.3eh 1.37k 1.5 3.11p 1.l 2.s.2 1
+事務所なので、六十パーセントで計算しました。	3.3ei 1.1b 2.3g 1 1.4c 1.4b 5.2ts 1.l 2.2ef 4.2k.1 1
+百二十パーセントです。念のため。	1.a1 1.86 1.4b 5.2ts 2.d 1 1.2up 1.n 2.d6 1
+需要は分かりません。勘です。	2.3eh 1.5 6.dh.11 1 1.3ej 2.d 1
+いいと思う。根拠も計算書に書いておいて。	2.v 1.2e 2.2f 1 2.3ek 1.r 2.2ef 1.mo 1.3 6.9r.1m 1
+電圧降下、大丈夫かな。八十メートルあるけど。	2.23l 2.3el 1 3.71 1.7 1.1m 1 1.an 1.4b 4.lu 2.6 2.bb 1
+今の太さだと四パーセントなので、一つ太くしましょう。	1.7q 1.n 1.mc 1.wm 1.1b 1.2e 1.1lk 5.2ts 1.1b 2.3g 1 2.zg 2.mc 5.2k.h 1
+電圧は落ちたら拾います。	2.23l 1.5 4.zb.2 4.1ju.0 1
+短く書けば大丈夫です。	2.u0 3.9r.4 3.71 2.d 1
+うん、三十八ミリに変えるね。	2.gd 1 1.4a 1.4b 1.an 2.379 1.3 3.1it 1.z 1
+ファイル名、「最新」「最新2」ってなってて分からないよ。	4.3em 1.27n 1 1 2.3en 1 1 2.3en 1 1 2.3n 4.1h.m 5.dh.i 1.9 1
+日付と版数を付ける決まりにしませんか。	2.24w 1.2e 1.1pi 1.1zk 1.1t 3.27e 3.1yl 1.3 4.2k.11 1.7 1
+じゃあ、「本当の最新」にします。	3.3t 1 1 2.5r 1.n 2.3en 1 1.3 3.2k.0 1
+全部消します。	2.d9 4.ab.0 1
+賛成。共有フォルダに書き方を貼っとくね。	2.3eo 1 2.36w 4.36x 1.3 3.34b 1.1t 2.1n2 2.239 1.z 1
+インバーターの熱、盤の中に入れて平気？	6.37e 1.n 1.yb 1 1.fx 1.n 1.bo 1.3 3.e0.5 2.xn 1
+発熱量を計算して、換気ファンかクーラーを付けます。	2.24j 1.1u9 1.1t 2.2ef 2.2k.5 1 2.3ep 3.27i 1.7 4.3eq 1.1t 4.27e.0 1
+冬なので暖かくていいです。	1.un 1.1b 2.3g 8.1g.u 1
+扉を開けたままにします。	1.280 1.1t 3.1hx.2 2.12a 1.3 3.2k.0 1
+だね。温度が十度上がると寿命が半分だもん。	1.1b 1.z 1 2.23n 1.b 1.4b 1.4d 3.1w0 1.2e 2.2ad 1.b 2.by 1.1b 2.jf 1
+IGBTのスナバ回路って、何のため？授業でやった？	4 1.n 3.3er 2.22j 2.3n 1 1.aa 1.n 2.d6 1 2.yh 1.l 3.9n.2 1
+切る瞬間の電圧の跳ね上がりを抑えるためです。	2.e3 2.3es 1.n 2.23l 1.n 5.3et 1.1t 3.3eu 2.d6 2.d 1
+電気代を上げるためです。	2.uj 1.nz 1.1t 3.2z 2.d6 2.d 1
+音を大きくするためです。	1.qw 1.1t 3.9l 2.2k 2.d6 2.d 1
+そっか。メーカーの資料がやっと読めそう。	3.us 1 4.3ev 1.n 2.2ux 1.b 3.1y 2.h6 2.3s 1
+お客さんに出す資料、専門用語が多すぎるかな。	4.wx 1.3 2.i5 2.2ux 1 2.27y 2.27z 1.b 4.9h.1x 1.7 1.1m 1
+「漏電遮断器」に「電気がもれたら切れる装置」と足しましょう。	1 5.2d0 1 1.3 1 2.uj 1.b 4.3ew.2 3.j1 2.2ec 1 1.2e 6.2a7.h 1
+分からない方が悪いです。	5.dh.i 1.93 1.b 4.g9.0 1
+全部英語にします。	2.d9 2.145 1.3 3.2k.0 1
+いいね。絵も一つ入れよう。	2.v 1.z 1 1.io 1.r 2.zg 4.e0.3 1
+締め切り、今日の五時なのに終わらない…。	4.3ex 1 2.1d 1.n 1.d3 1.b7 1.1b 2.3p 5.1z.i 1 1
+何か分けられる作業はありますか。表なら私が作ります。	1.aa 1.7 5.1mk.1n 2.20w 1.5 4.6.0 1.7 1 1.2ck 2.1b 1.q 1.b 4.f6.0 1
+大変ですね。お先に失礼します。	2.ei 2.d 1.z 1 8.1mg 1
+五時は明日も来ますよ。	1.d3 1.b7 1.5 2.5x 1.r 3.9k.0 1.9 1
+神…！材料表、お願い！	1.2lh 1 1 2.399 1.2ck 1 3.a6 1
+会議で意見を言うの、緊張しない？	2.1le 1.l 2.2na 1.1t 2.3o 1.n 1 2.ms 3.2k.i 1
+します。だから、前の日に言いたいことを三つ書いておきます。	3.2k.0 1 3.il 1 1.4s 1.n 1.fp 1.3 4.3o.15 2.9a 1.1t 2.7f 7.9r.18 1
+しません。何も言わないので。	4.2k.11 1 1.aa 1.r 4.3o.i 2.3g 1
+緊張は食べれば治ります。	2.ms 1.5 4.4l.4 4.3af.0 1
+それ、真似しよう。	2.aw 1 2.3ey 3.2k.3 1
+再生可能エネルギーの案件、増えてきたね。	2.3ez 2.1ly 5.3f0 1.n 2.3f1 1 5.2bs.w 1.z 1
+系統連系の申請に時間がかかるので、早く始めたいです。	4.3f2 1.n 2.1l7 1.3 2.14 1.b 3.142 2.3g 1 2.jn 6.lt.f 1
+風が吹けば、すぐ終わります。	1.1r6 1.b 3.3f3.4 1 2.am 5.1z.0 1
+太陽に申請します。	2.q2 1.3 2.1l7 3.2k.0 1
+電力会社の様式、もらっておくね。	2.265 2.kh 1.n 2.3f4 1 6.u.1m 1.z 1
+さっきの言い方、きつかったかな。黒木さんに。	3.em 1.n 3.st 1 5.2o8.2 1.7 1.1m 1 2.1hb 2.6z 1.3 1
+急いでいたのは伝わっていると思います。一言話せば大丈夫ですよ。	5.3f.a 1.n 1.5 6.2e8.6 1.2e 4.2f.0 1 2.f3 3.ub.4 3.71 2.d 1.9 1
+はい、ひどかったです。	2.3e 1 7.1qq.27 1
+黒木さんも悪いです。	2.1hb 2.6z 1.r 4.g9.0 1
+そうだね。お茶持って行ってくる。	2.3s 1.1b 1.z 1 2.114 8.b0.5 1
+在宅の日、連絡はどうすればいい？	2.3f5 1.n 1.fp 1 2.tf 1.5 2.b5 5.2k.4 1
+始めと終わりにチャットで報告して、図面は共有に置いてください。	2.3f6 1.2e 3.1z 1.3 4.1h8 1.l 2.1z9 2.2k.5 1 2.22w 1.5 2.36w 1.3 7.pe.d 1
+手紙を書いてください。	2.pk 1.1t 7.9r.d 1
+在宅なので、連絡しないでください。	2.3f5 1.1b 2.3g 1 2.tf 8.2k.1g 1
+分かった。急ぎは電話するね。	4.dh.2 1 2.32k 1.5 2.4v 2.2k 1.z 1
+産休に入るから、来月から引き継ぎをお願いしたいの。	2.3f7 1.3 2.3y 2.1c 1 2.89 2.1c 4.29l 1.1t 3.a6 3.2k.15 1.n 1
+おめでとうございます。図面の一覧を一緒に作りましょう。	10.12i 1 2.22w 1.n 2.3f8 1.1t 2.65 1.3 6.f6.h 1
+え、仕事が増えるんですか。	1.3z 1 2.bw 1.b 3.2bs 1.1v 2.d 1.7 1
+いつ帰りますか。早くしてください。	2.6r 4.d4.0 1.7 1 2.jn 6.2k.d 1
+ありがとう。安心して休める。	5.21 1 2.yu 2.2k.5 3.fq 1
+工具の校正、期限が今月までだよ。	2.28s 1.n 2.3f9 1 2.1zn 1.b 2.lk 2.6d 1.1b 1.9 1
+絶縁抵抗計とクランプですね。今日、送る準備をします。	2.2b4 2.2b5 1.2qw 1.2e 4.3c7 2.d 1.z 1 2.1d 1 2.10j 2.a9 1.1t 3.2k.0 1
+期限は数字です。気にしません。	2.1zn 1.5 2.1z6 2.d 1 1.c2 1.3 4.2k.11 1
+工具を学校に行かせます。	2.28s 1.1t 2.7a 1.3 5.59.3z 1
+代わりのを借りておくね。	3.1cf 1.n 1.1t 5.1cu.1m 1.z 1
+来週の講習、フルハーネスだって。もう受けた？	2.28 1.n 2.2xm 1 6.3fa 3.co 1 2.4n 3.1xj.2 1
+まだです。高さ六メートルを超えると必要なんですよね。	2.aq 2.d 1 1.uo 1.wm 1.4c 4.lu 1.1t 3.371 1.2e 2.hn 1.1b 1.1v 2.d 1.9 1.z 1
+はい、ハンバーガーは毎日食べます。	2.3e 1 6.173 1.5 2.25 4.4l.0 1
+高い所は好きなので、要りません。	2.uo 1.nf 1.5 2.c 1.1b 2.3g 1 5.1u3.11 1
+うん。申し込み、一緒に出しておくよ。	2.gd 1 4.2yt 1 2.65 1.3 5.i5.1m 1.9 1
+取引先との電話、メモを代わりに読んでくれる？字が汚くて。	2.2lz 1.6k 1.2e 1.n 2.4v 1 2.29m 1.1t 3.1cf 1.3 6.je.x 1 1.nk 1.b 3.139.5 1
+「折り返しは四時以降」だと思います。	1 4.2vu 1.5 2.xu 2.3fb 1 1.1b 1.2e 4.2f.0 1
+「折り紙は四時以降」だと思います。	1 3.17d 1.5 2.xu 2.3fb 1 1.1b 1.2e 4.2f.0 1
+読めないので、捨てました。	4.h6.i 2.3g 1 5.ac.1 1
+それだ！ありがとう。	2.aw 1.1b 1 5.21 1
+朝のラジオ体操、ちゃんとやると違うね。	1.mz 1.n 3.2jg 2.2jh 1 4.e7 2.9n 1.2e 2.uc 1.z 1
+肩が軽くなります。腰を痛める人も減ったそうです。	1.1fe 1.b 2.cy 4.1h.0 1 1.h8 1.1t 3.3fc 1.11 1.r 3.x0.2 2.3s 2.d 1
+ラジオが重くなります。	3.2jg 1.b 2.gc 4.1h.0 1
+眠いので、立って寝ています。	2.ou 2.3g 1 3.cw.5 5.a.g 1
+だよね。明日は前に出て、お手本やってよ。	1.1b 1.9 1.z 1 2.5x 1.5 1.4s 1.3 2.dx.5 1 3.3fd 3.9n.5 1.9 1
+おはようございます。今日も早いですね。	9.17 1 2.1d 1.r 4.jn.0 1.z 1
+おはようございます。電車が空いているので。	9.17 1 2.1k 1.b 5.1is.6 2.3g 1
+おはようございました。	4.12 6.1dk.1 1
+早い！遅れました。	2.jn 1 5.160.1 1
+いい習慣ですね。	2.v 2.3fe 2.d 1.z 1
+この資料、二部コピーしてくれる？	2.1 2.2ux 1 1.86 1.1z0 3.2uq 5.2k.x 1
+はい、両面でよろしいですか。	2.3e 1 2.2ur 1.l 6.96.0 1.7 1
+はい、半部にします。	2.3e 1 1.2xb 1.1z0 1.3 3.2k.0 1
+自分でどうぞ。	2.w3 1.l 3.6w 1
+うん、ホチキスもお願い。	2.gd 1 4.2ut 1.r 3.a6 1
+会議室、十時から使ってます？	2.1le 1.1ty 1 1.4b 1.b7 2.1c 5.r9.u 1
+表では空いています。予約を入れましょうか。	1.2ck 1.l 1.5 6.1is.g 1 2.rd 1.1t 6.e0.h 1.7 1
+表では寝ています。	1.2ck 1.l 1.5 5.a.g 1
+十時は夜です。	1.4b 1.b7 1.5 1.8b 2.d 1
+お願いします。一時間で。	6.6p 1 3.ue 1.l 1
+お疲れさまでした。	5.tk 2.d 1.a0 1
+ご苦労さん。早く帰れ。	5.3ff 1 2.jn 2.d4 1
+また明日。	2.75 2.5x 1
+電話、取ってもらっていい？今、手が離せなくて。	2.4v 1 9.e2.35 1 1.7q 1 1.de 1.b 5.2k6.s 1
+もしもし、誰？	4.ef 1 1.i7 1
+はい、手を切りましょうか。	2.3e 1 1.de 1.1t 6.e3.h 1.7 1
+ありがとう、助かった。	5.21 1 4.e.2 1
+課長、今日機嫌よくない？	2.m6 1 2.1d 2.1ac 4.1o.i 1
+昨日、応援しているチームが負けたそうです。	2.k1 1 2.ic 4.2k.6 3.3fg 1.b 3.2t.2 2.3s 2.d 1
+昨日、応援しているチームを食べたそうです。	2.k1 1 2.ic 4.2k.6 3.3fg 1.1t 3.4l.2 2.3s 2.d 1
+直接聞いてきます。大声で。	2.1cv 6.57.u 1 2.27l 1.l 1
+報告は午後にしよう。	2.1z9 1.5 2.f4 1.3 3.2k.3 1
+有給、取りたいんだけど言いにくくて。	2.2tx 1 4.e2.15 1.1v 1.1b 2.bb 6.3o.5 1
+早めに言えば、みんなも調整できますよ。	2.5j 1.3 3.3o.4 1 3.vh 1.r 2.3fh 4.81.0 1.9 1
+黙って休めばいいですよ。	3.16g.5 7.gq.p 1.9 1
+給料は言いやすいですよ。	2.1rp 1.5 7.3o.1q 1.9 1
+そうだね、明日相談する。	2.3s 1.1b 1.z 1 2.5x 2.1l9 2.2k 1
+このメール、「了解しました」でいいかな。	2.1 3.bx 1 1 2.jk 4.2k.1 1 1.1b 2.v 1.7 1.1m 1
+お客様には「承知しました」の方がいいですよ。	3.zz 1.3 1.5 1 2.1b1 4.2k.1 1 1.n 1.93 1.b 4.v.0 1.9 1
+お客様には「オッケー」の方がいいですよ。	3.zz 1.3 1.5 1 4.w5 1 1.n 1.93 1.b 4.v.0 1.9 1
+返事はしなくていいです。	2.i9 1.5 8.2k.26 1
+だよね。直しとく。	1.1b 1.9 1.z 1 2.v9 2.239 1
+ランチ、どこ行く？	3.3fi 1 2.k 2.59 1
+新しくできた定食屋はどうですか。	3.6x 3.81.2 2.3fj 1.5g 1.5 2.b5 2.d 1.7 1
+昨日できる定食屋はどうですか。	2.k1 3.81 2.3fj 1.5g 1.5 2.b5 2.d 1.7 1
+会議室で寝ます。	2.1le 1.1ty 1.l 3.a.0 1
+いいね、日替わりが安いらしい。	2.v 1.z 1 4.3fk 1.b 5.km 1
+名刺、切らしちゃって。どうしよう。	2.1pf 1 7.3fl.20 1 2.b5 3.2k.3 1
+「切らしておりまして」とお詫びすればいいですよ。	1 9.3fl.u 1 1.2e 3.1zd 7.2k.p 1.9 1
+紙を切って、名前を書きましょう。	1.10f 1.1t 3.e3.5 1 2.63 1.1t 6.9r.h 1
+名刺を返してもらいましょう。	2.1pf 1.1t 10.11m.33 1
+後でメールしよう。	2.1tt 3.bx 3.2k.3 1
+プリンター、また紙詰まりだよ…。	5.3fm 1 2.75 4.3fn 1.1b 1.9 1 1
+後ろのふたを開けて、ゆっくり引くと取れます。	2.dj 1.n 2.3fo 1.1t 3.1hx.5 1 4.ff 2.c1 1.2e 4.rk.0 1
+力いっぱい蹴ると取れます。	5.2vi 2.32b 1.2e 4.rk.0 1
+神がつまらないんですね。	1.2lh 1.b 5.2lu 1.1v 2.d 1.z 1
+おお、取れた。詳しいね。	2.hb 1 3.rk.2 1 3.146 1.z 1
+来週の出張、大阪だって。いいなあ。	2.28 1.n 2.3fp 1 2.8z 3.co 1 2.v 2.24 1
+日帰りなので、忙しいですけどね。	3.3fq 1.1b 2.3g 1 5.u8.0 2.bb 1.z 1
+日帰りなので、三日泊まります。	3.3fq 1.1b 2.3g 1 2.ev 5.1tb.0 1
+大阪が来ます。	2.8z 1.b 3.9k.0 1
+お土産は豚まんでよろしく！	3.2j0 1.5 3.3fr 1.l 4.1kj 1
+ここ、判子じゃなくて電子でいいんだよ。	2.cg 1 2.3fs 2.9j 2.au 1.su 2.1vf 1.1b 2.v 1.1v 1.1b 1.9 1
+そうなんですか。やり方を教えてください。	2.3s 1.1b 1.1v 2.d 1.7 1 3.3ft 1.1t 7.7n.d 1
+じゃあ、画面に判子を押します。	3.3t 1 2.wo 1.3 2.3fs 1.1t 4.hr.0 1
+電車でいいんですね。	2.1k 1.1b 2.v 1.1v 2.d 1.z 1
+このボタンを押すだけ。	2.1 3.24y 1.1t 2.hr 2.3c 1
+残業、今日もか…。	2.253 1 2.1d 1.r 1.7 1 1
+手伝えることがあれば、言ってください。	4.3cz 2.9a 1.b 3.6.4 1 7.3o.d 1
+頑張って。私は帰ります、あはは。	4.88.5 1 1.q 1.5 4.d4.0 1 1.2w 2.fw 1
+残業は残りました。	2.253 1.5 5.141.1 1
+ありがとう。この確認だけお願い。	5.21 1 2.1 2.1lg 2.3c 3.a6 1
+新人さん？分からないこと、何でも聞いて。	2.1w7 2.6z 1 5.dh.i 2.9a 1 1.aa 2.3v 3.57.5 1
+ありがとうございます。さっそくですが、ロッカーはどこですか。	10.f 1 4.2mt 2.d 1.b 1 4.3fu 1.5 2.k 2.d 1.7 1
+何でも知っています。	1.aa 2.3v 6.2c.g 1
+神人ではありません。人間です。	2.3fv 1.l 1.5 5.6.11 1 2.1h1 2.d 1
+廊下の突き当たりだよ。	2.301 1.n 6.3fw.2 1.9 1
+エアコン、寒くないですか。	4.ul 1 6.1e.y 1.7 1
+少し上げてもいいですか。二十六度ぐらいに。	2.7w 3.2z.5 1.r 4.v.0 1.7 1 1.86 1.4b 1.4c 1.4d 3.y1 1.3 1
+少し上げてもいいですか。エアコンを屋根に。	2.7w 3.2z.5 1.r 4.v.0 1.7 1 4.ul 1.1t 2.2c5 1.3 1
+寒いのはギャグですか。	2.1e 1.n 1.5 3.3fx 2.d 1.7 1
+どうぞどうぞ。私も寒かった。	3.6w 3.6w 1 1.q 1.r 4.1e.2 1
+会議、リモートに変わったって。	2.1le 1 4.3fy 1.3 4.hh.2 2.3n 1
+リンクを送ってもらえますか。	2.vj 1.1od 1.1t 8.10j.8 1.7 1
+リンゴを送ってもらえますか。	2.vj 1.2nm 1.1t 8.10j.8 1.7 1
+テレビのリモコンですね。	3.1qy 1.n 4.29e 2.d 1.z 1
+今チャットに貼りました。	1.7q 4.1h8 1.3 5.1n2.1 1
+マイク、ミュートになってますよ。	3.2ry 1 4.3fz 1.3 5.1h.u 1.9 1
+あ、失礼しました。聞こえますか。	1.2w 1 2.bm 4.2k.1 1 5.12d.0 1.7 1
+あ、失礼しました。帰ります。	1.2w 1 2.bm 4.2k.1 1 4.d4.0 1
+マイクさんは外国の人です。	3.2ry 2.6z 1.5 2.j5 1.n 1.11 2.d 1
+はい、大丈夫です。続けてください。	2.3e 1 3.71 2.d 1 7.x8.d 1
+締め切り、明日の朝でしたっけ。	4.3ex 1 2.5x 1.n 1.mz 2.d 1.a0 2.jj 1
+いいえ、今日の五時です。急ぎましょう。	3.u4 1 2.1d 1.n 1.d3 1.b7 2.d 1 6.3f.h 1
+いいえ、昨日の五時です。ゆっくりしましょう。	3.u4 1 2.k1 1.n 1.d3 1.b7 2.d 1 4.ff 5.2k.h 1
+窓を閉め切りました。	1.zt 1.1t 7.3g0.1 1
+えっ！手伝ってください！	2.dv 1 8.30.d 1
+差し入れのドーナツ、一人一個どうぞ。	4.3g1 1.n 4.3g2 1 2.js 2.11q 3.6w 1
+ありがとうございます。いただきます。	10.f 1 6.34 1
+ありがとうございます。十個もらいます。	10.f 1 2.1yf 5.u.0 1
+差し入れって、刺すんですか。	4.3g1 2.3n 1 2.18x 1.1v 2.d 1.7 1
+抹茶味が人気ですよ。	2.19z 1.ni 1.b 2.yz 2.d 1.9 1
+資材置き場の鍵、どこに戻せばいいですか。	2.2ap 3.268 1.n 1.mq 1 2.k 1.3 7.2db.p 1.7 1
+事務所の鍵箱に戻して、ノートに時間を書いてください。	3.3ei 1.n 1.mq 1.23c 1.3 3.2db.5 1 3.3g3 1.3 2.14 1.1t 7.9r.d 1
+ポケットに入れておいてください。	4.55 1.3 10.e0.1r 1
+鍵は開きません。	1.mq 1.5 5.gy.11 1
+了解です。ありがとうございます。	2.jk 2.d 1 10.f 1
+二種の試験、技能は何が出た？	1.86 1.26n 1.n 2.1pk 1 2.26s 1.5 1.aa 1.b 2.dx.2 1
+三路スイッチでした。四十分ぎりぎりでしたよ。	6.3g4 2.d 1.a0 1 3.26v 4.3g5 2.d 1.a0 1.9 1
+三人のスイッチでした。	2.t2 1.n 4.2b1 2.d 1.a0 1
+忘れました。落ちたので。	5.6g.1 1 3.zb.2 2.3g 1
+欠陥は一つでもだめなんだよね。練習しよう。	2.28x 1.5 2.zg 2.3v 2.dq 1.1b 1.1v 1.1b 1.9 1.z 1 2.dc 3.2k.3 1
+この台車、借りてもいいですか。	2.1 2.3e6 1 3.1cu.5 1.r 4.v.0 1.7 1
+どうぞ。三時に使うので、それまでにお願いします。	3.6w 1 1.4a 1.b7 1.3 2.r9 2.3g 1 2.aw 2.6d 1.3 6.6p 1
+どうぞ。永遠に。	3.6w 1 2.3g6 1.3 1
+台車は私の車です。	2.3e6 1.5 1.q 1.n 1.2fb 2.d 1
+二時半に戻します。	1.86 2.ao 1.3 4.2db.0 1
+ドアの前に箱を置かないでって、張り紙があったよ。	2.1rk 1.n 1.4s 1.3 1.23c 1.1t 5.pe.s 2.3n 1 3.vi 1.b 3.6.2 1.9 1
+非常口ですね。すぐ動かします。	3.3g7 2.d 1.z 1 2.am 5.25s.0 1
+張り紙を外します。	3.vi 1.1t 4.2av.0 1
+箱は動きません。	1.23c 1.5 5.8f.11 1
+手伝うよ。せーの！	3.30 1.9 1 1.2k 1 1.n 1
+新しい作業服、サイズどうする？	3.6x 2.20w 1.j 1 3.ly 2.b5 2.2k 1
+腕を上げるので、少し大きいLにします。	1.1vs 1.1t 3.2z 2.3g 1 2.7w 3.9l 1 1.3 3.2k.0 1
+服は着ません。	1.j 1.5 4.kg.11 1
+小さいのを二枚重ねます。	3.5v 1.n 1.1t 1.86 1.1wg 4.3g8.0 1
+分かった。静電気防止のやつね。	4.dh.2 1 3.2xg 2.28u 1.n 2.ke 1.z 1
+経費の精算、領収書をなくしちゃった。	2.2hx 1.n 2.3g9 1 2.2rl 1.mo 1.1t 2.au 5.2k.7 1
+店でもう一度出してもらえるか、聞いてみたらどうですか。	1.5e 1.l 4.qz 7.i5.35 1.7 1 6.57.29 2.b5 2.d 1.7 1
+自分で書けばいいですよ。	2.w3 1.l 7.9r.p 1.9 1
+お金を印刷しましょう。	2.m2 1.1t 2.2mu 5.2k.h 1
+なるほど、電話してみる。	4.sq 1 2.4v 4.2k.j 1
+歓迎会、来週の金曜だけど来られる？	2.ie 1.n8 1 2.28 1.n 2.1b9 1.1b 2.bb 4.9k.1n 1
+はい、行きます。お酒は少しだけで。	2.3e 1 4.59.0 1 1.w 1.1w2 1.5 2.7w 2.3c 1.l 1
+はい、来られます。来ません。	2.3e 1 5.9k.r 1 4.9k.11 1
+誰を歓迎しますか。私は嫌です。	1.i7 1.1t 2.ie 3.2k.0 1.7 1 1.q 1.5 1.3d1 2.d 1
+よかった。%tくんの歓迎会でもあるからね。	4.1o.2 1 2.tj 2.sg 1.n 2.ie 1.n8 1.l 1.r 2.6 2.1c 1.z 1
+会社の車、ぶつけちゃった…。少しだけ。	2.kh 1.n 1.2fb 1 7.3ga.7 1 1 2.7w 2.3c 1
+けがはないですか。まず写真を撮って、総務に連絡しましょう。	2.3gb 1.5 2.au 2.d 1.7 1 2.mt 2.5s 1.1t 3.5t.5 1 2.3gc 1.3 2.tf 5.2k.h 1
+黙って洗えば、分かりません。	3.16g.5 3.1jv.4 1 6.dh.11 1
+車が弱いですね。	1.2fb 1.b 4.13j.0 1.z 1
+そうだね。警察にも電話する。	2.3s 1.1b 1.z 1 2.109 1.3 1.r 2.4v 2.2k 1
+健康診断、明日だって。今夜は九時から食べちゃだめ。	2.md 2.3gd 1 2.5x 3.co 1 2.11z 1.5 2.at 2.1c 4.4l 2.dq 1
+じゃあ、早めに夕飯を食べます。水はいいんですか。	3.3t 1 2.5j 1.3 2.3ge 1.1t 4.4l.0 1 1.4g 1.5 2.v 1.1v 2.d 1.7 1
+じゃあ、八時から朝まで食べます。	3.3t 1 1.an 1.b7 2.1c 1.mz 2.6d 4.4l.0 1
+診断は会社がします。私は寝ます。	2.3gd 1.5 2.kh 1.b 3.2k.0 1 1.q 1.5 3.a.0 1
+水は少しなら大丈夫だって。	1.4g 1.5 2.7w 2.1b 3.71 3.co 1
+パソコンが急に固まった！保存してないよ…。	4.1be 1.b 1.1vc 1.3 4.1el.2 1 2.3bq 4.2k.t 1.9 1 1
+自動保存のファイルが残っているかもしれません。見てみましょう。	2.2pg 2.3bq 1.n 4.3em 1.b 5.141.6 7.vk 1 7.s.1d 1
+たたけば直ります。	4.2os.4 4.23z.0 1
+固まったなら、溶かしましょう。	6.1el.2 1 7.3gf.h 1
+あった！十分前のだ。命の恩人！	3.6.2 1 2.167 1.4s 1.n 1.1b 1 1.1k6 1.n 2.1k7 1
+A社の山下様、もういらっしゃいました？	1 1.3cv 1.n 2.3gg 1.12r 1 2.4n 6.ze 3.dz.2 1
+はい、応接室でお待ちです。お茶をお出ししました。	2.3e 1 2.2m0 1.1ty 1.l 3.cv 2.d 1 2.114 1.1t 1.w 2.1yk 4.2k.1 1
+はい、来た。座ってる。	2.3e 1 2.9k.2 1 4.tw.6 1
+山下は下です。	2.3gg 1.5 1.qt 2.d 1
+ありがとう。すぐ行きます。	5.21 1 2.am 4.59.0 1
+この計算、単位が合ってないよ。キロかメガか。	2.1 2.2ef 1 2.1a5 1.b 5.lz.t 1.9 1 2.87 1.7 2.2ba 1.7 1
+あ、キロです。三桁ずれていました。	1.2w 1 2.87 2.d 1 1.4a 1.1ll 7.2d8.17 1
+どちらでも大きいです。	3.97 2.3v 5.9l.0 1
+単位は卒業しました。	2.1a5 1.5 2.ur 4.2k.1 1
+怖い怖い。検算は大事だね。	2.yr 2.yr 1 2.3gh 1.5 2.cn 1.1b 1.z 1
+来年度の計画、若手の意見も聞きたいんだって。	3.3gi 1.n 2.2aa 1 2.3gj 1.n 2.2na 1.r 4.57.15 1.1v 3.co 1
+現場で使えるタブレットを増やしてほしいです。	2.1go 1.l 3.199 5.35k 1.1t 9.ra.u 1
+若くないので、言いません。	4.6h.i 2.3g 1 5.3o.11 1
+会社を休みにしてほしいです。	2.kh 1.1t 2.oo 1.3 7.2k.u 1
+いいね。一枚にまとめて出そう。	2.v 1.z 1 2.h2 1.3 4.2cu.5 3.i5.3 1
+電話の相手の名前、聞き取れなかった…。	2.4v 1.n 2.15l 1.n 2.63 1 8.1t6.v 1 1
+「恐れ入りますが、もう一度お名前を」と言えばいいですよ。	1 6.1a2.0 1.b 1 4.qz 3.1n5 1.1t 1 1.2e 7.3o.p 1.9 1
+「誰？」と聞けばいいですよ。	1 1.i7 1 1 1.2e 7.57.p 1.9 1
+「声が小さい！」と言えばいいですよ。	1 1.i4 1.b 3.5v 1 1 1.2e 7.3o.p 1.9 1
+次はそう言う。番号は控えたから、かけ直すよ。	1.1q 1.5 2.3s 2.3o 1 2.4w 1.5 3.325.2 2.1c 1 2.1qe 2.v9 1.9 1
+台風が来るって。現場の足場、大丈夫かな。	2.1qw 1.b 2.9k 2.3n 1 2.1go 1.n 2.3gk 1 3.71 1.7 1.1m 1
+シートを畳んで、飛びそうな物を中に入れましょう。	3.ku 1.1t 3.3gl.5 1 2.pa 2.3s 1.1b 1.hl 1.1t 1.bo 1.3 6.e0.h 1
+足場に登って、見ています。	2.3gk 1.3 3.1ds.5 1 5.s.g 1
+台風に来ないように言います。	2.1qw 1.3 3.9k.i 2.h0 1.3 4.3o.0 1
+午後、全員で回ろう。	2.f4 1 2.218 1.l 3.r5.3 1
 このキャベツ、重い方がいいって本当？	2.1 4.123 1 2.gc 1.93 1.b 2.v 2.3n 2.5r 1
-はい、葉がぎっしり詰まっているそうです。	2.3e 1 1.37a 1.b 4.37t 6.37u.6 2.3s 2.d 1
-はい、軽い方が詰まっています。	2.3e 1 2.cy 1.93 1.b 7.37u.g 1
-はい、歯がぎっしり詰まっています。	2.3e 1 1.1ok 1.b 4.37t 7.37u.g 1
+はい、葉がぎっしり詰まっているそうです。	2.3e 1 1.3ba 1.b 4.3gm 6.3gn.6 2.3s 2.d 1
+はい、軽い方が詰まっています。	2.3e 1 2.cy 1.93 1.b 7.3gn.g 1
+はい、歯がぎっしり詰まっています。	2.3e 1 1.1ok 1.b 4.3gm 7.3gn.g 1
 じゃあ、これにしよう。	3.3t 1 2.gk 1.3 3.2k.3 1
-半額シール、いつ貼るんだろうね。	2.ks 3.37d 1 2.6r 2.1n2 1.1v 2.1b 1.bk 1.z 1
+半額シール、いつ貼るんだろうね。	2.ks 3.368 1 2.6r 2.1n2 1.1v 2.1b 1.bk 1.z 1
 いつも七時ごろだと聞きました。	3.83 2.nd 2.18f 1.1b 1.2e 5.57.1 1
 いつも七人ごろだと聞きました。	3.83 1.1vy 1.11 2.18f 1.1b 1.2e 5.57.1 1
-シールは売っていません。	3.37d 1.5 7.oz.n 1
+シールは売っていません。	3.368 1.5 7.oz.n 1
 あと十分か。待とうかな。	2.85 2.167 1.7 1 3.1u.3 1.7 1.1m 1
-味噌って、こんなに種類があるの？	2.m5 2.3n 1 4.2mh 2.37v 1.b 2.6 1.n 1
-白い方が甘くて、赤い方が塩辛いですよ。	2.61 1.93 1.b 3.ko.5 1 2.53 1.93 1.b 5.37w.0 1.9 1
+味噌って、こんなに種類があるの？	2.m5 2.3n 1 4.2mh 2.3go 1.b 2.6 1.n 1
+白い方が甘くて、赤い方が塩辛いですよ。	2.61 1.93 1.b 3.ko.5 1 2.53 1.93 1.b 5.3gp.0 1.9 1
 白い方が辛くて、赤い方が冷たいです。	2.61 1.93 1.b 3.ys.5 1 2.53 1.93 1.b 5.13p.0 1
-種類は一つだけです。	2.37v 1.5 2.zg 2.3c 2.d 1
+種類は一つだけです。	2.3go 1.5 2.zg 2.3c 2.d 1
 迷うなあ。白にしてみる。	2.7d 2.24 1 1.1k0 1.3 4.2k.j 1
 袋、要ります？私、二つ持ってるから。	1.1ci 1 4.1u3.0 1 1.q 1 2.go 4.b0.6 2.1c 1
-助かります。次にお返しします。	5.e.0 1 2.mv 3.35q 3.2k.0 1
+助かります。次にお返しします。	5.e.0 1 2.mv 3.39r 3.2k.0 1
 助けてください！	7.1e5.d 1
 袋は嫌いです。	1.1ci 1.5 2.s9 2.d 1
 いいのよ、あげる。	2.v 1.n 1.9 1 3.ka 1
 レジ、どこも並んでるわね。	2.17f 1 2.k 1.r 2.5i 2.249 1.4f 1.z 1
-セルフの方が空いていますよ。	3.37x 1.n 1.93 1.b 6.1is.g 1.9 1
-セルフの方が開いています。お腹も。	3.37x 1.n 1.93 1.b 6.gy.g 1 2.tc 1.r 1
+セルフの方が空いていますよ。	3.3gq 1.n 1.93 1.b 6.1is.g 1.9 1
+セルフの方が開いています。お腹も。	3.3gq 1.n 1.93 1.b 6.gy.g 1 2.tc 1.r 1
 並ばないで先に行きましょう。	5.5i.s 1.6k 1.3 6.59.h 1
 機械は苦手だけど、やってみるわ。	2.115 1.5 2.vg 1.1b 2.bb 1 5.9n.j 1.4f 1
 届かないわ…。	4.nt.i 1.4f 1 1
@@ -11293,32 +12405,32 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 塩を降って焼くと楽しいですよ。	1.gm 1.1t 3.23y.5 2.10n 1.2e 5.in.0 1.9 1
 そのまま飲みます。	4.1dl 4.3w.0 1
 簡単そう。今夜やってみる。	2.kd 2.3s 1 2.11z 5.9n.j 1
-試食、いかがですかー！	2.37y 1 3.138 2.d 1.7 1 1
+試食、いかがですかー！	2.3gr 1 3.138 2.d 1.7 1 1
 一ついただきます。…おいしいですね。	2.zg 6.34 1 1 6.5d.0 1.z 1
 全部いただきます。	2.d9 6.34 1
-試食して差し上げます。	2.37y 2.2k.5 6.13h.0 1
+試食して差し上げます。	2.3gr 2.2k.5 6.13h.0 1
 今日だけ二割引なんです！	2.1d 2.3c 1.86 2.1cy 1.1b 1.1v 2.d 1
-卵、一人一パックまでですって。	1.ob 1 2.js 1.b9 3.37z 2.6d 2.d 2.3n 1
-二人で来ればよかったですね。	2.o7 1.l 9.9k.44 1.z 1
-一人で来ればよかったですね。	2.js 1.l 9.9k.44 1.z 1
+卵、一人一パックまでですって。	1.ob 1 2.js 1.b9 3.3gs 2.6d 2.d 2.3n 1
+二人で来ればよかったですね。	2.o7 1.l 9.9k.49 1.z 1
+一人で来ればよかったですね。	2.js 1.l 9.9k.49 1.z 1
 卵が一人で来ました。	1.ob 1.b 2.js 1.l 4.9k.1 1
 本当ね。主人を呼ぼうかしら。	2.5r 1.z 1 2.ax 1.1t 3.66.3 3.t 1
 賞味期限、明日だけど大丈夫かな。	2.1zm 2.1zn 1 2.5x 1.1b 2.bb 3.71 1.7 1.1m 1
 今夜食べるなら問題ないですよ。	2.11z 5.4l.2 2.1rf 2.au 2.d 1.9 1
 来週食べるなら問題ないですよ。	2.28 5.4l.2 2.1rf 2.au 2.d 1.9 1
 昨日食べるつもりです。	2.k1 3.4l 3.1iv 2.d 1
-そうね、安いし。	3.36h 1 2.km 1.1re 1
+そうね、安いし。	3.3ai 1 2.km 1.1re 1
 お米、高くなったねえ。	1.w 1.1d6 1 2.uo 3.1h.2 2.16 1
 前は半分ぐらいの値段でしたよね。	1.4s 1.5 2.by 3.y1 1.n 2.l1 2.d 1.a0 1.9 1.z 1
 前は倍ぐらいの値段でしたよね。	1.4s 1.5 1.1di 3.y1 1.n 2.l1 2.d 1.a0 1.9 1.z 1
 お米は背が高いです。	1.w 1.1d6 1.5 1.2mw 1.b 4.uo.0 1
 パンの日を増やそうかな。	2.fm 1.n 1.fp 1.1t 4.ra.3 1.7 1.1m 1
-ベトナムの調味料、あそこにあるよ。	4.2b 1.n 2.380 1.1l2 1 3.kq 1.3 2.6 1.9 1
+ベトナムの調味料、あそこにあるよ。	4.2b 1.n 2.3gt 1.1l2 1 3.kq 1.3 2.6 1.9 1
 本当ですか！ずっと探していました。	2.5r 2.d 1.7 1 3.ql 7.4t.17 1
 本当ですか！ずっと無くしていました。	2.5r 2.d 1.7 1 3.ql 8.2ys.17 1
-調味料は国へ帰りました。	2.380 1.1l2 1.5 1.2a 1.78 5.d4.1 1
+調味料は国へ帰りました。	2.3gt 1.1l2 1.5 1.2a 1.78 5.d4.1 1
 魚の醤油みたいなの、おいしいね。	1.5k 1.n 2.1jp 3.51 1.1b 1.n 1 4.5d 1.z 1
-カート、戻しておきましょうか。	3.381 1 9.2db.31 1.7 1
+カート、戻しておきましょうか。	3.3gu 1 9.2db.31 1.7 1
 すみません、お願いします。	5.0 1 6.6p 1
 すみません、乗せてください。	5.0 1 7.2qg.d 1
 いいえ、持って帰ります。	3.u4 1 3.b0.5 4.d4.0 1
@@ -11333,35 +12445,35 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 じゃあ、五倍払います。	3.3t 1 1.d3 1.1di 4.k8.0 1
 五年後に来ます。	1.d3 1.j7 1.cs 1.3 3.9k.0 1
 賢い。火曜日がお得だよ。	2.1e2 1 3.uv 1.b 1.w 1.hm 1.1b 1.9 1
-すいか、叩くと分かるって言うけど。	3.382 1 2.339 1.2e 3.dh 2.3n 2.3o 2.bb 1
-ポンポンと高い音ならいいそうです。	4.383 1.2e 2.uo 1.qw 2.1b 2.yg 2.3s 2.d 1
+すいか、叩くと分かるって言うけど。	3.3gv 1 2.339 1.2e 3.dh 2.3n 2.3o 2.bb 1
+ポンポンと高い音ならいいそうです。	4.3gw 1.2e 2.uo 1.qw 2.1b 2.yg 2.3s 2.d 1
 痛いと言ったらいいそうです。	2.kz 1.2e 4.3o.2 2.v 2.3s 2.d 1
-割れるまで叩いてください。	3.384 2.6d 7.339.d 1
-ポンポン…分からん！	4.383 1 4.dh.i 1
+割れるまで叩いてください。	3.3gx 2.6d 7.339.d 1
+ポンポン…分からん！	4.3gw 1 4.dh.i 1
 今日のお刺身、安いね。何かあったのかな。	2.1d 1.n 1.w 2.15q 1 2.km 1.z 1 1.aa 1.7 3.6.2 1.n 1.7 1.1m 1
-雨でお客さんが少ないからじゃないですか。	1.fo 1.l 4.wx 1.b 3.385 2.1c 2.9j 2.au 2.d 1.7 1
+雨でお客さんが少ないからじゃないですか。	1.fo 1.l 4.wx 1.b 3.3gy 2.1c 2.9j 2.au 2.d 1.7 1
 魚が泣いているからじゃないですか。	1.5k 1.b 5.ht.6 2.1c 2.9j 2.au 2.d 1.7 1
-腐っているからですよ。	5.386.6 2.1c 2.d 1.9 1
+腐っているからですよ。	5.3gz.6 2.1c 2.d 1.9 1
 じゃあ、雨に感謝だ。	3.3t 1 1.fo 1.3 2.1on 1.1b 1
 お弁当、温めてもらった？	1.w 2.48 1 7.hz.24 1
 はい、お箸ももらいました。	2.3e 1 1.w 1.7g 1.r 6.u.1 1
 はい、橋ももらいました。	2.3e 1 1.7i 1.r 6.u.1 1
 はい、冷やしてもらいました。	2.3e 1 10.1ij.2u 1
-ここの唐揚げ、最高だよね。	2.cg 1.n 3.387 1 2.wd 1.1b 1.9 1.z 1
-カップを買ったんだけど、どのボタン？	3.388 1.1t 3.m.2 1.1v 1.1b 2.bb 1 2.os 3.24y 1
+ここの唐揚げ、最高だよね。	2.cg 1.n 3.3h0 1 2.wd 1.1b 1.9 1.z 1
+カップを買ったんだけど、どのボタン？	3.3h1 1.1t 3.m.2 1.1v 1.1b 2.bb 1 2.os 3.24y 1
 レギュラーなら、左のボタンです。	5.2w5 2.1b 1 1.6n 1.n 3.24y 2.d 1
 レギュラーなら、左の人です。	5.2w5 2.1b 1 1.6n 1.n 1.11 2.d 1
 先に飲んでから押します。	1.6k 1.3 3.3w.5 2.1c 4.hr.0 1
-お、出てきた。サンキュー。	1.w 1 4.dx.w 1 5.389 1
+お、出てきた。サンキュー。	1.w 1 4.dx.w 1 5.3h2 1
 おでんの大根、もう売り切れか…。	3.2t4 1.n 2.126 1 2.4n 4.z1 1.7 1 1
 卵はまだ残っていますよ。	1.ob 1.5 2.aq 6.141.g 1.9 1
 大根は泳いでいますよ。	2.126 1.5 6.ux.g 1.9 1
 明日は昨日より売り切れです。	2.5x 1.5 2.k1 2.9g 4.z1 2.d 1
-じゃあ、卵とこんにゃくで。	3.3t 1 1.ob 1.2e 5.38a 1.l 1
-コピー機でチケットも出せるの？	3.2uq 1.24p 1.l 4.38b 1.r 3.38c 1.n 1
+じゃあ、卵とこんにゃくで。	3.3t 1 1.ob 1.2e 5.3h3 1.l 1
+コピー機でチケットも出せるの？	3.2uq 1.24p 1.l 4.3h4 1.r 3.3h5 1.n 1
 この番号を入れると出ますよ。	2.1 2.4w 1.1t 3.e0 1.2e 3.dx.0 1.9 1
 この番号を食べると出ますよ。	2.1 2.4w 1.1t 3.4l 1.2e 3.dx.0 1.9 1
-チケットは家出しました。	4.38b 1.5 2.38d 4.2k.1 1
+チケットは家出しました。	4.3h4 1.5 2.3h6 4.2k.1 1
 へえ、コンビニって何でもできるな。	2.jo 1 4.1bf 2.3n 1.aa 2.3v 3.81 1.1m 1
 荷物の受け取り、ここでもできるんですね。	2.6b 1.n 4.1nq 1 2.cg 2.3v 3.81 1.1v 2.d 1.z 1
 仕事で家にいないので、便利です。	2.bw 1.l 1.d2 1.3 3.y.i 2.3g 1 2.18r 2.d 1
@@ -11373,7 +12485,7 @@ SIMだけのご契約ですね。今お使いのスマホ、拝見してもよ�
 トイレは持って帰れません。	3.4 1.5 3.b0.5 5.1yt.11 1
 一言も言わないで使ってください。	2.f3 1.r 5.3o.s 7.r9.d 1
 そうだね、言ってくる。	2.3s 1.1b 1.z 1 5.3o.5 1
-新しいスイーツ、もう食べた？	3.6x 4.38e 1 2.4n 3.4l.2 1
+新しいスイーツ、もう食べた？	3.6x 4.3h7 1 2.4n 3.4l.2 1
 まだです。どんな味ですか。	2.aq 2.d 1 3.52 1.ni 2.d 1.7 1
 もう食べません。一生。	2.4n 5.4l.11 1 2.1b2 1
 まだ食べました。	2.aq 5.4l.1 1
@@ -11383,22 +12495,22 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 夜六時からは走るみたいです。	1.8b 1.4c 1.b7 2.1c 1.5 2.1n 3.51 2.d 1
 手が要ります。	1.de 1.b 4.1u3.0 1
 あと五分！急げ！	2.85 2.14p 1 2.3f 1
-傘、盗られちゃった。入口に置いといたのに。	1.3x 1 7.38f.23 1 2.2fc 1.3 2.pe 3.239.2 2.3p 1
+傘、盗られちゃった。入口に置いといたのに。	1.3x 1 7.3h8.23 1 2.2fc 1.3 2.pe 3.239.2 2.3p 1
 間違えられたのかもしれませんね。	6.sr.z 1.n 7.vk 1.z 1
-私が盗りました。	1.q 1.b 5.38f.1 1
+私が盗りました。	1.q 1.b 5.3h8.1 1
 傘が自分で帰りました。	1.3x 1.b 2.w3 1.l 5.d4.1 1
 ビニール傘、みんな同じだもんね。	4.1n0 1.3x 1 3.vh 2.76 1.1b 2.jf 1.z 1
 夜勤明け？お疲れさま。	2.w1 2.wp 1 5.tk 1
 ありがとうございます。帰って寝ます。	10.f 1 3.d4.5 3.a.0 1
-ご苦労であった。	3.38g 1.1b 2.6 1.a0 1
-はい、今から寝坊します。	2.3e 1 1.7q 2.1c 2.38h 3.2k.0 1
+ご苦労であった。	3.3h9 1.1b 2.6 1.a0 1
+はい、今から寝坊します。	2.3e 1 1.7q 2.1c 2.3ha 3.2k.0 1
 ゆっくり休んで。	4.ff 3.gq.5 1
 レジ袋、三円だって。	2.17f 1.1ci 1 1.4a 1.19h 3.co 1
 かばんに入るので、大丈夫です。	3.g6 1.3 2.3y 2.3g 1 3.71 2.d 1
 かばんが入るので、大丈夫です。	3.g6 1.b 2.3y 2.3g 1 3.71 2.d 1
 三円なら三つ買います。九人です。	1.4a 1.19h 2.1b 2.7f 4.m.0 1 1.c6 1.11 2.d 1
 偉いね、エコだ。	2.15i 1.z 1 2.w9 1.1b 1
-ここ、イートインあるよ。	2.cg 1 5.38i 2.6 1.9 1
+ここ、イートインあるよ。	2.cg 1 5.3hb 2.6 1.9 1
 食べていくなら、税金が変わりますよね。	7.4l.w 1 2.170 1.b 5.hh.0 1.9 1.z 1
 食べて行くなら、国が変わりますよね。	7.4l.w 1 1.2a 1.b 5.hh.0 1.9 1.z 1
 ここでは食べられません。	2.cg 1.l 1.5 7.4l.1e 1
@@ -11417,72 +12529,72 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 この青いのが九十八円だよ。	2.1 2.nj 1.n 1.b 1.c6 1.4b 1.an 1.19h 1.1b 1.9 1
 この青いのが九百八円だよ。	2.1 2.nj 1.n 1.b 1.c6 1.a1 1.an 1.19h 1.1b 1.9 1
 百円はお金じゃないよ。	2.ln 1.5 2.m2 2.9j 2.au 1.9 1
-やった！二円余る！	4.q0 1.86 1.19h 2.36f 1
-このパン、新商品？どんな味がすると思う？	2.1 2.fm 1 1.gg 2.38j 1 3.52 1.ni 1.b 2.2k 1.2e 2.2f 1
+やった！二円余る！	4.q0 1.86 1.19h 2.3ag 1
+このパン、新商品？どんな味がすると思う？	2.1 2.fm 1 1.gg 2.3hc 1 3.52 1.ni 1.b 2.2k 1.2e 2.2f 1
 中が緑だから、抹茶じゃないですか。	1.bo 1.b 1.s3 1.1b 2.1c 1 2.19z 2.9j 2.au 2.d 1.7 1
-中が緑だから、カエルじゃないですか。	1.bo 1.b 1.s3 1.1b 2.1c 1 3.38k 2.9j 2.au 2.d 1.7 1
+中が緑だから、カエルじゃないですか。	1.bo 1.b 1.s3 1.1b 2.1c 1 3.3hd 2.9j 2.au 2.d 1.7 1
 新しいから、昨日の味です。	3.6x 2.1c 1 2.k1 1.n 1.ni 2.d 1
 半分こしよう。	2.by 4.1ca.3 1
 ドリンクバー、何回でもいいんだよ。	4.1p5 2.1p6 1 2.9v 2.3v 2.v 1.1v 1.1b 1.9 1
 じゃあ、全部の味を試してみます。	3.3t 1 2.d9 1.n 1.ni 1.1t 6.22a.k 1
 じゃあ、機械ごといただきます。	3.3t 1 2.115 2.2e1 6.34 1
 一回だけで十回です。	2.1gm 2.3c 1.l 1.4b 1.a2 2.d 1
-混ぜると意外とおいしいよ。	3.ve 1.2e 3.38l 4.5d 1.9 1
+混ぜると意外とおいしいよ。	3.ve 1.2e 3.3he 4.5d 1.9 1
 注文、このタブレットでするんだね。	2.ns 1 2.1 5.35k 1.l 2.2k 1.1v 1.1b 1.z 1
 写真を押して、数を選ぶだけです。	2.5s 1.1t 3.hr.5 1 1.1zk 1.1t 2.pz 2.3c 2.d 1
 写真を撮って、逃げるだけです。	2.5s 1.1t 3.5t.5 1 3.fv 2.3c 2.d 1
 大きい声で叫ぶだけです。	3.9l 1.i4 1.l 2.we 2.3c 2.d 1
 おばあちゃんにもできたわ。	1.w 2.1or 3.rt 1.3 1.r 3.81.2 1.4f 1
-お子様ランチって、大人も頼めるのかな。	3.38m 3.38n 2.3n 1 2.14t 1.r 3.38o 1.n 1.7 1.1m 1
+お子様ランチって、大人も頼めるのかな。	3.3hf 3.3fi 2.3n 1 2.14t 1.r 3.3hg 1.n 1.7 1.1m 1
 小学生以下って書いてありますね。	3.2i 2.1tp 2.3n 7.9r.u 1.z 1
 大学生以下って書いてありますね。	3.3j 2.1tp 2.3n 7.9r.u 1.z 1
-大人は子どもを頼めます。	2.14t 1.5 3.35o 1.1t 4.38o.0 1
-残念。旗が欲しかった。	2.1ws 1 1.38p 1.b 5.sd.2 1
+大人は子どもを頼めます。	2.14t 1.5 3.39q 1.1t 4.3hg.0 1
+残念。旗が欲しかった。	2.1ws 1 1.3hh 1.b 5.sd.2 1
 ロボットが料理運んでる！	4.2po 1.b 2.x5 2.1r3 2.249 1
-通るときは、よけてあげないと。	2.6m 2.324 1.5 1 8.38q 1
-通るときは、乗ってあげないと。	2.6m 2.324 1.5 1 8.38r 1
+通るときは、よけてあげないと。	2.6m 2.324 1.5 1 8.3hi 1
+通るときは、乗ってあげないと。	2.6m 2.324 1.5 1 8.3hj 1
 ロボットは注文していません。	4.2po 1.5 2.ns 6.2k.n 1
 猫の顔だ。かわいい。	1.d0 1.n 1.qg 1.1b 1 4.68 1
 ご飯、大盛り無料だって！	2.jq 1 3.oh 2.18z 3.co 1
 でも、残さない方がいいですよ。	2.3v 1 4.1as.i 1.93 1.b 4.v.0 1.9 1
 でも、残した方がいいですよ。	2.3v 1 3.1as.2 1.93 1.b 4.v.0 1.9 1
-大森さんは無料です。	2.38s 2.6z 1.5 2.18z 2.d 1
+大森さんは無料です。	2.3hk 2.6z 1.5 2.18z 2.d 1
 うん、普通にしとく。	2.gd 1 2.xa 1.3 1.2k 2.239 1
 別々に払いたいんだけど、できるかな。	2.187 1.3 4.k8.15 1.1v 1.1b 2.bb 1 3.81 1.7 1.1m 1
 レジで言えば、分けてくれますよ。	2.17f 1.l 3.3o.4 1 7.1mk.1u 1.9 1
-レジで言えば、別れてくれますよ。	2.17f 1.l 3.3o.4 1 7.38t.1u 1.9 1
+レジで言えば、別れてくれますよ。	2.17f 1.l 3.3o.4 1 7.3hl.1u 1.9 1
 払わないで帰りましょう。	5.k8.s 6.d4.h 1
 じゃあ、先に計算しとこう。	3.3t 1 1.6k 1.3 2.2ef 1.2k 3.239.3 1
-席、煙草のにおいしない？	1.zv 1 2.1ox 1.n 3.38u 3.2k.i 1
-今は全席禁煙のはずですけど。	1.7q 1.5 2.38v 2.38w 1.n 2.1d5 2.d 2.bb 1
-今は全席喫煙のはずですけど。	1.7q 1.5 2.38v 2.38x 1.n 2.1d5 2.d 2.bb 1
+席、煙草のにおいしない？	1.zv 1 2.1ox 1.n 3.3hm 3.2k.i 1
+今は全席禁煙のはずですけど。	1.7q 1.5 2.3hn 2.3ho 1.n 2.1d5 2.d 2.bb 1
+今は全席喫煙のはずですけど。	1.7q 1.5 2.3hn 2.3hp 1.n 2.1d5 2.d 2.bb 1
 煙草はまだ寝ています。	2.1ox 1.5 2.aq 5.a.g 1
 外から入ってきたのかも。	1.ea 2.1c 5.3y.w 1.n 2.28i 1
 このベル、押していいの？	2.1 2.2nf 1 5.hr.5 1.n 1
 はい、店員さんが来てくれます。	2.3e 1 2.73 2.6z 1.b 6.9k.1u 1
 はい、警察が来てくれます。	2.3e 1 2.109 1.b 6.9k.1u 1
 いいえ、食べてください。	3.u4 1 7.4l.d 1
-ピンポーン！	5.38y 1
-長居しちゃった。もう三時間もいる。	2.38z 5.2k.7 1 2.4n 1.4a 2.14 1.r 2.y 1
+ピンポーン！	5.3hq 1
+長居しちゃった。もう三時間もいる。	2.3hr 5.2k.7 1 2.4n 1.4a 2.14 1.r 2.y 1
 そろそろ出ましょうか。待っている人もいますし。	4.2ul 5.dx.h 1.7 1 5.1u.6 1.11 1.r 3.y.0 1.1re 1
 じゃあ、泊まりましょうか。	3.3t 1 7.1tb.h 1.7 1
-三時間は待ち時間です。	1.4a 2.14 1.5 4.390 2.d 1
+三時間は待ち時間です。	1.4a 2.14 1.5 4.3hs 2.d 1
 そうだね、ケーキは次で。	2.3s 1.1b 1.z 1 3.kr 1.5 1.1q 1.l 1
-季節のパフェ、いちごから桃になったって。	2.3d 1.n 3.1a0 1 3.2jc 2.1c 1.391 1.3 3.1h.2 2.3n 1
+季節のパフェ、いちごから桃になったって。	2.3d 1.n 3.1a0 1 3.2jc 2.1c 1.3ht 1.3 3.1h.2 2.3n 1
 もう夏なんですね。	2.4n 1.1fv 1.1b 1.1v 2.d 1.z 1
 もう冬なんですね。	2.4n 1.un 1.1b 1.1v 2.d 1.z 1
-桃から生まれました。	1.391 2.1c 6.1lo.1 1
+桃から生まれました。	1.3ht 2.1c 6.1lo.1 1
 食べるしかない！	3.4l 2.8l 2.au 1
-クーポン、使うの忘れた…。	4.392 1 2.r9 1.n 3.6g.2 1 1
+クーポン、使うの忘れた…。	4.3hu 1 2.r9 1.n 3.6g.2 1 1
 まだ払っていないなら、間に合いますよ。	2.aq 8.k8.1f 1 6.1l.0 1.9 1
 もう払ったなら、間に合いますよ。	2.4n 5.k8.2 1 6.1l.0 1.9 1
-クーポンは温めてください。	4.392 1.5 7.hz.d 1
+クーポンは温めてください。	4.3hu 1.5 7.hz.d 1
 ほんとだ、見せてくる。	3.q5 1.1b 1 5.8i.5 1
-ここ、先に食券買うんだよ。	2.cg 1 1.6k 1.3 2.393 2.m 1.1v 1.1b 1.9 1
+ここ、先に食券買うんだよ。	2.cg 1 1.6k 1.3 2.3hv 2.m 1.1v 1.1b 1.9 1
 あ、あの機械ですね。ありがとうございます。	1.2w 1 2.38 2.115 2.d 1.z 1 10.f 1
 あ、食べてから逃げるんですね。	1.2w 1 3.4l.5 2.1c 3.fv 1.1v 2.d 1.z 1
-食券はどんな味ですか。	2.393 1.5 3.52 1.ni 2.d 1.7 1
-お札は千円だけね。	2.36o 1.5 1.1uk 1.19h 2.3c 1.z 1
+食券はどんな味ですか。	2.3hv 1.5 3.52 1.ni 2.d 1.7 1
+お札は千円だけね。	2.3ap 1.5 1.1uk 1.19h 2.3c 1.z 1
 麺の硬さ、聞かれるよ。どうする？	1.x4 1.n 1.x9 1.wm 1 4.57.1n 1.9 1 2.b5 2.2k 1
 初めてなので、普通にします。	3.fd 1.1b 2.3g 1 2.xa 1.3 3.2k.0 1
 初めてなので、石ぐらい硬くします。	3.fd 1.1b 2.3g 1 1.31v 3.y1 2.x9 3.2k.0 1
@@ -11497,35 +12609,35 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 麺のときは、大丈夫だそうです。	1.x4 1.n 2.324 1.5 1 3.71 1.1b 2.3s 2.d 1
 何でも大きい音がいいそうです。	1.aa 2.3v 3.9l 1.qw 1.b 2.v 2.3s 2.d 1
 音は立てません、座ります。	1.qw 1.5 5.1yn.11 1 4.tw.0 1
-ズズッ。…うん、うまい！	3.394 1 1 2.gd 1 3.gs 1
-熱っ！舌、やけどした！	2.395 1 1.1bo 1 3.18y 2.2k.2 1
+ズズッ。…うん、うまい！	3.3hw 1 1 2.gd 1 3.gs 1
+熱っ！舌、やけどした！	2.3hx 1 1.1bo 1 3.18y 2.2k.2 1
 お水、どうぞ。ゆっくり食べましょう。	1.w 1.4g 1 3.6w 1 4.ff 6.4l.h 1
 スープをもっとどうぞ。	3.x1 1.1t 3.q4 3.6w 1
 下を見てください。	1.qt 1.1t 6.s.d 1
-ありがと…。猫舌なんだよね。	4.12e 1 1 2.396 1.1b 1.1v 1.1b 1.9 1.z 1
+ありがと…。猫舌なんだよね。	4.12e 1 1 2.3hy 1.1b 1.1v 1.1b 1.9 1.z 1
 紙エプロン、もらえるかな。白いシャツなんだ。	1.10f 4.34z 1 4.rg 1.7 1.1m 1 2.61 3.8e 1.1b 1.1v 1.1b 1
 お店の人に頼んでみますね。	2.2ht 1.n 1.11 1.3 6.m3.k 1.z 1
 白いシャツを脱いでください。	2.61 3.8e 1.1t 7.bv.d 1
 紙のシャツは無料です。	1.10f 1.n 3.8e 1.5 2.18z 2.d 1
 助かるー。	3.e 1 1
-並んでるね。三十分待ちだって。	2.5i 2.249 1.z 1 3.7p 2.397 3.co 1
-有名な店ですから、待ちましょう。	2.398 1.1b 1.5e 2.d 2.1c 1 6.1u.h 1
+並んでるね。三十分待ちだって。	2.5i 2.249 1.z 1 3.7p 2.3hz 3.co 1
+有名な店ですから、待ちましょう。	2.3i0 1.1b 1.5e 2.d 2.1c 1 6.1u.h 1
 三十分前に待ちましょう。	3.7p 1.4s 1.3 6.1u.h 1
-並ぶのは違法です。	2.5i 1.n 1.5 2.399 2.d 1
+並ぶのは違法です。	2.5i 1.n 1.5 2.3i1 2.d 1
 メニュー決めとこう。	4.19y 2.ry 3.239.3 1
-スープ、全部飲む派？残す派？	3.x1 1 2.d9 2.3w 1.39a 1 2.1as 1.39a 1
-塩分が多いので、少し残します。	2.39b 1.b 2.9h 2.3g 1 2.7w 4.1as.0 1
+スープ、全部飲む派？残す派？	3.x1 1 2.d9 2.3w 1.3i2 1 2.1as 1.3i2 1
+塩分が多いので、少し残します。	2.3i3 1.b 2.9h 2.3g 1 2.7w 4.1as.0 1
 砂糖が多いので、全部飲みます。	2.so 1.b 2.9h 2.3g 1 2.d9 4.3w.0 1
 派手な服が好きです。	2.1xv 1.1b 1.j 1.b 2.c 2.d 1
 分かってるけど飲んじゃうんだよな。	5.dh.6 2.bb 9.3w 1
 ここのラーメン、三時には売り切れるんだよ。	2.cg 1.n 4.5f 1 1.4a 1.b7 1.3 1.5 4.z1 1.2sl 1.1v 1.1b 1.9 1
-じゃあ、今日は運がよかったですね。	3.3t 1 2.1d 1.5 1.39c 1.b 6.1o.27 1.z 1
+じゃあ、今日は運がよかったですね。	3.3t 1 2.1d 1.5 1.38t 1.b 6.1o.27 1.z 1
 じゃあ、今日は運転がよかったですね。	3.3t 1 2.1d 1.5 2.vm 1.b 6.1o.27 1.z 1
 じゃあ、四時に来ます。	3.3t 1 2.xu 1.3 3.9k.0 1
-だろ？味わって食べなよ。	2.1b 1 4.39d.5 2.4l 1.1m 1.9 1
+だろ？味わって食べなよ。	2.1b 1 4.3i4.5 2.4l 1.1m 1.9 1
 充電できる席、どこかな。	2.2cv 3.81 1.zv 1 2.k 1.7 1.1m 1
-窓側の席なら、コンセントがありますよ。	2.39e 1.n 1.zv 2.1b 1 5.1hl 1.b 4.6.0 1.9 1
-窓側の席なら、コンサートがありますよ。	2.39e 1.n 1.zv 2.1b 1 5.39f 1.b 4.6.0 1.9 1
+窓側の席なら、コンセントがありますよ。	2.3i5 1.n 1.zv 2.1b 1 5.1hl 1.b 4.6.0 1.9 1
+窓側の席なら、コンサートがありますよ。	2.3i5 1.n 1.zv 2.1b 1 5.3i6 1.b 4.6.0 1.9 1
 座ると充電されます。	2.tw 1.2e 2.2cv 4.2k.r 1
 助かる。あと三パーセント。	3.e 1 2.85 1.4a 5.2ts 1
 ここのコーヒー、豆を変えたみたいですね。	2.cg 1.n 4.3u 1 1.nx 1.1t 3.1it.2 3.51 2.d 1.z 1
@@ -11533,7 +12645,7 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 前より明るくないですね。	1.4s 2.9g 7.94.y 1.z 1
 豆は箸で食べます。	1.nx 1.5 1.7g 1.l 4.4l.0 1
 私はこっちの方が好き。	1.q 1.5 3.tx 1.n 1.93 1.b 2.c 1
-荷物、見ててもらえませんか。ちょっとお手洗いに。	2.6b 1 9.s.45 1.7 1 4.8r 1.w 3.ha 1.3 1
+荷物、見ててもらえませんか。ちょっとお手洗いに。	2.6b 1 9.s.4a 1.7 1 4.8r 1.w 3.ha 1.3 1
 いいですよ。ここにいますから。	4.v.0 1.9 1 2.cg 1.3 3.y.0 2.1c 1
 いいですよ。今から帰りますから。	4.v.0 1.9 1 1.7q 2.1c 4.d4.0 2.1c 1
 荷物はもう見ました。	2.6b 1.5 2.4n 4.s.1 1
@@ -11543,14 +12655,14 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 いいえ、恥ずかしいから帰ってください。	3.u4 1 5.lp 2.1c 7.d4.d 1
 絵が私を描いています。	1.io 1.b 1.q 1.1t 6.ip.g 1
 この町の絵ですね。いいなあ。	2.1 1.5b 1.n 1.io 2.d 1.z 1 2.v 2.24 1
-モーニングって、何時まで？	5.39g 2.3n 1 2.ak 2.6d 1
+モーニングって、何時まで？	5.3i7 2.3n 1 2.ak 2.6d 1
 十一時までです。まだ間に合いますよ。	1.4b 1.b9 1.b7 2.6d 2.d 1 2.aq 6.1l.0 1.9 1
-十一月までです。まだ間に合いますよ。	3.39h 2.6d 2.d 1 2.aq 6.1l.0 1.9 1
+十一月までです。まだ間に合いますよ。	3.3i8 2.6d 2.d 1 2.aq 6.1l.0 1.9 1
 夜までが朝です。	1.8b 2.6d 1.b 1.mz 2.d 1
-トーストと卵がつくんだって。	4.39i 1.2e 1.ob 1.b 3.nn.i 3.co 1
+トーストと卵がつくんだって。	4.3i9 1.2e 1.ob 1.b 3.nn.i 3.co 1
 ごめんなさい！濡れませんでしたか。	6.z2 1 8.rr.l 1.7 1
 大丈夫です。拭くもの、もらってきます。	3.71 2.d 1 2.1dv 2.bp 1 7.u.u 1
-大丈夫じゃない！弁償しろ！	3.71 2.9j 2.au 1 2.39j 2.2k 1
+大丈夫じゃない！弁償しろ！	3.71 2.9j 2.au 1 2.3ia 2.2k 1
 雨ですか。	1.fo 2.d 1.7 1
 本当にすみません。	3.35 5.0 1
 ここ、Wi-Fiのパスワードは？	2.cg 1 2 1 2 1.n 5.ug 1.5 1
@@ -11568,9 +12680,9 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 札を捨てて座ります。	1.26d 1.1t 3.ac.5 4.tw.0 1
 予約は私の名前ではないので、座ります。	2.rd 1.5 1.q 1.n 2.63 1.l 1.5 2.au 2.3g 1 4.tw.0 1
 奥の席、空いてますよ。	1.17t 1.n 1.zv 1 5.1is.u 1.9 1
-日本のケーキ、甘さが控えめだって言うけど、どう？	2.u6 1.n 3.kr 1 1.ko 1.wm 1.b 3.39k 3.co 2.3o 2.bb 1 2.b5 1
+日本のケーキ、甘さが控えめだって言うけど、どう？	2.u6 1.n 3.kr 1 1.ko 1.wm 1.b 3.3ib 3.co 2.3o 2.bb 1 2.b5 1
 はい、私はちょうどいいと思います。	2.3e 1 1.q 1.5 4.bf 2.v 1.2e 4.2f.0 1
-はい、控室で食べます。	2.3e 1 2.39l 1.l 4.4l.0 1
+はい、控室で食べます。	2.3e 1 2.3ic 1.l 4.4l.0 1
 ケーキは辛いです。	3.kr 1.5 4.ys.0 1
 二個いけちゃうよね。	1.86 1.fn 5.ar.b 1.9 1.z 1
 レシート、要りますか。落ちてましたよ。	4.m1 1 4.1u3.0 1.7 1 6.zb.10 1.9 1
@@ -11579,20 +12691,20 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 落ちたら要りません、あなたも。	4.zb.2 5.1u3.11 1 3.4h 1.r 1
 いえいえ。	4.3h 1
 静かですね、平日の昼は。	2.c0 2.d 1.z 1 2.2ns 1.n 1.jp 1.5 1
-仕事がはかどります。	2.bw 1.b 6.39m.0 1
+仕事がはかどります。	2.bw 1.b 6.3id.0 1
 仕事が流れて消えます。	2.bw 1.b 3.v8.5 4.pl.0 1
 平日は日曜日です。	2.2ns 1.5 3.ng 2.d 1
 ええ、私もここで書いてます。	2.yk 1 1.q 1.r 2.cg 1.l 5.9r.u 1
-ここ、相席でもいいですか。満席みたいで。	2.cg 1 2.39n 2.3v 4.yg.0 1.7 1 2.39o 3.51 1.1b 1
-どうぞ。荷物をどけますね。	3.6w 1 2.6b 1.1t 4.39p.0 1.z 1
+ここ、相席でもいいですか。満席みたいで。	2.cg 1 2.3ie 2.3v 4.yg.0 1.7 1 2.3if 3.51 1.1b 1
+どうぞ。荷物をどけますね。	3.6w 1 2.6b 1.1t 4.3ig.0 1.z 1
 どうぞ。私が床に座りますね。	3.6w 1 1.q 1.b 1.1tv 1.3 4.tw.0 1.z 1
 相手はいません。	2.15l 1.5 4.y.11 1
 助かります。すぐ終わりますから。	5.e.0 1 2.am 5.1z.0 2.1c 1
-砂糖、要りませんか。余っちゃって。	2.so 1 5.1u3.11 1.7 1 6.36f.20 1
-ブラックなので大丈夫です。ありがとう。	4.39q 1.1b 2.3g 3.71 2.d 1 5.21 1
+砂糖、要りませんか。余っちゃって。	2.so 1 5.1u3.11 1.7 1 6.3ag.20 1
+ブラックなので大丈夫です。ありがとう。	4.3ih 1.1b 2.3g 3.71 2.d 1 5.21 1
 黒い人なので大丈夫です。	2.no 1.11 1.1b 2.3g 3.71 2.d 1
-佐藤さんは来ていません。	2.39r 2.6z 1.5 6.9k.n 1
-ブラック派なんですね。	4.39q 1.39a 1.1b 1.1v 2.d 1.z 1
+佐藤さんは来ていません。	2.3ii 2.6z 1.5 6.9k.n 1
+ブラック派なんですね。	4.3ih 1.3i2 1.1b 1.1v 2.d 1.z 1
 とりあえず生！…あ、君は何飲む？	5.17z 1.1bl 1 1 1.2w 1 1.7t 1.5 1.aa 2.3w 1
 明日早いので、ウーロン茶にします。	2.5x 2.jn 2.3g 1 5.17x 1.3 3.2k.0 1
 明日早いので、十杯にします。	2.5x 2.jn 2.3g 1 1.4b 1.192 1.3 3.2k.0 1
@@ -11603,7 +12715,7 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 無料のプレゼントだそうです。	2.18z 1.n 5.n0 1.1b 2.3s 2.d 1
 通さないでください。	9.2w0.1g 1
 でも今日のはおいしいな。	2.3v 2.1d 1.n 1.5 4.5d 1.1m 1
-焼き鳥、タレと塩、どっち派？	3.209 1 2.1ah 1.2e 1.gm 1 3.8t 1.39a 1
+焼き鳥、タレと塩、どっち派？	3.209 1 2.1ah 1.2e 1.gm 1 3.8t 1.3i2 1
 皮は塩、つくねはタレが好きです。	1.1ag 1.5 1.gm 1 3.1w8 1.5 2.1ah 1.b 2.c 2.d 1
 川は塩、月はタレが好きです。	1.7h 1.5 1.gm 1 1.5p 1.5 2.1ah 1.b 2.c 2.d 1
 どちらも飲みません。	3.97 1.r 5.3w.11 1
@@ -11621,34 +12733,34 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 割り勘でいいよね。	3.1pc 1.1b 2.v 1.9 1.z 1
 はい、一人いくらですか。	2.3e 1 2.js 3.11o 2.d 1.7 1
 はい、皿を割ります。	2.3e 1 1.1o0 1.1t 4.1pb.0 1
-いいえ、勘が悪いです。	3.u4 1 1.39s 1.b 4.g9.0 1
+いいえ、勘が悪いです。	3.u4 1 1.3ej 1.b 4.g9.0 1
 三千円でお願い。	3.hp 1.l 3.a6 1
-この店のつくね、月見って言うんだ。	2.1 1.5e 1.n 3.1w8 1 2.39t 2.3n 2.3o 1.1v 1.1b 1
-卵の黄身が月みたいですね。	1.ob 1.n 2.39u 1.b 1.5p 3.51 2.d 1.z 1
+この店のつくね、月見って言うんだ。	2.1 1.5e 1.n 3.1w8 1 2.3ij 2.3n 2.3o 1.1v 1.1b 1
+卵の黄身が月みたいですね。	1.ob 1.n 2.3ik 1.b 1.5p 3.51 2.d 1.z 1
 本当の月が入っていますね。	2.5r 1.n 1.5p 1.b 6.3y.g 1.z 1
 月曜日に見るんですね。	3.2tw 1.3 2.s 1.1v 2.d 1.z 1
 混ぜて食べるんだよ。	3.ve.5 3.4l 1.1v 1.1b 1.9 1
-ラストオーダーです。ご注文は？	7.39v 2.d 1 1.b3 2.ns 1.5 1
-では、お茶漬けを二つお願いします。	2.l7 1 2.114 2.39w 1.1t 2.go 6.6p 1
+ラストオーダーです。ご注文は？	7.3il 2.d 1 1.b3 2.ns 1.5 1
+では、お茶漬けを二つお願いします。	2.l7 1 2.114 2.3im 1.1t 2.go 6.6p 1
 では、明日の朝ご飯をお願いします。	2.l7 1 2.5x 1.n 1.mz 2.jq 1.1t 6.6p 1
-最後の命令ですか。	2.11i 1.n 2.39x 2.d 1.7 1
+最後の命令ですか。	2.11i 1.n 2.3in 2.d 1.7 1
 かしこまりました！	8.zn 1
-上司の愚痴、言ってもいい？	2.2wc 1.n 2.39y 1 3.3o.5 1.r 2.v 1
+上司の愚痴、言ってもいい？	2.2wc 1.n 2.3io 1 3.3o.5 1.r 2.v 1
 いいですよ。ここだけの話で。	4.v.0 1.9 1 2.cg 2.3c 1.n 1.m7 1.l 1
-録音して上司に送ります。	2.39z 2.2k.5 2.2wc 1.3 4.10j.0 1
+録音して上司に送ります。	2.3ip 2.2k.5 2.2wc 1.3 4.10j.0 1
 上司は美味しいですか。	2.2wc 1.5 6.2zz.0 1.7 1
 今日も会議が四つだよ、四つ！	2.1d 1.r 2.1le 1.b 2.1p7 1.1b 1.9 1 2.1p7 1
 外国の人で、納豆食べられる？すごいな。	2.j5 1.n 1.11 1.l 1 2.jw 5.4l.1n 1 3.ci 1.1m 1
 最初は無理でしたが、今は好きです。	2.2l 1.5 2.u3 2.d 1.a0 1.b 1 1.7q 1.5 2.c 2.d 1
 最初は好きでしたが、今は生です。	2.2l 1.5 2.c 2.d 1.a0 1.b 1 1.7q 1.5 1.1bl 2.d 1
-納豆は動物ですか。	2.jw 1.5 2.3a0 2.d 1.7 1
-大したもんだ。店長、納豆オムレツ！	3.3a1 2.jf 1.1b 1 2.16w 1 2.jw 4.3a2 1
+納豆は動物ですか。	2.jw 1.5 2.3iq 2.d 1.7 1
+大したもんだ。店長、納豆オムレツ！	3.3ir 2.jf 1.1b 1 2.16w 1 2.jw 4.3is 1
 次、歌う人だれ？	1.1q 1 2.k6 1.11 2.2k8 1
 じゃあ、私が入れますね。	3.3t 1 1.q 1.b 4.e0.0 1.z 1
 じゃあ、私が出ますね。さようなら。	3.3t 1 1.q 1.b 3.dx.0 1.z 1 5.33 1
 歌は次の人です。	1.k7 1.5 1.1q 1.n 1.11 2.d 1
-おっ、懐かしい曲！	2.181 1 4.3a3 1.zk 1
-キー、高すぎて出ない…。	2.3a4 1 4.uo.3o 3.dx.i 1 1
+おっ、懐かしい曲！	2.181 1 4.3it 1.zk 1
+キー、高すぎて出ない…。	2.3iu 1 4.uo.3o 3.dx.i 1 1
 リモコンで二つ下げられますよ。	4.29e 1.l 2.go 6.1bb.r 1.9 1
 背を高くすると出ますよ。	1.2mw 1.1t 2.uo 2.2k 1.2e 3.dx.0 1.9 1
 鍵を捨ててください。	1.mq 1.1t 7.ac.d 1
@@ -11662,36 +12774,36 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 歌詞を読むと、漢字の勉強になります。	2.2ob 1.1t 2.je 1.2e 1 2.xy 1.n 2.j9 1.3 4.1h.0 1
 歌詞を食べると、お腹がいっぱいです。	2.2ob 1.1t 3.4l 1.2e 1 2.tc 1.b 4.1wt 2.d 1
 日本は歌いません。	2.u6 1.5 5.k6.11 1
-いい勉強法だね。	2.v 2.j9 1.3a5 1.1b 1.z 1
+いい勉強法だね。	2.v 2.j9 1.3iv 1.1b 1.z 1
 九十八点！機械、甘くない？	1.c6 1.4b 1.an 1.sn 1 2.115 1 4.ko.i 1
 いえ、本当に上手でしたよ。	2.2km 1 3.35 2.of 2.d 1.a0 1.9 1
 砂糖が入っていますね。	2.so 1.b 6.3y.g 1.z 1
 機械が壊れています。下手でした。	2.115 1.b 6.1ic.g 1 2.z8 2.d 1.a0 1
 えへへ、もう一曲！	1.3z 1.78 1.78 1 2.4n 2.2uh 1
-隣の部屋、盛り上がってるね。	1.12j 1.n 2.k2 1 7.3a6.6 1.z 1
+隣の部屋、盛り上がってるね。	1.12j 1.n 2.k2 1 7.3iw.6 1.z 1
 誕生日パーティーみたいですよ。	3.pu 5.17b 3.51 2.d 1.9 1
-山が盛り上がっていますよ。	1.1eh 1.b 9.3a6.g 1.9 1
+山が盛り上がっていますよ。	1.1eh 1.b 9.3iw.g 1.9 1
 うるさいから壁をたたきます。	4.ot 2.1c 1.20l 1.1t 5.2os.0 1
 こっちも負けられない！	3.tx 1.r 6.2t.1o 1
-飲み物、ワンオーダー制だって。	3.1ek 1 6.3a7 1.1qn 3.co 1
-じゃあ、私はメロンソーダで。	3.3t 1 1.q 1.5 3.3a8 3.3a9 1.l 1
+飲み物、ワンオーダー制だって。	3.1ek 1 6.3ix 1.1qn 3.co 1
+じゃあ、私はメロンソーダで。	3.3t 1 1.q 1.5 3.3iy 3.3iz 1.l 1
 じゃあ、私は犬で。	3.3t 1 1.q 1.5 1.60 1.l 1
-制服は持っていません。	2.3aa 1.5 7.b0.n 1
-定番だね。	2.3ab 1.1b 1.z 1
+制服は持っていません。	2.3j0 1.5 7.b0.n 1
+定番だね。	2.3j1 1.1b 1.z 1
 声、枯れちゃった。明日会議なのに。	1.i4 1 6.rq.7 1 2.5x 2.1le 1.1b 2.3p 1
-はちみつを溶かしたお湯がいいですよ。	4.12g 1.1t 4.3ac.2 2.1dn 1.b 4.v.0 1.9 1
+はちみつを溶かしたお湯がいいですよ。	4.12g 1.1t 4.3gf.2 2.1dn 1.b 4.v.0 1.9 1
 もっと大きい声で歌いましょう。	3.q4 3.9l 1.i4 1.l 6.k6.h 1
 花に水をやってください。	1.ay 1.3 1.4g 1.1t 7.9n.d 1
 帰りに買っていく。	2.fj 1.3 5.m.5 1
 浴衣、右と左、どっちが前？	2.1dj 1 1.92 1.2e 1.6n 1 3.8t 1.b 1.4s 1
-左が上です。反対は縁起が悪いんですよ。	1.6n 1.b 1.ma 2.d 1 2.7b 1.5 2.3ad 1.b 2.g9 1.1v 2.d 1.9 1
-右が上です。反対は縁起がいいんですよ。	1.92 1.b 1.ma 2.d 1 2.7b 1.5 2.3ad 1.b 2.v 1.1v 2.d 1.9 1
+左が上です。反対は縁起が悪いんですよ。	1.6n 1.b 1.ma 2.d 1 2.7b 1.5 2.3j2 1.b 2.g9 1.1v 2.d 1.9 1
+右が上です。反対は縁起がいいんですよ。	1.92 1.b 1.ma 2.d 1 2.7b 1.5 2.3j2 1.b 2.v 1.1v 2.d 1.9 1
 前と後ろは同じです。	1.4s 1.2e 2.dj 1.5 2.76 2.d 1
 危ない、間違えるところでした。	3.8c 1 4.sr 3.t4 2.d 1.a0 1
 温泉って、タオルをお湯に入れちゃだめなんですね。	2.kc 2.3n 1 3.1du 1.1t 2.1dn 1.3 4.e0 2.dq 1.1b 1.1v 2.d 1.z 1
 はい、みんな頭に載せていますよ。	2.3e 1 3.vh 1.8k 1.3 6.2cl.g 1.9 1
-はい、みんなで絞って飲みます。	2.3e 1 3.vh 1.l 3.3ae.5 4.3w.0 1
-いいえ、石けんも入れてください。	3.u4 1 3.3af 1.r 7.e0.d 1
+はい、みんなで絞って飲みます。	2.3e 1 3.vh 1.l 3.3c8.5 4.3w.0 1
+いいえ、石けんも入れてください。	3.u4 1 3.3j3 1.r 7.e0.d 1
 だからか。なるほど。	3.il 1.7 1 4.sq 1
 夕食、何時にしました？	2.2zv 1 2.ak 1.3 4.2k.1 1
 六時半です。お風呂に入ってからにします。	1.4c 2.ao 2.d 1 3.fg 1.3 3.3y.5 2.1c 1.3 3.2k.0 1
@@ -11703,52 +12815,52 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 山がこちらを見ていますね。	1.1eh 1.b 3.ez 1.1t 5.s.g 1.z 1
 窓は見えません。	1.zt 1.5 5.91.11 1
 早起きしなくちゃ。	3.d7 5.2k.i 1
-仲居さんにチップ、渡した方がいいの？	2.3ag 2.6z 1.3 3.3ah 1 3.1f6.2 1.93 1.b 2.v 1.n 1
+仲居さんにチップ、渡した方がいいの？	2.3j4 2.6z 1.3 3.3j5 1 3.1f6.2 1.93 1.b 2.v 1.n 1
 日本では要らないそうですよ。	2.u6 1.l 1.5 4.1u3.i 2.3s 2.d 1.9 1
 一万円渡さないと怒られますよ。	1.b9 1.1bv 1.19h 4.1f6.i 1.2e 5.g8.r 1.9 1
-ポテトチップなら渡せます。	6.3ai 2.1b 4.1v9.0 1
+ポテトチップなら渡せます。	6.3j6 2.1b 4.1v9.0 1
 じゃあ、お礼だけ言います。	3.3t 1 2.2jf 2.3c 4.3o.0 1
-布団、もう敷いてあった！魔法？	2.2t0 1 2.4n 6.qu.w 1 2.3aj 1
+布団、もう敷いてあった！魔法？	2.2t0 1 2.4n 6.qu.w 1 2.3j7 1
 食事の間に敷いてくれるんですよ。	2.19m 1.n 1.14c 1.3 6.qu.x 1.1v 2.d 1.9 1
 布団が自分で歩いたんですよ。	2.2t0 1.b 2.w3 1.l 3.1f.2 1.1v 2.d 1.9 1
 早く片付けてください。	2.jn 8.si.d 1
-至れり尽くせりだなあ。	7.3ak 1.1b 2.24 1
+至れり尽くせりだなあ。	7.3j8 1.1b 2.24 1
 靴のまま入っていいのかな。	1.bu 1.n 2.12a 3.3y.5 2.v 1.n 1.7 1.1m 1
-畳の上では、スリッパも脱ぎます。	1.2gr 1.n 1.ma 1.l 1.5 1 4.3al 1.r 4.bv.0 1
+畳の上では、スリッパも脱ぎます。	1.2gr 1.n 1.ma 1.l 1.5 1 4.3j9 1.r 4.bv.0 1
 畳の上では、二足はきます。	1.2gr 1.n 1.ma 1.l 1.5 1 1.86 1.dw 4.30l.0 1
 靴を食べてから入ります。	1.bu 1.1t 3.4l.5 2.1c 4.3y.0 1
 危なかった！ありがとう。	5.8c.2 1 5.21 1
-朝風呂、男女が入れ替わってるから気をつけて。	3.3am 1 2.3an 1.b 7.3ao.6 2.1c 5.6q 1
-えっ、のれんの色を見ないと。	2.dv 1 3.3ap 1.n 1.90 1.1t 3.s.i 1.2e 1
+朝風呂、男女が入れ替わってるから気をつけて。	3.3ja 1 2.3jb 1.b 7.3jc.6 2.1c 5.6q 1
+えっ、のれんの色を見ないと。	2.dv 1 3.3jd 1.n 1.90 1.1t 3.s.i 1.2e 1
 大丈夫、昨日と同じ方に入ります。	3.71 1 2.k1 1.2e 2.76 1.93 1.3 4.3y.0 1
 男が女に変わったんですか。	1.1sa 1.b 1.1h9 1.3 4.hh.2 1.1v 2.d 1.7 1
 青が男湯だよ。	1.ih 1.b 1.1sa 1.2o1 1.1b 1.9 1
-お土産、ここの温泉まんじゅうがおすすめ。	3.2j0 1 2.cg 1.n 2.kc 5.3aq 1.b 4.5h 1
+お土産、ここの温泉まんじゅうがおすすめ。	3.2j0 1 2.cg 1.n 2.kc 5.3je 1.b 4.5h 1
 日持ちしますか。会社に配りたいんです。	3.1sj 3.2k.0 1.7 1 2.kh 1.3 4.14l.15 1.1v 2.d 1
-力持ちですか。	3.3ar 2.d 1.7 1
+力持ちですか。	3.3jf 2.d 1.7 1
 一人で全部食べて配ります。	2.js 1.l 2.d9 3.4l.5 4.14l.0 1
 一週間は大丈夫だって。	3.140 1.5 3.71 3.co 1
-卓球、やりません？温泉と言えば卓球。	2.3as 1 5.9n.11 1 2.kc 1.2e 3.3o.4 2.3as 1
+卓球、やりません？温泉と言えば卓球。	2.3jg 1 5.9n.11 1 2.kc 1.2e 3.3o.4 2.3jg 1
 いいですね！負けたら牛乳おごりで。	4.v.0 1.z 1 4.2t.2 2.1jf 3.qy 1.l 1
 いいですね！勝ったら泣きます。	4.v.0 1.z 1 4.1hh.2 4.ht.0 1
-卓の上に乗るんですか。	1.3at 1.n 1.ma 1.3 2.oq 1.1v 2.d 1.7 1
+卓の上に乗るんですか。	1.3jh 1.n 1.ma 1.3 2.oq 1.1v 2.d 1.7 1
 言ったな？負けないよ。	3.3o.2 1.1m 1 4.2t.i 1.9 1
 今日はどのくらい切るんですか。	2.1d 1.5 5.mk 2.e3 1.1v 2.d 1.7 1
 毛先を揃えるだけにします。	1.nq 1.6k 1.1t 3.1vq 2.3c 1.3 3.2k.0 1
 毛先を全部抜きます。	1.nq 1.6k 1.1t 2.d9 2.1p3 2.dz 1
 五百人ぐらいです。	1.d3 1.a1 1.11 3.y1 2.d 1
-私は思い切ってショートに！	1.q 1.5 5.3au.5 4.2vp 1.3 1
+私は思い切ってショートに！	1.q 1.5 5.3ji.5 4.2vp 1.3 1
 前髪、切りすぎちゃったかも…。	2.1vo 1 8.e3.1l 2.28i 1 1
 明るく見えて、似合っていますよ。	3.94 3.91.5 1 7.16n.g 1.9 1
 失敗ですね。	2.p6 2.d 1.z 1
-後ろ髪は元気ですか。	3.3av 1.5 2.18 2.d 1.7 1
+後ろ髪は元気ですか。	3.3jj 1.5 2.18 2.d 1.7 1
 本当？安心した。	2.5r 1 2.yu 2.2k.2 1
 カラーって、どのくらい時間かかります？	3.2t5 2.3n 1 5.mk 2.14 5.142.0 1
 前に二時間ぐらいかかりました。	1.4s 1.3 1.86 2.14 3.y1 6.142.1 1
 前に二時間ぐらい借りました。	1.4s 1.3 1.86 2.14 3.y1 5.1cu.1 1
 色は時計を持っていません。	1.90 1.5 2.1s 1.1t 7.b0.n 1
-雑誌、もう一冊取ってこよう。	2.326 1 2.4n 2.3aw 6.e2.3 1
-パーマ、似合うと思う？	3.3ax 1 3.16n 1.2e 2.2f 1
+雑誌、もう一冊取ってこよう。	2.326 1 2.4n 2.3jk 6.e2.3 1
+パーマ、似合うと思う？	3.3jl 1 3.16n 1.2e 2.2f 1
 軽くかけるなら、いいと思いますよ。	2.cy 5.1qe.2 1 2.v 1.2e 4.2f.0 1.9 1
 軽くたたくなら、いいと思いますよ。	2.cy 5.2os.2 1 2.v 1.2e 4.2f.0 1.9 1
 思いません。終わり。	5.2f.11 1 3.1z 1
@@ -11758,8 +12870,8 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 気持ち悪くて、寝てしまいました。	3.11k 3.g9.5 1 8.a.1s 1
 シャンプーは飲みません。	5.303 1.5 5.3w.11 1
 分かる、あの時間が一番好き。	3.dh 1 2.38 2.14 1.b 2.5c 2.c 1
-指名料って何ですか。	3.3ay 2.3n 1.aa 2.d 1.7 1
-好きな美容師さんを選ぶときのお金です。	2.c 1.1b 2.3az 1.195 2.6z 1.1t 2.pz 2.324 1.n 2.m2 2.d 1
+指名料って何ですか。	3.3jm 2.3n 1.aa 2.d 1.7 1
+好きな美容師さんを選ぶときのお金です。	2.c 1.1b 2.3jn 1.195 2.6z 1.1t 2.pz 2.324 1.n 2.m2 2.d 1
 名前を変えるときのお金です。	2.63 1.1t 3.1it 2.324 1.n 2.m2 2.d 1
 指を切るお金です。	1.29c 1.1t 2.e3 2.m2 2.d 1
 じゃあ今日は「お任せ」で。	3.3t 2.1d 1.5 1 1.w 2.6f 1 1.l 1
@@ -11772,10 +12884,10 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 電池だけ替えてもらうのはどうですか。	2.j0 2.3c 6.fb.35 1.n 1.5 2.b5 2.d 1.7 1
 電池を食べさせるのはどうですか。	2.j0 1.1t 5.4l 1.n 1.5 2.b5 2.d 1.7 1
 二年後に来てください。	1.86 1.j7 1.cs 1.3 6.9k.d 1
-いくらか聞いてみよう。	4.3b0 6.57.14 1
-画面、割れちゃって。昨日落としたんだ。	2.wo 1 6.384.20 1 2.k1 4.50.2 1.1v 1.1b 1
+いくらか聞いてみよう。	4.3jo 6.57.14 1
+画面、割れちゃって。昨日落としたんだ。	2.wo 1 6.3gx.20 1 2.k1 4.50.2 1.1v 1.1b 1
 保険に入っていれば、安く直せますよ。	2.1ky 1.3 6.3y.3b 1 2.km 4.2ri.0 1.9 1
-保険に入ると、画面が割れますよ。	2.1ky 1.3 2.3y 1.2e 1 2.wo 1.b 4.384.0 1.9 1
+保険に入ると、画面が割れますよ。	2.1ky 1.3 2.3y 1.2e 1 2.wo 1.b 4.3gx.0 1.9 1
 画面を割り勘にしましょう。	2.wo 1.1t 3.1pc 1.3 5.2k.h 1
 入ってたかな…調べてもらう。	4.3y.a 1.7 1.1m 1 6.10l.35 1
 ギガって、何のことだか分からんのだよ。	2.1lz 2.3n 1 1.aa 1.n 2.9a 1.1b 1.7 4.dh.i 1.n 1.1b 1.9 1
@@ -11792,20 +12904,20 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 一緒に住んでいれば、いい会社もあるそうです。	2.65 1.3 6.ck.3b 1 2.v 2.kh 1.r 2.6 2.3s 2.d 1
 家族を割ると安いそうです。	2.vv 1.1t 2.1pb 1.2e 2.km 2.3s 2.d 1
 友だちは売っていません。	3.34h 1.5 7.oz.n 1
-ルームメイトに聞いてみよう。	6.3b1 1.3 6.57.14 1
+ルームメイトに聞いてみよう。	6.3jp 1.3 6.57.14 1
 迷惑メールばかり来るんです。	2.1us 3.bx 3.14k 2.9k 1.1v 2.d 1
 リンクを開かないで、消した方がいいですよ。	2.vj 1.1od 1.1t 5.gy.s 1 3.ab.2 1.93 1.b 4.v.0 1.9 1
 全部開いて、返事した方がいいですよ。	2.d9 3.gy.5 1 2.i9 2.2k.2 1.93 1.b 4.v.0 1.9 1
 迷惑をかけてください。	2.1us 1.1t 7.1qe.d 1
-設定で止められるか聞いてみます。	2.3b2 1.l 5.rp.1n 1.7 6.57.k 1
-待ち時間、四十分だって。長いな。	4.390 1 3.26v 3.co 1 2.xe 1.1m 1
-予約を取り直した方が早いかもしれません。	2.rd 1.1t 5.3b3.2 1.93 1.b 2.jn 7.vk 1
+設定で止められるか聞いてみます。	2.3bu 1.l 5.rp.1n 1.7 6.57.k 1
+待ち時間、四十分だって。長いな。	4.3hs 1 3.26v 3.co 1 2.xe 1.1m 1
+予約を取り直した方が早いかもしれません。	2.rd 1.1t 5.3jq.2 1.93 1.b 2.jn 7.vk 1
 四十分は四分より短いです。	3.26v 1.5 1.1lk 1.26z 2.9g 4.u0.0 1
 時間を売ってもらいましょう。	2.14 1.1t 10.oz.33 1
 だね。コーヒー飲んでくる。	1.1b 1.z 1 4.3u 5.3w.5 1
 敷金と礼金って、何が違うの？	2.1c3 1.2e 2.1c4 2.3n 1 1.aa 1.b 2.uc 1.n 1
 敷金は返ることがありますが、礼金は返りません。	2.1c3 1.5 2.1tu 2.9a 1.b 4.6.0 1.b 1 2.1c4 1.5 5.1tu.11 1
-礼金は返りますが、敷金は家主の食費です。	2.1c4 1.5 4.1tu.0 1.b 1 2.1c3 1.5 2.3b4 1.n 2.3b5 2.d 1
+礼金は返りますが、敷金は家主の食費です。	2.1c4 1.5 4.1tu.0 1.b 1 2.1c3 1.5 2.3jr 1.n 2.3js 2.d 1
 どちらも無料という意味です。	3.97 1.r 2.18z 3.jh 2.ji 2.d 1
 なるほど、礼金なしを探そう。	4.sq 1 2.1c4 2.au 1.1t 3.4t.3 1
 駅から徒歩十分って、本当に十分かな。	1.8 2.1c 2.2gu 2.167 2.3n 1 3.35 2.167 1.7 1.1m 1
@@ -11813,7 +12925,7 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 車がないので、十年かかります。	1.2fb 1.b 2.au 2.3g 1 2.br 5.142.0 1
 駅が歩いてきます。	1.8 1.b 6.1f.u 1
 今日、歩いて帰ってみる。	2.1d 1 3.1f.5 5.d4.j 1
-ペット可の部屋、なかなかないね。	3.2y8 1.3b6 1.n 2.k2 1 4.3b7 2.au 1.z 1
+ペット可の部屋、なかなかないね。	3.2y8 1.3jt 1.n 2.k2 1 4.3ju 2.au 1.z 1
 猫なら相談できる所もありますよ。	1.d0 2.1b 2.1l9 3.81 1.nf 1.r 4.6.0 1.9 1
 黙って飼えば分かりませんよ。	3.16g.5 3.pm.4 6.dh.11 1.9 1
 ペットが部屋を借ります。	3.2y8 1.b 2.k2 1.1t 4.1cu.0 1
@@ -11822,10 +12934,10 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 洗濯物を外に干すなら、二階ですね。	3.2gx 1.1t 1.ea 1.3 4.2sz.2 1 2.6c 2.d 1.z 1
 洗濯物を外に捨てるなら、二階ですね。	3.2gx 1.1t 1.ea 1.3 5.ac.2 1 2.6c 2.d 1.z 1
 地下の空がいいです。	2.23q 1.n 1.ij 1.b 4.v.0 1
-虫も少ないしね。	1.152 1.r 3.385 1.1re 1.z 1
+虫も少ないしね。	1.152 1.r 3.3gy 1.1re 1.z 1
 外国人だと断られることもあるって聞いた…。	3.1hc 1.1b 1.2e 4.1vb.1n 2.9a 1.r 2.6 2.3n 3.57.2 1 1
 保証会社を使えば大丈夫な所も多いですよ。	2.1tz 2.kh 1.1t 3.r9.4 3.71 1.1b 1.nf 1.r 4.9h.0 1.9 1
-あきらめて帰りましょう。	5.3b8.5 6.d4.h 1
+あきらめて帰りましょう。	5.3jv.5 6.d4.h 1
 名前を隠せばいいですよ。	2.63 1.1t 7.1v8.p 1.9 1
 そうなんだ。ちょっと元気出た。	2.3s 1.1b 1.1v 1.1b 1 4.8r 2.18 2.dx.2 1
 隣の人がうるさかったらどうしよう。	1.12j 1.n 1.11 1.b 7.ot.2 2.b5 3.2k.3 1
@@ -11835,15 +12947,15 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 直接言うより安心だね。	2.1cv 2.3o 2.9g 2.yu 1.1b 1.z 1
 この間取り図、「LDK」って何？	2.1 3.2gy 1.2gz 1 1 3 1 2.3n 1.aa 1
 居間と食堂と台所のことです。	2.2h1 1.2e 2.2h2 1.2e 2.2h3 1.n 2.9a 2.d 1
-右と左と真ん中のことです。	1.92 1.2e 1.6n 1.2e 3.3b9 1.n 2.9a 2.d 1
+右と左と真ん中のことです。	1.92 1.2e 1.6n 1.2e 3.3ci 1.n 2.9a 2.d 1
 大家さんの名前です。	2.1ja 2.6z 1.n 2.63 2.d 1
 二人なら1LDKで十分か。	2.o7 2.1b 1 3 1.l 2.167 1.7 1
 築四十年だけど、中はきれいだったよ。	1.2ic 3.13v 1.1b 2.bb 1 1.bo 1.5 3.5q 2.1b 1.a0 1.9 1
 地震に強いかも確認したいですね。	2.19s 1.3 2.1c9 2.28i 2.1lg 5.2k.f 1.z 1
-四十年後に建つんですね。	3.13v 1.cs 1.3 2.3ba 1.1v 2.d 1.z 1
+四十年後に建つんですね。	3.13v 1.cs 1.3 2.3jw 1.1v 2.d 1.z 1
 中だけ借りて、外は返します。	1.bo 2.3c 3.1cu.5 1 1.ea 1.5 4.11m.0 1
 そうだね。昭和五十六年より前は注意だって。	2.3s 1.1b 1.z 1 2.1i6 1.d3 1.4b 1.4c 1.j7 2.9g 1.4s 1.5 2.12v 3.co 1
-宿題、やってきた？	2.oi 1 5.3bb.2 1
+宿題、やってきた？	2.oi 1 5.3jx.2 1
 やったけど、最後の問題が分からなかった。	3.9n.2 2.bb 1 2.11i 1.n 2.1rf 1.b 7.dh.v 1
 やったけど、最後の問題が分けなかった。	3.9n.2 2.bb 1 2.11i 1.n 2.1rf 1.b 6.1mk.v 1
 宿題は先生がします。	2.oi 1.5 2.7o 1.b 3.2k.0 1
@@ -11852,12 +12964,12 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 新しいことを言うときは「が」だって習ったよ。	3.6x 2.9a 1.1t 2.3o 2.324 1.5 1 1.b 1 3.co 3.15e.2 1.9 1
 どちらも同じだから、捨てよう。	3.97 1.r 2.76 3.il 1 4.ac.3 1
 歯が痛いんだね。	1.1ok 1.b 2.kz 1.1v 1.1b 1.z 1
-例文をいっぱい読むしかないか。	2.3bc 1.1t 4.1wt 2.je 2.8l 2.au 1.7 1
+例文をいっぱい読むしかないか。	2.3jy 1.1t 4.1wt 2.je 2.8l 2.au 1.7 1
 敬語のテスト、来週だって。	2.j8 1.n 3.jz 1 2.28 3.co 1
 アルバイトで使うから、いい練習になるね。	5.xh 1.l 2.r9 2.1c 1 2.v 2.dc 1.3 2.1h 1.z 1
-警護のテストなら、体を鍛えよう。	2.3bd 1.n 3.jz 2.1b 1 1.185 1.1t 4.3be.3 1
+警護のテストなら、体を鍛えよう。	2.3jz 1.n 3.jz 2.1b 1 1.185 1.1t 4.3k0.3 1
 来週はもう終わった。	2.28 1.5 2.4n 4.1z.2 1
-「申します」と「おっしゃいます」で混乱する。	1 4.1y6.0 1 1.2e 1 7.1tw.0 1 1.l 2.3bf 2.2k 1
+「申します」と「おっしゃいます」で混乱する。	1 4.1y6.0 1 1.2e 1 7.1tw.0 1 1.l 2.3k1 2.2k 1
 国はどこ？私はネパールから来ました。	1.2a 1.5 2.k 1 1.q 1.5 4.1eg 2.1c 4.9k.1 1
 ベトナムのハイフォンです。海の近くですよ。	4.2b 1.n 5.20i 2.d 1 1.bq 1.n 2.2 2.d 1.9 1
 ベトナムに来ました。	4.2b 1.3 4.9k.1 1
@@ -11873,33 +12985,33 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 いいよ、もらって。返してあげる。	2.v 1.9 1 4.u.5 1 6.11m.1j 1
 消しゴムが私を消した。	4.ge 1.b 1.q 1.1t 3.ab.2 1
 神！ありがとう。	1.2lh 1 5.21 1
-放課後、みんなで文化祭の準備しない？	3.3bg 1 3.vh 1.l 2.a7 1.a8 1.n 2.a9 3.2k.i 1
-いいね。看板なら私が描けるよ。	2.v 1.z 1 2.9q 2.1b 1.q 1.b 3.3bh 1.9 1
+放課後、みんなで文化祭の準備しない？	3.3k2 1 3.vh 1.l 2.a7 1.a8 1.n 2.a9 3.2k.i 1
+いいね。看板なら私が描けるよ。	2.v 1.z 1 2.9q 2.1b 1.q 1.b 3.3k3 1.9 1
 いいね。看板なら私が食べるよ。	2.v 1.z 1 2.9q 2.1b 1.q 1.b 3.4l 1.9 1
-放課後は授業中だよ。	3.3bg 1.5 2.yh 1.bo 1.1b 1.9 1
-決まり！絵の具持ってくるね。	3.kj 1 3.3bi 5.b0.5 1.z 1
+放課後は授業中だよ。	3.3k2 1.5 2.yh 1.bo 1.1b 1.9 1
+決まり！絵の具持ってくるね。	3.kj 1 3.3k4 5.b0.5 1.z 1
 漢字、どうやって覚えてる？	2.xy 1 2.b5 3.9n.5 4.qh.6 1
-部首で意味を考えて、三回書きます。	2.3bj 1.l 2.ji 1.1t 3.kn.5 1 2.9x 4.9r.0 1
+部首で意味を考えて、三回書きます。	2.3k5 1.l 2.ji 1.1t 3.kn.5 1 2.9x 4.9r.0 1
 部長で意味を考えて、三回泣きます。	2.1r 1.l 2.ji 1.1t 3.kn.5 1 2.9x 4.ht.0 1
 覚えないで忘れます。	5.qh.s 4.6g.0 1
-「さんずい」は水、とかね。	1 4.3bk 1 1.5 1.4g 1 2.1ts 1.z 1
+「さんずい」は水、とかね。	1 4.3k6 1 1.5 1.4g 1 2.1ts 1.z 1
 昨日のクラス会、来なかったね。どうしたの？	2.k1 1.n 3.2r8 1.n8 1 5.9k.v 1.z 1 2.b5 2.2k.2 1.n 1
 急にバイトが入っちゃって。ごめん。	1.1vc 1.3 3.1a6 1.b 6.3y.20 1 3.1qu 1
 急にバイクが入っちゃって。ごめん。	1.1vc 1.3 3.1aw 1.b 6.3y.20 1 3.1qu 1
-会いたくなかった。	8.15.46 1
+会いたくなかった。	8.15.4b 1
 次は一緒に行こうね。	1.1q 1.5 2.65 1.3 3.59.3 1.z 1
-作文のテーマ、「将来の夢」だって。	2.3bl 1.n 3.1um 1 1 2.w2 1.n 1.yd 1 3.co 1
+作文のテーマ、「将来の夢」だって。	2.3k7 1.n 3.1um 1 1 2.w2 1.n 1.yd 1 3.co 1
 自分の店を持つことを書こうかな。	2.w3 1.n 1.5e 1.1t 2.b0 2.9a 1.1t 3.9r.3 1.7 1.1m 1
 昨日見た夢を書こうかな。	2.k1 2.s.2 1.yd 1.1t 3.9r.3 1.7 1.1m 1
 将来は終わりました。	2.w2 1.5 6.1z.1 1
 いいね、読ませてよ。	2.v 1.z 1 4.je.2l 1.9 1
-カンニングは絶対だめだからね。	5.3bm 1.5 2.sb 2.dq 1.1b 2.1c 1.z 1
+カンニングは絶対だめだからね。	5.3k8 1.5 2.sb 2.dq 1.1b 2.1c 1.z 1
 分かってるよ。自分で頑張る。	5.dh.6 1.9 1 2.w3 1.l 3.88 1
 分かってるよ。見せてね。	5.dh.6 1.9 1 3.8i.5 1.z 1
 カニは好きだよ。	2.cl 1.5 2.c 1.1b 1.9 1
 よし、終わったらラーメンだ。	2.1o 1 5.1z.2 4.5f 1.1b 1
-聴解、数字だけ聞き取れないんだ。	2.37q 1 2.1z6 2.3c 6.1t6.i 1.1v 1.1b 1
-電話番号を書き取る練習がいいらしいよ。	2.4v 2.4w 1.1t 4.3bn 2.dc 1.b 5.v 1.9 1
+聴解、数字だけ聞き取れないんだ。	2.3bp 1 2.1z6 2.3c 6.1t6.i 1.1v 1.1b 1
+電話番号を書き取る練習がいいらしいよ。	2.4v 2.4w 1.1t 4.3k9 2.dc 1.b 5.v 1.9 1
 電話番号を食べる練習がいいらしいよ。	2.4v 2.4w 1.1t 3.4l 2.dc 1.b 5.v 1.9 1
 数字は見ればいいよ。	2.1z6 1.5 5.s.4 1.9 1
 じゃあ、読んでくれる？ゼロ九ゼロ…。	3.3t 1 6.je.x 1 2.lx 1.c6 2.lx 1 1
@@ -11913,121 +13025,24 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 日本で寝ながら、資格を食べたいんだ。	2.u6 1.l 4.a.1c 1 2.20k 1.1t 4.4l.15 1.1v 1.1b 1
 卒業はしません。	2.ur 1.5 4.2k.11 1
 いいね。電気の資格？	2.v 1.z 1 2.uj 1.n 2.20k 1
-おはようございます。今日も早いですね。	9.17 1 2.1d 1.r 4.jn.0 1.z 1
-おはようございます。電車が空いているので。	9.17 1 2.1k 1.b 5.1is.6 2.3g 1
-おはようございました。	4.12 6.1dk.1 1
-早い！遅れました。	2.jn 1 5.160.1 1
-いい習慣ですね。	2.v 2.3bo 2.d 1.z 1
-この資料、二部コピーしてくれる？	2.1 2.2ux 1 1.86 1.1z0 3.2uq 5.2k.x 1
-はい、両面でよろしいですか。	2.3e 1 2.2ur 1.l 6.96.0 1.7 1
-はい、半部にします。	2.3e 1 1.2xb 1.1z0 1.3 3.2k.0 1
-自分でどうぞ。	2.w3 1.l 3.6w 1
-うん、ホチキスもお願い。	2.gd 1 4.2ut 1.r 3.a6 1
-会議室、十時から使ってます？	2.1le 1.1ty 1 1.4b 1.b7 2.1c 5.r9.u 1
-表では空いています。予約を入れましょうか。	1.2ck 1.l 1.5 6.1is.g 1 2.rd 1.1t 6.e0.h 1.7 1
-表では寝ています。	1.2ck 1.l 1.5 5.a.g 1
-十時は夜です。	1.4b 1.b7 1.5 1.8b 2.d 1
-お願いします。一時間で。	6.6p 1 3.ue 1.l 1
-お疲れさまでした。	5.tk 2.d 1.a0 1
-ご苦労さん。早く帰れ。	5.3bp 1 2.jn 2.d4 1
-また明日。	2.75 2.5x 1
-電話、取ってもらっていい？今、手が離せなくて。	2.4v 1 9.e2.35 1 1.7q 1 1.de 1.b 5.2k6.s 1
-もしもし、誰？	4.ef 1 1.i7 1
-はい、手を切りましょうか。	2.3e 1 1.de 1.1t 6.e3.h 1.7 1
-ありがとう、助かった。	5.21 1 4.e.2 1
-課長、今日機嫌よくない？	2.m6 1 2.1d 2.1ac 4.1o.i 1
-昨日、応援しているチームが負けたそうです。	2.k1 1 2.ic 4.2k.6 3.3bq 1.b 3.2t.2 2.3s 2.d 1
-昨日、応援しているチームを食べたそうです。	2.k1 1 2.ic 4.2k.6 3.3bq 1.1t 3.4l.2 2.3s 2.d 1
-直接聞いてきます。大声で。	2.1cv 6.57.u 1 2.27l 1.l 1
-報告は午後にしよう。	2.1z9 1.5 2.f4 1.3 3.2k.3 1
-有給、取りたいんだけど言いにくくて。	2.2tx 1 4.e2.15 1.1v 1.1b 2.bb 6.3o.5 1
-早めに言えば、みんなも調整できますよ。	2.5j 1.3 3.3o.4 1 3.vh 1.r 2.3br 4.81.0 1.9 1
-黙って休めばいいですよ。	3.16g.5 7.gq.p 1.9 1
-給料は言いやすいですよ。	2.1rp 1.5 7.3o.1q 1.9 1
-そうだね、明日相談する。	2.3s 1.1b 1.z 1 2.5x 2.1l9 2.2k 1
-このメール、「了解しました」でいいかな。	2.1 3.bx 1 1 2.jk 4.2k.1 1 1.1b 2.v 1.7 1.1m 1
-お客様には「承知しました」の方がいいですよ。	3.zz 1.3 1.5 1 2.1b1 4.2k.1 1 1.n 1.93 1.b 4.v.0 1.9 1
-お客様には「オッケー」の方がいいですよ。	3.zz 1.3 1.5 1 4.w5 1 1.n 1.93 1.b 4.v.0 1.9 1
-返事はしなくていいです。	2.i9 1.5 8.2k.26 1
-だよね。直しとく。	1.1b 1.9 1.z 1 2.v9 2.239 1
-ランチ、どこ行く？	3.38n 1 2.k 2.59 1
-新しくできた定食屋はどうですか。	3.6x 3.81.2 2.3bs 1.5g 1.5 2.b5 2.d 1.7 1
-昨日できる定食屋はどうですか。	2.k1 3.81 2.3bs 1.5g 1.5 2.b5 2.d 1.7 1
-会議室で寝ます。	2.1le 1.1ty 1.l 3.a.0 1
-いいね、日替わりが安いらしい。	2.v 1.z 1 4.3bt 1.b 5.km 1
-名刺、切らしちゃって。どうしよう。	2.1pf 1 7.3bu.20 1 2.b5 3.2k.3 1
-「切らしておりまして」とお詫びすればいいですよ。	1 9.3bu.u 1 1.2e 3.1zd 7.2k.p 1.9 1
-紙を切って、名前を書きましょう。	1.10f 1.1t 3.e3.5 1 2.63 1.1t 6.9r.h 1
-名刺を返してもらいましょう。	2.1pf 1.1t 10.11m.33 1
-後でメールしよう。	2.1tt 3.bx 3.2k.3 1
-プリンター、また紙詰まりだよ…。	5.3bv 1 2.75 4.3bw 1.1b 1.9 1 1
-後ろのふたを開けて、ゆっくり引くと取れます。	2.dj 1.n 2.3bx 1.1t 3.1hx.5 1 4.ff 2.c1 1.2e 4.rk.0 1
-力いっぱい蹴ると取れます。	5.2vi 2.32b 1.2e 4.rk.0 1
-神がつまらないんですね。	1.2lh 1.b 5.2lu 1.1v 2.d 1.z 1
-おお、取れた。詳しいね。	2.hb 1 3.rk.2 1 3.146 1.z 1
-来週の出張、大阪だって。いいなあ。	2.28 1.n 2.3by 1 2.8z 3.co 1 2.v 2.24 1
-日帰りなので、忙しいですけどね。	3.3bz 1.1b 2.3g 1 5.u8.0 2.bb 1.z 1
-日帰りなので、三日泊まります。	3.3bz 1.1b 2.3g 1 2.ev 5.1tb.0 1
-大阪が来ます。	2.8z 1.b 3.9k.0 1
-お土産は豚まんでよろしく！	3.2j0 1.5 3.3c0 1.l 4.1kj 1
-ここ、判子じゃなくて電子でいいんだよ。	2.cg 1 2.3c1 2.9j 2.au 1.su 2.1vf 1.1b 2.v 1.1v 1.1b 1.9 1
-そうなんですか。やり方を教えてください。	2.3s 1.1b 1.1v 2.d 1.7 1 3.3c2 1.1t 7.7n.d 1
-じゃあ、画面に判子を押します。	3.3t 1 2.wo 1.3 2.3c1 1.1t 4.hr.0 1
-電車でいいんですね。	2.1k 1.1b 2.v 1.1v 2.d 1.z 1
-このボタンを押すだけ。	2.1 3.24y 1.1t 2.hr 2.3c 1
-残業、今日もか…。	2.253 1 2.1d 1.r 1.7 1 1
-手伝えることがあれば、言ってください。	4.3c3 2.9a 1.b 3.6.4 1 7.3o.d 1
-頑張って。私は帰ります、あはは。	4.88.5 1 1.q 1.5 4.d4.0 1 1.2w 2.fw 1
-残業は残りました。	2.253 1.5 5.141.1 1
-ありがとう。この確認だけお願い。	5.21 1 2.1 2.1lg 2.3c 3.a6 1
-新人さん？分からないこと、何でも聞いて。	2.1w7 2.6z 1 5.dh.i 2.9a 1 1.aa 2.3v 3.57.5 1
-ありがとうございます。さっそくですが、ロッカーはどこですか。	10.f 1 4.2mt 2.d 1.b 1 4.3c4 1.5 2.k 2.d 1.7 1
-何でも知っています。	1.aa 2.3v 6.2c.g 1
-神人ではありません。人間です。	2.3c5 1.l 1.5 5.6.11 1 2.1h1 2.d 1
-廊下の突き当たりだよ。	2.301 1.n 6.3c6.2 1.9 1
-エアコン、寒くないですか。	4.ul 1 6.1e.y 1.7 1
-少し上げてもいいですか。二十六度ぐらいに。	2.7w 3.2z.5 1.r 4.v.0 1.7 1 1.86 1.4b 1.4c 1.4d 3.y1 1.3 1
-少し上げてもいいですか。エアコンを屋根に。	2.7w 3.2z.5 1.r 4.v.0 1.7 1 4.ul 1.1t 2.2c5 1.3 1
-寒いのはギャグですか。	2.1e 1.n 1.5 3.3c7 2.d 1.7 1
-どうぞどうぞ。私も寒かった。	3.6w 3.6w 1 1.q 1.r 4.1e.2 1
-会議、リモートに変わったって。	2.1le 1 4.3c8 1.3 4.hh.2 2.3n 1
-リンクを送ってもらえますか。	2.vj 1.1od 1.1t 8.10j.8 1.7 1
-リンゴを送ってもらえますか。	2.vj 1.2nm 1.1t 8.10j.8 1.7 1
-テレビのリモコンですね。	3.1qy 1.n 4.29e 2.d 1.z 1
-今チャットに貼りました。	1.7q 4.1h8 1.3 5.1n2.1 1
-マイク、ミュートになってますよ。	3.2ry 1 4.3c9 1.3 5.1h.u 1.9 1
-あ、失礼しました。聞こえますか。	1.2w 1 2.bm 4.2k.1 1 5.12d.0 1.7 1
-あ、失礼しました。帰ります。	1.2w 1 2.bm 4.2k.1 1 4.d4.0 1
-マイクさんは外国の人です。	3.2ry 2.6z 1.5 2.j5 1.n 1.11 2.d 1
-はい、大丈夫です。続けてください。	2.3e 1 3.71 2.d 1 7.x8.d 1
-締め切り、明日の朝でしたっけ。	4.3ca 1 2.5x 1.n 1.mz 2.d 1.a0 2.jj 1
-いいえ、今日の五時です。急ぎましょう。	3.u4 1 2.1d 1.n 1.d3 1.b7 2.d 1 6.3f.h 1
-いいえ、昨日の五時です。ゆっくりしましょう。	3.u4 1 2.k1 1.n 1.d3 1.b7 2.d 1 4.ff 5.2k.h 1
-窓を閉め切りました。	1.zt 1.1t 7.3cb.1 1
-えっ！手伝ってください！	2.dv 1 8.30.d 1
-差し入れのドーナツ、一人一個どうぞ。	4.3cc 1.n 4.3cd 1 2.js 2.11q 3.6w 1
-ありがとうございます。いただきます。	10.f 1 6.34 1
-ありがとうございます。十個もらいます。	10.f 1 2.1yf 5.u.0 1
-差し入れって、刺すんですか。	4.3cc 2.3n 1 2.18x 1.1v 2.d 1.7 1
-抹茶味が人気ですよ。	2.19z 1.ni 1.b 2.yz 2.d 1.9 1
 これ、プレゼント用に包んでもらえるのかな。	2.gk 1 5.n0 1.1eo 1.3 7.1sk.35 1.n 1.7 1.1m 1
 レジで頼めば、無料でやってくれますよ。	2.17f 1.l 3.m3.4 1 2.18z 1.l 7.9n.1u 1.9 1
 レジで頼めば、食べてくれますよ。	2.17f 1.l 3.m3.4 1 7.4l.1u 1.9 1
 プレゼントは要りません。	5.n0 1.5 5.1u3.11 1
 じゃあ、リボンは赤にしよう。	3.3t 1 3.2lm 1.5 1.16p 1.3 3.2k.3 1
-税込みですか、税抜きですか、この値段。	3.3ce 2.d 1.7 1 1.3cf 2.1p3 2.d 1.7 1 2.1 2.l1 1
-小さく「税抜き」と書いてありますね。	3.5v 1 1.3cf 2.1p3 1 1.2e 7.9r.u 1.z 1
+税込みですか、税抜きですか、この値段。	3.3ka 2.d 1.7 1 1.3kb 2.1p3 2.d 1.7 1 2.1 2.l1 1
+小さく「税抜き」と書いてありますね。	3.5v 1 1.3kb 2.1p3 1 1.2e 7.9r.u 1.z 1
 大きく「無料」と書いてありますね。	3.9l 1 2.18z 1 1.2e 7.9r.u 1.z 1
-税は込みません、電車は込みます。	1.3cf 1.5 5.3cg.11 1 2.1k 1.5 4.3cg.0 1
+税は込みません、電車は込みます。	1.3kb 1.5 5.3kc.11 1 2.1k 1.5 4.3kc.0 1
 やっぱり。一割足さないと。	4.133 1 1.b9 1.c7 4.2a7.i 1.2e 1
 どれも良くて、三十分も迷ってる。	2.qc 1.r 3.bg.5 1 3.7p 1.r 4.7d.6 1
 一番最初に手に取ったのは、どれですか。	2.5c 2.2l 1.3 1.de 1.3 3.e2.2 1.n 1.5 1 2.qc 2.d 1.7 1
 道に迷ったら、地図を見てください。	1.6o 1.3 4.7d.2 1 2.74 1.1t 6.s.d 1
 早く決めてください、迷惑です。	2.jn 7.ry.d 1 2.1us 2.d 1
 …これだ！決めた。	1 2.gk 1.1b 1 3.ry.2 1
-在庫、もう一つありますかね。	2.3ch 1 2.4n 2.zg 4.6.0 1.7 1.z 1
+在庫、もう一つありますかね。	2.3kd 1 2.4n 2.zg 4.6.0 1.7 1.z 1
 店員さんが奥を見てくれるそうです。	2.73 2.6z 1.b 1.17t 1.1t 5.s.x 2.3s 2.d 1
-在庫は私の家にあります。	2.3ch 1.5 1.q 1.n 1.d2 1.3 4.6.0 1
+在庫は私の家にあります。	2.3kd 1.5 1.q 1.n 1.d2 1.3 4.6.0 1
 もう一つの店を買いましょう。	2.4n 2.zg 1.n 1.5e 1.1t 6.m.h 1
 姉の分も買いたくて。	1.1dq 1.n 1.26z 1.r 5.m.3i 1
 返品って、何日までできるんだっけ。	2.m0 2.3n 1 2.1jj 2.6d 3.81 1.1v 1.1b 2.jj 1
@@ -12035,13 +13050,13 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 レシートがなければ、一年だそうです。	4.m1 1.b 4.au.4 1 1.b9 1.j7 1.1b 2.3s 2.d 1
 変な品はありません。	1.ww 1.1b 1.2wp 1.5 5.6.11 1
 捨てないで取っておこう。	5.ac.s 6.e2.2v 1
-ここのおじさん、値引きしてくれるよ。	2.cg 1.n 4.15t 1 3.3ci 5.2k.x 1.9 1
+ここのおじさん、値引きしてくれるよ。	2.cg 1.n 4.15t 1 3.3ke 5.2k.x 1.9 1
 でも、無理に頼むのは悪いですよね。	2.3v 1 2.u3 1.3 2.m3 1.n 1.5 4.g9.0 1.9 1.z 1
 じゃあ、半分盗みましょう。	3.3t 1 2.by 6.o4.h 1
 おじさんを引っ張りましょう。	4.15t 1.1t 8.26k.h 1
 常連になれば、向こうからしてくれる。	2.9t 1.3 3.1h.4 1 3.1gn 2.1c 5.2k.x 1
 母の日に何をあげたらいいかな。	1.k9 1.n 1.fp 1.3 1.aa 1.1t 4.ka.2 2.v 1.7 1.1m 1
-手紙を添えたら、何でも喜ばれますよ。	2.pk 1.1t 4.3cj.2 1 1.aa 2.3v 5.q1.r 1.9 1
+手紙を添えたら、何でも喜ばれますよ。	2.pk 1.1t 4.3kf.2 1 1.aa 2.3v 5.q1.r 1.9 1
 父をあげたらどうですか。	1.1rc 1.1t 4.ka.2 2.b5 2.d 1.7 1
 請求書をあげましょう。	2.1x8 1.mo 1.1t 6.ka.h 1
 いいね、花と手紙にする。	2.v 1.z 1 1.ay 1.2e 2.pk 1.3 2.2k 1
@@ -12051,28 +13066,28 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 五十人以上続いています。	1.d3 1.4b 1.11 2.1tr 6.tp.g 1
 建物も味があるよね。	2.23a 1.r 1.ni 1.b 2.6 1.9 1.z 1
 写真、撮ってもいいのかしら。	2.5s 1 3.5t.5 1.r 2.v 1.n 3.t 1
-あそこに「撮影禁止」と書いてあります。	3.kq 1.3 1 2.3ck 2.2g7 1 1.2e 7.9r.u 1
-あそこに「撮影歓迎」と書いてあります。	3.kq 1.3 1 2.3ck 2.ie 1 1.2e 7.9r.u 1
+あそこに「撮影禁止」と書いてあります。	3.kq 1.3 1 2.3kg 2.2g7 1 1.2e 7.9r.u 1
+あそこに「撮影歓迎」と書いてあります。	3.kq 1.3 1 2.3kg 2.ie 1 1.2e 7.9r.u 1
 写真は持って帰れません。	2.5s 1.5 3.b0.5 5.1yt.11 1
 あら、気づかなかったわ。	2.h 1 7.mf.v 1.4f 1
 現金だけですって。カードしか持ってない！	2.wi 2.3c 2.d 2.3n 1 3.p7 2.8l 5.b0.t 1
-向かいのコンビニで下ろせますよ。	3.1rr 1.n 4.1bf 1.l 5.3cl.0 1.9 1
-向かいの山で下ろせますよ。	3.1rr 1.n 1.1eh 1.l 5.3cl.0 1.9 1
+向かいのコンビニで下ろせますよ。	3.1rr 1.n 4.1bf 1.l 5.3kh.0 1.9 1
+向かいの山で下ろせますよ。	3.1rr 1.n 1.1eh 1.l 5.3kh.0 1.9 1
 カードを半分に切ってください。	3.p7 1.1t 2.by 1.3 7.e3.d 1
 急いで行ってくる！	8.3f.5 1
 サイズ、Mでも大きいな。	3.ly 1 1 2.3v 3.9l 1.1m 1
-子ども用の大きいのを見てみたらどうですか。	3.35o 1.1eo 1.n 3.9l 1.n 1.1t 5.s.29 2.b5 2.d 1.7 1
+子ども用の大きいのを見てみたらどうですか。	3.39q 1.1eo 1.n 3.9l 1.n 1.1t 5.s.29 2.b5 2.d 1.7 1
 もっと食べてください。	3.q4 7.4l.d 1
 大きいのは声です。	3.9l 1.n 1.5 1.i4 2.d 1
 その手があったか！安いし。	2.i 1.de 1.b 3.6.2 1.7 1 2.km 1.1re 1
 セールは明日までだって。今日買う？	3.16r 1.5 2.5x 2.6d 3.co 1 2.1d 2.m 1
 一晩考えて、明日決めます。	2.2mg 3.kn.5 1 2.5x 4.ry.0 1
 昨日買うことにします。	2.k1 2.m 2.9a 1.3 3.2k.0 1
-セールは船の帆です。	3.16r 1.5 1.162 1.n 1.3cm 2.d 1
-売り切れても知らないよー。	4.z1 1.su 1.r 6.3cn 1
+セールは船の帆です。	3.16r 1.5 1.162 1.n 1.3ki 2.d 1
+売り切れても知らないよー。	4.z1 1.su 1.r 6.3kj 1
 店員さんに話しかけられるの、ちょっと苦手。	2.73 2.6z 1.3 7.22z.1n 1.n 1 4.8r 2.vg 1
 「見ているだけです」と言えば大丈夫ですよ。	1 4.s.6 2.3c 2.d 1 1.2e 3.3o.4 3.71 2.d 1.9 1
-「あっちへ行け」と言えば大丈夫ですよ。	1 3.3co 1.78 2.59 1 1.2e 3.3o.4 3.71 2.d 1.9 1
+「あっちへ行け」と言えば大丈夫ですよ。	1 3.3kk 1.78 2.59 1 1.2e 3.3o.4 3.71 2.d 1.9 1
 店員さんも苦い味です。	2.73 2.6z 1.r 2.zr 1.ni 2.d 1
 その言葉、覚えとく。	2.i 2.22 1 2.qh 2.239 1
 重い物は配達してくれるんだって。	2.gc 1.hl 1.5 2.hj 5.2k.x 1.1v 3.co 1
@@ -12086,13 +13101,13 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 代わりに私を買ってください。	3.1cf 1.3 1.q 1.1t 7.m.d 1
 まず見積もりだね。	2.mt 4.2zm 1.1b 1.z 1
 閉店の音楽、流れてきたね。	2.2iy 1.n 2.y8 1 5.v8.w 1.z 1
-もう帰らないと。「蛍の光」ですね。	2.4n 4.d4.i 1.2e 1 1 1.3cp 1.n 1.25k 1 2.d 1.z 1
+もう帰らないと。「蛍の光」ですね。	2.4n 4.d4.i 1.2e 1 1 1.3kl 1.n 1.25k 1 2.d 1.z 1
 楽しいから踊りましょう。	3.in 2.1c 6.19u.h 1
 店が流れてきましたね。	1.5e 1.b 7.v8.10 1.z 1
 急いでレジ行こう。	3.3f.5 2.17f 3.59.3 1
-これ、国産って書いてあるけど、高いね。	2.gk 1 2.3cq 2.3n 5.9r.5 2.bb 1 2.uo 1.z 1
-隣の外国産は半分の値段ですね。	1.12j 1.n 3.3cr 1.5 2.by 1.n 2.l1 2.d 1.z 1
-国が産まれたんですね。	1.2a 1.b 4.3cs.2 1.1v 2.d 1.z 1
+これ、国産って書いてあるけど、高いね。	2.gk 1 2.3km 2.3n 5.9r.5 2.bb 1 2.uo 1.z 1
+隣の外国産は半分の値段ですね。	1.12j 1.n 3.3kn 1.5 2.by 1.n 2.l1 2.d 1.z 1
+国が産まれたんですね。	1.2a 1.b 4.3ko.2 1.1v 2.d 1.z 1
 高いのは背です。	2.uo 1.n 1.5 1.2mw 2.d 1
 うーん、今日は安い方で。	3.2g 1 2.1d 1.5 2.km 1.93 1.l 1
 すみません、ドアを押さえてもらえますか。	5.0 1 2.1rk 1.1t 9.1dw.8 1.7 1
@@ -12101,99 +13116,99 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 赤ちゃんを押さえます。	4.1sr 1.1t 5.1dw.0 1
 助かります！	5.e.0 1
 ネットで見た時と、色が違うな。	3.1e3 1.l 2.s.2 1.b7 1.2e 1 1.90 1.b 2.uc 1.1m 1
-実物を見に来てよかったですね。	2.3ct 1.1t 1.s 1.3 8.9k.3u 1.z 1
+実物を見に来てよかったですね。	2.3kp 1.1t 1.s 1.3 8.9k.3u 1.z 1
 ネットの色を食べましょう。	3.1e3 1.n 1.90 1.1t 6.4l.h 1
 目が違うんですよ。	1.8o 1.b 2.uc 1.1v 2.d 1.9 1
 本当だよ。こっちの方が好きだ。	2.5r 1.1b 1.9 1 3.tx 1.n 1.93 1.b 2.c 1.1b 1
 お会計、千八百円だって。ぴったりある！	1.w 2.186 1 1.1uk 3.2hl 3.co 1 4.31f 2.6 1
-すごい、小銭がきれいに片付きましたね。	3.ci 1 2.3cu 1.b 3.5q 1.3 6.3cv.1 1.z 1
-すごい、小銭が増えましたね。	3.ci 1 2.3cu 1.b 5.2bs.1 1.z 1
+すごい、小銭がきれいに片付きましたね。	3.ci 1 2.3kq 1.b 3.5q 1.3 6.3kr.1 1.z 1
+すごい、小銭が増えましたね。	3.ci 1 2.3kq 1.b 5.2bs.1 1.z 1
 千八百人もいます。	1.1uk 2.2d4 1.11 1.r 3.y.0 1
 今日はいいことありそう。	2.1d 1.5 2.v 2.9a 2.6 2.3s 1
-このボールペン、試し書きしてもいいですか。	2.1 5.3cw 1 4.3cx 2.2k.5 1.r 4.v.0 1.7 1
+このボールペン、試し書きしてもいいですか。	2.1 5.3ks 1 4.3kt 2.2k.5 1.r 4.v.0 1.7 1
 その紙に書いていいみたいですよ。	2.i 1.10f 1.3 5.9r.5 3.51 2.d 1.9 1
 壁に書いていいみたいですよ。	1.20l 1.3 5.9r.5 3.51 2.d 1.9 1
-試しに食べてみてください。	2.3cy 1.3 9.4l.2w 1
-お、なめらか。これにしよう。	1.w 1 4.3cz 1 2.gk 1.3 3.2k.3 1
+試しに食べてみてください。	2.3ku 1.3 9.4l.2w 1
+お、なめらか。これにしよう。	1.w 1 4.3kv 1 2.gk 1.3 3.2k.3 1
 靴、片方ずつサイズが違うって言われて…。	1.bu 1 2.4z 2.bz 3.ly 1.b 2.uc 2.3n 4.3o.19 1 1
 大きい方に合わせて、中敷きを入れるといいそうです。	3.9l 1.93 1.3 4.2cj.5 1 1.bo 2.qu 1.1t 3.e0 1.2e 2.yg 2.3s 2.d 1
 小さい方に合わせて、我慢するといいそうです。	3.5v 1.93 1.3 4.2cj.5 1 2.16z 2.2k 1.2e 2.yg 2.3s 2.d 1
 足を切りましょう。	1.dw 1.1t 6.e3.h 1
 なるほど、中敷きね。	4.sq 1 1.bo 2.qu 1.z 1
-ガチャガチャ、もう五回もやっちゃった。	6.3d0 1 2.4n 1.d3 1.a2 1.r 6.9n.7 1
+ガチャガチャ、もう五回もやっちゃった。	6.3kw 1 2.4n 1.d3 1.a2 1.r 6.9n.7 1
 同じのが出たら、交換しようか。	2.76 1.n 1.b 3.dx.2 1 2.1z1 3.2k.3 1.7 1
 同じのが出たら、食べようか。	2.76 1.n 1.b 3.dx.2 1 4.4l.3 1.7 1
 五回で一階ですね。	1.d3 1.a2 1.l 2.2jj 2.d 1.z 1
 ほんと？猫のが欲しいんだ。	3.q5 1 1.d0 1.n 1.b 3.sd 1.1v 1.1b 1
 花、長持ちさせるコツってあります？	1.ay 1 3.2sq 3.2k.30 2.1z2 2.3n 4.6.0 1
-毎日水を替えて、茎を斜めに切るといいです。	2.25 1.4g 1.1t 3.fb.5 1 1.13m 1.1t 2.3d1 1.3 2.e3 1.2e 4.yg.0 1
+毎日水を替えて、茎を斜めに切るといいです。	2.25 1.4g 1.1t 3.fb.5 1 1.13m 1.1t 2.3kx 1.3 2.e3 1.2e 4.yg.0 1
 毎日お茶をあげて、花を切るといいです。	2.25 2.114 1.1t 3.ka.5 1 1.ay 1.1t 2.e3 1.2e 4.yg.0 1
 長い花を持ってください。	2.xe 1.ay 1.1t 7.b0.d 1
 やってみます。	6.9n.k 1
 昔の教科書、まだ売れるんですね。	1.eb 1.n 3.1jo 1 2.aq 3.13l 1.1v 2.d 1.z 1
-書き込みが少ないと、高く買ってくれますよ。	4.3d2 1.b 3.385 1.2e 1 2.uo 7.m.1u 1.9 1
-書き込みが多いと、高く買ってくれますよ。	4.3d2 1.b 2.9h 1.2e 1 2.uo 7.m.1u 1.9 1
+書き込みが少ないと、高く買ってくれますよ。	4.3ky 1.b 3.3gy 1.2e 1 2.uo 7.m.1u 1.9 1
+書き込みが多いと、高く買ってくれますよ。	4.3ky 1.b 2.9h 1.2e 1 2.uo 7.m.1u 1.9 1
 本は走れません。	1.gv 1.5 5.2wx.11 1
-きれいに使っててよかった。	3.5q 1.3 8.r9.47 1
-和菓子って、食べるのがもったいないくらいきれい。	3.3d3 2.3n 1 3.4l 1.n 1.b 6.wg 3.xr 3.5q 1
+きれいに使っててよかった。	3.5q 1.3 8.r9.4c 1
+和菓子って、食べるのがもったいないくらいきれい。	3.3kz 2.3n 1 3.4l 1.n 1.b 6.wg 3.xr 3.5q 1
 季節の花の形なんですね。	2.3d 1.n 1.ay 1.n 1.1n3 1.1b 1.1v 2.d 1.z 1
 季節の鼻の形なんですね。	2.3d 1.n 1.19n 1.n 1.1n3 1.1b 1.1v 2.d 1.z 1
 じゃあ、捨てましょう。	3.3t 1 6.ac.h 1
 先に写真だね。	1.6k 1.3 2.5s 1.1b 1.z 1
-このゲーム、二人でできるよ。一緒にやらない？	2.1 3.3d4 1 2.o7 1.l 3.81 1.9 1 2.65 1.3 4.9n.i 1
-いいの？手加減してね。	2.v 1.n 1 3.3d5 2.2k.5 1.z 1
+このゲーム、二人でできるよ。一緒にやらない？	2.1 3.392 1 2.o7 1.l 3.81 1.9 1 2.65 1.3 4.9n.i 1
+いいの？手加減してね。	2.v 1.n 1 3.3l0 2.2k.5 1.z 1
 いいの？手を切ってね。	2.v 1.n 1 1.de 1.1t 3.e3.5 1.z 1
 二人は多すぎる。	2.o7 1.5 4.9h.1x 1
-負けたらジュースおごり！	4.2t.2 4.3d6 3.qy 1
-あと一回で取れそうなのに、小銭がない！	2.85 2.1gm 1.l 2.rk 2.3s 1.1b 2.3p 1 2.3cu 1.b 2.au 1
+負けたらジュースおごり！	4.2t.2 4.3l1 3.qy 1
+あと一回で取れそうなのに、小銭がない！	2.85 2.1gm 1.l 2.rk 2.3s 1.1b 2.3p 1 2.3kq 1.b 2.au 1
 両替機、あの柱の裏にあるよ。	2.2ka 1.24p 1 2.38 1.1mv 1.n 1.1an 1.3 2.6 1.9 1
 両親、あの柱の裏にいるよ。	2.1oo 1 2.38 1.1mv 1.n 1.1an 1.3 2.y 1.9 1
 じゃあ、私が取るね。	3.3t 1 1.q 1.b 2.e2 1.z 1
-見張ってて！すぐ戻る！	5.3d7.m 1 2.am 2.14g 1
+見張ってて！すぐ戻る！	5.3ed.m 1 2.am 2.14g 1
 それ、どうやって取ったの？コツは？	2.aw 1 2.b5 3.9n.5 3.e2.2 1.n 1 2.1z2 1.5 1
-真ん中じゃなくて、頭の方を狙うんだ。	3.3b9 2.9j 2.au 1.su 1 1.8k 1.n 1.93 1.1t 2.3d8 1.1v 1.1b 1
-真ん中を見ないで、目を閉じるんだ。	3.3b9 1.1t 4.s.s 1 1.8o 1.1t 3.1bd 1.1v 1.1b 1
+真ん中じゃなくて、頭の方を狙うんだ。	3.3ci 2.9j 2.au 1.su 1 1.8k 1.n 1.93 1.1t 2.3l2 1.1v 1.1b 1
+真ん中を見ないで、目を閉じるんだ。	3.3ci 1.1t 4.s.s 1 1.8o 1.1t 3.1bd 1.1v 1.1b 1
 骨は食べないよ。	1.15s 1.5 4.4l.i 1.9 1
 なるほど、重い方か！	4.sq 1 2.gc 1.93 1.7 1
-この映画、泣けるって聞いたけど、ハンカチ要る？	2.1 2.fi 1 3.1cq 2.3n 3.57.2 2.bb 1 4.3d9 2.1u3 1
+この映画、泣けるって聞いたけど、ハンカチ要る？	2.1 2.fi 1 3.1cq 2.3n 3.57.2 2.bb 1 4.3l3 2.1u3 1
 一枚じゃ足りないと思うよ。	2.h2 2.9j 4.pc.i 1.2e 2.2f 1.9 1
 一本じゃ足りないと思うよ。	2.13s 2.9j 4.pc.i 1.2e 2.2f 1.9 1
 泣く人は入れません。	2.ht 1.11 1.5 5.e0.11 1
 タオル持ってくればよかった。	3.1du 10.b0.3p 1
-ポップコーン、塩とキャラメル、半々にできるって！	6.jl 1 1.gm 1.2e 5.jm 1 2.3da 1.3 3.81 2.3n 1
+ポップコーン、塩とキャラメル、半々にできるって！	6.jl 1 1.gm 1.2e 5.jm 1 2.3l4 1.3 3.81 2.3n 1
 それなら、けんかにならないね。	4.1o2 1 3.iu 1.3 4.1h.i 1.z 1
 それなら、けんかしようね。	4.1o2 1 3.iu 3.2k.3 1.z 1
 塩だけ半分捨てよう。	1.gm 2.3c 2.by 4.ac.3 1
-天才の発明だよ。	2.1a4 1.n 2.3db 1.1b 1.9 1
-上映中は携帯の電源、切ってくださいね。	2.3dc 1.bo 1.5 2.33q 1.n 2.240 1 7.e3.d 1.z 1
+天才の発明だよ。	2.1a4 1.n 2.3l5 1.1b 1.9 1
+上映中は携帯の電源、切ってくださいね。	2.3l6 1.bo 1.5 2.33q 1.n 2.240 1 7.e3.d 1.z 1
 はい、今切りました。	2.3e 1 1.7q 5.e3.1 1
 はい、今切手を買いました。	2.3e 1 1.7q 2.13y 1.1t 5.m.1 1
-はい、光らせておきます。	2.3e 1 8.3dd.18 1
+はい、光らせておきます。	2.3e 1 8.3l7.18 1
 ご協力ありがとうございます。	3.re 10.f 1
-ボウリング、久しぶりで腕が上がらない。	5.3de 1 4.n5 1.l 1.1vs 1.b 5.1w0.i 1
+ボウリング、久しぶりで腕が上がらない。	5.3l8 1 4.n5 1.l 1.1vs 1.b 5.1w0.i 1
 軽いボールに替えたらどうですか。	2.cy 3.2oq 1.3 4.fb.2 2.b5 2.d 1.7 1
 重い石に替えたらどうですか。	2.gc 1.31v 1.3 4.fb.2 2.b5 2.d 1.7 1
 腕が上がったんですね、上手です。	1.1vs 1.b 4.1w0.2 1.1v 2.d 1.z 1 2.of 2.d 1
 九番…いや、八番にする。	1.c6 1.18e 1 2.ap 1 1.an 1.18e 1.3 2.2k 1
-いい汗かいたー。シャワーある？	2.v 1.3df 3.1in.2 1 1 4.3dg 2.6 1
+いい汗かいたー。シャワーある？	2.v 1.3l9 3.1in.2 1 1 4.3la 2.6 1
 更衣室の奥にありますよ。	3.1ha 1.n 1.17t 1.3 4.6.0 1.9 1
 後ろの木にありますよ。	2.dj 1.n 1.12w 1.3 4.6.0 1.9 1
-汗は書けません。	1.3df 1.5 5.207.11 1
+汗は書けません。	1.3l9 1.5 5.207.11 1
 最高。牛乳も飲もう。	2.wd 1 2.1jf 1.r 1.2sx 2.4n 1
 この絵、何を描いたんだと思う？	2.1 1.io 1 1.aa 1.1t 3.ip.2 1.1v 1.1b 1.2e 2.2f 1
 海に見えますが、空かもしれませんね。	1.bq 1.3 4.91.0 1.b 1 1.ij 7.vk 1.z 1
 題名を見たから、質問しないで。	2.2mz 1.1t 2.s.2 2.1c 1 2.ho 4.2k.s 1
-額縁です。	2.3dh 2.d 1
+額縁です。	2.3lb 2.d 1
 正解がないのが、いいところだね。	2.7l 1.b 2.au 1.n 1.b 1 2.v 3.t4 1.1b 1.z 1
-くらげって、ずっと見ていられるね。	3.3di 2.3n 1 3.ql 6.s.48 1.z 1
-心臓も脳もないそうですよ。	2.3dj 1.r 1.3dk 1.r 2.au 2.3s 2.d 1.9 1
-心臓も電話もありますよ。	2.3dj 1.r 2.4v 1.r 4.6.0 1.9 1
+くらげって、ずっと見ていられるね。	3.3lc 2.3n 1 3.ql 6.s.4d 1.z 1
+心臓も脳もないそうですよ。	2.3ld 1.r 1.3le 1.r 2.au 2.3s 2.d 1.9 1
+心臓も電話もありますよ。	2.3ld 1.r 2.4v 1.r 4.6.0 1.9 1
 早く焼きましょう。	2.jn 6.10n.h 1
 え、考えてないの？うらやましい。	1.3z 1 5.kn.t 1.n 1 6.z4 1
-イルカショー、前の席は濡れるって。	3.3dl 3.3dm 1 1.4s 1.n 1.zv 1.5 3.rr 2.3n 1
-カッパを借りて、前で見ましょう！	3.3dn 1.1t 3.1cu.5 1 1.4s 1.l 5.s.h 1
-カッパは頭に皿があります。	3.3dn 1.5 1.8k 1.3 1.1o0 1.b 4.6.0 1
-イルカを濡らさないでください。	3.3dl 1.1t 10.241.1g 1
+イルカショー、前の席は濡れるって。	3.3lf 3.3lg 1 1.4s 1.n 1.zv 1.5 3.rr 2.3n 1
+カッパを借りて、前で見ましょう！	3.3lh 1.1t 3.1cu.5 1 1.4s 1.l 5.s.h 1
+カッパは頭に皿があります。	3.3lh 1.5 1.8k 1.3 1.1o0 1.b 4.6.0 1
+イルカを濡らさないでください。	3.3lf 1.1t 10.241.1g 1
 覚悟はできてる！	2.1f2 1.5 4.81.6 1
 お一人様ですか。カウンター席なら待ちませんよ。	4.zs 2.d 1.7 1 5.2zl 1.zv 2.1b 5.1u.11 1.9 1
 じゃあ、カウンターにします。	3.3t 1 5.2zl 1.3 3.2k.0 1
@@ -12204,23 +13219,23 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 安全が一番ですから、また来ましょう。	2.1xp 1.b 2.5c 2.d 2.1c 1 2.75 5.9k.h 1
 風を止めてもらいましょう。	1.1r6 1.1t 10.rp.33 1
 落ちても平気ですよ。	3.zb.5 1.r 2.xn 2.d 1.9 1
-そうだね。夜景の方がきれいかも。	2.3s 1.1b 1.z 1 2.3do 1.n 1.93 1.b 3.5q 2.28i 1
+そうだね。夜景の方がきれいかも。	2.3s 1.1b 1.z 1 2.3li 1.n 1.93 1.b 3.5q 2.28i 1
 写真、撮りましょうか。お二人で。	2.5s 1 6.5t.h 1.7 1 1.w 2.o7 1.l 1
 お願いします。ここを押すだけです。	6.6p 1 2.cg 1.1t 2.hr 2.3c 2.d 1
 いいえ、携帯を取られますから。	3.u4 1 2.33q 1.1t 5.e2.r 2.1c 1
 写真は二人では重いです。	2.5s 1.5 2.o7 1.1b 1.5 4.gc.0 1
-ねえねえ、だるまさんがころんだ、しよう！	4.14q 1 3.3dp 2.6z 1.b 4.3dq.2 1 3.2k.3 1
+ねえねえ、だるまさんがころんだ、しよう！	4.14q 1 3.3lj 2.6z 1.b 4.3lk.2 1 3.2k.3 1
 いいよ。お兄ちゃんが鬼ね。	2.v 1.9 1 1.w 4.8s 1.b 1.1zh 1.z 1
 いいよ。本当に転んでね。	2.v 1.9 1 3.35 3.dl.5 1.z 1
 鬼は怖いから帰る。	1.1zh 1.5 2.yr 2.1c 2.d4 1
-やったー！みんな集まれー！	4.iw 1 3.vh 3.3dr 1 1
+やったー！みんな集まれー！	4.iw 1 3.vh 3.3ll 1 1
 ぼくの靴、どっちが右？	2.2o 1.n 1.bu 1 3.8t 1.b 1.92 1
-こっちだよ。くっつけると絵になるよ。	3.tx 1.1b 1.9 1 5.3ds 1.2e 1.io 1.3 2.1h 1.9 1
+こっちだよ。くっつけると絵になるよ。	3.tx 1.1b 1.9 1 5.3lm 1.2e 1.io 1.3 2.1h 1.9 1
 どっちも左だよ。	3.8t 1.r 1.6n 1.1b 1.9 1
 右は食べる方だよ。	1.92 1.5 3.4l 1.93 1.1b 1.9 1
 ほんとだ、くまさんだ！	3.q5 1.1b 1 2.2o5 2.6z 1.1b 1
 歯が抜けた！見て見て！	1.1ok 1.b 3.2e9.2 1 2.s.5 2.s.5 1
-おめでとう！大人の歯が生えてくるね。	5.19q 1 2.14t 1.n 1.1ok 1.b 5.3dt.5 1.z 1
+おめでとう！大人の歯が生えてくるね。	5.19q 1 2.14t 1.n 1.1ok 1.b 5.3ln.5 1.z 1
 大変だ！警察を呼ぼう！	2.ei 1.1b 1 2.109 1.1t 3.66.3 1
 葉っぱが抜けたね。	3.h3 1.b 3.2e9.2 1.z 1
 下の歯だから、屋根に投げるの。	1.qt 1.n 1.1ok 1.1b 2.1c 1 2.2c5 1.3 3.1nr 1.n 1
@@ -12228,47 +13243,47 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 仕事をして、日本語も勉強したいからだよ。	2.bw 1.1t 2.2k.5 1 3.79 1.r 2.j9 3.2k.15 2.1c 1.1b 1.9 1
 道を間違えたからだよ。	1.6o 1.1t 4.sr.2 2.1c 1.1b 1.9 1
 どうして聞くんだ。	4.pf 2.57 1.1v 1.1b 1
-ぼくが教えてあげる！「ダンゴムシ」！	2.2o 1.b 6.7n.1j 1 1 5.3du 1 1
-これ、どんぐり。あげる。	2.gk 1 4.3dv 1 3.ka 1
+ぼくが教えてあげる！「ダンゴムシ」！	2.2o 1.b 6.7n.1j 1 1 5.3lo 1 1
+これ、どんぐり。あげる。	2.gk 1 4.3lp 1 3.ka 1
 ありがとう。帽子をかぶってるみたいだね。	5.21 1 2.4i 1.1t 5.4j.6 3.51 1.1b 1.z 1
 要らない。虫がいる。	4.1u3.i 1 1.152 1.b 2.y 1
 お金をあげるね。	2.m2 1.1t 3.ka 1.z 1
-宝物だから、なくさないでね。	2.3dw 1.1b 2.1c 1 6.10e.s 1.z 1
+宝物だから、なくさないでね。	2.3lq 1.1b 2.1c 1 6.10e.s 1.z 1
 ママがいないの…。	2.it 1.b 3.y.i 1.n 1 1
 大丈夫。一緒に案内所へ行こう。お名前は？	3.71 1 2.65 1.3 2.ed 1.nf 1.78 3.59.3 1 3.1n5 1.5 1
 泣いたらママは来ないよ。	4.ht.2 2.it 1.5 3.9k.i 1.9 1
 じゃあ、家まで連れて行くね。	3.3t 1 1.d2 2.6d 5.yj.5 1.z 1
-ゆい、四さい。	2.17m 1 1.1lk 2.3dx 1
-先生、けんたくんが貸してくれない！	2.7o 1 5.3dy 1.b 7.gf.o 1
+ゆい、四さい。	2.17m 1 1.1lk 2.3lr 1
+先生、けんたくんが貸してくれない！	2.7o 1 5.3ls 1.b 7.gf.o 1
 「あとで貸して」って言ってみようか。	1 2.85 1.l 3.gf.5 1 2.3n 6.3o.14 1.7 1
-力で取っちゃおう。	1.6i 1.l 6.e2.49 1
+力で取っちゃおう。	1.6i 1.l 6.e2.4e 1
 買えばいいよ。	5.m.4 1.9 1
 …あとで貸して！	1 2.85 1.l 3.gf.5 1
 おにぎり、自分で作ったんだよ！	4.1s2 1 2.w3 1.l 3.f6.2 1.1v 1.1b 1.9 1
 すごい！中に何が入ってるの？	3.ci 1 1.bo 1.3 1.aa 1.b 4.3y.6 1.n 1
 形が変だね。	1.1n3 1.b 1.ww 1.1b 1.z 1
 鬼を切ったの？	1.1zh 1.1t 3.e3.2 1.n 1
-ひみつ！食べたら分かるよ。	3.3dz 1 4.4l.2 3.dh 1.9 1
-サンタさんって、本当にいるの？	3.3e0 2.6z 2.3n 1 3.35 2.y 1.n 1
+ひみつ！食べたら分かるよ。	3.3lt 1 4.4l.2 3.dh 1.9 1
+サンタさんって、本当にいるの？	3.3lu 2.6z 2.3n 1 3.35 2.y 1.n 1
 いい子にしていたら、分かるかもね。	2.v 1.cr 1.3 5.2k.a 1 3.dh 3.44 1
 いないよ。お父さんだよ。	3.y.i 1.9 1 4.do 1.1b 1.9 1
 山田さんなら、駅にいるよ。	2.n6 2.6z 2.1b 1 1.8 1.3 2.y 1.9 1
 じゃあ、お皿洗い手伝う！	3.3t 1 1.w 3.2ge 3.30 1
-じゃんけんで負けた人が、かばん持ちだよ。	5.2j 1.l 3.2t.2 1.11 1.b 1 3.g6 2.3e1 1.1b 1.9 1
-電柱までで交代にしよう。	2.26c 2.6d 1.l 2.3e2 1.3 3.2k.3 1
+じゃんけんで負けた人が、かばん持ちだよ。	5.2j 1.l 3.2t.2 1.11 1.b 1 3.g6 2.3lv 1.1b 1.9 1
+電柱までで交代にしよう。	2.26c 2.6d 1.l 2.3lw 1.3 3.2k.3 1
 家まで全部一人で持ってね。	1.d2 2.6d 2.d9 2.js 1.l 3.b0.5 1.z 1
 かばんに負けた。	3.g6 1.3 3.2t.2 1
 オッケー！最初はグー！	4.w5 1 2.2l 1.5 2.2m 1
-セミの抜け殻、三つも見つけた！	2.2t2 1.n 3.3e3 1 2.7f 1.r 4.4u.2 1
+セミの抜け殻、三つも見つけた！	2.2t2 1.n 3.3lx 1 2.7f 1.r 4.4u.2 1
 木のどの辺にあったの？教えて。	1.12w 1.n 2.os 1.hf 1.3 3.6.2 1.n 1 3.7n.5 1
 ごみだから捨てなさい。	2.33t 1.1b 2.1c 5.ac.e 1
 背中が痛いの？	2.hq 1.b 2.kz 1.n 1
 こっちこっち！静かにね。	3.tx 3.tx 1 2.c0 1.3 1.z 1
-九九、七の段が言えないの。	2.3e4 1 1.1vy 1.n 1.3e5 1.b 4.1f4.i 1.n 1
-一緒に言おう。しちいちが、しち。	2.65 1.3 3.3o.3 1 8.3e6 1
+九九、七の段が言えないの。	2.3ly 1 1.1vy 1.n 1.3lz 1.b 4.1f4.i 1.n 1
+一緒に言おう。しちいちが、しち。	2.65 1.3 3.3o.3 1 8.3m0 1
 七は飛ばそう。	1.1vy 1.5 4.1r4.3 1
-階段は七段だよ。	2.22k 1.5 1.1vy 1.3e5 1.1b 1.9 1
-しちに、じゅうし！…言えた！	8.3e7 1 1 3.1f4.2 1
+階段は七段だよ。	2.22k 1.5 1.1vy 1.3lz 1.1b 1.9 1
+しちに、じゅうし！…言えた！	8.3m1 1 1 3.1f4.2 1
 すみません、落とし物を届けに来ました。あなたも？	5.0 1 4.nm 1.1t 2.o3 1.3 4.9k.1 1 3.4h 1.r 1
 いえ、私は落とした方なんです。	2.2km 1 1.q 1.5 4.50.2 1.93 1.1b 1.1v 2.d 1
 いえ、私は落ちた方なんです。	2.2km 1 1.q 1.5 3.zb.2 1.93 1.1b 1.1v 2.d 1
@@ -12276,22 +13291,22 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 見つかるといいですね。	4.du 1.2e 4.yg.0 1.z 1
 自転車、駅前に止めたら持って行かれちゃった。	3.db 1 2.1df 1.3 4.rp.2 10.b0.23 1
 保管所で、お金を払えば返してもらえますよ。	2.1t3 1.nf 1.l 1 2.m2 1.1t 3.k8.4 8.11m.8 1.9 1
-保育所で、歌を歌えば返してもらえますよ。	2.3e8 1.nf 1.l 1 1.k7 1.1t 3.k6.4 8.11m.8 1.9 1
+保育所で、歌を歌えば返してもらえますよ。	2.3m2 1.nf 1.l 1 1.k7 1.1t 3.k6.4 8.11m.8 1.9 1
 他の人のに乗って帰りましょう。	1.2ea 1.n 1.11 1.n 1.3 3.oq.5 6.d4.h 1
 三千円か…次は駐輪場に止めるよ。	3.hp 1.7 1 1.1q 1.5 3.1sz 1.3 3.rp 1.9 1
 道を聞きたいだけなんだけど、入っていいのかな。	1.6o 1.1t 4.57.15 2.3c 1.1b 1.1v 1.1b 2.bb 1 3.3y.5 2.v 1.n 1.7 1.1m 1
-もちろん。道案内も交番の仕事ですよ。	4.31 1 3.3e9 1.r 2.56 1.n 2.bw 2.d 1.9 1
+もちろん。道案内も交番の仕事ですよ。	4.31 1 3.3m3 1.r 2.56 1.n 2.bw 2.d 1.9 1
 だめです。悪い人だけ入れます。	2.dq 2.d 1 2.g9 1.11 2.3c 4.e0.0 1
 道は聞こえません。	1.6o 1.5 6.12d.11 1
 そうか、地図も大きいのがあるね。	2.3s 1.7 1 2.74 1.r 3.9l 1.n 1.b 2.6 1.z 1
-夜道が暗くて怖いんです。相談できますか。	2.3ea 1.b 3.t0.5 2.yr 1.1v 2.d 1 2.1l9 4.81.0 1.7 1
-見回りを増やしてくれるそうですよ。	3.3eb 1.1t 7.ra.x 2.3s 2.d 1.9 1
+夜道が暗くて怖いんです。相談できますか。	2.3m4 1.b 3.t0.5 2.yr 1.1v 2.d 1 2.1l9 4.81.0 1.7 1
+見回りを増やしてくれるそうですよ。	3.3m5 1.1t 7.ra.x 2.3s 2.d 1.9 1
 昼に寝れば怖くないですよ。	1.jp 1.3 3.a.4 6.yr.y 1.9 1
 道を明るい色に塗りましょう。	1.6o 1.1t 3.94 1.90 1.3 6.ii.h 1
 安心しました。話してみます。	2.yu 4.2k.1 1 6.ub.k 1
 110番と119番、どっちがどっち？	3 1.18e 1.2e 3 1.18e 1 3.8t 1.b 3.8t 1
 警察が110番、火事と救急が119番です。	2.109 1.b 3 1.18e 1 2.r3 1.2e 2.1rm 1.b 3 1.18e 2.d 1
-警察が119番、ピザが110番です。	2.109 1.b 3 1.18e 1 2.3ec 1.b 3 1.18e 2.d 1
+警察が119番、ピザが110番です。	2.109 1.b 3 1.18e 1 2.3m6 1.b 3 1.18e 2.d 1
 どちらも天気予報です。	3.97 1.r 2.3k 2.3l 2.d 1
 冷蔵庫に貼っておく。	3.1yx 1.3 5.1n2.1m 1
 自転車のライト、つけないと止められますか。	3.db 1.n 3.10h 1 4.v4.i 1.2e 6.rp.r 1.7 1
@@ -12299,11 +13314,11 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 はい、昼は必ず消えます。	2.3e 1 1.jp 1.5 2.ya 4.pl.0 1
 いいえ、軽い方がいいです。	3.u4 1 2.cy 1.93 1.b 4.v.0 1
 電池、替えておきます。	2.j0 1 7.fb.18 1
-消火器って、使ったことある？	2.3ed 1.232 2.3n 1 3.r9.2 2.9a 2.6 1
-訓練で一度だけ。ピンを抜いて、握るんです。	2.2j9 1.l 1.b9 1.4d 2.3c 1 2.3ee 1.1t 3.1p1.5 1 2.1ry 1.1v 2.d 1
-毎朝、歯磨きに使います。	2.13 1 3.3ef 1.3 4.r9.0 1
-ピンを抜いて、飲むんです。	2.3ee 1.1t 3.1p1.5 1 2.3w 1.1v 2.d 1
-火の根元を狙うんだよね。	1.r7 1.n 2.1rx 1.1t 2.3d8 1.1v 1.1b 1.9 1.z 1
+消火器って、使ったことある？	2.3m7 1.232 2.3n 1 3.r9.2 2.9a 2.6 1
+訓練で一度だけ。ピンを抜いて、握るんです。	2.2j9 1.l 1.b9 1.4d 2.3c 1 2.3m8 1.1t 3.1p1.5 1 2.1ry 1.1v 2.d 1
+毎朝、歯磨きに使います。	2.13 1 3.3m9 1.3 4.r9.0 1
+ピンを抜いて、飲むんです。	2.3m8 1.1t 3.1p1.5 1 2.3w 1.1v 2.d 1
+火の根元を狙うんだよね。	1.r7 1.n 2.1rx 1.1t 2.3l2 1.1v 1.1b 1.9 1.z 1
 地震のとき、まず何をする？	2.19s 1.n 2.324 1 2.mt 1.aa 1.1t 2.2k 1
 外に走って、写真を撮ります。	1.ea 1.3 3.1n.5 1 2.5s 1.1t 4.5t.0 1
 正解。火を消すのは揺れが止まってからね。	2.7l 1 1.r7 1.1t 2.ab 1.n 1.5 2.1ri 1.b 4.mj.5 2.1c 1.z 1
@@ -12311,50 +13326,50 @@ ATM、手数料かかる時間だっけ？	3 1 3.19b 3.142 2.14 1.1b 2.jj 1
 番号を警察に見せた方がいいですよ。	2.4w 1.1t 2.109 1.3 3.8i.2 1.93 1.b 4.v.0 1.9 1
 お金を払って、友だちになりましょう。	2.m2 1.1t 3.k8.5 1 3.34h 1.3 6.1h.h 1
 電話が歩いて来たんですか。	2.4v 1.b 5.1f.w 1.1v 2.d 1.7 1
-九月から多いらしいですね。	2.3eg 2.1c 7.9h.0 1.z 1
+九月から多いらしいですね。	2.3ma 2.1c 7.9h.0 1.z 1
 おまわりさんって、怖い人だと思ってた。	6.10p 2.3n 1 2.yr 1.11 1.1b 1.2e 4.2f.a 1
-子どもに飴をくれるくらい優しいですよ。	3.35o 1.3 1.gn 1.1t 3.ba 3.xr 5.40.0 1.9 1
-お回りするから、目が回りますね。	1.w 2.3eh 2.2k 2.1c 1 1.8o 1.b 4.r5.0 1.z 1
+子どもに飴をくれるくらい優しいですよ。	3.39q 1.3 1.gn 1.1t 3.ba 3.xr 5.40.0 1.9 1
+お回りするから、目が回りますね。	1.w 2.382 2.2k 2.1c 1 1.8o 1.b 4.r5.0 1.z 1
 怖いから逃げましょう。	2.yr 2.1c 6.fv.h 1
 道も丁寧に教えてくれました。	1.6o 1.r 2.2bx 1.3 8.7n.2r 1
 この電車、空港まで行きますか。	2.1 2.1k 1 2.20c 2.6d 4.59.0 1.7 1
-いいえ、次の駅で乗り換えです。	3.u4 1 1.1q 1.n 1.8 1.l 6.3ei.0 1
-いいえ、次の駅で着替えです。	3.u4 1 1.1q 1.n 1.8 1.l 3.36k 2.d 1
+いいえ、次の駅で乗り換えです。	3.u4 1 1.1q 1.n 1.8 1.l 6.3mb.0 1
+いいえ、次の駅で着替えです。	3.u4 1 1.1q 1.n 1.8 1.l 3.3al 2.d 1
 はい、飛んで行きます。	2.3e 1 7.pa.u 1
 聞いてよかった！	7.57.w 1
 切符、なくしちゃった。出られないよ。	2.p5 1 2.au 5.2k.7 1 5.dx.1o 1.9 1
 駅員さんに、乗った駅を言えば大丈夫です。	2.20g 2.6z 1.3 1 3.oq.2 1.8 1.1t 3.3o.4 3.71 2.d 1
-改札を飛び越えれば大丈夫です。	2.112 1.1t 6.3ej.4 3.71 2.d 1
+改札を飛び越えれば大丈夫です。	2.112 1.1t 6.3mc.4 3.71 2.d 1
 切手なら郵便局ですよ。	2.13y 2.1b 2.319 1.31a 2.d 1.9 1
 正直に言ってみる。	2.95 1.3 5.3o.j 1
 黄色い線の内側って、どっち？	3.pv 1.10u 1.n 2.10v 2.3n 1 3.8t 1
 電車から遠い方です。下がりましょう。	2.1k 2.1c 2.11u 1.93 2.d 1 7.1cc.h 1
 電車に近い方です。前に出ましょう。	2.1k 1.3 2.1tq 1.93 2.d 1 1.4s 1.3 5.dx.h 1
-線路の中です。	2.3ek 1.n 1.bo 2.d 1
+線路の中です。	2.3md 1.n 1.bo 2.d 1
 あ、危ない所だった。	1.2w 1 3.8c 1.nf 2.1b 1.a0 1
 人身事故で止まってるって。どうしよう、面接なのに。	2.2jt 2.10a 1.l 5.mj.6 2.3n 1 2.b5 3.2k.3 1 2.mr 1.1b 2.3p 1
 先に会社へ電話して、遅延証明書をもらいましょう。	1.6k 1.3 2.kh 1.78 2.4v 2.2k.5 1 2.mm 2.mn 1.mo 1.1t 7.u.h 1
 黙って遅れて行きましょう。	3.16g.5 9.160.h 1
 面接はやめて、寝ましょう。	2.mr 1.5 3.kp.5 1 5.a.h 1
 そうですね、電話します！	5.58 1 2.4v 3.2k.0 1
-お年寄りに席を譲りたいけど、声をかけにくい。	1.w 3.2nn 1.3 1.zv 1.1t 4.3el.15 2.bb 1 1.i4 1.1t 5.1qe 1
+お年寄りに席を譲りたいけど、声をかけにくい。	1.w 3.2nn 1.3 1.zv 1.1t 4.3me.15 2.bb 1 1.i4 1.1t 5.1qe 1
 「どうぞ」と言って、立つだけでいいですよ。	1 3.6w 1 1.2e 3.3o.5 1 2.cw 2.3c 1.1b 4.v.0 1.9 1
 「年寄りですか」と聞けばいいですよ。	1 3.2nn 2.d 1.7 1 1.2e 7.57.p 1.9 1
 寝たふりをしましょう。	2.a.2 2.1f7 1.1t 5.2k.h 1
 やってみます。…どうぞ。	6.9n.k 1 1 3.6w 1
 ICカード、残高が足りないって出た。	2 3.p7 1 2.2yw 1.b 4.pc.i 2.3n 2.dx.2 1
-あの精算機でチャージできますよ。	2.38 2.3em 1.24p 1.l 4.116 4.81.0 1.9 1
+あの精算機でチャージできますよ。	2.38 2.3g9 1.24p 1.l 4.116 4.81.0 1.9 1
 あの洗濯機でチャージできますよ。	2.38 2.14r 1.24p 1.l 4.116 4.81.0 1.9 1
 残りを食べてください。	2.2ql 1.1t 7.4l.d 1
 千円入れとこう。	1.1uk 1.19h 2.e0 3.239.3 1
-女性専用車って、朝だけなんですね。	2.3en 2.2cz 1.2fb 2.3n 1 1.mz 2.3c 1.1b 1.1v 2.d 1.z 1
+女性専用車って、朝だけなんですね。	2.3mf 2.2cz 1.2fb 2.3n 1 1.mz 2.3c 1.1b 1.1v 2.d 1.z 1
 床に時間が書いてありますね。	1.1tv 1.3 2.14 1.b 7.9r.u 1.z 1
-床に女性が書いてありますね。	1.1tv 1.3 2.3en 1.b 7.9r.u 1.z 1
+床に女性が書いてありますね。	1.1tv 1.3 2.3mf 1.b 7.9r.u 1.z 1
 男は走って行きます。	1.1sa 1.5 7.1n.u 1
 間違えないようにしないと。	5.sr.i 2.h0 1.3 3.2k.i 1.2e 1
-駅弁、どれにしようかな。	2.3eo 1 2.qc 1.3 3.2k.3 1.7 1.1m 1
-「期間限定」のは今だけですよ。	1 2.1tj 2.3ep 1 1.n 1.5 1.7q 2.3c 2.d 1.9 1
-「賞味期限切れ」のは今だけですよ。	1 2.1zm 4.3eq 1 1.n 1.5 1.7q 2.3c 2.d 1.9 1
+駅弁、どれにしようかな。	2.3mg 1 2.qc 1.3 3.2k.3 1.7 1.1m 1
+「期間限定」のは今だけですよ。	1 2.1tj 2.3mh 1 1.n 1.5 1.7q 2.3c 2.d 1.9 1
+「賞味期限切れ」のは今だけですよ。	1 2.1zm 4.3mi 1 1.n 1.5 1.7q 2.3c 2.d 1.9 1
 駅は食べられません。	1.8 1.5 7.4l.1e 1
 その言葉に弱いんだよね。	2.i 2.22 1.3 2.13j 1.1v 1.1b 1.9 1.z 1
 エスカレーター、歩かないでって書いてあるね。	7.1fj 1 5.1f.s 2.3n 5.9r.5 1.z 1
@@ -12362,29 +13377,29 @@ ICカード、残高が足りないって出た。	2 3.p7 1 2.2yw 1.b 4.pc.i 2.3
 走れば歩いていません。	3.1n.4 7.1f.n 1
 階段も止まってください。	2.22k 1.r 8.mj.d 1
 急いでいても我慢だね。	5.3f.6 1.r 2.16z 1.1b 1.z 1
-朝のラッシュ、毎日これじゃ疲れるよ。	1.mz 1.n 4.3er 1 2.25 2.gk 2.9j 3.104 1.9 1
+朝のラッシュ、毎日これじゃ疲れるよ。	1.mz 1.n 4.3mj 1 2.25 2.gk 2.9j 3.104 1.9 1
 一本早い電車にすると、少し楽ですよ。	2.13s 2.jn 2.1k 1.3 2.2k 1.2e 1 2.7w 1.1ey 2.d 1.9 1
 一本早い木にすると、楽ですよ。	2.13s 2.jn 1.12w 1.3 2.2k 1.2e 1 1.1ey 2.d 1.9 1
-ラッシーはおいしいですね。	4.3es 1.5 6.5d.0 1.z 1
+ラッシーはおいしいですね。	4.3mk 1.5 6.5d.0 1.z 1
 十分早起きかあ…頑張る。	2.167 3.d7 1.7 1.2w 1 3.88 1
 あの、傘、電車に忘れてしまって。	2.38 1 1.3x 1 2.1k 1.3 7.6g.b 1
 終点の駅で預かっているかもしれません。	2.1kg 1.n 1.8 1.l 6.1no.6 7.vk 1
 傘は旅行に行きました。	1.3x 1.5 2.29 1.3 5.59.1 1
 電車を買い直しましょう。	2.1k 1.1t 2.m 6.v9.h 1
 聞いてみます。色は紺です。	6.57.k 1 1.90 1.5 1.1xs 2.d 1
-バス停、ここで合ってますか。市役所行き。	3.3et 1 2.cg 1.l 5.lz.u 1.7 1 3.1kl 2.2tf 1
-反対側ですよ。道を渡ってください。	2.7b 1.21w 2.d 1.9 1 1.6o 1.1t 7.3eu.d 1
-反対ですよ。賛成してください。	2.7b 2.d 1.9 1 2.3ev 6.2k.d 1
+バス停、ここで合ってますか。市役所行き。	3.3ml 1 2.cg 1.l 5.lz.u 1.7 1 3.1kl 2.2tf 1
+反対側ですよ。道を渡ってください。	2.7b 1.21w 2.d 1.9 1 1.6o 1.1t 7.3mm.d 1
+反対ですよ。賛成してください。	2.7b 2.d 1.9 1 2.3eo 6.2k.d 1
 市役所は歩いて来ます。	3.1kl 1.5 6.1f.u 1
-あぶない、逆に乗るところだった。	4.35x 1 1.m8 1.3 2.oq 3.t4 2.1b 1.a0 1
+あぶない、逆に乗るところだった。	4.39y 1 1.m8 1.3 2.oq 3.t4 2.1b 1.a0 1
 あの、この辺に郵便局ありますか。	2.38 1 2.1 1.hf 1.3 2.319 1.31a 4.6.0 1.7 1
 二つ目の信号を左に曲がると、右側にあります。	2.go 1.8o 1.n 2.1ex 1.1t 1.6n 1.3 3.1k5 1.2e 1 2.8w 1.3 4.6.0 1
 二つ目の信号を食べると、右側にあります。	2.go 1.8o 1.n 2.1ex 1.1t 3.4l 1.2e 1 2.8w 1.3 4.6.0 1
-郵便局は局長がいます。	2.319 1.31a 1.5 2.3ew 1.b 3.y.0 1
+郵便局は局長がいます。	2.319 1.31a 1.5 2.3mn 1.b 3.y.0 1
 二つ目を左ね。どうも。	2.go 1.8o 1.1t 1.6n 1.z 1 3.hi 1
 犬、触ってもいいですか。	1.60 1 3.21y.5 1.r 4.v.0 1.7 1
 どうぞ。頭より、首の横が好きみたいです。	3.6w 1 1.8k 2.9g 1 1.2dy 1.n 1.1vn 1.b 2.c 3.51 2.d 1
-どうぞ。しっぽを引っ張ってください。	3.6w 1 3.3ex 1.1t 9.26k.d 1
+どうぞ。しっぽを引っ張ってください。	3.6w 1 3.3mo 1.1t 9.26k.d 1
 犬は触りますか。	1.60 1.5 4.21y.0 1.7 1
 わあ、ふわふわ。	2.e4 1 4.2hi 1
 今日は風が強いですねえ。	2.1d 1.5 1.1r6 1.b 4.1c9.0 2.16 1
@@ -12396,21 +13411,21 @@ ICカード、残高が足りないって出た。	2 3.p7 1 2.2yw 1.b 4.pc.i 2.3
 押すのを見てあげましょうか。	2.hr 1.n 1.1t 8.s.3k 1.7 1
 よいしょは食べ物ですか。	4.2j4 1.5 3.uy 2.d 1.7 1
 まあ、助かるわ。坂の上までね。	2.vt 1 3.e 1.4f 1 1.ct 1.n 1.ma 2.6d 1.z 1
-ここ、自転車通れませんよ。	2.cg 1 3.db 5.3ey.11 1.9 1
+ここ、自転車通れませんよ。	2.cg 1 3.db 5.3mp.11 1.9 1
 すみません、降りて押します。	5.0 1 3.11e.5 4.hr.0 1
 すみません、速く通ります。	5.0 1 2.13a 4.6m.0 1
 自転車ではなく私です。	3.db 1.l 1.5 2.au 1.q 2.d 1
 はい、お願いしますね。	2.3e 1 6.6p 1.z 1
 週末まで雨が降らないといいですね。	2.ud 2.6d 1.fo 1.b 4.23y.i 1.2e 4.yg.0 1.z 1
 満開だから切りましょう。	2.to 1.1b 2.1c 6.e3.h 1
-桜は満員ですね。	1.42 1.5 2.3ez 2.d 1.z 1
+桜は満員ですね。	1.42 1.5 2.3mq 2.d 1.z 1
 ええ、お花見に行きたいから。	2.yk 1 3.46 1.3 4.59.15 2.1c 1
 アンケートにご協力いただけませんか。三分です。	5.39 1.3 3.re 7.1dm.11 1.7 1 2.1bt 2.d 1
 すみません、急いでいるので、また今度。	5.0 1 5.3f.6 2.3g 1 2.75 2.7x 1
 三分なら、三百円ください。	2.1bt 2.1b 1 3.py 4.f1 1
-無理。じゃま。	2.u3 1 3.3f0 1
+無理。じゃま。	2.u3 1 3.3mr 1
 いえ、ありがとうございました。	2.2km 1 11.1jx 1
-ハンカチ、落としましたよ！	4.3d9 1 6.50.1 1.9 1
+ハンカチ、落としましたよ！	4.3l3 1 6.50.1 1.9 1
 あ、ありがとうございます。気がつきませんでした。	1.2w 1 10.f 1 1.c2 1.b 8.nn.l 1
 あ、あげます。汚いので。	1.2w 1 4.ka.0 1 2.139 2.3g 1
 落とした人は誰ですか。	4.50.2 1.11 1.5 1.i7 2.d 1.7 1
@@ -12421,8 +13436,8 @@ ICカード、残高が足りないって出た。	2 3.p7 1 2.2yw 1.b 4.pc.i 2.3
 音は見えません。	1.qw 1.5 5.91.11 1
 行ってみましょうか。	8.59.1d 1.7 1
 ごみ、今日は燃えないごみの日じゃないよ。	2.33t 1 2.1d 1.5 4.2mc.i 2.33t 1.n 1.fp 2.9j 2.au 1.9 1
-すみません、持って帰ります。何曜日ですか。	5.0 1 3.b0.5 4.d4.0 1 1.aa 2.37h 2.d 1.7 1
-すみません、燃やします。	5.0 1 5.3f1.0 1
+すみません、持って帰ります。何曜日ですか。	5.0 1 3.b0.5 4.d4.0 1 1.aa 2.3bg 2.d 1.7 1
+すみません、燃やします。	5.0 1 5.3ms.0 1
 もう置いたから、いいでしょう。	2.4n 3.pe.2 2.1c 1 6.v.1a 1
 第二と第四の水曜だよ。	1.26m 1.86 1.2e 1.26m 1.1lk 1.n 2.1yd 1.1b 1.9 1
 雨、急に降ってきましたね。入りますか、傘。	1.fo 1 1.1vc 1.3 7.23y.10 1.z 1 4.3y.0 1.7 1 1.3x 1
@@ -12430,50 +13445,50 @@ ICカード、残高が足りないって出た。	2 3.p7 1 2.2yw 1.b 4.pc.i 2.3
 いいですよ。傘をもらいます。	4.v.0 1.9 1 1.3x 1.1t 5.u.0 1
 雨は入りません。	1.fo 1.5 5.3y.11 1
 私も駅なんです。	1.q 1.r 1.8 1.1b 1.1v 2.d 1
-赤信号ですよ、車が来ないけど。	3.3f2 2.d 1.9 1 1.2fb 1.b 3.9k.i 2.bb 1
-子どもも見ていますから、待ちましょう。	3.35o 1.r 5.s.g 2.1c 1 6.1u.h 1
+赤信号ですよ、車が来ないけど。	3.3mt 2.d 1.9 1 1.2fb 1.b 3.9k.i 2.bb 1
+子どもも見ていますから、待ちましょう。	3.39q 1.r 5.s.g 2.1c 1 6.1u.h 1
 誰もいないから、走りましょう。	1.i7 1.r 3.y.i 2.1c 1 6.1n.h 1
 赤い車が来ましたね。	2.53 1.2fb 1.b 4.9k.1 1.z 1
-そうですね、いい見本にならないと。	5.58 1 2.v 2.3f3 1.3 4.1h.i 1.2e 1
+そうですね、いい見本にならないと。	5.58 1 2.v 2.3mu 1.3 4.1h.i 1.2e 1
 この猫、どこの子か知ってます？	2.1 1.d0 1 2.k 1.n 1.cr 1.7 5.2c.u 1
-首輪がないので、地域の猫だと思います。	2.2la 1.b 2.au 2.3g 1 2.3f4 1.n 1.d0 1.1b 1.2e 4.2f.0 1
-首がないので、地域の猫だと思います。	1.2dy 1.b 2.au 2.3g 1 2.3f4 1.n 1.d0 1.1b 1.2e 4.2f.0 1
+首輪がないので、地域の猫だと思います。	2.2la 1.b 2.au 2.3g 1 2.3mv 1.n 1.d0 1.1b 1.2e 4.2f.0 1
+首がないので、地域の猫だと思います。	1.2dy 1.b 2.au 2.3g 1 2.3mv 1.n 1.d0 1.1b 1.2e 4.2f.0 1
 猫は私を知りません。	1.d0 1.5 1.q 1.1t 5.2c.11 1
-耳が桜の形に切ってある。手術済みの印ですって。	1.n3 1.b 1.42 1.n 1.1n3 1.3 5.e3.5 1 2.3f5 2.35j 1.n 1.12s 2.d 2.3n 1
-工事中で通れないんですって。	3.6l 1.l 4.3ey.i 1.1v 2.d 2.3n 1
+耳が桜の形に切ってある。手術済みの印ですって。	1.n3 1.b 1.42 1.n 1.1n3 1.3 5.e3.5 1 2.3mw 2.35j 1.n 1.12s 2.d 2.3n 1
+工事中で通れないんですって。	3.6l 1.l 4.3mp.i 1.1v 2.d 2.3n 1
 一本裏の道から行けますよ。	2.13s 1.1an 1.n 1.6o 2.1c 4.lq.0 1.9 1
 一本の木から行けますよ。	2.13s 1.n 1.12w 2.1c 4.lq.0 1.9 1
 工事を通してください。	2.6u 1.1t 7.2w0.d 1
-遠回りだけど、仕方ないね。	3.3f6 1.1b 2.bb 1 2.12y 2.au 1.z 1
-お宅の国では、お正月はいつ？	1.w 1.3f7 1.n 1.2a 1.l 1.5 1 3.vp 3.3e 1
-旧暦なので、一月の終わりか二月です。	2.3f8 1.1b 2.3g 1 2.vq 1.n 3.1z 1.7 2.vr 2.d 1
+遠回りだけど、仕方ないね。	3.3mx 1.1b 2.bb 1 2.12y 2.au 1.z 1
+お宅の国では、お正月はいつ？	1.w 1.3my 1.n 1.2a 1.l 1.5 1 3.vp 3.3e 1
+旧暦なので、一月の終わりか二月です。	2.3mz 1.1b 2.3g 1 2.vq 1.n 3.1z 1.7 2.vr 2.d 1
 毎月あります。	2.az 4.6.0 1
 お正月は正しい月です。	3.vp 1.5 3.1ze 1.5p 2.d 1
 へえ、二回お祝いできるねえ。	2.jo 1 2.9w 3.vx 3.81 2.16 1
 あら、髪切った？さっぱりしたわね。	2.h 1 1.t8 3.e3.2 1 4.1vp 2.2k.2 1.4f 1.z 1
 はい、昨日切ってもらいました。	2.3e 1 2.k1 9.e3.2u 1
-はい、昨日切ってあげました。	2.3e 1 2.k1 8.e3.4a 1
+はい、昨日切ってあげました。	2.3e 1 2.k1 8.e3.4f 1
 いいえ、頭を切りました。	3.u4 1 1.8k 1.1t 5.e3.1 1
 男前になったわ。	2.1vu 1.3 3.1h.2 1.4f 1
-落ち葉、掃いても掃いてもきりがないよ。	3.h7 1 3.132.5 1.r 3.132.5 1.r 2.3f9 1.b 2.au 1.9 1
-手伝います。ほうきはもう一本ありますか。	5.30.0 1 3.3fa 1.5 2.4n 2.13s 4.6.0 1.7 1
+落ち葉、掃いても掃いてもきりがないよ。	3.h7 1 3.132.5 1.r 3.132.5 1.r 2.3n0 1.b 2.au 1.9 1
+手伝います。ほうきはもう一本ありますか。	5.30.0 1 3.3n1 1.5 2.4n 2.13s 4.6.0 1.7 1
 木を切れば終わりますよ。	1.12w 1.1t 3.e3.4 5.1z.0 1.9 1
 葉っぱを木に返しましょう。	3.h3 1.1t 1.12w 1.3 6.11m.h 1
 助かるねえ。終わったらお茶にしよう。	3.e 2.16 1 5.1z.2 2.114 1.3 3.2k.3 1
 花火大会、場所取りは何時からがいいかな。	2.mw 2.mx 1 2.77 2.my 1.5 2.ak 2.1c 1.b 2.v 1.7 1.1m 1
-去年は三時でもう半分埋まっていました。	2.9z 1.5 1.4a 1.b7 1.1b 2.4n 2.by 8.3fb.17 1
-去年は三時でもう埋められていました。	2.9z 1.5 1.4a 1.b7 1.1b 2.4n 9.3fc.4b 1
+去年は三時でもう半分埋まっていました。	2.9z 1.5 1.4a 1.b7 1.1b 2.4n 2.by 8.3n2.17 1
+去年は三時でもう埋められていました。	2.9z 1.5 1.4a 1.b7 1.1b 2.4n 9.3n3.4g 1
 終わってから行けば空いています。	4.1z.5 2.1c 3.59.4 6.1is.g 1
 じゃあ、昼から行くか。	3.3t 1 1.jp 2.1c 2.59 1.7 1
-すみません、シャッター押してもらえますか。	5.0 1 5.3fd 8.hr.8 1.7 1
-はい。縦と横、どちらがいいですか。	2.3e 1 1.3fe 1.2e 1.1vn 1 3.97 1.b 4.v.0 1.7 1
-はい。店のシャッターを閉めます。	2.3e 1 1.5e 1.n 5.3fd 1.1t 4.nh.0 1
+すみません、シャッター押してもらえますか。	5.0 1 5.3n4 8.hr.8 1.7 1
+はい。縦と横、どちらがいいですか。	2.3e 1 1.3n5 1.2e 1.1vn 1 3.97 1.b 4.v.0 1.7 1
+はい。店のシャッターを閉めます。	2.3e 1 1.5e 1.n 5.3n4 1.1t 4.nh.0 1
 押すと倒れますよ。	2.hr 1.2e 4.1rn.0 1.9 1
 横でお願いします！	1.1vn 1.l 6.6p 1
-このベンチ、ペンキ塗りたてって書いてある！	2.1 3.hy 1 3.3ff 4.3fg 2.3n 5.9r.5 1
+このベンチ、ペンキ塗りたてって書いてある！	2.1 3.hy 1 3.3n6 4.3n7 2.3n 5.9r.5 1
 危なかった。座るところでした。	5.8c.2 1 2.tw 3.t4 2.d 1.a0 1
 じゃあ、早く座りましょう。	3.3t 1 2.jn 6.tw.h 1
-ペンギンが塗ったんですか。	4.3fh 1.b 3.ii.2 1.1v 2.d 1.7 1
+ペンギンが塗ったんですか。	4.3n8 1.b 3.ii.2 1.1v 2.d 1.7 1
 字が小さいよね。	1.nk 1.b 3.5v 1.9 1.z 1
 自転車のベル、歩く人に鳴らしちゃだめなんだって。	3.db 1.n 2.2nf 1 2.1f 1.11 1.3 5.2k1 2.dq 5.pw 1
 「すみません」と声をかければいいんですね。	1 5.0 1 1.2e 1.i4 1.1t 4.1qe.4 2.v 1.1v 2.d 1.z 1
@@ -12481,7 +13496,7 @@ ICカード、残高が足りないって出た。	2 3.p7 1 2.2yw 1.b 4.pc.i 2.3
 ベルは食事の時間です。	2.2nf 1.5 2.19m 1.n 2.14 2.d 1
 そう、歩く人が先だから。	2.3s 1 2.1f 1.11 1.b 1.6k 1.1b 2.1c 1
 今年の夏は、暑さが違うねえ。	2.kb 1.n 1.1fv 1.5 1 1.gh 1.wm 1.b 2.uc 2.16 1
-水分と塩分、忘れないようにしましょう。	2.gl 1.2e 2.39b 1 4.6g.i 2.h0 1.3 5.2k.h 1
+水分と塩分、忘れないようにしましょう。	2.gl 1.2e 2.3i3 1 4.6g.i 2.h0 1.3 5.2k.h 1
 水分と五分、忘れないようにしましょう。	2.gl 1.2e 2.14p 1 4.6g.i 2.h0 1.3 5.2k.h 1
 厚い本ですね。	2.16d 1.gv 2.d 1.z 1
 帽子もかぶらなきゃ。	2.4i 1.r 6.4j.i 1
@@ -12491,7 +13506,7 @@ ICカード、残高が足りないって出た。	2 3.p7 1 2.2yw 1.b 4.pc.i 2.3
 もう一度落としてください。	4.qz 8.50.d 1
 だよね。三か月たつと自分の物になるんだって。	1.1b 1.9 1.z 1 1.4a 2.148 2.v0 1.2e 2.w3 1.n 1.hl 1.3 3.1h.i 3.co 1
 お子さん、大きくなりましたねえ。	4.29f 1 3.9l 5.1h.1 2.16 1
-おかげさまで。もう小学生です。	6.3fi 1 2.4n 3.2i 2.d 1
+おかげさまで。もう小学生です。	6.3n9 1 2.4n 3.2i 2.d 1
 いいえ、小さくなりました。	3.u4 1 3.5v 5.1h.1 1
 あなたも太りましたね。	3.4h 1.r 5.62.1 1.z 1
 早いものねえ。	2.jn 2.bp 2.16 1
@@ -12499,17 +13514,17 @@ ICカード、残高が足りないって出た。	2 3.p7 1 2.2yw 1.b 4.pc.i 2.3
 すみません、ありがとうございます。	5.0 1 10.f 1
 どうして先なんですか。	4.pf 1.6k 1.1b 1.1v 2.d 1.7 1
 では、押しますよ。	2.l7 1 4.hr.0 1.9 1
-お祭りのポスター、剥がれてるね。	3.1kh 1.n 4.3fj 1 5.3fk.6 1.z 1
+お祭りのポスター、剥がれてるね。	3.1kh 1.n 4.3na 1 5.3nb.6 1.z 1
 テープを持っているので、直しておきます。	3.1n1 1.1t 5.b0.6 2.3g 1 7.v9.18 1
-剥がれたなら、捨てておきます。	6.3fk.2 1 7.ac.18 1
+剥がれたなら、捨てておきます。	6.3nb.2 1 7.ac.18 1
 歯が抜けたんですね。	1.1ok 1.b 3.2e9.2 1.1v 2.d 1.z 1
 気が利くねえ、ありがとう。	1.c2 1.b 2.2ki 2.16 1 5.21 1
 道路のこの線、自転車はここを走るの？	2.29y 1.n 2.1 1.10u 1 3.db 1.5 2.cg 1.1t 2.1n 1.n 1
 はい、車道の左側を走ります。	2.3e 1 2.2g5 1.n 2.2g6 1.1t 4.1n.0 1
-はい、車道の真ん中を走ります。	2.3e 1 2.2g5 1.n 3.3b9 1.1t 4.1n.0 1
+はい、車道の真ん中を走ります。	2.3e 1 2.2g5 1.n 3.3ci 1.1t 4.1n.0 1
 いいえ、線は食べ物です。	3.u4 1 1.10u 1.5 3.uy 2.d 1
 右側は違反なんだね。	2.8w 1.5 2.2i6 1.1b 1.1v 1.1b 1.z 1
-虹だ！二つも出てる！	1.3fl 1.1b 1 2.go 1.r 3.dx.6 1
+虹だ！二つも出てる！	1.3nc 1.1b 1 2.go 1.r 3.dx.6 1
 本当だ！写真、間に合うかな。	2.5r 1.1b 1 2.5s 1 4.1l 1.7 1.1m 1
 本当だ！早く食べよう。	2.5r 1.1b 1 2.jn 4.4l.3 1
 二時ですね。	1.86 1.b7 2.d 1.z 1
@@ -12518,7 +13533,7 @@ ICカード、残高が足りないって出た。	2 3.p7 1 2.2yw 1.b 4.pc.i 2.3
 初めまして。%tです。よろしくお願いします。	5.11y 1 2.tj 2.d 1 10.70 1
 引っ越してください。	9.1ut.d 1
 者って何ですか。物ですか。	1.1xn 2.3n 1.aa 2.d 1.7 1 1.hl 2.d 1.7 1
-これ、つまらない物ですが、タオルです。	2.gk 1 6.3fm 3.32z 1 3.1du 2.d 1
+これ、つまらない物ですが、タオルです。	2.gk 1 6.3nd 3.32z 1 3.1du 2.d 1
 夜の洗濯機の音、少し響くんですが…。	1.8b 1.n 2.14r 1.24p 1.n 1.qw 1 2.7w 2.1d1 1.1v 2.d 1.b 1 1
 すみません。これからは九時までにします。	5.0 1 4.47 1.5 2.at 2.6d 1.3 3.2k.0 1
 耳をふさいで寝てください。	1.n3 1.1t 4.2s3.5 6.a.d 1
@@ -12530,24 +13545,24 @@ ICカード、残高が足りないって出た。	2 3.p7 1 2.2yw 1.b 4.pc.i 2.3
 野菜は嫌いなので捨てます。	2.me 1.5 2.s9 1.1b 2.3g 4.ac.0 1
 楽しみ！大根は煮るとおいしいわよ。	3.2ds 1 2.126 1.5 2.x3 1.2e 4.5d 1.4f 1.9 1
 回覧板です。読んだら次の方へお願いします。	2.2tp 1.2tq 2.d 1 4.je.2 1.1q 1.n 1.93 1.78 6.6p 1
-はい、判子を押して、明日お隣に回します。	2.3e 1 2.3c1 1.1t 3.hr.5 1 2.5x 2.2mj 1.3 4.1nt.0 1
-はい、くるくる回します。	2.3e 1 4.3fn 4.1nt.0 1
+はい、判子を押して、明日お隣に回します。	2.3e 1 2.3fs 1.1t 3.hr.5 1 2.5x 2.2mj 1.3 4.1nt.0 1
+はい、くるくる回します。	2.3e 1 4.3ne 4.1nt.0 1
 家に飾っておきます。	1.d2 1.3 7.rw.18 1
 来月の掃除の日も書いてありますよ。	2.89 1.n 2.k3 1.n 1.fp 1.r 7.9r.u 1.9 1
-うちの猫、そちらのベランダに行ってませんか。	2.5z 1.n 1.d0 1 3.34u 1.n 4.3fo 1.3 6.59.38 1.7 1
+うちの猫、そちらのベランダに行ってませんか。	2.5z 1.n 1.d0 1 3.34u 1.n 4.3nf 1.3 6.59.38 1.7 1
 あ、いますよ。布団の上で寝ています。	1.2w 1 3.y.0 1.9 1 2.2t0 1.n 1.ma 1.l 5.a.g 1
 あ、いますよ。洗って干しました。	1.2w 1 3.y.0 1.9 1 3.1jv.5 5.2sz.1 1
-ベランダは行きません。	4.3fo 1.5 5.59.11 1
+ベランダは行きません。	4.3nf 1.5 5.59.11 1
 すみません！すぐ行きます！	5.0 1 2.am 4.59.0 1
 NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 すみません、今日は忙しいので、書類を入れておいてください。	5.0 1 2.1d 1.5 3.u8 2.3g 1 2.1lh 1.1t 10.e0.1r 1
 持っています。重いです。	6.b0.g 1 4.gc.0 1
 どうぞ、家に住んでください。	3.6w 1 1.d2 1.3 7.ck.d 1
 かしこまりました。	8.zn 1
-宅配です！印鑑かサインをお願いします。	2.3fp 2.d 1 2.1li 1.7 3.qe 1.1t 6.6p 1
+宅配です！印鑑かサインをお願いします。	2.3ng 2.d 1 2.1li 1.7 3.qe 1.1t 6.6p 1
 はーい、サインでお願いします。	3.72 1 3.qe 1.l 6.6p 1
 はーい、あなたがサインしてください。	3.72 1 3.4h 1.b 3.qe 6.2k.d 1
-サインはアイドルに頼んでください。	3.qe 1.5 4.3fq 1.3 7.m3.d 1
+サインはアイドルに頼んでください。	3.qe 1.5 4.3nh 1.3 7.m3.d 1
 ありがとうございました！	11.1jx 1
 ガスの点検に来ました。十分ほどで終わります。	2.2gg 1.n 2.2bh 1.3 4.9k.1 1 2.167 2.1lp 1.l 5.1z.0 1
 お疲れさまです。台所はこちらです。	7.20 1 2.2h3 1.5 3.ez 2.d 1
@@ -12563,9 +13578,9 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 すみません、ネットで読むので結構です。	5.0 1 3.1e3 1.l 2.je 2.3g 2.u5 2.d 1
 結構ですね。十年取ります。	2.u5 2.d 1.z 1 2.br 4.e2.0 1
 洗剤だけください。	2.2in 2.3c 4.f1 1
-分かりました。またの機会に。	6.dh.1 1 2.75 1.n 2.3fr 1.3 1
-日曜の朝、草取りがあるんだけど、出られる？	2.ib 1.n 1.mz 1 3.3fs 1.b 2.6 1.1v 1.1b 2.bb 1 4.dx.1n 1
-はい、軍手と帽子を持って行けばいいですか。	2.3e 1 2.3ft 1.2e 2.4i 1.1t 10.b0.p 1.7 1
+分かりました。またの機会に。	6.dh.1 1 2.75 1.n 2.3ni 1.3 1
+日曜の朝、草取りがあるんだけど、出られる？	2.ib 1.n 1.mz 1 3.3nj 1.b 2.6 1.1v 1.1b 2.bb 1 4.dx.1n 1
+はい、軍手と帽子を持って行けばいいですか。	2.3e 1 2.3dc 1.2e 2.4i 1.1t 10.b0.p 1.7 1
 はい、草をもらいに行きます。	2.3e 1 1.30t 1.1t 3.u 1.3 4.59.0 1
 日曜は世界が休みです。	2.ib 1.5 2.nw 1.b 2.oo 2.d 1
 飲み物はこっちで用意するよ。	3.1ek 1.5 3.tx 1.l 2.34y 2.2k 1.9 1
@@ -12573,42 +13588,42 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 フォーです。少し食べてみますか。	3.2d 2.d 1 2.7w 6.4l.k 1.7 1
 匂いは食べられません。	2.4r 1.5 7.4l.1e 1
 秘密です。入らないで。	2.p4 2.d 1 4.3y.i 1.l 1
-まあ、いいの？お椀を持ってくるわ。	2.vt 1 2.v 1.n 1 1.w 1.3fu 1.1t 5.b0.5 1.4f 1
+まあ、いいの？お椀を持ってくるわ。	2.vt 1 2.v 1.n 1 1.w 1.3nk 1.1t 5.b0.5 1.4f 1
 鍵、なくしちゃって入れないの。	1.mq 1 2.au 5.2k.20 4.e0.i 1.n 1
 大家さんが来るまで、うちで待ちますか。	2.1ja 2.6z 1.b 2.9k 2.6d 1 2.5z 1.l 4.1u.0 1.7 1
 窓を割って入りましょう。	1.zt 1.1t 3.1pb.5 6.3y.h 1
 外で寝れば朝になります。	1.ea 1.l 3.a.4 1.mz 1.3 4.1h.0 1
 本当？ありがとう、寒かったの。	2.5r 1 5.21 1 4.1e.2 1.n 1
 停電？うちだけかと思った。	2.1r5 1 2.5z 2.3c 1.7 1.2e 3.2f.2 1
-外も真っ暗です。町中みたいですね。	1.ea 1.r 3.230 2.d 1 2.3fv 3.51 2.d 1.z 1
+外も真っ暗です。町中みたいですね。	1.ea 1.r 3.230 2.d 1 2.3nl 3.51 2.d 1.z 1
 外も真っ赤です。元気ですね。	1.ea 1.r 3.30x 2.d 1 2.18 2.d 1.z 1
 電気を食べましたか。	2.uj 1.1t 5.4l.1 1.7 1
 ろうそく、二本あるよ。一本どうぞ。	4.25t 1 2.4o 2.6 1.9 1 2.13s 3.6w 1
 焼きすぎちゃって。甘い物、平気？	8.10n.3a 1 2.ko 1.hl 1 2.xn 1
 大好きです。いただきます。	3.xi 2.d 1 6.34 1
-焼きすぎは失敗ですね。	2.2tk 2.3fw 1.5 2.p6 2.d 1.z 1
+焼きすぎは失敗ですね。	2.2tk 2.37q 1.5 2.p6 2.d 1.z 1
 甘い言葉ですね。	2.ko 2.22 2.d 1.z 1
 お皿は明日でいいからね。	1.w 1.1o0 1.5 2.5x 1.1b 2.v 2.1c 1.z 1
 おはよう。昨日の風、すごかったわね。	4.12 1 2.k1 1.n 1.1r6 1 5.ci.2 1.4f 1.z 1
-植木鉢が倒れていたので、直しておきました。	3.1r0 1.b 5.1rn.a 2.3g 1 8.v9.4c 1
+植木鉢が倒れていたので、直しておきました。	3.1r0 1.b 5.1rn.a 2.3g 1 8.v9.4h 1
 植木鉢が倒れていたので、蹴りました。	3.1r0 1.b 5.1rn.a 2.3g 1 5.32b.1 1
-昨日の風邪は治りました。	2.k1 1.n 2.ts 1.5 5.36e.1 1
+昨日の風邪は治りました。	2.k1 1.n 2.ts 1.5 5.3af.1 1
 まあ、ありがとう。気がつくわねえ。	2.vt 1 5.21 1 1.c2 1.b 2.nn 1.4f 2.16 1
-来週、外の壁を塗り直すの。洗濯物、干せないのよ。	2.28 1 1.ea 1.n 1.20l 1.1t 2.ii 2.v9 1.n 1 3.2gx 1 4.3fx.i 1.n 1.9 1
-分かりました。その間は乾燥機を使います。	6.dh.1 1 3.3fy 1.5 2.r2 1.24p 1.1t 4.r9.0 1
+来週、外の壁を塗り直すの。洗濯物、干せないのよ。	2.28 1 1.ea 1.n 1.20l 1.1t 2.ii 2.v9 1.n 1 3.2gx 1 4.3nm.i 1.n 1.9 1
+分かりました。その間は乾燥機を使います。	6.dh.1 1 3.3nn 1.5 2.r2 1.24p 1.1t 4.r9.0 1
 分かりました。壁に干します。	6.dh.1 1 1.20l 1.3 4.2sz.0 1
 洗濯物は塗りません。	3.2gx 1.5 5.ii.11 1
 五日ぐらいで終わるからね。	1.d3 1.fp 3.y1 1.l 3.1z 2.1c 1.z 1
-うちの孫が、あなたと話してみたいって。	2.5z 1.n 1.82 1.b 1 3.4h 1.2e 6.ub.4d 2.3n 1
+うちの孫が、あなたと話してみたいって。	2.5z 1.n 1.82 1.b 1 3.4h 1.2e 6.ub.4i 2.3n 1
 いつでもどうぞ。ベトナム語も教えますよ。	2.6r 2.3v 3.6w 1 5.ss 1.r 4.7n.0 1.9 1
-私は動物園ではありません。	1.q 1.5 2.3a0 1.3fz 1.l 1.5 5.6.11 1
+私は動物園ではありません。	1.q 1.5 2.3iq 1.3no 1.l 1.5 5.6.11 1
 孫は一時間いくらですか。	1.82 1.5 3.ue 3.11o 2.d 1.7 1
 きっと喜ぶわ。英語が好きな子なの。	3.b1 2.q1 1.4f 1 2.145 1.b 2.c 1.1b 1.cr 1.1b 1.n 1
-ごみ置き場に、カラスが来て散らかすのよ。	2.33t 3.268 1.3 1 3.1e1 1.b 2.9k.5 4.3g0 1.n 1.9 1
+ごみ置き場に、カラスが来て散らかすのよ。	2.33t 3.268 1.3 1 3.1e1 1.b 2.9k.5 4.3np 1.n 1.9 1
 網をしっかりかければ、大丈夫だと思います。	1.30z 1.1t 4.1nm 4.1qe.4 1 3.71 1.1b 1.2e 4.2f.0 1
 カラスにごみ出しを頼めば、大丈夫です。	3.1e1 1.3 2.33t 2.1yk 1.1t 3.m3.4 1 3.71 2.d 1
-ガラスが来るんですか。	3.3g1 1.b 2.9k 1.1v 2.d 1.7 1
-そうね、みんなに言いましょう。	3.36h 1 3.vh 1.3 6.3o.h 1
+ガラスが来るんですか。	3.3nq 1.b 2.9k 1.1v 2.d 1.7 1
+そうね、みんなに言いましょう。	3.3ai 1 3.vh 1.3 6.3o.h 1
 お兄ちゃん、聞こえる？今、日本は何時？	1.w 4.8s 1 4.12d 1 1.7q 1 2.u6 1.5 2.ak 1
 聞こえるよ。ベトナムより二時間早いんだ。	4.12d 1.9 1 4.2b 2.9g 1.86 2.14 2.jn 1.1v 1.1b 1
 聞こえるよ。ベトナムより二時間遅いんだ。	4.12d 1.9 1 4.2b 2.9g 1.86 2.14 2.26 1.1v 1.1b 1
@@ -12620,7 +13635,7 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 冬は暑いよ。	1.un 1.5 2.gh 1.9 1
 雪、送って！	1.ep 1 3.10j.5 1
 ご飯、ちゃんと食べてる？お母さんが心配してる。	2.jq 1 4.e7 4.4l.6 1 4.37 1.b 2.r4 3.2k.6 1
-自分で作ってるよ。昨日は肉じゃが。	2.w3 1.l 4.f6.6 1.9 1 2.k1 1.5 4.3g2 1
+自分で作ってるよ。昨日は肉じゃが。	2.w3 1.l 4.f6.6 1.9 1 2.k1 1.5 4.3nr 1
 毎日水だけ。	2.25 1.4g 2.3c 1
 お母さんを食べてる。	4.37 1.1t 4.4l.6 1
 写真送って。お母さんに見せる。	2.5s 3.10j.5 1 4.37 1.3 3.8i 1
@@ -12635,7 +13650,7 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 もう帰ったよ。	2.4n 3.d4.2 1.9 1
 お餅、たくさん作って待ってる！	1.w 1.69 1 4.201 3.f6.5 4.1u.6 1
 友だち、できた？	3.34h 1 3.81.2 1
-うん、リンさんに町を案内してもらってる。	2.gd 1 2.vj 2.6z 1.3 1.5b 1.1t 2.ed 7.2k.4e 1
+うん、リンさんに町を案内してもらってる。	2.gd 1 2.vj 2.6z 1.3 1.5b 1.1t 2.ed 7.2k.4j 1
 うん、機械で作ってる。	2.gd 1 2.115 1.l 4.f6.6 1
 友だちは買えなかった。	3.34h 1.5 6.10w.v 1
 へえ、どんな人？	2.jo 1 3.52 1.11 1
@@ -12645,15 +13660,15 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 電車は時計を持ってるよ。	2.1k 1.5 2.1s 1.1t 4.b0.6 1.9 1
 うそー！すごいね。	2.a3 1 1 3.ci 1.z 1
 お給料、何に使ってるの？	1.w 2.1rp 1 1.aa 1.3 4.r9.6 1.n 1
-家賃と食費。残りは貯金してる。	2.kl 1.2e 2.3b5 1 2.2ql 1.5 2.31x 3.2k.6 1
-全部ゲーム機に入れてる。	2.d9 3.3d4 1.24p 1.3 4.e0.6 1
+家賃と食費。残りは貯金してる。	2.kl 1.2e 2.3js 1 2.2ql 1.5 2.31x 3.2k.6 1
+全部ゲーム機に入れてる。	2.d9 3.392 1.24p 1.3 4.e0.6 1
 給料は使わないで捨ててる。	2.1rp 1.5 5.r9.s 4.ac.6 1
 大人だねえ。	2.14t 1.1b 2.16 1
 日本の学校みたいに、うちも掃除することになった。	2.u6 1.n 2.7a 3.51 1.3 1 2.5z 1.r 2.k3 2.2k 2.9a 1.3 3.1h.2 1
 慣れると、気持ちがいいよ。	3.u9 1.2e 1 3.11k 1.b 2.v 1.9 1
-先生にやらせればいいよ。	2.7o 1.3 7.9n.4f 1.9 1
+先生にやらせればいいよ。	2.7o 1.3 7.9n.4k 1.9 1
 掃除機を食べるの？	2.k3 1.24p 1.1t 3.4l 1.n 1
-雑巾がけ、競争してるんだ。	4.3g3 1 2.3g4 3.2k.6 1.1v 1.1b 1
+雑巾がけ、競争してるんだ。	4.3ns 1 2.3nt 3.2k.6 1.1v 1.1b 1
 地震、怖くない？	2.19s 1 4.yr.i 1
 怖いけど、袋に水と電池を準備してあるよ。	2.yr 2.bb 1 1.1ci 1.3 1.4g 1.2e 2.j0 1.1t 2.a9 4.2k.5 1.9 1
 楽しいよ。毎日揺れるといいな。	3.in 1.9 1 2.25 3.1rg 1.2e 2.v 1.1m 1
@@ -12670,12 +13685,12 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 誕生日は毎日だよ。	3.pu 1.5 2.25 1.1b 1.9 1
 さすが！中身は何？	3.2fa 1 2.144 1.5 1.aa 1
 お兄ちゃん、お父さんがスマホで字を大きくできないって。	1.w 4.8s 1 4.do 1.b 3.ja 1.l 1.nk 1.1t 3.9l 4.81.i 2.3n 1
-「設定」を開いて、「文字の大きさ」を押すんだよ。	1 2.3b2 1 1.1t 3.gy.5 1 1 2.31q 1.n 2.9l 1.wm 1 1.1t 2.hr 1.1v 1.1b 1.9 1
+「設定」を開いて、「文字の大きさ」を押すんだよ。	1 2.3bu 1 1.1t 3.gy.5 1 1 2.31q 1.n 2.9l 1.wm 1 1.1t 2.hr 1.1v 1.1b 1.9 1
 「接待」を開いて、飲み会をするんだよ。	1 2.2mo 1 1.1t 3.gy.5 1 2.3w 1.n8 1.1t 2.2k 1.1v 1.1b 1.9 1
 目を大きく開けばいいよ。	1.8o 1.1t 3.9l 5.gy.4 1.9 1
 できた！お父さん、笑ってる。	3.81.2 1 4.do 1 4.b2.6 1
-私も日本に留学したいな。どう思う？	1.q 1.r 2.u6 1.3 2.3g5 3.2k.15 1.1m 1 2.b5 2.2f 1
-大変だけど、来る価値はあるよ。一緒に準備しよう。	2.ei 1.1b 2.bb 1 2.9k 2.3g6 1.5 2.6 1.9 1 2.65 1.3 2.a9 3.2k.3 1
+私も日本に留学したいな。どう思う？	1.q 1.r 2.u6 1.3 2.3nu 3.2k.15 1.1m 1 2.b5 2.2f 1
+大変だけど、来る価値はあるよ。一緒に準備しよう。	2.ei 1.1b 2.bb 1 2.9k 2.3nv 1.5 2.6 1.9 1 2.65 1.3 2.a9 3.2k.3 1
 来ない方がいいよ。終わり。	3.9k.i 1.93 1.b 2.v 1.9 1 3.1z 1
 留守番したいの？	3.2sc 3.2k.15 1.n 1
 じゃあ、まずN4に合格する！	3.3t 1 2.mt 1 1 1.3 2.1xa 2.2k 1
@@ -12684,52 +13699,52 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 話が長いからね。	1.m7 1.b 2.xe 2.1c 1.z 1
 おばさんは誰？	4.1qr 1.5 1.i7 1
 うん！おばあちゃんに伝える。	2.gd 1 1.w 2.1or 3.rt 1.3 3.nb 1
-午後から所によって雷雨となるでしょう。	2.f4 2.1c 1.nf 4.3g7 2.3g8 1.2e 6.1h.1a 1
+午後から所によって雷雨となるでしょう。	2.f4 2.1c 1.nf 4.3nw 2.3nx 1.2e 6.1h.1a 1
 傘を持って行こう。	1.3x 1.1t 6.b0.3 1
 帽子だけで大丈夫だ。	2.4i 2.3c 1.l 3.71 1.1b 1
 雷さんが来るんだ。	1.2e6 2.6z 1.b 2.9k 1.1v 1.1b 1
-お出かけの際はご注意ください。	4.3g9 1.n 1.3ga 1.5 1.b3 2.12v 4.f1 1
-弱火で十分、ふたをして煮ます。	2.3gb 1.l 2.167 1 2.3bx 1.1t 2.2k.5 3.x3.0 1
-火を小さくして、ふたをするんだな。	1.r7 1.1t 3.5v 2.2k.5 1 2.3bx 1.1t 2.2k 1.1v 1.1b 1.1m 1
-火を強くして、ふたを取るんだな。	1.r7 1.1t 2.1c9 2.2k.5 1 2.3bx 1.1t 2.e2 1.1v 1.1b 1.1m 1
+お出かけの際はご注意ください。	4.3ny 1.n 1.3nz 1.5 1.b3 2.12v 4.f1 1
+弱火で十分、ふたをして煮ます。	2.3o0 1.l 2.167 1 2.3fo 1.1t 2.2k.5 3.x3.0 1
+火を小さくして、ふたをするんだな。	1.r7 1.1t 3.5v 2.2k.5 1 2.3fo 1.1t 2.2k 1.1v 1.1b 1.1m 1
+火を強くして、ふたを取るんだな。	1.r7 1.1t 2.1c9 2.2k.5 1 2.3fo 1.1t 2.e2 1.1v 1.1b 1.1m 1
 十分はもういいという意味だな。	2.167 1.5 2.4n 2.v 3.jh 2.ji 1.1b 1.1m 1
 最後に少し醤油を足すと、味が決まります。	2.11i 1.3 2.7w 2.1jp 1.1t 2.2a7 1.2e 1 1.ni 1.b 5.kj.0 1
-緊急地震速報です。強い揺れに警戒してください。	2.1yw 2.19s 2.3gc 2.d 1 2.1c9 2.1ri 1.3 2.3gd 6.2k.d 1
+緊急地震速報です。強い揺れに警戒してください。	2.1yw 2.19s 2.3o1 2.d 1 2.1c9 2.1ri 1.3 2.3o2 6.2k.d 1
 机の下に入る。	1.7j 1.n 1.qt 1.3 2.3y 1
 テレビの音を大きくする。	3.1qy 1.n 1.qw 1.1t 3.9l 2.2k 1
 窓の近くに行く。	1.zt 1.n 2.2 1.3 2.59 1
-身の安全を確保してください。	1.2fr 1.n 2.1xp 1.1t 2.3ge 6.2k.d 1
+身の安全を確保してください。	1.2fr 1.n 2.1xp 1.1t 2.3o3 6.2k.d 1
 日本で一番高い山は、富士山。では、二番目は？	2.u6 1.l 2.5c 2.uo 1.1eh 1.5 1 3.1ei 1 2.l7 1 1.86 2.22h 1.5 1
-北岳だと思う。	2.3gf 1.1b 1.2e 2.2f 1
-東京タワーだと思う。	2.xp 3.3gg 1.1b 1.2e 2.2f 1
+北岳だと思う。	2.3o4 1.1b 1.2e 2.2f 1
+東京タワーだと思う。	2.xp 3.3o5 1.1b 1.2e 2.2f 1
 二番目の富士山だと思う。	1.86 2.22h 1.n 3.1ei 1.1b 1.2e 2.2f 1
 正解！三千百九十三メートルです。	2.7l 1 2.31d 1.a1 1.c6 1.4b 1.4a 4.lu 2.d 1
-今からお電話の方だけ、もう一台おつけします！	1.7q 2.1c 1.w 2.4v 1.n 1.93 2.3c 1 2.4n 1.b9 1.2ct 6.3gh 1
+今からお電話の方だけ、もう一台おつけします！	1.7q 2.1c 1.w 2.4v 1.n 1.93 2.3c 1 2.4n 1.b9 1.2ct 6.3o6 1
 本当に必要か、明日まで考えよう。	3.35 2.hn 1.7 1 2.5x 2.6d 4.kn.3 1
 急いで十台買おう。	3.3f.5 1.4b 1.2ct 3.m.3 1
 電話だけもらおう。	2.4v 2.3c 4.u.3 1
-お値段なんと、九千八百円！	3.2if 3.3gi 1 1.c6 1.1uk 3.2hl 1
+お値段なんと、九千八百円！	3.2if 3.3o7 1 1.c6 1.1uk 3.2hl 1
 月がきれいですね。	1.5p 1.b 3.5q 2.d 1.z 1
 これ、「好きです」って意味で使う言葉だ。	2.gk 1 1 2.c 2.d 1 2.3n 2.ji 1.l 2.r9 2.22 1.1b 1
 雨なのに月が見えるのかな。	1.fo 1.1b 2.3p 1.5p 1.b 3.91 1.n 1.7 1.1m 1
 天気予報の番組だ。	2.3k 2.3l 1.n 2.1to 1.1b 1
 死んでもいいわ。	3.1s5.5 1.r 2.v 1.4f 1
-九回裏、逆転サヨナラホームランです！	2.i3 1.1an 1 2.1ao 4.3gj 5.wc 2.d 1
+九回裏、逆転サヨナラホームランです！	2.i3 1.1an 1 2.1ao 4.3o8 5.wc 2.d 1
 最後の最後で勝ったんだ。	2.11i 1.n 2.11i 1.l 3.1hh.2 1.1v 1.1b 1
 「さようなら」と言って帰ったんだ。	1 5.33 1 1.2e 3.3o.5 3.d4.2 1.1v 1.1b 1
 家を走ったんだ。	1.d2 1.1t 3.1n.2 1.1v 1.1b 1
-球場は総立ちです！	2.wf 1.5 3.3gk 2.d 1
+球場は総立ちです！	2.wf 1.5 3.3o9 2.d 1
 来月から電気料金が値上がりします。	2.89 2.1c 2.uj 2.183 1.b 4.1cz 3.2k.0 1
 使わない部屋の電気は消そう。	4.r9.i 2.k2 1.n 2.uj 1.5 3.ab.3 1
 来月から電気を二倍使おう。	2.89 2.1c 2.uj 1.1t 1.86 1.1di 3.r9.3 1
-値が上に座るんだ。	1.3gl 1.b 1.ma 1.3 2.tw 1.1v 1.1b 1
-一般家庭で約三百円の負担増です。	2.3gm 2.3gn 1.l 1.2af 3.py 1.n 3.3go 2.d 1
-猿も温泉に入る、地獄谷です。	1.3gp 1.r 2.kc 1.3 2.3y 1 3.3gq 2.d 1
+値が上に座るんだ。	1.39g 1.b 1.ma 1.3 2.tw 1.1v 1.1b 1
+一般家庭で約三百円の負担増です。	2.3oa 2.3ob 1.l 1.2af 3.py 1.n 3.3oc 2.d 1
+猿も温泉に入る、地獄谷です。	1.3od 1.r 2.kc 1.3 2.3y 1 3.3oe 2.d 1
 いつか見に行きたいな。	3.wu 1.s 1.3 4.59.15 1.1m 1
-猿に背中を洗ってもらおう。	1.3gp 1.3 2.hq 1.1t 7.1jv.3y 1
+猿に背中を洗ってもらおう。	1.3od 1.3 2.hq 1.1t 7.1jv.3y 1
 地獄に落ちたくない。	2.2dh 1.3 6.zb.1v 1
-冬は雪の中、湯気が立ちます。	1.un 1.5 1.ep 1.n 1.bo 1 2.3gr 1.b 4.cw.0 1
-社長が「言う」は、尊敬語で何でしょう。	2.9i 1.b 1 2.3o 1 1.5 1 2.3gs 1.3gt 1.l 1.aa 3.d 1.bk 1
+冬は雪の中、湯気が立ちます。	1.un 1.5 1.ep 1.n 1.bo 1 2.3of 1.b 4.cw.0 1
+社長が「言う」は、尊敬語で何でしょう。	2.9i 1.b 1 2.3o 1 1.5 1 2.3og 1.3oh 1.l 1.aa 3.d 1.bk 1
 おっしゃる。	5.1tw 1
 申し上げる。	5.29j 1
 しゃべる。	4.cc 1
@@ -12737,17 +13752,17 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 三十八度二分です。	1.4a 1.4b 1.an 1.4d 2.2k0 2.d 1
 会社に休むと連絡して、病院に行こう。	2.kh 1.3 2.gq 1.2e 2.tf 2.2k.5 1 2.n4 1.3 3.59.3 1
 黙って会社に行こう。	3.16g.5 2.kh 1.3 3.59.3 1
-もう一度寒い風呂に入ろう。	4.qz 2.1e 2.307 1.3 3.3gu 1
+もう一度寒い風呂に入ろう。	4.qz 2.1e 2.307 1.3 3.3oi 1
 水分を取って、暖かくしましょう。	2.gl 1.1t 3.e2.5 1 3.1g 5.2k.h 1
 どんな痛みですか。	3.52 2.18v 2.d 1.7 1
-しくしくじゃなくて、きりきり痛い。	4.3gv 2.9j 2.au 1.su 1 4.3gw 2.kz 1
-ぴかぴか痛い。	4.3gx 2.kz 1
+しくしくじゃなくて、きりきり痛い。	4.3oj 2.9j 2.au 1.su 1 4.3ok 2.kz 1
+ぴかぴか痛い。	4.3ol 2.kz 1
 ふわふわ痛い。	4.2hi 2.kz 1
-病院では、いつからかも伝えましょう。	2.n4 1.l 1.5 1 5.3gy 1.r 6.nb.h 1
+病院では、いつからかも伝えましょう。	2.n4 1.l 1.5 1 5.3om 1.r 6.nb.h 1
 もしもし、どうしましたか。	4.ef 1 2.b5 4.2k.1 1.7 1
 熱があるので、今日は休ませていただけますか。	1.yb 1.b 2.6 2.3g 1 2.1d 1.5 4.gq.2l 6.1dm.0 1.7 1
 熱があるので、今日は休ませます。	1.yb 1.b 2.6 2.3g 1 2.1d 1.5 5.gq.3z 1
-今日は行きたくないです。	2.1d 1.5 8.59.4g 1
+今日は行きたくないです。	2.1d 1.5 8.59.42 1
 分かりました。お大事に。	6.dh.1 1 4.ye 1
 お待たせ！ごめん、待った？	4.1lb 1 3.1qu 1 3.1u.2 1
 ううん、今来たところ。	3.w0 1 1.7q 2.9k.2 3.t4 1
@@ -12758,37 +13773,37 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 まず遊んで、そのあと何か食べよう。	2.mt 3.yc.5 1 2.i 2.85 1.aa 1.7 4.4l.3 1
 まず帰って、そのあと会おう。	2.mt 3.d4.5 1 2.i 2.85 3.15.3 1
 昨日からする。	2.k1 2.1c 2.2k 1
-賛成！お腹すかせとこう。	2.3ev 1 2.tc 6.td.4h 1
-最近、疲れてない？顔色悪いよ。	2.gr 1 5.104.t 1 2.3gz 2.g9 1.9 1
+賛成！お腹すかせとこう。	2.3eo 1 2.tc 6.td.4l 1
+最近、疲れてない？顔色悪いよ。	2.gr 1 5.104.t 1 2.360 2.g9 1.9 1
 残業が続いてて。でも、今日は元気が出た。	2.253 1.b 4.tp.6 1 2.3v 1 2.1d 1.5 2.18 1.b 2.dx.2 1
 顔の色は塗ってないよ。	1.qg 1.n 1.90 1.5 5.ii.t 1.9 1
 君もひどい顔だね。	1.7t 1.r 3.1qq 1.qg 1.1b 1.z 1
 無理しちゃだめだよ。	2.u3 3.2k 2.dq 1.1b 1.9 1
-写真、一緒に撮ろう！もっと寄って！	2.5s 1 2.65 1.3 3.5t.3 1 3.q4 3.3h0.5 1
+写真、一緒に撮ろう！もっと寄って！	2.5s 1 2.65 1.3 3.5t.3 1 3.q4 3.3on.5 1
 いいよ。あとで送ってね。	2.v 1.9 1 2.85 1.l 3.10j.5 1.z 1
-いいよ。じゃあ、ばらばらに立とう。	2.v 1.9 1 3.3t 1 4.3h1 1.3 3.cw.3 1
-写真に寄り道しよう。	2.5s 1.3 3.3h2 3.2k.3 1
-はい、ピース！	2.3e 1 3.3h3 1
+いいよ。じゃあ、ばらばらに立とう。	2.v 1.9 1 3.3t 1 4.3dv 1.3 3.cw.3 1
+写真に寄り道しよう。	2.5s 1.3 3.3oo 3.2k.3 1
+はい、ピース！	2.3e 1 3.3op 1
 ねえ、相談があるんだけど…。	2.16 1 2.1l9 1.b 2.6 1.1v 1.1b 2.bb 1 1
 うん、何でも聞くよ。どうしたの？	2.gd 1 1.aa 2.3v 2.57 1.9 1 2.b5 2.2k.2 1.n 1
 相談は一回千円だよ。	2.1l9 1.5 2.1gm 1.1uk 1.19h 1.1b 1.9 1
-今はゲームの方が大事。	1.7q 1.5 3.3d4 1.n 1.93 1.b 2.cn 1
+今はゲームの方が大事。	1.7q 1.5 3.392 1.n 1.93 1.b 2.cn 1
 実は、仕事を変えようか迷ってて。	2.wt 1 2.bw 1.1t 4.1it.3 1.7 4.7d.m 1
 ここは私が払うよ。この前のお礼。	2.cg 1.5 1.q 1.b 2.k8 1.9 1 2.1 1.4s 1.n 2.2jf 1
-じゃあ、お言葉に甘えて。次は私ね。	3.3t 1 1.w 2.22 1.3 3.3h4.5 1 1.1q 1.5 1.q 1.z 1
+じゃあ、お言葉に甘えて。次は私ね。	3.3t 1 1.w 2.22 1.3 3.3oq.5 1 1.1q 1.5 1.q 1.z 1
 当たり前だよ。	4.2f2 1.1b 1.9 1
 じゃあ、一番高いのを十個。	3.3t 1 2.5c 2.uo 1.n 1.1t 2.1yf 1
 うん、約束！	2.gd 1 2.18n 1
 あ、雨だ。傘、一本しかないや。	1.2w 1 1.fo 1.1b 1 1.3x 1 2.13s 2.8l 2.au 1.8u 1
-一緒に入ろう。駅まで走る？	2.65 1.3 3.3gu 1 1.8 2.6d 2.1n 1
+一緒に入ろう。駅まで走る？	2.65 1.3 3.3oi 1 1.8 2.6d 2.1n 1
 私が使うね。じゃあね。	1.q 1.b 2.r9 1.z 1 3.3t 1.z 1
 雨に帰ってもらおう。	1.fo 1.3 7.d4.3y 1
 せーの、で走るよ！	1.2k 1 1.n 1 1.l 2.1n 1.9 1
 ベトナムの言葉、一つ教えて！	4.2b 1.n 2.22 1 2.zg 3.7n.5 1
-「カムオン」は「ありがとう」だよ。	1 4.3h5 1 1.5 1 5.21 1 1.1b 1.9 1
-「カムオン」は「さようなら」だよ。	1 4.3h5 1 1.5 1 5.33 1 1.1b 1.9 1
+「カムオン」は「ありがとう」だよ。	1 4.3or 1 1.5 1 5.21 1 1.1b 1.9 1
+「カムオン」は「さようなら」だよ。	1 4.3or 1 1.5 1 5.33 1 1.1b 1.9 1
 教えない。難しいから。	4.7n.i 1 3.im 2.1c 1
-カムオン！合ってる？	4.3h5 1 4.lz.6 1
+カムオン！合ってる？	4.3or 1 4.lz.6 1
 次の休み、どこか遠くに行かない？	1.1q 1.n 2.gq 1 2.k 1.7 2.1e6 1.3 4.59.i 1
 海がいいな。電車で一時間だよね。	1.bq 1.b 2.v 1.1m 1 2.1k 1.l 3.ue 1.1b 1.9 1.z 1
 遠くは近くないよ。	2.1e6 1.5 4.1tq.i 1.9 1
@@ -12804,11 +13819,11 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 いいの？じゃあ、手ぶらで毎日行くね。	2.v 1.n 1 3.3t 1 3.1so 1.l 2.25 2.59 1.z 1
 ご飯はもう死んだ。	2.jq 1.5 2.4n 3.1s5.2 1
 やった。カレーだよ。	3.9n.2 1 3.jv 1.1b 1.9 1
-負けた方が、次のジュースおごりね。	3.2t.2 1.93 1.b 1 1.1q 1.n 4.3d6 3.qy 1.z 1
+負けた方が、次のジュースおごりね。	3.2t.2 1.93 1.b 1 1.1q 1.n 4.3l1 3.qy 1.z 1
 受けて立つ！	3.1xj.5 2.cw 1
 座って立つ！	3.tw.5 2.cw 1
 負けたら帰る。	4.2t.2 2.d4 1
-言ったね？後悔しないでよ。	3.3o.2 1.z 1 2.3h6 4.2k.s 1.9 1
+言ったね？後悔しないでよ。	3.3o.2 1.z 1 2.3os 4.2k.s 1.9 1
 日本で一番びっくりしたことって何？	2.u6 1.l 2.5c 4.bl 2.2k.2 2.9a 2.3n 1.aa 1
 落とした財布が、お金ごと戻ってきたこと。	4.50.2 2.hs 1.b 1 2.m2 2.2e1 5.14g.w 2.9a 1
 財布がお金を落としたこと。	2.hs 1.b 2.m2 1.1t 4.50.2 2.9a 1
@@ -12823,7 +13838,7 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 持ち主が来ないなら、かごに出しましょうか。	3.2g4 1.b 5.9k.v 1 2.179 1.3 6.i5.h 1.7 1
 服をもらって帰りましょう。	1.j 1.1t 4.u.5 6.d4.h 1
 もう一回洗いましょう。	4.2v 6.1jv.h 1
-そうですね。ていねいに置いときます。	5.58 1 4.3h7 1.3 2.pe 4.239.0 1
+そうですね。ていねいに置いときます。	5.58 1 4.3ot 1.3 2.pe 4.239.0 1
 乾燥機、三十分で足りるかな。	2.r2 1.24p 1 3.7p 1.l 3.pc 1.7 1.1m 1
 タオルが多いなら、四十分にした方がいいですよ。	3.1du 1.b 4.9h.2 1 3.26v 1.3 2.2k.2 1.93 1.b 4.v.0 1.9 1
 タオルが多いなら、泳いだ方がいいですよ。	3.1du 1.b 4.9h.2 1 3.ux.2 1.93 1.b 4.v.0 1.9 1
@@ -12832,7 +13847,7 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 洗剤、自動で入るんですって、これ。	2.2in 1 2.2pg 1.l 2.3y 1.1v 2.d 2.3n 1 2.gk 1
 知らないで、自分で入れるところでした。	5.2c.s 1 2.w3 1.l 3.e0 3.t4 2.d 1.a0 1
 じゃあ、倍入れましょう。	3.3t 1 1.1di 6.e0.h 1
-自動車が入るんですか。	3.3h8 1.b 2.3y 1.1v 2.d 1.7 1
+自動車が入るんですか。	3.3ou 1.b 2.3y 1.1v 2.d 1.7 1
 便利になりましたよねえ。	2.18r 1.3 5.1h.1 1.9 2.16 1
 靴用の洗濯機まであるよ！	1.bu 1.1eo 1.n 2.14r 1.24p 2.6d 2.6 1.9 1
 白い運動靴、持ってくればよかった。	2.61 2.j3 1.bu 1 10.b0.3p 1
@@ -12846,7 +13861,7 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 洗濯機が食べてるのかも。	2.14r 1.24p 1.b 4.4l.6 1.n 2.28i 1
 熱いねえ、ここのお湯は。四十三度だって。	2.wb 2.16 1 2.cg 1.n 2.1dn 1.5 1 1.1lk 1.4b 1.4a 1.4d 3.co 1
 足からゆっくり入ると平気ですよ。	1.dw 2.1c 4.ff 2.3y 1.2e 2.xn 2.d 1.9 1
-頭から飛び込むと平気ですよ。	1.8k 2.1c 4.3h9 1.2e 2.xn 2.d 1.9 1
+頭から飛び込むと平気ですよ。	1.8k 2.1c 4.3ov 1.2e 2.xn 2.d 1.9 1
 冷たいビールを入れましょう。	3.13p 3.14e 1.1t 6.e0.h 1
 …ふう、慣れると極楽だ。	1 2.1yg 1 3.u9 1.2e 2.2uj 1.1b 1
 入る前に、体を流すんだよ。	2.3y 1.4s 1.3 1 1.185 1.1t 2.1qb 1.1v 1.1b 1.9 1
@@ -12865,61 +13880,61 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 上がらないで、ずっと入ります。	6.1w0.s 1 3.ql 4.3y.0 1
 分かってるねえ！	5.dh.6 2.16 1
 背中、流そうか。	2.hq 1 3.1qb.3 1.7 1
-ありがとうございます。交代でやりましょう。	10.f 1 2.3e2 1.l 6.9n.h 1
+ありがとうございます。交代でやりましょう。	10.f 1 2.3lw 1.l 6.9n.h 1
 背中を持って行かないでください。	2.hq 1.1t 12.b0.1g 1
 触らないで！	5.21y.s 1
-こういうのが銭湯のいいところだ。	4.28k 1.n 1.b 2.3ha 1.n 2.v 3.t4 1.1b 1
+こういうのが銭湯のいいところだ。	4.28k 1.n 1.b 2.3ow 1.n 2.v 3.t4 1.1b 1
 この子、うちに来てから太っちゃって。	2.1 1.cr 1 2.5z 1.3 2.9k.5 2.1c 6.62.20 1
 おやつを減らして、散歩を増やすといいですよ。	1.w 2.ke 1.1t 4.1a9.5 1 2.1i 1.1t 3.ra 1.2e 4.yg.0 1.9 1
 おやつを増やして、散歩を減らすといいですよ。	1.w 2.ke 1.1t 4.ra.5 1 2.1i 1.1t 3.1a9 1.2e 4.yg.0 1.9 1
 太い木ですね。	2.mc 1.12w 2.d 1.z 1
 つい、あげちゃうんですよね。	2.i6 1 5.ka.b 1.1v 2.d 1.9 1.z 1
-ハムスターって、飼うの大変？	5.3hb 2.3n 1 2.pm 1.n 2.ei 1
-夜に走る音がするけど、世話は楽だそうです。	1.8b 1.3 2.1n 1.qw 1.b 2.2k 2.bb 1 2.3hc 1.5 1.1ey 1.1b 2.3s 2.d 1
-夜に歌を歌うけど、世話は楽だそうです。	1.8b 1.3 1.k7 1.1t 2.k6 2.bb 1 2.3hc 1.5 1.1ey 1.1b 2.3s 2.d 1
-ハムは朝食べます。	2.3hd 1.5 1.mz 4.4l.0 1
+ハムスターって、飼うの大変？	5.3ox 2.3n 1 2.pm 1.n 2.ei 1
+夜に走る音がするけど、世話は楽だそうです。	1.8b 1.3 2.1n 1.qw 1.b 2.2k 2.bb 1 2.3oy 1.5 1.1ey 1.1b 2.3s 2.d 1
+夜に歌を歌うけど、世話は楽だそうです。	1.8b 1.3 1.k7 1.1t 2.k6 2.bb 1 2.3oy 1.5 1.1ey 1.1b 2.3s 2.d 1
+ハムは朝食べます。	2.3oz 1.5 1.mz 4.4l.0 1
 耳栓も買おうかな。	1.n3 1.27m 1.r 3.m.3 1.7 1.1m 1
-金魚、水は毎日替えるの？	2.3he 1 1.4g 1.5 2.25 3.fb 1.n 1
+金魚、水は毎日替えるの？	2.3p0 1 1.4g 1.5 2.25 3.fb 1.n 1
 全部じゃなくて、週に一回、三分の一だけです。	2.d9 2.9j 2.au 1.su 1 1.1ji 1.3 2.1gm 1 3.2a9 1.b9 2.3c 2.d 1
 毎日全部、熱いお湯に替えます。	2.25 2.d9 1 2.wb 2.1dn 1.3 4.fb.0 1
 水は魚が飲みます。	1.4g 1.5 1.5k 1.b 4.3w.0 1
-へえ、替えすぎもだめなんだ。	2.jo 1 2.fb 2.3fw 1.r 2.dq 1.1b 1.1v 1.1b 1
+へえ、替えすぎもだめなんだ。	2.jo 1 2.fb 2.37q 1.r 2.dq 1.1b 1.1v 1.1b 1
 猫が薬を飲んでくれないの。	1.d0 1.b 1.17h 1.1t 7.3w.o 1.n 1
 おやつに混ぜると、気づかないことがありますよ。	1.w 2.ke 1.3 3.ve 1.2e 1 5.mf.i 2.9a 1.b 4.6.0 1.9 1
-自分で飲んであげてください。	2.w3 1.l 10.3w.4i 1
+自分で飲んであげてください。	2.w3 1.l 10.3w.4m 1
 猫に手紙を書きましょう。	1.d0 1.3 2.pk 1.1t 6.9r.h 1
-ペースト状のにしてみる！	4.3hf 1.3hg 1.n 1.3 4.2k.j 1
+ペースト状のにしてみる！	4.3p1 1.3p2 1.n 1.3 4.2k.j 1
 お参りの仕方、合ってるかな。	3.12l 1.n 2.12y 1 4.lz.6 1.7 1.1m 1
 二回お辞儀、二回拍手、最後に一回お辞儀です。	2.9w 3.ej 1 2.9w 2.12z 1 2.11i 1.3 2.1gm 3.ej 2.d 1
-二回ジャンプ、二回歌、最後に寝ます。	2.9w 4.3hh 1 2.9w 1.k7 1 2.11i 1.3 3.a.0 1
+二回ジャンプ、二回歌、最後に寝ます。	2.9w 4.3p3 1 2.9w 1.k7 1 2.11i 1.3 3.a.0 1
 手を洗わないで、早く帰ります。	1.de 1.1t 5.1jv.s 1 2.jn 4.d4.0 1
 手を洗うの、忘れてた！	1.de 1.1t 2.1jv 1.n 1 4.6g.a 1
-おみくじ、凶だったよ…。	4.12m 1 1.3hi 2.1b 1.a0 1.9 1 1
+おみくじ、凶だったよ…。	4.12m 1 1.3p4 2.1b 1.a0 1.9 1 1
 そこの木に結んで帰れば大丈夫ですよ。	2.ro 1.n 1.12w 1.3 3.12x.5 3.d4.4 3.71 2.d 1.9 1
-大吉と書き直せば大丈夫ですよ。	2.12n 1.2e 5.3hj.4 3.71 2.d 1.9 1
+大吉と書き直せば大丈夫ですよ。	2.12n 1.2e 5.3p5.4 3.71 2.d 1.9 1
 今日は終わりですね。	2.1d 1.5 5.1z.0 1.z 1
 結んだら、気が楽になった。	4.12x.2 1 1.c2 1.b 1.1ey 1.3 3.1h.2 1
-お賽銭、いくら入れるもの？	1.w 2.3hk 1 3.11o 3.e0 2.bp 1
+お賽銭、いくら入れるもの？	1.w 2.3p6 1 3.11o 3.e0 2.bp 1
 五円が多いですね。「ご縁」と同じ音なので。	2.130 1.b 4.9h.0 1.z 1 1 2.131 1 1.2e 2.76 1.qw 1.1b 2.3g 1
 五円がいいです。「ごはん」と同じ音なので。	2.130 1.b 4.v.0 1 1 3.16b 1 1.2e 2.76 1.qw 1.1b 2.3g 1
 おつりをもらいましょう。	3.wl 1.1t 7.u.h 1
 いい人に会えますように。	2.v 1.11 1.3 4.1ot.0 2.h0 1.3 1
-鳥居をくぐる前に、一礼するんですって。	2.1mu 1.1t 3.3hl 1.4s 1.3 1 2.3hm 2.2k 1.1v 2.d 2.3n 1
-真ん中は神様の道だから、端を歩くそうです。	3.3b9 1.5 2.pj 1.n 1.6o 1.1b 2.1c 1 1.7k 1.1t 2.1f 2.3s 2.d 1
-真ん中は自転車の道だから、端を歩くそうです。	3.3b9 1.5 3.db 1.n 1.6o 1.1b 2.1c 1 1.7k 1.1t 2.1f 2.3s 2.d 1
+鳥居をくぐる前に、一礼するんですって。	2.1mu 1.1t 3.3p7 1.4s 1.3 1 2.3p8 2.2k 1.1v 2.d 2.3n 1
+真ん中は神様の道だから、端を歩くそうです。	3.3ci 1.5 2.pj 1.n 1.6o 1.1b 2.1c 1 1.7k 1.1t 2.1f 2.3s 2.d 1
+真ん中は自転車の道だから、端を歩くそうです。	3.3ci 1.5 3.db 1.n 1.6o 1.1b 2.1c 1 1.7k 1.1t 2.1f 2.3s 2.d 1
 鳥がいるから、走りましょう。	1.8h 1.b 2.y 2.1c 1 6.1n.h 1
-知らずに真ん中歩いてた。	3.2c.i 1.3 3.3b9 4.1f.a 1
-お守り、試験のはどれでしょう。	3.3hn 1 2.1pk 1.n 1.5 2.qc 3.d 1.bk 1
-「学業成就」と書いてあるのです。	1 2.3ho 2.3hp 1 1.2e 5.9r.5 1.n 2.d 1
-「安産祈願」と書いてあるのです。	1 2.3hq 2.3hr 1 1.2e 5.9r.5 1.n 2.d 1
+知らずに真ん中歩いてた。	3.2c.i 1.3 3.3ci 4.1f.a 1
+お守り、試験のはどれでしょう。	3.3p9 1 2.1pk 1.n 1.5 2.qc 3.d 1.bk 1
+「学業成就」と書いてあるのです。	1 2.3pa 2.3pb 1 1.2e 5.9r.5 1.n 2.d 1
+「安産祈願」と書いてあるのです。	1 2.3pc 2.3pd 1 1.2e 5.9r.5 1.n 2.d 1
 一番重いのです。	2.5c 2.gc 1.n 2.d 1
-弟に送ります。	1.3hs 1.3 4.10j.0 1
+弟に送ります。	1.3pe 1.3 4.10j.0 1
 絵馬に何て書いた？	2.136 1.3 1.aa 1.su 3.9r.2 1
 「家族が元気でいますように」って。	1 2.vv 1.b 2.18 1.1b 3.y.0 2.h0 1.3 1 2.3n 1
 「家族が元気でした」って。	1 2.vv 1.b 2.18 2.d 1.a0 1 2.3n 1
 「馬の絵です」って。	1 1.1rb 1.n 1.io 2.d 1 2.3n 1
-いい願いだね。	2.v 2.3ht 1.1b 1.z 1
-このバス、整理券を取るんですよね？	2.1 2.vl 1 2.3hu 1.1uz 1.1t 2.e2 1.1v 2.d 1.9 1.z 1
+いい願いだね。	2.v 2.3pf 1.1b 1.z 1
+このバス、整理券を取るんですよね？	2.1 2.vl 1 2.375 1.1uz 1.1t 2.e2 1.1v 2.d 1.9 1.z 1
 はい、降りるときに番号の料金を払います。	2.3e 1 3.11e 2.324 1.3 2.4w 1.n 2.183 1.1t 4.k8.0 1
 はい、乗るときに全部食べます。	2.3e 1 2.oq 2.324 1.3 2.d9 4.4l.0 1
 いいえ、番号は電話です。	3.u4 1 2.4w 1.5 2.4v 2.d 1
@@ -12928,18 +13943,18 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 まだです。押しますね。	2.aq 2.d 1 4.hr.0 1.z 1
 まだです。降りないでください。	2.aq 2.d 1 9.11e.1g 1
 服のボタンは三つです。	1.j 1.n 3.24y 1.5 2.7f 2.d 1
-ありがとう。ピンポン。	5.21 1 4.3hv 1
+ありがとう。ピンポン。	5.21 1 4.3pg 1
 両替、止まっているときじゃないとだめだって。	2.2ka 1 6.mj.6 2.324 2.9j 2.au 1.2e 2.dq 3.co 1
 信号で止まったら、行きましょう。	2.1ex 1.l 5.mj.2 1 6.59.h 1
 走りながら両替しましょう。	5.1n.1c 2.2ka 5.2k.h 1
-運転手さんに運転を替わってもらいましょう。	3.2kc 2.6z 1.3 2.vm 1.1t 11.3hw.33 1
-千円しかなくて、あわてたよ。	1.1uk 1.19h 2.8l 3.au.5 1 4.3hx.2 1.9 1
+運転手さんに運転を替わってもらいましょう。	3.2kc 2.6z 1.3 2.vm 1.1t 11.3ph.33 1
+千円しかなくて、あわてたよ。	1.1uk 1.19h 2.8l 3.au.5 1 4.3pi.2 1.9 1
 遅れてますね、もう十分も。	5.160.u 1.z 1 2.4n 2.167 1.r 1
-アプリで見ると、あと二つ前の停留所です。	3.1bc 1.l 2.s 1.2e 1 2.85 2.go 1.4s 1.n 3.3hy 2.d 1
+アプリで見ると、あと二つ前の停留所です。	3.1bc 1.l 2.s 1.2e 1 2.85 2.go 1.4s 1.n 3.3pj 2.d 1
 時計が早く歩いていますね。	2.1s 1.b 2.jn 6.1f.g 1.z 1
 歩いた方が遅いです。帰りましょう。	3.1f.2 1.93 1.b 4.26.0 1 6.d4.h 1
 便利な時代だねえ。	2.18r 1.1b 2.2tm 1.1b 2.16 1
-チェックインは三時からなんですね。	6.3hz 1.5 1.4a 1.b7 2.1c 1.1b 1.1v 2.d 1.z 1
+チェックインは三時からなんですね。	6.3pk 1.5 1.4a 1.b7 2.1c 1.1b 1.1v 2.d 1.z 1
 荷物だけ先に預かってもらえますよ。	2.6b 2.3c 1.6k 1.3 9.1no.8 1.9 1
 部屋だけ先に預かってもらえますよ。	2.k2 2.3c 1.6k 1.3 9.1no.8 1.9 1
 三時までに帰ってください。	1.4a 1.b7 2.6d 1.3 7.d4.d 1
@@ -12948,12 +13963,12 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 二階です。七時は混むので、早めがいいですよ。	2.6c 2.d 1 2.nd 1.5 2.2sy 2.3g 1 2.5j 1.b 4.v.0 1.9 1
 二回です。朝と夜に食べます。	2.9w 2.d 1 1.mz 1.2e 1.8b 1.3 4.4l.0 1
 朝ご飯は下です。口の。	1.mz 2.jq 1.5 1.qt 2.d 1 1.1g8 1.n 1
-パンケーキ、あるといいな。	5.3i0 1 2.6 1.2e 2.v 1.1m 1
-カードキー、部屋に忘れて出ちゃった。	3.p7 2.3a4 1 2.k2 1.3 3.6g.5 5.dx.7 1
+パンケーキ、あるといいな。	5.3pl 1 2.6 1.2e 2.v 1.1m 1
+カードキー、部屋に忘れて出ちゃった。	3.p7 2.3iu 1 2.k2 1.3 3.6g.5 5.dx.7 1
 フロントで名前を言えば、開けてくれますよ。	4.2wl 1.l 2.63 1.1t 3.3o.4 1 7.1hx.1u 1.9 1
 ドアに名前を言えば、開けてくれますよ。	2.1rk 1.3 2.63 1.1t 3.3o.4 1 7.1hx.1u 1.9 1
 新しい部屋を買いましょう。	3.6x 2.k2 1.1t 6.m.h 1
-スリッパのままだ、恥ずかしい…。	4.3al 1.n 2.12a 1.1b 1 5.lp 1 1
+スリッパのままだ、恥ずかしい…。	4.3j9 1.n 2.12a 1.1b 1 5.lp 1 1
 エレベーター、何階ですか。押しますよ。	6.1rh 1 2.s2 2.d 1.7 1 4.hr.0 1.9 1
 五階をお願いします。	1.d3 1.25v 1.1t 6.6p 1
 五回お願いします。	1.d3 1.a2 6.6p 1
@@ -12969,37 +13984,37 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 今は犬が書く会社が多いですよ。	1.7q 1.5 1.60 1.b 2.9r 2.kh 1.b 4.9h.0 1.9 1
 書かないで話しましょう。	5.9r.s 6.ub.h 1
 字が下手だから助かる。	1.nk 1.b 2.z8 1.1b 2.1c 3.e 1
-この仕事、「未経験可」って書いてある。	2.1 2.bw 1 1 1.2i7 2.2ez 1.3b6 1 2.3n 5.9r.5 1
-初めてでも応募できるという意味ですね。	3.fd 1.1b 1.r 2.3i1 3.81 3.jh 2.ji 2.d 1.z 1
+この仕事、「未経験可」って書いてある。	2.1 2.bw 1 1 1.2i7 2.2ez 1.3jt 1 2.3n 5.9r.5 1
+初めてでも応募できるという意味ですね。	3.fd 1.1b 1.r 2.3pm 3.81 3.jh 2.ji 2.d 1.z 1
 経験がある人はだめという意味ですね。	2.2ez 1.b 2.6 1.11 1.5 2.dq 3.jh 2.ji 2.d 1.z 1
-まだ経っていないという意味ですね。	2.aq 6.3i2.t 3.jh 2.ji 2.d 1.z 1
+まだ経っていないという意味ですね。	2.aq 6.3pn.t 3.jh 2.ji 2.d 1.z 1
 よし、電話してみる。	2.1o 1 2.4v 4.2k.j 1
-時給と交通費、どっちも大事だよね。	2.2gj 1.2e 2.3i3 1.2kq 1 3.8t 1.r 2.cn 1.1b 1.9 1.z 1
+時給と交通費、どっちも大事だよね。	2.2gj 1.2e 2.3po 1.2kq 1 3.8t 1.r 2.cn 1.1b 1.9 1.z 1
 遠いと、通うだけで疲れますからね。	2.11u 1.2e 1 2.100 2.3c 1.l 4.104.0 2.1c 1.z 1
 遠いと、時計が止まりますからね。	2.11u 1.2e 1 2.1s 1.b 5.mj.0 2.1c 1.z 1
-交通費は食べられますよ。	2.3i3 1.2kq 1.5 6.4l.r 1.9 1
+交通費は食べられますよ。	2.3po 1.2kq 1.5 6.4l.r 1.9 1
 家から歩いて十分ぐらいの所を探してる。	1.d2 2.1c 3.1f.5 2.167 3.y1 1.n 1.nf 1.1t 4.4t.6 1
 留学生って、週に何時間まで働けるんですか。	3.jc 2.3n 1 1.1ji 1.3 3.1qk 2.6d 3.2ze 1.1v 2.d 1.7 1
 許可があれば、二十八時間までです。	2.23i 1.b 3.6.4 1 1.86 1.4b 1.an 2.14 2.6d 2.d 1
 許可がなくても、何時間でもです。	2.23i 1.b 3.au.5 1.r 1 3.1qk 2.3v 2.d 1
 二十八日までです。	1.86 1.4b 1.an 1.fp 2.6d 2.d 1
-ぎりぎりでした。気をつけます。	4.3i4 2.d 1.a0 1 1.c2 1.1t 4.v4.0 1
-うちの子、病院が大嫌いで。	2.5z 1.n 1.cr 1 2.n4 1.b 3.3i5 1.1b 1
-終わったらシールがもらえるって、教えてあげましょう。	5.1z.2 3.37d 1.b 4.rg 2.3n 1 9.7n.3k 1
-泣いたら注射が十本だって、教えてあげましょう。	4.ht.2 2.365 1.b 1.4b 1.gv 3.co 1 9.7n.3k 1
+ぎりぎりでした。気をつけます。	4.3g5 2.d 1.a0 1 1.c2 1.1t 4.v4.0 1
+うちの子、病院が大嫌いで。	2.5z 1.n 1.cr 1 2.n4 1.b 3.3pp 1.1b 1
+終わったらシールがもらえるって、教えてあげましょう。	5.1z.2 3.368 1.b 4.rg 2.3n 1 9.7n.3k 1
+泣いたら注射が十本だって、教えてあげましょう。	4.ht.2 2.3a6 1.b 1.4b 1.gv 3.co 1 9.7n.3k 1
 病院も君が嫌いだよ。	2.n4 1.r 1.7t 1.b 2.s9 1.1b 1.9 1
 あら、泣きやんだ！	2.h 1 5.ht.2 1
-母子手帳、忘れないようにしないと。	2.3i6 2.19r 1 4.6g.i 2.h0 1.3 3.2k.i 1.2e 1
+母子手帳、忘れないようにしないと。	2.3pq 2.19r 1 4.6g.i 2.h0 1.3 3.2k.i 1.2e 1
 予防接種の記録が全部入っていますからね。	2.2mm 2.2mn 1.n 2.1j0 1.b 2.d9 6.3y.g 2.1c 1.z 1
-レシピが全部入っていますからね。	3.3i7 1.b 2.d9 6.3y.g 2.1c 1.z 1
-手帳は子どもが書きます。	2.19r 1.5 3.35o 1.b 4.9r.0 1
+レシピが全部入っていますからね。	3.3pr 1.b 2.d9 6.3y.g 2.1c 1.z 1
+手帳は子どもが書きます。	2.19r 1.5 3.39q 1.b 4.9r.0 1
 今日で三回目の接種です。	2.1d 1.l 3.163 1.n 2.2mn 2.d 1
 熱が下がったら、もう保育園に行っていいのかしら。	1.yb 1.b 5.1cc.2 1 2.4n 3.1f8 1.3 3.59.5 2.v 1.n 3.t 1
 一日様子を見てくださいって、聞きました。	2.t7 2.2v6 1.1t 6.s.d 2.3n 1 5.57.1 1
 熱があっても行ってくださいって、聞きました。	1.yb 1.b 3.6.5 1.r 7.17u.d 2.3n 1 5.57.1 1
 先生が下がったらいいです。	2.7o 1.b 5.1cc.2 4.v.0 1
-そうね、もう一日休ませる。	3.36h 1 2.4n 2.t7 4.gq.30 1
-レギュラー、満タンで。…あ、ここはセルフか。	5.2w5 1 3.25z 1.l 1 1 1.2w 1 2.cg 1.5 3.37x 1.7 1
+そうね、もう一日休ませる。	3.3ai 1 2.4n 2.t7 4.gq.30 1
+レギュラー、満タンで。…あ、ここはセルフか。	5.2w5 1 3.25z 1.l 1 1 1.2w 1 2.cg 1.5 3.3gq 1.7 1
 先に静電気のシートを触ってくださいね。	1.6k 1.3 3.2xg 1.n 3.ku 1.1t 7.21y.d 1.z 1
 先に火をつけてくださいね。	1.6k 1.3 1.r7 1.1t 7.v4.d 1.z 1
 先にガソリンを飲んでください。	1.6k 1.3 4.2w7 1.1t 7.3w.d 1
@@ -13009,19 +14024,19 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 明日から五円安くなるそうですね。	2.5x 2.1c 2.130 2.km 2.1h 2.3s 2.d 1.z 1
 昨日から明日です。	2.k1 2.1c 2.5x 2.d 1
 自転車がうらやましいよ。	3.db 1.b 6.z4 1.9 1
-洗車、雨の前にやっちゃだめだよな。	2.3i8 1 1.fo 1.n 1.4s 1.3 4.9n 2.dq 1.1b 1.9 1.1m 1
-予報は明後日まで晴れですよ。	2.3l 1.5 3.3i9 2.6d 4.13k.0 1.9 1
+洗車、雨の前にやっちゃだめだよな。	2.3ps 1 1.fo 1.n 1.4s 1.3 4.9n 2.dq 1.1b 1.9 1.1m 1
+予報は明後日まで晴れですよ。	2.3l 1.5 3.3pt 2.6d 4.13k.0 1.9 1
 予報は私が決めますよ。	2.3l 1.5 1.q 1.b 4.ry.0 1.9 1
 雨に洗剤を入れましょう。	1.fo 1.3 2.2in 1.1t 6.e0.h 1
-じゃあ、今日洗っちゃおう。	3.3t 1 2.1d 6.1jv.49 1
+じゃあ、今日洗っちゃおう。	3.3t 1 2.1d 6.1jv.4e 1
 どちらまで行かれますか。	3.97 2.6d 5.59.r 1.7 1
 ひなた病院までお願いします。	3.1jl 2.n4 2.6d 6.6p 1
 ひなた病院までお願いしました。	3.1jl 2.n4 2.6d 3.a6 4.2k.1 1
 家まで歩いてください。	1.d2 2.6d 7.1f.d 1
 かしこまりました。十分ほどです。	8.zn 1 2.167 2.1lp 2.d 1
-道が混んでいますが、裏道を通ってもよろしいですか。	1.6o 1.b 6.2sy.g 1.b 1 2.3ia 1.1t 3.6m.5 1.r 6.96.0 1.7 1
+道が混んでいますが、裏道を通ってもよろしいですか。	1.6o 1.b 6.2sy.g 1.b 1 2.3pu 1.1t 3.6m.5 1.r 6.96.0 1.7 1
 はい、早い方でお願いします。	2.3e 1 2.jn 1.93 1.1b 6.6p 1
-はい、裏返してください。	2.3e 1 8.3ib.d 1
+はい、裏返してください。	2.3e 1 8.3pv.d 1
 いいえ、飛んでください。	3.u4 1 7.pa.d 1
 では、次を右に入ります。	2.l7 1 1.1q 1.1t 1.92 1.3 4.3y.0 1
 後ろの席も、シートベルトをお願いします。	2.dj 1.n 1.zv 1.r 1 3.ku 3.1if 1.1t 6.6p 1
@@ -13038,22 +14053,22 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 今の季節は、どの野菜がおいしいですか。	1.7q 1.n 2.3d 1.5 1 2.os 2.me 1.b 6.5d.0 1.7 1
 今の季節は、どの野菜がおかしいですか。	1.7q 1.n 2.3d 1.5 1 2.os 2.me 1.b 6.2e2.0 1.7 1
 今の季節は、どの野菜がうるさいですか。	1.7q 1.n 2.3d 1.5 1 2.os 2.me 1.b 6.ot.0 1.7 1
-旬の物が一番だよ。安くて、味も濃いの。	1.3ic 1.n 1.hl 1.b 2.5c 1.1b 1.9 1 3.km.5 1 1.ni 1.r 2.lc 1.n 1
+旬の物が一番だよ。安くて、味も濃いの。	1.3pw 1.n 1.hl 1.b 2.5c 1.1b 1.9 1 3.km.5 1 1.ni 1.r 2.lc 1.n 1
 この大根、葉っぱも食べられるのよ。捨てないでね。	2.1 2.126 1 3.h3 1.r 5.4l.1n 1.n 1.9 1 5.ac.s 1.z 1
 どうやって食べますか。	2.b5 3.9n.5 4.4l.0 1.7 1
-細かく切って、ごま油で炒めるの。ご飯が進むわよ。	3.wk 3.e3.5 1 3.3id 1.l 3.124 1.n 1 2.jq 1.b 2.av 1.4f 1.9 1
+細かく切って、ごま油で炒めるの。ご飯が進むわよ。	3.wk 3.e3.5 1 3.3px 1.l 3.124 1.n 1 2.jq 1.b 2.av 1.4f 1.9 1
 いつも捨てていました。	3.83 7.ac.17 1
 もったいない！次から試してみて。	6.wg 1 1.1q 2.1c 5.22a.j 1
-へい、らっしゃい！今朝あがったばっかりの魚だよ！	1.78 1.y 1 5.wy 1 2.12o 8.3ie 1.n 1.5k 1.1b 1.9 1
+へい、らっしゃい！今朝あがったばっかりの魚だよ！	1.78 1.y 1 5.wy 1 2.12o 8.3py 1.n 1.5k 1.1b 1.9 1
 三枚におろしてもらえますか。	2.15x 1.3 9.15y.8 1.7 1
-三枚におりてもらえますか。	2.15x 1.3 9.3if 1
-三枚に折ってもらえますか。	2.15x 1.3 8.3ig.8 1.7 1
-あいよ！頭はどうする？みそ汁にするとうまいよ。	3.xb 1 1.8k 1.5 2.b5 2.2k 1 2.3ih 1.3ii 1.3 2.2k 1.2e 3.gs 1.9 1
-目を見な。澄んでるだろ？新しい証拠だ。	1.8o 1.1t 1.s 1.1m 1 2.3ij 4.249.2 1 3.6x 2.2qr 1.1b 1
-濁ってるのは時間がたってる。覚えときな。	4.3ik.6 1.n 1.5 2.14 1.b 4.v0.6 1 2.qh 2.239 1.1m 1
-あっ、いらっしゃいませ！す、すみません、まだ見習いで…	2.ee 1 8.vy 1 1.2k 1 5.0 1 2.aq 3.3il 1.l 1
-焼きたてはどれですか。	4.3im 1.5 2.qc 2.d 1.7 1
-今、クロワッサンが出ました！まだ熱いですよ！	1.7q 1 6.3in 1.b 4.dx.1 1 2.aq 4.wb.0 1.9 1
+三枚におりてもらえますか。	2.15x 1.3 9.3pz 1
+三枚に折ってもらえますか。	2.15x 1.3 8.3q0.8 1.7 1
+あいよ！頭はどうする？みそ汁にするとうまいよ。	3.xb 1 1.8k 1.5 2.b5 2.2k 1 2.3q1 1.3q2 1.3 2.2k 1.2e 3.gs 1.9 1
+目を見な。澄んでるだろ？新しい証拠だ。	1.8o 1.1t 1.s 1.1m 1 2.3q3 4.249.2 1 3.6x 2.2qr 1.1b 1
+濁ってるのは時間がたってる。覚えときな。	4.3q4.6 1.n 1.5 2.14 1.b 4.v0.6 1 2.qh 2.239 1.1m 1
+あっ、いらっしゃいませ！す、すみません、まだ見習いで…	2.ee 1 8.vy 1 1.2k 1 5.0 1 2.aq 3.3q5 1.l 1
+焼きたてはどれですか。	4.3q6 1.5 2.qc 2.d 1.7 1
+今、クロワッサンが出ました！まだ熱いですよ！	1.7q 1 6.3q7 1.b 4.dx.1 1 2.aq 4.wb.0 1.9 1
 がんばってください。	9.fl.d 1
 はいっ！いつか自分の店を持ちます！	3.i8 1 3.wu 2.w3 1.n 1.5e 1.1t 4.b0.0 1
 店長に「声が小さい」って怒られました…	2.16w 1.3 1 1.i4 1.b 3.5v 1 2.3n 6.g8.2g 1
@@ -13066,236 +14081,236 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 では、明るい色でまとめましょうね。	2.l7 1 3.94 1.90 1.l 7.2cu.h 1.z 1
 すてき。一輪あるだけで、部屋の空気が変わりますよ。	3.y9 1 1.b9 1.290 2.6 2.3c 1.1b 1 2.k2 1.n 2.r1 1.b 5.hh.0 1.9 1
 お見舞いに鉢植えは避けた方がいいんですよ。「根付く」が「寝付く」に聞こえるから。	4.13i 1.3 3.2l2 1.5 3.1lm.2 1.93 1.b 2.v 1.1v 2.d 1.9 1 1 3.2l4 1 1.b 1 3.2l5 1 1.3 4.12d 2.1c 1
-言葉って、おもしろいでしょう？	2.22 2.3n 1 9.3io.1a 1
-いらっしゃいませ。よろしければ、鏡でお合わせになってくださいね。	8.vy 1 6.96.4 1 1.16m 1.l 1.w 3.364 1.3 7.1h.d 1.z 1
+言葉って、おもしろいでしょう？	2.22 2.3n 1 9.3q8.1a 1
+いらっしゃいませ。よろしければ、鏡でお合わせになってくださいね。	8.vy 1 6.96.4 1 1.16m 1.l 1.w 3.3a5 1.3 7.1h.d 1.z 1
 試着してもいいですか。	2.16l 2.2k.5 1.r 4.v.0 1.7 1
 到着してもいいですか。	2.2r7 2.2k.5 1.r 4.v.0 1.7 1
-接着してもいいですか。	2.3ip 2.2k.5 1.r 4.v.0 1.7 1
+接着してもいいですか。	2.3q9 2.2k.5 1.r 4.v.0 1.7 1
 はい、奥の試着室へどうぞ。靴はお脱ぎくださいませ。	2.3e 1 1.17t 1.n 2.16l 1.1ty 1.78 3.6w 1 1.bu 1.5 1.w 2.bv 6.f1.0 1
-こちら、少し大きめに作られております。	3.ez 1 2.7w 3.33b 1.3 8.f6.4j 1
+こちら、少し大きめに作られております。	3.ez 1 2.7w 3.33b 1.3 8.f6.4n 1
 一つ小さいサイズはありますか。	2.zg 3.5v 3.ly 1.5 4.6.0 1.7 1
-在庫を確認してまいります。少々お待ちくださいませ。	2.3ch 1.1t 2.1lg 2.2k.5 5.2u4 1 2.zh 7.zi 2.dz 1
+在庫を確認してまいります。少々お待ちくださいませ。	2.3kd 1.1t 2.1lg 2.2k.5 5.2u4 1 2.zh 7.zi 2.dz 1
 ちょうどいいです。	4.bf 4.v.0 1
 とてもお似合いでございます。	3.v1 4.98 1.1b 3.1dk 2.dz 1
-はいはい、いらっしゃい。電池は奥の右、文房具は左ね。	2.3e 2.3e 1 6.ze 1 2.j0 1.5 1.17t 1.n 1.92 1 3.3iq 1.5 1.6n 1.z 1
-洗濯ばさみはどこにありますか。	5.3ir 1.5 2.k 1.3 4.6.0 1.7 1
-洗濯ばさみはだれですか。	5.3ir 1.5 5.3is 1
-洗濯ばさみは何時ですか。	5.3ir 1.5 2.ak 2.d 1.7 1
-お風呂用品の隣。黄色い札のとこね。	3.fg 2.372 1.n 1.12j 1 3.pv 1.26d 1.n 2.3it 1.z 1
+はいはい、いらっしゃい。電池は奥の右、文房具は左ね。	2.3e 2.3e 1 6.ze 1 2.j0 1.5 1.17t 1.n 1.92 1 3.3qa 1.5 1.6n 1.z 1
+洗濯ばさみはどこにありますか。	5.3qb 1.5 2.k 1.3 4.6.0 1.7 1
+洗濯ばさみはだれですか。	5.3qb 1.5 5.3qc 1
+洗濯ばさみは何時ですか。	5.3qb 1.5 2.ak 2.d 1.7 1
+お風呂用品の隣。黄色い札のとこね。	3.fg 2.3b3 1.n 1.12j 1 3.pv 1.26d 1.n 2.3qd 1.z 1
 これね、百円に見えて三百円なの。よく間違えられるのよ。	2.gk 1.z 1 2.ln 1.3 3.91.5 3.py 1.1b 1.n 1 2.hg 6.sr.1n 1.n 1.9 1
 値札をよく見ます。	2.2k5 1.1t 2.hg 3.s.0 1
 そうそう。レジで「えっ」て言う人、多いから。	2.3s 2.3s 1 2.17f 1.l 1 2.dv 1 1.su 2.3o 1.11 1 2.9h 2.1c 1
 百円だと思いました。	2.ln 1.1b 1.2e 5.2f.1 1
 でしょう？店長に言っとくわ。	3.d 1.bk 1 2.16w 1.3 2.3o 2.239 1.4f 1
-どうされましたか。症状を教えていただけますか。	2.b5 5.2k.2g 1.7 1 2.3iu 1.1t 3.7n.5 6.1dm.0 1.7 1
-昨日からのどが痛くて、少し熱があります。	2.k1 2.1c 2.3iv 1.b 3.kz.5 1 2.7w 1.yb 1.b 4.6.0 1
-昨日からのどが高くて、少し熱があります。	2.k1 2.1c 2.3iv 1.b 3.uo.5 1 2.7w 1.yb 1.b 4.6.0 1
-昨日からのどが甘くて、少し熱があります。	2.k1 2.1c 2.3iv 1.b 3.ko.5 1 2.7w 1.yb 1.b 4.6.0 1
+どうされましたか。症状を教えていただけますか。	2.b5 5.2k.2g 1.7 1 2.3qe 1.1t 3.7n.5 6.1dm.0 1.7 1
+昨日からのどが痛くて、少し熱があります。	2.k1 2.1c 2.3qf 1.b 3.kz.5 1 2.7w 1.yb 1.b 4.6.0 1
+昨日からのどが高くて、少し熱があります。	2.k1 2.1c 2.3qf 1.b 3.uo.5 1 2.7w 1.yb 1.b 4.6.0 1
+昨日からのどが甘くて、少し熱があります。	2.k1 2.1c 2.3qf 1.b 3.ko.5 1 2.7w 1.yb 1.b 4.6.0 1
 では、こちらを。一日三回、食後に飲んでください。	2.l7 1 3.ez 1.1t 1 4.17i 1 2.17j 1.3 7.3w.d 1
-他に飲んでいるお薬はございますか。飲み合わせがありますので。	1.2ea 1.3 5.3w.6 1.w 1.17h 1.5 5.1dk.0 1.7 1 2.3w 3.364 1.b 4.6.0 2.3g 1
+他に飲んでいるお薬はございますか。飲み合わせがありますので。	1.2ea 1.3 5.3w.6 1.w 1.17h 1.5 5.1dk.0 1.7 1 2.3w 3.3a5 1.b 4.6.0 2.3g 1
 いいえ、ありません。	3.u4 1 5.6.11 1
-分かりました。三日たっても治らなければ、病院へ行ってくださいね。	6.dh.1 1 2.ev 3.v0.5 1.r 6.36e.2x 1 2.n4 1.78 7.59.d 1.z 1
+分かりました。三日たっても治らなければ、病院へ行ってくださいね。	6.dh.1 1 2.ev 3.v0.5 1.r 6.3af.2x 1 2.n4 1.78 7.59.d 1.z 1
 ビタミンを飲んでいます。	4.rz 1.1t 6.3w.g 1
 それなら一緒でも大丈夫ですよ。	4.1o2 2.65 1.l 1.r 3.71 2.d 1.9 1
-…あ、いらっしゃい。すみません、読みふけってました。	1 1.2w 1 6.ze 1 5.0 1 9.3iw.10 1
+…あ、いらっしゃい。すみません、読みふけってました。	1 1.2w 1 6.ze 1 5.0 1 9.3qg.10 1
 何を読んでいるんですか。	1.aa 1.1t 5.je.6 1.1v 2.d 1.7 1
-推理小説です。犯人はたぶん、この執事。	2.3ix 2.2n1 2.d 1 2.2jm 1.5 3.1t2 1 2.1 2.3iy 1
+推理小説です。犯人はたぶん、この執事。	2.3qh 2.2n1 2.d 1 2.2jm 1.5 3.1t2 1 2.1 2.3qi 1
 日本語の勉強の本はありますか。	3.79 1.n 2.j9 1.n 1.gv 1.5 4.6.0 1.7 1
-語学の棚は二列目です。絵本から始めるのもいいですよ。	2.3iz 1.n 1.yx 1.5 1.86 1.1qh 1.8o 2.d 1 2.366 2.1c 3.lt 1.n 1.r 4.v.0 1.9 1
+語学の棚は二列目です。絵本から始めるのもいいですよ。	2.3qj 1.n 1.yx 1.5 1.86 1.1qh 1.8o 2.d 1 2.3a7 2.1c 3.lt 1.n 1.r 4.v.0 1.9 1
 立ち読みは歓迎ですが、雑誌の袋は開けないでくださいね。	4.23h 1.5 2.ie 2.d 1.b 1 2.326 1.n 1.1ci 1.5 9.1hx.1g 1.z 1
-まだ仕込み中だが、まあ座んな。	2.aq 3.3j0 1.bo 1.1b 1.b 1 2.vt 2.tw 1.1m 1
+まだ仕込み中だが、まあ座んな。	2.aq 3.3qk 1.bo 1.1b 1.b 1 2.vt 2.tw 1.1m 1
 何を作っているんですか。	1.aa 1.1t 5.f6.6 1.1v 2.d 1.7 1
 もつ煮だ。三時間は火にかける。	2.260 2.x3.2 1 1.4a 2.14 1.5 1.r7 1.3 3.1qe 1
 お邪魔じゃないですか。	1.w 2.20s 2.9j 2.au 2.d 1.7 1
-一人で大根むいてるよりゃ、ましだ。	2.js 1.l 2.126 4.3j1.6 3.16x 1 2.3j2 1.1b 1
+一人で大根むいてるよりゃ、ましだ。	2.js 1.l 2.126 4.3ql.6 3.16x 1 2.3qm 1.1b 1
 飲めねえなら、無理すんな。ウーロン茶でいいんだ。	2.3w 2.16 2.2q7 1 2.u3 2.2k 1.1m 1 5.17x 1.1b 2.v 1.1v 1.1b 1
 すみません、お酒は弱いんです。	5.0 1 1.w 1.1w2 1.5 2.13j 1.1v 2.d 1
 すみません、お酒は若いんです。	5.0 1 1.w 1.1w2 1.5 2.6h 1.1v 2.d 1
 すみません、お酒は狭いんです。	5.0 1 1.w 1.1w2 1.5 2.v3 1.1v 2.d 1
-はっきり言えるやつは、長く付き合える。	4.1rt 3.1f4 2.ke 1.5 1 2.xe 5.3j3 1
-へい、お好きな席へ。今日のおすすめは鰤だよ。脂がのってる。	1.78 1.y 1 1.w 2.c 1.1b 1.zv 1.78 1 2.1d 1.n 4.5h 1.5 1.3j4 1.1b 1.9 1 6.3j5 1
-さび抜きでお願いします。	2.3j6 2.1p3 1.l 6.6p 1
-さび付きでお願いします。	2.3j6 2.238 1.l 6.6p 1
+はっきり言えるやつは、長く付き合える。	4.1rt 3.1f4 2.ke 1.5 1 2.xe 5.3qn 1
+へい、お好きな席へ。今日のおすすめは鰤だよ。脂がのってる。	1.78 1.y 1 1.w 2.c 1.1b 1.zv 1.78 1 2.1d 1.n 4.5h 1.5 1.3qo 1.1b 1.9 1 6.3qp 1
+さび抜きでお願いします。	2.3qq 2.1p3 1.l 6.6p 1
+さび付きでお願いします。	2.3qq 2.238 1.l 6.6p 1
 息抜きでお願いします。	3.1p8 1.l 6.6p 1
-はいよ、さび抜き一丁！	3.w8 1 2.3j6 2.1p3 2.1w1 1
-この湯のみ、魚の漢字がびっしりだろ。いくつ読める？	2.1 3.3j7 1 1.5k 1.n 2.xy 1.b 4.3j8 2.1b 1 3.11p 3.h6 1
-「鮭」が読めます！	1 1.3j9 1 1.b 4.h6.0 1
-お、やるねえ。「鮪」はまぐろ、「鯛」は「たい」だ。	1.w 1 2.9n 2.16 1 1 1.3ja 1 1.5 3.3jb 1 1 1.3jc 1 1.5 1 2.2bu 1 1.1b 1
+はいよ、さび抜き一丁！	3.w8 1 2.3qq 2.1p3 2.1w1 1
+この湯のみ、魚の漢字がびっしりだろ。いくつ読める？	2.1 3.3qr 1 1.5k 1.n 2.xy 1.b 4.3qs 2.1b 1 3.11p 3.h6 1
+「鮭」が読めます！	1 1.3qt 1 1.b 4.h6.0 1
+お、やるねえ。「鮪」はまぐろ、「鯛」は「たい」だ。	1.w 1 2.9n 2.16 1 1 1.3qu 1 1.5 3.3qv 1 1 1.3qw 1 1.5 1 2.2bu 1 1.1b 1
 全然読めません…	2.k0 5.h6.11 1
 日本人だって半分も読めねえよ。	3.ek 3.co 2.by 1.r 2.h6 2.16 1.9 1
 今日はどのくらい切りましょう？	2.1d 1.5 5.mk 6.e3.h 1
 横は短く、前髪は少しだけ切ってください。	1.1vn 1.5 2.u0 1 2.1vo 1.5 2.7w 2.3c 7.e3.d 1
 横は長く、前髪は少しだけ着てください。	1.1vn 1.5 2.xe 1 2.1vo 1.5 2.7w 2.3c 6.kg.d 1
-横は短く、前歯は少しだけ切ってください。	1.1vn 1.5 2.u0 1 2.3jd 1.5 2.7w 2.3c 7.e3.d 1
-かしこまりました。熱かったら言ってくださいね、蒸しタオル。	8.zn 1 5.wb.2 7.3o.d 1.z 1 2.3je 3.1du 1
-もみあげは残しますか？	4.3jf 1.5 4.1as.0 1.7 1
-はい、いらっしゃい。石けんは持ってきたかい？	2.3e 1 6.ze 1 3.3af 1.5 5.b0.w 2.6e 1
+横は短く、前歯は少しだけ切ってください。	1.1vn 1.5 2.u0 1 2.3qx 1.5 2.7w 2.3c 7.e3.d 1
+かしこまりました。熱かったら言ってくださいね、蒸しタオル。	8.zn 1 5.wb.2 7.3o.d 1.z 1 2.3qy 3.1du 1
+もみあげは残しますか？	4.3qz 1.5 4.1as.0 1.7 1
+はい、いらっしゃい。石けんは持ってきたかい？	2.3e 1 6.ze 1 3.3j3 1.5 5.b0.w 2.6e 1
 はい、持ってきました。	2.3e 1 7.b0.10 1
 えらいえらい。体を洗ってから湯に入るんだよ。	3.1b7 3.1b7 1 1.185 1.1t 3.1jv.5 2.1c 1.2o1 1.3 2.3y 1.1v 1.1b 1.9 1
 忘れてしまいました。	9.6g.1s 1
 三十円で小さいのがあるよ。	1.4a 1.4b 1.19h 1.l 3.5v 1.n 1.b 2.6 1.9 1
-昔はね、夕方になると子どもの声でにぎやかだったの。	1.eb 2.1cx 1 2.3q 1.3 2.1h 1.2e 3.35o 1.n 1.i4 1.l 4.d5 2.1b 1.a0 1.n 1
-今は家にお風呂があるから。でも、広いお湯は格別だろう？	1.7q 1.5 1.d2 1.3 3.fg 1.b 2.6 2.1c 1 2.3v 1 2.1j8 2.1dn 1.5 2.3jg 2.1b 1.bk 1
-はい、疲れがとれます。	2.3e 1 2.t6 1.b 4.3jh.0 1
+昔はね、夕方になると子どもの声でにぎやかだったの。	1.eb 2.1cx 1 2.3q 1.3 2.1h 1.2e 3.39q 1.n 1.i4 1.l 4.d5 2.1b 1.a0 1.n 1
+今は家にお風呂があるから。でも、広いお湯は格別だろう？	1.7q 1.5 1.d2 1.3 3.fg 1.b 2.6 2.1c 1 2.3v 1 2.1j8 2.1dn 1.5 2.3r0 2.1b 1.bk 1
+はい、疲れがとれます。	2.3e 1 2.t6 1.b 4.3r1.0 1
 それが一番の薬だよ。	2.aw 1.b 2.5c 1.n 1.17h 1.1b 1.9 1
 熱いお湯は苦手です。	2.wb 2.1dn 1.5 2.vg 2.d 1
-奥の小さい方が、少しぬるいよ。そっちから慣れな。	1.17t 1.n 3.5v 1.93 1.b 1 2.7w 3.3ji 1.9 1 3.1ho 2.1c 2.u9 1.1m 1
+奥の小さい方が、少しぬるいよ。そっちから慣れな。	1.17t 1.n 3.5v 1.93 1.b 1 2.7w 3.3r2 1.9 1 3.1ho 2.1c 2.u9 1.1m 1
 あ、次いいっすよ。俺、もう百円玉ないんで。	1.2w 1 1.1q 4.v 1.9 1 1.1gf 1 2.4n 2.ln 1.o9 2.au 2.1fp 1
-そのゲーム、上手ですね。	2.i 3.3d4 1 2.of 2.d 1.z 1
+そのゲーム、上手ですね。	2.i 3.392 1 2.of 2.d 1.z 1
 毎日来てますから。宿題？…聞かないでください。	2.25 4.9k.u 2.1c 1 2.oi 1 1 9.57.1g 1
 両替機はどこ？	2.2ka 1.24p 1.5 2.k 1
-あっちっす。千円札しか入んないんで気をつけて。	3.3co 2.f9 1 1.1uk 1.19h 1.26d 2.8l 4.3y.i 2.1fp 5.6q 1
-クレーンゲームは腕じゃなくて、重心っすよ。	4.3jj 3.3d4 1.5 1.1vs 2.9j 2.au 1.su 1 2.3jk 2.f9 1.9 1
-端っこを押すと、ころんって落ちるんで。	1.7k 2.7m 1.1t 2.hr 1.2e 1 5.3jl 3.zb 2.1fp 1
+あっちっす。千円札しか入んないんで気をつけて。	3.3kk 2.f9 1 1.1uk 1.19h 1.26d 2.8l 4.3y.i 2.1fp 5.6q 1
+クレーンゲームは腕じゃなくて、重心っすよ。	4.3r3 3.392 1.5 1.1vs 2.9j 2.au 1.su 1 2.3r4 2.f9 1.9 1
+端っこを押すと、ころんって落ちるんで。	1.7k 2.7m 1.1t 2.hr 1.2e 1 5.3r5 3.zb 2.1fp 1
 どうしました？落とし物ですか。	2.b5 4.2k.1 1 4.nm 2.d 1.7 1
 財布を落としてしまいました。	2.hs 1.1t 10.50.1s 1
 財布を起こしてしまいました。	2.hs 1.1t 10.1ny.1s 1
 財布を通してしまいました。	2.hs 1.1t 9.2w0.1s 1
-では、この「遺失届」に色と、中に入っていた物を書いてください。	2.l7 1 2.1 1 2.3jm 1.1kq 1 1.3 1.90 1.2e 1 1.bo 1.3 5.3y.a 1.hl 1.1t 7.9r.d 1
-夜の自転車は、必ずライトをつけてくださいね。罰金になることもあります。	1.8b 1.n 3.db 1.5 1 2.ya 3.10h 1.1t 7.v4.d 1.z 1 2.3jn 1.3 2.1h 2.9a 1.r 4.6.0 1
+では、この「遺失届」に色と、中に入っていた物を書いてください。	2.l7 1 2.1 1 2.3r6 1.1kq 1 1.3 1.90 1.2e 1 1.bo 1.3 5.3y.a 1.hl 1.1t 7.9r.d 1
+夜の自転車は、必ずライトをつけてくださいね。罰金になることもあります。	1.8b 1.n 3.db 1.5 1 2.ya 3.10h 1.1t 7.v4.d 1.z 1 2.3r7 1.3 2.1h 2.9a 1.r 4.6.0 1
 二人乗りも、だめですよ。	2.o7 2.10g 1.r 1 2.dq 2.d 1.9 1
-静かに。今、三年生が模試の最中なんだ。	2.c0 1.3 1 1.7q 1 1.4a 2.gb 1.b 2.3jo 1.n 2.3jp 1.1b 1.1v 1.1b 1
+静かに。今、三年生が模試の最中なんだ。	2.c0 1.3 1 1.7q 1 1.4a 2.gb 1.b 2.3r8 1.n 2.3r9 1.1b 1.1v 1.1b 1
 すみません。	5.0 1
-いや、君も受けてみるかい？冗談だよ。	2.ap 1 1.7t 1.r 5.1xj.j 2.6e 1 2.3jq 1.1b 1.9 1
+いや、君も受けてみるかい？冗談だよ。	2.ap 1 1.7t 1.r 5.1xj.j 2.6e 1 2.3ra 1.1b 1.9 1
 受験は大変ですね。	2.1vv 1.5 2.ei 2.d 1.z 1
 本番は二月。ここからが勝負だね。	2.1y9 1.5 2.vr 1 2.cg 2.1c 1.b 2.7z 1.1b 1.z 1
 分からない問題は、丸をつけて飛ばす。それがコツだ。	5.dh.i 2.1rf 1.5 1 1.31t 1.1t 3.v4.5 3.1r4 1 2.aw 1.b 2.1z2 1.1b 1
-いらっしゃいませ。私はネパールから来ました。スニタです。	8.vy 1 1.q 1.5 4.1eg 2.1c 4.9k.1 1 3.3jr 2.d 1
+いらっしゃいませ。私はネパールから来ました。スニタです。	8.vy 1 1.q 1.5 4.1eg 2.1c 4.9k.1 1 3.3rb 2.d 1
 私はベトナムから来ました。	1.q 1.5 4.2b 2.1c 4.9k.1 1
 同じですね！日本語、最初は敬語が大変でした。	2.76 2.d 1.z 1 3.79 1 2.2l 1.5 2.j8 1.b 2.ei 2.d 1.a0 1
 仕事は慣れましたか。	2.bw 1.5 5.u9.1 1.7 1
-はい。でも公共料金の支払いは、今も緊張します。	2.3e 1 2.3v 2.3js 2.183 1.n 3.wh 1.5 1 1.7q 1.r 2.ms 3.2k.0 1
+はい。でも公共料金の支払いは、今も緊張します。	2.3e 1 2.3v 2.3rc 2.183 1.n 3.wh 1.5 1 1.7q 1.r 2.ms 3.2k.0 1
 袋はご利用ですか。お箸はお付けしますか。温めますか。…この三つ、毎日百回言います。	1.1ci 1.5 1.b3 2.1nx 2.d 1.7 1 1.w 1.7g 1.5 7.27e 1 4.hz.0 1.7 1 1 2.1 2.7f 1 2.25 1.a1 1.a2 4.3o.0 1
-袋はいりません。お箸を一膳お願いします。	7.3jt 1 1.w 1.7g 1.1t 1.b9 1.3ju 6.6p 1
+袋はいりません。お箸を一膳お願いします。	7.3rd 1 1.w 1.7g 1.1t 1.b9 1.3re 6.6p 1
 袋はいります。お箸を一枚お願いします。	1.1ci 5.i8.0 1 1.w 1.7g 1.1t 2.h2 6.6p 1
 袋はいません。お箸を一匹お願いします。	1.1ci 1.5 4.y.11 1 1.w 1.7g 1.1t 2.15w 6.6p 1
 かしこまりました。…完璧な日本語ですね！	8.zn 1 1 2.sa 1.1b 3.79 2.d 1.z 1
-らっしゃいませ！食券をお先にお願いしまーす！	5.wy 2.dz 1 2.393 1.1t 3.2w4 7.3jv 1
-並一丁、つゆだくー！	1.3jw 2.1w1 1 5.3jx 1
-お客さん、紅しょうがは入れ放題っす。	4.wx 1 5.3jy 1.5 2.e0 2.1f1 2.f9 1
-じゃあ、たっぷり。	3.3t 1 4.3jz 1
+らっしゃいませ！食券をお先にお願いしまーす！	5.wy 2.dz 1 2.3hv 1.1t 3.2w4 7.3rf 1
+並一丁、つゆだくー！	1.3rg 2.1w1 1 5.3rh 1
+お客さん、紅しょうがは入れ放題っす。	4.wx 1 5.3ri 1.5 2.e0 2.1f1 2.f9 1
+じゃあ、たっぷり。	3.3t 1 4.3rj 1
 通っすね！	1.1ak 2.f9 1.z 1
 辛いですか。	4.ys.0 1.7 1
 ちょっと酸っぱい感じっす。肉に合いますよ。	4.8r 4.2eo 2.1vm 2.f9 1 1.1al 1.3 4.lz.0 1.9 1
-店内でお召し上がりですか、お持ち帰りですか？	2.3k0 1.l 1.w 7.1ms.0 1.7 1 1.w 4.3k1 2.d 1.7 1
-持ち帰りでお願いします。	4.3k1 1.l 6.6p 1
-繰り返しでお願いします。	4.3k2 1.l 6.6p 1
-日帰りでお願いします。	3.3bz 1.l 6.6p 1
-お飲み物はセットにすると、百円お得です！	1.w 3.1ek 1.5 3.3k3 1.3 2.2k 1.2e 1 2.ln 1.w 1.hm 2.d 1
-ただいまポテトが揚がるまで、三分ほどいただきます。	4.1lt 3.3k4 1.b 3.3k5 2.6d 1 2.1bt 2.1lp 6.34 1
+店内でお召し上がりですか、お持ち帰りですか？	2.3rk 1.l 1.w 7.1ms.0 1.7 1 1.w 4.3rl 2.d 1.7 1
+持ち帰りでお願いします。	4.3rl 1.l 6.6p 1
+繰り返しでお願いします。	4.3rm 1.l 6.6p 1
+日帰りでお願いします。	3.3fq 1.l 6.6p 1
+お飲み物はセットにすると、百円お得です！	1.w 3.1ek 1.5 3.3rn 1.3 2.2k 1.2e 1 2.ln 1.w 1.hm 2.d 1
+ただいまポテトが揚がるまで、三分ほどいただきます。	4.1lt 3.3ro 1.b 3.3rp 2.6d 1 2.1bt 2.1lp 6.34 1
 待ちます。	4.1u.0 1
 番号札をお持ちになって、お席でどうぞ。	3.18o 1.1t 1.w 2.b0 1.3 3.1h.5 1 1.w 1.zv 1.l 3.6w 1
-では、サラダに変えます。	2.l7 1 3.3k6 1.3 4.1it.0 1
-タッチパネルで注文すると、新幹線が運んできますよ。	6.3k7 1.l 2.ns 2.2k 1.2e 1 3.3k8 1.b 6.1r3.u 1.9 1
+では、サラダに変えます。	2.l7 1 3.3rq 1.3 4.1it.0 1
+タッチパネルで注文すると、新幹線が運んできますよ。	6.3rr 1.l 2.ns 2.2k 1.2e 1 3.3rs 1.b 6.1r3.u 1.9 1
 すごい！	3.ci 1
 お子さんより、大人の方が喜びます。	4.29f 2.9g 1 2.14t 1.n 1.93 1.b 4.q1.0 1
 回っているのを取ってもいいですか。	5.r5.6 1.n 1.1t 3.e2.5 1.r 4.v.0 1.7 1
 はい、取ったお皿は戻さないでくださいね。	2.3e 1 3.e2.2 1.w 1.1o0 1.5 9.2db.1g 1.z 1
-お会計は、お皿の数で計算します。一皿百二十円です。	1.w 2.186 1.5 1 1.w 1.1o0 1.n 1.1zk 1.l 2.2ef 3.2k.0 1 2.3k9 1.a1 1.86 1.4b 1.19h 2.d 1
-はい、コロッケ揚げたて！熱いから気ぃつけて。	2.3e 1 4.3ka 4.3kb 1 2.wb 2.1c 5.3kc 1
+お会計は、お皿の数で計算します。一皿百二十円です。	1.w 2.186 1.5 1 1.w 1.1o0 1.n 1.1zk 1.l 2.2ef 3.2k.0 1 2.3rt 1.a1 1.86 1.4b 1.19h 2.d 1
+はい、コロッケ揚げたて！熱いから気ぃつけて。	2.3e 1 4.3ru 4.3rv 1 2.wb 2.1c 5.3rw 1
 豚肉を三百グラムください。	2.1u5 1.1t 2.18d 3.1u4 4.f1 1
 豚肉を三百メートルください。	2.1u5 1.1t 2.18d 4.lu 4.f1 1
 豚肉を三百回ください。	2.1u5 1.1t 2.18d 1.a2 4.f1 1
-薄切りにする？生姜焼きなら少し厚めがいいよ。	3.3kd 1.3 2.2k 1 2.3ke 2.2tk 2.1b 2.7w 2.3kf 1.b 2.v 1.9 1
-うちは三代目。じいさんの代から、この包丁だ。	2.5z 1.5 1.4a 2.3kg 1 4.3kh 1.n 1.nz 2.1c 1 2.1 2.2gc 1.1b 1
+薄切りにする？生姜焼きなら少し厚めがいいよ。	3.3rx 1.3 2.2k 1 2.3ry 2.2tk 2.1b 2.7w 2.3rz 1.b 2.v 1.9 1
+うちは三代目。じいさんの代から、この包丁だ。	2.5z 1.5 1.4a 2.3s0 1 4.3s1 1.n 1.nz 2.1c 1 2.1 2.2gc 1.1b 1
 大切に使っているんですね。	2.y4 1.3 5.r9.6 1.1v 2.d 1.z 1
-毎晩研ぐんだ。包丁は嘘をつかねえからな。	2.16j 2.3ki 1.1v 1.1b 1 2.2gc 1.5 1.s8 1.1t 2.nn 2.16 2.1c 1.1m 1
+毎晩研ぐんだ。包丁は嘘をつかねえからな。	2.16j 2.3s2 1.1v 1.1b 1 2.2gc 1.5 1.s8 1.1t 2.nn 2.16 2.1c 1.1m 1
 何のお肉がおすすめですか。	1.aa 1.n 1.w 1.1al 1.b 4.5h 2.d 1.7 1
-今日は豚の肩だな。煮ても焼いてもうまい。	2.1d 1.5 1.1fq 1.n 1.1fe 1.1b 1.1m 1 2.x3.5 1.r 7.3kj 1
+今日は豚の肩だな。煮ても焼いてもうまい。	2.1d 1.5 1.1fq 1.n 1.1fe 1.1b 1.1m 1 2.x3.5 1.r 7.3s3 1
 朝三時から作っています。豆腐屋の朝は、早いんです。	1.mz 1.4a 1.b7 2.1c 6.f6.g 1 2.m4 1.5g 1.n 1.mz 1.5 1 2.jn 1.1v 2.d 1
-三時！眠くないですか。	2.36g 1 6.ou.y 1.7 1
-もう四十年ですから。目覚まし時計もいりません。	2.4n 3.13v 2.d 2.1c 1 4.3kk 2.1s 1.r 5.1bx 1
+三時！眠くないですか。	2.3ah 1 6.ou.y 1.7 1
+もう四十年ですから。目覚まし時計もいりません。	2.4n 3.13v 2.d 2.1c 1 4.3s4 2.1s 1.r 5.1bx 1
 おすすめの食べ方は？	4.5h 1.n 2.4l 1.93 1.5 1
 最初の一口は、塩だけで。豆の味が分かります。	2.2l 1.n 2.16f 1.5 1 1.gm 2.3c 1.l 1 1.nx 1.n 1.ni 1.b 5.dh.0 1
-鍋になさるなら木綿、そのまま召し上がるなら絹ごしがいいですよ。	1.qs 1.3 5.1p2.2 2.3kl 1 4.1dl 7.1ms.2 3.3km 1.b 4.v.0 1.9 1
-お茶席のお菓子は、季節を少しだけ先取りするのでございます。	3.3kn 1.n 3.q3 1.5 1 2.3d 1.1t 2.7w 2.3c 3.3ko 2.2k 1.n 1.1b 3.1dk 2.dz 1
+鍋になさるなら木綿、そのまま召し上がるなら絹ごしがいいですよ。	1.qs 1.3 5.1p2.2 2.3s5 1 4.1dl 7.1ms.2 3.3s6 1.b 4.v.0 1.9 1
+お茶席のお菓子は、季節を少しだけ先取りするのでございます。	3.3s7 1.n 3.q3 1.5 1 2.3d 1.1t 2.7w 2.3c 3.3s8 2.2k 1.n 1.1b 3.1dk 2.dz 1
 きれいで、食べるのがもったいないです。	3.5q 1.1b 1 3.4l 1.n 1.b 8.wg.0 1
 目で食べて、それから舌で召し上がってください。	1.8o 1.l 3.4l.5 1 4.1k9 1.1bo 1.l 10.1ms.d 1
 春のお菓子はもうありますか。	1.13q 1.n 3.q3 1.5 2.4n 4.6.0 1.7 1
-梅の形のものを、今朝作り始めたところでございます。	1.3kp 1.n 1.1n3 1.n 2.bp 1.1t 1 2.12o 2.f6 3.lt.2 3.t4 1.1b 3.1dk 2.dz 1
-生菓子は本日中にお召し上がりくださいませ。	3.3kq 1.5 3.1wn 1.3 1.w 5.1ms 6.f1.0 1
-……値段は、裏表紙。	1 1 2.l1 1.5 1 3.3kr 1
+梅の形のものを、今朝作り始めたところでございます。	1.3s9 1.n 1.1n3 1.n 2.bp 1.1t 1 2.12o 2.f6 3.lt.2 3.t4 1.1b 3.1dk 2.dz 1
+生菓子は本日中にお召し上がりくださいませ。	3.3sa 1.5 3.1wn 1.3 1.w 5.1ms 6.f1.0 1
+……値段は、裏表紙。	1 1 2.l1 1.5 1 3.3sb 1
 静かでいいお店ですね。	2.c0 1.1b 2.v 2.2ht 2.d 1.z 1
 ……どうも。猫がいますから、足元に気をつけて。	1 1 3.hi 1 1.d0 1.b 3.y.0 2.1c 1 2.67 1.3 5.6q 1
 売ることもできますか。	2.oz 2.9a 1.r 4.81.0 1.7 1
-……書き込みがなければ。	1 1 4.3d2 1.b 4.au.4 1
+……書き込みがなければ。	1 1 4.3ky 1.b 4.au.4 1
 ……この辞書、前の持ち主が、毎日一つ丸をつけてる。	1 1 2.1 2.h4 1 1.4s 1.n 3.2g4 1.b 1 2.25 2.zg 1.31t 1.1t 4.v4.6 1
 ……三千個。最後の丸は「感謝」。	1 1 2.31d 1.fn 1 2.11i 1.n 1.31t 1.5 1 2.1on 1 1
 視力を測りましょうか。輪が開いている方を教えてください。	2.2xl 1.1t 6.18p.h 1.7 1 1.290 1.b 5.gy.6 1.93 1.1t 7.7n.d 1
 上です。	1.ma 2.d 1
 前です。	1.4s 2.d 1
 外です。	1.ea 2.d 1
-お見事。両目とも一・〇です。	1.w 2.3ks 1 2.3kt 2.1x2 1.b9 1 1.31h 2.d 1
+お見事。両目とも一・〇です。	1.w 2.3sc 1 2.3sd 2.1x2 1.b9 1 1.31h 2.d 1
 最近はパソコン用の眼鏡が人気です。目が疲れにくいんですよ。	2.gr 1.5 4.1be 1.1eo 1.n 2.q7 1.b 2.yz 2.d 1 1.8o 1.b 5.104 1.1v 2.d 1.9 1
 かけてみてもいいですか。	5.1qe.j 1.r 4.v.0 1.7 1
-どうぞどうぞ。…知的に見えますね。	3.6w 3.6w 1 1 2.3ku 1.3 4.91.0 1.z 1
+どうぞどうぞ。…知的に見えますね。	3.6w 3.6w 1 1 2.3se 1.3 4.91.0 1.z 1
 私は目がいいです。	1.q 1.5 1.8o 1.b 4.v.0 1
 うらやましいです。私は、お風呂で何も見えません。	8.z4.0 1 1.q 1.5 1 3.fg 1.l 1.aa 1.r 5.91.11 1
-足の形は、人によって全然違うんです。ちょっと測りますね。	1.dw 1.n 1.1n3 1.5 1 1.11 4.3g7 2.k0 2.uc 1.1v 2.d 1 4.8r 4.18p.0 1.z 1
-つま先がきついです。	3.3kv 1.b 5.2o8.0 1
-つま先がまずいです。	3.3kv 1.b 5.1jr.0 1
-つま先がぬるいです。	3.3kv 1.b 5.3ji.0 1
+足の形は、人によって全然違うんです。ちょっと測りますね。	1.dw 1.n 1.1n3 1.5 1 1.11 4.3nw 2.k0 2.uc 1.1v 2.d 1 4.8r 4.18p.0 1.z 1
+つま先がきついです。	3.3sf 1.b 5.2o8.0 1
+つま先がまずいです。	3.3sf 1.b 5.1jr.0 1
+つま先がぬるいです。	3.3sf 1.b 5.3r2.0 1
 では、もう半センチ大きいのをお持ちします。	2.l7 1 2.4n 1.2xb 3.up 3.9l 1.n 1.1t 1.w 2.b0 3.2k.0 1
 靴ひもは、かかとを合わせてから結ぶんです。みんな逆をやる。	1.bu 2.np 1.5 1 3.1y0 1.1t 4.2cj.5 2.1c 2.12x 1.1v 2.d 1 3.vh 1.m8 1.1t 2.9n 1
-今日の日替わりは、さばの味噌煮。ご飯は大盛りにしとく？	2.1d 1.n 4.3bt 1.5 1 2.3kw 1.n 2.m5 1.x3 1 2.jq 1.5 3.oh 1.3 1.2k 2.239 1
+今日の日替わりは、さばの味噌煮。ご飯は大盛りにしとく？	2.1d 1.n 4.3fk 1.5 1 2.3sg 1.n 2.m5 1.x3 1 2.jq 1.5 3.oh 1.3 1.2k 2.239 1
 お願いします！	6.6p 1
 若いんだから、しっかり食べなさい。	2.6h 1.1v 1.1b 2.1c 1 4.1nm 5.4l.e 1
 普通でいいです。	2.xa 1.1b 4.v.0 1
 あら、遠慮しちゃって。	2.h 1 2.2l3 5.2k.20 1
-七時を過ぎたら、半額シール貼るからね。内緒よ。	2.nd 1.1t 4.v6.2 1 2.ks 3.37d 2.1n2 2.1c 1.z 1 2.dr 1.9 1
+七時を過ぎたら、半額シール貼るからね。内緒よ。	2.nd 1.1t 4.v6.2 1 2.ks 3.368 2.1n2 2.1c 1.z 1 2.dr 1.9 1
 まいど！兄ちゃん、熱いうちに食べてや！	3.21g 1 4.8s 1 2.wb 2.5z 1.3 3.4l.5 1.8u 1
 めっちゃおいしいです！	4.2sf 6.5d.0 1
 おっ、「めっちゃ」言うたな！おまけしたるわ！	2.181 1 1 4.2sf 1 3.3o.2 1.1m 1 3.11w 3.2k 1.4f 1
-熱っ！	2.395 1
-せやから言うたやん！水飲み、水！	2.2k 2.1c 5.3o.2 1 3.3kx 1 1.4g 1
-ほんまはな、たこより粉が命やねん。	3.8y 1.5 1.1m 1 2.3ky 2.9g 1.1ue 1.b 1.1k6 1.8u 2.1fr 1
+熱っ！	2.3hx 1
+せやから言うたやん！水飲み、水！	2.2k 2.1c 5.3o.2 1 3.3sh 1 1.4g 1
+ほんまはな、たこより粉が命やねん。	3.8y 1.5 1.1m 1 2.3si 2.9g 1.1ue 1.b 1.1k6 1.8u 2.1fr 1
 せや！うちの粉は企業秘密やで。	2.2k 1 2.5z 1.n 1.1ue 1.5 2.xv 2.p4 1.8u 1.l 1
-お茶はね、沸騰したお湯でいれちゃだめ。苦くなるから。	2.114 2.1cx 1 2.3kz 2.2k.2 2.1dn 1.l 4.3l0 2.dq 1 2.zr 2.1h 2.1c 1
+お茶はね、沸騰したお湯でいれちゃだめ。苦くなるから。	2.114 2.1cx 1 2.3sj 2.2k.2 2.1dn 1.l 4.3sk 2.dq 1 2.zr 2.1h 2.1c 1
 七十度くらいで、一分。待つのも、お茶のうち。	1.1vy 1.4b 1.4d 3.xr 1.1b 1 2.3b 1 2.1u 1.n 1.r 1 2.114 1.n 2.5z 1
 一杯どうぞ。…どう？	2.mg 3.6w 1 1 2.b5 1
 香りがいいですね。	2.o6 1.b 4.v.0 1.z 1
-新茶だからね。五月の香りだよ。	2.3l1 1.1b 2.1c 1.z 1 2.34w 1.n 2.o6 1.1b 1.9 1
+新茶だからね。五月の香りだよ。	2.3sl 1.1b 2.1c 1.z 1 2.34w 1.n 2.o6 1.1b 1.9 1
 少し苦いです。	2.7w 4.zr.0 1
-その苦みに、甘いお菓子が合うんだ。	2.i 2.3l2 1.3 1 2.ko 3.q3 1.b 2.lz 1.1v 1.1b 1
-ようこそ、おもちゃの国へ！…って言うのに、二十年かかりました。照れなくなるまで。	4.12k 1 6.3l3 1.78 1 1 2.3n 2.3o 2.3p 1 1.86 2.br 6.142.1 1 4.10s.i 2.1h 2.6d 1
+その苦みに、甘いお菓子が合うんだ。	2.i 2.3sm 1.3 1 2.ko 3.q3 1.b 2.lz 1.1v 1.1b 1
+ようこそ、おもちゃの国へ！…って言うのに、二十年かかりました。照れなくなるまで。	4.12k 1 6.3sn 1.78 1 1 2.3n 2.3o 2.3p 1 1.86 2.br 6.142.1 1 4.10s.i 2.1h 2.6d 1
 楽しいお店ですね。	3.in 2.2ht 2.d 1.z 1
-大人も子どもの顔になるんですよ、ここでは。	2.14t 1.r 3.35o 1.n 1.qg 1.3 2.1h 1.1v 2.d 1.9 1 2.cg 1.l 1.5 1
-子どもの時、何で遊びましたか。	3.35o 1.n 1.b7 1 2.3l4 5.yc.1 1.7 1
-こまと、段ボール。段ボールは、今でも最高のおもちゃです。	2.3l5 1.2e 1 4.3l6 1 4.3l6 1.5 1 1.7q 2.3v 2.wd 1.n 4.3l7 2.d 1
-けん玉、やってみます？最初は大皿から。	3.3l8 1 6.9n.k 1 2.2l 1.5 2.3l9 2.1c 1
-ひざを使うんです、ひざ！	2.3la 1.1t 2.r9 1.1v 2.d 1 2.3la 1
-ふぁ…失礼。この布団の上にいると、どうもねえ。	2.3lb 1 2.bm 1 2.1 2.2t0 1.n 1.ma 1.3 2.y 1.2e 1 3.hi 2.16 1
+大人も子どもの顔になるんですよ、ここでは。	2.14t 1.r 3.39q 1.n 1.qg 1.3 2.1h 1.1v 2.d 1.9 1 2.cg 1.l 1.5 1
+子どもの時、何で遊びましたか。	3.39q 1.n 1.b7 1 2.3so 5.yc.1 1.7 1
+こまと、段ボール。段ボールは、今でも最高のおもちゃです。	2.3sp 1.2e 1 4.3sq 1 4.3sq 1.5 1 1.7q 2.3v 2.wd 1.n 4.3sr 2.d 1
+けん玉、やってみます？最初は大皿から。	3.3ss 1 6.9n.k 1 2.2l 1.5 2.3st 2.1c 1
+ひざを使うんです、ひざ！	2.3su 1.1t 2.r9 1.1v 2.d 1 2.3su 1
+ふぁ…失礼。この布団の上にいると、どうもねえ。	2.3sv 1 2.bm 1 2.1 2.2t0 1.n 1.ma 1.3 2.y 1.2e 1 3.hi 2.16 1
 眠そうですね。	1.ou 2.3s 2.d 1.z 1
-商品が良い証拠だよ。寝てみるかい？	2.38j 1.b 2.bg 2.2qr 1.1b 1.9 1 4.a.j 2.6e 1
+商品が良い証拠だよ。寝てみるかい？	2.3hc 1.b 2.bg 2.2qr 1.1b 1.9 1 4.a.j 2.6e 1
 起こしてごめんなさい。	4.1ny.5 6.z2 1
-寝とらん、寝とらん。目を閉じて、考えごとを…。	1.a 3.9o.i 1 1.a 3.9o.i 1 1.8o 1.1t 3.1bd.5 1 4.3lc 1.1t 1 1
-天気のいい日は、二時間干して、裏返してまた一時間。	2.3k 1.n 2.v 1.fp 1.5 1 1.86 2.14 3.2sz.5 1 4.3ib.5 2.75 3.ue 1
-たたくんじゃなくて、なでるように埃を払うんだ。	9.2os 1 3.3ld 2.h0 1.3 1.3le 1.1t 2.k8 1.1v 1.1b 1
+寝とらん、寝とらん。目を閉じて、考えごとを…。	1.a 3.9o.i 1 1.a 3.9o.i 1 1.8o 1.1t 3.1bd.5 1 4.3sw 1.1t 1 1
+天気のいい日は、二時間干して、裏返してまた一時間。	2.3k 1.n 2.v 1.fp 1.5 1 1.86 2.14 3.2sz.5 1 4.3pv.5 2.75 3.ue 1
+たたくんじゃなくて、なでるように埃を払うんだ。	9.2os 1 3.3sx 2.h0 1.3 1.3sy 1.1t 2.k8 1.1v 1.1b 1
 お名前を漢字で？それともカタカナで彫りましょうか。	3.1n5 1.1t 2.xy 1.l 1 4.29r 4.31o 1.l 6.31s.h 1.7 1
 カタカナで「%t」と彫ってください。	4.31o 1.l 1 2.tj 1 1.2e 7.31s.d 1
-カタカナで「%t」と掘ってください。	4.31o 1.l 1 2.tj 1 1.2e 7.3lf.d 1
-カタカナで「%t」と折ってください。	4.31o 1.l 1 2.tj 1 1.2e 7.3ig.d 1
+カタカナで「%t」と掘ってください。	4.31o 1.l 1 2.tj 1 1.2e 7.3sz.d 1
+カタカナで「%t」と折ってください。	4.31o 1.l 1 2.tj 1 1.2e 7.3q0.d 1
 三十分でできます。印鑑は、もう一人の自分ですからね。	3.7p 1.l 4.81.0 1 2.1li 1.5 1 2.4n 2.js 1.n 2.w3 2.d 2.1c 1.z 1
 合鍵は、大家さんの許可が要りますよ。	2.2kx 1.5 1 2.1ja 2.6z 1.n 2.23i 1.b 4.1u3.0 1.9 1
-ワイシャツ三枚とスーツ一着ですね。お急ぎですか。	5.3lg 2.15x 1.2e 3.1y1 2.3lh 2.d 1.z 1 1.w 2.32k 2.d 1.7 1
-いつ仕上がりますか。	2.6r 6.3li.0 1.7 1
-いつ立ち上がりますか。	2.6r 7.3lj.0 1.7 1
-いつ盛り上がりますか。	2.6r 7.3a6.0 1.7 1
-あさっての夕方です。この伝票をなくさないでくださいね。	4.3lk 1.n 2.3q 2.d 1 2.1 2.3ll 1.1t 10.10e.1g 1.z 1
+ワイシャツ三枚とスーツ一着ですね。お急ぎですか。	5.3t0 2.15x 1.2e 3.1y1 2.3t1 2.d 1.z 1 1.w 2.32k 2.d 1.7 1
+いつ仕上がりますか。	2.6r 6.3t2.0 1.7 1
+いつ立ち上がりますか。	2.6r 7.3t3.0 1.7 1
+いつ盛り上がりますか。	2.6r 7.3iw.0 1.7 1
+あさっての夕方です。この伝票をなくさないでくださいね。	4.3t4 1.n 2.3q 2.d 1 2.1 2.3t5 1.1t 10.10e.1g 1.z 1
 このしみ、何でしょう？	2.1 2.23 1 1.aa 3.d 1.bk 1
-しょうゆです。	4.3lm 2.d 1
+しょうゆです。	4.3t6 2.d 1
 それなら落ちます。早く持ってきてくれて良かった。	4.1o2 4.zb.0 1 2.jn 12.b0.12 1
 分かりません。	6.dh.11 1
 では、少しずつ試してみますね。	2.l7 1 2.7w 2.bz 6.22a.k 1.z 1
-パンクかい？見せてみな。…ああ、釘だね。	3.3ln 2.6e 1 3.8i.5 2.2za 1 1 2.pn 1 1.3lo 1.1b 1.z 1
+パンクかい？見せてみな。…ああ、釘だね。	3.3t7 2.6e 1 3.8i.5 2.2za 1 1 2.pn 1 1.3t8 1.1b 1.z 1
 直りますか。	4.23z.0 1.7 1
-十分ありゃ直る。茶でも飲んで待ってな。	2.167 3.6 2.23z 1 1.3lp 2.3v 3.3w.5 3.1u.5 1.1m 1
+十分ありゃ直る。茶でも飲んで待ってな。	2.167 3.6 2.23z 1 1.3t9 2.3v 3.3w.5 3.1u.5 1.1m 1
 千円だ。空気はただで入れてやる。	1.1uk 1.19h 1.1b 1 2.r1 1.5 2.1nk 1.l 5.e0.5 1
-自転車も防犯登録をしなきゃいけないんだ。六百円で十年だよ。	3.db 1.r 2.1sv 2.1sw 1.1t 8.2k.4k 1.1v 1.1b 1 2.22t 1.19h 1.l 2.br 1.1b 1.9 1
+自転車も防犯登録をしなきゃいけないんだ。六百円で十年だよ。	3.db 1.r 2.1sv 2.1sw 1.1t 8.2k.4o 1.1v 1.1b 1 2.22t 1.19h 1.l 2.br 1.1b 1.9 1
 しーっ。この子、やっと寝たところなんです。	3.ds 1 2.1 1.cr 1 3.1y 2.a.2 3.t4 1.1b 1.1v 2.d 1
 かわいい…何歳ですか。	4.68 1 2.1ef 2.d 1.7 1
 生まれて二か月。まだミルクも飲みます。	4.1lo.5 1.86 2.148 1 2.aq 3.zj 1.r 4.3w.0 1
-新しい家族がつけるので、今は「ちびちゃん」です。	3.6x 2.vv 1.b 3.v4 2.3g 1 1.7q 1.5 1 2.3lq 3.rt 1 2.d 1
+新しい家族がつけるので、今は「ちびちゃん」です。	3.6x 2.vv 1.b 3.v4 2.3g 1 1.7q 1.5 1 2.3ta 3.rt 1 2.d 1
 飼うって、十五年一緒に暮らすってことですからね。	2.pm 2.3n 1 1.4b 1.d3 1.j7 2.65 1.3 3.1hq 2.3n 2.9a 2.d 2.1c 1.z 1
 よく考えます。	2.hg 4.kn.0 1
 はい。それが一番のやさしさです。	2.3e 1 2.aw 1.b 2.5c 1.n 3.1cl 1.wm 2.d 1
@@ -13304,355 +14319,355 @@ NHKです。テレビはお持ちですか。	3 2.d 1 3.1qy 1.5 1.w 4.b0.0 1.7 1
 あ、その乾燥機、壊れてますよ。隣を使った方がいいです。	1.2w 1 2.i 2.r2 1.24p 1 5.1ic.u 1.9 1 1.12j 1.1t 3.r9.2 1.93 1.b 4.v.0 1
 私も昨日、百円飲まれました。	1.q 1.r 2.k1 1 2.ln 6.3w.2g 1
 何を読んでいますか。	1.aa 1.1t 6.je.g 1.7 1
-推理小説です。洗濯が終わるまでに、犯人を当てたいんです。	2.3ix 2.2n1 2.d 1 2.14r 1.b 3.1z 2.6d 1.3 1 2.2jm 1.1t 4.2um.15 1.1v 2.d 1
+推理小説です。洗濯が終わるまでに、犯人を当てたいんです。	2.3qh 2.2n1 2.d 1 2.14r 1.b 3.1z 2.6d 1.3 1 2.2jm 1.1t 4.2um.15 1.1v 2.d 1
 洗濯が終わるまで、いつも本を読むんです。家より集中できて。	2.14r 1.b 3.1z 2.6d 1 3.83 1.gv 1.1t 2.je 1.1v 2.d 1 1.d2 2.9g 2.27j 3.81.5 1
-オーライ、オーライ、はいストップ！…あ、歩きのお客さん？	4.3lr 1 4.3lr 1 2.3e 4.3ls 1 1 1.2w 1 2.3lt 1.n 4.wx 1
+オーライ、オーライ、はいストップ！…あ、歩きのお客さん？	4.3tb 1 4.3tb 1 2.3e 4.3tc 1 1 1.2w 1 2.3td 1.n 4.wx 1
 道を聞きたいんです。	1.6o 1.1t 4.57.15 1.1v 2.d 1
 おう、市役所ならまっすぐ行って、二つ目の信号だ。	2.1ga 1 3.1kl 2.1b 4.8v 3.59.5 1 2.go 1.8o 1.n 2.1ex 1.1b 1
 トイレを借りてもいいですか。	3.4 1.1t 3.1cu.5 1.r 4.v.0 1.7 1
 奥の左。電気は自分でつけてな。	1.17t 1.n 1.6n 1 2.uj 1.5 2.w3 1.l 3.v4.5 1.1m 1
-灯油を買う人が増えると、ああ冬だなって思うよ。	2.3lu 1.1t 2.m 1.11 1.b 3.2bs 1.2e 1 2.pn 1.un 1.1b 1.1m 2.3n 2.2f 1.9 1
-あ、こんにちは。今、お昼寝の時間なんです。	1.2w 1 5.th 1 1.7q 1 1.w 2.3lv 1.n 2.14 1.1b 1.1v 2.d 1
+灯油を買う人が増えると、ああ冬だなって思うよ。	2.3te 1.1t 2.m 1.11 1.b 3.2bs 1.2e 1 2.pn 1.un 1.1b 1.1m 2.3n 2.2f 1.9 1
+あ、こんにちは。今、お昼寝の時間なんです。	1.2w 1 5.th 1 1.7q 1 1.w 2.3cl 1.n 2.14 1.1b 1.1v 2.d 1
 静かにします。	2.c0 1.3 3.2k.0 1
-ありがとうございます。起きたら嵐ですから。	10.f 1 4.7r.2 1.3lw 2.d 2.1c 1
+ありがとうございます。起きたら嵐ですから。	10.f 1 4.7r.2 1.3tf 2.d 2.1c 1
 何歳の子がいますか。	2.1ef 1.n 1.cr 1.b 3.y.0 1.7 1
-一歳から五歳までです。一番大変なのは、二歳の「いや！」です。	2.3lx 2.1c 1.d3 1.236 2.6d 2.d 1 2.5c 2.ei 1.1b 1.n 1.5 1 1.86 1.236 1.n 1 2.ap 1 1 2.d 1
-「ばいばい」じゃなくて「またね」って言うんです。また会えるから。	1 4.3ly 1 2.9j 2.au 1.su 1 2.75 1.z 1 2.3n 2.3o 1.1v 2.d 1 2.75 3.1ot 2.1c 1
+一歳から五歳までです。一番大変なのは、二歳の「いや！」です。	2.3tg 2.1c 1.d3 1.236 2.6d 2.d 1 2.5c 2.ei 1.1b 1.n 1.5 1 1.86 1.236 1.n 1 2.ap 1 1 2.d 1
+「ばいばい」じゃなくて「またね」って言うんです。また会えるから。	1 4.3th 1 2.9j 2.au 1.su 1 2.75 1.z 1 2.3n 2.3o 1.1v 2.d 1 2.75 3.1ot 2.1c 1
 ごみは八時までに出してくださいね。カラスが来るから。	2.33t 1.5 1.an 1.b7 2.6d 1.3 7.i5.d 1.z 1 3.1e1 1.b 2.9k 2.1c 1
 分かりました。	6.dh.1 1
-資源ごみは水曜。缶は洗ってね。	2.3lz 2.33t 1.5 2.1yd 1 1.3m0 1.5 3.1jv.5 1.z 1
+資源ごみは水曜。缶は洗ってね。	2.3ti 2.33t 1.5 2.1yd 1 1.3dz 1.5 3.1jv.5 1.z 1
 カラスは頭がいいですね。	3.1e1 1.5 1.8k 1.b 4.v.0 1.z 1
-あいつら、曜日まで覚えてるんだよ。	4.3m1 1 2.37h 2.6d 4.qh.6 1.1v 1.1b 1.9 1
-上の階のピアノ？あれは二〇三の子。発表会が近いんだって。	1.ma 1.n 1.25v 1.n 3.3m2 1 2.8j 1.5 3.2qz 1.n 1.cr 1 2.oy 1.n8 1.b 2.1tq 1.1v 3.co 1
+あいつら、曜日まで覚えてるんだよ。	4.3tj 1 2.3bg 2.6d 4.qh.6 1.1v 1.1b 1.9 1
+上の階のピアノ？あれは二〇三の子。発表会が近いんだって。	1.ma 1.n 1.25v 1.n 3.3tk 1 2.8j 1.5 3.2qz 1.n 1.cr 1 2.oy 1.n8 1.b 2.1tq 1.1v 3.co 1
 上手になりましたね。	2.of 1.3 5.1h.1 1.z 1
 でしょう？最初は猫が逃げたのに。	3.d 1.bk 1 2.2l 1.5 1.d0 1.b 3.fv.2 2.3p 1
 発表会はいつですか。	2.oy 1.n8 1.5 4.y.0 1.7 1
 来週の日曜。住民みんなで聞きに行くんだ。	2.28 1.n 2.ib 1 2.2i3 3.vh 1.l 2.57 1.3 2.59 1.1v 1.1b 1
-ようこそお越しくださいました。反物をご覧になりますか。	4.12k 3.1ux 7.f1.1 1 2.3m3 1.1t 2.1u2 1.3 4.1h.0 1.7 1
+ようこそお越しくださいました。反物をご覧になりますか。	4.12k 3.1ux 7.f1.1 1 2.3tl 1.1t 2.1u2 1.3 4.1h.0 1.7 1
 見るだけでもいいですか。	2.s 2.3c 2.3v 4.yg.0 1.7 1
-もちろんでございます。触れてみてくださいませ、絹の音がいたします。	4.31 1.1b 3.1dk 2.dz 1 11.2ev.4l 1 1.3m4 1.n 1.qw 1.b 5.1lc.0 1
+もちろんでございます。触れてみてくださいませ、絹の音がいたします。	4.31 1.1b 3.1dk 2.dz 1 11.2ev.4p 1 1.3tm 1.n 1.qw 1.b 5.1lc.0 1
 一枚、いくらぐらいですか。	2.h2 1 3.11o 3.y1 2.d 1.7 1
-ピンからキリまでございます。…お茶をお持ちしましょう、お座りになって。	8.3m5 5.1dk.0 1 1 2.114 1.1t 1.w 2.b0 5.2k.h 1 1.w 2.3m6 1.3 3.1h.5 1
-着物は左前にしてはいけません。右を先に合わせるのです。	2.e8 1.5 2.3m7 1.3 2.2k.5 1.5 5.ar.11 1 1.92 1.1t 1.6k 1.3 4.2cj 1.n 2.d 1
-左前は、亡くなった方の着方ですから。	2.3m7 1.5 1 5.1q3.2 1.93 1.n 2.1q4 4.3m8 1
-静かに耳を澄ましてごらん。樽の中で、酒がふつふつ言うとる。	2.c0 1.3 1.n3 1.1t 4.3m9.5 3.1mx 1 1.3ma 1.n 1.bo 1.l 1 1.1w2 1.b 4.3mb 2.3o 2.9o 1
+ピンからキリまでございます。…お茶をお持ちしましょう、お座りになって。	8.3tn 5.1dk.0 1 1 2.114 1.1t 1.w 2.b0 5.2k.h 1 1.w 2.3to 1.3 3.1h.5 1
+着物は左前にしてはいけません。右を先に合わせるのです。	2.e8 1.5 2.3tp 1.3 2.2k.5 1.5 5.ar.11 1 1.92 1.1t 1.6k 1.3 4.2cj 1.n 2.d 1
+左前は、亡くなった方の着方ですから。	2.3tp 1.5 1 5.1q3.2 1.93 1.n 2.1q4 4.3tq 1
+静かに耳を澄ましてごらん。樽の中で、酒がふつふつ言うとる。	2.c0 1.3 1.n3 1.1t 4.3tr.5 3.1mx 1 1.3ts 1.n 1.bo 1.l 1 1.1w2 1.b 4.3tt 2.3o 2.9o 1
 本当だ、聞こえます。	2.5r 1.1b 1 5.12d.0 1
 生きとるんじゃ。菌が働いとる音じゃよ。	7.b6 1 1.2z0 1.b 2.od 2.9o 1.qw 2.9j 1.9 1
 何も聞こえません。	1.aa 1.r 6.12d.11 1
 急ぐと聞こえん。もう十数えてごらん。	2.3f 1.2e 4.12d.i 1 2.4n 1.4b 3.1kc.5 3.1mx 1
 米と水だけで、これだけ味が変わる。不思議なもんじゃ。	1.1d6 1.2e 1.4g 2.3c 1.1b 1 2.gk 2.3c 1.ni 1.b 3.hh 1 3.1ed 1.1b 2.jf 2.9j 1
 お抹茶と、季節のお菓子でございます。お茶碗を二度回してからどうぞ。	1.w 2.19z 1.2e 1 2.3d 1.n 3.q3 1.1b 3.1dk 2.dz 1 3.33d 1.1t 1.86 1.4d 3.1nt.5 2.1c 3.6w 1
-柳の葉が水に触れると、もう夏だなと思うんです。	1.e5 1.n 1.37a 1.b 1.4g 1.3 3.2ev 1.2e 1 2.4n 1.1fv 1.1b 1.1m 1.2e 2.2f 1.1v 2.d 1
+柳の葉が水に触れると、もう夏だなと思うんです。	1.e5 1.n 1.3ba 1.b 1.4g 1.3 3.2ev 1.2e 1 2.4n 1.1fv 1.1b 1.1m 1.2e 2.2f 1.1v 2.d 1
 きれいな所ですね。	3.5q 1.1b 1.nf 2.d 1.z 1
 百年前も、同じ景色だったそうですよ。	1.a1 1.j7 1.4s 1.r 1 2.76 2.bn 2.1b 1.a0 2.3s 2.d 1.9 1
 川の風が涼しいです。	1.7h 1.n 1.1r6 1.b 5.tr.0 1
 でしょう？だから、うちには扇風機がないんです。	3.d 1.bk 1 3.il 1 2.5z 1.3 1.5 3.2dj 1.b 2.au 1.1v 2.d 1
-パチパチって音、いいべ？炭で焼くのが一番だべさ。	4.3mc 2.3n 1.qw 1 2.v 1.ai 1 1.1aa 1.l 2.10n 1.n 1.b 2.5c 1.1b 1.ai 1.wm 1
+パチパチって音、いいべ？炭で焼くのが一番だべさ。	4.3tu 2.3n 1.qw 1 2.v 1.ai 1 1.1aa 1.l 2.10n 1.n 1.b 2.5c 1.1b 1.ai 1.wm 1
 いい匂いです。	2.v 2.4r 2.d 1
-一枚食ってけ。割れたやつだから、銭はいらねえ。	2.h2 3.es.5 1.eo 1 3.384.2 2.ke 1.1b 2.1c 1 1.3md 1.5 2.y 2.16 1
+一枚食ってけ。割れたやつだから、銭はいらねえ。	2.h2 3.es.5 1.eo 1 3.3gx.2 2.ke 1.1b 2.1c 1 1.3tv 1.5 2.y 2.16 1
 何枚焼きますか、一日に。	2.1wf 4.10n.0 1.7 1 2.t7 1.3 1
-八百枚。ひっくり返すのは、その倍だべさ。	2.2d4 1.1wg 1 6.3me 1.n 1.5 1 2.i 1.1di 1.1b 1.ai 1.wm 1
-三年焼いて、やっと裏返す時が分かる。	1.4a 1.j7 3.10n.5 1 3.1y 3.3ib 1.b7 1.b 3.dh 1
-土は正直です。急ぐと、必ず歪みます。	1.30u 1.5 2.95 2.d 1 2.3f 1.2e 1 2.ya 4.3mf.0 1
+八百枚。ひっくり返すのは、その倍だべさ。	2.2d4 1.1wg 1 6.3tw 1.n 1.5 1 2.i 1.1di 1.1b 1.ai 1.wm 1
+三年焼いて、やっと裏返す時が分かる。	1.4a 1.j7 3.10n.5 1 3.1y 3.3pv 1.b7 1.b 3.dh 1
+土は正直です。急ぐと、必ず歪みます。	1.30u 1.5 2.95 2.d 1 2.3f 1.2e 1 2.ya 4.3tx.0 1
 やってみたいです。	3.9n.5 3.51 2.d 1
 では、手を水で濡らして。…そう、力を抜いて。	2.l7 1 1.de 1.1t 1.4g 1.l 4.241.5 1 1 2.3s 1 1.6i 1.1t 3.1p1.5 1
 難しそうですね。	2.im 2.3s 2.d 1.z 1
-最初の茶碗は、みんな灰皿になります。	2.2l 1.n 2.33f 1.5 1 3.vh 2.3mg 1.3 4.1h.0 1
-割れた器は、金で継ぐことができるんですよ。傷が模様になる。	3.384.2 1.232 1.5 1 1.2yh 1.l 2.xs 2.9a 1.b 3.81 1.1v 2.d 1.9 1 1.26e 1.b 2.3mh 1.3 2.1h 1
-この紙は、千年もつと言われています。	2.1 1.10f 1.5 1 1.1uk 1.j7 2.260 1.2e 7.3o.4m 1
-千年！何でできていますか。	1.1uk 1.j7 1 2.3l4 6.81.g 1.7 1
-楮という木の皮です。繊維が長いから、丈夫なんですね。	1.3mi 3.jh 1.12w 1.n 1.1ag 2.d 1 2.3mj 1.b 2.xe 2.1c 1 2.2j7 1.1b 1.1v 2.d 1.z 1
+最初の茶碗は、みんな灰皿になります。	2.2l 1.n 2.33f 1.5 1 3.vh 2.3ty 1.3 4.1h.0 1
+割れた器は、金で継ぐことができるんですよ。傷が模様になる。	3.3gx.2 1.232 1.5 1 1.2yh 1.l 2.xs 2.9a 1.b 3.81 1.1v 2.d 1.9 1 1.26e 1.b 2.3tz 1.3 2.1h 1
+この紙は、千年もつと言われています。	2.1 1.10f 1.5 1 1.1uk 1.j7 2.260 1.2e 7.3o.4q 1
+千年！何でできていますか。	1.1uk 1.j7 1 2.3so 6.81.g 1.7 1
+楮という木の皮です。繊維が長いから、丈夫なんですね。	1.3u0 3.jh 1.12w 1.n 1.1ag 2.d 1 2.3u1 1.b 2.xe 2.1c 1 2.2j7 1.1b 1.1v 2.d 1.z 1
 字を書いてもいいですか。	1.nk 1.1t 3.9r.5 1.r 4.v.0 1.7 1
-ぜひ。にじみ方が、一枚ずつ違いますよ。	2.14n 1 3.3mk 1.93 1.b 1 2.h2 2.bz 4.uc.0 1.9 1
-手紙を書く人が減りました。でも、だからこそ届くと嬉しいんですよ。	2.pk 1.1t 2.9r 1.11 1.b 5.x0.1 1 2.3v 1 5.3ml 2.nt 1.2e 3.3mm 1.1v 2.d 1.9 1
+ぜひ。にじみ方が、一枚ずつ違いますよ。	2.14n 1 3.3u2 1.93 1.b 1 2.h2 2.bz 4.uc.0 1.9 1
+手紙を書く人が減りました。でも、だからこそ届くと嬉しいんですよ。	2.pk 1.1t 2.9r 1.11 1.b 5.x0.1 1 2.3v 1 5.3u3 2.nt 1.2e 3.3u4 1.1v 2.d 1.9 1
 細い筆を一本ください。	2.1mw 1.32u 1.1t 2.13s 4.f1 1
 細い筆を一枚ください。	2.1mw 1.32u 1.1t 2.h2 4.f1 1
 細い筆を一台ください。	2.1mw 1.32u 1.1t 1.b9 1.2ct 4.f1 1
 おかえりなさい。…あら、お泊まりは初めて？うちはみんな「おかえり」なの。	7.1j4 1 1 2.h 1 1.w 3.2iv 1.5 3.fd 1 2.5z 1.5 3.vh 1 4.20h 1 1.1b 1.n 1
 ただいま…でいいですか。	4.1lt 1 1.1b 4.v.0 1.7 1
-それそれ！夕飯は六時、川魚の塩焼きよ。	2.aw 2.aw 1 2.3mn 1.5 1.4c 1.b7 1 2.3mo 1.n 3.15r 1.9 1
+それそれ！夕飯は六時、川魚の塩焼きよ。	2.aw 2.aw 1 2.3ge 1.5 1.4c 1.b7 1 2.3u5 1.n 3.15r 1.9 1
 お世話になります。	3.1t9 1.3 4.1h.0 1
 固い固い！靴を脱いだら、もう家族よ。	2.1ua 2.1ua 1 1.bu 1.1t 4.bv.2 1 2.4n 2.vv 1.9 1
-廊下はきしむけど、夜中は忍者みたいに歩いてね。	2.301 1.5 3.3mp 2.bb 1 2.1hw 1.5 2.2jn 3.51 1.3 3.1f.5 1.z 1
-ぬか床はね、毎日かき混ぜてやらんと、すぐすねるの。	2.vc 1.1tv 2.1cx 1 2.25 5.3mq.5 3.9n.i 1.2e 1 2.am 3.3mr 1.n 1
-生き物みたいですね。	3.3ms 3.51 2.d 1.z 1
-そうよ。この子はもう五十歳。私より頑固。	2.3s 1.9 1 2.1 1.cr 1.5 2.4n 3.1cd 1 1.q 2.9g 2.3mt 1
+廊下はきしむけど、夜中は忍者みたいに歩いてね。	2.301 1.5 3.3u6 2.bb 1 2.1hw 1.5 2.2jn 3.51 1.3 3.1f.5 1.z 1
+ぬか床はね、毎日かき混ぜてやらんと、すぐすねるの。	2.vc 1.1tv 2.1cx 1 2.25 5.3u7.5 3.9n.i 1.2e 1 2.am 3.3u8 1.n 1
+生き物みたいですね。	3.3u9 3.51 2.d 1.z 1
+そうよ。この子はもう五十歳。私より頑固。	2.3s 1.9 1 2.1 1.cr 1.5 2.4n 3.1cd 1 1.q 2.9g 2.3ua 1
 どのくらい漬けますか。	5.mk 4.vd.0 1.7 1
 きゅうりは一晩。大根は二晩。人は…一生だねえ。	4.1ra 1.5 2.2mg 1 2.126 1.5 1.86 1.2sv 1 1.11 1.5 1 2.1b2 1.1b 2.16 1
-きゅうりは一晩、大根は三日。待てる人が、いい味に会えるの。	4.1ra 1.5 2.2mg 1 2.126 1.5 2.ev 1 3.3mu 1.11 1.b 1 2.v 1.ni 1.3 3.1ot 1.n 1
-本日はご来店いただき、誠にありがとうございます。六階が催事場でございます。	2.1ko 1.5 1.b3 2.3mv 4.1y5 1 2.3mw 10.f 1 1.4c 1.25v 1.b 2.3mx 1.1t1 1.1b 3.1dk 2.dz 1
-紳士服は何階ですか。	2.3my 1.j 1.5 2.s2 2.d 1.7 1
-紳士服は何回ですか。	2.3my 1.j 1.5 2.9v 2.d 1.7 1
-紳士服は何台ですか。	2.3my 1.j 1.5 2.3mz 2.d 1.7 1
+きゅうりは一晩、大根は三日。待てる人が、いい味に会えるの。	4.1ra 1.5 2.2mg 1 2.126 1.5 2.ev 1 3.3ub 1.11 1.b 1 2.v 1.ni 1.3 3.1ot 1.n 1
+本日はご来店いただき、誠にありがとうございます。六階が催事場でございます。	2.1ko 1.5 1.b3 2.3uc 4.1y5 1 2.3ud 10.f 1 1.4c 1.25v 1.b 2.3ue 1.1t1 1.1b 3.1dk 2.dz 1
+紳士服は何階ですか。	2.3uf 1.j 1.5 2.s2 2.d 1.7 1
+紳士服は何回ですか。	2.3uf 1.j 1.5 2.9v 2.d 1.7 1
+紳士服は何台ですか。	2.3uf 1.j 1.5 2.3ug 2.d 1.7 1
 五階でございます。左手のエレベーターをご利用くださいませ。	1.d3 1.25v 1.1b 3.1dk 2.dz 1 2.1oi 1.n 6.1rh 1.1t 1.b3 2.1nx 6.f1.0 1
-地下の食品売り場は「デパ地下」と呼ばれております。	2.23q 1.n 2.288 3.3n0 1.5 1 4.3n1 1 1.2e 8.66.4j 1
+地下の食品売り場は「デパ地下」と呼ばれております。	2.23q 1.n 2.288 3.3uh 1.5 1 4.3ui 1 1.2e 8.66.4n 1
 夕方五時からは、お弁当がお安くなりますよ。	2.3q 1.d3 1.b7 2.1c 1.5 1 1.w 2.48 1.b 1.w 2.km 4.1h.0 1.9 1
 次の回は二時十分からです。お席はどの辺がよろしいですか。	1.1q 1.n 1.a2 1.5 1.86 1.b7 2.167 2.1c 2.d 1 1.w 1.zv 1.5 2.os 1.hf 1.b 6.96.0 1.7 1
-真ん中の後ろの方をお願いします。	3.3b9 1.n 2.dj 1.n 1.93 1.1t 6.6p 1
-真ん中の昔の方をお願いします。	3.3b9 1.n 1.eb 1.n 1.93 1.1t 6.6p 1
-真ん中の裏の方をお願いします。	3.3b9 1.n 1.1an 1.n 1.93 1.1t 6.6p 1
-H列の八番ですね。上映中は携帯の電源をお切りください。	1 1.1qh 1.n 1.an 1.18e 2.d 1.z 1 2.3dc 1.bo 1.5 2.33q 1.n 2.240 1.1t 1.w 2.e3 4.f1 1
-字幕と吹き替え、どちらになさいますか。	2.3n2 1.2e 4.3n3 1 3.97 1.3 5.1p2.0 1.7 1
-字幕で。	2.3n2 1.l 1
+真ん中の後ろの方をお願いします。	3.3ci 1.n 2.dj 1.n 1.93 1.1t 6.6p 1
+真ん中の昔の方をお願いします。	3.3ci 1.n 1.eb 1.n 1.93 1.1t 6.6p 1
+真ん中の裏の方をお願いします。	3.3ci 1.n 1.1an 1.n 1.93 1.1t 6.6p 1
+H列の八番ですね。上映中は携帯の電源をお切りください。	1 1.1qh 1.n 1.an 1.18e 2.d 1.z 1 2.3l6 1.bo 1.5 2.33q 1.n 2.240 1.1t 1.w 2.e3 4.f1 1
+字幕と吹き替え、どちらになさいますか。	2.3uj 1.2e 4.3uk 1 3.97 1.3 5.1p2.0 1.7 1
+字幕で。	2.3uj 1.l 1
 漢字の勉強になりますね。	2.xy 1.n 2.j9 1.3 4.1h.0 1.z 1
-吹き替えで。	4.3n3 1.l 1
+吹き替えで。	4.3uk 1.l 1
 耳の練習にはこちらがいいですよ。	1.n3 1.n 2.dc 1.3 1.5 3.ez 1.b 4.v.0 1.9 1
-プリクラは二階でーす！男性だけのグループは、ごめんね、ルールなんです。	4.3n4 1.5 2.6c 1.l 1 1.2k 1 2.343 2.3c 1.n 4.2sk 1.5 1 3.1qu 1.z 1 3.i2 1.1b 1.1v 2.d 1
-太鼓のゲームはどこですか。	2.1ki 1.n 3.3d4 1.5 2.k 2.d 1.7 1
+プリクラは二階でーす！男性だけのグループは、ごめんね、ルールなんです。	4.3ul 1.5 2.6c 1.l 1 1.2k 1 2.343 2.3c 1.n 4.2sk 1.5 1 3.1qu 1.z 1 3.i2 1.1b 1.1v 2.d 1
+太鼓のゲームはどこですか。	2.1ki 1.n 3.392 1.5 2.k 2.d 1.7 1
 奥です！音でかいんで、すぐ分かります！	1.17t 2.d 1 1.qw 3.2aq 2.1fp 1 2.am 5.dh.0 1
 友達と来ます。	2.x 1.2e 3.9k.0 1
 やった！四人だと、ちょっと安くなりまーす！	4.q0 2.1ov 1.1b 1.2e 1 4.8r 2.km 5.1h 1
 あと一回で取れそう、って思った時が一番危ないんですよ。	2.85 2.1gm 1.l 2.rk 2.3s 1 2.3n 3.2f.2 1.b7 1.b 2.5c 3.8c 1.1v 2.d 1.9 1
-セルフレジ、分かりますか？バーコードをここに、ピッ。	3.37x 2.17f 1 5.dh.0 1.7 1 5.2yq 1.1t 2.cg 1.3 1 2.17g 1
+セルフレジ、分かりますか？バーコードをここに、ピッ。	3.3gq 2.17f 1 5.dh.0 1.7 1 5.2yq 1.1t 2.cg 1.3 1 2.17g 1
 そうそう、上手！最後に「支払いへ」を押してね。	2.3s 2.3s 1 2.of 1 2.11i 1.3 1 3.wh 1.78 1 1.1t 3.hr.5 1.z 1
 普通のレジはありますか。	2.xa 1.n 2.17f 1.5 4.6.0 1.7 1
 ありますよ！こっち、私がやります。	4.6.0 1.9 1 3.tx 1 1.q 1.b 4.9n.0 1
-引っ越しの人は、まずここでスリッパとハンガーを買いますね。	4.m9 1.n 1.11 1.5 1 2.mt 2.cg 1.l 4.3al 1.2e 4.172 1.1t 4.m.0 1.z 1
+引っ越しの人は、まずここでスリッパとハンガーを買いますね。	4.m9 1.n 1.11 1.5 1 2.mt 2.cg 1.l 4.3j9 1.2e 4.172 1.1t 4.m.0 1.z 1
 ……。	1 1 1
 麺は硬めでお願いします。	1.x4 1.5 2.xc 1.l 6.6p 1
-麺は高めでお願いします。	1.x4 1.5 2.3n5 1.l 6.6p 1
-麺は細かめでお願いします。	1.x4 1.5 3.3n6 1.l 6.6p 1
+麺は高めでお願いします。	1.x4 1.5 2.3um 1.l 6.6p 1
+麺は細かめでお願いします。	1.x4 1.5 3.3un 1.l 6.6p 1
 ……分かってるな。	1 1 5.dh.6 1.1m 1
 スープは残していい。だが、麺は伸びる前に食え。	3.x1 1.5 5.1as.5 1 2.sk 1 1.x4 1.5 3.6a 1.4s 1.3 2.es 1
-おや、大きい坊や。十円のガム、当たりが出たらもう一個だよ。	2.jg 1 3.9l 2.3n7 1 1.4b 1.19h 1.n 2.3n8 1 3.3n9 1.b 3.dx.2 2.4n 2.11q 1.1b 1.9 1
-当たり！…はずれでした。	3.3n9 1 1 3.3na 2.d 1.a0 1
+おや、大きい坊や。十円のガム、当たりが出たらもう一個だよ。	2.jg 1 3.9l 2.3uo 1 1.4b 1.19h 1.n 2.3up 1 3.3uq 1.b 3.dx.2 2.4n 2.11q 1.1b 1.9 1
+当たり！…はずれでした。	3.3uq 1 1 3.3ur 2.d 1.a0 1
 ふふ、人生と一緒だね。	2.4m 1 2.2le 1.2e 2.65 1.1b 1.z 1
 もう大人ですよ。	2.4n 2.14t 2.d 1.9 1
-ここではね、みんな坊やなの。	2.cg 1.l 2.1cx 1 3.vh 2.3n7 1.1b 1.n 1
-消費税の計算は、子どもたちの方が速いんだよ。	2.2ny 1.3cf 1.n 2.2ef 1.5 1 3.35o 2.t1 1.n 1.93 1.b 2.13a 1.1v 1.1b 1.9 1
+ここではね、みんな坊やなの。	2.cg 1.l 2.1cx 1 3.vh 2.3uo 1.1b 1.n 1
+消費税の計算は、子どもたちの方が速いんだよ。	2.2ny 1.3kb 1.n 2.2ef 1.5 1 3.39q 2.t1 1.n 1.93 1.b 2.13a 1.1v 1.1b 1.9 1
 いらっしゃいませいらっしゃいませ！本日ポイント十倍です！	8.vy 8.vy 1 2.1ko 4.1u8 1.4b 1.1di 2.d 1
 一人用の炊飯器はありますか。	2.js 1.1eo 1.n 2.231 1.232 1.5 4.6.0 1.7 1
-一人用の消防器はありますか。	2.js 1.1eo 1.n 2.3nb 1.232 1.5 4.6.0 1.7 1
+一人用の消防器はありますか。	2.js 1.1eo 1.n 2.3us 1.232 1.5 4.6.0 1.7 1
 一人用の楽器はありますか。	2.js 1.1eo 1.n 2.2y7 1.5 4.6.0 1.7 1
-三合炊きがおすすめです！予約機能で、朝、炊きたてですよ！	1.4a 1.3nc 2.2pj 1.b 4.5h 2.d 1 2.rd 2.3nd 1.l 1 1.mz 1 4.3ne 2.d 1.9 1
+三合炊きがおすすめです！予約機能で、朝、炊きたてですよ！	1.4a 1.3ut 2.2pj 1.b 4.5h 2.d 1 2.rd 2.3uu 1.l 1 1.mz 1 4.3uv 2.d 1.9 1
 保証は一年ですが、五年に延ばせます。レシートは捨てないでください。	2.1tz 1.5 1.b9 1.j7 2.d 1.b 1 1.d3 1.j7 1.3 5.327.0 1 4.m1 1.5 9.ac.1g 1
 いらっしゃいませ。ご予約のお名前を頂戴できますか。	8.vy 1 1.b3 2.rd 1.n 3.1n5 1.1t 2.1z3 4.81.0 1.7 1
 予約していませんが、空いている部屋はありますか。	2.rd 6.2k.n 1.b 1 5.1is.6 2.k2 1.5 4.6.0 1.7 1
 予約していませんが、飽きている部屋はありますか。	2.rd 6.2k.n 1.b 1 5.ew.6 2.k2 1.5 4.6.0 1.7 1
 予約していませんが、開けている部屋はありますか。	2.rd 6.2k.n 1.b 1 5.1hx.6 2.k2 1.5 4.6.0 1.7 1
-シングルでしたら、ご用意できます。朝食は七時からでございます。	4.3nf 2.d 2.a0 1 1.b3 2.34y 4.81.0 1 2.26q 1.5 2.nd 2.1c 1.1b 3.1dk 2.dz 1
+シングルでしたら、ご用意できます。朝食は七時からでございます。	4.3uw 2.d 2.a0 1 1.b3 2.34y 4.81.0 1 2.26q 1.5 2.nd 2.1c 1.1b 3.1dk 2.dz 1
 お荷物はチェックアウトの後も、お預かりいたします。	1.w 2.6b 1.5 4.30a 3.30b 1.n 1.cs 1.r 1 1.w 3.1no 5.1lc.0 1
 コーヒーを頼めば、二階の本は読み放題です。	4.3u 1.1t 3.m3.4 1 2.6c 1.n 1.gv 1.5 2.je 2.1f1 2.d 1
 何時間いてもいいですか。	3.1qk 2.y.5 1.r 4.v.0 1.7 1
-閉店まで。昨日は、泣いて帰った人もいました。最終章で。	2.2iy 2.6d 1 2.k1 1.5 1 3.ht.5 3.d4.2 1.11 1.r 4.y.1 1 3.3ng 1.l 1
+閉店まで。昨日は、泣いて帰った人もいました。最終章で。	2.2iy 2.6d 1 2.k1 1.5 1 3.ht.5 3.d4.2 1.11 1.r 4.y.1 1 3.3ux 1.l 1
 おすすめの本はありますか。	4.5h 1.n 1.gv 1.5 4.6.0 1.7 1
-窓際の棚の、青い本を。最初の一行で、好きかどうか分かります。	2.3nh 1.n 1.yx 1.n 1 2.nj 1.gv 1.1t 1 2.2l 1.n 2.1ar 1.l 1 2.c 1.7 3.3ni 5.dh.0 1
-この棚は「誰かに薦めたい本」。お客さんが選んでるんです。	2.1 1.yx 1.5 1 1.i7 1.7 1.3 4.3nj.15 1.gv 1 1 4.wx 1.b 2.pz 2.249 1.1v 2.d 1
-あんこ？カスタード？迷ったら、両方だね！	3.1g0 1 5.3nk 1 4.7d.2 1 2.153 1.1b 1.z 1
-あんこを二つと、カスタードを一つください。	3.1g0 1.1t 2.go 1.2e 1 5.3nk 1.1t 2.zg 4.f1 1
-あんこを二人と、カスタードを一人ください。	3.1g0 1.1t 2.o7 1.2e 1 5.3nk 1.1t 2.js 4.f1 1
-あんこを二階と、カスタードを一階ください。	3.1g0 1.1t 2.6c 1.2e 1 5.3nk 1.1t 2.2jj 4.f1 1
+窓際の棚の、青い本を。最初の一行で、好きかどうか分かります。	2.3uy 1.n 1.yx 1.n 1 2.nj 1.gv 1.1t 1 2.2l 1.n 2.1ar 1.l 1 2.c 1.7 3.3uz 5.dh.0 1
+この棚は「誰かに薦めたい本」。お客さんが選んでるんです。	2.1 1.yx 1.5 1 1.i7 1.7 1.3 4.3v0.15 1.gv 1 1 4.wx 1.b 2.pz 2.249 1.1v 2.d 1
+あんこ？カスタード？迷ったら、両方だね！	3.1g0 1 5.3v1 1 4.7d.2 1 2.153 1.1b 1.z 1
+あんこを二つと、カスタードを一つください。	3.1g0 1.1t 2.go 1.2e 1 5.3v1 1.1t 2.zg 4.f1 1
+あんこを二人と、カスタードを一人ください。	3.1g0 1.1t 2.o7 1.2e 1 5.3v1 1.1t 2.js 4.f1 1
+あんこを二階と、カスタードを一階ください。	3.1g0 1.1t 2.6c 1.2e 1 5.3v1 1.1t 2.2jj 4.f1 1
 はいよ！中が熱いから、半分に割ってね！	3.w8 1 1.bo 1.b 2.wb 2.1c 1 2.by 1.3 3.1pb.5 1.z 1
-場所によって名前が違うの。今川焼き、大判焼き、回転焼き。中身は同じ！	2.77 4.3g7 2.63 1.b 2.uc 1.n 1 4.3nl 1 4.3nm 1 4.3nn 1 2.144 1.5 2.76 1
-ウス！サッカーですか、ランニングですか！	2.3no 1 4.a4 2.d 1.7 1 5.3np 2.d 1.7 1
+場所によって名前が違うの。今川焼き、大判焼き、回転焼き。中身は同じ！	2.77 4.3nw 2.63 1.b 2.uc 1.n 1 4.3v2 1 4.3v3 1 4.3v4 1 2.144 1.5 2.76 1
+ウス！サッカーですか、ランニングですか！	2.3v5 1 4.a4 2.d 1.7 1 5.3v6 2.d 1.7 1
 走り始めたいんです。	2.1n 4.lt.15 1.1v 2.d 1
-じゃあ靴が命っす！まず五分、歩くとこからっすね！	3.3t 1.bu 1.b 1.1k6 2.f9 1 2.mt 2.14p 1 2.1f 2.3it 2.1c 2.f9 1.z 1
-どうぞどうぞ！ダンベル持ち上げてもいいっすよ！	3.6w 3.6w 1 4.3nq 5.2q0.5 1.r 4.v 1.9 1
-この靴、クッションがふわっふわなんすよ。	2.1 1.bu 1 5.3nr 1.b 5.3ns 2.mi 1.2k 1.9 1
+じゃあ靴が命っす！まず五分、歩くとこからっすね！	3.3t 1.bu 1.b 1.1k6 2.f9 1 2.mt 2.14p 1 2.1f 2.3qd 2.1c 2.f9 1.z 1
+どうぞどうぞ！ダンベル持ち上げてもいいっすよ！	3.6w 3.6w 1 4.3v7 5.2q0.5 1.r 4.v 1.9 1
+この靴、クッションがふわっふわなんすよ。	2.1 1.bu 1 5.3v8 1.b 5.3v9 2.mi 1.2k 1.9 1
 はーい、次の方。ぬいぐるみも一緒に診ましょうか。	3.72 1 1.1q 1.n 1.93 1 5.rj 1.r 2.65 1.3 5.193.h 1.7 1
 優しいですね。	5.40.0 1.z 1
-くまさんは、昨日も注射をがんばったんですよ。	2.2o5 2.6z 1.5 1 2.k1 1.r 2.365 1.1t 5.fl.2 1.1v 2.d 1.9 1
-注射は痛いですか。	2.365 1.5 4.kz.0 1.7 1
+くまさんは、昨日も注射をがんばったんですよ。	2.2o5 2.6z 1.5 1 2.k1 1.r 2.3a6 1.1t 5.fl.2 1.1v 2.d 1.9 1
+注射は痛いですか。	2.3a6 1.5 4.kz.0 1.7 1
 大人の方がよく泣きますね、実は。	2.14t 1.n 1.93 1.b 2.hg 4.ht.0 1.z 1 2.wt 1
 予防接種の予約は、お電話かアプリでお願いします。	2.2mm 2.2mn 1.n 2.rd 1.5 1 1.w 2.4v 1.7 3.1bc 1.l 6.6p 1
-白米？玄米？その場で精米するから、香りが違うよ。	2.3nt 1 2.3nu 1 2.i 1.1t1 1.l 2.3nv 2.2k 2.1c 1 2.o6 1.b 2.uc 1.9 1
+白米？玄米？その場で精米するから、香りが違うよ。	2.3va 1 2.3vb 1 2.i 1.1t1 1.l 2.3vc 2.2k 2.1c 1 2.o6 1.b 2.uc 1.9 1
 五キロ、お願いします。	1.d3 2.87 1 6.6p 1
 五キロ、走りました。	1.d3 2.87 1 5.1n.1 1
 五時、お願いします。	1.d3 1.b7 1 6.6p 1
 重いから、角を持つんだよ。腰でね。	2.gc 2.1c 1 1.ld 1.1t 2.b0 1.1v 1.1b 1.9 1 1.h8 1.1b 1.z 1
 米は冷蔵庫に入れるといい。虫も来ないし、味も落ちない。	1.1d6 1.5 3.1yx 1.3 3.e0 1.2e 2.v 1 1.152 1.r 3.9k.i 1.1re 1 1.ni 1.r 4.zb.i 1
-いらっしゃいませ。トングとトレーをどうぞ。	8.vy 1 3.3nw 1.2e 3.3nx 1.1t 3.6w 1
+いらっしゃいませ。トングとトレーをどうぞ。	8.vy 1 3.3vd 1.2e 3.3ve 1.1t 3.6w 1
 一番人気はどれですか。	2.5c 2.yz 1.5 2.qc 2.d 1.7 1
-塩パンです。底がカリッとして、バターがじゅわっと。	1.gm 2.fm 2.d 1 1.3ny 1.b 3.33l 1.2e 2.2k.5 1 3.2j6 1.b 5.3nz 1
-トングの使い方が難しいです。	3.3nw 1.n 3.2od 1.b 5.im.0 1
+塩パンです。底がカリッとして、バターがじゅわっと。	1.gm 2.fm 2.d 1 1.3vf 1.b 3.33l 1.2e 2.2k.5 1 3.2j6 1.b 5.3vg 1
+トングの使い方が難しいです。	3.3vd 1.n 3.2od 1.b 5.im.0 1
 落としても大丈夫ですよ。…あ、本当に落ちましたね。	4.50.5 1.r 3.71 2.d 1.9 1 1 1.2w 1 3.35 5.zb.1 1.z 1
 パンの耳、一袋三十円です。揚げてお砂糖をかけるとおやつに。	2.fm 1.n 1.n3 1 2.315 1.4a 1.4b 1.19h 2.d 1 3.1fd.5 1.w 2.so 1.1t 3.1qe 1.2e 1.w 2.ke 1.3 1
-こら、廊下を走るな！…あれ、君は生徒じゃないな。見学かい？	2.3o0 1 2.301 1.1t 2.1n 1.1m 1 1 2.8j 1 1.7t 1.5 2.ah 2.9j 2.au 1.1m 1 2.35e 2.6e 1
+こら、廊下を走るな！…あれ、君は生徒じゃないな。見学かい？	2.3vh 1 2.301 1.1t 2.1n 1.1m 1 1 2.8j 1 1.7t 1.5 2.ah 2.9j 2.au 1.1m 1 2.35e 2.6e 1
 はい、見学させていただけますか。	2.3e 1 2.35e 3.2k.2l 6.1dm.0 1.7 1
-はい、見物されていただけますか。	2.3e 1 2.3o1 3.2k.19 6.1dm.0 1.7 1
-はい、退学させていただけますか。	2.3e 1 2.3o2 3.2k.2l 6.1dm.0 1.7 1
-いいとも。来客用のスリッパはそこだ。	2.v 1.2e 1.r 1 2.3o3 1.1eo 1.n 4.3al 1.5 2.ro 1.1b 1
-放課後になると、音楽室からも体育館からも音がしてね。あれが好きなんだ。	3.3bg 1.3 2.1h 1.2e 1 2.y8 1.1ty 2.1c 1.r 3.342 2.1c 1.r 1.qw 1.b 2.2k.5 1.z 1 2.8j 1.b 2.c 1.1b 1.1v 1.1b 1
-ナイスー！…あ、見学の人？ボール、取ってもらえる？	4.3o4 1 1 1.2w 1 2.35e 1.n 1.11 1 3.2oq 1 7.e2.35 1
+はい、見物されていただけますか。	2.3e 1 2.3vi 3.2k.19 6.1dm.0 1.7 1
+はい、退学させていただけますか。	2.3e 1 2.3vj 3.2k.2l 6.1dm.0 1.7 1
+いいとも。来客用のスリッパはそこだ。	2.v 1.2e 1.r 1 2.3vk 1.1eo 1.n 4.3j9 1.5 2.ro 1.1b 1
+放課後になると、音楽室からも体育館からも音がしてね。あれが好きなんだ。	3.3k2 1.3 2.1h 1.2e 1 2.y8 1.1ty 2.1c 1.r 3.342 2.1c 1.r 1.qw 1.b 2.2k.5 1.z 1 2.8j 1.b 2.c 1.1b 1.1v 1.1b 1
+ナイスー！…あ、見学の人？ボール、取ってもらえる？	4.3vl 1 1 1.2w 1 2.35e 1.n 1.11 1 3.2oq 1 7.e2.35 1
 はい、どうぞ！	2.3e 1 3.6w 1
-サンキュ！バレー、一緒にやる？	4.3o5 1 3.3o6 1 2.65 1.3 2.9n 1
+サンキュ！バレー、一緒にやる？	4.3vm 1 3.3vn 1 2.65 1.3 2.9n 1
 投げますよ、はい！	4.1nr.0 1.9 1 2.3e 1
-おお、いい肩！絶対、何かやってたでしょ！	2.hb 1 2.v 1.1fe 1 2.sb 1 1.aa 1.7 7.9n.4n 1
-来週、県大会なんだ。負けたら引退。だから、一本一本が大事。	2.28 1 1.3o7 2.mx 1.1b 1.1v 1.1b 1 4.2t.2 2.3o8 1 3.il 1 2.13s 2.13s 1.b 2.cn 1
-悔いのないように、がんばってください。	2.3o9 1.n 2.au 2.h0 1.3 1 9.fl.d 1
-杭のないように、がんばってください。	1.3oa 1.n 2.au 2.h0 1.3 1 9.fl.d 1
+おお、いい肩！絶対、何かやってたでしょ！	2.hb 1 2.v 1.1fe 1 2.sb 1 1.aa 1.7 7.9n.4r 1
+来週、県大会なんだ。負けたら引退。だから、一本一本が大事。	2.28 1 1.3vo 2.mx 1.1b 1.1v 1.1b 1 4.2t.2 2.3vp 1 3.il 1 2.13s 2.13s 1.b 2.cn 1
+悔いのないように、がんばってください。	2.3vq 1.n 2.au 2.h0 1.3 1 9.fl.d 1
+杭のないように、がんばってください。	1.3vr 1.n 2.au 2.h0 1.3 1 9.fl.d 1
 食いのないように、がんばってください。	2.es 1.n 2.au 2.h0 1.3 1 9.fl.d 1
 はいっ！ありがとうございます！	3.i8 1 10.f 1
-こんにちは！体験の方ですね？今日はどこを鍛えましょう！	5.th 1 2.3ob 1.n 1.93 2.d 1.z 1 2.1d 1.5 2.k 1.1t 6.3be.h 1
-運動不足なので、体力をつけたいです。	2.j3 2.3oc 1.1b 2.3g 1 2.3od 1.1t 6.v4.f 1
-運動不足なので、体力をつけたくないです。	2.j3 2.3oc 1.1b 2.3g 1 2.3od 1.1t 8.v4.4g 1
-運動会なので、体重をつけたいです。	3.3oe 1.1b 2.3g 1 2.3of 1.1t 6.v4.f 1
+こんにちは！体験の方ですね？今日はどこを鍛えましょう！	5.th 1 2.3vs 1.n 1.93 2.d 1.z 1 2.1d 1.5 2.k 1.1t 6.3k0.h 1
+運動不足なので、体力をつけたいです。	2.j3 2.3vt 1.1b 2.3g 1 2.3vu 1.1t 6.v4.f 1
+運動不足なので、体力をつけたくないです。	2.j3 2.3vt 1.1b 2.3g 1 2.3vu 1.1t 8.v4.42 1
+運動会なので、体重をつけたいです。	3.3vv 1.1b 2.3g 1 2.3vw 1.1t 6.v4.f 1
 最高です！まずは軽いものから、ゆっくり十回！	2.wd 2.d 1 2.mt 1.5 2.cy 2.bp 2.1c 1 4.ff 1.4b 1.a2 1
-使った器具は、タオルで拭くのがマナーです。	3.r9.2 2.27d 1.5 1 3.1du 1.l 2.1dv 1.n 1.b 3.3og 2.d 1
-筋肉痛？それは成長の音です！	3.3oh 1 2.aw 1.5 2.1op 1.n 1.qw 2.d 1
-お、消防車を見に来たのか。触ってもいいぞ、サイレン以外はな。	1.w 1 3.3oi 1.1t 1.s 1.3 2.9k.2 1.n 1.7 1 3.21y.5 1.r 2.v 1.9p 1 4.3oj 2.3ok 1.5 1.1m 1
+使った器具は、タオルで拭くのがマナーです。	3.r9.2 2.27d 1.5 1 3.1du 1.l 2.1dv 1.n 1.b 3.3vx 2.d 1
+筋肉痛？それは成長の音です！	3.3vy 1 2.aw 1.5 2.1op 1.n 1.qw 2.d 1
+お、消防車を見に来たのか。触ってもいいぞ、サイレン以外はな。	1.w 1 3.3vz 1.1t 1.s 1.3 2.9k.2 1.n 1.7 1 3.21y.5 1.r 2.v 1.9p 1 4.3w0 2.3w1 1.5 1.1m 1
 かっこいいですね！	1.7 2.7m 4.v.0 1.z 1
 出ない日が、一番いい日なんだけどな。	3.dx.i 1.fp 1.b 1 2.5c 2.v 1.fp 1.1b 1.1v 1.1b 2.bb 1.1m 1
 毎日、訓練しますか。	2.25 1 2.2j9 3.2k.0 1.7 1
-ああ。ホースより、階段の方がきついんだ。	2.pn 1 3.3ol 2.9g 1 2.22k 1.n 1.93 1.b 3.2o8 1.1v 1.1b 1
-一一九に電話したら、まず「火事ですか、救急ですか」と聞かれる。	3.3om 1.3 2.4v 3.2k.2 1 2.mt 1 2.r3 2.d 1.7 1 2.1rm 2.d 1.7 1 1.2e 4.57.1n 1
+ああ。ホースより、階段の方がきついんだ。	2.pn 1 3.3w2 2.9g 1 2.22k 1.n 1.93 1.b 3.2o8 1.1v 1.1b 1
+一一九に電話したら、まず「火事ですか、救急ですか」と聞かれる。	3.3w3 1.3 2.4v 3.2k.2 1 2.mt 1 2.r3 2.d 1.7 1 2.1rm 2.d 1.7 1 1.2e 4.57.1n 1
 休日です。人が倒れています。	2.344 2.d 1 1.11 1.b 6.1rn.g 1
-救急です。人が別れています。	2.1rm 2.d 1 1.11 1.b 6.38t.g 1
+救急です。人が別れています。	2.1rm 2.d 1 1.11 1.b 6.3hl.g 1
 そう。落ち着いて、場所を言うんだ。	2.3s 1 5.zy.5 1 2.77 1.1t 2.3o 1.1v 1.1b 1
 免許の更新は二階、落とし物はこちらです。	2.2go 1.n 2.2ya 1.5 2.6c 1 4.nm 1.5 3.ez 2.d 1
 財布が届いていませんか。	2.hs 1.b 7.nt.n 1.7 1
-特徴を教えてください。色、形、中身など。	2.3on 1.1t 7.7n.d 1 1.90 1 1.1n3 1 2.144 2.tt 1
+特徴を教えてください。色、形、中身など。	2.3w4 1.1t 7.7n.d 1 1.90 1 1.1n3 1 2.144 2.tt 1
 見学だけです。	2.35e 2.3c 2.d 1
-でしたら、あちらの交通安全コーナーへどうぞ。	2.d 2.a0 1 3.10x 1.n 2.3i3 2.1xp 4.3oo 1.78 3.6w 1
-「オレオレ、事故を起こした」という電話は、詐欺です。すぐ切ってください。	1 4.3op 1 2.10a 1.1t 4.1ny.2 1 3.jh 2.4v 1.5 1 2.10k 2.d 1 2.am 7.e3.d 1
-館内での撮影は、フラッシュなしでお願いいたします。	2.30h 1.l 1.n 2.3ck 1.5 1 5.3oq 3.au.2 3.a6 5.1lc.0 1
+でしたら、あちらの交通安全コーナーへどうぞ。	2.d 2.a0 1 3.10x 1.n 2.3po 2.1xp 4.3w5 1.78 3.6w 1
+「オレオレ、事故を起こした」という電話は、詐欺です。すぐ切ってください。	1 4.3w6 1 2.10a 1.1t 4.1ny.2 1 3.jh 2.4v 1.5 1 2.10k 2.d 1 2.am 7.e3.d 1
+館内での撮影は、フラッシュなしでお願いいたします。	2.30h 1.l 1.n 2.3kg 1.5 1 5.3w7 3.au.2 3.a6 5.1lc.0 1
 この絵は何を描いていますか。	2.1 1.io 1.5 1.aa 1.1t 6.ip.g 1.7 1
-作者は「雨上がりの音」と書いています。…耳で見る絵ですね。	2.3or 1.5 1 4.2ii 1.n 1.qw 1 1.2e 6.9r.g 1 1 1.n3 1.l 2.s 1.io 2.d 1.z 1
+作者は「雨上がりの音」と書いています。…耳で見る絵ですね。	2.3w8 1.5 1 4.2ii 1.n 1.qw 1 1.2e 6.9r.g 1 1 1.n3 1.l 2.s 1.io 2.d 1.z 1
 静かで落ち着きますね。	2.c0 1.1b 6.zy.0 1.z 1
 ありがとうございます。絵も、話しかけられるのを待っているんですよ。	10.f 1 1.io 1.r 1 7.22z.1n 1.n 1.1t 5.1u.6 1.1v 2.d 1.9 1
 分からなくても、いいんですよ。好きな一枚を見つけてください。	6.dh.s 1.r 1 2.v 1.1v 2.d 1.9 1 2.c 1.1b 2.h2 1.1t 8.4u.d 1
-この青が、なんだか落ち着きます。	2.1 1.ih 1.b 1 4.3os 6.zy.0 1
-この青が、なんだか落ちます。	2.1 1.ih 1.b 1 4.3os 4.zb.0 1
-この青が、なんだか片付きます。	2.1 1.ih 1.b 1 4.3os 5.3cv.0 1
+この青が、なんだか落ち着きます。	2.1 1.ih 1.b 1 4.3w9 6.zy.0 1
+この青が、なんだか落ちます。	2.1 1.ih 1.b 1 4.3w9 4.zb.0 1
+この青が、なんだか片付きます。	2.1 1.ih 1.b 1 4.3w9 5.3kr.0 1
 素敵な見方ですね。	2.h1 1.1b 2.356 2.d 1.z 1
-ペンギンの散歩は二時からです！足が短いので、ゆっくり歩きまーす！	4.3fh 1.n 2.1i 1.5 1.86 1.b7 2.1c 2.d 1 1.dw 1.b 2.u0 2.3g 1 4.ff 5.1f 1
+ペンギンの散歩は二時からです！足が短いので、ゆっくり歩きまーす！	4.3n8 1.n 2.1i 1.5 1.86 1.b7 2.1c 2.d 1 1.dw 1.b 2.u0 2.3g 1 4.ff 5.1f 1
 触ってもいいですか。	3.21y.5 1.r 4.v.0 1.7 1
-見るだけでお願いします。意外と、くちばしが強いんです。	2.s 2.3c 1.1b 6.6p 1 3.38l 1 4.3ot 1.b 2.1c9 1.1v 2.d 1
-あります！先頭が「社長」、最後が「遅刻」です！	4.6.0 1 2.3ou 1.b 1 2.9i 1 1 2.11i 1.b 1 2.aj 1 2.d 1
-クラゲには、脳も心臓もないんです。それで五億年、生きてきました。	3.3ov 1.3 1.5 1 1.3dk 1.r 2.3dj 1.r 2.au 1.1v 2.d 1 3.10r 1.d3 1.333 1.j7 1 7.b6.10 1
-なんだか、励まされますよね。	4.3os 1 6.3ow.r 1.9 1.z 1
-ハロー、こんにちは、シンチャオ！合ってる？	3.3ox 1 5.th 1 5.3oy 1 4.lz.6 1
+見るだけでお願いします。意外と、くちばしが強いんです。	2.s 2.3c 1.1b 6.6p 1 3.3he 1 4.3wa 1.b 2.1c9 1.1v 2.d 1
+あります！先頭が「社長」、最後が「遅刻」です！	4.6.0 1 2.3ds 1.b 1 2.9i 1 1 2.11i 1.b 1 2.aj 1 2.d 1
+クラゲには、脳も心臓もないんです。それで五億年、生きてきました。	3.3wb 1.3 1.5 1 1.3le 1.r 2.3ld 1.r 2.au 1.1v 2.d 1 3.10r 1.d3 1.333 1.j7 1 7.b6.10 1
+なんだか、励まされますよね。	4.3w9 1 6.3wc.r 1.9 1.z 1
+ハロー、こんにちは、シンチャオ！合ってる？	3.3wd 1 5.th 1 5.3we 1 4.lz.6 1
 上手です！	2.of 2.d 1
-よっしゃ！世界中のあいさつ、五十個覚えるのが目標。	4.2z5 1 3.16k 1.n 4.3oz 1 3.3p0 3.qh 1.n 1.b 2.1a 1
-「シンチャオ」は最後を下げます。	1 5.3oy 1 1.5 2.11i 1.1t 4.1bb.0 1
-シンチャオ…こう？ありがとう、先生！	5.3oy 1 2.1sl 1 5.21 1 2.7o 1
+よっしゃ！世界中のあいさつ、五十個覚えるのが目標。	4.2z5 1 3.16k 1.n 4.3wf 1 3.3wg 3.qh 1.n 1.b 2.1a 1
+「シンチャオ」は最後を下げます。	1 5.3we 1 1.5 2.11i 1.1t 4.1bb.0 1
+シンチャオ…こう？ありがとう、先生！	5.3we 1 2.1sl 1 5.21 1 2.7o 1
 坂がきつくてごめんね。でも、朝の海を見たら、みんな許してくれる。	1.ct 1.b 4.2o8.5 3.1qu 1.z 1 2.3v 1 1.mz 1.n 1.bq 1.1t 3.s.2 1 3.vh 6.sj.x 1
 息、切れてるね。水、先に出すよ。	1.1nh 1 4.j1.6 1.z 1 1.4g 1 1.6k 1.3 2.i5 1.9 1
 坂がすごいですね…	1.ct 1.b 5.ci.0 1.z 1
 三日通えば慣れる。一週間で、エレベーターが嫌いになる。	2.ev 3.100.4 3.u9 1 3.140 1.1b 1 6.1rh 1.b 2.s9 1.3 2.1h 1
 景色がきれいですね。	2.bn 1.b 3.5q 2.d 1.z 1
-でしょ。坂の上の店は、景色も料金に入ってるんだ。…冗談だよ。	3.d 1 1.ct 1.n 1.ma 1.n 1.5e 1.5 1 2.bn 1.r 2.183 1.3 4.3y.6 1.1v 1.1b 1 1 2.3jq 1.1b 1.9 1
-猫が窓際に座ったら、雨。天気予報より当たるんだ。	1.d0 1.b 2.3nh 1.3 4.tw.2 1 1.fo 1 2.3k 2.3l 2.9g 3.zu 1.1v 1.1b 1
+でしょ。坂の上の店は、景色も料金に入ってるんだ。…冗談だよ。	3.d 1 1.ct 1.n 1.ma 1.n 1.5e 1.5 1 2.bn 1.r 2.183 1.3 4.3y.6 1.1v 1.1b 1 1 2.3ra 1.1b 1.9 1
+猫が窓際に座ったら、雨。天気予報より当たるんだ。	1.d0 1.b 2.3uy 1.3 4.tw.2 1 1.fo 1 2.3k 2.3l 2.9g 3.zu 1.1v 1.1b 1
 よくお参りくださいました。どうぞ、お線香を。	2.hg 3.12l 7.f1.1 1 3.6w 1 1.w 2.2td 1.1t 1
 お寺では手をたたきません。神社とは違うのです。	2.1bz 1.l 1.5 1.de 1.1t 6.2os.11 1 2.yt 1.2e 1.5 2.uc 1.n 2.d 1
-足がしびれましたか。…私も、実はしびれております。	1.dw 1.b 6.3p1.1 1.7 1 1 1.q 1.r 1 2.wt 8.3p1.u 1
-和尚さんもですか！	2.3p2 2.6z 1.r 2.d 1.7 1
-四十年座っても、しびれるものはしびれる。それが答えです。	3.13v 3.tw.5 1.r 1 4.3p1 2.bp 1.5 4.3p1 1 2.aw 1.b 4.3a.0 1
+足がしびれましたか。…私も、実はしびれております。	1.dw 1.b 6.3wh.1 1.7 1 1 1.q 1.r 1 2.wt 8.3wh.u 1
+和尚さんもですか！	2.3wi 2.6z 1.r 2.d 1.7 1
+四十年座っても、しびれるものはしびれる。それが答えです。	3.13v 3.tw.5 1.r 1 4.3wh 2.bp 1.5 4.3wh 1 2.aw 1.b 4.3a.0 1
 もう立てません…	2.4n 5.1yn.11 1
 急がず、足の指から動かしてごらんなさい。それも修行です。	3.3f.i 1 1.dw 1.n 1.29c 2.1c 4.25s.5 3.1mx 3.1p2 1 2.aw 1.r 2.cu 2.d 1
-あら、上の階に越してきた人？これ、作りすぎちゃったの。持ってって。	2.h 1 1.ma 1.n 1.25v 1.3 5.3p3.w 1.11 1 2.gk 1 8.f6.1l 1.n 1 3.b0.5 2.3n 1
-すみません、いただきます。容器は洗ってお返しします。	5.0 1 6.34 1 2.3p4 1.5 3.1jv.5 3.35q 3.2k.0 1
-すみません、いただきます。容器は割ってお返しします。	5.0 1 6.34 1 2.3p4 1.5 3.1pb.5 3.35q 3.2k.0 1
-すみません、いただきます。陽気は洗ってお返しします。	5.0 1 6.34 1 2.3p5 1.5 3.1jv.5 3.35q 3.2k.0 1
-まあ、しっかりしてるわ。肉じゃがよ、温めてね。	2.vt 1 4.1nm 3.2k.6 1.4f 1 4.3g2 1.9 1 3.hz.5 1.z 1
-今度の日曜、棟の草むしりなの。出られる人だけでいいから。	2.7x 1.n 2.ib 1 1.3p6 1.n 4.30r 1.1b 1.n 1 4.dx.1n 1.11 2.3c 1.1b 2.v 2.1c 1
+あら、上の階に越してきた人？これ、作りすぎちゃったの。持ってって。	2.h 1 1.ma 1.n 1.25v 1.3 5.3wj.w 1.11 1 2.gk 1 8.f6.1l 1.n 1 3.b0.5 2.3n 1
+すみません、いただきます。容器は洗ってお返しします。	5.0 1 6.34 1 2.3wk 1.5 3.1jv.5 3.39r 3.2k.0 1
+すみません、いただきます。容器は割ってお返しします。	5.0 1 6.34 1 2.3wk 1.5 3.1pb.5 3.39r 3.2k.0 1
+すみません、いただきます。陽気は洗ってお返しします。	5.0 1 6.34 1 2.3wl 1.5 3.1jv.5 3.39r 3.2k.0 1
+まあ、しっかりしてるわ。肉じゃがよ、温めてね。	2.vt 1 4.1nm 3.2k.6 1.4f 1 4.3nr 1.9 1 3.hz.5 1.z 1
+今度の日曜、棟の草むしりなの。出られる人だけでいいから。	2.7x 1.n 2.ib 1 1.3wm 1.n 4.30r 1.1b 1.n 1 4.dx.1n 1.11 2.3c 1.1b 2.v 2.1c 1
 参加します。	2.1t5 3.2k.0 1
-助かるわ！軍手はあるから、帽子だけ持ってきて。	3.e 1.4f 1 2.3ft 1.5 2.6 2.1c 1 2.4i 2.3c 5.b0.5 1
+助かるわ！軍手はあるから、帽子だけ持ってきて。	3.e 1.4f 1 2.3dc 1.5 2.6 2.1c 1 2.4i 2.3c 5.b0.5 1
 その日は仕事です。	2.i 1.fp 1.5 2.bw 2.d 1
 いいのいいの、お仕事がんばって。	2.v 1.n 2.v 1.n 1 1.w 2.bw 5.fl.5 1
-この駅では、十四時台の電車は六本です。	2.1 1.8 1.l 1.5 1 4.3p7 1.n 2.1k 1.5 2.2k9 2.d 1
-中央駅へ行くのは何番線ですか。	2.3p8 1.8 1.78 2.59 1.n 1.5 3.3p9 2.d 1.7 1
-中央駅へ行くのは何番目ですか。	2.3p8 1.8 1.78 2.59 1.n 1.5 3.3pa 2.d 1.7 1
-中央駅へ行くのは何歳ですか。	2.3p8 1.8 1.78 2.59 1.n 1.5 2.1ef 2.d 1.7 1
+この駅では、十四時台の電車は六本です。	2.1 1.8 1.l 1.5 1 4.3wn 1.n 2.1k 1.5 2.2k9 2.d 1
+中央駅へ行くのは何番線ですか。	2.3wo 1.8 1.78 2.59 1.n 1.5 3.3wp 2.d 1.7 1
+中央駅へ行くのは何番目ですか。	2.3wo 1.8 1.78 2.59 1.n 1.5 3.3wq 2.d 1.7 1
+中央駅へ行くのは何歳ですか。	2.3wo 1.8 1.78 2.59 1.n 1.5 2.1ef 2.d 1.7 1
 二番線です。黄色い線の内側でお待ちください。	1.86 2.2jy 2.d 1 3.pv 1.10u 1.n 2.10v 1.l 7.zi 1
 ICカードの残高が足りないと、改札で止まります。チャージ機はあちらです。	2 3.p7 1.n 2.2yw 1.b 4.pc.i 1.2e 1 2.112 1.l 5.mj.0 1 4.116 1.24p 1.5 3.10x 2.d 1
-ここまで登ってきたか。百二十段あるんだ、この階段は。	2.cg 2.6d 5.1ds.w 1.7 1 1.a1 1.86 1.4b 1.3e5 2.6 1.1v 1.1b 1 2.1 2.22k 1.5 1
+ここまで登ってきたか。百二十段あるんだ、この階段は。	2.cg 2.6d 5.1ds.w 1.7 1 1.a1 1.86 1.4b 1.3lz 2.6 1.1v 1.1b 1 2.1 2.22k 1.5 1
 海がよく見えますね。	1.bq 1.b 2.hg 4.91.0 1.z 1
-晴れた日は、向こうの島まで見える。船は今でもこの光を頼りにしてるよ。	3.13k.2 1.fp 1.5 1 3.1gn 1.n 1.3pb 2.6d 3.91 1 1.162 1.5 1.7q 2.3v 2.1 1.25k 1.1t 2.2lx 1.3 3.2k.6 1.9 1
+晴れた日は、向こうの島まで見える。船は今でもこの光を頼りにしてるよ。	3.13k.2 1.fp 1.5 1 3.1gn 1.n 1.3wr 2.6d 3.91 1 1.162 1.5 1.7q 2.3v 2.1 1.25k 1.1t 2.2lx 1.3 3.2k.6 1.9 1
 エレベーターはないんですか。	6.1rh 1.5 2.au 1.1v 2.d 1.7 1
-ないよ。わしが百二十段、毎日二回。それで元気なんだ。	2.au 1.9 1 2.9f 1.b 1.a1 1.86 1.4b 1.3e5 1 2.25 2.9w 1 3.10r 2.18 1.1b 1.1v 1.1b 1
-十五秒に一回、光る。その間隔で、どこの灯台か分かるんだ。	1.4b 1.d3 1.bd 1.3 2.1gm 1 2.8d 1 2.i 2.3pc 1.l 1 2.k 1.n 2.3pd 1.7 3.dh 1.1v 1.1b 1
-ボート、三十分六百円だよ。救命胴衣は必ず着てな。	3.iq 1 3.7p 2.22t 1.19h 1.1b 1.9 1 4.3pe 1.5 2.ya 2.kg.5 1.1m 1
+ないよ。わしが百二十段、毎日二回。それで元気なんだ。	2.au 1.9 1 2.9f 1.b 1.a1 1.86 1.4b 1.3lz 1 2.25 2.9w 1 3.10r 2.18 1.1b 1.1v 1.1b 1
+十五秒に一回、光る。その間隔で、どこの灯台か分かるんだ。	1.4b 1.d3 1.bd 1.3 2.1gm 1 2.8d 1 2.i 2.3ws 1.l 1 2.k 1.n 2.3wt 1.7 3.dh 1.1v 1.1b 1
+ボート、三十分六百円だよ。救命胴衣は必ず着てな。	3.iq 1 3.7p 2.22t 1.19h 1.1b 1.9 1 4.3wu 1.5 2.ya 2.kg.5 1.1m 1
 白鳥のボートは人気ですか。	2.is 1.n 3.iq 1.5 2.yz 2.d 1.7 1
-カップル専用みたいになってる。一人で乗る人もいるがね。	4.3pf 2.2cz 3.51 1.3 4.1h.6 1 2.js 1.l 2.oq 1.11 1.r 2.y 1.b 1.z 1
+カップル専用みたいになってる。一人で乗る人もいるがね。	4.3wv 2.2cz 3.51 1.3 4.1h.6 1 2.js 1.l 2.oq 1.11 1.r 2.y 1.b 1.z 1
 一人でも乗れますか。	2.js 2.3v 4.2wz.0 1.7 1
-もちろん。一人の時は、真ん中に座るんだ。じゃないと、ぐるぐる回る。	4.31 1 2.js 1.n 1.b7 1.5 1 3.3b9 1.3 2.tw 1.1v 1.1b 1 2.9j 2.au 1.2e 1 4.2pm 2.r5 1
-鏡みたいな日は、空の上をこいでる気分になる。だから鏡池。	1.16m 3.51 1.1b 1.fp 1.5 1 1.ij 1.n 1.ma 1.1t 2.1sl 2.249 2.1ap 1.3 2.1h 1 3.il 2.3pg 1
-パス、パス！…あ、見てた？俺、右サイドの十一番。	2.3ph 1 2.3ph 1 1 1.2w 1 3.s.a 1 1.1gf 1 1.92 3.3pi 1.n 1.4b 2.5c 1
+もちろん。一人の時は、真ん中に座るんだ。じゃないと、ぐるぐる回る。	4.31 1 2.js 1.n 1.b7 1.5 1 3.3ci 1.3 2.tw 1.1v 1.1b 1 2.9j 2.au 1.2e 1 4.2pm 2.r5 1
+鏡みたいな日は、空の上をこいでる気分になる。だから鏡池。	1.16m 3.51 1.1b 1.fp 1.5 1 1.ij 1.n 1.ma 1.1t 2.1sl 2.249 2.1ap 1.3 2.1h 1 3.il 2.3ww 1
+パス、パス！…あ、見てた？俺、右サイドの十一番。	2.3wx 1 2.3wx 1 1 1.2w 1 3.s.a 1 1.1gf 1 1.92 3.3wy 1.n 1.4b 2.5c 1
 足が速いですね！	1.dw 1.b 4.13a.0 1.z 1
-でも、シュートが入らないんすよね。空には入るのに。	2.3v 1 4.3pj 1.b 4.3y.i 1.1v 1.2k 1.9 1.z 1 1.ij 1.3 1.5 2.3y 2.3p 1
+でも、シュートが入らないんすよね。空には入るのに。	2.3v 1 4.3wz 1.b 4.3y.i 1.1v 1.2k 1.9 1.z 1 1.ij 1.3 1.5 2.3y 2.3p 1
 いつから始めましたか。	2.y 2.1c 5.lt.1 1.7 1
-小一っす。兄貴のおさがりの靴、でかくて転びまくりました。	1.3pk 1.b9 2.f9 1 2.3pl 1.n 4.3pm 1.n 1.bu 1 4.2aq.5 2.dl 6.1fl.1 1
-雨でも、うちらは練習する。泥だらけで帰って、母さんに怒られるまでがセット。	1.fo 1.l 1.r 1 3.3pn 1.5 2.dc 2.2k 1 1.1f5 3.2lv 1.l 3.d4.5 1 3.3po 1.3 4.g8.1n 2.6d 1.b 3.3k3 1
-おう、バット振ってみるか？腰だ、腰で打つんだ。	2.1ga 1 3.3pp 5.11j.j 1.7 1 1.h8 1.1b 1 1.h8 1.l 2.2k2 1.1v 1.1b 1
+小一っす。兄貴のおさがりの靴、でかくて転びまくりました。	1.3x0 1.b9 2.f9 1 2.3x1 1.n 4.3x2 1.n 1.bu 1 4.2aq.5 2.dl 6.1fl.1 1
+雨でも、うちらは練習する。泥だらけで帰って、母さんに怒られるまでがセット。	1.fo 1.l 1.r 1 3.3x3 1.5 2.dc 2.2k 1 1.1f5 3.2lv 1.l 3.d4.5 1 3.3x4 1.3 4.g8.1n 2.6d 1.b 3.3rn 1
+おう、バット振ってみるか？腰だ、腰で打つんだ。	2.1ga 1 3.3x5 5.11j.j 1.7 1 1.h8 1.1b 1 1.h8 1.l 2.2k2 1.1v 1.1b 1
 難しいです…	5.im.0 1
-三回に一回打てりゃ、プロだよ。七回は失敗していいんだ。	2.9x 1.3 2.1gm 4.3pq 1 2.1dz 1.1b 1.9 1 1.1vy 1.a2 1.5 2.p6 2.2k.5 2.v 1.1v 1.1b 1
+三回に一回打てりゃ、プロだよ。七回は失敗していいんだ。	2.9x 1.3 2.1gm 4.3x6 1 2.1dz 1.1b 1.9 1 1.1vy 1.a2 1.5 2.p6 2.2k.5 2.v 1.1v 1.1b 1
 もう一回お願いします！	4.2v 6.6p 1
 いいねえ、その目だ。今度は、ボールを最後まで見ろ。	2.v 2.16 1 2.i 1.8o 1.1b 1 2.7x 1.5 1 3.2oq 1.1t 2.11i 2.6d 2.s 1
 野球はな、九回裏まで分からん。逆転があるから、最後まで見るんだ。	2.i1 1.5 1.1m 1 2.i3 1.1an 2.6d 4.dh.i 1 2.1ao 1.b 2.6 2.1c 1 2.11i 2.6d 2.s 1.1v 1.1b 1
-コートは一時間ごとの予約です。シューズは底が平らなものをお願いします。	3.kf 1.5 3.ue 2.2e1 1.n 2.rd 2.d 1 4.3pr 1.5 1.3ny 1.b 2.3ps 1.1b 2.bp 1.1t 6.6p 1
+コートは一時間ごとの予約です。シューズは底が平らなものをお願いします。	3.kf 1.5 3.ue 2.2e1 1.n 2.rd 2.d 1 4.3x7 1.5 1.3vf 1.b 2.3x8 1.1b 2.bp 1.1t 6.6p 1
 土曜の十時から一時間、空いていますか。	2.2lg 1.n 1.4b 1.b7 2.1c 3.ue 1 6.1is.g 1.7 1
-土曜の十時から一時間、痩せていますか。	2.2lg 1.n 1.4b 1.b7 2.1c 3.ue 1 6.3pt.g 1.7 1
+土曜の十時から一時間、痩せていますか。	2.2lg 1.n 1.4b 1.b7 2.1c 3.ue 1 6.3x9.g 1.7 1
 土曜の十時から一時間、泣いていますか。	2.2lg 1.n 1.4b 1.b7 2.1c 3.ue 1 6.ht.g 1.7 1
 空いていますよ。お名前をこちらに。	6.1is.g 1.9 1 3.1n5 1.1t 3.ez 1.3 1
-うちのおじいちゃん、八十歳で週三回打ってます。	2.5z 1.n 6.3pu 1 3.2ah 1.l 1.1ji 2.9x 5.2k2.u 1
-プールサイドは走らないでくださーい！	3.3pv 3.3pi 1.5 4.1n.i 1.l 5.f1 1
-泳ぎは苦手です。	2.3pw 1.5 2.vg 2.d 1
-浮けるようになれば、泳げます。まず、力を抜いて浮くだけ。	3.3px 2.h0 1.3 3.1h.4 1 4.lv.0 1 2.mt 1 1.6i 1.1t 3.1p1.5 2.3px 2.3c 1
+うちのおじいちゃん、八十歳で週三回打ってます。	2.5z 1.n 6.3xa 1 3.2ah 1.l 1.1ji 2.9x 5.2k2.u 1
+プールサイドは走らないでくださーい！	3.3xb 3.3wy 1.5 4.1n.i 1.l 5.f1 1
+泳ぎは苦手です。	2.3xc 1.5 2.vg 2.d 1
+浮けるようになれば、泳げます。まず、力を抜いて浮くだけ。	3.3xd 2.h0 1.3 3.1h.4 1 4.lv.0 1 2.mt 1 1.6i 1.1t 3.1p1.5 2.3xd 2.3c 1
 ごめんなさい、気をつけます。	6.z2 1 1.c2 1.1t 4.v4.0 1
-はい！準備体操も、お願いしまーす！	2.3e 1 2.a9 2.2jh 1.r 1 7.3jv 1
-準備運動をしてから入りましょう。足がつりますよ。	2.a9 2.j3 1.1t 2.2k.5 2.1c 6.3y.h 1 6.3py 1.9 1
-この塔、釘を一本も使ってないんだって。地震でも倒れないんだよ。	2.1 1.bh 1 1.3lo 1.1t 2.13s 1.r 5.r9.t 1.1v 3.co 1 2.19s 2.3v 4.1rn.i 1.1v 1.1b 1.9 1
-雪が積もると、一段ごとに白くなって、ケーキみたいなの。	1.ep 1.b 3.2mi 1.2e 1 2.3pz 2.2e1 1.3 2.61 3.1h.5 1 3.kr 3.51 1.1b 1.n 1
+はい！準備体操も、お願いしまーす！	2.3e 1 2.a9 2.2jh 1.r 1 7.3rf 1
+準備運動をしてから入りましょう。足がつりますよ。	2.a9 2.j3 1.1t 2.2k.5 2.1c 6.3y.h 1 6.3xe 1.9 1
+この塔、釘を一本も使ってないんだって。地震でも倒れないんだよ。	2.1 1.bh 1 1.3t8 1.1t 2.13s 1.r 5.r9.t 1.1v 3.co 1 2.19s 2.3v 4.1rn.i 1.1v 1.1b 1.9 1
+雪が積もると、一段ごとに白くなって、ケーキみたいなの。	1.ep 1.b 3.2mi 1.2e 1 2.3xf 2.2e1 1.3 2.61 3.1h.5 1 3.kr 3.51 1.1b 1.n 1
 冬にまた来ます。	1.un 1.3 2.75 3.9k.0 1
 滑るから、いい靴でね。	2.tm 2.1c 1 2.v 1.bu 1.1b 1.z 1
 写真を撮りに来ましたか。	2.5s 1.1t 2.5t 1.3 4.9k.1 1.7 1
-ううん、見に来ただけ。覚えておきたい物は、撮らないの。	3.w0 1 1.s 1.3 2.9k.2 2.3c 1 7.qh.4o 1.hl 1.5 1 4.5t.i 1.n 1
+ううん、見に来ただけ。覚えておきたい物は、撮らないの。	3.w0 1 1.s 1.3 2.9k.2 2.3c 1 7.qh.4s 1.hl 1.5 1 4.5t.i 1.n 1
 朝の六時につくんです。大晦日は百八回。	1.mz 1.n 1.4c 1.b7 1.3 2.nn 1.1v 2.d 1 3.1vd 1.5 1.a1 1.an 1.a2 1
 音が消えるまで待ってごらんなさい。心の中が静かになるから。	1.qw 1.b 3.pl 2.6d 3.1u.5 3.1mx 3.1p2 1 1.1da 1.n 1.bo 1.b 2.c0 1.3 2.1h 2.1c 1
-ここから見る夕日が、町で一番なの。毎日、描きに来てる。	2.cg 2.1c 2.s 2.3q0 1.b 1 1.5b 1.l 2.5c 1.1b 1.n 1 2.25 1 2.ip 1.3 3.9k.6 1
+ここから見る夕日が、町で一番なの。毎日、描きに来てる。	2.cg 2.1c 2.s 2.3xg 1.b 1 1.5b 1.l 2.5c 1.1b 1.n 1 2.25 1 2.ip 1.3 3.9k.6 1
 絵を見せてください。	1.io 1.1t 7.8i.d 1
 まだ途中。同じ空は一度もないから、終わらないの。	2.aq 2.2c2 1 2.76 1.ij 1.5 1.b9 1.4d 1.r 2.au 2.1c 1 5.1z.i 1.n 1
 何色が一番好きですか。	2.ig 1.b 2.5c 2.c 2.d 1.7 1
-夕日が消えて五分後の、青。名前がないから、好き。	2.3q0 1.b 3.pl.5 2.14p 1.cs 1.n 1 1.ih 1 2.63 1.b 2.au 2.1c 1 2.c 1
-あの赤い橋、見える？あそこを渡って通ってた子が、今は船長さん。	2.38 2.53 1.7i 1 3.91 1 3.kq 1.1t 3.3eu.5 4.100.a 1.cr 1.b 1 1.7q 1.5 2.3q1 2.6z 1
-どいたどいた！台車が通るよー！	3.3q2.2 3.3q2.2 1 2.3q3 1.b 4.6m 1
+夕日が消えて五分後の、青。名前がないから、好き。	2.3xg 1.b 3.pl.5 2.14p 1.cs 1.n 1 1.ih 1 2.63 1.b 2.au 2.1c 1 2.c 1
+あの赤い橋、見える？あそこを渡って通ってた子が、今は船長さん。	2.38 2.53 1.7i 1 3.91 1 3.kq 1.1t 3.3mm.5 4.100.a 1.cr 1.b 1 1.7q 1.5 2.3xh 2.6z 1
+どいたどいた！台車が通るよー！	3.3xi.2 3.3xi.2 1 2.3e6 1.b 4.6m 1
 すみません！おはようございます！	5.0 1 9.17 1
 すみません！おやすみなさい！	5.0 1 7.vz 1
 すみません！お大事に！	5.0 1 4.ye 1
-おう、元気がいいな！まぐろの競り、見てけ見てけ！	2.1ga 1 2.18 1.b 2.v 1.1m 1 3.3jb 1.n 2.3q4 1 2.s.5 1.eo 2.s.5 1.eo 1
-指の形で値段を言うんだ。素人には、じゃんけんに見えるらしい。	1.29c 1.n 1.1n3 1.l 2.l1 1.1t 2.3o 1.1v 1.1b 1 2.3q5 1.3 1.5 1 5.2j 1.3 6.91 1
-かき氷、いちご、メロン、ブルーハワイ！頭キーンってなるよ！	3.1oe 1 3.2jc 1 3.3a8 1 3.3q6 3.3q7 1 1.8k 3.2rz 2.3n 2.1h 1.9 1
+おう、元気がいいな！まぐろの競り、見てけ見てけ！	2.1ga 1 2.18 1.b 2.v 1.1m 1 3.3qv 1.n 2.3xj 1 2.s.5 1.eo 2.s.5 1.eo 1
+指の形で値段を言うんだ。素人には、じゃんけんに見えるらしい。	1.29c 1.n 1.1n3 1.l 2.l1 1.1t 2.3o 1.1v 1.1b 1 2.3xk 1.3 1.5 1 5.2j 1.3 6.91 1
+かき氷、いちご、メロン、ブルーハワイ！頭キーンってなるよ！	3.1oe 1 3.2jc 1 3.3iy 1 3.3xl 3.3xm 1 1.8k 3.2rz 2.3n 2.1h 1.9 1
 いちごを一つ、練乳をかけてください。	3.2jc 1.1t 2.zg 1 2.2wn 1.1t 7.1qe.d 1
 いちごを一つ、電話をかけてください。	3.2jc 1.1t 2.zg 1 2.4v 1.1t 7.1qe.d 1
 いちごを一つ、眼鏡をかけてください。	3.2jc 1.1t 2.zg 1 2.q7 1.1t 7.1qe.d 1
-はいよ、夏ひとつ！	3.w8 1 1.1fv 3.3q8 1
-くらげが出るのは、お盆の後。泳ぐなら、七月だね。	3.3di 1.b 2.dx 1.n 1.5 1 2.1r9 1.n 1.cs 1 4.ux.2 1 2.3q9 1.1b 1.z 1
+はいよ、夏ひとつ！	3.w8 1 1.1fv 3.3xn 1
+くらげが出るのは、お盆の後。泳ぐなら、七月だね。	3.3lc 1.b 2.dx 1.n 1.5 1 2.1r9 1.n 1.cs 1 4.ux.2 1 2.3xo 1.1b 1.z 1
 一周十二分です。一番上で、写真を撮る人が多いですね。	2.fk 1.4b 2.2k0 2.d 1 2.5c 1.ma 1.1b 1 2.5s 1.1t 2.5t 1.11 1.b 4.9h.0 1.z 1
 高い所は怖いです…	2.uo 1.nf 1.5 4.yr.0 1
 下を見ないで、遠くを見てください。海は、怖くないですから。	1.qt 1.1t 4.s.s 1 2.1e6 1.1t 6.s.d 1 1.bq 1.5 1 6.yr.y 2.1c 1
 もちろんです。一人の方には、景色が二倍ですよ。	4.31 2.d 1 2.js 1.n 1.93 1.3 1.5 1 2.bn 1.b 1.86 1.1di 2.d 1.9 1
 風が強い日は、止まります。昨日も二時間、休みました。	1.1r6 1.b 2.1c9 1.fp 1.5 1 5.mj.0 1 2.k1 1.r 1.86 2.14 1 5.gq.1 1
 こんにちは。番号札を取って、お待ちください。	5.th 1 3.18o 1.1t 3.e2.5 1 7.zi 1
-履歴書の書き方なら、水曜日に講座がありますよ。	2.1xg 1.mo 1.n 3.34b 2.1b 1 3.18g 1.3 2.3qa 1.b 4.6.0 1.9 1
+履歴書の書き方なら、水曜日に講座がありますよ。	2.1xg 1.mo 1.n 3.34b 2.1b 1 3.18g 1.3 2.3xp 1.b 4.6.0 1.9 1
 写真は、スーツでないといけませんか。	2.5s 1.5 1 3.1y1 1.1b 2.au 1.2e 5.ar.11 1.7 1
-そのほうが安心です。笑いすぎない笑顔でね。	2.i 2.176 1.b 2.yu 2.d 1 6.b2.4p 2.mu 1.1b 1.z 1
+そのほうが安心です。笑いすぎない笑顔でね。	2.i 2.176 1.b 2.yu 2.d 1 6.b2.4t 2.mu 1.1b 1.z 1
 手書きですか、パソコンですか。	3.14j 2.d 1.7 1 4.1be 2.d 1.7 1
 今はどちらでも大丈夫です。字が苦手ならパソコンで。	1.7q 1.5 3.97 2.3v 3.71 2.d 1 1.nk 1.b 2.vg 2.1b 4.1be 1.l 1
 焦らなくていいんですよ。仕事は、合うまで探していいんです。	5.1g1.s 2.v 1.1v 2.d 1.9 1 2.bw 1.5 1 2.lz 2.6d 3.4t.5 2.v 1.1v 2.d 1
 試験の前は、みんな顔が固いんですよ。	2.1pk 1.n 1.4s 1.5 1 3.vh 1.qg 1.b 2.1ua 1.1v 2.d 1.9 1
-写真は、何年も使いますからね。本当に、その髪型でいいですか。	2.5s 1.5 1 2.j6 1.r 4.r9.0 2.1c 1.z 1 3.35 1 2.i 2.3qb 1.1b 4.v.0 1.7 1
+写真は、何年も使いますからね。本当に、その髪型でいいですか。	2.5s 1.5 1 2.j6 1.r 4.r9.0 2.1c 1.z 1 3.35 1 2.i 2.3xq 1.1b 4.v.0 1.7 1
 …もう一度、直してきます。	1 4.qz 1 6.v9.u 1
 鏡は、あちらです。皆さんそう言います。	1.16m 1.5 1 3.10x 2.d 1 3.1ur 2.3s 4.3o.0 1
 はい、これが私です。	2.3e 1 2.gk 1.b 1.q 2.d 1
-堂々としていて、いいですね。	2.3qc 1.2e 4.2k.6 1 4.v.0 1.z 1
+堂々としていて、いいですね。	2.3xr 1.2e 4.2k.6 1 4.v.0 1.z 1
 いらっしゃいませ！…あ、店長。お疲れ様です！	8.vy 1 1 1.2w 1 2.16w 1 6.24s.0 1
 常連さんが、「パクチー多め」を覚えてくれって言ってました。	2.9t 2.6z 1.b 1 1 4.34r 2.1m1 1 1.1t 5.qh.x 2.3n 6.3o.10 1
 「未経験歓迎」「週二日から」「まかない付き」	1 1.2i7 2.2ez 2.ie 1 1 1.1ji 2.2v0 2.1c 1 1 4.og 2.238 1
-赤い逆三角は「止まれ」。必ず一度、完全に止まること。	2.53 1.m8 2.3qd 1.5 1 3.mj 1 1 2.ya 1.b9 1.4d 1 2.2xt 1.3 3.mj 2.9a 1
+赤い逆三角は「止まれ」。必ず一度、完全に止まること。	2.53 1.m8 2.3xs 1.5 1 3.mj 1 1 2.ya 1.b9 1.4d 1 2.2xt 1.3 3.mj 2.9a 1
 「辛いけど、やめられない。」「次は、友達を連れて来ます。」	1 2.ys 2.bb 1 6.kp.1o 1 1 1 1.1q 1.5 1 2.x 1.1t 6.yj.u 1 1
-「パンのおにいさん、ありがとう。」	1 2.fm 1.n 1.w 4.3qe 1 5.21 1 1
-ここはコンビニ。二十四時間開いてるよ。	2.cg 1.5 4.1bf 1 5.3qf 4.gy.6 1.9 1
+「パンのおにいさん、ありがとう。」	1 2.fm 1.n 1.w 4.3xt 1 5.21 1 1
+ここはコンビニ。二十四時間開いてるよ。	2.cg 1.5 4.1bf 1 5.3xu 4.gy.6 1.9 1
 この喫茶店、ケーキがおいしいの。	2.1 3.af 1 3.kr 1.b 4.5d 1.n 1
-赤い看板は郵便局。荷物も送れるよ。	2.53 2.9q 1.5 2.319 1.31a 1 2.6b 1.r 3.3qg 1.9 1
+赤い看板は郵便局。荷物も送れるよ。	2.53 2.9q 1.5 2.319 1.31a 1 2.6b 1.r 3.3xv 1.9 1
 風邪をひいたら、この薬局ね。	2.ts 1.1t 4.tu.2 1 2.1 2.322 1.z 1
 ここが銀行。三時に閉まるから気をつけて。	2.cg 1.b 2.19k 1 1.4a 1.b7 1.3 3.1wd 2.1c 5.6q 1
 困ったら、すぐ交番に行ってね。	4.fc.2 1 2.am 2.56 1.3 3.59.5 1.z 1
 ここから先が、新しい町。	2.cg 2.1c 1.6k 1.b 1 3.6x 1.5b 1
 薬も洗剤も、ここが一番安い！	1.17h 1.r 2.2in 1.r 1 2.cg 1.b 2.5c 2.km 1
 牛丼は早い、安い、おいしい！	2.jt 1.5 2.jn 1 2.km 1 4.5d 1
-あっちは商店街。屋根があるから雨でも平気。	3.3co 1.5 3.o 1 2.2c5 1.b 2.6 2.1c 1.fo 1.l 1.r 2.xn 1
-部屋を借りる時は、不動産屋さんに行くの。	2.k2 1.1t 3.1cu 1.b7 1.5 1 3.3qh 1.5g 2.6z 1.3 2.59 1.n 1
+あっちは商店街。屋根があるから雨でも平気。	3.3kk 1.5 3.o 1 2.2c5 1.b 2.6 2.1c 1.fo 1.l 1.r 2.xn 1
+部屋を借りる時は、不動産屋さんに行くの。	2.k2 1.1t 3.1cu 1.b7 1.5 1 3.3xw 1.5g 2.6z 1.3 2.59 1.n 1
 カラオケ！テストが終わったら行こうね。	4.1p9 1 3.jz 1.b 5.1z.2 3.59.3 1.z 1
 歯が痛くなったら、ここだよ。	1.1ok 1.b 2.kz 4.1h.2 1 2.cg 1.1b 1.9 1
 見えた！あれが市役所。	3.91.2 1 2.8j 1.b 3.1kl 1
@@ -13662,56 +14677,56 @@ ICカードの残高が足りないと、改札で止まります。チャージ
 原付の最高速度は、時速三十キロである。	2.2gi 1.n 2.wd 2.2gk 1.5 1 2.2x0 1.4a 1.4b 2.87 1.1b 2.6 1
 原付は、二人で乗ってもよい。	2.2gi 1.5 1 2.o7 1.l 3.oq.5 1.r 2.1o 1
 近所へ行くだけなら、ヘルメットをかぶらなくてもよい。	2.6j 1.78 2.59 2.3c 2.1b 1 5.21a 1.1t 6.4j.s 1.r 2.1o 1
-信号があり、車線が三つ以上ある交差点では、原付はふつう二段階右折をする。	2.1ex 1.b 2.6 1 2.3qi 1.b 2.7f 2.1tr 2.6 3.2gl 1.l 1.5 1 2.2gi 1.5 3.3qj 1.86 2.2gm 2.2gn 1.1t 2.2k 1
+信号があり、車線が三つ以上ある交差点では、原付はふつう二段階右折をする。	2.1ex 1.b 2.6 1 2.3xx 1.b 2.7f 2.1tr 2.6 3.2gl 1.l 1.5 1 2.2gi 1.5 3.3xy 1.86 2.2gm 2.2gn 1.1t 2.2k 1
 黄色の信号は、「急いで進め」という意味である。	2.13d 1.n 2.1ex 1.5 1 1 3.3f.5 2.av 1 3.jh 2.ji 1.1b 2.6 1
-青信号は、「進むことができる」という意味である。	3.3qk 1.5 1 1 2.av 2.9a 1.b 3.81 1 3.jh 2.ji 1.1b 2.6 1
-横断歩道を渡ろうとする人がいたら、止まって道をゆずる。	2.3ql 2.3qm 1.1t 3.3eu.3 1.2e 2.2k 1.11 1.b 3.y.2 1 4.mj.5 1.6o 1.1t 3.2xv 1
+青信号は、「進むことができる」という意味である。	3.3xz 1.5 1 1 2.av 2.9a 1.b 3.81 1 3.jh 2.ji 1.1b 2.6 1
+横断歩道を渡ろうとする人がいたら、止まって道をゆずる。	2.3y0 2.3y1 1.1t 3.3mm.3 1.2e 2.2k 1.11 1.b 3.y.2 1 4.mj.5 1.6o 1.1t 3.2xv 1
 ビール一杯だけなら、運転してもよい。	3.14e 2.mg 2.3c 2.1b 1 2.vm 2.2k.5 1.r 2.1o 1
-道が混んでいる時は、原付で歩道を走ってもよい。	1.6o 1.b 5.2sy.6 1.b7 1.5 1 2.2gi 1.l 2.3qm 1.1t 3.1n.5 1.r 2.1o 1
+道が混んでいる時は、原付で歩道を走ってもよい。	1.6o 1.b 5.2sy.6 1.b7 1.5 1 2.2gi 1.l 2.3y1 1.1t 3.1n.5 1.r 2.1o 1
 運転しながら、携帯電話を見てはいけない。	2.vm 4.2k.1c 1 2.33q 2.4v 1.1t 2.s.5 1.5 4.ar.i 1
 この標識の道には、車は入ってはいけない。	2.1 2.2gq 1.n 1.6o 1.3 1.5 1 1.2fb 1.5 3.3y.5 1.5 4.ar.i 1
-この標識の道では、矢印と反対の方向へ進んではいけない。	2.1 2.2gq 1.n 1.6o 1.l 1.5 1 2.3qn 1.2e 2.7b 1.n 2.2pd 1.78 3.av.5 1.5 4.ar.i 1
+この標識の道では、矢印と反対の方向へ進んではいけない。	2.1 2.2gq 1.n 1.6o 1.l 1.5 1 2.3y2 1.2e 2.7b 1.n 2.2pd 1.78 3.av.5 1.5 4.ar.i 1
 この標識の所では、駐車してもよい。	2.1 2.2gq 1.n 1.nf 1.l 1.5 1 2.1t0 2.2k.5 1.r 2.1o 1
 この標識は、時速三十キロより速く走れという意味である。	2.1 2.2gq 1.5 1 2.2x0 1.4a 1.4b 2.87 2.9g 2.13a 2.1n 3.jh 2.ji 1.1b 2.6 1
-「徐行」とは、すぐ止まれる速さで進むことである。	1 2.3qo 1 1.2e 1.5 1 2.am 4.2i5 1.13a 1.wm 1.l 2.av 2.9a 1.1b 2.6 1
+「徐行」とは、すぐ止まれる速さで進むことである。	1 2.3y3 1 1.2e 1.5 1 2.am 4.2i5 1.13a 1.wm 1.l 2.av 2.9a 1.1b 2.6 1
 雨の日は、前の車との間を短くする。	1.fo 1.n 1.fp 1.5 1 1.4s 1.n 1.2fb 1.2e 1.n 1.14c 1.1t 2.u0 2.2k 1
 自賠責保険に入らないで、原付に乗ってはいけない。	3.2x8 2.1ky 1.3 5.3y.s 1 2.2gi 1.3 3.oq.5 1.5 4.ar.i 1
 救急車が近づいてきたら、道をゆずる。	2.1rm 1.2fb 1.b 7.23e.w 1 1.6o 1.1t 3.2xv 1
-踏切の前では、止まって左右を確かめる。	2.3qp 1.n 1.4s 1.l 1.5 1 4.mj.5 2.3qq 1.1t 4.1m6 1
-右や左に曲がる時は、三十メートル手前で合図を出す。	1.92 1.8u 1.6n 1.3 3.1k5 1.b7 1.5 1 1.4a 1.4b 4.lu 2.1rz 1.l 2.3qr 1.1t 2.i5 1
+踏切の前では、止まって左右を確かめる。	2.3y4 1.n 1.4s 1.l 1.5 1 4.mj.5 2.3y5 1.1t 4.1m6 1
+右や左に曲がる時は、三十メートル手前で合図を出す。	1.92 1.8u 1.6n 1.3 3.1k5 1.b7 1.5 1 1.4a 1.4b 4.lu 2.1rz 1.l 2.3dr 1.1t 2.i5 1
 原付で、高速道路を走ることができる。	2.2gi 1.l 1 2.29x 2.29y 1.1t 2.1n 2.9a 1.b 3.81 1
 日本では、車は道の左側を走る。	2.u6 1.l 1.5 1 1.2fb 1.5 1.6o 1.n 2.2g6 1.1t 2.1n 1
 シートベルトは、運転席だけすればよい。	3.ku 3.1if 1.5 1 2.vm 1.zv 2.3c 5.2k.4 1
 誰もいなければ、この標識の所で止まらなくてもよい。	1.i7 1.r 5.y.2x 1 2.1 2.2gq 1.n 1.nf 1.l 6.mj.s 1.r 2.1o 1
-車線を変える時は、三秒前に合図を出す。	2.3qi 1.1t 3.1it 1.b7 1.5 1 1.4a 1.bd 1.4s 1.3 2.3qr 1.1t 2.i5 1
-六歳になっていない子供は、チャイルドシートに乗せる。	1.4c 1.236 1.3 6.1h.t 2.kv 1.5 1 8.3qs 1.3 3.2qg 1
+車線を変える時は、三秒前に合図を出す。	2.3xx 1.1t 3.1it 1.b7 1.5 1 1.4a 1.bd 1.4s 1.3 2.3dr 1.1t 2.i5 1
+六歳になっていない子供は、チャイルドシートに乗せる。	1.4c 1.236 1.3 6.1h.t 2.kv 1.5 1 8.3y6 1.3 3.2qg 1
 交差点から五メートル以内には、駐車してはいけない。	3.2gl 2.1c 1.d3 4.lu 2.1ib 1.3 1.5 1 2.1t0 2.2k.5 1.5 4.ar.i 1
 この標識の所では、駐車も停車もできない。	2.1 2.2gq 1.n 1.nf 1.l 1.5 1 2.1t0 1.r 2.2u7 1.r 4.81.i 1
 この標識の所では、五分だけ人を待ってもよい。	2.1 2.2gq 1.n 1.nf 1.l 1.5 1 2.14p 2.3c 1.11 1.1t 3.1u.5 1.r 2.1o 1
-事故を起こしたら、けが人を助けてから、警察に連絡する。	2.10a 1.1t 5.1ny.2 1 3.3qt 1.1t 3.1e5.5 2.1c 1 2.109 1.3 2.tf 2.2k 1
+事故を起こしたら、けが人を助けてから、警察に連絡する。	2.10a 1.1t 5.1ny.2 1 3.38m 1.1t 3.1e5.5 2.1c 1 2.109 1.3 2.tf 2.2k 1
 眠くなっても、窓を開ければ運転を続けてよい。	2.ou 3.1h.5 1.r 1 1.zt 1.1t 4.1hx.4 2.vm 1.1t 5.x8.5 1
-免許を取って一年たっていない人は、このマークを車につける。	2.2go 1.1t 3.e2.5 1.b9 1.j7 6.v0.t 1.11 1.5 1 2.1 3.3qu 1.1t 1.2fb 1.3 3.v4 1
-歩道を横切って店に入る時は、歩道の手前で止まる。	2.3qm 1.1t 4.3qv.5 1.5e 1.3 2.3y 1.b7 1.5 1 2.3qm 1.n 2.1rz 1.l 3.mj 1
-バスが動こうとしている時は、ふつう道をゆずる。	2.vl 1.b 3.8f.3 1.2e 4.2k.6 1.b7 1.5 1 3.3qj 1.6o 1.1t 3.2xv 1
-前の車が別の車を追い越している時、その車をさらに追い越してもよい。	1.4s 1.n 1.2fb 1.b 1.g5 1.n 1.2fb 1.1t 7.3qw.6 1.b7 1 2.i 1.2fb 1.1t 3.3qx 5.3qw.5 1.r 2.1o 1
-高速道路で車が止まったら、三角の表示板を後ろに置く。	2.29x 2.29y 1.l 1.2fb 1.b 5.mj.2 1 2.3qd 1.n 2.27p 1.2tq 1.1t 2.dj 1.3 2.pe 1
-青信号なら、歩行者がいても進んでよい。	3.3qk 2.1b 1 2.3qy 1.1xn 1.b 2.y.5 1.r 5.av.5 1
+免許を取って一年たっていない人は、このマークを車につける。	2.2go 1.1t 3.e2.5 1.b9 1.j7 6.v0.t 1.11 1.5 1 2.1 3.3eb 1.1t 1.2fb 1.3 3.v4 1
+歩道を横切って店に入る時は、歩道の手前で止まる。	2.3y1 1.1t 4.3y7.5 1.5e 1.3 2.3y 1.b7 1.5 1 2.3y1 1.n 2.1rz 1.l 3.mj 1
+バスが動こうとしている時は、ふつう道をゆずる。	2.vl 1.b 3.8f.3 1.2e 4.2k.6 1.b7 1.5 1 3.3xy 1.6o 1.1t 3.2xv 1
+前の車が別の車を追い越している時、その車をさらに追い越してもよい。	1.4s 1.n 1.2fb 1.b 1.g5 1.n 1.2fb 1.1t 7.3y8.6 1.b7 1 2.i 1.2fb 1.1t 3.3y9 5.3y8.5 1.r 2.1o 1
+高速道路で車が止まったら、三角の表示板を後ろに置く。	2.29x 2.29y 1.l 1.2fb 1.b 5.mj.2 1 2.3xs 1.n 2.27p 1.2tq 1.1t 2.dj 1.3 2.pe 1
+青信号なら、歩行者がいても進んでよい。	3.3xz 2.1b 1 2.3ya 1.1xn 1.b 2.y.5 1.r 5.av.5 1
 免許証は、家に置いておけばよい。	2.2go 1.1n7 1.5 1 1.d2 1.3 8.pe.3r 1
 この標識の道を、時速四十キロで走ってはいけない。	2.1 2.2gq 1.n 1.6o 1.1t 1 2.2x0 1.1lk 1.4b 2.87 1.l 3.1n.5 1.5 4.ar.i 1
 この標識は、「左へ曲がれ」という意味である。	2.1 2.2gq 1.5 1 1 1.6n 1.78 3.1k5 1 3.jh 2.ji 1.1b 2.6 1
-軽自動車も、二年ごとに車検を受ける。	4.3qz 1.r 1 1.86 1.j7 2.2e1 1.3 2.2xa 1.1t 3.1xj 1
+軽自動車も、二年ごとに車検を受ける。	4.3yb 1.r 1 1.86 1.j7 2.2e1 1.3 2.2xa 1.1t 3.1xj 1
 皿	1.1o0
 茶碗	2.33f
-どんぶり	4.3r0
-湯のみ	3.3j7
-小皿	2.3r1
+どんぶり	4.3yc
+湯のみ	3.3qr
+小皿	2.3yd
 包丁	2.2gc
 おたま	1.w 2.1bm
-しゃもじ	4.3r2
-菜箸	2.3r3
-計量スプーン	2.3r4 4.w4
-おろし金	4.3r5
-鶏肉	2.3r6
+しゃもじ	4.3ye
+菜箸	2.3yf
+計量スプーン	2.3yg 4.w4
+おろし金	4.3yh
+鶏肉	2.3yi
 豆腐	2.m4
 牛乳	2.1jf
 卵	1.ob
@@ -13719,27 +14734,27 @@ ICカードの残高が足りないと、改札で止まります。チャージ
 氷	1.te
 冷凍えび	2.24o 2.2zw
 アイス	3.4k
-冷凍うどん	2.24o 3.368
+冷凍うどん	2.24o 3.3a9
 醤油	2.1jp
 塩	1.gm
 砂糖	2.so
-酢	1.3r7
+酢	1.3yj
 みりん	3.1ej
-こしょう	4.3r8
-ごま油	3.3id
-食器棚	2.3r9 1.yx
-引き出し	4.3ra
+こしょう	4.3yk
+ごま油	3.3px
+食器棚	2.3yl 1.yx
+引き出し	4.3ym
 冷蔵庫	3.1yx
 冷凍庫	3.22m
-調味料の棚	2.380 1.1l2 1.n 1.yx
+調味料の棚	2.3gt 1.1l2 1.n 1.yx
 みじん切り	5.2h9
-千切り	3.3rb
-輪切り	3.3rc
-薄切り	3.3kd
-角切り	1.ld 2.3rd
-くし形切り	2.3re 1.1n3 2.3rd
-斜め切り	4.3rf
-半月切り	2.3rg 2.3rd
+千切り	3.3yn
+輪切り	3.3yo
+薄切り	3.3rx
+角切り	1.ld 2.3yp
+くし形切り	2.3yq 1.1n3 2.3yp
+斜め切り	4.3yr
+半月切り	2.3ys 2.3yp
 玉ねぎ	1.o9 2.oa
 人参	2.121
 大根	2.126
@@ -13747,76 +14762,76 @@ ICカードの残高が足りないと、改札で止まります。チャージ
 じゃがいも	5.120
 長ねぎ	1.xe 2.oa
 トマト	3.11n
-なす	2.3rh
+なす	2.3yt
 焼き鳥	3.209
 枝豆	2.2pb
-唐揚げ	3.387
-冷ややっこ	2.3ri 1.8u 2.7m
+唐揚げ	3.3h0
+冷ややっこ	2.3yu 1.8u 2.7m
 だし巻き卵	2.z7 2.2vt 1.ob
-お茶漬け	2.114 2.39w
-ポテトサラダ	3.3k4 3.3k6
-刺身の盛り合わせ	2.15q 1.n 5.3rj
+お茶漬け	2.114 2.3im
+ポテトサラダ	3.3ro 3.3rq
+刺身の盛り合わせ	2.15q 1.n 5.3yv
 味噌汁	3.128
 おにぎり	4.1s2
 ねぎ抜き	2.oa 2.1p3
 わさび抜き	3.34e 2.1p3
 大盛り	3.oh
-少なめ	3.3rk
+少なめ	3.3yw
 塩で	1.gm 1.l
-たれで	3.3rl
-鶏の唐揚げ	1.1d2 1.n 3.387
+たれで	3.3yx
+鶏の唐揚げ	1.1d2 1.n 3.3h0
 油を熱くする	1.1q9 1.1t 2.wb 2.2k
-鶏肉を入れる	2.3r6 1.1t 3.e0
-裏返す	3.3ib
-取り出す	4.3rm
-肉じゃが	4.3g2
+鶏肉を入れる	2.3yi 1.1t 3.e0
+裏返す	3.3pv
+取り出す	4.3yy
+肉じゃが	4.3nr
 肉を炒める	1.1al 1.1t 3.124
 水を入れる	1.4g 1.1t 3.e0
-ふたをする	2.3bx 1.1t 2.2k
+ふたをする	2.3fo 1.1t 2.2k
 火を止める	1.r7 1.1t 3.rp
-親子丼	3.3rn
+親子丼	3.3yz
 だしを温める	2.z7 1.1t 3.hz
 卵を回しかける	1.ob 1.1t 2.1nt 3.1qe
-焼き魚	3.3ro
+焼き魚	3.3z0
 塩を振る	1.gm 1.1t 2.11j
-強火にする	2.3rp 1.3 2.2k
-皿に盛る	1.1o0 1.3 2.3rq
+強火にする	2.3z1 1.3 2.2k
+皿に盛る	1.1o0 1.3 2.3z2
 豆腐を入れる	2.m4 1.1t 3.e0
-弱火にする	2.3gb 1.3 2.2k
-味噌を溶く	2.m5 1.1t 2.3rr
-天ぷら	3.3rs
-衣をつける	1.3rt 1.1t 3.v4
+弱火にする	2.3o0 1.3 2.2k
+味噌を溶く	2.m5 1.1t 2.3z3
+天ぷら	3.3z4
+衣をつける	1.3z5 1.1t 3.v4
 油に入れる	1.1q9 1.3 3.e0
 油を切る	1.1q9 1.1t 2.e3
 野菜炒め	2.me 2.124
 野菜を入れる	2.me 1.1t 3.e0
-かき混ぜる	5.3mq
-塩こしょうを振る	1.gm 4.3r8 1.1t 2.11j
+かき混ぜる	5.3u7
+塩こしょうを振る	1.gm 4.3yk 1.1t 2.11j
 豚肉	2.1u5
 パクチー	4.34r
-唐辛子	3.3ru
+唐辛子	3.3z6
 なます	1.1m 2.dz
-マヨネーズ	5.3rv
+マヨネーズ	5.3z7
 コーヒー	4.3u
-カフェラテ	5.3rw
-紅茶	2.3rx
-ココア	3.3ry
-抹茶ラテ	2.19z 2.3rz
+カフェラテ	5.3z8
+紅茶	2.3z9
+ココア	3.3za
+抹茶ラテ	2.19z 2.3zb
 練乳コーヒー	2.2wn 4.3u
 洗濯機	2.14r 1.24p
 電子レンジ	2.1vf 3.234
 炊飯器	2.231 1.232
 掃除機	2.k3 1.24p
-ベッド	3.3s0
+ベッド	3.3zc
 こたつ	3.u1
 扇風機	3.2dj
 テレビ	3.1qy
-本棚	2.3s1
+本棚	2.3zd
 今日の夜ごはん、どうする？田中さんにお店を聞いてみて。	2.1d 1.n 1.8b 3.16b 1 2.b5 2.2k 1 2.1i7 2.6z 1.3 2.2ht 1.1t 5.57.j 1
 お金、大丈夫？アルバイトを探そう。駅前で会おうね！	2.m2 1 3.71 1 5.xh 1.1t 3.4t.3 1 2.1df 1.l 3.15.3 1.z 1
-今日から学校だね。ゆき先生は優しいよ。がんばって！	2.1d 2.1c 2.7a 1.1b 1.z 1 2.3s2 2.7o 1.5 3.40 1.9 1 5.fl.5 1
+今日から学校だね。ゆき先生は優しいよ。がんばって！	2.1d 2.1c 2.7a 1.1b 1.z 1 2.3ze 2.7o 1.5 3.40 1.9 1 5.fl.5 1
 ラーメン屋の源さんが、人を探してるって。行ってみて！	4.5f 1.5g 1.n 1.se 2.6z 1.b 1 1.11 1.1t 4.4t.6 2.3n 1 5.59.j 1
-駅前の広場、何か落ちてたよ。見てみて。	2.1df 1.n 2.3s3 1 1.aa 1.7 4.zb.a 1.9 1 4.s.j 1
+駅前の広場、何か落ちてたよ。見てみて。	2.1df 1.n 2.3zf 1 1.aa 1.7 4.zb.a 1.9 1 4.s.j 1
 郵便局の高橋さんが困ってるみたい。自転車、乗れる？	2.319 1.31a 1.n 2.1jw 2.6z 1.b 4.fc.6 3.51 1 3.db 1 3.2wz 1
 神社の猫がいなくなったんだって！みおちゃんを助けてあげて。	2.yt 1.n 1.d0 1.b 3.y.i 3.1h.2 1.1v 3.co 1 1.2oh 1.w 3.rt 1.1t 6.1e5.1j 1
 内緒の話があるの。駅前に来て！	2.dr 1.n 1.m7 1.b 2.6 1.n 1 2.1df 1.3 2.9k.5 1
@@ -13825,53 +14840,53 @@ ICカードの残高が足りないと、改札で止まります。チャージ
 海、見たくない？駅の山田さんに電車を聞いてみて。	1.bq 1 5.s.1v 1 1.8 1.n 2.n6 2.6z 1.3 2.1k 1.1t 5.57.j 1
 健太くんのお店、今日すごく混んでる！手伝ってあげて。	2.1jh 2.sg 1.n 2.2ht 1 2.1d 3.ci 2.2sy 2.249 1 7.30.1j 1
 今夜はお祭り！みおちゃんが%tさんを探してたよ。	2.11z 1.5 3.1kh 1 1.2oh 1.w 3.rt 1.b 2.tj 2.6z 1.1t 4.4t.a 1.9 1
-今日は市役所に行く日だよ。引っ越したら、14日以内に届けを出さないといけないの。	2.1d 1.5 3.1kl 1.3 2.59 1.fp 1.1b 1.9 1 6.1ut.2 1 5.3s4 1.3 2.o3 1.1t 4.i5.i 1.2e 4.ar.i 1.n 1
+今日は市役所に行く日だよ。引っ越したら、14日以内に届けを出さないといけないの。	2.1d 1.5 3.1kl 1.3 2.59 1.fp 1.1b 1.9 1 6.1ut.2 1 5.3zg 1.3 2.o3 1.1t 4.i5.i 1.2e 4.ar.i 1.n 1
 駅前で待ってるね！	2.1df 1.l 4.1u.6 1.z 1
-学校の奨学金、銀行の口座がないともらえないよ。	2.7a 1.n 2.3s5 1.2yh 1 2.19k 1.n 2.1ld 1.b 2.au 1.2e 5.rg.i 1.9 1
-口座を作る前に、はんこを作っておいて。商店街のはんこ屋さん、安いよ。	2.1ld 1.1t 2.f6 1.4s 1.3 1 3.18j 1.1t 6.f6.1m 1 3.o 1.n 6.3s6 1 2.km 1.9 1
-橋を渡った？川の向こうに、湖の公園やデパートや海があるよ！	1.7i 1.1t 3.3eu.2 1 1.7h 1.n 3.1gn 1.3 1 1.3s7 1.n 2.7y 1.8u 4.3s8 1.8u 1.bq 1.b 2.6 1.9 1
-そろそろ日本の電話番号がいるね。シンマチのスマホショップ、店員さんの話がすごく速いから気をつけて！	4.2ul 2.u6 1.n 2.4v 2.4w 1.b 2.y 1.z 1 4.1km 1.n 7.3s9 1 2.73 2.6z 1.n 1.m7 1.b 3.ci 2.13a 2.1c 5.6q 1
+学校の奨学金、銀行の口座がないともらえないよ。	2.7a 1.n 2.3zh 1.2yh 1 2.19k 1.n 2.1ld 1.b 2.au 1.2e 5.rg.i 1.9 1
+口座を作る前に、はんこを作っておいて。商店街のはんこ屋さん、安いよ。	2.1ld 1.1t 2.f6 1.4s 1.3 1 3.18j 1.1t 6.f6.1m 1 3.o 1.n 6.3zi 1 2.km 1.9 1
+橋を渡った？川の向こうに、湖の公園やデパートや海があるよ！	1.7i 1.1t 3.3mm.2 1 1.7h 1.n 3.1gn 1.3 1 1.3zj 1.n 2.7y 1.8u 4.3zk 1.8u 1.bq 1.b 2.6 1.9 1
+そろそろ日本の電話番号がいるね。シンマチのスマホショップ、店員さんの話がすごく速いから気をつけて！	4.2ul 2.u6 1.n 2.4v 2.4w 1.b 2.y 1.z 1 4.1km 1.n 7.3zl 1 2.73 2.6z 1.n 1.m7 1.b 3.ci 2.13a 2.1c 5.6q 1
 大変！朝、ゴミ置き場で梅田さんがあなたの袋を持って立ってる…	2.ei 1 1.mz 1 2.1e9 3.268 1.l 2.1et 2.6z 1.b 3.4h 1.n 1.1ci 1.1t 3.b0.5 4.cw.6 1
 早く行って謝ったほうがいいよ。	2.jn 3.59.5 3.1pn.2 2.176 1.b 2.v 1.9 1
-荷物の整理は終わった？さっき言ってた古い写真、公園の渡辺さんに見せてみたら？	2.6b 1.n 2.3hu 1.5 4.1z.2 1 3.em 4.3o.a 2.fa 2.5s 1 2.7y 1.n 2.pp 2.6z 1.3 6.8i.29 1
+荷物の整理は終わった？さっき言ってた古い写真、公園の渡辺さんに見せてみたら？	2.6b 1.n 2.375 1.5 4.1z.2 1 3.em 4.3o.a 2.fa 2.5s 1 2.7y 1.n 2.pp 2.6z 1.3 6.8i.29 1
 この町のことなら何でも知ってる人だよ。	2.1 1.5b 1.n 2.9a 2.1b 1.aa 2.3v 4.2c.6 1.11 1.1b 1.9 1
-梅雨に入ったね。毎日雨…傘、持ってる？	2.3sa 1.3 3.3y.2 1.z 1 2.25 1.fo 1 1.3x 1 4.b0.6 1
+梅雨に入ったね。毎日雨…傘、持ってる？	2.3zm 1.3 3.3y.2 1.z 1 2.25 1.fo 1 1.3x 1 4.b0.6 1
 昨日、電車に忘れたって言ってたよね。駅で聞いてみなよ。	2.k1 1 2.1k 1.3 3.6g.2 2.3n 4.3o.a 1.9 1.z 1 1.8 1.l 3.57.5 2.2za 1.9 1
 声が変だよ？熱があるんじゃない？	1.i4 1.b 1.ww 1.1b 1.9 1 1.yb 1.b 2.6 1.1v 2.9j 2.au 1
 今日は薬局じゃなくて、病院に行って。保険証を忘れないで！	2.1d 1.5 2.322 2.9j 2.au 1.su 1 2.n4 1.3 3.59.5 1 2.1ky 1.1n7 1.1t 5.6g.s 1
 元気になった？よかった！ポストに不在票が入ってたって、田中さんが言ってたよ。	2.18 1.3 3.1h.2 1 4.1o.2 1 3.2j5 1.3 2.149 1.14a 1.b 3.3y.5 3.v0.5 1 2.1i7 2.6z 1.b 4.3o.a 1.9 1
-クラスのビベックさん、シンマチのコンビニで困ってるみたい。電話がきたの。	3.2r8 1.n 4.3sb 2.6z 1 4.1km 1.n 4.1bf 1.l 4.fc.6 3.51 1 2.4v 1.b 2.3sc.2 1.n 1
+クラスのビベックさん、シンマチのコンビニで困ってるみたい。電話がきたの。	3.2r8 1.n 4.3zn 2.6z 1 4.1km 1.n 4.1bf 1.l 4.fc.6 3.51 1 2.4v 1.b 2.3zo.2 1.n 1
 近くにいたら助けてあげて！	2.2 1.3 3.y.2 6.1e5.1j 1
-写真のこと、古本屋の古川さんに聞いてみた？商店街の、猫がいるお店。	2.5s 1.n 2.9a 1 3.3sd 1.n 2.3se 2.6z 1.3 5.57.29 1 3.o 1.n 1 1.d0 1.b 2.y 2.2ht 1
+写真のこと、古本屋の古川さんに聞いてみた？商店街の、猫がいるお店。	2.5s 1.n 2.9a 1 3.3zp 1.n 2.3zq 2.6z 1.3 5.57.29 1 3.o 1.n 1 1.d0 1.b 2.y 2.2ht 1
 かき氷、おいしかったね！…え、歯が痛いの？	3.1oe 1 6.5d.2 1.z 1 1 1.3z 1 1.1ok 1.b 2.kz 1.n 1
-歯医者さんは予約が必要だよ。シンマチの歯科、優しい先生だから大丈夫。	3.6y 2.6z 1.5 2.rd 1.b 2.hn 1.1b 1.9 1 4.1km 1.n 2.3sf 1 3.40 2.7o 1.1b 2.1c 3.71 1
-もうすぐ七夕！一年に一回だけ、織姫と彦星が会える日。	2.4n 2.am 2.3sg 1 1.b9 1.j7 1.3 2.1gm 2.3c 1 2.3sh 1.2e 2.3si 1.b 3.1ot 1.fp 1
+歯医者さんは予約が必要だよ。シンマチの歯科、優しい先生だから大丈夫。	3.6y 2.6z 1.5 2.rd 1.b 2.hn 1.1b 1.9 1 4.1km 1.n 2.3zr 1 3.40 2.7o 1.1b 2.1c 3.71 1
+もうすぐ七夕！一年に一回だけ、織姫と彦星が会える日。	2.4n 2.am 2.3zs 1 1.b9 1.j7 1.3 2.1gm 2.3c 1 2.3zt 1.2e 2.3zu 1.b 3.1ot 1.fp 1
 ひまりさんが竹を用意してくれたって。短冊を書きに行こう。	3.on 2.6z 1.b 1.1ol 1.1t 2.34y 5.2k.12 2.3n 1 2.1om 1.1t 2.9r 1.3 3.59.3 1
 今日はみんなでファミレスに行こう！健太くんとさくらちゃんも来るよ。	2.1d 1.5 3.vh 1.l 5.2zj 1.3 3.59.3 1 2.1jh 2.sg 1.2e 3.o1 3.rt 1.r 2.9k 1.9 1
-来週、期末テストだよ…。図書館で一緒に勉強しない？	2.28 1 2.3sj 3.jz 1.1b 1.9 1 1 3.1ch 1.l 2.65 1.3 2.j9 3.2k.i 1
+来週、期末テストだよ…。図書館で一緒に勉強しない？	2.28 1 2.3zv 3.jz 1.1b 1.9 1 1 3.1ch 1.l 2.65 1.3 2.j9 3.2k.i 1
 先に行って、カードを作っておいてね。	1.6k 1.3 3.59.5 1 3.p7 1.1t 6.f6.1m 1.z 1
-杉さんから電話！「見つかりました」だって。早く早く！	1.3sk 2.6z 2.1c 2.4v 1 1 7.du.1 1 3.co 1 2.jn 2.jn 1
+杉さんから電話！「見つかりました」だって。早く早く！	1.3zw 2.6z 2.1c 2.4v 1 1 7.du.1 1 3.co 1 2.jn 2.jn 1
 今週末は花火大会！浴衣で行こうよ。りなさんのお店で選んでもらって。	2.27 1.1l5 1.5 2.mw 2.mx 1 2.1dj 1.l 3.59.3 1.9 1 4.s5 1.n 2.2ht 1.l 7.pz.35 1
-大ちゃんが「手が足りん！」って。商店街の祭りの日、手伝ってあげない？	4.3sl 1.b 1 1.de 1.b 3.pc 1 1 2.3n 1 3.o 1.n 2.2zp 1.n 1.fp 1 4.30.5 1.2w 2.1nu 1.y 1
-テストも祭りも終わった！カラオケ行こう！駅の東、レンさんの店。	3.jz 1.r 2.2zp 1.r 4.1z.2 1 4.1p9 3.59.3 1 1.8 1.n 1.1kn 1 2.3sm 2.6z 1.n 1.5e 1
-大型の台風が来るって！水と食べ物、買っておいて。窓も閉めてね。	2.3sn 1.n 2.1qw 1.b 2.9k 2.3n 1 1.4g 1.2e 3.uy 1 6.m.1m 1 1.zt 1.r 3.nh.5 1.z 1
+大ちゃんが「手が足りん！」って。商店街の祭りの日、手伝ってあげない？	4.3zx 1.b 1 1.de 1.b 3.pc 1 1 2.3n 1 3.o 1.n 2.2zp 1.n 1.fp 1 4.30.5 1.2w 2.1nu 1.y 1
+テストも祭りも終わった！カラオケ行こう！駅の東、レンさんの店。	3.jz 1.r 2.2zp 1.r 4.1z.2 1 4.1p9 3.59.3 1 1.8 1.n 1.1kn 1 2.3zy 2.6z 1.n 1.5e 1
+大型の台風が来るって！水と食べ物、買っておいて。窓も閉めてね。	2.3zz 1.n 2.1qw 1.b 2.9k 2.3n 1 1.4g 1.2e 3.uy 1 6.m.1m 1 1.zt 1.r 3.nh.5 1.z 1
 台風、無事に過ぎてよかった。今日からお盆だね。	2.1qw 1 2.18a 1.3 7.v6.w 1 2.1d 2.1c 2.1r9 1.1b 1.z 1
 田中さん、一人だから…そばにいてあげて。	2.1i7 2.6z 1 2.js 1.1b 2.1c 1 2.1ww 1.3 5.y.1j 1
-九月一日は防災の日。町内会で避難訓練があるよ。	4.3so 1.5 2.35z 1.n 1.fp 1 2.n7 1.n8 1.l 2.1r7 2.2j9 1.b 2.6 1.9 1
+九月一日は防災の日。町内会で避難訓練があるよ。	4.400 1.5 2.3a0 1.n 1.fp 1 2.n7 1.n8 1.l 2.1r7 2.2j9 1.b 2.6 1.9 1
 地震、ベトナムではあまりないでしょ？ちゃんと覚えておいてね。	2.19s 1 4.2b 1.l 1.5 3.1m3 5.au.0 1 4.e7 6.qh.1m 1.z 1
-東の田んぼ、金色になってるよ！石川さんが稲刈りの手伝いを探してるって。	1.1kn 1.n 3.1ez 1 2.3sp 1.3 4.1h.6 1.9 1 2.2ws 2.6z 1.b 3.3sq 1.n 3.1f0 1.1t 4.4t.6 2.3n 1
-今日は敬老の日。渡辺さん、一人でお祝いかな？	2.1d 1.5 2.3sr 1.n 1.fp 1 2.pp 2.6z 1 2.js 1.l 3.vx 1.7 1.1m 1
-つきのさんの和菓子、好きだって言ってたよ。	3.3ss 2.6z 1.n 3.3d3 1 2.c 3.co 4.3o.a 1.9 1
-田中さんから聞いたよ。昨日の夜、ビベックさんと部屋で歌ってたでしょ…。	2.1i7 2.6z 2.1c 3.57.2 1.9 1 2.k1 1.n 1.8b 1 4.3sb 2.6z 1.2e 2.k2 1.l 7.k6.4n 1 1
-近所のまりさん、赤ちゃんが起きちゃったって。謝りに行こう。	2.6j 1.n 2.3st 2.6z 1 4.1sr 1.b 5.7r.b 3.3su 1 2.1pn 1.3 3.59.3 1
+東の田んぼ、金色になってるよ！石川さんが稲刈りの手伝いを探してるって。	1.1kn 1.n 3.1ez 1 2.401 1.3 4.1h.6 1.9 1 2.2ws 2.6z 1.b 3.402 1.n 3.1f0 1.1t 4.4t.6 2.3n 1
+今日は敬老の日。渡辺さん、一人でお祝いかな？	2.1d 1.5 2.403 1.n 1.fp 1 2.pp 2.6z 1 2.js 1.l 3.vx 1.7 1.1m 1
+つきのさんの和菓子、好きだって言ってたよ。	3.404 2.6z 1.n 3.3kz 1 2.c 3.co 4.3o.a 1.9 1
+田中さんから聞いたよ。昨日の夜、ビベックさんと部屋で歌ってたでしょ…。	2.1i7 2.6z 2.1c 3.57.2 1.9 1 2.k1 1.n 1.8b 1 4.3zn 2.6z 1.2e 2.k2 1.l 7.k6.4r 1 1
+近所のまりさん、赤ちゃんが起きちゃったって。謝りに行こう。	2.6j 1.n 2.405 2.6z 1 4.1sr 1.b 5.7r.b 3.406 1 2.1pn 1.3 3.59.3 1
 えっ、自転車がない？駅前に止めた？…それ、撤去されたかも。	2.dv 1 3.db 1.b 2.au 1 2.1df 1.3 3.rp.2 1 1 2.aw 1 2.1sx 3.2k.z 2.28i 1
 交番で聞いてみて！	2.56 1.l 5.57.j 1
 ねえ、お願いがあるの。今日、ベトナムから新しい学生が来るんだけど、私、面接があって。	2.16 1 3.a6 1.b 2.6 1.n 1 2.1d 1 4.2b 2.1c 3.6x 2.ut 1.b 2.9k 1.1v 1.1b 2.bb 1 1.q 1 2.mr 1.b 3.6.5 1
 駅に迎えに行ってくれる？今度は、%tさんの番だよ。	1.8 1.3 2.26b 1.3 6.59.x 1 2.7x 1.5 1 2.tj 2.6z 1.n 1.18e 1.1b 1.9 1
 トゥアンさんの転入届、手伝ってあげてね。もう一人でできるでしょ？	4.1en 2.6z 1.n 2.1kp 1.1kq 1 7.30.1j 1.z 1 2.4n 2.js 1.l 6.81.0 1
-部屋探しは、みなみ不動産がいいよ。外国人にも親切だって。	2.k2 2.4t 1.5 1 3.3sv 3.3qh 1.b 2.v 1.9 1 3.1hc 1.3 1.r 2.2j3 3.co 1
-トゥアンさんの引っ越し祝い、鍋パーティーしようよ！材料、スーパーでお願い！	4.1en 2.6z 1.n 4.m9 2.3sw 1 1.qs 5.17b 3.2k.3 1.9 1 2.3sx 1 4.1mj 1.l 3.a6 1
-今日は小学校の運動会。はるとくん、応援に来てほしいんだって！	2.1d 1.5 3.po 1.n 3.3oe 1 3.sf 2.ba 1 2.ic 1.3 5.9k.5 1.1v 3.co 1
+部屋探しは、みなみ不動産がいいよ。外国人にも親切だって。	2.k2 2.4t 1.5 1 3.407 3.3xw 1.b 2.v 1.9 1 3.1hc 1.3 1.r 2.2j3 3.co 1
+トゥアンさんの引っ越し祝い、鍋パーティーしようよ！材料、スーパーでお願い！	4.1en 2.6z 1.n 4.m9 2.408 1 1.qs 5.17b 3.2k.3 1.9 1 2.399 1 4.1mj 1.l 3.a6 1
+今日は小学校の運動会。はるとくん、応援に来てほしいんだって！	2.1d 1.5 3.po 1.n 3.3vv 1 3.sf 2.ba 1 2.ic 1.3 5.9k.5 1.1v 3.co 1
 文化祭でスピーチ大会があるって！優勝したら旅館の宿泊券だよ。	2.a7 1.a8 1.l 4.1ul 2.mx 1.b 2.6 2.3n 1 2.1bh 3.2k.2 2.1o5 1.n 2.1uy 1.1uz 1.1b 1.9 1
 旅館って…湯けむりだって！出るしかないでしょ。	2.1o5 2.3n 1 4.1o6 3.co 1 2.dx 2.8l 2.au 3.d 1
 いよいよ湯けむりだね。写真、忘れないで。	4.2bf 4.1o6 1.1b 1.z 1 2.5s 1 5.6g.s 1
@@ -13880,30 +14895,30 @@ ICカードの残高が足りないと、改札で止まります。チャージ
 部屋の契約書、大家さんの名前、見たことある？	2.k2 1.n 2.1by 1.mo 1 2.1ja 2.6z 1.n 2.63 1 2.s.2 2.9a 2.6 1
 トゥアンさんから電話！「お金を払わないと逮捕される」って泣いてる！	4.1en 2.6z 2.1c 2.4v 1 1 2.m2 1.1t 4.k8.i 1.2e 2.1vh 3.2k.1n 1 2.3n 4.ht.6 1
 それ絶対詐欺だよ！早く行ってあげて！	2.aw 2.sb 2.10k 1.1b 1.9 1 2.jn 6.59.1j 1
-髪、伸びたね！美容室に行ってみない？さえさん、上手だよ。	1.t8 1 3.6a.2 1.z 1 2.3az 1.1ty 1.3 6.59.4q 1 2.3sy 2.6z 1 2.of 1.1b 1.9 1
-いよいよ日本語能力試験！受験票と鉛筆と時計、持った？	4.2bf 3.79 2.37p 2.1pk 1 2.1vv 1.14a 1.2e 2.1c8 1.2e 2.1s 1 3.b0.2 1
+髪、伸びたね！美容室に行ってみない？さえさん、上手だよ。	1.t8 1 3.6a.2 1.z 1 2.3jn 1.1ty 1.3 6.59.4u 1 2.409 2.6z 1 2.of 1.1b 1.9 1
+いよいよ日本語能力試験！受験票と鉛筆と時計、持った？	4.2bf 3.79 2.3bo 2.1pk 1 2.1vv 1.14a 1.2e 2.1c8 1.2e 2.1s 1 3.b0.2 1
 試験お疲れさま！コンビニの忘年会に、%tさんも呼ばれてるよ。とり政で七時！	2.1pk 5.tk 1 4.1bf 1.n 3.29p 1.3 1 2.tj 2.6z 1.r 5.66.2k 1.9 1 2.9o 1.2k7 1.l 2.nd 1
-十二月は「師走」。先生も走るほど忙しい月なんだって。	3.3sz 1.5 1 2.3t0 1 1 2.7o 1.r 2.1n 2.1lp 3.u8 1.5p 5.pw 1
-大掃除と年賀状、終わった？25日までに出すと、元日に届くよ！	1.id 2.k3 1.2e 3.1we 1 4.1z.2 1 3.3t1 2.6d 1.3 2.i5 1.2e 1 2.1wh 1.3 2.nt 1.9 1
-メリークリスマス！日本のクリスマスは、ケーキとチキン。なんでだろうね？	8.3t2 1 2.u6 1.n 5.3t3 1.5 1 3.kr 1.2e 3.3t4 1 3.1fs 2.1b 1.bk 1.z 1
+十二月は「師走」。先生も走るほど忙しい月なんだって。	3.40a 1.5 1 2.40b 1 1 2.7o 1.r 2.1n 2.1lp 3.u8 1.5p 5.pw 1
+大掃除と年賀状、終わった？25日までに出すと、元日に届くよ！	1.id 2.k3 1.2e 3.1we 1 4.1z.2 1 3.40c 2.6d 1.3 2.i5 1.2e 1 2.1wh 1.3 2.nt 1.9 1
+メリークリスマス！日本のクリスマスは、ケーキとチキン。なんでだろうね？	8.40d 1 2.u6 1.n 5.40e 1.5 1 3.kr 1.2e 3.40f 1 3.1fs 2.1b 1.bk 1.z 1
 えみさんの店、予約のケーキで大変そう。	2.p3 2.6z 1.n 1.5e 1 2.rd 1.n 3.kr 1.l 2.ei 2.3s 1
 今日だね。…大丈夫、ちゃんと伝わるよ。	2.1d 1.1b 1.z 1 1 3.71 1 4.e7 3.2e8 1.9 1
 先に年越しそばを食べて、それから話すといいよ。	1.6k 1.3 3.1wv 2.1ww 1.1t 3.4l.5 1 4.1k9 2.ub 1.2e 2.v 1.9 1
-あけましておめでとう！今年もよろしくね！	10.3t5 1 2.kb 1.r 4.1kj 1.z 1
-おばあさんとビデオ通話するんだって？田中さん、朝から髪を整えてたよ。	1.w 2.1or 2.6z 1.2e 3.3t6 2.3t7 3.2k.i 3.co 1 2.1i7 2.6z 1 1.mz 2.1c 1.t8 1.1t 4.1vr.a 1.9 1
-結果、出たよ！一緒に見よう！…ゆき先生のところに行こう！	2.1yu 1 2.dx.2 1.9 1 2.65 1.3 3.s.3 1 1 2.3s2 2.7o 1.n 3.t4 1.3 3.59.3 1
-面接、来週だって？スーツと革靴がいるね！	2.mr 1 2.28 3.co 1 3.1y1 1.2e 2.3t8 1.b 2.y 1.z 1
-人事の件で、ひなた電設から着信があったんでしょ？かけ直さないと！	2.3t9 1.n 1.1y4 1.l 1 5.1xk 2.1c 2.3ta 1.b 3.6.2 1.1v 3.d 1 2.1qe 4.v9.i 1.2e 1
+あけましておめでとう！今年もよろしくね！	10.40g 1 2.kb 1.r 4.1kj 1.z 1
+おばあさんとビデオ通話するんだって？田中さん、朝から髪を整えてたよ。	1.w 2.1or 2.6z 1.2e 3.40h 2.40i 3.2k.i 3.co 1 2.1i7 2.6z 1 1.mz 2.1c 1.t8 1.1t 4.1vr.a 1.9 1
+結果、出たよ！一緒に見よう！…ゆき先生のところに行こう！	2.1yu 1 2.dx.2 1.9 1 2.65 1.3 3.s.3 1 1 2.3ze 2.7o 1.n 3.t4 1.3 3.59.3 1
+面接、来週だって？スーツと革靴がいるね！	2.mr 1 2.28 3.co 1 3.1y1 1.2e 2.40j 1.b 2.y 1.z 1
+人事の件で、ひなた電設から着信があったんでしょ？かけ直さないと！	2.40k 1.n 1.1y4 1.l 1 5.1xk 2.1c 2.40l 1.b 3.6.2 1.1v 3.d 1 2.1qe 4.v9.i 1.2e 1
 私が会社の人の役をやるから、先に練習しよう。	1.q 1.b 2.kh 1.n 1.11 1.n 1.1ym 1.1t 2.9n 2.1c 1 1.6k 1.3 2.dc 3.2k.3 1
-今日だ！深呼吸して。%tさんなら大丈夫。	2.1d 1.1b 1 3.3tb 2.2k.5 1 2.tj 2.6z 2.1b 3.71 1
+今日だ！深呼吸して。%tさんなら大丈夫。	2.1d 1.1b 1 3.40m 2.2k.5 1 2.tj 2.6z 2.1b 3.71 1
 郵便、来てたよ！ひなた電設から！早く開けて！	2.319 1 3.9k.a 1.9 1 5.1xk 2.1c 1 2.jn 3.1hx.5 1
-今日から正社員の研修だね！初めての名刺、渡し方は両手だよ、両手！	2.1d 2.1c 3.1xl 1.n 2.3tc 1.1b 1.z 1 3.fd 1.n 2.1pf 1 2.1f6 1.93 1.5 2.2ow 1.1b 1.9 1 2.2ow 1
+今日から正社員の研修だね！初めての名刺、渡し方は両手だよ、両手！	2.1d 2.1c 3.1xl 1.n 2.40n 1.1b 1.z 1 3.fd 1.n 2.1pf 1 2.1f6 1.93 1.5 2.2ow 1.1b 1.9 1 2.2ow 1
 声が暗いね…。会社で何かあった？	1.i4 1.b 2.t0 1.z 1 1 2.kh 1.l 1.aa 1.7 3.6.2 1
 失敗は早く報告！「ほうれんそう」だよ。	2.p6 1.5 2.jn 2.1z9 1 1 6.1z8 1 1.1b 1.9 1
-二月は節分とバレンタイン！鬼は外、福は内！	2.vr 1.5 2.3td 1.2e 6.1zl 1 1.1zh 1.5 1.ea 1 1.1zi 1.5 1.1zj 1
+二月は節分とバレンタイン！鬼は外、福は内！	2.vr 1.5 2.40o 1.2e 6.1zl 1 1.1zh 1.5 1.ea 1 1.1zi 1.5 1.1zj 1
 田中さん、最近よく東の空を見てるよね…。妹さんのこと、考えてるのかな。	2.1i7 2.6z 1 2.gr 2.hg 1.1kn 1.n 1.ij 1.1t 3.s.6 1.9 1.z 1 1 1.1pw 2.6z 1.n 2.9a 1 4.kn.6 1.n 1.7 1.1m 1
 今日で学校も最後だね。…スーツ、似合ってるよ。	2.1d 1.l 2.7a 1.r 2.11i 1.1b 1.z 1 1 3.1y1 1 5.16n.6 1.9 1
-八時の電車。…見送り、いいからね。泣いちゃうから。	1.an 1.b7 1.n 2.1k 1 1 3.3te 1 2.v 2.1c 1.z 1 5.ht.b 2.1c 1
+八時の電車。…見送り、いいからね。泣いちゃうから。	1.an 1.b7 1.n 2.1k 1 1 3.40p 1 2.v 2.1c 1.z 1 5.ht.b 2.1c 1
 大阪に着いたよ！…おばあさん、今日来るんだよね？写真、絶対送ってね！	2.8z 1.3 3.1z4.2 1.9 1 1 1.w 2.1or 2.6z 1 2.1d 2.9k 1.1v 1.1b 1.9 1.z 1 2.5s 1 2.sb 3.10j.5 1.z 1
 ひなた電設の西川です。今日の午後、会社に来られますか。新町です。	5.1xk 1.n 2.1y8 2.d 1 2.1d 1.n 2.f4 1 2.kh 1.3 5.9k.r 1.7 1 2.1b3 2.d 1
 遠いので、駅から電車かバスが楽ですよ。	2.11u 2.3g 1 1.8 2.1c 2.1k 1.7 2.vl 1.b 1.1ey 2.d 1.9 1
@@ -13913,127 +14928,127 @@ ICカードの残高が足りないと、改札で止まります。チャージ
 今日は停電作業の練習。一番大事な授業だから、遅れないで！	2.1d 1.5 2.1r5 2.20w 1.n 2.dc 1 2.5c 2.cn 1.1b 2.yh 1.1b 2.1c 1 5.160.s 1
 助けて！店の冷蔵ケースの電気が落ちた！アイスが溶ける！	3.1e5.5 1 1.5e 1.n 2.22i 3.qb 1.n 2.uj 1.b 3.zb.2 1 3.4k 1.b 3.4e 1
 ひなた電設に電話したら、%tさんが一番近いって！	5.1xk 1.3 2.4v 3.2k.2 1 2.tj 2.6z 1.b 2.5c 2.1tq 2.3n 1
-はじめまして、制御担当の星野です。図面、読めますか？	6.1j3 1 2.20p 2.1yb 1.n 2.3tf 2.d 1 2.22w 1 4.h6.0 1.7 1
+はじめまして、制御担当の星野です。図面、読めますか？	6.1j3 1 2.20p 2.1yb 1.n 2.40q 2.d 1 2.22w 1 4.h6.0 1.7 1
 読めなくても大丈夫。読めるようにします（笑）	5.h6.s 1.r 3.71 1 3.h6 2.h0 1.3 3.2k.0 3.1h2
 源さんのラーメン屋、昼になると電気が落ちるって。話を聞いてきてくれる？	1.se 2.6z 1.n 4.5f 1.5g 1 1.jp 1.3 2.1h 1.2e 2.uj 1.b 3.zb 2.3n 1 1.m7 1.1t 8.57.x 1
-月次点検のお供、行ってみる？電気主任技術者の水野さん、時間に厳しいから五分前にね。	2.3tg 2.2bh 1.n 2.3th 1 5.59.j 1 2.uj 2.23b 2.1xm 1.1xn 1.n 2.1j1 2.6z 1 2.14 1.3 3.270 2.1c 3.1b5 1.3 1.z 1
+月次点検のお供、行ってみる？電気主任技術者の水野さん、時間に厳しいから五分前にね。	2.40r 2.2bh 1.n 2.40s 1 5.59.j 1 2.uj 2.23b 2.1xm 1.1xn 1.n 2.1j1 2.6z 1 2.14 1.3 3.270 2.1c 3.1b5 1.3 1.z 1
 今日は無線の練習！声だけで仕事をするのは、日本語の良い訓練だよ。	2.1d 1.5 2.23r 1.n 2.dc 1 1.i4 2.3c 1.l 2.bw 1.1t 2.2k 1.n 1.5 1 3.79 1.n 2.bg 2.2j9 1.1b 1.9 1
-雨の日だけ、恵美さんのパン屋の看板が消えるらしい。不思議でしょ？	1.fo 1.n 1.fp 2.3c 1 2.3ti 2.6z 1.n 2.fm 1.5g 1.n 2.9q 1.b 6.pl 1 3.1ed 3.d 1
+雨の日だけ、恵美さんのパン屋の看板が消えるらしい。不思議でしょ？	1.fo 1.n 1.fp 2.3c 1 2.40t 2.6z 1.n 2.fm 1.5g 1.n 2.9q 1.b 6.pl 1 3.1ed 3.d 1
 絶縁抵抗を測ってきて。メガーの使い方、覚えてる？	2.2b4 2.2b5 1.1t 5.18p.5 1 3.2vd 1.n 3.2od 1 4.qh.6 1
-夜分にすみません。川南冷蔵の小川です。冷凍機が止まりました。	2.3tj 1.3 5.0 1 2.24n 2.22i 1.n 2.3tk 2.d 1 2.24o 1.24p 1.b 6.mj.1 1
-中にマグロが二トンあります。朝までもちません。	1.bo 1.3 3.2qv 1.b 1.86 2.3tl 4.6.0 1 1.mz 2.6d 5.260.11 1
+夜分にすみません。川南冷蔵の小川です。冷凍機が止まりました。	2.40u 1.3 5.0 1 2.24n 2.22i 1.n 2.40v 2.d 1 2.24o 1.24p 1.b 6.mj.1 1
+中にマグロが二トンあります。朝までもちません。	1.bo 1.3 3.2qv 1.b 1.86 2.40w 4.6.0 1 1.mz 2.6d 5.260.11 1
 昨日はお疲れ！でも現場は、報告書を出すまでが仕事です。	2.k1 1.5 1.w 2.t6 1 2.3v 2.1go 1.5 1 2.1z9 1.mo 1.1t 2.i5 2.6d 1.b 2.bw 2.d 1
-PLCを触ってみない？魔法みたいで楽しいよ。	3 1.1t 6.21y.4q 1 2.3aj 3.51 1.1b 3.in 1.9 1
-今日は屋上。暑さ指数が高いから、水と塩あめを忘れずに！	2.1d 1.5 2.25e 1 1.gh 1.wm 2.3tm 1.b 2.uo 2.1c 1 1.4g 1.2e 1.gm 2.10q 1.1t 3.6g.i 1.3 1
-ゆけむり旅館の庭の照明、打ち合わせに同行してくれる？議事録係をお願い。	4.3tn 2.1o5 1.n 1.l3 1.n 2.20z 1 5.3to 1.3 2.3tp 5.2k.x 1 4.3tq 1.1t 3.a6 1
+PLCを触ってみない？魔法みたいで楽しいよ。	3 1.1t 6.21y.4u 1 2.3j7 3.51 1.1b 3.in 1.9 1
+今日は屋上。暑さ指数が高いから、水と塩あめを忘れずに！	2.1d 1.5 2.25e 1 1.gh 1.wm 2.40x 1.b 2.uo 2.1c 1 1.4g 1.2e 1.gm 2.10q 1.1t 3.6g.i 1.3 1
+ゆけむり旅館の庭の照明、打ち合わせに同行してくれる？議事録係をお願い。	4.40y 2.1o5 1.n 1.l3 1.n 2.20z 1 5.3d2 1.3 2.40z 5.2k.x 1 4.410 1.1t 3.a6 1
 台風が来る前に、病院の非常用発電機を試運転します。一緒に来て！	2.1qw 1.b 2.9k 1.4s 1.3 1 2.n4 1.n 6.25x 1.1t 3.25o 3.2k.0 1 2.65 1.3 2.9k.5 1
-台風の後は、切れた電線に注意！見つけたら、絶対に触らないで、近くの人も遠ざけて。	2.1qw 1.n 1.cs 1.5 1 3.j1.2 2.21n 1.3 2.12v 1 5.4u.2 1 2.sb 1.3 5.21y.s 1 2.2 1.n 1.11 1.r 4.3tr.5 1
+台風の後は、切れた電線に注意！見つけたら、絶対に触らないで、近くの人も遠ざけて。	2.1qw 1.n 1.cs 1.5 1 3.j1.2 2.21n 1.3 2.12v 1 5.4u.2 1 2.sb 1.3 5.21y.s 1 2.2 1.n 1.11 1.r 4.411.5 1
 仕事が終わったら、少し話さんか。	2.bw 1.b 5.1z.2 1 2.7w 4.ub 1
 課長が呼んでるよ。悪い話じゃないと思う。たぶん。	2.m6 1.b 4.l5 1.9 1 2.g9 1.m7 2.9j 2.au 1.2e 2.2f 1 3.1t2 1
-新しいモーターに替えたら、コンベヤーが逆に動きます。魚が戻ってきます。	3.6x 4.24b 1.3 4.fb.2 1 5.3ts 1.b 1.m8 1.3 4.8f.0 1 1.5k 1.b 6.14g.u 1
-旅館の工事、照明器具が二週間遅れるって。明日の工程会議で説明しないと…。	2.1o5 1.n 2.6u 1 2.20z 2.27d 1.b 1.86 2.1tn 3.160 2.3n 1 2.5x 1.n 2.3tt 2.1le 1.l 2.277 3.2k.i 1.2e 1 1
-図書館の換気ファンがうるさいんだって。インバーターで回転数を下げてみよう。	3.1ch 1.n 2.3tu 3.27i 1.b 4.ot 1.1v 3.co 1 6.3tv 1.l 2.27k 1.1zk 1.1t 6.1bb.14 1
-今日は学科試験！深呼吸。電気は君の友達だ。	2.1d 1.5 2.26r 2.1pk 1 3.3tb 1 2.uj 1.5 1.7t 1.n 2.x 1.1b 1
+新しいモーターに替えたら、コンベヤーが逆に動きます。魚が戻ってきます。	3.6x 4.24b 1.3 4.fb.2 1 5.412 1.b 1.m8 1.3 4.8f.0 1 1.5k 1.b 6.14g.u 1
+旅館の工事、照明器具が二週間遅れるって。明日の工程会議で説明しないと…。	2.1o5 1.n 2.6u 1 2.20z 2.27d 1.b 1.86 2.1tn 3.160 2.3n 1 2.5x 1.n 2.36a 2.1le 1.l 2.277 3.2k.i 1.2e 1 1
+図書館の換気ファンがうるさいんだって。インバーターで回転数を下げてみよう。	3.1ch 1.n 2.3ep 3.27i 1.b 4.ot 1.1v 3.co 1 6.37e 1.l 2.27k 1.1zk 1.1t 6.1bb.14 1
+今日は学科試験！深呼吸。電気は君の友達だ。	2.1d 1.5 2.26r 2.1pk 1 3.40m 1 2.uj 1.5 1.7t 1.n 2.x 1.1b 1
 ハイフォンの工場の人が見学に来ます。技術用語の通訳、できるのは君だけ！	5.20i 1.n 2.1au 1.n 1.11 1.b 2.35e 1.3 3.9k.0 1 2.1xm 2.27z 1.n 2.1te 1 3.81 1.n 1.5 1.7t 2.3c 1
-二十日の夜、商店街を一時間停電にして工事します。お店へのお知らせ、手伝って。	3.3tw 1.n 1.8b 1 3.o 1.1t 3.ue 2.1r5 1.3 2.2k.5 2.6u 3.2k.0 1 2.2ht 1.78 1.n 4.2jq 1 4.30.5 1
-年次点検を行います。二十二時、スーパー前。遅刻は認めません。水野	2.3tx 2.2bh 1.1t 4.17u.0 1 1.86 1.4b 1.86 1.b7 1 4.1mj 1.4s 1 2.aj 1.5 5.2hq.11 1 2.1j1
+二十日の夜、商店街を一時間停電にして工事します。お店へのお知らせ、手伝って。	3.413 1.n 1.8b 1 3.o 1.1t 3.ue 2.1r5 1.3 2.2k.5 2.6u 3.2k.0 1 2.2ht 1.78 1.n 4.2jq 1 4.30.5 1
+年次点検を行います。二十二時、スーパー前。遅刻は認めません。水野	2.414 2.2bh 1.1t 4.17u.0 1 1.86 1.4b 1.86 1.b7 1 4.1mj 1.4s 1 2.aj 1.5 5.2hq.11 1 2.1j1
 さっきの見ちゃった。大丈夫？…でも、ちゃんと言ったほうがいいと思う。	3.em 1.n 5.s.7 1 3.71 1 1 2.3v 1 4.e7 3.3o.2 2.176 1.b 2.v 1.2e 2.2f 1
-技能試験まであと少し！黒木さんが「特訓ばい」って張り切ってる。	2.26s 2.1pk 2.6d 2.85 2.7w 1 2.1hb 2.6z 1.b 1 4.3ty 1 2.3n 6.3tz.6 1
-保育園の暖房が止まったって！子供たちが寒がってる。急いで見てきて！	3.1f8 1.n 2.29d 1.b 3.mj 3.3su 1 2.kv 2.t1 1.b 5.1e.6 1 3.3f.5 4.s.5 1
-年末年始の当番を引き継ぎます。電話は俺と君の二人。頼むよ！	4.3u0 1.n 2.29n 1.1t 6.3u1.0 1 2.4v 1.5 1.1gf 1.2e 1.7t 1.n 2.o7 1 2.m3 1.9 1
+技能試験まであと少し！黒木さんが「特訓ばい」って張り切ってる。	2.26s 2.1pk 2.6d 2.85 2.7w 1 2.1hb 2.6z 1.b 1 4.415 1 2.3n 6.416.6 1
+保育園の暖房が止まったって！子供たちが寒がってる。急いで見てきて！	3.1f8 1.n 2.29d 1.b 3.mj 3.406 1 2.kv 2.t1 1.b 5.1e.6 1 3.3f.5 4.s.5 1
+年末年始の当番を引き継ぎます。電話は俺と君の二人。頼むよ！	4.417 1.n 2.29n 1.1t 6.418.0 1 2.4v 1.5 1.1gf 1.2e 1.7t 1.n 2.o7 1 2.m3 1.9 1
 合格発表、見た！？番号！番号はあった！？	2.1xa 2.oy 1 2.s.2 1 1 2.4w 1 2.4w 1.5 3.6.2 1 1
 旅館の照明、設計は%tさんの名前で出そうって、課長が！図面、最後の確認しよう！	2.1o5 1.n 2.20z 1 2.20n 1.5 2.tj 2.6z 1.n 2.63 1.l 1.dx 2.3s 2.3n 1 2.m6 1.b 1 2.22w 1 2.11i 1.n 2.1lg 3.2k.3 1
 正社員おめでとう！さっそくだけど、今日のリーダーは君。アルバイトのトゥアンくんも入るよ。	3.1xl 5.19q 1 4.2mt 1.1b 2.bb 1 2.1d 1.n 4.2ak 1.5 1.7t 1 5.xh 1.n 4.1en 2.sg 1.r 2.3y 1.9 1
 梅田さんから、工事の音で苦情が…。現場の責任者として、行ってきてくれる？	2.1et 2.6z 2.1c 1 2.6u 1.n 1.qw 1.l 2.2v1 1.b 1 1 2.1go 1.n 2.1ir 1.1xn 3.1tf 1 8.59.x 1
-緊急です。ラインが全部止まりました。原因が分かりません。	2.1yw 2.d 1 3.3u2 1.b 2.d9 6.mj.1 1 2.22f 1.b 6.dh.11 1
-旅館の竣工検査！検査員は…水野さんです。健闘を祈る。	2.1o5 1.n 2.3u3 2.2bc 1 2.2bc 1.3u4 1.5 1 2.1j1 2.6z 2.d 1 2.3u5 1.1t 2.3u6 1
+緊急です。ラインが全部止まりました。原因が分かりません。	2.1yw 2.d 1 3.419 1.b 2.d9 6.mj.1 1 2.22f 1.b 6.dh.11 1
+旅館の竣工検査！検査員は…水野さんです。健闘を祈る。	2.1o5 1.n 2.36r 2.2bc 1 2.2bc 1.41a 1.5 1 2.1j1 2.6z 2.d 1 2.41b 1.1t 2.36k 1
 今夜、旅館の試験点灯。桜の季節に、間に合ったね！	2.11z 1 2.1o5 1.n 2.1pk 2.2bg 1 1.42 1.n 2.3d 1.3 1 5.1l.2 1.z 1
 明日、少し時間をください。今後のことで、話があります。山本	2.5x 1 2.7w 2.14 1.1t 4.f1 1 2.28r 1.n 2.9a 1.1b 1 1.m7 1.b 4.6.0 1 2.20r
 新しいアルバイトのナムくん、今日からだよ。朝礼で隣に立ってあげて。	3.6x 5.xh 1.n 2.2bt 2.sg 1 2.1d 2.1c 1.1b 1.9 1 2.2bq 1.l 1.12j 1.3 6.cw.1j 1
 ハイフォンから仕様書が届きました。一緒に読んでください。山本	5.20i 2.1c 3.2c4 1.b 5.nt.1 1 2.65 1.3 7.je.d 1 2.20r
 配線の色、もう決めた？…待って。青は、危ないかも。	2.20m 1.n 1.90 1 2.4n 3.ry.2 1 1 3.1u.5 1 1.ih 1.5 1 3.8c 2.28i 1
-おい！冷蔵庫の裏から、焦げくさい臭いがする！	2.da 1 3.1yx 1.n 1.1an 2.1c 1 5.3u7 2.3u8 1.b 2.2k 1
+おい！冷蔵庫の裏から、焦げくさい臭いがする！	2.da 1 3.1yx 1.n 1.1an 2.1c 1 5.41c 2.41d 1.b 2.2k 1
 郵便局が電気のバイクを三台入れるんだって。充電の場所、相談に乗ってあげて。	2.319 1.31a 1.b 2.uj 1.n 3.1aw 1.1t 1.4a 1.2ct 4.e0.i 3.co 1 2.2cv 1.n 2.77 1 2.1l9 1.3 6.oq.1j 1
-ハイフォン行きの制御盤、完成！今日は出荷前の検査。検査員は…もちろん水野さん。	5.20i 2.2tf 1.n 2.20p 1.fx 1 2.1vt 1 2.1d 1.5 2.2aw 1.4s 1.n 2.2bc 1 2.2bc 1.3u4 1.5 1 4.31 2.1j1 2.6z 1
-木箱、できたで！海を渡るんやから、特別仕様や。見に来てや。	1.12w 1.23c 1 4.81.4r 1 1.bq 1.1t 2.3eu 1.1v 1.8u 2.1c 1 2.14m 2.3u9 1.8u 1 1.s 1.3 3.9k.5 1
-今日は暑さ指数が高い。熱中症の対策、ナムくんにも教えてやって。	2.1d 1.5 1.gh 1.wm 2.3tm 1.b 2.uo 1 2.2dv 1.17k 1.n 2.3ua 1 2.2bt 2.sg 1.3 1.r 6.7n.5 1
+ハイフォン行きの制御盤、完成！今日は出荷前の検査。検査員は…もちろん水野さん。	5.20i 2.2tf 1.n 2.20p 1.fx 1 2.1vt 1 2.1d 1.5 2.2aw 1.4s 1.n 2.2bc 1 2.2bc 1.41a 1.5 1 4.31 2.1j1 2.6z 1
+木箱、できたで！海を渡るんやから、特別仕様や。見に来てや。	1.12w 1.23c 1 4.81.4v 1 1.bq 1.1t 2.3mm 1.1v 1.8u 2.1c 1 2.14m 2.41e 1.8u 1 1.s 1.3 3.9k.5 1
+今日は暑さ指数が高い。熱中症の対策、ナムくんにも教えてやって。	2.1d 1.5 1.gh 1.wm 2.40x 1.b 2.uo 1 2.2dv 1.17k 1.n 2.35o 1 2.2bt 2.sg 1.3 1.r 6.7n.5 1
 雷のあと、レジが三台とも死んだ！助けて！	1.2e6 1.n 2.85 1 2.17f 1.b 1.4a 1.2ct 2.1x2 3.1s5.2 1 3.1e5.5 1
-ハイフォンに盤が着いた！黒木さんは現地。君はこっちから指示を出して。今日、動かすよ。	5.20i 1.3 1.fx 1.b 3.1z4.2 1 2.1hb 2.6z 1.5 2.3ub 1 1.7t 1.5 3.tx 2.1c 2.3uc 1.1t 3.i5.5 1 2.1d 1 3.25s 1.9 1
-図書館の蛍光灯、もう作られなくなるんだって。全部LEDに替える相談。	3.1ch 1.n 3.3ud 1 2.4n 5.f6.1o 3.1h.i 3.co 1 2.d9 3 1.3 3.fb 2.1l9 1
-ハイフォンから帰ったぞ。土産がある。それと、話もある。	5.20i 2.1c 3.d4.2 1.9p 1 2.3ue 1.b 2.6 1 3.1p4 1 1.m7 1.r 2.6 1
+ハイフォンに盤が着いた！黒木さんは現地。君はこっちから指示を出して。今日、動かすよ。	5.20i 1.3 1.fx 1.b 3.1z4.2 1 2.1hb 2.6z 1.5 2.41f 1 1.7t 1.5 3.tx 2.1c 2.41g 1.1t 3.i5.5 1 2.1d 1 3.25s 1.9 1
+図書館の蛍光灯、もう作られなくなるんだって。全部LEDに替える相談。	3.1ch 1.n 3.41h 1 2.4n 5.f6.1o 3.1h.i 3.co 1 2.d9 3 1.3 3.fb 2.1l9 1
+ハイフォンから帰ったぞ。土産がある。それと、話もある。	5.20i 2.1c 3.d4.2 1.9p 1 2.41i 1.b 2.6 1 3.1p4 1 1.m7 1.r 2.6 1
 夏祭りの電気、今年はうちの担当。リーダーは君。頼んだよ。	3.r0 1.n 2.uj 1 2.kb 1.5 2.5z 1.n 2.1yb 1 4.2ak 1.5 1.7t 1 3.m3.2 1.9 1
 明日の朝礼は、少し早く来てください。山本	2.5x 1.n 2.2bq 1.5 1 2.7w 2.jn 6.9k.d 1 2.20r
 町、広いでしょ？地図の見方、教えるね。駅前に来て！	1.5b 1 5.1j8.0 1 2.74 1.n 2.356 1 3.7n 1.z 1 2.1df 1.3 2.9k.5 1
 %tさん、毎日コンビニ弁当じゃ、体に悪いわよ。	2.tj 2.6z 1 2.25 4.1bf 2.48 2.9j 1 1.185 1.3 2.g9 1.4f 1.9 1
-毎日借りるより、自転車買ったら？中古なら安いよ。	2.25 3.1cu 2.9g 1 3.db 4.m.2 1 2.3uf 2.1b 2.km 1.9 1
+毎日借りるより、自転車買ったら？中古なら安いよ。	2.25 3.1cu 2.9g 1 3.db 4.m.2 1 2.41j 2.1b 2.km 1.9 1
 電気の仕事もいいけど、週末だけ別の仕事を試す人も多いよ。ハローワークって知ってる？	2.uj 1.n 2.bw 1.r 2.v 2.bb 1 2.ud 2.3c 1.g5 1.n 2.bw 1.1t 2.22a 1.11 1.r 2.9h 1.9 1 6.2wa 2.3n 4.2c.6 1
-鳥政の近藤だ。皿洗いからでよければ、うちの厨房に来い。	2.3ug 1.n 2.2wf 1.1b 1 3.2ge 2.1c 1.1b 4.1o.4 1 2.5z 1.n 2.1jt 1.3 2.9k 1
-郵便受けに、何か来てるわよ。電気代じゃないかしら。	4.3uh 1.3 1 1.aa 1.7 3.9k.6 1.4f 1.9 1 2.uj 1.nz 2.9j 2.au 3.t 1
+鳥政の近藤だ。皿洗いからでよければ、うちの厨房に来い。	2.41k 1.n 2.2wf 1.1b 1 3.2ge 2.1c 1.1b 4.1o.4 1 2.5z 1.n 2.1jt 1.3 2.9k 1
+郵便受けに、何か来てるわよ。電気代じゃないかしら。	4.41l 1.3 1 1.aa 1.7 3.9k.6 1.4f 1.9 1 2.uj 1.nz 2.9j 2.au 3.t 1
 急ぎです！バイクに乗れる人を探してます。原付免許、取りませんか。	2.32k 2.d 1 3.1aw 1.3 3.2wz 1.11 1.1t 5.4t.u 1 2.2gi 2.2go 1 5.e2.11 1.7 1
-合格おめでとうございます！中古なら、ガソリンスタンドの隣の店が正直です。	2.1xa 10.12i 1 2.3uf 2.1b 1 8.3ui 1.n 1.12j 1.n 1.5e 1.b 2.95 2.d 1
-不動産の南です。%tさんに合いそうなお部屋が、二つ出ました。	3.3qh 1.n 1.2gw 2.d 1 2.tj 2.6z 1.3 2.lz 2.3s 1.1b 1.w 2.k2 1.b 1 2.go 4.dx.1 1
+合格おめでとうございます！中古なら、ガソリンスタンドの隣の店が正直です。	2.1xa 10.12i 1 2.41j 2.1b 1 8.41m 1.n 1.12j 1.n 1.5e 1.b 2.95 2.d 1
+不動産の南です。%tさんに合いそうなお部屋が、二つ出ました。	3.3xw 1.n 1.2gw 2.d 1 2.tj 2.6z 1.3 2.lz 2.3s 1.1b 1.w 2.k2 1.b 1 2.go 4.dx.1 1
 引っ越したら、十四日以内に転居届を出してください。在留カードも忘れずに。	6.1ut.2 1 3.2g9 2.1ib 1.3 2.2h5 1.1kq 1.1t 7.i5.d 1 5.1kk 1.r 3.6g.i 1.3 1
 皿がきれいなやつは、仕事もきれいだ。そろそろ次を教える。	1.1o0 1.b 3.5q 1.1b 2.ke 1.5 1 2.bw 1.r 3.5q 1.1b 1 4.2ul 1.1q 1.1t 3.7n 1
-ねえ、朝市でバインミー売ってみない？材料は私も手伝う！	2.16 1 2.3uj 1.l 5.lb 6.oz.4q 1 2.3sx 1.5 1.q 1.r 3.30 1
-うわさの「ばいんみー」、食ったぞ！店をやる気なら、話がある。	3.3uk 1.n 1 2.2yp 1.1v 1.2oh 1 1 1 3.es.2 1.9p 1 1.5e 1.1t 3.3ul 2.1b 1 1.m7 1.b 2.6 1
+ねえ、朝市でバインミー売ってみない？材料は私も手伝う！	2.16 1 2.41n 1.l 5.lb 6.oz.4u 1 2.399 1.5 1.q 1.r 3.30 1
+うわさの「ばいんみー」、食ったぞ！店をやる気なら、話がある。	3.41o 1.n 1 2.2yp 1.1v 1.2oh 1 1 1 3.es.2 1.9p 1 1.5e 1.1t 3.41p 2.1b 1 1.m7 1.b 2.6 1
 駅の南に、空いてる屋台がある。保健所の検査が通れば、開けるぞ！	1.8 1.n 1.2gw 1.3 1 4.1is.6 2.18m 1.b 2.6 1 3.2z3 1.n 2.2bc 1.b 3.6m.4 1 3.1hx 1.9p 1
-市場で仕入れると二割安い。だが、車がないと運べねえぞ。	2.13n 1.l 4.3um 1.2e 1.86 1.c7 2.km 1 2.sk 1 1.2fb 1.b 2.au 1.2e 2.3un 2.16 1.9p 1
-軽トラ買うなら、うちの駐車場を使いな！その代わり、大根運ぶの手伝って！	1.2x9 2.3uo 4.m.2 1 2.5z 1.n 2.1t0 1.1t1 1.1t 2.r9 1.1m 1 2.i 3.1cf 1 2.126 2.1r3 1.n 4.30.5 1
+市場で仕入れると二割安い。だが、車がないと運べねえぞ。	2.13n 1.l 4.41q 1.2e 1.86 1.c7 2.km 1 2.sk 1 1.2fb 1.b 2.au 1.2e 2.41r 2.16 1.9p 1
+軽トラ買うなら、うちの駐車場を使いな！その代わり、大根運ぶの手伝って！	1.2x9 2.41s 4.m.2 1 2.5z 1.n 2.1t0 1.1t1 1.1t 2.r9 1.1m 1 2.i 3.1cf 1 2.126 2.1r3 1.n 4.30.5 1
 一人じゃもう回らないでしょ？アルバイト、募集しようよ。	2.js 2.9j 2.4n 7.r5.y 1 5.xh 1 2.1xo 3.2k.3 1.9 1
-行列が、うちの店の前まで来てるぞ。もう屋台じゃ狭いだろ！	2.3up 1.b 1 2.5z 1.n 1.5e 1.n 1.4s 2.6d 3.9k.6 1.9p 1 2.4n 2.18m 2.9j 4.v3.2 1
-古い家ですが、一度見てほしい物件があります。神社の近くです。	2.fa 1.d2 2.d 1.b 1 2.x7 5.s.5 2.3uq 1.b 4.6.0 1 2.yt 1.n 2.2 2.d 1
-住宅ローンのご相談ですね。源泉徴収票と、頭金のご準備をお願いします。	2.3ur 3.2yj 1.n 1.b3 2.1l9 2.d 1.z 1 5.31l 1.2e 1 2.2il 1.n 1.b3 2.a9 1.1t 6.6p 1
-自分の家の配線ば、他人にやらせる電気屋がおるか。材料持って行くけん。	2.w3 1.n 1.d2 1.n 2.20m 1.2dx 1 2.1e8 1.3 4.9n.30 2.uj 1.5g 1.b 2.9e 1.7 1 2.3sx 5.b0.5 1.eo 1.1v 1
-新築祝い、じゃなくて新居祝いしよう！みんなもう来る気だよ。	2.1bu 2.3sw 1 2.9j 3.au.5 2.3us 2.3sw 3.2k.3 1 3.vh 2.4n 2.9k 1.c2 1.1b 1.9 1
-二号店の話が来てるらしいな。欲張るな、まず一号店を本物にしろ。	1.86 1.1qx 1.5e 1.n 1.m7 1.b 6.9k.6 1.1m 1 3.3ut 1.1m 1 2.mt 1.b9 1.1qx 1.5e 1.1t 2.2f0 1.3 2.2k 1
+行列が、うちの店の前まで来てるぞ。もう屋台じゃ狭いだろ！	2.41t 1.b 1 2.5z 1.n 1.5e 1.n 1.4s 2.6d 3.9k.6 1.9p 1 2.4n 2.18m 2.9j 4.v3.2 1
+古い家ですが、一度見てほしい物件があります。神社の近くです。	2.fa 1.d2 2.d 1.b 1 2.x7 5.s.5 2.41u 1.b 4.6.0 1 2.yt 1.n 2.2 2.d 1
+住宅ローンのご相談ですね。源泉徴収票と、頭金のご準備をお願いします。	2.41v 3.2yj 1.n 1.b3 2.1l9 2.d 1.z 1 5.31l 1.2e 1 2.2il 1.n 1.b3 2.a9 1.1t 6.6p 1
+自分の家の配線ば、他人にやらせる電気屋がおるか。材料持って行くけん。	2.w3 1.n 1.d2 1.n 2.20m 1.2dx 1 2.1e8 1.3 4.9n.30 2.uj 1.5g 1.b 2.9e 1.7 1 2.399 5.b0.5 1.eo 1.1v 1
+新築祝い、じゃなくて新居祝いしよう！みんなもう来る気だよ。	2.1bu 2.408 1 2.9j 3.au.5 2.41w 2.408 3.2k.3 1 3.vh 2.4n 2.9k 1.c2 1.1b 1.9 1
+二号店の話が来てるらしいな。欲張るな、まず一号店を本物にしろ。	1.86 1.1qx 1.5e 1.n 1.m7 1.b 6.9k.6 1.1m 1 3.41x 1.1m 1 2.mt 1.b9 1.1qx 1.5e 1.1t 2.2f0 1.3 2.2k 1
 転入届	2.1kp 1.1kq
 ひなた市役所	3.1jl 3.1kl
-届出日	2.3uu 1.fp
-5月8日	2.3uv 2.3uw
-異動日	2.3ux 1.fp
-4月1日	2.3uy 2.3uz
-氏名	2.3v0
+届出日	2.41y 1.fp
+5月8日	2.41z 2.420
+異動日	2.421 1.fp
+4月1日	2.422 2.423
+氏名	2.424
 %t	2.tj
 生年月日	4.34v
 年 月 日	1.j7 1 1.5p 1 1.fp
-国籍	2.3v1
+国籍	2.425
 ベトナム	4.2b
 旧住所	1.1x9 2.hd
 海外	2.143
 新住所	1.gg 2.hd
-ひなた市日の出町1-5 ひなた荘201	3.1jl 1.1mh 4.3v2 1 1 1 1 4.2j8 3
+ひなた市日の出町1-5 ひなた荘201	3.1jl 1.1mh 4.426 1 1 1 1 4.2j8 3
 世帯主	3.1ku
 本人	2.1iy
-太枠の中だけご記入ください。	2.3v3 1.n 1.bo 2.3c 1.b3 2.1kt 4.f1 1
+太枠の中だけご記入ください。	2.427 1.n 1.bo 2.3c 1.b3 2.1kt 4.f1 1
 国民健康保険 資格確認書	2.1kx 2.md 2.1ky 1 2.20k 2.1lg 1.mo
 ひなた市	3.1jl 1.1mh
-自己負担割合	2.y5 2.3v4 2.3v5
+自己負担割合	2.y5 2.428 2.429
 3割	1 1.c7
-有効期限	2.3v6 2.1zn
-来年7月31日	2.gx 2.3v7 3.3v8
+有効期限	2.37o 2.1zn
+来年7月31日	2.gx 2.42a 3.42b
 病院へ行く時は、必ずお持ちください。	2.n4 1.78 2.59 1.b7 1.5 1 2.ya 1.w 2.b0 4.f1 1
 普通預金通帳	2.xa 2.1lf 2.1lr
 ひなた銀行	3.1jl 2.19k
-店番号	3.3v9
+店番号	3.42c
 名義人	2.2hm 1.11
 %t 様	2.tj 1 1.12r
 日付	2.24w
 残高	2.2yw
-新規	2.3va
+新規	2.365
 1,000円	1 1 3 1.19h
-利息は年二回つきます。	2.3vb 1.5 1.j7 2.9w 4.nn.0 1
+利息は年二回つきます。	2.42d 1.5 1.j7 2.9w 4.nn.0 1
 暗証番号は誰にも教えないでください。	2.1lj 2.4w 1.5 1.i7 1.3 1.r 9.7n.1g 1
 ご契約内容	1.b3 2.1by 2.1m5
-スマホショップ つながる	7.3s9 1 4.uf
+スマホショップ つながる	7.3zl 1 4.uf
 基本料	2.1lu 1.1l2
-月々 1,980円	2.3vc 1 1 1 3 1.19h
-データ容量	3.1lw 2.3vd
-通話料	2.3t7 1.1l2
+月々 1,980円	2.42e 1 1 1 3 1.19h
+データ容量	3.1lw 2.37n
+通話料	2.40i 1.1l2
 30秒 22円	2 1.bd 1 2 1.19h
 学割	2.1m4
 −500円	1 3 1.19h
-お支払い合計	1.w 3.wh 2.3ve
-月々 1,480円	2.3vc 1 1 1 3 1.19h
+お支払い合計	1.w 3.wh 2.378
+月々 1,480円	2.42e 1 1 1 3 1.19h
 契約期間	2.1by 2.1tj
 なし	2.au
 解約金	2.1m7 1.2yh
@@ -14041,158 +15056,158 @@ PLCを触ってみない？魔法みたいで楽しいよ。	3 1.1t 6.21y.4q 1 2
 お支払い日	1.w 3.wh 1.fp
 毎月27日	2.az 2 1.fp
 ゴミの出し方	2.1e9 1.n 2.i5 1.93
-日の出町 町内会	4.3v2 1 2.n7 1.n8
+日の出町 町内会	4.426 1 2.n7 1.n8
 燃えるゴミ	5.uu
 月・木	1.5p 1 1.12w
-ペットボトル・缶・びん	6.1mc 1 1.3m0 1 2.3vf
+ペットボトル・缶・びん	6.1mc 1 1.3dz 1 2.42f
 水	1.4g
-燃えないゴミ	6.3vg
-第二・第四金	2.3vh 1 2.3vi 1.2yh
-粗大ゴミ	2.3vj 2.1e9
-要予約	1.3vk 2.rd
-朝8時までに出してください。	1.mz 2.3vl 2.6d 1.3 7.i5.d 1
+燃えないゴミ	6.42g
+第二・第四金	2.42h 1 2.42i 1.2yh
+粗大ゴミ	2.42j 2.1e9
+要予約	1.42k 2.rd
+朝8時までに出してください。	1.mz 2.42l 2.6d 1.3 7.i5.d 1
 前の日の夜に出さないでください。	1.4s 1.n 1.fp 1.n 1.8b 1.3 9.i5.1g 1
 カラスよけのネットをかけてください。	3.1e1 1.9 1.eo 1.n 3.1e3 1.1t 7.1qe.d 1
 指定の袋を使ってください。	2.1mi 1.n 1.1ci 1.1t 7.r9.d 1
-写真のうら	2.5s 1.n 2.3vm
-千代と、日向にて。	2.1mq 1.2e 1 2.1po 2.3vn 1
+写真のうら	2.5s 1.n 2.42m
+千代と、日向にて。	2.1mq 1.2e 1 2.1po 2.42n 1
 昭和四十六年 春	2.1i6 1.1lk 1.4b 1.4c 1.j7 1 1.13q
 問診票	2.1na 1.14a
-ひなた総合病院	3.1jl 2.3vo 2.n4
+ひなた総合病院	3.1jl 2.42o 2.n4
 今日はどうされましたか	2.1d 1.5 2.b5 5.2k.2g 1.7
-症状	2.3iu
-熱・のどの痛み	1.yb 1 2.3iv 1.n 2.18v
+症状	2.3qe
+熱・のどの痛み	1.yb 1 2.3qf 1.n 2.18v
 いつからですか	2.6r 2.1c 2.d 1.7
 昨日から	2.k1 2.1c
 薬のアレルギー	1.17h 1.n 5.xg
 ない	2.au
 食べ物のアレルギー	3.uy 1.n 5.xg
 今飲んでいる薬	1.7q 5.3w.6 1.17h
-たばこ	3.3vp
+たばこ	3.42p
 吸わない	4.1ni.i
 薬の説明書	1.17h 1.n 2.277 1.mo
-調剤薬局 すこやか	2.3vq 2.322 1 4.3vr
-のどの薬	2.3iv 1.n 1.17h
-1回1錠	1 1.a2 1 1.3vs
+調剤薬局 すこやか	2.42q 2.322 1 4.42r
+のどの薬	2.3qf 1.n 1.17h
+1回1錠	1 1.a2 1 1.42s
 飲み方	2.3w 1.93
-1日3回 毎食後	2.3uz 1 1.a2 1 3.3vt
+1日3回 毎食後	2.423 1 1.a2 1 3.42t
 熱を下げる薬	1.yb 1.1t 3.1bb 1.17h
 38度以上の時だけ	2 1.4d 2.1tr 1.n 1.b7 2.3c
-間隔	2.3pc
-6時間以上あける	1 2.14 2.1tr 3.3vu
+間隔	2.3ws
+6時間以上あける	1 2.14 2.1tr 3.42u
 眠くなることがあります。運転はお控えください。	2.ou 2.1h 2.9a 1.b 4.6.0 1 2.vm 1.5 1.w 2.325 4.f1 1
 ご不在連絡票	1.b3 2.149 2.tf 1.14a
 ひなた郵便局	3.1jl 2.319 1.31a
-お届け先	1.w 3.3vv
+お届け先	1.w 3.42v
 ご依頼主	1.b3 2.2bl 1.2vo
 ベトナム 母 様	4.2b 1 1.k9 1 1.12r
-お伺いした日時	1.w 2.3vw 2.2k.2 2.3vx
-6月17日 14時	2.3vy 3.3vz 1 3.3w0
-お荷物の種類	1.w 2.6b 1.n 2.37v
-国際小包	2.2cd 2.3w1
-郵便受けに入りませんでした。	4.3uh 1.3 8.3y.l 1
-お預かりしています。再配達をご希望の方はご連絡ください。	1.w 3.1no 5.2k.g 1 1.3w2 2.hj 1.1t 1.b3 2.2gt 1.n 1.93 1.5 1.b3 2.tf 4.f1 1
+お伺いした日時	1.w 2.42w 2.2k.2 2.42x
+6月17日 14時	2.42y 3.42z 1 3.430
+お荷物の種類	1.w 2.6b 1.n 2.3go
+国際小包	2.2cd 2.431
+郵便受けに入りませんでした。	4.41l 1.3 8.3y.l 1
+お預かりしています。再配達をご希望の方はご連絡ください。	1.w 3.1no 5.2k.g 1 1.39h 2.hj 1.1t 1.b3 2.2gt 1.n 1.93 1.5 1.b3 2.tf 4.f1 1
 保管期限	2.1t3 2.1zn
-6月24日	2.3vy 3.3w3
+6月24日	2.42y 3.432
 お会計票	1.w 2.186 1.14a
-ファミリーレストラン ポプラ	10.3w4 1 3.3w5
+ファミリーレストラン ポプラ	10.433 1 3.434
 テーブル	4.33x
 7番	1 1.18e
 人数	2.332
 4名様	1 1.27n 1.12r
 ハンバーグ 大盛り	5.1oz 1 3.oh
 1,080円	1 1 3 1.19h
-グラタン エビ抜き	4.3w6 1 2.1p0 2.1p3
+グラタン エビ抜き	4.435 1 2.1p0 2.1p3
 820円	3 1.19h
-日替わりランチ 2つ	4.3bt 3.38n 1 1 1.3w7
+日替わりランチ 2つ	4.3fk 3.3fi 1 1 1.436
 1,340円	1 1 3 1.19h
-ドリンクバー 4つ	4.1p5 2.1p6 1 1 1.3w7
+ドリンクバー 4つ	4.1p5 2.1p6 1 1 1.436
 720円	3 1.19h
-合計	2.3ve
+合計	2.378
 3,960円	1 1 3 1.19h
-内消費税	1.1zj 2.2ny 1.3cf
+内消費税	1.1zj 2.2ny 1.3kb
 360円	3 1.19h
 お会計はレジでお願いします。	1.w 2.186 1.5 2.17f 1.l 6.6p 1
 図書館利用カード	3.1ch 2.1nx 3.p7
-ひなた市立図書館	3.1jl 2.3w8 3.1ch
-貸出冊数	2.3w9 2.3wa
+ひなた市立図書館	3.1jl 2.437 3.1ch
+貸出冊数	2.438 2.439
 10冊まで	2 1.2n2 2.6d
-貸出期間	2.3w9 2.1tj
+貸出期間	2.438 2.1tj
 2週間	1 2.1tn
 延長	2.2cw
 1回だけ	1 1.a2 2.3c
-休館日	2.3wb 1.fp
+休館日	2.43a 1.fp
 月曜日	3.2tw
 本を汚したり、なくしたりした時は、すぐお知らせください。	1.gv 1.1t 2.1q7 2.1fn 1 3.10e 2.1fn 2.2k.2 1.b7 1.5 1 2.am 4.2jq 4.f1 1
 日向新聞	2.1po 2.1pg
-昭和四十六年四月十日	2.1i6 1.1lk 1.4b 1.4c 1.j7 4.3wc
+昭和四十六年四月十日	2.1i6 1.1lk 1.4b 1.4c 1.j7 4.43b
 ベトナムから留学生	4.2b 2.1c 3.jc
 温泉旅館「湯けむり」に下宿	2.kc 2.1o5 1 4.1o6 1 1.3 2.1v4
 ホアさん（十九）は、日本語を学ぶため、この春、日向町に来た。	2.1sn 2.6z 1 1.4b 1.c6 1 1.5 1 3.79 1.1t 2.15c 2.d6 1 2.1 1.13q 1 3.1o3 1.3 2.9k.2 1
 旅館の長女、千代さん（二十）と姉妹のように暮らしている。	2.1o5 1.n 2.1pp 1 2.1mq 2.6z 1 1.86 1.4b 1 1.2e 2.1pq 1.n 2.h0 1.3 6.1hq.6 1
 「桜がきれいです。千代ちゃんの歌もきれいです」と話す。	1 1.42 1.b 3.5q 2.d 1 2.1mq 3.rt 1.n 1.k7 1.r 3.5q 2.d 1 1.2e 2.ub 1
-緊急速報	2.1yw 2.3gc
-警戒レベル3 高齢者等避難	2.3gd 3.3wd 1 1 2.3we 1.1xn 1.3wf 2.1r7
-対象地域	2.3wg 2.3f4
-川沿いの地区	1.7h 2.3wh 1.n 2.3wi
+緊急速報	2.1yw 2.3o1
+警戒レベル3 高齢者等避難	2.3o2 3.43c 1 1 2.43d 1.1xn 1.43e 2.1r7
+対象地域	2.43f 2.3mv
+川沿いの地区	1.7h 2.43g 1.n 2.43h
 避難所	2.1r7 1.nf
 ひなた小学校 体育館	3.1jl 3.po 1 3.342
 危険な場所には近づかないでください。	2.10d 1.1b 2.77 1.3 1.5 10.23e.1g 1
-最新の情報を確認してください。	2.3wj 1.n 2.2ks 1.1t 2.1lg 6.2k.d 1
+最新の情報を確認してください。	2.3en 1.n 2.2ks 1.1t 2.1lg 6.2k.d 1
 自転車撤去のお知らせ	3.db 2.1sx 1.n 4.2jq
-ひなた市 道路課	3.1jl 1.1mh 1 2.29y 1.360
-撤去日時	2.1sx 2.3vx
-9月9日 10時	2.3wk 2.3wl 1 3.3wm
+ひなた市 道路課	3.1jl 1.1mh 1 2.29y 1.3a1
+撤去日時	2.1sx 2.42x
+9月9日 10時	2.43i 2.43j 1 3.43k
 撤去場所	2.1sx 2.77
 ひなた駅前	3.1jl 2.1df
 理由	2.1bw
-駐輪禁止区域のため	4.3wn 2.3wo 1.n 2.d6
+駐輪禁止区域のため	4.43l 2.43m 1.n 2.d6
 保管場所	2.1t3 2.77
-市役所うら 保管所	3.1kl 2.3vm 1 2.1t3 1.nf
+市役所うら 保管所	3.1kl 2.42m 1 2.1t3 1.nf
 保管料	2.1t3 1.1l2
 2,000円	1 1 3 1.19h
 受け取りに必要な物	4.1wk 1.3 2.hn 1.1b 1.hl
 鍵・身分証明書	1.mq 1 2.1ns 2.mn 1.mo
 お部屋のご案内	1.w 2.k2 1.n 1.b3 2.ed
-みなみ不動産	3.3sv 3.3qh
+みなみ不動産	3.407 3.3xw
 A号室	1 1.1qx 1.1ty
 家賃 38,000円	2.kl 1 2 1 3 1.19h
 駅から	1.8 2.1c
-徒歩4分	2.2gu 2.3wp
+徒歩4分	2.2gu 2.43n
 敷金 / 礼金	2.1c3 1 1 1 2.1c4
-1か月 / なし	3.3wq 1 1 1 2.au
+1か月 / なし	3.43o 1 1 1 2.au
 条件	2.2fx
 保証人が必要	2.1tz 1.11 1.b 2.hn
 B号室	1 1.1qx 1.1ty
 家賃 32,000円	2.kl 1 2 1 3 1.19h
-徒歩15分	2.2gu 3.3wr
-1か月 / 1か月	3.3wq 1 1 1 3.3wq
+徒歩15分	2.2gu 3.43p
+1か月 / 1か月	3.43o 1 1 1 3.43o
 管理費	2.2qy 1.2kq
-月々 3,000円	2.3vc 1 1 1 3 1.19h
-ペア宿泊券	2.3ws 2.1uy 1.1uz
+月々 3,000円	2.42e 1 1 1 3 1.19h
+ペア宿泊券	2.43q 2.1uy 1.1uz
 温泉旅館 湯けむり	2.kc 2.1o5 1 4.1o6
-一泊二食付き	2.3wt 2.3wu 2.238
-12月20日	3.3wv 3.3ww
-チェックイン	6.3hz
-15時から	3.3wx 2.1c
+一泊二食付き	2.43r 2.43s 2.238
+12月20日	3.43t 3.43u
+チェックイン	6.3pk
+15時から	3.43v 2.1c
 チェックアウト	4.30a 3.30b
-10時まで	3.3wm 2.6d
-土曜日と祝日の前の日は使えません。	3.nc 1.2e 2.3wy 1.n 1.4s 1.n 1.fp 1.5 5.199.11 1
-賃貸借契約書	3.3wz 2.1by 1.mo
+10時まで	3.43k 2.6d
+土曜日と祝日の前の日は使えません。	3.nc 1.2e 2.43w 1.n 1.4s 1.n 1.fp 1.5 5.199.11 1
+賃貸借契約書	3.43x 2.1by 1.mo
 ひなた荘	4.2j8
-物件名	2.3uq 1.27n
+物件名	2.41u 1.27n
 ひなた荘 201号室	4.2j8 1 3 1.1qx 1.1ty
-4月1日から1年間	2.3uy 2.3uz 2.1c 3.3x0
+4月1日から1年間	2.422 2.423 2.1c 3.43y
 家賃	2.kl
-月々 16,000円	2.3vc 1 2 1 3 1.19h
+月々 16,000円	2.42e 1 2 1 3 1.19h
 敷金	2.1c3
 禁止事項	2.2g7 2.2y6
-夜九時以降の楽器	1.8b 2.at 2.3x1 1.n 2.2y7
-借主	2.3x2
-貸主	2.3x3
+夜九時以降の楽器	1.8b 2.at 2.3fb 1.n 2.2y7
+借主	2.43z
+貸主	2.440
 田中 千代	2.1i7 1 2.1mq
 詐欺に注意！	2.10k 1.3 2.12v 1
-ひなた警察署	3.1jl 2.109 1.3x4
+ひなた警察署	3.1jl 2.109 1.441
 こんな電話は詐欺です	3.qf 2.4v 1.5 2.10k 2.d
 「今日中に払ってください」	1 3.16e 1.3 7.k8.d 1
 「電子マネーで払ってください」	1 2.1vf 3.1vg 1.l 7.k8.d 1
@@ -14202,19 +15217,19 @@ B号室	1 1.1qx 1.1ty
 試験のご案内	2.1pk 1.n 1.b3 2.ed
 第二種電気工事士	1.26m 1.86 1.26n 5.26o
 学科試験	2.26r 2.1pk
-10月・50問・2時間	3.3x5 1 2 1.26t 1 1 2.14
+10月・50問・2時間	3.442 1 2 1.26t 1 1 2.14
 技能試験	2.26s 2.1pk
-12月・1問・40分	3.3wv 1 1 1.26t 1 3.3x6
-持ち物	3.3x7
+12月・1問・40分	3.43t 1 1 1.26t 1 3.443
+持ち物	3.444
 受験票・鉛筆・消しゴム・時計	2.1vv 1.14a 1 2.1c8 1 4.ge 1 2.1s
-工具は各自で用意	2.28s 1.5 2.3x8 1.l 2.34y
+工具は各自で用意	2.28s 1.5 2.445 1.l 2.34y
 電卓は使えません。	2.2ee 1.5 5.199.11 1
 年賀状	3.1we
 あけましておめでとうございます	15.1ka
-昨年は大変お世話になりました。	2.3x9 1.5 2.ei 3.1t9 1.3 5.1h.1 1
+昨年は大変お世話になりました。	2.446 1.5 2.ei 3.1t9 1.3 5.1h.1 1
 今年もよろしくお願いします。	2.kb 1.r 10.70 1
-元旦	2.3xa
-一通目の手紙	2.3xb 1.8o 1.n 2.pk
+元旦	2.447
+一通目の手紙	2.38k 1.8o 1.n 2.pk
 昭和四十七年五月	2.1i6 1.1lk 1.4b 1.1vy 1.j7 2.34w
 千代ちゃんへ	2.1mq 3.rt 1.78
 お元気ですか。私は元気です。	1.w 2.18 2.d 1.7 1 1.q 1.5 2.18 2.d 1
@@ -14222,106 +15237,106 @@ B号室	1 1.1qx 1.1ty
 千代ちゃんが教えてくれた歌を、妹に歌っています。	2.1mq 3.rt 1.b 6.7n.12 1.k7 1.1t 1 1.1pw 1.3 6.k6.g 1
 桜の頃に、また行きます。待っていてください。	1.42 1.n 1.qx 1.3 1 2.75 4.59.0 1 9.1u.2n 1
 ホアより	2.1sn 2.9g
-合否結果通知書	2.3xc 2.1yu 2.1tm 1.mo
-日本語能力試験	3.79 2.37p 2.1pk
-文字・語彙・文法	2.31q 1 2.3xd 1 2.3xe
-読解	2.3xf
-聴解	2.37q
-総合得点	2.3vo 2.3xg
+合否結果通知書	2.448 2.1yu 2.1tm 1.mo
+日本語能力試験	3.79 2.3bo 2.1pk
+文字・語彙・文法	2.31q 1 2.449 1 2.44a
+読解	2.44b
+聴解	2.3bp
+総合得点	2.42o 2.44c
 合格	2.1xa
 履歴書	2.1xg 1.mo
-現住所	3.3xh
-ひなた市日の出町1-5	3.1jl 1.1mh 4.3v2 1 1 1
-学歴	2.3xi
+現住所	3.44d
+ひなた市日の出町1-5	3.1jl 1.1mh 4.426 1 1 1
+学歴	2.44e
 ひなた日本語学校 卒業見込み	3.1jl 3.79 2.7a 1 2.ur 3.284
-職歴	2.3xj
-アルバイト（接客・配達）	5.xh 1 2.3xk 1 2.hj 1
+職歴	2.44f
+アルバイト（接客・配達）	5.xh 1 2.44g 1 2.hj 1
 資格	2.20k
-日本語能力試験 合格	3.79 2.37p 2.1pk 1 2.1xa
+日本語能力試験 合格	3.79 2.3bo 2.1pk 1 2.1xa
 志望動機	2.1ax 2.1ay
 日本とベトナムをつなぐ仕事がしたいからです。	2.u6 1.2e 4.2b 1.1t 3.27f 2.bw 1.b 3.2k.15 2.1c 2.d 1
 本人希望	2.1iy 2.2gt
 特になし	2.1nb 2.au
 採用通知書	2.1ya 2.1tm 1.mo
-ひなた電設株式会社	5.1xk 4.3xl
-厳正な選考の結果、採用を決定いたしました。	2.3xm 1.1b 2.3xn 1.n 2.1yu 1 2.1ya 1.1t 2.3xo 6.1lc.1 1
+ひなた電設株式会社	5.1xk 4.44h
+厳正な選考の結果、採用を決定いたしました。	2.44i 1.1b 2.44j 1.n 2.1yu 1 2.1ya 1.1t 2.44k 6.1lc.1 1
 入社日	2.1ys 1.fp
-研修	2.3tc
-2月から週二日	2.3xp 2.1c 1.1ji 2.2v0
-同封の書類をご返送ください。	2.3xq 1.n 2.1lh 1.1t 1.b3 2.3xr 4.f1 1
-雇用契約書	2.3xs 2.1by 1.mo
-職種	2.3xt
+研修	2.40n
+2月から週二日	2.44l 2.1c 1.1ji 2.2v0
+同封の書類をご返送ください。	2.44m 1.n 2.1lh 1.1t 1.b3 2.44n 4.f1 1
+雇用契約書	2.44o 2.1by 1.mo
+職種	2.44p
 電気設計・制御・通訳	2.uj 2.20n 1 2.20p 1 2.1te
-勤務時間	2.3xu 2.14
+勤務時間	2.44q 2.14
 休憩	2.1ro
-60分	3.3xv
+60分	3.44r
 休日	2.344
-土・日・祝日	1.30u 1 1.fp 1 2.3wy
-試用期間	2.3xw 2.1tj
-3か月	3.3xx
-給与	2.3xy
-月給 215,000円	2.3xz 1 3 1 3 1.19h
-交通費	2.3i3 1.2kq
-全額支給	2.2yo 2.3y0
+土・日・祝日	1.30u 1 1.fp 1 2.43w
+試用期間	2.44s 2.1tj
+3か月	3.44t
+給与	2.44u
+月給 215,000円	2.44v 1 3 1 3 1.19h
+交通費	2.3po 1.2kq
+全額支給	2.2yo 2.44w
 有給休暇	2.2tx 2.2w3
-半年後に10日	2.1f9 1.cs 1.3 3.3y1
-御見積書	1.3y2 3.1z5
+半年後に10日	2.1f9 1.cs 1.3 3.44x
+御見積書	1.44y 3.1z5
 LED照明器具 1台	3 2.20z 2.27d 1 1 1.2ct
 12,000円	2 1 3 1.19h
-送料	2.3y3
+送料	2.44z
 1,500円	1 1 3 1.19h
-合計金額	2.3ve 2.1za
+合計金額	2.378 2.1za
 120,000円	3 1 3 1.19h
-発行から30日	2.3y4 2.1c 3.3y5
+発行から30日	2.450 2.1c 3.451
 卒業証書	2.ur 2.1zu
 ひなた日本語学校	3.1jl 3.79 2.7a
 %t 殿	2.tj 1 1.1zv
 本校の課程を修了したことを証します。	2.1zw 1.n 2.1zx 1.1t 2.1zy 2.2k.2 2.9a 1.1t 4.1zz.0 1
-校長 印	2.3y6 1 1.12s
+校長 印	2.452 1 1.12s
 リンの手帳	2.vj 1.n 2.19r
 次の案内人へ	1.1q 1.n 2.ed 1.11 1.78
 一、笑って手を振ること。	1.b9 1 3.b2.5 1.de 1.1t 2.11j 2.9a 1
-二、答えを言いすぎないこと。	1.86 1 2.2ko 1.1t 6.3o.4p 2.9a 1
+二、答えを言いすぎないこと。	1.86 1 2.2ko 1.1t 6.3o.4t 2.9a 1
 三、困った時は、一緒に困ること。	1.4a 1 3.fc.2 1.b7 1.5 1 2.65 1.3 2.fc 2.9a 1
 %tさん、あとはよろしくね。	2.tj 2.6z 1 2.85 1.5 4.1kj 1.z 1
-二枚目の写真	3.3y7 1.n 2.5s
-千代とホア、日向にて。	2.1mq 1.2e 2.1sn 1 2.1po 2.3vn 1
-令和九年 春	1 1.3y8 1.c6 1.j7 1 1.13q
-仮社員証	1.3y9 2.2hs 1.1n7
-所属	2.3ya
+二枚目の写真	3.453 1.n 2.5s
+千代とホア、日向にて。	2.1mq 1.2e 2.1sn 1 2.1po 2.42n 1
+令和九年 春	1 1.454 1.c6 1.j7 1 1.13q
+仮社員証	1.455 2.2hs 1.1n7
+所属	2.456
 技術部	2.1xm 1.1z0
-勤務	2.3xu
+勤務	2.44q
 平日 13:00〜17:00	2.2ns 1 2 1 2 1 2 1 2
 できること	3.81 2.9a
-設計・測定補助・制御盤・記録	2.20n 1 2.20o 2.3yb 1 2.20p 1.fx 1 2.1j0
+設計・測定補助・制御盤・記録	2.20n 1 2.20o 2.457 1 2.20p 1.fx 1 2.1j0
 できないこと	4.81.i 2.9a
 壁の中などの配線工事	1.20l 1.n 1.bo 2.tt 1.n 2.20m 2.6u
-危険予知活動表	2.10d 2.3yc 2.3yd 1.2ck
+危険予知活動表	2.10d 2.458 2.459 1.2ck
 作業	2.20w
 照明の交換	2.20z 1.n 2.1z1
 どんな危険	3.52 2.10d
 脚立が傾いて落ちる	2.20x 1.b 3.212.5 3.zb
-対策	2.3ua
-二人で作業、一人が支える	2.o7 1.l 2.20w 1 2.js 1.b 3.3ye
+対策	2.35o
+二人で作業、一人が支える	2.o7 1.l 2.20w 1 2.js 1.b 3.45a
 今日の目標	2.1d 1.n 2.1a
 足元確認よし！	2.67 2.1lg 2.1o 1
 札	1.26d
-投入禁止	2.3yf 2.2g7
+投入禁止	2.35t 2.2g7
 作業中	2.20w 1.bo
 作業者	2.20w 1.1xn
 黒木・%t	2.1hb 1 2.tj
 時間	2.14
-この札は、本人以外は外さないこと。	2.1 1.26d 1.5 1 2.1iy 2.3ok 1.5 4.2av.i 2.9a 1
+この札は、本人以外は外さないこと。	2.1 1.26d 1.5 1 2.1iy 2.3w1 1.5 4.2av.i 2.9a 1
 単線結線図	5.22n
-南町ビル	2.3yg 2.1iq
-受電	2.3yh
+南町ビル	2.45b 2.1iq
+受電	2.36z
 三相 6600V	2.2cc 1 4 1
 変圧器	3.22s
 主ブレーカー	1.2vo 5.221
 一階コンセント	2.2jj 5.1hl
 二階エアコン	2.6c 4.ul
 非常照明	2.2da 2.20z
-月次点検表	2.3tg 2.2bh 1.2ck
+月次点検表	2.40r 2.2bh 1.2ck
 電気主任技術者 水野	2.uj 2.23b 2.1xm 1.1xn 1 2.1j1
 電圧 R・S・T	2.23l 1 1 1 1 1 1
 204・203・204V	3 1 3 1 3 1
@@ -14331,23 +15346,23 @@ LED照明器具 1台	3 2.20z 2.27d 1 1 1.2ct
 52℃（先月 51℃）	2 2 2.lw 1 2 2
 二号変圧器 温度	1.86 1.1qx 3.22s 1 2.23n
 68℃（先月 56℃）	2 2 2.lw 1 2 2
-異音・異臭	2.3yi 1 2.3yj
+異音・異臭	2.45c 1 2.45d
 事故報告書	2.10a 2.1z9 1.mo
 いつ	2.6r
-18日 23時ごろ	3.3yk 1 3.3yl 2.18f
+18日 23時ごろ	3.45e 1 3.45f 2.18f
 どこで	2.k 1.l
 川南冷蔵 冷凍機二号	2.24n 2.22i 1 2.24o 1.24p 1.86 1.1qx
 何が	1.aa 1.b
-欠相により停止	2.3ym 3.3yn 2.24q
+欠相により停止	2.3c5 3.45g 2.24q
 原因	2.22f
 端子の緩みによる発熱で、ヒューズが溶断	2.1hj 1.n 2.24h 3.24i 2.24j 1.l 1 4.24d 1.b 2.24k
-処置	2.3yo
+処置	2.45h
 ヒューズ交換、端子の増し締め	4.24d 2.1z1 1 2.1hj 1.n 2.1pa 2.2d6
-再発防止	2.3yp 2.28u
+再発防止	2.38u 2.28u
 半年ごとに端子を点検	2.1f9 2.2e1 1.3 2.1hj 1.1t 2.2bh
-議事録	3.3yq
-ゆけむり旅館 庭園照明	4.3tn 2.1o5 1 2.3yr 2.20z
-決定	2.3xo
+議事録	3.3d3
+ゆけむり旅館 庭園照明	4.40y 2.1o5 1 2.45i 2.20z
+決定	2.44k
 光の色は電球色にする	1.25k 1.n 1.90 1.5 2.1i8 1.90 1.3 2.2k
 予算は変更なし	2.25m 1.5 2.1h6 2.au
 宿題（%t）	2.oi 1 2.tj 1
@@ -14355,15 +15370,15 @@ LED照明器具 1台	3 2.20z 2.27d 1 1 1.2ct
 宿題（女将）	2.oi 1 2.1pu 1
 桜の木の位置を図にする	1.42 1.n 1.12w 1.n 2.2eh 1.1t 1.2gz 1.3 2.2k
 停電のお知らせ	2.1r5 1.n 4.2jq
-日時	2.3vx
-20日 23:00〜24:00	3.3ww 1 2 1 2 1 2 1 2
+日時	2.42x
+20日 23:00〜24:00	3.43u 1 2 1 2 1 2 1 2
 場所	2.77
 商店街のお店 全部	3.o 1.n 2.2ht 1 2.d9
 お願い	3.a6
 冷蔵庫の扉を開けないでください	3.1yx 1.n 1.280 1.1t 9.1hx.1g
-パソコンは前もって切ってください	4.1be 1.5 4.3ys 7.e3.d
+パソコンは前もって切ってください	4.1be 1.5 4.45j 7.e3.d
 ご迷惑をおかけしますが、よろしくお願いいたします。	10.6t 1.b 1 4.1kj 3.a6 5.1lc.0 1
-年次点検 工程表	2.3tx 2.2bh 1 2.3tt 1.2ck
+年次点検 工程表	2.414 2.2bh 1 2.36a 1.2ck
 作業責任者 水野	2.20w 2.1ir 1.1xn 1 2.1j1
 停電・検電・接地	2.1r5 1 2.1yp 1 2.21v
 絶縁抵抗の測定	2.2b4 2.2b5 1.n 2.20o
@@ -14372,24 +15387,24 @@ LED照明器具 1台	3 2.20z 2.27d 1 1 1.2ct
 復電	2.287
 当番 引き継ぎ書	2.29n 1 4.29l 1.mo
 今の状況	1.7q 1.n 2.244
-全現場、異常なし	1.3yt 2.1go 1 2.rb 2.au
+全現場、異常なし	1.45k 2.1go 1 2.rb 2.au
 残っている仕事	5.141.6 2.bw
 小学校の電球 二個	3.po 1.n 2.1i8 1 1.86 1.fn
 注意	2.12v
-川南冷蔵の二号機、音を確認中	2.24n 2.22i 1.n 1.86 2.3yu 1 1.qw 1.1t 2.1lg 1.bo
+川南冷蔵の二号機、音を確認中	2.24n 2.22i 1.n 1.86 2.45l 1 1.qw 1.1t 2.1lg 1.bo
 連絡先	2.tf 1.6k
 一番に西川、次に黒木	2.5c 1.3 2.1y8 1 2.mv 2.1hb
 電気工事士免状	5.26o 2.2a1
 第二種	1.26m 1.86 1.26n
-住宅や小さな店の電気工事ができます。	2.3ur 1.8u 3.1fy 1.5e 1.n 2.uj 2.6u 1.b 4.81.0 1
+住宅や小さな店の電気工事ができます。	2.41v 1.8u 3.1fy 1.5e 1.n 2.uj 2.6u 1.b 4.81.0 1
 作業の時は、必ず持っていること。	2.20w 1.n 1.b7 1.5 1 2.ya 5.b0.6 2.9a 1
-竣工検査記録	2.3u3 2.2bc 2.1j0
+竣工検査記録	2.36r 2.2bc 2.1j0
 桜の照明	1.42 1.n 2.20z
 庭のコンセント	1.l3 1.n 5.1hl
 門灯	2.2b6
 接地抵抗（D種）	2.21v 2.2b5 1 1 1.26n 1
 漏電遮断器	5.2d0
-動作よし	2.3yv 2.1o
+動作よし	2.45m 2.1o
 作業のお知らせ	2.20w 1.n 4.2jq
 大きな音	3.1hr 1.qw
 10:00〜11:30 だけ	2 1 2 1 2 1 2 1 2.3c
@@ -14403,14 +15418,14 @@ LED照明器具 1台	3 2.20z 2.27d 1 1 1.2ct
 基本料金	2.1lu 2.183
 860円	3 1.19h
 支払期限	2.2gh 2.1zn
-5月20日	2.3uv 3.3ww
-期限を過ぎると、送電を止めることがあります。	2.1zn 1.1t 3.v6 1.2e 1 2.3yw 1.1t 3.rp 2.9a 1.b 4.6.0 1
+5月20日	2.41z 3.43u
+期限を過ぎると、送電を止めることがあります。	2.1zn 1.1t 3.v6 1.2e 1 2.45n 1.1t 3.rp 2.9a 1.b 4.6.0 1
 コンビニ、銀行、郵便局で払えます。	4.1bf 1 2.19k 1 2.319 1.31a 1.l 4.wn.0 1
-間取り図と初期費用	3.2gy 1.2gz 1.2e 2.3yx 2.2ae
-南不動産	1.2gw 3.3qh
-マンションひなた三〇三号室	5.3yy 3.1jl 1.4a 1.31h 1.4a 1.1qx 1.1ty
-1LDK 38平米	1 3 1 2 2.3yz
-洋室	2.3z0
+間取り図と初期費用	3.2gy 1.2gz 1.2e 2.45o 2.2ae
+南不動産	1.2gw 3.3xw
+マンションひなた三〇三号室	5.45p 3.1jl 1.4a 1.31h 1.4a 1.1qx 1.1ty
+1LDK 38平米	1 3 1 2 2.45q
+洋室	2.45r
 6畳	1 1.2gr
 居間と台所	2.2h1 1.2e 2.2h3
 10畳	2 1.2gr
@@ -14419,44 +15434,44 @@ LED照明器具 1台	3 2.20z 2.27d 1 1 1.2ct
 仲介手数料	2.2h4 3.19b
 3,500円	1 1 3 1.19h
 24,500円	2 1 3 1.19h
-楽器、ペット不可。	2.2y7 1 3.2y8 2.3z1 1
+楽器、ペット不可。	2.2y7 1 3.2y8 2.45s 1
 転居届	2.2h5 1.1kq
-グエン・%t	3.3z2 1 2.tj
+グエン・%t	3.45t 1 2.tj
 新しい住所	3.6x 2.hd
-マンションひなた三〇三	5.3yy 3.1jl 1.4a 1.31h 1.4a
+マンションひなた三〇三	5.45p 3.1jl 1.4a 1.31h 1.4a
 今までの住所	1.7q 2.6d 1.n 2.hd
 ひなた荘二〇一	4.2j8 1.86 1.31h 1.b9
 引っ越した日から十四日以内に届けてください。	5.1ut.2 1.fp 2.1c 3.2g9 2.1ib 1.3 7.nv.d 1
 在留カード、印鑑	5.1kk 1 2.1li
-中古一戸建て	2.3uf 4.3z3
-価格	2.3z4
+中古一戸建て	2.41j 4.45u
+価格	2.45v
 240万円	3 1.1bv 1.19h
-築年数	1.2ic 2.3z5
+築年数	1.2ic 2.45w
 52年	2 1.j7
-構造	2.3z6
+構造	2.45x
 木造二階建て	2.2id 2.6c 2.2ie
-土地	2.3z7
-132平米	3 2.3yz
-庭に柿の木あり。井戸あり。	1.l3 1.3 3.2yc 2.3z8 1 2.3z9 2.3z8 1
-要修理：床、配線、壁。	1.3vk 2.2lq 1 1.1tv 1 2.20m 1 1.20l 1
+土地	2.45y
+132平米	3 2.45q
+庭に柿の木あり。井戸あり。	1.l3 1.3 3.2yc 2.45z 1 2.460 2.45z 1
+要修理：床、配線、壁。	1.42k 2.2lq 1 1.1tv 1 2.20m 1 1.20l 1
 大事に住んでくださる方を探しています。	2.cn 1.3 7.ck.d 1.93 1.1t 6.4t.g 1
 制御盤仕様書	2.20p 1.fx 3.2c4
 ハイフォン工場	5.20i 2.1au
-用途	2.3za
-コンベヤー二台	5.3ts 1.86 1.2ct
+用途	2.461
+コンベヤー二台	5.412 1.86 1.2ct
 電源	2.240
 三相 380V 50Hz	2.2cc 1 3 1 1 2 2
 モーター	4.24b
 3.7kW 二台	1 1 1 2 1 1.86 1.2ct
 制御電圧	2.20p 2.23l
-直流 24V	2.3zb 1 2 1
+直流 24V	2.462 1 2 1
 非常停止	2.2da 2.24q
 三か所	1.4a 2.29s
-設置場所	2.3zc 2.77
+設置場所	2.463 2.77
 未記入	1.2i7 2.1kt
 周囲温度	2.28b 2.23n
 線の色	1.10u 1.n 1.90
-梱包明細書	5.3zd
+梱包明細書	5.464
 ひなた電設	5.1xk
 品名	2.2dq
 制御盤 一台	2.20p 1.fx 1 1.b9 1.2ct
@@ -14467,13 +15482,13 @@ LED照明器具 1台	3 2.20z 2.27d 1 1 1.2ct
 上に物を載せないこと。	1.ma 1.3 1.hl 1.1t 4.2cl.i 2.9a 1
 濡らさないこと。	5.241.i 2.9a 1
 倒さないこと。	4.350.i 2.9a 1
-開梱後、すぐに乾燥剤を取り出してください。	3.3ze 1 2.am 1.3 2.r2 1.2di 1.1t 9.3rm.d 1
+開梱後、すぐに乾燥剤を取り出してください。	3.465 1 2.am 1.3 2.r2 1.2di 1.1t 9.3yy.d 1
 熱中症を防ぐために	2.2dv 1.17k 1.1t 2.27v 2.d6 1.3
 ひなた電設 安全係	5.1xk 1 2.1xp 1.2fp
-暑さ指数	1.gh 1.wm 2.3tm
+暑さ指数	1.gh 1.wm 2.40x
 すること	2.2k 2.9a
-二十五未満	1.86 1.4b 1.d3 2.3zf
-こまめに水を飲む	3.3zg 1.3 1.4g 1.1t 2.3w
+二十五未満	1.86 1.4b 1.d3 2.466
+こまめに水を飲む	3.467 1.3 1.4g 1.1t 2.3w
 二十五から二十八	1.86 1.4b 1.d3 2.1c 1.86 1.4b 1.an
 一時間ごとに休む	3.ue 2.2e1 1.3 2.gq
 二十八以上	1.86 1.4b 1.an 2.1tr
@@ -14485,23 +15500,23 @@ LED照明器具 1台	3 2.20z 2.27d 1 1 1.2ct
 海外技術係 係長	2.143 2.1xm 1.2fp 1 2.2fq
 ベトナム語、日本語	5.ss 1 3.79
 腕を上げて！	1.1vs 1.1t 3.2z.5 1
-腕を横に広げて！	1.1vs 1.1t 1.1vn 1.3 3.3zh.5 1
+腕を横に広げて！	1.1vs 1.1t 1.1vn 1.3 3.468.5 1
 頭を触って！	1.8k 1.1t 3.21y.5 1
 体を前に曲げて！	1.185 1.1t 1.4s 1.3 3.2pw.5 1
-右足を上げて！	2.3zi 1.1t 3.2z.5 1
+右足を上げて！	2.469 1.1t 3.2z.5 1
 左足を上げて！	2.302 1.1t 3.2z.5 1
-しゃがんで！	5.3zj.5 1
-ジャンプして！	4.3hh 2.2k.5 1
-右手を振って！	2.3zk 1.1t 3.11j.5 1
+しゃがんで！	5.46a.5 1
+ジャンプして！	4.3p3 2.2k.5 1
+右手を振って！	2.46b 1.1t 3.11j.5 1
 回って！	3.r5.5 1
-汗をかく	1.3df 1.1t 2.1in
+汗をかく	1.3l9 1.1t 2.1in
 あいりちゃん	3.2j1 3.rt
 なるほど！ありがとう！	4.sq 1 5.21 1
 ラーメンを一つください。	4.5f 1.1t 2.zg 4.f1 1
 へい、お待ち！	1.78 1.y 1 3.cv 1
 コーヒーとケーキをお願いします。	4.3u 1.2e 3.kr 1.1t 6.6p 1
 水で手を洗います。	1.4g 1.l 1.de 1.1t 4.1jv.0 1
-切符を二枚ください。	2.p5 1.1t 2.3zl 4.f1 1
+切符を二枚ください。	2.p5 1.1t 2.46c 4.f1 1
 ただいま。	4.1lt 1
 です。お願いします！	2.d 1 6.6p 1
 駅	1.8
@@ -14510,16 +15525,16 @@ LED照明器具 1台	3 2.20z 2.27d 1 1 1.2ct
 神社	2.yt
 コンビニ	4.1bf
 銀行	2.19k
-お風呂屋さん	4.3zm 2.6z
+お風呂屋さん	4.46d 2.6z
 さん、郵便です！	2.6z 1 2.319 2.d 1
-サーモン	4.3zn
-玉子	2.3zo
+サーモン	4.46e
+玉子	2.46f
 です。	2.d 1
-髪を染める	1.t8 1.1t 3.3zp
+髪を染める	1.t8 1.1t 3.46g
 髪	1.t8
 おやすみなさい。	7.vz 1
 こんばんは！	5.t5 1
-ほんじつきゅうぎょう	10.3zq
+ほんじつきゅうぎょう	10.46h
 お風呂	3.fg
 ご縁	2.131
 お知らせ	4.2jq
@@ -14550,17 +15565,17 @@ LED照明器具 1台	3 2.20z 2.27d 1 1 1.2ct
 円	1.19h
 ください。	4.f1 1
 袋もお願いします。	1.1ci 1.r 6.6p 1
-袋はいりません。	7.3jt 1
+袋はいりません。	7.3rd 1
 袋	1.1ci
 温める	3.hz
 ありがとうございました。	11.1jx 1
 味噌	2.m5
-豚骨	2.3zr
+豚骨	2.46i
 硬め	2.xc
 普通	2.xa
 柔らかめ	4.xd
 チャーシュー	6.xj
-メンマ	3.3zs
+メンマ	3.46j
 と	1.2e
 へ	1.78
 を	1.1t
@@ -14569,25 +15584,25 @@ LED照明器具 1台	3 2.20z 2.27d 1 1 1.2ct
 で	1.l
 は	1.5
 の	1.n
-海の浜	1.bq 1.n 1.3zt
-緑山	2.3zu
-中央町	3.3zv
-桜川	2.3zw
-北野	2.3zx
-南口	2.3zy
+海の浜	1.bq 1.n 1.46k
+緑山	2.46l
+中央町	3.46m
+桜川	2.46n
+北野	2.46o
+南口	2.46p
 一枚	2.h2
-二枚	2.3zl
+二枚	2.46c
 三枚	2.15x
-四枚	2.3zz
+四枚	2.46q
 子供	2.kv
 大人	2.14t
 一番線	3.11b
 二番線	3.1kf
 三番線	3.10t
-四番線	3.400
+四番線	3.46r
 海がきれいですね。	1.bq 1.b 3.5q 2.d 1.z 1
 ドン	2.335
-カッ	2.401
+カッ	2.46s
 毎日学校へ行きます。	2.25 2.7a 1.78 4.59.0 1
 朝ごはんを食べます。	1.mz 3.16b 1.1t 4.4l.0 1
 図書館で本を読みます。	3.1ch 1.l 1.gv 1.1t 4.je.0 1
@@ -14604,11 +15619,11 @@ LED照明器具 1台	3 2.20z 2.27d 1 1 1.2ct
 母に電話をかけます。	1.k9 1.3 2.4v 1.1t 4.1qe.0 1
 雨が降っています。	1.fo 1.b 6.23y.g 1
 おにぎりは温めてください。	4.1s2 1.5 7.hz.d 1
-醤油ラーメン、麺は硬め、卵とチャーシューのせ、のり抜き！	2.1jp 4.5f 1 1.x4 1.5 2.xc 1 1.ob 1.2e 6.xj 2.c3 1 2.402 2.1p3 1
+醤油ラーメン、麺は硬め、卵とチャーシューのせ、のり抜き！	2.1jp 4.5f 1 1.x4 1.5 2.xc 1 1.ob 1.2e 6.xj 2.c3 1 2.46t 2.1p3 1
 麺は普通！	1.x4 1.5 2.xa 1
-まもなく、二番線に、海の浜行きの電車がまいります。	4.2u3 1 3.1kf 1.3 1 1.bq 1.n 1.3zt 2.2tf 1.n 2.1k 1.b 5.2u4 1
+まもなく、二番線に、海の浜行きの電車がまいります。	4.2u3 1 3.1kf 1.3 1 1.bq 1.n 1.46k 2.2tf 1.n 2.1k 1.b 5.2u4 1
 燃えるゴミの日です。	5.uu 1.n 1.fp 2.d 1
-大人二枚と子供一枚お願いします。	2.14t 2.3zl 1.2e 2.kv 2.h2 6.6p 1`;
+大人二枚と子供一枚お願いします。	2.14t 2.46c 1.2e 2.kv 2.h2 6.6p 1`;
   const T = D.split('\n').map(d => { const c = d.split('|'); return c.length > 2 ? { w: c[0], r: c[1], n: c[2] } : { w: c[0], r: c[0], n: c[1] }; });
   const CAU = new Map(), MAT = new Map(); let dai = 1;
   const datMat = (s, i, f, uu) => { if (!s || (MAT.has(s) && !uu)) return; MAT.set(s, [i, f]); dai = Math.max(dai, [...s].length); };
