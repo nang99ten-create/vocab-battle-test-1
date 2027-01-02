@@ -44,7 +44,7 @@
 
     /* ---------- lưới từng ô, xa thì thưa ---------- */
     const dt = hoaDat(muc), tLop = new T.DataTexture(lop, L, L), tMau = new T.DataTexture(mau, L, L); for (const t of [tLop, tMau]) { t.magFilter = T.LinearFilter; t.minFilter = T.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = 4; } tMau.colorSpace = T.SRGBColorSpace;
-    const U = { tLop: { value: tLop }, tMau: { value: tMau }, tCt: { value: dt.ct }, tPh: { value: dt.ph }, mDat: { value: new Color(o.mauDat || '#5b4734') }, mNhua: { value: new Color(o.mauNhua || '#4a4a4c') }, mBt: { value: new Color(o.mauBt || '#8d8a82') }, nhiet: CT.nhiet, uot: { value: o.uot ?? .6 } };
+    const U = { tLop: { value: tLop }, tMau: { value: tMau }, tCt: { value: dt.ct }, tPh: { value: dt.ph }, mDat: { value: new Color(o.mauDat || '#5b4734') }, mNhua: { value: new Color(o.mauNhua || '#4a4a4c') }, mBt: { value: new Color(o.mauBt || '#8d8a82') }, nhiet: CT.nhiet, uot: { value: o.uot ?? .26 } };
     const vl = new T.MeshStandardMaterial({ roughness: 1, metalness: 0, envMapIntensity: .5 });
     vl.onBeforeCompile = s => { Object.assign(s.uniforms, U);
       s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute float aCh;varying vec3 vW;varying float vCh;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvW=(modelMatrix*vec4(position,1.)).xyz;vCh=aCh;');
@@ -58,7 +58,7 @@ vec2 gb=abs(fract(vW.xz/4.)-.5);cb*=.72+.5*c3.r;cb*=1.-.28*smoothstep(.47,.5,abs
 vec3 k9=mix(cc,cd,da);k9=mix(k9,cb,bt);k9=mix(k9,cn,ng);k9*=.82+c3.g*.45;float ch=clamp(vCh*(.55+c2.g),0.,1.);k9=mix(k9,vec3(.045,.038,.032)*(.5+c1.g*1.4),ch);
 gAm=clamp(lp.a*1.5-c1.g*.75-gXa*.1,0.,1.);gAm=smoothstep(.25,.6,gAm);gNhua=max(ng,bt);gDat=max(da,ch);
 /* vừa tạnh mưa: nước đọng thành vũng ở chỗ phẳng, quanh vũng mặt đường còn ẩm bóng. Hoa văn theo tọa độ thật nên không vũng nào giống vũng nào */
-if(uot>0.){vec3 n9=normalize(cross(dFdx(vW),dFdy(vW)));float ph=smoothstep(.975,.998,abs(n9.y)),nn=nU(vW.xz*.07)*.5+nU(vW.xz*.27+7.)*.3+nU(vW.xz*.95+3.)*.14+c1.g*.09,nen=mix(.0,.62,gDat)*(1.-gNhua)+gNhua;nen=mix(nen,1.,smoothstep(.9,1.,gNhua));float vu=smoothstep(.7-uot*.13*nen,.735-uot*.11*nen,nn)*ph*step(.05,nen)*(1.-ch);gLang=uot*nen*smoothstep(.25,.62,nn)*mix(.4,1.,ph)*mix(.45,1.,gNhua);gAm=max(gAm,vu);}
+if(uot>0.){vec3 n9=normalize(cross(dFdx(vW),dFdy(vW)));float ph=smoothstep(.975,.998,abs(n9.y)),nn=nU(vW.xz*.07)*.5+nU(vW.xz*.27+7.)*.3+nU(vW.xz*.95+3.)*.14+c1.g*.09,nen=mix(.0,.62,gDat)*(1.-gNhua)+gNhua;nen=mix(nen,1.,smoothstep(.9,1.,gNhua));float vu=smoothstep(.76-uot*.17*nen,.79-uot*.15*nen,nn)*ph*step(.05,nen)*(1.-ch);gLang=uot*nen*smoothstep(.25,.62,nn)*mix(.4,1.,ph)*mix(.45,1.,gNhua);gAm=max(gAm,vu);}
 k9*=1.-gAm*.5;k9*=1.-gLang*.3*(1.-gAm);diffuseColor.rgb=k9;
 vec4 p1=texture2D(tPh,vW.xz*.31);gPh=mix(p1.ba,p1.rg,max(gDat,gNhua*.8))*2.-1.;gPh*=(1.-gXa*.8)*(1.-gAm)*(1.-gNhua*.55)*(1.-gLang*.72);`)
         .replace('#include <roughnessmap_fragment>', 'float roughnessFactor=mix(.97-.2*gNhua-gLang*.42,.05,gAm);')
