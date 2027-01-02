@@ -48,7 +48,7 @@ window.KySuDien = (function () {
     boViec(); D.menu.hidden = true; O.classList.remove('o-menu'); V = v; const L = el('p', 'kd-tai', u('dangDung')); D.phu9.append(L); D.phu9.hidden = false; await new Promise(f => setTimeout(f, 40)); if (V !== v || !O) return;
     sc = new T.Scene(); C = KD.CANH[v.noi || 'xuong'](); sc.add(C.g); AS = KD.anhSang(ren, sc, C.troi, MUC); di.x = C.vao[0]; di.z = C.vao[1]; di.a = C.vao[2]; di.e = 0; K.lan[v.id] = (K.lan[v.id] || 0) + 1; luu();
     const X = { v, K, D, O, sc, cam, C, ren, AS, che: K.che, el, nut, bao, hop, dongHop, doan, soi, ben, dan, hen: (f, ms) => { const h = setTimeout(f, ms); hen.push(h); return h; }, ketqua, tainan, chieu, tia, hud: x2, MUC, cham, lai: () => vao(v), ra: menu, diBo, kc: () => o9.r, hat: KD.giong((Date.now() ^ K.lan[v.id] * 7919) | 0), di, cd: () => che, co: () => [W0, H0] };
-    if (KD.Tay && /^(tu|ca|thaotac|bo)$/.test(v.k)) { TAY = X.tay = KD.Tay(X); TAY.dat('tay'); }
+    if (KD.Tay && /^(tu|ca|thaotac|bo|sua)$/.test(v.k)) { TAY = X.tay = KD.Tay(X); TAY.dat('tay'); }
     dongHop(); D.dau.append(nut('‹', () => { hoiRa(); }, 'kd-x', u('veds'))); const q = el('div', 'kd-tde'); q.append(el('b', 0, t(v.ten)), el('small', 0, v.k === 'hoc' ? t(KD.LOAI.hoc) : u('che_' + K.che))); D.dau.append(q); try { P = KD.KIEU[v.k](v, X); } catch (e) { console.error(e); bao('⚠ ' + e.message, 'sai'); menu(); return; } const g = el('div', 'kd-nutd'); D.dau.append(g); for (const b of P.nutd || []) g.append(b); ben.ve(); cu = performance.now();
   }
   const hoiRa = () => { const B = hop(u('hoiRa')); const h = el('div', 'kd-hang'); h.append(nut(u('o lai'), dongHop, 'kd-chinh'), nut(u('veds'), menu, 'kd-phu')); B.append(h); };
