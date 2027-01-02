@@ -28,7 +28,7 @@
   /* ================= THỢ DỰNG ================= */
   CT.thoDung = function (D, canh, seed) {
     const KO = new Map(), r = giong(seed), OK = 128, B = { D, r, VL: CT.VL, KO, khoi: null, o: null };
-    const layK = (x, z) => { const k = floor((x + 768) / OK) * 100 + floor((z + 768) / OK); let q = KO.get(k); if (!q) KO.set(k, q = new Khoi()); return q; };
+    const layK = (x, z) => { const k = floor((x + 768) / OK) + '_' + floor((z + 768) / OK); let q = KO.get(k); if (!q) KO.set(k, q = new Khoi()); return q; };
     /* đặt gốc cho một công trình: các khối sau đó tính theo gốc */
     B.dat = (x, z, ry = 0, y = null) => { B.x = x; B.z = z; B.ry = ry; B.y = y ?? D.h(x, z); B.c = cos(ry); B.s = sin(ry); B.khoi = layK(x, z).goc(x, B.y, z, ry); return B; };
     B.ra = (lx, lz) => [B.x + lx * B.c + lz * B.s, B.z - lx * B.s + lz * B.c];
@@ -67,7 +67,7 @@
     /* nhà chứa máy bay mái vòm */
     nhaMayBay(B, x, z, ry, mau = '#6f7a62') { B.D.bang(x, z, 26, 28, null, 8, ry); B.dat(x, z, ry); const R = 11, n = 12; for (let i = 0; i < n; i++) { const a = PI * i / n, b = PI * (i + 1) / n, P = g => [cos(g) * R, sin(g) * R * .78]; const [x0, y0] = P(a), [x1, y1] = P(b); B.tam('ton', [x0, y0, -12], [x1, y1, -12], [x1, y1, 12], [x0, y0, 12].map(v => v), mau); B.tam('ton', [x0 * .985, y0 * .985, 12], [x1 * .985, y1 * .985, 12], [x1 * .985, y1 * .985, -12], [x0 * .985, y0 * .985, -12], '#5a6050'); } B.hop('betong', 0, .03, 0, 22, .22, 25, '#8b877d'); B.tam('ton', [R, 0, -12], [-R, 0, -12], [-R * .5, 7.4, -12], [R * .5, 7.4, -12], mau); for (const s of [-1, 1]) { B.can(s * (R - .5), 0, 1.4, 24, -1, 5, th); B.can(s * (R - 2), 0, 2, 24, 4.2, 7.5, th); } B.can(0, -12, 20, .5, -1, 7, th); return B; },
     lo(B, x, z, ry) { /* lô cốt bao cát */ B.dat(x, z, ry); B.khoiC('betong', 0, .9, 1.7, 5, 1.8, .5, '#8d897e', cs); for (const s of [-1, 1]) B.khoiC('betong', s * 2.25, .9, 0, .5, 1.8, 3.6, '#8d897e', cs); B.khoiC('betong', 0, .5, -1.7, 5, 1, .5, '#8d897e', cs); B.khoiC('betong', 0, 2.05, .1, 5.4, .4, 4.4, '#858176', cs); baoCat(B, 0, -2.5, 5, 2); return B; },
-    bayTang(B, x, z) { B.dat(x, z, B.r() * 3); B.geo('betong', CT.hinhTru(.08, .78, 1.15, 4), 0, .6, 0, '#b0aca0', .78); B.hop('betong', 0, .08, 0, 1.4, .3, 1.4, '#a5a195'); B.can(0, 0, 1.1, 1.1, -.5, 1.1, cs); },
+    bayTang(B, x, z) { if (B.D.h(x, z) < (B.D.h(x + 4, z) + B.D.h(x - 4, z) + B.D.h(x, z + 4) + B.D.h(x, z - 4)) / 4 - .5) return; B.dat(x, z, B.r() * 3); B.geo('betong', CT.hinhTru(.08, .78, 1.15, 4), 0, .6, 0, '#b0aca0', .78); B.hop('betong', 0, .08, 0, 1.4, .3, 1.4, '#a5a195'); B.can(0, 0, 1.1, 1.1, -.5, 1.1, cs); },
     nhim(B, x, z) { B.dat(x, z, B.r() * 3); for (const [a, b] of [[.6, .6], [-.6, .7], [0, -.9]]) B.hop('thep', 0, .62, 0, .14, 1.9, .14, '#5e3f2e', 0, a, b); B.can(0, 0, 1, 1, -.5, 1, th); },
     baoCat(B, x, z, ry, n = 6, hang = 3) { B.dat(x, z, ry); baoCat(B, 0, 0, n, hang); B.can(0, 0, n * .62, .6, -.3, hang * .3, { chat: 'dat' }); },
     cotDien(B, x, z, ry) { B.dat(x, z, ry); B.tru('betong', 0, 4.5, 0, .11, .18, 9, '#9f9b90', 8); B.hop('go', 0, 8.3, 0, 2.2, .12, .12, '#5c4c3a'); for (const s of [-1, 0, 1]) B.tru('den', s * .95, 8.45, 0, .05, .07, .2, '#dfe3e3', 8); B.can(0, 0, .35, .35, -1, 9, { chat: 'betong', yeu: 1 }); },
