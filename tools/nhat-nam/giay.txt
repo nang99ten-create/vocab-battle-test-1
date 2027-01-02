@@ -217,4 +217,4 @@ LED照明器具 1台 || 12,000円 = Đèn LED 1 bộ: 12.000 yên
 %tさん、あとはよろしくね。 = %v ơi, phần còn lại nhờ bạn nhé.
 @anh2 二枚目の写真 = tấm ảnh thứ hai
 千代とホア、日向にて。 = Chiyo và Hoa, ở Hinata. ~giua
-令和九年 春 = Mùa xuân năm Reiwa 9, tức năm 2027 ~giua
+{令和九年|れいわくねん} {春|はる} = Mùa xuân năm Reiwa 9, tức năm 2027 ~giua

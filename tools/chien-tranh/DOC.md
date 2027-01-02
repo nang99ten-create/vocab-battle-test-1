@@ -29,3 +29,9 @@ Mở bằng `moChienTranh()` (nút `data-game="chientranh"`). Chỉ tải khi b�
 - `ct-dat.js`: `uot` (0 tới 1, truyền vào `CT.taoDat`) là độ ẩm sau mưa. Đất và nước ghi độ ướt vào kênh a của khung hình: 1 là khô, càng nhỏ càng ướt.
 - `ct-anh.js`: `pSoi` đọc kênh a đó rồi dò bóng ngay trên khung hình, không vẽ cảnh lần hai. Chỉ chạy ở `muc` 2, máy chậm (`hieu` từ 1) thì tắt.
 - `A.dong`, `A.tuLuc`: nhòe phần xa khi bay nhanh, máy bay của mình giữ nét. Đi bộ và lái xe không nhòe.
+
+## Bot khôn hơn (3/1/2027)
+
+- `ct-dong.js`: chỗ nấp chỉ che được hướng có vật cản, bị bắn từ sườn thì phải đổi chỗ. Khói chặn tầm nhìn. Tổ biết tung khói, ném lựu đạn, vòng sườn (`B.vg`, `datVong`), rút khi mất nửa quân (`B.luiT`), rời chỗ bị pháo (`B.neT`), đi săn người chơi nếu bắn hoài từ một chỗ (`S.lo9`, `sanNguoi`). Đếm ở `S.dem9`.
+- `ct-quan.js`: tổ quay về phía bị bắn rồi tìm chỗ nấp lại, chạy khỏi lựu đạn, xạ thủ súng máy bắn ghìm chỗ vừa thấy địch (`banChan`), xe tăng chờ bộ binh (`u.choBB`).
+- Sửa xong thì đo lại: số chết hai bên phải gần nhau và mỗi bước dưới 1 ms.

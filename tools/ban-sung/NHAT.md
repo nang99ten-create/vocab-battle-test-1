@@ -56,3 +56,17 @@ Hùng từng làm kỹ sư điện hai năm ở Hải Phòng. Sáng học tiến
 - `public/nhat-bep.js` (`NhatBep`): trò thi lý thuyết, rửa bát, cắt thái, nhận món, canh chảo, bán bánh mì, pha cà phê. Câu hỏi ở `tools/nhat-nam/bo1.txt`.
 - Lời: `song1.txt` (chặng), `lam2.txt`, `lam3.txt` (cảnh làm việc, mua bán), `trong3.txt`, `giay3.txt`, `dien4.txt` (k39..k52, mở sau k38).
 - Thêm chữ mới: chạy theo thứ tự `nhat-nam/sinh.cjs`, `nhat-tu/sinh.cjs`, `kiem-loi-nhat.cjs`. Từ thiếu nghĩa thì thêm vào `tools/nhat-tu/nam.txt`, chữ đọc sai thì viết `{漢字|かな}`.
+
+## Nhịp sống (3/1/2027)
+
+- `public/nhat-va.js`: hộp va chạm của tường và đồ đạc. Bước đi chia nhỏ 0,12 m nên chạy nhanh không lọt tường; bị kẹt thì tự đẩy ra chỗ trống gần nhất. Quét lại toàn bản đồ: `node tools/nhat-va/quet.cjs`.
+- `public/nhat-nhip.js` (`NhatNhip(Y)`): mọi thứ làm phố và các tòa nhà giống thật.
+  - `KHP`: mỗi phòng có khách nào, làm gì (ngồi, xếp hàng, được gọi lên quầy, xem hàng, ra về). Ghế lấy ở `K.ghe9` = `[x, z, ry, cao]`, phòng mới muốn có người ngồi thì ghi ghế vào đó.
+  - `QT`: thủ tục phải làm trước khi nói chuyện nhiệm vụ (lấy số, điền tờ khai, chờ gọi...), các bước hiện trong thẻ nhiệm vụ (`veQT`). Bài thử cũ bỏ qua bước này, bật bằng `__snqt`.
+  - `VS`: 30 việc lặt vặt trong đời (`S.vs`). `GT`: chỗ chơi và làm thêm. `HOP`: 6 cuộc họp ở công ty điện. `banViec`: bàn việc với Nishikawa, Yamamoto, Kuroki, Hoshino.
+  - `S.nc` là Vui và Sạch, `S.tk` sổ tiết kiệm, `S.om` bị ốm, `S.hen` lịch hẹn, `S.dau` 12 con dấu.
+- `nhat-tro.js` (12 trò làm thủ tục) và `nhat-choi.js` (15 trò vui). Gọi bằng `X.choi('tên', o)`. Trò mới phải có `K.lam` (tự giải) để bài thử chơi được.
+- `nhat-giong.js`: chia giọng máy, độ cao, tốc độ cho từng người để không ai trùng ai.
+- Tình huống một câu: `tools/nhat-nam/gap*.txt`. Mẫu: dòng `@mã`, rồi `câu = nghĩa || + đúng = nghĩa || - sai = nghĩa = vì sao || đáp = nghĩa || t từ kana nghĩa`. Đầu dòng `v lời dẫn` nếu cần. Cụm từ thiếu nghĩa thêm vào mục CUM trong `nhat-tu/nam.txt`, từ đơn thêm vào THEM.
+- Vũng nước: mỗi khu chỉ vài vũng nhỏ. Đừng tăng lại, chủ game không thích.
+- Thử: `tools/tests/song-nhat-nhip-browser-test.cjs` (cổng 3111). Bài cũ: `NHAY=66` nhảy tới nhiệm vụ 66 cho nhanh.

@@ -1,4 +1,6 @@
 CUM
+令和九年|năm Reiwa thứ 9, tức 2027
+はくしょん|hắt xì
 すみませーん|xin lỗi, cho hỏi (gọi to)
 きかない|không ăn, không có tác dụng|きく
 たーまやー|Tamaya! (tiếng hô khi xem pháo hoa)
@@ -2320,3 +2322,9 @@ THEM
 以降|từ sau
 体操|thể dục
 お手本|làm mẫu
+方面|hướng, phía
+記者|phóng viên
+発信音|tiếng tút
+ピー|tiếng bíp dài
+ピ|tiếng bíp
+令|chữ đầu của niên hiệu Reiwa
