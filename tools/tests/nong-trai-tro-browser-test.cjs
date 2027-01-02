@@ -13,5 +13,5 @@ const { chromium } = require('playwright'); const U = process.env.URL || 'http:/
     kt(`${ma}: tự chơi được 3 sao, để yên thì không có sao`, r[0].sao >= (ma === 'oanquan' ? 2 : 3) && r[0].xu > 0 && r[0].kq && (ma === 'oanquan' || r[1].sao === 0), r);
   }
   kt('điểm cao nhất và sao được lưu, quà là hạt giống lạ', ...await X(() => { const S = NongTrai._thu.S, C = NongTrai._thu.CAY; return [Object.values(S.tr9).some(q => q.s === 3 && q.k > 0) && Object.keys(S.tui).some(k => k[0] === 'h' && C[+k.slice(1)] && C[+k.slice(1)].ve === 'vn'), S.tr9]; }));
-  kt('không có lỗi trong trang', !loi.length, loi.slice(0, 4)); console.log(hong ? hong + ' chỗ hỏng' : 'XONG, tất cả đạt'); await b.close(); process.exit(hong ? 1 : 0);
+  await X(() => [...document.querySelectorAll('#nt button')].find(b => b.title === 'Bản đồ (M)').click()); await p.waitForTimeout(300); kt('bản đồ lớn mở ra và vẽ xong', await X(() => !!document.querySelector('.ntmo canvas'))); kt('không có lỗi trong trang', !loi.length, loi.slice(0, 4)); console.log(hong ? hong + ' chỗ hỏng' : 'XONG, tất cả đạt'); await b.close(); process.exit(hong ? 1 : 0);
 })();
