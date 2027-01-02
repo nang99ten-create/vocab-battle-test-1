@@ -1,0 +1,638 @@
+@vs_diachi
+転入届ですね。在留カードもお預かりします。 = Đăng ký chuyển tới ạ. Cho tôi mượn cả thẻ cư trú.
+? Đưa giấy tờ
++ はい、こちらです。お願いします。 = Vâng, đây ạ. Nhờ chị.
+- はい、あげます。お元気で。 = Vâng, tặng chị. Chúc khỏe. = あげる là cho luôn, còn đây chỉ đưa để làm giấy
+- カードは家で寝ています。 = Cái thẻ đang ngủ ở nhà. = Thiếu thẻ là không làm được
+カードの裏に新しい住所を書きますね。「三丁目十二の二〇四」で合っていますか。 = Tôi ghi địa chỉ mới vào mặt sau thẻ nhé. "Khu 3, số 12, phòng 204" đúng không ạ?
+? Xác nhận
++ はい、合っています。 = Vâng, đúng rồi ạ.
+- はい、会っています。 = Vâng, đang gặp ạ. = 合う là đúng, 会う là gặp, nói thì giống nhau nhưng viết khác
+- 住所は変わりやすいです。 = Địa chỉ dễ thay đổi lắm. = Không trả lời đúng sai
+引っ越してから十四日以内に届けるのが決まりです。間に合ってよかったです。 = Quy định là đăng ký trong 14 ngày sau khi chuyển. May mà anh kịp.
+t 転入届 てんにゅうとどけ giấy đăng ký chuyển tới
+t 以内 いない trong vòng
+@vs_baohiem
+国民健康保険のご加入ですね。今、会社の保険には入っていますか。 = Anh tham gia bảo hiểm y tế quốc dân ạ. Hiện anh có bảo hiểm của công ty không?
+? Trả lời
++ いいえ、まだアルバイトなので入っていません。 = Chưa ạ, tôi còn làm thêm nên chưa có.
+- いいえ、会社は病気ではありません。 = Không, công ty không bị bệnh ạ. = Hỏi bạn đã có bảo hiểm chưa
+- はい、傘に入っています。 = Vâng, tôi đang che ô. = 保険に入る là tham gia bảo hiểm
+では、病院では三割だけ払えば大丈夫です。一万円なら三千円ですね。 = Vậy đi viện anh chỉ trả 30 phần trăm. 10.000 yên thì trả 3.000 yên.
+! 病院で二千円かかったら、いくら払いますか = 六百円 = 二千円 = 千四百円
+保険料は毎月、コンビニでも払えます。 = Tiền bảo hiểm đóng hằng tháng, trả ở cửa hàng tiện lợi cũng được.
+t 加入 かにゅう tham gia
+t 三割 さんわり ba mươi phần trăm
+t 保険料 ほけんりょう phí bảo hiểm
+@vs_thue
+確定申告のご相談ですね。{源泉徴収票|げんせんちょうしゅうひょう}はお持ちですか。 = Anh hỏi về khai thuế cuối năm ạ. Anh có giấy khấu trừ thuế không?
+? Đưa giấy
++ はい、会社でもらったのがこれです。 = Vâng, đây là tờ công ty đưa tôi.
+- はい、温泉の券がこれです。 = Vâng, đây là vé suối nóng. = {源泉|げんせん} ở đây là nguồn thu nhập, không phải suối nóng
+- 申告は深刻です。 = Khai báo thì nghiêm trọng. = Hai chữ cùng đọc しんこく nhưng khác nghĩa
+国の家族に送ったお金も、書類があれば税金が安くなりますよ。 = Tiền gửi về cho gia đình, có giấy tờ thì được giảm thuế đấy.
+? Hỏi thêm
++ どんな書類が必要ですか。 = Cần giấy tờ gì ạ?
+- どんな家族が必要ですか。 = Cần gia đình thế nào ạ? = Hỏi giấy tờ là 書類
+- 安い方をください。 = Cho tôi loại rẻ. = Không mua bán ở đây
+送金の控えと、{親族|しんぞく}だと分かる書類です。 = Biên lai gửi tiền và giấy chứng minh quan hệ gia đình ạ.
+t 確定申告 かくていしんこく khai thuế cuối năm
+t 源泉徴収票 げんせんちょうしゅうひょう giấy khấu trừ thuế
+t 控え ひかえ bản lưu, biên lai
+@vs_hanko
+はんこかい。カタカナの名前でも彫れるよ。 = Con dấu hả. Tên bằng Katakana cũng khắc được.
+? Đặt làm
++ 「フン」と二文字でお願いします。 = Cho cháu khắc hai chữ "フン" ạ.
+- 「ハンコ」と彫ってください。 = Bác khắc chữ "con dấu" ạ. = Phải khắc tên mình
+- 名前は要りません。丸だけで。 = Không cần tên. Hình tròn thôi. = Dấu phải có tên mới dùng được
+銀行用なら、ゴム印はだめだからね。木か石にしなさい。 = Dùng cho ngân hàng thì dấu cao su không được đâu. Chọn gỗ hoặc đá đi.
+? Chọn
++ じゃあ、安い方の木でお願いします。 = Vậy cho cháu loại gỗ, loại rẻ hơn ạ.
+- じゃあ、消しゴムでお願いします。 = Vậy cho cháu cục tẩy ạ. = Họ vừa bảo cao su không được
+- じゃあ、氷でお願いします。 = Vậy cho cháu băng đá ạ. = Tan mất
+三十分でできるよ。大事にしな。 = Ba mươi phút là xong. Giữ cẩn thận nhé.
+t 彫る ほる khắc
+t 印 しるし dấu
+@vs_taikhoan
+口座のご開設ですね。お仕事の給料の受け取りにお使いですか。 = Anh mở tài khoản ạ. Anh dùng để nhận lương phải không?
+? Nêu mục đích
++ はい、給料と、毎月の貯金に使いたいです。 = Vâng, để nhận lương và để dành hằng tháng ạ.
+- はい、宝くじを入れたいです。 = Vâng, tôi muốn bỏ vé số vào. = Nói mục đích rõ ràng thôi
+- 使いません。見るだけです。 = Tôi không dùng. Chỉ ngắm thôi. = Mở thì phải có mục đích
+暗証番号は、誕生日を避けてお決めください。 = Mã PIN xin anh tránh chọn ngày sinh.
+? Đáp lại
++ 分かりました。人に分からない番号にします。 = Tôi hiểu rồi. Tôi chọn số người khác không đoán được.
+- じゃあ、一、二、三、四にします。 = Vậy tôi chọn 1234. = Quá dễ đoán
+- 紙に書いて、カードに貼ります。 = Tôi viết ra giấy dán lên thẻ. = Mất thẻ là mất luôn tiền
+カードは一週間ほどで、ご自宅に届きます。 = Khoảng một tuần thẻ sẽ gửi tới nhà anh.
+t 開設 かいせつ mở (tài khoản)
+t 避ける さける tránh
+t 自宅 じたく nhà riêng
+@vs_sim
+SIMだけのご契約ですね。今お使いのスマホ、拝見してもよろしいですか。 = Anh chỉ đăng ký SIM ạ. Cho tôi xem điện thoại anh đang dùng được không?
+? Đưa máy
++ どうぞ。ベトナムで買ったものですが、使えますか。 = Đây ạ. Máy mua ở Việt Nam, dùng được không anh?
+- どうぞ。私の顔です。 = Đây ạ. Mặt tôi. = 拝見 ở đây là xem điện thoại
+- 見ないでください。高いです。 = Đừng xem. Đắt lắm. = Không xem thì không kiểm tra được
+はい、対応しています。二年しばりはありませんので、いつでも解約できます。 = Vâng, máy này dùng được. Không ràng buộc hai năm nên hủy lúc nào cũng được.
+? Hỏi lại cho chắc
++ 解約にお金はかからないんですね。 = Vậy hủy không mất tiền nhỉ?
+- 二年間、縛られるんですね。 = Vậy bị trói hai năm nhỉ? = Họ vừa nói không ràng buộc
+- 階段にお金はかからないんですね。 = Vậy cầu thang không mất tiền nhỉ? = 解約 là hủy hợp đồng
+はい、かかりません。その場で電話番号もお渡しします。 = Vâng, không mất ạ. Tôi đưa số điện thoại ngay tại chỗ luôn.
+t 契約 けいやく hợp đồng
+t 対応 たいおう tương thích, hỗ trợ
+t 解約 かいやく hủy hợp đồng
+@vs_kham
+お会計です。保険証の確認ができましたので、千二百円になります。 = Mời thanh toán ạ. Đã xác nhận bảo hiểm nên của anh là 1.200 yên.
+? Trả tiền và nhận giấy
++ はい。この紙を薬局に持って行けばいいですか。 = Vâng. Tôi mang giấy này tới nhà thuốc là được ạ?
+- はい。この紙は飲むんですか。 = Vâng. Giấy này để uống ạ? = Đó là đơn thuốc
+- 高いので、半分治してください。 = Đắt quá, chữa một nửa thôi. = Không mặc cả ở bệnh viện
+はい、処方せんは四日以内に使ってくださいね。 = Vâng, đơn thuốc dùng trong bốn ngày nhé.
+? Chào ra về
++ ありがとうございました。お世話になりました。 = Cảm ơn chị. Tôi được chị giúp nhiều rồi.
+- また来ます。楽しみです。 = Tôi sẽ lại tới. Mong quá. = Không ai mong quay lại bệnh viện
+- いらっしゃいませ。 = Kính chào quý khách. = Là câu của người bán
+お大事にどうぞ。 = Anh mau khỏe nhé.
+t 処方せん しょほうせん đơn thuốc
+t 薬局 やっきょく nhà thuốc
+@vs_donthuoc
+処方せんをお預かりします。今、ほかに飲んでいる薬はありますか。 = Tôi nhận đơn thuốc ạ. Hiện anh có uống thuốc nào khác không?
+? Trả lời
++ いいえ、ありません。アレルギーもないです。 = Không ạ. Tôi cũng không dị ứng gì.
+- はい、水を飲んでいます。 = Có, tôi đang uống nước. = Họ hỏi về thuốc
+- いいえ、薬は私を飲みません。 = Không, thuốc không uống tôi. = Ngược chủ ngữ
+この白い薬は朝と夜、赤いのは熱が高いときだけです。 = Thuốc trắng này sáng và tối, viên đỏ chỉ khi sốt cao.
+! 赤い薬はいつ飲みますか = 熱が高いとき = 朝と夜 = 食事の前
+眠くなることがあるので、運転は控えてください。 = Thuốc có thể gây buồn ngủ nên anh tránh lái xe nhé.
+t 運転 うんてん lái xe
+t 控える ひかえる hạn chế, tránh
+@vs_thethu
+新しいカードですね。本は十冊、雑誌は三冊まで借りられます。 = Thẻ mới đây. Sách mượn tối đa 10 cuốn, tạp chí 3 cuốn.
+? Hỏi thêm
++ 読み終わらなかったら、延ばせますか。 = Chưa đọc xong thì gia hạn được không ạ?
+- 読み終わらなかったら、食べますか。 = Chưa đọc xong thì ăn ạ? = Gia hạn là 延ばす
+- 本が私を読み終わりますか。 = Sách đọc xong tôi chưa? = Ngược chủ ngữ
+予約の人がいなければ、一回だけ延ばせますよ。 = Nếu không có người đặt trước thì được gia hạn một lần.
+今日は「日本の昔話」がおすすめ。ふりがな付きです。 = Hôm nay cô gợi ý "Truyện cổ Nhật Bản". Có ghi cách đọc.
+? Nhờ chỉ chỗ
++ その本は、どこの棚にありますか。 = Cuốn đó ở kệ nào ạ?
+- その本は、いつ死にますか。 = Cuốn đó bao giờ chết ạ? = Hỏi chỗ dùng どこ
+- 昔に行きたいです。 = Cháu muốn về ngày xưa. = 昔話 là truyện cổ
+番号を渡しますから、探してみてくださいね。 = Cô đưa số ký hiệu, cháu tìm thử nhé.
+t 延ばす のばす gia hạn
+t 昔話 むかしばなし truyện cổ
+@vs_docsach
+v Bạn mở trang đầu: むかしむかし、ある所に、おじいさんとおばあさんがいました。
+! 「ある所に」はどういう意味ですか = ở một nơi nọ = ở nhà ga = ở trên trời
+v おじいさんは山へ芝刈りに、おばあさんは川へ洗濯に行きました。
+! おばあさんは川で何をしますか = 洗濯 = 釣り = 水泳
+v Đọc xong ba trang, bạn thấy đọc truyện thiếu nhi dễ vào hơn mình nghĩ.
+t 昔々 むかしむかし ngày xửa ngày xưa
+t 芝刈り しばかり đi kiếm củi
+t 洗濯 せんたく giặt đồ
+@vs_rang
+どうされました？痛いのは上ですか、下ですか。 = Anh bị sao? Đau răng trên hay răng dưới?
+? Tả chỗ đau
++ 右下の奥歯です。冷たい水がしみます。 = Răng hàm dưới bên phải ạ. Uống nước lạnh là buốt.
+- 右下の奥さんです。 = Bà xã ở dưới bên phải ạ. = 奥歯 là răng hàm, 奥さん là vợ
+- 上も下も、空です。 = Trên dưới đều là trời. = Không tả được chỗ đau
+小さい虫歯ですね。今日のうちに治せます。痛かったら手を挙げてください。 = Sâu nhẹ thôi. Chữa xong trong hôm nay được. Đau thì giơ tay nhé.
+? Đáp
++ はい、左手を挙げます。お願いします。 = Vâng, cháu giơ tay trái ạ. Nhờ bác sĩ.
+- はい、足で蹴ります。 = Vâng, cháu đá bằng chân ạ. = Nguy hiểm cho bác sĩ
+- 手は挙げません。歌います。 = Cháu không giơ tay. Cháu hát. = Đang há miệng thì hát sao được
+終わったら、正しい磨き方も練習しましょう。 = Xong mình tập cách đánh răng cho đúng luôn nhé.
+t 奥歯 おくば răng hàm
+t しみる しみる buốt
+t 磨き方 みがきかた cách đánh răng
+@vs_guido
+海外宛ですね。中身は何ですか。 = Gửi ra nước ngoài ạ. Bên trong là gì vậy anh?
+? Khai hàng
++ お菓子と、母の服です。食べ物は全部、袋入りです。 = Bánh kẹo và áo cho mẹ ạ. Đồ ăn đều đóng túi kín.
+- 秘密です。開けないでください。 = Bí mật ạ. Xin đừng mở. = Gửi quốc tế bắt buộc phải khai
+- 母です。 = Là mẹ tôi ạ. = Nói vậy người ta gọi công an mất
+電池やスプレーは入っていませんか。飛行機に載せられないので。 = Có pin hay bình xịt không ạ? Vì không lên máy bay được.
+? Trả lời
++ はい、入っていません。 = Vâng, không có ạ.
+- はい、少しだけ隠しました。 = Vâng, tôi giấu một ít thôi. = Rất nguy hiểm và bị trả lại
+- 飛行機は入っていません。 = Không có máy bay trong đó. = Hỏi pin và bình xịt
+船便なら二か月、航空便なら一週間です。 = Đường biển thì hai tháng, đường hàng không một tuần.
+? Chọn cách gửi
++ 誕生日に間に合うように、航空便でお願いします。 = Cho kịp sinh nhật, tôi gửi đường hàng không ạ.
+- 誕生日に間に合うように、船便でお願いします。 = Cho kịp sinh nhật, tôi gửi đường biển ạ. = Hai tháng thì trễ mất
+- 歩いて届けてください。 = Xin đi bộ giao giúp. = Không thể
+t 宛 あて gửi tới
+t 航空便 こうくうびん đường hàng không
+t 船便 ふなびん đường biển
+@vs_matvi
+財布をなくしたんですね。いつ、どこで気がつきましたか。 = Anh mất ví ạ. Anh phát hiện lúc nào, ở đâu?
+? Kể lại
++ 二時ごろ、駅の前で気がつきました。 = Khoảng hai giờ, trước nhà ga ạ.
+- 二時ごろ、財布が気がつきました。 = Khoảng hai giờ cái ví phát hiện ra ạ. = Sai chủ ngữ
+- 来週の駅です。 = Nhà ga tuần sau ạ. = Nói chuyện đã xảy ra
+どんな財布ですか。中身も教えてください。 = Ví thế nào? Trong có gì, anh kể luôn nhé.
+? Tả cái ví
++ 黒い革の財布で、カードと五千円が入っています。 = Ví da màu đen, trong có thẻ và 5.000 yên.
+- 黒い川の財布で、水が入っています。 = Ví con sông màu đen, trong có nước. = 革 (da) và 川 (sông) cùng đọc かわ
+- 普通の財布です。探してください。 = Ví bình thường ạ. Tìm giúp tôi. = Tả vậy thì khó tìm
+カードはすぐ止めた方がいいですよ。見つかったら、お電話します。 = Anh nên khóa thẻ ngay. Tìm thấy tôi sẽ gọi.
+t 革 かわ da thuộc
+t 気がつく きがつく nhận ra
+@vs_timvi
+あ、フンさん！昨日の黒いお財布、もしかして…。 = A, Hùng! Cái ví đen hôm qua, có phải là…
+? Xác nhận là ví mình
++ 私のです！中に学生証が入っていませんか。 = Của mình đấy! Trong có thẻ học viên không?
+- 私です！中に私が入っていませんか。 = Là mình đây! Trong có mình không? = Của mình là 私の
+- 違うけど、もらっていいですか。 = Không phải, nhưng cho mình được không? = Không được nhận của người khác
+ありました！ソファの間に落ちていましたよ。 = Có đây! Rơi giữa khe ghế sofa ấy.
+? Cảm ơn cho đàng hoàng
++ 本当にありがとう。お礼にデザートをごちそうさせて。 = Cảm ơn bạn nhiều. Cho mình mời món tráng miệng nhé.
+- 遅いよ。昨日言ってよ。 = Muộn thế. Hôm qua phải nói chứ. = Người ta vừa giúp mình
+- 一万円足りない！ = Thiếu 10.000 yên! = Nghi oan người tốt
+いいんですか？じゃあ、いちごパフェで！交番にも見つかったって電話してくださいね。 = Được ạ? Vậy parfait dâu nhé! Bạn nhớ gọi báo đồn là tìm thấy rồi nhé.
+t 学生証 がくせいしょう thẻ học viên
+t お礼 おれい lời cảm ơn, quà cảm ơn
+@vs_treotau
+v Loa ga vang lên: ただいま、強風のため運転を見合わせております。
+! 「運転を見合わせる」はどういう意味ですか = tạm dừng chạy = chạy nhanh hơn = đổi người lái
+すみません、遅延証明書はこちらで配っています。 = Xin lỗi quý khách, giấy chứng nhận trễ tàu phát ở đây ạ.
+? Hỏi nhân viên
++ 一枚ください。再開は何時ごろになりそうですか。 = Cho tôi một tờ. Khoảng mấy giờ tàu chạy lại ạ?
+- 一枚ください。電車も一台ください。 = Cho tôi một tờ. Cho cả một đoàn tàu. = Không xin được tàu
+- 風を止めてください。 = Xin hãy dừng gió lại. = Nhân viên không làm được
+三十分後の見込みです。お急ぎの方はバスをご利用ください。 = Dự kiến 30 phút nữa. Quý khách vội xin đi xe buýt ạ.
+v Bạn nhắn cho công ty: 強風で電車が止まり、三十分ほど遅れます。申し訳ありません。
+t 見合わせる みあわせる tạm hoãn
+t 再開 さいかい chạy lại
+t 見込み みこみ dự kiến
+@vs_hoikuen
+今日はベトナムのお兄さんが、遊びに来てくれました。 = Hôm nay có anh người Việt Nam tới chơi với các con.
+betre: おはようございまーす！ = Chào buổi sáng ạạạ!
+? Chào bọn trẻ
++ みんな、おはよう！フンです。一緒に遊ぼうね。 = Chào các em! Anh là Hùng. Mình cùng chơi nhé.
+- 拝啓、時下ますますご清栄のことと存じます。 = Kính gửi, kính chúc quý vị ngày càng thịnh vượng. = Đó là mở đầu thư thương mại
+- 静かにしなさい。 = Trật tự đi. = Bọn trẻ đang vui mà
+betre: ベトナムの朝ご飯はなに？ = Bữa sáng ở Việt Nam ăn gì ạ?
+? Trả lời cho dễ hiểu
++ あったかい麺だよ。「フォー」って言うんだ。 = Ăn mì nước nóng đấy. Gọi là "phở".
+- 朝食は{米麺|こめめん}を{主|しゅ}とする汁物である。 = Điểm tâm chủ yếu là món nước với bún gạo. = Trẻ con không hiểu
+- 教えない。 = Không nói đâu. = Bé buồn
+betre: フォー！フォー！ = Phở! Phở!
+t 遊ぶ あそぶ chơi
+@vs_thuphap
+筆は立てて持ちます。書くときは、息を止めないこと。 = Cầm bút lông dựng thẳng. Lúc viết đừng nín thở.
+? Hỏi lại cho đúng
++ こうですか。肘は机につけないんですね。 = Thế này ạ? Khuỷu tay không chạm bàn nhỉ.
+- こうですか。筆は口で持つんですね。 = Thế này ạ? Cầm bút bằng miệng nhỉ. = Cầm bằng tay
+- 息を止めて、倒れます。 = Cháu nín thở rồi ngất. = Họ vừa dặn đừng nín thở
+そう。「とめ、はね、はらい」を意識して。 = Đúng. Chú ý "dừng, hất, vuốt" ở cuối nét.
+! 線の終わりでぴたっと止まるのは = とめ = はね = はらい
+上手な字より、気持ちの入った字がいい字ですよ。 = Chữ đẹp không bằng chữ có tâm.
+t 筆 ふで bút lông
+t 意識 いしき chú ý, ý thức
+@vs_trienlam
+あなたの作品、この壁に飾らせてもらいました。 = Tác phẩm của bạn, chúng tôi xin treo ở tường này.
+? Khiêm tốn mà vẫn vui
++ ありがとうございます。まだまだですが、うれしいです。 = Cảm ơn ạ. Tôi còn non tay nhưng vui lắm.
+- 当然です。一番上手ですから。 = Đương nhiên. Tôi giỏi nhất mà. = Nghe kiêu quá
+- 外してください。早く。 = Gỡ xuống. Nhanh lên. = Phụ lòng người ta
+khach1: この字、力強いですね。どんな思いで書いたんですか。 = Chữ này mạnh mẽ nhỉ. Bạn viết với tâm trạng gì?
+? Trả lời khách xem
++ 国を出た日のことを思い出して書きました。 = Tôi viết khi nhớ lại ngày rời quê.
+- 国を出た日のことを忘れて書きました。昼ご飯です。 = Tôi viết khi quên ngày rời quê. Là bữa trưa. = Câu lạc ý
+- 重いので、二人で書きました。 = Nặng nên hai người viết. = 思い (tình cảm) và 重い (nặng) khác nhau
+khach1: …いいお話ですね。 = …Câu chuyện hay quá.
+t 作品 さくひん tác phẩm
+t 飾る かざる trưng bày
+@vs_bongchay
+人数が足りないんだ！今日だけ入ってくれないか。 = Đội thiếu người! Hôm nay vào giúp được không?
+? Nhận lời
++ 初心者ですが、よければ手伝います。 = Tôi mới chơi thôi, nhưng nếu được thì tôi giúp.
+- プロです。一億円ください。 = Tôi là dân chuyên. Cho tôi 100 triệu yên. = Nói xạo
+- 人数は食べられません。 = Số người không ăn được. = Câu vô nghĩa
+大歓迎！ルールは簡単、打ったら右へ走る。それだけ！ = Quá hoan nghênh! Luật dễ thôi, đánh trúng thì chạy về bên phải. Thế thôi!
+! 打ったら、どっちへ走りますか = 右 = 左 = 家
+三振しても「ドンマイ」って言うから、思いっきり振って来い！ = Có đánh trượt cả ba thì tụi tôi cũng nói "không sao", cứ vung hết sức vào!
+t 人数 にんずう số người
+t 初心者 しょしんしゃ người mới
+t 三振 さんしん đánh trượt ba lần
+@vs_gom
+土は生きているから、急ぐと崩れるよ。 = Đất nó sống đấy, vội là sập.
+? Nghe lời thầy
++ 分かりました。ゆっくり、水をつけながらですね。 = Vâng. Từ từ, vừa làm vừa nhúng nước ạ.
+- 分かりました。急いで{叩|たた}きます。 = Vâng. Cháu đập nhanh ạ. = Thầy vừa bảo đừng vội
+- {土|つち}に名前をつけます。 = Cháu đặt tên cho đất. = Dễ thương nhưng lạc đề
+焼くと一割ぐらい縮むから、少し大きめに作りなさい。 = Nung xong co lại chừng 10 phần trăm nên làm to hơn chút.
+! 十センチの茶碗を作ったら、焼いた後は = 九センチ = 十一センチ = 十センチ
+二週間で焼き上がる。最初の一つは、大事な人にあげるといい。 = Hai tuần nữa nung xong. Cái đầu tay nên tặng người quan trọng.
+t 崩れる くずれる sập, đổ
+t 縮む ちぢむ co lại
+@vs_tradao
+どうぞ、お菓子を先に召し上がってください。お茶はその後です。 = Mời dùng bánh trước. Trà thì sau đó.
+? Làm đúng phép
++ いただきます。…上品な甘さですね。 = Tôi xin phép. …Vị ngọt thanh quá.
+- お茶を先に一気に飲みます。 = Tôi uống trà trước, một hơi. = Bánh ngọt ăn trước để trà bớt đắng
+- お菓子は持って帰ります。 = Bánh tôi mang về. = Phải ăn tại chỗ
+お茶碗の正面を避けて、少し回してから飲みます。 = Tránh mặt chính của bát, xoay một chút rồi mới uống.
+? Hỏi lý do
++ どうして正面を避けるんですか。 = Sao lại tránh mặt chính ạ?
+- どうして茶碗が逃げるんですか。 = Sao cái bát lại chạy ạ? = 避ける ở đây là mình tránh
+- 回さないとどうなりますか、死にますか。 = Không xoay thì sao, chết ạ? = Hỏi hơi quá
+一番きれいな所を汚さない、という遠慮の気持ちです。 = Là ý khiêm nhường, không làm bẩn chỗ đẹp nhất.
+t 正面 しょうめん mặt chính
+t 遠慮 えんりょ khiêm nhường, giữ ý
+@vs_karuta
+mio: 「ちはやふる」見た？あの競技かるた、塾でやるんだって！ = Cậu xem Chihayafuru chưa? Lớp học thêm có đấu Karuta đấy!
+? Hưởng ứng
++ 読まれた{札|ふだ}を、先に取った方が勝ちだよね。 = Ai lấy được lá bài được đọc trước thì thắng nhỉ.
+- 読まれた{札|ふだ}を、先に食べた方が勝ちだよね。 = Ai ăn lá bài trước thì thắng nhỉ. = Lấy là 取る
+- かるたって、体が軽くなる薬？ = Karuta là thuốc làm nhẹ người à? = Là bộ bài của Nhật
+mio: そう！お手つきしたら負けちゃうから、落ち着いてね。 = Đúng! Chạm nhầm là thiệt nên bình tĩnh nhé.
+! 間違った{札|ふだ}を触ることを何と言いますか = お手つき = お手伝い = お手洗い
+t 札 ふだ lá bài
+t 競技 きょうぎ thi đấu
+t お手つき おてつき chạm nhầm lá bài
+@vs_takoyaki
+手が足りん！そこの串で、くるっと回してくれ！ = Thiếu người quá! Lấy que kia lật tròn giúp cái!
+? Xắn tay vào
++ はい！九十度ずつ回すんですね。 = Vâng! Lật từng góc 90 độ một ạ.
+- はい！串を食べます。 = Vâng! Tôi ăn cái que. = Lật là 回す
+- 足は二本あります。 = Chân thì có hai cái ạ. = 手が足りない là thiếu người
+そうそう。外はカリッと、中はトロッとが命や。 = Đúng rồi. Ngoài giòn trong mềm là linh hồn đấy.
+! たこ焼きの中はどんな感じ = トロッ = カリッ = パサパサ
+焦げたら自分で食うんやで！ = Cháy là tự ăn đấy nhé!
+t 串 くし cái que
+t 焦げる こげる cháy khét
+@vs_sinhnhat
+ren: 今日、ミオちゃんの誕生日なんだ。びっくりさせたくてさ。 = Hôm nay sinh nhật Mio. Tớ muốn làm cậu ấy bất ngờ.
+? Góp ý
++ 電気を消して、入って来たら歌おう。 = Tắt đèn đi, cậu ấy vào là mình hát.
+- 先に全部言っておこう。 = Nói hết cho cậu ấy trước đi. = Vậy hết bất ngờ
+- 帰ってもらおう。 = Bảo cậu ấy về đi. = Sinh nhật người ta mà
+mio: えっ、真っ暗…わあ！！ = Ơ, tối om… Oa!!
+? Chúc mừng
++ お誕生日おめでとう！これ、みんなから。 = Chúc mừng sinh nhật! Quà của cả nhóm đây.
+- 明けましておめでとう！ = Chúc mừng năm mới! = Câu chúc Tết
+- ご愁傷さま。 = Xin chia buồn. = Câu nói ở đám tang
+mio: 泣いちゃうよ…。ありがとう！この子、ずっと大事にする。 = Mình khóc mất… Cảm ơn! Mình sẽ giữ con thú này mãi.
+t 真っ暗 まっくら tối om
+@vs_nha
+条件をまとめると、静かで、駅に近くて、六万円以下ですね。 = Tóm lại điều kiện là yên tĩnh, gần ga, dưới 60.000 yên nhỉ.
+? Nói thêm điều kiện
++ できれば、お風呂とトイレは別がいいです。 = Nếu được thì nhà tắm và vệ sinh riêng ạ.
+- できれば、お風呂とトイレは要りません。 = Nếu được thì không cần nhà tắm với vệ sinh. = Vậy bất tiện lắm
+- 条件は嫌いです。 = Tôi ghét điều kiện. = Người ta đang tìm giúp mình
+内見のときは、携帯の電波と水の勢いも見てくださいね。 = Lúc xem nhà nhớ kiểm tra cả sóng điện thoại và nước chảy mạnh không nhé.
+? Lúc xem nhà thì hỏi gì
++ 隣の音は聞こえますか。ごみ置き場はどこですか。 = Có nghe tiếng phòng bên không? Chỗ đổ rác ở đâu ạ?
+- 幽霊は何人いますか。 = Có mấy con ma ạ? = Hỏi nhà có chuyện thì nói khéo: 事故物件ですか
+- 鍵は要りますか。 = Có cần chìa khóa không? = Đương nhiên cần
+いい質問です。しっかりしてますねえ。 = Câu hỏi hay. Cậu chắc chắn thật đấy.
+t 条件 じょうけん điều kiện
+t 内見 ないけん xem nhà
+t 勢い いきおい độ mạnh
+@vs_dongdat
+今から訓練用の地震車に乗ります。震度{五弱|ごじゃく}です。 = Giờ mọi người lên xe mô phỏng động đất. Cường độ 5 yếu.
+v Sàn xe rung dữ dội, bàn ghế xô lệch.
+? Làm gì trước
++ テーブルの下に入って、脚をしっかり持ちます。 = Chui xuống gầm bàn, giữ chặt chân bàn.
+- 立って、写真を撮ります。 = Đứng dậy chụp ảnh. = Dễ ngã và bị đồ rơi trúng
+- 外へ飛び出します。 = Lao ra ngoài. = Kính và ngói rơi rất nguy hiểm
+揺れが止まりました。次は？ = Hết rung rồi. Tiếp theo?
+? Việc tiếp theo
++ 火を消して、ドアを開けて逃げ道を作ります。 = Tắt bếp rồi mở cửa để có lối thoát.
+- エレベーターで降ります。 = Đi thang máy xuống. = Dễ bị kẹt
+- もう一回寝ます。 = Ngủ tiếp. = Còn dư chấn
+よくできました。非常袋には、水と電池と、常備薬を。 = Giỏi lắm. Túi khẩn cấp nhớ có nước, pin và thuốc hay dùng.
+t 震度 しんど cường độ rung
+t 逃げ道 にげみち lối thoát
+t 非常袋 ひじょうぶくろ túi khẩn cấp
+@vs_meom
+himari: うちのミケが、朝から何も食べないの…。 = Con Mike nhà em từ sáng chẳng ăn gì…
+? Hỏi thăm
++ いつから元気がないの？水は飲んだ？ = Nó mệt từ bao giờ? Có uống nước không?
+- 食べないなら、餌代が安いね。 = Không ăn thì đỡ tiền thức ăn. = Vô tâm
+- 猫は元気がないものだよ。 = Mèo vốn lờ đờ mà. = Không giúp được gì
+ねえ、そのひも、どこで見つけたの？…ああ、少し飲み込んだのかも。病院を紹介しますね。 = Này, sợi dây đó em thấy ở đâu? …À, có khi nó nuốt một ít. Để tôi giới thiệu bác sĩ thú y.
+? Trấn an Himari
++ 一緒に行くよ。早く気づいたから、きっと大丈夫。 = Anh đi cùng. Phát hiện sớm nên chắc chắn sẽ ổn.
+- もう遅いかもね。 = Có khi muộn rồi. = Em ấy khóc mất
+- 新しい猫を買おう。 = Mua con mèo mới đi. = Rất phũ
+himari: うん…！ミケ、がんばって！ = Vâng…! Mike ơi, cố lên!
+v Tối hôm đó Himari nhắn: ミケ、ごはん食べたよ！ありがとう！
+t 餌 えさ thức ăn cho con vật
+t 飲み込む のみこむ nuốt
+@vs_119
+khach1: 大変！おじいさんが倒れています！ = Nguy rồi! Có ông cụ bị ngã ra kìa!
+? Việc đầu tiên
++ 大丈夫ですか！聞こえますか！ = Ông có sao không! Ông nghe thấy không!
+- 写真を撮って、ネットに出します。 = Chụp ảnh đăng lên mạng. = Phải cứu người trước
+- 急いで立たせます。 = Dựng ông dậy ngay. = Không tự ý di chuyển người bị ngã
+tongdai: 119番です。火事ですか、救急ですか。 = 119 xin nghe. Cháy hay cấp cứu ạ?
+? Nói qua điện thoại
++ 救急です。場所は体育館の前、男性が倒れています。 = Cấp cứu ạ. Trước nhà thi đấu, có một người đàn ông bị ngã.
+- 急です。早く来て。 = Gấp lắm. Tới mau. = Phải nói cấp cứu, ở đâu, ai bị gì
+- 休日です。 = Ngày nghỉ ạ. = 救急 là cấp cứu
+tongdai: 息はしていますか。話しかけ続けてください。救急車は五分で着きます。 = Ông ấy còn thở không? Hãy tiếp tục nói chuyện với ông. Năm phút nữa xe tới.
+v Xe cứu thương tới. Ông cụ nắm tay bạn: ありがとう…
+t 倒れる たおれる ngã, gục
+t 救急車 きゅうきゅうしゃ xe cứu thương
+t 続ける つづける tiếp tục
+@vs_dienvien
+お手柄でしたね。ご家族からお礼の電話がありました。 = Anh làm tốt lắm. Gia đình ông cụ gọi tới cảm ơn đấy.
+? Đáp khiêm tốn
++ いいえ、当たり前のことをしただけです。 = Dạ không, tôi chỉ làm việc nên làm thôi.
+- はい、私がいなければ死んでいました。 = Vâng, không có tôi là ông ấy chết rồi. = Kể công
+- お礼は現金がいいです。 = Cảm ơn thì tôi thích tiền mặt. = Mất hết ý nghĩa
+早い通報が命を救うんです。もう歩けるそうですよ。 = Báo sớm mới cứu được mạng người. Nghe nói ông đi lại được rồi.
+t 手柄 てがら công lao
+t 通報 つうほう báo tin khẩn
+t 救う すくう cứu
+@vs_tovien
+では、町内会を始めます。今日は夏祭りの係を決めます。 = Vậy họp tổ dân phố bắt đầu. Hôm nay phân công lễ hội hè.
+? Xung phong
++ 外国の屋台を出すのはどうでしょう。手伝います。 = Mở gian hàng món nước ngoài thì sao ạ? Cháu phụ.
+- 祭りはやめて、寝ましょう。 = Bỏ lễ hội, đi ngủ thôi. = Cả tổ đang háo hức
+- 係は全部、会長がやってください。 = Bác tổ trưởng làm hết đi ạ. = Đùn việc
+khach2: おお、若い人の意見はいいねえ！ = Ồ, ý kiến người trẻ hay đấy!
+ただ、火を使う店は、消防署に届けが要ります。 = Nhưng gian hàng dùng lửa phải báo với đội cứu hỏa.
+? Nhận việc
++ 書き方を教えてもらえれば、私が出しに行きます。 = Chỉ cháu cách viết thì cháu đi nộp ạ.
+- 火を使わないで、焼きます。 = Cháu nướng không dùng lửa. = Vô lý
+- 黙ってやりましょう。 = Cứ lẳng lặng mà làm. = Phải báo
+頼もしい！では、集会所の掃除をしてから帰りましょう。 = Đáng tin quá! Vậy dọn nhà sinh hoạt xong rồi về nhé.
+t 町内会 ちょうないかい tổ dân phố
+t 屋台 やたい gian hàng
+t 頼もしい たのもしい đáng tin cậy
+@vs_famiresu
+nana: フンさん、お願い！二人も休んじゃって、ホールが回らないの！ = Hùng ơi, giúp với! Nghỉ hai người, sảnh không kịp phục vụ!
+? Giúp bạn
++ 分かった。何番テーブルから運べばいい？ = Được. Mình bưng bàn số mấy trước?
+- 分かった。ホールを回すね。ぐるぐる。 = Được. Mình quay cái sảnh nhé. Vòng vòng. = ホールが回らない là không kịp phục vụ
+- 大変だね。がんばって。 = Vất nhỉ. Cố lên. = Bạn đang nhờ giúp
+nana: 熱いお皿は「熱いのでお気をつけください」って言ってね！ = Đĩa nóng thì nhớ nói "nóng, xin cẩn thận" nhé!
+! 熱い皿を出すときに言うのは = お気をつけください = お疲れさまでした = お先にどうぞ
+t 運ぶ はこぶ bưng
+@vs_famiresu2
+nana: 助かったー！フンさんがいなかったら、泣いてたよ。 = Cứu tinh! Không có Hùng là mình khóc rồi.
+? Đáp
++ 役に立ててよかった。皆さん、笑顔だったね。 = Giúp được là vui rồi. Khách ai cũng cười nhỉ.
+- 泣けばよかったのに。 = Khóc đi thì hơn. = Trêu quá đáng
+- 給料は十倍で。 = Lương gấp mười nhé. = Hơi tham
+nana: これ、まかない！それと、店長から今日の分。 = Cơm nhân viên đây! Còn đây là tiền công hôm nay, chú quản lý gửi.
+t 役に立つ やくにたつ có ích
+t 笑顔 えがお nụ cười
+@vs_kaiten
+いらっしゃい！レーンの物は自由に取って。注文はこの画面ね。 = Mời vào! Đĩa trên băng cứ lấy tự nhiên. Gọi món ở màn hình này nhé.
+? Hỏi một điều
++ 一度取ったお皿は、戻してはいけないんですよね。 = Đĩa đã lấy thì không được trả lại nhỉ?
+- 食べてから戻してもいいですか。 = Ăn xong trả lại được không? = Mất vệ sinh
+- 全部取ってもいいですか。見るだけです。 = Lấy hết được không? Chỉ xem thôi. = Lấy là phải ăn
+そう、それだけ守ってくれれば。わさびは別だよ。 = Đúng, giữ mỗi điều đó là được. Wasabi để riêng nhé.
+v Chị khách bên cạnh tay bế con, nhờ bạn lấy giúp mấy đĩa.
+t 自由 じゆう tự do
+t 守る まもる giữ (quy định)
+@vs_giatui
+このシミ、いつ付きましたか。何のシミですか。 = Vết này dính từ bao giờ? Vết gì vậy?
+? Trả lời thợ giặt
++ 昨日です。醤油をこぼしてしまいました。 = Hôm qua ạ. Cháu lỡ làm đổ xì dầu.
+- 昨日です。醤油が私をこぼしました。 = Hôm qua ạ. Xì dầu làm đổ cháu. = Ngược chủ ngữ
+- シミは私の友だちです。 = Vết bẩn là bạn cháu. = Đùa khó hiểu
+早くてよかった。水性だから落ちますよ。明日の夕方にできます。 = Sớm thế là tốt. Vết gốc nước nên tẩy được. Chiều mai xong.
+? Hỏi lại giờ
++ 明日の五時ごろ、取りに来てもいいですか。 = Khoảng 5 giờ mai cháu tới lấy được không ạ?
+- 昨日の五時ごろ、取りに来てもいいですか。 = Khoảng 5 giờ hôm qua cháu tới lấy được không? = Hôm qua đã qua rồi
+- 五時間、ここで待ちます。 = Cháu đợi ở đây năm tiếng. = Chiều mai mới xong
+はい、この番号札をなくさないでね。 = Được, đừng làm mất tấm số này nhé.
+t シミ シミ vết bẩn
+t 落ちる おちる (vết bẩn) sạch đi
+@vs_xedap
+自転車が撤去されたんですね。防犯登録の番号は分かりますか。 = Xe đạp bị dời đi ạ. Anh có biết số đăng ký chống trộm không?
+? Đưa giấy
++ はい、買ったときの控えを持ってきました。 = Có, tôi mang biên nhận lúc mua đây.
+- はい、電話番号なら分かります。自転車の。 = Có, số điện thoại thì tôi biết. Của cái xe. = Xe đạp không có số điện thoại
+- 盗まれたことにしてください。 = Cứ ghi là bị trộm giúp tôi. = Khai gian là phạm luật
+確認できました。保管料は二千円です。次からは駐輪場へお願いしますね。 = Xác nhận rồi ạ. Phí giữ 2.000 yên. Lần sau xin gửi ở bãi xe nhé.
+? Xin lỗi cho phải
++ はい、ご迷惑をおかけしました。 = Vâng, tôi đã làm phiền mọi người rồi.
+- 看板が小さいのが悪いんです。 = Tại biển báo nhỏ. = Đổ lỗi
+- また来ます。 = Tôi sẽ lại tới. = Chắc không nên
+ここから出て右です。気をつけて。 = Ra khỏi đây rẽ phải. Đi cẩn thận nhé.
+t 撤去 てっきょ dời đi
+t 防犯登録 ぼうはんとうろく đăng ký chống trộm
+t 保管料 ほかんりょう phí giữ
+@vs_kinh
+あの丸の、切れている方を教えてください。右目からです。 = Anh nói giúp hướng hở của vòng tròn kia nhé. Mắt phải trước.
+? Nhìn bảng chữ C
++ 上です。…次は、左です。 = Trên ạ. …Tiếp theo là trái.
+- 丸です。…次も、丸です。 = Hình tròn ạ. …Tiếp theo cũng tròn. = Phải nói hướng chỗ hở
+- 切れていません。元気です。 = Không đứt ạ. Khỏe. = Vòng chữ C có chỗ hở
+少し近視が進んでいますね。レンズを替えると楽ですよ。 = Cận tăng lên chút rồi. Thay tròng sẽ dễ chịu hơn.
+? Chọn tròng
++ パソコンをよく使うので、疲れにくいのがいいです。 = Tôi hay dùng máy tính nên muốn loại đỡ mỏi.
+- パソコンも見えるようにしてください。パソコンの目です。 = Cho máy tính nhìn rõ nữa. Mắt của máy tính. = Người đeo là bạn
+- 黒いレンズで、何も見えないのがいいです。 = Tròng đen, không thấy gì càng tốt. = Kính để nhìn mà
+t 近視 きんし cận thị
+t 疲れにくい つかれにくい khó mỏi
+@vs_khachla
+khach1: あの…日本語、少しだけ。温泉、行きたい。 = Xin lỗi… tiếng Nhật, chút xíu. Suối nóng, muốn đi.
+? Nói dễ hiểu cho khách du lịch
++ 温泉、ここから、バスで二十分です。 = Suối nóng, từ đây, xe buýt, 20 phút.
+- 当該施設へは路線バスのご利用が至便でございます。 = Tới cơ sở nói trên, sử dụng xe buýt tuyến là tiện nhất ạ. = Khách không hiểu kính ngữ khó
+- 日本語ができない人は行けません。 = Không biết tiếng Nhật thì không đi được. = Sai và bất lịch sự
+khach1: バス、どこ？ = Xe buýt, đâu?
+? Chỉ chỗ
++ あそこの、青い看板です。一緒に行きましょう。 = Biển màu xanh đằng kia. Mình đi cùng nhé.
+- 地図を買ってください。 = Mua bản đồ đi. = Chỉ luôn cho nhanh
+- バスは空です。 = Xe buýt là bầu trời. = Sai
+お客様を助けていただいて、ありがとうございます。「やさしい日本語」、お上手ですね。 = Cảm ơn anh đã giúp khách của chúng tôi. Anh nói "tiếng Nhật dễ hiểu" giỏi quá.
+t 看板 かんばん biển hiệu
+t やさしい日本語 やさしいにほんご tiếng Nhật đơn giản cho người nước ngoài
+@vs_khaitruong
+v Cả tổ dân phố tụ lại trước gian hàng. Mùi bánh mì thơm khắp phố.
+khach2: 列ができてるよ！次、何すればいい？ = Xếp hàng dài rồi kìa! Giờ bác làm gì tiếp?
+? Phân công khéo
++ すみませんが、お会計をお願いできますか。 = Phiền bác thu tiền giúp cháu được không ạ?
+- 突っ立ってないで、働け。 = Đừng đứng ngây ra, làm đi. = Quá hỗn với người lớn
+- 何もしないで、食べてください。 = Bác đừng làm gì, cứ ăn đi. = Đang thiếu người
+khach1: パクチー抜きでもできますか。 = Không bỏ rau mùi được không ạ?
+? Trả lời khách
++ はい、できます。少し{辛|から}いソースもありますよ。 = Được ạ. Có cả nước sốt hơi cay nữa.
+- パクチーを食べない人は帰ってください。 = Không ăn rau mùi thì mời về. = Đuổi khách
+- 抜いたパクチーは植えます。 = Rau mùi nhổ ra thì tôi trồng. = 抜き là không cho vào
+khach1: わあ、おいしい！来年も出してね！ = Oa, ngon quá! Năm sau lại mở nhé!
+t 列 れつ hàng người
+t 抜き ぬき không cho vào
+@qt_yakusho
+五十三番の方、二番窓口へどうぞ。今日はどうされましたか。 = Mời số 53 tới quầy 2. Hôm nay anh cần gì ạ?
+? Nói mình có giấy rồi
++ 書類はここに書きました。確認をお願いします。 = Giấy tờ tôi viết ở đây rồi. Nhờ chị xem giúp.
+- 書類はまだです。書いてください。 = Giấy chưa có. Chị viết đi. = Việc của mình thì mình viết
+- 五十三番は私の年です。 = 53 là tuổi tôi. = Là số thứ tự
+はい、お預かりします。おかけになってお待ちください。 = Vâng, tôi nhận. Mời anh ngồi chờ.
+t おかけになる おかけになる ngồi (kính ngữ)
+@qt_byoin
+おはようございます。診察券と保険証をお願いします。 = Chào buổi sáng. Cho tôi thẻ khám và thẻ bảo hiểm ạ.
+? Lần đầu tới
++ 初めてなので、診察券はまだありません。 = Lần đầu nên tôi chưa có thẻ khám ạ.
+- 診察券は電車の中です。切符ですね。 = Thẻ khám ở trên tàu. Là vé nhỉ. = 診察券 là thẻ khám bệnh
+- 保険は元気です。 = Bảo hiểm vẫn khỏe. = Họ cần cái thẻ
+では、問診票に書いてください。熱も計りましょうね。 = Vậy anh ghi vào phiếu hỏi bệnh nhé. Mình đo nhiệt độ luôn.
+t 診察券 しんさつけん thẻ khám
+t 問診票 もんしんひょう phiếu hỏi bệnh
+t 計る はかる đo
+@qt_ginko
+いらっしゃいませ。番号札をお取りになって、少々お待ちください。 = Kính chào quý khách. Xin lấy phiếu số và đợi một chút ạ.
+? Hỏi lễ tân ngân hàng
++ 口座のことなんですが、この番号で合っていますか。 = Tôi hỏi về tài khoản, số này đúng không ạ?
+- 番号札はお金になりますか。 = Phiếu số đổi ra tiền được không? = Không
+- 口を開けますか。 = Tôi há miệng ạ? = 口座 là tài khoản, không phải cái miệng
+はい、そちらで結構です。三番の窓口でお呼びします。 = Vâng, đúng rồi ạ. Sẽ gọi ở quầy số 3.
+t 口座 こうざ tài khoản
+@qt_kusuri
+こちらへどうぞ。お名前と生年月日を確認させてください。 = Mời anh qua đây. Cho tôi xác nhận tên và ngày sinh.
+? Trả lời
++ フンです。二千三年五月八日生まれです。 = Tôi là Hùng. Sinh ngày 8 tháng 5 năm 2003.
+- フンです。明日生まれます。 = Tôi là Hùng. Mai tôi sinh ra. = Ngày sinh là chuyện đã qua
+- 薬の名前は分かりません。 = Tên thuốc thì tôi không biết. = Họ hỏi tên bạn
+はい、ありがとうございます。お薬を用意しますね。 = Vâng, cảm ơn anh. Tôi chuẩn bị thuốc nhé.
+t 生年月日 せいねんがっぴ ngày tháng năm sinh
+@qt_shika
+三時のご予約ですね。お荷物はそちらのかごにどうぞ。 = Anh đặt lịch ba giờ ạ. Đồ đạc để vào giỏ kia nhé.
+? Báo tình hình
++ はい。先週から奥歯が少し痛いんです。 = Vâng. Từ tuần trước răng hàm tôi hơi đau.
+- はい。来週から奥歯が少し痛いです。 = Vâng. Từ tuần sau răng hàm tôi hơi đau. = Chưa tới tuần sau mà
+- かごに入ります。 = Tôi chui vào giỏ. = Để đồ vào giỏ
+エプロンをつけますね。椅子を倒しますよ。 = Tôi đeo yếm cho anh nhé. Ghế ngả ra đây.
+t 倒す たおす ngả ra
+@qt_buu
+お次の方、どうぞ。今日は発送ですか、受け取りですか。 = Mời người tiếp theo. Hôm nay gửi hay nhận ạ?
+? Trả lời
++ 発送です。箱はここで買えますか。 = Gửi ạ. Mua thùng ở đây được không anh?
+- 発送です。受け取ります。 = Gửi ạ. Tôi nhận. = Hai việc ngược nhau
+- 発想が足りません。 = Tôi thiếu ý tưởng. = 発送 (gửi hàng) và 発想 (ý tưởng) cùng đọc はっそう
+はい、大きさは三つあります。先に量りましょう。 = Vâng, có ba cỡ. Mình cân trước nhé.
+t 発送 はっそう gửi hàng
+t 受け取り うけとり nhận hàng
+@qt_toshokan
+こんにちは。返却ですか、それとも探し物ですか。 = Chào em. Em trả sách hay tìm sách?
+? Nhờ giúp
++ 探したい本があるんですが、番号の見方を教えてください。 = Em muốn tìm một cuốn, cô chỉ em cách xem số với ạ.
+- 返却です。本は家にあります。 = Em trả ạ. Sách ở nhà. = Không mang tới thì trả sao được
+- 探し物は私です。 = Thứ cần tìm là em. = Câu đùa
+背中のラベルを見て、数字、ひらがなの順に並んでいます。 = Nhìn nhãn ở gáy, xếp theo số rồi tới chữ Hiragana.
+t 返却 へんきゃく trả lại
+t 背 せ gáy sách, lưng
+@qt_ryokan
+ようこそお越しくださいました。こちらにお名前をお願いいたします。 = Chào mừng quý khách tới nhà trọ. Xin ghi tên vào đây ạ.
+? Đáp lễ
++ お世話になります。靴はここで脱ぐんですね。 = Nhờ nhà trọ chăm sóc ạ. Giày cởi ở đây nhỉ.
+- お世話はいりません。帰ります。 = Không cần chăm sóc. Tôi về. = Vừa tới mà
+- 靴は食べていいですか。 = Giày ăn được không? = Vô nghĩa
+はい、下駄箱へどうぞ。お部屋は「もみじ」でございます。 = Vâng, mời để vào tủ giày. Phòng của quý khách là "Lá đỏ" ạ.
+t 下駄箱 げたばこ tủ giày
+@qt_fudosan
+いらっしゃいませ。お部屋探しですか。ご希望をお聞かせください。 = Kính chào quý khách. Anh tìm phòng ạ? Cho tôi biết mong muốn của anh.
+? Nói mong muốn
++ 家賃は六万円まで、駅から近い所がいいです。 = Tiền nhà tới 60.000 yên, chỗ gần ga thì tốt ạ.
+- 希望は世界平和です。 = Mong muốn là hòa bình thế giới. = Họ hỏi về phòng
+- 家賃は駅までです。 = Tiền nhà tới nhà ga ạ. = Lẫn hai điều kiện
+ありがとうございます。三つほどご用意しますね。 = Cảm ơn anh. Tôi chuẩn bị chừng ba căn nhé.
+t 希望 きぼう mong muốn
+t 家賃 やちん tiền nhà
+@qt_keitai
+お待たせしました。今日はプランの変更ですか、故障ですか。 = Xin lỗi để anh chờ. Hôm nay anh đổi gói hay máy bị hỏng ạ?
+? Trả lời
++ プランの相談です。ギガが足りなくて。 = Tôi hỏi về gói cước. Dữ liệu không đủ dùng.
+- 故障です。私が。 = Hỏng ạ. Tôi hỏng. = Hỏi máy
+- プランターの相談です。花が枯れました。 = Tôi hỏi về chậu cây. Hoa héo rồi. = プラン là gói cước
+では、今の使い方を見てみましょう。 = Vậy để xem anh đang dùng thế nào nhé.
+t 変更 へんこう thay đổi
+t 故障 こしょう hỏng hóc
+@qt_supa
+あら、いらっしゃい。今日は何を作るの？ = Ồ, chào cháu. Hôm nay nấu món gì thế?
+? Trả lời cô Ueda
++ カレーです。じゃがいもは、どれがいいですか。 = Cà ri ạ. Khoai tây nên chọn loại nào cô?
+- カレーです。{加齢|かれい}です。 = Cà ri ạ. Là lão hóa ạ. = カレー (cà ri) và {加齢|かれい} (lão hóa) đọc gần giống
+- 作りません。見学です。 = Cháu không nấu. Cháu tham quan. = Hơi buồn
+煮るなら「メークイン」ね。崩れにくいのよ。 = Để kho thì chọn "May Queen". Khó nát lắm.
+t 煮る にる kho, ninh
+t 崩れる くずれる nát, vỡ
+@qt_izakaya
+お、いらっしゃい！何名様？ = Ồ, mời vào! Mấy người đây?
+? Trả lời chủ quán
++ 一人です。カウンター、いいですか。 = Một mình cháu ạ. Ngồi quầy được không chú?
+- 一名様です。私様です。 = Một ngài ạ. Là ngài tôi. = Không tự gọi mình là 様
+- 名前はフンです。 = Tên cháu là Hùng. = Họ hỏi mấy người
+どうぞどうぞ。はい、おしぼり。熱いよ！ = Mời mời. Khăn nóng đây. Coi chừng nóng!
+t 何名様 なんめいさま mấy vị
+t おしぼり おしぼり khăn ướt lau tay
+@qt_karaoke
+いらっしゃいませー。会員カードはお持ちですか。何時間にします？ = Kính chào quý khách. Anh có thẻ hội viên không ạ? Hát mấy tiếng ạ?
+? Trả lời
++ カードはないです。一時間でお願いします。 = Tôi không có thẻ. Cho một tiếng ạ.
+- 一時でお願いします。 = Cho tôi lúc một giờ ạ. = Một tiếng là 一時間
+- 会員は海です。 = Hội viên là biển. = Nghe nhầm
+二階の七番です。マイクは消毒済みですよ。 = Phòng 7 tầng hai. Mic đã khử trùng rồi ạ.
+t 会員 かいいん hội viên
+t 消毒 しょうどく khử trùng
+@qt_famiresu
+いらっしゃいませ！お好きな席へどうぞ。ご注文はこのタブレットでお願いします。 = Kính chào quý khách! Mời ngồi chỗ nào tùy thích. Gọi món trên máy bảng này ạ.
+? Hỏi thêm
++ おすすめは何ですか。{辛|から}くないのがいいです。 = Món nào ngon ạ? Tôi muốn món không cay.
+- おすすめは私です。 = Món ngon là tôi. = Câu đùa kỳ
+- 席は好きではありません。 = Tôi không thích cái ghế. = 好きな席 là chỗ tùy thích
+ハンバーグが一番人気です。目玉焼きも載りますよ。 = Hamburg bán chạy nhất ạ. Có cả trứng ốp la ở trên.
+t 人気 にんき được ưa chuộng
+t 目玉焼き めだまやき trứng ốp la
+@qt_biyou
+いらっしゃいませ。お荷物と上着、お預かりしますね。 = Kính chào quý khách. Để em giữ đồ và áo khoác cho anh nhé.
+? Nói muốn cắt thế nào
++ 横を短く、上は少し残してください。 = Cắt ngắn hai bên, phía trên để lại một chút ạ.
+- 横になって、少し寝てください。 = Nằm xuống ngủ một chút đi ạ. = 横になる là nằm xuống
+- 全部残してください。 = Để lại hết ạ. = Vậy thì cắt gì
+はい。かゆい所があったら、言ってくださいね。 = Vâng. Chỗ nào ngứa thì nói em nhé.
+t 短い みじかい ngắn
+t 残す のこす để lại

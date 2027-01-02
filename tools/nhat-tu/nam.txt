@@ -351,6 +351,49 @@ CUM
 うがいをします|súc miệng ạ|する
 光るったい|sáng lên đấy (giọng Hakata)|光る
 たれで|cho nước xốt nhé
+突っ立って|đứng ngây ra
+加齢|lão hóa
+メークイン|May Queen (loại khoai tây)
+お幸せに|chúc hạnh phúc
+おだいじに|mau khỏe nhé
+ゆうパック|Yu-Pack (gửi hàng bưu điện)
+詰め物|miếng trám
+パック|vỉ, hộp
+カップ|cái cốc
+よけてあげないと|phải tránh cho
+乗ってあげないと|phải leo lên
+頼んじゃおう|gọi luôn thôi|頼む
+飲んじゃうんだよな|cứ uống mất thôi|飲む
+ラストオーダー|lượt gọi món cuối
+ワンオーダー|mỗi người gọi một món
+至れり尽くせり|chu đáo hết mức
+指名料|phí chỉ định
+プリンター|máy in
+紙詰まり|kẹt giấy
+知らないよー|không biết đâu nhé
+外国産|hàng ngoại
+国産|hàng trong nước
+試し書き|viết thử
+ボウリング|bowling
+カッパ|áo mưa, quỷ nước Kappa
+ゆい|Yui (tên)
+けんたくん|bạn Kenta
+ひみつ|bí mật
+しちいちが、しち|bảy một là bảy
+しちに、じゅうし|bảy hai, mười bốn
+おかげさまで|nhờ trời
+傘をさして|che ô
+雑巾がけ|lau sàn bằng giẻ
+北岳|núi Kita
+おつけします|tặng kèm
+負担増|tốn thêm
+いつからか|từ lúc nào
+最終章|chương cuối
+ちはやふる|Chihayafuru (truyện về Karuta)
+お手つき|chạm nhầm lá bài
+ひらがなの順|thứ tự Hiragana
+お手つきしたら|nếu chạm nhầm
+書き込み|chữ viết thêm
 THEM
 ホームラン|cú đánh bóng ra ngoài sân, home run
 それだけ|chỉ vậy thôi
@@ -1082,7 +1125,6 @@ THEM
 生菓子|bánh tươi
 裏表紙|bìa sau
 裏表|mặt trong mặt ngoài
-書き込み|chữ ghi thêm
 持ち主|người chủ (đồ vật)
 視力|thị lực
 両目|hai mắt
@@ -1867,3 +1909,252 @@ THEM
 淹|pha
 わけ|lẽ, lý do
 ったい|(giọng Hakata) đấy
+親族|họ hàng
+彫れる|khắc được
+ハンコ|con dấu
+ゴム印|dấu cao su
+開設|mở (tài khoản)
+使い|việc dùng
+しばる|trói, ràng buộc
+ふりがな|chữ ghi cách đọc
+治せる|chữa được
+磨き|việc đánh, chà
+入り|đựng trong, có trong
+スプレー|bình xịt
+気がつく|nhận ra, để ý
+ソファ|ghế sofa
+時下|dạo này (trong thư)
+清栄|sức khỏe và thịnh vượng (trong thư)
+あったかい|ấm
+汁物|món nước, canh
+とめる|dừng (nét bút)
+はらう|vuốt (nét bút), trả tiền
+お話|câu chuyện
+三振|đánh trượt ba lần
+一気に|một hơi
+串|cái que
+トロッ|mềm chảy
+ミオ|Mio (tên)
+ご愁傷さま|xin chia buồn
+震度|cường độ rung
+脚|chân (bàn, ghế)
+常備薬|thuốc hay dùng
+手柄|công lao
+通報|báo tin khẩn
+歩ける|đi được
+会長|hội trưởng, tổ trưởng
+レーン|băng chuyền, làn
+シミ|vết bẩn
+友だち|bạn
+水性|gốc nước
+右目|mắt phải
+当該|nói trên (trang trọng)
+路線|tuyến đường
+至便|rất tiện (trang trọng)
+お次|người tiếp theo
+発送|gửi hàng
+返却|trả lại
+プランター|chậu trồng cây
+タブレット|máy tính bảng
+届け出|việc khai báo, đăng ký
+ごみ箱|thùng rác
+あぶない|nguy hiểm, suýt nữa
+広報|bản tin, tuyên truyền
+くじく|trẹo, bong gân
+くじ|lá thăm
+そうね|phải đấy
+振り込める|chuyển khoản được
+振り込む|chuyển khoản
+使い切る|dùng hết
+呼べる|gọi được
+お札|tiền giấy
+送り先|nơi nhận
+割れ物|đồ dễ vỡ
+新聞紙|giấy báo
+住める|ở được
+ジェネリック|thuốc generic
+シロップ|siro
+湿布|miếng dán giảm đau
+塗り薬|thuốc bôi
+サプリ|thực phẩm bổ sung
+組み合わせ|sự kết hợp
+親知らず|răng khôn
+煮物|món kho
+読み手|người đọc
+レポーター|phóng viên
+試食|ăn thử
+カート|xe đẩy
+すいか|dưa hấu
+ポンポン|bùm bụp
+こんにゃく|Konjac (bột khoai nưa)
+出せる|đưa ra được, in ra được
+スイーツ|món ngọt
+盗る|lấy trộm
+ご苦労|vất vả (nói với cấp dưới)
+ご苦労さん|vất vả rồi (nói với cấp dưới)
+イートイン|chỗ ngồi ăn tại tiệm
+カエル|con ếch
+お子様|trẻ em (lịch sự)
+頼める|nhờ được, gọi được
+大森|Omori (họ)
+におう|có mùi
+におい|mùi
+全席|toàn bộ chỗ ngồi
+喫煙|hút thuốc
+ピンポーン|kính coong
+ピンポン|kính coong
+長居|ngồi lâu
+待ち時間|thời gian chờ
+桃|quả đào
+ズズッ|sụp (tiếng húp mì)
+猫舌|lưỡi mèo, người sợ đồ nóng
+待ち|việc chờ
+塩分|lượng muối
+窓側|phía cửa sổ
+モーニング|suất ăn sáng
+トースト|bánh mì nướng
+控えめ|vừa phải, ít
+はかどる|trôi chảy
+相席|ngồi chung bàn
+満席|hết chỗ
+どける|dẹp ra
+ブラック|cà phê đen, màu đen
+佐藤|Sato (họ)
+月見|ngắm trăng
+黄身|lòng đỏ
+オムレツ|trứng cuộn
+キー|tông nhạc, chìa khóa
+ソーダ|soda
+縁起|điềm
+仲居|cô phục vụ nhà trọ
+ポテトチップ|khoai tây chiên lát
+朝風呂|tắm buổi sáng
+男女|nam nữ
+入れ替わる|đổi chỗ
+のれん|tấm rèm trước cửa
+まんじゅう|bánh bao nhân đậu
+力持ち|người khỏe
+卓球|bóng bàn
+卓|cái bàn
+思い切る|quyết liều
+後ろ髪|tóc phía sau
+パーマ|uốn tóc
+指名|chỉ đích danh
+いくらか|bao nhiêu
+ルームメイト|bạn cùng phòng
+取り直す|đặt lại, lấy lại
+食費|tiền ăn
+なかなか|mãi mà, khá là
+あきらめる|bỏ cuộc
+やってくる|tới, đi tới
+例文|câu mẫu
+警護|bảo vệ
+描ける|vẽ được
+さんずい|bộ ba chấm thủy
+切らす|để hết
+豚まん|bánh bao thịt
+やり方|cách làm
+手伝える|giúp được
+神人|người thần
+ギャグ|trò đùa
+リモート|từ xa, trực tuyến
+ミュート|tắt tiếng
+締め切り|hạn chót
+閉め切る|đóng kín
+差し入れ|quà mang tới động viên
+ドーナツ|bánh rán vòng
+税込み|đã gồm thuế
+税込|đã gồm thuế
+下ろせる|rút được
+帆|cánh buồm
+蛍|đom đóm
+産まれる|được sinh ra
+なめらか|trơn, mượt
+ガチャガチャ|máy quay trứng đồ chơi
+手加減|nương tay
+見張る|canh chừng
+半々|nửa nửa
+光らせる|làm sáng
+額縁|khung tranh
+イルカ|cá heo
+パス|bỏ lượt
+夜景|cảnh đêm
+だるま|búp bê Daruma
+ころぶ|ngã
+集まれる|tụ tập được
+ダンゴムシ|con cuốn chiếu
+どんぐり|hạt dẻ sồi
+宝物|báu vật
+サンタ|ông già Noel
+交代|đổi phiên
+抜け殻|vỏ lột, xác ve
+九九|bảng cửu chương
+道案内|chỉ đường
+夜道|đường ban đêm
+見回り|đi tuần
+ピザ|pizza
+消火|chữa cháy
+飛び越える|nhảy qua
+精算|tính tiền bù
+駅弁|cơm hộp bán ở ga
+期限切れ|hết hạn
+ラッシュ|giờ cao điểm
+ラッシー|Lassi (sữa chua Ấn Độ)
+バス停|bến xe buýt
+局長|trưởng bưu điện
+通れる|đi qua được
+赤信号|đèn đỏ
+旧暦|âm lịch
+きり|hồi kết, giới hạn
+ほうき|cái chổi
+塗りたて|mới sơn
+剥がれる|bong ra
+くるくる|vòng vòng
+ベランダ|ban công
+宅配|giao hàng tận nhà
+アイドル|thần tượng
+草取り|nhổ cỏ
+町中|cả phố
+すぎ|quá mức
+干せる|phơi được
+その間|trong lúc đó
+雷雨|mưa dông
+お出かけ|đi ra ngoài
+なんと|thật không ngờ
+サヨナラ|tạm biệt, cú đánh kết thúc trận
+総立ち|cả khán đài đứng dậy
+地獄谷|Jigokudani (thung lũng địa ngục)
+入ろう|vào thôi
+しくしく|âm ỉ
+きりきり|đau quặn
+顔色|sắc mặt
+ばらばら|rải rác, lung tung
+寄り道|ghé dọc đường
+ピース|giơ hai ngón tay
+カムオン|cảm ơn (tiếng Việt)
+ていねい|cẩn thận, lịch sự
+銭湯|nhà tắm công cộng
+ハムスター|chuột Hamster
+ハム|giăm bông
+ペースト|dạng kem
+凶|quẻ xấu
+書き直す|viết lại
+賽銭|tiền cúng
+くぐる|chui qua, đi qua
+一礼|cúi chào một cái
+お守り|bùa
+学業|việc học
+成就|thành tựu
+安産|sinh nở bình an
+祈願|cầu nguyện
+替わる|thay, đổi
+パンケーキ|bánh Pancake
+ぎりぎり|sát nút
+大嫌い|rất ghét
+母子|mẹ và con
+洗車|rửa xe
+裏道|đường tắt phía sau
+米麺|bún gạo
+五弱|5 yếu (cường độ động đất)
+三巻|tập ba
+一巻|tập một
