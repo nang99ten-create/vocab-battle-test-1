@@ -61,3 +61,11 @@ Kiểu vẽ ban đầu: pixel 16×16, nhìn từ trên xuống, nay là kiểu m
 - Thay cho thứ tự cũ ở mục "Từ và ngữ pháp": cứ 3 cây thì 1 cây mang mục sai, 2 cây mang mục chưa học. Từ chưa học xáo ngẫu nhiên mỗi lần mở, tránh từ vừa gặp ở săn đêm, đua xe (`vbbstu`).
 - Thư: đúng lần 1 thì 2 ngày sau hỏi lại, đúng lần 2 thì 3 ngày sau, đủ 3 lần liền thì vào sổ từ. Mỗi sáng tối đa 12 câu (`HOITD`).
 - Trò nhỏ (`G.boDe`): mục vừa hỏi nghỉ 60 lượt.
+
+## Kiểu vẽ pixel thật và bản đồ bày tay (02/01/2027, THAY cho phần "vẽ mịn" ở trên)
+Người dùng muốn đẹp như Stardew Valley (học cách vẽ, không chép hình), chê nhà, cây, đồ lặp lại và đồ rải lung tung chắn đường.
+- Mọi hình và nền vẽ đúng 1 điểm ảnh một đơn vị, `co()` phóng số nguyên lần, không làm mượt. Không dùng bản K = 4 nữa; luồng riêng `nt-net.js` chỉ vẽ nền (K = 1, màu đi từng nấc).
+- `nt-cayto.js`: cây to, 13 dáng tán ở `DANG`, mỗi loài chọn dáng ở `LOAI`. `nt-caydang.js`: dáng lá, thân, giàn của từng cây trồng. `nt-nhamoi.js`: 19 nhà và 13 tiệm, mỗi căn một hàm ghép riêng. `nt-canhmoi.js`: đồ bày mới (`k: 'cm', m: tên`). Đầu dân làng cỡ nhỏ: `lamPixel` trong `nt-ve-nguoi.js`.
+- `nt-dat.js`: làng (x từ 74) bày lại từ đầu, đường uốn (`PHO`), thác, suối, hồ (`THAC`, `SUOI`, `HO`), vách đá loại đất 8. Nông trại (x dưới 64) giữ nguyên chỗ. Luật bày đồ ghi ngay trên hàm `lap()`, bộ kiểm thử `nong-trai-test.cjs` giữ luật đó: không ô nào chui vào rồi kẹt, không cây cùng loài đứng gần nhau, không đồ giữa đường, 32 nhà 32 dáng.
+- Đồ soạn tay vướng chỗ thì tự dời sang ô gần nhất; `lap().HONG` liệt kê món không đặt được.
+- Thứ tự nạp tệp: `ban-sung-mo.js` nạp theo nhóm, trong một nhóm không đảm bảo thứ tự, nên tệp nào cần tệp khác thì phải ở nhóm sau.
