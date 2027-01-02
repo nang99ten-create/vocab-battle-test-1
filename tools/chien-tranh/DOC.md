@@ -16,7 +16,8 @@ Mở bằng `moChienTranh()` (nút `data-game="chientranh"`). Chỉ tải khi b�
 | ct-map.js, ct-hp.js, ct-nha.js, ct-them.js, ct-dat.js | hai bản đồ, công trình Hải Phòng, nhà cửa, địa hình, cây cỏ, trời |
 | ct-goc.js, ct-anh.js, ct-hat.js, ct-am.js | dựng khối và sơn, xử lý ảnh, khói lửa, âm thanh |
 
-- Luật: mỗi lúc chỉ tranh một điểm `G.kt`; `G.diem[k].tl` từ -1 (ta) tới 1 (địch). `G.che`: 'chiem', 'diet' (1.000 đấu 1.000), 'khong', 'tap'. Mất xe thì chờ `CT.hoiXe(id)` giây.
+- Cân bằng: lính chia tiểu đội 7 người (`G.dong.td[phe]`), `tt` là 'tien' hoặc 'giu'; gần địch thì nửa tổ nấp bắn che, nửa tổ nhảy tới chỗ nấp kế. Mỗi bên 2 tăng, 1 bọc thép, 1 phòng không, 2 pháo, mỗi lúc 1 máy bay (`khoiQuan`, `luotBay`). Pháo và phòng không tự dời theo mặt trận (`doiTranDia`). Tiếng có vị trí mà không có cờ `minh` là tiếng NPC: nhỏ lại và có hạn mức (`HM` trong ct-am.js).
+- Luật: mỗi lúc chỉ tranh một điểm `G.kt`; `G.diem[k].tl` từ -1 (ta) tới 1 (địch). `G.che`: 'chiem', 'diet' (đánh tới hết quân, 300, 600 hoặc 1.000 mỗi bên), 'khong', 'tap'. Mất xe thì chờ `CT.hoiXe(id)` giây.
 - Phím: E lên xuống xe, U thả UAV rồi về, Y "đánh vào đây", T bộ đàm, Tab bản đồ lớn. Máy bay: R đổi mục tiêu, F tự bám, 1 tới 5 vũ khí, C tắt máy rơi, Z lộn né, X mồi bẫy. Pháo: A D hướng, W S góc, giữ chuột trái lấy lực.
 - Rời trận thì `boTran` dọn sạch; texture hay khung xương tạo riêng phải bỏ vào `CT.rac`.
 - Đồ họa 3 mức `CT.muc` 0, 1, 2 tự chọn theo máy; nét tự hạ theo tốc độ khung (BSHinh.giuNet).
