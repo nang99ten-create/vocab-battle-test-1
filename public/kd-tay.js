@@ -1,0 +1,37 @@
+/* KỸ SƯ ĐIỆN: bàn tay và dụng cụ ở góc nhìn thứ nhất. Dựng trong cảnh riêng, vẽ đè lên cảnh chính sau khi xóa độ sâu. KD.Tay(X) -> { dat(dụng cụ), bam(x, y), ve(ren, dt), xoa }. Ghi chú: tools/ky-su-dien/DOC.md */
+(function () {
+  'use strict';
+  const T = window.T3, KD = window.KD, { V3, H, Gom } = KD, { PI, sin, min, max, tan, exp } = Math;
+  const DC = { /* dụng cụ cầm tay, trục z */
+    siet: G => { G.them(H.tien([[0, 0], [.009, .002], [.0135, .012], [.0125, .04], [.015, .07], [.011, .088], [.006, .095], [0, .095]], 22), 'nhua', '#d8362a', 0, 0, .05, -PI / 2).them(H.tru(.0155, .012, 22), 'nhua', '#f0c12c', 0, 0, .0, PI / 2).them(H.tru(.0042, .1, 14), 'nhua', '#d8362a', 0, 0, -.09, PI / 2).them(H.tru(.0026, .024, 12), 'kim', '#cfd3d6', 0, 0, -.148, PI / 2); },
+    cat: G => { for (const s of [-1, 1]) G.them(H.ong([[s * .013, 0, .075], [s * .016, 0, .03], [s * .008, 0, -.02], [s * .004, 0, -.045]], .0072, 24), 'nhua', '#d8362a').them(H.bo(.011, .012, .05, .004), 'nham', '#9aa2a6', s * -.0045, 0, -.07, 0, s * .1); G.them(H.tru(.009, .014, 20), 'kim', '#cfd3d6', 0, 0, -.048); },
+    que: (G, m) => { G.them(H.tien([[0, 0], [.0035, 0], [.005, .012], [.0095, .018], [.0095, .022], [.007, .028], [.0075, .12], [.004, .13], [0, .13]], 20), 'nhua', m, 0, 0, -.085, PI / 2).them(H.tru(.0011, .03, 10), 'kim', '#e3e6e8', 0, 0, -.1, PI / 2).them(H.ong([[0, 0, .045], [0, .005, .1], [.02, -.04, .2], [.03, -.16, .3]], .0032, 24), 'cao', m); },
+    kep: G => { G.them(H.bo(.062, .034, .14, .012), 'nhua', '#e8b21c', -.004, .012, .005).them(H.bo(.046, .004, .034, .001), 'nhua', '#b9c7ab', -.004, .03, .03).them(H.tru(.014, .006, 22), 'nhua', '#22272b', -.004, .031, -.012).them(H.vong(.034, .0085, 36), 'nhua', '#d8362a', -.004, .012, -.1, PI / 2); },
+    khoa: G => { G.them(H.bo(.044, .02, .04, .005), 'bong', '#d0261d', -.004, .006, -.05).them(H.ong([[-.018, .006, -.07], [-.018, .006, -.096], [-.004, .006, -.108], [.01, .006, -.096], [.01, .006, -.07]], .0038, 26), 'kim', '#d5d9dc').them(H.bo(.05, .002, .075, .001), 'nhua', '#f4f4f0', -.004, -.02, -.06, .2); },
+    nhiet: G => { G.them(H.bo(.046, .11, .05, .012), 'nhua', '#24292d', 0, -.02, .01).them(H.bo(.085, .07, .05, .012), 'nhua', '#2f6fae', 0, .07, -.02).them(H.bo(.066, .05, .002, .002), 'sang', '#7a3aa0', 0, .07, .006).them(H.tru(.017, .018, 22), 'nhua', '#111', 0, .07, -.052, PI / 2); },
+    xem: G => { G.them(H.tru(.0125, .12, 22), 'nhua', '#22272b', 0, 0, -.01, PI / 2).them(H.tru(.0185, .03, 24, .0135), 'nhua', '#22272b', 0, 0, -.08, PI / 2 * -1).them(H.tru(.016, .002, 24), 'sang', '#fff6d8', 0, 0, -.096, PI / 2); },
+    day: G => { G.them(H.ong([[.0, 0, .12], [0, 0, .04], [0, 0, -.05], [.002, .002, -.09]], .0036, 30), 'cao', '#7a3d17').them(H.tru(.0046, .012, 14), 'nhua', '#3f6fc0', .002, .002, -.094, PI / 2).them(H.tru(.0022, .012, 10), 'kim', '#d5a24a', .002, .002, -.105, PI / 2).them(H.ong([[0, 0, .12], [.01, -.05, .2], [.0, -.16, .28]], .0036, 20), 'cao', '#7a3d17'); }
+  };
+  KD.Tay = X => {
+    const sc = new T.Scene(), cam = new T.PerspectiveCamera(50, 1, .02, 5), R = new T.Group(), L = new T.Group(); sc.add(R, L); sc.environment = X.sc.environment; sc.environmentIntensity = .9; const d = new T.DirectionalLight('#fff4e2', 2.1); d.position.set(-.6, 1, .6); sc.add(d, new T.HemisphereLight('#dfe9f2', '#6b6258', 1)); let cong = '', gang = null, tb = 0, dich = null, tg = 0, on = 1, trai = 0;
+    const mm = new V3(), KHONG = new V3(), en = new T.Euler(), qn = new T.Quaternion(), Q0 = new T.Quaternion().setFromRotationMatrix(new T.Matrix4().makeBasis(new V3(0, 0, 1), new V3(0, -1, 0), new V3(1, 0, 0))); const don = g => { while (g.children.length) { KD.boNhom(g.children[0]); g.remove(g.children[0]); } };
+    /* kiểu cầm cho từng dụng cụ: but = cầm như cầm bút, nam = đặt trong lòng bàn tay, chi = trỏ */
+    const CAM = { tay: 'chi', siet: 'but', day: 'but', do: 'but', mg: 'but', thay: 'but', khoa: 'but', cat: 'nam', kep: 'nam', nhiet: 'nam', xem: 'nam' };
+    const gan = (nhom, q, kieu, ve) => { const G = new Gom(); ve(G); const o = G.xay(false); if (kieu === 'but') { const t9 = q.tip[0].clone().add(q.tip[1]).add(q.cai).multiplyScalar(1 / 3), a = t9.clone().sub(new V3(-.026, .016, -.028)).normalize(); o.quaternion.setFromUnitVectors(new V3(0, 0, -1), a); o.position.copy(t9).addScaledVector(a, .012); } else { o.quaternion.setFromRotationMatrix(new T.Matrix4().makeBasis(new V3(0, 0, 1), new V3(0, -1, 0), new V3(1, 0, 0))); o.position.set(-.012, -.036, -.066); } nhom.add(o); let zz = 0; o.traverse(m => { if (m.geometry) { m.geometry.computeBoundingBox(); zz = min(zz, m.geometry.boundingBox.min.z); } }); nhom.mui = new V3(0, 0, zz).applyQuaternion(o.quaternion).add(o.position); };
+    const mot = (nhom, kieu, ve) => { const ga = X.bh ? X.bh.gang : X.v.k === 'bo' ? 0 : 1, q = KD.nanTay(kieu, { gang: ga, h: MIN ? .0042 : undefined }); nhom.add(q.g); nhom.mui = q.tip[0].clone(); if (ve) gan(nhom, q, kieu, ve); gang = ga; };
+    const MIN = matchMedia('(pointer:coarse)').matches; let kieuR = 'chi';
+    function dung() { don(R); don(L); kieuR = CAM[cong] || 'chi'; const q = { do: 'que', mg: 'que', thay: 'siet' }[cong] || cong; mot(R, kieuR, q === 'que' ? G => DC.que(G, '#c9281e') : DC[q] ? G => DC[q](G) : null); trai = cong === 'do' || cong === 'mg' || cong === 'day'; if (trai) mot(L, 'but', cong === 'day' ? G => DC.siet(G) : G => DC.que(G, '#16191b')); }
+    return {
+      dat(c) { if (c === cong && gang === (X.bh ? X.bh.gang : 1)) return; cong = c; dung(); tb = -1; }, an(b) { on = !b; }, lai() { if (cong) dung(); },
+      bam(x, y) { dich = [x, y]; tg = 0; },
+      ve(ren, dt, vung, kc, che) {
+        if (!on || !cong) return; const [W, Hh] = X.co(), f = tan(cam.fov * PI / 360), a = W / Hh, z = .46, hy = f * z, hx = hy * a; if (cam.aspect !== a) { cam.aspect = a; cam.updateProjectionMatrix(); } const tl = .74 * min(1, .4 + a * .6); R.scale.setScalar(tl); L.scale.set(-tl, tl, tl); tb += (0 - tb) * (1 - exp(-dt * 7)); const day = 1 - 2 * (vung[1] + vung[3]) / Hh, xp = (vung[0] + vung[2]) / W * 2 - 1, xt = vung[0] / W * 2 - 1, cx = (xp + xt) / 2, rx = (xp - xt) / 2, s = performance.now() / 1000, di = che === 'di' ? (X.di.buoc || 0) : 0, nh = sin(di * 2.2) * .006, nl = Math.abs(sin(di * 2.2)) * .008, ha = che === 'di' ? -.045 : 0;
+        let k2 = 0, X1 = 0, Y1 = 0; if (dich) { tg += dt; const k = tg < .16 ? tg / .16 : max(0, 1 - (tg - .16) / .34); if (tg > .5) dich = null; else { X1 = (dich[0] / W * 2 - 1) * hx; Y1 = (1 - dich[1] / Hh * 2) * hy; k2 = k * k * (3 - 2 * k); } }
+        /* đặt tay theo MŨI dụng cụ: nghỉ ở góc dưới, chạm vào đâu thì mũi tới đúng chỗ đó */
+        const dat = (g, x9, tam, e, lech) => { const nm = g === R && kieuR === 'nam'; en.set(...e); g.quaternion.setFromEuler(en); if (nm) g.quaternion.multiply(Q0); const x0 = (cx + rx * x9) * hx + nh + sin(s * .9 + lech) * .0012, y0 = day * hy + .05 * tl / .74 + tb * .2 - nl + ha + sin(s * 1.3 + lech) * .0015; mm.copy(g.mui || KHONG).multiply(g.scale).applyQuaternion(g.quaternion); g.position.set(x0 + (X1 - x0) * k2 * tam, y0 + (Y1 - y0) * k2 * tam, -z - .03 * k2 * tam).sub(mm); };
+        dat(R, .46, 1, kieuR === 'nam' ? [.32, .3, 0] : [1.02, .3, -.22], 0); if (trai) dat(L, -.42, .25, [1.02, -.3, .22], 1); const ac = ren.autoClear; ren.autoClear = false; ren.clearDepth(); const sh = ren.shadowMap.enabled; ren.shadowMap.enabled = false; ren.render(sc, cam); ren.shadowMap.enabled = sh; ren.autoClear = ac;
+      },
+      xoa() { don(R); don(L); }
+    };
+  };
+})();
