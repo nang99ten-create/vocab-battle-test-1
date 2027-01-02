@@ -1,0 +1,285 @@
+すみません||cảm ơn (áy náy)|手伝ってくれて、すみません。|Cảm ơn bạn đã giúp tôi.
+半|はん|rưỡi|今は七時半です。|Bây giờ là bảy giờ rưỡi.
+出る|でる|xuất hiện, tham gia|彼はテレビに出ました。|Anh ấy xuất hiện trên tivi.
+聞く|きく|hỏi|先生に聞いてください。|Hãy hỏi thầy giáo.
+借りる|かりる|thuê|東京で部屋を借りました。|Tôi thuê một căn phòng ở Tokyo.
+頼む|たのむ|gọi món|コーヒーを頼みました。|Tôi đã gọi cà phê.
+メール||tin nhắn|友達にメールを送ります。|Tôi gửi tin nhắn cho bạn.
+もう||nữa, thêm|もう一つください。|Cho tôi thêm một cái nữa.
+悪い|わるい|có lỗi, dở|私が悪かったです。|Là tôi có lỗi.
+高い|たかい|đắt|このかばんは高いです。|Cái túi này đắt.
+きれい||sạch sẽ|手をきれいに洗います。|Tôi rửa tay sạch sẽ.
+いる||cần|お金がいります。|Cần có tiền.
+隣|となり|nhà hàng xóm|隣の人は親切です。|Người hàng xóm tốt bụng.
+消す|けす|xóa, tẩy|字を消しゴムで消します。|Tôi xóa chữ bằng cục tẩy.
+出す|だす|nộp, gửi đi|宿題を出してください。|Hãy nộp bài tập.
+持つ|もつ|có, sở hữu|車を持っていますか。|Bạn có ô tô không?
+違う|ちがう|sai, nhầm|答えが違います。|Câu trả lời sai rồi.
+かかる||bị (ổ khóa, điện thoại), mắc|電話がかかってきました。|Có điện thoại gọi đến.
+かかる||tốn, mất|駅まで十分かかります。|Đến ga mất mười phút.
+かける||đeo (kính)|父は眼鏡をかけています。|Bố tôi đeo kính.
+かける||gọi (điện thoại)|母に電話をかけます。|Tôi gọi điện cho mẹ.
+度|ど|độ (nhiệt độ)|今日は三十度です。|Hôm nay ba mươi độ.
+薄い|うすい|nhạt (vị, màu)|このスープは味が薄いです。|Món súp này vị nhạt.
+遅い|おそい|muộn|今日は帰りが遅いです。|Hôm nay tôi về muộn.
+細い|ほそい|gầy, thon|彼女は足が細いです。|Cô ấy chân thon.
+丈夫|じょうぶ|khỏe mạnh|体が丈夫です。|Cơ thể khỏe mạnh.
+結構|けっこう|không cần đâu (từ chối)|いいえ、結構です。|Không, tôi không cần đâu.
+問題|もんだい|câu hỏi, bài tập|次の問題を読んでください。|Hãy đọc câu hỏi tiếp theo.
+困る|こまる|phiền, bất tiện|ここで吸われると困ります。|Hút thuốc ở đây thì phiền lắm.
+大変|たいへん|rất, vô cùng|大変おいしかったです。|Ngon vô cùng.
+どうも||không hiểu sao, có vẻ|どうも調子が悪いです。|Không hiểu sao tôi thấy không khỏe.
+どうも||cảm ơn (ngắn gọn)|プレゼント、どうも。|Quà này, cảm ơn nhé.
+入る|はいる|vào (học, làm)|来年大学に入ります。|Năm sau tôi vào đại học.
+切る|きる|cúp, ngắt (máy)|電話を切ってください。|Hãy cúp điện thoại.
+取る|とる|đạt, lấy được (điểm)|テストで百点を取りました。|Tôi đạt một trăm điểm bài kiểm tra.
+引く|ひく|trừ|十から三を引きます。|Lấy mười trừ ba.
+引く|ひく|bị (cảm)|風邪を引きました。|Tôi bị cảm.
+立つ|たつ|đứng dậy|みんな立ってください。|Mọi người hãy đứng dậy.
+降りる|おりる|xuống (tàu, xe)|次の駅で降ります。|Tôi xuống ở ga tiếp theo.
+開ける|あける|mở (cửa)|窓を開けてもいいですか。|Tôi mở cửa sổ được không?
+暗い|くらい|u ám, trầm lặng|彼は性格が暗いです。|Anh ấy tính cách trầm lặng.
+明るい|あかるい|vui vẻ, lạc quan|彼女は明るい人です。|Cô ấy là người vui vẻ.
+甘い|あまい|dễ dãi, nuông chiều|父は妹に甘いです。|Bố nuông chiều em gái tôi.
+若い|わかい|ít (số), nhỏ hơn|番号の若い人から入ります。|Người có số nhỏ hơn vào trước.
+手|て|cách, chiêu|ほかに手がない。|Không còn cách nào khác.
+顔|かお|sắc mặt, vẻ mặt|どうしたの、暗い顔をして。|Sao thế, sắc mặt u ám vậy?
+頭|あたま|đầu óc, trí óc|兄は頭がいいです。|Anh trai tôi đầu óc thông minh.
+目|め|thứ (số thứ tự)|二つ目の角を曲がります。|Rẽ ở góc thứ hai.
+口|くち|cửa, lối (ra vào)|駅の北口で会いましょう。|Gặp nhau ở cửa bắc nhà ga nhé.
+返事|へんじ|trả lời, hồi âm|早く返事をください。|Hãy trả lời tôi sớm.
+彼|かれ|bạn trai|彼とデートします。|Tôi hẹn hò với bạn trai.
+彼女|かのじょ|bạn gái|彼女はいますか。|Bạn có bạn gái không?
+間|あいだ|giữa|銀行は駅と学校の間にあります。|Ngân hàng nằm giữa nhà ga và trường học.
+しまう||lỡ, mất rồi|財布を忘れてしまいました。|Tôi lỡ quên ví mất rồi.
+しまう||cất đi|服をたんすにしまいます。|Tôi cất quần áo vào tủ.
+写す|うつす|chép lại|黒板の字をノートに写します。|Tôi chép chữ trên bảng vào vở.
+丁寧|ていねい|cẩn thận, kỹ|丁寧に字を書きます。|Tôi viết chữ cẩn thận.
+折る|おる|gập, gấp|紙を半分に折ります。|Gấp đôi tờ giấy.
+無くなる|なくなる|hết, cạn|お金が無くなりました。|Hết tiền rồi.
+開く|ひらく|tổ chức (tiệc, họp)|来週パーティーを開きます。|Tuần sau tôi tổ chức tiệc.
+付く|つく|bật lên, sáng (đèn)|部屋の電気が付いています。|Đèn trong phòng đang sáng.
+線|せん|tuyến (tàu)|次は山手線に乗ります。|Tiếp theo tôi đi tuyến Yamanote.
+毛|け|tóc, sợi lông|犬の毛が長いです。|Lông con chó dài.
+冷房|れいぼう|máy lạnh|冷房をつけましょう。|Bật máy lạnh đi.
+過ぎる|すぎる|trôi qua|時間が早く過ぎます。|Thời gian trôi qua nhanh.
+過ぎる|すぎる|quá mức|昨日は食べ過ぎました。|Hôm qua tôi ăn quá mức.
+予定|よてい|lịch trình, kế hoạch|明日の予定は何ですか。|Lịch trình ngày mai là gì?
+熱|ねつ|nhiệt, sức nóng|太陽の熱でお湯を作ります。|Dùng nhiệt mặt trời để làm nước nóng.
+空く|あく|trống, rảnh|この席は空いていますか。|Chỗ này có trống không?
+焼ける|やける|rám nắng|海で肌が焼けました。|Da tôi rám nắng vì đi biển.
+漬ける|つける|muối (dưa)|祖母は野菜を漬けます。|Bà tôi muối rau.
+噛む|かむ|cắn|犬が足を噛みました。|Con chó cắn vào chân.
+うまい||giỏi, khéo|彼は歌がうまいです。|Anh ấy hát giỏi.
+訳|わけ|ý nghĩa, bản dịch|この言葉の訳が分かりません。|Tôi không hiểu ý nghĩa của từ này.
+受ける|うける|dự (thi), học|来月試験を受けます。|Tháng sau tôi dự thi.
+おかしい||buồn cười|彼の話はおかしくて笑った。|Chuyện của anh ấy buồn cười quá, tôi bật cười.
+凄い|すごい|dữ dội, ghê gớm|外は凄い雨です。|Bên ngoài mưa dữ dội.
+はず||đáng lẽ, theo lẽ|もう着いたはずです。|Đáng lẽ đã đến nơi rồi.
+はず||chắc chắn là|彼は来るはずです。|Chắc chắn là anh ấy sẽ đến.
+大事|だいじ|giữ gìn (sức khỏe)|お体を大事にしてください。|Hãy giữ gìn sức khỏe.
+別|べつ|khác|別の日に会いましょう。|Gặp nhau vào ngày khác nhé.
+人気|にんき|nổi tiếng, được yêu thích|この店は人気があります。|Quán này rất được yêu thích.
+為|ため|vì, do|雨の為、試合は中止です。|Vì mưa nên trận đấu bị hủy.
+細かい|こまかい|lẻ (tiền)|細かいお金がありません。|Tôi không có tiền lẻ.
+細かい|こまかい|chi tiết, tỉ mỉ|細かい説明が必要です。|Cần giải thích chi tiết.
+合う|あう|hợp, vừa|この靴は足に合いません。|Đôi giày này không vừa chân.
+下げる|さげる|dọn đi (bát đĩa)|お皿を下げてもいいですか。|Tôi dọn đĩa đi được không?
+中々|なかなか|mãi mà (không)|バスが中々来ません。|Xe buýt mãi mà không đến.
+ばかり||vừa mới|日本に来たばかりです。|Tôi vừa mới đến Nhật.
+ばかり||toàn là, chỉ toàn|弟はゲームばかりしています。|Em trai tôi chỉ toàn chơi game.
+代|だい|tiền (phí)|タクシー代を払います。|Tôi trả tiền taxi.
+うかがう||hỏi (khiêm nhường)|少しうかがってもいいですか。|Tôi xin hỏi một chút được không ạ?
+うかがう||đến thăm (khiêm nhường)|明日、お宅にうかがいます。|Ngày mai tôi sẽ đến thăm nhà ngài.
+失礼|しつれい|xin phép (ra về)|お先に失礼します。|Tôi xin phép về trước.
+失礼|しつれい|thất lễ, vô lễ|失礼なことを言わないで。|Đừng nói điều vô lễ.
+上がる|あがる|hồi hộp, run|人の前で話すと上がります。|Nói trước đám đông là tôi run.
+上がる|あがる|tăng lên|値段が上がりました。|Giá đã tăng lên.
+届く|とどく|với tới|手が棚に届きません。|Tay tôi không với tới kệ.
+届く|とどく|được gửi đến|荷物が届きました。|Hàng đã được gửi đến.
+直す|なおす|sửa lỗi, chữa (bài)|作文を直してください。|Hãy sửa bài văn giúp tôi.
+残る|のこる|ở lại|一人で会社に残りました。|Tôi ở lại công ty một mình.
+残る|のこる|còn lại, sót|料理がたくさん残りました。|Đồ ăn còn lại nhiều.
+点|てん|điểm, khía cạnh|この点に注意してください。|Hãy chú ý điểm này.
+点|てん|điểm số|テストの点が悪かった。|Điểm kiểm tra của tôi kém.
+席|せき|vắng chỗ, chỗ ngồi|田中は今、席を外しています。|Anh Tanaka hiện không ở chỗ ngồi.
+付き合う|つきあう|hẹn hò, quen nhau|二人は三年付き合っています。|Hai người hẹn hò được ba năm.
+付き合う|つきあう|đi cùng, tháp tùng|買い物に付き合ってくれる？|Đi cùng tôi mua sắm được không?
+切れる|きれる|hết, cạn|電池が切れました。|Hết pin rồi.
+切れる|きれる|nổi cáu|彼はすぐ切れる。|Anh ta rất dễ nổi cáu.
+切れる|きれる|đứt|糸が切れました。|Sợi chỉ bị đứt.
+組|くみ|lớp (học)|私は三年二組です。|Tôi học lớp 3-2.
+節|ふし|khớp, đốt|指の節が痛い。|Khớp ngón tay đau.
+当たる|あたる|trúng (thưởng, đoán)|宝くじが当たった。|Tôi trúng xổ số.
+当たる|あたる|va trúng, đập vào|ボールが頭に当たった。|Quả bóng đập trúng đầu.
+抜ける|ぬける|rụng, tuột|髪がよく抜ける。|Tóc hay bị rụng.
+抜ける|ぬける|xuyên qua, thoát khỏi|トンネルを抜けると海が見えた。|Xuyên qua đường hầm thì thấy biển.
+外す|はずす|rời (chỗ)|ちょっと席を外します。|Tôi xin rời chỗ một lát.
+外す|はずす|tháo, gỡ|時計を外してください。|Hãy tháo đồng hồ ra.
+流れる|ながれる|trôi, chảy|川が静かに流れる。|Con sông lặng lẽ chảy.
+流れる|ながれる|phát, vang lên (nhạc)|店に音楽が流れている。|Trong quán đang phát nhạc.
+解く|とく|cởi, tháo (dây)|靴のひもを解く。|Cởi dây giày.
+解く|とく|giải (bài)|数学の問題を解く。|Giải bài toán.
+詰まる|つまる|tắc, nghẹt|鼻が詰まっている。|Mũi tôi bị nghẹt.
+詰まる|つまる|đầy, kín|予定が詰まっている。|Lịch trình kín mít.
+測る|はかる|đo|熱を測りましょう。|Đo nhiệt độ nào.
+苦い|にがい|cay đắng (trải nghiệm)|苦い経験をした。|Tôi đã có một trải nghiệm cay đắng.
+苦い|にがい|đắng|この薬は苦い。|Thuốc này đắng.
+固い|かたい|chắc chắn, kiên định|彼の決心は固い。|Quyết tâm của anh ấy rất kiên định.
+固い|かたい|cứng|この肉は固い。|Thịt này cứng.
+鋭い|するどい|nhạy bén, sắc sảo|彼女は勘が鋭い。|Cô ấy có trực giác nhạy bén.
+鋭い|するどい|sắc nhọn|鋭いナイフで切る。|Cắt bằng con dao sắc nhọn.
+厚い|あつい|nồng hậu|厚いもてなしを受けた。|Tôi được tiếp đãi nồng hậu.
+寒い|さむい|nhạt nhẽo (trò đùa)|彼の冗談は寒い。|Trò đùa của anh ta nhạt nhẽo.
+調子|ちょうし|giai điệu, nhịp|歌の調子に合わせて踊る。|Nhảy theo nhịp bài hát.
+調子|ちょうし|tình trạng, phong độ|体の調子がいい。|Tình trạng cơ thể tốt.
+場合|ばあい|lúc, tình huống|今は笑っている場合ではない。|Bây giờ không phải lúc để cười.
+筋|すじ|cốt truyện|この映画は筋が面白い。|Bộ phim này có cốt truyện hay.
+筋|すじ|gân, cơ|足の筋が痛い。|Gân chân bị đau.
+腕|うで|tay nghề|あの料理人は腕がいい。|Đầu bếp kia có tay nghề giỏi.
+腕|うで|cánh tay|重い箱で腕が痛い。|Cánh tay đau vì cái hộp nặng.
+波|なみ|làn sóng (người, trào lưu)|人の波に押された。|Tôi bị làn sóng người xô đẩy.
+味方|みかた|đồng minh, bênh vực|母はいつも私の味方だ。|Mẹ luôn đứng về phía tôi, bênh vực tôi.
+面|めん|mặt nạ|祭りで面を買った。|Tôi mua mặt nạ ở lễ hội.
+面|めん|mặt, phương diện|いい面も悪い面もある。|Có cả mặt tốt lẫn mặt xấu.
+道|みち|cách, hướng đi|これしか道がない。|Chỉ còn hướng đi này.
+払う|はらう|phủi, gạt|服のほこりを払う。|Phủi bụi trên quần áo.
+払う|はらう|trả tiền|カードで払います。|Tôi trả tiền bằng thẻ.
+結ぶ|むすぶ|ký kết|両国は条約を結んだ。|Hai nước đã ký kết hiệp ước.
+結ぶ|むすぶ|buộc, thắt|リボンを結ぶ。|Buộc ruy băng.
+破る|やぶる|phá vỡ (lời hứa)|彼は約束を破った。|Anh ấy phá vỡ lời hứa.
+破る|やぶる|xé rách|手紙を破って捨てた。|Tôi xé rách lá thư rồi vứt đi.
+認める|みとめる|công nhận|彼の実力は皆が認めている。|Ai cũng công nhận thực lực của anh ấy.
+認める|みとめる|thừa nhận|自分の間違いを認める。|Thừa nhận lỗi của mình.
+振る|ふる|đá, từ chối (tình cảm)|彼女に振られた。|Tôi bị cô ấy từ chối.
+振る|ふる|vẫy, lắc|駅で手を振った。|Tôi vẫy tay ở nhà ga.
+寄る|よる|ghé qua|帰りに本屋に寄る。|Trên đường về tôi ghé qua hiệu sách.
+寄る|よる|lại gần, xích lại|もっとそばに寄って。|Xích lại gần hơn đi.
+治まる|おさまる|dịu đi, lắng xuống|痛みが治まった。|Cơn đau đã dịu đi.
+通じる|つうじる|được hiểu, thông suốt|英語が通じない。|Tiếng Anh không được hiểu ở đây.
+通じる|つうじる|dẫn tới, thông đến|この道は海に通じている。|Con đường này dẫn tới biển.
+効く|きく|có tác dụng, hiệu nghiệm|この薬はよく効く。|Thuốc này rất hiệu nghiệm.
+詰める|つめる|ngồi sát vào|少し席を詰めてください。|Xin ngồi sát vào một chút.
+詰める|つめる|nhét, xếp vào|箱に本を詰める。|Xếp sách vào hộp.
+湧く|わく|nảy sinh, dâng lên|勇気が湧いてきた。|Lòng dũng cảm dâng lên.
+湧く|わく|phun lên (nước)|山から水が湧く。|Nước phun lên từ núi.
+甘える|あまえる|làm nũng|子供が母に甘える。|Đứa bé làm nũng với mẹ.
+甘える|あまえる|nhận lòng tốt, dựa vào|お言葉に甘えて、いただきます。|Tôi xin nhận lòng tốt của ngài.
+ダイヤ||lịch chạy tàu|雪で電車のダイヤが乱れた。|Tuyết làm lịch chạy tàu bị rối.
+セット||cài đặt, chỉnh|目覚ましを六時にセットする。|Cài báo thức lúc sáu giờ.
+スタイル||vóc dáng|彼女はスタイルがいい。|Cô ấy có vóc dáng đẹp.
+オーバー||vượt quá|予算をオーバーした。|Đã vượt quá ngân sách.
+輪|わ|vòng, vòng tròn|みんなで輪になって座る。|Mọi người ngồi thành vòng tròn.
+描く|えがく|miêu tả|この小説は戦争を描いている。|Tiểu thuyết này miêu tả chiến tranh.
+アウト||bị loại, hỏng|遅刻したらアウトだ。|Đến muộn là bị loại.
+支える|ささえる|ủng hộ, làm chỗ dựa|家族が私を支えてくれた。|Gia đình đã làm chỗ dựa cho tôi.
+抱える|かかえる|gánh vác, mang (vấn đề)|彼は問題を抱えている。|Anh ấy đang gánh vác nhiều vấn đề.
+割る|わる|đập vỡ|コップを割ってしまった。|Tôi lỡ làm vỡ cái cốc.
+取り上げる|とりあげる|tước đi, tịch thu|先生にスマホを取り上げられた。|Tôi bị thầy tịch thu điện thoại.
+柄|がら|hoa văn|花の柄の服を買った。|Tôi mua áo có hoa văn bông hoa.
+パス||chuyền bóng|友達にボールをパスした。|Tôi chuyền bóng cho bạn.
+スタンド||giá đỡ|自転車のスタンドを立てる。|Dựng chân giá đỡ xe đạp.
+ただ||chỉ, đơn thuần|ただ笑っているだけだ。|Chỉ đơn thuần đang cười thôi.
+働き|はたらき|tác dụng, chức năng|この薬には痛みを止める働きがある。|Thuốc này có tác dụng giảm đau.
+コード||mã (lập trình)|コードを書くのが好きだ。|Tôi thích viết mã lập trình.
+サイン||dấu hiệu|体のサインに気をつける。|Chú ý các dấu hiệu của cơ thể.
+得意|とくい|đắc ý|彼は得意な顔をした。|Anh ấy tỏ vẻ mặt đắc ý.
+気味|ぎみ|hơi có vẻ|今日は風邪気味だ。|Hôm nay tôi hơi có vẻ bị cảm.
+癖|くせ|tật, thói xấu|爪を噛む癖がある。|Tôi có tật cắn móng tay.
+事件|じけん|vụ án|警察が事件を調べている。|Cảnh sát đang điều tra vụ án.
+記録|きろく|kỷ lục|彼は世界の記録を破った。|Anh ấy phá kỷ lục thế giới.
+手間|てま|công sức bỏ ra|この料理は手間がかかる。|Món này tốn công sức.
+暮れ|くれ|cuối năm|年の暮れは忙しい。|Cuối năm rất bận.
+最低|さいてい|tồi tệ, đáng khinh|嘘をつくなんて最低だ。|Nói dối thì thật tồi tệ.
+拡大|かくだい|phóng to|この写真を拡大してください。|Hãy phóng to tấm ảnh này.
+単位|たんい|tín chỉ|卒業には百の単位が必要だ。|Cần một trăm tín chỉ để tốt nghiệp.
+脇|わき|nách, bên sườn|本を脇に抱えて歩く。|Kẹp sách vào nách mà đi.
+芝居|しばい|diễn trò, giả vờ|彼の涙は芝居だ。|Nước mắt của hắn là diễn trò.
+守る|まもる|tuân thủ, giữ (lời hứa)|約束を守ってください。|Hãy giữ lời hứa.
+次第|しだい|ngay khi|着き次第、電話します。|Ngay khi đến nơi tôi sẽ gọi điện.
+与える|あたえる|gây ra, tác động|台風が大きな被害を与えた。|Cơn bão gây ra thiệt hại lớn.
+求める|もとめる|yêu cầu, đòi hỏi|客が説明を求めた。|Khách hàng yêu cầu giải thích.
+ちゃんと||cẩn thận, đúng đắn|ちゃんと話を聞いて。|Hãy nghe cho cẩn thận.
+結局|けっきょく|rốt cuộc|結局、誰も来なかった。|Rốt cuộc chẳng ai đến.
+きつい||vất vả, nặng nhọc|この仕事はきつい。|Công việc này vất vả.
+障害|しょうがい|khuyết tật|彼は足に障害がある。|Anh ấy bị khuyết tật ở chân.
+ゴール||bàn thắng|最後の一分でゴールを決めた。|Ghi bàn thắng ở phút cuối.
+ばったり||ngã lăn ra|彼は突然ばったり倒れた。|Anh ấy đột nhiên ngã lăn ra.
+就く|つく|bắt tay vào, lên (giường ngủ)|早く眠りに就いた。|Tôi đi vào giấc ngủ sớm.
+解ける|とける|tan ra, tuột ra|靴のひもが解けた。|Dây giày bị tuột ra.
+羽|はね|cánh|鳥が羽を広げた。|Con chim dang cánh.
+泡|あわ|bọt|石けんの泡で手を洗う。|Rửa tay bằng bọt xà phòng.
+額|がく|khung tranh|写真を額に入れる。|Cho ảnh vào khung tranh.
+籠|かご|cái lồng|籠の中に鳥がいる。|Trong lồng có chim.
+戻す|もどす|trả về chỗ cũ|本を棚に戻してください。|Hãy trả sách về chỗ cũ trên kệ.
+許す|ゆるす|cho phép|父は留学を許してくれた。|Bố đã cho phép tôi đi du học.
+招く|まねく|vẫy gọi, gây ra|小さなミスが事故を招いた。|Một lỗi nhỏ đã gây ra tai nạn.
+保存|ほぞん|lưu (dữ liệu)|ファイルを保存した。|Tôi đã lưu tệp.
+背|せ|chiều cao|兄は背が高い。|Anh tôi có chiều cao tốt.
+ケース||cái hộp, vỏ đựng|眼鏡をケースに入れる。|Cho kính vào hộp.
+さっぱり||hoàn toàn không (hiểu)|この問題はさっぱり分からない。|Câu này tôi hoàn toàn không hiểu.
+抱く|いだく|ấp ủ, ôm ấp (trong lòng)|彼は大きな夢を抱いている。|Anh ấy ấp ủ một giấc mơ lớn.
+吐く|はく|thở ra|息をゆっくり吐く。|Từ từ thở ra.
+不自由|ふじゆう|bất tiện, thiếu thốn|田舎の生活は不自由だ。|Cuộc sống ở quê thật bất tiện.
+皮|かわ|vỏ (quả)|りんごの皮をむく。|Gọt vỏ táo.
+監督|かんとく|huấn luyện viên|チームの監督が変わった。|Đội đã đổi huấn luyện viên.
+交際|こうさい|hẹn hò|二人は交際している。|Hai người đang hẹn hò.
+株|かぶ|gốc cây|木の株に座った。|Tôi ngồi lên gốc cây.
+収める|おさめる|cất vào|本を箱に収める。|Cất sách vào hộp.
+詳しい|くわしい|am hiểu, rành|彼は車に詳しい。|Anh ấy rành về ô tô.
+不可|ふか|trượt, không đạt|試験は不可だった。|Bài thi bị đánh trượt.
+苦しい|くるしい|khó thở|走って息が苦しい。|Chạy xong tôi thấy khó thở.
+楽|らく|nhàn hạ, dễ dàng|この仕事は楽だ。|Công việc này nhàn hạ.
+組む|くむ|khoanh, vắt (tay chân)|腕を組んで考える。|Khoanh tay suy nghĩ.
+欠ける|かける|sứt, mẻ|皿が欠けている。|Cái đĩa bị mẻ.
+課|か|phòng ban|私は営業の課で働いている。|Tôi làm ở phòng ban kinh doanh.
+腐る|くさる|nản chí|試合に負けて腐っている。|Thua trận nên anh ấy nản chí.
+役|やく|vai diễn|彼女は母親の役を演じた。|Cô ấy diễn vai người mẹ.
+訴える|うったえる|kiện|会社を裁判所に訴えた。|Tôi kiện công ty ra tòa.
+迷う|まよう|phân vân|どれを買うか迷う。|Tôi phân vân không biết mua cái nào.
+助かる|たすかる|đỡ quá, may quá|手伝ってくれて助かった。|Bạn giúp nên đỡ quá.
+見送る|みおくる|bỏ qua, hoãn|今回は参加を見送る。|Lần này tôi bỏ qua không tham gia.
+シャッター||màn trập (máy ảnh)|カメラのシャッターを押す。|Nhấn màn trập máy ảnh.
+手洗い|てあらい|nhà vệ sinh|手洗いは二階です。|Nhà vệ sinh ở tầng hai.
+味わう|あじわう|trải nghiệm, nếm trải|負ける悔しさを味わった。|Tôi đã nếm trải nỗi cay đắng của thất bại.
+刻む|きざむ|khắc|木に名前を刻んだ。|Tôi khắc tên lên cây.
+汁|しる|nước ép, nước cốt|レモンの汁を入れる。|Cho nước cốt chanh vào.
+迫る|せまる|thúc ép|返事を迫られた。|Tôi bị thúc ép trả lời.
+潰す|つぶす|làm phá sản, giết (thời gian)|カフェで時間を潰した。|Tôi giết thời gian ở quán cà phê.
+刺す|さす|chích, đốt|蚊に刺された。|Tôi bị muỗi đốt.
+埋める|うめる|lấp|空いた時間を読書で埋める。|Lấp thời gian trống bằng việc đọc sách.
+着ける|つける|đeo, cài|胸に花を着ける。|Cài hoa lên ngực.
+絞る|しぼる|thu hẹp, giới hạn|テーマを一つに絞る。|Thu hẹp còn một chủ đề.
+ダイヤル||quay số|電話のダイヤルを回す。|Quay số điện thoại.
+真っ青|まっさお|tái mét|彼は真っ青な顔をしていた。|Mặt anh ấy tái mét.
+コース||khóa học|日本語のコースに入った。|Tôi vào khóa học tiếng Nhật.
+挟む|はさむ|gắp, kẹp|パンに肉を挟む。|Kẹp thịt vào bánh mì.
+プリント||bản in, tờ bài tập|先生がプリントを配った。|Cô giáo phát tờ bài tập.
+緩い|ゆるい|thoai thoải|緩い坂を上る。|Leo con dốc thoai thoải.
+惜しい|おしい|suýt nữa, tiếc quá|惜しい、あと一点だった。|Tiếc quá, chỉ thiếu một điểm.
+しつこい||nồng, ngấy (vị)|この料理は味がしつこい。|Món này vị ngấy quá.
+好き嫌い|すききらい|kén ăn|この子は好き嫌いが多い。|Đứa bé này rất kén ăn.
+背負う|せおう|gánh vác|一人で責任を背負う。|Một mình gánh vác trách nhiệm.
+マイナス||âm (nhiệt độ)|気温はマイナス五度だ。|Nhiệt độ là âm năm độ.
+荒れる|あれる|nứt nẻ, hoang tàn|冬は手が荒れる。|Mùa đông tay bị nứt nẻ.
+取り入れる|とりいれる|tiếp thu, áp dụng|新しい技術を取り入れる。|Tiếp thu kỹ thuật mới.
+バンド||dây đeo|時計のバンドが切れた。|Dây đeo đồng hồ bị đứt.
+ステージ||giai đoạn|計画は次のステージに進んだ。|Kế hoạch đã sang giai đoạn tiếp theo.
+モデル||mô hình, mẫu|新しいモデルの車を見た。|Tôi đã xem mẫu xe mới.
+いよいよ||cuối cùng cũng tới lúc|いよいよ明日は試合だ。|Cuối cùng cũng tới lúc, mai là trận đấu.
+スマート||thông minh|スマートなやり方だ。|Một cách làm thông minh.
+地味|じみ|mờ nhạt, không nổi bật|彼は地味な存在だ。|Anh ấy là người mờ nhạt.
+偉い|えらい|giỏi, đáng khen|一人でできて偉いね。|Tự làm được một mình, giỏi quá.
+すっきり||nhẹ nhõm|よく寝て頭がすっきりした。|Ngủ ngon nên đầu óc nhẹ nhõm.
+浮かぶ|うかぶ|nảy ra (ý tưởng)|いい考えが浮かんだ。|Một ý tưởng hay nảy ra.
+潜る|もぐる|chui vào|猫が布団に潜った。|Con mèo chui vào chăn.
+跳ねる|はねる|bắn tung tóe|油が跳ねて熱い。|Dầu bắn tung tóe, nóng quá.
+引っ込む|ひっこむ|rút vào, lui vào|彼は部屋に引っ込んだ。|Anh ấy lui vào phòng.
+放る|ほうる|bỏ mặc|仕事を放って遊びに行く。|Bỏ mặc công việc đi chơi.
+納める|おさめる|nộp (thuế, tiền)|税金を納める。|Nộp thuế.
+補う|おぎなう|bù đắp|足りない分を補う。|Bù đắp phần còn thiếu.
+流行る|はやる|lan rộng (bệnh)|学校で風邪が流行っている。|Cảm cúm đang lan rộng ở trường.
+採る|とる|tuyển dụng|会社は新人を三人採った。|Công ty tuyển ba người mới.
+鈍い|にぶい|chậm chạp, lờ đờ|彼は動きが鈍い。|Anh ấy cử động chậm chạp.
+やかましい||khắt khe, lắm lời|父は礼儀にやかましい。|Bố tôi khắt khe về lễ nghĩa.
+弁|べん|tiếng địa phương|彼は大阪弁で話す。|Anh ấy nói tiếng địa phương Osaka.

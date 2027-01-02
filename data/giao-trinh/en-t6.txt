@@ -66,3 +66,6 @@ np: those who ;; each other / one another
 chude: *
 cau: ~
 np: on one's own / by oneself ;; in favor of / opposed to ;; be about / be concerned with / be concerned about
+# (chia vào các bài có sẵn)
+moi: 1
+np: We regret to inform you that ;; Should you have any questions ;; on condition that ;; in the process of + V-ing ;; with the exception of ;; in lieu of ;; be in compliance with ;; on account of ;; as per ;; set up / carry out / put off (cụm động từ công sở) ;; deal with / look into / follow up on ;; sooner or later / more or less

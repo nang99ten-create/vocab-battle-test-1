@@ -8,6 +8,8 @@ Trừ phi, nếu không thì|除非[chúfēi] 你[nǐ] 道歉[dàoqiàn] ， 否
 Hoặc là hoặc là (phải chọn một)|要么[yàome] 你[nǐ] 去[qù] ， 要么[yàome] 我[wǒ] 去[qù] 。|Hoặc bạn đi, hoặc tôi đi.|Bạn và tôi cùng đi.|Bạn không đi, tôi cũng không đi.|Bạn đi rồi thì tôi đi.
 # 不论……还是……都……
 Bất kể này hay kia đều|不论[búlùn] 晴天[qíngtiān] 还是[háishi] 雨天[yǔtiān] ， 他[tā] 都[dōu] 跑步[pǎobù] 。|Bất kể nắng hay mưa anh ấy đều chạy bộ.|Chỉ ngày nắng anh ấy mới chạy.|Ngày mưa anh ấy không chạy.|Anh ấy chạy khi trời nắng lẫn mưa cùng lúc.
+# 不见得
+Chưa chắc, không hẳn|贵[guì] 的[de] 东西[dōngxi] 不见得[bújiàndé] 好[hǎo] 。|Đồ đắt chưa chắc đã tốt.|Đồ đắt nhất định tốt.|Đồ tốt thì không đắt.|Không thấy đồ nào vừa đắt vừa tốt.
 # 一来……二来……
 Một là, hai là (nêu lý do)|我[wǒ] 来[lái] 这儿[zhèr] ， 一[yī] 来看[láikàn] 你[nǐ] ， 二来[èrlái] 办[bàn] 点儿[diǎnr] 事[shì] 。|Tôi đến đây một là thăm bạn, hai là có chút việc.|Tôi đến đây lần đầu, lần hai mới có việc.|Tôi đến thăm bạn chứ không có việc.|Tôi đến vì hai việc của bạn.
 # 与其……不如……
@@ -24,6 +26,8 @@ Sở dĩ là vì|他[tā] 之所以[zhīsuǒyǐ] 成功[chénggōng] ， 是因�
 Để tiện cho việc|请留下[qǐngliúxià] 电话[diànhuà] ， 以便[yǐbiàn] 联系[liánxì] 。|Xin để lại số điện thoại để tiện liên lạc.|Xin gọi điện để lại lời nhắn.|Liên lạc xong xin xóa số điện thoại.|Không tiện để lại số điện thoại.
 # 以致
 Đến nỗi (kết quả xấu)|他[tā] 太[tài] 累[lèi] 了[le] ， 以致[yǐzhì] 病倒[bìngdào] 了[le] 。|Anh ấy quá mệt đến nỗi đổ bệnh.|Anh ấy bệnh nên rất mệt.|Anh ấy mệt để khỏi bệnh.|Anh ấy mệt nhưng không bệnh.
+# 归根到底
+Suy cho cùng|归根到底[guīgēndàodǐ] ， 这[zhè] 是[shì] 他[tā] 自己[zìjǐ] 的[de] 选择[xuǎnzé] 。|Suy cho cùng, đây là lựa chọn của chính anh ấy.|Cuối cùng anh ấy đã lựa chọn.|Đây không phải lựa chọn của anh ấy.|Anh ấy hối hận về lựa chọn này.
 # 只不过
 Chẳng qua chỉ|我[wǒ] 只不过[zhǐbùguò] 开[kāi] 个[gè] 玩笑[wánxiào] 。|Tôi chẳng qua chỉ đùa thôi.|Tôi không đùa đâu.|Tôi không thích đùa.|Trò đùa này quá đáng.
 # 何况
@@ -46,6 +50,8 @@ Không ngờ (nối hai vế)|他[tā] 刚[gāng] 出门[chūmén] ， 不料[b�
 Hết lần này đến lần khác|老师[lǎoshī] 一再[yízài] 提醒[tíxǐng] 我们[wǒmen] 要[yào] 小心[xiǎoxīn] 。|Thầy nhắc đi nhắc lại chúng tôi phải cẩn thận.|Thầy nhắc chúng tôi một lần.|Chúng tôi nhắc thầy cẩn thận.|Thầy không nhắc nữa.
 # 依旧・仍旧
 Vẫn như cũ|多年[duōnián] 以后[yǐhòu] ， 这里[zhèlǐ] 依旧[yījiù] 很[hěn] 安静[ānjìng] 。|Nhiều năm sau nơi này vẫn yên tĩnh.|Nhiều năm sau nơi này trở nên ồn ào.|Nơi này trước đây ồn ào.|Nơi này cũ và yên tĩnh.
+# 一概
+Tất cả đều, nhất loạt|过期[guòqī] 的[de] 票[piào] 一概[yīgài] 不[bù] 退[tuì] 。|Vé quá hạn nhất loạt không hoàn tiền.|Vé quá hạn được hoàn một phần.|Một số vé quá hạn được hoàn.|Vé chưa dùng không được hoàn.
 # 一向
 Xưa nay vẫn|他[tā] 一向[yíxiàng] 很[hěn] 准时[zhǔnshí] 。|Anh ấy xưa nay rất đúng giờ.|Anh ấy dạo này mới đúng giờ.|Anh ấy một lần đúng giờ.|Anh ấy đi về một hướng.
 # 特意・特地
@@ -60,6 +66,8 @@ Toàn là, chỉ|别[bié] 净[jìng] 说好听[shuōhǎotīng] 的[de] 。|Đ�
 Không kìm được|听到[tīngdào] 这个[zhège] 故事[gùshi] ， 她[tā] 不禁[bùjīn] 流下[liúxià] 了[le] 眼泪[yǎnlèi] 。|Nghe chuyện này cô ấy không kìm được nước mắt.|Nghe chuyện này cô ấy cố không khóc.|Cô ấy cấm kể chuyện này.|Cô ấy vừa khóc vừa kể chuyện.
 # 舍不得
 Tiếc, không nỡ|我[wǒ] 舍不得[shěbude] 离开[líkāi] 这里[zhèlǐ] 。|Tôi không nỡ rời nơi này.|Tôi không thể rời nơi này được phép.|Tôi muốn rời nơi này sớm.|Tôi đã bỏ nơi này.
+# 随即
+Ngay sau đó|他[tā] 说[shuō] 完[wán] ， 随即[suíjí] 离开[líkāi] 了[le] 。|Anh ấy nói xong là rời đi ngay.|Anh ấy rời đi mà không nói.|Anh ấy nói rằng sẽ rời đi.|Nói xong anh ấy ở lại.
 # 恨不得
 Chỉ muốn ngay lập tức|我[wǒ] 恨不得[hènbude] 马上飞[mǎshàngfēi] 回家[huíjiā] 。|Tôi chỉ muốn bay ngay về nhà.|Tôi ghét về nhà.|Tôi không được bay về nhà.|Tôi vừa bay về đến nhà.
 # 巴不得
@@ -74,6 +82,8 @@ Khó tránh khỏi|第一次[dìyīcì] 做[zuò] ， 难免会[nánmiǎnhuì] �
 Có phần hơi quá|这样[zhèyàng] 做[zuò] 未免太[wèimiǎntài] 过分[guòfèn] 了[le] 。|Làm thế có phần quá đáng.|Làm thế không quá đáng.|Không tránh được việc làm thế.|Làm thế là vừa phải.
 # 未必
 Chưa chắc|贵[guì] 的[de] 东西[dōngxi] 未必[wèibì] 好[hǎo] 。|Đồ đắt chưa chắc tốt.|Đồ đắt chắc chắn tốt.|Đồ đắt không cần tốt.|Đồ tốt thì phải đắt.
+# 连同
+Cùng với, kèm theo|请[qǐng] 把[bǎ] 照片[zhàopiàn] 连同[liántóng] 表格[biǎogé] 一起[yìqǐ] 寄[jì] 来[lái] 。|Xin gửi ảnh kèm với biểu mẫu.|Xin gửi ảnh, không cần biểu mẫu.|Xin gửi biểu mẫu trước, ảnh sau.|Xin dán ảnh lên tường.
 # 不妨
 Cứ thử xem, chẳng ngại gì|你[nǐ] 不妨[bùfáng] 试一试[shìyīshì] 。|Bạn cứ thử một lần xem.|Bạn đừng thử.|Bạn không thử được.|Bạn bị cản trở khi thử.
 # 何必
@@ -86,6 +96,8 @@ Chẳng lẽ, phải chăng|他[tā] 没[méi] 来[lái] ， 莫非[mòfēi] 病
 Đến cực điểm (thường tiêu cực với 透了)|今天[jīntiān] 倒霉[dǎoméi] 透[tòu] 了[le] 。|Hôm nay xui xẻo hết mức.|Hôm nay hơi xui.|Hôm nay hết xui rồi.|Hôm nay không xui.
 # 至于
 Còn về, còn như|我[wǒ] 已经[yǐjīng] 决定[juédìng] 了[le] ， 至于[zhìyú] 时间[shíjiān] ， 以后[yǐhòu] 再说[zàishuō] 。|Tôi quyết rồi, còn về thời gian thì để sau.|Tôi quyết cả thời gian rồi.|Tôi chưa quyết vì chưa có thời gian.|Đến giờ quyết định rồi.
+# 照样
+Vẫn như thường|没有[méiyǒu] 他[tā] ， 我们[wǒmen] 照样[zhàoyàng] 能[néng] 赢[yíng] 。|Không có anh ta, chúng tôi vẫn thắng như thường.|Không có anh ta, chúng tôi thua.|Có anh ta chúng tôi mới thắng.|Chúng tôi thắng nhờ anh ta.
 # 不至于
 Không đến mức|他[tā] 不至于[búzhìyú] 这么[zhème] 笨[bèn] 吧[ba] 。|Anh ta không đến mức ngốc thế đâu.|Anh ta ngốc quá mức.|Anh ta ngốc đến thế là cùng.|Anh ta không ngốc nhưng chậm.
 # 就……而言
@@ -104,6 +116,8 @@ Giỏi về|她[tā] 善于[shànyú] 与[yǔ] 人[rén] 沟通[gōutōng] 。|C
 Còn phải chờ, cần được|这个[zhège] 问题[wèntí] 有待[yǒudài] 解决[jiějué] 。|Vấn đề này còn chờ được giải quyết.|Vấn đề này đã được giải quyết.|Vấn đề này không cần giải quyết.|Vấn đề này không giải quyết được.
 # 予以
 Dành cho, tiến hành (công văn)|对[duì] 他[tā] 的[de] 努力[nǔlì] 应予以[yīngyǔyǐ] 肯定[kěndìng] 。|Nên ghi nhận nỗ lực của anh ấy.|Không cần ghi nhận nỗ lực của anh ấy.|Anh ấy chắc chắn phải nỗ lực.|Nỗ lực của anh ấy cho kết quả.
+# 无非
+Chẳng qua chỉ là|他[tā] 来[lái] 无非[wúfēi] 是[shì] 想[xiǎng] 借钱[jièqián] 。|Anh ta đến chẳng qua chỉ muốn vay tiền.|Anh ta đến không phải để vay tiền.|Anh ta đến để trả tiền.|Anh ta không dám đến vay tiền.
 # 所
 Đứng trước động từ, tạo cụm danh từ|我[wǒ] 所[suǒ] 知道[zhīdào] 的[de] 就是[jiùshì] 这些[zhèxiē] 。|Những gì tôi biết chỉ có vậy.|Tôi biết nơi này.|Tôi không biết những điều này.|Những người này biết tôi.
 # 为……所……
@@ -114,6 +128,8 @@ Hậu tố tạo từ: hóa, tính, kiểu|城市[chéngshì] 现代化[xiàndà
 Lượng từ: một phen, gấp đôi (翻番)|他[tā] 认真[rènzhēn] 地[de] 考虑[kǎolǜ] 了[le] 一番[yīfān] 。|Anh ấy suy nghĩ kỹ một hồi.|Anh ấy không suy nghĩ gì.|Anh ấy nghĩ gấp đôi người khác.|Anh ấy nghĩ một giây.
 # 人家
 Người ta (chỉ người khác hoặc chính mình)|人家[rénjia] 都[dōu] 等[děng] 急[jí] 了[le] 。|Người ta đợi sốt ruột rồi.|Nhà người ta rất vội.|Không ai đợi cả.|Người ta đợi ở nhà.
+# 岂不是
+Chẳng phải là… sao|这样[zhèyàng] 做[zuò] 岂不[qǐbù] 是[shì] 更[gèng] 麻烦[máfan] ？|Làm thế chẳng phải càng phiền hơn sao?|Làm thế không phiền gì cả.|Ai làm phiền bạn thế?|Làm thế nào cho bớt phiền?
 # 凡是……都……
 Hễ là, tất cả những gì|凡是[fánshì] 他[tā] 说[shuō] 的[de] ， 我[wǒ] 都[dōu] 相信[xiāngxìn] 。|Hễ là điều anh ấy nói tôi đều tin.|Tôi tin một phần điều anh ấy nói.|Anh ấy tin mọi điều tôi nói.|Tôi không tin điều anh ấy nói.
 # 倘若・假使

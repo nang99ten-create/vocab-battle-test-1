@@ -1,10 +1,11 @@
-# Chương 1: Cuối tuần định làm gì
+# Chương 1: Cuối tuần định làm gì (1)
 周末	zhōumò	cuối tuần
 打算	dǎsuàn	dự định
 一直	yìzhí	luôn luôn, thẳng
 游戏	yóuxì	trò chơi
 作业	zuòyè	bài tập
 复习	fùxí	ôn tập
+头	tóu	con (đếm trâu bò)
 南方	nánfāng	miền nam
 北方	běifāng	miền bắc
 带	dài	mang theo, dẫn
@@ -12,10 +13,11 @@
 搬	bān	dọn, chuyển
 前天	qiántiān	hôm kia
 后天	hòutiān	ngày kia
+# Chương 1: Cuối tuần định làm gì (2)
 过去	guòqù	quá khứ, trước đây
 前年	qiánnián	năm kia
 后年	hòunián	năm sau nữa
-半天	bàntiān	nửa ngày, hồi lâu
+半天	bàntiān	nửa ngày		eG78
 刚	gāng	vừa, vừa mới
 刚刚	gānggāng	vừa nãy, vừa mới
 以前	yǐqián	trước đây
@@ -26,13 +28,14 @@
 不久	bùjiǔ	không lâu
 工作日	gōngzuòrì	ngày làm việc
 晚点	wǎndiǎn	trễ (tàu, máy bay)
-# Chương 2: Mấy giờ anh ấy về
+# Chương 2: Mấy giờ anh ấy về (1)
 腿	tuǐ	cái chân
 脚	jiǎo	bàn chân
 树	shù	cây
 容易	róngyì	dễ dàng
 难	nán	khó
 经理	jīnglǐ	giám đốc
+半天	bàntiān	lâu lắm, hồi lâu
 办公室	bàngōngshì	văn phòng
 辆	liàng	chiếc (xe)
 伞	sǎn	cái ô
@@ -40,12 +43,14 @@
 办	bàn	làm, xử lý
 邮箱	yóuxiāng	hòm thư
 邮件	yóujiàn	thư điện tử, bưu kiện
+# Chương 2: Mấy giờ anh ấy về (2)
 电	diàn	điện
 报纸	bàozhǐ	báo giấy
-信	xìn	thư, tin
-封	fēng	phong, bức (thư)
+信	xìn	thư		flhk
+封	fēng	bức (thư)		blUv
 名单	míngdān	danh sách
-收	shōu	nhận, thu
+收	shōu	nhận		gRJS
+膝盖	xīgài	đầu gối
 收到	shōudào	nhận được
 受到	shòudào	chịu, nhận được
 搬家	bānjiā	chuyển nhà
@@ -58,7 +63,7 @@
 米	mǐ	gạo, mét
 蛋糕	dàngāo	bánh kem
 西瓜	xīguā	dưa hấu
-糖	táng	đường, kẹo
+糖	táng	đường		0knW
 甜	tián	ngọt
 酒	jiǔ	rượu
 矿泉水	kuàngquánshuǐ	nước khoáng
@@ -81,17 +86,22 @@
 年级	niánjí	khối lớp
 聪明	cōngmíng	thông minh
 热情	rèqíng	nhiệt tình
+糖	táng	kẹo
+信	xìn	tin, tin tưởng
 努力	nǔlì	nỗ lực, chăm chỉ
 总是	zǒngshì	luôn luôn, lúc nào cũng
 回答	huídá	trả lời
 开心	kāixīn	vui, hớn hở
 难过	nánguò	buồn
 哭	kū	khóc
+封	fēng	niêm phong, đóng kín
 怕	pà	sợ
 奇怪	qíguài	kỳ lạ
 愿意	yuànyì	bằng lòng, sẵn lòng
 喜爱	xǐ’ài	yêu thích
 兴趣	xìngqù	hứng thú
+收	shōu	thu, dọn (đồ)
+喉咙	hóulóng	cổ họng
 感到	gǎndào	cảm thấy
 心里	xīnlǐ	trong lòng
 遇到	yùdào	gặp phải
@@ -105,6 +115,7 @@
 感冒	gǎnmào	cảm cúm
 季节	jìjié	mùa (trong năm)
 当然	dāngrán	đương nhiên
+口罩	kǒuzhào	khẩu trang
 春天	chūntiān	mùa xuân
 草	cǎo	cỏ
 夏天	xiàtiān	mùa hè
@@ -118,6 +129,7 @@
 雨衣	yǔyī	áo mưa
 鞋	xié	giày
 蓝	lán	màu xanh lam
+自私	zìsī	ích kỷ
 # Chương 5: Dạo này béo lên rồi (2)
 黄色	huángsè	màu vàng
 旧	jiù	cũ (đồ vật)
@@ -132,6 +144,7 @@
 头发	tóufa	tóc
 胖	pàng	béo
 瘦	shòu	gầy
+脸	liǎn	thể diện
 矮	ǎi	thấp, lùn
 短	duǎn	ngắn
 身高	shēngāo	chiều cao
@@ -146,32 +159,37 @@
 刚才	gāngcái	vừa rồi
 特别	tèbié	đặc biệt
 讲	jiǎng	nói, giảng
-明白	míngbai	hiểu, rõ ràng
+粉丝	fěnsī	người hâm mộ, fan
+明白	míngbai	hiểu		2HnN
 锻炼	duànliàn	rèn luyện
 音乐	yīnyuè	âm nhạc
 公园	gōngyuán	công viên
 聊天儿	liáotiānr	tán gẫu
 更	gèng	càng, hơn
-# Chương 7: Quen nhau năm năm rồi
+自拍	zìpāi	chụp ảnh tự sướng
+# Chương 7: Quen nhau năm năm rồi (1)
 同事	tóngshì	đồng nghiệp
 银行	yínháng	ngân hàng
 久	jiǔ	lâu
 感兴趣	gǎn xìngqù	có hứng thú
 结婚	jiéhūn	kết hôn
 欢迎	huānyíng	chào mừng, hoan nghênh
+明白	míngbai	rõ ràng
 迟到	chídào	đến muộn
-接	jiē	đón, nhận
+接	jiē	đón		Ln1i
 刻	kè	khắc, 15 phút
 差	chà	kém, thiếu
 老人	lǎorén	người già
 大人	dàren	người lớn
 女人	nǚrén	phụ nữ
+# Chương 7: Quen nhau năm năm rồi (2)
 男人	nánrén	đàn ông
 男生	nánshēng	nam sinh
 女生	nǚshēng	nữ sinh
 姐妹	jiěmèi	chị em gái
 夫妻	fūqī	vợ chồng
 爱人	àiren	vợ, chồng, người yêu
+接	jiē	nhận, nghe (điện thoại)
 年轻	niánqīng	trẻ tuổi
 别人	biérén	người khác
 别的	biéde	cái khác, khác
@@ -185,36 +203,45 @@
 电梯	diàntī	thang máy
 层	céng	tầng, lớp
 害怕	hàipà	sợ hãi
+送	sòng	giao (hàng)
+玩家	wánjiā	người chơi game
 见面	jiànmiàn	gặp mặt
 安静	ānjìng	yên tĩnh
 马上	mǎshàng	ngay lập tức
 老	lǎo	già, cũ
 几乎	jīhū	hầu như
 变化	biànhuà	sự thay đổi
+魔术	móshù	ảo thuật
 健康	jiànkāng	khỏe mạnh, sức khỏe
 重要	zhòngyào	quan trọng
 房子	fángzi	căn nhà
 # Chương 8: Bạn đi đâu tôi theo đó (2)
 屋子	wūzi	căn phòng, gian nhà
 室	shì	phòng (hậu tố)
+意思	yìsi	thú vị (có ý nghĩa)
+动画片	dònghuàpiàn	phim hoạt hình
 楼梯	lóutī	cầu thang
 沙发	shāfā	ghế sô pha
 洗衣机	xǐyījī	máy giặt
 卫生间	wèishēngjiān	nhà vệ sinh
-刷	shuā	chải, quẹt
+刷	shuā	chải		LinK
 牙刷	yáshuā	bàn chải đánh răng
-刮	guā	thổi (gió), cạo
+演唱会	yǎnchànghuì	buổi hòa nhạc
+刮	guā	thổi (gió)		qL6L
 扫	sǎo	quét
 脏	zāng	bẩn	赃
 干	gàn	làm (việc)
-放	fàng	đặt, thả
+放	fàng	đặt		gD20
 箱子	xiāngzi	va li, thùng
+刷	shuā	quẹt (thẻ), lướt
 # Chương 9: Nói tiếng Trung như người bản xứ
 中间	zhōngjiān	ở giữa
 参加	cānjiā	tham gia
 影响	yǐngxiǎng	ảnh hưởng
 班级	bānjí	lớp học
 放学	fàngxué	tan trường
+刮	guā	cạo
+放	fàng	thả, được nghỉ
 会	huì	cuộc họp, buổi gặp
 初中	chūzhōng	trung học cơ sở
 校园	xiàoyuán	khuôn viên trường
@@ -226,13 +253,15 @@
 句	jù	câu (lượng từ)
 段	duàn	đoạn, quãng
 页	yè	trang (sách)
-节	jié	ngày lễ, tiết
+节	jié	ngày lễ		5PAc
+放	fàng	mở (nhạc, phim)
 练	liàn	luyện
 成绩	chéngjì	thành tích
 学期	xuéqī	học kỳ
 留学生	liúxuéshēng	du học sinh
 外语	wàiyǔ	ngoại ngữ
 语言	yǔyán	ngôn ngữ
+节	jié	tiết (học)
 # Chương 10: Hôm nay lạnh hơn hôm qua
 数学	shùxué	toán học
 秋天	qiūtiān	mùa thu
@@ -240,12 +269,14 @@
 季	jì	mùa, quý
 四季	sìjì	bốn mùa
 风	fēng	gió
+女神	nǚshén	nữ thần
 冰	bīng	băng, đá
 凉快	liángkuai	mát mẻ
 山	shān	ngọn núi
 河	hé	con sông
 海	hǎi	biển
 草地	cǎodì	bãi cỏ
+天使	tiānshǐ	thiên thần
 开花	kāihuā	nở hoa
 种	zhǒng	loại, giống
 历史	lìshǐ	lịch sử
@@ -260,18 +291,21 @@
 结束	jiéshù	kết thúc
 忘记	wàngjì	quên mất
 空调	kōngtiáo	điều hòa
-关	guān	đóng, tắt
+魔法	mófǎ	phép thuật
+关	guān	đóng		9sZ3
 双	shuāng	đôi
 筷子	kuàizi	đôi đũa
 啤酒	píjiǔ	bia
 瓶子	píngzi	cái chai
-笔记本	bǐjìběn	sổ ghi chép, máy tính xách tay
+笔记本	bǐjìběn	sổ ghi chép		syZL
+恐龙	kǒnglóng	khủng long
 习惯	xíguàn	thói quen, quen
 把	bǎ	lấy, đem (giới từ)
 图书馆	túshūguǎn	thư viện
 词典	cídiǎn	từ điển
 银行卡	yínhángkǎ	thẻ ngân hàng
 信用卡	xìnyòngkǎ	thẻ tín dụng
+关	guān	tắt (máy, đèn)
 # Chương 11: Đừng quên mang ví (2)
 卡	kǎ	tấm thẻ
 借	jiè	mượn, cho mượn
@@ -279,12 +313,14 @@
 选	xuǎn	chọn
 选择	xuǎnzé	lựa chọn
 礼物	lǐwù	quà
+笔记本	bǐjìběn	máy tính xách tay
 纸	zhǐ	giấy
 张	zhāng	tờ, tấm
 总	zǒng	tổng, luôn
 大小	dàxiǎo	kích cỡ
 号码	hàomǎ	số (điện thoại)
 以上	yǐshàng	trở lên
+越来越	yuèláiyuè	càng ngày càng
 以下	yǐxià	dưới đây, trở xuống
 差不多	chàbuduō	gần như, xấp xỉ
 好多	hǎoduō	rất nhiều
@@ -299,12 +335,14 @@
 行李箱	xínglixiāng	va li
 发现	fāxiàn	phát hiện
 护照	hùzhào	hộ chiếu
+看出	kànchū	nhận ra, nhìn ra
 起飞	qǐfēi	cất cánh
 司机	sījī	tài xế
 需要	xūyào	cần, nhu cầu
 黑板	hēibǎn	bảng đen
 行李	xíngli	hành lý
 宾馆	bīnguǎn	nhà khách
+想起	xiǎngqǐ	nhớ ra, nhớ lại
 游客	yóukè	du khách
 客人	kèrén	khách
 假期	jiàqī	kỳ nghỉ
@@ -313,12 +351,13 @@
 相机	xiàngjī	máy ảnh
 照相	zhàoxiàng	chụp hình
 拍照	pāizhào	chụp ảnh
-照	zhào	chụp, soi
+照	zhào	chụp		Br2W
 检票	jiǎnpiào	soát vé
 # Chương 12: Để những thứ quan trọng ở chỗ tôi (2)
 城市	chéngshì	thành phố
 国家	guójiā	quốc gia
 小区	xiǎoqū	khu dân cư
+走进	zǒujìn	bước vào
 花园	huāyuán	vườn hoa
 园	yuán	vườn
 外地	wàidì	nơi khác, tỉnh ngoài
@@ -333,7 +372,7 @@
 出发	chūfā	xuất phát
 经过	jīngguò	trải qua, đi qua
 着急	zháojí	sốt ruột
-急	jí	gấp, vội
+急	jí	vội		makJ
 开机	kāijī	bật máy
 关机	guānjī	tắt máy
 到处	dàochù	khắp nơi
@@ -346,6 +385,7 @@
 中	zhōng	ở giữa, trong
 面前	miànqián	trước mặt
 路口	lùkǒu	ngã ba, đầu đường
+急	jí	gấp, khẩn cấp
 马路	mǎlù	đường cái
 路边	lùbiān	ven đường
 向	xiàng	hướng về
@@ -367,26 +407,29 @@
 冰箱	bīngxiāng	tủ lạnh
 洗澡	xǐzǎo	tắm
 节目	jiémù	chương trình, tiết mục
+照	zhào	soi, chiếu sáng
 月亮	yuèliang	mặt trăng
 像	xiàng	giống, như
 盘子	pánzi	cái đĩa
 叔叔	shūshu	chú
 阿姨	āyí	cô, dì
 故事	gùshi	câu chuyện
+照	zhào	theo, như
 声音	shēngyīn	âm thanh, giọng nói
 菜单	càidān	thực đơn
 简单	jiǎndān	đơn giản
-香蕉	xiāngjiāo	chuối
 # Chương 14: Mang hoa quả ra đây (2)
+香蕉	xiāngjiāo	chuối
 声	shēng	tiếng, thanh
 表演	biǎoyǎn	biểu diễn
-丢	diū	mất, vứt
+丢	diū	mất		Sxlh
 名人	míngrén	người nổi tiếng
 画家	huàjiā	họa sĩ
 电子书	diànzǐshū	sách điện tử
 耳机	ěrjī	tai nghe
 难听	nántīng	khó nghe
 听说	tīngshuō	nghe nói
+丢	diū	vứt, ném
 聊	liáo	trò chuyện
 对话	duìhuà	đối thoại
 晚会	wǎnhuì	dạ tiệc, liên hoan tối
@@ -401,8 +444,9 @@
 练习	liànxí	luyện tập
 完成	wánchéng	hoàn thành
 句子	jùzi	câu
+送给	sònggěi	tặng cho
 其他	qítā	cái khác, còn lại
-发	fā	gửi, phát
+发	fā	gửi		rMBX
 要求	yāoqiú	yêu cầu
 注意	zhùyì	chú ý
 除了	chúle	ngoài ... ra
@@ -415,10 +459,11 @@
 出生	chūshēng	sinh ra
 做客	zuòkè	làm khách
 生活	shēnghuó	cuộc sống, sinh hoạt
+发	fā	phát, nổi (bệnh, nóng)
 世界	shìjiè	thế giới
 一块儿	yíkuàir	cùng nhau (khẩu ngữ)
 一边	yìbiān	một bên, vừa ... vừa
-记	jì	ghi, nhớ
+记	jì	ghi		Qp64
 查	chá	tra, kiểm tra
 检查	jiǎnchá	kiểm tra
 难题	nántí	vấn đề khó
@@ -444,31 +489,36 @@
 抽烟	chōuyān	hút thuốc
 如果	rúguǒ	nếu
 认真	rènzhēn	chăm chỉ, nghiêm túc
-# Chương 17: Ai cũng khen
+# Chương 17: Ai cũng khen (1)
 体育馆	tǐyùguǎn	nhà thi đấu
 运动员	yùndòngyuán	vận động viên
 运动会	yùndònghuì	đại hội thể thao
 球场	qiúchǎng	sân bóng
 得分	défēn	điểm số, ghi điểm
 跳	tiào	nhảy
+记	jì	nhớ
 爬	pá	leo, bò
 起	qǐ	dậy, khởi
 坚持	jiānchí	kiên trì
 角	jiǎo	góc, hào (tiền)
 动物	dòngwù	động vật
 动物园	dòngwùyuán	sở thú
+不怕	búpà	không sợ
+# Chương 17: Ai cũng khen (2)
 马	mǎ	con ngựa
 牛	niú	con bò
 羊	yáng	con cừu, dê
 鸡	jī	con gà
-毛	máo	lông, hào (tiền)
+毛	máo	lông		7FuB
 大熊猫	dàxióngmāo	gấu trúc
+花钱	huāqián	tiêu tiền
 养	yǎng	nuôi
 请假	qǐngjià	xin nghỉ
 一共	yígòng	tổng cộng
 邻居	línjū	hàng xóm
 后来	hòulái	sau đó, về sau
 办法	bànfǎ	cách, biện pháp
+毛	máo	hào (tiền)
 # Chương 18: Bị ảnh hưởng
 变	biàn	biến đổi
 变成	biànchéng	biến thành
@@ -476,18 +526,21 @@
 发展	fāzhǎn	phát triển
 关系	guānxì	quan hệ
 主要	zhǔyào	chủ yếu
+穷人	qióngrén	người nghèo
 了解	liǎojiě	hiểu rõ, tìm hiểu
 有关	yǒuguān	có liên quan
 关注	guānzhù	theo dõi, quan tâm
 来自	láizì	đến từ
 不同	bù tóng	khác nhau
 市	shì	thành phố (đơn vị), chợ
+坏人	huàirén	người xấu
 分开	fēnkāi	tách ra, chia tay
 加	jiā	thêm, cộng
 被	bèi	bị, được (bị động)
 得	dé	được, nhận được	德
 得	děi	phải, cần phải	得去
 得到	dédào	đạt được, nhận được
+钱包	qiánbāo	cái ví
 受	shòu	chịu, nhận
 长	zhǎng	mọc, lớn lên	掌
 子	zi	con, hạt
@@ -501,18 +554,21 @@
 只有	zhǐyǒu	chỉ có
 只要	zhǐyào	chỉ cần
 或	huò	hoặc
+怎么回事	zěnmehuíshì	chuyện gì vậy
 而且	érqiě	mà còn, hơn nữa
 不但	búdàn	không những
 可是	kěshì	nhưng, thế nhưng
 其实	qíshí	thực ra
 可	kě	có thể, nhưng
 的话	dehuà	nếu (trợ từ cuối)
+忍不住	rěnbuzhù	không nhịn được
 为了	wèile	để, vì
 关于	guānyú	về, liên quan đến
 根据	gēnjù	căn cứ, theo
 以为	yǐwéi	tưởng là
 认为	rènwéi	cho rằng
 相信	xiāngxìn	tin tưởng
+找到	zhǎodào	tìm thấy
 # Chương 19: Nói rõ ý mình (2)
 同意	tóngyì	đồng ý
 比如	bǐrú	ví dụ như
@@ -520,15 +576,18 @@
 常	cháng	thường
 常常	chángcháng	thường thường
 平时	píngshí	lúc bình thường
+记住	jìzhù	ghi nhớ
 一般	yìbān	bình thường, thông thường
 大概	dàgài	đại khái, khoảng
 终于	zhōngyú	cuối cùng cũng
 直到	zhídào	mãi đến khi
 不用	búyòng	không cần
 看来	kànlái	xem ra
+慢慢	mànmàn	dần dần
 遍	biàn	lần, lượt
 挺	tǐng	khá, rất
 才	cái	mới, vừa mới
 常见	cháng jiàn	thường gặp
 以外	yǐwài	ngoài ... ra, bên ngoài
-慢慢	mànmàn	chầm chậm, dần dần
+慢慢	mànmàn	chầm chậm		SV29
+变得	biànde	trở nên

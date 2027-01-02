@@ -6,6 +6,7 @@
 はい		vâng
 いいえ		không (trả lời)
 ありがとう		cảm ơn
+アイス		kem
 すみません		xin lỗi, làm phiền
 はじめまして		rất vui được gặp
 どうぞ		xin mời
@@ -29,6 +30,7 @@
 名前	なまえ	tên
 日本	にほん	Nhật Bản
 日本人	にほんじん	người Nhật
+チョコ		sô cô la
 日本語	にほんご	tiếng Nhật
 ベトナム		Việt Nam
 中国	ちゅうごく	Trung Quốc
@@ -52,6 +54,7 @@
 三	さん	số ba
 四	し	số bốn
 五	ご	số năm
+クッキー		bánh quy
 六	ろく	số sáu
 七	しち	số bảy
 八	はち	số tám
@@ -75,6 +78,7 @@
 その		... đó
 あの		... kia (xa cả hai)
 何	なん	cái gì
+チキン		thịt gà (món)
 どれ		cái nào (trong ba cái trở lên)
 どの		... nào
 傘	かさ	cái ô
@@ -90,6 +94,7 @@
 時計	とけい	đồng hồ
 電話	でんわ	điện thoại
 車	くるま	xe ô tô
+ライオン		sư tử
 机	つくえ	cái bàn học
 いす		cái ghế
 そう		đúng vậy, thế
@@ -105,6 +110,7 @@
 駅	えき	nhà ga
 病院	びょういん	bệnh viện
 銀行	ぎんこう	ngân hàng
+パンダ		gấu trúc
 郵便局	ゆうびんきょく	bưu điện
 店	みせ	cửa hàng
 トイレ		nhà vệ sinh
@@ -170,6 +176,7 @@
 あさって		ngày kia
 一昨日	おととい	hôm kia
 朝	あさ	buổi sáng
+ホームページ		trang web
 昼	ひる	buổi trưa
 夜	よる	đêm
 晩	ばん	buổi tối
@@ -184,6 +191,7 @@
 四時	よじ	bốn giờ
 九時	くじ	chín giờ
 時	じ	giờ (đồng hồ)
+ゴルフ		đánh gôn
 分	ふん	phút
 ころ		khoảng, lúc, hồi
 過ぎ	すぎ	quá, hơn (giờ)
@@ -199,6 +207,7 @@
 週末	しゅうまつ	cuối tuần
 今週	こんしゅう	tuần này
 来週	らいしゅう	tuần sau
+キッチン		nhà bếp
 先週	せんしゅう	tuần trước
 今週末	こんしゅうまつ	cuối tuần này
 休み	やすみ	ngày nghỉ, giờ nghỉ
@@ -206,6 +215,7 @@
 か月	かげつ	tháng (đếm số tháng)
 起きる	おきる	thức dậy
 寝る	ねる	ngủ
+メガネ		kính mắt
 働く	はたらく	làm việc
 勉強	べんきょう	học tập
 休む	やすむ	nghỉ ngơi
@@ -231,7 +241,7 @@
 切符	きっぷ	vé
 道	みち	con đường
 入る	はいる	đi vào
-出る	でる	ra ngoài, xuất hiện
+出る	でる	ra ngoài		NoDF
 出口	でぐち	lối ra
 入口	いりぐち	lối vào
 荷物	にもつ	hành lý
@@ -271,6 +281,7 @@
 コーヒー		cà phê
 牛乳	ぎゅうにゅう	sữa bò
 紅茶	こうちゃ	hồng trà
+出る	でる	xuất hiện, tham gia
 飲み物	のみもの	đồ uống
 御飯	ごはん	cơm, bữa ăn
 パン		bánh mì
@@ -278,11 +289,12 @@
 肉	にく	thịt
 魚	さかな	con cá
 野菜	やさい	rau
+トマト		cà chua
 果物	くだもの	trái cây
 りんご		quả táo
 みかん		quả quýt
-バナナ		quả chuối
 # Chương 6: Ăn uống, rủ nhau (2)
+バナナ		quả chuối
 料理	りょうり	nấu ăn, món ăn
 すし		sushi
 ラーメン		mì ramen
@@ -290,9 +302,10 @@
 お酒	おさけ	rượu
 おいしい		ngon
 見る	みる	nhìn, xem
-聞く	きく	nghe, hỏi
+聞く	きく	nghe		lohB
 読む	よむ	đọc
 書く	かく	viết
+レモン		quả chanh vàng
 話す	はなす	nói chuyện
 買う	かう	mua
 する		làm
@@ -307,13 +320,14 @@
 返す	かえす	trả lại
 渡す	わたす	đưa, trao
 見せる	みせる	cho xem
-頼む	たのむ	nhờ, gọi món
+頼む	たのむ	nhờ		-T2W
+聞く	きく	hỏi
 手紙	てがみ	lá thư
 切手	きって	con tem
 葉書	はがき	bưu thiếp
 封筒	ふうとう	phong bì
 ポスト		hòm thư
-メール		thư điện tử, tin nhắn
+メール		thư điện tử		1Psj
 もしもし		a lô
 切る	きる	cắt
 はし		đôi đũa
@@ -366,7 +380,7 @@
 つまらない		chán, tẻ nhạt
 忙しい	いそがしい	bận rộn
 楽しい	たのしい	vui
-きれい		đẹp, sạch
+きれい		đẹp		Waae
 静か	しずか	yên tĩnh
 賑やか	にぎやか	náo nhiệt
 有名	ゆうめい	nổi tiếng
@@ -406,6 +420,7 @@
 絵	え	bức tranh
 写真	しゃしん	bức ảnh
 カラオケ		karaoke
+きれい		sạch sẽ
 アニメ		phim hoạt hình
 分かる	わかる	hiểu
 少し	すこし	một chút
@@ -422,7 +437,7 @@
 後ろ	うしろ	phía sau
 中	なか	bên trong
 外	そと	bên ngoài
-隣	となり	bên cạnh, hàng xóm
+隣	となり	bên cạnh		yab_
 右	みぎ	bên phải
 左	ひだり	bên trái
 近く	ちかく	gần đây (địa điểm)
@@ -471,6 +486,7 @@
 シャワー		vòi hoa sen
 玄関	げんかん	cửa vào nhà, tiền sảnh
 庭	にわ	khu vườn
+隣	となり	nhà hàng xóm
 戸	と	cửa kéo
 門	もん	cái cổng
 廊下	ろうか	hành lang
@@ -485,6 +501,7 @@
 昼御飯	ひるごはん	bữa trưa
 晩御飯	ばんごはん	bữa tối
 夕飯	ゆうはん	bữa cơm tối
+メール		tin nhắn
 # Chương 11: Trong nhà và trên bàn ăn (2)
 お弁当	おべんとう	cơm hộp
 お皿	おさら	cái đĩa
@@ -500,6 +517,7 @@
 バター		bơ
 お菓子	おかし	bánh kẹo
 チョコレート		sô cô la
+頼む	たのむ	gọi món
 飴	あめ	kẹo
 甘い	あまい	ngọt
 辛い	からい	cay
@@ -516,6 +534,7 @@
 晴れ	はれ	trời nắng
 晴れる	はれる	trời quang, nắng lên
 曇り	くもり	trời nhiều mây
+いちご		dâu tây
 曇る	くもる	trở nên u ám, có mây
 降る	ふる	rơi (mưa, tuyết)
 川	かわ	con sông
@@ -565,13 +584,13 @@
 出かける	でかける	đi ra ngoài
 疲れる	つかれる	mệt
 待つ	まつ	chờ đợi
-持つ	もつ	cầm, có
+持つ	もつ	cầm		Htt1
 開ける	あける	mở (cửa, hộp)
 閉める	しめる	đóng (cửa)
 開く	あく	mở ra (tự động)
 閉まる	しまる	đóng lại (tự động)
 つける		bật (đèn, điện)
-消す	けす	tắt, xóa
+消す	けす	tắt		cRcM
 消える	きえる	biến mất, tắt
 # Chương 13: Muốn gì, đi làm gì (2)
 入れる	いれる	cho vào, bỏ vào
@@ -591,13 +610,14 @@
 登る	のぼる	leo, trèo
 着く	つく	đến nơi
 # Chương 14: Nhờ vả, đang làm gì (1)
-違う	ちがう	khác, sai
+違う	ちがう	khác		Jhfy
 飛ぶ	とぶ	bay, nhảy
 並ぶ	ならぶ	xếp hàng
 並べる	ならべる	bày ra, xếp thành hàng
 貼る	はる	dán
 締める	しめる	thắt, buộc
 差す	さす	giương ô, che ô
+消す	けす	xóa, tẩy
 吹く	ふく	thổi
 鳴く	なく	kêu, hót
 咲く	さく	nở (hoa)
@@ -605,8 +625,8 @@
 無くす	なくす	làm mất
 あびる		tắm, dội nước
 かかる		tốn, mất (thời gian, tiền)
-やる		làm (thân mật)
 # Chương 14: Nhờ vả, đang làm gì (2)
+やる		làm (thân mật)
 コピーする		sao chép, phô tô
 低い	ひくい	thấp
 煩い	うるさい	ồn ào
@@ -619,7 +639,7 @@
 ずつ		mỗi, từng
 さあ		nào, thôi nào
 そうして		rồi thì
-度	ど	lần, độ
+度	ど	lần		M8Bw
 誰か	だれか	ai đó
 縦	たて	chiều dọc
 # Chương 15: Xin phép và cấm (1)
@@ -630,6 +650,7 @@
 スカート		váy
 セーター		áo len
 コート		áo choàng dài
+度	ど	độ (nhiệt độ)
 上着	うわぎ	áo khoác
 洋服	ようふく	quần áo kiểu Tây
 靴	くつ	giày
@@ -640,6 +661,7 @@
 ハンカチ		khăn tay
 着る	きる	mặc (áo)
 はく		mặc, đi (quần, giày)
+# Chương 15: Xin phép và cấm (2)
 かける		gọi (điện thoại)
 脱ぐ	ぬぐ	cởi (quần áo)
 かぶる		đội (mũ)
@@ -650,7 +672,6 @@
 置く	おく	đặt, để
 使う	つかう	sử dụng
 作る	つくる	làm ra, chế tạo
-# Chương 15: Xin phép và cấm (2)
 売る	うる	bán
 結婚	けっこん	kết hôn
 スマホ		điện thoại thông minh
@@ -659,6 +680,7 @@
 カメラ		máy ảnh
 ギター		đàn ghi ta
 ニュース		tin tức
+# Chương 15: Xin phép và cấm (3)
 ボールペン		bút bi
 万年筆	まんねんひつ	bút máy
 ボタン		cúc áo, nút bấm
@@ -686,6 +708,7 @@
 耳	みみ	cái tai
 口	くち	miệng
 鼻	はな	cái mũi
+違う	ちがう	sai, nhầm
 歯	は	răng
 手	て	bàn tay
 足	あし	chân
@@ -694,7 +717,7 @@
 痛い	いたい	đau
 風邪	かぜ	cảm cúm
 医者	いしゃ	bác sĩ
-薄い	うすい	mỏng, nhạt
+薄い	うすい	mỏng		7pQi
 長い	ながい	dài
 短い	みじかい	ngắn
 重い	おもい	nặng
@@ -709,12 +732,13 @@
 速い	はやい	nhanh
 早い	はやい	sớm
 遅い	おそい	chậm, muộn
+薄い	うすい	nhạt (vị, màu)
 多い	おおい	nhiều
 少ない	すくない	ít
 強い	つよい	mạnh
 弱い	よわい	yếu
 太い	ふとい	béo, dày
-細い	ほそい	gầy, mảnh
+細い	ほそい	mảnh		_Gnp
 厚い	あつい	dày
 丸い	まるい	tròn
 若い	わかい	trẻ
@@ -740,6 +764,7 @@
 練習	れんしゅう	luyện tập
 質問	しつもん	câu hỏi
 問題	もんだい	vấn đề, bài tập
+細い	ほそい	gầy, thon
 答える	こたえる	trả lời
 教える	おしえる	dạy
 習う	ならう	học (từ ai đó)
@@ -755,6 +780,7 @@
 ページ		trang (sách)
 生徒	せいと	học sinh
 番号	ばんごう	số (điện thoại, nhà)
+持つ	もつ	có, sở hữu
 ひらがな		chữ Hiragana
 カタカナ		chữ Katakana
 本当	ほんとう	thật, sự thật
@@ -778,6 +804,7 @@
 困る	こまる	gặp khó khăn, bối rối
 大変	たいへん	vất vả, rất
 初めて	はじめて	lần đầu tiên
+マンガ		truyện tranh
 初め	はじめ	ban đầu
 始まる	はじまる	bắt đầu (tự động)
 次	つぎ	tiếp theo
@@ -826,3 +853,4 @@
 皆さん	みなさん	mọi người (lịch sự)
 みんな		mọi người
 自分	じぶん	bản thân
+ロボット		người máy, rô bốt

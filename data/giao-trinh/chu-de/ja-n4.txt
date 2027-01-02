@@ -9,8 +9,8 @@
 なるほど		ra là thế
 よろしい		được, tốt (lịch sự)
 # Bài 2: Tôi, bạn và mọi người
-彼	かれ	anh ấy, bạn trai
-彼女	かのじょ	cô ấy, bạn gái
+彼	かれ	anh ấy		NTxz
+彼女	かのじょ	cô ấy		fHQm
 僕	ぼく	tôi (nam giới)
 君	きみ	cậu, em (thân mật)
 彼ら	かれら	họ
@@ -59,7 +59,7 @@
 都合	つごう	điều kiện, sự thuận tiện
 このごろ		dạo này
 式	しき	lễ, nghi thức
-しまう		cất đi, lỡ mất
+しまう		cất đi		8rrc
 点ける	つける	bật (đèn, máy)
 # Bài 4: Sáng, trưa, tối và lịch hẹn
 明日	あす	ngày mai (trang trọng)
@@ -104,7 +104,7 @@
 食事	しょくじ	bữa ăn, dùng bữa
 食料品	しょくりょうひん	thực phẩm
 ごちそう		bữa ăn thịnh soạn
-うまい		ngon, giỏi
+うまい		ngon		LivW
 苦い	にがい	đắng
 におい		mùi
 召し上がる	めしあがる	ăn, uống (kính ngữ)
@@ -116,7 +116,7 @@
 沸く	わく	sôi lên
 湯	ゆ	nước nóng
 漬ける	つける	ngâm, muối
-噛む	かむ	cắn, nhai
+噛む	かむ	nhai		kUa9
 電子レンジ	でんしレンジ	lò vi sóng
 足す	たす	cộng thêm
 足りる	たりる	đủ, đầy đủ
@@ -251,7 +251,7 @@
 タイプ		kiểu, loại
 適当	てきとう	thích hợp
 必要	ひつよう	cần thiết
-為	ため	vì, để
+為	ため	để		smMt
 製	せい	làm tại, sản xuất ở
 # Bài 12: Quần áo và dáng vẻ
 着物	きもの	áo kimono
@@ -279,7 +279,7 @@
 糸	いと	sợi chỉ
 # Bài 13: Sức khỏe
 具合	ぐあい	tình trạng
-熱	ねつ	sốt, nhiệt
+熱	ねつ	sốt		kHY8
 のど		cổ họng
 首	くび	cái cổ
 腕	うで	cánh tay
@@ -321,7 +321,7 @@
 科学	かがく	khoa học
 教育	きょういく	giáo dục
 試験	しけん	kỳ thi
-受ける	うける	nhận, dự (thi)
+受ける	うける	nhận		tYDV
 出席	しゅっせき	có mặt, tham dự
 遊び	あそび	trò chơi, sự vui chơi
 盛ん	さかん	thịnh vượng, sôi nổi
@@ -343,13 +343,13 @@
 調べる	しらべる	điều tra, tra cứu
 思い出す	おもいだす	nhớ ra
 忘れ物	わすれもの	đồ bỏ quên
-点	てん	điểm, điểm số
+点	てん	điểm		SB7g
 役に立つ	やくにたつ	có ích
 一生懸命	いっしょうけんめい	hết sức mình
 ねっしん		nhiệt tình
 研究	けんきゅう	nghiên cứu
 翻訳	ほんやく	biên dịch
-訳	わけ	lý do, ý nghĩa
+訳	わけ	lý do		YEto
 # Bài 16: Tính tình và cách cư xử
 優しい	やさしい	hiền lành
 親切	しんせつ	tử tế
@@ -391,7 +391,7 @@
 気持ち	きもち	cảm giác, cảm xúc
 心	こころ	trái tim, tâm hồn
 気	き	tinh thần, tâm trạng
-おかしい		kỳ lạ, buồn cười
+おかしい		kỳ lạ		6Imr
 すばらしい		tuyệt vời
 凄い	すごい	kinh khủng, tuyệt vời
 祈る	いのる	cầu nguyện
@@ -492,17 +492,17 @@
 壊す	こわす	làm hỏng
 割れる	われる	bị vỡ
 折れる	おれる	bị gãy
-折る	おる	bẻ gãy, gập
+折る	おる	bẻ gãy		Z79Y
 故障	こしょう	hỏng hóc
 直る	なおる	được sửa xong
 落す	おとす	đánh rơi
 無くなる	なくなる	bị mất, hết
-開く	ひらく	mở, tổ chức
-付く	つく	dính vào, bật lên
+開く	ひらく	mở		Qz1d
+付く	つく	dính vào		Ee1M
 残る	のこる	còn lại
 立てる	たてる	dựng lên
 道具	どうぐ	dụng cụ
-線	せん	đường kẻ, tuyến
+線	せん	đường kẻ		lCWx
 引き出す	ひきだす	kéo ra, rút ra
 泥棒	どろぼう	kẻ trộm
 すり		kẻ móc túi
@@ -558,11 +558,11 @@
 理由	りゆう	lý do
 場合	ばあい	trường hợp
 こと		sự việc
-はず		chắc chắn là, đáng lẽ
+はず		chắc chắn là		K--d
 反対	はんたい	phản đối
 簡単	かんたん	đơn giản
 複雑	ふくざつ	phức tạp
-大事	だいじ	quan trọng, giữ gìn
+大事	だいじ	quan trọng		N2yN
 確か	たしか	chắc chắn, đúng
 変	へん	lạ, kỳ quặc
 だめ		không được, hỏng
@@ -575,7 +575,7 @@
 ぜひ		nhất định, bằng mọi giá
 特に	とくに	đặc biệt là
 ごらんになる		xem (kính ngữ)
-人気	にんき	sự yêu thích, nổi tiếng
+人気	にんき	sự yêu thích		MtE9
 # Bài 26: Mức độ và số lượng
 いっぱい		đầy
 ほとんど		hầu hết
@@ -594,7 +594,7 @@
 そんな		như thế đó
 こう		như thế này, theo cách này
 たまに		hiếm khi, đôi khi
-中々	なかなか	khá là, mãi mà
+中々	なかなか	khá là		t7LG
 倍	ばい	gấp đôi
 割合	わりあい	tỷ lệ
 以上	いじょう	trở lên, trên
@@ -602,7 +602,7 @@
 以内	いない	trong vòng
 以外	いがい	ngoài ra, trừ
 億	おく	một trăm triệu
-ばかり		toàn là, vừa mới
+ばかり		vừa mới		uX2y
 おき		cách mỗi
 代	だい	độ tuổi, thời
 # Bài 27: Từ nối và phó từ
@@ -643,7 +643,7 @@
 続く	つづく	tiếp diễn
 別れる	わかれる	chia tay
 亡くなる	なくなる	qua đời
-過ぎる	すぎる	vượt quá, trôi qua
+過ぎる	すぎる	vượt quá		Mb01
 生きる	いきる	sống
 将来	しょうらい	tương lai
 公務員	こうむいん	công chức
@@ -669,7 +669,7 @@
 致す	いたす	làm (khiêm nhường)
 参る	まいる	đi, đến (khiêm nhường)
 拝見	はいけん	xem, đọc (khiêm nhường)
-うかがう		hỏi, đến thăm (khiêm nhường)
+うかがう		đến thăm (khiêm nhường)		bc11
 ご存じ	ごぞんじ	biết (kính ngữ)
 おかげ		nhờ có
 かまう		bận tâm
@@ -678,7 +678,7 @@
 お金持ち	おかねもち	người giàu
 ございます		có, là (lịch sự)
 様	さま	ngài, quý khách (kính trọng)
-失礼	しつれい	thất lễ, xin phép
+失礼	しつれい	xin phép		OX0L
 # Bài 30: Xã hội và kinh tế
 文化	ぶんか	văn hóa
 政治	せいじ	chính trị
@@ -705,7 +705,7 @@
 深い	ふかい	sâu
 堅い	かたい	cứng
 柔らかい	やわらかい	mềm
-細かい	こまかい	nhỏ, chi tiết
+細かい	こまかい	nhỏ		g-Ab
 すく		trống, vắng
 急	きゅう	gấp, đột ngột
 合う	あう	hợp, khớp
@@ -714,3 +714,70 @@
 塗る	ぬる	sơn, bôi
 すっと		thẳng, suốt
 にくい		khó (làm gì)
+# Bài 32: Mở rộng: Nhiều nghĩa
+すみません		cảm ơn (áy náy)
+借りる	かりる	thuê
+もう		nữa, thêm
+悪い	わるい	có lỗi, dở
+いる		cần
+かかる		bị (ổ khóa, điện thoại), mắc
+かける		đeo (kính)
+丈夫	じょうぶ	khỏe mạnh
+結構	けっこう	không cần đâu (từ chối)
+困る	こまる	phiền, bất tiện
+どうも		không hiểu sao, có vẻ
+入る	はいる	vào (học, làm)
+切る	きる	cúp, ngắt (máy)
+引く	ひく	trừ
+引く	ひく	bị (cảm)
+暗い	くらい	u ám, trầm lặng
+明るい	あかるい	vui vẻ, lạc quan
+顔	かお	sắc mặt, vẻ mặt
+頭	あたま	đầu óc, trí óc
+目	め	thứ (số thứ tự)
+口	くち	cửa, lối (ra vào)
+彼	かれ	bạn trai
+彼女	かのじょ	bạn gái
+しまう		lỡ, mất rồi
+折る	おる	gập, gấp
+開く	ひらく	tổ chức (tiệc, họp)
+付く	つく	bật lên, sáng (đèn)
+線	せん	tuyến (tàu)
+過ぎる	すぎる	trôi qua
+熱	ねつ	nhiệt, sức nóng
+噛む	かむ	cắn
+うまい		giỏi, khéo
+訳	わけ	ý nghĩa, bản dịch
+受ける	うける	dự (thi), học
+おかしい		buồn cười
+はず		đáng lẽ, theo lẽ
+大事	だいじ	giữ gìn (sức khỏe)
+人気	にんき	nổi tiếng, được yêu thích
+為	ため	vì, do
+細かい	こまかい	chi tiết, tỉ mỉ
+中々	なかなか	mãi mà (không)
+ばかり		toàn là, chỉ toàn
+うかがう		hỏi (khiêm nhường)
+失礼	しつれい	thất lễ, vô lễ
+道	みち	cách, hướng đi
+# Bài 33: Mở rộng: Đời sống hiện đại
+アプリ		ứng dụng điện thoại
+サイト		trang web
+ブログ		blog
+ネット		mạng internet
+バイト		làm thêm (nói tắt)
+バイク		xe máy
+チケット		vé
+カフェ		quán cà phê
+イベント		sự kiện
+ライブ		buổi diễn trực tiếp
+ストーリー		cốt truyện
+イケメン		anh đẹp trai
+カップル		cặp đôi
+カッコいい		ngầu, bảnh
+彼氏	かれし	bạn trai
+結婚式	けっこんしき	đám cưới
+中学生	ちゅうがくせい	học sinh cấp hai
+カナダ		Canada
+フランス		nước Pháp
+ドイツ		nước Đức

@@ -58,3 +58,6 @@ np: Câu hỏi đuôi
 chude: Tin tức; Pháp luật và chính trị; Tính chất và trạng thái; *
 cau: ~
 np: so / such ... that
+# (chia vào các bài có sẵn)
+moi: 1
+np: something / anything / nothing / everything ;; someone / anyone / no one / everyone ;; myself / yourself / himself ... (đại từ phản thân) ;; one / ones ;; all / most / some / none of ;; give / send / show + người + vật ;; look / feel / sound / taste / smell + tính từ ;; go + V-ing ;; be able to ;; as soon as possible / as much as possible ;; What a ... ! / How ... ! ;; because vs. so

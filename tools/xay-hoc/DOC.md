@@ -47,3 +47,10 @@ Thay câu ví dụ quá khó hoặc sai nghĩa: thêm dòng vào `data/vi-du/tha
 - Tiến độ người học: từ đã thuộc đi theo sang cấp mới, giữ nguyên lịch ôn (`nhanTu`; tài khoản thì máy chủ làm, khách thì trình duyệt làm). Người học từ trước hôm đổi có `s.nv = 1`: bài đã xong vẫn tính là xong, từ mới chuyển tới học bù mỗi ngày 2 từ, học hết cấp rồi thì mỗi ngày 8 từ. Kiểm tra: `node tools/tests/xep-lai-tu-test.cjs`.
 - Mẫu hội thoại riêng: `ht-zh1` (HSK 1), `ht-n4` (N4), `ht-n2` (N2), `ht-trung` (HSK 4 và N3). Mẫu dùng chung bị bỏ khỏi cấp nào thì ghi trong `bo(...)` ở `bai-moi.cjs`.
 - Câu ví dụ của từ xuống TOEIC 1, 2 đã viết lại bằng từ cùng cấp (`data/vi-du/thay.txt`).
+
+## Thêm kho từ: từ nhiều nghĩa, từ mới, ngữ pháp mới (02/01/2027)
+- Luật của người dùng: một từ có nhiều nghĩa thì tách ra, mỗi mục chỉ giữ 1 nghĩa (tối đa 2 cách nói giống nhau). Từ thêm vào phải có luôn trong phòng Tự học, có câu ví dụ, bài luyện tập và dùng được ở mọi chế độ.
+- Dữ liệu: `data/mo-rong/` (khuôn ghi ở đầu `mo-rong.cjs`). KHÔNG có chương riêng: người dùng không muốn học thêm ngày nào. `giao-trinh.cjs` (hàm `raiDeu`) rải từ và ngữ pháp mới vào các bài có sẵn, số bài và từ cũ của từng bài giữ nguyên, bài nào cũng dày gần bằng nhau. Nghĩa khác của một từ nằm ở bài sau bài dạy nghĩa đầu. Nhóm "Mở rộng: …" chỉ có trong `chu-de/<cấp>.txt` để phân loại, khối `moi: 1` cuối `data/giao-trinh/<cấp>.txt` ghi ngữ pháp cần rải.
+- Thêm đợt nữa: ghi thêm dòng vào `data/mo-rong/`, lấy lại bản gốc (commit d0cb74d) của `data/giao-trinh`, `data/ngu-phap`, `data/hoc`, `data/on-tap`, `public/hoc`, rồi chạy lần lượt `mo-rong.cjs`, `giao-trinh.cjs`, sửa `SOBAI` trong `public/tu-hoc.js`, `xay-cau.cjs`, `giao-trinh.cjs`, `bu-nghia.cjs`, `tim.cjs`, `hinh.cjs`, `bai-moi.cjs`, `on-mo-rong.cjs`, `thoi-gian.cjs --ghi`.
+- Cần có `/tmp/unrar` (kuromoji), `/tmp/hinh` (`@iconify-json/fluent-emoji-flat`), `/tmp/dl/hv.json`, `/tmp/dl/xue-hanzi/public/data/dictionary.json` (dựng từ CVDICT), `/tmp/vd/pool.json` (`[]`), `/tmp/vd/tay/*.txt` (trống), pip `jieba pypinyin eng_to_ipa`.
+- Chọn từ trong game: `public/ban-sung-tu.js` (săn đêm, đua xe), kiểm tra bằng `node tools/tests/chon-tu-test.cjs`.

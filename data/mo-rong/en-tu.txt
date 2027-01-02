@@ -1,0 +1,412 @@
+@t1 Con vật và thiên nhiên
+deer|con nai|A deer ran across the road.|Một con nai chạy ngang qua đường.
+frog|con ếch|The frog jumped into the pond.|Con ếch nhảy xuống ao.
+turtle|con rùa|The turtle walks slowly.|Con rùa đi chậm.
+bee|con ong|A bee is on the flower.|Một con ong đậu trên bông hoa.
+ant|con kiến|Ants are in the sugar.|Kiến bò vào đường.
+spider|con nhện|She is afraid of spiders.|Cô ấy sợ nhện.
+wolf|con sói|We heard a wolf at night.|Chúng tôi nghe thấy tiếng sói ban đêm.
+fox|con cáo|The fox is red and white.|Con cáo có màu đỏ và trắng.
+goat|con dê|The goat eats grass.|Con dê ăn cỏ.
+owl|con cú|Owls can see well at night.|Cú nhìn rất rõ vào ban đêm.
+butterfly|con bướm|A yellow butterfly flew by.|Một con bướm vàng bay qua.
+puppy|chó con, cún con|The puppy is sleeping.|Chú chó con đang ngủ.
+bunny|con thỏ|The bunny eats a carrot.|Con thỏ ăn cà rốt.
+pond|cái ao|There are fish in the pond.|Trong ao có cá.
+leaf|chiếc lá|A leaf fell on my book.|Một chiếc lá rơi lên sách tôi.
+mud|bùn|My shoes are covered in mud.|Giày của tôi dính đầy bùn.
+rainbow|cầu vồng|Look, a rainbow!|Nhìn kìa, cầu vồng!
+thunder|sấm|The thunder was very loud.|Tiếng sấm rất to.
+lightning|tia chớp, sét|Lightning hit the tree.|Sét đánh trúng cái cây.
+sunset|hoàng hôn|We watched the sunset together.|Chúng tôi cùng ngắm hoàng hôn.
+@t1 Đồ ăn hằng ngày
+honey|mật ong|I put honey in my tea.|Tôi cho mật ong vào trà.
+garlic|tỏi|This dish needs more garlic.|Món này cần thêm tỏi.
+pumpkin|bí đỏ|We made pumpkin soup.|Chúng tôi nấu súp bí đỏ.
+coconut|quả dừa|I drank fresh coconut water.|Tôi uống nước dừa tươi.
+peanut|đậu phộng, lạc|He loves peanut butter.|Anh ấy thích bơ đậu phộng.
+candy|kẹo|The kids want some candy.|Bọn trẻ muốn ăn kẹo.
+burger|bánh burger|I had a burger for lunch.|Tôi ăn burger bữa trưa.
+toast|bánh mì nướng|I eat toast every morning.|Sáng nào tôi cũng ăn bánh mì nướng.
+bacon|thịt xông khói|He likes bacon and eggs.|Anh ấy thích thịt xông khói với trứng.
+shrimp|con tôm|She can't eat shrimp.|Cô ấy không ăn được tôm.
+spicy|cay|Thai food is often spicy.|Đồ ăn Thái thường cay.
+@t1 Đồ vật quanh nhà
+bucket|cái xô|Fill the bucket with water.|Đổ đầy nước vào cái xô.
+candle|cây nến|She blew out the candle.|Cô ấy thổi tắt cây nến.
+needle|cây kim|I need a needle and thread.|Tôi cần kim và chỉ.
+rope|dây thừng|Tie the boat with a rope.|Buộc thuyền bằng dây thừng.
+glue|keo dán|Use glue to fix the cup.|Dùng keo dán để sửa cái cốc.
+doll|búp bê|The girl has a new doll.|Cô bé có một con búp bê mới.
+balloon|bóng bay|The balloon flew away.|Quả bóng bay bay mất rồi.
+hammer|cái búa|He hit his finger with a hammer.|Anh ấy đập búa vào ngón tay.
+lid|cái nắp|Put the lid on the pot.|Đậy nắp nồi lại.
+fence|hàng rào|The dog jumped over the fence.|Con chó nhảy qua hàng rào.
+ladder|cái thang|He climbed up the ladder.|Anh ấy trèo lên thang.
+@t1 Người và cơ thể
+cute|dễ thương|What a cute baby!|Em bé dễ thương quá!
+shy|nhút nhát, ngại ngùng|He is shy around new people.|Anh ấy ngại ngùng với người lạ.
+chin|cái cằm|He has a cut on his chin.|Anh ấy có vết cắt ở cằm.
+ankle|mắt cá chân|I hurt my ankle.|Tôi bị đau mắt cá chân.
+wrist|cổ tay|She wears a watch on her left wrist.|Cô ấy đeo đồng hồ ở cổ tay trái.
+waist|eo, thắt lưng|These pants are big at the waist.|Cái quần này rộng ở eo.
+belly|cái bụng|The cat has a white belly.|Con mèo có cái bụng trắng.
+forehead|cái trán|Mom touched my forehead.|Mẹ sờ trán tôi.
+fever|sốt|The child has a high fever.|Đứa bé bị sốt cao.
+grandma|bà (gọi thân mật)|Grandma tells good stories.|Bà kể chuyện hay lắm.
+grandpa|ông (gọi thân mật)|Grandpa is in the garden.|Ông đang ở ngoài vườn.
+prince|hoàng tử|The prince rode a white horse.|Hoàng tử cưỡi ngựa trắng.
+princess|công chúa|The princess lived in a castle.|Công chúa sống trong lâu đài.
+ghost|con ma|Do you believe in ghosts?|Bạn có tin có ma không?
+hug|ôm|She hugged her son.|Cô ấy ôm con trai.
+yell|hét lên, la lớn|Don't yell at me.|Đừng hét vào mặt tôi.
+@t2 Cảm xúc và tính người
+jealous|ghen tị|He was jealous of his brother.|Anh ấy ghen tị với anh trai.
+gentle|nhẹ nhàng, dịu dàng|Be gentle with the baby.|Hãy nhẹ nhàng với em bé.
+rude|thô lỗ, bất lịch sự|It's rude to talk with your mouth full.|Vừa nhai vừa nói là bất lịch sự.
+selfish|ích kỷ|Don't be so selfish.|Đừng ích kỷ như vậy.
+silly|ngớ ngẩn|I made a silly mistake.|Tôi mắc một lỗi ngớ ngẩn.
+stubborn|bướng bỉnh, cứng đầu|My son is very stubborn.|Con trai tôi rất bướng bỉnh.
+scary|đáng sợ|That movie was scary.|Bộ phim đó đáng sợ.
+sadness|nỗi buồn|Her eyes were full of sadness.|Mắt cô ấy đầy nỗi buồn.
+courage|lòng can đảm|It takes courage to say sorry.|Cần có lòng can đảm để nói lời xin lỗi.
+revenge|sự trả thù|He wanted revenge.|Anh ta muốn trả thù.
+mercy|lòng thương xót|The king showed mercy.|Nhà vua tỏ lòng thương xót.
+pity|sự thương hại|I don't want your pity.|Tôi không cần bạn thương hại.
+honesty|sự trung thực|We value honesty most.|Chúng tôi coi trọng nhất sự trung thực.
+kindness|lòng tốt|Thank you for your kindness.|Cảm ơn lòng tốt của bạn.
+faithful|trung thành, chung thủy|A dog is a faithful friend.|Chó là người bạn trung thành.
+miserable|khổ sở|He looked cold and miserable.|Anh ấy trông lạnh và khổ sở.
+naughty|nghịch ngợm, hư|The naughty boy hid my keys.|Cậu bé nghịch ngợm giấu chìa khóa của tôi.
+sincere|chân thành|She gave a sincere answer.|Cô ấy trả lời chân thành.
+@t2 Hành động
+whistle|huýt sáo|He whistled a happy tune.|Anh ấy huýt sáo một giai điệu vui.
+swallow|nuốt|It hurts when I swallow.|Tôi nuốt thì đau.
+sneak|lẻn, đi lén|The cat sneaked into the kitchen.|Con mèo lẻn vào bếp.
+slap|tát|She slapped him in the face.|Cô ấy tát vào mặt anh ta.
+punch|đấm|He punched the bag.|Anh ấy đấm vào bao cát.
+beg|van xin, ăn xin|He begged her to stay.|Anh ấy van xin cô ấy ở lại.
+chop|chặt, băm|Chop the onions, please.|Băm hành giúp tôi.
+peel|gọt vỏ, bóc vỏ|Peel the potatoes first.|Gọt vỏ khoai tây trước đã.
+shave|cạo râu|He shaves every morning.|Sáng nào anh ấy cũng cạo râu.
+spit|nhổ, khạc nhổ|Don't spit on the street.|Đừng khạc nhổ ra đường.
+rub|xoa, cọ xát|She rubbed her hands together.|Cô ấy xoa hai tay vào nhau.
+dig|đào|The dog is digging a hole.|Con chó đang đào một cái hố.
+bury|chôn, vùi|They buried the box in the garden.|Họ chôn cái hộp trong vườn.
+forgive|tha thứ|Please forgive me.|Xin hãy tha thứ cho tôi.
+pray|cầu nguyện|They pray every night.|Họ cầu nguyện mỗi tối.
+knit|đan len|My aunt knits warm hats.|Dì tôi đan mũ ấm.
+sweep|quét|Sweep the floor before lunch.|Quét nhà trước bữa trưa.
+chase|đuổi theo|The dog chased the cat.|Con chó đuổi theo con mèo.
+scream|la hét, gào|She screamed when she saw the snake.|Cô ấy la hét khi thấy con rắn.
+tease|trêu chọc|Stop teasing your little brother.|Đừng trêu chọc em trai nữa.
+@t2 Nơi chốn và truyện kể
+cave|hang động|We found an old cave.|Chúng tôi tìm thấy một cái hang động cũ.
+cliff|vách đá|The house stands on a cliff.|Ngôi nhà nằm trên vách đá.
+jungle|rừng rậm|Tigers live in the jungle.|Hổ sống trong rừng rậm.
+harbor|bến cảng|Boats are resting in the harbor.|Thuyền bè đang nằm nghỉ trong bến cảng.
+barn|nhà kho (nông trại)|The cows sleep in the barn.|Bò ngủ trong nhà kho.
+cottage|nhà nhỏ ở quê|They rented a cottage by the lake.|Họ thuê một căn nhà nhỏ bên hồ.
+temple|đền, chùa|We visited an old temple.|Chúng tôi thăm một ngôi chùa cổ.
+tomb|lăng mộ|The king's tomb is under the hill.|Lăng mộ nhà vua nằm dưới ngọn đồi.
+palace|cung điện|The palace has 200 rooms.|Cung điện có 200 phòng.
+playground|sân chơi|Children are at the playground.|Bọn trẻ đang ở sân chơi.
+backyard|sân sau|We have a barbecue in the backyard.|Chúng tôi nướng thịt ở sân sau.
+sword|thanh kiếm|The knight pulled out his sword.|Hiệp sĩ rút kiếm ra.
+knight|hiệp sĩ|The knight saved the village.|Hiệp sĩ cứu ngôi làng.
+dragon|con rồng|The dragon can breathe fire.|Con rồng có thể phun lửa.
+witch|phù thủy|The witch lives in the forest.|Mụ phù thủy sống trong rừng.
+treasure|kho báu|They looked for the lost treasure.|Họ đi tìm kho báu thất lạc.
+magic|phép thuật|It works like magic.|Nó hiệu nghiệm như phép thuật.
+skeleton|bộ xương|There is a skeleton in the science room.|Trong phòng khoa học có một bộ xương.
+crown|vương miện|The queen wears a gold crown.|Nữ hoàng đội vương miện vàng.
+thief|kẻ trộm|The thief ran away.|Kẻ trộm đã chạy mất.
+@t3 Sức khỏe và đời sống
+ambulance|xe cứu thương|Someone called an ambulance.|Ai đó đã gọi xe cứu thương.
+nurse|y tá|The nurse checked my temperature.|Y tá đo nhiệt độ cho tôi.
+surgeon|bác sĩ phẫu thuật|The surgeon worked for six hours.|Bác sĩ phẫu thuật làm việc sáu tiếng.
+allergic|bị dị ứng|I'm allergic to peanuts.|Tôi bị dị ứng với đậu phộng.
+bleed|chảy máu|Your finger is bleeding.|Ngón tay bạn đang chảy máu.
+headache|đau đầu|I have a bad headache.|Tôi bị đau đầu nặng.
+pregnant|mang thai|She is six months pregnant.|Cô ấy mang thai sáu tháng.
+therapist|nhà trị liệu|He talks to a therapist every week.|Anh ấy gặp nhà trị liệu mỗi tuần.
+sweat|mồ hôi, đổ mồ hôi|He was covered in sweat.|Người anh ấy đẫm mồ hôi.
+workout|buổi tập thể dục|I feel great after a workout.|Tôi thấy khỏe khoắn sau buổi tập.
+calorie|calo|This cake has 400 calories.|Cái bánh này có 400 calo.
+insomnia|chứng mất ngủ|Stress can cause insomnia.|Căng thẳng có thể gây mất ngủ.
+nightmare|ác mộng|I had a nightmare last night.|Tối qua tôi gặp ác mộng.
+toddler|trẻ mới biết đi|The toddler fell on the grass.|Em bé mới biết đi ngã trên cỏ.
+sibling|anh chị em ruột|Do you have any siblings?|Bạn có anh chị em ruột không?
+widow|góa phụ|The widow lives alone.|Người góa phụ sống một mình.
+funeral|đám tang|Many people came to the funeral.|Nhiều người đến dự đám tang.
+wardrobe|tủ quần áo|Hang your coat in the wardrobe.|Treo áo khoác vào tủ quần áo.
+roommate|bạn cùng phòng|My roommate cooks very well.|Bạn cùng phòng tôi nấu ăn rất ngon.
+@t3 Mạng, công nghệ và giải trí
+download|tải xuống|You can download the app for free.|Bạn có thể tải ứng dụng miễn phí.
+upload|tải lên|Upload your photo here.|Tải ảnh của bạn lên đây.
+password|mật khẩu|I forgot my password again.|Tôi lại quên mật khẩu rồi.
+username|tên đăng nhập|Enter your username.|Nhập tên đăng nhập của bạn.
+notification|thông báo (trên máy)|Turn off notifications at night.|Hãy tắt thông báo vào buổi tối.
+hacker|tin tặc|Hackers stole the data.|Tin tặc đã đánh cắp dữ liệu.
+podcast|chương trình podcast|I listen to an English podcast.|Tôi nghe một podcast tiếng Anh.
+livestream|phát trực tiếp|She livestreams every Friday.|Cô ấy phát trực tiếp mỗi thứ Sáu.
+trailer|đoạn phim giới thiệu|Have you seen the new trailer?|Bạn xem đoạn phim giới thiệu mới chưa?
+comedian|diễn viên hài|The comedian made us laugh.|Diễn viên hài làm chúng tôi cười.
+lyrics|lời bài hát|I know all the lyrics to this song.|Tôi thuộc hết lời bài hát này.
+rhythm|nhịp điệu|Clap to the rhythm of the music.|Vỗ tay theo nhịp điệu của nhạc.
+melody|giai điệu|The melody is easy to remember.|Giai điệu rất dễ nhớ.
+cartoon|phim hoạt hình|Kids love this cartoon.|Trẻ con mê phim hoạt hình này.
+sequel|phần tiếp theo|The sequel was better than the first film.|Phần tiếp theo hay hơn phần đầu.
+puzzle|câu đố, trò xếp hình|We finished the puzzle together.|Chúng tôi cùng hoàn thành trò xếp hình.
+trophy|chiếc cúp|The team lifted the trophy.|Cả đội nâng chiếc cúp.
+medal|huy chương|She won a gold medal.|Cô ấy giành huy chương vàng.
+referee|trọng tài|The referee stopped the game.|Trọng tài dừng trận đấu.
+spectator|khán giả (thể thao)|The stadium holds 50,000 spectators.|Sân vận động chứa 50.000 khán giả.
+@t3 Nhận xét và miêu tả
+awesome|tuyệt vời|The view from here is awesome.|Cảnh nhìn từ đây thật tuyệt vời.
+awkward|lúng túng, khó xử|There was an awkward silence.|Có một khoảng im lặng khó xử.
+fake|giả|This bag is fake.|Cái túi này là hàng giả.
+filthy|bẩn thỉu|Your hands are filthy.|Tay con bẩn quá.
+gorgeous|lộng lẫy, tuyệt đẹp|You look gorgeous in that dress.|Bạn lộng lẫy trong chiếc váy đó.
+ridiculous|lố bịch, nực cười|That price is ridiculous.|Cái giá đó thật nực cười.
+slippery|trơn|The floor is slippery.|Sàn nhà trơn đấy.
+sticky|dính|My fingers are sticky.|Ngón tay tôi dính dính.
+rotten|thối, mục nát|These eggs are rotten.|Mấy quả trứng này thối rồi.
+blunt|cùn|This knife is too blunt.|Con dao này cùn quá.
+shallow|nông, cạn|The river is shallow here.|Chỗ này sông cạn.
+steep|dốc đứng|The hill is very steep.|Ngọn đồi rất dốc.
+hollow|rỗng|The old tree is hollow.|Cái cây già bị rỗng ruột.
+faint|mờ nhạt, yếu ớt|I heard a faint sound.|Tôi nghe thấy một âm thanh yếu ớt.
+hilarious|cực kỳ hài hước|His story was hilarious.|Chuyện của anh ấy cực kỳ hài hước.
+pathetic|thảm hại|That was a pathetic excuse.|Đó là một cái cớ thảm hại.
+weird|kỳ quái|I had a weird dream.|Tôi có một giấc mơ kỳ quái.
+messy|bừa bộn|My room is always messy.|Phòng tôi lúc nào cũng bừa bộn.
+@t4 Nhà ở và dịch vụ
+tenant|người thuê nhà|The tenant pays rent every month.|Người thuê nhà trả tiền thuê hằng tháng.
+landlord|chủ nhà (cho thuê)|The landlord fixed the heater.|Chủ nhà đã sửa máy sưởi.
+janitorial|thuộc về dọn vệ sinh|We hired a janitorial service.|Chúng tôi thuê dịch vụ dọn vệ sinh.
+courier|nhân viên chuyển phát|A courier brought the documents.|Nhân viên chuyển phát mang tài liệu đến.
+mattress|cái nệm|This mattress is too soft.|Cái nệm này mềm quá.
+ventilation|sự thông gió|The room has poor ventilation.|Căn phòng thông gió kém.
+leak|rò rỉ|Water is leaking from the pipe.|Nước đang rò rỉ từ ống.
+lawn|bãi cỏ|He cuts the lawn every Saturday.|Anh ấy cắt cỏ mỗi thứ Bảy.
+ceiling|trần nhà|There is a spider on the ceiling.|Có con nhện trên trần nhà.
+furnished|có sẵn nội thất|They rent a furnished apartment.|Họ thuê căn hộ có sẵn nội thất.
+appliance|thiết bị gia dụng|Kitchen appliances are on the second floor.|Thiết bị gia dụng nhà bếp ở tầng hai.
+renovate|cải tạo, sửa sang|They renovated the old hotel.|Họ cải tạo khách sạn cũ.
+spacious|rộng rãi|The apartment is bright and spacious.|Căn hộ sáng sủa và rộng rãi.
+cozy|ấm cúng|We ate at a cozy restaurant.|Chúng tôi ăn ở một nhà hàng ấm cúng.
+@t4 Đi lại và sự cố
+aisle|lối đi giữa (hàng ghế)|I'd like an aisle seat.|Tôi muốn ghế cạnh lối đi.
+runway|đường băng|The plane is on the runway.|Máy bay đang ở trên đường băng.
+turbulence|sự rung lắc (khi bay)|We had some turbulence on the flight.|Chuyến bay gặp chút rung lắc.
+layover|thời gian quá cảnh|I have a three-hour layover in Seoul.|Tôi có ba tiếng quá cảnh ở Seoul.
+itinerary|lịch trình chuyến đi|Please check your itinerary.|Xin kiểm tra lịch trình chuyến đi.
+jet lag|mệt do lệch múi giờ|She still has jet lag.|Cô ấy vẫn còn mệt do lệch múi giờ.
+carriage|toa tàu|The last carriage is almost empty.|Toa tàu cuối gần như trống.
+motorist|người lái xe|Motorists should slow down here.|Người lái xe nên đi chậm ở đây.
+pedestrian|người đi bộ|The bridge is for pedestrians only.|Cây cầu chỉ dành cho người đi bộ.
+intersection|ngã tư, giao lộ|Turn left at the next intersection.|Rẽ trái ở ngã tư tiếp theo.
+collision|vụ va chạm|No one was hurt in the collision.|Không ai bị thương trong vụ va chạm.
+debris|mảnh vỡ, đống đổ nát|Workers cleared the debris from the road.|Công nhân dọn mảnh vỡ khỏi mặt đường.
+breakdown|sự hỏng hóc|The delay was caused by an engine breakdown.|Việc trễ là do hỏng động cơ.
+tow|kéo (xe)|They towed my car away.|Họ kéo xe tôi đi mất.
+voyage|chuyến đi biển dài|The voyage took three weeks.|Chuyến đi biển mất ba tuần.
+compass|la bàn|Use a compass to find north.|Dùng la bàn để tìm hướng bắc.
+@t4 Con người và lời nói
+acquaintance|người quen|He is an old acquaintance.|Anh ấy là một người quen cũ.
+stranger|người lạ|Don't open the door to strangers.|Đừng mở cửa cho người lạ.
+gossip|chuyện phiếm, buôn chuyện|I don't listen to office gossip.|Tôi không nghe buôn chuyện ở văn phòng.
+rumor|tin đồn|The rumor is not true.|Tin đồn đó không đúng.
+compliment|lời khen|Thank you for the compliment.|Cảm ơn vì lời khen.
+insult|lời xúc phạm, sỉ nhục|That was an insult to my family.|Đó là lời xúc phạm gia đình tôi.
+sarcastic|mỉa mai|His tone was sarcastic.|Giọng anh ta mỉa mai.
+whisper|thì thầm|She whispered something in my ear.|Cô ấy thì thầm gì đó vào tai tôi.
+confess|thú nhận|He confessed that he broke the window.|Cậu ấy thú nhận đã làm vỡ cửa sổ.
+pretend|giả vờ|He pretended to be asleep.|Anh ấy giả vờ ngủ.
+deceive|lừa dối|The ad deceived many buyers.|Quảng cáo lừa dối nhiều người mua.
+blame|đổ lỗi|Don't blame me for this.|Đừng đổ lỗi cho tôi vì chuyện này.
+accuse|buộc tội, tố cáo|They accused him of lying.|Họ buộc tội anh ấy nói dối.
+apology|lời xin lỗi|The airline sent us an apology.|Hãng bay gửi cho chúng tôi lời xin lỗi.
+persuade|thuyết phục|She persuaded me to join the club.|Cô ấy thuyết phục tôi vào câu lạc bộ.
+nickname|biệt danh|His nickname is Tiny.|Biệt danh của anh ấy là Tí Hon.
+@t5 Xã hội và pháp luật
+testify|làm chứng|She agreed to testify in court.|Cô ấy đồng ý làm chứng trước tòa.
+verdict|phán quyết (của tòa)|The jury reached a verdict.|Bồi thẩm đoàn đã đưa ra phán quyết.
+bribery|nạn hối lộ|He lost his job over bribery.|Ông ta mất việc vì hối lộ.
+imprisonment|sự bỏ tù|He was sentenced to five years' imprisonment.|Ông ta bị kết án năm năm tù giam.
+burglary|vụ trộm đột nhập|There was a burglary next door.|Có vụ trộm đột nhập ở nhà bên cạnh.
+fraudulent|gian lận, lừa đảo|The bank found fraudulent payments.|Ngân hàng phát hiện các khoản thanh toán gian lận.
+harassment|sự quấy rối|The company does not accept harassment.|Công ty không chấp nhận quấy rối.
+advocate|người ủng hộ, người biện hộ|She is an advocate for clean energy.|Cô ấy là người ủng hộ năng lượng sạch.
+refugee|người tị nạn|The camp helps refugees.|Trại này giúp đỡ người tị nạn.
+humanitarian|nhân đạo|They sent humanitarian aid.|Họ gửi viện trợ nhân đạo.
+solidarity|tình đoàn kết|Workers showed solidarity with each other.|Công nhân thể hiện tình đoàn kết với nhau.
+censorship|sự kiểm duyệt|The writer fought against censorship.|Nhà văn đấu tranh chống kiểm duyệt.
+surveillance|sự giám sát|The store is under video surveillance.|Cửa hàng được giám sát bằng video.
+custody|quyền nuôi con|The mother got custody of the children.|Người mẹ được quyền nuôi con.
+amnesty|sự ân xá|The president announced an amnesty.|Tổng thống công bố lệnh ân xá.
+plea|lời cầu xin, lời biện hộ|They made a plea for help.|Họ đưa ra lời cầu xin giúp đỡ.
+@t5 Khoa học và môi trường
+ecosystem|hệ sinh thái|Plastic harms the ocean ecosystem.|Nhựa gây hại cho hệ sinh thái biển.
+habitat|môi trường sống|The forest is a habitat for many birds.|Khu rừng là môi trường sống của nhiều loài chim.
+fossil|hóa thạch|They found a fossil in the rock.|Họ tìm thấy hóa thạch trong đá.
+drought|hạn hán|The drought killed the crops.|Hạn hán làm chết mùa màng.
+erosion|sự xói mòn|Trees protect the soil from erosion.|Cây cối bảo vệ đất khỏi xói mòn.
+endangered|có nguy cơ tuyệt chủng|The panda was once endangered.|Gấu trúc từng có nguy cơ tuyệt chủng.
+extinction|sự tuyệt chủng|Many animals face extinction.|Nhiều loài vật đối mặt với tuyệt chủng.
+molecule|phân tử|Water molecules are very small.|Phân tử nước rất nhỏ.
+gravity|trọng lực|Gravity keeps us on the ground.|Trọng lực giữ chúng ta trên mặt đất.
+telescope|kính thiên văn|You can see the moon through a telescope.|Bạn có thể ngắm trăng qua kính thiên văn.
+microscope|kính hiển vi|She looked at the cells under a microscope.|Cô ấy quan sát tế bào dưới kính hiển vi.
+friction|ma sát|Oil reduces friction.|Dầu làm giảm ma sát.
+velocity|vận tốc|The velocity of the wind increased.|Vận tốc gió tăng lên.
+radiation|bức xạ, phóng xạ|The suit protects workers from radiation.|Bộ đồ bảo vệ công nhân khỏi phóng xạ.
+vaccine|vắc xin|The new vaccine is safe.|Vắc xin mới an toàn.
+antibiotic|thuốc kháng sinh|Antibiotics do not work on a cold.|Thuốc kháng sinh không chữa được cảm lạnh.
+immune|miễn dịch|Sleep helps your immune system.|Ngủ tốt giúp ích cho hệ miễn dịch.
+hypothesis|giả thuyết|The test proved our hypothesis.|Thí nghiệm chứng minh giả thuyết của chúng tôi.
+@t5 Tính chất và trạng thái
+fragile|dễ vỡ, mong manh|Be careful, this box is fragile.|Cẩn thận, hộp này dễ vỡ.
+absurd|vô lý, phi lý|The idea is absurd.|Ý tưởng đó thật phi lý.
+arrogant|kiêu ngạo|Nobody likes his arrogant manner.|Không ai thích thái độ kiêu ngạo của anh ta.
+humble|khiêm tốn|He is rich but humble.|Anh ấy giàu nhưng khiêm tốn.
+ignorant|thiếu hiểu biết|I am ignorant of the rules.|Tôi không hiểu biết gì về luật lệ.
+intimate|thân mật, riêng tư|They had an intimate dinner.|Họ ăn một bữa tối thân mật.
+magnificent|tráng lệ, nguy nga|The palace is magnificent.|Cung điện thật tráng lệ.
+notorious|khét tiếng|He is a notorious liar.|Hắn là kẻ nói dối khét tiếng.
+obsolete|lỗi thời|That machine is now obsolete.|Cái máy đó giờ đã lỗi thời.
+profound|sâu sắc|The book had a profound effect on me.|Cuốn sách có ảnh hưởng sâu sắc tới tôi.
+ruthless|tàn nhẫn|He was a ruthless leader.|Ông ta là một lãnh đạo tàn nhẫn.
+tragic|bi thảm|It was a tragic accident.|Đó là một tai nạn bi thảm.
+vicious|hung dữ, độc ác|The dog looks vicious.|Con chó trông hung dữ.
+vulnerable|dễ bị tổn thương|Old people are vulnerable in the cold.|Người già dễ bị tổn thương khi trời lạnh.
+wicked|xấu xa, gian ác|The wicked king was afraid.|Vị vua gian ác đã sợ hãi.
+dense|dày đặc|Dense fog covered the road.|Sương mù dày đặc phủ kín con đường.
+immense|mênh mông, bao la|The desert is immense.|Sa mạc mênh mông.
+eternal|vĩnh cửu|They promised eternal love.|Họ hứa hẹn một tình yêu vĩnh cửu.
+@t6 Kinh doanh và tài chính
+entrepreneur|doanh nhân khởi nghiệp|The young entrepreneur sold her company.|Nữ doanh nhân trẻ đã bán công ty.
+startup|công ty khởi nghiệp|He works for a small startup.|Anh ấy làm cho một công ty khởi nghiệp nhỏ.
+bankruptcy|sự phá sản|The airline filed for bankruptcy.|Hãng hàng không nộp đơn xin phá sản.
+inflation|lạm phát|Inflation makes food more expensive.|Lạm phát làm thực phẩm đắt hơn.
+recession|suy thoái kinh tế|Many shops closed during the recession.|Nhiều cửa hàng đóng cửa trong thời suy thoái.
+dividend|cổ tức|The company pays a yearly dividend.|Công ty trả cổ tức hằng năm.
+monopoly|độc quyền|One firm has a monopoly on water.|Một hãng giữ độc quyền về nước.
+lucrative|sinh lời cao|It is a lucrative business.|Đó là ngành kinh doanh sinh lời cao.
+frugal|tằn tiện|My parents lead a frugal life.|Bố mẹ tôi sống tằn tiện.
+outsource|thuê ngoài|They outsource customer service.|Họ thuê ngoài dịch vụ khách hàng.
+downsize|cắt giảm quy mô|The firm had to downsize last year.|Năm ngoái hãng phải cắt giảm quy mô.
+prototype|nguyên mẫu, bản mẫu|We tested the first prototype.|Chúng tôi thử nghiệm nguyên mẫu đầu tiên.
+loophole|lỗ hổng pháp lý|They used a loophole in the law.|Họ lợi dụng một lỗ hổng trong luật.
+conglomerate|tập đoàn đa ngành|The conglomerate owns hotels and banks.|Tập đoàn sở hữu khách sạn và ngân hàng.
+acquisition|việc mua lại (công ty)|The acquisition cost two billion dollars.|Việc mua lại tốn hai tỷ đô la.
+counterfeit|hàng giả, làm giả|Police found counterfeit money.|Cảnh sát tìm thấy tiền giả.
+smuggle|buôn lậu|They tried to smuggle gold.|Chúng tìm cách buôn lậu vàng.
+@t6 Từ nâng cao hay gặp
+ambiguous|mơ hồ, nhập nhằng|The rule is ambiguous.|Quy định này mơ hồ.
+reluctant|miễn cưỡng|She was reluctant to speak.|Cô ấy miễn cưỡng lên tiếng.
+inevitable|không tránh khỏi|Change is inevitable.|Thay đổi là điều không tránh khỏi.
+meticulous|tỉ mỉ|He is meticulous about details.|Anh ấy tỉ mỉ tới từng chi tiết.
+resilient|kiên cường, mau phục hồi|Children are often resilient.|Trẻ con thường mau phục hồi.
+skeptical|hoài nghi|Many people are skeptical of the plan.|Nhiều người hoài nghi kế hoạch này.
+spontaneous|tự phát, ngẫu hứng|The trip was spontaneous.|Chuyến đi hoàn toàn ngẫu hứng.
+redundant|dư thừa|This sentence is redundant.|Câu này dư thừa.
+tedious|tẻ nhạt|The work is slow and tedious.|Công việc chậm và tẻ nhạt.
+versatile|đa năng, linh hoạt|This is a versatile tool.|Đây là một công cụ đa năng.
+plausible|nghe có lý, đáng tin|Her story sounds plausible.|Câu chuyện của cô ấy nghe có lý.
+dilemma|tình thế tiến thoái lưỡng nan|I faced a real dilemma.|Tôi rơi vào tình thế tiến thoái lưỡng nan.
+catastrophe|thảm họa|The flood was a catastrophe.|Trận lụt là một thảm họa.
+discrepancy|sự chênh lệch, sai khác|There is a discrepancy between the two reports.|Có sự chênh lệch giữa hai báo cáo.
+milestone|cột mốc quan trọng|We reached an important milestone.|Chúng tôi đạt tới một cột mốc quan trọng.
+bottleneck|nút thắt, chỗ tắc nghẽn|The old bridge is a bottleneck.|Cây cầu cũ là một nút thắt.
+incentive|động lực, khoản khuyến khích|The bonus is an incentive to work harder.|Tiền thưởng là động lực để làm chăm hơn.
+scrutiny|sự soi xét kỹ|The deal is under scrutiny.|Thương vụ đang bị soi xét kỹ.
+aftermath|hậu quả (sau biến cố)|In the aftermath of the storm, many lost their homes.|Hậu quả sau bão là nhiều người mất nhà.
+ordeal|trải nghiệm khổ sở|The rescue ended their ordeal.|Cuộc giải cứu chấm dứt trải nghiệm khổ sở của họ.
+pinpoint|xác định chính xác|We can't pinpoint the cause.|Chúng tôi chưa xác định chính xác được nguyên nhân.
+undermine|làm suy yếu, phá ngầm|Lies undermine trust.|Lời nói dối làm suy yếu lòng tin.
+mitigate|giảm nhẹ|Trees help mitigate the heat.|Cây cối giúp giảm nhẹ cái nóng.
+fluctuate|dao động, lên xuống|Oil prices fluctuate every day.|Giá dầu dao động mỗi ngày.
+jeopardize|gây nguy hại cho|One mistake can jeopardize the project.|Một sai lầm có thể gây nguy hại cho dự án.
+exacerbate|làm trầm trọng thêm|The rain exacerbated the problem.|Cơn mưa làm vấn đề trầm trọng thêm.
+@t2 Thiên nhiên và khám phá
+beast|con thú, quái thú|A huge beast lives in that cave.|Một con thú khổng lồ sống trong hang đó.
+monster|quái vật|The boy thinks a monster is under his bed.|Cậu bé nghĩ có quái vật dưới gầm giường.
+oxygen|khí oxy|Fish need oxygen too.|Cá cũng cần khí oxy.
+pirate|cướp biển|The pirates hid their gold on the island.|Bọn cướp biển giấu vàng trên đảo.
+legend|truyền thuyết, huyền thoại|There is a legend about this lake.|Có một truyền thuyết về hồ này.
+arrow|mũi tên|Follow the arrow on the wall.|Đi theo mũi tên trên tường.
+flame|ngọn lửa nhỏ|The candle flame went out.|Ngọn lửa nến đã tắt.
+pearl|ngọc trai|She wore a pearl necklace.|Cô ấy đeo vòng cổ ngọc trai.
+bush|bụi cây|A rabbit hid behind the bush.|Con thỏ trốn sau bụi cây.
+creek|con lạch, suối nhỏ|The kids played in the creek.|Bọn trẻ chơi dưới con lạch.
+horn|sừng, còi xe|The goat has two long horns.|Con dê có hai cái sừng dài.
+straw|ống hút, rơm|I don't need a straw, thanks.|Tôi không cần ống hút, cảm ơn.
+bride|cô dâu|The bride wore white.|Cô dâu mặc đồ trắng.
+liar|kẻ nói dối|Don't call me a liar.|Đừng gọi tôi là kẻ nói dối.
+deaf|điếc|My grandfather is almost deaf.|Ông tôi gần như điếc.
+awake|tỉnh, còn thức|Are you still awake?|Bạn còn thức không?
+nonsense|chuyện vớ vẩn|That's nonsense!|Thật vớ vẩn!
+width|chiều rộng|Measure the width of the door.|Đo chiều rộng của cái cửa.
+@t3 Văn hóa và niềm tin
+destiny|số phận, định mệnh|He believes in destiny.|Anh ấy tin vào số phận.
+miracle|phép màu, điều kỳ diệu|It's a miracle that he is alive.|Anh ấy còn sống là một điều kỳ diệu.
+paradise|thiên đường|This beach is paradise.|Bãi biển này đúng là thiên đường.
+ritual|nghi lễ|Tea is a daily ritual for her.|Uống trà là nghi lễ hằng ngày của cô ấy.
+worship|thờ cúng|They worship their ancestors.|Họ thờ cúng tổ tiên.
+ancestor|tổ tiên|My ancestors were farmers.|Tổ tiên tôi là nông dân.
+fairy|nàng tiên|The fairy gave her three wishes.|Nàng tiên cho cô ấy ba điều ước.
+curse|lời nguyền, nguyền rủa|The curse was finally broken.|Lời nguyền cuối cùng được hóa giải.
+heritage|di sản|The old town is a world heritage site.|Khu phố cổ là di sản thế giới.
+medieval|thời trung cổ|We visited a medieval castle.|Chúng tôi thăm một lâu đài thời trung cổ.
+mansion|dinh thự|They live in a mansion on the hill.|Họ sống trong một dinh thự trên đồi.
+cathedral|nhà thờ lớn|The cathedral was built in 1880.|Nhà thờ lớn được xây năm 1880.
+marathon|cuộc chạy marathon|She trained a year for the marathon.|Cô ấy tập một năm cho cuộc chạy marathon.
+tattoo|hình xăm|He has a tattoo on his arm.|Anh ấy có hình xăm trên cánh tay.
+romance|chuyện tình lãng mạn|I like reading romance novels.|Tôi thích đọc tiểu thuyết lãng mạn.
+beloved|yêu dấu, được yêu mến|He lost his beloved dog.|Anh ấy mất chú chó yêu dấu.
+anonymous|ẩn danh|The gift came from an anonymous person.|Món quà đến từ một người ẩn danh.
+mysterious|bí ẩn|A mysterious light appeared in the sky.|Một ánh sáng bí ẩn xuất hiện trên trời.
+@t4 Cơ thể và cảm xúc
+tragedy|bi kịch|The accident was a tragedy for the village.|Vụ tai nạn là bi kịch của cả làng.
+grief|nỗi đau mất mát|She is still dealing with grief.|Cô ấy vẫn đang vượt qua nỗi đau mất mát.
+guilt|cảm giác tội lỗi|He felt guilt for forgetting her birthday.|Anh ấy thấy tội lỗi vì quên sinh nhật cô ấy.
+hatred|lòng căm thù|His words were full of hatred.|Lời nói của ông ta đầy lòng căm thù.
+dignity|phẩm giá|Everyone deserves dignity.|Ai cũng xứng đáng có phẩm giá.
+compassion|lòng trắc ẩn|The nurse showed great compassion.|Cô y tá thể hiện lòng trắc ẩn lớn.
+addiction|sự nghiện|Phone addiction is a real problem.|Nghiện điện thoại là vấn đề có thật.
+trauma|chấn thương tâm lý|The war left him with trauma.|Chiến tranh để lại cho ông chấn thương tâm lý.
+denial|sự phủ nhận|He is in denial about his illness.|Anh ấy cứ phủ nhận bệnh của mình.
+ignorance|sự thiếu hiểu biết|Fear often comes from ignorance.|Nỗi sợ thường đến từ sự thiếu hiểu biết.
+kidney|quả thận|He gave a kidney to his sister.|Anh ấy hiến một quả thận cho em gái.
+pulse|mạch đập|The doctor checked her pulse.|Bác sĩ bắt mạch cho cô ấy.
+diabetes|bệnh tiểu đường|Diabetes runs in my family.|Nhà tôi có người bị bệnh tiểu đường.
+sore|đau, nhức|I have a sore throat.|Tôi bị đau họng.
+acute|cấp tính, dữ dội|She felt an acute pain in her side.|Cô ấy thấy đau dữ dội ở bên sườn.
+passionate|đam mê, nồng nhiệt|He is passionate about cooking.|Anh ấy đam mê nấu ăn.
+incredible|khó tin, phi thường|The speed of the train is incredible.|Tốc độ con tàu thật khó tin.
+@t5 Thế giới và lịch sử
+civilization|nền văn minh|Ancient civilizations grew near rivers.|Các nền văn minh cổ phát triển gần sông.
+warfare|chiến tranh, chiến sự|Drones have changed modern warfare.|Máy bay không người lái làm thay đổi chiến tranh hiện đại.
+slavery|chế độ nô lệ|Slavery ended in the 19th century.|Chế độ nô lệ chấm dứt ở thế kỷ 19.
+propaganda|sự tuyên truyền|The film was used as propaganda.|Bộ phim bị dùng để tuyên truyền.
+peninsula|bán đảo|Korea is a peninsula.|Hàn Quốc nằm trên một bán đảo.
+metropolitan|thuộc đô thị lớn|She lives in a metropolitan area.|Cô ấy sống ở một vùng đô thị lớn.
+orbit|quỹ đạo|The satellite is in orbit.|Vệ tinh đang ở trên quỹ đạo.
+galaxy|dải ngân hà, thiên hà|Our galaxy has billions of stars.|Thiên hà của chúng ta có hàng tỷ ngôi sao.
+expedition|cuộc thám hiểm|They planned an expedition to the South Pole.|Họ lên kế hoạch thám hiểm Nam Cực.
+reign|triều đại, trị vì|The queen's reign lasted 60 years.|Triều đại của nữ hoàng kéo dài 60 năm.
+patrol|tuần tra|Police patrol the streets at night.|Cảnh sát tuần tra đường phố ban đêm.
+toxic|độc hại|The factory released toxic gas.|Nhà máy thải ra khí độc hại.
+@t6 Học thuật và kỹ thuật
+curriculum|chương trình giảng dạy|The school updated its curriculum.|Trường cập nhật chương trình giảng dạy.
+underlying|nằm sâu bên dưới, cơ bản|We need to find the underlying cause.|Ta cần tìm nguyên nhân sâu xa bên dưới.
+sophisticated|tinh vi, phức tạp|The system is highly sophisticated.|Hệ thống này rất tinh vi.
+infinite|vô hạn|The possibilities are infinite.|Khả năng là vô hạn.
+adaptation|sự thích nghi, bản chuyển thể|The film is an adaptation of a novel.|Bộ phim là bản chuyển thể từ tiểu thuyết.
+diameter|đường kính|The pipe has a diameter of ten centimeters.|Ống có đường kính mười xăng-ti-mét.
+voltage|điện áp|Check the voltage before you plug it in.|Kiểm tra điện áp trước khi cắm.
+cylinder|hình trụ, xi lanh|The gas is kept in a metal cylinder.|Khí được chứa trong một ống hình trụ kim loại.
+rotation|sự xoay vòng|We work in rotation.|Chúng tôi làm việc xoay vòng.
+viral|lan truyền mạnh (trên mạng)|The video went viral overnight.|Đoạn video lan truyền mạnh chỉ sau một đêm.

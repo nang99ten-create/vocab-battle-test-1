@@ -73,3 +73,6 @@ np: 被
 # Nói rõ ý mình
 tu: @Nói rõ ý mình @Mức độ và tần suất @*
 cau: *
+# (chia vào các bài có sẵn)
+moi: 1
+np: 刚才 ;; 一点儿也不 / 一点儿都不 ;; 好像 ;; 只要……都…… ;; 越 + động từ + 越 + tính từ ;; 害怕・担心 + mệnh đề ;; 像……一样 ;; 先……然后……最后……

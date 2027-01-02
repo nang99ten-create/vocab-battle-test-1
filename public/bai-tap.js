@@ -19,7 +19,7 @@ window.BaiTap = (function () {
     // 1. hoàn thành câu: chỉ câu mà mọi từ đều đã học
     for (const m of W) { const w = H.W.get(m); if (Q.length < 6 && TH.khuyet(w) && du(w.vd.f)) { daF.add(w.vd.f); Q.push({ m, k: 'h' }); } }
     // 2. nối từ, rồi mỗi từ của bài được hỏi thêm một kiểu khác: nghe, gõ cách đọc hoặc gõ từ, chọn từ, chọn nghĩa
-    const en = L() === 'en', nt = W.filter((m, j) => !W.slice(0, j).some(x => V().cungY(H.W.get(x).n, H.W.get(m).n))).slice(0, 5), le = []; if (nt.length > 3) le.push({ m: nt[0], ms: nt, k: 'noi' });
+    const en = L() === 'en', nt = W.filter((m, j) => !W.slice(0, j).some(x => H.W.get(x).w === H.W.get(m).w || V().cungY(H.W.get(x).n, H.W.get(m).n))).slice(0, 5), le = []; if (nt.length > 3) le.push({ m: nt[0], ms: nt, k: 'noi' });
     xao(W).slice(0, 9).forEach((m, j) => { const w = H.W.get(m), k = en ? ['l', 'g', 'c'][j % 3] : ['l', 'd', 'c', 'n'][j % 4]; le.push({ m, k: k === 'd' && !(w.r && w.r !== w.w) ? 'c' : k }); }); Q.unshift(...le);
     // 3. dịch câu: mẫu ngữ pháp, câu giao tiếp của bài, rồi câu của các bài trước, câu nào cũng chỉ có từ đã học
     let y = 0; for (const m of b.g) for (const q of nguPhap(m).filter(q => du(q.f)).slice(0, 2)) y += them(q); for (const m of b.s.slice(0, 2)) { const c = cauMau(m); if (c && s.m[m] && du(c.f)) y += them(c); }

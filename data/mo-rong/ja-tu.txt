@@ -1,0 +1,202 @@
+@n5 Đồ ăn và con vật
+トマト||cà chua|トマトは赤いです。|Cà chua màu đỏ.
+レモン||quả chanh vàng|レモンはすっぱいです。|Chanh thì chua.
+いちご||dâu tây|いちごが好きです。|Tôi thích dâu tây.
+バナナ||quả chuối|バナナを食べます。|Tôi ăn chuối.
+ケーキ||bánh kem|ケーキを作りました。|Tôi đã làm bánh kem.
+アイス||kem|アイスを食べたいです。|Tôi muốn ăn kem.
+チョコ||sô cô la|チョコはおいしいです。|Sô cô la ngon.
+クッキー||bánh quy|母がクッキーをくれました。|Mẹ cho tôi bánh quy.
+ラーメン||mì ramen|ラーメンを食べましょう。|Ăn mì ramen đi.
+寿司|すし|sushi|寿司を食べたことがありますか。|Bạn từng ăn sushi chưa?
+カレー||cà ri|今晩はカレーです。|Tối nay ăn cà ri.
+チキン||thịt gà (món)|チキンを二つください。|Cho tôi hai phần gà.
+ライオン||sư tử|ライオンは大きいです。|Sư tử to lớn.
+パンダ||gấu trúc|パンダはかわいいです。|Gấu trúc đáng yêu.
+うさぎ||con thỏ|うさぎは白いです。|Con thỏ màu trắng.
+赤ちゃん|あかちゃん|em bé|赤ちゃんが寝ています。|Em bé đang ngủ.
+ホームページ||trang web|学校のホームページを見ます。|Tôi xem trang web của trường.
+ゴルフ||đánh gôn|父はゴルフをします。|Bố tôi chơi gôn.
+キッチン||nhà bếp|キッチンで料理をします。|Tôi nấu ăn trong bếp.
+メガネ||kính mắt|メガネはどこですか。|Kính mắt đâu rồi?
+マンガ||truyện tranh|マンガを読みます。|Tôi đọc truyện tranh.
+ロボット||người máy, rô bốt|ロボットが歩いています。|Rô bốt đang đi.
+@n4 Đời sống hiện đại
+アプリ||ứng dụng điện thoại|このアプリは便利です。|Ứng dụng này tiện lợi.
+サイト||trang web|このサイトで本を買います。|Tôi mua sách trên trang web này.
+ブログ||blog|毎日ブログを書きます。|Ngày nào tôi cũng viết blog.
+ネット||mạng internet|ネットで調べました。|Tôi đã tra trên mạng.
+アルバイト||việc làm thêm|週末はアルバイトをします。|Cuối tuần tôi đi làm thêm.
+バイト||làm thêm (nói tắt)|バイトに行きます。|Tôi đi làm thêm.
+バイク||xe máy|バイクで学校に行きます。|Tôi đi xe máy đến trường.
+チケット||vé|コンサートのチケットを買いました。|Tôi đã mua vé hòa nhạc.
+カフェ||quán cà phê|駅前のカフェで会いましょう。|Gặp nhau ở quán cà phê trước ga nhé.
+イベント||sự kiện|来週イベントがあります。|Tuần sau có sự kiện.
+ライブ||buổi diễn trực tiếp|昨日ライブに行きました。|Hôm qua tôi đi xem diễn trực tiếp.
+ストーリー||cốt truyện|この映画はストーリーがいいです。|Bộ phim này cốt truyện hay.
+イケメン||anh đẹp trai|彼はイケメンですね。|Anh ấy đẹp trai nhỉ.
+カップル||cặp đôi|公園にカップルがいます。|Trong công viên có một cặp đôi.
+カッコいい||ngầu, bảnh|その車はカッコいいです。|Chiếc xe đó ngầu quá.
+彼氏|かれし|bạn trai|姉の彼氏は医者です。|Bạn trai của chị tôi là bác sĩ.
+値段|ねだん|giá tiền|値段を見てください。|Hãy xem giá tiền.
+椅子|いす|cái ghế|椅子に座ってください。|Mời ngồi ghế.
+風呂|ふろ|bồn tắm, việc tắm|風呂に入ります。|Tôi đi tắm bồn.
+結婚式|けっこんしき|đám cưới|友達の結婚式に行きます。|Tôi đi đám cưới bạn.
+中学生|ちゅうがくせい|học sinh cấp hai|弟は中学生です。|Em trai tôi là học sinh cấp hai.
+可愛い|かわいい|đáng yêu|この犬は可愛いです。|Con chó này đáng yêu.
+嬉しい|うれしい|vui mừng|会えて嬉しいです。|Gặp được bạn tôi rất vui.
+美味しい|おいしい|ngon|このパンは美味しいです。|Bánh mì này ngon.
+面白い|おもしろい|thú vị, hay|この本は面白いです。|Cuốn sách này thú vị.
+カナダ||Canada|兄はカナダに住んでいます。|Anh trai tôi sống ở Canada.
+フランス||nước Pháp|フランスへ行きたいです。|Tôi muốn đi Pháp.
+ドイツ||nước Đức|ドイツの車は有名です。|Xe ô tô Đức nổi tiếng.
+@n3 Từ mượn thông dụng
+スタッフ||nhân viên|スタッフに聞いてください。|Hãy hỏi nhân viên.
+オリジナル||nguyên bản, độc đáo|これは店のオリジナル商品です。|Đây là sản phẩm độc đáo của tiệm.
+ランキング||bảng xếp hạng|人気ランキングを見た。|Tôi đã xem bảng xếp hạng yêu thích.
+ユーザー||người dùng|ユーザーの意見を聞く。|Lắng nghe ý kiến người dùng.
+アカウント||tài khoản (mạng)|新しいアカウントを作る。|Tạo tài khoản mới.
+パスワード||mật khẩu|パスワードを忘れた。|Tôi quên mật khẩu.
+ダウンロード||tải xuống|写真をダウンロードする。|Tải ảnh xuống.
+ログイン||đăng nhập|サイトにログインする。|Đăng nhập vào trang web.
+キャラクター||nhân vật|好きなキャラクターは誰？|Nhân vật bạn thích là ai?
+イラスト||hình minh họa|彼女はイラストが上手だ。|Cô ấy vẽ minh họa giỏi.
+アイテム||vật phẩm|ゲームで新しいアイテムを買った。|Tôi mua vật phẩm mới trong game.
+モンスター||quái vật|モンスターを倒した。|Tôi đã hạ con quái vật.
+ゾンビ||thây ma, zombie|ゾンビの映画は怖い。|Phim zombie đáng sợ.
+ヒーロー||anh hùng|彼は町のヒーローだ。|Anh ấy là anh hùng của thị trấn.
+ライバル||đối thủ|二人はライバルだ。|Hai người là đối thủ của nhau.
+コスト||chi phí|コストを下げる。|Giảm chi phí.
+リスク||rủi ro|この計画はリスクが高い。|Kế hoạch này rủi ro cao.
+スキル||kỹ năng|新しいスキルを学ぶ。|Học kỹ năng mới.
+サポート||hỗ trợ|友達がサポートしてくれた。|Bạn bè đã hỗ trợ tôi.
+プロジェクト||dự án|新しいプロジェクトが始まる。|Dự án mới bắt đầu.
+ストレス||căng thẳng|仕事のストレスが多い。|Công việc nhiều căng thẳng.
+レシピ||công thức nấu ăn|ネットでレシピを探す。|Tìm công thức nấu ăn trên mạng.
+ソース||nước sốt|肉にソースをかける。|Rưới nước sốt lên thịt.
+クーポン||phiếu giảm giá|クーポンを使うと安くなる。|Dùng phiếu giảm giá thì rẻ hơn.
+レンタル||cho thuê, thuê|自転車をレンタルする。|Thuê xe đạp.
+メリット||ưu điểm|この方法にはメリットが多い。|Cách này có nhiều ưu điểm.
+イライラ||bực bội|待たされてイライラした。|Phải đợi lâu nên tôi bực bội.
+ワクワク||háo hức|旅行の前はワクワクする。|Trước chuyến đi tôi thấy háo hức.
+ドキドキ||hồi hộp, tim đập thình thịch|初めての発表でドキドキした。|Lần đầu thuyết trình nên tim đập thình thịch.
+スッキリ||sảng khoái, nhẹ nhõm|シャワーを浴びてスッキリした。|Tắm xong thấy sảng khoái.
+ギリギリ||sát nút, vừa kịp|ギリギリ電車に間に合った。|Tôi kịp tàu sát nút.
+@n3 Con người và cảm xúc
+奇跡|きせき|phép màu, kỳ tích|彼が助かったのは奇跡だ。|Việc anh ấy sống sót là một phép màu.
+魔法|まほう|phép thuật|魔法が使えたらいいな。|Giá mà dùng được phép thuật.
+天使|てんし|thiên thần|赤ちゃんは天使のようだ。|Em bé như thiên thần.
+妖怪|ようかい|yêu quái|この山には妖怪がいるという。|Nghe nói núi này có yêu quái.
+海賊|かいぞく|cướp biển|海賊が宝を探す。|Cướp biển đi tìm kho báu.
+勇者|ゆうしゃ|dũng sĩ|勇者が国を救った。|Dũng sĩ đã cứu đất nước.
+王国|おうこく|vương quốc|小さな王国の話だ。|Đó là chuyện về một vương quốc nhỏ.
+女神|めがみ|nữ thần|女神の像を見た。|Tôi đã xem tượng nữ thần.
+同級生|どうきゅうせい|bạn cùng khóa|同級生に駅で会った。|Tôi gặp bạn cùng khóa ở ga.
+若者|わかもの|người trẻ|この町は若者が少ない。|Thị trấn này ít người trẻ.
+髪型|かみがた|kiểu tóc|髪型を変えた。|Tôi đã đổi kiểu tóc.
+最悪|さいあく|tệ nhất|今日は最悪の日だ。|Hôm nay là ngày tệ nhất.
+最強|さいきょう|mạnh nhất|彼らは最強のチームだ。|Họ là đội mạnh nhất.
+素敵|すてき|tuyệt đẹp, đáng mến|素敵なドレスですね。|Chiếc váy tuyệt đẹp nhỉ.
+面倒くさい|めんどうくさい|phiền phức, ngại làm|掃除は面倒くさい。|Dọn dẹp thật phiền phức.
+沢山|たくさん|nhiều|人が沢山いる。|Có nhiều người.
+色々|いろいろ|nhiều thứ, đủ loại|色々な国へ行きたい。|Tôi muốn đi nhiều nước.
+違和感|いわかん|cảm giác không ổn|足に違和感がある。|Chân tôi có cảm giác không ổn.
+居酒屋|いざかや|quán nhậu|居酒屋で飲んだ。|Tôi uống ở quán nhậu.
+保育園|ほいくえん|nhà trẻ|子供を保育園に預ける。|Gửi con ở nhà trẻ.
+駅前|えきまえ|trước nhà ga|駅前に銀行がある。|Trước nhà ga có ngân hàng.
+世界中|せかいじゅう|khắp thế giới|世界中を旅したい。|Tôi muốn du lịch khắp thế giới.
+朝食|ちょうしょく|bữa sáng|ホテルで朝食を食べた。|Tôi ăn bữa sáng ở khách sạn.
+休日|きゅうじつ|ngày nghỉ|休日は家にいる。|Ngày nghỉ tôi ở nhà.
+前日|ぜんじつ|hôm trước|試験の前日は早く寝た。|Hôm trước ngày thi tôi ngủ sớm.
+翌日|よくじつ|ngày hôm sau|翌日、雨が降った。|Ngày hôm sau trời mưa.
+@n2 Công việc và xã hội
+転職|てんしょく|đổi việc|来年、転職するつもりだ。|Năm sau tôi định đổi việc.
+残業代|ざんぎょうだい|tiền làm thêm giờ|残業代が出ない。|Không có tiền làm thêm giờ.
+年収|ねんしゅう|thu nhập hằng năm|年収が上がった。|Thu nhập hằng năm đã tăng.
+時給|じきゅう|lương theo giờ|時給は千円だ。|Lương theo giờ là một nghìn yên.
+店舗|てんぽ|cửa tiệm|全国に五十の店舗がある。|Có năm mươi cửa tiệm trên cả nước.
+顧客|こきゃく|khách hàng|顧客の声を大切にする。|Trân trọng tiếng nói của khách hàng.
+手数料|てすうりょう|phí dịch vụ|手数料は無料です。|Phí dịch vụ được miễn.
+支払い|しはらい|sự thanh toán|支払いは現金のみです。|Chỉ thanh toán bằng tiền mặt.
+口座|こうざ|tài khoản ngân hàng|銀行で口座を開いた。|Tôi mở tài khoản ở ngân hàng.
+年金|ねんきん|lương hưu|祖父は年金で暮らしている。|Ông tôi sống bằng lương hưu.
+無料|むりょう|miễn phí|子供は入場無料です。|Trẻ em vào cửa miễn phí.
+限定|げんてい|giới hạn, có hạn|この商品は夏限定だ。|Món hàng này chỉ có giới hạn mùa hè.
+掲示板|けいじばん|bảng thông báo|掲示板に名前がある。|Trên bảng thông báo có tên.
+選択肢|せんたくし|phương án lựa chọn|選択肢は三つある。|Có ba phương án lựa chọn.
+詐欺|さぎ|lừa đảo|電話の詐欺に注意する。|Cẩn thận lừa đảo qua điện thoại.
+違法|いほう|trái pháp luật|ここに止めるのは違法だ。|Đỗ xe ở đây là trái pháp luật.
+容疑者|ようぎしゃ|nghi phạm|容疑者が捕まった。|Nghi phạm đã bị bắt.
+刑務所|けいむしょ|nhà tù|彼は刑務所に入った。|Hắn vào nhà tù.
+薬物|やくぶつ|ma túy, chất gây nghiện|薬物は法律で禁止されている。|Ma túy bị pháp luật cấm.
+自衛隊|じえいたい|Lực lượng Phòng vệ Nhật|自衛隊が村を助けた。|Lực lượng Phòng vệ đã giúp ngôi làng.
+消防|しょうぼう|phòng cháy chữa cháy|消防の車が来た。|Xe phòng cháy chữa cháy đã đến.
+募集|ぼしゅう|tuyển, chiêu mộ|店員を募集している。|Đang tuyển nhân viên cửa hàng.
+@n2 Khoa học và sức khỏe
+免疫|めんえき|miễn dịch|睡眠は免疫を高める。|Giấc ngủ tăng cường miễn dịch.
+遺伝子|いでんし|gen di truyền|遺伝子の研究をしている。|Tôi đang nghiên cứu gen di truyền.
+宇宙人|うちゅうじん|người ngoài hành tinh|宇宙人はいると思う？|Bạn nghĩ có người ngoài hành tinh không?
+放射線|ほうしゃせん|tia phóng xạ|放射線は体に悪い。|Tia phóng xạ có hại cho cơ thể.
+原子力|げんしりょく|năng lượng nguyên tử|原子力で電気を作る。|Làm ra điện bằng năng lượng nguyên tử.
+車両|しゃりょう|toa xe, xe cộ|前の車両は空いている。|Toa xe phía trước còn trống.
+端末|たんまつ|thiết bị đầu cuối|この端末は画面が大きい。|Thiết bị này màn hình to.
+起動|きどう|khởi động (máy)|パソコンが起動しない。|Máy tính không khởi động.
+更新|こうしん|cập nhật, gia hạn|ビザを更新した。|Tôi đã gia hạn visa.
+検索|けんさく|tìm kiếm (trên mạng)|言葉を検索する。|Tìm kiếm từ trên mạng.
+画像|がぞう|hình ảnh|画像を保存する。|Lưu hình ảnh.
+動画|どうが|video|動画を見て勉強する。|Xem video để học.
+投稿|とうこう|đăng bài|写真を投稿した。|Tôi đã đăng ảnh.
+視聴|しちょう|xem, nghe (chương trình)|無料で視聴できる。|Có thể xem miễn phí.
+録画|ろくが|ghi hình|番組を録画した。|Tôi đã ghi hình chương trình.
+機種|きしゅ|đời máy, mẫu máy|新しい機種に変えた。|Tôi đổi sang đời máy mới.
+充電|じゅうでん|sạc điện|スマホを充電する。|Sạc điện thoại.
+食欲|しょくよく|sự thèm ăn|暑くて食欲がない。|Nóng quá không thèm ăn.
+便秘|べんぴ|táo bón|便秘で困っている。|Tôi khổ sở vì táo bón.
+体型|たいけい|vóc dáng|運動で体型が変わった。|Vóc dáng thay đổi nhờ vận động.
+@n1 Tin tức và chính trị
+民主党|みんしゅとう|đảng Dân chủ|民主党が選挙に勝った。|Đảng Dân chủ thắng cử.
+政権交代|せいけんこうたい|thay đổi chính quyền|国民は政権交代を望んだ。|Người dân mong muốn thay đổi chính quyền.
+取締役|とりしまりやく|ủy viên hội đồng quản trị|彼は会社の取締役だ。|Ông ấy là ủy viên hội đồng quản trị của công ty.
+株主|かぶぬし|cổ đông|株主が集まった。|Các cổ đông đã họp mặt.
+買収|ばいしゅう|mua lại (công ty), mua chuộc|大手が小さな会社を買収した。|Hãng lớn đã mua lại công ty nhỏ.
+戦略|せんりゃく|chiến lược|新しい戦略を立てる。|Lập chiến lược mới.
+脅威|きょうい|mối đe dọa|台風は町の脅威だ。|Bão là mối đe dọa của thị trấn.
+懸念|けねん|lo ngại|経済への影響が懸念される。|Người ta lo ngại ảnh hưởng tới kinh tế.
+虐待|ぎゃくたい|ngược đãi|動物の虐待は許せない。|Không thể tha thứ việc ngược đãi động vật.
+陰謀|いんぼう|âm mưu|彼らの陰謀がばれた。|Âm mưu của họ bị lộ.
+撤退|てったい|rút lui|軍は町から撤退した。|Quân đội rút lui khỏi thành phố.
+突入|とつにゅう|xông vào, bước vào|警察が建物に突入した。|Cảnh sát xông vào tòa nhà.
+告発|こくはつ|tố cáo|社員が会社を告発した。|Nhân viên đã tố cáo công ty.
+解雇|かいこ|sa thải|十人が解雇された。|Mười người bị sa thải.
+倫理|りんり|luân lý, đạo đức|医者には高い倫理が必要だ。|Bác sĩ cần đạo đức cao.
+曖昧|あいまい|mơ hồ|彼の返事は曖昧だった。|Câu trả lời của anh ấy mơ hồ.
+圧倒的|あっとうてき|áp đảo|圧倒的な力で勝った。|Thắng bằng sức mạnh áp đảo.
+仮想|かそう|ảo, giả tưởng|仮想の世界で遊ぶ。|Chơi trong thế giới ảo.
+覚醒|かくせい|thức tỉnh|彼の才能が覚醒した。|Tài năng của anh ấy đã thức tỉnh.
+妄想|もうそう|hoang tưởng|それはただの妄想だ。|Đó chỉ là hoang tưởng.
+幻想|げんそう|ảo tưởng, huyền ảo|幻想を捨てて現実を見る。|Bỏ ảo tưởng và nhìn vào hiện thực.
+復讐|ふくしゅう|trả thù|彼は復讐を誓った。|Anh ta thề trả thù.
+呪い|のろい|lời nguyền|呪いが解けた。|Lời nguyền đã được hóa giải.
+封印|ふういん|phong ấn, niêm phong|古い箱が封印されている。|Chiếc hộp cũ bị phong ấn.
+融合|ゆうごう|dung hợp, hòa trộn|東と西の文化が融合した。|Văn hóa đông và tây đã hòa trộn.
+@n1 Từ nâng cao
+駆逐|くちく|đánh đuổi, tiêu diệt|敵を駆逐する。|Đánh đuổi kẻ địch.
+殺害|さつがい|sát hại|男性が殺害された。|Một người đàn ông bị sát hại.
+遭遇|そうぐう|chạm trán, gặp phải|山で熊に遭遇した。|Tôi chạm trán gấu trên núi.
+消滅|しょうめつ|tiêu biến|古い習慣が消滅した。|Phong tục cũ đã tiêu biến.
+暴走|ぼうそう|chạy mất kiểm soát|車が暴走した。|Chiếc xe chạy mất kiểm soát.
+容赦|ようしゃ|khoan dung, nương tay|敵に容赦はしない。|Không nương tay với kẻ địch.
+披露|ひろう|trình diễn, ra mắt|新しい歌を披露した。|Đã trình diễn bài hát mới.
+由来|ゆらい|nguồn gốc|この名前の由来は何ですか。|Nguồn gốc của cái tên này là gì?
+相性|あいしょう|sự hợp nhau|二人は相性がいい。|Hai người rất hợp nhau.
+過激|かげき|quá khích|彼の意見は過激だ。|Ý kiến của anh ta quá khích.
+斬新|ざんしん|mới mẻ, táo bạo|斬新なデザインだ。|Một thiết kế mới mẻ, táo bạo.
+定番|ていばん|món quen thuộc, kinh điển|カレーは学食の定番だ。|Cà ri là món kinh điển của căng tin.
+炎上|えんじょう|bốc cháy, bị ném đá trên mạng|彼の発言が炎上した。|Phát ngôn của anh ta bị ném đá trên mạng.
+可哀想|かわいそう|tội nghiệp|捨てられた犬が可哀想だ。|Con chó bị bỏ rơi thật tội nghiệp.
+騙す|だます|lừa|人を騙すな。|Đừng lừa người khác.
+溢れる|あふれる|tràn ngập|涙が溢れる。|Nước mắt tràn ra.
+潰す|つぶす|nghiền, làm bẹp|じゃがいもを潰す。|Nghiền khoai tây.
+癒す|いやす|chữa lành, xoa dịu|音楽が心を癒す。|Âm nhạc xoa dịu tâm hồn.
+煽る|あおる|kích động, thổi bùng|不安を煽る記事だ。|Một bài báo kích động nỗi lo.
+稼ぐ|かせぐ|kiếm tiền|一人で家族の生活費を稼ぐ。|Một mình kiếm tiền sinh hoạt cho gia đình.

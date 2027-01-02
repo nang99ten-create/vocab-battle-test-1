@@ -70,3 +70,6 @@ np: Cụm phân từ đầu câu (V-ing ...) ;; Having + V3
 chude: *
 cau: ~
 np: to have + V3 ;; Sự hòa hợp chủ ngữ và động từ
+# (chia vào các bài có sẵn)
+moi: 1
+np: due to the fact that ;; so as to / so as not to ;; no longer / not ... anymore ;; as if / as though ;; apart from / except for ;; cause / enable / encourage + O + to V ;; have difficulty / trouble + V-ing ;; by the time ;; It turns out that ;; the same ... as / different from ;; not necessarily

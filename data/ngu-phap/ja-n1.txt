@@ -6,6 +6,8 @@ Nhân dịp để thay đổi|結婚[けっこん] を 機[き] に 、 仕事[�
 Mở đầu cho chuỗi sự kiện|東京[とうきょう] を 皮切り[かわきり] に 、 全国[ぜんこく] で 公演[こうえん] する 。|Bắt đầu từ Tokyo, họ sẽ diễn khắp cả nước.|Họ kết thúc chuyến diễn ở Tokyo.|Họ chỉ diễn ở Tokyo.|Họ diễn khắp nơi trừ Tokyo.
 # 〜を限りに
 Kể từ mốc đó là chấm dứt|今日[きょう] を 限り[かぎり] に たばこ を やめる 。|Từ hôm nay tôi bỏ hẳn thuốc lá.|Hôm nay tôi hút hạn chế.|Chỉ hôm nay tôi không hút thuốc.|Tôi bỏ thuốc đến hôm nay thôi.
+# 〜とはいうものの
+Tuy nói là vậy nhưng|春[はる] と は いう ものの 、 まだ 寒い[さむい] 。|Nói là mùa xuân nhưng vẫn còn lạnh.|Mùa xuân nên ấm lên rồi.|Lạnh vì chưa đến mùa xuân.|Mùa xuân năm nay lạnh nhất.
 # 〜ゆえに
 Vì lý do (trang trọng)|貧し[まずし] さ ゆえ に 、 学校[がっこう] に 行けなかった[いけなかった] 。|Vì nghèo nên không được đi học.|Dù nghèo vẫn được đi học.|Không đi học nên bị nghèo.|Đi học để thoát nghèo.
 # 〜とはいえ
@@ -32,6 +34,8 @@ Chỉ riêng nơi đó, người đó mới có|これ は 京都なら[きょ�
 Vì là dịp đặc biệt nên|連休[れんきゅう] と あっ て 、 どこ も 込ん[こん] で いる 。|Vì là kỳ nghỉ dài nên đâu cũng đông.|Kỳ nghỉ dài mà đâu cũng vắng.|Gặp nhau vào kỳ nghỉ thì đông vui.|Đông quá nên tôi xin nghỉ.
 # 〜とあれば
 Nếu là vì điều đó thì sẵn lòng|子供[こども] の ため と あれ ば 、 何[なに] で も する 。|Nếu là vì con thì tôi làm mọi thứ.|Tôi làm mọi thứ vì không có con.|Con tôi làm gì cũng được.|Có con thì không làm được gì.
+# 〜を経て
+Trải qua, sau khi qua|長い[ながい] 話し合い[はなしあい] を 経て[へて] 、 契約[けいやく] が 結ばれた[むすばれた] 。|Sau khi trải qua bàn bạc lâu dài, hợp đồng đã được ký.|Hợp đồng được ký mà không bàn bạc.|Bàn bạc mãi mà không ký được.|Ký hợp đồng rồi mới bàn bạc.
 # 〜ときたら
 Cứ nói đến là bực (chê)|うち の 息子[むすこ] と きたら 、 勉強[べんきょう] も しない 。|Cái thằng con nhà tôi ấy, học hành chẳng chịu.|Con trai tôi về là học ngay.|Khi con đến tôi không học được.|Con trai tôi học rất chăm.
 # 〜とは
@@ -70,6 +74,8 @@ Ngay sau khi làm thì làm việc bất ngờ|彼[かれ] は 電話[でんわ]
 Kết hợp với nhau làm tăng hiệu quả|努力[どりょく] が 才能[さいのう] と 相[あい] まっ て 、 成功[せいこう] した 。|Nỗ lực kết hợp với tài năng đã tạo nên thành công.|Có tài năng nên không cần nỗ lực.|Nỗ lực và tài năng trái ngược nhau.|Thành công làm mất đi tài năng.
 # 〜てからというもの
 Kể từ khi có thay đổi lớn đó|子供[こども] が 生まれ[うまれ] て から と いう もの 、 毎日[まいにち] が 忙しい[いそがしい] 。|Kể từ khi có con, ngày nào cũng bận.|Từ khi bận tôi không muốn có con.|Có con rồi mà tôi vẫn rảnh.|Trước khi có con tôi rất bận.
+# 〜ずとも
+Dù không… cũng|言わず[いわず] と も 分かる[わかる] 。|Không nói cũng hiểu.|Không nói thì không hiểu.|Nói rồi mà vẫn không hiểu.|Hiểu nhưng không nói.
 # 〜たら最後・〜が最後
 Một khi đã thì không thể cứu vãn|彼[かれ] に 貸したら[かしたら] 最後[さいご] 、 返っ[かえっ] て こない 。|Một khi cho anh ta mượn là không bao giờ trả lại.|Anh ta là người cuối cùng trả lại.|Cho anh ta mượn lần cuối thì được.|Anh ta mượn xong trả ngay.
 # 〜に即して
@@ -88,6 +94,8 @@ Rốt cuộc không làm được|結局[けっきょく] 、 彼[かれ] に �
 Toàn là, từ đầu đến cuối|今年[ことし] は いい こと ずくめだった 。|Năm nay toàn chuyện tốt.|Năm nay ít chuyện tốt.|Năm nay chẳng có chuyện gì.|Năm nay chuyện tốt vừa hết.
 # 〜まみれ
 Phủ đầy, dính đầy (thứ bẩn)|彼[かれ] は 泥まみれ[どろまみれ] に なっ て 働いた[はたらいた] 。|Anh ấy làm việc đến lấm lem bùn đất.|Anh ấy làm việc rất sạch sẽ.|Anh ấy rửa sạch bùn đất.|Anh ấy bán đất.
+# 〜に限ったことではない
+Không phải chỉ riêng|これ は 日本[にほん] に 限った[かぎった] こと で は ない 。|Chuyện này không phải chỉ riêng ở Nhật mới có.|Chuyện này chỉ có ở Nhật.|Chuyện này không có ở Nhật.|Nhật có giới hạn về chuyện này.
 # 〜手前
 Vì giữ thể diện trước ai|約束[やくそく] した 手前[てまえ] 、 行かない[いかない] わけ に は いかない 。|Vì trót hứa rồi nên không thể không đi.|Trước khi hứa tôi đã đi.|Tôi hứa nhưng không đi.|Không hứa nên không phải đi.
 # 〜あっての
@@ -122,6 +130,8 @@ Không làm thì không xong, buộc phải làm|迷惑[めいわく] を かけ
 Nhất định gây ra, nhất định sẽ làm|この 映画[えいが] は 見る[みる] 人[ひと] を 感動[かんどう] させず に は おかない 。|Phim này nhất định làm người xem xúc động.|Phim này không làm ai xúc động.|Người xúc động không xem phim này.|Phim này không cần làm ai xúc động.
 # 〜たりとも
 Dù chỉ một cũng không|一[いち] 日[にち] たり と も 練習[れんしゅう] を 休んだ[やすんだ] こと は ない 。|Tôi chưa nghỉ tập dù chỉ một ngày.|Tôi chỉ tập được một ngày.|Tôi nghỉ tập một ngày.|Mỗi ngày tôi nghỉ tập một lần.
+# 〜も同然だ
+Chẳng khác gì, coi như là|この 車[くるま] は 新品[しんぴん] も 同然[どうぜん] だ 。|Chiếc xe này chẳng khác gì xe mới.|Chiếc xe này không mới.|Chiếc xe này khác xe mới.|Tôi sẽ mua một chiếc xe mới.
 # 〜だに
 Chỉ cần, ngay cả (văn cổ)|そんな こと は 想像[そうぞう] だに しなかった 。|Chuyện đó tôi còn chưa từng tưởng tượng tới.|Tôi đã tưởng tượng ra chuyện đó.|Chuyện đó chỉ là tưởng tượng.|Tôi thích tưởng tượng chuyện đó.
 # 〜たる
@@ -156,6 +166,8 @@ Không đáng để|そんな こと で 驚く[おどろく] に は 当たら�
 Dễ dàng hình dung ra|彼[かれ] の 苦労[くろう] は 想像[そうぞう] に 難く[かたく] ない 。|Không khó để hình dung nỗi vất vả của anh ấy.|Nỗi vất vả của anh ấy khó hình dung.|Anh ấy không vất vả.|Anh ấy hình dung ra nỗi vất vả của tôi.
 # 〜にして
 Chỉ ở mức đó mới; ngay cả|この 年[とし] に し て 初めて[はじめて] 海外[かいがい] に 行った[いった] 。|Đến tuổi này tôi mới lần đầu ra nước ngoài.|Năm nay tôi lại ra nước ngoài.|Tuổi này không nên ra nước ngoài.|Hồi trẻ tôi hay ra nước ngoài.
+# 〜いざとなると
+Đến lúc đó thật, vào lúc quyết định|いざ と なる と 、 言葉[ことば] が 出なかった[でなかった] 。|Đến lúc quyết định thì không nói nên lời.|Lúc nào cũng nói nhiều.|Nói xong mới quyết định.|Không cần nói khi quyết định.
 # 〜に堪える・〜に堪えない
 Đáng để, hoặc không thể chịu nổi khi|その 話[はなし] は 聞く[きく] に 堪えない[たえない] 。|Chuyện đó nghe không chịu nổi.|Chuyện đó rất đáng nghe.|Tôi không nghe thấy chuyện đó.|Chuyện đó nghe mãi không hết.
 # 〜に足る
@@ -176,6 +188,8 @@ Không thể chấp nhận ở địa vị đó|それ は 教師[きょうし] 
 Mang vẻ, có dáng dấp của|日[ひ] ごと に 春[はる] めい て きた 。|Mỗi ngày trời càng có vẻ xuân hơn.|Mùa xuân qua mất rồi.|Ngày nào cũng là mùa xuân.|Xuân năm nay đến muộn.
 # 〜もさることながら
 Đã đành, nhưng hơn nữa còn|味[あじ] も さる こと ながら 、 見た[みた] 目[め] も 美しい[うつくしい] 。|Vị ngon đã đành, trông cũng đẹp nữa.|Vị ngon nhưng trông xấu.|Vị dở mà trông đẹp.|Vị và hình thức đều tệ.
+# 〜を前提に
+Lấy điều gì làm tiền đề|結婚[けっこん] を 前提[ぜんてい] に 付き合っている[つきあっている] 。|Chúng tôi hẹn hò với mục đích tiến tới hôn nhân.|Chúng tôi hẹn hò sau khi kết hôn.|Chúng tôi kết hôn nên thôi hẹn hò.|Chúng tôi không định kết hôn.
 # 〜ものを
 Giá mà thì đã (trách móc, tiếc nuối)|早く[はやく] 言え[いえ] ば 助け[たすけ] て あげた もの を 。|Nói sớm thì tôi đã giúp rồi, sao không nói.|Nói sớm nên tôi đã giúp bạn.|Tôi giúp nên bạn nói sớm.|Hãy đưa đồ cho tôi sớm.
 # 〜をおいて
@@ -198,6 +212,8 @@ Lấy cớ để làm việc khác|出張[しゅっちょう] に かこつけ �
 Theo ý kiến của ai|彼[かれ] に 言わせれ[いわせれ] ば 、 それ は 間違いだ[まちがいだ] 。|Theo ý anh ấy thì điều đó là sai.|Tôi bắt anh ấy nói điều đó là sai.|Anh ấy nói sai điều đó.|Nói với anh ấy là sai lầm.
 # 〜かいもなく
 Dù đã cố gắng nhưng vô ích|努力[どりょく] の かい も なく 、 負け[まけ] て しまった 。|Nỗ lực uổng công, rốt cuộc đã thua.|Nhờ nỗ lực mà đã thắng.|Không nỗ lực nên thua.|Thua nên không nỗ lực nữa.
+# 〜といわんばかりに
+Cứ như muốn nói là|帰れ[かえれ] と いわん ばかり に ドア を 開けた[あけた] 。|Anh ta mở cửa cứ như muốn bảo "về đi".|Anh ta nói "về đi" rồi mở cửa.|Anh ta mở cửa mời vào.|Anh ta bảo mở cửa để về.
 # 〜べくして
 Tất yếu phải xảy ra|事故[じこ] は 起こるべく[おこるべく] し て 起こった[おこった] 。|Tai nạn xảy ra là điều tất yếu.|Tai nạn không nên xảy ra.|Tai nạn xảy ra bất ngờ.|Tai nạn có thể đã tránh được.
 # 〜じみる

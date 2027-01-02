@@ -383,3 +383,97 @@
 散歩[さんぽ] の ついで に 、 手紙[てがみ] を 出した[だした] 。|Nhân tiện đi dạo tôi gửi thư luôn.
 会議[かいぎ] の 前[まえ] に 資料[しりょう] を 準備[じゅんび] しておきます 。|Tôi chuẩn bị sẵn tài liệu trước cuộc họp.
 今[いま] の 説明[せつめい] で 、 何[なに] か ご不明[ごふめい] な 点[てん] は あります か 。|Phần giải thích vừa rồi có chỗ nào chưa rõ không?
+#9 Ngữ pháp tổng hợp
+地図[ちず] に したがって 進んでください[すすんでください] 。|Hãy đi theo bản đồ.
+年[とし] を 取る[とる] に従い[にしたがい] 、 体[からだ] が 弱く[よわく] なる 。|Càng lớn tuổi, cơ thể càng yếu đi.
+雨[あめ] が 降った[ふった] と みえて 、 道[みち] が 濡れている[ぬれている] 。|Xem chừng vừa mưa, đường ướt cả.
+先輩[せんぱい] の 頼み[たのみ] だ から 、 行かない[いかない] わけ に は いかない 。|Đàn anh nhờ nên tôi không thể không đi.
+#9 Từ vựng tổng hợp
+買い物[かいもの] に 付き合ってくれる[つきあってくれる] ？|Đi cùng tôi mua sắm được không?
+予定[よてい] が 詰まっている[つまっている] 。|Lịch trình kín mít.
+勇気[ゆうき] が 湧いてきた[わいてきた] 。|Lòng dũng cảm dâng lên.
+返事[へんじ] を 迫られた[せまられた] 。|Tôi bị thúc ép trả lời.
+厚い[あつい] もてなし を 受けた[うけた] 。|Tôi được tiếp đãi nồng hậu.
+緩い[ゆるい] 坂[さか] を 上る[のぼる] 。|Leo con dốc thoai thoải.
+惜しい[おしい] 、 あと 一点[いってん] だった 。|Tiếc quá, chỉ thiếu một điểm.
+彼[かれ] の 決心[けっしん] は 固い[かたい] 。|Quyết tâm của anh ấy rất kiên định.
+残業代[ざんぎょうだい] が 出ない[でない] 。|Không có tiền làm thêm giờ.
+年収[ねんしゅう] が 上がった[あがった] 。|Thu nhập hằng năm đã tăng.
+彼[かれ] の 冗談[じょうだん] は 寒い[さむい] 。|Trò đùa của anh ta nhạt nhẽo.
+今回[こんかい] は 参加[さんか] を 見送る[みおくる] 。|Lần này tôi bỏ qua không tham gia.
+スマート な やり方[やりかた] だ 。|Một cách làm thông minh.
+カメラ の シャッター を 押す[おす] 。|Nhấn màn trập máy ảnh.
+テーマ を 一つ[ひとつ] に 絞る[しぼる] 。|Thu hẹp còn một chủ đề.
+いい 考え[かんがえ] が 浮かんだ[うかんだ] 。|Một ý tưởng hay nảy ra.
+電話[でんわ] の ダイヤル を 回す[まわす] 。|Quay số điện thoại.
+足りない[たりない] 分[ぶん] を 補う[おぎなう] 。|Bù đắp phần còn thiếu.
+番号[ばんごう] の 若い[わかい] 人[ひと] から 入ります[はいります] 。|Người có số nhỏ hơn vào trước.
+容疑者[ようぎしゃ] が 捕まった[つかまった] 。|Nghi phạm đã bị bắt.
+一人[ひとり] で 責任[せきにん] を 背負う[せおう] 。|Một mình gánh vác trách nhiệm.
+冬[ふゆ] は 手[て] が 荒れる[あれる] 。|Mùa đông tay bị nứt nẻ.
+時計[とけい] の バンド が 切れた[きれた] 。|Dây đeo đồng hồ bị đứt.
+時給[じきゅう] は 千円[せんえん] だ 。|Lương theo giờ là một nghìn yên.
+手数料[てすうりょう] は 無料[むりょう] です 。|Phí dịch vụ được miễn.
+一人[ひとり] で できて 偉い[えらい] ね 。|Tự làm được một mình, giỏi quá.
+空いた[あいた] 時間[じかん] を 読書[どくしょ] で 埋める[うめる] 。|Lấp thời gian trống bằng việc đọc sách.
+猫[ねこ] が 布団[ふとん] に 潜った[もぐった] 。|Con mèo chui vào chăn.
+選択肢[せんたくし] は 三つ[みっつ] ある 。|Có ba phương án lựa chọn.
+学校[がっこう] で 風邪[かぜ] が 流行っている[はやっている] 。|Cảm cúm đang lan rộng ở trường.
+この 料理[りょうり] は 味[あじ] が しつこい 。|Món này vị ngấy quá.
+父[ちち] は 礼儀[れいぎ] に やかましい 。|Bố tôi khắt khe về lễ nghĩa.
+この 子[こ] は 好き嫌い[すききらい] が 多い[おおい] 。|Đứa bé này rất kén ăn.
+来年[らいねん] 、 転職[てんしょく] する つもり だ 。|Năm sau tôi định đổi việc.
+便秘[べんぴ] で 困っている[こまっている] 。|Tôi khổ sở vì táo bón.
+彼[かれ] は 地味[じみ] な 存在[そんざい] だ 。|Anh ấy là người mờ nhạt.
+支払い[しはらい] は 現金[げんきん] のみ です 。|Chỉ thanh toán bằng tiền mặt.
+よく 寝て[ねて] 頭[あたま] が すっきり した 。|Ngủ ngon nên đầu óc nhẹ nhõm.
+銀行[ぎんこう] で 口座[こうざ] を 開いた[ひらいた] 。|Tôi mở tài khoản ở ngân hàng.
+祖父[そふ] は 年金[ねんきん] で 暮らしている[くらしている] 。|Ông tôi sống bằng lương hưu.
+パソコン が 起動[きどう] しない 。|Máy tính không khởi động.
+#10 Ngữ pháp tổng hợp
+いつか 世界[せかい] を 旅[たび] したい もの だ 。|Mong một ngày nào đó được du lịch thế giới.
+彼[かれ] は 厳しい[きびしい] 一方[いっぽう] で 、 優しい[やさしい] ところ も ある 。|Anh ấy nghiêm khắc nhưng mặt khác cũng có lúc dịu dàng.
+笑っている[わらっている] ところ を 見る[みる] と 、 合格[ごうかく] した の だろ う 。|Thấy đang cười thế kia thì chắc là đỗ rồi.
+#10 Từ vựng tổng hợp
+掲示板[けいじばん] に 名前[なまえ] が ある 。|Trên bảng thông báo có tên.
+ビザ を 更新[こうしん] した 。|Tôi đã gia hạn visa.
+画像[がぞう] を 保存[ほぞん] する 。|Lưu hình ảnh.
+写真[しゃしん] を 投稿[とうこう] した 。|Tôi đã đăng ảnh.
+無料[むりょう] で 視聴[しちょう] できる 。|Có thể xem miễn phí.
+彼[かれ] は 刑務所[けいむしょ] に 入った[はいった] 。|Hắn vào nhà tù.
+番組[ばんぐみ] を 録画[ろくが] した 。|Tôi đã ghi hình chương trình.
+自衛隊[じえいたい] が 村[むら] を 助けた[たすけた] 。|Lực lượng Phòng vệ đã giúp ngôi làng.
+新しい[あたらしい] 機種[きしゅ] に 変えた[かえた] 。|Tôi đổi sang đời máy mới.
+睡眠[すいみん] は 免疫[めんえき] を 高める[たかめる] 。|Giấc ngủ tăng cường miễn dịch.
+遺伝子[いでんし] の 研究[けんきゅう] を している 。|Tôi đang nghiên cứu gen di truyền.
+計画[けいかく] は 次[つぎ] の ステージ に 進んだ[すすんだ] 。|Kế hoạch đã sang giai đoạn tiếp theo.
+宇宙人[うちゅうじん] は いる と 思う[おもう] ？|Bạn nghĩ có người ngoài hành tinh không?
+料理[りょうり] を 残らず[のこらず] 食べた[たべた] 。|Tôi ăn hết đồ ăn, không sót cái nào.
+放射線[ほうしゃせん] は 体[からだ] に 悪い[わるい] 。|Tia phóng xạ có hại cho cơ thể.
+原子力[げんしりょく] で 電気[でんき] を 作る[つくる] 。|Làm ra điện bằng năng lượng nguyên tử.
+前[まえ] の 車両[しゃりょう] は 空いている[あいている] 。|Toa xe phía trước còn trống.
+やっぱり 彼[かれ] は 来なかった[こなかった] 。|Quả đúng như nghĩ, anh ấy không đến.
+運動[うんどう] で 体型[たいけい] が 変わった[かわった] 。|Vóc dáng thay đổi nhờ vận động.
+衣食住[いしょくじゅう] に 困らない[こまらない] 生活[せいかつ] 。|Cuộc sống không lo ăn mặc ở.
+全国[ぜんこく] に 五十[ごじゅう] の 店舗[てんぽ] が ある 。|Có năm mươi cửa tiệm trên cả nước.
+顧客[こきゃく] の 声[こえ] を 大切[たいせつ] に する 。|Trân trọng tiếng nói của khách hàng.
+参加者[さんかしゃ] は おおよそ 百人[ひゃくにん] だ 。|Người tham gia khoảng một trăm.
+この 端末[たんまつ] は 画面[がめん] が 大きい[おおきい] 。|Thiết bị này màn hình to.
+結果[けっか] は まだ 何とも[なんとも] 言えない[いえない] 。|Kết quả thì vẫn chẳng thể nào nói được.
+西暦[せいれき] 二千年[にせんねん] に 生まれた[うまれた] 。|Tôi sinh năm 2000 Tây lịch.
+各[かく] クラス から 二人[ふたり] 選ぶ[えらぶ] 。|Mỗi lớp chọn hai người.
+我が国[わがくに] の 歴史[れきし] を 学ぶ[まなぶ] 。|Học lịch sử nước ta.
+各々[おのおの] の 意見[いけん] を 聞く[きく] 。|Nghe ý kiến của mỗi người.
+ここ に 止める[とめる] の は 違法[いほう] だ 。|Đỗ xe ở đây là trái pháp luật.
+レクリェーション で 歌[うた] を 歌う[うたう] 。|Hát trong hoạt động giải trí.
+神社[じんじゃ] に お参り[おまいり] に 行く[いく] 。|Đi lễ đền thần.
+弁当[べんとう] は 銘々[めいめい] で 用意[ようい] してください 。|Cơm hộp mỗi người tự chuẩn bị.
+今日[きょう] は おめでたい 日[ひ] だ 。|Hôm nay là ngày đáng mừng.
+専制[せんせい] の 時代[じだい] が 終わった[おわった] 。|Thời đại chuyên chế đã kết thúc.
+祖母[そぼ] は 迷信[めいしん] を 信じている[しんじている] 。|Bà tôi tin chuyện mê tín.
+昔[むかし] の 記憶[きおく] が 蘇る[よみがえる] 。|Ký ức xưa sống lại.
+お茶[おちゃ] を 盆[ぼん] に 載せて[のせて] 運ぶ[はこぶ] 。|Đặt trà lên cái khay rồi bưng.
+二人[ふたり] は 同格[どうかく] の 扱い[あつかい] だ 。|Hai người được đối xử ngang hàng.
+町[まち] の 催し[もよおし] に 参加[さんか] する 。|Tham gia sự kiện của thị trấn.
+昔[むかし] 、 この 国[くに] に 飢饉[ききん] が あった 。|Ngày xưa nước này có nạn đói.
+入場[にゅうじょう] は 無料[むりょう] 、 但し[ただし] 予約[よやく] が 必要[ひつよう] だ 。|Vào cửa miễn phí, tuy nhiên cần đặt trước.

@@ -1,0 +1,75 @@
+@ja-n5
+# 〜な + danh từ
+Tính từ đuôi な đứng trước danh từ|ここは静かな町です。|Đây là thị trấn yên tĩnh.|Thị trấn này không yên tĩnh.|Thị trấn đã trở nên yên tĩnh.|Đây có phải thị trấn yên tĩnh không?
+# 〜い + danh từ
+Tính từ đuôi い đứng trước danh từ|大きい犬がいます。|Có một con chó to.|Con chó không to.|Con chó đã to lên.|Có nhiều con chó.
+# 〜つ・〜人・〜枚 (đếm)
+Đếm đồ vật, người, vật mỏng|卵を三つください。|Cho tôi ba quả trứng.|Cho tôi quả trứng thứ ba.|Tôi có ba quả trứng.|Cho tôi trứng lúc ba giờ.
+# 〜じゃない
+Phủ định của danh từ, tính từ な (thân mật)|これは私の傘じゃない。|Đây không phải ô của tôi.|Đây là ô của tôi.|Ô của tôi đâu rồi?|Tôi không có ô.
+# いつ・どこ・だれ・何
+Từ để hỏi khi nào, ở đâu, ai, cái gì|試験はいつですか。|Khi nào thi?|Thi ở đâu?|Hôm nay ai thi?|Bạn có thi không?
+# どうやって
+Hỏi bằng cách nào|駅までどうやって行きますか。|Đi đến ga bằng cách nào?|Đi đến ga lúc nào?|Vì sao đi đến ga?|Ga ở đâu?
+# いくら・いくつ
+Hỏi giá tiền, số lượng hoặc tuổi|この時計はいくらですか。|Cái đồng hồ này bao nhiêu tiền?|Có mấy cái đồng hồ?|Cái đồng hồ này của ai?|Cái đồng hồ này to chừng nào?
+# とても・ちょっと
+Chỉ mức độ: rất, hơi|今日はちょっと寒いです。|Hôm nay hơi lạnh.|Hôm nay rất lạnh.|Hôm nay không lạnh.|Hôm nay lạnh nhất.
+@ja-n4
+# 〜すぎないように
+Để không quá mức|食べすぎないように気をつけます。|Tôi chú ý để không ăn quá nhiều.|Tôi đã ăn quá nhiều.|Tôi ăn để không bị đói.|Tôi không được ăn gì.
+# 〜てもらえませんか
+Nhờ ai làm gì lịch sự|少し待ってもらえませんか。|Bạn đợi một chút được không ạ?|Bạn không đợi được một chút à?|Tôi phải đợi một chút à?|Bạn đã đợi chút nào chưa?
+# 〜にします (chọn)
+Chọn, quyết định cái gì|私はコーヒーにします。|Tôi chọn cà phê.|Tôi pha cà phê.|Tôi không uống cà phê.|Tôi thành người bán cà phê.
+# 〜って (trích dẫn thân mật)
+Kể lại lời ai hoặc nêu chủ đề|田中さんは来ないって。|Nghe bảo anh Tanaka không đến.|Anh Tanaka hỏi ai không đến.|Anh Tanaka đã đến rồi.|Đừng gọi anh Tanaka đến.
+# 〜ずに (không làm… mà)
+Làm việc này mà không làm việc kia|朝ご飯を食べずに学校へ行った。|Tôi đến trường mà không ăn sáng.|Tôi ăn sáng rồi đến trường.|Tôi ăn sáng ở trường.|Tôi không đến trường vì phải ăn sáng.
+@ja-n3
+# 〜に慣れる
+Quen với điều gì|日本の生活に慣れました。|Tôi đã quen với cuộc sống ở Nhật.|Tôi chán cuộc sống ở Nhật.|Tôi chưa từng sống ở Nhật.|Tôi muốn sống ở Nhật.
+# 〜ようになっている
+Được thiết kế, sắp đặt để tự như thế|ドアは自動で閉まるようになっている。|Cửa được làm để tự động đóng.|Cửa bị hỏng nên không đóng.|Tôi phải đóng cửa.|Cửa đang mở.
+# 〜てもしょうがない
+Có làm cũng chẳng ích gì|今、後悔してもしょうがない。|Bây giờ hối hận cũng chẳng ích gì.|Bây giờ tôi hối hận vô cùng.|Bây giờ phải hối hận.|Tôi không hề hối hận.
+# 〜とは思わなかった
+Không ngờ là|こんなに高いとは思わなかった。|Không ngờ lại đắt thế này.|Tôi nghĩ nó không đắt lắm.|Tôi biết trước là đắt.|Đắt thế này thì đừng mua.
+# 〜なくてはならない・〜なきゃ
+Phải làm gì|もう帰らなきゃ。|Tôi phải về rồi.|Tôi không về đâu.|Tôi đã về rồi.|Tôi không cần về.
+# 〜ちゃう・〜じゃう
+Lỡ, làm hết (nói tắt của 〜てしまう)|宿題を忘れちゃった。|Tôi lỡ quên bài tập mất rồi.|Tôi không quên bài tập.|Tôi định quên bài tập.|Tôi làm xong bài tập rồi.
+# 〜ておいて良かった
+May mà đã làm sẵn|傘を持ってきておいて良かった。|May mà tôi đã mang sẵn ô.|Giá mà tôi mang ô.|Tôi quên mang ô.|Mang ô cũng vô ích.
+@ja-n2
+# 〜に従い
+Theo đà, cùng với việc|年を取るに従い、体が弱くなる。|Càng lớn tuổi, cơ thể càng yếu đi.|Lớn tuổi nhưng cơ thể vẫn khỏe.|Cơ thể yếu nên trông già.|Lớn tuổi rồi thì nên nghe lời bác sĩ.
+# 〜ないわけにはいかない
+Không thể không làm|先輩の頼みだから、行かないわけにはいかない。|Đàn anh nhờ nên tôi không thể không đi.|Đàn anh nhờ nhưng tôi không đi được.|Tôi không có lý do gì để đi.|Đàn anh không cho tôi đi.
+# 〜とみえて・〜とみえる
+Xem chừng là (suy từ dấu hiệu)|雨が降ったとみえて、道が濡れている。|Xem chừng vừa mưa, đường ướt cả.|Mưa nhưng đường không ướt.|Nhìn thấy mưa trên đường.|Đường ướt vì sắp mưa.
+# 〜一方（で）
+Mặt khác, trong khi đó|彼は厳しい一方で、優しいところもある。|Anh ấy nghiêm khắc nhưng mặt khác cũng có lúc dịu dàng.|Anh ấy chỉ nghiêm khắc.|Anh ấy càng ngày càng nghiêm khắc.|Anh ấy dịu dàng nên không nghiêm khắc.
+# 〜にしたがって
+Theo chỉ dẫn, làm theo|地図にしたがって進んでください。|Hãy đi theo bản đồ.|Hãy mang bản đồ theo.|Bản đồ này sai rồi.|Hãy vẽ bản đồ khi đi.
+# 〜たいものだ
+Mong muốn mạnh mẽ, từ lâu|いつか世界を旅したいものだ。|Mong một ngày nào đó được du lịch thế giới.|Tôi đã du lịch khắp thế giới.|Tôi không muốn đi đâu cả.|Người đi du lịch rất nhiều.
+# 〜ところを見ると
+Xét từ việc thấy như thế|笑っているところを見ると、合格したのだろう。|Thấy đang cười thế kia thì chắc là đỗ rồi.|Nhìn chỗ nó cười kìa.|Đỗ rồi mà không cười.|Vì cười nên không đỗ.
+@ja-n1
+# 〜とはいうものの
+Tuy nói là vậy nhưng|春とはいうものの、まだ寒い。|Nói là mùa xuân nhưng vẫn còn lạnh.|Mùa xuân nên ấm lên rồi.|Lạnh vì chưa đến mùa xuân.|Mùa xuân năm nay lạnh nhất.
+# 〜を経て
+Trải qua, sau khi qua|長い話し合いを経て、契約が結ばれた。|Sau khi trải qua bàn bạc lâu dài, hợp đồng đã được ký.|Hợp đồng được ký mà không bàn bạc.|Bàn bạc mãi mà không ký được.|Ký hợp đồng rồi mới bàn bạc.
+# 〜ずとも
+Dù không… cũng|言わずとも分かる。|Không nói cũng hiểu.|Không nói thì không hiểu.|Nói rồi mà vẫn không hiểu.|Hiểu nhưng không nói.
+# 〜に限ったことではない
+Không phải chỉ riêng|これは日本に限ったことではない。|Chuyện này không phải chỉ riêng ở Nhật mới có.|Chuyện này chỉ có ở Nhật.|Chuyện này không có ở Nhật.|Nhật có giới hạn về chuyện này.
+# 〜も同然だ
+Chẳng khác gì, coi như là|この車は新品も同然だ。|Chiếc xe này chẳng khác gì xe mới.|Chiếc xe này không mới.|Chiếc xe này khác xe mới.|Tôi sẽ mua một chiếc xe mới.
+# 〜いざとなると
+Đến lúc đó thật, vào lúc quyết định|いざとなると、言葉が出なかった。|Đến lúc quyết định thì không nói nên lời.|Lúc nào cũng nói nhiều.|Nói xong mới quyết định.|Không cần nói khi quyết định.
+# 〜を前提に
+Lấy điều gì làm tiền đề|結婚を前提に付き合っている。|Chúng tôi hẹn hò với mục đích tiến tới hôn nhân.|Chúng tôi hẹn hò sau khi kết hôn.|Chúng tôi kết hôn nên thôi hẹn hò.|Chúng tôi không định kết hôn.
+# 〜といわんばかりに
+Cứ như muốn nói là|帰れといわんばかりにドアを開けた。|Anh ta mở cửa cứ như muốn bảo "về đi".|Anh ta nói "về đi" rồi mở cửa.|Anh ta mở cửa mời vào.|Anh ta bảo mở cửa để về.

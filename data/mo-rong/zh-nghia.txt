@@ -1,0 +1,368 @@
+好|hào|thích, ham|他很好学。|Anh ấy rất ham học.
+叫|jiào|gọi, kêu|妈妈叫我吃饭。|Mẹ gọi tôi ăn cơm.
+请|qǐng|mời (khách), đãi|今天我请你吃饭。|Hôm nay tôi mời bạn ăn cơm.
+口|kǒu|nhân khẩu (đếm người nhà)|我家有五口人。|Nhà tôi có năm người.
+会|huì|sẽ|明天会下雨。|Ngày mai sẽ mưa.
+开|kāi|lái (xe)|他会开车。|Anh ấy biết lái xe.
+开|kāi|nở (hoa)|花开了。|Hoa nở rồi.
+开|kāi|mở (họp, tiệc)|我们下午开会。|Buổi chiều chúng tôi họp.
+月|yuè|mặt trăng|今晚的月很圆。|Trăng tối nay rất tròn.
+号|hào|số (phòng, nhà)|我住八号房间。|Tôi ở phòng số tám.
+天|tiān|trời, bầu trời|天很蓝。|Trời rất xanh.
+想|xiǎng|nhớ (ai)|我想妈妈了。|Tôi nhớ mẹ rồi.
+想|xiǎng|muốn|我想喝水。|Tôi muốn uống nước.
+要|yào|sắp|要下雨了。|Trời sắp mưa rồi.
+要|yào|cần, mất (thời gian)|去学校要十分钟。|Đến trường mất mười phút.
+菜|cài|món ăn|这个菜很好吃。|Món này rất ngon.
+块|kuài|miếng, cục|我吃了一块面包。|Tôi ăn một miếng bánh mì.
+件|jiàn|việc (đếm việc)|我有一件事。|Tôi có một việc.
+和|huó|nhào (bột)|奶奶在和面。|Bà đang nhào bột.
+上|shàng|lên (xe, tàu)|我们上车吧。|Chúng ta lên xe đi.
+上|shàng|trước, vừa qua|上个月我很忙。|Tháng trước tôi rất bận.
+下|xià|xuống|我要下车。|Tôi muốn xuống xe.
+下|xià|sau, tới|下个月我去北京。|Tháng sau tôi đi Bắc Kinh.
+下|xià|rơi (mưa, tuyết)|外面下雪了。|Bên ngoài có tuyết rơi.
+点|diǎn|một chút|多吃点水果。|Ăn nhiều hoa quả một chút.
+分|fēn|điểm (thi)|我考了九十分。|Tôi thi được chín mươi điểm.
+分|fēn|chia, tách|我们分成两组。|Chúng ta chia thành hai nhóm.
+对|duì|đối với, với|他对我很好。|Anh ấy rất tốt với tôi.
+对|duì|đôi, cặp|这对夫妻很幸福。|Cặp vợ chồng này rất hạnh phúc.
+还|huán|trả lại|我要还书。|Tôi phải trả sách.
+饭店|fàndiàn|khách sạn|我们住在北京饭店。|Chúng tôi ở khách sạn Bắc Kinh.
+只|zhī|con (đếm động vật)|家里有一只猫。|Trong nhà có một con mèo.
+看|kān|trông, coi|请帮我看一下孩子。|Nhờ bạn trông con giúp tôi một lát.
+看|kàn|khám (bệnh), thăm|我去医院看病。|Tôi đến bệnh viện khám bệnh.
+打|dǎ|gọi (điện thoại)|我给你打电话。|Tôi gọi điện cho bạn.
+打|dǎ|chơi (bóng, bài)|他喜欢打篮球。|Anh ấy thích chơi bóng rổ.
+包|bāo|gói, bọc|妈妈在包饺子。|Mẹ đang gói sủi cảo.
+包|bāo|bao, trọn gói|房费包早餐。|Tiền phòng bao luôn bữa sáng.
+花|huā|tiêu (tiền), tốn|我花了很多钱。|Tôi tiêu rất nhiều tiền.
+花|huā|hoa văn, sặc sỡ|这件衣服太花了。|Bộ đồ này sặc sỡ quá.
+着|zháo|trúng, được (kết quả)|孩子睡着了。|Đứa bé ngủ được rồi.
+面|miàn|mì, bột|我想吃一碗面。|Tôi muốn ăn một bát mì.
+面|miàn|mặt, phía|这面墙是白的。|Mặt tường này màu trắng.
+班|bān|ca làm việc|他今天上晚班。|Hôm nay anh ấy làm ca tối.
+题|tí|câu hỏi, đề bài|这道题很难。|Câu hỏi này rất khó.
+送|sòng|tiễn, đưa|我送你回家。|Tôi đưa bạn về nhà.
+送|sòng|giao (hàng)|他在送外卖。|Anh ấy đang giao đồ ăn.
+还是|háishi|vẫn, vẫn là|他还是不想去。|Anh ấy vẫn không muốn đi.
+得|děi|phải|我得走了。|Tôi phải đi rồi.
+得|dé|được, đạt|他得了第一名。|Anh ấy đạt giải nhất.
+站|zhàn|đứng|他站在门口。|Anh ấy đứng ở cửa.
+坏|huài|xấu, hư|他不是坏人。|Anh ấy không phải người xấu.
+坏|huài|hỏng|手机坏了。|Điện thoại hỏng rồi.
+离|lí|rời, xa|他离家很多年了。|Anh ấy xa nhà nhiều năm rồi.
+过|guò|trải qua, sống|周末你过得怎么样？|Cuối tuần bạn trải qua thế nào?
+过|guò|đi qua|小心过马路。|Cẩn thận khi đi qua đường.
+回|huí|lần (đếm việc)|我去过一回。|Tôi đã đi một lần.
+回|huí|trả lời (thư, tin nhắn)|请回我的信息。|Xin trả lời tin nhắn của tôi.
+长|cháng|dài|她的头发很长。|Tóc cô ấy rất dài.
+长|zhǎng|lớn lên, mọc|孩子长高了。|Đứa bé cao lên rồi.
+行|háng|hàng, ngành nghề|他做这行很多年了。|Anh ấy làm nghề này nhiều năm rồi.
+行|xíng|được, ổn|这样做行吗？|Làm thế này được không?
+一直|yīzhí|thẳng|一直往前走。|Cứ đi thẳng về phía trước.
+信|xìn|tin, tin tưởng|你信不信我？|Bạn có tin tôi không?
+封|fēng|niêm phong, đóng kín|这条路被封了。|Con đường này bị phong tỏa.
+收|shōu|thu, dọn (đồ)|把衣服收进来。|Thu quần áo vào nhà.
+米|mǐ|mét|这张桌子长两米。|Cái bàn này dài hai mét.
+糖|táng|kẹo|孩子喜欢吃糖。|Trẻ con thích ăn kẹo.
+为|wéi|làm, là|大家选他为班长。|Mọi người chọn anh ấy làm lớp trưởng.
+讲|jiǎng|giảng, giải thích|老师在讲课。|Thầy giáo đang giảng bài.
+明白|míngbai|rõ ràng|老师讲得很明白。|Cô giáo giảng rất rõ ràng.
+接|jiē|nhận, nghe (điện thoại)|他没接电话。|Anh ấy không nghe điện thoại.
+差|chà|thiếu, còn kém|差五分八点。|Tám giờ kém năm phút.
+差|chà|kém, tệ|他的成绩很差。|Thành tích của anh ấy rất kém.
+老|lǎo|luôn, hay|他老迟到。|Anh ấy hay đến muộn.
+刷|shuā|quẹt (thẻ), lướt|我可以刷卡吗？|Tôi quẹt thẻ được không?
+刮|guā|cạo|他每天刮胡子。|Ngày nào anh ấy cũng cạo râu.
+放|fàng|thả, được nghỉ|学校放假了。|Trường được nghỉ rồi.
+放|fàng|mở (nhạc, phim)|他在放音乐。|Anh ấy đang mở nhạc.
+节|jié|tiết (học)|今天有四节课。|Hôm nay có bốn tiết học.
+种|zhòng|trồng|爷爷在种树。|Ông đang trồng cây.
+关|guān|tắt (máy, đèn)|请把灯关了。|Làm ơn tắt đèn đi.
+关|guān|đóng, khép|请关门。|Làm ơn đóng cửa.
+笔记本|bǐjìběn|máy tính xách tay|我买了新的笔记本电脑。|Tôi mua máy tính xách tay mới.
+照|zhào|soi, chiếu sáng|太阳照在窗户上。|Mặt trời chiếu lên cửa sổ.
+照|zhào|theo, như|照我说的做。|Làm theo lời tôi nói.
+急|jí|gấp, khẩn cấp|我有急事。|Tôi có việc gấp.
+丢|diū|vứt, ném|别乱丢垃圾。|Đừng vứt rác bừa bãi.
+发|fā|phát, nổi (bệnh, nóng)|他发烧了。|Anh ấy bị sốt.
+记|jì|nhớ|我记不住他的名字。|Tôi không nhớ được tên anh ấy.
+起|qǐ|vụ, lượt (đếm sự việc)|昨天发生了一起事故。|Hôm qua xảy ra một vụ tai nạn.
+角|jiǎo|góc|桌子角很尖。|Góc bàn rất nhọn.
+毛|máo|hào (tiền)|这个五毛钱。|Cái này năm hào.
+可|kě|thật là, lắm|这可不好办。|Việc này thật là khó.
+大概|dàgài|khoảng, chừng|大概有一百人。|Có khoảng một trăm người.
+慢慢|mànmàn|dần dần|天气慢慢变冷了。|Thời tiết dần dần lạnh rồi.
+生活|shēnghuó|sống, sinh sống|他在中国生活。|Anh ấy sinh sống ở Trung Quốc.
+过去|guòqù|đi qua, qua bên kia|你过去看看。|Bạn qua đó xem thử.
+半天|bàntiān|lâu lắm, hồi lâu|我等了你半天。|Tôi đợi bạn hồi lâu rồi.
+方便|fāngbiàn|đi vệ sinh (nói tránh)|我想去方便一下。|Tôi muốn đi vệ sinh một chút.
+意思|yìsi|thú vị (có ý nghĩa)|这本书很有意思。|Cuốn sách này rất thú vị.
+数|shǔ|đếm|孩子在数星星。|Đứa bé đang đếm sao.
+重|chóng|lại, lặp lại|请重说一遍。|Xin nói lại một lần.
+重|zhòng|nặng|这个箱子很重。|Cái vali này rất nặng.
+空|kòng|rảnh, lúc rỗi|你明天有空吗？|Ngày mai bạn có rảnh không?
+空|kōng|trống, rỗng|这个盒子是空的。|Cái hộp này trống không.
+干|gān|khô|衣服干了。|Quần áo khô rồi.
+干|gàn|làm|你在干什么？|Bạn đang làm gì?
+背|bèi|học thuộc|我每天背单词。|Ngày nào tôi cũng học thuộc từ mới.
+背|bèi|lưng|我的背很疼。|Lưng tôi rất đau.
+背|bēi|đeo, cõng|他背着一个大书包。|Anh ấy đeo một cái cặp to.
+倒|dào|rót, đổ|请给我倒杯水。|Xin rót cho tôi cốc nước.
+倒|dǎo|ngã, đổ|大树倒了。|Cây lớn đổ rồi.
+调|tiáo|điều chỉnh|把空调温度调低一点。|Chỉnh nhiệt độ máy lạnh thấp xuống một chút.
+弹|tán|chơi (đàn), gảy|她会弹钢琴。|Cô ấy biết chơi đàn piano.
+转|zhuàn|quay vòng|轮子在转。|Bánh xe đang quay.
+转|zhuǎn|rẽ, chuyển|前面左转。|Phía trước rẽ trái.
+便宜|piányi|lợi nhỏ, hời|他总是占别人便宜。|Anh ta luôn chiếm lợi của người khác.
+算|suàn|tính toán|我来算一下多少钱。|Để tôi tính xem bao nhiêu tiền.
+算|suàn|coi như, xem là|今天不算冷。|Hôm nay không tính là lạnh.
+拉|lā|kéo đàn (nhị, violin)|他会拉小提琴。|Anh ấy biết kéo đàn violin.
+推|tuī|hoãn, lùi lại|会议推到下周了。|Cuộc họp hoãn sang tuần sau.
+推|tuī|đẩy|请推门。|Xin đẩy cửa.
+破|pò|rách, vỡ|我的鞋破了。|Giày của tôi rách rồi.
+省|shěng|tiết kiệm|坐地铁又快又省钱。|Đi tàu điện ngầm vừa nhanh vừa tiết kiệm.
+省|shěng|tỉnh|他是广东省人。|Anh ấy là người tỉnh Quảng Đông.
+份|fèn|bản (đếm tài liệu)|请给我一份报纸。|Cho tôi một tờ báo.
+份|fèn|phần, suất|我要一份饺子。|Cho tôi một suất sủi cảo.
+火|huǒ|nổi tiếng, hot|这首歌最近很火。|Bài hát này gần đây rất hot.
+火|huǒ|lửa|小心火。|Cẩn thận lửa.
+光|guāng|hết sạch|钱都花光了。|Tiền tiêu hết sạch rồi.
+光|guāng|ánh sáng|房间里没有光。|Trong phòng không có ánh sáng.
+光|guāng|chỉ, chỉ có|光说没用，要做。|Chỉ nói thì vô dụng, phải làm.
+气|qì|tức giận|别气了，他不是故意的。|Đừng tức giận nữa, anh ấy không cố ý.
+牌|pái|lá bài|我们晚上打牌吧。|Tối nay chúng ta đánh bài đi.
+细|xì|kỹ, tỉ mỉ|请细看说明。|Xin xem kỹ hướng dẫn.
+深|shēn|khuya, muộn (đêm)|夜深了，快睡吧。|Đêm khuya rồi, ngủ đi.
+深|shēn|sâu|这条河很深。|Con sông này rất sâu.
+深|shēn|đậm (màu)|他穿深蓝色的衣服。|Anh ấy mặc đồ màu xanh đậm.
+浅|qiǎn|nhạt (màu)|我喜欢浅绿色。|Tôi thích màu xanh lá nhạt.
+轻|qīng|nhẹ tay, khẽ|请轻一点关门。|Xin đóng cửa khẽ một chút.
+死|sǐ|chết đi được, cực kỳ|我饿死了。|Tôi đói chết đi được.
+死|sǐ|chết|这条鱼死了。|Con cá này chết rồi.
+赶|gǎn|đuổi, xua|他把狗赶出去了。|Anh ấy đuổi con chó ra ngoài.
+赶|gǎn|vội, gấp rút|我们得赶时间。|Chúng ta phải gấp rút thời gian.
+抱|bào|ôm, bế|妈妈抱着孩子。|Mẹ bế con.
+掉|diào|rụng, rơi|树叶都掉了。|Lá cây rụng hết rồi.
+挂|guà|cúp (điện thoại)|他挂了电话。|Anh ấy cúp điện thoại.
+挂|guà|treo|墙上挂着一张画。|Trên tường treo một bức tranh.
+抽|chōu|hút (thuốc)|这里不能抽烟。|Ở đây không được hút thuốc.
+抽|chōu|rút, dành ra|他抽时间看书。|Anh ấy dành thời gian đọc sách.
+戴|dài|đội (mũ)|她戴着红帽子。|Cô ấy đội mũ đỏ.
+修|xiū|xây, làm (đường)|这里要修一条路。|Ở đây sắp làm một con đường.
+修|xiū|sửa chữa|他在修自行车。|Anh ấy đang sửa xe đạp.
+生|shēng|sinh, đẻ|她生了一个女儿。|Cô ấy sinh một bé gái.
+生|shēng|sống, chưa chín|别吃生肉。|Đừng ăn thịt sống.
+熟|shú|quen thuộc|我跟他很熟。|Tôi rất quen với anh ấy.
+熟|shú|chín|西瓜熟了。|Dưa hấu chín rồi.
+尝|cháng|nếm trải|他尝过失败的滋味。|Anh ấy từng nếm trải mùi vị thất bại.
+脸|liǎn|thể diện|他觉得很丢脸。|Anh ấy thấy rất mất mặt.
+头|tóu|con (đếm trâu bò)|他家有三头牛。|Nhà anh ấy có ba con bò.
+头|tóu|đầu tiên, đầu|这是我头一次来。|Đây là lần đầu tiên tôi đến.
+道|dào|món, câu (lượng từ)|这道菜很有名。|Món này rất nổi tiếng.
+台|tái|sân khấu, bục|他走上台讲话。|Anh ấy bước lên bục phát biểu.
+网|wǎng|cái lưới|他们用网抓鱼。|Họ dùng lưới bắt cá.
+味道|wèidào|mùi|房间里有一股怪味道。|Trong phòng có mùi lạ.
+关系|guānxì|liên quan, sao đâu|没关系，别担心。|Không sao đâu, đừng lo.
+机会|jīhuì|dịp|有机会我们再见。|Có dịp chúng ta lại gặp.
+经济|jīngjì|tiết kiệm (kinh tế)|坐公交车又经济又方便。|Đi xe buýt vừa tiết kiệm vừa tiện.
+精神|jīngshen|tỉnh táo, hoạt bát|他今天很精神。|Hôm nay anh ấy rất tỉnh táo hoạt bát.
+精神|jīngshén|tinh thần|我们要学习他的精神。|Chúng ta phải học tập tinh thần của anh ấy.
+地道|dìdao|chính gốc, chuẩn vị|这家店的菜很地道。|Món ăn tiệm này rất chuẩn vị.
+保险|bǎoxiǎn|chắc ăn, an toàn|这样做比较保险。|Làm thế này chắc ăn hơn.
+保险|bǎoxiǎn|bảo hiểm|他买了旅游保险。|Anh ấy mua bảo hiểm du lịch.
+打听|dǎtīng|dò hỏi, hỏi thăm|我想打听一下路。|Tôi muốn hỏi thăm đường một chút.
+工夫|gōngfu|thời gian rảnh|我没有工夫看电视。|Tôi không có thời gian rảnh xem tivi.
+功夫|gōngfu|võ thuật|他会中国功夫。|Anh ấy biết võ Trung Quốc.
+功夫|gōngfu|công sức|他下了很大功夫。|Anh ấy bỏ ra rất nhiều công sức.
+本|běn|vốn, vốn dĩ|我本想帮你。|Tôi vốn muốn giúp bạn.
+以|yǐ|để, nhằm|我们早走，以免迟到。|Chúng ta đi sớm để khỏi muộn.
+登|dēng|đăng (báo)|他的文章登在报纸上。|Bài viết của anh ấy được đăng trên báo.
+划|huà|vạch, phân chia|老师划出了重点。|Thầy giáo vạch ra các điểm trọng tâm.
+局|jú|cục, sở (cơ quan)|他在公安局上班。|Anh ấy làm ở sở công an.
+款|kuǎn|khoản tiền|他取了一笔款。|Anh ấy rút một khoản tiền.
+怀|huái|ôm ấp, lòng|孩子在妈妈怀里睡着了。|Đứa bé ngủ trong lòng mẹ.
+挑|tiāo|chọn, lựa|你挑一个喜欢的。|Bạn chọn một cái mình thích đi.
+挑|tiāo|gánh|他挑着两桶水。|Anh ấy gánh hai thùng nước.
+摆|bǎi|lắc, vẫy|他摆手说不要。|Anh ấy xua tay nói không cần.
+摆|bǎi|bày, đặt|桌上摆着水果。|Trên bàn bày hoa quả.
+抓|zhuā|bắt, tóm|警察抓住了小偷。|Cảnh sát bắt được tên trộm.
+抓|zhuā|nắm chặt, nắm lấy|你要抓住机会。|Bạn phải nắm lấy cơ hội.
+闹|nào|ồn ào|外面太闹了。|Bên ngoài ồn ào quá.
+闹|nào|gây, làm loạn|孩子又哭又闹。|Đứa bé vừa khóc vừa quậy phá, làm loạn.
+酸|suān|mỏi, ê ẩm|我的腿很酸。|Chân tôi mỏi lắm.
+酸|suān|chua|这个橘子很酸。|Quả quýt này rất chua.
+苦|kǔ|khổ, vất vả|他小时候生活很苦。|Hồi nhỏ anh ấy sống rất khổ.
+甜|tián|ngọt ngào (dễ thương)|她笑得很甜。|Cô ấy cười rất ngọt ngào.
+硬|yìng|cố, gượng ép|他硬要去。|Anh ấy cứ cố đòi đi.
+硬|yìng|cứng|这个床太硬。|Cái giường này cứng quá.
+正|zhèng|chính giữa, ngay thẳng|画挂得不正。|Bức tranh treo không ngay thẳng.
+足|zú|đủ|时间不足。|Thời gian không đủ.
+架|jià|chiếc (máy bay)|天上有一架飞机。|Trên trời có một chiếc máy bay.
+架|jià|cái giá, kệ|书架上都是书。|Trên giá sách toàn là sách.
+根|gēn|sợi, que (lượng từ)|桌上有一根头发。|Trên bàn có một sợi tóc.
+根|gēn|rễ, gốc|树根很长。|Rễ cây rất dài.
+座|zuò|ngọn, tòa (lượng từ)|前面有一座山。|Phía trước có một ngọn núi.
+座|zuò|chỗ ngồi|这里有空座。|Ở đây có chỗ ngồi trống.
+套|tào|lừa, moi (lời)|他想套我的话。|Anh ta muốn moi lời tôi.
+套|tào|bộ, căn|他买了一套房子。|Anh ấy mua một căn nhà.
+顿|dùn|trận (mắng, đánh)|他被骂了一顿。|Anh ấy bị mắng một trận.
+顿|dùn|bữa (ăn)|我一天吃三顿饭。|Tôi một ngày ăn ba bữa.
+骄傲||tự hào|我为你骄傲。|Tôi tự hào về bạn.
+合格||đỗ, thi đạt|他考试合格了。|Anh ấy thi đỗ rồi.
+交||nộp|你交作业了吗？|Bạn nộp bài tập chưa?
+存||lưu (tệp)|把文件存在电脑里。|Lưu tệp vào máy tính.
+装||đựng, chứa|这个包能装很多书。|Cái túi này đựng được nhiều sách.
+表||bảng biểu|请填一下这张表。|Xin điền vào bảng này.
+准||cho phép|这里不准停车。|Ở đây không cho phép đỗ xe.
+粗||thô, to|这棵树很粗。|Cái cây này rất to.
+缺||thiếu|我们还缺一个人。|Chúng tôi còn thiếu một người.
+羡慕||ghen tị|别羡慕别人。|Đừng ghen tị với người khác.
+不过||chẳng qua, chỉ|他不过是个孩子。|Nó chẳng qua chỉ là một đứa trẻ.
+巧||trùng hợp, đúng lúc|真巧，你也在这儿！|Trùng hợp thật, bạn cũng ở đây!
+原来||vốn dĩ, ban đầu|我原来住在河内。|Ban đầu tôi sống ở Hà Nội.
+土||quê mùa|这件衣服有点儿土。|Bộ đồ này hơi quê mùa.
+凉||nguội|菜凉了，快吃吧。|Đồ ăn nguội rồi, mau ăn đi.
+烟||thuốc lá|他每天抽一包烟。|Mỗi ngày anh ấy hút một bao thuốc lá.
+出口||xuất khẩu|越南出口大米。|Việt Nam xuất khẩu gạo.
+单位||cơ quan (nơi làm)|他的单位在市中心。|Cơ quan anh ấy ở trung tâm thành phố.
+响||kêu, reo|手机响了。|Điện thoại reo rồi.
+弄||nghịch, làm cho|孩子把衣服弄脏了。|Đứa bé làm bẩn quần áo rồi.
+说明||bản hướng dẫn, giải thích|药盒里有说明。|Trong hộp thuốc có bản hướng dẫn.
+答应||trả lời, đáp lời|我叫他，他没答应。|Tôi gọi nhưng anh ấy không đáp lời.
+再说||để sau hãy nói|这件事以后再说吧。|Việc này để sau hãy nói.
+拍||chụp (ảnh), quay|我想给你拍张照片。|Tôi muốn chụp cho bạn một tấm ảnh.
+提||xách|他提着一个箱子。|Anh ấy xách một cái vali.
+按||ấn, nhấn|请按一下这个按钮。|Xin nhấn nút này.
+压||áp lực, đè|工作压得他很累。|Công việc đè nặng làm anh ấy mệt.
+排||hàng (ghế)|我坐在第一排。|Tôi ngồi ở hàng đầu tiên.
+加油||đổ xăng|前面有加油站，我们去加油。|Phía trước có trạm xăng, ta đi đổ xăng.
+困||khốn khó, bị kẹt|他们被困在山上。|Họ bị kẹt trên núi.
+而||mà (nhưng)|这个房间大而亮。|Căn phòng này rộng mà sáng.
+别||cài, ghim (lên áo)|她胸前别着一朵花。|Trước ngực cô ấy cài một bông hoa.
+新人||cô dâu chú rể|大家祝福这对新人。|Mọi người chúc phúc cô dâu chú rể.
+匹||con (đếm ngựa)|那里有三匹马。|Ở kia có ba con ngựa.
+玻璃||kính, thủy tinh|玻璃碎了。|Tấm kính vỡ rồi.
+盖||xây (nhà)|他们在这里盖房子。|Họ xây nhà ở đây.
+成熟||chín chắn, trưởng thành|她比同龄人成熟。|Cô ấy chín chắn hơn bạn cùng tuổi.
+冲||xối, tráng, pha|用水冲一下杯子。|Dùng nước tráng cái cốc.
+滚||cút đi|你给我滚！|Mày cút đi cho tao!
+煮||luộc|我煮了两个鸡蛋。|Tôi luộc hai quả trứng.
+处||chỗ, nơi|这本书有很多有趣之处。|Cuốn sách này có nhiều chỗ thú vị.
+访问||truy cập (mạng)|这个网站不能访问。|Trang web này không truy cập được.
+组合||nhóm nhạc|她是一个组合的成员。|Cô ấy là thành viên của một nhóm nhạc.
+主持||dẫn chương trình|他主持一个电视节目。|Anh ấy dẫn một chương trình tivi.
+项目||hạng mục (thi đấu)|他参加了三个比赛项目。|Anh ấy tham gia ba hạng mục thi đấu.
+付出||trả giá, hy sinh|她为家庭付出了很多。|Cô ấy hy sinh rất nhiều cho gia đình.
+意外||tai nạn, sự cố|路上发生了意外。|Trên đường xảy ra tai nạn.
+伤||làm đau, làm tổn thương|你的话伤了她的心。|Lời bạn nói làm tổn thương cô ấy.
+领||nhận, lĩnh|他去领工资了。|Anh ấy đi lĩnh lương rồi.
+含||ngậm|他嘴里含着一块糖。|Trong miệng anh ấy ngậm một viên kẹo.
+投||bỏ (phiếu), đầu tư|我投了他一票。|Tôi bỏ cho anh ấy một phiếu.
+鼓||phồng lên|他鼓着嘴。|Anh ấy phồng miệng lên.
+派||cử, phái đi|公司派他去日本。|Công ty cử anh ấy đi Nhật.
+藏||cất giữ|家里藏着很多老照片。|Trong nhà cất giữ nhiều ảnh cũ.
+绕||quấn|她把线绕在手指上。|Cô ấy quấn sợi chỉ vào ngón tay.
+灰||màu xám|这件大衣是灰的。|Cái áo khoác này màu xám.
+结||thắt nút, nút thắt|鞋带打了一个结。|Dây giày thắt một cái nút.
+对象||người yêu|你有对象了吗？|Bạn có người yêu chưa?
+记录||kỷ lục|他打破了世界记录。|Anh ấy phá kỷ lục thế giới.
+分别||chia tay, xa cách|分别的时候，大家都哭了。|Lúc chia tay, mọi người đều khóc.
+单||tờ phiếu, hóa đơn|请把单给我看看。|Cho tôi xem tờ phiếu.
+方||hình vuông|这张桌子是方的。|Cái bàn này hình vuông.
+合||khép lại|书合着。|Cuốn sách khép lại.
+隔||ngăn cách|两家只隔一条街。|Hai nhà chỉ ngăn cách một con phố.
+青||màu xanh|山是青的，水是绿的。|Núi màu xanh, nước màu lục.
+讲究||chú trọng|他很讲究吃。|Anh ấy rất chú trọng chuyện ăn uống.
+代||thế hệ, đời|我们这一代人喜欢上网。|Thế hệ chúng tôi thích lên mạng.
+朝||triều đại|那个朝很强大。|Triều đại đó rất hùng mạnh.
+阵||cơn, trận|刚才下了一阵雨。|Vừa rồi có một cơn mưa.
+系||khoa (đại học)|我们系很大。|Khoa của chúng tôi rất lớn.
+治||chữa (bệnh)|医生治好了他的病。|Bác sĩ chữa khỏi bệnh cho anh ấy.
+配||xứng với, hợp|这条裤子配白衬衫很好看。|Cái quần này hợp với áo sơ mi trắng.
+赏||thưởng ngoạn, ngắm|我们一起赏月。|Chúng tôi cùng ngắm trăng.
+批||lô, tốp|公司来了一批新人。|Công ty có một tốp người mới đến.
+吵||cãi nhau|他们俩又吵起来了。|Hai người họ lại cãi nhau.
+漏||bỏ sót|你漏了一个字。|Bạn bỏ sót một chữ.
+化||tan chảy|雪化了。|Tuyết tan rồi.
+安装||cài đặt (phần mềm)|请先安装这个软件。|Xin cài đặt phần mềm này trước.
+断||gãy, đứt|绳子断了。|Sợi dây đứt rồi.
+抢||giành nhau|大家抢着买票。|Mọi người giành nhau mua vé.
+翻||lật úp, đổ|船翻了。|Thuyền bị lật úp.
+插||chen vào|你别插话。|Bạn đừng chen vào nói.
+摘||tháo, cởi (kính, mũ)|他摘下了眼镜。|Anh ấy tháo kính ra.
+填||điền|请在这里填名字。|Xin điền tên vào đây.
+拼||liều mạng, cố hết sức|他为了家人拼了。|Anh ấy liều mình vì gia đình.
+堵||chặn, bịt|大石头堵住了路。|Tảng đá lớn chặn mất đường.
+退||trả lại, hoàn (tiền)|我想退这件衣服。|Tôi muốn trả lại bộ đồ này.
+挤||chật, đông|地铁里很挤。|Trong tàu điện ngầm rất chật.
+沉||nặng|这个包很沉。|Cái túi này rất nặng.
+体会||cảm nhận, thể nghiệm|你能体会我的心情吗？|Bạn cảm nhận được tâm trạng của tôi không?
+毛病||bệnh, lỗi máy|我的车有点儿毛病。|Xe tôi bị lỗi máy một chút.
+念||đọc to|请念一下课文。|Xin đọc to bài khóa.
+紧||gấp, căng (thời gian)|时间很紧，快点吧。|Thời gian rất gấp, nhanh lên.
+浓||đậm, đặc|这杯茶很浓。|Cốc trà này rất đậm.
+齐||đủ, đông đủ|人都到齐了。|Mọi người đã đến đông đủ.
+迷||lạc (đường)|我在山里迷了路。|Tôi bị lạc đường trong núi.
+怪||trách|别怪他，是我的错。|Đừng trách anh ấy, là lỗi của tôi.
+大方||tự nhiên, không rụt rè|她说话很大方。|Cô ấy nói chuyện rất tự nhiên.
+娃娃||búp bê|她喜欢娃娃。|Cô bé thích búp bê.
+听话||ngoan, vâng lời|这个孩子很听话。|Đứa bé này rất ngoan.
+眼光||gu, con mắt nhìn|你的眼光真好。|Gu của bạn tốt thật.
+呆||ở lại|我在家呆了一天。|Tôi ở nhà cả ngày.
+酷||ngầu|他的车真酷。|Xe của anh ấy ngầu thật.
+科||khoa (bệnh viện)|这个科在二楼。|Khoa này ở tầng hai.
+粉||bột, phấn|把药磨成粉。|Nghiền thuốc thành bột.
+酱||tương|饺子要放点酱。|Sủi cảo phải cho chút tương.
+恶心||buồn nôn|我坐车会恶心。|Tôi đi xe bị buồn nôn.
+线||tuyến (tàu)|这条线很挤。|Tuyến này rất đông.
+编||bịa, bện|这个故事是他编的。|Câu chuyện này là anh ta bịa ra.
+皮||vỏ (quả)|这个皮很厚。|Cái vỏ này rất dày.
+印||dấu, vết in|纸上有个红印。|Trên giấy có một dấu đỏ.
+服||uống (thuốc)|这种药一天服三次。|Thuốc này ngày uống ba lần.
+协调||hài hòa|颜色搭配很协调。|Màu sắc phối rất hài hòa.
+教训||dạy dỗ, mắng|爸爸教训了他一顿。|Bố mắng dạy dỗ cậu ấy một trận.
+代理||đại lý|他是这个品牌的代理。|Anh ấy là đại lý của thương hiệu này.
+规范||đúng chuẩn, chuẩn mực|他的发音很规范。|Phát âm của anh ấy rất chuẩn.
+率||tỷ lệ|就业率很高，失败的率很低。|Tỷ lệ thất bại rất thấp.
+竖||dọc|这条线是竖的。|Đường này là đường dọc.
+刺||gai|花上有刺。|Trên hoa có gai.
+望||trông mong, mong|望你早日回来。|Mong bạn sớm trở về.
+钻||chui vào|猫钻到床下了。|Con mèo chui xuống gầm giường.
+顶||đội (trên đầu)|她头上顶着一个碗。|Cô ấy đội một cái bát trên đầu.
+端||bưng|服务员端来一盘菜。|Phục vụ bưng tới một đĩa thức ăn.
+属||cầm tinh (con giáp)|我属兔。|Tôi cầm tinh con thỏ.
+盛||thịnh, nở rộ|春天，花开得很盛。|Mùa xuân, hoa nở rộ.
+回头||lát nữa, sau đó|我们回头再聊。|Lát nữa chúng ta nói tiếp.
+待||đối xử|他待人很好。|Anh ấy đối xử với mọi người rất tốt.
+闪||né tránh|他往旁边一闪。|Anh ấy né sang bên cạnh.
+拐||bắt cóc|孩子被人拐走了。|Đứa trẻ bị người ta bắt cóc.
+镜头||cảnh quay|这个镜头拍了十次。|Cảnh quay này phải quay mười lần.
+一道||cùng nhau|我们一道去吧。|Chúng ta cùng nhau đi nhé.
+透||thấu, ướt đẫm|雨把衣服淋透了。|Mưa làm ướt đẫm quần áo.
+清||trong (nước)|这条河的水很清。|Nước con sông này rất trong.
+泡||bong bóng|水里有很多泡。|Trong nước có nhiều bong bóng.
+赖||đổ lỗi, đổ thừa|这事不能赖我。|Chuyện này không thể đổ lỗi cho tôi.
+上市||lên sàn chứng khoán|这家公司去年上市了。|Công ty này lên sàn chứng khoán năm ngoái.
+立||lập, thiết lập|他立了大功。|Anh ấy lập công lớn.
+搭||đi nhờ (xe)|我搭朋友的车去学校。|Tôi đi nhờ xe bạn đến trường.
+松||lỏng|鞋带松了。|Dây giày lỏng rồi.
+折||gập, gấp|把纸折一下。|Gấp tờ giấy lại.
+扎||buộc, tết (tóc)|她把头发扎起来。|Cô ấy buộc tóc lên.
+塞||tắc, kẹt|路上塞车了，路很塞。|Đường rất tắc.
+闭||nhắm (mắt)|请闭上眼睛。|Xin nhắm mắt lại.
+扣||cài (cúc)|把扣子扣好。|Cài cúc áo cho ngay ngắn.
+串||xiên (que)|我买了一串羊肉。|Tôi mua một xiên thịt cừu.
+招||tuyển (người)|我们公司在招人。|Công ty tôi đang tuyển người.
+免||miễn (phí)|老人免费，票免了。|Vé được miễn rồi.
+汇||chuyển (tiền)|我给家里汇了钱。|Tôi đã chuyển tiền về nhà.
+牢||nhà tù|他坐了三年牢。|Hắn ngồi tù ba năm.
+解||giải (bài)|这道题我不会解。|Bài này tôi không biết giải.
+冒||mạo (hiểm), liều|他冒着危险救人。|Anh ấy liều mình mạo hiểm cứu người.
+补||vá|妈妈在补衣服。|Mẹ đang vá quần áo.
+灭||tắt, dập (lửa)|火灭了。|Lửa tắt rồi.
+患||mắc (bệnh)|他患了重病。|Ông ấy mắc bệnh nặng.
+胃口||ham muốn ăn, sự ngon miệng|我今天没有胃口。|Hôm nay tôi không thấy ngon miệng.
+混||sống tạm bợ|他混了几年。|Anh ta sống tạm bợ mấy năm.
+愁||lo, rầu rĩ|他正为钱发愁，愁得睡不着。|Anh ấy lo đến mức không ngủ được.

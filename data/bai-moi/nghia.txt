@@ -2144,3 +2144,36 @@ ja|バドミントン|バドミントン|cầu lông
 ja|一か所|いっかしょ|một chỗ
 ja|建て直された|たてなおされた|được xây lại
 ja|表れる|あらわれる|thể hiện ra, lộ ra
+ja|二つ目|ふたつめ|cái thứ hai
+ja|タクシー代|タクシーだい|tiền taxi
+ja|待たされて|またされて|bị bắt phải đợi
+ja|浴びて|あびて|tắm, dội nước
+ja|もてなし||sự tiếp đãi
+ja|に従い|にしたがい|càng... càng, theo
+ja|濡れている|ぬれている|bị ướt
+ja|ばれた||bị lộ
+zh|药盒|yàohé|hộp thuốc
+zh|一具|yíjù|một (xác, bộ)
+en|alphabet|ˈælfəˌbet|bảng chữ cái
+en|alphabetical|ˌælfəˈbetɪkəl|theo thứ tự chữ cái
+en|cola|ˈkoʊlə|nước cola
+en|ten-dollar|ˌtenˈdɑːlər|mười đô la
+en|two-story|ˌtuːˈstɔːri|hai tầng
+en|creamy|ˈkriːmi|béo mịn như kem
+en|learners|ˈlɜːrnərz|người học
+en|palm|pɑːm|lòng bàn tay, cây cọ
+en|shampoo|ʃæmˈpuː|dầu gội
+en|three-hour|ˌθriːˈaʊər|ba tiếng
+en|hunters|ˈhʌntərz|thợ săn
+en|syllable|ˈsɪləbəl|âm tiết
+en|weaves|wiːvz|dệt
+en|grinds|ɡraɪndz|nghiền
+en|panda|ˈpændə|gấu trúc
+en|drones|droʊnz|máy bay không người lái
+en|korea|kəˈriːə|Hàn Quốc
+en|queen's|kwiːnz|của nữ hoàng
+en|thread|θred|sợi chỉ
+en|lieu|luː|thay cho (in lieu of)
+en|warrior|ˈwɔːriər|chiến binh
+en|eighth|eɪtθ|thứ tám
+en|sickness|ˈsɪknəs|sự ốm đau

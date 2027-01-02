@@ -61,3 +61,6 @@ np: must / mustn't
 # Đời sống quanh ta
 chude: Xã hội và văn hóa; Khoa học và công nghệ; Pháp luật và chính trị; *
 cau: ~
+# (chia vào các bài có sẵn)
+moi: 1
+np: have / has ;; have got / has got ;; my / your / his / her / our / their ;; mine / yours / his / hers / ours / theirs ;; Danh từ số nhiều (-s / -es / bất quy tắc) ;; How much / How many ;; How often / How long / How far ;; with / without ;; next to / between / behind / in front of ;; can't / couldn't ;; Would you like ...? ;; too / also / either (cũng) ;; very / really / quite

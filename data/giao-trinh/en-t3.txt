@@ -70,3 +70,6 @@ np: must have / may have + V3 ;; should have + V3
 chude: *
 cau: ~
 np: not only ... but also ;; either ... or / neither ... nor ;; the more ... the more
+# (chia vào các bài có sẵn)
+moi: 1
+np: wish / if only + thì quá khứ ;; used to vs. would ;; see / hear / watch + O + V(-ing) ;; get + tính từ / so sánh hơn ;; allow / let / permit ;; It's worth + V-ing ;; can't help + V-ing ;; It's no use / There's no point + V-ing ;; spend + thời gian / tiền + V-ing ;; even if / even though ;; until / not ... until ;; neither / so + trợ động từ + S
