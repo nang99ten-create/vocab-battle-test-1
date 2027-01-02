@@ -74,7 +74,7 @@ window.CT = {};
     vao(cha, VL, { bong = true, nhan = true } = {}) { const G = this.xuat(), A = []; for (const m in G) { const o = new T.Mesh(G[m], VL[m] || VL.son); o.castShadow = bong && m !== 'kinh'; o.receiveShadow = nhan; o.name = m; cha.add(o); A.push(o); } return A; }
   }
   const kho = new Map(), hinhTru = (a, b, h, n) => { const k = [a, b, h, n].join(); let g = kho.get(k); if (!g) { g = new T.CylinderGeometry(a, b, h, n); kho.set(k, g); if (kho.size > 400) kho.clear(); } return g; };
-  CT.Khoi = Khoi; CT.hinhTru = hinhTru; CT.cauG = new T.SphereGeometry(1, 16, 10); CT.nuaCau = new T.SphereGeometry(1, 18, 8, 0, PI * 2, 0, PI / 2);
+  CT.Khoi = Khoi; CT.hinhTru = hinhTru; CT.cauG = new T.SphereGeometry(1, 16, 10); CT.nuaCau = new T.SphereGeometry(1, 12, 5, 0, PI * 2, 0, PI / 2); /* quả, hoa: nhỏ mà nhiều nên để ít mặt */ const quaG = [[5, 3], [6, 4], [8, 5]].map(q => new T.SphereGeometry(1, ...q)); Object.defineProperty(CT, 'quaG', { get: () => quaG[CT.muc ?? 2] });
 
   /* lưới từ hàm P(u,v) -> [x,y,z] */
   CT.luoi = (P, nu, nv) => { const p = [], u = [], I = []; for (let i = 0; i <= nu; i++) for (let j = 0; j <= nv; j++) { p.push(...P(i / nu, j / nv)); u.push(i / nu * 4, j / nv * 4); } for (let i = 0; i < nu; i++) for (let j = 0; j < nv; j++) { const a = i * (nv + 1) + j, b = a + 1, c = a + nv + 1, d = c + 1; I.push(a, c, b, b, c, d); } const g = new BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(p, 3)); g.setAttribute('uv', new T.Float32BufferAttribute(u, 2)); g.setIndex(I); g.computeVertexNormals(); return g; };
