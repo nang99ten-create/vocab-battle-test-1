@@ -37,7 +37,7 @@
 @media(max-width:640px),(max-height:460px){#nt .ntlopbd{width:900px}#nt .ntkhung canvas{width:100%}}
 
 /* kiểu vẽ mịn: hình không còn là ô vuông nên không ép điểm ảnh */
-#nt canvas.ntsan{image-rendering:auto;transform:none}#nt .hv,#nt .cdung,#nt img{image-rendering:auto}
+#nt canvas.ntsan{image-rendering:pixelated;transform:none}#nt .hv,#nt .cdung,#nt img{image-rendering:pixelated}
 #nt .ntzoom{position:absolute;left:max(10px,env(safe-area-inset-left));bottom:max(14px,env(safe-area-inset-bottom));display:grid;gap:6px;z-index:2}
 #nt .ntzoom button{width:44px;height:44px;display:grid;place-items:center;font-size:20.7px;line-height:1;color:#ffe9b8;cursor:pointer;padding:0}
 #nt .ntzoom button:disabled{opacity:.4;cursor:default}

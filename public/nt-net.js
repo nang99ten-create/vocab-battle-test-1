@@ -3,13 +3,15 @@
  * Khi chạy trong Worker, tệp này nhận việc { k: 'hinh', ten, a } hoặc { k: 'mang', ... } rồi trả điểm ảnh, nên màn hình không khựng. */
 (function (goc, tao) { const x = tao(goc); if (typeof module === 'object' && module.exports) module.exports = x; else goc.NTNet = x; })(typeof self !== 'undefined' ? self : this, function (goc) {
   'use strict';
-  const nap = () => goc.NTCo || require('./nt-co.js'); let CO = null, R, H, mem, tron, N1, N2, N3, N4, hs, kep, LON = null, TUYET, CAT, CO9;
-  function sanSang() { if (CO) return; CO = nap(); ({ R, H, mem, tron, N1, N2, N3, N4, hs, kep } = CO); LON = CO.nhieu(21, 62); TUYET = H('8a93ad a9b3c8 c4cddd dbe2ee ebf0f7 ffffff'); CAT = H('b98a56 d6ab72 ecc98d f6dda6 fcecc4 ffffff'); CO9 = [R.co, H('1b5a3c 28753c 3f9a3e 5eb342 8acc4d c2e56c'), H('6e4420 9c6826 bd8a30 d6a63c eac258 f8df8c'), H('7a90b6 a6b8d6 c9d7ea e0e9f5 f0f5fb ffffff')]; }
+  const nap = () => goc.NTCo || require('./nt-co.js'); let CO = null, R, H, mem, mem9, tron, N1, N2, N3, N4, hs, kep, LON = null, TUYET, CAT, CO9;
+  function sanSang() { if (CO) return; CO = nap(); ({ R, H, mem: mem9, tron, N1, N2, N3, N4, hs, kep } = CO); mem = mem9; LON = CO.nhieu(21, 62); TUYET = H('8a93ad a9b3c8 c4cddd dbe2ee ebf0f7 ffffff'); CAT = H('b98a56 d6ab72 ecc98d f6dda6 fcecc4 ffffff'); CO9 = [R.co, H('1b5a3c 28753c 3f9a3e 5eb342 8acc4d c2e56c'), H('6e4420 9c6826 bd8a30 d6a63c eac258 f8df8c'), H('7a90b6 a6b8d6 c9d7ea e0e9f5 f0f5fb ffffff')]; }
   const nhat = (c, t) => tron(c, 0xffffff, t);
   /* loai(x, y): loại đất ở điểm bản đồ (0 cỏ, 1 đường đất, 2 nước, 3 cát, 4 sân đá, 5 sàn gỗ, 6 ruộng, 7 đường đá, 9 tối). x0, y0: góc trái trên. w, h: cỡ. mua: mùa.
    * o: { co: dải màu mặt đất loại 0, kieu: 0 cỏ, 1 cát, 2 tuyết } cho các đảo */
   function mangMin(loai, x0, y0, w, h, K, mua, o = {}) {
-    sanSang(); const V = 6, SW = w + V * 2, SH = h + V * 2, L = new Uint8Array(SW * SH), W = w * K, H9 = h * K, u = new Uint32Array(W * H9), G = o.co || CO9[mua], kieu = o.kieu ?? (mua === 3 ? 2 : 0), tu = mua === 3 && !o.co, D9 = tu ? TUYET.map((c, i) => tron(R.dat[i], c, i === 5 ? 1 : .5)) : R.dat, LU = tu ? R.luong.map(c => tron(c, 0xb8c0d8, .35)) : null;
+    sanSang(); /* K = 1 là pixel thật: mỗi dải màu chỉ dùng nấc chẵn và nấc nửa, không có chuyển màu mềm */
+    mem = K > 1 ? mem9 : (T, v) => { const n = T.length - 1, q = Math.round(kep(v, 0, n) * 2) / 2, i = Math.floor(q); return q === i ? T[i] : tron(T[i], T[i + 1], .5); };
+    const V = 6, SW = w + V * 2, SH = h + V * 2, L = new Uint8Array(SW * SH), W = w * K, H9 = h * K, u = new Uint32Array(W * H9), G = o.co || CO9[mua], kieu = o.kieu ?? (mua === 3 ? 2 : 0), tu = mua === 3 && !o.co, D9 = tu ? TUYET.map((c, i) => tron(R.dat[i], c, i === 5 ? 1 : .5)) : R.dat, LU = tu ? R.luong.map(c => tron(c, 0xb8c0d8, .35)) : null;
     for (let y = 0; y < SH; y++) for (let x = 0; x < SW; x++) L[y * SW + x] = loai(x0 + x - V + .5, y0 + y - V + .5);
     /* độ chiếm chỗ của từng loại quanh mỗi điểm, làm mờ nhẹ để mép cong mượt */
     const CL = [...new Set(L)], F = {}; for (const c of CL) { const a = new Float32Array(SW * SH), b = new Float32Array(SW * SH); for (let i = 0; i < a.length; i++) a[i] = L[i] === c ? 1 : 0; for (let lan = 0; lan < 2; lan++) { for (let y = 0; y < SH; y++) for (let x = 0; x < SW; x++) { const i = y * SW + x; b[i] = (a[i] * 2 + a[y * SW + Math.max(0, x - 1)] + a[y * SW + Math.min(SW - 1, x + 1)]) / 4; } for (let y = 0; y < SH; y++) for (let x = 0; x < SW; x++) { const i = y * SW + x; a[i] = (b[i] * 2 + b[Math.max(0, y - 1) * SW + x] + b[Math.min(SH - 1, y + 1) * SW + x]) / 4; } } F[c] = a; }
