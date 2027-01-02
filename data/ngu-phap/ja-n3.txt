@@ -182,3 +182,17 @@ Dù có cũng (văn nói)|今[いま] から 行っ[いっ] たって 、 間に
 Không phải cứ vì thế mà|高い[たかい] から と いっ て 、 いい 物[もの] と は 限らない[かぎらない] 。|Không phải cứ đắt là đồ tốt.|Vì đắt nên chắc là đồ tốt.|Đồ tốt nên mới đắt.|Đồ rẻ thì không tốt.
 # 〜なんか・〜なんて
 Tỏ ý coi nhẹ hoặc bất ngờ|彼[かれ] が 負ける[まける] なんて 、 信じられない[しんじられない] 。|Anh ấy mà thua thì thật không tin nổi.|Anh ấy không tin mình thua.|Tôi tin anh ấy sẽ thua.|Anh ấy thua nên không ai tin.
+# 〜に慣れる
+Quen với điều gì|日本[にほん] の 生活[せいかつ] に 慣れました[なれました] 。|Tôi đã quen với cuộc sống ở Nhật.|Tôi chán cuộc sống ở Nhật.|Tôi chưa từng sống ở Nhật.|Tôi muốn sống ở Nhật.
+# 〜ようになっている
+Được thiết kế, sắp đặt để tự như thế|ドア は 自動[じどう] で 閉まる[しまる] よう に なっている 。|Cửa được làm để tự động đóng.|Cửa bị hỏng nên không đóng.|Tôi phải đóng cửa.|Cửa đang mở.
+# 〜てもしょうがない
+Có làm cũng chẳng ích gì|今[いま] 、 後悔[こうかい] して も しょうが ない 。|Bây giờ hối hận cũng chẳng ích gì.|Bây giờ tôi hối hận vô cùng.|Bây giờ phải hối hận.|Tôi không hề hối hận.
+# 〜とは思わなかった
+Không ngờ là|こんなに 高い[たかい] と は 思わなかった[おもわなかった] 。|Không ngờ lại đắt thế này.|Tôi nghĩ nó không đắt lắm.|Tôi biết trước là đắt.|Đắt thế này thì đừng mua.
+# 〜なくてはならない・〜なきゃ
+Phải làm gì|もう 帰らなきゃ[かえらなきゃ] 。|Tôi phải về rồi.|Tôi không về đâu.|Tôi đã về rồi.|Tôi không cần về.
+# 〜ちゃう・〜じゃう
+Lỡ, làm hết (nói tắt của 〜てしまう)|宿題[しゅくだい] を 忘れちゃった[わすれちゃった] 。|Tôi lỡ quên bài tập mất rồi.|Tôi không quên bài tập.|Tôi định quên bài tập.|Tôi làm xong bài tập rồi.
+# 〜ておいて良かった
+May mà đã làm sẵn|傘[かさ] を 持ってきておいて良かった[もってきておいてよかった] 。|May mà tôi đã mang sẵn ô.|Giá mà tôi mang ô.|Tôi quên mang ô.|Mang ô cũng vô ích.

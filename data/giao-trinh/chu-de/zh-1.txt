@@ -43,7 +43,7 @@
 也	yě	cũng
 吗	ma	không? (trợ từ hỏi)
 # Bài 5: Tên và bạn bè
-叫	jiào	gọi, tên là
+叫	jiào	tên là		OFYz
 什么	shénme	cái gì
 谁	shéi	ai
 的	de	của (trợ từ)
@@ -91,7 +91,7 @@
 多少	duōshao	bao nhiêu
 岁	suì	tuổi
 个	gè	cái, chiếc (lượng từ)
-口	kǒu	miệng, nhân khẩu
+口	kǒu	cái miệng		PkTp
 本	běn	quyển, cuốn (lượng từ)
 第	dì	thứ (số thứ tự)
 # Bài 9: Cái này, ở đâu (1)
@@ -117,8 +117,8 @@
 都	dōu	đều
 和	hé	và, với
 里	lǐ	bên trong
-上	shàng	trên, lên
-下	xià	dưới, xuống
+上	shàng	trên		h0zz
+下	xià	dưới		Ref3
 前	qián	trước, phía trước
 后	hòu	sau, phía sau
 外	wài	bên ngoài, ngoài
@@ -132,9 +132,9 @@
 明天	míngtiān	ngày mai
 昨天	zuótiān	hôm qua
 年	nián	năm
-月	yuè	tháng, mặt trăng
+月	yuè	tháng		_7N8
 日	rì	ngày, mặt trời
-号	hào	số, ngày (trong tháng)
+号	hào	ngày (trong tháng)		qVsV
 今年	jīnnián	năm nay
 明年	míngnián	sang năm
 去年	qùnián	năm ngoái
@@ -145,7 +145,7 @@
 # Bài 12: Mấy giờ rồi
 现在	xiànzài	bây giờ
 点	diǎn	giờ (đồng hồ), điểm
-分	fēn	phút, chia
+分	fēn	phút (thời gian)		1LEV
 分钟	fēnzhōng	phút (khoảng thời gian)
 小时	xiǎoshí	tiếng, giờ đồng hồ
 时间	shíjiān	thời gian
@@ -162,11 +162,11 @@
 # Bài 13: Đồ ăn, đồ uống
 吃	chī	ăn
 喝	hē	uống
-想	xiǎng	nghĩ, muốn, nhớ
-要	yào	muốn, cần
+想	xiǎng	nghĩ, muốn		7xPd
+要	yào	muốn		M86n
 米饭	mǐfàn	cơm trắng
 饭	fàn	cơm, bữa ăn
-菜	cài	rau, món ăn
+菜	cài	rau		IxBJ
 苹果	píngguǒ	quả táo
 水果	shuǐguǒ	trái cây
 牛奶	niúnǎi	sữa bò
@@ -208,7 +208,7 @@
 说话	shuōhuà	nói chuyện
 读书	dúshū	đọc sách, học
 # Bài 15: Biết, có thể, thích
-会	huì	biết, sẽ
+会	huì	biết		l55C
 能	néng	có thể, năng lực
 可以	kěyǐ	có thể, được
 喜欢	xǐhuan	thích
@@ -221,7 +221,7 @@
 给	gěi	cho
 住	zhù	ở, sống
 坐	zuò	ngồi
-开	kāi	mở, lái (xe)
+开	kāi	lái (xe)		fUTr
 玩	wán	chơi
 唱	chàng	hát
 歌	gē	bài hát
@@ -243,12 +243,12 @@
 商店	shāngdiàn	cửa hàng
 超市	chāoshì	siêu thị
 书店	shūdiàn	hiệu sách
-饭店	fàndiàn	khách sạn, nhà hàng
+饭店	fàndiàn	nhà hàng		PLBC
 电影院	diànyǐngyuàn	rạp chiếu phim
 英语	Yīngyǔ	tiếng Anh
 # Bài 17: Mua sắm
 钱	qián	tiền
-块	kuài	tệ (tiền), miếng
+块	kuài	tệ (tiền)		-PGu
 元	yuán	đồng (tiền tệ)
 买	mǎi	mua
 卖	mài	bán
@@ -258,7 +258,7 @@
 东西	dōngxi	đồ vật
 衣服	yīfu	quần áo
 穿	chuān	mặc, đi (giày)
-件	jiàn	chiếc, việc (lượng từ)
+件	jiàn	chiếc		dB8o
 多	duō	nhiều
 少	shǎo	ít
 一些	yìxiē	một số, một ít
@@ -327,3 +327,49 @@
 它们	tāmen	chúng nó
 们	men	những (chỉ số nhiều)
 喂	wèi	a lô, này
+# Bài 23: Mở rộng: Nhiều nghĩa
+叫	jiào	gọi, kêu
+口	kǒu	nhân khẩu (đếm người nhà)
+会	huì	sẽ
+开	kāi	mở (họp, tiệc)
+月	yuè	mặt trăng
+号	hào	số (phòng, nhà)
+想	xiǎng	nhớ (ai)
+要	yào	cần, mất (thời gian)
+菜	cài	món ăn
+块	kuài	miếng, cục
+件	jiàn	việc (đếm việc)
+上	shàng	lên (xe, tàu)
+下	xià	xuống
+分	fēn	chia, tách
+饭店	fàndiàn	khách sạn
+# Bài 24: Mở rộng: Đời sống hằng ngày
+可乐	kělè	coca, nước cola
+汉堡	hànbǎo	bánh hamburger
+披萨	pīsà	bánh pizza
+冰淇淋	bīngqílín	kem
+拜拜	báibái	bái bai, tạm biệt
+宝宝	bǎobao	em bé, bé yêu
+微信	wēixìn	WeChat
+超人	chāorén	siêu nhân
+机器猫	jīqìmāo	mèo máy Doraemon
+草莓	cǎoméi	dâu tây
+# Bài 25: Mở rộng: Câu nói thường gặp
+真的	zhēnde	thật, thật sự
+每天	měitiān	mỗi ngày
+每年	měinián	mỗi năm
+女孩	nǚhái	cô gái
+男孩	nánhái	cậu bé, con trai
+小孩	xiǎohái	trẻ con
+家里	jiālǐ	trong nhà
+回家	huíjiā	về nhà
+吃饭	chīfàn	ăn cơm
+今晚	jīnwǎn	tối nay
+昨晚	zuówǎn	tối qua
+看到	kàndào	nhìn thấy
+听到	tīngdào	nghe thấy
+还有	háiyǒu	còn có, với lại
+多久	duōjiǔ	bao lâu
+没什么	méishénme	không có gì
+快点	kuàidiǎn	nhanh lên
+有人	yǒurén	có người

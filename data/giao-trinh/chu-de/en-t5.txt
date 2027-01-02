@@ -15,7 +15,7 @@ entrée	ˈɑːntreɪ	món chính
 mask	mæsk	mặt nạ, khẩu trang
 shield	ʃiːld	tấm khiên, che chắn
 polish	ˈpɑːlɪʃ	đánh bóng
-nail	neɪl	móng, đinh
+nail	neɪl	đinh		5DyS
 copper	ˈkɒpə(r)	đồng (kim loại)
 icon	ˈaɪkɒn	biểu tượng
 dot	dɒt	dấu chấm
@@ -24,20 +24,20 @@ sterling	ˈstɜːlɪŋ	đồng bảng Anh
 trim	trɪm	cắt tỉa
 elegant	ˈeləɡənt	thanh lịch
 fringe	frɪndʒ	rìa, mép
-vest	vest	áo ghi-lê, trao quyền
+vest	vest	áo ghi-lê		Bue9
 textile	ˈtekstaɪl	dệt may
 lessor	leˈsɔː(r)	bên cho thuê
 accessory	ækˈsesəri	phụ kiện
-loom	luːm	hiện ra lờ mờ, khung cửi
+loom	luːm	hiện ra lờ mờ		ueQk
 # Bài 3: Nhà cửa và đồ dùng
 macroeconomic	ˌmækroʊekəˈnɑːmɪk	thuộc kinh tế vĩ mô
 deck	dek	boong tàu, sàn gỗ
-booth	buːθ	gian hàng, buồng
+booth	buːθ	gian hàng		Vvmd
 ceiling	ˈsiːlɪŋ	trần nhà
 pad	pæd	miếng đệm, tập giấy
 spa	spɑː	suối khoáng, spa
 rack	ræk	giá để đồ
-stall	stɔːl	quầy hàng, chết máy
+stall	stɔːl	quầy hàng		eBrh
 sauna	ˈsɔːnə	phòng xông hơi
 compartment	kəmˈpɑːrtmənt	ngăn, khoang
 restroom	ˈreˌstruːm	phòng vệ sinh
@@ -63,7 +63,7 @@ bondholder	ˈbɑːndˌhoʊldɜː	người giữ trái phiếu
 cure	kjʊə(r)	chữa khỏi
 oral	ˈɔːrəl	bằng miệng
 removal	rɪˈmuːvəl	sự loại bỏ, dọn đi
-organ	ˈɔːɡən	cơ quan nội tạng, đàn organ
+organ	ˈɔːɡən	cơ quan nội tạng		zoQZ
 healthcare	ˈhelθˌker	chăm sóc sức khỏe
 prevention	prɪˈvenʃn	sự phòng ngừa
 physician	fəˈzɪʃən	bác sĩ (trang trọng)
@@ -107,13 +107,13 @@ excursion	ɪkˈskɜːrʒən	chuyến du ngoạn
 walkway	ˈwɔːˌkweɪ	lối đi bộ
 concierge	ˌkɑːnsiˈerʒ	nhân viên hỗ trợ khách
 # Bài 8: Động vật và cây cối
-mill	mɪl	nhà máy, cối xay
+mill	mɪl	nhà máy		7WAf
 cheat	tʃiːt	gian lận, lừa
 artificial	ˌɑːtɪˈfɪʃl	nhân tạo
 macro	ˈmækrəʊ	vĩ mô
 lure	lʊə(r)	dụ dỗ
 # Bài 9: Tiền bạc và mua bán (1)
-premium	ˈpriːmiəm	phí bảo hiểm, cao cấp
+premium	ˈpriːmiəm	phí bảo hiểm		az5V
 tier	tɪə(r)	bậc, tầng
 auction	ˈɑːkʃən	cuộc đấu giá
 toll	toʊl	phí cầu đường
@@ -146,7 +146,7 @@ firework	ˈfaɪrˌwɜːrk	pháo hoa
 # Bài 11: Trường học và học tập
 institute	ˈɪnstəˌtuːt	viện, học viện		8EUu
 diversification	daɪˌvɜːsɪfɪˈkeɪʃn	sự đa dạng hóa
-faculty	ˈfækəlti	khoa, đội ngũ giảng viên
+faculty	ˈfækəlti	đội ngũ giảng viên		dsSa
 mentor	ˈmenˌtɔːr	người cố vấn
 tuition	tjuːˈɪʃən	học phí
 scholarship	ˈskɑːlərˌʃɪp	học bổng
@@ -187,7 +187,7 @@ script	skrɪpt	kịch bản phim, chữ viết
 consent	kənˈsent	ưng thuận
 ma'am	mæm	quý bà (xưng hô)
 conglomerate	kənˈɡlɒmərət	tập đoàn
-accent	əkˈsent	giọng, trọng âm
+accent	əkˈsent	giọng		KO3x
 echo	ˈekəʊ	tiếng vang, lặp lại
 translation	trænzˈleɪʃən	bản dịch
 reminder	riˈmaɪndər	lời nhắc nhở
@@ -258,8 +258,8 @@ exceptional	ɪkˈsepʃənəl	ngoại lệ, xuất sắc
 # Bài 17: Khoa học và công nghệ (1)
 tech	tek	công nghệ (viết tắt)
 acid	ˈæsɪd	axit
-assembly	əˈsembli	sự lắp ráp, cuộc họp		ZTnR
-superior	suːˈpɪriər	vượt trội, cấp trên		EhIG
+assembly	əˈsembli	sự lắp ráp		ZTnR
+superior	suːˈpɪriər	vượt trội		EhIG
 statistics	stəˈtɪstɪks	số liệu thống kê
 subordinate	səˈbɔːdɪnət	cấp dưới
 patent	ˈpætənt	bằng sáng chế
@@ -267,7 +267,7 @@ hardware	ˈhɑːrˌdwer	phần cứng
 setup	ˈsetʌp	sự thiết lập
 contractual	kənˈtræktʃuːəl	theo hợp đồng
 chemistry	ˈkeməstri	hóa học
-fiber	ˈfaɪbə(r)	chất xơ, sợi
+fiber	ˈfaɪbə(r)	chất xơ		1SCH
 spam	spæm	thư rác
 spectrum	ˈspektrəm	quang phổ, phạm vi
 vacuum	ˈvækjuːm	hút bụi, chân không
@@ -276,7 +276,7 @@ wireless	ˈwaɪrlɪs	không dây
 comply	kəmˈplaɪ	tuân thủ
 punish	ˈpʌnɪʃ	trừng phạt
 interact	ˌɪntərˈækt	tương tác
-forge	fɔːdʒ	rèn, giả mạo
+forge	fɔːdʒ	giả mạo		5WYC
 applicable	ˈæpləkəbəl	có thể áp dụng
 inclusion	ɪnˈkluːʒn	sự bao gồm
 pact	pækt	hiệp ước		tS_y
@@ -304,7 +304,7 @@ spur	spɜː(r)	khích lệ, cựa giày
 facilitate	fəˈsɪləˌteɪt	tạo thuận lợi
 align	əˈlaɪn	căn chỉnh
 revision	riˈvɪʒən	sự sửa đổi
-circulation	ˈsɜːrkjəˌleɪʃən	sự lưu thông, số phát hành
+circulation	ˈsɜːrkjəˌleɪʃən	số phát hành		5u6D
 retention	rɪˈtenʃn	sự giữ lại
 effectiveness	ɪˈfektɪvnəs	tính hiệu quả
 maximize	ˈmæksəˌmaɪz	tối đa hóa
@@ -451,10 +451,10 @@ repertoire	ˈrepətwɑː(r)	vốn tiết mục
 renown	rɪˈnaʊn	sự nổi tiếng
 # Bài 27: Khoa học và công nghệ (2)
 probe	prəʊb	thăm dò
-spark	spɑːk	tia lửa, châm ngòi
+spark	spɑːk	tia lửa		6nn3
 graphics	ˈɡræfɪks	đồ họa
 mechanical	məˈkænɪkəl	thuộc cơ khí
-tablet	ˈtæblət	viên thuốc, máy tính bảng
+tablet	ˈtæblət	máy tính bảng		jJwc
 static	ˈstætɪk	tĩnh
 protocol	ˈprəʊtəkɒl	nghi thức, giao thức
 receiver	rɪˈsiːvə(r)	người nhận, ống nghe
@@ -472,7 +472,7 @@ gasoline	ˈɡæsəˌliːn	xăng
 # Bài 28: Hợp tác và quan hệ (2)
 assemble	əˈsembəl	lắp ráp
 enact	ɪˈnækt	ban hành
-contend	kənˈtend	tranh đua, cho rằng
+contend	kənˈtend	tranh đua		Af42
 transparency	trænsˈpærənsi	tính minh bạch
 coordination	koʊˌɔːrdɪˈneɪʃən	sự phối hợp
 intervene	ˌɪntəˈviːn	can thiệp
@@ -483,7 +483,7 @@ uncover	ʌnˈkʌvə(r)	khám phá, phơi bày
 consortium	kənˈsɔːtiəm	tập đoàn liên danh
 safeguard	ˈseɪfɡɑːd	bảo vệ, biện pháp an toàn
 prosecute	ˈprɒsɪkjuːt	truy tố
-reconcile	ˈrekənsaɪl	hòa giải, đối chiếu
+reconcile	ˈrekənsaɪl	đối chiếu		OEWr
 conditional	kənˈdɪʃənl	có điều kiện
 entail	ɪnˈteɪl	kéo theo, đòi hỏi
 amuse	əˈmjuːz	làm vui
@@ -689,7 +689,7 @@ amortize	ˈæmɜːˌtɑːɪz	trả dần (nợ)
 computerize	kəmˈpjuːtəˌrɑːɪz	tin học hóa
 # Bài 37: Pháp luật và chính trị (2)
 exile	ˈeksaɪl	lưu đày
-conviction	kənˈvɪkʃn	niềm tin chắc, sự kết án
+conviction	kənˈvɪkʃn	niềm tin chắc		52gb
 diplomatic	ˌdɪpləˈmætɪk	thuộc ngoại giao
 legislature	ˈledʒɪsleɪtʃə(r)	cơ quan lập pháp
 militia	məˈlɪʃə	dân quân
@@ -752,3 +752,102 @@ bureaucratic	ˌbjʊərəˈkrætɪk	quan liêu
 bureaucrat	ˈbjʊərəkræt	quan chức
 liberalization	ˌlɪbrəlaɪˈzeɪʃn	sự tự do hóa
 policymaker	ˈpɑːləsiˌmeɪkər	nhà hoạch định chính sách
+# Bài 40: Mở rộng: Nhiều nghĩa
+minute	ˈmɪnət	biên bản cuộc họp
+subject	səbˈdʒekt	phải chịu, tùy thuộc
+wear	wer	mòn, làm mòn
+company	ˈkʌmpəˌniː	sự bầu bạn
+account	əˈkaʊnt	lời kể, bản tường thuật
+game	ɡeɪm	con mồi, thú săn
+ground	ɡraʊnd	lý do, căn cứ
+lead	led	chì
+nail	neɪl	móng tay
+pool	puːl	góp chung
+practice	ˈpræktəs	phòng khám, văn phòng luật
+respect	rɪˈspekt	phương diện, khía cạnh
+return	rɪˈtɜːrn	lợi nhuận, tiền lời
+school	skuːl	đàn cá
+sound	saʊnd	vững chắc, hợp lý
+trade	treɪd	nghề (thủ công)
+appointment	əˈpɔɪntmənt	sự bổ nhiệm
+attend	əˈtend	chăm sóc, lo liệu
+contract	kənˈtrækt	co lại
+desert	dɪˈzɜːrt	bỏ rơi, rời bỏ
+engage	enˈɡeɪdʒ	thuê, tuyển dụng
+maintain	meɪnˈteɪn	khẳng định, quả quyết
+mass	mæs	thánh lễ
+novel	ˈnɑːvəl	mới lạ
+forge	fɔːdʒ	rèn, tôi luyện
+contend	kənˈtend	cho rằng, khẳng định
+reconcile	ˈrekənsaɪl	hòa giải
+accent	əkˈsent	trọng âm
+premium	ˈpriːmiəm	cao cấp
+turnover	ˈtɜːrˌnoʊvər	tỷ lệ nhân viên nghỉ việc
+conviction	kənˈvɪkʃn	sự kết án
+assembly	əˈsembli	cuộc họp, hội đồng
+superior	suːˈpɪriər	cấp trên
+fiber	ˈfaɪbə(r)	sợi (vải, quang)
+spark	spɑːk	châm ngòi, khơi dậy
+tablet	ˈtæblət	viên thuốc
+vest	vest	trao quyền
+loom	luːm	khung cửi
+booth	buːθ	buồng (điện thoại, chụp ảnh)
+stall	stɔːl	chết máy
+organ	ˈɔːɡən	đàn organ
+faculty	ˈfækəlti	khoa (đại học)
+circulation	ˈsɜːrkjəˌleɪʃən	sự lưu thông (máu)
+mill	mɪl	cối xay
+# Bài 41: Mở rộng: Xã hội và pháp luật
+bribery	ˈbraɪbəri	nạn hối lộ
+imprisonment	ˌɪmˈprɪzənmənt	sự bỏ tù
+burglary	ˈbərɡləri	vụ trộm đột nhập
+harassment	hərˈæsmənt	sự quấy rối
+humanitarian	ˌjuːˌmænəˈteriən	nhân đạo
+solidarity	ˌsɑːləˈderəti	tình đoàn kết
+censorship	ˈsensərˌʃɪp	sự kiểm duyệt
+custody	ˈkəstədi	quyền nuôi con
+amnesty	ˈæmnəsti	sự ân xá
+plea	pliː	lời cầu xin, lời biện hộ
+# Bài 42: Mở rộng: Khoa học và môi trường
+ecosystem	ˈiːkoʊˌsɪstəm	hệ sinh thái
+habitat	ˈhæbəˌtæt	môi trường sống
+fossil	ˈfɑːsəl	hóa thạch
+erosion	ɪˈroʊʒən	sự xói mòn
+endangered	ɪnˈdeɪndʒərd	có nguy cơ tuyệt chủng
+extinction	ɪkˈstɪŋʃən	sự tuyệt chủng
+gravity	ˈɡrævɪti	trọng lực
+telescope	ˈteləˌskoʊp	kính thiên văn
+friction	ˈfrɪkʃən	ma sát
+velocity	vəˈlɑːsəti	vận tốc
+radiation	ˌreɪdiˈeɪʃən	bức xạ, phóng xạ
+antibiotic	ˌæntibaɪˈɑːtɪk	thuốc kháng sinh
+# Bài 43: Mở rộng: Tính chất và trạng thái
+absurd	əbˈsərd	vô lý, phi lý
+arrogant	ˈerəɡənt	kiêu ngạo
+humble	ˈhəmbəl	khiêm tốn
+ignorant	ˈɪɡnərənt	thiếu hiểu biết
+intimate	ˈɪnɪmət	thân mật, riêng tư
+magnificent	mæɡˈnɪfɪsənt	tráng lệ, nguy nga
+notorious	noʊˈtɔːriəs	khét tiếng
+obsolete	ˌɑːbsəˈliːt	lỗi thời
+profound	proʊˈfaʊnd	sâu sắc
+ruthless	ˈruːθləs	tàn nhẫn
+tragic	ˈtrædʒɪk	bi thảm
+vicious	ˈvɪʃəs	hung dữ, độc ác
+wicked	ˈwɪkəd	xấu xa, gian ác
+dense	dens	dày đặc
+immense	ˌɪˈmens	mênh mông, bao la
+eternal	ɪˈtərnəl	vĩnh cửu
+# Bài 44: Mở rộng: Thế giới và lịch sử
+civilization	ˌsɪvəlɪˈzeɪʃən	nền văn minh
+warfare	ˈwɔːrˌfer	chiến tranh, chiến sự
+slavery	sˈleɪvəri	chế độ nô lệ
+propaganda	ˌprɑːpəˈɡændə	sự tuyên truyền
+peninsula	pəˈnɪnsələ	bán đảo
+metropolitan	ˌmetrəˈpɑːlətən	thuộc đô thị lớn
+orbit	ˈɔːrbət	quỹ đạo
+galaxy	ˈɡæləksi	dải ngân hà, thiên hà
+expedition	ˌekspəˈdɪʃən	cuộc thám hiểm
+reign	reɪn	triều đại, trị vì
+patrol	pəˈtroʊl	tuần tra
+toxic	ˈtɑːksɪk	độc hại

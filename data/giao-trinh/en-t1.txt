@@ -61,3 +61,28 @@ np: must / mustn't
 # Đời sống quanh ta
 chude: Xã hội và văn hóa; Khoa học và công nghệ; Pháp luật và chính trị; *
 cau: ~
+# Mở rộng: Nhiều nghĩa
+moi: 1
+chude: Mở rộng: Nhiều nghĩa
+cau: ~
+np: have / has ;; have got / has got ;; my / your / his / her / our / their ;; mine / yours / his / hers / ours / theirs ;; Danh từ số nhiều (-s / -es / bất quy tắc) ;; How much / How many ;; How often / How long / How far
+# Mở rộng: Con vật và thiên nhiên
+moi: 1
+chude: Mở rộng: Con vật và thiên nhiên
+cau: ~
+np: with / without ;; next to / between / behind / in front of
+# Mở rộng: Đồ ăn hằng ngày
+moi: 1
+chude: Mở rộng: Đồ ăn hằng ngày
+cau: ~
+np: can't / couldn't
+# Mở rộng: Đồ vật quanh nhà
+moi: 1
+chude: Mở rộng: Đồ vật quanh nhà
+cau: ~
+np: Would you like ...?
+# Mở rộng: Người và cơ thể
+moi: 1
+chude: Mở rộng: Người và cơ thể
+cau: ~
+np: too / also / either (cũng) ;; very / really / quite

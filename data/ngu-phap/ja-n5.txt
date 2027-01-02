@@ -145,3 +145,19 @@ Nêu sự thay đổi trạng thái|暗く[くらく] なりました 。|Trời
 Giới thiệu tên của người, vật|「 さくら 」 と いう 店[みせ] を 知っ[しっ] て います か 。|Bạn có biết quán tên là "Sakura" không?|Bạn đã đến quán ngắm hoa anh đào chưa?|Bạn nói gì về quán "Sakura"?|Quán này có hoa anh đào không?
 # 〜でしょう
 Phỏng đoán lịch sự về điều chưa chắc|明日[あした] は 雪[ゆき] が 降るでしょう[ふるでしょう] 。|Ngày mai có lẽ tuyết rơi.|Ngày mai chắc chắn không có tuyết.|Hôm qua có tuyết rơi.|Ngày mai có tuyết không?
+# 〜な + danh từ
+Tính từ đuôi な đứng trước danh từ|ここ は 静か[しずか] な 町[まち] です 。|Đây là thị trấn yên tĩnh.|Thị trấn này không yên tĩnh.|Thị trấn đã trở nên yên tĩnh.|Đây có phải thị trấn yên tĩnh không?
+# 〜い + danh từ
+Tính từ đuôi い đứng trước danh từ|大きい[おおきい] 犬[いぬ] が います 。|Có một con chó to.|Con chó không to.|Con chó đã to lên.|Có nhiều con chó.
+# 〜つ・〜人・〜枚 (đếm)
+Đếm đồ vật, người, vật mỏng|卵[たまご] を 三つ[みっつ] ください 。|Cho tôi ba quả trứng.|Cho tôi quả trứng thứ ba.|Tôi có ba quả trứng.|Cho tôi trứng lúc ba giờ.
+# 〜じゃない
+Phủ định của danh từ, tính từ な (thân mật)|これ は 私[わたし] の 傘[かさ] じゃ ない 。|Đây không phải ô của tôi.|Đây là ô của tôi.|Ô của tôi đâu rồi?|Tôi không có ô.
+# いつ・どこ・だれ・何
+Từ để hỏi khi nào, ở đâu, ai, cái gì|試験[しけん] は いつです か 。|Khi nào thi?|Thi ở đâu?|Hôm nay ai thi?|Bạn có thi không?
+# どうやって
+Hỏi bằng cách nào|駅[えき] まで どう やって行きます[やっていきます] か 。|Đi đến ga bằng cách nào?|Đi đến ga lúc nào?|Vì sao đi đến ga?|Ga ở đâu?
+# いくら・いくつ
+Hỏi giá tiền, số lượng hoặc tuổi|この 時計[とけい] は いくら です か 。|Cái đồng hồ này bao nhiêu tiền?|Có mấy cái đồng hồ?|Cái đồng hồ này của ai?|Cái đồng hồ này to chừng nào?
+# とても・ちょっと
+Chỉ mức độ: rất, hơi|今日[きょう] は ちょっと 寒いです[さむいです] 。|Hôm nay hơi lạnh.|Hôm nay rất lạnh.|Hôm nay không lạnh.|Hôm nay lạnh nhất.

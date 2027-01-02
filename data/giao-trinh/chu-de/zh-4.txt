@@ -151,7 +151,7 @@
 有着	yǒuzhe	có (sẵn)
 # Bài 8: Giao tiếp và ngôn ngữ (1)
 表示	biǎoshì	biểu thị, bày tỏ
-说明	shuōmíng	nói rõ, thuyết minh
+说明	shuōmíng	nói rõ		mJUn
 重点	zhòngdiǎn	trọng điểm
 规定	guīdìng	quy định
 信息	xìnxī	thông tin
@@ -185,7 +185,7 @@
 森林	sēnlín	rừng rậm
 风景	fēngjǐng	phong cảnh
 温度	wēndù	nhiệt độ
-光	guāng	ánh sáng, chỉ
+光	guāng	ánh sáng, tia sáng		S0v3
 火	huǒ	lửa
 生意	shēngyi	buôn bán, làm ăn
 景色	jǐngsè	cảnh sắc
@@ -211,7 +211,7 @@
 后悔	hòuhuǐ	hối hận
 受不了	shòubuliǎo	chịu không nổi
 难受	nánshòu	khó chịu, buồn
-骄傲	jiāo’ào	kiêu ngạo, tự hào
+骄傲	jiāo’ào	kiêu ngạo		lMP1
 # Bài 11: Tính chất và trạng thái (1)
 完全	wánquán	hoàn toàn
 直接	zhíjiē	trực tiếp
@@ -275,7 +275,7 @@
 作者	zuòzhě	tác giả
 表现	biǎoxiàn	biểu hiện, thể hiện
 本来	běnlái	vốn, ban đầu
-原来	yuánlái	hóa ra, vốn dĩ
+原来	yuánlái	hóa ra		eqoG
 艺术	yìshù	nghệ thuật
 演员	yǎnyuán	diễn viên
 有趣	yǒuqù	thú vị, lý thú
@@ -366,11 +366,11 @@
 假	jiǎ	giả
 美好	měihǎo	tốt đẹp
 袜子	wàzi	tất, vớ
-戴	dài	đeo, đội
+戴	dài	đeo		O8P-
 修	xiū	sửa, tu sửa
-装	zhuāng	lắp, đựng
+装	zhuāng	lắp		waDP
 理发	lǐfà	cắt tóc
-表	biǎo	đồng hồ, bảng
+表	biǎo	đồng hồ		2nZC
 皮鞋	píxié	giày da
 外套	wàitào	áo khoác
 背包	bēibāo	ba lô
@@ -399,8 +399,8 @@
 乒乓球	pīngpāngqiú	bóng bàn
 空	kòng	lúc rảnh, chỗ trống	控
 食堂	shítáng	nhà ăn (tập thể)
-烟	yān	khói, thuốc lá
-牌	pái	thẻ, nhãn hiệu, bài
+烟	yān	khói		wFbQ
+牌	pái	thẻ, nhãn hiệu		1Ufj
 桶	tǒng	cái thùng
 # Bài 20: Khoa học và công nghệ (1)
 使用	shǐyòng	sử dụng
@@ -464,10 +464,10 @@
 推出	tuīchū	cho ra mắt
 收拾	shōushi	dọn dẹp, thu dọn
 拍	pāi	vỗ, chụp
-提	tí	nhắc, xách
+提	tí	nhắc		SrYo
 打印	dǎyìn	in ấn
 取	qǔ	lấy
-挂	guà	treo, cúp máy
+挂	guà	treo		CB82
 推	tuī	đẩy
 倒	dào	rót; ngược	到
 抱	bào	ôm, bế
@@ -540,7 +540,7 @@
 广播	guǎngbō	phát thanh
 道歉	dàoqiàn	xin lỗi, tạ lỗi
 词语	cíyǔ	từ ngữ
-答应	dāying	đồng ý, trả lời
+答应	dāying	đồng ý		HEGc
 指出	zhǐchū	chỉ ra
 发出	fāchū	phát ra
 云	yún	mây
@@ -720,9 +720,9 @@
 吃惊	chījīng	giật mình
 害羞	hàixiū	xấu hổ, thẹn
 错过	cuòguò	bỏ lỡ
-羡慕	xiànmù	ngưỡng mộ, ghen tị
+羡慕	xiànmù	ngưỡng mộ		C2Lp
 减轻	jiǎnqīng	giảm nhẹ
-苦	kǔ	đắng, khổ
+苦	kǔ	đắng		C4S5
 醒	xǐng	tỉnh, thức dậy
 做梦	zuòmèng	nằm mơ
 感	gǎn	cảm thấy, cảm giác
@@ -743,7 +743,7 @@
 白酒	báijiǔ	rượu trắng
 葡萄酒	pútaojiǔ	rượu vang
 油	yóu	dầu
-熟	shú	chín, quen
+熟	shú	quen		U9jD
 快餐	kuàicān	thức ăn nhanh
 酸奶	suānnǎi	sữa chua
 月饼	yuèbing	bánh trung thu
@@ -779,7 +779,7 @@
 留下	liúxia	để lại, ở lại
 到来	dàolái	sự đến, tới nơi
 留	liú	giữ lại, ở lại
-掉	diào	rơi, mất
+掉	diào	mất		TJgo
 散步	sànbù	đi dạo
 躺	tǎng	nằm
 降落	jiàngluò	hạ cánh
@@ -795,7 +795,7 @@
 入住	rùzhù	nhận phòng, dọn vào ở
 逛	guàng	dạo, đi dạo phố
 降	jiàng	giảm, hạ
-赶	gǎn	đuổi kịp, vội
+赶	gǎn	đuổi kịp		0Cc4
 趟	tàng	chuyến, lượt
 落	luò	rơi, rụng
 聚	jù	tụ tập
@@ -813,7 +813,7 @@
 打折	dǎzhé	giảm giá
 学费	xuéfèi	học phí
 值	zhí	trị giá, đáng
-存	cún	gửi (tiền), lưu
+存	cún	gửi (tiền)		InOU
 费	fèi	chi phí, tốn
 高价	gāojià	giá cao
 降价	jiàngjià	hạ giá
@@ -870,7 +870,7 @@
 老虎	lǎohǔ	con hổ
 叶子	yèzi	lá cây
 鲜花	xiānhuā	hoa tươi
-困	kùn	buồn ngủ, khốn khó
+困	kùn	buồn ngủ		5Ds1
 棵	kē	cây (lượng từ)
 # Bài 45: Thay đổi và phát triển (2)
 加强	jiāqiáng	tăng cường
@@ -880,10 +880,10 @@
 满	mǎn	đầy
 加快	jiākuài	tăng tốc, đẩy nhanh
 下降	xiàjiàng	hạ xuống, giảm
-加油	jiāyóu	cố lên, đổ xăng
+加油	jiāyóu	cố lên		FvHm
 破	pò	vỡ, rách
 低于	dīyú	thấp hơn
-顿	dùn	bữa, trận (lượng từ)
+顿	dùn	bữa		AHwm
 零钱	língqián	tiền lẻ
 剩	shèng	còn lại, thừa
 修理	xiūlǐ	sửa chữa
@@ -897,7 +897,7 @@
 减	jiǎn	trừ, giảm
 # Bài 46: Nghệ thuật và giải trí (2)
 读者	dúzhě	độc giả
-功夫	gōngfu	công phu, võ thuật
+功夫	gōngfu	công phu		bGJi
 球迷	qiúmí	người hâm mộ bóng
 观看	guānkàn	xem, theo dõi
 作文	zuòwén	bài tập làm văn
@@ -926,7 +926,7 @@
 低温	dīwēn	nhiệt độ thấp
 美景	měijǐng	cảnh đẹp
 体温	tǐwēn	thân nhiệt
-土	tǔ	đất, quê mùa
+土	tǔ	đất, đất cát		RbfF
 降温	jiàngwēn	hạ nhiệt độ
 江	jiāng	sông (lớn)
 凉	liáng	mát, nguội
@@ -943,15 +943,15 @@
 体检	tǐjiǎn	khám sức khỏe
 量	liáng	đo	粮
 幅	fú	bức (tranh)
-排	pái	xếp, hàng
+排	pái	xếp		Z3Da
 零下	líng xià	dưới 0 độ
 千克	qiānkè	ki lô gam
 扫码	sǎomǎ	quét mã
 # Bài 49: Hành động và thao tác (2)
 脱	tuō	cởi, thoát
 定	dìng	định, cố định
-按	àn	theo, ấn
-弹	tán	đàn, gảy	谈
+按	àn	theo		RaTJ
+弹	tán	đàn	谈	fkNp
 棒	bàng	giỏi, gậy
 停车	tíngchē	đỗ xe
 暂停	zàntíng	tạm dừng
@@ -1025,21 +1025,21 @@
 转	zhuǎn	chuyển, rẽ
 厚	hòu	dày
 汗	hàn	mồ hôi
-准	zhǔn	chuẩn, cho phép
+准	zhǔn	chuẩn		cP_k
 不光	bùguāng	không chỉ
 转机	zhuǎnjī	chuyển máy bay
-细	xì	nhỏ, mảnh, kỹ
+细	xì	nhỏ, mảnh		mfJm
 粗	cū	thô, to
 鲜	xiān	tươi, ngon
 # Bài 53: Khoa học và công nghệ (2)
 顺序	shùnxù	thứ tự
 图	tú	hình, tranh
 互联网	hùliánwǎng	mạng internet
-份	fèn	phần, bản
+份	fèn	bản		kXvM
 环保	huánbǎo	bảo vệ môi trường
 片	piàn	tấm, miếng, phim
 发送	fāsòng	gửi (tin, thư)
-响	xiǎng	vang, kêu
+响	xiǎng	vang		ZH7L
 打针	dǎzhēn	tiêm
 复印	fùyìn	phô tô
 塑料	sùliào	nhựa
@@ -1060,3 +1060,85 @@
 孤单	gūdān	cô đơn
 流泪	liúlèi	rơi nước mắt
 登山	dēngshān	leo núi (môn thể thao)
+# Bài 55: Mở rộng: Nhiều nghĩa
+着	zháo	trúng, được (kết quả)	着火
+回	huí	lần (đếm việc)
+老	lǎo	luôn, hay
+可	kě	thật là, lắm
+弹	tán	chơi (đàn), gảy	谈
+算	suàn	coi như, xem là
+推	tuī	hoãn, lùi lại
+份	fèn	phần, suất
+火	huǒ	nổi tiếng, hot
+光	guāng	hết sạch
+光	guāng	chỉ, chỉ có
+牌	pái	lá bài
+细	xì	kỹ, tỉ mỉ
+深	shēn	khuya, muộn (đêm)
+深	shēn	đậm (màu)
+赶	gǎn	vội, gấp rút
+掉	diào	rụng, rơi
+挂	guà	cúp (điện thoại)
+戴	dài	đội (mũ)
+修	xiū	xây, làm (đường)
+熟	shú	chín
+道	dào	món, câu (lượng từ)
+台	tái	sân khấu, bục
+经济	jīngjì	tiết kiệm (kinh tế)
+功夫	gōngfu	võ thuật
+功夫	gōngfu	công sức
+酸	suān	mỏi, ê ẩm
+苦	kǔ	khổ, vất vả
+座	zuò	chỗ ngồi
+顿	dùn	trận (mắng, đánh)
+骄傲	jiāo’ào	tự hào
+存	cún	lưu (tệp)
+装	zhuāng	đựng, chứa
+表	biǎo	bảng biểu
+准	zhǔn	cho phép
+羡慕	xiànmù	ghen tị
+原来	yuánlái	vốn dĩ, ban đầu
+土	tǔ	quê mùa
+烟	yān	thuốc lá
+响	xiǎng	kêu, reo
+说明	shuōmíng	bản hướng dẫn, giải thích
+答应	dāying	trả lời, đáp lời
+提	tí	xách
+按	àn	ấn, nhấn
+排	pái	hàng (ghế)
+加油	jiāyóu	đổ xăng
+困	kùn	khốn khó, bị kẹt
+待	dāi	đối xử	呆
+# Bài 56: Mở rộng: Nhà cửa và công việc nhà
+梯子	tīzi	cái thang
+垃圾桶	lājītǒng	thùng rác
+吹风机	chuīfēngjī	máy sấy tóc
+扫地	sǎodì	quét nhà
+做家务	zuòjiāwù	làm việc nhà
+屋顶	wūdǐng	mái nhà
+农场	nóngchǎng	nông trại
+教堂	jiàotáng	nhà thờ
+# Bài 57: Mở rộng: Con vật và thiên nhiên
+狐狸	húli	con cáo
+蚊子	wénzi	con muỗi
+青蛙	qīngwā	con ếch
+火山	huǒshān	núi lửa
+瀑布	pùbù	thác nước
+沙滩	shātān	bãi cát
+海浪	hǎilàng	sóng biển
+# Bài 58: Mở rộng: Đời sống và con người
+老头	lǎotóu	ông già
+好友	hǎoyǒu	bạn thân
+孕妇	yùnfù	phụ nữ có thai
+情人	qíngrén	người tình
+情侣	qínglǚ	cặp đôi yêu nhau
+单身	dānshēn	độc thân
+尸体	shītǐ	xác chết
+灵魂	línghún	linh hồn
+地狱	dìyù	địa ngục
+天堂	tiāntáng	thiên đường
+制服	zhìfú	đồng phục
+礼拜	lǐbài	tuần (khẩu ngữ)
+苦难	kǔnàn	khổ nạn
+钻石	zuànshí	kim cương
+岛屿	dǎoyǔ	hòn đảo

@@ -46,7 +46,7 @@
 子女	zǐnǚ	con cái
 成人	chéngrén	người trưởng thành
 商人	shāngrén	thương nhân
-新人	xīnrén	người mới, cô dâu chú rể
+新人	xīnrén	người mới, lính mới		WQH7
 新娘	xīnniáng	cô dâu
 # Chương 1: Tình yêu và gia đình (3)
 上下	shàngxià	trên dưới
@@ -96,7 +96,7 @@
 # Chương 2: Nhà cửa (2)
 户外	hùwài	ngoài trời
 职场	zhíchǎng	nơi công sở
-盖	gài	đậy, xây
+盖	gài	đậy		WyRN
 床单	chuángdān	ga trải giường
 剪刀	jiǎndāo	cái kéo
 车库	chēkù	nhà để xe
@@ -183,7 +183,7 @@
 豆腐	dòufu	đậu phụ
 餐饮	cānyǐn	dịch vụ ăn uống
 大米	dàmǐ	gạo
-滚	gǔn	lăn, cút
+滚	gǔn	lăn		Kq0V
 陪伴	péibàn	ở bên, bầu bạn
 # Chương 4: Ăn uống (2)
 烧烤	shāokǎo	đồ nướng
@@ -375,7 +375,7 @@
 主动	zhǔdòng	chủ động
 双方	shuāngfāng	hai bên
 执行	zhíxíng	chấp hành, thực thi
-访问	fǎngwèn	thăm, truy cập
+访问	fǎngwèn	thăm		azdN
 信任	xìnrèn	tín nhiệm, tin cậy
 满足	mǎnzú	thỏa mãn
 从事	cóngshì	làm (nghề), theo đuổi
@@ -390,7 +390,7 @@
 召开	zhàokāi	triệu tập, mở (hội nghị)
 省	shěng	tiết kiệm
 促进	cùjìn	xúc tiến
-组合	zǔhé	tổ hợp, nhóm nhạc
+组合	zǔhé	tổ hợp		NovK
 恢复	huīfù	khôi phục
 避免	bìmiǎn	tránh
 制定	zhìdìng	đặt ra, lập (kế hoạch)
@@ -446,7 +446,7 @@
 合同	hétóng	hợp đồng
 # Chương 10: Tiêu tiền (1)
 产品	chǎnpǐn	sản phẩm
-项目	xiàngmù	dự án, hạng mục
+项目	xiàngmù	dự án		mkf8
 价值	jiàzhí	giá trị
 资金	zījīn	vốn, tiền
 商业	shāngyè	thương mại
@@ -475,7 +475,7 @@
 出售	chūshòu	bán ra
 节省	jiéshěng	tiết kiệm, đỡ tốn
 注重	zhùzhòng	chú trọng
-付出	fùchū	bỏ ra, trả giá
+付出	fùchū	bỏ ra		9AXK
 # Chương 11: Tính cách
 好	hào	thích, ham	号
 人物	rénwù	nhân vật
@@ -539,11 +539,11 @@
 失眠	shīmián	mất ngủ
 睡眠	shuìmián	giấc ngủ
 流感	liúgǎn	cúm
-伤	shāng	vết thương, làm đau
-领	lǐng	dẫn, lĩnh
+伤	shāng	vết thương		OZSh
+领	lǐng	dẫn		SLwG
 眼	yǎn	mắt, cái nhìn
 汗水	hànshuǐ	mồ hôi (văn viết)
-含	hán	chứa, ngậm
+含	hán	chứa		eRjG
 腰	yāo	eo, thắt lưng
 胃	wèi	dạ dày
 急诊	jízhěn	cấp cứu (khoa)
@@ -588,14 +588,14 @@
 收看	shōukàn	xem (ti vi)
 纪录片	jìlùpiàn	phim tài liệu
 册	cè	quyển, tập
-投	tóu	ném, bỏ (phiếu)
+投	tóu	ném		urAL
 图画	túhuà	tranh vẽ
 戏	xì	vở kịch, trò
 扇子	shànzi	cái quạt
 相册	xiàngcè	an-bum ảnh
 国画	guóhuà	tranh Trung Quốc
 毛笔	máobǐ	bút lông
-鼓	gǔ	cái trống, phồng
+鼓	gǔ	cái trống		P-Wg
 # Chương 14: Truyện xưa, phong tục (1)
 人口	rénkǒu	dân số
 人民	rénmín	nhân dân
@@ -632,7 +632,7 @@
 赠送	zèngsòng	tặng
 中华民族	Zhōnghuá Mínzú	dân tộc Trung Hoa
 族	zú	tộc, dân tộc
-藏	cáng	giấu, cất
+藏	cáng	giấu		ILbp
 古	gǔ	cổ
 闭幕式	bìmùshì	lễ bế mạc
 # Chương 15: Thiên nhiên (1)
@@ -664,7 +664,7 @@
 洞	dòng	cái hang, lỗ
 晒	shài	phơi
 沙子	shāzi	cát
-绕	rào	đi vòng, quấn
+绕	rào	đi vòng		Fv_x
 雾	wù	sương mù
 升温	shēngwēn	tăng nhiệt, nóng lên
 灰	huī	tro, xám
@@ -699,7 +699,7 @@
 蛇	shé	con rắn
 竹子	zhúzi	cây tre
 昆虫	kūnchóng	côn trùng
-结	jié	kết, thắt nút
+结	jié	kết		-ovR
 朵	duǒ	đóa, bông (lượng từ)
 鸭子	yāzi	con vịt
 橘子	júzi	quả quýt
@@ -707,7 +707,7 @@
 吸管	xīguǎn	ống hút
 # Chương 16: Phát minh (1)
 包括	bāokuò	bao gồm
-以	yǐ	lấy, bằng, để
+以	yǐ	lấy, bằng		V8sh
 相关	xiāngguān	liên quan, tương quan
 生产	shēngchǎn	sản xuất
 系统	xìtǒng	hệ thống
@@ -732,7 +732,7 @@
 整体	zhěngtǐ	toàn thể, tổng thể		WbRm
 # Chương 16: Phát minh (2)
 制造	zhìzào	chế tạo
-对象	duìxiàng	đối tượng, người yêu
+对象	duìxiàng	đối tượng		XYnE
 自动	zìdòng	tự động
 控制	kòngzhì	kiểm soát
 实验	shíyàn	thí nghiệm
@@ -757,7 +757,7 @@
 设施	shèshī	cơ sở vật chất
 # Chương 17: Vận động (1)
 领导	lǐngdǎo	lãnh đạo
-记录	jìlù	ghi lại, kỷ lục
+记录	jìlù	ghi lại		JZGJ
 争取	zhēngqǔ	tranh thủ, giành lấy
 成就	chéngjiù	thành tựu
 胜利	shènglì	thắng lợi
@@ -996,7 +996,7 @@
 规模	guīmó	quy mô
 比例	bǐlì	tỷ lệ
 平均	píngjūn	bình quân
-行	háng	hàng, dòng; ngành nghề	航
+行	háng	dòng	航	6hbq
 等于	děngyú	bằng, tương đương
 最初	zuìchū	ban đầu
 无数	wúshù	vô số
@@ -1018,7 +1018,7 @@
 厘米	límǐ	xăng ti mét
 有限	yǒuxiàn	có hạn
 单一	dānyī	đơn nhất
-方	fāng	phương, vuông
+方	fāng	phương		8fKM
 总数	zǒngshù	tổng số
 称	chēng	cân (trọng lượng)
 数	shǔ	đếm	鼠
@@ -1030,14 +1030,14 @@
 吨	dūn	tấn
 超	chāo	siêu, vượt
 销量	xiāoliàng	lượng tiêu thụ
-合	hé	hợp, khép
+合	hé	hợp		DZgI
 量	liàng	lượng, sức chứa
 水分	shuǐfèn	độ ẩm, nước
 厚度	hòudù	độ dày
 一次性	yícìxìng	dùng một lần
 外形	wàixíng	ngoại hình
 宽度	kuāndù	chiều rộng
-登	dēng	trèo, lên, đăng
+登	dēng	trèo, lên		3Osr
 # Chương 20: Con số, hình dáng (3)
 堆	duī	đống, chất
 音量	yīnliàng	âm lượng
@@ -1116,7 +1116,7 @@
 话费	huàfèi	cước điện thoại
 折扣	zhékòu	chiết khấu
 品	pǐn	phẩm, nếm
-代	dài	thay, thế hệ
+代	dài	thay		ybWG
 充值	chōngzhí	nạp tiền
 便利店	biànlìdiàn	cửa hàng tiện lợi
 甜品	tiánpǐn	món tráng miệng
@@ -1199,7 +1199,7 @@
 保安	bǎo’ān	bảo vệ, bảo an
 占	zhàn	chiếm
 中外	zhōngwài	trong và ngoài nước
-朝	cháo	hướng về, triều đại
+朝	cháo	hướng về		FKWl
 权	quán	quyền
 阵	zhèn	trận, cơn
 # Chương 24: Thuyết phục, thương lượng (1)
@@ -1259,9 +1259,9 @@
 治	zhì	trị, chữa
 促销	cùxiāo	khuyến mại
 造	zào	tạo, làm
-架	jià	cái giá, chiếc (máy bay)
+架	jià	chiếc (máy bay)		zszQ
 扶	fú	đỡ, vịn
-配	pèi	phối, xứng
+配	pèi	phối		UoRL
 顺	shùn	thuận, xuôi
 配送	pèisòng	phân phối, giao hàng
 防	fáng	phòng, đề phòng
@@ -1301,7 +1301,7 @@
 打断	dǎduàn	cắt ngang
 令	lìng	khiến, lệnh
 邮票	yóupiào	tem thư
-吵	chǎo	ồn, cãi nhau
+吵	chǎo	ồn		a04b
 拨打	bōdǎ	gọi (số)
 掌声	zhǎngshēng	tiếng vỗ tay
 轻重	qīngzhòng	nặng nhẹ, mức độ quan trọng
@@ -1316,7 +1316,7 @@
 问卷	wènjuàn	phiếu khảo sát
 录	lù	ghi âm, ghi lại
 读音	dúyīn	cách đọc, âm đọc
-漏	lòu	rò rỉ, sót
+漏	lòu	rò rỉ		n7Ic
 催	cuī	giục
 报到	bàodào	đến báo danh
 没法儿	méifǎr	hết cách
@@ -1411,7 +1411,7 @@
 保持	bǎochí	giữ gìn, duy trì
 采取	cǎiqǔ	áp dụng (biện pháp)
 发布	fābù	phát hành, công bố
-安装	ānzhuāng	lắp đặt, cài
+安装	ānzhuāng	lắp đặt		pNyC
 接触	jiēchù	tiếp xúc
 关闭	guānbì	đóng, tắt (thiết bị)
 固定	gùdìng	cố định
@@ -1442,7 +1442,7 @@
 抢	qiǎng	cướp, giành
 翻	fān	lật, giở
 开业	kāiyè	khai trương
-抓	zhuā	bắt, nắm
+抓	zhuā	bắt		glfK
 低头	dītóu	cúi đầu
 凭	píng	dựa vào, bằng
 切	qiē	cắt, thái
@@ -1455,16 +1455,16 @@
 拆	chāi	tháo, dỡ
 摔	shuāi	ngã, quăng
 碰	pèng	chạm, đụng
-抽	chōu	rút, hút (thuốc)
+抽	chōu	hút (thuốc)		ylu9
 递	dì	đưa, chuyển
 围	wéi	vây quanh
 躲	duǒ	trốn, tránh
-摘	zhāi	hái, tháo
-填	tián	điền, lấp
-挑	tiāo	chọn, gánh
+摘	zhāi	hái		1phx
+填	tián	lấp		7pN-
+挑	tiāo	chọn		VQhf
 拼	pīn	liều, ghép
 伸	shēn	duỗi, vươn
-堵	dǔ	tắc, chặn
+堵	dǔ	tắc		DYX9
 束	shù	bó
 滑	huá	trơn, trượt
 握	wò	nắm, cầm
@@ -1484,7 +1484,7 @@
 升	shēng	lên, tăng
 离职	lízhí	thôi việc
 传	chuán	truyền
-退	tuì	lùi, trả lại
+退	tuì	lùi		KeJp
 到期	dàoqī	hết hạn, đến hạn
 运	yùn	vận chuyển, vận may
 涨	zhǎng	tăng (giá, nước)
@@ -1579,7 +1579,7 @@
 珍贵	zhēnguì	quý giá, trân quý
 不良	bùliáng	không tốt, xấu
 # Chương 27: Nhìn nhận vấn đề (4)
-紧	jǐn	chặt, gấp
+紧	jǐn	chặt		nYy5
 商家	shāngjiā	người bán, cửa hàng
 高档	gāodàng	cao cấp
 充足	chōngzú	dồi dào, đầy đủ
@@ -1614,7 +1614,7 @@
 乐趣	lèqù	niềm vui, thú vui
 爱护	àihù	bảo vệ, yêu quý
 眼泪	yǎnlèi	nước mắt
-背	bèi	lưng, học thuộc
+背	bèi	học thuộc		DnIp
 哈	hā	ha ha
 动人	dòngrén	xúc động, cảm động
 舍不得	shěbude	không nỡ
@@ -1625,7 +1625,7 @@
 醉	zuì	say
 福	fú	phúc
 哎呀	āiyā	ôi chao
-迷	mí	mê, lạc
+迷	mí	mê		-0Gw
 哎	āi	ơ, này (thán từ)
 # Chương 28: Thái độ sống (2)
 失恋	shīliàn	thất tình
@@ -1651,7 +1651,7 @@
 安	ān	an, yên
 # Chương 28: Thái độ sống (3)
 傻	shǎ	ngốc, khờ
-怪	guài	trách, lạ
+怪	guài	lạ		cnP2
 虚心	xūxīn	khiêm tốn cầu thị
 胆小	dǎnxiǎo	nhát gan
 斜	xié	nghiêng, chéo
@@ -1684,3 +1684,102 @@
 不见得	bújiàndé	chưa chắc
 倒霉	dǎoméi	xui xẻo
 恐怖	kǒngbù	đáng sợ, khủng khiếp
+# Chương 30: Mở rộng: Nhiều nghĩa (1)
+和	huó	nhào (bột)	活
+行	háng	hàng, ngành nghề	航
+起	qǐ	vụ, lượt (đếm sự việc)
+方便	fāngbiàn	đi vệ sinh (nói tránh)
+背	bèi	lưng
+便宜	piányi	lợi nhỏ, hời
+抽	chōu	rút, dành ra
+精神	jīngshen	tỉnh táo, hoạt bát
+保险	bǎoxiǎn	chắc ăn, an toàn
+以	yǐ	để, nhằm
+登	dēng	đăng (báo)
+挑	tiāo	gánh
+抓	zhuā	nắm chặt, nắm lấy
+闹	nào	gây, làm loạn
+硬	yìng	cố, gượng ép
+架	jià	cái giá, kệ
+根	gēn	sợi, que (lượng từ)
+套	tào	lừa, moi (lời)
+新人	xīnrén	cô dâu chú rể
+盖	gài	xây (nhà)
+滚	gǔn	cút đi
+处	chǔ	chỗ, nơi	楚
+访问	fǎngwèn	truy cập (mạng)
+组合	zǔhé	nhóm nhạc
+项目	xiàngmù	hạng mục (thi đấu)
+付出	fùchū	trả giá, hy sinh
+# Chương 30: Mở rộng: Nhiều nghĩa (2)
+伤	shāng	làm đau, làm tổn thương
+领	lǐng	nhận, lĩnh
+含	hán	ngậm
+投	tóu	bỏ (phiếu), đầu tư
+鼓	gǔ	phồng lên
+藏	cáng	cất giữ
+绕	rào	quấn
+结	jié	thắt nút, nút thắt
+对象	duìxiàng	người yêu
+记录	jìlù	kỷ lục
+分别	fēnbié	chia tay, xa cách
+方	fāng	hình vuông
+合	hé	khép lại
+代	dài	thế hệ, đời
+朝	cháo	triều đại
+系	jì	khoa (đại học)	记
+配	pèi	xứng với, hợp
+吵	chǎo	cãi nhau
+漏	lòu	bỏ sót
+安装	ānzhuāng	cài đặt (phần mềm)
+摘	zhāi	tháo, cởi (kính, mũ)
+填	tián	điền
+堵	dǔ	chặn, bịt
+退	tuì	trả lại, hoàn (tiền)
+紧	jǐn	gấp, căng (thời gian)
+迷	mí	lạc (đường)
+怪	guài	trách
+# Chương 31: Mở rộng: Xã hội và tin tức
+委员会	wěiyuánhuì	ủy ban
+犯罪	fànzuì	phạm tội
+监狱	jiānyù	nhà tù
+凶手	xiōngshǒu	hung thủ
+受害者	shòuhàizhě	nạn nhân
+逮捕	dàibǔ	bắt giữ
+难民	nànmín	người tị nạn
+谣言	yáoyán	tin đồn
+谎言	huǎngyán	lời nói dối
+信仰	xìnyǎng	tín ngưỡng, niềm tin
+歧视	qíshì	kỳ thị
+市长	shìzhǎng	thị trưởng
+税收	shuìshōu	thuế, thu thuế
+赌博	dǔbó	cờ bạc, đánh bạc
+毒品	dúpǐn	ma túy
+# Chương 32: Mở rộng: Công nghệ và khoa học
+无人机	wúrénjī	máy bay không người lái
+卫星	wèixīng	vệ tinh
+宇宙	yǔzhòu	vũ trụ
+火箭	huǒjiàn	tên lửa đẩy
+直升机	zhíshēngjī	trực thăng
+发动机	fādòngjī	động cơ
+雷达	léidá	ra đa
+疫苗	yìmiáo	vắc xin
+癌症	áizhèng	ung thư
+器官	qìguān	cơ quan nội tạng
+生理	shēnglǐ	sinh lý
+数据库	shùjùkù	cơ sở dữ liệu
+公式	gōngshì	công thức (toán, lý)
+作物	zuòwù	cây trồng, hoa màu
+# Chương 33: Mở rộng: Tính chất và cảm xúc
+残忍	cánrěn	tàn nhẫn
+愚蠢	yúchǔn	ngu ngốc
+邪恶	xié’è	tà ác
+无知	wúzhī	thiếu hiểu biết
+无辜	wúgū	vô tội
+性感	xìnggǎn	quyến rũ, gợi cảm
+搞笑	gǎoxiào	hài hước, gây cười
+可笑	kěxiào	nực cười
+神圣	shénshèng	thiêng liêng
+辉煌	huīhuáng	huy hoàng
+短暂	duǎnzàn	ngắn ngủi
+永恒	yǒnghéng	vĩnh hằng

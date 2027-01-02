@@ -176,3 +176,13 @@ Bị người khác bắt làm điều không muốn|子供[こども] の と�
 Kính ngữ, nâng cao hành động của người trên|社長[しゃちょう] は もう お 帰り[かえり] に なりました 。|Giám đốc đã về rồi ạ.|Giám đốc sắp quay lại ạ.|Tôi xin phép giám đốc về.|Giám đốc bảo tôi về.
 # お〜する (khiêm nhường)
 Khiêm nhường ngữ, hạ thấp hành động của mình|荷物[にもつ] を お 持ち[もち] します 。|Để tôi mang hành lý cho ạ.|Xin hãy mang hành lý ạ.|Ông có mang hành lý không ạ?|Hành lý đây ạ.
+# 〜すぎないように
+Để không quá mức|食べすぎない[たべすぎない] よう に 気[き] を つけます 。|Tôi chú ý để không ăn quá nhiều.|Tôi đã ăn quá nhiều.|Tôi ăn để không bị đói.|Tôi không được ăn gì.
+# 〜てもらえませんか
+Nhờ ai làm gì lịch sự|少し[すこし] 待ってもらえません[まってもらえません] か 。|Bạn đợi một chút được không ạ?|Bạn không đợi được một chút à?|Tôi phải đợi một chút à?|Bạn đã đợi chút nào chưa?
+# 〜にします (chọn)
+Chọn, quyết định cái gì|私[わたし] は コーヒー に します 。|Tôi chọn cà phê.|Tôi pha cà phê.|Tôi không uống cà phê.|Tôi thành người bán cà phê.
+# 〜って (trích dẫn thân mật)
+Kể lại lời ai hoặc nêu chủ đề|田中[たなか] さん は 来ない[こない] って 。|Nghe bảo anh Tanaka không đến.|Anh Tanaka hỏi ai không đến.|Anh Tanaka đã đến rồi.|Đừng gọi anh Tanaka đến.
+# 〜ずに (không làm… mà)
+Làm việc này mà không làm việc kia|朝[あさ] ご飯[ごはん] を 食べず[たべず] に 学校[がっこう] へ 行った[いった] 。|Tôi đến trường mà không ăn sáng.|Tôi ăn sáng rồi đến trường.|Tôi ăn sáng ở trường.|Tôi không đến trường vì phải ăn sáng.

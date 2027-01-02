@@ -58,3 +58,27 @@ np: Câu hỏi đuôi
 chude: Tin tức; Pháp luật và chính trị; Tính chất và trạng thái; *
 cau: ~
 np: so / such ... that
+# Mở rộng: Nhiều nghĩa
+moi: 1
+chude: Mở rộng: Nhiều nghĩa
+cau: ~
+np: something / anything / nothing / everything ;; someone / anyone / no one / everyone ;; myself / yourself / himself ... (đại từ phản thân) ;; one / ones ;; all / most / some / none of ;; give / send / show + người + vật ;; look / feel / sound / taste / smell + tính từ ;; go + V-ing ;; be able to
+# Mở rộng: Cảm xúc và tính người
+moi: 1
+chude: Mở rộng: Cảm xúc và tính người
+cau: ~
+np: as soon as possible / as much as possible
+# Mở rộng: Hành động
+moi: 1
+chude: Mở rộng: Hành động
+cau: ~
+# Mở rộng: Nơi chốn và truyện kể
+moi: 1
+chude: Mở rộng: Nơi chốn và truyện kể
+cau: ~
+np: What a ... ! / How ... !
+# Mở rộng: Thiên nhiên và khám phá
+moi: 1
+chude: Mở rộng: Thiên nhiên và khám phá
+cau: ~
+np: because vs. so

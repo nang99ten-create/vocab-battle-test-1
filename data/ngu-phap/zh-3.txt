@@ -100,3 +100,19 @@ Chỉ cần thì|只要[zhǐyào] 努力[nǔlì] ， 就[jiù] 会[huì] 成功[
 Chỉ có mới (điều kiện duy nhất)|只有[zhǐyǒu] 你[nǐ] 去[qù] ， 他[tā] 才[cái] 会[huì] 来[lái] 。|Chỉ khi bạn đi anh ấy mới đến.|Bạn đi thì anh ấy không đến.|Chỉ có bạn đi, anh ấy không đi.|Anh ấy đến rồi bạn mới đi.
 # 被
 Bị động: bị, được ai làm gì|我[wǒ] 的[de] 自行车[zìxíngchē] 被[bèi] 偷[tōu] 了[le] 。|Xe đạp của tôi bị trộm rồi.|Tôi trộm xe đạp.|Tôi mất chìa khóa xe đạp.|Xe đạp của tôi bị hỏng.
+# 刚才
+Chỉ lúc nãy, vừa mới đây|刚才[gāngcái] 谁[shuí] 来[lái] 了[le] ？|Lúc nãy ai đến vậy?|Bây giờ ai đến vậy?|Lát nữa ai đến?|Ai đến đầu tiên?
+# 一点儿也不 / 一点儿都不
+Hoàn toàn không, chẳng chút nào|这个[zhège] 题[tí] 一点儿[yìdiǎnr] 也[yě] 不[bù] 难[nán] 。|Câu này chẳng khó chút nào.|Câu này hơi khó.|Câu này khó vô cùng.|Câu này khó hơn câu kia.
+# 好像
+Hình như, giống như|他[tā] 好像[hǎoxiàng] 生病[shēngbìng] 了[le] 。|Hình như anh ấy bị ốm.|Chắc chắn anh ấy bị ốm.|Anh ấy không bị ốm.|Anh ấy vừa khỏi ốm.
+# 只要……都……
+Chỉ cần là, thì đều|只要[zhǐyào] 是[shì] 甜[tián] 的[de] ， 她[tā] 都[dōu] 喜欢[xǐhuan] 。|Chỉ cần là đồ ngọt thì cô ấy đều thích.|Cô ấy chỉ thích một món ngọt.|Cô ấy không thích đồ ngọt.|Cô ấy thích mọi thứ trừ đồ ngọt.
+# 越 + động từ + 越 + tính từ
+Càng làm thì càng thế nào|雨[yǔ] 越[yuè] 下[xià] 越[yuè] 大[dà] 了[le] 。|Mưa càng lúc càng to.|Mưa to rồi tạnh.|Mưa nhỏ dần.|Mưa to nhất hôm nay.
+# 害怕・担心 + mệnh đề
+Sợ, lo rằng điều gì xảy ra|妈妈[māma] 担心[dānxīn] 我[wǒ] 吃[chī] 不好[bùhǎo] 。|Mẹ lo tôi ăn uống không tốt.|Mẹ nấu ăn không ngon.|Mẹ cấm tôi ăn.|Tôi lo mẹ ăn không tốt.
+# 像……一样
+Giống như là|他[tā] 跑[pǎo] 得[de] 像[xiàng] 风[fēng] 一样[yíyàng] 快[kuài] 。|Anh ấy chạy nhanh như gió.|Anh ấy chạy ngược gió.|Anh ấy không thích gió.|Anh ấy chạy vì gió to.
+# 先……然后……最后……
+Kể thứ tự các bước|我们[wǒmen] 先[xiān] 吃饭[chīfàn] ， 然后[ránhòu] 看[kàn] 电影[diànyǐng] ， 最后[zuìhòu] 回家[huíjiā] 。|Chúng tôi ăn cơm trước, sau đó xem phim, cuối cùng về nhà.|Chúng tôi xem phim xong mới ăn cơm.|Chúng tôi về nhà ăn cơm rồi xem phim.|Chúng tôi vừa ăn vừa xem phim ở nhà.

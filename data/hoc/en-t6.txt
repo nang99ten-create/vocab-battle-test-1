@@ -31,7 +31,7 @@ sue	suː	kiện
 guidance	ˈɡaɪdəns	sự hướng dẫn
 loyalty	ˈlɔɪəlti	lòng trung thành
 actively	ˈæktɪvli	một cách tích cực
-engagement	enˈɡeɪdʒmənt	sự gắn kết, lễ đính hôn		uyRi
+engagement	enˈɡeɪdʒmənt	sự gắn kết		uyRi
 compliance	kəmˈplaɪəns	sự tuân thủ
 boycott	ˈbɔɪkɒt	tẩy chay
 interfere	ˌɪntərˈfɪr	can thiệp
@@ -91,7 +91,7 @@ disguise	dɪsˈɡaɪz	cải trang
 deliberate	dɪˈlɪbərət	có chủ ý, cân nhắc
 rigorous	ˈrɪɡərəs	nghiêm ngặt
 unwilling	ʌnˈwɪlɪŋ	không sẵn lòng
-outgoing	ˈaʊtɡəʊɪŋ	sắp mãn nhiệm, cởi mở		36bl
+outgoing	ˈaʊtɡəʊɪŋ	sắp mãn nhiệm		36bl
 constructive	kənˈstrʌktɪv	mang tính xây dựng
 prudent	pruːdnt	thận trọng
 diligence	ˈdɪlɪdʒəns	sự chuyên cần, thẩm định
@@ -109,9 +109,9 @@ copyright	ˈkɑːpiˌraɪt	bản quyền
 timeline	ˈtaɪmlaɪn	dòng thời gian
 testimony	ˈtestɪməni	lời khai
 gossip	ˈɡɑːsəp	chuyện phiếm
-elaborate	ɪˈlæbərət	công phu, giải thích thêm
+elaborate	ɪˈlæbərət	công phu		TrZF
 convey	kənˈveɪ	truyền đạt
-deed	diːd	chứng thư, hành động
+deed	diːd	chứng thư		_iub
 rhetoric	ˈretərɪk	lời hoa mỹ
 testify	ˈtestɪfaɪ	làm chứng
 incorrect	ˌɪnkəˈrekt	không đúng
@@ -252,7 +252,7 @@ dual	ˈdjuːəl	kép, đôi
 laser	ˈleɪzə(r)	tia laze
 mar	mɑː(r)	làm hỏng
 serial	ˈsɪˌriːəl	theo chuỗi, hàng loạt
-beam	biːm	chùm tia, xà nhà
+beam	biːm	chùm tia		uhWb
 micro	ˈmaɪkrəʊ	vi mô
 satellite	ˈsætəˌlaɪt	vệ tinh
 void	vɔɪd	vô hiệu, khoảng trống		r-tO
@@ -330,7 +330,7 @@ secular	ˈsekjələ(r)	thế tục, lâu dài
 fabric	ˈfæbrɪk	vải
 sheer	ʃɪə(r)	tuyệt đối, thuần túy
 salon	səˈlɑːn	tiệm làm đẹp
-staple	ˈsteɪpəl	ghim bấm, chủ lực
+staple	ˈsteɪpəl	chủ lực		OvGZ
 elastic	ɪˈlæstɪk	co giãn
 stripe	straɪp	kẻ sọc
 attire	əˈtaɪər	trang phục, quần áo
@@ -372,14 +372,14 @@ ration	ræʃn	khẩu phần
 appetizer	ˈæpəˌtaɪzər	món khai vị
 healthful	ˈhelθfəl	tốt cho sức khỏe
 spray	spreɪ	xịt
-drain	dreɪn	làm cạn kiệt, cống thoát
-dash	dæʃ	lao nhanh, dấu gạch ngang
+drain	dreɪn	làm cạn kiệt		YijQ
+dash	dæʃ	lao nhanh		b8Gh
 insert	ˌɪnˈsɜːrt	chèn vào
 aluminum	ˌæljəˈmɪniəm	nhôm
 mold	məʊld	khuôn đúc, nấm mốc
 antique	ænˈtiːk	đồ cổ
 tile	taɪl	gạch lát
-bracket	ˈbrækɪt	khung (thuế, giá), dấu ngoặc		98Av
+bracket	ˈbrækɪt	khung (thuế, giá)		98Av
 accrue	əˈkruː	dồn lại, tích lũy
 pottery	ˈpɑːtəri	đồ gốm
 fixture	ˈfɪkstʃər	thiết bị cố định
@@ -405,7 +405,7 @@ reversal	rɪˈvɜːsl	sự đảo ngược
 reconstruction	ˌriːkənˈstrʌkʃn	sự tái thiết
 deficiency	dɪˈfɪʃnsi	sự thiếu hụt		jgiy
 imbalance	ɪmˈbæləns	sự mất cân bằng
-contraction	kənˈtrækʃən	sự thu hẹp, sự co lại		K5f3
+contraction	kənˈtrækʃən	sự thu hẹp		K5f3
 wrinkle	ˈrɪŋkəl	nếp nhăn
 corrective	kəˈrektɪv	để sửa chữa
 complication	ˌkɑːmpləˈkeɪʃən	sự rắc rối, biến chứng
@@ -459,7 +459,7 @@ athletic	æθˈletɪk	thuộc điền kinh, khỏe mạnh
 regain	rɪˈɡeɪn	lấy lại
 dominance	ˈdɒmɪnəns	sự thống trị
 eventual	ɪˈventʃuːəl	cuối cùng (sẽ xảy ra)
-rebound	rɪˈbaʊnd	phục hồi, bật lại
+rebound	rɪˈbaʊnd	phục hồi		CICq
 hurdle	hɜːdl	rào cản
 spectator	ˈspekteɪtər	khán giả xem trận
 contestant	kənˈtestənt	thí sinh
@@ -523,7 +523,7 @@ erase	ɪˈreɪs	tẩy xóa
 explode	ɪkˈspləʊd	nổ tung
 flexibility	ˌfleksəˈbɪləti	sự linh hoạt
 activate	ˈæktəˌveɪt	kích hoạt
-tailor	ˈteɪlər	thợ may; điều chỉnh cho phù hợp		9JH0
+tailor	ˈteɪlər	thợ may		9JH0
 refresh	rɪˈfreʃ	làm mới
 commence	kəˈmens	bắt đầu (trang trọng)
 disable	dɪˈseɪbəl	vô hiệu hóa
@@ -581,7 +581,7 @@ cattle	kætl	gia súc
 bacteria	bækˈtɪriə	vi khuẩn
 # Chương 15: Cộng đồng, môi trường (2)
 timber	ˈtɪmbə(r)	gỗ xẻ
-tick	tɪk	đánh dấu, tiếng tích tắc
+tick	tɪk	đánh dấu		Y613
 greenhouse	ˈɡriːnhaʊs	nhà kính
 mower	ˈmoʊər	máy cắt cỏ
 amongst	əˈmʌŋ	ở giữa (nhiều thứ)
@@ -611,7 +611,7 @@ precious	ˈpreʃəs	quý giá
 prominent	ˈprɑːmənənt	nổi bật
 endless	ˈendləs	vô tận
 brutal	bruːtl	tàn bạo
-scratch	skrætʃ	cào, vết xước
+scratch	skrætʃ	vết xước		wOIh
 subtle	sʌtl	tinh tế, khó thấy
 lighter	ˈlaɪtər	bật lửa
 prone	prəʊn	dễ bị (điều xấu)
@@ -636,7 +636,7 @@ terrific	tərˈɪfɪk	tuyệt vời (thân mật)
 explosive	ɪkˈspləʊsɪv	chất nổ
 deluxe	dəˈlʌks	sang trọng
 flaw	flɔː	khuyết điểm, vết nứt
-transparent	trænsˈpærənt	trong suốt, minh bạch
+transparent	trænsˈpærənt	trong suốt		c3xt
 desirable	dɪˈzaɪrəbəl	đáng mong muốn
 arbitrary	ˈɑːbɪtrəri	tùy tiện
 persistent	pəˈsɪstənt	dai dẳng
@@ -708,7 +708,7 @@ enthusiastically	ɪnˌθuːziˈæstɪkli	một cách nhiệt tình
 # Chương 17: Ôn và bổ sung (1)
 gratuity	ɡrəˈtuːɪti	tiền boa
 teen	tiːn	thanh thiếu niên
-grave	ɡreɪv	nghiêm trọng, ngôi mộ
+grave	ɡreɪv	nghiêm trọng		lwED
 baker	ˈbeɪkər	thợ làm bánh
 amateur	ˈæməˌtɜːr	nghiệp dư
 homeless	ˈhoʊmləs	vô gia cư
@@ -740,11 +740,11 @@ speculator	ˈspekjuːleɪtə(r)	nhà đầu cơ
 policyholder	ˈpɑːləsiˌhoʊldər	người giữ hợp đồng bảo hiểm
 monopolist	məˈnɒpəlɪst	nhà độc quyền
 bound	baʊnd	ràng buộc, hướng tới
-pole	poʊl	cây sào, cực
+pole	poʊl	cây sào		5KAy
 bullet	ˈbʊlɪt	viên đạn
-slot	slɑːt	khe, suất
+slot	slɑːt	khe		Vo25
 bounce	baʊns	nảy lên, bị trả lại
-prop	prɑːp	chống đỡ, đạo cụ
+prop	prɑːp	chống đỡ		DdRj
 absorb	əbˈzɔːrb	hấp thụ
 dent	dent	vết lõm
 peg	peɡ	neo giá, cái chốt
@@ -758,8 +758,8 @@ plow	plaʊ	cày, máy cày
 unload	ənˈloʊd	dỡ hàng
 disconnect	dɪskəˈnekt	ngắt kết nối
 embed	ɪmˈbed	nhúng vào
-launder	ˈlɔːndə(r)	rửa (tiền), giặt ủi
-ward	wɔːrd	khoa, phòng bệnh
+launder	ˈlɔːndə(r)	giặt ủi		viao
+ward	wɔːrd	khoa		h4Iy
 whoever	huːˈevər	bất cứ ai mà
 residence	ˈrezɪdəns	nơi cư trú
 demise	dɪˈmaɪz	sự sụp đổ, cái chết
@@ -779,3 +779,55 @@ vacate	ˈveɪkeɪt	rời khỏi, bỏ trống
 converge	kənˈvɜːdʒ	hội tụ
 incline	ɪnˈklaɪn	có khuynh hướng
 overcrowd	ˌoʊvərˈkraʊd	làm quá đông
+# Chương 18: Mở rộng: Nhiều nghĩa
+appreciate	əˈpriːʃiˌeɪt	tăng giá trị
+crane	kreɪn	con sếu
+grave	ɡreɪv	ngôi mộ
+engagement	enˈɡeɪdʒmənt	lễ đính hôn		0aV3
+outgoing	ˈaʊtɡəʊɪŋ	cởi mở, hòa đồng
+elaborate	ɪˈlæbərət	giải thích thêm, nói rõ
+deed	diːd	hành động, việc làm
+quotation	kwəʊˈteɪʃn	câu trích dẫn
+beam	biːm	xà nhà
+staple	ˈsteɪpəl	ghim bấm
+drain	dreɪn	cống thoát nước
+dash	dæʃ	dấu gạch ngang
+bracket	ˈbrækɪt	dấu ngoặc
+contraction	kənˈtrækʃən	sự co thắt, co lại
+rebound	rɪˈbaʊnd	bật lại, nảy lại
+tailor	ˈteɪlər	điều chỉnh cho phù hợp
+tick	tɪk	tiếng tích tắc
+scratch	skrætʃ	gãi, cào
+transparent	trænsˈpærənt	minh bạch
+pole	poʊl	cực (Trái Đất)
+slot	slɑːt	suất, khung giờ
+prop	prɑːp	đạo cụ
+launder	ˈlɔːndə(r)	rửa (tiền)
+ward	wɔːrd	phòng bệnh
+frugal	ˈfruːɡəl	tằn tiện
+loophole	ˈluːˌphoʊl	lỗ hổng pháp lý
+counterfeit	ˈkaʊnərˌfɪt	hàng giả, làm giả
+# Chương 19: Mở rộng: Từ nâng cao hay gặp
+ambiguous	æmˈbɪɡjuːəs	mơ hồ, nhập nhằng
+meticulous	məˈtɪkjələs	tỉ mỉ
+resilient	rɪˈzɪljənt	kiên cường, mau phục hồi
+spontaneous	spɑːnˈteɪniəs	tự phát, ngẫu hứng
+redundant	rɪˈdəndənt	dư thừa
+tedious	ˈtiːdiəs	tẻ nhạt
+bottleneck	ˈbɑːtəlˌnek	nút thắt, chỗ tắc nghẽn
+aftermath	ˈæftərˌmæθ	hậu quả (sau biến cố)
+ordeal	ɔːrˈdiːl	trải nghiệm khổ sở
+pinpoint	ˈpɪnˌpɔɪnt	xác định chính xác
+jeopardize	ˈdʒepərˌdaɪz	gây nguy hại cho
+exacerbate	ɪɡˈzæsərˌbeɪt	làm trầm trọng thêm
+# Chương 20: Mở rộng: Học thuật và kỹ thuật
+curriculum	kərˈɪkjələm	chương trình giảng dạy
+underlying	ˌəndərˈlaɪɪŋ	nằm sâu bên dưới, cơ bản
+sophisticated	səˈfɪstɪˌkeɪtəd	tinh vi, phức tạp
+infinite	ˈɪnfənət	vô hạn
+adaptation	ˌædəpˈteɪʃən	sự thích nghi, bản chuyển thể
+diameter	daɪˈæmətər	đường kính
+voltage	ˈvoʊltɪdʒ	điện áp
+cylinder	ˈsɪlɪndər	hình trụ, xi lanh
+rotation	roʊˈteɪʃən	sự xoay vòng
+viral	ˈvaɪrəl	lan truyền mạnh (trên mạng)

@@ -1,0 +1,108 @@
+@zh-1
+# 这・那
+Chỉ người, vật ở gần (这) hoặc ở xa (那)|那是我的书。|Kia là sách của tôi.|Đây là sách của tôi.|Sách của tôi ở kia không?|Kia là sách của ai?
+# 都不・也不
+Nói tất cả đều không, cũng không|我们都不喝酒。|Chúng tôi đều không uống rượu.|Chúng tôi đều uống rượu.|Không phải ai trong chúng tôi cũng uống rượu.|Chúng tôi chưa uống rượu.
+# 一点儿
+Đứng sau động từ hoặc tính từ: một chút|请走慢一点儿。|Xin đi chậm một chút.|Xin đừng đi chậm.|Xin đi một đoạn thôi.|Xin đi nhanh một chút.
+# ……,好吗？
+Hỏi xin ý kiến: được không, nhé|我们明天见，好吗？|Mai mình gặp nhau nhé?|Hôm qua mình gặp nhau à?|Mai mình không gặp à?|Khi nào mình gặp nhau?
+# 太……了
+Cảm thán mức độ quá cao|这个太贵了！|Cái này đắt quá!|Cái này hơi đắt.|Cái này không đắt.|Cái này đắt hơn cái kia.
+# 在 + nơi + động từ
+Nói làm gì ở đâu|他在饭店吃饭。|Anh ấy ăn cơm ở nhà hàng.|Anh ấy đi đến nhà hàng.|Anh ấy làm việc ở nhà hàng.|Nhà hàng có cơm.
+# 多少钱
+Hỏi giá tiền|这个苹果多少钱？|Quả táo này bao nhiêu tiền?|Có bao nhiêu quả táo?|Quả táo này to chừng nào?|Ai có tiền mua táo?
+# 喜欢 + động từ
+Nói thích làm gì|我喜欢听音乐。|Tôi thích nghe nhạc.|Tôi đang nghe nhạc.|Tôi không thích nghe nhạc.|Tôi muốn học nhạc.
+# ……的时候
+Khi, lúc làm gì|我吃饭的时候不看手机。|Khi ăn cơm tôi không xem điện thoại.|Tôi vừa ăn vừa xem điện thoại.|Ăn xong tôi mới xem điện thoại.|Tôi không ăn cơm vì xem điện thoại.
+@zh-2
+# 比……多了 / 得多
+So sánh hơn rất nhiều|今天比昨天热多了。|Hôm nay nóng hơn hôm qua nhiều.|Hôm nay nóng như hôm qua.|Hôm qua nóng hơn hôm nay nhiều.|Hôm nay nóng hơn hôm qua một chút.
+# ……极了
+Cực kỳ (đứng sau tính từ)|这个菜好吃极了！|Món này ngon cực kỳ!|Món này hơi ngon.|Món này không ngon lắm.|Món này là món ngon nhất.
+# 快要……了
+Sắp, gần đến lúc|电影快要开始了。|Phim sắp bắt đầu rồi.|Phim đã bắt đầu rồi.|Phim bắt đầu rất nhanh.|Phim chưa muốn bắt đầu.
+# 不能……了
+Không thể tiếp tục nữa|我不能再吃了。|Tôi không thể ăn thêm nữa.|Tôi chưa ăn được gì.|Tôi không biết ăn món này.|Tôi có thể ăn nữa.
+# 除了
+Trừ ra, ngoài ra|除了星期天，我都工作。|Trừ chủ nhật ra, ngày nào tôi cũng làm việc.|Tôi chỉ làm việc chủ nhật.|Chủ nhật tôi cũng làm việc.|Tôi nghỉ tất cả các ngày.
+# 一边 + động từ + 一边 + động từ
+Vừa làm việc này vừa làm việc kia|他一边走一边唱歌。|Anh ấy vừa đi vừa hát.|Anh ấy đi rồi mới hát.|Anh ấy hát xong thì đi.|Anh ấy không đi cũng không hát.
+# 多 + động từ / 少 + động từ
+Nên làm gì nhiều hơn, ít hơn|你要多喝水，少喝咖啡。|Bạn nên uống nhiều nước, uống ít cà phê.|Bạn nên uống nhiều cà phê.|Bạn đã uống nhiều nước rồi.|Bạn uống cả nước lẫn cà phê.
+# 不是……，是……
+Phủ định cái này, khẳng định cái kia|他不是老师，是学生。|Anh ấy không phải thầy giáo mà là học sinh.|Anh ấy vừa là thầy vừa là học sinh.|Anh ấy không phải học sinh.|Anh ấy là thầy của học sinh.
+# 别……了
+Bảo thôi đừng làm nữa|别说了，我知道了。|Đừng nói nữa, tôi biết rồi.|Nói tiếp đi, tôi muốn biết.|Đừng nói cho ai biết.|Tôi chưa nói gì cả.
+@zh-3
+# 刚才
+Chỉ lúc nãy, vừa mới đây|刚才谁来了？|Lúc nãy ai đến vậy?|Bây giờ ai đến vậy?|Lát nữa ai đến?|Ai đến đầu tiên?
+# 一点儿也不 / 一点儿都不
+Hoàn toàn không, chẳng chút nào|这个题一点儿也不难。|Câu này chẳng khó chút nào.|Câu này hơi khó.|Câu này khó vô cùng.|Câu này khó hơn câu kia.
+# 好像
+Hình như, giống như|他好像生病了。|Hình như anh ấy bị ốm.|Chắc chắn anh ấy bị ốm.|Anh ấy không bị ốm.|Anh ấy vừa khỏi ốm.
+# 只要……都……
+Chỉ cần là, thì đều|只要是甜的，她都喜欢。|Chỉ cần là đồ ngọt thì cô ấy đều thích.|Cô ấy chỉ thích một món ngọt.|Cô ấy không thích đồ ngọt.|Cô ấy thích mọi thứ trừ đồ ngọt.
+# 越 + động từ + 越 + tính từ
+Càng làm thì càng thế nào|雨越下越大了。|Mưa càng lúc càng to.|Mưa to rồi tạnh.|Mưa nhỏ dần.|Mưa to nhất hôm nay.
+# 害怕・担心 + mệnh đề
+Sợ, lo rằng điều gì xảy ra|妈妈担心我吃不好。|Mẹ lo tôi ăn uống không tốt.|Mẹ nấu ăn không ngon.|Mẹ cấm tôi ăn.|Tôi lo mẹ ăn không tốt.
+# 像……一样
+Giống như là|他跑得像风一样快。|Anh ấy chạy nhanh như gió.|Anh ấy chạy ngược gió.|Anh ấy không thích gió.|Anh ấy chạy vì gió to.
+# 先……然后……最后……
+Kể thứ tự các bước|我们先吃饭，然后看电影，最后回家。|Chúng tôi ăn cơm trước, sau đó xem phim, cuối cùng về nhà.|Chúng tôi xem phim xong mới ăn cơm.|Chúng tôi về nhà ăn cơm rồi xem phim.|Chúng tôi vừa ăn vừa xem phim ở nhà.
+@zh-4
+# 并 + 不/没
+Nhấn mạnh phủ định: thật ra không|我并不喜欢他。|Thật ra tôi không thích anh ta.|Tôi rất thích anh ta.|Tôi và anh ta đều không thích.|Anh ta không thích tôi.
+# 到处都是
+Khắp nơi đều là|公园里到处都是人。|Trong công viên chỗ nào cũng có người.|Trong công viên chẳng có ai.|Mọi người sắp đến công viên.|Chỉ có vài người ở công viên.
+# 敢 + động từ
+Dám làm gì|他不敢一个人睡觉。|Anh ấy không dám ngủ một mình.|Anh ấy không muốn ngủ.|Anh ấy thích ngủ một mình.|Anh ấy không được ngủ một mình.
+# 以为
+Tưởng rằng (nhưng không phải)|我以为今天是星期天。|Tôi cứ tưởng hôm nay là chủ nhật.|Hôm nay đúng là chủ nhật.|Tôi muốn hôm nay là chủ nhật.|Tôi biết hôm nay không phải chủ nhật.
+# 趁
+Nhân lúc, tranh thủ|趁热吃吧。|Ăn đi cho nóng.|Nóng quá không ăn được.|Ăn đồ nóng có hại.|Đợi nguội rồi ăn.
+# 偶尔
+Thỉnh thoảng|他偶尔喝一点儿酒。|Thỉnh thoảng anh ấy uống chút rượu.|Anh ấy uống rượu suốt ngày.|Anh ấy không bao giờ uống rượu.|Anh ấy vừa uống chút rượu.
+# 受不了
+Không chịu nổi|我受不了这种天气。|Tôi không chịu nổi thời tiết này.|Tôi rất thích thời tiết này.|Tôi quen với thời tiết này rồi.|Tôi không để ý thời tiết.
+# 看来
+Xem ra, có vẻ|看来他今天不来了。|Xem ra hôm nay anh ấy không đến rồi.|Anh ấy đến xem hôm nay.|Chắc chắn anh ấy sẽ đến.|Anh ấy vừa đến xem.
+# 除非
+Trừ phi|除非下雨，我们一定去。|Trừ phi trời mưa, không thì chúng tôi nhất định đi.|Trời mưa chúng tôi vẫn đi.|Chúng tôi chỉ đi khi trời mưa.|Vì trời mưa nên chúng tôi đi.
+@zh-5
+# 幸亏
+May mà|幸亏你提醒我。|May mà bạn nhắc tôi.|Tiếc là bạn không nhắc tôi.|Bạn nên nhắc tôi.|Tôi đã nhắc bạn rồi.
+# 难怪
+Thảo nào, hèn gì|难怪他不高兴，他丢了钱包。|Thảo nào anh ấy không vui, anh ấy mất ví.|Anh ấy mất ví nhưng vẫn vui.|Anh ấy vui vì tìm được ví.|Không thể trách anh ấy làm mất ví.
+# 多亏
+Nhờ có|多亏大家帮忙，我们按时完成了。|Nhờ mọi người giúp, chúng tôi hoàn thành đúng hạn.|Mọi người không giúp nên chúng tôi trễ hạn.|Chúng tôi giúp mọi người hoàn thành.|Dù mọi người giúp, chúng tôi vẫn trễ hạn.
+# 免得
+Để khỏi, kẻo|早点儿出门，免得迟到。|Ra khỏi nhà sớm kẻo muộn.|Ra khỏi nhà sớm mà vẫn muộn.|Muộn rồi, khỏi ra khỏi nhà.|Ra khỏi nhà muộn cũng được.
+# 宁愿……也……
+Thà… còn hơn, thà… chứ không|我宁愿走路，也不坐他的车。|Tôi thà đi bộ chứ không ngồi xe anh ta.|Tôi thích ngồi xe anh ta hơn đi bộ.|Tôi đi bộ vì anh ta không có xe.|Tôi đi bộ rồi ngồi xe anh ta.
+# 非……不可
+Nhất định phải|我今天非见到他不可。|Hôm nay tôi nhất định phải gặp được anh ấy.|Hôm nay tôi không thể gặp anh ấy.|Hôm nay tôi không muốn gặp anh ấy.|Hôm nay gặp anh ấy cũng được, không gặp cũng được.
+# 没想到
+Không ngờ|没想到他会说越南语。|Không ngờ anh ấy biết nói tiếng Việt.|Anh ấy không nghĩ tới học tiếng Việt.|Ai cũng biết anh ấy nói tiếng Việt.|Anh ấy không biết nói tiếng Việt.
+# 根据……来看
+Xét theo, căn cứ vào|根据天气来看，明天会下雨。|Xét theo thời tiết thì mai sẽ mưa.|Dù thời tiết xấu, mai không mưa.|Mai mưa nên phải xem thời tiết.|Thời tiết mai khó đoán.
+@zh-6
+# 不见得
+Chưa chắc, không hẳn|贵的东西不见得好。|Đồ đắt chưa chắc đã tốt.|Đồ đắt nhất định tốt.|Đồ tốt thì không đắt.|Không thấy đồ nào vừa đắt vừa tốt.
+# 归根到底
+Suy cho cùng|归根到底，这是他自己的选择。|Suy cho cùng, đây là lựa chọn của chính anh ấy.|Cuối cùng anh ấy đã lựa chọn.|Đây không phải lựa chọn của anh ấy.|Anh ấy hối hận về lựa chọn này.
+# 一概
+Tất cả đều, nhất loạt|过期的票一概不退。|Vé quá hạn nhất loạt không hoàn tiền.|Vé quá hạn được hoàn một phần.|Một số vé quá hạn được hoàn.|Vé chưa dùng không được hoàn.
+# 随即
+Ngay sau đó|他说完，随即离开了。|Anh ấy nói xong là rời đi ngay.|Anh ấy rời đi mà không nói.|Anh ấy nói rằng sẽ rời đi.|Nói xong anh ấy ở lại.
+# 连同
+Cùng với, kèm theo|请把照片连同表格一起寄来。|Xin gửi ảnh kèm với biểu mẫu.|Xin gửi ảnh, không cần biểu mẫu.|Xin gửi biểu mẫu trước, ảnh sau.|Xin dán ảnh lên tường.
+# 照样
+Vẫn như thường|没有他，我们照样能赢。|Không có anh ta, chúng tôi vẫn thắng như thường.|Không có anh ta, chúng tôi thua.|Có anh ta chúng tôi mới thắng.|Chúng tôi thắng nhờ anh ta.
+# 无非
+Chẳng qua chỉ là|他来无非是想借钱。|Anh ta đến chẳng qua chỉ muốn vay tiền.|Anh ta đến không phải để vay tiền.|Anh ta đến để trả tiền.|Anh ta không dám đến vay tiền.
+# 岂不是
+Chẳng phải là… sao|这样做岂不是更麻烦？|Làm thế chẳng phải càng phiền hơn sao?|Làm thế không phiền gì cả.|Ai làm phiền bạn thế?|Làm thế nào cho bớt phiền?

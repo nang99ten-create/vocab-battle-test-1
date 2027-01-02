@@ -70,3 +70,25 @@ Sau khi đã làm xong việc gì|Having finished the report, he went home.|Làm
 Diễn tả việc xảy ra trước động từ chính|He seems to have forgotten the meeting.|Có vẻ anh ấy đã quên cuộc họp.|Có vẻ anh ấy sắp quên cuộc họp.|Anh ấy muốn quên cuộc họp.|Anh ấy nhìn thấy cuộc họp bị quên.
 # Sự hòa hợp chủ ngữ và động từ
 the number of + số ít; a number of + số nhiều|The number of visitors is growing.|Số lượng khách đang tăng.|Một số khách đang lớn lên.|Khách đang đếm số.|Nhiều khách đang đến.
+# due to the fact that
+Nêu nguyên nhân bằng cả một câu|We were late due to the fact that the road was closed.|Chúng tôi đến muộn vì đường bị chặn.|Đường bị chặn vì chúng tôi đến muộn.|Chúng tôi đến muộn dù đường không bị chặn.|Chúng tôi đến sớm vì đường bị chặn.
+# so as to / so as not to
+Nêu mục đích: để, để không|She spoke quietly so as not to wake the baby.|Cô ấy nói khẽ để không đánh thức em bé.|Cô ấy nói khẽ nhưng em bé vẫn thức.|Cô ấy nói khẽ vì em bé đã thức.|Cô ấy nói khẽ để đánh thức em bé.
+# no longer / not ... anymore
+Nói việc gì không còn nữa|This model is no longer available.|Mẫu này không còn bán nữa.|Mẫu này sẽ có sớm.|Mẫu này chưa từng được bán.|Mẫu này vẫn còn bán.
+# as if / as though
+Nói như thể là|He talks as if he knew everything.|Anh ta nói cứ như thể biết hết mọi thứ.|Anh ta nói mọi thứ anh ta biết.|Nếu biết thì anh ta đã nói.|Anh ta biết hết nhưng không nói.
+# apart from / except for
+Nói ngoại trừ cái gì|Everyone came except for Tom.|Mọi người đều đến trừ Tom.|Mọi người đều đến, cả Tom nữa.|Chỉ có Tom đến.|Tom đến trước mọi người.
+# cause / enable / encourage + O + to V
+Khiến, giúp, khuyến khích ai làm gì|The app enables users to learn anywhere.|Ứng dụng giúp người dùng học ở bất cứ đâu.|Ứng dụng bắt người dùng học ở nhà.|Ứng dụng cấm người dùng học ở ngoài.|Người dùng tạo ra ứng dụng để học.
+# have difficulty / trouble + V-ing
+Gặp khó khăn khi làm gì|I had trouble finding your house.|Tôi khó khăn lắm mới tìm ra nhà bạn.|Tôi dễ dàng tìm ra nhà bạn.|Nhà bạn đang gặp rắc rối.|Tôi không muốn tìm nhà bạn.
+# by the time
+Trước lúc việc này xảy ra thì việc kia đã xong|By the time we arrived, the film had started.|Lúc chúng tôi tới thì phim đã bắt đầu rồi.|Chúng tôi tới đúng lúc phim bắt đầu.|Chúng tôi tới thì phim mới bắt đầu.|Khi phim bắt đầu thì chúng tôi về.
+# It turns out that
+Nói kết quả hóa ra là thế nào|It turned out that he was right.|Hóa ra anh ấy đúng.|Anh ấy quay về bên phải.|Anh ấy luôn nghĩ mình đúng.|Không ai biết anh ấy có đúng không.
+# the same ... as / different from
+So sánh giống, khác|Your bag is the same color as mine.|Túi của bạn cùng màu với túi của tôi.|Túi của bạn khác màu túi của tôi.|Túi của bạn đẹp hơn túi của tôi.|Túi này là của bạn và tôi.
+# not necessarily
+Nói không hẳn là, chưa chắc|Expensive food is not necessarily good.|Đồ ăn đắt chưa chắc đã ngon.|Đồ ăn đắt thì không ngon.|Đồ ăn ngon thì phải đắt.|Không cần ăn đồ đắt.

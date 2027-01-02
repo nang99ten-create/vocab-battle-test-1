@@ -45,7 +45,7 @@
 蛋糕	dàngāo	bánh kem
 香蕉	xiāngjiāo	chuối
 西瓜	xīguā	dưa hấu
-糖	táng	đường, kẹo
+糖	táng	đường		0knW
 甜	tián	ngọt
 饮料	yǐnliào	đồ uống
 啤酒	píjiǔ	bia
@@ -98,16 +98,16 @@
 洗衣机	xǐyījī	máy giặt
 卫生间	wèishēngjiān	nhà vệ sinh
 洗澡	xǐzǎo	tắm
-刷	shuā	chải, quẹt
+刷	shuā	chải		LinK
 牙刷	yáshuā	bàn chải đánh răng
-刮	guā	thổi (gió), cạo
+刮	guā	thổi (gió)		qL6L
 打扫	dǎsǎo	quét dọn
 扫	sǎo	quét
 干净	gānjìng	sạch sẽ
 脏	zāng	bẩn	赃
 干	gàn	làm (việc)
-关	guān	đóng, tắt
-放	fàng	đặt, thả
+关	guān	đóng		9sZ3
+放	fàng	đặt		gD20
 把	bǎ	lấy, đem (giới từ)
 箱子	xiāngzi	va li, thùng
 瓶子	píngzi	cái chai
@@ -117,7 +117,7 @@
 过去	guòqù	quá khứ, trước đây
 前年	qiánnián	năm kia
 后年	hòunián	năm sau nữa
-半天	bàntiān	nửa ngày, hồi lâu
+半天	bàntiān	nửa ngày		eG78
 刚才	gāngcái	vừa rồi
 刚	gāng	vừa, vừa mới
 刚刚	gānggāng	vừa nãy, vừa mới
@@ -177,7 +177,7 @@
 经过	jīngguò	trải qua, đi qua
 迟到	chídào	đến muộn
 着急	zháojí	sốt ruột
-急	jí	gấp, vội
+急	jí	vội		makJ
 开机	kāijī	bật máy
 关机	guānjī	tắt máy
 到处	dàochù	khắp nơi
@@ -197,7 +197,7 @@
 照相	zhàoxiàng	chụp hình
 拍照	pāizhào	chụp ảnh
 照片	zhàopiàn	bức ảnh
-照	zhào	chụp, soi
+照	zhào	chụp		Br2W
 检票	jiǎnpiào	soát vé
 城市	chéngshì	thành phố
 国家	guójiā	quốc gia
@@ -230,7 +230,7 @@
 句	jù	câu (lượng từ)
 段	duàn	đoạn, quãng
 页	yè	trang (sách)
-节	jié	ngày lễ, tiết
+节	jié	ngày lễ		5PAc
 作业	zuòyè	bài tập
 练习	liànxí	luyện tập
 练	liàn	luyện
@@ -243,9 +243,9 @@
 外语	wàiyǔ	ngoại ngữ
 语言	yǔyán	ngôn ngữ
 # Bài 12: Học thế nào
-明白	míngbai	hiểu, rõ ràng
+明白	míngbai	hiểu		2HnN
 清楚	qīngchu	rõ ràng
-记	jì	ghi, nhớ
+记	jì	ghi		Qp64
 忘记	wàngjì	quên mất
 查	chá	tra, kiểm tra
 检查	jiǎnchá	kiểm tra
@@ -266,7 +266,7 @@
 懂得	dǒngde	hiểu được
 认得	rènde	nhận ra
 笔记	bǐjì	ghi chép
-笔记本	bǐjìběn	sổ ghi chép, máy tính xách tay
+笔记本	bǐjìběn	sổ ghi chép		syZL
 该	gāi	nên, đến lượt
 应该	yīnggāi	nên, phải
 # Bài 13: Sức khỏe
@@ -321,7 +321,7 @@
 表演	biǎoyǎn	biểu diễn
 新闻	xīnwén	tin tức
 故事	gùshi	câu chuyện
-丢	diū	mất, vứt
+丢	diū	mất		Sxlh
 名人	míngrén	người nổi tiếng
 画家	huàjiā	họa sĩ
 电子书	diànzǐshū	sách điện tử
@@ -380,7 +380,7 @@
 牛	niú	con bò
 羊	yáng	con cừu, dê
 鸡	jī	con gà
-毛	máo	lông, hào (tiền)
+毛	máo	lông		7FuB
 大熊猫	dàxióngmāo	gấu trúc
 养	yǎng	nuôi
 # Bài 19: Tiền bạc và mua bán
@@ -421,14 +421,14 @@
 邮件	yóujiàn	thư điện tử, bưu kiện
 电	diàn	điện
 报纸	bàozhǐ	báo giấy
-信	xìn	thư, tin
-封	fēng	phong, bức (thư)
+信	xìn	thư		flhk
+封	fēng	bức (thư)		blUv
 名单	míngdān	danh sách
-发	fā	gửi, phát
-收	shōu	nhận, thu
+发	fā	gửi		rMBX
+收	shōu	nhận		gRJS
 收到	shōudào	nhận được
 受到	shòudào	chịu, nhận được
-接	jiē	đón, nhận
+接	jiē	đón		Ln1i
 搬	bān	dọn, chuyển
 搬家	bānjiā	chuyển nhà
 帮助	bāngzhù	sự giúp đỡ, giúp
@@ -498,7 +498,7 @@
 才	cái	mới, vừa mới
 常见	cháng jiàn	thường gặp
 以外	yǐwài	ngoài ... ra, bên ngoài
-慢慢	mànmàn	chầm chậm, dần dần
+慢慢	mànmàn	chầm chậm		SV29
 # Bài 24: Thay đổi và quan hệ (1)
 变	biàn	biến đổi
 变成	biànchéng	biến thành
@@ -531,3 +531,62 @@
 行	xíng	được, đi
 地	dì	đất, mặt đất	第
 员	yuán	nhân viên, thành viên
+# Bài 26: Mở rộng: Nhiều nghĩa
+送	sòng	giao (hàng)
+信	xìn	tin, tin tưởng
+封	fēng	niêm phong, đóng kín
+收	shōu	thu, dọn (đồ)
+糖	táng	kẹo
+明白	míngbai	rõ ràng
+接	jiē	nhận, nghe (điện thoại)
+刷	shuā	quẹt (thẻ), lướt
+刮	guā	cạo
+放	fàng	thả, được nghỉ
+放	fàng	mở (nhạc, phim)
+节	jié	tiết (học)
+关	guān	tắt (máy, đèn)
+笔记本	bǐjìběn	máy tính xách tay
+照	zhào	soi, chiếu sáng
+照	zhào	theo, như
+急	jí	gấp, khẩn cấp
+丢	diū	vứt, ném
+发	fā	phát, nổi (bệnh, nóng)
+记	jì	nhớ
+毛	máo	hào (tiền)
+慢慢	mànmàn	dần dần
+半天	bàntiān	lâu lắm, hồi lâu
+意思	yìsi	thú vị (có ý nghĩa)
+脸	liǎn	thể diện
+头	tóu	con (đếm trâu bò)
+# Bài 27: Mở rộng: Cơ thể, tính cách, cảm xúc
+膝盖	xīgài	đầu gối
+喉咙	hóulóng	cổ họng
+口罩	kǒuzhào	khẩu trang
+自私	zìsī	ích kỷ
+# Bài 28: Mở rộng: Mạng và giải trí
+粉丝	fěnsī	người hâm mộ, fan
+自拍	zìpāi	chụp ảnh tự sướng
+玩家	wánjiā	người chơi game
+魔术	móshù	ảo thuật
+动画片	dònghuàpiàn	phim hoạt hình
+演唱会	yǎnchànghuì	buổi hòa nhạc
+女神	nǚshén	nữ thần
+天使	tiānshǐ	thiên thần
+魔法	mófǎ	phép thuật
+恐龙	kǒnglóng	khủng long
+# Bài 29: Mở rộng: Cụm từ hay dùng
+怎么回事	zěnmehuíshì	chuyện gì vậy
+忍不住	rěnbuzhù	không nhịn được
+找到	zhǎodào	tìm thấy
+记住	jìzhù	ghi nhớ
+变得	biànde	trở nên
+越来越	yuèláiyuè	càng ngày càng
+看出	kànchū	nhận ra, nhìn ra
+想起	xiǎngqǐ	nhớ ra, nhớ lại
+走进	zǒujìn	bước vào
+送给	sònggěi	tặng cho
+不怕	búpà	không sợ
+花钱	huāqián	tiêu tiền
+穷人	qióngrén	người nghèo
+坏人	huàirén	người xấu
+钱包	qiánbāo	cái ví

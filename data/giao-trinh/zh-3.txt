@@ -73,3 +73,22 @@ np: 被
 # Nói rõ ý mình
 tu: @Nói rõ ý mình @Mức độ và tần suất @*
 cau: *
+# Mở rộng: Nhiều nghĩa
+moi: 1
+chude: Mở rộng: Nhiều nghĩa
+cau: ~
+np: 刚才 ;; 一点儿也不 / 一点儿都不 ;; 好像 ;; 只要……都……
+# Mở rộng: Cơ thể, tính cách, cảm xúc
+moi: 1
+chude: Mở rộng: Cơ thể, tính cách, cảm xúc
+cau: ~
+# Mở rộng: Mạng và giải trí
+moi: 1
+chude: Mở rộng: Mạng và giải trí
+cau: ~
+np: 越 + động từ + 越 + tính từ ;; 害怕・担心 + mệnh đề
+# Mở rộng: Cụm từ hay dùng
+moi: 1
+chude: Mở rộng: Cụm từ hay dùng
+cau: ~
+np: 像……一样 ;; 先……然后……最后……

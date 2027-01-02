@@ -88,3 +88,21 @@ Hơi, một chút (thường không vừa ý)|我[wǒ] 有点儿[yǒudiǎnr] 累
 Vẫn còn; ngoài ra còn|我[wǒ] 还[hái] 没[méi] 吃饭[chīfàn] 。|Tôi vẫn chưa ăn cơm.|Tôi ăn cơm rồi.|Tôi không ăn cơm nữa.|Tôi còn cơm.
 # 再
 Lại nữa (việc chưa xảy ra)|请[qǐng] 再说[zàishuō] 一次[yícì] 。|Xin nói lại một lần nữa.|Anh đã nói lại rồi.|Đừng nói nữa.|Xin nói một lần thôi.
+# 这・那
+Chỉ người, vật ở gần (这) hoặc ở xa (那)|那[nà] 是[shì] 我[wǒ] 的[de] 书[shū] 。|Kia là sách của tôi.|Đây là sách của tôi.|Sách của tôi ở kia không?|Kia là sách của ai?
+# 都不・也不
+Nói tất cả đều không, cũng không|我们[wǒmen] 都[dōu] 不[bù] 喝酒[hējiǔ] 。|Chúng tôi đều không uống rượu.|Chúng tôi đều uống rượu.|Không phải ai trong chúng tôi cũng uống rượu.|Chúng tôi chưa uống rượu.
+# 一点儿
+Đứng sau động từ hoặc tính từ: một chút|请[qǐng] 走[zǒu] 慢[màn] 一点儿[yìdiǎnr] 。|Xin đi chậm một chút.|Xin đừng đi chậm.|Xin đi một đoạn thôi.|Xin đi nhanh một chút.
+# ……,好吗？
+Hỏi xin ý kiến: được không, nhé|我们[wǒmen] 明天[míngtiān] 见[jiàn] ， 好[hǎo] 吗[ma] ？|Mai mình gặp nhau nhé?|Hôm qua mình gặp nhau à?|Mai mình không gặp à?|Khi nào mình gặp nhau?
+# 太……了
+Cảm thán mức độ quá cao|这个[zhège] 太贵[tàiguì] 了[le] ！|Cái này đắt quá!|Cái này hơi đắt.|Cái này không đắt.|Cái này đắt hơn cái kia.
+# 在 + nơi + động từ
+Nói làm gì ở đâu|他[tā] 在[zài] 饭店[fàndiàn] 吃饭[chīfàn] 。|Anh ấy ăn cơm ở nhà hàng.|Anh ấy đi đến nhà hàng.|Anh ấy làm việc ở nhà hàng.|Nhà hàng có cơm.
+# 多少钱
+Hỏi giá tiền|这个[zhège] 苹果[píngguǒ] 多少[duōshao] 钱[qián] ？|Quả táo này bao nhiêu tiền?|Có bao nhiêu quả táo?|Quả táo này to chừng nào?|Ai có tiền mua táo?
+# 喜欢 + động từ
+Nói thích làm gì|我[wǒ] 喜欢[xǐhuan] 听[tīng] 音乐[yīnyuè] 。|Tôi thích nghe nhạc.|Tôi đang nghe nhạc.|Tôi không thích nghe nhạc.|Tôi muốn học nhạc.
+# ……的时候
+Khi, lúc làm gì|我[wǒ] 吃饭[chīfàn] 的[de] 时候[shíhou] 不[bù] 看[kàn] 手机[shǒujī] 。|Khi ăn cơm tôi không xem điện thoại.|Tôi vừa ăn vừa xem điện thoại.|Ăn xong tôi mới xem điện thoại.|Tôi không ăn cơm vì xem điện thoại.

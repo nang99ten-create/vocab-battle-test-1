@@ -25,7 +25,7 @@
 上来	shànglái	lên đây
 时	shí	lúc, giờ
 点	diǎn	gọi món, chọn
-正	zhèng	đang, chính
+正	zhèng	đang		1O4o
 就	jiù	thì, liền, ngay
 已经	yǐjīng	đã, rồi
 经常	jīngcháng	thường xuyên
@@ -37,7 +37,7 @@
 床	chuáng	cái giường
 楼	lóu	tầng, tòa nhà
 门口	ménkǒu	cửa ra vào
-包	bāo	túi, bao, gói
+包	bāo	túi		j06t
 刷牙	shuāyá	đánh răng
 # Bài 3: Hỏi đường
 走	zǒu	đi, đi bộ
@@ -56,11 +56,11 @@
 下面	xiàmiàn	bên dưới
 里面	lǐmiàn	bên trong, phía trong
 外面	wàimiàn	bên ngoài, ngoài kia
-离	lí	cách, rời
+离	lí	cách		caEq
 近	jìn	gần
 远	yuǎn	xa
 从	cóng	từ (điểm bắt đầu)
-过	guò	qua, đi qua
+过	guò	qua		BNAO
 过	guo	đã từng (trợ từ)
 # Bài 4: Đi lại
 站	zhàn	trạm, bến
@@ -101,7 +101,7 @@
 让	ràng	để, cho phép
 跟	gēn	cùng, theo
 一起	yìqǐ	cùng nhau
-还是	háishi	hay là, vẫn
+还是	háishi	hay là		-sYL
 得	de	được, đến mức (trợ từ sau động từ)	的
 服务员	fúwùyuán	nhân viên phục vụ
 羊肉	yángròu	thịt dê, thịt cừu
@@ -123,7 +123,7 @@
 这样	zhèyàng	như thế này
 那样	nàyàng	như thế kia
 万	wàn	vạn, mười nghìn
-送	sòng	tặng, tiễn
+送	sòng	tặng		4in_
 蓝色	lánsè	màu xanh lam
 # Bài 7: Sức khỏe
 身体	shēntǐ	cơ thể, sức khỏe
@@ -134,14 +134,14 @@
 累	lèi	mệt
 药	yào	thuốc
 药店	yàodiàn	hiệu thuốc
-坏	huài	hỏng, xấu
+坏	huài	hỏng		kUcY
 舒服	shūfu	dễ chịu, thoải mái
 别	bié	đừng
 笑	xiào	cười
 快乐	kuàilè	vui vẻ, hạnh phúc
 面	miàn	mặt, phía
 # Bài 8: Trường học
-班	bān	lớp, ca
+班	bān	lớp		85d9
 教室	jiàoshì	phòng học
 高中	gāozhōng	trường cấp ba
 开学	kāixué	khai giảng
@@ -173,7 +173,7 @@
 足球	zúqiú	bóng đá
 篮球	lánqiú	bóng rổ
 踢	tī	đá (bóng)
-打	dǎ	đánh, chơi, gọi
+打	dǎ	đánh, chơi		g-CN
 跳舞	tiàowǔ	nhảy múa
 花	huā	hoa, bông hoa
 花	huā	tiêu (tiền), tốn
@@ -223,3 +223,51 @@
 但是	dànshì	nhưng mà
 但	dàn	nhưng
 为什么	wèi shénme	tại sao
+# Bài 13: Mở rộng: Nhiều nghĩa
+开	kāi	nở (hoa)
+要	yào	sắp
+上	shàng	trước, vừa qua
+下	xià	sau, tới
+下	xià	rơi (mưa, tuyết)
+点	diǎn	một chút
+分	fēn	điểm (thi)
+对	duì	đôi, cặp
+看	kàn	khám (bệnh), thăm
+打	dǎ	gọi (điện thoại)
+包	bāo	gói, bọc
+班	bān	ca làm việc
+送	sòng	tiễn, đưa
+还是	háishi	vẫn, vẫn là
+坏	huài	xấu, hư
+离	lí	rời, xa
+回	huí	trả lời (thư, tin nhắn)
+正	zhèng	chính giữa, ngay thẳng
+# Bài 14: Mở rộng: Ăn uống và đồ dùng
+芒果	mángguǒ	quả xoài
+柠檬	níngméng	quả chanh
+胡萝卜	húluóbo	cà rốt
+烤鸭	kǎoyā	vịt quay
+肥皂	féizào	xà phòng
+# Bài 15: Mở rộng: Người và nơi chốn
+女孩子	nǚháizi	cô gái
+美女	měinǚ	người đẹp, mỹ nữ
+火车站	huǒchēzhàn	ga tàu hỏa
+游泳池	yóuyǒngchí	bể bơi
+# Bài 16: Mở rộng: Nói chuyện hằng ngày
+年轻人	niánqīngrén	người trẻ
+第一次	dìyīcì	lần đầu tiên
+看起来	kànqǐlái	trông có vẻ
+想要	xiǎngyào	muốn có
+一点点	yìdiǎndiǎn	một chút xíu
+街上	jiēshang	trên phố
+小镇	xiǎozhèn	thị trấn nhỏ
+长大	zhǎngdà	lớn lên, trưởng thành
+上次	shàngcì	lần trước
+没错	méicuò	đúng rồi, không sai
+没想到	méixiǎngdào	không ngờ
+好人	hǎorén	người tốt
+大门	dàmén	cổng chính
+喝酒	hējiǔ	uống rượu
+赚钱	zhuànqián	kiếm tiền
+一会	yíhuì	một lát
+生气了	shēngqìle	giận rồi

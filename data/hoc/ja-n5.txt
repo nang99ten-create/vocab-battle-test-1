@@ -231,7 +231,7 @@
 切符	きっぷ	vé
 道	みち	con đường
 入る	はいる	đi vào
-出る	でる	ra ngoài, xuất hiện
+出る	でる	ra ngoài		NoDF
 出口	でぐち	lối ra
 入口	いりぐち	lối vào
 荷物	にもつ	hành lý
@@ -290,7 +290,7 @@
 お酒	おさけ	rượu
 おいしい		ngon
 見る	みる	nhìn, xem
-聞く	きく	nghe, hỏi
+聞く	きく	nghe		lohB
 読む	よむ	đọc
 書く	かく	viết
 話す	はなす	nói chuyện
@@ -307,13 +307,13 @@
 返す	かえす	trả lại
 渡す	わたす	đưa, trao
 見せる	みせる	cho xem
-頼む	たのむ	nhờ, gọi món
+頼む	たのむ	nhờ		-T2W
 手紙	てがみ	lá thư
 切手	きって	con tem
 葉書	はがき	bưu thiếp
 封筒	ふうとう	phong bì
 ポスト		hòm thư
-メール		thư điện tử, tin nhắn
+メール		thư điện tử		1Psj
 もしもし		a lô
 切る	きる	cắt
 はし		đôi đũa
@@ -366,7 +366,7 @@
 つまらない		chán, tẻ nhạt
 忙しい	いそがしい	bận rộn
 楽しい	たのしい	vui
-きれい		đẹp, sạch
+きれい		đẹp		Waae
 静か	しずか	yên tĩnh
 賑やか	にぎやか	náo nhiệt
 有名	ゆうめい	nổi tiếng
@@ -422,7 +422,7 @@
 後ろ	うしろ	phía sau
 中	なか	bên trong
 外	そと	bên ngoài
-隣	となり	bên cạnh, hàng xóm
+隣	となり	bên cạnh		yab_
 右	みぎ	bên phải
 左	ひだり	bên trái
 近く	ちかく	gần đây (địa điểm)
@@ -565,13 +565,13 @@
 出かける	でかける	đi ra ngoài
 疲れる	つかれる	mệt
 待つ	まつ	chờ đợi
-持つ	もつ	cầm, có
+持つ	もつ	cầm		Htt1
 開ける	あける	mở (cửa, hộp)
 閉める	しめる	đóng (cửa)
 開く	あく	mở ra (tự động)
 閉まる	しまる	đóng lại (tự động)
 つける		bật (đèn, điện)
-消す	けす	tắt, xóa
+消す	けす	tắt		cRcM
 消える	きえる	biến mất, tắt
 # Chương 13: Muốn gì, đi làm gì (2)
 入れる	いれる	cho vào, bỏ vào
@@ -591,7 +591,7 @@
 登る	のぼる	leo, trèo
 着く	つく	đến nơi
 # Chương 14: Nhờ vả, đang làm gì (1)
-違う	ちがう	khác, sai
+違う	ちがう	khác		Jhfy
 飛ぶ	とぶ	bay, nhảy
 並ぶ	ならぶ	xếp hàng
 並べる	ならべる	bày ra, xếp thành hàng
@@ -619,7 +619,7 @@
 ずつ		mỗi, từng
 さあ		nào, thôi nào
 そうして		rồi thì
-度	ど	lần, độ
+度	ど	lần		M8Bw
 誰か	だれか	ai đó
 縦	たて	chiều dọc
 # Chương 15: Xin phép và cấm (1)
@@ -694,7 +694,7 @@
 痛い	いたい	đau
 風邪	かぜ	cảm cúm
 医者	いしゃ	bác sĩ
-薄い	うすい	mỏng, nhạt
+薄い	うすい	mỏng		7pQi
 長い	ながい	dài
 短い	みじかい	ngắn
 重い	おもい	nặng
@@ -714,7 +714,7 @@
 強い	つよい	mạnh
 弱い	よわい	yếu
 太い	ふとい	béo, dày
-細い	ほそい	gầy, mảnh
+細い	ほそい	mảnh		_Gnp
 厚い	あつい	dày
 丸い	まるい	tròn
 若い	わかい	trẻ
@@ -826,3 +826,32 @@
 皆さん	みなさん	mọi người (lịch sự)
 みんな		mọi người
 自分	じぶん	bản thân
+# Chương 21: Mở rộng: Nhiều nghĩa
+出る	でる	xuất hiện, tham gia
+聞く	きく	hỏi
+頼む	たのむ	gọi món
+メール		tin nhắn
+きれい		sạch sẽ
+隣	となり	nhà hàng xóm
+消す	けす	xóa, tẩy
+持つ	もつ	có, sở hữu
+違う	ちがう	sai, nhầm
+度	ど	độ (nhiệt độ)
+薄い	うすい	nhạt (vị, màu)
+細い	ほそい	gầy, thon
+# Chương 22: Mở rộng: Đồ ăn và con vật
+トマト		cà chua
+レモン		quả chanh vàng
+いちご		dâu tây
+アイス		kem
+チョコ		sô cô la
+クッキー		bánh quy
+チキン		thịt gà (món)
+ライオン		sư tử
+パンダ		gấu trúc
+ホームページ		trang web
+ゴルフ		đánh gôn
+キッチン		nhà bếp
+メガネ		kính mắt
+マンガ		truyện tranh
+ロボット		người máy, rô bốt

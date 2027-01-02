@@ -66,3 +66,28 @@ np: Đảo ngữ với not only ;; Only when / Only after + đảo ngữ
 chude: *
 cau: ~
 np: Hardly ... when / No sooner ... than ;; Had I known / Should you need / Were I ;; thereby + V-ing
+# Mở rộng: Nhiều nghĩa
+moi: 1
+chude: Mở rộng: Nhiều nghĩa
+cau: ~
+np: Not until ... + đảo ngữ ;; Little / Under no circumstances + đảo ngữ ;; So + tính từ + đảo ngữ + that ;; be bound to / be likely to ;; at the expense of ;; in light of / in view of
+# Mở rộng: Xã hội và pháp luật
+moi: 1
+chude: Mở rộng: Xã hội và pháp luật
+cau: ~
+np: as opposed to
+# Mở rộng: Khoa học và môi trường
+moi: 1
+chude: Mở rộng: Khoa học và môi trường
+cau: ~
+np: to the extent that
+# Mở rộng: Tính chất và trạng thái
+moi: 1
+chude: Mở rộng: Tính chất và trạng thái
+cau: ~
+np: be worth / be worthy of ;; may as well / might as well
+# Mở rộng: Thế giới và lịch sử
+moi: 1
+chude: Mở rộng: Thế giới và lịch sử
+cau: ~
+np: needless to say ;; be on the verge of + V-ing

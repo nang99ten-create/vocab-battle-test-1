@@ -56,3 +56,8 @@ Kiểu vẽ ban đầu: pixel 16×16, nhìn từ trên xuống, nay là kiểu m
 - Mã món mới: `mn` món ăn, `qg` khoáng sản và quà quái, `th` thuốc và mồi, `vk` vũ khí, `bn` bù nhìn, `ln` lò nung, `cup` cuốc chim.
 - Hỏi từ trong trò mới: `G.boDe(n)` lấy mục đang học hoặc đã học, `G.hoiNhanh(tên, L, xong)`.
 - Bài thử: `tools/tests/nong-trai-moi-browser-test.cjs`.
+
+# Bớt lặp từ (02/01/2027, người dùng thấy từ lặp lại nhiều)
+- Thay cho thứ tự cũ ở mục "Từ và ngữ pháp": cứ 3 cây thì 1 cây mang mục sai, 2 cây mang mục chưa học. Từ chưa học xáo ngẫu nhiên mỗi lần mở, tránh từ vừa gặp ở săn đêm, đua xe (`vbbstu`).
+- Thư: đúng lần 1 thì 2 ngày sau hỏi lại, đúng lần 2 thì 3 ngày sau, đủ 3 lần liền thì vào sổ từ. Mỗi sáng tối đa 12 câu (`HOITD`).
+- Trò nhỏ (`G.boDe`): mục vừa hỏi nghỉ 60 lượt.

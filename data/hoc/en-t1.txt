@@ -2,7 +2,7 @@
 yes	jes	vâng, có
 no	noʊ	không
 okay	ˌoʊˈkeɪ	được, ổn
-please	pliːz	làm ơn, xin mời; làm hài lòng
+please	pliːz	làm ơn, xin mời		lapb
 sorry	ˈsɑːri	xin lỗi, tiếc
 thank	θæŋk	cảm ơn
 welcome	ˈwelkəm	chào đón
@@ -21,7 +21,7 @@ goodbye	ˌɡʊdˈbaɪ	tạm biệt
 water	ˈwɔːtər	nước
 food	fuːd	thức ăn
 house	haʊs	ngôi nhà
-book	bʊk	quyển sách, đặt chỗ		2NNn
+book	bʊk	quyển sách		2NNn
 dog	dɔːɡ	con chó
 # Chương 1: Gặp gỡ, giới thiệu (2)
 man	mæn	đàn ông
@@ -77,7 +77,7 @@ aunt	ænt	cô, dì
 cousin	ˈkʌzən	anh chị em họ
 # Chương 2: Cái này, cái kia (1)
 this	ðɪs	cái này
-that	ðæt	cái đó, rằng
+that	ðæt	cái đó		_B4J
 a	ə	một
 the	ðə	mạo từ xác định
 here	hiːr	ở đây
@@ -131,17 +131,17 @@ new	nuː	mới
 small	smɔːl	nhỏ
 little	ˈlɪtəl	ít, nhỏ
 long	lɔːŋ	dài
-short	ʃɔːrt	ngắn, thấp
+short	ʃɔːrt	ngắn		sVUR
 high	haɪ	cao
 low	loʊ	thấp
 hot	hɑːt	nóng
 cold	koʊld	lạnh
 easy	ˈiːzi	dễ
 difficult	ˈdɪfəkəlt	khó
-hard	hɑːrd	cứng, khó khăn
+hard	hɑːrd	khó khăn		29Yr
 happy	ˈhæpi	vui vẻ
 beautiful	ˈbjuːtəfəl	xinh đẹp
-pretty	ˈprɪti	dễ thương, xinh
+pretty	ˈprɪti	dễ thương		RNr5
 nice	naɪs	tử tế, đẹp
 bad	bæd	xấu, tệ
 great	ɡreɪt	tuyệt vời
@@ -149,15 +149,15 @@ fast	fæst	nhanh
 quickly	ˈkwɪkli	nhanh chóng
 clean	kliːn	sạch
 dark	dɑːrk	tối
-light	laɪt	ánh sáng, nhẹ
+light	laɪt	ánh sáng		YfRL
 deep	diːp	sâu
 wide	waɪd	rộng
 pink	pɪŋk	màu hồng
-orange	ˈɔːrəndʒ	quả cam, màu cam		nGRC
+orange	ˈɔːrəndʒ	quả cam		nGRC
 # Chương 3: Số đếm và giờ giấc (1)
 one	wʌn	một
 first	fɜːrst	đầu tiên
-second	ˈsekənd	thứ hai, giây
+second	ˈsekənd	thứ hai		89bL
 number	ˈnʌmbər	con số
 many	ˈmeni	nhiều (đếm được)
 much	mʌtʃ	nhiều (không đếm được)
@@ -223,7 +223,7 @@ month	mʌnθ	tháng
 year	jɪr	năm
 hour	ˈaʊər	giờ
 minute	ˈmɪnət	phút
-date	deɪt	ngày tháng, cuộc hẹn
+date	deɪt	cuộc hẹn		RFG8
 late	leɪt	muộn
 early	ˈɜːrli	sớm
 soon	suːn	sớm, chẳng bao lâu
@@ -297,7 +297,7 @@ road	roʊd	con đường
 school	skuːl	trường học
 hospital	ˈhɑːˌspɪtəl	bệnh viện
 bank	bæŋk	ngân hàng
-store	stɔːr	cửa hàng, lưu trữ
+store	stɔːr	cửa hàng		q1L6
 shop	ʃɑːp	cửa hàng
 restaurant	ˈrestərˌɑːnt	nhà hàng
 hotel	hoʊˈtel	khách sạn
@@ -319,7 +319,7 @@ at	æt	tại, ở
 to	tuː	đến, để
 from	frʌm	từ
 down	daʊn	xuống
-right	raɪt	đúng, bên phải
+right	raɪt	đúng		lBOk
 near	nɪr	gần
 far	fɑːr	xa
 behind	bɪˈhaɪnd	phía sau
@@ -338,7 +338,7 @@ through	θruː	xuyên qua, thông qua
 into	ˈɪntuː	vào trong
 away	əˈweɪ	xa, đi khỏi
 # Chương 6: Thích và muốn (1)
-like	laɪk	thích, giống như
+like	laɪk	thích		pMqZ
 love	lʌv	yêu
 want	wɑːnt	muốn
 need	niːd	cần
@@ -394,12 +394,12 @@ money	ˈmʌni	tiền
 dollar	ˈdɑːlər	đô la
 cent	sent	xu
 card	kɑːrd	tấm thiệp, thẻ
-check	tʃek	kiểm tra, tấm séc		iRNQ
+check	tʃek	kiểm tra		iRNQ
 bill	bɪl	hóa đơn
-free	friː	rảnh, miễn phí
+free	friː	rảnh		VC1N
 customer	ˈkʌstəmər	khách hàng
 market	ˈmɑːrkət	chợ
-order	ˈɔːrdər	đặt hàng, thứ tự		VxD6
+order	ˈɔːrdər	đặt hàng		VxD6
 deal	diːl	giao dịch
 share	ʃer	chia sẻ
 shirt	ʃɜːrt	áo sơ mi
@@ -417,7 +417,7 @@ credit	ˈkredət	tín dụng
 pocket	ˈpɑːkət	túi áo quần
 pair	per	đôi, cặp
 expensive	ɪkˈspensɪv	đắt
-capital	ˈkæpətəl	vốn, thủ đô		FD6s
+capital	ˈkæpətəl	thủ đô		FD6s
 bag	bæɡ	cái túi
 product	ˈprɑːdəkt	sản phẩm
 pants	pænts	quần dài
@@ -440,7 +440,7 @@ test	test	bài kiểm tra
 question	ˈkwestʃən	câu hỏi
 word	wɜːrd	từ
 language	ˈlæŋɡwədʒ	ngôn ngữ
-letter	ˈletər	chữ cái, lá thư
+letter	ˈletər	lá thư		wXLI
 page	peɪdʒ	trang
 job	dʒɑːb	công việc
 office	ˈɔːfɪs	văn phòng
@@ -470,7 +470,7 @@ too	tuː	quá
 so	soʊ	vậy nên, rất
 also	ˈɔːlsoʊ	cũng
 only	ˈoʊnli	chỉ, duy nhất
-just	dʒʌst	chỉ, vừa mới
+just	dʒʌst	chỉ		68D2
 always	ˈɔːlˌweɪz	luôn luôn
 usually	ˈjuːʒəwəli	thường thường
 often	ˈɔːfən	thường xuyên
@@ -483,12 +483,12 @@ yet	jet	chưa, vẫn
 # Chương 8: Đang diễn ra (3)
 maybe	ˈmeɪbi	có thể là
 really	ˈrɪli	thực sự
-well	wel	tốt, khỏe
+well	wel	tốt		l10v
 with	wɪð	cùng với
 without	wɪˈθaʊt	không có
 for	fɔːr	cho, dành cho
 of	ʌv	của
-about	əˈbaʊt	về, khoảng
+about	əˈbaʊt	về		YOq4
 by	baɪ	qua, bởi, trước lúc
 if	ɪf	nếu
 because	bɪˈkɔːz	bởi vì
@@ -513,7 +513,7 @@ stay	steɪ	ở lại
 ready	ˈredi	sẵn sàng
 meet	miːt	gặp
 bring	brɪŋ	mang
-rest	rest	nghỉ ngơi, phần còn lại		Q3op
+rest	rest	nghỉ ngơi		Q3op
 fall	fɔːl	rơi, giảm		zhUC
 return	rɪˈtɜːrn	trở về
 follow	ˈfɑːloʊ	đi theo, làm theo		FEZh
@@ -524,23 +524,23 @@ forward	ˈfɔːrwərd	về phía trước
 reach	riːtʃ	đạt tới
 enter	ˈentər	đi vào, nhập vào		COQn
 arrive	ərˈaɪv	đến nơi
-off	ɔːf	tắt, rời khỏi
+off	ɔːf	tắt		cfyC
 put	pʊt	đặt vào
 keep	kiːp	giữ lại
 let	let	để cho
 hit	hɪt	đánh
-turn	tɜːrn	rẽ, lượt		OZcZ
+turn	tɜːrn	rẽ		OZcZ
 cut	kʌt	cắt
 # Chương 9: Chuyện đã qua (2)
 hold	hoʊld	giữ
-break	breɪk	làm vỡ, giờ nghỉ		-3-J
-cook	kʊk	nấu ăn, đầu bếp		qQ9d
+break	breɪk	làm vỡ		-3-J
+cook	kʊk	nấu ăn		qQ9d
 step	step	bước chân
 kill	kɪl	giết
 cover	ˈkʌvər	bao phủ
 pick	pɪk	chọn lựa
 drop	drɑːp	đánh rơi
-release	riˈliːs	phát hành, thả ra		trnU
+release	riˈliːs	phát hành		trnU
 touch	tʌtʃ	chạm
 carry	ˈkæri	mang theo
 catch	kætʃ	bắt lấy
@@ -592,7 +592,7 @@ join	dʒɔɪn	tham gia
 chair	tʃer	cái ghế
 contact	ˈkɑːnˌtækt	liên hệ
 serve	sɜːrv	phục vụ
-apply	əˈplaɪ	nộp đơn, áp dụng		E_1w
+apply	əˈplaɪ	nộp đơn		E_1w
 desk	desk	bàn làm việc
 yard	jɑːrd	cái sân
 neighbor	ˈneɪbər	hàng xóm
@@ -615,18 +615,18 @@ establish	ɪˈstæblɪʃ	thiết lập
 encourage	enˈkɜːrɪdʒ	khuyến khích
 depend	dɪˈpend	phụ thuộc
 dad	dæd	bố
-glass	ɡlæs	cái ly, thủy tinh		yHzE
+glass	ɡlæs	cái ly		yHzE
 organize	ˈɔːrɡəˌnaɪz	tổ chức, sắp xếp
 accord	əˈkɔːrd	thỏa thuận, hiệp định		76Z1
 # Chương 11: Đi học, đi làm (1)
 service	ˈsɜːrvəs	dịch vụ
-board	bɔːrd	bảng, ban giám đốc		cZJI
+board	bɔːrd	bảng		cZJI
 nurse	nɜːrs	y tá
 project	ˈprɑːdʒekt	dự án
 private	ˈpraɪvət	riêng tư
 driver	ˈdraɪvər	tài xế
 engineer	ˈendʒəˈnɪr	kỹ sư
-director	dərˈektər	giám đốc, đạo diễn
+director	dərˈektər	giám đốc		Jcym
 officer	ˈɔːfəsər	sĩ quan, viên chức
 farmer	ˈfɑːrmər	nông dân
 agent	ˈeɪdʒənt	đại lý, người đại diện
@@ -643,13 +643,13 @@ mail	meɪl	thư từ
 course	kɔːrs	khóa học
 research	riˈsɜːrtʃ	nghiên cứu
 education	ˌedʒəˈkeɪʃən	giáo dục
-degree	dɪˈɡriː	độ, bằng cấp
+degree	dɪˈɡriː	độ		tyzy
 practice	ˈpræktəs	thực hành
 knowledge	ˈnɑːlədʒ	kiến thức
 teach	tiːtʃ	dạy
-lot	lɑːt	nhiều, lô
-full	fʊl	đầy, no
-line	laɪn	đường kẻ, hàng
+lot	lɑːt	nhiều		30xp
+full	fʊl	đầy		aBBv
+line	laɪn	hàng		N2GT
 least	liːst	ít nhất, tối thiểu
 total	ˈtoʊtəl	tổng cộng
 above	əˈbʌv	ở trên
@@ -673,16 +673,16 @@ telephone	ˈteləˌfoʊn	điện thoại
 separate	ˈsepərˌeɪt	tách ra
 owner	ˈoʊnər	chủ sở hữu
 homework	ˈhoʊmˌwɜːrk	bài tập về nhà
-quarter	ˈkwɔːrtər	một phần tư, quý
+quarter	ˈkwɔːrtər	một phần tư		I9d6
 item	ˈaɪtəm	món đồ
 coach	koʊtʃ	huấn luyện viên
 busy	ˈbɪzi	bận rộn
 internet	ˈɪntərˌnet	mạng internet
 # Chương 12: Kế hoạch (1)
 end	end	phần kết
-change	tʃeɪndʒ	thay đổi, tiền lẻ		ZYJb
+change	tʃeɪndʒ	thay đổi		ZYJb
 cause	kɑːz	nguyên nhân
-due	duː	đến hạn, do
+due	duː	đến hạn		g_Ic
 become	bɪˈkʌm	trở thành
 future	ˈfjuːtʃər	tương lai
 vacation	veɪˈkeɪʃən	kỳ nghỉ phép
@@ -708,7 +708,7 @@ ability	əˈbɪləˌtiː	khả năng
 rise	raɪz	tăng lên
 appear	əˈpɪr	xuất hiện
 remain	rɪˈmeɪn	còn lại
-raise	reɪz	nâng lên, tăng		CGb6
+raise	reɪz	tăng		CGb6
 target	ˈtɑːrɡət	mục tiêu		j2it
 picnic	ˈpɪkˌnɪk	dã ngoại
 weather	ˈweðər	thời tiết
@@ -728,12 +728,12 @@ warm	wɔːrm	ấm
 # Chương 13: Kể và giải thích (1)
 show	ʃoʊ	cho xem
 news	nuːz	tin tức
-post	poʊst	đăng, bưu điện
+post	poʊst	bưu điện		mA3w
 list	lɪst	danh sách
 report	riˈpɔːrt	báo cáo
 spell	spel	đánh vần
 send	send	gửi
-sign	saɪn	biển báo, ký tên		Uh4x
+sign	saɪn	biển báo		Uh4x
 voice	vɔɪs	giọng nói
 mark	mɑːrk	đánh dấu
 note	noʊt	ghi chú
@@ -745,7 +745,7 @@ message	ˈmesədʒ	tin nhắn
 lie	laɪ	nói dối
 direct	dərˈekt	trực tiếp
 notice	ˈnoʊtəs	chú ý
-subject	səbˈdʒekt	môn học, chủ đề
+subject	səbˈdʒekt	môn học		yze6
 response	rɪˈspɑːns	câu phản hồi
 speech	spiːtʃ	bài phát biểu
 address	ˈæˌdres	địa chỉ
@@ -792,7 +792,7 @@ yourself	jərˈself	chính bạn
 although	ˌɔːlˈðoʊ	mặc dù, dù
 itself	ˌɪtˈself	chính nó
 whatever	ˌwʌˈtevər	bất cứ cái gì
-grade	ɡreɪd	điểm số, lớp
+grade	ɡreɪd	lớp		ykGm
 themselves	ðemˈselvz	chính họ
 herself	hərˈself	chính cô ấy
 therefore	ˈðerˌfɔːr	do đó
@@ -822,12 +822,12 @@ television	ˈteləˌvɪʒən	ti vi
 team	tiːm	đội
 against	əˈɡenst	chống lại
 win	wɪn	thắng
-final	ˈfaɪnəl	cuối cùng, chung kết
+final	ˈfaɪnəl	cuối cùng		wAAD
 # Chương 14: Giải trí và thể thao (2)
 fight	faɪt	đánh nhau
 club	klʌb	câu lạc bộ
-round	raʊnd	tròn, vòng đấu		umbb
-match	mætʃ	trận đấu, que diêm
+round	raʊnd	tròn		umbb
+match	mætʃ	trận đấu		4TB1
 player	ˈpleɪər	người chơi
 lose	luːz	mất
 race	reɪs	cuộc đua
@@ -836,7 +836,7 @@ attack	əˈtæk	tấn công
 score	skɔːr	điểm số (trận đấu)
 sport	spɔːrt	thể thao
 competition	ˌkɑːmpəˈtɪʃən	cuộc thi
-way	weɪ	cách, đường đi
+way	weɪ	đường đi		aCB8
 life	laɪf	cuộc sống
 same	seɪm	giống nhau
 whole	hoʊl	toàn bộ
@@ -845,9 +845,9 @@ level	ˈlevəl	trình độ
 large	lɑːrdʒ	rộng lớn
 bit	bɪt	miếng nhỏ, một chút
 baseball	ˈbeɪsˈbɔːl	bóng chày
-form	fɔːrm	mẫu đơn, hình thức		pnDX
+form	fɔːrm	mẫu đơn		pnDX
 different	ˈdɪfərənt	khác nhau
-major	ˈmeɪdʒər	chính, chủ yếu
+major	ˈmeɪdʒər	chính		dHBK
 # Chương 14: Giải trí và thể thao (3)
 problem	ˈprɑːbləm	vấn đề
 clear	klɪr	rõ ràng
@@ -856,7 +856,7 @@ fine	faɪn	ổn
 lead	led	dẫn dắt, dẫn đầu
 special	ˈspeʃəl	đặc biệt (tính từ)
 important	ˌɪmˈpɔːrtənt	quan trọng
-sound	saʊnd	âm thanh, nghe có vẻ		oYww
+sound	saʊnd	âm thanh		oYww
 strong	strɔːŋ	mạnh mẽ
 possible	ˈpɑːsəbəl	có thể
 stuff	stʌf	thứ, đồ đạc
@@ -904,8 +904,8 @@ part	pɑːrt	phần, bộ phận		k425
 sure	ʃʊr	chắc chắn, chắc
 might	maɪt	có lẽ, có thể
 real	riːl	có thật
-case	keɪs	trường hợp, vụ
-point	pɔɪnt	điểm, ý chính		q-y8
+case	keɪs	trường hợp		4htx
+point	pɔɪnt	ý chính		q-y8
 mean	miːn	có nghĩa là
 kind	kaɪnd	loại
 fact	fækt	sự thật
@@ -918,7 +918,7 @@ matter	ˈmætər	vấn đề
 plan	plæn	kế hoạch, dự định		nbNC
 type	taɪp	kiểu loại
 reason	ˈriːzən	lý do
-issue	ˈɪʃuː	vấn đề, số báo		Bfzi
+issue	ˈɪʃuː	vấn đề		Bfzi
 view	vjuː	quang cảnh
 sense	sens	giác quan, ý thức
 chance	tʃæns	cơ hội
@@ -926,16 +926,16 @@ action	ˈækʃən	hành động
 guess	ɡes	đoán
 # Chương 15: Suy nghĩ của tôi (2)
 example	ɪɡˈzæmpəl	ví dụ
-model	ˈmɑːdəl	người mẫu, mô hình
+model	ˈmɑːdəl	người mẫu		_ESS
 upon	əˈpɑːn	trên, ngay khi
-goal	ɡoʊl	mục tiêu, bàn thắng
+goal	ɡoʊl	mục tiêu		Jn35
 review	ˌriːˈvjuː	bài đánh giá
-certain	ˈsɜːrtən	chắc chắn, nào đó		VdVr
+certain	ˈsɜːrtən	chắc chắn		VdVr
 choice	tʃɔɪs	sự lựa chọn
 sort	sɔːrt	loại, sắp xếp
 agree	əˈɡriː	đồng ý
 interest	ˈɪntrəst	sự quan tâm
-claim	kleɪm	khẳng định, yêu cầu bồi thường		QIiz
+claim	kleɪm	khẳng định		QIiz
 judge	dʒʌdʒ	thẩm phán
 rule	ruːl	quy tắc
 expect	ɪkˈspekt	mong đợi
@@ -956,7 +956,7 @@ tired	taɪərd	mệt
 accept	ækˈsept	chấp nhận
 strange	streɪndʒ	kỳ lạ
 purpose	ˈpɜːrpəs	mục đích		d7jn
-memory	ˈmeməri	trí nhớ, kỷ niệm
+memory	ˈmeməri	trí nhớ		dRnm
 exist	ɪɡˈzɪst	tồn tại
 decide	ˌdɪˈsaɪd	quyết định
 attempt	əˈtempt	cố gắng, nỗ lực thử		VpCE
@@ -980,14 +980,14 @@ compare	kəmˈper	so sánh
 understand	ˌʌndərˈstænd	hiểu
 patient	ˈpeɪʃənt	bệnh nhân
 discover	dɪˈskʌvər	khám phá
-drug	drʌɡ	thuốc, ma túy
+drug	drʌɡ	thuốc		mGxn
 answer	ˈænsər	câu trả lời
 smile	smaɪl	mỉm cười
 laugh	læf	cười lớn
 even	ˈiːvɪn	ngay cả
 such	sʌtʃ	như vậy, như thế
 ever	ˈevər	từng, bao giờ
-once	wʌns	một lần, một khi
+once	wʌns	một lần		RE8a
 enough	ɪˈnʌf	đủ
 yeah	jæ	ừ
 almost	ˈɔːlˌmoʊst	gần như
@@ -1071,10 +1071,10 @@ structure	ˈstrʌktʃər	cấu trúc
 sick	sɪk	ốm
 nose	noʊz	mũi
 clock	klɑːk	đồng hồ treo tường
-state	steɪt	tiểu bang, trạng thái
+state	steɪt	tiểu bang		KS3p
 law	lɔː	luật pháp
 war	wɔːr	chiến tranh
-court	kɔːrt	tòa án, sân đấu
+court	kɔːrt	tòa án		1X2X
 national	ˈnæʃənəl	thuộc quốc gia
 police	pəˈliːs	cảnh sát		2blI
 # Chương 16: Đời sống quanh ta (3)
@@ -1088,7 +1088,7 @@ political	pəˈlɪtəkəl	chính trị
 tooth	tuːθ	răng
 military	ˈmɪləˌteri	quân đội
 foreign	ˈfɔːrən	thuộc nước ngoài
-official	əˈfɪʃəl	chính thức, quan chức
+official	əˈfɪʃəl	chính thức		A8_x
 leader	ˈliːdər	người lãnh đạo
 headache	ˈheˌdeɪk	đau đầu
 nation	ˈneɪʃən	quốc gia
@@ -1105,10 +1105,10 @@ moment	ˈmoʊmənt	khoảnh khắc
 period	ˈpɪriəd	giai đoạn
 # Chương 16: Đời sống quanh ta (4)
 daily	ˈdeɪli	hằng ngày
-present	ˈprezənt	hiện tại, món quà		ty0_
+present	ˈprezənt	món quà		ty0_
 recent	ˈriːsənt	gần đây
 century	ˈsentʃəri	thế kỷ
-bar	bɑːr	quán bar, thanh
+bar	bɑːr	quán bar		PohQ
 track	træk	đường mòn, bài nhạc
 care	ker	chăm sóc, quan tâm
 human	ˈhjuːmən	con người
@@ -1118,7 +1118,7 @@ pressure	ˈpreʃər	áp lực
 plane	pleɪn	máy bay
 taxi	ˈtæksi	xe taxi
 condition	kənˈdɪʃən	điều kiện
-exercise	ˈeksərˌsaɪz	bài tập, tập thể dục		42b-
+exercise	ˈeksərˌsaɪz	tập thể dục		42b-
 truck	trʌk	xe tải
 wear	wer	mặc
 paint	peɪnt	sơn
@@ -1127,5 +1127,133 @@ natural	ˈnætʃərəl	tự nhiên
 nature	ˈneɪtʃər	thiên nhiên
 fun	fʌn	niềm vui
 oil	ɔɪl	dầu		r1XI
-character	ˈkerɪktər	tính cách, nhân vật
+character	ˈkerɪktər	nhân vật		iwCX
 behavior	bɪˈheɪvjər	hành vi
+# Chương 17: Mở rộng: Nhiều nghĩa (1)
+book	bʊk	đặt chỗ, đặt trước
+right	raɪt	bên phải
+light	laɪt	nhẹ
+like	laɪk	giống như
+change	tʃeɪndʒ	tiền lẻ, tiền thừa
+hard	hɑːrd	cứng
+letter	ˈletər	chữ cái
+second	ˈsekənd	giây
+turn	tɜːrn	lượt
+free	friː	miễn phí
+order	ˈɔːrdər	thứ tự, trật tự
+check	tʃek	hóa đơn, séc
+orange	ˈɔːrəndʒ	màu cam
+short	ʃɔːrt	thấp, lùn
+pretty	ˈprɪti	xinh, xinh xắn
+sign	saɪn	ký tên
+point	pɔɪnt	điểm số
+case	keɪs	vụ án
+state	steɪt	tình trạng, trạng thái
+present	ˈprezənt	hiện tại
+store	stɔːr	cất giữ, lưu trữ
+glass	ɡlæs	thủy tinh, kính
+# Chương 17: Mở rộng: Nhiều nghĩa (2)
+subject	səbˈdʒekt	chủ đề
+character	ˈkerɪktər	tính cách
+date	deɪt	ngày tháng
+apply	əˈplaɪ	áp dụng
+board	bɔːrd	ban giám đốc, hội đồng
+issue	ˈɪʃuː	số báo
+capital	ˈkæpətəl	vốn
+degree	dɪˈɡriː	bằng cấp
+form	fɔːrm	hình dạng, hình thức
+grade	ɡreɪd	điểm số (ở trường)
+line	laɪn	đường kẻ, vạch
+match	mætʃ	que diêm
+model	ˈmɑːdəl	mô hình
+post	poʊst	đăng bài
+raise	reɪz	giơ lên, nâng lên
+rest	rest	phần còn lại
+sound	saʊnd	nghe có vẻ
+way	weɪ	cách, phương pháp
+well	wel	khỏe, khỏe mạnh
+break	breɪk	giờ nghỉ, nghỉ giải lao
+claim	kleɪm	đòi, yêu cầu bồi thường
+exercise	ˈeksərˌsaɪz	bài tập
+# Chương 17: Mở rộng: Nhiều nghĩa (3)
+lot	lɑːt	bãi, lô đất
+major	ˈmeɪdʒər	lớn, chủ yếu
+quarter	ˈkwɔːrtər	quý (ba tháng)
+release	riˈliːs	thả, phóng thích
+please	pliːz	làm hài lòng
+that	ðæt	rằng, là
+just	dʒʌst	vừa mới
+about	əˈbaʊt	khoảng, chừng
+off	ɔːf	rời khỏi, xuống (xe)
+cook	kʊk	đầu bếp		QW6k
+director	dərˈektər	đạo diễn
+full	fʊl	no bụng
+due	duː	do, vì (due to)
+final	ˈfaɪnəl	trận chung kết
+round	raʊnd	vòng đấu
+goal	ɡoʊl	bàn thắng
+certain	ˈsɜːrtən	nào đó, nhất định
+memory	ˈmeməri	kỷ niệm
+drug	drʌɡ	ma túy
+once	wʌns	một khi, khi nào
+court	kɔːrt	sân (thể thao)
+official	əˈfɪʃəl	quan chức
+bar	bɑːr	thanh, thỏi
+# Chương 18: Mở rộng: Con vật và thiên nhiên
+deer	dɪr	con nai
+frog	frɑːɡ	con ếch
+turtle	ˈtərtəl	con rùa
+bee	biː	con ong
+ant	ænt	con kiến
+spider	ˈspaɪdər	con nhện
+wolf	wʊlf	con sói
+fox	fɑːks	con cáo
+goat	ɡoʊt	con dê
+owl	aʊl	con cú
+butterfly	ˈbətərˌflaɪ	con bướm
+puppy	ˈpəpi	chó con, cún con
+bunny	ˈbəni	con thỏ
+pond	pɑːnd	cái ao
+leaf	liːf	chiếc lá
+mud	məd	bùn
+rainbow	ˈreɪnˌboʊ	cầu vồng
+thunder	ˈθəndər	sấm
+lightning	ˈlaɪtnɪŋ	tia chớp, sét
+sunset	ˈsənˌset	hoàng hôn
+# Chương 19: Mở rộng: Đồ ăn hằng ngày
+honey	ˈhəni	mật ong
+garlic	ˈɡɑːrlɪk	tỏi
+pumpkin	ˈpəmpkɪn	bí đỏ
+coconut	ˈkoʊkəˌnət	quả dừa
+peanut	ˈpiːˌnət	đậu phộng, lạc
+burger	ˈbərɡər	bánh burger
+toast	toʊst	bánh mì nướng
+bacon	ˈbeɪkən	thịt xông khói
+shrimp	ʃrɪmp	con tôm
+spicy	ˈspaɪsi	cay
+# Chương 20: Mở rộng: Đồ vật quanh nhà
+bucket	ˈbəkɪt	cái xô
+candle	ˈkændəl	cây nến
+needle	ˈniːdəl	cây kim
+rope	roʊp	dây thừng
+glue	ɡluː	keo dán
+doll	dɑːl	búp bê
+hammer	ˈhæmər	cái búa
+lid	lɪd	cái nắp
+# Chương 21: Mở rộng: Người và cơ thể
+cute	kjuːt	dễ thương
+shy	ʃaɪ	nhút nhát, ngại ngùng
+chin	tʃɪn	cái cằm
+ankle	ˈæŋkəl	mắt cá chân
+wrist	rɪst	cổ tay
+waist	weɪst	eo, thắt lưng
+belly	ˈbeli	cái bụng
+forehead	ˈfɔːrhed	cái trán
+fever	ˈfiːvər	sốt
+grandma	ˈɡrændmɑː	bà (gọi thân mật)
+grandpa	ˈɡrændˌpɑː	ông (gọi thân mật)
+prince	prɪns	hoàng tử
+princess	ˈprɪnses	công chúa
+ghost	ɡoʊst	con ma
+hug	həɡ	ôm
+yell	jel	hét lên, la lớn

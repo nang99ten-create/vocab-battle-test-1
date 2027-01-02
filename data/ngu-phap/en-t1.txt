@@ -72,3 +72,29 @@ Nêu lý do|He stayed home because he was sick.|Anh ấy ở nhà vì bị ốm.
 Nói sở thích|I like cooking.|Tôi thích nấu ăn.|Tôi đang nấu ăn.|Tôi giống đầu bếp.|Tôi muốn ăn.
 # must / mustn't
 must: bắt buộc; mustn't: cấm|You mustn't park here.|Bạn không được đỗ xe ở đây.|Bạn không cần đỗ xe ở đây.|Bạn phải đỗ xe ở đây.|Bạn đỗ xe ở đây được.
+# have / has
+Nói ai có cái gì|My sister has two cats.|Chị tôi có hai con mèo.|Chị tôi muốn hai con mèo.|Chị tôi từng có hai con mèo.|Chị tôi không có mèo.
+# have got / has got
+Nói có cái gì (văn nói)|I've got a new phone.|Tôi có điện thoại mới.|Tôi cần điện thoại mới.|Tôi đã bán điện thoại mới.|Tôi sẽ mua điện thoại mới.
+# my / your / his / her / our / their
+Đứng trước danh từ, nói của ai|Their house is near the lake.|Nhà của họ ở gần hồ.|Nhà của tôi ở gần hồ.|Nhà của cô ấy ở gần hồ.|Họ ở gần nhà của bạn.
+# mine / yours / his / hers / ours / theirs
+Đứng một mình, nghĩa là "cái của ai"|This umbrella is mine.|Cái ô này là của tôi.|Cái ô này là của bạn.|Đây là tôi và cái ô.|Tôi cần cái ô này.
+# Danh từ số nhiều (-s / -es / bất quy tắc)
+Nói từ hai người, hai vật trở lên|The children are playing outside.|Bọn trẻ đang chơi bên ngoài.|Một đứa trẻ đang chơi bên ngoài.|Đứa trẻ muốn ra ngoài chơi.|Bọn trẻ đã chơi bên ngoài.
+# How much / How many
+Hỏi số lượng hoặc giá tiền|How much is this jacket?|Cái áo khoác này bao nhiêu tiền?|Có bao nhiêu cái áo khoác?|Cái áo khoác này cỡ nào?|Cái áo khoác này của ai?
+# How often / How long / How far
+Hỏi bao lâu một lần, kéo dài bao lâu, xa bao nhiêu|How often do you exercise?|Bạn tập thể dục bao lâu một lần?|Bạn tập thể dục trong bao lâu?|Bạn tập thể dục ở đâu?|Bạn bắt đầu tập từ khi nào?
+# with / without
+Nghĩa là "cùng với" hoặc "không có"|I drink coffee without sugar.|Tôi uống cà phê không đường.|Tôi uống cà phê có đường.|Tôi hết cà phê và đường.|Tôi không uống cà phê.
+# next to / between / behind / in front of
+Chỉ vị trí so với vật khác|The bank is between the cafe and the school.|Ngân hàng nằm giữa quán cà phê và trường học.|Ngân hàng nằm sau quán cà phê.|Ngân hàng ở cạnh trường học và sau quán cà phê.|Trường học nằm giữa ngân hàng và quán cà phê.
+# can't / couldn't
+Nói không thể, không biết làm gì|I can't find my keys.|Tôi không tìm thấy chìa khóa.|Tôi không muốn tìm chìa khóa.|Tôi tìm thấy chìa khóa rồi.|Tôi không có chìa khóa nào.
+# Would you like ...?
+Mời ai dùng gì một cách lịch sự|Would you like some tea?|Bạn dùng chút trà nhé?|Bạn có thích trà không?|Bạn đã uống trà chưa?|Bạn pha trà giúp tôi nhé?
+# too / also / either (cũng)
+Nói "cũng": too, also trong câu khẳng định, either trong câu phủ định|I don't like spiders either.|Tôi cũng không thích nhện.|Tôi cũng thích nhện.|Chỉ tôi không thích nhện.|Tôi không thích nhện cho lắm.
+# very / really / quite
+Chỉ mức độ của tính chất|The movie was quite good.|Bộ phim khá hay.|Bộ phim rất dở.|Bộ phim chưa hay lắm.|Bộ phim hay nhất.

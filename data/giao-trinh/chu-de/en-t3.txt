@@ -1,7 +1,7 @@
 # Bài 1: Nhà cửa và đồ dùng (1)
-iron	ˈaɪərn	sắt, bàn là
+iron	ˈaɪərn	sắt		c-Bd
 steel	stiːl	thép
-tank	tæŋk	bể chứa, xe tăng
+tank	tæŋk	bể chứa		_Tx9
 estate	ɪˈsteɪt	bất động sản		f65L
 accommodation	əˌkɑːməˈdeɪʃən	chỗ ở
 storage	ˈstɔːrədʒ	sự lưu trữ, kho
@@ -10,7 +10,7 @@ rear	rɪr	phía sau
 counter	ˈkaʊntər	quầy
 panel	ˈpænəl	hội đồng, tấm bảng
 plumber	ˈplʌmər	thợ sửa ống nước
-log	lɔːɡ	khúc gỗ, nhật ký
+log	lɔːɡ	khúc gỗ		AiKd
 tube	tuːb	ống
 chamber	ˈtʃeɪmbər	phòng, buồng
 # Bài 2: Con người và gia đình
@@ -75,7 +75,7 @@ cookbook	ˈkʊkˌbʊk	sách nấu ăn
 homemade	ˈhoʊmˈmeɪd	tự làm tại nhà
 vanilla	vəˈnɪlə	vani
 tuna	ˈtuːnə	cá ngừ
-gum	ɡʌm	kẹo cao su, nướu
+gum	ɡʌm	kẹo cao su		hJgs
 imply	ˌɪmˈplaɪ	ngụ ý
 flavor	ˈfleɪvər	hương vị
 recipe	ˈresəpi	công thức nấu ăn
@@ -96,14 +96,14 @@ gear	ɡɪr	đồ nghề
 flash	flæʃ	lóe sáng
 reverse	rɪˈvɜːrs	đảo ngược
 shell	ʃel	vỏ sò
-custom	ˈkʌstəm	phong tục, đặt làm riêng		nt-B
+custom	ˈkʌstəm	phong tục		nt-B
 fancy	ˈfænsi	cầu kỳ, thích
 clothing	ˈkloʊðɪŋ	quần áo
-twist	twɪst	vặn, bước ngoặt		8ddj
+twist	twɪst	vặn		8ddj
 designer	dɪˈzaɪnər	nhà thiết kế
 snap	snæp	bẻ gãy, chụp nhanh
 wrap	ræp	gói
-boot	buːt	ủng, khởi động máy
+boot	buːt	ủng		R6ha
 shade	ʃeɪd	bóng râm
 charm	tʃɑːrm	sự quyến rũ
 pale	peɪl	nhợt nhạt
@@ -124,7 +124,7 @@ costume	kɑːˈstuːm	trang phục hóa trang
 clip	klɪp	kẹp, đoạn phim ngắn
 purse	pɜːrs	ví nữ
 # Bài 6: Cơ thể và sức khỏe (1)
-relief	rɪˈliːf	sự nhẹ nhõm, cứu trợ
+relief	rɪˈliːf	sự nhẹ nhõm		MwM-
 surgery	ˈsɜːrdʒəri	phẫu thuật
 harm	hɑːrm	tổn hại
 virus	ˈvaɪrəs	vi rút
@@ -133,7 +133,7 @@ muscle	ˈmʌsəl	cơ bắp
 procedure	prəˈsiːdʒər	thủ tục
 abuse	əˈbjuːs	lạm dụng
 tongue	tʌŋ	lưỡi
-tissue	ˈtɪsˌjuː	khăn giấy, mô
+tissue	ˈtɪsˌjuː	khăn giấy		Wa1l
 wound	waʊnd	vết thương
 routine	ruːˈtiːn	lịch trình quen thuộc
 throat	θroʊt	cổ họng
@@ -146,7 +146,7 @@ carpenter	ˈkɑːrpəntər	thợ mộc
 bin	bɪn	thùng rác
 firefighter	ˈfaɪrˌfaɪtər	lính cứu hỏa
 wheelchair	ˈwiːlˌtʃer	xe lăn
-vessel	ˈvesəl	tàu, mạch máu
+vessel	ˈvesəl	tàu		0xT0
 holder	ˈhoʊldər	người giữ, giá đỡ
 carpet	ˈkɑːrpət	tấm thảm
 tent	tent	cái lều
@@ -192,7 +192,7 @@ stream	striːm	dòng suối
 wander	ˈwɑːndər	đi lang thang
 solar	ˈsoʊlər	thuộc mặt trời
 coal	koʊl	than đá
-trail	treɪl	đường mòn, dấu vết		z_Vc
+trail	treɪl	đường mòn		z_Vc
 sand	sænd	cát
 bury	ˈberi	chôn
 universe	ˈjuːnəˌvɜːrs	vũ trụ		JpZk
@@ -232,20 +232,20 @@ mood	muːd	tâm trạng
 anger	ˈæŋɡər	cơn giận
 anxiety	æŋˈzaɪəti	sự lo âu
 dare	der	dám
-ruin	ˈruːən	phá hỏng, tàn tích		STJH
+ruin	ˈruːən	phá hỏng		STJH
 passion	ˈpæʃən	đam mê
 regret	rəˈɡret	hối tiếc
 hell	hel	địa ngục
 alright	ˌɔːlˈraɪt	ổn thôi
 panic	ˈpænɪk	sự hoảng loạn
-innocent	ˈɪnəsənt	vô tội, ngây thơ
+innocent	ˈɪnəsənt	vô tội		-sKr
 bind	baɪnd	trói buộc
 criteria	kraɪˈtɪriə	tiêu chí
 prospect	ˈprɑːspekt	triển vọng
 keen	kiːn	hăng hái
 tension	ˈtenʃən	sự căng thẳng
 # Bài 11: Cơ thể và sức khỏe (2)
-depression	dɪˈpreʃən	trầm cảm, suy thoái
+depression	dɪˈpreʃən	trầm cảm		EDI0
 bloody	ˈblʌdi	đẫm máu
 stroke	stroʊk	đột quỵ, nét
 nerve	nɜːrv	dây thần kinh
@@ -275,12 +275,12 @@ aircraft	ˈerˌkræft	máy bay
 urban	ˈɜːrbən	thuộc thành thị
 unknown	ənˈnoʊn	chưa biết
 rural	ˈrʊrəl	thuộc nông thôn
-strip	strɪp	dải, lột ra
+strip	strɪp	dải		gAsV
 interior	ˌɪnˈtɪriər	nội thất bên trong
 territory	ˈterɪˌtɔːri	lãnh thổ
 resort	rɪˈzɔːrt	khu nghỉ dưỡng		wnOY
 province	ˈprɑːvəns	tỉnh
-convention	kənˈvenʃən	hội nghị, quy ước
+convention	kənˈvenʃən	hội nghị		Rpv6
 domestic	dəˈmestɪk	trong nước, nội địa
 harbor	ˈhɑːrbər	bến cảng
 distant	ˈdɪstənt	xa xôi
@@ -320,7 +320,7 @@ prime	praɪm	chủ yếu, hàng đầu
 deeply	ˈdiːpli	một cách sâu sắc
 rarely	ˈrerli	hiếm khi
 typically	ˈtɪpɪkli	thường là, điển hình
-odd	ɑːd	kỳ quặc, lẻ
+odd	ɑːd	kỳ quặc		va8-
 hopefully	ˈhoʊpfəli	hy vọng là
 nowhere	ˈnoʊˌwer	không nơi nào
 regularly	ˈreɡjələrli	một cách đều đặn
@@ -336,13 +336,13 @@ investor	ˌɪnˈvestər	nhà đầu tư
 mortgage	ˈmɔːrɡədʒ	khoản vay thế chấp
 currency	ˈkɜːrənsi	tiền tệ
 fortune	ˈfɔːrtʃən	vận mệnh, gia tài
-stake	steɪk	cổ phần, tiền cược
+stake	steɪk	cổ phần		zAlc
 owe	oʊ	nợ
 dealer	ˈdiːlər	đại lý buôn bán
 venture	ˈventʃər	mạo hiểm
 ownership	ˈoʊnərˌʃɪp	quyền sở hữu
 # Bài 16: Tiền bạc và mua bán (2)
-deposit	dəˈpɑːzɪt	tiền đặt cọc, gửi tiền		4x1W
+deposit	dəˈpɑːzɪt	tiền đặt cọc		4x1W
 pension	ˈpenʃən	lương hưu
 revenue	ˈrevəˌnuː	doanh thu
 wealthy	ˈwelθi	giàu có
@@ -360,13 +360,13 @@ index	ˈɪndeks	chỉ số, mục lục
 intellectual	ˌɪntəˈlektʃuːəl	thuộc trí tuệ
 shopper	ˈʃɑːpər	người mua sắm
 # Bài 17: Trường học và học tập
-journal	ˈdʒɜːrnəl	tạp chí chuyên ngành, nhật ký
+journal	ˈdʒɜːrnəl	tạp chí chuyên ngành		X4OG
 peer	pɪr	người ngang hàng
 achievement	əˈtʃiːvmənt	thành tựu
 preparation	ˌprepərˈeɪʃən	sự chuẩn bị
 evaluation	ɪˌvæljuːˈeɪʃən	sự thẩm định
 scholar	ˈskɑːlər	học giả
-pupil	ˈpjuːpəl	học sinh, đồng tử
+pupil	ˈpjuːpəl	học sinh		rgA5
 profession	prəˈfeʃən	nghề chuyên môn
 institutional	ˌɪnstɪˈtuːʃənəl	thuộc thể chế
 qualification	ˌkwɑːləfəˈkeɪʃən	bằng cấp chuyên môn
@@ -376,7 +376,7 @@ librarian	laɪˈbreˌriːən	thủ thư
 # Bài 18: Tính chất và trạng thái (1)
 grand	ɡrænd	hoành tráng, lớn
 weird	wɪrd	kỳ quái
-solid	ˈsɑːləd	rắn, vững chắc
+solid	ˈsɑːləd	vững chắc		nYke
 pure	pjʊr	tinh khiết
 primary	ˈpraɪˌmeri	chính, hàng đầu
 mode	moʊd	chế độ
@@ -391,7 +391,7 @@ inner	ˈɪnər	bên trong
 rough	rʌf	gồ ghề
 awful	ˈɑːfəl	kinh khủng
 numerous	ˈnuːmərəs	vô số
-pitch	pɪtʃ	sân, chào hàng
+pitch	pɪtʃ	sân		A54C
 visual	ˈvɪʒəwəl	thuộc thị giác
 fantastic	fænˈtæstɪk	tuyệt vời
 fundamental	ˌfʌndəˈmentəl	nền tảng, căn bản
@@ -423,7 +423,7 @@ secondly	ˈsekəndli	thứ hai là
 whereas	weˈræz	trong khi, trái lại
 sexual	ˈsekʃuːəl	thuộc giới tính
 clerk	klɜːrk	nhân viên văn phòng
-tap	tæp	vòi nước, gõ nhẹ
+tap	tæp	vòi nước		eDdR
 occupation	ˌɑːkjəˈpeɪʃən	nghề nghiệp
 receptionist	rɪˈsepʃənɪst	nhân viên lễ tân
 clue	kluː	manh mối
@@ -444,12 +444,12 @@ division	dɪˈvɪʒən	sự phân chia
 honest	ˈɑːnəst	trung thực
 bunch	bʌntʃ	bó, chùm
 wise	waɪz	khôn ngoan
-commission	kəˈmɪʃən	hoa hồng, ủy ban
+commission	kəˈmɪʃən	hoa hồng		3HxF
 fool	fuːl	kẻ ngốc
 humor	ˈhjuːmər	khiếu hài hước
 discipline	ˈdɪsəplən	kỷ luật
 mere	mɪr	chỉ, đơn thuần
-master	ˈmæstər	bậc thầy, thông thạo
+master	ˈmæstər	bậc thầy		5SZY
 tender	ˈtendər	mềm, dịu dàng
 aggressive	əˈɡresɪv	hung hăng
 gesture	ˈdʒestʃər	cử chỉ
@@ -470,7 +470,7 @@ symbol	ˈsɪmbəl	biểu tượng
 praise	preɪz	lời khen
 draft	dræft	bản nháp, phác thảo		Io56
 summary	ˈsʌməri	bản tóm tắt
-submit	səbˈmɪt	nộp, phục tùng
+submit	səbˈmɪt	nộp		vazo
 universal	ˌjuːnəˈvɜːrsəl	phổ quát, chung
 bless	bles	ban phước
 permission	pərˈmɪʃən	sự cho phép
@@ -498,7 +498,7 @@ opera	ˈɑːprə	nhạc kịch opera
 cast	kæst	dàn diễn viên, ném
 plot	plɑːt	cốt truyện
 narrative	ˈnærətɪv	lời kể
-pose	poʊz	đặt ra, tạo dáng
+pose	poʊz	tạo dáng		_cGb
 literary	ˈlɪtərˌeri	thuộc văn học
 wed	wed	cưới
 publication	ˌpʌblɪˈkeɪʃən	xuất bản phẩm
@@ -564,7 +564,7 @@ partnership	ˈpɑːrtnərˌʃɪp	quan hệ đối tác
 recognition	ˌrekəɡˈnɪʃən	sự công nhận
 restore	rɪˈstɔːr	khôi phục
 executive	ɪɡˈzekjətɪv	giám đốc điều hành
-embrace	emˈbreɪs	ôm lấy, đón nhận
+embrace	emˈbreɪs	ôm lấy		12pS
 advocate	ˈædvəkət	ủng hộ công khai
 dependent	dɪˈpendənt	phụ thuộc
 behave	bɪˈheɪv	cư xử
@@ -612,7 +612,7 @@ scope	skoʊp	phạm vi
 secondary	ˈsekənˌderi	thứ cấp, trung học
 visible	ˈvɪzəbəl	có thể nhìn thấy
 intense	ˌɪnˈtens	mãnh liệt
-concrete	kənˈkriːt	cụ thể, bê tông
+concrete	kənˈkriːt	cụ thể		ONeD
 genuine	ˈdʒenjəwən	thật lòng, chính hãng
 horrible	ˈhɔːrəbəl	kinh khủng
 extensive	ɪkˈstensɪv	sâu rộng
@@ -627,7 +627,7 @@ height	haɪt	chiều cao
 portion	ˈpɔːrʃən	khẩu phần
 angle	ˈæŋɡəl	góc độ
 ratio	ˈreɪʃiˌoʊ	tỷ lệ
-string	strɪŋ	sợi dây, chuỗi
+string	strɪŋ	sợi dây		oPYz
 absolute	ˈæbsəˌluːt	tuyệt đối
 margin	ˈmɑːrdʒən	lề
 density	ˈdensəti	mật độ
@@ -695,7 +695,7 @@ layer	ˈleɪər	lớp
 format	ˈfɔːrˌmæt	định dạng
 server	ˈsɜːrvər	máy chủ
 component	kəmˈpoʊnənt	bộ phận, thành phần
-remote	rɪˈmoʊt	từ xa, hẻo lánh		43cK
+remote	rɪˈmoʊt	từ xa		43cK
 liquid	ˈlɪkwəd	chất lỏng
 formula	ˈfɔːrmjələ	công thức
 external	ɪkˈstɜːrnəl	bên ngoài
@@ -706,7 +706,7 @@ god	ɡɑːd	thần, chúa
 royal	ˈrɔɪəl	thuộc hoàng gia
 gender	ˈdʒendər	giới tính
 troop	truːp	quân lính
-foundation	faʊnˈdeɪʃən	nền tảng, quỹ (từ thiện)		FCIn
+foundation	faʊnˈdeɪʃən	nền tảng		FCIn
 boom	buːm	sự bùng nổ
 historic	hɪˈstɔːrɪk	mang tính lịch sử
 ethnic	ˈeθnɪk	thuộc dân tộc
@@ -811,7 +811,7 @@ resolution	ˌrezəˈluːʃən	nghị quyết
 greet	ɡriːt	chào hỏi
 consult	kənˈsʌlt	tham khảo ý kiến, tư vấn		Z5Oq
 quote	kwoʊt	lời trích dẫn
-dismiss	dɪˈsmɪs	sa thải, bác bỏ
+dismiss	dɪˈsmɪs	sa thải		MwXe
 indication	ˌɪndəˈkeɪʃən	dấu hiệu, sự chỉ dẫn
 illustrate	ˈɪləˌstreɪt	minh họa
 translate	trænzˈleɪt	dịch
@@ -893,7 +893,7 @@ anticipate	ænˈtɪsəˌpeɪt	lường trước
 puzzle	ˈpʌzəl	câu đố
 memorize	ˈmemərˌaɪz	ghi nhớ, học thuộc
 # Bài 42: Pháp luật và chính trị (1)
-vice	vaɪs	phó, thói xấu
+vice	vaɪs	phó		27Ql
 jail	dʒeɪl	nhà tù
 mayor	ˈmeɪər	thị trưởng
 guilty	ˈɡɪlti	có tội
@@ -918,10 +918,10 @@ module	ˈmɑːdʒuːl	học phần, mô đun
 experimental	ɪkˌsperɪˈmentəl	thuộc thí nghiệm
 phenomenon	fəˈnɑːməˌnɑːn	hiện tượng
 capability	ˌkeɪpəˈbɪləti	khả năng
-exhaust	ɪɡˈzɔːst	làm kiệt sức, khí thải		Ujdf
+exhaust	ɪɡˈzɔːst	làm kiệt sức		Ujdf
 theoretical	ˌθiːərˈetɪkəl	thuộc lý thuyết
 invent	ˌɪnˈvent	sáng chế
-demonstration	ˌdemənˈstreɪʃən	cuộc biểu tình, minh họa
+demonstration	ˌdemənˈstreɪʃən	minh họa		g1iZ
 mechanism	ˈmekəˌnɪzəm	cơ chế
 limitation	ˌlɪmɪˈteɪʃən	sự giới hạn
 fragment	ˈfræɡmənt	mảnh vỡ
@@ -936,7 +936,7 @@ cellphone	ˈselfoʊn	điện thoại di động
 calculator	ˈkælkjəˌleɪtər	máy tính bỏ túi
 microscope	ˈmaɪkrəˌskoʊp	kính hiển vi
 robot	ˈrəʊbɒt	rô-bốt
-rocket	ˈrɒkɪt	tên lửa đẩy, tăng vọt
+rocket	ˈrɒkɪt	tên lửa đẩy		7tDs
 # Bài 44: Pháp luật và chính trị (2)
 legislation	ˌledʒəˈsleɪʃən	pháp luật, luật
 independence	ˌɪndɪˈpendəns	độc lập
@@ -952,7 +952,7 @@ refugee	ˈrefjuːdʒi	người tị nạn
 federal	ˈfedərəl	thuộc liên bang
 controversial	ˌkɑːntrəˈvɜːrʃəl	gây tranh cãi
 restriction	riˈstrɪkʃən	sự hạn chế
-trial	ˈtraɪəl	phiên tòa, thử nghiệm
+trial	ˈtraɪəl	thử nghiệm		yEjC
 minister	ˈmɪnəstər	bộ trưởng
 # Bài 45: Từ bổ sung
 souvenir	ˌsuːvəˈnɪr	quà lưu niệm
@@ -970,3 +970,175 @@ recycle	riˈsaɪkəl	tái chế
 correctly	kərˈektli	một cách chính xác, đúng
 lifetime	ˈlaɪfˌtaɪm	cả đời, suốt đời
 yearly	ˈjɪrli	mỗi năm, thường niên
+# Bài 46: Mở rộng: Nhiều nghĩa
+left	left	còn lại
+spring	sprɪŋ	lò xo
+spring	sprɪŋ	suối
+cool	kuːl	ngầu, tuyệt
+state	steɪt	phát biểu, nêu rõ
+subject	səbˈdʒekt	chủ ngữ
+wave	weɪv	vẫy tay
+wave	weɪv	sóng biển
+charge	tʃɑːrdʒ	sạc pin
+charge	tʃɑːrdʒ	phụ trách, trách nhiệm
+charge	tʃɑːrdʒ	buộc tội
+term	tɜːrm	điều khoản
+balance	ˈbæləns	số dư
+current	ˈkɜːrənt	dòng điện, dòng chảy
+host	hoʊst	dẫn chương trình
+object	əbˈdʒekt	phản đối
+pilot	ˈpaɪlət	thử nghiệm, thí điểm
+pitch	pɪtʃ	chào hàng, thuyết trình
+pool	puːl	trò bi-a
+pound	paʊnd	đập, nện
+roll	roʊl	lăn
+safe	seɪf	két sắt
+scale	skeɪl	cái cân
+seal	siːl	hải cẩu
+sharp	ʃɑːrp	đúng giờ, đúng (giờ)
+shower	ˈʃaʊər	cơn mưa rào
+sink	sɪŋk	chìm
+slip	slɪp	mảnh giấy nhỏ
+smart	smɑːrt	ăn mặc lịch sự, bảnh bao
+spot	spɑːt	phát hiện ra, nhìn thấy
+subway	ˈsʌbˌweɪ	đường hầm đi bộ
+suit	suːt	bộ vest
+suit	suːt	hợp, thích hợp
+tap	tæp	gõ nhẹ, chạm nhẹ
+taste	teɪst	gu, sở thích thẩm mỹ
+taste	teɪst	có vị, nếm
+tip	tɪp	đầu, chóp
+treat	triːt	đãi, khao
+treat	triːt	chữa trị
+volume	ˈvɑːljuːm	tập, cuốn (sách)
+abstract	æbˈstrækt	bản tóm tắt
+appreciate	əˈpriːʃiˌeɪt	biết ơn, cảm kích
+assume	əˈsuːm	đảm nhận
+commission	kəˈmɪʃən	ủy ban
+cookie	ˈkʊki	cookie (dữ liệu trang web)
+deposit	dəˈpɑːzɪt	gửi tiền (ngân hàng)
+edge	edʒ	lợi thế
+even	ˈiːvɪn	số chẵn
+flat	flæt	căn hộ
+fresh	freʃ	trong lành
+iron	ˈaɪərn	bàn là, ủi đồ
+jam	dʒæm	kẹt xe, tắc đường
+launch	lɔːntʃ	phóng (tên lửa)
+medium	ˈmiːdiəm	cỡ vừa
+mouse	maʊs	chuột máy tính
+negative	ˈneɡətɪv	âm tính
+odd	ɑːd	số lẻ
+positive	ˈpɑːzətɪv	dương tính
+reference	ˈrefərəns	thư giới thiệu
+remote	rɪˈmoʊt	xa xôi, hẻo lánh
+reserve	rɪˈzɜːrv	dự trữ
+resolution	ˌrezəˈluːʃən	độ phân giải
+resort	rɪˈzɔːrt	dùng đến, viện đến
+secure	sɪˈkjʊr	giành được, đạt được
+shift	ʃɪft	dịch chuyển, thay đổi
+tender	ˈtendər	hồ sơ dự thầu
+trial	ˈtraɪəl	phiên tòa
+vision	ˈvɪʒən	thị lực
+yield	jiːld	nhường đường
+yield	jiːld	sản lượng, năng suất
+senior	ˈsiːnjər	người cao tuổi
+joint	dʒɔɪnt	khớp xương
+submit	səbˈmɪt	phục tùng, chịu khuất phục
+dismiss	dɪˈsmɪs	bác bỏ, gạt đi
+embrace	emˈbreɪs	đón nhận (ý tưởng)
+master	ˈmæstər	thông thạo, nắm vững
+tank	tæŋk	xe tăng
+log	lɔːɡ	nhật ký, ghi sổ
+vessel	ˈvesəl	mạch máu
+gum	ɡʌm	nướu, lợi
+fortune	ˈfɔːrtʃən	vận may, số phận
+stake	steɪk	tiền cược, rủi ro
+strip	strɪp	lột ra, bóc ra
+convention	kənˈvenʃən	quy ước, lệ thường
+relief	rɪˈliːf	cứu trợ
+tissue	ˈtɪsˌjuː	mô (cơ thể)
+depression	dɪˈpreʃən	suy thoái kinh tế
+pose	poʊz	đặt ra, gây ra (vấn đề)
+exhaust	ɪɡˈzɔːst	khí thải
+demonstration	ˌdemənˈstreɪʃən	cuộc biểu tình
+rocket	ˈrɒkɪt	tăng vọt
+pupil	ˈpjuːpəl	đồng tử, con ngươi
+ruin	ˈruːən	tàn tích		wJV9
+innocent	ˈɪnəsənt	ngây thơ
+custom	ˈkʌstəm	đặt làm riêng
+twist	twɪst	bước ngoặt (truyện)
+boot	buːt	khởi động máy
+string	strɪŋ	chuỗi, loạt
+trail	treɪl	dấu vết		lHMc
+vice	vaɪs	thói xấu, tật xấu
+foundation	faʊnˈdeɪʃən	quỹ (từ thiện)
+concrete	kənˈkriːt	bê tông
+journal	ˈdʒɜːrnəl	nhật ký
+solid	ˈsɑːləd	rắn, đặc
+# Bài 47: Mở rộng: Sức khỏe và đời sống
+ambulance	ˈæmbjələns	xe cứu thương
+surgeon	ˈsərdʒɪn	bác sĩ phẫu thuật
+allergic	əˈlərdʒɪk	bị dị ứng
+bleed	bliːd	chảy máu
+therapist	ˈθerəpɪst	nhà trị liệu
+sweat	swet	mồ hôi, đổ mồ hôi
+workout	ˈwərˌkaʊt	buổi tập thể dục
+calorie	ˈkælɔːˌriː	calo
+insomnia	ˌɪnˈsɑːmniə	chứng mất ngủ
+nightmare	ˈnaɪtˌmer	ác mộng
+toddler	ˈtɑːdlər	trẻ mới biết đi
+sibling	ˈsɪblɪŋ	anh chị em ruột
+widow	ˈwɪdoʊ	góa phụ
+funeral	fˈjuːnərəl	đám tang
+wardrobe	ˈwɔːrˌdroʊb	tủ quần áo
+roommate	ˈruːˌmeɪt	bạn cùng phòng
+# Bài 48: Mở rộng: Mạng, công nghệ và giải trí
+upload	ˈəˌploʊd	tải lên
+username		tên đăng nhập
+notification	ˌnoʊtəfəˈkeɪʃən	thông báo (trên máy)
+podcast	ˈpɔːdˌkæst	chương trình podcast
+livestream		phát trực tiếp
+trailer	ˈtreɪlər	đoạn phim giới thiệu
+comedian	kəˈmiːdiən	diễn viên hài
+lyrics	ˈlɪrɪks	lời bài hát
+rhythm	ˈrɪðəm	nhịp điệu
+melody	ˈmelədi	giai điệu
+cartoon	kɑːrˈtuːn	phim hoạt hình
+sequel	ˈsiːkwəl	phần tiếp theo
+trophy	ˈtroʊfi	chiếc cúp
+medal	ˈmedəl	huy chương
+# Bài 49: Mở rộng: Nhận xét và miêu tả
+awesome	ˈɔːsəm	tuyệt vời
+fake	feɪk	giả
+filthy	ˈfɪlθi	bẩn thỉu
+gorgeous	ˈɡɔːrdʒəs	lộng lẫy, tuyệt đẹp
+ridiculous	rɪˈdɪkjələs	lố bịch, nực cười
+slippery	sˈlɪpəri	trơn
+sticky	ˈstɪki	dính
+rotten	ˈrɑːtən	thối, mục nát
+blunt	blənt	cùn
+shallow	ˈʃæloʊ	nông, cạn
+hollow	ˈhɑːloʊ	rỗng
+faint	feɪnt	mờ nhạt, yếu ớt
+hilarious	hɪˈleriəs	cực kỳ hài hước
+pathetic	pəˈθetɪk	thảm hại
+messy	ˈmesi	bừa bộn
+# Bài 50: Mở rộng: Văn hóa và niềm tin
+destiny	ˈdestəni	số phận, định mệnh
+miracle	ˈmɪrəkəl	phép màu, điều kỳ diệu
+paradise	ˈperəˌdaɪs	thiên đường
+ritual	ˈrɪtʃuːəl	nghi lễ
+worship	ˈwərʃɪp	thờ cúng
+ancestor	ˈænˌsestər	tổ tiên
+fairy	ˈferi	nàng tiên
+curse	kərs	lời nguyền, nguyền rủa
+heritage	ˈherɪtɪdʒ	di sản
+medieval	mɪˈdjiːvəl	thời trung cổ
+mansion	ˈmænʃən	dinh thự
+cathedral	kəˈθiːdrəl	nhà thờ lớn
+marathon	ˈmerəˌθɑːn	cuộc chạy marathon
+tattoo	ˌtæˈtuː	hình xăm
+romance	ˈroʊmæns	chuyện tình lãng mạn
+beloved	bɪˈləvəd	yêu dấu, được yêu mến
+anonymous	əˈnɑːnəməs	ẩn danh
+mysterious	mɪˈstɪriəs	bí ẩn

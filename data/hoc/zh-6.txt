@@ -147,7 +147,7 @@
 高尚	gāoshàng	cao thượng
 谦虚	qiānxū	khiêm tốn
 马虎	mǎhu	qua loa, cẩu thả
-呆	dāi	ngẩn ngơ, ở lại
+呆	dāi	ngẩn ngơ		5OzL
 无所谓	wúsuǒwèi	không quan trọng, sao cũng được
 匆忙	cōngmáng	vội vàng
 不耐烦	bú nàifán	mất kiên nhẫn
@@ -257,7 +257,7 @@
 壶	hú	ấm, bình
 汤圆	tāngyuán	bánh trôi
 醋	cù	giấm
-酱	jiàng	nước sốt, tương
+酱	jiàng	nước sốt		xVHf
 酒水	jiǔshuǐ	rượu và đồ uống
 吞	tūn	nuốt
 粥	zhōu	cháo
@@ -315,7 +315,7 @@
 部位	bùwèi	bộ phận (cơ thể), vị trí		ru9s
 模样	múyàng	dáng dấp
 布	bù	vải
-线	xiàn	sợi, tuyến
+线	xiàn	sợi		mjKc
 商标	shāngbiāo	nhãn hiệu thương mại
 模拟	mónǐ	mô phỏng
 隐藏	yǐncáng	ẩn giấu
@@ -469,7 +469,7 @@
 指挥	zhǐhuī	chỉ huy
 团体	tuántǐ	đoàn thể
 解放	jiěfàng	giải phóng
-协调	xiétiáo	điều phối, hài hòa
+协调	xiétiáo	điều phối		1rEf
 谈判	tánpàn	đàm phán
 教训	jiàoxùn	bài học, dạy bảo
 团结	tuánjié	đoàn kết
@@ -563,7 +563,7 @@
 输出	shūchū	xuất ra, đầu ra
 供给	gōngjǐ	cung cấp, cung
 收藏	shōucáng	sưu tầm, lưu giữ
-网	wǎng	lưới, mạng
+网	wǎng	mạng		lZpM
 配备	pèibèi	trang bị
 特性	tèxìng	đặc tính
 金钱	jīnqián	tiền bạc
@@ -726,7 +726,7 @@
 # Chương 13: Núi sông (3)
 空地	kòngdì	đất trống
 刺	cì	gai, đâm
-望	wàng	nhìn, trông mong
+望	wàng	nhìn		t_rF
 山坡	shānpō	sườn núi
 自来水	zìláishuǐ	nước máy
 暖气	nuǎnqì	hơi ấm, sưởi
@@ -782,7 +782,7 @@
 乌龟	wūguī	con rùa
 毒	dú	chất độc
 播	bō	phát, gieo
-钻	zuān	khoan, chui
+钻	zuān	khoan		GRP_
 泥	ní	bùn
 株	zhū	cây, gốc (lượng từ)
 庄稼	zhuāngjia	hoa màu
@@ -864,7 +864,7 @@
 高端	gāoduān	cao cấp
 亚军	yàjūn	á quân
 北极	běijí	Bắc Cực
-顶	dǐng	đỉnh, đội
+顶	dǐng	đỉnh		mGeF
 灾区	zāiqū	vùng thiên tai
 山顶	shāndǐng	đỉnh núi
 路程	lùchéng	quãng đường
@@ -974,7 +974,7 @@
 兰花	lánhuā	hoa lan
 家常	jiācháng	chuyện nhà, thường ngày
 喜事	xǐshì	chuyện vui
-盛	chéng	đựng, thịnh vượng	成
+盛	chéng	đựng	成	Svwx
 由来	yóulái	nguồn gốc, từ trước
 # Chương 18: Thi đấu (1)
 才能	cáinéng	tài năng
@@ -1022,7 +1022,7 @@
 透过	tòuguò	xuyên qua, thông qua
 传达	chuándá	truyền đạt
 拥挤	yōngjǐ	chật chội
-回头	huítóu	quay đầu, lát nữa
+回头	huítóu	quay đầu		XoB7
 分散	fēnsàn	phân tán
 过渡	guòdù	quá độ, chuyển tiếp
 兴起	xīngqǐ	nổi lên, hưng khởi
@@ -1074,7 +1074,7 @@
 赶忙	gǎnmáng	vội, nhanh chóng
 渡	dù	qua (sông), vượt
 浮	fú	nổi
-拐	guǎi	rẽ, bắt cóc
+拐	guǎi	rẽ		wtVQ
 漂	piāo	trôi nổi
 仰	yǎng	ngửa, ngưỡng
 上进	shàngjìn	cầu tiến
@@ -1102,7 +1102,7 @@
 电力	diànlì	điện lực
 性能	xìngnéng	tính năng
 副	fù	phó, phụ
-镜头	jìngtóu	ống kính, cảnh quay
+镜头	jìngtóu	ống kính		FBiO
 探索	tànsuǒ	tìm tòi, thám hiểm
 元素	yuánsù	nguyên tố, yếu tố
 检测	jiǎncè	kiểm tra, đo lường
@@ -1242,7 +1242,7 @@
 难点	nándiǎn	điểm khó
 匆匆	cōngcōng	vội vã
 飞速	fēisù	nhanh như bay
-透	tòu	xuyên qua, thấu
+透	tòu	xuyên qua		P4Oa
 闻名	wénmíng	nổi tiếng
 脆弱	cuìruò	yếu đuối, mong manh
 # Chương 21: Sắc thái (3)
@@ -1291,7 +1291,7 @@
 纯	chún	thuần, nguyên chất
 险	xiǎn	hiểm, nguy hiểm
 好学	hàoxué	ham học
-泡	pào	ngâm, bong bóng
+泡	pào	ngâm		mLvp
 枯燥	kūzào	khô khan
 赖	lài	ăn vạ, đổ lỗi
 下功夫	xià gōngfu	bỏ công sức
@@ -1304,7 +1304,7 @@
 释放	shìfàng	phóng thích, giải phóng
 消灭	xiāomiè	tiêu diệt
 打击	dǎjī	đả kích
-上市	shàngshì	đưa ra thị trường, lên sàn
+上市	shàngshì	đưa ra thị trường		rU3c
 封闭	fēngbì	khép kín, phong tỏa
 覆盖	fùgài	bao phủ
 中断	zhōngduàn	gián đoạn
@@ -1349,18 +1349,18 @@
 拖	tuō	kéo, lê
 刹车	shāchē	phanh xe
 松	sōng	lỏng, cây thông
-折	zhé	gãy, gấp
+折	zhé	gãy		Zydu
 剑	jiàn	thanh kiếm
-扎	zhā	đâm, buộc
+扎	zhā	đâm		wA64
 摆放	bǎifàng	bày biện
 偷	tōu	ăn trộm
 严	yán	nghiêm, chặt
-塞	sāi	nhét, tắc
+塞	sāi	nhét		Dh6f
 闭	bì	đóng, nhắm
 净	jìng	sạch, thuần
 胶水	jiāoshuǐ	keo dán
 滴	dī	giọt
-扣	kòu	trừ, cài (khuy)
+扣	kòu	trừ		PR9O
 粘贴	zhāntiē	dán (giấy, văn bản)
 披	pī	khoác
 跪	guì	quỳ
@@ -1531,7 +1531,7 @@
 害	hài	hại
 趁	chèn	nhân lúc
 使劲	shǐjìn	ra sức
-招	zhāo	vẫy, tuyển
+招	zhāo	vẫy		b6bk
 订婚	dìnghūn	đính hôn
 # Chương 25: Đàm phán (3)
 撑	chēng	chống, đỡ
@@ -1641,7 +1641,7 @@
 业	yè	nghiệp, ngành
 自助	zìzhù	tự phục vụ
 工序	gōngxù	công đoạn
-牢	láo	chắc, nhà tù
+牢	láo	chắc		Jp2Y
 # Chương 27: Tương lai (1)
 管道	guǎndào	đường ống
 外来	wàilái	ngoại lai
@@ -1688,7 +1688,7 @@
 下线	xiàxiàn	thoát mạng, ngừng cung cấp
 噪声	zàoshēng	tiếng ồn
 模特儿	mótèr	người mẫu
-冒	mào	bốc lên, mạo
+冒	mào	bốc lên		YCFy
 围棋	wéiqí	cờ vây
 科幻	kēhuàn	khoa học viễn tưởng
 脚印	jiǎoyìn	dấu chân
@@ -1734,7 +1734,7 @@
 往后	wǎnghòu	về sau
 定时	dìngshí	hẹn giờ
 显	xiǎn	hiện rõ, tỏ ra
-补	bǔ	bù, vá
+补	bǔ	bù		bOMa
 限	xiàn	hạn, giới hạn
 减压	jiǎnyā	giảm áp lực
 倍增	bèizēng	tăng gấp bội
@@ -1799,7 +1799,7 @@
 委屈	wěiqu	tủi thân, oan ức
 心疼	xīnténg	xót xa, thương
 灰心	huīxīn	nản lòng
-胃口	wèikǒu	khẩu vị, ham muốn
+胃口	wèikǒu	khẩu vị		9mmJ
 罪	zuì	tội
 哇	wā	oa (ngạc nhiên)
 祝愿	zhùyuàn	lời chúc
@@ -1807,7 +1807,7 @@
 吉祥	jíxiáng	cát tường, may mắn
 晕	yūn	chóng mặt, choáng
 食欲	shíyù	cảm giác thèm ăn
-混	hùn	trộn, sống tạm
+混	hùn	trộn		bKKA
 大吃一惊	dàchī-yìjīng	giật nảy mình
 逗	dòu	trêu, chọc
 嫌	xián	chê, hiềm
@@ -1840,7 +1840,7 @@
 榜样	bǎngyàng	tấm gương
 疑惑	yíhuò	nghi hoặc
 好感	hǎogǎn	thiện cảm
-款	kuǎn	kiểu, mẫu; khoản tiền
+款	kuǎn	kiểu, mẫu		SVqv
 看重	kànzhòng	coi trọng
 瞧	qiáo	nhìn, trông
 自律	zìlǜ	tự giác, kỷ luật bản thân
@@ -1887,3 +1887,77 @@
 弊端	bìduān	mặt hại, tiêu cực
 半途而废	bàntú'érfèi	bỏ dở giữa chừng
 拜托	bàituō	nhờ vả
+# Chương 31: Mở rộng: Nhiều nghĩa (1)
+网	wǎng	cái lưới
+款	kuǎn	khoản tiền
+摆	bǎi	lắc, vẫy
+眼光	yǎnguāng	gu, con mắt nhìn
+呆	dāi	ở lại
+酱	jiàng	tương
+线	xiàn	tuyến (tàu)
+协调	xiétiáo	hài hòa
+教训	jiàoxùn	dạy dỗ, mắng
+望	wàng	trông mong, mong
+钻	zuān	chui vào
+顶	dǐng	đội (trên đầu)
+盛	chéng	thịnh, nở rộ	成
+回头	huítóu	lát nữa, sau đó
+闪	shǎn	né tránh
+# Chương 31: Mở rộng: Nhiều nghĩa (2)
+拐	guǎi	bắt cóc
+镜头	jìngtóu	cảnh quay
+透	tòu	thấu, ướt đẫm
+泡	pào	bong bóng
+上市	shàngshì	lên sàn chứng khoán
+折	zhé	gập, gấp
+扎	zhā	buộc, tết (tóc)
+塞	sāi	tắc, kẹt
+扣	kòu	cài (cúc)
+招	zhāo	tuyển (người)
+牢	láo	nhà tù
+冒	mào	mạo (hiểm), liều
+补	bǔ	vá
+胃口	wèikǒu	ham muốn ăn, sự ngon miệng
+混	hùn	sống tạm bợ
+# Chương 32: Mở rộng: Chính trị, luật, kinh doanh
+选举	xuǎnjǔ	bầu cử
+宪法	xiànfǎ	hiến pháp
+联盟	liánméng	liên minh
+抗议	kàngyì	phản đối, biểu tình
+条约	tiáoyuē	hiệp ước
+制裁	zhìcái	trừng phạt, cấm vận
+辩论	biànlùn	tranh luận
+候选人	hòuxuǎnrén	ứng cử viên
+法庭	fǎtíng	tòa án, phiên tòa
+判决	pànjué	phán quyết
+赔款	péikuǎn	tiền bồi thường
+垄断	lǒngduàn	độc quyền
+股东	gǔdōng	cổ đông
+债务	zhàiwù	nợ nần, khoản nợ
+利率	lìlǜ	lãi suất
+预算	yùsuàn	ngân sách, dự toán
+营销	yíngxiāo	tiếp thị
+盈利	yínglì	có lãi, lợi nhuận
+投资者	tóuzīzhě	nhà đầu tư
+贪污	tānwū	tham ô
+# Chương 33: Mở rộng: Động từ nâng cao
+摧毁	cuīhuǐ	phá hủy
+侵略	qīnlüè	xâm lược
+谴责	qiǎnzé	lên án
+揭露	jiēlù	vạch trần
+隐瞒	yǐnmán	giấu giếm
+剥夺	bōduó	tước đoạt
+抛弃	pāoqì	vứt bỏ, ruồng bỏ
+掠夺	lüèduó	cướp đoạt
+诈骗	zhàpiàn	lừa đảo
+挖掘	wājué	đào, khai quật
+掩盖	yǎngài	che đậy
+妥协	tuǒxié	thỏa hiệp
+祈祷	qídǎo	cầu nguyện
+牺牲	xīshēng	hy sinh
+崛起	juéqǐ	trỗi dậy
+觉醒	juéxǐng	thức tỉnh
+诱惑	yòuhuò	cám dỗ
+操纵	cāozòng	thao túng
+滥用	lànyòng	lạm dụng
+灭亡	mièwáng	diệt vong

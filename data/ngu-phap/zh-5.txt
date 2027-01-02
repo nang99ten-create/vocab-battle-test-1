@@ -98,3 +98,19 @@ Có, tồn tại (trang trọng)|中国[Zhōngguó] 有着[yǒuzhe] 悠久[yōuj
 Hoặc là hoặc là|他[tā] 或是[huòshì] 在家[zàijiā] ， 或是[huòshì] 在[zài] 公司[gōngsī] 。|Anh ấy hoặc ở nhà, hoặc ở công ty.|Anh ấy ở nhà rồi đến công ty.|Anh ấy không ở nhà cũng không ở công ty.|Anh ấy làm việc ở nhà cho công ty.
 # 没有……就没有……
 Không có cái này thì không có cái kia|没有[méiyǒu] 你[nǐ] ， 就[jiù] 没有[méiyǒu] 我[wǒ] 的[de] 今天[jīntiān] 。|Không có bạn thì không có tôi hôm nay.|Hôm nay cả bạn và tôi đều vắng.|Hôm nay bạn không có tôi.|Tôi không có bạn hôm nay.
+# 幸亏
+May mà|幸亏[xìngkuī] 你[nǐ] 提醒[tíxǐng] 我[wǒ] 。|May mà bạn nhắc tôi.|Tiếc là bạn không nhắc tôi.|Bạn nên nhắc tôi.|Tôi đã nhắc bạn rồi.
+# 难怪
+Thảo nào, hèn gì|难怪[nánguài] 他[tā] 不[bù] 高兴[gāoxìng] ， 他[tā] 丢[diū] 了[le] 钱包[qiánbāo] 。|Thảo nào anh ấy không vui, anh ấy mất ví.|Anh ấy mất ví nhưng vẫn vui.|Anh ấy vui vì tìm được ví.|Không thể trách anh ấy làm mất ví.
+# 多亏
+Nhờ có|多亏[duōkuī] 大家[dàjiā] 帮忙[bāngmáng] ， 我们[wǒmen] 按时[ànshí] 完成[wánchéng] 了[le] 。|Nhờ mọi người giúp, chúng tôi hoàn thành đúng hạn.|Mọi người không giúp nên chúng tôi trễ hạn.|Chúng tôi giúp mọi người hoàn thành.|Dù mọi người giúp, chúng tôi vẫn trễ hạn.
+# 免得
+Để khỏi, kẻo|早点儿[zǎodiǎnr] 出门[chūmén] ， 免得[miǎnde] 迟到[chídào] 。|Ra khỏi nhà sớm kẻo muộn.|Ra khỏi nhà sớm mà vẫn muộn.|Muộn rồi, khỏi ra khỏi nhà.|Ra khỏi nhà muộn cũng được.
+# 宁愿……也……
+Thà… còn hơn, thà… chứ không|我[wǒ] 宁愿[nìngyuàn] 走路[zǒulù] ， 也[yě] 不[bù] 坐[zuò] 他[tā] 的[de] 车[chē] 。|Tôi thà đi bộ chứ không ngồi xe anh ta.|Tôi thích ngồi xe anh ta hơn đi bộ.|Tôi đi bộ vì anh ta không có xe.|Tôi đi bộ rồi ngồi xe anh ta.
+# 非……不可
+Nhất định phải|我[wǒ] 今天[jīntiān] 非[fēi] 见到[jiàndào] 他[tā] 不可[bùkě] 。|Hôm nay tôi nhất định phải gặp được anh ấy.|Hôm nay tôi không thể gặp anh ấy.|Hôm nay tôi không muốn gặp anh ấy.|Hôm nay gặp anh ấy cũng được, không gặp cũng được.
+# 没想到
+Không ngờ|没想到[méixiǎngdào] 他[tā] 会[huì] 说[shuō] 越南语[yuènányǔ] 。|Không ngờ anh ấy biết nói tiếng Việt.|Anh ấy không nghĩ tới học tiếng Việt.|Ai cũng biết anh ấy nói tiếng Việt.|Anh ấy không biết nói tiếng Việt.
+# 根据……来看
+Xét theo, căn cứ vào|根据[gēnjù] 天气[tiānqì] 来看[láikàn] ， 明天[míngtiān] 会[huì] 下雨[xiàyǔ] 。|Xét theo thời tiết thì mai sẽ mưa.|Dù thời tiết xấu, mai không mưa.|Mai mưa nên phải xem thời tiết.|Thời tiết mai khó đoán.

@@ -202,3 +202,17 @@ Mặc kệ, không để ý đến|人目[ひとめ] も かまわず 、 泣き
 Tuyệt đối không thể (văn nói)|こんな 量[りょう] 、 一人[ひとり] で 食べられ[たべられ] っこ ない 。|Từng này một mình không thể nào ăn hết.|Từng này một mình ăn được.|Từng này một mình không đủ ăn.|Đừng ăn từng này một mình.
 # 〜ずに済む
 Khỏi phải làm|友達[ともだち] が 貸し[かし] て くれた ので 、 買わず[かわず] に 済んだ[すんだ] 。|Bạn cho mượn nên tôi khỏi phải mua.|Bạn không cho mượn nên tôi phải mua.|Tôi mua rồi cho bạn mượn.|Tôi mua xong mới mượn bạn.
+# 〜に従い
+Theo đà, cùng với việc|年[とし] を 取る[とる] に従い[にしたがい] 、 体[からだ] が 弱く[よわく] なる 。|Càng lớn tuổi, cơ thể càng yếu đi.|Lớn tuổi nhưng cơ thể vẫn khỏe.|Cơ thể yếu nên trông già.|Lớn tuổi rồi thì nên nghe lời bác sĩ.
+# 〜ないわけにはいかない
+Không thể không làm|先輩[せんぱい] の 頼み[たのみ] だ から 、 行かない[いかない] わけ に は いかない 。|Đàn anh nhờ nên tôi không thể không đi.|Đàn anh nhờ nhưng tôi không đi được.|Tôi không có lý do gì để đi.|Đàn anh không cho tôi đi.
+# 〜とみえて・〜とみえる
+Xem chừng là (suy từ dấu hiệu)|雨[あめ] が 降った[ふった] と みえて 、 道[みち] が 濡れている[ぬれている] 。|Xem chừng vừa mưa, đường ướt cả.|Mưa nhưng đường không ướt.|Nhìn thấy mưa trên đường.|Đường ướt vì sắp mưa.
+# 〜一方（で）
+Mặt khác, trong khi đó|彼[かれ] は 厳しい[きびしい] 一方[いっぽう] で 、 優しい[やさしい] ところ も ある 。|Anh ấy nghiêm khắc nhưng mặt khác cũng có lúc dịu dàng.|Anh ấy chỉ nghiêm khắc.|Anh ấy càng ngày càng nghiêm khắc.|Anh ấy dịu dàng nên không nghiêm khắc.
+# 〜にしたがって
+Theo chỉ dẫn, làm theo|地図[ちず] に したがって 進んでください[すすんでください] 。|Hãy đi theo bản đồ.|Hãy mang bản đồ theo.|Bản đồ này sai rồi.|Hãy vẽ bản đồ khi đi.
+# 〜たいものだ
+Mong muốn mạnh mẽ, từ lâu|いつか 世界[せかい] を 旅[たび] したい もの だ 。|Mong một ngày nào đó được du lịch thế giới.|Tôi đã du lịch khắp thế giới.|Tôi không muốn đi đâu cả.|Người đi du lịch rất nhiều.
+# 〜ところを見ると
+Xét từ việc thấy như thế|笑っている[わらっている] ところ を 見る[みる] と 、 合格[ごうかく] した の だろ う 。|Thấy đang cười thế kia thì chắc là đỗ rồi.|Nhìn chỗ nó cười kìa.|Đỗ rồi mà không cười.|Vì cười nên không đỗ.

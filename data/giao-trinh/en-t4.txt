@@ -70,3 +70,28 @@ np: Cụm phân từ đầu câu (V-ing ...) ;; Having + V3
 chude: *
 cau: ~
 np: to have + V3 ;; Sự hòa hợp chủ ngữ và động từ
+# Mở rộng: Nhiều nghĩa
+moi: 1
+chude: Mở rộng: Nhiều nghĩa
+cau: ~
+np: due to the fact that ;; so as to / so as not to ;; no longer / not ... anymore ;; as if / as though ;; apart from / except for ;; cause / enable / encourage + O + to V
+# Mở rộng: Nhà ở và dịch vụ
+moi: 1
+chude: Mở rộng: Nhà ở và dịch vụ
+cau: ~
+np: have difficulty / trouble + V-ing
+# Mở rộng: Đi lại và sự cố
+moi: 1
+chude: Mở rộng: Đi lại và sự cố
+cau: ~
+np: by the time
+# Mở rộng: Con người và lời nói
+moi: 1
+chude: Mở rộng: Con người và lời nói
+cau: ~
+np: It turns out that
+# Mở rộng: Cơ thể và cảm xúc
+moi: 1
+chude: Mở rộng: Cơ thể và cảm xúc
+cau: ~
+np: the same ... as / different from ;; not necessarily

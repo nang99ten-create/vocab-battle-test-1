@@ -73,3 +73,28 @@ Nhờ vả rất lịch sự: "phiền bạn"|Would you mind waiting here?|Phi�
 Hỏi lại để xác nhận: "đúng không?"|You work here, don't you?|Bạn làm ở đây, đúng không?|Bạn không làm ở đây à?|Bạn đừng làm ở đây.|Bạn làm gì ở đây?
 # so / such ... that
 Quá đến nỗi mà|It was so cold that we went home.|Lạnh đến nỗi chúng tôi đi về.|Lạnh nhưng chúng tôi không về.|Chúng tôi về nên bị lạnh.|Lạnh để chúng tôi về.
+# something / anything / nothing / everything
+Chỉ vật không nói rõ là gì|There is nothing in the box.|Không có gì trong hộp.|Có cái gì đó trong hộp.|Mọi thứ ở trong hộp.|Trong hộp có gì không?
+# someone / anyone / no one / everyone
+Chỉ người không nói rõ là ai|Someone left a bag here.|Có ai đó để quên túi ở đây.|Mọi người để túi ở đây.|Không ai để túi ở đây.|Ai cũng có túi.
+# myself / yourself / himself ... (đại từ phản thân)
+Chủ ngữ làm việc gì cho chính mình|She taught herself English.|Cô ấy tự học tiếng Anh.|Cô ấy dạy họ tiếng Anh.|Cô ấy được dạy tiếng Anh.|Cô ấy chỉ dạy tiếng Anh.
+Nhấn mạnh tự làm, không nhờ ai|I made this cake myself.|Chính tôi tự làm cái bánh này.|Tôi làm cái bánh này cho tôi ăn một mình.|Họ làm cái bánh này cho tôi.|Tôi tự mua cái bánh này.
+# one / ones
+Thay cho danh từ đếm được vừa nhắc tới|I like the blue one.|Tôi thích cái màu xanh.|Tôi thích một màu xanh.|Tôi chỉ thích màu xanh.|Tôi có một cái màu xanh.
+# all / most / some / none of
+Nói tất cả, phần lớn, một số, không ai trong nhóm|Most of the shops are closed.|Phần lớn cửa hàng đã đóng cửa.|Tất cả cửa hàng đã đóng cửa.|Một vài cửa hàng đã đóng cửa.|Không cửa hàng nào đóng cửa.
+# give / send / show + người + vật
+Đưa, gửi, cho ai xem cái gì|He sent me a postcard.|Anh ấy gửi cho tôi một tấm bưu thiếp.|Tôi gửi cho anh ấy một tấm bưu thiếp.|Anh ấy gửi tôi tới bưu điện.|Anh ấy xin tôi một tấm bưu thiếp.
+# look / feel / sound / taste / smell + tính từ
+Nói trông, cảm thấy, nghe, có vị, có mùi như thế nào|This soup smells delicious.|Món súp này có mùi thơm ngon.|Món súp này rất nóng.|Anh ấy ngửi món súp này.|Món súp này không có mùi.
+# go + V-ing
+Nói đi làm một hoạt động giải trí|They go fishing every Sunday.|Họ đi câu cá mỗi chủ nhật.|Họ bán cá mỗi chủ nhật.|Họ sẽ câu cá vào chủ nhật này.|Họ thôi không câu cá nữa.
+# be able to
+Có khả năng làm gì, dùng được ở mọi thì|I wasn't able to sleep last night.|Tối qua tôi không ngủ được.|Tối qua tôi không được phép ngủ.|Tối qua tôi không muốn ngủ.|Tối qua tôi ngủ ngon.
+# as soon as possible / as much as possible
+Làm gì nhanh nhất, nhiều nhất có thể|Please reply as soon as possible.|Xin trả lời sớm nhất có thể.|Xin trả lời nếu có thể.|Xin trả lời thật dài.|Có thể trả lời sau cũng được.
+# What a ... ! / How ... !
+Câu cảm thán, khen hoặc ngạc nhiên|What a beautiful day!|Hôm nay đẹp trời quá!|Hôm nay là ngày gì?|Ngày nào đẹp trời nhất?|Hôm nay có đẹp trời không?
+# because vs. so
+so nêu kết quả, because nêu nguyên nhân|It was raining, so we stayed home.|Trời mưa nên chúng tôi ở nhà.|Chúng tôi ở nhà nhưng trời mưa.|Chúng tôi ở nhà cho tới khi trời mưa.|Trời mưa dù chúng tôi ở nhà.

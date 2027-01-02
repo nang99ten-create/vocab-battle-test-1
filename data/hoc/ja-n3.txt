@@ -69,7 +69,7 @@
 年寄	としより	người già
 # Chương 1: Trong nhà, trong gia đình (4)
 男の人	おとこのひと	người đàn ông
-セット		bộ (đồ), cài đặt
+セット		bộ (đồ)		_DBb
 間	ま	khoảng trống, gian phòng
 地下	ちか	dưới lòng đất
 バッグ		cái túi
@@ -166,8 +166,8 @@
 含む	ふくむ	bao gồm
 当たる	あたる	trúng, va phải
 殺す	ころす	giết
-描く	えがく	vẽ, miêu tả
-アウト		ra ngoài, bị loại
+描く	えがく	vẽ		V17-
+アウト		ra ngoài		m96B
 付ける	つける	gắn, đính
 倒す	たおす	đánh đổ
 化粧	けしょう	trang điểm
@@ -175,7 +175,7 @@
 打つ	ぶつ	đánh đập
 触れる	ふれる	chạm đến
 弾	たま	viên đạn
-切れる	きれる	cắt tốt, đứt, hết
+切れる	きれる	cắt tốt, hết		XRBK
 外す	はずす	tháo ra
 逆	ぎゃく	ngược lại
 順番	じゅんばん	lượt, thứ tự
@@ -184,21 +184,21 @@
 叩く	たたく	đánh, vỗ
 当てる	あてる	đánh trúng, đoán trúng
 奪う	うばう	cướp đoạt
-抱える	かかえる	ôm, gánh vác
+抱える	かかえる	ôm		CByp
 加える	くわえる	thêm vào
 # Chương 3: Giặt giũ, ăn mặc, dọn dẹp (4)
 向ける	むける	hướng (cái gì) về
-割る	わる	chia, đập vỡ
-解く	とく	tháo gỡ, giải
+割る	わる	chia		TtLY
+解く	とく	giải		IisS
 握る	にぎる	nắm chặt
 ノック		gõ cửa
-破る	やぶる	làm rách, phá vỡ
+破る	やぶる	làm rách		IPmY
 閉じる	とじる	đóng, gập lại
 繋ぐ	つなぐ	nối, buộc
 覆う	おおう	che phủ
 張る	はる	căng, giăng
 掴む	つかむ	nắm, tóm
-取り上げる	とりあげる	cầm lên, tước đi
+取り上げる	とりあげる	cầm lên		roOu
 飼う	かう	nuôi (động vật)
 清潔	せいけつ	sạch sẽ
 譲る	ゆずる	nhường
@@ -256,7 +256,7 @@
 過ごす	すごす	trải qua (thời gian)
 至る	いたる	đến, dẫn đến
 取れる	とれる	rời ra, tuột
-スタンド		khán đài, giá đỡ
+スタンド		khán đài		qPm5
 動かす	うごかす	làm chuyển động
 出会う	であう	gặp gỡ tình cờ
 広がる	ひろがる	lan rộng
@@ -266,7 +266,7 @@
 滞在	たいざい	lưu lại, ở lại
 # Chương 5: Đi mua sắm (1)
 ね		nhé, nhỉ
-ただ		miễn phí, chỉ
+ただ		miễn phí		99xB
 無料	むりょう	miễn phí
 カード		thẻ
 販売	はんばい	bán hàng
@@ -322,7 +322,7 @@
 留学	りゅうがく	du học
 # Chương 6: Ở trường (2)
 提出	ていしゅつ	nộp
-組	くみ	tổ, nhóm, lớp
+組	くみ	tổ, nhóm		2yYk
 論文	ろんぶん	luận văn
 通学	つうがく	đi học (đến trường)
 学	がく	học vấn
@@ -356,7 +356,7 @@
 経営	けいえい	quản lý kinh doanh
 委員	いいん	ủy viên
 維持	いじ	duy trì
-働き	はたらき	công việc, tác dụng
+働き	はたらき	công việc		-2m3
 事務	じむ	công việc văn phòng
 # Chương 8: Nói chuyện, liên lạc (1)
 言う	ゆう	nói, bảo
@@ -369,7 +369,7 @@
 参考	さんこう	tham khảo
 報告	ほうこく	báo cáo
 表現	ひょうげん	biểu hiện, diễn đạt
-コード		mã, dây điện
+コード		dây điện		jHFA
 注目	ちゅうもく	chú ý, để mắt
 本物	ほんもの	đồ thật
 申し訳	もうしわけ	lời xin lỗi, bào chữa
@@ -391,7 +391,7 @@
 依頼	いらい	nhờ vả, yêu cầu
 一言	ひとこと	một lời
 訪問	ほうもん	thăm viếng
-サイン		chữ ký, dấu hiệu
+サイン		chữ ký		3J2X
 メモ		ghi chú
 引用	いんよう	trích dẫn
 議論	ぎろん	tranh luận
@@ -414,7 +414,7 @@
 笑い	わらい	tiếng cười
 願い	ねがい	nguyện vọng
 びっくり		sự giật mình
-得意	とくい	sở trường, đắc ý
+得意	とくい	sở trường		HJnV
 # Chương 9: Vui, buồn, giận (2)
 不正	ふせい	bất chính
 感情	かんじょう	tình cảm, cảm xúc
@@ -511,7 +511,7 @@
 睡眠	すいみん	giấc ngủ
 予防	よぼう	phòng bệnh, dự phòng
 頭痛	ずつう	đau đầu
-面	めん	mặt, mặt nạ
+面	めん	mặt		nKI2
 緊張	きんちょう	căng thẳng
 苦痛	くつう	nỗi đau đớn
 混乱	こんらん	hỗn loạn
@@ -687,7 +687,7 @@
 頂上	ちょうじょう	đỉnh núi
 底	そこ	đáy
 畑	はたけ	ruộng, nương rẫy
-脇	わき	bên cạnh, nách
+脇	わき	bên cạnh		kY_i
 離す	はなす	tách ra, rời ra
 境	さかい	ranh giới
 # Chương 15: Phim, nhạc, sách (1)
@@ -697,7 +697,7 @@
 物語	ものがたり	câu chuyện, truyện kể
 舞台	ぶたい	sân khấu
 続き	つづき	phần tiếp theo
-調子	ちょうし	trạng thái, phong độ
+調子	ちょうし	trạng thái		uBMo
 不思議	ふしぎ	kỳ lạ, bí ẩn
 ダンス		khiêu vũ
 ビデオ		video
@@ -727,9 +727,9 @@
 帯	おび	thắt lưng kimono, dải
 図書	としょ	sách (thư viện)
 図	ず	hình vẽ
-芝居	しばい	vở kịch, diễn trò
+芝居	しばい	vở kịch		i61F
 書物	しょもつ	sách vở
-節	ふし	đốt, khớp, giai điệu
+節	ふし	giai điệu		ah-k
 バイオリン		đàn vi ô lông
 劇	げき	vở kịch
 筆	ふで	bút lông
@@ -758,10 +758,10 @@
 信用	しんよう	tín nhiệm
 歓迎	かんげい	chào đón
 お互い	おたがい	lẫn nhau, đôi bên
-与える	あたえる	ban cho, gây ra
+与える	あたえる	ban cho		Q8tq
 共同	きょうどう	cùng nhau, hợp tác
 平和	へいわ	hòa bình
-求める	もとめる	tìm kiếm, yêu cầu
+求める	もとめる	tìm kiếm		hFHD
 # Chương 17: Mức độ và trạng thái (1)
 何でも	なんでも	bất cứ cái gì
 今回	こんかい	lần này
@@ -772,7 +772,7 @@
 なお		hơn nữa, vẫn
 一方	いっぽう	một mặt, mặt khác
 ほぼ		gần như, khoảng
-ちゃんと		đàng hoàng, cẩn thận
+ちゃんと		đàng hoàng		Iqig
 結局	けっきょく	rốt cuộc, kết cục
 現在	げんざい	hiện tại
 後	のち	sau này
@@ -842,7 +842,7 @@
 重視	じゅうし	xem trọng
 大した	たいした	đáng kể, to tát
 後者	こうしゃ	cái sau, người sau
-きつい		chật, vất vả
+きつい		chật		vTtv
 たっぷり		đầy đủ, dư dả
 # Chương 18: Ý kiến của tôi (1)
 考え	かんがえ	suy nghĩ, ý tưởng
@@ -865,7 +865,7 @@
 立場	たちば	lập trường
 # Chương 18: Ý kiến của tôi (2)
 手段	しゅだん	phương tiện, cách thức
-障害	しょうがい	trở ngại, khuyết tật
+障害	しょうがい	trở ngại		-gB1
 心理	しんり	tâm lý
 生物	せいぶつ	sinh vật (học)
 設計	せっけい	thiết kế
@@ -895,7 +895,7 @@
 成功	せいこう	thành công
 戦う	たたかう	chiến đấu
 競技	きょうぎ	thi đấu thể thao
-ゴール		đích, bàn thắng
+ゴール		đích		dJ1d
 合格	ごうかく	thi đỗ
 コーチ		huấn luyện viên thể thao
 失う	うしなう	đánh mất
@@ -908,7 +908,7 @@
 # Chương 19: Thể thao, vận động (2)
 撃つ	うつ	bắn
 損	そん	tổn thất, lỗ
-ばったり		bất ngờ gặp, ngã lăn
+ばったり		bất ngờ gặp		iA93
 追い付く	おいつく	đuổi kịp
 去る	さる	rời khỏi, trôi qua
 通行	つうこう	qua lại, lưu thông
@@ -920,10 +920,10 @@
 離れる	はなれる	xa cách, rời khỏi
 劣る	おとる	thua kém
 飛び出す	とびだす	lao ra, nhảy ra
-就く	つく	nhậm chức, bắt tay vào
+就く	つく	nhậm chức		6ske
 立ち上がる	たちあがる	đứng lên
 転ぶ	ころぶ	ngã, té
-解ける	とける	được giải, tan ra
+解ける	とける	được giải		T2v8
 昇る	のぼる	mọc, lên cao
 横切る	よこぎる	băng qua, cắt ngang
 通り過ぎる	とおりすぎる	đi ngang qua
@@ -1024,7 +1024,7 @@
 鉄	てつ	sắt
 板	いた	tấm ván
 棒	ぼう	cây gậy
-額	がく	số tiền, khung tranh
+額	がく	số tiền		h-73
 床	ゆか	sàn nhà
 沈む	しずむ	chìm
 ソファー		ghế sô pha
@@ -1039,7 +1039,7 @@
 居間	いま	phòng khách (gia đình)
 軒	のき	mái hiên
 幕	まく	màn, rèm sân khấu
-籠	かご	cái giỏ, cái lồng
+籠	かご	cái giỏ		CSul
 積もる	つもる	chất đống, tích tụ
 塀	へい	tường rào
 # Chương 22: Máy móc, mạng (1)
@@ -1124,7 +1124,7 @@
 免許	めんきょ	giấy phép, bằng lái
 貢献	こうけん	đóng góp, cống hiến
 慎重	しんちょう	thận trọng
-許す	ゆるす	tha thứ, cho phép
+許す	ゆるす	tha thứ		KCd4
 手伝い	てつだい	sự giúp đỡ
 すなわち		tức là
 いらっしゃい		chào mừng quý khách
@@ -1135,7 +1135,7 @@
 尊重	そんちょう	tôn trọng
 合わせる	あわせる	ghép lại, kết hợp
 試す	ためす	thử
-招く	まねく	mời, vẫy gọi
+招く	まねく	mời		VZXe
 援助	えんじょ	viện trợ
 # Chương 24: Văn hóa, phong tục (1)
 人生	じんせい	cuộc đời
@@ -1280,7 +1280,7 @@
 好む	このむ	ưa thích
 誇り	ほこり	niềm tự hào
 愛する	あいする	yêu, yêu thương
-さっぱり		sảng khoái, hoàn toàn không
+さっぱり		sảng khoái		cDEk
 偉大	いだい	vĩ đại
 抱く	いだく	ôm, ấp ủ
 苦しむ	くるしむ	chịu khổ
@@ -1316,7 +1316,7 @@
 損害	そんがい	thiệt hại
 骨折	こっせつ	gãy xương
 欠点	けってん	nhược điểm
-吐く	はく	nôn, thở ra
+吐く	はく	nôn		9Tlk
 胸	むね	ngực
 不自由	ふじゆう	không tự do, bất tiện
 混雑	こんざつ	đông nghịt, hỗn tạp
@@ -1326,7 +1326,7 @@
 向く	むく	hướng, quay về
 # Chương 27: Mệt mỏi, căng thẳng (3)
 禁煙	きんえん	cấm hút thuốc
-筋	すじ	đường gân, cốt truyện
+筋	すじ	cốt truyện		latU
 虫歯	むしば	răng sâu
 肌	はだ	làn da
 欠陥	けっかん	khiếm khuyết
@@ -1397,9 +1397,9 @@
 支払	しはらい	sự chi trả
 税	ぜい	thuế
 備える	そなえる	trang bị, phòng bị
-株	かぶ	cổ phiếu, gốc cây
+株	かぶ	cổ phiếu		ieEM
 物価	ぶっか	vật giá
-収める	おさめる	thu được, cất vào
+収める	おさめる	thu được		Y4pe
 替える	かえる	thay thế (cái mới)
 硬貨	こうか	tiền xu
 札	さつ	tờ tiền
@@ -1419,12 +1419,12 @@
 物事	ものごと	sự vật, sự việc
 哲学	てつがく	triết học
 例	れい	ví dụ (danh từ)
-認める	みとめる	công nhận, thừa nhận
+認める	みとめる	thừa nhận		eZpR
 区別	くべつ	phân biệt
 わざと		cố ý
 見解	けんかい	quan điểm, kiến giải
 信じる	しんじる	tin tưởng
-不可	ふか	không được, trượt
+不可	ふか	không được		uhIh
 信仰	しんこう	tín ngưỡng
 気付く	きづく	nhận ra
 知能	ちのう	trí thông minh
@@ -1447,7 +1447,7 @@
 深刻	しんこく	nghiêm trọng
 容易	ようい	dễ dàng
 現状	げんじょう	hiện trạng
-苦しい	くるしい	đau khổ, khó thở
+苦しい	くるしい	đau khổ		1A8Z
 不利	ふり	bất lợi
 楽	らく	dễ chịu, nhàn hạ
 組む	くむ	lắp ghép, khoanh
@@ -1468,7 +1468,7 @@
 一層	いっそう	hơn nữa, càng
 欠席	けっせき	vắng mặt
 可	か	được, đạt
-欠ける	かける	thiếu, sứt mẻ
+欠ける	かける	thiếu		XXLM
 妙	みょう	lạ lùng
 粗末	そまつ	tồi tàn, thô sơ
 密	みつ	dày đặc, mật
@@ -1500,7 +1500,7 @@
 合図	あいず	tín hiệu, ra hiệu
 噂	うわさ	tin đồn
 確かめる	たしかめる	xác nhận lại, kiểm tra
-課	か	bài (học), phòng ban
+課	か	bài (học)		Nnln
 しゃべる		nói chuyện, tán chuyện
 批評	ひひょう	phê bình, bình luận
 述べる	のべる	trình bày, nêu
@@ -1727,4 +1727,141 @@
 ですから		vì vậy (lịch sự)
 なにも		không gì cả
 出場	しゅつじょう	tham dự (thi đấu)
-迷う	まよう	lạc đường, phân vân
+迷う	まよう	lạc đường		QnCW
+# Chương 33: Mở rộng: Nhiều nghĩa (1)
+甘い	あまい	dễ dãi, nuông chiều
+手	て	cách, chiêu
+過ぎる	すぎる	quá mức
+焼ける	やける	rám nắng
+凄い	すごい	dữ dội, ghê gớm
+細かい	こまかい	lẻ (tiền)
+下げる	さげる	dọn đi (bát đĩa)
+代	だい	tiền (phí)
+上がる	あがる	hồi hộp, run
+届く	とどく	với tới
+残る	のこる	ở lại
+切れる	きれる	nổi cáu
+切れる	きれる	đứt
+組	くみ	lớp (học)
+節	ふし	khớp, đốt
+抜ける	ぬける	xuyên qua, thoát khỏi
+外す	はずす	rời (chỗ)
+流れる	ながれる	phát, vang lên (nhạc)
+解く	とく	cởi, tháo (dây)
+鋭い	するどい	nhạy bén, sắc sảo
+鋭い	するどい	sắc nhọn
+調子	ちょうし	giai điệu, nhịp
+調子	ちょうし	tình trạng, phong độ
+場合	ばあい	lúc, tình huống
+筋	すじ	gân, cơ
+腕	うで	tay nghề
+# Chương 33: Mở rộng: Nhiều nghĩa (2)
+払う	はらう	phủi, gạt
+結ぶ	むすぶ	ký kết
+破る	やぶる	phá vỡ (lời hứa)
+破る	やぶる	xé rách
+認める	みとめる	công nhận
+振る	ふる	đá, từ chối (tình cảm)
+寄る	よる	ghé qua
+寄る	よる	lại gần, xích lại
+効く	きく	có tác dụng, hiệu nghiệm
+詰める	つめる	ngồi sát vào
+詰める	つめる	nhét, xếp vào
+セット		cài đặt, chỉnh
+描く	えがく	miêu tả
+アウト		bị loại, hỏng
+抱える	かかえる	gánh vác, mang (vấn đề)
+割る	わる	đập vỡ
+取り上げる	とりあげる	tước đi, tịch thu
+柄	がら	hoa văn
+スタンド		giá đỡ
+ただ		chỉ, đơn thuần
+働き	はたらき	tác dụng, chức năng
+コード		mã (lập trình)
+サイン		dấu hiệu
+得意	とくい	đắc ý
+気味	ぎみ	hơi có vẻ
+脇	わき	nách, bên sườn
+# Chương 33: Mở rộng: Nhiều nghĩa (3)
+芝居	しばい	diễn trò, giả vờ
+与える	あたえる	gây ra, tác động
+求める	もとめる	yêu cầu, đòi hỏi
+ちゃんと		cẩn thận, đúng đắn
+きつい		vất vả, nặng nhọc
+障害	しょうがい	khuyết tật
+ゴール		bàn thắng
+ばったり		ngã lăn ra
+就く	つく	bắt tay vào, lên (giường ngủ)
+解ける	とける	tan ra, tuột ra
+額	がく	khung tranh
+籠	かご	cái lồng
+戻す	もどす	trả về chỗ cũ
+許す	ゆるす	cho phép
+招く	まねく	vẫy gọi, gây ra
+さっぱり		hoàn toàn không (hiểu)
+吐く	はく	thở ra
+株	かぶ	gốc cây
+収める	おさめる	cất vào
+不可	ふか	trượt, không đạt
+苦しい	くるしい	khó thở
+欠ける	かける	sứt, mẻ
+課	か	phòng ban
+腐る	くさる	nản chí
+役	やく	vai diễn
+迷う	まよう	phân vân
+# Chương 34: Mở rộng: Từ mượn thông dụng (1)
+スタッフ		nhân viên
+オリジナル		nguyên bản, độc đáo
+ランキング		bảng xếp hạng
+ユーザー		người dùng
+アカウント		tài khoản (mạng)
+パスワード		mật khẩu
+ダウンロード		tải xuống
+ログイン		đăng nhập
+キャラクター		nhân vật
+イラスト		hình minh họa
+アイテム		vật phẩm
+モンスター		quái vật
+ゾンビ		thây ma, zombie
+ヒーロー		anh hùng
+# Chương 34: Mở rộng: Từ mượn thông dụng (2)
+ライバル		đối thủ
+コスト		chi phí
+リスク		rủi ro
+スキル		kỹ năng
+サポート		hỗ trợ
+プロジェクト		dự án
+レシピ		công thức nấu ăn
+クーポン		phiếu giảm giá
+レンタル		cho thuê, thuê
+メリット		ưu điểm
+イライラ		bực bội
+ワクワク		háo hức
+ドキドキ		hồi hộp, tim đập thình thịch
+スッキリ		sảng khoái, nhẹ nhõm
+ギリギリ		sát nút, vừa kịp
+# Chương 35: Mở rộng: Con người và cảm xúc
+奇跡	きせき	phép màu, kỳ tích
+魔法	まほう	phép thuật
+天使	てんし	thiên thần
+妖怪	ようかい	yêu quái
+海賊	かいぞく	cướp biển
+勇者	ゆうしゃ	dũng sĩ
+王国	おうこく	vương quốc
+女神	めがみ	nữ thần
+同級生	どうきゅうせい	bạn cùng khóa
+若者	わかもの	người trẻ
+髪型	かみがた	kiểu tóc
+最悪	さいあく	tệ nhất
+最強	さいきょう	mạnh nhất
+面倒くさい	めんどうくさい	phiền phức, ngại làm
+色々	いろいろ	nhiều thứ, đủ loại
+違和感	いわかん	cảm giác không ổn
+居酒屋	いざかや	quán nhậu
+保育園	ほいくえん	nhà trẻ
+駅前	えきまえ	trước nhà ga
+世界中	せかいじゅう	khắp thế giới
+朝食	ちょうしょく	bữa sáng
+休日	きゅうじつ	ngày nghỉ
+前日	ぜんじつ	hôm trước
+翌日	よくじつ	ngày hôm sau

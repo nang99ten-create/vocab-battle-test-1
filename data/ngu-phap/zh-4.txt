@@ -104,3 +104,21 @@ Khoảng chừng (số tròn)|他[tā] 三十[sānshí] 来[lái] 岁[suì] 。|
 Phân số, phần trăm|百分之八十[bǎifēnzhībāshí] 的[de] 人[rén] 同意[tóngyì] 。|Tám mươi phần trăm số người đồng ý.|Tám mươi người đồng ý.|Một trăm tám mươi người đồng ý.|Tám mươi phần trăm không đồng ý.
 # 左右
 Khoảng (đứng sau số)|会议[huìyì] 三点[sāndiǎn] 左右[zuǒyòu] 结束[jiéshù] 。|Cuộc họp kết thúc khoảng ba giờ.|Cuộc họp kết thúc đúng ba giờ.|Cuộc họp dài hơn ba tiếng.|Cuộc họp bắt đầu lúc ba giờ.
+# 并 + 不/没
+Nhấn mạnh phủ định: thật ra không|我[wǒ] 并[bìng] 不[bù] 喜欢[xǐhuan] 他[tā] 。|Thật ra tôi không thích anh ta.|Tôi rất thích anh ta.|Tôi và anh ta đều không thích.|Anh ta không thích tôi.
+# 到处都是
+Khắp nơi đều là|公园[gōngyuán] 里[lǐ] 到处[dàochù] 都[dōu] 是[shì] 人[rén] 。|Trong công viên chỗ nào cũng có người.|Trong công viên chẳng có ai.|Mọi người sắp đến công viên.|Chỉ có vài người ở công viên.
+# 敢 + động từ
+Dám làm gì|他[tā] 不[bù] 敢[gǎn] 一个[yígè] 人[rén] 睡觉[shuìjiào] 。|Anh ấy không dám ngủ một mình.|Anh ấy không muốn ngủ.|Anh ấy thích ngủ một mình.|Anh ấy không được ngủ một mình.
+# 以为
+Tưởng rằng (nhưng không phải)|我[wǒ] 以为[yǐwéi] 今天[jīntiān] 是[shì] 星期天[xīngqītiān] 。|Tôi cứ tưởng hôm nay là chủ nhật.|Hôm nay đúng là chủ nhật.|Tôi muốn hôm nay là chủ nhật.|Tôi biết hôm nay không phải chủ nhật.
+# 趁
+Nhân lúc, tranh thủ|趁[chèn] 热[rè] 吃[chī] 吧[ba] 。|Ăn đi cho nóng.|Nóng quá không ăn được.|Ăn đồ nóng có hại.|Đợi nguội rồi ăn.
+# 偶尔
+Thỉnh thoảng|他[tā] 偶尔[ǒu’ěr] 喝[hē] 一点儿[yìdiǎnr] 酒[jiǔ] 。|Thỉnh thoảng anh ấy uống chút rượu.|Anh ấy uống rượu suốt ngày.|Anh ấy không bao giờ uống rượu.|Anh ấy vừa uống chút rượu.
+# 受不了
+Không chịu nổi|我[wǒ] 受不了[shòubuliǎo] 这种[zhèzhǒng] 天气[tiānqì] 。|Tôi không chịu nổi thời tiết này.|Tôi rất thích thời tiết này.|Tôi quen với thời tiết này rồi.|Tôi không để ý thời tiết.
+# 看来
+Xem ra, có vẻ|看来[kànlái] 他[tā] 今天[jīntiān] 不[bù] 来[lái] 了[le] 。|Xem ra hôm nay anh ấy không đến rồi.|Anh ấy đến xem hôm nay.|Chắc chắn anh ấy sẽ đến.|Anh ấy vừa đến xem.
+# 除非
+Trừ phi|除非[chúfēi] 下雨[xiàyǔ] ， 我们[wǒmen] 一定[yídìng] 去[qù] 。|Trừ phi trời mưa, không thì chúng tôi nhất định đi.|Trời mưa chúng tôi vẫn đi.|Chúng tôi chỉ đi khi trời mưa.|Vì trời mưa nên chúng tôi đi.

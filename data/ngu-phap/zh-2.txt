@@ -82,3 +82,21 @@ Nơi chốn + động từ + 着 để nói có gì ở đó|墙上[qiángshàng
 Đã từng trải qua|我[wǒ] 去过[qùguò] 北京[Běijīng] 。|Tôi đã từng đến Bắc Kinh.|Tôi đang ở Bắc Kinh.|Tôi sắp đi Bắc Kinh.|Tôi đi ngang qua Bắc Kinh.
 # Bổ ngữ thời lượng
 Hành động kéo dài bao lâu|我[wǒ] 学[xué] 了[le] 两年[liǎngnián] 汉语[Hànyǔ] 。|Tôi đã học tiếng Trung hai năm.|Hai năm trước tôi học tiếng Trung.|Hai năm nữa tôi học tiếng Trung.|Tôi học hai lớp tiếng Trung.
+# 比……多了 / 得多
+So sánh hơn rất nhiều|今天[jīntiān] 比[bǐ] 昨天[zuótiān] 热[rè] 多[duō] 了[le] 。|Hôm nay nóng hơn hôm qua nhiều.|Hôm nay nóng như hôm qua.|Hôm qua nóng hơn hôm nay nhiều.|Hôm nay nóng hơn hôm qua một chút.
+# ……极了
+Cực kỳ (đứng sau tính từ)|这个[zhège] 菜[cài] 好吃[hǎochī] 极了[jíle] ！|Món này ngon cực kỳ!|Món này hơi ngon.|Món này không ngon lắm.|Món này là món ngon nhất.
+# 快要……了
+Sắp, gần đến lúc|电影[diànyǐng] 快要[kuàiyào] 开始[kāishǐ] 了[le] 。|Phim sắp bắt đầu rồi.|Phim đã bắt đầu rồi.|Phim bắt đầu rất nhanh.|Phim chưa muốn bắt đầu.
+# 不能……了
+Không thể tiếp tục nữa|我[wǒ] 不能[bùnéng] 再[zài] 吃[chī] 了[le] 。|Tôi không thể ăn thêm nữa.|Tôi chưa ăn được gì.|Tôi không biết ăn món này.|Tôi có thể ăn nữa.
+# 除了
+Trừ ra, ngoài ra|除了[chúle] 星期天[xīngqītiān] ， 我[wǒ] 都[dōu] 工作[gōngzuò] 。|Trừ chủ nhật ra, ngày nào tôi cũng làm việc.|Tôi chỉ làm việc chủ nhật.|Chủ nhật tôi cũng làm việc.|Tôi nghỉ tất cả các ngày.
+# 一边 + động từ + 一边 + động từ
+Vừa làm việc này vừa làm việc kia|他[tā] 一边[yìbiān] 走[zǒu] 一边[yìbiān] 唱歌[chànggē] 。|Anh ấy vừa đi vừa hát.|Anh ấy đi rồi mới hát.|Anh ấy hát xong thì đi.|Anh ấy không đi cũng không hát.
+# 多 + động từ / 少 + động từ
+Nên làm gì nhiều hơn, ít hơn|你[nǐ] 要[yào] 多喝水[duōhēshuǐ] ， 少[shǎo] 喝咖啡[hēkāfēi] 。|Bạn nên uống nhiều nước, uống ít cà phê.|Bạn nên uống nhiều cà phê.|Bạn đã uống nhiều nước rồi.|Bạn uống cả nước lẫn cà phê.
+# 不是……，是……
+Phủ định cái này, khẳng định cái kia|他[tā] 不是[búshì] 老师[lǎoshī] ， 是[shì] 学生[xuésheng] 。|Anh ấy không phải thầy giáo mà là học sinh.|Anh ấy vừa là thầy vừa là học sinh.|Anh ấy không phải học sinh.|Anh ấy là thầy của học sinh.
+# 别……了
+Bảo thôi đừng làm nữa|别说[biéshuō] 了[le] ， 我[wǒ] 知道[zhīdào] 了[le] 。|Đừng nói nữa, tôi biết rồi.|Nói tiếp đi, tôi muốn biết.|Đừng nói cho ai biết.|Tôi chưa nói gì cả.

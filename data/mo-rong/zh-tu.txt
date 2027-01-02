@@ -1,0 +1,278 @@
+@1 Đời sống hằng ngày
+外卖|wàimài|đồ ăn giao tận nơi|我们叫外卖吧。|Chúng ta gọi đồ ăn giao tận nơi đi.
+奶茶|nǎichá|trà sữa|我想喝奶茶。|Tôi muốn uống trà sữa.
+可乐|kělè|coca, nước cola|他喝可乐。|Anh ấy uống coca.
+汉堡|hànbǎo|bánh hamburger|这个汉堡很大。|Cái hamburger này rất to.
+披萨|pīsà|bánh pizza|我们吃披萨。|Chúng tôi ăn pizza.
+冰淇淋|bīngqílín|kem|孩子喜欢冰淇淋。|Trẻ con thích kem.
+巧克力|qiǎokèlì|sô cô la|我爱吃巧克力。|Tôi thích ăn sô cô la.
+拜拜|báibái|bái bai, tạm biệt|明天见，拜拜！|Mai gặp nhé, bái bai!
+宝宝|bǎobao|em bé, bé yêu|宝宝睡觉了。|Em bé ngủ rồi.
+微信|wēixìn|WeChat|你有微信吗？|Bạn có WeChat không?
+超人|chāorén|siêu nhân|他喜欢看超人。|Cậu bé thích xem siêu nhân.
+机器猫|jīqìmāo|mèo máy Doraemon|我小时候爱看机器猫。|Hồi nhỏ tôi thích xem mèo máy Doraemon.
+公主|gōngzhǔ|công chúa|她是一个小公主。|Cô bé là một nàng công chúa nhỏ.
+王子|wángzǐ|hoàng tử|王子爱公主。|Hoàng tử yêu công chúa.
+猴子|hóuzi|con khỉ|猴子吃香蕉。|Con khỉ ăn chuối.
+兔子|tùzi|con thỏ|兔子很可爱。|Con thỏ rất đáng yêu.
+老虎|lǎohǔ|con hổ|那是一只大老虎。|Kia là một con hổ lớn.
+大象|dàxiàng|con voi|大象的鼻子很长。|Mũi con voi rất dài.
+熊猫|xióngmāo|gấu trúc|熊猫在中国。|Gấu trúc ở Trung Quốc.
+草莓|cǎoméi|dâu tây|草莓很好吃。|Dâu tây rất ngon.
+@2 Ăn uống và đồ dùng
+勺子|sháozi|cái thìa, muỗng|请给我一个勺子。|Cho tôi một cái thìa.
+叉子|chāzi|cái nĩa|他用叉子吃饭。|Anh ấy dùng nĩa ăn cơm.
+盘子|pánzi|cái đĩa|盘子里有水果。|Trong đĩa có hoa quả.
+碗|wǎn|cái bát|这个碗是新的。|Cái bát này mới.
+葡萄|pútao|quả nho|葡萄很甜。|Nho rất ngọt.
+芒果|mángguǒ|quả xoài|越南的芒果很好吃。|Xoài Việt Nam rất ngon.
+柠檬|níngméng|quả chanh|我要一杯柠檬水。|Cho tôi một cốc nước chanh.
+玉米|yùmǐ|ngô, bắp|玉米是黄色的。|Ngô có màu vàng.
+土豆|tǔdòu|khoai tây|我不喜欢土豆。|Tôi không thích khoai tây.
+西红柿|xīhóngshì|cà chua|妈妈买了西红柿。|Mẹ mua cà chua rồi.
+胡萝卜|húluóbo|cà rốt|兔子爱吃胡萝卜。|Thỏ thích ăn cà rốt.
+火锅|huǒguō|lẩu|今天晚上我们吃火锅。|Tối nay chúng ta ăn lẩu.
+烤鸭|kǎoyā|vịt quay|北京烤鸭很有名。|Vịt quay Bắc Kinh rất nổi tiếng.
+饼干|bǐnggān|bánh quy|桌子上有饼干。|Trên bàn có bánh quy.
+牙刷|yáshuā|bàn chải đánh răng|我忘了带牙刷。|Tôi quên mang bàn chải đánh răng.
+毛巾|máojīn|khăn mặt|这条毛巾是我的。|Cái khăn mặt này của tôi.
+肥皂|féizào|xà phòng|用肥皂洗手。|Dùng xà phòng rửa tay.
+镜子|jìngzi|cái gương|她在看镜子。|Cô ấy đang soi gương.
+袜子|wàzi|tất, vớ|我的袜子在哪儿？|Tất của tôi đâu rồi?
+手套|shǒutào|găng tay|天冷了，戴手套吧。|Trời lạnh rồi, đeo găng tay đi.
+@2 Người và nơi chốn
+女孩子|nǚháizi|cô gái|那个女孩子很漂亮。|Cô gái kia rất đẹp.
+女朋友|nǚpéngyou|bạn gái|他有女朋友了。|Anh ấy có bạn gái rồi.
+男朋友|nánpéngyou|bạn trai|她的男朋友是老师。|Bạn trai cô ấy là giáo viên.
+帅哥|shuàigē|anh đẹp trai|那个帅哥是谁？|Anh đẹp trai kia là ai?
+美女|měinǚ|người đẹp, mỹ nữ|她是一位美女。|Cô ấy là một mỹ nữ.
+电影院|diànyǐngyuàn|rạp chiếu phim|电影院在商场里。|Rạp chiếu phim ở trong trung tâm thương mại.
+火车站|huǒchēzhàn|ga tàu hỏa|火车站离这儿不远。|Ga tàu hỏa cách đây không xa.
+动物园|dòngwùyuán|sở thú|我们去动物园玩儿。|Chúng tôi đi chơi sở thú.
+游泳池|yóuyǒngchí|bể bơi|游泳池里人很多。|Trong bể bơi có rất đông người.
+摩托车|mótuōchē|xe máy|他骑摩托车上班。|Anh ấy đi xe máy đi làm.
+@3 Cơ thể, tính cách, cảm xúc
+手指|shǒuzhǐ|ngón tay|我的手指很疼。|Ngón tay tôi rất đau.
+膝盖|xīgài|đầu gối|他的膝盖受伤了。|Đầu gối anh ấy bị thương.
+胳膊|gēbo|cánh tay|她的胳膊很细。|Cánh tay cô ấy rất nhỏ.
+肩膀|jiānbǎng|vai|我的肩膀有点儿酸。|Vai tôi hơi mỏi.
+牙齿|yáchǐ|răng|每天要保护牙齿。|Mỗi ngày phải bảo vệ răng.
+喉咙|hóulóng|cổ họng|我喉咙疼，不想说话。|Tôi đau họng, không muốn nói.
+头痛|tóutòng|đau đầu|今天我头痛。|Hôm nay tôi đau đầu.
+口罩|kǒuzhào|khẩu trang|坐车的时候请戴口罩。|Khi đi xe xin đeo khẩu trang.
+害羞|hàixiū|xấu hổ, thẹn|她很害羞，不敢说话。|Cô ấy rất thẹn, không dám nói.
+调皮|tiáopí|nghịch ngợm|这个孩子很调皮。|Đứa bé này rất nghịch ngợm.
+胆小|dǎnxiǎo|nhát gan|他胆小，怕黑。|Anh ấy nhát gan, sợ bóng tối.
+善良|shànliáng|lương thiện, tốt bụng|她是个善良的人。|Cô ấy là người tốt bụng.
+自私|zìsī|ích kỷ|你不能这么自私。|Bạn không thể ích kỷ như vậy.
+吵架|chǎojià|cãi nhau|他们又吵架了。|Họ lại cãi nhau rồi.
+分手|fēnshǒu|chia tay|他跟女朋友分手了。|Anh ấy chia tay bạn gái rồi.
+拥抱|yōngbào|ôm|他们高兴地拥抱。|Họ vui mừng ôm nhau.
+眼泪|yǎnlèi|nước mắt|她的眼泪掉下来了。|Nước mắt cô ấy rơi xuống.
+做梦|zuòmèng|nằm mơ|我昨晚做梦了。|Tối qua tôi nằm mơ.
+@3 Mạng và giải trí
+视频|shìpín|video|这个视频很有意思。|Video này rất thú vị.
+网友|wǎngyǒu|bạn trên mạng|很多网友喜欢她。|Rất nhiều bạn trên mạng thích cô ấy.
+粉丝|fěnsī|người hâm mộ, fan|他有很多粉丝。|Anh ấy có rất nhiều fan.
+下载|xiàzài|tải xuống|你先下载这个软件。|Bạn tải phần mềm này xuống trước đi.
+充电|chōngdiàn|sạc pin|手机没电了，要充电。|Điện thoại hết pin, phải sạc.
+自拍|zìpāi|chụp ảnh tự sướng|她喜欢自拍。|Cô ấy thích chụp ảnh tự sướng.
+玩家|wánjiā|người chơi game|这个游戏有很多玩家。|Trò chơi này có rất nhiều người chơi.
+魔术|móshù|ảo thuật|他会变魔术。|Anh ấy biết làm ảo thuật.
+动画片|dònghuàpiàn|phim hoạt hình|弟弟每天看动画片。|Em trai ngày nào cũng xem phim hoạt hình.
+演唱会|yǎnchànghuì|buổi hòa nhạc|我买到了演唱会的票。|Tôi mua được vé buổi hòa nhạc rồi.
+女神|nǚshén|nữ thần|她是我的女神。|Cô ấy là nữ thần của tôi.
+天使|tiānshǐ|thiên thần|她像天使一样美。|Cô ấy đẹp như thiên thần.
+魔法|mófǎ|phép thuật|他相信世界上有魔法。|Cậu ấy tin trên đời có phép thuật.
+恐龙|kǒnglóng|khủng long|孩子们都喜欢恐龙。|Bọn trẻ đều thích khủng long.
+@4 Nhà cửa và công việc nhà
+沙发|shāfā|ghế sofa|猫在沙发上睡觉。|Con mèo ngủ trên ghế sofa.
+窗帘|chuānglián|rèm cửa|请把窗帘拉上。|Làm ơn kéo rèm cửa lại.
+抽屉|chōuti|ngăn kéo|钥匙在抽屉里。|Chìa khóa ở trong ngăn kéo.
+枕头|zhěntou|cái gối|这个枕头太高了。|Cái gối này cao quá.
+被子|bèizi|cái chăn|晚上冷，多盖一条被子。|Buổi tối lạnh, đắp thêm một cái chăn.
+剪刀|jiǎndāo|cái kéo|请把剪刀递给我。|Đưa tôi cái kéo.
+梯子|tīzi|cái thang|他爬上梯子修灯。|Anh ấy trèo lên thang sửa đèn.
+垃圾桶|lājītǒng|thùng rác|把它扔进垃圾桶。|Vứt nó vào thùng rác.
+吹风机|chuīfēngjī|máy sấy tóc|酒店里有吹风机。|Trong khách sạn có máy sấy tóc.
+插座|chāzuò|ổ cắm điện|床旁边有一个插座。|Cạnh giường có một ổ cắm điện.
+扫地|sǎodì|quét nhà|他正在扫地。|Anh ấy đang quét nhà.
+做家务|zuòjiāwù|làm việc nhà|周末我帮妈妈做家务。|Cuối tuần tôi giúp mẹ làm việc nhà.
+屋顶|wūdǐng|mái nhà|屋顶上有一只猫。|Trên mái nhà có một con mèo.
+农场|nóngchǎng|nông trại|他在农场工作。|Anh ấy làm ở nông trại.
+教堂|jiàotáng|nhà thờ|他们在教堂结婚。|Họ kết hôn ở nhà thờ.
+@4 Con vật và thiên nhiên
+狮子|shīzi|sư tử|狮子是动物之王。|Sư tử là vua của muôn loài.
+狐狸|húli|con cáo|狐狸很聪明。|Con cáo rất thông minh.
+乌龟|wūguī|con rùa|乌龟走得很慢。|Con rùa đi rất chậm.
+蝴蝶|húdié|con bướm|花园里有很多蝴蝶。|Trong vườn hoa có nhiều bướm.
+蜜蜂|mìfēng|con ong|蜜蜂在花上飞来飞去。|Ong bay qua bay lại trên hoa.
+蚊子|wénzi|con muỗi|夏天蚊子很多。|Mùa hè nhiều muỗi.
+蚂蚁|mǎyǐ|con kiến|蚂蚁喜欢吃甜的东西。|Kiến thích ăn đồ ngọt.
+青蛙|qīngwā|con ếch|青蛙在水边叫。|Ếch kêu bên bờ nước.
+老鼠|lǎoshǔ|con chuột|猫抓到了一只老鼠。|Mèo bắt được một con chuột.
+闪电|shǎndiàn|tia chớp|天上有闪电。|Trên trời có tia chớp.
+火山|huǒshān|núi lửa|这座火山已经死了。|Ngọn núi lửa này đã tắt.
+瀑布|pùbù|thác nước|这里的瀑布非常美。|Thác nước ở đây rất đẹp.
+沙滩|shātān|bãi cát|我们在沙滩上散步。|Chúng tôi đi dạo trên bãi cát.
+海浪|hǎilàng|sóng biển|今天的海浪很大。|Hôm nay sóng biển rất lớn.
+彩虹|cǎihóng|cầu vồng|雨后出现了彩虹。|Sau cơn mưa xuất hiện cầu vồng.
+@5 Xã hội và tin tức
+委员会|wěiyuánhuì|ủy ban|委员会明天开会。|Ủy ban họp vào ngày mai.
+犯罪|fànzuì|phạm tội|偷东西是犯罪。|Ăn trộm là phạm tội.
+监狱|jiānyù|nhà tù|他在监狱里待了三年。|Hắn ở trong nhà tù ba năm.
+凶手|xiōngshǒu|hung thủ|警察找到了凶手。|Cảnh sát đã tìm ra hung thủ.
+受害者|shòuhàizhě|nạn nhân|受害者已经被送到医院。|Nạn nhân đã được đưa đến bệnh viện.
+逮捕|dàibǔ|bắt giữ|警察逮捕了两个人。|Cảnh sát bắt giữ hai người.
+难民|nànmín|người tị nạn|很多难民没有家。|Nhiều người tị nạn không có nhà.
+谣言|yáoyán|tin đồn|不要相信谣言。|Đừng tin tin đồn.
+骗子|piànzi|kẻ lừa đảo|他是一个大骗子。|Hắn là một kẻ lừa đảo lớn.
+谎言|huǎngyán|lời nói dối|她说的都是谎言。|Cô ta nói toàn lời nói dối.
+信仰|xìnyǎng|tín ngưỡng, niềm tin|每个人都有自己的信仰。|Mỗi người đều có tín ngưỡng của mình.
+歧视|qíshì|kỳ thị|我们不应该歧视别人。|Chúng ta không nên kỳ thị người khác.
+市长|shìzhǎng|thị trưởng|市长参加了这次活动。|Thị trưởng đã tham gia hoạt động này.
+税收|shuìshōu|thuế, thu thuế|税收是国家的重要收入。|Thuế là nguồn thu quan trọng của nhà nước.
+赌博|dǔbó|cờ bạc, đánh bạc|他因为赌博失去了一切。|Anh ta mất tất cả vì cờ bạc.
+毒品|dúpǐn|ma túy|千万不要碰毒品。|Tuyệt đối đừng đụng vào ma túy.
+@5 Công nghệ và khoa học
+机器人|jīqìrén|người máy, robot|这个机器人会说话。|Con robot này biết nói.
+无人机|wúrénjī|máy bay không người lái|他用无人机拍照。|Anh ấy dùng máy bay không người lái chụp ảnh.
+卫星|wèixīng|vệ tinh|他们发射了一颗卫星。|Họ phóng một vệ tinh.
+宇宙|yǔzhòu|vũ trụ|宇宙里有很多星星。|Trong vũ trụ có rất nhiều sao.
+火箭|huǒjiàn|tên lửa đẩy|火箭飞上了天空。|Tên lửa bay lên bầu trời.
+直升机|zhíshēngjī|trực thăng|直升机停在屋顶上。|Trực thăng đậu trên mái nhà.
+发动机|fādòngjī|động cơ|这辆车的发动机坏了。|Động cơ của chiếc xe này hỏng rồi.
+雷达|léidá|ra đa|雷达发现了一架飞机。|Ra đa phát hiện một chiếc máy bay.
+疫苗|yìmiáo|vắc xin|孩子们都打了疫苗。|Bọn trẻ đều đã tiêm vắc xin.
+癌症|áizhèng|ung thư|他得了癌症。|Ông ấy bị ung thư.
+器官|qìguān|cơ quan nội tạng|心脏是重要的器官。|Tim là cơ quan nội tạng quan trọng.
+生理|shēnglǐ|sinh lý|这是正常的生理现象。|Đây là hiện tượng sinh lý bình thường.
+数据库|shùjùkù|cơ sở dữ liệu|信息都在数据库里。|Thông tin đều nằm trong cơ sở dữ liệu.
+公式|gōngshì|công thức (toán, lý)|这个公式很难记。|Công thức này khó nhớ.
+作物|zuòwù|cây trồng, hoa màu|今年的作物长得很好。|Cây trồng năm nay mọc rất tốt.
+@5 Tính chất và cảm xúc
+孤独|gūdú|cô đơn|他一个人住，有点儿孤独。|Anh ấy ở một mình, hơi cô đơn.
+残忍|cánrěn|tàn nhẫn|这样做太残忍了。|Làm thế này tàn nhẫn quá.
+愚蠢|yúchǔn|ngu ngốc|这是一个愚蠢的决定。|Đây là một quyết định ngu ngốc.
+邪恶|xié’è|tà ác|他是电影里邪恶的国王。|Ông ta là vị vua tà ác trong phim.
+无知|wúzhī|thiếu hiểu biết|他的话显得很无知。|Lời anh ta nói tỏ ra rất thiếu hiểu biết.
+无辜|wúgū|vô tội|这个孩子是无辜的。|Đứa trẻ này vô tội.
+性感|xìnggǎn|quyến rũ, gợi cảm|她的声音很性感。|Giọng cô ấy rất quyến rũ.
+搞笑|gǎoxiào|hài hước, gây cười|这个演员很搞笑。|Diễn viên này rất hài hước.
+可笑|kěxiào|nực cười|这个理由太可笑了。|Lý do này thật nực cười.
+神圣|shénshèng|thiêng liêng|老师是神圣的职业。|Nghề giáo là nghề thiêng liêng.
+辉煌|huīhuáng|huy hoàng|这座城市有辉煌的历史。|Thành phố này có lịch sử huy hoàng.
+短暂|duǎnzàn|ngắn ngủi|人的生命很短暂。|Đời người rất ngắn ngủi.
+永恒|yǒnghéng|vĩnh hằng|爱情不一定是永恒的。|Tình yêu chưa chắc đã vĩnh hằng.
+@6 Chính trị, luật, kinh doanh
+选举|xuǎnjǔ|bầu cử|明年有总统选举。|Năm sau có bầu cử tổng thống.
+宪法|xiànfǎ|hiến pháp|宪法保护公民的权利。|Hiến pháp bảo vệ quyền công dân.
+联盟|liánméng|liên minh|两国组成了联盟。|Hai nước lập thành liên minh.
+抗议|kàngyì|phản đối, biểu tình|工人在街上抗议。|Công nhân phản đối trên đường phố.
+条约|tiáoyuē|hiệp ước|两国签了和平条约。|Hai nước ký hiệp ước hòa bình.
+制裁|zhìcái|trừng phạt, cấm vận|他们对那个国家进行制裁。|Họ trừng phạt, cấm vận nước đó.
+辩论|biànlùn|tranh luận|两位候选人进行了辩论。|Hai ứng cử viên đã tranh luận.
+候选人|hòuxuǎnrén|ứng cử viên|他是最年轻的候选人。|Anh ấy là ứng cử viên trẻ nhất.
+法庭|fǎtíng|tòa án, phiên tòa|她在法庭上说了真话。|Cô ấy nói sự thật trước tòa.
+判决|pànjué|phán quyết|法院的判决很公平。|Phán quyết của tòa rất công bằng.
+赔款|péikuǎn|tiền bồi thường|公司付了赔款。|Công ty đã trả tiền bồi thường.
+垄断|lǒngduàn|độc quyền|这家公司垄断了市场。|Công ty này độc quyền thị trường.
+股东|gǔdōng|cổ đông|股东们反对这个计划。|Các cổ đông phản đối kế hoạch này.
+债务|zhàiwù|nợ nần, khoản nợ|他还清了债务。|Anh ấy đã trả hết nợ.
+利率|lìlǜ|lãi suất|银行提高了利率。|Ngân hàng tăng lãi suất.
+预算|yùsuàn|ngân sách, dự toán|我们的预算不多。|Ngân sách của chúng tôi không nhiều.
+营销|yíngxiāo|tiếp thị|她负责公司的营销。|Cô ấy phụ trách tiếp thị của công ty.
+盈利|yínglì|có lãi, lợi nhuận|公司今年开始盈利。|Công ty năm nay bắt đầu có lãi.
+投资者|tóuzīzhě|nhà đầu tư|投资者很关心这个消息。|Nhà đầu tư rất quan tâm tin này.
+贪污|tānwū|tham ô|他因为贪污被抓了。|Ông ta bị bắt vì tham ô.
+@6 Động từ nâng cao
+摧毁|cuīhuǐ|phá hủy|台风摧毁了很多房子。|Bão phá hủy nhiều ngôi nhà.
+侵略|qīnlüè|xâm lược|我们反对侵略。|Chúng tôi phản đối xâm lược.
+谴责|qiǎnzé|lên án|各国谴责这种行为。|Các nước lên án hành vi này.
+揭露|jiēlù|vạch trần|记者揭露了真相。|Phóng viên đã vạch trần sự thật.
+隐瞒|yǐnmán|giấu giếm|他隐瞒了自己的病。|Anh ấy giấu giếm bệnh của mình.
+剥夺|bōduó|tước đoạt|谁也不能剥夺我们的自由。|Không ai được tước đoạt tự do của chúng ta.
+抛弃|pāoqì|vứt bỏ, ruồng bỏ|他抛弃了家人。|Anh ta ruồng bỏ gia đình.
+掠夺|lüèduó|cướp đoạt|他们掠夺了村民的粮食。|Chúng cướp đoạt lương thực của dân làng.
+诈骗|zhàpiàn|lừa đảo|小心电话诈骗。|Cẩn thận lừa đảo qua điện thoại.
+挖掘|wājué|đào, khai quật|他们在这里挖掘古城。|Họ khai quật thành cổ ở đây.
+掩盖|yǎngài|che đậy|他想掩盖自己的错误。|Anh ấy muốn che đậy lỗi của mình.
+妥协|tuǒxié|thỏa hiệp|双方最后妥协了。|Hai bên cuối cùng đã thỏa hiệp.
+祈祷|qídǎo|cầu nguyện|她每天晚上祈祷。|Mỗi tối cô ấy cầu nguyện.
+牺牲|xīshēng|hy sinh|他为国家牺牲了。|Anh ấy đã hy sinh vì đất nước.
+崛起|juéqǐ|trỗi dậy|这家小公司正在崛起。|Công ty nhỏ này đang trỗi dậy.
+觉醒|juéxǐng|thức tỉnh|年轻人开始觉醒。|Người trẻ bắt đầu thức tỉnh.
+诱惑|yòuhuò|cám dỗ|他受不了金钱的诱惑。|Anh ta không chịu nổi cám dỗ của tiền bạc.
+操纵|cāozòng|thao túng|有人在操纵比赛结果。|Có người đang thao túng kết quả trận đấu.
+滥用|lànyòng|lạm dụng|不要滥用药物。|Đừng lạm dụng thuốc.
+灭亡|mièwáng|diệt vong|那个王朝很快就灭亡了。|Vương triều đó nhanh chóng diệt vong.
+@1 Câu nói thường gặp
+真的|zhēnde|thật, thật sự|你说的是真的吗？|Bạn nói thật à?
+每天|měitiān|mỗi ngày|我每天学习汉语。|Mỗi ngày tôi học tiếng Trung.
+每年|měinián|mỗi năm|我每年去北京。|Mỗi năm tôi đi Bắc Kinh.
+女孩|nǚhái|cô gái|那个女孩是谁？|Cô gái kia là ai?
+男孩|nánhái|cậu bé, con trai|这个男孩八岁。|Cậu bé này tám tuổi.
+小孩|xiǎohái|trẻ con|小孩在看书。|Trẻ con đang đọc sách.
+家里|jiālǐ|trong nhà|家里没有人。|Trong nhà không có người.
+回家|huíjiā|về nhà|我要回家了。|Tôi phải về nhà rồi.
+吃饭|chīfàn|ăn cơm|你吃饭了吗？|Bạn ăn cơm chưa?
+今晚|jīnwǎn|tối nay|今晚你做什么？|Tối nay bạn làm gì?
+昨晚|zuówǎn|tối qua|昨晚我在家。|Tối qua tôi ở nhà.
+看到|kàndào|nhìn thấy|我看到你了。|Tôi nhìn thấy bạn rồi.
+听到|tīngdào|nghe thấy|我没听到。|Tôi không nghe thấy.
+还有|háiyǒu|còn có, với lại|还有一个苹果。|Còn có một quả táo.
+多久|duōjiǔ|bao lâu|你来中国多久了？|Bạn đến Trung Quốc bao lâu rồi?
+没什么|méishénme|không có gì|没什么，我很好。|Không có gì, tôi ổn.
+快点|kuàidiǎn|nhanh lên|快点，我们要走了！|Nhanh lên, chúng ta phải đi rồi!
+有人|yǒurén|có người|有人吗？|Có ai không?
+@2 Nói chuyện hằng ngày
+年轻人|niánqīngrén|người trẻ|年轻人喜欢这首歌。|Người trẻ thích bài hát này.
+第一次|dìyīcì|lần đầu tiên|我第一次来越南。|Lần đầu tiên tôi đến Việt Nam.
+看起来|kànqǐlái|trông có vẻ|你看起来很累。|Bạn trông có vẻ mệt.
+想要|xiǎngyào|muốn có|你想要什么礼物？|Bạn muốn có quà gì?
+一点点|yìdiǎndiǎn|một chút xíu|我会说一点点汉语。|Tôi biết nói một chút xíu tiếng Trung.
+街上|jiēshang|trên phố|街上人很多。|Trên phố rất đông người.
+小镇|xiǎozhèn|thị trấn nhỏ|他住在一个小镇。|Anh ấy sống ở một thị trấn nhỏ.
+长大|zhǎngdà|lớn lên, trưởng thành|你长大想做什么？|Lớn lên bạn muốn làm gì?
+上次|shàngcì|lần trước|上次我们去了公园。|Lần trước chúng tôi đi công viên.
+没错|méicuò|đúng rồi, không sai|没错，就是他。|Đúng rồi, chính là anh ấy.
+没想到|méixiǎngdào|không ngờ|没想到你也在这儿。|Không ngờ bạn cũng ở đây.
+好人|hǎorén|người tốt|他是一个好人。|Anh ấy là người tốt.
+大门|dàmén|cổng chính|学校的大门在哪儿？|Cổng chính của trường ở đâu?
+喝酒|hējiǔ|uống rượu|开车的时候不能喝酒。|Khi lái xe không được uống rượu.
+赚钱|zhuànqián|kiếm tiền|他想赚钱买车。|Anh ấy muốn kiếm tiền mua xe.
+一会|yíhuì|một lát|我休息一会。|Tôi nghỉ một lát.
+生气了|shēngqìle|giận rồi|妈妈生气了。|Mẹ giận rồi.
+@3 Cụm từ hay dùng
+怎么回事|zěnmehuíshì|chuyện gì vậy|这是怎么回事？|Chuyện này là sao vậy?
+忍不住|rěnbuzhù|không nhịn được|我忍不住笑了。|Tôi không nhịn được cười.
+找到|zhǎodào|tìm thấy|我找到钥匙了。|Tôi tìm thấy chìa khóa rồi.
+记住|jìzhù|ghi nhớ|请记住我的名字。|Hãy ghi nhớ tên tôi.
+变得|biànde|trở nên|他变得很安静。|Anh ấy trở nên rất trầm lặng.
+越来越|yuèláiyuè|càng ngày càng|天气越来越热。|Thời tiết càng ngày càng nóng.
+看出|kànchū|nhận ra, nhìn ra|我看出他不高兴。|Tôi nhận ra anh ấy không vui.
+想起|xiǎngqǐ|nhớ ra, nhớ lại|我想起他的名字了。|Tôi nhớ ra tên anh ấy rồi.
+走进|zǒujìn|bước vào|他走进教室。|Anh ấy bước vào lớp học.
+送给|sònggěi|tặng cho|这本书送给你。|Cuốn sách này tặng cho bạn.
+不怕|búpà|không sợ|我不怕困难。|Tôi không sợ khó khăn.
+花钱|huāqián|tiêu tiền|她很会花钱。|Cô ấy rất biết tiêu tiền.
+穷人|qióngrén|người nghèo|他常常帮助穷人。|Anh ấy thường giúp đỡ người nghèo.
+坏人|huàirén|người xấu|电影里的坏人死了。|Người xấu trong phim chết rồi.
+钱包|qiánbāo|cái ví|我的钱包不见了。|Ví của tôi mất rồi.
+周年|zhōunián|kỷ niệm (năm)|今天是我们结婚十周年。|Hôm nay là kỷ niệm mười năm ngày cưới của chúng tôi.
+@4 Đời sống và con người
+老头|lǎotóu|ông già|那个老头每天来这儿。|Ông già kia ngày nào cũng đến đây.
+好友|hǎoyǒu|bạn thân|他是我的好友。|Anh ấy là bạn thân của tôi.
+孕妇|yùnfù|phụ nữ có thai|请给孕妇让座。|Xin nhường chỗ cho phụ nữ có thai.
+情人|qíngrén|người tình|今天是情人节。|Hôm nay là ngày lễ tình nhân.
+情侣|qínglǚ|cặp đôi yêu nhau|公园里有很多情侣。|Trong công viên có nhiều cặp đôi.
+单身|dānshēn|độc thân|他三十岁了，还是单身。|Anh ấy ba mươi tuổi rồi vẫn độc thân.
+尸体|shītǐ|xác chết|警察发现了一具尸体。|Cảnh sát phát hiện một xác chết.
+灵魂|línghún|linh hồn|有人相信人有灵魂。|Có người tin con người có linh hồn.
+地狱|dìyù|địa ngục|那个地方像地狱一样。|Nơi đó giống như địa ngục.
+天堂|tiāntáng|thiên đường|这里是吃货的天堂。|Nơi này là thiên đường của người mê ăn.
+制服|zhìfú|đồng phục|学生要穿制服。|Học sinh phải mặc đồng phục.
+礼拜|lǐbài|tuần (khẩu ngữ)|下个礼拜我有考试。|Tuần sau tôi có bài thi.
+苦难|kǔnàn|khổ nạn|他经历过很多苦难。|Ông ấy từng trải qua nhiều khổ nạn.
+钻石|zuànshí|kim cương|他送她一颗钻石。|Anh ấy tặng cô ấy một viên kim cương.
+岛屿|dǎoyǔ|hòn đảo|这个国家有很多岛屿。|Đất nước này có nhiều hòn đảo.

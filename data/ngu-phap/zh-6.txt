@@ -126,3 +126,19 @@ Dù thì dù nhưng vẫn (tách bạch hai việc)|朋友[péngyou] 归[guī] �
 Ở, tại, vào (văn viết)|他[tā] 出[chū] 生于[shēngyú] 一九九[yījiǔjiǔ] 〇 年[nián] 。|Anh ấy sinh vào năm 1990.|Anh ấy sinh trước năm 1990.|Anh ấy mất năm 1990.|Anh ấy rời quê năm 1990.
 # 也好……也好……
 Cũng được, cũng được: đều như nhau|你[nǐ] 去[qù] 也好[yěhǎo] ， 不[bù] 去[qù] 也好[yěhǎo] ， 都[dōu] 没关系[méiguānxi] 。|Bạn đi cũng được, không đi cũng được.|Bạn nên đi, không đi thì không tốt.|Bạn đi thì tốt hơn.|Bạn không đi cũng phải đi.
+# 不见得
+Chưa chắc, không hẳn|贵[guì] 的[de] 东西[dōngxi] 不见得[bújiàndé] 好[hǎo] 。|Đồ đắt chưa chắc đã tốt.|Đồ đắt nhất định tốt.|Đồ tốt thì không đắt.|Không thấy đồ nào vừa đắt vừa tốt.
+# 归根到底
+Suy cho cùng|归根到底[guīgēndàodǐ] ， 这[zhè] 是[shì] 他[tā] 自己[zìjǐ] 的[de] 选择[xuǎnzé] 。|Suy cho cùng, đây là lựa chọn của chính anh ấy.|Cuối cùng anh ấy đã lựa chọn.|Đây không phải lựa chọn của anh ấy.|Anh ấy hối hận về lựa chọn này.
+# 一概
+Tất cả đều, nhất loạt|过期[guòqī] 的[de] 票[piào] 一概[yīgài] 不[bù] 退[tuì] 。|Vé quá hạn nhất loạt không hoàn tiền.|Vé quá hạn được hoàn một phần.|Một số vé quá hạn được hoàn.|Vé chưa dùng không được hoàn.
+# 随即
+Ngay sau đó|他[tā] 说[shuō] 完[wán] ， 随即[suíjí] 离开[líkāi] 了[le] 。|Anh ấy nói xong là rời đi ngay.|Anh ấy rời đi mà không nói.|Anh ấy nói rằng sẽ rời đi.|Nói xong anh ấy ở lại.
+# 连同
+Cùng với, kèm theo|请[qǐng] 把[bǎ] 照片[zhàopiàn] 连同[liántóng] 表格[biǎogé] 一起[yìqǐ] 寄[jì] 来[lái] 。|Xin gửi ảnh kèm với biểu mẫu.|Xin gửi ảnh, không cần biểu mẫu.|Xin gửi biểu mẫu trước, ảnh sau.|Xin dán ảnh lên tường.
+# 照样
+Vẫn như thường|没有[méiyǒu] 他[tā] ， 我们[wǒmen] 照样[zhàoyàng] 能[néng] 赢[yíng] 。|Không có anh ta, chúng tôi vẫn thắng như thường.|Không có anh ta, chúng tôi thua.|Có anh ta chúng tôi mới thắng.|Chúng tôi thắng nhờ anh ta.
+# 无非
+Chẳng qua chỉ là|他[tā] 来[lái] 无非[wúfēi] 是[shì] 想[xiǎng] 借钱[jièqián] 。|Anh ta đến chẳng qua chỉ muốn vay tiền.|Anh ta đến không phải để vay tiền.|Anh ta đến để trả tiền.|Anh ta không dám đến vay tiền.
+# 岂不是
+Chẳng phải là… sao|这样[zhèyàng] 做[zuò] 岂不[qǐbù] 是[shì] 更[gèng] 麻烦[máfan] ？|Làm thế chẳng phải càng phiền hơn sao?|Làm thế không phiền gì cả.|Ai làm phiền bạn thế?|Làm thế nào cho bớt phiền?
