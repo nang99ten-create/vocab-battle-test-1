@@ -16,6 +16,8 @@ Giải thích hoặc hỏi lý do, hoàn cảnh|どう し て 遅れた[おく�
 Nhờ vả rất lịch sự|写真[しゃしん] を 撮っ[とっ] て いただけません か 。|Anh chụp ảnh giúp tôi được không ạ?|Tôi chụp ảnh cho anh được không ạ?|Ở đây không được chụp ảnh ạ?|Anh đã chụp ảnh chưa ạ?
 # 〜けど・〜けれども
 Nối hai ý trái nhau trong lối nói thường|行きたい[いきたい] けど 、 時間[じかん] が ない 。|Tôi muốn đi nhưng không có thời gian.|Tôi không muốn đi vì hết giờ.|Có thời gian thì tôi sẽ đi.|Tôi muốn đi nên đã xin nghỉ.
+# 〜すぎないように
+Để không quá mức|食べすぎない[たべすぎない] よう に 気[き] を つけます 。|Tôi chú ý để không ăn quá nhiều.|Tôi đã ăn quá nhiều.|Tôi ăn để không bị đói.|Tôi không được ăn gì.
 # 〜ことができる
 Nói khả năng làm được việc gì|私[わたし] は ピアノ を 弾く[ひく] こと が できます 。|Tôi có thể chơi đàn piano.|Tôi đang chơi đàn piano.|Tôi muốn học đàn piano.|Tôi không biết chơi đàn piano.
 # Thể khả năng 〜える・〜られる
@@ -41,6 +43,8 @@ Tiếp tục một hành động không ngừng|三[さん] 時間[じかん] �
 Trạng thái có sẵn do ai đó đã làm|壁[かべ] に 地図[ちず] が 貼っ[はっ] て あります 。|Trên tường có dán bản đồ.|Ai đó đang dán bản đồ lên tường.|Hãy dán bản đồ lên tường.|Bản đồ bị rơi khỏi tường.
 # 〜ておく
 Làm sẵn để chuẩn bị cho việc sau|パーティー の 前[まえ] に 料理[りょうり] を 作っ[つくっ] て おきます 。|Trước bữa tiệc tôi nấu sẵn đồ ăn.|Trong bữa tiệc tôi mới nấu ăn.|Sau bữa tiệc tôi dọn đồ ăn.|Tôi không nấu ăn cho bữa tiệc.
+# 〜てもらえませんか
+Nhờ ai làm gì lịch sự|少し[すこし] 待ってもらえません[まってもらえません] か 。|Bạn đợi một chút được không ạ?|Bạn không đợi được một chút à?|Tôi phải đợi một chút à?|Bạn đã đợi chút nào chưa?
 # Thể ý chí 〜（よ）う
 Rủ rê thân mật hoặc tự nhủ sẽ làm|早く[はやく] 帰ろう[かえろう] 。|Về sớm thôi nào.|Đừng về sớm.|Về sớm rồi à?|Phải về muộn.
 # 〜（よ）うと思う
@@ -69,6 +73,8 @@ Nêu cách làm|漢字[かんじ] の 読み[よみ] 方[かた] を 教え[お�
 Làm việc sau trong tình trạng không làm việc trước|傘[かさ] を 持たない[もたない] で 出かけました[でかけました] 。|Tôi ra ngoài mà không mang ô.|Tôi mang ô ra ngoài.|Đừng ra ngoài nếu không có ô.|Tôi quên ô ở ngoài.
 # 〜ば
 Nêu điều kiện cần có để việc sau xảy ra|安けれ[やすけれ] ば 、 買います[かいます] 。|Nếu rẻ thì tôi mua.|Vì rẻ nên tôi đã mua.|Dù rẻ tôi cũng không mua.|Rẻ nhưng tôi không mua.
+# 〜にします (chọn)
+Chọn, quyết định cái gì|私[わたし] は コーヒー に します 。|Tôi chọn cà phê.|Tôi pha cà phê.|Tôi không uống cà phê.|Tôi thành người bán cà phê.
 # 〜なら
 Đưa ra lời khuyên dựa trên điều người kia vừa nói|旅行[りょこう] に 行くなら[いくなら] 、 京都[きょうと] が いいです よ 。|Nếu đi du lịch thì Kyoto là hay đấy.|Tôi đã đi du lịch Kyoto.|Đi Kyoto xong thì hãy đi du lịch.|Kyoto không hợp để du lịch.
 # 〜ように (mục đích)
@@ -89,6 +95,8 @@ Nêu lý do một cách nhẹ nhàng, lịch sự|頭[あたま] が 痛い[い�
 Nói mong muốn của người thứ ba|子供[こども] が 外[そと] で 遊びたがっ[あそびたがっ] て います 。|Đứa bé muốn chơi ngoài trời.|Tôi muốn đứa bé chơi ngoài trời.|Đứa bé đang chơi ngoài trời.|Đứa bé không được chơi ngoài trời.
 # 〜がする
 Cảm nhận mùi, tiếng, vị|いい 匂い[におい] が します ね 。|Có mùi thơm nhỉ.|Mùi này là gì vậy?|Hãy làm cho thơm.|Không có mùi gì nhỉ.
+# 〜って (trích dẫn thân mật)
+Kể lại lời ai hoặc nêu chủ đề|田中[たなか] さん は 来ない[こない] って 。|Nghe bảo anh Tanaka không đến.|Anh Tanaka hỏi ai không đến.|Anh Tanaka đã đến rồi.|Đừng gọi anh Tanaka đến.
 # 〜かどうか
 Có hay không (câu hỏi lồng trong câu)|彼[かれ] が 来る[くる] か どう か 分かりません[わかりません] 。|Tôi không biết anh ấy có đến hay không.|Tôi không biết khi nào anh ấy đến.|Tôi biết anh ấy không đến.|Tôi không hiểu sao anh ấy đến.
 # 〜てみる
@@ -176,13 +184,5 @@ Bị người khác bắt làm điều không muốn|子供[こども] の と�
 Kính ngữ, nâng cao hành động của người trên|社長[しゃちょう] は もう お 帰り[かえり] に なりました 。|Giám đốc đã về rồi ạ.|Giám đốc sắp quay lại ạ.|Tôi xin phép giám đốc về.|Giám đốc bảo tôi về.
 # お〜する (khiêm nhường)
 Khiêm nhường ngữ, hạ thấp hành động của mình|荷物[にもつ] を お 持ち[もち] します 。|Để tôi mang hành lý cho ạ.|Xin hãy mang hành lý ạ.|Ông có mang hành lý không ạ?|Hành lý đây ạ.
-# 〜すぎないように
-Để không quá mức|食べすぎない[たべすぎない] よう に 気[き] を つけます 。|Tôi chú ý để không ăn quá nhiều.|Tôi đã ăn quá nhiều.|Tôi ăn để không bị đói.|Tôi không được ăn gì.
-# 〜てもらえませんか
-Nhờ ai làm gì lịch sự|少し[すこし] 待ってもらえません[まってもらえません] か 。|Bạn đợi một chút được không ạ?|Bạn không đợi được một chút à?|Tôi phải đợi một chút à?|Bạn đã đợi chút nào chưa?
-# 〜にします (chọn)
-Chọn, quyết định cái gì|私[わたし] は コーヒー に します 。|Tôi chọn cà phê.|Tôi pha cà phê.|Tôi không uống cà phê.|Tôi thành người bán cà phê.
-# 〜って (trích dẫn thân mật)
-Kể lại lời ai hoặc nêu chủ đề|田中[たなか] さん は 来ない[こない] って 。|Nghe bảo anh Tanaka không đến.|Anh Tanaka hỏi ai không đến.|Anh Tanaka đã đến rồi.|Đừng gọi anh Tanaka đến.
 # 〜ずに (không làm… mà)
 Làm việc này mà không làm việc kia|朝[あさ] ご飯[ごはん] を 食べず[たべず] に 学校[がっこう] へ 行った[いった] 。|Tôi đến trường mà không ăn sáng.|Tôi ăn sáng rồi đến trường.|Tôi ăn sáng ở trường.|Tôi không đến trường vì phải ăn sáng.

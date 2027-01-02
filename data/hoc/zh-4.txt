@@ -4,6 +4,7 @@
 爱情	àiqíng	tình yêu
 感情	gǎnqíng	tình cảm
 面对	miànduì	đối mặt
+老	lǎo	luôn, hay
 紧张	jǐnzhāng	căng thẳng
 危险	wēixiǎn	nguy hiểm
 激动	jīdòng	kích động, xúc động
@@ -47,11 +48,13 @@
 作用	zuòyòng	tác dụng
 接受	jiēshòu	chấp nhận
 支持	zhīchí	ủng hộ
+骄傲	jiāo’ào	tự hào
 作为	zuòwéi	với tư cách là
 部分	bùfen	bộ phận, một phần
 管理	guǎnlǐ	quản lý
 保护	bǎohù	bảo vệ
 反对	fǎnduì	phản đối
+可	kě	thật là, lắm
 举办	jǔbàn	tổ chức (sự kiện)
 使	shǐ	khiến, làm cho
 放弃	fàngqì	từ bỏ
@@ -63,12 +66,14 @@
 信心	xìnxīn	lòng tin
 允许	yǔnxǔ	cho phép
 尊重	zūnzhòng	tôn trọng
+农场	nóngchǎng	nông trại
 拒绝	jùjué	từ chối
 互相	hùxiāng	lẫn nhau
 能够	nénggòu	có thể
 # Chương 2: Bạn thật sự (2)
 无法	wúfǎ	không thể, không cách nào
 鼓励	gǔlì	khích lệ
+教堂	jiàotáng	nhà thờ
 办理	bànlǐ	làm (thủ tục)
 吸引	xīyǐn	thu hút
 禁止	jìnzhǐ	cấm
@@ -80,11 +85,13 @@
 友谊	yǒuyì	tình hữu nghị
 合格	hégé	đạt chuẩn, đỗ
 分为	fēnwéi	chia thành
+瀑布	pùbù	thác nước
 者	zhě	người (hậu tố)
 庆祝	qìngzhù	chúc mừng, ăn mừng
 小组	xiǎozǔ	tổ nhỏ, nhóm
 推迟	tuīchí	hoãn lại
 今后	jīnhòu	từ nay về sau
+沙滩	shātān	bãi cát
 相互	xiānghù	lẫn nhau, qua lại
 办事	bànshì	làm việc, giải quyết công việc
 陪	péi	đi cùng, bầu bạn
@@ -97,27 +104,32 @@
 职业	zhíyè	nghề nghiệp
 作品	zuòpǐn	tác phẩm
 部门	bùmén	ban ngành, bộ phận
+梯子	tīzi	cái thang
 专门	zhuānmén	chuyên, đặc biệt
 工人	gōngrén	công nhân
 顾客	gùkè	khách hàng
 暂时	zànshí	tạm thời
 工厂	gōngchǎng	nhà máy
+垃圾桶	lājītǒng	thùng rác
 约会	yuēhuì	hẹn hò
 招聘	zhāopìn	tuyển dụng
 院长	yuànzhǎng	viện trưởng
 加班	jiābān	tăng ca
 打工	dǎgōng	làm thuê, làm thêm
+吹风机	chuīfēngjī	máy sấy tóc
 办公	bàngōng	làm việc văn phòng
 租	zū	thuê
 部	bù	bộ phận, bộ
 应聘	yìngpìn	ứng tuyển
 售票员	shòupiàoyuán	người bán vé
+扫地	sǎodì	quét nhà
 # Chương 4: Đừng vội kiếm tiền
 经济	jīngjì	kinh tế
 市场	shìchǎng	thị trường
 提供	tígōng	cung cấp
 获得	huòdé	giành được, có được
 不仅	bùjǐn	không chỉ
+海浪	hǎilàng	sóng biển
 负责	fùzé	chịu trách nhiệm
 交流	jiāoliú	giao lưu
 广告	guǎnggào	quảng cáo
@@ -142,6 +154,7 @@
 收费	shōufèi	thu phí
 支付	zhīfù	chi trả
 赚	zhuàn	kiếm (tiền)
+经济	jīngjì	tiết kiệm (kinh tế)
 获取	huòqǔ	thu được, lấy được
 出租	chūzū	cho thuê
 红包	hóngbāo	bao lì xì
@@ -153,6 +166,7 @@
 存	cún	gửi (tiền)		InOU
 费	fèi	chi phí, tốn
 高价	gāojià	giá cao
+做家务	zuòjiāwù	làm việc nhà
 降价	jiàngjià	hạ giá
 低价	dījià	giá thấp
 货	huò	hàng hóa
@@ -165,6 +179,7 @@
 美丽	měilì	mỹ lệ, đẹp
 眼镜	yǎnjìng	kính mắt
 帽子	màozi	cái mũ
+存	cún	lưu (tệp)
 假	jiǎ	giả
 美好	měihǎo	tốt đẹp
 袜子	wàzi	tất, vớ
@@ -183,6 +198,7 @@
 真正	zhēnzhèng	chân chính, thật sự
 许多	xǔduō	rất nhiều
 共同	gòngtóng	chung, cùng nhau
+表	biǎo	bảng biểu
 然而	rán’ér	thế nhưng, tuy nhiên
 重新	chóngxīn	làm lại, lần nữa
 正常	zhèngcháng	bình thường
@@ -201,6 +217,7 @@
 质量	zhìliàng	chất lượng
 # Chương 6: Tiền nào của nấy (2)
 之后	zhīhòu	sau khi
+戴	dài	đội (mũ)
 干	gān	khô	甘
 厉害	lìhai	lợi hại, giỏi
 否则	fǒuzé	nếu không thì
@@ -225,6 +242,7 @@
 普通	pǔtōng	phổ thông, bình thường
 此	cǐ	này (văn viết)
 深	shēn	sâu
+修	xiū	xây, làm (đường)
 够	gòu	đủ
 另	lìng	khác, ngoài ra
 共	gòng	tổng cộng, cùng
@@ -243,20 +261,23 @@
 细	xì	nhỏ, mảnh		mfJm
 粗	cū	thô, to
 鲜	xiān	tươi, ngon
-# Chương 7: Tự chăm sóc sức khỏe
+# Chương 7: Tự chăm sóc sức khỏe (1)
 原因	yuányīn	nguyên nhân
 严重	yánzhòng	nghiêm trọng
 博士	bóshì	tiến sĩ
 护士	hùshi	y tá
 受伤	shòushāng	bị thương
+细	xì	kỹ, tỉ mỉ
 鼻子	bízi	cái mũi
 皮肤	pífū	da
 指	zhǐ	chỉ, trỏ
 卫生	wèishēng	vệ sinh
 耐心	nàixīn	kiên nhẫn
+准	zhǔn	cho phép
 肚子	dùzi	cái bụng
 放松	fàngsōng	thả lỏng
 眼前	yǎnqián	trước mắt
+# Chương 7: Tự chăm sóc sức khỏe (2)
 乱	luàn	lộn xộn
 全身	quánshēn	toàn thân
 心	xīn	trái tim, lòng
@@ -265,6 +286,7 @@
 项	xiàng	hạng, mục
 体重	tǐzhòng	cân nặng
 咳嗽	késou	ho
+深	shēn	khuya, muộn (đêm)
 胳膊	gēbo	cánh tay
 头痛	tóutòng	đau đầu
 首	shǒu	bài (hát, thơ)
@@ -277,6 +299,7 @@
 压力	yālì	áp lực
 亚洲	Yàzhōu	châu Á
 空气	kōngqì	không khí
+深	shēn	đậm (màu)
 气候	qìhòu	khí hậu
 人生	rénshēng	cuộc đời
 海洋	hǎiyáng	hải dương, đại dương
@@ -295,6 +318,7 @@
 积极	jījí	tích cực
 态度	tàidù	thái độ
 友好	yǒuhǎo	thân thiện, hữu nghị
+火	huǒ	nổi tiếng, hot
 严格	yángé	nghiêm khắc
 冷静	lěngjìng	bình tĩnh
 愉快	yúkuài	vui vẻ, dễ chịu
@@ -326,6 +350,7 @@
 爱心	àixīn	tấm lòng yêu thương
 不满	bùmǎn	bất mãn
 得意	déyì	đắc ý
+光	guāng	hết sạch
 抱歉	bàoqiàn	xin lỗi, áy náy
 烦恼	fánnǎo	phiền não
 热闹	rènao	náo nhiệt
@@ -337,6 +362,7 @@
 减轻	jiǎnqīng	giảm nhẹ
 苦	kǔ	đắng		C4S5
 醒	xǐng	tỉnh, thức dậy
+光	guāng	chỉ, chỉ có
 做梦	zuòmèng	nằm mơ
 感	gǎn	cảm thấy, cảm giác
 友情	yǒuqíng	tình bạn
@@ -355,6 +381,7 @@
 永远	yǒngyuǎn	mãi mãi
 肯定	kěndìng	khẳng định, chắc chắn
 确实	quèshí	quả thật, đích thực
+苦	kǔ	khổ, vất vả
 也许	yěxǔ	có lẽ
 至少	zhìshǎo	ít nhất
 到底	dàodǐ	rốt cuộc
@@ -366,6 +393,7 @@
 大约	dàyuē	khoảng chừng
 竟然	jìngrán	không ngờ, lại
 正好	zhènghǎo	vừa đúng, đúng lúc
+羡慕	xiànmù	ghen tị
 不必	búbì	không cần, chẳng cần
 已	yǐ	đã (văn viết)
 好好	hǎohǎo	tử tế, đàng hoàng
@@ -384,6 +412,7 @@
 仅仅	jǐnjǐn	chỉ, vẻn vẹn (nhấn mạnh)
 从中	cóngzhōng	từ trong đó
 仍	réng	vẫn (văn viết)
+装	zhuāng	đựng, chứa
 能否	néng fǒu	có thể ... hay không
 基本上	jīběnshàng	về cơ bản
 仅	jǐn	chỉ, vẻn vẹn
@@ -401,22 +430,27 @@
 过程	guòchéng	quá trình
 知识	zhīshi	kiến thức
 教授	jiàoshòu	giáo sư
+回	huí	lần (đếm việc)
+孕妇	yùnfù	phụ nữ có thai
 毕业	bìyè	tốt nghiệp
 学院	xuéyuàn	học viện
 研究	yánjiū	nghiên cứu
 教师	jiàoshī	giáo viên
 课程	kèchéng	khóa học, chương trình học
+情人	qíngrén	người tình
 教练	jiàoliàn	huấn luyện viên
 硕士	shuòshì	thạc sĩ
 教学	jiàoxué	dạy học
 语法	yǔfǎ	ngữ pháp
 师傅	shīfu	bác thợ, sư phụ
+情侣	qínglǚ	cặp đôi yêu nhau
 # Chương 12: Khám phá bằng cả trái tim (1)
 计划	jìhuà	kế hoạch
 方面	fāngmiàn	phương diện, mặt
 对于	duìyú	đối với
 条件	tiáojiàn	điều kiện
 意见	yìjiàn	ý kiến
+单身	dānshēn	độc thân
 目的	mùdì	mục đích
 理解	lǐjiě	thấu hiểu
 经历	jīnglì	trải nghiệm, từng trải
@@ -441,6 +475,7 @@
 # Chương 12: Khám phá bằng cả trái tim (2)
 估计	gūjì	ước tính, đoán chừng
 故意	gùyì	cố ý
+尸体	shītǐ	xác chết
 怀疑	huáiyí	nghi ngờ
 回忆	huíyì	hồi ức, nhớ lại
 判断	pànduàn	phán đoán
@@ -471,6 +506,7 @@
 表现	biǎoxiàn	biểu hiện, thể hiện
 本来	běnlái	vốn, ban đầu
 原来	yuánlái	hóa ra		eqoG
+算	suàn	coi như, xem là
 艺术	yìshù	nghệ thuật
 演员	yǎnyuán	diễn viên
 有趣	yǒuqù	thú vị, lý thú
@@ -514,27 +550,32 @@
 暖和	nuǎnhuo	ấm áp
 高温	gāowēn	nhiệt độ cao
 大自然	dàzìrán	thiên nhiên
+功夫	gōngfu	võ thuật
 气	qì	khí, hơi, giận
 着火	zháohuǒ	bốc cháy
 寒冷	hánlěng	lạnh giá
 树林	shùlín	rừng cây
 空	kōng	trống, rỗng
+功夫	gōngfu	công sức
 低温	dīwēn	nhiệt độ thấp
 美景	měijǐng	cảnh đẹp
 体温	tǐwēn	thân nhiệt
 土	tǔ	đất, đất cát		RbfF
 降温	jiàngwēn	hạ nhiệt độ
+原来	yuánlái	vốn dĩ, ban đầu
 # Chương 14: Bảo vệ môi trường (2)
 江	jiāng	sông (lớn)
 凉	liáng	mát, nguội
 国际	guójì	quốc tế
 情况	qíngkuàng	tình hình
 调查	diàochá	điều tra
+土	tǔ	quê mùa
 法律	fǎlǜ	pháp luật
 正式	zhèngshì	chính thức
 警察	jǐngchá	cảnh sát
 动作	dòngzuò	động tác
 对方	duìfāng	đối phương
+狐狸	húli	con cáo
 多数	duōshù	đa số
 大夫	dàifu	bác sĩ (khẩu ngữ)	带夫
 聚会	jùhuì	tụ họp, liên hoan
@@ -547,6 +588,7 @@
 高考	gāokǎo	kỳ thi đại học
 证件	zhèngjiàn	giấy tờ
 考生	kǎoshēng	thí sinh
+老头	lǎotóu	ông già
 分数	fēnshù	điểm số
 师生	shīshēng	thầy trò
 毕业生	bìyèshēng	sinh viên tốt nghiệp
@@ -565,6 +607,7 @@
 生	shēng	sinh, đẻ
 房东	fángdōng	chủ nhà
 小伙子	xiǎohuǒzi	chàng trai
+好友	hǎoyǒu	bạn thân
 老年	lǎonián	tuổi già
 童年	tóngnián	tuổi thơ
 男士	nánshì	quý ông
@@ -583,6 +626,7 @@
 厕所	cèsuǒ	nhà vệ sinh, toa lét
 座位	zuòwèi	chỗ ngồi
 镜子	jìngzi	cái gương
+屋顶	wūdǐng	mái nhà
 餐厅	cāntīng	nhà ăn, nhà hàng
 盒子	hézi	cái hộp
 家具	jiājù	đồ nội thất
@@ -594,6 +638,7 @@
 毛巾	máojīn	khăn mặt
 客厅	kètīng	phòng khách
 刀	dāo	con dao
+座	zuò	chỗ ngồi
 大厅	dàtīng	đại sảnh
 牙膏	yágāo	kem đánh răng
 # Chương 16: Cuộc sống có thể tốt hơn (2)
@@ -612,6 +657,7 @@
 之前	zhīqián	trước khi, trước đó
 其次	qícì	thứ hai là, kế đến
 日常	rìcháng	hằng ngày
+牌	pái	lá bài
 日期	rìqī	ngày tháng
 再次	zàicì	lần nữa
 日子	rìzi	ngày, cuộc sống
@@ -624,6 +670,7 @@
 等到	děngdào	đợi đến khi
 期	qī	kỳ, thời kỳ
 按时	ànshí	đúng giờ, đúng hạn
+烟	yān	thuốc lá
 月份	yuèfèn	tháng
 来得及	láidejí	kịp
 早晨	zǎochen	sáng sớm
@@ -642,6 +689,7 @@
 内	nèi	bên trong, nội
 农村	nóngcūn	nông thôn
 出口	chūkǒu	lối ra, xuất khẩu
+蚊子	wénzi	con muỗi
 首都	shǒudū	thủ đô
 周围	zhōuwéi	xung quanh
 左右	zuǒyòu	khoảng, trên dưới
@@ -653,6 +701,7 @@
 家乡	jiāxiāng	quê hương
 市区	shìqū	nội thành
 西部	xībù	miền tây, phía tây
+青蛙	qīngwā	con ếch
 # Chương 17: Con người và thiên nhiên (2)
 南部	nánbù	miền nam, phía nam
 东部	dōngbù	miền đông, phía đông
@@ -665,6 +714,7 @@
 景区	jǐngqū	khu du lịch
 底下	dǐxia	bên dưới, phía dưới
 老家	lǎojiā	quê nhà
+火山	huǒshān	núi lửa
 以内	yǐnèi	trong vòng, trong
 村	cūn	làng
 操场	cāochǎng	sân vận động (trường)
@@ -677,16 +727,19 @@
 内容	nèiróng	nội dung
 技术	jìshù	kỹ thuật
 单位	dānwèi	đơn vị, cơ quan
+灵魂	línghún	linh hồn
 专业	zhuānyè	chuyên ngành, chuyên nghiệp
 科学	kēxué	khoa học
 资料	zīliào	tài liệu
 联系	liánxì	liên hệ
 例如	lìrú	ví dụ
+地狱	dìyù	địa ngục
 按照	ànzhào	theo, dựa theo
 免费	miǎnfèi	miễn phí
 材料	cáiliào	vật liệu, tài liệu
 普遍	pǔbiàn	phổ biến
 信号	xìnhào	tín hiệu
+天堂	tiāntáng	thiên đường
 台	tái	bệ, chiếc (máy)
 科技	kējì	khoa học công nghệ
 用于	yòngyú	dùng vào
@@ -699,11 +752,13 @@
 片	piàn	tấm, miếng, phim
 发送	fāsòng	gửi (tin, thư)
 响	xiǎng	vang		ZH7L
+台	tái	sân khấu, bục
 打针	dǎzhēn	tiêm
 复印	fùyìn	phô tô
 塑料	sùliào	nhựa
 背	bēi	cõng, đeo (trên lưng)	杯
 查找	cházhǎo	tìm kiếm, tra
+份	fèn	phần, suất
 说明书	shuōmíngshū	sách hướng dẫn
 流	liú	chảy
 安检	ānjiǎn	kiểm tra an ninh
@@ -716,6 +771,7 @@
 食物	shíwù	đồ ăn, thức ăn
 味道	wèidào	mùi vị
 葡萄	pútao	quả nho
+响	xiǎng	kêu, reo
 果汁	guǒzhī	nước ép trái cây
 巧克力	qiǎokèlì	sô cô la
 饼干	bǐnggān	bánh quy
@@ -753,6 +809,7 @@
 入口	rùkǒu	lối vào
 高速	gāosù	cao tốc
 航班	hángbān	chuyến bay
+熟	shú	chín
 公路	gōnglù	đường quốc lộ
 旅行	lǚxíng	du lịch, chuyến đi
 道	dào	đạo, con đường
@@ -777,6 +834,7 @@
 通过	tōngguò	thông qua
 由	yóu	do, bởi
 产生	chǎnshēng	sinh ra, nảy sinh
+道	dào	món, câu (lượng từ)
 进入	jìnrù	đi vào, bước vào
 之间	zhījiān	giữa (hai bên)
 感动	gǎndòng	cảm động
@@ -801,6 +859,7 @@
 降	jiàng	giảm, hạ
 # Chương 20: Phong cảnh trên đường (3)
 赶	gǎn	đuổi kịp		0Cc4
+待	dāi	đối xử	呆
 趟	tàng	chuyến, lượt
 落	luò	rơi, rụng
 聚	jù	tụ tập
@@ -831,6 +890,7 @@
 重点	zhòngdiǎn	trọng điểm
 规定	guīdìng	quy định
 信息	xìnxī	thông tin
+赶	gǎn	vội, gấp rút
 解释	jiěshì	giải thích
 难道	nándào	lẽ nào
 消息	xiāoxi	tin tức, tin nhắn
@@ -842,24 +902,26 @@
 文件	wénjiàn	văn kiện, tệp
 批评	pīpíng	phê bình
 答案	dá’àn	đáp án
+说明	shuōmíng	bản hướng dẫn, giải thích
 地址	dìzhǐ	địa chỉ
 翻译	fānyì	phiên dịch, dịch
 日记	rìjì	nhật ký
 笑话	xiàohua	truyện cười
 密码	mìmǎ	mật khẩu
 广播	guǎngbō	phát thanh
+# Chương 21: Nói cho rõ (2)
 道歉	dàoqiàn	xin lỗi, tạ lỗi
 词语	cíyǔ	từ ngữ
 答应	dāying	đồng ý		HEGc
 指出	zhǐchū	chỉ ra
 发出	fāchū	phát ra
-# Chương 21: Nói cho rõ (2)
 云	yún	mây
 说法	shuōfǎ	cách nói
 网址	wǎngzhǐ	địa chỉ web
 网页	wǎngyè	trang web, trang mạng
 谈	tán	bàn, nói chuyện
 播放	bōfàng	phát sóng, phát
+答应	dāying	trả lời, đáp lời
 提到	tídào	nhắc đến
 签证	qiānzhèng	visa, thị thực
 重	chóng	lại lần nữa, trùng	虫
@@ -872,16 +934,17 @@
 祝	zhù	chúc
 祝贺	zhùhè	chúc mừng (ai đó)
 表扬	biǎoyáng	khen ngợi
+# Chương 21: Nói cho rõ (3)
 面试	miànshì	phỏng vấn
 点头	diǎntóu	gật đầu
 回复	huífù	hồi âm, trả lời
 寄	jì	gửi (bưu điện)
 收听	shōutīng	nghe (đài)
+掉	diào	rụng, rơi
 转发	zhuǎnfā	chuyển tiếp (tin nhắn, bài viết)
 流利	liúlì	lưu loát
 闻	wén	ngửi
 喊	hǎn	hét, gọi
-# Chương 21: Nói cho rõ (3)
 口语	kǒuyǔ	khẩu ngữ, nói
 牌子	páizi	biển hiệu, nhãn hiệu
 身份证	shēnfènzhèng	chứng minh thư
@@ -889,12 +952,14 @@
 快递	kuàidì	chuyển phát nhanh
 答	dá	trả lời, đáp
 叫作	jiàozuò	gọi là
+酸	suān	mỏi, ê ẩm
 听力	tīnglì	khả năng nghe
 试题	shìtí	đề thi
 回信	huíxìn	thư trả lời
 证	zhèng	chứng, giấy chứng nhận
 成为	chéngwéi	trở thành
 着	zháo	cháy, bắt lửa	着火
+# Chương 21: Nói cho rõ (4)
 举行	jǔxíng	tổ chức, cử hành
 重视	zhòngshì	coi trọng
 整理	zhěnglǐ	sắp xếp, chỉnh lý
@@ -906,10 +971,10 @@
 拍	pāi	vỗ, chụp
 提	tí	nhắc		SrYo
 打印	dǎyìn	in ấn
+着	zháo	trúng, được (kết quả)	着火
 取	qǔ	lấy
 挂	guà	treo		CB82
 推	tuī	đẩy
-# Chương 21: Nói cho rõ (4)
 倒	dào	rót; ngược	到
 抱	bào	ôm, bế
 垃圾	lājī	rác
@@ -919,11 +984,13 @@
 弹	tán	đàn	谈	fkNp
 棒	bàng	giỏi, gậy
 停车	tíngchē	đỗ xe
+# Chương 21: Nói cho rõ (5)
 暂停	zàntíng	tạm dừng
 扔	rēng	ném, vứt
 上门	shàngmén	đến tận nhà
 擦	cā	lau
 吹	chuī	thổi
+弹	tán	chơi (đàn), gảy	谈
 举	jǔ	giơ, nêu
 赶上	gǎnshàng	đuổi kịp, gặp đúng
 点名	diǎnmíng	điểm danh
@@ -935,13 +1002,14 @@
 其中	qízhōng	trong đó
 超过	chāoguò	vượt quá
 两	liǎng	lạng (50 gam)
+按	àn	ấn, nhấn
 相同	xiāngtóng	giống nhau, tương đồng
 标准	biāozhǔn	tiêu chuẩn
-# Chương 21: Nói cho rõ (5)
 数字	shùzì	chữ số, con số
 公里	gōnglǐ	ki lô mét
 另外	lìngwài	ngoài ra
 整个	zhěnggè	cả, toàn bộ
+# Chương 21: Nói cho rõ (6)
 数量	shùliàng	số lượng
 全球	quánqiú	toàn cầu
 速度	sùdù	tốc độ
@@ -953,6 +1021,7 @@
 亲戚	qīnqi	họ hàng
 约	yuē	hẹn, mời
 倍	bèi	lần, gấp bội
+推	tuī	hoãn, lùi lại
 数	shù	số
 高于	gāoyú	cao hơn
 俩	liǎ	hai (người)
@@ -971,11 +1040,13 @@
 由于	yóuyú	do, bởi vì
 成功	chénggōng	thành công
 改变	gǎibiàn	thay đổi
+排	pái	hàng (ghế)
 继续	jìxù	tiếp tục
 增加	zēngjiā	tăng thêm
 增长	zēngzhǎng	tăng trưởng
 引起	yǐnqǐ	gây ra, dẫn tới
 减少	jiǎnshǎo	giảm bớt
+挂	guà	cúp (điện thoại)
 目标	mùbiāo	mục tiêu
 达到	dádào	đạt đến
 效果	xiàoguǒ	hiệu quả
@@ -987,12 +1058,14 @@
 降低	jiàngdī	hạ thấp, giảm
 死	sǐ	chết
 污染	wūrǎn	ô nhiễm
+提	tí	xách
 积累	jīlěi	tích lũy
 加强	jiāqiáng	tăng cường
 # Chương 22: Đổi thay (2)
 养成	yǎngchéng	hình thành (thói quen)
 不够	búgòu	không đủ
 现有	xiànyǒu	hiện có
+制服	zhìfú	đồng phục
 满	mǎn	đầy
 加快	jiākuài	tăng tốc, đẩy nhanh
 下降	xiàjiàng	hạ xuống, giảm
@@ -1004,6 +1077,7 @@
 剩	shèng	còn lại, thừa
 修理	xiūlǐ	sửa chữa
 将要	jiāngyào	sắp, sẽ
+加油	jiāyóu	đổ xăng
 改	gǎi	sửa, đổi
 填写	tiánxiě	điền vào
 抬头	táitóu	ngẩng đầu
@@ -1013,14 +1087,16 @@
 减	jiǎn	trừ, giảm
 为	wéi	làm, là	围
 所有	suǒyǒu	tất cả
-# Chương 22: Đổi thay (3)
 与	yǔ	và, với
+# Chương 22: Đổi thay (3)
 而	ér	mà, và (liên từ)
+顿	dùn	trận (mắng, đánh)
 一切	yíqiè	mọi thứ, tất cả
 任何	rènhé	bất kỳ
 并且	bìngqiě	hơn nữa, đồng thời
 多么	duōme	biết bao
 感谢	gǎnxiè	cảm ơn, cảm tạ
+礼拜	lǐbài	tuần (khẩu ngữ)
 当	dāng	làm (nghề), khi
 是否	shìfǒu	có phải không
 却	què	lại, nhưng
@@ -1032,6 +1108,7 @@
 各	gè	các, mỗi
 各位	gèwèi	các vị
 各个	gègè	từng, mỗi cái
+苦难	kǔnàn	khổ nạn
 全都	quándōu	đều, tất cả đều
 不论	búlùn	bất kể, dù
 全	quán	toàn bộ
@@ -1044,96 +1121,16 @@
 老虎	lǎohǔ	con hổ
 叶子	yèzi	lá cây
 鲜花	xiānhuā	hoa tươi
+钻石	zuànshí	kim cương
 困	kùn	buồn ngủ		5Ds1
 棵	kē	cây (lượng từ)
 塑料袋	sùliàodài	túi ni lông
 大使馆	dàshǐguǎn	đại sứ quán
 充电器	chōngdiànqì	cục sạc
+岛屿	dǎoyǔ	hòn đảo
 售货员	shòuhuòyuán	nhân viên bán hàng
 做生意	zuò shēngyi	làm ăn, buôn bán
 孤单	gūdān	cô đơn
 流泪	liúlèi	rơi nước mắt
 登山	dēngshān	leo núi (môn thể thao)
-# Chương 24: Mở rộng: Nhiều nghĩa (1)
-着	zháo	trúng, được (kết quả)	着火
-回	huí	lần (đếm việc)
-老	lǎo	luôn, hay
-可	kě	thật là, lắm
-弹	tán	chơi (đàn), gảy	谈
-算	suàn	coi như, xem là
-推	tuī	hoãn, lùi lại
-份	fèn	phần, suất
-火	huǒ	nổi tiếng, hot
-光	guāng	hết sạch
-光	guāng	chỉ, chỉ có
-牌	pái	lá bài
-细	xì	kỹ, tỉ mỉ
-深	shēn	khuya, muộn (đêm)
-深	shēn	đậm (màu)
-赶	gǎn	vội, gấp rút
-掉	diào	rụng, rơi
-挂	guà	cúp (điện thoại)
-戴	dài	đội (mũ)
-修	xiū	xây, làm (đường)
-熟	shú	chín
-道	dào	món, câu (lượng từ)
-台	tái	sân khấu, bục
-经济	jīngjì	tiết kiệm (kinh tế)
-# Chương 24: Mở rộng: Nhiều nghĩa (2)
-功夫	gōngfu	võ thuật
-功夫	gōngfu	công sức
-酸	suān	mỏi, ê ẩm
-苦	kǔ	khổ, vất vả
-座	zuò	chỗ ngồi
-顿	dùn	trận (mắng, đánh)
-骄傲	jiāo’ào	tự hào
-存	cún	lưu (tệp)
-装	zhuāng	đựng, chứa
-表	biǎo	bảng biểu
-准	zhǔn	cho phép
-羡慕	xiànmù	ghen tị
-原来	yuánlái	vốn dĩ, ban đầu
-土	tǔ	quê mùa
-烟	yān	thuốc lá
-响	xiǎng	kêu, reo
-说明	shuōmíng	bản hướng dẫn, giải thích
-答应	dāying	trả lời, đáp lời
-提	tí	xách
-按	àn	ấn, nhấn
-排	pái	hàng (ghế)
-加油	jiāyóu	đổ xăng
 困	kùn	khốn khó, bị kẹt
-待	dāi	đối xử	呆
-# Chương 25: Mở rộng: Nhà cửa và công việc nhà
-梯子	tīzi	cái thang
-垃圾桶	lājītǒng	thùng rác
-吹风机	chuīfēngjī	máy sấy tóc
-扫地	sǎodì	quét nhà
-做家务	zuòjiāwù	làm việc nhà
-屋顶	wūdǐng	mái nhà
-农场	nóngchǎng	nông trại
-教堂	jiàotáng	nhà thờ
-# Chương 26: Mở rộng: Con vật và thiên nhiên
-狐狸	húli	con cáo
-蚊子	wénzi	con muỗi
-青蛙	qīngwā	con ếch
-火山	huǒshān	núi lửa
-瀑布	pùbù	thác nước
-沙滩	shātān	bãi cát
-海浪	hǎilàng	sóng biển
-# Chương 27: Mở rộng: Đời sống và con người
-老头	lǎotóu	ông già
-好友	hǎoyǒu	bạn thân
-孕妇	yùnfù	phụ nữ có thai
-情人	qíngrén	người tình
-情侣	qínglǚ	cặp đôi yêu nhau
-单身	dānshēn	độc thân
-尸体	shītǐ	xác chết
-灵魂	línghún	linh hồn
-地狱	dìyù	địa ngục
-天堂	tiāntáng	thiên đường
-制服	zhìfú	đồng phục
-礼拜	lǐbài	tuần (khẩu ngữ)
-苦难	kǔnàn	khổ nạn
-钻石	zuànshí	kim cương
-岛屿	dǎoyǔ	hòn đảo

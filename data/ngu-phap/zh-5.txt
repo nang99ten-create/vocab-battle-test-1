@@ -4,6 +4,8 @@ Giả sử thì|假如[jiǎrú] 我[wǒ] 是[shì] 你[nǐ] ， 就[jiù] 不会
 Một khi thì|一旦[yídàn] 决定[juédìng] 了[le] ， 就[jiù] 不要[búyào] 后悔[hòuhuǐ] 。|Một khi đã quyết thì đừng hối hận.|Chưa quyết thì cứ hối hận.|Quyết định một lần rồi hối hận.|Hối hận rồi hãy quyết định.
 # 万一……（就）……
 Lỡ như, chẳng may|万一[wànyī] 下雨[xiàyǔ] ， 就[jiù] 在[zài] 室内[shìnèi] 举行[jǔxíng] 。|Lỡ trời mưa thì tổ chức trong nhà.|Trời mưa nên hủy.|Chắc chắn mưa nên tổ chức trong nhà.|Một vạn người ở trong nhà.
+# 幸亏
+May mà|幸亏[xìngkuī] 你[nǐ] 提醒[tíxǐng] 我[wǒ] 。|May mà bạn nhắc tôi.|Tiếc là bạn không nhắc tôi.|Bạn nên nhắc tôi.|Tôi đã nhắc bạn rồi.
 # 要不然・不然
 Nếu không thì|带上[dàishàng] 伞[sǎn] 吧[ba] ， 不然[bùrán] 会[huì] 淋湿[línshī] 的[de] 。|Mang ô đi, không thì bị ướt đấy.|Mang ô rồi mà vẫn ướt.|Không mang ô cũng không ướt.|Ướt rồi thì mang ô.
 # 哪怕……也……
@@ -18,6 +20,8 @@ Từ đầu đến cuối|他[tā] 始终[shǐzhōng] 没有[méiyǒu] 回答[hu
 Sắp (trang trọng)|比赛[bǐsài] 即将[jíjiāng] 开始[kāishǐ] 。|Trận đấu sắp bắt đầu.|Trận đấu đã bắt đầu.|Trận đấu vừa kết thúc.|Trận đấu bị hoãn.
 # 渐渐
 Dần dần|天[tiān] 渐渐[jiànjiàn] 黑[hēi] 了[le] 。|Trời dần tối.|Trời tối sầm đột ngột.|Trời vẫn sáng.|Trời gần sáng rồi.
+# 难怪
+Thảo nào, hèn gì|难怪[nánguài] 他[tā] 不[bù] 高兴[gāoxìng] ， 他[tā] 丢[diū] 了[le] 钱包[qiánbāo] 。|Thảo nào anh ấy không vui, anh ấy mất ví.|Anh ấy mất ví nhưng vẫn vui.|Anh ấy vui vì tìm được ví.|Không thể trách anh ấy làm mất ví.
 # 尽量
 Cố gắng hết mức có thể|我[wǒ] 尽量[jǐnliàng] 早点儿[zǎodiǎnr] 到[dào] 。|Tôi sẽ cố đến sớm nhất có thể.|Tôi đã đến rất sớm.|Tôi không thể đến sớm.|Tôi đến sớm nhất.
 # 亲自
@@ -38,6 +42,8 @@ Tóm lại|总之[zǒngzhī] ， 我们[wǒmen] 不能[bùnéng] 放弃[fàngqì
 Quả nhiên đúng như dự đoán|天气预报[tiānqìyùbào] 说[shuō] 有[yǒu] 雨[yǔ] ， 果然[guǒrán] 下雨[xiàyǔ] 了[le] 。|Dự báo nói có mưa, quả nhiên mưa thật.|Dự báo nói có mưa nhưng trời nắng.|Dự báo không nói gì mà trời mưa.|Không ngờ trời lại mưa.
 # 反正
 Dù sao cũng, đằng nào cũng|反正[fǎnzhèng] 没事[méishì] ， 我[wǒ] 陪你去[péinǐqù] 吧[ba] 。|Đằng nào cũng rảnh, tôi đi cùng bạn nhé.|Tôi bận nên không đi cùng bạn.|Không có việc gì cũng đừng đi.|Bạn rảnh thì đi cùng tôi.
+# 多亏
+Nhờ có|多亏[duōkuī] 大家[dàjiā] 帮忙[bāngmáng] ， 我们[wǒmen] 按时[ànshí] 完成[wánchéng] 了[le] 。|Nhờ mọi người giúp, chúng tôi hoàn thành đúng hạn.|Mọi người không giúp nên chúng tôi trễ hạn.|Chúng tôi giúp mọi người hoàn thành.|Dù mọi người giúp, chúng tôi vẫn trễ hạn.
 # 根本
 Hoàn toàn không, không hề|我[wǒ] 根本[gēnběn] 不[bù] 认识[rènshi] 他[tā] 。|Tôi hoàn toàn không quen anh ta.|Tôi mới quen anh ta.|Tôi quen anh ta từ gốc.|Tôi không quen anh ta lắm.
 # 居然
@@ -52,6 +58,8 @@ Trái lại (kết quả ngược)|他[tā] 没生气[méishēngqì] ， 反而[
 Thì, liền (văn viết của 就)|他[tā] 看[kàn] 了[le] 一眼[yīyǎn] ， 便[biàn] 走[zǒu] 了[le] 。|Anh ấy nhìn một cái rồi đi luôn.|Anh ấy đi để nhìn một cái.|Anh ấy nhìn mãi không đi.|Anh ấy tiện đường đi xem.
 # 因而
 Vì thế mà|他[tā] 工作[gōngzuò] 认真[rènzhēn] ， 因而[yīn’ér] 受到[shòudào] 表扬[biǎoyáng] 。|Anh ấy làm việc nghiêm túc, vì thế được khen.|Anh ấy được khen nên làm nghiêm túc.|Anh ấy nghiêm túc nhưng không được khen.|Anh ấy khen người làm nghiêm túc.
+# 免得
+Để khỏi, kẻo|早点儿[zǎodiǎnr] 出门[chūmén] ， 免得[miǎnde] 迟到[chídào] 。|Ra khỏi nhà sớm kẻo muộn.|Ra khỏi nhà sớm mà vẫn muộn.|Muộn rồi, khỏi ra khỏi nhà.|Ra khỏi nhà muộn cũng được.
 # 可见
 Có thể thấy, suy ra|他[tā] 天天[tiāntiān] 迟到[chídào] ， 可见[kějiàn] 他[tā] 不想[bùxiǎng] 上班[shàngbān] 。|Ngày nào anh ta cũng muộn, đủ thấy không muốn đi làm.|Ngày nào cũng thấy anh ta đi làm sớm.|Anh ta muộn nhưng rất muốn đi làm.|Có thể gặp anh ta ở chỗ làm.
 # 从而
@@ -62,6 +70,8 @@ Mục đích là để|他[tā] 努力[nǔlì] 工作[gōngzuò] ， 为的是[w
 Không những không mà ngược lại còn|吃[chī] 了[le] 药[yào] ， 不但[búdàn] 没[méi] 好[hǎo] ， 反而[fǎn’ér] 更[gèng] 严重[yánzhòng] 了[le] 。|Uống thuốc rồi không những không khỏi mà còn nặng hơn.|Uống thuốc rồi đã khỏi hẳn.|Không uống thuốc nên nặng hơn.|Uống thuốc rồi không khỏi cũng không nặng.
 # 再……也……
 Dù có đến mấy cũng|你[nǐ] 再说[zàishuō] 也[yě] 没用[méiyòng] 。|Bạn có nói nữa cũng vô ích.|Bạn nói thêm sẽ có ích.|Bạn đừng nói lại.|Bạn nói rồi nên có ích.
+# 宁愿……也……
+Thà… còn hơn, thà… chứ không|我[wǒ] 宁愿[nìngyuàn] 走路[zǒulù] ， 也[yě] 不[bù] 坐[zuò] 他[tā] 的[de] 车[chē] 。|Tôi thà đi bộ chứ không ngồi xe anh ta.|Tôi thích ngồi xe anh ta hơn đi bộ.|Tôi đi bộ vì anh ta không có xe.|Tôi đi bộ rồi ngồi xe anh ta.
 # 凭
 Dựa vào|他[tā] 凭[píng] 自己[zìjǐ] 的[de] 能力[nénglì] 成功[chénggōng] 了[le] 。|Anh ấy thành công bằng năng lực của mình.|Anh ấy thành công nhờ người khác.|Anh ấy có năng lực nhưng không thành công.|Anh ấy mất năng lực khi thành công.
 # 似的
@@ -72,6 +82,8 @@ Vô cùng, ghê gớm|孩子[háizi] 们[men] 高兴[gāoxìng] 得[de] 不得�
 Không cần thiết|你[nǐ] 用不着[yòngbùzháo] 道歉[dàoqiàn] 。|Bạn không cần phải xin lỗi.|Bạn phải xin lỗi.|Bạn không xin lỗi được.|Bạn chưa xin lỗi.
 # 从……来看
 Xét từ|从[cóng] 结果[jiéguǒ] 来看[láikàn] ， 他[tā] 的[de] 办法[bànfǎ] 是[shì] 对[duì] 的[de] 。|Xét từ kết quả thì cách của anh ấy đúng.|Anh ấy xem kết quả rồi đổi cách.|Kết quả cho thấy cách của anh ấy sai.|Anh ấy đến xem kết quả.
+# 非……不可
+Nhất định phải|我[wǒ] 今天[jīntiān] 非[fēi] 见到[jiàndào] 他[tā] 不可[bùkě] 。|Hôm nay tôi nhất định phải gặp được anh ấy.|Hôm nay tôi không thể gặp anh ấy.|Hôm nay tôi không muốn gặp anh ấy.|Hôm nay gặp anh ấy cũng được, không gặp cũng được.
 # ……以来
 Kể từ, suốt từ mốc đó tới nay|毕业[bìyè] 以来[yǐlái] ， 他[tā] 一直[yìzhí] 在[zài] 上海[shànghǎi] 工作[gōngzuò] 。|Từ khi tốt nghiệp đến nay anh ấy làm ở Thượng Hải.|Tốt nghiệp xong anh ấy rời Thượng Hải.|Trước khi tốt nghiệp anh ấy ở Thượng Hải.|Anh ấy sẽ tốt nghiệp ở Thượng Hải.
 # 由……组成
@@ -84,12 +96,16 @@ Nói làm là làm ngay|他[tā] 说走就走[shuōzǒujiùzǒu] 。|Anh ấy n�
 Lặp đi lặp lại một hành động|我[wǒ] 想来想去[xiǎngláixiǎngqù] ， 还是[háishi] 不[bù] 明白[míngbai] 。|Tôi nghĩ đi nghĩ lại vẫn không hiểu.|Tôi nghĩ một lúc là hiểu.|Tôi muốn đến rồi đi.|Tôi không nghĩ gì cả.
 # 不 X 白不 X
 Không làm thì phí|免费[miǎnfèi] 的[de] ， 不吃[bùchī] 白[bái] 不吃[bùchī] 。|Miễn phí mà, không ăn thì phí.|Miễn phí nên không ăn.|Không miễn phí thì đừng ăn.|Ăn không trả tiền là sai.
+# 没想到
+Không ngờ|没想到[méixiǎngdào] 他[tā] 会[huì] 说[shuō] 越南语[yuènányǔ] 。|Không ngờ anh ấy biết nói tiếng Việt.|Anh ấy không nghĩ tới học tiếng Việt.|Ai cũng biết anh ấy nói tiếng Việt.|Anh ấy không biết nói tiếng Việt.
 # 下来・下去 (nghĩa mở rộng)
 下去: tiếp tục về sau; 下来: từ trước đến nay, hoặc ổn định lại|请[qǐng] 你[nǐ] 说[shuō] 下去[xiàqù] 。|Xin bạn nói tiếp đi.|Xin bạn nói nhỏ xuống.|Xin bạn đi xuống rồi nói.|Xin bạn đừng nói nữa.
 # 过来 (nghĩa mở rộng)
 Trở lại trạng thái bình thường|他[tā] 终于[zhōngyú] 醒过来[xǐngguòlái] 了[le] 。|Cuối cùng anh ấy đã tỉnh lại.|Cuối cùng anh ấy đi sang đây.|Cuối cùng anh ấy ngủ rồi.|Anh ấy chưa tỉnh.
 # 得 + cụm từ (bổ ngữ trạng thái)
 Miêu tả kết quả, mức độ bằng cả một cụm|他[tā] 累[lèi] 得[de] 说不出[shuōbùchū] 话[huà] 来[lái] 。|Anh ấy mệt đến nỗi không nói nên lời.|Anh ấy nói nhiều nên mệt.|Anh ấy mệt nhưng vẫn nói.|Anh ấy không mệt nên nói mãi.
+# 根据……来看
+Xét theo, căn cứ vào|根据[gēnjù] 天气[tiānqì] 来看[láikàn] ， 明天[míngtiān] 会[huì] 下雨[xiàyǔ] 。|Xét theo thời tiết thì mai sẽ mưa.|Dù thời tiết xấu, mai không mưa.|Mai mưa nên phải xem thời tiết.|Thời tiết mai khó đoán.
 # 被/叫/让……给……
 Bị động có thêm 给 trong văn nói|蛋糕[dàngāo] 让[ràng] 弟弟[dìdi] 给[gěi] 吃[chī] 了[le] 。|Bánh bị em trai ăn mất rồi.|Tôi đưa bánh cho em trai.|Em trai mời tôi ăn bánh.|Em trai làm bánh.
 # 有 + 着
@@ -98,19 +114,3 @@ Có, tồn tại (trang trọng)|中国[Zhōngguó] 有着[yǒuzhe] 悠久[yōuj
 Hoặc là hoặc là|他[tā] 或是[huòshì] 在家[zàijiā] ， 或是[huòshì] 在[zài] 公司[gōngsī] 。|Anh ấy hoặc ở nhà, hoặc ở công ty.|Anh ấy ở nhà rồi đến công ty.|Anh ấy không ở nhà cũng không ở công ty.|Anh ấy làm việc ở nhà cho công ty.
 # 没有……就没有……
 Không có cái này thì không có cái kia|没有[méiyǒu] 你[nǐ] ， 就[jiù] 没有[méiyǒu] 我[wǒ] 的[de] 今天[jīntiān] 。|Không có bạn thì không có tôi hôm nay.|Hôm nay cả bạn và tôi đều vắng.|Hôm nay bạn không có tôi.|Tôi không có bạn hôm nay.
-# 幸亏
-May mà|幸亏[xìngkuī] 你[nǐ] 提醒[tíxǐng] 我[wǒ] 。|May mà bạn nhắc tôi.|Tiếc là bạn không nhắc tôi.|Bạn nên nhắc tôi.|Tôi đã nhắc bạn rồi.
-# 难怪
-Thảo nào, hèn gì|难怪[nánguài] 他[tā] 不[bù] 高兴[gāoxìng] ， 他[tā] 丢[diū] 了[le] 钱包[qiánbāo] 。|Thảo nào anh ấy không vui, anh ấy mất ví.|Anh ấy mất ví nhưng vẫn vui.|Anh ấy vui vì tìm được ví.|Không thể trách anh ấy làm mất ví.
-# 多亏
-Nhờ có|多亏[duōkuī] 大家[dàjiā] 帮忙[bāngmáng] ， 我们[wǒmen] 按时[ànshí] 完成[wánchéng] 了[le] 。|Nhờ mọi người giúp, chúng tôi hoàn thành đúng hạn.|Mọi người không giúp nên chúng tôi trễ hạn.|Chúng tôi giúp mọi người hoàn thành.|Dù mọi người giúp, chúng tôi vẫn trễ hạn.
-# 免得
-Để khỏi, kẻo|早点儿[zǎodiǎnr] 出门[chūmén] ， 免得[miǎnde] 迟到[chídào] 。|Ra khỏi nhà sớm kẻo muộn.|Ra khỏi nhà sớm mà vẫn muộn.|Muộn rồi, khỏi ra khỏi nhà.|Ra khỏi nhà muộn cũng được.
-# 宁愿……也……
-Thà… còn hơn, thà… chứ không|我[wǒ] 宁愿[nìngyuàn] 走路[zǒulù] ， 也[yě] 不[bù] 坐[zuò] 他[tā] 的[de] 车[chē] 。|Tôi thà đi bộ chứ không ngồi xe anh ta.|Tôi thích ngồi xe anh ta hơn đi bộ.|Tôi đi bộ vì anh ta không có xe.|Tôi đi bộ rồi ngồi xe anh ta.
-# 非……不可
-Nhất định phải|我[wǒ] 今天[jīntiān] 非[fēi] 见到[jiàndào] 他[tā] 不可[bùkě] 。|Hôm nay tôi nhất định phải gặp được anh ấy.|Hôm nay tôi không thể gặp anh ấy.|Hôm nay tôi không muốn gặp anh ấy.|Hôm nay gặp anh ấy cũng được, không gặp cũng được.
-# 没想到
-Không ngờ|没想到[méixiǎngdào] 他[tā] 会[huì] 说[shuō] 越南语[yuènányǔ] 。|Không ngờ anh ấy biết nói tiếng Việt.|Anh ấy không nghĩ tới học tiếng Việt.|Ai cũng biết anh ấy nói tiếng Việt.|Anh ấy không biết nói tiếng Việt.
-# 根据……来看
-Xét theo, căn cứ vào|根据[gēnjù] 天气[tiānqì] 来看[láikàn] ， 明天[míngtiān] 会[huì] 下雨[xiàyǔ] 。|Xét theo thời tiết thì mai sẽ mưa.|Dù thời tiết xấu, mai không mưa.|Mai mưa nên phải xem thời tiết.|Thời tiết mai khó đoán.

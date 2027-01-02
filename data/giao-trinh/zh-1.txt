@@ -54,18 +54,6 @@ np: 正在 ;; 还
 tu: @Miêu tả @*
 cau: *
 np: 再
-# Mở rộng: Nhiều nghĩa
+# (chia vào các bài có sẵn)
 moi: 1
-chude: Mở rộng: Nhiều nghĩa
-cau: ~
-np: 这・那 ;; 都不・也不 ;; 一点儿
-# Mở rộng: Đời sống hằng ngày
-moi: 1
-chude: Mở rộng: Đời sống hằng ngày
-cau: ~
-np: ……,好吗？ ;; 太……了
-# Mở rộng: Câu nói thường gặp
-moi: 1
-chude: Mở rộng: Câu nói thường gặp
-cau: ~
-np: 在 + nơi + động từ ;; 多少钱 ;; 喜欢 + động từ ;; ……的时候
+np: 这・那 ;; 都不・也不 ;; 一点儿 ;; ……,好吗？ ;; 太……了 ;; 在 + nơi + động từ ;; 多少钱 ;; 喜欢 + động từ ;; ……的时候

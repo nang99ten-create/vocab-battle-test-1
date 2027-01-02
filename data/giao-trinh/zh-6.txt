@@ -118,18 +118,6 @@ np: 倘若・假使 ;; 到……为止
 chude: *
 cau: ~
 np: X 归 X ;; 于 ;; 也好……也好……
-# Mở rộng: Nhiều nghĩa
+# (chia vào các bài có sẵn)
 moi: 1
-chude: Mở rộng: Nhiều nghĩa
-cau: ~
-np: 不见得 ;; 归根到底 ;; 一概
-# Mở rộng: Chính trị, luật, kinh doanh
-moi: 1
-chude: Mở rộng: Chính trị, luật, kinh doanh
-cau: ~
-np: 随即 ;; 连同 ;; 照样
-# Mở rộng: Động từ nâng cao
-moi: 1
-chude: Mở rộng: Động từ nâng cao
-cau: ~
-np: 无非 ;; 岂不是
+np: 不见得 ;; 归根到底 ;; 一概 ;; 随即 ;; 连同 ;; 照样 ;; 无非 ;; 岂不是

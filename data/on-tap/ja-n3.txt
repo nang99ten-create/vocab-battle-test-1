@@ -383,10 +383,10 @@
 紙[かみ] の 表[おもて] に 名前[なまえ] を 書きます[かきます] 。|Tôi viết tên lên mặt trước tờ giấy.
 エコ の ため に 袋[ふくろ] を 使いません[つかいません] 。|Tôi không dùng túi để bảo vệ môi trường.
 プロ だけ あって 、 本当に[ほんとうに] 上手[じょうず] だ 。|Quả đúng là dân chuyên, giỏi thật.
-#9 Mở rộng: ngữ pháp mới
+#9 Ngữ pháp tổng hợp
 日本[にほん] の 生活[せいかつ] に 慣れました[なれました] 。|Tôi đã quen với cuộc sống ở Nhật.
 宿題[しゅくだい] を 忘れちゃった[わすれちゃった] 。|Tôi lỡ quên bài tập mất rồi.
-#9 Mở rộng: từ mới
+#9 Từ vựng tổng hợp
 昨日[きのう] は 食べ過ぎました[たべすぎました] 。|Hôm qua tôi ăn quá mức.
 タクシー代[たくしーだい] を 払います[はらいます] 。|Tôi trả tiền taxi.
 糸[いと] が 切れました[きれました] 。|Sợi chỉ bị đứt.
@@ -430,10 +430,10 @@
 パスワード を 忘れた[わすれた] 。|Tôi quên mật khẩu.
 先生[せんせい] に スマホ を 取り上げられた[とりあげられた] 。|Tôi bị thầy tịch thu điện thoại.
 歌[うた] の 調子[ちょうし] に 合わせて[あわせて] 踊る[おどる] 。|Nhảy theo nhịp bài hát.
-#10 Mở rộng: ngữ pháp mới
+#10 Ngữ pháp tổng hợp
 今[いま] 、 後悔[こうかい] して も しょうが ない 。|Bây giờ hối hận cũng chẳng ích gì.
 こんなに 高い[たかい] と は 思わなかった[おもわなかった] 。|Không ngờ lại đắt thế này.
-#10 Mở rộng: từ mới
+#10 Từ vựng tổng hợp
 自転車[じてんしゃ] の スタンド を 立てる[たてる] 。|Dựng chân giá đỡ xe đạp.
 モンスター を 倒した[たおした] 。|Tôi đã hạ con quái vật.
 息[いき] を ゆっくり 吐く[はく] 。|Từ từ thở ra.
@@ -477,10 +477,10 @@
 ユーザー の 意見[いけん] を 聞く[きく] 。|Lắng nghe ý kiến người dùng.
 ギリギリ 電車[でんしゃ] に 間に合った[まにあった] 。|Tôi kịp tàu sát nút.
 花[はな] の 柄[がら] の 服[ふく] を 買った[かった] 。|Tôi mua áo có hoa văn bông hoa.
-#11 Mở rộng: ngữ pháp mới
+#11 Ngữ pháp tổng hợp
 傘[かさ] を 持ってきておいて良かった[もってきておいてよかった] 。|May mà tôi đã mang sẵn ô.
 ドア は 自動[じどう] で 閉まる[しまる] よう に なっている 。|Cửa được làm để tự động đóng.
-#11 Mở rộng: từ mới
+#11 Từ vựng tổng hợp
 好き[すき] な キャラクター は 誰[だれ] ？|Nhân vật bạn thích là ai?
 小さな[ちいさな] ミス が 事故[じこ] を 招いた[まねいた] 。|Một lỗi nhỏ đã gây ra tai nạn.
 コード を 書く[かく] の が 好き[すき] だ 。|Tôi thích viết mã lập trình.

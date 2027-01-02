@@ -114,23 +114,6 @@ np: 被/叫/让……给…… ;; 有 + 着
 chude: *
 cau: ~
 np: 或是……或是…… ;; 没有……就没有……
-# Mở rộng: Nhiều nghĩa
+# (chia vào các bài có sẵn)
 moi: 1
-chude: Mở rộng: Nhiều nghĩa
-cau: ~
-np: 幸亏 ;; 难怪 ;; 多亏 ;; 免得 ;; 宁愿……也……
-# Mở rộng: Xã hội và tin tức
-moi: 1
-chude: Mở rộng: Xã hội và tin tức
-cau: ~
-np: 非……不可
-# Mở rộng: Công nghệ và khoa học
-moi: 1
-chude: Mở rộng: Công nghệ và khoa học
-cau: ~
-np: 没想到
-# Mở rộng: Tính chất và cảm xúc
-moi: 1
-chude: Mở rộng: Tính chất và cảm xúc
-cau: ~
-np: 根据……来看
+np: 幸亏 ;; 难怪 ;; 多亏 ;; 免得 ;; 宁愿……也…… ;; 非……不可 ;; 没想到 ;; 根据……来看

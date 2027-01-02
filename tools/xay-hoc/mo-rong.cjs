@@ -3,7 +3,7 @@
  *                       Nghĩa đã nằm chung trong một từ cũ thì được tách ra thành từ riêng, từ cũ giữ mã cũ nên tiến độ học không mất.
  * - <tiếng>-tu.txt      từ mới. "@cấp chủ đề" rồi: từ|cách đọc|nghĩa|câu|nghĩa câu   (tiếng Anh: từ|nghĩa|câu|nghĩa câu). Từ đã có ở cấp nào đó thì bỏ qua
  * - np-<tiếng>.txt      ngữ pháp: "@cấp", "# tên", dùng khi nào|câu|dịch đúng|sai|sai|sai  (câu Trung, Nhật viết trơn, máy tự ghi cách đọc)
- * Từ mới nằm trong các chương "Mở rộng" đứng cuối mỗi cấp, nên số thứ tự các bài cũ không đổi. Chạy lại nhiều lần không thêm trùng. */
+ * Từ mới nằm ở các nhóm "Mở rộng: …" cuối chu-de/<cấp>.txt (chỉ để phân loại). giao-trinh.cjs chia đều chúng vào các bài có sẵn: số bài và từ cũ của từng bài không đổi. */
 const fs = require('fs'), path = require('path'), cp = require('child_process'), R = path.join(__dirname, '../../'), V = require(R + 'tu-vung.js');
 const DS = { ja: ['n5', 'n4', 'n3', 'n2', 'n1'], zh: ['1', '2', '3', '4', '5', '6'], en: ['t1', 't2', 't3', 't4', 't5', 't6'] }, M = R + 'data/mo-rong/', CD = k => R + 'data/giao-trinh/chu-de/' + k + '.txt', GT = k => R + 'data/giao-trinh/' + k + '.txt', KQ = k => R + 'public/hoc/' + k + '.json', NP = k => R + 'data/ngu-phap/' + k + '.txt';
 const NHOM = 'Nhiều nghĩa', dong = f => (fs.existsSync(M + f) ? fs.readFileSync(M + f, 'utf8').split('\n').filter(Boolean) : []);
@@ -53,14 +53,16 @@ const tachN = m => m.split(/[,;]/).map(x => x.trim()).filter(Boolean), tron = s 
   /* 3. câu ví dụ */
   T.nap('zh', CAU.zh.map(x => x[2])); const NPZ = dong('np-zh.txt').filter(x => x.includes('|')).map(x => x.split('|')[1]); T.nap('zh', NPZ);
   for (const l of ['en', 'zh', 'ja']) for (const [k, p, s, n] of CAU[l]) { let f = T.cau(l, s); if (l !== 'en') { const w = p[0], r = p[1]; let co = 0; f = f.split(' ').map(z => { if (z.replace(/\[.*/, '') === w) { co = 1; return r && r !== w ? w + '[' + r + ']' : z; } return z; }).join(' '); if (!co && l === 'zh') { /* máy gộp mất từ: tách lại ngay tại chỗ của từ */ const z = f.split(' '), j = z.findIndex(y => { const c = y.replace(/\[.*/, ''); return c.includes(w) && c !== w; }); if (j >= 0) { const c = z[j].replace(/\[.*/, ''), i = c.indexOf(w), dau = c.slice(0, i), cuoi = c.slice(i + w.length), P = (/\[(.*)\]/.exec(z[j]) || [])[1] || '', doc = x => { const y = coZh.get(x); return y ? x + '[' + y + ']' : null; }; const a = dau ? doc(dau) : '', b = cuoi ? doc(cuoi) : ''; if (a !== null && b !== null) { z[j] = [a, w + '[' + r + ']', b].filter(Boolean).join(' '); f = z.join(' '); co = 1; } } } if (!co) bao.rong.push(k + ' ' + w + ': ' + f); } KJ[k].vd[ma(p)] = [f, n]; }
-  /* 4. ghi: nhóm mới nối cuối chu-de, chương mới nối cuối giáo trình, ngữ pháp chia vào các chương mới */
+  /* 4. ghi: nhóm mới nối cuối chu-de, chương mới nối cuối giáo trình, ngữ pháp mới để giao-trinh.cjs chia */
   const G = {}; { let k = '', c = null; for (const l of ['en', 'zh', 'ja']) for (const d of dong('np-' + l + '.txt')) { if (d[0] === '@') k = d.slice(1).trim(); else if (d.startsWith('# ')) { c = { ten: d.slice(2).trim(), c: [] }; (G[k] = G[k] || []).push(c); } else { const x = d.split('|'); if (x.length !== 6) throw new Error('ngữ pháp lỗi ' + d); if (l !== 'en') x[1] = T.cau(l, x[1]); c.c.push(x.join('|')); } } }
   for (const l in DS) for (const c of DS[l]) {
     const k = l + '-' + c, o = W[k].map(x => x.h || x.p.join('\t').replace(/\t+$/, '')); let n = W[k].filter(x => x.h).length; const C = [];
     for (const [t, P] of moi[k]) { o.push('# Bài ' + ++n + ': Mở rộng: ' + t, ...P.map(p => p.join('\t'))); C.push(['Mở rộng: ' + t, P.length]); }
     fs.writeFileSync(CD(k), o.join('\n') + '\n'); fs.writeFileSync(KQ(k), JSON.stringify(KJ[k]));
     const cu = fs.readFileSync(NP(k), 'utf8'), coNP = new Set(cu.split('\n').filter(x => x.startsWith('# ')).map(x => x.slice(2).trim())), g = (G[k] || []).filter(x => !coNP.has(x.ten)); fs.writeFileSync(NP(k), cu.trimEnd() + '\n' + g.map(x => '# ' + x.ten + '\n' + x.c.join('\n') + '\n').join(''));
-    const tong = C.reduce((a, x) => a + x[1], 0); let i = 0, da = 0; const S = C.map(([t, m], j) => { da += m; const e = j === C.length - 1 ? g.length : Math.round(da * g.length / tong), q = g.slice(i, e); i = e; return '# ' + t + '\nmoi: 1\nchude: ' + t + '\ncau: ~\n' + (q.length ? 'np: ' + q.map(x => x.ten).join(' ;; ') + '\n' : ''); }); if (S.length) fs.writeFileSync(GT(k), fs.readFileSync(GT(k), 'utf8').trimEnd() + '\n' + S.join(''));
+    const tong = C.reduce((a, x) => a + x[1], 0);
+    /* khối "moi: 1" không phải chương: chỉ ghi ngữ pháp mới để giao-trinh.cjs chia vào các bài có sẵn */
+    if (g.length) fs.writeFileSync(GT(k), fs.readFileSync(GT(k), 'utf8').trimEnd() + '\n# (chia vào các bài có sẵn)\nmoi: 1\nnp: ' + g.map(x => x.ten).join(' ;; ') + '\n');
     console.log(k, 'từ mới', tong, 'ngữ pháp mới', g.length);
   }
   T.luu(); console.log('tách nghĩa từ từ cũ:', bao.tach, '\nbỏ vì trùng nghĩa:', bao.trung.length, bao.trung.join(' | '), '\nbỏ vì đã có:', bao.boTu.length, bao.boTu.join(' '), '\nthiếu IPA:', bao.kenh.join(' '), '\ntừ không đứng riêng trong câu:', bao.rong.length, '\n' + bao.rong.join('\n'));

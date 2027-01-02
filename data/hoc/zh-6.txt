@@ -3,6 +3,7 @@
 死亡	sǐwáng	tử vong
 婚姻	hūnyīn	hôn nhân
 士兵	shìbīng	binh sĩ
+辩论	biànlùn	tranh luận
 英雄	yīngxióng	anh hùng
 青春	qīngchūn	thanh xuân
 夫人	fūrén	phu nhân
@@ -58,6 +59,7 @@
 姨	yí	dì
 小偷儿	xiǎotōur	kẻ trộm
 金属	jīnshǔ	kim loại
+候选人	hòuxuǎnrén	ứng cử viên
 陷入	xiànrù	rơi vào, sa vào
 规矩	guīju	phép tắc
 隔壁	gébì	phòng bên, hàng xóm
@@ -84,11 +86,12 @@
 砖	zhuān	gạch
 栏	lán	cột, mục
 棍	gùn	cây gậy
-# Chương 2: Niềm vui và nỗi buồn
+# Chương 2: Niềm vui và nỗi buồn (1)
 可怜	kělián	đáng thương
 自我	zìwǒ	bản ngã, tự mình
 幻想	huànxiǎng	ảo tưởng
 气氛	qìfēn	bầu không khí
+法庭	fǎtíng	tòa án, phiên tòa
 祝福	zhùfú	lời chúc phúc
 愤怒	fènnù	phẫn nộ
 怀念	huáiniàn	hoài niệm
@@ -98,6 +101,7 @@
 干扰	gānrǎo	gây nhiễu, quấy rầy
 恐惧	kǒngjù	sợ hãi, khủng khiếp
 激发	jīfā	khơi dậy
+# Chương 2: Niềm vui và nỗi buồn (2)
 激情	jīqíng	nhiệt huyết, đam mê
 欢乐	huānlè	vui sướng
 欲望	yùwàng	dục vọng, ham muốn
@@ -107,6 +111,7 @@
 脑子	nǎozi	đầu óc
 孤独	gūdú	cô độc
 痛快	tòngkuài	sảng khoái
+判决	pànjué	phán quyết
 笑容	xiàoróng	nụ cười
 向往	xiàngwǎng	hướng tới, khao khát
 佩服	pèifú	khâm phục
@@ -117,6 +122,7 @@
 坚决	jiānjué	kiên quyết
 老实	lǎoshi	thật thà
 活跃	huóyuè	sôi nổi
+赔款	péikuǎn	tiền bồi thường
 不安	bù’ān	bất an
 和谐	héxié	hài hòa
 多余	duōyú	thừa
@@ -130,6 +136,7 @@
 干脆	gāncuì	dứt khoát
 恶劣	èliè	tồi tệ, khắc nghiệt
 勤劳	qínláo	cần cù lao động
+# Chương 3: Tấm gương (2)
 被动	bèidòng	bị động
 困扰	kùnrǎo	làm khó, vướng mắc
 精心	jīngxīn	dốc lòng, tỉ mỉ
@@ -140,7 +147,6 @@
 悲观	bēiguān	bi quan
 勇于	yǒngyú	dũng cảm trong việc
 单调	dāndiào	đơn điệu
-# Chương 3: Tấm gương (2)
 周到	zhōudào	chu đáo
 平凡	píngfán	bình thường, giản dị
 用心	yòngxīn	dụng tâm, chăm chú
@@ -149,6 +155,7 @@
 马虎	mǎhu	qua loa, cẩu thả
 呆	dāi	ngẩn ngơ		5OzL
 无所谓	wúsuǒwèi	không quan trọng, sao cũng được
+# Chương 3: Tấm gương (3)
 匆忙	cōngmáng	vội vàng
 不耐烦	bú nàifán	mất kiên nhẫn
 艰辛	jiānxīn	gian khổ
@@ -182,6 +189,7 @@
 学问	xuéwen	học vấn, kiến thức
 联想	liánxiǎng	liên tưởng
 招生	zhāoshēng	tuyển sinh
+呆	dāi	ở lại
 导师	dǎoshī	thầy hướng dẫn
 流程	liúchéng	quy trình
 认知	rènzhī	nhận thức
@@ -197,6 +205,7 @@
 审美	shěnměi	thẩm mỹ
 就读	jiùdú	theo học
 精通	jīngtōng	tinh thông
+眼光	yǎnguāng	gu, con mắt nhìn
 分级	fēnjí	phân cấp
 文科	wénkē	khoa học xã hội, ban văn
 技艺	jìyì	tay nghề
@@ -226,6 +235,7 @@
 糖果	tángguǒ	kẹo
 氛围	fēnwéi	không khí (bầu không khí)
 融入	róngrù	hòa nhập
+垄断	lǒngduàn	độc quyền
 # Chương 5: Ẩm thực các vùng (2)
 辣椒	làjiāo	quả ớt
 套餐	tàocān	gói combo, suất ăn
@@ -241,12 +251,13 @@
 露	lù	lộ ra
 水稻	shuǐdào	lúa nước
 面粉	miànfěn	bột mì
+股东	gǔdōng	cổ đông
 炸	zhà	nổ
 口感	kǒugǎn	cảm giác khi ăn
 饮用水	yǐnyòngshuǐ	nước uống
 肥	féi	mập, béo
-粽子	zòngzi	bánh ú, bánh tét
 # Chương 5: Ẩm thực các vùng (3)
+粽子	zòngzi	bánh ú, bánh tét
 烫	tàng	bỏng, nóng
 香肠	xiāngcháng	xúc xích
 好客	hàokè	hiếu khách
@@ -271,6 +282,7 @@
 神经	shénjīng	thần kinh
 心脏	xīnzàng	tim (cơ quan)
 感染	gǎnrǎn	lây nhiễm
+酱	jiàng	tương
 关怀	guānhuái	quan tâm, chăm lo
 患者	huànzhě	người bệnh
 基因	jīyīn	gen
@@ -285,8 +297,8 @@
 视觉	shìjué	thị giác
 恶心	ěxin	buồn nôn, ghê tởm
 防治	fángzhì	phòng và chữa
-遗传	yíchuán	di truyền
 # Chương 6: Sống khỏe (2)
+遗传	yíchuán	di truyền
 舌头	shétou	cái lưỡi
 症状	zhèngzhuàng	triệu chứng
 头脑	tóunǎo	đầu óc, trí óc
@@ -311,6 +323,7 @@
 时尚	shíshàng	thời trang, thời thượng
 造型	zàoxíng	tạo hình
 热门	rèmén	hot, được ưa chuộng
+债务	zhàiwù	nợ nần, khoản nợ
 图案	tú’àn	hoa văn, họa tiết
 部位	bùwèi	bộ phận (cơ thể), vị trí		ru9s
 模样	múyàng	dáng dấp
@@ -325,13 +338,14 @@
 戒指	jièzhi	chiếc nhẫn
 银	yín	bạc
 内衣	nèiyī	đồ lót
+线	xiàn	tuyến (tàu)
 明亮	míngliàng	sáng sủa
 胡子	húzi	râu
 珍珠	zhēnzhū	ngọc trai
 珠宝	zhūbǎo	châu báu
 化妆	huàzhuāng	trang điểm
-款式	kuǎnshì	kiểu dáng, mẫu mã
 # Chương 7: Vẻ đẹp (2)
+款式	kuǎnshì	kiểu dáng, mẫu mã
 当面	dāngmiàn	trước mặt, trực tiếp
 白领	báilǐng	dân văn phòng
 鲜艳	xiānyàn	tươi đẹp, rực rỡ
@@ -360,6 +374,7 @@
 # Chương 7: Vẻ đẹp (3)
 素质	sùzhì	tố chất
 人为	rénwéi	do con người
+利率	lìlǜ	lãi suất
 涉及	shèjí	đề cập đến
 单纯	dānchún	đơn thuần
 黑暗	hēi’àn	tối tăm
@@ -379,11 +394,12 @@
 多元	duōyuán	đa nguyên
 依赖	yīlài	ỷ lại, phụ thuộc
 凡是	fánshì	phàm là
+预算	yùsuàn	ngân sách, dự toán
 后者	hòuzhě	cái sau
 间接	jiànjiē	gián tiếp
 漫长	màncháng	dài đằng đẵng
-精确	jīngquè	chính xác, chuẩn
 # Chương 7: Vẻ đẹp (4)
+精确	jīngquè	chính xác, chuẩn
 庞大	pángdà	khổng lồ
 健全	jiànquán	đầy đủ, hoàn thiện		7IUt
 切实	qièshí	thiết thực
@@ -414,6 +430,7 @@
 编辑	biānjí	biên tập
 评论	pínglùn	bình luận
 发行	fāxíng	phát hành
+营销	yíngxiāo	tiếp thị
 论坛	lùntán	diễn đàn
 争议	zhēngyì	tranh cãi
 定义	dìngyì	định nghĩa
@@ -423,6 +440,7 @@
 描写	miáoxiě	miêu tả, viết
 链接	liànjiē	đường dẫn, liên kết
 模仿	mófǎng	bắt chước
+盈利	yínglì	có lãi, lợi nhuận
 文献	wénxiàn	tài liệu tham khảo
 字幕	zìmù	phụ đề
 专题	zhuāntí	chuyên đề
@@ -452,6 +470,7 @@
 谈论	tánlùn	bàn luận
 汇报	huìbào	báo cáo (cấp trên)
 方言	fāngyán	tiếng địa phương
+投资者	tóuzīzhě	nhà đầu tư
 负面	fùmiàn	tiêu cực, mặt trái
 修订	xiūdìng	chỉnh sửa, hiệu đính
 解读	jiědú	giải mã, đọc hiểu
@@ -467,6 +486,7 @@
 主张	zhǔzhāng	chủ trương
 于	yú	ở, tại (văn viết)
 指挥	zhǐhuī	chỉ huy
+贪污	tānwū	tham ô
 团体	tuántǐ	đoàn thể
 解放	jiěfàng	giải phóng
 协调	xiétiáo	điều phối		1rEf
@@ -496,6 +516,7 @@
 创立	chuànglì	sáng lập (công ty)
 成	chéng	thành, trở thành
 检验	jiǎnyàn	kiểm nghiệm
+协调	xiétiáo	hài hòa
 主办	zhǔbàn	đăng cai
 得以	déyǐ	có thể, được (nhờ đó)
 创建	chuàngjiàn	sáng lập, tạo mới
@@ -511,6 +532,7 @@
 激励	jīlì	khích lệ, khuyến khích
 树立	shùlì	xây dựng, nêu (gương)
 征求	zhēngqiú	trưng cầu, hỏi (ý kiến)
+教训	jiàoxùn	dạy dỗ, mắng
 遭遇	zāoyù	gặp phải (chuyện xấu)
 示范	shìfàn	làm mẫu
 定位	dìngwèi	định vị
@@ -530,6 +552,7 @@
 人事	rénshì	nhân sự
 运营	yùnyíng	vận hành kinh doanh
 职位	zhíwèi	chức vị
+侵略	qīnlüè	xâm lược
 助理	zhùlǐ	trợ lý
 坚定	jiāndìng	kiên định
 助手	zhùshǒu	trợ thủ
@@ -540,6 +563,7 @@
 贸易	màoyì	mậu dịch
 资本	zīběn	vốn, tư bản
 财产	cáichǎn	tài sản
+选举	xuǎnjǔ	bầu cử
 货币	huòbì	tiền tệ
 基金	jījīn	quỹ
 福利	fúlì	phúc lợi
@@ -564,6 +588,7 @@
 供给	gōngjǐ	cung cấp, cung
 收藏	shōucáng	sưu tầm, lưu giữ
 网	wǎng	mạng		lZpM
+宪法	xiànfǎ	hiến pháp
 配备	pèibèi	trang bị
 特性	tèxìng	đặc tính
 金钱	jīnqián	tiền bạc
@@ -579,6 +604,7 @@
 当初	dāngchū	lúc đầu, hồi đó
 公元	gōngyuán	công nguyên
 公告	gōnggào	thông cáo
+网	wǎng	cái lưới
 周期	zhōuqī	chu kỳ
 当天	dàngtiān	ngày hôm đó
 以往	yǐwǎng	trước kia, trước đây		OqxA
@@ -598,8 +624,8 @@
 此刻	cǐkè	giờ phút này
 过后	guòhòu	sau đó, qua rồi
 岁月	suìyuè	tháng năm
-中旬	zhōngxún	giữa tháng, trung tuần		3DM8
 # Chương 12: Thời gian và số liệu (2)
+中旬	zhōngxún	giữa tháng, trung tuần		3DM8
 深夜	shēnyè	đêm khuya
 前期	qiánqī	giai đoạn đầu, tiền kỳ		VNHq
 事后	shìhòu	sau việc, sau đó
@@ -644,6 +670,7 @@
 国产	guóchǎn	sản xuất trong nước
 次数	cìshù	số lần
 高峰	gāofēng	đỉnh cao, giờ cao điểm
+谴责	qiǎnzé	lên án
 比重	bǐzhòng	tỷ trọng
 共计	gòngjì	tổng cộng (tính chung)
 幅度	fúdù	biên độ, mức
@@ -680,6 +707,7 @@
 爆炸	bàozhà	nổ
 主流	zhǔliú	dòng chính
 干燥	gānzào	khô hanh
+揭露	jiēlù	vạch trần
 天然	tiānrán	thiên nhiên, tự nhiên
 影子	yǐngzi	cái bóng
 神奇	shénqí	thần kỳ
@@ -704,6 +732,7 @@
 水面	shuǐmiàn	mặt nước
 融化	rónghuà	tan chảy
 发光	fāguāng	phát sáng
+隐瞒	yǐnmán	giấu giếm
 火灾	huǒzāi	hỏa hoạn
 点燃	diǎnrán	châm lửa
 高原	gāoyuán	cao nguyên
@@ -728,6 +757,7 @@
 刺	cì	gai, đâm
 望	wàng	nhìn		t_rF
 山坡	shānpō	sườn núi
+剥夺	bōduó	tước đoạt
 自来水	zìláishuǐ	nước máy
 暖气	nuǎnqì	hơi ấm, sưởi
 受灾	shòuzāi	bị thiên tai
@@ -737,6 +767,7 @@
 暖	nuǎn	ấm
 招手	zhāoshǒu	vẫy tay
 岸	àn	bờ
+望	wàng	trông mong, mong
 热水器	rèshuǐqì	máy nước nóng
 一帆风顺	yìfān-fēngshùn	thuận buồm xuôi gió
 阵雨	zhènyǔ	mưa rào
@@ -772,6 +803,7 @@
 播种	bōzhǒng	gieo hạt
 狼	láng	con sói
 中毒	zhòngdú	trúng độc
+抛弃	pāoqì	vứt bỏ, ruồng bỏ
 象棋	xiàngqí	cờ tướng
 结	jiē	ra (quả)	街
 蜜蜂	mìfēng	con ong mật
@@ -792,6 +824,7 @@
 街头	jiētóu	đầu đường, phố
 码头	mǎtóu	bến tàu
 培育	péiyù	nuôi dưỡng, vun trồng
+钻	zuān	chui vào
 观光	guānguāng	tham quan ngắm cảnh
 通道	tōngdào	lối đi, kênh
 仓库	cāngkù	nhà kho
@@ -826,6 +859,7 @@
 中央	zhōngyāng	trung ương
 基地	jīdì	căn cứ
 立场	lìchǎng	lập trường
+掠夺	lüèduó	cướp đoạt
 占比	zhànbǐ	tỷ lệ chiếm
 祖国	zǔguó	tổ quốc
 都市	dūshì	đô thị
@@ -841,6 +875,7 @@
 住宅	zhùzhái	nhà ở
 桥梁	qiáoliáng	cầu cống
 港口	gǎngkǒu	bến cảng
+诈骗	zhàpiàn	lừa đảo
 热点	rèdiǎn	điểm nóng
 角落	jiǎoluò	góc, xó
 地域	dìyù	vùng, khu vực		6MQ_
@@ -881,6 +916,7 @@
 版本	bǎnběn	phiên bản
 漫画	mànhuà	truyện tranh
 著作	zhùzuò	tác phẩm (viết)
+顶	dǐng	đội (trên đầu)
 古典	gǔdiǎn	cổ điển
 原始	yuánshǐ	nguyên thủy, ban đầu
 书籍	shūjí	sách vở
@@ -895,12 +931,13 @@
 创意	chuàngyì	ý tưởng sáng tạo
 天才	tiāncái	thiên tài
 图像	túxiàng	hình ảnh
+挖掘	wājué	đào, khai quật
 偶像	ǒuxiàng	thần tượng
 场面	chǎngmiàn	cảnh tượng
 主演	zhǔyǎn	diễn viên chính
 啦	la	rồi, đấy (trợ từ)
-录像	lùxiàng	ghi hình
 # Chương 16: Sân khấu, văn chương (2)
+录像	lùxiàng	ghi hình
 节奏	jiézòu	nhịp điệu
 艺人	yìrén	nghệ sĩ
 当场	dāngchǎng	ngay tại chỗ
@@ -930,6 +967,7 @@
 文明	wénmíng	văn minh
 协会	xiéhuì	hiệp hội
 道德	dàodé	đạo đức
+联盟	liánméng	liên minh
 民间	mínjiān	dân gian
 公众	gōngzhòng	công chúng
 民众	mínzhòng	dân chúng
@@ -981,6 +1019,7 @@
 战斗	zhàndòu	chiến đấu
 斗争	dòuzhēng	đấu tranh
 俱乐部	jùlèbù	câu lạc bộ
+盛	chéng	thịnh, nở rộ	成
 竞赛	jìngsài	thi đua
 主导	zhǔdǎo	chủ đạo
 冲击	chōngjī	cú sốc, va đập
@@ -1010,6 +1049,7 @@
 田径	tiánjìng	điền kinh
 清扫	qīngsǎo	quét dọn
 铜牌	tóngpái	huy chương đồng
+掩盖	yǎngài	che đậy
 季军	jìjūn	giải ba
 败	bài	bại, thua
 台球	táiqiú	bi a
@@ -1024,10 +1064,11 @@
 拥挤	yōngjǐ	chật chội
 回头	huítóu	quay đầu		XoB7
 分散	fēnsàn	phân tán
+妥协	tuǒxié	thỏa hiệp
 过渡	guòdù	quá độ, chuyển tiếp
 兴起	xīngqǐ	nổi lên, hưng khởi
-穿过	chuānguò	xuyên qua
 # Chương 18: Thi đấu (3)
+穿过	chuānguò	xuyên qua
 入境	rùjìng	nhập cảnh
 跟踪	gēnzōng	theo dõi, bám theo
 转	zhuàn	quay, xoay quanh	赚
@@ -1052,8 +1093,9 @@
 产出	chǎnchū	sản xuất ra, sản lượng
 撤回	chèhuí	thu hồi, rút lại
 踩	cǎi	giẫm
-# Chương 18: Thi đấu (4)
 跳水	tiàoshuǐ	nhảy cầu
+# Chương 18: Thi đấu (4)
+回头	huítóu	lát nữa, sau đó
 归	guī	về, quy về
 落	là	bỏ sót, để quên	辣
 划	huà	vạch, kẻ
@@ -1068,6 +1110,7 @@
 避	bì	tránh, né
 拾	shí	nhặt
 放飞	fàngfēi	thả bay, thả tự do
+祈祷	qídǎo	cầu nguyện
 闪	shǎn	lóe, chớp
 飘	piāo	bay phấp phới
 迈	mài	bước, sải chân
@@ -1092,6 +1135,7 @@
 动态	dòngtài	tình hình diễn biến, động thái		gDFc
 目录	mùlù	mục lục
 通讯	tōngxùn	thông tin liên lạc
+拐	guǎi	bắt cóc
 装备	zhuāngbèi	trang bị
 原料	yuánliào	nguyên liệu
 档案	dàng’àn	hồ sơ
@@ -1102,6 +1146,7 @@
 电力	diànlì	điện lực
 性能	xìngnéng	tính năng
 副	fù	phó, phụ
+闪	shǎn	né tránh
 镜头	jìngtóu	ống kính		FBiO
 探索	tànsuǒ	tìm tòi, thám hiểm
 元素	yuánsù	nguyên tố, yếu tố
@@ -1126,6 +1171,7 @@
 燃料	ránliào	nhiên liệu
 构造	gòuzào	cấu tạo
 发电	fādiàn	phát điện
+镜头	jìngtóu	cảnh quay
 转让	zhuǎnràng	chuyển nhượng
 液体	yètǐ	chất lỏng
 建筑物	jiànzhùwù	công trình kiến trúc
@@ -1163,9 +1209,10 @@
 动机	dòngjī	động cơ (lý do)
 理念	lǐniàn	triết lý, quan niệm
 看待	kàndài	nhìn nhận, đối đãi
-# Chương 20: Triết lý sống (2)
 场合	chǎnghé	trường hợp, hoàn cảnh
+# Chương 20: Triết lý sống (2)
 层面	céngmiàn	phương diện, cấp độ
+牺牲	xīshēng	hy sinh
 占有	zhànyǒu	chiếm hữu
 理性	lǐxìng	lý tính
 法官	fǎguān	pháp quan, thẩm phán
@@ -1196,6 +1243,7 @@
 则	zé	thì, ắt
 至于	zhìyú	còn về, đến nỗi
 原本	yuánběn	vốn, ban đầu
+崛起	juéqǐ	trỗi dậy
 未必	wèibì	chưa chắc
 依旧	yījiù	vẫn như xưa
 从未	cóngwèi	chưa từng
@@ -1230,6 +1278,7 @@
 偷偷	tōutōu	lén lút
 不已	bùyǐ	không ngớt
 毫不	háo bù	không chút nào
+觉醒	juéxǐng	thức tỉnh
 眼看	yǎnkàn	sắp, thấy ngay
 特地	tèdì	đặc biệt, chủ ý
 适度	shìdù	vừa mức
@@ -1250,6 +1299,7 @@
 一贯	yíguàn	nhất quán, trước sau như một
 远程	yuǎnchéng	từ xa
 不曾	bùcéng	chưa từng (văn viết)
+透	tòu	thấu, ướt đẫm
 十足	shízú	đầy đủ, mười phần
 浓厚	nónghòu	nồng đậm
 富裕	fùyù	giàu có
@@ -1284,6 +1334,7 @@
 长寿	chángshòu	trường thọ
 便捷	biànjié	nhanh và tiện
 快捷	kuàijié	nhanh gọn
+诱惑	yòuhuò	cám dỗ
 贵重	guìzhòng	quý trọng
 未成年人	wèichéngniánrén	người vị thành niên
 强壮	qiángzhuàng	cường tráng
@@ -1304,6 +1355,7 @@
 释放	shìfàng	phóng thích, giải phóng
 消灭	xiāomiè	tiêu diệt
 打击	dǎjī	đả kích
+泡	pào	bong bóng
 上市	shàngshì	đưa ra thị trường		rU3c
 封闭	fēngbì	khép kín, phong tỏa
 覆盖	fùgài	bao phủ
@@ -1333,6 +1385,7 @@
 截止	jiézhǐ	hết hạn, chấm dứt
 淘汰	táotài	đào thải, loại bỏ
 服用	fúyòng	uống (thuốc)
+上市	shàngshì	lên sàn chứng khoán
 圈	quān	vòng, vòng tròn
 夺取	duóqǔ	giành lấy, đoạt
 躲避	duǒbì	né tránh
@@ -1348,6 +1401,7 @@
 砍	kǎn	chặt, đốn
 拖	tuō	kéo, lê
 刹车	shāchē	phanh xe
+摧毁	cuīhuǐ	phá hủy
 松	sōng	lỏng, cây thông
 折	zhé	gãy		Zydu
 剑	jiàn	thanh kiếm
@@ -1377,6 +1431,7 @@
 串	chuàn	xiên, chuỗi
 侧	cè	bên, nghiêng
 夺	duó	đoạt, cướp
+扣	kòu	cài (cúc)
 捧	pěng	bưng, tâng bốc
 睁	zhēng	mở (mắt)
 捉	zhuō	bắt, tóm
@@ -1434,6 +1489,7 @@
 战争	zhànzhēng	chiến tranh
 革命	gémìng	cách mạng
 政策	zhèngcè	chính sách
+塞	sāi	tắc, kẹt
 集团	jítuán	tập đoàn
 和平	hépíng	hòa bình
 总理	zǒnglǐ	thủ tướng
@@ -1458,6 +1514,7 @@
 杀	shā	giết
 上级	shàngjí	cấp trên
 大使	dàshǐ	đại sứ
+折	zhé	gập, gấp
 撤销	chèxiāo	hủy bỏ, thu hồi
 自杀	zìshā	tự sát
 惩罚	chéngfá	trừng phạt
@@ -1467,6 +1524,7 @@
 大臣	dàchén	đại thần
 劳动力	láodònglì	sức lao động
 公益	gōngyì	công ích
+扎	zhā	buộc, tết (tóc)
 官	guān	quan chức
 违规	wéiguī	vi phạm quy định
 枪	qiāng	súng
@@ -1496,21 +1554,23 @@
 片面	piànmiàn	phiến diện
 调动	diàodòng	điều động, huy động
 辅导	fǔdǎo	phụ đạo
+操纵	cāozòng	thao túng
 还原	huányuán	khôi phục nguyên trạng
 欺骗	qīpiàn	lừa dối
 养老	yǎnglǎo	dưỡng già
+# Chương 25: Đàm phán (2)
 搜集	sōují	thu thập, sưu tầm
 访谈	fǎngtán	phỏng vấn trò chuyện
 公认	gōngrèn	được công nhận
 履行	lǚxíng	thực hiện, làm tròn
 赋予	fùyǔ	trao cho, ban cho
 借助	jièzhù	nhờ vào
-# Chương 25: Đàm phán (2)
 妨碍	fáng’ài	cản trở, gây trở ngại
 救助	jiùzhù	cứu trợ
 隐私	yǐnsī	đời tư
 求	qiú	cầu xin, cầu
 相连	xiānglián	liền nhau
+滥用	lànyòng	lạm dụng
 救援	jiùyuán	cứu viện
 奉献	fèngxiàn	dâng hiến
 勉强	miǎnqiǎng	miễn cưỡng
@@ -1521,6 +1581,7 @@
 信赖	xìnlài	tin cậy
 精准	jīngzhǔn	chuẩn xác
 逼	bī	ép buộc
+# Chương 25: Đàm phán (3)
 分工	fēngōng	phân công
 摆	bǎi	bày, đặt
 求婚	qiúhūn	cầu hôn
@@ -1533,7 +1594,6 @@
 使劲	shǐjìn	ra sức
 招	zhāo	vẫy		b6bk
 订婚	dìnghūn	đính hôn
-# Chương 25: Đàm phán (3)
 撑	chēng	chống, đỡ
 看得起	kàndeqǐ	coi trọng, nể
 言语	yányǔ	lời nói
@@ -1545,6 +1605,8 @@
 交际	jiāojì	giao tế, xã giao
 成语	chéngyǔ	thành ngữ
 反馈	fǎnkuì	phản hồi
+# Chương 25: Đàm phán (4)
+招	zhāo	tuyển (người)
 求助	qiúzhù	cầu cứu, nhờ giúp
 称作	chēngzuò	gọi là, xưng là
 默默	mòmò	lặng thầm
@@ -1559,13 +1621,14 @@
 争吵	zhēngchǎo	cãi vã
 母语	mǔyǔ	tiếng mẹ đẻ
 热线	rèxiàn	đường dây nóng
+摆	bǎi	lắc, vẫy
 研讨	yántǎo	hội thảo nghiên cứu
 讲解	jiǎngjiě	thuyết minh, giảng giải
-# Chương 25: Đàm phán (4)
 众所周知	zhòngsuǒzhōuzhī	ai cũng biết
 启示	qǐshì	gợi ý, khải thị
 乐于	lèyú	vui lòng, sẵn lòng
 报刊	bàokān	báo và tạp chí
+# Chương 25: Đàm phán (5)
 下单	xiàdān	đặt đơn hàng
 麦克风	màikèfēng	micro
 章	zhāng	chương
@@ -1594,6 +1657,7 @@
 现存	xiàncún	hiện còn
 倒闭	dǎobì	phá sản, đóng cửa
 推销	tuīxiāo	tiếp thị
+抗议	kàngyì	phản đối, biểu tình
 散发	sànfā	tỏa ra
 收取	shōuqǔ	thu, lấy (phí)
 制品	zhìpǐn	chế phẩm
@@ -1615,9 +1679,10 @@
 财物	cáiwù	tiền của
 实惠	shíhuì	lợi ích thực tế, phải chăng
 参展	cānzhǎn	tham gia triển lãm
-# Chương 26: Thị trường (2)
 汇款	huìkuǎn	chuyển tiền
+# Chương 26: Thị trường (2)
 现货	xiànhuò	hàng có sẵn
+条约	tiáoyuē	hiệp ước
 海内外	hǎi nèiwài	trong và ngoài nước, khắp nơi
 免税	miǎnshuì	miễn thuế
 储蓄	chǔxù	gửi tiết kiệm
@@ -1632,6 +1697,7 @@
 同行	tóngháng	người cùng nghề
 兼职	jiānzhí	kiêm chức, việc làm thêm
 招收	zhāoshōu	tuyển nhận
+制裁	zhìcái	trừng phạt, cấm vận
 薪水	xīnshui	tiền lương
 坚固	jiāngù	kiên cố
 厂家	chǎngjiā	nhà máy, nhà sản xuất
@@ -1677,6 +1743,7 @@
 店铺	diànpù	cửa hiệu
 原材料	yuáncáiliào	nguyên vật liệu
 分期	fēnqī	trả góp, chia kỳ
+牢	láo	nhà tù
 解	jiě	cởi, giải
 用处	yòngchù	chỗ dùng
 高新技术	gāoxīn-jìshù	công nghệ cao và mới
@@ -1712,6 +1779,7 @@
 开创	kāichuàng	khai sáng, mở ra
 抑制	yìzhì	kiềm chế
 终点	zhōngdiǎn	điểm cuối
+冒	mào	mạo (hiểm), liều
 局限	júxiàn	hạn chế, giới hạn
 添加	tiānjiā	thêm vào
 齐全	qíquán	đầy đủ, trọn bộ
@@ -1766,8 +1834,9 @@
 变质	biànzhì	biến chất
 救灾	jiùzāi	cứu trợ thiên tai
 嗓子	sǎngzi	cổ họng
-# Chương 28: Tâm lý (2)
 传染病	chuánrǎnbìng	bệnh truyền nhiễm
+# Chương 28: Tâm lý (2)
+补	bǔ	vá
 美观	měiguān	đẹp mắt
 吐	tǔ	nhổ, phun
 吐	tù	nôn, ói	兔
@@ -1789,10 +1858,11 @@
 担忧	dānyōu	lo âu
 趣味	qùwèi	thú vị, hứng thú
 吓	xià	dọa, hù
-# Chương 28: Tâm lý (3)
 焦虑	jiāolǜ	lo lắng, bồn chồn
+# Chương 28: Tâm lý (3)
 赞赏	zànshǎng	tán thưởng
 为难	wéinán	khó xử
+灭亡	mièwáng	diệt vong
 恨	hèn	hận
 心愿	xīnyuàn	tâm nguyện
 看不起	kànbuqǐ	coi thường
@@ -1834,10 +1904,11 @@
 恰当	qiàdàng	thỏa đáng
 思念	sīniàn	nỗi nhớ
 点击	diǎnjī	nhấp chuột, bấm vào
-# Chương 29: Tranh luận (2)
 心目	xīnmù	trong lòng, suy nghĩ
+# Chương 29: Tranh luận (2)
 采纳	cǎinà	tiếp nhận, nghe theo
 榜样	bǎngyàng	tấm gương
+混	hùn	sống tạm bợ
 疑惑	yíhuò	nghi hoặc
 好感	hǎogǎn	thiện cảm
 款	kuǎn	kiểu, mẫu		SVqv
@@ -1858,6 +1929,7 @@
 民宿	mínsù	nhà nghỉ kiểu homestay
 # Chương 29: Tranh luận (3)
 北美洲	Běiměizhōu	Bắc Mỹ
+款	kuǎn	khoản tiền
 大洋洲	Dàyángzhōu	châu Đại Dương
 怀	huái	lòng, ôm ấp, mang thai
 外甥	wàisheng	cháu trai (con chị, em gái)
@@ -1887,77 +1959,4 @@
 弊端	bìduān	mặt hại, tiêu cực
 半途而废	bàntú'érfèi	bỏ dở giữa chừng
 拜托	bàituō	nhờ vả
-# Chương 31: Mở rộng: Nhiều nghĩa (1)
-网	wǎng	cái lưới
-款	kuǎn	khoản tiền
-摆	bǎi	lắc, vẫy
-眼光	yǎnguāng	gu, con mắt nhìn
-呆	dāi	ở lại
-酱	jiàng	tương
-线	xiàn	tuyến (tàu)
-协调	xiétiáo	hài hòa
-教训	jiàoxùn	dạy dỗ, mắng
-望	wàng	trông mong, mong
-钻	zuān	chui vào
-顶	dǐng	đội (trên đầu)
-盛	chéng	thịnh, nở rộ	成
-回头	huítóu	lát nữa, sau đó
-闪	shǎn	né tránh
-# Chương 31: Mở rộng: Nhiều nghĩa (2)
-拐	guǎi	bắt cóc
-镜头	jìngtóu	cảnh quay
-透	tòu	thấu, ướt đẫm
-泡	pào	bong bóng
-上市	shàngshì	lên sàn chứng khoán
-折	zhé	gập, gấp
-扎	zhā	buộc, tết (tóc)
-塞	sāi	tắc, kẹt
-扣	kòu	cài (cúc)
-招	zhāo	tuyển (người)
-牢	láo	nhà tù
-冒	mào	mạo (hiểm), liều
-补	bǔ	vá
 胃口	wèikǒu	ham muốn ăn, sự ngon miệng
-混	hùn	sống tạm bợ
-# Chương 32: Mở rộng: Chính trị, luật, kinh doanh
-选举	xuǎnjǔ	bầu cử
-宪法	xiànfǎ	hiến pháp
-联盟	liánméng	liên minh
-抗议	kàngyì	phản đối, biểu tình
-条约	tiáoyuē	hiệp ước
-制裁	zhìcái	trừng phạt, cấm vận
-辩论	biànlùn	tranh luận
-候选人	hòuxuǎnrén	ứng cử viên
-法庭	fǎtíng	tòa án, phiên tòa
-判决	pànjué	phán quyết
-赔款	péikuǎn	tiền bồi thường
-垄断	lǒngduàn	độc quyền
-股东	gǔdōng	cổ đông
-债务	zhàiwù	nợ nần, khoản nợ
-利率	lìlǜ	lãi suất
-预算	yùsuàn	ngân sách, dự toán
-营销	yíngxiāo	tiếp thị
-盈利	yínglì	có lãi, lợi nhuận
-投资者	tóuzīzhě	nhà đầu tư
-贪污	tānwū	tham ô
-# Chương 33: Mở rộng: Động từ nâng cao
-摧毁	cuīhuǐ	phá hủy
-侵略	qīnlüè	xâm lược
-谴责	qiǎnzé	lên án
-揭露	jiēlù	vạch trần
-隐瞒	yǐnmán	giấu giếm
-剥夺	bōduó	tước đoạt
-抛弃	pāoqì	vứt bỏ, ruồng bỏ
-掠夺	lüèduó	cướp đoạt
-诈骗	zhàpiàn	lừa đảo
-挖掘	wājué	đào, khai quật
-掩盖	yǎngài	che đậy
-妥协	tuǒxié	thỏa hiệp
-祈祷	qídǎo	cầu nguyện
-牺牲	xīshēng	hy sinh
-崛起	juéqǐ	trỗi dậy
-觉醒	juéxǐng	thức tỉnh
-诱惑	yòuhuò	cám dỗ
-操纵	cāozòng	thao túng
-滥用	lànyòng	lạm dụng
-灭亡	mièwáng	diệt vong

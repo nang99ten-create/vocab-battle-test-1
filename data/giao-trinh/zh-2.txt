@@ -46,23 +46,6 @@ np: 比 ;; 没有 (so sánh) ;; 得 ;; 地
 tu: @*
 cau: *
 np: 着 ;; 过 ;; Bổ ngữ thời lượng
-# Mở rộng: Nhiều nghĩa
+# (chia vào các bài có sẵn)
 moi: 1
-chude: Mở rộng: Nhiều nghĩa
-cau: ~
-np: 比……多了 / 得多 ;; ……极了 ;; 快要……了 ;; 不能……了
-# Mở rộng: Ăn uống và đồ dùng
-moi: 1
-chude: Mở rộng: Ăn uống và đồ dùng
-cau: ~
-np: 除了
-# Mở rộng: Người và nơi chốn
-moi: 1
-chude: Mở rộng: Người và nơi chốn
-cau: ~
-np: 一边 + động từ + 一边 + động từ
-# Mở rộng: Nói chuyện hằng ngày
-moi: 1
-chude: Mở rộng: Nói chuyện hằng ngày
-cau: ~
-np: 多 + động từ / 少 + động từ ;; 不是……，是…… ;; 别……了
+np: 比……多了 / 得多 ;; ……极了 ;; 快要……了 ;; 不能……了 ;; 除了 ;; 一边 + động từ + 一边 + động từ ;; 多 + động từ / 少 + động từ ;; 不是……，是…… ;; 别……了

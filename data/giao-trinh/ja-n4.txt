@@ -98,13 +98,6 @@ np: 〜ことにする ;; 〜ことになる ;; 〜ことがある ;; Thể sai 
 tu: @Kính ngữ thường gặp @*
 cau: *
 np: お〜になる (kính ngữ) ;; お〜する (khiêm nhường)
-# Mở rộng: Nhiều nghĩa
+# (chia vào các bài có sẵn)
 moi: 1
-chude: Mở rộng: Nhiều nghĩa
-cau: ~
-np: 〜すぎないように ;; 〜てもらえませんか ;; 〜にします (chọn)
-# Mở rộng: Đời sống hiện đại
-moi: 1
-chude: Mở rộng: Đời sống hiện đại
-cau: ~
-np: 〜って (trích dẫn thân mật) ;; 〜ずに (không làm… mà)
+np: 〜すぎないように ;; 〜てもらえませんか ;; 〜にします (chọn) ;; 〜って (trích dẫn thân mật) ;; 〜ずに (không làm… mà)

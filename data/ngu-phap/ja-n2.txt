@@ -4,6 +4,8 @@ Tại, trong lĩnh vực (văn viết)|会議[かいぎ] は 東京[とうきょ
 Thông qua phương tiện, hoặc suốt cả thời gian|インターネット を 通じ[つうじ] て 彼[かれ] と 知り合った[しりあった] 。|Tôi quen anh ấy qua mạng internet.|Tôi bảo anh ấy dùng internet.|Anh ấy làm về internet.|Nhờ anh ấy tôi biết dùng internet.
 # 〜に加えて
 Thêm vào đó, ngoài ra còn|雨[あめ] に 加え[くわえ] て 、 風[かぜ] も 強く[つよく] なった 。|Thêm vào mưa, gió cũng mạnh lên.|Mưa tạnh thì gió mạnh lên.|Không mưa nhưng gió mạnh.|Mưa hay gió đều không sao.
+# 〜に従い
+Theo đà, cùng với việc|年[とし] を 取る[とる] に従い[にしたがい] 、 体[からだ] が 弱く[よわく] なる 。|Càng lớn tuổi, cơ thể càng yếu đi.|Lớn tuổi nhưng cơ thể vẫn khỏe.|Cơ thể yếu nên trông già.|Lớn tuổi rồi thì nên nghe lời bác sĩ.
 # 〜をもとに
 Dựa trên chất liệu để tạo ra|実話[じつわ] を もと に 映画[えいが] が 作られた[つくられた] 。|Bộ phim được làm dựa trên chuyện có thật.|Bộ phim trở thành chuyện có thật.|Phim này hoàn toàn hư cấu.|Người ta kể chuyện về bộ phim.
 # 〜を中心に
@@ -20,6 +22,8 @@ Nhân dịp, khi bắt đầu việc trang trọng|契約[けいやく] に 際�
 Kéo theo, đi cùng với sự thay đổi lớn|人口[じんこう] の 増加[ぞうか] に 伴っ[ともなっ] て 、 ゴミ も 増えた[ふえた] 。|Dân số tăng kéo theo rác cũng tăng.|Dân số tăng nhưng rác giảm.|Rác tăng làm dân số giảm.|Dân số và rác đều giảm.
 # 〜に応じて
 Tương ứng, tùy theo mức độ|経験[けいけん] に 応じ[おうじ] て 給料[きゅうりょう] が 決まる[きまる] 。|Lương được quyết định tùy theo kinh nghiệm.|Lương không liên quan đến kinh nghiệm.|Có lương mới có kinh nghiệm.|Kinh nghiệm quan trọng hơn lương.
+# 〜ないわけにはいかない
+Không thể không làm|先輩[せんぱい] の 頼み[たのみ] だ から 、 行かない[いかない] わけ に は いかない 。|Đàn anh nhờ nên tôi không thể không đi.|Đàn anh nhờ nhưng tôi không đi được.|Tôi không có lý do gì để đi.|Đàn anh không cho tôi đi.
 # 〜に基づいて
 Dựa trên căn cứ, dữ liệu|事実[じじつ] に 基づい[もとづい] て 書かれた[かかれた] 小説です[しょうせつです] 。|Đây là tiểu thuyết viết dựa trên sự thật.|Đây là tiểu thuyết trái với sự thật.|Tiểu thuyết này che giấu sự thật.|Sự thật giống như tiểu thuyết.
 # 〜に反して
@@ -60,6 +64,8 @@ Chính vì thế nên càng|期待[きたい] し て いた だけ に 、 残�
 Quả không hổ danh, xứng đáng|プロ だけ あっ て 、 本当[ほんとう] に 上手だ[じょうずだ] 。|Quả đúng là dân chuyên, giỏi thật.|Chỉ dân chuyên mới giỏi.|Là dân chuyên mà không giỏi.|Giỏi nhưng không phải dân chuyên.
 # 〜て以来
 Suốt từ khi đó đến nay|卒業[そつぎょう] し て 以来[いらい] 、 彼[かれ] に 会っ[あっ] て いない 。|Từ khi tốt nghiệp đến giờ tôi chưa gặp anh ấy.|Tôi gặp anh ấy lúc tốt nghiệp thôi rồi.|Tôi tốt nghiệp nhưng anh ấy thì chưa.|Tốt nghiệp xong tôi sẽ gặp anh ấy.
+# 〜とみえて・〜とみえる
+Xem chừng là (suy từ dấu hiệu)|雨[あめ] が 降った[ふった] と みえて 、 道[みち] が 濡れている[ぬれている] 。|Xem chừng vừa mưa, đường ướt cả.|Mưa nhưng đường không ướt.|Nhìn thấy mưa trên đường.|Đường ướt vì sắp mưa.
 # 〜てこそ
 Chỉ khi làm vậy mới thực sự|努力[どりょく] し て こそ 、 成功[せいこう] できる 。|Chỉ có nỗ lực mới thành công được.|Thành công rồi mới nỗ lực.|Nỗ lực cũng không thành công.|Không nỗ lực vẫn thành công.
 # 〜てからでないと
@@ -84,6 +90,8 @@ Chưa chắc là|お 金持ち[かねもち] が 幸せだ[しあわせだ] と 
 Đúng là, đó mới gọi là|困った[こまった] 時[とき] に 助ける[たすける] の が 友達[ともだち] と いう ものだ 。|Giúp nhau lúc khó mới gọi là bạn.|Có người bạn tên là Tasuke.|Bạn bè không cần giúp nhau.|Lúc khó khăn không có bạn.
 # 〜というものではない
 Không phải cứ thế là được|速けれ[はやけれ] ば いい と いう もので は ない 。|Không phải cứ nhanh là tốt.|Nhanh thì luôn tốt.|Chậm mới là tốt.|Không có cách nào nhanh.
+# 〜一方（で）
+Mặt khác, trong khi đó|彼[かれ] は 厳しい[きびしい] 一方[いっぽう] で 、 優しい[やさしい] ところ も ある 。|Anh ấy nghiêm khắc nhưng mặt khác cũng có lúc dịu dàng.|Anh ấy chỉ nghiêm khắc.|Anh ấy càng ngày càng nghiêm khắc.|Anh ấy dịu dàng nên không nghiêm khắc.
 # 〜どころか
 Nói gì đến, ngược lại còn|休み[やすみ] どころ か 、 食事[しょくじ] の 時間[じかん] も ない 。|Nói gì đến ngày nghỉ, giờ ăn còn không có.|Có ngày nghỉ nhưng không có giờ ăn.|Ngày nghỉ tôi ăn suốt.|Không nghỉ nhưng có giờ ăn.
 # 〜どころではない
@@ -110,6 +118,8 @@ Chính là, không gì khác ngoài|成功[せいこう] は 努力[どりょく
 Dù là gì, dù thế nào|行く[いく] に しろ 行かない[いかない] に しろ 、 連絡[れんらく] し て ください 。|Dù đi hay không cũng hãy báo.|Nếu đi thì mới cần báo.|Không đi thì đừng báo.|Báo rồi thì hãy đi.
 # 〜に越したことはない
 Tốt nhất là, không gì hơn|安い[やすい] に 越した[こした] こと は ない 。|Rẻ thì càng tốt chứ sao.|Rẻ quá thì không tốt.|Không có gì rẻ hơn.|Rẻ hay đắt đều như nhau.
+# 〜にしたがって
+Theo chỉ dẫn, làm theo|地図[ちず] に したがって 進んでください[すすんでください] 。|Hãy đi theo bản đồ.|Hãy mang bản đồ theo.|Bản đồ này sai rồi.|Hãy vẽ bản đồ khi đi.
 # 〜次第
 Ngay sau khi (trang trọng)|決まり[きまり] 次第[しだい] 、 ご 連絡[れんらく] します 。|Ngay khi có quyết định tôi sẽ liên lạc.|Tôi liên lạc để quyết định.|Quyết định rồi nhưng tôi không liên lạc.|Tùy bạn quyết định cách liên lạc.
 # 〜次第だ・〜次第で
@@ -144,6 +154,8 @@ Buộc phải làm dù không muốn|台風[たいふう] の ため 、 中止[
 Không kìm được mà phải làm|あの 映画[えいが] を 見る[みる] と 、 泣かず[なかず] に は いられない 。|Xem phim đó là tôi không thể không khóc.|Xem phim đó tôi không khóc.|Tôi không thể xem phim đó.|Khóc rồi thì đừng xem phim đó.
 # 〜てはいられない
 Không thể cứ thế mãi (vì gấp)|試験[しけん] が 近い[ちかい] から 、 遊ん[あそん] で は いられない 。|Sắp thi rồi, không thể cứ chơi mãi được.|Sắp thi nhưng vẫn chơi được.|Thi xong rồi mới được chơi.|Không ai chơi với tôi vì sắp thi.
+# 〜たいものだ
+Mong muốn mạnh mẽ, từ lâu|いつか 世界[せかい] を 旅[たび] したい もの だ 。|Mong một ngày nào đó được du lịch thế giới.|Tôi đã du lịch khắp thế giới.|Tôi không muốn đi đâu cả.|Người đi du lịch rất nhiều.
 # 〜ほかない
 Không còn cách nào khác ngoài|終電[しゅうでん] が ない ので 、 タクシー で 帰る[かえる] ほか ない 。|Hết tàu rồi, đành phải về bằng taxi.|Hết tàu nên tôi không về.|Ngoài taxi còn có xe buýt.|Tôi không muốn về bằng taxi.
 # 〜ようがない
@@ -182,6 +194,8 @@ Nếu không trước hết thì không thể|食べ[たべ] て みない こ�
 Nếu mà làm được (điều khó xảy ra)|戻れる[もどれる] ものなら 、 子供[こども] の ころ に 戻りたい[もどりたい] 。|Nếu quay lại được, tôi muốn về thời thơ ấu.|Tôi đã quay về nơi thời thơ ấu.|Tôi không muốn về thời thơ ấu.|Về được thì trẻ con hãy về.
 # 〜くらいなら
 Thà ... còn hơn|彼[かれ] に 頼む[たのむ] くらいなら 、 自分[じぶん] で やる 。|Nhờ anh ta thì thà tự làm còn hơn.|Tôi nhờ anh ta vì không tự làm được.|Anh ta bảo tôi tự làm.|Tôi làm giúp anh ta.
+# 〜ところを見ると
+Xét từ việc thấy như thế|笑っている[わらっている] ところ を 見る[みる] と 、 合格[ごうかく] した の だろ う 。|Thấy đang cười thế kia thì chắc là đỗ rồi.|Nhìn chỗ nó cười kìa.|Đỗ rồi mà không cười.|Vì cười nên không đỗ.
 # 〜ものか
 Quyết không, phủ định mạnh đầy cảm xúc|二[に] 度[ど] と あんな 店[みせ] に 行く[いく] もの か 。|Còn lâu tôi mới đến quán đó lần nữa.|Tôi muốn đến quán đó lần nữa.|Tôi đã đến quán đó hai lần.|Có nên đến quán đó lần nữa không?
 # 〜からして
@@ -202,17 +216,3 @@ Mặc kệ, không để ý đến|人目[ひとめ] も かまわず 、 泣き
 Tuyệt đối không thể (văn nói)|こんな 量[りょう] 、 一人[ひとり] で 食べられ[たべられ] っこ ない 。|Từng này một mình không thể nào ăn hết.|Từng này một mình ăn được.|Từng này một mình không đủ ăn.|Đừng ăn từng này một mình.
 # 〜ずに済む
 Khỏi phải làm|友達[ともだち] が 貸し[かし] て くれた ので 、 買わず[かわず] に 済んだ[すんだ] 。|Bạn cho mượn nên tôi khỏi phải mua.|Bạn không cho mượn nên tôi phải mua.|Tôi mua rồi cho bạn mượn.|Tôi mua xong mới mượn bạn.
-# 〜に従い
-Theo đà, cùng với việc|年[とし] を 取る[とる] に従い[にしたがい] 、 体[からだ] が 弱く[よわく] なる 。|Càng lớn tuổi, cơ thể càng yếu đi.|Lớn tuổi nhưng cơ thể vẫn khỏe.|Cơ thể yếu nên trông già.|Lớn tuổi rồi thì nên nghe lời bác sĩ.
-# 〜ないわけにはいかない
-Không thể không làm|先輩[せんぱい] の 頼み[たのみ] だ から 、 行かない[いかない] わけ に は いかない 。|Đàn anh nhờ nên tôi không thể không đi.|Đàn anh nhờ nhưng tôi không đi được.|Tôi không có lý do gì để đi.|Đàn anh không cho tôi đi.
-# 〜とみえて・〜とみえる
-Xem chừng là (suy từ dấu hiệu)|雨[あめ] が 降った[ふった] と みえて 、 道[みち] が 濡れている[ぬれている] 。|Xem chừng vừa mưa, đường ướt cả.|Mưa nhưng đường không ướt.|Nhìn thấy mưa trên đường.|Đường ướt vì sắp mưa.
-# 〜一方（で）
-Mặt khác, trong khi đó|彼[かれ] は 厳しい[きびしい] 一方[いっぽう] で 、 優しい[やさしい] ところ も ある 。|Anh ấy nghiêm khắc nhưng mặt khác cũng có lúc dịu dàng.|Anh ấy chỉ nghiêm khắc.|Anh ấy càng ngày càng nghiêm khắc.|Anh ấy dịu dàng nên không nghiêm khắc.
-# 〜にしたがって
-Theo chỉ dẫn, làm theo|地図[ちず] に したがって 進んでください[すすんでください] 。|Hãy đi theo bản đồ.|Hãy mang bản đồ theo.|Bản đồ này sai rồi.|Hãy vẽ bản đồ khi đi.
-# 〜たいものだ
-Mong muốn mạnh mẽ, từ lâu|いつか 世界[せかい] を 旅[たび] したい もの だ 。|Mong một ngày nào đó được du lịch thế giới.|Tôi đã du lịch khắp thế giới.|Tôi không muốn đi đâu cả.|Người đi du lịch rất nhiều.
-# 〜ところを見ると
-Xét từ việc thấy như thế|笑っている[わらっている] ところ を 見る[みる] と 、 合格[ごうかく] した の だろ う 。|Thấy đang cười thế kia thì chắc là đỗ rồi.|Nhìn chỗ nó cười kìa.|Đỗ rồi mà không cười.|Vì cười nên không đỗ.

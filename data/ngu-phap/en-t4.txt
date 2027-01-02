@@ -2,12 +2,16 @@
 Chẳng hạn như|We sell items such as pens and notebooks.|Chúng tôi bán các món như bút và vở.|Chúng tôi bán bút giống như vở.|Chúng tôi chỉ bán bút và vở đó.|Chúng tôi mua bút và vở để bán.
 # according to
 Theo như|According to the report, profits increased.|Theo báo cáo, lợi nhuận đã tăng.|Báo cáo tăng theo lợi nhuận.|Lợi nhuận tăng nhờ báo cáo.|Báo cáo không nói lợi nhuận tăng.
+# due to the fact that
+Nêu nguyên nhân bằng cả một câu|We were late due to the fact that the road was closed.|Chúng tôi đến muộn vì đường bị chặn.|Đường bị chặn vì chúng tôi đến muộn.|Chúng tôi đến muộn dù đường không bị chặn.|Chúng tôi đến sớm vì đường bị chặn.
 # as well as
 Cũng như, và cả|She speaks French as well as English.|Cô ấy nói được cả tiếng Pháp lẫn tiếng Anh.|Cô ấy nói tiếng Pháp giỏi hơn tiếng Anh.|Cô ấy nói tiếng Pháp chứ không nói tiếng Anh.|Cô ấy nói tiếng Pháp hoặc tiếng Anh.
 # rather than
 Thay vì, hơn là|He chose to walk rather than drive.|Anh ấy chọn đi bộ thay vì lái xe.|Anh ấy chọn lái xe thay vì đi bộ.|Anh ấy đi bộ rồi lái xe.|Anh ấy đi bộ khá nhanh hơn lái xe.
 # in terms of
 Xét về mặt|In terms of price, this one is best.|Xét về giá thì cái này tốt nhất.|Trong thời hạn này giá tốt nhất.|Giá cái này theo điều khoản tốt nhất.|Cái này tốt nhất nên giá cao.
+# so as to / so as not to
+Nêu mục đích: để, để không|She spoke quietly so as not to wake the baby.|Cô ấy nói khẽ để không đánh thức em bé.|Cô ấy nói khẽ nhưng em bé vẫn thức.|Cô ấy nói khẽ vì em bé đã thức.|Cô ấy nói khẽ để đánh thức em bé.
 # otherwise
 Nếu không thì|Book now; otherwise, seats may sell out.|Đặt ngay đi, nếu không có thể hết chỗ.|Đặt ngay thì sẽ hết chỗ.|Đặt chỗ khác vì chỗ này hết.|Hết chỗ rồi, đừng đặt nữa.
 # as a result
@@ -20,12 +24,18 @@ Trong khi đó thì ngược lại|He likes tea, whereas his wife prefers coffee
 Đáng ra phải, được cho là phải|You are supposed to wear a helmet.|Bạn phải đội mũ bảo hiểm (theo quy định).|Bạn đoán là có mũ bảo hiểm.|Bạn không được đội mũ bảo hiểm.|Bạn đã đội mũ bảo hiểm.
 # be about to
 Sắp sửa làm ngay|The show is about to start.|Buổi diễn sắp bắt đầu.|Buổi diễn nói về sự khởi đầu.|Buổi diễn đã bắt đầu.|Buổi diễn bắt đầu lại.
+# no longer / not ... anymore
+Nói việc gì không còn nữa|This model is no longer available.|Mẫu này không còn bán nữa.|Mẫu này sẽ có sớm.|Mẫu này chưa từng được bán.|Mẫu này vẫn còn bán.
 # be likely to
 Có khả năng cao|Prices are likely to rise.|Giá có khả năng sẽ tăng.|Giá thích hợp để tăng.|Giá đã tăng.|Giá khó mà tăng.
+# as if / as though
+Nói như thể là|He talks as if he knew everything.|Anh ta nói cứ như thể biết hết mọi thứ.|Anh ta nói mọi thứ anh ta biết.|Nếu biết thì anh ta đã nói.|Anh ta biết hết nhưng không nói.
 # suggest + V-ing
 Gợi ý cùng làm|She suggested eating out.|Cô ấy gợi ý đi ăn ngoài.|Cô ấy đang ăn ngoài.|Cô ấy từ chối ăn ngoài.|Cô ấy bắt tôi ăn ngoài.
 # prefer A to B
 Thích A hơn B|I prefer trains to planes.|Tôi thích tàu hơn máy bay.|Tôi thích máy bay hơn tàu.|Tôi thích cả tàu và máy bay.|Tôi đi tàu đến chỗ máy bay.
+# apart from / except for
+Nói ngoại trừ cái gì|Everyone came except for Tom.|Mọi người đều đến trừ Tom.|Mọi người đều đến, cả Tom nữa.|Chỉ có Tom đến.|Tom đến trước mọi người.
 # used for + V-ing
 Dùng để làm gì|This tool is used for cutting metal.|Dụng cụ này dùng để cắt kim loại.|Dụng cụ này từng cắt kim loại.|Dụng cụ này quen cắt kim loại.|Dụng cụ này làm bằng kim loại cắt.
 # prevent / stop ... from + V-ing
@@ -38,12 +48,16 @@ Chắc hẳn là; không thể là|She can't be the manager. She's only eighteen
 Người ta nói rằng|He is said to be very rich.|Người ta nói anh ấy rất giàu.|Anh ấy nói mình rất giàu.|Anh ấy bảo người khác rất giàu.|Anh ấy muốn giàu.
 # in case
 Phòng khi|Take a map in case you get lost.|Mang bản đồ phòng khi bị lạc.|Bị lạc thì mới mang bản đồ.|Mang bản đồ nên không bị lạc.|Bạn lạc vì không có bản đồ.
+# cause / enable / encourage + O + to V
+Khiến, giúp, khuyến khích ai làm gì|The app enables users to learn anywhere.|Ứng dụng giúp người dùng học ở bất cứ đâu.|Ứng dụng bắt người dùng học ở nhà.|Ứng dụng cấm người dùng học ở ngoài.|Người dùng tạo ra ứng dụng để học.
 # provided that
 Với điều kiện là|You may leave provided that the work is done.|Bạn được về với điều kiện đã xong việc.|Bạn được về dù chưa xong việc.|Bạn về rồi mới làm việc.|Bạn phải cung cấp việc trước khi về.
 # whether ... or not
 Dù có hay không|We will go whether it rains or not.|Chúng tôi sẽ đi dù trời có mưa hay không.|Chúng tôi đi nếu trời không mưa.|Chúng tôi chưa biết trời có mưa không.|Trời mưa thì chúng tôi không đi.
 # no matter what / how / where
 Dù thế nào đi nữa|Call me no matter how late it is.|Hãy gọi tôi dù có muộn đến đâu.|Muộn quá thì đừng gọi tôi.|Gọi muộn thì không có vấn đề gì xảy ra.|Tôi gọi bạn dù muộn thế nào.
+# have difficulty / trouble + V-ing
+Gặp khó khăn khi làm gì|I had trouble finding your house.|Tôi khó khăn lắm mới tìm ra nhà bạn.|Tôi dễ dàng tìm ra nhà bạn.|Nhà bạn đang gặp rắc rối.|Tôi không muốn tìm nhà bạn.
 # whoever / whatever / whenever / wherever
 Bất cứ ai, gì, khi nào, ở đâu|You can come whenever you like.|Bạn có thể đến bất cứ khi nào bạn thích.|Khi nào thì bạn thích đến?|Bạn chỉ đến khi tôi thích.|Bạn không thích đến lúc nào cả.
 # regardless of
@@ -56,39 +70,25 @@ Cần được làm (nghĩa bị động)|The carpet needs cleaning.|Tấm thả
 Giả sử điều trái với quá khứ|If we had left earlier, we would have caught the train.|Nếu đi sớm hơn thì chúng tôi đã kịp tàu (thực tế đã lỡ).|Chúng tôi đi sớm nên kịp tàu.|Nếu đi sớm chúng ta sẽ kịp tàu.|Chúng tôi kịp tàu dù đi muộn.
 # wish + quá khứ đơn
 Ước điều không có thật ở hiện tại|I wish I knew the answer.|Ước gì tôi biết câu trả lời (thực ra không biết).|Tôi mừng vì biết câu trả lời.|Tôi đã biết câu trả lời.|Tôi muốn trả lời bạn.
+# by the time
+Trước lúc việc này xảy ra thì việc kia đã xong|By the time we arrived, the film had started.|Lúc chúng tôi tới thì phim đã bắt đầu rồi.|Chúng tôi tới đúng lúc phim bắt đầu.|Chúng tôi tới thì phim mới bắt đầu.|Khi phim bắt đầu thì chúng tôi về.
 # wish + quá khứ hoàn thành
 Tiếc điều đã xảy ra|I wish I had studied harder.|Giá mà trước đây tôi học chăm hơn.|Tôi mong sẽ học chăm hơn.|Tôi đã học rất chăm.|Tôi chúc bạn học chăm hơn.
+# It turns out that
+Nói kết quả hóa ra là thế nào|It turned out that he was right.|Hóa ra anh ấy đúng.|Anh ấy quay về bên phải.|Anh ấy luôn nghĩ mình đúng.|Không ai biết anh ấy có đúng không.
 # Rút gọn mệnh đề bằng V-ing
 Người đứng trước tự làm hành động|The man standing by the door is my boss.|Người đàn ông đứng cạnh cửa là sếp tôi.|Sếp tôi bảo người đàn ông đứng cạnh cửa.|Người đàn ông đang đi đến cửa của sếp.|Sếp tôi đứng dậy mở cửa.
 # Rút gọn mệnh đề bằng V3
 Người, vật đứng trước chịu hành động|The products made in this factory are exported.|Các sản phẩm được làm ở nhà máy này được xuất khẩu.|Nhà máy này xuất khẩu máy làm sản phẩm.|Sản phẩm làm ra nhà máy này.|Các sản phẩm nhập về nhà máy này.
 # Cụm phân từ đầu câu (V-ing ...)
 Nêu lý do hoặc việc xảy ra cùng lúc, cùng chủ ngữ|Feeling tired, she went to bed early.|Vì thấy mệt nên cô ấy đi ngủ sớm.|Đi ngủ sớm nên cô ấy thấy mệt.|Dù mệt cô ấy vẫn thức khuya.|Cô ấy thấy mệt sau khi ngủ dậy.
+# the same ... as / different from
+So sánh giống, khác|Your bag is the same color as mine.|Túi của bạn cùng màu với túi của tôi.|Túi của bạn khác màu túi của tôi.|Túi của bạn đẹp hơn túi của tôi.|Túi này là của bạn và tôi.
 # Having + V3
 Sau khi đã làm xong việc gì|Having finished the report, he went home.|Làm xong báo cáo rồi anh ấy về nhà.|Về nhà rồi anh ấy làm báo cáo.|Anh ấy phải làm xong báo cáo ở nhà.|Anh ấy về nhà mà chưa xong báo cáo.
 # to have + V3
 Diễn tả việc xảy ra trước động từ chính|He seems to have forgotten the meeting.|Có vẻ anh ấy đã quên cuộc họp.|Có vẻ anh ấy sắp quên cuộc họp.|Anh ấy muốn quên cuộc họp.|Anh ấy nhìn thấy cuộc họp bị quên.
-# Sự hòa hợp chủ ngữ và động từ
-the number of + số ít; a number of + số nhiều|The number of visitors is growing.|Số lượng khách đang tăng.|Một số khách đang lớn lên.|Khách đang đếm số.|Nhiều khách đang đến.
-# due to the fact that
-Nêu nguyên nhân bằng cả một câu|We were late due to the fact that the road was closed.|Chúng tôi đến muộn vì đường bị chặn.|Đường bị chặn vì chúng tôi đến muộn.|Chúng tôi đến muộn dù đường không bị chặn.|Chúng tôi đến sớm vì đường bị chặn.
-# so as to / so as not to
-Nêu mục đích: để, để không|She spoke quietly so as not to wake the baby.|Cô ấy nói khẽ để không đánh thức em bé.|Cô ấy nói khẽ nhưng em bé vẫn thức.|Cô ấy nói khẽ vì em bé đã thức.|Cô ấy nói khẽ để đánh thức em bé.
-# no longer / not ... anymore
-Nói việc gì không còn nữa|This model is no longer available.|Mẫu này không còn bán nữa.|Mẫu này sẽ có sớm.|Mẫu này chưa từng được bán.|Mẫu này vẫn còn bán.
-# as if / as though
-Nói như thể là|He talks as if he knew everything.|Anh ta nói cứ như thể biết hết mọi thứ.|Anh ta nói mọi thứ anh ta biết.|Nếu biết thì anh ta đã nói.|Anh ta biết hết nhưng không nói.
-# apart from / except for
-Nói ngoại trừ cái gì|Everyone came except for Tom.|Mọi người đều đến trừ Tom.|Mọi người đều đến, cả Tom nữa.|Chỉ có Tom đến.|Tom đến trước mọi người.
-# cause / enable / encourage + O + to V
-Khiến, giúp, khuyến khích ai làm gì|The app enables users to learn anywhere.|Ứng dụng giúp người dùng học ở bất cứ đâu.|Ứng dụng bắt người dùng học ở nhà.|Ứng dụng cấm người dùng học ở ngoài.|Người dùng tạo ra ứng dụng để học.
-# have difficulty / trouble + V-ing
-Gặp khó khăn khi làm gì|I had trouble finding your house.|Tôi khó khăn lắm mới tìm ra nhà bạn.|Tôi dễ dàng tìm ra nhà bạn.|Nhà bạn đang gặp rắc rối.|Tôi không muốn tìm nhà bạn.
-# by the time
-Trước lúc việc này xảy ra thì việc kia đã xong|By the time we arrived, the film had started.|Lúc chúng tôi tới thì phim đã bắt đầu rồi.|Chúng tôi tới đúng lúc phim bắt đầu.|Chúng tôi tới thì phim mới bắt đầu.|Khi phim bắt đầu thì chúng tôi về.
-# It turns out that
-Nói kết quả hóa ra là thế nào|It turned out that he was right.|Hóa ra anh ấy đúng.|Anh ấy quay về bên phải.|Anh ấy luôn nghĩ mình đúng.|Không ai biết anh ấy có đúng không.
-# the same ... as / different from
-So sánh giống, khác|Your bag is the same color as mine.|Túi của bạn cùng màu với túi của tôi.|Túi của bạn khác màu túi của tôi.|Túi của bạn đẹp hơn túi của tôi.|Túi này là của bạn và tôi.
 # not necessarily
 Nói không hẳn là, chưa chắc|Expensive food is not necessarily good.|Đồ ăn đắt chưa chắc đã ngon.|Đồ ăn đắt thì không ngon.|Đồ ăn ngon thì phải đắt.|Không cần ăn đồ đắt.
+# Sự hòa hợp chủ ngữ và động từ
+the number of + số ít; a number of + số nhiều|The number of visitors is growing.|Số lượng khách đang tăng.|Một số khách đang lớn lên.|Khách đang đếm số.|Nhiều khách đang đến.

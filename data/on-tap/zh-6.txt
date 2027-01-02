@@ -336,12 +336,12 @@
 站[zhàn] 在[zài] 高[gāo] 处[chù] ， 整个[zhěnggè] 城市[chéngshì] 的[de] 风景[fēngjǐng] 尽[jìn] 收[shōu] 眼[yǎn] 底[dǐ] 。|Đứng trên cao, thu trọn cảnh cả thành phố vào mắt.
 好像[hǎoxiàng] 我[wǒ] 做[zuò] 电[diàn] 灯[dēng] 泡[pào] 了[le] 。 我[wǒ] 该[gāi] 走[zǒu] 了[le] 。|Tôi là người thứ ba rùi, vậy phải đi thôi.
 清理[qīnglǐ] 的[de] 时候[shíhou] ， 我们[wǒmen] 看[kàn] 到[dào] 了[le] 些[xiē] 他[tā] 的[de] 东西[dōngxi] 。|Trong lúc dọn dẹp, chúng tôi đã tình cờ tìm được một số thứ của ông nhà.
-#8 Mở rộng: ngữ pháp mới
+#8 Ngữ pháp tổng hợp
 贵[guì] 的[de] 东西[dōngxi] 不见得[bújiàndé] 好[hǎo] 。|Đồ đắt chưa chắc đã tốt.
 过期[guòqī] 的[de] 票[piào] 一概[yīgài] 不[bù] 退[tuì] 。|Vé quá hạn nhất loạt không hoàn tiền.
 归根到底[guīgēndàodǐ] ， 这[zhè] 是[shì] 他[tā] 自己[zìjǐ] 的[de] 选择[xuǎnzé] 。|Suy cho cùng, đây là lựa chọn của chính anh ấy.
 他[tā] 说[shuō] 完[wán] ， 随即[suíjí] 离开[líkāi] 了[le] 。|Anh ấy nói xong là rời đi ngay.
-#8 Mở rộng: từ mới
+#8 Từ vựng tổng hợp
 颜色[yánsè] 搭配[dāpèi] 很[hěn] 协调[xiétiáo] 。|Màu sắc phối rất hài hòa.
 望[wàng] 你[nǐ] 早日[zǎorì] 回来[huílái] 。|Mong bạn sớm trở về.
 我们[wǒmen] 回头[huítóu] 再[zài] 聊[liáo] 。|Lát nữa chúng ta nói tiếp.
@@ -383,12 +383,12 @@
 路上[lùshang] 塞车[sāichē] 了[le] ， 路[lù] 很[hěn] 塞[sāi] 。|Đường rất tắc.
 年轻人[niánqīngrén] 开始[kāishǐ] 觉醒[juéxǐng] 。|Người trẻ bắt đầu thức tỉnh.
 各国[gèguó] 谴责[qiǎnzé] 这种[zhèzhǒng] 行为[xíngwéi] 。|Các nước lên án hành vi này.
-#9 Mở rộng: ngữ pháp mới
+#9 Ngữ pháp tổng hợp
 没有[méiyǒu] 他[tā] ， 我们[wǒmen] 照样[zhàoyàng] 能[néng] 赢[yíng] 。|Không có anh ta, chúng tôi vẫn thắng như thường.
 他[tā] 来[lái] 无非[wúfēi] 是[shì] 想[xiǎng] 借钱[jièqián] 。|Anh ta đến chẳng qua chỉ muốn vay tiền.
 请[qǐng] 把[bǎ] 照片[zhàopiàn] 连同[liántóng] 表格[biǎogé] 一起[yìqǐ] 寄[jì] 来[lái] 。|Xin gửi ảnh kèm với biểu mẫu.
 这样[zhèyàng] 做[zuò] 岂不[qǐbù] 是[shì] 更[gèng] 麻烦[máfan] ？|Làm thế chẳng phải càng phiền hơn sao?
-#9 Mở rộng: từ mới
+#9 Từ vựng tổng hợp
 他[tā] 坐[zuò] 了[le] 三[sān] 年[nián] 牢[láo] 。|Hắn ngồi tù ba năm.
 法院[fǎyuàn] 的[de] 判决[pànjué] 很[hěn] 公平[gōngpíng] 。|Phán quyết của tòa rất công bằng.
 记者[jìzhě] 揭露[jiēlù] 了[le] 真相[zhēnxiàng] 。|Phóng viên đã vạch trần sự thật.

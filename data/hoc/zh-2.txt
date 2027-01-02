@@ -3,27 +3,34 @@
 阴	yīn	âm u, râm
 生日	shēngrì	sinh nhật
 过年	guònián	đón Tết
+分	fēn	điểm (thi)
 周	zhōu	tuần, chu
 快要	kuàiyào	sắp, sắp sửa
 外国	wàiguó	nước ngoài
 出国	chūguó	ra nước ngoài
+对	duì	đôi, cặp
 旅游	lǚyóu	du lịch
 地	de	một cách (trợ từ trạng ngữ)	的
 出	chū	ra
 春节	Chūnjié	Tết Nguyên đán
+看	kàn	khám (bệnh), thăm
 回国	huíguó	về nước
 最	zuì	nhất
 为什么	wèi shénme	tại sao
 运动	yùndòng	vận động, thể thao
+开	kāi	nở (hoa)
+回	huí	trả lời (thư, tin nhắn)
 # Chương 2: Sáng dậy lúc mấy giờ
 起来	qǐlái	đứng dậy, dậy
 洗	xǐ	rửa, giặt
 洗手间	xǐshǒujiān	nhà vệ sinh
 出门	chūmén	ra khỏi nhà
+烤鸭	kǎoyā	vịt quay
 上来	shànglái	lên đây
 时	shí	lúc, giờ
 点	diǎn	gọi món, chọn
 正	zhèng	đang		1O4o
+肥皂	féizào	xà phòng
 就	jiù	thì, liền, ngay
 经常	jīngcháng	thường xuyên
 有时	yǒushí	có lúc
@@ -33,6 +40,7 @@
 门	mén	cửa
 床	chuáng	cái giường
 楼	lóu	tầng, tòa nhà
+点	diǎn	một chút
 门口	ménkǒu	cửa ra vào
 包	bāo	túi		j06t
 刷牙	shuāyá	đánh răng
@@ -43,31 +51,39 @@
 条	tiáo	sợi, con (lượng từ dài)
 裤子	kùzi	cái quần
 手表	shǒubiǎo	đồng hồ đeo tay
+包	bāo	gói, bọc
 颜色	yánsè	màu sắc
 红色	hóngsè	màu đỏ
 黑色	hēisè	màu đen
 绿色	lǜsè	màu xanh lá
+正	zhèng	chính giữa, ngay thẳng
+女孩子	nǚháizi	cô gái
 白色	báisè	màu trắng
 这么	zhème	như thế này, đến thế
 那么	nàme	vậy thì, như thế
 这样	zhèyàng	như thế này
+美女	měinǚ	người đẹp, mỹ nữ
 那样	nàyàng	như thế kia
 万	wàn	vạn, mười nghìn
 送	sòng	tặng		4in_
 蓝色	lánsè	màu xanh lam
 # Chương 3: Cái màu đỏ là của tôi (2)
+火车站	huǒchēzhàn	ga tàu hỏa
 爷爷	yéye	ông nội
 奶奶	nǎinai	bà nội
 丈夫	zhàngfu	người chồng
 妻子	qīzi	người vợ
+送	sòng	tiễn, đưa
 小孩儿	xiǎoháir	trẻ con
 男孩儿	nánháir	cậu bé
 女孩儿	nǚháir	cô bé
 姓	xìng	họ (tên)
+游泳池	yóuyǒngchí	bể bơi
 姓名	xìngmíng	họ tên
 名	míng	tên, danh
 自己	zìjǐ	tự mình, bản thân
 从小	cóngxiǎo	từ nhỏ
+年轻人	niánqīngrén	người trẻ
 小时候	xiǎoshíhou	lúc nhỏ
 个子	gèzi	vóc người, chiều cao
 高	gāo	cao
@@ -78,14 +94,18 @@
 介绍	jièshào	giới thiệu
 帮	bāng	giúp
 帮忙	bāngmáng	giúp đỡ (việc)
+要	yào	sắp
+第一次	dìyīcì	lần đầu tiên
 告诉	gàosu	nói cho biết
 希望	xīwàng	hy vọng
 可能	kěnéng	có thể, có lẽ
 事情	shìqing	sự việc
+看起来	kànqǐlái	trông có vẻ
 意思	yìsi	ý nghĩa
 不好意思	bù hǎoyìsi	ngại, xin lỗi
 不错	búcuò	không tệ, đúng
 拿	ná	cầm, lấy
+想要	xiǎngyào	muốn có
 动	dòng	động, chuyển động
 着	zhe	đang, trạng thái tiếp diễn
 位	wèi	vị (lượng từ người)
@@ -96,18 +116,23 @@
 鱼	yú	con cá
 咖啡	kāfēi	cà phê
 红茶	hóngchá	hồng trà
+一点点	yìdiǎndiǎn	một chút xíu
 绿茶	lǜchá	trà xanh
 奶茶	nǎichá	trà sữa
 饭馆	fànguǎn	quán ăn
 酒店	jiǔdiàn	khách sạn
+街上	jiēshang	trên phố
 让	ràng	để, cho phép
 跟	gēn	cùng, theo
 一起	yìqǐ	cùng nhau
 还是	háishi	hay là		-sYL
+小镇	xiǎozhèn	thị trấn nhỏ
 得	de	được, đến mức (trợ từ sau động từ)	的
 服务员	fúwùyuán	nhân viên phục vụ
 羊肉	yángròu	thịt dê, thịt cừu
 面条	miàntiáo	mì sợi
+还是	háishi	vẫn, vẫn là
+长大	zhǎngdà	lớn lên, trưởng thành
 # Chương 6: Vì sao, cho nên
 因为	yīnwèi	bởi vì
 所以	suǒyǐ	cho nên
@@ -119,10 +144,12 @@
 走路	zǒulù	đi bộ
 路	lù	con đường
 路上	lùshang	trên đường
+芒果	mángguǒ	quả xoài
 往	wǎng	hướng tới, về phía
 左	zuǒ	bên trái, trái
 右	yòu	bên phải, phải
 左边	zuǒbian	bên trái, phía trái
+柠檬	níngméng	quả chanh
 右边	yòubian	bên phải, phía phải
 旁边	pángbiān	bên cạnh
 前面	qiánmiàn	phía trước, đằng trước
@@ -132,33 +159,40 @@
 里面	lǐmiàn	bên trong, phía trong
 外面	wàimiàn	bên ngoài, ngoài kia
 离	lí	cách		caEq
+胡萝卜	húluóbo	cà rốt
 近	jìn	gần
 远	yuǎn	xa
 从	cóng	từ (điểm bắt đầu)
 过	guò	qua		BNAO
 过	guo	đã từng (trợ từ)
-# Chương 8: Nghĩ một chút đã
+# Chương 8: Nghĩ một chút đã (1)
 站	zhàn	trạm, bến
 车站	chēzhàn	bến xe, nhà ga
 公交车	gōngjiāochē	xe buýt
 地铁	dìtiě	tàu điện ngầm
+离	lí	rời, xa
 打车	dǎchē	bắt taxi
 机场	jīchǎng	sân bay
 飞	fēi	bay
 票	piào	vé
+上	shàng	trước, vừa qua
+上次	shàngcì	lần trước
 机票	jīpiào	vé máy bay
 门票	ménpiào	vé vào cửa
 快	kuài	nhanh
 慢	màn	chậm
+# Chương 8: Nghĩ một chút đã (2)
 等	děng	đợi, chờ
 出去	chūqù	ra ngoài
 进来	jìnlái	vào đây
 进去	jìnqù	vào trong
 回来	huílái	quay về (đây)
+没错	méicuò	đúng rồi, không sai
 回去	huíqù	quay về (đó)
 过来	guòlái	lại đây
 过去	guòqù	đi qua
 下来	xiàlái	xuống đây
+没想到	méixiǎngdào	không ngờ
 下去	xiàqù	xuống dưới (đi)
 上去	shàngqù	lên trên (đi)
 出来	chūlái	ra đây
@@ -169,18 +203,23 @@
 教室	jiàoshì	phòng học
 高中	gāozhōng	trường cấp ba
 开学	kāixué	khai giảng
+好人	hǎorén	người tốt
 教	jiāo	dạy	交
 题	tí	câu hỏi, đề
 词	cí	từ (ngôn ngữ)
 笔	bǐ	cây bút
+班	bān	ca làm việc
 本子	běnzi	quyển vở
 书包	shūbāo	cặp sách
 画	huà	vẽ
 懂	dǒng	hiểu
+下	xià	sau, tới
+大门	dàmén	cổng chính
 错	cuò	sai
 记得	jìde	nhớ
 忘	wàng	quên
 考	kǎo	thi, kiểm tra
+喝酒	hējiǔ	uống rượu
 考试	kǎoshì	kỳ thi, thi
 准备	zhǔnbèi	chuẩn bị
 次	cì	lần (lượng từ)
@@ -191,10 +230,12 @@
 手	shǒu	bàn tay
 眼睛	yǎnjing	con mắt
 疼	téng	đau
+赚钱	zhuànqián	kiếm tiền
 累	lèi	mệt
 药	yào	thuốc
 药店	yàodiàn	hiệu thuốc
 坏	huài	hỏng		kUcY
+一会	yíhuì	một lát
 舒服	shūfu	dễ chịu, thoải mái
 别	bié	đừng
 笑	xiào	cười
@@ -205,10 +246,13 @@
 爱好	àihào	sở thích
 跑	pǎo	chạy
 跑步	pǎobù	chạy bộ
+坏	huài	xấu, hư
 游泳	yóuyǒng	bơi lội
 游	yóu	bơi, du ngoạn
 球	qiú	quả bóng
 足球	zúqiú	bóng đá
+下	xià	rơi (mưa, tuyết)
+生气了	shēngqìle	giận rồi
 篮球	lánqiú	bóng rổ
 踢	tī	đá (bóng)
 打	dǎ	đánh, chơi		g-CN
@@ -218,56 +262,9 @@
 鸟	niǎo	con chim
 上网	shàngwǎng	lên mạng
 网上	wǎngshang	trên mạng
+打	dǎ	gọi (điện thoại)
 有意思	yǒu yìsi	thú vị
 没意思	méi yìsi	chán, vô vị
 一会儿	yíhuìr	một lát
 爬山	páshān	leo núi
 熊猫	xióngmāo	gấu trúc
-# Chương 12: Mở rộng: Nhiều nghĩa
-开	kāi	nở (hoa)
-要	yào	sắp
-上	shàng	trước, vừa qua
-下	xià	sau, tới
-下	xià	rơi (mưa, tuyết)
-点	diǎn	một chút
-分	fēn	điểm (thi)
-对	duì	đôi, cặp
-看	kàn	khám (bệnh), thăm
-打	dǎ	gọi (điện thoại)
-包	bāo	gói, bọc
-班	bān	ca làm việc
-送	sòng	tiễn, đưa
-还是	háishi	vẫn, vẫn là
-坏	huài	xấu, hư
-离	lí	rời, xa
-回	huí	trả lời (thư, tin nhắn)
-正	zhèng	chính giữa, ngay thẳng
-# Chương 13: Mở rộng: Ăn uống và đồ dùng
-芒果	mángguǒ	quả xoài
-柠檬	níngméng	quả chanh
-胡萝卜	húluóbo	cà rốt
-烤鸭	kǎoyā	vịt quay
-肥皂	féizào	xà phòng
-# Chương 14: Mở rộng: Người và nơi chốn
-女孩子	nǚháizi	cô gái
-美女	měinǚ	người đẹp, mỹ nữ
-火车站	huǒchēzhàn	ga tàu hỏa
-游泳池	yóuyǒngchí	bể bơi
-# Chương 15: Mở rộng: Nói chuyện hằng ngày
-年轻人	niánqīngrén	người trẻ
-第一次	dìyīcì	lần đầu tiên
-看起来	kànqǐlái	trông có vẻ
-想要	xiǎngyào	muốn có
-一点点	yìdiǎndiǎn	một chút xíu
-街上	jiēshang	trên phố
-小镇	xiǎozhèn	thị trấn nhỏ
-长大	zhǎngdà	lớn lên, trưởng thành
-上次	shàngcì	lần trước
-没错	méicuò	đúng rồi, không sai
-没想到	méixiǎngdào	không ngờ
-好人	hǎorén	người tốt
-大门	dàmén	cổng chính
-喝酒	hējiǔ	uống rượu
-赚钱	zhuànqián	kiếm tiền
-一会	yíhuì	một lát
-生气了	shēngqìle	giận rồi

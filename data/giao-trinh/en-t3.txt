@@ -70,28 +70,6 @@ np: must have / may have + V3 ;; should have + V3
 chude: *
 cau: ~
 np: not only ... but also ;; either ... or / neither ... nor ;; the more ... the more
-# Mở rộng: Nhiều nghĩa
+# (chia vào các bài có sẵn)
 moi: 1
-chude: Mở rộng: Nhiều nghĩa
-cau: ~
-np: wish / if only + thì quá khứ ;; used to vs. would ;; see / hear / watch + O + V(-ing) ;; get + tính từ / so sánh hơn ;; allow / let / permit ;; It's worth + V-ing ;; can't help + V-ing
-# Mở rộng: Sức khỏe và đời sống
-moi: 1
-chude: Mở rộng: Sức khỏe và đời sống
-cau: ~
-np: It's no use / There's no point + V-ing ;; spend + thời gian / tiền + V-ing
-# Mở rộng: Mạng, công nghệ và giải trí
-moi: 1
-chude: Mở rộng: Mạng, công nghệ và giải trí
-cau: ~
-np: even if / even though
-# Mở rộng: Nhận xét và miêu tả
-moi: 1
-chude: Mở rộng: Nhận xét và miêu tả
-cau: ~
-np: until / not ... until
-# Mở rộng: Văn hóa và niềm tin
-moi: 1
-chude: Mở rộng: Văn hóa và niềm tin
-cau: ~
-np: neither / so + trợ động từ + S
+np: wish / if only + thì quá khứ ;; used to vs. would ;; see / hear / watch + O + V(-ing) ;; get + tính từ / so sánh hơn ;; allow / let / permit ;; It's worth + V-ing ;; can't help + V-ing ;; It's no use / There's no point + V-ing ;; spend + thời gian / tiền + V-ing ;; even if / even though ;; until / not ... until ;; neither / so + trợ động từ + S

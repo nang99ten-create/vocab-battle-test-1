@@ -122,17 +122,6 @@ np: 〜じみる ;; 〜ぐるみ ;; 〜にもほどがある ;; 〜をいいこ�
 chude: *
 cau: ~
 np: 〜ことこの上ない ;; 〜ないとも限らない ;; 〜てやまない ;; 〜（よ）うものなら
-# Mở rộng: Nhiều nghĩa
+# (chia vào các bài có sẵn)
 moi: 1
-chude: Mở rộng: Nhiều nghĩa
-cau: ~
-# Mở rộng: Tin tức và chính trị
-moi: 1
-chude: Mở rộng: Tin tức và chính trị
-cau: ~
-np: 〜とはいうものの ;; 〜を経て ;; 〜ずとも ;; 〜に限ったことではない ;; 〜も同然だ
-# Mở rộng: Từ nâng cao
-moi: 1
-chude: Mở rộng: Từ nâng cao
-cau: ~
-np: 〜いざとなると ;; 〜を前提に ;; 〜といわんばかりに
+np: 〜とはいうものの ;; 〜を経て ;; 〜ずとも ;; 〜に限ったことではない ;; 〜も同然だ ;; 〜いざとなると ;; 〜を前提に ;; 〜といわんばかりに

@@ -383,12 +383,12 @@ Would you mind closing the window?|Phiền bạn đóng cửa sổ được khô
 Prices are subject to change.|Giá có thể thay đổi.
 Parents were invited to visit the school.|Phụ huynh được mời đến thăm trường.
 Let me try.|Để tôi thử.
-#9 Mở rộng: ngữ pháp mới
+#9 Ngữ pháp tổng hợp
 My sister has two cats.|Chị tôi có hai con mèo.
 This umbrella is mine.|Cái ô này là của tôi.
 I've got a new phone.|Tôi có điện thoại mới.
 The children are playing outside.|Bọn trẻ đang chơi bên ngoài.
-#9 Mở rộng: từ mới
+#9 Từ vựng tổng hợp
 Here is your change.|Đây là tiền thừa của bạn.
 Wait a second, please.|Xin chờ một giây.
 The concert is free.|Buổi hòa nhạc miễn phí.
@@ -430,13 +430,13 @@ Raise your hand if you know.|Giơ tay lên nếu bạn biết.
 The puppy is sleeping.|Chú chó con đang ngủ.
 They won the final 2-1.|Họ thắng trận chung kết 2-1.
 The police are working on the case.|Cảnh sát đang điều tra vụ án.
-#10 Mở rộng: ngữ pháp mới
+#10 Ngữ pháp tổng hợp
 Their house is near the lake.|Nhà của họ ở gần hồ.
 How much is this jacket?|Cái áo khoác này bao nhiêu tiền?
 How often do you exercise?|Bạn tập thể dục bao lâu một lần?
 I drink coffee without sugar.|Tôi uống cà phê không đường.
 I can't find my keys.|Tôi không tìm thấy chìa khóa.
-#10 Mở rộng: từ mới
+#10 Từ vựng tổng hợp
 The house is in a bad state.|Ngôi nhà ở trong tình trạng tồi tệ.
 He scored the winning goal.|Anh ấy ghi bàn thắng quyết định.
 Certain foods make me sick.|Một số món ăn nào đó làm tôi khó chịu.
@@ -477,12 +477,12 @@ We need more capital to start a business.|Chúng tôi cần thêm vốn để kh
 I drank fresh coconut water.|Tôi uống nước dừa tươi.
 A bee is on the flower.|Một con ong đậu trên bông hoa.
 Mom touched my forehead.|Mẹ sờ trán tôi.
-#11 Mở rộng: ngữ pháp mới
+#11 Ngữ pháp tổng hợp
 Would you like some tea?|Bạn dùng chút trà nhé?
 I don't like spiders either.|Tôi cũng không thích nhện.
 The movie was quite good.|Bộ phim khá hay.
 The bank is between the cafe and the school.|Ngân hàng nằm giữa quán cà phê và trường học.
-#11 Mở rộng: từ mới
+#11 Từ vựng tổng hợp
 I eat toast every morning.|Sáng nào tôi cũng ăn bánh mì nướng.
 We heard a wolf at night.|Chúng tôi nghe thấy tiếng sói ban đêm.
 Grandma tells good stories.|Bà kể chuyện hay lắm.

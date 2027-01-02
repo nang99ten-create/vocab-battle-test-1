@@ -383,11 +383,11 @@
 犬[いぬ] は 怖くないです[こわくないです] よ 。|Con chó không đáng sợ đâu.
 大きい[おおきい] スクリーン で 映画[えいが] を 見たい[みたい] 。|Tôi muốn xem phim trên màn hình lớn.
 この 近く[ちかく] に 銀行[ぎんこう] は あります か 。|Gần đây có ngân hàng không?
-#9 Mở rộng: ngữ pháp mới
+#9 Ngữ pháp tổng hợp
 少し[すこし] 待ってもらえません[まってもらえません] か 。|Bạn đợi một chút được không ạ?
 食べすぎない[たべすぎない] よう に 気[き] を つけます 。|Tôi chú ý để không ăn quá nhiều.
 私[わたし] は コーヒー に します 。|Tôi chọn cà phê.
-#9 Mở rộng: từ mới
+#9 Từ vựng tổng hợp
 もう 一つ[ひとつ] ください 。|Cho tôi thêm một cái nữa.
 私[わたし] が 悪かったです[わるかったです] 。|Là tôi có lỗi.
 お金[おかね] が いります 。|Cần có tiền.
@@ -430,10 +430,10 @@
 細かい[こまかい] 説明[せつめい] が 必要[ひつよう] です 。|Cần giải thích chi tiết.
 少し[すこし] うかがって も いいです か 。|Tôi xin hỏi một chút được không ạ?
 失礼[しつれい] な こと を 言わないで[いわないで] 。|Đừng nói điều vô lễ.
-#10 Mở rộng: ngữ pháp mới
+#10 Ngữ pháp tổng hợp
 田中[たなか] さん は 来ない[こない] って 。|Nghe bảo anh Tanaka không đến.
 朝[あさ] ご飯[ごはん] を 食べず[たべず] に 学校[がっこう] へ 行った[いった] 。|Tôi đến trường mà không ăn sáng.
-#10 Mở rộng: từ mới
+#10 Từ vựng tổng hợp
 電気[でんき] を 点けてください[つけてください] 。|Hãy bật đèn lên.
 これ しか 道[みち] が ない 。|Chỉ còn hướng đi này.
 この アプリ は 便利[べんり] です 。|Ứng dụng này tiện lợi.

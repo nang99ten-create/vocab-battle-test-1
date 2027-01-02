@@ -13,6 +13,8 @@ Nghĩa là "cũng", thêm một thứ giống thứ trước|妹[いもうと] �
 # 〜の
 Nối hai danh từ, chỉ sở hữu hoặc thuộc về|これ は 先生[せんせい] の 車です[くるまです] 。|Đây là xe của thầy giáo.|Thầy giáo ở trong xe.|Đây là xe và thầy giáo.|Thầy giáo mua chiếc xe này.
 Thay cho danh từ đã nhắc tới, nghĩa là "cái"|赤い[あかい] の を ください 。|Cho tôi cái màu đỏ.|Tôi có cái màu đỏ.|Tôi không thích màu đỏ.|Hãy tô màu đỏ.
+# 〜な + danh từ
+Tính từ đuôi な đứng trước danh từ|ここ は 静か[しずか] な 町[まち] です 。|Đây là thị trấn yên tĩnh.|Thị trấn này không yên tĩnh.|Thị trấn đã trở nên yên tĩnh.|Đây có phải thị trấn yên tĩnh không?
 # これ・それ・あれ
 Chỉ đồ vật theo khoảng cách với người nói, người nghe|それ は 何です[なんです] か 。|Cái đó (gần bạn) là gì?|Cái này (gần tôi) là gì?|Cái kia (xa cả hai) là gì?|Cái nào vậy?
 # 〜ね
@@ -21,6 +23,8 @@ Tìm sự đồng tình của người nghe ở cuối câu|今日[きょう] �
 Chỉ nơi chốn theo khoảng cách|トイレ は あそこです 。|Nhà vệ sinh ở đằng kia.|Nhà vệ sinh ở đây.|Nhà vệ sinh ở đâu?|Ở đằng kia không có nhà vệ sinh.
 # 〜をください
 Xin hoặc mua một thứ|コーヒー を ください 。|Cho tôi cà phê.|Tôi uống cà phê rồi.|Bạn có cà phê không?|Tôi mời bạn cà phê.
+# 〜い + danh từ
+Tính từ đuôi い đứng trước danh từ|大きい[おおきい] 犬[いぬ] が います 。|Có một con chó to.|Con chó không to.|Con chó đã to lên.|Có nhiều con chó.
 # 〜ます
 Nói lịch sự về thói quen hoặc việc sẽ làm|毎朝[まいあさ] コーヒー を 飲みます[のみます] 。|Mỗi sáng tôi uống cà phê.|Sáng nay tôi đã uống cà phê.|Mỗi sáng tôi không uống cà phê.|Tôi đang uống cà phê.
 # 〜ません
@@ -43,6 +47,8 @@ Liệt kê đầy đủ các danh từ, nghĩa là "và"|りんご と バナナ
 Nêu người cùng làm hành động|母[はは] と 買い物[かいもの] に 行きます[いきます] 。|Tôi đi mua sắm với mẹ.|Mẹ tôi đi mua sắm.|Tôi mua quà cho mẹ.|Tôi và mẹ không đi mua sắm.
 # 〜でした
 Khẳng định trong quá khứ của danh từ, tính từ đuôi な|昨日[きのう] は 雨でした[あめでした] 。|Hôm qua trời mưa.|Hôm nay trời mưa.|Hôm qua trời không mưa.|Ngày mai trời mưa.
+# 〜つ・〜人・〜枚 (đếm)
+Đếm đồ vật, người, vật mỏng|卵[たまご] を 三つ[みっつ] ください 。|Cho tôi ba quả trứng.|Cho tôi quả trứng thứ ba.|Tôi có ba quả trứng.|Cho tôi trứng lúc ba giờ.
 # 〜を
 Đánh dấu vật chịu tác động của hành động|パン を 食べます[たべます] 。|Tôi ăn bánh mì.|Tôi mua bánh mì.|Tôi thích bánh mì.|Tôi làm bánh mì.
 Nêu nơi đi qua, rời khỏi|公園[こうえん] を 歩きます[あるきます] 。|Tôi đi bộ qua công viên.|Tôi đi đến công viên.|Tôi ngồi ở công viên.|Tôi chạy về từ công viên.
@@ -68,6 +74,8 @@ Việc đến giờ vẫn chưa xảy ra|まだ 昼ご飯[ひるごはん] を �
 Báo cho người nghe điều họ chưa biết ở cuối câu|この 映画[えいが] は 面白いです[おもしろいです] よ 。|Phim này hay đấy.|Phim này có hay không?|Phim này hay nhỉ.|Phim này không hay.
 # 〜くない・〜かった
 Chia phủ định và quá khứ của tính từ đuôi い|昨日[きのう] の 試験[しけん] は 難しく[むずかしく] なかったです 。|Bài thi hôm qua không khó.|Bài thi hôm qua rất khó.|Bài thi hôm nay không khó.|Bài thi ngày mai sẽ khó.
+# 〜じゃない
+Phủ định của danh từ, tính từ な (thân mật)|これ は 私[わたし] の 傘[かさ] じゃ ない 。|Đây không phải ô của tôi.|Đây là ô của tôi.|Ô của tôi đâu rồi?|Tôi không có ô.
 # あまり〜ない
 Mức độ không nhiều, không ... lắm|この 本[ほん] は あまり 面白く[おもしろく] ないです 。|Quyển sách này không hay lắm.|Quyển sách này rất hay.|Quyển sách này hoàn toàn không hay.|Quyển sách này khá hay.
 # 〜が好き
@@ -86,6 +94,8 @@ Nối hai vế trái ngược nhau, nghĩa là "nhưng"|この 店[みせ] は �
 Liệt kê vài thứ tiêu biểu trong nhiều thứ|かばん に 本[ほん] や ペン が あります 。|Trong cặp có sách, bút và vài thứ khác.|Trong cặp chỉ có sách và bút.|Trong cặp có sách hoặc bút.|Trong cặp không có sách và bút.
 # 〜だけ
 Giới hạn, nghĩa là "chỉ"|一[ひと] つ だけ 買いました[かいました] 。|Tôi chỉ mua một cái.|Tôi mua thêm một cái.|Tôi mua cả một đống.|Tôi không mua cái nào.
+# いつ・どこ・だれ・何
+Từ để hỏi khi nào, ở đâu, ai, cái gì|試験[しけん] は いつです か 。|Khi nào thi?|Thi ở đâu?|Hôm nay ai thi?|Bạn có thi không?
 # 何も・誰も〜ない
 Phủ định toàn bộ: không gì, không ai|今朝[けさ] は 何[なに] も 食べませんでした[たべませんでした] 。|Sáng nay tôi không ăn gì cả.|Sáng nay tôi ăn mọi thứ.|Sáng nay tôi đã ăn gì đó.|Sáng nay bạn ăn gì?
 # 〜より
@@ -96,6 +106,8 @@ Nêu rõ bên nào hơn khi so sánh hai thứ|電車[でんしゃ] の ほう �
 Hỏi trong hai thứ thì thứ nào hơn|犬[いぬ] と 猫[ねこ] と どちら が 好きです[すきです] か 。|Chó và mèo, bạn thích con nào hơn?|Bạn thích cả chó và mèo à?|Bạn có nuôi chó hay mèo không?|Con nào là chó, con nào là mèo?
 # 〜の中で〜がいちばん
 Nêu thứ nhất trong một nhóm từ ba thứ trở lên|果物[くだもの] の 中[なか] で りんご が いちばん 好きです[すきです] 。|Trong các loại quả tôi thích táo nhất.|Tôi thích mọi loại quả kể cả táo.|Tôi thích táo hơn nho.|Trong các loại quả chỉ có táo là ngon.
+# どうやって
+Hỏi bằng cách nào|駅[えき] まで どう やって行きます[やっていきます] か 。|Đi đến ga bằng cách nào?|Đi đến ga lúc nào?|Vì sao đi đến ga?|Ga ở đâu?
 # 〜がほしい
 Nói thứ bản thân muốn có|新しい[あたらしい] 車[くるま] が ほしいです 。|Tôi muốn có xe mới.|Tôi có xe mới.|Tôi muốn lái xe mới.|Tôi đã mua xe mới.
 # 〜たい
@@ -115,6 +127,8 @@ Trạng thái kéo dài sau khi việc đã xảy ra|兄[あに] は 結婚[け�
 Cho phép hoặc xin phép làm gì|ここ に 座っ[すわっ] て も いいです か 。|Tôi ngồi đây được không?|Tôi phải ngồi đây à?|Hãy ngồi đây đi.|Ai ngồi ở đây vậy?
 # 〜てはいけない
 Cấm làm gì|ここ で たばこ を 吸っ[すっ] て は いけません 。|Không được hút thuốc ở đây.|Ở đây hút thuốc được.|Không cần hút thuốc ở đây.|Không ai hút thuốc ở đây.
+# いくら・いくつ
+Hỏi giá tiền, số lượng hoặc tuổi|この 時計[とけい] は いくら です か 。|Cái đồng hồ này bao nhiêu tiền?|Có mấy cái đồng hồ?|Cái đồng hồ này của ai?|Cái đồng hồ này to chừng nào?
 # 〜て
 Nối các hành động theo thứ tự trước sau|朝[あさ] 起き[おき] て 、 顔[かお] を 洗います[あらいます] 。|Sáng tôi dậy rồi rửa mặt.|Tôi rửa mặt trước khi dậy.|Tôi vừa ngủ vừa rửa mặt.|Sáng tôi dậy mà không rửa mặt.
 # 〜てから
@@ -127,6 +141,8 @@ Yêu cầu ai đừng làm gì|ここ で 写真[しゃしん] を 撮らない[
 Bắt buộc phải làm gì|薬[くすり] を 飲まなけれ[のまなけれ] ば なりません 。|Tôi phải uống thuốc.|Tôi không được uống thuốc.|Tôi không cần uống thuốc.|Tôi đã uống thuốc.
 # 〜なくてもいい
 Không cần thiết phải làm|明日[あした] は 来なく[こなく] て も いいです 。|Ngày mai không cần đến cũng được.|Ngày mai không được đến.|Ngày mai phải đến.|Ngày mai đến cũng được.
+# とても・ちょっと
+Chỉ mức độ: rất, hơi|今日[きょう] は ちょっと 寒いです[さむいです] 。|Hôm nay hơi lạnh.|Hôm nay rất lạnh.|Hôm nay không lạnh.|Hôm nay lạnh nhất.
 # 〜前に
 Làm việc này trước việc kia|寝る[ねる] 前[まえ] に 歯[は] を 磨きます[みがきます] 。|Tôi đánh răng trước khi ngủ.|Tôi đánh răng sau khi ngủ dậy.|Tôi ngủ trước khi đánh răng.|Tôi ngủ mà không đánh răng.
 # 〜後で
@@ -145,19 +161,3 @@ Nêu sự thay đổi trạng thái|暗く[くらく] なりました 。|Trời
 Giới thiệu tên của người, vật|「 さくら 」 と いう 店[みせ] を 知っ[しっ] て います か 。|Bạn có biết quán tên là "Sakura" không?|Bạn đã đến quán ngắm hoa anh đào chưa?|Bạn nói gì về quán "Sakura"?|Quán này có hoa anh đào không?
 # 〜でしょう
 Phỏng đoán lịch sự về điều chưa chắc|明日[あした] は 雪[ゆき] が 降るでしょう[ふるでしょう] 。|Ngày mai có lẽ tuyết rơi.|Ngày mai chắc chắn không có tuyết.|Hôm qua có tuyết rơi.|Ngày mai có tuyết không?
-# 〜な + danh từ
-Tính từ đuôi な đứng trước danh từ|ここ は 静か[しずか] な 町[まち] です 。|Đây là thị trấn yên tĩnh.|Thị trấn này không yên tĩnh.|Thị trấn đã trở nên yên tĩnh.|Đây có phải thị trấn yên tĩnh không?
-# 〜い + danh từ
-Tính từ đuôi い đứng trước danh từ|大きい[おおきい] 犬[いぬ] が います 。|Có một con chó to.|Con chó không to.|Con chó đã to lên.|Có nhiều con chó.
-# 〜つ・〜人・〜枚 (đếm)
-Đếm đồ vật, người, vật mỏng|卵[たまご] を 三つ[みっつ] ください 。|Cho tôi ba quả trứng.|Cho tôi quả trứng thứ ba.|Tôi có ba quả trứng.|Cho tôi trứng lúc ba giờ.
-# 〜じゃない
-Phủ định của danh từ, tính từ な (thân mật)|これ は 私[わたし] の 傘[かさ] じゃ ない 。|Đây không phải ô của tôi.|Đây là ô của tôi.|Ô của tôi đâu rồi?|Tôi không có ô.
-# いつ・どこ・だれ・何
-Từ để hỏi khi nào, ở đâu, ai, cái gì|試験[しけん] は いつです か 。|Khi nào thi?|Thi ở đâu?|Hôm nay ai thi?|Bạn có thi không?
-# どうやって
-Hỏi bằng cách nào|駅[えき] まで どう やって行きます[やっていきます] か 。|Đi đến ga bằng cách nào?|Đi đến ga lúc nào?|Vì sao đi đến ga?|Ga ở đâu?
-# いくら・いくつ
-Hỏi giá tiền, số lượng hoặc tuổi|この 時計[とけい] は いくら です か 。|Cái đồng hồ này bao nhiêu tiền?|Có mấy cái đồng hồ?|Cái đồng hồ này của ai?|Cái đồng hồ này to chừng nào?
-# とても・ちょっと
-Chỉ mức độ: rất, hơi|今日[きょう] は ちょっと 寒いです[さむいです] 。|Hôm nay hơi lạnh.|Hôm nay rất lạnh.|Hôm nay không lạnh.|Hôm nay lạnh nhất.

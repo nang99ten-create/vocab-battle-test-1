@@ -383,12 +383,12 @@
 散歩[さんぽ] の ついで に 、 手紙[てがみ] を 出した[だした] 。|Nhân tiện đi dạo tôi gửi thư luôn.
 会議[かいぎ] の 前[まえ] に 資料[しりょう] を 準備[じゅんび] しておきます 。|Tôi chuẩn bị sẵn tài liệu trước cuộc họp.
 今[いま] の 説明[せつめい] で 、 何[なに] か ご不明[ごふめい] な 点[てん] は あります か 。|Phần giải thích vừa rồi có chỗ nào chưa rõ không?
-#9 Mở rộng: ngữ pháp mới
+#9 Ngữ pháp tổng hợp
 地図[ちず] に したがって 進んでください[すすんでください] 。|Hãy đi theo bản đồ.
 年[とし] を 取る[とる] に従い[にしたがい] 、 体[からだ] が 弱く[よわく] なる 。|Càng lớn tuổi, cơ thể càng yếu đi.
 雨[あめ] が 降った[ふった] と みえて 、 道[みち] が 濡れている[ぬれている] 。|Xem chừng vừa mưa, đường ướt cả.
 先輩[せんぱい] の 頼み[たのみ] だ から 、 行かない[いかない] わけ に は いかない 。|Đàn anh nhờ nên tôi không thể không đi.
-#9 Mở rộng: từ mới
+#9 Từ vựng tổng hợp
 買い物[かいもの] に 付き合ってくれる[つきあってくれる] ？|Đi cùng tôi mua sắm được không?
 予定[よてい] が 詰まっている[つまっている] 。|Lịch trình kín mít.
 勇気[ゆうき] が 湧いてきた[わいてきた] 。|Lòng dũng cảm dâng lên.
@@ -430,11 +430,11 @@
 銀行[ぎんこう] で 口座[こうざ] を 開いた[ひらいた] 。|Tôi mở tài khoản ở ngân hàng.
 祖父[そふ] は 年金[ねんきん] で 暮らしている[くらしている] 。|Ông tôi sống bằng lương hưu.
 パソコン が 起動[きどう] しない 。|Máy tính không khởi động.
-#10 Mở rộng: ngữ pháp mới
+#10 Ngữ pháp tổng hợp
 いつか 世界[せかい] を 旅[たび] したい もの だ 。|Mong một ngày nào đó được du lịch thế giới.
 彼[かれ] は 厳しい[きびしい] 一方[いっぽう] で 、 優しい[やさしい] ところ も ある 。|Anh ấy nghiêm khắc nhưng mặt khác cũng có lúc dịu dàng.
 笑っている[わらっている] ところ を 見る[みる] と 、 合格[ごうかく] した の だろ う 。|Thấy đang cười thế kia thì chắc là đỗ rồi.
-#10 Mở rộng: từ mới
+#10 Từ vựng tổng hợp
 掲示板[けいじばん] に 名前[なまえ] が ある 。|Trên bảng thông báo có tên.
 ビザ を 更新[こうしん] した 。|Tôi đã gia hạn visa.
 画像[がぞう] を 保存[ほぞん] する 。|Lưu hình ảnh.

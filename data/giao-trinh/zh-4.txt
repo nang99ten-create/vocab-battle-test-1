@@ -90,22 +90,6 @@ np: 得了・不了 ;; X 是 X，就是……
 chude: *
 cau: ~
 np: 数词 + 来 + 量词 ;; 分之 ;; 左右
-# Mở rộng: Nhiều nghĩa
+# (chia vào các bài có sẵn)
 moi: 1
-chude: Mở rộng: Nhiều nghĩa
-cau: ~
-np: 并 + 不/没 ;; 到处都是 ;; 敢 + động từ ;; 以为 ;; 趁 ;; 偶尔
-# Mở rộng: Nhà cửa và công việc nhà
-moi: 1
-chude: Mở rộng: Nhà cửa và công việc nhà
-cau: ~
-# Mở rộng: Con vật và thiên nhiên
-moi: 1
-chude: Mở rộng: Con vật và thiên nhiên
-cau: ~
-np: 受不了
-# Mở rộng: Đời sống và con người
-moi: 1
-chude: Mở rộng: Đời sống và con người
-cau: ~
-np: 看来 ;; 除非
+np: 并 + 不/没 ;; 到处都是 ;; 敢 + động từ ;; 以为 ;; 趁 ;; 偶尔 ;; 受不了 ;; 看来 ;; 除非

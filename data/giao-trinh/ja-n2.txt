@@ -114,18 +114,6 @@ np: 〜からすると・〜から見ると ;; 〜はともかく ;; 〜抜き�
 chude: *
 cau: ~
 np: 〜まい ;; 〜もかまわず ;; 〜っこない ;; 〜ずに済む
-# Mở rộng: Nhiều nghĩa
+# (chia vào các bài có sẵn)
 moi: 1
-chude: Mở rộng: Nhiều nghĩa
-cau: ~
-np: 〜に従い ;; 〜ないわけにはいかない ;; 〜とみえて・〜とみえる
-# Mở rộng: Công việc và xã hội
-moi: 1
-chude: Mở rộng: Công việc và xã hội
-cau: ~
-np: 〜一方（で） ;; 〜にしたがって
-# Mở rộng: Khoa học và sức khỏe
-moi: 1
-chude: Mở rộng: Khoa học và sức khỏe
-cau: ~
-np: 〜たいものだ ;; 〜ところを見ると
+np: 〜に従い ;; 〜ないわけにはいかない ;; 〜とみえて・〜とみえる ;; 〜一方（で） ;; 〜にしたがって ;; 〜たいものだ ;; 〜ところを見ると

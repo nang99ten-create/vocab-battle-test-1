@@ -78,13 +78,6 @@ np: 〜たことがある ;; 〜たり〜たりする ;; 〜くなる・にな�
 tu: @Câu nói hằng ngày @*
 cau: *
 np: 〜という ;; 〜でしょう
-# Mở rộng: Nhiều nghĩa
+# (chia vào các bài có sẵn)
 moi: 1
-chude: Mở rộng: Nhiều nghĩa
-cau: ~
-np: 〜な + danh từ ;; 〜い + danh từ ;; 〜つ・〜人・〜枚 (đếm) ;; 〜じゃない
-# Mở rộng: Đồ ăn và con vật
-moi: 1
-chude: Mở rộng: Đồ ăn và con vật
-cau: ~
-np: いつ・どこ・だれ・何 ;; どうやって ;; いくら・いくつ ;; とても・ちょっと
+np: 〜な + danh từ ;; 〜い + danh từ ;; 〜つ・〜人・〜枚 (đếm) ;; 〜じゃない ;; いつ・どこ・だれ・何 ;; どうやって ;; いくら・いくつ ;; とても・ちょっと
