@@ -69,3 +69,9 @@ Người dùng muốn đẹp như Stardew Valley (học cách vẽ, không chép
 - `nt-dat.js`: làng (x từ 74) bày lại từ đầu, đường uốn (`PHO`), thác, suối, hồ (`THAC`, `SUOI`, `HO`), vách đá loại đất 8. Nông trại (x dưới 64) giữ nguyên chỗ. Luật bày đồ ghi ngay trên hàm `lap()`, bộ kiểm thử `nong-trai-test.cjs` giữ luật đó: không ô nào chui vào rồi kẹt, không cây cùng loài đứng gần nhau, không đồ giữa đường, 32 nhà 32 dáng.
 - Đồ soạn tay vướng chỗ thì tự dời sang ô gần nhất; `lap().HONG` liệt kê món không đặt được.
 - Thứ tự nạp tệp: `ban-sung-mo.js` nạp theo nhóm, trong một nhóm không đảm bảo thứ tự, nên tệp nào cần tệp khác thì phải ở nhóm sau.
+
+# Cây quê nhà và góc trò chơi (03/01/2027)
+- 50 nông sản thêm ở cuối `nt-cay.js` (bảng `VIET`, có `ve: 'vn'`), nay đủ 411 loại. Vẽ ở `nt-cayviet.js`: mỗi kiểu một hàm `V[kiểu]`, khung cắt hình túi ở `O[kiểu]`. Thêm cây: một dòng trong `VIET` và một hàm vẽ.
+- `nt-tro.js` (`NTTro(G)`, `G.TROG`): 14 trò, mở bằng nút tay cầm hoặc phím G. Khung vẽ 320×180, phóng 3 lần nên hình vẫn là pixel còn chữ thì nét. Thưởng đủ ở lượt đầu mỗi ngày, 3 trò của ngày gấp đôi, từ 2 sao tặng hạt `VIET`. Lưu ở `S.tr9`.
+- Trò mới: thêm vào `T` với `tu` (bộ tự chơi). Bài thử `tools/tests/nong-trai-tro-browser-test.cjs` bắt buộc tự chơi được 3 sao và để yên thì 0 sao.
+- Hai trò ôn từ (`cho`, `domdom`) lấy từ bằng `G.boDe` và ghi kết quả vào sổ từ như hòm thư.
