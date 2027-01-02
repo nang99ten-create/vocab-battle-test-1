@@ -3,6 +3,7 @@
   'use strict';
   const KD = window.KD, v = KD.v2, N = KD.NHANH, V = KD.VIEC, chen = (n, sau) => { const i = N.findIndex(q => q.id === sau); N.splice(i + 1, 0, n); };
   chen({ id: 'gd', ten: v('Điện trong nhà mình', '自宅の電気'), ta: v('Những việc nhà nào cũng gặp: thay bóng, thay ổ cắm, sửa quạt, máy lạnh, bình nóng lạnh. Lần đầu chọn "Dẫn từng bước", lần sau chọn "Tự làm".', 'どの家にもある作業:電球、コンセント、扇風機、エアコン、給湯器。初回は「手順ガイド」、次は「自力」で。') }, 'hv');
+  N.push({ id: 'cad', ten: v('CAD điện', '電気CAD'), ta: v('Học vẽ bằng lệnh giống AutoCAD từ con số 0: nét, chép, cắt, lớp, ký hiệu, rồi vẽ mạch, mặt bằng, bố trí tủ. Máy đọc nét vẽ để chấm. Cuối nhánh là bài tìm lỗi bản vẽ người khác. Vẽ xong tải được file DXF.', 'AutoCADと同じコマンドで基礎から。回路図、平面図、盤配置を描き、図面の誤り探しも。DXF保存可。') });
   N.push({ id: 'sn', nhom: 'sc', ten: v('Sự cố nhà dân, tòa nhà', '事故:住宅・ビル'), ta: v('Mỗi vụ là một cuộc gọi. Tự chọn đo cái gì, kết luận nguyên nhân rồi chọn cách xử lý. Đo đúng chỗ thì nhanh, đo mò thì mất điểm.', '電話を受け、何を測るか自分で選び、原因と対処を決めます。無駄な測定は減点。') });
   const SC9 = (id, a, b, c, d) => N.push({ id, nhom: 'sc', ten: v(a, b), ta: v(c, d) });
   SC9('sx', 'Sự cố nhà máy', '事故:工場', 'Động cơ, tủ điện, biến tần, sóng hài, an toàn máy.', 'モーター、盤、インバータ、高調波、機械安全。');
