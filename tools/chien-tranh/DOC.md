@@ -6,6 +6,9 @@ Mở bằng `moChienTranh()` (nút `data-game="chientranh"`). Chỉ tải khi b�
 | chien-tranh.js, ct.css | bảng đầu, chọn vai, điều khiển, máy quay, khung ngắm, vòng lặp, thắng thua |
 | ct-noi.js | câu bộ đàm 3 thứ tiếng, nghe và chấm. Thêm câu ở `LENH`, `BAO`; viết `chữ[cách đọc]`, mỗi từ cách nhau một dấu cách |
 | ct-quan.js, ct-trum.js | trí khôn lính, xe, máy bay, chỉ huy phe; 5 trùm |
+| ct-dong.js | đám đông: vài trăm lính mỗi bên (`u.dong`, nằm trong `G.dong.ds`, không nằm trong `G.quan`), vẽ bằng hoạt ảnh nướng sẵn, làn tiến quân, chỗ nấp, leo nhà |
+| ct-tran.js | `CT.taoPha` nhà ghép mảng vỡ được (`W.pha`), `CT.nhaPha` nhà có cầu thang, `CT.chienDia` hào, lô cốt, răng rồng quanh mỗi điểm |
+| ct-tap.js | phòng tập: tiêm kích, trực thăng, drone, pháo |
 | ct-dan.js | đường đạn, tên lửa, nổ, sát thương, pháo kích |
 | ct-linh.js, ct-xe.js, ct-bay.js | súng (`SUNG`), xe và pháo (`XE`), máy bay và UAV (`BAY`). Thông số nằm ngay trong bảng |
 | ct-tac.js, ct-sung.js | nặn hình mềm (`CT.tac`) và khối cứng vát cạnh (`CT.Gom`); 14 khẩu súng chi tiết `CT.DUNG`, tay người chơi |
@@ -13,6 +16,9 @@ Mở bằng `moChienTranh()` (nút `data-game="chientranh"`). Chỉ tải khi b�
 | ct-map.js, ct-hp.js, ct-nha.js, ct-them.js, ct-dat.js | hai bản đồ, công trình Hải Phòng, nhà cửa, địa hình, cây cỏ, trời |
 | ct-goc.js, ct-anh.js, ct-hat.js, ct-am.js | dựng khối và sơn, xử lý ảnh, khói lửa, âm thanh |
 
+- Luật: mỗi lúc chỉ tranh một điểm `G.kt`; `G.diem[k].tl` từ -1 (ta) tới 1 (địch). `G.che`: 'chiem', 'diet' (1.000 đấu 1.000), 'khong', 'tap'. Mất xe thì chờ `CT.hoiXe(id)` giây.
+- Phím: E lên xuống xe, U thả UAV rồi về, Y "đánh vào đây", T bộ đàm, Tab bản đồ lớn. Máy bay: R đổi mục tiêu, F tự bám, 1 tới 5 vũ khí, C tắt máy rơi, Z lộn né, X mồi bẫy. Pháo: A D hướng, W S góc, giữ chuột trái lấy lực.
+- Rời trận thì `boTran` dọn sạch; texture hay khung xương tạo riêng phải bỏ vào `CT.rac`.
 - Đồ họa 3 mức `CT.muc` 0, 1, 2 tự chọn theo máy; nét tự hạ theo tốc độ khung (BSHinh.giuNet).
 - Lưu ở khóa `vbct`. Thêm tệp mới thì khai ở `ban-sung-mo.js` và danh sách trong `tools/build_cf.js`.
 - Thử: `tools/tests/chien-tranh-browser-test.cjs`. Xem mô hình: `tools/chien-tranh/thu/xem.cjs`. Cờ thử: `__ctdung` (tắt vòng lặp), `__ctmuc`, `__ctcham`, `__cttrum`; tay cầm thử `ChienTranh._thu`.

@@ -45,7 +45,7 @@ window.CT = {};
     het() { this.M = null; return this; }
     /* hộp tâm (x,y,z), hoa văn tính theo mét. bo: bỏ mặt nào (chuỗi 'd' đáy, 't' trên) */
     hop(m, x, y, z, w, h, d, mau = '#fff0', ry = 0, rx = 0, rz = 0, bo = '') {
-      if (this.vat && !bo && CT.muc && min(w, h, d) > .03 && max(w, h, d) > .12) return this.geo(m, CT.Gom.hop(w, h, d, min(this.vat, min(w, h, d) * .24)), x, y, z, mau === '#fff0' ? '#ffffff' : mau, ry, rx, rz);
+      if (this.vat && !CT.NHE && !bo && CT.muc && min(w, h, d) > .03 && max(w, h, d) > .12) return this.geo(m, CT.Gom.hop(w, h, d, min(this.vat, min(w, h, d) * .24)), x, y, z, mau === '#fff0' ? '#ffffff' : mau, ry, rx, rz);
       const b = this.lay(m), c = mau3(mau === '#fff0' ? '#ffffff' : mau), s = [w / 2, h / 2, d / 2]; let E = null;
       if (ry || rx || rz || this.M) { tam.compose(tv.set(x, y, z), tq.setFromEuler(te.set(rx, ry, rz, 'YXZ')), ts.set(1, 1, 1)); if (this.M) tam.premultiply(this.M); E = tam.elements; }
       for (let f = 0; f < 6; f++) {
@@ -111,11 +111,11 @@ window.CT = {};
   CT.son = function (C, o = {}) {
     const n9 = CT.muc > 1 ? 1024 : CT.muc ? 512 : 256, t = CT.hoaSon || (CT.hoaSon = CT.chatLieu(n9, (u, v) => { const a = fbmL(u, v, 8, 4, 51), b = fbmL(u, v, 90, 2, 61), x = muot(.69, .75, fbmL(u * 1, v, 26, 3, 71)), g1 = min(abs((u * 4) % 1 - .5), 9), ke = (k, w) => 1 - muot(0, w, abs(((k % 1) + 1) % 1 - .5)), s1 = max(ke(v * 2 + .5, .007), ke(u * 2 + .5 + (floor(v * 2) % 2) * .31, .007)), bu = (() => { const x9 = (u * 16) % 1 - .5, y9 = (v * 2) % 1 - .07; return hypot(x9 / 16, y9 / 2) < .0062 ? 1 : 0; })(), xu = muot(.74, .78, fbmL(u * 1, v * 9 % 1, 14, 3, 81)) * .6, s = .9 + a * .07 + b * .06 - xu * .08; void g1; void s1; void bu; return [b * .22 + a * .5 - x * .12, s, s, s, .52 + a * .22 + b * .12 - x * .14, x * .4]; }, 1.7));
     if (!rong3) { rong3 = new T.Data3DTexture(new Uint8Array([110]), 1, 1, 1); rong3.format = T.RedFormat; rong3.needsUpdate = true; }
-    const m = new T.MeshStandardMaterial({ map: t.map, normalMap: t.normalMap, roughnessMap: t.roughnessMap, vertexColors: true, roughness: o.nham ?? 1, metalness: o.kim ?? .3, envMapIntensity: o.env ?? .8 }), K = o.chung || { chay: { value: 0 }, nhiet: CT.nhiet, nong: { value: o.nong ?? .9 } }, kh = o.kh, U = { ...K, c1: { value: new Color(C[0]) }, c2: { value: new Color(C[1]) }, c3: { value: new Color(C[2]) }, co: { value: o.co || .55 }, bui: { value: o.bui ?? .55 }, mbui: { value: new Color(o.mbui || '#5d4c38') }, duong: { value: o.duong || 0 }, day: { value: o.day || 0 }, kh: { value: kh ? kh.t : rong3 }, khM: { value: kh ? kh.mn : new V3() }, khC: { value: kh ? kh.co : new V3(1, 1, 1) }, coKh: { value: kh ? 1 : 0 }, xuoc: { value: o.xuoc ?? 1 }, khV: { value: kh ? kh.v : .05 } };
+    const m = new T.MeshStandardMaterial({ map: t.map, normalMap: t.normalMap, roughnessMap: t.roughnessMap, vertexColors: true, roughness: o.nham ?? 1, metalness: o.kim ?? .3, envMapIntensity: o.env ?? .8 }), K = o.chung || { chay: { value: 0 }, nhiet: CT.nhiet, nong: { value: o.nong ?? .9 } }, kh = o.kh, U = { ...K, doL: K.doL || (K.doL = { value: 0 }), c1: { value: new Color(C[0]) }, c2: { value: new Color(C[1]) }, c3: { value: new Color(C[2]) }, co: { value: o.co || .55 }, bui: { value: o.bui ?? .55 }, mbui: { value: new Color(o.mbui || '#5d4c38') }, duong: { value: o.duong || 0 }, day: { value: o.day || 0 }, kh: { value: kh ? kh.t : rong3 }, khM: { value: kh ? kh.mn : new V3() }, khC: { value: kh ? kh.co : new V3(1, 1, 1) }, coKh: { value: kh ? 1 : 0 }, xuoc: { value: o.xuoc ?? 1 }, khV: { value: kh ? kh.v : .05 } };
     m.userData.U = U; m.userData.K = K; m.onBeforeCompile = s => { Object.assign(s.uniforms, U);
       s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vO,vNo;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvO=position;vNo=normal;');
       s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>
-varying vec3 vO,vNo;uniform highp sampler3D kh;uniform vec3 c1,c2,c3,mbui,khM,khC;uniform float co,bui,chay,nhiet,nong,duong,day,coKh,xuoc,khV;float gAo,gKim,gBan,gTr;vec3 gTn;uniform mat3 normalMatrix;
+varying vec3 vO,vNo;uniform highp sampler3D kh;uniform vec3 c1,c2,c3,mbui,khM,khC;uniform float doL,co,bui,chay,nhiet,nong,duong,day,coKh,xuoc,khV;float gAo,gKim,gBan,gTr;vec3 gTn;uniform mat3 normalMatrix;
 float hb(vec3 p){return fract(sin(dot(p,vec3(127.1,311.7,74.7)))*43758.5453);}
 float nb(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(mix(hb(i),hb(i+vec3(1,0,0)),f.x),mix(hb(i+vec3(0,1,0)),hb(i+vec3(1,1,0)),f.x),f.y),mix(mix(hb(i+vec3(0,0,1)),hb(i+vec3(1,0,1)),f.x),mix(hb(i+vec3(0,1,1)),hb(i+vec3(1,1,1)),f.x),f.y),f.z);}
 float K9(vec3 p,float l){return textureLod(kh,(p-khM)/khC,l).r;}`)
@@ -128,6 +128,6 @@ diffuseColor.rgb=mix(diffuseColor.rgb,mbui*(.55+.7*nb(vO*9.)),bd*.8);diffuseColo
         .replace('#include <normal_fragment_begin>', '#include <normal_fragment_begin>\nif(gTr>0.)normal=normalize(mix(normal,normalize(normalMatrix*gTn),gTr));').replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\nroughnessFactor=clamp(mix(roughnessFactor,.3,gKim)+gBan*.35+chay*.3,.08,1.);')
         .replace('#include <metalnessmap_fragment>', '#include <metalnessmap_fragment>\nmetalnessFactor=mix(metalnessFactor,.95,gKim)*(1.-gBan)*(1.-chay);')
         .replace('#include <aomap_fragment>', '#include <aomap_fragment>\nreflectedLight.indirectDiffuse*=gAo;reflectedLight.indirectSpecular*=gAo*gAo;')
-        .replace('#include <dithering_fragment>', 'if(nhiet>0.)gl_FragColor.rgb=mix(gl_FragColor.rgb,vec3(nong*(.75+.25*nb(vO*2.))),nhiet);\n#include <dithering_fragment>'); }; m.customProgramCacheKey = () => 'ctson4'; return m;
+        .replace('#include <dithering_fragment>', 'if(doL>0.)gl_FragColor.rgb=mix(gl_FragColor.rgb,vec3(1.9,.1,.05)*(.45+dot(gl_FragColor.rgb,vec3(.5))),doL);if(nhiet>0.)gl_FragColor.rgb=mix(gl_FragColor.rgb,vec3(nong*(.75+.25*nb(vO*2.))),nhiet);\n#include <dithering_fragment>'); }; m.customProgramCacheKey = () => 'ctson5'; return m;
   };
 })();

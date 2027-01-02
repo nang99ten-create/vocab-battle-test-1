@@ -106,15 +106,15 @@
 #ct .ct-nc{position:absolute;min-height:0;width:62px;height:62px;border-radius:50%;padding:0;font-size:12.5px;font-weight:700;line-height:1.1;text-align:center;background:#12170fa6;border:2px solid #f3efe466;touch-action:none}
 #ct .ct-nc.nhan{background:#ffc46bb3;color:#1c1508}
 #ct .ct-nc.ban{right:max(22px,env(safe-area-inset-right));bottom:84px;width:88px;height:88px;font-size:17px;background:#8a2a1ea6}
-#ct .ct-nc.ngam{right:120px;bottom:118px;width:70px;height:70px}
+#ct .ct-nc.ngam{right:120px;bottom:90px;width:70px;height:70px}
 #ct .ct-nc.nhay{right:26px;bottom:14px}
 #ct .ct-nc.ngoi{right:96px;bottom:14px}
 #ct .ct-nc.nap{right:166px;bottom:14px}
-#ct .ct-nc.luu{right:200px;bottom:84px}
+#ct .ct-nc.luu{right:200px;bottom:100px}
 #ct .ct-nc.doi{right:22px;bottom:182px}
-#ct .ct-nc.nhiet{right:92px;bottom:198px}
-#ct .ct-nc.moi{right:162px;bottom:198px}
-#ct .ct-nc.diem{right:232px;bottom:154px}
+#ct .ct-nc.nhiet{right:92px;bottom:182px}
+#ct .ct-nc.moi{right:162px;bottom:182px}
+#ct .ct-nc.diem{right:232px;bottom:182px}
 #ct .ct-nc.len{right:236px;bottom:14px}
 #ct .ct-nc.noi9{left:166px;bottom:24px;width:74px;height:74px;background:#40361fcc;border-color:var(--ho)}
 #ct .ct-nc.dung{right:16px;top:14px;width:46px;height:46px}
@@ -129,3 +129,18 @@
 @media (prefers-reduced-motion:reduce){.ct-bao p{animation:none}}
 
 @media (orientation:portrait) and (max-width:620px){#ct.cham.danh::after{content:'Xoay ngang điện thoại để chơi';position:absolute;inset:0;display:grid;place-items:center;padding:30px;text-align:center;font-size:22px;font-weight:700;background:#11150ff2;z-index:9}}
+.ct-mt{display:flex;gap:6px 16px;flex-wrap:wrap;align-items:baseline;font-size:15px;color:#d8d3c4}
+.ct-mt b{font-size:clamp(17px,2.4vw,22px);color:var(--ho)}
+#ct .ct-hoi{display:block;font-style:normal;font-size:12.5px;margin-top:4px;color:#8dffb0}
+#ct .ct-hoi.cho{color:var(--xich);font-weight:700}
+#ct .ct-the:disabled{opacity:.6}
+.ct-cap{color:var(--ho);font-weight:700}
+.ct-montap{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ct-montap b{display:block;font-size:18px}
+#ct .ct-nc.danh9{right:270px;bottom:100px;border-color:var(--ho)}
+#ct .ct-nc.tha{right:302px;bottom:182px;border-color:#8dffb0}
+#ct .ct-nc.bdo{left:140px;top:14px;width:52px;height:52px;font-size:11px}
+#ct .ct-nc.bam9{right:200px;bottom:100px;border-color:#8dffb0}
+#ct .ct-nc.mtk{right:232px;bottom:182px}
+#ct .ct-nc.tat9{right:270px;bottom:100px}
+#ct .ct-nc.lon9{right:96px;bottom:14px}
