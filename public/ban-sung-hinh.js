@@ -137,3 +137,5 @@ window.BSHinh = (function () {
 
   return { T, giuNet, NET, docNet, NETGL, chatLieu, tang, bon, giong, mau, kep, muot, anhVe, hoaVan, Gom, hop, tru, mai, maiNhe, ong, troi, nui, Hat, Manh, Vet, Tia, HUONG, RONG, doc };
 })();
+/* ngôi sao năm cánh phẳng, một cánh chỉ thẳng lên (cờ đỏ sao vàng) */
+window.BSHinh.sao5 = R => { const g = new window.T3.CircleGeometry(R, 10, Math.PI / 2), p = g.attributes.position; for (let i = 1; i < p.count; i++) if (i % 2 === 0) p.setXY(i, p.getX(i) * .382, p.getY(i) * .382); return g; };
